@@ -36,6 +36,42 @@ report.files = report.files.filter(entry => !obsoletePaths.has(entry.path));
 for (const [path, requirements, evidence] of records) report.files.push({path, sha256:sha256(path), requirements, evidence, status:'verified'});
 report.release = '2013-b2-stage4-v3-v4-source-rebuilt';
 report.scope = '2013 DSE Paper 3 B2 Super Curation Parts 1-4, with Stage 5 locked and existing 2015 records retained';
+report.revision = 'paper3-2013-b2-stage4-v4-source-rebuilt-v1';
+report.report = 'docs/paper3/PAPER3_COMPLIANCE_REPORT.md';
+
+const implementationEvidence = [
+  {
+    id:'P3-2013-P4-INDEX', path:'paper3/2013-b2/index.html', status:'verified',
+    requirementIds:['V7-GOV-01','V7-SRC-01','V7-STATE-01','V7-TEST-01'],
+    goldenManualCitations:['Golden Manual v8.2 native-source, exact-target and deterministic cache-busting contracts'],
+    lineByLineCitations:['2025 Stage 4 native reader remains the source surface beneath the independent dock and evidence bank'],
+    verification:['All 207 source targets resolve; the two overlapping page-11 clauses use stable exact spans; Stage 5 remains locked']
+  },
+  {
+    id:'P3-2013-P4-CORE-DATA', path:'paper3/2013-b2/super-curation-data.js', status:'verified',
+    requirementIds:['V7-SRC-01','V7-STATE-01','V7-NAV-01','V7-TEST-01'],
+    goldenManualCitations:['Golden Manual v8.2 versioned stable-ID restoration and cumulative-stage state contracts'],
+    lineByLineCitations:['2025 cumulative Stage 4 paper and stable stage/step navigation architecture'],
+    verification:['Schema 8 preserves Stages 1-3, restores earlier Stage 4 saves safely and assigns the page-11 Stage 2 clue without fragmenting Stage 4 clauses']
+  },
+  {
+    id:'P3-2013-P4-FACT-LINE-DATA', path:'paper3/2013-b2/super-curation-data-file-data.js', status:'verified',
+    requirementIds:['V7-SRC-01','V7-ROUTE-01','V7-PROG-01','V8-SRC-03'],
+    goldenManualCitations:['Golden Manual v8.2 exhaustive source inventory, atomic evidence ledger and exact source provenance contracts'],
+    lineByLineCitations:['2025 Stage 4 stable record and independent A/B/C evidence-bank architecture; no 2025 answer content transferred'],
+    verification:['207/207 V4 units; page counts 24/17/21/35/43/38/29; source SHA and per-block hashes; 62 bank entries; six routes; zero missing targets']
+  },
+  {
+    id:'P3-2013-P4-CONTROLLER', path:'paper3/2013-b2/super-curation.js', status:'verified',
+    requirementIds:['V7-NOTE-02','V7-STATE-01','V7-STATE-02','V7-NAV-01','V7-ROUTE-01','V7-A11Y-01','V7-TEST-01'],
+    goldenManualCitations:['Golden Manual v8.2 cumulative paper, reversible annotation, state migration, source route and accessibility contracts'],
+    lineByLineCitations:['2025 Stage 4 dock/source/bank interaction and preserved prior-stage teaching ink'],
+    verification:['All 207 steps pass forward and reverse; no future ink; Stage 1-2 marks and Stage 3 learner/generated notes persist; reload and spotlight pass']
+  }
+].map(item => ({...item, sha256:sha256(item.path)}));
+const implementationPaths = new Set(implementationEvidence.map(item => item.path));
+report.implementationEvidence = (report.implementationEvidence || []).filter(item => !implementationPaths.has(item.path));
+report.implementationEvidence.push(...implementationEvidence);
 for (const authority of [
   '2025 DSE Paper 3 B2 Super Curation - Stage 4 - No Spotlight - Code Annotated.pdf',
   '2025 DSE Paper 3 B2 Super Curation - Stage 4 - Spotlight - Code Annotated.pdf'
