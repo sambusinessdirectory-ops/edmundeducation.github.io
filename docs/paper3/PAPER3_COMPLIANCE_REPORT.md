@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2014-b2-complete-five-stage-live-v1`
+Compliance revision: `paper3-2013-b2-stage4-v4-source-rebuilt-v1`
 
 ## 2014 B2 Super Curation — complete five-stage release
 
@@ -194,21 +194,30 @@ After approval, Stage 2 should inventory the authentic Data File document headin
 
 ## 2013 B2 Super Curation — Stage 4
 
-- Release: `2013-b2-stage4-v2-full-analysis`
-- Scope: Data File pages 5–11; all 59 included user-authored deep-analysis units, with 17 already-curated/Podcast units explicitly excluded
-- Teaching steps: 59 stable IDs with complete excerpt/Chinese/type/decision/four-part analysis fields
-- Evidence bank: 29 stable entries in an independent right-side panel
-- Cross-page routes: 2 authored combined-decision routes
+- Release: `2013-b2-stage4-v3-v4-source-rebuilt`
+- Scope: all 207 clause/visual units bounded by Data File pages 5–11 in the V4 source; Situation, Contents, Podcast/Tracks 7–8 and boss letter/Casey email excluded as already taught
+- Teaching steps: 207 stable IDs with complete excerpt/Chinese/type/decision/original-label/four-part analysis fields
+- Evidence bank: 62 stable entries in an independent right-side panel
+- Source routes: 6 authored reference routes
 - Stage 5: locked; no writing content implemented
+
+### Governed implementation evidence
+
+| Evidence ID | Verified scope |
+|---|---|
+| `P3-2013-P4-INDEX` | Corrected 2013 source reconstruction, exact source spans, cache version and locked Stage 5 boundary |
+| `P3-2013-P4-CORE-DATA` | Schema 8 state, preserved Stage 1–3 records, stable migration aliases and Stage 2 page-11 clue ownership |
+| `P3-2013-P4-FACT-LINE-DATA` | All 207 V4 clause/visual units, exact source provenance, 62 bank entries and six source routes |
+| `P3-2013-P4-CONTROLLER` | Exact authored labels, preserved Stage 1–3 marks/notes, full navigation and independent evidence bank |
 
 ### Requirement evidence
 
 | Requirement | Stage 4 implementation evidence | Verification |
 |---|---|---|
-| V7-SRC-01 / V8-SRC-03 | Generated ledger retains every authored field and records source Markdown SHA/line plus exact reconstructed phrase | 59/59 field-completeness assertions, 17-line exclusion assertion and zero missing targets |
-| V7-NAV-01 | Stable-ID Previous/Next, picker, bookmarks, deep links and right-bank return | 59-step forward pass, reverse/future-ink audit and direct-ID check |
-| V7-ROUTE-01 | Two combined decisions visibly route from the review form to the controlling page 5/6 rule | Destination selector and red-route rendering checks |
-| V7-STATE-01 | Schema 7 stores current/completed/reached/bank/filter/bookmark/spotlight/completion fields and maps v1 IDs through explicit aliases | Beginning, middle and final reload plus stable-ID migration checks |
+| V7-SRC-01 / V8-SRC-03 | Generated ledger retains every authored field and original label, source Markdown SHA/line, per-block SHA and exact reconstructed phrase | 207/207 field-completeness assertions, exact page counts, zero unparsed block content and zero missing targets |
+| V7-NAV-01 | Stable-ID Previous/Next, picker, bookmarks, deep links and right-bank return | Complete 207-step forward and reverse passes, future-ink audit and direct-ID check |
+| V7-ROUTE-01 | Six reference decisions visibly route to their controlling source | Destination selectors and route rendering checks |
+| V7-STATE-01 | Schema 8 stores current/completed/reached/bank/filter/bookmark/spotlight/completion fields and maps earlier IDs through explicit aliases | Beginning, middle and final reload plus stable-ID migration checks |
 | V7-NOTE-02 / V7-STATE-02 | Stage 4 reprojects only reached Stage 3 generated notes on the authentic page-3 sheet and leaves learner-authored notes under native reader persistence | Stage 3 seek → Stage 4 handoff → full reload snapshot; generated and learner note counts/text remain identical |
 | V7-A11Y-01 | Semantic buttons, labels, focus targets, keyboard arrows and live save status | Production DOM/browser inspection |
 | V7-RESP-01 | Wide fixed teaching dock plus standalone right `三項寫作證據庫`; Stage 3 audio chrome removed outside Podcast | 1800 × 1100 geometry/screenshots and hidden-player assertions |
