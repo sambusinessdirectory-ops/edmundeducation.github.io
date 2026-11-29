@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2013-b2-stage4-v4-source-rebuilt-v1`
+Compliance revision: `paper3-2013-b2-stage4-no-duplicate-excerpt-v2`
 
 ## 2014 B2 Super Curation — complete five-stage release
 
@@ -209,6 +209,8 @@ After approval, Stage 2 should inventory the authentic Data File document headin
 | `P3-2013-P4-CORE-DATA` | Schema 8 state, preserved Stage 1–3 records, stable migration aliases and Stage 2 page-11 clue ownership |
 | `P3-2013-P4-FACT-LINE-DATA` | All 207 V4 clause/visual units, exact source provenance, 62 bank entries and six source routes |
 | `P3-2013-P4-CONTROLLER` | Exact authored labels, preserved Stage 1–3 marks/notes, full navigation and independent evidence bank |
+
+Stage 4 renders the authored excerpt or visual observation exactly once in its labelled analysis card. The generic pull-quote remains available in Stages 1–3 but is hidden throughout Stage 4; the 207-step browser journey asserts both conditions on every step and after cross-stage re-entry.
 
 ### Requirement evidence
 
