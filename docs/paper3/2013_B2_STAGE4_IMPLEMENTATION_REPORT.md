@@ -4,7 +4,7 @@
 
 Stage 4 is rebuilt directly from the user-authored V4 source and contains **207 stable clause-level steps** across Data File pages 5–11. No authored unit inside that bounded scope is omitted. Every step renders the exact excerpt or visual observation, Traditional Chinese rendering, authored type, answer decision, the original four analysis labels and all four analysis values.
 
-Release: `2013-b2-stage4-v3-v4-source-rebuilt` · state schema: `8` · browser cache bundle: `20261129a`.
+Release: `2013-b2-stage4-v3-v4-source-rebuilt` · state schema: `8` · browser cache bundle: `20261129b`.
 
 The Situation, Contents page, Podcast/Track 7 and Track 8, and the boss letter/Casey email remain excluded because Stages 1–3 already teach them. Stage 5 remains locked and contains no writing content.
 
@@ -30,6 +30,7 @@ The Stage 4 parser excludes whole, explicit source sections already curated in S
 ## Teaching interface
 
 - The left dock contains the complete authored analysis for the current step.
+- Each step shows one labelled authored **原文節錄／視覺觀察** card; the generic pull-quote is hidden in Stage 4 so the same excerpt is never repeated.
 - The source document remains centred and focuses the exact 2013 phrase.
 - The independent right-side panel is titled **三項寫作證據庫** and contains **62** usable Task A/B/C entries, matching the 2025 Stage 4 workspace architecture.
 - Bank entries appear only after the corresponding usable source step is reached.

@@ -66,6 +66,8 @@ assert.equal(await page.locator('.curation-transcript-window').isHidden(), true)
 assert.equal(await page.locator('#curation-evidence-bank').isVisible(), true);
 assert.equal(await page.locator('#curation-dock #curation-evidence-bank').count(), 0);
 assert.equal(await page.locator('#curation-step-count').textContent(), '1 / 207 步');
+assert.equal(await page.locator('#curation-quote').isHidden(), true, 'Stage 4 must not repeat the authored excerpt in the generic pull-quote');
+assert.equal(await page.locator('.curation-analysis-excerpt:visible').count(), 1, 'Stage 4 must retain exactly one visible authored excerpt/visual-observation card');
 assert.equal(await page.locator('.curation-authored-analysis .curation-analysis-field').count(), 8);
 assert.ok((await page.locator('.curation-authored-analysis').innerText()).includes('為甚麼採用這個作答決定'));
 const geometry = await page.evaluate(() => {
@@ -126,6 +128,8 @@ const snapshot = async index => page.evaluate(currentIndex => {
 for (let index = 0; index < inventory.ids.length; index += 1) {
   const state = await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState());
   assert.equal(state.dataCurrentStepId, inventory.ids[index]);
+  assert.equal(await page.locator('#curation-quote').isHidden(), true, `duplicate Stage 4 pull-quote visible at ${index + 1}`);
+  assert.equal(await page.locator('.curation-analysis-excerpt:visible').count(), 1, `authored excerpt card count changed at ${index + 1}`);
   const view = await snapshot(index);
   assert.deepEqual(view.future, [], `future Stage 4 ink leaked at ${index + 1}`);
   assert.ok(view.current >= 1);
@@ -171,7 +175,13 @@ assert.equal((await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.ge
 
 await page.locator('[data-stage-id="instructions"]').click();
 assert.equal((await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState())).activeStage, 'instructions');
+assert.equal(await page.locator('#curation-quote').isVisible(), true, 'Stage 1 pull-quote must remain visible');
+await page.locator('[data-stage-id="categorization"]').click();
+assert.equal(await page.locator('#curation-quote').isVisible(), true, 'Stage 2 pull-quote must remain visible');
+await page.locator('[data-stage-id="podcast"]').click();
+assert.equal(await page.locator('#curation-quote').isVisible(), true, 'Stage 3 pull-quote must remain visible');
 await page.locator('[data-stage-id="data-file"]').click();
+assert.equal(await page.locator('#curation-quote').isHidden(), true, 'Stage 4 pull-quote must remain hidden after stage re-entry');
 assert.equal((await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState())).dataCurrentStepId, inventory.ids[0]);
 
 await page.goto(`${base}/paper3/2013-b2/?curation=1&stage=4&step=${inventory.ids[100]}`, {waitUntil:'networkidle'});

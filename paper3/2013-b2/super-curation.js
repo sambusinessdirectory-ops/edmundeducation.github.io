@@ -1212,7 +1212,12 @@
     badge.className = `curation-badge${item.task ? ` task-${item.task}` : ''}`;
     $('#curation-part-label', dock).textContent = inDataFile() ? 'PART 4 · DATA FILE' : (inPodcast() ? 'PART 3 · PODCAST' : (inCategories() ? 'PART 2 · DATA CATEGORIZATION' : 'PART 1 · TASK INSTRUCTIONS'));
     $('#curation-stage-title', dock).textContent = inDataFile() ? 'Stage 4 · 逐句取證' : (inPodcast() ? 'Stage 3 · 聆聽錄音' : (inCategories() ? 'Stage 2 · 資料分類' : 'Stage 1 · 任務指示'));
-    $('#curation-quote', dock).textContent = inCategories() ? item.sourceTitle : item.sourcePhrase;
+    const quote = $('#curation-quote', dock);
+    quote.textContent = inCategories() ? item.sourceTitle : item.sourcePhrase;
+    // Stage 4 already preserves the complete authored excerpt (or visual
+    // observation) in the labelled analysis card below. Repeating the same
+    // value in the generic pull-quote creates a duplicate learner-facing line.
+    quote.hidden = inDataFile();
     renderExplanation(item);
     const controls = $('#curation-category-controls', dock);
     controls.hidden = !inCategories() || !item.choiceRequired;
