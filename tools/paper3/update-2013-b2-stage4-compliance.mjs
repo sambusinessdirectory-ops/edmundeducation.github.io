@@ -5,10 +5,10 @@ const file = 'tools/paper3/paper3-compliance.json';
 const report = JSON.parse(fs.readFileSync(file, 'utf8'));
 const sha256 = path => crypto.createHash('sha256').update(fs.readFileSync(path)).digest('hex');
 const records = [
-  ['paper3/2013-b2/index.html', ['V7-GOV-01','V7-STATE-01','V7-TEST-01'], 'Loads the V4 source-rebuilt Stage 4 bundle under cache version 20261129a while keeping Stage 5 locked.'],
+  ['paper3/2013-b2/index.html', ['V7-GOV-01','V7-STATE-01','V7-TEST-01'], 'Loads the V4 source-rebuilt Stage 4 bundle under cache version 20261129b while keeping Stage 5 locked.'],
   ['paper3/2013-b2/super-curation-data.js', ['V7-SRC-01','V7-STATE-01','V8-SRC-03'], 'Preserves approved Stages 1-3, raises schemaVersion to 8 and versions the V4 source-rebuilt Stage 4 state.'],
   ['paper3/2013-b2/super-curation-data-file-data.js', ['V7-SRC-01','V7-ROUTE-01','V8-SRC-03'], 'Defines all 207 clause-level units from Data File pages 5-11, 62 bank entries, six routes and exact source SHA/line/block provenance.'],
-  ['paper3/2013-b2/super-curation.js', ['V7-NOTE-02','V7-STATE-01','V7-STATE-02','V7-NAV-01','V7-ROUTE-01','V7-A11Y-01','V8-SRC-03'], 'Renders every authored field, migrates v1 Stage 4 IDs, preserves Stage 1-3 state and runs the independent right-side evidence bank.'],
+  ['paper3/2013-b2/super-curation.js', ['V7-NOTE-02','V7-STATE-01','V7-STATE-02','V7-NAV-01','V7-ROUTE-01','V7-A11Y-01','V8-SRC-03'], 'Renders every authored field exactly once in Stage 4, preserves the Stage 1-3 pull-quote behavior and state, migrates earlier Stage 4 IDs and runs the independent right-side evidence bank.'],
   ['paper3/2013-b2/super-curation.css', ['V7-MOTION-01','V7-A11Y-01','V7-RESP-01','V8-SRC-03'], 'Provides complete-analysis typography and a standalone right-side 三項寫作證據庫 using the established colour, strike, route and wide-desktop grammar.'],
   ['tools/paper3/check-2013-b2-stage4.mjs', ['V7-NOTE-02','V7-STATE-02','V7-TEST-01','V7-TEST-02'], 'Runs all 207 steps forward and reverse plus field/label/block-hash completeness, exact targets, right-panel geometry, reload/spotlight and Stage 3 note-preservation checks.'],
   ['tools/paper3/check-2013-b2-stage1.mjs', ['V7-BOSS-01','V7-STATE-01','V7-TEST-01','V7-TEST-02'], 'Retains the 52-step Stage 1 forward/reverse suite and updates only the expected free-access boundary to Stages 1-4.'],
@@ -36,7 +36,7 @@ report.files = report.files.filter(entry => !obsoletePaths.has(entry.path));
 for (const [path, requirements, evidence] of records) report.files.push({path, sha256:sha256(path), requirements, evidence, status:'verified'});
 report.release = '2013-b2-stage4-v3-v4-source-rebuilt';
 report.scope = '2013 DSE Paper 3 B2 Super Curation Parts 1-4, with Stage 5 locked and existing 2015 records retained';
-report.revision = 'paper3-2013-b2-stage4-v4-source-rebuilt-v1';
+report.revision = 'paper3-2013-b2-stage4-no-duplicate-excerpt-v2';
 report.report = 'docs/paper3/PAPER3_COMPLIANCE_REPORT.md';
 
 const implementationEvidence = [
@@ -45,7 +45,7 @@ const implementationEvidence = [
     requirementIds:['V7-GOV-01','V7-SRC-01','V7-STATE-01','V7-TEST-01'],
     goldenManualCitations:['Golden Manual v8.2 native-source, exact-target and deterministic cache-busting contracts'],
     lineByLineCitations:['2025 Stage 4 native reader remains the source surface beneath the independent dock and evidence bank'],
-    verification:['All 207 source targets resolve; the two overlapping page-11 clauses use stable exact spans; Stage 5 remains locked']
+    verification:['All 207 source targets resolve; cache bundle 20261129b loads the corrected controller; the two overlapping page-11 clauses use stable exact spans; Stage 5 remains locked']
   },
   {
     id:'P3-2013-P4-CORE-DATA', path:'paper3/2013-b2/super-curation-data.js', status:'verified',
@@ -66,7 +66,7 @@ const implementationEvidence = [
     requirementIds:['V7-NOTE-02','V7-STATE-01','V7-STATE-02','V7-NAV-01','V7-ROUTE-01','V7-A11Y-01','V7-TEST-01'],
     goldenManualCitations:['Golden Manual v8.2 cumulative paper, reversible annotation, state migration, source route and accessibility contracts'],
     lineByLineCitations:['2025 Stage 4 dock/source/bank interaction and preserved prior-stage teaching ink'],
-    verification:['All 207 steps pass forward and reverse; no future ink; Stage 1-2 marks and Stage 3 learner/generated notes persist; reload and spotlight pass']
+    verification:['All 207 steps pass forward and reverse with exactly one visible excerpt/visual-observation card and no Stage 4 pull-quote; Stage 1 pull-quotes remain visible; no future ink; Stage 1-2 marks and Stage 3 learner/generated notes persist; reload and spotlight pass']
   }
 ].map(item => ({...item, sha256:sha256(item.path)}));
 const implementationPaths = new Set(implementationEvidence.map(item => item.path));
