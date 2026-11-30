@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2013-b2-stage4-v3-v4-source-rebuilt",
-  "scope": "2013 DSE Paper 3 B2 Super Curation Parts 1-4, with Stage 5 locked and existing 2015 records retained",
+  "release": "2013-b2-stage5-v2-public",
+  "scope": "2013 DSE Paper 3 B2 Super Curation Stages 1–5 public release; existing 2015 and other paper records retained",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -272,17 +272,6 @@
       "status": "verified"
     },
     {
-      "path": "paper3/2013-b2/index.html",
-      "sha256": "c0327345e90676807d83f87cf4d64b4f7f95900a4de3da42c7b8de8cf3f39908",
-      "requirements": [
-        "V7-GOV-01",
-        "V7-STATE-01",
-        "V7-TEST-01"
-      ],
-      "evidence": "Loads the V4 source-rebuilt Stage 4 bundle under cache version 20261129b while keeping Stage 5 locked.",
-      "status": "verified"
-    },
-    {
       "path": "paper3/2013-b2/super-curation-data.js",
       "sha256": "aa681cdfa227ef463078972f14bbac1b8a845279426fac2af581d400a2ad6fa6",
       "requirements": [
@@ -302,33 +291,6 @@
         "V8-SRC-03"
       ],
       "evidence": "Defines all 207 clause-level units from Data File pages 5-11, 62 bank entries, six routes and exact source SHA/line/block provenance.",
-      "status": "verified"
-    },
-    {
-      "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "7b589f64b6feb45bba851488589c66d9258455063b52f9caa35f77862537fc2a",
-      "requirements": [
-        "V7-NOTE-02",
-        "V7-STATE-01",
-        "V7-STATE-02",
-        "V7-NAV-01",
-        "V7-ROUTE-01",
-        "V7-A11Y-01",
-        "V8-SRC-03"
-      ],
-      "evidence": "Renders every authored field exactly once in Stage 4, preserves the Stage 1-3 pull-quote behavior and state, migrates earlier Stage 4 IDs and runs the independent right-side evidence bank.",
-      "status": "verified"
-    },
-    {
-      "path": "paper3/2013-b2/super-curation.css",
-      "sha256": "ae1b344674c1406cc997369c818f36deee34e6c928a9954d813ee9bfa9bda959",
-      "requirements": [
-        "V7-MOTION-01",
-        "V7-A11Y-01",
-        "V7-RESP-01",
-        "V8-SRC-03"
-      ],
-      "evidence": "Provides complete-analysis typography and a standalone right-side 三項寫作證據庫 using the established colour, strike, route and wide-desktop grammar.",
       "status": "verified"
     },
     {
@@ -487,6 +449,76 @@
       ],
       "evidence": "Records the V4 Stage 4 release evidence against the Paper 3 governance requirements.",
       "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/index.html",
+      "sha256": "96dc418decf640b922682fff55f6fbe32e71c04019186624957cf2aef00534fe",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-STATE-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Loads only the corrected Stage 5 v2 data, controller and stylesheet with a new cache version.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/super-curation.js",
+      "sha256": "9a9c9b403e540f0ca6f8ddc9601fb262c07daef01b343f02b0223d59c77a6f12",
+      "requirements": [
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-A11Y-01"
+      ],
+      "evidence": "Preserves the nested Stage 5 state, keeps Stages 1–4 intact and enables free access to all five stages.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/super-curation.css",
+      "sha256": "b5eb6b7f26d4bb56d46e86d7e615a68908a8d3493c197fd216796a8901a64176",
+      "requirements": [
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Retains the shared 2013 visual grammar and the Stage 4 single-excerpt correction.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/super-curation-stage5-data.js",
+      "sha256": "30252ba36e7059cc32ef9073ac1d0504f78fc16fa6e89f85115b98d78678ac69",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V8-SRC-03"
+      ],
+      "evidence": "Defines three 2013 task briefs, 39 full-essay units, 67 exact source references and sentence pedagogy.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/super-curation-stage5-v2.js",
+      "sha256": "5fd1074bb7b740742c7258cb95c480b596ccabbb4a3852deae6c2d571d7a4ba5",
+      "requirements": [
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-ROUTE-01",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Builds 180 stable steps, keeps complete essays visible, provides exact source routes and removes any restored rejected legacy workspace.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/super-curation-stage5-v2.css",
+      "sha256": "c9a2772e384218667e44df43c6cf76aae13297a078c03e152aacf5ffc599534a",
+      "requirements": [
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Provides the wide five-stage rail, teaching dock, complete-essay pane, source inventory, preview and spotlight states.",
+      "status": "verified"
     }
   ],
   "verificationCommands": [
@@ -499,10 +531,13 @@
     "node tools/paper3/check-2013-b2-stage3.mjs http://127.0.0.1:4174",
     "node tools/paper3/check-2013-b2-stage3-behaviors.mjs http://127.0.0.1:4174",
     "node tools/paper3/check-2013-b2-stage4.mjs http://127.0.0.1:4174",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>",
+    "node --check paper3/2013-b2/super-curation-stage5-data.js",
+    "node --check paper3/2013-b2/super-curation-stage5-v2.js",
+    "node tools/paper3/check-2013-b2-stage5-v2.mjs http://127.0.0.1:4175"
   ],
-  "result": "verified",
-  "revision": "paper3-2013-b2-stage4-no-duplicate-excerpt-v2",
+  "result": "verified-production-candidate",
+  "revision": "paper3-2013-b2-stage5-full-essay-source-traced-v2-public",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -867,27 +902,6 @@
       ]
     },
     {
-      "id": "P3-2013-P4-INDEX",
-      "path": "paper3/2013-b2/index.html",
-      "status": "verified",
-      "requirementIds": [
-        "V7-GOV-01",
-        "V7-SRC-01",
-        "V7-STATE-01",
-        "V7-TEST-01"
-      ],
-      "goldenManualCitations": [
-        "Golden Manual v8.2 native-source, exact-target and deterministic cache-busting contracts"
-      ],
-      "lineByLineCitations": [
-        "2025 Stage 4 native reader remains the source surface beneath the independent dock and evidence bank"
-      ],
-      "verification": [
-        "All 207 source targets resolve; cache bundle 20261129b loads the corrected controller; the two overlapping page-11 clauses use stable exact spans; Stage 5 remains locked"
-      ],
-      "sha256": "c0327345e90676807d83f87cf4d64b4f7f95900a4de3da42c7b8de8cf3f39908"
-    },
-    {
       "id": "P3-2013-P4-CORE-DATA",
       "path": "paper3/2013-b2/super-curation-data.js",
       "status": "verified",
@@ -930,11 +944,92 @@
       "sha256": "4dc8f17b64eca10312419d9db2ae0ebff201498665386194c3af62094b1615fb"
     },
     {
-      "id": "P3-2013-P4-CONTROLLER",
-      "path": "paper3/2013-b2/super-curation.js",
+      "id": "P3-2013-P5-INDEX",
+      "path": "paper3/2013-b2/index.html",
+      "sha256": "96dc418decf640b922682fff55f6fbe32e71c04019186624957cf2aef00534fe",
       "status": "verified",
       "requirementIds": [
-        "V7-NOTE-02",
+        "V7-GOV-01",
+        "V7-STATE-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 full-essay, reversible annotation, stable-state and source-route contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 interaction architecture and teaching style only; all educational content independently derived from the 2013 paper"
+      ],
+      "verification": [
+        "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
+      ]
+    },
+    {
+      "id": "P3-2013-P5-SHARED",
+      "path": "paper3/2013-b2/super-curation.js",
+      "sha256": "9a9c9b403e540f0ca6f8ddc9601fb262c07daef01b343f02b0223d59c77a6f12",
+      "status": "verified",
+      "requirementIds": [
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-A11Y-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 full-essay, reversible annotation, stable-state and source-route contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 interaction architecture and teaching style only; all educational content independently derived from the 2013 paper"
+      ],
+      "verification": [
+        "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
+      ]
+    },
+    {
+      "id": "P3-2013-P5-SHARED-STYLES",
+      "path": "paper3/2013-b2/super-curation.css",
+      "sha256": "b5eb6b7f26d4bb56d46e86d7e615a68908a8d3493c197fd216796a8901a64176",
+      "status": "verified",
+      "requirementIds": [
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 full-essay, reversible annotation, stable-state and source-route contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 interaction architecture and teaching style only; all educational content independently derived from the 2013 paper"
+      ],
+      "verification": [
+        "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
+      ]
+    },
+    {
+      "id": "P3-2013-P5-DATA",
+      "path": "paper3/2013-b2/super-curation-stage5-data.js",
+      "sha256": "30252ba36e7059cc32ef9073ac1d0504f78fc16fa6e89f85115b98d78678ac69",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 full-essay, reversible annotation, stable-state and source-route contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 interaction architecture and teaching style only; all educational content independently derived from the 2013 paper"
+      ],
+      "verification": [
+        "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
+      ]
+    },
+    {
+      "id": "P3-2013-P5-CONTROLLER",
+      "path": "paper3/2013-b2/super-curation-stage5-v2.js",
+      "sha256": "5fd1074bb7b740742c7258cb95c480b596ccabbb4a3852deae6c2d571d7a4ba5",
+      "status": "verified",
+      "requirementIds": [
         "V7-STATE-01",
         "V7-STATE-02",
         "V7-NAV-01",
@@ -943,15 +1038,34 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 cumulative paper, reversible annotation, state migration, source route and accessibility contracts"
+        "Golden Manual v8.2 full-essay, reversible annotation, stable-state and source-route contracts"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 dock/source/bank interaction and preserved prior-stage teaching ink"
+        "2025 interaction architecture and teaching style only; all educational content independently derived from the 2013 paper"
       ],
       "verification": [
-        "All 207 steps pass forward and reverse with exactly one visible excerpt/visual-observation card and no Stage 4 pull-quote; Stage 1 pull-quotes remain visible; no future ink; Stage 1-2 marks and Stage 3 learner/generated notes persist; reload and spotlight pass"
+        "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
+      ]
+    },
+    {
+      "id": "P3-2013-P5-STYLES",
+      "path": "paper3/2013-b2/super-curation-stage5-v2.css",
+      "sha256": "c9a2772e384218667e44df43c6cf76aae13297a078c03e152aacf5ffc599534a",
+      "status": "verified",
+      "requirementIds": [
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
       ],
-      "sha256": "7b589f64b6feb45bba851488589c66d9258455063b52f9caa35f77862537fc2a"
+      "goldenManualCitations": [
+        "Golden Manual v8.2 full-essay, reversible annotation, stable-state and source-route contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 interaction architecture and teaching style only; all educational content independently derived from the 2013 paper"
+      ],
+      "verification": [
+        "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
+      ]
     }
   ]
 }

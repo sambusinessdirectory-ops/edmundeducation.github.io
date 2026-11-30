@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2013-b2-stage4-no-duplicate-excerpt-v2`
+Compliance revision: `paper3-2013-b2-stage5-full-essay-source-traced-v2-public`
 
 ## 2014 B2 Super Curation — complete five-stage release
 
@@ -226,3 +226,26 @@ Stage 4 renders the authored excerpt or visual observation exactly once in its l
 | V7-TEST-01 / TEST-02 | Tests load production HTML/CSS/JS and retain Stage 1–3 suites | Stage 1, 2, 3, Stage 3 behavior and Stage 4 suites passed |
 
 Full evidence, limitations and the unimplemented Stage 5 plan are recorded in `2013_B2_STAGE4_IMPLEMENTATION_REPORT.md`. Exact authored-line/phrase/code mappings are in `2013_B2_STAGE4_SOURCE_MAPPING.md`.
+
+
+## 2013 B2 Super Curation — Stage 5 public release
+
+- Release: `2013-b2-stage5-v2-public`
+- Scope: 180 stable steps across three complete essays, 39 essay units and 67 exact source routes.
+- Rejected UI: planning notes, benchmark comparison, task checklist and submission workspace are absent; the v2 controller also removes any such legacy workspace restored by an older tab.
+- Preservation: Stages 1–4 state and learner podcast notes remain unchanged across Stage 5 navigation and reload.
+
+### Governed implementation evidence
+
+| Evidence ID | Verified scope |
+|---|---|
+| `P3-2013-P5-INDEX` | Loads only the corrected Stage 5 v2 data, controller and stylesheet with a new cache version. |
+| `P3-2013-P5-SHARED` | Preserves the nested Stage 5 state, keeps Stages 1–4 intact and enables free access to all five stages. |
+| `P3-2013-P5-SHARED-STYLES` | Retains the shared 2013 visual grammar and the Stage 4 single-excerpt correction. |
+| `P3-2013-P5-DATA` | Defines three 2013 task briefs, 39 full-essay units, 67 exact source references and sentence pedagogy. |
+| `P3-2013-P5-CONTROLLER` | Builds 180 stable steps, keeps complete essays visible, provides exact source routes and removes any restored rejected legacy workspace. |
+| `P3-2013-P5-STYLES` | Provides the wide five-stage rail, teaching dock, complete-essay pane, source inventory, preview and spotlight states. |
+
+### Verification record
+
+The clean deployment checkout passed all 180 steps forward and backward, all 39 full-essay units, all 67 source routes and returns, beginning/middle/final reload, spotlight on/off, task-position restoration, bookmarks/help, non-empty Stages 1–4 and podcast-note preservation, forced legacy-workspace removal on page restoration, and a zero browser-error audit.
