@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "paper": "2020 DSE English Language Paper 3 Part B2",
+  "lessonSegment": "Star Pod podcast",
+  "source": {
+    "catalogueUrl": "https://edmund-neural-audio.edmundeducation.workers.dev/DSE%20Listening%20-%20Recordings/DSE%202020%20Part%20B.mp3",
+    "sha256": "5e840b01ef08c1a68c01c936f0d4aea825089f1e589becf19a06dfc74e9ededb",
+    "durationSeconds": 930.98288,
+    "immutableLocalAuditCopy": "/private/tmp/dse-2020-part-b.mp3"
+  },
+  "cut": {
+    "sourceStartSeconds": 394.24,
+    "sourceEndSeconds": 857.29,
+    "durationSeconds": 463.05,
+    "reason": "Begins with the Star Pod podcast greeting and retains the full programme through the closing goodbye."
+  },
+  "output": {
+    "path": "paper3/2020-b2/part-b-podcast.m4a",
+    "sha256": "324062bffbc957b0c7f8ff421c8abc03688618019c6d7fb1172113aca921115c",
+    "bytes": 7615948,
+    "codec": "AAC in M4A",
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "averageBitRate": 131578,
+    "ffmpegCommand": "ffmpeg -hide_banner -loglevel error -ss 394.24 -to 857.29 -i /private/tmp/dse-2020-part-b.mp3 -vn -c:a aac -b:a 128k -ar 44100 -ac 1 -movflags +faststart paper3/2020-b2/part-b-podcast.m4a"
+  },
+  "transcript": {
+    "sourcePath": "dse-listening-2020-transcript.js",
+    "sourceSha256": "a3bfa29de5cf206e504182d97c3660be471d5f284e20d01bf0e87f6a58d8ba5d",
+    "sourceRows": "Part B rows 11–74",
+    "turnCount": 64,
+    "speakerLabels": ["Ellen Ochoa", "Captain Trillion Choi", "Professor Marvin Adams"],
+    "languages": ["en", "zh-Hant"],
+    "translationStatus": "Professional instructional Traditional Chinese aligned turn by turn; not an official HKEAA translation.",
+    "auditedCorrection": "The Open Day guest line was corrected from an ASR error to Captain Trillion Choi using the supplied 2020 clause-by-clause analysis and the recording."
+  },
+  "cueLedger": {
+    "path": "docs/paper3/2020_B2_STAGE3_CUE_LEDGER.md",
+    "cueCount": 13,
+    "firstEndpointSeconds": 75.75,
+    "lastEndpointSeconds": 443.64,
+    "timingBasis": "Podcast-cut-relative timestamps derived from the existing aligned Part B transcript and verified against real browser playback.",
+    "confidence": "medium-high",
+    "knownLimitation": "One Chromium engine was available for interactive audible-boundary verification in this workspace; the automated regression uses the real audio cut and asserts every endpoint."
+  }
+}

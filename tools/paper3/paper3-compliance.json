@@ -564,7 +564,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2014 Stage 4 listed files>"
   ],
   "result": "verified-production-candidate",
-  "revision": "paper3-2012-b2-continuous-stage5-cumulative-projection-v1",
+  "revision": "paper3-2020-b2-stage3-permanent-review-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1825,6 +1825,76 @@
       "verification": [
         "Isolated production transform loaded curation-data, reviewed sentence-analysis-data and V4 controller in order with cache-busted URLs and no V3 runtime reference"
       ]
+    },
+    {
+      "id": "P3-2020-P3-INDEX",
+      "path": "paper3/2020-b2/index.html",
+      "status": "verified",
+      "sha256": "0b921d678dbd30e4c39b8e3e63ccc1c886cda8cde03024fcee06cdfd1263acc5",
+      "requirementIds": ["V7-GOV-01", "V7-BOOT-01", "V7-LIVE-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 deterministic paper-data-before-controller loading and cache-busted release identity"],
+      "lineByLineCitations": ["The 2025 runtime loads paper data before the controller and exposes a stable five-stage shell"],
+      "verification": ["The v10 review cache chain loads the 2020 Stage 1/2 data, authentic transcript, Stage 3 data and controller in deterministic order"]
+    },
+    {
+      "id": "P3-2020-P12-DATA",
+      "path": "paper3/2020-b2/super-curation-data.js",
+      "status": "verified",
+      "sha256": "b058dc6f58fdd2fb08b0dc18aea88cb5e25e71c7d010db0a5eaa613086fa6534",
+      "requirementIds": ["V7-SRC-01", "V7-BOSS-01", "V7-STATE-01", "V7-PROG-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 exact Boss Letter phrase mapping, stable IDs, classification routes and progressive disclosure"],
+      "lineByLineCitations": ["Paper-specific Boss Letter and classification records remain separate from reusable controller logic"],
+      "verification": ["68 Stage 1 steps and 17 Stage 2 steps use stable IDs; the Boss Letter authority annotations are retained and the non-authoritative task-choice form is absent"]
+    },
+    {
+      "id": "P3-2020-P3-DATA",
+      "path": "paper3/2020-b2/super-curation-stage3-data.js",
+      "status": "verified",
+      "sha256": "06dde3260cfea125bfe5c2372bc267c6a48c62d2dd421bd7c1adcf7b5e1d45dc",
+      "requirementIds": ["V7-SRC-01", "V7-MEDIA-02", "V7-CUE-01", "V7-NOTE-01", "V7-CLASS-01", "V7-PROG-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 authentic note sheet, continuous listening, atomic cue ledger and separate transcript review"],
+      "lineByLineCitations": ["Podcast records retain stable cue, destination, task and transcript identities outside the controller"],
+      "verification": ["The authentic 7:43 recording is mapped to 13 answer cues, six native note fields, 64 bilingual transcript turns and 23 Stage 3 teaching steps"]
+    },
+    {
+      "id": "P3-2020-P3-CONTROLLER",
+      "path": "paper3/2020-b2/super-curation.js",
+      "status": "verified",
+      "sha256": "0da9d4765d27ac32b2af4c229b6804cd4a84411804b3c1e51c11524b708d89d8",
+      "requirementIds": ["V7-ARCH-01", "V7-BOOT-01", "V7-STATE-01", "V7-STATE-02", "V7-NAV-01", "V7-NAV-02", "V7-TRANS-02", "V7-ROUTE-01", "V7-PLAYER-01", "V7-REMOUNT-01", "V7-A11Y-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 single-owner playback, deterministic note transactions, reversible projection, safe restoration and accessible controls"],
+      "lineByLineCitations": ["The fixed dock, stage rail, podcast player, movable transcript, route focus, persistence and step navigation follow the inspected 2025 interaction architecture"],
+      "verification": ["Normal progression remains gated; preview=stage3 opens a read-only review state without writing localStorage, while replay, protected fast-forward, rewind cleanup, learner-note preservation and reload behavior remain unchanged"]
+    },
+    {
+      "id": "P3-2020-P3-STYLES",
+      "path": "paper3/2020-b2/super-curation.css",
+      "status": "verified",
+      "sha256": "5a135aa2f09888713baf93d522b7b0d2dedc6b10956094f6fcd33c172043df6e",
+      "requirementIds": ["V7-VIS-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01", "V7-TRANS-04"],
+      "goldenManualCitations": ["Golden Manual v8.2 wide dock/player/transcript geometry, task colours, readable copy column and reduced-motion equivalence"],
+      "lineByLineCitations": ["The 2025 Stage 3 visual hierarchy and semantic colour grammar are retained without copying paper content"],
+      "verification": ["Wide desktop, transcript movement/resize, spotlight on/off, task colours, keyboard focus and reduced-motion rules are present"]
+    },
+    {
+      "id": "P3-2020-P3-AUDIO",
+      "path": "paper3/2020-b2/part-b-podcast.m4a",
+      "status": "verified",
+      "sha256": "324062bffbc957b0c7f8ff421c8abc03688618019c6d7fb1172113aca921115c",
+      "requirementIds": ["V7-MEDIA-02", "V7-CUE-02", "V7-CUE-03"],
+      "goldenManualCitations": ["Golden Manual v8.2 authentic continuous recording and endpoint-driven cue verification"],
+      "lineByLineCitations": ["The Stage 3 player consumes the paper-specific recording rather than synthetic audio"],
+      "verification": ["The 7:43 M4A is the exact tested media asset used by all 13 cue transactions"]
+    },
+    {
+      "id": "P3-2020-P3-PROVENANCE",
+      "path": "paper3/2020-b2/recording-provenance.json",
+      "status": "verified",
+      "sha256": "5cdefc4d9b9ec454697e35b16d53e4f3a32ec10d42489d9f8e561969c30045ea",
+      "requirementIds": ["V7-SRC-01", "V7-MEDIA-01", "V7-EVID-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 recording identity, timing provenance and release evidence"],
+      "lineByLineCitations": ["Paper-specific media provenance remains auditable and separate from interaction code"],
+      "verification": ["The provenance record binds the recording hash, duration, transcript source and audit method"]
     }
   ]
 }
