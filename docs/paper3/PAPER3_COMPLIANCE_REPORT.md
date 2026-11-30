@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2013-b2-stage5-full-essay-source-traced-v2-public`
+Compliance revision: `paper3-2013-b2-stage5-preserve-earlier-state-v1`
 
 ## 2014 B2 Super Curation — complete five-stage release
 
@@ -249,3 +249,13 @@ Full evidence, limitations and the unimplemented Stage 5 plan are recorded in `2
 ### Verification record
 
 The clean deployment checkout passed all 180 steps forward and backward, all 39 full-essay units, all 67 source routes and returns, beginning/middle/final reload, spotlight on/off, task-position restoration, bookmarks/help, non-empty Stages 1–4 and podcast-note preservation, forced legacy-workspace removal on page restoration, and a zero browser-error audit.
+
+
+## 2013 B2 Stage 5 — earlier-stage preservation hotfix
+
+- Release: `2013-b2-stage5-v2.1-preserved-earlier-state`
+- Defect: a hard-coded wrapper-version allow-list could restore Stage 5 while displaying Stages 1–4 as zero.
+- Correction: the paper-specific wrapper is now accepted regardless of historical version string, then filtered through current stable IDs before use.
+- `P3-2013-P5-INDEX`: cache-busted public loader for the corrected controller.
+- `P3-2013-P5-SHARED`: preserves Stage 1–4 completions, annotations, evidence inventory and podcast notes when entering or reloading Stage 5.
+- Verification: the browser suite seeds `2013-b2-stage3-v2.3-direct-entry-cumulative-paper`, confirms nonzero `1/52`, `1/14`, `1/185`, `1/207` counts, checks the source inventory and native podcast note, navigates Stage 5, reloads, and confirms the same earlier-stage state remains.
