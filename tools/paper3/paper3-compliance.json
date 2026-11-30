@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2013-b2-stage5-v2-public",
-  "scope": "2013 DSE Paper 3 B2 Super Curation Stages 1–5 public release; existing 2015 and other paper records retained",
+  "release": "2013-b2-stage5-v2.1-preserved-earlier-state",
+  "scope": "2013 DSE Paper 3 B2 Super Curation Stages 1–5 public release with cross-version Stage 1–4 preservation",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -451,29 +451,6 @@
       "status": "verified"
     },
     {
-      "path": "paper3/2013-b2/index.html",
-      "sha256": "96dc418decf640b922682fff55f6fbe32e71c04019186624957cf2aef00534fe",
-      "requirements": [
-        "V7-GOV-01",
-        "V7-STATE-01",
-        "V7-TEST-01"
-      ],
-      "evidence": "Loads only the corrected Stage 5 v2 data, controller and stylesheet with a new cache version.",
-      "status": "verified"
-    },
-    {
-      "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "9a9c9b403e540f0ca6f8ddc9601fb262c07daef01b343f02b0223d59c77a6f12",
-      "requirements": [
-        "V7-STATE-01",
-        "V7-STATE-02",
-        "V7-NAV-01",
-        "V7-A11Y-01"
-      ],
-      "evidence": "Preserves the nested Stage 5 state, keeps Stages 1–4 intact and enables free access to all five stages.",
-      "status": "verified"
-    },
-    {
       "path": "paper3/2013-b2/super-curation.css",
       "sha256": "b5eb6b7f26d4bb56d46e86d7e615a68908a8d3493c197fd216796a8901a64176",
       "requirements": [
@@ -519,6 +496,29 @@
       ],
       "evidence": "Provides the wide five-stage rail, teaching dock, complete-essay pane, source inventory, preview and spotlight states.",
       "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/index.html",
+      "sha256": "d5473a106b915111290ee86b4c388f1b677a87c9a1ee7fa487fac198fba610e1",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-STATE-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Loads the corrected shared controller under cache version 20261130d.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/super-curation.js",
+      "sha256": "ff1d73f9723b9e7405ffaee7fd2083940d96a2dcb59d09e98d57075fed714cdf",
+      "requirements": [
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-A11Y-01"
+      ],
+      "evidence": "Accepts every paper-specific slot wrapper and sanitizes it by current stable IDs, preserving Stages 1–4 across older valid schema versions.",
+      "status": "verified"
     }
   ],
   "verificationCommands": [
@@ -537,7 +537,7 @@
     "node tools/paper3/check-2013-b2-stage5-v2.mjs http://127.0.0.1:4175"
   ],
   "result": "verified-production-candidate",
-  "revision": "paper3-2013-b2-stage5-full-essay-source-traced-v2-public",
+  "revision": "paper3-2013-b2-stage5-preserve-earlier-state-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -944,47 +944,6 @@
       "sha256": "4dc8f17b64eca10312419d9db2ae0ebff201498665386194c3af62094b1615fb"
     },
     {
-      "id": "P3-2013-P5-INDEX",
-      "path": "paper3/2013-b2/index.html",
-      "sha256": "96dc418decf640b922682fff55f6fbe32e71c04019186624957cf2aef00534fe",
-      "status": "verified",
-      "requirementIds": [
-        "V7-GOV-01",
-        "V7-STATE-01",
-        "V7-TEST-01"
-      ],
-      "goldenManualCitations": [
-        "Golden Manual v8.2 full-essay, reversible annotation, stable-state and source-route contracts"
-      ],
-      "lineByLineCitations": [
-        "2025 interaction architecture and teaching style only; all educational content independently derived from the 2013 paper"
-      ],
-      "verification": [
-        "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
-      ]
-    },
-    {
-      "id": "P3-2013-P5-SHARED",
-      "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "9a9c9b403e540f0ca6f8ddc9601fb262c07daef01b343f02b0223d59c77a6f12",
-      "status": "verified",
-      "requirementIds": [
-        "V7-STATE-01",
-        "V7-STATE-02",
-        "V7-NAV-01",
-        "V7-A11Y-01"
-      ],
-      "goldenManualCitations": [
-        "Golden Manual v8.2 full-essay, reversible annotation, stable-state and source-route contracts"
-      ],
-      "lineByLineCitations": [
-        "2025 interaction architecture and teaching style only; all educational content independently derived from the 2013 paper"
-      ],
-      "verification": [
-        "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
-      ]
-    },
-    {
       "id": "P3-2013-P5-SHARED-STYLES",
       "path": "paper3/2013-b2/super-curation.css",
       "sha256": "b5eb6b7f26d4bb56d46e86d7e615a68908a8d3493c197fd216796a8901a64176",
@@ -1065,6 +1024,47 @@
       ],
       "verification": [
         "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
+      ]
+    },
+    {
+      "id": "P3-2013-P5-INDEX",
+      "path": "paper3/2013-b2/index.html",
+      "sha256": "d5473a106b915111290ee86b4c388f1b677a87c9a1ee7fa487fac198fba610e1",
+      "status": "verified",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-STATE-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 saved re-entry, resilient migration and cross-stage preservation contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 cross-stage state restoration pattern; educational content remains independently derived from the 2013 paper"
+      ],
+      "verification": [
+        "Legacy 2013 Stage 3 wrapper restored nonzero Stage 1–4 counts, source inventory and podcast note inside Stage 5; Stage 1, 2, 3 behavior, 4 and 5 browser suites passed"
+      ]
+    },
+    {
+      "id": "P3-2013-P5-SHARED",
+      "path": "paper3/2013-b2/super-curation.js",
+      "sha256": "ff1d73f9723b9e7405ffaee7fd2083940d96a2dcb59d09e98d57075fed714cdf",
+      "status": "verified",
+      "requirementIds": [
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-A11Y-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 saved re-entry, resilient migration and cross-stage preservation contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 cross-stage state restoration pattern; educational content remains independently derived from the 2013 paper"
+      ],
+      "verification": [
+        "Legacy 2013 Stage 3 wrapper restored nonzero Stage 1–4 counts, source inventory and podcast note inside Stage 5; Stage 1, 2, 3 behavior, 4 and 5 browser suites passed"
       ]
     }
   ]
