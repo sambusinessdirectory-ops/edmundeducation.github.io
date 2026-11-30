@@ -474,7 +474,7 @@
     },
     {
       "path": "paper3/2013-b2/super-curation-stage5-v2.js",
-      "sha256": "bf09d12276a520805ac508f898a318495a7743bb86362954f6f2aecba33be6de",
+      "sha256": "0b3b11f4bedae7d501b4edd8a19547c929ff0152296687e1138cee3a84ea2cc6",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
@@ -483,7 +483,7 @@
         "V7-A11Y-01",
         "V7-TEST-01"
       ],
-      "evidence": "Preserves the combined Stage 1–5 slot wrapper through Stage 5 navigation and reload, with session fallback when localStorage rejects writes.",
+      "evidence": "Waits for durable restoration before mounting Stage 5 and preserves the combined Stage 1–5 wrapper in IndexedDB when localStorage rejects writes.",
       "status": "verified"
     },
     {
@@ -499,37 +499,37 @@
     },
     {
       "path": "paper3/2013-b2/index.html",
-      "sha256": "4eb5d555092b937b81a3cbb71aee29431da63ed17ce7ea3f8c85ff9018143c3f",
+      "sha256": "a5da83085f70ddc63ea619fb0a07c260a89a828175fdcca6b0a649c144a81ad9",
       "requirements": [
         "V7-GOV-01",
         "V7-STATE-01",
         "V7-TEST-01"
       ],
-      "evidence": "Loads the quota-safe shared and Stage 5 controllers under cache version 20261130e.",
+      "evidence": "Loads the durable quota-safe shared and Stage 5 controllers under cache version 20261130f.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "b517c69c1bc6876544e7235d9bdc64babd61a919cb60d8792dfe63f0b2bb017d",
+      "sha256": "f472f2db6e6deff488fd0e69eff18a0816c1a74bce32b0c50007a8027386a663",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
         "V7-NAV-01",
         "V7-A11Y-01"
       ],
-      "evidence": "Restores the newest stable-ID wrapper from local or session storage, falls back safely on quota errors and imports historical 2013 exports through sanitization.",
+      "evidence": "Restores the newest stable-ID wrapper from local, session or IndexedDB storage and writes a durable IndexedDB copy when localStorage is full.",
       "status": "verified"
     },
     {
       "path": "tools/paper3/check-2013-b2-stage5-v2.mjs",
-      "sha256": "584ae6512a4eefb7912ac96998574e7d5d9f58b6b0f72628e20afd91dcfaad4a",
+      "sha256": "b630685e0d17ae10de7fae8836875448780c21a99127cacdd692bce190f3f6fc",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
         "V7-TEST-01",
         "V7-TEST-02"
       ],
-      "evidence": "Runs all 180 Stage 5 steps, 67 routes and a simulated Firefox quota failure with non-empty Stages 1–4 and podcast-note restoration across reload.",
+      "evidence": "Runs all 180 Stage 5 steps, 67 routes and a forced quota failure followed by new-tab restoration from IndexedDB with non-empty Stages 1–4 and a podcast note.",
       "status": "verified"
     }
   ],
@@ -595,9 +595,67 @@
     }
   ],
   "implementationEvidence": [
-    {"id":"P3-2016-STAGE1-CONTROLLER","path":"paper3/2016-b2/super-curation.js","status":"verified","sha256":"9421820dd65eed46f47ade91eb4672fc0c4d1825f3d8b9a89ba2e789fce1eadb","requirementIds":["V7-STATE-01","V7-NAV-01","V7-A11Y-01","V7-TEST-01"],"goldenManualCitations":["Golden Manual v8.2 cumulative earlier-stage teaching projection without fabricated saved completion"],"lineByLineCitations":["2025 later stages retain completed earlier-stage annotations while stage progress remains independently stored"],"verification":["Fresh-storage Chromium verifies all 58 Stage 1 marks are visible immediately in direct Stage 2, Stage 3 and Stage 4 entry"]},
-    {"id":"P3-2016-STAGE2-CONTROLLER","path":"paper3/2016-b2/super-curation-stage2.js","status":"verified","sha256":"d63611ff84e0ffab747313a34c2162aee25ec2409b8c6ed28f38fe954ef8e60e","requirementIds":["V7-STATE-01","V7-NAV-01","V7-A11Y-01","V7-TEST-01"],"goldenManualCitations":["Golden Manual v8.2 cumulative classification projection and freely selectable stage contract"],"lineByLineCitations":["2025 Stage 2 classifications and rounded-square stamps remain visible in later stages"],"verification":["Fresh-storage Chromium verifies direct Stage 3 and Stage 4 entry show every applicable Stage 2 icon and file stamp without clicking Stage 2"]},
-    {"id":"P3-2016-STAGE3-LOADER","path":"paper3/2016-b2/super-curation-stage3-loader.js","status":"verified","sha256":"b12dd2231eff70fb207a63de04610b87dcc6ea2a8ea87f6f8ffc9208b35e080a","requirementIds":["V7-BOOT-01","V7-TEST-01"],"goldenManualCitations":["Golden Manual v8.2 deterministic boot and versioned asset contract"],"lineByLineCitations":["2025 staged runtimes load in a stable ordered cache chain"],"verification":["The loader requests the rebuilt cumulative Stage 3 runtime and retains its existing failure path"]},
+    {
+      "id": "P3-2016-STAGE1-CONTROLLER",
+      "path": "paper3/2016-b2/super-curation.js",
+      "status": "verified",
+      "sha256": "9421820dd65eed46f47ade91eb4672fc0c4d1825f3d8b9a89ba2e789fce1eadb",
+      "requirementIds": [
+        "V7-STATE-01",
+        "V7-NAV-01",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 cumulative earlier-stage teaching projection without fabricated saved completion"
+      ],
+      "lineByLineCitations": [
+        "2025 later stages retain completed earlier-stage annotations while stage progress remains independently stored"
+      ],
+      "verification": [
+        "Fresh-storage Chromium verifies all 58 Stage 1 marks are visible immediately in direct Stage 2, Stage 3 and Stage 4 entry"
+      ]
+    },
+    {
+      "id": "P3-2016-STAGE2-CONTROLLER",
+      "path": "paper3/2016-b2/super-curation-stage2.js",
+      "status": "verified",
+      "sha256": "d63611ff84e0ffab747313a34c2162aee25ec2409b8c6ed28f38fe954ef8e60e",
+      "requirementIds": [
+        "V7-STATE-01",
+        "V7-NAV-01",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 cumulative classification projection and freely selectable stage contract"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 2 classifications and rounded-square stamps remain visible in later stages"
+      ],
+      "verification": [
+        "Fresh-storage Chromium verifies direct Stage 3 and Stage 4 entry show every applicable Stage 2 icon and file stamp without clicking Stage 2"
+      ]
+    },
+    {
+      "id": "P3-2016-STAGE3-LOADER",
+      "path": "paper3/2016-b2/super-curation-stage3-loader.js",
+      "status": "verified",
+      "sha256": "b12dd2231eff70fb207a63de04610b87dcc6ea2a8ea87f6f8ffc9208b35e080a",
+      "requirementIds": [
+        "V7-BOOT-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 deterministic boot and versioned asset contract"
+      ],
+      "lineByLineCitations": [
+        "2025 staged runtimes load in a stable ordered cache chain"
+      ],
+      "verification": [
+        "The loader requests the rebuilt cumulative Stage 3 runtime and retains its existing failure path"
+      ]
+    },
     {
       "id": "P3-2016-STAGE3-RUNTIME",
       "path": "paper3/2016-b2/stage3-runtime.js.gz",
@@ -1114,7 +1172,7 @@
     {
       "id": "P3-2013-P5-CONTROLLER",
       "path": "paper3/2013-b2/super-curation-stage5-v2.js",
-      "sha256": "bf09d12276a520805ac508f898a318495a7743bb86362954f6f2aecba33be6de",
+      "sha256": "0b3b11f4bedae7d501b4edd8a19547c929ff0152296687e1138cee3a84ea2cc6",
       "status": "verified",
       "requirementIds": [
         "V7-STATE-01",
@@ -1131,7 +1189,7 @@
         "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; Stage 5 quota simulation restored non-empty earlier-stage records and a native podcast note after reload without browser errors"
+        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; after forced localStorage quota failure, a new tab restored non-empty earlier-stage records and a native podcast note from IndexedDB without browser errors"
       ]
     },
     {
@@ -1157,7 +1215,7 @@
     {
       "id": "P3-2013-P5-INDEX",
       "path": "paper3/2013-b2/index.html",
-      "sha256": "4eb5d555092b937b81a3cbb71aee29431da63ed17ce7ea3f8c85ff9018143c3f",
+      "sha256": "a5da83085f70ddc63ea619fb0a07c260a89a828175fdcca6b0a649c144a81ad9",
       "status": "verified",
       "requirementIds": [
         "V7-GOV-01",
@@ -1171,13 +1229,13 @@
         "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; Stage 5 quota simulation restored non-empty earlier-stage records and a native podcast note after reload without browser errors"
+        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; after forced localStorage quota failure, a new tab restored non-empty earlier-stage records and a native podcast note from IndexedDB without browser errors"
       ]
     },
     {
       "id": "P3-2013-P5-SHARED",
       "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "b517c69c1bc6876544e7235d9bdc64babd61a919cb60d8792dfe63f0b2bb017d",
+      "sha256": "f472f2db6e6deff488fd0e69eff18a0816c1a74bce32b0c50007a8027386a663",
       "status": "verified",
       "requirementIds": [
         "V7-STATE-01",
@@ -1192,7 +1250,7 @@
         "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; Stage 5 quota simulation restored non-empty earlier-stage records and a native podcast note after reload without browser errors"
+        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; after forced localStorage quota failure, a new tab restored non-empty earlier-stage records and a native podcast note from IndexedDB without browser errors"
       ]
     },
     {

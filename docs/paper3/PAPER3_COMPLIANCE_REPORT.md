@@ -397,3 +397,12 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - Import recovery: historical 2013 export files are accepted through the existing stable-ID sanitizer rather than a removed version allow-list.
 - Cache release: `super-curation.js?v=20261130e` and `super-curation-stage5-v2.js?v=20261130e`.
 - Verification: Stage 1 (52), Stage 2 (14), Stage 3 cumulative behavior, Stage 4 (207) and Stage 5 (180) suites passed. The Stage 5 suite forces `QuotaExceededError`, reloads, and confirms the same non-empty Stages 1–4 records, evidence inventory and native podcast note remain visible, with no browser errors.
+
+
+## 2013 B2 Stage 5 — durable IndexedDB quota fallback
+
+- Release: `2013-b2-stage5-v2.3-durable-quota-fallback`
+- Root cause: the affected Firefox profile had 441 `edmundeducation.com` local-storage entries totaling 5,242,856 characters, leaving the origin at its storage limit. Unrelated student flashcard backups were not deleted.
+- Correction: the shared controller reads the newest stable-ID wrapper from local storage, session storage or a dedicated IndexedDB object store. If local storage rejects a write, the same combined Stage 1–5 wrapper is written to IndexedDB and session storage. Stage 5 waits for durable restoration before mounting.
+- Cache release: `super-curation.js?v=20261130f` and `super-curation-stage5-v2.js?v=20261130f`.
+- Verification: Stage 1 (52), Stage 2 (14), Stage 3 cumulative behavior, Stage 4 (207) and Stage 5 (180) suites passed. The Stage 5 suite forces `QuotaExceededError`, closes the source tab, opens a new tab with no session state, and confirms the same non-empty Stages 1–4 records, evidence inventory and native podcast note restore from IndexedDB with no browser errors.

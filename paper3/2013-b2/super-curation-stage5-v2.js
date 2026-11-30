@@ -1,5 +1,7 @@
-(() => {
+void (async () => {
   'use strict';
+
+  await (window.__EDMUND_2013_STATE_READY__ || Promise.resolve());
 
   const lesson = window.EDMUND_2013_B2_STAGE5;
   const base = window.__EDMUND_2013_SUPER_CURATION__;
@@ -132,7 +134,7 @@
   function storedWritingState() {
     const wrapper = readWrapper();
     const slot = /^[1-3]$/.test(wrapper?.activeSlot) ? wrapper.activeSlot : '1';
-    return wrapper?.slots?.[slot]?.writingState || null;
+    return wrapper?.slots?.[slot]?.writingState || base.getState()?.writingState || null;
   }
   function restore(raw) {
     const next = blankState();
@@ -186,6 +188,9 @@
       } catch {
         sessionStorage.setItem(STORAGE_KEY, payload);
         sessionFallback = true;
+        base.writeDurableWrapper(wrapper).then(() => {
+          if ($('#p5-save-status')) $('#p5-save-status').textContent = '本機配額已滿；進度已永久保存在瀏覽器資料庫';
+        }).catch(() => {});
       }
       state.storageError = false;
       window.dispatchEvent(new CustomEvent('edmund:2013-stage5-state', {detail:snapshot}));
