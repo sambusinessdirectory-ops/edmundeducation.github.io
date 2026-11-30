@@ -1,6 +1,34 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2012-b2-stage4-lawyer-analysis-split-v1`
+Compliance revision: `paper3-2020-b2-stage3-permanent-review-v1`
+
+## 2020 B2 Super Curation — permanent Stage 3 review link
+
+- Status: verified review deployment for `/paper3/2020-b2/?curation=1&preview=stage3`.
+- Normal learner progression remains unchanged and gated by completion state.
+- The explicit `preview=stage3` route opens a read-only review state, completes the Stage 1/2 access prerequisites in memory only, starts at the first Stage 3 teaching step and never overwrites saved learner progress.
+- Stage 3 uses the authentic 7:43 recording, 13 cue transactions, six native note fields, 64 bilingual transcript turns and 23 teaching steps. Stages 4–5 remain locked.
+
+### 2020 implementation evidence
+
+| Evidence ID | File | Verified scope |
+|---|---|---|
+| `P3-2020-P3-INDEX` | `paper3/2020-b2/index.html` | v10 cache-busted Stage 3 review assets |
+| `P3-2020-P12-DATA` | `paper3/2020-b2/super-curation-data.js` | 68 Stage 1 and 17 Stage 2 stable records; Boss Letter authority retained; non-authoritative task-choice form absent |
+| `P3-2020-P3-DATA` | `paper3/2020-b2/super-curation-stage3-data.js` | 13 cues, six authentic fields, 64 transcript turns and 23 stable steps |
+| `P3-2020-P3-CONTROLLER` | `paper3/2020-b2/super-curation.js` | read-only permanent preview route plus unchanged playback, rewind, restoration and learner-note ownership |
+| `P3-2020-P3-STYLES` | `paper3/2020-b2/super-curation.css` | wide dock/player/transcript layout, semantic colours, focus and reduced motion |
+| `P3-2020-P3-AUDIO` | `paper3/2020-b2/part-b-podcast.m4a` | authentic tested 7:43 recording |
+| `P3-2020-P3-PROVENANCE` | `paper3/2020-b2/recording-provenance.json` | recording hash, duration, transcript source and audit method |
+
+### 2020 verification
+
+- JavaScript syntax and Stage 1, Stage 2 and real-audio Stage 3 browser suites pass.
+- The permanent query opens Stage 3 directly at the first teaching step with Stage 1 and Stage 2 shown complete for review only.
+- Preview interactions do not write the learner's saved localStorage record.
+- The player reports 0:00 / 7:43 and the transcript exposes all six sections and 64 bilingual turns.
+- The page-wide `你會先標哪個任務？` checkbox form is absent.
+- Stages 4 and 5 remain disabled.
 
 ## 2022 B2 Super Curation V4 — permanent review candidate
 
