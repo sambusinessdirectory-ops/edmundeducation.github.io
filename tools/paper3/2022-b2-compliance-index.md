@@ -1,6 +1,8 @@
-# 2022 B2 Golden Manual Compliance Index
+# 2022 B2 Golden Manual Compliance Index — V4 Candidate
 
-Status: `V3 ARCHITECTURE PORT · VERIFIED LIVE`
+Status: `WITHDRAWN HISTORICAL V3 RECORD · NOT CURRENT COMPLIANCE EVIDENCE`
+
+The V3 all-PASS/verified-live conclusion in this historical file is withdrawn. It did not establish full semantic or source-level parity. The current evidence-backed V4 status is maintained in [`2022-b2-v4-compliance-index.md`](./2022-b2-v4-compliance-index.md). Nothing below this notice may be used to certify V4.
 Manual authority: `Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf`
 Manual coverage: all 183 pages inspected on 2026-11-11
 Coding reference: `2025_B2_Super_Curation_Line_by_Line.md` (24,425 lines; indexed and reference hashes verified)

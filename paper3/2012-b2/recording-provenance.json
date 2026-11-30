@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "paper": "2012 DSE English Language Paper 3 Part B",
+  "asset": "assets/2012-part-b.mp3",
+  "sourceLabel": "DSE 2012 Part B.mp3",
+  "sha256": "6a4614b7cadbfc1952ba2012c83d033df28a40da0d4a360d7ddce7e356d471cb",
+  "format": "audio/mpeg",
+  "channels": 1,
+  "sampleRateHz": 44100,
+  "durationSeconds": 879.990136,
+  "guidedSegment": {
+    "startSeconds": 400.92,
+    "endSeconds": 858.45,
+    "purpose": "Bookmark podcast used by the six authentic Data File page 3 note fields"
+  },
+  "auditDate": "2026-11-22",
+  "auditMethod": "Local waveform, real playback, aligned English transcript and Traditional Chinese teaching translation",
+  "cueCount": 27,
+  "answerCueCount": 26,
+  "recordingCloseCueCount": 1,
+  "transcriptTurnCount": 56,
+  "notes": [
+    "The recording is stored locally and is not fetched from an external host at lesson time.",
+    "The player restores position but never autoplays after reload.",
+    "The final cue covers the recommendation and sign-off and deliberately creates no answer note."
+  ]
+}
