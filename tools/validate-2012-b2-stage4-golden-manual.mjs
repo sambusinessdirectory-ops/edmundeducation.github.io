@@ -25,9 +25,9 @@ vm.runInContext(fs.readFileSync(dataPath, 'utf8'), sandbox, { filename: dataPath
 const lesson = sandbox.window.EDMUND_2012_B2_STAGE4;
 
 assert(Boolean(lesson), 'Stage 4 data loads in an isolated runtime');
-assert(lesson.version === '2012-b2-part4-v8', 'runtime data version is v8');
-assert(lesson.sequenceVersion === 8, 'runtime sequence version is 8');
-assert(lesson.units.length === 152, 'runtime has 152 atomic source units');
+assert(lesson.version === '2012-b2-part4-v9', 'runtime data version is v9');
+assert(lesson.sequenceVersion === 9, 'runtime sequence version is 9');
+assert(lesson.units.length === 153, 'runtime has 153 atomic source units');
 assert(Object.keys(lesson.sources).length === 6, 'runtime has six sources');
 assert(lesson.podcastReviews.length === 3, 'runtime has three Podcast reviews');
 assert(lesson.routes.length === 6, 'runtime has six route definitions');
@@ -59,8 +59,8 @@ for (const group of lesson.taskSequenceGroups) {
 }
 sequence.push(lesson.finalStep.id);
 
-assert(sequence.length === 168, 'derived executable sequence has 168 steps');
-assert(new Set(sequence).size === 168, 'all 168 executable step IDs are unique');
+assert(sequence.length === 169, 'derived executable sequence has 169 steps');
+assert(new Set(sequence).size === 169, 'all 169 executable step IDs are unique');
 
 for (const [index, id] of sequence.entries()) {
   const row = `| ${index + 1} | \`${id}\` |`;
@@ -78,8 +78,8 @@ const expectedBoundaries = new Map([
   [63, '2012-review-podcast-practical-difficulties'],
   [64, '2012-data-p5-blog-source-title'],
   [108, '2012-data-p8-news-date-title'],
-  [127, '2012-data-p9-web-source-title'],
-  [168, '2012-data-stage4-evidence-audit-complete']
+  [128, '2012-data-p9-web-source-title'],
+  [169, '2012-data-stage4-evidence-audit-complete']
 ]);
 for (const [step, id] of expectedBoundaries) {
   assert(sequence[step - 1] === id, `canonical boundary Step ${step} is ${id}`);
@@ -89,7 +89,7 @@ for (let number = 1; number <= 23; number += 1) {
   const id = `R-${String(number).padStart(2, '0')}`;
   assert(manual.includes(id), `manual includes requirement ${id}`);
 }
-for (let number = 1; number <= 21; number += 1) {
+for (let number = 1; number <= 22; number += 1) {
   const id = `F-${String(number).padStart(2, '0')}`;
   assert(manual.includes(id), `manual includes failure ${id}`);
 }
@@ -106,7 +106,7 @@ const requiredPhrases = [
   'Visual and graphic design system',
   'Generalized master principles for other Paper 3 textbooks',
   'Requirement traceability template',
-  'http://127.0.0.1:8766/paper3/2012-b2/?curation=4&v=2012b2p5v16',
+  'http://127.0.0.1:8766/paper3/2012-b2/?curation=4&v=2012b2p5v18',
   '9b6cfaa7063f1a8770c5af19c1ec3f6d5b839911e5f7f56d684d7a38259dd3ba',
   'Task A **10**',
   'Task B **10**',

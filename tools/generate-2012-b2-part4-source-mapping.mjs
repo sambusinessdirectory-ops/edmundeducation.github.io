@@ -58,7 +58,7 @@ for (const group of lesson.taskSequenceGroups) {
   }
 }
 steps.push({...lesson.finalStep,routeAction:'完成 Stage 4；Stage 5 為獨立階段'});
-if (steps.length !== 168) throw new Error(`Expected 168 Stage 4 steps, got ${steps.length}.`);
+if (steps.length !== 169) throw new Error(`Expected 169 Stage 4 steps, got ${steps.length}.`);
 
 const rows = steps.map(step => {
   const sourceRecord = lesson.sources[step.sourceId];

@@ -4,7 +4,7 @@
   if (!document.querySelector('link[data-curation-stage="4-style"]')) {
     const style = document.createElement('link');
     style.rel = 'stylesheet';
-    style.href = 'super-curation.css?v=2012b2p5v17';
+    style.href = 'super-curation.css?v=2012b2p5v18';
     style.dataset.curationStage = '4-style';
     document.head.append(style);
   }
@@ -243,7 +243,7 @@
   const finalTarget = $(lesson.finalStep.selector);
   steps.push({...lesson.finalStep,target:finalTarget});
   steps.forEach((step,index) => { step.index=index; step.total=steps.length; });
-  if (steps.length !== 168) throw new Error(`2012 Stage 4 expected 168 steps, received ${steps.length}.`);
+  if (steps.length !== 169) throw new Error(`2012 Stage 4 expected 169 steps, received ${steps.length}.`);
   const stepById = new Map(steps.map(step => [step.id, step]));
   const evidenceStepById = new Map(unitSteps.filter(step => step.evidenceId).map(step => [step.evidenceId, step]));
   const knownIds = values => [...new Set((Array.isArray(values) ? values : []).filter(id => stepById.has(id)))];
@@ -567,7 +567,7 @@
     const teachingPrefix=step.teachingTask?`${taskName(step.teachingTask)} · `:'';
     $('#p4-source').textContent=step.kind==='final-audit'?'Stage 4 · 完成審核':step.kind==='podcast-review'?`${teachingPrefix}Stage 3 Podcast 累積筆記 · Data File p.3`:step.kind==='route'?`${teachingPrefix}來源 detour · Data File p.${step.page}`:step.kind==='return'?`${teachingPrefix}返回來源 · Data File p.${step.page}`:`${teachingPrefix}Data File p.${step.page} · ${lesson.sources[step.sourceId]?.title || ''}`;
     $('#p4-title').textContent=step.title;
-    $('#p4-quote').textContent=step.kind==='final-audit'?'152 source units · 6 detours · Stage 5 remains separate':step.exactPhrase;
+    $('#p4-quote').textContent=step.kind==='final-audit'?'153 source units · 6 detours · Stage 5 remains separate':step.exactPhrase;
     $('#p4-type').textContent=step.kind==='source'?`${typeName(step.type)}${step.task?` · ${Array.isArray(step.task)?step.task.map(taskName).join(' + '):taskName(step.task)}`:''}`:step.kind==='podcast-review'?'Stage 3 累積筆記回看':'閱讀路線／流程控制';
     const explanation=$('#p4-explanation'); explanation.replaceChildren();
     const records=authoredRecords(step);
@@ -704,14 +704,14 @@
   function loadStageFiveController() {
     if (document.querySelector('[data-curation-stage="5-controller"]')) return;
     const controller=document.createElement('script');
-    controller.src='super-curation-stage5.js?v=2012b2p5v17';
+    controller.src='super-curation-stage5.js?v=2012b2p5v18';
     controller.dataset.curationStage='5-controller';
     document.head.append(controller);
   }
   if (window.EDMUND_2012_B2_STAGE5) loadStageFiveController();
   else {
     const data=document.createElement('script');
-    data.src='super-curation-stage5-data.js?v=2012b2p5v17';
+    data.src='super-curation-stage5-data.js?v=2012b2p5v18';
     data.dataset.curationStage='5-data';
     data.addEventListener('load',loadStageFiveController,{once:true});
     document.head.append(data);
