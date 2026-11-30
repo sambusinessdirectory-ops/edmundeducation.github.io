@@ -310,8 +310,8 @@
   ];
 
   window.EDMUND_2013_B2_STAGE1 = Object.freeze({
-    schemaVersion: 8,
-    contentVersion: '2013-b2-stage4-v3-v4-source-rebuilt',
+    schemaVersion: 9,
+    contentVersion: '2013-b2-stage4-v4-task-route-reordered',
     stages: [
       {id:'instructions', label:'1', name:'Task Instructions', short:'任務指示', status:'complete'},
       {id:'categorization', label:'2', name:'Data Categorization', short:'資料分類', status:'complete'},

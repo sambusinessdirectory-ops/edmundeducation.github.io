@@ -39,11 +39,30 @@
     .map((item, index) => ({...item, index, categoryKind:item.kind || 'document', kind:'category'}));
   const categoriesById = new Map(categories.map(item => [item.id, item]));
   const categoryIds = new Set(categoriesById.keys());
-  const dataSteps = dataFileModel.steps.map((item, index) => ({...item, sourcePage:item.page, index, kind:'data-file'}));
+  const authoredDataSteps = dataFileModel.steps.map(item => ({...item, sourcePage:item.page, kind:'data-file'}));
+  const authoredDataStepsById = new Map(authoredDataSteps.map(item => [item.id, item]));
+  const orderedDataRecords = (dataFileModel.displayStepIds || [])
+    .map(id => authoredDataStepsById.get(id))
+    .filter(Boolean);
+  const canonicalDataRecords = orderedDataRecords.length === authoredDataSteps.length
+    && new Set(orderedDataRecords.map(item => item.id)).size === authoredDataSteps.length
+    ? orderedDataRecords
+    : authoredDataSteps;
+  const dataSteps = canonicalDataRecords.map((item, index) => ({
+    ...item,
+    index,
+    final:index === canonicalDataRecords.length - 1
+  }));
   const dataStepsById = new Map(dataSteps.map(item => [item.id, item]));
   const dataIds = new Set(dataStepsById.keys());
   const dataIdMigrations = new Map(dataSteps.flatMap(item => (item.legacyIds || []).map(id => [id, item.id])));
   const migrateDataId = id => dataIds.has(id) ? id : dataIdMigrations.get(id);
+  const podcastReviewsByStepId = new Map((dataFileModel.podcastReviews || []).map(review => [review.afterStepId, review]));
+  for (const item of dataSteps) item.boundaryPodcastReview = podcastReviewsByStepId.get(item.id) || null;
+  // Release 20261130g automatically marked the first 52 page-ordered records
+  // when Writing was opened. Retain the exact signature so that artificial
+  // progress can be migrated back to the real first Stage 4 step.
+  const legacyWritingBackfillIds = authoredDataSteps.slice(0, 52).map(item => item.id);
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const create = (tag, className, text) => {
@@ -435,7 +454,9 @@
   // Direct stage selection is an explicit acknowledgement of the preceding
   // teaching stages. Materialise that prerequisite progress in the saved
   // state so later stages inherit the real annotations/counters without
-  // requiring 52 + 14 + 185 individual Next clicks.
+  // requiring 52 + 14 + 185 individual Next clicks. Stage 5 deliberately
+  // acknowledges only Stage 4's first source unit; it does not fabricate a
+  // 52-step Fact File pass.
   function prepareStageEntry(stageId) {
     const targetIndex = ({instructions:0, categorization:1, podcast:2, 'data-file':3, writing:4})[stageId];
     if (!Number.isInteger(targetIndex) || targetIndex <= 0) return false;
@@ -473,9 +494,25 @@
     }
 
     if (targetIndex >= 4) {
-      // Stage 5 begins only after the complete Stage 4 record set. Preserve
-      // every completed record while projecting the full 207/207 prerequisite.
-      const writingPrerequisites = dataSteps;
+      const legacyBackfillSet = new Set(legacyWritingBackfillIds);
+      const isExactLegacyAutoBackfill = state.dataCompleted.length === legacyWritingBackfillIds.length
+        && state.reachedEvidenceIds.length === legacyWritingBackfillIds.length
+        && state.dataCurrentStepId === legacyWritingBackfillIds.at(-1)
+        && state.dataCompleted.every(id => legacyBackfillSet.has(id))
+        && state.reachedEvidenceIds.every(id => legacyBackfillSet.has(id))
+        && state.evidenceBankIds.every(id => legacyBackfillSet.has(id));
+      if (isExactLegacyAutoBackfill) {
+        // Migrate the exact 20261130g auto-fill signature. This is generated
+        // state, not evidence that the learner visited those 52 source units.
+        state.dataCompleted = [];
+        state.reachedEvidenceIds = [];
+        state.evidenceBankIds = [];
+        state.dataPosition = 0;
+        state.dataCurrentStepId = dataSteps[0]?.id || '';
+      }
+      // Writing may be opened freely. It acknowledges only the first Stage 4
+      // source unit; genuine progress beyond that unit is never truncated.
+      const writingPrerequisites = dataSteps.slice(0, Math.min(1, dataSteps.length));
       state.dataCompleted = mergeStableIds(state.dataCompleted, writingPrerequisites);
       state.reachedEvidenceIds = mergeStableIds(state.reachedEvidenceIds, writingPrerequisites);
       state.evidenceBankIds = mergeStableIds(
@@ -1010,6 +1047,39 @@
     }
   }
 
+  function renderBoundaryPodcastReview(item, container) {
+    const review = item.boundaryPodcastReview;
+    if (!review) return;
+    const field = podcastModel.noteFields[review.noteFieldId];
+    if (!field) return;
+    const card = create('section', `curation-boundary-review task-${review.task}`);
+    card.dataset.reviewId = review.id;
+    card.setAttribute('aria-label', review.title);
+    card.append(
+      create('strong', 'curation-boundary-review-kicker', `Stage 3 累積回看 · Task ${review.task}`),
+      create('h3', '', review.title),
+      create('p', '', review.explanation)
+    );
+    const learnerSelectors = [...new Set([field.learner, ...(field.learners || [])].filter(Boolean))];
+    const learnerNotes = learnerSelectors.map(selector => $(selector)?.value?.trim()).filter(Boolean);
+    if (learnerNotes.length) {
+      const learner = create('div', 'curation-boundary-review-learner');
+      learner.append(create('strong', '', '你的 Stage 3 筆記'));
+      for (const note of learnerNotes) learner.append(create('p', '', note));
+      card.append(learner);
+    }
+    const generatedCues = podcastModel.cues.filter(cue => cue.destination === review.noteFieldId
+      && state.generatedCueIds.includes(cue.id) && cue.writes?.length);
+    const generated = create('div', 'curation-boundary-review-generated');
+    generated.append(create('strong', '', '已核對的錄音筆記'));
+    const list = create('ul');
+    for (const cue of generatedCues) for (const note of cue.writes) list.append(create('li', '', note));
+    if (!list.children.length) list.append(create('li', 'curation-boundary-review-empty', '尚未有已核對的錄音筆記。'));
+    generated.append(list);
+    card.append(generated);
+    container.append(card);
+  }
+
   function speakerForRow(row) {
     const cueItem = cueByTranscriptIndex.get(row.sourceIndex);
     return cueItem?.speaker || (row.speaker === 'Narrator' ? '考試旁白' : podcastModel.transcript.unresolvedSpeakerLabel);
@@ -1362,6 +1432,7 @@
     routeCard.innerHTML = item.kind === 'route' ? `<div class="curation-route-card"><strong>只建立路線，不取答案</strong>定位：Data File 第 ${item.routePage} 頁 · ${item.routeLabel}</div>` : (inDataFile() && item.routeTarget ? `<div class="curation-route-card"><strong>跨頁核對</strong>${item.routeLabel}</div>` : '');
     const podcastActions = $('#curation-podcast-actions', dock);
     podcastActions.replaceChildren();
+    if (inDataFile() && item.boundaryPodcastReview) renderBoundaryPodcastReview(item, podcastActions);
     if (inPodcast() && item.cue) {
       const replay = create('button', 'curation-small', `↻ 重聽第 ${item.cue.number} 段`);
       replay.type = 'button';
@@ -1591,7 +1662,7 @@
   $('[data-stage-id="data-file"]', stage).addEventListener('click', () => switchStage('data-file'));
   $('[data-stage-id="writing"]', stage).addEventListener('click', () => {
     prepareStageEntry('writing');
-    persist('Stage 5 前置進度已保存：Stages 1–4 完成，Stage 4 為 207/207。');
+    persist('Stage 5 前置進度已保存：Stages 1–3 完成，Stage 4 從第 1/207 步開始。');
     window.__EDMUND_2013_STAGE5__?.enter();
   });
   window.addEventListener('edmund:2013-stage5-state', event => {

@@ -9,7 +9,9 @@ const mappingPath = process.argv[4] || path.resolve('docs/paper3/2013_B2_STAGE4_
 const toolMappingPath = path.resolve('tools/paper3/2013_B2_STAGE4_SOURCE_MAPPING.md');
 
 // The source line is the durable join key back to the user-authored deep analysis.
-// The sequence follows the printed Data File (pages 5–11), not task order.
+// Authored units stay in printed-page order in this ledger. The learner-facing
+// sequence is assembled separately from complete source groups so rearranging
+// the lesson never changes source identity or authored provenance.
 const LEGACY_V2_STEPS = [
   {line:1147,id:'data-analysis-p05-meeting-administration',page:5,sourceId:'doc-2013-editorial-minutes',phrase:'James Lee · Casey Wong · Mavis Lam · Vicki Swan',legacy:['data-p05-minutes-title','data-p05-present','data-p05-date','data-p05-venue','data-p05-confirmation']},
   {line:1130,id:'data-analysis-p05-issue-topics',page:5,sourceId:'doc-2013-editorial-minutes',phrase:'Three topics were decided: unusual travel and tourism, buying a new car and the benefits of evening classes.',legacy:['data-p05-topics','data-p05-main-focus']},
@@ -187,6 +189,39 @@ const pageSourceId = unit => unit.page === 5 ? 'doc-2013-editorial-minutes'
   : unit.page === 10 ? 'doc-2013-mei-interview'
   : 'doc-2013-historian-blog';
 
+// Derived only from the 2013 Boss Letter, Stage 2 provisional classifications
+// and already-completed Stage 3 note fields. Future Stage 4 discoveries never
+// control an earlier source position.
+const SOURCE_SEQUENCE = [
+  'doc-2013-mei-interview',
+  'doc-2013-historian-blog',
+  'doc-2013-queenie-review',
+  'doc-2013-editorial-minutes',
+  'doc-2013-writers-guidelines',
+  'doc-2013-kevin-letter',
+  'doc-2013-see-the-world',
+  'doc-2013-tourism-forum'
+];
+
+const PODCAST_REVIEWS = [
+  {
+    id:'2013-review-podcast-tourism-in-the-past',
+    sourceId:'doc-2013-mei-interview',
+    noteFieldId:'notes-past',
+    task:'A',
+    title:'完成 Mei Cheng 訪問後：回看昔日旅遊錄音筆記',
+    explanation:'Mei Cheng 是 Boss Letter 指定的 Task A 起點。完成整份訪問後，先回看 Stage 3 已完成的昔日旅遊筆記，再進入其餘暫定 Task A 文件。'
+  },
+  {
+    id:'2013-review-podcast-effects-of-tourism',
+    sourceId:'doc-2013-kevin-letter',
+    noteFieldId:'notes-effects',
+    task:'C',
+    title:'完成 Kevin Hui 來信後：回看旅遊影響錄音筆記',
+    explanation:'Kevin Hui 來信是 Boss Letter 指定的 Task C 起點。完整讀完他的立場後，回看 Stage 3 已完成的旅遊影響筆記，再閱讀其餘暫定 Task C 文件。'
+  }
+];
+
 const SOURCE_OVERRIDES = new Map([
   [1463,{sourcePhrase:'Minutes from editorial meeting at Asia Life magazine'}],
   [1478,{focusSelector:'#page-5 .meeting-meta'}],
@@ -214,13 +249,17 @@ const SOURCE_OVERRIDES = new Map([
   [4527,{focusSelector:'#page-11 .historian-photo.hotel'}],
   [4587,{sourcePhrase:'2013-DSE-ENG LANG 3-B2-DF-11 / 70'}]
 ]);
+// Every comparison points backwards to material the learner has already read.
+// Earlier releases put arrows on Queenie's questions and exposed unread p.5/p.6
+// answers. The legal direction begins at the later answer and revisits the
+// already-read question before continuing at the same source unit.
 const ROUTES = new Map([
-  [1613,{routeTarget:'#doc-2013-writers-guidelines',routeLabel:'第 6 頁：2013 Writers’ Guidelines for Publication'}],
-  [2199,{routeTarget:'#doc-2013-editorial-minutes',routeLabel:'第 5 頁：每篇提交 15–20 張圖片，編輯選用 5 張'}],
-  [2214,{routeTarget:'#doc-2013-writers-guidelines',routeLabel:'第 6 頁：高解像度 JPEG 電子檔'}],
-  [2229,{routeTarget:'#doc-2013-writers-guidelines',routeLabel:'第 6 頁：註明圖片來源'}],
-  [2259,{routeTarget:'#doc-2013-writers-guidelines',routeLabel:'第 6 頁：標題不超過 80 個字元'}],
-  [2289,{routeTarget:'#doc-2013-editorial-minutes',routeLabel:'第 5 頁：本期文章上限 900 字'}]
+  [1643,{routeTarget:'[data-step-id="data-analysis-p07-how-many-we-need"]',routeLabel:'回看第 7 頁：「how many we need」'}],
+  [1793,{routeTarget:'[data-step-id="data-analysis-p07-what-s-the-word-limit-for-this-issue"]',routeLabel:'回看第 7 頁：本期字數上限問題'}],
+  [1855,{routeTarget:'[data-step-id="data-analysis-p05-ml-reminded-the-editorial-team-to-follow-the-new-2013-guidelines-for-publication"]',routeLabel:'回看第 5 頁：必須依從新的 2013 投稿指引'}],
+  [1934,{routeTarget:'[data-step-id="data-analysis-p07-and-source"]',routeLabel:'回看第 7 頁：「and source」'}],
+  [1981,{routeTarget:'[data-step-id="data-analysis-p07-the-format"]',routeLabel:'回看第 7 頁：「the format」'}],
+  [2030,{routeTarget:'[data-step-id="data-analysis-p07-remember-there-s-a-limit-on-number-of-characters"]',routeLabel:'回看第 7 頁：標題字元限制提示'}]
 ]);
 
 const usedIds = new Map();
@@ -277,9 +316,20 @@ for (const legacy of LEGACY_V2_STEPS) {
 }
 for (const step of steps) step.legacyIds = [...new Set(step.legacyIds)];
 
+const displaySteps = SOURCE_SEQUENCE.flatMap(sourceId => steps.filter(step => step.sourceId === sourceId));
+assert.equal(displaySteps.length, steps.length, 'display source sequence must contain every authored unit');
+assert.equal(new Set(displaySteps.map(step => step.id)).size, steps.length, 'display source sequence must contain every authored unit exactly once');
+displaySteps.forEach((step, index) => { step.displayOrder = index + 1; });
+const podcastReviews = PODCAST_REVIEWS.map(review => {
+  const sourceSteps = displaySteps.filter(step => step.sourceId === review.sourceId);
+  assert.ok(sourceSteps.length, `podcast review source missing: ${review.sourceId}`);
+  return {...review, afterStepId:sourceSteps.at(-1).id};
+});
+
 const payload = {
-  schemaVersion:3,
-  contentVersion:'2013-b2-stage4-v3-v4-source-rebuilt',
+  schemaVersion:4,
+  contentVersion:'2013-b2-stage4-v4-task-route-reordered',
+  sequenceVersion:4,
   analysisSource:{
     file:path.basename(sourcePath),
     sha256:sourceSha256,
@@ -290,15 +340,18 @@ const payload = {
     pageUnitCounts:{5:24,6:17,7:21,8:35,9:43,10:38,11:29}
   },
   steps,
+  sourceSequence:SOURCE_SEQUENCE,
+  displayStepIds:displaySteps.map(step => step.id),
+  podcastReviews,
   evidenceTypes:{1:'Task A 直接可用',2:'Task B 直接可用',3:'Task C 直接可用',4:'語義相關／背景',5:'視覺提示／來源導航',6:'不採用／行政／噪音'}
 };
 
-const js = `(() => {\n  'use strict';\n  const model = ${JSON.stringify(payload, null, 2)};\n  model.steps = Object.freeze(model.steps.map(step => Object.freeze({...step, analysis:Object.freeze(step.analysis), legacyIds:Object.freeze(step.legacyIds)})));\n  model.analysisSource = Object.freeze(model.analysisSource);\n  model.evidenceTypes = Object.freeze(model.evidenceTypes);\n  window.EDMUND_2013_B2_DATA_FILE = Object.freeze(model);\n})();\n`;
+const js = `(() => {\n  'use strict';\n  const model = ${JSON.stringify(payload, null, 2)};\n  model.steps = Object.freeze(model.steps.map(step => Object.freeze({...step, analysis:Object.freeze(step.analysis), legacyIds:Object.freeze(step.legacyIds)})));\n  model.sourceSequence = Object.freeze(model.sourceSequence);\n  model.displayStepIds = Object.freeze(model.displayStepIds);\n  model.podcastReviews = Object.freeze(model.podcastReviews.map(review => Object.freeze(review)));\n  model.analysisSource = Object.freeze(model.analysisSource);\n  model.evidenceTypes = Object.freeze(model.evidenceTypes);\n  window.EDMUND_2013_B2_DATA_FILE = Object.freeze(model);\n})();\n`;
 fs.writeFileSync(outputPath, js);
 
 const esc = value => String(value).replaceAll('|', '\\|').replaceAll('\n', ' ');
-const rows = steps.map(step => `| ${step.order} | \`${step.id}\` | ${step.page} | ${step.sourceLine} | ${esc(step.sourcePhrase)} | ${step.task || '—'} | ${esc(step.type)} | ${esc(step.decision)} | \`${step.authoredBlockSha256}\` | \`paper3/2013-b2/super-curation-data-file-data.js\` |`);
-const mapping = `# 2013 B2 Super Curation — Stage 4 Source Mapping\n\n- Release: \`${payload.contentVersion}\`\n- Authored source: \`${payload.analysisSource.file}\`\n- Authored source SHA-256: \`${sourceSha256}\`\n- Included authored fact-file units: **${steps.length} / 207**\n- Page inventory: **5:24 · 6:17 · 7:21 · 8:35 · 9:43 · 10:38 · 11:29**\n- Explicit exclusions: **Question-Answer Book pages 1–6; Data File pages 1–4 (including Situation, Contents, note sheet and Boss Letter); Track 7/8 Podcast analysis**\n- Evidence-bank entries: **${steps.filter(step => step.bank).length}**\n- Stage 5 content: **none**\n\nEvery row retains the complete authored excerpt/visual observation, Chinese rendering, type, answer decision, exact analysis labels and all four analysis lines. Each authored block has an independent SHA-256 digest so omission or alteration is detectable.\n\n| # | Stable step ID | Data File page | Authored source line | Exact highlighted phrase / visual target | Task | Authored type | Authored answer decision | Authored block SHA-256 | Implementation file |\n|---:|---|---:|---:|---|:---:|---|---|---|---|\n${rows.join('\n')}\n`;
+const rows = displaySteps.map(step => `| ${step.displayOrder} | ${step.order} | \`${step.id}\` | ${step.page} | ${step.sourceLine} | ${esc(step.sourcePhrase)} | ${step.task || '—'} | ${esc(step.type)} | ${esc(step.decision)} | \`${step.authoredBlockSha256}\` | \`paper3/2013-b2/super-curation-data-file-data.js\` |`);
+const mapping = `# 2013 B2 Super Curation — Stage 4 Source Mapping\n\n- Release: \`${payload.contentVersion}\`\n- Sequence version: **${payload.sequenceVersion}**\n- Authored source: \`${payload.analysisSource.file}\`\n- Authored source SHA-256: \`${sourceSha256}\`\n- Included authored fact-file units: **${steps.length} / 207**\n- Page inventory: **5:24 · 6:17 · 7:21 · 8:35 · 9:43 · 10:38 · 11:29**\n- Canonical source route: **${SOURCE_SEQUENCE.join(' → ')}**\n- Boundary Podcast reviews: **${podcastReviews.map(review => review.id).join(' · ')}**\n- Explicit exclusions: **Question-Answer Book pages 1–6; Data File pages 1–4 (including Situation, Contents, note sheet and Boss Letter); Track 7/8 Podcast analysis**\n- Evidence-bank entries: **${steps.filter(step => step.bank).length}**\n- Stage 5 content: **none**\n\nEvery row retains the complete authored clause-level unit. Display order follows the 2013 Boss Letter and provisional source classifications; authored order retains the original page-led ledger. Each authored block has an independent SHA-256 digest so omission or alteration is detectable.\n\n| Display # | Authored # | Stable step ID | Data File page | Authored source line | Exact highlighted phrase / visual target | Task | Authored type | Authored answer decision | Authored block SHA-256 | Implementation file |\n|---:|---:|---|---:|---:|---|:---:|---|---|---|---|\n${rows.join('\n')}\n`;
 fs.mkdirSync(path.dirname(mappingPath), {recursive:true});
 fs.writeFileSync(mappingPath, mapping);
 fs.writeFileSync(toolMappingPath, mapping);

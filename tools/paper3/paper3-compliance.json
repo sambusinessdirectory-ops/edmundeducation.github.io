@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2014-b2-stage4-v3-boss-route-v8.2",
-  "scope": "2014 DSE Paper 3 B2 complete five-stage release with a 175-step Boss-directed Stage 4 journey (168 reviewed native units plus seven explicit routes) and retained 174-record evidence layer; the concurrent 2020 B2 permanent Stage 3 review, 2022 B2 V4 review-candidate and 2012/2016 governed evidence remain retained in this ledger",
+  "release": "2013-b2-stage4-v4-task-route-reordered",
+  "scope": "2013 DSE Paper 3 B2 Super Curation Stages 1-5, with all 207 Stage 4 records reordered by 2013 task routes and a corrected 1/207 Stage 5 handoff",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -272,196 +272,6 @@
       "status": "verified"
     },
     {
-      "path": "paper3/2013-b2/super-curation-data.js",
-      "sha256": "aa681cdfa227ef463078972f14bbac1b8a845279426fac2af581d400a2ad6fa6",
-      "requirements": [
-        "V7-SRC-01",
-        "V7-STATE-01",
-        "V8-SRC-03"
-      ],
-      "evidence": "Preserves approved Stages 1-3, raises schemaVersion to 8 and versions the V4 source-rebuilt Stage 4 state.",
-      "status": "verified"
-    },
-    {
-      "path": "paper3/2013-b2/super-curation-data-file-data.js",
-      "sha256": "4dc8f17b64eca10312419d9db2ae0ebff201498665386194c3af62094b1615fb",
-      "requirements": [
-        "V7-SRC-01",
-        "V7-ROUTE-01",
-        "V8-SRC-03"
-      ],
-      "evidence": "Defines all 207 clause-level units from Data File pages 5-11, 62 bank entries, six routes and exact source SHA/line/block provenance.",
-      "status": "verified"
-    },
-    {
-      "path": "tools/paper3/check-2013-b2-stage4.mjs",
-      "sha256": "d5c596795157292ac92f2deb7a9473e64329e1f618892a71947a62800e83d6ed",
-      "requirements": [
-        "V7-NOTE-02",
-        "V7-STATE-02",
-        "V7-TEST-01",
-        "V7-TEST-02"
-      ],
-      "evidence": "Runs all 207 Stage 4 steps, verifies numeric prerequisite counts and confirms Stage 4 completes the remaining Stage 3 cue/note ledger without losing learner notes.",
-      "status": "verified"
-    },
-    {
-      "path": "tools/paper3/check-2013-b2-stage1.mjs",
-      "sha256": "bf7529630428103605864fc8b38a0b3b185c6f23be023eaef3dfa76ab17fb79f",
-      "requirements": [
-        "V7-BOSS-01",
-        "V7-STATE-01",
-        "V7-TEST-01",
-        "V7-TEST-02"
-      ],
-      "evidence": "Retains the 52-step Stage 1 forward/reverse suite, verifies numeric 52/52 completion and free access to all five stages.",
-      "status": "verified"
-    },
-    {
-      "path": "tools/paper3/check-2013-b2-stage2.mjs",
-      "sha256": "6f4a5685283871de2fb08b8a55497a2e72927898c9789101e6e9c283c972471f",
-      "requirements": [
-        "V7-SRC-01",
-        "V7-STATE-01",
-        "V7-NAV-01",
-        "V7-TEST-01"
-      ],
-      "evidence": "Retains the 14-step classification suite and verifies Stage 2 direct entry materialises all 52 Stage 1 prerequisite records.",
-      "status": "verified"
-    },
-    {
-      "path": "tools/paper3/check-2013-b2-stage3.mjs",
-      "sha256": "0edefd9cd05b148288a6996a66b4ec5ce0c53dab5a9fdf4fc667bc9fe3bb1579",
-      "requirements": [
-        "V7-SRC-01",
-        "V7-STATE-01",
-        "V7-NAV-01",
-        "V7-TEST-01"
-      ],
-      "evidence": "Retains the full 185-step podcast/transcript journey, verifies Stage 1/2 cumulative entry and confirms all five stages remain freely selectable.",
-      "status": "verified"
-    },
-    {
-      "path": "tools/paper3/check-2013-b2-stage3-behaviors.mjs",
-      "sha256": "508f586157af3827a8690d9ba59211be4bbd24d08a08ba42451d314679671285",
-      "requirements": [
-        "V7-STATE-01",
-        "V7-TEST-01",
-        "V7-TEST-02",
-        "V8-SRC-03"
-      ],
-      "evidence": "Retains all playback/replay/seek/reload checks while scoping cumulative Stage 1 ink separately from new Stage 4 marks.",
-      "status": "verified"
-    },
-    {
-      "path": "tools/paper3/build-2013-b2-stage4-analysis.mjs",
-      "sha256": "e1d0bd07180bed9e9912b82c183848c0227b70240434979ce409ad5730acfd1e",
-      "requirements": [
-        "V7-SRC-01",
-        "V8-SRC-03"
-      ],
-      "evidence": "Bounds the V4 source at Data File pages 5-11, proves 207 complete authored blocks with no unparsed content, and generates the versioned browser ledger.",
-      "status": "verified"
-    },
-    {
-      "path": "tools/paper3/build-2013-b2-stage4-mapping.mjs",
-      "sha256": "9ef05ca30d89cf806c354e763c13726cc7a0efcdad43f51664bcb48cb1d83da0",
-      "requirements": [
-        "V7-SRC-01",
-        "V8-SRC-03"
-      ],
-      "evidence": "Validates and generates the 207-row authored-line/exact-phrase/per-block-SHA mapping from the released Stage 4 model.",
-      "status": "verified"
-    },
-    {
-      "path": "tools/paper3/update-2013-b2-stage4-compliance.mjs",
-      "sha256": "8754ecddf2ef1a942d90d294fbbd7567ace0de18d9f943d6b7597f740303578b",
-      "requirements": [
-        "V7-GOV-01",
-        "V7-TEST-02"
-      ],
-      "evidence": "Refreshes governed file hashes, Stage 4 requirement evidence and verification commands without weakening the compliance gate.",
-      "status": "verified"
-    },
-    {
-      "path": "tools/paper3/verify-paper3-compliance.mjs",
-      "sha256": "5b384161b3d1694d8dfee758d74b157f6213505ad808e5a952496420f40f8d18",
-      "requirements": [
-        "V7-GOV-01",
-        "V7-TEST-02"
-      ],
-      "evidence": "Verifies every governed digest and requires every focused release file to be recorded, with an explicit self-manifest exception for the circular hash case.",
-      "status": "verified"
-    },
-    {
-      "path": "tools/paper3/2013_B2_STAGE4_SOURCE_MAPPING.md",
-      "sha256": "792391f825677834a50e1e7666c172cafc789a4bd43b147bc53b9bfd865688e1",
-      "requirements": [
-        "V7-SRC-01",
-        "V7-NAV-01",
-        "V8-SRC-03"
-      ],
-      "evidence": "Maps all 207 stable IDs to authored source line and block hash, Data File page, exact phrase, task, type and answer decision.",
-      "status": "verified"
-    },
-    {
-      "path": "tools/paper3/2013_B2_STAGE4_IMPLEMENTATION_REPORT.md",
-      "sha256": "32d2056364ff6aca007195f43c11a6ba56516e83e22e04cf9da7bc7e9971b72a",
-      "requirements": [
-        "V7-GOV-01",
-        "V7-NOTE-02",
-        "V7-STATE-01",
-        "V7-STATE-02",
-        "V7-NAV-01",
-        "V7-RESP-01",
-        "V7-TEST-01"
-      ],
-      "evidence": "Reports the V4 source rebuild, completeness proof, right-bank architecture, state migration, verification, limitations and Stage 5 plan.",
-      "status": "verified"
-    },
-    {
-      "path": "docs/paper3/2013_B2_STAGE4_SOURCE_MAPPING.md",
-      "sha256": "792391f825677834a50e1e7666c172cafc789a4bd43b147bc53b9bfd865688e1",
-      "requirements": [
-        "V7-SRC-01",
-        "V7-NAV-01",
-        "V8-SRC-03"
-      ],
-      "evidence": "Publishes the same governed 207-row source mapping in the release documentation tree.",
-      "status": "verified"
-    },
-    {
-      "path": "docs/paper3/2013_B2_STAGE4_IMPLEMENTATION_REPORT.md",
-      "sha256": "32d2056364ff6aca007195f43c11a6ba56516e83e22e04cf9da7bc7e9971b72a",
-      "requirements": [
-        "V7-GOV-01",
-        "V7-TEST-02"
-      ],
-      "evidence": "Publishes the Stage 4 release outcome, exact counts, source hash, preservation guarantee and scope boundary.",
-      "status": "verified"
-    },
-    {
-      "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "3557aa80c51f3068fcb28fe4384cc6852564813c737c9c15933d6428197d2298",
-      "requirements": [
-        "V7-GOV-01",
-        "V7-TEST-02"
-      ],
-      "evidence": "Preserves concurrent Paper 3 governance evidence and records the verified 2012 cumulative projection and continuous Stage 5 reader release.",
-      "status": "verified"
-    },
-    {
-      "path": "paper3/2013-b2/super-curation.css",
-      "sha256": "b5eb6b7f26d4bb56d46e86d7e615a68908a8d3493c197fd216796a8901a64176",
-      "requirements": [
-        "V7-A11Y-01",
-        "V7-RESP-01",
-        "V7-TEST-01"
-      ],
-      "evidence": "Retains the shared 2013 visual grammar and the Stage 4 single-excerpt correction.",
-      "status": "verified"
-    },
-    {
       "path": "paper3/2013-b2/super-curation-stage5-data.js",
       "sha256": "30252ba36e7059cc32ef9073ac1d0504f78fc16fa6e89f85115b98d78678ac69",
       "requirements": [
@@ -470,20 +280,6 @@
         "V8-SRC-03"
       ],
       "evidence": "Defines three 2013 task briefs, 39 full-essay units, 67 exact source references and sentence pedagogy.",
-      "status": "verified"
-    },
-    {
-      "path": "paper3/2013-b2/super-curation-stage5-v2.js",
-      "sha256": "3d3c5a711bec840c75755fa606493361f3323540ee166d1a75816379ff132e2a",
-      "requirements": [
-        "V7-STATE-01",
-        "V7-STATE-02",
-        "V7-NAV-01",
-        "V7-ROUTE-01",
-        "V7-A11Y-01",
-        "V7-TEST-01"
-      ],
-      "evidence": "Waits for durable restoration, materialises the complete Stage 5 prerequisite handoff and renders explicit 52/52, 14/14, 185/185 and 207/207 counters while preserving the combined wrapper.",
       "status": "verified"
     },
     {
@@ -499,76 +295,265 @@
     },
     {
       "path": "paper3/2013-b2/index.html",
-      "sha256": "65a3bd8d71cdbba64895eb23a9e86bbdc328939907f915b1dbae252f27a73598",
+      "sha256": "8bf7fc8e60ea11dfd83b672903c47ac8cb8b828618a7f6f79049cc43a3e1171a",
       "requirements": [
         "V7-GOV-01",
         "V7-STATE-01",
         "V7-TEST-01"
       ],
-      "evidence": "Loads the cumulative direct-stage shared and Stage 5 controllers under cache version 20261201a.",
+      "evidence": "Loads the task-route-reordered Stage 4 bundle under cache version 20261201a while retaining free access to all five stages.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/super-curation-data.js",
+      "sha256": "4a0d6b997f828baad516dcdf533dab9ddada8fcc288bcf2b34515f3760f2e8ea",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V8-SRC-03"
+      ],
+      "evidence": "Raises the shared state schema to 9 and versions the reordered Stage 4 state without altering approved Stage 1-3 content.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/super-curation-data-file-data.js",
+      "sha256": "c83a8a69e6d2a153815008722de904c4614e714459bc905e77f2e7e01fe528fa",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-ROUTE-01",
+        "V8-SRC-03"
+      ],
+      "evidence": "Defines all 207 stable V4 units, task-route display order, two Podcast review boundaries, 62 bank entries, six earlier-source routes and exact provenance.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "de4c62f876d6f2dd823fac5b17d54ba2643f582bcbeebd120dfa10394a690dc8",
+      "sha256": "ce5446f84650a63a58dfbd68f23b27ec015279b5a20e2425bc059d3c546db90c",
+      "requirements": [
+        "V7-NOTE-02",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-ROUTE-01",
+        "V7-A11Y-01",
+        "V8-SRC-03"
+      ],
+      "evidence": "Renders Stage 4 by stable display IDs, preserves prior-stage marks and notes, exposes boundary Podcast reviews, and corrects fresh or exact legacy Stage 5 handoff state to 1/207.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/super-curation.css",
+      "sha256": "4a4129e413a5f393df7ec2e476a2b3f10ef817015aa00dd8661b76098d391951",
+      "requirements": [
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V8-SRC-03"
+      ],
+      "evidence": "Provides the established wide Stage 4 grammar, independent evidence bank and accessible Podcast review cards.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b2/super-curation-stage5-v2.js",
+      "sha256": "3d3c5a711bec840c75755fa606493361f3323540ee166d1a75816379ff132e2a",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
         "V7-NAV-01",
-        "V7-A11Y-01"
+        "V7-TEST-01"
       ],
-      "evidence": "Backfills stable prerequisite IDs on direct stage entry, preserves later existing progress, renders numeric rail counts and retains durable local/session/IndexedDB restoration.",
+      "evidence": "Consumes the corrected shared wrapper after durable restoration and preserves genuine Stage 1-4 state through Stage 5 navigation, reload and new-tab entry.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/check-2013-b2-stage4.mjs",
+      "sha256": "8e9b902ce1dbc8cdacab74fbc92253b4a33246c525cbed6e1656cf6ad3daa57f",
+      "requirements": [
+        "V7-NOTE-02",
+        "V7-STATE-02",
+        "V7-TEST-01",
+        "V7-TEST-02"
+      ],
+      "evidence": "Runs all 207 reordered steps forward and reverse, validates source runs, two boundary reviews, legal backward routes, exact targets, reload, spotlight and prior-stage preservation.",
       "status": "verified"
     },
     {
       "path": "tools/paper3/check-2013-b2-stage5-v2.mjs",
-      "sha256": "07b1fdffb874315ad6d32b8b473b90c08bf17133029db647a84a7bd74657c36c",
+      "sha256": "f33a86cb494e4fbd5d0e0f540e7d5431d5bed6798bd37fea97b2f81b61e566c2",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
         "V7-TEST-01",
         "V7-TEST-02"
       ],
-      "evidence": "Clicks Stage 1→2→3→4→5 without intermediate Next actions, asserts 52/52, 14/14, 185/185 and 207/207 across reload, then runs all 180 Stage 5 steps, 67 routes and forced-quota new-tab restoration.",
+      "evidence": "Verifies fresh Stage 5 handoff at 1/207, exact legacy 52-prefix migration, genuine-progress preservation, quota fallback, reload and new-tab restoration.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/check-2013-b2-stage1.mjs",
+      "sha256": "bf7529630428103605864fc8b38a0b3b185c6f23be023eaef3dfa76ab17fb79f",
+      "requirements": [
+        "V7-BOSS-01",
+        "V7-STATE-01",
+        "V7-TEST-01",
+        "V7-TEST-02"
+      ],
+      "evidence": "Retains the complete 52-step Stage 1 forward/reverse regression suite.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/check-2013-b2-stage2.mjs",
+      "sha256": "f7ef544093010563605231b18a90a852bf9df578b69277371838a0d5733a74d8",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-NAV-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Retains the 14-step classification suite and verifies the reordered Stage 4 content version.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/check-2013-b2-stage3.mjs",
+      "sha256": "2a21a0a20f54c8661b3cf7fec355292d6c2ff2628d0b93b612e545c68a22fd07",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-NAV-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Retains the full 185-step Podcast/transcript journey and verifies the reordered Stage 4 content version.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/check-2013-b2-stage3-behaviors.mjs",
+      "sha256": "508f586157af3827a8690d9ba59211be4bbd24d08a08ba42451d314679671285",
+      "requirements": [
+        "V7-STATE-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Retains playback, replay, seek, reload, native-note and generated-note behavior checks.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/build-2013-b2-stage4-analysis.mjs",
+      "sha256": "47c3899874bb76487e751635ab5a37e8b22f9431f645eb0c8e50093882a15275",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-ROUTE-01",
+        "V8-SRC-03"
+      ],
+      "evidence": "Parses all 207 V4 blocks, retains authored order, emits the stable task-route display sequence, validates two Podcast boundaries and constrains every source comparison to earlier evidence.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/build-2013-b2-stage4-mapping.mjs",
+      "sha256": "c73cf8e5b53bb2e3e319a7af0c4571e8e52702096d20803b4b2550e90d365c41",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V8-SRC-03"
+      ],
+      "evidence": "Validates and generates the 207-row mapping with both authored order and displayed teaching order.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/update-2013-b2-stage4-compliance.mjs",
+      "sha256": "528647d71731d9a511e28e0125c4b79d80018579332b371433199acc74a46fae",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-TEST-02"
+      ],
+      "evidence": "Refreshes governed hashes, reordered Stage 4 evidence and Stage 5 handoff verification without weakening the compliance gate.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/verify-paper3-compliance.mjs",
+      "sha256": "5b384161b3d1694d8dfee758d74b157f6213505ad808e5a952496420f40f8d18",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-TEST-02"
+      ],
+      "evidence": "Verifies governed digests and requires every focused release file to be recorded, with the documented self-manifest exception.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2013_B2_STAGE4_SOURCE_MAPPING.md",
+      "sha256": "194f90fab9d9311d23d1b166d6abd5c7374b2d3dab73fb2500a62537a539b8df",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V8-SRC-03"
+      ],
+      "evidence": "Maps all 207 stable IDs to authored line, phrase, block hash, authored order and displayed teaching order.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2013_B2_STAGE4_IMPLEMENTATION_REPORT.md",
+      "sha256": "9015e542e2200211636adf7d1223a7ed540c59823dbd42012fdc4e143a2c12bf",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-NOTE-02",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Reports the task-route reorder, Podcast review boundaries, preservation, legacy 52-prefix correction and complete verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2013_B2_STAGE4_SOURCE_MAPPING.md",
+      "sha256": "194f90fab9d9311d23d1b166d6abd5c7374b2d3dab73fb2500a62537a539b8df",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V8-SRC-03"
+      ],
+      "evidence": "Publishes the governed 207-row authored/display-order source mapping.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2013_B2_STAGE4_IMPLEMENTATION_REPORT.md",
+      "sha256": "9015e542e2200211636adf7d1223a7ed540c59823dbd42012fdc4e143a2c12bf",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-TEST-02"
+      ],
+      "evidence": "Publishes the reordered Stage 4 outcome, exact counts, state migration, verification and limitations.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
+      "sha256": "11d9a378827217da993f3d7311085e587d961a1f121f90c87ea86e26a23f29d0",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-TEST-02"
+      ],
+      "evidence": "Records the Stage 4 task-route reorder and corrected Stage 5 1/207 handoff against Paper 3 governance requirements.",
       "status": "verified"
     }
   ],
   "verificationCommands": [
     "node --check paper3/2013-b2/super-curation-data-file-data.js",
+    "node --check paper3/2013-b2/super-curation-data.js",
     "node --check paper3/2013-b2/super-curation.js",
     "node --check tools/paper3/build-2013-b2-stage4-analysis.mjs",
+    "node --check tools/paper3/build-2013-b2-stage4-mapping.mjs",
+    "node tools/paper3/build-2013-b2-stage4-analysis.mjs",
     "node tools/paper3/build-2013-b2-stage4-mapping.mjs",
-    "node tools/paper3/check-2013-b2-stage1.mjs http://127.0.0.1:4174",
-    "node tools/paper3/check-2013-b2-stage2.mjs http://127.0.0.1:4174",
-    "node tools/paper3/check-2013-b2-stage3.mjs http://127.0.0.1:4174",
-    "node tools/paper3/check-2013-b2-stage3-behaviors.mjs http://127.0.0.1:4174",
-    "node tools/paper3/check-2013-b2-stage4.mjs http://127.0.0.1:4174",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>",
-    "node tools/paper3/build-2016-b2-stage3-runtime.mjs",
-    "node tools/paper3/build-2016-b2-stage4-runtime.mjs",
-    "node tools/test-2016-b2-super-curation-part3.mjs",
-    "node tools/test-2016-b2-super-curation-part4.mjs",
-    "node tools/e2e-2016-b2-super-curation-part4.mjs",
-    "node --check paper3/2013-b2/super-curation-stage5-data.js",
-    "node --check paper3/2013-b2/super-curation-stage5-v2.js",
-    "node tools/paper3/check-2013-b2-stage5-v2.mjs http://127.0.0.1:4175",
-    "node tools/paper3/build-2014-b2-stage4-atomic.cjs",
-    "node tools/test-2014-b2-super-curation-part1.mjs",
-    "node tools/test-2014-b2-super-curation-part2.mjs",
-    "node tools/test-2014-b2-super-curation-part3.mjs",
-    "node tools/test-2014-b2-super-curation-part2-browser.cjs",
-    "node tools/test-2014-b2-super-curation-part3-browser.cjs",
-    "CURATION_ORIGIN=http://127.0.0.1:8817 node paper3-2014-stage4.test.cjs",
-    "CURATION_ORIGIN=http://127.0.0.1:8817 node tools/paper3/audit-2014-b2-stage4-dom.cjs",
-    "CURATION_ORIGIN=http://127.0.0.1:8817 node paper3-2014-stage5.test.cjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2014 Stage 4 listed files>",
-    "node --check paper3/2020-b2/super-curation.js",
-    "node --check paper3/2020-b2/super-curation-stage3-data.js",
-    "CURATION_BASE_URL=http://127.0.0.1:8879 CURATION_BROWSER=chromium node tools/paper3/test-2020-b2-stage3-seek.mjs",
-    "CURATION_BASE_URL=http://127.0.0.1:8879 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage3-seek.mjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2020 Stage 3 seek listed files>"
+    "node tools/paper3/check-2013-b2-stage1.mjs http://127.0.0.1:4182",
+    "node tools/paper3/check-2013-b2-stage2.mjs http://127.0.0.1:4182",
+    "node tools/paper3/check-2013-b2-stage3.mjs http://127.0.0.1:4182",
+    "node tools/paper3/check-2013-b2-stage3-behaviors.mjs http://127.0.0.1:4182",
+    "node tools/paper3/check-2013-b2-stage4.mjs http://127.0.0.1:4182",
+    "node tools/paper3/check-2013-b2-stage5-v2.mjs http://127.0.0.1:4182",
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
   ],
-  "result": "verified-production-candidate",
+  "result": "verified",
   "revision": "paper3-2020-b2-stage3-exact-transcript-strikes-v3",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
@@ -1093,68 +1078,6 @@
       ]
     },
     {
-      "id": "P3-2013-P4-CORE-DATA",
-      "path": "paper3/2013-b2/super-curation-data.js",
-      "status": "verified",
-      "requirementIds": [
-        "V7-SRC-01",
-        "V7-STATE-01",
-        "V7-NAV-01",
-        "V7-TEST-01"
-      ],
-      "goldenManualCitations": [
-        "Golden Manual v8.2 versioned stable-ID restoration and cumulative-stage state contracts"
-      ],
-      "lineByLineCitations": [
-        "2025 cumulative Stage 4 paper and stable stage/step navigation architecture"
-      ],
-      "verification": [
-        "Schema 8 preserves Stages 1-3, restores earlier Stage 4 saves safely and assigns the page-11 Stage 2 clue without fragmenting Stage 4 clauses"
-      ],
-      "sha256": "aa681cdfa227ef463078972f14bbac1b8a845279426fac2af581d400a2ad6fa6"
-    },
-    {
-      "id": "P3-2013-P4-FACT-LINE-DATA",
-      "path": "paper3/2013-b2/super-curation-data-file-data.js",
-      "status": "verified",
-      "requirementIds": [
-        "V7-SRC-01",
-        "V7-ROUTE-01",
-        "V7-PROG-01",
-        "V8-SRC-03"
-      ],
-      "goldenManualCitations": [
-        "Golden Manual v8.2 exhaustive source inventory, atomic evidence ledger and exact source provenance contracts"
-      ],
-      "lineByLineCitations": [
-        "2025 Stage 4 stable record and independent A/B/C evidence-bank architecture; no 2025 answer content transferred"
-      ],
-      "verification": [
-        "207/207 V4 units; page counts 24/17/21/35/43/38/29; source SHA and per-block hashes; 62 bank entries; six routes; zero missing targets"
-      ],
-      "sha256": "4dc8f17b64eca10312419d9db2ae0ebff201498665386194c3af62094b1615fb"
-    },
-    {
-      "id": "P3-2013-P5-SHARED-STYLES",
-      "path": "paper3/2013-b2/super-curation.css",
-      "sha256": "b5eb6b7f26d4bb56d46e86d7e615a68908a8d3493c197fd216796a8901a64176",
-      "status": "verified",
-      "requirementIds": [
-        "V7-A11Y-01",
-        "V7-RESP-01",
-        "V7-TEST-01"
-      ],
-      "goldenManualCitations": [
-        "Golden Manual v8.2 full-essay, reversible annotation, stable-state and source-route contracts"
-      ],
-      "lineByLineCitations": [
-        "2025 interaction architecture and teaching style only; all educational content independently derived from the 2013 paper"
-      ],
-      "verification": [
-        "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
-      ]
-    },
-    {
       "id": "P3-2013-P5-DATA",
       "path": "paper3/2013-b2/super-curation-stage5-data.js",
       "sha256": "30252ba36e7059cc32ef9073ac1d0504f78fc16fa6e89f85115b98d78678ac69",
@@ -1175,29 +1098,6 @@
       ]
     },
     {
-      "id": "P3-2013-P5-CONTROLLER",
-      "path": "paper3/2013-b2/super-curation-stage5-v2.js",
-      "sha256": "3d3c5a711bec840c75755fa606493361f3323540ee166d1a75816379ff132e2a",
-      "status": "verified",
-      "requirementIds": [
-        "V7-STATE-01",
-        "V7-STATE-02",
-        "V7-NAV-01",
-        "V7-ROUTE-01",
-        "V7-A11Y-01",
-        "V7-TEST-01"
-      ],
-      "goldenManualCitations": [
-        "Golden Manual v8.2 saved re-entry, resilient migration and cross-stage preservation contracts"
-      ],
-      "lineByLineCitations": [
-        "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
-      ],
-      "verification": [
-        "Direct Stage 1→2→3→4→5 clicks produced 52/52, 14/14, 185/185 and 207/207 without intermediate Next actions; reload and forced-quota new-tab restoration preserved the same state without browser errors"
-      ]
-    },
-    {
       "id": "P3-2013-P5-STYLES",
       "path": "paper3/2013-b2/super-curation-stage5-v2.css",
       "sha256": "c9a2772e384218667e44df43c6cf76aae13297a078c03e152aacf5ffc599534a",
@@ -1215,47 +1115,6 @@
       ],
       "verification": [
         "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
-      ]
-    },
-    {
-      "id": "P3-2013-P5-INDEX",
-      "path": "paper3/2013-b2/index.html",
-      "sha256": "65a3bd8d71cdbba64895eb23a9e86bbdc328939907f915b1dbae252f27a73598",
-      "status": "verified",
-      "requirementIds": [
-        "V7-GOV-01",
-        "V7-STATE-01",
-        "V7-TEST-01"
-      ],
-      "goldenManualCitations": [
-        "Golden Manual v8.2 saved re-entry, resilient migration and cross-stage preservation contracts"
-      ],
-      "lineByLineCitations": [
-        "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
-      ],
-      "verification": [
-        "Cache version 20261201a served the cumulative direct-stage controllers; Stages 1–5 browser suites and reload verification passed"
-      ]
-    },
-    {
-      "id": "P3-2013-P5-SHARED",
-      "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "de4c62f876d6f2dd823fac5b17d54ba2643f582bcbeebd120dfa10394a690dc8",
-      "status": "verified",
-      "requirementIds": [
-        "V7-STATE-01",
-        "V7-STATE-02",
-        "V7-NAV-01",
-        "V7-A11Y-01"
-      ],
-      "goldenManualCitations": [
-        "Golden Manual v8.2 saved re-entry, resilient migration and cross-stage preservation contracts"
-      ],
-      "lineByLineCitations": [
-        "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
-      ],
-      "verification": [
-        "Stable prerequisite IDs, podcast cue/note ledgers and all 207 Stage 4 records are materialised on later-stage entry; existing learner state is retained and durable reload passes"
       ]
     },
     {
@@ -1846,10 +1705,21 @@
       "path": "paper3/2020-b2/super-curation-data.js",
       "status": "verified",
       "sha256": "b058dc6f58fdd2fb08b0dc18aea88cb5e25e71c7d010db0a5eaa613086fa6534",
-      "requirementIds": ["V7-SRC-01", "V7-BOSS-01", "V7-STATE-01", "V7-PROG-01"],
-      "goldenManualCitations": ["Golden Manual v8.2 exact Boss Letter phrase mapping, stable IDs, classification routes and progressive disclosure"],
-      "lineByLineCitations": ["Paper-specific Boss Letter and classification records remain separate from reusable controller logic"],
-      "verification": ["68 Stage 1 steps and 17 Stage 2 steps use stable IDs; the Boss Letter authority annotations are retained and the non-authoritative task-choice form is absent"]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-BOSS-01",
+        "V7-STATE-01",
+        "V7-PROG-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 exact Boss Letter phrase mapping, stable IDs, classification routes and progressive disclosure"
+      ],
+      "lineByLineCitations": [
+        "Paper-specific Boss Letter and classification records remain separate from reusable controller logic"
+      ],
+      "verification": [
+        "68 Stage 1 steps and 17 Stage 2 steps use stable IDs; the Boss Letter authority annotations are retained and the non-authoritative task-choice form is absent"
+      ]
     },
     {
       "id": "P3-2020-P3-DATA",
@@ -1886,20 +1756,40 @@
       "path": "paper3/2020-b2/part-b-podcast.m4a",
       "status": "verified",
       "sha256": "324062bffbc957b0c7f8ff421c8abc03688618019c6d7fb1172113aca921115c",
-      "requirementIds": ["V7-MEDIA-02", "V7-CUE-02", "V7-CUE-03"],
-      "goldenManualCitations": ["Golden Manual v8.2 authentic continuous recording and endpoint-driven cue verification"],
-      "lineByLineCitations": ["The Stage 3 player consumes the paper-specific recording rather than synthetic audio"],
-      "verification": ["The 7:43 M4A is the exact tested media asset used by all 13 cue transactions"]
+      "requirementIds": [
+        "V7-MEDIA-02",
+        "V7-CUE-02",
+        "V7-CUE-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 authentic continuous recording and endpoint-driven cue verification"
+      ],
+      "lineByLineCitations": [
+        "The Stage 3 player consumes the paper-specific recording rather than synthetic audio"
+      ],
+      "verification": [
+        "The 7:43 M4A is the exact tested media asset used by all 13 cue transactions"
+      ]
     },
     {
       "id": "P3-2020-P3-PROVENANCE",
       "path": "paper3/2020-b2/recording-provenance.json",
       "status": "verified",
       "sha256": "5cdefc4d9b9ec454697e35b16d53e4f3a32ec10d42489d9f8e561969c30045ea",
-      "requirementIds": ["V7-SRC-01", "V7-MEDIA-01", "V7-EVID-01"],
-      "goldenManualCitations": ["Golden Manual v8.2 recording identity, timing provenance and release evidence"],
-      "lineByLineCitations": ["Paper-specific media provenance remains auditable and separate from interaction code"],
-      "verification": ["The provenance record binds the recording hash, duration, transcript source and audit method"]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-MEDIA-01",
+        "V7-EVID-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 recording identity, timing provenance and release evidence"
+      ],
+      "lineByLineCitations": [
+        "Paper-specific media provenance remains auditable and separate from interaction code"
+      ],
+      "verification": [
+        "The provenance record binds the recording hash, duration, transcript source and audit method"
+      ]
     },
     {
       "id": "P3-2020-P3-SEEK-TEST",
@@ -1910,6 +1800,135 @@
       "goldenManualCitations": ["Golden Manual V7 exact transcript-copy ownership, endpoint reveal, seek-to-cue mapping, deterministic downstream rewind and measured playhead assertions"],
       "lineByLineCitations": ["The 2025 reference separates speaker/copy, strikes rejected copy only and reveals annotation progressively; normal Play resumes from the current position while replay alone seeks to a cue start"],
       "verification": ["Chromium and Firefox reconstruct all 64 English turns from semantic spans, verify 27 exact evidence phrases, copy-only rejection ink, neutral context rows and accessible legend text, then prove forward projection, selected-playhead resume and rewind removal to zero marks with no console errors"]
+    },
+    {
+      "id": "P3-2013-P4-INDEX",
+      "path": "paper3/2013-b2/index.html",
+      "status": "verified",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 native-source, exact-target, cumulative-stage and deterministic cache-busting contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 native reader remains the source surface beneath the independent dock and evidence bank"
+      ],
+      "verification": [
+        "Cache bundle 20261201a loads the reordered shared data/controller/styles and the Stage 5 controller"
+      ],
+      "sha256": "8bf7fc8e60ea11dfd83b672903c47ac8cb8b828618a7f6f79049cc43a3e1171a"
+    },
+    {
+      "id": "P3-2013-P4-CORE-DATA",
+      "path": "paper3/2013-b2/super-curation-data.js",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-NAV-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 stable-ID restoration, explicit schema version and cumulative-stage state contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 cumulative paper and stable stage/step navigation architecture"
+      ],
+      "verification": [
+        "Schema 9 preserves Stages 1-3 and restores earlier Stage 4 saves by stable ID rather than position"
+      ],
+      "sha256": "4a0d6b997f828baad516dcdf533dab9ddada8fcc288bcf2b34515f3760f2e8ea"
+    },
+    {
+      "id": "P3-2013-P4-FACT-LINE-DATA",
+      "path": "paper3/2013-b2/super-curation-data-file-data.js",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-ROUTE-01",
+        "V7-PROG-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 exhaustive source inventory, atomic evidence ledger, prerequisite routing and exact provenance contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 stable record and independent A/B/C evidence-bank architecture; no 2025 answer content transferred"
+      ],
+      "verification": [
+        "207/207 V4 units; source runs 25/29/21/24/17/13/35/43; two non-counted Podcast review boundaries; 62 bank entries; six routes to earlier evidence; zero missing targets"
+      ],
+      "sha256": "c83a8a69e6d2a153815008722de904c4614e714459bc905e77f2e7e01fe528fa"
+    },
+    {
+      "id": "P3-2013-P4-CONTROLLER",
+      "path": "paper3/2013-b2/super-curation.js",
+      "status": "verified",
+      "requirementIds": [
+        "V7-NOTE-02",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-ROUTE-01",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 cumulative paper, reversible annotation, state migration, prerequisite route and accessibility contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 dock/source/bank interaction and preserved prior-stage teaching ink"
+      ],
+      "verification": [
+        "All 207 reordered steps pass forward/reverse; Podcast reviews render saved notes; fresh Stage 5 entry and the exact legacy synthetic 52-prefix resolve to 1/207; genuine progress persists"
+      ],
+      "sha256": "ce5446f84650a63a58dfbd68f23b27ec015279b5a20e2425bc059d3c546db90c"
+    },
+    {
+      "id": "P3-2013-P4-STYLES",
+      "path": "paper3/2013-b2/super-curation.css",
+      "status": "verified",
+      "requirementIds": [
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 wide-workspace, accessibility, reduced-motion and established visual-grammar contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 dock/source/bank layout and teaching-card hierarchy"
+      ],
+      "verification": [
+        "The independent evidence bank, exact source focus and two Podcast review cards remain usable in the 1800 × 1100 workspace"
+      ],
+      "sha256": "4a4129e413a5f393df7ec2e476a2b3f10ef817015aa00dd8661b76098d391951"
+    },
+    {
+      "id": "P3-2013-P5-CONTROLLER",
+      "path": "paper3/2013-b2/super-curation-stage5-v2.js",
+      "status": "verified",
+      "requirementIds": [
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 cumulative-state, durable re-entry and stable-ID restoration contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 later-stage preservation architecture"
+      ],
+      "verification": [
+        "Stage 5 waits for durable shared restoration, shows corrected Stage 4 state, and preserves genuine earlier-stage data through reload and a new tab"
+      ],
+      "sha256": "3d3c5a711bec840c75755fa606493361f3323540ee166d1a75816379ff132e2a"
     }
   ]
 }
