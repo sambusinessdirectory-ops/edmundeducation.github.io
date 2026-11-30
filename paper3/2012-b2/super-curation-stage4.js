@@ -294,7 +294,9 @@
         .filter(([id,value]) => stepById.has(id) && typeof value === 'string')
         .map(([id,value]) => [id,value.slice(0,4000)]));
     }
-    next.dataSpotlight = raw.dataSpotlight !== false;
+    next.dataSpotlight = typeof raw.spotlight === 'boolean'
+      ? raw.spotlight
+      : raw.dataSpotlight !== false;
     next.dataChinese = raw.dataChinese !== false;
     next.dataStageComplete = raw.dataStageComplete === true && steps.every(step => next.dataCompletedIds.includes(step.id));
     next.dataProvisionalClassifications = raw.dataProvisionalClassifications && typeof raw.dataProvisionalClassifications === 'object'
@@ -669,7 +671,7 @@
   $('#p4-bookmark').addEventListener('click',() => { const id=current().id; state.dataBookmarks=state.dataBookmarks.includes(id)?state.dataBookmarks.filter(value=>value!==id):[...state.dataBookmarks,id]; render(false); });
   $('#p4-help').addEventListener('click',() => { const id=current().id; state.dataHelpOpenIds=state.dataHelpOpenIds.includes(id)?state.dataHelpOpenIds.filter(value=>value!==id):[...state.dataHelpOpenIds,id]; render(false); });
   $('#p4-save-help').addEventListener('click',() => { state.dataHelpDrafts[current().id]=$('#p4-help-question').value.slice(0,4000); persist('問題草稿已儲存。'); $('#p4-help-status').textContent='已儲存於此瀏覽器。'; });
-  $('#p4-spotlight').addEventListener('change',event => { state.dataSpotlight=event.target.checked; spotlight(); persist(); });
+  $('#p4-spotlight').addEventListener('change',event => { partOne.setSpotlight(event.target.checked); persist(); });
   $('#p4-chinese').addEventListener('change',event => { state.dataChinese=event.target.checked; const native=$('#toggle-zh'); if (native) { native.checked=state.dataChinese; native.dispatchEvent(new Event('change',{bubbles:true})); } persist(); });
   $('#p4-return-bank').addEventListener('click',() => { const step=stepById.get(state.dataBankReturnStepId); state.dataBankReturnStepId=null; if (step) setCurrent(step.index); else render(false); });
   $$('.p4-bank-filters button',bank).forEach(button => button.addEventListener('click',() => { state.dataBankFilter=button.dataset.filter; renderBank(); persist(); }));
@@ -693,6 +695,12 @@
   });
   window.addEventListener('scroll',() => { spotlight(); updateRoute(); },{passive:true});
   window.addEventListener('resize',() => { spotlight(); updateRoute(); });
+  window.addEventListener('super-curation:spotlight-change',event => {
+    state.dataSpotlight=event.detail?.enabled!==false;
+    const control=$('#p4-spotlight');
+    if (control) control.checked=state.dataSpotlight;
+    spotlight();
+  });
   window.addEventListener('pagehide',() => persist());
 
   window.EDMUND_2012_B2_STAGE4_DEBUG = Object.freeze({
@@ -708,9 +716,15 @@
     enter,hide:() => setOpen(false),projectProgress,next:completeCurrent,
     prev:() => current().index===0?returnToPartThree():setCurrent(current().index-1),
     goById:id => { const step=stepById.get(id); if (step) setCurrent(step.index); },
-    setSpotlight:value => { state.dataSpotlight=value!==false; render(false); },
+    setSpotlight:value => { partOne.setSpotlight(value!==false); persist(); },
     setChinese:value => { state.dataChinese=value!==false; render(false); },
-    reset:() => { state=blankState(); state.dataCurrentStepId=steps[0].id; render(true); }
+    reset:() => {
+      const spotlightPreference=state.dataSpotlight;
+      state=blankState();
+      state.dataSpotlight=spotlightPreference;
+      state.dataCurrentStepId=steps[0].id;
+      render(true);
+    }
   });
 
   // Every implemented stage remains freely selectable; completion is shown as
@@ -729,7 +743,7 @@
   function loadStageFiveController() {
     if (document.querySelector('[data-curation-stage="5-controller"]')) return;
     const controller=document.createElement('script');
-    controller.src='super-curation-stage5.js?v=2012b2p5v19';
+    controller.src='super-curation-stage5.js?v=2012b2p5v20';
     controller.dataset.curationStage='5-controller';
     document.head.append(controller);
   }
