@@ -1,0 +1,30 @@
+{
+  "sourceFilename": "2024 Just Podcast.mp4",
+  "sourceType": "User-supplied clean podcast video; local source path intentionally omitted from the public provenance record",
+  "sourceSha256": "40d071456e73756b80b95e5ddd12c3ffe1560a29d731b646355b83200f474bb9",
+  "sourceDurationSeconds": 501.975011,
+  "sourceFormat": "MP4 with AAC audio, 44.1 kHz stereo, 127,998 bps; source size 11,943,969 bytes",
+  "alignment": {
+    "method": "Decoded both the prior verified meeting cut and the clean MP4 to mono amplitude envelopes, then cross-correlated five 60-second regions spanning the meeting.",
+    "cleanSourceMinusVerifiedTimelineSeconds": -0.42,
+    "outputAlignmentPadSeconds": 0.42,
+    "regionalCorrelationRange": "0.990–0.992",
+    "drift": "No measurable drift: every tested region from 45 seconds through 470 seconds resolved to the same -0.420-second offset."
+  },
+  "meetingCutDurationSeconds": 495.879,
+  "output": "part-b-meeting.m4a",
+  "outputSha256": "30437846bf80b6b8c18c923cb8b47dd688ea75505753ddc5d177f22fc48d7378",
+  "outputFormat": "AAC, approximately 162 kbps, 44.1 kHz stereo; 10,195,715 bytes",
+  "processing": "Used ffmpeg to extract the clean AAC track, prepend a 0.420-second alignment pad, trim at 495.879 seconds, and encode at 160 kbps AAC stereo. The output begins on the established cue timeline and ends after the speakers' goodbye; no generated speech, denoising, time-stretching or content edits were applied.",
+  "originalTimingReference": {
+    "sourceFilename": "2024-DSE-ENG-LANG-3-Recording_compressed.mp3",
+    "sourceDownloadPage": "https://www.kongpaper.com/blog/1bc1b483-a1ff-491b-82d6-34cc05bf14f1",
+    "sourceDownloadEndpoint": "https://api.thinkthinksyn.com/kongpaper/user/blog/media/45a49dcb-d94c-416f-b0a9-758d4b68ec0e/download",
+    "sourceSha256": "1804f1a7e496f5e91878bf5e003e03a10422ee90686bee05691e41d47a745820",
+    "sourceDurationSeconds": 3458.40325,
+    "meetingCutStartSeconds": 2934.99175
+  },
+  "timingCheck": "The clean source was aligned to the already verified actual-audio cue timeline rather than retiming from transcript text. All cue endpoints therefore remain unchanged. Local faster-whisper base.en word timing and manual playback established the original timeline; speaker labels and exact copy follow the 2024 tapescript, with t14 attributed to David because the line addresses Shane and continues David's turn.",
+  "transcriptSource": "https://dsetreasure.com/dse-eng-transcript/",
+  "chineseTranscript": "A professional, contextually reviewed Traditional Chinese translation was authored line by line for this teaching interface. It is clearly treated as an interface translation and is not represented as an official supplied transcript."
+}

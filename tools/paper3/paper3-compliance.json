@@ -554,7 +554,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2020-b2-stage3-exact-transcript-strikes-v3",
+  "revision": "paper3-2024-b2-complete-production-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -581,10 +581,435 @@
       "id": "P3-2025-ACTUAL-SOURCE",
       "path": "paper3/2025-b2/index.html",
       "status": "available",
-      "note": "Actual 2025 source inspected as an unchanged product reference."
+      "note": "Actual 2025 implementation entry point inspected and left unchanged."
+    },
+    {
+      "id": "P3-2025-STAGE3-SOURCE",
+      "path": "paper3/2025-b2/super-curation.js",
+      "status": "available",
+      "note": "Actual Stage 3 player, cue, transcript, state and navigation patterns inspected and left unchanged."
+    },
+    {
+      "id": "P3-2025-LISTENING-SOURCE",
+      "path": "paper3/2025-b2/listening-notes.js",
+      "status": "available",
+      "note": "Actual 2025 listening-note behavior inspected only as an interaction reference."
+    },
+    {
+      "id": "P3-2025-RECORDING-PROVENANCE",
+      "path": "paper3/2025-b2/recording-provenance.json",
+      "status": "available",
+      "note": "Actual 2025 provenance schema inspected; no recording content copied."
     }
   ],
   "implementationEvidence": [
+    {
+      "id": "P3-2024-P3-INDEX",
+      "path": "paper3/2024-b2/index.html",
+      "status": "verified",
+      "sha256": "15bc5c090dc5e175003767f045b8475bd2845ee900b182dd5b0539d5ce7b1bc4",
+      "requirementIds": [
+        "V7-BOOT-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 source fidelity, exact native source targets and ordered stage boot"
+      ],
+      "lineByLineCitations": [
+        "Retain native Data File pages and stable source anchors before mounting the curation controller"
+      ],
+      "verification": [
+        "DF11 contains exact handbook and biography text, the contents table has three columns, Stage 1–5 data load before the controller, the Stage 4 v4 data/controller cache keys and Stage 5 cache key are current, and the dead study-support import that produced a local 404 is removed"
+      ]
+    },
+    {
+      "id": "P3-2024-READER-RUNTIME",
+      "path": "paper3/2024-b2/reader.js",
+      "status": "verified",
+      "sha256": "83bb98ae8bbada790de51fdb8393dc9808455c5e03e86db89eef18cbf49d622d",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 deterministic state migration and source-faithful native page count"
+      ],
+      "lineByLineCitations": [
+        "Persist reader state separately and map restored progress by stable native page identity"
+      ],
+      "verification": [
+        "Reader now counts 17 pages and migrates v1 read markers so former marking pages retain their checked state after DF11 insertion"
+      ]
+    },
+    {
+      "id": "P3-2024-READER-STYLES",
+      "path": "paper3/2024-b2/reader.css",
+      "status": "verified",
+      "sha256": "262c3435dbd7b0bd2818f9a492c6f7c6a209fe59fe782eebe44608a4450acb02",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 readable native source layout and responsive source fidelity"
+      ],
+      "lineByLineCitations": [
+        "Keep source copy selectable, visually grouped and readable independently of curation overlays"
+      ],
+      "verification": [
+        "Handbook and biography use distinct source-faithful bordered layouts and remain readable at desktop and responsive widths"
+      ]
+    },
+    {
+      "id": "P3-2024-DF11-SCAN",
+      "path": "paper3/2024-b2/assets/source-df11.webp",
+      "status": "verified",
+      "sha256": "d0f81dbe77ad24326bb37a41450402078585bd463b01aee3a5ddc3cd28ac8315",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-EVID-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 explicit source provenance and retained visual verification evidence"
+      ],
+      "lineByLineCitations": [
+        "Native reconstruction retains access to the source scan for layout and wording comparison"
+      ],
+      "verification": [
+        "Rendered source asset matches the supplied one-page DF11 PDF and is exposed through the page's scan-verification control"
+      ]
+    },
+    {
+      "id": "P3-2024-P1-DATA",
+      "path": "paper3/2024-b2/super-curation-stage1-data.js",
+      "status": "verified",
+      "sha256": "5a0841c472d6a78eb5594fe1e092534a62097232b2d772d3710bc647a08041a2",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-PROG-01",
+        "V7-NAV-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 Stage 1 task-contract extraction, exact source phrases, source routes and explicit stage boundary"
+      ],
+      "lineByLineCitations": [
+        "Stable step IDs, authored explanations, task-colour semantics and source-route interleaving"
+      ],
+      "verification": [
+        "40 unique Stage 1 steps, six source routes and square stamps pass; the handbook route now lands on the restored native DF11 section without a missing-source warning"
+      ]
+    },
+    {
+      "id": "P3-2024-P2-DATA",
+      "path": "paper3/2024-b2/super-curation-stage2-data.js",
+      "status": "verified",
+      "sha256": "ece42b0a284ad4f0bbb19cd7df2b38c419619aeea063e5ac431424d5ed5cc45f",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-CLASS-01",
+        "V7-PROG-01",
+        "V7-NAV-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 authored source categorization, later revision, stable IDs and source-status correction"
+      ],
+      "lineByLineCitations": [
+        "Paper-specific category records, progressive authored reveals and short Traditional Chinese guidance"
+      ],
+      "verification": [
+        "17 unique document/topic records retain stable IDs; both DF11 records are available and target their native sections; free navigation passes browser regression"
+      ]
+    },
+    {
+      "id": "P3-2024-P3-DATA",
+      "path": "paper3/2024-b2/super-curation-stage3-data.js",
+      "status": "verified",
+      "sha256": "4d93c0fb50b12b6e2c9ec2d616f59efde40551c9db31bb9a9ba740c44086a917",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-ARCH-01",
+        "V7-MEDIA-02",
+        "V7-CUE-01",
+        "V7-CUE-02",
+        "V7-CUE-03",
+        "V7-TRANS-01",
+        "V7-TRANS-04",
+        "V7-NOTE-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 paper-specific cue ledger, continuous verified playback windows, stable transcript targets, separate English/Chinese elements and note-field mapping"
+      ],
+      "lineByLineCitations": [
+        "Separate podcastCues, transcriptTurns, listeningFields, generatedNotes, cue-to-transcript mapping and optional Chinese comparison"
+      ],
+      "verification": [
+        "17 unique chronological cue transactions, 16 generated answers, 53 aligned English/Traditional Chinese turns, six authentic fields, three explicit corrections and no 2025-paper content pass 23/23 static cases"
+      ]
+    },
+    {
+      "id": "P3-2024-P3-CONTROLLER",
+      "path": "paper3/2024-b2/super-curation.js",
+      "status": "verified",
+      "sha256": "66cf7bbb6a730bcef8c0a65ed7f11c6c02a4797e6f538a0362c9acec051f5e64",
+      "requirementIds": [
+        "V7-ARCH-02",
+        "V7-PLAYER-01",
+        "V7-MEDIA-03",
+        "V7-CUE-01",
+        "V7-CUE-02",
+        "V7-CUE-03",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-TRANS-03",
+        "V7-NAV-02",
+        "V7-VIS-01",
+        "V7-REMOUNT-01",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 media-owned endpoint selection, one-shot pause, bidirectional seek projection, English-only rejection ink, separate translation controls, stable-ID restoration, safe re-entry and complete-source context"
+      ],
+      "lineByLineCitations": [
+        "Five-stage rail, fixed tutor card, floating player/transcript, generated notes, cue transactions, sentence classification, Chinese comparison and terminal Stage 3 boundary"
+      ],
+      "verification": [
+        "Stages 1–3 retain stable IDs; Stage 4 v2/v3 state migrates into the 329-step A→B→C v4 sequence by stable ID, reversed route IDs map explicitly, obsolete raw bank entries are removed, progressive revisions rewind correctly, and reading-line phase is displayed separately from sentence task; Stage 5 displays each complete essay, projects saved Stage 1–4 annotations without mutation, prevents dormant audio events from overwriting Stage 3 progress, and provides deterministic return/rewind and free five-stage access"
+      ]
+    },
+    {
+      "id": "P3-2024-P3-STYLES",
+      "path": "paper3/2024-b2/super-curation.css",
+      "status": "verified",
+      "sha256": "6ce0f80d5bee4d880983e735a33326e7a7fc5037797528a00ce6db6418d72603",
+      "requirementIds": [
+        "V7-BADGE-01",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-TRANS-04",
+        "V7-VIS-01",
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 wide desktop layout, Type 4 green semantic context, exact-span red rejection ink without fill, square task stamps, spotlight toggle and reduced motion"
+      ],
+      "lineByLineCitations": [
+        "2025 source CSS uses green Type 4 semantics and red pen-line reveal for rejected/noise text; Task A/B/C colours remain independent"
+      ],
+      "verification": [
+        "Computed-style browser assertions retain Type 4 green and Type 6 red-strike-only semantics; Stage 5 uses pale purple only for sentence structure, red evidence-bank consumption ink and navy exact-source ink in bounded responsive previews"
+      ]
+    },
+    {
+      "id": "P3-2024-P3-PROVENANCE",
+      "path": "paper3/2024-b2/recording-provenance.json",
+      "status": "verified",
+      "sha256": "371fd104c67a018ad1a3180d1208d896478cbdb36b4325e683087657c13585fd",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-MEDIA-01",
+        "V7-EVID-01",
+        "V7-TEST-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 recording chain of custody, cut boundaries, hashes and transcript authority"
+      ],
+      "lineByLineCitations": [
+        "Keep provenance auditable and separate from reusable playback logic"
+      ],
+      "verification": [
+        "Clean MP4 hash/duration/format, constant 0.420-second alignment, regional correlation, output hash, original timing reference and non-official teaching-translation status are explicit"
+      ]
+    },
+    {
+      "id": "P3-2024-P3-AUDIO",
+      "path": "paper3/2024-b2/part-b-meeting.m4a",
+      "status": "verified",
+      "sha256": "30437846bf80b6b8c18c923cb8b47dd688ea75505753ddc5d177f22fc48d7378",
+      "requirementIds": [
+        "V7-MEDIA-01",
+        "V7-MEDIA-02",
+        "V7-MEDIA-03",
+        "V7-TEST-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 one authentic local player asset with verified duration, source alignment and no generated speech"
+      ],
+      "lineByLineCitations": [
+        "Use the paper's recording rather than reference-paper media; cut only the relevant meeting"
+      ],
+      "verification": [
+        "Clean-source AAC M4A is 495.879 seconds, approximately 162 kbps at 44.1 kHz stereo, and retains the verified cue timeline from greeting through goodbye"
+      ]
+    },
+    {
+      "id": "P3-2024-P4-AUTHORITY",
+      "path": "paper3/2024-b2/super-curation-stage4-analysis.js",
+      "status": "verified",
+      "sha256": "45efd1789d473008982f3d0c31ae819729f3fc4afd1dbdd426df7be8a63500ef",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-EVID-01",
+        "V7-TEST-01",
+        "V7-TEST-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 Stage 4 source-led reading, complete authored commentary and evidence audit"
+      ],
+      "lineByLineCitations": [
+        "Paper-specific authority remains separate from reusable controller behavior and is audited by stable IDs and hashes"
+      ],
+      "verification": [
+        "301/301 direct-source analysis blocks are retained byte-for-byte from authority lines 1680–6267; per-block and full-range SHA-256 checks pass"
+      ]
+    },
+    {
+      "id": "P3-2024-P4-DATA",
+      "path": "paper3/2024-b2/super-curation-stage4-data.js",
+      "status": "verified",
+      "sha256": "0bc47aa93bd3991558dde3a14b148f716353b2989ab2fb7f0eb6e5b822f94d77",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-EVID-01",
+        "V7-CLASS-01",
+        "V7-PROG-01",
+        "V7-NAV-02",
+        "V7-STATE-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 and Step Arrangement Golden Manual: no-hindsight route construction, complete-source continuity, cumulative Podcast reviews, legal detours, exact return and stable-ID migration"
+      ],
+      "lineByLineCitations": [
+        "Stable paper-specific source, evidence and step records; source route remains separate from sentence-level task classification; runtime rejects ambiguous quotation matching"
+      ],
+      "verification": [
+        "10 sources, 301 evidence units and 329 stable steps pass in one uninterrupted A→B→C run per source; three Podcast reviews target saved Stage 3 note fields without replay; five progressive revisions, three backward-only detour/return pairs, 65 curated bank entries, zero fake neighbouring-task inheritance and zero quotation ambiguity/fallback pass"
+      ]
+    },
+    {
+      "id": "P3-2024-P4-STATIC-TEST",
+      "path": "tools/test-2024-b2-super-curation-part4.mjs",
+      "status": "verified",
+      "sha256": "7909c3accb88501b4c5f627b6635978b9548af566c91b6e8829e9388a532d8df",
+      "requirementIds": [
+        "V7-TEST-01",
+        "V7-TEST-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 auditability and fail-closed source evidence"
+      ],
+      "lineByLineCitations": [
+        "Static invariants cover every authority record, source, evidence ID, step ID, source run, Podcast boundary, detour prerequisite and the implemented Stage 5 handoff"
+      ],
+      "verification": [
+        "Static Part 4 regression passes: exact A→B→C route, one uninterrupted run per source, original line order, 301 unique analysis units, three approved Podcast boundaries, five exact progressive revisions, 65 bankable entries and detours only to already-read sources"
+      ]
+    },
+    {
+      "id": "P3-2024-P4-BROWSER-TEST",
+      "path": "tools/test-2024-b2-super-curation-part4-browser.cjs",
+      "status": "verified",
+      "sha256": "ae6cbc79cde254c03d3aaa15176b98dde52f411e8459788b7f381396cffad8b1",
+      "requirementIds": [
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V7-STATE-02",
+        "V7-NAV-02",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 wide desktop, reversible navigation, reload persistence, spotlight and source-target verification"
+      ],
+      "lineByLineCitations": [
+        "Runtime instrumentation verifies actual matching and state instead of inferring execution from screenshots"
+      ],
+      "verification": [
+        "Playwright passes at 1728x1117 with runtime A→B→C source-continuity audit, separate reading-line/sentence-task labels, real Stage 3 Podcast review targets, explicit v3-to-v4 stable-ID migration with obsolete bank cleanup, computed Type 4 green and Type 6 red-strike-only checks, free Stage 5 access and terminal handoff"
+      ]
+    },
+    {
+      "id": "P3-2024-P5-DATA",
+      "path": "paper3/2024-b2/super-curation-stage5-data.js",
+      "status": "verified",
+      "sha256": "0af4178ab8857d2f5c254adf556b13cc30555179d6b5ee3308d0f0e75d3a7800",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-EVID-01",
+        "V7-ARCH-01",
+        "V7-PROG-01",
+        "V7-ROUTE-01",
+        "V7-STATE-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "English Sentence Structures Pedagogical Analysis TC: functional sentence teaching, short student annotations, transfer patterns, evidence boundaries and exact source returns"
+      ],
+      "lineByLineCitations": [
+        "2025 reference Stage 5 architecture was inspected for interaction and teaching style only; all task content is derived from 2024 sources"
+      ],
+      "verification": [
+        "127 unique stable steps, 27 structured model units, 26/26 mandatory content points, three rendered Traditional Chinese guide fields per unit and 48 exact source-reference routes pass; no student-facing authority label or 2025 task content is present"
+      ]
+    },
+    {
+      "id": "P3-2024-P5-STATIC-TEST",
+      "path": "tools/test-2024-b2-super-curation-part5.mjs",
+      "status": "verified",
+      "sha256": "fdf705899b93db22e185a0d0ccba395fd663a9dd88de878552834731fa3ea06d",
+      "requirementIds": [
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V7-EVID-01",
+        "V7-STATE-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 fail-closed task, evidence, model, source-route and state audits"
+      ],
+      "lineByLineCitations": [
+        "Static verification covers every task field, prompt field, Traditional Chinese model-guide field, content point, source reference and rejected-interface string"
+      ],
+      "verification": [
+        "Static Stage 5 audit passes: 127 steps, 27 units, 26/26 content points and 48 source routes"
+      ]
+    },
+    {
+      "id": "P3-2024-P5-BROWSER-TEST",
+      "path": "tools/test-2024-b2-super-curation-part5-browser.cjs",
+      "status": "verified",
+      "sha256": "5178af6dc503b247761a40f36d2e6dcdad458714d807481e106d13086fe4f3eb",
+      "requirementIds": [
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V7-STATE-02",
+        "V7-NAV-02",
+        "V7-ROUTE-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-MOTION-01"
+      ],
+      "goldenManualCitations": [
+        "English Sentence Structures Pedagogical Analysis TC: functional teaching, student-facing annotation fields, reversible navigation and precise source return"
+      ],
+      "lineByLineCitations": [
+        "Runtime instrumentation verifies every source target, all forward/reverse steps, removal of unsolicited controls, Traditional Chinese guide labels and terminal completion"
+      ],
+      "verification": [
+        "Playwright passes at 1728x1117: each task opens with its complete essay, 127 steps run forward and reverse, 48/48 source targets resolve, source-step-only consumption, red bank ink, navy original-source ink, bounded Data File and podcast previews, preserved essay scroll, all saved Stage 1–4 progress survives Stage 5 completion and reload unchanged, removed labels and verified-source counts are absent, and there are zero console errors or missing resources"
+      ]
+    },
     {
       "id": "P3-2016-STAGE1-CONTROLLER",
       "path": "paper3/2016-b2/super-curation.js",
@@ -1695,10 +2120,21 @@
       "path": "paper3/2020-b2/index.html",
       "status": "verified",
       "sha256": "c7a6467a4227def5f13cc141a1fa9f1a6ab3599e0c2d518cd5175b3ac00fa46e",
-      "requirementIds": ["V7-GOV-01", "V7-BOOT-01", "V7-LIVE-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Golden Manual v8.2 deterministic paper-data-before-controller loading and cache-busted release identity"],
-      "lineByLineCitations": ["The 2025 runtime loads paper data before the controller and exposes a stable five-stage shell"],
-      "verification": ["The v12 exact-transcript-strike cache chain loads the 2020 Stage 1/2 data, authentic transcript, Stage 3 data and controller in deterministic order"]
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-BOOT-01",
+        "V7-LIVE-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 deterministic paper-data-before-controller loading and cache-busted release identity"
+      ],
+      "lineByLineCitations": [
+        "The 2025 runtime loads paper data before the controller and exposes a stable five-stage shell"
+      ],
+      "verification": [
+        "The v12 exact-transcript-strike cache chain loads the 2020 Stage 1/2 data, authentic transcript, Stage 3 data and controller in deterministic order"
+      ]
     },
     {
       "id": "P3-2020-P12-DATA",
@@ -1726,30 +2162,78 @@
       "path": "paper3/2020-b2/super-curation-stage3-data.js",
       "status": "verified",
       "sha256": "40252c08ef19c6b1fc03bb3a56d7e8cb4b4375236d826575a1b0615b0fc17096",
-      "requirementIds": ["V7-SRC-01", "V7-MEDIA-02", "V7-CUE-01", "V7-NOTE-01", "V7-CLASS-01", "V7-PROG-01", "V7-TRANS-01", "V7-TRANS-02"],
-      "goldenManualCitations": ["Golden Manual v8.2 authentic note sheet, continuous listening, exact-span transcript review and copy-only rejection ink"],
-      "lineByLineCitations": ["Podcast records retain stable cue, destination, task and transcript identities outside the controller; transcript review classifies useful copy separately from rejected/noise copy"],
-      "verification": ["The authentic 7:43 recording is mapped to 13 answer cues, six native note fields, 64 bilingual transcript turns, 27 exact English evidence phrases and 23 Stage 3 teaching steps; every remaining English word is explicitly rejected after its turn endpoint"]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-MEDIA-02",
+        "V7-CUE-01",
+        "V7-NOTE-01",
+        "V7-CLASS-01",
+        "V7-PROG-01",
+        "V7-TRANS-01",
+        "V7-TRANS-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 authentic note sheet, continuous listening, exact-span transcript review and copy-only rejection ink"
+      ],
+      "lineByLineCitations": [
+        "Podcast records retain stable cue, destination, task and transcript identities outside the controller; transcript review classifies useful copy separately from rejected/noise copy"
+      ],
+      "verification": [
+        "The authentic 7:43 recording is mapped to 13 answer cues, six native note fields, 64 bilingual transcript turns, 27 exact English evidence phrases and 23 Stage 3 teaching steps; every remaining English word is explicitly rejected after its turn endpoint"
+      ]
     },
     {
       "id": "P3-2020-P3-CONTROLLER",
       "path": "paper3/2020-b2/super-curation.js",
       "status": "verified",
       "sha256": "b48b6b93d254229049799d4daa9e081494d87aa9db748cfb330d85e2ebb0a336",
-      "requirementIds": ["V7-ARCH-01", "V7-BOOT-01", "V7-STATE-01", "V7-STATE-02", "V7-NAV-01", "V7-NAV-02", "V7-TRANS-01", "V7-TRANS-02", "V7-ROUTE-01", "V7-PLAYER-01", "V7-REMOUNT-01", "V7-A11Y-01"],
-      "goldenManualCitations": ["Golden Manual v8.2 single-owner playback, exact-span transcript semantics, copy-only rejection ink, deterministic note transactions, reversible projection, safe restoration and accessible controls"],
-      "lineByLineCitations": ["The inspected 2025 reference keeps speaker and copy separate, applies red ink only to rejected copy and exposes sentence decisions progressively; the 2020 controller applies the same contract at exact phrase/complement granularity"],
-      "verification": ["Every transcript line is reconstructed from exact evidence marks plus rejected-copy spans; speaker labels and Chinese teaching translations remain outside the ink layer; forward timeline travel projects all crossed marks, backward travel retracts them, and Play resumes from the selected playhead"]
+      "requirementIds": [
+        "V7-ARCH-01",
+        "V7-BOOT-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-NAV-02",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-ROUTE-01",
+        "V7-PLAYER-01",
+        "V7-REMOUNT-01",
+        "V7-A11Y-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 single-owner playback, exact-span transcript semantics, copy-only rejection ink, deterministic note transactions, reversible projection, safe restoration and accessible controls"
+      ],
+      "lineByLineCitations": [
+        "The inspected 2025 reference keeps speaker and copy separate, applies red ink only to rejected copy and exposes sentence decisions progressively; the 2020 controller applies the same contract at exact phrase/complement granularity"
+      ],
+      "verification": [
+        "Every transcript line is reconstructed from exact evidence marks plus rejected-copy spans; speaker labels and Chinese teaching translations remain outside the ink layer; forward timeline travel projects all crossed marks, backward travel retracts them, and Play resumes from the selected playhead"
+      ]
     },
     {
       "id": "P3-2020-P3-STYLES",
       "path": "paper3/2020-b2/super-curation.css",
       "status": "verified",
       "sha256": "ad8c2af16712934383a4c036e343c59143b0ff5b333ddf8b5879759b21e58540",
-      "requirementIds": ["V7-VIS-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01", "V7-TRANS-01", "V7-TRANS-02", "V7-TRANS-04"],
-      "goldenManualCitations": ["Golden Manual v8.2 wide transcript geometry, exact task/listening colour, copy-only red pen lines and reduced-motion equivalence"],
-      "lineByLineCitations": ["The 2025 Stage 3 reference gives useful copy semantic colour and rejected copy an animated red pen line while leaving speaker labels untouched"],
-      "verification": ["Broad green/blue/pink row fills are removed; only exact evidence marks gain colour after their endpoint, all remaining reached English copy gains red ink, context rows remain neutral, and a visible text legend explains both meanings"]
+      "requirementIds": [
+        "V7-VIS-01",
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-TRANS-04"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 wide transcript geometry, exact task/listening colour, copy-only red pen lines and reduced-motion equivalence"
+      ],
+      "lineByLineCitations": [
+        "The 2025 Stage 3 reference gives useful copy semantic colour and rejected copy an animated red pen line while leaving speaker labels untouched"
+      ],
+      "verification": [
+        "Broad green/blue/pink row fills are removed; only exact evidence marks gain colour after their endpoint, all remaining reached English copy gains red ink, context rows remain neutral, and a visible text legend explains both meanings"
+      ]
     },
     {
       "id": "P3-2020-P3-AUDIO",
@@ -1796,10 +2280,25 @@
       "path": "tools/paper3/test-2020-b2-stage3-seek.mjs",
       "status": "verified",
       "sha256": "1450277084cc3455cfe5b9ba650fef21304ba94fb805844d0eb9d83c3c06ffed",
-      "requirementIds": ["V7-NAV-02", "V7-STATE-01", "V7-STATE-02", "V7-NOTE-02", "V7-TRANS-01", "V7-TRANS-02", "V7-A11Y-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Golden Manual V7 exact transcript-copy ownership, endpoint reveal, seek-to-cue mapping, deterministic downstream rewind and measured playhead assertions"],
-      "lineByLineCitations": ["The 2025 reference separates speaker/copy, strikes rejected copy only and reveals annotation progressively; normal Play resumes from the current position while replay alone seeks to a cue start"],
-      "verification": ["Chromium and Firefox reconstruct all 64 English turns from semantic spans, verify 27 exact evidence phrases, copy-only rejection ink, neutral context rows and accessible legend text, then prove forward projection, selected-playhead resume and rewind removal to zero marks with no console errors"]
+      "requirementIds": [
+        "V7-NAV-02",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NOTE-02",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual V7 exact transcript-copy ownership, endpoint reveal, seek-to-cue mapping, deterministic downstream rewind and measured playhead assertions"
+      ],
+      "lineByLineCitations": [
+        "The 2025 reference separates speaker/copy, strikes rejected copy only and reveals annotation progressively; normal Play resumes from the current position while replay alone seeks to a cue start"
+      ],
+      "verification": [
+        "Chromium and Firefox reconstruct all 64 English turns from semantic spans, verify 27 exact evidence phrases, copy-only rejection ink, neutral context rows and accessible legend text, then prove forward projection, selected-playhead resume and rewind removal to zero marks with no console errors"
+      ]
     },
     {
       "id": "P3-2013-P4-INDEX",
