@@ -376,3 +376,13 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2013-P5-INDEX`: cache-busted public loader for the corrected controller.
 - `P3-2013-P5-SHARED`: preserves Stage 1–4 completions, annotations, evidence inventory and podcast notes when entering or reloading Stage 5.
 - Verification: the browser suite seeds `2013-b2-stage3-v2.3-direct-entry-cumulative-paper`, confirms nonzero `1/52`, `1/14`, `1/185`, `1/207` counts, checks the source inventory and native podcast note, navigates Stage 5, reloads, and confirms the same earlier-stage state remains.
+
+
+## 2013 B2 Stage 5 — quota-safe persistence hotfix
+
+- Release: `2013-b2-stage5-v2.2-quota-safe-storage`
+- Defect: Firefox could reject a write to the paper-specific local-storage wrapper, show `The quota has been exceeded`, and leave Stage 5 displaying no restored annotations.
+- Correction: the shared controller and Stage 5 now select the newest wrapper from local or session storage. A rejected local write falls back to session storage, preserving the same combined Stage 1–5 slot for the current browser session instead of discarding progress.
+- Import recovery: historical 2013 export files are accepted through the existing stable-ID sanitizer rather than a removed version allow-list.
+- Cache release: `super-curation.js?v=20261130e` and `super-curation-stage5-v2.js?v=20261130e`.
+- Verification: Stage 1 (52), Stage 2 (14), Stage 3 cumulative behavior, Stage 4 (207) and Stage 5 (180) suites passed. The Stage 5 suite forces `QuotaExceededError`, reloads, and confirms the same non-empty Stages 1–4 records, evidence inventory and native podcast note remain visible, with no browser errors.
