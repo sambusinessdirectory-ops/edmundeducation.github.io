@@ -166,7 +166,7 @@
       ['p3-review-book','3-6',"Lionel Chan's book ‘An Immigrant’s Song’",'逐句覆核書本資料','書名及購買地點屬錄音筆記，但 2012 Data File 沒有把書本分配給 A、B 或 C，所以使用 ?。']
     ].map(([id,fieldId,quote,title,explanation]) => ({id,kind:'review',fieldId,title,source:'Data File p.3 + transcript review',quote,explanation})),
     {id:'p3-verify-six-fields',kind:'verification',title:'核對六欄與修正項',source:'Data File p.3',quote:'Six authentic note fields · learner notes preserved',explanation:'逐欄檢查：系統筆記不可重複；學生文字保持原樣；星期日、新加坡、未必香港獨有、some newcomers 等修正與限定仍然可見。'},
-    {id:'p3-stage-complete',kind:'complete',title:'Stage 3 完成',source:'2012 Part B recording + Data File p.3',quote:'Podcast listening and transcript review complete',explanation:'你已完成 26 個答案停點、1 個錄音收結停點、六欄逐字稿覆核及總檢查。Stage 4 尚未實作，亦不會在此提前揭示 Data File 逐句答案。'}
+    {id:'p3-stage-complete',kind:'complete',title:'Stage 3 完成',source:'2012 Part B recording + Data File p.3',quote:'Podcast listening and transcript review complete',explanation:'你已完成 26 個答案停點、1 個錄音收結停點、六欄逐字稿覆核及總檢查。可進入 Stage 4 逐句取證；在本步不會提前揭示 Data File 逐句答案。'}
   ].map((step,index,array) => Object.freeze({...step,index,total:array.length}));
 
   window.EDMUND_2012_B2_PODCAST = Object.freeze({
