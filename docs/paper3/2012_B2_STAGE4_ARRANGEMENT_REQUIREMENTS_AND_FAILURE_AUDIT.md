@@ -151,15 +151,15 @@ Each route must preserve:
 | Task C starting source | p.8 Lionel Chan statistics | 47–62 | 14 | 57–58 route to already-read p.7 and exact return |
 | Task C review | Stage 3 `Practical difficulties` notes | 63 | — | One cumulative review step |
 | Stage 2 provisional Task C | p.5 Nepalese blog | 64–107 | 42 | 101–102 route to already-read p.8 statistic and exact return |
-| Stage 2 provisional Task C | p.8 *Kowloon Herald* | 108–126 | 15 | 111–112 and 121–122 |
-| Stage 2 provisional Task C | p.9 Cultural Commons | 127–167 | 37 | 151–152 and 155–156 |
-| Final audit | Stage 4 completion | 168 | — | — |
+| Stage 2 provisional Task C | p.8 *Kowloon Herald* | 108–127 | 16 | 112–113 and 122–123 |
+| Stage 2 provisional Task C | p.9 Cultural Commons | 128–168 | 37 | 152–153 and 156–157 |
+| Final audit | Stage 4 completion | 169 | — | — |
 
 Route steps are included in the displayed ranges but not in the atomic-unit counts.
 
 ### R-16 — Preserve every source line exactly once
 
-The ledger must retain all 152 atomic source units. No source unit may be omitted, duplicated to manufacture task coverage, or converted into one whole-paragraph step.
+The ledger must retain all 153 atomic source units. No source unit may be omitted, duplicated to manufacture task coverage, or converted into one whole-paragraph step.
 
 ### R-17 — Preserve stable identity
 
@@ -347,14 +347,20 @@ I mapped the 107 applicable authored analysis references into Stage 4, yet the d
 
 Correction: the source Markdown is now parsed into 107 immutable verbatim blocks (p.5 26, p.6 16, p.7 21, p.8 24, p.9 20). The dock renders every nonblank source line in order as designed semantic HTML; it does not expose raw Markdown or a visible internal analysis reference. The browser test visits every authored reference, checks the retained complete `rawBlock`, and proves one visible styled element exists for every source line. Supplementary interface splits are clearly labelled as editorial and cannot masquerade as authored analysis.
 
-Why it failed: implementation, QA expectations and user-facing documentation no longer described the same product. The mapping generator and all Stage 4 reports now include the three stable Podcast-review steps and the v8 stable-ID sequence.
+Why it failed: implementation, QA expectations and user-facing documentation no longer described the same product. The mapping generator and all Stage 4 reports include the three stable Podcast-review steps; the later p8-15/p8-16 separation is recorded in the v9 stable-ID sequence.
+
+### F-22 — I merged two authored fact lines into one paragraph target
+
+I attached both p8-15 and p8-16 to one `2012-data-p8-news-lawyers-pro-bono` step and highlighted the whole opening paragraph of *Lawyers step up*. The return step then showed only route-control text, making the p8-15 identity/credibility analysis appear absent.
+
+Why it failed: the source analysis treats the lawyers’ identity and the pro-bono service as two separate fact lines with different types and answer decisions. The correction adds stable `2012-data-p8-news-lawyers-identity`, retains the existing pro-bono evidence ID, and maps p8-15 and p8-16 independently without changing their wording.
 
 ## 4. Corrected acceptance checks
 
 The current implementation has been checked for:
 
-- 168 Stage 4 steps;
-- 152 source units;
+- 169 Stage 4 steps;
+- 153 source units;
 - six uninterrupted source runs;
 - Step 1 p.7 / Task A;
 - Step 30 Task A Podcast / `Communication barriers`;
@@ -364,8 +370,8 @@ The current implementation has been checked for:
 - Step 63 Task C Podcast / `Practical difficulties newcomers to Hong Kong face`;
 - Step 64 p.5 blog / `Stage 2 暫定 · Task C 閱讀線`;
 - Step 108 p.8 *Kowloon Herald*;
-- Step 127 p.9 Cultural Commons;
-- Step 168 final Stage 4 audit;
+- Step 128 p.9 Cultural Commons;
+- Step 169 final Stage 4 audit;
 - zero exact-target ambiguities;
 - six route and six return steps;
 - forward and reverse navigation;

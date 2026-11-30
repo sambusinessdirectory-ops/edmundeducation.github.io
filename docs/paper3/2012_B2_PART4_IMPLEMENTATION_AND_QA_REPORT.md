@@ -12,12 +12,12 @@ Every heading, date, metadata item, sentence, figure, table row, navigation labe
 - **29 source units in the confirmed Task A source**: full p.7, then one Task A Podcast-note review.
 - **15 source units in the confirmed Task B source**: full p.6, then one Task B Podcast-note review.
 - **14 source units in Task C's named starting source**: p.8 Lionel Chan statistics, then one Task C Podcast-note review.
-- **94 source units in the remaining Stage 2 provisional-C sources**: full p.5 blog, p.8 article and p.9 webpage.
-- **152 atomic source-unit steps**.
+- **95 source units in the remaining Stage 2 provisional-C sources**: full p.5 blog, p.8 article and p.9 webpage.
+- **153 atomic source-unit steps**.
 - **3 cumulative Podcast-review steps**.
 - **6 source detours plus 6 exact return steps**.
 - **1 final evidence-audit step**.
-- **168 Stage 4 steps in total**.
+- **169 Stage 4 steps in total**.
 
 Students progress from source identity and chronology into sentence-level content, semantic/tone clues, decision rules, verified help, rejected suggestions and cross-source problem–solution checks. The final step marks Stage 4 complete without automatically beginning Stage 5.
 
@@ -44,15 +44,15 @@ The source SHA-256 is `9b6cfaa7063f1a8770c5af19c1ec3f6d5b839911e5f7f56d684d7a382
 | `2012-src-p6-isobel-research` | 6 | Isobel Tait research extract | B → B | 15 |
 | `2012-src-p7-living-newsletter` | 7 | *Living in Hong Kong* interview | A → A+C | 29 |
 | `2012-src-p8-lionel-statistics` | 8 | Lionel Chan Appendix 11 | C → C | 14 |
-| `2012-src-p8-kowloon-herald` | 8 | *Kowloon Herald* article | C → C | 15 |
+| `2012-src-p8-kowloon-herald` | 8 | *Kowloon Herald* article | C → C | 16 |
 | `2012-src-p9-cultural-commons` | 9 | Cultural Commons webpage | C → C | 37 |
-| **Total** |  | **Six documents** |  | **152** |
+| **Total** |  | **Six documents** |  | **153** |
 
 There is no separate 2012 Fact File asset in the supplied paper. The Stage 4 corpus is therefore the complete relevant Data File material on printed pages 5–9. The detailed inventory, provenance hashes and boundary decisions are in `2012_B2_PART4_DISCOVERY_AUDIT.md`.
 
 ## Evidence ledger and task banks
 
-`2012_B2_PART4_EVIDENCE_LEDGER.json` is the complete machine-readable ledger. Each of its 152 evidence-unit records includes a stable source/step ID, printed and reader page, scoped selector, exact or visual target, normalized phrase, semantic type, task relationship, Traditional Chinese teaching explanation, help, analysis provenance, bank decision and optional revision metadata.
+`2012_B2_PART4_EVIDENCE_LEDGER.json` is the complete machine-readable ledger. Each of its 153 evidence-unit records includes a stable source/step ID, printed and reader page, scoped selector, exact or visual target, normalized phrase, semantic type, task relationship, Traditional Chinese teaching explanation, help, analysis provenance, bank decision and optional revision metadata.
 
 | Bank | Entries | Selection rule |
 |---|---:|---|
@@ -105,7 +105,7 @@ All 12 route/return steps use stable IDs and exact source targets. Repeated visi
 
 Paper-specific implementation:
 
-- `paper3/2012-b2/super-curation-stage4-data.js` — 152-unit ledger, three Podcast reviews, six routes and final audit.
+- `paper3/2012-b2/super-curation-stage4-data.js` — 153-unit ledger, three Podcast reviews, six routes and final audit.
 - `paper3/2012-b2/super-curation-stage4-analysis.js` — generated immutable payload containing all 107 applicable authored Markdown blocks verbatim.
 - `paper3/2012-b2/super-curation-stage4.js` — reusable Stage 4 controller, exact matching, reveal, bank, routes, restoration and accessibility.
 - `paper3/2012-b2/super-curation.css` — Stage 4 wide layout, semantic highlights, bank, routes, spotlight and reduced-motion styles.
@@ -130,7 +130,7 @@ Verification and documentation:
 
 The Stage 4 production journey passed in headless Chromium at 2520×1512 with reduced motion:
 
-- 6 sources, 152 source units, 3 Podcast reviews, 168 total steps and six route pairs matched the manifest.
+- 6 sources, 153 source units, 3 Podcast reviews, 169 total steps and six route pairs matched the manifest.
 - All **107/107** authored blocks were visited through a mapped live step. Every nonblank source line maps in source order to one visible styled DOM element; the complete source `rawBlock` remains attached for exact audit, while `###`, `**` and `原分析全文` are absent from visible text.
 - Authored-analysis page counts matched 26 / 16 / 21 / 24 / 20, and the runtime source digest matched `9b6cfaa7063f1a8770c5af19c1ec3f6d5b839911e5f7f56d684d7a38259dd3ba`.
 - Exact target audit: **0 missing, 0 ambiguous**.
@@ -140,14 +140,14 @@ The Stage 4 production journey passed in headless Chromium at 2520×1512 with re
 - Evidence-bank revisit and return restored the exact origin.
 - Reload passed at first, middle, revision and near-final positions, then at final completion.
 - Spotlight on/off, translation on/off, keyboard previous/next and free Stage 5 access passed.
-- Full forward completion created 168/168 honest completions; full reverse returned to one visible unit and an empty visible bank.
+- Full forward completion created 169/169 honest completions; full reverse returned to one visible unit and an empty visible bank.
 - Duplicate bank and reached-evidence IDs: **0**.
 - Browser console/page errors: **0**.
 - Bank totals: A 10, B 10, C 15.
 - Cumulative restoration: all Stage 1 marks, all 14 Stage 2 stamps and every reached Stage 3 generated note remained visible after a real Stage 3→4 transition.
 - Rapid full forward projection: **493 ms**; rapid full reverse projection: **240 ms** on the login-persistent port 8766 after the final synchronized run.
 
-The independently implemented Stage 5 regression also passed all 147 steps after the reorder. Stable Stage 4 source/evidence IDs and completion records were not renamed; sequence version 8 restores prior state by stable ID rather than trusting an old numeric position.
+The independently implemented Stage 5 regression also passed all 147 steps after the reorder. The existing pro-bono source/evidence ID and every other prior ID remain stable; sequence version 9 restores prior state by stable ID rather than trusting an old numeric position, while the new lawyer-identity unit remains honestly incomplete until visited.
 
 Parts 1–3 were separately re-run after Stage 4 integration; results are recorded in the compliance report. Stage 4 does not alter their paper-specific data.
 
@@ -174,7 +174,7 @@ Parts 1–3 were separately re-run after Stage 4 integration; results are record
 - The 2012 source contains no separate Fact File, no explicit cancellation/replacement chain, and no sentence-level multi-task evidence. The implementation states those facts instead of manufacturing examples.
 - The original p.9 facsimile contained an HKEAA acknowledgement missing from native HTML. It was restored exactly as a separate Type 6 unit. This was the only verified reconstruction correction.
 - “talking to friends from other businesses” belongs to the p.8 *Kowloon Herald* article and remains unconfirmed help. It is not Cultural Commons webpage evidence.
-- Exact matching normalizes typography only for lookup; the displayed highlight remains the original source text. All 152 final DOM targets were manually/browser audited with no unresolved ambiguity.
+- Exact matching normalizes typography only for lookup; the displayed highlight remains the original source text. All 153 final DOM targets were manually/browser audited with no unresolved ambiguity. The p8-15 identity and p8-16 service spans are now independent adjacent targets, never a whole-paragraph selection.
 
 ## Stage 5 relationship
 
