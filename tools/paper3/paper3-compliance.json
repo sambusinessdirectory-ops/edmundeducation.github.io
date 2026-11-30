@@ -569,7 +569,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2020 Stage 3 seek listed files>"
   ],
   "result": "verified-production-candidate",
-  "revision": "paper3-2020-b2-stage3-seek-projection-v2",
+  "revision": "paper3-2020-b2-stage3-exact-transcript-strikes-v3",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1835,11 +1835,11 @@
       "id": "P3-2020-P3-INDEX",
       "path": "paper3/2020-b2/index.html",
       "status": "verified",
-      "sha256": "776ab6de03210bdb6ae1832770ccdd50982d815e382f015b35f023d68eef1c3b",
+      "sha256": "c7a6467a4227def5f13cc141a1fa9f1a6ab3599e0c2d518cd5175b3ac00fa46e",
       "requirementIds": ["V7-GOV-01", "V7-BOOT-01", "V7-LIVE-01", "V7-TEST-01"],
       "goldenManualCitations": ["Golden Manual v8.2 deterministic paper-data-before-controller loading and cache-busted release identity"],
       "lineByLineCitations": ["The 2025 runtime loads paper data before the controller and exposes a stable five-stage shell"],
-      "verification": ["The v11 seek-projection cache chain loads the 2020 Stage 1/2 data, authentic transcript, Stage 3 data and controller in deterministic order"]
+      "verification": ["The v12 exact-transcript-strike cache chain loads the 2020 Stage 1/2 data, authentic transcript, Stage 3 data and controller in deterministic order"]
     },
     {
       "id": "P3-2020-P12-DATA",
@@ -1855,31 +1855,31 @@
       "id": "P3-2020-P3-DATA",
       "path": "paper3/2020-b2/super-curation-stage3-data.js",
       "status": "verified",
-      "sha256": "ed561a9078feb2af6f3edc7af56028c874cd4c0f6a6db933abf6ec4a5fa2390a",
-      "requirementIds": ["V7-SRC-01", "V7-MEDIA-02", "V7-CUE-01", "V7-NOTE-01", "V7-CLASS-01", "V7-PROG-01"],
-      "goldenManualCitations": ["Golden Manual v8.2 authentic note sheet, continuous listening, atomic cue ledger and separate transcript review"],
-      "lineByLineCitations": ["Podcast records retain stable cue, destination, task and transcript identities outside the controller"],
-      "verification": ["The authentic 7:43 recording is mapped to 13 answer cues, six native note fields, 64 bilingual transcript turns and 23 Stage 3 teaching steps; the controls explanation states forward projection and backward cleanup explicitly"]
+      "sha256": "40252c08ef19c6b1fc03bb3a56d7e8cb4b4375236d826575a1b0615b0fc17096",
+      "requirementIds": ["V7-SRC-01", "V7-MEDIA-02", "V7-CUE-01", "V7-NOTE-01", "V7-CLASS-01", "V7-PROG-01", "V7-TRANS-01", "V7-TRANS-02"],
+      "goldenManualCitations": ["Golden Manual v8.2 authentic note sheet, continuous listening, exact-span transcript review and copy-only rejection ink"],
+      "lineByLineCitations": ["Podcast records retain stable cue, destination, task and transcript identities outside the controller; transcript review classifies useful copy separately from rejected/noise copy"],
+      "verification": ["The authentic 7:43 recording is mapped to 13 answer cues, six native note fields, 64 bilingual transcript turns, 27 exact English evidence phrases and 23 Stage 3 teaching steps; every remaining English word is explicitly rejected after its turn endpoint"]
     },
     {
       "id": "P3-2020-P3-CONTROLLER",
       "path": "paper3/2020-b2/super-curation.js",
       "status": "verified",
-      "sha256": "a6dc68bbd7f2c808afb83d7d48f6651d2242c8b9c4f3cf6d9326043bee0edc7e",
-      "requirementIds": ["V7-ARCH-01", "V7-BOOT-01", "V7-STATE-01", "V7-STATE-02", "V7-NAV-01", "V7-NAV-02", "V7-TRANS-02", "V7-ROUTE-01", "V7-PLAYER-01", "V7-REMOUNT-01", "V7-A11Y-01"],
-      "goldenManualCitations": ["Golden Manual v8.2 single-owner playback, deterministic note transactions, reversible projection, safe restoration and accessible controls"],
-      "lineByLineCitations": ["The fixed dock, stage rail, podcast player, movable transcript, route focus, persistence and step navigation follow the inspected 2025 interaction architecture"],
-      "verification": ["Forward timeline travel projects every crossed cue, generated note and transcript mark; backward travel retracts later generated state while preserving learner text; Play resumes from the selected playhead without clamping; saved playhead restoration, cue auto-pauses and read-only preview remain intact"]
+      "sha256": "b48b6b93d254229049799d4daa9e081494d87aa9db748cfb330d85e2ebb0a336",
+      "requirementIds": ["V7-ARCH-01", "V7-BOOT-01", "V7-STATE-01", "V7-STATE-02", "V7-NAV-01", "V7-NAV-02", "V7-TRANS-01", "V7-TRANS-02", "V7-ROUTE-01", "V7-PLAYER-01", "V7-REMOUNT-01", "V7-A11Y-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 single-owner playback, exact-span transcript semantics, copy-only rejection ink, deterministic note transactions, reversible projection, safe restoration and accessible controls"],
+      "lineByLineCitations": ["The inspected 2025 reference keeps speaker and copy separate, applies red ink only to rejected copy and exposes sentence decisions progressively; the 2020 controller applies the same contract at exact phrase/complement granularity"],
+      "verification": ["Every transcript line is reconstructed from exact evidence marks plus rejected-copy spans; speaker labels and Chinese teaching translations remain outside the ink layer; forward timeline travel projects all crossed marks, backward travel retracts them, and Play resumes from the selected playhead"]
     },
     {
       "id": "P3-2020-P3-STYLES",
       "path": "paper3/2020-b2/super-curation.css",
       "status": "verified",
-      "sha256": "5a135aa2f09888713baf93d522b7b0d2dedc6b10956094f6fcd33c172043df6e",
-      "requirementIds": ["V7-VIS-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01", "V7-TRANS-04"],
-      "goldenManualCitations": ["Golden Manual v8.2 wide dock/player/transcript geometry, task colours, readable copy column and reduced-motion equivalence"],
-      "lineByLineCitations": ["The 2025 Stage 3 visual hierarchy and semantic colour grammar are retained without copying paper content"],
-      "verification": ["Wide desktop, transcript movement/resize, spotlight on/off, task colours, keyboard focus and reduced-motion rules are present"]
+      "sha256": "ad8c2af16712934383a4c036e343c59143b0ff5b333ddf8b5879759b21e58540",
+      "requirementIds": ["V7-VIS-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01", "V7-TRANS-01", "V7-TRANS-02", "V7-TRANS-04"],
+      "goldenManualCitations": ["Golden Manual v8.2 wide transcript geometry, exact task/listening colour, copy-only red pen lines and reduced-motion equivalence"],
+      "lineByLineCitations": ["The 2025 Stage 3 reference gives useful copy semantic colour and rejected copy an animated red pen line while leaving speaker labels untouched"],
+      "verification": ["Broad green/blue/pink row fills are removed; only exact evidence marks gain colour after their endpoint, all remaining reached English copy gains red ink, context rows remain neutral, and a visible text legend explains both meanings"]
     },
     {
       "id": "P3-2020-P3-AUDIO",
@@ -1905,11 +1905,11 @@
       "id": "P3-2020-P3-SEEK-TEST",
       "path": "tools/paper3/test-2020-b2-stage3-seek.mjs",
       "status": "verified",
-      "sha256": "7886cdbaeec4ea8d795713839badc769099f151b27f8c196fae11603d488d954",
-      "requirementIds": ["V7-NAV-02", "V7-STATE-01", "V7-STATE-02", "V7-NOTE-02", "V7-TRANS-02", "V7-TEST-01"],
-      "goldenManualCitations": ["Golden Manual V7 seek-to-cue mapping, deterministic downstream rewind, learner-note ownership and measured playhead assertions"],
-      "lineByLineCitations": ["The 2025 player states that normal Play resumes from the current position while replay alone seeks to the cue start"],
-      "verification": ["Chromium and Firefox move forward past five cues and verify five notes plus matching transcript projection, resume from the chosen timestamp, rewind to two cues and then zero cues, retract later content, preserve the playhead and produce no console errors"]
+      "sha256": "1450277084cc3455cfe5b9ba650fef21304ba94fb805844d0eb9d83c3c06ffed",
+      "requirementIds": ["V7-NAV-02", "V7-STATE-01", "V7-STATE-02", "V7-NOTE-02", "V7-TRANS-01", "V7-TRANS-02", "V7-A11Y-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual V7 exact transcript-copy ownership, endpoint reveal, seek-to-cue mapping, deterministic downstream rewind and measured playhead assertions"],
+      "lineByLineCitations": ["The 2025 reference separates speaker/copy, strikes rejected copy only and reveals annotation progressively; normal Play resumes from the current position while replay alone seeks to a cue start"],
+      "verification": ["Chromium and Firefox reconstruct all 64 English turns from semantic spans, verify 27 exact evidence phrases, copy-only rejection ink, neutral context rows and accessible legend text, then prove forward projection, selected-playhead resume and rewind removal to zero marks with no console errors"]
     }
   ]
 }

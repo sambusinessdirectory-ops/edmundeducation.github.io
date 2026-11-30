@@ -113,6 +113,38 @@
     55:'one boy last year turned up in his school uniform with smart shoes',
     62:'later this month'
   };
+  // Only these exact words supply a point for the authentic note-taking sheet.
+  // Every other English word is contextual dialogue and receives a red
+  // rejection line after its transcript turn has been reached. Speaker labels
+  // and the optional Chinese teaching translation are never crossed out.
+  const highlightPhrases = Object.freeze({
+    18:['there is no oxygen'],
+    19:["on Mars. So without oxygen, you can't breathe",'you would die.'],
+    20:["you can't walk"],
+    21:['around on the surface of Mars without a spacesuit'],
+    22:['Mars is too cold for humans'],
+    23:['You would freeze to death unless you had a spacesuit on.'],
+    26:['there are dust storms.'],
+    28:['it would be very easy to get lost in one of these dust storms.'],
+    34:['extreme seasons, much, much more extreme than anything we would find anywhere on Earth.'],
+    36:['the temperatures are so high that the oceans boil. And this produces huge amounts of steam.'],
+    37:['the steam would kill you in an instant.'],
+    40:['the temperatures would sink so low that the oceans would freeze.'],
+    41:['The oceans would be frozen solid.'],
+    44:['the spring and autumn are really quite pleasant. Average temperatures are like 25 degrees'],
+    45:['Celsius. So 25 degrees is like Hong Kong in November.'],
+    51:['Sunscreen. Lots of sunscreen.'],
+    56:['comfortable clothes for doing exercise in'],
+    57:['and sports shoes.'],
+    58:['A mobile phone. We have a strict no'],
+    59:['mobile phone policy at the camp.'],
+    60:['Without their mobile phones, they can really focus on the'],
+    61:['activities at hand.'],
+    62:['It will be on the 25th of April'],
+    63:['special guest for the Star Pod Open Day is none other than Trillion Choi!'],
+    69:['the sixth female Asian astronaut to go into space.'],
+    70:['a gold medalist at the Olympics.']
+  });
   const transcriptTurns = podcastRows.map(turn => {
     const kind = strike.has(turn.sourceIndex) ? 'strike'
       : taskA.has(turn.sourceIndex) ? 'A'
@@ -127,7 +159,9 @@
       zh:translations[turn.sourceIndex],
       kind,
       task:['A','C'].includes(kind) ? kind : null,
-      rejectedText:rejectedText[turn.sourceIndex] || null
+      rejectedText:rejectedText[turn.sourceIndex] || null,
+      highlightPhrases:Object.freeze([...(highlightPhrases[turn.sourceIndex] || [])]),
+      rejectUnhighlighted:true
     });
   });
 
@@ -167,7 +201,7 @@
   ];
 
   window.EDMUND_2020_B2_STAGE3 = Object.freeze({
-    version:'2020-b2-stage3-v7',
+    version:'2020-b2-stage3-v8-exact-transcript-strikes',
     recording:Object.freeze({
       source:'2020 DSE Paper 3 Part B recording from the existing listening catalogue',
       sourceUrl:'https://edmund-neural-audio.edmundeducation.workers.dev/DSE%20Listening%20-%20Recordings/DSE%202020%20Part%20B.mp3',

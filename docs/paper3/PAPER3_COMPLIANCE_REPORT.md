@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2020-b2-stage3-seek-projection-v2`
+Compliance revision: `paper3-2020-b2-stage3-exact-transcript-strikes-v3`
 
 ## 2020 B2 Super Curation — permanent Stage 3 review link
 
@@ -10,19 +10,21 @@ Compliance revision: `paper3-2020-b2-stage3-seek-projection-v2`
 - Stage 3 uses the authentic 7:43 recording, 13 cue transactions, six native note fields, 64 bilingual transcript turns and 23 teaching steps. Stages 4–5 remain locked.
 - Timeline travel now projects state in both directions: moving forward reveals every crossed cue, system note and transcript mark; moving backward retracts all later generated content while keeping learner-authored textarea notes.
 - Play resumes from the timestamp selected on the timeline. Only the explicit Replay control moves to a cue replay start.
+- Transcript annotation is now exact-span rather than whole-row: 27 audited English evidence phrases retain the appropriate note/task colour, while every other reached English word receives red rejection ink. Speaker names and optional Chinese teaching translations are never crossed out.
+- Broad green, blue and pink row fills have been removed. Context-only rows no longer display a Task evidence badge, and the transcript legend explains `色底＝抄入筆記` / `紅線＝不抄` without relying on colour alone.
 
 ### 2020 implementation evidence
 
 | Evidence ID | File | Verified scope |
 |---|---|---|
-| `P3-2020-P3-INDEX` | `paper3/2020-b2/index.html` | v11 cache-busted Stage 3 seek-projection assets |
+| `P3-2020-P3-INDEX` | `paper3/2020-b2/index.html` | v12 cache-busted Stage 3 exact-transcript-strike assets |
 | `P3-2020-P12-DATA` | `paper3/2020-b2/super-curation-data.js` | 68 Stage 1 and 17 Stage 2 stable records; Boss Letter authority retained; non-authoritative task-choice form absent |
-| `P3-2020-P3-DATA` | `paper3/2020-b2/super-curation-stage3-data.js` | 13 cues, six authentic fields, 64 transcript turns, 23 stable steps and explicit bidirectional timeline guidance |
-| `P3-2020-P3-CONTROLLER` | `paper3/2020-b2/super-curation.js` | bidirectional seek projection, resume-from-selected-playhead, restoration and learner-note ownership |
-| `P3-2020-P3-STYLES` | `paper3/2020-b2/super-curation.css` | wide dock/player/transcript layout, semantic colours, focus and reduced motion |
+| `P3-2020-P3-DATA` | `paper3/2020-b2/super-curation-stage3-data.js` | 13 cues, six authentic fields, 64 transcript turns, 27 exact evidence phrases, 23 stable steps and explicit bidirectional timeline guidance |
+| `P3-2020-P3-CONTROLLER` | `paper3/2020-b2/super-curation.js` | exact phrase/complement rendering, copy-only red rejection ink, bidirectional seek projection, resume-from-selected-playhead, restoration and learner-note ownership |
+| `P3-2020-P3-STYLES` | `paper3/2020-b2/super-curation.css` | inline evidence colours, progressive red pen lines, neutral context rows, legend, focus and reduced motion |
 | `P3-2020-P3-AUDIO` | `paper3/2020-b2/part-b-podcast.m4a` | authentic tested 7:43 recording |
 | `P3-2020-P3-PROVENANCE` | `paper3/2020-b2/recording-provenance.json` | recording hash, duration, transcript source and audit method |
-| `P3-2020-P3-SEEK-TEST` | `tools/paper3/test-2020-b2-stage3-seek.mjs` | forward cue/note/transcript projection, backward cleanup and playhead-resume regression |
+| `P3-2020-P3-SEEK-TEST` | `tools/paper3/test-2020-b2-stage3-seek.mjs` | exact evidence/rejection coverage, speaker protection, forward cue/note/transcript projection, backward cleanup and playhead-resume regression |
 
 ### 2020 verification
 
@@ -31,6 +33,7 @@ Compliance revision: `paper3-2020-b2-stage3-seek-projection-v2`
 - Preview interactions do not write the learner's saved localStorage record.
 - The player reports 0:00 / 7:43 and the transcript exposes all six sections and 64 bilingual turns.
 - Chromium and Firefox focused seek regressions pass forward projection through five cues, playback from the chosen forward position, rewind to two and then zero cues, later-note removal and playback from the chosen backward position.
+- Chromium and Firefox verify all 64 English turns reconstruct byte-for-byte from evidence/rejection spans; all 27 audited evidence phrases appear once, all remaining reached copy receives red ink, context rows stay neutral, speaker labels remain untouched, and a rewind to 0:00 removes both evidence colour and rejection ink.
 - The complete authentic-audio Stage 3 suite passes all 13 cue stops, unique note generation, explicit replay, rewind cleanup, learner-note preservation, reload and responsive layout after the seek correction.
 - The page-wide `你會先標哪個任務？` checkbox form is absent.
 - Stages 4 and 5 remain disabled.

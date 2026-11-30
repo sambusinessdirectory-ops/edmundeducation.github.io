@@ -353,22 +353,24 @@
   const transcriptWindow = el('section', 'curation-transcript-window');
   transcriptWindow.hidden = true;
   transcriptWindow.setAttribute('aria-label', '英中文錄音逐句稿');
-  transcriptWindow.innerHTML = '<header class="curation-transcript-window-head"><strong>錄音稿 · 自由捲動</strong><button type="button" class="curation-transcript-translate" aria-pressed="false">中文對照</button><span>拖曳移動 · 四角調整大小</span></header><div class="curation-transcript-window-body" tabindex="0" aria-label="可自由捲動的英中文逐句稿"></div>';
+  transcriptWindow.innerHTML = '<header class="curation-transcript-window-head"><strong>錄音稿 · 自由捲動</strong><button type="button" class="curation-transcript-translate" aria-pressed="false">中文對照</button><span>拖曳移動 · 四角調整大小</span></header><div class="curation-transcript-window-body" tabindex="0" aria-label="可自由捲動的英中文逐句稿"><p class="curation-transcript-legend"><strong>逐字取材：</strong><mark>色底＝抄入筆記</mark><span>紅線＝不抄</span>；講者名稱不劃線。</p></div>';
   const transcriptBody = $('.curation-transcript-window-body', transcriptWindow);
 
   function appendTranscriptEnglish(line, turn) {
-    if (turn.kind === 'strike') {
-      line.append(el('span', 'curation-pen-line', turn.text));
-      return;
+    const lower = turn.text.toLocaleLowerCase();
+    const ranges = (turn.highlightPhrases || []).map(phrase => {
+      const start = lower.indexOf(phrase.toLocaleLowerCase());
+      return {start,end:start + phrase.length,phrase};
+    }).filter(range => range.start >= 0).sort((a,b) => a.start - b.start || b.end - a.end);
+    let cursor = 0;
+    for (const range of ranges) {
+      if (range.start < cursor) continue;
+      if (range.start > cursor) line.append(el('span', 'curation-pen-line curation-rejected-copy', turn.text.slice(cursor, range.start)));
+      const evidenceKind = turn.task || 'listening';
+      line.append(el('mark', `curation-transcript-evidence curation-transcript-evidence-${evidenceKind}`, turn.text.slice(range.start, range.end)));
+      cursor = range.end;
     }
-    if (!turn.rejectedText || !turn.text.toLowerCase().includes(turn.rejectedText.toLowerCase())) {
-      line.textContent = turn.text;
-      return;
-    }
-    const at = turn.text.toLowerCase().indexOf(turn.rejectedText.toLowerCase());
-    line.append(document.createTextNode(turn.text.slice(0, at)));
-    line.append(el('span', 'curation-pen-line curation-rejected-copy', turn.text.slice(at, at + turn.rejectedText.length)));
-    line.append(document.createTextNode(turn.text.slice(at + turn.rejectedText.length)));
+    if (cursor < turn.text.length) line.append(el('span', 'curation-pen-line curation-rejected-copy', turn.text.slice(cursor)));
   }
 
   for (const field of stage3.listeningFields) {
@@ -385,14 +387,13 @@
       row.dataset.end = String(turn.end);
       row.dataset.kind = turn.kind;
       if (turn.task) row.dataset.task = turn.task;
-      if (turn.kind === 'strike') row.classList.add('curation-transcript-strike');
-      if (turn.rejectedText) row.classList.add('curation-transcript-has-rejection');
       const speaker = el('strong', 'speaker', `${turn.speaker}:`);
       const line = el('p'); line.lang = 'en'; appendTranscriptEnglish(line, turn);
+      if (line.querySelector('.curation-rejected-copy')) row.classList.add('curation-transcript-has-rejection');
       const translation = el('p', 'translation', turn.zh); translation.lang = 'zh-Hant';
       const content = el('div', 'curation-transcript-content');
       content.append(line, translation);
-      if (turn.task) content.append(el('span', `curation-transcript-task-patch task-${turn.task}`, `Task ${turn.task}`));
+      if (turn.task && turn.highlightPhrases.length) content.append(el('span', `curation-transcript-task-patch task-${turn.task}`, `Task ${turn.task}`));
       row.append(speaker, content);
       section.append(row);
     }
@@ -595,7 +596,7 @@
       const answerCue = cueForTranscript.get(turn.id);
       const endpointReached = turn.end <= state.completedThrough + .08;
       const heardAnswer = !!answerCue && visible.has(answerCue.id);
-      const usefulReached = endpointReached && turn.kind !== 'strike';
+      const usefulReached = endpointReached && turn.highlightPhrases.length > 0;
       row.classList.toggle('is-revealed', endpointReached);
       row.classList.toggle('is-heard-answer', usefulReached);
       row.classList.toggle('is-future-answer', turn.kind !== 'strike' && !usefulReached);
