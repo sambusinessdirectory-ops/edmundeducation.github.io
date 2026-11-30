@@ -4,7 +4,7 @@
   if (!document.querySelector('link[data-curation-stage="4-style"]')) {
     const style = document.createElement('link');
     style.rel = 'stylesheet';
-    style.href = 'super-curation.css?v=2012b2p5v18';
+    style.href = 'super-curation.css?v=2012b2p5v19';
     style.dataset.curationStage = '4-style';
     document.head.append(style);
   }
@@ -477,6 +477,31 @@
     }
   }
 
+  // Stage 5 keeps the Data File in the same continuous reader. Project the
+  // complete Stage 4 teaching layer there without fabricating completion,
+  // visited IDs, evidence-bank history or the saved current step.
+  function projectProgress() {
+    for (const step of unitSteps) {
+      step.target?.classList.add('is-p4-revealed');
+      step.target?.classList.toggle('is-p4-rejected',step.type === 6);
+    }
+    for (const [sourceId,stamp] of sourceStampNodes) {
+      const source=lesson.sources[sourceId];
+      let tasks=[...source.provisionalTasks],revised=false;
+      for (const step of unitSteps) {
+        if (step.classificationRevision?.sourceId !== sourceId) continue;
+        tasks=[...step.classificationRevision.to];revised=true;
+      }
+      stamp.hidden=false;
+      stamp.className=`p4-source-stamp${revised ? ' is-revised' : ''}`;
+      stamp.replaceChildren(el('strong','',revised ? 'Stage 4 讀後修訂' : 'Stage 2 暫定分類'),document.createTextNode(` · ${tasks.map(task => `Task ${task}`).join(' + ')}`));
+      stamp.setAttribute('aria-label',`${revised ? 'Stage 4 讀後修訂' : 'Stage 2 暫定分類'}：${tasks.map(task => `Task ${task}`).join('、')}`);
+      const pass=sourcePassNodes.get(sourceId);if(pass)pass.hidden=false;
+    }
+    $$('.p4-current-target').forEach(node=>node.classList.remove('p4-current-target'));
+    hideSpotlight();routeArrow.hidden=true;routeCallout.hidden=true;
+  }
+
   function reachEvidenceThroughCurrent() {
     for (const step of visibleUnitSteps()) if (step.addToBank && step.evidenceId) {
       addUnique(state.dataReachedEvidenceIds,step.evidenceId);
@@ -615,7 +640,7 @@
   function enter() {
     partOne.close(); partOne.projectProgress?.();
     partTwo.hideForStageThree?.(); partTwo.syncAllStamps?.();
-    partThree.hideForStageFour?.();
+    partThree.hideForStageFour?.(); partThree.projectProgress?.();
     state.activeStage=4;
     const url=new URL(location.href); url.searchParams.set('curation','4'); history.replaceState(history.state,'',url);
     setOpen(true); persist('已進入 Stage 4 · Data File 逐句取證'); return true;
@@ -680,7 +705,7 @@
     steps:steps.map(({target,...step})=>({...step})),targetAudit,analysisAudit,
     authoredAnalysis:{version:authoredAnalysis.version,sourceFile:authoredAnalysis.sourceFile,sourceSha256:authoredAnalysis.sourceSha256,recordCount:authoredAnalysis.recordCount,pageCounts:{...authoredAnalysis.pageCounts},records:Object.values(authoredAnalysis.records).map(record=>({...record}))},
     getState:() => ({...stateSlice(),position:current().index,stepId:current().id,total:steps.length}),
-    enter,hide:() => setOpen(false),next:completeCurrent,
+    enter,hide:() => setOpen(false),projectProgress,next:completeCurrent,
     prev:() => current().index===0?returnToPartThree():setCurrent(current().index-1),
     goById:id => { const step=stepById.get(id); if (step) setCurrent(step.index); },
     setSpotlight:value => { state.dataSpotlight=value!==false; render(false); },
@@ -704,14 +729,14 @@
   function loadStageFiveController() {
     if (document.querySelector('[data-curation-stage="5-controller"]')) return;
     const controller=document.createElement('script');
-    controller.src='super-curation-stage5.js?v=2012b2p5v18';
+    controller.src='super-curation-stage5.js?v=2012b2p5v19';
     controller.dataset.curationStage='5-controller';
     document.head.append(controller);
   }
   if (window.EDMUND_2012_B2_STAGE5) loadStageFiveController();
   else {
     const data=document.createElement('script');
-    data.src='super-curation-stage5-data.js?v=2012b2p5v18';
+    data.src='super-curation-stage5-data.js?v=2012b2p5v19';
     data.dataset.curationStage='5-data';
     data.addEventListener('load',loadStageFiveController,{once:true});
     document.head.append(data);
