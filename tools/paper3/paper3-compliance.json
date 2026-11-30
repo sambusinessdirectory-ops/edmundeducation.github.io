@@ -442,7 +442,7 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "ea631b6b5fe28609114cbf49dcd9151ba11376802642b7828de935ce16937bc1",
+      "sha256": "0c6cb4fe30da8a1dbe41c98e18dbc5b0cf393bb44350b0be43ca221a852362f2",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
