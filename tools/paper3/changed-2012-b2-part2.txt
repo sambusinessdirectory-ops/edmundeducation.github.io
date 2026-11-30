@@ -1,0 +1,17 @@
+paper3/2012-b2/super-curation-stage2-data.js
+paper3/2012-b2/super-curation-stage2.js
+paper3/2012-b2/super-curation-data.js
+paper3/2012-b2/super-curation.js
+paper3/2012-b2/super-curation.css
+docs/paper3/2012_B2_PART2_SOURCE_DOCUMENT_INVENTORY.md
+docs/paper3/2012_B2_PART2_SOURCE_MAPPING.md
+docs/paper3/2012_B2_PART2_IMPLEMENTATION_AND_QA_REPORT.md
+docs/paper3/2012_B2_PART1_SOURCE_MAPPING.md
+docs/paper3/2012_B2_PART1_IMPLEMENTATION_AND_QA_REPORT.md
+docs/paper3/PAPER3_COMPLIANCE_REPORT.md
+tools/generate-2012-b2-part1-source-mapping.mjs
+tools/generate-2012-b2-part2-source-mapping.mjs
+tools/test-2012-b2-super-curation-part1.mjs
+tools/test-2012-b2-super-curation-part2.mjs
+tools/paper3/paper3-compliance.json
+tools/paper3/changed-2012-b2-part2.txt
