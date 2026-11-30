@@ -397,7 +397,7 @@ void (async () => {
     $$('.curation-stage-item', stage).slice(0, 4).forEach((button, index) => {
       button.classList.toggle('done', rows[index].done);
       $('.curation-stage-dot', button).textContent = rows[index].done ? '✓' : String(index + 1);
-      $('.curation-stage-count', button).textContent = rows[index].done ? '完成' : rows[index].count;
+      $('.curation-stage-count', button).textContent = rows[index].count;
     });
     const writing = $('[data-p5-stage-id="writing"]', stage);
     writing.classList.toggle('done', state.writingStageComplete);
@@ -697,6 +697,7 @@ void (async () => {
     }
   }
   function enter() {
+    base.prepareStageEntry?.('writing');
     base.setOpen(false);
     const requested = new URLSearchParams(location.search).get('step');
     const direct = stepById.get(requested);

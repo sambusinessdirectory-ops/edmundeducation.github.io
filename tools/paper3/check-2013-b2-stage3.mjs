@@ -41,10 +41,11 @@ assert.equal(inventory.cueIds.length, 28);
 assert.equal(inventory.kinds.filter(kind => kind === 'podcast-review').length, 154);
 assert.deepEqual(inventory.missing, []);
 
-// Four stages are freely accessible, while Stage 5 remains genuinely locked.
-assert.equal(await page.locator('#curation-stage [data-stage-id]:not([disabled])').count(), 4);
-assert.deepEqual(await page.locator('#curation-stage [data-stage-id]').evaluateAll(nodes => nodes.map(node => node.disabled)), [false,false,false,false,true]);
-assert.deepEqual(await page.locator('#curation-stage [data-stage-id]').evaluateAll(nodes => nodes.map(node => node.classList.contains('done'))), [false,false,false,false,false]);
+// All stages are freely accessible. Direct Stage 3 entry materialises its
+// Stage 1/2 prerequisites while leaving Stage 3 itself at its first step.
+assert.equal(await page.locator('#curation-stage [data-stage-id]:not([disabled])').count(), 5);
+assert.deepEqual(await page.locator('#curation-stage [data-stage-id]').evaluateAll(nodes => nodes.map(node => node.disabled)), [false,false,false,false,false]);
+assert.deepEqual(await page.locator('#curation-stage [data-stage-id]').evaluateAll(nodes => nodes.map(node => node.classList.contains('done'))), [true,true,false,false,false]);
 assert.equal(await page.locator('#curation-step-count').textContent(), '1 / 185 步');
 assert.equal(await page.locator('#curation-podcast-player').count(), 1);
 assert.equal(await page.locator('#curation-transcript-window').count(), 1);
@@ -283,7 +284,7 @@ assert.equal(state.podcastStageComplete, true);
 assert.equal(state.podcastCompleted.length, 185);
 assert.equal(state.transcriptReviewCompleted.length, 154);
 assert.equal(await page.locator('[data-stage-id="podcast"]').evaluate(node => node.classList.contains('done')), true);
-assert.deepEqual(await page.locator('#curation-stage [data-stage-id]').evaluateAll(nodes => nodes.map(node => node.disabled)), [false,false,false,false,true]);
+assert.deepEqual(await page.locator('#curation-stage [data-stage-id]').evaluateAll(nodes => nodes.map(node => node.disabled)), [false,false,false,false,false]);
 await page.waitForTimeout(950);
 await page.screenshot({path:path.join(outputDir, '12-final-stage-complete.png')});
 

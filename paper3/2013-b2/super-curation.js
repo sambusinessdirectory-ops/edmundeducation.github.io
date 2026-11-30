@@ -427,6 +427,83 @@
     return clean;
   }
 
+  const mergeStableIds = (existing, items) => [...new Set([
+    ...(Array.isArray(existing) ? existing : []),
+    ...items.map(item => item.id)
+  ])];
+
+  // Direct stage selection is an explicit acknowledgement of the preceding
+  // teaching stages. Materialise that prerequisite progress in the saved
+  // state so later stages inherit the real annotations/counters without
+  // requiring 52 + 14 + 185 individual Next clicks.
+  function prepareStageEntry(stageId) {
+    const targetIndex = ({instructions:0, categorization:1, podcast:2, 'data-file':3, writing:4})[stageId];
+    if (!Number.isInteger(targetIndex) || targetIndex <= 0) return false;
+    const before = JSON.stringify({
+      completed:state.completed,
+      categoryCompleted:state.categoryCompleted,
+      podcastCompleted:state.podcastCompleted,
+      heardCueIds:state.heardCueIds,
+      generatedCueIds:state.generatedCueIds,
+      dataCompleted:state.dataCompleted,
+      reachedEvidenceIds:state.reachedEvidenceIds,
+      evidenceBankIds:state.evidenceBankIds
+    });
+
+    state.completed = mergeStableIds(state.completed, steps);
+    state.stageComplete = state.completed.length === steps.length;
+
+    if (targetIndex >= 2) {
+      state.categoryCompleted = mergeStableIds(state.categoryCompleted, categories);
+      state.categoryStageComplete = state.categoryCompleted.length === categories.length;
+    }
+
+    if (targetIndex >= 3) {
+      state.podcastCompleted = mergeStableIds(state.podcastCompleted, podcastSteps);
+      state.transcriptReviewCompleted = mergeStableIds(
+        state.transcriptReviewCompleted,
+        podcastSteps.filter(item => item.kind === 'podcast-review')
+      );
+      state.heardCueIds = [...new Set([...state.heardCueIds, ...podcastModel.cues.map(item => item.id)])];
+      state.generatedCueIds = [...new Set([...state.generatedCueIds, ...podcastModel.cues.map(item => item.id)])];
+      state.podcastPosition = podcastSteps.length - 1;
+      state.podcastCurrentStepId = podcastSteps[state.podcastPosition].id;
+      state.podcastCurrentTime = podcastModel.audio.segmentDuration;
+      state.podcastStageComplete = state.podcastCompleted.length === podcastSteps.length;
+    }
+
+    if (targetIndex >= 4) {
+      // Stage 5 begins after the first 52 audited Stage 4 records. Preserve
+      // every later record if the learner has already progressed beyond 52.
+      const writingPrerequisites = dataSteps.slice(0, Math.min(52, dataSteps.length));
+      state.dataCompleted = mergeStableIds(state.dataCompleted, writingPrerequisites);
+      state.reachedEvidenceIds = mergeStableIds(state.reachedEvidenceIds, writingPrerequisites);
+      state.evidenceBankIds = mergeStableIds(
+        state.evidenceBankIds,
+        writingPrerequisites.filter(item => item.bank)
+      );
+      if (state.dataPosition < writingPrerequisites.length - 1) {
+        state.dataPosition = writingPrerequisites.length - 1;
+        state.dataCurrentStepId = writingPrerequisites[state.dataPosition]?.id || state.dataCurrentStepId;
+      }
+      state.dataStageComplete = state.dataCompleted.length === dataSteps.length;
+    }
+
+    const after = JSON.stringify({
+      completed:state.completed,
+      categoryCompleted:state.categoryCompleted,
+      podcastCompleted:state.podcastCompleted,
+      heardCueIds:state.heardCueIds,
+      generatedCueIds:state.generatedCueIds,
+      dataCompleted:state.dataCompleted,
+      reachedEvidenceIds:state.reachedEvidenceIds,
+      evidenceBankIds:state.evidenceBankIds
+    });
+    if (before === after) return false;
+    state.updated = Date.now();
+    return true;
+  }
+
   const wrapperUpdated = wrapper => Math.max(0, ...Object.values(wrapper?.slots || {}).map(slot => Math.max(Number(slot?.updated) || 0, Number(slot?.writingState?.updated) || 0)));
   const readStoredWrapper = storage => {
     try {
@@ -1328,17 +1405,15 @@
     for (const [index, stageItem] of model.stages.entries()) {
       const button = $(`[data-stage-id="${stageItem.id}"]`, stage);
       const active = index === activeStageIndex;
-      // Free access is independent of completion: visiting Stage 3 must not
-      // falsely award completion ticks to Stage 1 or Stage 2.
-      const done = (inDataFile() && index < 3) || (index === 0 && state.stageComplete) || (index === 1 && state.categoryStageComplete) || (index === 2 && state.podcastStageComplete) || (index === 3 && state.dataStageComplete);
+      const done = (index === 0 && state.stageComplete) || (index === 1 && state.categoryStageComplete) || (index === 2 && state.podcastStageComplete) || (index === 3 && state.dataStageComplete);
       button.classList.toggle('active', active);
       button.classList.toggle('done', done);
       button.disabled = false;
       button.toggleAttribute('aria-current', active);
       $('.curation-stage-dot', button).textContent = done ? '✓' : String(index + 1);
       $('.curation-stage-count', button).textContent = index === 0
-        ? (state.stageComplete || inDataFile() ? '完成' : `${state.position + 1}/${steps.length}`)
-        : (index === 1 ? (state.categoryStageComplete || inDataFile() ? '完成' : `${state.categoryPosition + 1}/${categories.length}`) : (index === 2 ? (state.podcastStageComplete || inDataFile() ? '完成' : `${state.podcastPosition + 1}/${podcastSteps.length}`) : (index === 3 ? (state.dataStageComplete ? '完成' : `${state.dataPosition + 1}/${dataSteps.length}`) : (state.writingState?.writingStageComplete ? '完成' : '可選擇'))));
+        ? `${state.completed.length}/${steps.length}`
+        : (index === 1 ? `${state.categoryCompleted.length}/${categories.length}` : (index === 2 ? `${state.podcastCompleted.length}/${podcastSteps.length}` : (index === 3 ? `${state.dataCompleted.length}/${dataSteps.length}` : (state.writingState?.writingStageComplete ? '完成' : '可選擇'))));
     }
     $('.curation-stage-fill', stage).style.width = `${activeStageIndex * 20}%`;
     persist();
@@ -1365,6 +1440,7 @@
   }
 
   function switchStage(stageId, options = {}) {
+    prepareStageEntry(stageId);
     state.activeStage = ['categorization','podcast','data-file'].includes(stageId) ? stageId : 'instructions';
     render(options.focus !== false);
   }
@@ -1513,7 +1589,11 @@
   $('[data-stage-id="categorization"]', stage).addEventListener('click', () => switchStage('categorization'));
   $('[data-stage-id="podcast"]', stage).addEventListener('click', () => switchStage('podcast'));
   $('[data-stage-id="data-file"]', stage).addEventListener('click', () => switchStage('data-file'));
-  $('[data-stage-id="writing"]', stage).addEventListener('click', () => window.__EDMUND_2013_STAGE5__?.enter());
+  $('[data-stage-id="writing"]', stage).addEventListener('click', () => {
+    prepareStageEntry('writing');
+    persist('Stage 5 前置進度已保存：Stages 1–3 完成，Stage 4 至少 52/207。');
+    window.__EDMUND_2013_STAGE5__?.enter();
+  });
   window.addEventListener('edmund:2013-stage5-state', event => {
     if (!event.detail || typeof event.detail !== 'object') return;
     state.writingState = event.detail;
@@ -1730,6 +1810,7 @@
       if (dataItem) { switchStage('data-file', {focus:false}); goTo(dataItem.index); }
     },
     switchStage,
+    prepareStageEntry,
     setOpen,
     writeDurableWrapper,
     reset: () => { state = blankState(); render(); }
@@ -1782,6 +1863,7 @@
     } else if (['1', 'part1', 'stage1', 'instructions'].includes(String(queryStage).toLowerCase())) {
       state.activeStage = 'instructions';
     }
+    prepareStageEntry(state.activeStage);
     render();
     if (queryOpen || queryStage || queryStep || state.open) setOpen(true);
   });

@@ -77,9 +77,9 @@ const geometry = await page.evaluate(() => {
 });
 assert.ok(geometry.bankLeft > geometry.dockRight);
 assert.ok(geometry.bankRight <= geometry.viewport);
-assert.equal(await page.locator('[data-stage-id="instructions"] .curation-stage-count').textContent(), '完成');
-assert.equal(await page.locator('[data-stage-id="categorization"] .curation-stage-count').textContent(), '完成');
-assert.equal(await page.locator('[data-stage-id="podcast"] .curation-stage-count').textContent(), '完成');
+assert.equal(await page.locator('[data-stage-id="instructions"] .curation-stage-count').textContent(), '52/52');
+assert.equal(await page.locator('[data-stage-id="categorization"] .curation-stage-count').textContent(), '14/14');
+assert.equal(await page.locator('[data-stage-id="podcast"] .curation-stage-count').textContent(), '185/185');
 assert.equal(await page.locator('.curation-category-stamps .curation-fact-stamp').count(), 8);
 assert.equal(await page.locator('.curation-note-stamps .curation-fact-stamp').count(), 2);
 assert.equal(await page.locator('.curation-note-noise').count(), 3);
@@ -100,12 +100,14 @@ assert.ok(generatedBeforeStage4 > 0, 'Stage 3 seek should generate reached podca
 await page.waitForTimeout(260);
 await page.locator('[data-stage-id="data-file"]').click();
 assert.equal(await page.locator('textarea[data-note="3-1"]').inputValue(), '我的 Stage 3 筆記');
-assert.equal(await page.locator('.curation-generated-notes li').count(), generatedBeforeStage4, 'Stage 4 must preserve generated Stage 3 notes');
+const generatedAfterStage4 = await page.locator('.curation-generated-notes li').count();
+assert.ok(generatedAfterStage4 >= generatedBeforeStage4, 'Stage 4 must preserve reached notes and complete the remaining Stage 3 notes');
+assert.equal((await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState())).podcastCompleted.length, 185);
 await page.reload({waitUntil:'networkidle'});
 await page.waitForFunction(() => window.__EDMUND_2013_SUPER_CURATION__?.getState().activeStage === 'data-file');
 await page.waitForTimeout(120);
 assert.equal(await page.locator('textarea[data-note="3-1"]').inputValue(), '我的 Stage 3 筆記');
-assert.equal(await page.locator('.curation-generated-notes li').count(), generatedBeforeStage4, 'Stage 4 reload must restore generated Stage 3 notes');
+assert.equal(await page.locator('.curation-generated-notes li').count(), generatedAfterStage4, 'Stage 4 reload must restore the completed Stage 3 notes');
 await page.locator('#curation-spotlight').uncheck();
 assert.equal(await page.locator('.curation-mask:not([hidden])').count(), 0);
 await page.screenshot({path:path.join(outputDir, '01-first-step.png'), fullPage:false});
@@ -144,7 +146,7 @@ assert.equal(state.dataCompleted.length, 207);
 assert.equal(state.reachedEvidenceIds.length, 207);
 assert.equal(state.evidenceBankIds.length, inventory.bankCount);
 assert.equal(await page.locator('#curation-next').isDisabled(), true);
-assert.equal(await page.locator('[data-stage-id="data-file"] .curation-stage-count').textContent(), '完成');
+assert.equal(await page.locator('[data-stage-id="data-file"] .curation-stage-count').textContent(), '207/207');
 await page.screenshot({path:path.join(outputDir, '04-final-step.png'), fullPage:false});
 
 await page.reload({waitUntil:'networkidle'});

@@ -295,50 +295,50 @@
     },
     {
       "path": "tools/paper3/check-2013-b2-stage4.mjs",
-      "sha256": "8bd228c6ce57ba4cbef533242f4e7f0bd8e7b02fd25dc7690418b71584c2a952",
+      "sha256": "d5c596795157292ac92f2deb7a9473e64329e1f618892a71947a62800e83d6ed",
       "requirements": [
         "V7-NOTE-02",
         "V7-STATE-02",
         "V7-TEST-01",
         "V7-TEST-02"
       ],
-      "evidence": "Runs all 207 Stage 4 steps and verifies that the released Stage 5 remains freely accessible.",
+      "evidence": "Runs all 207 Stage 4 steps, verifies numeric prerequisite counts and confirms Stage 4 completes the remaining Stage 3 cue/note ledger without losing learner notes.",
       "status": "verified"
     },
     {
       "path": "tools/paper3/check-2013-b2-stage1.mjs",
-      "sha256": "de1abe1227c444a9bf9cc494d26289ceed99e7abfbf05ac7dbee5a60f762cae9",
+      "sha256": "bf7529630428103605864fc8b38a0b3b185c6f23be023eaef3dfa76ab17fb79f",
       "requirements": [
         "V7-BOSS-01",
         "V7-STATE-01",
         "V7-TEST-01",
         "V7-TEST-02"
       ],
-      "evidence": "Retains the 52-step Stage 1 forward/reverse suite and verifies free access to all five released stages.",
+      "evidence": "Retains the 52-step Stage 1 forward/reverse suite, verifies numeric 52/52 completion and free access to all five stages.",
       "status": "verified"
     },
     {
       "path": "tools/paper3/check-2013-b2-stage2.mjs",
-      "sha256": "9ad58afcbd0f338129222f464cf4e77dbb83e00e504fee7bce07d02017a3402d",
+      "sha256": "6f4a5685283871de2fb08b8a55497a2e72927898c9789101e6e9c283c972471f",
       "requirements": [
         "V7-SRC-01",
         "V7-STATE-01",
         "V7-NAV-01",
         "V7-TEST-01"
       ],
-      "evidence": "Retains the 14-step classification suite and verifies free access to all five released stages.",
+      "evidence": "Retains the 14-step classification suite and verifies Stage 2 direct entry materialises all 52 Stage 1 prerequisite records.",
       "status": "verified"
     },
     {
       "path": "tools/paper3/check-2013-b2-stage3.mjs",
-      "sha256": "6f2dd1186aed8c8cb560ca37bb3f327585a2887fe4665d01ba2b9587e1f2bf9c",
+      "sha256": "0edefd9cd05b148288a6996a66b4ec5ce0c53dab5a9fdf4fc667bc9fe3bb1579",
       "requirements": [
         "V7-SRC-01",
         "V7-STATE-01",
         "V7-NAV-01",
         "V7-TEST-01"
       ],
-      "evidence": "Retains the full 185-step podcast/transcript journey and updates only the expected Stage 4 access state.",
+      "evidence": "Retains the full 185-step podcast/transcript journey, verifies Stage 1/2 cumulative entry and confirms all five stages remain freely selectable.",
       "status": "verified"
     },
     {
@@ -442,7 +442,7 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "db2e8087d2cef8ad6c50c406bf603f65f156b866ea092428c80928bb137aa6c1",
+      "sha256": "0c6cb4fe30da8a1dbe41c98e18dbc5b0cf393bb44350b0be43ca221a852362f2",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
@@ -474,7 +474,7 @@
     },
     {
       "path": "paper3/2013-b2/super-curation-stage5-v2.js",
-      "sha256": "0b3b11f4bedae7d501b4edd8a19547c929ff0152296687e1138cee3a84ea2cc6",
+      "sha256": "3d3c5a711bec840c75755fa606493361f3323540ee166d1a75816379ff132e2a",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
@@ -483,7 +483,7 @@
         "V7-A11Y-01",
         "V7-TEST-01"
       ],
-      "evidence": "Waits for durable restoration before mounting Stage 5 and preserves the combined Stage 1–5 wrapper in IndexedDB when localStorage rejects writes.",
+      "evidence": "Waits for durable restoration, materialises the Stage 5 prerequisite handoff and renders explicit 52/52, 14/14, 185/185 and 52/207 counters while preserving the combined wrapper.",
       "status": "verified"
     },
     {
@@ -499,37 +499,37 @@
     },
     {
       "path": "paper3/2013-b2/index.html",
-      "sha256": "a5da83085f70ddc63ea619fb0a07c260a89a828175fdcca6b0a649c144a81ad9",
+      "sha256": "4261b30fc8c1b087736815e35e57bfdcb5314feef290c4be6da8c6abf8b572ba",
       "requirements": [
         "V7-GOV-01",
         "V7-STATE-01",
         "V7-TEST-01"
       ],
-      "evidence": "Loads the durable quota-safe shared and Stage 5 controllers under cache version 20261130f.",
+      "evidence": "Loads the cumulative direct-stage shared and Stage 5 controllers under cache version 20261130g.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "f472f2db6e6deff488fd0e69eff18a0816c1a74bce32b0c50007a8027386a663",
+      "sha256": "d356517b55c0d3669f165a8291c567c78051cd81e6368e120ea8350a03ba1dfd",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
         "V7-NAV-01",
         "V7-A11Y-01"
       ],
-      "evidence": "Restores the newest stable-ID wrapper from local, session or IndexedDB storage and writes a durable IndexedDB copy when localStorage is full.",
+      "evidence": "Backfills stable prerequisite IDs on direct stage entry, preserves later existing progress, renders numeric rail counts and retains durable local/session/IndexedDB restoration.",
       "status": "verified"
     },
     {
       "path": "tools/paper3/check-2013-b2-stage5-v2.mjs",
-      "sha256": "b630685e0d17ae10de7fae8836875448780c21a99127cacdd692bce190f3f6fc",
+      "sha256": "0d19f24499e003193e37e305442bbe0f0b3904f4eb10270b1a42df7659a96954",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
         "V7-TEST-01",
         "V7-TEST-02"
       ],
-      "evidence": "Runs all 180 Stage 5 steps, 67 routes and a forced quota failure followed by new-tab restoration from IndexedDB with non-empty Stages 1–4 and a podcast note.",
+      "evidence": "Clicks Stage 1→2→3→4→5 without intermediate Next actions, asserts 52/52, 14/14, 185/185 and 52/207 across reload, then runs all 180 Stage 5 steps, 67 routes and forced-quota new-tab restoration.",
       "status": "verified"
     }
   ],
@@ -1172,7 +1172,7 @@
     {
       "id": "P3-2013-P5-CONTROLLER",
       "path": "paper3/2013-b2/super-curation-stage5-v2.js",
-      "sha256": "0b3b11f4bedae7d501b4edd8a19547c929ff0152296687e1138cee3a84ea2cc6",
+      "sha256": "3d3c5a711bec840c75755fa606493361f3323540ee166d1a75816379ff132e2a",
       "status": "verified",
       "requirementIds": [
         "V7-STATE-01",
@@ -1189,7 +1189,7 @@
         "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; after forced localStorage quota failure, a new tab restored non-empty earlier-stage records and a native podcast note from IndexedDB without browser errors"
+        "Direct Stage 1→2→3→4→5 clicks produced 52/52, 14/14, 185/185 and 52/207 without intermediate Next actions; reload and forced-quota new-tab restoration preserved the same state without browser errors"
       ]
     },
     {
@@ -1215,7 +1215,7 @@
     {
       "id": "P3-2013-P5-INDEX",
       "path": "paper3/2013-b2/index.html",
-      "sha256": "a5da83085f70ddc63ea619fb0a07c260a89a828175fdcca6b0a649c144a81ad9",
+      "sha256": "4261b30fc8c1b087736815e35e57bfdcb5314feef290c4be6da8c6abf8b572ba",
       "status": "verified",
       "requirementIds": [
         "V7-GOV-01",
@@ -1229,13 +1229,13 @@
         "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; after forced localStorage quota failure, a new tab restored non-empty earlier-stage records and a native podcast note from IndexedDB without browser errors"
+        "Cache version 20261130g served the cumulative direct-stage controllers; Stages 1–5 browser suites and reload verification passed"
       ]
     },
     {
       "id": "P3-2013-P5-SHARED",
       "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "f472f2db6e6deff488fd0e69eff18a0816c1a74bce32b0c50007a8027386a663",
+      "sha256": "d356517b55c0d3669f165a8291c567c78051cd81e6368e120ea8350a03ba1dfd",
       "status": "verified",
       "requirementIds": [
         "V7-STATE-01",
@@ -1250,7 +1250,7 @@
         "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; after forced localStorage quota failure, a new tab restored non-empty earlier-stage records and a native podcast note from IndexedDB without browser errors"
+        "Stable prerequisite IDs, podcast cue/note ledgers and the first 52 Stage 4 records are materialised on later-stage entry; existing later progress is retained and durable reload passes"
       ]
     },
     {

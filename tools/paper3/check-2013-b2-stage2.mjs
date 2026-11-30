@@ -43,14 +43,15 @@ assert.deepEqual(inventory.categoryKinds, [
 ]);
 assert.deepEqual(inventory.missing, [], 'every Part 1 and Stage 2 target must resolve');
 
-// Stage 2 and every stable step are directly accessible without completing
-// Stage 1. Explicit URL navigation must override any saved active stage.
+// Stage 2 and every stable step are directly accessible. Selecting Stage 2
+// materialises all 52 prerequisite Stage 1 records without 52 Next clicks.
 assert.equal(await page.locator('#curation-stage [data-stage-id]:not([disabled])').count(), 5);
 assert.equal(await page.locator('[data-stage-id="categorization"]').isDisabled(), false);
 assert.equal(await page.locator('[data-stage-id="podcast"]').isDisabled(), false);
 await page.locator('[data-stage-id="categorization"]').click();
 let state = await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState());
-assert.equal(state.stageComplete, false);
+assert.equal(state.stageComplete, true);
+assert.equal(state.completed.length, 52);
 assert.equal(state.activeStage, 'categorization');
 assert.equal(state.categoryCurrentStepId, inventory.categoryIds[0]);
 assert.equal(await page.locator('#curation-step-count').textContent(), '1 / 14 步');
@@ -60,7 +61,8 @@ assert.equal((await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.ge
 await page.goto(`${base}/paper3/2013-b2/?curation=1&stage=2&step=${inventory.categoryIds[13]}`, {waitUntil:'networkidle'});
 await page.waitForFunction(id => window.__EDMUND_2013_SUPER_CURATION__?.getState().categoryCurrentStepId === id, inventory.categoryIds[13]);
 state = await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState());
-assert.equal(state.stageComplete, false);
+assert.equal(state.stageComplete, true);
+assert.equal(state.completed.length, 52);
 assert.equal(state.activeStage, 'categorization');
 assert.equal(await page.locator('#curation-step-count').textContent(), '14 / 14 步');
 
@@ -277,8 +279,8 @@ assert.equal(Object.values(state.categorySelections).some(selection => Object.ha
 assert.deepEqual(state.bookmarks, ['2013-category-03-note-sheet-overview']);
 assert.equal(await page.locator('.curation-fact-stamp').filter({hasText:'?'}).count(), 0);
 
-// A v2 save that entered Stage 2 before recording Stage 1 completion must stay
-// in Stage 2 after migration; completion and access are independent.
+// A v2 save that entered Stage 2 before recording Stage 1 completion stays in
+// Stage 2 and receives the current cumulative prerequisite backfill.
 await page.evaluate(categoryId => {
   localStorage.setItem('edmund-paper3-2013-b2-super-curation-stage1-v1', JSON.stringify({
     version:'2013-b2-stage2-v2', activeSlot:'1', slots:{1:{
@@ -292,7 +294,8 @@ await page.evaluate(categoryId => {
 }, inventory.categoryIds[3]);
 await page.waitForFunction(id => window.__EDMUND_2013_SUPER_CURATION__?.getState().categoryCurrentStepId === id, inventory.categoryIds[3]);
 state = await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState());
-assert.equal(state.stageComplete, false);
+assert.equal(state.stageComplete, true);
+assert.equal(state.completed.length, 52);
 assert.equal(state.activeStage, 'categorization');
 assert.equal(await page.locator('[data-stage-id="categorization"]').isDisabled(), false);
 
