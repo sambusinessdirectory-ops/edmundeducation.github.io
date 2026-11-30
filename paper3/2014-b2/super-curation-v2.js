@@ -8,24 +8,26 @@
   const stage5 = window.EDMUND_2014_B2_CURATION_STAGE5;
   if (!lesson?.steps?.length || !stage2?.steps?.length || !stage3?.cues?.length || !stage4?.records?.length || !stage5?.steps?.length || !document.querySelector('#page-4 .email-window')) return;
 
-  const SCHEMA = 5;
-  const VERSION = stage5.version;
+  const SCHEMA = 6;
+  const VERSION = stage4.version;
+  const PREVIOUS_VERSION_CURRENT = stage5.version;
   const LEGACY_VERSION = '2014-b2-super-curation-stage1-v3';
   const PREVIOUS_VERSION_V1 = '2014-b2-super-curation-stage2-v1';
   const PREVIOUS_VERSION_V2 = '2014-b2-super-curation-stage2-v2';
   const PREVIOUS_VERSION_V3 = '2014-b2-super-curation-stage2-v3';
   const PREVIOUS_VERSION_STAGE3 = stage3.version;
-  const PREVIOUS_VERSION_STAGE4 = stage4.version;
+  const PREVIOUS_VERSION_STAGE4 = '2014-b2-super-curation-stage4-v1';
   const PREVIOUS_VERSION_STAGE5 = '2014-b2-super-curation-stage5-v1';
   const stageOrder = ['instruction', 'categorize', 'podcast', 'data', 'writing'];
   const stage4SourceById = new Map(stage4.inventory.map(source => [source.id, source]));
+  const stage4EvidenceById = new Map((stage4.evidence || []).map(record => [record.id, record]));
   const stage4Kind = record => record.type === 6 ? 'noise' : record.type >= 4 ? 'hint' : record.task;
   const stage4Routes = new Map([
     ['p09-squeers-letter-005', {selector:'#page-9 .newspaper-sheet', label:'查核免費孤兒計劃：醫院並非只為賺錢'}],
     ['p09-squeers-letter-009', {selector:'#page-7 .newspaper-sheet', label:'返回較早報道：主人棄養、外來魚與生態損害'}],
     ['p09-squeers-letter-011', {selector:'#page-11 .email-window', label:'前往較後電郵：疾病率低的條件與風險界線'}],
     ['p09-squeers-letter-012', {selector:'#page-11 .email-window', label:'前往較後電郵：公眾安全指控的限定證據'}]
-  ]);
+  ].map(([id, route]) => [stage4.evidenceUnitMap?.[id] || stage4.legacyPositionMap?.[id] || id, route]));
   const stepsByStage = {
     instruction: lesson.steps.map((step, index) => ({...step, stage: 'instruction', index})),
     categorize: stage2.steps.map((step, index) => ({...step, stage: 'categorize', index})),
@@ -89,17 +91,26 @@
     };
   }
 
-  function restore(raw) {
+  function restore(raw, legacyStage4 = false) {
     const clean = blankState();
     if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return clean;
     const knownFor = (stage, list) => [...new Set((Array.isArray(list) ? list : []).filter(id => stepsByStage[stage].some(step => step.id === id)))];
+    const unitForLegacyId = id => stepById.get(id) || stepById.get(stage4.legacyPositionMap?.[id]) || stepById.get(stage4.evidenceUnitMap?.[id]);
     clean.currentStage = stageOrder.includes(raw.currentStage) ? raw.currentStage : clean.currentStage;
     for (const stage of stageOrder) {
-      if (stepsByStage[stage].some(step => step.id === raw.positions?.[stage])) clean.positions[stage] = raw.positions[stage];
-      clean.completed[stage] = knownFor(stage, raw.completed?.[stage]);
+      if (stage === 'data' && legacyStage4) {
+        const position = unitForLegacyId(raw.positions?.data);
+        if (position?.stage === 'data') clean.positions.data = position.id;
+        const oldCompleted = new Set(Array.isArray(raw.completed?.data) ? raw.completed.data : []);
+        clean.completed.data = stepsByStage.data.filter(step => step.legacyRecordIds?.length && step.legacyRecordIds.every(id => stage4.recordMappings?.[id]?.length === 1 && oldCompleted.has(id))).map(step => step.id);
+      } else {
+        if (stepsByStage[stage].some(step => step.id === raw.positions?.[stage])) clean.positions[stage] = raw.positions[stage];
+        clean.completed[stage] = knownFor(stage, raw.completed?.[stage]);
+      }
     }
     clean.completedStages = [...new Set((Array.isArray(raw.completedStages) ? raw.completedStages : []).filter(stage => stageOrder.includes(stage)))];
-    clean.bookmarks = [...new Set((Array.isArray(raw.bookmarks) ? raw.bookmarks : []).filter(id => stepById.has(id)))];
+    if (legacyStage4 && clean.completed.data.length !== stepsByStage.data.length) clean.completedStages = clean.completedStages.filter(stage => stage !== 'data');
+    clean.bookmarks = [...new Set((Array.isArray(raw.bookmarks) ? raw.bookmarks : []).map(id => legacyStage4 ? (unitForLegacyId(id)?.id || id) : id).filter(id => stepById.has(id)))];
     clean.spotlight = raw.spotlight !== false;
     clean.open = raw.open === true;
     if (raw.categories && typeof raw.categories === 'object' && !Array.isArray(raw.categories)) {
@@ -111,6 +122,7 @@
     }
     if (raw.helpDrafts && typeof raw.helpDrafts === 'object' && !Array.isArray(raw.helpDrafts)) {
       clean.helpDrafts = Object.fromEntries(Object.entries(raw.helpDrafts)
+        .map(([id, value]) => [legacyStage4 ? (unitForLegacyId(id)?.id || id) : id, value])
         .filter(([id, value]) => stepById.has(id) && typeof value === 'string')
         .map(([id, value]) => [id, value.slice(0, 4000)]));
     }
@@ -127,8 +139,12 @@
       followTranscript: raw.podcast?.followTranscript !== false
     };
     const rawHighest = Number(raw.data?.highestReached);
-    clean.data.highestReached = Number.isInteger(rawHighest) ? Math.max(-1, Math.min(stepsByStage.data.length - 1, rawHighest)) : -1;
-    clean.data.detourFrom = stepById.has(raw.data?.detourFrom) ? raw.data.detourFrom : null;
+    if (legacyStage4 && Number.isInteger(rawHighest) && rawHighest >= 0) {
+      const oldRecord = stage4.evidence?.[Math.min(rawHighest, stage4.evidence.length - 1)];
+      clean.data.highestReached = oldRecord ? (unitForLegacyId(oldRecord.id)?.index ?? -1) : -1;
+    } else clean.data.highestReached = Number.isInteger(rawHighest) ? Math.max(-1, Math.min(stepsByStage.data.length - 1, rawHighest)) : -1;
+    const restoredDetour = legacyStage4 ? unitForLegacyId(raw.data?.detourFrom)?.id : raw.data?.detourFrom;
+    clean.data.detourFrom = stepById.has(restoredDetour) ? restoredDetour : null;
     clean.data.detourTarget = typeof raw.data?.detourTarget === 'string' ? raw.data.detourTarget : null;
     const writing = raw.writing && typeof raw.writing === 'object' && !Array.isArray(raw.writing) ? raw.writing : {};
     clean.writing.task = ['A','B','C'].includes(writing.task) ? writing.task : 'A';
@@ -179,11 +195,12 @@
   try {
     const stored = JSON.parse(localStorage.getItem(lesson.storageKey) || 'null');
     if (stored?.schema === SCHEMA && stored.version === VERSION) state = restore(stored.state);
-    else if (stored?.schema === 4 && stored.version === PREVIOUS_VERSION_STAGE5) state = restore(stored.state);
-    else if (stored?.schema === 3 && stored.version === PREVIOUS_VERSION_STAGE4) state = restore(stored.state);
-    else if (stored?.schema === 2 && stored.version === PREVIOUS_VERSION_STAGE3) state = restore(stored.state);
-    else if (stored?.schema === 2 && stored.version === PREVIOUS_VERSION_V3) state = restore(stored.state);
-    else if (stored?.schema === 2 && stored.version === PREVIOUS_VERSION_V2) state = restore(stored.state);
+    else if (stored?.schema === 5 && stored.version === PREVIOUS_VERSION_CURRENT) state = restore(stored.state, true);
+    else if (stored?.schema === 4 && stored.version === PREVIOUS_VERSION_STAGE5) state = restore(stored.state, true);
+    else if (stored?.schema === 3 && stored.version === PREVIOUS_VERSION_STAGE4) state = restore(stored.state, true);
+    else if (stored?.schema === 2 && stored.version === PREVIOUS_VERSION_STAGE3) state = restore(stored.state, true);
+    else if (stored?.schema === 2 && stored.version === PREVIOUS_VERSION_V3) state = restore(stored.state, true);
+    else if (stored?.schema === 2 && stored.version === PREVIOUS_VERSION_V2) state = restore(stored.state, true);
     else if (stored?.schema === 2 && stored.version === PREVIOUS_VERSION_V1) state = migrateStage2V1(stored.state);
     else if (stored?.schema === 1 && stored.version === LEGACY_VERSION) state = migrateLegacy(stored.state);
   } catch (error) {
@@ -286,7 +303,7 @@
     for (let index = 0; index < chars.length; index += 1) {
       let char = chars[index].char.normalize('NFKC').replace(/[’‘]/g, "'").replace(/[–—−]/g, '-').toLocaleLowerCase();
       if (/[¹²³]/u.test(chars[index].char)) continue;
-      if (/[123]/.test(char) && isAlphaNum(chars[index - 1]?.char || '') && /\s/u.test(chars[index + 1]?.char || '')) continue;
+      if (/[123]/.test(char) && /\p{L}/u.test(chars[index - 1]?.char || '') && /\s/u.test(chars[index + 1]?.char || '')) continue;
       char = isAlphaNum(char) ? char : ' ';
       if (char === ' ' && normalized.at(-1) === ' ') continue;
       normalized.push(char); map.push(chars[index]);
@@ -298,8 +315,8 @@
   }
 
   function normalizeLoose(value) {
-    return String(value).normalize('NFKC').replace(/(?<=\p{L})[123](?=\s)/gu, '').replace(/[’‘]/g, "'")
-      .replace(/[¹²³]/g, '').replace(/[–—−]/g, '-').toLocaleLowerCase()
+    return String(value).replace(/[¹²³]/g, '').normalize('NFKC').replace(/(?<=\p{L})[123](?=\s)/gu, '').replace(/[’‘]/g, "'")
+      .replace(/[–—−]/g, '-').toLocaleLowerCase()
       .replace(/[^\p{L}\p{N}]+/gu, ' ').trim().replace(/\s+/g, ' ');
   }
 
@@ -329,7 +346,7 @@
       if (primary) step.target = existing;
       return existing;
     }
-    const range = locateLooseRange(root, phrase);
+    const range = locateRange(root, phrase) || locateLooseRange(root, phrase);
     if (!range) {
       targetAudit.push({stepId:step.id, selector:step.targetSelector, phrase, reason:'stage4-phrase-missing'});
       return null;
@@ -358,7 +375,10 @@
     const marks = [];
     for (const [index, phrase] of step.matchSegments.entries()) {
       const mark = markStage4Segment(step, phrase, index === 0);
-      if (mark) marks.push(mark);
+      if (mark) {
+        mark.dataset.stepIds = [...new Set([...(mark.dataset.stepIds || '').split(',').filter(Boolean), step.id, ...(step.evidenceIds || []), ...(step.legacyRecordIds || [])])].join(',');
+        marks.push(mark);
+      }
     }
     if (!step.target) step.target = sourceRoot;
     stage4MarksByStep.set(step.id, marks);
@@ -624,6 +644,10 @@
   for (const step of stepsByStage.podcast) step.target = step.field ? noteFields.get(step.field)?.field : $('#page-3 .conference-notes');
 
   const stage4RecordById = new Map(stepsByStage.data.map(step => [step.id, step]));
+  for (const [evidenceId, unitId] of Object.entries(stage4.evidenceUnitMap || {})) {
+    const unit = stepById.get(unitId);
+    if (unit) stage4RecordById.set(evidenceId, unit);
+  }
   const stage3CueById = new Map(stepsByStage.podcast.map(step => [step.id, step]));
   const practice = make('article', 'paper-page curation-practice-page');
   practice.id = 'practice'; practice.dataset.kind = 'practice';
@@ -689,7 +713,7 @@
     if (step.stage === 'data') {
       const labels = {
         1:'Task A 可用事實', 2:'Task B 可用事實', 3:'Task C 可用事實',
-        4:'證據限定／語境', 5:'來源指路／結構', 6:'不取材：只刪去此精確片語'
+        4:'證據限定／語境', 5:'來源指路／結構', 6:'不取材：此完整來源單位不入庫'
       };
       return `Stage 4 · 類型 ${step.type} · ${labels[step.type]}`;
     }
@@ -726,7 +750,7 @@
     }
     if (step.stage === 'writing' && step.kind === 'essay-source') {
       const source = stage4RecordById.get(step.evidenceId);
-      for (const mark of stage4MarksByStep.get(step.evidenceId) || []) mark.classList.add('is-revealed','is-current');
+      for (const mark of stage4MarksByStep.get(source?.id) || []) mark.classList.add('is-revealed','is-current');
       if (source) step.target = source.target;
       const cue = stage3CueById.get(step.evidenceId);
       if (cue) {
@@ -788,21 +812,22 @@
 
   function renderDataMap(step) {
     $('#curation-map-title').textContent = 'Stage 4 · 證據庫';
-    $('#curation-map-intro').textContent = '只收錄目前位置以前可直接取用的原子事實。點選任何證據可返回來源；後退時，未到達項目會同步收回。';
+    $('#curation-map-intro').textContent = '主線按原卷來源單位逐步閱讀；證據庫只收錄目前位置以前可直接取用的 Fact Line。點選任何證據可返回它所在的完整來源句。';
+    const reachedEvidence = (stage4.evidence || []).filter(record => record.bankEligible).map(record => ({record, unit:stage4RecordById.get(record.id)})).filter(item => item.unit && item.unit.index <= step.index);
     for (const task of ['A', 'B', 'C', '?']) {
       const card = $(`.curation-task-map [data-task="${task}"]`);
       card.hidden = task === '?';
       if (task === '?') continue;
-      const relevant = stepsByStage.data.filter(item => item.index <= step.index && item.bankEligible && item.task === task);
+      const relevant = reachedEvidence.filter(item => item.record.task === task);
       card.classList.toggle('is-revealed', relevant.length > 0);
       $('strong', card).textContent = String(relevant.length);
       const list = $('ol', card);
       list.replaceChildren(...relevant.map(item => {
         const li = make('li', 'curation-evidence-item');
-        const button = make('button', 'curation-evidence-jump', item.heading);
-        button.type = 'button'; button.dataset.evidenceId = item.id;
-        button.setAttribute('aria-label', `返回來源：${item.heading}`);
-        li.append(button, make('small', '', `第 ${item.page} 頁 · ${stage4SourceById.get(item.sourceId).title}`));
+        const button = make('button', 'curation-evidence-jump', item.record.heading);
+        button.type = 'button'; button.dataset.evidenceId = item.record.id;
+        button.setAttribute('aria-label', `返回來源：${item.record.heading}`);
+        li.append(button, make('small', '', `第 ${item.unit.page} 頁 · ${stage4SourceById.get(item.unit.sourceId).title}`));
         return li;
       }));
     }
@@ -810,8 +835,8 @@
 
   const words = value => (String(value).trim().match(/\S+/g) || []).length;
   const evidenceMeta = id => {
-    const item = stage4RecordById.get(id);
-    if (item) return {id,kind:'Stage 4',title:item.heading,page:item.page,source:stage4SourceById.get(item.sourceId)?.title || item.sourceId,phrase:item.excerpt,reached:item.index <= state.data.highestReached};
+    const item = stage4RecordById.get(id), evidenceItem = stage4EvidenceById.get(id);
+    if (item) return {id,kind:'Stage 4',title:evidenceItem?.heading || item.heading,page:item.page,source:stage4SourceById.get(item.sourceId)?.title || item.sourceId,phrase:evidenceItem?.excerpt || item.excerpt,reached:item.index <= state.data.highestReached};
     const cue = stage3CueById.get(id);
     if (cue) return {id,kind:'Stage 3',title:cue.title,page:'錄音',source:'Pet Club podcast',phrase:cue.quote || cue.note,reached:state.heard.includes(id)};
     return {id,kind:'來源',title:id,page:'—',source:'未找到',phrase:'',reached:false};
@@ -1268,17 +1293,17 @@
         const back=make('button','curation-writing-return','返回 Stage 5 原來位置');back.type='button';back.dataset.returnWritingStep=state.writing.sourceOrigin;explanation.append(back);
       }
       const mobileBank = make('details', 'curation-mobile-evidence-bank');
-      const available = stepsByStage.data.filter(item => item.index <= step.index && item.bankEligible);
+      const available = (stage4.evidence || []).filter(record => record.bankEligible).map(record => ({record, unit:stage4RecordById.get(record.id)})).filter(item => item.unit && item.unit.index <= step.index);
       mobileBank.append(make('summary', '', `流動版證據庫 · ${available.length} 項`));
       for (const task of ['A', 'B', 'C']) {
-        const relevant = available.filter(item => item.task === task);
+        const relevant = available.filter(item => item.record.task === task);
         const group = make('section', `curation-mobile-evidence-group task-${task}`);
         group.append(make('h3', '', `Task ${task} · ${relevant.length}`));
         const list = make('ol');
         for (const item of relevant) {
           const row = make('li');
-          const button = make('button', 'curation-evidence-jump', item.heading);
-          button.type = 'button'; button.dataset.evidenceId = item.id;
+          const button = make('button', 'curation-evidence-jump', item.record.heading);
+          button.type = 'button'; button.dataset.evidenceId = item.record.id;
           row.append(button); list.append(row);
         }
         group.append(list); mobileBank.append(group);
@@ -1450,7 +1475,7 @@
   $('#curation-bookmark-jump').addEventListener('change', event => goToStep(stepById.get(event.target.value)));
   taskMap.addEventListener('click', event => {
     const id = event.target.closest('[data-evidence-id]')?.dataset.evidenceId;
-    if (id) goToStep(stepById.get(id));
+    if (id) goToStep(stepById.get(id) || stage4RecordById.get(id));
   });
   $('#curation-explanation').addEventListener('click', event => {
     const returnUnit=event.target.closest('[data-return-writing-unit]')?.dataset.returnWritingUnit;
@@ -1458,7 +1483,7 @@
     const returnStep=event.target.closest('[data-return-writing-step]')?.dataset.returnWritingStep;
     if(returnStep){state.writing.sourceOrigin=null;goToStep(stepById.get(returnStep));return;}
     const evidenceId = event.target.closest('[data-evidence-id]')?.dataset.evidenceId;
-    if (evidenceId) { goToStep(stepById.get(evidenceId)); return; }
+    if (evidenceId) { goToStep(stepById.get(evidenceId) || stage4RecordById.get(evidenceId)); return; }
     const id = event.target.closest('[data-detour-id]')?.dataset.detourId;
     if (!id || current().id !== id) return;
     const detour = stage4Routes.get(id);
@@ -1651,7 +1676,9 @@
     cueLedger: stage3.cues.map(cue => ({...cue})),
     transcript: stage3.transcript.map(turn => ({...turn})),
     stage4Inventory: stage4.inventory.map(source => ({...source})),
-    evidenceLedger: stage4.records.map(record => ({...record})),
+    sourceUnitInventory: stage4.records.map(record => ({...record})),
+    evidenceLedger: (stage4.evidence || []).map(record => ({...record})),
+    sourceUnitMappings: clone(stage4.recordMappings || {}),
     stage4Routes: Object.fromEntries(stage4Routes),
     taskBriefs: clone(stage5.briefs),
     writingModels: clone(stage5.models),
@@ -1661,7 +1688,7 @@
     getState: () => ({...clone(state), position: current().index, stepId: current().id}),
     open: () => setOpen(true), close: () => setOpen(false),
     next: () => $('#curation-next').click(), prev: () => $('#curation-prev').click(),
-    goById: id => goToStep(stepById.get(id)), setStage: stage => setStage(stage),
+    goById: id => goToStep(stepById.get(id) || stage4RecordById.get(id)), setStage: stage => setStage(stage),
     playCue: (id, replay = true) => playCue(stepById.get(id), replay),
     setWritingText: (task, kind, value) => { if(['A','B','C'].includes(task)&&['plans','drafts'].includes(kind)){state.writing[kind][task]=String(value);render(false);persist();} },
     revealModel: task => { if(['A','B','C'].includes(task)){state.writing.task=task;state.writing.revealed[task]=true;render(false);persist();} },
