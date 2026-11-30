@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2016-b2-stage4-v2-type6-red-strike",
-  "scope": "2012 B2 complete five-stage production release plus the 2016 B2 Stage 4 Type 6 red-strike correction, with existing governed records retained",
+  "release": "2022-b2-v4-review-candidate",
+  "scope": "2022 B2 V4 permanent review candidate with automated 2025-architecture parity evidence; human certification reviews remain NOT RUN, with existing governed records retained",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -540,7 +540,7 @@
     "node tools/paper3/check-2013-b2-stage5-v2.mjs http://127.0.0.1:4175"
   ],
   "result": "verified-production-candidate",
-  "revision": "paper3-2016-b2-stage4-type6-red-strike-v2",
+  "revision": "paper3-2022-b2-v4-review-candidate",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1557,6 +1557,70 @@
       ],
       "verification": [
         "147/147 steps, full A9/B15/C14 model visibility from the first curation unit, 38 progressive annotation units, zero STEP ID elements or visible STEP ID copy, explicit v4 requests across the complete Stage 1→5 loader chain, 45 source visits, 45 returns, all seven native draft fields, explicit empty-submit handling, three locally intercepted task-specific submission payloads, storage-failure reporting, 19 wide screenshots, permanent-port forward 232 ms, reverse 298 ms and zero browser errors passed"
+      ]
+    },
+    {
+      "id": "P3-2022-V4-ANALYSIS-DATA",
+      "path": "paper3/2022-b2/sentence-analysis-data.js",
+      "status": "verified",
+      "sha256": "5173841dcb486d5c2d160797e2253e77e1007485f758492408ff7ce594b68cd3",
+      "requirementIds": ["V7-SRC-01", "V7-STATE-01", "V7-A11Y-01", "V8-SRC-03"],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 atomic source coverage, exact source wording, one Type and answer status per unit, Traditional Chinese translation and four learner prompts"
+      ],
+      "lineByLineCitations": [
+        "2025 sentence-analysis data contract and stable-ID source projection, adapted only with authentic 2022 content"
+      ],
+      "verification": [
+        "342 reviewed records (308 revised-PDF atomic records plus 34 explicit native-source records), zero missing browser bindings, zero provisional statuses and exactly four prompts per learner-facing unit"
+      ]
+    },
+    {
+      "id": "P3-2022-V4-CONTROLLER",
+      "path": "paper3/2022-b2/super-curation-v4.js",
+      "status": "verified",
+      "sha256": "fa7df3bd79cbdb71af0087cb9c2d505422b5b0f410608f9993a552b113ab0541",
+      "requirementIds": ["V7-ARCH-01", "V7-STATE-01", "V7-STATE-02", "V7-NAV-01", "V7-NAV-02", "V7-ROUTE-01", "V7-A11Y-01", "V7-REMOUNT-01", "V7-TEST-01"],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 reusable 2025 interaction architecture, five-stage state projection, podcast transactions, evidence routes, source preview and conservative migration"
+      ],
+      "lineByLineCitations": [
+        "2025 controller owners for stage navigation, route arrow, audio boundaries, transcript, evidence bank, source preview, task jumps, persistence and viewport refit"
+      ],
+      "verification": [
+        "Chromium and Firefox passed 29 Boss, 8 categorisation, 105 podcast, 230 data and 121 writing steps; complete 97-unit transcript, 36 explicit essay-source visits, route return, rewind, slots, import sanitisation and viewport refit passed"
+      ]
+    },
+    {
+      "id": "P3-2022-V4-STYLES",
+      "path": "paper3/2022-b2/super-curation.css",
+      "status": "verified",
+      "sha256": "400156b4cfcd87c0a1af30040b7e07d3266b270bd45cf1e5eb85f8321e1cd471",
+      "requirementIds": ["V7-ARCH-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01", "V7-VIS-01"],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 2025 component hierarchy, semantic colour grammar, navy source-use ink, responsive geometry and reduced-motion equivalence"
+      ],
+      "lineByLineCitations": [
+        "2025 fixed rail, dock and bank workspace, transcript and preview windows, semantic marks and exact wide-desktop reader geometry"
+      ],
+      "verification": [
+        "Matched 1440 and 1600 viewport tests equal the current 2025 reader geometry; 390x844 no-overflow, reduced-motion, task colours, transcript sections and navy source-use marker passed"
+      ]
+    },
+    {
+      "id": "P3-2022-V4-BUILD-INTEGRATION",
+      "path": "tools/add-paper3-study-support.py",
+      "status": "verified",
+      "sha256": "a4b46fb9c1bf31e770e4f22237ae33140140a3b63494495900235f2e4c8faa40",
+      "requirementIds": ["V7-BOOT-01", "V7-GOV-01", "V7-TEST-01"],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 deterministic production loading, exact tested artifact identity and release-gated integration"
+      ],
+      "lineByLineCitations": [
+        "2025 ordered runtime loading contract; paper-specific data must load before the paper-specific controller"
+      ],
+      "verification": [
+        "Isolated production transform loaded curation-data, reviewed sentence-analysis-data and V4 controller in order with cache-busted URLs and no V3 runtime reference"
       ]
     }
   ]
