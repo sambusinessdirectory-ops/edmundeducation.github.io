@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2020-b2-stage3-permanent-review-v1`
+Compliance revision: `paper3-2014-b2-stage4-boss-route-v8.2-v2`
 
 ## 2020 B2 Super Curation — permanent Stage 3 review link
 
@@ -130,10 +130,10 @@ Not implemented: automatic marking, automatic essay generation, model-to-draft i
 ## 2014 B2 Super Curation — complete five-stage release
 
 - Status: verified for production release at `/paper3/2014-b2/`.
-- Scope: 47 Stage 1 instruction steps, 20 Stage 2 classification steps, 21 synchronized Podcast cues, 168 reviewed Stage 4 source units backed by all 174 mapped Fact Line evidence records, and 237 Stage 5 writing steps.
+- Scope: 47 Stage 1 instruction steps, 20 Stage 2 classification steps, 21 synchronized Podcast cues, 175 Stage 4 steps (168 reviewed native source units plus seven explicit routes) backed by all 174 mapped Fact Line evidence records, and 237 Stage 5 writing steps.
 - Navigation: all stages and steps are freely browsable; completion state never blocks reading.
-- Source fidelity: all teaching content is derived from the authentic 2014 paper, recording and supplied 2014 analysis. The complete 183-page / 14,403-line Golden Manual v8.2 was read; V8-SRC-01/02/03 were reapplied to an independently reviewed printed-order source-unit inventory. The 2025 implementation is used only for interaction architecture and visual/teaching conventions.
-- Stage 4 separation: all 168 learner units are unique and classified; 164 exact native-DOM ranges plus four scan-only units cover the complete reviewed inventory. The retained 174-record evidence layer preserves 79 bank facts and all Stage 5 source links. Schema 6 migrates legacy positions and bookmarks without falsely completing newly separated units.
+- Source fidelity: all teaching content is derived from the authentic 2014 paper, recording and supplied 2014 analysis. The complete 183-page / 14,403-line Golden Manual v8.2 was read; V8-SRC-01/02/03 were reapplied to an independently reviewed atomic inventory. The learner journey follows Kerry's Boss Letter directions: Task A starts with Pet Club notes, Task B with *Inside the Virtual Jungle*, and Task C with Squeers's letter. Printed/grammatical order is preserved inside each selected source. The 2025 implementation is used only for interaction architecture and visual/teaching conventions.
+- Stage 4 separation: all 168 native learner units are unique and classified; 164 exact native-DOM ranges plus four scan-only units cover the complete reviewed inventory. Seven explicit route steps produce a 175-step journey. The retained 174-record evidence layer preserves 79 bank facts and all Stage 5 source links. Schema 7 migrates schema-6 positions and bookmarks without falsely completing newly introduced routes.
 - UI cleanup: internal step IDs and generated source-order/writer/reader/date metadata are absent from the learner interface and help dialog.
 - Detailed report: `docs/paper3/2014_B2_COMPLIANCE_REPORT.md`.
 
@@ -149,11 +149,11 @@ Not implemented: automatic marking, automatic essay generation, model-to-draft i
 | `P3-2014-P3-DATA` | Twenty-one cues with line-by-line Traditional Chinese translation and reversible seeking |
 | `P3-2014-P3-STYLES` | Synchronized player, transcript and note-sheet presentation |
 | `P3-2014-P4-LOADER` | Ordered one-time asset loading and safe fallback |
-| `P3-2014-P4-CONTROLLER` | Free five-stage navigation, 168-unit printed-order progression, schema-6 migration, reversible evidence routes and writing workflow |
+| `P3-2014-P4-CONTROLLER` | Free five-stage navigation, 175-step Boss-directed progression, schema-7 migration, reversible evidence routes and writing workflow |
 | `P3-2014-BASE-STYLES` | Shared dock, bookmark, focus, motion and responsive contracts |
-| `P3-2014-P4-DATA` | Eleven sources, 168 reviewed learner units, 174 mapped evidence records and 79 bank-eligible facts |
+| `P3-2014-P4-DATA` | Eleven native sources, 168 reviewed learner units, seven explicit routes, 174 mapped evidence records and 79 bank-eligible facts |
 | `P3-2014-P4-STYLES` | Exact task colours, Type 6-only red strikes and responsive evidence layout |
-| `P3-2014-P4-BROWSER-TEST` | Full 168-unit Chromium journey, 164 exact DOM marks, legacy migration, reload, routes and responsive checks |
+| `P3-2014-P4-BROWSER-TEST` | Full 175-step Chromium journey, Boss A/B/C starts, 164 exact DOM marks, schema-6 migration, route pairs, reload and responsive checks |
 | `P3-2014-P5-DATA` | Twelve writing actions, 49 model units, 88 source visits and 88 paired returns |
 | `P3-2014-P5-STYLES` | Exact 2025 rail geometry, full essay visibility, 16px analysis and pale source-use strikes |
 | `P3-2014-P5-BROWSER-TEST` | Full Stage 5 Chromium journey, persistence, transfer, storage failure and responsive checks |
@@ -434,3 +434,15 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - Correction: the shared controller reads the newest stable-ID wrapper from local storage, session storage or a dedicated IndexedDB object store. If local storage rejects a write, the same combined Stage 1–5 wrapper is written to IndexedDB and session storage. Stage 5 waits for durable restoration before mounting.
 - Cache release: `super-curation.js?v=20261130f` and `super-curation-stage5-v2.js?v=20261130f`.
 - Verification: Stage 1 (52), Stage 2 (14), Stage 3 cumulative behavior, Stage 4 (207) and Stage 5 (180) suites passed. The Stage 5 suite forces `QuotaExceededError`, closes the source tab, opens a new tab with no session state, and confirms the same non-empty Stages 1–4 records, evidence inventory and native podcast note restore from IndexedDB with no browser errors.
+
+
+## 2013 B2 — cumulative direct-stage entry
+
+- Release: `2013-b2-cumulative-direct-stage-entry`
+- Entry policy: selecting Stage 2 records Stage 1 as `52/52`; selecting Stage 3 records Stage 2 as `14/14`; selecting Stage 4 records Stage 3 as `185/185`; selecting Stage 5 records the first 52 audited Stage 4 records as `52/207`.
+- Preservation: every existing stable completion, classification, learner note, generated podcast note, reached evidence and banked evidence record is retained. Stage 5 establishes a minimum of 52 Stage 4 records and never truncates progress beyond step 52.
+- Projection: Stage 4 receives all 28 heard/generated cue records and the complete 185-step Podcast ledger, so the authentic page-3 notes remain visible. Stage 5 receives bankable evidence only from the first 52 audited Stage 4 records plus any later records the learner already completed.
+- Rail: completed stages retain their green checkmark while the count remains explicitly numeric (`52/52`, `14/14`, `185/185`, `52/207`) instead of collapsing to a generic `完成` label.
+- Saved re-entry: the cumulative state uses the existing stable-ID wrapper and durable IndexedDB fallback. Reloading Stage 5 restores the same four prerequisite counts without replaying any stage-switch mutation destructively.
+- Cache release: `super-curation.js?v=20261130g` and `super-curation-stage5-v2.js?v=20261130g`.
+- Verification: the production rail was clicked Stage 1→2→3→4→5 with no intermediate Next actions; exact counters, cue/note ledgers and Stage 4 evidence records were asserted at each boundary and after reload. Stage 1 (52 forward/reverse), Stage 2 (14), Stage 3 (185/28 cues/154 transcript reviews), Stage 3 behavior, Stage 4 (207) and Stage 5 (180/67 routes) suites passed with no browser errors.

@@ -8,8 +8,9 @@
   const stage5 = window.EDMUND_2014_B2_CURATION_STAGE5;
   if (!lesson?.steps?.length || !stage2?.steps?.length || !stage3?.cues?.length || !stage4?.records?.length || !stage5?.steps?.length || !document.querySelector('#page-4 .email-window')) return;
 
-  const SCHEMA = 6;
+  const SCHEMA = 7;
   const VERSION = stage4.version;
+  const PREVIOUS_VERSION_ATOMIC = '2014-b2-super-curation-stage4-v2-atomic-v8.2';
   const PREVIOUS_VERSION_CURRENT = stage5.version;
   const LEGACY_VERSION = '2014-b2-super-curation-stage1-v3';
   const PREVIOUS_VERSION_V1 = '2014-b2-super-curation-stage2-v1';
@@ -22,12 +23,10 @@
   const stage4SourceById = new Map(stage4.inventory.map(source => [source.id, source]));
   const stage4EvidenceById = new Map((stage4.evidence || []).map(record => [record.id, record]));
   const stage4Kind = record => record.type === 6 ? 'noise' : record.type >= 4 ? 'hint' : record.task;
-  const stage4Routes = new Map([
-    ['p09-squeers-letter-005', {selector:'#page-9 .newspaper-sheet', label:'查核免費孤兒計劃：醫院並非只為賺錢'}],
-    ['p09-squeers-letter-009', {selector:'#page-7 .newspaper-sheet', label:'返回較早報道：主人棄養、外來魚與生態損害'}],
-    ['p09-squeers-letter-011', {selector:'#page-11 .email-window', label:'前往較後電郵：疾病率低的條件與風險界線'}],
-    ['p09-squeers-letter-012', {selector:'#page-11 .email-window', label:'前往較後電郵：公眾安全指控的限定證據'}]
-  ].map(([id, route]) => [stage4.evidenceUnitMap?.[id] || stage4.legacyPositionMap?.[id] || id, route]));
+  const stage4Routes = new Map();
+  const stage4UnitById = new Map(stage4.records.map(record => [record.id, record]));
+  const stage4RouteById = new Map((stage4.routeSteps || []).map(step => [step.id, step]));
+  const stage4Sequence = (stage4.sequence || stage4.records.map(record => record.id)).map(id => stage4RouteById.get(id) || stage4UnitById.get(id)).filter(Boolean);
   const stepsByStage = {
     instruction: lesson.steps.map((step, index) => ({...step, stage: 'instruction', index})),
     categorize: stage2.steps.map((step, index) => ({...step, stage: 'categorize', index})),
@@ -35,17 +34,17 @@
       ...cue, stage: 'podcast', index, sourcePage: `Pet Club podcast · ${formatClock(cue.sourceEnd - stage3.audio.segmentStart)}`,
       translation: cue.task ? `寫入 ${stage3.fields[cue.field]}，並標記 Task ${cue.task}。` : cue.field ? `寫入 ${stage3.fields[cue.field]}；此點只作聆聽筆記。` : '錄音結束，不新增筆記。'
     })),
-    data: stage4.records.map((record, index) => {
+    data: stage4Sequence.map((record, index) => {
       const source = stage4SourceById.get(record.sourceId);
       return {
         ...record,
         stage: 'data',
         index,
-        final: index === stage4.records.length - 1,
+        final: index === stage4Sequence.length - 1,
         kind: stage4Kind(record),
         title: record.heading,
         quote: record.excerpt,
-        sourcePage: `Data File · 第 ${record.page} 頁 · ${source.title}`,
+        sourcePage: record.sourcePage || `Data File · 第 ${record.page} 頁 · ${source?.title || '來源查核'}`,
         explanation: Object.entries(record.analysis).map(([label, value]) => `${label}：${value}`).join('\n'),
         help: `先按原文最小完整事實單位判斷。類型 ${record.type}；作答決定：${record.decision}。`
       };
@@ -165,6 +164,20 @@
     return clean;
   }
 
+  function restoreReorderedStage4(raw) {
+    const clean = restore(raw);
+    const oldCompleted = new Set(Array.isArray(raw?.completed?.data) ? raw.completed.data : []);
+    clean.completed.data = stepsByStage.data.filter(step => !step.manualRoute && oldCompleted.has(step.id)).map(step => step.id);
+    const position = stepById.get(raw?.positions?.data);
+    clean.positions.data = position?.stage === 'data' ? position.id : stepsByStage.data[0].id;
+    const reached = [stepById.get(clean.positions.data), ...clean.completed.data.map(id => stepById.get(id))].filter(step => step?.stage === 'data');
+    clean.data.highestReached = reached.length ? Math.max(...reached.map(step => step.index)) : -1;
+    clean.data.detourFrom = null;
+    clean.data.detourTarget = null;
+    if (clean.completed.data.length !== stepsByStage.data.length) clean.completedStages = clean.completedStages.filter(stage => stage !== 'data');
+    return clean;
+  }
+
   function migrateLegacy(raw) {
     const clean = blankState();
     const known = list => [...new Set((Array.isArray(list) ? list : []).filter(id => stepsByStage.instruction.some(step => step.id === id)))];
@@ -195,6 +208,7 @@
   try {
     const stored = JSON.parse(localStorage.getItem(lesson.storageKey) || 'null');
     if (stored?.schema === SCHEMA && stored.version === VERSION) state = restore(stored.state);
+    else if (stored?.schema === 6 && stored.version === PREVIOUS_VERSION_ATOMIC) state = restoreReorderedStage4(stored.state);
     else if (stored?.schema === 5 && stored.version === PREVIOUS_VERSION_CURRENT) state = restore(stored.state, true);
     else if (stored?.schema === 4 && stored.version === PREVIOUS_VERSION_STAGE5) state = restore(stored.state, true);
     else if (stored?.schema === 3 && stored.version === PREVIOUS_VERSION_STAGE4) state = restore(stored.state, true);
@@ -1140,6 +1154,19 @@
       return;
     }
     $$('.curation-stage4-detour-target').forEach(node => node.classList.remove('curation-stage4-detour-target'));
+    if (state.open && step.stage === 'data' && step.manualRoute && step.target?.isConnected) {
+      step.target.classList.add('curation-stage4-detour-target');
+      const rect = step.target.getBoundingClientRect();
+      const startX = 366, startY = 230;
+      const endX = Math.max(20, rect.left - 12);
+      const endY = Math.max(20, Math.min(innerHeight - 20, rect.top + Math.min(rect.height / 2, 160)));
+      routeArrow.setAttribute('viewBox', `0 0 ${innerWidth} ${innerHeight}`);
+      routeArrow.querySelector('path.curation-route-path').setAttribute('d', `M${startX},${startY} C${startX + 110},${startY} ${endX - 100},${endY} ${endX},${endY}`);
+      routeArrow.removeAttribute('hidden');
+      routeCallout.replaceChildren(make('strong', '', step.sourcePage), make('span', '', step.heading));
+      routeCallout.hidden = false;
+      return;
+    }
     if (!state.open || step.stage !== 'instruction' || !step.sourceJump || !step.target?.isConnected) {
       routeArrow.setAttribute('hidden', '');
       routeCallout.hidden = true;

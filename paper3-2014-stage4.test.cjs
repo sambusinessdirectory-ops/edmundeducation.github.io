@@ -19,7 +19,7 @@ fs.mkdirSync(output, {recursive:true});
     await page.waitForFunction(() => window.EDMUND_2014_B2_CURATION_DEBUG?.stage4Version);
 
     const counts = await page.evaluate(() => Object.fromEntries(Object.entries(window.EDMUND_2014_B2_CURATION_DEBUG.stepsByStage).map(([stage, steps]) => [stage, steps.length])));
-    assert.deepEqual(counts, {instruction:47, categorize:20, podcast:21, data:168, writing:237});
+    assert.deepEqual(counts, {instruction:47, categorize:20, podcast:21, data:175, writing:237});
     assert.deepEqual(await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.targetAudit), []);
     const atomicAudit = await page.evaluate(() => {
       const debug=window.EDMUND_2014_B2_CURATION_DEBUG, units=debug.sourceUnitInventory, steps=debug.stepsByStage.data;
@@ -32,7 +32,12 @@ fs.mkdirSync(output, {recursive:true});
         unitCount:units.length,
         uniqueIds:new Set(units.map(unit=>unit.id)).size,
         sourceCounts:Object.fromEntries(debug.stage4Inventory.map(source=>[source.id,units.filter(unit=>unit.sourceId===source.id).length])),
-        everyStepReferencesOneUnit:steps.length===units.length&&steps.every((step,index)=>step.id===units[index].id),
+        nativeSteps:steps.filter(step=>!step.manualRoute).length,
+        routeSteps:steps.filter(step=>step.manualRoute).map(step=>step.id),
+        everyNativeUnitOnce:steps.filter(step=>!step.manualRoute).length===units.length&&new Set(steps.filter(step=>!step.manualRoute).map(step=>step.id)).size===units.length&&units.every(unit=>steps.filter(step=>!step.manualRoute).some(step=>step.id===unit.id)),
+        firstStep:steps[0].id,
+        bossStarts:{B:steps.findIndex(step=>step.id==='p07-virtual-jungle-u001'),C:steps.findIndex(step=>step.id==='p09-squeers-letter-u001')},
+        routePairs:[['route-squeers-money-visit','route-squeers-money-return'],['route-squeers-gar-visit','route-squeers-gar-return'],['route-squeers-disease-visit','route-squeers-disease-return']].every(([visit,back])=>steps.findIndex(step=>step.id===back)===steps.findIndex(step=>step.id===visit)+1),
         everyUnitClassified:units.every(unit=>Number.isInteger(unit.type)&&unit.type>=1&&unit.type<=6),
         everyUnitExplained:units.every(unit=>Object.keys(unit.analysis||{}).length===4&&String(unit.decision||'').length>0),
         exactMarks,
@@ -43,7 +48,12 @@ fs.mkdirSync(output, {recursive:true});
     assert.equal(atomicAudit.unitCount, 168);
     assert.equal(atomicAudit.uniqueIds, 168);
     assert.deepEqual(atomicAudit.sourceCounts, {'p04-online-today':6,'p05-course-ad':13,'p05-gamer':13,'p06-student-podcast':33,'p07-virtual-jungle':10,'p07-hk-times':15,'p08-elderly-news':24,'p09-squeers-letter':15,'p09-telegraph':9,'p10-annual-report':11,'p11-neelay-email':19});
-    assert.equal(atomicAudit.everyStepReferencesOneUnit, true);
+    assert.equal(atomicAudit.nativeSteps, 168);
+    assert.deepEqual(atomicAudit.routeSteps, ['route-task-a-podcast-notes','route-squeers-money-visit','route-squeers-money-return','route-squeers-gar-visit','route-squeers-gar-return','route-squeers-disease-visit','route-squeers-disease-return']);
+    assert.equal(atomicAudit.everyNativeUnitOnce, true);
+    assert.equal(atomicAudit.firstStep, 'route-task-a-podcast-notes');
+    assert(atomicAudit.bossStarts.B > 0 && atomicAudit.bossStarts.C > atomicAudit.bossStarts.B);
+    assert.equal(atomicAudit.routePairs, true);
     assert.equal(atomicAudit.everyUnitClassified, true);
     assert.equal(atomicAudit.everyUnitExplained, true);
     assert.equal(atomicAudit.exactMarks.every(item=>item.found&&item.marked===item.quote), true, JSON.stringify(atomicAudit.exactMarks.filter(item=>!item.found||item.marked!==item.quote).slice(0,5)));
@@ -61,15 +71,15 @@ fs.mkdirSync(output, {recursive:true});
     assert.equal(neelayMetadata.includes('來源 11/11'), false, 'generated source-order metadata must not be shown');
     assert.equal(neelayMetadata.includes('Neelay Shah（AFCD） → Kerry Lam'), false, 'generated writer/reader metadata must not be shown');
     assert.equal(neelayMetadata.includes('recent AFCD open day 之後'), false, 'generated source-date metadata must not be shown');
-    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p04-online-today-u001'));
+    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('route-task-a-podcast-notes'));
     const first = await page.evaluate(() => ({
       step:window.EDMUND_2014_B2_CURATION_DEBUG.getState().stepId,
       visibleSourceBars:[...document.querySelectorAll('.curation-stage4-source-bar')].filter(node => !node.hidden).length,
       readerWidth:document.querySelector('#reader').getBoundingClientRect().width,
       writingDisabled:document.querySelector('.curation-stage-item[data-stage="writing"]').disabled
     }));
-    assert.equal(first.step, 'p04-online-today-u001');
-    assert.equal(first.visibleSourceBars, 1);
+    assert.equal(first.step, 'route-task-a-podcast-notes');
+    assert.equal(first.visibleSourceBars, 0);
     assert(first.readerWidth >= 900, `wide reader expected, got ${first.readerWidth}`);
     assert.equal(first.writingDisabled, false);
     await page.screenshot({path:path.join(output, 'stage4-first-source.png'), fullPage:false});
@@ -105,15 +115,15 @@ fs.mkdirSync(output, {recursive:true});
     }, contentId);
     assert.notEqual(contentDecoration, 'line-through');
 
-    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p09-squeers-letter-011'));
-    const routeUnitId = await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.getState().stepId);
-    await page.locator(`[data-detour-id="${routeUnitId}"]`).click();
+    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('route-squeers-gar-visit'));
     await page.waitForTimeout(100);
     assert.equal(await page.locator('.curation-stage4-detour-target').count(), 1);
-    assert.equal(await page.locator(`[data-return-stage4="${routeUnitId}"]`).isVisible(), true);
+    assert.equal(await page.locator('#curation-route-arrow').isVisible(), true);
+    assert.equal(await page.locator('.curation-route-callout').innerText().then(text=>text.includes('Hong Kong Times')), true);
     await page.screenshot({path:path.join(output, 'stage4-source-detour.png'), fullPage:false});
-    await page.locator(`[data-return-stage4="${routeUnitId}"]`).click();
-    assert.equal(await page.locator('.curation-stage4-detour-target').count(), 0);
+    await page.locator('#curation-next').click();
+    assert.equal(await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.getState().stepId), 'route-squeers-gar-return');
+    assert.equal(await page.locator('#page-9 .letter-sheet.curation-stage4-detour-target').count(), 1);
 
     const beforeBack = await page.locator('.curation-stage4-mark.is-revealed').count();
     await page.locator('#curation-prev').click();
@@ -133,7 +143,7 @@ fs.mkdirSync(output, {recursive:true});
     await page.locator('#curation-next').click();
     const finalState = await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.getState());
     assert(finalState.completedStages.includes('data'));
-    assert.equal(finalState.completed.data.length, 168);
+    assert.equal(finalState.completed.data.length, 175);
     assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').isEnabled(), true);
     await page.screenshot({path:path.join(output, 'stage4-final-all-sources.png'), fullPage:false});
 
@@ -188,7 +198,7 @@ fs.mkdirSync(output, {recursive:true});
     }
 
     await page.setViewportSize({width:390, height:844});
-    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p04-online-today-u001'));
+    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('route-task-a-podcast-notes'));
     await page.waitForTimeout(50);
     const mobile = await page.evaluate(() => ({
       overflow:document.documentElement.scrollWidth - innerWidth,
@@ -212,8 +222,8 @@ fs.mkdirSync(output, {recursive:true});
     assert.deepEqual(pageErrors, []);
     const migration = await page.evaluate(() => {
       const lesson=window.EDMUND_2014_B2_CURATION, debug=window.EDMUND_2014_B2_CURATION_DEBUG;
-      const legacy={currentStage:'data',positions:{data:'p05-course-ad-006'},completed:{instruction:[],categorize:[],podcast:[],data:['p05-course-ad-006'],writing:[]},completedStages:['data'],bookmarks:['p05-course-ad-006'],data:{highestReached:5},writing:{}};
-      return {key:lesson.storageKey,payload:JSON.stringify({schema:5,version:debug.stage5Version,state:legacy})};
+      const previousAtomic={currentStage:'data',positions:{data:'p04-online-today-u001'},completed:{instruction:[],categorize:[],podcast:[],data:['p04-online-today-u001'],writing:[]},completedStages:['data'],bookmarks:['p04-online-today-u001'],data:{highestReached:0},writing:{}};
+      return {key:lesson.storageKey,payload:JSON.stringify({schema:6,version:'2014-b2-super-curation-stage4-v2-atomic-v8.2',state:previousAtomic})};
     });
     const migrationContext = await browser.newContext({viewport:{width:1440,height:900}});
     const migrationPage = await migrationContext.newPage();
@@ -221,9 +231,10 @@ fs.mkdirSync(output, {recursive:true});
     await migrationPage.goto(`${origin}/paper3/2014-b2/index.html?curation=1&migration=1`,{waitUntil:'networkidle'});
     await migrationPage.waitForFunction(() => window.EDMUND_2014_B2_CURATION_DEBUG?.stage4Version);
     const migrated = await migrationPage.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.getState());
-    assert.equal(migrated.stepId, 'p05-course-ad-u006');
-    assert.equal(migrated.completed.data.includes('p05-course-ad-u006'), false, 'a formerly bundled card must not falsely complete the separated sentence unit');
-    assert.equal(migrated.bookmarks.includes('p05-course-ad-u006'), true);
+    assert.equal(migrated.stepId, 'p04-online-today-u001');
+    assert.equal(migrated.completed.data.includes('p04-online-today-u001'), true, 'the existing atomic unit completion should be retained');
+    assert.equal(migrated.completed.data.includes('route-task-a-podcast-notes'), false, 'new Boss-route steps must not be falsely completed');
+    assert.equal(migrated.bookmarks.includes('p04-online-today-u001'), true);
     assert.equal(migrated.completedStages.includes('data'), false);
     await migrationContext.close();
     console.log(JSON.stringify({status:'pass', counts, atomicAudit:{...atomicAudit,exactMarks:`${atomicAudit.exactMarks.length} exact text-unit marks`}, migration:{key:migration.key}, screenshots:fs.readdirSync(output).sort(), pageErrors}, null, 2));
