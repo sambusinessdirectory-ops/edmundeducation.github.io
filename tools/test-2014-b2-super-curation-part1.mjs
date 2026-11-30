@@ -74,9 +74,9 @@ assert.deepEqual(Array.from(sourceUnits.filter(step => step.task === 'B' && step
 assert.deepEqual(Array.from(sourceUnits.filter(step => step.task === 'C' && step.point), step => step.point), ['1', '2']);
 
 assert.match(html, /super-curation-data\.js\?v=20261118-part2-v3/);
-assert.match(html, /super-curation\.js\?v=20261118-part2-v3/);
+assert.match(html, /super-curation\.js\?v=20261130-stage4-atomic-v82/);
 assert.match(controller, /super-curation-stage2-data\.js\?v=20261118-part2-v3/);
-assert.match(controller, /super-curation-v2\.js\?v=20261128-stage-rail-exact-2025-v1/);
+assert.match(controller, /super-curation-v2\.js\?v=20261130-stage4-atomic-v82/);
 assert.match(controller, /super-curation-stage2\.css\?v=20261122-transcript-v3/);
 assert.match(controller, /localStorage\.setItem/);
 assert.match(controller, /targetAudit/);

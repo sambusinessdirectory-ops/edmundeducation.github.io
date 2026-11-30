@@ -1,13 +1,14 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2013-b2-stage5-preserve-earlier-state-v1`
+Compliance revision: `paper3-2014-b2-stage4-atomic-v8.2-v1`
 
 ## 2014 B2 Super Curation — complete five-stage release
 
 - Status: verified for production release at `/paper3/2014-b2/`.
-- Scope: 47 Stage 1 instruction steps, 20 Stage 2 classification steps, 21 synchronized Podcast cues, 174 Stage 4 source-led evidence records and 237 Stage 5 writing steps.
+- Scope: 47 Stage 1 instruction steps, 20 Stage 2 classification steps, 21 synchronized Podcast cues, 168 reviewed Stage 4 source units backed by all 174 mapped Fact Line evidence records, and 237 Stage 5 writing steps.
 - Navigation: all stages and steps are freely browsable; completion state never blocks reading.
-- Source fidelity: all teaching content is derived from the authentic 2014 paper, recording and supplied 2014 analysis. The 2025 implementation is used only for interaction architecture and visual/teaching conventions.
+- Source fidelity: all teaching content is derived from the authentic 2014 paper, recording and supplied 2014 analysis. The complete 183-page / 14,403-line Golden Manual v8.2 was read; V8-SRC-01/02/03 were reapplied to an independently reviewed printed-order source-unit inventory. The 2025 implementation is used only for interaction architecture and visual/teaching conventions.
+- Stage 4 separation: all 168 learner units are unique and classified; 164 exact native-DOM ranges plus four scan-only units cover the complete reviewed inventory. The retained 174-record evidence layer preserves 79 bank facts and all Stage 5 source links. Schema 6 migrates legacy positions and bookmarks without falsely completing newly separated units.
 - UI cleanup: internal step IDs and generated source-order/writer/reader/date metadata are absent from the learner interface and help dialog.
 - Detailed report: `docs/paper3/2014_B2_COMPLIANCE_REPORT.md`.
 
@@ -23,11 +24,11 @@ Compliance revision: `paper3-2013-b2-stage5-preserve-earlier-state-v1`
 | `P3-2014-P3-DATA` | Twenty-one cues with line-by-line Traditional Chinese translation and reversible seeking |
 | `P3-2014-P3-STYLES` | Synchronized player, transcript and note-sheet presentation |
 | `P3-2014-P4-LOADER` | Ordered one-time asset loading and safe fallback |
-| `P3-2014-P4-CONTROLLER` | Free five-stage navigation, reversible state, evidence routes and writing workflow |
+| `P3-2014-P4-CONTROLLER` | Free five-stage navigation, 168-unit printed-order progression, schema-6 migration, reversible evidence routes and writing workflow |
 | `P3-2014-BASE-STYLES` | Shared dock, bookmark, focus, motion and responsive contracts |
-| `P3-2014-P4-DATA` | Eleven sources, 174 atomic records and 79 bank-eligible facts |
+| `P3-2014-P4-DATA` | Eleven sources, 168 reviewed learner units, 174 mapped evidence records and 79 bank-eligible facts |
 | `P3-2014-P4-STYLES` | Exact task colours, Type 6-only red strikes and responsive evidence layout |
-| `P3-2014-P4-BROWSER-TEST` | Full Stage 4 Chromium journey, audio seek, reload, routes and metadata-absence checks |
+| `P3-2014-P4-BROWSER-TEST` | Full 168-unit Chromium journey, 164 exact DOM marks, legacy migration, reload, routes and responsive checks |
 | `P3-2014-P5-DATA` | Twelve writing actions, 49 model units, 88 source visits and 88 paired returns |
 | `P3-2014-P5-STYLES` | Exact 2025 rail geometry, full essay visibility, 16px analysis and pale source-use strikes |
 | `P3-2014-P5-BROWSER-TEST` | Full Stage 5 Chromium journey, persistence, transfer, storage failure and responsive checks |
