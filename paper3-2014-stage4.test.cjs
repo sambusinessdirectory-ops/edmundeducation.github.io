@@ -19,8 +19,36 @@ fs.mkdirSync(output, {recursive:true});
     await page.waitForFunction(() => window.EDMUND_2014_B2_CURATION_DEBUG?.stage4Version);
 
     const counts = await page.evaluate(() => Object.fromEntries(Object.entries(window.EDMUND_2014_B2_CURATION_DEBUG.stepsByStage).map(([stage, steps]) => [stage, steps.length])));
-    assert.deepEqual(counts, {instruction:47, categorize:20, podcast:21, data:174, writing:237});
+    assert.deepEqual(counts, {instruction:47, categorize:20, podcast:21, data:168, writing:237});
     assert.deepEqual(await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.targetAudit), []);
+    const atomicAudit = await page.evaluate(() => {
+      const debug=window.EDMUND_2014_B2_CURATION_DEBUG, units=debug.sourceUnitInventory, steps=debug.stepsByStage.data;
+      const textUnits=units.filter(unit=>unit.targetKind==='text');
+      const exactMarks=textUnits.map(unit=>{
+        const mark=[...document.querySelectorAll('.curation-stage4-mark')].find(node=>(node.dataset.stepIds||'').split(',').includes(unit.id));
+        return {id:unit.id,found:!!mark,quote:unit.excerpt,marked:mark?.textContent.trim()||''};
+      });
+      return {
+        unitCount:units.length,
+        uniqueIds:new Set(units.map(unit=>unit.id)).size,
+        sourceCounts:Object.fromEntries(debug.stage4Inventory.map(source=>[source.id,units.filter(unit=>unit.sourceId===source.id).length])),
+        everyStepReferencesOneUnit:steps.length===units.length&&steps.every((step,index)=>step.id===units[index].id),
+        everyUnitClassified:units.every(unit=>Number.isInteger(unit.type)&&unit.type>=1&&unit.type<=6),
+        everyUnitExplained:units.every(unit=>Object.keys(unit.analysis||{}).length===4&&String(unit.decision||'').length>0),
+        exactMarks,
+        bankEvidenceCount:debug.evidenceLedger.filter(record=>record.bankEligible).length,
+        mappedEvidenceCount:Object.keys(debug.sourceUnitMappings).length
+      };
+    });
+    assert.equal(atomicAudit.unitCount, 168);
+    assert.equal(atomicAudit.uniqueIds, 168);
+    assert.deepEqual(atomicAudit.sourceCounts, {'p04-online-today':6,'p05-course-ad':13,'p05-gamer':13,'p06-student-podcast':33,'p07-virtual-jungle':10,'p07-hk-times':15,'p08-elderly-news':24,'p09-squeers-letter':15,'p09-telegraph':9,'p10-annual-report':11,'p11-neelay-email':19});
+    assert.equal(atomicAudit.everyStepReferencesOneUnit, true);
+    assert.equal(atomicAudit.everyUnitClassified, true);
+    assert.equal(atomicAudit.everyUnitExplained, true);
+    assert.equal(atomicAudit.exactMarks.every(item=>item.found&&item.marked===item.quote), true, JSON.stringify(atomicAudit.exactMarks.filter(item=>!item.found||item.marked!==item.quote).slice(0,5)));
+    assert.equal(atomicAudit.bankEvidenceCount, 79);
+    assert.equal(atomicAudit.mappedEvidenceCount, 174);
     assert.equal(await page.locator('.curation-stage-item[data-stage="data"]').isEnabled(), true);
     assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').isEnabled(), true);
 
@@ -28,19 +56,19 @@ fs.mkdirSync(output, {recursive:true});
     await page.waitForTimeout(100);
     assert.equal(await page.locator('#curation-step-id').count(), 0, 'internal step IDs must not be rendered');
     assert.equal((await page.locator('.curation-dock').innerText()).includes('STEP ID'), false);
-    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p11-neelay-email-009'));
+    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p11-neelay-email-u012'));
     const neelayMetadata = await page.locator('#curation-explanation').innerText();
     assert.equal(neelayMetadata.includes('來源 11/11'), false, 'generated source-order metadata must not be shown');
     assert.equal(neelayMetadata.includes('Neelay Shah（AFCD） → Kerry Lam'), false, 'generated writer/reader metadata must not be shown');
     assert.equal(neelayMetadata.includes('recent AFCD open day 之後'), false, 'generated source-date metadata must not be shown');
-    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p04-online-today-001'));
+    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p04-online-today-u001'));
     const first = await page.evaluate(() => ({
       step:window.EDMUND_2014_B2_CURATION_DEBUG.getState().stepId,
       visibleSourceBars:[...document.querySelectorAll('.curation-stage4-source-bar')].filter(node => !node.hidden).length,
       readerWidth:document.querySelector('#reader').getBoundingClientRect().width,
       writingDisabled:document.querySelector('.curation-stage-item[data-stage="writing"]').disabled
     }));
-    assert.equal(first.step, 'p04-online-today-001');
+    assert.equal(first.step, 'p04-online-today-u001');
     assert.equal(first.visibleSourceBars, 1);
     assert(first.readerWidth >= 900, `wide reader expected, got ${first.readerWidth}`);
     assert.equal(first.writingDisabled, false);
@@ -61,7 +89,7 @@ fs.mkdirSync(output, {recursive:true});
     assert(middle.bankCounts.reduce((sum, count) => sum + count, 0) > 20);
     await page.screenshot({path:path.join(output, 'stage4-middle-evidence-bank.png'), fullPage:false});
 
-    const noiseId = await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.evidenceLedger.find(record => record.type === 6 && record.targetKind === 'text').id);
+    const noiseId = await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.sourceUnitInventory.find(record => record.type === 6 && record.targetKind === 'text').id);
     await page.evaluate(id => window.EDMUND_2014_B2_CURATION_DEBUG.goById(id), noiseId);
     const noise = await page.evaluate(id => {
       const mark = [...document.querySelectorAll('.curation-stage4-mark.is-current')].find(node => (node.dataset.stepIds || '').split(',').includes(id));
@@ -69,7 +97,7 @@ fs.mkdirSync(output, {recursive:true});
     }, noiseId);
     assert.deepEqual(noise, {type:'6', noise:true, decoration:'line-through'});
 
-    const contentId = await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.evidenceLedger.find(record => [1,2,3].includes(record.type) && record.targetKind === 'text').id);
+    const contentId = await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.sourceUnitInventory.find(record => [1,2,3].includes(record.type) && record.targetKind === 'text').id);
     await page.evaluate(id => window.EDMUND_2014_B2_CURATION_DEBUG.goById(id), contentId);
     const contentDecoration = await page.evaluate(id => {
       const mark = [...document.querySelectorAll('.curation-stage4-mark.is-current')].find(node => (node.dataset.stepIds || '').split(',').includes(id));
@@ -78,12 +106,13 @@ fs.mkdirSync(output, {recursive:true});
     assert.notEqual(contentDecoration, 'line-through');
 
     await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p09-squeers-letter-011'));
-    await page.locator('[data-detour-id="p09-squeers-letter-011"]').click();
+    const routeUnitId = await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.getState().stepId);
+    await page.locator(`[data-detour-id="${routeUnitId}"]`).click();
     await page.waitForTimeout(100);
     assert.equal(await page.locator('.curation-stage4-detour-target').count(), 1);
-    assert.equal(await page.locator('[data-return-stage4="p09-squeers-letter-011"]').isVisible(), true);
+    assert.equal(await page.locator(`[data-return-stage4="${routeUnitId}"]`).isVisible(), true);
     await page.screenshot({path:path.join(output, 'stage4-source-detour.png'), fullPage:false});
-    await page.locator('[data-return-stage4="p09-squeers-letter-011"]').click();
+    await page.locator(`[data-return-stage4="${routeUnitId}"]`).click();
     assert.equal(await page.locator('.curation-stage4-detour-target').count(), 0);
 
     const beforeBack = await page.locator('.curation-stage4-mark.is-revealed').count();
@@ -94,14 +123,17 @@ fs.mkdirSync(output, {recursive:true});
     const bankButton = page.locator('.curation-evidence-jump').last();
     const bankTarget = await bankButton.getAttribute('data-evidence-id');
     await bankButton.click();
-    assert.equal((await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.getState().stepId)), bankTarget);
+    assert.equal(await page.evaluate(evidenceId => {
+      const debug=window.EDMUND_2014_B2_CURATION_DEBUG,stepId=debug.getState().stepId,unit=debug.sourceUnitInventory.find(item=>item.id===stepId);
+      return unit?.evidenceIds.includes(evidenceId) || unit?.legacyRecordIds.includes(evidenceId);
+    }, bankTarget), true);
 
     const lastId = await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.stepsByStage.data.at(-1).id);
     await page.evaluate(id => window.EDMUND_2014_B2_CURATION_DEBUG.goById(id), lastId);
     await page.locator('#curation-next').click();
     const finalState = await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.getState());
     assert(finalState.completedStages.includes('data'));
-    assert.equal(finalState.completed.data.length, 174);
+    assert.equal(finalState.completed.data.length, 168);
     assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').isEnabled(), true);
     await page.screenshot({path:path.join(output, 'stage4-final-all-sources.png'), fullPage:false});
 
@@ -156,7 +188,7 @@ fs.mkdirSync(output, {recursive:true});
     }
 
     await page.setViewportSize({width:390, height:844});
-    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p04-online-today-001'));
+    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p04-online-today-u001'));
     await page.waitForTimeout(50);
     const mobile = await page.evaluate(() => ({
       overflow:document.documentElement.scrollWidth - innerWidth,
@@ -171,14 +203,30 @@ fs.mkdirSync(output, {recursive:true});
     await page.screenshot({path:path.join(output, 'stage4-mobile.png'), fullPage:false});
 
     await page.setViewportSize({width:1920, height:1080});
-    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p11-neelay-email-011'));
+    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p11-neelay-email-u016'));
     assert.equal(await page.locator('#page-11 .reference-scan').evaluate(node => node.open), true, 'scan-only records must open their explicit native scan target');
     await page.emulateMedia({media:'print'});
     assert.equal(await page.locator('.curation-dock').evaluate(node => getComputedStyle(node).display), 'none');
     assert.equal(await page.locator('.curation-stage4-source-bar').first().evaluate(node => getComputedStyle(node).display), 'none');
     await page.emulateMedia({media:'screen'});
     assert.deepEqual(pageErrors, []);
-    console.log(JSON.stringify({status:'pass', counts, screenshots:fs.readdirSync(output).sort(), pageErrors}, null, 2));
+    const migration = await page.evaluate(() => {
+      const lesson=window.EDMUND_2014_B2_CURATION, debug=window.EDMUND_2014_B2_CURATION_DEBUG;
+      const legacy={currentStage:'data',positions:{data:'p05-course-ad-006'},completed:{instruction:[],categorize:[],podcast:[],data:['p05-course-ad-006'],writing:[]},completedStages:['data'],bookmarks:['p05-course-ad-006'],data:{highestReached:5},writing:{}};
+      return {key:lesson.storageKey,payload:JSON.stringify({schema:5,version:debug.stage5Version,state:legacy})};
+    });
+    const migrationContext = await browser.newContext({viewport:{width:1440,height:900}});
+    const migrationPage = await migrationContext.newPage();
+    await migrationPage.addInitScript(({key,payload})=>localStorage.setItem(key,payload),migration);
+    await migrationPage.goto(`${origin}/paper3/2014-b2/index.html?curation=1&migration=1`,{waitUntil:'networkidle'});
+    await migrationPage.waitForFunction(() => window.EDMUND_2014_B2_CURATION_DEBUG?.stage4Version);
+    const migrated = await migrationPage.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.getState());
+    assert.equal(migrated.stepId, 'p05-course-ad-u006');
+    assert.equal(migrated.completed.data.includes('p05-course-ad-u006'), false, 'a formerly bundled card must not falsely complete the separated sentence unit');
+    assert.equal(migrated.bookmarks.includes('p05-course-ad-u006'), true);
+    assert.equal(migrated.completedStages.includes('data'), false);
+    await migrationContext.close();
+    console.log(JSON.stringify({status:'pass', counts, atomicAudit:{...atomicAudit,exactMarks:`${atomicAudit.exactMarks.length} exact text-unit marks`}, migration:{key:migration.key}, screenshots:fs.readdirSync(output).sort(), pageErrors}, null, 2));
   } finally {
     await browser.close();
   }

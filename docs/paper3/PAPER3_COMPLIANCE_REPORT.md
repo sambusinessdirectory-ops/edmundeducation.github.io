@@ -1,6 +1,29 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2016-b2-stage4-type6-red-strike-v2`
+Compliance revision: `paper3-2014-b2-stage4-atomic-v8.2-v1`
+
+## 2022 B2 Super Curation V4 — permanent review candidate
+
+- Status: automated implementation and parity gates passed; human native-reader, student-without-marking-scheme and project-owner reviews are `NOT RUN`, so this remains an `UNCERTIFIED` review candidate.
+- Intended permanent route after the protected release gate: `/paper3/2022-b2/?curation=1`.
+
+This candidate replaces the reduced 2022 adapter with the accepted 2025 interaction architecture while retaining authentic 2022 paper content and configuration. It provides the five-stage state controller, exact stage navigation and reverse projection, a single-owner podcast state machine, cue-boundary completion, transcript following, evidence banking and return routes, source preview, model-source connections, five save slots, validated import, viewport fitting, keyboard operation and reduced-motion equivalents. Paper-specific source records, stable IDs, routes, cue timings, fields and essay links were regenerated for 2022 rather than copied from the 2025 paper.
+
+### 2022 V4 governed implementation evidence
+
+| Evidence ID | File | SHA-256 | Automated verification |
+|---|---|---|---|
+| `P3-2022-V4-ANALYSIS-DATA` | `paper3/2022-b2/sentence-analysis-data.js` | `5173841dcb486d5c2d160797e2253e77e1007485f758492408ff7ce594b68cd3` | 342 reviewed records; zero missing browser bindings or provisional statuses; exactly four prompts per learner-facing textual unit |
+| `P3-2022-V4-CONTROLLER` | `paper3/2022-b2/super-curation-v4.js` | `fa7df3bd79cbdb71af0087cb9c2d505422b5b0f410608f9993a552b113ab0541` | Chromium and Firefox passed 29 Boss, 8 classification, 105 podcast, 230 data and 121 writing steps; transcript, routes, rewind, restore and viewport checks passed |
+| `P3-2022-V4-STYLES` | `paper3/2022-b2/super-curation.css` | `400156b4cfcd87c0a1af30040b7e07d3266b270bd45cf1e5eb85f8321e1cd471` | 1440/1600 desktop parity, 390x844 no-overflow, semantic colours, transcript sections, navy source-use and reduced-motion checks passed |
+| `P3-2022-V4-BUILD-INTEGRATION` | `tools/add-paper3-study-support.py` | `a4b46fb9c1bf31e770e4f22237ae33140140a3b63494495900235f2e4c8faa40` | Isolated production transform loads reviewed 2022 data before the V4 controller with cache-busted URLs and no V3 runtime reference |
+
+### 2022 V4 test evidence and limits
+
+- `tools/test-2022-b2-super-curation-v4.cjs`: passed in Chromium and Firefox with 342 atomic analysis records and 97 complete transcript units.
+- `tools/test-2022-b2-vs-2025-parity.cjs`: passed matched 2022/2025 architecture and reader-geometry comparisons.
+- Real 2022 audio boundary suite: passed all 8/8 audited cue boundaries without duplicate note writes.
+- Publication is not represented as Golden Manual certification. The three required human review/approval gates listed above remain `NOT RUN`; the deployed page is a stable review surface for completing them.
 
 ## 2012 B2 Super Curation — complete five-stage production release
 
@@ -76,9 +99,10 @@ Not implemented: automatic marking, automatic essay generation, model-to-draft i
 ## 2014 B2 Super Curation — complete five-stage release
 
 - Status: verified for production release at `/paper3/2014-b2/`.
-- Scope: 47 Stage 1 instruction steps, 20 Stage 2 classification steps, 21 synchronized Podcast cues, 174 Stage 4 source-led evidence records and 237 Stage 5 writing steps.
+- Scope: 47 Stage 1 instruction steps, 20 Stage 2 classification steps, 21 synchronized Podcast cues, 168 reviewed Stage 4 source units backed by all 174 mapped Fact Line evidence records, and 237 Stage 5 writing steps.
 - Navigation: all stages and steps are freely browsable; completion state never blocks reading.
-- Source fidelity: all teaching content is derived from the authentic 2014 paper, recording and supplied 2014 analysis. The 2025 implementation is used only for interaction architecture and visual/teaching conventions.
+- Source fidelity: all teaching content is derived from the authentic 2014 paper, recording and supplied 2014 analysis. The complete 183-page / 14,403-line Golden Manual v8.2 was read; V8-SRC-01/02/03 were reapplied to an independently reviewed printed-order source-unit inventory. The 2025 implementation is used only for interaction architecture and visual/teaching conventions.
+- Stage 4 separation: all 168 learner units are unique and classified; 164 exact native-DOM ranges plus four scan-only units cover the complete reviewed inventory. The retained 174-record evidence layer preserves 79 bank facts and all Stage 5 source links. Schema 6 migrates legacy positions and bookmarks without falsely completing newly separated units.
 - UI cleanup: internal step IDs and generated source-order/writer/reader/date metadata are absent from the learner interface and help dialog.
 - Detailed report: `docs/paper3/2014_B2_COMPLIANCE_REPORT.md`.
 
@@ -94,11 +118,11 @@ Not implemented: automatic marking, automatic essay generation, model-to-draft i
 | `P3-2014-P3-DATA` | Twenty-one cues with line-by-line Traditional Chinese translation and reversible seeking |
 | `P3-2014-P3-STYLES` | Synchronized player, transcript and note-sheet presentation |
 | `P3-2014-P4-LOADER` | Ordered one-time asset loading and safe fallback |
-| `P3-2014-P4-CONTROLLER` | Free five-stage navigation, reversible state, evidence routes and writing workflow |
+| `P3-2014-P4-CONTROLLER` | Free five-stage navigation, 168-unit printed-order progression, schema-6 migration, reversible evidence routes and writing workflow |
 | `P3-2014-BASE-STYLES` | Shared dock, bookmark, focus, motion and responsive contracts |
-| `P3-2014-P4-DATA` | Eleven sources, 174 atomic records and 79 bank-eligible facts |
+| `P3-2014-P4-DATA` | Eleven sources, 168 reviewed learner units, 174 mapped evidence records and 79 bank-eligible facts |
 | `P3-2014-P4-STYLES` | Exact task colours, Type 6-only red strikes and responsive evidence layout |
-| `P3-2014-P4-BROWSER-TEST` | Full Stage 4 Chromium journey, audio seek, reload, routes and metadata-absence checks |
+| `P3-2014-P4-BROWSER-TEST` | Full 168-unit Chromium journey, 164 exact DOM marks, legacy migration, reload, routes and responsive checks |
 | `P3-2014-P5-DATA` | Twelve writing actions, 49 model units, 88 source visits and 88 paired returns |
 | `P3-2014-P5-STYLES` | Exact 2025 rail geometry, full essay visibility, 16px analysis and pale source-use strikes |
 | `P3-2014-P5-BROWSER-TEST` | Full Stage 5 Chromium journey, persistence, transfer, storage failure and responsive checks |
