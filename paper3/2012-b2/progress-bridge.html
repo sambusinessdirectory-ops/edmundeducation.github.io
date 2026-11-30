@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Local progress bridge</title></head>
+<body>
+<script>
+(() => {
+  'use strict';
+  const key = 'edmund-paper3-2012-b2-super-curation-v1';
+  const requestedTarget = new URLSearchParams(location.search).get('target') || '';
+  let targetOrigin = '';
+  try {
+    const parsed = new URL(requestedTarget);
+    if (parsed.protocol === 'http:' && parsed.hostname === '127.0.0.1') targetOrigin = parsed.origin;
+  } catch (_) { /* an invalid target never receives local progress */ }
+  addEventListener('message', event => {
+    if (!targetOrigin || event.source !== parent || event.origin !== targetOrigin) return;
+    if (event.data?.type !== 'edmund-2012-b2-stage1-progress-request') return;
+    parent.postMessage({
+      type:'edmund-2012-b2-stage1-progress-response',
+      value:localStorage.getItem(key)
+    }, targetOrigin);
+  });
+})();
+</script>
+<script type="module" src="/study-support.mjs?v=20260907-study4"></script></body>
+</html>
