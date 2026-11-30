@@ -41,15 +41,15 @@ const shot=async(name,id,spotlight=false)=>{
 };
 
 try{
-  await page.goto(`${baseUrl}/paper3/2012-b2/?curation=5&v=2012b2p5v19`,{waitUntil:'domcontentloaded'});
+  await page.goto(`${baseUrl}/paper3/2012-b2/?curation=5&v=2012b2p5v20`,{waitUntil:'domcontentloaded'});
   await page.evaluate(()=>localStorage.clear());
   await page.reload({waitUntil:'domcontentloaded'});
   await page.waitForFunction(()=>window.EDMUND_2012_B2_STAGE5_DEBUG?.getState().activeStage===5);
   for(const expected of [
-    'super-curation-stage2.js?v=2012b2p2v18',
-    'super-curation-stage3.js?v=2012b2p3v17',
-    'super-curation-stage4.js?v=2012b2p5v19',
-    'super-curation-stage5.js?v=2012b2p5v19',
+    'super-curation-stage2.js?v=2012b2p2v19',
+    'super-curation-stage3.js?v=2012b2p3v18',
+    'super-curation-stage4.js?v=2012b2p5v20',
+    'super-curation-stage5.js?v=2012b2p5v20',
     'super-curation.css?v=2012b2p5v19'
   ]) assert.ok(loadedUrls.some(url=>url.includes(expected)),`fresh cache chain did not request ${expected}`);
   assert.equal(await page.locator('#curation-step-id,#p2-step-id,#p3-step-id,#p4-step-id,#p5-step-id').count(),0,'no visible STEP ID elements remain in Stages 1–5');
@@ -287,6 +287,34 @@ try{
   await shot('13-non-spotlight-view.png','2012-writing-b-model-standing-hands-hips',false);
   assert.equal(await page.locator('.p5-curation-mask:visible').count(),0);
   assert.equal(await page.locator('.p5-model-unit.is-current:visible').count(),1);
+
+  // Spotlight is one shared display preference, matching the single setting
+  // used across the 2025 reference chapters. Disabling it in any stage updates
+  // every mounted controller and survives direct reloads into Stages 1–5.
+  const sharedSpotlightState=await page.evaluate(()=>({
+    persisted:JSON.parse(localStorage.getItem(window.EDMUND_2012_B2_CURATION.storageKey)).state.spotlight,
+    p1:window.EDMUND_2012_B2_CURATION_DEBUG.getState().spotlight,
+    p2:window.EDMUND_2012_B2_CATEGORY_DEBUG.getState().categorySpotlight,
+    p3:window.EDMUND_2012_B2_PODCAST_DEBUG.getState().podcastSpotlight,
+    p4:window.EDMUND_2012_B2_STAGE4_DEBUG.getState().dataSpotlight,
+    p5:window.EDMUND_2012_B2_STAGE5_DEBUG.getState().writingSpotlight
+  }));
+  assert.deepEqual(sharedSpotlightState,{persisted:false,p1:false,p2:false,p3:false,p4:false,p5:false});
+  const spotlightControls={1:'#curation-spotlight',2:'#p2-spotlight',3:'#p3-spotlight',4:'#p4-spotlight',5:'#p5-spotlight'};
+  for(const [stage,selector] of Object.entries(spotlightControls)){
+    await page.goto(`${baseUrl}/paper3/2012-b2/?curation=${stage}&v=2012b2p5v20`,{waitUntil:'domcontentloaded'});
+    await page.locator(selector).waitFor({state:'visible'});
+    assert.equal(await page.locator(selector).isChecked(),false,`Stage ${stage} must restore the shared spotlight-off preference`);
+  }
+  await page.evaluate(()=>window.EDMUND_2012_B2_PODCAST_DEBUG.setSpotlight(true));
+  assert.deepEqual(await page.evaluate(()=>({
+    p1:window.EDMUND_2012_B2_CURATION_DEBUG.getState().spotlight,
+    p2:window.EDMUND_2012_B2_CATEGORY_DEBUG.getState().categorySpotlight,
+    p3:window.EDMUND_2012_B2_PODCAST_DEBUG.getState().podcastSpotlight,
+    p4:window.EDMUND_2012_B2_STAGE4_DEBUG.getState().dataSpotlight,
+    p5:window.EDMUND_2012_B2_STAGE5_DEBUG.getState().writingSpotlight
+  })),{p1:true,p2:true,p3:true,p4:true,p5:true},'re-enabling spotlight in one stage must update all stages');
+  await page.evaluate(()=>window.EDMUND_2012_B2_STAGE5_DEBUG.setSpotlight(false));
 
   // Keyboard navigation and Chinese display preference remain accessible.
   const keyboardStart=(await state()).position;

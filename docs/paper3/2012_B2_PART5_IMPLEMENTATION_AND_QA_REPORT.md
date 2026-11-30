@@ -43,7 +43,7 @@ Models and planning notes never populate answer fields and are never part of a s
 | Evidence-use duplicate prevention | Passed |
 | Evidence-bank revisit | Passed; current writing step retained |
 | First/middle/final reload | Passed |
-| Spotlight on/off | Passed |
+| Spotlight on/off | Passed; one shared preference propagates across Stages 1–5 and survives direct-stage reload |
 | Translation preference | Passed |
 | Keyboard Previous/Next | Passed |
 | Browser console/page errors | 0 |

@@ -44,7 +44,7 @@ const implementationEvidence = [
     requirementIds:['V7-GOV-01','V7-SRC-01','V7-STATE-01','V7-TEST-01'],
     goldenManualCitations:['Golden Manual v8.2 native-source, exact-target, cumulative-stage and deterministic cache-busting contracts'],
     lineByLineCitations:['2025 Stage 4 native reader remains the source surface beneath the independent dock and evidence bank'],
-    verification:['Cache bundle 20261201a loads the reordered shared data/controller/styles while the separately versioned Stage 5 bundle remains available']
+    verification:['Cache bundle 20261201a loads the reordered shared data/controller/styles and the Stage 5 controller']
   },
   {
     id:'P3-2013-P4-CORE-DATA', path:'paper3/2013-b2/super-curation-data.js', status:'verified',
