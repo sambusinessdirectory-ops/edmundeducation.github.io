@@ -155,6 +155,12 @@ try {
   await go(manifest.steps[0].id);
   assert.equal(await page.locator('.curation-mark.is-revealed').count(), await page.locator('.curation-mark').count(), 'all Stage 1 teaching marks must remain visible in Stage 4');
   assert.equal(await page.locator('.p2-category-stamps:not([hidden])').count(), 14, 'all fourteen Stage 2 classification stamps must remain visible in Stage 4');
+  const allPodcastNoteCount = await page.evaluate(() => window.EDMUND_2012_B2_PODCAST.cues.filter(cue => cue.note).length);
+  assert.equal(await page.locator('.p3-generated-note').count(), allPodcastNoteCount, 'fresh Stage 4 entry must project every Stage 3 generated note without replaying the podcast');
+  assert.equal(await page.locator('.p3-transcript-mark.is-revealed').count(), await page.locator('.p3-transcript-mark').count(), 'fresh Stage 4 entry must project every Stage 3 transcript mark');
+  const freshPodcastState = await page.evaluate(() => window.EDMUND_2012_B2_PODCAST_DEBUG.getState());
+  assert.equal(freshPodcastState.podcastHeardCueIds.length, 0, 'cumulative Stage 3 projection must not fabricate heard cues');
+  assert.equal(freshPodcastState.podcastCompletedIds.length, 0, 'cumulative Stage 3 projection must not fabricate completed steps');
   assert.deepEqual([...new Set(manifest.units.map(step => step.type))].sort(), [1,2,3,4,5,6], 'all six semantic evidence types are represented');
   assert.equal(await page.locator('[data-p4-unit-id]').count(), 153, 'every source unit owns one DOM target');
   assert.equal(await page.locator('#page-9 .source-acknowledgement').count(), 1, 'original page 9 source acknowledgement restored');
@@ -314,22 +320,27 @@ try {
   assert.equal(completed.dataStageComplete, true);
   assert.equal(await page.locator('.p4-curation-stage .curation-stage-item[data-stage="data"]').getAttribute('class').then(value => value.includes('done')), true);
 
-  // Cumulative-stage regression: work genuinely reached in Stage 3 must stay
-  // projected after entering Stage 4, alongside all Stage 1 marks and all
-  // fourteen Stage 2 document/note-heading stamps.
+  // Cumulative-stage regression: Stage 4 projects the complete Stage 3 teaching
+  // layer alongside all Stage 1 marks and Stage 2 stamps. The projection is
+  // visual only: the learner's genuinely reached Stage 3 state stays unchanged.
   const cumulativeContext = await browser.newContext({viewport:{width:2520,height:1512},deviceScaleFactor:1,reducedMotion:'reduce'});
   const cumulativePage = await cumulativeContext.newPage();
-  await cumulativePage.goto(`${baseUrl}/paper3/2012-b2/?curation=3&v=2012b2p5v16`,{waitUntil:'domcontentloaded'});
+  await cumulativePage.goto(`${baseUrl}/paper3/2012-b2/?curation=3&v=2012b2p5v19`,{waitUntil:'domcontentloaded'});
   await cumulativePage.evaluate(() => localStorage.clear());
   await cumulativePage.reload({waitUntil:'domcontentloaded'});
   await cumulativePage.waitForFunction(() => window.EDMUND_2012_B2_PODCAST_DEBUG?.getState().activeStage === 3);
   await cumulativePage.waitForFunction(() => document.querySelector('#p3-audio')?.readyState >= 1);
   await cumulativePage.evaluate(() => window.EDMUND_2012_B2_PODCAST_DEBUG.seek(858.45));
   const reachedNotes = await cumulativePage.locator('.p3-generated-note').count();
+  const reachedState = await cumulativePage.evaluate(() => window.EDMUND_2012_B2_PODCAST_DEBUG.getState());
   assert.ok(reachedNotes > 0, 'Stage 3 must project reached generated notes before the transition');
   await cumulativePage.evaluate(() => window.EDMUND_2012_B2_STAGE4_DEBUG.enter());
   await cumulativePage.waitForFunction(() => window.EDMUND_2012_B2_STAGE4_DEBUG?.getState().activeStage === 4);
-  assert.equal(await cumulativePage.locator('.p3-generated-note').count(), reachedNotes, 'Stage 4 must preserve all reached Stage 3 generated notes');
+  assert.equal(await cumulativePage.locator('.p3-generated-note').count(), allPodcastNoteCount, 'Stage 4 must project all Stage 3 generated notes');
+  assert.equal(await cumulativePage.locator('.p3-transcript-mark.is-revealed').count(), await cumulativePage.locator('.p3-transcript-mark').count(), 'Stage 4 must project all Stage 3 transcript marks');
+  const projectedState = await cumulativePage.evaluate(() => window.EDMUND_2012_B2_PODCAST_DEBUG.getState());
+  assert.deepEqual(projectedState.podcastHeardCueIds, reachedState.podcastHeardCueIds, 'Stage 4 projection must preserve the honest Stage 3 heard-cue history');
+  assert.deepEqual(projectedState.podcastCompletedIds, reachedState.podcastCompletedIds, 'Stage 4 projection must preserve the honest Stage 3 completion history');
   assert.equal(await cumulativePage.locator('.p2-category-stamps:not([hidden])').count(), 14, 'Stage 4 must preserve all Stage 2 stamps after a real Stage 3 transition');
   assert.equal(await cumulativePage.locator('.curation-mark.is-revealed').count(), await cumulativePage.locator('.curation-mark').count(), 'Stage 4 must preserve all Stage 1 teaching marks after a real Stage 3 transition');
   await cumulativeContext.close();

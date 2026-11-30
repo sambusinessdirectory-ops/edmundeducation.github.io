@@ -106,7 +106,7 @@ const requiredPhrases = [
   'Visual and graphic design system',
   'Generalized master principles for other Paper 3 textbooks',
   'Requirement traceability template',
-  'http://127.0.0.1:8766/paper3/2012-b2/?curation=4&v=2012b2p5v18',
+  'http://127.0.0.1:8766/paper3/2012-b2/?curation=4&v=2012b2p5v19',
   '9b6cfaa7063f1a8770c5af19c1ec3f6d5b839911e5f7f56d684d7a38259dd3ba',
   'Task A **10**',
   'Task B **10**',
