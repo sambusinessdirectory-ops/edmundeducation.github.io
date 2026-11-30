@@ -49,10 +49,6 @@
 - Structure: Dear Editor → Purpose and fair summary of criticism → Evidence-led response → Responsible-owner advice → Formal conclusion and sign-off
 - Submission fields: `2014-b2-16-letter`, `2014-b2-17-letter-cont`
 
-## Model authority
-
-All three responses are user-provided draft target models. They are not official HKEAA answers and require approval before benchmark use.
-
 ## Validation
 
 Every cited content point resolves to Stage 3 or Stage 4, every source visit is immediately followed by an explicit return step, and every atomic model unit contains Traditional Chinese teaching guidance.

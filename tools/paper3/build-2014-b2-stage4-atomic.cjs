@@ -188,11 +188,63 @@ function findUnit(units, sourceId, test) {
   const unitIdByIndex=runtimeUnits.map(unit=>unit.id);
   const legacyPositionMap=Object.fromEntries(evidence.map(record=>[record.id,unitIdByIndex[recordMappings[record.id][0]]]));
   const evidenceToUnit=Object.fromEntries(Object.entries(evidenceUnitMap).map(([id,index])=>[id,unitIdByIndex[index]]));
-  const runtime={version:'2014-b2-super-curation-stage4-v2-atomic-v8.2',architecture:'source-unit-atomic-v8.2-168',manualRequirements:['V8-SRC-01','V8-SRC-02','V8-SRC-03'],sourcePath:previous.sourcePath,sourceHash:previous.sourceHash,inventory:previous.inventory,counts:{sources:previous.inventory.length,units:runtimeUnits.length,evidenceRecords:evidence.length,types:Object.fromEntries([1,2,3,4,5,6].map(type=>[type,runtimeUnits.filter(unit=>unit.type===type).length])),tasks:Object.fromEntries('ABC'.split('').map(task=>[task,runtimeUnits.filter(unit=>unit.task===task).length])),bankEligibleEvidence:evidence.filter(record=>record.bankEligible).length},records:runtimeUnits,evidence,recordMappings:Object.fromEntries(Object.entries(recordMappings).map(([id,indices])=>[id,indices.map(index=>unitIdByIndex[index])])),legacyPositionMap,evidenceUnitMap:evidenceToUnit};
+  const unitsFor=sourceId=>runtimeUnits.filter(unit=>unit.sourceId===sourceId);
+  const routeOrderedUnits=[
+    // Task A follows Kerry's explicit direction: check the completed Pet Club
+    // notes first, then read the two remaining veterinary-nurse sources.
+    ...unitsFor('p05-course-ad'),
+    ...unitsFor('p06-student-podcast'),
+    // Task B starts with the book Kerry names, then reconciles the other
+    // virtual-pet sources without changing order inside any source.
+    ...unitsFor('p07-virtual-jungle'),
+    ...unitsFor('p04-online-today'),
+    ...unitsFor('p05-gamer'),
+    ...unitsFor('p08-elderly-news'),
+    // Task C starts with Squeers's complaint. Supporting sources follow in
+    // the same rebuttal order established by the complaint and its pointers.
+    ...unitsFor('p09-squeers-letter'),
+    ...unitsFor('p09-telegraph'),
+    ...unitsFor('p07-hk-times'),
+    ...unitsFor('p10-annual-report'),
+    ...unitsFor('p11-neelay-email')
+  ];
+  if(routeOrderedUnits.length!==runtimeUnits.length||new Set(routeOrderedUnits.map(unit=>unit.id)).size!==runtimeUnits.length)throw new Error('Boss-route reorder lost or duplicated a reviewed source unit');
+  const routeStep=({id,action,task,page,sourceId,targetSelector,sourcePage,heading,excerpt,translation,routeFrom,routeTo})=>({
+    id,action,task,page,sourceId,targetSelector,targetKind:'node',sourcePage,heading,excerpt,translation,
+    kind:`route-${action}`,type:5,typeText:'5 來源指路／返回',decision:'不加入證據庫；按 Boss 指示或來源指路完成查核後返回主線。',
+    bankEligible:false,evidenceIds:[],legacyRecordIds:[],legacySafeRecordIds:[],manualRoute:true,routeFrom,routeTo,
+    analysis:{
+      '這個來源步驟在說甚麼':translation,
+      '這個來源步驟有甚麼用':action==='return'?'返回原來閱讀位置，保留來源內的句子次序。':'把來源指示變成可見的下一步，不讓學生自行猜測應到哪裡。',
+      '為甚麼採用這個主要分類':'這是 Type 5 來源路線，不是可直接抄入作文的內容點。',
+      '證據庫結果':'不加入證據庫；完成路線後才繼續逐句判讀。'
+    },editorial:false,matchSegments:[]
+  });
+  const routeSteps=[
+    routeStep({id:'route-task-a-podcast-notes',action:'review',task:'A',page:3,sourceId:null,targetSelector:'#page-3 textarea[data-note="3-5"]',sourcePage:'Data File · 第 3 頁 · Pet Club podcast 筆記',heading:'Task A 起點 · 先查看 Pet Club podcast 筆記',excerpt:'You may want to start by checking your notes from the Pet Club podcast.',translation:'Kerry 明確建議 Task A 先查看已完成的 Pet Club podcast 筆記；先核對 Email 2 欄的專業素質與技能，再讀其他獸醫護士來源。',routeFrom:'p1-task-a-podcast-notes-route',routeTo:'p3-cue-12-like-animals'}),
+    routeStep({id:'route-squeers-money-visit',action:'visit',task:'C',page:9,sourceId:'p09-telegraph',targetSelector:'#page-9 .newspaper-sheet',sourcePage:'Data File · 第 9 頁 · Orphan Pet Finds Hope',heading:'查核來源 · 免費 Orphan Programme',excerpt:'前往同頁的 Hong Kong Telegraph 報道，查核醫院並非只為賺錢。',translation:'Squeers 指控醫院只關心金錢；先到 Orphan Programme 報道定位免費服務來源，再返回他的來信。',routeFrom:'p09-squeers-letter-u006',routeTo:'p09-telegraph-u001'}),
+    routeStep({id:'route-squeers-money-return',action:'return',task:'C',page:9,sourceId:'p09-squeers-letter',targetSelector:'#page-9 .letter-sheet',sourcePage:'Data File · 第 9 頁 · Letter in the Kowloon Herald',heading:'返回主線 · Squeers 的來信',excerpt:'返回 Squeers 的來信，繼續讀下一項指控。',translation:'已定位免費服務來源；現在回到 Squeers 的原句位置，繼續按來信次序閱讀。',routeFrom:'route-squeers-money-visit',routeTo:'p09-squeers-letter-u007'}),
+    routeStep({id:'route-squeers-gar-visit',action:'visit',task:'C',page:7,sourceId:'p07-hk-times',targetSelector:'#page-7 .newspaper-sheet',sourcePage:'Data File · 第 7 頁 · Foreign fish fall foul of the law',heading:'跟明示來源 · Hong Kong Times alligator gar 報道',excerpt:'Just look at the recent Hong Kong Times story about the alligator gars.',translation:'Squeers 明確叫讀者查看 Hong Kong Times 的 alligator gar 報道；下一步定位該報道，再返回原來來信。',routeFrom:'p09-squeers-letter-u011',routeTo:'p07-hk-times-u001'}),
+    routeStep({id:'route-squeers-gar-return',action:'return',task:'C',page:9,sourceId:'p09-squeers-letter',targetSelector:'#page-9 .letter-sheet',sourcePage:'Data File · 第 9 頁 · Letter in the Kowloon Herald',heading:'返回主線 · Squeers 的來信',excerpt:'返回來信，繼續讀疾病與公眾安全指控。',translation:'已定位 alligator gar 報道；現在回到 Squeers 的下一句，保持來信原有次序。',routeFrom:'route-squeers-gar-visit',routeTo:'p09-squeers-letter-u012'}),
+    routeStep({id:'route-squeers-disease-visit',action:'visit',task:'C',page:11,sourceId:'p11-neelay-email',targetSelector:'#page-11 .email-window',sourcePage:'Data File · 第 11 頁 · Email from Neelay Shah to Kerry Lam',heading:'查核較後來源 · AFCD 疾病風險界線',excerpt:'前往 Neelay Shah 的電郵，查核疾病率低的條件。',translation:'Squeers 提出疾病與公眾安全指控；Neelay 的較後電郵提供有條件的權威資料，先定位來源再返回。',routeFrom:'p09-squeers-letter-u012',routeTo:'p11-neelay-email-u001'}),
+    routeStep({id:'route-squeers-disease-return',action:'return',task:'C',page:9,sourceId:'p09-squeers-letter',targetSelector:'#page-9 .letter-sheet',sourcePage:'Data File · 第 9 頁 · Letter in the Kowloon Herald',heading:'返回主線 · 完成 Squeers 的來信',excerpt:'返回來信，讀完結語與署名。',translation:'已定位疾病反駁來源；回到 Squeers 的來信完成餘下來源單位。',routeFrom:'route-squeers-disease-visit',routeTo:'p09-squeers-letter-u013'})
+  ];
+  const routeStepById=new Map(routeSteps.map(step=>[step.id,step]));
+  const sequence=[];
+  sequence.push('route-task-a-podcast-notes');
+  for(const unit of routeOrderedUnits){
+    sequence.push(unit.id);
+    if(unit.id==='p09-squeers-letter-u006')sequence.push('route-squeers-money-visit','route-squeers-money-return');
+    if(unit.id==='p09-squeers-letter-u011')sequence.push('route-squeers-gar-visit','route-squeers-gar-return');
+    if(unit.id==='p09-squeers-letter-u012')sequence.push('route-squeers-disease-visit','route-squeers-disease-return');
+  }
+  const sequenceItems=sequence.map(id=>routeStepById.get(id)||routeOrderedUnits.find(unit=>unit.id===id));
+  if(sequenceItems.some(item=>!item))throw new Error('Boss-route sequence contains an unknown step');
+  const runtime={version:'2014-b2-super-curation-stage4-v3-boss-route-v8.2',architecture:'boss-directed-source-unit-atomic-v8.2-168-plus-7-routes',manualRequirements:['V8-SRC-01','V8-SRC-02','V8-SRC-03'],sourcePath:previous.sourcePath,sourceHash:previous.sourceHash,inventory:previous.inventory,journey:Object.freeze({sourceOrder:['p03-pet-club-notes','p05-course-ad','p06-student-podcast','p07-virtual-jungle','p04-online-today','p05-gamer','p08-elderly-news','p09-squeers-letter','p09-telegraph','p07-hk-times','p10-annual-report','p11-neelay-email'],bossStarts:{A:'route-task-a-podcast-notes',B:'p07-virtual-jungle-u001',C:'p09-squeers-letter-u001'}}),counts:{sources:previous.inventory.length+1,units:routeOrderedUnits.length,routeSteps:routeSteps.length,totalSteps:sequence.length,evidenceRecords:evidence.length,types:Object.fromEntries([1,2,3,4,5,6].map(type=>[type,routeOrderedUnits.filter(unit=>unit.type===type).length])),tasks:Object.fromEntries('ABC'.split('').map(task=>[task,routeOrderedUnits.filter(unit=>unit.task===task).length])),bankEligibleEvidence:evidence.filter(record=>record.bankEligible).length},records:routeOrderedUnits,routeSteps,sequence,evidence,recordMappings:Object.fromEntries(Object.entries(recordMappings).map(([id,indices])=>[id,indices.map(index=>unitIdByIndex[index])])),legacyPositionMap,evidenceUnitMap:evidenceToUnit};
   fs.writeFileSync(runtimePath, `(() => {\n  'use strict';\n  window.EDMUND_2014_B2_CURATION_STAGE4 = Object.freeze(${JSON.stringify(runtime,null,2)});\n})();\n`);
-  const rows=runtimeUnits.map((unit,index)=>`| ${index+1} | \`${unit.id}\` | ${unit.page} | ${unit.kind} | ${unit.type} | ${unit.task||'—'} | ${unit.evidenceIds.length} | ${String(unit.quote).replace(/\|/g,'\\|')} |`);
+  const rows=sequenceItems.map((unit,index)=>`| ${index+1} | \`${unit.id}\` | ${unit.page} | ${unit.kind} | ${unit.type} | ${unit.task||'—'} | ${(unit.evidenceIds||[]).length} | ${String(unit.quote||unit.excerpt).replace(/\|/g,'\\|')} |`);
   const sourceRows=previous.inventory.map(source=>{const owned=runtimeUnits.filter(unit=>unit.sourceId===source.id);return `| ${source.order} | ${source.page} | \`${source.id}\` | ${source.title.replace(/\|/g,'\\|')} | ${owned.length} |`;});
-  const doc=`# 2014 B2 Stage 4 reviewed atomic source inventory\n\nAuthority: Golden Manual V8.2, requirements V8-SRC-01, V8-SRC-02 and V8-SRC-03. The inventory was extracted independently from the reconstructed original Data File in printed reading order. Historical Fact Line cards remain a separate evidence layer; they do not define learner-step boundaries.\n\n## Release contract\n\n- Reviewed source units: **${runtimeUnits.length}**.\n- Historical Fact Line evidence records retained: **${evidence.length}**.\n- Every source sentence, standalone headline, subheading, source field, attribution and retained publication label has exactly one learner step.\n- Every learner step has one exact quote, one primary type, a unit-specific explanation and an explicit bank outcome.\n- Existing Fact Line IDs resolve to the containing source unit for Stage 5 evidence and save migration.\n\n## Source register\n\n| Order | Page | Source ID | Source | Units |\n|---:|---:|---|---|---:|\n${sourceRows.join('\n')}\n\n## Complete reviewed sequence\n\n| # | Stable unit ID | Page | Kind | Primary type | Task | Bank facts | Exact source wording |\n|---:|---|---:|---|---:|---|---:|---|\n${rows.join('\n')}\n`;
+  const doc=`# 2014 B2 Stage 4 reviewed atomic source inventory\n\nAuthority: Golden Manual V8.2, requirements V8-SRC-01, V8-SRC-02 and V8-SRC-03. Source boundaries were extracted independently from the reconstructed original Data File. The learner journey follows Kerry's three explicit Boss Letter starting directions while preserving the printed/grammatical order inside every selected source. Historical Fact Line cards remain a separate evidence layer; they do not define learner-step boundaries.\n\n## Release contract\n\n- Reviewed native source units: **${runtimeUnits.length}**.\n- Explicit Boss/source visit-and-return steps: **${routeSteps.length}**.\n- Total Stage 4 learner steps: **${sequence.length}**.\n- Historical Fact Line evidence records retained: **${evidence.length}**.\n- Task A starts by reviewing the completed Pet Club podcast notes; Task B starts with *Inside the Virtual Jungle*; Task C starts with Squeers's letter.\n- Every source sentence, standalone headline, subheading, source field, attribution and retained publication label has exactly one learner step.\n- Every native source unit has one exact quote, one primary type, a unit-specific explanation and an explicit bank outcome.\n- Existing Fact Line IDs resolve to the containing source unit for Stage 5 evidence and save migration.\n\n## Boss-directed source journey\n\n1. Task A: Pet Club notes → course advertisement → student veterinary-nurse podcast.\n2. Task B: *Inside the Virtual Jungle* → Online Today chart → *The Gamer* → *Elderly News*.\n3. Task C: Squeers letter → Orphan Programme report → Hong Kong Times alligator-gar report → annual report → Neelay Shah email.\n4. The money, alligator-gar and disease pointers each have a visible visit step followed by a visible return step.\n\n## Source register\n\n| Printed order | Page | Source ID | Source | Units |\n|---:|---:|---|---|---:|\n${sourceRows.join('\n')}\n\n## Complete learner sequence\n\n| # | Stable unit ID | Page | Kind | Primary type | Task | Bank facts | Exact source wording |\n|---:|---|---:|---|---:|---|---:|---|\n${rows.join('\n')}\n`;
   fs.writeFileSync(inventoryPath,doc);
-  console.log(JSON.stringify({runtimePath,inventoryPath,units:runtimeUnits.length,evidence:evidence.length,counts:runtime.counts},null,2));
+  console.log(JSON.stringify({runtimePath,inventoryPath,units:runtimeUnits.length,routes:routeSteps.length,totalSteps:sequence.length,evidence:evidence.length,counts:runtime.counts},null,2));
 })().catch(error=>{console.error(error);process.exitCode=1;});

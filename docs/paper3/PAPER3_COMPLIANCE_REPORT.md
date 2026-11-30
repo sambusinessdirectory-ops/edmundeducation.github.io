@@ -1,6 +1,34 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2012-b2-continuous-stage5-cumulative-projection-v1`
+Compliance revision: `paper3-2014-b2-stage4-boss-route-v8.2-v2`
+
+## 2020 B2 Super Curation — permanent Stage 3 review link
+
+- Status: verified review deployment for `/paper3/2020-b2/?curation=1&preview=stage3`.
+- Normal learner progression remains unchanged and gated by completion state.
+- The explicit `preview=stage3` route opens a read-only review state, completes the Stage 1/2 access prerequisites in memory only, starts at the first Stage 3 teaching step and never overwrites saved learner progress.
+- Stage 3 uses the authentic 7:43 recording, 13 cue transactions, six native note fields, 64 bilingual transcript turns and 23 teaching steps. Stages 4–5 remain locked.
+
+### 2020 implementation evidence
+
+| Evidence ID | File | Verified scope |
+|---|---|---|
+| `P3-2020-P3-INDEX` | `paper3/2020-b2/index.html` | v10 cache-busted Stage 3 review assets |
+| `P3-2020-P12-DATA` | `paper3/2020-b2/super-curation-data.js` | 68 Stage 1 and 17 Stage 2 stable records; Boss Letter authority retained; non-authoritative task-choice form absent |
+| `P3-2020-P3-DATA` | `paper3/2020-b2/super-curation-stage3-data.js` | 13 cues, six authentic fields, 64 transcript turns and 23 stable steps |
+| `P3-2020-P3-CONTROLLER` | `paper3/2020-b2/super-curation.js` | read-only permanent preview route plus unchanged playback, rewind, restoration and learner-note ownership |
+| `P3-2020-P3-STYLES` | `paper3/2020-b2/super-curation.css` | wide dock/player/transcript layout, semantic colours, focus and reduced motion |
+| `P3-2020-P3-AUDIO` | `paper3/2020-b2/part-b-podcast.m4a` | authentic tested 7:43 recording |
+| `P3-2020-P3-PROVENANCE` | `paper3/2020-b2/recording-provenance.json` | recording hash, duration, transcript source and audit method |
+
+### 2020 verification
+
+- JavaScript syntax and Stage 1, Stage 2 and real-audio Stage 3 browser suites pass.
+- The permanent query opens Stage 3 directly at the first teaching step with Stage 1 and Stage 2 shown complete for review only.
+- Preview interactions do not write the learner's saved localStorage record.
+- The player reports 0:00 / 7:43 and the transcript exposes all six sections and 64 bilingual turns.
+- The page-wide `你會先標哪個任務？` checkbox form is absent.
+- Stages 4 and 5 remain disabled.
 
 ## 2022 B2 Super Curation V4 — permanent review candidate
 
@@ -102,10 +130,10 @@ Not implemented: automatic marking, automatic essay generation, model-to-draft i
 ## 2014 B2 Super Curation — complete five-stage release
 
 - Status: verified for production release at `/paper3/2014-b2/`.
-- Scope: 47 Stage 1 instruction steps, 20 Stage 2 classification steps, 21 synchronized Podcast cues, 168 reviewed Stage 4 source units backed by all 174 mapped Fact Line evidence records, and 237 Stage 5 writing steps.
+- Scope: 47 Stage 1 instruction steps, 20 Stage 2 classification steps, 21 synchronized Podcast cues, 175 Stage 4 steps (168 reviewed native source units plus seven explicit routes) backed by all 174 mapped Fact Line evidence records, and 237 Stage 5 writing steps.
 - Navigation: all stages and steps are freely browsable; completion state never blocks reading.
-- Source fidelity: all teaching content is derived from the authentic 2014 paper, recording and supplied 2014 analysis. The complete 183-page / 14,403-line Golden Manual v8.2 was read; V8-SRC-01/02/03 were reapplied to an independently reviewed printed-order source-unit inventory. The 2025 implementation is used only for interaction architecture and visual/teaching conventions.
-- Stage 4 separation: all 168 learner units are unique and classified; 164 exact native-DOM ranges plus four scan-only units cover the complete reviewed inventory. The retained 174-record evidence layer preserves 79 bank facts and all Stage 5 source links. Schema 6 migrates legacy positions and bookmarks without falsely completing newly separated units.
+- Source fidelity: all teaching content is derived from the authentic 2014 paper, recording and supplied 2014 analysis. The complete 183-page / 14,403-line Golden Manual v8.2 was read; V8-SRC-01/02/03 were reapplied to an independently reviewed atomic inventory. The learner journey follows Kerry's Boss Letter directions: Task A starts with Pet Club notes, Task B with *Inside the Virtual Jungle*, and Task C with Squeers's letter. Printed/grammatical order is preserved inside each selected source. The 2025 implementation is used only for interaction architecture and visual/teaching conventions.
+- Stage 4 separation: all 168 native learner units are unique and classified; 164 exact native-DOM ranges plus four scan-only units cover the complete reviewed inventory. Seven explicit route steps produce a 175-step journey. The retained 174-record evidence layer preserves 79 bank facts and all Stage 5 source links. Schema 7 migrates schema-6 positions and bookmarks without falsely completing newly introduced routes.
 - UI cleanup: internal step IDs and generated source-order/writer/reader/date metadata are absent from the learner interface and help dialog.
 - Detailed report: `docs/paper3/2014_B2_COMPLIANCE_REPORT.md`.
 
@@ -121,11 +149,11 @@ Not implemented: automatic marking, automatic essay generation, model-to-draft i
 | `P3-2014-P3-DATA` | Twenty-one cues with line-by-line Traditional Chinese translation and reversible seeking |
 | `P3-2014-P3-STYLES` | Synchronized player, transcript and note-sheet presentation |
 | `P3-2014-P4-LOADER` | Ordered one-time asset loading and safe fallback |
-| `P3-2014-P4-CONTROLLER` | Free five-stage navigation, 168-unit printed-order progression, schema-6 migration, reversible evidence routes and writing workflow |
+| `P3-2014-P4-CONTROLLER` | Free five-stage navigation, 175-step Boss-directed progression, schema-7 migration, reversible evidence routes and writing workflow |
 | `P3-2014-BASE-STYLES` | Shared dock, bookmark, focus, motion and responsive contracts |
-| `P3-2014-P4-DATA` | Eleven sources, 168 reviewed learner units, 174 mapped evidence records and 79 bank-eligible facts |
+| `P3-2014-P4-DATA` | Eleven native sources, 168 reviewed learner units, seven explicit routes, 174 mapped evidence records and 79 bank-eligible facts |
 | `P3-2014-P4-STYLES` | Exact task colours, Type 6-only red strikes and responsive evidence layout |
-| `P3-2014-P4-BROWSER-TEST` | Full 168-unit Chromium journey, 164 exact DOM marks, legacy migration, reload, routes and responsive checks |
+| `P3-2014-P4-BROWSER-TEST` | Full 175-step Chromium journey, Boss A/B/C starts, 164 exact DOM marks, schema-6 migration, route pairs, reload and responsive checks |
 | `P3-2014-P5-DATA` | Twelve writing actions, 49 model units, 88 source visits and 88 paired returns |
 | `P3-2014-P5-STYLES` | Exact 2025 rail geometry, full essay visibility, 16px analysis and pale source-use strikes |
 | `P3-2014-P5-BROWSER-TEST` | Full Stage 5 Chromium journey, persistence, transfer, storage failure and responsive checks |
