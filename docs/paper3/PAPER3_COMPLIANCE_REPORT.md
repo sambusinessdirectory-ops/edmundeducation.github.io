@@ -1,6 +1,29 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2016-b2-stage4-type6-red-strike-v2`
+Compliance revision: `paper3-2022-b2-v4-review-candidate`
+
+## 2022 B2 Super Curation V4 — permanent review candidate
+
+- Status: automated implementation and parity gates passed; human native-reader, student-without-marking-scheme and project-owner reviews are `NOT RUN`, so this remains an `UNCERTIFIED` review candidate.
+- Intended permanent route after the protected release gate: `/paper3/2022-b2/?curation=1`.
+
+This candidate replaces the reduced 2022 adapter with the accepted 2025 interaction architecture while retaining authentic 2022 paper content and configuration. It provides the five-stage state controller, exact stage navigation and reverse projection, a single-owner podcast state machine, cue-boundary completion, transcript following, evidence banking and return routes, source preview, model-source connections, five save slots, validated import, viewport fitting, keyboard operation and reduced-motion equivalents. Paper-specific source records, stable IDs, routes, cue timings, fields and essay links were regenerated for 2022 rather than copied from the 2025 paper.
+
+### 2022 V4 governed implementation evidence
+
+| Evidence ID | File | SHA-256 | Automated verification |
+|---|---|---|---|
+| `P3-2022-V4-ANALYSIS-DATA` | `paper3/2022-b2/sentence-analysis-data.js` | `5173841dcb486d5c2d160797e2253e77e1007485f758492408ff7ce594b68cd3` | 342 reviewed records; zero missing browser bindings or provisional statuses; exactly four prompts per learner-facing textual unit |
+| `P3-2022-V4-CONTROLLER` | `paper3/2022-b2/super-curation-v4.js` | `fa7df3bd79cbdb71af0087cb9c2d505422b5b0f410608f9993a552b113ab0541` | Chromium and Firefox passed 29 Boss, 8 classification, 105 podcast, 230 data and 121 writing steps; transcript, routes, rewind, restore and viewport checks passed |
+| `P3-2022-V4-STYLES` | `paper3/2022-b2/super-curation.css` | `400156b4cfcd87c0a1af30040b7e07d3266b270bd45cf1e5eb85f8321e1cd471` | 1440/1600 desktop parity, 390x844 no-overflow, semantic colours, transcript sections, navy source-use and reduced-motion checks passed |
+| `P3-2022-V4-BUILD-INTEGRATION` | `tools/add-paper3-study-support.py` | `a4b46fb9c1bf31e770e4f22237ae33140140a3b63494495900235f2e4c8faa40` | Isolated production transform loads reviewed 2022 data before the V4 controller with cache-busted URLs and no V3 runtime reference |
+
+### 2022 V4 test evidence and limits
+
+- `tools/test-2022-b2-super-curation-v4.cjs`: passed in Chromium and Firefox with 342 atomic analysis records and 97 complete transcript units.
+- `tools/test-2022-b2-vs-2025-parity.cjs`: passed matched 2022/2025 architecture and reader-geometry comparisons.
+- Real 2022 audio boundary suite: passed all 8/8 audited cue boundaries without duplicate note writes.
+- Publication is not represented as Golden Manual certification. The three required human review/approval gates listed above remain `NOT RUN`; the deployed page is a stable review surface for completing them.
 
 ## 2012 B2 Super Curation — complete five-stage production release
 
