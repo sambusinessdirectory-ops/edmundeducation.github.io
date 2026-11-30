@@ -9,7 +9,6 @@
   if (!model || !podcastModel || !dataFileModel || !Array.isArray(timedTranscript) || !toolbar || document.body.dataset.reader !== '2013-b2') return;
 
   const VERSION = model.contentVersion;
-  const LEGACY_VERSIONS = new Set(['2013-b2-stage1-v1', '2013-b2-stage2-v1', '2013-b2-stage2-v2', '2013-b2-stage2-v3-free-navigation', '2013-b2-stage3-v1', '2013-b2-stage3-v2', '2013-b2-stage4-v1', '2013-b2-stage4-v2-full-analysis']);
   const STORAGE_KEY = 'edmund-paper3-2013-b2-super-curation-stage1-v1';
   const steps = model.steps.map((item, index) => ({...item, index}));
   const stepsById = new Map(steps.map(item => [item.id, item]));
@@ -411,7 +410,11 @@
   let saved = {version: VERSION, activeSlot:'1', slots:{}};
   try {
     const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
-    if ((parsed.version === VERSION || LEGACY_VERSIONS.has(parsed.version)) && parsed.slots && typeof parsed.slots === 'object') saved = parsed;
+    // This storage key is already paper-specific. Accept every slot wrapper
+    // written by an earlier 2013 release, then let sanitize() retain only
+    // currently valid stable IDs. A version allow-list can otherwise discard
+    // Stages 1–4 while a newer Stage 5 state still restores from the same slot.
+    if (parsed.slots && typeof parsed.slots === 'object' && !Array.isArray(parsed.slots)) saved = parsed;
   } catch {}
   let activeSlot = /^[1-3]$/.test(saved.activeSlot) ? saved.activeSlot : '1';
   let state = sanitize(saved.slots[activeSlot]);
