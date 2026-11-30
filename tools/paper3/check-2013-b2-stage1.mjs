@@ -189,7 +189,7 @@ assert.equal(finalState.completed.length, 52);
 assert.equal(await page.locator('#curation-next').textContent(), '進入 Stage 2 →');
 assert.equal(await page.locator('#curation-stage [data-stage-id]:not([disabled])').count(), 5, 'Stages 1-5 remain freely accessible');
 assert.equal(await page.locator('#curation-stage .curation-stage-item.done .curation-stage-dot').textContent(), '✓');
-assert.equal(await page.locator('#curation-stage .curation-stage-item.done .curation-stage-count').textContent(), '完成');
+assert.equal(await page.locator('#curation-stage .curation-stage-item.done .curation-stage-count').textContent(), '52/52');
 await page.waitForTimeout(400);
 assert.equal(await page.locator('#curation-stage .curation-stage-item.done .curation-stage-dot').evaluate(node => getComputedStyle(node).backgroundColor), 'rgb(40, 122, 112)', 'Completed stage dot should settle to the reference green state');
 await page.locator('#curation-stage').screenshot({path:path.join(outputDir, '2013-b2-stage1-progress-bar-complete.png')});

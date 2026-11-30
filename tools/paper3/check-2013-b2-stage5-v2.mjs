@@ -34,6 +34,51 @@ await page.evaluate(() => localStorage.clear());
 await page.reload({waitUntil:'networkidle'});
 await waitReady();
 
+// Direct stage selection must materialise cumulative prerequisite progress.
+// Verify the production rail clicks in order, without using any intermediate
+// Next buttons, and prove the same state survives reload.
+const transitionContext=await browser.newContext({viewport:{width:1800,height:1100},deviceScaleFactor:1});
+const transitionPage=await transitionContext.newPage();
+await transitionPage.goto(`${baseUrl}/paper3/2013-b2/?curation=1&stage=1`,{waitUntil:'networkidle'});
+await transitionPage.waitForFunction(()=>window.__EDMUND_2013_SUPER_CURATION__?.dataSteps?.length===207);
+const baseRailCounts=()=>transitionPage.locator('#curation-stage [data-stage-id] .curation-stage-count').allTextContents();
+assert.deepEqual((await baseRailCounts()).slice(0,4),['0/52','0/14','0/185','0/207']);
+
+await transitionPage.locator('[data-stage-id="categorization"]').click();
+let transitionState=await transitionPage.evaluate(()=>window.__EDMUND_2013_SUPER_CURATION__.getState());
+assert.equal(transitionState.completed.length,52);
+assert.equal(transitionState.stageComplete,true);
+assert.deepEqual((await baseRailCounts()).slice(0,4),['52/52','0/14','0/185','0/207']);
+
+await transitionPage.locator('[data-stage-id="podcast"]').click();
+transitionState=await transitionPage.evaluate(()=>window.__EDMUND_2013_SUPER_CURATION__.getState());
+assert.equal(transitionState.completed.length,52);
+assert.equal(transitionState.categoryCompleted.length,14);
+assert.equal(transitionState.categoryStageComplete,true);
+assert.deepEqual((await baseRailCounts()).slice(0,4),['52/52','14/14','0/185','0/207']);
+
+await transitionPage.locator('[data-stage-id="data-file"]').click();
+transitionState=await transitionPage.evaluate(()=>window.__EDMUND_2013_SUPER_CURATION__.getState());
+assert.equal(transitionState.podcastCompleted.length,185);
+assert.equal(transitionState.podcastStageComplete,true);
+const transitionCueCount=await transitionPage.evaluate(()=>window.EDMUND_2013_B2_PODCAST.cues.length);
+assert.equal(transitionState.heardCueIds.length,transitionCueCount);
+assert.equal(transitionState.generatedCueIds.length,transitionCueCount);
+assert.deepEqual((await baseRailCounts()).slice(0,4),['52/52','14/14','185/185','0/207']);
+
+await transitionPage.locator('[data-stage-id="writing"]').click();
+await transitionPage.waitForFunction(()=>window.__EDMUND_2013_STAGE5__&&document.body.classList.contains('curation-stage5-active'));
+transitionState=await transitionPage.evaluate(()=>window.__EDMUND_2013_SUPER_CURATION__.getState());
+assert.equal(transitionState.dataCompleted.length,52);
+assert.equal(transitionState.reachedEvidenceIds.length,52);
+assert.equal(transitionState.dataStageComplete,false);
+assert.deepEqual((await transitionPage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','52/207']);
+await transitionPage.reload({waitUntil:'networkidle'});
+await transitionPage.waitForFunction(()=>window.__EDMUND_2013_STAGE5__&&document.body.classList.contains('curation-stage5-active'));
+assert.deepEqual((await transitionPage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','52/207']);
+await transitionContext.close();
+pass('direct-stage-clicks-backfill-and-reload-exact-prerequisite-counts');
+
 const inventory = await page.evaluate(() => {
   const runtime = window.__EDMUND_2013_STAGE5__;
   return {
@@ -301,9 +346,16 @@ const preservedBefore=await preservationPage.evaluate(()=>{
   const state=window.__EDMUND_2013_SUPER_CURATION__.getState();
   return {completed:state.completed,categoryCompleted:state.categoryCompleted,podcastCompleted:state.podcastCompleted,heardCueIds:state.heardCueIds,generatedCueIds:state.generatedCueIds,dataCompleted:state.dataCompleted,reachedEvidenceIds:state.reachedEvidenceIds,evidenceBankIds:state.evidenceBankIds,note:document.querySelector('[data-note="3-4"]').value};
 });
-assert.deepEqual({...preservedBefore,note:undefined},{...preservationSeed.expected,note:undefined});
+for (const [key,ids] of Object.entries(preservationSeed.expected)) {
+  assert.ok(ids.every(id=>preservedBefore[key].includes(id)),`${key} must preserve every pre-existing ID`);
+}
+assert.equal(preservedBefore.completed.length,52);
+assert.equal(preservedBefore.categoryCompleted.length,14);
+assert.equal(preservedBefore.podcastCompleted.length,185);
+assert.equal(preservedBefore.dataCompleted.length,52);
+assert.equal(preservedBefore.reachedEvidenceIds.length,52);
 assert.equal(preservedBefore.note,preservationSeed.note);
-assert.deepEqual((await preservationPage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['1/52','1/14','1/185','1/207']);
+assert.deepEqual((await preservationPage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','52/207']);
 await preservationPage.locator(`.p5-bank-filters button[data-filter="${preservationSeed.cueTask}"]`).click();
 assert.equal(await preservationPage.locator(`#p5-bank-list li[data-source-id="${preservationSeed.cueSourceId}"]`).count(),1);
 await preservationPage.evaluate(id=>window.__EDMUND_2013_STAGE5__.goById(id),middleId);
@@ -326,7 +378,7 @@ const durableAfterNewTab=await durablePage.evaluate(()=>{
   return {completed:state.completed,categoryCompleted:state.categoryCompleted,podcastCompleted:state.podcastCompleted,heardCueIds:state.heardCueIds,generatedCueIds:state.generatedCueIds,dataCompleted:state.dataCompleted,reachedEvidenceIds:state.reachedEvidenceIds,evidenceBankIds:state.evidenceBankIds,note:document.querySelector('[data-note="3-4"]').value};
 });
 assert.deepEqual(durableAfterNewTab,preservedBefore);
-assert.deepEqual((await durablePage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['1/52','1/14','1/185','1/207']);
+assert.deepEqual((await durablePage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','52/207']);
 assert.deepEqual(preservationErrors,[]);
 await preservationContext.close();
 pass('non-empty-stages-1-to-4-and-podcast-note-preserved-through-quota-and-new-tab');
