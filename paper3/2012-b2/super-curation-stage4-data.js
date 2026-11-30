@@ -143,7 +143,8 @@
   const news = n => `#page-8 .newspaper-sheet > .bilingual:nth-of-type(${n}) p[lang="en"]`;
   add('2012-data-p8-news-date-title',P8N,'#page-8 .commons-stat-news > h2:nth-of-type(2)','Article from the Kowloon Herald, 15th February 2012',5,'C','分開同頁新聞文件','新標題和日期表示統計附錄已結束，現在是 2012 年 2 月 15 日的新聞。','不要把新聞作者或服務誤歸 Lionel Chan。',{analysisRef:'p8-14'});
   add('2012-data-p8-news-lawyers-step-up-headline',P8N,'#page-8 .newspaper-sheet > h3','Lawyers step up',5,'C','預測法律支援主題','headline 提示律師提供協助，但具體服務仍要由正文確認。','標題本身不夠作完整 evidence。',{analysisRef:'p8-14'});
-  add('2012-data-p8-news-lawyers-pro-bono',P8N,news(1),'Local lawyers, Venny Wong and Theresa Lam, who both work at law firm Chan and Wang Legal Company, have taken the decision to provide pro bono services to newcomers coming to live in Hong Kong through a community-based legal advice scheme.',3,'C','確認免費法律支援','兩名本地律師已決定透過社區法律諮詢計劃向 newcomers 提供 pro bono 服務；這是已確認的 help。','用 free legal advice / pro bono scheme 轉述，不必保留所有姓名。',{addToBank:true,evidence:'Local lawyers provide pro-bono help through a community-based legal-advice scheme.',paraphrase:true,analysisRef:'p8-15,p8-16'});
+  add('2012-data-p8-news-lawyers-identity',P8N,news(1),'Venny Wong and Theresa Lam, who both work at law firm Chan and Wang Legal Company',4,'C','辨認專業法律服務提供者','兩名具專業身分的律師提供協助，確立法律服務的可信來源；律師行名稱本身沒有獨立作答價值。','按原分析簡寫為 two local lawyers，並和下一步的具體服務合併。',{analysisRef:'p8-15'});
+  add('2012-data-p8-news-lawyers-pro-bono',P8N,news(1),'have taken the decision to provide pro bono services to newcomers coming to live in Hong Kong through a community-based legal advice scheme.',3,'C','確認免費法律支援','Pro bono 表示 newcomer 毋須付律師費；社區法律諮詢計劃是已確認的 help。','按原分析寫成 a community scheme offers free advice from two lawyers。',{addToBank:true,evidence:'Local lawyers provide pro-bono help through a community-based legal-advice scheme.',paraphrase:true,analysisRef:'p8-16'});
   add('2012-data-p8-news-extra-help',P8N,news(2),'“We realised that there are some people who come to live in Hong Kong who need a bit of extra help,” explained Venny Wong.',4,'C','辨認服務動機','Venny 概括 newcomers 需要額外支援，但沒有列出具體問題。','用下一句取得實質內容。',{analysisRef:'editorial-p8-extra-help'});
   add('2012-data-p8-news-immigration-legal-difficulties',P8N,news(2),'“They arrive in a new country and face practical difficulties like dealing with immigration or finding legal advice for other matters.',3,'C','找出法律相關困難','入境事務及其他法律意見是來港人士面對的實際困難，直接解釋 pro bono scheme 的用途。','保留 like 表示例子，不要當成完整清單。',{addToBank:true,evidence:'Newcomers may struggle with immigration and finding legal advice.',paraphrase:true,analysisRef:'p8-17'});
   add('2012-data-p8-news-cannot-afford-advice',P8N,news(2),'Often they can’t afford that advice.”',3,'C','補充免費法律援助原因','很多人負擔不起法律意見，說明免費服務為何重要。','這是明示原因，不需自行推論。',{addToBank:true,evidence:'Newcomers often cannot afford legal advice.',paraphrase:true,analysisRef:'p8-18'});
@@ -254,10 +255,10 @@
     id:'2012-data-stage4-evidence-audit-complete',kind:'final-audit',page:9,readerPage:9,
     sourceId:P9,selector:'#page-9 .source-acknowledgement',target:'element',exactPhrase:'Stage 4 evidence audit complete',
     normalizedPhrase:'stage 4 evidence audit complete',task:null,type:5,title:'完成 Stage 4 證據審核',
-    explanation:'已按指定次序完成：Task A 的 Living in Hong Kong → Podcast Communication barriers；Task B 的 Isobel Tait → Podcast Body language；Task C 的 Lionel Chan statistics → Podcast practical difficulties；其後才完整閱讀 Stage 2 暫定 C 的 blog、Kowloon Herald 和 Cultural Commons。共審核 152 個原始單位及三個累積 Podcast 回看步驟。',
+    explanation:'已按指定次序完成：Task A 的 Living in Hong Kong → Podcast Communication barriers；Task B 的 Isobel Tait → Podcast Body language；Task C 的 Lionel Chan statistics → Podcast practical difficulties；其後才完整閱讀 Stage 2 暫定 C 的 blog、Kowloon Herald 和 Cultural Commons。共審核 153 個原始單位及三個累積 Podcast 回看步驟。',
     help:'本步不會提前顯示範文或模型答案；完成後可在獨立 Stage 5 先寫草稿，再核對基準範文。',evidence:null,addToBank:false,
     bankTask:null,paraphrase:false,sourceStamp:null,classificationRevision:null,analysisRef:'stage4-final-audit',
-    secondaryPhrases:Object.freeze([]),visualDescription:null,order:167
+    secondaryPhrases:Object.freeze([]),visualDescription:null,order:168
   });
 
   const ids = new Set();
@@ -268,7 +269,7 @@
   }
 
   window.EDMUND_2012_B2_STAGE4 = Object.freeze({
-    version:'2012-b2-part4-v8', sequenceVersion:8,
+    version:'2012-b2-part4-v9', sequenceVersion:9,
     storageKey:'edmund-paper3-2012-b2-super-curation-v1',
     sources, units:Object.freeze(units), taskSequenceGroups, podcastReviews, routes, finalStep,
     evidenceTypes:Object.freeze({1:'Task A usable content',2:'Task B usable content',3:'Task C usable content',4:'Semantic relevance, tone, purpose or relationship',5:'Instruction, update, correction or decision-changing clue',6:'Noise, distraction, rejected suggestion or unusable material'})

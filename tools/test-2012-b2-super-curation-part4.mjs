@@ -59,17 +59,17 @@ try {
     const debug = window.EDMUND_2012_B2_STAGE4_DEBUG;
     return {version:debug.version,architecture:debug.architecture,sources:debug.sources,units:debug.units,taskSequenceGroups:debug.taskSequenceGroups,podcastReviews:debug.podcastReviews,routes:debug.routes,steps:debug.steps,targetAudit:debug.targetAudit,analysisAudit:debug.analysisAudit,authoredAnalysis:debug.authoredAnalysis,state:debug.getState()};
   });
-  assert.equal(manifest.version, '2012-b2-part4-v8');
+  assert.equal(manifest.version, '2012-b2-part4-v9');
   assert.equal(manifest.architecture, '2012-stage4-stable-id-progressive-evidence');
   assert.equal(manifest.sources.length, 6, 'six independently audited Stage 4 sources');
-  assert.equal(manifest.units.length, 152, '152 atomic source units');
+  assert.equal(manifest.units.length, 153, '153 atomic source units');
   assert.equal(manifest.routes.length, 6, 'six explicit detours');
   assert.deepEqual(manifest.podcastReviews.map(review => review.id), [
     '2012-review-podcast-communication-barriers',
     '2012-review-podcast-body-language',
     '2012-review-podcast-practical-difficulties'
   ], 'three task-labelled Podcast fields must be revisited in A/B/C order');
-  assert.equal(manifest.steps.length, 168, '152 source + 3 podcast reviews + 12 route/return + final audit');
+  assert.equal(manifest.steps.length, 169, '153 source + 3 podcast reviews + 12 route/return + final audit');
   assert.deepEqual(manifest.targetAudit, [], 'every exact target must match exactly once');
   assert.deepEqual(manifest.analysisAudit, [], 'every authored fact-line analysis block must map to at least one live Stage 4 step');
   assert.equal(manifest.authoredAnalysis.recordCount, 107, 'all 107 authored Data File page 5–9 analysis blocks must load');
@@ -100,12 +100,19 @@ try {
     return failures;
   });
   assert.deepEqual(renderedAnalysisAudit, [], 'every authored analysis line must be visibly rendered as designed content without shortening or raw Markdown');
-  assert.equal(new Set(manifest.steps.map(step => step.id)).size, 168, 'stable step IDs must be unique');
-  assert.equal(new Set(manifest.units.map(step => step.id)).size, 152, 'stable source-unit IDs must be unique');
+  const lawyerIdentity = manifest.units.find(unit => unit.id === '2012-data-p8-news-lawyers-identity');
+  const lawyerService = manifest.units.find(unit => unit.id === '2012-data-p8-news-lawyers-pro-bono');
+  assert.equal(lawyerIdentity.analysisRef, 'p8-15', 'lawyer identity must have its own authored analysis step');
+  assert.equal(lawyerService.analysisRef, 'p8-16', 'pro-bono service must have its own authored analysis step');
+  assert.ok(!lawyerIdentity.exactPhrase.includes('provide pro bono services'), 'identity target must not select the full paragraph');
+  assert.ok(!lawyerService.exactPhrase.includes('Venny Wong and Theresa Lam'), 'service target must not select the full paragraph');
+  assert.equal(manifest.steps.findIndex(step => step.id === lawyerService.id), manifest.steps.findIndex(step => step.id === lawyerIdentity.id) + 1, 'identity and service analyses must be taught as consecutive fact lines');
+  assert.equal(new Set(manifest.steps.map(step => step.id)).size, 169, 'stable step IDs must be unique');
+  assert.equal(new Set(manifest.units.map(step => step.id)).size, 153, 'stable source-unit IDs must be unique');
   assert.deepEqual(manifest.taskSequenceGroups.map(group => ({task:group.task,sources:group.sourceIds,count:group.unitIds.length,first:group.unitIds[0],last:group.unitIds.at(-1)})), [
     {task:'A',sources:['2012-src-p7-living-newsletter'],count:29,first:'2012-data-p7-newsletter-source-title',last:'2012-data-p7-newsletter-closing-thanks'},
     {task:'B',sources:['2012-src-p6-isobel-research'],count:15,first:'2012-data-p6-research-source-title',last:'2012-data-p6-research-chart-layout'},
-    {task:'C',sources:['2012-src-p8-lionel-statistics','2012-src-p5-nepalese-blog','2012-src-p8-kowloon-herald','2012-src-p9-cultural-commons'],count:108,first:'2012-data-p8-statistics-source-title',last:'2012-data-p9-web-source-acknowledgement'}
+    {task:'C',sources:['2012-src-p8-lionel-statistics','2012-src-p5-nepalese-blog','2012-src-p8-kowloon-herald','2012-src-p9-cultural-commons'],count:109,first:'2012-data-p8-statistics-source-title',last:'2012-data-p9-web-source-acknowledgement'}
   ], 'task-first source passes must remain A, then B, then C without splitting documents');
   assert.deepEqual([...new Set(manifest.steps.filter(step => step.kind === 'source').map(step => step.teachingTask))], ['A','B','C'], 'source passes must remain A, then B, then C');
   const sourceRuns = [];
@@ -119,7 +126,7 @@ try {
     {teachingTask:'B',sourceId:'2012-src-p6-isobel-research',count:15},
     {teachingTask:'C',sourceId:'2012-src-p8-lionel-statistics',count:14},
     {teachingTask:'C',sourceId:'2012-src-p5-nepalese-blog',count:42},
-    {teachingTask:'C',sourceId:'2012-src-p8-kowloon-herald',count:15},
+    {teachingTask:'C',sourceId:'2012-src-p8-kowloon-herald',count:16},
     {teachingTask:'C',sourceId:'2012-src-p9-cultural-commons',count:37}
   ], 'once a fact file starts, every one of its lines must be taught before the next document');
   for (const [sourceId,reviewId,nextSourceId] of [
@@ -149,7 +156,7 @@ try {
   assert.equal(await page.locator('.curation-mark.is-revealed').count(), await page.locator('.curation-mark').count(), 'all Stage 1 teaching marks must remain visible in Stage 4');
   assert.equal(await page.locator('.p2-category-stamps:not([hidden])').count(), 14, 'all fourteen Stage 2 classification stamps must remain visible in Stage 4');
   assert.deepEqual([...new Set(manifest.units.map(step => step.type))].sort(), [1,2,3,4,5,6], 'all six semantic evidence types are represented');
-  assert.equal(await page.locator('[data-p4-unit-id]').count(), 152, 'every source unit owns one DOM target');
+  assert.equal(await page.locator('[data-p4-unit-id]').count(), 153, 'every source unit owns one DOM target');
   assert.equal(await page.locator('#page-9 .source-acknowledgement').count(), 1, 'original page 9 source acknowledgement restored');
   assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').last().isDisabled(), false, 'implemented Stage 5 remains freely selectable');
 
@@ -175,7 +182,7 @@ try {
   await page.waitForFunction(() => window.EDMUND_2012_B2_STAGE4_DEBUG?.getState().activeStage === 4);
   const migrated = await debugState();
   assert.equal(migrated.stepId, '2012-data-p5-blog-week2-heading');
-  assert.equal(migrated.dataSequenceVersion, 8);
+  assert.equal(migrated.dataSequenceVersion, 9);
   assert.deepEqual(migrated.dataCompletedIds, ['2012-data-p5-blog-source-title','2012-data-p5-blog-week2-heading']);
   await page.evaluate(() => window.EDMUND_2012_B2_STAGE4_DEBUG.reset());
 
@@ -284,7 +291,7 @@ try {
   await page.evaluate(total => { for (let index=0; index<total; index+=1) window.EDMUND_2012_B2_STAGE4_DEBUG.next(); }, manifest.steps.length);
   const forwardMs = Date.now() - started;
   let completed = await debugState();
-  assert.equal(completed.dataCompletedIds.length, 168);
+  assert.equal(completed.dataCompletedIds.length, 169);
   assert.equal(completed.dataStageComplete, true);
   assert.equal(new Set(completed.dataEvidenceBankIds).size, completed.dataEvidenceBankIds.length, 'bank IDs are duplicate-free');
   assert.equal(new Set(completed.dataReachedEvidenceIds).size, completed.dataReachedEvidenceIds.length, 'reached evidence IDs are duplicate-free');
@@ -298,7 +305,7 @@ try {
   assert.equal((await visibleUnitIds()).length, 1);
   assert.deepEqual(await bankCounts(), ['0 句','0 句','0 句']);
   await go('2012-data-stage4-evidence-audit-complete');
-  assert.equal((await visibleUnitIds()).length, 152);
+  assert.equal((await visibleUnitIds()).length, 153);
   assert.deepEqual(await bankCounts(), ['10 句','10 句','15 句']);
   await page.reload({waitUntil:'domcontentloaded'});
   await page.waitForFunction(() => window.EDMUND_2012_B2_STAGE4_DEBUG);

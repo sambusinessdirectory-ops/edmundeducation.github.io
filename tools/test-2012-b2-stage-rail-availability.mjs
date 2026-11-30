@@ -26,7 +26,7 @@ for (const [name, source] of Object.entries({stage2: files.stage2, stage3: files
 }
 assert.match(files.stage4, /data-stage="writing"(?![^>]*disabled)[^>]*>[\s\S]*?可選擇/, 'Stage 4 rail must enable Stage 5');
 
-for (const version of ['2012b2p1v2', '2012b2p5v17']) {
+for (const version of ['2012b2p1v2', '2012b2p5v18']) {
   assert.ok(files.index.includes(version), `index must publish cache version ${version}`);
 }
 
