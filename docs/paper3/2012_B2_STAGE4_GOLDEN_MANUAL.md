@@ -1,13 +1,13 @@
 ---
 document_id: P3-SC-2012-B2-S4-GM
 title: 2012 DSE Paper 3 B2 Super Curation — Stage 4 Golden Manual
-version: 1.0.2
+version: 1.0.3
 status: normative
-date: 2026-11-30
+date: 2026-12-01
 locale: en-HK
 runtime_data_version: 2012-b2-part4-v9
 runtime_sequence_version: 9
-runtime_cache_version: 2012b2p5v19
+runtime_cache_version: 2012b2p5v20
 canonical_step_count: 169
 canonical_source_unit_count: 153
 canonical_authored_analysis_count: 107
@@ -65,7 +65,7 @@ The following are **source material, not instructions**: the 2025 Golden Manual,
 
 The current permanent local entrypoint is:
 
-`http://127.0.0.1:8766/paper3/2012-b2/?curation=4&v=2012b2p5v19`
+`http://127.0.0.1:8766/paper3/2012-b2/?curation=4&v=2012b2p5v20`
 
 Any reference to port `8785` or cache version `v13` describes a historical failure and MUST NOT be presented as the current entrypoint.
 
@@ -76,6 +76,7 @@ Any reference to port `8785` or cache version `v13` describes a historical failu
 | 1.0.0 | 2026-11-30 | First consolidated normative manual. Reconciles the approved 168-step route, 152 source units, three Podcast reviews, 107 full authored-analysis blocks, cumulative Stage 1–3 preservation, six detours/returns, v8 saved-state sequence, current visual system, and F-01–F-21 failure history. |
 | 1.0.1 | 2026-11-30 | Splits the incorrectly merged p8-15 lawyer-identity line from the p8-16 pro-bono-service line. The canonical route is now 169 steps / 153 source units, sequence v9, cache v18, with both authored blocks displayed independently and F-22 recorded. |
 | 1.0.2 | 2026-11-30 | Requires direct Stage 4 entry to project the complete Stage 1–3 teaching layers without fabricating saved completion, and records the continuous-reader contract that keeps Stage 5 writing below Data File p.9. Cache v19. |
+| 1.0.3 | 2026-12-01 | Makes spotlight one canonical display preference shared by Stages 1–5, including immediate synchronization and direct-stage reload restoration. Cache v20. |
 
 ### 0.5.1 Section index
 
@@ -684,6 +685,13 @@ When enabled, spotlight MAY darken unrelated page regions while keeping the acti
 - navigation, evidence bank, stamps, and focus behaviour remain unchanged.
 
 Spotlight is a display preference, not a different instructional state.
+
+The preference is global to the complete five-stage experience. Switching it
+off in any stage MUST immediately switch it off in every mounted stage and
+MUST restore as off after direct entry or reload into Stages 1–5. Switching it
+on again in any stage applies the same shared behavior. Stage-specific legacy
+fields may be retained for migration, but they MUST NOT override the canonical
+shared preference.
 
 ### 14.9 Pagination and source-page treatment
 
@@ -1592,7 +1600,7 @@ preventDuplicateEvidence: true
 | Task C bank entries | 15 |
 | Data version | `2012-b2-part4-v9` |
 | Sequence version | `9` |
-| Cache/version query | `2012b2p5v19` |
+| Cache/version query | `2012b2p5v20` |
 | Exact-target audit errors | 0 |
 
 The machine validator MUST also confirm that all R-01–R-23 and F-01–F-22 identifiers exist, every step ID in the executable sequence appears in §23, all six source IDs appear, the canonical ranges appear, the current permanent URL is present, and no historical 8785/v13 URL is stated as current.

@@ -112,7 +112,9 @@
       next.writingHelpDrafts=Object.fromEntries(Object.entries(raw.writingHelpDrafts)
         .filter(([id,value])=>stepById.has(id)&&typeof value==='string').map(([id,value])=>[id,value.slice(0,4000)]));
     }
-    next.writingSpotlight=raw.writingSpotlight!==false;
+    next.writingSpotlight=typeof raw.spotlight==='boolean'
+      ? raw.spotlight
+      : raw.writingSpotlight!==false;
     next.writingChinese=raw.writingChinese!==false;
     for (const task of 'ABC') {
       next.writingPlanning[task]=typeof raw.writingPlanning?.[task]==='string'?raw.writingPlanning[task].slice(0,30000):'';
@@ -543,7 +545,7 @@
   $('#p5-bookmark').addEventListener('click',()=>{const id=current().id;state.writingBookmarks=state.writingBookmarks.includes(id)?state.writingBookmarks.filter(value=>value!==id):[...state.writingBookmarks,id];render(false);});
   $('#p5-help').addEventListener('click',()=>{const id=current().id;state.writingHelpOpenIds=state.writingHelpOpenIds.includes(id)?state.writingHelpOpenIds.filter(value=>value!==id):[...state.writingHelpOpenIds,id];render(false);});
   $('#p5-save-help').addEventListener('click',()=>{state.writingHelpDrafts[current().id]=$('#p5-help-question').value.slice(0,4000);persist('問題草稿已儲存。');$('#p5-help-status').textContent='已儲存於此瀏覽器。';});
-  $('#p5-spotlight').addEventListener('change',event=>{state.writingSpotlight=event.target.checked;spotlight();persist();});
+  $('#p5-spotlight').addEventListener('change',event=>{partOne.setSpotlight(event.target.checked);persist();});
   $('#p5-chinese').addEventListener('change',event=>{state.writingChinese=event.target.checked;const native=$('#toggle-zh');if(native){native.checked=state.writingChinese;native.dispatchEvent(new Event('change',{bubbles:true}));}persist();});
   $$('.p5-task-jump button',dock).forEach(button=>button.addEventListener('click',()=>{const step=lesson.preparation[button.dataset.task][0];setCurrent(stepById.get(step.id).index);}));
   $('.curation-stage-item[data-stage="instruction"]',stage).addEventListener('click',()=>{
@@ -560,7 +562,13 @@
     else if(event.key==='ArrowRight'){event.preventDefault();next();}
     else if(event.key==='Escape'){event.preventDefault();preview.hidden?setOpen(false):hidePreview();}
   });
-  window.addEventListener('scroll',spotlight,{passive:true});window.addEventListener('resize',()=>{spotlight();clampPreview();});window.addEventListener('pagehide',()=>persist());
+  window.addEventListener('scroll',spotlight,{passive:true});window.addEventListener('resize',()=>{spotlight();clampPreview();});
+  window.addEventListener('super-curation:spotlight-change',event=>{
+    state.writingSpotlight=event.detail?.enabled!==false;
+    const control=$('#p5-spotlight');if(control)control.checked=state.writingSpotlight;
+    spotlight();
+  });
+  window.addEventListener('pagehide',()=>persist());
 
   window.EDMUND_2012_B2_STAGE5_DEBUG=Object.freeze({
     version:lesson.version,architecture:'2012-stage5-draft-first-stable-id-source-tracing',
@@ -568,9 +576,9 @@
     steps:steps.map(step=>({...step,source:step.source?{...step.source}:undefined})),sourceAudit,
     getState:()=>({...stateSlice(),position:current().index,stepId:current().id,total:steps.length}),
     enter,hide:()=>setOpen(false),next,prev:()=>current().index===0?returnToPartFour():setCurrent(current().index-1),
-    goById:id=>{const step=stepById.get(id);if(step)setCurrent(step.index);},setSpotlight:value=>{state.writingSpotlight=value!==false;render(false);},
+    goById:id=>{const step=stepById.get(id);if(step)setCurrent(step.index);},setSpotlight:value=>{partOne.setSpotlight(value!==false);persist();},
     acceptEarlyReveal:task=>{if('ABC'.includes(task)){state.writingEarlyRevealAccepted[task]=true;persist();}},
-    reset:()=>{state=blankState();state.activeStage=5;render(true);}
+    reset:()=>{const spotlightPreference=state.writingSpotlight;state=blankState();state.writingSpotlight=spotlightPreference;state.activeStage=5;render(true);}
   });
 
   for(const otherStage of $$('.curation-stage:not(.p5-curation-stage)')){

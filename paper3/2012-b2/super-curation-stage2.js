@@ -97,7 +97,9 @@
         .filter(([id, value]) => stepById.has(id) && typeof value === 'string')
         .map(([id, value]) => [id, value.slice(0, 4000)]));
     }
-    next.categorySpotlight = raw.categorySpotlight !== false;
+    next.categorySpotlight = typeof raw.spotlight === 'boolean'
+      ? raw.spotlight
+      : raw.categorySpotlight !== false;
     next.categoryStageComplete = raw.categoryStageComplete === true
       && steps.every(step => next.categoryCompletedIds.includes(step.id)
         && next.categoryConfirmedIds.includes(step.id));
@@ -523,8 +525,7 @@
     render(false);
   });
   $('#p2-spotlight').addEventListener('change', event => {
-    state.categorySpotlight = event.target.checked;
-    spotlight();
+    partOne.setSpotlight(event.target.checked);
     persist();
   });
   $('#p2-help').addEventListener('click', () => {
@@ -579,6 +580,12 @@
   window.addEventListener('scroll', spotlight, {passive: true});
   window.addEventListener('resize', spotlight);
   window.addEventListener('pagehide', () => persist());
+  window.addEventListener('super-curation:spotlight-change', event => {
+    state.categorySpotlight = event.detail?.enabled !== false;
+    const control = $('#p2-spotlight');
+    if (control) control.checked = state.categorySpotlight;
+    spotlight();
+  });
 
   function updatePartOneGate() {
     const partOneStage = $('.curation-stage:not(.p2-curation-stage)');
@@ -615,7 +622,7 @@
     next: confirmCurrent,
     prev: () => current().index === 0 ? returnToPartOne() : setCurrent(current().index - 1),
     goById: id => { if (stepById.has(id)) setCurrent(stepById.get(id).index); },
-    setSpotlight: value => { state.categorySpotlight = value !== false; render(false); },
+    setSpotlight: value => { partOne.setSpotlight(value !== false); persist(); },
     setSelection: values => {
       const step = current();
       if (step.kind !== 'category') return;
@@ -624,7 +631,9 @@
     },
     reset: () => {
       const activeStage = state.activeStage;
+      const spotlightPreference = state.categorySpotlight;
       state = blankCategoryState();
+      state.categorySpotlight = spotlightPreference;
       state.activeStage = activeStage;
       persist('Stage 2 進度已重設。');
       if (activeStage === 2) render(true);
@@ -646,7 +655,7 @@
   function loadStageThreeController() {
     if (document.querySelector('[data-curation-stage="3-controller"]')) return;
     const controller = document.createElement('script');
-    controller.src = 'super-curation-stage3.js?v=2012b2p3v17';
+    controller.src = 'super-curation-stage3.js?v=2012b2p3v18';
     controller.dataset.curationStage = '3-controller';
     document.head.append(controller);
   }
