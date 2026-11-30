@@ -2,6 +2,77 @@
 
 Compliance revision: `paper3-2016-b2-stage4-type6-red-strike-v2`
 
+## 2012 B2 Super Curation — complete five-stage production release
+
+- Status: verified for production release at `/paper3/2012-b2/`.
+
+The native 2012 B2 reader now contains all five stages: Stage 1 (67 steps), Stage 2 (14), Stage 3 (37), Stage 4 (168) and Stage 5 (147). Every stage and step is freely selectable without fabricating completion. Stage 4 follows the Boss Letter's A/B/C starting points, inserts the matching completed Podcast-note review after each one, then reads the remaining provisional-C sources from beginning to end. Stage 5 is draft-first and uses seven existing QAB fields, three task-specific planning/checklist workspaces, 38 atomic canonical model units, 45 explicit source visits and 45 exact returns. Empty-draft model access gives an explicit warning but remains available. Each complete model is visible from its first curation step; sentence-level teaching marks, evidence-use marks, source previews, saved state and reverse navigation rebuild from stable IDs. Models and planning never overwrite or submit learner answers. Stages 1–4 remain intact and passed their full regression suites.
+
+## Authority inspected
+
+| Authority | Use | Result |
+|---|---|---|
+| Golden Manual v8.2 plus local V7 governance | Atomic-unit separation, exact source coverage, stable state, progressive projection, accessibility and audit evidence | Applied |
+| Available 2025 Stage 4/5 spotlight/no-spotlight, code-annotated full reference and live source | Product layout, interaction and teaching style only | Inspected; 2025 sources unchanged |
+| `2025_B2_Super_Curation_Line_by_Line.md` and `paper3/2025-b2/` | Controller/state architecture and interaction reference | Inspected; no 2025 educational content copied |
+| 2012 reader, deep analysis, source transcript and real Part B MP3 | Exact 2012 fields, wording, task routes, transcript and cue timings | Audited locally |
+
+The specifically named Stage 5 PDFs were found under `/Users/sammak/Desktop/Super Curation Reference/` and inspected in both spotlight and non-spotlight form. The 2012 deep analysis contributes 239 preserved fact-line/visual/transcript units; its source-provenance caution remains explicit. The separately supplied canonical 2012 model file is used verbatim and is not represented as an official examiner model or guaranteed score.
+
+## Implementation evidence
+
+| Evidence ID | File | SHA-256 | Verified scope |
+|---|---|---|---|
+| `P3-2012-P1-LESSON-DATA` | `paper3/2012-b2/super-curation-data.js` | `1d0d363b88c9d00a44b1629baaac6fd11351976a3e54a5e90be314613702ff01` | Existing 67-step Stage 1 remains intact |
+| `P3-2012-P2-LESSON-DATA` | `paper3/2012-b2/super-curation-stage2-data.js` | `17d2e4788a73c3df8b45bacd0cdb7bc88de86bf052bb8f973309affc78edcd02` | Existing 14 real stable classifications remain intact |
+| `P3-2012-P1-CONTROLLER` | `paper3/2012-b2/super-curation.js` | `c55f7d182d288b424714e3667d3b08e32149820c7e2065d3a55f135ec6296d81` | Stage 1 controller, v7 cache-chain entry, internal stable IDs without visible STEP ID copy, shared loader and unconditional cumulative later-stage teaching projection |
+| `P3-2012-P1-LOCAL-PROGRESS-BRIDGE` | `paper3/2012-b2/progress-bridge.html` | `997a37171bfed32d5ea38ccc04d5bf9d4921e48ae1634f86eccdd4f0a82b87b1` | Origin-validated localhost-only read bridge for the one-time Stage 1 recovery |
+| `P3-2012-P2-CONTROLLER` | `paper3/2012-b2/super-curation-stage2.js` | `6933c0fce121973b8dc7845e9dc27e984a9b18d51254f0dcbf8196e31135bbc3` | Free Stage 3/4 entry, v7 cache-chain continuation, internal stable IDs without visible STEP ID copy and unconditional Stage 1/2 cumulative teaching projection |
+| `P3-2012-P3-LESSON-DATA` | `paper3/2012-b2/super-curation-stage3-data.js` | `83f69d13dc8c3e243985cbf4463ad12a86de8bd42a3e32bad0349871c8ebbb82` | 56 turns, 27 cues, six fields, 37 stable steps and conservative A/B/C/? routes |
+| `P3-2012-P3-CONTROLLER` | `paper3/2012-b2/super-curation-stage3.js` | `7070b8c8afff32520fea936a75957cdaa918f6db7156540f88282667a0190158` | Fully revealed transcript, internal stable IDs without visible STEP ID copy, time-projected notes, deterministic cue stops, free navigation and Stage 4 v16 analysis/data/controller loader |
+| `P3-2012-P3-STYLES` | `paper3/2012-b2/super-curation.css` | `291a46f8e18a2e1ce9fcd40fe40559863c2d96afd039bd79de928457efb4650c` | Shared wide Stage 1–5 shell with all Stage 2 stamps preserved in Stage 4, corrected task colours, designed authored-analysis cards, semantic highlights, focus and reduced motion |
+| `P3-2012-P3-AUDIO` | `paper3/2012-b2/assets/2012-part-b.mp3` | `6a4614b7cadbfc1952ba2012c83d033df28a40da0d4a360d7ddce7e356d471cb` | Exact local 879.990136s mono Part B recording |
+| `P3-2012-P3-PROVENANCE` | `paper3/2012-b2/recording-provenance.json` | `bbbfa2a9e0b518848de9516bba5b17a9551fcc1cdd462e6013ffb9d191eafde4` | Reproducible audio hash, guided segment and audit method |
+| `P3-2012-P1-REGRESSION` | `tools/test-2012-b2-super-curation-part1.mjs` | `9caf47e9cf641711600ee2387b85082e076a92fdd788581fb9ca7c134ab3a769` | 67-step Stage 1 regression with free Stage 2–5 access |
+| `P3-2012-P2-BROWSER-QA` | `tools/test-2012-b2-super-curation-part2.mjs` | `79d2c1225aa029aa8e899f0328b31a1ed3332ce8e305117ee180e791c462c975` | Fresh-state cumulative Stage 1 reveal, explicit A/B computed-color assertions, 14-step Stage 2 regression and free Stage 3–5 access |
+| `P3-2012-P3-BROWSER-QA` | `tools/test-2012-b2-super-curation-part3.mjs` | `b6dd17ff9cb6aca54ed516f22c47d7b3ebc9e95a70e87c308fc9eb0290d5d836` | Fresh-state cumulative Stage 1/2 reveal, full transcript, Stage 4/5 access, fast-forward/rewind and real-audio acceptance |
+| `P3-2012-P4-LESSON-DATA` | `paper3/2012-b2/super-curation-stage4-data.js` | `593a230760ae738b82578314183e8c6261df6957c62a4b3384097122e02288d7` | Six-source, 152-unit ledger plus three cumulative Podcast reviews in the required A-source/A-podcast/B-source/B-podcast/C-source/C-podcast order |
+| `P3-2012-P4-AUTHORED-ANALYSIS` | `paper3/2012-b2/super-curation-stage4-analysis.js` | `859b27fb60f1bb2361b3c511c8a3915b544f76b438b3c168614ea16eaa2e94ef` | All 107 applicable Data File p.5–9 analysis blocks preserved as complete immutable source-derived raw Markdown: 26/16/21/24/20 |
+| `P3-2012-P4-CONTROLLER` | `paper3/2012-b2/super-curation-stage4.js` | `1a436c41af72d89415ca5ff27985cd052e705ed11213a5f40fa31a34544923df` | Exact matching, complete semantic authored-card rendering without a visible internal reference or raw Markdown, Podcast-review targets, cumulative Stage 1–3 projection, restoration, bank, routes and Stage 5 v16 loader |
+| `P3-2012-P4-READER` | `paper3/2012-b2/index.html` | `1a64e42e67610a4eb9afcd6c14e22c78afeb052e1f4d03cdd3168a2cc8736895` | Stage 5 v16 cache entry and unchanged native reader content |
+| `P3-2012-P4-SOURCE-TEXT` | `paper3/2012-b2/source-text.json` | `c8bd05b53802186f8a914dee8f7e00328f894710198fea019fcdb6aed53f3a8e` | Search/index text synchronized with the corrected native reconstruction |
+| `P3-2012-P4-BROWSER-QA` | `tools/test-2012-b2-super-curation-part4.mjs` | `06395497141679dd3ec3664172e78fb3aa0a450483eb8d1776c10c9692946f82` | All 107 authored blocks checked for complete retained source and visible line-by-line semantic rendering with no raw Markdown/reference header, plus full 168-step acceptance and cumulative earlier-stage preservation |
+| `P3-2012-P5-LESSON-DATA` | `paper3/2012-b2/super-curation-stage5-data.js` | `d9cebcdc7ec576458c0ecea86d7435489727f6fc97d8b5e97d152c0605eea740` | Three task contracts, 38 canonical model units, 45 resolved 2012 source references and 147 stable steps |
+| `P3-2012-P5-CONTROLLER` | `paper3/2012-b2/super-curation-stage5.js` | `5857b019be78c278b5f18de6bae3c9e31670dc9798fd0f82bf4da3f0b389f8ef` | Draft ownership, internal stable IDs without visible STEP ID copy, warning-gated access, full model from curation step 1, progressive sentence marks, source/return teaching and explicit submission |
+| `P3-2012-P5-BROWSER-QA` | `tools/test-2012-b2-super-curation-part5.mjs` | `af0519f033e16a583dc7e095acac34b09cc9c591c1fd9431b1a3562578b48da5` | Exhaustive 147-step browser journey, zero STEP ID assertions, explicit v16 loader-chain assertions, A9/B15/C14 full-model visibility, 45 source/return pairs, seven draft fields, intercepted submissions, restoration and 19 screenshots |
+
+## Verification performed
+
+- JavaScript syntax checks passed for the Stage 2/3 transition hooks, Stage 4/5 data/controllers and all five browser suites.
+- Stage 3 browser QA passed 37/37 steps, 27 real-audio cue stops at all 11 supported speeds, six authentic note fields, learner-note preservation and all 56 transcript turns.
+- All 56 transcript turns reveal immediately; fast-forward note projection, rewind note removal, free step navigation and contextual replay passed.
+- Reload at beginning, middle and final positions restored stable IDs and playback position without autoplay.
+- Spotlight enabled/disabled, bookmark, help, bilingual transcript, pins and keyboard-accessible controls passed.
+- Stage 1, Stage 2 and exhaustive Stage 3 real-audio regression suites passed after Stage 4 integration.
+- Stage 4 browser QA passed all **107/107** source-derived authored blocks: the exact source block remains retained, every nonblank source line appears in order as a visible styled DOM element, and no `###`, `**` or `原分析全文` wording is visible. Page counts remain 26/16/21/24/20 and source SHA-256 is `9b6cfaa7063f1a8770c5af19c1ec3f6d5b839911e5f7f56d684d7a38259dd3ba`.
+- Stage 4 browser QA passed 168/168 steps, 152/152 exact Data File targets plus all three Podcast-review targets with zero missing/ambiguous matches, all six detour/return pairs, 35 duplicate-free bank entries, two classification revisions, first/middle/revision/final reloads, keyboard navigation, translation and spotlight on/off.
+- Fast-forward/backward/forward projection passed: later notes and highlights disappear at earlier stable IDs and reappear when the learner returns forward.
+- Full rapid Stage 4 projection completed in 493 ms and reverse projection in 240 ms on the login-persistent port 8766 in the final 2520×1512 Chromium run, with zero console/page errors.
+- Direct Stage 3 entry from freshly cleared storage retained honest `0/67` and `0/14` counters while revealing all 65 Stage 1 phrase marks, all three A/B/C paragraph labels and all 14 Stage 2 classifications. Reload retained the complete teaching layers. This is asserted directly rather than inferred from the counters.
+- Real Firefox local state was measured before migration: 8772 contained Stage 1 67/67 while 8766 contained 1/67 plus newer Stage 2/3 work. The migration copied only Stage 1-owned fields. Firefox then displayed Stage 1 ✓ 67/67 and Stage 2 ✓ 14/14 in Stage 3, and a reload retained both counters, all Stage 1 marks and all Stage 2 classifications.
+- Fourteen Stage 4 wide-desktop screenshots were captured and visually inspected, including Task A/B/C, multi-task document, update clue, rejection, revision, route, return, bank revisit, final, spotlight and non-spotlight states.
+- Stage 5 browser QA passed 147/147 steps, full Task A (9 units), Task B (15) and Task C (14) visibility from each model's first curation step, progressive annotation rewind, all 45 source previews and 45 exact returns, early-access warning, all seven draft fields, three planning areas, task switching/reload, locally intercepted A/B/C submission mappings, storage-failure reporting, bank revisit, keyboard, translation, spotlight and non-spotlight with zero console/page errors.
+- The 239-unit Stage 5 content ledger exactly matches source type totals (21/23/23/43/95/34); every analysis unit preserves its complete source block.
+- All Stage 1–4 regression suites passed after the five-stage rail and cache chain were enabled.
+- Nineteen Stage 5 wide-desktop screenshots were captured: first, Task A/B/C planning and drafts, warning, Task A/B/C model analysis and sources, return, bank revisit, two task-specific checklists, intercepted submission state, final, spotlight and non-spotlight.
+- Compliance verifier passed the changed-file ledger and current hashes.
+
+## Scope boundary
+
+Implemented: 2012 B2 Stages 1–5.
+
+Not implemented: automatic marking, automatic essay generation, model-to-draft insertion or automatic submission. Production deployment is delivered at `/paper3/2012-b2/` by this release.
+
 ## 2014 B2 Super Curation — complete five-stage release
 
 - Status: verified for production release at `/paper3/2014-b2/`.
@@ -217,24 +288,68 @@ The persistent annotation layer now classifies every Type 6 span as rejected and
 
 ## 2013 B2 Super Curation — Stage 4
 
-- Release: `2013-b2-stage4-v2-full-analysis`
-- Scope: Data File pages 5–11; all 59 included user-authored deep-analysis units, with 17 already-curated/Podcast units explicitly excluded
-- Teaching steps: 59 stable IDs with complete excerpt/Chinese/type/decision/four-part analysis fields
-- Evidence bank: 29 stable entries in an independent right-side panel
-- Cross-page routes: 2 authored combined-decision routes
+- Release: `2013-b2-stage4-v3-v4-source-rebuilt`
+- Scope: all 207 clause/visual units bounded by Data File pages 5–11 in the V4 source; Situation, Contents, Podcast/Tracks 7–8 and boss letter/Casey email excluded as already taught
+- Teaching steps: 207 stable IDs with complete excerpt/Chinese/type/decision/original-label/four-part analysis fields
+- Evidence bank: 62 stable entries in an independent right-side panel
+- Source routes: 6 authored reference routes
 - Stage 5: locked; no writing content implemented
+
+### Governed implementation evidence
+
+| Evidence ID | Verified scope |
+|---|---|
+| `P3-2013-P4-INDEX` | Corrected 2013 source reconstruction, exact source spans, cache version and locked Stage 5 boundary |
+| `P3-2013-P4-CORE-DATA` | Schema 8 state, preserved Stage 1–3 records, stable migration aliases and Stage 2 page-11 clue ownership |
+| `P3-2013-P4-FACT-LINE-DATA` | All 207 V4 clause/visual units, exact source provenance, 62 bank entries and six source routes |
+| `P3-2013-P4-CONTROLLER` | Exact authored labels, preserved Stage 1–3 marks/notes, full navigation and independent evidence bank |
+
+Stage 4 renders the authored excerpt or visual observation exactly once in its labelled analysis card. The generic pull-quote remains available in Stages 1–3 but is hidden throughout Stage 4; the 207-step browser journey asserts both conditions on every step and after cross-stage re-entry.
 
 ### Requirement evidence
 
 | Requirement | Stage 4 implementation evidence | Verification |
 |---|---|---|
-| V7-SRC-01 / V8-SRC-03 | Generated ledger retains every authored field and records source Markdown SHA/line plus exact reconstructed phrase | 59/59 field-completeness assertions, 17-line exclusion assertion and zero missing targets |
-| V7-NAV-01 | Stable-ID Previous/Next, picker, bookmarks, deep links and right-bank return | 59-step forward pass, reverse/future-ink audit and direct-ID check |
-| V7-ROUTE-01 | Two combined decisions visibly route from the review form to the controlling page 5/6 rule | Destination selector and red-route rendering checks |
-| V7-STATE-01 | Schema 7 stores current/completed/reached/bank/filter/bookmark/spotlight/completion fields and maps v1 IDs through explicit aliases | Beginning, middle and final reload plus stable-ID migration checks |
+| V7-SRC-01 / V8-SRC-03 | Generated ledger retains every authored field and original label, source Markdown SHA/line, per-block SHA and exact reconstructed phrase | 207/207 field-completeness assertions, exact page counts, zero unparsed block content and zero missing targets |
+| V7-NAV-01 | Stable-ID Previous/Next, picker, bookmarks, deep links and right-bank return | Complete 207-step forward and reverse passes, future-ink audit and direct-ID check |
+| V7-ROUTE-01 | Six reference decisions visibly route to their controlling source | Destination selectors and route rendering checks |
+| V7-STATE-01 | Schema 8 stores current/completed/reached/bank/filter/bookmark/spotlight/completion fields and maps earlier IDs through explicit aliases | Beginning, middle and final reload plus stable-ID migration checks |
 | V7-NOTE-02 / V7-STATE-02 | Stage 4 reprojects only reached Stage 3 generated notes on the authentic page-3 sheet and leaves learner-authored notes under native reader persistence | Stage 3 seek → Stage 4 handoff → full reload snapshot; generated and learner note counts/text remain identical |
 | V7-A11Y-01 | Semantic buttons, labels, focus targets, keyboard arrows and live save status | Production DOM/browser inspection |
 | V7-RESP-01 | Wide fixed teaching dock plus standalone right `三項寫作證據庫`; Stage 3 audio chrome removed outside Podcast | 1800 × 1100 geometry/screenshots and hidden-player assertions |
 | V7-TEST-01 / TEST-02 | Tests load production HTML/CSS/JS and retain Stage 1–3 suites | Stage 1, 2, 3, Stage 3 behavior and Stage 4 suites passed |
 
 Full evidence, limitations and the unimplemented Stage 5 plan are recorded in `2013_B2_STAGE4_IMPLEMENTATION_REPORT.md`. Exact authored-line/phrase/code mappings are in `2013_B2_STAGE4_SOURCE_MAPPING.md`.
+
+
+## 2013 B2 Super Curation — Stage 5 public release
+
+- Release: `2013-b2-stage5-v2-public`
+- Scope: 180 stable steps across three complete essays, 39 essay units and 67 exact source routes.
+- Rejected UI: planning notes, benchmark comparison, task checklist and submission workspace are absent; the v2 controller also removes any such legacy workspace restored by an older tab.
+- Preservation: Stages 1–4 state and learner podcast notes remain unchanged across Stage 5 navigation and reload.
+
+### Governed implementation evidence
+
+| Evidence ID | Verified scope |
+|---|---|
+| `P3-2013-P5-INDEX` | Loads only the corrected Stage 5 v2 data, controller and stylesheet with a new cache version. |
+| `P3-2013-P5-SHARED` | Preserves the nested Stage 5 state, keeps Stages 1–4 intact and enables free access to all five stages. |
+| `P3-2013-P5-SHARED-STYLES` | Retains the shared 2013 visual grammar and the Stage 4 single-excerpt correction. |
+| `P3-2013-P5-DATA` | Defines three 2013 task briefs, 39 full-essay units, 67 exact source references and sentence pedagogy. |
+| `P3-2013-P5-CONTROLLER` | Builds 180 stable steps, keeps complete essays visible, provides exact source routes and removes any restored rejected legacy workspace. |
+| `P3-2013-P5-STYLES` | Provides the wide five-stage rail, teaching dock, complete-essay pane, source inventory, preview and spotlight states. |
+
+### Verification record
+
+The clean deployment checkout passed all 180 steps forward and backward, all 39 full-essay units, all 67 source routes and returns, beginning/middle/final reload, spotlight on/off, task-position restoration, bookmarks/help, non-empty Stages 1–4 and podcast-note preservation, forced legacy-workspace removal on page restoration, and a zero browser-error audit.
+
+
+## 2013 B2 Stage 5 — earlier-stage preservation hotfix
+
+- Release: `2013-b2-stage5-v2.1-preserved-earlier-state`
+- Defect: a hard-coded wrapper-version allow-list could restore Stage 5 while displaying Stages 1–4 as zero.
+- Correction: the paper-specific wrapper is now accepted regardless of historical version string, then filtered through current stable IDs before use.
+- `P3-2013-P5-INDEX`: cache-busted public loader for the corrected controller.
+- `P3-2013-P5-SHARED`: preserves Stage 1–4 completions, annotations, evidence inventory and podcast notes when entering or reloading Stage 5.
+- Verification: the browser suite seeds `2013-b2-stage3-v2.3-direct-entry-cumulative-paper`, confirms nonzero `1/52`, `1/14`, `1/185`, `1/207` counts, checks the source inventory and native podcast note, navigates Stage 5, reloads, and confirms the same earlier-stage state remains.
