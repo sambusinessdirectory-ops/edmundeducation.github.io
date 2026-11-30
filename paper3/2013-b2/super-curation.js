@@ -407,15 +407,20 @@
     return clean;
   }
 
-  let saved = {version: VERSION, activeSlot:'1', slots:{}};
-  try {
-    const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
-    // This storage key is already paper-specific. Accept every slot wrapper
-    // written by an earlier 2013 release, then let sanitize() retain only
-    // currently valid stable IDs. A version allow-list can otherwise discard
-    // Stages 1–4 while a newer Stage 5 state still restores from the same slot.
-    if (parsed.slots && typeof parsed.slots === 'object' && !Array.isArray(parsed.slots)) saved = parsed;
-  } catch {}
+  const wrapperUpdated = wrapper => Math.max(0, ...Object.values(wrapper?.slots || {}).map(slot => Math.max(Number(slot?.updated) || 0, Number(slot?.writingState?.updated) || 0)));
+  const readStoredWrapper = storage => {
+    try {
+      const parsed = JSON.parse(storage.getItem(STORAGE_KEY) || '{}');
+      // This key is paper-specific. Stable-ID sanitization below is the safe
+      // migration boundary; historical version strings must not erase work.
+      return parsed.slots && typeof parsed.slots === 'object' && !Array.isArray(parsed.slots) ? parsed : null;
+    } catch { return null; }
+  };
+  const localSaved = readStoredWrapper(localStorage);
+  const sessionSaved = readStoredWrapper(sessionStorage);
+  let saved = wrapperUpdated(sessionSaved) > wrapperUpdated(localSaved)
+    ? sessionSaved
+    : (localSaved || sessionSaved || {version:VERSION, activeSlot:'1', slots:{}});
   let activeSlot = /^[1-3]$/.test(saved.activeSlot) ? saved.activeSlot : '1';
   let state = sanitize(saved.slots[activeSlot]);
   let open = false;
@@ -608,11 +613,18 @@
     saved.version = VERSION;
     saved.activeSlot = activeSlot;
     saved.slots[activeSlot] = state;
+    const payload = JSON.stringify(saved);
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+      localStorage.setItem(STORAGE_KEY, payload);
+      sessionStorage.removeItem(STORAGE_KEY);
       $('#curation-save-status', dock).textContent = message || `Slot ${activeSlot} · 已保存在這部裝置`;
     } catch {
-      $('#curation-save-status', dock).textContent = '未能寫入瀏覽器儲存；可匯出存檔。';
+      try {
+        sessionStorage.setItem(STORAGE_KEY, payload);
+        $('#curation-save-status', dock).textContent = message || `Slot ${activeSlot} · 本機配額已滿；已保留在目前瀏覽器工作階段`;
+      } catch {
+        $('#curation-save-status', dock).textContent = '未能寫入瀏覽器儲存；可匯出存檔。';
+      }
     }
   }
 
@@ -1518,7 +1530,7 @@
     try {
       if (file.size > 1024 * 1024) throw new Error('存檔過大');
       const imported = JSON.parse(await file.text());
-      if (!(imported.version === VERSION || LEGACY_VERSIONS.has(imported.version)) || !imported.state) throw new Error('版本不符');
+      if (!imported.state || typeof imported.state !== 'object' || Array.isArray(imported.state)) throw new Error('存檔格式不符');
       state = sanitize(imported.state);
       render();
       persist('匯入完成；已按穩定步驟 ID 還原。');

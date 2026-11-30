@@ -3,6 +3,7 @@
 import {createHash} from 'node:crypto';
 import {readFileSync, writeFileSync} from 'node:fs';
 import {resolve} from 'node:path';
+import {execFileSync} from 'node:child_process';
 
 const repo = resolve(import.meta.dirname, '../..');
 const sourcePath = resolve(process.argv[2] || '/Users/sammak/Desktop/Paper 3 Factline Analysis - final list (V1)/2014_B2_Fact_Line_Deep_Analysis.md');
@@ -246,3 +247,11 @@ console.log(JSON.stringify({
   types: expectedTypes,
   bankEligible: records.filter(record => record.bankEligible).length
 }, null, 2));
+
+// The historical 174 Fact Line records are the evidence layer. V8.2 learner
+// steps are rebuilt independently from the native Data File immediately after
+// this ledger so running the legacy entry point cannot restore grouped cards.
+execFileSync(process.execPath, [resolve(import.meta.dirname, 'build-2014-b2-stage4-atomic.cjs')], {
+  cwd: repo,
+  stdio: 'inherit'
+});

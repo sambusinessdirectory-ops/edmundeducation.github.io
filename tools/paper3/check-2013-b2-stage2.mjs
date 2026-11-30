@@ -45,7 +45,7 @@ assert.deepEqual(inventory.missing, [], 'every Part 1 and Stage 2 target must re
 
 // Stage 2 and every stable step are directly accessible without completing
 // Stage 1. Explicit URL navigation must override any saved active stage.
-assert.equal(await page.locator('#curation-stage [data-stage-id]:not([disabled])').count(), 4);
+assert.equal(await page.locator('#curation-stage [data-stage-id]:not([disabled])').count(), 5);
 assert.equal(await page.locator('[data-stage-id="categorization"]').isDisabled(), false);
 assert.equal(await page.locator('[data-stage-id="podcast"]').isDisabled(), false);
 await page.locator('[data-stage-id="categorization"]').click();

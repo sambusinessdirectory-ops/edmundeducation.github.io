@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "release": "2016-b2-cumulative-stage-annotations-v1",
-  "scope": "2012 B2 complete five-stage production release plus 2016 B2 direct Stage 2–4 cumulative earlier-stage annotations and the retained Stage 4 Type 6 red-strike correction",
+  "scope": "2014 DSE Paper 3 B2 complete five-stage release and concurrent 2022 B2 V4 review candidate, with 2012 governed evidence retained plus 2016 B2 direct Stage 2–4 cumulative earlier-stage annotations and the retained Stage 4 Type 6 correction",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -295,38 +295,38 @@
     },
     {
       "path": "tools/paper3/check-2013-b2-stage4.mjs",
-      "sha256": "c32be33b41b59a9639d9cffec03d054eeb2d10f443d6cd4fed8964c713723155",
+      "sha256": "8bd228c6ce57ba4cbef533242f4e7f0bd8e7b02fd25dc7690418b71584c2a952",
       "requirements": [
         "V7-NOTE-02",
         "V7-STATE-02",
         "V7-TEST-01",
         "V7-TEST-02"
       ],
-      "evidence": "Runs all 207 steps forward and reverse plus field/label/block-hash completeness, exact targets, right-panel geometry, reload/spotlight and Stage 3 note-preservation checks.",
+      "evidence": "Runs all 207 Stage 4 steps and verifies that the released Stage 5 remains freely accessible.",
       "status": "verified"
     },
     {
       "path": "tools/paper3/check-2013-b2-stage1.mjs",
-      "sha256": "0c7994e1def8225205f1004ea3368ae6461c18bd986bb1e774d3744aee09e30f",
+      "sha256": "de1abe1227c444a9bf9cc494d26289ceed99e7abfbf05ac7dbee5a60f762cae9",
       "requirements": [
         "V7-BOSS-01",
         "V7-STATE-01",
         "V7-TEST-01",
         "V7-TEST-02"
       ],
-      "evidence": "Retains the 52-step Stage 1 forward/reverse suite and updates only the expected free-access boundary to Stages 1-4.",
+      "evidence": "Retains the 52-step Stage 1 forward/reverse suite and verifies free access to all five released stages.",
       "status": "verified"
     },
     {
       "path": "tools/paper3/check-2013-b2-stage2.mjs",
-      "sha256": "03d283017ee9910012e1049aa86fc9ab6ed488edf1bfe702a36d3a02dede2b9d",
+      "sha256": "9ad58afcbd0f338129222f464cf4e77dbb83e00e504fee7bce07d02017a3402d",
       "requirements": [
         "V7-SRC-01",
         "V7-STATE-01",
         "V7-NAV-01",
         "V7-TEST-01"
       ],
-      "evidence": "Retains the 14-step classification suite and verifies the Stage 4 content version/free-access boundary.",
+      "evidence": "Retains the 14-step classification suite and verifies free access to all five released stages.",
       "status": "verified"
     },
     {
@@ -442,12 +442,12 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "1e35539e156ae68fdc88e85cf6d3ad2af4a5c9d40f9960642a0c6aa932df6e42",
+      "sha256": "aa9d616be053dede7ad932589ac6551635fb6c7aca018f91edc1706481d9fa33",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
       ],
-      "evidence": "Records the V4 Stage 4 release evidence against the Paper 3 governance requirements.",
+      "evidence": "Preserves concurrent 2012/2016/2022 governance evidence and records the verified 2014 B2 Stage 4 V8.2 source-unit release.",
       "status": "verified"
     },
     {
@@ -474,7 +474,7 @@
     },
     {
       "path": "paper3/2013-b2/super-curation-stage5-v2.js",
-      "sha256": "5fd1074bb7b740742c7258cb95c480b596ccabbb4a3852deae6c2d571d7a4ba5",
+      "sha256": "bf09d12276a520805ac508f898a318495a7743bb86362954f6f2aecba33be6de",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
@@ -483,7 +483,7 @@
         "V7-A11Y-01",
         "V7-TEST-01"
       ],
-      "evidence": "Builds 180 stable steps, keeps complete essays visible, provides exact source routes and removes any restored rejected legacy workspace.",
+      "evidence": "Preserves the combined Stage 1–5 slot wrapper through Stage 5 navigation and reload, with session fallback when localStorage rejects writes.",
       "status": "verified"
     },
     {
@@ -499,25 +499,37 @@
     },
     {
       "path": "paper3/2013-b2/index.html",
-      "sha256": "d5473a106b915111290ee86b4c388f1b677a87c9a1ee7fa487fac198fba610e1",
+      "sha256": "4eb5d555092b937b81a3cbb71aee29431da63ed17ce7ea3f8c85ff9018143c3f",
       "requirements": [
         "V7-GOV-01",
         "V7-STATE-01",
         "V7-TEST-01"
       ],
-      "evidence": "Loads the corrected shared controller under cache version 20261130d.",
+      "evidence": "Loads the quota-safe shared and Stage 5 controllers under cache version 20261130e.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "ff1d73f9723b9e7405ffaee7fd2083940d96a2dcb59d09e98d57075fed714cdf",
+      "sha256": "b517c69c1bc6876544e7235d9bdc64babd61a919cb60d8792dfe63f0b2bb017d",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
         "V7-NAV-01",
         "V7-A11Y-01"
       ],
-      "evidence": "Accepts every paper-specific slot wrapper and sanitizes it by current stable IDs, preserving Stages 1–4 across older valid schema versions.",
+      "evidence": "Restores the newest stable-ID wrapper from local or session storage, falls back safely on quota errors and imports historical 2013 exports through sanitization.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/check-2013-b2-stage5-v2.mjs",
+      "sha256": "584ae6512a4eefb7912ac96998574e7d5d9f58b6b0f72628e20afd91dcfaad4a",
+      "requirements": [
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-TEST-01",
+        "V7-TEST-02"
+      ],
+      "evidence": "Runs all 180 Stage 5 steps, 67 routes and a simulated Firefox quota failure with non-empty Stages 1–4 and podcast-note restoration across reload.",
       "status": "verified"
     }
   ],
@@ -539,7 +551,17 @@
     "node tools/e2e-2016-b2-super-curation-part4.mjs",
     "node --check paper3/2013-b2/super-curation-stage5-data.js",
     "node --check paper3/2013-b2/super-curation-stage5-v2.js",
-    "node tools/paper3/check-2013-b2-stage5-v2.mjs http://127.0.0.1:4175"
+    "node tools/paper3/check-2013-b2-stage5-v2.mjs http://127.0.0.1:4175",
+    "node tools/paper3/build-2014-b2-stage4-atomic.cjs",
+    "node tools/test-2014-b2-super-curation-part1.mjs",
+    "node tools/test-2014-b2-super-curation-part2.mjs",
+    "node tools/test-2014-b2-super-curation-part3.mjs",
+    "node tools/test-2014-b2-super-curation-part2-browser.cjs",
+    "node tools/test-2014-b2-super-curation-part3-browser.cjs",
+    "CURATION_ORIGIN=http://127.0.0.1:8816 node paper3-2014-stage4.test.cjs",
+    "CURATION_ORIGIN=http://127.0.0.1:8816 node tools/paper3/audit-2014-b2-stage4-dom.cjs",
+    "node paper3-2014-stage5.test.cjs",
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2014 Stage 4 listed files>"
   ],
   "result": "verified-production-candidate",
   "revision": "paper3-2016-b2-cumulative-stage-annotations-v1",
@@ -576,29 +598,126 @@
     {"id":"P3-2016-STAGE1-CONTROLLER","path":"paper3/2016-b2/super-curation.js","status":"verified","sha256":"9421820dd65eed46f47ade91eb4672fc0c4d1825f3d8b9a89ba2e789fce1eadb","requirementIds":["V7-STATE-01","V7-NAV-01","V7-A11Y-01","V7-TEST-01"],"goldenManualCitations":["Golden Manual v8.2 cumulative earlier-stage teaching projection without fabricated saved completion"],"lineByLineCitations":["2025 later stages retain completed earlier-stage annotations while stage progress remains independently stored"],"verification":["Fresh-storage Chromium verifies all 58 Stage 1 marks are visible immediately in direct Stage 2, Stage 3 and Stage 4 entry"]},
     {"id":"P3-2016-STAGE2-CONTROLLER","path":"paper3/2016-b2/super-curation-stage2.js","status":"verified","sha256":"d63611ff84e0ffab747313a34c2162aee25ec2409b8c6ed28f38fe954ef8e60e","requirementIds":["V7-STATE-01","V7-NAV-01","V7-A11Y-01","V7-TEST-01"],"goldenManualCitations":["Golden Manual v8.2 cumulative classification projection and freely selectable stage contract"],"lineByLineCitations":["2025 Stage 2 classifications and rounded-square stamps remain visible in later stages"],"verification":["Fresh-storage Chromium verifies direct Stage 3 and Stage 4 entry show every applicable Stage 2 icon and file stamp without clicking Stage 2"]},
     {"id":"P3-2016-STAGE3-LOADER","path":"paper3/2016-b2/super-curation-stage3-loader.js","status":"verified","sha256":"b12dd2231eff70fb207a63de04610b87dcc6ea2a8ea87f6f8ffc9208b35e080a","requirementIds":["V7-BOOT-01","V7-TEST-01"],"goldenManualCitations":["Golden Manual v8.2 deterministic boot and versioned asset contract"],"lineByLineCitations":["2025 staged runtimes load in a stable ordered cache chain"],"verification":["The loader requests the rebuilt cumulative Stage 3 runtime and retains its existing failure path"]},
-    {"id":"P3-2016-STAGE3-RUNTIME","path":"paper3/2016-b2/stage3-runtime.js.gz","status":"verified","sha256":"83fefc3b479a60b0e2903fdbd3eaf3b59de0ba2bd75f890684330ae4cbf8e46c","requirementIds":["V7-SRC-01","V7-STATE-01","V7-MOTION-01","V7-A11Y-01","V7-TEST-01"],"goldenManualCitations":["Golden Manual v8.2 synchronized Podcast sentence ownership, native note-sheet and cumulative reveal contract"],"lineByLineCitations":["2025 Stage 3 continuous player, sentence-owned transcript, note projection and complete earlier-stage carry-forward architecture"],"verification":["Static and production Chromium suites verify complete Stage 1/2 carry-forward and expose all 107 transcript decisions, four note classifications and 12 generated notes to Stage 4"]},
-    {"id":"P3-2016-STAGE4-INDEX","path":"paper3/2016-b2/index.html","status":"verified","sha256":"8c9c4202384059434b1b1f2d9fe4e95d93d5cbceac2067fcf01a087c246e79c1","requirementIds":["V7-BOOT-01","V7-TEST-01"],"goldenManualCitations":["Golden Manual v8.2 deterministic boot and released-asset consistency gate"],"lineByLineCitations":["2025 production page loads versioned Stage 1–4 style and controller assets"],"verification":["All changed Stage 1–4 cache keys use the 20261130 cumulative release version"]},
-    {"id":"P3-2016-STAGE4-RUNTIME","path":"paper3/2016-b2/stage4-runtime.js.gz","status":"verified","sha256":"cff66506989299a7f70ff7990dc1c64c1334e94e134c3abc86fd86b961aaa5e5","requirementIds":["V7-SRC-01","V7-STATE-01","V7-MOTION-01","V7-A11Y-01","V7-TEST-01"],"goldenManualCitations":["Golden Manual v8.2 cumulative Stage 1–3 projection plus Type 6 permanent red strike and independent current-sentence outline"],"lineByLineCitations":["2025 Stage 4 opens over complete earlier-stage annotations while rejected spans retain their red strike beneath a separate current outline"],"verification":["Fresh-storage Chromium verifies complete Stage 1–3 carry-forward and all 17 Type 6 ranges remain rejected, non-bankable and independently outlined"]},
-    {"id":"P3-2016-STAGE4-LOADER","path":"paper3/2016-b2/super-curation-stage4-loader.js","status":"verified","sha256":"a18016a6577dde9aa0e1b2a3bc72652c03995e76f1fa1ef0c382a3bdcb9fdba1","requirementIds":["V7-BOOT-01","V7-TEST-01"],"goldenManualCitations":["Golden Manual v8.2 deterministic boot and versioned asset contract"],"lineByLineCitations":["2025 Stage 4 loader preserves ordered runtime mounting"],"verification":["The loader requests the rebuilt cumulative Stage 4 runtime and retains the existing failure path"]},
-    {"id":"P3-2016-STAGE4-STYLES","path":"paper3/2016-b2/super-curation.css","status":"verified","sha256":"8fcbeeaa7f9dff7af297d9adca2c715b11afc2933d11e83cdc4d4500d443f4e1","requirementIds":["V7-MOTION-01","V7-A11Y-01","V7-RESP-01","V7-TEST-01"],"goldenManualCitations":["Golden Manual v8.2 cumulative annotation visibility plus Type 6 exact-span 3 px red strike and independent current-source outline"],"lineByLineCitations":["2025 earlier-stage ink and note classifications remain visible in later stages while Stage 4 red pen remains beneath the exact current-source outline"],"verification":["Browser tests confirm Stage 3 note classifications remain visible in Stage 4, with #c7222c 3 px strikes, no stage4-current Custom Highlight and a transparent green outline layer"]},
+    {
+      "id": "P3-2016-STAGE3-RUNTIME",
+      "path": "paper3/2016-b2/stage3-runtime.js.gz",
+      "status": "verified",
+      "sha256": "83fefc3b479a60b0e2903fdbd3eaf3b59de0ba2bd75f890684330ae4cbf8e46c",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 synchronized Podcast sentence ownership, native note-sheet and reversible reveal contract"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 3 continuous player, sentence-owned transcript, note projection and backward-removal architecture"
+      ],
+      "verification": [
+        "The existing Stage 3 static and production Chromium suites verify versioned sentence ownership, 107 sentence decisions, note persistence, seek/replay behavior and zero page errors"
+      ]
+    },
+    {
+      "id": "P3-2016-STAGE4-INDEX",
+      "path": "paper3/2016-b2/index.html",
+      "status": "verified",
+      "sha256": "8c9c4202384059434b1b1f2d9fe4e95d93d5cbceac2067fcf01a087c246e79c1",
+      "requirementIds": [
+        "V7-BOOT-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 deterministic boot and released-asset consistency gate"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 production page loads versioned style and controller assets"
+      ],
+      "verification": [
+        "The v2 CSS and loader cache keys are present in the production 2016 page"
+      ]
+    },
+    {
+      "id": "P3-2016-STAGE4-RUNTIME",
+      "path": "paper3/2016-b2/stage4-runtime.js.gz",
+      "status": "verified",
+      "sha256": "cff66506989299a7f70ff7990dc1c64c1334e94e134c3abc86fd86b961aaa5e5",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 Type 6 permanent red strike, independent current-sentence outline and exact-span release gates"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 rejected spans retain an inner red strike while current focus is a separate outline layer"
+      ],
+      "verification": [
+        "Production Chromium verifies all 17 Type 6 ranges remain in stage4-rejected, none is bankable and the current focus uses an independent exact-range outline"
+      ]
+    },
+    {
+      "id": "P3-2016-STAGE4-LOADER",
+      "path": "paper3/2016-b2/super-curation-stage4-loader.js",
+      "status": "verified",
+      "sha256": "a18016a6577dde9aa0e1b2a3bc72652c03995e76f1fa1ef0c382a3bdcb9fdba1",
+      "requirementIds": [
+        "V7-BOOT-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 deterministic boot and versioned asset contract"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 loader preserves ordered runtime mounting"
+      ],
+      "verification": [
+        "The loader requests the rebuilt v2 runtime and retains the existing failure path"
+      ]
+    },
+    {
+      "id": "P3-2016-STAGE4-STYLES",
+      "path": "paper3/2016-b2/super-curation.css",
+      "status": "verified",
+      "sha256": "8fcbeeaa7f9dff7af297d9adca2c715b11afc2933d11e83cdc4d4500d443f4e1",
+      "requirementIds": [
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 Type 6 exact-span 3 px red strike and independent current-source outline"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 red pen remains visible beneath the exact current-source outline"
+      ],
+      "verification": [
+        "Static and browser tests confirm #c7222c 3 px strikes, no stage4-current Custom Highlight and a transparent green outline layer"
+      ]
+    },
     {
       "id": "P3-2014-P1-INDEX",
       "path": "paper3/2014-b2/index.html",
       "status": "verified",
-      "sha256": "bd6e2bc579fa365a06171b9b4190af2c417ff59d41fab2d167d541d51f1c5a62",
+      "sha256": "9b25cb8fbc15702028ca8fd1d5a7838baf69a4729661d2697cc1bbbca1209ca8",
       "requirementIds": [
         "V7-GOV-01",
         "V7-BOOT-01",
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 native-source and deterministic-boot contract"
+        "Golden Manual v8.2 pages 180–183: V8-SRC-01 complete inventory and deterministic release loading"
       ],
       "lineByLineCitations": [
-        "2025 native reader remains the source surface beneath the curation layer"
+        "2025 Stage 4 controller lines 168–239: current source order is independent of legacy migration order"
       ],
       "verification": [
-        "Native 2014 pages remain the sole source surface and the five-stage controller mounts without rewriting source text"
+        "Native 2014 pages remain authoritative and the atomic Stage 4 loader cache key mounts the reviewed dataset"
       ]
     },
     {
@@ -726,7 +845,7 @@
       "id": "P3-2014-P4-LOADER",
       "path": "paper3/2014-b2/super-curation.js",
       "status": "verified",
-      "sha256": "5efd8fa4ec4a70ce7eb5cc5519d8b9d3f396df2b059246b2d73e5f8bb959bccf",
+      "sha256": "0f49dd87e4d64700a66a5c79a2024ab52630f934653fe46cc5542e9b6de37d88",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-REMOUNT-01",
@@ -734,39 +853,35 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 data-before-controller load order and deterministic boot"
+        "Golden Manual v8.2 pages 180–183: V8-SRC-01 release blocker and save-migration requirements"
       ],
       "lineByLineCitations": [
-        "2025 layered stage assets loaded before the shared controller"
+        "2025 Stage 4 controller lines 185–238: legacy order is migration-only; current order is page/source order"
       ],
       "verification": [
-        "Stage 2–5 assets load once before the integrated controller and fallback UI exposes no internal step identifiers"
+        "Atomic Stage 4 data and schema-6 controller load once with a release-specific cache key before learner interaction"
       ]
     },
     {
       "id": "P3-2014-P4-CONTROLLER",
       "path": "paper3/2014-b2/super-curation-v2.js",
       "status": "verified",
-      "sha256": "4e502f4d4352cf8d34890c4f61b4366275419d5a0b9319b419a2c9e5706a5ca2",
+      "sha256": "4e1f5ea0c7d1afb7825549f98939bc53ce918a0939834dbc9dbfa250a3d77c56",
       "requirementIds": [
         "V7-NAV-02",
         "V7-STATE-01",
-        "V7-CLASS-01",
-        "V7-BADGE-01",
-        "V7-A11Y-01",
-        "V7-REMOUNT-01",
+        "V7-ROUTE-01",
         "V7-PROG-01",
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 source-order progression, atomic exact-span marks, cumulative evidence, detours, rewind and stable state"
+        "Golden Manual v8.2 pages 180–183: V8-SRC-01/02/03 one unit per step, printed order, visible Next walk, routes and non-false migration"
       ],
       "lineByLineCitations": [
-        "2025 source-led reading, progressive marks, evidence-bank revisit, route/return and writing architecture"
+        "2025 Stage 4 controller lines 185–239: printed current order with immediate source visit/return and legacy migration isolation"
       ],
       "verification": [
-        "Stages 1–5 and every step are freely browsable; schema 5 preserves earlier state and reversible writing/source routes",
-        "Internal step IDs and generated source-order/writer/reader/date metadata are absent from learner UI and help"
+        "Schema 6 presents 168 reviewed source units, maps every legacy evidence ID, preserves Stage 5 links, and never falsely completes newly separated units"
       ]
     },
     {
@@ -793,7 +908,7 @@
       "id": "P3-2014-P4-DATA",
       "path": "paper3/2014-b2/super-curation-stage4-data.js",
       "status": "verified",
-      "sha256": "7f45e7808ec43da957e3b92721e2728392fc393519a8d87b2cd0a0df096870cf",
+      "sha256": "0ecd222f717844ff3f9c4bd863570c6398ba28c5d637fb7f322372123e8f7544",
       "requirementIds": [
         "V7-SRC-01",
         "V7-CLASS-01",
@@ -801,13 +916,13 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 exhaustive source inventory, atomic evidence ledger and exact source targets"
+        "Golden Manual v8.2 pages 180–183: V8-SRC-01 complete independent inventory, V8-SRC-02 atomic boundaries, V8-SRC-03 coverage and separation assertions"
       ],
       "lineByLineCitations": [
-        "2025 stable Stage 4 record model used only as architecture; content is 2014-specific"
+        "2025 Stage 4 controller lines 168–239: inventory-derived source order and migration-only legacy order"
       ],
       "verification": [
-        "Eleven native sources and 174 exact records retain the audited type totals and seventy-nine bank-eligible facts"
+        "Eleven sources contain 168 unique reviewed learner units; all 174 Fact Line evidence records map to a containing unit and retain 79 bank facts"
       ]
     },
     {
@@ -835,7 +950,7 @@
       "id": "P3-2014-P4-BROWSER-TEST",
       "path": "paper3-2014-stage4.test.cjs",
       "status": "verified",
-      "sha256": "2d21de7427ad155d47b11388b676fffa1d988c86141bc386b733cfdea7b1926f",
+      "sha256": "f625b0f6c1f1d763b814e00998f5312781e5d5a306174aa14035bca926316f98",
       "requirementIds": [
         "V7-TEST-01",
         "V7-STATE-01",
@@ -843,13 +958,13 @@
         "V7-A11Y-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 first/middle/last, rewind, route, reload and responsive validation gates"
+        "Golden Manual v8.2 pages 180–183: V8-SRC-01 visible Next walk and migration gate; V8-SRC-03 coverage, separation, route and saved-state gates"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 regression dimensions applied to the 2014 journey"
+        "2025 Stage 4 source-order, visit/return and deterministic state behaviors at controller lines 185–239"
       ],
       "verification": [
-        "Chromium covers strike semantics, routes, reload, audio seeking, translation, widths, Stage 4-to-5 boundary and metadata absence"
+        "Chromium verifies 168 unique steps, 164 exact DOM marks, four scan-only units, 174 mappings, 79 bank facts, safe schema-5 migration, rewind, routes and responsive states"
       ]
     },
     {
@@ -999,7 +1114,7 @@
     {
       "id": "P3-2013-P5-CONTROLLER",
       "path": "paper3/2013-b2/super-curation-stage5-v2.js",
-      "sha256": "5fd1074bb7b740742c7258cb95c480b596ccabbb4a3852deae6c2d571d7a4ba5",
+      "sha256": "bf09d12276a520805ac508f898a318495a7743bb86362954f6f2aecba33be6de",
       "status": "verified",
       "requirementIds": [
         "V7-STATE-01",
@@ -1010,13 +1125,13 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 full-essay, reversible annotation, stable-state and source-route contracts"
+        "Golden Manual v8.2 saved re-entry, resilient migration and cross-stage preservation contracts"
       ],
       "lineByLineCitations": [
-        "2025 interaction architecture and teaching style only; all educational content independently derived from the 2013 paper"
+        "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Clean-checkout browser suite: 180/180 forward and reverse, 39 complete-essay units, 67/67 source routes, reloads, spotlight, Stages 1–4 preservation, rejected legacy workspace absent and no browser errors"
+        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; Stage 5 quota simulation restored non-empty earlier-stage records and a native podcast note after reload without browser errors"
       ]
     },
     {
@@ -1042,7 +1157,7 @@
     {
       "id": "P3-2013-P5-INDEX",
       "path": "paper3/2013-b2/index.html",
-      "sha256": "d5473a106b915111290ee86b4c388f1b677a87c9a1ee7fa487fac198fba610e1",
+      "sha256": "4eb5d555092b937b81a3cbb71aee29431da63ed17ce7ea3f8c85ff9018143c3f",
       "status": "verified",
       "requirementIds": [
         "V7-GOV-01",
@@ -1053,16 +1168,16 @@
         "Golden Manual v8.2 saved re-entry, resilient migration and cross-stage preservation contracts"
       ],
       "lineByLineCitations": [
-        "2025 cross-stage state restoration pattern; educational content remains independently derived from the 2013 paper"
+        "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Legacy 2013 Stage 3 wrapper restored nonzero Stage 1–4 counts, source inventory and podcast note inside Stage 5; Stage 1, 2, 3 behavior, 4 and 5 browser suites passed"
+        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; Stage 5 quota simulation restored non-empty earlier-stage records and a native podcast note after reload without browser errors"
       ]
     },
     {
       "id": "P3-2013-P5-SHARED",
       "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "ff1d73f9723b9e7405ffaee7fd2083940d96a2dcb59d09e98d57075fed714cdf",
+      "sha256": "b517c69c1bc6876544e7235d9bdc64babd61a919cb60d8792dfe63f0b2bb017d",
       "status": "verified",
       "requirementIds": [
         "V7-STATE-01",
@@ -1074,10 +1189,10 @@
         "Golden Manual v8.2 saved re-entry, resilient migration and cross-stage preservation contracts"
       ],
       "lineByLineCitations": [
-        "2025 cross-stage state restoration pattern; educational content remains independently derived from the 2013 paper"
+        "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Legacy 2013 Stage 3 wrapper restored nonzero Stage 1–4 counts, source inventory and podcast note inside Stage 5; Stage 1, 2, 3 behavior, 4 and 5 browser suites passed"
+        "Stages 1, 2, 3 behavior, 4 and 5 browser suites passed; Stage 5 quota simulation restored non-empty earlier-stage records and a native podcast note after reload without browser errors"
       ]
     },
     {
@@ -1562,6 +1677,95 @@
       ],
       "verification": [
         "147/147 steps, full A9/B15/C14 model visibility from the first curation unit, 38 progressive annotation units, zero STEP ID elements or visible STEP ID copy, explicit v4 requests across the complete Stage 1→5 loader chain, 45 source visits, 45 returns, all seven native draft fields, explicit empty-submit handling, three locally intercepted task-specific submission payloads, storage-failure reporting, 19 wide screenshots, permanent-port forward 232 ms, reverse 298 ms and zero browser errors passed"
+      ]
+    },
+    {
+      "id": "P3-2022-V4-ANALYSIS-DATA",
+      "path": "paper3/2022-b2/sentence-analysis-data.js",
+      "status": "verified",
+      "sha256": "5173841dcb486d5c2d160797e2253e77e1007485f758492408ff7ce594b68cd3",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-A11Y-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 atomic source coverage, exact source wording, one Type and answer status per unit, Traditional Chinese translation and four learner prompts"
+      ],
+      "lineByLineCitations": [
+        "2025 sentence-analysis data contract and stable-ID source projection, adapted only with authentic 2022 content"
+      ],
+      "verification": [
+        "342 reviewed records (308 revised-PDF atomic records plus 34 explicit native-source records), zero missing browser bindings, zero provisional statuses and exactly four prompts per learner-facing unit"
+      ]
+    },
+    {
+      "id": "P3-2022-V4-CONTROLLER",
+      "path": "paper3/2022-b2/super-curation-v4.js",
+      "status": "verified",
+      "sha256": "fa7df3bd79cbdb71af0087cb9c2d505422b5b0f410608f9993a552b113ab0541",
+      "requirementIds": [
+        "V7-ARCH-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-NAV-02",
+        "V7-ROUTE-01",
+        "V7-A11Y-01",
+        "V7-REMOUNT-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 reusable 2025 interaction architecture, five-stage state projection, podcast transactions, evidence routes, source preview and conservative migration"
+      ],
+      "lineByLineCitations": [
+        "2025 controller owners for stage navigation, route arrow, audio boundaries, transcript, evidence bank, source preview, task jumps, persistence and viewport refit"
+      ],
+      "verification": [
+        "Chromium and Firefox passed 29 Boss, 8 categorisation, 105 podcast, 230 data and 121 writing steps; complete 97-unit transcript, 36 explicit essay-source visits, route return, rewind, slots, import sanitisation and viewport refit passed"
+      ]
+    },
+    {
+      "id": "P3-2022-V4-STYLES",
+      "path": "paper3/2022-b2/super-curation.css",
+      "status": "verified",
+      "sha256": "400156b4cfcd87c0a1af30040b7e07d3266b270bd45cf1e5eb85f8321e1cd471",
+      "requirementIds": [
+        "V7-ARCH-01",
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-VIS-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 2025 component hierarchy, semantic colour grammar, navy source-use ink, responsive geometry and reduced-motion equivalence"
+      ],
+      "lineByLineCitations": [
+        "2025 fixed rail, dock and bank workspace, transcript and preview windows, semantic marks and exact wide-desktop reader geometry"
+      ],
+      "verification": [
+        "Matched 1440 and 1600 viewport tests equal the current 2025 reader geometry; 390x844 no-overflow, reduced-motion, task colours, transcript sections and navy source-use marker passed"
+      ]
+    },
+    {
+      "id": "P3-2022-V4-BUILD-INTEGRATION",
+      "path": "tools/add-paper3-study-support.py",
+      "status": "verified",
+      "sha256": "a4b46fb9c1bf31e770e4f22237ae33140140a3b63494495900235f2e4c8faa40",
+      "requirementIds": [
+        "V7-BOOT-01",
+        "V7-GOV-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 deterministic production loading, exact tested artifact identity and release-gated integration"
+      ],
+      "lineByLineCitations": [
+        "2025 ordered runtime loading contract; paper-specific data must load before the paper-specific controller"
+      ],
+      "verification": [
+        "Isolated production transform loaded curation-data, reviewed sentence-analysis-data and V4 controller in order with cache-busted URLs and no V3 runtime reference"
       ]
     }
   ]
