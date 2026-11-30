@@ -401,8 +401,13 @@
   }
 
   function enter() {
-    if (window.EDMUND_2016_B2_CURATION_STAGE3_DEBUG?.getState().active) window.EDMUND_2016_B2_CURATION_STAGE3_DEBUG.leave();
-    if (window.EDMUND_2016_B2_CURATION_STAGE2_DEBUG?.getState().active) window.EDMUND_2016_B2_CURATION_STAGE2_DEBUG.leave();
+    const stage3 = window.EDMUND_2016_B2_CURATION_STAGE3_DEBUG;
+    const stage2 = window.EDMUND_2016_B2_CURATION_STAGE2_DEBUG;
+    if (stage3?.getState().active) stage3.leave({preserveAnnotations:true});
+    else stage3?.showAllAnnotations();
+    if (stage2?.getState().active) stage2.leave({preserveAnnotations:true});
+    else stage2?.showAllAnnotations();
+    part1.showAllAnnotations?.();
     state.active=true;
     document.body.classList.add('curation-active','curation-stage4-active');
     document.body.classList.remove('curation-stage2-active','curation-stage3-active');

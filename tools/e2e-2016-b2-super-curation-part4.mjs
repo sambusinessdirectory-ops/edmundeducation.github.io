@@ -24,8 +24,38 @@ page.on('response',response=>{if(response.status()>=400)networkIssues.push(`${re
 try{
   await page.goto(`http://127.0.0.1:${port}/paper3/2016-b2/?curation=1`,{waitUntil:'networkidle'});
   await page.waitForFunction(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===148);
+  const cumulativeAudit=async stage=>{
+    await page.locator(`.curation-stage-item[data-stage="${stage}"]`).click();
+    await page.waitForFunction(stage=>({categorize:'EDMUND_2016_B2_CURATION_STAGE2_DEBUG',podcast:'EDMUND_2016_B2_CURATION_STAGE3_DEBUG',data:'EDMUND_2016_B2_CURATION_STAGE4_DEBUG'}[stage] in window),stage);
+    return page.evaluate(()=>({
+      stage1Total:document.querySelectorAll('.curation-mark').length,
+      stage1Revealed:document.querySelectorAll('.curation-mark.is-revealed').length,
+      stage2VisibleIcons:document.querySelectorAll('.curation-category-icons:not([hidden])').length,
+      stage2ExpectedIcons:window.EDMUND_2016_B2_CURATION_STAGE2_DEBUG.categories.filter(item=>item.id!=='p2-category-note-sheet').length,
+      stage3Reviewed:document.querySelectorAll('.curation-transcript-sentence.is-reviewed').length,
+      stage3Sentences:window.EDMUND_2016_B2_CURATION_STAGE3_DEBUG.transcriptSentences.length,
+      stage3GeneratedNotes:[...document.querySelectorAll('.curation-native-note-field')].flatMap(field=>field.value.split('\n').filter(Boolean)).length,
+      stage3HeadingStates:[...document.querySelectorAll('.curation-stage3-heading-state')].filter(node=>getComputedStyle(node).display!=='none').length
+    }));
+  };
+  const stage2Cumulative=await cumulativeAudit('categorize');
+  assert.equal(stage2Cumulative.stage1Revealed,stage2Cumulative.stage1Total,'direct Stage 2 displays the complete Stage 1 annotation layer');
+  await page.evaluate(()=>localStorage.clear());
+  await page.reload({waitUntil:'networkidle'});
+  await page.waitForFunction(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===148);
+  const stage3Cumulative=await cumulativeAudit('podcast');
+  assert.equal(stage3Cumulative.stage1Revealed,stage3Cumulative.stage1Total,'direct Stage 3 displays the complete Stage 1 annotation layer');
+  assert.equal(stage3Cumulative.stage2VisibleIcons,stage3Cumulative.stage2ExpectedIcons,'direct Stage 3 displays the complete Stage 2 classification layer');
+  await page.evaluate(()=>localStorage.clear());
+  await page.reload({waitUntil:'networkidle'});
+  await page.waitForFunction(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===148);
+  const stage4Cumulative=await cumulativeAudit('data');
+  assert.equal(stage4Cumulative.stage1Revealed,stage4Cumulative.stage1Total,'direct Stage 4 displays the complete Stage 1 annotation layer');
+  assert.equal(stage4Cumulative.stage2VisibleIcons,stage4Cumulative.stage2ExpectedIcons,'direct Stage 4 displays the complete Stage 2 classification layer');
+  assert.equal(stage4Cumulative.stage3Reviewed,stage4Cumulative.stage3Sentences,'direct Stage 4 preserves every Stage 3 transcript decision');
+  assert.equal(stage4Cumulative.stage3GeneratedNotes,12,'direct Stage 4 projects all 12 Stage 3 generated notes');
+  assert.equal(stage4Cumulative.stage3HeadingStates,4,'direct Stage 4 keeps all four Stage 3 note classifications visible');
   const pre=await page.evaluate(()=>Object.fromEntries(Object.entries(localStorage).filter(([key])=>/curation/.test(key))));
-  await page.locator('.curation-stage-item[data-stage="data"]').click();
   await page.waitForFunction(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getState().active===true);
   const initial=await page.evaluate(()=>({audit:window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.targetAudit,state:window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getState(),options:document.querySelectorAll('#curation-step-jump option').length,stage5:document.querySelector('.curation-stage-item[data-stage="writing"]').disabled,source:document.querySelector('#curation-source').textContent,analysis:document.querySelectorAll('.curation-stage4-analysis section').length,bank:document.querySelectorAll('.curation-stage4-bank li').length,masks:document.querySelectorAll('.curation-mask:not([hidden])').length}));
   assert.deepEqual(initial.audit,[]);
@@ -107,6 +137,6 @@ try{
   assert.equal(await motionPage.locator('.curation-stage4-flight').count(),1,'motion mode has exactly one live flight clone');await motionPage.waitForTimeout(1000);assert.equal(await motionPage.locator('.curation-stage4-flight').count(),0,'flight clone is removed after animation');
   const performanceObservation=await motionPage.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getPerformance());assert.equal(performanceObservation.targetCount,148);assert.equal(performanceObservation.flightPeak,1);assert.equal(performanceObservation.liveFlights,0);await motionContext.close();
   assert.equal(errors.length,0,errors.join('\n'));assert.equal(networkIssues.length,0,networkIssues.join('\n'));
-  fs.writeFileSync(path.join(output,'2016-b2-stage4-browser-test-report.md'),`# 2016 B2 Super Curation Stage 4 — Browser Test Report\n\n- Result: **PASS**\n- Fact-line records: 148 / 148\n- Exact target audit failures: 0\n- Type 6: 17 / 17 exact spans retain the persistent 3 px red strike; none is bankable; current focus uses a separate outline layer\n- Evidence-bank rows at completion: 37\n- Source order: Data File pages 4–10\n- Rewind: future marks and bank evidence removed\n- Classification revision: minutes C → A+C shown\n- Visual units: exact plough photograph target verified\n- Detours: 6/6 exact visit-and-return routes verified\n- Motion: one flight clone maximum, removed after animation\n- Reduced motion: no flight clone created\n- Spotlight: four masks and off state verified\n- Persistence: completion, bookmark and help draft restored\n- Earlier-stage local state: unchanged\n- Stage 5: locked\n- Console/page errors: 0\n- Missing assets: 0\n- Target-resolution initialization: ${Math.round(performanceObservation.initMs)} ms in the test browser\n`);
+  fs.writeFileSync(path.join(output,'2016-b2-stage4-browser-test-report.md'),`# 2016 B2 Super Curation Stage 4 — Browser Test Report\n\n- Result: **PASS**\n- Fact-line records: 148 / 148\n- Exact target audit failures: 0\n- Type 6: 17 / 17 exact spans retain the persistent 3 px red strike; none is bankable; current focus uses a separate outline layer\n- Evidence-bank rows at completion: 37\n- Source order: Data File pages 4–10\n- Rewind: future marks and bank evidence removed\n- Classification revision: minutes C → A+C shown\n- Visual units: exact plough photograph target verified\n- Detours: 6/6 exact visit-and-return routes verified\n- Motion: one flight clone maximum, removed after animation\n- Reduced motion: no flight clone created\n- Spotlight: four masks and off state verified\n- Persistence: completion, bookmark and help draft restored\n- Earlier-stage local state: unchanged\n- Direct Stage 2: complete Stage 1 annotation layer inherited without clicking through\n- Direct Stage 3: complete Stage 1 and Stage 2 annotation layers inherited without clicking through\n- Direct Stage 4: complete Stage 1–3 layers, 107 transcript decisions and 12 generated notes inherited without clicking through\n- Stage 5: locked\n- Console/page errors: 0\n- Missing assets: 0\n- Target-resolution initialization: ${Math.round(performanceObservation.initMs)} ms in the test browser\n`);
   console.log('2016 B2 Super Curation Part 4 browser regression: PASS');
 }finally{await browser.close();await new Promise(resolve=>server.close(resolve));}
