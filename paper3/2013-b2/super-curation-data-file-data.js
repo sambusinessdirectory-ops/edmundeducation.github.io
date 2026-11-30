@@ -1,8 +1,9 @@
 (() => {
   'use strict';
   const model = {
-  "schemaVersion": 3,
-  "contentVersion": "2013-b2-stage4-v3-v4-source-rebuilt",
+  "schemaVersion": 4,
+  "contentVersion": "2013-b2-stage4-v4-task-route-reordered",
+  "sequenceVersion": 4,
   "analysisSource": {
     "file": "2013_B2_Paper3_Complete_Clause_by_Clause_Fact_Line_Analysis_V4.0_SOURCE_REBUILT_2026-11-29.md",
     "sha256": "7d928ea01e6ef825e4cb8f37db084ba9edf1613f72bcbf1118705b4196d0c9d4",
@@ -60,7 +61,8 @@
         "rationale": "文件標題沒有提供任何具體數字或要求，但它確認下文是正式會議決定。答案無須介紹會議；應直接使用已確認的要求。",
         "handling": "不用寫入電郵；把獲會議確認的資料寫成明確要求。"
       },
-      "authoredBlockSha256": "7144c7cb5a4d0b6650e0a059645e4354473f5989949df87a95a90ead4588acf2"
+      "authoredBlockSha256": "7144c7cb5a4d0b6650e0a059645e4354473f5989949df87a95a90ead4588acf2",
+      "displayOrder": 76
     },
     {
       "id": "data-analysis-p05-visual-meeting-metadata-attendance-list-and-numbered-agenda-structure",
@@ -104,7 +106,8 @@
         "rationale": "刪去出席名單、日期和地點後，圖片要求、字數上限和截止日期仍然完整。這些行政資料不能獨立支持 Task 9 的任何要求。",
         "handling": "不用寫入電郵。"
       },
-      "authoredBlockSha256": "27f853e98737fe1d4bb2d079482a0a801eb82a6ac784f4d58e5b8fdc3bae8111"
+      "authoredBlockSha256": "27f853e98737fe1d4bb2d079482a0a801eb82a6ac784f4d58e5b8fdc3bae8111",
+      "displayOrder": 77
     },
     {
       "id": "data-analysis-p05-confirmation-of-minutes",
@@ -141,7 +144,8 @@
         "rationale": "刪去議程標題後，答案所需內容保持不變。它也沒有指向任何可用的後續句子。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "243550ebb0e2b1b61f8cad499a69e34f49079094263e6c913aabc16287efc62f"
+      "authoredBlockSha256": "243550ebb0e2b1b61f8cad499a69e34f49079094263e6c913aabc16287efc62f",
+      "displayOrder": 78
     },
     {
       "id": "data-analysis-p05-matters-arising",
@@ -178,7 +182,8 @@
         "rationale": "標題沒有問題、理由、條件、行動或結果；刪去後三篇答案不受影響。",
         "handling": "不用寫入答案。"
       },
-      "authoredBlockSha256": "65a39acff401af4af6ff50983bd38f19d1f85b89c73573b9d947d4574c0c7d89"
+      "authoredBlockSha256": "65a39acff401af4af6ff50983bd38f19d1f85b89c73573b9d947d4574c0c7d89",
+      "displayOrder": 79
     },
     {
       "id": "data-analysis-p05-upcoming-issue",
@@ -215,7 +220,8 @@
         "rationale": "標題本身沒有任何主題或要求。後面的句子可完全取代它。",
         "handling": "不用寫入答案；繼續讀下列編輯決定。"
       },
-      "authoredBlockSha256": "189261b0f061d117395c16e928a54e131bf8f0334b75dd78a06da64a92f3564a"
+      "authoredBlockSha256": "189261b0f061d117395c16e928a54e131bf8f0334b75dd78a06da64a92f3564a",
+      "displayOrder": 80
     },
     {
       "id": "data-analysis-p05-ideas-for-the-next-issue-were-discussed",
@@ -252,7 +258,8 @@
         "rationale": "單憑「曾討論」無法知道選了甚麼，也不會增加 Queenie 的任何修改要求。刪去後，下一句仍完整交代正式決定。",
         "handling": "不用寫入三篇答案。"
       },
-      "authoredBlockSha256": "62e397b28ea44e3799dc737c30ce8e52daeba039fa7cf08d958562ef8fdd73bb"
+      "authoredBlockSha256": "62e397b28ea44e3799dc737c30ce8e52daeba039fa7cf08d958562ef8fdd73bb",
+      "displayOrder": 81
     },
     {
       "id": "data-analysis-p05-three-topics-were-decided-unusual-travel-and-tourism-buying-a-new-car-and",
@@ -293,7 +300,8 @@
         "rationale": "三項 B2 任務只圍繞旅遊；另外兩個主題不提供任何可寫資料。旅遊主題已由 Casey 的電郵和任務要求充分確定，所以答案無須交代整個主題清單。",
         "handling": "不用寫入三篇答案；新車和夜間課程的資料也不用處理。"
       },
-      "authoredBlockSha256": "0804f1173b1b104235b202b8ddf733d29c11346947139f595e272d474d643e57"
+      "authoredBlockSha256": "0804f1173b1b104235b202b8ddf733d29c11346947139f595e272d474d643e57",
+      "displayOrder": 82
     },
     {
       "id": "data-analysis-p05-the-main-focus-would-be-on-unusual-travel-and-tourism",
@@ -330,7 +338,8 @@
         "rationale": "這句不增加任何具體內容；各任務已另有明確主題。它只控制整體焦點，無須在成品中重述。",
         "handling": "不用直接寫入；保持全文聚焦旅遊。"
       },
-      "authoredBlockSha256": "0b638ca7d4f00342815c9e548adf3fe027fc643dfb61d7d666e2dbf294c8cd2e"
+      "authoredBlockSha256": "0b638ca7d4f00342815c9e548adf3fe027fc643dfb61d7d666e2dbf294c8cd2e",
+      "displayOrder": 83
     },
     {
       "id": "data-analysis-p05-writers",
@@ -367,7 +376,8 @@
         "rationale": "單一標題沒有任何可寫要求；後面的句子才提供內容。",
         "handling": "不用寫入電郵；繼續讀作者安排。"
       },
-      "authoredBlockSha256": "d9791dfe8af1ae77fa73ae686e66577a3d98d6a9fe7cc1813b8221e648e6f079"
+      "authoredBlockSha256": "d9791dfe8af1ae77fa73ae686e66577a3d98d6a9fe7cc1813b8221e648e6f079",
+      "displayOrder": 84
     },
     {
       "id": "data-analysis-p05-jl-agreed-to-contact-tony-kwok-and-queenie-lau-and-ask-them-to",
@@ -408,7 +418,8 @@
         "rationale": "Queenie 已經提交文章，Task 9 的當前工作是告訴她如何修改。邀請過程不會改變任何修改要求，刪去後電郵仍完整。",
         "handling": "不用寫入電郵。"
       },
-      "authoredBlockSha256": "83a2fa7d8984c01fbb0e4da25f813ca3de9e3c6f306b4fc1a5d2445b23313d23"
+      "authoredBlockSha256": "83a2fa7d8984c01fbb0e4da25f813ca3de9e3c6f306b4fc1a5d2445b23313d23",
+      "displayOrder": 85
     },
     {
       "id": "data-analysis-p05-ml-reminded-the-editorial-team-to-follow-the-new-2013-guidelines-for-publication",
@@ -417,8 +428,8 @@
       "sourcePhrase": "ML reminded the editorial team to follow the new 2013 guidelines for publication.",
       "sourceRoot": "#page-5 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "#doc-2013-writers-guidelines",
-      "routeLabel": "第 6 頁：2013 Writers’ Guidelines for Publication",
+      "routeTarget": "",
+      "routeLabel": "",
       "legacyIds": [],
       "task": null,
       "evidenceType": 5,
@@ -445,7 +456,8 @@
         "rationale": "這句沒有列出任何規則，只指出應查看哪份文件。第 6 頁的八項規則才可支持具體答案。",
         "handling": "不用寫入電郵；到第 6 頁核對每項適用規則。"
       },
-      "authoredBlockSha256": "dc72dfda673706a9a7a1bb1f6f8131451782d2ed0d372995b45c46cef669f0f6"
+      "authoredBlockSha256": "dc72dfda673706a9a7a1bb1f6f8131451782d2ed0d372995b45c46cef669f0f6",
+      "displayOrder": 86
     },
     {
       "id": "data-analysis-p05-cw-reminded-everyone-that-writers-should-be-encouraged-to-submit-15-20-images",
@@ -486,7 +498,8 @@
         "rationale": "如果刪去這個數字，電郵只能叫 Queenie 提交圖片，卻不能告訴她要交多少張。其他資料沒有同一數量，因此必須保留。",
         "handling": "可寫：*Please submit 15–20 images with your article.*"
       },
-      "authoredBlockSha256": "ab1ae21c0055d5176d866a8d2a8b23e5d6e265a0e158e1e1997d119ce0a459d5"
+      "authoredBlockSha256": "ab1ae21c0055d5176d866a8d2a8b23e5d6e265a0e158e1e1997d119ce0a459d5",
+      "displayOrder": 87
     },
     {
       "id": "data-analysis-p05-and-that-the-editorial-team-would-choose-5-for-each-article-accepted-for",
@@ -495,8 +508,8 @@
       "sourcePhrase": "and that the editorial team would choose 5 for each article accepted for publication.",
       "sourceRoot": "#page-5 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "",
-      "routeLabel": "",
+      "routeTarget": "[data-step-id=\"data-analysis-p07-how-many-we-need\"]",
+      "routeLabel": "回看第 7 頁：「how many we need」",
       "legacyIds": [],
       "task": "B",
       "evidenceType": 2,
@@ -523,7 +536,8 @@
         "rationale": "只寫最終選五張會令 Queenie 不知道自己仍要提交 15 至 20 張；只寫提交數量又未交代選用安排。兩項意思屬同一圖片要求，合併最清楚。",
         "handling": "可寫：*Please submit 15–20 images, from which the editorial team will select five.*"
       },
-      "authoredBlockSha256": "88d4b08a5729859ecc5fe95656a47a7b05b15e3a930b44d9a58e761dcc8f4d42"
+      "authoredBlockSha256": "88d4b08a5729859ecc5fe95656a47a7b05b15e3a930b44d9a58e761dcc8f4d42",
+      "displayOrder": 88
     },
     {
       "id": "data-analysis-p05-deadlines-for-articles",
@@ -560,7 +574,8 @@
         "rationale": "標題沒有日期，不能獨立完成提醒。下一句可完全取代它。",
         "handling": "不用寫入電郵；使用下一句的確切日期。"
       },
-      "authoredBlockSha256": "1054f3d68d8aa8433ff9cbd552dfdbf7c585239f2be83f72fc1227cd8832f890"
+      "authoredBlockSha256": "1054f3d68d8aa8433ff9cbd552dfdbf7c585239f2be83f72fc1227cd8832f890",
+      "displayOrder": 89
     },
     {
       "id": "data-analysis-p05-all-agreed-to-set-the-deadline-for-30th-april",
@@ -600,7 +615,8 @@
         "rationale": "如果刪去日期，Task 9 便無法完成限期提醒。答案只需保留確定日期，無須交代會議如何投票或誰同意。",
         "handling": "可寫：*Please return the revised article by 30 April.*"
       },
-      "authoredBlockSha256": "4208a93f11aabe253120b89fc2f4175573764ca38498c3a2ad5c81ca4341a8ee"
+      "authoredBlockSha256": "4208a93f11aabe253120b89fc2f4175573764ca38498c3a2ad5c81ca4341a8ee",
+      "displayOrder": 90
     },
     {
       "id": "data-analysis-p05-payment",
@@ -637,7 +653,8 @@
         "rationale": "Task 9 要告訴 Queenie 需要修改甚麼和何時交稿，沒有要求說明稿酬。刪去整項稿酬資料後，電郵仍然完整。",
         "handling": "不用寫入電郵。"
       },
-      "authoredBlockSha256": "e6fd4e83c9d83c899a7f20a2b8c5389429712c0a49bcc9038008917d65eebc7b"
+      "authoredBlockSha256": "e6fd4e83c9d83c899a7f20a2b8c5389429712c0a49bcc9038008917d65eebc7b",
+      "displayOrder": 91
     },
     {
       "id": "data-analysis-p05-it-was-agreed-that-the-payment-to-writers-would-be-hkd-1000-per",
@@ -678,7 +695,8 @@
         "rationale": "刪去稿酬後，圖片、標題、字數、拼寫、準確性和限期要求全部不變。加入電郵只會浪費 120 字篇幅。",
         "handling": "不用寫入 Task 9。"
       },
-      "authoredBlockSha256": "b5a4318db8f5d7e1ff3b369ff8ee2c103906793cf736685bf44f139dd9227ae5"
+      "authoredBlockSha256": "b5a4318db8f5d7e1ff3b369ff8ee2c103906793cf736685bf44f139dd9227ae5",
+      "displayOrder": 92
     },
     {
       "id": "data-analysis-p05-jl-confirmed-that-this-would-include-both-text-and-pictures-used",
@@ -715,7 +733,8 @@
         "rationale": "Task 9 沒有要求解釋稿酬。刪去後，所有修改指示仍然完整；把它和圖片要求混在一起還可能令 Queenie誤以為這是圖片格式規則。",
         "handling": "不用寫入電郵。"
       },
-      "authoredBlockSha256": "ad80586b5bc464544796c0c25d5a306729097a521ad44a7dda055cb3e08befcd"
+      "authoredBlockSha256": "ad80586b5bc464544796c0c25d5a306729097a521ad44a7dda055cb3e08befcd",
+      "displayOrder": 93
     },
     {
       "id": "data-analysis-p05-next-meeting",
@@ -752,7 +771,8 @@
         "rationale": "Task 9 只需 Queenie 的截止日期，不需編輯部下次開會時間。刪去後答案不受影響。",
         "handling": "不用寫入電郵。"
       },
-      "authoredBlockSha256": "0a48546dc9d12f5177fbcf3390b9526667b19f7191c655331e883aeb41c9132d"
+      "authoredBlockSha256": "0a48546dc9d12f5177fbcf3390b9526667b19f7191c655331e883aeb41c9132d",
+      "displayOrder": 94
     },
     {
       "id": "data-analysis-p05-the-next-meeting-date-was-decided-as-6th-may",
@@ -793,7 +813,8 @@
         "rationale": "把 5 月 6 日寫給 Queenie 會混淆兩個日期。刪去下次會議日期後，電郵的正式限期仍由 30 April 完整支持。",
         "handling": "不用寫入電郵；只提醒 Queenie 4 月 30 日交稿。"
       },
-      "authoredBlockSha256": "a25f35e129acc43f76f5857346813b5ee98beb5389b6535be52955576316284c"
+      "authoredBlockSha256": "a25f35e129acc43f76f5857346813b5ee98beb5389b6535be52955576316284c",
+      "displayOrder": 95
     },
     {
       "id": "data-analysis-p05-to-give-the-team-time-to-read-through-any-submitted-articles",
@@ -830,7 +851,8 @@
         "rationale": "刪去後，截止日期和所有修訂要求仍然成立。Task 9 篇幅有限，無須向作者解釋內部排期理由。",
         "handling": "不用寫入電郵。"
       },
-      "authoredBlockSha256": "50627b11e1fe9cf3a4c3febed7835c9e05ff2f6b190d9deb4838f65826f0afe4"
+      "authoredBlockSha256": "50627b11e1fe9cf3a4c3febed7835c9e05ff2f6b190d9deb4838f65826f0afe4",
+      "displayOrder": 96
     },
     {
       "id": "data-analysis-p05-a-o-b",
@@ -867,7 +889,8 @@
         "rationale": "縮寫本身沒有內容；下一句才提供確切字數。刪去縮寫不會失去要求。",
         "handling": "不用寫入電郵；繼續讀下一句。"
       },
-      "authoredBlockSha256": "9563651a5017cd65ad482bd95fb94e0f69000a8ddaf541b6bb09f22064e1fda0"
+      "authoredBlockSha256": "9563651a5017cd65ad482bd95fb94e0f69000a8ddaf541b6bb09f22064e1fda0",
+      "displayOrder": 97
     },
     {
       "id": "data-analysis-p05-vs-reported-that-the-word-limit-for-articles-in-the-next-issue-would",
@@ -876,8 +899,8 @@
       "sourcePhrase": "VS reported that the word limit for articles in the next issue would be 900 words.",
       "sourceRoot": "#page-5 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "",
-      "routeLabel": "",
+      "routeTarget": "[data-step-id=\"data-analysis-p07-what-s-the-word-limit-for-this-issue\"]",
+      "routeLabel": "回看第 7 頁：本期字數上限問題",
       "legacyIds": [],
       "task": "B",
       "evidenceType": 2,
@@ -904,7 +927,8 @@
         "rationale": "如果刪去 900 字上限，電郵只能說文章太長，卻不能讓 Queenie 知道要縮至多少。其他資料沒有同一正式數字，因此必須保留。",
         "handling": "可寫：*Please shorten the article from 1,200 words to no more than 900 words.*"
       },
-      "authoredBlockSha256": "b08126362b2c683b048855303d5bfc223776a572c6b54411613780a3043ecf94"
+      "authoredBlockSha256": "b08126362b2c683b048855303d5bfc223776a572c6b54411613780a3043ecf94",
+      "displayOrder": 98
     },
     {
       "id": "data-analysis-p05-all-writers-would-be-informed-by-email",
@@ -941,7 +965,8 @@
         "rationale": "Queenie 正在閱讀這封電郵，無須再被告知「你會收到電郵」。刪去後，900 字上限仍然完整。",
         "handling": "不用寫入電郵。"
       },
-      "authoredBlockSha256": "2b6b7374341e6882bed121fbc979351a6036d6fc39c3aa6dd0ff71fad4bd127b"
+      "authoredBlockSha256": "2b6b7374341e6882bed121fbc979351a6036d6fc39c3aa6dd0ff71fad4bd127b",
+      "displayOrder": 99
     },
     {
       "id": "data-analysis-p06-2013-writers-guidelines-for-publication-memo",
@@ -978,7 +1003,8 @@
         "rationale": "文件標題不提供任何具體行動，但它證明下文屬正式規則。答案只需保留適用要求，無須介紹備忘錄名稱。",
         "handling": "不用寫入電郵；按下列規則核對 Queenie 的稿件。"
       },
-      "authoredBlockSha256": "d522fa3be0ee3adafb8c561f66c63e7674f57022c3294b0bbe8359b46a2d480d"
+      "authoredBlockSha256": "d522fa3be0ee3adafb8c561f66c63e7674f57022c3294b0bbe8359b46a2d480d",
+      "displayOrder": 100
     },
     {
       "id": "data-analysis-p06-visual-memo-fields-to-from-date-subject-and-eight-numbered-rules",
@@ -1015,7 +1041,8 @@
         "rationale": "收發人和日期只確定規則來源及適用時間，沒有增加圖片、標題或字數要求。電郵無須向 Queenie 重述備忘錄欄位。",
         "handling": "不用寫入 Task 9；直接使用適用規則。"
       },
-      "authoredBlockSha256": "976df3d9753a332497f3c40b7524c43fd952d924671283447f5f6f2a3e259489"
+      "authoredBlockSha256": "976df3d9753a332497f3c40b7524c43fd952d924671283447f5f6f2a3e259489",
+      "displayOrder": 101
     },
     {
       "id": "data-analysis-p06-please-note-the-new-submission-guidelines-with-effect-from-1st-february-2013",
@@ -1024,8 +1051,8 @@
       "sourcePhrase": "Please note the new submission guidelines with effect from 1st February, 2013:",
       "sourceRoot": "#page-6 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "",
-      "routeLabel": "",
+      "routeTarget": "[data-step-id=\"data-analysis-p05-ml-reminded-the-editorial-team-to-follow-the-new-2013-guidelines-for-publication\"]",
+      "routeLabel": "回看第 5 頁：必須依從新的 2013 投稿指引",
       "legacyIds": [],
       "task": null,
       "evidenceType": 5,
@@ -1052,7 +1079,8 @@
         "rationale": "生效日期只控制規則適用性，無須佔用 120 字電郵。刪去日期後仍可列出要求，但不能自行聲稱規則屬日後安排。",
         "handling": "不用提及 2 月 1 日；直接以現行要求通知 Queenie。"
       },
-      "authoredBlockSha256": "c2a74f5c9464c77fd23b632914fc1a31693a4416c8cf823ee47473bd0e224c4d"
+      "authoredBlockSha256": "c2a74f5c9464c77fd23b632914fc1a31693a4416c8cf823ee47473bd0e224c4d",
+      "displayOrder": 102
     },
     {
       "id": "data-analysis-p06-all-articles-must-be-submitted-on-time",
@@ -1089,7 +1117,8 @@
         "rationale": "規則本身沒有日期；會議紀錄有日期但沒有解釋準時的重要性。兩項資料合併後可形成清楚提醒。答案無須把「on time」和日期分成兩句。",
         "handling": "和正式日期合併：*Please return the revised article by 30 April.*"
       },
-      "authoredBlockSha256": "c7010e818d08b85629d4d0b9a440eeac72dc747971ec73c466e71da929ffc8b5"
+      "authoredBlockSha256": "c7010e818d08b85629d4d0b9a440eeac72dc747971ec73c466e71da929ffc8b5",
+      "displayOrder": 103
     },
     {
       "id": "data-analysis-p06-to-allow-the-editorial-team-time-to-read-and-suggest-any-revisions",
@@ -1126,7 +1155,8 @@
         "rationale": "Task 9 篇幅約 120 字，日期和遲交後果比內部審稿流程更重要。刪去理由後，Queenie 仍清楚知道要何時交稿。",
         "handling": "不用寫入電郵。"
       },
-      "authoredBlockSha256": "91c7a20b5c49196ff8ce22f4c5c77a1f085202fa734ed5a47ac590352df1702e"
+      "authoredBlockSha256": "91c7a20b5c49196ff8ce22f4c5c77a1f085202fa734ed5a47ac590352df1702e",
+      "displayOrder": 104
     },
     {
       "id": "data-analysis-p06-late-articles-will-not-be-considered-for-publication",
@@ -1163,7 +1193,8 @@
         "rationale": "Task 9 要提醒 Queenie 截止日期。寫出 *Please return the revised article by 30 April* 已完整交代她要採取的行動和完成時間；遲交後果不會改變日期、修改項目或提交方法。刪去後果後，收件人仍能毫無疑問地依從指示，因此短電郵只保留正式日期。",
         "handling": "用這句確認限期不可含糊，但電郵只需寫：*Please return the revised article by 30 April.*"
       },
-      "authoredBlockSha256": "362c1a0788255eff70c103d25d727d0b4227592d6df62c2f8d29c1971c92f32f"
+      "authoredBlockSha256": "362c1a0788255eff70c103d25d727d0b4227592d6df62c2f8d29c1971c92f32f",
+      "displayOrder": 105
     },
     {
       "id": "data-analysis-p06-copyright-any-materials-used-e-g-photographs-must-not-breach-copyright",
@@ -1200,7 +1231,8 @@
         "rationale": "只寫「註明來源」可能令讀者以為任何有來源標示的圖片都必然可用；只寫「不要侵犯版權」又沒有告訴她要提供甚麼資料。把版權和來源合併可形成完整、可執行的圖片要求。",
         "handling": "和下一句合併：*Please ensure that the images do not breach copyright and state their sources.*"
       },
-      "authoredBlockSha256": "7bfe96c7a33e46cbc5a76c4b120b00a6e202f9b7aa0610665dd98e8373d5b9d3"
+      "authoredBlockSha256": "7bfe96c7a33e46cbc5a76c4b120b00a6e202f9b7aa0610665dd98e8373d5b9d3",
+      "displayOrder": 106
     },
     {
       "id": "data-analysis-p06-writers-should-state-the-source-of-images",
@@ -1209,8 +1241,8 @@
       "sourcePhrase": "Writers should state the source of images.",
       "sourceRoot": "#page-6 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "",
-      "routeLabel": "",
+      "routeTarget": "[data-step-id=\"data-analysis-p07-and-source\"]",
+      "routeLabel": "回看第 7 頁：「and source」",
       "legacyIds": [
         "data-analysis-p06-image-source",
         "data-p06-copyright",
@@ -1241,7 +1273,8 @@
         "rationale": "如果刪去這句，Queenie 可能只檢查版權而沒有把來源資料交給編輯部。它有獨立行動價值，但和版權要求屬同一圖片段落，合併較精簡。",
         "handling": "可寫：*Please ensure that the images do not breach copyright and state their sources.*"
       },
-      "authoredBlockSha256": "f2c16a14fc4e06c70e7c1c040bff0c1af9ee7fdeb788647763c39ae871cabbf3"
+      "authoredBlockSha256": "f2c16a14fc4e06c70e7c1c040bff0c1af9ee7fdeb788647763c39ae871cabbf3",
+      "displayOrder": 107
     },
     {
       "id": "data-analysis-p06-images-for-articles-soft-copy",
@@ -1278,7 +1311,8 @@
         "rationale": "單獨寫 soft copy 未能說明檔案格式和質素；只寫 JPEG 也可能沒有指出要提交電子檔。三項要求合成一句最清楚。",
         "handling": "和後面格式合併：*Submit the images as high-resolution JPEG files.*"
       },
-      "authoredBlockSha256": "285a3fa7e82809624e9e239bd85511f59d1261da249edcb502d5707f790f61d7"
+      "authoredBlockSha256": "285a3fa7e82809624e9e239bd85511f59d1261da249edcb502d5707f790f61d7",
+      "displayOrder": 108
     },
     {
       "id": "data-analysis-p06-high-resolution",
@@ -1325,7 +1359,8 @@
         "rationale": "刪去這項條件會令格式要求不完整；其他資料沒有取代它。它和電子檔及 JPEG 屬同一要求，無須獨立成句。",
         "handling": "合併寫成：*Submit the images as high-resolution JPEG files.*"
       },
-      "authoredBlockSha256": "8bea34df323fbaecd001fb34e8047b812e30f580e78e272abc76e86ba21f0c89"
+      "authoredBlockSha256": "8bea34df323fbaecd001fb34e8047b812e30f580e78e272abc76e86ba21f0c89",
+      "displayOrder": 109
     },
     {
       "id": "data-analysis-p06-jpeg-file-format",
@@ -1334,8 +1369,8 @@
       "sourcePhrase": "JPEG file format",
       "sourceRoot": "#page-6 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "",
-      "routeLabel": "",
+      "routeTarget": "[data-step-id=\"data-analysis-p07-the-format\"]",
+      "routeLabel": "回看第 7 頁：「the format」",
       "legacyIds": [],
       "task": "B",
       "evidenceType": 2,
@@ -1362,7 +1397,8 @@
         "rationale": "如果刪去 JPEG，電郵只會要求高解像度電子檔，仍然缺少指定格式。它不能由圖片數量或來源要求取代。",
         "handling": "合併寫成：*Submit the images as high-resolution JPEG files.*"
       },
-      "authoredBlockSha256": "dbd96bf40d574fb660010796695f1034c0d8c0a8626ab45a66eb7d3695a120f5"
+      "authoredBlockSha256": "dbd96bf40d574fb660010796695f1034c0d8c0a8626ab45a66eb7d3695a120f5",
+      "displayOrder": 110
     },
     {
       "id": "data-analysis-p06-refer-to-the-word-limit-set-in-editorial-meetings",
@@ -1399,7 +1435,8 @@
         "rationale": "這句沒有提供實際數字，不能直接告訴 Queenie 要縮到多少字。900 字會議決定可完全取代這個查找指示。",
         "handling": "不用寫入電郵；使用第 5 頁確定的 900 字上限。"
       },
-      "authoredBlockSha256": "c735a0e7ead35721852daadf4ae03495a23f3e0878abe3c5da306956096a696b"
+      "authoredBlockSha256": "c735a0e7ead35721852daadf4ae03495a23f3e0878abe3c5da306956096a696b",
+      "displayOrder": 111
     },
     {
       "id": "data-analysis-p06-as-this-may-vary-from-issue-to-issue",
@@ -1436,7 +1473,8 @@
         "rationale": "Queenie 只需要知道這一期的 900 字上限。每期可能不同不會增加她要完成的另一項行動，刪去後指示仍完整。",
         "handling": "不用寫入電郵；直接說明本期上限是 900 字。"
       },
-      "authoredBlockSha256": "38a2c193686593e7cfe365420c0171df33f03a27cc55113ed0c1db390c0b68fc"
+      "authoredBlockSha256": "38a2c193686593e7cfe365420c0171df33f03a27cc55113ed0c1db390c0b68fc",
+      "displayOrder": 112
     },
     {
       "id": "data-analysis-p06-titles-must-not-be-more-than-80-characters-long",
@@ -1445,8 +1483,8 @@
       "sourcePhrase": "Titles must not be more than 80 characters long.",
       "sourceRoot": "#page-6 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "",
-      "routeLabel": "",
+      "routeTarget": "[data-step-id=\"data-analysis-p07-remember-there-s-a-limit-on-number-of-characters\"]",
+      "routeLabel": "回看第 7 頁：標題字元限制提示",
       "legacyIds": [],
       "task": "B",
       "evidenceType": 2,
@@ -1473,7 +1511,8 @@
         "rationale": "只寫「加標題」沒有長度要求；只寫 80 個字符又沒有指出現時沒有標題。兩項資料合併後才形成完整修改指示。",
         "handling": "可寫：*Please add a title of no more than 80 characters.*"
       },
-      "authoredBlockSha256": "57f8d345d632632b99e7982b5f1dcfc15988850060da35087188b42f62493616"
+      "authoredBlockSha256": "57f8d345d632632b99e7982b5f1dcfc15988850060da35087188b42f62493616",
+      "displayOrder": 113
     },
     {
       "id": "data-analysis-p06-style-of-article-to-be-decided-by-the-writer-unless-otherwise-indicated-by",
@@ -1515,7 +1554,8 @@
         "rationale": "刪去後，所有已發現的圖片、標題、字數、拼寫和準確性問題仍完整。把它寫入電郵會增加一項沒有需要處理的內容。",
         "handling": "不用寫入 Task 9。"
       },
-      "authoredBlockSha256": "36eaf0e3ba0154f8e23e4290b81e04bb6bc9f617eff8f5768ebd1334ad84636b"
+      "authoredBlockSha256": "36eaf0e3ba0154f8e23e4290b81e04bb6bc9f617eff8f5768ebd1334ad84636b",
+      "displayOrder": 114
     },
     {
       "id": "data-analysis-p06-asia-life-magazine-retains-the-rights-to-any-articles-published",
@@ -1556,7 +1596,8 @@
         "rationale": "Task 9 要處理審稿表列出的實際修改。刪去一般權利條款後，答案不失任何必要內容；加入只會擠壓篇幅。",
         "handling": "不用寫入電郵。"
       },
-      "authoredBlockSha256": "7a8210e5fee525eedcb8c03906241f85b4a5798c203560acea0c764735997172"
+      "authoredBlockSha256": "7a8210e5fee525eedcb8c03906241f85b4a5798c203560acea0c764735997172",
+      "displayOrder": 115
     },
     {
       "id": "data-analysis-p06-once-an-article-is-accepted-for-publication-payment-will-be-made",
@@ -1593,7 +1634,8 @@
         "rationale": "刪去付款條件後，Queenie 仍清楚知道要改甚麼和何時交稿。Task 9 沒有要求交代稿酬。",
         "handling": "不用寫入電郵。"
       },
-      "authoredBlockSha256": "77e17b2e3eb53f320edd7afa9ea2f7776e1a72ea2606b17eb1fca6b1be1d5855"
+      "authoredBlockSha256": "77e17b2e3eb53f320edd7afa9ea2f7776e1a72ea2606b17eb1fca6b1be1d5855",
+      "displayOrder": 116
     },
     {
       "id": "data-analysis-p07-notes-from-the-editorial-team-on-queenie-lau-s-article",
@@ -1630,7 +1672,8 @@
         "rationale": "標題只說明文件用途，沒有提供任何具體修改。刪去標題後，下面的圖片、標題、字數、拼寫和準確性問題仍可逐項處理。",
         "handling": "不用在電郵介紹這份審稿表；直接告訴 Queenie 要修改甚麼。"
       },
-      "authoredBlockSha256": "0a6b6eafe61c94d874b6e18b7b222c81e6b8acee5d1dc3fbe199c02fb534b519"
+      "authoredBlockSha256": "0a6b6eafe61c94d874b6e18b7b222c81e6b8acee5d1dc3fbe199c02fb534b519",
+      "displayOrder": 55
     },
     {
       "id": "data-analysis-p07-editorial-team-submitted-article-comments",
@@ -1667,7 +1710,8 @@
         "rationale": "表格用途不會增加 Queenie 要完成的行動。具體評語已在各欄列明，答案直接處理那些內容即可。",
         "handling": "不用寫入 Task 9。"
       },
-      "authoredBlockSha256": "a51e088ea7962c6520a834b44583ff1e334063cf2b0f83f989a6b23cd99b7040"
+      "authoredBlockSha256": "a51e088ea7962c6520a834b44583ff1e334063cf2b0f83f989a6b23cd99b7040",
+      "displayOrder": 56
     },
     {
       "id": "data-analysis-p07-visual-issue-vol-12-june-2013-submission-reviewed-on-5th-april-2013",
@@ -1712,7 +1756,8 @@
         "rationale": "Task 9 要告知修改內容和交回限期；期數及審稿日期只協助核對時間，沒有新增另一項要求。",
         "handling": "不用寫入電郵；限期直接採用第 5 頁的 30 April。"
       },
-      "authoredBlockSha256": "ee23978fb2e18e1697ae4a15a088b4115ee5fbd04a9ba33f019a54dbfbae9d52"
+      "authoredBlockSha256": "ee23978fb2e18e1697ae4a15a088b4115ee5fbd04a9ba33f019a54dbfbae9d52",
+      "displayOrder": 57
     },
     {
       "id": "data-analysis-p07-visual-writer-queenie-lau-topic-plastic-surgery-holidays-thailand",
@@ -1749,7 +1794,8 @@
         "rationale": "稿件主題無須在短電郵重述一次；它主要防止考生把其他頁的文化旅遊資料錯放進 Task 9。",
         "handling": "用適合熟悉作者的專業電郵語氣，例如以 *Dear Queenie* 開首。"
       },
-      "authoredBlockSha256": "dbb6ddce493ff16bd7f15ae670294a0a36a4f879f0021fe1a3f97a91a3d8ac33"
+      "authoredBlockSha256": "dbb6ddce493ff16bd7f15ae670294a0a36a4f879f0021fe1a3f97a91a3d8ac33",
+      "displayOrder": 58
     },
     {
       "id": "data-analysis-p07-visual-form-labels-images-title-no-of-words-comment-if-any-publish-reviewer",
@@ -1786,7 +1832,8 @@
         "rationale": "欄目名稱只負責分類；真正要寫給 Queenie 的內容在各欄評語、正式指引和會議紀錄中。只寫 `Images` 或 `Title` 不能構成修改指示。",
         "handling": "不用照抄欄目名稱；把各欄的實際要求整理成清楚的電郵內容。"
       },
-      "authoredBlockSha256": "5448cca1f9b158353b5646f0c80fa2f7828c473f6a127ee64911ad451881ce3b"
+      "authoredBlockSha256": "5448cca1f9b158353b5646f0c80fa2f7828c473f6a127ee64911ad451881ce3b",
+      "displayOrder": 59
     },
     {
       "id": "data-analysis-p07-reviewer-james-lee",
@@ -1823,7 +1870,8 @@
         "rationale": "Task 9 的寫作身分是助理編輯，題目沒有要求交代誰審稿。刪去姓名後，所有修改要求及其依據保持完整。",
         "handling": "不用在電郵提及 James Lee。"
       },
-      "authoredBlockSha256": "2744b10a3b42a9817094ec3a1e1213e900b749221ef2422486f64ab4c496e745"
+      "authoredBlockSha256": "2744b10a3b42a9817094ec3a1e1213e900b749221ef2422486f64ab4c496e745",
+      "displayOrder": 60
     },
     {
       "id": "data-analysis-p07-remind-her-about-letting-us-have-images",
@@ -1860,7 +1908,8 @@
         "rationale": "單靠這句只知道要交圖片，收件人仍不知道數量、格式和使用條件。把各頁資料合併後，Queenie 才能一次過完成整項要求；15–20 是她要提交的數量，五張是編輯部其後選用的數量，兩者不可互換。",
         "handling": "可寫：*Please send 15–20 high-resolution JPEG images electronically, state their sources and ensure that copyright is not breached; the editorial team will select five.*"
       },
-      "authoredBlockSha256": "89eda1bd3d8a06ce7abc3314e9047cb914f9c4067b331df4b0a03ae84c3c8f34"
+      "authoredBlockSha256": "89eda1bd3d8a06ce7abc3314e9047cb914f9c4067b331df4b0a03ae84c3c8f34",
+      "displayOrder": 61
     },
     {
       "id": "data-analysis-p07-how-many-we-need",
@@ -1869,8 +1918,8 @@
       "sourcePhrase": "how many we need",
       "sourceRoot": "#page-7 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "#doc-2013-editorial-minutes",
-      "routeLabel": "第 5 頁：每篇提交 15–20 張圖片，編輯選用 5 張",
+      "routeTarget": "",
+      "routeLabel": "",
       "legacyIds": [],
       "task": null,
       "evidenceType": 5,
@@ -1897,7 +1946,8 @@
         "rationale": "“how many” 是查找指令，不能原樣寫給 Queenie。答案要把問題換成已核對的數字，否則修改要求仍未完成。",
         "handling": "不寫 “how many”；直接寫 *three images*。"
       },
-      "authoredBlockSha256": "ef00eedf7145c6fe2d6066dc9811a7ca871d9e6fed83a9f5a1010fe689536cfd"
+      "authoredBlockSha256": "ef00eedf7145c6fe2d6066dc9811a7ca871d9e6fed83a9f5a1010fe689536cfd",
+      "displayOrder": 62
     },
     {
       "id": "data-analysis-p07-the-format",
@@ -1906,8 +1956,8 @@
       "sourcePhrase": "the format",
       "sourceRoot": "#page-7 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "#doc-2013-writers-guidelines",
-      "routeLabel": "第 6 頁：高解像度 JPEG 電子檔",
+      "routeTarget": "",
+      "routeLabel": "",
       "legacyIds": [],
       "task": null,
       "evidenceType": 5,
@@ -1934,7 +1984,8 @@
         "rationale": "“the format” 沒有告訴 Queenie實際要交甚麼。只有把提示換成高解像度 JPEG 電子檔，讀者才可依從。",
         "handling": "寫成 *high-resolution JPEG images*，不用保留查找提示。"
       },
-      "authoredBlockSha256": "f28bbe5d6051c3efa9d209b98472bb7256fdeda64bff059e2fc15bd59c1d5874"
+      "authoredBlockSha256": "f28bbe5d6051c3efa9d209b98472bb7256fdeda64bff059e2fc15bd59c1d5874",
+      "displayOrder": 63
     },
     {
       "id": "data-analysis-p07-and-source",
@@ -1943,8 +1994,8 @@
       "sourcePhrase": "and source.",
       "sourceRoot": "#page-7 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "#doc-2013-writers-guidelines",
-      "routeLabel": "第 6 頁：註明圖片來源",
+      "routeTarget": "",
+      "routeLabel": "",
       "legacyIds": [],
       "task": "B",
       "evidenceType": 2,
@@ -1971,7 +2022,8 @@
         "rationale": "圖片數量與檔案格式都不能取代來源資料。省略它會令圖片要求欠缺版權核對所需的一部分；合併寫入可避免零散列點。",
         "handling": "可接在圖片句末：*...and state the source of each image.*"
       },
-      "authoredBlockSha256": "a9e8dbafb4e08aa95f099753cbb872766f92a381e1fd73ed496dbe5205de2e66"
+      "authoredBlockSha256": "a9e8dbafb4e08aa95f099753cbb872766f92a381e1fd73ed496dbe5205de2e66",
+      "displayOrder": 64
     },
     {
       "id": "data-analysis-p07-title-is-missing",
@@ -2012,7 +2064,8 @@
         "rationale": "只說字數上限無法讓 Queenie 知道要新增標題；只說缺少標題又欠缺長度限制。兩句合併才可形成完整行動。",
         "handling": "可寫：*Please add a title of no more than 80 characters.*"
       },
-      "authoredBlockSha256": "31007993f37495072dc7ee2d62a043ea111636fe1d5ade4b4d6bb5fea313b7c1"
+      "authoredBlockSha256": "31007993f37495072dc7ee2d62a043ea111636fe1d5ade4b4d6bb5fea313b7c1",
+      "displayOrder": 65
     },
     {
       "id": "data-analysis-p07-remember-there-s-a-limit-on-number-of-characters",
@@ -2021,8 +2074,8 @@
       "sourcePhrase": "Remember there's a limit on number of characters.",
       "sourceRoot": "#page-7 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "#doc-2013-writers-guidelines",
-      "routeLabel": "第 6 頁：標題不超過 80 個字元",
+      "routeTarget": "",
+      "routeLabel": "",
       "legacyIds": [],
       "task": null,
       "evidenceType": 5,
@@ -2049,7 +2102,8 @@
         "rationale": "原句只提醒「有限制」，仍未給 Queenie 可執行的數字。答案必須把提示換成確切上限。",
         "handling": "不寫這句提示；直接寫 *no more than 80 characters*。"
       },
-      "authoredBlockSha256": "398e7c1a976c984fee2d9274fbcbf1d6434c5563849ec86618016b57037ef863"
+      "authoredBlockSha256": "398e7c1a976c984fee2d9274fbcbf1d6434c5563849ec86618016b57037ef863",
+      "displayOrder": 66
     },
     {
       "id": "data-analysis-p07-visual-no-of-words-1200",
@@ -2092,7 +2146,8 @@
         "rationale": "只寫 1,200 字沒有說明問題；只寫 900 字上限又未指出需刪多少。把現有字數和上限比較，才可給出明確修訂幅度。",
         "handling": "可寫：*Please cut the article from 1,200 to no more than 900 words.*"
       },
-      "authoredBlockSha256": "d289bef3abab818b37fe7d3a32155ef72ebbf1131f456d537b035ba266324d3e"
+      "authoredBlockSha256": "d289bef3abab818b37fe7d3a32155ef72ebbf1131f456d537b035ba266324d3e",
+      "displayOrder": 67
     },
     {
       "id": "data-analysis-p07-what-s-the-word-limit-for-this-issue",
@@ -2101,8 +2156,8 @@
       "sourcePhrase": "what's the word limit for this issue?",
       "sourceRoot": "#page-7 .recreated-page",
       "focusSelector": "",
-      "routeTarget": "#doc-2013-editorial-minutes",
-      "routeLabel": "第 5 頁：本期文章上限 900 字",
+      "routeTarget": "",
+      "routeLabel": "",
       "legacyIds": [],
       "task": null,
       "evidenceType": 5,
@@ -2129,7 +2184,8 @@
         "rationale": "問句本身沒有答案，不能轉寄給 Queenie。考生需要完成查核，再把 900 字寫成確定要求。",
         "handling": "不保留問句；直接告訴她把文章縮至 900 字或以下。"
       },
-      "authoredBlockSha256": "80dd2d22133fa23dc9f464d5a9ae0bafdf5686b1d86563c0e57c57cd29d80898"
+      "authoredBlockSha256": "80dd2d22133fa23dc9f464d5a9ae0bafdf5686b1d86563c0e57c57cd29d80898",
+      "displayOrder": 68
     },
     {
       "id": "data-analysis-p07-please-check-and-then-tell-her",
@@ -2166,7 +2222,8 @@
         "rationale": "這是給助理編輯的內部指示。Queenie 只需要最終結果 900 字；寫出「我先查過」不會增加她要完成的行動。",
         "handling": "不用交代查核過程；直接寫確定字數。"
       },
-      "authoredBlockSha256": "32a4a78f2b8cde961769365226b88717c746f0654e809a3e689b32b2c8310221"
+      "authoredBlockSha256": "32a4a78f2b8cde961769365226b88717c746f0654e809a3e689b32b2c8310221",
+      "displayOrder": 69
     },
     {
       "id": "data-analysis-p07-visual-publish-yes-with-changes-is-checked",
@@ -2206,7 +2263,8 @@
         "rationale": "若完全省略結果，電郵會像一般修改清單，Queenie 不知道稿件目前的出版狀態。其他欄位只列問題，不能取代這個決定。",
         "handling": "可在開首寫：*We would be pleased to publish your article once the following changes have been made.*"
       },
-      "authoredBlockSha256": "64737f33a0e4070a22f6fa0b17dfad15cc4d12dd5d3efe79b7bce14736944de5"
+      "authoredBlockSha256": "64737f33a0e4070a22f6fa0b17dfad15cc4d12dd5d3efe79b7bce14736944de5",
+      "displayOrder": 70
     },
     {
       "id": "data-analysis-p07-queenie-needs-contacting-about-the-above",
@@ -2243,7 +2301,8 @@
         "rationale": "題目本身已要求寫電郵，無須在電郵中說「我要聯絡你」。答案要保留具體事項，省去內部交辦語句。",
         "handling": "不寫入；把上方各項意見改寫成直接要求。"
       },
-      "authoredBlockSha256": "ce6b59b452ca3d558bbe57af67a5dbcd6b24700a9fd21d84668f10773ab72c5e"
+      "authoredBlockSha256": "ce6b59b452ca3d558bbe57af67a5dbcd6b24700a9fd21d84668f10773ab72c5e",
+      "displayOrder": 71
     },
     {
       "id": "data-analysis-p07-also-the-spelling-of-thai-place-names-she-needs-to-check-these-carefully",
@@ -2283,7 +2342,8 @@
         "rationale": "若刪去，Queenie 即使完成版面和篇幅修改，文章仍可能刊出錯誤地名。審稿表沒有提供正確拼法，所以電郵要要求她親自查核，不能自行更正。",
         "handling": "可寫：*Please check the spelling of all Thai place names carefully.*"
       },
-      "authoredBlockSha256": "542f14a4fbda942b1805f0d5adb86272c7e83bf27ab716bd1ea15b2d1dad40ce"
+      "authoredBlockSha256": "542f14a4fbda942b1805f0d5adb86272c7e83bf27ab716bd1ea15b2d1dad40ce",
+      "displayOrder": 72
     },
     {
       "id": "data-analysis-p07-and-ask-her-if-all-the-details-in-the-article-are-accurate",
@@ -2323,7 +2383,8 @@
         "rationale": "刪去後，電郵只會要求檢查地名，文章內的醫療、地點或旅遊細節仍可能未經核實。這項要求有獨立出版風險，因此必須保留。",
         "handling": "可寫：*Please also confirm that all details in the article are accurate.*"
       },
-      "authoredBlockSha256": "6b1104716a8206ee8c7e508db984c786f486507ae954c11eaf00684767098a2a"
+      "authoredBlockSha256": "6b1104716a8206ee8c7e508db984c786f486507ae954c11eaf00684767098a2a",
+      "displayOrder": 73
     },
     {
       "id": "data-analysis-p07-follow-this-up-with-her-directly",
@@ -2364,7 +2425,8 @@
         "rationale": "電郵本身已實現「直接跟進」，再把這句寫出來只會描述正在進行的動作，沒有新增修改要求。",
         "handling": "不用寫入；用第二人稱清楚提出每項修改。"
       },
-      "authoredBlockSha256": "a278cfd717355e810cb61cc3291811b7c6ba15dfa2fc57a9ae325ee835ad7f3f"
+      "authoredBlockSha256": "a278cfd717355e810cb61cc3291811b7c6ba15dfa2fc57a9ae325ee835ad7f3f",
+      "displayOrder": 74
     },
     {
       "id": "data-analysis-p07-2013-dse-eng-lang-3-b2-df-7-66",
@@ -2401,7 +2463,8 @@
         "rationale": "試卷編號不屬雜誌稿件的修改要求，刪去後 Task 9 的內容完全不變。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "77844fc363482527d463a6bb5e7a9007afe8445009922f8c240d4e9881252f80"
+      "authoredBlockSha256": "77844fc363482527d463a6bb5e7a9007afe8445009922f8c240d4e9881252f80",
+      "displayOrder": 75
     },
     {
       "id": "data-analysis-p08-transcript-excerpt-of-tv-travel-show-see-the-world",
@@ -2438,7 +2501,8 @@
         "rationale": "節目名稱沒有提供任何正面影響。刪去後，Yusuf 和 Jessica 的行動及其結果仍可完整使用。",
         "handling": "不用介紹節目名稱；直接寫遊客如何幫助村民分享資料和保存文化。"
       },
-      "authoredBlockSha256": "f5472a806f2f7a3a83a7f1187d1fa5f8d2447a3fdca3e201c81ad2952abc7ad2"
+      "authoredBlockSha256": "f5472a806f2f7a3a83a7f1187d1fa5f8d2447a3fdca3e201c81ad2952abc7ad2",
+      "displayOrder": 130
     },
     {
       "id": "data-analysis-p08-ceci-yip-video-clip-extract-1",
@@ -2475,7 +2539,8 @@
         "rationale": "片段編號不會改變任何人物、地點、行動或結果，刪去後 Task 10 論證保持完整。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "3efebccd1bb5791a079815f42fc5eeffea004c4b48b6a4a15b33e028ac65f9de"
+      "authoredBlockSha256": "3efebccd1bb5791a079815f42fc5eeffea004c4b48b6a4a15b33e028ac65f9de",
+      "displayOrder": 131
     },
     {
       "id": "data-analysis-p08-we-ve-all-heard-of-student-gap-years-where-students-take-a-year",
@@ -2518,7 +2583,8 @@
         "rationale": "Task 10 必須聚焦當地人。學生放假和旅行描述旅客的安排；刪去後，Sauri 的網頁和故事出版例子仍能直接證明正面影響。",
         "handling": "不用在社論解釋 gap year。"
       },
-      "authoredBlockSha256": "d889cc5d9b052319c83155d93cb49bad491ff37e9a259150700dcd5761a84994"
+      "authoredBlockSha256": "d889cc5d9b052319c83155d93cb49bad491ff37e9a259150700dcd5761a84994",
+      "displayOrder": 132
     },
     {
       "id": "data-analysis-p08-some-go-to-places-like-south-america-and-live-with-the-natives-even",
@@ -2555,7 +2621,8 @@
         "rationale": "居住地點和一年時間只描述旅遊模式。Task 10 的有限篇幅應保留能證明收入、公共服務、知識交流和文化保存的內容。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "e14424b0c64e123c318e6a1026632dfcb9435eba5eda90a9cc6cd80a1509dd36"
+      "authoredBlockSha256": "e14424b0c64e123c318e6a1026632dfcb9435eba5eda90a9cc6cd80a1509dd36",
+      "displayOrder": 133
     },
     {
       "id": "data-analysis-p08-but-did-you-know-that",
@@ -2592,7 +2659,8 @@
         "rationale": "刪去這個開場後，下一個子句仍完整交代更多人到非洲與原住民族同住數星期。它只負責轉換話題，沒有增加可寫入社論的內容。",
         "handling": "不用保留節目主持人的反問式開場；直接判斷下一項資料是否符合 Task 10。"
       },
-      "authoredBlockSha256": "846091637b5a2d8d2ee7d810e3b3a5b4d092975ca5f5c7bff4d37dc3615a303b"
+      "authoredBlockSha256": "846091637b5a2d8d2ee7d810e3b3a5b4d092975ca5f5c7bff4d37dc3615a303b",
+      "displayOrder": 134
     },
     {
       "id": "data-analysis-p08-there-are-more-people-going-to-live-with-native-tribes-in-countries-in",
@@ -2629,7 +2697,8 @@
         "rationale": "「人數增加」和「數星期」都不能證明當地人受益。後文的具體合作成果才可支持 Task 10，刪去趨勢資料不影響論證。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "3915a3d71a4765d597f82f188251a3d6072bf990e91562e44b71ae4f98aeebe2"
+      "authoredBlockSha256": "3915a3d71a4765d597f82f188251a3d6072bf990e91562e44b71ae4f98aeebe2",
+      "displayOrder": 135
     },
     {
       "id": "data-analysis-p08-welcome-to-a-really-new-kind-of-culture-tourism",
@@ -2666,7 +2735,8 @@
         "rationale": "社論不需要先定義這種旅遊，因為題目要求突出正面影響。刪去後，兩個 Sauri 例子仍完整而更具說服力。",
         "handling": "不用照抄這句宣傳式介紹。"
       },
-      "authoredBlockSha256": "178944c75ff76d901a6b1c09e824a0992750cfd82b681a651f9a6062e6af1660"
+      "authoredBlockSha256": "178944c75ff76d901a6b1c09e824a0992750cfd82b681a651f9a6062e6af1660",
+      "displayOrder": 136
     },
     {
       "id": "data-analysis-p08-i-m-in-kenya-and-i-m-going-to-a-small-village-called",
@@ -2706,7 +2776,8 @@
         "rationale": "單獨寫地點沒有論證價值；完全刪去又會令例子變成沒有出處的泛泛說法。把 Sauri 和具體成果合併最精簡。",
         "handling": "可在例子開首寫：*In Sauri, Kenya, visitors have shared useful skills with villagers.*"
       },
-      "authoredBlockSha256": "a7a2a4fb4425b64fd73ed8ff86b75498203f298e250d8ffcfe01b3e8664191df"
+      "authoredBlockSha256": "a7a2a4fb4425b64fd73ed8ff86b75498203f298e250d8ffcfe01b3e8664191df",
+      "displayOrder": 137
     },
     {
       "id": "data-analysis-p08-to-find-out-what-the-impact-might-be-on-local-people",
@@ -2743,7 +2814,8 @@
         "rationale": "這是一個調查目的，沒有提供答案。社論要寫調查所得的網頁和文化保存成果，不需交代主持人的採訪計劃。",
         "handling": "不用寫入社論；用它篩選後文的實質結果。"
       },
-      "authoredBlockSha256": "a091dfd36db4b8dfebebeddb09b7da66fc8d053275fd5dcaf2c65a03c470389e"
+      "authoredBlockSha256": "a091dfd36db4b8dfebebeddb09b7da66fc8d053275fd5dcaf2c65a03c470389e",
+      "displayOrder": 138
     },
     {
       "id": "data-analysis-p08-ceci-yip-video-clip-extract-2",
@@ -2780,7 +2852,8 @@
         "rationale": "片段編號沒有提供 Task 10 論點，刪去後人物對話和例子仍完整。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "04306d40d1dbd3ae3fa44725ae54346bdea5a1d42ad232153243bbe4aa27917b"
+      "authoredBlockSha256": "04306d40d1dbd3ae3fa44725ae54346bdea5a1d42ad232153243bbe4aa27917b",
+      "displayOrder": 139
     },
     {
       "id": "data-analysis-p08-repeated-speaker-labels-kemi-and-ceci",
@@ -2817,7 +2890,8 @@
         "rationale": "說話者身分會影響資料應否當作當地人的經驗，但姓名標籤本身沒有增加任何旅遊影響。相同功能的重複標籤合併記錄即可，無須逐次另列。",
         "handling": "不用把 `Kemi:` 或 `Ceci:` 寫進社論；使用其後已確認的行動和結果。"
       },
-      "authoredBlockSha256": "6e7d0d9643a60b187a99674560a19fd0aa389f2b0895deee05304386e82327cd"
+      "authoredBlockSha256": "6e7d0d9643a60b187a99674560a19fd0aa389f2b0895deee05304386e82327cd",
+      "displayOrder": 140
     },
     {
       "id": "data-analysis-p08-i-ve-got-with-me-now-kemi-kemi",
@@ -2854,7 +2928,8 @@
         "rationale": "刪去這句後，下一個子句仍會交代 Kemi 是 Sauri 的教師，她後面的回答和例子亦保持完整。這句沒有增加另一項正面影響、原因或結果，只用來辨認對話人物。",
         "handling": "不用寫 Ceci 如何介紹 Kemi；直接使用 Kemi 隨後提供的具體例子。"
       },
-      "authoredBlockSha256": "02c9018203c49cb6269bb84644c51e8dd0a5a45b7c7a78cadf3fc379dbe52a6d"
+      "authoredBlockSha256": "02c9018203c49cb6269bb84644c51e8dd0a5a45b7c7a78cadf3fc379dbe52a6d",
+      "displayOrder": 141
     },
     {
       "id": "data-analysis-p08-you-re-a-teacher-here-in-sauri",
@@ -2891,7 +2966,8 @@
         "rationale": "即使刪去教師職銜，網頁讓外界認識村莊、故事出版讓讀者了解傳統等成果仍然成立。職銜只幫助判斷說話者身分，沒有增加另一項旅遊益處。",
         "handling": "不用寫 Kemi 的姓名或職位；保留她提供的事實。"
       },
-      "authoredBlockSha256": "e1eddb9b34f57add6e50d814b2fda40616eca51d1d9c8a4773699354d4b907cc"
+      "authoredBlockSha256": "e1eddb9b34f57add6e50d814b2fda40616eca51d1d9c8a4773699354d4b907cc",
+      "displayOrder": 142
     },
     {
       "id": "data-analysis-p08-what-do-you-think-about-the-effect-of-tourism-on-local-people",
@@ -2928,7 +3004,8 @@
         "rationale": "問句本身沒有提供影響，不能當作論據。答案要保留後面的回答和結果。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "eaefcaeba736a62d1ac05e28989a8774b155e22e40641d8e3874f26bdc0eb636"
+      "authoredBlockSha256": "eaefcaeba736a62d1ac05e28989a8774b155e22e40641d8e3874f26bdc0eb636",
+      "displayOrder": 143
     },
     {
       "id": "data-analysis-p08-i-think-generally-that-it-s-a-good-thing-i-d-say-positive",
@@ -2972,7 +3049,8 @@
         "rationale": "單寫「旅遊有好處」過於空泛；兩個具體成果可以證明這個評價。社論保留正面結論即可，無須逐字引述 Kemi 的個人語氣。",
         "handling": "把結論融入論點，例如：*Tourism can bring lasting benefits to local communities.*"
       },
-      "authoredBlockSha256": "52b7be18c3e241eb627efa5749b09d839dae91e0e8ec09bbb261c96a581a0a87"
+      "authoredBlockSha256": "52b7be18c3e241eb627efa5749b09d839dae91e0e8ec09bbb261c96a581a0a87",
+      "displayOrder": 144
     },
     {
       "id": "data-analysis-p08-really-well-that-s-encouraging-how-do-you-mean-positive",
@@ -3009,7 +3087,8 @@
         "rationale": "主持人的鼓勵和追問都不是論據；後面的例子可以完整回答問題。",
         "handling": "不用寫入社論；使用隨後的網頁和出版事例。"
       },
-      "authoredBlockSha256": "4c7da900a81fbfb83a59a9635b1c663037f4128a86e530bcf125a1bf4e1ab38e"
+      "authoredBlockSha256": "4c7da900a81fbfb83a59a9635b1c663037f4128a86e530bcf125a1bf4e1ab38e",
+      "displayOrder": 145
     },
     {
       "id": "data-analysis-p08-well-for-example",
@@ -3046,7 +3125,8 @@
         "rationale": "這個口語過渡沒有提供任何行動或結果。刪去後，後面的例子仍可直接證明旅遊帶來的好處。",
         "handling": "不用照搬口語過渡；直接寫例子的實質內容。"
       },
-      "authoredBlockSha256": "9bc71f0f073cc490f6dacbbf6d986bd31d3791df5c85f2c14be862561445f26c"
+      "authoredBlockSha256": "9bc71f0f073cc490f6dacbbf6d986bd31d3791df5c85f2c14be862561445f26c",
+      "displayOrder": 146
     },
     {
       "id": "data-analysis-p08-in-sauri-people-are-starting-to-share-ideas-with-tourists",
@@ -3087,7 +3167,8 @@
         "rationale": "只寫一般交流缺少證明；只列兩個人名又可能看不出共同意義。把總結和具體例子結合，才能說清楚旅遊如何促成雙向交流。",
         "handling": "可寫：*Visitors and villagers can exchange knowledge: in Sauri, one visitor helped create a website while another helped publish local stories.*"
       },
-      "authoredBlockSha256": "4b492e97ad0b847ae0dce4d075cc8b1dd5eed41e2b66e546733d7de3fabe10f9"
+      "authoredBlockSha256": "4b492e97ad0b847ae0dce4d075cc8b1dd5eed41e2b66e546733d7de3fabe10f9",
+      "displayOrder": 147
     },
     {
       "id": "data-analysis-p08-oh-really",
@@ -3124,7 +3205,8 @@
         "rationale": "刪去這句後，下一個問題和 Kemi 的網頁例子仍完整。主持人的即時反應不會增加任何旅遊益處。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "395c17dade232e4b33c3116aadcf657ddea03deb2bd4e272548bfdb9e960c044"
+      "authoredBlockSha256": "395c17dade232e4b33c3116aadcf657ddea03deb2bd4e272548bfdb9e960c044",
+      "displayOrder": 148
     },
     {
       "id": "data-analysis-p08-you-mean-sharing-practical-ideas",
@@ -3161,7 +3243,8 @@
         "rationale": "問句沒有確認任何實用成果。Yusuf 的行動才提供答案，因此社論不需要保留追問。",
         "handling": "不用寫入；轉用下一組已確認的事實。"
       },
-      "authoredBlockSha256": "13efa1440addebadb40b3b3ce8357d7d7df2a0861b324f40869f35f5d1ac1413"
+      "authoredBlockSha256": "13efa1440addebadb40b3b3ce8357d7d7df2a0861b324f40869f35f5d1ac1413",
+      "displayOrder": 149
     },
     {
       "id": "data-analysis-p08-yes",
@@ -3198,7 +3281,8 @@
         "rationale": "`Yes` 只確認前一條問題，真正可寫入的實用成果是遊客協助村民建立網頁。只寫這個回答不能說明交流帶來甚麼好處。",
         "handling": "不用單獨寫「Kemi 表示同意」；保留下一句的網頁行動和用途。"
       },
-      "authoredBlockSha256": "71e143f9e6c77455a9eb7b54f30246d102bf9a4d2b1b3ade45c7ad2bd54ec6e6"
+      "authoredBlockSha256": "71e143f9e6c77455a9eb7b54f30246d102bf9a4d2b1b3ade45c7ad2bd54ec6e6",
+      "displayOrder": 150
     },
     {
       "id": "data-analysis-p08-last-year-a-young-man-from-turkey-yusuf-came-to-the-village",
@@ -3235,7 +3319,8 @@
         "rationale": "真正證明旅遊帶來實用幫助的是下一句「他協助村民建立網頁」。Yusuf 的姓名、國籍和到訪年份不會改變行動、受益者或結果；刪去這三項背景後，考生仍可準確寫出一名旅客協助 Sauri 建立網頁。反過來，單憑本句只能知道有人到訪，尚未產生任何正面影響。",
         "handling": "不用寫 Yusuf 的姓名、國籍或到訪年份；把人物簡化為 *a visitor*，並保留下一句的實際行動：*A visitor helped Sauri create a village website.*"
       },
-      "authoredBlockSha256": "04c93de43d239c192c5b02993c251992fd112dc48ad446f1ccb315c306e790b9"
+      "authoredBlockSha256": "04c93de43d239c192c5b02993c251992fd112dc48ad446f1ccb315c306e790b9",
+      "displayOrder": 151
     },
     {
       "id": "data-analysis-p08-and-helped-us-create-a-village-webpage",
@@ -3276,7 +3361,8 @@
         "rationale": "刪去後只剩「交流想法」的概括，沒有具體成果。其他資料沒有提供同一項數碼建設，所以核心意思必須保留。",
         "handling": "可寫：*A Turkish visitor helped Sauri create a village website.*"
       },
-      "authoredBlockSha256": "ae44544983b7a814a86cb0308c1201a967f7a12911c1000e1158920cc3ffa67e"
+      "authoredBlockSha256": "ae44544983b7a814a86cb0308c1201a967f7a12911c1000e1158920cc3ffa67e",
+      "displayOrder": 152
     },
     {
       "id": "data-analysis-p08-so-we-have-the-sauri-village-homepage-on-the-internet",
@@ -3313,7 +3399,8 @@
         "rationale": "「helped create」已包含網頁建立的核心結果，這句主要確認平台確實存在。合併表達可保留持續成果而避免重複兩次建立網頁。",
         "handling": "和上一句合併成一個簡潔例子。"
       },
-      "authoredBlockSha256": "0552c6ed6f0849a443499a2f40621f597e19f6713afb77b5a1fc90172aeacf5c"
+      "authoredBlockSha256": "0552c6ed6f0849a443499a2f40621f597e19f6713afb77b5a1fc90172aeacf5c",
+      "displayOrder": 153
     },
     {
       "id": "data-analysis-p08-it-s-got-a-lot-of-information-about-the-village-that-visitors-can",
@@ -3350,7 +3437,8 @@
         "rationale": "只寫「有網頁」未說明好處；本句把技術成果連到資訊分享。它和建網頁屬同一例子，合併最清楚。",
         "handling": "可寫：*The site now allows the community to share information about the village with potential visitors.*"
       },
-      "authoredBlockSha256": "56d2dc3ff2b08dae7d14d23283d00769c3f1fae53fcc0eb333b025b663731d35"
+      "authoredBlockSha256": "56d2dc3ff2b08dae7d14d23283d00769c3f1fae53fcc0eb333b025b663731d35",
+      "displayOrder": 154
     },
     {
       "id": "data-analysis-p08-i-heard-that-there-was-a-writer-who-came-to-the-village",
@@ -3387,7 +3475,8 @@
         "rationale": "「聽說有作家來過」沒有說明她做了甚麼，不能獨立證明正面影響。後面的回答完整取代這個引子。",
         "handling": "不用寫主持人的傳聞；使用 Kemi 隨後確認的行動和結果。"
       },
-      "authoredBlockSha256": "be552d4755c8ecc7c4a52d26d50ce2232fae99b6966770c647b9c0d45209251a"
+      "authoredBlockSha256": "be552d4755c8ecc7c4a52d26d50ce2232fae99b6966770c647b9c0d45209251a",
+      "displayOrder": 155
     },
     {
       "id": "data-analysis-p08-yes-yes",
@@ -3424,7 +3513,8 @@
         "rationale": "確認語本身沒有說明作家做過甚麼。刪去 `Yes, yes` 後，只要保留 Kemi 隨後親自交代的行動和結果，例子仍然完整；但分析時要知道後文已由 Kemi 確認。",
         "handling": "不用把確認過程寫進社論；直接寫作家與村民合作記錄和出版故事。"
       },
-      "authoredBlockSha256": "fb6327c1be3c6b8d5832bad51f4a1737e8d3aea20656d99ebe9497716737fdea"
+      "authoredBlockSha256": "fb6327c1be3c6b8d5832bad51f4a1737e8d3aea20656d99ebe9497716737fdea",
+      "displayOrder": 156
     },
     {
       "id": "data-analysis-p08-a-very-nice-lady-called-mrs-jessica-glasser",
@@ -3461,7 +3551,8 @@
         "rationale": "省略姓名和禮貌評語後，例子的因果關係毫無損失，亦可節省社論篇幅。",
         "handling": "不用寫人名；稱為 *a visiting writer* 已足夠。"
       },
-      "authoredBlockSha256": "0f959d3c18c987fdc5daae0ccafc2188dc5ffd7c52df4c78a9c51d13344db89e"
+      "authoredBlockSha256": "0f959d3c18c987fdc5daae0ccafc2188dc5ffd7c52df4c78a9c51d13344db89e",
+      "displayOrder": 157
     },
     {
       "id": "data-analysis-p08-we-have-a-great-tradition-of-story-telling",
@@ -3498,7 +3589,8 @@
         "rationale": "單寫「有故事傳統」未能證明旅遊的作用；和記錄、出版及讓讀者了解傳統的結果合併後，文化保存的因果關係才完整。",
         "handling": "可寫：*A visiting writer helped record and publish Sauri's oral stories, preserving the community's traditions.*"
       },
-      "authoredBlockSha256": "91bc74da78c501807e12f18b7b6cfd45f0f58f541497c0f2d500292569f9981a"
+      "authoredBlockSha256": "91bc74da78c501807e12f18b7b6cfd45f0f58f541497c0f2d500292569f9981a",
+      "displayOrder": 158
     },
     {
       "id": "data-analysis-p08-and-together-with-the-local-people-mrs-glasser-wrote-down-some-of-the",
@@ -3541,7 +3633,8 @@
         "rationale": "刪去後只剩「出版故事」結果，讀者看不到訪客如何與社區合作保存內容。其他句子沒有取代這項共同記錄的行動。",
         "handling": "可寫：*A visiting writer worked with villagers to record their traditional stories.*"
       },
-      "authoredBlockSha256": "6ad95740c0d4644a5816406004c9a82798dd8fdaa7a07ce99be9ac12ac9503ed"
+      "authoredBlockSha256": "6ad95740c0d4644a5816406004c9a82798dd8fdaa7a07ce99be9ac12ac9503ed",
+      "displayOrder": 159
     },
     {
       "id": "data-analysis-p08-and-helped-us-to-get-those-published",
@@ -3578,7 +3671,8 @@
         "rationale": "只寫記錄故事未能交代如何傳給更多人；只寫出版又看不到村民和訪客的合作。兩項行動合併形成完整過程。",
         "handling": "接在上一句：*...and helped have them published.*"
       },
-      "authoredBlockSha256": "eede0ff31a26eceeb0120aa86c9ede35bff579c7a9137ea0f53e0c1f8e3fa5b9"
+      "authoredBlockSha256": "eede0ff31a26eceeb0120aa86c9ede35bff579c7a9137ea0f53e0c1f8e3fa5b9",
+      "displayOrder": 160
     },
     {
       "id": "data-analysis-p08-so-that-anybody-who-reads-the-book-learns-about-our-traditions",
@@ -3615,7 +3709,8 @@
         "rationale": "若省略結果，例子只剩出版活動，未必清楚回應當地人得到甚麼。和前面的行動合併後，Task 10 的正面影響才完整。",
         "handling": "可寫：*The resulting book preserves their stories and helps outsiders understand their traditions.*"
       },
-      "authoredBlockSha256": "336089a5374938dcb0c7f94c33d2d60bc329118b10c77bcb6114909eaf632e52"
+      "authoredBlockSha256": "336089a5374938dcb0c7f94c33d2d60bc329118b10c77bcb6114909eaf632e52",
+      "displayOrder": 161
     },
     {
       "id": "data-analysis-p08-so-it-really-does-sound-like",
@@ -3652,7 +3747,8 @@
         "rationale": "社論可以採用有證據支持的結論，但無須交代主持人說「聽起來如此」的推論過程。刪去這個開場不會刪走文化保存的意思。",
         "handling": "不用寫主持人的語氣；在有前述例子支持的情況下，可寫 *Tourism can help communities preserve and share their culture.*"
       },
-      "authoredBlockSha256": "4d1b8d2672cc57bcc82d3550614a02cce4b98dd06a4d6c145f58f7093736e916"
+      "authoredBlockSha256": "4d1b8d2672cc57bcc82d3550614a02cce4b98dd06a4d6c145f58f7093736e916",
+      "displayOrder": 162
     },
     {
       "id": "data-analysis-p08-tourism-is-helping-you-keep-your-culture-alive-in-a-real-way",
@@ -3692,7 +3788,8 @@
         "rationale": "原句是主持人根據已確認例子作出的總結。社論可保留這個結論，但不需重複口語化的 “In a real way” 或把它當成另一項獨立事實。",
         "handling": "可作段落結論：*This shows that tourism can help communities preserve and share their culture.*"
       },
-      "authoredBlockSha256": "3411743e179730fee51feac867a3a90ca1da82197e6bcc7e2b9d5bbc57be70a8"
+      "authoredBlockSha256": "3411743e179730fee51feac867a3a90ca1da82197e6bcc7e2b9d5bbc57be70a8",
+      "displayOrder": 163
     },
     {
       "id": "data-analysis-p08-2013-dse-eng-lang-3-b2-df-8-67",
@@ -3729,7 +3826,8 @@
         "rationale": "編號不屬旅遊影響，刪去後 Task 10 的論證完全不變。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "47668c461c44b5e8d8b2998e74f928ebb80d5c43ee0e005c51746a89d851561e"
+      "authoredBlockSha256": "47668c461c44b5e8d8b2998e74f928ebb80d5c43ee0e005c51746a89d851561e",
+      "displayOrder": 164
     },
     {
       "id": "data-analysis-p09-visual-web-forum-page-headed-tourism-and-local-people",
@@ -3766,7 +3864,8 @@
         "rationale": "論壇介面只提醒讀者這些內容來自網民個人發言，沒有提供另一項實際影響。社論應寫清楚工作、教育、清潔食水和語言交流的內容，無須介紹網站操作。",
         "handling": "不用提及網站名稱；把適用觀點寫成旅遊「可以」帶來的好處。"
       },
-      "authoredBlockSha256": "19c9770a2b10529e2a10b0f1e5ec4ffd7ed97832c214ea1f8fb43dc474f31074"
+      "authoredBlockSha256": "19c9770a2b10529e2a10b0f1e5ec4ffd7ed97832c214ea1f8fb43dc474f31074",
+      "displayOrder": 165
     },
     {
       "id": "data-analysis-p09-visual-eleven-post-headers-with-usernames-dates-and-times",
@@ -3803,7 +3902,8 @@
         "rationale": "Task 10 要論證旅遊的正面影響，網名和發帖時間不能支持任何好處。刪去後，每項觀點仍可按內容判斷。",
         "handling": "不用在社論列出網名、日期或時間。"
       },
-      "authoredBlockSha256": "967fcfddab4b6d0d865ee2d7bee86921c0a853c79067b36b111c62ee0041a1b1"
+      "authoredBlockSha256": "967fcfddab4b6d0d865ee2d7bee86921c0a853c79067b36b111c62ee0041a1b1",
+      "displayOrder": 166
     },
     {
       "id": "data-analysis-p09-i-ve-been-checking-out-this-immersion-holiday-stuff",
@@ -3840,7 +3940,8 @@
         "rationale": "「正在了解」沒有說明旅遊對當地人造成甚麼影響；後文可完全取代這個引子。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "effac46f3cd9cb475e7fb6c48a837345a0392c58f1d1d853a71a24ce3f935842"
+      "authoredBlockSha256": "effac46f3cd9cb475e7fb6c48a837345a0392c58f1d1d853a71a24ce3f935842",
+      "displayOrder": 167
     },
     {
       "id": "data-analysis-p09-anyone-else-heard-of-that",
@@ -3877,7 +3978,8 @@
         "rationale": "問句沒有立場、原因或結果。社論只使用後續可清楚轉述的觀點。",
         "handling": "不用寫入答案。"
       },
-      "authoredBlockSha256": "6f9840f5d0ff6e4c05cbc31e39fb7171036c6a48c20e8f27f43b08ccc6663929"
+      "authoredBlockSha256": "6f9840f5d0ff6e4c05cbc31e39fb7171036c6a48c20e8f27f43b08ccc6663929",
+      "displayOrder": 168
     },
     {
       "id": "data-analysis-p09-yeah",
@@ -3914,7 +4016,8 @@
         "rationale": "刪去這個簡短回應後，沉浸式旅遊的定義和所有正反觀點仍然完整；它沒有增加旅遊對當地人的影響。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "d285b13979d6967cf7e5252525358e41908a36e7eb5d4b72984a6819db4fd715"
+      "authoredBlockSha256": "d285b13979d6967cf7e5252525358e41908a36e7eb5d4b72984a6819db4fd715",
+      "displayOrder": 169
     },
     {
       "id": "data-analysis-p09-it-s-when-you-go-and-live-like-a-local-person",
@@ -3956,7 +4059,8 @@
         "rationale": "Task 10 沒有要求定義旅遊產品。刪去定義後，就業、公共服務、語言學習和文化保存仍能直接支持立場。",
         "handling": "不用在社論解釋這個名詞。"
       },
-      "authoredBlockSha256": "aeddf03b4ee37a80ce65c72ecd286837fe2fc922fbad043f66d17ee3982f7d8a"
+      "authoredBlockSha256": "aeddf03b4ee37a80ce65c72ecd286837fe2fc922fbad043f66d17ee3982f7d8a",
+      "displayOrder": 170
     },
     {
       "id": "data-analysis-p09-you-can-go-and-live-with-indigenous-people-in-south-america",
@@ -3993,7 +4097,8 @@
         "rationale": "單憑同住不能證明好處；Sauri 和其他帖文已提供具體成果，刪去這個概括地點不影響社論。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "6207b27b703ee74db2704aab8ab074473f32ba08b90a6fc1f771587aade47b04"
+      "authoredBlockSha256": "6207b27b703ee74db2704aab8ab074473f32ba08b90a6fc1f771587aade47b04",
+      "displayOrder": 171
     },
     {
       "id": "data-analysis-p09-stuff-like-that",
@@ -4030,7 +4135,8 @@
         "rationale": "這個片語沒有可轉述的具體內容。刪去後，南美洲同住例子和文化改變的個人看法都保持不變。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "36e0a7ecf2043b53ebe8d831905096d697dda26db6f1f057297bec66e6281ddf"
+      "authoredBlockSha256": "36e0a7ecf2043b53ebe8d831905096d697dda26db6f1f057297bec66e6281ddf",
+      "displayOrder": 172
     },
     {
       "id": "data-analysis-p09-but-doing-this-is-the-same-as-all-tourism-it-changes-the-local",
@@ -4070,7 +4176,8 @@
         "rationale": "Task 10 指定用一至兩句概括 Kevin 的反方立場，無須再加入另一個空泛負面聲音。Sauri 的具體例子也更適合用來證明旅遊可保存文化。",
         "handling": "不寫入社論；反方摘要以 Kevin 的正式來信為準。"
       },
-      "authoredBlockSha256": "7032b2cab9db0a8bc30cb17969b29fa1b0401a1f1cc9532fc8ff3bf8b965a5cd"
+      "authoredBlockSha256": "7032b2cab9db0a8bc30cb17969b29fa1b0401a1f1cc9532fc8ff3bf8b965a5cd",
+      "displayOrder": 173
     },
     {
       "id": "data-analysis-p09-i-ll-never-go-on-holiday",
@@ -4107,7 +4214,8 @@
         "rationale": "一名網民是否旅行不會證明旅遊的正面或負面影響。刪去後，她接着提出的公平問題仍可獨立理解。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "35da1a2ba324c2f498370ab54dd269c557720f4f96bae4a5709116a9f6599c59"
+      "authoredBlockSha256": "35da1a2ba324c2f498370ab54dd269c557720f4f96bae4a5709116a9f6599c59",
+      "displayOrder": 174
     },
     {
       "id": "data-analysis-p09-any-kind-of-tourism-is-really-unfair",
@@ -4147,7 +4255,8 @@
         "rationale": "Task 10 要以 Kevin Hui 的來信概括反方立場，再用具體正面效果反駁。這句既非指定反方摘要，也沒有足夠資料支持其絕對語氣。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "5a677b0f2a197aad12325614039eed6ed81de893aba6949abef2089f71603d4e"
+      "authoredBlockSha256": "5a677b0f2a197aad12325614039eed6ed81de893aba6949abef2089f71603d4e",
+      "displayOrder": 175
     },
     {
       "id": "data-analysis-p09-like-i-mean",
@@ -4184,7 +4293,8 @@
         "rationale": "這個片語沒有事實、立場或因果內容。刪去後，下一句仍然完整。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "350d66ea66c19f3a151c79639c6dc880961064a4dcdde560291b9c5e3120c978"
+      "authoredBlockSha256": "350d66ea66c19f3a151c79639c6dc880961064a4dcdde560291b9c5e3120c978",
+      "displayOrder": 176
     },
     {
       "id": "data-analysis-p09-the-indigenous-people-will-never-get-to-visit-the-tourists-countries",
@@ -4221,7 +4331,8 @@
         "rationale": "社論不能把論壇上的絕對猜測寫成事實。這句也沒有回應 Kevin 的部落隔離例子，或增加任何正面作用。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "c15284b6b4f7bc6d078cc7dc9a7bc36d65bfe98308ce42b96ef86b94fed01efb"
+      "authoredBlockSha256": "c15284b6b4f7bc6d078cc7dc9a7bc36d65bfe98308ce42b96ef86b94fed01efb",
+      "displayOrder": 177
     },
     {
       "id": "data-analysis-p09-that-must-really-affect-their-self-esteem",
@@ -4261,7 +4372,8 @@
         "rationale": "兩層未證實前提不能支撐可靠社論論據。任務亦要求突出正面影響，篇幅不應用來轉述額外猜測。",
         "handling": "不用寫入答案。"
       },
-      "authoredBlockSha256": "1a321a581778b45606a287b84be013ae46c21a2abe902d1b11e931d73d940cfe"
+      "authoredBlockSha256": "1a321a581778b45606a287b84be013ae46c21a2abe902d1b11e931d73d940cfe",
+      "displayOrder": 178
     },
     {
       "id": "data-analysis-p09-bloggal-it-is-fair",
@@ -4298,7 +4410,8 @@
         "rationale": "單寫「公平」沒有說明旅遊如何幫助當地人。後面的收入和教育例子能完整表達反駁理由，刪去這句不會失去任何實質內容。",
         "handling": "不用把論壇爭論過程寫入社論；直接使用後面的具體好處。"
       },
-      "authoredBlockSha256": "90c0e7527f7d08676a6f692b2bc06cf4a50a959c89def0054bbc1e762a457e77"
+      "authoredBlockSha256": "90c0e7527f7d08676a6f692b2bc06cf4a50a959c89def0054bbc1e762a457e77",
+      "displayOrder": 179
     },
     {
       "id": "data-analysis-p09-at-least-they-have-some-money-because-tourists-go-to-their-countries",
@@ -4339,7 +4452,8 @@
         "rationale": "單寫「有錢」過於籠統；把收入和具體用途合併，才可清楚說明當地人的生活如何改善。論壇來源只支持「可以」帶來收入，不能保證人人受益。",
         "handling": "可寫：*Tourism can provide local families with income for essentials such as their children's education.*"
       },
-      "authoredBlockSha256": "8ee8f1b10c009bcaa88a72a15ed5d0e816690eb9b8f2ecd26d8764f455abc546"
+      "authoredBlockSha256": "8ee8f1b10c009bcaa88a72a15ed5d0e816690eb9b8f2ecd26d8764f455abc546",
+      "displayOrder": 180
     },
     {
       "id": "data-analysis-p09-they-can-buy-things-they-really-need-say-like-education-for-their-kids",
@@ -4376,7 +4490,8 @@
         "rationale": "省略用途後，收入論點仍未顯示生活改善；單寫教育又欠缺資金來源。把兩句合併形成完整因果關係。",
         "handling": "和上一句合併，不需照抄論壇口語。"
       },
-      "authoredBlockSha256": "0e6274a9346917d6026149c899c5ad77be51edcc0494a97e03f16538a966eaa3"
+      "authoredBlockSha256": "0e6274a9346917d6026149c899c5ad77be51edcc0494a97e03f16538a966eaa3",
+      "displayOrder": 181
     },
     {
       "id": "data-analysis-p09-no-bloggal-s-kind-of-right",
@@ -4413,7 +4528,8 @@
         "rationale": "認同誰不會增加一項旅遊影響，也不能證明後面的傳聞。刪去後，讀者仍可直接判斷她提出的內容。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "8cf9c374f7638a4ca3a78c87cc3cd3ace2af949c7d82790284c0c92661220326"
+      "authoredBlockSha256": "8cf9c374f7638a4ca3a78c87cc3cd3ace2af949c7d82790284c0c92661220326",
+      "displayOrder": 182
     },
     {
       "id": "data-analysis-p09-some-tourists-just-laugh-at-the-local-people",
@@ -4454,7 +4570,8 @@
         "rationale": "Task 10 的反方摘要以 Kevin 為準；加入另一項未證實負面說法會分散正面論證，也不能推翻具體好處。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "3a52fe1d1e6108e827016ca42f6a1a5239da59d14eb9bf9206d7824b7b1fb1b1"
+      "authoredBlockSha256": "3a52fe1d1e6108e827016ca42f6a1a5239da59d14eb9bf9206d7824b7b1fb1b1",
+      "displayOrder": 183
     },
     {
       "id": "data-analysis-p09-i-even-heard-that-one-group-of-tourists-were-throwing-money-and-food",
@@ -4491,7 +4608,8 @@
         "rationale": "二手傳聞不能當成已證實事件。任務沒有要求羅列所有負面例子，篇幅應保留 Kevin 摘要和可支持反駁的正面證據。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "1fa4f3aeea1bdc9a2e260c6ef5e1b3da49dd22413502d9357dfe8b6ef6652837"
+      "authoredBlockSha256": "1fa4f3aeea1bdc9a2e260c6ef5e1b3da49dd22413502d9357dfe8b6ef6652837",
+      "displayOrder": 184
     },
     {
       "id": "data-analysis-p09-like-they-were-at-a-zoo",
@@ -4528,7 +4646,8 @@
         "rationale": "比喻依附於上一句未證實傳聞，也不符合專業社論需要的證據處理。刪去後不影響任何正面論點。",
         "handling": "不用照抄或引用。"
       },
-      "authoredBlockSha256": "2f4a35a62e4202c885316756eaa175b779d772329bb2b1739f5b35241a462b8c"
+      "authoredBlockSha256": "2f4a35a62e4202c885316756eaa175b779d772329bb2b1739f5b35241a462b8c",
+      "displayOrder": 185
     },
     {
       "id": "data-analysis-p09-thanks-erica8",
@@ -4565,7 +4684,8 @@
         "rationale": "刪去致謝後，後面的經濟依賴風險仍可完整理解。禮貌回應也不能支持 Task 10 的任何論點。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "8ff38595f3252410a1ca93708f1a93fa469ea76ebc79cc5889fb9f59d89d8112"
+      "authoredBlockSha256": "8ff38595f3252410a1ca93708f1a93fa469ea76ebc79cc5889fb9f59d89d8112",
+      "displayOrder": 186
     },
     {
       "id": "data-analysis-p09-but-i-want-to-say-something-about-the-money-africa-anna-i-think",
@@ -4602,7 +4722,8 @@
         "rationale": "本句仍未提出風險內容。下一句可獨立表達她的完整看法，所以轉場和稱呼無須寫入答案。",
         "handling": "不用寫入社論；如需理解討論，只需知道下一句正在反駁收入好處。"
       },
-      "authoredBlockSha256": "83cb885bc70702de129c5b01ec007424cf870f28fdf3bcb336a03216f18fa56f"
+      "authoredBlockSha256": "83cb885bc70702de129c5b01ec007424cf870f28fdf3bcb336a03216f18fa56f",
+      "displayOrder": 187
     },
     {
       "id": "data-analysis-p09-the-risk-is-that-the-local-people-will-start-to-over-depend-on",
@@ -4642,7 +4763,8 @@
         "rationale": "Task 10 只要求用 Kevin 的觀點作反方起點，無須把所有論壇風險加入。這句也不會取消工作、教育和公共服務等正面作用。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "0e2263361527c4c7c040d48e77c9e7ed8d659e260104624373f8557bf6d7ee7c"
+      "authoredBlockSha256": "0e2263361527c4c7c040d48e77c9e7ed8d659e260104624373f8557bf6d7ee7c",
+      "displayOrder": 188
     },
     {
       "id": "data-analysis-p09-that-can-t-be-a-good-thing",
@@ -4679,7 +4801,8 @@
         "rationale": "評價依附於上一句推測，不能獨立支持任何論點。刪去後，社論內容不受影響。",
         "handling": "不用寫入答案。"
       },
-      "authoredBlockSha256": "da2bc3033aebd60e9a772a4d47d0a42df26e5db65486cf3767bc4c18e09337dc"
+      "authoredBlockSha256": "da2bc3033aebd60e9a772a4d47d0a42df26e5db65486cf3767bc4c18e09337dc",
+      "displayOrder": 189
     },
     {
       "id": "data-analysis-p09-bloggal-yeah-but",
@@ -4716,7 +4839,8 @@
         "rationale": "轉場字句沒有增加工作機會的原因或結果。刪去後，就業論點仍然完整。",
         "handling": "不用保留論壇稱呼或口語轉折；直接寫就業好處。"
       },
-      "authoredBlockSha256": "21c03d4b36990b852f11273ff17175894e9de0cb075af114b97f135be50e8958"
+      "authoredBlockSha256": "21c03d4b36990b852f11273ff17175894e9de0cb075af114b97f135be50e8958",
+      "displayOrder": 190
     },
     {
       "id": "data-analysis-p09-more-tourism-more-jobs",
@@ -4757,7 +4881,8 @@
         "rationale": "刪去後，經濟段落只剩旅客消費，欠缺旅遊如何直接增加工作機會。論壇說法未提供數據，因此答案應用 “can create” 而非保證等式。",
         "handling": "可寫：*Tourism can create jobs and make it easier for local people to earn a living.*"
       },
-      "authoredBlockSha256": "1555b99fc907423c101c5d4d4f6f648a5b4b999cda81c30dccb267c4e11b20c3"
+      "authoredBlockSha256": "1555b99fc907423c101c5d4d4f6f648a5b4b999cda81c30dccb267c4e11b20c3",
+      "displayOrder": 191
     },
     {
       "id": "data-analysis-p09-pure-and-simple",
@@ -4794,7 +4919,8 @@
         "rationale": "就業意思已由前一句和後面的解釋完整提供。刪去這句後，論點不會改變；社論也不應把論壇的絕對口吻照搬過去。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "affcb87f0fdeb8cb89cf7b7de17e86cae83754a90bb6d1d8a443837bad6c17f0"
+      "authoredBlockSha256": "affcb87f0fdeb8cb89cf7b7de17e86cae83754a90bb6d1d8a443837bad6c17f0",
+      "displayOrder": 192
     },
     {
       "id": "data-analysis-p09-imagine-you-live-in-a-poor-country-you-can-get-a-job-easier",
@@ -4831,7 +4957,8 @@
         "rationale": "兩句表達同一個就業論點；後句提供機制但沒有實例或數據。合併轉述可保留原因而避免重複論壇口語。",
         "handling": "和上一句合併成一個就業句。"
       },
-      "authoredBlockSha256": "aba7fae0932196a5903bb6b030f94cf598b21f8a7d69ec4743ddf6367bd0ad5a"
+      "authoredBlockSha256": "aba7fae0932196a5903bb6b030f94cf598b21f8a7d69ec4743ddf6367bd0ad5a",
+      "displayOrder": 193
     },
     {
       "id": "data-analysis-p09-there-is-one-good-thing-though",
@@ -4868,7 +4995,8 @@
         "rationale": "「有一項好處」沒有說明好處內容。刪去後，下一句仍能完整支持 Task 10。",
         "handling": "不用寫入社論；直接寫具體公共服務好處。"
       },
-      "authoredBlockSha256": "b25cee2af4d7a64676bf0b34edcdbe5b1f14a36b6015b19c2283215ce5e079c7"
+      "authoredBlockSha256": "b25cee2af4d7a64676bf0b34edcdbe5b1f14a36b6015b19c2283215ce5e079c7",
+      "displayOrder": 194
     },
     {
       "id": "data-analysis-p09-governments-can-use-the-money-from-us-tourists-to-help-the-people",
@@ -4905,7 +5033,8 @@
         "rationale": "單寫「幫助人民」過於籠統；和清潔食水、道路及醫院合併後，資金用途才具體而有說服力。",
         "handling": "可寫：*Tourism revenue can fund public services such as clean-water projects, roads and hospitals.*"
       },
-      "authoredBlockSha256": "709b6596f5c1a79fc359f73eb524dc64763bc680e3f305380250db3bdbc13ece"
+      "authoredBlockSha256": "709b6596f5c1a79fc359f73eb524dc64763bc680e3f305380250db3bdbc13ece",
+      "displayOrder": 195
     },
     {
       "id": "data-analysis-p09-like-when-i-was-in-africa-i-saw-lots-of-government-projects-to",
@@ -4946,7 +5075,8 @@
         "rationale": "刪去後，政府如何幫助人民只剩抽象說法；清潔食水是其他來源沒有完全相同的例子，應保留核心意思。頁面沒有證明每個項目完全由旅遊收入支付，答案應使用審慎的 “can help fund”。",
         "handling": "可寫：*Tourism income can help governments provide clean water in poorer areas.*"
       },
-      "authoredBlockSha256": "f2a1e3a2761d24b1f41f1132a7dfed0400705b608368b8e8427d02803bda39b8"
+      "authoredBlockSha256": "f2a1e3a2761d24b1f41f1132a7dfed0400705b608368b8e8427d02803bda39b8",
+      "displayOrder": 196
     },
     {
       "id": "data-analysis-p09-that-s-gotta-be-good-right",
@@ -4983,7 +5113,8 @@
         "rationale": "把口語反問寫入社論只會重複明顯結論。具體例子可完全取代這句評價。",
         "handling": "不用照抄；直接說清潔食水如何改善生活。"
       },
-      "authoredBlockSha256": "83bb48b1f470e6f0133a553b3958ceec3d9f2db149704b9a9399d52a14c9c3b1"
+      "authoredBlockSha256": "83bb48b1f470e6f0133a553b3958ceec3d9f2db149704b9a9399d52a14c9c3b1",
+      "displayOrder": 197
     },
     {
       "id": "data-analysis-p09-erica8-yeah",
@@ -5020,7 +5151,8 @@
         "rationale": "回覆標記和簡短認同沒有新增旅遊影響。刪去後，清潔食水觀點和下一個教育問題仍然完整。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "31ca261d5e3acc8975ef03960c8bc5065e21cbd91d930a60b636d291d29813e0"
+      "authoredBlockSha256": "31ca261d5e3acc8975ef03960c8bc5065e21cbd91d930a60b636d291d29813e0",
+      "displayOrder": 198
     },
     {
       "id": "data-analysis-p09-everyone-should-have-access-to-clean-water",
@@ -5057,7 +5189,8 @@
         "rationale": "清潔食水例子已完整表達好處；再加普遍價值判斷會重複內容。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "4ade0926a1b324d6f1439f7f0c10dd984c5bacb07b8e5c77d92d11ad8f9d17c4"
+      "authoredBlockSha256": "4ade0926a1b324d6f1439f7f0c10dd984c5bacb07b8e5c77d92d11ad8f9d17c4",
+      "displayOrder": 199
     },
     {
       "id": "data-analysis-p09-hey-guys-i-ve-got-a-question-though",
@@ -5094,7 +5227,8 @@
         "rationale": "這個引子沒有說明教育內容或旅遊作用。刪去後，下一句仍是一個完整問題。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "7aaf8e9e1de6b9ab776eca68e36505af63db6603f61ed53bf746194bf17f3c75"
+      "authoredBlockSha256": "7aaf8e9e1de6b9ab776eca68e36505af63db6603f61ed53bf746194bf17f3c75",
+      "displayOrder": 200
     },
     {
       "id": "data-analysis-p09-do-local-people-get-education-from-tourism",
@@ -5135,7 +5269,8 @@
         "rationale": "問句沒有確認答案，不能當作正面影響。社論只需保留隨後的具體學習方式。",
         "handling": "不用寫入；轉用第十一帖的語言交流內容。"
       },
-      "authoredBlockSha256": "74ad36576b97ee1f67163ce453e43f32014ef91a1c0ebcde570bda32eabb8381"
+      "authoredBlockSha256": "74ad36576b97ee1f67163ce453e43f32014ef91a1c0ebcde570bda32eabb8381",
+      "displayOrder": 201
     },
     {
       "id": "data-analysis-p09-not-sure-what-you-mean-coolkarma",
@@ -5172,7 +5307,8 @@
         "rationale": "不明白問題本身沒有旅遊影響；下一帖可完全取代這句對話管理。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "fcc7e130e002c3087255fd6c677f8006adf71f90c7c1fc12a547496db3aa82ba"
+      "authoredBlockSha256": "fcc7e130e002c3087255fd6c677f8006adf71f90c7c1fc12a547496db3aa82ba",
+      "displayOrder": 202
     },
     {
       "id": "data-analysis-p09-erica8-i-mean-like",
@@ -5209,7 +5345,8 @@
         "rationale": "點名回覆和口語引子沒有新增任何可寫入社論的意思。刪去後，語言學習論點仍完整。",
         "handling": "不用寫入答案。"
       },
-      "authoredBlockSha256": "6548cd79a57c039c2531a8e53f10e21d97446a278913c88e4be03fbffb730cda"
+      "authoredBlockSha256": "6548cd79a57c039c2531a8e53f10e21d97446a278913c88e4be03fbffb730cda",
+      "displayOrder": 203
     },
     {
       "id": "data-analysis-p09-the-local-people-learn-some-things-from-tourists-like-language",
@@ -5250,7 +5387,8 @@
         "rationale": "刪去後，教育段落只剩家庭用收入支付學費，失去日常交流本身也能帶來學習的意思。論壇沒有測量學習程度，因此答案應使用 “can learn”。",
         "handling": "可寫：*Contact with visitors can also help local people learn languages and exchange useful knowledge.*"
       },
-      "authoredBlockSha256": "2d894cfdf4ca4c133fa8ae89922be3ca1f82285430f0f901e158e6c0cd4debfb"
+      "authoredBlockSha256": "2d894cfdf4ca4c133fa8ae89922be3ca1f82285430f0f901e158e6c0cd4debfb",
+      "displayOrder": 204
     },
     {
       "id": "data-analysis-p09-how-many-times-have-you-been-to-a-country-and-the-local-people",
@@ -5287,7 +5425,8 @@
         "rationale": "社論無須保留對讀者的反問，也不應把網民的日常觀察寫成普遍事實。可保留的意思是交流能提供語言練習機會；這個較審慎的結論由下一句完成。",
         "handling": "不照抄反問；把結論與下一句合併成「與旅客交談可幫助當地人練習外語」。"
       },
-      "authoredBlockSha256": "1ea79c6a4de63f6724def31725746509bd6b7338a2c95b9bf972c0fdbafb8044"
+      "authoredBlockSha256": "1ea79c6a4de63f6724def31725746509bd6b7338a2c95b9bf972c0fdbafb8044",
+      "displayOrder": 205
     },
     {
       "id": "data-analysis-p09-that-comes-from-speaking-to-tourists",
@@ -5324,7 +5463,8 @@
         "rationale": "這是網民提出的因果解釋，未能證明當地人的英語全由旅客帶來。保留「交談可幫助練習」這個較窄的意思，便能使用資料而不誇大。",
         "handling": "和語言學習句合併：*Speaking with visitors can help local people practise foreign languages.*"
       },
-      "authoredBlockSha256": "68d52564e686403b860f9893bdf7f1a49f2f5ddd48341af1347993076628d012"
+      "authoredBlockSha256": "68d52564e686403b860f9893bdf7f1a49f2f5ddd48341af1347993076628d012",
+      "displayOrder": 206
     },
     {
       "id": "data-analysis-p09-2013-dse-eng-lang-3-b2-df-9-68",
@@ -5361,7 +5501,8 @@
         "rationale": "編號不屬旅遊影響，刪去後所有論點保持不變。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "f14b0b503f95084fbc026140a137812ee35054d3541bee1998ad4c627993e24c"
+      "authoredBlockSha256": "f14b0b503f95084fbc026140a137812ee35054d3541bee1998ad4c627993e24c",
+      "displayOrder": 207
     },
     {
       "id": "data-analysis-p10-hong-kong-tourism-past-and-present",
@@ -5398,7 +5539,8 @@
         "rationale": "標題沒有歷史事實，不能代替馬車、僕人、行李或跳舞等例子。",
         "handling": "不用照抄標題；使用下面的具體資料。"
       },
-      "authoredBlockSha256": "909a5e8054056bc6b4184d7cd07f7d237ac868634664db6a3f029a9430a25155"
+      "authoredBlockSha256": "909a5e8054056bc6b4184d7cd07f7d237ac868634664db6a3f029a9430a25155",
+      "displayOrder": 1
     },
     {
       "id": "data-analysis-p10-visual-interviewee-mei-cheng-date-of-interview-3rd-march-2013-location-dragon-hotel",
@@ -5435,7 +5577,8 @@
         "rationale": "2013 年訪問日期和地點不屬 1920 年代旅遊內容。Task 8 可以直接敘述已核對的歷史例子，無須介紹訪問安排。",
         "handling": "不用寫入專題文章。"
       },
-      "authoredBlockSha256": "fe0799d31aec6a028174f5b4eb4e432c7c04d0593eaa79123ca6b40fb27d9dd7"
+      "authoredBlockSha256": "fe0799d31aec6a028174f5b4eb4e432c7c04d0593eaa79123ca6b40fb27d9dd7",
+      "displayOrder": 2
     },
     {
       "id": "data-analysis-p10-personal-background-age-97",
@@ -5478,7 +5621,8 @@
         "rationale": "年齡只幫助判斷口述資料來源，沒有增加一項昔日交通或活動。刪去後，馬車、僕人和舞會回憶仍可使用。",
         "handling": "不用在短文寫她的年齡。"
       },
-      "authoredBlockSha256": "606864674bdc3710a5b7652e51ca308e338d23c1dd001e882694f8c1ecbc87e7"
+      "authoredBlockSha256": "606864674bdc3710a5b7652e51ca308e338d23c1dd001e882694f8c1ecbc87e7",
+      "displayOrder": 3
     },
     {
       "id": "data-analysis-p10-father-manager-dragon-hotel-dh",
@@ -5515,7 +5659,8 @@
         "rationale": "父親職位沒有直接描述旅遊方式；它只支持後面回憶的背景。",
         "handling": "不用寫入 Task 8。"
       },
-      "authoredBlockSha256": "91567580f9d980edceabd64568b7f01f97c8b365d15d581a975bfe786de4211c"
+      "authoredBlockSha256": "91567580f9d980edceabd64568b7f01f97c8b365d15d581a975bfe786de4211c",
+      "displayOrder": 4
     },
     {
       "id": "data-analysis-p10-mei-grew-up-in-dh",
@@ -5552,7 +5697,8 @@
         "rationale": "這句本身沒有描述旅客。專題文章保留她所見的具體情景即可，無須交代她的成長經歷。",
         "handling": "不用寫入正文。"
       },
-      "authoredBlockSha256": "a34858ff8c902e2d724e3e844debb11e6e3a63b17f88686e13d283914536fa14"
+      "authoredBlockSha256": "a34858ff8c902e2d724e3e844debb11e6e3a63b17f88686e13d283914536fa14",
+      "displayOrder": 5
     },
     {
       "id": "data-analysis-p10-100th-anniversary-of-the-dh",
@@ -5589,7 +5735,8 @@
         "rationale": "Task 8 要介紹 1920 年代旅遊，一百周年活動不屬題目範圍。",
         "handling": "不用寫入專題文章。"
       },
-      "authoredBlockSha256": "1b59f4af9ae3ff7a3dcf812d2da0e221500ad3d31c0c4d2dfc9020b7c09c1cc7"
+      "authoredBlockSha256": "1b59f4af9ae3ff7a3dcf812d2da0e221500ad3d31c0c4d2dfc9020b7c09c1cc7",
+      "displayOrder": 6
     },
     {
       "id": "data-analysis-p10-dh-opened-in-1913-125-staff-48-rooms",
@@ -5628,7 +5775,8 @@
         "rationale": "約 150 字的 Task 8 要建立昔日旅遊圖景；馬車、僕人、行李和舞蹈比酒店員工及房間數更直接。刪去後核心內容保持完整。",
         "handling": "不用寫入答案。"
       },
-      "authoredBlockSha256": "12085e3a23efb0e3e1c3393e2ce052c418364cdbe1083470861adb08b364be08"
+      "authoredBlockSha256": "12085e3a23efb0e3e1c3393e2ce052c418364cdbe1083470861adb08b364be08",
+      "displayOrder": 7
     },
     {
       "id": "data-analysis-p10-used-by-japanese-army-in-2nd-world-war",
@@ -5667,7 +5815,8 @@
         "rationale": "二戰資料不能說明 1920 年代旅客、交通或活動；加入會造成時間線混亂。",
         "handling": "不用寫入專題文章。"
       },
-      "authoredBlockSha256": "549682037539d44dad57026ad10411dfee17a57fc2b71fe52e91f0a175fadad8"
+      "authoredBlockSha256": "549682037539d44dad57026ad10411dfee17a57fc2b71fe52e91f0a175fadad8",
+      "displayOrder": 8
     },
     {
       "id": "data-analysis-p10-100th-anniversary-ball-planned-for-october-2013-mei-to-be-guest-of-honour",
@@ -5708,7 +5857,8 @@
         "rationale": "把兩者混合會把現代活動誤寫成 1920 年代安排。Task 8 只保留童年回憶。",
         "handling": "不用寫入答案。"
       },
-      "authoredBlockSha256": "2fe24e199beb25cbc977be2da0b9b871d2be9d565132ce60d1af373f1b3450c2"
+      "authoredBlockSha256": "2fe24e199beb25cbc977be2da0b9b871d2be9d565132ce60d1af373f1b3450c2",
+      "displayOrder": 9
     },
     {
       "id": "data-analysis-p10-opening-of-new-spa-facilities-in-december",
@@ -5745,7 +5895,8 @@
         "rationale": "加入會令 Task 8 離題；刪去不影響任何歷史例子。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "5ecbbeef1f46f2492d22942fd7affced9e024182e02887b81db02e65db73d89b"
+      "authoredBlockSha256": "5ecbbeef1f46f2492d22942fd7affced9e024182e02887b81db02e65db73d89b",
+      "displayOrder": 10
     },
     {
       "id": "data-analysis-p10-transport-in-1920-s",
@@ -5782,7 +5933,8 @@
         "rationale": "標題沒有交通工具；答案要寫下面的馬廄和租用馬車情景。",
         "handling": "不照抄標題；把具體交通資料融入正文。"
       },
-      "authoredBlockSha256": "fc0e4243191f24458a6937986aa155d16b107f9b943feb14ad47244acd66e697"
+      "authoredBlockSha256": "fc0e4243191f24458a6937986aa155d16b107f9b943feb14ad47244acd66e697",
+      "displayOrder": 11
     },
     {
       "id": "data-analysis-p10-dh-had-stables-for-horses-like-other-hotels",
@@ -5823,7 +5975,8 @@
         "rationale": "單寫馬廄未說明旅客如何使用；單寫租馬車則仍可成立，但會失去酒店普遍配套的歷史情景。合併可簡潔保留兩者。",
         "handling": "可寫：*Hotels kept stables, and visitors hired horses and carriages to travel around Hong Kong.*"
       },
-      "authoredBlockSha256": "114717c03c0f8b307a40c6df343b67bc74f360b5fb6e8e3552bc6e11c976913c"
+      "authoredBlockSha256": "114717c03c0f8b307a40c6df343b67bc74f360b5fb6e8e3552bc6e11c976913c",
+      "displayOrder": 12
     },
     {
       "id": "data-analysis-p10-not-like-now",
@@ -5860,7 +6013,8 @@
         "rationale": "Task 8 已以 1920 年代為焦點，馬廄和馬車足以顯示年代差異。加入感嘆不會增加歷史內容。",
         "handling": "不用照抄。"
       },
-      "authoredBlockSha256": "c7c5bb4b3628e56eb0f144cd0af13ab1321f468c0b4c6dcd2b89f60c33343bcf"
+      "authoredBlockSha256": "c7c5bb4b3628e56eb0f144cd0af13ab1321f468c0b4c6dcd2b89f60c33343bcf",
+      "displayOrder": 13
     },
     {
       "id": "data-analysis-p10-people-used-to-hire-horse-carriage",
@@ -5897,7 +6051,8 @@
         "rationale": "刪去後，Task 8 只會描述來港所需時間，欠缺在港旅遊方式。其他資料沒有同一項馬車租用細節，核心意思應保留。",
         "handling": "可寫：*Once in Hong Kong, visitors could hire a horse and carriage.*"
       },
-      "authoredBlockSha256": "14076d9cca5e3b91fca822008e233e57ee83a55ee7be698702142cfeb67efc8f"
+      "authoredBlockSha256": "14076d9cca5e3b91fca822008e233e57ee83a55ee7be698702142cfeb67efc8f",
+      "displayOrder": 14
     },
     {
       "id": "data-analysis-p10-now-taxis-she-doesn-t-like-taxis-pollution",
@@ -5937,7 +6092,8 @@
         "rationale": "Task 8 不要求評論現代交通污染；加入會擠壓歷史例子並改變主題。",
         "handling": "不用寫入答案。"
       },
-      "authoredBlockSha256": "c297519ec0e2bdc206431650b4b656a379aa2c5f6d6c5af0e720365a824cb00a"
+      "authoredBlockSha256": "c297519ec0e2bdc206431650b4b656a379aa2c5f6d6c5af0e720365a824cb00a",
+      "displayOrder": 15
     },
     {
       "id": "data-analysis-p10-types-of-people",
@@ -5974,7 +6130,8 @@
         "rationale": "標題本身沒有旅客特徵；具體筆記才可寫入專題。",
         "handling": "不用照抄標題。"
       },
-      "authoredBlockSha256": "9850c7cf93bdaae703102c007a0028e6ab9acd2804824d72075b90c12b2aefe3"
+      "authoredBlockSha256": "9850c7cf93bdaae703102c007a0028e6ab9acd2804824d72075b90c12b2aefe3",
+      "displayOrder": 16
     },
     {
       "id": "data-analysis-p10-interntn-l-tourists-then-richer-more-glamorous",
@@ -6011,7 +6168,8 @@
         "rationale": "只寫「glamorous」屬主觀概括；把富裕結論和具體生活細節合併，才能讓讀者看見依據。",
         "handling": "可寫：*International visitors were generally wealthy, often travelling with servants and large amounts of luggage.*"
       },
-      "authoredBlockSha256": "a254a7de1a92e6f40c8065932205d7b6d3a12d82c21262c90c64a3a3c21309b3"
+      "authoredBlockSha256": "a254a7de1a92e6f40c8065932205d7b6d3a12d82c21262c90c64a3a3c21309b3",
+      "displayOrder": 17
     },
     {
       "id": "data-analysis-p10-dh-had-extra-rooms-for-servants",
@@ -6053,7 +6211,8 @@
         "rationale": "只寫酒店房間安排會顯得瑣碎；和「旅客帶僕人」合併後可清楚證明旅遊生活奢華。",
         "handling": "可簡化為：*Some even brought servants, for whom the hotel kept extra rooms.*"
       },
-      "authoredBlockSha256": "6cdafaa082011ddb5f21b5b5e25a80f8e35962340e753ab6a0f48fa2f69f459a"
+      "authoredBlockSha256": "6cdafaa082011ddb5f21b5b5e25a80f8e35962340e753ab6a0f48fa2f69f459a",
+      "displayOrder": 18
     },
     {
       "id": "data-analysis-p10-when-she-was-a-girl-always-saw-tourists-travel-with-servants",
@@ -6090,7 +6249,8 @@
         "rationale": "刪去後，僕人房間仍顯示酒店配套，但缺少旅客實際使用的口述見證。核心意思應保留，無須寫 Mei 的整段背景。",
         "handling": "可寫：*Wealthy guests often travelled with servants.*"
       },
-      "authoredBlockSha256": "052a284a8be71ca6b72b3ea148ba952fa23384e034057f2e2144e77dfde5c37a"
+      "authoredBlockSha256": "052a284a8be71ca6b72b3ea148ba952fa23384e034057f2e2144e77dfde5c37a",
+      "displayOrder": 19
     },
     {
       "id": "data-analysis-p10-tourists-used-to-have-so-much-luggage",
@@ -6132,7 +6292,8 @@
         "rationale": "單寫行李多仍缺原因；只寫晚宴服裝又未必顯示對旅行生活的影響。兩句合併形成完整生活細節。",
         "handling": "可寫：*They carried large quantities of luggage because they changed outfits for occasions such as dinner.*"
       },
-      "authoredBlockSha256": "331deb877c675b7e0ad181b270bc0b15e3297cebf50c088dc479ea7085d214d9"
+      "authoredBlockSha256": "331deb877c675b7e0ad181b270bc0b15e3297cebf50c088dc479ea7085d214d9",
+      "displayOrder": 20
     },
     {
       "id": "data-analysis-p10-before-had-different-outfits-for-dinner-etc",
@@ -6169,7 +6330,8 @@
         "rationale": "服裝和行李表達同一生活方式，合併較精簡；完全刪去會令行李多成為沒有原因的細節。",
         "handling": "和上一句合併成一個生活情景。"
       },
-      "authoredBlockSha256": "75035302260dbcdf70e31fded72355ca5e0fb8b1de19a44dcfec4884b4836845"
+      "authoredBlockSha256": "75035302260dbcdf70e31fded72355ca5e0fb8b1de19a44dcfec4884b4836845",
+      "displayOrder": 21
     },
     {
       "id": "data-analysis-p10-now-amount-of-luggage",
@@ -6206,7 +6368,8 @@
         "rationale": "Task 8 只需具體寫昔日旅客行李多及原因；現代行李減少可以從對比自然理解，無須另佔篇幅。",
         "handling": "不用寫入答案。"
       },
-      "authoredBlockSha256": "b94f022bafe73dc2a2fa3596e1f4de8fc2e548bff69a83d08efa1856a01ed933"
+      "authoredBlockSha256": "b94f022bafe73dc2a2fa3596e1f4de8fc2e548bff69a83d08efa1856a01ed933",
+      "displayOrder": 22
     },
     {
       "id": "data-analysis-p10-things-tourists-did",
@@ -6243,7 +6406,8 @@
         "rationale": "標題沒有活動內容；下一句可完全取代它。",
         "handling": "不用照抄標題。"
       },
-      "authoredBlockSha256": "47f0bf7d46717233697082cab5db7081b8166ab91da6a2c47956bc619c37cdc6"
+      "authoredBlockSha256": "47f0bf7d46717233697082cab5db7081b8166ab91da6a2c47956bc619c37cdc6",
+      "displayOrder": 23
     },
     {
       "id": "data-analysis-p10-mei-liked-watching-people-dance-after-dinner",
@@ -6283,7 +6447,8 @@
         "rationale": "刪去後文章會集中於出行和行李，欠缺旅客在香港做甚麼的生活情景。其他來源沒有同一項飯後跳舞例子。",
         "handling": "可寫：*After dinner, hotel guests dressed formally and danced.*"
       },
-      "authoredBlockSha256": "eeffefc58b85ce83a65905d19870bca498db65b032fa3bb56a0946df54d432a2"
+      "authoredBlockSha256": "eeffefc58b85ce83a65905d19870bca498db65b032fa3bb56a0946df54d432a2",
+      "displayOrder": 24
     },
     {
       "id": "data-analysis-p10-ladies-beautiful-wanted-to-be-like-them",
@@ -6320,7 +6485,8 @@
         "rationale": "飯後跳舞已完整描述活動；Mei 想模仿旅客的感受不會改變 1920 年代旅遊情況，刪去可節省篇幅。",
         "handling": "不用寫入專題文章。"
       },
-      "authoredBlockSha256": "69aa6c213da65a89bf9fd47255cd21d58adb44cda7b232f32c6229498994f13f"
+      "authoredBlockSha256": "69aa6c213da65a89bf9fd47255cd21d58adb44cda7b232f32c6229498994f13f",
+      "displayOrder": 25
     },
     {
       "id": "data-analysis-p10-letter-printed-from-kevin-hui-in-asia-life-magazine-march-issue",
@@ -6357,7 +6523,8 @@
         "rationale": "標題只有來源，沒有 Kevin 的立場。摘要必須來自正文，無須在社論介紹版面位置。",
         "handling": "不用寫刊登月份；直接概括 Kevin 的觀點。"
       },
-      "authoredBlockSha256": "00c0c76148c27f2c8e187d3ac9bbbec53b4214684ce3251ae3a6e8ad05b40836"
+      "authoredBlockSha256": "00c0c76148c27f2c8e187d3ac9bbbec53b4214684ce3251ae3a6e8ad05b40836",
+      "displayOrder": 117
     },
     {
       "id": "data-analysis-p10-dear-sir",
@@ -6394,7 +6561,8 @@
         "rationale": "Task 10 是社論，不能照抄讀者來信稱呼。刪去後觀點完整。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "c2ae4527326d7396e80d7a4ba1e2d4f801a55f15c346680d55dfe8bbd0722ae3"
+      "authoredBlockSha256": "c2ae4527326d7396e80d7a4ba1e2d4f801a55f15c346680d55dfe8bbd0722ae3",
+      "displayOrder": 118
     },
     {
       "id": "data-analysis-p10-i-m-writing-about-the-effects-of-tourism",
@@ -6431,7 +6599,8 @@
         "rationale": "題目和社論主題已清楚，重複「討論旅遊影響」不會構成摘要。",
         "handling": "不用寫入社論。"
       },
-      "authoredBlockSha256": "07dd9163c12c89490a2db6909d23dd7312c05e4f9f5498df6481772cbc9eb772"
+      "authoredBlockSha256": "07dd9163c12c89490a2db6909d23dd7312c05e4f9f5498df6481772cbc9eb772",
+      "displayOrder": 119
     },
     {
       "id": "data-analysis-p10-i-used-to-be-a-travel-agent-and-i-ve-travelled-to-many",
@@ -6468,7 +6637,8 @@
         "rationale": "Task 10 限定只用一至兩句概括觀點；職業履歷不是立場核心。刪去後，「影響日益負面」和隔離部落的理由仍完整。",
         "handling": "不用在摘要介紹 Kevin 的工作經歷。"
       },
-      "authoredBlockSha256": "171695ef02bdf990c9db24ad73c9f03a306361a84deb9d2f373d1302d5c8b5fa"
+      "authoredBlockSha256": "171695ef02bdf990c9db24ad73c9f03a306361a84deb9d2f373d1302d5c8b5fa",
+      "displayOrder": 120
     },
     {
       "id": "data-analysis-p10-and-i-have-observed-that-the-effects-of-tourism-are-increasingly-negative",
@@ -6511,7 +6681,8 @@
         "rationale": "若省略，社論只會談一個政府決定，讀者看不出 Kevin 對旅遊整體的立場。這是個人觀察，摘要應歸因給 Kevin，不能寫成公認事實。",
         "handling": "可寫：*Kevin Hui argues that tourism is having increasingly negative effects.*"
       },
-      "authoredBlockSha256": "3a193e960fab8586d8782d5be0efb1e14ea88cae68f606cac5633f100cf32689"
+      "authoredBlockSha256": "3a193e960fab8586d8782d5be0efb1e14ea88cae68f606cac5633f100cf32689",
+      "displayOrder": 121
     },
     {
       "id": "data-analysis-p10-recently-the-brazilian-government-discovered-a-lost-tribe-of-people-living-deep-inside",
@@ -6548,7 +6719,8 @@
         "rationale": "單獨介紹發現部落沒有反方立場；和「不發展旅遊、阻止接觸」合併後才構成 Kevin 的實例。摘要可簡化背景，無須保留引號中的標籤。",
         "handling": "可寫：*He supports Brazil's decision to keep an isolated rainforest tribe away from tourists...*"
       },
-      "authoredBlockSha256": "84a0b9c22122959a766b15cdc6fd853c27c4a9fdb7f958027be732bfbe97b386"
+      "authoredBlockSha256": "84a0b9c22122959a766b15cdc6fd853c27c4a9fdb7f958027be732bfbe97b386",
+      "displayOrder": 122
     },
     {
       "id": "data-analysis-p10-instead-of-using-the-tribe-to-generate-more-tourism-they-have-decided-to",
@@ -6590,7 +6762,8 @@
         "rationale": "若省略，讀者不知道 Kevin 所贊成的決定是甚麼。答案要簡潔概括政策，毋須接受「很多其他國家都如此」這個沒有例子的泛稱。",
         "handling": "和部落背景及理由組成摘要。"
       },
-      "authoredBlockSha256": "99dc21d6196a8f0b92221e605603a555d45878ed8f833d578de793c90216f5eb"
+      "authoredBlockSha256": "99dc21d6196a8f0b92221e605603a555d45878ed8f833d578de793c90216f5eb",
+      "displayOrder": 123
     },
     {
       "id": "data-analysis-p10-the-government-even-has-guards-to-stop-everyone-especially-tourists-going-into-those",
@@ -6627,7 +6800,8 @@
         "rationale": "社論摘要只有一至兩句，守衛細節可濃縮進「keep the tribe isolated from tourists」。完全另寫會擠壓後面的正面論證。",
         "handling": "合併寫成 *keep the tribe isolated from tourists*。"
       },
-      "authoredBlockSha256": "68fccc0805353d18dc66ae8c8e0923708480a94a3dca8214e9dfe8e41648ff06"
+      "authoredBlockSha256": "68fccc0805353d18dc66ae8c8e0923708480a94a3dca8214e9dfe8e41648ff06",
+      "displayOrder": 124
     },
     {
       "id": "data-analysis-p10-i-couldn-t-agree-more-with-this-decision",
@@ -6664,7 +6838,8 @@
         "rationale": "摘要要準確歸因他的態度；可用 reporting verb “supports” 融入政策句，無須逐字引用強烈口語。",
         "handling": "寫成：*He supports the decision to keep the tribe isolated...*"
       },
-      "authoredBlockSha256": "12abaed78aea015ef43ef56428db453887676e7ba1051092c4b5136c4431828a"
+      "authoredBlockSha256": "12abaed78aea015ef43ef56428db453887676e7ba1051092c4b5136c4431828a",
+      "displayOrder": 125
     },
     {
       "id": "data-analysis-p10-now-these-tribal-groups-can-live-immersed-in-their-own-traditions",
@@ -6701,7 +6876,8 @@
         "rationale": "只寫政府隔離仍未說明 Kevin 為何贊成。和免受外界負面影響合併後，可在一句內完整概括他的推理。",
         "handling": "可寫：*...so that its people can preserve their traditions and avoid outside influence.*"
       },
-      "authoredBlockSha256": "878983fd08361e710d4c9488afebdb6df1bcecdf2998fb19b940d829ebd59ec4"
+      "authoredBlockSha256": "878983fd08361e710d4c9488afebdb6df1bcecdf2998fb19b940d829ebd59ec4",
+      "displayOrder": 126
     },
     {
       "id": "data-analysis-p10-and-without-being-negatively-influenced-by-anyone-from-outside-their-own-community-or",
@@ -6744,7 +6920,8 @@
         "rationale": "若省略，Kevin 的理由只剩文化延續，沒有說明他為何視外界為威脅。和上一句合併可符合一至兩句摘要限制。",
         "handling": "和上一句合併成 Kevin 摘要的結尾。"
       },
-      "authoredBlockSha256": "365111dd455820d67102b55657aa5cb186f9ad8f54a610a6f47221c130ec414e"
+      "authoredBlockSha256": "365111dd455820d67102b55657aa5cb186f9ad8f54a610a6f47221c130ec414e",
+      "displayOrder": 127
     },
     {
       "id": "data-analysis-p10-yours-faithfully-kevin-hui-shatin",
@@ -6781,7 +6958,8 @@
         "rationale": "Task 10 是雜誌社論，不能照抄 Kevin 的信件結尾。正文可用他的姓名歸因觀點，無須列出沙田。",
         "handling": "不用寫入社論格式。"
       },
-      "authoredBlockSha256": "9bcc5dbffe13bb6b11f0e0895bdcf87b02f7ea7d652b591a1678d6c8b89d68d8"
+      "authoredBlockSha256": "9bcc5dbffe13bb6b11f0e0895bdcf87b02f7ea7d652b591a1678d6c8b89d68d8",
+      "displayOrder": 128
     },
     {
       "id": "data-analysis-p10-2013-dse-eng-lang-3-b2-df-10-69",
@@ -6818,7 +6996,8 @@
         "rationale": "編號不屬任何任務內容，刪去後三篇答案完全不變。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "c6f6dc39f3bcd302113d6e619fa2cfc17d614fc58f3b5188c83e62240f724ec2"
+      "authoredBlockSha256": "c6f6dc39f3bcd302113d6e619fa2cfc17d614fc58f3b5188c83e62240f724ec2",
+      "displayOrder": 129
     },
     {
       "id": "data-analysis-p11-new-territories-historian-blog-page",
@@ -6855,7 +7034,8 @@
         "rationale": "題目要求介紹 1920 年代香港旅遊的實際情況。頁面名稱只能帶你找到材料，沒有提供任何交通、旅客、活動或價格資料；刪去名稱後，正文的歷史資料仍然完整。",
         "handling": "不用把網誌名稱寫入 Task 8；繼續閱讀下面的具體歷史資料。"
       },
-      "authoredBlockSha256": "45c85a418eeafcb4765ff61e880b87c70c8eddc7ab74f440744776eaf2e4103f"
+      "authoredBlockSha256": "45c85a418eeafcb4765ff61e880b87c70c8eddc7ab74f440744776eaf2e4103f",
+      "displayOrder": 26
     },
     {
       "id": "data-analysis-p11-visual-browser-frame-menu-labels-nt-historian-title-bar-url-and-new-territories",
@@ -6892,7 +7072,8 @@
         "rationale": "瀏覽器外框、網站名稱和網址只交代來源形式，沒有增加 1920 年代交通、旅客或活動。Task 8 直接使用已核對的歷史內容即可。",
         "handling": "不用介紹網站或網址；保留頁內有實質作用的資料。"
       },
-      "authoredBlockSha256": "80f62565fdcaf7780e652a02d3d6a7d377053abe36c99416023c51985a42eec1"
+      "authoredBlockSha256": "80f62565fdcaf7780e652a02d3d6a7d377053abe36c99416023c51985a42eec1",
+      "displayOrder": 27
     },
     {
       "id": "data-analysis-p11-dr-laurence-lieu-is-a-lecturer-at-the-department-of-history-at-hong",
@@ -6935,7 +7116,8 @@
         "rationale": "Task 8 要介紹 1920 年代旅遊情況，作者的職位不會增加一項歷史活動或生活例子。它只幫助判斷資料來源；刪去職銜後，獵虎、旅客來源、年份和地點等內容仍然成立。",
         "handling": "不用在短文介紹 Laurence Lieu 的職位；用下面的歷史事例直接說明昔日旅遊。"
       },
-      "authoredBlockSha256": "cf425d942d70ce4b29c1d9c9289a9c4c671f1cc309ca9e6cb806093001bc666a"
+      "authoredBlockSha256": "cf425d942d70ce4b29c1d9c9289a9c4c671f1cc309ca9e6cb806093001bc666a",
+      "displayOrder": 28
     },
     {
       "id": "data-analysis-p11-january-23rd-2013",
@@ -6972,7 +7154,8 @@
         "rationale": "Task 8 的重點是 1920 年代香港旅遊。2013 年的網誌刊登日期不會改變獵虎事件、房價或人力車數字；刪去日期後，答案的所有歷史內容保持不變。",
         "handling": "不用寫入 Task 8。"
       },
-      "authoredBlockSha256": "b585a14883918307a4637d9c3da8a7c823bfebe351a3d4c052459acd7f7277dd"
+      "authoredBlockSha256": "b585a14883918307a4637d9c3da8a7c823bfebe351a3d4c052459acd7f7277dd",
+      "displayOrder": 29
     },
     {
       "id": "data-analysis-p11-this-week-local-historian-ip-ling-fung-published-fauna-of-hong-kong-1850",
@@ -7009,7 +7192,8 @@
         "rationale": "題目要求介紹 1920 年代旅遊活動。書名和出版經過沒有增加另一項旅遊活動，也不會改變 Edgar Derby 在 1923 年獵虎或北美旅客來港獵虎的內容。單憑這句亦無法寫出獵虎的年份、地點或旅客來源，因此它只用來確認後文資料的來歷。",
         "handling": "不用在短文介紹書籍或出版者；答案直接保留後文的 1920 年代獵虎事例。"
       },
-      "authoredBlockSha256": "6a0eb4e6956c763e78ffe0ee9210c23f8ff743527b57875fa53d7803ebd308ec"
+      "authoredBlockSha256": "6a0eb4e6956c763e78ffe0ee9210c23f8ff743527b57875fa53d7803ebd308ec",
+      "displayOrder": 30
     },
     {
       "id": "data-analysis-p11-i-was-interested-to-read-that",
@@ -7046,7 +7230,8 @@
         "rationale": "刪去「感到有興趣」後，讀者仍會知道香港當時有人獵虎、Edgar Derby 在何時何地獵虎，以及北美旅客為何來港。作者的興趣沒有增加任何 Task 8 所需事實。",
         "handling": "不用寫入短文；直接寫獵虎資料。"
       },
-      "authoredBlockSha256": "e4213d10a2a193d1b76a08fe665fbe776ec6a47b647a68abca36226c6b422967"
+      "authoredBlockSha256": "e4213d10a2a193d1b76a08fe665fbe776ec6a47b647a68abca36226c6b422967",
+      "displayOrder": 31
     },
     {
       "id": "data-analysis-p11-there-was-still-tiger-hunting-going-on-in-hong-kong-in-the-first",
@@ -7083,7 +7268,8 @@
         "rationale": "單獨寫「20 世紀上半葉仍有人獵虎」過於概括；只寫 Edgar Derby 的個別事件又較難看出這項活動的時代背景。把概括背景和 1923 年事例合併，可以同時回答「當時有甚麼活動」和「有甚麼實例」，而且符合短篇文章的篇幅。",
         "handling": "和 Edgar Derby 的事例合併：*Tiger hunting still took place in Hong Kong, and in 1923 an American tourist named Edgar Derby shot a tiger near Fanling.*"
       },
-      "authoredBlockSha256": "724b6142c2560764ef5720450d3061685cd554102edbb184e5ef25c684f28e6b"
+      "authoredBlockSha256": "724b6142c2560764ef5720450d3061685cd554102edbb184e5ef25c684f28e6b",
+      "displayOrder": 32
     },
     {
       "id": "data-analysis-p11-this-photo-is-of-an-american-tourist-mr-edgar-derby",
@@ -7120,7 +7306,8 @@
         "rationale": "只寫姓名和國籍不能構成一項完整的旅遊事例；刪去身分後，讀者又會失去「來港旅客來自美國」這項資料。最有效的做法是把人物、行動、地點和年份合成一句。",
         "handling": "和後面三項資料合併：*In 1923, an American tourist named Edgar Derby shot a tiger in Lung Yeuk Tau, near Fanling.*"
       },
-      "authoredBlockSha256": "204ff8989fa831f44e2334cf8ffdd7bd7e2d7f169fc0ea67be8128e3ddccd866"
+      "authoredBlockSha256": "204ff8989fa831f44e2334cf8ffdd7bd7e2d7f169fc0ea67be8128e3ddccd866",
+      "displayOrder": 33
     },
     {
       "id": "data-analysis-p11-who-shot-this-tiger",
@@ -7160,7 +7347,8 @@
         "rationale": "如果刪去這個行動，姓名、地點和年份便只剩零散資料，讀者不知道 Edgar Derby 在香港做了甚麼。它必須保留；由於單獨寫出會造成碎句，所以應和人物、地點及年份合併。",
         "handling": "合併寫成：*In 1923, an American tourist named Edgar Derby shot a tiger in Lung Yeuk Tau, near Fanling.*"
       },
-      "authoredBlockSha256": "be3ad72978befbadb6595a89eb0d6a8914e040308b85f510bc17fa582a9ecec7"
+      "authoredBlockSha256": "be3ad72978befbadb6595a89eb0d6a8914e040308b85f510bc17fa582a9ecec7",
+      "displayOrder": 34
     },
     {
       "id": "data-analysis-p11-in-lung-yeuk-tau-near-fanling",
@@ -7200,7 +7388,8 @@
         "rationale": "Task 8 介紹香港昔日旅遊，保留香港地點可避免把這宗事件理解成海外獵虎。兩個地名無須各寫一句；在短文中合併可保存準確度，也不會浪費篇幅。",
         "handling": "跟人物、行動和年份合併：*In 1923, an American tourist named Edgar Derby shot a tiger in Lung Yeuk Tau, near Fanling.*"
       },
-      "authoredBlockSha256": "11a565b27fa80831f89bbff2c6c15e0bc606067ca88111871db285af44017343"
+      "authoredBlockSha256": "11a565b27fa80831f89bbff2c6c15e0bc606067ca88111871db285af44017343",
+      "displayOrder": 35
     },
     {
       "id": "data-analysis-p11-in-1923",
@@ -7237,7 +7426,8 @@
         "rationale": "刪去年份後，事例仍可理解，但考生無法證明它符合題目指定的 1920 年代。年份因此要保留；它和事件本身組成同一事例，無須獨立成句。",
         "handling": "把年份放在合併句開頭：*In 1923, an American tourist named Edgar Derby shot a tiger in Lung Yeuk Tau, near Fanling.*"
       },
-      "authoredBlockSha256": "56df143404f346a0d76c93f78a2251e6445704629b2a80d920a35dec032de755"
+      "authoredBlockSha256": "56df143404f346a0d76c93f78a2251e6445704629b2a80d920a35dec032de755",
+      "displayOrder": 36
     },
     {
       "id": "data-analysis-p11-visual-tiger-hunting-photograph-beside-the-january-23-post",
@@ -7274,7 +7464,8 @@
         "rationale": "刪去圖片後，文字仍完整交代人物、行動、地點和年份，所以圖片沒有增加另一個必寫事實。反過來，若只根據照片寫出姓名或日期，便會超出畫面可證明的內容。因此，圖片用來支持資料狀態，短文保留文字結論即可。",
         "handling": "不用描述照片構圖；直接寫文字已確認的歷史事例：*In 1923, an American tourist named Edgar Derby shot a tiger near Fanling.*"
       },
-      "authoredBlockSha256": "ae8493168b520aac8918142a700d632e941871f87266d0fe4649a64ee617bdc8"
+      "authoredBlockSha256": "ae8493168b520aac8918142a700d632e941871f87266d0fe4649a64ee617bdc8",
+      "displayOrder": 37
     },
     {
       "id": "data-analysis-p11-this-incident-apparently-became-so-famous-that",
@@ -7311,7 +7502,8 @@
         "rationale": "Task 8 可以用北美旅客來港獵虎的情況，卻無須斷言他們全因 Edgar Derby 的名氣而來。刪去這個推測不會失去旅客來源、年代、目的或地點，還可避免把 apparently 改寫成確定因果。",
         "handling": "不寫事件名氣造成旅遊潮的因果；直接保留下一句已交代的旅客活動。"
       },
-      "authoredBlockSha256": "4d5c143a09d35bdf64a25c3ba8c8def131f81d5f2c5060dc4500b04e9b2dc56e"
+      "authoredBlockSha256": "4d5c143a09d35bdf64a25c3ba8c8def131f81d5f2c5060dc4500b04e9b2dc56e",
+      "displayOrder": 38
     },
     {
       "id": "data-analysis-p11-lots-of-tourists-from-north-america-used-to-come-to-hong-kong-in",
@@ -7351,7 +7543,8 @@
         "rationale": "只寫「北美旅客來港」仍未交代他們進行甚麼活動；只寫「有人獵虎」又會失去旅客來源和 1920 年代背景。把兩部分合併，才能完整回答誰在何時來香港做甚麼。",
         "handling": "和下一小句合併：*In the 1920s, many North American tourists came to the New Territories to hunt tigers.*"
       },
-      "authoredBlockSha256": "0af38a5acbf75eba945d0be8341ae24bacc09fd56a265eb54564d214cdae4a2d"
+      "authoredBlockSha256": "0af38a5acbf75eba945d0be8341ae24bacc09fd56a265eb54564d214cdae4a2d",
+      "displayOrder": 39
     },
     {
       "id": "data-analysis-p11-to-go-tiger-hunting-in-the-new-territories",
@@ -7388,7 +7581,8 @@
         "rationale": "如果刪去這句，前文只會留下旅客來源和到訪香港的時間，讀者不知道這項旅遊有何特色。它有獨立內容價值；由於主語、來源和年代都在前一小句，所以必須合併寫入。",
         "handling": "合併寫成：*In the 1920s, many North American tourists came to the New Territories to hunt tigers.*"
       },
-      "authoredBlockSha256": "34f53d01b139bea9c5d00f38861f8e32a161b2121d7433c90d767210d096e136"
+      "authoredBlockSha256": "34f53d01b139bea9c5d00f38861f8e32a161b2121d7433c90d767210d096e136",
+      "displayOrder": 40
     },
     {
       "id": "data-analysis-p11-though-none-were-as-successful-as-mr-derby",
@@ -7429,7 +7623,8 @@
         "rationale": "Task 8 只需用獵虎說明 1920 年代的旅遊活動。北美旅客來港獵虎和 Derby 的具體事例已能完整做到這一點；加入誰較「成功」不會增加另一項活動、年代或地點，還可能令短文偏離旅遊主題。",
         "handling": "不寫入短文；保留「不少北美旅客來港獵虎」及 Derby 的具體事例即可。"
       },
-      "authoredBlockSha256": "0e84732b3afa976ac50288eb71837d51fa2030dfc031bcc9f7422c4b3aa7a1a7"
+      "authoredBlockSha256": "0e84732b3afa976ac50288eb71837d51fa2030dfc031bcc9f7422c4b3aa7a1a7",
+      "displayOrder": 41
     },
     {
       "id": "data-analysis-p11-and-we-worry-about-wild-boars",
@@ -7466,7 +7661,8 @@
         "rationale": "刪去這句後，獵虎事件和旅遊活動仍然完整。把野豬寫入短文會把篇幅轉到現代議題，不能幫助完成「The Way It Was」。",
         "handling": "不用寫入 Task 8。"
       },
-      "authoredBlockSha256": "94fb16c156264b89c6291cd74bc730ddaa84fe86f22c928eeb7a4d3249632dd9"
+      "authoredBlockSha256": "94fb16c156264b89c6291cd74bc730ddaa84fe86f22c928eeb7a4d3249632dd9",
+      "displayOrder": 42
     },
     {
       "id": "data-analysis-p11-january-15th-2013",
@@ -7503,7 +7699,8 @@
         "rationale": "刪去刊登日期後，表格的年份、房價和人力車牌照數字完全不受影響。Task 8 沒有要求介紹網誌發布時間。",
         "handling": "不用寫入短文。"
       },
-      "authoredBlockSha256": "21ef99387164346521d83c2d2ded6d6736a2184b436dad01bd95d4753ebfc32f"
+      "authoredBlockSha256": "21ef99387164346521d83c2d2ded6d6736a2184b436dad01bd95d4753ebfc32f",
+      "displayOrder": 43
     },
     {
       "id": "data-analysis-p11-i-love-random-historical-statistics",
@@ -7540,7 +7737,8 @@
         "rationale": "作者的喜好不會改變表格所顯示的 1928 和 2013 差異。刪去這句後，考生仍可準確運用所有數字，所以不值得佔用答案篇幅。",
         "handling": "不用寫入短文；直接閱讀表格標題、年份、行標籤和數值。"
       },
-      "authoredBlockSha256": "9077d2935aaa1afbcbea7e92eafb5f4b954fa2eb87f49fcdd6cab1390eb1e4e0"
+      "authoredBlockSha256": "9077d2935aaa1afbcbea7e92eafb5f4b954fa2eb87f49fcdd6cab1390eb1e4e0",
+      "displayOrder": 44
     },
     {
       "id": "data-analysis-p11-visual-dragon-hotel-room-price-comparison-1928-and-2013",
@@ -7583,7 +7781,8 @@
         "rationale": "如果刪去這一行，短文仍有交通和獵虎例子，但會失去一項直接反映住宿成本的量化證據。數字與題目年代高度相關，也能在一句內交代，因此保留可令文章內容更具體。答案必須保留 “in today's money” 的比較基準，避免把 10,300 當成 1928 年的票面金額。",
         "handling": "可寫：*A night at the Dragon Hotel in 1928 cost the equivalent of about $10,300 today, compared with $4,200 in 2013.*"
       },
-      "authoredBlockSha256": "293c4657a45c1a4f58bf525cd6637b064f42c0967df79edf610915a31334385b"
+      "authoredBlockSha256": "293c4657a45c1a4f58bf525cd6637b064f42c0967df79edf610915a31334385b",
+      "displayOrder": 45
     },
     {
       "id": "data-analysis-p11-visual-hong-kong-rickshaw-licence-comparison-1928-and-2013",
@@ -7625,7 +7824,8 @@
         "rationale": "單憑牌照數量只能證明兩個年份的數量差異，不能自行證明每一部人力車都由旅客使用；旁邊文字才交代它受旅客歡迎。Task 8 篇幅約 150 字，刪去 3,243 和 2 兩個數字後，酒店馬房、馬車和「人力車受旅客歡迎」仍完整交代昔日本地交通。數字因此用來支持「昔日很常見」的結論，無須逐項抄入成品。",
         "handling": "保留由表格和相鄰文字共同支持的結論：*Rickshaws were also common and popular with tourists.* 不寫 3,243 和 2。"
       },
-      "authoredBlockSha256": "aca6f0a4c46907e43447d5df85ee314ed77a144ef9b33c82b2886ab98e0d927a"
+      "authoredBlockSha256": "aca6f0a4c46907e43447d5df85ee314ed77a144ef9b33c82b2886ab98e0d927a",
+      "displayOrder": 46
     },
     {
       "id": "data-analysis-p11-rickshaws-were-always-popular-with-the-tourists",
@@ -7662,7 +7862,8 @@
         "rationale": "這句提供表格不能獨立證明的旅客關係，因此核心意思要保留。牌照數字則令「受歡迎」更具體；把文字和數字合併，可避免兩句重複談人力車。",
         "handling": "合併寫成：*Rickshaws were popular with tourists, and Hong Kong had 3,243 rickshaw licences in 1928.*"
       },
-      "authoredBlockSha256": "5a2dbf6c51413357c01c4eeb4c2804540cbd301b89557f111bf87da59db08730"
+      "authoredBlockSha256": "5a2dbf6c51413357c01c4eeb4c2804540cbd301b89557f111bf87da59db08730",
+      "displayOrder": 47
     },
     {
       "id": "data-analysis-p11-a-great-pity-they-ve-gone",
@@ -7703,7 +7904,8 @@
         "rationale": "刪去感嘆後，人力車受旅客歡迎及 3,243 個牌照兩項歷史內容仍然完整。Task 8 的短篇文章篇幅有限，保留可核對的歷史資料比轉述網誌作者的懷舊情緒更有效。",
         "handling": "不用寫入短文。"
       },
-      "authoredBlockSha256": "cbad2e66d2e6f6f87f33c9752d10e1536a6a4ba4ee12f490a55d7b32d7ef97a7"
+      "authoredBlockSha256": "cbad2e66d2e6f6f87f33c9752d10e1536a6a4ba4ee12f490a55d7b32d7ef97a7",
+      "displayOrder": 48
     },
     {
       "id": "data-analysis-p11-here-s-a-photo-of-the-dragon-hotel-from-the-1920s",
@@ -7744,7 +7946,8 @@
         "rationale": "Task 8 的可寫內容已由 Mei Cheng 的訪問、房價表格和交通資料提供。圖片身分有助核對來源，但沒有增加一項必須描述的旅遊活動。刪去圖片描述後，短文仍可完整介紹酒店和昔日旅遊。",
         "handling": "不用寫「網誌附有一張照片」；如使用酒店資料，直接寫相關歷史事實。"
       },
-      "authoredBlockSha256": "aaf9f7f17f7e92e4d18817ac02b270cee93951b3f0727d7724d500c1e4847781"
+      "authoredBlockSha256": "aaf9f7f17f7e92e4d18817ac02b270cee93951b3f0727d7724d500c1e4847781",
+      "displayOrder": 49
     },
     {
       "id": "data-analysis-p11-visual-1920s-dragon-hotel-photograph",
@@ -7781,7 +7984,8 @@
         "rationale": "刪去圖片後，所有可核對的 Task 8 內容仍由文字和表格完整提供。從模糊街景推斷精確車種、數量或用途會超出畫面可證明的內容，因此不把圖片提升成獨立答案事實。",
         "handling": "不用描述照片；直接使用文字和表格已確認的酒店、房價及人力車資料。"
       },
-      "authoredBlockSha256": "ad112e2a84743ad117c548fe49fcf6de382d85f5a50ac88e13bdc493cc1571cf"
+      "authoredBlockSha256": "ad112e2a84743ad117c548fe49fcf6de382d85f5a50ac88e13bdc493cc1571cf",
+      "displayOrder": 50
     },
     {
       "id": "data-analysis-p11-happy-100th-anniversary",
@@ -7818,7 +8022,8 @@
         "rationale": "Task 8 要集中介紹 1920 年代的旅遊情況。百周年祝賀屬現代網誌內容，刪去後不會失去任何 1920 年代交通、住宿、旅客或活動資料。",
         "handling": "不用寫入 Task 8。"
       },
-      "authoredBlockSha256": "3938018ae3337cfabeb1a4a889b116cfedf0f730d937fdb528c5eecb2a61effd"
+      "authoredBlockSha256": "3938018ae3337cfabeb1a4a889b116cfedf0f730d937fdb528c5eecb2a61effd",
+      "displayOrder": 51
     },
     {
       "id": "data-analysis-p11-this-is-the-last-page-of-the-part-b2-data-file",
@@ -7859,7 +8064,8 @@
         "rationale": "刪去這句後，三項任務的題目、事實、理由和例子全部保持不變。它也無法獨立支持任何答案結論。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "4ff697bb4a7185e973888f8268e0748ed12b2e8fe28e213e3564744f241e276b"
+      "authoredBlockSha256": "4ff697bb4a7185e973888f8268e0748ed12b2e8fe28e213e3564744f241e276b",
+      "displayOrder": 52
     },
     {
       "id": "data-analysis-p11-sources-of-materials-used-in-this-paper-will-be-acknowledged-at-a-later",
@@ -7896,7 +8102,8 @@
         "rationale": "這項聲明沒有提供香港旅遊、Queenie 稿件修改或旅遊正面影響的任何內容；刪去後三篇答案完全不變。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "6d74aef22bfe0d91434a204bef9759a06252812360b2e59a433479cae88e850e"
+      "authoredBlockSha256": "6d74aef22bfe0d91434a204bef9759a06252812360b2e59a433479cae88e850e",
+      "displayOrder": 53
     },
     {
       "id": "data-analysis-p11-2013-dse-eng-lang-3-b2-df-2-61-through-2013-dse-eng",
@@ -7933,7 +8140,247 @@
         "rationale": "頁碼和文件編碼沒有提供旅遊歷史、稿件修改或旅遊影響；刪去後三篇答案的內容完全不變。",
         "handling": "不用寫入任何答案。"
       },
-      "authoredBlockSha256": "da250d970b0a0cd7a2937d341dcceef457b1e46dc6095e879502df6d2784baa1"
+      "authoredBlockSha256": "da250d970b0a0cd7a2937d341dcceef457b1e46dc6095e879502df6d2784baa1",
+      "displayOrder": 54
+    }
+  ],
+  "sourceSequence": [
+    "doc-2013-mei-interview",
+    "doc-2013-historian-blog",
+    "doc-2013-queenie-review",
+    "doc-2013-editorial-minutes",
+    "doc-2013-writers-guidelines",
+    "doc-2013-kevin-letter",
+    "doc-2013-see-the-world",
+    "doc-2013-tourism-forum"
+  ],
+  "displayStepIds": [
+    "data-analysis-p10-hong-kong-tourism-past-and-present",
+    "data-analysis-p10-visual-interviewee-mei-cheng-date-of-interview-3rd-march-2013-location-dragon-hotel",
+    "data-analysis-p10-personal-background-age-97",
+    "data-analysis-p10-father-manager-dragon-hotel-dh",
+    "data-analysis-p10-mei-grew-up-in-dh",
+    "data-analysis-p10-100th-anniversary-of-the-dh",
+    "data-analysis-p10-dh-opened-in-1913-125-staff-48-rooms",
+    "data-analysis-p10-used-by-japanese-army-in-2nd-world-war",
+    "data-analysis-p10-100th-anniversary-ball-planned-for-october-2013-mei-to-be-guest-of-honour",
+    "data-analysis-p10-opening-of-new-spa-facilities-in-december",
+    "data-analysis-p10-transport-in-1920-s",
+    "data-analysis-p10-dh-had-stables-for-horses-like-other-hotels",
+    "data-analysis-p10-not-like-now",
+    "data-analysis-p10-people-used-to-hire-horse-carriage",
+    "data-analysis-p10-now-taxis-she-doesn-t-like-taxis-pollution",
+    "data-analysis-p10-types-of-people",
+    "data-analysis-p10-interntn-l-tourists-then-richer-more-glamorous",
+    "data-analysis-p10-dh-had-extra-rooms-for-servants",
+    "data-analysis-p10-when-she-was-a-girl-always-saw-tourists-travel-with-servants",
+    "data-analysis-p10-tourists-used-to-have-so-much-luggage",
+    "data-analysis-p10-before-had-different-outfits-for-dinner-etc",
+    "data-analysis-p10-now-amount-of-luggage",
+    "data-analysis-p10-things-tourists-did",
+    "data-analysis-p10-mei-liked-watching-people-dance-after-dinner",
+    "data-analysis-p10-ladies-beautiful-wanted-to-be-like-them",
+    "data-analysis-p11-new-territories-historian-blog-page",
+    "data-analysis-p11-visual-browser-frame-menu-labels-nt-historian-title-bar-url-and-new-territories",
+    "data-analysis-p11-dr-laurence-lieu-is-a-lecturer-at-the-department-of-history-at-hong",
+    "data-analysis-p11-january-23rd-2013",
+    "data-analysis-p11-this-week-local-historian-ip-ling-fung-published-fauna-of-hong-kong-1850",
+    "data-analysis-p11-i-was-interested-to-read-that",
+    "data-analysis-p11-there-was-still-tiger-hunting-going-on-in-hong-kong-in-the-first",
+    "data-analysis-p11-this-photo-is-of-an-american-tourist-mr-edgar-derby",
+    "data-analysis-p11-who-shot-this-tiger",
+    "data-analysis-p11-in-lung-yeuk-tau-near-fanling",
+    "data-analysis-p11-in-1923",
+    "data-analysis-p11-visual-tiger-hunting-photograph-beside-the-january-23-post",
+    "data-analysis-p11-this-incident-apparently-became-so-famous-that",
+    "data-analysis-p11-lots-of-tourists-from-north-america-used-to-come-to-hong-kong-in",
+    "data-analysis-p11-to-go-tiger-hunting-in-the-new-territories",
+    "data-analysis-p11-though-none-were-as-successful-as-mr-derby",
+    "data-analysis-p11-and-we-worry-about-wild-boars",
+    "data-analysis-p11-january-15th-2013",
+    "data-analysis-p11-i-love-random-historical-statistics",
+    "data-analysis-p11-visual-dragon-hotel-room-price-comparison-1928-and-2013",
+    "data-analysis-p11-visual-hong-kong-rickshaw-licence-comparison-1928-and-2013",
+    "data-analysis-p11-rickshaws-were-always-popular-with-the-tourists",
+    "data-analysis-p11-a-great-pity-they-ve-gone",
+    "data-analysis-p11-here-s-a-photo-of-the-dragon-hotel-from-the-1920s",
+    "data-analysis-p11-visual-1920s-dragon-hotel-photograph",
+    "data-analysis-p11-happy-100th-anniversary",
+    "data-analysis-p11-this-is-the-last-page-of-the-part-b2-data-file",
+    "data-analysis-p11-sources-of-materials-used-in-this-paper-will-be-acknowledged-at-a-later",
+    "data-analysis-p11-2013-dse-eng-lang-3-b2-df-2-61-through-2013-dse-eng",
+    "data-analysis-p07-notes-from-the-editorial-team-on-queenie-lau-s-article",
+    "data-analysis-p07-editorial-team-submitted-article-comments",
+    "data-analysis-p07-visual-issue-vol-12-june-2013-submission-reviewed-on-5th-april-2013",
+    "data-analysis-p07-visual-writer-queenie-lau-topic-plastic-surgery-holidays-thailand",
+    "data-analysis-p07-visual-form-labels-images-title-no-of-words-comment-if-any-publish-reviewer",
+    "data-analysis-p07-reviewer-james-lee",
+    "data-analysis-p07-remind-her-about-letting-us-have-images",
+    "data-analysis-p07-how-many-we-need",
+    "data-analysis-p07-the-format",
+    "data-analysis-p07-and-source",
+    "data-analysis-p07-title-is-missing",
+    "data-analysis-p07-remember-there-s-a-limit-on-number-of-characters",
+    "data-analysis-p07-visual-no-of-words-1200",
+    "data-analysis-p07-what-s-the-word-limit-for-this-issue",
+    "data-analysis-p07-please-check-and-then-tell-her",
+    "data-analysis-p07-visual-publish-yes-with-changes-is-checked",
+    "data-analysis-p07-queenie-needs-contacting-about-the-above",
+    "data-analysis-p07-also-the-spelling-of-thai-place-names-she-needs-to-check-these-carefully",
+    "data-analysis-p07-and-ask-her-if-all-the-details-in-the-article-are-accurate",
+    "data-analysis-p07-follow-this-up-with-her-directly",
+    "data-analysis-p07-2013-dse-eng-lang-3-b2-df-7-66",
+    "data-analysis-p05-minutes-from-editorial-meeting-at-asia-life-magazine-editorial-meeting",
+    "data-analysis-p05-visual-meeting-metadata-attendance-list-and-numbered-agenda-structure",
+    "data-analysis-p05-confirmation-of-minutes",
+    "data-analysis-p05-matters-arising",
+    "data-analysis-p05-upcoming-issue",
+    "data-analysis-p05-ideas-for-the-next-issue-were-discussed",
+    "data-analysis-p05-three-topics-were-decided-unusual-travel-and-tourism-buying-a-new-car-and",
+    "data-analysis-p05-the-main-focus-would-be-on-unusual-travel-and-tourism",
+    "data-analysis-p05-writers",
+    "data-analysis-p05-jl-agreed-to-contact-tony-kwok-and-queenie-lau-and-ask-them-to",
+    "data-analysis-p05-ml-reminded-the-editorial-team-to-follow-the-new-2013-guidelines-for-publication",
+    "data-analysis-p05-cw-reminded-everyone-that-writers-should-be-encouraged-to-submit-15-20-images",
+    "data-analysis-p05-and-that-the-editorial-team-would-choose-5-for-each-article-accepted-for",
+    "data-analysis-p05-deadlines-for-articles",
+    "data-analysis-p05-all-agreed-to-set-the-deadline-for-30th-april",
+    "data-analysis-p05-payment",
+    "data-analysis-p05-it-was-agreed-that-the-payment-to-writers-would-be-hkd-1000-per",
+    "data-analysis-p05-jl-confirmed-that-this-would-include-both-text-and-pictures-used",
+    "data-analysis-p05-next-meeting",
+    "data-analysis-p05-the-next-meeting-date-was-decided-as-6th-may",
+    "data-analysis-p05-to-give-the-team-time-to-read-through-any-submitted-articles",
+    "data-analysis-p05-a-o-b",
+    "data-analysis-p05-vs-reported-that-the-word-limit-for-articles-in-the-next-issue-would",
+    "data-analysis-p05-all-writers-would-be-informed-by-email",
+    "data-analysis-p06-2013-writers-guidelines-for-publication-memo",
+    "data-analysis-p06-visual-memo-fields-to-from-date-subject-and-eight-numbered-rules",
+    "data-analysis-p06-please-note-the-new-submission-guidelines-with-effect-from-1st-february-2013",
+    "data-analysis-p06-all-articles-must-be-submitted-on-time",
+    "data-analysis-p06-to-allow-the-editorial-team-time-to-read-and-suggest-any-revisions",
+    "data-analysis-p06-late-articles-will-not-be-considered-for-publication",
+    "data-analysis-p06-copyright-any-materials-used-e-g-photographs-must-not-breach-copyright",
+    "data-analysis-p06-writers-should-state-the-source-of-images",
+    "data-analysis-p06-images-for-articles-soft-copy",
+    "data-analysis-p06-high-resolution",
+    "data-analysis-p06-jpeg-file-format",
+    "data-analysis-p06-refer-to-the-word-limit-set-in-editorial-meetings",
+    "data-analysis-p06-as-this-may-vary-from-issue-to-issue",
+    "data-analysis-p06-titles-must-not-be-more-than-80-characters-long",
+    "data-analysis-p06-style-of-article-to-be-decided-by-the-writer-unless-otherwise-indicated-by",
+    "data-analysis-p06-asia-life-magazine-retains-the-rights-to-any-articles-published",
+    "data-analysis-p06-once-an-article-is-accepted-for-publication-payment-will-be-made",
+    "data-analysis-p10-letter-printed-from-kevin-hui-in-asia-life-magazine-march-issue",
+    "data-analysis-p10-dear-sir",
+    "data-analysis-p10-i-m-writing-about-the-effects-of-tourism",
+    "data-analysis-p10-i-used-to-be-a-travel-agent-and-i-ve-travelled-to-many",
+    "data-analysis-p10-and-i-have-observed-that-the-effects-of-tourism-are-increasingly-negative",
+    "data-analysis-p10-recently-the-brazilian-government-discovered-a-lost-tribe-of-people-living-deep-inside",
+    "data-analysis-p10-instead-of-using-the-tribe-to-generate-more-tourism-they-have-decided-to",
+    "data-analysis-p10-the-government-even-has-guards-to-stop-everyone-especially-tourists-going-into-those",
+    "data-analysis-p10-i-couldn-t-agree-more-with-this-decision",
+    "data-analysis-p10-now-these-tribal-groups-can-live-immersed-in-their-own-traditions",
+    "data-analysis-p10-and-without-being-negatively-influenced-by-anyone-from-outside-their-own-community-or",
+    "data-analysis-p10-yours-faithfully-kevin-hui-shatin",
+    "data-analysis-p10-2013-dse-eng-lang-3-b2-df-10-69",
+    "data-analysis-p08-transcript-excerpt-of-tv-travel-show-see-the-world",
+    "data-analysis-p08-ceci-yip-video-clip-extract-1",
+    "data-analysis-p08-we-ve-all-heard-of-student-gap-years-where-students-take-a-year",
+    "data-analysis-p08-some-go-to-places-like-south-america-and-live-with-the-natives-even",
+    "data-analysis-p08-but-did-you-know-that",
+    "data-analysis-p08-there-are-more-people-going-to-live-with-native-tribes-in-countries-in",
+    "data-analysis-p08-welcome-to-a-really-new-kind-of-culture-tourism",
+    "data-analysis-p08-i-m-in-kenya-and-i-m-going-to-a-small-village-called",
+    "data-analysis-p08-to-find-out-what-the-impact-might-be-on-local-people",
+    "data-analysis-p08-ceci-yip-video-clip-extract-2",
+    "data-analysis-p08-repeated-speaker-labels-kemi-and-ceci",
+    "data-analysis-p08-i-ve-got-with-me-now-kemi-kemi",
+    "data-analysis-p08-you-re-a-teacher-here-in-sauri",
+    "data-analysis-p08-what-do-you-think-about-the-effect-of-tourism-on-local-people",
+    "data-analysis-p08-i-think-generally-that-it-s-a-good-thing-i-d-say-positive",
+    "data-analysis-p08-really-well-that-s-encouraging-how-do-you-mean-positive",
+    "data-analysis-p08-well-for-example",
+    "data-analysis-p08-in-sauri-people-are-starting-to-share-ideas-with-tourists",
+    "data-analysis-p08-oh-really",
+    "data-analysis-p08-you-mean-sharing-practical-ideas",
+    "data-analysis-p08-yes",
+    "data-analysis-p08-last-year-a-young-man-from-turkey-yusuf-came-to-the-village",
+    "data-analysis-p08-and-helped-us-create-a-village-webpage",
+    "data-analysis-p08-so-we-have-the-sauri-village-homepage-on-the-internet",
+    "data-analysis-p08-it-s-got-a-lot-of-information-about-the-village-that-visitors-can",
+    "data-analysis-p08-i-heard-that-there-was-a-writer-who-came-to-the-village",
+    "data-analysis-p08-yes-yes",
+    "data-analysis-p08-a-very-nice-lady-called-mrs-jessica-glasser",
+    "data-analysis-p08-we-have-a-great-tradition-of-story-telling",
+    "data-analysis-p08-and-together-with-the-local-people-mrs-glasser-wrote-down-some-of-the",
+    "data-analysis-p08-and-helped-us-to-get-those-published",
+    "data-analysis-p08-so-that-anybody-who-reads-the-book-learns-about-our-traditions",
+    "data-analysis-p08-so-it-really-does-sound-like",
+    "data-analysis-p08-tourism-is-helping-you-keep-your-culture-alive-in-a-real-way",
+    "data-analysis-p08-2013-dse-eng-lang-3-b2-df-8-67",
+    "data-analysis-p09-visual-web-forum-page-headed-tourism-and-local-people",
+    "data-analysis-p09-visual-eleven-post-headers-with-usernames-dates-and-times",
+    "data-analysis-p09-i-ve-been-checking-out-this-immersion-holiday-stuff",
+    "data-analysis-p09-anyone-else-heard-of-that",
+    "data-analysis-p09-yeah",
+    "data-analysis-p09-it-s-when-you-go-and-live-like-a-local-person",
+    "data-analysis-p09-you-can-go-and-live-with-indigenous-people-in-south-america",
+    "data-analysis-p09-stuff-like-that",
+    "data-analysis-p09-but-doing-this-is-the-same-as-all-tourism-it-changes-the-local",
+    "data-analysis-p09-i-ll-never-go-on-holiday",
+    "data-analysis-p09-any-kind-of-tourism-is-really-unfair",
+    "data-analysis-p09-like-i-mean",
+    "data-analysis-p09-the-indigenous-people-will-never-get-to-visit-the-tourists-countries",
+    "data-analysis-p09-that-must-really-affect-their-self-esteem",
+    "data-analysis-p09-bloggal-it-is-fair",
+    "data-analysis-p09-at-least-they-have-some-money-because-tourists-go-to-their-countries",
+    "data-analysis-p09-they-can-buy-things-they-really-need-say-like-education-for-their-kids",
+    "data-analysis-p09-no-bloggal-s-kind-of-right",
+    "data-analysis-p09-some-tourists-just-laugh-at-the-local-people",
+    "data-analysis-p09-i-even-heard-that-one-group-of-tourists-were-throwing-money-and-food",
+    "data-analysis-p09-like-they-were-at-a-zoo",
+    "data-analysis-p09-thanks-erica8",
+    "data-analysis-p09-but-i-want-to-say-something-about-the-money-africa-anna-i-think",
+    "data-analysis-p09-the-risk-is-that-the-local-people-will-start-to-over-depend-on",
+    "data-analysis-p09-that-can-t-be-a-good-thing",
+    "data-analysis-p09-bloggal-yeah-but",
+    "data-analysis-p09-more-tourism-more-jobs",
+    "data-analysis-p09-pure-and-simple",
+    "data-analysis-p09-imagine-you-live-in-a-poor-country-you-can-get-a-job-easier",
+    "data-analysis-p09-there-is-one-good-thing-though",
+    "data-analysis-p09-governments-can-use-the-money-from-us-tourists-to-help-the-people",
+    "data-analysis-p09-like-when-i-was-in-africa-i-saw-lots-of-government-projects-to",
+    "data-analysis-p09-that-s-gotta-be-good-right",
+    "data-analysis-p09-erica8-yeah",
+    "data-analysis-p09-everyone-should-have-access-to-clean-water",
+    "data-analysis-p09-hey-guys-i-ve-got-a-question-though",
+    "data-analysis-p09-do-local-people-get-education-from-tourism",
+    "data-analysis-p09-not-sure-what-you-mean-coolkarma",
+    "data-analysis-p09-erica8-i-mean-like",
+    "data-analysis-p09-the-local-people-learn-some-things-from-tourists-like-language",
+    "data-analysis-p09-how-many-times-have-you-been-to-a-country-and-the-local-people",
+    "data-analysis-p09-that-comes-from-speaking-to-tourists",
+    "data-analysis-p09-2013-dse-eng-lang-3-b2-df-9-68"
+  ],
+  "podcastReviews": [
+    {
+      "id": "2013-review-podcast-tourism-in-the-past",
+      "sourceId": "doc-2013-mei-interview",
+      "noteFieldId": "notes-past",
+      "task": "A",
+      "title": "完成 Mei Cheng 訪問後：回看昔日旅遊錄音筆記",
+      "explanation": "Mei Cheng 是 Boss Letter 指定的 Task A 起點。完成整份訪問後，先回看 Stage 3 已完成的昔日旅遊筆記，再進入其餘暫定 Task A 文件。",
+      "afterStepId": "data-analysis-p10-ladies-beautiful-wanted-to-be-like-them"
+    },
+    {
+      "id": "2013-review-podcast-effects-of-tourism",
+      "sourceId": "doc-2013-kevin-letter",
+      "noteFieldId": "notes-effects",
+      "task": "C",
+      "title": "完成 Kevin Hui 來信後：回看旅遊影響錄音筆記",
+      "explanation": "Kevin Hui 來信是 Boss Letter 指定的 Task C 起點。完整讀完他的立場後，回看 Stage 3 已完成的旅遊影響筆記，再閱讀其餘暫定 Task C 文件。",
+      "afterStepId": "data-analysis-p10-2013-dse-eng-lang-3-b2-df-10-69"
     }
   ],
   "evidenceTypes": {
@@ -7946,6 +8393,9 @@
   }
 };
   model.steps = Object.freeze(model.steps.map(step => Object.freeze({...step, analysis:Object.freeze(step.analysis), legacyIds:Object.freeze(step.legacyIds)})));
+  model.sourceSequence = Object.freeze(model.sourceSequence);
+  model.displayStepIds = Object.freeze(model.displayStepIds);
+  model.podcastReviews = Object.freeze(model.podcastReviews.map(review => Object.freeze(review)));
   model.analysisSource = Object.freeze(model.analysisSource);
   model.evidenceTypes = Object.freeze(model.evidenceTypes);
   window.EDMUND_2013_B2_DATA_FILE = Object.freeze(model);

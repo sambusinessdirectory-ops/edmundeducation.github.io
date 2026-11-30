@@ -6,7 +6,7 @@ import {createRequire} from 'node:module';
 const require = createRequire(import.meta.url);
 const {chromium} = require('/Users/sammak/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 const base = process.argv[2] || 'http://127.0.0.1:4174';
-const outputDir = process.argv[3] || path.resolve('outputs/2013-b2-stage4-v3-v4-source-rebuilt');
+const outputDir = process.argv[3] || path.resolve('outputs/2013-b2-stage4-v4-task-route-reordered');
 fs.mkdirSync(outputDir, {recursive:true});
 
 const browser = await chromium.launch({headless:true});
@@ -27,10 +27,13 @@ const inventory = await page.evaluate(() => {
   return {
     version:runtime.version,
     ids:runtime.dataSteps.map(item => item.id),
+    sourceIds:runtime.dataSteps.map(item => item.sourceId),
     tasks:runtime.dataSteps.map(item => item.task),
     pages:runtime.dataSteps.map(item => item.page),
     bankCount:runtime.dataSteps.filter(item => item.bank).length,
     routeCount:runtime.dataSteps.filter(item => item.routeTarget).length,
+    routes:runtime.dataSteps.filter(item => item.routeTarget).map(item => ({id:item.id,index:item.index,destinationId:item.routeNode?.dataset.stepId || '',destinationIndex:runtime.dataSteps.findIndex(step=>step.id===item.routeNode?.dataset.stepId)})),
+    boundaryReviews:runtime.dataSteps.filter(item => item.boundaryPodcastReview).map(item => ({stepId:item.id,index:item.index,...item.boundaryPodcastReview})),
     authoredComplete:runtime.dataSteps.every(item => item.excerpt && item.chinese && item.type && item.decision && Object.values(item.analysis || {}).length === 4 && Object.values(item.analysis || {}).every(Boolean)),
     authoredLabelsComplete:runtime.dataSteps.every(item => Object.values(item.analysisLabels || {}).length === 4 && Object.values(item.analysisLabels || {}).every(Boolean)),
     authoredBlockHashesComplete:runtime.dataSteps.every(item => /^[a-f0-9]{64}$/.test(item.authoredBlockSha256 || '')),
@@ -42,13 +45,34 @@ const inventory = await page.evaluate(() => {
     missing:runtime.missingTargets
   };
 });
-assert.equal(inventory.version, '2013-b2-stage4-v3-v4-source-rebuilt');
+assert.equal(inventory.version, '2013-b2-stage4-v4-task-route-reordered');
 assert.equal(inventory.ids.length, 207);
 assert.equal(new Set(inventory.ids).size, inventory.ids.length);
-assert.deepEqual([...new Set(inventory.pages)], [5,6,7,8,9,10,11]);
+assert.deepEqual([...new Set(inventory.pages)], [10,11,7,5,6,8,9]);
 assert.deepEqual(inventory.pageCounts, {5:24,6:17,7:21,8:35,9:43,10:38,11:29});
+const sourceRuns=[];
+for (const sourceId of inventory.sourceIds) {
+  const current=sourceRuns.at(-1);
+  if (current?.sourceId===sourceId) current.count+=1;
+  else sourceRuns.push({sourceId,count:1});
+}
+assert.deepEqual(sourceRuns,[
+  {sourceId:'doc-2013-mei-interview',count:25},
+  {sourceId:'doc-2013-historian-blog',count:29},
+  {sourceId:'doc-2013-queenie-review',count:21},
+  {sourceId:'doc-2013-editorial-minutes',count:24},
+  {sourceId:'doc-2013-writers-guidelines',count:17},
+  {sourceId:'doc-2013-kevin-letter',count:13},
+  {sourceId:'doc-2013-see-the-world',count:35},
+  {sourceId:'doc-2013-tourism-forum',count:43}
+]);
 assert.equal(inventory.bankCount, 62);
 assert.equal(inventory.routeCount, 6);
+assert.ok(inventory.routes.every(route => route.destinationId && route.destinationIndex >= 0 && route.destinationIndex < route.index));
+assert.deepEqual(inventory.boundaryReviews.map(review=>({index:review.index,id:review.id,noteFieldId:review.noteFieldId,task:review.task})),[
+  {index:24,id:'2013-review-podcast-tourism-in-the-past',noteFieldId:'notes-past',task:'A'},
+  {index:128,id:'2013-review-podcast-effects-of-tourism',noteFieldId:'notes-effects',task:'C'}
+]);
 assert.equal(inventory.authoredComplete, true);
 assert.equal(inventory.authoredLabelsComplete, true);
 assert.equal(inventory.authoredBlockHashesComplete, true);
@@ -117,6 +141,20 @@ assert.ok(await page.locator('.curation-mask:not([hidden])').count() > 0);
 await page.locator('#curation-spotlight').uncheck();
 assert.equal(await page.locator('.curation-mask:not([hidden])').count(), 0);
 
+for (const [reviewIndex, review] of inventory.boundaryReviews.entries()) {
+  await page.evaluate(id => window.__EDMUND_2013_SUPER_CURATION__.goToId(id), review.stepId);
+  await page.waitForFunction(id => window.__EDMUND_2013_SUPER_CURATION__.getState().dataCurrentStepId === id, review.stepId);
+  const card=page.locator(`.curation-boundary-review[data-review-id="${review.id}"]`);
+  assert.equal(await card.count(),1);
+  assert.ok(await card.locator('.curation-boundary-review-generated li').count()>0);
+  if (reviewIndex === 0) {
+    await card.scrollIntoViewIfNeeded();
+    await page.screenshot({path:path.join(outputDir, '02-podcast-review-boundary.png'), fullPage:false});
+  }
+}
+await page.evaluate(id => window.__EDMUND_2013_SUPER_CURATION__.goToId(id), inventory.ids[0]);
+await page.waitForFunction(id => window.__EDMUND_2013_SUPER_CURATION__.getState().dataCurrentStepId === id, inventory.ids[0]);
+
 const snapshot = async index => page.evaluate(currentIndex => {
   const runtime = window.__EDMUND_2013_SUPER_CURATION__;
   return {
@@ -136,7 +174,7 @@ for (let index = 0; index < inventory.ids.length; index += 1) {
   assert.deepEqual(view.future, [], `future Stage 4 ink leaked at ${index + 1}`);
   assert.ok(view.current >= 1);
   if (index === 103) await page.screenshot({path:path.join(outputDir, '02-representative-middle-step.png'), fullPage:false});
-  if (inventory.sourceLines[index] === 2259) await page.screenshot({path:path.join(outputDir, '03-source-reference-step.png'), fullPage:false});
+  if (inventory.sourceLines[index] === 2030) await page.screenshot({path:path.join(outputDir, '03-source-reference-step.png'), fullPage:false});
   await page.locator('#curation-next').click();
 }
 
@@ -192,4 +230,4 @@ assert.equal(await page.locator('#curation-step-count').textContent(), '101 / 20
 assert.deepEqual(errors, []);
 
 await browser.close();
-console.log(JSON.stringify({ok:true, steps:inventory.ids.length, bank:inventory.bankCount, routes:inventory.routeCount, screenshots:4}, null, 2));
+console.log(JSON.stringify({ok:true, steps:inventory.ids.length, bank:inventory.bankCount, routes:inventory.routeCount, screenshots:5}, null, 2));
