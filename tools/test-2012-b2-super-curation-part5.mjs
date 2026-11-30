@@ -41,16 +41,16 @@ const shot=async(name,id,spotlight=false)=>{
 };
 
 try{
-  await page.goto(`${baseUrl}/paper3/2012-b2/?curation=5&v=2012b2p5v16`,{waitUntil:'domcontentloaded'});
+  await page.goto(`${baseUrl}/paper3/2012-b2/?curation=5&v=2012b2p5v17`,{waitUntil:'domcontentloaded'});
   await page.evaluate(()=>localStorage.clear());
   await page.reload({waitUntil:'domcontentloaded'});
   await page.waitForFunction(()=>window.EDMUND_2012_B2_STAGE5_DEBUG?.getState().activeStage===5);
   for(const expected of [
-    'super-curation-stage2.js?v=2012b2p2v15',
-    'super-curation-stage3.js?v=2012b2p3v14',
-    'super-curation-stage4.js?v=2012b2p5v16',
-    'super-curation-stage5.js?v=2012b2p5v16',
-    'super-curation.css?v=2012b2p5v16'
+    'super-curation-stage2.js?v=2012b2p2v16',
+    'super-curation-stage3.js?v=2012b2p3v15',
+    'super-curation-stage4.js?v=2012b2p5v17',
+    'super-curation-stage5.js?v=2012b2p5v17',
+    'super-curation.css?v=2012b2p5v17'
   ]) assert.ok(loadedUrls.some(url=>url.includes(expected)),`fresh cache chain did not request ${expected}`);
   assert.equal(await page.locator('#curation-step-id,#p2-step-id,#p3-step-id,#p4-step-id,#p5-step-id').count(),0,'no visible STEP ID elements remain in Stages 1–5');
   assert.equal((await page.locator('body').innerText()).includes('STEP ID'),false,'no STEP ID copy remains visible');

@@ -6,7 +6,7 @@
   if (!document.querySelector('link[data-curation-stage="3-style"]')) {
     const style = document.createElement('link');
     style.rel = 'stylesheet';
-    style.href = 'super-curation.css?v=2012b2p5v16';
+    style.href = 'super-curation.css?v=2012b2p5v17';
     style.dataset.curationStage = '3-style';
     document.head.append(style);
   }
@@ -245,8 +245,8 @@
       <button type="button" class="curation-stage-item${partOne.getState().stageComplete ? ' done' : ''}" data-stage="instruction"><span class="curation-stage-dot">${partOne.getState().stageComplete ? '✓' : '1'}</span><span class="curation-stage-label">任務指示</span><span class="curation-stage-count">${partOne.getState().completedIds.length}/${partOne.steps.length}</span></button>
       <button type="button" class="curation-stage-item${partTwo.getState().categoryStageComplete ? ' done' : ''}" data-stage="categorize"><span class="curation-stage-dot">${partTwo.getState().categoryStageComplete ? '✓' : '2'}</span><span class="curation-stage-label">資料分類</span><span class="curation-stage-count">${partTwo.getState().categoryCompletedIds.length}/${partTwo.steps.length}</span></button>
       <button type="button" class="curation-stage-item active" data-stage="podcast" aria-current="step"><span class="curation-stage-dot">3</span><span class="curation-stage-label">聽錄音</span><span class="curation-stage-count">0/${steps.length}</span></button>
-      <button type="button" class="curation-stage-item" data-stage="data" disabled><span class="curation-stage-dot">4</span><span class="curation-stage-label">逐句取證</span><span class="curation-stage-count">未實作</span></button>
-      <button type="button" class="curation-stage-item" data-stage="writing" disabled><span class="curation-stage-dot">5</span><span class="curation-stage-label">三篇寫作</span><span class="curation-stage-count">未實作</span></button>
+      <button type="button" class="curation-stage-item" data-stage="data"><span class="curation-stage-dot">4</span><span class="curation-stage-label">逐句取證</span><span class="curation-stage-count">可選擇</span></button>
+      <button type="button" class="curation-stage-item" data-stage="writing"><span class="curation-stage-dot">5</span><span class="curation-stage-label">三篇寫作</span><span class="curation-stage-count">可選擇</span></button>
     </div>`;
 
   const dock = el('aside', 'curation-dock p3-curation-dock');
@@ -924,7 +924,7 @@
   function loadStageFourController() {
     if (document.querySelector('[data-curation-stage="4-controller"]')) return;
     const controller=document.createElement('script');
-    controller.src='super-curation-stage4.js?v=2012b2p5v16';
+    controller.src='super-curation-stage4.js?v=2012b2p5v17';
     controller.dataset.curationStage='4-controller';
     document.head.append(controller);
   }
@@ -932,7 +932,7 @@
     if (window.EDMUND_2012_B2_STAGE4) { loadStageFourController(); return; }
     if (document.querySelector('[data-curation-stage="4-data"]')) return;
     const data=document.createElement('script');
-    data.src='super-curation-stage4-data.js?v=2012b2p5v16';
+    data.src='super-curation-stage4-data.js?v=2012b2p5v17';
     data.dataset.curationStage='4-data';
     data.addEventListener('load',loadStageFourController,{once:true});
     document.head.append(data);
@@ -940,7 +940,7 @@
   if (window.EDMUND_2012_B2_STAGE4_ANALYSIS) loadStageFourData();
   else {
     const analysis=document.createElement('script');
-    analysis.src='super-curation-stage4-analysis.js?v=2012b2p5v16';
+    analysis.src='super-curation-stage4-analysis.js?v=2012b2p5v17';
     analysis.dataset.curationStage='4-analysis';
     analysis.addEventListener('load',loadStageFourData,{once:true});
     document.head.append(analysis);

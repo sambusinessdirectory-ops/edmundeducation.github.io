@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2016-b2-cumulative-stage-annotations-v1",
-  "scope": "2014 DSE Paper 3 B2 complete five-stage release and concurrent 2022 B2 V4 review candidate, with 2012 governed evidence retained plus 2016 B2 direct Stage 2–4 cumulative earlier-stage annotations and the retained Stage 4 Type 6 correction",
+  "release": "2012-b2-five-stage-rail-availability-v1",
+  "scope": "2012 B2 complete five-stage production release with every stage available from every rail; the 2014 atomic Stage 4, 2022 V4 review-candidate, 2016 cumulative-annotation correction and other governed Paper 3 records remain retained",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -564,7 +564,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2014 Stage 4 listed files>"
   ],
   "result": "verified-production-candidate",
-  "revision": "paper3-2016-b2-cumulative-stage-annotations-v1",
+  "revision": "paper3-2012-b2-five-stage-rail-availability-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1199,7 +1199,7 @@
       "id": "P3-2012-P1-LESSON-DATA",
       "path": "paper3/2012-b2/super-curation-data.js",
       "status": "verified",
-      "sha256": "1d0d363b88c9d00a44b1629baaac6fd11351976a3e54a5e90be314613702ff01",
+      "sha256": "0ae3d3f84ec14928280c201d6874a4f2ed24dd072e538aaaccb57285ead77a56",
       "requirementIds": [
         "V7-SRC-01",
         "V7-TYPE-01",
@@ -1212,7 +1212,7 @@
         "Stage 1 exact-phrase task contract remains the immutable prerequisite"
       ],
       "verification": [
-        "67-step Part 1 regression passed with every jump option enabled and honest all-step completion"
+        "67-step Part 1 regression passed with every jump option enabled, honest all-step completion and all five completed stages available from the Stage 1 rail"
       ]
     },
     {
@@ -1240,7 +1240,7 @@
       "id": "P3-2012-P1-CONTROLLER",
       "path": "paper3/2012-b2/super-curation.js",
       "status": "verified",
-      "sha256": "c55f7d182d288b424714e3667d3b08e32149820c7e2065d3a55f135ec6296d81",
+      "sha256": "f3fd018049320a5347bc6a780fd494ec86fa310acbfd85cc3efc78a706fb618b",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-STATE-01",
@@ -1254,7 +1254,7 @@
         "Paper-specific data loads before the Stage 2 controller; stable-ID Stage 1 state is projected cumulatively and merges safely across local runtime origins"
       ],
       "verification": [
-        "All Stage 1 steps and Stage 2 are freely selectable; Stage 1 navigation still removes future marks when moving backward; Stage 2/3 always project all 65 Stage 1 marks and all three A/B/C paragraph labels even from a fresh 0/67 state, without fabricating completion"
+        "All Stage 1 steps and Stages 2–5 are freely selectable; the v17 loader chain removes stale unimplemented labels while preserving stable-ID projection and honest completion counters"
       ]
     },
     {
@@ -1282,7 +1282,7 @@
       "id": "P3-2012-P2-CONTROLLER",
       "path": "paper3/2012-b2/super-curation-stage2.js",
       "status": "verified",
-      "sha256": "6933c0fce121973b8dc7845e9dc27e984a9b18d51254f0dcbf8196e31135bbc3",
+      "sha256": "e26a2ea2060977f67f8cd96c77f872cf7e951b80a6ff7b8de977c633a2108e9a",
       "requirementIds": [
         "V7-STATE-01",
         "V7-NAV-02",
@@ -1297,7 +1297,7 @@
         "Real-step sequence, provisional stamps, cumulative confirmed-stamp projection, full source visibility and progress cut-off projection"
       ],
       "verification": [
-        "Free Stage 2 entry reveals the complete Stage 1 teaching layer without changing the 0/67 counter; Stage 3 reveals all 14 paper-derived Stage 2 heading classifications, preferring saved learner revisions; honest completion, forward/reverse, legacy book-stamp correction, readable words, reloads, choices, help, bookmark and spotlight passed"
+        "Free Stage 2 entry reveals the complete Stage 1 teaching layer without changing the 0/67 counter; its rail enables Stages 3–5; honest completion, forward/reverse, reloads, choices, help, bookmark and spotlight passed"
       ]
     },
     {
@@ -1367,7 +1367,7 @@
       "id": "P3-2012-P3-LESSON-DATA",
       "path": "paper3/2012-b2/super-curation-stage3-data.js",
       "status": "verified",
-      "sha256": "ed8d5360757b24f002088ef0f57e02bde0d45559fb8c28645c70bbb38e7b46b8",
+      "sha256": "ce0a38b38e4b6cc1f1d33bb1220af2459b46bb415e24a0f03eecf6e22291c2d4",
       "requirementIds": [
         "V7-SRC-01",
         "V7-CUE-01",
@@ -1383,14 +1383,14 @@
         "Paper-specific immutable transcript, cue, exact-phrase mark, note, field and step data separated from controller logic"
       ],
       "verification": [
-        "37 stable steps, 56 bilingual turns, 28 exact content marks, 26 answer cues, one close cue and six authentic fields audited against the real recording"
+        "37 stable steps, 56 bilingual turns, 28 exact content marks, 26 answer cues, one close cue and six authentic fields audited against the real recording; the final copy now correctly routes to the implemented Stage 4"
       ]
     },
     {
       "id": "P3-2012-P3-CONTROLLER",
       "path": "paper3/2012-b2/super-curation-stage3.js",
       "status": "verified",
-      "sha256": "7070b8c8afff32520fea936a75957cdaa918f6db7156540f88282667a0190158",
+      "sha256": "4330644bfb7440240372e6eedb43b8249fc8fb896d1f4a6ad1b3e06919569bdf",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-ARCH-02",
@@ -1415,7 +1415,7 @@
         "One audio element, one fully readable transcript window, phrase-level annotation projection, continuous play, contextual replay and playback-time note projection"
       ],
       "verification": [
-        "Stage 3 refreshes its earlier-stage rail and re-projects the completed Stage 1 source annotations; Stage 1 shows 67/67, all 65 marks and three A/B/C paragraph labels before and after reload; Stage 2 shows 14/14 and all confirmed labels remain on source documents; all 56 transcript turns stay readable; fast-forward reveals passed cue notes and annotations; rewind removes later generated state; real-audio playback at 11 speeds, all cue stops, no autoplay, learner-note preservation, spotlight and freely selectable steps passed"
+        "Stage 3 refreshes its earlier-stage rail, enables Stages 4 and 5, and re-projects completed Stage 1/2 annotations; all 56 transcript turns, time projection, rewind, real-audio playback at 11 speeds, cue stops, learner-note preservation, spotlight and freely selectable steps passed"
       ]
     },
     {
@@ -1526,7 +1526,7 @@
       "id": "P3-2012-P4-CONTROLLER",
       "path": "paper3/2012-b2/super-curation-stage4.js",
       "status": "verified",
-      "sha256": "1a436c41af72d89415ca5ff27985cd052e705ed11213a5f40fa31a34544923df",
+      "sha256": "19eba4d97c728f4d41b3a5fd32461030de00cbf999618ba0e48db6cadd9db354",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-STATE-01",
@@ -1544,14 +1544,14 @@
         "Paper-specific data stays separate from reusable matching, reveal, source-stamp, bank, detour, focus and persistence logic; the dock resolves stable analysis references into complete structured source/translation/type/decision/reasoning cards"
       ],
       "verification": [
-        "Task A source → Task A Podcast → Task B source → Task B Podcast → Task C source → Task C Podcast → remaining provisional-C sources; 107/107 analysis blocks retain complete source data and map every nonblank line to visible semantic HTML with no raw Markdown or visible internal reference; stable-ID restoration, earlier-stage projection, routes, bank, keyboard, translation and spotlight passed"
+        "Task A source → Task A Podcast → Task B source → Task B Podcast → Task C source → Task C Podcast → remaining provisional-C sources; Stage 5 is available directly from the Stage 4 rail; 107/107 analysis blocks, stable-ID restoration, routes, bank, keyboard, translation and spotlight passed"
       ]
     },
     {
       "id": "P3-2012-P4-READER",
       "path": "paper3/2012-b2/index.html",
       "status": "verified",
-      "sha256": "1a64e42e67610a4eb9afcd6c14e22c78afeb052e1f4d03cdd3168a2cc8736895",
+      "sha256": "653dcf565ccd99e68d40b77daab7519795d15b2dd4012f238fe10adaadb3f5a7",
       "requirementIds": [
         "V7-SRC-01",
         "V7-BOOT-01",
@@ -1564,7 +1564,7 @@
         "Native page 9 now contains the exact HKEAA acknowledgement present in the original facsimile and loads the current Stage 4 cache chain"
       ],
       "verification": [
-        "Browser audit found the acknowledgement once and the cache-busted loader reached the complete Stage 1–5 chain"
+        "Browser audit found the acknowledgement once and the v17 cache-busted loader reached the complete Stage 1–5 chain with no unavailable-stage flash"
       ]
     },
     {
@@ -1660,7 +1660,7 @@
       "id": "P3-2012-P5-BROWSER-QA",
       "path": "tools/test-2012-b2-super-curation-part5.mjs",
       "status": "verified",
-      "sha256": "af0519f033e16a583dc7e095acac34b09cc9c591c1fd9431b1a3562578b48da5",
+      "sha256": "47fea5324d7a95dcb2018c5c5ecdbb1b59f70cc36e73ec4f2d7f8b202a09ce2e",
       "requirementIds": [
         "V7-TEST-01",
         "V7-TEST-02",
@@ -1676,7 +1676,7 @@
         "Browser assertions cover draft-first access, complete model visibility from curation step 1, progressive annotation state, every source/return pair and non-destructive bank revisit"
       ],
       "verification": [
-        "147/147 steps, full A9/B15/C14 model visibility from the first curation unit, 38 progressive annotation units, zero STEP ID elements or visible STEP ID copy, explicit v4 requests across the complete Stage 1→5 loader chain, 45 source visits, 45 returns, all seven native draft fields, explicit empty-submit handling, three locally intercepted task-specific submission payloads, storage-failure reporting, 19 wide screenshots, permanent-port forward 232 ms, reverse 298 ms and zero browser errors passed"
+        "147/147 steps, full A9/B15/C14 model visibility from the first curation unit, 38 progressive annotation units, zero STEP ID elements or visible STEP ID copy, explicit v17 requests across the complete Stage 1→5 loader chain, 45 source visits, 45 returns, all seven native draft fields, submission mapping, storage-failure reporting, 19 wide screenshots and zero browser errors passed"
       ]
     },
     {
