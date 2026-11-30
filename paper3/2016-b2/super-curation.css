@@ -30,7 +30,7 @@
 .curation-native-note-heading{position:relative;display:flex!important;align-items:center;gap:9px;flex-wrap:wrap}
 .curation-native-heading-copy{position:relative;display:inline-block}
 .curation-stage3-active .curation-native-note-listening .curation-native-heading-copy{background-image:linear-gradient(#c62d35,#c62d35);background-repeat:no-repeat;background-position:left 52%;background-size:100% 3px}
-.curation-stage3-heading-state{display:none;place-items:center;box-sizing:border-box;font:900 19px/1 Georgia,serif;vertical-align:middle;box-shadow:1px 2px 0 rgba(22,79,70,.16)}.curation-stage3-active .curation-stage3-heading-state{display:inline-grid}
+.curation-stage3-heading-state{display:none;place-items:center;box-sizing:border-box;font:900 19px/1 Georgia,serif;vertical-align:middle;box-shadow:1px 2px 0 rgba(22,79,70,.16)}.curation-stage3-active .curation-stage3-heading-state,.curation-stage4-active .curation-stage3-heading-state{display:inline-grid}
 .curation-stage3-heading-task-A,.curation-stage3-heading-task-B{width:34px;height:34px;border:2px solid currentColor;border-radius:9px;transform:rotate(-6deg)}
 .curation-stage3-heading-task-A{color:#007f91;background:#e5fbfc;border-color:#00aabc}
 .curation-stage3-heading-task-B{color:#8a6300;background:#fff2b4;border-color:#c99800}
