@@ -100,8 +100,9 @@
   }
 
   const fieldRefs = new Map();
+  let cumulativeAnnotationPreview = false;
   const generatedNotes = fieldId => data.cues.filter(cue =>
-    cue.field === fieldId && cue.note && state.heardCueIds.includes(cue.id) && !state.customizedCueIds.includes(cue.id)
+    cue.field === fieldId && cue.note && (cumulativeAnnotationPreview || state.heardCueIds.includes(cue.id)) && !state.customizedCueIds.includes(cue.id)
   );
   const normalizeLine = value => String(value || '').trim().replace(/[’‘]/g, "'").replace(/\s+/g, ' ');
   const noteMatches = (left, right) => normalizeLine(left) === normalizeLine(right);
@@ -436,10 +437,12 @@
       item.classList.remove('active');
       item.setAttribute('aria-current', 'false');
     }
-    stage1.classList.toggle('complete', part1.getState().stageComplete === true);
-    $('.curation-stage-dot', stage1).textContent = part1.getState().stageComplete ? '✓' : '1';
-    stage2.classList.toggle('complete', part2?.getState().complete === true);
-    $('.curation-stage-dot', stage2).textContent = part2?.getState().complete ? '✓' : '2';
+    stage1.classList.add('complete');
+    $('.curation-stage-dot', stage1).textContent = '✓';
+    $('.curation-stage-count', stage1).textContent = `${part1.steps.length}/${part1.steps.length}`;
+    stage2.classList.add('complete');
+    $('.curation-stage-dot', stage2).textContent = '✓';
+    $('.curation-stage-count', stage2).textContent = `${part2.categories.length}/${part2.categories.length}`;
     stage3.disabled = false;
     stage3.classList.add('active');
     stage3.classList.toggle('complete', state.complete);
@@ -802,17 +805,41 @@
     bank.hidden = true;
   }
 
+  function showAllAnnotations() {
+    cumulativeAnnotationPreview = true;
+    part1.showAllAnnotations?.();
+    part2?.showAllAnnotations?.();
+    syncNotes();
+    transcriptSentenceEls.forEach(sentenceEl => {
+      sentenceEl.classList.add('is-audio-reached', 'is-reviewed');
+      sentenceEl.classList.remove('is-current');
+    });
+    $('.curation-stage-item[data-stage="podcast"] .curation-stage-count').textContent = `${steps.length}/${steps.length}`;
+  }
+
+  function clearCumulativeAnnotationPreview() {
+    if (!cumulativeAnnotationPreview) return;
+    cumulativeAnnotationPreview = false;
+    syncNotes();
+    renderTranscript(false);
+  }
+
   function enter() {
-    if (part2?.getState().active) part2.leave();
+    clearCumulativeAnnotationPreview();
+    if (part2?.getState().active) part2.leave({preserveAnnotations: true});
     part1.setSpotlight(false);
+    part1.showAllAnnotations?.();
+    part2?.showAllAnnotations?.();
     state.active = true;
     persist('已進入 Stage 3；Stage 1/2 進度保持不變。');
     render(true);
   }
 
-  function leave({switchStage = true} = {}) {
+  function leave({switchStage = true, preserveAnnotations = false} = {}) {
     if (switchStage) state.active = false;
     suspendVisuals();
+    if (preserveAnnotations) showAllAnnotations();
+    else clearCumulativeAnnotationPreview();
     persist('Stage 3 離開位置已儲存。');
   }
 
@@ -932,7 +959,8 @@
     transactionLog,
     getState: () => ({...state, position: current().index, stepId: current().id, typingCueId, activeBoundaryCueId, audioTime: audio.currentTime}),
     enter,
-    leave: () => leave({switchStage: true}),
+    leave: options => leave({switchStage: true, ...(options || {})}),
+    showAllAnnotations,
     next: () => $('#curation-next').click(),
     prev: () => $('#curation-prev').click(),
     goById: id => { const step = byId.get(id); if (step) setCurrent(step.index, true, true); },

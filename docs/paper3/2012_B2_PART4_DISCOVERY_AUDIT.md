@@ -27,9 +27,9 @@ There is no separate 2012 Fact File asset in the supplied reconstruction. The co
 | `2012-src-p6-isobel-research` | 6 / 6 | 12 | A Review of Research into Body Language | Research-review extract with figures | Isobel Tait, citing named studies | Unspecified research/article reader | Publication date not supplied | B | B | 15 |
 | `2012-src-p7-living-newsletter` | 7 / 7 | 13 | Living in Hong Kong newsletter interview | Newsletter interview | Interviewer, Mina, Georg, Tariq | Newsletter readers | Date not supplied | A | A + C | 29 |
 | `2012-src-p8-lionel-statistics` | 8 / 8 | 14 | Tracking Hong Kong Newcomers — Appendix 11 | Statistical appendix plus Manjula note | Lionel Chan; selection rule by Manjula | Research reader and Nicky | Responses after one week; publication date not supplied | C | C | 14 |
-| `2012-src-p8-kowloon-herald` | 8 / 8 | 14 | Kowloon Herald — Lawyers step up | Newspaper article | Unnamed reporter quoting providers | Kowloon Herald readers | 15 Feb 2012 | C | C | 15 |
+| `2012-src-p8-kowloon-herald` | 8 / 8 | 14 | Kowloon Herald — Lawyers step up | Newspaper article | Unnamed reporter quoting providers | Kowloon Herald readers | 15 Feb 2012 | C | C | 16 |
 | `2012-src-p9-cultural-commons` | 9 / 9 | 15 | Cultural Commons webpage | Organisation service webpage | Cultural Commons | Newcomers to Hong Kong | Date not supplied | C | C | 37 |
-| **Total** |  |  |  |  |  |  |  |  |  | **152** |
+| **Total** |  |  |  |  |  |  |  |  |  | **153** |
 
 Page-unit counts are based on Golden Manual V8.2: every grammatical sentence, standalone heading/subheading, date, source metadata field, table row, caption, interface group, visual evidence item, acknowledgement and distractor is one reviewed unit. The 107 `###` headings in the fact-line analysis are retained as analysis records, but they are not treated as sentence boundaries because several headings cover more than one original sentence.
 
@@ -87,13 +87,13 @@ Each detour records the origin step ID, destination target, source scroll positi
 
 ## Step-count contract
 
-- 152 atomic original-source steps.
+- 153 atomic original-source steps.
 - 3 cumulative Stage 3 Podcast-review steps.
 - 12 explicit route/return actions for the six comparison pairs.
 - 1 final Stage 4 evidence audit/completion step.
-- **Stage 4 total: 168 steps.**
+- **Stage 4 total: 169 steps.**
 
-The final audit and Podcast-review controls are not new Data File sentences and never manufacture evidence. Stage 5 is a separate implementation and is not part of this 168-step sequence.
+The final audit and Podcast-review controls are not new Data File sentences and never manufacture evidence. Stage 5 is a separate implementation and is not part of this 169-step sequence.
 
 ## Verified reconstruction defect
 

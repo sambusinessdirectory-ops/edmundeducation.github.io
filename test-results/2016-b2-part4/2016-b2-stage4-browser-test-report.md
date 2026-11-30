@@ -15,6 +15,9 @@
 - Spotlight: four masks and off state verified
 - Persistence: completion, bookmark and help draft restored
 - Earlier-stage local state: unchanged
+- Direct Stage 2: complete Stage 1 annotation layer inherited without clicking through
+- Direct Stage 3: complete Stage 1 and Stage 2 annotation layers inherited without clicking through
+- Direct Stage 4: complete Stage 1–3 layers, 107 transcript decisions and 12 generated notes inherited without clicking through
 - Stage 5: locked
 - Console/page errors: 0
 - Missing assets: 0

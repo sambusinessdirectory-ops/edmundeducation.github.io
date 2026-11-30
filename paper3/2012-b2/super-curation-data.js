@@ -117,9 +117,9 @@
     stages: Object.freeze([
       {id: 'instruction', label: '任務指示', enabled: true},
       {id: 'categorize', label: '資料分類', enabled: true},
-      {id: 'podcast', label: '聽錄音', enabled: false, status: '未實作'},
-      {id: 'data', label: '逐句取證', enabled: false, status: '未實作'},
-      {id: 'writing', label: '三篇寫作', enabled: false, status: '未實作'}
+      {id: 'podcast', label: '聽錄音', enabled: true},
+      {id: 'data', label: '逐句取證', enabled: true},
+      {id: 'writing', label: '三篇寫作', enabled: true}
     ]),
     steps: Object.freeze(steps.map(step => Object.freeze(step)))
   });

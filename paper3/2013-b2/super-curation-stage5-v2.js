@@ -1,5 +1,7 @@
-(() => {
+void (async () => {
   'use strict';
+
+  await (window.__EDMUND_2013_STATE_READY__ || Promise.resolve());
 
   const lesson = window.EDMUND_2013_B2_STAGE5;
   const base = window.__EDMUND_2013_SUPER_CURATION__;
@@ -119,15 +121,20 @@
     };
   }
   function readWrapper() {
-    try {
-      const wrapper = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
-      return wrapper?.slots && typeof wrapper.slots === 'object' ? wrapper : null;
-    } catch { return null; }
+    const read = storage => {
+      try {
+        const wrapper = JSON.parse(storage.getItem(STORAGE_KEY) || 'null');
+        return wrapper?.slots && typeof wrapper.slots === 'object' ? wrapper : null;
+      } catch { return null; }
+    };
+    const local = read(localStorage), session = read(sessionStorage);
+    const updated = wrapper => Math.max(0, ...Object.values(wrapper?.slots || {}).map(slot => Math.max(Number(slot?.updated) || 0, Number(slot?.writingState?.updated) || 0)));
+    return updated(session) > updated(local) ? session : (local || session);
   }
   function storedWritingState() {
     const wrapper = readWrapper();
     const slot = /^[1-3]$/.test(wrapper?.activeSlot) ? wrapper.activeSlot : '1';
-    return wrapper?.slots?.[slot]?.writingState || null;
+    return wrapper?.slots?.[slot]?.writingState || base.getState()?.writingState || null;
   }
   function restore(raw) {
     const next = blankState();
@@ -174,10 +181,20 @@
       wrapper.slots[slot] = {...(wrapper.slots[slot] || base.getState()), writingState:snapshot};
       const payload = JSON.stringify(wrapper);
       if (new Blob([payload]).size > MAX_STATE_BYTES) throw new Error('儲存空間接近上限');
-      localStorage.setItem(STORAGE_KEY, payload);
+      let sessionFallback = false;
+      try {
+        localStorage.setItem(STORAGE_KEY, payload);
+        sessionStorage.removeItem(STORAGE_KEY);
+      } catch {
+        sessionStorage.setItem(STORAGE_KEY, payload);
+        sessionFallback = true;
+        base.writeDurableWrapper(wrapper).then(() => {
+          if ($('#p5-save-status')) $('#p5-save-status').textContent = '本機配額已滿；進度已永久保存在瀏覽器資料庫';
+        }).catch(() => {});
+      }
       state.storageError = false;
       window.dispatchEvent(new CustomEvent('edmund:2013-stage5-state', {detail:snapshot}));
-      if ($('#p5-save-status')) $('#p5-save-status').textContent = message;
+      if ($('#p5-save-status')) $('#p5-save-status').textContent = sessionFallback ? '本機配額已滿；進度已保留在目前瀏覽器工作階段' : message;
       return true;
     } catch (error) {
       state.storageError = true;
@@ -744,7 +761,7 @@
   });
   window.addEventListener('scroll', spotlight, {passive:true});
   window.addEventListener('resize', () => { spotlight(); clampPreview(); });
-  window.addEventListener('pagehide', () => { if (localStorage.getItem(STORAGE_KEY) !== null) persist(); });
+  window.addEventListener('pagehide', () => { if (localStorage.getItem(STORAGE_KEY) !== null || sessionStorage.getItem(STORAGE_KEY) !== null) persist(); });
 
   window.__EDMUND_2013_STAGE5__ = Object.freeze({
     version:lesson.version, architecture:'2013-stage5-full-essay-stable-id-source-tracing',

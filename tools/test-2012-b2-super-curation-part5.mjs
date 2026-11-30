@@ -41,19 +41,50 @@ const shot=async(name,id,spotlight=false)=>{
 };
 
 try{
-  await page.goto(`${baseUrl}/paper3/2012-b2/?curation=5&v=2012b2p5v16`,{waitUntil:'domcontentloaded'});
+  await page.goto(`${baseUrl}/paper3/2012-b2/?curation=5&v=2012b2p5v19`,{waitUntil:'domcontentloaded'});
   await page.evaluate(()=>localStorage.clear());
   await page.reload({waitUntil:'domcontentloaded'});
   await page.waitForFunction(()=>window.EDMUND_2012_B2_STAGE5_DEBUG?.getState().activeStage===5);
   for(const expected of [
-    'super-curation-stage2.js?v=2012b2p2v15',
-    'super-curation-stage3.js?v=2012b2p3v14',
-    'super-curation-stage4.js?v=2012b2p5v16',
-    'super-curation-stage5.js?v=2012b2p5v16',
-    'super-curation.css?v=2012b2p5v16'
+    'super-curation-stage2.js?v=2012b2p2v18',
+    'super-curation-stage3.js?v=2012b2p3v17',
+    'super-curation-stage4.js?v=2012b2p5v19',
+    'super-curation-stage5.js?v=2012b2p5v19',
+    'super-curation.css?v=2012b2p5v19'
   ]) assert.ok(loadedUrls.some(url=>url.includes(expected)),`fresh cache chain did not request ${expected}`);
   assert.equal(await page.locator('#curation-step-id,#p2-step-id,#p3-step-id,#p4-step-id,#p5-step-id').count(),0,'no visible STEP ID elements remain in Stages 1–5');
   assert.equal((await page.locator('body').innerText()).includes('STEP ID'),false,'no STEP ID copy remains visible');
+
+  // Stage 5 remains part of the same continuous reader: all Data File pages
+  // stay above the six native writing pages and their model workspaces. A fresh
+  // direct entry also projects Stages 1–4 in full without fabricating progress.
+  assert.equal(await page.locator('.paper-page[data-kind="data"]:visible').count(),9,'Stage 5 must keep all nine Data File pages visible');
+  assert.equal(await page.locator('.paper-page[data-kind="qab"]:visible').count(),6,'Stage 5 must keep all six native writing pages visible');
+  assert.equal(await page.locator('[data-filter="all"]').getAttribute('aria-pressed'),'true','Stage 5 must force the continuous all-pages reader');
+  const continuousOrder=await page.evaluate(()=>{
+    const lastData=document.querySelector('#page-9'),firstWriting=document.querySelector('#page-10');
+    return {
+      dom:lastData.compareDocumentPosition(firstWriting)&Node.DOCUMENT_POSITION_FOLLOWING,
+      vertical:lastData.offsetTop<firstWriting.offsetTop,
+      workspaces:[...document.querySelectorAll('.p5-writing-workspace')].map(node=>({page:node.closest('.paper-page')?.id,afterLastData:node.closest('.paper-page')?.offsetTop>lastData.offsetTop}))
+    };
+  });
+  assert.ok(continuousOrder.dom,'the first writing page must follow the last Data File page in the same reader');
+  assert.ok(continuousOrder.vertical,'the writing area must render below the last Data File page');
+  assert.deepEqual(continuousOrder.workspaces,[{page:'page-10',afterLastData:true},{page:'page-12',afterLastData:true},{page:'page-14',afterLastData:true}]);
+  assert.equal(await page.locator('.curation-mark.is-revealed').count(),await page.locator('.curation-mark').count(),'fresh Stage 5 entry must project all Stage 1 marks');
+  assert.equal(await page.locator('.p2-category-stamps:not([hidden])').count(),14,'fresh Stage 5 entry must project all Stage 2 stamps');
+  const allPodcastNoteCount=await page.evaluate(()=>window.EDMUND_2012_B2_PODCAST.cues.filter(cue=>cue.note).length);
+  assert.equal(await page.locator('.p3-generated-note').count(),allPodcastNoteCount,'fresh Stage 5 entry must project all Stage 3 generated notes');
+  assert.equal(await page.locator('.p3-transcript-mark.is-revealed').count(),await page.locator('.p3-transcript-mark').count(),'fresh Stage 5 entry must project all Stage 3 transcript marks');
+  assert.equal(await page.locator('[data-p4-unit-id].is-p4-revealed').count(),153,'fresh Stage 5 entry must project all Stage 4 evidence marks');
+  const honestPriorState=await page.evaluate(()=>({
+    p1:window.EDMUND_2012_B2_CURATION_DEBUG.getState().completedIds.length,
+    p2:window.EDMUND_2012_B2_CATEGORY_DEBUG.getState().categoryCompletedIds.length,
+    p3:window.EDMUND_2012_B2_PODCAST_DEBUG.getState().podcastCompletedIds.length,
+    p4:window.EDMUND_2012_B2_STAGE4_DEBUG.getState().dataCompletedIds.length
+  }));
+  assert.deepEqual(honestPriorState,{p1:0,p2:0,p3:0,p4:0},'cumulative visual projection must not fabricate completion in Stages 1–4');
 
   // Complete the prerequisite evidence through the implemented controllers;
   // Stage 5 itself still starts at its first untouched stable-ID step.

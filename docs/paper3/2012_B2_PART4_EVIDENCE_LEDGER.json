@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "revision": "2012-b2-part4-v8",
-  "sequenceVersion": 8,
+  "revision": "2012-b2-part4-v9",
+  "sequenceVersion": 9,
   "counts": {
     "sources": 6,
-    "sourceUnits": 152,
+    "sourceUnits": 153,
     "authoredAnalysisRecords": 107,
     "podcastReviews": 3,
     "routes": 6,
     "returns": 6,
-    "totalSteps": 168
+    "totalSteps": 169
   },
   "authoredAnalysis": {
     "version": "2012-b2-stage4-analysis-v1",
@@ -1016,6 +1016,7 @@
         "2012-data-p5-blog-copyright-footer",
         "2012-data-p8-news-date-title",
         "2012-data-p8-news-lawyers-step-up-headline",
+        "2012-data-p8-news-lawyers-identity",
         "2012-data-p8-news-lawyers-pro-bono",
         "2012-data-p8-news-extra-help",
         "2012-data-p8-news-immigration-legal-difficulties",
@@ -4138,6 +4139,35 @@
       "order": 101
     },
     {
+      "id": "2012-data-p8-news-lawyers-identity",
+      "sourceId": "2012-src-p8-kowloon-herald",
+      "page": 8,
+      "readerPage": 8,
+      "pdfLeaf": 14,
+      "section": "#page-8 .newspaper-sheet",
+      "selector": "#page-8 .newspaper-sheet > .bilingual:nth-of-type(1) p[lang=\"en\"]",
+      "target": "phrase",
+      "exactPhrase": "Venny Wong and Theresa Lam, who both work at law firm Chan and Wang Legal Company",
+      "normalizedPhrase": "Venny Wong and Theresa Lam, who both work at law firm Chan and Wang Legal Company",
+      "task": "C",
+      "type": 4,
+      "title": "辨認專業法律服務提供者",
+      "explanation": "兩名具專業身分的律師提供協助，確立法律服務的可信來源；律師行名稱本身沒有獨立作答價值。",
+      "help": "按原分析簡寫為 two local lawyers，並和下一步的具體服務合併。",
+      "evidence": null,
+      "addToBank": false,
+      "bankTask": null,
+      "evidenceId": null,
+      "paraphrase": false,
+      "sourceStamp": null,
+      "classificationRevision": null,
+      "analysisRef": "p8-15",
+      "translationSelector": null,
+      "secondaryPhrases": [],
+      "visualDescription": null,
+      "order": 102
+    },
+    {
       "id": "2012-data-p8-news-lawyers-pro-bono",
       "sourceId": "2012-src-p8-kowloon-herald",
       "page": 8,
@@ -4146,13 +4176,13 @@
       "section": "#page-8 .newspaper-sheet",
       "selector": "#page-8 .newspaper-sheet > .bilingual:nth-of-type(1) p[lang=\"en\"]",
       "target": "phrase",
-      "exactPhrase": "Local lawyers, Venny Wong and Theresa Lam, who both work at law firm Chan and Wang Legal Company, have taken the decision to provide pro bono services to newcomers coming to live in Hong Kong through a community-based legal advice scheme.",
-      "normalizedPhrase": "Local lawyers, Venny Wong and Theresa Lam, who both work at law firm Chan and Wang Legal Company, have taken the decision to provide pro bono services to newcomers coming to live in Hong Kong through a community-based legal advice scheme.",
+      "exactPhrase": "have taken the decision to provide pro bono services to newcomers coming to live in Hong Kong through a community-based legal advice scheme.",
+      "normalizedPhrase": "have taken the decision to provide pro bono services to newcomers coming to live in Hong Kong through a community-based legal advice scheme.",
       "task": "C",
       "type": 3,
       "title": "確認免費法律支援",
-      "explanation": "兩名本地律師已決定透過社區法律諮詢計劃向 newcomers 提供 pro bono 服務；這是已確認的 help。",
-      "help": "用 free legal advice / pro bono scheme 轉述，不必保留所有姓名。",
+      "explanation": "Pro bono 表示 newcomer 毋須付律師費；社區法律諮詢計劃是已確認的 help。",
+      "help": "按原分析寫成 a community scheme offers free advice from two lawyers。",
       "evidence": "Local lawyers provide pro-bono help through a community-based legal-advice scheme.",
       "addToBank": true,
       "bankTask": "C",
@@ -4160,11 +4190,11 @@
       "paraphrase": true,
       "sourceStamp": null,
       "classificationRevision": null,
-      "analysisRef": "p8-15,p8-16",
+      "analysisRef": "p8-16",
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 102
+      "order": 103
     },
     {
       "id": "2012-data-p8-news-extra-help",
@@ -4193,7 +4223,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 103
+      "order": 104
     },
     {
       "id": "2012-data-p8-news-immigration-legal-difficulties",
@@ -4222,7 +4252,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 104
+      "order": 105
     },
     {
       "id": "2012-data-p8-news-cannot-afford-advice",
@@ -4251,7 +4281,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 105
+      "order": 106
     },
     {
       "id": "2012-data-p8-news-build-network",
@@ -4280,7 +4310,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 106
+      "order": 107
     },
     {
       "id": "2012-data-p8-news-talking-businesses",
@@ -4309,7 +4339,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 107
+      "order": 108
     },
     {
       "id": "2012-data-p8-news-some-success",
@@ -4338,7 +4368,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 108
+      "order": 109
     },
     {
       "id": "2012-data-p8-news-estate-agent-helping",
@@ -4367,7 +4397,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 109
+      "order": 110
     },
     {
       "id": "2012-data-p8-news-commission-free-housing",
@@ -4396,7 +4426,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 110
+      "order": 111
     },
     {
       "id": "2012-data-p8-news-helped-twenty-families",
@@ -4425,7 +4455,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 111
+      "order": 112
     },
     {
       "id": "2012-data-p8-news-government-help",
@@ -4454,7 +4484,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 112
+      "order": 113
     },
     {
       "id": "2012-data-p8-news-new-mtr-map",
@@ -4483,7 +4513,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 113
+      "order": 114
     },
     {
       "id": "2012-data-p8-news-shop-till-drop",
@@ -4512,7 +4542,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 114
+      "order": 115
     },
     {
       "id": "2012-data-p9-web-source-title",
@@ -4541,7 +4571,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 115
+      "order": 116
     },
     {
       "id": "2012-data-p9-web-browser-address",
@@ -4570,7 +4600,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 116
+      "order": 117
     },
     {
       "id": "2012-data-p9-web-masthead-name",
@@ -4599,7 +4629,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 117
+      "order": 118
     },
     {
       "id": "2012-data-p9-web-services-subtitle",
@@ -4628,7 +4658,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 118
+      "order": 119
     },
     {
       "id": "2012-data-p9-web-top-navigation",
@@ -4657,7 +4687,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": "Top navigation with Home, About Us, Contact Us, Body Language Advice, Help and Search",
-      "order": 119
+      "order": 120
     },
     {
       "id": "2012-data-p9-web-newcomers-heading",
@@ -4686,7 +4716,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 120
+      "order": 121
     },
     {
       "id": "2012-data-p9-web-family-banner",
@@ -4715,7 +4745,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": "Original photographs of newcomer families",
-      "order": 121
+      "order": 122
     },
     {
       "id": "2012-data-p9-web-sidebar-commons",
@@ -4744,7 +4774,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 122
+      "order": 123
     },
     {
       "id": "2012-data-p9-web-life-events-heading",
@@ -4773,7 +4803,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 123
+      "order": 124
     },
     {
       "id": "2012-data-p9-web-life-finding-job",
@@ -4802,7 +4832,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 124
+      "order": 125
     },
     {
       "id": "2012-data-p9-web-life-raising-family",
@@ -4831,7 +4861,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 125
+      "order": 126
     },
     {
       "id": "2012-data-p9-web-life-having-baby",
@@ -4860,7 +4890,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 126
+      "order": 127
     },
     {
       "id": "2012-data-p9-web-life-retirement",
@@ -4889,7 +4919,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 127
+      "order": 128
     },
     {
       "id": "2012-data-p9-web-life-address",
@@ -4918,7 +4948,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 128
+      "order": 129
     },
     {
       "id": "2012-data-p9-web-a-to-z-index",
@@ -4947,7 +4977,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 129
+      "order": 130
     },
     {
       "id": "2012-data-p9-web-faq",
@@ -4976,7 +5006,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 130
+      "order": 131
     },
     {
       "id": "2012-data-p9-web-comments-matter",
@@ -5005,7 +5035,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 131
+      "order": 132
     },
     {
       "id": "2012-data-p9-web-services-heading",
@@ -5034,7 +5064,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 132
+      "order": 133
     },
     {
       "id": "2012-data-p9-web-help-promise",
@@ -5063,7 +5093,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 133
+      "order": 134
     },
     {
       "id": "2012-data-p9-web-offer-services-route",
@@ -5092,7 +5122,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 134
+      "order": 135
     },
     {
       "id": "2012-data-p9-web-for-newcomers-heading",
@@ -5121,7 +5151,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 135
+      "order": 136
     },
     {
       "id": "2012-data-p9-web-written-translation",
@@ -5150,7 +5180,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 136
+      "order": 137
     },
     {
       "id": "2012-data-p9-web-interpreter-service",
@@ -5179,7 +5209,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 137
+      "order": 138
     },
     {
       "id": "2012-data-p9-web-form-filling",
@@ -5208,7 +5238,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 138
+      "order": 139
     },
     {
       "id": "2012-data-p9-web-child-care",
@@ -5237,7 +5267,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 139
+      "order": 140
     },
     {
       "id": "2012-data-p9-web-sports-teams",
@@ -5266,7 +5296,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 140
+      "order": 141
     },
     {
       "id": "2012-data-p9-web-contact-numbers",
@@ -5295,7 +5325,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 141
+      "order": 142
     },
     {
       "id": "2012-data-p9-web-sightseeing-guides",
@@ -5324,7 +5354,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 142
+      "order": 143
     },
     {
       "id": "2012-data-p9-web-moved-office",
@@ -5353,7 +5383,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 143
+      "order": 144
     },
     {
       "id": "2012-data-p9-web-click-map",
@@ -5382,7 +5412,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 144
+      "order": 145
     },
     {
       "id": "2012-data-p9-web-other-useful-sites",
@@ -5411,7 +5441,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 145
+      "order": 146
     },
     {
       "id": "2012-data-p9-web-hk-immigration-link",
@@ -5440,7 +5470,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 146
+      "order": 147
     },
     {
       "id": "2012-data-p9-web-welcome-link",
@@ -5469,7 +5499,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 147
+      "order": 148
     },
     {
       "id": "2012-data-p9-web-tax-link",
@@ -5498,7 +5528,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 148
+      "order": 149
     },
     {
       "id": "2012-data-p9-web-credentials-link",
@@ -5527,7 +5557,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 149
+      "order": 150
     },
     {
       "id": "2012-data-p9-web-last-page-marker",
@@ -5556,7 +5586,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 150
+      "order": 151
     },
     {
       "id": "2012-data-p9-web-source-acknowledgement",
@@ -5585,7 +5615,7 @@
       "translationSelector": null,
       "secondaryPhrases": [],
       "visualDescription": null,
-      "order": 151
+      "order": 152
     }
   ],
   "routes": [
@@ -5657,7 +5687,7 @@
     "task": null,
     "type": 5,
     "title": "完成 Stage 4 證據審核",
-    "explanation": "已按指定次序完成：Task A 的 Living in Hong Kong → Podcast Communication barriers；Task B 的 Isobel Tait → Podcast Body language；Task C 的 Lionel Chan statistics → Podcast practical difficulties；其後才完整閱讀 Stage 2 暫定 C 的 blog、Kowloon Herald 和 Cultural Commons。共審核 152 個原始單位及三個累積 Podcast 回看步驟。",
+    "explanation": "已按指定次序完成：Task A 的 Living in Hong Kong → Podcast Communication barriers；Task B 的 Isobel Tait → Podcast Body language；Task C 的 Lionel Chan statistics → Podcast practical difficulties；其後才完整閱讀 Stage 2 暫定 C 的 blog、Kowloon Herald 和 Cultural Commons。共審核 153 個原始單位及三個累積 Podcast 回看步驟。",
     "help": "本步不會提前顯示範文或模型答案；完成後可在獨立 Stage 5 先寫草稿，再核對基準範文。",
     "evidence": null,
     "addToBank": false,
@@ -5668,6 +5698,6 @@
     "analysisRef": "stage4-final-audit",
     "secondaryPhrases": [],
     "visualDescription": null,
-    "order": 167
+    "order": 168
   }
 }

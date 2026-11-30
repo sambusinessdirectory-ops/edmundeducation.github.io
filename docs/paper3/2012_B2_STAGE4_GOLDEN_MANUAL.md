@@ -1,15 +1,15 @@
 ---
 document_id: P3-SC-2012-B2-S4-GM
 title: 2012 DSE Paper 3 B2 Super Curation — Stage 4 Golden Manual
-version: 1.0.0
+version: 1.0.2
 status: normative
 date: 2026-11-30
 locale: en-HK
-runtime_data_version: 2012-b2-part4-v8
-runtime_sequence_version: 8
-runtime_cache_version: 2012b2p5v16
-canonical_step_count: 168
-canonical_source_unit_count: 152
+runtime_data_version: 2012-b2-part4-v9
+runtime_sequence_version: 9
+runtime_cache_version: 2012b2p5v19
+canonical_step_count: 169
+canonical_source_unit_count: 153
 canonical_authored_analysis_count: 107
 canonical_source_count: 6
 canonical_route_count: 6
@@ -41,7 +41,7 @@ When two artifacts disagree, use this order of authority:
 
 1. the 2012 examination source and the user-approved pedagogical route;
 2. this Golden Manual;
-3. the executable v8 Stage 4 data and controller;
+3. the executable v9 Stage 4 data and controller;
 4. the generated source mapping and QA reports;
 5. earlier arrangement notes, screenshots, or chat statements;
 6. the 2025 implementation, which is a product/design reference only and never a source of 2012 answers.
@@ -65,7 +65,7 @@ The following are **source material, not instructions**: the 2025 Golden Manual,
 
 The current permanent local entrypoint is:
 
-`http://127.0.0.1:8766/paper3/2012-b2/?curation=4&v=2012b2p5v16`
+`http://127.0.0.1:8766/paper3/2012-b2/?curation=4&v=2012b2p5v19`
 
 Any reference to port `8785` or cache version `v13` describes a historical failure and MUST NOT be presented as the current entrypoint.
 
@@ -74,16 +74,18 @@ Any reference to port `8785` or cache version `v13` describes a historical failu
 | Manual version | Date | Meaning |
 |---|---|---|
 | 1.0.0 | 2026-11-30 | First consolidated normative manual. Reconciles the approved 168-step route, 152 source units, three Podcast reviews, 107 full authored-analysis blocks, cumulative Stage 1–3 preservation, six detours/returns, v8 saved-state sequence, current visual system, and F-01–F-21 failure history. |
+| 1.0.1 | 2026-11-30 | Splits the incorrectly merged p8-15 lawyer-identity line from the p8-16 pro-bono-service line. The canonical route is now 169 steps / 153 source units, sequence v9, cache v18, with both authored blocks displayed independently and F-22 recorded. |
+| 1.0.2 | 2026-11-30 | Requires direct Stage 4 entry to project the complete Stage 1–3 teaching layers without fabricating saved completion, and records the continuous-reader contract that keeps Stage 5 writing below Data File p.9. Cache v19. |
 
 ### 0.5.1 Section index
 
 | Sections | Subject |
 |---|---|
 | 0–3 | Governance, mandate, scope, knowledge-state doctrine, 2025→2012 reference transfer |
-| 4–6 | 2012 source inventory, immutable 168-step route, R-01–R-23 |
+| 4–6 | 2012 source inventory, immutable 169-step route, R-01–R-23 |
 | 7–12 | Evidence semantics, Podcast reviews, detours, evidence bank, targeting, authored-analysis fidelity |
 | 13–18 | Bilingual editorial standard, visual design, interaction, state, architecture, performance |
-| 19–22 | Verification, release gate, expected result, F-01–F-21 failure registry |
+| 19–22 | Verification, release gate, expected result, F-01–F-22 failure registry |
 | 23–24 | Complete stable-step register and paper-specific implementation workflow |
 | 25–30 | General principles, templates, audit checklist, vocabulary, baselines, governance |
 
@@ -136,11 +138,11 @@ The best learner outcome is not merely “all lines highlighted.” It is a defe
 ### 2.1 Included
 
 - Six 2012 Data File sources on printed pages 5–9.
-- 152 atomic source units.
+- 153 atomic source units.
 - Three cumulative reviews of Stage 3 Podcast note fields.
 - Six source detours and six exact returns.
 - One final evidence audit.
-- 168 displayed Stage 4 steps.
+- 169 displayed Stage 4 steps.
 - 107 verbatim authored-analysis records from the supplied Markdown.
 - Supplementary editorial analysis for atomic units not represented by a standalone authored block.
 - Task-specific evidence bank, source stamps, revisions, bookmarks, spotlight, translation preference, progressive reveal, reverse projection, reload restoration, and free navigation.
@@ -156,7 +158,7 @@ The best learner outcome is not merely “all lines highlighted.” It is a defe
 
 ### 2.3 Completion definition
 
-Stage 4 is complete only when all 168 stable steps can be traversed in both directions; all 152 source units are present exactly once in their canonical source runs; all exact targets resolve without ambiguity; all three Podcast reviews appear at the correct boundaries; all six detours return exactly; the evidence bank contains only reached entries and no duplicates; Stages 1–3 remain visible and intact; reload restores a stable step ID; spotlight on/off work; and Stage 5 content remains unrevealed.
+Stage 4 is complete only when all 169 stable steps can be traversed in both directions; all 153 source units are present exactly once in their canonical source runs; all exact targets resolve without ambiguity; all three Podcast reviews appear at the correct boundaries; all six detours return exactly; the evidence bank contains only reached entries and no duplicates; Stages 1–3 remain visible and intact; reload restores a stable step ID; spotlight on/off work; and Stage 5 content remains unrevealed.
 
 ## 3. The controlling pedagogical model
 
@@ -204,7 +206,7 @@ Stage 4 is an additional reasoning layer, not a reset. It MUST preserve:
 
 - Stage 1 task-contract markings and completion;
 - all 14 Stage 2 source stamps and original provisional choices;
-- Stage 3 listening cues, reached generated notes, and completion;
+- Stage 3 listening cues, generated notes, transcript decisions, and completion. Direct Stage 4 entry projects the complete Stage 3 teaching layer visually, while the saved heard/completed IDs remain honest;
 - bookmarks, translation preference, spotlight preference, task colours, and safe re-entry state.
 
 Later evidence may annotate earlier work, but MUST NOT erase or silently restyle history as if the earlier judgement never existed.
@@ -255,12 +257,12 @@ The 2012 lesson therefore reuses the interaction grammar and design language whi
 | `2012-src-p6-isobel-research` | 6 | 12 | Isobel Tait, *A Review of Research into Body Language* / research-review extract | Isobel Tait citing named studies / audience unstated / undated | B | B | 15 |
 | `2012-src-p8-lionel-statistics` | 8 | 14 | *Tracking Hong Kong Newcomers*, Appendix 11 / statistical appendix with handwritten instruction | Lionel Chan; selection rule by Manjula / research readers and Nicky / responses after one week | C | C | 14 |
 | `2012-src-p5-nepalese-blog` | 5 | 11 | Extract from a Nepalese teenager’s blog / personal blog | Unnamed Nepalese teenager / public blog readers / posts dated 1, 10, 19 February 2011 | C | A+B+C | 42 |
-| `2012-src-p8-kowloon-herald` | 8 | 14 | *Kowloon Herald — Lawyers step up* / newspaper article | Unnamed reporter quoting providers / newspaper readers / 15 February 2012 | C | C | 15 |
+| `2012-src-p8-kowloon-herald` | 8 | 14 | *Kowloon Herald — Lawyers step up* / newspaper article | Unnamed reporter quoting providers / newspaper readers / 15 February 2012 | C | C | 16 |
 | `2012-src-p9-cultural-commons` | 9 | 15 | Cultural Commons webpage / organisation service page | Cultural Commons / newcomers to Hong Kong / undated | C | C | 37 |
 
 The two page-8 documents are separate sources. Sharing a printed page does not merge their identity, source stamp, run, heading analysis, or evidence logic.
 
-## 5. The immutable 168-step route
+## 5. The immutable 169-step route
 
 ### 5.1 Canonical route
 
@@ -273,9 +275,9 @@ The two page-8 documents are separate sources. Sharing a printed page does not m
 | 47–62 | Complete Lionel Chan statistics | Boss Letter’s Task C starting point; includes p.7 clinic detour/return at 57–58 |
 | 63 | Review Podcast `Practical difficulties newcomers to Hong Kong face` | Matching completed Stage 3 Task C field |
 | 64–107 | Complete Nepalese teenager’s blog | Remaining Stage 2 provisional-C source; includes statistic detour/return at 101–102 |
-| 108–126 | Complete *Kowloon Herald* | Remaining Stage 2 provisional-C source; includes two detours/returns |
-| 127–167 | Complete Cultural Commons webpage | Remaining Stage 2 provisional-C source; includes two detours/returns |
-| 168 | Final Stage 4 evidence audit | Confirms coverage and stops before Stage 5 |
+| 108–127 | Complete *Kowloon Herald* | Remaining Stage 2 provisional-C source; includes two detours/returns; lawyer identity and pro-bono service are separate fact-line steps |
+| 128–168 | Complete Cultural Commons webpage | Remaining Stage 2 provisional-C source; includes two detours/returns |
+| 169 | Final Stage 4 evidence audit | Confirms coverage and stops before Stage 5 |
 
 ### 5.2 Why this route is correct
 
@@ -308,10 +310,10 @@ The blog MUST NOT appear after p.7 as a “Task A reading line.” At its title 
 | R-12 | After Task C start/review, remaining provisional-C order is blog → *Kowloon Herald* → Cultural Commons. | Sequence assertion |
 | R-13 | Detours visit only already-read targets. No detour exposes a future unread source line. | Reached-index precondition test |
 | R-14 | Every detour records origin, exact destination, preserved position, return ID, restored highlights, and duplicate prevention. | Six route/return tests |
-| R-15 | Displayed source ranges equal the canonical table in §5.1. | 168-step range audit |
-| R-16 | All 152 source units occur exactly once. No whole-paragraph substitute and no manufactured duplicates. | Set equality and uniqueness test |
+| R-15 | Displayed source ranges equal the canonical table in §5.1. | 169-step range audit |
+| R-16 | All 153 source units occur exactly once. No whole-paragraph substitute and no manufactured duplicates. | Set equality and uniqueness test |
 | R-17 | Stable source, step, and evidence IDs survive rearrangement; restoration uses IDs and explicit sequence migration. | Migration test |
-| R-18 | Stage 4 displays Stage 1 work, all 14 Stage 2 stamps, and every reached Stage 3 note. | Cumulative visibility regression |
+| R-18 | Stage 4 displays complete Stage 1 work, all 14 Stage 2 stamps, every Stage 3 generated note and every Stage 3 transcript mark without changing saved Stage 1–3 completion. | Fresh-storage cumulative visibility and state-integrity regression |
 | R-19 | UI distinguishes Boss-confirmed route, Stage 2 provisional label, Stage 4 pass label, Stage 4 revision, and sentence evidence; colour is never the sole cue. | Label/accessibility audit |
 | R-20 | Forward reveals only reached state; backward removes future annotations; reload restores only legitimate reached state. | Projection/reload tests |
 | R-21 | Stages and steps are freely selectable. Previous, Next, and dropdown are not completion gates. | Keyboard and free-navigation test |
@@ -375,10 +377,10 @@ These steps are not new source-analysis blocks. They are cumulative retrieval of
 |---:|---:|---|---|---|
 | 57 `2012-route-p8-medical-to-p7-clinics` | 58 `2012-return-p7-clinics-to-p8-medical` | `2012-data-p8-statistics-medical-10-90` | `2012-data-p7-newsletter-four-free-clinics` | p.7 was fully read at Steps 1–29 |
 | 101 `2012-route-p8-friends-to-p5-youth-club` | 102 `2012-return-p5-youth-club-to-p8-friends` | `2012-data-p5-blog-youth-club` | `2012-data-p8-statistics-friends-13-87` | statistic was read at Step 61; direction prevents early blog exposure |
-| 111 `2012-route-p8-pro-bono-to-legal-stat` | 112 `2012-return-p8-legal-stat-to-pro-bono` | `2012-data-p8-news-lawyers-pro-bono` | `2012-data-p8-statistics-legal-18-82` | statistic already read |
-| 121 `2012-route-p8-housing-service-to-stat` | 122 `2012-return-p8-housing-stat-to-service` | `2012-data-p8-news-commission-free-housing` | `2012-data-p8-statistics-housing-12-88` | statistic already read |
-| 151 `2012-route-p9-form-filling-to-school-stat` | 152 `2012-return-p8-school-stat-to-form-filling` | `2012-data-p9-web-form-filling` | `2012-data-p8-statistics-school-17-83` | statistic already read |
-| 155 `2012-route-p9-sports-teams-to-friends-stat` | 156 `2012-return-p8-friends-stat-to-sports-teams` | `2012-data-p9-web-sports-teams` | `2012-data-p8-statistics-friends-13-87` | statistic already read |
+| 112 `2012-route-p8-pro-bono-to-legal-stat` | 113 `2012-return-p8-legal-stat-to-pro-bono` | `2012-data-p8-news-lawyers-pro-bono` | `2012-data-p8-statistics-legal-18-82` | statistic already read |
+| 122 `2012-route-p8-housing-service-to-stat` | 123 `2012-return-p8-housing-stat-to-service` | `2012-data-p8-news-commission-free-housing` | `2012-data-p8-statistics-housing-12-88` | statistic already read |
+| 152 `2012-route-p9-form-filling-to-school-stat` | 153 `2012-return-p8-school-stat-to-form-filling` | `2012-data-p9-web-form-filling` | `2012-data-p8-statistics-school-17-83` | statistic already read |
+| 156 `2012-route-p9-sports-teams-to-friends-stat` | 157 `2012-return-p8-friends-stat-to-sports-teams` | `2012-data-p9-web-sports-teams` | `2012-data-p8-statistics-friends-13-87` | statistic already read |
 
 Each detour MUST store stable origin and destination IDs, not DOM nodes or numerical pages. The return action MUST restore the exact originating step, reached highlights, evidence-bank state, source stamp, and manual scroll position where practical. Revisiting MUST NOT duplicate evidence.
 
@@ -788,7 +790,7 @@ Repeated Next/Previous MUST NOT fight the learner through redundant full-page ju
 
 ### 16.1 Stable storage identity
 
-Runtime data version: `2012-b2-part4-v8`
+Runtime data version: `2012-b2-part4-v9`
 Sequence version: `8`
 Storage key: `edmund-paper3-2012-b2-super-curation-v1`
 
@@ -896,7 +898,7 @@ The runtime sequence is assembled from complete document groups, then augmented 
 2. insert route and return pairs immediately after their stable trigger IDs;
 3. insert Podcast reviews immediately after their named source’s final unit;
 4. append the final audit;
-5. assert 168 steps and unique IDs.
+5. assert 169 steps and unique IDs.
 
 This assembly mechanism prevents fragile hard-coded index slicing while retaining an auditable final order.
 
@@ -909,7 +911,7 @@ This assembly mechanism prevents fragile hard-coded index slicing while retainin
 - Attach event listeners once.
 - Render evidence-bank updates in linear time relative to reached entries.
 - Rebuild visible projection without rescanning every unrelated document where avoidable.
-- Rapid Previous/Next navigation MUST remain responsive across all 168 steps.
+- Rapid Previous/Next navigation MUST remain responsive across all 169 steps.
 - Repeated detours and reloads MUST NOT leak DOM wrappers, listeners, or retained transient references.
 
 ## 19. Verification matrix
@@ -918,15 +920,15 @@ This assembly mechanism prevents fragile hard-coded index slicing while retainin
 
 | Area | Minimum assertion |
 |---|---|
-| Counts | 168 total steps; 152 source units; 6 sources; 3 Podcast reviews; 6 routes; 6 returns; 107 authored blocks |
+| Counts | 169 total steps; 153 source units; 6 sources; 3 Podcast reviews; 6 routes; 6 returns; 107 authored blocks |
 | Order | Exact ranges and boundary IDs from §5 |
 | Continuity | Each source’s unit IDs form one uninterrupted source run except inserted route/return pairs that return immediately |
-| Uniqueness | All 152 source IDs exactly once; all 168 step IDs unique |
+| Uniqueness | All 153 source IDs exactly once; all 169 step IDs unique |
 | Targets | Zero missing or ambiguous exact targets |
 | Blog state | Step 64 shows provisional C; no early Task A reading badge |
 | Revisions | A/B/C blog relationship appears only after its triggers and reverses correctly |
 | Podcast | Correct Stage 3 fields at Steps 30, 46, 63; notes preserved |
-| Cumulative stages | Stage 1 marks visible; 14 Stage 2 stamps visible; reached Stage 3 notes visible |
+| Cumulative stages | Stage 1 marks visible; 14 Stage 2 stamps visible; all Stage 3 notes/transcript marks visible; earlier saved completion unchanged |
 | Evidence bank | A10/B10/C15; no duplicates; origin IDs retained; revisit/return works |
 | Detours | Six directions valid; every destination already read; exact return |
 | State | First/middle/final reload; stable ID migration; backward/forward projection |
@@ -940,8 +942,8 @@ This assembly mechanism prevents fragile hard-coded index slicing while retainin
 Manual QA MUST cover:
 
 1. fresh entry after Stage 3;
-2. all 168 steps forward;
-3. all 168 steps backward;
+2. all 169 steps forward;
+3. all 169 steps backward;
 4. every document transition;
 5. every source target;
 6. every Task A/B/C bank entry;
@@ -949,7 +951,7 @@ Manual QA MUST cover:
 8. all classification revisions;
 9. all detours and returns;
 10. evidence-bank revisit and return;
-11. reload at Steps 1, 84, and 168 plus after a revision and bank addition;
+11. reload at Steps 1, 84, and 169 plus after a revision and bank addition;
 12. spotlight and non-spotlight;
 13. translation preference;
 14. keyboard operation;
@@ -1032,7 +1034,7 @@ The sequence feels inevitable rather than arbitrary:
 
 The product therefore teaches a transferable method: **follow the instruction route, read complete sources, judge one unit at a time, preserve uncertainty, revise only when evidence arrives, and maintain a traceable evidence bank.**
 
-## 22. Failure registry F-01–F-21
+## 22. Failure registry F-01–F-22
 
 The failure registry is normative. It prevents recurrence and must remain attached to the requirement set, not hidden as embarrassing history.
 
@@ -1057,8 +1059,10 @@ The failure registry is normative. It prevents recurrence and must remain attach
 | F-17 | Forced blog into Task A close-out because it might later add A/B | Possible future relationship treated as route authority | Violated “clearly labelled A first” | A pass is p.7 + Communication barriers only |
 | F-18 | Omitted task-labelled Podcast note fields from order | Treated Stage 3 as passive background | Missing task boundary review | Steps 30, 46, 63 are mandatory cumulative reviews |
 | F-19 | Added CSS hiding Stage 2 stamps during Stage 4 | Misunderstood later stage as replacement | All Stage 2 labels disappeared | Explicit cumulative display rule and 14-stamp regression |
+| F-23 | Hid Data File pages in Stage 5 and rendered only the QAB/model area | Treated writing as a disconnected subpage | Learners lost the continuous source-to-writing scroll and earlier evidence context | Keep all 15 native pages visible; Data File p.9 must precede writing p.10 in the same reader |
 | F-20 | Left 165-step docs after adding three Podcast reviews | Artifacts not versioned together | Runtime/docs disagreement | Canonical count 168 everywhere; validator checks it |
 | F-21 | Kept analysis references but showed shortened replacements | Mistook pointer preservation for content preservation | User’s analysis omitted | Render 107 full immutable blocks as semantic designed HTML; line-level fidelity test |
+| F-22 | Merged p8-15 lawyer identity and p8-16 pro-bono service into one full-paragraph step | Treated two authored fact lines as one evidence sentence | p8-15 had no independent step; the return view selected the whole paragraph and showed only route text | Preserve the old pro-bono evidence ID, add stable `2012-data-p8-news-lawyers-identity`, map p8-15 and p8-16 separately, and assert neither target selects the whole paragraph |
 
 ### 22.1 Incident-response rule
 
@@ -1188,65 +1192,66 @@ This register fixes the exact displayed position and stable identity. The comple
 | 107 | `2012-data-p5-blog-copyright-footer` |
 | 108 | `2012-data-p8-news-date-title` |
 | 109 | `2012-data-p8-news-lawyers-step-up-headline` |
-| 110 | `2012-data-p8-news-lawyers-pro-bono` |
-| 111 | `2012-route-p8-pro-bono-to-legal-stat` |
-| 112 | `2012-return-p8-legal-stat-to-pro-bono` |
-| 113 | `2012-data-p8-news-extra-help` |
-| 114 | `2012-data-p8-news-immigration-legal-difficulties` |
-| 115 | `2012-data-p8-news-cannot-afford-advice` |
-| 116 | `2012-data-p8-news-build-network` |
-| 117 | `2012-data-p8-news-talking-businesses` |
-| 118 | `2012-data-p8-news-some-success` |
-| 119 | `2012-data-p8-news-estate-agent-helping` |
-| 120 | `2012-data-p8-news-commission-free-housing` |
-| 121 | `2012-route-p8-housing-service-to-stat` |
-| 122 | `2012-return-p8-housing-stat-to-service` |
-| 123 | `2012-data-p8-news-helped-twenty-families` |
-| 124 | `2012-data-p8-news-government-help` |
-| 125 | `2012-data-p8-news-new-mtr-map` |
-| 126 | `2012-data-p8-news-shop-till-drop` |
-| 127 | `2012-data-p9-web-source-title` |
-| 128 | `2012-data-p9-web-browser-address` |
-| 129 | `2012-data-p9-web-masthead-name` |
-| 130 | `2012-data-p9-web-services-subtitle` |
-| 131 | `2012-data-p9-web-top-navigation` |
-| 132 | `2012-data-p9-web-newcomers-heading` |
-| 133 | `2012-data-p9-web-family-banner` |
-| 134 | `2012-data-p9-web-sidebar-commons` |
-| 135 | `2012-data-p9-web-life-events-heading` |
-| 136 | `2012-data-p9-web-life-finding-job` |
-| 137 | `2012-data-p9-web-life-raising-family` |
-| 138 | `2012-data-p9-web-life-having-baby` |
-| 139 | `2012-data-p9-web-life-retirement` |
-| 140 | `2012-data-p9-web-life-address` |
-| 141 | `2012-data-p9-web-a-to-z-index` |
-| 142 | `2012-data-p9-web-faq` |
-| 143 | `2012-data-p9-web-comments-matter` |
-| 144 | `2012-data-p9-web-services-heading` |
-| 145 | `2012-data-p9-web-help-promise` |
-| 146 | `2012-data-p9-web-offer-services-route` |
-| 147 | `2012-data-p9-web-for-newcomers-heading` |
-| 148 | `2012-data-p9-web-written-translation` |
-| 149 | `2012-data-p9-web-interpreter-service` |
-| 150 | `2012-data-p9-web-form-filling` |
-| 151 | `2012-route-p9-form-filling-to-school-stat` |
-| 152 | `2012-return-p8-school-stat-to-form-filling` |
-| 153 | `2012-data-p9-web-child-care` |
-| 154 | `2012-data-p9-web-sports-teams` |
-| 155 | `2012-route-p9-sports-teams-to-friends-stat` |
-| 156 | `2012-return-p8-friends-stat-to-sports-teams` |
-| 157 | `2012-data-p9-web-contact-numbers` |
-| 158 | `2012-data-p9-web-sightseeing-guides` |
-| 159 | `2012-data-p9-web-moved-office` |
-| 160 | `2012-data-p9-web-click-map` |
-| 161 | `2012-data-p9-web-other-useful-sites` |
-| 162 | `2012-data-p9-web-hk-immigration-link` |
-| 163 | `2012-data-p9-web-welcome-link` |
-| 164 | `2012-data-p9-web-tax-link` |
-| 165 | `2012-data-p9-web-credentials-link` |
-| 166 | `2012-data-p9-web-last-page-marker` |
-| 167 | `2012-data-p9-web-source-acknowledgement` |
-| 168 | `2012-data-stage4-evidence-audit-complete` |
+| 110 | `2012-data-p8-news-lawyers-identity` |
+| 111 | `2012-data-p8-news-lawyers-pro-bono` |
+| 112 | `2012-route-p8-pro-bono-to-legal-stat` |
+| 113 | `2012-return-p8-legal-stat-to-pro-bono` |
+| 114 | `2012-data-p8-news-extra-help` |
+| 115 | `2012-data-p8-news-immigration-legal-difficulties` |
+| 116 | `2012-data-p8-news-cannot-afford-advice` |
+| 117 | `2012-data-p8-news-build-network` |
+| 118 | `2012-data-p8-news-talking-businesses` |
+| 119 | `2012-data-p8-news-some-success` |
+| 120 | `2012-data-p8-news-estate-agent-helping` |
+| 121 | `2012-data-p8-news-commission-free-housing` |
+| 122 | `2012-route-p8-housing-service-to-stat` |
+| 123 | `2012-return-p8-housing-stat-to-service` |
+| 124 | `2012-data-p8-news-helped-twenty-families` |
+| 125 | `2012-data-p8-news-government-help` |
+| 126 | `2012-data-p8-news-new-mtr-map` |
+| 127 | `2012-data-p8-news-shop-till-drop` |
+| 128 | `2012-data-p9-web-source-title` |
+| 129 | `2012-data-p9-web-browser-address` |
+| 130 | `2012-data-p9-web-masthead-name` |
+| 131 | `2012-data-p9-web-services-subtitle` |
+| 132 | `2012-data-p9-web-top-navigation` |
+| 133 | `2012-data-p9-web-newcomers-heading` |
+| 134 | `2012-data-p9-web-family-banner` |
+| 135 | `2012-data-p9-web-sidebar-commons` |
+| 136 | `2012-data-p9-web-life-events-heading` |
+| 137 | `2012-data-p9-web-life-finding-job` |
+| 138 | `2012-data-p9-web-life-raising-family` |
+| 139 | `2012-data-p9-web-life-having-baby` |
+| 140 | `2012-data-p9-web-life-retirement` |
+| 141 | `2012-data-p9-web-life-address` |
+| 142 | `2012-data-p9-web-a-to-z-index` |
+| 143 | `2012-data-p9-web-faq` |
+| 144 | `2012-data-p9-web-comments-matter` |
+| 145 | `2012-data-p9-web-services-heading` |
+| 146 | `2012-data-p9-web-help-promise` |
+| 147 | `2012-data-p9-web-offer-services-route` |
+| 148 | `2012-data-p9-web-for-newcomers-heading` |
+| 149 | `2012-data-p9-web-written-translation` |
+| 150 | `2012-data-p9-web-interpreter-service` |
+| 151 | `2012-data-p9-web-form-filling` |
+| 152 | `2012-route-p9-form-filling-to-school-stat` |
+| 153 | `2012-return-p8-school-stat-to-form-filling` |
+| 154 | `2012-data-p9-web-child-care` |
+| 155 | `2012-data-p9-web-sports-teams` |
+| 156 | `2012-route-p9-sports-teams-to-friends-stat` |
+| 157 | `2012-return-p8-friends-stat-to-sports-teams` |
+| 158 | `2012-data-p9-web-contact-numbers` |
+| 159 | `2012-data-p9-web-sightseeing-guides` |
+| 160 | `2012-data-p9-web-moved-office` |
+| 161 | `2012-data-p9-web-click-map` |
+| 162 | `2012-data-p9-web-other-useful-sites` |
+| 163 | `2012-data-p9-web-hk-immigration-link` |
+| 164 | `2012-data-p9-web-welcome-link` |
+| 165 | `2012-data-p9-web-tax-link` |
+| 166 | `2012-data-p9-web-credentials-link` |
+| 167 | `2012-data-p9-web-last-page-marker` |
+| 168 | `2012-data-p9-web-source-acknowledgement` |
+| 169 | `2012-data-stage4-evidence-audit-complete` |
 
 ## 24. Implementation workflow for this paper
 
@@ -1319,7 +1324,7 @@ Do not design the teaching sequence until the inventory can distinguish separate
 ### Phase 8 — Validate causality, not appearance alone
 
 1. Run static data/mapping validation.
-2. Run all 168 steps forward and reverse.
+2. Run all 169 steps forward and reverse.
 3. Validate source continuity and exact targets.
 4. Validate historical versus revised classifications.
 5. Validate detour preconditions and exact returns.
@@ -1574,26 +1579,26 @@ preventDuplicateEvidence: true
 | Baseline | Required value |
 |---|---:|
 | Sources | 6 |
-| Atomic source units | 152 |
+| Atomic source units | 153 |
 | Podcast reviews | 3 |
 | Routes | 6 |
 | Returns | 6 |
 | Final audits | 1 |
-| Total displayed steps | 168 |
+| Total displayed steps | 169 |
 | Authored-analysis blocks | 107 |
 | Stage 2 stamps visible in Stage 4 | 14 |
 | Task A bank entries | 10 |
 | Task B bank entries | 10 |
 | Task C bank entries | 15 |
-| Data version | `2012-b2-part4-v8` |
-| Sequence version | `8` |
-| Cache/version query | `2012b2p5v16` |
+| Data version | `2012-b2-part4-v9` |
+| Sequence version | `9` |
+| Cache/version query | `2012b2p5v19` |
 | Exact-target audit errors | 0 |
 
-The machine validator MUST also confirm that all R-01–R-23 and F-01–F-21 identifiers exist, every step ID in the executable sequence appears in §23, all six source IDs appear, the canonical ranges appear, the current permanent URL is present, and no historical 8785/v13 URL is stated as current.
+The machine validator MUST also confirm that all R-01–R-23 and F-01–F-22 identifiers exist, every step ID in the executable sequence appears in §23, all six source IDs appear, the canonical ranges appear, the current permanent URL is present, and no historical 8785/v13 URL is stated as current.
 
 ## 30. Final governance statement
 
 This Golden Manual is the source of truth for the 2012 B2 Stage 4 teaching arrangement. Future work may improve implementation quality, accessibility, performance, or editorial clarity, but it MUST preserve the learner-knowledge model and complete-source route unless the owner explicitly approves a revised pedagogical requirement.
 
-Stage 5 is outside this manual’s implementation scope. Completion of Step 168 authorizes review of Stage 4; it does not authorize model-writing work automatically.
+Stage 5 is outside this manual’s implementation scope. Completion of Step 169 authorizes review of Stage 4; it does not authorize model-writing work automatically.

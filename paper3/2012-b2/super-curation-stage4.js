@@ -4,7 +4,7 @@
   if (!document.querySelector('link[data-curation-stage="4-style"]')) {
     const style = document.createElement('link');
     style.rel = 'stylesheet';
-    style.href = 'super-curation.css?v=2012b2p5v16';
+    style.href = 'super-curation.css?v=2012b2p5v19';
     style.dataset.curationStage = '4-style';
     document.head.append(style);
   }
@@ -243,7 +243,7 @@
   const finalTarget = $(lesson.finalStep.selector);
   steps.push({...lesson.finalStep,target:finalTarget});
   steps.forEach((step,index) => { step.index=index; step.total=steps.length; });
-  if (steps.length !== 168) throw new Error(`2012 Stage 4 expected 168 steps, received ${steps.length}.`);
+  if (steps.length !== 169) throw new Error(`2012 Stage 4 expected 169 steps, received ${steps.length}.`);
   const stepById = new Map(steps.map(step => [step.id, step]));
   const evidenceStepById = new Map(unitSteps.filter(step => step.evidenceId).map(step => [step.evidenceId, step]));
   const knownIds = values => [...new Set((Array.isArray(values) ? values : []).filter(id => stepById.has(id)))];
@@ -363,7 +363,7 @@
     <button type="button" class="curation-stage-item" data-stage="categorize"><span class="curation-stage-dot">2</span><span class="curation-stage-label">資料分類</span><span class="curation-stage-count"></span></button>
     <button type="button" class="curation-stage-item" data-stage="podcast"><span class="curation-stage-dot">3</span><span class="curation-stage-label">聽錄音</span><span class="curation-stage-count"></span></button>
     <button type="button" class="curation-stage-item active" data-stage="data" aria-current="step"><span class="curation-stage-dot">4</span><span class="curation-stage-label">逐句取證</span><span class="curation-stage-count">0/${steps.length}</span></button>
-    <button type="button" class="curation-stage-item" data-stage="writing" disabled><span class="curation-stage-dot">5</span><span class="curation-stage-label">三篇寫作</span><span class="curation-stage-count">未實作</span></button>
+    <button type="button" class="curation-stage-item" data-stage="writing"><span class="curation-stage-dot">5</span><span class="curation-stage-label">三篇寫作</span><span class="curation-stage-count">可選擇</span></button>
   </div>`;
 
   const dock = el('aside','curation-dock p4-curation-dock');
@@ -477,6 +477,31 @@
     }
   }
 
+  // Stage 5 keeps the Data File in the same continuous reader. Project the
+  // complete Stage 4 teaching layer there without fabricating completion,
+  // visited IDs, evidence-bank history or the saved current step.
+  function projectProgress() {
+    for (const step of unitSteps) {
+      step.target?.classList.add('is-p4-revealed');
+      step.target?.classList.toggle('is-p4-rejected',step.type === 6);
+    }
+    for (const [sourceId,stamp] of sourceStampNodes) {
+      const source=lesson.sources[sourceId];
+      let tasks=[...source.provisionalTasks],revised=false;
+      for (const step of unitSteps) {
+        if (step.classificationRevision?.sourceId !== sourceId) continue;
+        tasks=[...step.classificationRevision.to];revised=true;
+      }
+      stamp.hidden=false;
+      stamp.className=`p4-source-stamp${revised ? ' is-revised' : ''}`;
+      stamp.replaceChildren(el('strong','',revised ? 'Stage 4 讀後修訂' : 'Stage 2 暫定分類'),document.createTextNode(` · ${tasks.map(task => `Task ${task}`).join(' + ')}`));
+      stamp.setAttribute('aria-label',`${revised ? 'Stage 4 讀後修訂' : 'Stage 2 暫定分類'}：${tasks.map(task => `Task ${task}`).join('、')}`);
+      const pass=sourcePassNodes.get(sourceId);if(pass)pass.hidden=false;
+    }
+    $$('.p4-current-target').forEach(node=>node.classList.remove('p4-current-target'));
+    hideSpotlight();routeArrow.hidden=true;routeCallout.hidden=true;
+  }
+
   function reachEvidenceThroughCurrent() {
     for (const step of visibleUnitSteps()) if (step.addToBank && step.evidenceId) {
       addUnique(state.dataReachedEvidenceIds,step.evidenceId);
@@ -567,7 +592,7 @@
     const teachingPrefix=step.teachingTask?`${taskName(step.teachingTask)} · `:'';
     $('#p4-source').textContent=step.kind==='final-audit'?'Stage 4 · 完成審核':step.kind==='podcast-review'?`${teachingPrefix}Stage 3 Podcast 累積筆記 · Data File p.3`:step.kind==='route'?`${teachingPrefix}來源 detour · Data File p.${step.page}`:step.kind==='return'?`${teachingPrefix}返回來源 · Data File p.${step.page}`:`${teachingPrefix}Data File p.${step.page} · ${lesson.sources[step.sourceId]?.title || ''}`;
     $('#p4-title').textContent=step.title;
-    $('#p4-quote').textContent=step.kind==='final-audit'?'152 source units · 6 detours · Stage 5 remains separate':step.exactPhrase;
+    $('#p4-quote').textContent=step.kind==='final-audit'?'153 source units · 6 detours · Stage 5 remains separate':step.exactPhrase;
     $('#p4-type').textContent=step.kind==='source'?`${typeName(step.type)}${step.task?` · ${Array.isArray(step.task)?step.task.map(taskName).join(' + '):taskName(step.task)}`:''}`:step.kind==='podcast-review'?'Stage 3 累積筆記回看':'閱讀路線／流程控制';
     const explanation=$('#p4-explanation'); explanation.replaceChildren();
     const records=authoredRecords(step);
@@ -615,7 +640,7 @@
   function enter() {
     partOne.close(); partOne.projectProgress?.();
     partTwo.hideForStageThree?.(); partTwo.syncAllStamps?.();
-    partThree.hideForStageFour?.();
+    partThree.hideForStageFour?.(); partThree.projectProgress?.();
     state.activeStage=4;
     const url=new URL(location.href); url.searchParams.set('curation','4'); history.replaceState(history.state,'',url);
     setOpen(true); persist('已進入 Stage 4 · Data File 逐句取證'); return true;
@@ -680,7 +705,7 @@
     steps:steps.map(({target,...step})=>({...step})),targetAudit,analysisAudit,
     authoredAnalysis:{version:authoredAnalysis.version,sourceFile:authoredAnalysis.sourceFile,sourceSha256:authoredAnalysis.sourceSha256,recordCount:authoredAnalysis.recordCount,pageCounts:{...authoredAnalysis.pageCounts},records:Object.values(authoredAnalysis.records).map(record=>({...record}))},
     getState:() => ({...stateSlice(),position:current().index,stepId:current().id,total:steps.length}),
-    enter,hide:() => setOpen(false),next:completeCurrent,
+    enter,hide:() => setOpen(false),projectProgress,next:completeCurrent,
     prev:() => current().index===0?returnToPartThree():setCurrent(current().index-1),
     goById:id => { const step=stepById.get(id); if (step) setCurrent(step.index); },
     setSpotlight:value => { state.dataSpotlight=value!==false; render(false); },
@@ -704,14 +729,14 @@
   function loadStageFiveController() {
     if (document.querySelector('[data-curation-stage="5-controller"]')) return;
     const controller=document.createElement('script');
-    controller.src='super-curation-stage5.js?v=2012b2p5v16';
+    controller.src='super-curation-stage5.js?v=2012b2p5v19';
     controller.dataset.curationStage='5-controller';
     document.head.append(controller);
   }
   if (window.EDMUND_2012_B2_STAGE5) loadStageFiveController();
   else {
     const data=document.createElement('script');
-    data.src='super-curation-stage5-data.js?v=2012b2p5v16';
+    data.src='super-curation-stage5-data.js?v=2012b2p5v19';
     data.dataset.curationStage='5-data';
     data.addEventListener('load',loadStageFiveController,{once:true});
     document.head.append(data);
