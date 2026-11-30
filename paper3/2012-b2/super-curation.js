@@ -608,7 +608,7 @@
   // before its reusable controller.
   function loadStageTwoController() {
     const controller = document.createElement('script');
-    controller.src = 'super-curation-stage2.js?v=2012b2p2v17';
+    controller.src = 'super-curation-stage2.js?v=2012b2p2v18';
     controller.dataset.curationStage = '2-controller';
     document.head.append(controller);
   }

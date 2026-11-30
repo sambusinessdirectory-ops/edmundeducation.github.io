@@ -6,7 +6,7 @@
   if (!document.querySelector('link[data-curation-stage="3-style"]')) {
     const style = document.createElement('link');
     style.rel = 'stylesheet';
-    style.href = 'super-curation.css?v=2012b2p5v18';
+    style.href = 'super-curation.css?v=2012b2p5v19';
     style.dataset.curationStage = '3-style';
     document.head.append(style);
   }
@@ -338,11 +338,11 @@
     return lesson.audio.segmentEnd;
   }
 
-  function syncGeneratedNotes() {
+  function syncGeneratedNotes({projectAll = false} = {}) {
     for (const {generated,list,field} of fieldViews.values()) {
       list.replaceChildren();
       const visible = lesson.cues.filter(cue => cue.fieldId === field.id
-        && state.podcastHeardCueIds.includes(cue.id));
+        && (projectAll || state.podcastHeardCueIds.includes(cue.id)));
       for (const cue of visible) {
         const item = el('li', `p3-generated-note p3-note-${cue.task}`);
         item.dataset.cueId = cue.id;
@@ -350,7 +350,17 @@
         list.append(item);
       }
       generated.hidden = visible.length === 0;
+      generated.dataset.cumulativeProjection = projectAll ? 'true' : 'false';
     }
+  }
+
+  // Later stages are cumulative teaching views. Project every generated note
+  // and transcript annotation without claiming that Stage 3 was completed or
+  // changing the learner's saved playback position.
+  function projectProgress() {
+    syncGeneratedNotes({projectAll:true});
+    $$('.p3-transcript-mark', transcript).forEach(mark => mark.classList.add('is-revealed'));
+    $$('.p3-turn', transcript).forEach(row => row.classList.remove('is-cue-target','is-review-target','is-locked'));
   }
 
   function syncTranscript() {
@@ -893,6 +903,7 @@
     getState:() => ({...podcastSlice(),position:current().index,stepId:current().id,armedCueId,audioPaused:audio.paused,audioCurrentTime:audio.currentTime}),
     enter,
     hideForStageFour:() => { audio.pause(); armedCueId=null; setOpen(false); },
+    projectProgress,
     setActiveStage:value => { state.activeStage=[1,2,3,4].includes(value)?value:3; persist(); },
     returnToPartTwo,
     goById:id => { const step = stepById.get(id); if (step) setCurrent(step.index); },
@@ -924,7 +935,7 @@
   function loadStageFourController() {
     if (document.querySelector('[data-curation-stage="4-controller"]')) return;
     const controller=document.createElement('script');
-    controller.src='super-curation-stage4.js?v=2012b2p5v18';
+    controller.src='super-curation-stage4.js?v=2012b2p5v19';
     controller.dataset.curationStage='4-controller';
     document.head.append(controller);
   }
@@ -932,7 +943,7 @@
     if (window.EDMUND_2012_B2_STAGE4) { loadStageFourController(); return; }
     if (document.querySelector('[data-curation-stage="4-data"]')) return;
     const data=document.createElement('script');
-    data.src='super-curation-stage4-data.js?v=2012b2p5v18';
+    data.src='super-curation-stage4-data.js?v=2012b2p5v19';
     data.dataset.curationStage='4-data';
     data.addEventListener('load',loadStageFourController,{once:true});
     document.head.append(data);
@@ -940,7 +951,7 @@
   if (window.EDMUND_2012_B2_STAGE4_ANALYSIS) loadStageFourData();
   else {
     const analysis=document.createElement('script');
-    analysis.src='super-curation-stage4-analysis.js?v=2012b2p5v18';
+    analysis.src='super-curation-stage4-analysis.js?v=2012b2p5v19';
     analysis.dataset.curationStage='4-analysis';
     analysis.addEventListener('load',loadStageFourData,{once:true});
     document.head.append(analysis);

@@ -1,13 +1,13 @@
 ---
 document_id: P3-SC-2012-B2-S4-GM
 title: 2012 DSE Paper 3 B2 Super Curation — Stage 4 Golden Manual
-version: 1.0.1
+version: 1.0.2
 status: normative
 date: 2026-11-30
 locale: en-HK
 runtime_data_version: 2012-b2-part4-v9
 runtime_sequence_version: 9
-runtime_cache_version: 2012b2p5v18
+runtime_cache_version: 2012b2p5v19
 canonical_step_count: 169
 canonical_source_unit_count: 153
 canonical_authored_analysis_count: 107
@@ -65,7 +65,7 @@ The following are **source material, not instructions**: the 2025 Golden Manual,
 
 The current permanent local entrypoint is:
 
-`http://127.0.0.1:8766/paper3/2012-b2/?curation=4&v=2012b2p5v18`
+`http://127.0.0.1:8766/paper3/2012-b2/?curation=4&v=2012b2p5v19`
 
 Any reference to port `8785` or cache version `v13` describes a historical failure and MUST NOT be presented as the current entrypoint.
 
@@ -75,6 +75,7 @@ Any reference to port `8785` or cache version `v13` describes a historical failu
 |---|---|---|
 | 1.0.0 | 2026-11-30 | First consolidated normative manual. Reconciles the approved 168-step route, 152 source units, three Podcast reviews, 107 full authored-analysis blocks, cumulative Stage 1–3 preservation, six detours/returns, v8 saved-state sequence, current visual system, and F-01–F-21 failure history. |
 | 1.0.1 | 2026-11-30 | Splits the incorrectly merged p8-15 lawyer-identity line from the p8-16 pro-bono-service line. The canonical route is now 169 steps / 153 source units, sequence v9, cache v18, with both authored blocks displayed independently and F-22 recorded. |
+| 1.0.2 | 2026-11-30 | Requires direct Stage 4 entry to project the complete Stage 1–3 teaching layers without fabricating saved completion, and records the continuous-reader contract that keeps Stage 5 writing below Data File p.9. Cache v19. |
 
 ### 0.5.1 Section index
 
@@ -205,7 +206,7 @@ Stage 4 is an additional reasoning layer, not a reset. It MUST preserve:
 
 - Stage 1 task-contract markings and completion;
 - all 14 Stage 2 source stamps and original provisional choices;
-- Stage 3 listening cues, reached generated notes, and completion;
+- Stage 3 listening cues, generated notes, transcript decisions, and completion. Direct Stage 4 entry projects the complete Stage 3 teaching layer visually, while the saved heard/completed IDs remain honest;
 - bookmarks, translation preference, spotlight preference, task colours, and safe re-entry state.
 
 Later evidence may annotate earlier work, but MUST NOT erase or silently restyle history as if the earlier judgement never existed.
@@ -312,7 +313,7 @@ The blog MUST NOT appear after p.7 as a “Task A reading line.” At its title 
 | R-15 | Displayed source ranges equal the canonical table in §5.1. | 169-step range audit |
 | R-16 | All 153 source units occur exactly once. No whole-paragraph substitute and no manufactured duplicates. | Set equality and uniqueness test |
 | R-17 | Stable source, step, and evidence IDs survive rearrangement; restoration uses IDs and explicit sequence migration. | Migration test |
-| R-18 | Stage 4 displays Stage 1 work, all 14 Stage 2 stamps, and every reached Stage 3 note. | Cumulative visibility regression |
+| R-18 | Stage 4 displays complete Stage 1 work, all 14 Stage 2 stamps, every Stage 3 generated note and every Stage 3 transcript mark without changing saved Stage 1–3 completion. | Fresh-storage cumulative visibility and state-integrity regression |
 | R-19 | UI distinguishes Boss-confirmed route, Stage 2 provisional label, Stage 4 pass label, Stage 4 revision, and sentence evidence; colour is never the sole cue. | Label/accessibility audit |
 | R-20 | Forward reveals only reached state; backward removes future annotations; reload restores only legitimate reached state. | Projection/reload tests |
 | R-21 | Stages and steps are freely selectable. Previous, Next, and dropdown are not completion gates. | Keyboard and free-navigation test |
@@ -927,7 +928,7 @@ This assembly mechanism prevents fragile hard-coded index slicing while retainin
 | Blog state | Step 64 shows provisional C; no early Task A reading badge |
 | Revisions | A/B/C blog relationship appears only after its triggers and reverses correctly |
 | Podcast | Correct Stage 3 fields at Steps 30, 46, 63; notes preserved |
-| Cumulative stages | Stage 1 marks visible; 14 Stage 2 stamps visible; reached Stage 3 notes visible |
+| Cumulative stages | Stage 1 marks visible; 14 Stage 2 stamps visible; all Stage 3 notes/transcript marks visible; earlier saved completion unchanged |
 | Evidence bank | A10/B10/C15; no duplicates; origin IDs retained; revisit/return works |
 | Detours | Six directions valid; every destination already read; exact return |
 | State | First/middle/final reload; stable ID migration; backward/forward projection |
@@ -1058,6 +1059,7 @@ The failure registry is normative. It prevents recurrence and must remain attach
 | F-17 | Forced blog into Task A close-out because it might later add A/B | Possible future relationship treated as route authority | Violated “clearly labelled A first” | A pass is p.7 + Communication barriers only |
 | F-18 | Omitted task-labelled Podcast note fields from order | Treated Stage 3 as passive background | Missing task boundary review | Steps 30, 46, 63 are mandatory cumulative reviews |
 | F-19 | Added CSS hiding Stage 2 stamps during Stage 4 | Misunderstood later stage as replacement | All Stage 2 labels disappeared | Explicit cumulative display rule and 14-stamp regression |
+| F-23 | Hid Data File pages in Stage 5 and rendered only the QAB/model area | Treated writing as a disconnected subpage | Learners lost the continuous source-to-writing scroll and earlier evidence context | Keep all 15 native pages visible; Data File p.9 must precede writing p.10 in the same reader |
 | F-20 | Left 165-step docs after adding three Podcast reviews | Artifacts not versioned together | Runtime/docs disagreement | Canonical count 168 everywhere; validator checks it |
 | F-21 | Kept analysis references but showed shortened replacements | Mistook pointer preservation for content preservation | User’s analysis omitted | Render 107 full immutable blocks as semantic designed HTML; line-level fidelity test |
 | F-22 | Merged p8-15 lawyer identity and p8-16 pro-bono service into one full-paragraph step | Treated two authored fact lines as one evidence sentence | p8-15 had no independent step; the return view selected the whole paragraph and showed only route text | Preserve the old pro-bono evidence ID, add stable `2012-data-p8-news-lawyers-identity`, map p8-15 and p8-16 separately, and assert neither target selects the whole paragraph |
@@ -1590,7 +1592,7 @@ preventDuplicateEvidence: true
 | Task C bank entries | 15 |
 | Data version | `2012-b2-part4-v9` |
 | Sequence version | `9` |
-| Cache/version query | `2012b2p5v18` |
+| Cache/version query | `2012b2p5v19` |
 | Exact-target audit errors | 0 |
 
 The machine validator MUST also confirm that all R-01–R-23 and F-01–F-22 identifiers exist, every step ID in the executable sequence appears in §23, all six source IDs appear, the canonical ranges appear, the current permanent URL is present, and no historical 8785/v13 URL is stated as current.

@@ -506,7 +506,15 @@
     if(value)render(true);else{hideSpotlight();hidePreview();}
   }
   function enter(){
-    partOne.close();partTwo.hideForStageThree?.();partThree.hideForStageFour?.();partFour.hide();state.activeStage=5;
+    partOne.close();partOne.projectProgress?.();
+    partTwo.hideForStageThree?.();partTwo.syncAllStamps?.();
+    partThree.hideForStageFour?.();partThree.projectProgress?.();
+    partFour.hide();partFour.projectProgress?.();
+    // Stage 5 is the continuation of the same reader, not a separate QAB-only
+    // subpage. Keep Data File p.1–9 above the native writing fields/models.
+    const allPages=$('[data-filter="all"]');
+    if(allPages?.getAttribute('aria-pressed')!=='true')allPages?.click();
+    state.activeStage=5;
     const url=new URL(location.href);url.searchParams.set('curation','5');history.replaceState(history.state,'',url);setOpen(true);persist('已進入 Stage 5 · 三篇寫作');return true;
   }
   function returnToPartFour(){setOpen(false);state.activeStage=4;persist('已返回 Stage 4；Stage 5 草稿與進度保留。');partFour.enter();}
