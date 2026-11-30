@@ -1,11 +1,17 @@
 (() => {
   'use strict';
-  const KEY = 'edmund-paper3-2024-b2-reader-v1';
-  const total = 16;
+  const KEY = 'edmund-paper3-2024-b2-reader-v2';
+  const LEGACY_KEY = 'edmund-paper3-2024-b2-reader-v1';
+  const total = 17;
   const $ = (s, root = document) => root.querySelector(s);
   const $$ = (s, root = document) => [...root.querySelectorAll(s)];
   let state = { read: [], notes: {}, drafts: {}, translation: false };
-  try { state = { ...state, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (_) {}
+  try {
+    const current = localStorage.getItem(KEY);
+    const legacy = !current && localStorage.getItem(LEGACY_KEY);
+    state = { ...state, ...JSON.parse(current || legacy || '{}') };
+    if (legacy) state.read = (state.read || []).map(page => page >= 10 ? page + 1 : page);
+  } catch (_) {}
   const save = () => localStorage.setItem(KEY, JSON.stringify(state));
 
   function updateProgress() {

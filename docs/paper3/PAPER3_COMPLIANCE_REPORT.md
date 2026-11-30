@@ -1,6 +1,106 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2020-b2-stage3-exact-transcript-strikes-v3`
+Compliance revision: `paper3-2024-b2-complete-production-v1`
+
+## Decision
+
+The 2024 B2 reader implements the complete five-stage Super Curation flow. Stage 4 is now a 329-step, source-continuous walkthrough with all 301 authored analysis units. Its document route is Task A first (handbook → radio → SMS → staff minutes), then Task B (Shane email → booking calendar → biography), then Task C (Sydney Times → yacht brochure), followed by the administrative ending. Each opened source remains uninterrupted in original semantic order. Three cumulative Podcast reviews occur at the approved boundaries, five document-classification changes are revealed progressively, and all three detours point only to already-read sources with exact returns. The curated bank contains 65 directly usable entries; 42 raw sentences marked provisional, obsolete, rejected or not-for-writing by the authored analysis are excluded. Stage 5 contains 127 stable reference-model curation steps across Tasks A–C: 26 mandatory content points, 27 structured model units and 48 exact source-reference routes. All five stages are freely accessible.
+
+Stage 5 displays each complete Task A–C reference essay from its task overview; the current walkthrough location is outlined without hiding any other sentence or paragraph. Each model unit has only three student-facing Traditional Chinese fields: 寫作功能、形式與語意、可遷移句型. The former precision/limitation row, authority banner, internal source filename and redundant per-sentence verified-source count are absent from the interface. Each explicit source step strikes the matching evidence-bank line in red, opens a bounded original Data File or podcast preview, marks the exact original source in navy, and returns to the same full-essay position. Pale purple is reserved for sentence structure. It contains no planning notes, independent-draft box, word count, checklist, reveal gate, comparison box, transfer control or submission workflow.
+
+The Stage 4 authority is the exact direct-source range of `2024_B2_Fact_Line_Deep_Analysis_v2.2_2026-11-13.md`: 301/301 authored analysis blocks from Data Files 5–11. Situation, contents, boss letter and podcast analysis remain excluded because they are already handled in Stages 1–3. Every block is stored byte-for-byte with source line numbers and a SHA-256 digest.
+
+DF11’s company handbook and David Atkinson biography remain native selectable text. Their A/B/C stamps are equal square stamps fixed to the upper-left of each document, not appended at the bottom. The HKEAA ending notice is also restored so both final authority units have native targets.
+
+Stage 4 source-colour semantics now match the inspected reference: Type 4 contextual meaning, tone and purpose use the reference green highlight. Type 6 noise and rejected material have no coloured fill and are shown only with red pen strikes; the legend and classification card use the same rejection grammar.
+
+## Authority inspected
+
+| Authority | Use | Result |
+| --- | --- | --- |
+| Golden Manual v8.2, V7 requirements and builder | Stage 4 complete-source context, evidence semantics, state, navigation, accessibility and proof | Applied to the 2024 source set; no-hindsight routing and complete-source continuity restored |
+| `Step Arragement - 2012_B2_STAGE4_GOLDEN_MANUAL.md` | Stage 4 routing, source continuity, Podcast boundaries, legal detours, stable-ID migration and QA | Fully read and applied to the 2024 route; source/task classification remain separate |
+| `2025_B2_Super_Curation_Line_by_Line.md` | Required architecture and teaching-style reference | Inspected; no 2025 answer content copied |
+| Actual `paper3/2025-b2/` source | Sentence decisions, detours/returns, evidence bank and state patterns | Inspected; no 2025 file changed; 2024 uses source-continuous reading with stable task-colour changes inside a source |
+| 2025 Full and Stage 4 code-annotated PDFs | Wide-desktop hierarchy, complete-source context, step cadence, spotlight/non-spotlight | Both 235-page Stage 4 references inspected |
+| 2025 Stage 5 no-spotlight and spotlight references | Model-unit cadence and source-return behaviour | Inspected as architecture/style references; no 2025 task content copied |
+| `English_Sentence_Structures_Pedagogical_Analysis_TC.pdf` | Functional sentence-structure teaching | Inspected and visually verified; Stage 5 uses short Traditional Chinese function/form/transfer guidance and pale-purple structure marks |
+| Internal 2024 model-response source | 2024 paper-specific reference essays | Factually audited against 2024 evidence; its former authority banner and filename are not rendered in the student interface |
+| `2024_B2_Fact_Line_Deep_Analysis_v2.2_2026-11-13.md` | Complete 2024 direct-source authority | 301 exact blocks retained; full and selected-range hashes bound |
+| Native 2024 Data Files 5–11 and supplied DF11 page | Source text, visual evidence and DOM anchors | Ten source records, including the administrative ending-notice source |
+
+## Implementation evidence
+
+| Evidence ID | File | Verified scope |
+| --- | --- | --- |
+| `P3-2024-P3-INDEX` | `paper3/2024-b2/index.html` | Ordered Stage 1→5 boot, current cache keys, complete DF2–DF11 reader and no dead local module request |
+| `P3-2024-READER-RUNTIME` | `paper3/2024-b2/reader.js` | Seventeen-page reading progress and prior state migration |
+| `P3-2024-READER-STYLES` | `paper3/2024-b2/reader.css` | Native DF11 layouts and upper-left stamp accommodation |
+| `P3-2024-DF11-SCAN` | `paper3/2024-b2/assets/source-df11.webp` | Supplied DF11 page retained for visual and wording verification of the native reconstruction |
+| `P3-2024-P1-DATA` | `paper3/2024-b2/super-curation-stage1-data.js` | Preserved 40 stable Boss-letter steps and six routes |
+| `P3-2024-P2-DATA` | `paper3/2024-b2/super-curation-stage2-data.js` | Preserved 17 authored source/topic walkthroughs |
+| `P3-2024-P3-DATA` | `paper3/2024-b2/super-curation-stage3-data.js` | Preserved 153-step recording/transcript walkthrough |
+| `P3-2024-P3-CONTROLLER` | `paper3/2024-b2/super-curation.js` | Additive schema 6, v2/v3→v4 stable-ID migration, invalid-bank cleanup, separate reading-line/sentence-task labels, progressive revision projection, all five free stages and exact bounded source returns |
+| `P3-2024-P3-STYLES` | `paper3/2024-b2/super-curation.css` | Preserved Stage 4 colour semantics plus pale-purple structure analysis, red bank-use ink, navy exact-source ink and bounded responsive previews |
+| `P3-2024-P3-PROVENANCE` | `paper3/2024-b2/recording-provenance.json` | Clean-source MP4 chain of custody, cut alignment, hashes, duration and transcript authority |
+| `P3-2024-P3-AUDIO` | `paper3/2024-b2/part-b-meeting.m4a` | Authentic 495.879-second AAC meeting cut used by the verified Stage 3 cue timeline |
+| `P3-2024-P4-AUTHORITY` | `paper3/2024-b2/super-curation-stage4-analysis.js` | 301 verbatim authored analysis records with stable IDs and hashes |
+| `P3-2024-P4-DATA` | `paper3/2024-b2/super-curation-stage4-data.js` | Ten uninterrupted source runs in A→B→C order, 301 evidence units, 329 steps, three Podcast reviews, five progressive revisions, three legal detour/return pairs and a 65-entry curated bank |
+| `P3-2024-P4-STATIC-TEST` | `tools/test-2024-b2-super-curation-part4.mjs` | Authority, coverage, stable IDs, exact source route, uninterrupted source runs, Podcast boundaries, legal detours, semantic types and bank eligibility |
+| `P3-2024-P4-BROWSER-TEST` | `tools/test-2024-b2-super-curation-part4-browser.cjs` | Wide-desktop A→B→C runtime continuity, Podcast review targets, v3→v4 state migration and bank cleanup, matching, stamps, screenshots and performance |
+| `P3-2024-P5-DATA` | `paper3/2024-b2/super-curation-stage5-data.js` | Three verified task briefs, 26-point structured ledger, 27 model units, 127 prompts, three-field TC guidance and 48 source routes; no student-facing authority label |
+| `P3-2024-P5-STATIC-TEST` | `tools/test-2024-b2-super-curation-part5.mjs` | Task, prompt, evidence, model, Traditional Chinese guide, removed-interface and no-2025-content audit |
+| `P3-2024-P5-BROWSER-TEST` | `tools/test-2024-b2-super-curation-part5-browser.cjs` | Complete-essay visibility, full forward/reverse navigation, Data File/podcast previews, bank/source ink, Stage 1–4 annotation/state preservation, accessibility and completion regression |
+
+Detailed evidence:
+
+- `docs/paper3/2024-b2-part4-evidence-ledger.md`
+- `docs/paper3/2024-b2-part4-source-mapping.md`
+- `docs/paper3/2024-b2-part4-qa-report.md`
+- `docs/paper3/2024-b2-part4-audit.json`
+
+## Verification performed
+
+- Stage 1 static and Chromium regressions: pass.
+- Stage 2 static and Chromium regressions: pass, including free navigation and absence of the invented classification quiz.
+- Stage 3 static regression: 23/23 pass; full Chromium regression passes.
+- Stage 4 static authority/inventory/ledger/controller regression: pass.
+- Stage 4 source-continuity audit: pass — the exact run order is handbook → radio → SMS → staff minutes → Shane email → booking calendar → biography → Sydney Times → yacht brochure → ending notices. Each source appears in one uninterrupted run and all semantic positions remain ascending.
+- Stage 4 Podcast boundary audit: pass — Review Board follows the complete four-source A line, Compensation follows the complete three-source B line, and Adventure Fishing Tour follows the complete Sydney Times C starting source before the remaining C brochure. Reviews target real Stage 3 fields, show only saved/heard material and do not move the audio cursor.
+- Stage 4 progressive-classification audit: pass — staff minutes changes A→A+B→A+B+C and Sydney Times changes C→A+C→A+B+C only at their exact first cross-task evidence; Shane email changes B→B+C at its first confirmed C unit.
+- Stage 4 route audit: pass — booking calendar→already-read staff minutes, biography→already-read SMS and Sydney Times→already-read radio each return immediately to their stable trigger. No detour points into an unread source.
+- Stage 4 bank audit: pass — 65 usable entries remain; all 42 conflicts between the former automatic `addToBank` rule and the authored `answerDecision` are removed, including obsolete proposals and evidence-state-only sentences.
+- Stage 4 v2/v3→v4 migration audit: pass — current/completed/visited/bookmarked stable IDs survive; reversed detour IDs map explicitly; obsolete raw bank entries are removed; completed final revisions imply their new progressive prerequisite; previously completed Stage 4 remains complete.
+- Stage 4 computed-colour audit: pass — Type 4 resolves to reference green `rgb(174, 236, 164)`; Type 6 resolves to a transparent background with red `rgb(199, 34, 44)` strike ink.
+- Stage 4 Chromium regression at 1728×1117: pass with 16 screenshot views and zero page errors.
+- Stage 5 static audit: pass — 127 unique steps, 27 model units, 26/26 mandatory points and 48 exact source-reference routes.
+- Stage 5 Chromium regression at 1728×1117: pass — complete essays visible from every task overview, all 127 steps forward and reverse, all 48 runtime source targets, source-step-only evidence consumption, red bank ink, navy original-source ink, bounded Data File and podcast previews, preserved essay scroll, three Traditional Chinese teaching fields, source return, removed-label/count absence and successful terminal completion.
+- Stage 5 screenshots: eight current representative wide-desktop views, including Data File and podcast source visits, spotlight, return and completion.
+- Browser console/resource audit: zero JavaScript errors and zero missing local resources.
+- Runtime source matching: 280 exact and two shared-exact targets; zero ambiguous quotations and zero quotation fallbacks. Structural steps account for the additional context targets; the 21 contextual evidence targets remain genuinely visual units.
+- DF11 handbook and biography stamps: equal square dimensions and upper-left offsets verified by bounding boxes.
+- Evidence bank add/revisit/return, duplicate stable IDs, spotlight on/off, reload completion, keyboard-compatible controls and free five-stage navigation: pass.
+- Rapid navigation: 60 alternating Previous/Next transactions remain well below the 3000 ms regression threshold; the exact measured value is retained in `work/2024-b2-part4-artifacts/runtime-audit.json`.
+- Compliance verifier and its fail-closed regression: pass after updating the exact current hashes.
+- `git diff -- paper3/2025-b2/` remains empty.
+
+## State, migration and restoration
+
+- Storage schema 6 continues to accept schemas 1–5 and preserves all valid Stage 1–4 state.
+- Stage 4 persists its stable cursor, completed/visited IDs, reached evidence, evidence bank, bookmarks, source stamps, classification revisions, detour state, revisit return point, filter and terminal completion.
+- Earlier classification choices remain stored separately from Stage 4 read-after revisions.
+- Evidence visibility is projected by the stable source-continuous step order. Reading-line phase is stored independently from each sentence's direct task classification, so Type 4–6 context never inherits a neighbouring fake task. Exact DOM targets are resolved independently in original semantic source order, so rearranged routing cannot create overlapping-mark or quotation-matching errors. Rewinding hides later marks, progressive revisions and bank entries without deleting independently authored text.
+- Stage 5 persists current stable step/task, task cursors, reached units, source origin and scroll position, evidence filter, bookmarks and completion. It projects saved Stage 1 marks, Stage 2 classifications, Stage 3 notes/transcript progress and Stage 4 evidence marks without mutating them. The browser regression snapshots all Stage 1–4 fields, completes Stage 5, reloads, and requires identical restored values. Used bank/source ink is derived from each task's stable cursor, so rewind removes later consumption marks deterministically. Legacy writing keys remain readable only for backward compatibility and are not exposed in Stage 5.
+- Dormant audio metadata, pause and time-update events cannot overwrite saved Stage 3 playback/cue progress while another stage is active.
+- Re-entry never autoplays audio.
+
+## Source and content boundaries
+
+- The 2025 paper supplies interaction/style patterns only. No 2025 answer, source phrase, page, task decision or conclusion is used in the 2024 evidence ledger.
+- Every 2024 source decision shown in the Stage 4 panel comes from the user-authored analysis; the runtime does not replace missing analysis with guesses.
+- Visual evidence targets the relevant source context instead of inventing textual percentages or unseen detail.
+- Stage 4 completion opens Stage 5, while every stage remains directly accessible. Stage 5 consumes only reached accepted evidence in its bank; rejected Type 6 material remains excluded.
+- Stage 5 presents the complete 2024 paper-specific reference essays without the removed authority banner or internal source filename.
 
 ## 2020 B2 Super Curation — permanent Stage 3 review link
 
