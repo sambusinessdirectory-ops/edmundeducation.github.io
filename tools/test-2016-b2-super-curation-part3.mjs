@@ -15,6 +15,7 @@ vm.runInNewContext(fs.readFileSync(transcriptPath, 'utf8'), sandbox, {filename: 
 vm.runInNewContext(fs.readFileSync(dataPath, 'utf8'), sandbox, {filename: dataPath});
 const data = sandbox.window.EDMUND_2016_B2_STAGE3;
 const controller = read('tools/paper3/2016-b2/source/super-curation-stage3.js');
+const stage1 = read('paper3/2016-b2/super-curation.js');
 const stage2 = read('paper3/2016-b2/super-curation-stage2.js');
 const loader = read('paper3/2016-b2/super-curation-stage3-loader.js');
 const css = read('paper3/2016-b2/super-curation.css');
@@ -122,16 +123,23 @@ assert.match(controller, /curation-transcript-inline-noise/);
 assert.match(controller, /transcriptSentenceEls/);
 assert.match(controller, /sentence\.end <= time \+ 0\.12/);
 assert.match(controller, /renderTranscript\(false\)/);
+assert.match(stage1, /showAllAnnotations/);
+assert.match(stage2, /showAllAnnotations/);
+assert.match(stage2, /preserveAnnotations/);
 assert.match(stage2, /curation-stage2-category-target/);
+assert.match(controller, /cumulativeAnnotationPreview/);
+assert.match(controller, /part1\.showAllAnnotations/);
+assert.match(controller, /part2\?\.showAllAnnotations/);
+assert.match(controller, /preserveAnnotations/);
 assert.match(controller, /\['nw','ne','sw','se'\]/);
 assert.match(loader, /DecompressionStream\('gzip'\)/);
 assert.match(loader, /stage3-runtime\.js\.gz/);
-assert.match(loader, /20261128-stage3-v5/);
+assert.match(loader, /20261130-cumulative-v1/);
 assert.doesNotMatch(controller, /你會先標哪個任務/);
 assert.doesNotMatch(controller, /\?['"]\s*;\s*\/\/.*podcast/i);
 assert.match(css, /curation-stage3-heading-task-A/);
 assert.match(css, /curation-stage3-heading-listening/);
-assert.match(css, /curation-stage3-active \.curation-stage3-heading-state\{display:inline-grid\}/);
+assert.match(css, /curation-stage3-active \.curation-stage3-heading-state,\.curation-stage4-active \.curation-stage3-heading-state\{display:inline-grid\}/);
 assert.match(css, /curation-transcript-inline-task-A/);
 assert.match(css, /curation-transcript-inline-noise/);
 assert.match(css, /curation-transcript-inline-listening/);
@@ -153,9 +161,10 @@ assert.match(runtime, /EDMUND_2016_B2_CURATION_STAGE3_DEBUG/);
 assert.match(runtime, /curation-transcript-inline-listening/);
 assert.match(runtime, /我剛才還未說完/);
 assert.match(runtime, /107 sentence decisions/);
-assert.match(html, /20261129-stage4-v2/);
-assert.match(html, /20261123-stage2-v4/);
-assert.match(html, /20261128-stage3-v5/);
+assert.match(html, /super-curation\.js\?v=20261130-cumulative-v1/);
+assert.match(html, /super-curation-stage2\.js\?v=20261130-cumulative-v1/);
+assert.match(html, /super-curation-stage3-loader\.js\?v=20261130-cumulative-v1/);
+assert.match(html, /super-curation-stage4-loader\.js\?v=20261130-cumulative-v1/);
 for (const file of [
   'tools/paper3/2016-b2/audit/recording-provenance.json',
   'tools/paper3/2016-b2/docs/CUE_LEDGER.md',

@@ -257,6 +257,17 @@
     if (step.highlight !== false && step.target?.isConnected) step.target.classList.add('curation-target');
   }
 
+  function showAllAnnotations() {
+    const finalStep = steps.at(-1);
+    reveal(finalStep);
+    renderTaskMap(finalStep);
+    $$('.curation-target').forEach(node => node.classList.remove('curation-target'));
+    $('.curation-stage-item[data-stage="instruction"] .curation-stage-count').textContent = `${steps.length}/${steps.length}`;
+    hideSpotlight();
+    routeArrow.setAttribute('hidden', '');
+    routeCallout.hidden = true;
+  }
+
   function renderTaskMap(step) {
     for (const task of ['A', 'B', 'C']) {
       const relevant = steps.filter(item => item.task === task && item.kind === task && !item.sourceJump && !item.routeReturn && item.index <= step.index);
@@ -453,6 +464,7 @@
     next: () => $('#curation-next').click(),
     prev: () => $('#curation-prev').click(),
     goById: id => { if (stepById.has(id)) setCurrent(stepById.get(id).index); },
+    showAllAnnotations,
     setSpotlight: value => { state.spotlight = value !== false; render(false); },
     reset: () => { state = blankState(); state.open = true; render(true); }
   });

@@ -140,11 +140,11 @@
   const part1Spotlight = () => part1.getState().spotlight !== false;
   let savedPart1Spotlight = part1Spotlight();
 
-  function renderIcon(step, reached) {
+  function renderIcon(step, reached, persistent = false) {
     const holder = categoryIconGroups.get(step.id);
     if (!holder) return;
     holder.replaceChildren();
-    holder.hidden = !state.active || !reached;
+    holder.hidden = (!state.active && !persistent) || !reached;
     if (holder.hidden) return;
     const selection = state.selections[step.id];
     if (step.id === 'p2-category-note-sheet' && selection.status === 'uncertain') {
@@ -167,14 +167,23 @@
     }
   }
 
-  function renderStamps(step) {
+  function renderStamps(step, persistent = false) {
     const reached = categories.slice(0, step.index + 1);
     for (const [pageNumber, group] of stampGroups) {
       const tasks = tasksOnly(reached.filter(item => item.page === pageNumber)
         .flatMap(item => state.selections[item.id]?.status === 'tasks' ? state.selections[item.id].tasks : []));
       for (const task of ['A', 'B', 'C']) group.stamps[task].hidden = !tasks.includes(task);
-      group.header.classList.toggle('curation-has-stage2-file-stamps', state.active && tasks.length > 0);
+      group.header.classList.toggle('curation-has-stage2-file-stamps', (state.active || persistent) && tasks.length > 0);
     }
+  }
+
+  function showAllAnnotations() {
+    part1.showAllAnnotations?.();
+    categories.forEach(item => renderIcon(item, true, true));
+    renderStamps(categories.at(-1), true);
+    $$('.curation-target-stage2').forEach(node => node.classList.remove('curation-target-stage2'));
+    panel.hidden = true;
+    $('.curation-stage-item[data-stage="categorize"] .curation-stage-count').textContent = `${categories.length}/${categories.length}`;
   }
 
   function hideStage2Visuals() {
@@ -220,11 +229,12 @@
   function renderRail() {
     const instruction = $('.curation-stage-item[data-stage="instruction"]');
     const categorize = $('.curation-stage-item[data-stage="categorize"]');
-    const instructionComplete = stage1Complete();
+    const instructionComplete = true;
     instruction.classList.remove('active');
     instruction.classList.toggle('complete', instructionComplete);
     instruction.setAttribute('aria-current', 'false');
     $('.curation-stage-dot', instruction).textContent = instructionComplete ? '✓' : '1';
+    $('.curation-stage-count', instruction).textContent = `${part1.steps.length}/${part1.steps.length}`;
     categorize.disabled = false;
     categorize.classList.add('active');
     categorize.classList.toggle('complete', state.complete);
@@ -311,17 +321,19 @@
     window.EDMUND_2016_B2_CURATION_STAGE3_DEBUG?.leave();
     savedPart1Spotlight = part1Spotlight();
     part1.setSpotlight(false);
+    part1.showAllAnnotations?.();
     state.active = true;
     persist('Stage 1 進度已保留；已進入 Stage 2。');
     render(true);
   }
 
-  function leaveStage2() {
+  function leaveStage2({preserveAnnotations = false} = {}) {
     if (!state.active) return;
     state.active = false;
     persist('Stage 2 離開位置已儲存。');
     document.body.classList.remove('curation-stage2-active');
-    hideStage2Visuals();
+    if (preserveAnnotations) showAllAnnotations();
+    else hideStage2Visuals();
     hideMasks();
     part1.setSpotlight(savedPart1Spotlight);
   }
@@ -452,6 +464,7 @@
     getState: () => ({...state, position: current().index, stepId: current().id}),
     enter: enterStage2,
     leave: leaveStage2,
+    showAllAnnotations,
     next: () => $('#curation-next').click(),
     prev: () => $('#curation-prev').click(),
     goById: id => { const step = byId.get(id); if (step) { state.currentId = id; render(true); } },
