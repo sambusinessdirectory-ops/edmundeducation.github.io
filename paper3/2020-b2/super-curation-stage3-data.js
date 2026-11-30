@@ -159,7 +159,7 @@
 
   const podcastSteps = [
     {id:'2020-audio-note-sheet-orientation',type:'orientation',title:'先看六個筆記欄',target:'#page-3 .conference-notes',explanation:'先按原卷的六個標題建立位置感：Mars 三類危險、Tarkov、Adventure Camp、Open Day。筆記必須留在對應欄目。'},
-    {id:'2020-audio-controls-introduction',type:'controls',title:'分清正常播放、重聽與倒帶',target:'#page-3 .conference-notes h2',explanation:'正常播放由目前位置繼續並在下一個核實 cue 自動暫停；重聽只回到目前 cue 前；倒帶會收起未再聽到的系統筆記，但不會刪除你在原卷欄目輸入的文字。'},
+    {id:'2020-audio-controls-introduction',type:'controls',title:'分清正常播放、重聽與時間軸',target:'#page-3 .conference-notes h2',explanation:'正常播放由目前位置繼續並在下一個核實 cue 自動暫停；重聽只回到目前 cue 前；時間軸向前會同步顯示已越過的系統筆記和逐句稿標記，向後則收起後面的系統內容，但不會刪除你在原卷欄目輸入的文字。'},
     ...podcastCues.map(cue => ({id:`2020-audio-${cue.id.slice(9)}`,type:'cue',title:`Cue ${cue.number} · ${cue.note}`,target:listeningFields.find(field => field.id === cue.field).selector,cueId:cue.id})),
     ...listeningFields.map((field, index) => ({id:`2020-transcript-review-${field.id}`,type:'review',title:`逐句稿核對 · ${index + 1} / 6 · ${field.label}`,target:field.selector,field:field.id})),
     {id:'2020-audio-final-note-sheet-verification',type:'verification',title:'逐欄核對完整筆記',target:'#page-3 .conference-notes',explanation:'核對六欄是否完整，特別留意校服／皮鞋是反例、25 April 取代模糊時間，以及 Mars 和營地用品不可誤放入 Task A 或 Task C。'},
