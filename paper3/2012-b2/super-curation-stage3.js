@@ -114,7 +114,9 @@
         .filter(([id, value]) => stepById.has(id) && typeof value === 'string')
         .map(([id, value]) => [id, value.slice(0, 4000)]));
     }
-    next.podcastSpotlight = raw.podcastSpotlight !== false;
+    next.podcastSpotlight = typeof raw.spotlight === 'boolean'
+      ? raw.spotlight
+      : raw.podcastSpotlight !== false;
     next.podcastChinese = raw.podcastChinese !== false;
     next.podcastPins = raw.podcastPins !== false;
     next.podcastTranscriptOpen = raw.podcastTranscriptOpen !== false;
@@ -824,7 +826,7 @@
     state.podcastBookmarks = state.podcastBookmarks.includes(id) ? state.podcastBookmarks.filter(value => value !== id) : [...state.podcastBookmarks,id];
     render(false);
   });
-  $('#p3-spotlight').addEventListener('change', event => { state.podcastSpotlight = event.target.checked; spotlight(); persist(); });
+  $('#p3-spotlight').addEventListener('change', event => { partOne.setSpotlight(event.target.checked); persist(); });
   $('#p3-step-jump').addEventListener('change', event => { const step = stepById.get(event.target.value); if (step) setCurrent(step.index); });
   $('#p3-bookmark-jump').addEventListener('change', event => { const step = stepById.get(event.target.value); if (step) setCurrent(step.index); event.target.value = ''; });
   $('#p3-help').addEventListener('click', () => {
@@ -875,6 +877,12 @@
     syncEarlierStageProgress();
   });
   window.addEventListener('resize', () => { spotlight(); if (state.podcastTranscriptGeometry) applyTranscriptGeometry(); positionPlayer(); });
+  window.addEventListener('super-curation:spotlight-change', event => {
+    state.podcastSpotlight = event.detail?.enabled !== false;
+    const control = $('#p3-spotlight');
+    if (control) control.checked = state.podcastSpotlight;
+    spotlight();
+  });
   window.addEventListener('pagehide', () => {
     audio.pause();
     if (state.activeStage !== 3) return;
@@ -913,8 +921,16 @@
     replay:replayCurrent,
     seek:absolute => { audio.pause(); armedCueId = null; const target = clamp(Number(absolute),lesson.audio.segmentStart,lesson.audio.segmentEnd); audio.currentTime = target; projectNotesTo(target); render(false); },
     setRate,
-    setSpotlight:value => { state.podcastSpotlight = value !== false; render(false); },
-    reset:() => { audio.pause(); state = blankState(); state.activeStage = 3; audio.currentTime = lesson.audio.segmentStart; render(true); }
+    setSpotlight:value => { partOne.setSpotlight(value !== false); persist(); },
+    reset:() => {
+      audio.pause();
+      const spotlightPreference = state.podcastSpotlight;
+      state = blankState();
+      state.podcastSpotlight = spotlightPreference;
+      state.activeStage = 3;
+      audio.currentTime = lesson.audio.segmentStart;
+      render(true);
+    }
   });
 
   applyTranscriptGeometry();
@@ -935,7 +951,7 @@
   function loadStageFourController() {
     if (document.querySelector('[data-curation-stage="4-controller"]')) return;
     const controller=document.createElement('script');
-    controller.src='super-curation-stage4.js?v=2012b2p5v19';
+    controller.src='super-curation-stage4.js?v=2012b2p5v20';
     controller.dataset.curationStage='4-controller';
     document.head.append(controller);
   }

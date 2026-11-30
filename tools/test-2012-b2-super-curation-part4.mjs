@@ -325,7 +325,7 @@ try {
   // visual only: the learner's genuinely reached Stage 3 state stays unchanged.
   const cumulativeContext = await browser.newContext({viewport:{width:2520,height:1512},deviceScaleFactor:1,reducedMotion:'reduce'});
   const cumulativePage = await cumulativeContext.newPage();
-  await cumulativePage.goto(`${baseUrl}/paper3/2012-b2/?curation=3&v=2012b2p5v19`,{waitUntil:'domcontentloaded'});
+  await cumulativePage.goto(`${baseUrl}/paper3/2012-b2/?curation=3&v=2012b2p5v20`,{waitUntil:'domcontentloaded'});
   await cumulativePage.evaluate(() => localStorage.clear());
   await cumulativePage.reload({waitUntil:'domcontentloaded'});
   await cumulativePage.waitForFunction(() => window.EDMUND_2012_B2_PODCAST_DEBUG?.getState().activeStage === 3);

@@ -1303,7 +1303,7 @@
       "id": "P3-2012-P1-CONTROLLER",
       "path": "paper3/2012-b2/super-curation.js",
       "status": "verified",
-      "sha256": "358839c334f4c26e387252a3eec0afda829772edbd24eae5bdd1108ef802a6e0",
+      "sha256": "3e687efd7b9f4ee40d11f6aeee05f9b042b51240c177406dc2ba09fe84dd2ab0",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-STATE-01",
@@ -1317,7 +1317,7 @@
         "Paper-specific data loads before the Stage 2 controller; stable-ID Stage 1 state is projected cumulatively and merges safely across local runtime origins"
       ],
       "verification": [
-        "All Stage 1 steps and Stages 2–5 are freely selectable; the v19 loader chain reaches Stage 2 v18 while preserving stable-ID projection and honest completion counters"
+        "All Stage 1 steps and Stages 2–5 are freely selectable; the v20 loader chain reaches Stage 2 v19 while preserving stable-ID projection, honest completion counters and one canonical spotlight preference"
       ]
     },
     {
@@ -1345,7 +1345,7 @@
       "id": "P3-2012-P2-CONTROLLER",
       "path": "paper3/2012-b2/super-curation-stage2.js",
       "status": "verified",
-      "sha256": "86e6369ce4b2ad515aa525fb0976068da66c609d826900234752ee186f7a18d5",
+      "sha256": "0e88b04e4c9e15d2bc1a46c79612b392a5aac620bce37cc839a8cd18294e2e7c",
       "requirementIds": [
         "V7-STATE-01",
         "V7-NAV-02",
@@ -1360,7 +1360,7 @@
         "Real-step sequence, provisional stamps, cumulative confirmed-stamp projection, full source visibility and progress cut-off projection"
       ],
       "verification": [
-        "Free Stage 2 entry reveals the complete Stage 1 teaching layer without changing the 0/67 counter; its v18 loader reaches Stage 3 v17 and the rail enables Stages 3–5; honest completion, forward/reverse, reloads, choices, help, bookmark and spotlight passed"
+        "Free Stage 2 entry reveals the complete Stage 1 teaching layer without changing the 0/67 counter; its v19 loader reaches Stage 3 v18 and the rail enables Stages 3–5; shared spotlight, honest completion, forward/reverse, reloads, choices, help and bookmark passed"
       ]
     },
     {
@@ -1453,7 +1453,7 @@
       "id": "P3-2012-P3-CONTROLLER",
       "path": "paper3/2012-b2/super-curation-stage3.js",
       "status": "verified",
-      "sha256": "ab1ac493143b30c9f6dc3b0c2585bd2f755d400cfdad0f7ca3f0dc4b08c14ba4",
+      "sha256": "d0c03bc3a02e627e2f8342dd3a25b329ae76f43309c0ee6af3135dbcf24c3125",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-ARCH-02",
@@ -1478,7 +1478,7 @@
         "One audio element, one fully readable transcript window, phrase-level annotation projection, continuous play, contextual replay and playback-time note projection"
       ],
       "verification": [
-        "Stage 3 refreshes its earlier-stage rail, enables Stages 4 and 5, and re-projects complete Stage 1/2 annotations; its projectProgress hook renders all Stage 3 notes and transcript marks for later stages without changing heard/completed IDs"
+        "Stage 3 refreshes its earlier-stage rail, enables Stages 4 and 5, re-projects complete Stage 1/2 annotations and restores the canonical spotlight preference; its projectProgress hook renders all Stage 3 notes and transcript marks for later stages without changing heard/completed IDs"
       ]
     },
     {
@@ -1589,7 +1589,7 @@
       "id": "P3-2012-P4-CONTROLLER",
       "path": "paper3/2012-b2/super-curation-stage4.js",
       "status": "verified",
-      "sha256": "3ce3c40284ec6bd155c6b07b087f67fd55a0685d528e949cb9a7d0db0ada00cf",
+      "sha256": "4dbe90be1ec7ede71c59338e7baf6a985fc54a53ac94952275f875c57fcb0b3d",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-STATE-01",
@@ -1607,14 +1607,14 @@
         "Paper-specific data stays separate from reusable matching, reveal, source-stamp, bank, detour, focus and persistence logic; the dock resolves stable analysis references into complete structured source/translation/type/decision/reasoning cards"
       ],
       "verification": [
-        "Task A source → Task A Podcast → Task B source → Task B Podcast → Task C source → Task C Podcast → remaining provisional-C sources; direct Stage 4 entry projects complete Stage 1–3 visuals without mutating prior completion; 169 stable steps and 153 targets passed"
+        "Task A source → Task A Podcast → Task B source → Task B Podcast → Task C source → Task C Podcast → remaining provisional-C sources; direct Stage 4 entry projects complete Stage 1–3 visuals without mutating prior completion; 169 stable steps, 153 targets and shared spotlight restoration passed"
       ]
     },
     {
       "id": "P3-2012-P4-READER",
       "path": "paper3/2012-b2/index.html",
       "status": "verified",
-      "sha256": "a46882ffe345ed62559f28a4e485d498a685e90adad68879f3bf837eab890bad",
+      "sha256": "a4e07a7413df72cb83136b25f43f4346c062dd786b24e6bff48271a346018740",
       "requirementIds": [
         "V7-SRC-01",
         "V7-BOOT-01",
@@ -1627,7 +1627,7 @@
         "Native page 9 now contains the exact HKEAA acknowledgement present in the original facsimile and loads the current Stage 4 cache chain"
       ],
       "verification": [
-        "Browser audit found the acknowledgement once and the v19 cache-busted loader reached the cumulative complete Stage 1–5 chain with no unavailable-stage flash"
+        "Browser audit found the acknowledgement once and the v20 cache-busted loader reached the cumulative complete Stage 1–5 chain with no unavailable-stage flash"
       ]
     },
     {
@@ -1653,7 +1653,7 @@
       "id": "P3-2012-P4-BROWSER-QA",
       "path": "tools/test-2012-b2-super-curation-part4.mjs",
       "status": "verified",
-      "sha256": "4199f4406cb2971f54df33b3b5e1796ec9780d0bff05278929212698c19f4ab4",
+      "sha256": "71eb979bc5a3100a567690db624a19aeeca0f2d12ee5039030fdcbe077b80184",
       "requirementIds": [
         "V7-TEST-01",
         "V7-STATE-01",
@@ -1697,7 +1697,7 @@
       "id": "P3-2012-P5-CONTROLLER",
       "path": "paper3/2012-b2/super-curation-stage5.js",
       "status": "verified",
-      "sha256": "038a41c91a25a0638a44f1058025bb4c3a2201e3ad61b521af59b0a8a3c73e43",
+      "sha256": "edd53ae6e12da66e7460361d0f2277b29824c8a5d626b661a56a8116c43dc526",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-NAV-01",
@@ -1716,14 +1716,14 @@
         "Shared Stage 5 controller patterns were adapted only for interaction architecture; all 2012 educational content comes from the 2012 data module"
       ],
       "verification": [
-        "Stage 5 forces the all-pages reader, projects complete Stage 1–4 visual layers without mutating prior completion, and mounts A/B/C model/drafting workspaces below Data File p.9; its 147-step forward/reverse and source-return behavior remains unchanged"
+        "Stage 5 forces the all-pages reader, projects complete Stage 1–4 visual layers without mutating prior completion, mounts A/B/C model/drafting workspaces below Data File p.9 and synchronizes the canonical spotlight preference; its 147-step forward/reverse and source-return behavior remains unchanged"
       ]
     },
     {
       "id": "P3-2012-P5-BROWSER-QA",
       "path": "tools/test-2012-b2-super-curation-part5.mjs",
       "status": "verified",
-      "sha256": "b6e0f5673a833d54a58a927c25155cc04a119ceaabbaa84673befa1efd8aeb47",
+      "sha256": "a9c48506f17d579ec3e61706d302ae65886011af6553389affee6735c15c5d40",
       "requirementIds": [
         "V7-TEST-01",
         "V7-TEST-02",
@@ -1739,7 +1739,7 @@
         "Browser assertions cover draft-first access, complete model visibility from curation step 1, progressive annotation state, every source/return pair and non-destructive bank revisit"
       ],
       "verification": [
-        "Fresh Stage 5 verifies nine visible Data File pages followed by six visible QAB pages, model workspaces on pages 10/12/14, complete Stage 1–4 visual projection with zero completion fabrication, v19 cache requests, 147/147 steps, 45 source/return pairs and zero browser errors"
+        "Fresh Stage 5 verifies nine visible Data File pages followed by six visible QAB pages, model workspaces on pages 10/12/14, complete Stage 1–4 visual projection with zero completion fabrication, v20 cache requests, 147/147 steps, 45 source/return pairs, immediate shared spotlight synchronization, five direct-stage spotlight-off reloads and zero browser errors"
       ]
     },
     {

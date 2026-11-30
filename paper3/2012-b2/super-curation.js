@@ -89,6 +89,20 @@
     }
   }
 
+  // The 2025 reference uses one spotlight preference for every chapter. The
+  // 2012 lesson has separate stage controllers, so Stage 1 owns the canonical
+  // persisted value and broadcasts it to every controller already mounted.
+  function setSpotlightPreference(value) {
+    state.spotlight = value !== false;
+    const control = $('#curation-spotlight');
+    if (control) control.checked = state.spotlight;
+    spotlight();
+    persist();
+    window.dispatchEvent(new CustomEvent('super-curation:spotlight-change', {
+      detail: {enabled: state.spotlight}
+    }));
+  }
+
   function migrateLegacyStageOneProgress() {
     if (location.origin !== 'http://127.0.0.1:8766' || localStorage.getItem(LEGACY_STAGE_ONE_MIGRATION) === 'done') return;
     const frame = document.createElement('iframe');
@@ -528,9 +542,7 @@
     render(false);
   });
   $('#curation-spotlight').addEventListener('change', event => {
-    state.spotlight = event.target.checked;
-    spotlight();
-    persist();
+    setSpotlightPreference(event.target.checked);
   });
   $('#curation-step-jump').addEventListener('change', event => {
     const target = stepById.get(event.target.value);
@@ -595,8 +607,14 @@
     next: () => $('#curation-next').click(),
     prev: () => $('#curation-prev').click(),
     goById: id => { if (stepById.has(id)) setCurrent(stepById.get(id).index); },
-    setSpotlight: value => { state.spotlight = value !== false; render(false); },
-    reset: () => { state = blankState(); state.open = true; render(true); }
+    setSpotlight: setSpotlightPreference,
+    reset: () => {
+      const spotlightPreference = state.spotlight;
+      state = blankState();
+      state.spotlight = spotlightPreference;
+      state.open = true;
+      render(true);
+    }
   });
 
   const deepLink = new URLSearchParams(location.search).get('curation') === '1';
@@ -608,7 +626,7 @@
   // before its reusable controller.
   function loadStageTwoController() {
     const controller = document.createElement('script');
-    controller.src = 'super-curation-stage2.js?v=2012b2p2v18';
+    controller.src = 'super-curation-stage2.js?v=2012b2p2v19';
     controller.dataset.curationStage = '2-controller';
     document.head.append(controller);
   }
