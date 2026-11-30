@@ -7,9 +7,10 @@ from pathlib import Path
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("site", type=Path)
-# The complete 2012 Paper 3 release adds its authentic 10.6 MB recording plus
-# audited teaching assets. Keep a narrow guard above that verified release size.
-parser.add_argument("--budget", type=int, default=1_060_000_000)
+# The complete 2012 and 2024 Paper 3 releases include their authentic recordings
+# plus audited teaching assets. Keep a narrow guard above the verified 2024
+# release size without weakening the GitHub Pages platform limit.
+parser.add_argument("--budget", type=int, default=1_075_000_000)
 parser.add_argument("--enforce", action="store_true")
 args = parser.parse_args()
 # Editorial QA reports and unreferenced source duplicates are build inputs, not
