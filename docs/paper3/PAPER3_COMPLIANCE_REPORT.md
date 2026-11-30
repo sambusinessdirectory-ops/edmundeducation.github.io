@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2014-b2-stage4-boss-route-v8.2-v2`
+Compliance revision: `paper3-2020-b2-stage3-seek-projection-v2`
 
 ## 2020 B2 Super Curation — permanent Stage 3 review link
 
@@ -8,18 +8,21 @@ Compliance revision: `paper3-2014-b2-stage4-boss-route-v8.2-v2`
 - Normal learner progression remains unchanged and gated by completion state.
 - The explicit `preview=stage3` route opens a read-only review state, completes the Stage 1/2 access prerequisites in memory only, starts at the first Stage 3 teaching step and never overwrites saved learner progress.
 - Stage 3 uses the authentic 7:43 recording, 13 cue transactions, six native note fields, 64 bilingual transcript turns and 23 teaching steps. Stages 4–5 remain locked.
+- Timeline travel now projects state in both directions: moving forward reveals every crossed cue, system note and transcript mark; moving backward retracts all later generated content while keeping learner-authored textarea notes.
+- Play resumes from the timestamp selected on the timeline. Only the explicit Replay control moves to a cue replay start.
 
 ### 2020 implementation evidence
 
 | Evidence ID | File | Verified scope |
 |---|---|---|
-| `P3-2020-P3-INDEX` | `paper3/2020-b2/index.html` | v10 cache-busted Stage 3 review assets |
+| `P3-2020-P3-INDEX` | `paper3/2020-b2/index.html` | v11 cache-busted Stage 3 seek-projection assets |
 | `P3-2020-P12-DATA` | `paper3/2020-b2/super-curation-data.js` | 68 Stage 1 and 17 Stage 2 stable records; Boss Letter authority retained; non-authoritative task-choice form absent |
-| `P3-2020-P3-DATA` | `paper3/2020-b2/super-curation-stage3-data.js` | 13 cues, six authentic fields, 64 transcript turns and 23 stable steps |
-| `P3-2020-P3-CONTROLLER` | `paper3/2020-b2/super-curation.js` | read-only permanent preview route plus unchanged playback, rewind, restoration and learner-note ownership |
+| `P3-2020-P3-DATA` | `paper3/2020-b2/super-curation-stage3-data.js` | 13 cues, six authentic fields, 64 transcript turns, 23 stable steps and explicit bidirectional timeline guidance |
+| `P3-2020-P3-CONTROLLER` | `paper3/2020-b2/super-curation.js` | bidirectional seek projection, resume-from-selected-playhead, restoration and learner-note ownership |
 | `P3-2020-P3-STYLES` | `paper3/2020-b2/super-curation.css` | wide dock/player/transcript layout, semantic colours, focus and reduced motion |
 | `P3-2020-P3-AUDIO` | `paper3/2020-b2/part-b-podcast.m4a` | authentic tested 7:43 recording |
 | `P3-2020-P3-PROVENANCE` | `paper3/2020-b2/recording-provenance.json` | recording hash, duration, transcript source and audit method |
+| `P3-2020-P3-SEEK-TEST` | `tools/paper3/test-2020-b2-stage3-seek.mjs` | forward cue/note/transcript projection, backward cleanup and playhead-resume regression |
 
 ### 2020 verification
 
@@ -27,6 +30,8 @@ Compliance revision: `paper3-2014-b2-stage4-boss-route-v8.2-v2`
 - The permanent query opens Stage 3 directly at the first teaching step with Stage 1 and Stage 2 shown complete for review only.
 - Preview interactions do not write the learner's saved localStorage record.
 - The player reports 0:00 / 7:43 and the transcript exposes all six sections and 64 bilingual turns.
+- Chromium and Firefox focused seek regressions pass forward projection through five cues, playback from the chosen forward position, rewind to two and then zero cues, later-note removal and playback from the chosen backward position.
+- The complete authentic-audio Stage 3 suite passes all 13 cue stops, unique note generation, explicit replay, rewind cleanup, learner-note preservation, reload and responsive layout after the seek correction.
 - The page-wide `你會先標哪個任務？` checkbox form is absent.
 - Stages 4 and 5 remain disabled.
 
@@ -439,10 +444,10 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 ## 2013 B2 — cumulative direct-stage entry
 
 - Release: `2013-b2-cumulative-direct-stage-entry`
-- Entry policy: selecting Stage 2 records Stage 1 as `52/52`; selecting Stage 3 records Stage 2 as `14/14`; selecting Stage 4 records Stage 3 as `185/185`; selecting Stage 5 records the first 52 audited Stage 4 records as `52/207`.
-- Preservation: every existing stable completion, classification, learner note, generated podcast note, reached evidence and banked evidence record is retained. Stage 5 establishes a minimum of 52 Stage 4 records and never truncates progress beyond step 52.
-- Projection: Stage 4 receives all 28 heard/generated cue records and the complete 185-step Podcast ledger, so the authentic page-3 notes remain visible. Stage 5 receives bankable evidence only from the first 52 audited Stage 4 records plus any later records the learner already completed.
-- Rail: completed stages retain their green checkmark while the count remains explicitly numeric (`52/52`, `14/14`, `185/185`, `52/207`) instead of collapsing to a generic `完成` label.
+- Entry policy: selecting Stage 2 records Stage 1 as `52/52`; selecting Stage 3 records Stage 2 as `14/14`; selecting Stage 4 records Stage 3 as `185/185`; selecting Stage 5 records the complete Stage 4 ledger as `207/207`.
+- Preservation: every existing stable completion, classification, learner note, generated podcast note, reached evidence and banked evidence record is retained. Stage 5 materialises all 207 stable Stage 4 records without truncating existing learner state.
+- Projection: Stage 4 receives all 28 heard/generated cue records and the complete 185-step Podcast ledger, so the authentic page-3 notes remain visible. Stage 5 receives all 207 reached Stage 4 records and every bankable evidence item from that complete ledger.
+- Rail: completed stages retain their green checkmark while the count remains explicitly numeric (`52/52`, `14/14`, `185/185`, `207/207`) instead of collapsing to a generic `完成` label.
 - Saved re-entry: the cumulative state uses the existing stable-ID wrapper and durable IndexedDB fallback. Reloading Stage 5 restores the same four prerequisite counts without replaying any stage-switch mutation destructively.
-- Cache release: `super-curation.js?v=20261130g` and `super-curation-stage5-v2.js?v=20261130g`.
+- Cache release: `super-curation.js?v=20261201a` and `super-curation-stage5-v2.js?v=20261201a`.
 - Verification: the production rail was clicked Stage 1→2→3→4→5 with no intermediate Next actions; exact counters, cue/note ledgers and Stage 4 evidence records were asserted at each boundary and after reload. Stage 1 (52 forward/reverse), Stage 2 (14), Stage 3 (185/28 cues/154 transcript reviews), Stage 3 behavior, Stage 4 (207) and Stage 5 (180/67 routes) suites passed with no browser errors.

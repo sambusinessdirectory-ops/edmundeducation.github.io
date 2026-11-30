@@ -515,6 +515,7 @@
   let typingCue = null;
   let typingCount = 0;
   let typingFrame = 0;
+  let audioPositionRestored = false;
 
   function positionAudioPanels() {
     if (audioBar.hidden) return;
@@ -631,6 +632,14 @@
     syncTranscript();
   }
 
+  function restoreInitialAudioPosition() {
+    if (audioPositionRestored || audio.readyState < 1) return;
+    audioPositionRestored = true;
+    const duration = Number.isFinite(audio.duration) ? audio.duration : stage3.recording.duration;
+    const savedPosition = Math.max(0, Math.min(state.completedThrough, duration));
+    if (savedPosition > .08) audio.currentTime = savedPosition;
+  }
+
   function completeCue(cue) {
     audio.pause();
     armedCue = null;
@@ -663,10 +672,6 @@
   }
 
   function playNormal() {
-    if (audio.currentTime > state.completedThrough + .25) {
-      audio.currentTime = state.completedThrough;
-      $('.curation-player-status', audioBar).textContent = `快轉不會解鎖答案；由已核實位置 ${fmtTime(state.completedThrough)} 繼續。`;
-    }
     armedCue = chooseNormalCue();
     $('.curation-player-status', audioBar).textContent = armedCue ? `下一停頓：Cue ${armedCue.number}` : '播放至結尾';
     audio.play().then(monitorCue).catch(() => {
@@ -697,23 +702,36 @@
 
   function projectManualSeek(time, previousTime) {
     armedCue = null;
-    let seekMessage = '';
-    if (time < previousTime - .06) {
-      const removedCueIds = new Set(stage3.podcastCues.filter(cue => cue.endpoint > time + .06).map(cue => cue.id));
-      state.heardCueIds = state.heardCueIds.filter(id => !removedCueIds.has(id));
-      const removedStepIds = new Set(podcastSteps.filter(step => step.cueId && removedCueIds.has(step.cueId)).map(step => step.id));
-      state.podcastCompletedIds = state.podcastCompletedIds.filter(id => !removedStepIds.has(id) && !podcastById.get(id)?.type.match(/review|verification|complete/));
+    cancelAnimationFrame(typingFrame);
+    typingFrame = 0;
+    typingCue = null;
+    typingCount = 0;
+    const rewound = time < previousTime - .06;
+    const advanced = time > previousTime + .06;
+    const reachedCues = stage3.podcastCues.filter(cue => cue.endpoint <= time + .06);
+    const reachedCueIds = new Set(reachedCues.map(cue => cue.id));
+    const reachedStepIds = reachedCues.map(cue => cueStepFor(cue.id)?.id).filter(Boolean);
+    state.heardCueIds = reachedCues.map(cue => cue.id);
+    state.podcastCompletedIds = state.podcastCompletedIds.filter(id => {
+      const step = podcastById.get(id);
+      if (step?.cueId) return reachedCueIds.has(step.cueId);
+      return !(rewound && step?.type.match(/review|verification|complete/));
+    });
+    for (const id of reachedStepIds) if (!state.podcastCompletedIds.includes(id)) state.podcastCompletedIds.push(id);
+    if (rewound) {
       state.transcriptReviewIds = [];
       state.stage3Complete = false;
-      state.completedThrough = Math.min(state.completedThrough, time);
-      rebuildGeneratedNoteState();
-      const rewindCue = stage3.podcastCues.find(cue => cue.endpoint > time + .06);
-      const rewindStep = rewindCue && cueStepFor(rewindCue.id);
-      if (rewindStep) state.podcastStepId = rewindStep.id;
-      seekMessage = `已倒退至 ${fmtTime(time)}；未再聽到的系統筆記及標記已收起，你輸入的原卷文字保持不變。`;
-    } else {
-      seekMessage = `已移至 ${fmtTime(time)}；快轉不會解鎖答案，必須實際播放至 cue。`;
     }
+    state.completedThrough = time;
+    rebuildGeneratedNoteState();
+    const nextCue = stage3.podcastCues.find(cue => cue.endpoint > time + .06);
+    const timelineStep = cueStepFor(nextCue?.id || reachedCues.at(-1)?.id);
+    if (timelineStep) state.podcastStepId = timelineStep.id;
+    const seekMessage = rewound
+      ? `已倒退至 ${fmtTime(time)}；此位置之後的系統筆記及逐句稿標記已收起。播放會由這個位置繼續。`
+      : advanced
+        ? `已快轉至 ${fmtTime(time)}；已同步顯示此位置前的 ${reachedCues.length} 個 Cue、系統筆記及逐句稿標記。播放會由這個位置繼續。`
+        : `已移至 ${fmtTime(time)}；筆記及逐句稿已與這個位置同步。`;
     persist(seekMessage);
     syncGeneratedNotes();
     syncPlayer();
@@ -1225,6 +1243,7 @@
     syncPlayer();
   });
   audio.addEventListener('loadedmetadata', () => {
+    restoreInitialAudioPosition();
     $('.curation-player-retry', audioBar).hidden = true;
     $('.curation-player-status', audioBar).textContent = '錄音已就緒';
     syncPlayer();
@@ -1241,6 +1260,7 @@
     persist('錄音已播放完畢；請完成逐句稿核對。');
     syncPlayer();
   });
+  restoreInitialAudioPosition();
 
   document.addEventListener('click', event => {
     const categoryStamp = event.target.closest?.('.curation-category-stamps');
