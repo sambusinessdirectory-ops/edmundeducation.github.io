@@ -10,6 +10,26 @@
 
   const VERSION = model.contentVersion;
   const STORAGE_KEY = 'edmund-paper3-2013-b2-super-curation-stage1-v1';
+  const DURABLE_DB = 'edmund-paper3-durable-state-v1';
+  const DURABLE_STORE = 'paper-state';
+  const durableRequest = (mode, action) => new Promise((resolve, reject) => {
+    const request = indexedDB.open(DURABLE_DB, 1);
+    request.onupgradeneeded = () => {
+      if (!request.result.objectStoreNames.contains(DURABLE_STORE)) request.result.createObjectStore(DURABLE_STORE);
+    };
+    request.onerror = () => reject(request.error || new Error('瀏覽器資料庫無法開啟'));
+    request.onsuccess = () => {
+      const db = request.result;
+      const transaction = db.transaction(DURABLE_STORE, mode);
+      const storeRequest = action(transaction.objectStore(DURABLE_STORE));
+      storeRequest.onsuccess = () => resolve(storeRequest.result || null);
+      storeRequest.onerror = () => reject(storeRequest.error || new Error('瀏覽器資料庫寫入失敗'));
+      transaction.oncomplete = () => db.close();
+      transaction.onabort = () => { db.close(); reject(transaction.error || new Error('瀏覽器資料庫交易失敗')); };
+    };
+  });
+  const readDurableWrapper = () => durableRequest('readonly', store => store.get(STORAGE_KEY)).catch(() => null);
+  const writeDurableWrapper = wrapper => durableRequest('readwrite', store => store.put(JSON.parse(JSON.stringify(wrapper)), STORAGE_KEY));
   const steps = model.steps.map((item, index) => ({...item, index}));
   const stepsById = new Map(steps.map(item => [item.id, item]));
   const ids = new Set(stepsById.keys());
@@ -418,6 +438,7 @@
   };
   const localSaved = readStoredWrapper(localStorage);
   const sessionSaved = readStoredWrapper(sessionStorage);
+  const durableSavedPromise = readDurableWrapper();
   let saved = wrapperUpdated(sessionSaved) > wrapperUpdated(localSaved)
     ? sessionSaved
     : (localSaved || sessionSaved || {version:VERSION, activeSlot:'1', slots:{}});
@@ -621,7 +642,12 @@
     } catch {
       try {
         sessionStorage.setItem(STORAGE_KEY, payload);
-        $('#curation-save-status', dock).textContent = message || `Slot ${activeSlot} · 本機配額已滿；已保留在目前瀏覽器工作階段`;
+        $('#curation-save-status', dock).textContent = `Slot ${activeSlot} · 正在寫入瀏覽器資料庫…`;
+        writeDurableWrapper(saved).then(() => {
+          $('#curation-save-status', dock).textContent = message || `Slot ${activeSlot} · 本機配額已滿；進度已永久保存在瀏覽器資料庫`;
+        }).catch(() => {
+          $('#curation-save-status', dock).textContent = `Slot ${activeSlot} · 本機配額已滿；已保留在目前瀏覽器工作階段`;
+        });
       } catch {
         $('#curation-save-status', dock).textContent = '未能寫入瀏覽器儲存；可匯出存檔。';
       }
@@ -1705,6 +1731,7 @@
     },
     switchStage,
     setOpen,
+    writeDurableWrapper,
     reset: () => { state = blankState(); render(); }
   });
   window.__EDMUND_2013_STAGE1__ = runtimeApi;
@@ -1723,30 +1750,39 @@
   const directStage2Step = categoriesById.get(queryStep);
   const directStage3Step = podcastStepsById.get(queryStep);
   const directStage4Step = dataStepsById.get(queryStep);
-  if (directStage4Step) {
-    state.activeStage = 'data-file';
-    state.dataPosition = directStage4Step.index;
-    state.dataCurrentStepId = directStage4Step.id;
-  } else if (directStage1Step) {
-    state.activeStage = 'instructions';
-    state.position = directStage1Step.index;
-    state.currentStepId = directStage1Step.id;
-  } else if (directStage2Step) {
-    state.activeStage = 'categorization';
-    state.categoryPosition = directStage2Step.index;
-    state.categoryCurrentStepId = directStage2Step.id;
-  } else if (directStage3Step) {
-    state.activeStage = 'podcast';
-    state.podcastPosition = directStage3Step.index;
-    state.podcastCurrentStepId = directStage3Step.id;
-  } else if (['4', 'part4', 'stage4', 'data-file', 'datafile'].includes(String(queryStage).toLowerCase())) {
-    state.activeStage = 'data-file';
-  } else if (['3', 'part3', 'stage3', 'podcast'].includes(String(queryStage).toLowerCase())) {
-    state.activeStage = 'podcast';
-  } else if (['2', 'part2', 'stage2', 'categorization'].includes(String(queryStage).toLowerCase())) {
-    state.activeStage = 'categorization';
-  } else if (['1', 'part1', 'stage1', 'instructions'].includes(String(queryStage).toLowerCase())) {
-    state.activeStage = 'instructions';
-  }
-  if (queryOpen || queryStage || queryStep || state.open) setOpen(true);
+  window.__EDMUND_2013_STATE_READY__ = durableSavedPromise.then(durableSaved => {
+    if (wrapperUpdated(durableSaved) > wrapperUpdated(saved)) {
+      saved = durableSaved;
+      activeSlot = /^[1-3]$/.test(saved.activeSlot) ? saved.activeSlot : '1';
+      state = sanitize(saved.slots[activeSlot]);
+    }
+  }).catch(() => {}).then(() => {
+    if (directStage4Step) {
+      state.activeStage = 'data-file';
+      state.dataPosition = directStage4Step.index;
+      state.dataCurrentStepId = directStage4Step.id;
+    } else if (directStage1Step) {
+      state.activeStage = 'instructions';
+      state.position = directStage1Step.index;
+      state.currentStepId = directStage1Step.id;
+    } else if (directStage2Step) {
+      state.activeStage = 'categorization';
+      state.categoryPosition = directStage2Step.index;
+      state.categoryCurrentStepId = directStage2Step.id;
+    } else if (directStage3Step) {
+      state.activeStage = 'podcast';
+      state.podcastPosition = directStage3Step.index;
+      state.podcastCurrentStepId = directStage3Step.id;
+    } else if (['4', 'part4', 'stage4', 'data-file', 'datafile'].includes(String(queryStage).toLowerCase())) {
+      state.activeStage = 'data-file';
+    } else if (['3', 'part3', 'stage3', 'podcast'].includes(String(queryStage).toLowerCase())) {
+      state.activeStage = 'podcast';
+    } else if (['2', 'part2', 'stage2', 'categorization'].includes(String(queryStage).toLowerCase())) {
+      state.activeStage = 'categorization';
+    } else if (['1', 'part1', 'stage1', 'instructions'].includes(String(queryStage).toLowerCase())) {
+      state.activeStage = 'instructions';
+    }
+    render();
+    if (queryOpen || queryStage || queryStep || state.open) setOpen(true);
+  });
 })();

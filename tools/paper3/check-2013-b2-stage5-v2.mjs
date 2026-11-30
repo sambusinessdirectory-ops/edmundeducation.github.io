@@ -315,9 +315,21 @@ const preservedAfter=await preservationPage.evaluate(()=>{
 });
 assert.deepEqual(preservedAfter,preservedBefore);
 assert.equal(await preservationPage.evaluate(()=>document.querySelector('#p5-save-status').textContent.includes('配額已滿')),true);
+await preservationPage.waitForFunction(()=>document.querySelector('#p5-save-status')?.textContent.includes('永久保存在瀏覽器資料庫'));
+await preservationPage.close();
+const durablePage=await preservationContext.newPage();
+durablePage.on('pageerror',error=>preservationErrors.push(error.message));
+await durablePage.goto(url,{waitUntil:'networkidle'});
+await durablePage.waitForFunction(()=>window.__EDMUND_2013_STAGE5__?.steps?.length===180);
+const durableAfterNewTab=await durablePage.evaluate(()=>{
+  const state=window.__EDMUND_2013_SUPER_CURATION__.getState();
+  return {completed:state.completed,categoryCompleted:state.categoryCompleted,podcastCompleted:state.podcastCompleted,heardCueIds:state.heardCueIds,generatedCueIds:state.generatedCueIds,dataCompleted:state.dataCompleted,reachedEvidenceIds:state.reachedEvidenceIds,evidenceBankIds:state.evidenceBankIds,note:document.querySelector('[data-note="3-4"]').value};
+});
+assert.deepEqual(durableAfterNewTab,preservedBefore);
+assert.deepEqual((await durablePage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['1/52','1/14','1/185','1/207']);
 assert.deepEqual(preservationErrors,[]);
 await preservationContext.close();
-pass('non-empty-stages-1-to-4-and-podcast-note-preserved');
+pass('non-empty-stages-1-to-4-and-podcast-note-preserved-through-quota-and-new-tab');
 
 assert.deepEqual(errors,[]);
 pass('no-browser-errors');
