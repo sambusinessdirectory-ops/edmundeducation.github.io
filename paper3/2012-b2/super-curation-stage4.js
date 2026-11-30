@@ -4,7 +4,7 @@
   if (!document.querySelector('link[data-curation-stage="4-style"]')) {
     const style = document.createElement('link');
     style.rel = 'stylesheet';
-    style.href = 'super-curation.css?v=2012b2p5v16';
+    style.href = 'super-curation.css?v=2012b2p5v17';
     style.dataset.curationStage = '4-style';
     document.head.append(style);
   }
@@ -363,7 +363,7 @@
     <button type="button" class="curation-stage-item" data-stage="categorize"><span class="curation-stage-dot">2</span><span class="curation-stage-label">資料分類</span><span class="curation-stage-count"></span></button>
     <button type="button" class="curation-stage-item" data-stage="podcast"><span class="curation-stage-dot">3</span><span class="curation-stage-label">聽錄音</span><span class="curation-stage-count"></span></button>
     <button type="button" class="curation-stage-item active" data-stage="data" aria-current="step"><span class="curation-stage-dot">4</span><span class="curation-stage-label">逐句取證</span><span class="curation-stage-count">0/${steps.length}</span></button>
-    <button type="button" class="curation-stage-item" data-stage="writing" disabled><span class="curation-stage-dot">5</span><span class="curation-stage-label">三篇寫作</span><span class="curation-stage-count">未實作</span></button>
+    <button type="button" class="curation-stage-item" data-stage="writing"><span class="curation-stage-dot">5</span><span class="curation-stage-label">三篇寫作</span><span class="curation-stage-count">可選擇</span></button>
   </div>`;
 
   const dock = el('aside','curation-dock p4-curation-dock');
@@ -704,14 +704,14 @@
   function loadStageFiveController() {
     if (document.querySelector('[data-curation-stage="5-controller"]')) return;
     const controller=document.createElement('script');
-    controller.src='super-curation-stage5.js?v=2012b2p5v16';
+    controller.src='super-curation-stage5.js?v=2012b2p5v17';
     controller.dataset.curationStage='5-controller';
     document.head.append(controller);
   }
   if (window.EDMUND_2012_B2_STAGE5) loadStageFiveController();
   else {
     const data=document.createElement('script');
-    data.src='super-curation-stage5-data.js?v=2012b2p5v16';
+    data.src='super-curation-stage5-data.js?v=2012b2p5v17';
     data.dataset.curationStage='5-data';
     data.addEventListener('load',loadStageFiveController,{once:true});
     document.head.append(data);
