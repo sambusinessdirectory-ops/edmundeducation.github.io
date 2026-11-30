@@ -329,6 +329,9 @@
     evidenceBankIds: [],
     dataBankFilter: 'all',
     dataStageComplete: false,
+    // Stage 5 owns validation for this blob. The shared wrapper preserves it
+    // verbatim so returning to Stages 1–4 can never erase learner drafts.
+    writingState: null,
     bookmarks: [],
     spotlight: true,
     stageComplete: false,
@@ -390,6 +393,9 @@
     clean.evidenceBankIds = [...new Set((Array.isArray(raw.evidenceBankIds) ? raw.evidenceBankIds : clean.reachedEvidenceIds.filter(id => dataStepsById.get(id)?.bank)).map(migrateDataId).filter(id => dataStepsById.get(id)?.bank))];
     clean.dataBankFilter = ['all','A','B','C'].includes(raw.dataBankFilter) ? raw.dataBankFilter : 'all';
     clean.dataStageComplete = raw.dataStageComplete === true && clean.dataCompleted.length === dataSteps.length;
+    clean.writingState = raw.writingState && typeof raw.writingState === 'object' && !Array.isArray(raw.writingState)
+      ? raw.writingState
+      : null;
     clean.bookmarks = [...new Set((Array.isArray(raw.bookmarks) ? raw.bookmarks : [])
       .map(id => migrateDataId(id) || (ids.has(id) || podcastIds.has(id) ? id : migrateCategoryId(id))).filter(id => ids.has(id) || categoryIds.has(id) || podcastIds.has(id) || dataIds.has(id)))];
     clean.spotlight = raw.spotlight !== false;
@@ -430,10 +436,10 @@
   model.stages.forEach((item, index) => {
     const button = create('button', 'curation-stage-item');
     button.type = 'button';
-    button.disabled = index > 3;
+    button.disabled = false;
     button.dataset.stageId = item.id;
-    button.setAttribute('aria-label', index < 4 ? `Stage ${index + 1} ${item.name}` : `Stage ${index + 1} ${item.name}，尚未開放`);
-    button.innerHTML = `<span class="curation-stage-dot">${item.label}</span><span class="curation-stage-label">${item.short}</span><small class="curation-stage-count">${index === 0 ? `1/${steps.length}` : (index === 1 ? `1/${categories.length}` : (index === 2 ? `1/${podcastSteps.length}` : (index === 3 ? `1/${dataSteps.length}` : '未開放')))}</small>`;
+    button.setAttribute('aria-label', `Stage ${index + 1} ${item.name}`);
+    button.innerHTML = `<span class="curation-stage-dot">${item.label}</span><span class="curation-stage-label">${item.short}</span><small class="curation-stage-count">${index === 0 ? `1/${steps.length}` : (index === 1 ? `1/${categories.length}` : (index === 2 ? `1/${podcastSteps.length}` : (index === 3 ? `1/${dataSteps.length}` : '可選擇')))}</small>`;
     stageItems.append(button);
   });
 
@@ -1286,12 +1292,12 @@
       const done = (inDataFile() && index < 3) || (index === 0 && state.stageComplete) || (index === 1 && state.categoryStageComplete) || (index === 2 && state.podcastStageComplete) || (index === 3 && state.dataStageComplete);
       button.classList.toggle('active', active);
       button.classList.toggle('done', done);
-      button.disabled = index > 3;
+      button.disabled = false;
       button.toggleAttribute('aria-current', active);
       $('.curation-stage-dot', button).textContent = done ? '✓' : String(index + 1);
       $('.curation-stage-count', button).textContent = index === 0
         ? (state.stageComplete || inDataFile() ? '完成' : `${state.position + 1}/${steps.length}`)
-        : (index === 1 ? (state.categoryStageComplete || inDataFile() ? '完成' : `${state.categoryPosition + 1}/${categories.length}`) : (index === 2 ? (state.podcastStageComplete || inDataFile() ? '完成' : `${state.podcastPosition + 1}/${podcastSteps.length}`) : (index === 3 ? (state.dataStageComplete ? '完成' : `${state.dataPosition + 1}/${dataSteps.length}`) : '未開放')));
+        : (index === 1 ? (state.categoryStageComplete || inDataFile() ? '完成' : `${state.categoryPosition + 1}/${categories.length}`) : (index === 2 ? (state.podcastStageComplete || inDataFile() ? '完成' : `${state.podcastPosition + 1}/${podcastSteps.length}`) : (index === 3 ? (state.dataStageComplete ? '完成' : `${state.dataPosition + 1}/${dataSteps.length}`) : (state.writingState?.writingStageComplete ? '完成' : '可選擇'))));
     }
     $('.curation-stage-fill', stage).style.width = `${activeStageIndex * 20}%`;
     persist();
@@ -1385,7 +1391,7 @@
       if (item.final) {
         state.dataStageComplete = state.dataCompleted.length === dataSteps.length;
         render(false);
-        $('#curation-save-status', dock).textContent = state.dataStageComplete ? 'Stage 4 已完成並保存；Stage 5 Writing 仍未開放。' : '仍有 Stage 4 步驟未完成；可用步驟選單返回。';
+        $('#curation-save-status', dock).textContent = state.dataStageComplete ? 'Stage 4 已完成並保存；可自由進入 Stage 5 三篇寫作。' : '仍有 Stage 4 步驟未完成；可用步驟選單返回。';
         return;
       }
       goTo(item.index + 1);
@@ -1466,6 +1472,11 @@
   $('[data-stage-id="categorization"]', stage).addEventListener('click', () => switchStage('categorization'));
   $('[data-stage-id="podcast"]', stage).addEventListener('click', () => switchStage('podcast'));
   $('[data-stage-id="data-file"]', stage).addEventListener('click', () => switchStage('data-file'));
+  $('[data-stage-id="writing"]', stage).addEventListener('click', () => window.__EDMUND_2013_STAGE5__?.enter());
+  window.addEventListener('edmund:2013-stage5-state', event => {
+    if (!event.detail || typeof event.detail !== 'object') return;
+    state.writingState = event.detail;
+  });
   bank.addEventListener('click', event => {
     const filter = event.target.closest('[data-bank-filter]')?.dataset.bankFilter;
     if (!filter) return;
