@@ -25,8 +25,15 @@ const canonical = value => String(value)
 (async () => {
   assert.equal(data.inventory.length, 11);
   assert.equal(data.records.length, 168);
+  assert.equal(data.routeSteps.length, 7);
+  assert.equal(data.sequence.length, 175);
   assert.equal(data.evidence.length, 174);
   assert.equal(Object.keys(data.recordMappings).length, 174);
+  assert.equal(data.sequence[0], 'route-task-a-podcast-notes');
+  assert.equal(data.sequence.indexOf('p07-virtual-jungle-u001') < data.sequence.indexOf('p04-online-today-u001'), true);
+  assert.equal(data.sequence.indexOf('p09-squeers-letter-u001') < data.sequence.indexOf('p09-telegraph-u001'), true);
+  assert.equal(new Set(data.sequence).size, data.sequence.length);
+  assert.equal(new Set(data.records.map(record => record.id)).size, data.records.length);
   const browser = await chromium.launch({headless:true});
   const page = await browser.newPage({viewport:{width:1600, height:1000}});
   const pageErrors = [];
@@ -49,6 +56,10 @@ const canonical = value => String(value)
       }));
     }
     const misses = [];
+    for (const route of data.routeSteps) {
+      const target = page.locator(route.targetSelector);
+      if (await target.count() !== 1) misses.push({id:route.id, reason:'route-target-selector', selector:route.targetSelector});
+    }
     for (const record of data.records) {
       const target = page.locator(record.targetSelector);
       if (await target.count() !== 1) {
@@ -78,6 +89,8 @@ const canonical = value => String(value)
       sourceHash:data.sourceHash,
       sources:data.inventory.length,
       units:data.records.length,
+      routeSteps:data.routeSteps.length,
+      totalSteps:data.sequence.length,
       evidenceRecords:data.evidence.length,
       textRecords:data.records.filter(record => record.targetKind === 'text').length,
       visualRecords:data.records.filter(record => record.targetKind === 'visual').length,
