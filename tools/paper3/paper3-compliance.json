@@ -561,10 +561,15 @@
     "CURATION_ORIGIN=http://127.0.0.1:8817 node paper3-2014-stage4.test.cjs",
     "CURATION_ORIGIN=http://127.0.0.1:8817 node tools/paper3/audit-2014-b2-stage4-dom.cjs",
     "CURATION_ORIGIN=http://127.0.0.1:8817 node paper3-2014-stage5.test.cjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2014 Stage 4 listed files>"
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2014 Stage 4 listed files>",
+    "node --check paper3/2020-b2/super-curation.js",
+    "node --check paper3/2020-b2/super-curation-stage3-data.js",
+    "CURATION_BASE_URL=http://127.0.0.1:8879 CURATION_BROWSER=chromium node tools/paper3/test-2020-b2-stage3-seek.mjs",
+    "CURATION_BASE_URL=http://127.0.0.1:8879 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage3-seek.mjs",
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2020 Stage 3 seek listed files>"
   ],
   "result": "verified-production-candidate",
-  "revision": "paper3-2014-b2-stage4-boss-route-v8.2-v2",
+  "revision": "paper3-2020-b2-stage3-seek-projection-v2",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1830,11 +1835,11 @@
       "id": "P3-2020-P3-INDEX",
       "path": "paper3/2020-b2/index.html",
       "status": "verified",
-      "sha256": "0b921d678dbd30e4c39b8e3e63ccc1c886cda8cde03024fcee06cdfd1263acc5",
+      "sha256": "776ab6de03210bdb6ae1832770ccdd50982d815e382f015b35f023d68eef1c3b",
       "requirementIds": ["V7-GOV-01", "V7-BOOT-01", "V7-LIVE-01", "V7-TEST-01"],
       "goldenManualCitations": ["Golden Manual v8.2 deterministic paper-data-before-controller loading and cache-busted release identity"],
       "lineByLineCitations": ["The 2025 runtime loads paper data before the controller and exposes a stable five-stage shell"],
-      "verification": ["The v10 review cache chain loads the 2020 Stage 1/2 data, authentic transcript, Stage 3 data and controller in deterministic order"]
+      "verification": ["The v11 seek-projection cache chain loads the 2020 Stage 1/2 data, authentic transcript, Stage 3 data and controller in deterministic order"]
     },
     {
       "id": "P3-2020-P12-DATA",
@@ -1850,21 +1855,21 @@
       "id": "P3-2020-P3-DATA",
       "path": "paper3/2020-b2/super-curation-stage3-data.js",
       "status": "verified",
-      "sha256": "06dde3260cfea125bfe5c2372bc267c6a48c62d2dd421bd7c1adcf7b5e1d45dc",
+      "sha256": "ed561a9078feb2af6f3edc7af56028c874cd4c0f6a6db933abf6ec4a5fa2390a",
       "requirementIds": ["V7-SRC-01", "V7-MEDIA-02", "V7-CUE-01", "V7-NOTE-01", "V7-CLASS-01", "V7-PROG-01"],
       "goldenManualCitations": ["Golden Manual v8.2 authentic note sheet, continuous listening, atomic cue ledger and separate transcript review"],
       "lineByLineCitations": ["Podcast records retain stable cue, destination, task and transcript identities outside the controller"],
-      "verification": ["The authentic 7:43 recording is mapped to 13 answer cues, six native note fields, 64 bilingual transcript turns and 23 Stage 3 teaching steps"]
+      "verification": ["The authentic 7:43 recording is mapped to 13 answer cues, six native note fields, 64 bilingual transcript turns and 23 Stage 3 teaching steps; the controls explanation states forward projection and backward cleanup explicitly"]
     },
     {
       "id": "P3-2020-P3-CONTROLLER",
       "path": "paper3/2020-b2/super-curation.js",
       "status": "verified",
-      "sha256": "0da9d4765d27ac32b2af4c229b6804cd4a84411804b3c1e51c11524b708d89d8",
+      "sha256": "a6dc68bbd7f2c808afb83d7d48f6651d2242c8b9c4f3cf6d9326043bee0edc7e",
       "requirementIds": ["V7-ARCH-01", "V7-BOOT-01", "V7-STATE-01", "V7-STATE-02", "V7-NAV-01", "V7-NAV-02", "V7-TRANS-02", "V7-ROUTE-01", "V7-PLAYER-01", "V7-REMOUNT-01", "V7-A11Y-01"],
       "goldenManualCitations": ["Golden Manual v8.2 single-owner playback, deterministic note transactions, reversible projection, safe restoration and accessible controls"],
       "lineByLineCitations": ["The fixed dock, stage rail, podcast player, movable transcript, route focus, persistence and step navigation follow the inspected 2025 interaction architecture"],
-      "verification": ["Normal progression remains gated; preview=stage3 opens a read-only review state without writing localStorage, while replay, protected fast-forward, rewind cleanup, learner-note preservation and reload behavior remain unchanged"]
+      "verification": ["Forward timeline travel projects every crossed cue, generated note and transcript mark; backward travel retracts later generated state while preserving learner text; Play resumes from the selected playhead without clamping; saved playhead restoration, cue auto-pauses and read-only preview remain intact"]
     },
     {
       "id": "P3-2020-P3-STYLES",
@@ -1895,6 +1900,16 @@
       "goldenManualCitations": ["Golden Manual v8.2 recording identity, timing provenance and release evidence"],
       "lineByLineCitations": ["Paper-specific media provenance remains auditable and separate from interaction code"],
       "verification": ["The provenance record binds the recording hash, duration, transcript source and audit method"]
+    },
+    {
+      "id": "P3-2020-P3-SEEK-TEST",
+      "path": "tools/paper3/test-2020-b2-stage3-seek.mjs",
+      "status": "verified",
+      "sha256": "7886cdbaeec4ea8d795713839badc769099f151b27f8c196fae11603d488d954",
+      "requirementIds": ["V7-NAV-02", "V7-STATE-01", "V7-STATE-02", "V7-NOTE-02", "V7-TRANS-02", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual V7 seek-to-cue mapping, deterministic downstream rewind, learner-note ownership and measured playhead assertions"],
+      "lineByLineCitations": ["The 2025 player states that normal Play resumes from the current position while replay alone seeks to the cue start"],
+      "verification": ["Chromium and Firefox move forward past five cues and verify five notes plus matching transcript projection, resume from the chosen timestamp, rewind to two cues and then zero cues, retract later content, preserve the playhead and produce no console errors"]
     }
   ]
 }
