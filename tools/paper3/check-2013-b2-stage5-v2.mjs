@@ -69,13 +69,13 @@ assert.deepEqual((await baseRailCounts()).slice(0,4),['52/52','14/14','185/185',
 await transitionPage.locator('[data-stage-id="writing"]').click();
 await transitionPage.waitForFunction(()=>window.__EDMUND_2013_STAGE5__&&document.body.classList.contains('curation-stage5-active'));
 transitionState=await transitionPage.evaluate(()=>window.__EDMUND_2013_SUPER_CURATION__.getState());
-assert.equal(transitionState.dataCompleted.length,52);
-assert.equal(transitionState.reachedEvidenceIds.length,52);
-assert.equal(transitionState.dataStageComplete,false);
-assert.deepEqual((await transitionPage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','52/207']);
+assert.equal(transitionState.dataCompleted.length,207);
+assert.equal(transitionState.reachedEvidenceIds.length,207);
+assert.equal(transitionState.dataStageComplete,true);
+assert.deepEqual((await transitionPage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','207/207']);
 await transitionPage.reload({waitUntil:'networkidle'});
 await transitionPage.waitForFunction(()=>window.__EDMUND_2013_STAGE5__&&document.body.classList.contains('curation-stage5-active'));
-assert.deepEqual((await transitionPage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','52/207']);
+assert.deepEqual((await transitionPage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','207/207']);
 await transitionContext.close();
 pass('direct-stage-clicks-backfill-and-reload-exact-prerequisite-counts');
 
@@ -352,10 +352,10 @@ for (const [key,ids] of Object.entries(preservationSeed.expected)) {
 assert.equal(preservedBefore.completed.length,52);
 assert.equal(preservedBefore.categoryCompleted.length,14);
 assert.equal(preservedBefore.podcastCompleted.length,185);
-assert.equal(preservedBefore.dataCompleted.length,52);
-assert.equal(preservedBefore.reachedEvidenceIds.length,52);
+assert.equal(preservedBefore.dataCompleted.length,207);
+assert.equal(preservedBefore.reachedEvidenceIds.length,207);
 assert.equal(preservedBefore.note,preservationSeed.note);
-assert.deepEqual((await preservationPage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','52/207']);
+assert.deepEqual((await preservationPage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','207/207']);
 await preservationPage.locator(`.p5-bank-filters button[data-filter="${preservationSeed.cueTask}"]`).click();
 assert.equal(await preservationPage.locator(`#p5-bank-list li[data-source-id="${preservationSeed.cueSourceId}"]`).count(),1);
 await preservationPage.evaluate(id=>window.__EDMUND_2013_STAGE5__.goById(id),middleId);
@@ -378,7 +378,7 @@ const durableAfterNewTab=await durablePage.evaluate(()=>{
   return {completed:state.completed,categoryCompleted:state.categoryCompleted,podcastCompleted:state.podcastCompleted,heardCueIds:state.heardCueIds,generatedCueIds:state.generatedCueIds,dataCompleted:state.dataCompleted,reachedEvidenceIds:state.reachedEvidenceIds,evidenceBankIds:state.evidenceBankIds,note:document.querySelector('[data-note="3-4"]').value};
 });
 assert.deepEqual(durableAfterNewTab,preservedBefore);
-assert.deepEqual((await durablePage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','52/207']);
+assert.deepEqual((await durablePage.locator('.p5-curation-stage [data-p5-stage-id] .curation-stage-count').allTextContents()).slice(0,4),['52/52','14/14','185/185','207/207']);
 assert.deepEqual(preservationErrors,[]);
 await preservationContext.close();
 pass('non-empty-stages-1-to-4-and-podcast-note-preserved-through-quota-and-new-tab');

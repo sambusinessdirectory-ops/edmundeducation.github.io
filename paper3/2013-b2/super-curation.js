@@ -473,9 +473,9 @@
     }
 
     if (targetIndex >= 4) {
-      // Stage 5 begins after the first 52 audited Stage 4 records. Preserve
-      // every later record if the learner has already progressed beyond 52.
-      const writingPrerequisites = dataSteps.slice(0, Math.min(52, dataSteps.length));
+      // Stage 5 begins only after the complete Stage 4 record set. Preserve
+      // every completed record while projecting the full 207/207 prerequisite.
+      const writingPrerequisites = dataSteps;
       state.dataCompleted = mergeStableIds(state.dataCompleted, writingPrerequisites);
       state.reachedEvidenceIds = mergeStableIds(state.reachedEvidenceIds, writingPrerequisites);
       state.evidenceBankIds = mergeStableIds(
@@ -1591,7 +1591,7 @@
   $('[data-stage-id="data-file"]', stage).addEventListener('click', () => switchStage('data-file'));
   $('[data-stage-id="writing"]', stage).addEventListener('click', () => {
     prepareStageEntry('writing');
-    persist('Stage 5 前置進度已保存：Stages 1–3 完成，Stage 4 至少 52/207。');
+    persist('Stage 5 前置進度已保存：Stages 1–4 完成，Stage 4 為 207/207。');
     window.__EDMUND_2013_STAGE5__?.enter();
   });
   window.addEventListener('edmund:2013-stage5-state', event => {

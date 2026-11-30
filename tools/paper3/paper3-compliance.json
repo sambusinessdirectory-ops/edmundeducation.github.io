@@ -442,7 +442,7 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "0c6cb4fe30da8a1dbe41c98e18dbc5b0cf393bb44350b0be43ca221a852362f2",
+      "sha256": "3557aa80c51f3068fcb28fe4384cc6852564813c737c9c15933d6428197d2298",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
@@ -483,7 +483,7 @@
         "V7-A11Y-01",
         "V7-TEST-01"
       ],
-      "evidence": "Waits for durable restoration, materialises the Stage 5 prerequisite handoff and renders explicit 52/52, 14/14, 185/185 and 52/207 counters while preserving the combined wrapper.",
+      "evidence": "Waits for durable restoration, materialises the complete Stage 5 prerequisite handoff and renders explicit 52/52, 14/14, 185/185 and 207/207 counters while preserving the combined wrapper.",
       "status": "verified"
     },
     {
@@ -499,18 +499,18 @@
     },
     {
       "path": "paper3/2013-b2/index.html",
-      "sha256": "4261b30fc8c1b087736815e35e57bfdcb5314feef290c4be6da8c6abf8b572ba",
+      "sha256": "65a3bd8d71cdbba64895eb23a9e86bbdc328939907f915b1dbae252f27a73598",
       "requirements": [
         "V7-GOV-01",
         "V7-STATE-01",
         "V7-TEST-01"
       ],
-      "evidence": "Loads the cumulative direct-stage shared and Stage 5 controllers under cache version 20261130g.",
+      "evidence": "Loads the cumulative direct-stage shared and Stage 5 controllers under cache version 20261201a.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "d356517b55c0d3669f165a8291c567c78051cd81e6368e120ea8350a03ba1dfd",
+      "sha256": "de4c62f876d6f2dd823fac5b17d54ba2643f582bcbeebd120dfa10394a690dc8",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
@@ -522,14 +522,14 @@
     },
     {
       "path": "tools/paper3/check-2013-b2-stage5-v2.mjs",
-      "sha256": "0d19f24499e003193e37e305442bbe0f0b3904f4eb10270b1a42df7659a96954",
+      "sha256": "07b1fdffb874315ad6d32b8b473b90c08bf17133029db647a84a7bd74657c36c",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
         "V7-TEST-01",
         "V7-TEST-02"
       ],
-      "evidence": "Clicks Stage 1→2→3→4→5 without intermediate Next actions, asserts 52/52, 14/14, 185/185 and 52/207 across reload, then runs all 180 Stage 5 steps, 67 routes and forced-quota new-tab restoration.",
+      "evidence": "Clicks Stage 1→2→3→4→5 without intermediate Next actions, asserts 52/52, 14/14, 185/185 and 207/207 across reload, then runs all 180 Stage 5 steps, 67 routes and forced-quota new-tab restoration.",
       "status": "verified"
     }
   ],
@@ -1194,7 +1194,7 @@
         "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Direct Stage 1→2→3→4→5 clicks produced 52/52, 14/14, 185/185 and 52/207 without intermediate Next actions; reload and forced-quota new-tab restoration preserved the same state without browser errors"
+        "Direct Stage 1→2→3→4→5 clicks produced 52/52, 14/14, 185/185 and 207/207 without intermediate Next actions; reload and forced-quota new-tab restoration preserved the same state without browser errors"
       ]
     },
     {
@@ -1220,7 +1220,7 @@
     {
       "id": "P3-2013-P5-INDEX",
       "path": "paper3/2013-b2/index.html",
-      "sha256": "4261b30fc8c1b087736815e35e57bfdcb5314feef290c4be6da8c6abf8b572ba",
+      "sha256": "65a3bd8d71cdbba64895eb23a9e86bbdc328939907f915b1dbae252f27a73598",
       "status": "verified",
       "requirementIds": [
         "V7-GOV-01",
@@ -1234,13 +1234,13 @@
         "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Cache version 20261130g served the cumulative direct-stage controllers; Stages 1–5 browser suites and reload verification passed"
+        "Cache version 20261201a served the cumulative direct-stage controllers; Stages 1–5 browser suites and reload verification passed"
       ]
     },
     {
       "id": "P3-2013-P5-SHARED",
       "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "d356517b55c0d3669f165a8291c567c78051cd81e6368e120ea8350a03ba1dfd",
+      "sha256": "de4c62f876d6f2dd823fac5b17d54ba2643f582bcbeebd120dfa10394a690dc8",
       "status": "verified",
       "requirementIds": [
         "V7-STATE-01",
@@ -1255,7 +1255,7 @@
         "2025 storage and interaction architecture only; educational content remains independently derived from the 2013 paper"
       ],
       "verification": [
-        "Stable prerequisite IDs, podcast cue/note ledgers and the first 52 Stage 4 records are materialised on later-stage entry; existing later progress is retained and durable reload passes"
+        "Stable prerequisite IDs, podcast cue/note ledgers and all 207 Stage 4 records are materialised on later-stage entry; existing learner state is retained and durable reload passes"
       ]
     },
     {
