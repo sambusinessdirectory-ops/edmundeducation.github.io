@@ -1,8 +1,8 @@
 (() => {
   'use strict';
   window.EDMUND_2014_B2_CURATION_STAGE4 = Object.freeze({
-  "version": "2014-b2-super-curation-stage4-v2-atomic-v8.2",
-  "architecture": "source-unit-atomic-v8.2-168",
+  "version": "2014-b2-super-curation-stage4-v3-boss-route-v8.2",
+  "architecture": "boss-directed-source-unit-atomic-v8.2-168-plus-7-routes",
   "manualRequirements": [
     "V8-SRC-01",
     "V8-SRC-02",
@@ -210,9 +210,32 @@
       "chronology": "較後的 AFCD 感謝與疾病風險限定；可核對醫院教育及義工工作。"
     }
   ],
+  "journey": {
+    "sourceOrder": [
+      "p03-pet-club-notes",
+      "p05-course-ad",
+      "p06-student-podcast",
+      "p07-virtual-jungle",
+      "p04-online-today",
+      "p05-gamer",
+      "p08-elderly-news",
+      "p09-squeers-letter",
+      "p09-telegraph",
+      "p07-hk-times",
+      "p10-annual-report",
+      "p11-neelay-email"
+    ],
+    "bossStarts": {
+      "A": "route-task-a-podcast-notes",
+      "B": "p07-virtual-jungle-u001",
+      "C": "p09-squeers-letter-u001"
+    }
+  },
   "counts": {
-    "sources": 11,
+    "sources": 12,
     "units": 168,
+    "routeSteps": 7,
+    "totalSteps": 175,
     "evidenceRecords": 174,
     "types": {
       "1": 14,
@@ -230,212 +253,6 @@
     "bankEligibleEvidence": 79
   },
   "records": [
-    {
-      "sourceId": "p04-online-today",
-      "page": 4,
-      "kind": "source-heading",
-      "quote": "Statistics from Online Today magazine, November 29, 2013",
-      "targetSelector": "#page-4 > div > section > h2:nth-of-type(2)",
-      "targetKind": "text",
-      "id": "p04-online-today-u001",
-      "ordinal": 1,
-      "sourceOrder": 1,
-      "heading": "來源標題 · Statistics from Online Today magazine, November 29, 2013",
-      "excerpt": "Statistics from Online Today magazine, November 29, 2013",
-      "translation": "（編輯補充）來源標題；請以原卷英文為準。",
-      "type": 5,
-      "typeText": "5 來源指路／結構",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "來源標題按原卷位置獨立保留；本步只處理「Statistics from Online Today magazine, November 29, 2013」。",
-        "這個來源單位有甚麼用": "用來確認目前來源或段落，不單獨建立作文事實。",
-        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 5（來源指路／結構）；不得因相鄰單位分類相同而合併。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
-      },
-      "editorial": true,
-      "matchSegments": [
-        "Statistics from Online Today magazine, November 29, 2013"
-      ]
-    },
-    {
-      "sourceId": "p04-online-today",
-      "page": 4,
-      "kind": "caption",
-      "quote": "Virtual Pet Users by Age",
-      "targetSelector": "#page-4 > div > section > figure > figcaption",
-      "targetKind": "text",
-      "id": "p04-online-today-u002",
-      "ordinal": 2,
-      "sourceOrder": 1,
-      "heading": "圖表標題 · Virtual Pet Users by Age",
-      "excerpt": "Virtual Pet Users by Age",
-      "translation": "「圖表量度的是虛擬寵物使用者的年齡分布。」",
-      "type": 2,
-      "typeText": "2 Task B 可用事實",
-      "task": "B",
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p04-online-today-001"
-      ],
-      "legacySafeRecordIds": [
-        "p04-online-today-001"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "標題只說明使用者按年齡分組，沒有交代樣本大小、地點或調查方法。",
-        "這個來源單位有甚麼用": "它為四個百分比提供正確的分母概念，支援長者在虛擬寵物使用者中佔一定比例。",
-        "為甚麼採用這個主要分類": "標題控制解讀範圍；不能把圖表擴大為所有長者或所有網民的普遍情況。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 使用 “among virtual-pet users in the chart”，不要寫 “26% of all elderly people”。"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "Virtual Pet Users by Age"
-      ]
-    },
-    {
-      "sourceId": "p04-online-today",
-      "page": 4,
-      "kind": "field",
-      "quote": "Under 18 — 37%",
-      "targetSelector": "#page-4 > div > section > figure > ul > li:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p04-online-today-u003",
-      "ordinal": 3,
-      "sourceOrder": 1,
-      "heading": "圖表欄位 · Under 18 — 37%",
-      "excerpt": "Under 18 — 37%",
-      "translation": "（編輯補充）圖表欄位；請以原卷英文為準。",
-      "type": 4,
-      "typeText": "4 證據限定／語境",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p04-online-today-002"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "圖表欄位按原卷位置獨立保留；本步只處理「Under 18 — 37%」。",
-        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
-        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
-      },
-      "editorial": true,
-      "matchSegments": [
-        "Under 18 — 37%"
-      ]
-    },
-    {
-      "sourceId": "p04-online-today",
-      "page": 4,
-      "kind": "field",
-      "quote": "18–29 — 17%",
-      "targetSelector": "#page-4 > div > section > figure > ul > li:nth-of-type(2)",
-      "targetKind": "text",
-      "id": "p04-online-today-u004",
-      "ordinal": 4,
-      "sourceOrder": 1,
-      "heading": "圖表欄位 · 18–29 — 17%",
-      "excerpt": "18–29 — 17%",
-      "translation": "（編輯補充）圖表欄位；請以原卷英文為準。",
-      "type": 4,
-      "typeText": "4 證據限定／語境",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p04-online-today-002"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "圖表欄位按原卷位置獨立保留；本步只處理「18–29 — 17%」。",
-        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
-        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
-      },
-      "editorial": true,
-      "matchSegments": [
-        "18–29 — 17%"
-      ]
-    },
-    {
-      "sourceId": "p04-online-today",
-      "page": 4,
-      "kind": "field",
-      "quote": "30–65 — 20%",
-      "targetSelector": "#page-4 > div > section > figure > ul > li:nth-of-type(3)",
-      "targetKind": "text",
-      "id": "p04-online-today-u005",
-      "ordinal": 5,
-      "sourceOrder": 1,
-      "heading": "圖表欄位 · 30–65 — 20%",
-      "excerpt": "30–65 — 20%",
-      "translation": "（編輯補充）圖表欄位；請以原卷英文為準。",
-      "type": 4,
-      "typeText": "4 證據限定／語境",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p04-online-today-002"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "圖表欄位按原卷位置獨立保留；本步只處理「30–65 — 20%」。",
-        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
-        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
-      },
-      "editorial": true,
-      "matchSegments": [
-        "30–65 — 20%"
-      ]
-    },
-    {
-      "sourceId": "p04-online-today",
-      "page": 4,
-      "kind": "field",
-      "quote": "Over 65 — 26%",
-      "targetSelector": "#page-4 > div > section > figure > ul > li:nth-of-type(4)",
-      "targetKind": "text",
-      "id": "p04-online-today-u006",
-      "ordinal": 6,
-      "sourceOrder": 1,
-      "heading": "圖表欄位 · Over 65 — 26%",
-      "excerpt": "Over 65 — 26%",
-      "translation": "「65歲以上使用者佔26%，比18–29歲和30–65歲兩組都高，但低於18歲以下組。」",
-      "type": 2,
-      "typeText": "2 Task B 可用事實",
-      "task": "B",
-      "decision": "收入 Task B 證據庫：Visual: “Under 18 37%; 18–29 17%; 30–65 20%; Over 65 26%”",
-      "bankEligible": true,
-      "evidenceIds": [
-        "p04-online-today-002"
-      ],
-      "legacyRecordIds": [
-        "p04-online-today-002"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "四個扇區合計100%，其中65歲以上組佔超過四分之一。",
-        "這個來源單位有甚麼用": "它以數字證明長者不是微不足道的使用群，適合用作演辭轉入長者焦點的背景。",
-        "為甚麼採用這個主要分類": "26% 是獨立而具說服力的統計；其餘比例用作準確比較，不需逐一朗讀才完成任務。",
-        "證據庫結果": "收入 Task B 證據庫：Visual: “Under 18 37%; 18–29 17%; 30–65 20%; Over 65 26%” 可寫 “People over 65 account for 26% of the virtual-pet users shown—more than either the 18–29 or 30–65 group.”"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "Over 65 — 26%"
-      ]
-    },
     {
       "sourceId": "p05-course-ad",
       "page": 5,
@@ -924,466 +741,6 @@
       "editorial": false,
       "matchSegments": [
         "In September I’m going to start studying full-time to become a vet!"
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "source-heading",
-      "quote": "Article from The Gamer magazine",
-      "targetSelector": "#page-5 > div > section > h2:nth-of-type(2)",
-      "targetKind": "text",
-      "id": "p05-gamer-u001",
-      "ordinal": 1,
-      "sourceOrder": 3,
-      "heading": "來源標題 · Article from The Gamer magazine",
-      "excerpt": "Article from The Gamer magazine",
-      "translation": "（編輯補充）來源標題；請以原卷英文為準。",
-      "type": 5,
-      "typeText": "5 來源指路／結構",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "來源標題按原卷位置獨立保留；本步只處理「Article from The Gamer magazine」。",
-        "這個來源單位有甚麼用": "用來確認目前來源或段落，不單獨建立作文事實。",
-        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 5（來源指路／結構）；不得因相鄰單位分類相同而合併。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
-      },
-      "editorial": true,
-      "matchSegments": [
-        "Article from The Gamer magazine"
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "subheading",
-      "quote": "Grandmothers with virtual pets?!",
-      "targetSelector": "#page-5 > div > section > article > h3",
-      "targetKind": "text",
-      "id": "p05-gamer-u002",
-      "ordinal": 2,
-      "sourceOrder": 3,
-      "heading": "小標題 · Grandmothers with virtual pets?!",
-      "excerpt": "Grandmothers with virtual pets?!",
-      "translation": "「祖母也玩虛擬寵物？！」",
-      "type": 4,
-      "typeText": "4 證據限定／語境",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p05-gamer-001"
-      ],
-      "legacySafeRecordIds": [
-        "p05-gamer-001"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "標題把長者玩虛擬寵物寫成令人驚訝的現象。",
-        "這個來源單位有甚麼用": "它配合 Task 9 的長者焦點，但驚嘆語氣屬雜誌風格。",
-        "為甚麼採用這個主要分類": "演辭可輕鬆有趣，但不應複製帶刻板印象的標題作為事實。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 以友善語氣指出 older people are active virtual-pet users，不需使用 “?!”。"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "Grandmothers with virtual pets?!"
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "sentence",
-      "quote": "My spies tell me that the world of gaming has taken an unusual turn this week.",
-      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(1) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p05-gamer-u003",
-      "ordinal": 3,
-      "sourceOrder": 3,
-      "heading": "完整句子 · My spies tell me that the world of gaming has taken an unusual turn this week.",
-      "excerpt": "My spies tell me that the world of gaming has taken an unusual turn this week.",
-      "translation": "（編輯補充）完整句子；請以原卷英文為準。",
-      "type": 4,
-      "typeText": "4 證據限定／語境",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "完整句子按原卷位置獨立保留；本步只處理「My spies tell me that the world of gaming has taken an unusual turn this week.」。",
-        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
-        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
-      },
-      "editorial": true,
-      "matchSegments": [
-        "My spies tell me that the world of gaming has taken an unusual turn this week."
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "sentence",
-      "quote": "The story is that there’s a community of old people in Florida, USA doing some serious game time to collect online virtual pets of all things.",
-      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(1) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p05-gamer-u004",
-      "ordinal": 4,
-      "sourceOrder": 3,
-      "heading": "完整句子 · The story is that there’s a community of old people in Florida, USA doing some serious game time to collect online virtual pets of all things.",
-      "excerpt": "The story is that there’s a community of old people in Florida, USA doing some serious game time to collect online virtual pets of all things.",
-      "translation": "「美國佛羅里達州有一群長者花不少時間收集網上虛擬寵物。」",
-      "type": 2,
-      "typeText": "2 Task B 可用事實",
-      "task": "B",
-      "decision": "收入 Task B 證據庫：“a community of old people in Florida … collect online virtual pets”",
-      "bankEligible": true,
-      "evidenceIds": [
-        "p05-gamer-002"
-      ],
-      "legacyRecordIds": [
-        "p05-gamer-002"
-      ],
-      "legacySafeRecordIds": [
-        "p05-gamer-002"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "一個位於佛羅里達的長者社群積極收集虛擬寵物。",
-        "這個來源單位有甚麼用": "它直接回答長者如何使用虛擬寵物，並提供社群式參與例子。",
-        "為甚麼採用這個主要分類": "「收集」是獨立活動；但證據只限這個社群，不能概括所有長者。",
-        "證據庫結果": "收入 Task B 證據庫：“a community of old people in Florida … collect online virtual pets” 可寫 “Some older users form online communities and collect virtual pets.”"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "The story is that there’s a community of old people in Florida, USA doing some serious game time to collect online virtual pets of all things."
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "sentence",
-      "quote": "Mrs Crannery, a retired teacher, 76, explains it this way:",
-      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(1) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p05-gamer-u005",
-      "ordinal": 5,
-      "sourceOrder": 3,
-      "heading": "完整句子 · Mrs Crannery, a retired teacher, 76, explains it this way:",
-      "excerpt": "Mrs Crannery, a retired teacher, 76, explains it this way:",
-      "translation": "「76歲的退休教師 Crannery 太太。」",
-      "type": 4,
-      "typeText": "4 證據限定／語境",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p05-gamer-003"
-      ],
-      "legacySafeRecordIds": [
-        "p05-gamer-003"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "後面的說法來自一名76歲退休教師。",
-        "這個來源單位有甚麼用": "它確認說話者屬 Task 9 的長者群體，但仍只是個人例子。",
-        "為甚麼採用這個主要分類": "年齡可支持例子資格，職業和姓名不需佔用演辭篇幅。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 可概括為 “one 76-year-old user”，或只保留她的使用原因。"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "Mrs Crannery, a retired teacher, 76, explains it this way:"
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "sentence",
-      "quote": "Well, we got into the online stuff like the virtual pet thing and car racing games to keep our minds active as we get older.",
-      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(2) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p05-gamer-u006",
-      "ordinal": 6,
-      "sourceOrder": 3,
-      "heading": "完整句子 · Well, we got into the online stuff like the virtual pet thing and car racing games to keep our minds active as we get older.",
-      "excerpt": "Well, we got into the online stuff like the virtual pet thing and car racing games to keep our minds active as we get older.",
-      "translation": "「我們玩虛擬寵物，是為了年長後保持頭腦活躍。」",
-      "type": 2,
-      "typeText": "2 Task B 可用事實",
-      "task": "B",
-      "decision": "收入 Task B 證據庫：“to keep our minds active as we get older”",
-      "bankEligible": true,
-      "evidenceIds": [
-        "p05-gamer-004"
-      ],
-      "legacyRecordIds": [
-        "p05-gamer-004"
-      ],
-      "legacySafeRecordIds": [
-        "p05-gamer-004"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "Crannery 太太和同伴把虛擬寵物當作保持思考活躍的活動。",
-        "這個來源單位有甚麼用": "它直接回答長者為何參與，亦使演辭不只列動作而有動機。",
-        "為甚麼採用這個主要分類": "這個原因有獨立意義，刪去會少一項官方內容點支持的長者需要。",
-        "證據庫結果": "收入 Task B 證據庫：“to keep our minds active as we get older” 可寫 “Virtual pets can help older users keep their minds active.”，但不寫成醫療保證。"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "Well, we got into the online stuff like the virtual pet thing and car racing games to keep our minds active as we get older."
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "sentence",
-      "quote": "We do the usual things with our virtual pets.",
-      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(2) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p05-gamer-u007",
-      "ordinal": 7,
-      "sourceOrder": 3,
-      "heading": "完整句子 · We do the usual things with our virtual pets.",
-      "excerpt": "We do the usual things with our virtual pets.",
-      "translation": "（編輯補充）完整句子；請以原卷英文為準。",
-      "type": 4,
-      "typeText": "4 證據限定／語境",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p05-gamer-005"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "完整句子按原卷位置獨立保留；本步只處理「We do the usual things with our virtual pets.」。",
-        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
-        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
-      },
-      "editorial": true,
-      "matchSegments": [
-        "We do the usual things with our virtual pets."
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "sentence",
-      "quote": "I’ve got two horses.",
-      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(2) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p05-gamer-u008",
-      "ordinal": 8,
-      "sourceOrder": 3,
-      "heading": "完整句子 · I’ve got two horses.",
-      "excerpt": "I’ve got two horses.",
-      "translation": "「我們會做一般的虛擬寵物活動；我有兩匹虛擬馬。」",
-      "type": 2,
-      "typeText": "2 Task B 可用事實",
-      "task": "B",
-      "decision": "收入 Task B 證據庫：“I’ve got two horses.”",
-      "bankEligible": true,
-      "evidenceIds": [
-        "p05-gamer-005"
-      ],
-      "legacyRecordIds": [
-        "p05-gamer-005"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "她在網上擁有兩匹虛擬馬。",
-        "這個來源單位有甚麼用": "它具體化「飼養或收集虛擬寵物」這項用途。",
-        "為甚麼採用這個主要分類": "馬的數量是例子，不必獨立成句；保留飼養活動已足以回答任務。",
-        "證據庫結果": "收入 Task B 證據庫：“I’ve got two horses.” 可合併寫 “They keep and collect animals such as virtual horses.”"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "I’ve got two horses."
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "sentence",
-      "quote": "It’s certainly better than spending your time on those card playing games sites.",
-      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(2) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p05-gamer-u009",
-      "ordinal": 9,
-      "sourceOrder": 3,
-      "heading": "完整句子 · It’s certainly better than spending your time on those card playing games sites.",
-      "excerpt": "It’s certainly better than spending your time on those card playing games sites.",
-      "translation": "「這肯定比花時間玩網上紙牌遊戲好。」",
-      "type": 4,
-      "typeText": "4 證據限定／語境",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p05-gamer-006"
-      ],
-      "legacySafeRecordIds": [
-        "p05-gamer-006"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "Crannery 太太個人較喜歡虛擬寵物而非紙牌網站。",
-        "這個來源單位有甚麼用": "它表達態度，沒有新增一項虛擬寵物功能。",
-        "為甚麼採用這個主要分類": "刪去後，保持腦筋活躍和飼養虛擬馬仍完整；把個人偏好寫成普遍優劣會過度概括。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 省略比較。"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "It’s certainly better than spending your time on those card playing games sites."
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "sentence",
-      "quote": "More news from the busy elderly virtual pet breeders – here’s more from Perry Schmidt, our virtual pets expert: ‘new websites are appearing where, believe it or not readers, owners are cross-breeding animals and creating, like, super pets!’",
-      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(3) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p05-gamer-u010",
-      "ordinal": 10,
-      "sourceOrder": 3,
-      "heading": "完整句子 · More news from the busy elderly virtual pet breeders – here’s more from Perry Schmidt, our virtual pets expert: ‘new websites are appearing where, believe it or not readers, owners are cross-breeding animals and creating, like, super pets!’",
-      "excerpt": "More news from the busy elderly virtual pet breeders – here’s more from Perry Schmidt, our virtual pets expert: ‘new websites are appearing where, believe it or not readers, owners are cross-breeding animals and creating, like, super pets!’",
-      "translation": "「飼主會把動物交配，創造所謂『超級寵物』。」",
-      "type": 2,
-      "typeText": "2 Task B 可用事實",
-      "task": "B",
-      "decision": "收入 Task B 證據庫：“cross-breeding animals and creating … super pets”",
-      "bankEligible": true,
-      "evidenceIds": [
-        "p05-gamer-007"
-      ],
-      "legacyRecordIds": [
-        "p05-gamer-007"
-      ],
-      "legacySafeRecordIds": [
-        "p05-gamer-007"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "某些網站讓使用者把不同虛擬動物交配，產生新混種。",
-        "這個來源單位有甚麼用": "它是長者可進行的較進階虛擬寵物活動，補充單純飼養和收藏。",
-        "為甚麼採用這個主要分類": "cross-breeding 是獨立用途；刪去會少一類明確活動。",
-        "證據庫結果": "收入 Task B 證據庫：“cross-breeding animals and creating … super pets” 可寫 “They can also breed or cross-breed animals to create new ‘super pets’.”"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "More news from the busy elderly virtual pet breeders – here’s more from Perry Schmidt, our virtual pets expert: ‘new websites are appearing where, believe it or not readers, owners are cross-breeding animals and creating, like, super pets!’"
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "sentence",
-      "quote": "One is a Draglion – a cross between a lion and a Komodo dragon, imagine that!",
-      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(4) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p05-gamer-u011",
-      "ordinal": 11,
-      "sourceOrder": 3,
-      "heading": "完整句子 · One is a Draglion – a cross between a lion and a Komodo dragon, imagine that!",
-      "excerpt": "One is a Draglion – a cross between a lion and a Komodo dragon, imagine that!",
-      "translation": "「其中一種是 Draglion，即獅子和科莫多巨蜥的混種。」",
-      "type": 4,
-      "typeText": "4 證據限定／語境",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p05-gamer-008"
-      ],
-      "legacySafeRecordIds": [
-        "p05-gamer-008"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "文章舉出一種虛構混種寵物作例子。",
-        "這個來源單位有甚麼用": "它令 cross-breeding 的意思更具體，但不構成另一種使用方式。",
-        "為甚麼採用這個主要分類": "刪去例名仍保留繁殖活動；若篇幅容許，例子可緊接概括而不另開新點。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 可合併為 “for example, a lion–Komodo-dragon ‘Draglion’”，但核心是 cross-breeding。"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "One is a Draglion – a cross between a lion and a Komodo dragon, imagine that!"
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "sentence",
-      "quote": "Lots of excitement about this because it’s so super unusual.",
-      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(4) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p05-gamer-u012",
-      "ordinal": 12,
-      "sourceOrder": 3,
-      "heading": "完整句子 · Lots of excitement about this because it’s so super unusual.",
-      "excerpt": "Lots of excitement about this because it’s so super unusual.",
-      "translation": "（編輯補充）完整句子；請以原卷英文為準。",
-      "type": 4,
-      "typeText": "4 證據限定／語境",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p05-gamer-009"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "完整句子按原卷位置獨立保留；本步只處理「Lots of excitement about this because it’s so super unusual.」。",
-        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
-        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
-      },
-      "editorial": true,
-      "matchSegments": [
-        "Lots of excitement about this because it’s so super unusual."
-      ]
-    },
-    {
-      "sourceId": "p05-gamer",
-      "page": 5,
-      "kind": "sentence",
-      "quote": "No one knows what these elderly gamers will come up with next but you can bet, we’ll keep ya posted!",
-      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(4) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p05-gamer-u013",
-      "ordinal": 13,
-      "sourceOrder": 3,
-      "heading": "完整句子 · No one knows what these elderly gamers will come up with next but you can bet, we’ll keep ya posted!",
-      "excerpt": "No one knows what these elderly gamers will come up with next but you can bet, we’ll keep ya posted!",
-      "translation": "「文章以興奮和猜測的語氣說，沒有人知道這些長者玩家下一步會創造甚麼，並承諾繼續報道。」",
-      "type": 6,
-      "typeText": "6 完整來源單位不取材",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p05-gamer-009"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "作者用口語和懸念收結文章。",
-        "這個來源單位有甚麼用": "只塑造娛樂雜誌風格，沒有可核實的新用途。",
-        "為甚麼採用這個主要分類": "猜測不能當成事實，也不適合取代公開日演辭的清楚內容。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 完全省略。"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "No one knows what these elderly gamers will come up with next but you can bet, we’ll keep ya posted!"
       ]
     },
     {
@@ -2929,17 +2286,17 @@
       ]
     },
     {
-      "sourceId": "p07-hk-times",
-      "page": 7,
+      "sourceId": "p04-online-today",
+      "page": 4,
       "kind": "source-heading",
-      "quote": "Article from the Hong Kong Times, November 2013",
-      "targetSelector": "#page-7 > div > section > h2:nth-of-type(2)",
+      "quote": "Statistics from Online Today magazine, November 29, 2013",
+      "targetSelector": "#page-4 > div > section > h2:nth-of-type(2)",
       "targetKind": "text",
-      "id": "p07-hk-times-u001",
+      "id": "p04-online-today-u001",
       "ordinal": 1,
-      "sourceOrder": 6,
-      "heading": "來源標題 · Article from the Hong Kong Times, November 2013",
-      "excerpt": "Article from the Hong Kong Times, November 2013",
+      "sourceOrder": 1,
+      "heading": "來源標題 · Statistics from Online Today magazine, November 29, 2013",
+      "excerpt": "Statistics from Online Today magazine, November 29, 2013",
       "translation": "（編輯補充）來源標題；請以原卷英文為準。",
       "type": 5,
       "typeText": "5 來源指路／結構",
@@ -2950,133 +2307,65 @@
       "legacyRecordIds": [],
       "legacySafeRecordIds": [],
       "analysis": {
-        "這個來源單位在說甚麼": "來源標題按原卷位置獨立保留；本步只處理「Article from the Hong Kong Times, November 2013」。",
+        "這個來源單位在說甚麼": "來源標題按原卷位置獨立保留；本步只處理「Statistics from Online Today magazine, November 29, 2013」。",
         "這個來源單位有甚麼用": "用來確認目前來源或段落，不單獨建立作文事實。",
         "為甚麼採用這個主要分類": "按完整來源單位判定為類型 5（來源指路／結構）；不得因相鄰單位分類相同而合併。",
         "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
       },
       "editorial": true,
       "matchSegments": [
-        "Article from the Hong Kong Times, November 2013"
+        "Statistics from Online Today magazine, November 29, 2013"
       ]
     },
     {
-      "sourceId": "p07-hk-times",
-      "page": 7,
-      "kind": "subheading",
-      "quote": "Foreign fish fall foul of the law",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > h3",
+      "sourceId": "p04-online-today",
+      "page": 4,
+      "kind": "caption",
+      "quote": "Virtual Pet Users by Age",
+      "targetSelector": "#page-4 > div > section > figure > figcaption",
       "targetKind": "text",
-      "id": "p07-hk-times-u002",
+      "id": "p04-online-today-u002",
       "ordinal": 2,
-      "sourceOrder": 6,
-      "heading": "小標題 · Foreign fish fall foul of the law",
-      "excerpt": "Foreign fish fall foul of the law",
-      "translation": "「外來魚類觸犯法規／惹上麻煩。」",
-      "type": 5,
-      "typeText": "5 來源指路／結構",
-      "task": null,
+      "sourceOrder": 1,
+      "heading": "圖表標題 · Virtual Pet Users by Age",
+      "excerpt": "Virtual Pet Users by Age",
+      "translation": "「圖表量度的是虛擬寵物使用者的年齡分布。」",
+      "type": 2,
+      "typeText": "2 Task B 可用事實",
+      "task": "B",
       "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
       "bankEligible": false,
       "evidenceIds": [],
       "legacyRecordIds": [
-        "p07-hk-times-001"
+        "p04-online-today-001"
       ],
       "legacySafeRecordIds": [
-        "p07-hk-times-001"
+        "p04-online-today-001"
       ],
       "analysis": {
-        "這個來源單位在說甚麼": "新聞標題以文字遊戲引出外來魚類問題。",
-        "這個來源單位有甚麼用": "它帶領考生到 alligator gar 對本地生態的威脅和 Operation Gar。",
-        "為甚麼採用這個主要分類": "標題沒有精確交代違法行為或醫院工作，不能直接用作反駁。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 不複製標題，直接寫外來魚、放生後果和醫院協助遷移。"
+        "這個來源單位在說甚麼": "標題只說明使用者按年齡分組，沒有交代樣本大小、地點或調查方法。",
+        "這個來源單位有甚麼用": "它為四個百分比提供正確的分母概念，支援長者在虛擬寵物使用者中佔一定比例。",
+        "為甚麼採用這個主要分類": "標題控制解讀範圍；不能把圖表擴大為所有長者或所有網民的普遍情況。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 使用 “among virtual-pet users in the chart”，不要寫 “26% of all elderly people”。"
       },
       "editorial": false,
       "matchSegments": [
-        "Foreign fish fall foul of the law"
+        "Virtual Pet Users by Age"
       ]
     },
     {
-      "sourceId": "p07-hk-times",
-      "page": 7,
-      "kind": "sentence",
-      "quote": "Have you been for a walk in a Hong Kong park recently?",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "sourceId": "p04-online-today",
+      "page": 4,
+      "kind": "field",
+      "quote": "Under 18 — 37%",
+      "targetSelector": "#page-4 > div > section > figure > ul > li:nth-of-type(1)",
       "targetKind": "text",
-      "id": "p07-hk-times-u003",
+      "id": "p04-online-today-u003",
       "ordinal": 3,
-      "sourceOrder": 6,
-      "heading": "完整句子 · Have you been for a walk in a Hong Kong park recently?",
-      "excerpt": "Have you been for a walk in a Hong Kong park recently?",
-      "translation": "「你最近有到香港公園散步嗎？有看見池中有大型生物游動嗎？」",
-      "type": 6,
-      "typeText": "6 完整來源單位不取材",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p07-hk-times-002"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "記者用問題吸引讀者注意池塘中的大型魚。",
-        "這個來源單位有甚麼用": "只具文章開場功能，沒有證明任何事件頻率。",
-        "為甚麼採用這個主要分類": "Task 10 是正式回應信，不需要複製修辭問題；刪去不影響生態證據。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 完全省略。"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "Have you been for a walk in a Hong Kong park recently?"
-      ]
-    },
-    {
-      "sourceId": "p07-hk-times",
-      "page": 7,
-      "kind": "sentence",
-      "quote": "Did you see something big swimming in the water of the pond?",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p07-hk-times-u004",
-      "ordinal": 4,
-      "sourceOrder": 6,
-      "heading": "完整句子 · Did you see something big swimming in the water of the pond?",
-      "excerpt": "Did you see something big swimming in the water of the pond?",
-      "translation": "（編輯補充）完整句子；請以原卷英文為準。",
-      "type": 5,
-      "typeText": "5 來源指路／結構",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p07-hk-times-002"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "完整句子按原卷位置獨立保留；本步只處理「Did you see something big swimming in the water of the pond?」。",
-        "這個來源單位有甚麼用": "這個問題引導下一個答案；問題本身不當作已證實事實。",
-        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 5（來源指路／結構）；不得因相鄰單位分類相同而合併。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
-      },
-      "editorial": true,
-      "matchSegments": [
-        "Did you see something big swimming in the water of the pond?"
-      ]
-    },
-    {
-      "sourceId": "p07-hk-times",
-      "page": 7,
-      "kind": "sentence",
-      "quote": "Perhaps you have seen one of the notorious alligator gars.",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p07-hk-times-u005",
-      "ordinal": 5,
-      "sourceOrder": 6,
-      "heading": "完整句子 · Perhaps you have seen one of the notorious alligator gars.",
-      "excerpt": "Perhaps you have seen one of the notorious alligator gars.",
-      "translation": "「你看見的可能是惡名昭彰的 alligator gar。」",
+      "sourceOrder": 1,
+      "heading": "圖表欄位 · Under 18 — 37%",
+      "excerpt": "Under 18 — 37%",
+      "translation": "（編輯補充）圖表欄位；請以原卷英文為準。",
       "type": 4,
       "typeText": "4 證據限定／語境",
       "task": null,
@@ -3084,72 +2373,204 @@
       "bankEligible": false,
       "evidenceIds": [],
       "legacyRecordIds": [
-        "p07-hk-times-003"
+        "p04-online-today-002"
       ],
-      "legacySafeRecordIds": [
-        "p07-hk-times-003"
-      ],
+      "legacySafeRecordIds": [],
       "analysis": {
-        "這個來源單位在說甚麼": "新聞指香港水域出現 alligator gar。",
-        "這個來源單位有甚麼用": "它把後面的生態威脅連到具體動物，但 “notorious” 是新聞評價。",
-        "為甚麼採用這個主要分類": "魚名有助說明 Operation Gar；誇張形容詞不需保留。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 可寫 “released alligator gars have appeared in local waters”。"
+        "這個來源單位在說甚麼": "圖表欄位按原卷位置獨立保留；本步只處理「Under 18 — 37%」。",
+        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
+        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
       },
-      "editorial": false,
+      "editorial": true,
       "matchSegments": [
-        "Perhaps you have seen one of the notorious alligator gars."
+        "Under 18 — 37%"
       ]
     },
     {
-      "sourceId": "p07-hk-times",
-      "page": 7,
-      "kind": "sentence",
-      "quote": "An alligator gar is a species of non-native fish which is threatening local native fish.",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "sourceId": "p04-online-today",
+      "page": 4,
+      "kind": "field",
+      "quote": "18–29 — 17%",
+      "targetSelector": "#page-4 > div > section > figure > ul > li:nth-of-type(2)",
       "targetKind": "text",
-      "id": "p07-hk-times-u006",
+      "id": "p04-online-today-u004",
+      "ordinal": 4,
+      "sourceOrder": 1,
+      "heading": "圖表欄位 · 18–29 — 17%",
+      "excerpt": "18–29 — 17%",
+      "translation": "（編輯補充）圖表欄位；請以原卷英文為準。",
+      "type": 4,
+      "typeText": "4 證據限定／語境",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [
+        "p04-online-today-002"
+      ],
+      "legacySafeRecordIds": [],
+      "analysis": {
+        "這個來源單位在說甚麼": "圖表欄位按原卷位置獨立保留；本步只處理「18–29 — 17%」。",
+        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
+        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
+      },
+      "editorial": true,
+      "matchSegments": [
+        "18–29 — 17%"
+      ]
+    },
+    {
+      "sourceId": "p04-online-today",
+      "page": 4,
+      "kind": "field",
+      "quote": "30–65 — 20%",
+      "targetSelector": "#page-4 > div > section > figure > ul > li:nth-of-type(3)",
+      "targetKind": "text",
+      "id": "p04-online-today-u005",
+      "ordinal": 5,
+      "sourceOrder": 1,
+      "heading": "圖表欄位 · 30–65 — 20%",
+      "excerpt": "30–65 — 20%",
+      "translation": "（編輯補充）圖表欄位；請以原卷英文為準。",
+      "type": 4,
+      "typeText": "4 證據限定／語境",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [
+        "p04-online-today-002"
+      ],
+      "legacySafeRecordIds": [],
+      "analysis": {
+        "這個來源單位在說甚麼": "圖表欄位按原卷位置獨立保留；本步只處理「30–65 — 20%」。",
+        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
+        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
+      },
+      "editorial": true,
+      "matchSegments": [
+        "30–65 — 20%"
+      ]
+    },
+    {
+      "sourceId": "p04-online-today",
+      "page": 4,
+      "kind": "field",
+      "quote": "Over 65 — 26%",
+      "targetSelector": "#page-4 > div > section > figure > ul > li:nth-of-type(4)",
+      "targetKind": "text",
+      "id": "p04-online-today-u006",
       "ordinal": 6,
-      "sourceOrder": 6,
-      "heading": "完整句子 · An alligator gar is a species of non-native fish which is threatening local native fish.",
-      "excerpt": "An alligator gar is a species of non-native fish which is threatening local native fish.",
-      "translation": "「Alligator gar 是一種正威脅本地原生魚類的外來魚。」",
-      "type": 3,
-      "typeText": "3 Task C 可用事實",
-      "task": "C",
-      "decision": "收入 Task C 證據庫：“a species of non-native fish … threatening local native fish”",
+      "sourceOrder": 1,
+      "heading": "圖表欄位 · Over 65 — 26%",
+      "excerpt": "Over 65 — 26%",
+      "translation": "「65歲以上使用者佔26%，比18–29歲和30–65歲兩組都高，但低於18歲以下組。」",
+      "type": 2,
+      "typeText": "2 Task B 可用事實",
+      "task": "B",
+      "decision": "收入 Task B 證據庫：Visual: “Under 18 37%; 18–29 17%; 30–65 20%; Over 65 26%”",
       "bankEligible": true,
       "evidenceIds": [
-        "p07-hk-times-004"
+        "p04-online-today-002"
       ],
       "legacyRecordIds": [
-        "p07-hk-times-004"
+        "p04-online-today-002"
       ],
-      "legacySafeRecordIds": [
-        "p07-hk-times-004"
-      ],
+      "legacySafeRecordIds": [],
       "analysis": {
-        "這個來源單位在說甚麼": "這種魚不是香港原生物種，會威脅本地魚類。",
-        "這個來源單位有甚麼用": "它承認 Squeers 對放生破壞生態的憂慮有真實基礎，讓回應信不會否認風險。",
-        "為甚麼採用這個主要分類": "生態風險是投訴的核心，亦解釋醫院義務工作的必要性。",
-        "證據庫結果": "收入 Task C 證據庫：“a species of non-native fish … threatening local native fish” 可寫 “Released non-native alligator gars threaten Hong Kong’s native fish.”"
+        "這個來源單位在說甚麼": "四個扇區合計100%，其中65歲以上組佔超過四分之一。",
+        "這個來源單位有甚麼用": "它以數字證明長者不是微不足道的使用群，適合用作演辭轉入長者焦點的背景。",
+        "為甚麼採用這個主要分類": "26% 是獨立而具說服力的統計；其餘比例用作準確比較，不需逐一朗讀才完成任務。",
+        "證據庫結果": "收入 Task B 證據庫：Visual: “Under 18 37%; 18–29 17%; 30–65 20%; Over 65 26%” 可寫 “People over 65 account for 26% of the virtual-pet users shown—more than either the 18–29 or 30–65 group.”"
       },
       "editorial": false,
       "matchSegments": [
-        "An alligator gar is a species of non-native fish which is threatening local native fish."
+        "Over 65 — 26%"
       ]
     },
     {
-      "sourceId": "p07-hk-times",
-      "page": 7,
-      "kind": "sentence",
-      "quote": "Mr. Neelay Shah from the AFCD explains more.",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "sourceId": "p05-gamer",
+      "page": 5,
+      "kind": "source-heading",
+      "quote": "Article from The Gamer magazine",
+      "targetSelector": "#page-5 > div > section > h2:nth-of-type(2)",
       "targetKind": "text",
-      "id": "p07-hk-times-u007",
-      "ordinal": 7,
-      "sourceOrder": 6,
-      "heading": "完整句子 · Mr. Neelay Shah from the AFCD explains more.",
-      "excerpt": "Mr. Neelay Shah from the AFCD explains more.",
+      "id": "p05-gamer-u001",
+      "ordinal": 1,
+      "sourceOrder": 3,
+      "heading": "來源標題 · Article from The Gamer magazine",
+      "excerpt": "Article from The Gamer magazine",
+      "translation": "（編輯補充）來源標題；請以原卷英文為準。",
+      "type": 5,
+      "typeText": "5 來源指路／結構",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [],
+      "legacySafeRecordIds": [],
+      "analysis": {
+        "這個來源單位在說甚麼": "來源標題按原卷位置獨立保留；本步只處理「Article from The Gamer magazine」。",
+        "這個來源單位有甚麼用": "用來確認目前來源或段落，不單獨建立作文事實。",
+        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 5（來源指路／結構）；不得因相鄰單位分類相同而合併。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
+      },
+      "editorial": true,
+      "matchSegments": [
+        "Article from The Gamer magazine"
+      ]
+    },
+    {
+      "sourceId": "p05-gamer",
+      "page": 5,
+      "kind": "subheading",
+      "quote": "Grandmothers with virtual pets?!",
+      "targetSelector": "#page-5 > div > section > article > h3",
+      "targetKind": "text",
+      "id": "p05-gamer-u002",
+      "ordinal": 2,
+      "sourceOrder": 3,
+      "heading": "小標題 · Grandmothers with virtual pets?!",
+      "excerpt": "Grandmothers with virtual pets?!",
+      "translation": "「祖母也玩虛擬寵物？！」",
+      "type": 4,
+      "typeText": "4 證據限定／語境",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [
+        "p05-gamer-001"
+      ],
+      "legacySafeRecordIds": [
+        "p05-gamer-001"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "標題把長者玩虛擬寵物寫成令人驚訝的現象。",
+        "這個來源單位有甚麼用": "它配合 Task 9 的長者焦點，但驚嘆語氣屬雜誌風格。",
+        "為甚麼採用這個主要分類": "演辭可輕鬆有趣，但不應複製帶刻板印象的標題作為事實。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 以友善語氣指出 older people are active virtual-pet users，不需使用 “?!”。"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "Grandmothers with virtual pets?!"
+      ]
+    },
+    {
+      "sourceId": "p05-gamer",
+      "page": 5,
+      "kind": "sentence",
+      "quote": "My spies tell me that the world of gaming has taken an unusual turn this week.",
+      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(1) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p05-gamer-u003",
+      "ordinal": 3,
+      "sourceOrder": 3,
+      "heading": "完整句子 · My spies tell me that the world of gaming has taken an unusual turn this week.",
+      "excerpt": "My spies tell me that the world of gaming has taken an unusual turn this week.",
       "translation": "（編輯補充）完整句子；請以原卷英文為準。",
       "type": 4,
       "typeText": "4 證據限定／語境",
@@ -3160,302 +2581,355 @@
       "legacyRecordIds": [],
       "legacySafeRecordIds": [],
       "analysis": {
-        "這個來源單位在說甚麼": "完整句子按原卷位置獨立保留；本步只處理「Mr. Neelay Shah from the AFCD explains more.」。",
+        "這個來源單位在說甚麼": "完整句子按原卷位置獨立保留；本步只處理「My spies tell me that the world of gaming has taken an unusual turn this week.」。",
         "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
         "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
         "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
       },
       "editorial": true,
       "matchSegments": [
-        "Mr. Neelay Shah from the AFCD explains more."
+        "My spies tell me that the world of gaming has taken an unusual turn this week."
       ]
     },
     {
-      "sourceId": "p07-hk-times",
-      "page": 7,
+      "sourceId": "p05-gamer",
+      "page": 5,
       "kind": "sentence",
-      "quote": "‘Our studies have found that we are seeing fewer local fish in streams, ponds and lakes because the alligator gar is becoming dominant; they eat the local fish.’",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "quote": "The story is that there’s a community of old people in Florida, USA doing some serious game time to collect online virtual pets of all things.",
+      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(1) > p:nth-of-type(1)",
       "targetKind": "text",
-      "id": "p07-hk-times-u008",
-      "ordinal": 8,
-      "sourceOrder": 6,
-      "heading": "完整句子 · ‘Our studies have found that we are seeing fewer local fish in streams, ponds and lakes because the alligator gar is becoming dominant; they eat the local fish.’",
-      "excerpt": "‘Our studies have found that we are seeing fewer local fish in streams, ponds and lakes because the alligator gar is becoming dominant; they eat the local fish.’",
-      "translation": "「研究發現，溪流、池塘和湖泊中的本地魚減少，因為 alligator gar 正變得佔優。」；「牠們會吃掉本地魚。」",
-      "type": 3,
-      "typeText": "3 Task C 可用事實",
-      "task": "C",
-      "decision": "收入 Task C 證據庫：“fewer local fish … because the alligator gar is becoming dominant”；“they eat the local fish”",
+      "id": "p05-gamer-u004",
+      "ordinal": 4,
+      "sourceOrder": 3,
+      "heading": "完整句子 · The story is that there’s a community of old people in Florida, USA doing some serious game time to collect online virtual pets of all things.",
+      "excerpt": "The story is that there’s a community of old people in Florida, USA doing some serious game time to collect online virtual pets of all things.",
+      "translation": "「美國佛羅里達州有一群長者花不少時間收集網上虛擬寵物。」",
+      "type": 2,
+      "typeText": "2 Task B 可用事實",
+      "task": "B",
+      "decision": "收入 Task B 證據庫：“a community of old people in Florida … collect online virtual pets”",
       "bankEligible": true,
       "evidenceIds": [
-        "p07-hk-times-005",
-        "p07-hk-times-006"
+        "p05-gamer-002"
       ],
       "legacyRecordIds": [
-        "p07-hk-times-005",
-        "p07-hk-times-006"
+        "p05-gamer-002"
       ],
       "legacySafeRecordIds": [
-        "p07-hk-times-005",
-        "p07-hk-times-006"
+        "p05-gamer-002"
       ],
       "analysis": {
-        "這個來源單位在說甚麼": "AFCD 研究把本地魚減少與 alligator gar 佔優連起來。；Alligator gar 透過捕食本地魚造成影響。",
-        "這個來源單位有甚麼用": "它提供政府部門研究證據，支持放生會破壞生態的回應背景。；它解釋上一句所說本地魚減少的具體機制。",
-        "為甚麼採用這個主要分類": "這比 Squeers 的一般指控更具體和具權威；刪去會削弱 Operation Gar 的理由。；機制與生態影響同屬一點，合併可準確又節省篇幅。",
-        "證據庫結果": "收入 Task C 證據庫：“fewer local fish … because the alligator gar is becoming dominant”；“they eat the local fish” 可寫 “AFCD studies have linked dominant alligator gars with fewer local fish in Hong Kong waters.”；可寫 “They become dominant and eat native fish, reducing local populations.”"
+        "這個來源單位在說甚麼": "一個位於佛羅里達的長者社群積極收集虛擬寵物。",
+        "這個來源單位有甚麼用": "它直接回答長者如何使用虛擬寵物，並提供社群式參與例子。",
+        "為甚麼採用這個主要分類": "「收集」是獨立活動；但證據只限這個社群，不能概括所有長者。",
+        "證據庫結果": "收入 Task B 證據庫：“a community of old people in Florida … collect online virtual pets” 可寫 “Some older users form online communities and collect virtual pets.”"
       },
       "editorial": false,
       "matchSegments": [
-        "‘Our studies have found that we are seeing fewer local fish in streams, ponds and lakes because the alligator gar is becoming dominant; they eat the local fish.’"
+        "The story is that there’s a community of old people in Florida, USA doing some serious game time to collect online virtual pets of all things."
       ]
     },
     {
-      "sourceId": "p07-hk-times",
-      "page": 7,
+      "sourceId": "p05-gamer",
+      "page": 5,
       "kind": "sentence",
-      "quote": "But how did they get there?",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "quote": "Mrs Crannery, a retired teacher, 76, explains it this way:",
+      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(1) > p:nth-of-type(1)",
       "targetKind": "text",
-      "id": "p07-hk-times-u009",
-      "ordinal": 9,
-      "sourceOrder": 6,
-      "heading": "完整句子 · But how did they get there?",
-      "excerpt": "But how did they get there?",
-      "translation": "「但牠們為何會出現在那裏？」",
-      "type": 5,
-      "typeText": "5 來源指路／結構",
+      "id": "p05-gamer-u005",
+      "ordinal": 5,
+      "sourceOrder": 3,
+      "heading": "完整句子 · Mrs Crannery, a retired teacher, 76, explains it this way:",
+      "excerpt": "Mrs Crannery, a retired teacher, 76, explains it this way:",
+      "translation": "「76歲的退休教師 Crannery 太太。」",
+      "type": 4,
+      "typeText": "4 證據限定／語境",
       "task": null,
       "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
       "bankEligible": false,
       "evidenceIds": [],
       "legacyRecordIds": [
-        "p07-hk-times-007"
+        "p05-gamer-003"
       ],
       "legacySafeRecordIds": [
-        "p07-hk-times-007"
+        "p05-gamer-003"
       ],
       "analysis": {
-        "這個來源單位在說甚麼": "記者由後果轉問外來魚進入野外的原因。",
-        "這個來源單位有甚麼用": "它帶出飼主在魚長得太大後把牠們放生。",
-        "為甚麼採用這個主要分類": "問題不提供原因；答案內容來自 Neelay 下一句。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 不保留問答格式，直接寫放生機制。"
+        "這個來源單位在說甚麼": "後面的說法來自一名76歲退休教師。",
+        "這個來源單位有甚麼用": "它確認說話者屬 Task 9 的長者群體，但仍只是個人例子。",
+        "為甚麼採用這個主要分類": "年齡可支持例子資格，職業和姓名不需佔用演辭篇幅。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 可概括為 “one 76-year-old user”，或只保留她的使用原因。"
       },
       "editorial": false,
       "matchSegments": [
-        "But how did they get there?"
+        "Mrs Crannery, a retired teacher, 76, explains it this way:"
       ]
     },
     {
-      "sourceId": "p07-hk-times",
-      "page": 7,
+      "sourceId": "p05-gamer",
+      "page": 5,
       "kind": "sentence",
-      "quote": "‘They’re released by owners after they buy them from pet shops, grow them and then they become too big to keep,’ says Mr. Shah.",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "quote": "Well, we got into the online stuff like the virtual pet thing and car racing games to keep our minds active as we get older.",
+      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(2) > p:nth-of-type(1)",
       "targetKind": "text",
-      "id": "p07-hk-times-u010",
+      "id": "p05-gamer-u006",
+      "ordinal": 6,
+      "sourceOrder": 3,
+      "heading": "完整句子 · Well, we got into the online stuff like the virtual pet thing and car racing games to keep our minds active as we get older.",
+      "excerpt": "Well, we got into the online stuff like the virtual pet thing and car racing games to keep our minds active as we get older.",
+      "translation": "「我們玩虛擬寵物，是為了年長後保持頭腦活躍。」",
+      "type": 2,
+      "typeText": "2 Task B 可用事實",
+      "task": "B",
+      "decision": "收入 Task B 證據庫：“to keep our minds active as we get older”",
+      "bankEligible": true,
+      "evidenceIds": [
+        "p05-gamer-004"
+      ],
+      "legacyRecordIds": [
+        "p05-gamer-004"
+      ],
+      "legacySafeRecordIds": [
+        "p05-gamer-004"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "Crannery 太太和同伴把虛擬寵物當作保持思考活躍的活動。",
+        "這個來源單位有甚麼用": "它直接回答長者為何參與，亦使演辭不只列動作而有動機。",
+        "為甚麼採用這個主要分類": "這個原因有獨立意義，刪去會少一項官方內容點支持的長者需要。",
+        "證據庫結果": "收入 Task B 證據庫：“to keep our minds active as we get older” 可寫 “Virtual pets can help older users keep their minds active.”，但不寫成醫療保證。"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "Well, we got into the online stuff like the virtual pet thing and car racing games to keep our minds active as we get older."
+      ]
+    },
+    {
+      "sourceId": "p05-gamer",
+      "page": 5,
+      "kind": "sentence",
+      "quote": "We do the usual things with our virtual pets.",
+      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(2) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p05-gamer-u007",
+      "ordinal": 7,
+      "sourceOrder": 3,
+      "heading": "完整句子 · We do the usual things with our virtual pets.",
+      "excerpt": "We do the usual things with our virtual pets.",
+      "translation": "（編輯補充）完整句子；請以原卷英文為準。",
+      "type": 4,
+      "typeText": "4 證據限定／語境",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [
+        "p05-gamer-005"
+      ],
+      "legacySafeRecordIds": [],
+      "analysis": {
+        "這個來源單位在說甚麼": "完整句子按原卷位置獨立保留；本步只處理「We do the usual things with our virtual pets.」。",
+        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
+        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
+      },
+      "editorial": true,
+      "matchSegments": [
+        "We do the usual things with our virtual pets."
+      ]
+    },
+    {
+      "sourceId": "p05-gamer",
+      "page": 5,
+      "kind": "sentence",
+      "quote": "I’ve got two horses.",
+      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(2) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p05-gamer-u008",
+      "ordinal": 8,
+      "sourceOrder": 3,
+      "heading": "完整句子 · I’ve got two horses.",
+      "excerpt": "I’ve got two horses.",
+      "translation": "「我們會做一般的虛擬寵物活動；我有兩匹虛擬馬。」",
+      "type": 2,
+      "typeText": "2 Task B 可用事實",
+      "task": "B",
+      "decision": "收入 Task B 證據庫：“I’ve got two horses.”",
+      "bankEligible": true,
+      "evidenceIds": [
+        "p05-gamer-005"
+      ],
+      "legacyRecordIds": [
+        "p05-gamer-005"
+      ],
+      "legacySafeRecordIds": [],
+      "analysis": {
+        "這個來源單位在說甚麼": "她在網上擁有兩匹虛擬馬。",
+        "這個來源單位有甚麼用": "它具體化「飼養或收集虛擬寵物」這項用途。",
+        "為甚麼採用這個主要分類": "馬的數量是例子，不必獨立成句；保留飼養活動已足以回答任務。",
+        "證據庫結果": "收入 Task B 證據庫：“I’ve got two horses.” 可合併寫 “They keep and collect animals such as virtual horses.”"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "I’ve got two horses."
+      ]
+    },
+    {
+      "sourceId": "p05-gamer",
+      "page": 5,
+      "kind": "sentence",
+      "quote": "It’s certainly better than spending your time on those card playing games sites.",
+      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(2) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p05-gamer-u009",
+      "ordinal": 9,
+      "sourceOrder": 3,
+      "heading": "完整句子 · It’s certainly better than spending your time on those card playing games sites.",
+      "excerpt": "It’s certainly better than spending your time on those card playing games sites.",
+      "translation": "「這肯定比花時間玩網上紙牌遊戲好。」",
+      "type": 4,
+      "typeText": "4 證據限定／語境",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [
+        "p05-gamer-006"
+      ],
+      "legacySafeRecordIds": [
+        "p05-gamer-006"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "Crannery 太太個人較喜歡虛擬寵物而非紙牌網站。",
+        "這個來源單位有甚麼用": "它表達態度，沒有新增一項虛擬寵物功能。",
+        "為甚麼採用這個主要分類": "刪去後，保持腦筋活躍和飼養虛擬馬仍完整；把個人偏好寫成普遍優劣會過度概括。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 省略比較。"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "It’s certainly better than spending your time on those card playing games sites."
+      ]
+    },
+    {
+      "sourceId": "p05-gamer",
+      "page": 5,
+      "kind": "sentence",
+      "quote": "More news from the busy elderly virtual pet breeders – here’s more from Perry Schmidt, our virtual pets expert: ‘new websites are appearing where, believe it or not readers, owners are cross-breeding animals and creating, like, super pets!’",
+      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(3) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p05-gamer-u010",
       "ordinal": 10,
-      "sourceOrder": 6,
-      "heading": "完整句子 · ‘They’re released by owners after they buy them from pet shops, grow them and then they become too big to keep,’ says Mr. Shah.",
-      "excerpt": "‘They’re released by owners after they buy them from pet shops, grow them and then they become too big to keep,’ says Mr. Shah.",
-      "translation": "「飼主從寵物店買下牠們，養大後因太大而無法繼續飼養，便把牠們放生。」",
-      "type": 3,
-      "typeText": "3 Task C 可用事實",
-      "task": "C",
-      "decision": "收入 Task C 證據庫：“released by owners … become too big to keep”",
+      "sourceOrder": 3,
+      "heading": "完整句子 · More news from the busy elderly virtual pet breeders – here’s more from Perry Schmidt, our virtual pets expert: ‘new websites are appearing where, believe it or not readers, owners are cross-breeding animals and creating, like, super pets!’",
+      "excerpt": "More news from the busy elderly virtual pet breeders – here’s more from Perry Schmidt, our virtual pets expert: ‘new websites are appearing where, believe it or not readers, owners are cross-breeding animals and creating, like, super pets!’",
+      "translation": "「飼主會把動物交配，創造所謂『超級寵物』。」",
+      "type": 2,
+      "typeText": "2 Task B 可用事實",
+      "task": "B",
+      "decision": "收入 Task B 證據庫：“cross-breeding animals and creating … super pets”",
       "bankEligible": true,
       "evidenceIds": [
-        "p07-hk-times-008"
+        "p05-gamer-007"
       ],
       "legacyRecordIds": [
-        "p07-hk-times-008"
+        "p05-gamer-007"
       ],
       "legacySafeRecordIds": [
-        "p07-hk-times-008"
+        "p05-gamer-007"
       ],
       "analysis": {
-        "這個來源單位在說甚麼": "魚隻被棄養的原因和過程很清楚：購買、長大、難以飼養、放生。",
-        "這個來源單位有甚麼用": "它連接 Squeers 的生態憂慮與醫院提供的替代方案。",
-        "為甚麼採用這個主要分類": "沒有這個機制，信件只列後果而未解釋義務收容和遷移服務針對甚麼問題。",
-        "證據庫結果": "收入 Task C 證據庫：“released by owners … become too big to keep” 可寫 “Some owners release these fish when they grow too large to keep.”"
+        "這個來源單位在說甚麼": "某些網站讓使用者把不同虛擬動物交配，產生新混種。",
+        "這個來源單位有甚麼用": "它是長者可進行的較進階虛擬寵物活動，補充單純飼養和收藏。",
+        "為甚麼採用這個主要分類": "cross-breeding 是獨立用途；刪去會少一類明確活動。",
+        "證據庫結果": "收入 Task B 證據庫：“cross-breeding animals and creating … super pets” 可寫 “They can also breed or cross-breed animals to create new ‘super pets’.”"
       },
       "editorial": false,
       "matchSegments": [
-        "‘They’re released by owners after they buy them from pet shops, grow them and then they become too big to keep,’ says Mr. Shah."
+        "More news from the busy elderly virtual pet breeders – here’s more from Perry Schmidt, our virtual pets expert: ‘new websites are appearing where, believe it or not readers, owners are cross-breeding animals and creating, like, super pets!’"
       ]
     },
     {
-      "sourceId": "p07-hk-times",
-      "page": 7,
+      "sourceId": "p05-gamer",
+      "page": 5,
       "kind": "sentence",
-      "quote": "‘We need to get the message out that releasing exotic pets like these into the wild is not a good idea.",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "quote": "One is a Draglion – a cross between a lion and a Komodo dragon, imagine that!",
+      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(4) > p:nth-of-type(1)",
       "targetKind": "text",
-      "id": "p07-hk-times-u011",
+      "id": "p05-gamer-u011",
       "ordinal": 11,
-      "sourceOrder": 6,
-      "heading": "完整句子 · ‘We need to get the message out that releasing exotic pets like these into the wild is not a good idea.",
-      "excerpt": "‘We need to get the message out that releasing exotic pets like these into the wild is not a good idea.",
-      "translation": "「我們必須傳達信息：把這類 exotic pets 放到野外並不是好主意。」",
-      "type": 3,
-      "typeText": "3 Task C 可用事實",
-      "task": "C",
-      "decision": "收入 Task C 證據庫：“releasing exotic pets … is not a good idea”",
-      "bankEligible": true,
-      "evidenceIds": [
-        "p07-hk-times-009"
-      ],
+      "sourceOrder": 3,
+      "heading": "完整句子 · One is a Draglion – a cross between a lion and a Komodo dragon, imagine that!",
+      "excerpt": "One is a Draglion – a cross between a lion and a Komodo dragon, imagine that!",
+      "translation": "「其中一種是 Draglion，即獅子和科莫多巨蜥的混種。」",
+      "type": 4,
+      "typeText": "4 證據限定／語境",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
       "legacyRecordIds": [
-        "p07-hk-times-009"
+        "p05-gamer-008"
       ],
       "legacySafeRecordIds": [
-        "p07-hk-times-009"
+        "p05-gamer-008"
       ],
       "analysis": {
-        "這個來源單位在說甚麼": "AFCD 明確反對把 exotic pets 放生。",
-        "這個來源單位有甚麼用": "它顯示醫院和 AFCD 並非縱容不負責任飼養，而是共同教育公眾。",
-        "為甚麼採用這個主要分類": "口語 “not a good idea” 可壓縮為正式禁止／勸告結論。",
-        "證據庫結果": "收入 Task C 證據庫：“releasing exotic pets … is not a good idea” 可寫 “Owners must not release unwanted exotic pets into the wild.”"
+        "這個來源單位在說甚麼": "文章舉出一種虛構混種寵物作例子。",
+        "這個來源單位有甚麼用": "它令 cross-breeding 的意思更具體，但不構成另一種使用方式。",
+        "為甚麼採用這個主要分類": "刪去例名仍保留繁殖活動；若篇幅容許，例子可緊接概括而不另開新點。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 可合併為 “for example, a lion–Komodo-dragon ‘Draglion’”，但核心是 cross-breeding。"
       },
       "editorial": false,
       "matchSegments": [
-        "‘We need to get the message out that releasing exotic pets like these into the wild is not a good idea."
+        "One is a Draglion – a cross between a lion and a Komodo dragon, imagine that!"
       ]
     },
     {
-      "sourceId": "p07-hk-times",
-      "page": 7,
+      "sourceId": "p05-gamer",
+      "page": 5,
       "kind": "sentence",
-      "quote": "Eight months ago the Kowloon Exotic Pets Hospital started a scheme called Operation Gar.",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "quote": "Lots of excitement about this because it’s so super unusual.",
+      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(4) > p:nth-of-type(1)",
       "targetKind": "text",
-      "id": "p07-hk-times-u012",
+      "id": "p05-gamer-u012",
       "ordinal": 12,
-      "sourceOrder": 6,
-      "heading": "完整句子 · Eight months ago the Kowloon Exotic Pets Hospital started a scheme called Operation Gar.",
-      "excerpt": "Eight months ago the Kowloon Exotic Pets Hospital started a scheme called Operation Gar.",
-      "translation": "「八個月前，醫院展開名為 Operation Gar 的計劃。」",
-      "type": 3,
-      "typeText": "3 Task C 可用事實",
-      "task": "C",
-      "decision": "收入 Task C 證據庫：“started a scheme called Operation Gar”",
-      "bankEligible": true,
-      "evidenceIds": [
-        "p07-hk-times-010"
-      ],
+      "sourceOrder": 3,
+      "heading": "完整句子 · Lots of excitement about this because it’s so super unusual.",
+      "excerpt": "Lots of excitement about this because it’s so super unusual.",
+      "translation": "（編輯補充）完整句子；請以原卷英文為準。",
+      "type": 4,
+      "typeText": "4 證據限定／語境",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
       "legacyRecordIds": [
-        "p07-hk-times-010"
+        "p05-gamer-009"
       ],
-      "legacySafeRecordIds": [
-        "p07-hk-times-010"
-      ],
+      "legacySafeRecordIds": [],
       "analysis": {
-        "這個來源單位在說甚麼": "Operation Gar 是醫院已開始八個月的實際計劃。",
-        "這個來源單位有甚麼用": "它直接反駁醫院只圖利的指控，並確立計劃不是空泛建議。",
-        "為甚麼採用這個主要分類": "計劃名稱和已開始狀態有獨立價值；刪去會難以完整介紹遷移工作。",
-        "證據庫結果": "收入 Task C 證據庫：“started a scheme called Operation Gar” 可寫 “Eight months ago, the hospital launched Operation Gar.”"
+        "這個來源單位在說甚麼": "完整句子按原卷位置獨立保留；本步只處理「Lots of excitement about this because it’s so super unusual.」。",
+        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
+        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
       },
-      "editorial": false,
+      "editorial": true,
       "matchSegments": [
-        "Eight months ago the Kowloon Exotic Pets Hospital started a scheme called Operation Gar."
+        "Lots of excitement about this because it’s so super unusual."
       ]
     },
     {
-      "sourceId": "p07-hk-times",
-      "page": 7,
+      "sourceId": "p05-gamer",
+      "page": 5,
       "kind": "sentence",
-      "quote": "The hospital helps us by volunteering their services to relocate gars to Ocean Park.",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "quote": "No one knows what these elderly gamers will come up with next but you can bet, we’ll keep ya posted!",
+      "targetSelector": "#page-5 > div > section > article > div:nth-of-type(4) > p:nth-of-type(1)",
       "targetKind": "text",
-      "id": "p07-hk-times-u013",
+      "id": "p05-gamer-u013",
       "ordinal": 13,
-      "sourceOrder": 6,
-      "heading": "完整句子 · The hospital helps us by volunteering their services to relocate gars to Ocean Park.",
-      "excerpt": "The hospital helps us by volunteering their services to relocate gars to Ocean Park.",
-      "translation": "「醫院義務提供服務，把 alligator gars 遷往海洋公園。」",
-      "type": 3,
-      "typeText": "3 Task C 可用事實",
-      "task": "C",
-      "decision": "收入 Task C 證據庫：“volunteering their services to relocate gars to Ocean Park”",
-      "bankEligible": true,
-      "evidenceIds": [
-        "p07-hk-times-011"
-      ],
-      "legacyRecordIds": [
-        "p07-hk-times-011"
-      ],
-      "legacySafeRecordIds": [
-        "p07-hk-times-011"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "醫院無償協助 AFCD 把 gars 移離本地水域，送往海洋公園。",
-        "這個來源單位有甚麼用": "它是明確的香港社區義務工作，直接回應金錢動機和生態問題。",
-        "為甚麼採用這個主要分類": "行動、義務性質和目的地都是具體內容，不能只寫 “we help”。",
-        "證據庫結果": "收入 Task C 證據庫：“volunteering their services to relocate gars to Ocean Park” 可寫 “Our staff volunteer to relocate alligator gars to Ocean Park under Operation Gar.”"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "The hospital helps us by volunteering their services to relocate gars to Ocean Park."
-      ]
-    },
-    {
-      "sourceId": "p07-hk-times",
-      "page": 7,
-      "kind": "sentence",
-      "quote": "We are also in the middle of a joint campaign with the hospital that provides free workshops to educate people about the threat to the ecosystem if something is released into the wild.",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p07-hk-times-u014",
-      "ordinal": 14,
-      "sourceOrder": 6,
-      "heading": "完整句子 · We are also in the middle of a joint campaign with the hospital that provides free workshops to educate people about the threat to the ecosystem if something is released into the wild.",
-      "excerpt": "We are also in the middle of a joint campaign with the hospital that provides free workshops to educate people about the threat to the ecosystem if something is released into the wild.",
-      "translation": "「我們亦正與醫院合辦一項宣傳活動。」；「該活動提供免費工作坊。」；「教育公眾，把動物放到野外會威脅生態系統。」",
-      "type": 3,
-      "typeText": "3 Task C 可用事實",
-      "task": "C",
-      "decision": "收入 Task C 證據庫：“in the middle of a joint campaign with the hospital”；“provides free workshops”；“educate people about the threat to the ecosystem”",
-      "bankEligible": true,
-      "evidenceIds": [
-        "p07-hk-times-012",
-        "p07-hk-times-013",
-        "p07-hk-times-014"
-      ],
-      "legacyRecordIds": [
-        "p07-hk-times-012",
-        "p07-hk-times-013",
-        "p07-hk-times-014"
-      ],
-      "legacySafeRecordIds": [
-        "p07-hk-times-012",
-        "p07-hk-times-013",
-        "p07-hk-times-014"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "AFCD 和醫院的教育合作在當時仍然進行中。；聯合活動向公眾提供不收費的工作坊。；免費工作坊專門講解放生 exotic pets 對生態的威脅。",
-        "這個來源單位有甚麼用": "它確認醫院與政府部門合作，而不是單方面自我宣傳。；“free” 直接反駁醫院只關心金錢的指控，也屬 Kerry 要求的義務工作。；它把義務工作與 Squeers 的生態指控直接接合，顯示醫院正主動防止問題。",
-        "為甚麼採用這個主要分類": "“joint campaign” 要與免費工作坊及教育目的合併，才說清實際工作。；免費性質改變工作證據的力量，不能在壓縮時刪去。；目的應與 joint campaign/free workshops 合併，否則只列活動名稱而未說明作用。",
-        "證據庫結果": "收入 Task C 證據庫：“in the middle of a joint campaign with the hospital”；“provides free workshops”；“educate people about the threat to the ecosystem” 可寫 “We are also working with AFCD on a joint public-education campaign…”；可寫 “The campaign offers free workshops to the public.”；可寫 “…to teach people how releasing exotic pets can damage the ecosystem.”"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "We are also in the middle of a joint campaign with the hospital that provides free workshops to educate people about the threat to the ecosystem if something is released into the wild."
-      ]
-    },
-    {
-      "sourceId": "p07-hk-times",
-      "page": 7,
-      "kind": "sentence",
-      "quote": "Check www.kexoticpets.com.hk or our website for details.’",
-      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
-      "targetKind": "text",
-      "id": "p07-hk-times-u015",
-      "ordinal": 15,
-      "sourceOrder": 6,
-      "heading": "完整句子 · Check www.kexoticpets.com.hk or our website for details.’",
-      "excerpt": "Check www.kexoticpets.com.hk or our website for details.’",
-      "translation": "「詳情可查看醫院或 AFCD 網站。」",
+      "sourceOrder": 3,
+      "heading": "完整句子 · No one knows what these elderly gamers will come up with next but you can bet, we’ll keep ya posted!",
+      "excerpt": "No one knows what these elderly gamers will come up with next but you can bet, we’ll keep ya posted!",
+      "translation": "「文章以興奮和猜測的語氣說，沒有人知道這些長者玩家下一步會創造甚麼，並承諾繼續報道。」",
       "type": 6,
       "typeText": "6 完整來源單位不取材",
       "task": null,
@@ -3463,20 +2937,18 @@
       "bankEligible": false,
       "evidenceIds": [],
       "legacyRecordIds": [
-        "p07-hk-times-015"
+        "p05-gamer-009"
       ],
-      "legacySafeRecordIds": [
-        "p07-hk-times-015"
-      ],
+      "legacySafeRecordIds": [],
       "analysis": {
-        "這個來源單位在說甚麼": "新聞把讀者導向外部網站。",
-        "這個來源單位有甚麼用": "它不增加 Operation Gar 或工作坊的內容，只是查詢途徑。",
-        "為甚麼採用這個主要分類": "Task 10 沒有要求提供網址，而且不能假設網址仍適用於回信。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 省略網址和查詢指示。"
+        "這個來源單位在說甚麼": "作者用口語和懸念收結文章。",
+        "這個來源單位有甚麼用": "只塑造娛樂雜誌風格，沒有可核實的新用途。",
+        "為甚麼採用這個主要分類": "猜測不能當成事實，也不適合取代公開日演辭的清楚內容。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 完全省略。"
       },
       "editorial": false,
       "matchSegments": [
-        "Check www.kexoticpets.com.hk or our website for details.’"
+        "No one knows what these elderly gamers will come up with next but you can bet, we’ll keep ya posted!"
       ]
     },
     {
@@ -5241,6 +4713,557 @@
       ]
     },
     {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "source-heading",
+      "quote": "Article from the Hong Kong Times, November 2013",
+      "targetSelector": "#page-7 > div > section > h2:nth-of-type(2)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u001",
+      "ordinal": 1,
+      "sourceOrder": 6,
+      "heading": "來源標題 · Article from the Hong Kong Times, November 2013",
+      "excerpt": "Article from the Hong Kong Times, November 2013",
+      "translation": "（編輯補充）來源標題；請以原卷英文為準。",
+      "type": 5,
+      "typeText": "5 來源指路／結構",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [],
+      "legacySafeRecordIds": [],
+      "analysis": {
+        "這個來源單位在說甚麼": "來源標題按原卷位置獨立保留；本步只處理「Article from the Hong Kong Times, November 2013」。",
+        "這個來源單位有甚麼用": "用來確認目前來源或段落，不單獨建立作文事實。",
+        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 5（來源指路／結構）；不得因相鄰單位分類相同而合併。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
+      },
+      "editorial": true,
+      "matchSegments": [
+        "Article from the Hong Kong Times, November 2013"
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "subheading",
+      "quote": "Foreign fish fall foul of the law",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > h3",
+      "targetKind": "text",
+      "id": "p07-hk-times-u002",
+      "ordinal": 2,
+      "sourceOrder": 6,
+      "heading": "小標題 · Foreign fish fall foul of the law",
+      "excerpt": "Foreign fish fall foul of the law",
+      "translation": "「外來魚類觸犯法規／惹上麻煩。」",
+      "type": 5,
+      "typeText": "5 來源指路／結構",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [
+        "p07-hk-times-001"
+      ],
+      "legacySafeRecordIds": [
+        "p07-hk-times-001"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "新聞標題以文字遊戲引出外來魚類問題。",
+        "這個來源單位有甚麼用": "它帶領考生到 alligator gar 對本地生態的威脅和 Operation Gar。",
+        "為甚麼採用這個主要分類": "標題沒有精確交代違法行為或醫院工作，不能直接用作反駁。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 不複製標題，直接寫外來魚、放生後果和醫院協助遷移。"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "Foreign fish fall foul of the law"
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "Have you been for a walk in a Hong Kong park recently?",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u003",
+      "ordinal": 3,
+      "sourceOrder": 6,
+      "heading": "完整句子 · Have you been for a walk in a Hong Kong park recently?",
+      "excerpt": "Have you been for a walk in a Hong Kong park recently?",
+      "translation": "「你最近有到香港公園散步嗎？有看見池中有大型生物游動嗎？」",
+      "type": 6,
+      "typeText": "6 完整來源單位不取材",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [
+        "p07-hk-times-002"
+      ],
+      "legacySafeRecordIds": [],
+      "analysis": {
+        "這個來源單位在說甚麼": "記者用問題吸引讀者注意池塘中的大型魚。",
+        "這個來源單位有甚麼用": "只具文章開場功能，沒有證明任何事件頻率。",
+        "為甚麼採用這個主要分類": "Task 10 是正式回應信，不需要複製修辭問題；刪去不影響生態證據。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 完全省略。"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "Have you been for a walk in a Hong Kong park recently?"
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "Did you see something big swimming in the water of the pond?",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u004",
+      "ordinal": 4,
+      "sourceOrder": 6,
+      "heading": "完整句子 · Did you see something big swimming in the water of the pond?",
+      "excerpt": "Did you see something big swimming in the water of the pond?",
+      "translation": "（編輯補充）完整句子；請以原卷英文為準。",
+      "type": 5,
+      "typeText": "5 來源指路／結構",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [
+        "p07-hk-times-002"
+      ],
+      "legacySafeRecordIds": [],
+      "analysis": {
+        "這個來源單位在說甚麼": "完整句子按原卷位置獨立保留；本步只處理「Did you see something big swimming in the water of the pond?」。",
+        "這個來源單位有甚麼用": "這個問題引導下一個答案；問題本身不當作已證實事實。",
+        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 5（來源指路／結構）；不得因相鄰單位分類相同而合併。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
+      },
+      "editorial": true,
+      "matchSegments": [
+        "Did you see something big swimming in the water of the pond?"
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "Perhaps you have seen one of the notorious alligator gars.",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u005",
+      "ordinal": 5,
+      "sourceOrder": 6,
+      "heading": "完整句子 · Perhaps you have seen one of the notorious alligator gars.",
+      "excerpt": "Perhaps you have seen one of the notorious alligator gars.",
+      "translation": "「你看見的可能是惡名昭彰的 alligator gar。」",
+      "type": 4,
+      "typeText": "4 證據限定／語境",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [
+        "p07-hk-times-003"
+      ],
+      "legacySafeRecordIds": [
+        "p07-hk-times-003"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "新聞指香港水域出現 alligator gar。",
+        "這個來源單位有甚麼用": "它把後面的生態威脅連到具體動物，但 “notorious” 是新聞評價。",
+        "為甚麼採用這個主要分類": "魚名有助說明 Operation Gar；誇張形容詞不需保留。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 可寫 “released alligator gars have appeared in local waters”。"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "Perhaps you have seen one of the notorious alligator gars."
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "An alligator gar is a species of non-native fish which is threatening local native fish.",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u006",
+      "ordinal": 6,
+      "sourceOrder": 6,
+      "heading": "完整句子 · An alligator gar is a species of non-native fish which is threatening local native fish.",
+      "excerpt": "An alligator gar is a species of non-native fish which is threatening local native fish.",
+      "translation": "「Alligator gar 是一種正威脅本地原生魚類的外來魚。」",
+      "type": 3,
+      "typeText": "3 Task C 可用事實",
+      "task": "C",
+      "decision": "收入 Task C 證據庫：“a species of non-native fish … threatening local native fish”",
+      "bankEligible": true,
+      "evidenceIds": [
+        "p07-hk-times-004"
+      ],
+      "legacyRecordIds": [
+        "p07-hk-times-004"
+      ],
+      "legacySafeRecordIds": [
+        "p07-hk-times-004"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "這種魚不是香港原生物種，會威脅本地魚類。",
+        "這個來源單位有甚麼用": "它承認 Squeers 對放生破壞生態的憂慮有真實基礎，讓回應信不會否認風險。",
+        "為甚麼採用這個主要分類": "生態風險是投訴的核心，亦解釋醫院義務工作的必要性。",
+        "證據庫結果": "收入 Task C 證據庫：“a species of non-native fish … threatening local native fish” 可寫 “Released non-native alligator gars threaten Hong Kong’s native fish.”"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "An alligator gar is a species of non-native fish which is threatening local native fish."
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "Mr. Neelay Shah from the AFCD explains more.",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u007",
+      "ordinal": 7,
+      "sourceOrder": 6,
+      "heading": "完整句子 · Mr. Neelay Shah from the AFCD explains more.",
+      "excerpt": "Mr. Neelay Shah from the AFCD explains more.",
+      "translation": "（編輯補充）完整句子；請以原卷英文為準。",
+      "type": 4,
+      "typeText": "4 證據限定／語境",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [],
+      "legacySafeRecordIds": [],
+      "analysis": {
+        "這個來源單位在說甚麼": "完整句子按原卷位置獨立保留；本步只處理「Mr. Neelay Shah from the AFCD explains more.」。",
+        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
+        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 4（證據限定／語境）；不得因相鄰單位分類相同而合併。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
+      },
+      "editorial": true,
+      "matchSegments": [
+        "Mr. Neelay Shah from the AFCD explains more."
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "‘Our studies have found that we are seeing fewer local fish in streams, ponds and lakes because the alligator gar is becoming dominant; they eat the local fish.’",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u008",
+      "ordinal": 8,
+      "sourceOrder": 6,
+      "heading": "完整句子 · ‘Our studies have found that we are seeing fewer local fish in streams, ponds and lakes because the alligator gar is becoming dominant; they eat the local fish.’",
+      "excerpt": "‘Our studies have found that we are seeing fewer local fish in streams, ponds and lakes because the alligator gar is becoming dominant; they eat the local fish.’",
+      "translation": "「研究發現，溪流、池塘和湖泊中的本地魚減少，因為 alligator gar 正變得佔優。」；「牠們會吃掉本地魚。」",
+      "type": 3,
+      "typeText": "3 Task C 可用事實",
+      "task": "C",
+      "decision": "收入 Task C 證據庫：“fewer local fish … because the alligator gar is becoming dominant”；“they eat the local fish”",
+      "bankEligible": true,
+      "evidenceIds": [
+        "p07-hk-times-005",
+        "p07-hk-times-006"
+      ],
+      "legacyRecordIds": [
+        "p07-hk-times-005",
+        "p07-hk-times-006"
+      ],
+      "legacySafeRecordIds": [
+        "p07-hk-times-005",
+        "p07-hk-times-006"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "AFCD 研究把本地魚減少與 alligator gar 佔優連起來。；Alligator gar 透過捕食本地魚造成影響。",
+        "這個來源單位有甚麼用": "它提供政府部門研究證據，支持放生會破壞生態的回應背景。；它解釋上一句所說本地魚減少的具體機制。",
+        "為甚麼採用這個主要分類": "這比 Squeers 的一般指控更具體和具權威；刪去會削弱 Operation Gar 的理由。；機制與生態影響同屬一點，合併可準確又節省篇幅。",
+        "證據庫結果": "收入 Task C 證據庫：“fewer local fish … because the alligator gar is becoming dominant”；“they eat the local fish” 可寫 “AFCD studies have linked dominant alligator gars with fewer local fish in Hong Kong waters.”；可寫 “They become dominant and eat native fish, reducing local populations.”"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "‘Our studies have found that we are seeing fewer local fish in streams, ponds and lakes because the alligator gar is becoming dominant; they eat the local fish.’"
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "But how did they get there?",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u009",
+      "ordinal": 9,
+      "sourceOrder": 6,
+      "heading": "完整句子 · But how did they get there?",
+      "excerpt": "But how did they get there?",
+      "translation": "「但牠們為何會出現在那裏？」",
+      "type": 5,
+      "typeText": "5 來源指路／結構",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [
+        "p07-hk-times-007"
+      ],
+      "legacySafeRecordIds": [
+        "p07-hk-times-007"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "記者由後果轉問外來魚進入野外的原因。",
+        "這個來源單位有甚麼用": "它帶出飼主在魚長得太大後把牠們放生。",
+        "為甚麼採用這個主要分類": "問題不提供原因；答案內容來自 Neelay 下一句。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 不保留問答格式，直接寫放生機制。"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "But how did they get there?"
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "‘They’re released by owners after they buy them from pet shops, grow them and then they become too big to keep,’ says Mr. Shah.",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u010",
+      "ordinal": 10,
+      "sourceOrder": 6,
+      "heading": "完整句子 · ‘They’re released by owners after they buy them from pet shops, grow them and then they become too big to keep,’ says Mr. Shah.",
+      "excerpt": "‘They’re released by owners after they buy them from pet shops, grow them and then they become too big to keep,’ says Mr. Shah.",
+      "translation": "「飼主從寵物店買下牠們，養大後因太大而無法繼續飼養，便把牠們放生。」",
+      "type": 3,
+      "typeText": "3 Task C 可用事實",
+      "task": "C",
+      "decision": "收入 Task C 證據庫：“released by owners … become too big to keep”",
+      "bankEligible": true,
+      "evidenceIds": [
+        "p07-hk-times-008"
+      ],
+      "legacyRecordIds": [
+        "p07-hk-times-008"
+      ],
+      "legacySafeRecordIds": [
+        "p07-hk-times-008"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "魚隻被棄養的原因和過程很清楚：購買、長大、難以飼養、放生。",
+        "這個來源單位有甚麼用": "它連接 Squeers 的生態憂慮與醫院提供的替代方案。",
+        "為甚麼採用這個主要分類": "沒有這個機制，信件只列後果而未解釋義務收容和遷移服務針對甚麼問題。",
+        "證據庫結果": "收入 Task C 證據庫：“released by owners … become too big to keep” 可寫 “Some owners release these fish when they grow too large to keep.”"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "‘They’re released by owners after they buy them from pet shops, grow them and then they become too big to keep,’ says Mr. Shah."
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "‘We need to get the message out that releasing exotic pets like these into the wild is not a good idea.",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u011",
+      "ordinal": 11,
+      "sourceOrder": 6,
+      "heading": "完整句子 · ‘We need to get the message out that releasing exotic pets like these into the wild is not a good idea.",
+      "excerpt": "‘We need to get the message out that releasing exotic pets like these into the wild is not a good idea.",
+      "translation": "「我們必須傳達信息：把這類 exotic pets 放到野外並不是好主意。」",
+      "type": 3,
+      "typeText": "3 Task C 可用事實",
+      "task": "C",
+      "decision": "收入 Task C 證據庫：“releasing exotic pets … is not a good idea”",
+      "bankEligible": true,
+      "evidenceIds": [
+        "p07-hk-times-009"
+      ],
+      "legacyRecordIds": [
+        "p07-hk-times-009"
+      ],
+      "legacySafeRecordIds": [
+        "p07-hk-times-009"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "AFCD 明確反對把 exotic pets 放生。",
+        "這個來源單位有甚麼用": "它顯示醫院和 AFCD 並非縱容不負責任飼養，而是共同教育公眾。",
+        "為甚麼採用這個主要分類": "口語 “not a good idea” 可壓縮為正式禁止／勸告結論。",
+        "證據庫結果": "收入 Task C 證據庫：“releasing exotic pets … is not a good idea” 可寫 “Owners must not release unwanted exotic pets into the wild.”"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "‘We need to get the message out that releasing exotic pets like these into the wild is not a good idea."
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "Eight months ago the Kowloon Exotic Pets Hospital started a scheme called Operation Gar.",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u012",
+      "ordinal": 12,
+      "sourceOrder": 6,
+      "heading": "完整句子 · Eight months ago the Kowloon Exotic Pets Hospital started a scheme called Operation Gar.",
+      "excerpt": "Eight months ago the Kowloon Exotic Pets Hospital started a scheme called Operation Gar.",
+      "translation": "「八個月前，醫院展開名為 Operation Gar 的計劃。」",
+      "type": 3,
+      "typeText": "3 Task C 可用事實",
+      "task": "C",
+      "decision": "收入 Task C 證據庫：“started a scheme called Operation Gar”",
+      "bankEligible": true,
+      "evidenceIds": [
+        "p07-hk-times-010"
+      ],
+      "legacyRecordIds": [
+        "p07-hk-times-010"
+      ],
+      "legacySafeRecordIds": [
+        "p07-hk-times-010"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "Operation Gar 是醫院已開始八個月的實際計劃。",
+        "這個來源單位有甚麼用": "它直接反駁醫院只圖利的指控，並確立計劃不是空泛建議。",
+        "為甚麼採用這個主要分類": "計劃名稱和已開始狀態有獨立價值；刪去會難以完整介紹遷移工作。",
+        "證據庫結果": "收入 Task C 證據庫：“started a scheme called Operation Gar” 可寫 “Eight months ago, the hospital launched Operation Gar.”"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "Eight months ago the Kowloon Exotic Pets Hospital started a scheme called Operation Gar."
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "The hospital helps us by volunteering their services to relocate gars to Ocean Park.",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u013",
+      "ordinal": 13,
+      "sourceOrder": 6,
+      "heading": "完整句子 · The hospital helps us by volunteering their services to relocate gars to Ocean Park.",
+      "excerpt": "The hospital helps us by volunteering their services to relocate gars to Ocean Park.",
+      "translation": "「醫院義務提供服務，把 alligator gars 遷往海洋公園。」",
+      "type": 3,
+      "typeText": "3 Task C 可用事實",
+      "task": "C",
+      "decision": "收入 Task C 證據庫：“volunteering their services to relocate gars to Ocean Park”",
+      "bankEligible": true,
+      "evidenceIds": [
+        "p07-hk-times-011"
+      ],
+      "legacyRecordIds": [
+        "p07-hk-times-011"
+      ],
+      "legacySafeRecordIds": [
+        "p07-hk-times-011"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "醫院無償協助 AFCD 把 gars 移離本地水域，送往海洋公園。",
+        "這個來源單位有甚麼用": "它是明確的香港社區義務工作，直接回應金錢動機和生態問題。",
+        "為甚麼採用這個主要分類": "行動、義務性質和目的地都是具體內容，不能只寫 “we help”。",
+        "證據庫結果": "收入 Task C 證據庫：“volunteering their services to relocate gars to Ocean Park” 可寫 “Our staff volunteer to relocate alligator gars to Ocean Park under Operation Gar.”"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "The hospital helps us by volunteering their services to relocate gars to Ocean Park."
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "We are also in the middle of a joint campaign with the hospital that provides free workshops to educate people about the threat to the ecosystem if something is released into the wild.",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u014",
+      "ordinal": 14,
+      "sourceOrder": 6,
+      "heading": "完整句子 · We are also in the middle of a joint campaign with the hospital that provides free workshops to educate people about the threat to the ecosystem if something is released into the wild.",
+      "excerpt": "We are also in the middle of a joint campaign with the hospital that provides free workshops to educate people about the threat to the ecosystem if something is released into the wild.",
+      "translation": "「我們亦正與醫院合辦一項宣傳活動。」；「該活動提供免費工作坊。」；「教育公眾，把動物放到野外會威脅生態系統。」",
+      "type": 3,
+      "typeText": "3 Task C 可用事實",
+      "task": "C",
+      "decision": "收入 Task C 證據庫：“in the middle of a joint campaign with the hospital”；“provides free workshops”；“educate people about the threat to the ecosystem”",
+      "bankEligible": true,
+      "evidenceIds": [
+        "p07-hk-times-012",
+        "p07-hk-times-013",
+        "p07-hk-times-014"
+      ],
+      "legacyRecordIds": [
+        "p07-hk-times-012",
+        "p07-hk-times-013",
+        "p07-hk-times-014"
+      ],
+      "legacySafeRecordIds": [
+        "p07-hk-times-012",
+        "p07-hk-times-013",
+        "p07-hk-times-014"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "AFCD 和醫院的教育合作在當時仍然進行中。；聯合活動向公眾提供不收費的工作坊。；免費工作坊專門講解放生 exotic pets 對生態的威脅。",
+        "這個來源單位有甚麼用": "它確認醫院與政府部門合作，而不是單方面自我宣傳。；“free” 直接反駁醫院只關心金錢的指控，也屬 Kerry 要求的義務工作。；它把義務工作與 Squeers 的生態指控直接接合，顯示醫院正主動防止問題。",
+        "為甚麼採用這個主要分類": "“joint campaign” 要與免費工作坊及教育目的合併，才說清實際工作。；免費性質改變工作證據的力量，不能在壓縮時刪去。；目的應與 joint campaign/free workshops 合併，否則只列活動名稱而未說明作用。",
+        "證據庫結果": "收入 Task C 證據庫：“in the middle of a joint campaign with the hospital”；“provides free workshops”；“educate people about the threat to the ecosystem” 可寫 “We are also working with AFCD on a joint public-education campaign…”；可寫 “The campaign offers free workshops to the public.”；可寫 “…to teach people how releasing exotic pets can damage the ecosystem.”"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "We are also in the middle of a joint campaign with the hospital that provides free workshops to educate people about the threat to the ecosystem if something is released into the wild."
+      ]
+    },
+    {
+      "sourceId": "p07-hk-times",
+      "page": 7,
+      "kind": "sentence",
+      "quote": "Check www.kexoticpets.com.hk or our website for details.’",
+      "targetSelector": "#page-7 > div > section > article:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "targetKind": "text",
+      "id": "p07-hk-times-u015",
+      "ordinal": 15,
+      "sourceOrder": 6,
+      "heading": "完整句子 · Check www.kexoticpets.com.hk or our website for details.’",
+      "excerpt": "Check www.kexoticpets.com.hk or our website for details.’",
+      "translation": "「詳情可查看醫院或 AFCD 網站。」",
+      "type": 6,
+      "typeText": "6 完整來源單位不取材",
+      "task": null,
+      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [
+        "p07-hk-times-015"
+      ],
+      "legacySafeRecordIds": [
+        "p07-hk-times-015"
+      ],
+      "analysis": {
+        "這個來源單位在說甚麼": "新聞把讀者導向外部網站。",
+        "這個來源單位有甚麼用": "它不增加 Operation Gar 或工作坊的內容，只是查詢途徑。",
+        "為甚麼採用這個主要分類": "Task 10 沒有要求提供網址，而且不能假設網址仍適用於回信。",
+        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 省略網址和查詢指示。"
+      },
+      "editorial": false,
+      "matchSegments": [
+        "Check www.kexoticpets.com.hk or our website for details.’"
+      ]
+    },
+    {
       "sourceId": "p10-annual-report",
       "page": 10,
       "kind": "source-heading",
@@ -6351,6 +6374,409 @@
       "editorial": true,
       "matchSegments": []
     }
+  ],
+  "routeSteps": [
+    {
+      "id": "route-task-a-podcast-notes",
+      "action": "review",
+      "task": "A",
+      "page": 3,
+      "sourceId": null,
+      "targetSelector": "#page-3 textarea[data-note=\"3-5\"]",
+      "targetKind": "node",
+      "sourcePage": "Data File · 第 3 頁 · Pet Club podcast 筆記",
+      "heading": "Task A 起點 · 先查看 Pet Club podcast 筆記",
+      "excerpt": "You may want to start by checking your notes from the Pet Club podcast.",
+      "translation": "Kerry 明確建議 Task A 先查看已完成的 Pet Club podcast 筆記；先核對 Email 2 欄的專業素質與技能，再讀其他獸醫護士來源。",
+      "kind": "route-review",
+      "type": 5,
+      "typeText": "5 來源指路／返回",
+      "decision": "不加入證據庫；按 Boss 指示或來源指路完成查核後返回主線。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [],
+      "legacySafeRecordIds": [],
+      "manualRoute": true,
+      "routeFrom": "p1-task-a-podcast-notes-route",
+      "routeTo": "p3-cue-12-like-animals",
+      "analysis": {
+        "這個來源步驟在說甚麼": "Kerry 明確建議 Task A 先查看已完成的 Pet Club podcast 筆記；先核對 Email 2 欄的專業素質與技能，再讀其他獸醫護士來源。",
+        "這個來源步驟有甚麼用": "把來源指示變成可見的下一步，不讓學生自行猜測應到哪裡。",
+        "為甚麼採用這個主要分類": "這是 Type 5 來源路線，不是可直接抄入作文的內容點。",
+        "證據庫結果": "不加入證據庫；完成路線後才繼續逐句判讀。"
+      },
+      "editorial": false,
+      "matchSegments": []
+    },
+    {
+      "id": "route-squeers-money-visit",
+      "action": "visit",
+      "task": "C",
+      "page": 9,
+      "sourceId": "p09-telegraph",
+      "targetSelector": "#page-9 .newspaper-sheet",
+      "targetKind": "node",
+      "sourcePage": "Data File · 第 9 頁 · Orphan Pet Finds Hope",
+      "heading": "查核來源 · 免費 Orphan Programme",
+      "excerpt": "前往同頁的 Hong Kong Telegraph 報道，查核醫院並非只為賺錢。",
+      "translation": "Squeers 指控醫院只關心金錢；先到 Orphan Programme 報道定位免費服務來源，再返回他的來信。",
+      "kind": "route-visit",
+      "type": 5,
+      "typeText": "5 來源指路／返回",
+      "decision": "不加入證據庫；按 Boss 指示或來源指路完成查核後返回主線。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [],
+      "legacySafeRecordIds": [],
+      "manualRoute": true,
+      "routeFrom": "p09-squeers-letter-u006",
+      "routeTo": "p09-telegraph-u001",
+      "analysis": {
+        "這個來源步驟在說甚麼": "Squeers 指控醫院只關心金錢；先到 Orphan Programme 報道定位免費服務來源，再返回他的來信。",
+        "這個來源步驟有甚麼用": "把來源指示變成可見的下一步，不讓學生自行猜測應到哪裡。",
+        "為甚麼採用這個主要分類": "這是 Type 5 來源路線，不是可直接抄入作文的內容點。",
+        "證據庫結果": "不加入證據庫；完成路線後才繼續逐句判讀。"
+      },
+      "editorial": false,
+      "matchSegments": []
+    },
+    {
+      "id": "route-squeers-money-return",
+      "action": "return",
+      "task": "C",
+      "page": 9,
+      "sourceId": "p09-squeers-letter",
+      "targetSelector": "#page-9 .letter-sheet",
+      "targetKind": "node",
+      "sourcePage": "Data File · 第 9 頁 · Letter in the Kowloon Herald",
+      "heading": "返回主線 · Squeers 的來信",
+      "excerpt": "返回 Squeers 的來信，繼續讀下一項指控。",
+      "translation": "已定位免費服務來源；現在回到 Squeers 的原句位置，繼續按來信次序閱讀。",
+      "kind": "route-return",
+      "type": 5,
+      "typeText": "5 來源指路／返回",
+      "decision": "不加入證據庫；按 Boss 指示或來源指路完成查核後返回主線。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [],
+      "legacySafeRecordIds": [],
+      "manualRoute": true,
+      "routeFrom": "route-squeers-money-visit",
+      "routeTo": "p09-squeers-letter-u007",
+      "analysis": {
+        "這個來源步驟在說甚麼": "已定位免費服務來源；現在回到 Squeers 的原句位置，繼續按來信次序閱讀。",
+        "這個來源步驟有甚麼用": "返回原來閱讀位置，保留來源內的句子次序。",
+        "為甚麼採用這個主要分類": "這是 Type 5 來源路線，不是可直接抄入作文的內容點。",
+        "證據庫結果": "不加入證據庫；完成路線後才繼續逐句判讀。"
+      },
+      "editorial": false,
+      "matchSegments": []
+    },
+    {
+      "id": "route-squeers-gar-visit",
+      "action": "visit",
+      "task": "C",
+      "page": 7,
+      "sourceId": "p07-hk-times",
+      "targetSelector": "#page-7 .newspaper-sheet",
+      "targetKind": "node",
+      "sourcePage": "Data File · 第 7 頁 · Foreign fish fall foul of the law",
+      "heading": "跟明示來源 · Hong Kong Times alligator gar 報道",
+      "excerpt": "Just look at the recent Hong Kong Times story about the alligator gars.",
+      "translation": "Squeers 明確叫讀者查看 Hong Kong Times 的 alligator gar 報道；下一步定位該報道，再返回原來來信。",
+      "kind": "route-visit",
+      "type": 5,
+      "typeText": "5 來源指路／返回",
+      "decision": "不加入證據庫；按 Boss 指示或來源指路完成查核後返回主線。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [],
+      "legacySafeRecordIds": [],
+      "manualRoute": true,
+      "routeFrom": "p09-squeers-letter-u011",
+      "routeTo": "p07-hk-times-u001",
+      "analysis": {
+        "這個來源步驟在說甚麼": "Squeers 明確叫讀者查看 Hong Kong Times 的 alligator gar 報道；下一步定位該報道，再返回原來來信。",
+        "這個來源步驟有甚麼用": "把來源指示變成可見的下一步，不讓學生自行猜測應到哪裡。",
+        "為甚麼採用這個主要分類": "這是 Type 5 來源路線，不是可直接抄入作文的內容點。",
+        "證據庫結果": "不加入證據庫；完成路線後才繼續逐句判讀。"
+      },
+      "editorial": false,
+      "matchSegments": []
+    },
+    {
+      "id": "route-squeers-gar-return",
+      "action": "return",
+      "task": "C",
+      "page": 9,
+      "sourceId": "p09-squeers-letter",
+      "targetSelector": "#page-9 .letter-sheet",
+      "targetKind": "node",
+      "sourcePage": "Data File · 第 9 頁 · Letter in the Kowloon Herald",
+      "heading": "返回主線 · Squeers 的來信",
+      "excerpt": "返回來信，繼續讀疾病與公眾安全指控。",
+      "translation": "已定位 alligator gar 報道；現在回到 Squeers 的下一句，保持來信原有次序。",
+      "kind": "route-return",
+      "type": 5,
+      "typeText": "5 來源指路／返回",
+      "decision": "不加入證據庫；按 Boss 指示或來源指路完成查核後返回主線。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [],
+      "legacySafeRecordIds": [],
+      "manualRoute": true,
+      "routeFrom": "route-squeers-gar-visit",
+      "routeTo": "p09-squeers-letter-u012",
+      "analysis": {
+        "這個來源步驟在說甚麼": "已定位 alligator gar 報道；現在回到 Squeers 的下一句，保持來信原有次序。",
+        "這個來源步驟有甚麼用": "返回原來閱讀位置，保留來源內的句子次序。",
+        "為甚麼採用這個主要分類": "這是 Type 5 來源路線，不是可直接抄入作文的內容點。",
+        "證據庫結果": "不加入證據庫；完成路線後才繼續逐句判讀。"
+      },
+      "editorial": false,
+      "matchSegments": []
+    },
+    {
+      "id": "route-squeers-disease-visit",
+      "action": "visit",
+      "task": "C",
+      "page": 11,
+      "sourceId": "p11-neelay-email",
+      "targetSelector": "#page-11 .email-window",
+      "targetKind": "node",
+      "sourcePage": "Data File · 第 11 頁 · Email from Neelay Shah to Kerry Lam",
+      "heading": "查核較後來源 · AFCD 疾病風險界線",
+      "excerpt": "前往 Neelay Shah 的電郵，查核疾病率低的條件。",
+      "translation": "Squeers 提出疾病與公眾安全指控；Neelay 的較後電郵提供有條件的權威資料，先定位來源再返回。",
+      "kind": "route-visit",
+      "type": 5,
+      "typeText": "5 來源指路／返回",
+      "decision": "不加入證據庫；按 Boss 指示或來源指路完成查核後返回主線。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [],
+      "legacySafeRecordIds": [],
+      "manualRoute": true,
+      "routeFrom": "p09-squeers-letter-u012",
+      "routeTo": "p11-neelay-email-u001",
+      "analysis": {
+        "這個來源步驟在說甚麼": "Squeers 提出疾病與公眾安全指控；Neelay 的較後電郵提供有條件的權威資料，先定位來源再返回。",
+        "這個來源步驟有甚麼用": "把來源指示變成可見的下一步，不讓學生自行猜測應到哪裡。",
+        "為甚麼採用這個主要分類": "這是 Type 5 來源路線，不是可直接抄入作文的內容點。",
+        "證據庫結果": "不加入證據庫；完成路線後才繼續逐句判讀。"
+      },
+      "editorial": false,
+      "matchSegments": []
+    },
+    {
+      "id": "route-squeers-disease-return",
+      "action": "return",
+      "task": "C",
+      "page": 9,
+      "sourceId": "p09-squeers-letter",
+      "targetSelector": "#page-9 .letter-sheet",
+      "targetKind": "node",
+      "sourcePage": "Data File · 第 9 頁 · Letter in the Kowloon Herald",
+      "heading": "返回主線 · 完成 Squeers 的來信",
+      "excerpt": "返回來信，讀完結語與署名。",
+      "translation": "已定位疾病反駁來源；回到 Squeers 的來信完成餘下來源單位。",
+      "kind": "route-return",
+      "type": 5,
+      "typeText": "5 來源指路／返回",
+      "decision": "不加入證據庫；按 Boss 指示或來源指路完成查核後返回主線。",
+      "bankEligible": false,
+      "evidenceIds": [],
+      "legacyRecordIds": [],
+      "legacySafeRecordIds": [],
+      "manualRoute": true,
+      "routeFrom": "route-squeers-disease-visit",
+      "routeTo": "p09-squeers-letter-u013",
+      "analysis": {
+        "這個來源步驟在說甚麼": "已定位疾病反駁來源；回到 Squeers 的來信完成餘下來源單位。",
+        "這個來源步驟有甚麼用": "返回原來閱讀位置，保留來源內的句子次序。",
+        "為甚麼採用這個主要分類": "這是 Type 5 來源路線，不是可直接抄入作文的內容點。",
+        "證據庫結果": "不加入證據庫；完成路線後才繼續逐句判讀。"
+      },
+      "editorial": false,
+      "matchSegments": []
+    }
+  ],
+  "sequence": [
+    "route-task-a-podcast-notes",
+    "p05-course-ad-u001",
+    "p05-course-ad-u002",
+    "p05-course-ad-u003",
+    "p05-course-ad-u004",
+    "p05-course-ad-u005",
+    "p05-course-ad-u006",
+    "p05-course-ad-u007",
+    "p05-course-ad-u008",
+    "p05-course-ad-u009",
+    "p05-course-ad-u010",
+    "p05-course-ad-u011",
+    "p05-course-ad-u012",
+    "p05-course-ad-u013",
+    "p06-student-podcast-u001",
+    "p06-student-podcast-u002",
+    "p06-student-podcast-u003",
+    "p06-student-podcast-u004",
+    "p06-student-podcast-u005",
+    "p06-student-podcast-u006",
+    "p06-student-podcast-u007",
+    "p06-student-podcast-u008",
+    "p06-student-podcast-u009",
+    "p06-student-podcast-u010",
+    "p06-student-podcast-u011",
+    "p06-student-podcast-u012",
+    "p06-student-podcast-u013",
+    "p06-student-podcast-u014",
+    "p06-student-podcast-u015",
+    "p06-student-podcast-u016",
+    "p06-student-podcast-u017",
+    "p06-student-podcast-u018",
+    "p06-student-podcast-u019",
+    "p06-student-podcast-u020",
+    "p06-student-podcast-u021",
+    "p06-student-podcast-u022",
+    "p06-student-podcast-u023",
+    "p06-student-podcast-u024",
+    "p06-student-podcast-u025",
+    "p06-student-podcast-u026",
+    "p06-student-podcast-u027",
+    "p06-student-podcast-u028",
+    "p06-student-podcast-u029",
+    "p06-student-podcast-u030",
+    "p06-student-podcast-u031",
+    "p06-student-podcast-u032",
+    "p06-student-podcast-u033",
+    "p07-virtual-jungle-u001",
+    "p07-virtual-jungle-u002",
+    "p07-virtual-jungle-u003",
+    "p07-virtual-jungle-u004",
+    "p07-virtual-jungle-u005",
+    "p07-virtual-jungle-u006",
+    "p07-virtual-jungle-u007",
+    "p07-virtual-jungle-u008",
+    "p07-virtual-jungle-u009",
+    "p07-virtual-jungle-u010",
+    "p04-online-today-u001",
+    "p04-online-today-u002",
+    "p04-online-today-u003",
+    "p04-online-today-u004",
+    "p04-online-today-u005",
+    "p04-online-today-u006",
+    "p05-gamer-u001",
+    "p05-gamer-u002",
+    "p05-gamer-u003",
+    "p05-gamer-u004",
+    "p05-gamer-u005",
+    "p05-gamer-u006",
+    "p05-gamer-u007",
+    "p05-gamer-u008",
+    "p05-gamer-u009",
+    "p05-gamer-u010",
+    "p05-gamer-u011",
+    "p05-gamer-u012",
+    "p05-gamer-u013",
+    "p08-elderly-news-u001",
+    "p08-elderly-news-u002",
+    "p08-elderly-news-u003",
+    "p08-elderly-news-u004",
+    "p08-elderly-news-u005",
+    "p08-elderly-news-u006",
+    "p08-elderly-news-u007",
+    "p08-elderly-news-u008",
+    "p08-elderly-news-u009",
+    "p08-elderly-news-u010",
+    "p08-elderly-news-u011",
+    "p08-elderly-news-u012",
+    "p08-elderly-news-u013",
+    "p08-elderly-news-u014",
+    "p08-elderly-news-u015",
+    "p08-elderly-news-u016",
+    "p08-elderly-news-u017",
+    "p08-elderly-news-u018",
+    "p08-elderly-news-u019",
+    "p08-elderly-news-u020",
+    "p08-elderly-news-u021",
+    "p08-elderly-news-u022",
+    "p08-elderly-news-u023",
+    "p08-elderly-news-u024",
+    "p09-squeers-letter-u001",
+    "p09-squeers-letter-u002",
+    "p09-squeers-letter-u003",
+    "p09-squeers-letter-u004",
+    "p09-squeers-letter-u005",
+    "p09-squeers-letter-u006",
+    "route-squeers-money-visit",
+    "route-squeers-money-return",
+    "p09-squeers-letter-u007",
+    "p09-squeers-letter-u008",
+    "p09-squeers-letter-u009",
+    "p09-squeers-letter-u010",
+    "p09-squeers-letter-u011",
+    "route-squeers-gar-visit",
+    "route-squeers-gar-return",
+    "p09-squeers-letter-u012",
+    "route-squeers-disease-visit",
+    "route-squeers-disease-return",
+    "p09-squeers-letter-u013",
+    "p09-squeers-letter-u014",
+    "p09-squeers-letter-u015",
+    "p09-telegraph-u001",
+    "p09-telegraph-u002",
+    "p09-telegraph-u003",
+    "p09-telegraph-u004",
+    "p09-telegraph-u005",
+    "p09-telegraph-u006",
+    "p09-telegraph-u007",
+    "p09-telegraph-u008",
+    "p09-telegraph-u009",
+    "p07-hk-times-u001",
+    "p07-hk-times-u002",
+    "p07-hk-times-u003",
+    "p07-hk-times-u004",
+    "p07-hk-times-u005",
+    "p07-hk-times-u006",
+    "p07-hk-times-u007",
+    "p07-hk-times-u008",
+    "p07-hk-times-u009",
+    "p07-hk-times-u010",
+    "p07-hk-times-u011",
+    "p07-hk-times-u012",
+    "p07-hk-times-u013",
+    "p07-hk-times-u014",
+    "p07-hk-times-u015",
+    "p10-annual-report-u001",
+    "p10-annual-report-u002",
+    "p10-annual-report-u003",
+    "p10-annual-report-u004",
+    "p10-annual-report-u005",
+    "p10-annual-report-u006",
+    "p10-annual-report-u007",
+    "p10-annual-report-u008",
+    "p10-annual-report-u009",
+    "p10-annual-report-u010",
+    "p10-annual-report-u011",
+    "p11-neelay-email-u001",
+    "p11-neelay-email-u002",
+    "p11-neelay-email-u003",
+    "p11-neelay-email-u004",
+    "p11-neelay-email-u005",
+    "p11-neelay-email-u006",
+    "p11-neelay-email-u007",
+    "p11-neelay-email-u008",
+    "p11-neelay-email-u009",
+    "p11-neelay-email-u010",
+    "p11-neelay-email-u011",
+    "p11-neelay-email-u012",
+    "p11-neelay-email-u013",
+    "p11-neelay-email-u014",
+    "p11-neelay-email-u015",
+    "p11-neelay-email-u016",
+    "p11-neelay-email-u017",
+    "p11-neelay-email-u018",
+    "p11-neelay-email-u019"
   ],
   "evidence": [
     {

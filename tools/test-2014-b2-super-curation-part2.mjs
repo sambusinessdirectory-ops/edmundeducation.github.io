@@ -68,7 +68,7 @@ for (const premature of ['Operation Gar', 'Orphan Programme', '26%', 'six-month 
   assert.doesNotMatch(read('paper3/2014-b2/super-curation-stage2-data.js'), new RegExp(premature, 'i'), `Stage 2 must not reveal later evidence: ${premature}`);
 }
 
-assert.match(controller, /const SCHEMA = 6/);
+assert.match(controller, /const SCHEMA = 7/);
 assert.match(controller, /LEGACY_VERSION = '2014-b2-super-curation-stage1-v3'/);
 assert.match(controller, /migrateLegacy/);
 assert.match(controller, /migrateStage2V1/);
@@ -85,7 +85,7 @@ assert.match(controller, /setStage/);
 assert.match(controller, /自由瀏覽本階段/);
 assert.doesNotMatch(controller, /maxUnlocked|option\.disabled\s*=|index\s*<=\s*maxUnlocked/, 'all Stage 2 steps must remain freely selectable');
 assert.match(loader, /super-curation-stage2-data\.js\?v=20261118-part2-v3/);
-assert.match(loader, /super-curation-v2\.js\?v=20261130-stage4-atomic-v82/);
+assert.match(loader, /super-curation-v2\.js\?v=20261130-stage4-boss-route-v82/);
 assert.match(css, /exact task-bearing phrase/);
 assert.match(css, /curation-category-choices/);
 assert.match(css, /curation-subheading-excluded/);

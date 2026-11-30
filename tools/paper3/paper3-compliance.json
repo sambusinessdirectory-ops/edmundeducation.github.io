@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2012-b2-continuous-stage5-cumulative-projection-v1",
-  "scope": "2012 B2 cumulative Stage 1–4 visual projection with honest saved completion, plus a continuous Stage 5 reader that keeps all Data File pages above the native writing pages and model workspaces",
+  "release": "2014-b2-stage4-v3-boss-route-v8.2",
+  "scope": "2014 DSE Paper 3 B2 complete five-stage release with a 175-step Boss-directed Stage 4 journey (168 reviewed native units plus seven explicit routes) and retained 174-record evidence layer; the concurrent 2020 B2 permanent Stage 3 review, 2022 B2 V4 review-candidate and 2012/2016 governed evidence remain retained in this ledger",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -558,13 +558,13 @@
     "node tools/test-2014-b2-super-curation-part3.mjs",
     "node tools/test-2014-b2-super-curation-part2-browser.cjs",
     "node tools/test-2014-b2-super-curation-part3-browser.cjs",
-    "CURATION_ORIGIN=http://127.0.0.1:8816 node paper3-2014-stage4.test.cjs",
-    "CURATION_ORIGIN=http://127.0.0.1:8816 node tools/paper3/audit-2014-b2-stage4-dom.cjs",
-    "node paper3-2014-stage5.test.cjs",
+    "CURATION_ORIGIN=http://127.0.0.1:8817 node paper3-2014-stage4.test.cjs",
+    "CURATION_ORIGIN=http://127.0.0.1:8817 node tools/paper3/audit-2014-b2-stage4-dom.cjs",
+    "CURATION_ORIGIN=http://127.0.0.1:8817 node paper3-2014-stage5.test.cjs",
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2014 Stage 4 listed files>"
   ],
   "result": "verified-production-candidate",
-  "revision": "paper3-2020-b2-stage3-permanent-review-v1",
+  "revision": "paper3-2014-b2-stage4-boss-route-v8.2-v2",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -762,7 +762,7 @@
       "id": "P3-2014-P1-INDEX",
       "path": "paper3/2014-b2/index.html",
       "status": "verified",
-      "sha256": "9b25cb8fbc15702028ca8fd1d5a7838baf69a4729661d2697cc1bbbca1209ca8",
+      "sha256": "a9862e9b9f74e35e75cde4738ab666a470c0688bbda36ebde023fa473be0f34a",
       "requirementIds": [
         "V7-GOV-01",
         "V7-BOOT-01",
@@ -772,10 +772,10 @@
         "Golden Manual v8.2 pages 180–183: V8-SRC-01 complete inventory and deterministic release loading"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 controller lines 168–239: current source order is independent of legacy migration order"
+        "2025 Stage 4 controller lines 168–239: current source sequence is independent of legacy migration order"
       ],
       "verification": [
-        "Native 2014 pages remain authoritative and the atomic Stage 4 loader cache key mounts the reviewed dataset"
+        "Native 2014 pages remain authoritative and the Boss-route Stage 4 cache key mounts the reviewed dataset"
       ]
     },
     {
@@ -903,7 +903,7 @@
       "id": "P3-2014-P4-LOADER",
       "path": "paper3/2014-b2/super-curation.js",
       "status": "verified",
-      "sha256": "0f49dd87e4d64700a66a5c79a2024ab52630f934653fe46cc5542e9b6de37d88",
+      "sha256": "adc017ee6a1d20e4159402802bb20f0e28361ab07ec313cb0a4b5f6bd50f4492",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-REMOUNT-01",
@@ -914,17 +914,17 @@
         "Golden Manual v8.2 pages 180–183: V8-SRC-01 release blocker and save-migration requirements"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 controller lines 185–238: legacy order is migration-only; current order is page/source order"
+        "2025 Stage 4 controller lines 185–238: legacy order is migration-only and the released route is explicit stable data"
       ],
       "verification": [
-        "Atomic Stage 4 data and schema-6 controller load once with a release-specific cache key before learner interaction"
+        "Boss-directed Stage 4 data and schema-7 controller load once with a release-specific cache key before learner interaction"
       ]
     },
     {
       "id": "P3-2014-P4-CONTROLLER",
       "path": "paper3/2014-b2/super-curation-v2.js",
       "status": "verified",
-      "sha256": "4e1f5ea0c7d1afb7825549f98939bc53ce918a0939834dbc9dbfa250a3d77c56",
+      "sha256": "cbb55b45b6deebfda4bf1dff4ad0e75818e5d91441b878a849ffad4bb3650166",
       "requirementIds": [
         "V7-NAV-02",
         "V7-STATE-01",
@@ -933,13 +933,13 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 pages 180–183: V8-SRC-01/02/03 one unit per step, printed order, visible Next walk, routes and non-false migration"
+        "Golden Manual v8.2 pages 180–183: V8-SRC-01/02/03 one unit per step, source-pointer routing, visible Next walk, routes and non-false migration"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 controller lines 185–239: printed current order with immediate source visit/return and legacy migration isolation"
+        "2025 Stage 4 controller lines 185–239: stable current sequence with immediate source visit/return and legacy migration isolation"
       ],
       "verification": [
-        "Schema 6 presents 168 reviewed source units, maps every legacy evidence ID, preserves Stage 5 links, and never falsely completes newly separated units"
+        "Schema 7 presents a 175-step Boss-directed journey with 168 reviewed native units and seven routes, maps every evidence ID, preserves Stage 5 links, and never falsely completes new route steps"
       ]
     },
     {
@@ -966,7 +966,7 @@
       "id": "P3-2014-P4-DATA",
       "path": "paper3/2014-b2/super-curation-stage4-data.js",
       "status": "verified",
-      "sha256": "0ecd222f717844ff3f9c4bd863570c6398ba28c5d637fb7f322372123e8f7544",
+      "sha256": "7166afa778671905d9ca674456d1f0072808654e803b7272ff28e8ef09efd761",
       "requirementIds": [
         "V7-SRC-01",
         "V7-CLASS-01",
@@ -977,10 +977,10 @@
         "Golden Manual v8.2 pages 180–183: V8-SRC-01 complete independent inventory, V8-SRC-02 atomic boundaries, V8-SRC-03 coverage and separation assertions"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 controller lines 168–239: inventory-derived source order and migration-only legacy order"
+        "2025 Stage 4 controller lines 168–239: inventory-derived stable sequence and migration-only legacy order"
       ],
       "verification": [
-        "Eleven sources contain 168 unique reviewed learner units; all 174 Fact Line evidence records map to a containing unit and retain 79 bank facts"
+        "Kerry's Boss directions define the A/B/C starts; eleven native sources retain 168 unique reviewed units, seven explicit routes create 175 steps, and all 174 Fact Line evidence records retain 79 bank facts"
       ]
     },
     {
@@ -1008,7 +1008,7 @@
       "id": "P3-2014-P4-BROWSER-TEST",
       "path": "paper3-2014-stage4.test.cjs",
       "status": "verified",
-      "sha256": "f625b0f6c1f1d763b814e00998f5312781e5d5a306174aa14035bca926316f98",
+      "sha256": "a49f53c8387327ce598c41062ecc83111a66b77897f1e28597621f5425dd6e9f",
       "requirementIds": [
         "V7-TEST-01",
         "V7-STATE-01",
@@ -1022,7 +1022,7 @@
         "2025 Stage 4 source-order, visit/return and deterministic state behaviors at controller lines 185–239"
       ],
       "verification": [
-        "Chromium verifies 168 unique steps, 164 exact DOM marks, four scan-only units, 174 mappings, 79 bank facts, safe schema-5 migration, rewind, routes and responsive states"
+        "Chromium verifies 168 unique native units plus seven route steps, the Pet Club/Virtual Jungle/Squeers task starts, 164 exact DOM marks, 174 mappings, 79 bank facts, safe schema-6 migration, route pairs, rewind and responsive states"
       ]
     },
     {

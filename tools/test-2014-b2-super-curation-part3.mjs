@@ -66,7 +66,7 @@ assert.doesNotMatch(controller, /setInterval\s*\(/, 'the podcast controller must
 assert.doesNotMatch(controller, /maxUnlocked|option\.disabled\s*=/, 'all Stage 3 steps must remain freely browsable');
 assert.match(loader, /dse-listening-2014-transcript\.js\?v=20261118-part3-v1/);
 assert.match(loader, /super-curation-stage3-data\.js\?v=20261122-transcript-v3/);
-assert.match(loader, /super-curation-v2\.js\?v=20261130-stage4-atomic-v82/);
+assert.match(loader, /super-curation-v2\.js\?v=20261130-stage4-boss-route-v82/);
 assert.match(css, /curation-podcast-player/);
 assert.match(css, /curation-podcast-transcript/);
 assert.match(css, /curation-podcast-source-phrase\.is-current\[data-task="listening"\]::after/);
