@@ -24,8 +24,9 @@ const canonical = value => String(value)
   .replace(/\s+/g, ' ');
 (async () => {
   assert.equal(data.inventory.length, 11);
-  assert.equal(data.records.length, 174);
-  assert.deepEqual(JSON.parse(JSON.stringify(data.counts.types)), {1:17, 2:22, 3:47, 4:51, 5:12, 6:25});
+  assert.equal(data.records.length, 168);
+  assert.equal(data.evidence.length, 174);
+  assert.equal(Object.keys(data.recordMappings).length, 174);
   const browser = await chromium.launch({headless:true});
   const page = await browser.newPage({viewport:{width:1600, height:1000}});
   const pageErrors = [];
@@ -76,7 +77,8 @@ const canonical = value => String(value)
       version:data.version,
       sourceHash:data.sourceHash,
       sources:data.inventory.length,
-      records:data.records.length,
+      units:data.records.length,
+      evidenceRecords:data.evidence.length,
       textRecords:data.records.filter(record => record.targetKind === 'text').length,
       visualRecords:data.records.filter(record => record.targetKind === 'visual').length,
       textRecordsWithAtLeastOneNativeMatch:data.records.filter(record => record.targetKind === 'text').length - misses.length,
