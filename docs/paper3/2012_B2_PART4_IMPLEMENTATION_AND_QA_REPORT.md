@@ -1,7 +1,7 @@
 # 2012 DSE Paper 3 B2 — Part 4 implementation and QA report
 
 Status: implemented and browser-verified; Boss-Letter/Podcast sequence verified on 2026-11-30
-Scope: Stage 4 / Data File / 逐句取證. The independently implemented Stage 5 was regression-tested but not changed by this reorder.
+Scope: Stage 4 / Data File / 逐句取證, including the cumulative Stage 1–3 projection contract and the Stage 5 continuous-reader handoff.
 
 ## Implemented teaching flow
 
@@ -144,7 +144,7 @@ The Stage 4 production journey passed in headless Chromium at 2520×1512 with re
 - Duplicate bank and reached-evidence IDs: **0**.
 - Browser console/page errors: **0**.
 - Bank totals: A 10, B 10, C 15.
-- Cumulative restoration: all Stage 1 marks, all 14 Stage 2 stamps and every reached Stage 3 generated note remained visible after a real Stage 3→4 transition.
+- Cumulative restoration: all Stage 1 marks, all 14 Stage 2 stamps, every Stage 3 generated note and every Stage 3 transcript mark are visible on fresh direct Stage 4 entry. This projection does not add heard cues or completed IDs to Stage 3 saved state.
 - Rapid full forward projection: **493 ms**; rapid full reverse projection: **240 ms** on the login-persistent port 8766 after the final synchronized run.
 
 The independently implemented Stage 5 regression also passed all 147 steps after the reorder. The existing pro-bono source/evidence ID and every other prior ID remain stable; sequence version 9 restores prior state by stable ID rather than trusting an old numeric position, while the new lawyer-identity unit remains honestly incomplete until visited.
@@ -178,4 +178,4 @@ Parts 1–3 were separately re-run after Stage 4 integration; results are record
 
 ## Stage 5 relationship
 
-Stage 5 remains a separate 147-step implementation. The Stage 4 reorder does not change its model data, drafting flow, source-visit IDs or saved state. Its full forward/reverse regression suite passed after this change.
+Stage 5 remains an independent 147-step teaching controller but no longer becomes a separate visual subpage. All nine Data File pages remain visible above the six native QAB pages; the three model/drafting workspaces are mounted within pages 10, 12 and 14, below Data File page 9. Its model data, drafting flow, source-visit IDs and saved state remain unchanged, and its full forward/reverse regression suite passed.

@@ -646,7 +646,7 @@
   function loadStageThreeController() {
     if (document.querySelector('[data-curation-stage="3-controller"]')) return;
     const controller = document.createElement('script');
-    controller.src = 'super-curation-stage3.js?v=2012b2p3v16';
+    controller.src = 'super-curation-stage3.js?v=2012b2p3v17';
     controller.dataset.curationStage = '3-controller';
     document.head.append(controller);
   }
