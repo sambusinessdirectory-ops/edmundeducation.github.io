@@ -1550,9 +1550,12 @@
       button.disabled = false;
       button.toggleAttribute('aria-current', active);
       $('.curation-stage-dot', button).textContent = done ? '✓' : String(index + 1);
-      $('.curation-stage-count', button).textContent = index === 0
-        ? `${state.completed.length}/${steps.length}`
-        : (index === 1 ? `${state.categoryCompleted.length}/${categories.length}` : (index === 2 ? `${state.podcastCompleted.length}/${podcastSteps.length}` : (index === 3 ? `${state.dataCompleted.length}/${dataSteps.length}` : (state.writingState?.writingStageComplete ? '完成' : '可選擇'))));
+      const completedCount = [state.completed.length, state.categoryCompleted.length, state.podcastCompleted.length, state.dataCompleted.length][index];
+      const stageLength = [steps.length, categories.length, podcastSteps.length, dataSteps.length][index];
+      const currentPosition = [state.position, state.categoryPosition, state.podcastPosition, state.dataPosition][index];
+      $('.curation-stage-count', button).textContent = index < 4
+        ? `${active ? currentPosition + 1 : completedCount}/${stageLength}`
+        : (state.writingState?.writingStageComplete ? '完成' : '可選擇');
     }
     $('.curation-stage-fill', stage).style.width = `${activeStageIndex * 20}%`;
     persist();

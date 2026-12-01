@@ -295,13 +295,13 @@
     },
     {
       "path": "paper3/2013-b2/index.html",
-      "sha256": "f90eb0a2c6ce26847a14eb17d7557e93082314af37b38db4d924196f94d3fc68",
+      "sha256": "a689421c9d0e735df7386e4697f26eacbdb83f4d54e067dd53e6a04df27096de",
       "requirements": [
         "V7-GOV-01",
         "V7-STATE-01",
         "V7-TEST-01"
       ],
-      "evidence": "Loads the reversible evidence-bank projection fix under controller cache version 20261201c while retaining the approved data, sequence and free access to all five stages.",
+      "evidence": "Loads the active-stage current-position rail correction under controller cache version 20261201d while retaining approved data, sequence and free access to all five stages.",
       "status": "verified"
     },
     {
@@ -328,7 +328,7 @@
     },
     {
       "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "a086c48503c6dd89393b83d39a10da8d7401ca114a69e2806d0c15c12ab6657f",
+      "sha256": "daa04fe85fe85b08ae80ea882bc17b67faef67cb8bcdfc9144e962053057c661",
       "requirements": [
         "V7-NOTE-02",
         "V7-STATE-01",
@@ -338,7 +338,7 @@
         "V7-A11Y-01",
         "V8-SRC-03"
       ],
-      "evidence": "Composes the 209-position Stage 4 journey, preserves durable completed evidence separately, and projects only evidence valid at or before the selected step during backward navigation.",
+      "evidence": "Shows the active Stage 1–4 current position on the rail while preserving inactive-stage completion totals, durable progress and reversible evidence projection.",
       "status": "verified"
     },
     {
@@ -367,26 +367,26 @@
     },
     {
       "path": "tools/paper3/check-2013-b2-stage4.mjs",
-      "sha256": "2e3dc0862915a16ea6c99522dbe60acbe3276e5afe842baab050a8e31d5625e7",
+      "sha256": "13e30a6519857643c35fb1a684e3b772fb0a666cde1f2d6ceb139ebffa37e869",
       "requirements": [
         "V7-NOTE-02",
         "V7-STATE-02",
         "V7-TEST-01",
         "V7-TEST-02"
       ],
-      "evidence": "Runs all 209 journey positions forward and reverse, rejects future evidence-bank entries at every boundary, and proves Step 1 shows an empty visible bank without deleting 62 saved entries.",
+      "evidence": "Runs all 209 journey positions forward and reverse, asserts the active rail’s exact current position at every boundary, and retains the reversible evidence-bank checks.",
       "status": "verified"
     },
     {
       "path": "tools/paper3/check-2013-b2-stage5-v2.mjs",
-      "sha256": "f33a86cb494e4fbd5d0e0f540e7d5431d5bed6798bd37fea97b2f81b61e566c2",
+      "sha256": "80983d4214aa4936de869f94083cfb84bb5f05b2f6453dd8ff5c60aa5aef43d0",
       "requirements": [
         "V7-STATE-01",
         "V7-STATE-02",
         "V7-TEST-01",
         "V7-TEST-02"
       ],
-      "evidence": "Verifies fresh Stage 5 handoff at 1/207, exact legacy 52-prefix migration, genuine-progress preservation, quota fallback, reload and new-tab restoration.",
+      "evidence": "Verifies current-position counts on each active prerequisite stage, fresh Stage 5 handoff at 1/207, exact legacy migration and genuine-progress preservation.",
       "status": "verified"
     },
     {
@@ -528,12 +528,12 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "2742a359233f5ca05fcafc5edebac0bfa5b3ec517bc154bc7c346be8292c43bd",
+      "sha256": "1b25f3ff19f9bbf9e678c5feb1c05f03e6f0409f949d378d4c6ad543809106f1",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
       ],
-      "evidence": "Records the Stage 4 reversible evidence-bank projection correction, cache release and complete cross-stage verification.",
+      "evidence": "Records the active-stage current-position rail correction, cache release and complete cross-stage verification.",
       "status": "verified"
     }
   ],
@@ -2380,9 +2380,9 @@
         "2025 Stage 4 native reader remains the source surface beneath the independent dock and evidence bank"
       ],
       "verification": [
-        "Cache bundle 20261201c loads the reversible evidence-bank controller while retaining the approved data, sequence and existing Stage 5 controller"
+        "Cache bundle 20261201d loads the active-position rail controller while retaining the approved data, sequence and existing Stage 5 controller"
       ],
-      "sha256": "f90eb0a2c6ce26847a14eb17d7557e93082314af37b38db4d924196f94d3fc68"
+      "sha256": "a689421c9d0e735df7386e4697f26eacbdb83f4d54e067dd53e6a04df27096de"
     },
     {
       "id": "P3-2013-P4-CORE-DATA",
@@ -2443,12 +2443,12 @@
         "Golden Manual v8.2 cumulative paper, reversible annotation and evidence-bank projection, state migration, prerequisite route and accessibility contracts"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 dock/source/bank interaction and preserved prior-stage teaching ink"
+        "2025 rail displays the active chapter position independently from durable completion, alongside the dock/source/bank interaction"
       ],
       "verification": [
-        "All 209 journey positions pass forward/reverse with no future bank entry visible; Step 1 shows zero visible entries after full completion while all 62 saved evidence IDs persist; historian-to-Podcast-to-Task-B order and the Stage 5 1/207 handoff remain unchanged"
+        "All 209 journey positions assert the exact active rail position forward and reverse; Step 1 reads 1/207 while saved completions remain in the dock and future bank entries stay hidden; Stage 5 handoff remains 1/207"
       ],
-      "sha256": "a086c48503c6dd89393b83d39a10da8d7401ca114a69e2806d0c15c12ab6657f"
+      "sha256": "daa04fe85fe85b08ae80ea882bc17b67faef67cb8bcdfc9144e962053057c661"
     },
     {
       "id": "P3-2013-P4-STYLES",
