@@ -8,6 +8,7 @@ const siteDir = path.resolve(toolsDir, "..");
 const source = readFileSync(path.join(siteDir, "speaking-system.js"), "utf8");
 const css = readFileSync(path.join(siteDir, "speaking-system.css"), "utf8");
 const html = readFileSync(path.join(siteDir, "speaking-system.html"), "utf8");
+const transcription = readFileSync(path.join(siteDir, "speaking-transcription-controls.mjs"), "utf8");
 const worker = readFileSync(path.join(siteDir, "workers/speaking-system/src/index.js"), "utf8");
 const sql = readFileSync(path.join(siteDir, "supabase-speaking-system.sql"), "utf8");
 
@@ -44,6 +45,11 @@ assert.doesNotMatch(baseRecorderCss, /position:\s*sticky/, "the Speaking recorde
 assert.match(css, /\.recorder-dock \{[\s\S]*?position: fixed;[\s\S]*?right: max\(18px, env\(safe-area-inset-right\)\);[\s\S]*?bottom: calc\(18px \+ env\(safe-area-inset-bottom\)\);/, "the compact recorder launcher must stay at the bottom right");
 assert.match(css, /\.recorder-dock-launcher \{[\s\S]*?min-width: 94px;[\s\S]*?min-height: 48px;/, "the initial recording control must remain compact");
 assert.match(css, /\.recorder-card\[hidden\][\s\S]*?display: none;/, "the full recorder must not block model answers before users open it");
+assert.match(css, /\.recorder-dock \.recorder-card \{[\s\S]*?width: min\(420px,[\s\S]*?grid-template-columns: minmax\(0, 1fr\);[\s\S]*?overflow-x: hidden;/, "the expanded recorder must be a bounded single-column sheet");
+assert.match(css, /\.recorder-dock \.recorder-card > \* \{[\s\S]*?grid-column: 1 \/ -1;[\s\S]*?min-width: 0;/, "every direct recorder control must occupy the full resilient grid track");
+assert.match(css, /\.recorder-dock \[data-reading-model\] \{[\s\S]*?width: 100%;[\s\S]*?max-width: 100%;[\s\S]*?min-width: 0;/, "long read-aloud options must not widen or crush the recorder grid");
+assert.match(css, /\.recorder-dock \[data-transcription-control\] \{[\s\S]*?grid-column: 1 \/ -1;[\s\S]*?min-width: 0;/, "transcription must not collapse into a vertical strip");
+assert.match(transcription, /const history=host\.querySelector\('\.page-recording-history'\);[\s\S]*?history\.before\(section\)/, "transcription belongs before recording history in the sheet");
 assert.doesNotMatch(css, /\.recorder-card\.is-floating/, "the recorder must not auto-expand into a floating overlay");
 assert.match(css, /\.page-recording-list \{[\s\S]*?max-height: 260px;[\s\S]*?overflow: auto;/);
 assert.match(css, /@media \(max-width: 820px\) \{[\s\S]*?\.recorder-dock \{[\s\S]*?right: max\(7px, env\(safe-area-inset-right\)\);[\s\S]*?bottom: calc\(7px \+ env\(safe-area-inset-bottom\)\);/);
