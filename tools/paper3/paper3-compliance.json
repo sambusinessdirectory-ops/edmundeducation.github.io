@@ -587,14 +587,14 @@
     {
       "id": "P3-2025-LISTENING-SOURCE",
       "path": "paper3/2025-b2/listening-notes.js",
-      "status": "missing",
-      "note": "Not present in the current checkout; Stage 4 implementation used the available 2025 controller and line-by-line guide instead."
+      "status": "available",
+      "note": "Actual 2025 listening-note behavior inspected only as an interaction reference."
     },
     {
       "id": "P3-2025-RECORDING-PROVENANCE",
       "path": "paper3/2025-b2/recording-provenance.json",
-      "status": "missing",
-      "note": "Not present in the current checkout and not required for the Stage 4-only source implementation."
+      "status": "available",
+      "note": "Actual 2025 provenance schema inspected; no recording content copied."
     }
   ],
   "implementationEvidence": [
