@@ -1172,6 +1172,8 @@ function updateHomeworkAutocomplete() {
 
 function showView(name) {
   for (const view of elements.views) view.hidden = view.dataset.view !== name;
+  const floatingWeekBook = document.querySelector("[data-floating-week-chart]");
+  if (floatingWeekBook) floatingWeekBook.hidden = name !== "calendar";
   if (name !== "calendar") elements.selfRatingDock.hidden = true;
   const loggedIn = Boolean(state.currentUser);
   elements.userPill.hidden = !loggedIn;
@@ -8422,36 +8424,62 @@ elements.togglePreviousIncomplete.addEventListener("click", toggleEntryPreviousI
 elements.cancelDelete.addEventListener("click", () => elements.deleteDialog.close());
 elements.confirmDelete.addEventListener("click", deleteEntry);
 elements.closeTeacherMove?.addEventListener("click", () => elements.teacherMoveDialog.close());
-const chart=document.querySelector('#week-chart'), chartYear=chart.querySelector('select'), weekGrid=chart.querySelector('#week-chart-grid'), chartTrigger=document.querySelector('[data-week-chart]'), weekChartOpenSound=document.querySelector('[data-week-chart-open-sound]');
-let chartCloseTimer=0;
+const chart=document.querySelector('#week-chart'), chartYear=chart.querySelector('select'), weekGrid=chart.querySelector('#week-chart-grid'), chartTrigger=document.querySelector('[data-week-chart]'), floatingChartTrigger=document.querySelector('[data-floating-week-chart]'), weekChartOpenSound=document.querySelector('[data-week-chart-open-sound]');
+let chartCloseTimer=0,chartOpenTimer=0,touchPeekTimer=0,floatingOpenTimer=0,chartOpening=false,chartReturnTrigger=chartTrigger;
+const WEEK_BOOK_DISCOVERED_KEY='edmund-week-book-discovered-v1';
+function removeLegacyQuestionLauncher(){
+ const legacy=document.querySelector('.learning-question-launcher');
+ if(!legacy)return false;
+ legacy.onclick=null;legacy.remove();return true;
+}
+const legacyQuestionObserver=new MutationObserver(()=>{if(removeLegacyQuestionLauncher())legacyQuestionObserver.disconnect();});
+if(!removeLegacyQuestionLauncher()){
+ legacyQuestionObserver.observe(document.body,{childList:true});
+ window.setTimeout(()=>legacyQuestionObserver.disconnect(),10000);
+}
+function setWeekChartExpanded(open){
+ chartTrigger.setAttribute('aria-expanded',String(open));
+ floatingChartTrigger?.setAttribute('aria-expanded',String(open));
+ floatingChartTrigger?.classList.toggle('is-calendar-open',open);
+}
+function markWeekBookDiscovered(){
+ floatingChartTrigger?.classList.remove('is-discoverable');
+ try{localStorage.setItem(WEEK_BOOK_DISCOVERED_KEY,'true');}catch{}
+}
+try{if(localStorage.getItem(WEEK_BOOK_DISCOVERED_KEY)!=='true')floatingChartTrigger?.classList.add('is-discoverable');}catch{floatingChartTrigger?.classList.add('is-discoverable');}
 function playWeekChartOpenSound(){
  if(!weekChartOpenSound)return;
  weekChartOpenSound.pause();weekChartOpenSound.currentTime=0;
  const playback=weekChartOpenSound.play();
  if(playback?.catch)playback.catch(()=>{});
 }
-function wiggleWeekChartTrigger(){
- chartTrigger.classList.remove('week-chart-wiggle');void chartTrigger.offsetWidth;chartTrigger.classList.add('week-chart-wiggle');
- window.setTimeout(()=>chartTrigger.classList.remove('week-chart-wiggle'),650);
+function wiggleWeekChartTrigger(trigger=chartReturnTrigger){
+ const className=trigger===floatingChartTrigger?'is-returning':'week-chart-wiggle';
+ trigger?.classList.remove(className);if(trigger)void trigger.offsetWidth;trigger?.classList.add(className);
+ window.setTimeout(()=>trigger?.classList.remove(className),650);
 }
 function setWeekChartExitVector(){
- const dialogRect=chart.getBoundingClientRect(),triggerRect=chartTrigger.getBoundingClientRect();
+ const exitTrigger=chartReturnTrigger?.isConnected?chartReturnTrigger:chartTrigger;
+ const dialogRect=chart.getBoundingClientRect(),triggerRect=exitTrigger.getBoundingClientRect();
  chart.style.setProperty('--week-chart-exit-x',(triggerRect.left+triggerRect.width/2-dialogRect.left-dialogRect.width/2)+'px');
  chart.style.setProperty('--week-chart-exit-y',(triggerRect.top+triggerRect.height/2-dialogRect.top-dialogRect.height/2)+'px');
 }
 function closeWeekChart({wiggle=true,onClosed}={}){
  if(!chart.open||chart.classList.contains('is-closing'))return;
  let finished=false;
- const finish=()=>{if(finished)return;finished=true;window.clearTimeout(chartCloseTimer);chartCloseTimer=0;if(chart.open)chart.close();chart.classList.remove('is-closing');if(wiggle)wiggleWeekChartTrigger();onClosed?.();};
+ const finish=()=>{if(finished)return;finished=true;window.clearTimeout(chartCloseTimer);chartCloseTimer=0;const returnTarget=chartReturnTrigger?.isConnected?chartReturnTrigger:chartTrigger;if(chart.open)chart.close();chart.classList.remove('is-closing');setWeekChartExpanded(false);if(wiggle)wiggleWeekChartTrigger();requestAnimationFrame(()=>returnTarget?.focus?.({preventScroll:true}));onClosed?.();};
  if(matchMedia('(prefers-reduced-motion: reduce)').matches){finish();return;}
  setWeekChartExitVector();chart.classList.add('is-closing');
  chart.addEventListener('animationend',event=>{if(event.target===chart)finish();},{once:true});
  chartCloseTimer=window.setTimeout(finish,420);
 }
-function openWeekChart(){
- if(chart.open)return;
+function openWeekChart(trigger=chartTrigger){
+ if(chart.open||chartOpening)return;
+ chartOpening=true;chartReturnTrigger=trigger?.isConnected?trigger:chartTrigger;
+ window.clearTimeout(chartOpenTimer);chartOpenTimer=window.setTimeout(()=>{chartOpening=false;},360);
+ if(chartReturnTrigger===floatingChartTrigger)markWeekBookDiscovered();
  chartYear.replaceChildren();for(let y=addDays(firstWeekStart(),3).getFullYear();y<=addDays(lastWeekStart(),3).getFullYear();y++)chartYear.add(new Option(y,y));
- chartYear.value=addDays(parseISODate(state.weekStart),3).getFullYear();drawWeeks();chart.classList.remove('is-closing');chart.showModal();playWeekChartOpenSound();
+ chartYear.value=addDays(parseISODate(state.weekStart),3).getFullYear();drawWeeks();chart.classList.remove('is-closing');setWeekChartExpanded(true);chart.showModal();playWeekChartOpenSound();
  chart.focus({preventScroll:true});
  requestAnimationFrame(()=>weekGrid.querySelector('[aria-current="true"]')?.scrollIntoView({block:'nearest'}));
 }
@@ -8501,7 +8529,18 @@ function drawWeeks(){
  }
  void markAssignedWeeks(year);
 }
-chartTrigger.onclick=openWeekChart;
+chartTrigger.onclick=()=>openWeekChart(chartTrigger);
+floatingChartTrigger?.addEventListener('pointerdown',event=>{
+ if(event.pointerType==='mouse')return;
+ window.clearTimeout(touchPeekTimer);floatingChartTrigger.classList.add('is-touch-peeking');
+ touchPeekTimer=window.setTimeout(()=>{floatingChartTrigger.classList.remove('is-touch-peeking');touchPeekTimer=0;},240);
+});
+floatingChartTrigger?.addEventListener('click',()=>{
+ if(!touchPeekTimer){openWeekChart(floatingChartTrigger);return;}
+ if(chart.open||chartOpening||floatingOpenTimer)return;
+ chartOpening=true;
+ floatingOpenTimer=window.setTimeout(()=>{floatingOpenTimer=0;chartOpening=false;openWeekChart(floatingChartTrigger);},190);
+});
 chart.querySelector('[data-week-chart-close]').addEventListener('submit',event=>{event.preventDefault();closeWeekChart();});
 chart.addEventListener('cancel',event=>{event.preventDefault();closeWeekChart();});
 chart.addEventListener('click',event=>{
