@@ -1,10 +1,10 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2020-b2-all-stages-open-v1`
+Compliance revision: `paper3-2020-b2-cumulative-stage-projection-v1`
 
 ## Current decision
 
-The 2020 B2 Stage 4 implementation is a **verified Part 4 implementation**. The complete supplied 2020 fact-line authority is implemented as 214 atomic steps with zero browser target gaps, while Stage 5 remains locked. Chromium, Firefox and the existing Stage 3 regressions pass. The project owner confirmed on 1 December 2026 that the supplied 2020 clause-by-clause analysis, supplied Golden Manual, native 2020 reader and established reference implementation are the complete authority set; alternate filenames in the planning brief are not additional prerequisites. Production publication remains a separate deployment action and is not used as a substitute for implementation proof.
+The 2020 B2 Stage 4 implementation is a **verified Part 4 implementation**. The complete supplied 2020 fact-line authority is implemented as 214 atomic steps with zero browser target gaps, and all five stages are freely accessible. Direct entry now follows cumulative teaching projection: Stage 2 displays the complete Stage 1 result, Stage 3 displays Stages 1–2 and Stage 4 displays Stages 1–3. This projection is display-only, so saved earlier-stage cursors, completed IDs, cues, generated notes and completion flags remain unchanged. Stage 5 opens the native Question-Answer Book. Chromium, Firefox and the existing Stage 3 regressions pass. The project owner confirmed on 1 December 2026 that the supplied 2020 clause-by-clause analysis, supplied Golden Manual, native 2020 reader and established reference implementation are the complete authority set; alternate filenames in the planning brief are not additional prerequisites.
 
 ## 2024 B2 historical decision
 
@@ -149,7 +149,7 @@ Stage 4 now implements the complete Data File / Fact File walkthrough for the ei
 
 The generated ledger contains all six semantic evidence types, **61 confirmed bank-eligible entries**, seven visual units and seven explicit detour/return routes. The minutes are a genuine multi-task source and progressively expose A, B and C evidence without regrouping the sequence by task. Provisional, contextual, related, superseded and rejected material stays visible but separate; Type 6 material receives red rejection ink and never enters the bank. No Stage 2 source classification changes its task set after close reading in this paper, so the classification-revision ledger is intentionally empty rather than inventing a revision.
 
-Forward navigation previews the current atomic unit and commits it only on Next. Backward navigation removes every later highlight, source stamp and bank entry deterministically. Stable IDs restore the exact cursor, completion, bookmarks, help drafts, spotlight preference and bank projection after reload. By the project owner's direct 1 December 2026 instruction, Stage 1–5 navigation has no completion prerequisites: Stage 4 can be entered immediately, and Stage 5 opens the native Question-Answer Book writing pages without inventing a separate teaching module.
+Forward navigation previews the current atomic unit and commits it only on Next. Backward navigation removes every later highlight, source stamp and bank entry deterministically. Stable IDs restore the exact cursor, completion, bookmarks, help drafts, spotlight preference and bank projection after reload. By the project owner's direct 1 December 2026 instructions, Stage 1–5 navigation has no completion prerequisites and direct entry cumulatively displays the complete earlier teaching layers: Stage 2 projects Stage 1, Stage 3 projects Stages 1–2 and Stage 4 projects Stages 1–3. The projection is display-only and leaves saved earlier-stage IDs, cursors, cues, notes and flags unchanged. Stage 5 opens the native Question-Answer Book writing pages without inventing a separate teaching module.
 
 ### 2020 Stage 4 authority resolution
 
@@ -161,14 +161,14 @@ The project owner's 1 December 2026 direction resolves the reference set: the su
 
 | Evidence ID | File | Verified scope |
 |---|---|---|
-| `P3-2020-P3-INDEX` | `paper3/2020-b2/index.html` | Loads the Stage 1–3 runtime before the Stage 4 manifest/controller, cache-busts the unrestricted navigation release, and retains the native attendee roles, mystery-guest visual and HKEAA ending notice |
+| `P3-2020-P3-INDEX` | `paper3/2020-b2/index.html` | Loads the Stage 1–3 runtime before the Stage 4 manifest/controller, cache-busts the cumulative-projection release, and retains the native attendee roles, mystery-guest visual and HKEAA ending notice |
 | `P3-2020-P12-DATA` | `paper3/2020-b2/super-curation-data.js` | Keeps the 68 Stage 1 and 17 Stage 2 stable records while declaring every Stage 1–5 navigation control immediately enabled |
 | `P3-2020-P3-DATA` | `paper3/2020-b2/super-curation-stage3-data.js` | Keeps all 13 cues, six fields, 64 turns and exact evidence/rejection semantics while removing obsolete lock wording |
-| `P3-2020-P3-CONTROLLER` | `paper3/2020-b2/super-curation.js` | Removes Stage 1–3 completion prerequisites, keeps every stage button enabled, and opens Stage 5 on the native Question-Answer Book writing pages |
+| `P3-2020-P3-CONTROLLER` | `paper3/2020-b2/super-curation.js` | Keeps every stage button enabled and provides display-only cumulative projection: direct Stage 2 shows all Stage 1 marks, direct Stage 3 also shows all Stage 2 classifications, and Stage 4 can project the full Stage 1–3 teaching layer without mutating saved earlier-stage progress |
 | `P3-2020-P4-SOURCE-TEXT` | `paper3/2020-b2/source-text.json` | Keeps the searchable archive synchronized with the rendered Stage 4 source for the complete attendee roles, British `fulfil` spelling and final HKEAA acknowledgment |
 | `P3-2020-P3-STYLES` | `paper3/2020-b2/super-curation.css` | Wide fixed dock/source/bank layout, semantic A/B/C/hint colours, Type 6 rejection ink, explicit multi/provisional/rejected source stamps, keyboard-visible bank filters/revisit controls, spotlight, route and reduced-motion/mobile states |
 | `P3-2020-P4-DATA` | `paper3/2020-b2/super-curation-stage4-data.js` | 214 unique stable records, eight complete source manifests, Types 1–6, 61 bank entries, seven visual units, seven paper-owned routes and explicit route/prerequisite/classification fields |
-| `P3-2020-P4-CONTROLLER` | `paper3/2020-b2/super-curation-stage4.js` | Reusable canonical punctuation/inline-DOM matching, reversible highlights/bank/stamps, data-owned route consumption, A/B/C filters, persisted source/bank revisit-return, search, bookmarks, help, keyboard navigation, preview isolation and unrestricted Stage 4/5 access |
+| `P3-2020-P4-CONTROLLER` | `paper3/2020-b2/super-curation-stage4.js` | Reusable canonical punctuation/inline-DOM matching, reversible highlights/bank/stamps, data-owned route consumption, A/B/C filters, persisted source/bank revisit-return, search, bookmarks, help, keyboard navigation, preview isolation, unrestricted Stage 4/5 access and automatic complete Stage 1–3 projection before Stage 4 activation |
 
 Detailed evidence:
 
@@ -185,7 +185,7 @@ Detailed evidence:
 - Chromium: 214 exact targets resolved in **19.9 ms**; all 214 steps forward/reverse, Types 1–6, 61 bank entries, A/B/C filters, evidence revisit/return, seven persisted routes, first/middle/final reload, explicit stable-ID state, schema-1 migration, future-step disclosure rejection, spotlight/translation/keyboard checks, 420 × 860 mobile bounds and open Stage 5 access passed.
 - Firefox: the same expanded suite passed with 214 exact targets resolved in **5.0 ms**.
 - Existing Stage 3 regression passed: exact evidence/rejection coverage, forward seek projection, backward cleanup and resume from the selected playhead remain intact.
-- New all-stage access regression passed in Chromium and Firefox from a blank state: no Stage 1–5 button is disabled, no `未開放` status is rendered, Stage 2/3/4 open without earlier completion, Stage 5 opens the Question-Answer Book, and returning to Stage 1 restores the full reader and teaching dock.
+- Cumulative all-stage access regression passed in Chromium and Firefox from a blank state: Stage 2 projects all 66 Stage 1 marks; Stage 3 retains those marks and projects every Stage 2 classification; Stage 4 retains both layers and projects all 13 generated-note points plus all 64 transcript turns. Reload preserves the same projection, an exact before/after snapshot proves saved earlier-stage progress is unchanged, Stage 5 opens the Question-Answer Book, and returning to Stage 1 restores the full reader and teaching dock.
 - Nineteen 1900 × 1080 screenshots cover source chronology, A/B/C and multi-task evidence, the no-fabricated-revision audit, accepted updates, rejected/obsolete material, medical and visual evidence, source detour/return, evidence-bank revisit, spotlight/non-spotlight states and final completion.
 - JavaScript syntax checks pass for the new data/controller and the existing Stage 1–3 files are unmodified except for additive Stage 4 loading and shared Stage 4 styles.
 
