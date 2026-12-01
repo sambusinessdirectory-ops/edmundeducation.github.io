@@ -901,12 +901,6 @@
     requestAnimationFrame(() => requestAnimationFrame(() => { spotlight(); route(step); }));
   }
 
-  function maxUnlockedIndex() {
-    const sequence = currentSequence();
-    const map = state.currentStage === 'podcast' ? podcastById : state.currentStage === 'categorize' ? categoryById : stepById;
-    return Math.min(sequence.length - 1, Math.max(-1, ...currentCompleted().map(id => map.get(id)?.index ?? -1)) + 1);
-  }
-
   function render(focus = false) {
     const step = current();
     const isCategory = state.currentStage === 'categorize';
@@ -967,7 +961,7 @@
     const podcastExplanation = step.cue
       ? `Cue ${step.cue.number} · ${fmtTime(step.cue.replayStart)} → ${fmtTime(step.cue.endpoint)} · ${step.cue.speaker}`
       : step.type === 'review'
-        ? '逐句核對這個欄目的已聽內容。未實際播放到的答案不會因快轉而解鎖。'
+        ? '逐句核對這個欄目的已聽內容。所有步驟可直接查看；快轉或跳步不會把答案誤記為已聽。'
         : step.explanation;
     explanation.replaceChildren(el('p', step.final || step.type === 'complete' ? 'curation-caution' : 'curation-process', isPodcast ? podcastExplanation : isCategory ? step.initialExplanation : step.explanation));
     if (isPodcast && step.cue) {
@@ -1020,11 +1014,9 @@
     $('#curation-bookmark').setAttribute('aria-pressed', String(bookmarked));
     $('#curation-prev').disabled = step.index === 0;
     const stage3Ready = state.heardCueIds.length === stage3.podcastCues.length && state.transcriptReviewIds.length === stage3.listeningFields.length;
-    $('#curation-next').disabled = isPodcast
-      ? !!typingCue || (step.cue && !state.heardCueIds.includes(step.cue.id)) || (step.type === 'complete' && (!stage3Ready || state.stage3Complete))
-      : isCategory ? false : false;
+    $('#curation-next').disabled = false;
     $('#curation-next').textContent = isPodcast && step.type === 'complete'
-      ? (state.stage3Complete ? 'Stage 3 已完成 ✓' : stage3Ready ? '完成 Stage 3 ✓' : '完成全部 Cue 與逐句核對後解鎖')
+      ? (state.stage3Complete ? 'Stage 3 已完成 ✓' : stage3Ready ? '完成 Stage 3 ✓' : '直接前往 Stage 4（Stage 3 尚未完成）')
       : step.final
       ? isCategory
         ? (state.stage2Complete ? 'Stage 2 已完成 ✓' : '完成 Stage 2 ✓')
@@ -1034,11 +1026,9 @@
 
     const jump = $('#curation-step-jump');
     jump.replaceChildren();
-    const unlocked = maxUnlockedIndex();
     for (const item of sequence) {
       const option = el('option', '', `${item.index + 1}. ${item.title}`);
       option.value = item.id;
-      option.disabled = item.index > unlocked && item.id !== step.id;
       jump.append(option);
     }
     jump.value = step.id;
@@ -1185,17 +1175,19 @@
     const completed = currentCompleted();
     if (state.currentStage === 'podcast') {
       audio.pause();
-      if (typingCue || (step.cue && !state.heardCueIds.includes(step.cue.id))) return;
+      if (typingCue) finishTyping();
+      const cueWasHeard = !step.cue || state.heardCueIds.includes(step.cue.id);
       if (step.type === 'review' && !state.transcriptReviewIds.includes(step.id)) state.transcriptReviewIds.push(step.id);
       if (step.type === 'complete') {
         const ready = state.heardCueIds.length === stage3.podcastCues.length && state.transcriptReviewIds.length === stage3.listeningFields.length;
-        if (!ready) { render(false); return; }
-        if (!completed.includes(step.id)) completed.push(step.id);
-        state.stage3Complete = true;
-        render(false);
+        if (ready) {
+          if (!completed.includes(step.id)) completed.push(step.id);
+          state.stage3Complete = true;
+          render(false);
+        } else $('.curation-stage-item[data-stage="data"]')?.click();
         return;
       }
-      if (!completed.includes(step.id)) completed.push(step.id);
+      if (cueWasHeard && !completed.includes(step.id)) completed.push(step.id);
       setCurrent(step.index + 1);
       return;
     }
@@ -1231,7 +1223,7 @@
   $('#curation-step-jump').addEventListener('change', event => {
     const map = state.currentStage === 'podcast' ? podcastById : state.currentStage === 'categorize' ? categoryById : stepById;
     const target = map.get(event.target.value);
-    if (!target || target.index > maxUnlockedIndex()) {
+    if (!target) {
       event.target.value = current().id;
       return;
     }
@@ -1240,15 +1232,11 @@
   $('#curation-bookmark-jump').addEventListener('change', event => {
     const id = event.target.value;
     if (podcastById.has(id)) {
-      if (state.stage2Complete) {
-        state.currentStage = 'podcast';
-        setCurrent(podcastById.get(id).index);
-      }
+      state.currentStage = 'podcast';
+      setCurrent(podcastById.get(id).index);
     } else if (categoryById.has(id)) {
-      if (state.stageComplete) {
-        state.currentStage = 'categorize';
-        setCurrent(categoryById.get(id).index);
-      }
+      state.currentStage = 'categorize';
+      setCurrent(categoryById.get(id).index);
     } else if (stepById.has(id)) {
       state.currentStage = 'instruction';
       setCurrent(stepById.get(id).index);
@@ -1336,7 +1324,7 @@
     const mark = event.target.closest?.('.curation-mark');
     if (!state.open || state.currentStage !== 'instruction' || !mark) return;
     const ids = (mark.dataset.stepIds || '').split(',');
-    const target = ids.map(id => stepById.get(id)).filter(Boolean).find(step => step.index <= current().index);
+    const target = ids.map(id => stepById.get(id)).find(Boolean);
     if (!target) return;
     event.preventDefault();
     setCurrent(target.index);
@@ -1385,10 +1373,10 @@
     next: () => $('#curation-next').click(),
     prev: () => $('#curation-prev').click(),
     goById: id => {
-      if (podcastById.has(id) && state.stage2Complete) {
+      if (podcastById.has(id)) {
         state.currentStage = 'podcast';
         setCurrent(podcastById.get(id).index);
-      } else if (categoryById.has(id) && state.stageComplete) {
+      } else if (categoryById.has(id)) {
         state.currentStage = 'categorize';
         setCurrent(categoryById.get(id).index);
       } else if (stepById.has(id)) {
