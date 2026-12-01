@@ -29,7 +29,8 @@ function mount(){
   if(host.querySelector('[data-transcription-control]'))continue;
   const section=document.createElement('section');section.dataset.transcriptionControl='';
   section.innerHTML=`<label><input type="checkbox" ${enabled?'checked':''}> English transcription · 英文即時字幕（離線辨識）</label><p data-transcription-status>First use downloads a 40 MB English package. Speech stays on this device. 首次下載約 40 MB。</p><p data-local-transcript style="white-space:pre-wrap"></p>`;
-  host.append(section);
+  const history=host.querySelector('.page-recording-history');
+  if(history)history.before(section);else host.append(section);
   section.querySelector('input').onchange=async e=>{
    enabled=e.target.checked;syncControls();
    if(!enabled){await window.EdmundSpeakingTranscription.stop();status('Transcription off · 字幕已關閉。');return;}

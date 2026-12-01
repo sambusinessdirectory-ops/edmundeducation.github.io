@@ -3171,11 +3171,13 @@ button:disabled {
 }
 
 .recorder-dock .recorder-card {
-  width: min(470px, calc(100vw - 36px - env(safe-area-inset-left) - env(safe-area-inset-right)));
-  max-height: min(70vh, 620px);
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 13px;
+  width: min(420px, calc(100vw - 36px - env(safe-area-inset-left) - env(safe-area-inset-right)));
+  max-height: min(72dvh, 580px);
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  gap: 14px;
   overflow: auto;
+  overflow-x: hidden;
   overscroll-behavior: contain;
   padding: 17px;
   background:
@@ -3185,6 +3187,11 @@ button:disabled {
   animation: recorder-float-in .18s ease-out;
 }
 
+.recorder-dock .recorder-card > * {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
 .recorder-card[hidden],
 .recorder-dock-launcher[hidden] {
   display: none;
@@ -3192,6 +3199,7 @@ button:disabled {
 
 .recorder-dock .recorder-card-heading {
   position: relative;
+  min-width: 0;
   padding-right: 42px;
 }
 
@@ -3230,6 +3238,67 @@ button:disabled {
 
 .recorder-dock .recorder-card .save-note {
   display: none;
+}
+
+.recorder-dock .recorder-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  min-width: 0;
+  justify-content: stretch;
+}
+
+.recorder-dock .recorder-controls > *,
+.recorder-dock .record-button,
+.recorder-dock .finish-recording-button {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.recorder-dock [data-reading-choice] {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.recorder-dock [data-reading-choice][hidden] {
+  display: none;
+}
+
+.recorder-dock [data-reading-model] {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  border: 1px solid rgba(124, 58, 50, .2);
+  border-radius: 11px;
+  padding: 8px 34px 8px 10px;
+  color: var(--ink);
+  background: #fff;
+  font: 13px/1.35 system-ui, sans-serif;
+  text-overflow: ellipsis;
+}
+
+.recorder-dock [data-transcription-control] {
+  grid-column: 1 / -1;
+  min-width: 0;
+  margin: 0;
+  padding: 12px 14px;
+  overflow-wrap: anywhere;
+}
+
+.recorder-dock [data-transcription-control] label {
+  align-items: flex-start;
+  line-height: 1.45;
+}
+
+.recorder-dock [data-transcription-status] {
+  margin-bottom: 0;
 }
 
 @keyframes recorder-float-in {
@@ -3829,7 +3898,7 @@ button:disabled {
   .recorder-dock .recorder-card {
     width: calc(100vw - 14px - env(safe-area-inset-left) - env(safe-area-inset-right));
     gap: 12px;
-    max-height: min(72vh, 580px);
+    max-height: min(72dvh, 560px);
     padding: 16px;
     background:
       radial-gradient(circle at 95% 0, rgba(242, 158, 128, .13), transparent 13rem),
