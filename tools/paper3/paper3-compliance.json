@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2013-b2-stage4-v4-task-route-reordered",
-  "scope": "2013 DSE Paper 3 B2 Super Curation Stages 1-5, with all 207 Stage 4 records reordered by 2013 task routes and a corrected 1/207 Stage 5 handoff",
+  "release": "2013-b2-stage4-v4.1-podcast-boundary",
+  "scope": "2013 DSE Paper 3 B2 Super Curation Stages 1-5, with 207 Stage 4 facts plus two standalone Podcast checkpoints and a corrected 1/207 Stage 5 handoff",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -295,40 +295,40 @@
     },
     {
       "path": "paper3/2013-b2/index.html",
-      "sha256": "8bf7fc8e60ea11dfd83b672903c47ac8cb8b828618a7f6f79049cc43a3e1171a",
+      "sha256": "5f25d862379acfb86474583dd16fe72c0c07173d8f407e72c504792a0d411ff9",
       "requirements": [
         "V7-GOV-01",
         "V7-STATE-01",
         "V7-TEST-01"
       ],
-      "evidence": "Loads the task-route-reordered Stage 4 bundle under cache version 20261201a while retaining free access to all five stages.",
+      "evidence": "Loads the standalone-Podcast-checkpoint Stage 4 bundle under cache version 20261201b while retaining free access to all five stages.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b2/super-curation-data.js",
-      "sha256": "4a0d6b997f828baad516dcdf533dab9ddada8fcc288bcf2b34515f3760f2e8ea",
+      "sha256": "19372669158607542a81fb31d5eb89ddc07989d09d80a26a1332125827124fa3",
       "requirements": [
         "V7-SRC-01",
         "V7-STATE-01",
         "V8-SRC-03"
       ],
-      "evidence": "Raises the shared state schema to 9 and versions the reordered Stage 4 state without altering approved Stage 1-3 content.",
+      "evidence": "Raises the shared state schema to 10 and versions the standalone Podcast checkpoint state without altering approved Stage 1-3 content.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b2/super-curation-data-file-data.js",
-      "sha256": "c83a8a69e6d2a153815008722de904c4614e714459bc905e77f2e7e01fe528fa",
+      "sha256": "84c6c5e8167d136f71e9020f5ad4160c9e238274c05a5d8830adb68a08c36b4f",
       "requirements": [
         "V7-SRC-01",
         "V7-ROUTE-01",
         "V8-SRC-03"
       ],
-      "evidence": "Defines all 207 stable V4 units, task-route display order, two Podcast review boundaries, 62 bank entries, six earlier-source routes and exact provenance.",
+      "evidence": "Defines all 207 stable V4 units, task-route display order, two standalone Podcast checkpoint records, 62 bank entries, six earlier-source routes and exact provenance.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b2/super-curation.js",
-      "sha256": "ce5446f84650a63a58dfbd68f23b27ec015279b5a20e2425bc059d3c546db90c",
+      "sha256": "92d7e051c31ec46b88f6a22661d60e7b26563b9b723a12a12227514079bd3e3b",
       "requirements": [
         "V7-NOTE-02",
         "V7-STATE-01",
@@ -338,7 +338,7 @@
         "V7-A11Y-01",
         "V8-SRC-03"
       ],
-      "evidence": "Renders Stage 4 by stable display IDs, preserves prior-stage marks and notes, exposes boundary Podcast reviews, and corrects fresh or exact legacy Stage 5 handoff state to 1/207.",
+      "evidence": "Composes a 209-position Stage 4 journey from 207 facts and two standalone Podcast checkpoints, preserves prior-stage marks and notes, and retains the corrected 1/207 Stage 5 handoff.",
       "status": "verified"
     },
     {
@@ -367,14 +367,14 @@
     },
     {
       "path": "tools/paper3/check-2013-b2-stage4.mjs",
-      "sha256": "8e9b902ce1dbc8cdacab74fbc92253b4a33246c525cbed6e1656cf6ad3daa57f",
+      "sha256": "89adcefc5b23b86796ece7f823a556841aef507adc0069f89ba5e35e8f7f431d",
       "requirements": [
         "V7-NOTE-02",
         "V7-STATE-02",
         "V7-TEST-01",
         "V7-TEST-02"
       ],
-      "evidence": "Runs all 207 reordered steps forward and reverse, validates source runs, two boundary reviews, legal backward routes, exact targets, reload, spotlight and prior-stage preservation.",
+      "evidence": "Runs all 209 journey positions forward and reverse, validates the exact historian-to-Podcast-to-Task-B boundary, source runs, legal backward routes, reload, spotlight and prior-stage preservation.",
       "status": "verified"
     },
     {
@@ -403,7 +403,7 @@
     },
     {
       "path": "tools/paper3/check-2013-b2-stage2.mjs",
-      "sha256": "f7ef544093010563605231b18a90a852bf9df578b69277371838a0d5733a74d8",
+      "sha256": "342ef84415d44b56a04196b3242e9d5b8d4f9375e1d5a360d84ed526f4cf43b9",
       "requirements": [
         "V7-SRC-01",
         "V7-STATE-01",
@@ -415,7 +415,7 @@
     },
     {
       "path": "tools/paper3/check-2013-b2-stage3.mjs",
-      "sha256": "2a21a0a20f54c8661b3cf7fec355292d6c2ff2628d0b93b612e545c68a22fd07",
+      "sha256": "a1ae7bb0066817c317993636fb69235dc114630b0c8f8434907ab1096a758466",
       "requirements": [
         "V7-SRC-01",
         "V7-STATE-01",
@@ -439,7 +439,7 @@
     },
     {
       "path": "tools/paper3/build-2013-b2-stage4-analysis.mjs",
-      "sha256": "47c3899874bb76487e751635ab5a37e8b22f9431f645eb0c8e50093882a15275",
+      "sha256": "c345b73ea0e46d873ea4904029024f961d3ababfaf0da1ccd774e4146204d857",
       "requirements": [
         "V7-SRC-01",
         "V7-ROUTE-01",
@@ -450,7 +450,7 @@
     },
     {
       "path": "tools/paper3/build-2013-b2-stage4-mapping.mjs",
-      "sha256": "c73cf8e5b53bb2e3e319a7af0c4571e8e52702096d20803b4b2550e90d365c41",
+      "sha256": "2744a7ce2116dbe2f8aff345a4e55ae4a541026d7eddac180157f6eeb13d45ec",
       "requirements": [
         "V7-SRC-01",
         "V7-NAV-01",
@@ -461,7 +461,7 @@
     },
     {
       "path": "tools/paper3/update-2013-b2-stage4-compliance.mjs",
-      "sha256": "528647d71731d9a511e28e0125c4b79d80018579332b371433199acc74a46fae",
+      "sha256": "5d9d4d520b077096f2d8f5dd5f05e044086c708495a370e776270a4c7884d6fe",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
@@ -481,7 +481,7 @@
     },
     {
       "path": "tools/paper3/2013_B2_STAGE4_SOURCE_MAPPING.md",
-      "sha256": "194f90fab9d9311d23d1b166d6abd5c7374b2d3dab73fb2500a62537a539b8df",
+      "sha256": "4c340aaa36c42748ccaf8d31b6f84f8c93126818fe0ab0baaf260ee720c3945f",
       "requirements": [
         "V7-SRC-01",
         "V7-NAV-01",
@@ -492,7 +492,7 @@
     },
     {
       "path": "tools/paper3/2013_B2_STAGE4_IMPLEMENTATION_REPORT.md",
-      "sha256": "9015e542e2200211636adf7d1223a7ed540c59823dbd42012fdc4e143a2c12bf",
+      "sha256": "f579fd711026f53911dcfe17a53814f8e666d0c715d5fd7c6f2cbff2efaafd08",
       "requirements": [
         "V7-GOV-01",
         "V7-NOTE-02",
@@ -502,12 +502,12 @@
         "V7-RESP-01",
         "V7-TEST-01"
       ],
-      "evidence": "Reports the task-route reorder, Podcast review boundaries, preservation, legacy 52-prefix correction and complete verification.",
+      "evidence": "Reports the 209-position task-route journey, standalone Podcast checkpoints, preservation, legacy 52-prefix correction and complete verification.",
       "status": "verified"
     },
     {
       "path": "docs/paper3/2013_B2_STAGE4_SOURCE_MAPPING.md",
-      "sha256": "194f90fab9d9311d23d1b166d6abd5c7374b2d3dab73fb2500a62537a539b8df",
+      "sha256": "4c340aaa36c42748ccaf8d31b6f84f8c93126818fe0ab0baaf260ee720c3945f",
       "requirements": [
         "V7-SRC-01",
         "V7-NAV-01",
@@ -518,7 +518,7 @@
     },
     {
       "path": "docs/paper3/2013_B2_STAGE4_IMPLEMENTATION_REPORT.md",
-      "sha256": "9015e542e2200211636adf7d1223a7ed540c59823dbd42012fdc4e143a2c12bf",
+      "sha256": "f579fd711026f53911dcfe17a53814f8e666d0c715d5fd7c6f2cbff2efaafd08",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
@@ -528,12 +528,12 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "85f07e0fc366e03d8133fce42be5ecf0c845e420f482f6f7a36485a68ce418e7",
+      "sha256": "663f08ea14e59d02679aa59dd21de7017e7c129a793fb2a117ec0fbfc8ad1091",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
       ],
-      "evidence": "Records the 2014 cumulative direct-stage entry, numeric prerequisite counts and durable Stage 5 handoff alongside the retained Paper 3 governance evidence.",
+      "evidence": "Records the Stage 4 task-route reorder and corrected Stage 5 1/207 handoff against Paper 3 governance requirements.",
       "status": "verified"
     }
   ],
@@ -554,7 +554,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2024-b2-cumulative-stage-projection-v1",
+  "revision": "paper3-2013-b2-stage4-standalone-podcast-boundary",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -2317,9 +2317,9 @@
         "2025 Stage 4 native reader remains the source surface beneath the independent dock and evidence bank"
       ],
       "verification": [
-        "Cache bundle 20261201a loads the reordered shared data/controller/styles and the Stage 5 controller"
+        "Cache bundle 20261201b loads the standalone-Podcast-checkpoint shared data/controller while retaining the existing Stage 5 controller"
       ],
-      "sha256": "8bf7fc8e60ea11dfd83b672903c47ac8cb8b828618a7f6f79049cc43a3e1171a"
+      "sha256": "5f25d862379acfb86474583dd16fe72c0c07173d8f407e72c504792a0d411ff9"
     },
     {
       "id": "P3-2013-P4-CORE-DATA",
@@ -2338,9 +2338,9 @@
         "2025 cumulative paper and stable stage/step navigation architecture"
       ],
       "verification": [
-        "Schema 9 preserves Stages 1-3 and restores earlier Stage 4 saves by stable ID rather than position"
+        "Schema 10 preserves Stages 1-3, restores earlier Stage 4 saves by stable ID rather than position and stores Podcast checkpoint completion separately"
       ],
-      "sha256": "4a0d6b997f828baad516dcdf533dab9ddada8fcc288bcf2b34515f3760f2e8ea"
+      "sha256": "19372669158607542a81fb31d5eb89ddc07989d09d80a26a1332125827124fa3"
     },
     {
       "id": "P3-2013-P4-FACT-LINE-DATA",
@@ -2359,9 +2359,9 @@
         "2025 Stage 4 stable record and independent A/B/C evidence-bank architecture; no 2025 answer content transferred"
       ],
       "verification": [
-        "207/207 V4 units; source runs 25/29/21/24/17/13/35/43; two non-counted Podcast review boundaries; 62 bank entries; six routes to earlier evidence; zero missing targets"
+        "207/207 V4 units; source runs 25/29/21/24/17/13/35/43; two non-counted standalone Podcast checkpoints; 62 bank entries; six routes to earlier evidence; zero missing targets"
       ],
-      "sha256": "c83a8a69e6d2a153815008722de904c4614e714459bc905e77f2e7e01fe528fa"
+      "sha256": "84c6c5e8167d136f71e9020f5ad4160c9e238274c05a5d8830adb68a08c36b4f"
     },
     {
       "id": "P3-2013-P4-CONTROLLER",
@@ -2383,9 +2383,9 @@
         "2025 Stage 4 dock/source/bank interaction and preserved prior-stage teaching ink"
       ],
       "verification": [
-        "All 207 reordered steps pass forward/reverse; Podcast reviews render saved notes; fresh Stage 5 entry and the exact legacy synthetic 52-prefix resolve to 1/207; genuine progress persists"
+        "All 209 journey positions pass forward/reverse; historian final fact flows to the Task A Podcast checkpoint before Task B; fresh Stage 5 entry and the exact legacy synthetic 52-prefix resolve to 1/207; genuine progress persists"
       ],
-      "sha256": "ce5446f84650a63a58dfbd68f23b27ec015279b5a20e2425bc059d3c546db90c"
+      "sha256": "92d7e051c31ec46b88f6a22661d60e7b26563b9b723a12a12227514079bd3e3b"
     },
     {
       "id": "P3-2013-P4-STYLES",

@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2024-b2-cumulative-stage-projection-v1`
+Compliance revision: `paper3-2013-b2-stage4-standalone-podcast-boundary`
 
 ## Decision
 
@@ -462,10 +462,10 @@ The persistent annotation layer now classifies every Type 6 span as rejected and
 
 ## 2013 B2 Super Curation — Stage 4
 
-- Release: `2013-b2-stage4-v4-task-route-reordered`
+- Release: `2013-b2-stage4-v4.1-podcast-boundary`
 - Scope: the same complete 207 clause/visual units bounded by Data File pages 5–11, reordered by the task/source routes already taught in Stages 1–3
 - Teaching order: Mei Cheng (25), historian webpage (29), Queenie review (21), editorial minutes (24), writers' guidelines (17), Kevin Hui letter (13), *See the World* (35), tourism forum (43)
-- Podcast review boundaries: two unnumbered cards retrieve the saved **Past and Present** and **Effects of Tourism** notes without altering the 207 denominator
+- Podcast review boundaries: two standalone checkpoints retrieve the saved **Past and Present** and **Effects of Tourism** notes without altering the 207 denominator; the Task A checkpoint follows both Mei Cheng and the New Territories Historian, immediately before Task B
 - Evidence bank: 62 stable entries in an independent right-side panel
 - Source routes: 6 authored reference comparisons, each now pointing to evidence already taught earlier in the reordered sequence
 - Stage 5 handoff: fresh entry and the exact legacy synthetic 52-step prefix both resolve to Stage 4 **1/207**; genuine later progress is preserved
@@ -474,22 +474,22 @@ The persistent annotation layer now classifies every Type 6 span as rejected and
 
 | Evidence ID | Verified scope |
 |---|---|
-| `P3-2013-P4-INDEX` | Cache bundle `20261201a`, exact source spans and free access to the reordered Stage 4/Stage 5 handoff |
-| `P3-2013-P4-CORE-DATA` | Schema 9 state, preserved Stage 1–3 records, stable aliases and explicit sequence versioning |
-| `P3-2013-P4-FACT-LINE-DATA` | All 207 V4 units, exact provenance, task-route display order, two Podcast review boundaries, 62 bank entries and six backward routes |
-| `P3-2013-P4-CONTROLLER` | Stable-ID reorder, prior-stage preservation, Podcast-note review cards, exact legacy 52-prefix migration and independent evidence bank |
+| `P3-2013-P4-INDEX` | Cache bundle `20261201b`, exact source spans and free access to the reordered Stage 4/Stage 5 handoff |
+| `P3-2013-P4-CORE-DATA` | Schema 10 state, preserved Stage 1–3 records, stable aliases and explicit sequence versioning |
+| `P3-2013-P4-FACT-LINE-DATA` | All 207 V4 units, exact provenance, task-route display order, two standalone Podcast checkpoints, 62 bank entries and six backward routes |
+| `P3-2013-P4-CONTROLLER` | Stable-ID 209-position journey, prior-stage preservation, separate Podcast-checkpoint state, exact legacy 52-prefix migration and independent evidence bank |
 | `P3-2013-P4-STYLES` | Wide dock/source/bank grammar plus accessible, reduced-motion Podcast boundary review cards |
 
-Stage 4 renders the authored excerpt or visual observation exactly once in its labelled analysis card. The generic pull-quote remains available in Stages 1–3 but is hidden throughout Stage 4; the 207-step browser journey asserts both conditions on every step and after cross-stage re-entry.
+Stage 4 renders the authored excerpt or visual observation exactly once in its labelled analysis card. The generic pull-quote remains available in Stages 1–3 but is hidden throughout Stage 4; the 209-position browser journey (207 facts plus two non-counted Podcast checkpoints) asserts both conditions on every applicable position and after cross-stage re-entry.
 
 ### Requirement evidence
 
 | Requirement | Stage 4 implementation evidence | Verification |
 |---|---|---|
 | V7-SRC-01 / V8-SRC-03 | Generated ledger retains every authored field and original label, source Markdown SHA/line, per-block SHA and exact reconstructed phrase | 207/207 field-completeness assertions, exact page counts, zero unparsed block content and zero missing targets |
-| V7-NAV-01 | Stable-ID Previous/Next, picker, bookmarks, deep links and right-bank return | Complete 207-step forward and reverse passes, future-ink audit and direct-ID check |
+| V7-NAV-01 | Stable-ID Previous/Next, picker, bookmarks, deep links and right-bank return | Complete 209-position forward and reverse passes, exact historian → Podcast → Task B boundary, future-ink audit and direct-ID check |
 | V7-ROUTE-01 | Six reference decisions visibly compare with their controlling source, which is earlier in the teaching order | Destination selectors, destination-index ordering and route rendering checks |
-| V7-STATE-01 | Schema 9 stores current/completed/reached/bank/filter/bookmark/spotlight/completion fields, maps earlier IDs through aliases and migrates only the exact synthetic 52-step signature | Beginning, middle and final reload, stable-ID migration, fresh Stage 5 `1/207`, legacy `52/207`→`1/207` and genuine-progress preservation checks |
+| V7-STATE-01 | Schema 10 stores current/completed/reached/bank/filter/bookmark/spotlight/completion fields plus separate Podcast-checkpoint completion, maps earlier IDs through aliases and migrates only the exact synthetic 52-step signature | Beginning, Podcast-checkpoint, middle and final reload, stable-ID migration, fresh Stage 5 `1/207`, legacy `52/207`→`1/207` and genuine-progress preservation checks |
 | V7-NOTE-02 / V7-STATE-02 | Stage 4 reprojects only reached Stage 3 generated notes on the authentic page-3 sheet and leaves learner-authored notes under native reader persistence | Stage 3 seek → Stage 4 handoff → full reload snapshot; generated and learner note counts/text remain identical |
 | V7-A11Y-01 | Semantic buttons, labels, focus targets, keyboard arrows and live save status | Production DOM/browser inspection |
 | V7-RESP-01 | Wide fixed teaching dock plus standalone right `三項寫作證據庫`; Stage 3 audio chrome removed outside Podcast | 1800 × 1100 geometry/screenshots and hidden-player assertions |
@@ -552,12 +552,12 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 
 ## 2013 B2 — cumulative direct-stage entry
 
-- Release: `2013-b2-stage4-v4-task-route-reordered`
+- Release: `2013-b2-stage4-v4.1-podcast-boundary`
 - Entry policy: selecting Stage 2 records Stage 1 as `52/52`; selecting Stage 3 records Stage 2 as `14/14`; selecting Stage 4 records Stage 3 as `185/185`; selecting Stage 5 acknowledges only the reordered first Stage 4 record, so Stage 4 reads `1/207`.
 - Preservation: every genuine stable completion, classification, learner note, generated Podcast note, reached evidence and banked evidence record is retained. No user is required to click through prerequisite stages.
 - Legacy correction: the exact auto-generated old 52-step prefix is recognised by stable IDs and migrated to the reordered first step. Any nonmatching or later learner progress is preserved rather than truncated.
-- Projection: Stage 4 receives all 28 heard/generated cue records and the complete 185-step Podcast ledger. The two task-route Podcast review cards expose saved notes at their relevant boundaries without increasing the denominator.
+- Projection: Stage 4 receives all 28 heard/generated cue records and the complete 185-step Podcast ledger. The two task-route Podcast reviews are standalone journey checkpoints after their complete source runs; they expose saved notes without increasing the denominator.
 - Rail: completed prerequisites retain green checks and numeric counts (`52/52`, `14/14`, `185/185`); a fresh Stage 5 handoff shows Stage 4 `1/207`.
 - Saved re-entry: the cumulative state uses the existing stable-ID wrapper and durable IndexedDB fallback. Reloading Stage 5 and opening a new tab restore the corrected state without destructive replay.
-- Cache release: the Stage 4 shared assets and Stage 5 controller load under `20261201a`.
-- Verification: the local rail was clicked Stage 1→2→3→4→5 with no intermediate Next actions; Stage 5 showed `1/207`. A seeded exact legacy `52/207` wrapper migrated to `1/207`; genuine Stage 4 progress, source inventory and Podcast notes survived reload and a new tab. Stage 1, Stage 2, Stage 3, Stage 3 behavior, Stage 4 and Stage 5 suites passed with no browser errors.
+- Cache release: the Stage 4 shared assets load under `20261201b`; the Stage 5 controller remains unchanged under its existing cache key.
+- Verification: the local rail was clicked Stage 1→2→3→4→5 with no intermediate Next actions; Stage 5 showed `1/207`. A seeded exact legacy `52/207` wrapper migrated to `1/207`; genuine Stage 4 progress, source inventory and Podcast notes survived reload and a new tab. The Stage 4 suite traversed all 209 journey positions in both directions and asserted historian final fact → Task A Podcast checkpoint → Task B first fact. Stage 1, Stage 2, Stage 3, Stage 4 and Stage 5 suites passed with no browser errors.
