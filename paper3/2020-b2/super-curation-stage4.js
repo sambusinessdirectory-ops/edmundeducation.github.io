@@ -569,6 +569,7 @@
 
   function enter() {
     if (!available()) return false;
+    base.projectThroughStage(3);
     state.active = true;
     document.body.classList.add('curation-active','curation-stage4-active');
     document.body.classList.remove('curation-stage2-active','curation-stage3-active');

@@ -489,6 +489,7 @@
   transcriptWindow.addEventListener('lostpointercapture', endTranscriptPointer);
 
   let revisionOpen = false;
+  let cumulativeProjection = 0;
   const current = () => state.currentStage === 'podcast'
     ? podcastById.get(state.podcastStepId) || podcastSteps[0]
     : state.currentStage === 'categorize'
@@ -534,8 +535,13 @@
     }
   }
 
+  function projectionLevel() {
+    const currentLevel = state.currentStage === 'podcast' ? 2 : state.currentStage === 'categorize' ? 1 : 0;
+    return Math.max(cumulativeProjection, currentLevel);
+  }
+
   function visibleCueIds() {
-    return new Set(state.heardCueIds);
+    return new Set(projectionLevel() >= 3 ? stage3.podcastCues.map(cue => cue.id) : state.heardCueIds);
   }
 
   function syncGeneratedNotes() {
@@ -592,7 +598,7 @@
       const row = transcriptTargets.get(turn.id);
       if (!row) continue;
       const answerCue = cueForTranscript.get(turn.id);
-      const endpointReached = turn.end <= state.completedThrough + .08;
+      const endpointReached = projectionLevel() >= 3 || turn.end <= state.completedThrough + .08;
       const heardAnswer = !!answerCue && visible.has(answerCue.id);
       const usefulReached = endpointReached && turn.highlightPhrases.length > 0;
       row.classList.toggle('is-revealed', endpointReached);
@@ -763,11 +769,10 @@
 
   function syncReveal(step) {
     $$('.curation-mark').forEach(mark => mark.classList.remove('is-revealed'));
-    if (state.currentStage !== 'instruction') {
-      // Stage 2 still depends on the completed boss-letter contract. Keep its
-      // Stage 1 annotations visible while document classifications are made,
-      // matching the later-stage cutoff used by the reference implementation.
-      $$('#page-4 .curation-mark').forEach(mark => mark.classList.add('is-revealed'));
+    if (projectionLevel() >= 1) {
+      // Later stages retain the complete Stage 1 teaching layer across every
+      // source page without fabricating Stage 1 completion state.
+      $$('.curation-mark').forEach(mark => mark.classList.add('is-revealed'));
       Object.values(taskParagraphs).forEach(paragraph => paragraph?.classList.toggle(
         'curation-task-revealed',
         !!$('.curation-mark.is-revealed', paragraph)
@@ -793,8 +798,9 @@
 
   function syncCategoryStamps(step) {
     $$('.curation-category-stamps').forEach(node => node.remove());
-    if (state.currentStage !== 'categorize') return;
-    const limit = step.final ? categories.length - 2 : step.index;
+    const fullProjection = projectionLevel() >= 2;
+    if (state.currentStage !== 'categorize' && !fullProjection) return;
+    const limit = fullProjection ? categories.length - 2 : step.final ? categories.length - 2 : step.index;
     for (const item of categories.slice(0, limit + 1).filter(entry => !entry.final && !entry.authority && entry.target?.isConnected)) {
       const selection = selectionFor(item);
       const holder = el('span', 'curation-category-stamps');
@@ -802,6 +808,7 @@
       holder.classList.toggle('is-subheading', item.noteSubheading === true);
       holder.setAttribute('role', 'button');
       holder.tabIndex = 0;
+      holder.classList.toggle('is-cumulative', fullProjection);
       holder.setAttribute('aria-label', item.excluded
         ? `${item.title}：不屬 Task A、B 或 C`
         : `暫定分類：${selection.currentTasks.length ? selection.currentTasks.map(task => `Task ${task}`).join('、') : '未分類'}${selection.uncertain ? '，尚待確認' : ''}`);
@@ -809,9 +816,20 @@
       if (selection.uncertain) holder.append(el('span', 'curation-category-stamp is-uncertain', '?'));
       if (item.excluded) holder.append(el('span', 'curation-category-stamp is-excluded', '不取材'));
       else if (!selection.currentTasks.length && !selection.uncertain) holder.append(el('span', 'curation-category-stamp is-empty', '—'));
-      if (item.id === step.id) holder.classList.add('is-current');
+      if (!fullProjection && item.id === step.id) holder.classList.add('is-current');
       item.target.insertAdjacentElement('afterend', holder);
     }
+  }
+
+  function projectThroughStage(level) {
+    cumulativeProjection = Math.max(0, Math.min(3, Number(level) || 0));
+    const step = current();
+    syncReveal(step);
+    syncCategoryStamps(step);
+    syncGeneratedNotes();
+    syncTranscript();
+    document.body.dataset.curationProjection = String(projectionLevel());
+    return projectionLevel();
   }
 
   function hideSpotlight() {
@@ -1098,6 +1116,8 @@
     if (id === 'writing') return openWriting(focus);
     if (id === 'data') return false;
     if (!STAGE_IDS.includes(id)) return false;
+    cumulativeProjection = 0;
+    delete document.body.dataset.curationProjection;
     dock.hidden = false;
     document.body.classList.remove('curation-writing-active');
     setReaderFilter('all');
@@ -1108,6 +1128,10 @@
   }
 
   function setOpen(value) {
+    if (!value) {
+      cumulativeProjection = 0;
+      delete document.body.dataset.curationProjection;
+    }
     state.open = value;
     stage.hidden = !value;
     dock.hidden = !value;
@@ -1373,6 +1397,8 @@
       }
     },
     goStage: id => setStage(id),
+    projectThroughStage,
+    getProjectionLevel: () => projectionLevel(),
     setSpotlight: value => { state.spotlight = value !== false; render(false); },
     reset: () => { state = blankState(); state.open = true; render(true); }
   });
