@@ -374,9 +374,8 @@
 
   function rebuildSelects() {
     const term = canonical($('#curation-stage4-search')?.value);
-    const visited = new Set(state.visitedIds);
-    const visible = records.filter(record => record.index <= currentIndex() && visited.has(record.id)
-      && (!term || canonical(`${record.id} ${record.sourceTitle} ${record.heading} ${record.excerpt}`).includes(term)));
+    const visible = records.filter(record =>
+      !term || canonical(`${record.id} ${record.sourceTitle} ${record.heading} ${record.excerpt}`).includes(term));
     $('#curation-step-jump').replaceChildren(...visible.map(record => {
       const option = make('option', '', `${record.index + 1}. ${record.sourceTitle} · ${record.heading}`);
       option.value = record.id;
@@ -612,12 +611,12 @@
   $('#curation-step-jump').addEventListener('change', event => {
     if (!capture(event)) return;
     const record = byId.get(event.target.value);
-    if (record && state.visitedIds.includes(record.id)) go(record.index, true);
+    if (record) go(record.index, true);
   }, true);
   $('#curation-bookmark-jump').addEventListener('change', event => {
     if (!capture(event)) return;
     const record = byId.get(event.target.value);
-    if (record && record.index <= currentIndex() && state.visitedIds.includes(record.id)) go(record.index, true);
+    if (record) go(record.index, true);
   }, true);
   $('#curation-bookmark').addEventListener('click', event => {
     if (!capture(event)) return; const id = current().id;

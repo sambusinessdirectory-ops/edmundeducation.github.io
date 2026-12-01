@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2020-b2-cumulative-stage-projection-v1",
-  "scope": "2020 DSE Paper 3 B2 Super Curation with unrestricted Stage 1-5 navigation and display-only cumulative prior-stage projection: Stage 2 shows Stage 1, Stage 3 shows Stages 1-2 and Stage 4 shows Stages 1-3 without changing saved prior-stage progress",
+  "release": "2020-b2-all-steps-open-v1",
+  "scope": "2020 DSE Paper 3 B2 Super Curation with every step in Stages 1-4 directly selectable from a blank state, unrestricted Stage 1-5 navigation and display-only cumulative prior-stage projection without fabricated completion",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -551,7 +551,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2020-b2-cumulative-stage-projection-v1",
+  "revision": "paper3-2020-b2-all-steps-open-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -2116,7 +2116,7 @@
       "id": "P3-2020-P3-INDEX",
       "path": "paper3/2020-b2/index.html",
       "status": "verified",
-      "sha256": "1f78f7d5952198267dbb79bccb43d4caf93a70d020000d8ccd48bbb6475193f7",
+      "sha256": "824ea7dfc5e5cf865fb17c31f471be234def6e708ca5c737a9241a8415dde108",
       "requirementIds": [
         "V7-GOV-01",
         "V7-BOOT-01",
@@ -2130,7 +2130,7 @@
         "The 2025 runtime loads paper data before the controller and exposes a stable five-stage shell"
       ],
       "verification": [
-        "The cumulative-projection cache chain loads Stage 1–3 before the 214-record Stage 4 manifest/controller, exposes all five navigation controls immediately and loads the display-only prior-stage projection release while preserving every native textual and visual target"
+        "The all-steps-open cache chain loads Stage 1–3 before the 214-record Stage 4 manifest/controller, exposes all five navigation controls immediately and cache-busts both controllers so browsers receive the unrestricted step menus and cumulative projection release"
       ]
     },
     {
@@ -2203,7 +2203,7 @@
       "id": "P3-2020-P3-CONTROLLER",
       "path": "paper3/2020-b2/super-curation.js",
       "status": "verified",
-      "sha256": "4b318bf12e98f05d86cef5e242d54fea79d4e17b94b433e2bb9685cdb52c365b",
+      "sha256": "24de39d1b956d717659f09c29762ecab31c5a56c565549be27dcfd5fe557a290",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-BOOT-01",
@@ -2225,7 +2225,7 @@
         "The inspected 2025 reference keeps speaker and copy separate, applies red ink only to rejected copy and exposes sentence decisions progressively; the 2020 controller applies the same contract at exact phrase/complement granularity"
       ],
       "verification": [
-        "Every transcript line is reconstructed from exact evidence marks plus rejected-copy spans; speaker labels and Chinese teaching translations remain outside the ink layer; forward timeline travel projects all crossed marks, backward travel retracts them and Play resumes from the selected playhead. Direct Stage 2 entry projects all Stage 1 marks, direct Stage 3 entry projects all Stage 1 marks and Stage 2 classifications, and the projection API can expose the complete Stage 1–3 teaching layer without writing completed IDs, cursors, cues, notes or flags into saved state"
+        "Every transcript line is reconstructed from exact evidence marks plus rejected-copy spans; forward timeline travel projects crossed marks, backward travel retracts them and Play resumes from the selected playhead. Every Stage 1, Stage 2 and Stage 3 step is present and enabled in its jump menu from a blank state, direct future selection is accepted, and navigation never fabricates completion, heard cues, generated notes or flags. Cumulative direct entry still projects all earlier teaching layers"
       ]
     },
     {
@@ -2278,7 +2278,7 @@
       "id": "P3-2020-P4-CONTROLLER",
       "path": "paper3/2020-b2/super-curation-stage4.js",
       "status": "verified",
-      "sha256": "0d9c2dcca12f491544308e173c0ea5c8ee46f3c22404d482c32edd9bcaaba8f3",
+      "sha256": "6a4d6532ce39ffffdc3eb0a226b9bbaced36c673965d7c649a5f7bc67ed37f50",
       "requirementIds": [
         "V7-SRC-01",
         "V7-STATE-01",
@@ -2297,7 +2297,7 @@
         "2025 Stage 4 controller patterns inspected for source-continuous navigation, progressive data marks, bank insertion, source stamps, route arrow, spotlight, persistence and keyboard operation"
       ],
       "verification": [
-        "Chromium passes all 214 steps forward/reverse with zero target gaps, A/B/C bank filters and stable-ID revisit/return, all seven persisted detours, first/middle/final reloads, spotlight/translation/keyboard controls, 420px mobile bounds and sub-1.5s target resolution. Stage 4 requests cumulative projection level 3 before activation, so direct entry displays all 66 Stage 1 marks, all Stage 2 classifications, 13 Stage 3 generated-note points and all 64 transcript turns while an exact before/after state snapshot proves saved prior-stage progress is unchanged; Chromium and Firefox independently pass this contract"
+        "Chromium and Firefox pass all 214 steps forward/reverse with zero target gaps, A/B/C bank filters, stable-ID revisit/return, persisted detours, reloads, keyboard controls and mobile bounds. The Stage 4 learner picker always contains all 214 stable records, accepts direct first/middle/final jumps from a blank state and retains every option after rewind while completion and evidence-bank state remain truthful. Cumulative direct entry still displays the complete Stage 1–3 teaching layer without changing saved prior-stage progress"
       ]
     },
     {
