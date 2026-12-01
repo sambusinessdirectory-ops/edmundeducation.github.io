@@ -565,7 +565,7 @@
       title: 'Stage 1 完成 · 三項任務合約已建立', kind: 'complete', type: 5,
       quote: 'Writer ✓ Reader ✓ Genre ✓ Required content ✓ Sources ✓ Qualifications ✓ Non-content language ✓',
       translation: '已完成 2020 B2 指示文件分析。',
-      explanation: '你已逐項確認 Nico 的身分、三個讀者、三種文類、所有明確要求、指定來源路線、重要資格，以及不應誤作內容的語句。Stage 2–5 仍保持鎖定。',
+      explanation: '你已逐項確認 Nico 的身分、三個讀者、三種文類、所有明確要求、指定來源路線、重要資格，以及不應誤作內容的語句。Stage 2–5 均可隨時進入。',
       help: '完成此步只代表任務分析完成；尚未分類資料、聆聽、閱讀證據或寫作。',
       points: ['Task A：兒童介紹短片講稿；資料檔 + 筆記；約 150 字。', 'Task B：給管理委員會的事故報告；只用資料檔；約 150 字。', 'Task C：給 Locae Foundation 的敏感回覆電郵；資料檔 + 筆記；約 200 字。']
     }
@@ -781,7 +781,7 @@
       sourceReference: '9 份來源文件及 podcast 筆記表 6 個子標題已按 Part 1 指示、標題、文類、作者、讀者和日期建立暫定分類。',
       initialTasks: [], possibleFinalTasks: [],
       initialExplanation: '你已完成 9 份來源文件及 6 個 podcast 子標題的初始分類，並保留多任務、舊資料、不取材和尚待確認情況。',
-      verificationReminder: 'Stage 3 仍保持鎖定；下一階段才會聆聽錄音，Stage 4 才會逐句確認或修訂分類。',
+      verificationReminder: 'Stage 3 可隨時進入聆聽錄音；Stage 4 可隨時逐句確認或修訂分類。',
       risk: '分類是來源規劃，不是答案，也不是句子可用性的最終判斷。',
       help: '返回前一步仍可修改；完成後可重入 Stage 1 或 Stage 2，但不會提前進入 Stage 3。'
     }
@@ -793,9 +793,9 @@
     stages: [
       {id: 'instruction', label: '分析工作指示', enabled: true},
       {id: 'categorize', label: '資料分類', enabled: true},
-      {id: 'podcast', label: 'Podcast', enabled: false},
-      {id: 'data', label: '閱讀 Data File', enabled: false},
-      {id: 'writing', label: '寫作', enabled: false}
+      {id: 'podcast', label: 'Podcast', enabled: true},
+      {id: 'data', label: '閱讀 Data File', enabled: true},
+      {id: 'writing', label: '寫作', enabled: true}
     ],
     steps,
     categories

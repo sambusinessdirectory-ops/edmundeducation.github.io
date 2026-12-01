@@ -116,7 +116,7 @@
     const cutoff = currentIndex() + (state.complete && currentIndex() === records.length - 1 ? 1 : 0);
     return records.slice(0, cutoff).filter(record => completed.has(record.id));
   };
-  const available = () => preview || base.getState().stage3Complete === true;
+  const available = () => true;
 
   function markVisited(record) {
     if (!state.visitedIds.includes(record.id)) state.visitedIds.push(record.id);
@@ -396,16 +396,20 @@
   function renderRail() {
     const rail = $('.curation-stage');
     $$('.curation-stage-item', rail).forEach(item => { item.classList.remove('active'); item.removeAttribute('aria-current'); });
-    for (const id of ['instruction','categorize','podcast']) {
+    const baseState = base.getState();
+    const completed = {instruction:baseState.stageComplete, categorize:baseState.stage2Complete, podcast:baseState.stage3Complete};
+    for (const [index,id] of ['instruction','categorize','podcast'].entries()) {
       const item = $(`.curation-stage-item[data-stage="${id}"]`, rail);
-      item.classList.add('done'); item.disabled = false; $('.curation-stage-dot', item).textContent = '✓'; $('.curation-stage-count', item).textContent = '完成';
+      item.classList.toggle('done', completed[id] === true); item.disabled = false;
+      $('.curation-stage-dot', item).textContent = completed[id] ? '✓' : String(index + 1);
+      $('.curation-stage-count', item).textContent = completed[id] ? '完成' : '可進入';
     }
     const item = $('.curation-stage-item[data-stage="data"]', rail);
     item.disabled = false; item.classList.add('active'); item.classList.toggle('done', state.complete); item.setAttribute('aria-current', 'step');
     $('.curation-stage-dot', item).textContent = state.complete ? '✓' : '4';
     $('.curation-stage-count', item).textContent = `${state.completedIds.length}/${records.length}`;
     const writing = $('.curation-stage-item[data-stage="writing"]', rail);
-    writing.disabled = true; $('.curation-stage-count', writing).textContent = '未開放';
+    writing.disabled = false; $('.curation-stage-count', writing).textContent = '可進入';
     $('.curation-stage-fill', rail).style.width = state.complete ? '80%' : '60%';
   }
 
@@ -545,7 +549,7 @@
 
   function next() {
     const record = current(); commit(record); flyToBank(record);
-    if (record.index === records.length - 1) { state.complete = true; show(false); persist('Stage 4 已完成；Stage 5 保持未開放。'); return; }
+    if (record.index === records.length - 1) { state.complete = true; show(false); persist('Stage 4 已完成；Stage 5 可隨時進入。'); return; }
     go(record.index + 1, true);
   }
 
@@ -591,15 +595,15 @@
   function syncAvailability() {
     const item = $('.curation-stage-item[data-stage="data"]');
     if (!item || state.active) return;
-    item.disabled = !available();
-    $('.curation-stage-count', item).textContent = available() ? (state.complete ? '完成' : '可進入') : '未開放';
+    item.disabled = false;
+    $('.curation-stage-count', item).textContent = state.complete ? '完成' : '可進入';
   }
 
   $('.curation-stage-item[data-stage="data"]').addEventListener('click', event => {
     if (!available()) return;
     event.preventDefault(); event.stopImmediatePropagation(); enter();
   }, true);
-  for (const stageId of ['instruction','categorize','podcast']) {
+  for (const stageId of ['instruction','categorize','podcast','writing']) {
     $(`.curation-stage-item[data-stage="${stageId}"]`).addEventListener('click', event => { if (capture(event)) leave(stageId); }, true);
   }
   $('#curation-prev').addEventListener('click', event => { if (capture(event)) go(currentIndex() - 1, true); }, true);
