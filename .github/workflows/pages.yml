@@ -1260,6 +1260,7 @@ jobs:
             workers/sentence-structure/src/catalog.js
           node --test tools/test-sentence-structure-system.mjs
           node tools/test-sentence-structure-trophies.mjs
+          node tools/test-sentence-trophy-milestones.mjs
           node tools/test-horsey-award-dates.mjs
           node tools/test-companion-trophy-directions.mjs
           node --test tools/test-eddy-cosmetics.mjs
