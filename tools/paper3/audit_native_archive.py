@@ -14,7 +14,10 @@ def audit_reader(folder: Path) -> dict:
     markup = (folder / "index.html").read_text(encoding="utf-8")
     issues = []
     level = folder.name.rsplit("-", 1)[-1].upper()
-    cover = re.search(r'class="cover-stamp"><strong>(B[12])</strong><span>([^<]+)</span>', markup)
+    cover = re.search(
+        r'class="cover-stamp">\s*<strong>(B[12])</strong>\s*<span>([^<]+)</span>',
+        markup,
+    )
     expected_section = "EASY SECTION" if level == "B1" else "DIFFICULT SECTION"
     if not cover or cover.groups() != (level, expected_section):
         issues.append("Data File cover section does not match reader")
