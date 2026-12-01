@@ -10,7 +10,7 @@ Stage 4 (Data File / Fact File / 逐句取證) is implemented for the seven appr
 - Runtime source and controller are compressed into a deterministic gzip payload loaded after Stage 3.
 - Stage 4 owns a separate versioned local-storage record. Stage 1–3 storage is read only for handoff and is not migrated or rewritten.
 - Exact targets use scoped, punctuation-tolerant text ranges. CSS Custom Highlights avoid destructive DOM wrapping and permit overlapping evidence without blanket paragraph colouring.
-- Persistent highlighting is limited to the 39 direct Task A/B/C evidence units and 35 explicit Type 6 rejections. All 161 Type 4/5 contextual units still have individual analysis and exact current-step focus but are not blanket-highlighted.
+- Persistent highlighting distinguishes every record class: 39 direct Task A/B/C evidence units retain cyan/yellow/rose, all 35 Type 4 contextual units use pale green, all 126 Type 5 guidance units use standard green, and all 35 Type 6 noise units use the 3 px red strike.
 - Six visual records use explicit selectors for the WhatsApp chronology, plough photograph, thumbs-up approval, interview webpage frame, news/survey browser frame and survey table.
 - Search, free step selection, bookmarks, help drafts, forward/backward recomputation, spotlight, persistence and keyboard navigation use stable IDs.
 - A right-side A/B/C bank accepts only confirmed direct evidence. Type 6, provisional, contextual, duplicated and rejected material is excluded.
@@ -20,7 +20,7 @@ Stage 4 (Data File / Fact File / 逐句取證) is implemented for the seven appr
 - Five-stage rail with Stage 4 active and Stage 5 disabled.
 - Left evidence dock shows the exact excerpt/visual description, Traditional Chinese translation, type, decision and all four analysis explanations.
 - Current evidence remains visibly outlined with spotlight on or off.
-- Persistent colours match the reference architecture: A cyan, B yellow, C rose, contextual/hint green and rejected red strike.
+- Persistent colours match the requested teaching hierarchy: A cyan, B yellow, C rose, Type 4 pale green (`#dff2d8`), Type 5 standard green (`#b9e7aa`) and Type 6 red strike (`#c7222c`). The exact current record retains a separate dark-green outline.
 - Rounded-square A/B/C stamps display confirmed or revised classification state.
 - Four-mask spotlight preserves the dock, rail, bank and exact source region.
 
@@ -49,6 +49,8 @@ The only approved Stage 3 controller change is the rail boundary: Stage 4 become
 - 235/235 stable records parsed with no missing analysis field: manual 22, minutes 44, Ms Ip email 22, WhatsApp 28, resident interview 53, news/survey 34 and O’Conner email 32.
 - 235/235 exact browser targets; zero adjacent/approximate fallbacks.
 - 39 bank rows at completion: A 13, B 13, C 13.
+- 35/35 Type 4 records resolve to 35 pale-green exact ranges.
+- 126/126 Type 5 records resolve to 122 green exact ranges plus all six explicit visual targets.
 - 35/35 Type 6 ranges retain the persistent red strike and remain non-bankable.
 - V3 source SHA-256: `3b3e06c4e54cb52b49427e21216898c687501c9d1fa0821eaeb5e9cdd145b44f`.
 - Rewind, persistence, free access, search, bookmark, help, spotlight, revisions and final lock verified.
