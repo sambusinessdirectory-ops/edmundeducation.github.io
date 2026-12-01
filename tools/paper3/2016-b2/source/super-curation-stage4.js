@@ -15,7 +15,7 @@
   const targetMap = new Map();
   const canonicalModels = new WeakMap();
   const transactionLog = [];
-  const highlightNames = ['stage4-a','stage4-b','stage4-c','stage4-hint','stage4-rejected'];
+  const highlightNames = ['stage4-a','stage4-b','stage4-c','stage4-context','stage4-hint','stage4-rejected'];
   const masks = $$('.curation-mask');
   let spotlightFrame = 0;
   let spotlightUntil = 0;
@@ -183,11 +183,13 @@
   function clearHighlights() {
     if (CSS.highlights) for (const name of highlightNames) CSS.highlights.delete(name);
     currentRangeLayer.replaceChildren();
-    $$('.curation-stage4-current,.curation-stage4-visual-a,.curation-stage4-visual-b,.curation-stage4-visual-c,.curation-stage4-visual-hint,.curation-stage4-visual-rejected').forEach(node => node.classList.remove('curation-stage4-current','curation-stage4-visual-a','curation-stage4-visual-b','curation-stage4-visual-c','curation-stage4-visual-hint','curation-stage4-visual-rejected'));
+    $$('.curation-stage4-current,.curation-stage4-visual-a,.curation-stage4-visual-b,.curation-stage4-visual-c,.curation-stage4-visual-context,.curation-stage4-visual-hint,.curation-stage4-visual-rejected').forEach(node => node.classList.remove('curation-stage4-current','curation-stage4-visual-a','curation-stage4-visual-b','curation-stage4-visual-c','curation-stage4-visual-context','curation-stage4-visual-hint','curation-stage4-visual-rejected'));
   }
   function highlightKind(record) {
     if (record.type === 6) return 'rejected';
     if (record.task && record.bankEligible) return record.task.toLowerCase();
+    if (record.type === 5) return 'hint';
+    if (record.type === 4) return 'context';
     return null;
   }
   function renderCurrentFocus() {
@@ -215,7 +217,7 @@
   }
   function renderHighlights() {
     clearHighlights();
-    const groups = {a:[],b:[],c:[],hint:[],rejected:[]};
+    const groups = {a:[],b:[],c:[],context:[],hint:[],rejected:[]};
     for (const record of records.slice(0, currentIndex() + 1)) {
       const target = targetMap.get(record.id);
       const kind = highlightKind(record);
@@ -454,6 +456,13 @@
       const rejected=CSS.highlights?.get('stage4-rejected');
       const rejectedRanges=rejected?[...rejected]:[];
       return {id:record.id,type:record.type,bankEligible:record.bankEligible,activeRangeCount:active?.ranges.length||0,currentOutlineCount:currentRangeLayer.childElementCount,currentCustomHighlight:CSS.highlights?.has('stage4-current')||false,rejectedRangeCount:rejectedRanges.length,activeRangesInRejected:record.type!==6||active.ranges.every(range=>rejectedRanges.includes(range))};
+    },
+    getPersistentHighlightAudit:()=>{
+      const ranges=kind=>[...(CSS.highlights?.get(`stage4-${kind}`)||[])];
+      const context=ranges('context'),hint=ranges('hint'),rejected=ranges('rejected');
+      const covered=(record,kind,painted)=>{const target=targetMap.get(record.id);return target.ranges.length?target.ranges.every(range=>painted.includes(range)):target.elements.length>0&&target.elements.every(element=>element.classList.contains(`curation-stage4-visual-${kind}`));};
+      const missing=(type,kind,painted)=>records.filter(record=>record.type===type&&!covered(record,kind,painted)).map(record=>record.id);
+      return {contextRangeCount:context.length,hintRangeCount:hint.length,rejectedRangeCount:rejected.length,contextVisualCount:$$('.curation-stage4-visual-context').length,hintVisualCount:$$('.curation-stage4-visual-hint').length,rejectedVisualCount:$$('.curation-stage4-visual-rejected').length,contextMissing:missing(4,'context',context),hintMissing:missing(5,'hint',hint),rejectedMissing:missing(6,'rejected',rejected)};
     },
     getState:()=>({...state,position:currentIndex(),stepId:current().id,completedIds:completedIds(),bankIds:records.slice(0,currentIndex()+(state.complete?1:0)).filter(record=>record.bankEligible).map(record=>record.id)}),
     enter,leave:()=>leave({switchStage:true}),next,prev:()=>go(currentIndex()-1,true),goById:id=>{const record=byId.get(id);if(record)go(record.index,true);},
