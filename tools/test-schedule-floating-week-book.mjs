@@ -5,32 +5,48 @@ import test from 'node:test';
 const html = await readFile(new URL('../schedule-system.html', import.meta.url), 'utf8');
 const css = await readFile(new URL('../schedule-week-book-launcher.css', import.meta.url), 'utf8');
 const js = await readFile(new URL('../schedule-system.js', import.meta.url), 'utf8');
-const handAsset = new URL('../homework-eddy/eddy-week-book-hands-v1.webp', import.meta.url);
+const hoofAsset = new URL('../homework-eddy/eddy-week-book-hooves-wide-v2.webp', import.meta.url);
 
 test('replaces the schedule help launcher with an accessible week book', () => {
+  const launcher = html.match(/<button class="week-book-launcher"[\s\S]*?<\/button>/)?.[0] || '';
   assert.match(html, /data-floating-week-chart/);
   assert.match(html, /aria-label="營地週曆 · 選擇星期"/);
   assert.match(html, /aria-controls="week-chart"/);
+  assert.doesNotMatch(launcher, /<img|hands|hooves/, 'the bottom-left book must not contain hands or hooves');
   assert.match(css, /\.learning-question-launcher\s*\{[\s\S]*display:\s*none\s*!important/);
   assert.match(js, /legacy\.onclick=null;legacy\.remove\(\)/);
 });
 
 test('uses the existing shared week-chart dialog controller', () => {
   assert.equal((html.match(/<dialog id="week-chart"/g) || []).length, 1);
-  assert.match(js, /floatingChartTrigger\?\.addEventListener\('click',\(\)=>\{[\s\S]*openWeekChart\(floatingChartTrigger\)/);
+  assert.match(js, /floatingChartTrigger\?\.addEventListener\('click',openFloatingWeekBook\)/);
+  assert.match(js, /chartOpening=false;openWeekChart\(floatingChartTrigger\)/);
   assert.match(js, /if\(chart\.open\|\|chartOpening\)return/);
   assert.match(js, /requestAnimationFrame\(\(\)=>returnTarget\?\.focus/);
-  assert.match(js, /floatingOpenTimer=window\.setTimeout\([\s\S]*190\)/);
+  assert.match(js, /WEEK_BOOK_OPENING_MS=980/);
+  assert.match(js, /if\(chart\.open\|\|chartOpening\|\|weekBookOpeningTimer\)return/);
 });
 
-test('includes hand-led cover motion, discoverability and reduced-motion fallback', async () => {
-  assert.match(html, /eddy-week-book-hands-v1\.webp/);
+test('uses compact first-person Eddy hooves only in the centred opening sequence', async () => {
+  assert.match(html, /data-week-book-opening/);
+  assert.match(html, /eddy-week-book-hooves-wide-v2\.webp/);
+  assert.match(html, /class="week-book-opening-hooves"/);
+  assert.match(css, /@keyframes week-book-first-person-hooves/);
+  assert.match(css, /@keyframes week-book-centre-flight/);
+  assert.match(css, /@keyframes week-book-centre-cover-open/);
+  assert.match(css, /rotateY\(-168deg\)/);
+  assert.match(js, /--week-book-from-x/);
+  assert.match(js, /weekBookOpeningStage\.hidden=false/);
+  assert.ok((await stat(hoofAsset)).size > 1_000);
+  assert.ok((await stat(hoofAsset)).size < 250_000);
+});
+
+test('keeps book discoverability and a reduced-motion fallback', () => {
   assert.match(css, /rotateY\(-72deg\)/);
   assert.match(css, /week-book-micro-peek/);
   assert.match(css, /prefers-reduced-motion:\s*reduce/);
   assert.match(css, /opacity:\s*\.18/);
-  assert.ok((await stat(handAsset)).size > 1_000);
-  assert.ok((await stat(handAsset)).size < 250_000);
+  assert.match(css, /week-book-stage-reduced/);
 });
 
 test('keeps safe-area spacing and hides behind the calendar backdrop', () => {
@@ -39,4 +55,9 @@ test('keeps safe-area spacing and hides behind the calendar backdrop', () => {
   assert.match(css, /\.week-book-launcher\.is-calendar-open[\s\S]*visibility:\s*hidden/);
   assert.match(js, /setWeekChartExpanded\(true\)/);
   assert.match(js, /setWeekChartExpanded\(false\)/);
+});
+
+test('cache-busts the centred opening assets together', () => {
+  assert.match(html, /schedule-week-book-launcher\.css\?v=20261202-center-open2/);
+  assert.match(html, /schedule-system\.js\?v=20261202-center-open2/);
 });
