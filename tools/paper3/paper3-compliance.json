@@ -810,7 +810,7 @@
     },
     {
       "path": "paper3/2015-b2/stage5-content-ledger.json",
-      "sha256": "a9a4b4c3a62c231c6d464201a1998f124cb1c1750e2f20a9ef907b3d247639ce",
+      "sha256": "38f13e34cb067c3fa244943a68e3994d295b750972659a00b318779c5295aaac",
       "requirements": [
         "V7-SRC-01",
         "V7-EVID-01",
@@ -3490,7 +3490,7 @@
       "id": "P3-2015-P5-LEDGER",
       "path": "paper3/2015-b2/stage5-content-ledger.json",
       "status": "verified",
-      "sha256": "a9a4b4c3a62c231c6d464201a1998f124cb1c1750e2f20a9ef907b3d247639ce",
+      "sha256": "38f13e34cb067c3fa244943a68e3994d295b750972659a00b318779c5295aaac",
       "requirementIds": [
         "V7-SRC-01",
         "V7-EVID-01",
