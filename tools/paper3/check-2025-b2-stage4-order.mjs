@@ -31,12 +31,20 @@ function validateRouteSpec(spec){
     assert.equal(detour.destinationAlreadyRead,true,'every detour destination is already read');
     assert.equal(detour.exactReturn,true,'every detour has an exact return');
   }
+  assert.equal(spec.podcastBoundary.reviews.length,spec.podcastBoundary.stage4ReviewCount,'Podcast review register matches its count');
+  for(const review of spec.podcastBoundary.reviews){
+    const completePhase=spec.sources.filter(source=>source.phase===review.task).map(source=>source.sourceId);
+    assert.deepEqual(review.precedingSourceSet,completePhase,`Podcast review ${review.id} follows the complete ${review.task} reading line`);
+    assert.ok(review.cueIds.length>0,`Podcast review ${review.id} has content points`);
+    assert.ok(review.bankableCueIds.every(id=>review.cueIds.includes(id)),`Podcast review ${review.id} bankable points belong to the reviewed field`);
+  }
 }
 
 validateRouteSpec(route);
 assert.throws(()=>validateRouteSpec({...route,sources:[route.sources[0],route.sources[6],...route.sources.slice(1,6),route.sources[7]].map((source,index)=>({...source,position:index+1}))}),/route phases never move backward/,'counterfactual early-C route must fail');
 assert.throws(()=>validateRouteSpec({...route,detours:[{...route.detours[0],destinationAlreadyRead:false}]}),/already read/,'counterfactual forward detour must fail');
 assert.throws(()=>validateRouteSpec({...route,progressiveRevisions:[{sourceId:'invalid',from:['A'],triggerRecordId:'invalid',add:'B',to:['A','B','C']}]}),/exact newly discovered task/,'counterfactual final-state jump must fail');
+assert.throws(()=>validateRouteSpec({...route,podcastBoundary:{...route.podcastBoundary,reviews:route.podcastBoundary.reviews.map((review,index)=>index?review:{...review,precedingSourceSet:['duncan-henley-emails']})}}),/complete A reading line/,'counterfactual Podcast review after only the Boss-named starting source must fail');
 
 const lessonDir=path.join(root,'paper3/2025-b2');
 const dom=new JSDOM(fs.readFileSync(path.join(lessonDir,'index.html'),'utf8'),{
@@ -63,17 +71,18 @@ for(const file of [
 ]) window.eval(fs.readFileSync(path.join(lessonDir,file),'utf8'));
 
 let controller=fs.readFileSync(path.join(lessonDir,'super-curation.js'),'utf8');
-const exposure="window.__STAGE4_ORDER_AUDIT={steps,v4DataIds,sanitize}; ";
+const exposure="window.__STAGE4_ORDER_AUDIT={steps,v4DataIds,sanitize,podcastCues,reachedPodcastReviewCues}; ";
 const anchor="if(new URLSearchParams(location.search).get('curation')==='1')setOpen(true);";
 assert.ok(controller.includes(anchor),'audit exposure anchor exists');
 controller=controller.replace(anchor,exposure+anchor);
 window.eval(controller);
 
-const {steps,v4DataIds,sanitize}=window.__STAGE4_ORDER_AUDIT;
+const {steps,v4DataIds,sanitize,podcastCues,reachedPodcastReviewCues}=window.__STAGE4_ORDER_AUDIT;
 const data=steps.data;
 assert.equal(data.length,route.displayedStepCount,'displayed Stage 4 count');
 assert.equal(data.filter(step=>step.section&&!step.confirmed).length,route.sourceUnitCount,'primary source-unit count');
 assert.equal(data.filter(step=>step.confirmed).length,route.confirmedRevisitCount,'confirmation-revisit count');
+assert.equal(data.filter(step=>step.podcastReview).length,route.podcastBoundary.stage4ReviewCount,'Podcast-review count');
 assert.equal(data.filter(step=>step.routeVisit).length,route.detourCount,'detour count');
 assert.equal(data.filter(step=>step.routeReturn).length,route.returnCount,'return count');
 assert.equal(data.filter(step=>step.finalAudit).length,route.finalAuditCount,'final-audit count');
@@ -89,6 +98,29 @@ for(const source of route.sources){
   assert.ok(sourceSteps.length>0,`${source.sourceId} has source units`);
   assert.ok(sourceSteps.every(step=>step.routePhase===source.phase),`${source.sourceId} keeps its approved reading phase`);
 }
+
+const reviews=data.filter(step=>step.podcastReview);
+assert.deepEqual(Array.from(reviews,step=>step.id),route.podcastBoundary.reviews.map(review=>review.id),'runtime Podcast reviews equal the independent boundary register');
+for(const approved of route.podcastBoundary.reviews){
+  const review=reviews.find(step=>step.id===approved.id);
+  assert.equal(review.field,approved.field,`${approved.id} targets the approved Stage 3 field`);
+  assert.equal(review.task,approved.task,`${approved.id} keeps the approved task`);
+  assert.deepEqual(Array.from(review.cueIds),approved.cueIds,`${approved.id} reads every approved content point`);
+  assert.deepEqual(Array.from(review.bankableCueIds),approved.bankableCueIds,`${approved.id} distinguishes direct arguments from context`);
+  assert.ok(review.chapter==='data'&&!review.cue,`${approved.id} is a Stage 4 retrieval step, not an audio cue`);
+  const precedingIndexes=approved.precedingSourceSet.map(sourceId=>Math.max(...primary.filter(step=>step.section===sourceId).map(step=>step.index)));
+  const followingIndexes=approved.followingSourceSet.filter(sourceId=>sourceId!=='final-audit').map(sourceId=>Math.min(...primary.filter(step=>step.section===sourceId).map(step=>step.index)));
+  assert.ok(precedingIndexes.every(index=>index<review.index),`${approved.id} follows its complete preceding source set`);
+  assert.ok(followingIndexes.every(index=>review.index<index),`${approved.id} precedes its following source set`);
+  if(approved.followingSourceSet.includes('final-audit'))assert.ok(review.index<data.at(-1).index,`${approved.id} precedes the final audit`);
+  assert.deepEqual(Array.from(reachedPodcastReviewCues(review,[]),cue=>cue.id),[],`${approved.id} reveals no unheard generated notes`);
+  const firstCue=approved.cueIds[0];
+  assert.deepEqual(Array.from(reachedPodcastReviewCues(review,[`cue-${firstCue}`]),cue=>cue.id),[firstCue],`${approved.id} projects only the reached content point`);
+  assert.ok(approved.cueIds.every(id=>podcastCues.some(cue=>cue.id===id&&cue.field===approved.field)),`${approved.id} references real cues in its exact field`);
+}
+const earlyA=data.findIndex(step=>step.id==='2025-data-review-podcast-wellness');
+const lastA=Math.max(...primary.filter(step=>['duncan-henley-emails','wellness-poster','student-interview'].includes(step.section)).map(step=>step.index));
+assert.ok(earlyA>lastA,'counterfactual early Task A Podcast review after only the Boss source is rejected by the approved runtime boundary');
 
 const structural=data.filter(step=>step.routeVisit||step.routeReturn);
 assert.equal(structural.length,2,'only one route/return pair remains');
@@ -119,6 +151,7 @@ for(const revision of route.progressiveRevisions){
 
 assert.equal(data.at(-1).id,'2025-data-stage4-evidence-audit-complete','final audit is the last Stage 4 step');
 assert.equal(data.at(-1).finalAudit,true,'last step is explicitly an audit');
+assert.equal(data.at(-1).target,primary.at(-1).target,'final audit remains anchored to the last Data File source rather than the Podcast review field');
 
 for(let oldIndex=0;oldIndex<v4DataIds.length;oldIndex++){
   const migrated=sanitize({sequenceVersion:4,chapter:'data',positions:{data:oldIndex},completed:[],visited:[],bookmarks:[],evidence:{A:[],B:[],C:[]},heard:[],categories:{}});
@@ -129,7 +162,7 @@ for(let oldIndex=0;oldIndex<v4DataIds.length;oldIndex++){
 console.log(JSON.stringify({
   ok:true,
   sourceRuns,
-  counts:{displayed:data.length,primary:primary.length,confirmed:data.filter(step=>step.confirmed).length,detours:data.filter(step=>step.routeVisit).length,returns:data.filter(step=>step.routeReturn).length,audits:data.filter(step=>step.finalAudit).length},
+  counts:{displayed:data.length,primary:primary.length,confirmed:data.filter(step=>step.confirmed).length,podcastReviews:reviews.length,detours:data.filter(step=>step.routeVisit).length,returns:data.filter(step=>step.routeReturn).length,audits:data.filter(step=>step.finalAudit).length},
   detour:{origin:origin.id,destination:destination.id,originStep:origin.index+1,destinationStep:destination.index+1},
   migration:{fromVersion:4,oldStepCount:v4DataIds.length,checkedPositions:v4DataIds.length}
 },null,2));

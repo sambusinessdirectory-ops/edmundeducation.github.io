@@ -42,7 +42,14 @@ The two p.10 documents remain separate sources. Sharing a printed page does not 
 
 ## Podcast boundary decision
 
-No extra Podcast review step is inserted into Stage 4. The 2025 product has a complete, independent Stage 3 Podcast chapter before Stage 4, and its reached Task A and Task C notes remain visible and bankable. Duplicating those cue transactions in Stage 4 would replay or manufacture a second listening boundary. This decision is paper-specific and must not be copied to a paper whose listening notes require an explicit Stage 4 retrieval event.
+Stage 4 contains two cumulative Podcast reading steps. They reread task-relevant notes already reached and saved in Stage 3; they do not replay audio, move the Podcast cursor, regenerate answers, or analyse the full transcript as a new source.
+
+| Review | Field | Boundary | Content |
+|---|---|---|---|
+| `2025-data-review-podcast-wellness` | `wellness` · Task A | After the complete A line (Duncan-Henley emails, poster and student interview), before WhatsApp begins B | July; after exams; Relax and Recover; Yoga and Meditation; focus/attention benefit; two famous instructors with names unconfirmed |
+| `2025-data-review-podcast-parents` | `parents` · Task C | After the complete C line (Duncan-Singh emails and Influator blog), before the final audit | Pending Singh-record check; briefing; school app correction; Nico's letter role. Only briefing and app are direct bankable content points. |
+
+The Asian Games slogan, opening event, speech topic and post-speech fields are still read in Stage 3 but are B1/noise for these three B2 writing tasks. There is no Task B Podcast field. The count and positions therefore come from the 2025 field classifications, not from mechanically copying the three 2012 reviews.
 
 ## Progressive revision register
 
@@ -79,10 +86,11 @@ The seven former forward visits are removed from the displayed sequence. Their o
 | Primary source units | 215 |
 | Complete source runs | 8 |
 | Confirmation revisits | 4 |
+| Podcast cumulative reviews | 2 |
 | Legal detours | 1 |
 | Exact returns | 1 |
 | Final audits | 1 |
-| Displayed Stage 4 steps | 222 |
+| Displayed Stage 4 steps | 224 |
 
 The final audit is the last Stage 4 step and is the only Stage 4 transition point into Stage 5.
 
@@ -94,13 +102,15 @@ The final audit is the last Stage 4 step and is the only Stage 4 transition poin
 | 26-29 | Four confirmation revisits for the completed Duncan-Henley thread |
 | 30-47 | 2024 Wellness Month poster |
 | 48-93 | Campus TV interview |
-| 94-127 | WhatsApp chat |
-| 128-137 | Sports email |
-| 138-181 | Sports magazine article |
-| 182-200 | Duncan-Singh emails before the comparison |
-| 201 | Backward visit to the already-read WhatsApp beach evidence |
-| 202 | Exact return to the Duncan-Singh origin sentence |
-| 203-209 | Remaining Duncan-Singh emails |
-| 210-221 | Influator blog |
-| 222 | Final Stage 4 evidence audit |
+| 94 | Task A Podcast reading: completed Wellness Month field |
+| 95-128 | WhatsApp chat |
+| 129-138 | Sports email |
+| 139-182 | Sports magazine article |
+| 183-201 | Duncan-Singh emails before the comparison |
+| 202 | Backward visit to the already-read WhatsApp beach evidence |
+| 203 | Exact return to the Duncan-Singh origin sentence |
+| 204-210 | Remaining Duncan-Singh emails |
+| 211-222 | Influator blog |
+| 223 | Task C Podcast reading: completed Parent Involvement field |
+| 224 | Final Stage 4 evidence audit |
 

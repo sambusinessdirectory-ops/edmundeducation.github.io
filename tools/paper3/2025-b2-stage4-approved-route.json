@@ -8,10 +8,32 @@
   "detourCount": 1,
   "returnCount": 1,
   "finalAuditCount": 1,
-  "displayedStepCount": 222,
+  "displayedStepCount": 224,
   "podcastBoundary": {
-    "stage4ReviewCount": 0,
-    "reason": "The complete Podcast chapter is an independently completed Stage 3 before Stage 4. Its reached Task A and Task C notes remain visible and bankable; Stage 4 adds no duplicate review transaction."
+    "stage4ReviewCount": 2,
+    "reason": "Stage 4 cumulatively rereads the task-relevant note fields already reached in Stage 3. Reviews project saved notes without replaying audio or moving the Stage 3 cursor, and follow the complete paper-specific reading line rather than only the Boss-named starting source.",
+    "reviews": [
+      {
+        "id": "2025-data-review-podcast-wellness",
+        "field": "wellness",
+        "task": "A",
+        "precedingSourceSet": ["duncan-henley-emails", "wellness-poster", "student-interview"],
+        "followingSourceSet": ["whatsapp-chat", "sports-email", "sports-article"],
+        "cueIds": ["july", "after-exams", "theme", "yoga", "focus", "instructors"],
+        "bankableCueIds": ["july", "after-exams", "theme", "yoga", "focus", "instructors"],
+        "whyThisBoundary": "The Wellness Month field is Task A evidence. It is reread only after all three known Task A sources are complete and before the Task B line begins."
+      },
+      {
+        "id": "2025-data-review-podcast-parents",
+        "field": "parents",
+        "task": "C",
+        "precedingSourceSet": ["duncan-singh-emails", "influator-blog"],
+        "followingSourceSet": ["final-audit"],
+        "cueIds": ["parent-records", "briefing", "app", "letter"],
+        "bankableCueIds": ["briefing", "app"],
+        "whyThisBoundary": "The Parent Involvement field is Task C evidence. It is reread after both known Task C sources so the pending-responsibility instruction can be resolved against the Singh email before the final audit."
+      }
+    ]
   },
   "sources": [
     {

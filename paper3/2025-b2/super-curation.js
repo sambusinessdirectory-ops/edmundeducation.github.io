@@ -263,6 +263,18 @@
   };
   steps.data=addConfirmedRevisits(rawDataSteps.slice().sort(approvedSourceOrder));
 
+  // Stage 4 rereads the task-relevant Stage 3 note fields only after the complete
+  // paper-specific reading line. These are cumulative retrieval steps, not audio cues.
+  const stage4PodcastReviews=[
+    {id:'2025-data-review-podcast-wellness',task:'A',routePhase:'A',field:'wellness',afterSource:'student-interview',beforeSource:'whatsapp-chat',title:'Podcast 回看 · 健康月內容點',quote:'回看 Stage 3 已完成的健康月筆記',cueIds:['july','after-exams','theme','yoga','focus','instructors'],bankableCueIds:['july','after-exams','theme','yoga','focus','instructors']},
+    {id:'2025-data-review-podcast-parents',task:'C',routePhase:'C',field:'parents',afterSource:'influator-blog',beforeSource:'final-audit',title:'Podcast 回看 · 家長參與內容點',quote:'回看 Stage 3 已完成的家長參與筆記',cueIds:['parent-records','briefing','app','letter'],bankableCueIds:['briefing','app']}
+  ];
+  for(const review of stage4PodcastReviews){
+    const boundary=steps.data.findLastIndex(step=>step.section===review.afterSource);
+    if(boundary<0)continue;
+    steps.data.splice(boundary+1,0,{...review,chapter:'data',podcastReview:true,page:3,target:$(`#notes-${review.field}`),type:0});
+  }
+
   // Stage 4 detours are comparisons with already-read evidence. All former forward previews are omitted.
   const legalSourceRoutes={
     'duncan-singh-emails-11':{page:8,task:'B',name:'三個候選海灘',destinationRecordId:'whatsapp-chat-14'}
@@ -275,7 +287,7 @@
       {id:`route-visit-${cue.id}`,chapter:'data',routeVisit:true,routeFrom:cue.id,route:cue.route,page:route.page,quote:destination.quote,title:`回看已讀資料 · ${route.name}`,target:destination.target,type:5,routePhase:cue.routePhase},
       {id:`route-return-${cue.id}`,chapter:'data',routeReturn:true,routeFrom:cue.id,route:cue.route,page:cue.page,quote:cue.quote,title:'返回原句 · 繼續閱讀',target:cue.target,type:5,routePhase:cue.routePhase});
   }
-  const finalSourceStep=steps.data.findLast(step=>!step.routeVisit&&!step.routeReturn&&!step.confirmed);
+  const finalSourceStep=steps.data.findLast(step=>step.section&&!step.routeVisit&&!step.routeReturn&&!step.confirmed);
   steps.data.push({id:'2025-data-stage4-evidence-audit-complete',chapter:'data',finalAudit:true,title:'Stage 4 證據審核完成',page:10,quote:'八個資料來源已按 Task A、B、C 閱讀線完整審核；下一階段才開始寫作。',target:finalSourceStep?.target||$('#page-10 .page-heading h2'),type:5,task:null,routePhase:null});
   // After the guided answer pauses, every transcript sentence has its own optional review step.
   const transcriptKind=(page,quote)=>{
@@ -758,8 +770,10 @@
     if(audio.readyState>=1)play();else{audio.addEventListener('loadedmetadata',play,{once:true});audio.load();}
   }
 
-  const dataUnitLabel=step=>step.finalAudit?'最終審核':step.type>=1&&step.type<=3?`本句支援 Task ${'ABC'[step.type-1]}`:step.type>=4?`類型 ${step.type} · ${step.type===4?'語氣／關係':step.type===5?'提示／更新':'噪音／不採用'}`:'補充原文單位';
-  const pageLabel=step=>step.essaySource?`範文取證 · ${step.page<=11?`Data File 第 ${step.page} 頁`:`錄音稿 ${step.page-11}`}`:step.essay?`Task ${step.task} 參考範文 · 第 ${step.essayNumber} 句`:step.cue?'聆聽筆記表 · 會議錄音':step.sourceJump?(step.page===3?'錄音來源 · 第 3 頁':`Data File 第 ${step.page} 頁 · 暫標 Task ${step.tagTask}`):step.chapter==='data'?`${step.page?`Data File 第 ${step.page} 頁 · `:''}${step.routePhase?`Task ${step.routePhase} 閱讀線 · `:''}${dataUnitLabel(step)}`:step.page?`Data File ${step.page<=11?`第 ${step.page} 頁`:`附加錄音稿 ${step.page-11}`} · ${step.chapter==='podcast'?'Podcast':step.task?`Task ${step.task}`:''}`:'寫作練習';
+  const reachedPodcastReviewCues=(step,heardIds=state.heard)=>podcastCues.filter(cue=>step.podcastReview&&step.cueIds.includes(cue.id)&&heardIds.includes(`cue-${cue.id}`));
+  const podcastReviewQuote=step=>{const value=$(`#notes-${step.field}`)?.value.trim();return value||'尚未有已聽取並儲存的 Podcast 筆記。';};
+  const dataUnitLabel=step=>step.finalAudit?'最終審核':step.podcastReview?`Podcast 累積回看 · Task ${step.task}`:step.type>=1&&step.type<=3?`本句支援 Task ${'ABC'[step.type-1]}`:step.type>=4?`類型 ${step.type} · ${step.type===4?'語氣／關係':step.type===5?'提示／更新':'噪音／不採用'}`:'補充原文單位';
+  const pageLabel=step=>step.essaySource?`範文取證 · ${step.page<=11?`Data File 第 ${step.page} 頁`:`錄音稿 ${step.page-11}`}`:step.essay?`Task ${step.task} 參考範文 · 第 ${step.essayNumber} 句`:step.cue?'聆聽筆記表 · 會議錄音':step.sourceJump?(step.page===3?'錄音來源 · 第 3 頁':`Data File 第 ${step.page} 頁 · 暫標 Task ${step.tagTask}`):step.podcastReview?`Stage 4 · Task ${step.task} 閱讀線 · Podcast 筆記回看`:step.chapter==='data'?`${step.page?`Data File 第 ${step.page} 頁 · `:''}${step.routePhase?`Task ${step.routePhase} 閱讀線 · `:''}${dataUnitLabel(step)}`:step.page?`Data File ${step.page<=11?`第 ${step.page} 頁`:`附加錄音稿 ${step.page-11}`} · ${step.chapter==='podcast'?'Podcast':step.task?`Task ${step.task}`:''}`:'寫作練習';
   function explanation(step){
     const box=$('#curation-explanation');box.replaceChildren();$('#curation-step-actions').replaceChildren();
     const add=(text,cls='')=>{const sentences=cls==='curation-translation'?[String(text)]:String(text).split(/(?<=。)(?![」』\]])/u).filter(Boolean);for(const sentence of sentences){const p=el('p',cls,sentence);box.append(p);}};
@@ -783,9 +797,18 @@
     }else if(step.chapter==='podcast'){
       if(step.cue){add(`聽到「${step.cue.quote}」後，錄音會暫停並寫入${step.cue.field?`「${$(`label[for=\"notes-${step.cue.field}\"]`)?.textContent.trim()}」`:'筆記表'}。`,'curation-process');add(step.cue.help);add('看清寫下的內容，再按「下一步」繼續播放到下一個關鍵點。');}
       else {add('完整錄音稿複習：先問這句是 Task A、B、C 的內容，還是更正、提示或干擾。','curation-process');const q=step.quote;if(step.bankTask)add(`這句經前後文確認，可支援 Task ${step.bankTask}。記下關鍵詞，按「下一步」才收入證據庫。`);else if(/hiking/i.test(q))add('這只是提議；後面以七月炎熱為由否定。不要採用。');else if(/school website/i.test(q))add('這是未更正的說法。繼續聽下一句，再決定報名途徑。');else if(/responsibilities|Mr Singh/i.test(q))add('這裡說話者尚未確認義工職責。先標記疑問，再去 Singh 電郵核對。');else if(/Asian Games|October|slogan|guest speaker/i.test(q))add('這句談亞運週。它在完整錄音中有用，但不是此 B2 三篇健康月寫作的內容點。');else add('暫時保留語境；核對說話者、時間和後面的更新。若沒有直接證明寫作要求，不要收入內容點。');}
+    }else if(step.podcastReview){
+      const reached=reachedPodcastReviewCues(step);
+      add(`已完成 Task ${step.task} 的整條 Data File 閱讀線。現在回看 Stage 3「${step.field==='wellness'?'健康月':'家長參與'}」欄內已聽取並儲存的內容點；這一步不會播放錄音或移動播放位置。`,'curation-process');
+      if(!reached.length)add('目前沒有已到達的對應 Podcast 筆記。先返回 Stage 3 完成聆聽；Stage 4 不會預先顯示答案。','curation-caution');
+      else for(const cue of reached){
+        const bankable=step.bankableCueIds.includes(cue.id);
+        add(`${bankable?'可用內容點':'核對／任務語境'}：${cue.note}`,bankable?'curation-result':'curation-caution');
+      }
+      add('Podcast 筆記仍由 Stage 3 擁有；倒退至這個邊界之前時，Stage 4 的可見投影會回到尚未進行這次累積回看的狀態。');
     }else if(step.finalAudit){
       add('八個資料來源已按批准的 Task A、B、C 閱讀線完整處理；所有跨任務關係只在其證據首次出現時追加。','curation-process');
-      add('已核對 215 個原始來源單位、四個確認回看步驟，以及一組只通往已讀資料的比較／返回。下一步才可進入 Stage 5 寫作。','curation-result');
+      add('已核對 215 個原始來源單位、四個確認回看步驟、兩個 Podcast 累積回看，以及一組只通往已讀資料的比較／返回。下一步才可進入 Stage 5 寫作。','curation-result');
     }else if(step.chapter==='data'){
       if(step.routePhase)add(`文件路線：Task ${step.routePhase} 閱讀線。這是開啟整份文件的理由；本句的直接任務與證據類型仍按下方分析獨立判斷。`,'curation-process');
       if(step.record){
@@ -996,7 +1019,7 @@
     $('#curation-bookmark-jump').textContent=state.bookmarks.length?`${state.bookmarks.length} 個書籤　⌄`:'選擇書籤　⌄';
     const taskJump=$('#curation-task-jump');taskJump.replaceChildren();taskJump.hidden=!['data','writing'].includes(state.chapter);if(!taskJump.hidden)for(const t of 'ABC'){const first=steps[state.chapter].find(x=>state.chapter==='data'?x.routePhase===t:x.task===t);if(!first)continue;const b=el('button','',`Task ${t}`);b.type='button';b.dataset.step=String(first.index);b.addEventListener('click',()=>go(first.index));taskJump.append(b);}
     $('#curation-step-count').textContent=`${state.positions[state.chapter]+1} / ${steps[state.chapter].length} · ${state.completed.filter(id=>steps[state.chapter].some(s=>s.id===id)).length} 已完成`;
-    $('#curation-source').textContent=pageLabel(step);$('#curation-title').textContent=step.title;$('#curation-quote').textContent=step.quote;
+    $('#curation-source').textContent=pageLabel(step);$('#curation-title').textContent=step.title;$('#curation-quote').textContent=step.podcastReview?podcastReviewQuote(step):step.quote;
     $('#curation-quote').hidden=step.chapter==='categorize'||step.sourceJump;
     $('#curation-bookmark').textContent=state.bookmarks.includes(step.id)?'★':'☆';$('#curation-bookmark').setAttribute('aria-pressed',String(state.bookmarks.includes(step.id)));
     $('#curation-prev').disabled=step.index===0;$('#curation-next').disabled=!!(step.cue&&!state.heard.includes(step.id));$('#curation-next').textContent=step.index===steps[state.chapter].length-1?(stageIndex===chapters.length-1?'返回第一章 ↺':'完成本章 ✓'):'下一步 →';
