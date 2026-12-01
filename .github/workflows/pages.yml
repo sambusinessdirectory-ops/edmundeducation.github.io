@@ -1597,7 +1597,7 @@ jobs:
           node tools/test-dse-speaking-source-layouts.mjs
           node tools/test-dse-2024-illustrations.mjs
 
-      - name: Validate Speaking sticky recorder, repeated recordings and private storage
+      - name: Validate Speaking compact recorder, repeated recordings and private storage
         if: ${{ !contains(inputs.release_tags, '[fast-deploy]') }}
         run: |
           node tools/test-speaking-recorder-workflow.mjs

@@ -7,6 +7,7 @@ const toolsDir = path.dirname(fileURLToPath(import.meta.url));
 const siteDir = path.resolve(toolsDir, "..");
 const source = readFileSync(path.join(siteDir, "speaking-system.js"), "utf8");
 const css = readFileSync(path.join(siteDir, "speaking-system.css"), "utf8");
+const html = readFileSync(path.join(siteDir, "speaking-system.html"), "utf8");
 const worker = readFileSync(path.join(siteDir, "workers/speaking-system/src/index.js"), "utf8");
 const sql = readFileSync(path.join(siteDir, "supabase-speaking-system.sql"), "utf8");
 
@@ -27,9 +28,8 @@ assert.match(source, /data-download-page-recording/);
 assert.match(source, /儲存這段錄音/);
 assert.match(source, /＋ 再錄一段/);
 assert.match(source, /if \(!\(await preflightRecordingQuota\(\)\)\) return;/, "every new recording must retain the per-student quota preflight");
-assert.match(source, /EDMUND_SPEAKING_PERFORMANCE_INDICATOR\?\.snapshot\?\.\(\)/, "saving a recording must snapshot its current checklist");
-assert.match(source, /form\.append\("performanceChecklist", JSON\.stringify\(performanceChecklist\)\)/, "the snapshot must travel with the recording upload");
-assert.match(source, /function renderAttemptPerformanceChecklist\(attempt\)/, "My Recordings must render the saved checklist");
+assert.doesNotMatch(html, /speaking-performance-indicator\.(?:css|js)/, "practice and recording views must not load the performance indicator");
+assert.doesNotMatch(source, /renderAttemptPerformanceChecklist/, "My Recordings must not render performance indicators");
 
 const part1 = sourceBetween("function renderPart1Exercise(", "function renderPart3Model(");
 assert.ok(part1.indexOf("${renderRecorderCard(exercise)}") < part1.indexOf('<section class="part1-dialogue-stage"'), "Part 1 recorder should be reachable before its long dialogue");
@@ -41,23 +41,29 @@ assert.ok(standard.indexOf("${renderRecorderCard(exercise)}") < standard.indexOf
 const baseRecorderCss = css.match(/\.recorder-card \{([\s\S]*?)\n\}/)?.[1] || "";
 assert.ok(baseRecorderCss, "base recorder styles must remain available");
 assert.doesNotMatch(baseRecorderCss, /position:\s*sticky/, "the Speaking recorder must not use sticky positioning");
-assert.match(css, /\.recorder-card-anchor \{[\s\S]*?display: block;[\s\S]*?height: 0;[\s\S]*?pointer-events: none;/, "the dock sentinel must remain measurable before scrolling");
-assert.match(css, /\.recorder-card\.is-floating \{[\s\S]*?position: fixed;[\s\S]*?right: max\(18px, env\(safe-area-inset-right\)\);[\s\S]*?bottom: calc\(var\(--recorder-floating-bottom, 12px\) \+ env\(safe-area-inset-bottom\)\);[\s\S]*?max-height: min\(70vh, 620px\);/);
-assert.match(css, /\.exercise-view\.has-floating-recorder \{[\s\S]*?padding-bottom: var\(--floating-recorder-reserve, 0\)/, "floating controls must reserve scroll room instead of permanently hiding the final content");
+assert.match(css, /\.recorder-dock \{[\s\S]*?position: fixed;[\s\S]*?right: max\(18px, env\(safe-area-inset-right\)\);[\s\S]*?bottom: calc\(18px \+ env\(safe-area-inset-bottom\)\);/, "the compact recorder launcher must stay at the bottom right");
+assert.match(css, /\.recorder-dock-launcher \{[\s\S]*?min-width: 94px;[\s\S]*?min-height: 48px;/, "the initial recording control must remain compact");
+assert.match(css, /\.recorder-card\[hidden\][\s\S]*?display: none;/, "the full recorder must not block model answers before users open it");
+assert.doesNotMatch(css, /\.recorder-card\.is-floating/, "the recorder must not auto-expand into a floating overlay");
 assert.match(css, /\.page-recording-list \{[\s\S]*?max-height: 260px;[\s\S]*?overflow: auto;/);
-assert.match(css, /@media \(max-width: 820px\) \{[\s\S]*?\.recorder-card\.is-floating \{[\s\S]*?right: max\(7px, env\(safe-area-inset-right\)\);[\s\S]*?max-height: min\(72vh, 580px\);/);
-assert.match(source, /function setupFloatingRecorder\(\)[\s\S]*?window\.addEventListener\("scroll", state\.floatingRecorderScrollHandler, \{ passive: true \}\);/);
-assert.match(source, /function updateFloatingRecorder\(\)[\s\S]*?const shouldFloat = anchorRect\.top < safeTop && exerciseRect\.bottom > safeTop \+ 96;/);
-assert.match(source, /const requiredBottom = Math\.max\(safeBottom, viewportHeight - exercise\.getBoundingClientRect\(\)\.bottom \+ 12\);/, "the floating recorder must move upward at the exercise boundary");
-assert.match(source, /typeof ResizeObserver === "function"/, "the floating dock must remeasure previews and recording state changes");
-assert.match(source, /function stopFloatingRecorderListeners\(\)[\s\S]*?removeEventListener\("scroll", state\.floatingRecorderScrollHandler\)/, "floating listeners must be cleaned up during navigation and page exit");
+assert.match(css, /@media \(max-width: 820px\) \{[\s\S]*?\.recorder-dock \{[\s\S]*?right: max\(7px, env\(safe-area-inset-right\)\);[\s\S]*?bottom: calc\(7px \+ env\(safe-area-inset-bottom\)\);/);
+assert.match(source, /data-recorder-panel-toggle aria-expanded="false"/, "the recording launcher must start collapsed");
+assert.match(source, /data-recorder-card hidden/, "the full recording panel must start hidden");
+assert.match(source, /function setRecorderDockExpanded\(expanded,[\s\S]*?card\.hidden = !expanded;[\s\S]*?launcher\.hidden = expanded;/, "the launcher must control the full recording panel");
+assert.match(source, /if \(!expanded && recordingBusy\)[\s\S]*?return false;/, "active recording steps must keep their controls visible");
+assert.doesNotMatch(source, /function updateFloatingRecorder\(/, "scrolling must not auto-expand the recorder");
 
 const makeClassList = () => {
   const values = new Set();
   return {
     add: (...names) => names.forEach(name => values.add(name)),
     remove: (...names) => names.forEach(name => values.delete(name)),
-    contains: name => values.has(name)
+    contains: name => values.has(name),
+    toggle: (name, force) => {
+      const enabled = force === undefined ? !values.has(name) : Boolean(force);
+      if (enabled) values.add(name); else values.delete(name);
+      return enabled;
+    }
   };
 };
 const makeStyle = () => {
@@ -70,68 +76,53 @@ const makeStyle = () => {
     get height() { return values.get("height") || ""; }
   };
 };
-let anchorTop = 160;
-let exerciseBottom = 1200;
-const exerciseMock = {
-  classList: makeClassList(),
-  style: makeStyle(),
-  getBoundingClientRect: () => ({ bottom: exerciseBottom })
-};
+const focusLog = [];
+const recordButtonMock = { focus: () => focusLog.push("record") };
 const cardMock = {
   classList: makeClassList(),
   style: makeStyle(),
-  closest: selector => selector === ".exercise-view" ? exerciseMock : null,
-  getBoundingClientRect: () => ({ height: cardMock.classList.contains("is-floating") ? 220 : 300 })
+  hidden: true,
+  querySelector: selector => selector === "[data-record-toggle]" ? recordButtonMock : null
 };
-const placeholderMock = {
+const launcherAttributes = new Map();
+const launcherMock = {
   classList: makeClassList(),
-  style: makeStyle(),
-  getBoundingClientRect: () => ({ top: anchorTop }),
-  remove() {}
+  hidden: false,
+  setAttribute: (name, value) => launcherAttributes.set(name, value),
+  focus: () => focusLog.push("launcher")
 };
-const floatingState = {
-  route: { view: "exercise" },
-  floatingRecorderFrame: 1,
-  floatingRecorderPlaceholder: placeholderMock,
-  floatingRecorderScrollHandler: null,
-  floatingRecorderResizeHandler: null,
-  floatingRecorderResizeObserver: null
+const dockMock = {
+  classList: makeClassList(),
+  querySelector: selector => selector === "[data-recorder-card]" ? cardMock : selector === "[data-recorder-panel-toggle]" ? launcherMock : null
 };
-const floatingWindow = {
-  innerHeight: 800,
-  removeEventListener() {},
-  addEventListener() {}
+const dockState = {
+  mediaRecorder: null,
+  recordingPermissionPending: false,
+  recordingProcessing: false,
+  recordingTransition: "",
+  practiceUploadBusy: false
 };
-const floatingDocument = {
-  documentElement: { clientHeight: 800 },
-  querySelector: selector => selector === "[data-recorder-card]"
-    ? cardMock
-    : selector === "[data-site-header]"
-      ? { getBoundingClientRect: () => ({ bottom: 90 }) }
-      : null
-};
-const floatingHelpers = Function(
-  "state", "window", "document", "cancelAnimationFrame", "requestAnimationFrame", "ResizeObserver",
-  `${sourceBetween("function stopFloatingRecorderListeners(", "function renderPageRecordingHistory(")}; return { updateFloatingRecorder };`
-)(floatingState, floatingWindow, floatingDocument, () => {}, () => 1, undefined);
+const toastMessages = [];
+const dockHelpers = Function(
+  "state", "window", "document", "toast",
+  `${sourceBetween("function setRecorderDockExpanded(", "function setupFloatingRecorder(")}; return { setRecorderDockExpanded };`
+)(dockState, { requestAnimationFrame: callback => callback() }, { querySelector: selector => selector === "[data-recorder-dock]" ? dockMock : null }, message => toastMessages.push(message));
 
-floatingHelpers.updateFloatingRecorder();
-assert.equal(cardMock.classList.contains("is-floating"), false, "the recorder must remain docked before users scroll past it");
+assert.equal(dockHelpers.setRecorderDockExpanded(true), true);
+assert.equal(cardMock.hidden, false);
+assert.equal(launcherMock.hidden, true);
+assert.equal(launcherAttributes.get("aria-expanded"), "true");
+assert.equal(focusLog.at(-1), "record");
 
-anchorTop = -20;
-floatingHelpers.updateFloatingRecorder();
-assert.equal(cardMock.classList.contains("is-floating"), true, "the recorder must float after its natural anchor leaves the viewport");
-assert.equal(placeholderMock.classList.contains("is-reserving"), true, "floating must preserve the card's natural document space");
-assert.equal(cardMock.style.getPropertyValue("--recorder-floating-bottom"), "12px");
+assert.equal(dockHelpers.setRecorderDockExpanded(false), true);
+assert.equal(cardMock.hidden, true);
+assert.equal(launcherMock.hidden, false);
+assert.equal(launcherAttributes.get("aria-expanded"), "false");
+assert.equal(focusLog.at(-1), "launcher");
 
-exerciseBottom = 500;
-floatingHelpers.updateFloatingRecorder();
-assert.equal(cardMock.style.getPropertyValue("--recorder-floating-bottom"), "312px", "the floating recorder must move up before reaching the exercise boundary");
-
-anchorTop = 160;
-floatingHelpers.updateFloatingRecorder();
-assert.equal(cardMock.classList.contains("is-floating"), false, "the recorder must return to its natural position when users scroll back up");
-assert.equal(exerciseMock.classList.contains("has-floating-recorder"), false);
+dockState.mediaRecorder = { state: "recording" };
+assert.equal(dockHelpers.setRecorderDockExpanded(false), false, "active recording controls must not be hidden");
+assert.equal(toastMessages.length, 1);
 
 assert.match(sql, /Ordinary non-exam practice is repeatable/, "ordinary practice recordings must remain repeatable in the database");
 assert.match(worker, /const attemptId = crypto\.randomUUID\(\)/, "each ordinary upload must receive its own recording ID");
@@ -140,4 +131,4 @@ assert.match(worker, /rpc\(env, "speaking_set_recording_performance_checklist"/,
 assert.match(sql, /performance_checklist jsonb/, "recording attempts must store a checklist snapshot");
 assert.match(sql, /speaking_set_recording_performance_checklist/, "the schema must include the private checklist mutation RPC");
 
-console.log("Speaking dynamic floating multi-recording workflow checks passed.");
+console.log("Speaking compact recorder multi-recording workflow checks passed.");
