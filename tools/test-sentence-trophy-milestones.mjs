@@ -1,5 +1,9 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { milestoneThresholds, unlockSentenceTrophyMilestones } from "../sentence-trophy-milestones.mjs";
+
+const moduleSource = readFileSync(new URL("../sentence-trophy-milestones.mjs", import.meta.url), "utf8");
+assert.match(moduleSource, /const ART_BASE = "sentence-trophy-assets\/";/, "Milestone art must live outside the Pages-excluded root assets directory");
 
 class MemoryStorage {
   values = new Map();

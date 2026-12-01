@@ -1,5 +1,5 @@
 const STORAGE_PREFIX = "edmund-sentence-trophy-milestones-v1";
-const ART_BASE = "assets/sentence-structure/rewards/milestones/";
+const ART_BASE = "sentence-trophy-assets/";
 
 export const SENTENCE_TROPHY_MILESTONES = Object.freeze([
   Object.freeze({ tier: "bronze", ratio: 0.5, label: "銅色里程碑", title: "銅獎盃已解鎖！", trophyText: "銅獎盃！", polishText: "等我把它擦得亮晶晶～" }),
