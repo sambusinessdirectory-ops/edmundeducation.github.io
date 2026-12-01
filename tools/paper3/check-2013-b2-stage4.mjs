@@ -95,6 +95,9 @@ assert.equal(await page.locator('.curation-transcript-window').isHidden(), true)
 assert.equal(await page.locator('#curation-evidence-bank').isVisible(), true);
 assert.equal(await page.locator('#curation-dock #curation-evidence-bank').count(), 0);
 assert.equal(await page.locator('#curation-step-count').textContent(), '1 / 207 步');
+assert.equal(await page.locator('[data-stage-id="data-file"] .curation-stage-count').textContent(), '1/207');
+assert.equal(await page.locator('#curation-bank-count').textContent(), '0 項已收錄');
+assert.equal(await page.locator('#curation-bank-list [data-evidence-id]').count(), 0);
 assert.equal(await page.locator('#curation-quote').isHidden(), true, 'Stage 4 must not repeat the authored excerpt in the generic pull-quote');
 assert.equal(await page.locator('.curation-analysis-excerpt:visible').count(), 1, 'Stage 4 must retain exactly one visible authored excerpt/visual-observation card');
 assert.equal(await page.locator('.curation-authored-analysis .curation-analysis-field').count(), 8);
@@ -165,9 +168,13 @@ await page.waitForFunction(id => window.__EDMUND_2013_SUPER_CURATION__.getState(
 
 const snapshot = async index => page.evaluate(currentIndex => {
   const runtime = window.__EDMUND_2013_SUPER_CURATION__;
+  const currentJourneyIndex = runtime.getState().dataJourneyPosition;
+  const visibleBankIds = [...document.querySelectorAll('#curation-bank-list [data-evidence-id]')].map(item => item.dataset.evidenceId);
   return {
     id:runtime.getState().dataCurrentStepId,
     future:runtime.dataSteps.slice(currentIndex + 1).filter(item => item.target?.classList.contains('is-revealed')).map(item => item.id),
+    futureBank:visibleBankIds.filter(id => runtime.dataSteps.find(item => item.id === id)?.journeyIndex > currentJourneyIndex),
+    visibleBankIds,
     current:document.querySelectorAll('.curation-source-target').length,
     bankIds:runtime.getState().evidenceBankIds
   };
@@ -189,7 +196,9 @@ for (let journeyIndex = 0; journeyIndex < inventory.journeyIds.length; journeyIn
     }
   }
   const view = await snapshot(factIndex);
+  assert.equal(await page.locator('[data-stage-id="data-file"] .curation-stage-count').textContent(), `${factIndex + 1}/207`, `active Stage 4 rail must show the current position at journey ${journeyIndex + 1}`);
   assert.deepEqual(view.future, [], `future Stage 4 ink leaked at journey ${journeyIndex + 1}`);
+  assert.deepEqual(view.futureBank, [], `future evidence-bank entry leaked at journey ${journeyIndex + 1}`);
   assert.ok(view.current >= 1);
   if (!isReview && factIndex === 103) await page.screenshot({path:path.join(outputDir, '02-representative-middle-step.png'), fullPage:false});
   if (!isReview && inventory.sourceLines[factIndex] === 2030) await page.screenshot({path:path.join(outputDir, '03-source-reference-step.png'), fullPage:false});
@@ -206,6 +215,14 @@ assert.equal(await page.locator('#curation-next').isDisabled(), true);
 assert.equal(await page.locator('[data-stage-id="data-file"] .curation-stage-count').textContent(), '207/207');
 await page.screenshot({path:path.join(outputDir, '04-final-step.png'), fullPage:false});
 
+await page.locator('[data-bank-filter="A"]').click();
+assert.ok(await page.locator('#curation-bank-list li.task-A').count() > 0);
+assert.equal(await page.locator('#curation-bank-list li.task-B').count(), 0);
+assert.equal(await page.locator('#curation-bank-list li.task-C').count(), 0);
+await page.reload({waitUntil:'networkidle'});
+assert.equal((await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState())).dataBankFilter, 'A');
+await page.locator('[data-bank-filter="all"]').click();
+
 await page.reload({waitUntil:'networkidle'});
 await page.waitForFunction(() => window.__EDMUND_2013_SUPER_CURATION__?.getState().dataStageComplete === true);
 state = await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState());
@@ -219,18 +236,18 @@ for (let journeyIndex = inventory.journeyIds.length - 2; journeyIndex >= 0; jour
   state = await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState());
   assert.equal(state.dataCurrentStepId, inventory.journeyIds[journeyIndex]);
   const backward = await snapshot(inventory.journeyFactIndexes[journeyIndex]);
+  assert.equal(await page.locator('[data-stage-id="data-file"] .curation-stage-count').textContent(), `${inventory.journeyFactIndexes[journeyIndex] + 1}/207`, `active Stage 4 rail must rewind at journey ${journeyIndex + 1}`);
   assert.deepEqual(backward.future, [], `future Stage 4 ink leaked while reversing to journey ${journeyIndex + 1}`);
+  assert.deepEqual(backward.futureBank, [], `future evidence-bank entry leaked while reversing to journey ${journeyIndex + 1}`);
 }
 assert.equal(await page.locator('#curation-prev').isDisabled(), true);
+assert.equal(await page.locator('[data-stage-id="data-file"] .curation-stage-count').textContent(), '1/207');
+assert.equal(await page.locator('#curation-bank-count').textContent(), '0 項已收錄');
+assert.equal(await page.locator('#curation-bank-list [data-evidence-id]').count(), 0);
+assert.equal((await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState())).evidenceBankIds.length, inventory.bankCount, 'rewind must preserve completed evidence history');
 await page.reload({waitUntil:'networkidle'});
 assert.equal((await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState())).dataCurrentStepId, inventory.ids[0]);
-
-await page.locator('[data-bank-filter="A"]').click();
-assert.ok(await page.locator('#curation-bank-list li.task-A').count() > 0);
-assert.equal(await page.locator('#curation-bank-list li.task-B').count(), 0);
-assert.equal(await page.locator('#curation-bank-list li.task-C').count(), 0);
-await page.reload({waitUntil:'networkidle'});
-assert.equal((await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState())).dataBankFilter, 'A');
+assert.equal(await page.locator('#curation-bank-count').textContent(), '0 項已收錄');
 
 await page.locator('[data-stage-id="instructions"]').click();
 assert.equal((await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState())).activeStage, 'instructions');

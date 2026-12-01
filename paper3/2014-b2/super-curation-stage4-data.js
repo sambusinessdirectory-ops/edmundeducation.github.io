@@ -1,8 +1,8 @@
 (() => {
   'use strict';
   window.EDMUND_2014_B2_CURATION_STAGE4 = Object.freeze({
-  "version": "2014-b2-super-curation-stage4-v3-boss-route-v8.2",
-  "architecture": "boss-directed-source-unit-atomic-v8.2-168-plus-7-routes",
+  "version": "2014-b2-super-curation-stage4-v4-no-publication-boilerplate-v8.2",
+  "architecture": "boss-directed-source-unit-atomic-v8.2-163-plus-7-routes",
   "manualRequirements": [
     "V8-SRC-01",
     "V8-SRC-02",
@@ -233,17 +233,20 @@
   },
   "counts": {
     "sources": 12,
-    "units": 168,
+    "units": 163,
     "routeSteps": 7,
-    "totalSteps": 175,
-    "evidenceRecords": 174,
+    "totalSteps": 170,
+    "evidenceRecords": 171,
+    "auditEvidenceRecords": 174,
+    "mappedEvidenceRecords": 171,
+    "excludedBoilerplateEvidenceRecords": 3,
     "types": {
       "1": 14,
       "2": 19,
       "3": 29,
       "4": 52,
       "5": 27,
-      "6": 27
+      "6": 22
     },
     "tasks": {
       "A": 14,
@@ -6207,172 +6210,6 @@
       "matchSegments": [
         "The Government of the Hong Kong SAR"
       ]
-    },
-    {
-      "sourceId": "p11-neelay-email",
-      "page": 11,
-      "kind": "interface-label",
-      "quote": "THIS IS THE LAST PAGE OF THE PART B2 DATA FILE",
-      "targetSelector": "#page-11 > div > section > p",
-      "targetKind": "text",
-      "id": "p11-neelay-email-u015",
-      "ordinal": 15,
-      "sourceOrder": 11,
-      "heading": "卷末標示 · THIS IS THE LAST PAGE OF THE PART B2 DATA FILE",
-      "excerpt": "THIS IS THE LAST PAGE OF THE PART B2 DATA FILE",
-      "translation": "「這是 Part B2 資料檔最後一頁。」",
-      "type": 6,
-      "typeText": "6 完整來源單位不取材",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p11-neelay-email-010"
-      ],
-      "legacySafeRecordIds": [
-        "p11-neelay-email-010"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "它標示 Data File 印刷部分到此結束。",
-        "這個來源單位有甚麼用": "只協助考生檢查頁數。",
-        "為甚麼採用這個主要分類": "沒有任何任務內容或格式作用。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 完全省略。"
-      },
-      "editorial": false,
-      "matchSegments": [
-        "THIS IS THE LAST PAGE OF THE PART B2 DATA FILE"
-      ]
-    },
-    {
-      "sourceId": "p11-neelay-email",
-      "page": 11,
-      "kind": "publication-note",
-      "quote": "Sources of materials used in this paper will be acknowledged in the Examination Report and Question Papers published by the Hong Kong Examinations and Assessment Authority at a later stage.",
-      "targetSelector": "#page-11 .reference-scan",
-      "targetKind": "scan-only",
-      "id": "p11-neelay-email-u016",
-      "ordinal": 16,
-      "sourceOrder": 11,
-      "heading": "出版聲明 · Sources of materials used in this paper will be acknowledged in the Examination Report and Question Papers published by the Hong Kong Examinations and Assessment Authority at a later stage.",
-      "excerpt": "Sources of materials used in this paper will be acknowledged in the Examination Report and Question Papers published by the Hong Kong Examinations and Assessment Authority at a later stage.",
-      "translation": "「試卷材料來源將於日後出版物中鳴謝。」",
-      "type": 6,
-      "typeText": "6 完整來源單位不取材",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p11-neelay-email-011"
-      ],
-      "legacySafeRecordIds": [
-        "p11-neelay-email-011"
-      ],
-      "analysis": {
-        "這個來源單位在說甚麼": "HKEAA 說明版權來源會稍後列出。",
-        "這個來源單位有甚麼用": "它只屬試卷出版行政資料。",
-        "為甚麼採用這個主要分類": "與三項任務的事實、理由和格式完全無關。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 完全省略。"
-      },
-      "editorial": false,
-      "matchSegments": []
-    },
-    {
-      "sourceId": "p11-neelay-email",
-      "page": 11,
-      "kind": "publication-code",
-      "quote": "2014-DSE-ENG LANG 3-B2-DF-11",
-      "targetSelector": "#page-11 .reference-scan",
-      "targetKind": "scan-only",
-      "id": "p11-neelay-email-u017",
-      "ordinal": 17,
-      "sourceOrder": 11,
-      "heading": "試卷編號 · 2014-DSE-ENG LANG 3-B2-DF-11",
-      "excerpt": "2014-DSE-ENG LANG 3-B2-DF-11",
-      "translation": "「試卷代碼、頁碼及提供者水印。」",
-      "type": 6,
-      "typeText": "6 完整來源單位不取材",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p11-neelay-email-012"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "頁底有識別試卷和檔案來源的版面元素。",
-        "這個來源單位有甚麼用": "只協助文件管理，不提供考試內容。",
-        "為甚麼採用這個主要分類": "頁面家具沒有任何可用語義。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。 完全省略。"
-      },
-      "editorial": false,
-      "matchSegments": []
-    },
-    {
-      "sourceId": "p11-neelay-email",
-      "page": 11,
-      "kind": "page-number",
-      "quote": "11",
-      "targetSelector": "#page-11 .reference-scan",
-      "targetKind": "scan-only",
-      "id": "p11-neelay-email-u018",
-      "ordinal": 18,
-      "sourceOrder": 11,
-      "heading": "頁碼 · 11",
-      "excerpt": "11",
-      "translation": "（編輯補充）頁碼；請以原卷英文為準。",
-      "type": 6,
-      "typeText": "6 完整來源單位不取材",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p11-neelay-email-012"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "頁碼按原卷位置獨立保留；本步只處理「11」。",
-        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
-        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 6（完整來源單位不取材）；不得因相鄰單位分類相同而合併。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
-      },
-      "editorial": true,
-      "matchSegments": []
-    },
-    {
-      "sourceId": "p11-neelay-email",
-      "page": 11,
-      "kind": "provider-watermark",
-      "quote": "Provided by dse.life",
-      "targetSelector": "#page-11 .reference-scan",
-      "targetKind": "scan-only",
-      "id": "p11-neelay-email-u019",
-      "ordinal": 19,
-      "sourceOrder": 11,
-      "heading": "提供者標記 · Provided by dse.life",
-      "excerpt": "Provided by dse.life",
-      "translation": "（編輯補充）提供者標記；請以原卷英文為準。",
-      "type": 6,
-      "typeText": "6 完整來源單位不取材",
-      "task": null,
-      "decision": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。",
-      "bankEligible": false,
-      "evidenceIds": [],
-      "legacyRecordIds": [
-        "p11-neelay-email-012"
-      ],
-      "legacySafeRecordIds": [],
-      "analysis": {
-        "這個來源單位在說甚麼": "提供者標記按原卷位置獨立保留；本步只處理「Provided by dse.life」。",
-        "這個來源單位有甚麼用": "保留原文語境與閱讀次序；沒有直接內容點便不收入證據庫。",
-        "為甚麼採用這個主要分類": "按完整來源單位判定為類型 6（完整來源單位不取材）；不得因相鄰單位分類相同而合併。",
-        "證據庫結果": "不加入證據庫；此單位只保留來源結構、語境、限制或不取材內容。"
-      },
-      "editorial": true,
-      "matchSegments": []
     }
   ],
   "routeSteps": [
@@ -6771,12 +6608,7 @@
     "p11-neelay-email-u011",
     "p11-neelay-email-u012",
     "p11-neelay-email-u013",
-    "p11-neelay-email-u014",
-    "p11-neelay-email-u015",
-    "p11-neelay-email-u016",
-    "p11-neelay-email-u017",
-    "p11-neelay-email-u018",
-    "p11-neelay-email-u019"
+    "p11-neelay-email-u014"
   ],
   "evidence": [
     {
@@ -11438,86 +11270,6 @@
       ]
     },
     {
-      "id": "p11-neelay-email-010",
-      "sourceId": "p11-neelay-email",
-      "page": 11,
-      "sourceOrder": 11,
-      "heading": "“THIS IS THE LAST PAGE OF THE PART B2 DATA FILE”",
-      "excerpt": "THIS IS THE LAST PAGE OF THE PART B2 DATA FILE",
-      "translation": "「這是 Part B2 資料檔最後一頁。」",
-      "type": 6,
-      "typeText": "6 頁面完結提示",
-      "task": null,
-      "decision": "不寫入答案",
-      "bankEligible": false,
-      "analysis": {
-        "這句在說甚麼": "它標示 Data File 印刷部分到此結束。",
-        "這句有甚麼用": "只協助考生檢查頁數。",
-        "為甚麼採用這個作答決定": "沒有任何任務內容或格式作用。",
-        "答案可以怎樣處理": "完全省略。"
-      },
-      "lineStart": 3287,
-      "lineEnd": 3301,
-      "sourceSelector": "#page-11 .email-window",
-      "targetSelector": "#page-11 .end-note",
-      "targetKind": "text",
-      "matchSegments": [
-        "THIS IS THE LAST PAGE OF THE PART B2 DATA FILE"
-      ]
-    },
-    {
-      "id": "p11-neelay-email-011",
-      "sourceId": "p11-neelay-email",
-      "page": 11,
-      "sourceOrder": 11,
-      "heading": "“Sources of materials … will be acknowledged … at a later stage.”",
-      "excerpt": "Sources of materials used in this paper will be acknowledged … at a later stage.",
-      "translation": "「試卷材料來源將於日後出版物中鳴謝。」",
-      "type": 6,
-      "typeText": "6 出版聲明",
-      "task": null,
-      "decision": "不寫入答案",
-      "bankEligible": false,
-      "analysis": {
-        "這句在說甚麼": "HKEAA 說明版權來源會稍後列出。",
-        "這句有甚麼用": "它只屬試卷出版行政資料。",
-        "為甚麼採用這個作答決定": "與三項任務的事實、理由和格式完全無關。",
-        "答案可以怎樣處理": "完全省略。"
-      },
-      "lineStart": 3302,
-      "lineEnd": 3316,
-      "sourceSelector": "#page-11 .email-window",
-      "targetSelector": "#page-11 .reference-scan",
-      "targetKind": "scan-only",
-      "matchSegments": []
-    },
-    {
-      "id": "p11-neelay-email-012",
-      "sourceId": "p11-neelay-email",
-      "page": 11,
-      "sourceOrder": 11,
-      "heading": "Paper codes, page numbers and provider watermark",
-      "excerpt": "“2014-DSE-ENG LANG 3-B2-DF-11”, page number and “Provided by dse.life”.",
-      "translation": "「試卷代碼、頁碼及提供者水印。」",
-      "type": 6,
-      "typeText": "6 頁面家具",
-      "task": null,
-      "decision": "不寫入答案",
-      "bankEligible": false,
-      "analysis": {
-        "這句在說甚麼": "頁底有識別試卷和檔案來源的版面元素。",
-        "這句有甚麼用": "只協助文件管理，不提供考試內容。",
-        "為甚麼採用這個作答決定": "頁面家具沒有任何可用語義。",
-        "答案可以怎樣處理": "完全省略。"
-      },
-      "lineStart": 3317,
-      "lineEnd": 3331,
-      "sourceSelector": "#page-11 .email-window",
-      "targetSelector": "#page-11 .reference-scan",
-      "targetKind": "scan-only",
-      "matchSegments": []
-    },
-    {
       "id": "p11-neelay-email-013",
       "sourceId": "p11-neelay-email",
       "page": 11,
@@ -12174,17 +11926,6 @@
       "p11-neelay-email-u013",
       "p11-neelay-email-u014"
     ],
-    "p11-neelay-email-010": [
-      "p11-neelay-email-u015"
-    ],
-    "p11-neelay-email-011": [
-      "p11-neelay-email-u016"
-    ],
-    "p11-neelay-email-012": [
-      "p11-neelay-email-u017",
-      "p11-neelay-email-u018",
-      "p11-neelay-email-u019"
-    ],
     "p11-neelay-email-013": [
       "p11-neelay-email-u005",
       "p11-neelay-email-u011"
@@ -12203,6 +11944,11 @@
       "p11-neelay-email-u007"
     ]
   },
+  "excludedBoilerplateEvidenceIds": [
+    "p11-neelay-email-010",
+    "p11-neelay-email-011",
+    "p11-neelay-email-012"
+  ],
   "legacyPositionMap": {
     "p04-online-today-001": "p04-online-today-u002",
     "p04-online-today-002": "p04-online-today-u003",
@@ -12370,14 +12116,19 @@
     "p11-neelay-email-007": "p11-neelay-email-u009",
     "p11-neelay-email-008": "p11-neelay-email-u010",
     "p11-neelay-email-009": "p11-neelay-email-u012",
-    "p11-neelay-email-010": "p11-neelay-email-u015",
-    "p11-neelay-email-011": "p11-neelay-email-u016",
-    "p11-neelay-email-012": "p11-neelay-email-u017",
     "p11-neelay-email-013": "p11-neelay-email-u005",
     "p11-neelay-email-014": "p11-neelay-email-u001",
     "p11-neelay-email-015": "p11-neelay-email-u006",
     "p11-neelay-email-016": "p11-neelay-email-u008",
-    "p11-neelay-email-017": "p11-neelay-email-u007"
+    "p11-neelay-email-017": "p11-neelay-email-u007",
+    "p11-neelay-email-010": "p11-neelay-email-u014",
+    "p11-neelay-email-011": "p11-neelay-email-u014",
+    "p11-neelay-email-012": "p11-neelay-email-u014",
+    "p11-neelay-email-u015": "p11-neelay-email-u014",
+    "p11-neelay-email-u016": "p11-neelay-email-u014",
+    "p11-neelay-email-u017": "p11-neelay-email-u014",
+    "p11-neelay-email-u018": "p11-neelay-email-u014",
+    "p11-neelay-email-u019": "p11-neelay-email-u014"
   },
   "evidenceUnitMap": {
     "p04-online-today-002": "p04-online-today-u006",

@@ -24,11 +24,16 @@ const canonical = value => String(value)
   .replace(/\s+/g, ' ');
 (async () => {
   assert.equal(data.inventory.length, 11);
-  assert.equal(data.records.length, 168);
+  assert.equal(data.records.length, 163);
   assert.equal(data.routeSteps.length, 7);
-  assert.equal(data.sequence.length, 175);
-  assert.equal(data.evidence.length, 174);
-  assert.equal(Object.keys(data.recordMappings).length, 174);
+  assert.equal(data.sequence.length, 170);
+  assert.equal(data.evidence.length, 171);
+  assert.equal(data.counts.auditEvidenceRecords, 174);
+  assert.equal(Object.keys(data.recordMappings).length, 171);
+  assert.equal(Object.values(data.recordMappings).filter(ids => ids.length).length, 171);
+  assert.deepEqual([...data.excludedBoilerplateEvidenceIds].sort(), ['p11-neelay-email-010','p11-neelay-email-011','p11-neelay-email-012']);
+  assert.equal(data.records.filter(record => ['interface-label','publication-note','publication-code','page-number','provider-watermark'].includes(record.kind)).length, 0);
+  assert.equal(data.records.filter(record => /THIS IS THE LAST PAGE|Sources of materials used in this paper|2014-DSE-ENG LANG 3-B2-DF-11|Provided by dse\.life/.test(record.excerpt)).length, 0);
   assert.equal(data.sequence[0], 'route-task-a-podcast-notes');
   assert.equal(data.sequence.indexOf('p07-virtual-jungle-u001') < data.sequence.indexOf('p04-online-today-u001'), true);
   assert.equal(data.sequence.indexOf('p09-squeers-letter-u001') < data.sequence.indexOf('p09-telegraph-u001'), true);
@@ -92,6 +97,9 @@ const canonical = value => String(value)
       routeSteps:data.routeSteps.length,
       totalSteps:data.sequence.length,
       evidenceRecords:data.evidence.length,
+      auditEvidenceRecords:data.counts.auditEvidenceRecords,
+      mappedEvidenceRecords:Object.values(data.recordMappings).filter(ids => ids.length).length,
+      excludedBoilerplateEvidenceIds:data.excludedBoilerplateEvidenceIds,
       textRecords:data.records.filter(record => record.targetKind === 'text').length,
       visualRecords:data.records.filter(record => record.targetKind === 'visual').length,
       textRecordsWithAtLeastOneNativeMatch:data.records.filter(record => record.targetKind === 'text').length - misses.length,
