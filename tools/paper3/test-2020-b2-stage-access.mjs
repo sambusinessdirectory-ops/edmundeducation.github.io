@@ -30,6 +30,20 @@ try {
   assert.equal(initial.state.stageComplete, false);
   assert.equal(initial.state.stage2Complete, false);
   assert.equal(initial.state.stage3Complete, false);
+  const assertOpenStepMenu = async (stageName, expectedIds, getCurrentId) => {
+    const menu = await page.evaluate(() => ({
+      ids:[...document.querySelectorAll('#curation-step-jump option')].map(option => option.value),
+      disabled:[...document.querySelectorAll('#curation-step-jump option')].filter(option => option.disabled).map(option => option.value)
+    }));
+    assert.deepEqual(menu.ids, expectedIds, `${stageName} must list every step`);
+    assert.deepEqual(menu.disabled, [], `${stageName} must not disable any step`);
+    await page.selectOption('#curation-step-jump', expectedIds.at(-1));
+    assert.equal(await page.evaluate(getCurrentId), expectedIds.at(-1), `${stageName} final step must be directly selectable`);
+    await page.selectOption('#curation-step-jump', expectedIds[0]);
+    assert.equal(await page.evaluate(getCurrentId), expectedIds[0], `${stageName} first step must remain directly selectable`);
+  };
+  const stage1Ids = await page.evaluate(() => window.EDMUND_2020_B2_CURATION_DEBUG.steps.map(step => step.id));
+  await assertOpenStepMenu('Stage 1', stage1Ids, () => window.EDMUND_2020_B2_CURATION_DEBUG.getState().stepId);
   const initialProgress = await page.evaluate(() => {
     const state = window.EDMUND_2020_B2_CURATION_DEBUG.getState();
     return {
@@ -44,6 +58,8 @@ try {
 
   await page.click('[data-stage="categorize"]');
   assert.equal(await page.evaluate(() => window.EDMUND_2020_B2_CURATION_DEBUG.getState().stageId), 'categorize');
+  const stage2Ids = await page.evaluate(() => window.EDMUND_2020_B2_CURATION_DEBUG.categories.map(step => step.id));
+  await assertOpenStepMenu('Stage 2', stage2Ids, () => window.EDMUND_2020_B2_CURATION_DEBUG.getState().stepId);
   const stage2Projection = await page.evaluate(() => ({
     total:document.querySelectorAll('.curation-mark').length,
     revealed:document.querySelectorAll('.curation-mark.is-revealed').length,
@@ -55,6 +71,8 @@ try {
 
   await page.click('[data-stage="podcast"]');
   assert.equal(await page.evaluate(() => window.EDMUND_2020_B2_CURATION_DEBUG.getState().stageId), 'podcast');
+  const stage3Ids = await page.evaluate(() => window.EDMUND_2020_B2_CURATION_DEBUG.podcastSteps.map(step => step.id));
+  await assertOpenStepMenu('Stage 3', stage3Ids, () => window.EDMUND_2020_B2_CURATION_DEBUG.getState().stepId);
   const stage3Projection = await page.evaluate(() => ({
     stage1Complete:[...document.querySelectorAll('.curation-mark')].every(mark => mark.classList.contains('is-revealed')),
     stage2Stamps:document.querySelectorAll('.curation-category-stamps').length,
@@ -68,6 +86,9 @@ try {
   await page.click('[data-stage="data"]');
   await page.waitForFunction(() => window.EDMUND_2020_B2_STAGE4_DEBUG.getState().active === true);
   assert.equal(await page.evaluate(() => document.querySelector('[data-stage="writing"]').disabled), false);
+  const stage4Ids = await page.evaluate(() => window.EDMUND_2020_B2_STAGE4_DEBUG.records.map(record => record.id));
+  await assertOpenStepMenu('Stage 4', stage4Ids, () => window.EDMUND_2020_B2_STAGE4_DEBUG.getState().stepId);
+  assert.equal(await page.evaluate(() => window.EDMUND_2020_B2_STAGE4_DEBUG.getState().completedIds.length), 0, 'Stage 4 direct step access must not fabricate completion');
   const stage4Projection = await page.evaluate(() => ({
     stage1Complete:[...document.querySelectorAll('.curation-mark')].every(mark => mark.classList.contains('is-revealed')),
     stage2Stamps:document.querySelectorAll('.curation-category-stamps').length,
@@ -133,7 +154,7 @@ try {
   }));
   assert.deepEqual(returned, {writingMode:false,dockHidden:false,allPressed:'true',disabled:[]});
   assert.deepEqual(errors, []);
-  console.log(`${browserName}: 2020 B2 cumulative access passed — Stage 2 projects Stage 1, Stage 3 projects Stages 1–2, Stage 4 projects Stages 1–3 without changing saved prior-stage progress; Stage 5 opens the Question-Answer Book.`);
+  console.log(`${browserName}: 2020 B2 open-step access passed — every step in Stages 1–4 is listed and directly selectable without fabricated completion; cumulative prior-stage projection and native Stage 5 access remain intact.`);
 } finally {
   await browser.close();
 }

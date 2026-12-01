@@ -87,7 +87,7 @@ try {
     steps:[...document.querySelectorAll('#curation-step-jump option')].map(option => option.value),
     bookmarks:[...document.querySelectorAll('#curation-bookmark-jump option')].map(option => option.value).filter(Boolean)
   }));
-  assert.deepEqual(rewoundNavigation.steps, [sequence.forward[0]], 'rewind must remove later steps from the learner picker');
+  assert.deepEqual(rewoundNavigation.steps, sequence.forward, 'rewind must keep every Stage 4 step directly accessible');
   assert.deepEqual(rewoundNavigation.bookmarks, [], 'rewind must remove later bookmarks from the learner picker');
 
   await page.keyboard.press('ArrowRight');
@@ -271,25 +271,26 @@ try {
     steps:[...document.querySelectorAll('#curation-step-jump option')].map(option => option.value),
     current:window.EDMUND_2020_B2_STAGE4_DEBUG.getState().stepId
   }));
-  assert.deepEqual(freshNavigation.steps, [freshNavigation.current], 'fresh Stage 4 must not disclose future steps');
+  assert.deepEqual(freshNavigation.steps, await freshPage.evaluate(() => window.EDMUND_2020_B2_STAGE4_DEBUG.records.map(record => record.id)), 'fresh Stage 4 must list every step');
 
   const futureJump = await freshPage.evaluate(() => {
     const select = document.querySelector('#curation-step-jump');
     const before = window.EDMUND_2020_B2_STAGE4_DEBUG.getState().stepId;
-    const injected = document.createElement('option');
-    injected.value = window.EDMUND_2020_B2_STAGE4_DEBUG.records[20].id;
-    select.append(injected); select.value = injected.value;
+    const target = window.EDMUND_2020_B2_STAGE4_DEBUG.records[20].id;
+    select.value = target;
     select.dispatchEvent(new Event('change', {bubbles:true}));
-    return {before, after:window.EDMUND_2020_B2_STAGE4_DEBUG.getState().stepId};
+    return {before, target, after:window.EDMUND_2020_B2_STAGE4_DEBUG.getState().stepId, completed:window.EDMUND_2020_B2_STAGE4_DEBUG.getState().completedIds.length};
   });
-  assert.equal(futureJump.after, futureJump.before, 'learner picker must reject an injected future stable ID');
+  assert.equal(futureJump.after, futureJump.target, 'learner picker must accept a direct future stable ID');
+  assert.equal(futureJump.completed, 0, 'direct future access must not fabricate completion');
+  await freshPage.evaluate(() => window.EDMUND_2020_B2_STAGE4_DEBUG.reset());
 
   await freshPage.click('#curation-next');
   freshNavigation = await freshPage.evaluate(() => ({
     steps:[...document.querySelectorAll('#curation-step-jump option')].map(option => option.value),
     state:window.EDMUND_2020_B2_STAGE4_DEBUG.getState()
   }));
-  assert.equal(freshNavigation.steps.length, 2);
+  assert.equal(freshNavigation.steps.length, 214);
   assert.equal(freshNavigation.state.completedIds.length, 1);
   assert.equal(freshNavigation.state.visitedIds.length, 2);
   assert.equal(freshNavigation.state.reachedEvidenceIds.length, 2);
@@ -368,7 +369,7 @@ try {
   assert.equal(migrated.state.reachedEvidenceIds.length, legacyFixture.expected.visited);
   assert.equal(migrated.state.bankIds.length, legacyFixture.expected.bank);
   assert.equal(migrated.state.visibleBankIds.length, legacyFixture.expected.bank);
-  assert.equal(migrated.stepOptions, legacyFixture.expected.visited);
+  assert.equal(migrated.stepOptions, 214);
   assert.deepEqual(migrated.state.bookmarks, [legacyFixture.expected.bookmark]);
   assert.equal(migrated.state.helpDrafts[legacyFixture.expected.id], 'migration draft');
   assert.equal(migrated.state.spotlight, false);
