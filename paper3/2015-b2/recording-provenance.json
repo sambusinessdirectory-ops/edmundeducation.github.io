@@ -1,0 +1,18 @@
+{
+  "sourcePage": "https://edmundeducation.com/listening-system.html?section=dse&year=2015&task=1",
+  "sourceAttachment": "https://ookkxzgpdclzrrhfmvqx.supabase.co/functions/v1/public-audio-relay/DSE%20Listening%20-%20Recordings/DSE%202015%20Part%20B.mp3",
+  "sourceFilename": "DSE 2015 Part B.mp3",
+  "localSource": "2015-part-b-source-96k.mp3",
+  "sourceDurationSeconds": 883.054875,
+  "sourceSizeBytes": 10597921,
+  "sourceSha256": "9d67fe117f346a3a0008a0d564c4a50cd7231417713ca64ccbd05531f1ebd276",
+  "meetingCutStartSeconds": 413.1125,
+  "meetingCutDurationSeconds": 443.088,
+  "output": "2015-part-b-conference.mp3",
+  "outputDurationSeconds": 443.115102,
+  "outputSizeBytes": 5318157,
+  "outputSha256": "3546c604c4d838e576047aaedfaa24bda48743081a8b22847dc61418513dd0fa",
+  "processing": "Lossless MP3 frame-copy of the exact Part B2 conference from EdmundEducation's existing 2015 Part B asset; 96 kbps, 44.1 kHz mono. No lossy re-encoding was applied.",
+  "alignment": "The site-hosted source was aligned to the previously audited meeting cut by 10 ms and 5 ms waveform-envelope correlation, then refined to a 413.1125 second source start. Existing cue endpoints were retained because the decoded conference envelope aligns at 0.00 seconds; phrases remain cross-checked against the official-format tapescript and supplied 2015 clause-by-clause analysis.",
+  "excluded": "Exam navigation before the call and the post-call examination announcement are outside the learner meeting cut."
+}
