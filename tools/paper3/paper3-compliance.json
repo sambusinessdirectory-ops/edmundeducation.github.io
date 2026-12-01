@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2015-b2-complete-live-v1",
-  "scope": "Completed 2015 DSE Paper 3 B2 Super Curation release: all five stages freely accessible, cumulative earlier-stage projection, authentic bidirectional Stage 3 audio, approved 219-step Stage 4 curation and 160-step canonical Stage 5 model-essay workflow",
+  "release": "2020-b2-visible-type6-strikes-v1",
+  "scope": "2020 DSE Paper 3 B2 Super Curation with all 27 Stage 4 Type 6 exact ranges visibly red-struck, every step in Stages 1-4 directly selectable from a blank state, unrestricted Stage 1-5 navigation and display-only cumulative prior-stage projection without fabricated completion",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -536,12 +536,12 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "1b25f3ff19f9bbf9e678c5feb1c05f03e6f0409f949d378d4c6ad543809106f1",
+      "sha256": "f12c8a626bfaed61d52e1c83cdc751a1063c81e99dfc5096c0c5b323f94445bb",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
       ],
-      "evidence": "Records the active-stage current-position rail correction, cache release and complete cross-stage verification.",
+      "evidence": "Records the corrected 27 visible Type 6 rejection strikes, cache release and complete cross-stage verification.",
       "status": "verified"
     },
     {
@@ -1031,7 +1031,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2017-b2-live-release-v1",
+  "revision": "paper3-2020-b2-visible-type6-strikes-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -2604,7 +2604,7 @@
       "id": "P3-2020-P3-INDEX",
       "path": "paper3/2020-b2/index.html",
       "status": "verified",
-      "sha256": "824ea7dfc5e5cf865fb17c31f471be234def6e708ca5c737a9241a8415dde108",
+      "sha256": "e10602a044cdd65f603273614552cbdfe32d4098d341a14ad3df821571a96cad",
       "requirementIds": [
         "V7-GOV-01",
         "V7-BOOT-01",
@@ -2618,7 +2618,7 @@
         "The 2025 runtime loads paper data before the controller and exposes a stable five-stage shell"
       ],
       "verification": [
-        "The all-steps-open cache chain loads Stage 1–3 before the 214-record Stage 4 manifest/controller, exposes all five navigation controls immediately and cache-busts both controllers so browsers receive the unrestricted step menus and cumulative projection release"
+        "The all-steps-open cache chain loads Stage 1–3 before the 214-record Stage 4 manifest/controller, exposes all five navigation controls immediately and cache-busts the corrected stylesheet so browsers receive the unrestricted step menus, cumulative projection and visible Type 6 rejection strikes"
       ]
     },
     {
@@ -2720,7 +2720,7 @@
       "id": "P3-2020-P3-STYLES",
       "path": "paper3/2020-b2/super-curation.css",
       "status": "verified",
-      "sha256": "881dd3e317fd3b8053f419e571f70f57934c43e933e90f937be8f9469b0578f1",
+      "sha256": "be4f7150f20bf4bd76db001b2b1b68107bc8b7966b3a156d0eddc531a0952f3d",
       "requirementIds": [
         "V7-VIS-01",
         "V7-MOTION-01",
@@ -2737,7 +2737,7 @@
         "The 2025 Stage 4 reference uses a fixed teaching dock, independent evidence bank, semantic source marks, spotlight masks, route callouts and responsive fallbacks"
       ],
       "verification": [
-        "Stages 1–3 retain their established styles; Stage 4 adds exact CSS Highlight ranges, copy-only Type 6 red ink, visual-unit outlines, evidence-bank flight, source stamps, wide/mobile layouts and reduced-motion parity"
+        "Stages 1–3 retain their established styles; Stage 4 registers all 27 exact Type 6 CSS Highlight ranges and renders them with the supported red 3 px line-through plus pale-red rejection wash. Chromium and Firefox computed-style assertions verify the visible result; visual-unit outlines, evidence-bank flight, source stamps, wide/mobile layouts and reduced-motion parity remain intact"
       ]
     },
     {
