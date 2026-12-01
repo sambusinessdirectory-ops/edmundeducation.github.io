@@ -978,11 +978,16 @@
     const panel = bank;
     panel.hidden = !inDataFile();
     if (!inDataFile()) return;
-    const reached = state.evidenceBankIds
+    // Completed history is durable, but the visible bank is a projection of
+    // what the learner knows at the selected Stage 4 boundary. Rewinding must
+    // therefore hide later evidence without deleting it from saved progress.
+    const visibleBankItems = state.evidenceBankIds
       .map(id => dataStepsById.get(id))
       .filter(Boolean)
+      .filter(item => item.journeyIndex <= state.dataJourneyPosition);
+    const reached = visibleBankItems
       .filter(item => state.dataBankFilter === 'all' || item.task === state.dataBankFilter);
-    $('#curation-bank-count', panel).textContent = `${state.evidenceBankIds.length} 項已收錄`;
+    $('#curation-bank-count', panel).textContent = `${visibleBankItems.length} 項已收錄`;
     $$('[data-bank-filter]', panel).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.bankFilter === state.dataBankFilter)));
     const list = $('#curation-bank-list', panel);
     list.replaceChildren();
@@ -996,7 +1001,7 @@
       row.append(button);
       list.append(row);
     }
-    if (!reached.length) list.append(create('li', 'curation-bank-empty', state.evidenceBankIds.length ? '這個 Task 暫時未有已收錄證據。' : '完成可用證據步驟後，證據會在這裡出現。'));
+    if (!reached.length) list.append(create('li', 'curation-bank-empty', visibleBankItems.length ? '這個 Task 暫時未有已收錄證據。' : '完成可用證據步驟後，證據會在這裡出現。'));
   }
 
   function appendAuthoredText(node, value) {

@@ -561,3 +561,11 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - Saved re-entry: the cumulative state uses the existing stable-ID wrapper and durable IndexedDB fallback. Reloading Stage 5 and opening a new tab restore the corrected state without destructive replay.
 - Cache release: the Stage 4 shared assets load under `20261201b`; the Stage 5 controller remains unchanged under its existing cache key.
 - Verification: the local rail was clicked Stage 1→2→3→4→5 with no intermediate Next actions; Stage 5 showed `1/207`. A seeded exact legacy `52/207` wrapper migrated to `1/207`; genuine Stage 4 progress, source inventory and Podcast notes survived reload and a new tab. The Stage 4 suite traversed all 209 journey positions in both directions and asserted historian final fact → Task A Podcast checkpoint → Task B first fact. Stage 1, Stage 2, Stage 3, Stage 4 and Stage 5 suites passed with no browser errors.
+
+
+## 2013 B2 Stage 4 — reversible evidence-bank projection
+
+- Defect: returning to an earlier Stage 4 step correctly rewound source annotations but the right evidence bank still rendered every saved later entry, exposing future answers at Step 1.
+- Correction: completed evidence IDs remain durable, while the visible bank and its count are filtered to entries whose stable journey boundary is at or before the selected step.
+- Cache release: `super-curation.js?v=20261201c`; data, sequence and saved-state schemas are unchanged.
+- Verification: all 209 journey positions pass forward and reverse with no future evidence-bank entry visible. After completing all 207 facts, rewinding and reloading at Step 1 displays `0 項已收錄` while all 62 saved evidence IDs remain preserved. Stage 1 (52), Stage 2 (14), Stage 3 (185), Stage 4 (207 facts plus two Podcast checkpoints) and Stage 5 (180) suites pass with no browser errors.
