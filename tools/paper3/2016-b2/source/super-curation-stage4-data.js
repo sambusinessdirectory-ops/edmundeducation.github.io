@@ -2,7 +2,7 @@
   'use strict';
   window.EDMUND_2016_B2_CURATION_STAGE4 = {
   "version": "2016-b2-super-curation-stage4-v2",
-  "architectureVersion": "golden-manual-2025-b2-v8.2-stage4-v3-source-complete",
+  "architectureVersion": "golden-manual-2025-b2-v8.2-stage4-v3-task-colour-audit",
   "storageKey": "edmund-2016-b2-super-curation-stage4-v2",
   "generatedFrom": "2016_B2_Paper3_Complete_Source_Reconciled_Line_by_Line_Deep_Analysis_V3.0_2026-12-01.md",
   "sourceSha256": "3b3e06c4e54cb52b49427e21216898c687501c9d1fa0821eaeb5e9cdd145b44f",
@@ -1588,7 +1588,7 @@
         "treatment": "與吸煙事故合併，明確寫成 `on 4 April`。"
       },
       "visual": false,
-      "task": null,
+      "task": "C",
       "bankEligible": false,
       "status": "related",
       "matchParts": [
@@ -3118,7 +3118,7 @@
         "treatment": "在事件句中稱為 `the family’s wooden kitchen cupboard`。"
       },
       "visual": false,
-      "task": null,
+      "task": "B",
       "bankEligible": false,
       "status": "context",
       "matchParts": [
@@ -3148,7 +3148,7 @@
         "treatment": "合併寫 `During Typhoon Ellen in 1983`。"
       },
       "visual": false,
-      "task": null,
+      "task": "B",
       "bankEligible": false,
       "status": "related",
       "matchParts": [
@@ -3178,7 +3178,7 @@
         "treatment": "寫 `As they waited for rescue, they carved a prayer to Guanyin on its left door.`"
       },
       "visual": false,
-      "task": null,
+      "task": "B",
       "bankEligible": false,
       "status": "context",
       "matchParts": [
@@ -3476,7 +3476,7 @@
         "treatment": "寫 `A no-smoking announcement should play whenever a toilet door is opened.`"
       },
       "visual": false,
-      "task": null,
+      "task": "C",
       "bankEligible": false,
       "status": "provisional",
       "matchParts": [

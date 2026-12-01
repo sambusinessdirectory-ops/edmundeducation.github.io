@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2014-b2-stage4-no-publication-boilerplate-v1`
+Compliance revision: `paper3-2016-b2-stage4-task-colour-audit-v1`
 
 ## Current decision
 
@@ -480,8 +480,8 @@ After approval, Stage 2 should inventory the authentic Data File document headin
 
 ## 2016 B2 Super Curation — cumulative Stage 1–4 annotations
 
-- Release: `2016-b2-stage4-v3-source-complete-v1`
-- Scope: direct entry to Stages 2–4 with complete cumulative earlier-stage annotation layers, plus all 235 source-reconciled V3 Stage 4 fact-line/visual records and focused regression coverage for all 35 Type 6 records
+- Release: `2016-b2-stage4-v3-task-colour-audit-v1`
+- Scope: direct entry to Stages 2–4 with complete cumulative earlier-stage annotation layers, plus all 235 source-reconciled V3 Stage 4 fact-line/visual records, an all-task answer-colour audit and focused regression coverage for all 35 Type 6 records
 - Status: verified locally at 1600 × 1000 in production Chromium
 - References: the complete Golden Manual v8.2 text and the complete 615-page 2025 code-annotated reference were reread; the corresponding 2025 source implementation was inspected before modification
 
@@ -491,9 +491,9 @@ The authoritative replacement input is `2016_B2_Paper3_Complete_Source_Reconcile
 
 Stage access and saved completion remain independent. Entering Stage 2 directly projects the complete Stage 1 teaching layer without changing saved Stage 1 progress. Entering Stage 3 directly projects the complete Stage 1 and Stage 2 layers. Entering Stage 4 directly projects the complete Stage 1–3 layers, including all 58 Stage 1 marks, the complete Stage 2 classification/icon/stamp layer, all 107 Stage 3 transcript decisions, all four Stage 3 note classifications and all 12 generated note lines. No learner is required to click through an earlier stage to reconstruct these layers, and the earlier stages' saved positions remain unchanged.
 
-### Type 4–6 visual contract
+### Answer, context, hint and noise visual contract
 
-The persistent annotation layer gives all 35 Type 4 contextual records a pale-green `#dff2d8` layer and all 126 Type 5 guidance records a stronger green `#b9e7aa` layer. It classifies every Type 6 span as rejected and draws a 3 px `#c7222c` red strike. The current-source indicator remains a separate exact-range outline from `Range.getClientRects()`, so focus cannot replace, recolour or conceal any semantic layer. All 35 Type 6 records remain non-bankable.
+The persistent annotation layer uses task colours for all answer material, including material that must be merged before use: 13 Task A records use cyan, 19 Task B records use yellow and 18 Task C records use rose. These 50 records comprise 39 complete bankable points and 11 incomplete `合併寫入` fragments that remain non-bankable on their own. The remaining 30 Type 4 contextual records use pale green `#dff2d8`; the remaining 120 Type 5 guidance/status records use green `#b9e7aa`. Every Type 6 span is rejected with a 3 px `#c7222c` red strike. The current-source indicator remains a separate exact-range outline from `Range.getClientRects()`, so focus cannot replace, recolour or conceal any semantic layer. All 35 Type 6 records remain non-bankable.
 
 | Evidence ID | Verified scope |
 |---|---|
@@ -501,14 +501,14 @@ The persistent annotation layer gives all 35 Type 4 contextual records a pale-gr
 | `P3-2016-STAGE2-CONTROLLER` | Preserves the complete Stage 1 layer in Stage 2 and exposes the complete Stage 2 classification layer to later stages |
 | `P3-2016-STAGE3-LOADER` | Loads the rebuilt cumulative Stage 3 runtime under the new cache key |
 | `P3-2016-STAGE3-RUNTIME` | Preserves complete Stage 1/2 layers in Stage 3 and exposes all Stage 3 transcript/note decisions to Stage 4 |
-| `P3-2016-STAGE4-INDEX` | Loads the V3 source-complete Stage 4 asset and restores the two exact native-source phrases required for full target resolution |
-| `P3-2016-STAGE4-RUNTIME` | Composes complete Stage 1–3 layers before all 235 V3 records while retaining 35 Type 6 rejection ranges and an independent current-range outline |
-| `P3-2016-STAGE4-LOADER` | Loads the rebuilt V3 source-complete Stage 4 runtime under the new cache key |
+| `P3-2016-STAGE4-INDEX` | Loads the V3 task-colour-audited Stage 4 asset and restores the two exact native-source phrases required for full target resolution |
+| `P3-2016-STAGE4-RUNTIME` | Composes complete Stage 1–3 layers before all 235 V3 records while assigning 50 answer/merge records to Tasks A/B/C, retaining 35 Type 6 rejection ranges and keeping an independent current-range outline |
+| `P3-2016-STAGE4-LOADER` | Loads the rebuilt V3 task-colour-audited Stage 4 runtime under the new cache key |
 | `P3-2016-STAGE4-STYLES` | Keeps Stage 1/2 ink and Stage 3 note classifications visible in Stage 4 while distinguishing Type 4 pale green, Type 5 green, the 3 px Type 6 red strike and the separate current-record outline |
 
 ### Verification record
 
-`node tools/test-2016-b2-super-curation-part3.mjs`, `node tools/test-2016-b2-super-curation-part4.mjs` and `node tools/e2e-2016-b2-super-curation-part4.mjs` pass. The browser suite begins with empty local storage and verifies direct Stage 2, Stage 3 and Stage 4 entry without earlier clicks. It then proves 235/235 exact native targets, all six visual targets, 39 bank entries, all 35 Type 4 records in the pale-green context layer, all 126 Type 5 records in the green hint layer and all 35 Type 6 records with persistent membership in `stage4-rejected`, zero bank eligibility, no competing current Custom Highlight and an independent focus outline. Dedicated screenshots retain the user-reported Lara guidance sentence and “residents’ association / 14 grandchildren” rejection sentence.
+`node tools/test-2016-b2-super-curation-part3.mjs`, `node tools/test-2016-b2-super-curation-part4.mjs` and `node tools/e2e-2016-b2-super-curation-part4.mjs` pass. The browser suite begins with empty local storage and verifies direct Stage 2, Stage 3 and Stage 4 entry without earlier clicks. It then proves 235/235 exact native targets, all six visual targets, 39 complete bank entries, 50 answer/merge records in task colours (A 13 records/13 ranges, B 19/20 and C 18/19), the remaining 30 Type 4 records in 30 pale-green context ranges, the remaining 120 Type 5 records in 115 green hint ranges plus six visual targets, and all 35 Type 6 records with persistent membership in `stage4-rejected`, zero bank eligibility, no competing current Custom Highlight and an independent focus outline. Dedicated screenshots verify the user-reported Wang Chung merged facts in yellow, the merged toilet-door recommendation in rose, the B-to-B+C page revision and retained green guidance/red-struck noise.
 
 ## 2013 B2 Super Curation — Stage 4
 

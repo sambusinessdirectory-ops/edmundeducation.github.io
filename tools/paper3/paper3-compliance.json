@@ -549,7 +549,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2014-b2-stage4-no-publication-boilerplate-v1",
+  "revision": "paper3-2016-b2-stage4-task-colour-audit-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1092,7 +1092,7 @@
       "id": "P3-2016-STAGE4-INDEX",
       "path": "paper3/2016-b2/index.html",
       "status": "verified",
-      "sha256": "e5df675f71656f88c64381b1d21de48522928e17d10c4e48c403fd546e59fddc",
+      "sha256": "11833a3bfabb57677e2b88f95d74613f15773418364020e91d7efea7f33aad85",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-TEST-01"
@@ -1104,14 +1104,14 @@
         "2025 Stage 4 production page loads versioned style and controller assets"
       ],
       "verification": [
-        "The Type 4/5 colour-release stylesheet and runtime cache keys plus the two exact printed-source corrections are present in the production 2016 page"
+        "The task-colour-audit runtime cache keys plus the two exact printed-source corrections are present in the production 2016 page"
       ]
     },
     {
       "id": "P3-2016-STAGE4-RUNTIME",
       "path": "paper3/2016-b2/stage4-runtime.js.gz",
       "status": "verified",
-      "sha256": "ec15b5dccb8d82c55e4e06795144fa336890d3cdddc465897dfee8874b4ce0a1",
+      "sha256": "034c256e9c9f17171779c9809f0bd4e6a3f1766b04035ac25972de09e47541b3",
       "requirementIds": [
         "V7-SRC-01",
         "V7-MOTION-01",
@@ -1122,17 +1122,17 @@
         "Golden Manual v8.2 semantic reveal, Type 6 permanent red strike, independent current-sentence outline and exact-span release gates"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 Type 4 uses green and rejected spans retain an inner red strike; the user-directed 2016 extension assigns Type 5 a distinct standard green while current focus remains separate"
+        "2025 Stage 4 uses A/B/C colours for answer material, green for context and red pen strikes for rejected spans; the 2016 audit applies the same semantic distinction to complete and mergeable answer material while current focus remains separate"
       ],
       "verification": [
-        "Production Chromium verifies all 235 V3 records resolve exactly: 35 Type 4 records use 35 pale-green context ranges, 126 Type 5 records use 122 green hint ranges plus six visual targets, and all 35 Type 6 ranges remain in stage4-rejected and non-bankable; current focus uses an independent exact-range outline"
+        "Production Chromium verifies all 235 V3 records resolve exactly: 50 answer/merge records use task colours (A 13 records/13 ranges, B 19/20, C 18/19); the remaining 30 Type 4 records use 30 pale-green context ranges; the remaining 120 Type 5 records use 115 green hint ranges plus six visual targets; all 35 Type 6 ranges remain in stage4-rejected and non-bankable; current focus uses an independent exact-range outline"
       ]
     },
     {
       "id": "P3-2016-STAGE4-LOADER",
       "path": "paper3/2016-b2/super-curation-stage4-loader.js",
       "status": "verified",
-      "sha256": "6fc88bda167561aa63eef2c2b3cfff0a30e637d5354cd214566308dc1b3dc20d",
+      "sha256": "a43f2da276e0ce076f0ad21e8afbf2b3db7bcb62c4a804563e48ceb3f5c1d463",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-TEST-01"
@@ -1144,7 +1144,7 @@
         "2025 Stage 4 loader preserves ordered runtime mounting"
       ],
       "verification": [
-        "The loader requests the cache-busted V3 Type 4/5 green runtime and retains the existing failure path"
+        "The loader requests the cache-busted V3 task-colour-audited runtime and retains the existing failure path"
       ]
     },
     {

@@ -187,7 +187,7 @@
   }
   function highlightKind(record) {
     if (record.type === 6) return 'rejected';
-    if (record.task && record.bankEligible) return record.task.toLowerCase();
+    if (record.task && (record.bankEligible || record.decision === '合併寫入')) return record.task.toLowerCase();
     if (record.type === 5) return 'hint';
     if (record.type === 4) return 'context';
     return null;
@@ -245,7 +245,7 @@
     }
   }
   function discoveredTasks(sourceKey) {
-    const reached = records.slice(0, currentIndex() + 1).filter(record => record.sourceKey === sourceKey && record.task && (record.bankEligible || record.status === 'provisional'));
+    const reached = records.slice(0, currentIndex() + 1).filter(record => record.sourceKey === sourceKey && record.task && (record.bankEligible || record.decision === '合併寫入' || record.status === 'provisional'));
     return [...new Set(reached.map(record => record.task))].sort();
   }
   function renderStamps() {
@@ -459,10 +459,12 @@
     },
     getPersistentHighlightAudit:()=>{
       const ranges=kind=>[...(CSS.highlights?.get(`stage4-${kind}`)||[])];
-      const context=ranges('context'),hint=ranges('hint'),rejected=ranges('rejected');
+      const painted=Object.fromEntries(['a','b','c','context','hint','rejected'].map(kind=>[kind,ranges(kind)]));
       const covered=(record,kind,painted)=>{const target=targetMap.get(record.id);return target.ranges.length?target.ranges.every(range=>painted.includes(range)):target.elements.length>0&&target.elements.every(element=>element.classList.contains(`curation-stage4-visual-${kind}`));};
-      const missing=(type,kind,painted)=>records.filter(record=>record.type===type&&!covered(record,kind,painted)).map(record=>record.id);
-      return {contextRangeCount:context.length,hintRangeCount:hint.length,rejectedRangeCount:rejected.length,contextVisualCount:$$('.curation-stage4-visual-context').length,hintVisualCount:$$('.curation-stage4-visual-hint').length,rejectedVisualCount:$$('.curation-stage4-visual-rejected').length,contextMissing:missing(4,'context',context),hintMissing:missing(5,'hint',hint),rejectedMissing:missing(6,'rejected',rejected)};
+      const missing=kind=>records.filter(record=>highlightKind(record)===kind&&!covered(record,kind,painted[kind])).map(record=>record.id);
+      const audit={};
+      for(const kind of Object.keys(painted)){audit[`${kind}RecordCount`]=records.filter(record=>highlightKind(record)===kind).length;audit[`${kind}RangeCount`]=painted[kind].length;audit[`${kind}VisualCount`]=$$(`.curation-stage4-visual-${kind}`).length;audit[`${kind}Missing`]=missing(kind);}
+      return audit;
     },
     getState:()=>({...state,position:currentIndex(),stepId:current().id,completedIds:completedIds(),bankIds:records.slice(0,currentIndex()+(state.complete?1:0)).filter(record=>record.bankEligible).map(record=>record.id)}),
     enter,leave:()=>leave({switchStage:true}),next,prev:()=>go(currentIndex()-1,true),goById:id=>{const record=byId.get(id);if(record)go(record.index,true);},

@@ -20,6 +20,13 @@ const sources = [
 
 const clean = value => String(value || '').replace(/\s{2,}$/gm, '').trim();
 const unquote = value => clean(value).replace(/^[“”"]|[“”"]$/g, '');
+const mergedTaskOverrides = new Map([
+  ['minutes|yesterday', 'C'],
+  ['whatsapp|kitchen cupboard', 'B'],
+  ['whatsapp|1983', 'B'],
+  ['whatsapp|strange writing on left door.', 'B'],
+  ["whatsapp|when the person opens the toilet door → play ‘no smoking’ announcement?", 'C']
+]);
 const slugify = value => unquote(value)
   .normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
   .split('-').filter(Boolean).slice(0, 10).join('-') || 'visual-unit';
@@ -42,7 +49,7 @@ function bullet(body, labels) {
   return '';
 }
 
-function taskFor(typeLabel, source) {
+function taskFor(typeLabel, source, excerpt, decision) {
   if (/Task\s*8|任務\s*8/i.test(typeLabel)) return 'A';
   if (/Task\s*9|任務\s*9/i.test(typeLabel)) return 'B';
   if (/Task\s*10|任務\s*10/i.test(typeLabel)) return 'C';
@@ -50,7 +57,7 @@ function taskFor(typeLabel, source) {
   if (type === 1) return 'A';
   if (type === 2) return 'B';
   if (type === 3) return 'C';
-  return source.expectedTask || null;
+  return source.expectedTask || (decision === '合併寫入' ? mergedTaskOverrides.get(`${source.key}|${unquote(excerpt)}`) : null) || null;
 }
 
 function matchParts(excerpt) {
@@ -80,7 +87,7 @@ function parseSource(source) {
     const typeLabel = field(body, ['類型']);
     const decision = field(body, ['作答決定']);
     const type = Number(typeLabel.match(/^\s*(\d)/)?.[1] || 0);
-    const task = taskFor(typeLabel, source);
+    const task = taskFor(typeLabel, source, excerpt, decision);
     const idBase = `p4-${source.key}-${slugify(heading)}`;
     const id = `${idBase}-${digest(`${source.key}|${heading}|${excerpt}`)}`;
     const analysis = {
@@ -103,13 +110,15 @@ function parseSource(source) {
 const records = sources.flatMap(parseSource).map((record, index) => ({...record, index}));
 const ids = new Set(records.map(record => record.id));
 if (ids.size !== records.length) throw new Error('Stage 4 stable IDs are not unique.');
+const unownedMergedRecords = records.filter(record => record.decision === '合併寫入' && !record.task);
+if (unownedMergedRecords.length) throw new Error(`Merged answer records require an audited task: ${unownedMergedRecords.map(record => record.id).join(', ')}`);
 for (const record of records) {
   const missing = ['translation','typeLabel','decision',...Object.keys(record.analysis).filter(key => !record.analysis[key])].filter(key => !record[key] && !record.analysis[key]);
   if (missing.length) throw new Error(`${record.id} is missing: ${missing.join(', ')}`);
 }
 
 const manifest = {
-  version:'2016-b2-super-curation-stage4-v2', architectureVersion:'golden-manual-2025-b2-v8.2-stage4-v3-source-complete',
+  version:'2016-b2-super-curation-stage4-v2', architectureVersion:'golden-manual-2025-b2-v8.2-stage4-v3-task-colour-audit',
   storageKey:'edmund-2016-b2-super-curation-stage4-v2', generatedFrom:path.basename(sourceFile), sourceSha256,
   generatedAt:'2026-12-01', sources:sources.map(({start,end,expectedTask,...source}) => source), records,
   excludedBlocks:[1,8,9,10], excludedContent:['podcast','Question-Answer Book','Data File cover/situation/contents/note sheet','Lara Gau instruction email'],
