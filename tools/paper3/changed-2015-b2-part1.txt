@@ -1,0 +1,10 @@
+paper3/2015-b2/index.html
+paper3/2015-b2/super-curation-data.js
+paper3/2015-b2/super-curation.js
+paper3/2015-b2/super-curation.css
+docs/paper3/2015_B2_PART1_SOURCE_MAPPING.md
+docs/paper3/2015_B2_PART1_IMPLEMENTATION_AND_QA_REPORT.md
+docs/paper3/PAPER3_COMPLIANCE_REPORT.md
+tools/paper3/paper3-compliance.json
+tools/test-2015-b2-super-curation-part1.mjs
+tools/generate-2015-b2-part1-source-mapping.mjs
