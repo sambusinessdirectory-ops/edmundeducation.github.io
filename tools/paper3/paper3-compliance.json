@@ -551,7 +551,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2020-b2-all-steps-open-v1",
+  "revision": "paper3-2025-b2-stage4-route-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -578,13 +578,13 @@
       "id": "P3-2025-ACTUAL-SOURCE",
       "path": "paper3/2025-b2/index.html",
       "status": "available",
-      "note": "Actual 2025 implementation entry point inspected and left unchanged."
+      "note": "Actual 2025 implementation entry point inspected; Stage 4 controller cache key updated for the route correction."
     },
     {
       "id": "P3-2025-STAGE3-SOURCE",
       "path": "paper3/2025-b2/super-curation.js",
       "status": "available",
-      "note": "Actual Stage 3 player, cue, transcript, state and navigation patterns inspected and left unchanged."
+      "note": "Actual shared controller inspected; Stage 3 behavior is unchanged while Stage 4 route and migration are corrected."
     },
     {
       "id": "P3-2025-LISTENING-SOURCE",
@@ -600,6 +600,50 @@
     }
   ],
   "implementationEvidence": [
+    {
+      "id": "P3-2025-P4-INDEX",
+      "path": "paper3/2025-b2/index.html",
+      "status": "verified",
+      "sha256": "407f1cbd7c5897f4bd3a702d9573a5f9343e29aea0db5a9ca58cb123d148e874",
+      "requirementIds": [
+        "V7-BOOT-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "2012 B2 Stage 4 Golden Manual v1.2 release engineering: cache-safe publication and same-build verification"
+      ],
+      "lineByLineCitations": [
+        "2025 line-by-line source scope and ordered script boot; the production controller is loaded after its audited data helpers"
+      ],
+      "verification": [
+        "The Stage 4 controller cache key is 20261201-stage4-route1 and the jsdom oracle loads the unmodified index before executing production assets"
+      ]
+    },
+    {
+      "id": "P3-2025-P4-CONTROLLER",
+      "path": "paper3/2025-b2/super-curation.js",
+      "status": "verified",
+      "sha256": "1116bfc4b48d2c1f26873bd1f584ebfce3614889a37653ab54b64ea5dd2fab87",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-PROG-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "2012 B2 Stage 4 Golden Manual v1.2 §§4-15: pre-knowledge route derivation, complete-source continuity, legal backward detours, progressive revisions, stable-ID migration, independent oracle and final audit",
+        "2025 B2 Golden Manual v8.2 Stage 4 source-unit authority and paper-specific evidence classifications"
+      ],
+      "lineByLineCitations": [
+        "Overview lines 8-10: initial guesses can differ from close-reading discoveries, current sequence follows the document being read, and bank entries retain origin",
+        "Historical sequence/current Data File order lines 177-235 and state/re-entry lines 463-487: atomic data records, route pairs and versioned cursor restoration"
+      ],
+      "verification": [
+        "Production runtime yields 222 displayed steps: 215 primary source units, four confirmation revisits, one backward detour, one exact return and one final audit across the approved eight-source A-A-A-B-B-B-C-C route",
+        "The independent oracle rejects early-C, unread-destination and final-state-jump counterfactuals; exact first cross-task evidence triggers the three revisions; all 235 version-4 cursor positions migrate in range to stable IDs"
+      ]
+    },
     {
       "id": "P3-2024-P3-INDEX",
       "path": "paper3/2024-b2/index.html",

@@ -1,8 +1,23 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2020-b2-all-steps-open-v1`
+Compliance revision: `paper3-2025-b2-stage4-route-v1`
 
 ## Current decision
+
+The 2025 B2 Stage 4 implementation is a **verified local route correction**. Its unchanged 215 atomic source units now run as eight complete sources in a learner-derivable A→B→C route: Duncan-Henley emails → wellness poster → student interview → WhatsApp chat → sports email → sports article → Duncan-Singh emails → Influator blog. The two documents printed on page 10 retain separate source identities and phases. Four confirmation revisits remain immediately after the completed Duncan-Henley thread. Seven forward previews into unread material have been removed; the only comparison is the Duncan-Singh transport exclusion back to the already-read WhatsApp beach evidence, followed by an exact return. A final evidence audit is the 222nd and last Stage 4 step.
+
+The route is derived from the pre-Stage-4 knowledge snapshot rather than final classifications. Progressive discoveries remain explicit at `duncan-henley-emails-14` (A→A+B), `student-interview-5` (A→A+C) and `duncan-singh-emails-16` (C→B+C). Stage 3 remains the complete independent Podcast chapter, so Stage 4 does not duplicate a listening transaction. The displayed reading-line phase and each sentence's direct task/type are separate. Sequence schema 5 persists stable position IDs and explicitly migrates every one of the 235 former schema-4 positions; removed structural visits restore to their source sentence.
+
+### 2025 B2 governed implementation evidence
+
+| Evidence ID | File | Verified scope |
+|---|---|---|
+| `P3-2025-P4-INDEX` | `paper3/2025-b2/index.html` | Cache-busted loader for the reordered Stage 4 controller |
+| `P3-2025-P4-CONTROLLER` | `paper3/2025-b2/super-curation.js` | Eight uninterrupted source runs, 215 source units, four confirmation revisits, one legal backward detour/return, three progressive revisions, final audit and schema-4→5 stable-ID migration |
+
+The independent oracle is `tools/paper3/2025-b2-stage4-approved-route.json`; the human derivation is `docs/paper3/2025_B2_STAGE4_ROUTE_DERIVATION.md`; and `tools/paper3/check-2025-b2-stage4-order.mjs` executes the unmodified production assets in jsdom. It rejects an early-C route, a forward detour and a final-state classification jump, then verifies 222 displayed steps, exact source-run order, revision triggers, detour direction/return, final audit placement and all 235 schema-4 cursor migrations. Syntax, route oracle, whitespace and governance checks pass locally. No public deployment or live-SHA claim is made.
+
+## 2020 B2 historical decision
 
 The 2020 B2 Stage 4 implementation is a **verified Part 4 implementation**. The complete supplied 2020 fact-line authority is implemented as 214 atomic steps with zero browser target gaps, and all five stages are freely accessible. Every individual step is also directly accessible from a blank state: all 68 Stage 1, 17 Stage 2, 23 Stage 3 and 214 Stage 4 entries remain present and enabled in their jump menus. Direct selection changes the viewing position without fabricating completion. Direct stage entry follows cumulative teaching projection: Stage 2 displays the complete Stage 1 result, Stage 3 displays Stages 1–2 and Stage 4 displays Stages 1–3. This projection is display-only, so saved earlier-stage cursors, completed IDs, cues, generated notes and completion flags remain unchanged. Stage 5 opens the native Question-Answer Book. Chromium, Firefox and the existing Stage 3 regressions pass. The project owner confirmed on 1 December 2026 that the supplied 2020 clause-by-clause analysis, supplied Golden Manual, native 2020 reader and established reference implementation are the complete authority set; alternate filenames in the planning brief are not additional prerequisites.
 

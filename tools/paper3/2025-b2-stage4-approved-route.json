@@ -1,0 +1,132 @@
+{
+  "paper": "2025 B2",
+  "stage": 4,
+  "version": 1,
+  "authority": "2012 B2 Stage 4 Golden Manual v1.2 cross-paper transfer protocol applied to the 2025 source inventory",
+  "sourceUnitCount": 215,
+  "confirmedRevisitCount": 4,
+  "detourCount": 1,
+  "returnCount": 1,
+  "finalAuditCount": 1,
+  "displayedStepCount": 222,
+  "podcastBoundary": {
+    "stage4ReviewCount": 0,
+    "reason": "The complete Podcast chapter is an independently completed Stage 3 before Stage 4. Its reached Task A and Task C notes remain visible and bankable; Stage 4 adds no duplicate review transaction."
+  },
+  "sources": [
+    {
+      "position": 1,
+      "sourceId": "duncan-henley-emails",
+      "page": 5,
+      "phase": "A",
+      "entryAuthority": "Boss Letter Task A starting source",
+      "initialTasks": ["A"],
+      "finalTasks": ["A", "B"]
+    },
+    {
+      "position": 2,
+      "sourceId": "wellness-poster",
+      "page": 6,
+      "phase": "A",
+      "entryAuthority": "Stage 2 Task A candidate source and attachment named inside the completed page 5 thread",
+      "initialTasks": ["A"],
+      "finalTasks": ["A"]
+    },
+    {
+      "position": 3,
+      "sourceId": "student-interview",
+      "page": 7,
+      "phase": "A",
+      "entryAuthority": "Stage 2 provisional Task A source for the Boss-requested student feedback",
+      "initialTasks": ["A"],
+      "finalTasks": ["A", "C"]
+    },
+    {
+      "position": 4,
+      "sourceId": "whatsapp-chat",
+      "page": 8,
+      "phase": "B",
+      "entryAuthority": "Boss Letter Task B starting source",
+      "initialTasks": ["B"],
+      "finalTasks": ["B"]
+    },
+    {
+      "position": 5,
+      "sourceId": "sports-email",
+      "page": 10,
+      "phase": "B",
+      "entryAuthority": "Stage 2 title-level Task B classification",
+      "initialTasks": ["B"],
+      "finalTasks": ["B"]
+    },
+    {
+      "position": 6,
+      "sourceId": "sports-article",
+      "page": 11,
+      "phase": "B",
+      "entryAuthority": "Stage 2 Task B classification and attachment named by the completed sports email",
+      "initialTasks": ["B"],
+      "finalTasks": ["B"]
+    },
+    {
+      "position": 7,
+      "sourceId": "duncan-singh-emails",
+      "page": 9,
+      "phase": "C",
+      "entryAuthority": "Boss Letter Task C starting source",
+      "initialTasks": ["C"],
+      "finalTasks": ["B", "C"]
+    },
+    {
+      "position": 8,
+      "sourceId": "influator-blog",
+      "page": 10,
+      "phase": "C",
+      "entryAuthority": "Stage 2 title-level Task C classification and attachment named inside the completed page 9 thread",
+      "initialTasks": ["C"],
+      "finalTasks": ["C"]
+    }
+  ],
+  "progressiveRevisions": [
+    {
+      "sourceId": "duncan-henley-emails",
+      "from": ["A"],
+      "triggerRecordId": "duncan-henley-emails-14",
+      "add": "B",
+      "to": ["A", "B"]
+    },
+    {
+      "sourceId": "student-interview",
+      "from": ["A"],
+      "triggerRecordId": "student-interview-5",
+      "add": "C",
+      "to": ["A", "C"]
+    },
+    {
+      "sourceId": "duncan-singh-emails",
+      "from": ["C"],
+      "triggerRecordId": "duncan-singh-emails-16",
+      "add": "B",
+      "to": ["B", "C"]
+    }
+  ],
+  "detours": [
+    {
+      "originRecordId": "duncan-singh-emails-11",
+      "destinationRecordId": "whatsapp-chat-14",
+      "destinationPage": 8,
+      "reason": "Compare the now-confirmed transport exclusions with the three beaches already read in the Task B starting source.",
+      "destinationAlreadyRead": true,
+      "exactReturn": true
+    }
+  ],
+  "prohibitedForwardVisits": [
+    "duncan-henley-emails-17 -> wellness-poster",
+    "whatsapp-chat-14 -> duncan-singh-emails",
+    "whatsapp-chat-16 -> duncan-singh-emails",
+    "whatsapp-chat-17 -> duncan-singh-emails",
+    "duncan-singh-emails-8 -> influator-blog",
+    "sports-email-2 -> sports-article",
+    "sports-email-7 -> sports-article"
+  ]
+}
