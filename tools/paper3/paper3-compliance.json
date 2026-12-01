@@ -554,7 +554,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2016-b2-stage4-v3-source-complete-v1",
+  "revision": "paper3-2016-b2-stage4-type45-green-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1097,7 +1097,7 @@
       "id": "P3-2016-STAGE4-INDEX",
       "path": "paper3/2016-b2/index.html",
       "status": "verified",
-      "sha256": "bb0929cfec4d43f5059f2ab07e7578b6472833ae6367dfde4b4cfce42081a5f1",
+      "sha256": "e5df675f71656f88c64381b1d21de48522928e17d10c4e48c403fd546e59fddc",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-TEST-01"
@@ -1109,14 +1109,14 @@
         "2025 Stage 4 production page loads versioned style and controller assets"
       ],
       "verification": [
-        "The V3 source-complete loader cache key and the two exact printed-source corrections are present in the production 2016 page"
+        "The Type 4/5 colour-release stylesheet and runtime cache keys plus the two exact printed-source corrections are present in the production 2016 page"
       ]
     },
     {
       "id": "P3-2016-STAGE4-RUNTIME",
       "path": "paper3/2016-b2/stage4-runtime.js.gz",
       "status": "verified",
-      "sha256": "db73098f726fa6fd767b5f9be912dfe7b8041748b29ce9687af1e916f0b6dd21",
+      "sha256": "ec15b5dccb8d82c55e4e06795144fa336890d3cdddc465897dfee8874b4ce0a1",
       "requirementIds": [
         "V7-SRC-01",
         "V7-MOTION-01",
@@ -1124,20 +1124,20 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 Type 6 permanent red strike, independent current-sentence outline and exact-span release gates"
+        "Golden Manual v8.2 semantic reveal, Type 6 permanent red strike, independent current-sentence outline and exact-span release gates"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 rejected spans retain an inner red strike while current focus is a separate outline layer"
+        "2025 Stage 4 Type 4 uses green and rejected spans retain an inner red strike; the user-directed 2016 extension assigns Type 5 a distinct standard green while current focus remains separate"
       ],
       "verification": [
-        "Production Chromium verifies all 235 V3 records resolve exactly, all 35 Type 6 ranges remain in stage4-rejected, none is bankable, nonessential Type 4/5 text is not blanket-highlighted and the current focus uses an independent exact-range outline"
+        "Production Chromium verifies all 235 V3 records resolve exactly: 35 Type 4 records use 35 pale-green context ranges, 126 Type 5 records use 122 green hint ranges plus six visual targets, and all 35 Type 6 ranges remain in stage4-rejected and non-bankable; current focus uses an independent exact-range outline"
       ]
     },
     {
       "id": "P3-2016-STAGE4-LOADER",
       "path": "paper3/2016-b2/super-curation-stage4-loader.js",
       "status": "verified",
-      "sha256": "9b5991816cbccde55cf56d6fb3b1b5f6959b7dc3edaac46895a6258e66fec37e",
+      "sha256": "6fc88bda167561aa63eef2c2b3cfff0a30e637d5354cd214566308dc1b3dc20d",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-TEST-01"
@@ -1149,14 +1149,14 @@
         "2025 Stage 4 loader preserves ordered runtime mounting"
       ],
       "verification": [
-        "The loader requests the cache-busted V3 source-complete runtime and retains the existing failure path"
+        "The loader requests the cache-busted V3 Type 4/5 green runtime and retains the existing failure path"
       ]
     },
     {
       "id": "P3-2016-STAGE4-STYLES",
       "path": "paper3/2016-b2/super-curation.css",
       "status": "verified",
-      "sha256": "8fcbeeaa7f9dff7af297d9adca2c715b11afc2933d11e83cdc4d4500d443f4e1",
+      "sha256": "073fb8877e9a2d3b2bd66c5a2489fc3c7f520bdbbf42b12ef070decd8581f185",
       "requirementIds": [
         "V7-MOTION-01",
         "V7-A11Y-01",
@@ -1164,13 +1164,13 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 Type 6 exact-span 3 px red strike and independent current-source outline"
+        "Golden Manual v8.2 semantic-layer distinction, Type 6 exact-span 3 px red strike and independent current-source outline"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 red pen remains visible beneath the exact current-source outline"
+        "2025 Stage 4 green context and red pen treatments remain visible beneath the exact current-source outline"
       ],
       "verification": [
-        "Static and browser tests confirm #c7222c 3 px strikes, no stage4-current Custom Highlight and a transparent green outline layer"
+        "Static and browser tests confirm Type 4 #dff2d8 pale green, Type 5 #b9e7aa green, Type 6 #c7222c 3 px strikes, no stage4-current Custom Highlight and a transparent dark-green outline layer"
       ]
     },
     {

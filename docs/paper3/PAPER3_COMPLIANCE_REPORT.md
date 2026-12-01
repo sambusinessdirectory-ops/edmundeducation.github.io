@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2016-b2-stage4-v3-source-complete-v1`
+Compliance revision: `paper3-2016-b2-stage4-type45-green-v1`
 
 ## Decision
 
@@ -439,9 +439,9 @@ The authoritative replacement input is `2016_B2_Paper3_Complete_Source_Reconcile
 
 Stage access and saved completion remain independent. Entering Stage 2 directly projects the complete Stage 1 teaching layer without changing saved Stage 1 progress. Entering Stage 3 directly projects the complete Stage 1 and Stage 2 layers. Entering Stage 4 directly projects the complete Stage 1–3 layers, including all 58 Stage 1 marks, the complete Stage 2 classification/icon/stamp layer, all 107 Stage 3 transcript decisions, all four Stage 3 note classifications and all 12 generated note lines. No learner is required to click through an earlier stage to reconstruct these layers, and the earlier stages' saved positions remain unchanged.
 
-### Retained Type 6 contract
+### Type 4–6 visual contract
 
-The persistent annotation layer now classifies every Type 6 span as rejected and draws a 3 px `#c7222c` red strike. The current-source indicator no longer uses a competing CSS Custom Highlight. It is rendered as a separate exact-range outline from `Range.getClientRects()`, so the green focus border cannot replace, recolour or conceal the red rejection mark. All 35 Type 6 records remain non-bankable. Persistent colour is limited to the 39 direct Task A/B/C evidence units and these explicit rejections; all contextual Type 4/5 units keep individual analysis and exact current-step focus without blanket highlighting.
+The persistent annotation layer gives all 35 Type 4 contextual records a pale-green `#dff2d8` layer and all 126 Type 5 guidance records a stronger green `#b9e7aa` layer. It classifies every Type 6 span as rejected and draws a 3 px `#c7222c` red strike. The current-source indicator remains a separate exact-range outline from `Range.getClientRects()`, so focus cannot replace, recolour or conceal any semantic layer. All 35 Type 6 records remain non-bankable.
 
 | Evidence ID | Verified scope |
 |---|---|
@@ -452,11 +452,11 @@ The persistent annotation layer now classifies every Type 6 span as rejected and
 | `P3-2016-STAGE4-INDEX` | Loads the V3 source-complete Stage 4 asset and restores the two exact native-source phrases required for full target resolution |
 | `P3-2016-STAGE4-RUNTIME` | Composes complete Stage 1–3 layers before all 235 V3 records while retaining 35 Type 6 rejection ranges and an independent current-range outline |
 | `P3-2016-STAGE4-LOADER` | Loads the rebuilt V3 source-complete Stage 4 runtime under the new cache key |
-| `P3-2016-STAGE4-STYLES` | Keeps Stage 1/2 ink and Stage 3 note classifications visible in Stage 4 while preserving the 3 px Type 6 red strike and separate green outline |
+| `P3-2016-STAGE4-STYLES` | Keeps Stage 1/2 ink and Stage 3 note classifications visible in Stage 4 while distinguishing Type 4 pale green, Type 5 green, the 3 px Type 6 red strike and the separate current-record outline |
 
 ### Verification record
 
-`node tools/test-2016-b2-super-curation-part3.mjs`, `node tools/test-2016-b2-super-curation-part4.mjs` and `node tools/e2e-2016-b2-super-curation-part4.mjs` pass. The browser suite begins with empty local storage and verifies direct Stage 2, Stage 3 and Stage 4 entry without earlier clicks. It then proves 235/235 exact native targets, all six visual targets, 39 bank entries and all 35 Type 6 records with persistent membership in `stage4-rejected`, zero bank eligibility, no competing current Custom Highlight and an independent focus outline. It also verifies that Type 4/5 contextual records remain individually reviewable without a blanket persistent highlight. The user-reported “residents’ association / 14 grandchildren” record is retained as a dedicated screenshot in `test-results/2016-b2-part4/2016-b2-stage4-type6-red-strike-independent-focus.png`.
+`node tools/test-2016-b2-super-curation-part3.mjs`, `node tools/test-2016-b2-super-curation-part4.mjs` and `node tools/e2e-2016-b2-super-curation-part4.mjs` pass. The browser suite begins with empty local storage and verifies direct Stage 2, Stage 3 and Stage 4 entry without earlier clicks. It then proves 235/235 exact native targets, all six visual targets, 39 bank entries, all 35 Type 4 records in the pale-green context layer, all 126 Type 5 records in the green hint layer and all 35 Type 6 records with persistent membership in `stage4-rejected`, zero bank eligibility, no competing current Custom Highlight and an independent focus outline. Dedicated screenshots retain the user-reported Lara guidance sentence and “residents’ association / 14 grandchildren” rejection sentence.
 
 ## 2013 B2 Super Curation — Stage 4
 

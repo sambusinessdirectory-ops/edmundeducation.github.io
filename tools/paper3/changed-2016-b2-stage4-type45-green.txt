@@ -1,0 +1,12 @@
+docs/paper3/2016_B2_STAGE4_IMPLEMENTATION_REPORT.md
+docs/paper3/PAPER3_COMPLIANCE_REPORT.md
+paper3/2016-b2/index.html
+paper3/2016-b2/stage4-runtime.js.gz
+paper3/2016-b2/super-curation-stage4-loader.js
+paper3/2016-b2/super-curation.css
+tools/e2e-2016-b2-super-curation-part4.mjs
+tools/paper3/2016-b2/source/super-curation-stage4.js
+tools/paper3/changed-2016-b2-stage4-type45-green.txt
+tools/paper3/paper3-compliance.json
+tools/test-2016-b2-super-curation-part3.mjs
+tools/test-2016-b2-super-curation-part4.mjs
