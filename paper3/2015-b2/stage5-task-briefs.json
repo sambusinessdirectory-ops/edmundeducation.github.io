@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "version": "2015-b2-stage5-v2",
+  "authority": "Original 2015 Question-Answer Book, boss letter, Data File and listening cue ledger.",
+  "tasks": {
+    "A": {
+      "examTask": 8,
+      "label": "Task A · Email to Ultimatum Products",
+      "genre": "Business enquiry email",
+      "writer": "Starsky Chung, Administrative Officer at North Star Artists",
+      "reader": "Daniella Wong, Products Department, Ultimatum Products",
+      "purpose": "Specify the merchandise required for Bubblegum’s Asian tour, supply the manufacturer’s requested details and ask for a quotation.",
+      "wordTarget": 120,
+      "sources": [
+        "Boss letter, Data File p.4",
+        "Ultimatum Products information page, Data File p.4",
+        "Bubblegum MyFace page, Data File p.5",
+        "Skype conference and listening notes, Data File p.3"
+      ],
+      "contentRequirements": [
+        "State the event: Bubblegum’s forthcoming Hong Kong and Asian tour.",
+        "Name the selected products and give the fan-requested design details.",
+        "Request at least 20,000 of each item, ready by the beginning of May.",
+        "Ask for a quotation and invite advice on other suitable products."
+      ],
+      "restrictions": [
+        "Select popular items; reject unpopular lipstick and crisps.",
+        "Use T-shirts, not caps or hoodies.",
+        "Temporary tattoos are acceptable only from the trusted manufacturer.",
+        "Do not copy fan comments or their punctuation verbatim."
+      ],
+      "organization": [
+        "Subject line",
+        "Purpose and event",
+        "Products and design specifications",
+        "Quantity and deadline",
+        "Quotation request and courteous close"
+      ],
+      "signOff": "Yours sincerely,\nStarsky Chung\nAdministrative Officer, North Star Artists",
+      "evidenceIds": [
+        "2015-data-bubblegum-myface-bubblegum-soft-toy-animals",
+        "2015-data-bubblegum-myface-let-s-have-bubblegum-tattoos",
+        "2015-data-bubblegum-myface-bubblegum-key-chains",
+        "2015-data-bubblegum-myface-in-different-colours",
+        "2015-data-bubblegum-myface-love-teddy-bears",
+        "2015-data-bubblegum-myface-also-pandas",
+        "2015-data-bubblegum-myface-have-bubblegum-logo",
+        "2015-data-bubblegum-myface-on-belly",
+        "2015-data-bubblegum-myface-metal",
+        "2015-data-bubblegum-myface-not-plastic"
+      ],
+      "listeningCueIds": [
+        "merchandise-quantity",
+        "merchandise-deadline",
+        "merchandise-shirts",
+        "merchandise-tattoos",
+        "merchandise-flags",
+        "merchandise-flag-design",
+        "merchandise-myface"
+      ],
+      "answerFields": [
+        "[id=\"2015-b2-11-response\"]",
+        "[id=\"2015-b2-12-continuation\"]"
+      ],
+      "subjectField": "[data-note=\"11-subject\"]"
+    },
+    "B": {
+      "examTask": 9,
+      "label": "Task B · Email to The Peak Sky Deck",
+      "genre": "Persuasive business email",
+      "writer": "Starsky Chung, Administrative Officer at North Star Artists",
+      "reader": "Anca Ma, Manager of The Peak Sky Deck",
+      "purpose": "Answer the manager’s questions and operational concerns and persuade her to approve the 19 May music-video shoot.",
+      "wordTarget": 180,
+      "sources": [
+        "Boss letter and Anca Ma email, Data File pp.4 and 6",
+        "Hong Kong Economic Times, Data File p.7",
+        "Skype chat, Data File p.8",
+        "Equipment email, Data File p.9",
+        "Skype conference and listening notes, Data File p.3"
+      ],
+      "contentRequirements": [
+        "Explain why The Peak Sky Deck fits the “Around the World with You” landmark concept.",
+        "Explain how music-video exposure could benefit The Peak and Hong Kong tourism.",
+        "Address disruption and security: secrecy, no social posts, midnight filming after business hours, six-hour duration and closure request.",
+        "Explain the quiet playback arrangement and list every item over 40 kg: the 60 kg camera crane and 45 kg lights with stands.",
+        "Ask for approval for filming on 19 May."
+      ],
+      "restrictions": [
+        "The venue has not approved the request.",
+        "Do not use the New York requirement for 100 extra guards as the Hong Kong plan.",
+        "Only items over 40 kg belong in the heavy-equipment answer.",
+        "Do not invent percentages for the unlabelled pie chart."
+      ],
+      "organization": [
+        "Subject line",
+        "Purpose and requested date",
+        "Why this landmark and public benefit",
+        "Operations and security safeguards",
+        "Heavy equipment",
+        "Approval request and courteous close"
+      ],
+      "signOff": "Yours sincerely,\nStarsky Chung\nAdministrative Officer, North Star Artists",
+      "evidenceIds": [
+        "2015-data-anca-email-filming-a-video-at-peak-sky-deck",
+        "2015-data-anca-email-date-would-be-may-19",
+        "2015-data-hket-article-hong-kong-is-still-not-on-map",
+        "2015-data-hket-article-international-tourists-transiting-through-hong-kong-s-airport",
+        "2015-data-hket-article-peak-sky-deck-recognition-row",
+        "2015-data-hket-article-statue-of-liberty-recognition-row",
+        "2015-data-hket-article-great-wall-recognition-row",
+        "2015-data-hket-article-from-usa-and-europe",
+        "2015-data-hket-article-visiting-landmarks-is-largest",
+        "2015-data-skype-chat-they-haven-t-committed-yet",
+        "2015-data-skype-chat-it-ll-all-be-very-secret",
+        "2015-data-skype-chat-no-one-will-know-apart-from-us",
+        "2015-data-skype-chat-no-tweets-no-facebook",
+        "2015-data-skype-chat-all-these-fans-turning-up",
+        "2015-data-skype-chat-close-off-whole-building",
+        "2015-data-skype-chat-from-midnight-after-business-hours",
+        "2015-data-skype-chat-only-take-six-hours",
+        "2015-data-equipment-email-camera-crane-60-kg",
+        "2015-data-equipment-email-lights-with-stands-45-kg"
+      ],
+      "listeningCueIds": [
+        "video-song",
+        "video-concept",
+        "video-location",
+        "video-quiet"
+      ],
+      "answerFields": [
+        "[id=\"2015-b2-13-response\"]",
+        "[id=\"2015-b2-14-continuation\"]"
+      ],
+      "subjectField": "[data-note=\"13-subject\"]"
+    },
+    "C": {
+      "examTask": 10,
+      "label": "Task C · Article for Hong Kong fans",
+      "genre": "Factual website article",
+      "writer": "Starsky Chung, writing on behalf of North Star Artists",
+      "reader": "Hong Kong fans of Bubblegum",
+      "purpose": "Respond factually to negative publicity about Mark Nelson and place the incident in the wider context of paparazzi conduct.",
+      "wordTarget": 200,
+      "sources": [
+        "Boss letter, Data File p.4",
+        "Skype chat, Data File p.8",
+        "Gossip Week article, Data File p.9",
+        "UK news transcript, Data File p.10"
+      ],
+      "contentRequirements": [
+        "Briefly summarize the Notting Hill incident and attribute Gossip Week’s allegations.",
+        "Respond with Mark’s account and the observable contradiction in King’s claimed inability to walk.",
+        "Briefly describe the Bernie Lee and Donna Rae incidents.",
+        "Use neutral factual language and paraphrase every source."
+      ],
+      "restrictions": [
+        "Do not quote directly.",
+        "Do not present allegations or Malcolm’s character opinion as independently proven fact.",
+        "Do not turn the article into alternating “he said, she said” quotations.",
+        "Avoid the magazine’s loaded nicknames and sensational language."
+      ],
+      "organization": [
+        "Informative headline",
+        "Brief incident summary",
+        "Evidence-based response to the claim",
+        "Two similar incidents",
+        "Measured conclusion"
+      ],
+      "signOff": "No email sign-off; use an informative article ending.",
+      "evidenceIds": [
+        "2015-data-skype-chat-mark-s-a-good-kid",
+        "2015-data-skype-chat-gentle-as-a-lamb",
+        "2015-data-skype-chat-never-done-anything-like-this",
+        "2015-data-gossip-week-mad-mark",
+        "2015-data-gossip-week-according-to-ruari-king",
+        "2015-data-gossip-week-went-for-him-like-a-vicious-animal",
+        "2015-data-gossip-week-yesterday",
+        "2015-data-gossip-week-i-was-down-in-notting-hill",
+        "2015-data-gossip-week-he-went-crazy",
+        "2015-data-gossip-week-pushed-me-over",
+        "2015-data-gossip-week-real-serious-injuries",
+        "2015-data-gossip-week-violent-people-like-him-are-a-danger",
+        "2015-data-gossip-week-my-legs-are-so-sore-that-i-can-t-walk",
+        "2015-data-uk-news-transcript-bernie-lee-is-still-recovering",
+        "2015-data-uk-news-transcript-violent-incidents-involving-celebrities-and-paparazzi",
+        "2015-data-uk-news-transcript-pushed-camera-into-my-face",
+        "2015-data-uk-news-transcript-cuts-my-nose-with-camera",
+        "2015-data-uk-news-transcript-donna-rae-felt-so-threatened",
+        "2015-data-uk-news-transcript-followed-late-at-night",
+        "2015-data-uk-news-transcript-called-us-on-several-occasions",
+        "2015-data-uk-news-transcript-i-felt-i-needed-protection",
+        "2015-data-uk-news-transcript-walkin-near-my-home",
+        "2015-data-uk-news-transcript-chat-to-my-girlfriend-on-my-mobile",
+        "2015-data-uk-news-transcript-he-falls-over",
+        "2015-data-uk-news-transcript-wasn-t-looking-walkin-backwards",
+        "2015-data-uk-news-transcript-of-course-he-s-goin-to-trip-over",
+        "2015-data-uk-news-transcript-try-to-help-him-up",
+        "2015-data-uk-news-transcript-back-on-his-feet",
+        "2015-data-uk-news-transcript-runnin-around-and-takin-pictures"
+      ],
+      "listeningCueIds": [],
+      "answerFields": [
+        "[id=\"2015-b2-15-response\"]",
+        "[id=\"2015-b2-16-continuation\"]"
+      ],
+      "subjectField": null
+    }
+  }
+}

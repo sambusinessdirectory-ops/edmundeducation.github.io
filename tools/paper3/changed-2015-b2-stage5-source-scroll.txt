@@ -1,0 +1,7 @@
+paper3/2015-b2/index.html
+paper3/2015-b2/super-curation.css
+paper3/2015-b2/super-curation-stage5-runtime.js
+paper3/2015-b2/super-curation-stage5-reference-runtime.js
+tools/test-2015-b2-stage5-model-preview.mjs
+docs/paper3/PAPER3_COMPLIANCE_REPORT.md
+tools/paper3/paper3-compliance.json

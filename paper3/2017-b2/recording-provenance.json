@@ -1,0 +1,20 @@
+{
+  "sourceSystem": "EdmundEducation Paper 3 listening archive",
+  "catalogueUrl": "https://edmund-neural-audio.edmundeducation.workers.dev/v1/listening/catalog",
+  "sourceUrl": "https://edmund-neural-audio.edmundeducation.workers.dev/DSE%20Listening%20-%20Recordings/DSE%202017%20Part%20B.mp3",
+  "sourceFilename": "DSE 2017 Part B.mp3",
+  "localFilename": "part-b-recording.mp3",
+  "sha256": "3ff30f329e83b04488bab941d485be6c6387446ed11867fba861f6e7f105d213",
+  "format": "MP3, mono, 44.1 kHz, approximately 96 kbps",
+  "fullDurationSeconds": 908.927710,
+  "guidedProgrammeStartSeconds": 413.21,
+  "guidedProgrammeEndSeconds": 878.57,
+  "guidedProgrammeDurationSeconds": 465.36,
+  "guidedScope": "Business Matters programme opening through the host's thanks; exam directions, five-minute familiarisation silence and trailing exam administration remain in the source file but are outside the guided timeline.",
+  "transcriptSource": "recording-transcript-source.js",
+  "transcriptSourceSha256": "7b00b1424639e1f4d0bfccec9635514d5beb8e38b1bf6ac0e230d89cc456dda9",
+  "transcriptLanguage": "English",
+  "chineseTranscript": "A contextual Traditional Chinese learner translation was authored for all 92 aligned English rows on 2026-11-22. It is a derived instructional translation, not an official HKEAA transcript; the timestamped English source remains authoritative.",
+  "timingMethod": "Cue endpoints use the existing website's timestamped Part B transcript aligned to the supplied MP3. The controller snaps to each audited segment endpoint and uses a drift tolerance only for event detection.",
+  "verifiedOn": "2026-11-22"
+}
