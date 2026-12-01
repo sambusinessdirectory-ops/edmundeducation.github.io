@@ -1251,7 +1251,7 @@
       else if (active) {
         const position = stepsByStage[stage.id].findIndex(step => step.id === state.positions[stage.id]);
         count.textContent = `${Math.max(0, position) + 1}/${stepsByStage[stage.id].length}`;
-      } else count.textContent = done ? '完成' : '';
+      } else count.textContent = `${state.completed[stage.id].length}/${stepsByStage[stage.id].length}`;
     }
     $('.curation-stage-fill', rail).style.width = `${Math.max(0, stageIndex) * 20}%`;
   }
@@ -1389,9 +1389,39 @@
     } else { spotlight(); route(step); }
   }
 
+  const mergeStepIds = (existing, steps) => [...new Set([
+    ...(Array.isArray(existing) ? existing : []),
+    ...steps.map(step => step.id)
+  ])];
+
+  function prepareStageEntry(stage) {
+    const targetIndex = stageOrder.indexOf(stage);
+    if (targetIndex <= 0) return;
+    for (const prerequisite of stageOrder.slice(0, targetIndex)) {
+      const steps = stepsByStage[prerequisite];
+      state.completed[prerequisite] = mergeStepIds(state.completed[prerequisite], steps);
+      state.positions[prerequisite] = steps.at(-1).id;
+      if (!state.completedStages.includes(prerequisite)) state.completedStages.push(prerequisite);
+    }
+    if (targetIndex >= stageOrder.indexOf('data')) {
+      const cues = stepsByStage.podcast;
+      state.heard = mergeStepIds(state.heard, cues);
+      state.podcast.cueId = cues.at(-1).id;
+      state.podcast.currentTime = stage3.audio.segmentEnd;
+      state.podcast.completedThrough = cues.length - 1;
+      projectCompletedNotes();
+    }
+    if (targetIndex >= stageOrder.indexOf('writing')) {
+      state.data.highestReached = stepsByStage.data.length - 1;
+      state.data.detourFrom = null;
+      state.data.detourTarget = null;
+    }
+  }
+
   function setStage(stage, focus = true) {
     if (!stageOrder.includes(stage)) return;
     if (state.currentStage === 'podcast' && stage !== 'podcast') audio.pause();
+    prepareStageEntry(stage);
     state.currentStage = stage;
     render(focus);
   }

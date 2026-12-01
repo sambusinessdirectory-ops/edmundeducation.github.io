@@ -528,12 +528,12 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "11d9a378827217da993f3d7311085e587d961a1f121f90c87ea86e26a23f29d0",
+      "sha256": "85f07e0fc366e03d8133fce42be5ecf0c845e420f482f6f7a36485a68ce418e7",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
       ],
-      "evidence": "Records the Stage 4 task-route reorder and corrected Stage 5 1/207 handoff against Paper 3 governance requirements.",
+      "evidence": "Records the 2014 cumulative direct-stage entry, numeric prerequisite counts and durable Stage 5 handoff alongside the retained Paper 3 governance evidence.",
       "status": "verified"
     }
   ],
@@ -1177,7 +1177,7 @@
       "id": "P3-2014-P1-INDEX",
       "path": "paper3/2014-b2/index.html",
       "status": "verified",
-      "sha256": "a9862e9b9f74e35e75cde4738ab666a470c0688bbda36ebde023fa473be0f34a",
+      "sha256": "6a2c9ce1a6bac65642fa8de3014d6c18b15471f2887684e074b01998248955be",
       "requirementIds": [
         "V7-GOV-01",
         "V7-BOOT-01",
@@ -1190,7 +1190,7 @@
         "2025 Stage 4 controller lines 168–239: current source sequence is independent of legacy migration order"
       ],
       "verification": [
-        "Native 2014 pages remain authoritative and the Boss-route Stage 4 cache key mounts the reviewed dataset"
+        "Native 2014 pages remain authoritative and cache version 20261201-cumulative-stage-entry-v1 mounts the cumulative-entry controller"
       ]
     },
     {
@@ -1318,7 +1318,7 @@
       "id": "P3-2014-P4-LOADER",
       "path": "paper3/2014-b2/super-curation.js",
       "status": "verified",
-      "sha256": "adc017ee6a1d20e4159402802bb20f0e28361ab07ec313cb0a4b5f6bd50f4492",
+      "sha256": "0f934c110e560ca3fcd74458ab3b6aa18dadf6ca82ae54d7dbfe2f1dccac506b",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-REMOUNT-01",
@@ -1332,14 +1332,14 @@
         "2025 Stage 4 controller lines 185–238: legacy order is migration-only and the released route is explicit stable data"
       ],
       "verification": [
-        "Boss-directed Stage 4 data and schema-7 controller load once with a release-specific cache key before learner interaction"
+        "Boss-directed Stage 4 data and the schema-7 cumulative-entry controller load once with a release-specific cache key before learner interaction"
       ]
     },
     {
       "id": "P3-2014-P4-CONTROLLER",
       "path": "paper3/2014-b2/super-curation-v2.js",
       "status": "verified",
-      "sha256": "cbb55b45b6deebfda4bf1dff4ad0e75818e5d91441b878a849ffad4bb3650166",
+      "sha256": "28099845ecb367f9c6fe92080b6ac93fb6427e93aab91860a7e9942b924394d2",
       "requirementIds": [
         "V7-NAV-02",
         "V7-STATE-01",
@@ -1354,7 +1354,7 @@
         "2025 Stage 4 controller lines 185–239: stable current sequence with immediate source visit/return and legacy migration isolation"
       ],
       "verification": [
-        "Schema 7 presents a 175-step Boss-directed journey with 168 reviewed native units and seven routes, maps every evidence ID, preserves Stage 5 links, and never falsely completes new route steps"
+        "Schema 7 presents a 175-step Boss-directed journey and direct Stage 2–5 selection cumulatively materialises 47/47, 20/20, 21/21 and 175/175 while preserving podcast notes, evidence boundaries, reload state and Stage 5 links"
       ]
     },
     {
@@ -1485,7 +1485,7 @@
       "id": "P3-2014-P5-BROWSER-TEST",
       "path": "paper3-2014-stage5.test.cjs",
       "status": "verified",
-      "sha256": "76a283796b4e6d07188caf16b9dd6fb1ffd5fa5c1a8ae45941fef6e06c23299e",
+      "sha256": "aca34374da614f521e2c45c631a10670af5a9caa20172efb4220d70f633a32aa",
       "requirementIds": [
         "V7-TEST-01",
         "V7-STATE-01",
@@ -1499,7 +1499,7 @@
         "2025 Stage 5 first/middle/final and model-source regression dimensions"
       ],
       "verification": [
-        "Chromium covers exact rail geometry, all model analyses, source routes, rewind, persistence, transfer, storage failure, responsive widths and no internal metadata"
+        "Chromium clicks Stage 2→3→4→5 from a fresh state, asserts 47/47, 20/20, 21/21 and 175/175 before and after reload, then covers exact rail geometry, model analyses, source routes, rewind, persistence, transfer, storage failure and responsive widths"
       ]
     },
     {
