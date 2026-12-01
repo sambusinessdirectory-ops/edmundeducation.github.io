@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2020-b2-stage4-v1",
-  "scope": "2020 DSE Paper 3 B2 Super Curation Stage 4 only: 214 atomic Data File records on pages 5-11, with Stages 1-3 preserved and Stage 5 locked",
+  "release": "2020-b2-all-stages-open-v1",
+  "scope": "2020 DSE Paper 3 B2 Super Curation with unrestricted Stage 1-5 navigation; Stage 4 retains 214 atomic Data File records and Stage 5 opens the native Question-Answer Book writing pages",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -546,10 +546,12 @@
     "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage4.mjs",
     "CURATION_BASE_URL=http://127.0.0.1:8768 node tools/paper3/test-2020-b2-stage3-seek.mjs",
     "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage3-seek.mjs",
+    "CURATION_BASE_URL=http://127.0.0.1:8768 node tools/paper3/test-2020-b2-stage-access.mjs",
+    "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage-access.mjs",
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2016-b2-stage4-task-colour-audit-v1",
+  "revision": "paper3-2020-b2-all-stages-open-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -2114,7 +2116,7 @@
       "id": "P3-2020-P3-INDEX",
       "path": "paper3/2020-b2/index.html",
       "status": "verified",
-      "sha256": "e9382b3d921611a4a1a7ef786292d93de66c608767da191200c9643186ba0386",
+      "sha256": "b58e137b3d368f98929afb9db74f81036640207e23f9bed95a7ee8155fe209e2",
       "requirementIds": [
         "V7-GOV-01",
         "V7-BOOT-01",
@@ -2128,7 +2130,7 @@
         "The 2025 runtime loads paper data before the controller and exposes a stable five-stage shell"
       ],
       "verification": [
-        "The Stage 4 v1 cache chain loads the preserved Stage 1–3 runtime first, then the 214-record Stage 4 manifest and controller; native pages 5–11 include every required textual and visual target"
+        "The all-stages-open cache chain loads Stage 1–3 before the 214-record Stage 4 manifest/controller, exposes all five navigation controls immediately and preserves every native textual and visual target"
       ]
     },
     {
@@ -2155,7 +2157,7 @@
       "id": "P3-2020-P12-DATA",
       "path": "paper3/2020-b2/super-curation-data.js",
       "status": "verified",
-      "sha256": "b058dc6f58fdd2fb08b0dc18aea88cb5e25e71c7d010db0a5eaa613086fa6534",
+      "sha256": "cfa5a9b7bb87b45ee8a780bfb162f52528d89685742fa47fac8d38e9101ad520",
       "requirementIds": [
         "V7-SRC-01",
         "V7-BOSS-01",
@@ -2169,14 +2171,14 @@
         "Paper-specific Boss Letter and classification records remain separate from reusable controller logic"
       ],
       "verification": [
-        "68 Stage 1 steps and 17 Stage 2 steps use stable IDs; the Boss Letter authority annotations are retained and the non-authoritative task-choice form is absent"
+        "68 Stage 1 steps and 17 Stage 2 steps use stable IDs; the Boss Letter authority annotations are retained, the non-authoritative task-choice form is absent and all five stage descriptors are immediately enabled"
       ]
     },
     {
       "id": "P3-2020-P3-DATA",
       "path": "paper3/2020-b2/super-curation-stage3-data.js",
       "status": "verified",
-      "sha256": "40252c08ef19c6b1fc03bb3a56d7e8cb4b4375236d826575a1b0615b0fc17096",
+      "sha256": "27e6fbe531181c8d5b1edf733304009d8ace83392569d0e0b7d9f7a5a1cdc865",
       "requirementIds": [
         "V7-SRC-01",
         "V7-MEDIA-02",
@@ -2194,14 +2196,14 @@
         "Podcast records retain stable cue, destination, task and transcript identities outside the controller; transcript review classifies useful copy separately from rejected/noise copy"
       ],
       "verification": [
-        "The authentic 7:43 recording is mapped to 13 answer cues, six native note fields, 64 bilingual transcript turns, 27 exact English evidence phrases and 23 Stage 3 teaching steps; every remaining English word is explicitly rejected after its turn endpoint"
+        "The authentic 7:43 recording is mapped to 13 answer cues, six native note fields, 64 bilingual transcript turns, 27 exact English evidence phrases and 23 Stage 3 teaching steps; every remaining English word is explicitly rejected after its turn endpoint and the completion copy accurately states that Stages 4–5 remain accessible"
       ]
     },
     {
       "id": "P3-2020-P3-CONTROLLER",
       "path": "paper3/2020-b2/super-curation.js",
       "status": "verified",
-      "sha256": "b48b6b93d254229049799d4daa9e081494d87aa9db748cfb330d85e2ebb0a336",
+      "sha256": "20dff7408d0a293e0f97a760d45da32b7ac6c3ce11e8062df1976bab17fb7c3d",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-BOOT-01",
@@ -2223,7 +2225,7 @@
         "The inspected 2025 reference keeps speaker and copy separate, applies red ink only to rejected copy and exposes sentence decisions progressively; the 2020 controller applies the same contract at exact phrase/complement granularity"
       ],
       "verification": [
-        "Every transcript line is reconstructed from exact evidence marks plus rejected-copy spans; speaker labels and Chinese teaching translations remain outside the ink layer; forward timeline travel projects all crossed marks, backward travel retracts them, and Play resumes from the selected playhead"
+        "Every transcript line is reconstructed from exact evidence marks plus rejected-copy spans; speaker labels and Chinese teaching translations remain outside the ink layer; forward timeline travel projects all crossed marks, backward travel retracts them, Play resumes from the selected playhead, and Stage 1–3 plus native Stage 5 writing access no longer depend on earlier-stage completion"
       ]
     },
     {
@@ -2276,7 +2278,7 @@
       "id": "P3-2020-P4-CONTROLLER",
       "path": "paper3/2020-b2/super-curation-stage4.js",
       "status": "verified",
-      "sha256": "0dcc2b616c542f824e208280f2da8ac730fb39d76096a53352651544e1268498",
+      "sha256": "45ad63ae14e90609cdfba51ee614d37404f2f1633ccc92f25a9091022933e973",
       "requirementIds": [
         "V7-SRC-01",
         "V7-STATE-01",
@@ -2289,13 +2291,13 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 exact scoped DOM resolution, reversible progressive reveal, stable restoration, source stamps, evidence bank, legal detour/return and Stage 5 lock contracts"
+        "Golden Manual v8.2 exact scoped DOM resolution, reversible progressive reveal, stable restoration, source stamps, evidence bank and legal detour/return contracts; the project owner's later direct instruction removes stage-access prerequisites"
       ],
       "lineByLineCitations": [
         "2025 Stage 4 controller patterns inspected for source-continuous navigation, progressive data marks, bank insertion, source stamps, route arrow, spotlight, persistence and keyboard operation"
       ],
       "verification": [
-        "Chromium and Firefox pass all 214 steps forward/reverse with zero target gaps, A/B/C bank filters and stable-ID revisit/return, all seven persisted detours, first/middle/final reloads, spotlight/translation/keyboard controls, 420px mobile bounds, sub-1.5s target resolution and Stage 5 remaining disabled"
+        "Chromium passes all 214 steps forward/reverse with zero target gaps, A/B/C bank filters and stable-ID revisit/return, all seven persisted detours, first/middle/final reloads, spotlight/translation/keyboard controls, 420px mobile bounds and sub-1.5s target resolution; Chromium and Firefox independently verify that Stages 1–5 are never disabled and Stage 5 opens the native Question-Answer Book"
       ]
     },
     {

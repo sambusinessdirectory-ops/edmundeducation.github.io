@@ -35,7 +35,7 @@ try {
   assert.equal(initial.sources, 8);
   assert.deepEqual(initial.targetAudit, []);
   assert.equal(initial.routes, 7);
-  assert.equal(initial.stage5Disabled, true);
+  assert.equal(initial.stage5Disabled, false);
   assert.equal(initial.stage4Active, true);
   assert.equal(initial.bankVisible, true);
   assert.equal(initial.performance.targetCount, 214);
@@ -152,7 +152,7 @@ try {
   assert.equal(complete.state.completedIds.length, 214);
   assert.equal(complete.state.bankIds.length, 61);
   assert.equal(complete.bankRows, 61);
-  assert.equal(complete.stage5Disabled, true);
+  assert.equal(complete.stage5Disabled, false);
 
   await page.click('[data-bank-filter="B"]');
   const filtered = await page.evaluate(() => ({
@@ -212,7 +212,7 @@ try {
   }));
   assert.equal(restored.state.complete, true);
   assert.equal(restored.state.completedIds.length, 214);
-  assert.equal(restored.stage5Disabled, true);
+  assert.equal(restored.stage5Disabled, false);
   assert.deepEqual(restored.targetAudit, []);
   assert.equal(restored.state.detour.kind, 'bank');
   assert.equal(restored.detourVisible, true);
@@ -266,7 +266,7 @@ try {
   assert.equal(fresh.state.complete, false);
   assert.equal(fresh.state.completedIds.length, 0);
   assert.equal(fresh.bankRows, 0);
-  assert.equal(fresh.stage5Disabled, true);
+  assert.equal(fresh.stage5Disabled, false);
   let freshNavigation = await freshPage.evaluate(() => ({
     steps:[...document.querySelectorAll('#curation-step-jump option')].map(option => option.value),
     current:window.EDMUND_2020_B2_STAGE4_DEBUG.getState().stepId
@@ -386,7 +386,7 @@ try {
   assert.ok(mobile.dock.left >= 0 && mobile.dock.right <= mobile.width + 1);
   assert.ok(mobile.bank.left >= 0 && mobile.bank.right <= mobile.width + 1);
   assert.deepEqual(errors, []);
-  console.log(`${browserName}: 2020 B2 Stage 4 passed — 214 exact targets in ${initial.performance.initMs.toFixed(1)}ms, Types 1–6, 61 bank entries, reversible reveal/bank, routes, persistence, mobile bounds and Stage 5 lock.`);
+  console.log(`${browserName}: 2020 B2 Stage 4 passed — 214 exact targets in ${initial.performance.initMs.toFixed(1)}ms, Types 1–6, 61 bank entries, reversible reveal/bank, routes, persistence, mobile bounds and open Stage 5 access.`);
 } finally {
   await browser.close();
 }
