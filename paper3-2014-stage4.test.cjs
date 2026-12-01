@@ -19,7 +19,7 @@ fs.mkdirSync(output, {recursive:true});
     await page.waitForFunction(() => window.EDMUND_2014_B2_CURATION_DEBUG?.stage4Version);
 
     const counts = await page.evaluate(() => Object.fromEntries(Object.entries(window.EDMUND_2014_B2_CURATION_DEBUG.stepsByStage).map(([stage, steps]) => [stage, steps.length])));
-    assert.deepEqual(counts, {instruction:47, categorize:20, podcast:21, data:175, writing:237});
+    assert.deepEqual(counts, {instruction:47, categorize:20, podcast:21, data:170, writing:237});
     assert.deepEqual(await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.targetAudit), []);
     const atomicAudit = await page.evaluate(() => {
       const debug=window.EDMUND_2014_B2_CURATION_DEBUG, units=debug.sourceUnitInventory, steps=debug.stepsByStage.data;
@@ -42,13 +42,18 @@ fs.mkdirSync(output, {recursive:true});
         everyUnitExplained:units.every(unit=>Object.keys(unit.analysis||{}).length===4&&String(unit.decision||'').length>0),
         exactMarks,
         bankEvidenceCount:debug.evidenceLedger.filter(record=>record.bankEligible).length,
-        mappedEvidenceCount:Object.keys(debug.sourceUnitMappings).length
+        evidenceRecordCount:Object.keys(debug.sourceUnitMappings).length,
+        mappedEvidenceCount:Object.values(debug.sourceUnitMappings).filter(ids=>ids.length).length,
+        unmappedEvidenceIds:Object.entries(debug.sourceUnitMappings).filter(([,ids])=>!ids.length).map(([id])=>id).sort(),
+        forbiddenKinds:units.filter(unit=>['interface-label','publication-note','publication-code','page-number','provider-watermark'].includes(unit.kind)).map(unit=>unit.id),
+        forbiddenQuotes:units.filter(unit=>/THIS IS THE LAST PAGE|Sources of materials used in this paper|2014-DSE-ENG LANG 3-B2-DF-11|Provided by dse\.life/.test(unit.excerpt)).map(unit=>unit.id),
+        lastStep:steps.at(-1).id
       };
     });
-    assert.equal(atomicAudit.unitCount, 168);
-    assert.equal(atomicAudit.uniqueIds, 168);
-    assert.deepEqual(atomicAudit.sourceCounts, {'p04-online-today':6,'p05-course-ad':13,'p05-gamer':13,'p06-student-podcast':33,'p07-virtual-jungle':10,'p07-hk-times':15,'p08-elderly-news':24,'p09-squeers-letter':15,'p09-telegraph':9,'p10-annual-report':11,'p11-neelay-email':19});
-    assert.equal(atomicAudit.nativeSteps, 168);
+    assert.equal(atomicAudit.unitCount, 163);
+    assert.equal(atomicAudit.uniqueIds, 163);
+    assert.deepEqual(atomicAudit.sourceCounts, {'p04-online-today':6,'p05-course-ad':13,'p05-gamer':13,'p06-student-podcast':33,'p07-virtual-jungle':10,'p07-hk-times':15,'p08-elderly-news':24,'p09-squeers-letter':15,'p09-telegraph':9,'p10-annual-report':11,'p11-neelay-email':14});
+    assert.equal(atomicAudit.nativeSteps, 163);
     assert.deepEqual(atomicAudit.routeSteps, ['route-task-a-podcast-notes','route-squeers-money-visit','route-squeers-money-return','route-squeers-gar-visit','route-squeers-gar-return','route-squeers-disease-visit','route-squeers-disease-return']);
     assert.equal(atomicAudit.everyNativeUnitOnce, true);
     assert.equal(atomicAudit.firstStep, 'route-task-a-podcast-notes');
@@ -58,7 +63,12 @@ fs.mkdirSync(output, {recursive:true});
     assert.equal(atomicAudit.everyUnitExplained, true);
     assert.equal(atomicAudit.exactMarks.every(item=>item.found&&item.marked===item.quote), true, JSON.stringify(atomicAudit.exactMarks.filter(item=>!item.found||item.marked!==item.quote).slice(0,5)));
     assert.equal(atomicAudit.bankEvidenceCount, 79);
-    assert.equal(atomicAudit.mappedEvidenceCount, 174);
+    assert.equal(atomicAudit.evidenceRecordCount, 171);
+    assert.equal(atomicAudit.mappedEvidenceCount, 171);
+    assert.deepEqual(atomicAudit.unmappedEvidenceIds, []);
+    assert.deepEqual(atomicAudit.forbiddenKinds, []);
+    assert.deepEqual(atomicAudit.forbiddenQuotes, []);
+    assert.equal(atomicAudit.lastStep, 'p11-neelay-email-u014');
     assert.equal(await page.locator('.curation-stage-item[data-stage="data"]').isEnabled(), true);
     assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').isEnabled(), true);
 
@@ -143,7 +153,7 @@ fs.mkdirSync(output, {recursive:true});
     await page.locator('#curation-next').click();
     const finalState = await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.getState());
     assert(finalState.completedStages.includes('data'));
-    assert.equal(finalState.completed.data.length, 175);
+    assert.equal(finalState.completed.data.length, 170);
     assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').isEnabled(), true);
     await page.screenshot({path:path.join(output, 'stage4-final-all-sources.png'), fullPage:false});
 
@@ -213,8 +223,10 @@ fs.mkdirSync(output, {recursive:true});
     await page.screenshot({path:path.join(output, 'stage4-mobile.png'), fullPage:false});
 
     await page.setViewportSize({width:1920, height:1080});
-    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p11-neelay-email-u016'));
-    assert.equal(await page.locator('#page-11 .reference-scan').evaluate(node => node.open), true, 'scan-only records must open their explicit native scan target');
+    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('p11-neelay-email-u014'));
+    const finalLearnerStep = await page.evaluate(() => ({id:window.EDMUND_2014_B2_CURATION_DEBUG.getState().stepId,text:document.querySelector('.curation-dock')?.innerText||''}));
+    assert.equal(finalLearnerStep.id, 'p11-neelay-email-u014');
+    assert.equal(finalLearnerStep.text.includes('The Government of the Hong Kong SAR'), true, 'the final learner step must be the meaningful source attribution');
     await page.emulateMedia({media:'print'});
     assert.equal(await page.locator('.curation-dock').evaluate(node => getComputedStyle(node).display), 'none');
     assert.equal(await page.locator('.curation-stage4-source-bar').first().evaluate(node => getComputedStyle(node).display), 'none');

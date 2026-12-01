@@ -1,17 +1,19 @@
 # 2014 B2 Stage 4 reviewed atomic source inventory
 
-Authority: Golden Manual V8.2, requirements V8-SRC-01, V8-SRC-02 and V8-SRC-03. Source boundaries were extracted independently from the reconstructed original Data File. The learner journey follows Kerry's three explicit Boss Letter starting directions while preserving the printed/grammatical order inside every selected source. Historical Fact Line cards remain a separate evidence layer; they do not define learner-step boundaries.
+Authority: Golden Manual V8.2, requirements V8-SRC-01, V8-SRC-02 and V8-SRC-03, plus the direct 1 December 2026 learner-scope correction. Source boundaries were extracted independently from the reconstructed original Data File. The learner journey follows Kerry's three explicit Boss Letter starting directions while preserving the printed/grammatical order inside every selected source. Historical Fact Line cards remain a separate evidence layer; they do not define learner-step boundaries.
 
 ## Release contract
 
-- Reviewed native source units: **168**.
+- Learner-relevant native source units: **163**.
 - Explicit Boss/source visit-and-return steps: **7**.
-- Total Stage 4 learner steps: **175**.
-- Historical Fact Line evidence records retained: **174**.
+- Total Stage 4 learner steps: **170**.
+- Historical Fact Line evidence records retained for audit: **174**.
+- Historical publication-boilerplate records deliberately excluded from the learner path: **3**.
 - Task A starts by reviewing the completed Pet Club podcast notes; Task B starts with *Inside the Virtual Jungle*; Task C starts with Squeers's letter.
-- Every source sentence, standalone headline, subheading, source field, attribution and retained publication label has exactly one learner step.
-- Every native source unit has one exact quote, one primary type, a unit-specific explanation and an explicit bank outcome.
-- Existing Fact Line IDs resolve to the containing source unit for Stage 5 evidence and save migration.
+- Every learner-relevant source sentence, standalone headline, subheading, source field and attribution has exactly one learner step.
+- Exam-production boilerplate is not a learner step: the last-page notice, acknowledgement notice, paper code, printed page number and provider watermark remain only in the faithful original facsimile.
+- Every native learner unit has one exact quote, one primary type, a unit-specific explanation and an explicit bank outcome.
+- Existing learner-relevant Fact Line IDs resolve to the containing source unit for Stage 5 evidence and save migration.
 
 ## Boss-directed source journey
 
@@ -34,7 +36,7 @@ Authority: Golden Manual V8.2, requirements V8-SRC-01, V8-SRC-02 and V8-SRC-03. 
 | 8 | 9 | `p09-squeers-letter` | Letter in the Kowloon Herald | 15 |
 | 9 | 9 | `p09-telegraph` | Orphan Pet Finds Hope | 9 |
 | 10 | 10 | `p10-annual-report` | Excerpt from Kowloon Exotic Pets Hospital annual report | 11 |
-| 11 | 11 | `p11-neelay-email` | Email from Neelay Shah to Kerry Lam | 19 |
+| 11 | 11 | `p11-neelay-email` | Email from Neelay Shah to Kerry Lam | 14 |
 
 ## Complete learner sequence
 
@@ -210,8 +212,3 @@ Authority: Golden Manual V8.2, requirements V8-SRC-01, V8-SRC-02 and V8-SRC-03. 
 | 168 | `p11-neelay-email-u012` | 11 | metadata | 4 | — | 0 | Neelay Shah |
 | 169 | `p11-neelay-email-u013` | 11 | metadata | 4 | — | 0 | Agriculture, Fisheries and Conservation Department |
 | 170 | `p11-neelay-email-u014` | 11 | metadata | 4 | — | 0 | The Government of the Hong Kong SAR |
-| 171 | `p11-neelay-email-u015` | 11 | interface-label | 6 | — | 0 | THIS IS THE LAST PAGE OF THE PART B2 DATA FILE |
-| 172 | `p11-neelay-email-u016` | 11 | publication-note | 6 | — | 0 | Sources of materials used in this paper will be acknowledged in the Examination Report and Question Papers published by the Hong Kong Examinations and Assessment Authority at a later stage. |
-| 173 | `p11-neelay-email-u017` | 11 | publication-code | 6 | — | 0 | 2014-DSE-ENG LANG 3-B2-DF-11 |
-| 174 | `p11-neelay-email-u018` | 11 | page-number | 6 | — | 0 | 11 |
-| 175 | `p11-neelay-email-u019` | 11 | provider-watermark | 6 | — | 0 | Provided by dse.life |

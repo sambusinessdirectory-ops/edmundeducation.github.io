@@ -554,7 +554,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2016-b2-stage4-type45-green-v1",
+  "revision": "paper3-2014-b2-stage4-no-publication-boilerplate-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1354,7 +1354,7 @@
         "2025 Stage 4 controller lines 185–239: stable current sequence with immediate source visit/return and legacy migration isolation"
       ],
       "verification": [
-        "Schema 7 presents a 175-step Boss-directed journey and direct Stage 2–5 selection cumulatively materialises 47/47, 20/20, 21/21 and 175/175 while preserving podcast notes, evidence boundaries, reload state and Stage 5 links"
+        "Schema 7 presents a 170-step Boss-directed learner journey and direct Stage 2–5 selection cumulatively materialises 47/47, 20/20, 21/21 and 170/170 while preserving podcast notes, learner-relevant evidence boundaries, reload state and Stage 5 links"
       ]
     },
     {
@@ -1381,7 +1381,7 @@
       "id": "P3-2014-P4-DATA",
       "path": "paper3/2014-b2/super-curation-stage4-data.js",
       "status": "verified",
-      "sha256": "7166afa778671905d9ca674456d1f0072808654e803b7272ff28e8ef09efd761",
+      "sha256": "83b0c7af1c57d5b5c1035b31d25ed5275349c7ba2395fe952f95012cffe05df7",
       "requirementIds": [
         "V7-SRC-01",
         "V7-CLASS-01",
@@ -1395,7 +1395,7 @@
         "2025 Stage 4 controller lines 168–239: inventory-derived stable sequence and migration-only legacy order"
       ],
       "verification": [
-        "Kerry's Boss directions define the A/B/C starts; eleven native sources retain 168 unique reviewed units, seven explicit routes create 175 steps, and all 174 Fact Line evidence records retain 79 bank facts"
+        "Kerry's Boss directions define the A/B/C starts; eleven native sources retain 163 unique learner-relevant units, seven explicit routes create 170 steps, 171 Fact Line records map to learner units, three publication-boilerplate records remain audit-only, and all 79 bank facts are retained"
       ]
     },
     {
@@ -1423,7 +1423,7 @@
       "id": "P3-2014-P4-BROWSER-TEST",
       "path": "paper3-2014-stage4.test.cjs",
       "status": "verified",
-      "sha256": "a49f53c8387327ce598c41062ecc83111a66b77897f1e28597621f5425dd6e9f",
+      "sha256": "ba30958236b455f2a3782ca0ded2c21b1006d50ab4ca9038577a12361457326b",
       "requirementIds": [
         "V7-TEST-01",
         "V7-STATE-01",
@@ -1437,7 +1437,7 @@
         "2025 Stage 4 source-order, visit/return and deterministic state behaviors at controller lines 185–239"
       ],
       "verification": [
-        "Chromium verifies 168 unique native units plus seven route steps, the Pet Club/Virtual Jungle/Squeers task starts, 164 exact DOM marks, 174 mappings, 79 bank facts, safe schema-6 migration, route pairs, rewind and responsive states"
+        "Chromium verifies 163 unique learner-relevant native units plus seven route steps, the Pet Club/Virtual Jungle/Squeers task starts, 163 exact DOM marks, 171 learner mappings plus three explicit audit-only exclusions, zero publication-boilerplate steps, 79 bank facts, safe schema-6 migration, route pairs, rewind and responsive states"
       ]
     },
     {
@@ -1485,7 +1485,7 @@
       "id": "P3-2014-P5-BROWSER-TEST",
       "path": "paper3-2014-stage5.test.cjs",
       "status": "verified",
-      "sha256": "aca34374da614f521e2c45c631a10670af5a9caa20172efb4220d70f633a32aa",
+      "sha256": "af6c1d01f16362dea430f0bf6e05a14cff4c3364f23f64d3cf725c0d286b5963",
       "requirementIds": [
         "V7-TEST-01",
         "V7-STATE-01",
@@ -1499,7 +1499,7 @@
         "2025 Stage 5 first/middle/final and model-source regression dimensions"
       ],
       "verification": [
-        "Chromium clicks Stage 2→3→4→5 from a fresh state, asserts 47/47, 20/20, 21/21 and 175/175 before and after reload, then covers exact rail geometry, model analyses, source routes, rewind, persistence, transfer, storage failure and responsive widths"
+        "Chromium clicks Stage 2→3→4→5 from a fresh state, asserts 47/47, 20/20, 21/21 and 170/170 before and after reload, then covers exact rail geometry, model analyses, source routes, rewind, persistence, transfer, storage failure and responsive widths"
       ]
     },
     {

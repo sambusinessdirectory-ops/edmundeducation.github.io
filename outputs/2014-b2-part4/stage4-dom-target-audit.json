@@ -1,14 +1,21 @@
 {
-  "version": "2014-b2-super-curation-stage4-v3-boss-route-v8.2",
+  "version": "2014-b2-super-curation-stage4-v4-no-publication-boilerplate-v8.2",
   "sourceHash": "8afa38a7366913c294f647255caeda6ece1b9ace53a40163f2d46730be90773d",
   "sources": 11,
-  "units": 168,
+  "units": 163,
   "routeSteps": 7,
-  "totalSteps": 175,
-  "evidenceRecords": 174,
-  "textRecords": 164,
+  "totalSteps": 170,
+  "evidenceRecords": 171,
+  "auditEvidenceRecords": 174,
+  "mappedEvidenceRecords": 171,
+  "excludedBoilerplateEvidenceIds": [
+    "p11-neelay-email-010",
+    "p11-neelay-email-011",
+    "p11-neelay-email-012"
+  ],
+  "textRecords": 163,
   "visualRecords": 0,
-  "textRecordsWithAtLeastOneNativeMatch": 164,
+  "textRecordsWithAtLeastOneNativeMatch": 163,
   "misses": [],
   "pageErrors": []
 }
