@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2014-b2-stage4-boss-route-v8.2-v2`
+Compliance revision: `paper3-2014-b2-stage4-no-publication-boilerplate-v8.2-v1`
 
 ## Decision
 
@@ -8,9 +8,9 @@ The native 2014 B2 reader implements the complete five-stage Super Curation sequ
 
 Stages 1–3 are preserved. All five stage buttons and every step in the current stage are freely selectable: progress, Previous/Next, source focus, and completion do not gate browsing. The Stage 3 podcast keeps line-by-line professional Traditional Chinese translation, forward-seek reveal, backward-seek removal, synchronized transcript/notes, and saved playback state.
 
-Stage 4 follows the Boss Letter's source directions before the remaining sources for each task. Task A starts by revisiting the completed Pet Club podcast notes, then reads the course advertisement and student veterinary-nursing podcast. Task B starts with *Inside the Virtual Jungle*, then reads Online Today, *The Gamer* and *Elderly News*. Task C starts with W. Squeers's letter, then reads the Orphan Programme report, *Hong Kong Times* alligator-gar report, hospital annual report and Neelay Shah email. Printed/grammatical order is preserved inside every selected source. The learner sequence contains a separately reviewed inventory of 168 native source units plus seven explicit route steps, for 175 Stage 4 steps in total. Headings, subheadings, metadata and individual grammatical sentences are distinct units, neighbouring sentences are never bundled, and punctuation, abbreviations and quoted attributions do not create false splits. Of those native units, 164 resolve to exact English DOM ranges and four are exact scan-only publication units. Every unit has one primary Type 1–6 classification, a unit-specific four-part explanation and an explicit bank decision. Type 1/2/3 uses the corresponding A/B/C task colour, Type 4/5 uses green for evidence limits or navigation context, and Type 6 alone receives a red strike.
+Stage 4 follows the Boss Letter's source directions before the remaining sources for each task. Task A starts by revisiting the completed Pet Club podcast notes, then reads the course advertisement and student veterinary-nursing podcast. Task B starts with *Inside the Virtual Jungle*, then reads Online Today, *The Gamer* and *Elderly News*. Task C starts with W. Squeers's letter, then reads the Orphan Programme report, *Hong Kong Times* alligator-gar report, hospital annual report and Neelay Shah email. Printed/grammatical order is preserved inside every selected source. The learner sequence contains a separately reviewed inventory of 163 learner-relevant native source units plus seven explicit route steps, for 170 Stage 4 steps in total. Headings, subheadings, meaningful metadata and individual grammatical sentences are distinct units, neighbouring sentences are never bundled, and punctuation, abbreviations and quoted attributions do not create false splits. All 163 native learner units resolve to exact English DOM ranges. The last-page notice, HKEAA acknowledgement notice, paper code, printed page number and provider watermark remain visible only in the faithful source facsimile and are not learner steps. Every learner unit has one primary Type 1–6 classification, a unit-specific four-part explanation and an explicit bank decision. Type 1/2/3 uses the corresponding A/B/C task colour, Type 4/5 uses green for evidence limits or navigation context, and Type 6 alone receives a red strike.
 
-The evidence bank is cumulative and reversible. The prior 174 Fact Line records remain intact as a separate evidence layer, preserving all 79 bank-eligible facts and every Stage 5 citation; each legacy record maps to its containing reviewed source unit. Rewinding removes later highlights, source stamps, route traces and bank entries. The Boss-directed podcast-notes visit and the three Task C check-source pointers are explicit main-line steps; the three Task C pointers each have an immediate visible return step. Schema 7 migrates schema-6 Stage 4 positions, bookmarks, detours and evidence links to the reordered source-unit IDs, preserves completed native units, and never falsely marks a newly introduced route step complete.
+The evidence bank is cumulative and reversible. The prior 174 Fact Line records remain intact as an audit layer, preserving all 79 bank-eligible facts and every Stage 5 citation. The 171 learner-relevant records map to reviewed source units; the three records describing publication boilerplate are explicitly excluded from the learner path. Rewinding removes later highlights, source stamps, route traces and bank entries. The Boss-directed podcast-notes visit and the three Task C check-source pointers are explicit main-line steps; the three Task C pointers each have an immediate visible return step. Schema 7 migrates schema-6 Stage 4 positions, bookmarks, detours and evidence links to the reordered source-unit IDs, redirects the five removed learner-step IDs to the final meaningful attribution, preserves completed native units, and never falsely marks a newly introduced route step complete.
 
 The 2025 implementation was used only as the interaction and teaching-style reference. No 2025 answers, classifications, or page sequence were copied into the 2014 lesson. The 2014 learner order is derived from Kerry's own source directions and the Golden Manual requirement to follow Boss source pointers.
 
@@ -57,7 +57,7 @@ The generated inventories are:
 
 ## Reviewed source-unit inventory and retained evidence layer
 
-The learner sequence contains 168 independently reviewed native source units and seven explicit source-route steps, for 175 Stage 4 steps. The retained Fact Line evidence layer contains 174 records and remains the authority for the existing evidence bank and Stage 5 source references.
+The learner sequence contains 163 independently reviewed, learner-relevant native source units and seven explicit source-route steps, for 170 Stage 4 steps. The retained Fact Line audit layer contains 174 records; 171 map to learner units, while three publication-boilerplate records are intentionally excluded. The evidence bank and every Stage 5 source reference remain intact.
 
 | Type | Meaning | Source units |
 | --- | --- | ---: |
@@ -66,10 +66,10 @@ The learner sequence contains 168 independently reviewed native source units and
 | 3 | Task C direct fact | 29 |
 | 4 | Evidence boundary / qualification | 52 |
 | 5 | Source navigation / structural context | 27 |
-| 6 | Complete source unit not used as answer content; exact red strike | 27 |
-| **Total** |  | **168** |
+| 6 | Complete source unit not used as answer content; exact red strike | 22 |
+| **Total** |  | **163** |
 
-There are 164 exact DOM text units and four scan-only publication units. The independent browser DOM audit found every text unit at its exact native selector and exact normalized source range; misses and page errors are both zero. The 174-record evidence layer is fully mapped to the 168-unit learner sequence, and its evidence bank still contains 79 decision-approved facts.
+There are 163 exact DOM text units and no scan-only publication units in the learner sequence. The independent browser audit found every learner unit at its exact native selector and exact normalized source range; misses and page errors are both zero. The 174-record audit layer retains all source analysis, 171 learner-relevant records are mapped, and the evidence bank still contains 79 decision-approved facts.
 
 ## Implementation evidence
 
@@ -80,10 +80,10 @@ There are 164 exact DOM text units and four scan-only publication units. The ind
 | `P3-2014-P2-DATA` | `paper3/2014-b2/super-curation-stage2-data.js` | Preserved 20-step Stage 2 and source classifications |
 | `P3-2014-P3-DATA` | `paper3/2014-b2/super-curation-stage3-data.js` | Preserved 21 podcast cues and Traditional Chinese transcript |
 | `P3-2014-P4-LOADER` | `paper3/2014-b2/super-curation.js` | Deterministic Stage 2–5 data/style/controller load order with the Boss-route V8.2 cache key |
-| `P3-2014-P4-CONTROLLER` | `paper3/2014-b2/super-curation-v2.js` | Five-stage state, 175-step Boss-directed source sequence, free navigation, exact marks, retained evidence use, previews, rewind, schema-7 migration and restoration |
-| `P3-2014-P4-DATA` | `paper3/2014-b2/super-curation-stage4-data.js` | Eleven native sources, 168 reviewed units, seven explicit route steps, all 174 mapped Fact Line evidence records and 79 bank facts |
+| `P3-2014-P4-CONTROLLER` | `paper3/2014-b2/super-curation-v2.js` | Five-stage state, 170-step Boss-directed source sequence, free navigation, exact marks, retained evidence use, previews, rewind, schema-7 migration and restoration |
+| `P3-2014-P4-DATA` | `paper3/2014-b2/super-curation-stage4-data.js` | Eleven native sources, 163 learner-relevant units, seven explicit route steps, 171 mapped Fact Line records, three audit-only boilerplate records and 79 bank facts |
 | `P3-2014-P4-STYLES` | `paper3/2014-b2/super-curation-stage4.css` | Wide dock/source/bank layout, exact Type colours, Type 6 strike, responsive and print rules |
-| `P3-2014-P4-BROWSER-TEST` | `paper3-2014-stage4.test.cjs` | 175-step journey, 168-unit coverage/separation, 164 exact DOM marks, Boss starts, route pairs, schema-6 migration, rewind, persistence, responsive widths and visual QA |
+| `P3-2014-P4-BROWSER-TEST` | `paper3-2014-stage4.test.cjs` | 170-step journey, 163-unit coverage/separation, 163 exact DOM marks, publication-boilerplate absence, Boss starts, route pairs, schema-6 migration, rewind, persistence, responsive widths and visual QA |
 | `P3-2014-P5-DATA` | `paper3/2014-b2/super-curation-stage5-data-v3.js` | Twelve writing actions, 49 atomic units, 49 sentence-specific Traditional Chinese structure analyses, 88 source visits and 88 paired returns |
 | `P3-2014-P5-STYLES` | `paper3/2014-b2/super-curation-stage5-v2.css` | Exact 2025 five-stage rail component values, fully visible essay text, readable 16px analysis typography, paler semi-transparent source-use strikes, task/structure marks, evidence strikes and source preview |
 | `P3-2014-P5-BROWSER-TEST` | `paper3-2014-stage5.test.cjs` | Exact 2025 rail labels/geometry/colours/count states, pale-blue source-strike styling, full visibility across Tasks A/B/C, disclaimer absence, computed analysis typography, preview-return, rewind, persistence, transfer, storage failure and responsive QA |
@@ -103,17 +103,17 @@ Supporting audit tools and outputs:
 
 ## Verification performed
 
-- Generator gates: 11 native sources, 168 reviewed source units, seven explicit route steps, 175 total Stage 4 steps, 174 retained evidence records, stable unique IDs, full evidence-to-unit mapping, and 79 bank-eligible facts.
+- Generator gates: 11 native sources, 163 learner-relevant source units, seven explicit route steps, 170 total Stage 4 steps, 174 retained audit records, 171 learner mappings, three explicit boilerplate exclusions, stable unique IDs, and 79 bank-eligible facts.
 - Reproducibility gate: rebuilding the learner inventory and runtime data produced byte-identical SHA-256 hashes for both generated artifacts.
 - Coverage/separation gate: every native source unit appears exactly once, no unit is omitted, duplicated or bundled, and headings/metadata/sentences retain printed/grammatical order within each selected source.
-- DOM target audit: 164/164 text units matched exact native English DOM ranges; four scan-only publication units retain explicit scan targets; zero misses and zero page errors.
+- DOM target audit: 163/163 learner units matched exact native English DOM ranges; zero publication-only learner steps, zero misses and zero page errors.
 - Controller target audit: zero selector, exact-phrase, transcript-highlight, or source-stamp misses across Stages 1–4.
-- Boss-start browser journey: Stage 4 opens on the completed Pet Club notes, Task B opens on *Inside the Virtual Jungle*, Task C opens on Squeers's letter, and the final source completes all 168 native units plus seven route steps.
+- Boss-start browser journey: Stage 4 opens on the completed Pet Club notes, Task B opens on *Inside the Virtual Jungle*, Task C opens on Squeers's letter, and the final meaningful attribution completes all 163 native learner units plus seven route steps.
 - Highlight semantics: every live red-strike mark has `type=6`; a direct Type 1/2/3 content point computes without line-through.
 - Reversibility: Back never reveals a later mark and retracts later bank content; direct free jumps reconstruct the correct prefix deterministically.
 - Evidence bank: task counts follow the current source position; every bank button revisits its stable source record.
 - Routes: the Podcast-note start and all three Task C source checks draw a visible route trace and destination outline; each Task C visit is immediately followed by its visible return step.
-- Persistence: final Stage 4 position, all 168 native unit IDs, all seven route IDs, completion state, and earlier Stage 1–3 state restore after reload. A schema-6 save preserves completed native units and bookmarks without falsely completing new route steps.
+- Persistence: final Stage 4 position, all 163 native learner-unit IDs, all seven route IDs, completion state, and earlier Stage 1–3 state restore after reload. Removed publication-step IDs redirect to the final meaningful attribution; a schema-6 save preserves completed native units and bookmarks without falsely completing new route steps.
 - Audio regression: seeking forward reveals transcript rows, notes, and heard cues; seeking back to the segment start removes generated notes and future transcript evidence.
 - Translation regression: every transcript row retains a non-empty `zh-Hant` translation.
 - Stage boundary: Stage 4 completion enters the first Stage 5 task-analysis step; Stage 5 remains freely selectable and its draft-first model controls remain active.
