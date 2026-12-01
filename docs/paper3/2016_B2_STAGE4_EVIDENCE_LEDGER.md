@@ -54,7 +54,7 @@ The ledger keeps provisional, related, contextual, rejected and confirmed eviden
 | 48 | `p4-minutes-mr-howard-voiced-concerns-about-recent-problems-the-museum-has-ca53c40` | — | context | no | Howard 先概括近期 visitor behaviour problem。 | 省略這句概括性的擔憂，直接寫具體吸煙事故和後果。 |
 | 49 | `p4-minutes-according-to-a-report-from-mr-chow-the-senior-cleaning-ebc2cde` | — | provisional | no | 13 visitors smoking 的資料來自 Senior Cleaning Officer 的正式 report。 | 直接寫 13 visitors were caught smoking；省略 `according to Mr Chow`。 |
 | 50 | `p4-minutes-13-visitors-were-caught-smoking-in-the-toilets-at-different-7546716` | C | confirmed | yes | Smoking problem 有具體人數和地點：13 visitors、toilets。 | 寫 `Thirteen visitors were caught smoking in the toilets on 4 April.` |
-| 51 | `p4-minutes-yesterday-c20e97e` | — | related | no | 會議在 4 月 5 日舉行，所以 `yesterday` 指 4 月 4 日。 | 與吸煙事故合併，明確寫成 `on 4 April`。 |
+| 51 | `p4-minutes-yesterday-c20e97e` | C | related | no | 會議在 4 月 5 日舉行，所以 `yesterday` 指 4 月 4 日。 | 與吸煙事故合併，明確寫成 `on 4 April`。 |
 | 52 | `p4-minutes-during-the-public-holiday-3b84144` | — | related | no | 4 月 4 日當天是公眾假期。 | 省略公眾假期背景，只保留明確日期 `4 April`。 |
 | 53 | `p4-minutes-ms-gau-asked-whether-88bcf1f` | — | provisional | no | Gau 女士正提出問題，未在這個片語中確認 smoking 與 evacuation 的因果。 | 省略會議問答過程，等候 Howard 的回答後才寫確定結論。 |
 | 54 | `p4-minutes-the-evacuation-of-the-building-yesterday-afternoon-0550b8d` | C | confirmed | yes | Museum 昨日下午曾經疏散；這項事件本身已在問題中作為共同背景提出。 | 與後文合併寫 `The smoking triggered the fire alarm and forced the building to be evacuated.` |
@@ -105,9 +105,9 @@ The ledger keeps provisional, related, contextual, rejected and confirmed eviden
 | 99 | `p4-whatsapp-wang-chung-village-reservoir-4bd6c2a` | — | context | no | 這個標題表示下一則筆記與王涌村和水塘有關。 | 使用下一句的完整因果；省略內部標籤。 |
 | 100 | `p4-whatsapp-reservoir-water-levels-at-historic-low-found-farmhouse-e04bee0` | B | confirmed | yes | Farmhouse 之所以重見天日，是 Wang Chung Reservoir 水位跌至歷史低位。 | 寫 `It was discovered at the bottom of Wang Chung Reservoir when the water fell to a historic low.` |
 | 101 | `p4-whatsapp-the-1983-flood-story-a8ae4c3` | B | context | no | 這個標題提醒考生，下面的筆記會補充 1983 年水災的故事。 | 省略標籤，使用後續來源的完整事件鏈。 |
-| 102 | `p4-whatsapp-kitchen-cupboard-9c29d22` | — | context | no | 1983 flood story 的核心展品是 farmhouse 內的 kitchen cupboard。 | 在事件句中稱為 `the family’s wooden kitchen cupboard`。 |
-| 103 | `p4-whatsapp-1983-a44ceb0` | — | related | no | Flood story 發生於 1983 年。 | 合併寫 `During Typhoon Ellen in 1983`。 |
-| 104 | `p4-whatsapp-strange-writing-on-left-door-b1c11dd` | — | context | no | Cupboard 左門有 markings，但速記尚未說明內容和來源。 | 寫 `As they waited for rescue, they carved a prayer to Guanyin on its left door.` |
+| 102 | `p4-whatsapp-kitchen-cupboard-9c29d22` | B | context | no | 1983 flood story 的核心展品是 farmhouse 內的 kitchen cupboard。 | 在事件句中稱為 `the family’s wooden kitchen cupboard`。 |
+| 103 | `p4-whatsapp-1983-a44ceb0` | B | related | no | Flood story 發生於 1983 年。 | 合併寫 `During Typhoon Ellen in 1983`。 |
+| 104 | `p4-whatsapp-strange-writing-on-left-door-b1c11dd` | B | context | no | Cupboard 左門有 markings，但速記尚未說明內容和來源。 | 寫 `As they waited for rescue, they carved a prayer to Guanyin on its left door.` |
 | 105 | `p4-whatsapp-i-interviewed-somebody-from-the-village-who-knew-the-story-559ebb8` | — | context | no | Mrs Wang 的訪談提供 village 和 cupboard 的口述資料。 | 不寫訪問過程，直接轉述經核對的內容。 |
 | 106 | `p4-whatsapp-here-s-the-link-to-the-transcript-of-the-interview-001d41b` | — | context | no | URL 帶考生到 Mrs Wang interview。 | 讀取下一頁資料後省略連結。 |
 | 107 | `p4-whatsapp-she-talks-about-the-village-as-well-f634f8b` | — | context | no | Interview 不只包含 cupboard story，亦提供 pearl rice 和 S-shaped fields 等 village facts。 | 讀訪談後選用具體村落特色。 |
@@ -117,7 +117,7 @@ The ledger keeps provisional, related, contextual, rejected and confirmed eviden
 | 111 | `p4-whatsapp-changing-the-subject-ca6f44c` | — | context | no | 對話在這裏轉換話題，由王涌村和犁具改為洗手間吸煙問題。 | 從下一句開始轉入 Task 10 notes；正文省略轉場。 |
 | 112 | `p4-whatsapp-i-was-thinking-about-the-report-about-the-smoking-problems-03027b2` | C | context | no | Lara 表明接下來的建議是為了處理報告中的洗手間吸煙問題。 | 在 Task 10 的吸煙問題段落中，先寫會議記錄所載的事故和後果，再寫 WhatsApp 中獲批准的禁煙廣播。 |
 | 113 | `p4-whatsapp-i-was-thinking-how-about-da11b56` | — | provisional | no | Lara 以試探語氣提出下一項措施。 | 與 `I like it. Yes!` 合讀後才使用確定語氣。 |
-| 114 | `p4-whatsapp-when-the-person-opens-the-toilet-door-play-no-smoking-c1ad568` | — | provisional | no | Lara 提出以 door-triggered announcement 阻止 toilet smoking。 | 寫 `A no-smoking announcement should play whenever a toilet door is opened.` |
+| 114 | `p4-whatsapp-when-the-person-opens-the-toilet-door-play-no-smoking-c1ad568` | C | provisional | no | Lara 提出以 door-triggered announcement 阻止 toilet smoking。 | 寫 `A no-smoking announcement should play whenever a toilet door is opened.` |
 | 115 | `p4-whatsapp-i-like-it-yes-eaba539` | — | provisional | no | Museum Director 明確接納 door-triggered no-smoking announcement。 | 用確定語氣寫出建議，省略 `I like it` 這句私人反應。 |
 | 116 | `p4-whatsapp-visual-two-thumbs-up-emoji-97dbf9a` | — | provisional | no | 兩個 thumbs-up 加強他對建議的正面態度。 | 不提 emoji；直接保留已批准的 no-smoking announcement。 |
 | 117 | `p4-resident-interview-transcript-of-interview-with-wang-chung-village-resident-cdff680` | B | context | no | 本頁記錄 Dr Jones 與舊村民 Mrs Wang 的訪談。 | 抽取經其他來源確認的歷史事實，不寫研究過程。 |
