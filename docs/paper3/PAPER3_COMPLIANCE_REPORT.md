@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2015-b2-stage-transition-exclusivity-v1`
+Compliance revision: `paper3-2017-b2-live-release-v1`
 
 ## 2015 B2 completed live release
 
@@ -42,7 +42,7 @@ Stage 4 follows the approved 219-step A→B→C route with 206 source units, two
 | `P3-2015-P5-WRITING-READER` | `paper3-writing-reader.mjs` | Mounts exactly three 2015 B2 writing topics and receives only dynamically registered final answer-book fields |
 | `P3-2015-P5-WRITING-BRIDGE` | `paper3-writing-bridge.mjs` | Three empty submissions are blocked; explicit source pull is separate from submit; the PUT payload is limited to topic, answer, durationSeconds and topicResource and never includes Stage 5 plan/evidence/model/checklist state |
 | `P3-2015-P5-WRITING-STYLES` | `paper3-writing-bridge.css` | The 1600 × 1100 capture shows the shared bridge contained below the answer book with readable textarea, actions and status; controls wrap rather than overflow |
-| `P3-2015-P5-WRITING-TOPICS` | `paper3-writing-topics.mjs` | Defines only the three exact 2015 B2 Task 8/9/10 identities and resources; no 2025 answer content is present |
+| `P3-2015-P5-WRITING-TOPICS` | `paper3-writing-topics.mjs` | Retains the shared topic catalog and routes 2017 B2 Tasks 8/9/10 explicitly to Stage 5 Tasks A/B/C without changing other paper routes or auto-submitting |
 | `P3-2015-P5-GENERATOR` | `tools/paper3/build-2015-b2-stage5-ledger.mjs` | Regeneration emits 225 content records and three internal task contracts, rejects unknown IDs and prevents rejected/replaced evidence from receiving model use |
 | `P3-2015-P5-ACCEPTANCE` | `tools/test-2015-b2-stage5.mjs` | Test assertions require zero standalone workspace nodes, three answer-book-mounted models, direct empty-draft model access and safe submissions; the new real rail-click regression proves Stage 5 fully unmounts before Stage 4 and only Stage 3 remains active/visible after 5→4→3 |
 | `P3-2015-P5-MODEL-PREVIEW` | `tools/test-2015-b2-stage5-model-preview.mjs` | Chromium assertions validate all three preparation-to-model boundary scrolls are open, visible and aligned below the fixed rail, plus 28/28 concise no-caution records, 160 total steps, 63 blue-ink visits, 63 returns, unchanged outer scroll within essays, reverse traversal and reload |
@@ -66,6 +66,14 @@ Stage 4 follows the approved 219-step A→B→C route with 206 source units, two
 ## Current decision
 
 The 2020 B2 Stage 4 implementation is a **verified Part 4 implementation**. The complete supplied 2020 fact-line authority is implemented as 214 atomic steps with zero browser target gaps, and all five stages are freely accessible. Every individual step is also directly accessible from a blank state: all 68 Stage 1, 17 Stage 2, 23 Stage 3 and 214 Stage 4 entries remain present and enabled in their jump menus. Direct selection changes the viewing position without fabricating completion. Direct stage entry follows cumulative teaching projection: Stage 2 displays the complete Stage 1 result, Stage 3 displays Stages 1–2 and Stage 4 displays Stages 1–3. This projection is display-only, so saved earlier-stage cursors, completed IDs, cues, generated notes and completion flags remain unchanged. Stage 5 opens the native Question-Answer Book. Chromium, Firefox and the existing Stage 3 regressions pass. The project owner confirmed on 1 December 2026 that the supplied 2020 clause-by-clause analysis, supplied Golden Manual, native 2020 reader and established reference implementation are the complete authority set; alternate filenames in the planning brief are not additional prerequisites.
+
+## 2017 B2 live-release decision
+
+The complete 2017 B2 project is approved for publication at `/paper3/2017-b2/`. It preserves the native 17-page paper and adds five freely accessible Super Curation stages: 44 Stage 1 steps, 16 Stage 2 steps, 20 Stage 3 steps, 231 Stage 4 steps and 151 Stage 5 steps. Opening Stage 5 performs the required cumulative Stages 1–4 projection without erasing learner classifications or notes. The Stage 4 route follows the approved Task A → Task A review → Task B → Task B review → Task C sequence, with twelve continuous source runs, four backward detours, two cumulative reviews and one final audit.
+
+Stage 5 retains the complete Task A–C models, 31 sentence/heading units, 53 explicit source visits and returns, and 27 required content points. Its left teaching dock contains only 本句任務, 句式地圖, 形式與語意, 語境與篇章 and 讀者效果. The former 可遷移, 限制 and 寫作提示 rows are absent. Evidence strikes use persistent completed-step projection rather than the active cursor, resolve equivalent recording/fact IDs and remain after rewind. Completing each task’s complete source route produces a fully red bank: Task A 29/29, Task B 14/14 and Task C 11/11.
+
+The exact release files are represented by `P3-2017-INDEX`, `P3-2017-AUDIO`, `P3-2017-PROVENANCE`, `P3-2017-TRANSCRIPT`, `P3-2017-P1-DATA`, `P3-2017-P2-DATA`, `P3-2017-P3-DATA`, `P3-2017-P4-DATA`, `P3-2017-P4-BUILDER`, `P3-2017-CONTROLLER`, `P3-2017-STYLES`, `P3-2017-P5-DATA`, `P3-2017-P5-RUNTIME`, `P3-2017-P5-STYLES` and the shared `P3-2015-P5-WRITING-TOPICS` route record. Static audits, JavaScript syntax checks, the complete Chromium Stage 5 traversal, all 53 source routes, responsive checks—including production-header clearance at 390px—and the uninterrupted Stage 1→5 journey pass on the release candidate.
 
 ## 2024 B2 historical decision
 
