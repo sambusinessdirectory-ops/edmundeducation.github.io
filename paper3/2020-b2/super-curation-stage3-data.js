@@ -197,7 +197,7 @@
     ...podcastCues.map(cue => ({id:`2020-audio-${cue.id.slice(9)}`,type:'cue',title:`Cue ${cue.number} · ${cue.note}`,target:listeningFields.find(field => field.id === cue.field).selector,cueId:cue.id})),
     ...listeningFields.map((field, index) => ({id:`2020-transcript-review-${field.id}`,type:'review',title:`逐句稿核對 · ${index + 1} / 6 · ${field.label}`,target:field.selector,field:field.id})),
     {id:'2020-audio-final-note-sheet-verification',type:'verification',title:'逐欄核對完整筆記',target:'#page-3 .conference-notes',explanation:'核對六欄是否完整，特別留意校服／皮鞋是反例、25 April 取代模糊時間，以及 Mars 和營地用品不可誤放入 Task A 或 Task C。'},
-    {id:'2020-audio-stage-complete',type:'complete',title:'Stage 3 完成 · 聆聽筆記已核實',target:'#page-3 .conference-notes',explanation:'十三個 cue、六個筆記欄和完整英中逐句稿已核對。Stage 4 及 Stage 5 仍保持鎖定。'}
+    {id:'2020-audio-stage-complete',type:'complete',title:'Stage 3 完成 · 聆聽筆記已核實',target:'#page-3 .conference-notes',explanation:'十三個 cue、六個筆記欄和完整英中逐句稿已核對。Stage 4 及 Stage 5 均可隨時進入。'}
   ];
 
   window.EDMUND_2020_B2_STAGE3 = Object.freeze({
