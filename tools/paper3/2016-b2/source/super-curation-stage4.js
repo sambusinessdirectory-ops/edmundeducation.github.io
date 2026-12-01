@@ -98,6 +98,9 @@
     if (/survey table/i.test(record.heading)) return $('#page-9 .survey-results-museum table');
     if (/photograph/i.test(record.heading)) return $('#page-7 .museum-whatsapp img');
     if (/thumbs-up/i.test(record.heading)) return $('#page-7 .museum-bubble:last-child p[lang="en"]');
+    if (/message order|chronology/i.test(record.heading)) return $('#page-7 .whatsapp-sheet');
+    if (/interview webpage frame/i.test(record.heading)) return $('#page-8 .museum-interview');
+    if (/browser-window frame/i.test(record.heading)) return $('#page-9 .museum-news-survey');
     return null;
   }
   function recordRoot(record) {
@@ -185,7 +188,7 @@
   function highlightKind(record) {
     if (record.type === 6) return 'rejected';
     if (record.task && record.bankEligible) return record.task.toLowerCase();
-    return 'hint';
+    return null;
   }
   function renderCurrentFocus() {
     currentRangeLayer.replaceChildren();
@@ -216,6 +219,7 @@
     for (const record of records.slice(0, currentIndex() + 1)) {
       const target = targetMap.get(record.id);
       const kind = highlightKind(record);
+      if (!kind) continue;
       if (target.ranges.length) groups[kind].push(...target.ranges);
       else target.elements.forEach(element => element.classList.add(`curation-stage4-visual-${kind}`));
     }

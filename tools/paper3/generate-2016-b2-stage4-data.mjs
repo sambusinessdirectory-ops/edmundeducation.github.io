@@ -4,17 +4,18 @@ import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const sourceFile = process.argv[2] || '/Users/sammak/Desktop/Paper 3 Factline Analysis - final list (V1)/2016_B2_Paper3_Fact_Line_Line_by_Line_Deep_Analysis_V2.1_2026-11-12.md';
+const sourceFile = process.argv[2] || path.join(root, 'tools/paper3/2016-b2/audit/2016_B2_Paper3_Complete_Source_Reconciled_Line_by_Line_Deep_Analysis_V3.0_2026-12-01.md');
 const markdown = fs.readFileSync(sourceFile, 'utf8').replace(/\r\n?/g, '\n');
+const sourceSha256 = crypto.createHash('sha256').update(markdown).digest('hex');
 
 const sources = [
-  {key:'manual', block:11, page:4, title:'Staff manual on borrowing of items', rootSelector:'#page-4 .museum-manual', start:'# Analysis Block 11', end:'# Release Appendix', expectedTask:'A'},
-  {key:'minutes', block:7, page:5, title:'Minutes from museum staff meeting', rootSelector:'#page-5 .museum-minutes', start:'# Analysis Block 7', end:'## How to use this analysis'},
-  {key:'ip-email', block:5, page:6, title:'Email from Ip Lai Ping', rootSelector:'#page-6 .museum-email', start:'# Analysis Block 5', end:'# Analysis Block 6', expectedTask:'A'},
-  {key:'whatsapp', block:6, page:7, title:'WhatsApp messages from the Social History Museum group', rootSelector:'#page-7 .museum-whatsapp', start:'# Analysis Block 6', end:'# Analysis Block 7'},
-  {key:'resident-interview', block:3, page:8, title:'Transcript of interview with Wang Chung Village resident', rootSelector:'#page-8 .museum-interview', start:'# Analysis Block 3', end:'# Analysis Block 4', expectedTask:'B'},
-  {key:'news-survey', block:4, page:9, title:'1983 newspaper article and visitor survey', rootSelector:'#page-9 .museum-news-survey', start:'# Analysis Block 4', end:'# Analysis Block 5'},
-  {key:'oconnor-email', block:2, page:10, title:'Email from Ms O’Conner', rootSelector:'#page-10 .museum-email', start:'# Analysis Block 2', end:'# Analysis Block 3', expectedTask:'C'}
+  {key:'manual', block:11, page:4, title:'Staff manual on borrowing of items', rootSelector:'#page-4 .museum-manual', start:'# Analysis Block 11', end:'# Release Appendix', expectedTask:'A', expectedRecords:22},
+  {key:'minutes', block:7, page:5, title:'Minutes from museum staff meeting', rootSelector:'#page-5 .museum-minutes', start:'# Analysis Block 7', end:'## How to use this analysis', expectedRecords:44},
+  {key:'ip-email', block:5, page:6, title:'Email from Ip Lai Ping', rootSelector:'#page-6 .museum-email', start:'# Analysis Block 5', end:'# Analysis Block 6', expectedTask:'A', expectedRecords:22},
+  {key:'whatsapp', block:6, page:7, title:'WhatsApp messages from the Social History Museum group', rootSelector:'#page-7 .museum-whatsapp', start:'# Analysis Block 6', end:'# Analysis Block 7', expectedRecords:28},
+  {key:'resident-interview', block:3, page:8, title:'Transcript of interview with Wang Chung Village resident', rootSelector:'#page-8 .museum-interview', start:'# Analysis Block 3', end:'# Analysis Block 4', expectedTask:'B', expectedRecords:53},
+  {key:'news-survey', block:4, page:9, title:'1983 newspaper article and visitor survey', rootSelector:'#page-9 .museum-news-survey', start:'# Analysis Block 4', end:'# Analysis Block 5', expectedRecords:34},
+  {key:'oconnor-email', block:2, page:10, title:'Email from Ms O’Conner', rootSelector:'#page-10 .museum-email', start:'# Analysis Block 2', end:'# Analysis Block 3', expectedTask:'C', expectedRecords:32}
 ];
 
 const clean = value => String(value || '').replace(/\s{2,}$/gm, '').trim();
@@ -69,6 +70,7 @@ function parseSource(source) {
   if (start < 0 || end < 0) throw new Error(`Could not find block boundaries for ${source.key}`);
   const slice = markdown.slice(start, end);
   const chunks = [...slice.matchAll(/^###\s+(.+)\n([\s\S]*?)(?=^###\s+|(?![\s\S]))/gm)];
+  if (chunks.length !== source.expectedRecords) throw new Error(`${source.key} has ${chunks.length} records; expected ${source.expectedRecords} from V3.`);
   return chunks.map((match, index) => {
     const heading = clean(match[1]);
     const body = match[2];
@@ -107,9 +109,9 @@ for (const record of records) {
 }
 
 const manifest = {
-  version:'2016-b2-super-curation-stage4-v1', architectureVersion:'golden-manual-2025-b2-v8.2-stage4',
-  storageKey:'edmund-2016-b2-super-curation-stage4-v1', generatedFrom:path.basename(sourceFile),
-  generatedAt:'2026-11-28', sources:sources.map(({start,end,expectedTask,...source}) => source), records,
+  version:'2016-b2-super-curation-stage4-v2', architectureVersion:'golden-manual-2025-b2-v8.2-stage4-v3-source-complete',
+  storageKey:'edmund-2016-b2-super-curation-stage4-v2', generatedFrom:path.basename(sourceFile), sourceSha256,
+  generatedAt:'2026-12-01', sources:sources.map(({start,end,expectedTask,...source}) => source), records,
   excludedBlocks:[1,8,9,10], excludedContent:['podcast','Question-Answer Book','Data File cover/situation/contents/note sheet','Lara Gau instruction email'],
   taskLabels:{A:'回覆 Ms Ip 的電郵',B:'博物館網站介紹',C:'呈交 Museum Board 的報告主體'}
 };
@@ -135,11 +137,18 @@ const routeAction = record => {
   return '—';
 };
 const domTarget = record => record.visual
-  ? (/survey table/i.test(record.heading) ? '#page-9 .survey-results-museum table' : /photograph/i.test(record.heading) ? '#page-7 .museum-whatsapp img' : '#page-7 .museum-bubble:last-child p[lang="en"]')
+  ? (/survey table/i.test(record.heading) ? '#page-9 .survey-results-museum table'
+    : /photograph/i.test(record.heading) ? '#page-7 .museum-whatsapp img'
+      : /thumbs-up/i.test(record.heading) ? '#page-7 .museum-bubble:last-child p[lang="en"]'
+        : /message order|chronology/i.test(record.heading) ? '#page-7 .whatsapp-sheet'
+          : /interview webpage frame/i.test(record.heading) ? '#page-8 .museum-interview'
+            : /browser-window frame/i.test(record.heading) ? '#page-9 .museum-news-survey'
+              : record.rootSelector)
   : `${record.rootSelector} → exact scoped text range`;
-const mapping = `# 2016 B2 Super Curation — Stage 4 Source Mapping\n\nEvery authoritative Stage 4 fact-line record maps to one stable runtime ID. Browser QA separately proves that all ${records.length} records resolve to exact native targets.\n\n## Causality boundaries\n\n- **Paper-specific evidence data:** \`tools/paper3/2016-b2/source/super-curation-stage4-data.js\` and the audit JSON define the 148 IDs, exact excerpts, classifications and analysis.\n- **Exact runtime causality:** \`resolveTarget\`, \`renderHighlights\`, \`renderBank\`, \`beginRoute\` and \`returnRoute\` in the Stage 4 controller resolve, reveal, bank and route those IDs.\n- **Stage-level shared infrastructure:** the existing rail, dock, help dialog, spotlight masks and route SVG are reused by ID; they do not uniquely execute for any single screenshot.\n- **Shared reader/UI code:** \`paper3/2016-b2/index.html\` supplies native source DOM; \`super-curation.css\` supplies shared and Stage 4 visual rules.\n\n| # | Stable ID | Source ID | Printed page | Reader page | Exact phrase / visual unit | DOM target | Task | Evidence type | Bank action | Detour / return | Implementation cause |\n|---:|---|---|---|---|---|---|:---:|---|---|---|---|\n${records.map(record => `| ${record.index + 1} | \`${record.id}\` | \`${record.sourceKey}\` | Data File p.${record.page} | \`#page-${record.page}\` | ${md(record.excerpt)} | \`${domTarget(record)}\` | ${record.task || '—'} | ${md(record.typeLabel)} | ${record.bankEligible ? `insert Task ${record.task} row on commit` : 'none'} | ${routeAction(record)} | Stage 4 data → \`resolveTarget/renderHighlights${record.bankEligible ? '/renderBank' : ''}\` |`).join('\n')}\n`;
+const mapping = `# 2016 B2 Super Curation — Stage 4 Source Mapping\n\nEvery authoritative Stage 4 fact-line record maps to one stable runtime ID. Browser QA separately proves that all ${records.length} records resolve to exact native targets.\n\n## Causality boundaries\n\n- **Paper-specific evidence data:** \`tools/paper3/2016-b2/source/super-curation-stage4-data.js\` and the audit JSON define all ${records.length} IDs, exact excerpts, classifications and analysis.\n- **Exact runtime causality:** \`resolveTarget\`, \`renderHighlights\`, \`renderBank\`, \`beginRoute\` and \`returnRoute\` in the Stage 4 controller resolve, reveal, bank and route those IDs.\n- **Stage-level shared infrastructure:** the existing rail, dock, help dialog, spotlight masks and route SVG are reused by ID; they do not uniquely execute for any single screenshot.\n- **Shared reader/UI code:** \`paper3/2016-b2/index.html\` supplies native source DOM; \`super-curation.css\` supplies shared and Stage 4 visual rules.\n\n| # | Stable ID | Source ID | Printed page | Reader page | Exact phrase / visual unit | DOM target | Task | Evidence type | Bank action | Detour / return | Implementation cause |\n|---:|---|---|---|---|---|---|:---:|---|---|---|---|\n${records.map(record => `| ${record.index + 1} | \`${record.id}\` | \`${record.sourceKey}\` | Data File p.${record.page} | \`#page-${record.page}\` | ${md(record.excerpt)} | \`${domTarget(record)}\` | ${record.task || '—'} | ${md(record.typeLabel)} | ${record.bankEligible ? `insert Task ${record.task} row on commit` : 'none'} | ${routeAction(record)} | Stage 4 data → \`resolveTarget/renderHighlights${record.bankEligible ? '/renderBank' : ''}\` |`).join('\n')}\n`;
 const ledger = `# 2016 B2 Super Curation — Stage 4 Evidence Ledger\n\nThe ledger keeps provisional, related, contextual, rejected and confirmed evidence distinct. Only confirmed direct Task A/B/C entries are eligible for the writing bank.\n\n| # | Stable ID | Task | Status | Bank | Meaning | Treatment |\n|---:|---|:---:|---|:---:|---|---|\n${records.map(record => `| ${record.index + 1} | \`${record.id}\` | ${record.task || '—'} | ${record.status} | ${record.bankEligible ? 'yes' : 'no'} | ${md(record.analysis.meaning)} | ${md(record.analysis.treatment)} |`).join('\n')}\n`;
-fs.writeFileSync(path.join(docsDir, '2016_B2_STAGE4_SOURCE_INVENTORY.md'), sourceInventory);
+const sourceInventoryWithProvenance = sourceInventory.replace('\n\n| Order', `\n\nSource SHA-256: \`${sourceSha256}\`\n\n| Order`);
+fs.writeFileSync(path.join(docsDir, '2016_B2_STAGE4_SOURCE_INVENTORY.md'), sourceInventoryWithProvenance);
 fs.writeFileSync(path.join(docsDir, '2016_B2_STAGE4_SOURCE_MAPPING.md'), mapping);
 fs.writeFileSync(path.join(docsDir, '2016_B2_STAGE4_EVIDENCE_LEDGER.md'), ledger);
 
