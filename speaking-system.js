@@ -4888,80 +4888,41 @@
   function cleanupFloatingRecorder() {
     stopFloatingRecorderListeners();
     const card = document.querySelector("[data-recorder-card]");
-    const exercise = card?.closest(".exercise-view");
     card?.classList.remove("is-floating");
     card?.style.removeProperty("--recorder-floating-bottom");
-    exercise?.classList.remove("has-floating-recorder");
-    exercise?.style.removeProperty("--floating-recorder-reserve");
+    card?.closest("[data-recorder-dock]")?.classList.remove("is-open");
     state.floatingRecorderPlaceholder?.remove();
     state.floatingRecorderPlaceholder = null;
   }
 
-  function updateFloatingRecorder() {
-    state.floatingRecorderFrame = 0;
-    const card = document.querySelector("[data-recorder-card]");
-    const placeholder = state.floatingRecorderPlaceholder;
-    const exercise = card?.closest(".exercise-view");
-    if (!card || !placeholder || !exercise || state.route.view !== "exercise") {
-      cleanupFloatingRecorder();
-      return;
+  function setRecorderDockExpanded(expanded, { focus = true } = {}) {
+    const dock = document.querySelector("[data-recorder-dock]");
+    const card = dock?.querySelector("[data-recorder-card]");
+    const launcher = dock?.querySelector("[data-recorder-panel-toggle]");
+    if (!dock || !card || !launcher) return false;
+    const recordingBusy = ["recording", "paused"].includes(state.mediaRecorder?.state)
+      || state.recordingPermissionPending
+      || state.recordingProcessing
+      || state.recordingTransition
+      || state.practiceUploadBusy;
+    if (!expanded && recordingBusy) {
+      toast("請先完成目前的錄音步驟，才收起錄音面板。", "info");
+      return false;
     }
-
-    const viewportHeight = Math.max(320, window.innerHeight || document.documentElement.clientHeight || 0);
-    const headerBottom = Math.max(0, document.querySelector("[data-site-header]")?.getBoundingClientRect().bottom || 0);
-    const safeTop = Math.min(viewportHeight - 160, Math.max(12, headerBottom + 12));
-    const anchorRect = placeholder.getBoundingClientRect();
-    const exerciseRect = exercise.getBoundingClientRect();
-    const shouldFloat = anchorRect.top < safeTop && exerciseRect.bottom > safeTop + 96;
-
-    if (!shouldFloat) {
-      card.classList.remove("is-floating");
-      card.style.removeProperty("--recorder-floating-bottom");
-      placeholder.classList.remove("is-reserving");
-      placeholder.style.removeProperty("height");
-      exercise.classList.remove("has-floating-recorder");
-      exercise.style.removeProperty("--floating-recorder-reserve");
-      return;
+    dock.classList.toggle("is-open", expanded);
+    card.hidden = !expanded;
+    launcher.hidden = expanded;
+    launcher.setAttribute("aria-expanded", String(expanded));
+    if (focus) {
+      const target = expanded ? card.querySelector("[data-record-toggle]") : launcher;
+      window.requestAnimationFrame(() => target?.focus({ preventScroll: true }));
     }
-
-    if (!card.classList.contains("is-floating")) {
-      placeholder.style.height = `${Math.ceil(card.getBoundingClientRect().height)}px`;
-      placeholder.classList.add("is-reserving");
-      card.classList.add("is-floating");
-    }
-
-    const floatingHeight = Math.min(viewportHeight - safeTop - 18, Math.ceil(card.getBoundingClientRect().height));
-    const safeBottom = 12;
-    const requiredBottom = Math.max(safeBottom, viewportHeight - exercise.getBoundingClientRect().bottom + 12);
-    const maximumBottom = Math.max(safeBottom, viewportHeight - safeTop - floatingHeight - 10);
-    card.style.setProperty("--recorder-floating-bottom", `${Math.min(requiredBottom, maximumBottom)}px`);
-    exercise.classList.add("has-floating-recorder");
-    exercise.style.setProperty("--floating-recorder-reserve", `${Math.min(viewportHeight * 0.55, floatingHeight + 28)}px`);
-  }
-
-  function queueFloatingRecorderUpdate() {
-    if (state.floatingRecorderFrame) return;
-    state.floatingRecorderFrame = requestAnimationFrame(updateFloatingRecorder);
+    return true;
   }
 
   function setupFloatingRecorder() {
     cleanupFloatingRecorder();
-    const card = document.querySelector("[data-recorder-card]");
-    if (!card || state.route.view !== "exercise") return;
-    const placeholder = document.createElement("div");
-    placeholder.className = "recorder-card-anchor";
-    placeholder.setAttribute("aria-hidden", "true");
-    card.before(placeholder);
-    state.floatingRecorderPlaceholder = placeholder;
-    state.floatingRecorderScrollHandler = queueFloatingRecorderUpdate;
-    state.floatingRecorderResizeHandler = queueFloatingRecorderUpdate;
-    window.addEventListener("scroll", state.floatingRecorderScrollHandler, { passive: true });
-    window.addEventListener("resize", state.floatingRecorderResizeHandler, { passive: true });
-    if (typeof ResizeObserver === "function") {
-      state.floatingRecorderResizeObserver = new ResizeObserver(queueFloatingRecorderUpdate);
-      state.floatingRecorderResizeObserver.observe(card);
-    }
-    queueFloatingRecorderUpdate();
+    setRecorderDockExpanded(false, { focus: false });
   }
 
   function renderPageRecordingHistory() {
@@ -5028,11 +4989,16 @@
       `;
     }
     return `
-      <section class="recorder-card" aria-labelledby="recording-heading" data-recorder-card>
-        <div>
+      <div class="recorder-dock" data-recorder-dock>
+        <button class="recorder-dock-launcher" type="button" data-recorder-panel-toggle aria-expanded="false" aria-controls="practice-recorder-panel" aria-label="開啟錄音面板">
+          <span aria-hidden="true">🎙</span><span>錄音</span>
+        </button>
+        <section class="recorder-card" id="practice-recorder-panel" aria-labelledby="recording-heading" data-recorder-card hidden>
+        <div class="recorder-card-heading">
           <h2 id="recording-heading">輪到你練習</h2>
           <p>允許瀏覽器使用咪高峰，完成後會在你的裝置上轉換成真正的單聲道 MP3，再安全儲存。</p>
           <div class="recording-status" data-recording-status><span role="status" aria-live="polite">準備好便按「開始錄音」。</span></div>
+          <button class="recorder-panel-close" type="button" data-recorder-panel-close aria-label="收起錄音面板">×</button>
         </div>
         <div class="recorder-controls">
           ${exercise && state.route.view==='exercise' ? '<label data-reading-choice hidden>朗讀示範答案 <select data-reading-model></select></label>' : ''}
@@ -5046,7 +5012,8 @@
             <p class="page-recording-empty">可在同一練習連續錄音；每段成功儲存後會列在這裡。</p>
           </div>
         </section>
-      </section>
+        </section>
+      </div>
     `;
   }
 
@@ -6991,34 +6958,6 @@
     return mode?.parts?.reduce((total, part) => total + (part === 1 ? 12 : part === 2 ? 1 : 6), 0) || 0;
   }
 
-  function renderAttemptPerformanceChecklist(attempt) {
-    const checklist = attempt.performanceChecklist;
-    const indicator = window.EDMUND_SPEAKING_PERFORMANCE_INDICATOR;
-    if (!checklist || !indicator?.content || !indicator?.language) return "";
-    const selected = {
-      content: new Set(checklist.content),
-      language: new Set(checklist.language),
-      mistakes:new Set(checklist.mistakes||[])
-    };
-    const section = (kind, titleEn, titleZh, items) => `
-      <section class="attempt-checklist-section attempt-checklist-${kind}">
-        <header><span>${titleEn}</span><strong>${titleZh} · ${selected[kind].size} / ${items.length}</strong></header>
-        <ul>${items.map(item => `<li class="${selected[kind].has(item.id) ? "is-demonstrated" : ""}"><span aria-hidden="true">${selected[kind].has(item.id) ? "✓" : "—"}</span><span>${escapeHtml(item.label)}</span></li>`).join("")}</ul>
-      </section>`;
-    return `
-      <details class="attempt-performance-record">
-        <summary>
-          <span>進階說話表現指標</span>
-          <strong>內容 ${selected.content.size} / ${indicator.content.length} · 語言 ${selected.language.size} / ${indicator.language.length}</strong>
-        </summary>
-        <div class="attempt-checklist-grid">
-          ${section("content", "CONTENT CHECKLIST", "內容", indicator.content)}
-          ${section("language", "LANGUAGE CHECKLIST", "語言", indicator.language)}
-          ${section("mistakes", "MISTAKES", "待改善", indicator.mistakes)}
-        </div>
-      </details>`;
-  }
-
   function renderAttemptCard(attempt) {
     const exam = attempt.examRecording;
     const locationLabel = attempt.exam === "learning-practice"
@@ -7043,7 +6982,6 @@
           <button class="attempt-action" type="button" data-attempt-download="${escapeHtml(attempt.id)}">下載 MP3</button>
           <button class="attempt-action danger" type="button" data-attempt-delete="${escapeHtml(attempt.id)}">刪除</button>
         </div>
-        ${renderAttemptPerformanceChecklist(attempt)}
         <div data-attempt-audio-slot></div>
       </article>`;
   }
@@ -8090,6 +8028,16 @@
 
       if (event.target.closest("[data-highlight-toggle]")) {
         setHighlight(!state.highlightEnabled);
+        return;
+      }
+
+      if (event.target.closest("[data-recorder-panel-toggle]")) {
+        setRecorderDockExpanded(true);
+        return;
+      }
+
+      if (event.target.closest("[data-recorder-panel-close]")) {
+        setRecorderDockExpanded(false);
         return;
       }
 
