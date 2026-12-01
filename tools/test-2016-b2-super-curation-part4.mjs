@@ -21,6 +21,7 @@ const runtime=zlib.gunzipSync(fs.readFileSync(path.join(root,'paper3/2016-b2/sta
 
 const expectedCounts={manual:22,minutes:44,'ip-email':22,whatsapp:28,'resident-interview':53,'news-survey':34,'oconnor-email':32};
 assert.equal(data.version,'2016-b2-super-curation-stage4-v2');
+assert.equal(data.architectureVersion,'golden-manual-2025-b2-v8.2-stage4-v3-task-colour-audit');
 assert.equal(data.generatedFrom,path.basename(sourcePath));
 assert.equal(data.sourceSha256,'3b3e06c4e54cb52b49427e21216898c687501c9d1fa0821eaeb5e9cdd145b44f');
 assert.equal(data.sourceSha256,sourceSha256,'generated data must retain exact V3 source provenance');
@@ -33,6 +34,9 @@ assert.equal(data.records.every(record=>record.translation&&record.typeLabel&&re
 assert.equal(data.records.filter(record=>record.visual).length,6);
 assert.equal(data.records.filter(record=>record.bankEligible).length,39);
 assert.equal(data.records.filter(record=>record.type===6).length,35);
+assert.equal(data.records.filter(record=>record.decision==='合併寫入').length,40);
+assert.equal(data.records.filter(record=>record.decision==='合併寫入'&&!record.task).length,0,'every merged answer fragment has an audited Task A/B/C owner');
+assert.deepEqual(Object.fromEntries(['A','B','C'].map(task=>[task,data.records.filter(record=>record.task===task&&(record.bankEligible||record.decision==='合併寫入')).length])),{A:13,B:19,C:18});
 assert.equal(data.records.filter(record=>record.type===6).every(record=>record.status==='rejected'&&record.bankEligible===false),true,'all Type 6 records stay rejected and never enter the bank');
 assert.equal(data.records.some(record=>/Lara Gau to Indy Wong/.test(record.excerpt)),false,'boss letter is excluded from Stage 4');
 assert.equal(data.records.some(record=>/Nosing Around/.test(record.excerpt)),false,'podcast is excluded from Stage 4');
@@ -49,6 +53,7 @@ assert.match(controller,/getCurrentHighlightAudit/);
 assert.match(controller,/if \(record\.type === 5\) return 'hint';/,'every Type 5 guidance record uses the green hint layer');
 assert.match(controller,/if \(record\.type === 4\) return 'context';/,'every Type 4 contextual record uses the pale-green context layer');
 assert.match(controller,/if \(record\.type === 6\) return 'rejected';/,'every Type 6 noise record uses the red rejection layer');
+assert.match(controller,/record\.bankEligible \|\| record\.decision === '合併寫入'/,'bankable and mergeable answer material both use the owning task colour');
 assert.match(controller,/stage3\.leave\(\{preserveAnnotations:true\}\)/);
 assert.match(controller,/stage3\?\.showAllAnnotations\(\)/);
 assert.match(controller,/stage2\.leave\(\{preserveAnnotations:true\}\)/);
@@ -64,7 +69,7 @@ assert.match(css,/curation-stage4-file-stamp/);
 assert.match(css,/curation-stage4-bank/);
 assert.match(css,/prefers-reduced-motion:reduce/);
 assert.match(html,/super-curation\.css\?v=20261201-stage4-type45-green/);
-assert.match(html,/super-curation-stage4-loader\.js\?v=20261201-v3-type45-green/);
-assert.match(fs.readFileSync(path.join(root,'paper3/2016-b2/super-curation-stage4-loader.js'),'utf8'),/stage4-runtime\.js\.gz\?v=20261201-v3-type45-green/);
+assert.match(html,/super-curation-stage4-loader\.js\?v=20261201-v3-task-colour-audit/);
+assert.match(fs.readFileSync(path.join(root,'paper3/2016-b2/super-curation-stage4-loader.js'),'utf8'),/stage4-runtime\.js\.gz\?v=20261201-v3-task-colour-audit/);
 assert.match(runtime,/EDMUND_2016_B2_CURATION_STAGE4_DEBUG/);
 console.log(`2016 B2 Super Curation Part 4 static contract: PASS (${data.records.length} records; ${data.records.filter(record=>record.bankEligible).length} bank entries)`);

@@ -9,11 +9,9 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const output=process.env.CURATION_OUTPUT_DIR||path.join(root,'test-results/2016-b2-part4');
 const EXPECTED_RECORDS=235;
 const EXPECTED_BANK=39;
-const EXPECTED_TYPE4=35;
-const EXPECTED_TYPE4_RANGES=35;
-const EXPECTED_TYPE5=126;
-const EXPECTED_TYPE5_RANGES=122;
-const EXPECTED_TYPE5_VISUALS=6;
+const EXPECTED_TASK_COLOURS={a:{records:13,ranges:13},b:{records:19,ranges:20},c:{records:18,ranges:19}};
+const EXPECTED_CONTEXT={records:30,ranges:30};
+const EXPECTED_HINT={records:120,ranges:115,visuals:6};
 const EXPECTED_TYPE6=35;
 fs.mkdirSync(output,{recursive:true});
 const requireRuntime=createRequire('/Users/sammak/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/package.json');
@@ -80,6 +78,8 @@ try{
   const rejected=await pick(record=>record.sourceKey==='minutes'&&/rejected the suggestion of a security guard/i.test(record.heading));await page.selectOption('#curation-step-jump',rejected);await page.screenshot({path:path.join(output,'2016-b2-stage4-rejected-information.png'),fullPage:false});
   const context=await pick(record=>record.type===4&&/protect the museum from being blamed/i.test(record.excerpt));await page.selectOption('#curation-step-jump',context);await page.screenshot({path:path.join(output,'2016-b2-stage4-type4-pale-green-context.png'),fullPage:false});
   const laraGuidance=await pick(record=>record.type===5&&/Lara told me to post some quick notes about Wang Chung Village/i.test(record.excerpt));await page.selectOption('#curation-step-jump',laraGuidance);await page.screenshot({path:path.join(output,'2016-b2-stage4-type5-green-guidance.png'),fullPage:false});
+  const cupboardMerged=await pick(record=>record.decision==='合併寫入'&&/strange writing on left door/i.test(record.excerpt));await page.selectOption('#curation-step-jump',cupboardMerged);await page.screenshot({path:path.join(output,'2016-b2-stage4-task-b-merged-yellow.png'),fullPage:false});
+  const smokingApproval=await pick(record=>/I like it\. Yes!/i.test(record.excerpt));await page.selectOption('#curation-step-jump',smokingApproval);assert.equal(await page.locator('#page-7 .curation-stage4-file-stamp.curation-file-stamp-C small').filter({hasText:'已修訂'}).count(),1);await page.screenshot({path:path.join(output,'2016-b2-stage4-task-c-merged-rose.png'),fullPage:false});
   const type6Ids=await page.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.records.filter(record=>record.type===6).map(record=>record.id));
   assert.equal(type6Ids.length,EXPECTED_TYPE6);
   for(const id of type6Ids){
@@ -136,13 +136,17 @@ try{
   assert.equal(complete.complete,true);assert.equal(complete.completedIds.length,EXPECTED_RECORDS);assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').isDisabled(),true);
   assert.equal(await page.locator('.curation-stage4-bank li').count(),EXPECTED_BANK);
   const persistent=await page.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getPersistentHighlightAudit());
-  assert.deepEqual(persistent.contextMissing,[],`all ${EXPECTED_TYPE4} Type 4 contextual records use pale green`);
-  assert.deepEqual(persistent.hintMissing,[],`all ${EXPECTED_TYPE5} Type 5 guidance records use green`);
+  for(const [kind,expected] of Object.entries(EXPECTED_TASK_COLOURS)){assert.equal(persistent[`${kind}RecordCount`],expected.records);assert.equal(persistent[`${kind}RangeCount`],expected.ranges);assert.equal(persistent[`${kind}VisualCount`],0);assert.deepEqual(persistent[`${kind}Missing`],[],`all Task ${kind.toUpperCase()} direct and merged answer records use their task colour`);}
+  assert.equal(persistent.contextRecordCount,EXPECTED_CONTEXT.records);
+  assert.equal(persistent.contextRangeCount,EXPECTED_CONTEXT.ranges);
+  assert.deepEqual(persistent.contextMissing,[],'only genuine contextual records use pale green');
+  assert.equal(persistent.hintRecordCount,EXPECTED_HINT.records);
+  assert.equal(persistent.hintRangeCount,EXPECTED_HINT.ranges);
+  assert.equal(persistent.hintVisualCount,EXPECTED_HINT.visuals);
+  assert.deepEqual(persistent.hintMissing,[],'only genuine guidance/status records use green');
   assert.deepEqual(persistent.rejectedMissing,[],`all ${EXPECTED_TYPE6} Type 6 noise records retain red strikes`);
-  assert.equal(persistent.contextRangeCount,EXPECTED_TYPE4_RANGES);
   assert.equal(persistent.contextVisualCount,0);
-  assert.equal(persistent.hintRangeCount,EXPECTED_TYPE5_RANGES);
-  assert.equal(persistent.hintVisualCount,EXPECTED_TYPE5_VISUALS);
+  assert.equal(persistent.rejectedRecordCount,EXPECTED_TYPE6);
   assert.equal(persistent.rejectedRangeCount,EXPECTED_TYPE6);
   assert.equal(persistent.rejectedVisualCount,0);
   await page.screenshot({path:path.join(output,'2016-b2-stage4-complete.png'),fullPage:false});
@@ -157,6 +161,6 @@ try{
   assert.equal(await motionPage.locator('.curation-stage4-flight').count(),1,'motion mode has exactly one live flight clone');await motionPage.waitForTimeout(1000);assert.equal(await motionPage.locator('.curation-stage4-flight').count(),0,'flight clone is removed after animation');
   const performanceObservation=await motionPage.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getPerformance());assert.equal(performanceObservation.targetCount,EXPECTED_RECORDS);assert.equal(performanceObservation.flightPeak,1);assert.equal(performanceObservation.liveFlights,0);await motionContext.close();
   assert.equal(errors.length,0,errors.join('\n'));assert.equal(networkIssues.length,0,networkIssues.join('\n'));
-  fs.writeFileSync(path.join(output,'2016-b2-stage4-browser-test-report.md'),`# 2016 B2 Super Curation Stage 4 — Browser Test Report\n\n- Result: **PASS**\n- Fact-line records: ${EXPECTED_RECORDS} / ${EXPECTED_RECORDS}\n- Exact target audit failures: 0\n- Type 4: ${EXPECTED_TYPE4} / ${EXPECTED_TYPE4} contextual records use pale green (${EXPECTED_TYPE4_RANGES} exact ranges)\n- Type 5: ${EXPECTED_TYPE5} / ${EXPECTED_TYPE5} guidance records use green (${EXPECTED_TYPE5_RANGES} exact ranges and ${EXPECTED_TYPE5_VISUALS} visual targets)\n- Type 6: ${EXPECTED_TYPE6} / ${EXPECTED_TYPE6} exact spans retain the persistent 3 px red strike; none is bankable; current focus uses a separate outline layer\n- Evidence-bank rows at completion: ${EXPECTED_BANK}\n- Source order: Data File pages 4–10\n- Rewind: future marks and bank evidence removed\n- Classification revision: minutes C → A+C shown\n- Visual units: all six V3 visual observations resolve to explicit native targets\n- Detours: 6/6 exact visit-and-return routes verified\n- Motion: one flight clone maximum, removed after animation\n- Reduced motion: no clone with the same semantic result\n- Spotlight: four masks and off state verified\n- Persistence: completion, bookmark and help draft restored\n- Earlier-stage local state: unchanged\n- Direct Stage 2: complete Stage 1 annotation layer inherited without clicking through\n- Direct Stage 3: complete Stage 1 and Stage 2 annotation layers inherited without clicking through\n- Direct Stage 4: complete Stage 1–3 layers, 107 transcript decisions and 12 generated notes inherited without clicking through\n- Stage 5: locked\n- Console/page errors: 0\n- Missing assets: 0\n- Target-resolution initialization: ${Math.round(performanceObservation.initMs)} ms in the test browser\n`);
+  fs.writeFileSync(path.join(output,'2016-b2-stage4-browser-test-report.md'),`# 2016 B2 Super Curation Stage 4 — Browser Test Report\n\n- Result: **PASS**\n- Fact-line records: ${EXPECTED_RECORDS} / ${EXPECTED_RECORDS}\n- Exact target audit failures: 0\n- Task A colour: ${EXPECTED_TASK_COLOURS.a.records} records / ${EXPECTED_TASK_COLOURS.a.ranges} exact ranges\n- Task B colour: ${EXPECTED_TASK_COLOURS.b.records} records / ${EXPECTED_TASK_COLOURS.b.ranges} exact ranges\n- Task C colour: ${EXPECTED_TASK_COLOURS.c.records} records / ${EXPECTED_TASK_COLOURS.c.ranges} exact ranges\n- Context green: ${EXPECTED_CONTEXT.records} records / ${EXPECTED_CONTEXT.ranges} exact ranges\n- Guidance green: ${EXPECTED_HINT.records} records / ${EXPECTED_HINT.ranges} exact ranges and ${EXPECTED_HINT.visuals} visual targets\n- Type 6: ${EXPECTED_TYPE6} / ${EXPECTED_TYPE6} exact spans retain the persistent 3 px red strike; none is bankable; current focus uses a separate outline layer\n- Evidence-bank rows at completion: ${EXPECTED_BANK}\n- Source order: Data File pages 4–10\n- Rewind: future marks and bank evidence removed\n- Classification revisions: minutes C → A+C and WhatsApp B → B+C shown\n- Visual units: all six V3 visual observations resolve to explicit native targets\n- Detours: 6/6 exact visit-and-return routes verified\n- Motion: one flight clone maximum, removed after animation\n- Reduced motion: no clone with the same semantic result\n- Spotlight: four masks and off state verified\n- Persistence: completion, bookmark and help draft restored\n- Earlier-stage local state: unchanged\n- Direct Stage 2: complete Stage 1 annotation layer inherited without clicking through\n- Direct Stage 3: complete Stage 1 and Stage 2 classification layer inherited without clicking through\n- Direct Stage 4: complete Stage 1–3 layers, 107 transcript decisions and 12 generated notes inherited without clicking through\n- Stage 5: locked\n- Console/page errors: 0\n- Missing assets: 0\n- Target-resolution initialization: ${Math.round(performanceObservation.initMs)} ms in the test browser\n`);
   console.log('2016 B2 Super Curation Part 4 browser regression: PASS');
 }finally{await browser.close();await new Promise(resolve=>server.close(resolve));}
