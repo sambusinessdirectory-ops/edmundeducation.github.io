@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2017-b2-live-release-v1`
+Compliance revision: `paper3-2020-b2-visible-type6-strikes-v1`
 
 ## 2015 B2 completed live release
 
@@ -65,7 +65,7 @@ Stage 4 follows the approved 219-step A→B→C route with 206 source units, two
 
 ## Current decision
 
-The 2020 B2 Stage 4 implementation is a **verified Part 4 implementation**. The complete supplied 2020 fact-line authority is implemented as 214 atomic steps with zero browser target gaps, and all five stages are freely accessible. Every individual step is also directly accessible from a blank state: all 68 Stage 1, 17 Stage 2, 23 Stage 3 and 214 Stage 4 entries remain present and enabled in their jump menus. Direct selection changes the viewing position without fabricating completion. Direct stage entry follows cumulative teaching projection: Stage 2 displays the complete Stage 1 result, Stage 3 displays Stages 1–2 and Stage 4 displays Stages 1–3. This projection is display-only, so saved earlier-stage cursors, completed IDs, cues, generated notes and completion flags remain unchanged. Stage 5 opens the native Question-Answer Book. Chromium, Firefox and the existing Stage 3 regressions pass. The project owner confirmed on 1 December 2026 that the supplied 2020 clause-by-clause analysis, supplied Golden Manual, native 2020 reader and established reference implementation are the complete authority set; alternate filenames in the planning brief are not additional prerequisites.
+The 2020 B2 Stage 4 implementation is a **verified Part 4 implementation**. The complete supplied 2020 fact-line authority is implemented as 214 atomic steps with zero browser target gaps, including exactly 27 Type 6 units. All 27 exact Type 6 ranges now render with supported red 3 px line-through ink and a pale-red rejection wash; Chromium and Firefox assert both the range count and computed visible style. All five stages are freely accessible. Every individual step is also directly accessible from a blank state: all 68 Stage 1, 17 Stage 2, 23 Stage 3 and 214 Stage 4 entries remain present and enabled in their jump menus. Direct selection changes the viewing position without fabricating completion. Direct stage entry follows cumulative teaching projection: Stage 2 displays the complete Stage 1 result, Stage 3 displays Stages 1–2 and Stage 4 displays Stages 1–3. This projection is display-only, so saved earlier-stage cursors, completed IDs, cues, generated notes and completion flags remain unchanged. Stage 5 opens the native Question-Answer Book. Chromium, Firefox and the existing Stage 3 regressions pass. The project owner confirmed on 1 December 2026 that the supplied 2020 clause-by-clause analysis, supplied Golden Manual, native 2020 reader and established reference implementation are the complete authority set; alternate filenames in the planning brief are not additional prerequisites.
 
 ## 2017 B2 live-release decision
 
@@ -230,12 +230,12 @@ The project owner's 1 December 2026 direction resolves the reference set: the su
 
 | Evidence ID | File | Verified scope |
 |---|---|---|
-| `P3-2020-P3-INDEX` | `paper3/2020-b2/index.html` | Loads the Stage 1–3 runtime before the Stage 4 manifest/controller, cache-busts both all-steps-open controllers, and retains the native attendee roles, mystery-guest visual and HKEAA ending notice |
+| `P3-2020-P3-INDEX` | `paper3/2020-b2/index.html` | Loads the Stage 1–3 runtime before the Stage 4 manifest/controller, cache-busts the corrected visible-Type-6 stylesheet and both all-steps-open controllers, and retains the native attendee roles, mystery-guest visual and HKEAA ending notice |
 | `P3-2020-P12-DATA` | `paper3/2020-b2/super-curation-data.js` | Keeps the 68 Stage 1 and 17 Stage 2 stable records while declaring every Stage 1–5 navigation control immediately enabled |
 | `P3-2020-P3-DATA` | `paper3/2020-b2/super-curation-stage3-data.js` | Keeps all 13 cues, six fields, 64 turns and exact evidence/rejection semantics while removing obsolete lock wording |
 | `P3-2020-P3-CONTROLLER` | `paper3/2020-b2/super-curation.js` | Keeps every stage button enabled, lists and enables all 68/17/23 Stage 1–3 steps, accepts direct first/middle/final selection without fabricated completion, and provides display-only cumulative prior-stage projection |
 | `P3-2020-P4-SOURCE-TEXT` | `paper3/2020-b2/source-text.json` | Keeps the searchable archive synchronized with the rendered Stage 4 source for the complete attendee roles, British `fulfil` spelling and final HKEAA acknowledgment |
-| `P3-2020-P3-STYLES` | `paper3/2020-b2/super-curation.css` | Wide fixed dock/source/bank layout, semantic A/B/C/hint colours, Type 6 rejection ink, explicit multi/provisional/rejected source stamps, keyboard-visible bank filters/revisit controls, spotlight, route and reduced-motion/mobile states |
+| `P3-2020-P3-STYLES` | `paper3/2020-b2/super-curation.css` | Wide fixed dock/source/bank layout, semantic A/B/C/hint colours, supported red 3 px line-through plus pale-red rejection wash for all Type 6 ranges, explicit multi/provisional/rejected source stamps, keyboard-visible bank filters/revisit controls, spotlight, route and reduced-motion/mobile states |
 | `P3-2020-P4-DATA` | `paper3/2020-b2/super-curation-stage4-data.js` | 214 unique stable records, eight complete source manifests, Types 1–6, 61 bank entries, seven visual units, seven paper-owned routes and explicit route/prerequisite/classification fields |
 | `P3-2020-P4-CONTROLLER` | `paper3/2020-b2/super-curation-stage4.js` | Reusable canonical punctuation/inline-DOM matching, reversible highlights/bank/stamps, data-owned routes, A/B/C filters, persistence, search, bookmarks, keyboard navigation, all 214 steps permanently present in the learner picker, unrestricted direct selection and automatic complete Stage 1–3 projection before Stage 4 activation |
 
@@ -251,8 +251,8 @@ Detailed evidence:
 
 ### 2020 Stage 4 verification
 
-- Chromium: 214 exact targets resolved in **5.5 ms**; all 214 steps forward/reverse, all 214 always-present picker options, direct future stable-ID selection without fabricated completion, Types 1–6, 61 bank entries, A/B/C filters, evidence revisit/return, seven persisted routes, first/middle/final reload, spotlight/translation/keyboard checks, 420 × 860 mobile bounds and open Stage 5 access passed.
-- Firefox: the same expanded suite passed with 214 exact targets resolved in **8.0 ms**.
+- Chromium: 214 exact targets resolved in **11.4 ms**; exactly 27 Type 6 CSS Highlight ranges and their computed red 3 px line-through/pale-red wash passed, together with all 214 steps forward/reverse, all 214 always-present picker options, direct future stable-ID selection without fabricated completion, Types 1–6, 61 bank entries, A/B/C filters, evidence revisit/return, seven persisted routes, first/middle/final reload, spotlight/translation/keyboard checks, 420 × 860 mobile bounds and open Stage 5 access.
+- Firefox: the same expanded suite passed with 214 exact targets resolved in **6.0 ms**, including all 27 visible Type 6 rejection strikes.
 - Existing Stage 3 regression passed: exact evidence/rejection coverage, forward seek projection, backward cleanup and resume from the selected playhead remain intact.
 - All-steps-open cumulative access regression passed in Chromium and Firefox from a blank state: all 68 Stage 1, 17 Stage 2, 23 Stage 3 and 214 Stage 4 options are listed, none is disabled, and first-to-last-to-first direct selection succeeds without fabricated completion. Stage 2 still projects all 66 Stage 1 marks; Stage 3 retains those marks and projects every Stage 2 classification; Stage 4 retains both layers and projects all 13 generated-note points plus all 64 transcript turns. Reload preserves the same projection and Stage 5 opens the Question-Answer Book.
 - Nineteen 1900 × 1080 screenshots cover source chronology, A/B/C and multi-task evidence, the no-fabricated-revision audit, accepted updates, rejected/obsolete material, medical and visual evidence, source detour/return, evidence-bank revisit, spotlight/non-spotlight states and final completion.
