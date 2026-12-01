@@ -1097,7 +1097,7 @@
       "id": "P3-2016-STAGE4-INDEX",
       "path": "paper3/2016-b2/index.html",
       "status": "verified",
-      "sha256": "8c9c4202384059434b1b1f2d9fe4e95d93d5cbceac2067fcf01a087c246e79c1",
+      "sha256": "bb0929cfec4d43f5059f2ab07e7578b6472833ae6367dfde4b4cfce42081a5f1",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-TEST-01"
@@ -1109,14 +1109,14 @@
         "2025 Stage 4 production page loads versioned style and controller assets"
       ],
       "verification": [
-        "The v2 CSS and loader cache keys are present in the production 2016 page"
+        "The V3 source-complete loader cache key and the two exact printed-source corrections are present in the production 2016 page"
       ]
     },
     {
       "id": "P3-2016-STAGE4-RUNTIME",
       "path": "paper3/2016-b2/stage4-runtime.js.gz",
       "status": "verified",
-      "sha256": "cff66506989299a7f70ff7990dc1c64c1334e94e134c3abc86fd86b961aaa5e5",
+      "sha256": "db73098f726fa6fd767b5f9be912dfe7b8041748b29ce9687af1e916f0b6dd21",
       "requirementIds": [
         "V7-SRC-01",
         "V7-MOTION-01",
@@ -1130,14 +1130,14 @@
         "2025 Stage 4 rejected spans retain an inner red strike while current focus is a separate outline layer"
       ],
       "verification": [
-        "Production Chromium verifies all 17 Type 6 ranges remain in stage4-rejected, none is bankable and the current focus uses an independent exact-range outline"
+        "Production Chromium verifies all 235 V3 records resolve exactly, all 35 Type 6 ranges remain in stage4-rejected, none is bankable, nonessential Type 4/5 text is not blanket-highlighted and the current focus uses an independent exact-range outline"
       ]
     },
     {
       "id": "P3-2016-STAGE4-LOADER",
       "path": "paper3/2016-b2/super-curation-stage4-loader.js",
       "status": "verified",
-      "sha256": "a18016a6577dde9aa0e1b2a3bc72652c03995e76f1fa1ef0c382a3bdcb9fdba1",
+      "sha256": "9b5991816cbccde55cf56d6fb3b1b5f6959b7dc3edaac46895a6258e66fec37e",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-TEST-01"
@@ -1149,7 +1149,7 @@
         "2025 Stage 4 loader preserves ordered runtime mounting"
       ],
       "verification": [
-        "The loader requests the rebuilt v2 runtime and retains the existing failure path"
+        "The loader requests the cache-busted V3 source-complete runtime and retains the existing failure path"
       ]
     },
     {

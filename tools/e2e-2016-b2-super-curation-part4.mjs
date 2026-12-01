@@ -7,6 +7,9 @@ import {fileURLToPath} from 'node:url';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const output=process.env.CURATION_OUTPUT_DIR||path.join(root,'test-results/2016-b2-part4');
+const EXPECTED_RECORDS=235;
+const EXPECTED_BANK=39;
+const EXPECTED_TYPE6=35;
 fs.mkdirSync(output,{recursive:true});
 const requireRuntime=createRequire('/Users/sammak/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/package.json');
 const {chromium}=requireRuntime('playwright');
@@ -23,7 +26,7 @@ page.on('console',message=>{if(message.type()==='error'&&!message.text().startsW
 page.on('response',response=>{if(response.status()>=400)networkIssues.push(`${response.status()} ${response.url()}`);});
 try{
   await page.goto(`http://127.0.0.1:${port}/paper3/2016-b2/?curation=1`,{waitUntil:'networkidle'});
-  await page.waitForFunction(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===148);
+  await page.waitForFunction(expected=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===expected,EXPECTED_RECORDS);
   const cumulativeAudit=async stage=>{
     await page.locator(`.curation-stage-item[data-stage="${stage}"]`).click();
     await page.waitForFunction(stage=>({categorize:'EDMUND_2016_B2_CURATION_STAGE2_DEBUG',podcast:'EDMUND_2016_B2_CURATION_STAGE3_DEBUG',data:'EDMUND_2016_B2_CURATION_STAGE4_DEBUG'}[stage] in window),stage);
@@ -42,13 +45,13 @@ try{
   assert.equal(stage2Cumulative.stage1Revealed,stage2Cumulative.stage1Total,'direct Stage 2 displays the complete Stage 1 annotation layer');
   await page.evaluate(()=>localStorage.clear());
   await page.reload({waitUntil:'networkidle'});
-  await page.waitForFunction(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===148);
+  await page.waitForFunction(expected=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===expected,EXPECTED_RECORDS);
   const stage3Cumulative=await cumulativeAudit('podcast');
   assert.equal(stage3Cumulative.stage1Revealed,stage3Cumulative.stage1Total,'direct Stage 3 displays the complete Stage 1 annotation layer');
   assert.equal(stage3Cumulative.stage2VisibleIcons,stage3Cumulative.stage2ExpectedIcons,'direct Stage 3 displays the complete Stage 2 classification layer');
   await page.evaluate(()=>localStorage.clear());
   await page.reload({waitUntil:'networkidle'});
-  await page.waitForFunction(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===148);
+  await page.waitForFunction(expected=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===expected,EXPECTED_RECORDS);
   const stage4Cumulative=await cumulativeAudit('data');
   assert.equal(stage4Cumulative.stage1Revealed,stage4Cumulative.stage1Total,'direct Stage 4 displays the complete Stage 1 annotation layer');
   assert.equal(stage4Cumulative.stage2VisibleIcons,stage4Cumulative.stage2ExpectedIcons,'direct Stage 4 displays the complete Stage 2 classification layer');
@@ -59,7 +62,7 @@ try{
   await page.waitForFunction(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getState().active===true);
   const initial=await page.evaluate(()=>({audit:window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.targetAudit,state:window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getState(),options:document.querySelectorAll('#curation-step-jump option').length,stage5:document.querySelector('.curation-stage-item[data-stage="writing"]').disabled,source:document.querySelector('#curation-source').textContent,analysis:document.querySelectorAll('.curation-stage4-analysis section').length,bank:document.querySelectorAll('.curation-stage4-bank li').length,masks:document.querySelectorAll('.curation-mask:not([hidden])').length}));
   assert.deepEqual(initial.audit,[]);
-  assert.equal(initial.state.position,0);assert.equal(initial.options,148);assert.equal(initial.stage5,true);assert.match(initial.source,/Data File p\.4/);assert.equal(initial.analysis,4);assert.equal(initial.bank,0);assert.equal(initial.masks,4);
+  assert.equal(initial.state.position,0);assert.equal(initial.options,EXPECTED_RECORDS);assert.equal(initial.stage5,true);assert.match(initial.source,/Data File p\.4/);assert.equal(initial.analysis,4);assert.equal(initial.bank,0);assert.equal(initial.masks,4);
   await page.screenshot({path:path.join(output,'2016-b2-stage4-first-manual.png'),fullPage:false});
   await page.screenshot({path:path.join(output,'2016-b2-stage4-spotlight.png'),fullPage:false});
 
@@ -71,7 +74,7 @@ try{
   const correction=await pick(record=>record.sourceKey==='resident-interview'&&/she told me it was the left/i.test(record.heading));await page.selectOption('#curation-step-jump',correction);await page.screenshot({path:path.join(output,'2016-b2-stage4-update-correction.png'),fullPage:false});
   const rejected=await pick(record=>record.sourceKey==='minutes'&&/rejected the suggestion of a security guard/i.test(record.heading));await page.selectOption('#curation-step-jump',rejected);await page.screenshot({path:path.join(output,'2016-b2-stage4-rejected-information.png'),fullPage:false});
   const type6Ids=await page.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.records.filter(record=>record.type===6).map(record=>record.id));
-  assert.equal(type6Ids.length,17);
+  assert.equal(type6Ids.length,EXPECTED_TYPE6);
   for(const id of type6Ids){
     const audit=await page.evaluate(async stepId=>{const debug=window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG;debug.goById(stepId);await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));return debug.getCurrentHighlightAudit();},id);
     assert.equal(audit.type,6,`${id} remains Type 6`);
@@ -123,8 +126,9 @@ try{
   assert.equal(await page.locator('#curation-next').innerText(),'完成本章 ✓');
   await page.locator('#curation-next').click();
   const complete=await page.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getState());
-  assert.equal(complete.complete,true);assert.equal(complete.completedIds.length,148);assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').isDisabled(),true);
-  assert.equal(await page.locator('.curation-stage4-bank li').count(),37);
+  assert.equal(complete.complete,true);assert.equal(complete.completedIds.length,EXPECTED_RECORDS);assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').isDisabled(),true);
+  assert.equal(await page.locator('.curation-stage4-bank li').count(),EXPECTED_BANK);
+  assert.equal(await page.evaluate(()=>CSS.highlights?.has('stage4-hint')||false),false,'nonessential Type 4/5 text is analyzed but not blanket-highlighted');
   await page.screenshot({path:path.join(output,'2016-b2-stage4-complete.png'),fullPage:false});
   await page.reload({waitUntil:'networkidle'});await page.waitForFunction(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.getState().active===true);
   const restored=await page.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getState());
@@ -132,11 +136,11 @@ try{
   const post=await page.evaluate(()=>Object.fromEntries(Object.entries(localStorage).filter(([key])=>/curation/.test(key)&&!key.includes('stage4'))));
   for(const [key,value] of Object.entries(pre))if(!key.includes('stage4'))assert.equal(post[key],value,`Stage 4 must preserve earlier state ${key}`);
   const motionContext=await browser.newContext({viewport:{width:1600,height:1000}});const motionPage=await motionContext.newPage();
-  await motionPage.goto(`http://127.0.0.1:${port}/paper3/2016-b2/?curation=1`,{waitUntil:'networkidle'});await motionPage.waitForFunction(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===148);await motionPage.locator('.curation-stage-item[data-stage="data"]').click();
+  await motionPage.goto(`http://127.0.0.1:${port}/paper3/2016-b2/?curation=1`,{waitUntil:'networkidle'});await motionPage.waitForFunction(expected=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===expected,EXPECTED_RECORDS);await motionPage.locator('.curation-stage-item[data-stage="data"]').click();
   const motionBank=await motionPage.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.records.find(record=>record.bankEligible).id);await motionPage.selectOption('#curation-step-jump',motionBank);await motionPage.locator('#curation-next').click();await motionPage.waitForTimeout(100);
   assert.equal(await motionPage.locator('.curation-stage4-flight').count(),1,'motion mode has exactly one live flight clone');await motionPage.waitForTimeout(1000);assert.equal(await motionPage.locator('.curation-stage4-flight').count(),0,'flight clone is removed after animation');
-  const performanceObservation=await motionPage.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getPerformance());assert.equal(performanceObservation.targetCount,148);assert.equal(performanceObservation.flightPeak,1);assert.equal(performanceObservation.liveFlights,0);await motionContext.close();
+  const performanceObservation=await motionPage.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getPerformance());assert.equal(performanceObservation.targetCount,EXPECTED_RECORDS);assert.equal(performanceObservation.flightPeak,1);assert.equal(performanceObservation.liveFlights,0);await motionContext.close();
   assert.equal(errors.length,0,errors.join('\n'));assert.equal(networkIssues.length,0,networkIssues.join('\n'));
-  fs.writeFileSync(path.join(output,'2016-b2-stage4-browser-test-report.md'),`# 2016 B2 Super Curation Stage 4 — Browser Test Report\n\n- Result: **PASS**\n- Fact-line records: 148 / 148\n- Exact target audit failures: 0\n- Type 6: 17 / 17 exact spans retain the persistent 3 px red strike; none is bankable; current focus uses a separate outline layer\n- Evidence-bank rows at completion: 37\n- Source order: Data File pages 4–10\n- Rewind: future marks and bank evidence removed\n- Classification revision: minutes C → A+C shown\n- Visual units: exact plough photograph target verified\n- Detours: 6/6 exact visit-and-return routes verified\n- Motion: one flight clone maximum, removed after animation\n- Reduced motion: no flight clone created\n- Spotlight: four masks and off state verified\n- Persistence: completion, bookmark and help draft restored\n- Earlier-stage local state: unchanged\n- Direct Stage 2: complete Stage 1 annotation layer inherited without clicking through\n- Direct Stage 3: complete Stage 1 and Stage 2 annotation layers inherited without clicking through\n- Direct Stage 4: complete Stage 1–3 layers, 107 transcript decisions and 12 generated notes inherited without clicking through\n- Stage 5: locked\n- Console/page errors: 0\n- Missing assets: 0\n- Target-resolution initialization: ${Math.round(performanceObservation.initMs)} ms in the test browser\n`);
+  fs.writeFileSync(path.join(output,'2016-b2-stage4-browser-test-report.md'),`# 2016 B2 Super Curation Stage 4 — Browser Test Report\n\n- Result: **PASS**\n- Fact-line records: ${EXPECTED_RECORDS} / ${EXPECTED_RECORDS}\n- Exact target audit failures: 0\n- Type 6: ${EXPECTED_TYPE6} / ${EXPECTED_TYPE6} exact spans retain the persistent 3 px red strike; none is bankable; current focus uses a separate outline layer\n- Evidence-bank rows at completion: ${EXPECTED_BANK}\n- Source order: Data File pages 4–10\n- Rewind: future marks and bank evidence removed\n- Classification revision: minutes C → A+C shown\n- Visual units: all six V3 visual observations resolve to explicit native targets\n- Detours: 6/6 exact visit-and-return routes verified\n- Motion: one flight clone maximum, removed after animation\n- Reduced motion: no flight clone created\n- Spotlight: four masks and off state verified\n- Persistence: completion, bookmark and help draft restored\n- Earlier-stage local state: unchanged\n- Direct Stage 2: complete Stage 1 annotation layer inherited without clicking through\n- Direct Stage 3: complete Stage 1 and Stage 2 annotation layers inherited without clicking through\n- Direct Stage 4: complete Stage 1–3 layers, 107 transcript decisions and 12 generated notes inherited without clicking through\n- Stage 5: locked\n- Console/page errors: 0\n- Missing assets: 0\n- Target-resolution initialization: ${Math.round(performanceObservation.initMs)} ms in the test browser\n`);
   console.log('2016 B2 Super Curation Part 4 browser regression: PASS');
 }finally{await browser.close();await new Promise(resolve=>server.close(resolve));}

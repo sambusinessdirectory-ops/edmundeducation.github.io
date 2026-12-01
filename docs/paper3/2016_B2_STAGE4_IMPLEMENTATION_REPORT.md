@@ -2,15 +2,16 @@
 
 ## Outcome
 
-Stage 4 (Data File / Fact File / 逐句取證) is implemented for the seven approved 2016 source documents only. It contains 148 stable fact-line/visual steps in Data File page order, preserves all four authoritative analysis fields, and stops with Stage 5 locked.
+Stage 4 (Data File / Fact File / 逐句取證) is implemented for the seven approved 2016 source documents only. It contains all 235 stable fact-line/visual steps from the source-reconciled V3 analysis in Data File page order, preserves every authoritative analysis field, and stops with Stage 5 locked.
 
 ## Architecture
 
-- The authoritative Markdown is parsed deterministically into a committed audit JSON and generated runtime data.
+- The authoritative V3 Markdown is archived byte-for-byte in the repository, SHA-256 bound to the generated manifest, and parsed deterministically into a committed audit JSON and runtime data.
 - Runtime source and controller are compressed into a deterministic gzip payload loaded after Stage 3.
 - Stage 4 owns a separate versioned local-storage record. Stage 1–3 storage is read only for handoff and is not migrated or rewritten.
 - Exact targets use scoped, punctuation-tolerant text ranges. CSS Custom Highlights avoid destructive DOM wrapping and permit overlapping evidence without blanket paragraph colouring.
-- Visual records use explicit selectors for the survey table, plough photograph and thumbs-up approval.
+- Persistent highlighting is limited to the 39 direct Task A/B/C evidence units and 35 explicit Type 6 rejections. All 161 Type 4/5 contextual units still have individual analysis and exact current-step focus but are not blanket-highlighted.
+- Six visual records use explicit selectors for the WhatsApp chronology, plough photograph, thumbs-up approval, interview webpage frame, news/survey browser frame and survey table.
 - Search, free step selection, bookmarks, help drafts, forward/backward recomputation, spotlight, persistence and keyboard navigation use stable IDs.
 - A right-side A/B/C bank accepts only confirmed direct evidence. Type 6, provisional, contextual, duplicated and rejected material is excluded.
 
@@ -25,7 +26,7 @@ Stage 4 (Data File / Fact File / 逐句取證) is implemented for the seven appr
 
 ## Native source correction
 
-The reconstructed page 10 was missing the printed “Sources of materials…” publication acknowledgement, although it is an authoritative fact-line record. The exact statement was restored immediately before the existing final-page boundary so every Stage 4 line has a native target. No task content was changed.
+The source-reconciled V3 audit exposed two reconstruction omissions: the survey column heading was singular `Response` instead of printed `Responses`, and the publication acknowledgement omitted “by the Hong Kong Examinations and Assessment Authority”. Both exact phrases were restored so every V3 unit resolves to native text. No task content was changed.
 
 ## Earlier-stage integration
 
@@ -45,9 +46,11 @@ The only approved Stage 3 controller change is the rail boundary: Stage 4 become
 
 ## Verification summary
 
-- 148/148 stable records parsed with no missing analysis field.
-- 148/148 exact browser targets; zero adjacent/approximate fallbacks.
-- 37 bank rows at completion: A 12, B 12, C 13.
+- 235/235 stable records parsed with no missing analysis field: manual 22, minutes 44, Ms Ip email 22, WhatsApp 28, resident interview 53, news/survey 34 and O’Conner email 32.
+- 235/235 exact browser targets; zero adjacent/approximate fallbacks.
+- 39 bank rows at completion: A 13, B 13, C 13.
+- 35/35 Type 6 ranges retain the persistent red strike and remain non-bankable.
+- V3 source SHA-256: `3b3e06c4e54cb52b49427e21216898c687501c9d1fa0821eaeb5e9cdd145b44f`.
 - Rewind, persistence, free access, search, bookmark, help, spotlight, revisions and final lock verified.
 - Exact-target indexing completed in 7 ms in the final Chromium test run; cached canonical source models avoid repeated full-document scans.
 - Normal motion: one flight clone maximum and zero leaks; reduced motion: no clone with the same semantic bank result.
@@ -55,7 +58,7 @@ The only approved Stage 3 controller change is the rail boundary: Stage 4 become
 
 ## Matching ambiguities
 
-No ambiguity remains unresolved. Bracketed subjects, ellipses, smart punctuation and split header/table cells are canonicalised only for matching; the learner still sees the exact authoritative excerpt. Three non-text units use explicit visual selectors. The staff-manual title uses its exact sibling heading selector. `[Recording ends]` retains its literal bracketed target. The publication acknowledgement was restored to the native page rather than approximated against adjacent final-page text.
+No ambiguity remains unresolved. Bracketed subjects, ellipses, smart punctuation and split header/table cells are canonicalised only for matching; the learner still sees the exact authoritative excerpt. Six non-text units use explicit visual selectors. The staff-manual title uses its exact sibling heading selector. `[Recording ends]` retains its literal bracketed target. The survey heading and publication acknowledgement were restored to the native page rather than approximated against adjacent text.
 
 ## Screenshot catalogue
 

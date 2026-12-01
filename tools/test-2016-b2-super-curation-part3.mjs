@@ -164,7 +164,7 @@ assert.match(runtime, /107 sentence decisions/);
 assert.match(html, /super-curation\.js\?v=20261130-cumulative-v1/);
 assert.match(html, /super-curation-stage2\.js\?v=20261130-cumulative-v1/);
 assert.match(html, /super-curation-stage3-loader\.js\?v=20261130-cumulative-v1/);
-assert.match(html, /super-curation-stage4-loader\.js\?v=20261130-cumulative-v1/);
+assert.match(html, /super-curation-stage4-loader\.js\?v=20261201-v3-source-complete/);
 for (const file of [
   'tools/paper3/2016-b2/audit/recording-provenance.json',
   'tools/paper3/2016-b2/docs/CUE_LEDGER.md',
