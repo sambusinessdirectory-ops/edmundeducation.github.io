@@ -4,6 +4,7 @@ import argparse
 from collections import Counter
 import os
 from pathlib import Path
+import shutil
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("site", type=Path)
@@ -29,6 +30,10 @@ for editorial_input in (
     args.site / "content" / "idiom-super-curation-item-review-ledger-001-108.csv",
 ):
     editorial_input.unlink(missing_ok=True)
+# Browser screenshots are retained in the repository as Paper 3 QA evidence,
+# but they are not student-facing runtime assets. Keep them out of the Pages
+# artifact so audit evidence cannot consume the public-site upload budget.
+shutil.rmtree(args.site / "docs" / "paper3" / "2020-b2-stage4-screenshots", ignore_errors=True)
 directories = Counter()
 largest_files = []
 files = 0
