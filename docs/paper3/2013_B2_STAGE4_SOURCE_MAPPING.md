@@ -1,12 +1,13 @@
 # 2013 B2 Super Curation — Stage 4 Source Mapping
 
-- Release: `2013-b2-stage4-v4-task-route-reordered`
-- Sequence version: **4**
+- Release: `2013-b2-stage4-v4.1-podcast-boundary`
+- Sequence version: **5**
 - Authored source: `2013_B2_Paper3_Complete_Clause_by_Clause_Fact_Line_Analysis_V4.0_SOURCE_REBUILT_2026-11-29.md`
 - Authored source SHA-256: `7d928ea01e6ef825e4cb8f37db084ba9edf1613f72bcbf1118705b4196d0c9d4`
 - Included authored fact-file units: **207 / 207**
+- Navigable teaching positions: **209** (207 authored facts + 2 non-counted Podcast checkpoints)
 - Canonical source route: **doc-2013-mei-interview → doc-2013-historian-blog → doc-2013-queenie-review → doc-2013-editorial-minutes → doc-2013-writers-guidelines → doc-2013-kevin-letter → doc-2013-see-the-world → doc-2013-tourism-forum**
-- Boundary Podcast reviews: **2013-review-podcast-tourism-in-the-past · 2013-review-podcast-effects-of-tourism**
+- Boundary Podcast reviews: **`2013-review-podcast-tourism-in-the-past` after `data-analysis-p11-2013-dse-eng-lang-3-b2-df-2-61-through-2013-dse-eng` · `2013-review-podcast-effects-of-tourism` after `data-analysis-p10-2013-dse-eng-lang-3-b2-df-10-69`**
 - Explicitly excluded sections: Situation, Contents page, Podcast/Track 7 and Track 8, and the boss letter/Casey email already taught in Stages 1–3
 - Data File pages: **5–11**
 - Page-unit counts: **5:24 · 6:17 · 7:21 · 8:35 · 9:43 · 10:38 · 11:29**

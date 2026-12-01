@@ -1,9 +1,9 @@
 (() => {
   'use strict';
   const model = {
-  "schemaVersion": 4,
-  "contentVersion": "2013-b2-stage4-v4-task-route-reordered",
-  "sequenceVersion": 4,
+  "schemaVersion": 5,
+  "contentVersion": "2013-b2-stage4-v4.1-podcast-boundary",
+  "sequenceVersion": 5,
   "analysisSource": {
     "file": "2013_B2_Paper3_Complete_Clause_by_Clause_Fact_Line_Analysis_V4.0_SOURCE_REBUILT_2026-11-29.md",
     "sha256": "7d928ea01e6ef825e4cb8f37db084ba9edf1613f72bcbf1118705b4196d0c9d4",
@@ -8366,12 +8366,12 @@
   "podcastReviews": [
     {
       "id": "2013-review-podcast-tourism-in-the-past",
-      "sourceId": "doc-2013-mei-interview",
+      "sourceId": "doc-2013-historian-blog",
       "noteFieldId": "notes-past",
       "task": "A",
-      "title": "完成 Mei Cheng 訪問後：回看昔日旅遊錄音筆記",
-      "explanation": "Mei Cheng 是 Boss Letter 指定的 Task A 起點。完成整份訪問後，先回看 Stage 3 已完成的昔日旅遊筆記，再進入其餘暫定 Task A 文件。",
-      "afterStepId": "data-analysis-p10-ladies-beautiful-wanted-to-be-like-them"
+      "title": "完成 Task A 兩份資料後：回看昔日旅遊錄音筆記",
+      "explanation": "先完整閱讀 Mei Cheng 訪問及 New Territories Historian blog，再回看 Boss Letter 指定的「Travel Report」昔日旅遊筆記；完成這個 Task A 邊界回看後，才進入 Task B。",
+      "afterStepId": "data-analysis-p11-2013-dse-eng-lang-3-b2-df-2-61-through-2013-dse-eng"
     },
     {
       "id": "2013-review-podcast-effects-of-tourism",
