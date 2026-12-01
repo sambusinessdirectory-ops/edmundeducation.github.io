@@ -42,20 +42,20 @@ const transitionPage=await transitionContext.newPage();
 await transitionPage.goto(`${baseUrl}/paper3/2013-b2/?curation=1&stage=1`,{waitUntil:'networkidle'});
 await transitionPage.waitForFunction(()=>window.__EDMUND_2013_SUPER_CURATION__?.dataSteps?.length===207);
 const baseRailCounts=()=>transitionPage.locator('#curation-stage [data-stage-id] .curation-stage-count').allTextContents();
-assert.deepEqual((await baseRailCounts()).slice(0,4),['0/52','0/14','0/185','0/207']);
+assert.deepEqual((await baseRailCounts()).slice(0,4),['1/52','0/14','0/185','0/207']);
 
 await transitionPage.locator('[data-stage-id="categorization"]').click();
 let transitionState=await transitionPage.evaluate(()=>window.__EDMUND_2013_SUPER_CURATION__.getState());
 assert.equal(transitionState.completed.length,52);
 assert.equal(transitionState.stageComplete,true);
-assert.deepEqual((await baseRailCounts()).slice(0,4),['52/52','0/14','0/185','0/207']);
+assert.deepEqual((await baseRailCounts()).slice(0,4),['52/52','1/14','0/185','0/207']);
 
 await transitionPage.locator('[data-stage-id="podcast"]').click();
 transitionState=await transitionPage.evaluate(()=>window.__EDMUND_2013_SUPER_CURATION__.getState());
 assert.equal(transitionState.completed.length,52);
 assert.equal(transitionState.categoryCompleted.length,14);
 assert.equal(transitionState.categoryStageComplete,true);
-assert.deepEqual((await baseRailCounts()).slice(0,4),['52/52','14/14','0/185','0/207']);
+assert.deepEqual((await baseRailCounts()).slice(0,4),['52/52','14/14','1/185','0/207']);
 
 await transitionPage.locator('[data-stage-id="data-file"]').click();
 transitionState=await transitionPage.evaluate(()=>window.__EDMUND_2013_SUPER_CURATION__.getState());
@@ -64,7 +64,7 @@ assert.equal(transitionState.podcastStageComplete,true);
 const transitionCueCount=await transitionPage.evaluate(()=>window.EDMUND_2013_B2_PODCAST.cues.length);
 assert.equal(transitionState.heardCueIds.length,transitionCueCount);
 assert.equal(transitionState.generatedCueIds.length,transitionCueCount);
-assert.deepEqual((await baseRailCounts()).slice(0,4),['52/52','14/14','185/185','0/207']);
+assert.deepEqual((await baseRailCounts()).slice(0,4),['52/52','14/14','185/185','1/207']);
 
 await transitionPage.locator('[data-stage-id="writing"]').click();
 await transitionPage.waitForFunction(()=>window.__EDMUND_2013_STAGE5__&&document.body.classList.contains('curation-stage5-active'));

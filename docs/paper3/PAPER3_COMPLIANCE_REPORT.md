@@ -619,3 +619,11 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - Correction: completed evidence IDs remain durable, while the visible bank and its count are filtered to entries whose stable journey boundary is at or before the selected step.
 - Cache release: `super-curation.js?v=20261201c`; data, sequence and saved-state schemas are unchanged.
 - Verification: all 209 journey positions pass forward and reverse with no future evidence-bank entry visible. After completing all 207 facts, rewinding and reloading at Step 1 displays `0 項已收錄` while all 62 saved evidence IDs remain preserved. Stage 1 (52), Stage 2 (14), Stage 3 (185), Stage 4 (207 facts plus two Podcast checkpoints) and Stage 5 (180) suites pass with no browser errors.
+
+
+## 2013 B2 — active-stage position rail
+
+- Defect: the Stage 4 rail displayed the saved completion total (`55/207`) while the learner had navigated back to current Step 1, contradicting the established 2025 active-position rail and the dock’s `1/207` position.
+- Correction: the active Stage 1–4 rail item now displays its current stable position; inactive stages continue to display durable completion totals. The dock continues to show current position and completed count separately.
+- Cache release: `super-curation.js?v=20261201d`; data, sequence and saved progress are unchanged.
+- Verification: all 209 Stage 4 journey positions assert the rail’s exact current position in both directions. At Step 1 after 55 or more saved completions, the rail reads `1/207`, the dock retains the saved completion total, and the evidence bank remains correctly rewound. Stage 1 (52), Stage 2 (14), Stage 3 (185), Stage 4 and Stage 5 (180) browser suites pass.
