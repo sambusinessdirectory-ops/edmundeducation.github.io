@@ -85,7 +85,7 @@ assert.match(controller, /setStage/);
 assert.match(controller, /自由瀏覽本階段/);
 assert.doesNotMatch(controller, /maxUnlocked|option\.disabled\s*=|index\s*<=\s*maxUnlocked/, 'all Stage 2 steps must remain freely selectable');
 assert.match(loader, /super-curation-stage2-data\.js\?v=20261118-part2-v3/);
-assert.match(loader, /super-curation-v2\.js\?v=20261130-stage4-boss-route-v82/);
+assert.match(loader, /super-curation-v2\.js\?v=20261201-cumulative-stage-entry-v1/);
 assert.match(css, /exact task-bearing phrase/);
 assert.match(css, /curation-category-choices/);
 assert.match(css, /curation-subheading-excluded/);

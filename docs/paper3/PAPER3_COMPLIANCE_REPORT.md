@@ -4,7 +4,7 @@ Compliance revision: `paper3-2016-b2-stage4-type45-green-v1`
 
 ## Decision
 
-The 2024 B2 reader implements the complete five-stage Super Curation flow. Stage 4 is now a 329-step, source-continuous walkthrough with all 301 authored analysis units. Its document route is Task A first (handbook → radio → SMS → staff minutes), then Task B (Shane email → booking calendar → biography), then Task C (Sydney Times → yacht brochure), followed by the administrative ending. Each opened source remains uninterrupted in original semantic order. Three cumulative Podcast reviews occur at the approved boundaries, five document-classification changes are revealed progressively, and all three detours point only to already-read sources with exact returns. The curated bank contains 65 directly usable entries; 42 raw sentences marked provisional, obsolete, rejected or not-for-writing by the authored analysis are excluded. Stage 5 contains 127 stable reference-model curation steps across Tasks A–C: 26 mandatory content points, 27 structured model units and 48 exact source-reference routes. All five stages are freely accessible.
+The 2024 B2 reader implements the complete five-stage Super Curation flow. Direct entry now follows cumulative teaching projection: Stage 2 immediately displays the complete Stage 1 result; Stage 3 displays Stages 1–2; Stage 4 displays Stages 1–3; and Stage 5 displays Stages 1–4. This is display-only projection: saved earlier-stage cursors, completed IDs, evidence arrays and completion flags remain unchanged, including after reload. Stage 4 is a 329-step, source-continuous walkthrough with all 301 authored analysis units. Its document route is Task A first (handbook → radio → SMS → staff minutes), then Task B (Shane email → booking calendar → biography), then Task C (Sydney Times → yacht brochure), followed by the administrative ending. Each opened source remains uninterrupted in original semantic order. Three cumulative Podcast reviews occur at the approved boundaries, five document-classification changes are revealed progressively, and all three detours point only to already-read sources with exact returns. The curated bank contains 65 directly usable entries; 42 raw sentences marked provisional, obsolete, rejected or not-for-writing by the authored analysis are excluded. Stage 5 contains 127 stable reference-model curation steps across Tasks A–C: 26 mandatory content points, 27 structured model units and 48 exact source-reference routes. All five stages are freely accessible.
 
 Stage 5 displays each complete Task A–C reference essay from its task overview; the current walkthrough location is outlined without hiding any other sentence or paragraph. Each model unit has only three student-facing Traditional Chinese fields: 寫作功能、形式與語意、可遷移句型. The former precision/limitation row, authority banner, internal source filename and redundant per-sentence verified-source count are absent from the interface. Each explicit source step strikes the matching evidence-bank line in red, opens a bounded original Data File or podcast preview, marks the exact original source in navy, and returns to the same full-essay position. Pale purple is reserved for sentence structure. It contains no planning notes, independent-draft box, word count, checklist, reveal gate, comparison box, transfer control or submission workflow.
 
@@ -40,7 +40,7 @@ Stage 4 source-colour semantics now match the inspected reference: Type 4 contex
 | `P3-2024-P1-DATA` | `paper3/2024-b2/super-curation-stage1-data.js` | Preserved 40 stable Boss-letter steps and six routes |
 | `P3-2024-P2-DATA` | `paper3/2024-b2/super-curation-stage2-data.js` | Preserved 17 authored source/topic walkthroughs |
 | `P3-2024-P3-DATA` | `paper3/2024-b2/super-curation-stage3-data.js` | Preserved 153-step recording/transcript walkthrough |
-| `P3-2024-P3-CONTROLLER` | `paper3/2024-b2/super-curation.js` | Additive schema 6, v2/v3→v4 stable-ID migration, invalid-bank cleanup, separate reading-line/sentence-task labels, progressive revision projection, all five free stages and exact bounded source returns |
+| `P3-2024-P3-CONTROLLER` | `paper3/2024-b2/super-curation.js` | Additive schema 6, v2/v3→v4 stable-ID migration, invalid-bank cleanup, separate reading-line/sentence-task labels, cumulative prior-stage projection without fabricated completion, all five free stages and exact bounded source returns |
 | `P3-2024-P3-STYLES` | `paper3/2024-b2/super-curation.css` | Preserved Stage 4 colour semantics plus pale-purple structure analysis, red bank-use ink, navy exact-source ink and bounded responsive previews |
 | `P3-2024-P3-PROVENANCE` | `paper3/2024-b2/recording-provenance.json` | Clean-source MP4 chain of custody, cut alignment, hashes, duration and transcript authority |
 | `P3-2024-P3-AUDIO` | `paper3/2024-b2/part-b-meeting.m4a` | Authentic 495.879-second AAC meeting cut used by the verified Stage 3 cue timeline |
@@ -50,7 +50,7 @@ Stage 4 source-colour semantics now match the inspected reference: Type 4 contex
 | `P3-2024-P4-BROWSER-TEST` | `tools/test-2024-b2-super-curation-part4-browser.cjs` | Wide-desktop A→B→C runtime continuity, Podcast review targets, v3→v4 state migration and bank cleanup, matching, stamps, screenshots and performance |
 | `P3-2024-P5-DATA` | `paper3/2024-b2/super-curation-stage5-data.js` | Three verified task briefs, 26-point structured ledger, 27 model units, 127 prompts, three-field TC guidance and 48 source routes; no student-facing authority label |
 | `P3-2024-P5-STATIC-TEST` | `tools/test-2024-b2-super-curation-part5.mjs` | Task, prompt, evidence, model, Traditional Chinese guide, removed-interface and no-2025-content audit |
-| `P3-2024-P5-BROWSER-TEST` | `tools/test-2024-b2-super-curation-part5-browser.cjs` | Complete-essay visibility, full forward/reverse navigation, Data File/podcast previews, bank/source ink, Stage 1–4 annotation/state preservation, accessibility and completion regression |
+| `P3-2024-P5-BROWSER-TEST` | `tools/test-2024-b2-super-curation-part5-browser.cjs` | Fresh-state Stage 2→5 cumulative projection, unchanged prior-stage saved state, reload persistence, complete-essay visibility, full forward/reverse navigation, Data File/podcast previews, bank/source ink, accessibility and completion regression |
 
 Detailed evidence:
 
@@ -64,9 +64,10 @@ Detailed evidence:
 - Stage 1 static and Chromium regressions: pass.
 - Stage 2 static and Chromium regressions: pass, including free navigation and absence of the invented classification quiz.
 - Stage 3 static regression: 23/23 pass; full Chromium regression passes.
+- Fresh-state cumulative projection regression: pass — direct Stage 2 shows all Stage 1 marks/routes; direct Stage 3 adds all Stage 2 stamps/exclusions; direct Stage 4 adds all Stage 3 generated notes, B2 field stamps and transcript analysis; direct Stage 5 adds all Stage 4 marks, final source stamps and accepted evidence. The full earlier-stage state snapshot remains byte-for-byte equivalent before and after these visits and after reload.
 - Stage 4 static authority/inventory/ledger/controller regression: pass.
 - Stage 4 source-continuity audit: pass — the exact run order is handbook → radio → SMS → staff minutes → Shane email → booking calendar → biography → Sydney Times → yacht brochure → ending notices. Each source appears in one uninterrupted run and all semantic positions remain ascending.
-- Stage 4 Podcast boundary audit: pass — Review Board follows the complete four-source A line, Compensation follows the complete three-source B line, and Adventure Fishing Tour follows the complete Sydney Times C starting source before the remaining C brochure. Reviews target real Stage 3 fields, show only saved/heard material and do not move the audio cursor.
+- Stage 4 Podcast boundary audit: pass — Review Board follows the complete four-source A line, Compensation follows the complete three-source B line, and Adventure Fishing Tour follows the complete Sydney Times C starting source before the remaining C brochure. Reviews target real Stage 3 fields; later-stage direct entry projects the completed Stage 3 teaching result without changing the saved audio cursor, cue arrays or completion state.
 - Stage 4 progressive-classification audit: pass — staff minutes changes A→A+B→A+B+C and Sydney Times changes C→A+C→A+B+C only at their exact first cross-task evidence; Shane email changes B→B+C at its first confirmed C unit.
 - Stage 4 route audit: pass — booking calendar→already-read staff minutes, biography→already-read SMS and Sydney Times→already-read radio each return immediately to their stable trigger. No detour points into an unread source.
 - Stage 4 bank audit: pass — 65 usable entries remain; all 42 conflicts between the former automatic `addToBank` rule and the authored `answerDecision` are removed, including obsolete proposals and evidence-state-only sentences.
@@ -90,7 +91,7 @@ Detailed evidence:
 - Stage 4 persists its stable cursor, completed/visited IDs, reached evidence, evidence bank, bookmarks, source stamps, classification revisions, detour state, revisit return point, filter and terminal completion.
 - Earlier classification choices remain stored separately from Stage 4 read-after revisions.
 - Evidence visibility is projected by the stable source-continuous step order. Reading-line phase is stored independently from each sentence's direct task classification, so Type 4–6 context never inherits a neighbouring fake task. Exact DOM targets are resolved independently in original semantic source order, so rearranged routing cannot create overlapping-mark or quotation-matching errors. Rewinding hides later marks, progressive revisions and bank entries without deleting independently authored text.
-- Stage 5 persists current stable step/task, task cursors, reached units, source origin and scroll position, evidence filter, bookmarks and completion. It projects saved Stage 1 marks, Stage 2 classifications, Stage 3 notes/transcript progress and Stage 4 evidence marks without mutating them. The browser regression snapshots all Stage 1–4 fields, completes Stage 5, reloads, and requires identical restored values. Used bank/source ink is derived from each task's stable cursor, so rewind removes later consumption marks deterministically. Legacy writing keys remain readable only for backward compatibility and are not exposed in Stage 5.
+- Stage 5 persists current stable step/task, task cursors, reached units, source origin and scroll position, evidence filter, bookmarks and completion. It projects the complete Stage 1 marks, Stage 2 classifications, Stage 3 notes/transcript analysis and Stage 4 evidence result without mutating any earlier saved state. The browser regression starts with untouched earlier stages, visits Stages 2–5 directly, reloads, and requires every earlier cursor, completed-ID array, evidence array and completion flag to remain identical. Used bank/source ink is derived from each task's stable cursor, so rewind removes later consumption marks deterministically. Legacy writing keys remain readable only for backward compatibility and are not exposed in Stage 5.
 - Dormant audio metadata, pause and time-update events cannot overwrite saved Stage 3 playback/cue progress while another stage is active.
 - Re-entry never autoplays audio.
 
@@ -99,7 +100,7 @@ Detailed evidence:
 - The 2025 paper supplies interaction/style patterns only. No 2025 answer, source phrase, page, task decision or conclusion is used in the 2024 evidence ledger.
 - Every 2024 source decision shown in the Stage 4 panel comes from the user-authored analysis; the runtime does not replace missing analysis with guesses.
 - Visual evidence targets the relevant source context instead of inventing textual percentages or unseen detail.
-- Stage 4 completion opens Stage 5, while every stage remains directly accessible. Stage 5 consumes only reached accepted evidence in its bank; rejected Type 6 material remains excluded.
+- Stage 4 completion opens Stage 5, while every stage remains directly accessible. Stage 5 projects the complete accepted Stage 4 evidence bank on direct entry; rejected Type 6 material remains excluded, and this projection does not write Stage 4 reached/bank state.
 - Stage 5 presents the complete 2024 paper-specific reference essays without the removed authority banner or internal source filename.
 
 ## 2020 B2 Super Curation — permanent Stage 3 review link
@@ -240,6 +241,7 @@ Not implemented: automatic marking, automatic essay generation, model-to-draft i
 - Status: verified for production release at `/paper3/2014-b2/`.
 - Scope: 47 Stage 1 instruction steps, 20 Stage 2 classification steps, 21 synchronized Podcast cues, 175 Stage 4 steps (168 reviewed native source units plus seven explicit routes) backed by all 174 mapped Fact Line evidence records, and 237 Stage 5 writing steps.
 - Navigation: all stages and steps are freely browsable; completion state never blocks reading.
+- Cumulative entry: direct Stage 2, 3, 4 and 5 selection materialises every preceding stable step without requiring intermediate Next clicks. The numeric rail persists the authentic 2014 totals as `47/47`, `20/20`, `21/21` and `175/175`; Stage 3 note projection and the complete Stage 4 evidence boundary survive reload.
 - Source fidelity: all teaching content is derived from the authentic 2014 paper, recording and supplied 2014 analysis. The complete 183-page / 14,403-line Golden Manual v8.2 was read; V8-SRC-01/02/03 were reapplied to an independently reviewed atomic inventory. The learner journey follows Kerry's Boss Letter directions: Task A starts with Pet Club notes, Task B with *Inside the Virtual Jungle*, and Task C with Squeers's letter. Printed/grammatical order is preserved inside each selected source. The 2025 implementation is used only for interaction architecture and visual/teaching conventions.
 - Stage 4 separation: all 168 native learner units are unique and classified; 164 exact native-DOM ranges plus four scan-only units cover the complete reviewed inventory. Seven explicit route steps produce a 175-step journey. The retained 174-record evidence layer preserves 79 bank facts and all Stage 5 source links. Schema 7 migrates schema-6 positions and bookmarks without falsely completing newly introduced routes.
 - UI cleanup: internal step IDs and generated source-order/writer/reader/date metadata are absent from the learner interface and help dialog.
@@ -257,14 +259,14 @@ Not implemented: automatic marking, automatic essay generation, model-to-draft i
 | `P3-2014-P3-DATA` | Twenty-one cues with line-by-line Traditional Chinese translation and reversible seeking |
 | `P3-2014-P3-STYLES` | Synchronized player, transcript and note-sheet presentation |
 | `P3-2014-P4-LOADER` | Ordered one-time asset loading and safe fallback |
-| `P3-2014-P4-CONTROLLER` | Free five-stage navigation, 175-step Boss-directed progression, schema-7 migration, reversible evidence routes and writing workflow |
+| `P3-2014-P4-CONTROLLER` | Free five-stage navigation, cumulative prerequisite projection, numeric rail counts, 175-step Boss-directed progression, schema-7 migration, reversible evidence routes and writing workflow |
 | `P3-2014-BASE-STYLES` | Shared dock, bookmark, focus, motion and responsive contracts |
 | `P3-2014-P4-DATA` | Eleven native sources, 168 reviewed learner units, seven explicit routes, 174 mapped evidence records and 79 bank-eligible facts |
 | `P3-2014-P4-STYLES` | Exact task colours, Type 6-only red strikes and responsive evidence layout |
 | `P3-2014-P4-BROWSER-TEST` | Full 175-step Chromium journey, Boss A/B/C starts, 164 exact DOM marks, schema-6 migration, route pairs, reload and responsive checks |
 | `P3-2014-P5-DATA` | Twelve writing actions, 49 model units, 88 source visits and 88 paired returns |
 | `P3-2014-P5-STYLES` | Exact 2025 rail geometry, full essay visibility, 16px analysis and pale source-use strikes |
-| `P3-2014-P5-BROWSER-TEST` | Full Stage 5 Chromium journey, persistence, transfer, storage failure and responsive checks |
+| `P3-2014-P5-BROWSER-TEST` | Direct Stage 1→5 cumulative entry and reload, plus the full Stage 5 Chromium journey, persistence, transfer, storage failure and responsive checks |
 
 The complete source mapping, audit totals, screenshots and regression record are retained under `docs/paper3/2014_*`, `docs/paper3/2014-b2-*` and `outputs/2014-b2-part3` through `outputs/2014-b2-part5`.
 
@@ -460,10 +462,10 @@ The persistent annotation layer gives all 35 Type 4 contextual records a pale-gr
 
 ## 2013 B2 Super Curation — Stage 4
 
-- Release: `2013-b2-stage4-v4-task-route-reordered`
+- Release: `2013-b2-stage4-v4.1-podcast-boundary`
 - Scope: the same complete 207 clause/visual units bounded by Data File pages 5–11, reordered by the task/source routes already taught in Stages 1–3
 - Teaching order: Mei Cheng (25), historian webpage (29), Queenie review (21), editorial minutes (24), writers' guidelines (17), Kevin Hui letter (13), *See the World* (35), tourism forum (43)
-- Podcast review boundaries: two unnumbered cards retrieve the saved **Past and Present** and **Effects of Tourism** notes without altering the 207 denominator
+- Podcast review boundaries: two standalone checkpoints retrieve the saved **Past and Present** and **Effects of Tourism** notes without altering the 207 denominator; the Task A checkpoint follows both Mei Cheng and the New Territories Historian, immediately before Task B
 - Evidence bank: 62 stable entries in an independent right-side panel
 - Source routes: 6 authored reference comparisons, each now pointing to evidence already taught earlier in the reordered sequence
 - Stage 5 handoff: fresh entry and the exact legacy synthetic 52-step prefix both resolve to Stage 4 **1/207**; genuine later progress is preserved
@@ -472,22 +474,22 @@ The persistent annotation layer gives all 35 Type 4 contextual records a pale-gr
 
 | Evidence ID | Verified scope |
 |---|---|
-| `P3-2013-P4-INDEX` | Cache bundle `20261201a`, exact source spans and free access to the reordered Stage 4/Stage 5 handoff |
-| `P3-2013-P4-CORE-DATA` | Schema 9 state, preserved Stage 1–3 records, stable aliases and explicit sequence versioning |
-| `P3-2013-P4-FACT-LINE-DATA` | All 207 V4 units, exact provenance, task-route display order, two Podcast review boundaries, 62 bank entries and six backward routes |
-| `P3-2013-P4-CONTROLLER` | Stable-ID reorder, prior-stage preservation, Podcast-note review cards, exact legacy 52-prefix migration and independent evidence bank |
+| `P3-2013-P4-INDEX` | Cache bundle `20261201b`, exact source spans and free access to the reordered Stage 4/Stage 5 handoff |
+| `P3-2013-P4-CORE-DATA` | Schema 10 state, preserved Stage 1–3 records, stable aliases and explicit sequence versioning |
+| `P3-2013-P4-FACT-LINE-DATA` | All 207 V4 units, exact provenance, task-route display order, two standalone Podcast checkpoints, 62 bank entries and six backward routes |
+| `P3-2013-P4-CONTROLLER` | Stable-ID 209-position journey, prior-stage preservation, separate Podcast-checkpoint state, exact legacy 52-prefix migration and independent evidence bank |
 | `P3-2013-P4-STYLES` | Wide dock/source/bank grammar plus accessible, reduced-motion Podcast boundary review cards |
 
-Stage 4 renders the authored excerpt or visual observation exactly once in its labelled analysis card. The generic pull-quote remains available in Stages 1–3 but is hidden throughout Stage 4; the 207-step browser journey asserts both conditions on every step and after cross-stage re-entry.
+Stage 4 renders the authored excerpt or visual observation exactly once in its labelled analysis card. The generic pull-quote remains available in Stages 1–3 but is hidden throughout Stage 4; the 209-position browser journey (207 facts plus two non-counted Podcast checkpoints) asserts both conditions on every applicable position and after cross-stage re-entry.
 
 ### Requirement evidence
 
 | Requirement | Stage 4 implementation evidence | Verification |
 |---|---|---|
 | V7-SRC-01 / V8-SRC-03 | Generated ledger retains every authored field and original label, source Markdown SHA/line, per-block SHA and exact reconstructed phrase | 207/207 field-completeness assertions, exact page counts, zero unparsed block content and zero missing targets |
-| V7-NAV-01 | Stable-ID Previous/Next, picker, bookmarks, deep links and right-bank return | Complete 207-step forward and reverse passes, future-ink audit and direct-ID check |
+| V7-NAV-01 | Stable-ID Previous/Next, picker, bookmarks, deep links and right-bank return | Complete 209-position forward and reverse passes, exact historian → Podcast → Task B boundary, future-ink audit and direct-ID check |
 | V7-ROUTE-01 | Six reference decisions visibly compare with their controlling source, which is earlier in the teaching order | Destination selectors, destination-index ordering and route rendering checks |
-| V7-STATE-01 | Schema 9 stores current/completed/reached/bank/filter/bookmark/spotlight/completion fields, maps earlier IDs through aliases and migrates only the exact synthetic 52-step signature | Beginning, middle and final reload, stable-ID migration, fresh Stage 5 `1/207`, legacy `52/207`→`1/207` and genuine-progress preservation checks |
+| V7-STATE-01 | Schema 10 stores current/completed/reached/bank/filter/bookmark/spotlight/completion fields plus separate Podcast-checkpoint completion, maps earlier IDs through aliases and migrates only the exact synthetic 52-step signature | Beginning, Podcast-checkpoint, middle and final reload, stable-ID migration, fresh Stage 5 `1/207`, legacy `52/207`→`1/207` and genuine-progress preservation checks |
 | V7-NOTE-02 / V7-STATE-02 | Stage 4 reprojects only reached Stage 3 generated notes on the authentic page-3 sheet and leaves learner-authored notes under native reader persistence | Stage 3 seek → Stage 4 handoff → full reload snapshot; generated and learner note counts/text remain identical |
 | V7-A11Y-01 | Semantic buttons, labels, focus targets, keyboard arrows and live save status | Production DOM/browser inspection |
 | V7-RESP-01 | Wide fixed teaching dock plus standalone right `三項寫作證據庫`; Stage 3 audio chrome removed outside Podcast | 1800 × 1100 geometry/screenshots and hidden-player assertions |
@@ -550,12 +552,12 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 
 ## 2013 B2 — cumulative direct-stage entry
 
-- Release: `2013-b2-stage4-v4-task-route-reordered`
+- Release: `2013-b2-stage4-v4.1-podcast-boundary`
 - Entry policy: selecting Stage 2 records Stage 1 as `52/52`; selecting Stage 3 records Stage 2 as `14/14`; selecting Stage 4 records Stage 3 as `185/185`; selecting Stage 5 acknowledges only the reordered first Stage 4 record, so Stage 4 reads `1/207`.
 - Preservation: every genuine stable completion, classification, learner note, generated Podcast note, reached evidence and banked evidence record is retained. No user is required to click through prerequisite stages.
 - Legacy correction: the exact auto-generated old 52-step prefix is recognised by stable IDs and migrated to the reordered first step. Any nonmatching or later learner progress is preserved rather than truncated.
-- Projection: Stage 4 receives all 28 heard/generated cue records and the complete 185-step Podcast ledger. The two task-route Podcast review cards expose saved notes at their relevant boundaries without increasing the denominator.
+- Projection: Stage 4 receives all 28 heard/generated cue records and the complete 185-step Podcast ledger. The two task-route Podcast reviews are standalone journey checkpoints after their complete source runs; they expose saved notes without increasing the denominator.
 - Rail: completed prerequisites retain green checks and numeric counts (`52/52`, `14/14`, `185/185`); a fresh Stage 5 handoff shows Stage 4 `1/207`.
 - Saved re-entry: the cumulative state uses the existing stable-ID wrapper and durable IndexedDB fallback. Reloading Stage 5 and opening a new tab restore the corrected state without destructive replay.
-- Cache release: the Stage 4 shared assets and Stage 5 controller load under `20261201a`.
-- Verification: the local rail was clicked Stage 1→2→3→4→5 with no intermediate Next actions; Stage 5 showed `1/207`. A seeded exact legacy `52/207` wrapper migrated to `1/207`; genuine Stage 4 progress, source inventory and Podcast notes survived reload and a new tab. Stage 1, Stage 2, Stage 3, Stage 3 behavior, Stage 4 and Stage 5 suites passed with no browser errors.
+- Cache release: the Stage 4 shared assets load under `20261201b`; the Stage 5 controller remains unchanged under its existing cache key.
+- Verification: the local rail was clicked Stage 1→2→3→4→5 with no intermediate Next actions; Stage 5 showed `1/207`. A seeded exact legacy `52/207` wrapper migrated to `1/207`; genuine Stage 4 progress, source inventory and Podcast notes survived reload and a new tab. The Stage 4 suite traversed all 209 journey positions in both directions and asserted historian final fact → Task A Podcast checkpoint → Task B first fact. Stage 1, Stage 2, Stage 3, Stage 4 and Stage 5 suites passed with no browser errors.

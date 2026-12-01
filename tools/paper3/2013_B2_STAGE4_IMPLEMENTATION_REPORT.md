@@ -4,7 +4,7 @@
 
 Stage 4 contains **207 stable clause-level steps** derived directly from the user-authored V4 source. The denominator and every stable step ID remain unchanged, but the teaching order now follows the routes established by the 2013 task instructions, Stage 2 categorisation and Stage 3 Podcast work instead of the Data File's printed page order.
 
-Release: `2013-b2-stage4-v4-task-route-reordered` · state schema: `9` · Stage 4 data schema: `4` · sequence version: `4` · browser cache bundle: `20261201a`.
+Release: `2013-b2-stage4-v4.1-podcast-boundary` · state schema: `10` · Stage 4 data schema: `5` · sequence version: `5` · browser cache bundle: `20261201b`.
 
 On a fresh jump to Stage 5, Stage 4 now starts at **1/207**. The former synthetic **52/207** handoff is removed. Genuine learner progress beyond step 1 is preserved, while the exact legacy auto-generated 52-step signature is migrated safely back to the new first step.
 
@@ -22,10 +22,10 @@ On a fresh jump to Stage 5, Stage 4 now starts at **1/207**. The former syntheti
 | 165–207 | Wildrovers forum | 9 | 43 |
 | **Total** | **8 source documents** | **5–11** | **207** |
 
-Two unnumbered Podcast review cards appear at task-route boundaries without changing the 207-step denominator:
+Two standalone Podcast checkpoints appear at task-route boundaries without changing the 207-step denominator. The complete journey therefore has 209 navigable positions: 207 authored fact lines plus two non-counted Podcast checkpoints.
 
-- after Mei Cheng: **Hong Kong Tourism: Past and Present** notes;
-- after Kevin Hui: **Effects of Tourism** notes.
+- after both Task A sources—Mei Cheng and the New Territories Historian—and before Task B: **Hong Kong Tourism: Past and Present** notes;
+- after Kevin Hui and before the next Task C source: **Effects of Tourism** notes.
 
 The authoritative V4 source has SHA-256 `7d928ea01e6ef825e4cb8f37db084ba9edf1613f72bcbf1118705b4196d0c9d4`. The parser remains bounded from `# Data File page 5` through page 11 and stops before `# Track 7`. It proves 207/207 complete authored units, zero unparsed nonblank content and 207 per-block hashes. The generated mapping records both authored order and displayed teaching order for every stable ID.
 
@@ -42,14 +42,14 @@ The Stage 4 fact-line parser still excludes the Situation, Contents page, Podcas
 - Bank entries appear only after their corresponding usable source step is reached.
 - A/B/C filters and entry-to-source return navigation are saved.
 - Six source-reference comparisons now point only to earlier taught evidence; none reveals a future answer.
-- The two Podcast boundary reviews expose the saved learner/generated notes relevant to the next source route.
+- Each Podcast boundary review is its own Previous/Next checkpoint, exposing the saved learner/generated notes only after the complete task source run.
 - Spotlight on and off both work.
 - Prior Stage 1–3 annotations and Podcast notes remain preserved.
 - Backward navigation removes future Stage 4 ink without erasing completed/banked progress.
 
 ## Saved state and migration
 
-Schema 9 restores Stage 1–3 state unchanged and continues to migrate earlier Stage 4 IDs through explicit `legacyIds` aliases. Current/completed/reached/bank/bookmark records resolve by stable ID before array position.
+Schema 10 restores Stage 1–3 state unchanged and continues to migrate earlier Stage 4 IDs through explicit `legacyIds` aliases. Current/completed/reached/bank/bookmark records resolve by stable ID before array position; Podcast checkpoint completion is stored separately so the fact denominator remains 207.
 
 Stage 5 entry has three explicit cases:
 
@@ -64,8 +64,8 @@ The 1800 × 1100 Playwright journeys passed:
 1. Exactly 207 unique stable IDs and 207 complete authored field sets.
 2. Task-route source runs exactly 25/29/21/24/17/13/35/43.
 3. Exactly 62 bank entries and six legal backward source routes.
-4. Two correctly placed, non-counted Podcast review cards with saved notes.
-5. All 207 steps pass forward and reverse navigation with no future annotations.
+4. Two correctly placed standalone, non-counted Podcast checkpoints with saved notes.
+5. All 209 journey positions (207 facts + two checkpoints) pass forward and reverse navigation with no future annotations.
 6. Beginning, middle and final reloads restore the stable current step.
 7. Final step marks Stage 4 complete at 207/207.
 8. Spotlight on and off both pass.
@@ -73,7 +73,8 @@ The 1800 × 1100 Playwright journeys passed:
 10. Fresh Stage 5 entry shows Stage 4 at 1/207.
 11. The exact legacy 52/207 auto-fill state migrates to 1/207.
 12. Genuine Stage 4 progress survives Stage 5 reload and a new tab.
-13. JavaScript syntax checks and source-mapping validation pass.
+13. The exact Task A boundary is asserted as historian final fact → Podcast checkpoint → Task B first fact, including checkpoint reload.
+14. JavaScript syntax checks and source-mapping validation pass.
 
 Screenshots:
 

@@ -91,7 +91,31 @@ const jump=async(page,query)=>{await page.locator('#curation-step-jump').click()
     assert.deepEqual(restoredProgress,priorProgress,'Stage 5 navigation/reload must preserve every saved Stage 1–4 progress field');
 
     const navContext=await browser.newContext({viewport:{width:1728,height:1117},reducedMotion:'reduce'}),nav=await navContext.newPage(),navErrors=[];
-    nav.on('pageerror',error=>navErrors.push(error.message));await nav.route('https://**/*',route=>route.abort());await nav.goto(url,{waitUntil:'domcontentloaded'});await nav.locator('#curation-dock').waitFor({state:'visible'});await nav.locator('[data-stage-id="writing"]').click();assert.match(await nav.locator('#curation-step-count').innerText(),/^1 \/ 127$/,'Stage 5 must open directly from a fresh session');
+    nav.on('pageerror',error=>navErrors.push(error.message));await nav.route('https://**/*',route=>route.abort());await nav.goto(url,{waitUntil:'domcontentloaded'});await nav.locator('#curation-dock').waitFor({state:'visible'});
+    const priorKeys=['currentStepId','completedIds','stageComplete','categoryCurrentId','categoryCompletedIds','categorySelections','categoryStageComplete','podcastCurrentId','podcastCompletedIds','podcastHeard','podcastGenerated','podcastPlaybackTime','podcastStageComplete','dataCurrentId','dataCompletedIds','dataReachedEvidenceIds','dataEvidenceBankIds','dataStageComplete'];
+    const freshProgress=await nav.evaluate(keys=>{const state=JSON.parse(localStorage.getItem('edmund-paper3-2024-b2-curation')).state;return Object.fromEntries(keys.map(key=>[key,state[key]]));},priorKeys);
+    await nav.locator('[data-stage-id="categorize"]').click();
+    assert.equal(await nav.locator('.curation-mark.is-revealed').count(),await nav.locator('.curation-mark').count(),'direct Stage 2 must inherit every Stage 1 mark');
+    assert.ok(await nav.locator('.curation-source-stamps').count()>0,'direct Stage 2 must inherit the complete Stage 1 source route');
+    await nav.locator('[data-stage-id="podcast"]').click();
+    const expectedStage2=await nav.evaluate(()=>{const docs=window.EDMUND_2024_B2_SUPER_CURATION_PART2.documents;return {stamps:docs.filter(doc=>!(doc.requiresDecision?doc.possibleRevisedExcluded:doc.initiallyExcluded)&&(doc.requiresDecision?doc.possibleRevisedTasks:doc.initialTasks).length).length,excluded:docs.filter(doc=>doc.requiresDecision?doc.possibleRevisedExcluded:doc.initiallyExcluded).length};});
+    assert.equal(await nav.locator('.curation-category-stamps').count(),expectedStage2.stamps,'direct Stage 3 must inherit every applicable Stage 2 stamp');
+    assert.equal(await nav.locator('.curation-category-excluded').count(),expectedStage2.excluded,'direct Stage 3 must inherit every Stage 2 exclusion');
+    await nav.locator('[data-stage-id="data"]').click();
+    const expectedPodcast=await nav.evaluate(()=>({generated:window.EDMUND_2024_B2_SUPER_CURATION_PART3.cues.filter(cue=>cue.answer).length,transcript:document.querySelectorAll('.curation-transcript-sentence').length}));
+    assert.equal(await nav.locator('.curation-generated-row').count(),expectedPodcast.generated,'direct Stage 4 must inherit every generated Stage 3 note');
+    assert.equal(await nav.locator('.curation-podcast-field-stamp').count(),3,'direct Stage 4 must inherit all three B2 podcast field stamps');
+    assert.equal(await nav.locator('.curation-transcript-sentence.is-revealed').count(),expectedPodcast.transcript,'direct Stage 4 must inherit the complete Stage 3 transcript analysis');
+    await nav.locator('[data-stage-id="writing"]').click();
+    assert.match(await nav.locator('#curation-step-count').innerText(),/^1 \/ 127$/,'Stage 5 must open directly from a fresh session');
+    assert.equal(await nav.locator('.curation-data-mark.is-revealed').count(),await nav.locator('.curation-data-mark').count(),'direct Stage 5 must inherit every Stage 4 data mark');
+    assert.ok(await nav.locator('.curation-data-source-stamps').count()>0,'direct Stage 5 must inherit final Stage 4 source stamps');
+    assert.ok(await nav.locator('.curation-bank-entry').count()>0,'direct Stage 5 must inherit the completed prior-stage evidence bank');
+    const projectedProgress=await nav.evaluate(keys=>{const state=JSON.parse(localStorage.getItem('edmund-paper3-2024-b2-curation')).state;return Object.fromEntries(keys.map(key=>[key,state[key]]));},priorKeys);
+    assert.deepEqual(projectedProgress,freshProgress,'direct later-stage entry must project prior work without fabricating completion or saved clicks');
+    await nav.reload({waitUntil:'domcontentloaded'});await nav.locator('#curation-dock').waitFor({state:'visible'});
+    assert.match(await nav.locator('#curation-step-count').innerText(),/^1 \/ 127$/,'direct Stage 5 projection must survive reload');
+    assert.equal(await nav.locator('.curation-data-mark.is-revealed').count(),await nav.locator('.curation-data-mark').count(),'reloaded Stage 5 must retain every projected Stage 4 mark');
     for(let expected=2;expected<=127;expected++){await nav.locator('#curation-next').click();assert.match(await nav.locator('#curation-step-count').innerText(),new RegExp(`^${expected} \\/ 127$`),`forward step ${expected}`);}
     for(let expected=126;expected>=1;expected--){await nav.locator('#curation-prev').click();assert.match(await nav.locator('#curation-step-count').innerText(),new RegExp(`^${expected} \\/ 127$`),`reverse step ${expected}`);}
     assert.equal(navErrors.length,0,navErrors.join('\n'));await navContext.close();

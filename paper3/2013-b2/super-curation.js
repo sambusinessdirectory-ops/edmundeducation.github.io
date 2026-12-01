@@ -58,7 +58,37 @@
   const dataIdMigrations = new Map(dataSteps.flatMap(item => (item.legacyIds || []).map(id => [id, item.id])));
   const migrateDataId = id => dataIds.has(id) ? id : dataIdMigrations.get(id);
   const podcastReviewsByStepId = new Map((dataFileModel.podcastReviews || []).map(review => [review.afterStepId, review]));
-  for (const item of dataSteps) item.boundaryPodcastReview = podcastReviewsByStepId.get(item.id) || null;
+  // Podcast reviews are real, navigable checkpoints between complete source
+  // runs. They do not count as fact lines, so the learner-facing denominator
+  // remains the authoritative 207 source units.
+  const dataJourney = [];
+  for (const item of dataSteps) {
+    dataJourney.push(item);
+    const review = podcastReviewsByStepId.get(item.id);
+    if (!review) continue;
+    const field = podcastModel.noteFields[review.noteFieldId];
+    dataJourney.push({
+      id:review.id,
+      kind:'podcast-boundary-review',
+      title:review.title,
+      task:review.task,
+      evidenceType:5,
+      sourcePhrase:field?.label || 'Travel Report Podcast notes',
+      page:3,
+      sourcePage:3,
+      index:item.index,
+      afterFactIndex:item.index,
+      afterStepId:item.id,
+      boundaryPodcastReview:review,
+      bank:false,
+      final:false,
+      help:'先核對已保存的 Stage 3 Podcast 筆記；這一步不會重播錄音、增加答案或提前顯示下一個 Task。'
+    });
+  }
+  dataJourney.forEach((item, journeyIndex) => { item.journeyIndex = journeyIndex; });
+  const dataJourneyById = new Map(dataJourney.map(item => [item.id, item]));
+  const dataReviewIds = new Set(dataJourney.filter(item => item.kind === 'podcast-boundary-review').map(item => item.id));
+  const migrateDataJourneyId = id => dataJourneyById.has(id) ? id : migrateDataId(id);
   // Release 20261130g automatically marked the first 52 page-ordered records
   // when Writing was opened. Retain the exact signature so that artificial
   // progress can be migrated back to the real first Stage 4 step.
@@ -245,6 +275,12 @@
     if (!item.target) missing.push(`${item.id}: ${item.sourcePhrase}`);
     if (item.routeTarget && !item.routeNode) missing.push(`${item.id}: route target ${item.routeTarget}`);
   }
+  for (const item of dataJourney.filter(entry => entry.kind === 'podcast-boundary-review')) {
+    const field = podcastModel.noteFields[item.boundaryPodcastReview.noteFieldId];
+    item.target = $(field?.heading || '');
+    item.focusTarget = item.target;
+    if (!item.target) missing.push(`${item.id}: Podcast note field ${item.boundaryPodcastReview.noteFieldId}`);
+  }
 
   // The 2025 Boss Letter reveals one handwritten task stamp beside each task's
   // opening instruction. Keep the task-to-paragraph mapping in the 2013 data.
@@ -360,9 +396,11 @@
     podcastTranscriptFollow: true,
     podcastTranslationVisible: false,
     podcastStageComplete: false,
-    dataCurrentStepId: dataSteps[0]?.id || '',
+    dataCurrentStepId: dataJourney[0]?.id || '',
+    dataJourneyPosition: 0,
     dataPosition: 0,
     dataCompleted: [],
+    dataReviewCompleted: [],
     reachedEvidenceIds: [],
     evidenceBankIds: [],
     dataBankFilter: 'all',
@@ -420,13 +458,16 @@
     clean.podcastTranscriptFollow = raw.podcastTranscriptFollow !== false;
     clean.podcastTranslationVisible = raw.podcastTranslationVisible === true;
     clean.podcastStageComplete = raw.podcastStageComplete === true && podcastSteps.every(item => clean.podcastCompleted.includes(item.id));
-    const requestedDataId = migrateDataId(raw.dataCurrentStepId);
-    const restoredDataId = dataIds.has(requestedDataId)
+    const requestedDataId = migrateDataJourneyId(raw.dataCurrentStepId);
+    const fallbackDataStep = dataSteps[Math.min(Math.max(Number(raw.dataPosition) || 0, 0), Math.max(0, dataSteps.length - 1))];
+    const restoredDataId = dataJourneyById.has(requestedDataId)
       ? requestedDataId
-      : dataSteps[Math.min(Math.max(Number(raw.dataPosition) || 0, 0), Math.max(0, dataSteps.length - 1))]?.id;
-    clean.dataCurrentStepId = restoredDataId || dataSteps[0]?.id || '';
-    clean.dataPosition = dataStepsById.get(clean.dataCurrentStepId)?.index || 0;
+      : fallbackDataStep?.id;
+    clean.dataCurrentStepId = restoredDataId || dataJourney[0]?.id || '';
+    clean.dataJourneyPosition = dataJourneyById.get(clean.dataCurrentStepId)?.journeyIndex || 0;
+    clean.dataPosition = dataJourneyById.get(clean.dataCurrentStepId)?.index || 0;
     clean.dataCompleted = [...new Set((Array.isArray(raw.dataCompleted) ? raw.dataCompleted : []).map(migrateDataId).filter(id => dataIds.has(id)))];
+    clean.dataReviewCompleted = [...new Set((Array.isArray(raw.dataReviewCompleted) ? raw.dataReviewCompleted : []).filter(id => dataReviewIds.has(id)))];
     clean.reachedEvidenceIds = [...new Set((Array.isArray(raw.reachedEvidenceIds) ? raw.reachedEvidenceIds : clean.dataCompleted).map(migrateDataId).filter(id => dataIds.has(id)))];
     clean.evidenceBankIds = [...new Set((Array.isArray(raw.evidenceBankIds) ? raw.evidenceBankIds : clean.reachedEvidenceIds.filter(id => dataStepsById.get(id)?.bank)).map(migrateDataId).filter(id => dataStepsById.get(id)?.bank))];
     clean.dataBankFilter = ['all','A','B','C'].includes(raw.dataBankFilter) ? raw.dataBankFilter : 'all';
@@ -435,7 +476,7 @@
       ? raw.writingState
       : null;
     clean.bookmarks = [...new Set((Array.isArray(raw.bookmarks) ? raw.bookmarks : [])
-      .map(id => migrateDataId(id) || (ids.has(id) || podcastIds.has(id) ? id : migrateCategoryId(id))).filter(id => ids.has(id) || categoryIds.has(id) || podcastIds.has(id) || dataIds.has(id)))];
+      .map(id => migrateDataJourneyId(id) || (ids.has(id) || podcastIds.has(id) ? id : migrateCategoryId(id))).filter(id => ids.has(id) || categoryIds.has(id) || podcastIds.has(id) || dataJourneyById.has(id)))];
     clean.spotlight = raw.spotlight !== false;
     clean.stageComplete = raw.stageComplete === true && clean.completed.length === steps.length;
     // Stage 1 and Stage 2 are independent teaching views. Completion records
@@ -505,10 +546,12 @@
         // Migrate the exact 20261130g auto-fill signature. This is generated
         // state, not evidence that the learner visited those 52 source units.
         state.dataCompleted = [];
+        state.dataReviewCompleted = [];
         state.reachedEvidenceIds = [];
         state.evidenceBankIds = [];
         state.dataPosition = 0;
-        state.dataCurrentStepId = dataSteps[0]?.id || '';
+        state.dataJourneyPosition = 0;
+        state.dataCurrentStepId = dataJourney[0]?.id || '';
       }
       // Writing may be opened freely. It acknowledges only the first Stage 4
       // source unit; genuine progress beyond that unit is never truncated.
@@ -719,9 +762,10 @@
   function inCategories() { return state.activeStage === 'categorization'; }
   function inPodcast() { return state.activeStage === 'podcast'; }
   function inDataFile() { return state.activeStage === 'data-file'; }
-  function currentList() { return inDataFile() ? dataSteps : (inPodcast() ? podcastSteps : (inCategories() ? categories : steps)); }
-  function current() { return inDataFile() ? (dataSteps[state.dataPosition] || dataSteps[0]) : (inPodcast() ? (podcastSteps[state.podcastPosition] || podcastSteps[0]) : (inCategories() ? (categories[state.categoryPosition] || categories[0]) : (steps[state.position] || steps[0]))); }
+  function currentList() { return inDataFile() ? dataJourney : (inPodcast() ? podcastSteps : (inCategories() ? categories : steps)); }
+  function current() { return inDataFile() ? (dataJourney[state.dataJourneyPosition] || dataJourney[0]) : (inPodcast() ? (podcastSteps[state.podcastPosition] || podcastSteps[0]) : (inCategories() ? (categories[state.categoryPosition] || categories[0]) : (steps[state.position] || steps[0]))); }
   function pageLabel(item) {
+    if (item.kind === 'podcast-boundary-review') return `2013 B2 · Data File 第 3 頁 · Task ${item.task} Podcast 回看`;
     if (item.kind?.startsWith('podcast')) return item.kind === 'podcast-review' ? `2013 B2 · Travel Report 錄音稿 · ${formatDisplayTime(item.row.start - podcastModel.audio.segmentStart)}` : '2013 B2 · Data File 第 3 頁 · Travel Report';
     if (item.kind === 'data-file') return `2013 B2 · Data File 第 ${item.page} 頁 · 逐句取證`;
     if (item.kind === 'category') return `2013 B2 · Data File 第 ${item.page} 頁 · 資料分類`;
@@ -732,6 +776,7 @@
   function persist(message = '') {
     if (inDataFile()) {
       state.dataCurrentStepId = current().id;
+      state.dataJourneyPosition = current().journeyIndex;
       state.dataPosition = current().index;
     } else if (inPodcast()) {
       state.podcastCurrentStepId = current().id;
@@ -769,6 +814,11 @@
   }
 
   function ensurePageVisible(item) {
+    if (item.kind === 'podcast-boundary-review') {
+      const page = $('#page-3');
+      if (page?.hidden) $('[data-filter="all"]')?.click();
+      return;
+    }
     if (item.kind?.startsWith('podcast')) {
       if (item.kind === 'podcast-review') return;
       const page = $('#page-3');
@@ -942,7 +992,7 @@
       button.type = 'button';
       button.dataset.evidenceId = item.id;
       button.append(create('span', 'curation-bank-task', item.task), create('strong', '', item.title), create('small', '', `第 ${item.page} 頁 · ${item.sourcePhrase}`));
-      button.addEventListener('click', () => goTo(item.index));
+      button.addEventListener('click', () => goTo(item.journeyIndex));
       row.append(button);
       list.append(row);
     }
@@ -971,6 +1021,10 @@
     panel.replaceChildren();
     if (!inDataFile()) {
       panel.append(create('p', '', item.explanation || ''));
+      return;
+    }
+    if (item.kind === 'podcast-boundary-review') {
+      renderBoundaryPodcastReview(item, panel);
       return;
     }
     const authored = create('section', 'curation-authored-analysis');
@@ -1397,12 +1451,16 @@
     syncPodcastChrome();
     const list = currentList();
     const completed = inDataFile() ? state.dataCompleted : (inPodcast() ? state.podcastCompleted : (inCategories() ? state.categoryCompleted : state.completed));
-    $('#curation-step-count', dock).textContent = `${item.index + 1} / ${list.length} 步`;
+    $('#curation-step-count', dock).textContent = inDataFile()
+      ? `${item.index + 1} / ${dataSteps.length} 步${item.kind === 'podcast-boundary-review' ? ' · Podcast 回看' : ''}`
+      : `${item.index + 1} / ${list.length} 步`;
     $('#curation-completion-count', dock).textContent = `${completed.length} 已完成`;
     $('#curation-source', dock).textContent = pageLabel(item);
     $('#curation-title', dock).textContent = item.title;
     const badge = $('#curation-badge', dock);
-    badge.textContent = inDataFile() ? `${item.task ? `Task ${item.task} · ` : ''}${dataFileModel.evidenceTypes[item.evidenceType]}` : (inPodcast() ? item.badge : (inCategories() ? item.badge : (item.badge || '任務指示')));
+    badge.textContent = inDataFile()
+      ? (item.kind === 'podcast-boundary-review' ? `Task ${item.task} · Podcast 回看` : `${item.task ? `Task ${item.task} · ` : ''}${dataFileModel.evidenceTypes[item.evidenceType]}`)
+      : (inPodcast() ? item.badge : (inCategories() ? item.badge : (item.badge || '任務指示')));
     badge.className = `curation-badge${item.task ? ` task-${item.task}` : ''}`;
     $('#curation-part-label', dock).textContent = inDataFile() ? 'PART 4 · DATA FILE' : (inPodcast() ? 'PART 3 · PODCAST' : (inCategories() ? 'PART 2 · DATA CATEGORIZATION' : 'PART 1 · TASK INSTRUCTIONS'));
     $('#curation-stage-title', dock).textContent = inDataFile() ? 'Stage 4 · 逐句取證' : (inPodcast() ? 'Stage 3 · 聆聽錄音' : (inCategories() ? 'Stage 2 · 資料分類' : 'Stage 1 · 任務指示'));
@@ -1422,7 +1480,9 @@
     const help = $('#curation-help-panel', dock);
     help.hidden = true;
     help.innerHTML = inDataFile()
-      ? `<strong>取證判斷</strong><p>${item.help || (item.rejected ? '這句仍要讀，但不應收入成品。說出它被排除的原因，再繼續。' : '先說出它支援哪一項任務，以及可否直接收入證據庫。')}</p><small>穩定步驟 ID：${item.id} · 證據類型 ${item.evidenceType}</small>`
+      ? (item.kind === 'podcast-boundary-review'
+        ? `<strong>Task ${item.task} Podcast 邊界</strong><p>${item.help}</p><small>穩定步驟 ID：${item.id} · 不計入 207 個 Fact File 原文單位</small>`
+        : `<strong>取證判斷</strong><p>${item.help || (item.rejected ? '這句仍要讀，但不應收入成品。說出它被排除的原因，再繼續。' : '先說出它支援哪一項任務，以及可否直接收入證據庫。')}</p><small>穩定步驟 ID：${item.id} · 證據類型 ${item.evidenceType}</small>`)
       : inPodcast()
       ? `<strong>再聽／再判斷</strong><p>${item.help}</p>${item.cue ? `<small>Replay start ${formatDisplayTime(toDisplayTime(item.cue.replayStart))} · endpoint ${formatDisplayTime(toDisplayTime(item.cue.endpoint))} · ${item.cue.timestampConfidence} confidence</small>` : ''}`
       : inCategories()
@@ -1432,7 +1492,6 @@
     routeCard.innerHTML = item.kind === 'route' ? `<div class="curation-route-card"><strong>只建立路線，不取答案</strong>定位：Data File 第 ${item.routePage} 頁 · ${item.routeLabel}</div>` : (inDataFile() && item.routeTarget ? `<div class="curation-route-card"><strong>跨頁核對</strong>${item.routeLabel}</div>` : '');
     const podcastActions = $('#curation-podcast-actions', dock);
     podcastActions.replaceChildren();
-    if (inDataFile() && item.boundaryPodcastReview) renderBoundaryPodcastReview(item, podcastActions);
     if (inPodcast() && item.cue) {
       const replay = create('button', 'curation-small', `↻ 重聽第 ${item.cue.number} 段`);
       replay.type = 'button';
@@ -1452,13 +1511,17 @@
     const bookmarked = state.bookmarks.includes(item.id);
     $('#curation-bookmark', dock).textContent = bookmarked ? '★' : '☆';
     $('#curation-bookmark', dock).setAttribute('aria-pressed', String(bookmarked));
-    $('#curation-step-jump', dock).textContent = `${item.index + 1}. ${item.title}`;
+    $('#curation-step-jump', dock).textContent = inDataFile() && item.kind === 'podcast-boundary-review'
+      ? `Podcast 回看 · ${item.title}`
+      : `${item.index + 1}. ${item.title}`;
     $('#curation-bookmark-jump', dock).textContent = state.bookmarks.length ? `${state.bookmarks.length} 個書籤` : '選擇書籤';
-    $('#curation-prev', dock).disabled = item.index === 0;
+    $('#curation-prev', dock).disabled = inDataFile() ? item.journeyIndex === 0 : item.index === 0;
     const next = $('#curation-next', dock);
     if (inDataFile()) {
       next.disabled = item.final && state.dataStageComplete;
-      next.textContent = item.final ? (state.dataStageComplete ? 'Stage 4 已完成 ✓' : '完成 Stage 4 ✓') : (item.bank ? '收錄證據並繼續 →' : '下一步 →');
+      next.textContent = item.kind === 'podcast-boundary-review'
+        ? '完成 Podcast 回看並繼續 →'
+        : (item.final ? (state.dataStageComplete ? 'Stage 4 已完成 ✓' : '完成 Stage 4 ✓') : (item.bank ? '收錄證據並繼續 →' : '下一步 →'));
     } else if (inPodcast()) {
       const cueReady = !item.cue || state.heardCueIds.includes(item.cue.id);
       next.disabled = !cueReady || (item.final && state.podcastStageComplete);
@@ -1493,7 +1556,8 @@
 
   function goTo(index, options = {}) {
     if (inDataFile()) {
-      state.dataPosition = Math.min(Math.max(index, 0), dataSteps.length - 1);
+      state.dataJourneyPosition = Math.min(Math.max(index, 0), dataJourney.length - 1);
+      state.dataPosition = current().index;
       state.dataCurrentStepId = current().id;
     } else if (inPodcast()) {
       audio.pause();
@@ -1543,21 +1607,22 @@
     const list = $('#curation-picker-list', picker);
     list.replaceChildren();
     $('#curation-picker-title', picker).textContent = kind === 'bookmark' ? '已儲存的書籤' : '跳至步驟';
-    const lookup = id => stepsById.get(id) || categoriesById.get(id) || podcastStepsById.get(id) || dataStepsById.get(id);
+    const lookup = id => stepsById.get(id) || categoriesById.get(id) || podcastStepsById.get(id) || dataJourneyById.get(id);
     const source = kind === 'bookmark' ? state.bookmarks.map(lookup).filter(Boolean) : currentList();
     for (const item of source) {
       const button = create('button', 'curation-picker-option');
       button.type = 'button';
       const sourceText = item.sourcePhrase || item.sourceTitle;
       button.dataset.search = canonical(`${item.title} ${sourceText} ${item.id}`).toLowerCase();
-      button.innerHTML = `<strong>${item.index + 1}. ${item.title}</strong><span>${sourceText}</span>`;
+      const pickerLabel = inDataFile() && item.kind === 'podcast-boundary-review' ? 'Podcast 回看' : `${item.index + 1}.`;
+      button.innerHTML = `<strong>${pickerLabel} ${item.title}</strong><span>${sourceText}</span>`;
       button.addEventListener('click', () => {
         picker.close();
         if (stepsById.has(item.id)) state.activeStage = 'instructions';
         else if (categoriesById.has(item.id)) state.activeStage = 'categorization';
         else if (podcastStepsById.has(item.id)) state.activeStage = 'podcast';
-        else if (dataStepsById.has(item.id)) state.activeStage = 'data-file';
-        goTo(item.index);
+        else if (dataJourneyById.has(item.id)) state.activeStage = 'data-file';
+        goTo(state.activeStage === 'data-file' ? item.journeyIndex : item.index);
       });
       list.append(button);
     }
@@ -1569,10 +1634,15 @@
 
   launch.addEventListener('click', () => setOpen(!open));
   $('#curation-close', dock).addEventListener('click', () => setOpen(false));
-  $('#curation-prev', dock).addEventListener('click', () => goTo((inDataFile() ? state.dataPosition : (inPodcast() ? state.podcastPosition : (inCategories() ? state.categoryPosition : state.position))) - 1));
+  $('#curation-prev', dock).addEventListener('click', () => goTo((inDataFile() ? state.dataJourneyPosition : (inPodcast() ? state.podcastPosition : (inCategories() ? state.categoryPosition : state.position))) - 1));
   $('#curation-next', dock).addEventListener('click', () => {
     const item = current();
     if (inDataFile()) {
+      if (item.kind === 'podcast-boundary-review') {
+        if (!state.dataReviewCompleted.includes(item.id)) state.dataReviewCompleted.push(item.id);
+        goTo(item.journeyIndex + 1);
+        return;
+      }
       if (!state.dataCompleted.includes(item.id)) state.dataCompleted.push(item.id);
       if (!state.reachedEvidenceIds.includes(item.id)) state.reachedEvidenceIds.push(item.id);
       if (item.bank && !state.evidenceBankIds.includes(item.id)) state.evidenceBankIds.push(item.id);
@@ -1582,7 +1652,7 @@
         $('#curation-save-status', dock).textContent = state.dataStageComplete ? 'Stage 4 已完成並保存；可自由進入 Stage 5 三篇寫作。' : '仍有 Stage 4 步驟未完成；可用步驟選單返回。';
         return;
       }
-      goTo(item.index + 1);
+      goTo(item.journeyIndex + 1);
       return;
     }
     if (inPodcast()) {
@@ -1856,7 +1926,7 @@
   window.visualViewport?.addEventListener('resize', handleViewportChange);
   document.addEventListener('keydown', event => {
     if (!open || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName)) return;
-    if (event.key === 'ArrowLeft' && !$('#curation-prev', dock).disabled) { event.preventDefault(); goTo((inDataFile() ? state.dataPosition : (inPodcast() ? state.podcastPosition : (inCategories() ? state.categoryPosition : state.position))) - 1); }
+    if (event.key === 'ArrowLeft' && !$('#curation-prev', dock).disabled) { event.preventDefault(); goTo((inDataFile() ? state.dataJourneyPosition : (inPodcast() ? state.podcastPosition : (inCategories() ? state.categoryPosition : state.position))) - 1); }
     if (event.key === 'ArrowRight' && !$('#curation-next', dock).disabled) { event.preventDefault(); $('#curation-next', dock).click(); }
     if (event.key === 'Escape' && !picker.open) setOpen(false);
   });
@@ -1867,6 +1937,7 @@
     categories,
     podcastSteps,
     dataSteps,
+    dataJourney,
     podcastCues:podcastModel.cues,
     missingTargets: missing,
     getState: () => JSON.parse(JSON.stringify(state)),
@@ -1874,11 +1945,11 @@
       const stage1Item = stepsById.get(id);
       const categoryItem = categoriesById.get(id);
       const podcastItem = podcastStepsById.get(id);
-      const dataItem = dataStepsById.get(id);
+      const dataItem = dataJourneyById.get(id);
       if (stage1Item) { switchStage('instructions', {focus:false}); goTo(stage1Item.index); }
       if (categoryItem) { switchStage('categorization', {focus:false}); goTo(categoryItem.index); }
       if (podcastItem) { switchStage('podcast', {focus:false}); goTo(podcastItem.index); }
-      if (dataItem) { switchStage('data-file', {focus:false}); goTo(dataItem.index); }
+      if (dataItem) { switchStage('data-file', {focus:false}); goTo(dataItem.journeyIndex); }
     },
     switchStage,
     prepareStageEntry,
@@ -1901,7 +1972,7 @@
   const directStage1Step = stepsById.get(queryStep);
   const directStage2Step = categoriesById.get(queryStep);
   const directStage3Step = podcastStepsById.get(queryStep);
-  const directStage4Step = dataStepsById.get(queryStep);
+  const directStage4Step = dataJourneyById.get(queryStep);
   window.__EDMUND_2013_STATE_READY__ = durableSavedPromise.then(durableSaved => {
     if (wrapperUpdated(durableSaved) > wrapperUpdated(saved)) {
       saved = durableSaved;
@@ -1911,6 +1982,7 @@
   }).catch(() => {}).then(() => {
     if (directStage4Step) {
       state.activeStage = 'data-file';
+      state.dataJourneyPosition = directStage4Step.journeyIndex;
       state.dataPosition = directStage4Step.index;
       state.dataCurrentStepId = directStage4Step.id;
     } else if (directStage1Step) {

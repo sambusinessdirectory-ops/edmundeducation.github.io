@@ -27,13 +27,16 @@ const inventory = await page.evaluate(() => {
   return {
     version:runtime.version,
     ids:runtime.dataSteps.map(item => item.id),
+    journeyIds:runtime.dataJourney.map(item => item.id),
+    journeyKinds:runtime.dataJourney.map(item => item.kind),
+    journeyFactIndexes:runtime.dataJourney.map(item => item.index),
     sourceIds:runtime.dataSteps.map(item => item.sourceId),
     tasks:runtime.dataSteps.map(item => item.task),
     pages:runtime.dataSteps.map(item => item.page),
     bankCount:runtime.dataSteps.filter(item => item.bank).length,
     routeCount:runtime.dataSteps.filter(item => item.routeTarget).length,
     routes:runtime.dataSteps.filter(item => item.routeTarget).map(item => ({id:item.id,index:item.index,destinationId:item.routeNode?.dataset.stepId || '',destinationIndex:runtime.dataSteps.findIndex(step=>step.id===item.routeNode?.dataset.stepId)})),
-    boundaryReviews:runtime.dataSteps.filter(item => item.boundaryPodcastReview).map(item => ({stepId:item.id,index:item.index,...item.boundaryPodcastReview})),
+    boundaryReviews:runtime.dataJourney.filter(item => item.kind === 'podcast-boundary-review').map(item => ({stepId:item.id,journeyIndex:item.journeyIndex,afterFactIndex:item.afterFactIndex,...item.boundaryPodcastReview})),
     authoredComplete:runtime.dataSteps.every(item => item.excerpt && item.chinese && item.type && item.decision && Object.values(item.analysis || {}).length === 4 && Object.values(item.analysis || {}).every(Boolean)),
     authoredLabelsComplete:runtime.dataSteps.every(item => Object.values(item.analysisLabels || {}).length === 4 && Object.values(item.analysisLabels || {}).every(Boolean)),
     authoredBlockHashesComplete:runtime.dataSteps.every(item => /^[a-f0-9]{64}$/.test(item.authoredBlockSha256 || '')),
@@ -45,9 +48,11 @@ const inventory = await page.evaluate(() => {
     missing:runtime.missingTargets
   };
 });
-assert.equal(inventory.version, '2013-b2-stage4-v4-task-route-reordered');
+assert.equal(inventory.version, '2013-b2-stage4-v4.1-podcast-boundary');
 assert.equal(inventory.ids.length, 207);
 assert.equal(new Set(inventory.ids).size, inventory.ids.length);
+assert.equal(inventory.journeyIds.length, 209);
+assert.equal(new Set(inventory.journeyIds).size, inventory.journeyIds.length);
 assert.deepEqual([...new Set(inventory.pages)], [10,11,7,5,6,8,9]);
 assert.deepEqual(inventory.pageCounts, {5:24,6:17,7:21,8:35,9:43,10:38,11:29});
 const sourceRuns=[];
@@ -69,9 +74,9 @@ assert.deepEqual(sourceRuns,[
 assert.equal(inventory.bankCount, 62);
 assert.equal(inventory.routeCount, 6);
 assert.ok(inventory.routes.every(route => route.destinationId && route.destinationIndex >= 0 && route.destinationIndex < route.index));
-assert.deepEqual(inventory.boundaryReviews.map(review=>({index:review.index,id:review.id,noteFieldId:review.noteFieldId,task:review.task})),[
-  {index:24,id:'2013-review-podcast-tourism-in-the-past',noteFieldId:'notes-past',task:'A'},
-  {index:128,id:'2013-review-podcast-effects-of-tourism',noteFieldId:'notes-effects',task:'C'}
+assert.deepEqual(inventory.boundaryReviews.map(review=>({journeyIndex:review.journeyIndex,afterFactIndex:review.afterFactIndex,id:review.id,noteFieldId:review.noteFieldId,task:review.task})),[
+  {journeyIndex:54,afterFactIndex:53,id:'2013-review-podcast-tourism-in-the-past',noteFieldId:'notes-past',task:'A'},
+  {journeyIndex:130,afterFactIndex:128,id:'2013-review-podcast-effects-of-tourism',noteFieldId:'notes-effects',task:'C'}
 ]);
 assert.equal(inventory.authoredComplete, true);
 assert.equal(inventory.authoredLabelsComplete, true);
@@ -141,17 +146,20 @@ assert.ok(await page.locator('.curation-mask:not([hidden])').count() > 0);
 await page.locator('#curation-spotlight').uncheck();
 assert.equal(await page.locator('.curation-mask:not([hidden])').count(), 0);
 
-for (const [reviewIndex, review] of inventory.boundaryReviews.entries()) {
+for (const review of inventory.boundaryReviews) {
   await page.evaluate(id => window.__EDMUND_2013_SUPER_CURATION__.goToId(id), review.stepId);
   await page.waitForFunction(id => window.__EDMUND_2013_SUPER_CURATION__.getState().dataCurrentStepId === id, review.stepId);
   const card=page.locator(`.curation-boundary-review[data-review-id="${review.id}"]`);
   assert.equal(await card.count(),1);
   assert.ok(await card.locator('.curation-boundary-review-generated li').count()>0);
-  if (reviewIndex === 0) {
-    await card.scrollIntoViewIfNeeded();
-    await page.screenshot({path:path.join(outputDir, '02-podcast-review-boundary.png'), fullPage:false});
-  }
 }
+assert.equal(inventory.journeyIds[53], inventory.ids[53], 'Historian must finish before the Task A Podcast checkpoint');
+assert.equal(inventory.journeyIds[54], '2013-review-podcast-tourism-in-the-past');
+assert.equal(inventory.journeyIds[55], inventory.ids[54], 'Task B must start only after the Task A Podcast checkpoint');
+await page.evaluate(id => window.__EDMUND_2013_SUPER_CURATION__.goToId(id), inventory.journeyIds[54]);
+await page.reload({waitUntil:'networkidle'});
+await page.waitForFunction(id => window.__EDMUND_2013_SUPER_CURATION__?.getState().dataCurrentStepId === id, inventory.journeyIds[54]);
+assert.equal(await page.locator('#curation-step-count').textContent(), '54 / 207 步 · Podcast 回看');
 await page.evaluate(id => window.__EDMUND_2013_SUPER_CURATION__.goToId(id), inventory.ids[0]);
 await page.waitForFunction(id => window.__EDMUND_2013_SUPER_CURATION__.getState().dataCurrentStepId === id, inventory.ids[0]);
 
@@ -165,22 +173,33 @@ const snapshot = async index => page.evaluate(currentIndex => {
   };
 }, index);
 
-for (let index = 0; index < inventory.ids.length; index += 1) {
+for (let journeyIndex = 0; journeyIndex < inventory.journeyIds.length; journeyIndex += 1) {
   const state = await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState());
-  assert.equal(state.dataCurrentStepId, inventory.ids[index]);
-  assert.equal(await page.locator('#curation-quote').isHidden(), true, `duplicate Stage 4 pull-quote visible at ${index + 1}`);
-  assert.equal(await page.locator('.curation-analysis-excerpt:visible').count(), 1, `authored excerpt card count changed at ${index + 1}`);
-  const view = await snapshot(index);
-  assert.deepEqual(view.future, [], `future Stage 4 ink leaked at ${index + 1}`);
+  const isReview=inventory.journeyKinds[journeyIndex] === 'podcast-boundary-review';
+  const factIndex=inventory.journeyFactIndexes[journeyIndex];
+  assert.equal(state.dataCurrentStepId, inventory.journeyIds[journeyIndex]);
+  assert.equal(await page.locator('#curation-quote').isHidden(), true, `duplicate Stage 4 pull-quote visible at journey ${journeyIndex + 1}`);
+  assert.equal(await page.locator('.curation-analysis-excerpt:visible').count(), isReview ? 0 : 1, `authored excerpt card count changed at journey ${journeyIndex + 1}`);
+  if (isReview) {
+    const card = page.locator('.curation-boundary-review:visible');
+    assert.equal(await card.count(), 1);
+    if (inventory.journeyIds[journeyIndex] === '2013-review-podcast-tourism-in-the-past') {
+      await card.scrollIntoViewIfNeeded();
+      await page.screenshot({path:path.join(outputDir, '02-podcast-review-boundary.png'), fullPage:false});
+    }
+  }
+  const view = await snapshot(factIndex);
+  assert.deepEqual(view.future, [], `future Stage 4 ink leaked at journey ${journeyIndex + 1}`);
   assert.ok(view.current >= 1);
-  if (index === 103) await page.screenshot({path:path.join(outputDir, '02-representative-middle-step.png'), fullPage:false});
-  if (inventory.sourceLines[index] === 2030) await page.screenshot({path:path.join(outputDir, '03-source-reference-step.png'), fullPage:false});
+  if (!isReview && factIndex === 103) await page.screenshot({path:path.join(outputDir, '02-representative-middle-step.png'), fullPage:false});
+  if (!isReview && inventory.sourceLines[factIndex] === 2030) await page.screenshot({path:path.join(outputDir, '03-source-reference-step.png'), fullPage:false});
   await page.locator('#curation-next').click();
 }
 
 let state = await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState());
 assert.equal(state.dataStageComplete, true);
 assert.equal(state.dataCompleted.length, 207);
+assert.equal(state.dataReviewCompleted.length, 2);
 assert.equal(state.reachedEvidenceIds.length, 207);
 assert.equal(state.evidenceBankIds.length, inventory.bankCount);
 assert.equal(await page.locator('#curation-next').isDisabled(), true);
@@ -195,12 +214,12 @@ assert.equal(state.evidenceBankIds.length, inventory.bankCount);
 
 // Traverse every step in reverse as well. Each backward move must restore the
 // exact stable ID and remove every annotation belonging to a later step.
-for (let index = inventory.ids.length - 2; index >= 0; index -= 1) {
+for (let journeyIndex = inventory.journeyIds.length - 2; journeyIndex >= 0; journeyIndex -= 1) {
   await page.locator('#curation-prev').click();
   state = await page.evaluate(() => window.__EDMUND_2013_SUPER_CURATION__.getState());
-  assert.equal(state.dataCurrentStepId, inventory.ids[index]);
-  const backward = await snapshot(index);
-  assert.deepEqual(backward.future, [], `future Stage 4 ink leaked while reversing to ${index + 1}`);
+  assert.equal(state.dataCurrentStepId, inventory.journeyIds[journeyIndex]);
+  const backward = await snapshot(inventory.journeyFactIndexes[journeyIndex]);
+  assert.deepEqual(backward.future, [], `future Stage 4 ink leaked while reversing to journey ${journeyIndex + 1}`);
 }
 assert.equal(await page.locator('#curation-prev').isDisabled(), true);
 await page.reload({waitUntil:'networkidle'});

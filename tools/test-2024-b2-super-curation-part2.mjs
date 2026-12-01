@@ -51,8 +51,9 @@ assert.doesNotMatch(controllerSource,/curation-category-stamp task-uncertain/,'S
 assert.match(controllerSource,/activateStage\('categorize'\)/,'Stage 1 completion must activate Stage 2');
 assert.match(controllerSource,/stageTwo\.disabled = false/,'Stage 2 must remain directly accessible before Stage 1 completion');
 assert.doesNotMatch(controllerSource,/stageId === 'categorize' && !state\.stageComplete/,'Stage 2 must not be gated by Stage 1 completion');
-assert.match(controllerSource,/const limit = showInstructionMarks \? current\(\)\.index : steps\.length - 1/,'Stage 2 must preserve all Stage 1 annotations');
-assert.match(controllerSource,/step\.index > currentStep\.index/,'rewind must hide future Stage 2 stamps');
+assert.match(controllerSource,/stageProjectionCutoff\('instruction',steps/,'Stage 2–5 must project all Stage 1 annotations without changing Stage 1 state');
+assert.match(controllerSource,/stageProjectionCutoff\('categorize',categorySteps/,'Stage 3–5 must project all Stage 2 annotations without changing Stage 2 state');
+assert.match(controllerSource,/if \(step\.index > cutoff\) continue/,'rewind must hide future Stage 2 stamps while Stage 2 itself is active');
 assert.match(controllerSource,/const isPodcastHeading = step\.id\.startsWith\('p2-podcast-'\)/,'podcast headings must use authored local reveals instead of page-choice controls');
 assert.doesNotMatch(controllerSource,/document\.createTextNode\(' 不屬 A–C'\)/,'the invented excluded checkbox must not appear');
 assert.doesNotMatch(controllerSource,/data-category-task/,'Stage 2 must not present classification checkboxes anywhere');
