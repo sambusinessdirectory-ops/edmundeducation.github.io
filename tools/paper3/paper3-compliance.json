@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "release": "2013-b2-stage4-v4.1-podcast-boundary",
-  "scope": "2013 DSE Paper 3 B2 Super Curation Stages 1-5, with 207 Stage 4 facts plus two standalone Podcast checkpoints and a corrected 1/207 Stage 5 handoff",
+  "release": "2020-b2-stage4-v1",
+  "scope": "2020 DSE Paper 3 B2 Super Curation Stage 4 only: 214 atomic Data File records on pages 5-11, with Stages 1-3 preserved and Stage 5 locked",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
-    "2013_B2_Fact_Line_Deep_Analysis_v1.1_Congruence_Corrected_2026-11-12.md",
-    "2015_B2_Fact_Line_Deep_Analysis.md",
+    "2020_B2_Paper3_Complete_Clause_by_Clause_Fact_Line_Analysis_V2.1_2026-11-12.md",
+    "2025_B2_Super_Curation_Line_by_Line.md and actual paper3/2025-b2 Stage 4 source",
     "2025 DSE Paper 3 B2 Super Curation - Stage 3 - No Spotlight - Code Annotated.pdf",
-    "DSE 2013 Part B.mp3 and supplied timed Part B transcript",
+    "2020 native Data File pages 5-11 and existing Stage 1-3 runtime",
     "2025 DSE Paper 3 B2 Super Curation - Stage 4 - No Spotlight - Code Annotated.pdf",
     "2025 DSE Paper 3 B2 Super Curation - Stage 4 - Spotlight - Code Annotated.pdf"
   ],
@@ -538,23 +538,18 @@
     }
   ],
   "verificationCommands": [
-    "node --check paper3/2013-b2/super-curation-data-file-data.js",
-    "node --check paper3/2013-b2/super-curation-data.js",
-    "node --check paper3/2013-b2/super-curation.js",
-    "node --check tools/paper3/build-2013-b2-stage4-analysis.mjs",
-    "node --check tools/paper3/build-2013-b2-stage4-mapping.mjs",
-    "node tools/paper3/build-2013-b2-stage4-analysis.mjs",
-    "node tools/paper3/build-2013-b2-stage4-mapping.mjs",
-    "node tools/paper3/check-2013-b2-stage1.mjs http://127.0.0.1:4182",
-    "node tools/paper3/check-2013-b2-stage2.mjs http://127.0.0.1:4182",
-    "node tools/paper3/check-2013-b2-stage3.mjs http://127.0.0.1:4182",
-    "node tools/paper3/check-2013-b2-stage3-behaviors.mjs http://127.0.0.1:4182",
-    "node tools/paper3/check-2013-b2-stage4.mjs http://127.0.0.1:4182",
-    "node tools/paper3/check-2013-b2-stage5-v2.mjs http://127.0.0.1:4182",
+    "node --check paper3/2020-b2/super-curation-stage4-data.js",
+    "node --check paper3/2020-b2/super-curation-stage4.js",
+    "node --check tools/paper3/generate-2020-b2-stage4-data.mjs",
+    "node tools/paper3/generate-2020-b2-stage4-data.mjs",
+    "CURATION_BASE_URL=http://127.0.0.1:8768 node tools/paper3/test-2020-b2-stage4.mjs",
+    "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage4.mjs",
+    "CURATION_BASE_URL=http://127.0.0.1:8768 node tools/paper3/test-2020-b2-stage3-seek.mjs",
+    "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage3-seek.mjs",
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2016-b2-stage4-type45-green-v1",
+  "revision": "paper3-2020-b2-stage4-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -592,14 +587,14 @@
     {
       "id": "P3-2025-LISTENING-SOURCE",
       "path": "paper3/2025-b2/listening-notes.js",
-      "status": "available",
-      "note": "Actual 2025 listening-note behavior inspected only as an interaction reference."
+      "status": "missing",
+      "note": "Not present in the current checkout; Stage 4 implementation used the available 2025 controller and line-by-line guide instead."
     },
     {
       "id": "P3-2025-RECORDING-PROVENANCE",
       "path": "paper3/2025-b2/recording-provenance.json",
-      "status": "available",
-      "note": "Actual 2025 provenance schema inspected; no recording content copied."
+      "status": "missing",
+      "note": "Not present in the current checkout and not required for the Stage 4-only source implementation."
     }
   ],
   "implementationEvidence": [
@@ -2119,7 +2114,7 @@
       "id": "P3-2020-P3-INDEX",
       "path": "paper3/2020-b2/index.html",
       "status": "verified",
-      "sha256": "c7a6467a4227def5f13cc141a1fa9f1a6ab3599e0c2d518cd5175b3ac00fa46e",
+      "sha256": "e9382b3d921611a4a1a7ef786292d93de66c608767da191200c9643186ba0386",
       "requirementIds": [
         "V7-GOV-01",
         "V7-BOOT-01",
@@ -2133,7 +2128,27 @@
         "The 2025 runtime loads paper data before the controller and exposes a stable five-stage shell"
       ],
       "verification": [
-        "The v12 exact-transcript-strike cache chain loads the 2020 Stage 1/2 data, authentic transcript, Stage 3 data and controller in deterministic order"
+        "The Stage 4 v1 cache chain loads the preserved Stage 1–3 runtime first, then the 214-record Stage 4 manifest and controller; native pages 5–11 include every required textual and visual target"
+      ]
+    },
+    {
+      "id": "P3-2020-P4-SOURCE-TEXT",
+      "path": "paper3/2020-b2/source-text.json",
+      "status": "verified",
+      "sha256": "515f9275412cf9b3cc36af579add442b8e44290f5fa7d469531512767ddf31f5",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-GOV-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 source-faithful searchable reader text, exact native-source targeting and synchronized bilingual page identity"
+      ],
+      "lineByLineCitations": [
+        "The 2025 reader keeps searchable source text synchronized with the native DOM used by exact evidence matching; the 2020 archive now records the same corrected attendee roles, British spelling and final HKEAA acknowledgment as its rendered pages"
+      ],
+      "verification": [
+        "Leaves 5, 8 and 11 were deterministically synchronized from explicit before/after strings; JSON parsing, page-count audit and exact text assertions verify that the search/index archive matches the native Stage 4 source DOM without altering any Stage 1–3 teaching state"
       ]
     },
     {
@@ -2215,7 +2230,7 @@
       "id": "P3-2020-P3-STYLES",
       "path": "paper3/2020-b2/super-curation.css",
       "status": "verified",
-      "sha256": "ad8c2af16712934383a4c036e343c59143b0ff5b333ddf8b5879759b21e58540",
+      "sha256": "881dd3e317fd3b8053f419e571f70f57934c43e933e90f937be8f9469b0578f1",
       "requirementIds": [
         "V7-VIS-01",
         "V7-MOTION-01",
@@ -2226,13 +2241,61 @@
         "V7-TRANS-04"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 wide transcript geometry, exact task/listening colour, copy-only red pen lines and reduced-motion equivalence"
+        "Golden Manual v8.2 wide Stage 4 dock/source/bank geometry, semantic task colour, Type 6 red rejection ink and reduced-motion equivalence"
       ],
       "lineByLineCitations": [
-        "The 2025 Stage 3 reference gives useful copy semantic colour and rejected copy an animated red pen line while leaving speaker labels untouched"
+        "The 2025 Stage 4 reference uses a fixed teaching dock, independent evidence bank, semantic source marks, spotlight masks, route callouts and responsive fallbacks"
       ],
       "verification": [
-        "Broad green/blue/pink row fills are removed; only exact evidence marks gain colour after their endpoint, all remaining reached English copy gains red ink, context rows remain neutral, and a visible text legend explains both meanings"
+        "Stages 1–3 retain their established styles; Stage 4 adds exact CSS Highlight ranges, copy-only Type 6 red ink, visual-unit outlines, evidence-bank flight, source stamps, wide/mobile layouts and reduced-motion parity"
+      ]
+    },
+    {
+      "id": "P3-2020-P4-DATA",
+      "path": "paper3/2020-b2/super-curation-stage4-data.js",
+      "status": "verified",
+      "sha256": "f65a7814aeee96d84768b20f9559d47d0e31c277161103d4e24c0a090c0bb275",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-ROUTE-01",
+        "V7-PROG-01",
+        "V7-TYPE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 exhaustive atomic Data File coverage, original source chronology, stable IDs, six-type semantics, rejected/obsolete separation and curated-bank contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 keeps current Data File order, stable originating-step evidence, explicit source visits/returns and separate exact benchmark phrases/task classifications"
+      ],
+      "verification": [
+        "Generated from the complete 2020 clause-by-clause analysis: 214/214 atomic records across eight sources in pages 5–11, 61 bank-eligible entries, seven visual units, seven paper-owned detour/return records, requested route/prerequisite/classification fields, Types 1–6, unique stable IDs and explicit exclusions for Situation, Contents, Boss Letter and Podcast"
+      ]
+    },
+    {
+      "id": "P3-2020-P4-CONTROLLER",
+      "path": "paper3/2020-b2/super-curation-stage4.js",
+      "status": "verified",
+      "sha256": "0dcc2b616c542f824e208280f2da8ac730fb39d76096a53352651544e1268498",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-ROUTE-01",
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 exact scoped DOM resolution, reversible progressive reveal, stable restoration, source stamps, evidence bank, legal detour/return and Stage 5 lock contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 controller patterns inspected for source-continuous navigation, progressive data marks, bank insertion, source stamps, route arrow, spotlight, persistence and keyboard operation"
+      ],
+      "verification": [
+        "Chromium and Firefox pass all 214 steps forward/reverse with zero target gaps, A/B/C bank filters and stable-ID revisit/return, all seven persisted detours, first/middle/final reloads, spotlight/translation/keyboard controls, 420px mobile bounds, sub-1.5s target resolution and Stage 5 remaining disabled"
       ]
     },
     {

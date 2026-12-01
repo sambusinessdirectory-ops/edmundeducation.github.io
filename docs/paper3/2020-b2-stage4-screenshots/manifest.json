@@ -1,0 +1,160 @@
+{
+  "viewport": {
+    "width": 1900,
+    "height": 1080
+  },
+  "screenshots": [
+    {
+      "name": "01-minutes-chronology",
+      "id": "p4-minutes-date-30th-march-2020-3-00-pm-ff27de3",
+      "sourceKey": "minutes",
+      "spotlight": true,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/01-minutes-chronology-spotlight.png"
+    },
+    {
+      "name": "02-minutes-task-a-approval",
+      "id": "p4-minutes-ms-ochoa-agreed-with-ms-chawla-s-comments-184b558",
+      "sourceKey": "minutes",
+      "spotlight": false,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/02-minutes-task-a-approval-no-spotlight.png"
+    },
+    {
+      "name": "03-minutes-task-b-repair",
+      "id": "p4-minutes-confirmed-that-a-silicon-sealant-would-be-used-0266b2c",
+      "sourceKey": "minutes",
+      "spotlight": false,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/03-minutes-task-b-repair-no-spotlight.png"
+    },
+    {
+      "name": "04-minutes-rejected-financial",
+      "id": "p4-minutes-given-our-company-s-dire-financial-situation-10fb31a",
+      "sourceKey": "minutes",
+      "spotlight": true,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/04-minutes-rejected-financial-spotlight.png"
+    },
+    {
+      "name": "05-minutes-task-c-final",
+      "id": "p4-minutes-ms-ochoa-agreed-that-the-space-capsule-only-could-be-4590565",
+      "sourceKey": "minutes",
+      "spotlight": false,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/05-minutes-task-c-final-no-spotlight.png"
+    },
+    {
+      "name": "06-old-tarkov-baseline",
+      "id": "p4-tarkov-slide-you-are-crew-on-colony-spaceship-heading-to-lv-426-446c782",
+      "sourceKey": "tarkov-slide",
+      "spotlight": false,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/06-old-tarkov-baseline-no-spotlight.png"
+    },
+    {
+      "name": "07-medical-incident-evidence",
+      "id": "p4-medical-form-about-thirty-seconds-f4eddd9",
+      "sourceKey": "medical-form",
+      "spotlight": true,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/07-medical-incident-evidence-spotlight.png"
+    },
+    {
+      "name": "08-feedback-accepted-update",
+      "id": "p4-feedback-they-needed-to-survive-for-a-year-1f7f89a",
+      "sourceKey": "feedback",
+      "spotlight": false,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/08-feedback-accepted-update-no-spotlight.png"
+    },
+    {
+      "name": "09-feedback-rejected-science",
+      "id": "p4-feedback-totally-disagree-with-the-point-about-science-a05d6e9",
+      "sourceKey": "feedback",
+      "spotlight": true,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/09-feedback-rejected-science-spotlight.png"
+    },
+    {
+      "name": "10-locae-request",
+      "id": "p4-locae-letter-borrow-the-capsule-from-23rd-to-27th-of-april-03f6e36",
+      "sourceKey": "locae-letter",
+      "spotlight": false,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/10-locae-request-no-spotlight.png"
+    },
+    {
+      "name": "11-mat-diagram-evidence",
+      "id": "p4-mat-assessment-visual-element-water-path-from-roof-cracks-to-the-m-a5f9981",
+      "sourceKey": "mat-assessment",
+      "spotlight": false,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/11-mat-diagram-evidence-no-spotlight.png"
+    },
+    {
+      "name": "12-open-day-vip-evidence",
+      "id": "p4-website-our-vip-guests-will-have-lunch-with-the-mystery-special-490015c",
+      "sourceKey": "website",
+      "spotlight": false,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/12-open-day-vip-evidence-no-spotlight.png"
+    },
+    {
+      "name": "13-capsule-risk-evidence",
+      "id": "p4-capsule-assessment-would-be-difficult-impossible-to-replace-if-damaged-61353d9",
+      "sourceKey": "capsule-assessment",
+      "spotlight": true,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/13-capsule-risk-evidence-spotlight.png"
+    },
+    {
+      "name": "14-stage4-complete-bank",
+      "id": "p4-capsule-assessment-sources-of-materials-used-in-this-paper-will-be-acknowledged-6a91476",
+      "sourceKey": "capsule-assessment",
+      "spotlight": false,
+      "mode": "step",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/14-stage4-complete-bank-no-spotlight.png"
+    },
+    {
+      "name": "15-multi-task-source-stamps",
+      "id": "p4-minutes-ms-ochoa-agreed-that-the-space-capsule-only-could-be-4590565",
+      "sourceKey": "minutes",
+      "spotlight": false,
+      "mode": "multi-task",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/15-multi-task-source-stamps-no-spotlight.png"
+    },
+    {
+      "name": "16-classification-audit-no-revision",
+      "id": "p4-feedback-yes-agree-ca63609",
+      "sourceKey": "feedback",
+      "spotlight": false,
+      "mode": "no-revision",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/16-classification-audit-no-revision-no-spotlight.png"
+    },
+    {
+      "name": "17-source-detour",
+      "id": "p4-minutes-feedback-provided-by-last-year-s-instructors-07b653d",
+      "sourceKey": "minutes",
+      "spotlight": false,
+      "mode": "detour",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/17-source-detour-no-spotlight.png"
+    },
+    {
+      "name": "18-return-to-source",
+      "id": "p4-minutes-feedback-provided-by-last-year-s-instructors-07b653d",
+      "sourceKey": "minutes",
+      "spotlight": false,
+      "mode": "return",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/18-return-to-source-no-spotlight.png"
+    },
+    {
+      "name": "19-evidence-bank-revisit",
+      "id": "p4-minutes-ms-ochoa-agreed-with-ms-chawla-s-comments-184b558",
+      "sourceKey": "minutes",
+      "spotlight": false,
+      "mode": "bank-revisit",
+      "file": "docs/paper3/2020-b2-stage4-screenshots/19-evidence-bank-revisit-no-spotlight.png"
+    }
+  ]
+}
