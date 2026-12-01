@@ -554,7 +554,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2024-b2-complete-production-v1",
+  "revision": "paper3-2024-b2-cumulative-stage-projection-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -607,7 +607,7 @@
       "id": "P3-2024-P3-INDEX",
       "path": "paper3/2024-b2/index.html",
       "status": "verified",
-      "sha256": "15bc5c090dc5e175003767f045b8475bd2845ee900b182dd5b0539d5ce7b1bc4",
+      "sha256": "d08a3455dece2038e7dbf659a5e95dd514150f7aed80a7bfc0018a39f4250179",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-SRC-01",
@@ -620,7 +620,7 @@
         "Retain native Data File pages and stable source anchors before mounting the curation controller"
       ],
       "verification": [
-        "DF11 contains exact handbook and biography text, the contents table has three columns, Stage 1–5 data load before the controller, the Stage 4 v4 data/controller cache keys and Stage 5 cache key are current, and the dead study-support import that produced a local 404 is removed"
+        "DF11 contains exact handbook and biography text, the contents table has three columns, Stage 1–5 data load before the controller, the cumulative-stage-projection controller cache key and Stage 5 cache key are current, and the dead study-support import that produced a local 404 is removed"
       ]
     },
     {
@@ -757,7 +757,7 @@
       "id": "P3-2024-P3-CONTROLLER",
       "path": "paper3/2024-b2/super-curation.js",
       "status": "verified",
-      "sha256": "66cf7bbb6a730bcef8c0a65ed7f11c6c02a4797e6f538a0362c9acec051f5e64",
+      "sha256": "ce22ec56fe4e6990b86532776c2b03e0de5d8aa327d8487b87d06aaaa5067a53",
       "requirementIds": [
         "V7-ARCH-02",
         "V7-PLAYER-01",
@@ -783,7 +783,7 @@
         "Five-stage rail, fixed tutor card, floating player/transcript, generated notes, cue transactions, sentence classification, Chinese comparison and terminal Stage 3 boundary"
       ],
       "verification": [
-        "Stages 1–3 retain stable IDs; Stage 4 v2/v3 state migrates into the 329-step A→B→C v4 sequence by stable ID, reversed route IDs map explicitly, obsolete raw bank entries are removed, progressive revisions rewind correctly, and reading-line phase is displayed separately from sentence task; Stage 5 displays each complete essay, projects saved Stage 1–4 annotations without mutation, prevents dormant audio events from overwriting Stage 3 progress, and provides deterministic return/rewind and free five-stage access"
+        "Stages 1–3 retain stable IDs; Stage 4 v2/v3 state migrates into the 329-step A→B→C v4 sequence by stable ID, reversed route IDs map explicitly, obsolete raw bank entries are removed, progressive revisions rewind correctly, and reading-line phase is displayed separately from sentence task; direct Stage 2 projects all Stage 1 teaching, Stage 3 projects Stages 1–2, Stage 4 projects Stages 1–3, and Stage 5 projects Stages 1–4 without changing any prior cursor, completed ID, evidence array or completion flag; complete essays, deterministic return/rewind and free five-stage access pass"
       ]
     },
     {
@@ -902,7 +902,7 @@
       "id": "P3-2024-P4-STATIC-TEST",
       "path": "tools/test-2024-b2-super-curation-part4.mjs",
       "status": "verified",
-      "sha256": "7909c3accb88501b4c5f627b6635978b9548af566c91b6e8829e9388a532d8df",
+      "sha256": "0eead76dae4b599c78886107fa848643b080d7903b7f47b794c964085da34fdf",
       "requirementIds": [
         "V7-TEST-01",
         "V7-TEST-02"
@@ -968,7 +968,7 @@
       "id": "P3-2024-P5-STATIC-TEST",
       "path": "tools/test-2024-b2-super-curation-part5.mjs",
       "status": "verified",
-      "sha256": "fdf705899b93db22e185a0d0ccba395fd663a9dd88de878552834731fa3ea06d",
+      "sha256": "83f340743ac9b61f2932b7b9b17f7780e5addb34ebc76a631b546ec31e7de4bf",
       "requirementIds": [
         "V7-TEST-01",
         "V7-TEST-02",
@@ -989,7 +989,7 @@
       "id": "P3-2024-P5-BROWSER-TEST",
       "path": "tools/test-2024-b2-super-curation-part5-browser.cjs",
       "status": "verified",
-      "sha256": "5178af6dc503b247761a40f36d2e6dcdad458714d807481e106d13086fe4f3eb",
+      "sha256": "4cbca4d2d8bfafbf5a9a0bf168425c796e04a0926e2f9b7272ed4f272ebf36c8",
       "requirementIds": [
         "V7-TEST-01",
         "V7-TEST-02",
@@ -1007,7 +1007,7 @@
         "Runtime instrumentation verifies every source target, all forward/reverse steps, removal of unsolicited controls, Traditional Chinese guide labels and terminal completion"
       ],
       "verification": [
-        "Playwright passes at 1728x1117: each task opens with its complete essay, 127 steps run forward and reverse, 48/48 source targets resolve, source-step-only consumption, red bank ink, navy original-source ink, bounded Data File and podcast previews, preserved essay scroll, all saved Stage 1–4 progress survives Stage 5 completion and reload unchanged, removed labels and verified-source counts are absent, and there are zero console errors or missing resources"
+        "Playwright passes at 1728x1117: fresh direct entry cumulatively projects Stage 1 into Stage 2, Stages 1–2 into Stage 3, Stages 1–3 into Stage 4 and Stages 1–4 into Stage 5 without changing any prior saved progress before or after reload; each task opens with its complete essay, 127 steps run forward and reverse, 48/48 source targets resolve, source-step-only consumption, red bank ink, navy original-source ink, bounded Data File and podcast previews, preserved essay scroll, removed labels and verified-source counts are absent, and there are zero console errors or missing resources"
       ]
     },
     {

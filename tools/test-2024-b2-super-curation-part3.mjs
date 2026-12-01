@@ -91,7 +91,7 @@ test('contains no 2025-paper answer content',() => {
 test('loads Stage 3 data before Stage 4 and the controller with a fresh cache key',() => {
   const dataAt=indexSource.indexOf('super-curation-stage3-data.js?v=');
   const stage4At=indexSource.indexOf('super-curation-stage4-analysis.js?v=20261130-stage4-v3-source-continuous');
-  const controllerAt=indexSource.indexOf('super-curation.js?v=20261201-stage4-v4-task-lines');
+  const controllerAt=indexSource.indexOf('super-curation.js?v=20261201-cumulative-stage-projection-v1');
   assert.ok(dataAt>0&&stage4At>dataAt&&controllerAt>stage4At);
 });
 test('keeps all five implemented stages freely accessible',() => {

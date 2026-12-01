@@ -79,5 +79,5 @@ const css=read('paper3/2024-b2/super-curation.css');
 for(const token of ['.curation-writing-workspace','.curation-writing-model .curation-model-unit{display:block}','.curation-writing-structure{background:#e8dafa','.curation-writing-source-card header button','.curation-bank-entry.curation-bank-used .curation-bank-ink','.curation-writing-source-used.curation-navy-ink','@media(prefers-reduced-motion:reduce)'])assert.ok(css.includes(token),`Stage 5 CSS missing ${token}`);
 const html=read('paper3/2024-b2/index.html');
 assert.match(html,/super-curation-stage5-data\.js\?v=20261130-stage5-v5-no-support-count/);
-assert.match(html,/super-curation\.js\?v=20261201-stage4-v4-task-lines/);
+assert.match(html,/super-curation\.js\?v=20261201-cumulative-stage-projection-v1/);
 console.log(`2024 B2 Part 5 static audit passed · ${stage5.steps.length} steps · ${Object.values(stage5.tasks).reduce((sum,spec)=>sum+spec.units.length,0)} units · ${Object.values(stage5.tasks).reduce((sum,spec)=>sum+spec.ledger.length,0)}/26 content points · ${sourceSteps.length} exact source-reference routes`);

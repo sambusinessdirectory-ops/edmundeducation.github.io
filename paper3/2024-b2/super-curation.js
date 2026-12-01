@@ -586,7 +586,20 @@
   const currentBookmarks = () => state.activeStage === 'writing' ? state.writingBookmarks : state.activeStage === 'data' ? state.dataBookmarks : state.activeStage === 'categorize' ? state.categoryBookmarks : state.activeStage === 'podcast' ? state.podcastBookmarks : state.bookmarks;
   const currentCompleted = () => state.activeStage === 'writing' ? state.writingCompletedIds : state.activeStage === 'data' ? state.dataCompletedIds : state.activeStage === 'categorize' ? state.categoryCompletedIds : state.activeStage === 'podcast' ? state.podcastCompletedIds : state.completedIds;
   const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const visibleLimit = () => state.activeStage === 'instruction' ? current().index : state.activeStage === 'writing' && !state.stageComplete ? (stepById.get(state.currentStepId)?.index ?? -1) : steps.length - 1;
+  const stageOrder = ['instruction','categorize','podcast','data','writing'];
+  const projectionStage = () => state.writingSourceOrigin && state.dataBankRevisitEvidenceId ? 'writing' : state.activeStage;
+  const stageProjectionCutoff = (stageId,list,currentIndex) => {
+    const activeIndex=stageOrder.indexOf(projectionStage()),targetIndex=stageOrder.indexOf(stageId);
+    if(activeIndex<targetIndex)return -1;
+    if(activeIndex>targetIndex)return list.length-1;
+    return currentIndex;
+  };
+  const instructionCutoff = () => stageProjectionCutoff('instruction',steps,stepById.get(state.currentStepId)?.index??0);
+  const categoryCutoff = () => stageProjectionCutoff('categorize',categorySteps,categoryById.get(state.categoryCurrentId)?.index??0);
+  const podcastIsProjected = () => stageOrder.indexOf(projectionStage())>stageOrder.indexOf('podcast');
+  const projectedPodcastHeard = () => podcastIsProjected() ? podcastLesson.cues.map(cue=>cue.id) : projectionStage()==='podcast' ? state.podcastHeard : [];
+  const projectedPodcastGenerated = () => podcastIsProjected() ? podcastLesson.cues.filter(cue=>cue.answer).map(cue=>cue.id) : projectionStage()==='podcast' ? state.podcastGenerated : [];
+  const projectedPodcastTime = () => podcastIsProjected() ? podcastLesson.audio.duration : projectionStage()==='podcast' ? (Number.isFinite(audio.currentTime)&&(audio.readyState>=1||audio.currentTime>0)?audio.currentTime:state.podcastPlaybackTime) : -1;
 
   function categorySelection(step) {
     return state.categorySelections[step.id] || defaultCategorySelection(step);
@@ -599,8 +612,7 @@
 
   function syncMarks() {
     const showInstructionMarks = state.activeStage === 'instruction';
-    const limit = showInstructionMarks ? current().index : steps.length - 1;
-    const projectedLimit = state.activeStage === 'writing' && !state.stageComplete ? visibleLimit() : limit;
+    const projectedLimit = instructionCutoff();
     for (const mark of $$('.curation-mark')) {
       const revealed = Number(mark.dataset.stepIndex) <= projectedLimit;
       mark.classList.toggle('is-revealed',revealed);
@@ -613,7 +625,7 @@
   }
 
   function syncContracts() {
-    const limit = visibleLimit();
+    const limit = instructionCutoff();
     for (const task of ['A','B','C']) {
       const entries = [];
       for (const step of steps.slice(0,limit + 1)) {
@@ -629,16 +641,7 @@
 
   const contractBankMarkup = bank.innerHTML;
   const dataStepForEvidence = new Map(dataSteps.filter(step=>step.evidenceId).map(step=>[step.evidenceId,step]));
-  const dataCutoff = () => {
-    if(state.activeStage==='data')return current().index;
-    if(state.dataStageComplete)return dataSteps.length-1;
-    if(state.activeStage!=='writing')return -1;
-    const reached=state.dataEvidenceBankIds.map(id=>dataStepForEvidence.get(id)?.index??-1);
-    reached.push(dataById.get(state.dataCurrentId)?.index??-1,...state.dataCompletedIds.map(id=>dataById.get(id)?.index??-1));
-    const reference=writingSourceReference(current());
-    if(reference?.kind==='evidence')reached.push(dataStepForEvidence.get(reference.evidenceId)?.index??-1);
-    return Math.max(-1,...reached);
-  };
+  const dataCutoff = () => stageProjectionCutoff('data',dataSteps,dataById.get(state.dataCurrentId)?.index??0);
   function ensureContractBank() {
     if (!$('[data-contract-list="A"]',bank)) bank.innerHTML = contractBankMarkup;
   }
@@ -694,8 +697,8 @@
     return item?{...item,sourceTitle:source?.title||item.sourceId,isCue:false}:null;
   }
   function visibleWritingEvidenceIds(){
-    const ids=new Set(state.dataEvidenceBankIds.filter(id=>dataEvidenceById.has(id)));
-    for(const cueId of state.podcastGenerated){const cue=podcastLesson.cues.find(item=>item.id===cueId);if(cue?.task)ids.add(`cue-${cue.id}`);}
+    const ids=new Set(dataSteps.map(step=>step.evidenceId).filter(id=>dataEvidenceById.get(id)?.addToBank));
+    for(const cueId of projectedPodcastGenerated()){const cue=podcastLesson.cues.find(item=>item.id===cueId);if(cue?.task)ids.add(`cue-${cue.id}`);}
     for(const step of writingSteps){
       if(step.type!=='source'||step.index>writingTaskCutoff(step.task))continue;
       const key=writingReferenceKey(writingSourceReference(step));if(key)ids.add(key);
@@ -740,8 +743,7 @@
   function syncSourceStamps() {
     $$('.curation-source-stamps').forEach(node => node.remove());
     $$('.curation-has-source-stamps').forEach(node => node.classList.remove('curation-has-source-stamps'));
-    if (state.activeStage === 'categorize') return;
-    for (const step of steps.slice(0,visibleLimit() + 1)) {
+    for (const step of steps.slice(0,instructionCutoff() + 1)) {
       if (!step.sourceJump || !step.target) continue;
       const corner = step.target.matches?.('.handbook-extract,.biography-card') ?? false;
       const placement = step.sourceStatus === 'missing' ? ' is-missing' : corner ? ' is-corner' : !step.target.matches('.page-head') ? ' is-inline' : '';
@@ -765,13 +767,10 @@
     $$('.curation-category-stamps').forEach(node => node.remove());
     $$('.curation-has-category-stamps').forEach(node => node.classList.remove('curation-has-category-stamps'));
     $$('.curation-category-excluded').forEach(node => node.classList.remove('curation-category-excluded'));
-    if (!['categorize','writing'].includes(state.activeStage)) return;
-    const currentStep=categoryById.get(state.categoryCurrentId)||categorySteps[0];
-    const cutoff=state.categoryStageComplete?categorySteps.length-1:currentStep.index;
+    const cutoff=categoryCutoff();
+    if(cutoff<0)return;
     for (const step of categorySteps) {
-      if (state.activeStage==='categorize'&&step.index > currentStep.index) continue;
-      if (state.activeStage==='writing'&&step.index > cutoff) continue;
-      if (!state.categoryCompletedIds.includes(step.id) && step.id !== state.categoryCurrentId && !state.categorySelections[step.id]) continue;
+      if (step.index > cutoff) continue;
       const selection = categorySelection(step);
       if (selection.currentExcluded) {
         step.target.classList.add('curation-category-excluded');
@@ -903,11 +902,12 @@
   let programmaticTranscriptScroll = false;
 
   function syncGeneratedNotes() {
+    const generatedIds=projectedPodcastGenerated();
     for (const field of podcastLesson.fields) {
       const holder = $(`[data-generated-field="${field.id}"]`);
       if (!holder) continue;
       holder.querySelectorAll('p').forEach(node => node.remove());
-      for (const cue of podcastLesson.cues.filter(item => item.field === field.id && state.podcastGenerated.includes(item.id))) {
+      for (const cue of podcastLesson.cues.filter(item => item.field === field.id && generatedIds.includes(item.id))) {
         const row = el('p',`curation-generated-row${cue.task ? ` task-${cue.task}` : ''}`);
         row.dataset.cueId = cue.id;
         row.append(el('span','curation-generated-check','✓'),el('span','',cue.answer));
@@ -919,17 +919,18 @@
 
   function syncPodcastFieldStamps() {
     $$('.curation-podcast-field-stamp').forEach(node => node.remove());
-    if (!['podcast','writing'].includes(state.activeStage)) return;
+    const heardIds=projectedPodcastHeard();
+    if(!heardIds.length)return;
     for (const field of podcastLesson.fields) {
       const textarea = $(field.selector);
       const heading = textarea?.previousElementSibling || textarea?.closest('.note-topic')?.querySelector('h3');
-      if (!heading || !field.task || !podcastLesson.cues.some(cue => cue.field === field.id && state.podcastHeard.includes(cue.id))) continue;
+      if (!heading || !field.task || !podcastLesson.cues.some(cue => cue.field === field.id && heardIds.includes(cue.id))) continue;
       heading.append(el('span',`curation-podcast-field-stamp task-${field.task}`,field.task));
     }
   }
 
   function syncTranscriptMarks() {
-    const cutoff = Number.isFinite(audio.currentTime) && (audio.readyState >= 1 || audio.currentTime > 0) ? audio.currentTime : state.podcastPlaybackTime;
+    const cutoff = projectedPodcastTime();
     for (const sentence of transcriptSentences) {
       const node = transcriptNodeById.get(sentence.id);
       if (!node) continue;
@@ -1086,7 +1087,7 @@
     } else if(step.kind==='classificationRevision'){
       actions.append(el('p','curation-decision-known',`Part 2 原始分類：${step.classificationRevision.from.map(task=>`Task ${task}`).join(' + ')}`),el('p','curation-authored-result',`讀後修訂：${step.classificationRevision.to.map(task=>`Task ${task}`).join(' + ')}`),el('p','',step.explanation));
     } else if(step.kind==='podcastReview'){
-      const field=podcastLesson.fields.find(item=>item.id===step.podcastField),textarea=$(field?.selector||step.selector),generated=podcastLesson.cues.filter(cue=>cue.field===step.podcastField&&state.podcastGenerated.includes(cue.id));
+      const field=podcastLesson.fields.find(item=>item.id===step.podcastField),textarea=$(field?.selector||step.selector),generatedIds=projectedPodcastGenerated(),generated=podcastLesson.cues.filter(cue=>cue.field===step.podcastField&&generatedIds.includes(cue.id));
       const review=el('section','curation-podcast-boundary-review');
       review.append(el('h3','',`${field?.title||step.quote} · 目前已保存內容`));
       const personal=String(textarea?.value||'').trim();

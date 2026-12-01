@@ -75,4 +75,5 @@ assert.match(html,/super-curation-stage4-analysis\.js/);assert.match(html,/super
 const controller=read('paper3/2024-b2/super-curation.js');
 assert.match(controller,/\['instruction','categorize','podcast','data','writing'\]/,'all five implemented stages must be freely accessible');
 assert.match(controller,/activateStage\('writing'\)/,'the terminal Stage 4 action must open implemented Stage 5');
+assert.match(controller,/const dataCutoff = \(\) => stageProjectionCutoff\('data',dataSteps/,'Stage 5 must project all Stage 4 annotations without changing Stage 4 state');
 console.log('2024 B2 Part 4 static authority, inventory, ledger and controller regression passed');
