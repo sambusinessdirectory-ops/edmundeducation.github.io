@@ -2,7 +2,8 @@
   'use strict';
 
   const authority = window.EDMUND_2017_B2_SUPER_CURATION_PART4;
-  if (!authority) return;
+  const podcast = window.EDMUND_2017_B2_SUPER_CURATION_PART3;
+  if (!authority || !podcast) return;
 
   const $ = (selector,root=document) => root.querySelector(selector);
   const sourceRoots = new Map();
@@ -311,6 +312,19 @@
   const steps = [];
   const insertedRoutes = new Set();
   const reviews = authority.reviews || [];
+  const podcastCuesByTask = task => podcast.podcastCues.filter(cue => cue.task === task && cue.note);
+  const podcastReadingStep = cue => ({
+    id:`2017-stage4-read-${cue.id.replace(/^2017-cue-/, '')}`,
+    kind:'podcast-reading',podcastReading:true,cueId:cue.id,cue,
+    routePhase:cue.task,sourceId:'df-listening-sheet',source:sourceMeta.get('df-listening-sheet'),
+    readerPage:3,printedPage:3,
+    title:`Task ${cue.task} · 閱讀錄音論點：${cue.note}`,
+    quote:cue.quote,translation:cue.explanationZh,tasks:[cue.task],types:[cue.finalDecision ? 1 : 5],records:[],
+    target:null,selector:`[data-replay-cue="${cue.id}"]`,matchMode:'stage4-podcast-reading',
+    addToBank:true,provisional:!cue.finalDecision,
+    bankEntries:[{id:`${cue.id}-${cue.task}`,task:cue.task,text:cue.note,sourceId:'df-listening-sheet',cueId:cue.id}],
+    routeTo:null,returnTo:null
+  });
   for (const source of activeSources) {
     for (const sourceStep of sourceSteps.filter(step => step.sourceId === source.id)) {
       steps.push(sourceStep);
@@ -333,6 +347,7 @@
       }
     }
     for (const review of reviews.filter(item => item.afterSource === source.id)) {
+      for (const cue of podcastCuesByTask(review.phase)) steps.push(podcastReadingStep(cue));
       const target = $(review.selector);
       if (!target) throw new Error(`Stage 4 review target missing: ${review.id} (${review.selector})`);
       steps.push({
@@ -356,7 +371,7 @@
     id:'2017-data-final-verification',kind:'complete',index:steps.length,total:steps.length + 1,final:true,
     sourceId:'df-mariana-profile',source:sourceMeta.get('df-mariana-profile'),readerPage:5,printedPage:5,
     title:'Stage 4 Fact File 全卷核對',quote:'All retained Fact File source units have been reconciled line by line.',
-    translation:'已按 Boss Letter 的 Task A → Task B → Task C 閱讀線完成十二個來源、兩個 Stage 3 累積回看、合法回看路線、更新、淘汰資料及證據庫核對；Stage 1-3 前置材料不會重複。',tasks:['A','B','C'],types:[1,2,3,4,5,6],records:[],target:sourceRoots.get('df-mariana-profile'),bankEntries:[]
+    translation:'已按 Boss Letter 的 Task A → Task B → Task C 閱讀線完成十二個文件來源、九個 Stage 4 錄音論點閱讀、兩個累積回看、合法回看路線、更新、淘汰資料及證據庫核對。',tasks:['A','B','C'],types:[1,2,3,4,5,6],records:[],target:sourceRoots.get('df-mariana-profile'),bankEntries:[]
   };
   steps.push(finalStep);
 
@@ -365,6 +380,8 @@
     resolvedUnits:resolved.filter(item => item.status === 'resolved').length,unresolved:unresolved.map(item => ({id:item.record.id,quote:item.record.quote,sources:item.record.sourceCandidates,reason:item.reason || ''})),
     ambiguous:ambiguous.map(item => ({id:item.record.id,quote:item.record.quote,sources:item.record.sourceCandidates,count:item.candidates?.length || 0})),
     uniqueSourceSteps:steps.filter(step => !['route','return','review'].includes(step.kind)).length,routePairs:activeRoutePairs.size,reviewSteps:steps.filter(step => step.kind === 'review').length,
+    sourceUnitSteps:steps.filter(step => step.records.length > 0).length,
+    podcastReadingSteps:steps.filter(step => step.kind === 'podcast-reading').length,
     duplicateUnitsMerged:[...groups.values()].filter(group => group.records.some(record => activeRecordIds.has(record.id))).reduce((sum,group) => sum + Math.max(0,group.records.filter(record => activeRecordIds.has(record.id)).length - 1),0),
     activeRecordUnits:activeRecordIds.size,removedPreludeSteps:removedPreludeSteps.length,
     type6AuthorityUnits:type6AuthorityRecords.length,dataType6Units:dataType6Records.length,recordingType6Units:recordingType6Records.length,
@@ -373,7 +390,7 @@
   };
 
   window.EDMUND_2017_B2_SUPER_CURATION_STAGE4 = {
-    version:'2017-b2-stage4-runtime-v1',authority,steps,stepById:new Map(steps.map(step => [step.id,step])),
+    version:'2017-b2-stage4-runtime-v2',authority,steps,stepById:new Map(steps.map(step => [step.id,step])),
     sourceRoots,diagnostics,dataNoiseResolutions,recordingType6Records,
     createHighlight(step) { return step.ranges?.length && window.Highlight ? new Highlight(...step.ranges) : null; }
   };

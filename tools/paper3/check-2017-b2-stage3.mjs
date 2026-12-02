@@ -83,7 +83,7 @@ const scriptOrder = [
 ].map(name => indexText.indexOf(name));
 assert.ok(scriptOrder.every(index => index >= 0));
 assert.deepEqual([...scriptOrder].sort((a, b) => a - b), scriptOrder, 'scripts load in dependency order');
-assert.match(controllerText, /const STORAGE_SCHEMA = 5/);
+assert.match(controllerText, /const STORAGE_SCHEMA = 6/);
 assert.match(controllerText, /button\.disabled = index > 4/);
 assert.match(controllerText, /readyForCompletion = podcastSteps\.slice\(0,completeIndex\)\.every/);
 assert.match(controllerText, /if \(!armedCueId\) armForPlayback\(\)/);
