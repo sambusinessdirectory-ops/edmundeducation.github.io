@@ -22,15 +22,15 @@
     });
     addStyle('super-curation-stage2.css?v=20261122-transcript-v3');
     addStyle('super-curation-stage3.css?v=20261122-transcript-v3');
-    addStyle('super-curation-stage4.css?v=20261123-part4-v1');
+    addStyle('super-curation-stage4.css?v=20261202-podcast-review-v1');
     addStyle('super-curation-stage5-v2.css?v=20261128-stage-rail-exact-2025-v2');
     (async () => {
       if (!window.EDMUND_2014_B2_CURATION_STAGE2) await load('super-curation-stage2-data.js?v=20261118-part2-v3');
       if (!window.EDMUND_DSE_LISTENING_2014_TRANSCRIPT) await load('/dse-listening-2014-transcript.js?v=20261118-part3-v1');
       if (!window.EDMUND_2014_B2_CURATION_STAGE3) await load('super-curation-stage3-data.js?v=20261122-transcript-v3');
-      if (!window.EDMUND_2014_B2_CURATION_STAGE4) await load('super-curation-stage4-data.js?v=20261130-stage4-boss-route-v82');
+      if (!window.EDMUND_2014_B2_CURATION_STAGE4) await load('super-curation-stage4-data.js?v=20261202-stage4-podcast-review-v1');
       if (!window.EDMUND_2014_B2_CURATION_STAGE5) await load('super-curation-stage5-data-v3.js?v=20261128-stage5-readability-v1');
-      await load('super-curation-v2.js?v=20261201-cumulative-stage-entry-v1');
+      await load('super-curation-v2.js?v=20261202-stage4-podcast-review-v1');
     })().catch(error => {
       console.error('2014 Super Curation Stage 5 failed to load.', error);
       const launch = document.querySelector('#curation-toggle');

@@ -14,6 +14,10 @@
 .curation-data-active .curation-stage4-mark.is-revealed.curation-stage4-mark-noise{background:transparent;text-decoration-line:line-through;text-decoration-color:#c52f35;text-decoration-thickness:2.5px;text-decoration-skip-ink:none}
 .curation-data-active .curation-stage4-mark.is-current{outline:2px solid #176b5d;outline-offset:2px}
 .curation-data-active .curation-stage4-mark-noise.is-current{outline-color:#c52f35}
+.curation-stage4-podcast-review{display:none;margin:10px 0 18px;padding:11px 13px;border:1px solid #b8cec7;border-left:5px solid #2b7768;border-radius:8px;background:#f7fbf9;color:#243b36}
+.curation-data-active .curation-stage4-podcast-review{display:block}
+.curation-stage4-podcast-review h4{margin:0 0 8px;color:#20584d;font:900 13px/1.35 system-ui,-apple-system,"Noto Sans TC",sans-serif}
+.curation-stage4-podcast-review ol{display:grid;gap:7px;margin:0;padding-left:24px}.curation-stage4-podcast-review li{padding:2px 0;line-height:1.55}
 
 .curation-stage4-analysis{margin:7px 0}.curation-stage4-analysis strong{color:#20584d}.curation-stage4-decision{padding:8px 9px;border-left:4px solid #d79c24;background:#fff6dd;color:#4f481f}.curation-stage4-detour{display:block;width:100%;margin:8px 0 2px;padding:8px 9px;border:1px solid #bb6a6a;border-radius:7px;background:#fff1ee;color:#842a2d;font-weight:900;line-height:1.35;cursor:pointer}.curation-route-return{margin-top:5px;padding:5px 8px;border:1px solid currentColor;border-radius:5px;background:#fff;color:inherit;font-weight:900;cursor:pointer}.curation-stage4-detour-target{outline:5px solid #ce3439!important;outline-offset:8px!important;box-shadow:0 0 0 12px rgba(206,52,57,.11)}
 .curation-mobile-evidence-bank{display:none;margin:10px 0;border:1px solid #b8cec7;border-radius:7px;background:#f5faf7}.curation-mobile-evidence-bank>summary{padding:8px;color:#174d43;font-weight:900;cursor:pointer}.curation-mobile-evidence-group{padding:6px 9px;border-top:1px solid #d7e2de}.curation-mobile-evidence-group h3{margin:0 0 4px;font-size:11px}.curation-mobile-evidence-group ol{max-height:180px;overflow:auto;margin:0;padding-left:18px}.curation-mobile-evidence-group li{margin:4px 0}
@@ -40,7 +44,7 @@
   .curation-mobile-evidence-bank{display:block}
 }
 @media print{
-  .curation-stage,.curation-dock,.curation-task-map,.curation-route-callout,#curation-route-arrow,.curation-mask,.curation-podcast-player,.curation-podcast-transcript,.curation-stage4-source-bar{display:none!important}
+  .curation-stage,.curation-dock,.curation-task-map,.curation-route-callout,#curation-route-arrow,.curation-mask,.curation-podcast-player,.curation-podcast-transcript,.curation-stage4-source-bar,.curation-stage4-podcast-review{display:none!important}
   .curation-stage4-mark{background:transparent!important;outline:0!important;text-decoration:none!important}
   .curation-stage4-source-current,.curation-stage4-detour-target{outline:0!important;box-shadow:none!important}
 }

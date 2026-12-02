@@ -5,6 +5,7 @@
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
+    "2014_B2_Fact_Line_Deep_Analysis.md",
     "2020_B2_Paper3_Complete_Clause_by_Clause_Fact_Line_Analysis_V2.1_2026-11-12.md",
     "2025_B2_Super_Curation_Line_by_Line.md and actual paper3/2025-b2 Stage 4 source",
     "2025 DSE Paper 3 B2 Super Curation - Stage 3 - No Spotlight - Code Annotated.pdf",
@@ -1707,7 +1708,7 @@
       "id": "P3-2014-P1-INDEX",
       "path": "paper3/2014-b2/index.html",
       "status": "verified",
-      "sha256": "6a2c9ce1a6bac65642fa8de3014d6c18b15471f2887684e074b01998248955be",
+      "sha256": "0123f73d077563ba06cf3cc4140fa74e2bdd05144e72ce22a4ca7e09e3946c23",
       "requirementIds": [
         "V7-GOV-01",
         "V7-BOOT-01",
@@ -1720,7 +1721,7 @@
         "2025 Stage 4 controller lines 168–239: current source sequence is independent of legacy migration order"
       ],
       "verification": [
-        "Native 2014 pages remain authoritative and cache version 20261201-cumulative-stage-entry-v1 mounts the cumulative-entry controller"
+        "Native 2014 pages remain authoritative and cache version 20261202-stage4-podcast-review-v1 mounts the 178-step cumulative-entry controller"
       ]
     },
     {
@@ -1848,7 +1849,7 @@
       "id": "P3-2014-P4-LOADER",
       "path": "paper3/2014-b2/super-curation.js",
       "status": "verified",
-      "sha256": "0f934c110e560ca3fcd74458ab3b6aa18dadf6ca82ae54d7dbfe2f1dccac506b",
+      "sha256": "a96439a7fbdec8d4025ed7a89ccce7afad1838214ab84e667b57eac4941aace7",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-REMOUNT-01",
@@ -1862,14 +1863,14 @@
         "2025 Stage 4 controller lines 185–238: legacy order is migration-only and the released route is explicit stable data"
       ],
       "verification": [
-        "Boss-directed Stage 4 data and the schema-7 cumulative-entry controller load once with a release-specific cache key before learner interaction"
+        "Boss-directed Stage 4 data, exact Podcast review styles and the schema-8 cumulative-entry controller load once with release-specific cache keys before learner interaction"
       ]
     },
     {
       "id": "P3-2014-P4-CONTROLLER",
       "path": "paper3/2014-b2/super-curation-v2.js",
       "status": "verified",
-      "sha256": "28099845ecb367f9c6fe92080b6ac93fb6427e93aab91860a7e9942b924394d2",
+      "sha256": "73b3829da066929908e9cfea5973323ee29caf07a9a03b1513e46255f61b790e",
       "requirementIds": [
         "V7-NAV-02",
         "V7-STATE-01",
@@ -1884,7 +1885,7 @@
         "2025 Stage 4 controller lines 185–239: stable current sequence with immediate source visit/return and legacy migration isolation"
       ],
       "verification": [
-        "Schema 7 presents a 170-step Boss-directed learner journey and direct Stage 2–5 selection cumulatively materialises 47/47, 20/20, 21/21 and 170/170 while preserving podcast notes, learner-relevant evidence boundaries, reload state and Stage 5 links"
+        "Schema 8 presents a 178-step Boss-directed journey; four Task A and five Task C Podcast-note reviews enter the evidence bank at their exact Stage 4 positions, direct Stage 2–5 selection materialises 47/47, 20/20, 21/21 and 178/178, and schema-7 state migration preserves native and existing route completion without falsely completing the nine new reviews"
       ]
     },
     {
@@ -1911,7 +1912,7 @@
       "id": "P3-2014-P4-DATA",
       "path": "paper3/2014-b2/super-curation-stage4-data.js",
       "status": "verified",
-      "sha256": "83b0c7af1c57d5b5c1035b31d25ed5275349c7ba2395fe952f95012cffe05df7",
+      "sha256": "68a2221baa0982a0288d9324d973b4b68c78e3886e1e756da1ddd15875869079",
       "requirementIds": [
         "V7-SRC-01",
         "V7-CLASS-01",
@@ -1925,14 +1926,14 @@
         "2025 Stage 4 controller lines 168–239: inventory-derived stable sequence and migration-only legacy order"
       ],
       "verification": [
-        "Kerry's Boss directions define the A/B/C starts; eleven native sources retain 163 unique learner-relevant units, seven explicit routes create 170 steps, 171 Fact Line records map to learner units, three publication-boilerplate records remain audit-only, and all 79 bank facts are retained"
+        "Kerry's Boss directions define the A/B/C starts; eleven native sources retain 163 unique learner-relevant units, nine stable Podcast reviews and six source visit/return routes create 178 steps, 171 Fact Line records map to learner units, three publication-boilerplate records remain audit-only, and 88 bank facts are available for Stage 5"
       ]
     },
     {
       "id": "P3-2014-P4-STYLES",
       "path": "paper3/2014-b2/super-curation-stage4.css",
       "status": "verified",
-      "sha256": "b28cf7fdae9f525ee72cb486fbc7c3965712fad813a9ac0aada1d949701a6e30",
+      "sha256": "4523cb0d1f849d762ac3a59788e2cf57d5c13bcf6ad89a2e8a78dd58035a4fdd",
       "requirementIds": [
         "V7-BADGE-01",
         "V7-MOTION-01",
@@ -1946,14 +1947,14 @@
         "2025 wide dock/source/bank composition and exact-clause colour semantics"
       ],
       "verification": [
-        "Wide and mobile reader layouts, exact marks, print safety and Type 6-only strike semantics pass"
+        "Wide and mobile reader layouts, nine exact progressive Podcast-note review lines, native exact marks, print safety and Type 6-only strike semantics pass"
       ]
     },
     {
       "id": "P3-2014-P4-BROWSER-TEST",
       "path": "paper3-2014-stage4.test.cjs",
       "status": "verified",
-      "sha256": "ba30958236b455f2a3782ca0ded2c21b1006d50ab4ca9038577a12361457326b",
+      "sha256": "8cec69da1ef10f9001166dffb5a51b3bf32c70c3444f80f9de2b16c029d72c3d",
       "requirementIds": [
         "V7-TEST-01",
         "V7-STATE-01",
@@ -1967,7 +1968,7 @@
         "2025 Stage 4 source-order, visit/return and deterministic state behaviors at controller lines 185–239"
       ],
       "verification": [
-        "Chromium verifies 163 unique learner-relevant native units plus seven route steps, the Pet Club/Virtual Jungle/Squeers task starts, 163 exact DOM marks, 171 learner mappings plus three explicit audit-only exclusions, zero publication-boilerplate steps, 79 bank facts, safe schema-6 migration, route pairs, rewind and responsive states"
+        "Chromium verifies 163 unique native units plus nine Podcast reviews and six route steps, Task A's four reviews first, Task C's five reviews after Squeers, 172 exact native/note marks, 171 learner mappings plus three explicit audit-only exclusions, zero publication-boilerplate steps, 88 bank facts, safe schema-7 migration, route pairs, rewind and responsive states"
       ]
     },
     {
@@ -2015,7 +2016,7 @@
       "id": "P3-2014-P5-BROWSER-TEST",
       "path": "paper3-2014-stage5.test.cjs",
       "status": "verified",
-      "sha256": "af6c1d01f16362dea430f0bf6e05a14cff4c3364f23f64d3cf725c0d286b5963",
+      "sha256": "fb57a65795ff0a5a31cb6bb85e325b055021d03dbae7d0ddbde55bc6db530b99",
       "requirementIds": [
         "V7-TEST-01",
         "V7-STATE-01",
@@ -2029,7 +2030,7 @@
         "2025 Stage 5 first/middle/final and model-source regression dimensions"
       ],
       "verification": [
-        "Chromium clicks Stage 2→3→4→5 from a fresh state, asserts 47/47, 20/20, 21/21 and 170/170 before and after reload, then covers exact rail geometry, model analyses, source routes, rewind, persistence, transfer, storage failure and responsive widths"
+        "Chromium clicks Stage 2→3→4→5 from a fresh state, asserts 47/47, 20/20, 21/21 and 178/178 before and after reload, then covers exact rail geometry, model analyses, Podcast/native source routes, rewind, persistence, transfer, storage failure and responsive widths"
       ]
     },
     {
