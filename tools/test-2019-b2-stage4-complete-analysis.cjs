@@ -1,0 +1,197 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const http = require('node:http');
+const path = require('node:path');
+
+const runtime = '/Users/sammak/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright';
+const { chromium } = require(runtime);
+const root = path.resolve(__dirname, '..');
+const qaDir = path.join(root, 'tmp', '2019-stage4-qa');
+const mime = {
+  '.css': 'text/css',
+  '.html': 'text/html',
+  '.js': 'text/javascript',
+  '.json': 'application/json',
+  '.m4a': 'audio/mp4',
+  '.mp3': 'audio/mpeg',
+  '.webp': 'image/webp',
+};
+
+const server = http.createServer((request, response) => {
+  const pathname = decodeURIComponent(new URL(request.url, 'http://local').pathname);
+  const file = path.resolve(root, `.${pathname}${pathname.endsWith('/') ? 'index.html' : ''}`);
+  if (!file.startsWith(`${root}/`)) return response.writeHead(403).end();
+  fs.readFile(file, (error, data) => {
+    if (error) return response.writeHead(404).end();
+    response.writeHead(200, { 'Content-Type': mime[path.extname(file)] || 'application/octet-stream' });
+    response.end(data);
+  });
+});
+
+const normalize = value => String(value || '')
+  .replace(/[’‘]/g, "'")
+  .replace(/[“”*]/g, '')
+  .replace(/[—–-]+/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim()
+  .toLocaleLowerCase();
+
+(async () => {
+  fs.mkdirSync(qaDir, { recursive: true });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce' });
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
+    page.on('response', response => { if (response.status() >= 400) errors.push(`${response.status()} ${response.url()}`); });
+    await page.goto(`http://127.0.0.1:${server.address().port}/paper3/2019-b2/`, { waitUntil: 'domcontentloaded' });
+    await page.evaluate(() => localStorage.clear());
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('[data-tab="evidence"]', { timeout: 60000 });
+    await page.locator('[data-tab="evidence"]').click();
+
+    const inventory = await page.evaluate(() => {
+      const diagnostics = window.EDMUND_2019_B2_CURATION_DIAGNOSTICS;
+      const overrides = new Map([
+        ['2019-B2-U0152', 6],
+        ['2019-B2-U0275', 10],
+        ['2019-B2-U0278', 10],
+        ['2019-B2-U0290', 10],
+        ['2019-B2-U0291', 10],
+        ['2019-B2-U0292', 10],
+      ]);
+      const sourcePage = unit => overrides.get(unit.id) || unit.page;
+      const byId = new Map(window.EDMUND_2019_B2_SOURCE_UNITS.units.map(unit => [unit.id, unit]));
+      return {
+        version: diagnostics.version,
+        count: diagnostics.evidenceStepCount,
+        ids: diagnostics.evidenceIds,
+        first: diagnostics.evidenceFirstId,
+        last: diagnostics.evidenceLastId,
+        pageCounts: diagnostics.evidencePageCounts,
+        bankableCounts: diagnostics.evidenceBankableCounts,
+        missingAnalysis: diagnostics.missingStage4Analysis,
+        excluded: diagnostics.evidenceIds.filter(id => sourcePage(byId.get(id)) < 5),
+      };
+    });
+    assert.equal(inventory.version, '2019-b2-super-curation-v9');
+    assert.equal(inventory.count, 208);
+    assert.equal(inventory.first, '2019-B2-U0091');
+    assert.equal(inventory.last, '2019-B2-U0303');
+    assert.deepEqual(inventory.pageCounts, { 5: 50, 6: 30, 7: 35, 8: 34, 9: 30, 10: 18, 11: 11 });
+    assert.deepEqual(inventory.bankableCounts, { 8: 18, 9: 19, 10: 26 });
+    assert.deepEqual(inventory.missingAnalysis, []);
+    assert.deepEqual(inventory.excluded, []);
+    assert.match(await page.locator('.gm-evidence-instruction').innerText(), /Situation、Contents、Boss Letter 及 Podcast.*不在此重複/);
+    await page.screenshot({ path: path.join(qaDir, 'stage4-first-fact-line.png') });
+
+    const select = page.locator('[data-evidence-jump]');
+    const targetKinds = {};
+    for (let index = 0; index < inventory.ids.length; index += 1) {
+      await select.selectOption(String(index));
+      const snapshot = await page.evaluate(expectedId => {
+        const unit = window.EDMUND_2019_B2_SOURCE_UNITS.units.find(item => item.id === expectedId);
+        const fields = Object.fromEntries([...document.querySelectorAll('.gm-unit [data-analysis-field]')].map(node => [
+          node.dataset.analysisField,
+          node.querySelector('p')?.innerText || '',
+        ]));
+        const current = document.querySelector('.gm-native-current');
+        return {
+          id: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().unitId,
+          excerpt: document.querySelector('.gm-unit .gm-excerpt')?.innerText || '',
+          fields,
+          fidelity: document.querySelector('.gm-analysis-fidelity')?.innerText || '',
+          expectedPrompts: unit.prompts,
+          expectedExcerpt: unit.excerpt,
+          isVisual: /^Visual element:/i.test(unit.excerpt),
+          target: current ? {
+            tag: current.tagName,
+            classes: current.className,
+            text: current.innerText || current.textContent || '',
+            unit: current.dataset.unit || current.dataset.evidenceTarget || '',
+            broad: current.matches('.native-document,.paper-page,[id^="page-"]'),
+          } : null,
+        };
+      }, inventory.ids[index]);
+      assert.equal(snapshot.id, inventory.ids[index]);
+      assert.equal(normalize(snapshot.excerpt), normalize(snapshot.expectedExcerpt));
+      assert.deepEqual(snapshot.fields, snapshot.expectedPrompts, `${snapshot.id} omitted or rewrote canonical analysis`);
+      assert.match(snapshot.fidelity, /完整原稿分析 · 4\/4/);
+      assert.ok(snapshot.target, `${snapshot.id} has no native target`);
+      assert.equal(snapshot.target.broad, false, `${snapshot.id} fell back to a whole document/page`);
+      if (!snapshot.isVisual && snapshot.target.text) {
+        const targetText = normalize(snapshot.target.text);
+        const excerptVariants = [
+          normalize(snapshot.expectedExcerpt),
+          normalize(snapshot.expectedExcerpt.replace(/\[([^\]]+)\]/g, '$1')),
+          normalize(snapshot.expectedExcerpt.replace(/\[[^\]]+\]/g, ' ')),
+        ].filter((value, index, list) => value && list.indexOf(value) === index);
+        const matchedExcerpt = excerptVariants.find(excerpt => targetText === excerpt || targetText.includes(excerpt) || excerpt.includes(targetText));
+        assert.ok(
+          snapshot.target.unit === snapshot.id || matchedExcerpt,
+          `${snapshot.id} target does not contain the exact fact line: ${JSON.stringify(snapshot.target)} vs ${JSON.stringify(snapshot.expectedExcerpt)}`,
+        );
+        assert.ok(
+          snapshot.target.unit === snapshot.id || targetText.length <= (matchedExcerpt || excerptVariants[0]).length + 8,
+          `${snapshot.id} selected a broader paragraph instead of one fact line: ${JSON.stringify(snapshot.target)} vs ${JSON.stringify(snapshot.expectedExcerpt)}`,
+        );
+      }
+      targetKinds[snapshot.target.classes || snapshot.target.tag] = (targetKinds[snapshot.target.classes || snapshot.target.tag] || 0) + 1;
+      if (index === 100) await page.screenshot({ path: path.join(qaDir, 'stage4-mid-fact-line.png') });
+    }
+
+    const migrationFixture = await page.evaluate(() => {
+      const currentKey = 'edmund-paper3-2019-b2-curation-v9';
+      const legacyKey = 'edmund-paper3-2019-b2-curation-v8';
+      const current = JSON.parse(localStorage.getItem(currentKey));
+      const slotId = String(current.activeSlot);
+      const slot = current.slots[slotId];
+      const currentIds = window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.evidenceIds;
+      const targetId = currentIds[73];
+      const overrides = new Map([
+        ['2019-B2-U0152', 6], ['2019-B2-U0275', 10], ['2019-B2-U0278', 10],
+        ['2019-B2-U0290', 10], ['2019-B2-U0291', 10], ['2019-B2-U0292', 10],
+      ]);
+      const sourcePage = unit => overrides.get(unit.id) || unit.page;
+      const oldIds = window.EDMUND_2019_B2_SOURCE_UNITS.units
+        .filter(unit => sourcePage(unit) >= 4 && sourcePage(unit) <= 11)
+        .sort((a, b) => sourcePage(a) - sourcePage(b) || a.ordinal - b.ordinal)
+        .map(unit => unit.id);
+      current.version = '2019-b2-super-curation-v8';
+      slot.version = '2019-b2-super-curation-v8';
+      slot.tab = 'evidence';
+      slot.unitId = targetId;
+      slot.evidenceIndex = oldIds.indexOf(targetId);
+      slot.evidenceCompleted = ['2019-B2-U0044', targetId];
+      localStorage.setItem(legacyKey, JSON.stringify(current));
+      localStorage.removeItem(currentKey);
+      return { targetId, newIndex: currentIds.indexOf(targetId) };
+    });
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('[data-tab="evidence"]');
+    const migrated = await page.evaluate(() => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState());
+    assert.equal(migrated.version, '2019-b2-super-curation-v9');
+    assert.equal(migrated.unitId, migrationFixture.targetId);
+    assert.equal(migrated.evidenceIndex, migrationFixture.newIndex);
+    assert.deepEqual(migrated.evidenceCompleted, [migrationFixture.targetId]);
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.locator('[data-tab="evidence"]').click();
+    assert.equal(await page.locator('.gm-unit [data-analysis-field]').count(), 4);
+    await page.screenshot({ path: path.join(qaDir, 'stage4-mobile-fact-line.png') });
+    assert.equal(errors.length, 0, errors.join('\n'));
+    console.log(JSON.stringify({ status: 'PASS', inventory, targetKinds, migrationFixture, migrated: {
+      version: migrated.version,
+      unitId: migrated.unitId,
+      evidenceIndex: migrated.evidenceIndex,
+      evidenceCompleted: migrated.evidenceCompleted,
+    } }, null, 2));
+  } finally {
+    await browser.close();
+    server.close();
+  }
+})().catch(error => {
+  console.error(error.stack || error);
+  process.exitCode = 1;
+});

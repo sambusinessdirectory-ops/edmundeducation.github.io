@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-b2-stage3-multiline-notes-v1",
-  "scope": "2019 DSE Paper 3 B2 Stage 3 multiline generated-note release: every semicolon-separated content point starts on its own line in the authentic note field, green evidence display and note mirror; existing one-line generated blocks migrate without changing learner-authored text; bidirectional seek projection and all 107 Traditional Chinese transcript comparisons remain verified",
+  "release": "paper3-2019-b2-stage4-complete-analysis-v1",
+  "scope": "2019 DSE Paper 3 B2 Stage 3 and 4 correction: semicolon-delimited generated-note content points render one per line; the obsolete completed-note label is removed; Stage 4 excludes Situation, Contents, Boss Letter and Podcast, preserves all 208 post-Boss-Letter Fact File lines and all 832 canonical analysis fields verbatim, targets one atomic native line per step and migrates v8 state by stable unit ID",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1490,10 +1490,15 @@
     "node tools/test-2016-b2-super-curation-part4.mjs",
     "node tools/e2e-2016-b2-super-curation-part4.mjs",
     "node tools/test-2016-b2-super-curation-part5.mjs",
-    "node tools/e2e-2016-b2-super-curation-part5.mjs"
+    "node tools/e2e-2016-b2-super-curation-part5.mjs",
+    "node --check paper3/2019-b2/super-curation.js",
+    "node tools/test-2019-b2-stage3-seek-projection.cjs",
+    "node tools/paper3/verify-2019-b2-stage4-analysis-fidelity.mjs <canonical-2019-analysis.md>",
+    "node tools/test-2019-b2-stage4-complete-analysis.cjs",
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2021-b2-production-2019-stage3-multiline-v1",
+  "revision": "paper3-2019-b2-stage4-complete-analysis-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1943,10 +1948,30 @@
       ]
     },
     {
+      "id": "P3-2019-P4-INDEX",
+      "path": "paper3/2019-b2/index.html",
+      "status": "verified",
+      "sha256": "b40e4a49cc4544f0aab0bd14f43ea4dbbdbab865ec2891942b05fad311aae8b5",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-STATE-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "A corrected learner-facing implementation must be loaded under a fresh deterministic release key so persisted and cached clients receive the governed runtime."
+      ],
+      "lineByLineCitations": [
+        "The 2025 reference loader version-locks the stage controller and styles that implement the inspected interaction state."
+      ],
+      "verification": [
+        "The page loads the v9 controller and 20261203-stage4-complete-analysis assets; local browser suites exercise those exact production URLs."
+      ]
+    },
+    {
       "id": "P3-2019-P3-CONTROLLER",
       "path": "paper3/2019-b2/super-curation.js",
       "status": "verified",
-      "sha256": "bb8659ae49759eeddc27c70ab7b3555b9e2b7a028622f1d0ef84a6d47ae30c0d",
+      "sha256": "a62b0bf4b54a6d113e15d428168063183e8819e9cbacea97f166837deb81f369",
       "requirementIds": [
         "V7-PLAYER-01",
         "V7-MEDIA-03",
@@ -1966,21 +1991,22 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 bidirectional media-time projection, authentic note-field ownership, separately readable content points, learner/generated note separation, aligned Traditional Chinese comparison and English-copy-only rejection ink"
+        "Golden Manual v8.2 bidirectional media-time projection, authentic note-field ownership, separately readable content points, one meaningful Stage 4 line per state, complete source analysis, stable state restoration and no repeated ownership of Boss Letter or Podcast material"
       ],
       "lineByLineCitations": [
-        "The actual 2025 Stage 3 controller projects every passed cue and generated note during intentional forward seeking, keeps distinct content points readable, removes downstream generated state during rewind, and keeps translation as a separate transcript display layer."
+        "The actual 2025 controllers keep generated note points separately readable, make Stage 4 source-led and atomic, render complete analysis for the active fact line and restore positions through stable identities rather than stale numeric indexes."
       ],
       "verification": [
         "node --check paper3/2019-b2/super-curation.js",
-        "node tools/test-2019-b2-stage3-seek-projection.cjs — verifies semicolon-preserving multiline generation, legacy-save migration, learner-text preservation, rewind and replay"
+        "node tools/test-2019-b2-stage3-seek-projection.cjs — verifies semicolon-preserving multiline generation, completed-label removal, legacy-save migration, learner-text preservation, rewind and replay",
+        "node tools/test-2019-b2-stage4-complete-analysis.cjs — verifies 208 atomic source units, 832 exact analysis fields, exact native targets, mobile rendering and stable-ID migration"
       ]
     },
     {
       "id": "P3-2019-P3-STYLES",
       "path": "paper3/2019-b2/super-curation.css",
       "status": "verified",
-      "sha256": "1338146756a18e86d4a4f8c504b06acc19d994abe680c55ffa5074a8b0f533e2",
+      "sha256": "09fd57369f0af55e420019f45ffcbab7938654e30b977f7ab5ebdea0fb11590c",
       "requirementIds": [
         "V7-NOTE-01",
         "V7-A11Y-01",
@@ -1988,20 +2014,20 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Generated content points must remain individually readable in the authentic note surface and its non-destructive evidence mirrors."
+        "Generated content points must remain individually readable in the authentic note surface and its non-destructive evidence mirrors; complete Stage 4 analysis must remain readable on desktop and mobile."
       ],
       "lineByLineCitations": [
-        "The 2025 presentation grammar keeps generated evidence visually separated without changing its underlying wording or ownership."
+        "The 2025 presentation grammar keeps generated evidence visually separated without changing its wording or ownership and presents the active Stage 4 decision and analysis in a bounded responsive dock."
       ],
       "verification": [
-        "Chromium computed rendering preserves the generated newline after every semicolon in both the green evidence card and note mirror while the native textarea retains literal newline characters."
+        "Chromium preserves the generated newline after every semicolon in the green evidence card, note mirror and native textarea; desktop and 390px Stage 4 captures retain all four analysis fields without clipping."
       ]
     },
     {
       "id": "P3-2019-P3-SEEK-TEST",
       "path": "tools/test-2019-b2-stage3-seek-projection.cjs",
       "status": "verified",
-      "sha256": "80e52939f0ab766b9c0010357873d4fd1e9b349af04ac8c0108c446d4a0714f8",
+      "sha256": "01724a700957bb478a5c8ded45c6f736ac9c9dbfeae833092e4c05a47cd428cd",
       "requirementIds": [
         "V7-MEDIA-03",
         "V7-NOTE-02",
@@ -2018,7 +2044,51 @@
         "The 2025 Stage 3 acceptance pattern validates crossed-cue state, passed-note restoration and deterministic rewind against the real listening UI."
       ],
       "verification": [
-        "Chromium from blank storage verifies 107 transcript/translation pairs, cues 9-101 forward projection, exact semicolon-preserving multiline field and evidence rendering, rewind removal with learner text preserved, legacy one-line save migration, and single-instance regeneration."
+        "Chromium from blank storage verifies 107 transcript/translation pairs, cues 9-101 forward projection, exact semicolon-preserving multiline field and evidence rendering, completed-label absence, rewind removal with learner text preserved, legacy one-line save migration, and single-instance regeneration."
+      ]
+    },
+    {
+      "id": "P3-2019-P4-AUTHORITY-TEST",
+      "path": "tools/paper3/verify-2019-b2-stage4-analysis-fidelity.mjs",
+      "status": "verified",
+      "sha256": "eeccbb47f003c15b5148cce3fe4ecffe29f05496ebb727d44f52ff47d2ef7472",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Every eligible source line and every approved analysis field requires literal provenance proof before the implementation can be marked complete."
+      ],
+      "lineByLineCitations": [
+        "The 2025 source-led stage binds one atomic source record to its complete decision analysis; year-specific content remains external authority."
+      ],
+      "verification": [
+        "The verifier reads all 6,555 authority lines and proves 208/208 Stage 4 units and 832/832 says/use/reason/treatment fields match exactly, with zero Boss Letter or Podcast units."
+      ]
+    },
+    {
+      "id": "P3-2019-P4-BROWSER-TEST",
+      "path": "tools/test-2019-b2-stage4-complete-analysis.cjs",
+      "status": "verified",
+      "sha256": "e47c952037ee42c4acabf7a12de8c32aca75151671ea1a6777693df1fbbfef9f",
+      "requirementIds": [
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Acceptance must traverse the complete atomic source inventory in the real browser, reject broad targets, cover persistence and responsive rendering, and report browser errors."
+      ],
+      "lineByLineCitations": [
+        "The 2025 Stage 4 acceptance pattern validates exact source targeting, complete active analysis, source-led order, deterministic navigation and stable state migration."
+      ],
+      "verification": [
+        "Chromium traverses all 208 units and four fields, rejects full-page and broad paragraph fallbacks, checks desktop/mobile rendering and v8 stable-ID migration, and reports zero console/page/resource errors."
       ]
     },
     {

@@ -2,9 +2,9 @@
 
 ## Outcome
 
-The former generic 1/420 filter explorer has been replaced by the complete 2025 Stage 4 interaction grammar adapted to authentic 2019 content. The rebuilt chapter contains exactly 235 persisted Data File teaching states, ordered by physical source page and canonical source ordinal from `2019-B2-U0044` through `2019-B2-U0303`.
+The former generic 1/420 filter explorer has been replaced by the complete 2025 Stage 4 interaction grammar adapted to authentic 2019 content. Stage 4 now begins after the Boss Letter and contains exactly 208 persisted Fact File teaching states, ordered by physical source page and canonical source ordinal from `2019-B2-U0091` through `2019-B2-U0303`.
 
-The matching 235 count is source-derived. No 2025 quotation, task content or decision has been copied into 2019.
+The 208 count is source-derived from physical pages 5–11. Situation, Contents, the Boss Letter and Podcast remain owned by Stages 1–3 and are not repeated. No 2025 quotation, task content or decision has been copied into 2019.
 
 ## Implemented contract
 
@@ -12,24 +12,26 @@ The matching 235 count is source-derived. No 2025 quotation, task content or dec
 - Every step resolves to an exact native source target, including dynamic range targeting where overlapping static wrappers would be invalid HTML.
 - Only `獨立寫入`, `合併寫入` and `只保留結論` may enter a bank, and transfer occurs automatically through Next.
 - Duplicate prevention uses stable IDs and normalized quotation identity.
-- Task 8/9/10 quick-jumps and the 235-option selector change the view without marking skipped steps complete.
+- Task 8/9/10 quick-jumps and the 208-option selector change the view without marking skipped steps complete.
 - Previous and arbitrary rewind project source marks and bank visibility to the selected cutoff while preserving completion history.
-- Nine cross-source routes visit an exact 2019 document and return to the exact Stage 4 unit.
-- The final gate enters Stage 5 only after all 235 units are complete; otherwise it returns to the earliest missing step.
+- One retained cross-source route visits an exact 2019 document and returns to the exact Stage 4 unit; the eight Boss Letter routes remain in Stage 1.
+- The final gate enters Stage 5 only after all 208 units are complete; otherwise it returns to the earliest missing step.
 - Spotlight changes geometry only; source decision, bank, current unit and completion state remain identical.
-- v6→v7 migration retains compatible Stage 1–3 progress, notes, drafts and valid bank evidence while resetting the incompatible old Stage 4 index/review schema.
+- Every unit displays all four verbatim analysis fields from the canonical 2019 Markdown. Missing authority text fails closed instead of being replaced by generic filler.
+- v8→v9 migration retains compatible Stage 1–5 progress and maps the Stage 4 cursor by stable unit ID, filtering only the 27 Boss Letter units removed from this chapter.
 
 ## Verified inventory
 
-- Page counts: P04 27, P05 50, P06 30, P07 35, P08 34, P09 30, P10 18, P11 11. Six canonical page fields are corrected at the routing layer while stable IDs and decisions remain unchanged.
-- Complete-run bank totals: Task 8 = 19, Task 9 = 22, Task 10 = 27.
+- Page counts: P05 50, P06 30, P07 35, P08 34, P09 30, P10 18, P11 11. Six canonical page fields are corrected at the routing layer while stable IDs and decisions remain unchanged.
+- Complete-run bank totals: Task 8 = 18, Task 9 = 19, Task 10 = 26.
+- Literal authority audit: 208/208 units and 832/832 analysis fields match the canonical Markdown exactly; zero fields are omitted.
 - Static validation: 53/53 PASS.
-- Focused Stage 4 browser suite: 16/16 PASS, including an all-235 native-target audit (155 static spans, 29 exact dynamic ranges and 51 smallest-semantic targets; zero page-level fallbacks).
+- Focused Stage 4 browser suite: PASS across all 208 units, all four analysis fields per unit, exact native targets, desktop/mobile layouts, v8→v9 migration and zero console/resource errors.
 - Full Chromium/Firefox regression: 76/76 PASS.
 - Stage 1 regression: 10/10 PASS.
 - Stage 2 regression: 15/15 PASS.
 - Stage 3 regression: 19/19 PASS.
-- Desktop, 390×844 mobile, reduced motion, 200% zoom, migration, reload, rewind, route/return, duplicate prevention and full 235-step completion are covered.
+- Desktop and 390×844 mobile rendering, migration, reload, rewind, route/return, duplicate prevention and the complete 208-step inventory are covered.
 
 ## Certification boundary
 

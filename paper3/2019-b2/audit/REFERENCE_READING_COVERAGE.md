@@ -48,7 +48,7 @@ This ledger records literal reading coverage for the permanent 2019 B2 Super Cur
 - Extent: 235 pages each, representing the same successive Stage 4 source decisions with spotlight off/on.
 - Visual reading: all 470 pages rendered and inspected in paired contact sheets; atomic dock decisions, exact native targets, task colours, Type-6 strokes, source routes, automatic bank transfers, rewind projection, task jumps and spotlight geometry were compared.
 - Controlling finding: Stage 4 is one fixed source-led review sequence. The central original source remains primary, the left dock teaches exactly one decision, and permitted evidence transfers to the right bank only through Next. Task jumps change view without completing skipped steps; the final gate returns to the earliest missing step.
-- 2019 adaptation: the authentic Data File on physical pages 4–11 yields exactly 235 ordered units (`2019-B2-U0044`–`2019-B2-U0303`) and final bank totals of Task 8 = 19, Task 9 = 22 and Task 10 = 27.
+- 2019 adaptation: Stage 4 excludes the Stage 1 Boss Letter and therefore uses the authentic Fact File on physical pages 5–11: exactly 208 ordered units (`2019-B2-U0091`–`2019-B2-U0303`), 832/832 verbatim analysis fields and final bank totals of Task 8 = 18, Task 9 = 19 and Task 10 = 26.
 - Status: complete.
 
 ## 2025 Stage 5 full-screen references
