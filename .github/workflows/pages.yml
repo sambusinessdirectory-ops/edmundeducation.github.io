@@ -954,6 +954,7 @@ jobs:
           node --check paper3/2025-b2/super-curation.js
           node --check paper3/2022-b2/curation-data.js
           node --check paper3/2022-b2/sentence-analysis-data.js
+          node --check paper3/2022-b2/stage4-data.js
           node --check paper3/2022-b2/super-curation-v4.js
           node --check paper3/2026-reader.js
           node tools/test-dse-paper3-2026-readers.mjs
