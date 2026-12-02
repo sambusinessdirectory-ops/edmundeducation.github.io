@@ -54,7 +54,7 @@ import {
   normalizeHomeworkResource,
   parseScheduleMessage,
   serializeScheduleMessage
-} from "./schedule-homework-links.mjs?v=20261106-advanced-native-homework1";
+} from "./schedule-homework-links.mjs?v=20261202-spelling-homework1";
 import { HOMEWORK_LINK_EXPORT_SYSTEMS, filterHomeworkLinkExportResources, formatHomeworkExport, formatHomeworkLinkExport, validExportWeek } from "./schedule-homework-export.mjs?v=20261121-module-links1";
 import {
   ScheduleGroupShiftError,
@@ -106,7 +106,7 @@ const COUNTDOWN_STEP = COUNTDOWN_BATCH_SIZE;
 const SPAN_COLUMN_BRIDGE_PX = 32;
 const LONG_PRESS_MS = 2000;
 const MARQUEE_START_DISTANCE = 6;
-const HOMEWORK_CATALOG_URL = "./homework-resource-catalog.mjs?v=20261106-advanced-native-homework1";
+const HOMEWORK_CATALOG_URL = "./homework-resource-catalog.mjs?v=20261202-spelling-homework1";
 const VIDEO_CLASS_HOMEWORK_CATALOG_URL = "https://edmund-video-class.edmundeducation.workers.dev/v1/homework-resources";
 const STUDENT_PROGRESS_WORKER_URL = "https://edmund-student-progress.edmundeducation.workers.dev";
 const STUDENT_ACCOUNT_PAGE_SIZE = 100;
@@ -393,6 +393,13 @@ const elements = {
   homeworkPicker: document.querySelector("[data-homework-picker]"),
   homeworkPickerTitle: document.querySelector("[data-homework-picker-title]"),
   homeworkPickerSearch: document.querySelector("[data-homework-picker-search]"),
+  spellingHomeworkOptions: document.querySelector("[data-spelling-homework-options]"),
+  spellingHomeworkMode: document.querySelector("[data-spelling-homework-mode]"),
+  spellingHomeworkStart: document.querySelector("[data-spelling-homework-start]"),
+  spellingHomeworkCount: document.querySelector("[data-spelling-homework-count]"),
+  spellingHomeworkStartField: document.querySelector("[data-spelling-homework-start-field]"),
+  spellingHomeworkCountField: document.querySelector("[data-spelling-homework-count-field]"),
+  spellingHomeworkModeNote: document.querySelector("[data-spelling-homework-mode-note]"),
   homeworkPickerCount: document.querySelector("[data-homework-picker-count]"),
   homeworkPickerResults: document.querySelector("[data-homework-picker-results]"),
   homeworkPickerClose: document.querySelector("[data-close-homework-picker]"),
@@ -837,8 +844,73 @@ function closeHomeworkPicker({ keepSearch = false } = {}) {
   state.homeworkPickerReplacement = null;
   elements.homeworkPicker.hidden = true;
   if (elements.manualWritingTopicCreator) elements.manualWritingTopicCreator.hidden = true;
+  if (elements.spellingHomeworkOptions) elements.spellingHomeworkOptions.hidden = true;
   if (elements.manualWritingTopicStatus) elements.manualWritingTopicStatus.textContent = "";
   if (!keepSearch) elements.homeworkPickerSearch.value = "";
+}
+
+function updateSpellingHomeworkOptions(type = state.homeworkPickerType) {
+  if (!elements.spellingHomeworkOptions) return;
+  const visible = type === "spelling";
+  elements.spellingHomeworkOptions.hidden = !visible;
+  if (!visible) return;
+  const mode = elements.spellingHomeworkMode.value;
+  elements.spellingHomeworkStartField.hidden = mode !== "range";
+  elements.spellingHomeworkCountField.hidden = !["random", "range"].includes(mode);
+  const notes = {
+    standard: "選擇模組後，學生會以正常隨機次序練習該模組全部卡片。",
+    ordered: "選擇模組後，學生會依原有卡片次序練習全部卡片。",
+    random: "輸入卡片數量；每個新功課連結會從該模組隨機抽選指定數量。",
+    range: "輸入起始卡片及數量；例如開始 1、數量 10 即 First 10 cards。"
+  };
+  elements.spellingHomeworkModeNote.textContent = notes[mode] || notes.standard;
+  const preset = mode === "standard" ? "standard"
+    : mode === "ordered" ? "ordered"
+      : mode === "random" && Number(elements.spellingHomeworkCount.value) === 10 ? "random-10"
+        : mode === "range" && Number(elements.spellingHomeworkStart.value) === 1 && Number(elements.spellingHomeworkCount.value) === 10 ? "first-10" : "";
+  elements.spellingHomeworkOptions.querySelectorAll("[data-spelling-homework-preset]").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.spellingHomeworkPreset === preset));
+  });
+}
+
+function configuredSpellingHomeworkResource(raw, { report = false } = {}) {
+  if (raw?.type !== "spelling") return raw;
+  const cards = Math.max(0, Math.floor(Number(raw.cards) || 0));
+  const deck = String(raw.id || "").match(/^spelling:([a-z0-9-]+):standard$/i)?.[1] || "";
+  const mode = elements.spellingHomeworkMode?.value || "standard";
+  const count = Math.floor(Number(elements.spellingHomeworkCount?.value) || 0);
+  const start = Math.floor(Number(elements.spellingHomeworkStart?.value) || 0);
+  const invalid = !deck || !cards
+    || (["random", "range"].includes(mode) && (count < 1 || count > cards))
+    || (mode === "range" && (start < 1 || start + count - 1 > cards));
+  if (invalid) {
+    if (report) {
+      const message = `這個模組共有 ${cards} 張卡；請輸入有效的卡片數量及範圍。`;
+      setStatus(elements.entryStatus, message, "error");
+      showToast(message, "error");
+    }
+    return null;
+  }
+  const params = new URLSearchParams({ deck, mode });
+  let suffix = mode;
+  let modeLabel = mode === "standard" ? `Standard · all ${cards} cards` : `Ordered · all ${cards} cards`;
+  if (mode === "random") {
+    params.set("count", String(count));
+    suffix = `${mode}:${count}`;
+    modeLabel = `Random ${count} cards`;
+  } else if (mode === "range") {
+    params.set("start", String(start));
+    params.set("count", String(count));
+    suffix = `${mode}:${start}:${count}`;
+    modeLabel = start === 1 ? `First ${count} cards · ordered` : `Cards ${start}–${start + count - 1} · ordered`;
+  }
+  return Object.freeze({
+    ...raw,
+    id: `spelling:${deck}:${suffix}`,
+    label: `${raw.label} · ${modeLabel}`,
+    detail: `Spelling · ${modeLabel}`,
+    url: `spelling-system.html?${params.toString()}`
+  });
 }
 
 let homeworkWritingCategory = '';
@@ -880,6 +952,7 @@ function renderHomeworkPickerResults() {
     elements.homeworkPickerCount.textContent = "";
     return;
   }
+  updateSpellingHomeworkOptions(type);
   if (!homeworkResourceCatalog) {
     elements.homeworkPickerCount.textContent = "正在載入練習清單…";
     const loading = document.createElement("p");
@@ -914,19 +987,29 @@ function renderHomeworkPickerResults() {
   }
   const fragment = document.createDocumentFragment();
   for (const resource of result.items) {
+    const configuredResource = configuredSpellingHomeworkResource(resource);
     const button = document.createElement("button");
     button.type = "button";
     button.className = "homework-picker-result";
     button.dataset.homeworkResourceId = resource.id;
-    const history = state.homeworkResourceUsage.get(resource.id) || state.homeworkResourceUsage.get(resource.url);
+    if (!configuredResource) {
+      button.disabled = true;
+      button.dataset.invalid = "true";
+    }
+    const history = configuredResource && (
+      state.homeworkResourceUsage.get(configuredResource.id) || state.homeworkResourceUsage.get(configuredResource.url)
+    );
     if (history) button.dataset.history = history.status;
-    const selected = Array.isArray(state.editing?.resources) && state.editing.resources.some((item) => item.id === resource.id);
+    const selected = configuredResource && Array.isArray(state.editing?.resources)
+      && state.editing.resources.some((item) => item.id === configuredResource.id);
     if (selected) button.dataset.selected = "true";
     button.setAttribute("role", "option");
     const title = document.createElement("strong");
-    title.textContent = resource.label;
+    title.textContent = configuredResource?.label || resource.label;
     const detail = document.createElement("small");
-    detail.textContent = resource.detail || homeworkTypeDefinition(type)?.label || "練習";
+    detail.textContent = configuredResource?.detail
+      || (type === "spelling" ? `這個模組共有 ${resource.cards || 0} 張卡；目前設定超出範圍。` : resource.detail)
+      || homeworkTypeDefinition(type)?.label || "練習";
     button.append(title, detail);
     if (type === "writing-submission") {
       const lines = Array.isArray(resource.questionPrompt) ? resource.questionPrompt : [resource.questionPrompt];
@@ -1110,7 +1193,7 @@ function renderHomeworkAttachments() {
 function addHomeworkResource(resourceId) {
   if (!state.editing || elements.entryMessage.readOnly) return;
   const raw = homeworkResourceCatalog?.find((resource) => resource.id === resourceId);
-  const resource = normalizeHomeworkResource(raw);
+  const resource = normalizeHomeworkResource(configuredSpellingHomeworkResource(raw, { report: true }));
   if (!resource) return;
   const resources = Array.isArray(state.editing.resources) ? state.editing.resources : [];
   if (resources.some((item) => item.id === resource.id)) {
@@ -8396,6 +8479,32 @@ elements.entryMessage.addEventListener("keydown", (event) => {
 elements.entryMessage.addEventListener("input", updateHomeworkAutocomplete);
 elements.entryMessage.addEventListener("click", updateHomeworkAutocomplete);
 elements.homeworkPickerSearch?.addEventListener("input", () => {homeworkWritingLimit=60;renderHomeworkPickerResults();});
+elements.spellingHomeworkMode?.addEventListener("change", () => {
+  updateSpellingHomeworkOptions();
+  renderHomeworkPickerResults();
+});
+[elements.spellingHomeworkStart, elements.spellingHomeworkCount].forEach((input) => {
+  input?.addEventListener("input", () => {
+    updateSpellingHomeworkOptions();
+    renderHomeworkPickerResults();
+  });
+});
+elements.spellingHomeworkOptions?.addEventListener("click", (event) => {
+  const preset = event.target.closest("[data-spelling-homework-preset]")?.dataset.spellingHomeworkPreset;
+  if (!preset) return;
+  if (preset === "standard" || preset === "ordered") {
+    elements.spellingHomeworkMode.value = preset;
+  } else if (preset === "random-10") {
+    elements.spellingHomeworkMode.value = "random";
+    elements.spellingHomeworkCount.value = "10";
+  } else if (preset === "first-10") {
+    elements.spellingHomeworkMode.value = "range";
+    elements.spellingHomeworkStart.value = "1";
+    elements.spellingHomeworkCount.value = "10";
+  }
+  updateSpellingHomeworkOptions();
+  renderHomeworkPickerResults();
+});
 elements.homeworkPickerClose?.addEventListener("click", () => {
   closeHomeworkPicker();
   elements.entryMessage.focus();

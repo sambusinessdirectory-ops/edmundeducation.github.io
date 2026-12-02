@@ -174,6 +174,56 @@ export function selectRangeIds(ids, start, size) {
   return unique.slice(offset, offset + length);
 }
 
+export function parseSpellingHomeworkAssignment(search, decks, random = Math.random) {
+  const params = new URLSearchParams(String(search || "").replace(/^\?/, ""));
+  const deckId = params.get("deck") || "";
+  const mode = params.get("mode") || "";
+  const deck = (Array.isArray(decks) ? decks : []).find((candidate) => candidate?.id === deckId);
+  if (!deck || !["standard", "ordered", "random", "range"].includes(mode)) return null;
+  const allowedKeys = mode === "random"
+    ? new Set(["deck", "mode", "count"])
+    : mode === "range"
+      ? new Set(["deck", "mode", "start", "count"])
+      : new Set(["deck", "mode"]);
+  const keys = [...params.keys()];
+  if (new Set(keys).size !== keys.length || keys.some((key) => !allowedKeys.has(key))) return null;
+  const allIds = [...new Set((Array.isArray(deck.entryIds) ? deck.entryIds : []).map(String).filter(Boolean))];
+  if (!allIds.length) return null;
+  const positiveInteger = (name) => /^[1-9]\d*$/.test(params.get(name) || "") ? Number(params.get(name)) : 0;
+  let start = 1;
+  let count = allIds.length;
+  let selectedIds = allIds;
+  if (mode === "random") {
+    count = positiveInteger("count");
+    if (!count || count > allIds.length) return null;
+    selectedIds = selectRandomIds(allIds, count, random);
+  } else if (mode === "range") {
+    start = positiveInteger("start");
+    count = positiveInteger("count");
+    if (!start || !count || start + count - 1 > allIds.length) return null;
+    selectedIds = selectRangeIds(allIds, start, count);
+  }
+  const modeLabel = mode === "standard"
+    ? `Standard · all ${allIds.length} cards`
+    : mode === "ordered"
+      ? `Ordered · all ${allIds.length} cards`
+      : mode === "random"
+        ? `Random ${count} cards`
+        : `Cards ${start}–${start + count - 1} · ordered`;
+  return Object.freeze({
+    key: params.toString(),
+    deckId,
+    libraryId: String(deck.libraryId || "core"),
+    groupId: String(deck.groupId || ""),
+    sectionId: String(deck.sectionId || ""),
+    mode,
+    modeLabel,
+    selectedIds: Object.freeze(selectedIds),
+    queueMode: ["ordered", "range"].includes(mode) ? "ordered" : "random",
+    label: `${compactDeckLabel(deck.label)} · ${modeLabel}`
+  });
+}
+
 export function compactDeckLabel(value) {
   const label = String(value || "").trim();
   const modelEssay = label.match(/^(Model Essay\s+\d+)/i);

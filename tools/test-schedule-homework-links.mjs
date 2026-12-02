@@ -55,7 +55,7 @@ const straightApostrophes = (value) => String(value || "").replaceAll("’", "'"
 
 const ids = new Set(HOMEWORK_RESOURCE_CATALOG.map((resource) => resource.id));
 assert.equal(ids.size, HOMEWORK_RESOURCE_CATALOG.length, "catalog ids must be unique");
-assert.equal(HOMEWORK_RESOURCE_CATALOG.length, 17789, "catalogue includes every released resource and the eight new student portals");
+assert.equal(HOMEWORK_RESOURCE_CATALOG.length, 18109, "catalogue includes every released resource, student portal and Spelling module");
 const byType = HOMEWORK_RESOURCE_CATALOG.reduce((groups, resource) => {
   (groups[resource.type] ||= []).push(resource);
   return groups;
@@ -83,6 +83,39 @@ assert.equal((byType.listening || []).length, 80, "all 20 IELTS Listening practi
 assert.equal((byType.polysemy || []).length, polysemyModules.length, "all Polysemy modules should be indexed");
 assert.equal((byType["native-english"] || []).length, 466, "all Native English modules should be indexed");
 assert.equal((byType["advanced-native"] || []).length, 2623, "Advanced Native lessons must be indexed separately");
+assert.equal((byType.spelling || []).length, 320, "every Spelling module should have a Homework link");
+const opinionFiveSpelling = HOMEWORK_RESOURCE_CATALOG.find((resource) => resource.id === "spelling:ielts-t2-whahqf:standard");
+assert.deepEqual(opinionFiveSpelling, {
+  id: "spelling:ielts-t2-whahqf:standard",
+  type: "spelling",
+  ordinal: 5,
+  label: "IELTS Opinions · Model Essay 5",
+  detail: "Spelling · Opinions · 80 cards · Standard",
+  cards: 80,
+  url: "spelling-system.html?deck=ielts-t2-whahqf&mode=standard"
+});
+assert.ok(filterHomeworkResources(HOMEWORK_RESOURCE_CATALOG, "spelling", "IELTS Opinion 5").items.some((resource) => resource.id === opinionFiveSpelling.id));
+assert.equal(homeworkAutocomplete("Spelling").type, "spelling");
+assert.equal(homeworkAutocomplete("Spelling System").type, "spelling");
+assert.equal(normalizeHomeworkHref("spelling-system.html?deck=ielts-t2-whahqf&mode=standard"), "spelling-system.html?deck=ielts-t2-whahqf&mode=standard");
+assert.equal(normalizeHomeworkHref("spelling-system.html?deck=ielts-t2-whahqf&mode=ordered"), "spelling-system.html?deck=ielts-t2-whahqf&mode=ordered");
+assert.equal(normalizeHomeworkHref("spelling-system.html?deck=ielts-t2-whahqf&mode=random&count=10"), "spelling-system.html?deck=ielts-t2-whahqf&mode=random&count=10");
+assert.equal(normalizeHomeworkHref("spelling-system.html?deck=ielts-t2-whahqf&mode=range&start=1&count=10"), "spelling-system.html?deck=ielts-t2-whahqf&mode=range&start=1&count=10");
+assert.equal(normalizeHomeworkHref("spelling-system.html?deck=ielts-t2-whahqf&mode=random&count=0"), null);
+assert.equal(normalizeHomeworkHref("spelling-system.html?deck=..%2Fprivate&mode=standard"), null);
+assert.equal(normalizeHomeworkHref("spelling-system.html?deck=ielts-t2-whahqf&mode=standard&extra=1"), null);
+assert.equal(normalizeHomeworkResource({
+  id: "spelling:ielts-t2-whahqf:random:10",
+  type: "spelling",
+  label: "IELTS Opinions · Model Essay 5 · Random 10 cards",
+  url: "spelling-system.html?deck=ielts-t2-whahqf&mode=random&count=10"
+})?.id, "spelling:ielts-t2-whahqf:random:10");
+assert.equal(normalizeHomeworkResource({
+  id: "spelling:ielts-t2-whahqf:random:11",
+  type: "spelling",
+  label: "mismatch",
+  url: "spelling-system.html?deck=ielts-t2-whahqf&mode=random&count=10"
+}), null);
 assert.equal(normalizeHomeworkHref("advanced-native.html?module=advanced-native-001"), "advanced-native.html?module=advanced-native-001");
 assert.equal(normalizeHomeworkHref("advanced-native.html?module=../private"), null);
 assert.equal(normalizeHomeworkResource({ id: "advanced-native:advanced-native-001", type: "advanced-native", label: "#1 · 走出熟悉的範圍", url: "advanced-native.html?module=advanced-native-001" })?.id, "advanced-native:advanced-native-001");
@@ -1083,12 +1116,14 @@ assert.match(scheduleJs, /!visibleMessage && !selectedTags\.length/, "a tag-only
 assert.match(scheduleJs, /button\.classList\.add\("has-entry-tag-wraps"\)/);
 assert.match(scheduleJs, /button\.style\.setProperty\(`--entry-tag-wrap-\$\{index \+ 1\}`, tag\.color\)/);
 assert.match(scheduleJs, /badge\.className = "entry-custom-tag"/, "tag labels must remain readable alongside coloured wraps");
-assert.match(scheduleJs, /HOMEWORK_CATALOG_URL = "\.\/homework-resource-catalog\.mjs\?v=20261106-advanced-native-homework1"/, "Homework catalog cache key is stale");
-assert.match(scheduleJs, /schedule-homework-links\.mjs\?v=20261106-advanced-native-homework1/, "Homework link helper cache key is stale");
+assert.match(scheduleJs, /HOMEWORK_CATALOG_URL = "\.\/homework-resource-catalog\.mjs\?v=20261202-spelling-homework1"/, "Homework catalog cache key is stale");
+assert.match(scheduleJs, /schedule-homework-links\.mjs\?v=20261202-spelling-homework1/, "Homework link helper cache key is stale");
 assert.match(scheduleJs, /schedule-homework-export\.mjs\?v=20261121-module-links1/, "Homework export cache key is stale");
-assert.match(scheduleHtml, /schedule-system\.js\?v=20261202-fullpage1/, "Schedule application cache key is stale");
-assert.match(hotKeysHtml, /schedule-homework-hotkeys-admin\.js\?v=20261106-advanced-native-homework1/, "Homework Hot Keys application cache key is stale");
-assert.match(hotKeysJs, /schedule-homework-links\.mjs\?v=20261106-advanced-native-homework1/, "Homework Hot Keys helper cache key is stale");
+assert.match(scheduleHtml, /data-spelling-homework-options/, "Spelling Homework mode controls must be present");
+assert.match(scheduleJs, /function configuredSpellingHomeworkResource\(/, "Spelling Homework selection must build an exact mode link");
+assert.match(scheduleHtml, /schedule-system\.js\?v=20261202-spelling-homework1/, "Schedule application cache key is stale");
+assert.match(hotKeysHtml, /schedule-homework-hotkeys-admin\.js\?v=20261202-spelling-homework1/, "Homework Hot Keys application cache key is stale");
+assert.match(hotKeysJs, /schedule-homework-links\.mjs\?v=20261202-spelling-homework1/, "Homework Hot Keys helper cache key is stale");
 assert.match(scheduleJs, /homeworkLinkContent\(link, resource, isDownload\)/, "homework links should render a consistent vector icon");
 assert.match(scheduleJs, /M10 2\.5v10/, "download links should include a vector download path");
 assert.match(scheduleJs, /insertHomeworkResourceTitle\(/, "selected homework titles should be copied into editable slot text");

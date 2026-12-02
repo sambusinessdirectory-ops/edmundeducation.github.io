@@ -722,6 +722,34 @@ async function learningPortalResources() {
   return resources.map((resource) => ({ ...resource }));
 }
 
+async function spellingHomeworkResources() {
+  const globals = await evaluateFiles(["spelling-selection-catalog.js"]);
+  const decks = globals.SPELLING_SELECTION_CATALOG?.decks;
+  if (!Array.isArray(decks) || decks.length !== 320) {
+    throw new Error(`Spelling catalogue should contain 320 modules, found ${decks?.length || 0}`);
+  }
+  return decks.map((deck) => {
+    const cards = Array.isArray(deck.entryIds) ? deck.entryIds.length : 0;
+    if (!cards || !/^[a-z0-9][a-z0-9-]{0,79}$/i.test(String(deck.id || ""))) {
+      throw new Error(`Invalid Spelling module: ${deck.id || "missing id"}`);
+    }
+    const modelEssay = String(deck.label || "").match(/Model Essay\s+(\d+)/i);
+    const label = deck.libraryId === "ielts" && modelEssay
+      ? `IELTS ${compactText(deck.sectionLabel || deck.groupId, 80)} · Model Essay ${modelEssay[1]}`
+      : compactText(deck.label || deck.sourceKey || deck.id, 170);
+    const ordinal = Number(modelEssay?.[1]) || numericMatch(deck.label, [/(?:^|\D)(\d{4})(?:\D|$)/, /(?:^|\D)(\d+)(?:\D|$)/]);
+    return {
+      id: `spelling:${deck.id}:standard`,
+      type: "spelling",
+      ordinal,
+      label,
+      detail: `Spelling · ${compactText(deck.sectionLabel || deck.groupId, 80)} · ${cards} cards · Standard`,
+      cards,
+      url: `spelling-system.html?deck=${encodeURIComponent(deck.id)}&mode=standard`
+    };
+  });
+}
+
 async function grammarHomeworkResources() {
   const files = await portalDataFiles("grammar-system.html", /^grammar-(?:tense|articles|advanced-articles)(?:-[a-z]+)*-data\.js$/);
   const globals = await evaluateFiles(files);
@@ -959,6 +987,7 @@ const resources = [
   ...dsePracticalWritingResources(),
   {id:'ielts-question-types:task1',type:'ielts-question-types',label:'IELTS Question Types · Task 1',detail:'IELTS Writing · Diagrams',url:'ielts-writing-question-preview.html#task1'},
   {id:'ielts-question-types:task2',type:'ielts-question-types',label:'IELTS Question Types · Task 2',detail:'IELTS Writing · Essays',url:'ielts-writing-question-preview.html#task2'},
+  ...await spellingHomeworkResources(),
   ...await flashcardResources(allFiles),
   ...writingPracticeResources,
   ...await modelEssayMemorizationResources(),
