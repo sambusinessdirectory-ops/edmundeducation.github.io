@@ -380,6 +380,38 @@
 
   const cueTranslations=new Map(),cueTeaching=new Map();
   for(const unit of units)if(unit.audioCue){const teaching=cueTeaching.get(unit.audioCue.index)||[];teaching.push({id:unit.id,decision:unit.decision,tasks:unit.tasks,typeNumber:unit.typeNumber});cueTeaching.set(unit.audioCue.index,teaching);if(unit.translation){const list=cueTranslations.get(unit.audioCue.index)||[];if(!list.includes(unit.translation))list.push(unit.translation);cueTranslations.set(unit.audioCue.index,list);}}
+  const transcriptTranslationFallbacks=new Map([
+    [0,'請翻到資料檔第 2 頁。'],
+    [1,'你將聽到一段視像會議錄音，內容是校際視像媒體學會主席 Myra Ray 女士與 Ringo Chow 之間的討論。'],
+    [2,'請在適當的標題下記下筆記。'],
+    [3,'播放錄音前，你有五分鐘閱讀答題簿和資料檔，以熟習情境和各項任務。'],
+    [4,'請按照答題簿上的指示及錄音內容完成各項任務。'],
+    [5,'所需資料均載於答題簿、資料檔和錄音之中。'],
+    [6,'聆聽時，你可在資料檔第 3 頁記下筆記。'],
+    [7,'你現在有五分鐘熟習答題簿和資料檔。'],
+    [8,'錄音即將開始。請翻到資料檔第 3 頁。'],
+    [12,'哦。'],
+    [15,'真的嗎？'],
+    [18,'對。'],
+    [23,'好。'],
+    [25,'你說甚麼？'],
+    [26,'她有在海報上加上二維碼嗎？'],
+    [35,'好。'],
+    [37,'對。'],
+    [40,'好，我們談下一項：Bright House Cinema。'],
+    [47,'我是指輪椅通行方面。'],
+    [56,'對，對。'],
+    [77,'等一下，讓我記下來。你剛才說哪一天？'],
+    [80,'好，七時三十分。'],
+    [88,'是嗎？'],
+    [98,'對，我知道。'],
+    [100,'對，我知道。'],
+    [103,'本卷的聆聽部分到此結束。'],
+    [104,'你現在有一小時十五分鐘完成 B1 部或 B2 部的書面任務。'],
+    [105,'時間結束時會有廣播通知。'],
+    [106,'現在請除下耳機，並關掉收音機。']
+  ]);
+  for(const [cueIndex,translation] of transcriptTranslationFallbacks)if(!cueTranslations.has(cueIndex))cueTranslations.set(cueIndex,[translation]);
   const transcriptSections=new Map([[0,'Instructions'],[9,'Short Video Competition'],[40,'Brighthouse Cinema'],[70,'Prize Giving Ceremony'],[81,'Cinema and home viewing'],[94,'Blockbusters and low-budget films'],[103,'Closing instructions']]);
   const listeningGuideSpecs=[
     {id:'guide-poster',cue:28,noteId:'poster',title:'短片比賽海報',lead:'聽出修正後的網址，並確認 QR code 的位置。',taskLabel:'Type 6 · 完成筆記，不供三篇作文取證'},
@@ -555,7 +587,7 @@
     for(const event of ['timeupdate','seeking','seeked','loadedmetadata','ended','play','pause'])audio.addEventListener(event,eventObject=>handleAudioEvent(eventObject,audio));
     $$('[data-pin-cue]').forEach(button=>button.addEventListener('click',()=>playCue(Number(button.dataset.pinCue))));
     $('[data-audio-play]').addEventListener('click',()=>{if(!audio.paused){audio.pause();return;}const activeStep=currentListeningStep();if(activeStep.kind==='guide')playListeningGuide(activeStep);else playCue(activeStep.cue);});
-    $('[data-audio-seek]').addEventListener('input',event=>{audio.currentTime=Number(event.target.value);updateAudioState(audio);});
+    $('[data-audio-seek]').addEventListener('input',event=>{const target=Number(event.target.value),from=lastAudioTime;try{audio.currentTime=target;}catch{}if(target<from-.12)projectListeningBackward(target);else if(target>from+.12)projectListeningForward(from,target);lastAudioTime=target;updateAudioState(audio);});
     $('[data-audio-rate]').addEventListener('change',event=>{state.playbackRate=Number(event.target.value);audio.playbackRate=state.playbackRate;save();});
     $('[data-toggle-pins]').addEventListener('click',event=>{const pins=$('.gm-cue-pins');pins.hidden=!pins.hidden;event.currentTarget.setAttribute('aria-pressed',String(!pins.hidden));event.currentTarget.textContent=pins.hidden?'顯示停頓點':'隱藏停頓點';});
     $('[data-open-transcript]').addEventListener('click',openTranscriptWindow);
@@ -565,8 +597,62 @@
   function playListeningGuide(step){const audio=$('#gm-audio');if(!audio||step.kind!=='guide')return;playbackCue=null;playbackGuide=step;audioStopLock=false;audio.currentTime=step.from;lastAudioTime=step.from;updateAudioState(audio);audio.play().catch(()=>{playbackGuide=null;announce('錄音未能播放；請再按一次播放。');});announce(`Playing guided range to cue ${step.cue+1}: ${step.title}.`);}
   function playCue(index){const audio=$('#gm-audio'),cue=listeningData.cues[index];if(!audio||!cue)return;playbackGuide=null;playbackCue=index;audioStopLock=false;audio.currentTime=cue.start;lastAudioTime=cue.start;updateAudioState(audio);audio.play().catch(()=>{playbackCue=null;announce('錄音未能播放；請再按一次播放。');});announce(`Playing cue ${cue.index+1}: ${cue.text}`);}
   function markHeardRange(from,end){for(const cue of listeningData.cues)if(cue.end>from-.06&&cue.end<=end+.06&&!state.heardCues.includes(cue.index))state.heardCues.push(cue.index);state.heardCues.sort((a,b)=>a-b);}
+  function projectGeneratedNotesAt(time){
+    for(const note of noteDefinitions){
+      const cue=listeningData.cues[note.cue];
+      if(!cue||cue.end>time+.06||!state.heardCues.includes(note.cue))continue;
+      const field=$(`[data-curation-note="${note.id}"]`);if(!field)continue;
+      const line=note.check,lines=String(field.value||'').split('\n');
+      if(!lines.includes(line)){
+        const prefix=field.value.trim()?`${field.value.replace(/\n+$/,'')}\n`:'';
+        field.value=`${prefix}${line}`;
+      }
+      state.notes[note.id]=field.value;
+      state.generatedNotes[note.id]=line;
+      if(!state.noteRevealed.includes(note.id))state.noteRevealed.push(note.id);
+    }
+  }
+  function projectListeningForward(from,time){
+    if(noteTyping)cancelNoteTyping({restore:true,reason:'快轉已改用目前時間重建筆記。'});
+    markHeardRange(from,time);
+    const completedGuides=listeningGuideSteps.filter(step=>step.end<=time+.06);
+    for(const step of completedGuides)if(!state.listenCompleted.includes(step.id))state.listenCompleted.push(step.id);
+    projectGeneratedNotesAt(time);
+    const active=Math.max(0,activeCueIndex(time)),current=currentListeningStep();
+    if(current?.kind==='transcript')state.listenIndex=LISTEN_GUIDE_COUNT+active;
+    else if(completedGuides.length)state.listenIndex=completedGuides.at(-1).index;
+    playbackCue=null;playbackGuide=null;save();renderListeningStep({scrollTranscript:current?.kind==='transcript'});
+    announce(`已快轉至 ${formatTime(time)}；所有已越過的錄音內容和筆記已按時間顯示。`);
+  }
+  function projectListeningBackward(time){
+    if(noteTyping)cancelNoteTyping({restore:true,reason:'倒帶取消未完成的生成筆記。'});
+    const active=Math.max(0,activeCueIndex(time));
+    state.heardCues=state.heardCues.filter(index=>listeningData.cues[index].end<=time+.05);
+    for(const note of noteDefinitions){
+      if(state.heardCues.includes(note.cue))continue;
+      const generated=state.generatedNotes[note.id];
+      if(generated){
+        state.notes[note.id]=removeExactGeneratedLine(state.notes[note.id],generated);
+        const field=$(`[data-curation-note="${note.id}"]`);if(field)field.value=state.notes[note.id];
+        delete state.generatedNotes[note.id];
+      }
+    }
+    state.noteRevealed=state.noteRevealed.filter(id=>{const note=noteDefinitions.find(item=>item.id===id);return note&&state.heardCues.includes(note.cue);});
+    state.listenCompleted=state.listenCompleted.filter(id=>{const step=listeningSteps.find(item=>item.id===id);return step?.kind==='guide'?step.end<=time+.05:step?.cue<=active;});
+    if(currentListeningStep()?.kind==='transcript')state.listenIndex=LISTEN_GUIDE_COUNT+active;
+    else{
+      const firstIncomplete=listeningGuideSteps.findIndex(step=>step.end>time+.05);
+      if(firstIncomplete>=0)state.listenIndex=Math.min(state.listenIndex,firstIncomplete);
+    }
+    for(const task of [8,9,10])state.bank[task]=state.bank[task].filter(id=>{const unit=unitById.get(id);return !unit?.audioCue||state.heardCues.includes(unit.audioCue.index);});
+    playbackCue=null;playbackGuide=null;save();renderListeningStep({scrollTranscript:true});
+    announce('已倒帶；之後的 guided stop、錄音稿步驟、生成筆記及 audio-evidence state 已重建，獨立手寫內容保留。');
+  }
   function handleAudioEvent(event,audio){
-    if(event.type==='seeking'&&audio.currentTime<lastAudioTime-.12){if(noteTyping)cancelNoteTyping({restore:true,reason:'倒帶取消未完成的生成筆記。'});const active=Math.max(0,activeCueIndex(audio.currentTime));state.heardCues=state.heardCues.filter(index=>listeningData.cues[index].end<=audio.currentTime+.05);for(const note of noteDefinitions){if(state.heardCues.includes(note.cue))continue;const generated=state.generatedNotes[note.id];if(generated){state.notes[note.id]=removeExactGeneratedLine(state.notes[note.id],generated);const field=$(`[data-curation-note="${note.id}"]`);if(field)field.value=state.notes[note.id];delete state.generatedNotes[note.id];}}state.noteRevealed=state.noteRevealed.filter(id=>{const note=noteDefinitions.find(item=>item.id===id);return note&&state.heardCues.includes(note.cue);});state.listenCompleted=state.listenCompleted.filter(id=>{const step=listeningSteps.find(item=>item.id===id);return step?.kind==='guide'?step.end<=audio.currentTime+.05:step?.cue<=active;});if(currentListeningStep()?.kind==='transcript')state.listenIndex=LISTEN_GUIDE_COUNT+active;else{const firstIncomplete=listeningGuideSteps.findIndex(step=>step.end>audio.currentTime+.05);if(firstIncomplete>=0)state.listenIndex=Math.min(state.listenIndex,firstIncomplete);}for(const task of [8,9,10])state.bank[task]=state.bank[task].filter(id=>{const unit=unitById.get(id);return !unit?.audioCue||state.heardCues.includes(unit.audioCue.index);});playbackCue=null;playbackGuide=null;save();renderListeningStep({scrollTranscript:true});announce('已倒帶；之後的 guided stop、錄音稿步驟、生成筆記及 audio-evidence state 已重建，獨立手寫內容保留。');}
+    if(event.type==='seeking'){
+      if(audio.currentTime<lastAudioTime-.12)projectListeningBackward(audio.currentTime);
+      else if(audio.currentTime>lastAudioTime+.12)projectListeningForward(lastAudioTime,audio.currentTime);
+    }
     if(playbackGuide&&!audioStopLock&&audio.currentTime>=playbackGuide.end-.06){audioStopLock=true;const completed=playbackGuide;audio.pause();audio.currentTime=completed.end;markHeardRange(completed.from,completed.end);if(!state.listenCompleted.includes(completed.id))state.listenCompleted.push(completed.id);playbackGuide=null;save();renderListeningStep();announce(`Guided stop ${completed.index+1} completed at ${formatTime(completed.end)}.`);if(completed.noteId)setTimeout(()=>typeSuggestedNote(completed.noteId),0);audioStopLock=false;}
     if(playbackCue!==null&&!audioStopLock){const completedIndex=playbackCue,cue=listeningData.cues[completedIndex];if(audio.currentTime>=cue.end-.06){audioStopLock=true;audio.pause();audio.currentTime=cue.end;if(!state.heardCues.includes(completedIndex))state.heardCues.push(completedIndex);state.heardCues.sort((a,b)=>a-b);playbackCue=null;save();announce(`Cue ${cue.index+1} completed and stopped at ${formatTime(cue.end)}.`);const note=noteDefinitions.find(item=>item.cue===completedIndex);if(note)setTimeout(()=>typeSuggestedNote(note.id),0);audioStopLock=false;}}
     if(event.type==='ended'){for(const cue of listeningData.cues)if(cue.end<=audio.currentTime+.05&&!state.heardCues.includes(cue.index))state.heardCues.push(cue.index);state.heardCues.sort((a,b)=>a-b);save();}

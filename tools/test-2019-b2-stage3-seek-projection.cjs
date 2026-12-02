@@ -1,0 +1,92 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const http = require('node:http');
+const path = require('node:path');
+
+const runtime = '/Users/sammak/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright';
+const { chromium } = require(runtime);
+const root = path.resolve(__dirname, '..');
+const mime = {
+  '.css': 'text/css',
+  '.html': 'text/html',
+  '.js': 'text/javascript',
+  '.json': 'application/json',
+  '.webp': 'image/webp',
+};
+
+const server = http.createServer((request, response) => {
+  const pathname = decodeURIComponent(new URL(request.url, 'http://local').pathname);
+  const file = path.resolve(root, `.${pathname}${pathname.endsWith('/') ? 'index.html' : ''}`);
+  if (!file.startsWith(`${root}/`)) return response.writeHead(403).end();
+  fs.readFile(file, (error, data) => {
+    if (error) return response.writeHead(404).end();
+    response.writeHead(200, { 'Content-Type': mime[path.extname(file)] || 'application/octet-stream' });
+    response.end(data);
+  });
+});
+
+(async () => {
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
+    page.on('response', response => { if (response.status() >= 400) errors.push(`${response.status()} ${response.url()}`); });
+    await page.goto(`http://127.0.0.1:${server.address().port}/paper3/2019-b2/`, { waitUntil: 'domcontentloaded' });
+    await page.evaluate(() => localStorage.clear());
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('[data-tab="listen"]', { timeout: 60000 }).catch(error => {
+      throw new Error(`${error.message}\n${errors.join('\n')}`);
+    });
+    await page.locator('[data-tab="listen"]').click();
+    assert.equal(await page.locator('.gm-floating-cue').count(), 107);
+    assert.equal(await page.locator('.gm-floating-translation').count(), 107);
+    assert.equal(await page.locator('.gm-floating-translation:visible').count(), 0);
+    await page.locator('[data-toggle-translation]').click();
+    assert.equal(await page.locator('.gm-floating-translation:visible').count(), 107);
+    assert.match(await page.locator('[data-floating-cue="0"] .gm-floating-translation').innerText(), /資料檔第 2 頁/);
+
+    await page.locator('[data-curation-note="poster"]').fill('My own note');
+    const times = await page.evaluate(() => ({
+      start: Math.ceil(window.EDMUND_2019_B2_LISTENING.cues[9].start * 10) / 10,
+      poster: Math.ceil(window.EDMUND_2019_B2_LISTENING.cues[28].end * 10) / 10,
+    }));
+    await page.locator('[data-audio-seek]').fill(String(times.poster));
+    await page.waitForTimeout(80);
+
+    const forward = await page.evaluate(() => ({
+      state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
+      poster: document.querySelector('[data-curation-note="poster"]').value,
+    }));
+    assert.deepEqual(forward.state.heardCues, Array.from({ length: 20 }, (_, index) => index + 9));
+    assert.ok(forward.state.listenCompleted.includes('guide-poster'));
+    assert.equal(forward.state.generatedNotes.poster, 'Correct URL: www.isvms.hk; QR code at the bottom-left corner.');
+    assert.equal(forward.poster, 'My own note\nCorrect URL: www.isvms.hk; QR code at the bottom-left corner.');
+
+    await page.locator('[data-audio-seek]').fill(String(times.start));
+    await page.waitForTimeout(80);
+    const backward = await page.evaluate(() => ({
+      state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
+      poster: document.querySelector('[data-curation-note="poster"]').value,
+    }));
+    assert.equal(backward.poster, 'My own note');
+    assert.equal(backward.state.generatedNotes.poster, undefined);
+    assert.ok(!backward.state.listenCompleted.includes('guide-poster'));
+    assert.equal(backward.state.heardCues.length, 0);
+
+    await page.locator('[data-audio-seek]').fill(String(times.poster));
+    await page.waitForTimeout(80);
+    const replayed = await page.locator('[data-curation-note="poster"]').inputValue();
+    assert.equal(replayed.split('\n').filter(line => line.startsWith('Correct URL:')).length, 1);
+    assert.equal(errors.length, 0, errors.join('\n'));
+    console.log(JSON.stringify({ status: 'PASS', forward, backward, replayed }, null, 2));
+  } finally {
+    await browser.close();
+    server.close();
+  }
+})().catch(error => {
+  console.error(error.stack || error);
+  process.exitCode = 1;
+});

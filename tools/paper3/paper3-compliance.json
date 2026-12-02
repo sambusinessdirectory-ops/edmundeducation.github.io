@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2023-b2-cumulative-direct-stage-v1",
-  "scope": "2023 DSE Paper 3 B2 cumulative direct-stage entry: Stage 2 materializes Stage 1, Stage 3 materializes Stages 1-2 while retaining a fresh Cue 1 entry, Stage 4 materializes Stages 1-3 including all listening cues and sentence reviews, and Stage 5 materializes Stages 1-4 with synchronous reload-safe persistence",
+  "release": "2019-b2-stage3-seek-projection-v1",
+  "scope": "2019 DSE Paper 3 B2 Stage 3 bidirectional listening projection: forward seeking restores every passed cue, guided stop and generated note; backward seeking removes downstream generated state while preserving learner-authored field text; all 107 transcript cues expose aligned Traditional Chinese comparison text",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1032,7 +1032,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2023-b2-cumulative-direct-stage-v1",
+  "revision": "paper3-2019-b2-stage3-seek-projection-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1089,6 +1089,64 @@
     }
   ],
   "implementationEvidence": [
+    {
+      "id": "P3-2019-P3-CONTROLLER",
+      "path": "paper3/2019-b2/super-curation.js",
+      "status": "verified",
+      "sha256": "40499b5eb2b6fc625745b3e686df1a3b097cb94ca5a84628eb4439db7eb0f615",
+      "requirementIds": [
+        "V7-PLAYER-01",
+        "V7-MEDIA-03",
+        "V7-CUE-01",
+        "V7-CUE-02",
+        "V7-CUE-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-NAV-02",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-TRANS-04",
+        "V7-REMOUNT-01",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 bidirectional media-time projection, authentic note-field ownership, learner/generated note separation, aligned Traditional Chinese comparison and English-copy-only rejection ink"
+      ],
+      "lineByLineCitations": [
+        "The actual 2025 Stage 3 controller projects every passed cue and generated note during intentional forward seeking, removes downstream generated state during rewind, and keeps translation as a separate transcript display layer."
+      ],
+      "verification": [
+        "node --check paper3/2019-b2/super-curation.js",
+        "node tools/test-2019-b2-stage3-seek-projection.cjs"
+      ]
+    },
+    {
+      "id": "P3-2019-P3-SEEK-TEST",
+      "path": "tools/test-2019-b2-stage3-seek-projection.cjs",
+      "status": "verified",
+      "sha256": "d0068ce9bab2d327f108b8f5bddf9a3e92ea580895358e5e6a6e4e361a43b06c",
+      "requirementIds": [
+        "V7-MEDIA-03",
+        "V7-NOTE-02",
+        "V7-NAV-02",
+        "V7-STATE-02",
+        "V7-TRANS-02",
+        "V7-TRANS-04",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Acceptance must exercise forward seeking, rewind cleanup, learner/generated ownership, transcript comparison completeness and replay idempotence in the production browser artifact."
+      ],
+      "lineByLineCitations": [
+        "The 2025 Stage 3 acceptance pattern validates crossed-cue state, passed-note restoration and deterministic rewind against the real listening UI."
+      ],
+      "verification": [
+        "Chromium from blank storage verifies 107 transcript/translation pairs, cues 9-28 forward projection, exact authentic-field note generation, rewind removal with learner text preserved, and single-instance regeneration."
+      ]
+    },
     {
       "id": "P3-2025-P4-INDEX",
       "path": "paper3/2025-b2/index.html",
