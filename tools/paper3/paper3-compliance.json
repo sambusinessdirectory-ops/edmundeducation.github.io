@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-stage4-alignment-scroll-plus-2022-stage23-and-2023-stage4-continuous-20261203-v1",
-  "scope": "Combined non-overlapping Paper 3 release: fix 2019 B2 Stage 4 annotations so non-inline ranges stay aligned inside their owning Fact File page and same-page Next preserves manual scrolling while physical page transitions align once; preserve cumulative direct-selection projection without fabricated completion or bank content; preserve the 2023 B2 Stage 4 continuous six-page source surface, all 428 units and locked Stage 5 boundary; preserve the 2022 B2 Stage 2/3 follow-up with authentic note-sheet alignment, bidirectional audio seeking, Type 6 English-only strike, restored transcript/pin/speed preferences without autoplay, 105/105 Stage 3 completion, 8 full cue replays and 72/72 authentic-media cue/rate endpoints",
+  "release": "paper3-2019-stage4-alignment-scroll-plus-2023-related-audio-20261203-v1",
+  "scope": "Combined non-overlapping Paper 3 release: fix 2019 B2 Stage 4 annotations so non-inline ranges stay aligned inside their owning Fact File page and same-page Next preserves manual scrolling while physical page transitions align once, while retaining cumulative direct-selection projection without fabricated completion or bank content; preserve the 2023 B2 related-audio correction so all six note-sheet extracts default open with an explicit manual disclosure preference, reuse the approved Stage 3 sentence resolver for Task A/B/C and Type 5 projection, apply Type 6 red strike at exact clause level, and retain the continuous six-page Stage 4 surface, all 428 units and locked Stage 5 boundary.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1498,7 +1498,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-stage4-alignment-scroll-plus-2022-stage23-and-2023-stage4-continuous-20261203-v1",
+  "revision": "paper3-2019-stage4-alignment-scroll-plus-2023-related-audio-20261203-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -5268,7 +5268,7 @@
       "id": "P3-2023-STAGE4-INDEX",
       "path": "paper3/2023-b2/curation/index.html",
       "status": "verified",
-      "sha256": "f168b001d5faccb192520dff5c03c25a06a89d1d7314e192e4b794530f4d9e78",
+      "sha256": "53417c441906b6aa782224d6ce5b45731e3230dad027523b50442ab95dc8b2ca",
       "requirementIds": [
         "V7-GOV-01",
         "V7-NAV-01",
@@ -5283,7 +5283,7 @@
         "The 2025 reference keeps the stage rail, source surface, exact analysis card and cumulative state inside one production reader."
       ],
       "verification": [
-        "The deterministic builder embeds all 428 authority units, the continuous pages 5-10 source surface, 14 visual selectors, the restored page-10 furniture and the explicit Stage 5 gate; static validation and the 428-forward/428-reverse Safari gate pass."
+        "The deterministic builder embeds all 428 authority units, the continuous pages 5-10 source surface and the related-audio correction; static validation plus the 428-forward/428-reverse Safari gate pass."
       ]
     },
     {
@@ -5332,19 +5332,41 @@
       "id": "P3-2023-STAGE4-CURATION-STYLES",
       "path": "paper3/2023-b2/curation/reference/curation.css",
       "status": "verified",
-      "sha256": "99fd6b74a286b18b9c35229d5e3fc9dd398fc19735e585b6d1bc210e1bc6a17b",
+      "sha256": "26e7f3cc2b319a14e9580615c04ae11eacf8362032e29ee3cd69f7b95cf68589",
       "requirementIds": [
         "V7-A11Y-01",
-        "V7-RESP-01"
+        "V7-RESP-01",
+        "V7-TYPE-01"
       ],
       "goldenManualCitations": [
-        "Semantic type and answer status require readable text labels and a stable analysis hierarchy."
+        "Semantic type and answer status require readable text labels; transcript answer material uses task colours while Type 6 receives the persistent red strike."
       ],
       "lineByLineCitations": [
-        "The reference dock presents the active explanation as a compact, readable teaching card."
+        "The 2025 transcript and source surfaces preserve the same A/B/C, Type 5 and Type 6 presentation grammar."
       ],
       "verification": [
-        "Static CSS verification confirms separate authority-status and four-prompt treatments; 15 Safari desktop captures verify the rendered hierarchy."
+        "Safari verifies visible A/B/C highlights and exact Type 6 red strokes inside the related-audio extracts; the full suite produces 16 desktop captures."
+      ]
+    },
+    {
+      "id": "P3-2023-RELATED-AUDIO-PROJECTION",
+      "path": "paper3/2023-b2/curation/podcast-v4.js",
+      "status": "verified",
+      "sha256": "b7f3380e4bcc4bf30597279a8b1d21643e0685f55fa74d203fea35cda87abe35",
+      "requirementIds": [
+        "V7-MEDIA-03",
+        "V7-TYPE-01",
+        "V7-STATE-01",
+        "V7-A11Y-01"
+      ],
+      "goldenManualCitations": [
+        "A supplied transcript must retain clause-level task classification and Type 6 rejection marks, while learner-controlled disclosure state remains explicit and persistent."
+      ],
+      "lineByLineCitations": [
+        "The reference transcript projects A/B/C answer evidence and red-struck non-answer clauses from the same classification ledger rather than a second summary layer."
+      ],
+      "verification": [
+        "Safari verifies six default-open sections labelled 收起相關錄音內容, a persisted manual close labelled 顯示相關錄音內容, 10 Task A marks, 7 Task B marks, 9 Task C marks and 18 exact Type 6 strikes."
       ]
     },
     {
@@ -5372,7 +5394,7 @@
       "id": "P3-2023-STAGE4-CONTROLLER",
       "path": "paper3/2023-b2/curation/reference/interactions.js",
       "status": "verified",
-      "sha256": "d66fed042879944837755e1c1ff0aa8bbb92488163be43b73361a67467f2a5fe",
+      "sha256": "896ce9d7b922206bd2d8053006d21a0c3f7a2dedf014395732c90224d8ce8c34",
       "requirementIds": [
         "V7-NAV-01",
         "V7-PROG-01",
@@ -5381,13 +5403,13 @@
         "V7-NOTE-02"
       ],
       "goldenManualCitations": [
-        "Earlier-stage state must remain cumulative, final-stage completion must persist, and an unapproved next stage must not be entered."
+        "Earlier-stage state must remain cumulative, and every transcript projection must resolve from one approved sentence classification rather than drift between views."
       ],
       "lineByLineCitations": [
         "The established stage rail separates saved completion from the active unit and preserves prerequisite work on direct entry."
       ],
       "verification": [
-        "Safari verifies prerequisite projection, six-page decoration on every Stage 4 render, real keyboard Next/Previous, first/middle/final reloads, final completion persistence, reload-safe disabled Next, and disabled Stage 5 rail/filter."
+        "Safari verifies the shared sentence resolver across guided transcript and note-sheet extracts, prerequisite projection, six-page decoration, keyboard navigation, reloads, final completion persistence and the disabled Stage 5 rail/filter."
       ]
     },
     {
