@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2022-stage4-atomic-20261203-v1`
+Compliance revision: `paper3-2022-stage4-atomic-plus-current-main-20261203-v1`
 
 ## 2021 B2 complete production release
 
@@ -91,16 +91,18 @@ The 2019 B2 Stage 3 listening controller follows the established 2025 bidirectio
 
 Stage 4 now starts after the Boss Letter. It contains all 208 atomic Fact File lines on physical pages 5–11 and excludes Situation, Contents, the Boss Letter and Podcast because those sources are already taught in Stages 1–3. Every unit displays all four canonical analysis fields verbatim: 208 units × 4 fields = 832 exact fields with zero omissions. The UI fails closed if an authority field is ever absent instead of inventing replacement analysis. Each step targets the smallest exact native source range; no full page or whole-paragraph textual fallback is accepted. The v8→v9 migration restores Stage 4 by stable unit ID, filters the 27 removed Boss Letter records and preserves compatible Stage 1–5 work.
 
+Direct Stage 4 selection now projects every native annotation from Step 1 through the selected cutoff independently of completion. Selecting Step 208 reveals all 208 stable annotation IDs, including all 11 physical-page-11 records; returning to Step 1 hides the later 207 marks. This visual projection does not modify `evidenceCompleted`, enter any bank evidence or bypass the final missing-step gate. Text ranges that cannot be wrapped safely use responsive per-line translucent overlays anchored inside their owning Fact File page, translation text is excluded from range offsets, and lazy visual evidence receives a semantic outline. Advancing within one physical Fact File page preserves the learner's manual scroll position; crossing to a new page aligns that page once at the fixed reading offset.
+
 The Stage 3 Chromium regression starts from blank storage, verifies all 107 English/Chinese transcript pairs, seeks across cues 9–28, confirms the exact multiline generated poster note, rewinds to cue 9, verifies generated-state removal with learner text preserved, seeks through cue 101 to verify multiline film-budget content in both the field and evidence card, reloads an old one-line saved block to prove safe migration, and seeks forward again to prove single-instance regeneration. The Stage 4 authority verifier matches 208/208 units and 832/832 fields against the 6,555-line canonical Markdown. The browser suite traverses all 208 units, rejects broad source targets, verifies first/middle/mobile states, proves stable-ID migration and reports zero console, page or resource errors.
 
 | Evidence ID | File | Verified scope |
 |---|---|---|
-| `P3-2019-P4-INDEX` | `paper3/2019-b2/index.html` | Cache-busted v9 controller/styles for the complete-analysis and multiline-note release |
-| `P3-2019-P3-CONTROLLER` | `paper3/2019-b2/super-curation.js` | Forward/backward Stage 3 projection, semicolon-preserving multiline blocks, hidden completed-note button, 208-unit Stage 4 boundary, four-field verbatim analysis, exact source targeting and stable-ID v8→v9 migration |
-| `P3-2019-P3-STYLES` | `paper3/2019-b2/super-curation.css` | Preserved generated-note line breaks plus readable, responsive four-field Stage 4 fidelity treatment |
+| `P3-2019-P4-INDEX` | `paper3/2019-b2/index.html` | Cache-busted v9 controller/styles for the complete-analysis, cumulative-jump, aligned-annotation and page-stable-scroll release |
+| `P3-2019-P3-CONTROLLER` | `paper3/2019-b2/super-curation.js` | Forward/backward Stage 3 projection, semicolon-preserving multiline blocks, 208-unit Stage 4 boundary, four-field verbatim analysis, stable-ID migration, page-owned annotations and physical-page scroll stability |
+| `P3-2019-P3-STYLES` | `paper3/2019-b2/super-curation.css` | Preserved generated-note line breaks plus readable inline, page-anchored per-line overlay and visual-evidence Stage 4 annotations |
 | `P3-2019-P3-SEEK-TEST` | `tools/test-2019-b2-stage3-seek-projection.cjs` | Blank-state Chromium proof of 107 cue translations, forward/rewind projection, multiline rendering, label removal, legacy-save migration and idempotent regeneration |
 | `P3-2019-P4-AUTHORITY-TEST` | `tools/paper3/verify-2019-b2-stage4-analysis-fidelity.mjs` | Literal 208-unit and 832-field equality against the canonical 2019 analysis Markdown |
-| `P3-2019-P4-BROWSER-TEST` | `tools/test-2019-b2-stage4-complete-analysis.cjs` | Exhaustive 208-unit payload/target audit, first/middle/mobile rendering, v8→v9 migration and zero browser errors |
+| `P3-2019-P4-BROWSER-TEST` | `tools/test-2019-b2-stage4-complete-analysis.cjs` | Exhaustive 208-unit payload/target audit, direct Step 1→208→1 projection, page-owned overlay bounds, same-page scroll preservation, next-page fixed alignment, mobile rendering, migration and zero browser errors |
 
 ## 2020 B2 historical decision
 
@@ -846,6 +848,18 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2023-STAGE4-SOURCE-FOCUS`: the active exact text/visual target controls Next and Previous motion; detours focus only the destination header, then return to the original sentence. Reduced-motion users receive immediate positioning.
 - Browser evidence: Safari 18.5 verifies six present and visible pages at the first, middle and final saved positions; page 5→6 Next movement changes the scroll position visibly and settles the page-6 target inside the readable viewport; page 6→8→6 detour/return retains all pages; 428 steps pass forward and reverse; reloads preserve the correct active page; 15 screenshots were visually reviewed; no browser errors occurred.
 - Content and gate preservation: the authority remains 428 units with the same page/type/status totals, Stages 1–3 remain cumulative and Stage 5 remains locked. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`; the artifact therefore remains `UNCERTIFIED`.
+
+
+## 2023 B2 — related-audio disclosure and transcript annotations
+
+- Release: `paper3-2023-b2-related-audio-collapsed-20261203-v2`.
+- Defects corrected: the first related-audio release defaulted all six extracts open and automatically saved that state. This contradicted the learner-controlled disclosure requirement. The copied transcript text also originally omitted the task-colour and Type 6 layers already present in the guided Stage 3 review.
+- `P3-2023-RELATED-AUDIO-PROJECTION`: all six extracts now start closed and display `顯示相關錄音內容`. Only a learner action opens an individual extract and changes its control to `收起相關錄音內容`. A versioned preference key deliberately ignores the old automatically written open state while preserving future genuine learner choices. Each English clause resolves through the approved Stage 3 sentence classifier, so the extract cannot drift from the guided transcript.
+- `P3-2023-STAGE4-CURATION-STYLES`: related transcript clauses use cyan Task A, yellow Task B, rose Task C, green Type 5 and the persistent red Type 6 strike. These marks are visible independently of the active cue.
+- `P3-2023-STAGE4-CONTROLLER`: the single sentence resolver is shared with the note-sheet projection; no source wording, translation, task decision or cue timing changed.
+- `P3-2023-STAGE4-INDEX`: the deterministic single-file reader was rebuilt from the corrected source modules.
+- Browser evidence: Safari 18.5 first seeds all six faulty legacy open keys, then verifies six default-closed controls labelled `顯示相關錄音內容`. It manually opens William Puddle’s extract, verifies the V2 preference and `收起相關錄音內容`, and confirms 10 Task A marks, 7 Task B marks, 9 Task C marks and 18 exact Type 6 strikes. The same run passes all 428 Stage 4 units forward and reverse, the page 6→8→6 source route, first/middle/final reloads, six-page continuity, the locked Stage 5 boundary and zero browser errors; 16 screenshots are produced in total.
+- Review status: this release changes only the projection of existing approved classifications. Native-reader, student-without-marking-scheme and project-owner reviews were not newly performed and remain `NOT RUN`; the artifact remains `UNCERTIFIED`.
 
 
 ## 2016 B2 Super Curation — cumulative Stage 1–4 annotations

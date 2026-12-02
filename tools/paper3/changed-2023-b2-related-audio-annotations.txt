@@ -1,0 +1,8 @@
+docs/paper3/PAPER3_COMPLIANCE_REPORT.md
+paper3/2023-b2/curation/index.html
+paper3/2023-b2/curation/podcast-v4.js
+paper3/2023-b2/curation/reference/curation.css
+paper3/2023-b2/curation/reference/interactions.js
+tools/paper3/changed-2023-b2-related-audio-annotations.txt
+tools/paper3/paper3-compliance.json
+tools/paper3/test-2023-b2-stage4-safari.mjs

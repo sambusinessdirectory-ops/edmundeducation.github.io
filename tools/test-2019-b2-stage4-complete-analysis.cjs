@@ -88,6 +88,78 @@ const normalize = value => String(value || '')
     await page.screenshot({ path: path.join(qaDir, 'stage4-first-fact-line.png') });
 
     const select = page.locator('[data-evidence-jump]');
+    const firstProjection = await page.evaluate(() => ({
+      completed: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceCompleted,
+      bank: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().bank,
+      revealed: [...new Set([...document.querySelectorAll('.gm-source-mark[data-unit].is-revealed')].map(node => node.dataset.unit))],
+    }));
+    assert.deepEqual(firstProjection.completed, []);
+    assert.deepEqual(firstProjection.bank, { 8: [], 9: [], 10: [] });
+    assert.deepEqual(firstProjection.revealed, [inventory.first]);
+    await select.selectOption(String(inventory.ids.length - 1));
+    const finalProjection = await page.evaluate(() => ({
+      completed: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceCompleted,
+      bank: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().bank,
+      revealed: [...new Set([...document.querySelectorAll('.gm-source-mark[data-unit].is-revealed')].map(node => node.dataset.unit))],
+      page11: [...new Set([...document.querySelectorAll('.gm-source-mark[data-unit].is-revealed')].filter(node => {
+        const unit = window.EDMUND_2019_B2_SOURCE_UNITS.units.find(item => item.id === node.dataset.unit);
+        const overrides = new Map([['2019-B2-U0152',6],['2019-B2-U0275',10],['2019-B2-U0278',10],['2019-B2-U0290',10],['2019-B2-U0291',10],['2019-B2-U0292',10]]);
+        return (overrides.get(unit?.id) || unit?.page) === 11;
+      }).map(node => node.dataset.unit))],
+    }));
+    assert.deepEqual(finalProjection.completed, [], 'jumping must not fabricate completion');
+    assert.deepEqual(finalProjection.bank, { 8: [], 9: [], 10: [] }, 'jumping must not fabricate bank evidence');
+    const missingProjectedIds = inventory.ids.filter(id => !finalProjection.revealed.includes(id));
+    assert.equal(finalProjection.revealed.length, inventory.ids.length, `Step 208 must reveal exactly one annotation identity per source unit; missing ${missingProjectedIds.join(', ')}`);
+    assert.deepEqual(new Set(finalProjection.revealed), new Set(inventory.ids), 'Step 208 must project every annotation through the current cutoff');
+    assert.equal(finalProjection.page11.length, 11, 'all eleven final-page annotations must be visible at Step 208');
+    const overlayAlignment = await page.evaluate(() => {
+      const overlays = [...document.querySelectorAll('.gm-source-overlay')];
+      const misplaced = overlays.flatMap(node => {
+        const host = node.closest('.paper-page');
+        const expectedId = `page-${node.dataset.sourcePage}`;
+        if (!host || host.id !== expectedId) return [{ unit: node.dataset.unit, host: host?.id || null, expectedId }];
+        const mark = node.getBoundingClientRect(), page = host.getBoundingClientRect(), tolerance = 2;
+        return mark.left < page.left - tolerance || mark.right > page.right + tolerance || mark.top < page.top - tolerance || mark.bottom > page.bottom + tolerance
+          ? [{ unit: node.dataset.unit, host: host.id, mark: { left: mark.left, top: mark.top, right: mark.right, bottom: mark.bottom }, page: { left: page.left, top: page.top, right: page.right, bottom: page.bottom } }]
+          : [];
+      });
+      return { count: overlays.length, misplaced };
+    });
+    assert.ok(overlayAlignment.count > 0, 'persistent non-inline annotations must exist');
+    assert.deepEqual(overlayAlignment.misplaced, [], 'persistent annotations must remain inside their own fact-file page coordinate box');
+    await page.screenshot({ path: path.join(qaDir, 'stage4-step-208-cumulative-annotations.png'), fullPage: true });
+    await page.locator('#page-11').screenshot({ path: path.join(qaDir, 'stage4-step-208-page-11-annotations.png') });
+
+    const page11Start = inventory.ids.length - inventory.pageCounts[11];
+    await select.selectOption(String(page11Start));
+    await page.waitForTimeout(300);
+    const manualScrollBefore = await page.evaluate(() => ({ y: window.scrollY, pageTop: document.querySelector('#page-11').getBoundingClientRect().top }));
+    await page.evaluate(() => window.scrollBy(0, 260));
+    await page.waitForTimeout(100);
+    const manualScrollAfter = await page.evaluate(() => ({ y: window.scrollY, pageTop: document.querySelector('#page-11').getBoundingClientRect().top }));
+    const manualScroll = { before: manualScrollBefore, after: manualScrollAfter };
+    assert.ok(manualScrollAfter.y - manualScrollBefore.y >= 250, `manual scrolling must remain available inside one fact-file page: ${JSON.stringify(manualScroll)}`);
+    const samePageBefore = await page.evaluate(() => ({ y: window.scrollY, max: document.documentElement.scrollHeight - innerHeight, pageTop: document.querySelector('#page-11').getBoundingClientRect().top }));
+    await page.locator('#gm-next-step').click();
+    await page.waitForFunction(expected => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceIndex === expected, page11Start + 1);
+    await page.waitForTimeout(80);
+    const samePageAfter = await page.evaluate(() => ({ y: window.scrollY, max: document.documentElement.scrollHeight - innerHeight, pageTop: document.querySelector('#page-11').getBoundingClientRect().top }));
+    assert.ok(Math.abs(samePageAfter.y - samePageBefore.y) <= 1, `next step on the same fact-file page moved the viewport: ${JSON.stringify({ manualScroll, before: samePageBefore, after: samePageAfter, delta: samePageAfter.y - samePageBefore.y })}`);
+
+    await select.selectOption(String(page11Start - 1));
+    await page.waitForTimeout(100);
+    await page.evaluate(() => window.scrollBy({ top: 220, behavior: 'auto' }));
+    await page.locator('#gm-next-step').click();
+    await page.waitForFunction(expected => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceIndex === expected, page11Start);
+    const pageTransition = await page.evaluate(() => ({
+      top: document.querySelector('#page-11').getBoundingClientRect().top,
+      expected: innerWidth <= 1099 ? 150 : 174,
+    }));
+    assert.ok(Math.abs(pageTransition.top - pageTransition.expected) <= 2, `entering the next fact-file page aligned it at ${pageTransition.top}px instead of ${pageTransition.expected}px`);
+    await select.selectOption('0');
+    const rewoundProjection = await page.evaluate(() => [...new Set([...document.querySelectorAll('.gm-source-mark[data-unit].is-revealed')].map(node => node.dataset.unit))]);
+    assert.deepEqual(rewoundProjection, [inventory.first], 'jumping back to Step 1 must hide later annotations without deleting progress');
     const targetKinds = {};
     for (let index = 0; index < inventory.ids.length; index += 1) {
       await select.selectOption(String(index));

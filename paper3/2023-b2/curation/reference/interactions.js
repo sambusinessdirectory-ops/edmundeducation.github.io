@@ -222,6 +222,10 @@
     if (hit) return {type:5,explanation:cueHelp[hit.j] || '記下錄音脈絡，再核對是否屬於寫作要求。'};
     return {type:5,explanation:'保留講者及前後文，核對後續更新；沒有證實前不要當作可直接採用的內容。'};
   }
+  // The note-sheet's related-audio extracts are another projection of this
+  // same approved sentence ledger. Expose the resolver so those extracts do
+  // not maintain a second, potentially divergent set of task decisions.
+  window.reviewRole23=reviewRole;
   const reviewId = unit => `review:${unit.turn}:${unit.part}`;
   let lastReview = -1, lastReviewLanguage = '';
   function resetTranscriptTurn23(row,turnIndex) {
