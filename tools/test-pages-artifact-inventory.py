@@ -23,6 +23,7 @@ class ArtifactInventoryTests(unittest.TestCase):
                 root / "docs" / "paper3" / "PAPER3_COMPLIANCE_REPORT.md",
                 root / "docs" / "paper3" / "2023_B2_STAGE4_SOURCE_MAPPING.md",
                 root / "docs" / "paper3" / "2023_B2_STAGE4_IMPLEMENTATION_AND_QA.md",
+                root / "docs" / "paper3" / "2018_B2_PART5_SOURCE_MAPPING.md",
                 root / "tools" / "paper3" / "paper3-compliance.json",
                 root / "paper3" / "2023-b2" / "stage4-evidence-ledger.json",
             ]
@@ -34,6 +35,7 @@ class ArtifactInventoryTests(unittest.TestCase):
 
             self.assertTrue(runtime.exists())
             self.assertTrue(all(not item.exists() for item in audit_inputs))
+            self.assertFalse((root / "docs" / "paper3").exists())
 
     def test_removes_generated_editorial_ledgers(self):
         with tempfile.TemporaryDirectory() as directory:
