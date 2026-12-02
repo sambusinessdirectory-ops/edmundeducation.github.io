@@ -14,6 +14,7 @@ The 208 count is source-derived from physical pages 5–11. Situation, Contents,
 - Duplicate prevention uses stable IDs and normalized quotation identity.
 - Task 8/9/10 quick-jumps and the 208-option selector change the view without marking skipped steps complete.
 - A direct jump cumulatively reveals every annotation through the selected cutoff while leaving completion and evidence-bank state untouched; rewinding hides only later annotations.
+- Non-inline annotations are positioned inside their owning Fact File page from translation-free text-node offsets and refresh after font, image or page-size changes; same-page navigation preserves manual scrolling and only a physical page transition realigns the reader.
 - Previous and arbitrary rewind project source marks and bank visibility to the selected cutoff while preserving completion history.
 - One retained cross-source route visits an exact 2019 document and returns to the exact Stage 4 unit; the eight Boss Letter routes remain in Stage 1.
 - The final gate enters Stage 5 only after all 208 units are complete; otherwise it returns to the earliest missing step.
@@ -27,7 +28,7 @@ The 208 count is source-derived from physical pages 5–11. Situation, Contents,
 - Complete-run bank totals: Task 8 = 18, Task 9 = 19, Task 10 = 26.
 - Literal authority audit: 208/208 units and 832/832 analysis fields match the canonical Markdown exactly; zero fields are omitted.
 - Static validation: 53/53 PASS.
-- Focused Stage 4 browser suite: PASS across all 208 units, all four analysis fields per unit, exact native targets, desktop/mobile layouts, v8→v9 migration and zero console/resource errors.
+- Focused Stage 4 browser suite: PASS across all 208 units, all four analysis fields per unit, exact native targets, page-owned overlay bounds, same-page scroll preservation, next-page fixed alignment, desktop/mobile layouts, v8→v9 migration and zero console/resource errors.
 - Full Chromium/Firefox regression: 76/76 PASS.
 - Stage 1 regression: 10/10 PASS.
 - Stage 2 regression: 15/15 PASS.
