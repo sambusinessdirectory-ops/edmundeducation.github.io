@@ -263,6 +263,12 @@
 .notes-evidence-transcript .speech{display:grid;grid-template-columns:86px minmax(0,1fr);gap:7px 10px;padding:9px 0;border-bottom:1px solid #eadfc5}
 .notes-evidence-transcript .speaker{font-size:13px;color:#12616b}
 .notes-evidence-transcript p{margin:0;font:15px/1.6 Georgia,serif}
+.notes-evidence-transcript .curation-transcript-sentence{border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.notes-evidence-transcript .curation-transcript-sentence.curation-transcript-A{background:#8ce7eb}
+.notes-evidence-transcript .curation-transcript-sentence.curation-transcript-B{background:#ffe577}
+.notes-evidence-transcript .curation-transcript-sentence.curation-transcript-C{background:#f7b1be}
+.notes-evidence-transcript .curation-transcript-sentence.curation-transcript-listening{background:#dbecc6}
+.notes-evidence-transcript .curation-transcript-strike .curation-pen-line{background-size:100% 2.5px}
 .notes-evidence-transcript .translation{grid-column:2;color:#43685f;font:13px/1.55 system-ui,-apple-system,"Noto Sans TC",sans-serif}
 :host-context(body.cur23-podcast-active) #page-3 .conference-notes{width:100%;max-width:none;margin:0}
 :host-context(body.cur23-podcast-active) #page-3 .notes-form-body{padding:18px 24px}

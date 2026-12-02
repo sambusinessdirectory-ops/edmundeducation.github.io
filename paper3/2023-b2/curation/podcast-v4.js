@@ -74,10 +74,34 @@ function classificationVisibleV4(config){
   const step=rows.findIndex(row=>row.stage===1&&row.leaf===3&&row.q===config.title);
   return rows[i]?.stage>1||(rows[i]?.stage===1&&step>=0&&i>=step);
 }
+function appendPodcastEvidenceTextV4(target,turnIndex){
+  const turn=transcript[turnIndex],sentences=turn?.sentences||[];
+  if(!turn||!sentences.length||typeof window.reviewRole23!=='function'){target.textContent=turn?.text||'';return}
+  let cursor=0;
+  sentences.forEach((sentence,part)=>{
+    const at=turn.text.indexOf(sentence.text,cursor);
+    if(at<0)return;
+    target.append(document.createTextNode(turn.text.slice(cursor,at)));
+    const unit={turn:turnIndex,part,sentence:sentence.text,speaker:sentence.speaker||turn.speaker,start:sentence.start,end:sentence.end};
+    const role=window.reviewRole23(unit),span=document.createElement('span');
+    span.className='curation-transcript-sentence is-revealed';
+    span.dataset.transcriptType=String(role.type);
+    if(role.type>=1&&role.type<=3)span.classList.add(`curation-transcript-${'ABC'[role.type-1]}`);
+    else if(role.type===5)span.classList.add('curation-transcript-listening');
+    if(role.type===6){
+      span.classList.add('curation-transcript-strike','curation-strike');
+      const pen=document.createElement('span');pen.className='curation-pen-line';pen.textContent=sentence.text;span.append(pen);
+    }else span.textContent=sentence.text;
+    target.append(span);cursor=at+sentence.text.length;
+  });
+  target.append(document.createTextNode(turn.text.slice(cursor)));
+}
 function makeEvidenceV4(sheet,config){
   const field=sheet.querySelector('#notes-'+config.id);if(!field||sheet.querySelector('[data-notes-section="'+config.id+'"]'))return;
   const details=document.createElement('details');details.className='notes-evidence';details.dataset.notesSection=config.id;
-  const summary=document.createElement('summary');summary.textContent='顯示相關錄音內容';summary.setAttribute('aria-label',config.title+'：顯示或收起相關錄音內容');
+  const preferenceKey='cur23-notes-evidence-open:'+config.id,stored=safePodcastReadV4(preferenceKey);
+  details.open=stored===null||stored==='1';
+  const summary=document.createElement('summary');summary.textContent=details.open?'收起相關錄音內容':'顯示相關錄音內容';summary.setAttribute('aria-label',config.title+'：顯示或收起相關錄音內容');
   const content=document.createElement('div');content.className='notes-evidence-content';
   const scope=document.createElement('p');scope.className='notes-evidence-scope';scope.textContent=config.tasks?'三篇寫作 · '+config.tasks.split('').map(task=>'Task '+task).join(' + '):'聆聽筆記 · 不納入三篇寫作';
   const tip=document.createElement('p');tip.className='notes-evidence-tip';tip.textContent=config.tip;
@@ -90,12 +114,12 @@ function makeEvidenceV4(sheet,config){
     const item=transcript[turn];if(!item)continue;
     const line=document.createElement('div');line.className='speech';
     const speaker=document.createElement('strong');speaker.className='speaker';speaker.textContent=item.speaker;
-    const text=document.createElement('p');text.textContent=item.text;line.append(speaker,text);
+    const text=document.createElement('p');appendPodcastEvidenceTextV4(text,turn);line.append(speaker,text);
     if(zhTurns[turn-6]){const spacer=document.createElement('span'),translation=document.createElement('p');translation.className='translation';translation.textContent=zhTurns[turn-6];line.append(spacer,translation)}
     box.append(line);
   }
   content.append(scope,tip,play,box);details.append(summary,content);
-  details.addEventListener('toggle',()=>summary.textContent=details.open?'收起相關錄音內容':'顯示相關錄音內容');field.before(details);
+  details.addEventListener('toggle',event=>{summary.textContent=details.open?'收起相關錄音內容':'顯示相關錄音內容';if(event.isTrusted)safePodcastWriteV4(preferenceKey,details.open?'1':'0')});field.before(details);
 }
 function ensurePodcastSemanticsV4(sheet){
   const headings=[...sheet.querySelectorAll('.notes-form-body>h3')],fields=[...sheet.querySelectorAll('.notes-form-body>textarea')];
