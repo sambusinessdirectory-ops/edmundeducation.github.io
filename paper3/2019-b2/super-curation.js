@@ -67,6 +67,21 @@
   const escape=value=>String(value??'').replace(/[&<>'"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
   const wordCount=value=>(String(value||'').trim().match(/[A-Za-z]+(?:[’'-][A-Za-z]+)*/g)||[]).length;
   const formatTime=seconds=>`${Math.floor(seconds/60)}:${String(Math.floor(seconds%60)).padStart(2,'0')}`;
+  const formatGeneratedContentPoints=value=>String(value||'').replace(/;[^\S\r\n]+/g,';\n');
+  function generatedBlockIndex(value,line){
+    const text=String(value||''),block=String(line||'');if(!block)return -1;
+    let index=text.indexOf(block);
+    while(index>=0){const end=index+block.length;if((index===0||text[index-1]==='\n')&&(end===text.length||text[end]==='\n'))return index;index=text.indexOf(block,index+1);}
+    return -1;
+  }
+  const hasExactGeneratedBlock=(value,line)=>generatedBlockIndex(value,line)>=0;
+  function replaceExactGeneratedBlock(value,line,replacement=''){
+    const text=String(value||''),index=generatedBlockIndex(text,line);if(index<0)return text;
+    let before=text.slice(0,index),after=text.slice(index+String(line).length);
+    if(replacement)return `${before}${replacement}${after}`;
+    if(before.endsWith('\n'))before=before.slice(0,-1);else if(after.startsWith('\n'))after=after.slice(1);
+    return `${before}${after}`.replace(/^\n+|\n+$/g,'');
+  }
   const categoryPageDefinitions=[
     {page:5,title:'FilmTalk Forum 完整討論',initial:'Boss letter 先指向 FilmTalk Forum，為 Task 9 尋找電影主題與觀眾反應；先標 Task 9。',revision:'前半段的主題與 metal-noodles 觀眾反應支援 Task 9；後半段的 Netflix 與共同觀影爭論則支援 Task 10。',tasks:[9,10],initialTasks:[9]},
     {page:6,title:'委員會會議紀錄',initial:'Boss letter 指向會議紀錄處理 Brighthouse 場地報告，先標 Task 8。',revision:'台口尺寸、輪椅上台需要、預算取向和場地疑慮都要和 site visit、政府規例及錄音核對；這頁只支援 Task 8。',tasks:[8],initialTasks:[8]},
@@ -140,7 +155,10 @@
     clean.unitId=evidenceUnits[clean.evidenceIndex].id;
     clean.bank={8:[],9:[],10:[]};for(const task of [8,9,10])clean.bank[task]=[...new Set(Array.isArray(saved.bank?.[task])?saved.bank[task].filter(id=>evidenceBankableIds.has(id)&&unitById.get(id)?.tasks.includes(task)):[])];
     clean.notes=saved.notes&&typeof saved.notes==='object'?{...saved.notes}:{};
-    clean.generatedNotes={};if(saved.generatedNotes&&typeof saved.generatedNotes==='object')for(const [id,value] of Object.entries(saved.generatedNotes))if(NOTE_IDS.has(id)&&typeof value==='string')clean.generatedNotes[id]=value.slice(0,2000);
+    clean.generatedNotes={};if(saved.generatedNotes&&typeof saved.generatedNotes==='object')for(const [id,value] of Object.entries(saved.generatedNotes))if(NOTE_IDS.has(id)&&typeof value==='string'){
+      const previous=value.slice(0,2000),formatted=formatGeneratedContentPoints(previous);clean.generatedNotes[id]=formatted;
+      if(previous!==formatted&&typeof clean.notes[id]==='string'&&hasExactGeneratedBlock(clean.notes[id],previous))clean.notes[id]=replaceExactGeneratedBlock(clean.notes[id],previous,formatted);
+    }
     clean.noteRevealed=[...new Set(Array.isArray(saved.noteRevealed)?saved.noteRevealed.filter(id=>NOTE_IDS.has(id)):[])];
     clean.heardCues=[...new Set(Array.isArray(saved.heardCues)?saved.heardCues.filter(validCue):[])].sort((a,b)=>a-b);
     clean.categories={};if(saved.categories&&typeof saved.categories==='object')for(const [id,value] of Object.entries(saved.categories))if(categoryPageStepIds.has(id)&&Array.isArray(value))clean.categories[id]=[...new Set(value.map(Number).filter(task=>[8,9,10].includes(task)))];
@@ -477,16 +495,16 @@
   bindFloatingWindow($('#gm-transcript-window'),'transcript');bindFloatingWindow($('#gm-model-preview'),'preview');renderTranscriptWindow();
   const handleViewportChange=()=>{clampWindow($('#gm-transcript-window'));clampWindow($('#gm-model-preview'));trackSpotlight();const panel=currentExplorerPanel();if(panel)requestAnimationFrame(()=>drawCurrentRoute(panel));};addEventListener('resize',handleViewportChange);visualViewport?.addEventListener('resize',handleViewportChange);
   function restoreNativeNoteSheet(){if(nativeNoteSheet&&nativeNoteAnchor.parentNode&&nativeNoteSheet.parentNode!==nativeNoteAnchor.parentNode)nativeNoteAnchor.parentNode.insertBefore(nativeNoteSheet,nativeNoteAnchor.nextSibling);}
-  function removeExactGeneratedLine(value,line){const lines=String(value||'').split('\n');const index=lines.findIndex(item=>item===line);if(index>=0)lines.splice(index,1);return lines.join('\n').replace(/^\n+|\n+$/g,'');}
+  function removeExactGeneratedLine(value,line){return replaceExactGeneratedBlock(value,line);}
   function setNoteTransactionActive(active){const next=$('#gm-next-step');if(next){next.disabled=active;next.setAttribute('aria-busy',String(active));}shell.classList.toggle('is-note-typing',active);}
   function cancelNoteTyping({restore=false,reason='Learner input cancelled generated typing; the current edit was preserved.'}={}){if(!noteTyping)return;const current=noteTyping;clearInterval(current.timer);if(restore){current.field.value=current.before;state.notes[current.id]=current.before;}else state.notes[current.id]=current.field.value;current.field.classList.remove('gm-note-writing');noteTyping=null;setNoteTransactionActive(false);save();const audio=$('#gm-audio');if(audio)updateAudioState(audio);announce(reason);}
   function completeGeneratedNote(id,field,before,line){const prefix=before.trim()?`${before.replace(/\n+$/,'')}\n`:'';field.value=`${prefix}${line}`;state.notes[id]=field.value;state.generatedNotes[id]=line;if(!state.noteRevealed.includes(id))state.noteRevealed.push(id);field.classList.remove('gm-note-writing');noteTyping=null;setNoteTransactionActive(false);save();updateAudioState($('#gm-audio'));announce(`${id} suggested line completed in the authentic note field.`);}
-  function typeSuggestedNote(id){const note=noteDefinitions.find(item=>item.id===id),field=$(`[data-curation-note="${id}"]`);if(!note||!field||!state.heardCues.includes(note.cue))return;if(noteTyping)cancelNoteTyping();const line=note.check;if(String(field.value).split('\n').includes(line)){state.generatedNotes[id]=line;if(!state.noteRevealed.includes(id))state.noteRevealed.push(id);save();updateAudioState($('#gm-audio'));announce(`${id} already contains the exact generated line; replay did not duplicate it.`);return;}const before=field.value;field.classList.add('gm-note-writing');field.focus({preventScroll:true});field.setSelectionRange(field.value.length,field.value.length);setNoteTransactionActive(true);const reveal=$(`[data-reveal-note="${id}"]`);if(reveal){reveal.disabled=true;reveal.textContent='正在寫入…';}if(reduceMotion){completeGeneratedNote(id,field,before,line);return;}let count=0;noteTyping={id,field,before,line,timer:null};noteTyping.timer=setInterval(()=>{if(!noteTyping||noteTyping.id!==id)return;count=Math.min(line.length,count+2);const prefix=before.trim()?`${before.replace(/\n+$/,'')}\n`:'';field.value=`${prefix}${line.slice(0,count)}`;field.setSelectionRange(field.value.length,field.value.length);field.scrollTop=field.scrollHeight;state.notes[id]=field.value;if(count>=line.length){clearInterval(noteTyping.timer);completeGeneratedNote(id,field,before,line);}},28);}
+  function typeSuggestedNote(id){const note=noteDefinitions.find(item=>item.id===id),field=$(`[data-curation-note="${id}"]`);if(!note||!field||!state.heardCues.includes(note.cue))return;if(noteTyping)cancelNoteTyping();const line=formatGeneratedContentPoints(note.check);if(hasExactGeneratedBlock(field.value,line)){state.generatedNotes[id]=line;if(!state.noteRevealed.includes(id))state.noteRevealed.push(id);save();updateAudioState($('#gm-audio'));announce(`${id} already contains the exact generated line; replay did not duplicate it.`);return;}const before=field.value;field.classList.add('gm-note-writing');field.focus({preventScroll:true});field.setSelectionRange(field.value.length,field.value.length);setNoteTransactionActive(true);const reveal=$(`[data-reveal-note="${id}"]`);if(reveal){reveal.disabled=true;reveal.textContent='正在寫入…';}if(reduceMotion){completeGeneratedNote(id,field,before,line);return;}let count=0;noteTyping={id,field,before,line,timer:null};noteTyping.timer=setInterval(()=>{if(!noteTyping||noteTyping.id!==id)return;count=Math.min(line.length,count+2);const prefix=before.trim()?`${before.replace(/\n+$/,'')}\n`:'';field.value=`${prefix}${line.slice(0,count)}`;field.setSelectionRange(field.value.length,field.value.length);field.scrollTop=field.scrollHeight;state.notes[id]=field.value;if(count>=line.length){clearInterval(noteTyping.timer);completeGeneratedNote(id,field,before,line);}},28);}
   function prepareNativeNoteSheet(){
     if(!nativeNoteSheet)return;
     for(const note of noteDefinitions){const field=$(`[data-note="3-${note.id}"]`,nativeNoteSheet);if(!field)continue;field.id=`gm-native-note-${note.id}`;field.dataset.curationNote=note.id;field.value=state.notes[note.id]||'';
       const label=field.closest('label')||field.previousElementSibling;const labelId=`gm-native-note-label-${note.id}`;if(label){label.id=labelId;field.setAttribute('aria-labelledby',labelId);}else field.setAttribute('aria-label',note.label);
-      let panel=$(`[data-note-card="${note.id}"]`,nativeNoteSheet);if(!panel){panel=document.createElement('div');panel.className='gm-native-evidence';panel.dataset.noteCard=note.id;panel.innerHTML=`<small>Evidence gate: 完成 cue ${note.cue+1}</small><button class="gm-btn" data-reveal-note="${note.id}" disabled>寫入建議筆記</button><div class="gm-note-check">${escape(note.check)}</div>`;field.insertAdjacentElement('afterend',panel);}
+      let panel=$(`[data-note-card="${note.id}"]`,nativeNoteSheet);if(!panel){panel=document.createElement('div');panel.className='gm-native-evidence';panel.dataset.noteCard=note.id;panel.innerHTML=`<small>Evidence gate: 完成 cue ${note.cue+1}</small><button class="gm-btn" data-reveal-note="${note.id}" disabled>寫入建議筆記</button><div class="gm-note-check">${escape(formatGeneratedContentPoints(note.check))}</div>`;field.insertAdjacentElement('afterend',panel);}
       if(!field.dataset.gmBound){field.dataset.gmBound='1';field.addEventListener('input',event=>{if(noteTyping?.id===note.id&&event.isTrusted)cancelNoteTyping();state.notes[note.id]=field.value;save();});field.addEventListener('focus',()=>shell.classList.add('is-native-note-focused'));field.addEventListener('blur',()=>shell.classList.remove('is-native-note-focused'));}
     }
   }
@@ -602,8 +620,8 @@
       const cue=listeningData.cues[note.cue];
       if(!cue||cue.end>time+.06||!state.heardCues.includes(note.cue))continue;
       const field=$(`[data-curation-note="${note.id}"]`);if(!field)continue;
-      const line=note.check,lines=String(field.value||'').split('\n');
-      if(!lines.includes(line)){
+      const line=formatGeneratedContentPoints(note.check);
+      if(!hasExactGeneratedBlock(field.value,line)){
         const prefix=field.value.trim()?`${field.value.replace(/\n+$/,'')}\n`:'';
         field.value=`${prefix}${line}`;
       }

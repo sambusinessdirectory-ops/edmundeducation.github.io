@@ -52,6 +52,7 @@ const server = http.createServer((request, response) => {
     const times = await page.evaluate(() => ({
       start: Math.ceil(window.EDMUND_2019_B2_LISTENING.cues[9].start * 10) / 10,
       poster: Math.ceil(window.EDMUND_2019_B2_LISTENING.cues[28].end * 10) / 10,
+      filmBudget: Math.ceil(window.EDMUND_2019_B2_LISTENING.cues[101].end * 10) / 10,
     }));
     await page.locator('[data-audio-seek]').fill(String(times.poster));
     await page.waitForTimeout(80);
@@ -62,8 +63,9 @@ const server = http.createServer((request, response) => {
     }));
     assert.deepEqual(forward.state.heardCues, Array.from({ length: 20 }, (_, index) => index + 9));
     assert.ok(forward.state.listenCompleted.includes('guide-poster'));
-    assert.equal(forward.state.generatedNotes.poster, 'Correct URL: www.isvms.hk; QR code at the bottom-left corner.');
-    assert.equal(forward.poster, 'My own note\nCorrect URL: www.isvms.hk; QR code at the bottom-left corner.');
+    assert.equal(forward.state.generatedNotes.poster, 'Correct URL: www.isvms.hk;\nQR code at the bottom-left corner.');
+    assert.equal(forward.poster, 'My own note\nCorrect URL: www.isvms.hk;\nQR code at the bottom-left corner.');
+    assert.equal(await page.locator('[data-note-card="poster"] .gm-note-check').innerText(), 'Correct URL: www.isvms.hk;\nQR code at the bottom-left corner.');
 
     await page.locator('[data-audio-seek]').fill(String(times.start));
     await page.waitForTimeout(80);
@@ -80,8 +82,37 @@ const server = http.createServer((request, response) => {
     await page.waitForTimeout(80);
     const replayed = await page.locator('[data-curation-note="poster"]').inputValue();
     assert.equal(replayed.split('\n').filter(line => line.startsWith('Correct URL:')).length, 1);
+
+    await page.locator('[data-audio-seek]').fill(String(times.filmBudget));
+    await page.waitForTimeout(80);
+    const expectedFilmBudget = 'Studios focus resources on blockbusters for bigger profits;\nhuge marketing campaigns leave low-budget filmmakers unable to compete.';
+    const multiline = await page.evaluate(() => ({
+      state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
+      field: document.querySelector('[data-curation-note="film-budget"]').value,
+      evidence: document.querySelector('[data-note-card="film-budget"] .gm-note-check').innerText,
+    }));
+    assert.equal(multiline.state.generatedNotes['film-budget'], expectedFilmBudget);
+    assert.equal(multiline.field, expectedFilmBudget);
+    assert.equal(multiline.evidence, expectedFilmBudget);
+
+    await page.evaluate(oldLine => {
+      const key = 'edmund-paper3-2019-b2-curation-v8';
+      const envelope = JSON.parse(localStorage.getItem(key));
+      const slot = String(envelope.activeSlot);
+      envelope.slots[slot].generatedNotes['film-budget'] = oldLine;
+      envelope.slots[slot].notes['film-budget'] = `Learner note\n${oldLine}`;
+      localStorage.setItem(key, JSON.stringify(envelope));
+    }, expectedFilmBudget.replace('\n', ' '));
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('[data-curation-note="film-budget"]');
+    const migrated = await page.evaluate(() => ({
+      state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
+      field: document.querySelector('[data-curation-note="film-budget"]').value,
+    }));
+    assert.equal(migrated.state.generatedNotes['film-budget'], expectedFilmBudget);
+    assert.equal(migrated.field, `Learner note\n${expectedFilmBudget}`);
     assert.equal(errors.length, 0, errors.join('\n'));
-    console.log(JSON.stringify({ status: 'PASS', forward, backward, replayed }, null, 2));
+    console.log(JSON.stringify({ status: 'PASS', forward, backward, replayed, multiline, migrated }, null, 2));
   } finally {
     await browser.close();
     server.close();

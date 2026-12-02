@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2016-b2-super-curation-stage5-v3-unified-journey",
-  "scope": "Completed 2016 DSE Paper 3 B2 Super Curation Stages 1–5, including the 241-step continuous-source Stage 4 route and the 133-step Stage 5 journey, merged with the latest governed Paper 3 evidence on main.",
+  "release": "paper3-2019-b2-stage3-multiline-notes-v1",
+  "scope": "2019 DSE Paper 3 B2 Stage 3 multiline generated-note release: every semicolon-separated content point starts on its own line in the authentic note field, green evidence display and note mirror; existing one-line generated blocks migrate without changing learner-authored text; bidirectional seek projection and all 107 Traditional Chinese transcript comparisons remain verified",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1493,7 +1493,7 @@
     "node tools/e2e-2016-b2-super-curation-part5.mjs"
   ],
   "result": "verified",
-  "revision": "paper3-2016-b2-stage4-v5-continuous-source-runs",
+  "revision": "paper3-2019-b2-stage3-multiline-notes-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1766,7 +1766,7 @@
       "id": "P3-2019-P3-CONTROLLER",
       "path": "paper3/2019-b2/super-curation.js",
       "status": "verified",
-      "sha256": "40499b5eb2b6fc625745b3e686df1a3b097cb94ca5a84628eb4439db7eb0f615",
+      "sha256": "bb8659ae49759eeddc27c70ab7b3555b9e2b7a028622f1d0ef84a6d47ae30c0d",
       "requirementIds": [
         "V7-PLAYER-01",
         "V7-MEDIA-03",
@@ -1786,21 +1786,42 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 bidirectional media-time projection, authentic note-field ownership, learner/generated note separation, aligned Traditional Chinese comparison and English-copy-only rejection ink"
+        "Golden Manual v8.2 bidirectional media-time projection, authentic note-field ownership, separately readable content points, learner/generated note separation, aligned Traditional Chinese comparison and English-copy-only rejection ink"
       ],
       "lineByLineCitations": [
-        "The actual 2025 Stage 3 controller projects every passed cue and generated note during intentional forward seeking, removes downstream generated state during rewind, and keeps translation as a separate transcript display layer."
+        "The actual 2025 Stage 3 controller projects every passed cue and generated note during intentional forward seeking, keeps distinct content points readable, removes downstream generated state during rewind, and keeps translation as a separate transcript display layer."
       ],
       "verification": [
         "node --check paper3/2019-b2/super-curation.js",
-        "node tools/test-2019-b2-stage3-seek-projection.cjs"
+        "node tools/test-2019-b2-stage3-seek-projection.cjs — verifies semicolon-preserving multiline generation, legacy-save migration, learner-text preservation, rewind and replay"
+      ]
+    },
+    {
+      "id": "P3-2019-P3-STYLES",
+      "path": "paper3/2019-b2/super-curation.css",
+      "status": "verified",
+      "sha256": "1338146756a18e86d4a4f8c504b06acc19d994abe680c55ffa5074a8b0f533e2",
+      "requirementIds": [
+        "V7-NOTE-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Generated content points must remain individually readable in the authentic note surface and its non-destructive evidence mirrors."
+      ],
+      "lineByLineCitations": [
+        "The 2025 presentation grammar keeps generated evidence visually separated without changing its underlying wording or ownership."
+      ],
+      "verification": [
+        "Chromium computed rendering preserves the generated newline after every semicolon in both the green evidence card and note mirror while the native textarea retains literal newline characters."
       ]
     },
     {
       "id": "P3-2019-P3-SEEK-TEST",
       "path": "tools/test-2019-b2-stage3-seek-projection.cjs",
       "status": "verified",
-      "sha256": "d0068ce9bab2d327f108b8f5bddf9a3e92ea580895358e5e6a6e4e361a43b06c",
+      "sha256": "80e52939f0ab766b9c0010357873d4fd1e9b349af04ac8c0108c446d4a0714f8",
       "requirementIds": [
         "V7-MEDIA-03",
         "V7-NOTE-02",
@@ -1817,7 +1838,7 @@
         "The 2025 Stage 3 acceptance pattern validates crossed-cue state, passed-note restoration and deterministic rewind against the real listening UI."
       ],
       "verification": [
-        "Chromium from blank storage verifies 107 transcript/translation pairs, cues 9-28 forward projection, exact authentic-field note generation, rewind removal with learner text preserved, and single-instance regeneration."
+        "Chromium from blank storage verifies 107 transcript/translation pairs, cues 9-101 forward projection, exact semicolon-preserving multiline field and evidence rendering, rewind removal with learner text preserved, legacy one-line save migration, and single-instance regeneration."
       ]
     },
     {
