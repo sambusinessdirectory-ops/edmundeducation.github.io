@@ -1,4 +1,4 @@
-# 2017 B2 Stage 4 route specification v2
+# 2017 B2 Stage 4 route specification v3
 
 Status: independently derived route oracle for the Stage 4 rearrangement. This specification is distinct from the runtime sequence and follows the cross-paper protocol in the 2012 Stage 4 Golden Manual v1.2.
 
@@ -40,13 +40,15 @@ Already-reached Stage 3 material:
 | 6 | A | `df-alison-reply` | Stage 2 A | Direct answer to Norman | Earlier would reveal the correction before the question | Complete all 15 units; one backward comparison to Ripple |
 | 7 | A | `df-forwarding-email` | Stage 2 A | Wraps and forwards the completed exchange | Must follow both nested messages | Complete all 8 units |
 | 8 | A | `df-skype-chat` | Stage 2 A | Latest dated Task A discussion | Earlier would break the dated staff-development chain | Complete all 36 units |
-| 9 | A boundary | `2017-review-stage3-task-a-mall` | Completed Stage 3 field `3-3` | All approved A sources are now complete | Earlier would imply incomplete A closure | Review only; do not replay or rewrite Stage 3 |
-| 10 | B | `df-real-estate-article` | First Boss Task B source route; Stage 2 B | Begins recent achievements | Not in A; must precede C despite later C discovery | Complete all 19 units; discover B→B+C only at the coral trigger |
-| 11 | B | `df-flora-extract` | Second Boss Task B source route; Stage 2 B | Supplies species background after achievements | Printed p.4 does not override Boss task flow | Complete all 13 units |
-| 12 | B boundary | `2017-review-stage3-task-b-island` | Completed Stage 3 field `3-4` | All approved B sources are now complete | Earlier would review the final 70%/protection decisions before the printed background is evaluated | Review only; do not replay or rewrite Stage 3 |
-| 13 | C | `df-team-minutes` | First Task C Boss route; Stage 2 C | Establishes final ceremony decisions | Must follow A/B lines and precede personalisation | Complete all 40 units; legal backward comparison to the article |
-| 14 | C | `df-mariana-profile` | Second Task C Boss route; Stage 2 C | Matches Mariana’s interests/beliefs to already-known duties | Before minutes would select persuasion without knowing the invitation arrangement | Complete all 19 units; legal backward comparison to the minutes |
-| 15 | final | `2017-data-final-verification` | Aggregate audit | All sources and boundaries are complete | Never before substantive evidence | Completion remains fail-closed |
+| 9 | A podcast reading | Three field `3-3` arguments | Stage 3 obtained and saved the mall points | The complete A document line now provides the context needed to judge the recording arguments | Earlier would transfer uncross-checked notes; later would place A evidence inside Task B | Read exact quote and saved note; curate into A bank; no audio replay |
+| 10 | A boundary | `2017-review-stage3-task-a-mall` | Completed Stage 3 field `3-3` plus three Stage 4 readings | All approved A documents and podcast arguments are now complete | Earlier would imply incomplete A closure | Cumulative review only; no replay or note rewriting |
+| 11 | B | `df-real-estate-article` | First Boss Task B source route; Stage 2 B | Begins recent achievements | Not in A; must precede C despite later C discovery | Complete all 19 units; discover B→B+C only at the coral trigger |
+| 12 | B | `df-flora-extract` | Second Boss Task B source route; Stage 2 B | Supplies species background after achievements | Printed p.4 does not override Boss task flow | Complete all 13 units |
+| 13 | B podcast reading | Six field `3-4` arguments | Stage 3 obtained and saved the island points | The B documents have established the conservation context and the obsolete 50% figure | Earlier would transfer uncross-checked notes; later would place B evidence inside Task C | Read exact quote and saved note; curate into B bank; no audio replay |
+| 14 | B boundary | `2017-review-stage3-task-b-island` | Completed field `3-4` plus six Stage 4 readings | All approved B documents and podcast arguments are complete | Earlier would omit the 70% and protection decisions | Cumulative review only; preserve rejected 50% versus final 70% |
+| 15 | C | `df-team-minutes` | First Task C Boss route; Stage 2 C | Establishes final ceremony decisions | Must follow A/B lines and precede personalisation | Complete all 40 units; legal backward comparison to the article |
+| 16 | C | `df-mariana-profile` | Second Task C Boss route; Stage 2 C | Matches Mariana’s interests/beliefs to already-known duties | Before minutes would select persuasion without knowing the invitation arrangement | Complete all 19 units; legal backward comparison to the minutes |
+| 17 | final | `2017-data-final-verification` | Aggregate audit | All sources and boundaries are complete | Never before substantive evidence | Completion remains fail-closed |
 
 Canonical displayed ranges, including structural steps:
 
@@ -60,20 +62,24 @@ Canonical displayed ranges, including structural steps:
 | 73–89 | `df-alison-reply` plus backward Ripple comparison/return |
 | 90–97 | `df-forwarding-email` |
 | 98–133 | `df-skype-chat` |
-| 134 | Task A Stage 3 review |
-| 135–153 | `df-real-estate-article` |
-| 154–166 | `df-flora-extract` |
-| 167 | Task B Stage 3 review |
-| 168–209 | `df-team-minutes` plus article comparison/return |
-| 210–230 | `df-mariana-profile` plus minutes comparison/return |
-| 231 | final audit |
+| 134–136 | Task A podcast-argument readings (3) |
+| 137 | Task A cumulative review |
+| 138–156 | `df-real-estate-article` |
+| 157–169 | `df-flora-extract` |
+| 170–175 | Task B podcast-argument readings (6) |
+| 176 | Task B cumulative review |
+| 177–218 | `df-team-minutes` plus article comparison/return |
+| 219–239 | `df-mariana-profile` plus minutes comparison/return |
+| 240 | final audit |
 
 ## 3. Podcast boundary register
 
 | Review ID | Field | Preceding sources | Following sources | Boundary reason | Projection rule |
 |---|---|---|---|---|---|
-| `2017-review-stage3-task-a-mall` | `3-3` | All eight A sources | Task B article | Cumulative Task A review after the complete A reading line | Display only saved/heard field `3-3`; no playback, cue completion, or note rewriting |
-| `2017-review-stage3-task-b-island` | `3-4` | Article and flora extract | Task C minutes | Cumulative Task B review after the complete B reading line | Display only saved/heard field `3-4`; preserve the rejected 50% and final 70% distinction |
+| `2017-review-stage3-task-a-mall` | `3-3` | All eight A sources and three individual A podcast readings | Task B article | Cumulative Task A review after document and recording evidence are curated | Display saved/heard field `3-3`; no playback or note rewriting |
+| `2017-review-stage3-task-b-island` | `3-4` | Article, flora extract and six individual B podcast readings | Task C minutes | Cumulative Task B review after document and recording evidence are curated | Display saved/heard field `3-4`; preserve rejected 50% versus final 70% |
+
+The nine preceding `podcast-reading` steps are evidence-transfer steps, not a replay of Stage 3. Each opens the original note-sheet evidence, displays the exact recording quote and Stage 3 note, explains its answer use, and only then adds the argument to the progressive Stage 4 bank.
 
 ## 4. Progressive revision register
 
@@ -117,15 +123,16 @@ The evidence text and eligibility decisions are not changed by this rearrangemen
 | `2017-route-minutes-to-mariana-profile-visit` | `2017-route-profile-to-minutes-decision-visit` | Reverse the comparison so its destination has already been read |
 | `2017-route-minutes-to-mariana-profile-return` | `2017-route-profile-to-minutes-decision-return` | Return to the new legal origin |
 
-All 220 substantive source-step IDs, the listening comparison, coral comparison, and final-audit ID remain stable. Incomplete saves preserve only explicitly completed stable IDs; they do not infer completion from the new index. A completed old Stage 4 may map the six replaced structural IDs explicitly and remains complete only when all 231 approved IDs are represented.
+All 220 substantive source-step IDs, the listening comparison, coral comparison, and final-audit ID remain stable. Nine new stable `2017-stage4-read-*` IDs represent the previously missing recording-evidence readings. Incomplete saves preserve only explicitly completed stable IDs; they do not infer completion from a new index. A save from the 231-step build cannot remain falsely complete: schema 6 preserves its completed IDs but requires all nine new reading IDs before Stage 4 is complete.
 
 ## 8. Release assertions
 
-- Exactly 12 substantive sources, 220 source steps, 4 route/return pairs, 2 Stage 3 reviews, and 1 final audit.
-- Exactly 231 displayed steps with unique stable IDs.
+- Exactly 12 substantive sources, 220 source steps, 4 route/return pairs, 9 podcast-argument readings, 2 cumulative reviews, and 1 final audit.
+- Exactly 240 displayed steps with unique stable IDs.
 - Every source is one uninterrupted run, except immediate backward visit/return pairs.
-- Phase order is A → A review → B → B review → C → final audit.
+- Phase order is A documents → 3 A podcast readings → A review → B documents → 6 B podcast readings → B review → C → final audit.
 - The article enters as Stage 2 Task B and gains Task C only at its first exact coral trigger.
 - All four detour destinations have a lower first-read index than their origins.
 - The runtime route is tested against this document, not against its own array.
-- Existing source text, authored analysis, bank decisions, and 220 substantive IDs are unchanged.
+- Task C has no podcast reading because its instruction specifies the Data File only.
+- Existing source text, authored analysis, document-bank decisions, and 220 substantive IDs are unchanged.

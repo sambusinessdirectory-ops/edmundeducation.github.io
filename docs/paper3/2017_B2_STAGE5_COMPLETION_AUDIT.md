@@ -20,7 +20,7 @@ The only unexecuted action is a real authenticated Writing Submission request. L
 
 | Requirement | Evidence | Status |
 |---|---|---|
-| Opening Stage 5 completes Stages 1–4 | 44/16/20/231 stable completion IDs and flags | Pass |
+| Opening Stage 5 completes Stages 1–4 | 44/16/20/240 stable completion IDs and flags | Pass |
 | Requested screen removals | Task brief, content-plan and fact/tone-check steps are absent from Tasks A, B and C | Pass |
 | All Stage 5 steps remain freely accessible | Empty plans, drafts and checklists do not disable Next or direct step selection | Pass |
 | Exact supplied benchmarks | Static byte hash plus exact Task 8–10 runtime reconstruction | Pass |
@@ -40,7 +40,7 @@ The only unexecuted action is a real authenticated Writing Submission request. L
 
 - Static Stage 5 audit: 45 stable steps, 31 sentence/heading units and 27 content points.
 - Browser Stage 5 audit: 23 named checks, 53 source routes, 16 screenshots and zero page/console errors.
-- Full Stage 1→5 journey: 44/16/20/231/45 stable steps in one page session.
+- Full Stage 1→5 journey: 44/16/20/240/45 stable steps in one page session.
 - Stage 1–4 regression tests retain their existing task, audio, evidence, Type 6 and completion behavior.
 
 ## Readiness
