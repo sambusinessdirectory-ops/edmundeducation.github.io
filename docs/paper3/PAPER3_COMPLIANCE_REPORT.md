@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2019-stage4-jump-plus-2022-stage23-and-2023-stage4-continuous-20261203-v1`
+Compliance revision: `paper3-2023-b2-related-audio-annotations-20261203-v1`
 
 ## 2021 B2 complete production release
 
@@ -845,6 +845,18 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2023-STAGE4-SOURCE-FOCUS`: the active exact text/visual target controls Next and Previous motion; detours focus only the destination header, then return to the original sentence. Reduced-motion users receive immediate positioning.
 - Browser evidence: Safari 18.5 verifies six present and visible pages at the first, middle and final saved positions; page 5→6 Next movement changes the scroll position visibly and settles the page-6 target inside the readable viewport; page 6→8→6 detour/return retains all pages; 428 steps pass forward and reverse; reloads preserve the correct active page; 15 screenshots were visually reviewed; no browser errors occurred.
 - Content and gate preservation: the authority remains 428 units with the same page/type/status totals, Stages 1–3 remain cumulative and Stage 5 remains locked. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`; the artifact therefore remains `UNCERTIFIED`.
+
+
+## 2023 B2 — related-audio disclosure and transcript annotations
+
+- Release: `paper3-2023-b2-related-audio-annotations-20261203-v1`.
+- Defects corrected: the six note-sheet transcript extracts did not consistently present their disclosure state, and their copied transcript text omitted the task-colour and Type 6 layers already present in the guided Stage 3 review.
+- `P3-2023-RELATED-AUDIO-PROJECTION`: all six extracts now start open and display `收起相關錄音內容`; a learner may close an individual extract, which changes only that control to `顯示相關錄音內容` and stores the choice. Each English clause resolves through the approved Stage 3 sentence classifier, so the extract cannot drift from the guided transcript.
+- `P3-2023-STAGE4-CURATION-STYLES`: related transcript clauses use cyan Task A, yellow Task B, rose Task C, green Type 5 and the persistent red Type 6 strike. These marks are visible independently of the active cue.
+- `P3-2023-STAGE4-CONTROLLER`: the single sentence resolver is shared with the note-sheet projection; no source wording, translation, task decision or cue timing changed.
+- `P3-2023-STAGE4-INDEX`: the deterministic single-file reader was rebuilt from the corrected source modules.
+- Browser evidence: Safari 18.5 verifies six default-open controls, manual close and persisted label, 10 Task A marks, 7 Task B marks, 9 Task C marks, 18 exact Type 6 strikes, and one focused visual capture. The same run passes all 428 Stage 4 units forward and reverse, the page 6→8→6 source route, first/middle/final reloads, six-page continuity, the locked Stage 5 boundary and zero browser errors; 16 screenshots are produced in total.
+- Review status: this release changes only the projection of existing approved classifications. Native-reader, student-without-marking-scheme and project-owner reviews were not newly performed and remain `NOT RUN`; the artifact remains `UNCERTIFIED`.
 
 
 ## 2016 B2 Super Curation — cumulative Stage 1–4 annotations
