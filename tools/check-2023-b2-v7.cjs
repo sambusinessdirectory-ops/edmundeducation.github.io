@@ -144,6 +144,8 @@ async function auditInitialPodcast(page){
       headingNoise:headings.filter(h=>h.classList.contains('curation-note-noise')).length,
       taskBadges:[...page3.querySelector('#notes-heading-william-video').querySelectorAll('.curation-note-task-badge')].map(node=>node.textContent),
       evidence:page3.querySelectorAll('.notes-evidence').length,
+      evidenceOpen:[...page3.querySelectorAll('.notes-evidence')].filter(section=>section.open).map(section=>section.dataset.notesSection),
+      evidenceLabels:[...page3.querySelectorAll('.notes-evidence>summary')].map(summary=>summary.textContent),
       togglePressed:document.querySelector('#pins')?.getAttribute('aria-pressed'),pinsHidden:document.querySelector('#ticks')?.hidden,
       coverage:{
         first:meta[0].playbackStart,last:meta.at(-1).end,
@@ -163,6 +165,7 @@ async function auditInitialPodcast(page){
   assert.deepEqual(state.fieldIds,['notes-live-study-cook','notes-filming-schedule','notes-food-kinds','notes-william-video','notes-golden-sun','notes-viewers-choice']);
   assert(state.fieldValues.every(value=>value===''),state.fieldValues);assert.deepEqual(state.headingTasks,['AB','B','C']);assert.equal(state.headingNoise,3);
   assert.deepEqual(state.taskBadges,['Task A','Task B']);assert.equal(state.evidence,6);
+  assert.deepEqual(state.evidenceOpen,[]);assert(state.evidenceLabels.every(label=>label==='顯示相關錄音內容'),state.evidenceLabels);
   assert.equal(state.togglePressed,String(!state.pinsHidden));
   assert.equal(state.coverage.first,425.8);assert.equal(state.coverage.last,838.79);assert.equal(state.coverage.contiguous,true);assert.equal(state.coverage.sourceInside,true);
   assert(Math.abs(state.coverage.duration-(838.79-425.8))<.01,state.coverage);
@@ -257,6 +260,13 @@ async function auditListeningJourney(page){
     const expected=await page.evaluate(index=>({text:podcastCueMetaV7[index].text,destination:'notes-'+podcastCueMetaV7[index].field,end:podcastCueMetaV7[index].end,start:podcastCueMetaV7[index].playbackStart}),index);
     assert.equal(transaction.text,expected.text);assert.equal(transaction.destination,expected.destination);
     assert(Math.abs(transaction.audioTime-expected.end)<.08,{transaction,expected});assert.equal(transaction.playbackStart,expected.start);
+    if(index===15){
+      const cue17Disclosure=await page.evaluate(()=>{
+        const section=document.querySelector('.native-reader-host').shadowRoot.querySelector('[data-notes-section="viewers-choice"]');
+        return {cue:cueIndex+1,open:section.open,label:section.querySelector('summary').textContent};
+      });
+      assert.deepEqual(cue17Disclosure,{cue:17,open:false,label:'顯示相關錄音內容'});
+    }
   }
   assert.equal(new Set(ledger.map(entry=>entry.cueId)).size,17);
   const values=await page.evaluate(()=>Object.fromEntries([...document.querySelector('.native-reader-host').shadowRoot.querySelectorAll('.note-sheet textarea')].map(field=>[field.id,field.value])));

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2023-b2-no-cue-auto-open-20261203-v3",
+  "release": "paper3-2023-b2-no-cue-auto-open-20261203-v4",
   "scope": "2023 B2 related-audio correction: all six note-sheet extracts remain collapsed through initial render, restored audio state and every cue transition, including Cue 17; both V6 fallback and V7 owner may focus the destination field but may not mutate its disclosure; only a learner summary action opens a section. Preserve task highlights, Type 6 strikes, the continuous six-page Stage 4 surface, all 428 units and the locked Stage 5 boundary.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
@@ -1498,7 +1498,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2023-b2-no-cue-auto-open-20261203-v3",
+  "revision": "paper3-2023-b2-no-cue-auto-open-20261203-v4",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -5537,13 +5537,14 @@
       "id": "P3-2023-STAGE4-CROSS-BROWSER-GATE",
       "path": "tools/check-2023-b2-v7.cjs",
       "status": "verified",
-      "sha256": "4705dd431dc1e47b287b2373d96853931b260efb984b61f6628cf081f02d6f14",
+      "sha256": "3c2875516fa4383d54647a73dd2129b6b660b93d43cfecb2b34b6c6cfae2b9ae",
       "requirementIds": [
         "V7-TEST-01",
         "V7-TEST-02",
         "V7-NAV-01",
         "V7-STATE-01",
         "V7-MEDIA-03",
+        "V7-ROUTE-01",
         "V8-SRC-03"
       ],
       "goldenManualCitations": [
@@ -5553,7 +5554,7 @@
         "The production-reference pattern validates cumulative projection, every atomic unit, forward state, restored state and cross-browser listening independently."
       ],
       "verification": [
-        "The CI gate now requires 428 unique authority units, 414 text targets, 14 visual targets, exact page totals, every unit through real Next routing, final completion without Stage 5, and the unchanged Chromium/Firefox/WebKit Stage 1-3 Podcast contracts."
+        "The CI gate requires all six related-audio controls to start closed with 顯示相關錄音內容, then plays the real 17-cue journey and asserts that arrival at Cue 17 leaves Viewer’s Choice closed. It also requires 428 unique authority units, 414 text targets, 14 visual targets, exact page totals, every unit through real Next routing, final completion without Stage 5, and the Chromium/Firefox/WebKit Stage 1-3 Podcast contracts."
       ]
     },
     {
