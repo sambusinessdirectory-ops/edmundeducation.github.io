@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-stage4-alignment-scroll-plus-2023-related-audio-collapsed-20261203-v2",
-  "scope": "Combined non-overlapping Paper 3 release: preserve the 2019 B2 Stage 4 annotation alignment and same-page scroll correction; correct the 2023 B2 related-audio disclosure so all six note-sheet extracts default collapsed, ignore the faulty release's automatically written open preference, open only after a learner action, reuse the approved Stage 3 sentence resolver for Task A/B/C and Type 5 projection, apply Type 6 red strike at exact clause level, and retain the continuous six-page Stage 4 surface, all 428 units and locked Stage 5 boundary.",
+  "release": "paper3-2023-b2-no-cue-auto-open-20261203-v3",
+  "scope": "2023 B2 related-audio correction: all six note-sheet extracts remain collapsed through initial render, restored audio state and every cue transition, including Cue 17; both V6 fallback and V7 owner may focus the destination field but may not mutate its disclosure; only a learner summary action opens a section. Preserve task highlights, Type 6 strikes, the continuous six-page Stage 4 surface, all 428 units and the locked Stage 5 boundary.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1498,7 +1498,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-stage4-alignment-scroll-plus-2023-related-audio-collapsed-20261203-v2",
+  "revision": "paper3-2023-b2-no-cue-auto-open-20261203-v3",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -5268,7 +5268,7 @@
       "id": "P3-2023-STAGE4-INDEX",
       "path": "paper3/2023-b2/curation/index.html",
       "status": "verified",
-      "sha256": "ae496c213f2703fe30408e6bce4f84126a36b324c2ac6a4a2e9171520abb5414",
+      "sha256": "3c56e0347c060e2321296c110c10fb88c5eb7f3041a9fd847857b7df327270bc",
       "requirementIds": [
         "V7-GOV-01",
         "V7-NAV-01",
@@ -5283,7 +5283,7 @@
         "The 2025 reference keeps the stage rail, source surface, exact analysis card and cumulative state inside one production reader."
       ],
       "verification": [
-        "The deterministic builder embeds all 428 authority units, the continuous pages 5-10 source surface and the default-collapsed related-audio correction; static validation plus the 428-forward/428-reverse Safari gate pass."
+        "The deterministic builder embeds all 428 authority units, the continuous pages 5-10 source surface and the no-cue-auto-open correction in both Podcast runtime layers; static validation plus the 428-forward/428-reverse Safari gate pass."
       ]
     },
     {
@@ -5370,10 +5370,30 @@
       ]
     },
     {
+      "id": "P3-2023-PODCAST-V6-FOCUS",
+      "path": "paper3/2023-b2/curation/podcast-v6.js",
+      "status": "verified",
+      "sha256": "9e7a01e123dd9764a734e4aa6e16f91e83d30636efa5cc841c8be35f457bbd5e",
+      "requirementIds": [
+        "V7-MEDIA-03",
+        "V7-STATE-01",
+        "V7-A11Y-01"
+      ],
+      "goldenManualCitations": [
+        "Automatic cue focus may identify and scroll to a note destination but must not override a learner-controlled disclosure."
+      ],
+      "lineByLineCitations": [
+        "The reference keeps playback focus, transcript follow and learner disclosure as separate states."
+      ],
+      "verification": [
+        "Static mutation audit confirms the V6 fallback no longer writes the related-audio details.open property during cue focus."
+      ]
+    },
+    {
       "id": "P3-2023-CUMULATIVE-PODCAST",
       "path": "paper3/2023-b2/curation/podcast-v7.js",
       "status": "verified",
-      "sha256": "d7a05bacef2ce24ffbfd67cb1bdcf321d3d492082fb1724952077990883c0d9d",
+      "sha256": "016e245a2589340270db4f578da6573262cdae250eee702ac414b106c8a95b19",
       "requirementIds": [
         "V7-MEDIA-03",
         "V7-NOTE-02",
@@ -5381,13 +5401,13 @@
         "V7-STATE-02"
       ],
       "goldenManualCitations": [
-        "Later-stage cumulative projection must use deterministic cue completion and generated-note state without falsely moving a normal fresh Stage 3 entry past Cue 1."
+        "Later-stage cumulative projection must use deterministic cue completion and generated-note state without overriding a learner-controlled related-audio disclosure."
       ],
       "lineByLineCitations": [
         "The 2025 Podcast controller separates current playback position, completed cue projection and generated notes so later stages can reuse reached evidence safely."
       ],
       "verification": [
-        "Direct Stage 3 remains at Cue 1 with empty notes; direct Stage 4/5 stores Cue 17 completion, all generated note fields and a reload-safe V7 audio snapshot."
+        "The browser gate drives the V7 owner directly to Cue 17 and verifies Viewer’s Choice remains closed with 顯示相關錄音內容; only the subsequent trusted summary click opens it. Direct Stage 3 and later-stage cumulative audio state remain unchanged."
       ]
     },
     {

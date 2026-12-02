@@ -1,0 +1,7 @@
+docs/paper3/PAPER3_COMPLIANCE_REPORT.md
+paper3/2023-b2/curation/index.html
+paper3/2023-b2/curation/podcast-v6.js
+paper3/2023-b2/curation/podcast-v7.js
+tools/paper3/changed-2023-b2-no-cue-auto-open.txt
+tools/paper3/paper3-compliance.json
+tools/paper3/test-2023-b2-stage4-safari.mjs
