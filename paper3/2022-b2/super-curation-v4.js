@@ -706,6 +706,7 @@
     wrapExactPhrase(unit, phrase, "curation-essay-structure");
   });
 
+  const playbackRates = [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.5, 3];
   const blank = () => ({
     sequenceVersion: 4,
     chapter: "boss",
@@ -720,6 +721,9 @@
     categories: {},
     spotlight: true,
     dialogue: false,
+    translation: false,
+    pins: false,
+    speed: 1,
     updated: Date.now(),
   });
   function sanitize(raw) {
@@ -760,6 +764,9 @@
           n.categories[key] = [...new Set(value.filter((t) => "ABC".includes(t)))];
     n.spotlight = raw.spotlight !== false;
     n.dialogue = raw.dialogue === true;
+    n.translation = raw.translation === true;
+    n.pins = raw.pins === true;
+    n.speed = playbackRates.includes(Number(raw.speed)) ? Number(raw.speed) : 1;
     return n;
   }
   function migrateLegacy() {
@@ -775,6 +782,9 @@
         migrated.chapter = chapters.some((ch) => ch.id === old.chapter) ? old.chapter : "boss";
         migrated.spotlight = old.spotlight !== false;
         migrated.dialogue = old.dialogue === true;
+        migrated.translation = old.translation === true;
+        migrated.pins = old.pins === true;
+        migrated.speed = playbackRates.includes(Number(old.speed)) ? Number(old.speed) : 1;
         for (const task of "ABC")
           migrated.drafts[task] = typeof old.drafts?.[task] === "string" ? old.drafts[task].slice(0, 30000) : "";
         slots[i] = migrated;
@@ -932,16 +942,14 @@
     row.dataset.transcriptIndex = String(i);
     row.dataset.transcriptId = line.id;
     row.dataset.curationType = String(line.type);
-    row.append(
-      make("strong", "", line.speaker + ": "),
-      document.createTextNode(line.text),
-      make("span", "translation", line.translation),
-    );
+    const speaker = make("strong", "curation-transcript-speaker", line.speaker + ": "),
+      copy = make("span", "curation-transcript-copy", line.text),
+      translation = make("span", "translation", line.translation);
+    row.append(speaker, copy, translation);
     if (line.type === 6) {
-      const translation = $(".translation", row);
       const ink = make("span", "curation-pen-line");
-      while (row.firstChild && row.firstChild !== translation) ink.append(row.firstChild);
-      row.insertBefore(ink, translation);
+      while (copy.firstChild) ink.append(copy.firstChild);
+      copy.append(ink);
     }
     transcriptSectionBody.append(row);
   });
@@ -951,9 +959,11 @@
       step.target = $(`[data-transcript-id="${step.line.id}"]`, transcript) || audio;
     });
   translate.addEventListener("click", () => {
-    const show = transcript.classList.toggle("show-translation");
-    translate.setAttribute("aria-pressed", String(show));
-    translate.textContent = show ? "隱藏中文" : "中文對照";
+    state.translation = !state.translation;
+    transcript.classList.toggle("show-translation", state.translation);
+    translate.setAttribute("aria-pressed", String(state.translation));
+    translate.textContent = state.translation ? "隱藏中文" : "中文對照";
+    persist();
   });
   function fitPanel(panel) {
     if (panel.hidden) return;
@@ -1039,7 +1049,7 @@
     '" step="0.1" value="0" aria-label="錄音進度"><span class="curation-player-pins" id="curation-player-pins" hidden></span></span><output class="curation-player-time">0:00 / 7:25</output><label class="curation-player-speed">速度 <select aria-label="播放速度"></select></label>';
   document.body.append(player);
   const speed = $("select", player);
-  [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.5, 3].forEach((rate) => {
+  playbackRates.forEach((rate) => {
     const o = make("option", "", rate + "×");
     o.value = String(rate);
     speed.append(o);
@@ -1085,6 +1095,7 @@
   let open = false,
     lastStep = "",
     playbackCue = null,
+    boundarySeekTarget = null,
     noteTimer = null,
     noteTyping = false;
   const current = () => steps[state.chapter][state.positions[state.chapter]];
@@ -1307,7 +1318,11 @@
   function completeCue(step) {
     if (!state.heard.includes(step.id)) state.heard.push(step.id);
     audio.pause();
+    boundarySeekTarget = step.cue.at;
     audio.currentTime = step.cue.at;
+    setTimeout(() => {
+      if (boundarySeekTarget === step.cue.at) boundarySeekTarget = null;
+    }, 1000);
     playbackCue = null;
     writeCue(step);
     syncNotes();
@@ -1404,6 +1419,17 @@
       }
     }
   }
+  function focusPodcastNoteSheet() {
+    const sheet = $("#page-3 .conference-notes") || $("#page-3 .notes-form-body") || $("#page-3");
+    if (!sheet) return;
+    const page = sheet.closest(".paper-page");
+    if (page?.hidden) $('[data-filter="' + page.dataset.kind + '"]')?.click();
+    requestAnimationFrame(() => {
+      const stageBottom = stage.hidden ? 0 : stage.getBoundingClientRect().bottom,
+        top = sheet.getBoundingClientRect().top + scrollY - stageBottom - 16;
+      scrollTo({ top: Math.max(0, top), behavior: reduced() ? "instant" : "smooth" });
+    });
+  }
   audio.addEventListener("play", () => {
     if (!playbackCue)
       playbackCue =
@@ -1434,17 +1460,30 @@
     seekOrigin = Number(audio.dataset.lastStableTime || audio.currentTime || 0);
   });
   audio.addEventListener("seeked", () => {
-    if (!audio.paused) return;
     const destination = audio.currentTime;
-    if (destination < seekOrigin - 0.05) {
-      const future = new Set(
-        data.podcast.cues
-          .filter((cue) => cue.at > destination + 0.06)
-          .map((cue) => "cue-" + cue.id),
-      );
-      state.heard = state.heard.filter((id) => !future.has(id));
-      state.completed = state.completed.filter((id) => !future.has(id));
+    if (
+      boundarySeekTarget !== null &&
+      Math.abs(destination - boundarySeekTarget) < 0.2
+    ) {
+      boundarySeekTarget = null;
+      audio.dataset.lastStableTime = String(destination);
+      return;
     }
+    boundarySeekTarget = null;
+    const reached = new Set(
+        data.podcast.cues
+          .filter((cue) => cue.at <= destination + 0.06)
+          .map((cue) => "cue-" + cue.id),
+      ),
+      cueIds = new Set(data.podcast.cues.map((cue) => "cue-" + cue.id));
+    state.heard = [
+      ...state.heard.filter((id) => !cueIds.has(id)),
+      ...reached,
+    ];
+    state.completed = [
+      ...state.completed.filter((id) => !cueIds.has(id)),
+      ...reached,
+    ];
     playbackCue =
       data.podcast.cues.find((cue) => cue.at > destination + 0.05) || null;
     const transcriptStep = steps.podcast.findLast(
@@ -1644,24 +1683,6 @@
     } else if (s.chapter === "categorize") {
       add(s.note, "curation-process");
       add("先作暫定標記；逐句閱讀或聆聽出現更新時再修正。");
-      const choices = make("fieldset", "curation-category-choices");
-      choices.append(make("legend", "", "這頁支援哪個任務？"));
-      for (const task of "ABC") {
-        const l = make("label"),
-          input = make("input");
-        input.type = "checkbox";
-        input.value = task;
-        input.checked = (state.categories[s.id] || s.tasks).includes(task);
-        input.addEventListener("change", () => {
-          state.categories[s.id] = $$("input:checked", choices).map(
-            (x) => x.value,
-          );
-          persist();
-        });
-        l.append(input, document.createTextNode(" Task " + task));
-        choices.append(l);
-      }
-      actions.append(choices);
     } else if (s.cue) {
       add(
         "從 " +
@@ -1762,10 +1783,16 @@
     bookmark.textContent = bookmarked ? "★" : "☆";
     bookmark.setAttribute("aria-pressed", String(bookmarked));
     $("#curation-prev").disabled = s.index === 0;
+    const podcastComplete =
+      s.chapter === "podcast" &&
+      s.index === steps.podcast.length - 1 &&
+      state.completed.includes(s.id);
     $("#curation-next").disabled =
-      !!(s.cue && !state.heard.includes(s.id)) || noteTyping;
+      !!(s.cue && !state.heard.includes(s.id)) || noteTyping || podcastComplete;
     $("#curation-next").textContent =
-      s.index === steps[state.chapter].length - 1
+      podcastComplete
+        ? "本章已完成 ✓"
+        : s.index === steps[state.chapter].length - 1
         ? ci === 4
           ? "返回第一章 ↺"
           : "完成本章 ✓"
@@ -1804,6 +1831,20 @@
     transcript.hidden = !podcast;
     document.body.classList.toggle("curation-podcast-active", podcast);
     if (podcast) {
+      transcript.classList.toggle("show-translation", state.translation);
+      translate.setAttribute("aria-pressed", String(state.translation));
+      translate.textContent = state.translation ? "隱藏中文" : "中文對照";
+      const pins = $(".curation-player-pins", player);
+      pins.hidden = !state.pins;
+      $(".curation-player-pins-toggle", player).textContent = state.pins
+        ? "隱藏停頓點"
+        : "顯示停頓點";
+      $(".curation-player-pins-toggle", player).setAttribute(
+        "aria-pressed",
+        String(state.pins),
+      );
+      audio.playbackRate = state.speed;
+      speed.value = String(state.speed);
       syncPlayer();
       positionPodcastPanels();
     }
@@ -1866,7 +1907,8 @@
     const id = e.target.closest("[data-chapter]")?.dataset.chapter;
     if (id) {
       state.chapter = id;
-      render();
+      render(id !== "podcast");
+      if (id === "podcast") focusPodcastNoteSheet();
     }
   });
   $("#curation-task-jump").addEventListener("click", (event) => {
@@ -1891,6 +1933,12 @@
       await flyToBank(s);
     if (!state.completed.includes(s.id)) state.completed.push(s.id);
     if (s.index < steps[state.chapter].length - 1) go(s.index + 1);
+    else if (s.chapter === "podcast") {
+      const complete = new Set(state.completed);
+      steps.podcast.forEach((step) => complete.add(step.id));
+      state.completed = [...complete];
+      render(false, true);
+    }
     else {
       state.chapter =
         chapters[
@@ -1992,16 +2040,19 @@
     audio.currentTime = Number(e.target.value);
     syncPlayer();
   });
-  speed.addEventListener(
-    "change",
-    () => (audio.playbackRate = Number(speed.value)),
-  );
+  speed.addEventListener("change", () => {
+    state.speed = Number(speed.value);
+    audio.playbackRate = state.speed;
+    persist();
+  });
   $(".curation-player-pins-toggle", player).addEventListener("click", (e) => {
     const pins = $(".curation-player-pins", player),
       show = pins.hidden;
     pins.hidden = !show;
+    state.pins = show;
     e.currentTarget.textContent = show ? "隱藏停頓點" : "顯示停頓點";
     e.currentTarget.setAttribute("aria-pressed", String(show));
+    persist();
   });
   const activate = (target, e) => {
     if (!open || !target) return;
