@@ -23,6 +23,7 @@ def answer(n, key, label, height=350):
 
 cover = (ROOT / '2023-b1-page-01.html').read_text(encoding='utf-8')
 cover = cover.replace('Part B1', 'Part B2').replace('PART B1', 'PART B2').replace('EASY SECTION', 'DIFFICULT SECTION').replace('乙部一', '乙部二')
+cover = cover.replace('<strong>B1</strong>', '<strong>B2</strong>')
 cover = cover.replace('Part B2 (Tasks 5 – 7)', 'Part B1 (Tasks 5 – 7)').replace('乙部二（任務 5 至 7）', '乙部一（任務 5 至 7）')
 cover = cover.replace('either B2 or B2', 'either B1 or B2').replace('乙部二或乙部二', '乙部一或乙部二')
 put(1, cover)
@@ -140,7 +141,20 @@ reviews = [
         ('O.M.Gosh! What a wonderful course. I’m a fashion blogger and this has already improved my videos. Life’s so much easier now! Also, Jinny, who runs the course, is lovely! Her happy smile kept me motivated day after day.', '時尚博客認為課程改善了影片，導師也親切。'),
         ('This course is absolutely not just for social media stars: I work in PR as well as being a vlogger. Before, I had real trouble communicating in work meetings — not anymore! That purple backdrop was to die for as well — you’ll see what I mean when you log in for the first time. You’re welcome!', '公關與影片博客也受惠，尤其改善了工作會議中的溝通。')]),
     ('Maximise My Money', [('Such a good course — the tips really helped me to maximise my brand and start raking in the profit. I blew my competitors out of the water with deftly-crafted written text and some stunning visuals. Take this together with PR Productions’ course on communication and you’ll be the complete package.', '課程幫助個人品牌盈利，透過精心撰寫的文字與視覺內容勝過競爭對手。')])]
-put(10, '<section class="recreated-page chef-reviews" aria-label="Training course reviews"><h2>Corporate Training: reviews from previous participants</h2><div class="review-list">' + ''.join('<article class="review-block"><h3>' + escape(title) + '</h3>' + ''.join(bi(en, zh) for en, zh in entries) + '</article>' for title, entries in reviews) + '</div><p class="source-end">THIS IS THE LAST PAGE OF THE PART B2 DATA FILE</p></section>')
+reviews_html = ''.join('<article class="review-block"><h3>' + escape(title) + '</h3>' + ''.join(bi(en, zh) for en, zh in entries) + '</article>' for title, entries in reviews)
+reviews_html = reviews_html.replace(
+    'Life’s so much easier now!',
+    'Life’s so much easier now! <span class="review-emoticon review-emoticon-smile" role="img" aria-label="smiling face">☺</span>',
+    1,
+).replace(
+    'You’re welcome!',
+    'You’re welcome! <span class="review-emoticon review-emoticon-wink" role="img" aria-label="winking face">😉</span>',
+    1,
+)
+source_ack = ('<p class="source-ack">Sources of materials used in this paper will be acknowledged '
+              'in the HKDSE Question Papers booklet published by the Hong Kong Examinations and Assessment Authority '
+              'at a later stage.</p><footer class="source-page-furniture"><span>2023-DSE-ENG LANG 3-B2-DF-10</span><span>80</span></footer>')
+put(10, '<section class="recreated-page chef-reviews" aria-label="Training course reviews"><h2>Corporate Training: reviews from previous participants</h2><div class="review-list">' + reviews_html + '</div><p class="source-end">THIS IS THE LAST PAGE OF THE PART B2 DATA FILE</p>' + source_ack + '</section>')
 
 tasks = {11: ('Task 8: Website announcement', '19 marks', 'Write an announcement for the Teen NetChef TV website in support of William Puddle. Use the information from the B2 Data File and your notes. Write around 200 words.', '為 Teen NetChef TV 網站寫公告，支持 William Puddle。運用乙部二資料檔及筆記，約 200 字。', 'Website announcement'), 14: ('Task 9: Staff training email', '17 marks', 'Write an email to inform all staff about training courses. Use the information from the B2 Data File and your notes. Write around 150 words.', '寫電郵通知全體員工培訓課程。運用乙部二資料檔及筆記，約 150 字。', 'Staff training email'), 16: ('Task 10: Video script', '17 marks', 'Write a short script to promote the new streaming TV show Viewer’s Choice. Use the information from the B2 Data File and your notes. Write around 120 words.', '為新串流節目《Viewer’s Choice》撰寫簡短宣傳片劇本。運用乙部二資料檔及筆記，約 120 字。', 'Promotional video script')}
 for n, (title, marks, prompt, zh, label) in tasks.items():

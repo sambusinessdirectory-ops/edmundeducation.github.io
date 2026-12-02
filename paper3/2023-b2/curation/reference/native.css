@@ -468,6 +468,13 @@ h1{font:700 clamp(30px,4.5vw,58px)/1.06 Georgia,serif;margin:10px 0 14px}.hero>p
 @media(max-width:650px){.travel-ad-grid,.travel-fact-columns,.plaza-editor-layout,.plaza-room{grid-template-columns:1fr}.travel-browser-content,.travel-minutes,.travel-fact-file,.travel-press{padding:13px}.beacon-links{grid-template-columns:1fr}.travel-chart{padding:6px}}
 .travel-note-table{table-layout:fixed;max-width:100%;min-width:0}.travel-note-table th,.travel-note-table td{overflow-wrap:anywhere}.travel-note-table input{display:block;max-width:100%;box-sizing:border-box}
 .recreated-page .travel-note-table{min-width:0;width:100%;table-layout:fixed}
+.curation-visual-target{position:relative;outline:4px solid #277b6d;outline-offset:5px;border-radius:5px;animation:curationVisualReveal .7s ease-out both}
+.curation-visual-target::after{content:'視覺單位';position:absolute;z-index:3;top:5px;right:5px;padding:3px 7px;border-radius:999px;background:#17483f;color:#fff;font:800 11px/1.3 system-ui,sans-serif;letter-spacing:.04em}
+.review-emoticon{display:inline-block;margin-left:4px;font-size:1.2em;line-height:1}
+.source-ack{margin-top:18px;font-size:12px;line-height:1.45;color:#52645f}
+.source-page-furniture{display:flex;justify-content:space-between;margin-top:12px;padding-top:8px;border-top:1px solid #aab9b4;font:11px/1.3 Arial,sans-serif;color:#40534e}
+@keyframes curationVisualReveal{from{outline-color:transparent;transform:scale(.985)}to{outline-color:#277b6d;transform:none}}
+@media(prefers-reduced-motion:reduce){.curation-visual-target{animation:none}}
 /* Practice and source overview live outside the reconstructed exam pages. */
 .reader-intro,.reader-transcript,.practice-prep,.reader-model{max-width:900px;margin:0 auto 22px;padding:24px 28px;background:#fffdf8;border:1px solid #cbd9d7;border-radius:15px;box-shadow:0 10px 25px #173c4b0c}
 .reader-intro h1{font:700 clamp(27px,3vw,40px)/1.15 Georgia,serif;margin:0 0 10px;color:#17332d}

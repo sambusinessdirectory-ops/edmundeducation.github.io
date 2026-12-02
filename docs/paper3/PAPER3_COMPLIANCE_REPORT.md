@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2018-b2-complete-production-v1`
+Compliance revision: `paper3-2018-b2-production-2023-stage4-v1`
 
 ## 2018 B2 complete production release
 
@@ -797,3 +797,22 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2023-CUMULATIVE-PODCAST`: the V7 owner exposes an exact final-cue projection while retaining the normal fresh Stage 3 Cue 1 rule and a valid persisted audio time.
 - `P3-2023-CUMULATIVE-CONTROLLER`: direct stage selection applies all prerequisite stable IDs, Podcast cues/reviews, heard facts and stage positions, then commits the save slot synchronously.
 - `P3-2023-CUMULATIVE-GATE`: a fresh browser enters Stage 2, Stage 3, Stage 4 and Stage 5 separately from blank storage without intermediary Next actions, checks all prerequisite counts and notes, reloads immediately on Stage 5, and verifies the same cumulative state. The complete pre-existing 2023 source, transcript, sentence-alignment, Podcast and atomic-unit audits pass in Chromium, Firefox and WebKit.
+
+
+## 2023 B2 — 428-unit Stage 4 authority replacement
+
+- Release: `2023-b2-stage4-authority-v1`.
+- Scope: the user-approved clause-by-clause authority replaces only Stage 4 with 428 atomic units across Data File pages 5–10. Stages 1–3 remain cumulative; Stage 5 is explicitly unavailable.
+- Provenance: authority SHA-256 `be8b8c23eb9e36a0be9c255c33657ec8eb3f5bbea9b2aea3cd1b41808ed8fdaf`; artifact status `UNCERTIFIED`; native-reader, student-without-marking-scheme and project-owner reviews are `NOT RUN`.
+- `P3-2023-STAGE4-INDEX`: generated production reader embeds all 428 units, restored page-10 visual furniture and the Stage 5 gate.
+- `P3-2023-STAGE4-LESSON`: descriptive `sourceUnitId` values own Stage 4 progress while prior stage key paths remain unchanged.
+- `P3-2023-STAGE4-SHELL`: the learner card exposes exact source/visual observation, Traditional Chinese, type, answer status and exactly four authority prompts.
+- `P3-2023-STAGE4-CURATION-STYLES`: authority answer status and prompt hierarchy have explicit readable treatments.
+- `P3-2023-STAGE4-CONTROLLER`: direct Stage 4 preserves prerequisites; final completion persists and cannot enter Stage 5, including after reload.
+- `P3-2023-STAGE4-LAYOUT`: page 10 restores both emoticons, the end notice, source acknowledgement and footer; all visual selector classes exist.
+- `P3-2023-STAGE4-NATIVE-STYLES`: visual focus, page-10 furniture and reduced-motion styles are present without colour-only meaning.
+- `P3-2023-STAGE4-SOURCE-FOCUS`: route visits and returns request visible smooth motion, with immediate positioning for reduced-motion users.
+- `P3-2023-STAGE4-UNITS`: 428 unique IDs, `62/40/71/61/90/104` page totals, `35/99/55/1/167/71` type totals, 414 text units, 14 visual units and four prompts per unit pass the exhaustive static validator.
+- `P3-2023-STAGE4-LEDGER`: the complete generated evidence ledger retains source/page/target/translation/type/status/prompts/order and authority digest for every unit.
+- `P3-2023-STAGE4-CROSS-BROWSER-GATE`: the deployment browser gate now requires the 428-unit authority, all text/visual targets through real Next routing, the final Stage 4 stop, locked Stage 5, and the unchanged cross-browser Stage 1–3 Podcast contracts.
+- Verification: `test-2023-b2-stage4-ledger.py`, JavaScript syntax, Python compilation, `git diff --check`, and the pre-existing 49/49 verbatim/provenance audit pass. Safari 18.5 then passes fresh direct entry, keyboard navigation, first/middle/final reload, 428 units forward and reverse, page-6→page-8→page-6 detour/return, spotlight/translation restoration, the final Stage 5 gate, zero captured browser errors, and 15 wide-desktop screenshots. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`.
