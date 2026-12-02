@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2014-b2-stage4-podcast-review-v1",
-  "scope": "2014 DSE Paper 3 B2 Super Curation Stage 4 with nine individually reviewed writing-relevant Podcast note points in the Boss-directed Task A and Task C sequence, preserved native source order, schema-8 save migration and verified Stage 5 evidence handoff",
+  "release": "2023-b2-cumulative-direct-stage-v1",
+  "scope": "2023 DSE Paper 3 B2 cumulative direct-stage entry: Stage 2 materializes Stage 1, Stage 3 materializes Stages 1-2 while retaining a fresh Cue 1 entry, Stage 4 materializes Stages 1-3 including all listening cues and sentence reviews, and Stage 5 materializes Stages 1-4 with synchronous reload-safe persistence",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1032,7 +1032,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2014-b2-stage4-podcast-review-v1",
+  "revision": "paper3-2023-b2-cumulative-direct-stage-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1059,13 +1059,13 @@
       "id": "P3-2025-ACTUAL-SOURCE",
       "path": "paper3/2025-b2/index.html",
       "status": "available",
-      "note": "Actual 2025 source inspected as an unchanged product reference."
+      "note": "Actual 2025 implementation entry point inspected; Stage 4 controller cache key updated for the route correction."
     },
     {
       "id": "P3-2025-STAGE3-SOURCE",
       "path": "paper3/2025-b2/super-curation.js",
       "status": "available",
-      "note": "Actual Stage 3 player, cue, transcript, state and navigation patterns inspected and left unchanged."
+      "note": "Actual shared controller inspected; Stage 3 behavior is unchanged while Stage 4 route and migration are corrected."
     },
     {
       "id": "P3-2025-LISTENING-SOURCE",
@@ -1089,6 +1089,51 @@
     }
   ],
   "implementationEvidence": [
+    {
+      "id": "P3-2025-P4-INDEX",
+      "path": "paper3/2025-b2/index.html",
+      "status": "verified",
+      "sha256": "53bbb2274bdb3dc3d5fc5f8942dc8f93bc11f665f25e98d64bbcdc5d9196126c",
+      "requirementIds": [
+        "V7-BOOT-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "2012 B2 Stage 4 Golden Manual v1.2 release engineering: cache-safe publication and same-build verification"
+      ],
+      "lineByLineCitations": [
+        "2025 line-by-line source scope and ordered script boot; the production controller is loaded after its audited data helpers"
+      ],
+      "verification": [
+        "The Stage 4 controller cache key is 20261201-stage4-podcast1 and the jsdom oracle loads the unmodified index before executing production assets"
+      ]
+    },
+    {
+      "id": "P3-2025-P4-CONTROLLER",
+      "path": "paper3/2025-b2/super-curation.js",
+      "status": "verified",
+      "sha256": "54f6de983a050b3c16cdb800ed1159607618e6e334014ee0d71a836fbfd74f2a",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-PROG-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "2012 B2 Stage 4 Golden Manual v1.2 §§4-15 and §§34-38: pre-knowledge route derivation, complete-source continuity, paper-specific cumulative Podcast boundaries, legal backward detours, progressive revisions, stable-ID migration, independent oracle and final audit",
+        "2025 B2 Golden Manual v8.2 Stage 4 source-unit authority and paper-specific evidence classifications"
+      ],
+      "lineByLineCitations": [
+        "Overview lines 8-10: initial guesses can differ from close-reading discoveries, current sequence follows the document being read, and bank entries retain origin",
+        "Historical sequence/current Data File order lines 177-235 and state/re-entry lines 463-487: atomic data records, route pairs and versioned cursor restoration"
+      ],
+      "verification": [
+        "Production runtime yields 224 displayed steps: 215 primary source units, four confirmation revisits, two cumulative Podcast readings, one backward detour, one exact return and one final audit across the approved eight-source A-A-A-B-B-B-C-C route",
+        "The Task A Wellness Month review follows the complete A source line; the Task C Parent Involvement review follows the complete C source line; both reference exact real cue IDs, project only reached notes and have no audio cue behavior",
+        "The independent oracle rejects early-C, premature-Podcast, unread-destination and final-state-jump counterfactuals; exact first cross-task evidence triggers the three revisions; all 235 version-4 cursor positions migrate in range to stable IDs"
+      ]
+    },
     {
       "id": "P3-2024-P3-INDEX",
       "path": "paper3/2024-b2/index.html",
@@ -3971,6 +4016,46 @@
       "goldenManualCitations": ["The Stage 5 teaching dock, complete model and evidence bank must remain usable across desktop, narrow and zoomed views."],
       "lineByLineCitations": ["Task-colour keywords, structure marks and semantic source strokes follow the established presentation grammar."],
       "verification": ["Twenty wide, responsive and zoom-equivalent screenshots verify the three-card dock, full essay, task bank and source-preview states; the production 390px evidence-bank header clears the current sentence without overlap."]
+    },
+    {
+      "id": "P3-2023-CUMULATIVE-INDEX",
+      "path": "paper3/2023-b2/curation/index.html",
+      "status": "verified",
+      "sha256": "ca9a0a2e565cd91516c20648862a914cc1d327d59512017e19b8521afb4b7af3",
+      "requirementIds": ["V7-GOV-01", "V7-NAV-01", "V7-STATE-01", "V7-TEST-01"],
+      "goldenManualCitations": ["The generated reader must preserve the governed source modules, five-stage journey and deterministic cumulative state in the deployable artifact."],
+      "lineByLineCitations": ["The 2025 reference keeps the five-stage rail, stable progress state and cumulative evidence projection inside the production reader."],
+      "verification": ["The deterministic builder reproduced the deployable page, and the complete Chromium, Firefox and WebKit release gate passed against the local HTTP artifact."]
+    },
+    {
+      "id": "P3-2023-CUMULATIVE-PODCAST",
+      "path": "paper3/2023-b2/curation/podcast-v7.js",
+      "status": "verified",
+      "sha256": "d7a05bacef2ce24ffbfd67cb1bdcf321d3d492082fb1724952077990883c0d9d",
+      "requirementIds": ["V7-MEDIA-03", "V7-NOTE-02", "V7-STATE-01", "V7-STATE-02"],
+      "goldenManualCitations": ["Later-stage cumulative projection must use deterministic cue completion and generated-note state without falsely moving a normal fresh Stage 3 entry past Cue 1."],
+      "lineByLineCitations": ["The 2025 Podcast controller separates current playback position, completed cue projection and generated notes so later stages can reuse reached evidence safely."],
+      "verification": ["Direct Stage 3 remains at Cue 1 with empty notes; direct Stage 4/5 stores Cue 17 completion, all generated note fields and a reload-safe V7 audio snapshot."]
+    },
+    {
+      "id": "P3-2023-CUMULATIVE-CONTROLLER",
+      "path": "paper3/2023-b2/curation/reference/interactions.js",
+      "status": "verified",
+      "sha256": "77565b3389bfc41668ec3eb18602a6449fb64151f368335fa46f2522d10055e6",
+      "requirementIds": ["V7-NAV-01", "V7-PROG-01", "V7-STATE-01", "V7-STATE-02", "V7-NOTE-02"],
+      "goldenManualCitations": ["Every later stage must expose the cumulative work required from earlier stages, using stable completion IDs and deterministic saved positions."],
+      "lineByLineCitations": ["The established 2025 stage rail reprojects earlier-stage work and keeps durable progress separate from the active teaching step."],
+      "verification": ["Stage buttons materialize every prerequisite row; Stage 4 adds all 17 listening cues and every sentence review; Stage 5 adds every Stage 4 unit; each transition commits the combined slot synchronously for immediate reload."]
+    },
+    {
+      "id": "P3-2023-CUMULATIVE-GATE",
+      "path": "tools/check-2023-b2-v7.cjs",
+      "status": "verified",
+      "sha256": "ca858782e73fb17347d12b8097456d1898476dc70f86a0a664049790272db433",
+      "requirementIds": ["V7-TEST-01", "V7-TEST-02", "V7-NAV-01", "V7-STATE-01", "V7-MEDIA-03"],
+      "goldenManualCitations": ["Acceptance must exercise the real production page, direct stage navigation, reload recovery, audio state and cross-browser behavior."],
+      "lineByLineCitations": ["The production-reference test pattern validates fresh entry, cumulative projection, forward state and restored state independently."],
+      "verification": ["Chromium entered Stage 2, Stage 3, Stage 4 and Stage 5 separately from blank storage without intermediary Next actions and verified all prerequisite rows, 17 cues, all sentence reviews, generated notes and immediate reload; the complete existing 2023 suite also passed Chromium, Firefox and WebKit."]
     }
   ]
 }
