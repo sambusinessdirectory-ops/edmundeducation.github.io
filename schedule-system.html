@@ -1890,6 +1890,15 @@
       font-weight: 850;
     }
     .homework-picker-search { width: 100%; min-height: 42px; }
+    .spelling-homework-options { display: grid; gap: 9px; border: 1px solid rgba(36,74,122,.2); border-radius: 13px; padding: 11px; background: rgba(232,241,251,.86); }
+    .spelling-homework-options[hidden] { display: none; }
+    .spelling-homework-presets { display: flex; flex-wrap: wrap; gap: 6px; }
+    .spelling-homework-presets button { border: 1px solid rgba(36,74,122,.2); border-radius: 999px; padding: 6px 10px; color: #244a7a; background: #fff; cursor: pointer; font-weight: 800; }
+    .spelling-homework-presets button[aria-pressed="true"] { color: #fff; background: #244a7a; }
+    .spelling-homework-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 8px; }
+    .spelling-homework-fields label { display: grid; gap: 4px; color: #476781; font-size: 11px; font-weight: 800; }
+    .spelling-homework-fields select, .spelling-homework-fields input { width: 100%; min-height: 38px; }
+    .spelling-homework-options small { color: #58748c; line-height: 1.45; }
     .homework-picker-results { display: grid; gap: 7px; height: min(244px, 30dvh); max-height: 244px; overflow: auto; overscroll-behavior: contain; }
     .homework-picker-result {
       display: grid;
@@ -2768,6 +2777,20 @@
             <button class="homework-picker-close" type="button" data-close-homework-picker aria-label="關閉練習清單">關閉</button>
           </div>
           <input class="homework-picker-search" data-homework-picker-search type="search" autocomplete="off" placeholder="搜尋題目、年份或卡組…">
+          <section class="spelling-homework-options" data-spelling-homework-options hidden>
+            <div class="spelling-homework-presets" aria-label="常用拼寫功課模式">
+              <button type="button" data-spelling-homework-preset="standard" aria-pressed="true">Standard · 全部</button>
+              <button type="button" data-spelling-homework-preset="random-10" aria-pressed="false">Random 10</button>
+              <button type="button" data-spelling-homework-preset="first-10" aria-pressed="false">First 10</button>
+              <button type="button" data-spelling-homework-preset="ordered" aria-pressed="false">Ordered · 全部</button>
+            </div>
+            <div class="spelling-homework-fields">
+              <label>模式<select data-spelling-homework-mode><option value="standard">Standard · 全部（正常模式）</option><option value="random">Random · 隨機抽卡</option><option value="range">Range · 指定連續範圍</option><option value="ordered">Ordered · 全部依序</option></select></label>
+              <label data-spelling-homework-start-field hidden>由第幾張開始<input data-spelling-homework-start type="number" min="1" max="9999" value="1" inputmode="numeric"></label>
+              <label data-spelling-homework-count-field hidden>卡片數量<input data-spelling-homework-count type="number" min="1" max="9999" value="10" inputmode="numeric"></label>
+            </div>
+            <small data-spelling-homework-mode-note>選擇模組後，學生會以正常隨機次序練習該模組全部卡片。</small>
+          </section>
           <section class="manual-writing-topic-creator" data-manual-writing-topic-creator hidden>
             <strong>立即建立 Writing Submission 題目</strong>
             <small>題目會同時儲存到 Writing Submission 題庫，並立即加入這一格功課。</small>
@@ -2980,7 +3003,7 @@
   <script defer src="eddy-schedule-incomplete-dialogue.js?v=20261127-sounds4"></script>
   <script defer src="eddy-schedule-self-rating-dialogue.js?v=20261101-motivation1"></script>
   <script defer src="eddy-schedule-return-dialogue.js?v=20261111-media1"></script>
-  <script type="module" src="schedule-system.js?v=20261202-fullpage1"></script>
+  <script type="module" src="schedule-system.js?v=20261202-spelling-homework1"></script>
   <script src="student-activity-log.js?v=20260910-1"></script>
   <script defer src="schedule-toolbar.js?v=20261028-1"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>

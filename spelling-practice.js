@@ -3,6 +3,7 @@ import {
   compactDeckLabel,
   createMask,
   isAnswerCorrect,
+  parseSpellingHomeworkAssignment,
   requiredCorrectTotal,
   searchMatches,
   searchTokens,
@@ -92,7 +93,10 @@ function defaultState() {
     attemptEvents: [],
     lastAttempt: null,
     streak: 0,
-    bestStreak: 0
+    bestStreak: 0,
+    assignmentKey: "",
+    assignmentLabel: "",
+    queueMode: "random"
   };
 }
 
@@ -118,8 +122,9 @@ function shuffled(values) {
   return result;
 }
 
-function buildQueue(ids, frequency) {
-  return shuffled(ids.flatMap((id) => Array.from({ length: frequency }, () => id)));
+function buildQueue(ids, frequency, ordered = false) {
+  const queue = Array.from({ length: frequency }, () => ids).flat();
+  return ordered ? queue : shuffled(queue);
 }
 
 function normalizeAnswer(value) {
@@ -254,7 +259,10 @@ function normalizeState(candidate) {
     attemptEvents,
     lastAttempt: lastAttempt?.wordId ? lastAttempt : null,
     streak: Math.max(0, Math.floor(Number(candidate.streak) || 0)),
-    bestStreak: Math.max(0, Math.floor(Number(candidate.bestStreak) || 0))
+    bestStreak: Math.max(0, Math.floor(Number(candidate.bestStreak) || 0)),
+    assignmentKey: String(candidate.assignmentKey || "").slice(0, 500),
+    assignmentLabel: String(candidate.assignmentLabel || "").slice(0, 300),
+    queueMode: candidate.queueMode === "ordered" ? "ordered" : "random"
   };
 }
 
@@ -775,6 +783,7 @@ function practiceMarkup() {
   const advanceProgress = appState.feedback === "correct" ? Math.min(1, Math.max(0, 1 - advanceRemaining / advanceDuration)) : 0;
   return `<section class="spelling-workspace spelling-workspace--practice" data-spelling-app data-spelling-practice data-spelling-completed="${completed}" data-spelling-total="${required}" data-spelling-awaiting-next="${appState.awaitingNext}" data-typing-effects="${appState.typingEffectOn}" data-touch-device="${touchKeyboardDevice()}" data-touch-keyboard="${touchKeyboardActive()}">
     <header class="spelling-practice-header"><button type="button" data-back-to-bank>返回生字庫</button><div class="spelling-practice-header__right"><div class="spelling-practice-metrics"><span>本輪進度 <strong>${completed} / ${required}</strong></span><span>作答時間 <strong data-elapsed>${formatDuration(elapsedSeconds())}</strong></span></div><button class="spelling-touch-keyboard-toggle spelling-touch-only" type="button" data-touch-keyboard-toggle aria-pressed="${appState.touchKeyboardOn}" aria-label="簡易字母鍵盤：${appState.touchKeyboardOn ? "已開啟" : "已關閉"}"><span>簡易鍵盤</span><strong>${appState.touchKeyboardOn ? "開" : "關"}</strong></button><button class="spelling-auto-audio-toggle" type="button" data-auto-audio-toggle aria-pressed="${appState.autoPlayAudio}" aria-label="每題自動讀音：${appState.autoPlayAudio ? "已開啟" : "已關閉"}">${icon("sound")}<span>每題讀音</span><strong>${appState.autoPlayAudio ? "開" : "關"}</strong></button><button class="spelling-typing-effect-toggle" type="button" data-typing-effect-toggle aria-pressed="${appState.typingEffectOn}" aria-label="柔光打字聲效：${appState.typingEffectOn ? "已開啟" : "已關閉"}">${icon("sparkle")}<span>柔光聲效</span><strong>${appState.typingEffectOn ? "開" : "關"}</strong></button></div></header>
+    ${appState.assignmentLabel ? `<p class="spelling-homework-assignment"><strong>HOMEWORK · 指定功課</strong><span>${escapeHtml(appState.assignmentLabel)}</span></p>` : ""}
     <div class="spelling-progress" aria-label="本輪完成 ${percentage}%"><i style="width:${percentage}%"></i></div>
     <main class="spelling-card spelling-card--enter${lengthClass}">
       <div class="spelling-meaning-row"><h1>${escapeHtml(entry.meaning)}</h1><button class="spelling-sound${autoPlayBlocked ? " needs-audio-unlock" : ""}" type="button" data-speak aria-label="播放英文讀音">${icon("sound")}<span>聆聽</span></button></div>
@@ -796,7 +805,7 @@ function completeMarkup() {
   const required = requiredCorrectTotal(appState.selectedIds.length, appState.frequency);
   const accuracy = appState.totalAttempts ? Math.round(appState.totalCorrect / appState.totalAttempts * 100) : 100;
   return `<section class="spelling-workspace spelling-workspace--complete" data-spelling-app data-spelling-complete data-spelling-total="${required}">
-    <div class="spelling-complete-card"><span class="spelling-complete-card__icon">${icon("check")}</span><p class="spelling-eyebrow">ROUND COMPLETE · 本輪完成</p><h1>所有指定拼寫已完成</h1><p>你已累積答對 ${required} 次。答錯的嘗試沒有被計入完成次數。</p><div class="spelling-complete-stats"><div><strong>${appState.selectedIds.length}</strong><span>個生字／詞組</span></div><div><strong>${appState.frequency}</strong><span>每項答對次數</span></div><div><strong>${accuracy}%</strong><span>作答準確率</span></div><div><strong>${formatDuration(elapsedSeconds())}</strong><span>完成時間</span></div></div><div class="spelling-complete-actions"><button class="spelling-primary" type="button" data-repeat>${icon("replay")} 再練一次</button><button type="button" data-back-to-bank>重新選字</button><button type="button" data-open-history>查看作答記錄</button></div></div>
+    <div class="spelling-complete-card"><span class="spelling-complete-card__icon">${icon("check")}</span><p class="spelling-eyebrow">ROUND COMPLETE · 本輪完成</p><h1>所有指定拼寫已完成</h1>${appState.assignmentLabel ? `<p class="spelling-homework-assignment"><strong>HOMEWORK · 指定功課</strong><span>${escapeHtml(appState.assignmentLabel)}</span></p>` : ""}<p>你已累積答對 ${required} 次。答錯的嘗試沒有被計入完成次數。</p><div class="spelling-complete-stats"><div><strong>${appState.selectedIds.length}</strong><span>個生字／詞組</span></div><div><strong>${appState.frequency}</strong><span>每項答對次數</span></div><div><strong>${accuracy}%</strong><span>作答準確率</span></div><div><strong>${formatDuration(elapsedSeconds())}</strong><span>完成時間</span></div></div><div class="spelling-complete-actions"><button class="spelling-primary" type="button" data-repeat>${icon("replay")} 再練一次</button><button type="button" data-back-to-bank>重新選字</button><button type="button" data-open-history>查看作答記錄</button></div></div>
   </section>`;
 }
 
@@ -1148,7 +1157,7 @@ function startRound() {
   appState.correctById = Object.fromEntries(appState.selectedIds.map((id) => [id, 0]));
   appState.totalCorrect = 0;
   appState.totalAttempts = 0;
-  appState.queue = buildQueue(appState.selectedIds, appState.frequency);
+  appState.queue = buildQueue(appState.selectedIds, appState.frequency, appState.queueMode === "ordered");
   appState.roundId = randomUuid();
   appState.startedAt = Date.now();
   appState.completedAt = 0;
@@ -1164,8 +1173,15 @@ function startRound() {
   scheduleHistorySave(true);
 }
 
+function clearHomeworkAssignment() {
+  appState.assignmentKey = "";
+  appState.assignmentLabel = "";
+  appState.queueMode = "random";
+}
+
 function returnToBank() {
   scheduleHistorySave(true);
+  clearHomeworkAssignment();
   appState.phase = "setup";
   appState.setupView = "bank";
   appState.currentId = "";
@@ -1236,6 +1252,7 @@ function applyQuickSelection(root, ids, label) {
 function startRecordPractice(ids) {
   const valid = [...new Set(ids)].filter((id) => VOCABULARY.some((entry) => entry.id === id));
   if (!valid.length) return;
+  clearHomeworkAssignment();
   appState.selectedIds = valid;
   appState.frequency = 1;
   startRound();
@@ -1809,6 +1826,7 @@ document.addEventListener("click", (event) => {
   if (event.target.closest("[data-repeat]")) startRound();
   if (event.target.closest("[data-refresh-history]")) loadHistory();
   if (event.target.closest("[data-open-history]")) {
+    clearHomeworkAssignment();
     appState.phase = "setup";
     appState.setupView = "history";
     render();
@@ -1838,13 +1856,30 @@ const classroomLive = createClassroomLiveSync({
   }
 });
 
+function launchHomeworkAssignment() {
+  const assignment = parseSpellingHomeworkAssignment(window.location.search, CATALOG_DECKS);
+  if (!assignment || appState.assignmentKey === assignment.key) return false;
+  appState.selectedIds = [...assignment.selectedIds];
+  appState.selectedDeckIds = [assignment.deckId];
+  appState.libraryId = assignment.libraryId;
+  appState.libraryGroupId = assignment.groupId;
+  appState.librarySectionId = assignment.sectionId;
+  appState.frequency = 1;
+  appState.setupView = "bank";
+  appState.assignmentKey = assignment.key;
+  appState.assignmentLabel = assignment.label;
+  appState.queueMode = assignment.queueMode;
+  startRound();
+  return true;
+}
+
 function activate(user) {
   if (!user?.id) return;
   if (correctAdvanceTimer) clearTimeout(correctAdvanceTimer);
   correctAdvanceTimer = null;
   activeUser = { id: String(user.id), name: String(user.name || "學生") };
   appState = readState(activeUser.id);
-  render();
+  if (!launchHomeworkAssignment()) render();
   classroomLive.refresh();
   loadHistory();
 }
