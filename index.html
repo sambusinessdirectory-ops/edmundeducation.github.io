@@ -3803,6 +3803,7 @@
 
     const studentCommentFiles = [
       "Comment 1 form Student H.png",
+      "Comment 40 from Parent FP.png",
       "Comment 2 from Student T.png",
       "Comment 3 From Student Z.png",
       "Comment 4 from Parent G.png",
@@ -3840,7 +3841,10 @@
       "Comment 36 from Student VR.png",
       "Comment 37 from Student DY.png",
       "Comment 38 from Student LF.png",
-      "Comment 39 from Student XO.png"
+      "Comment 39 from Student XO.png",
+      "Comment 41 from Student DC.png",
+      "Comment 42 from Student WR.png",
+      "Comment 43 from Student SP.png"
     ];
 
     const studentCommentEmojis = [
@@ -3900,6 +3904,11 @@
       return number ? `評價 #${number} - ${translatedSource}` : `評價 - ${translatedSource}`;
     }
 
+    function studentCommentAssetNumber(file, fallbackIndex) {
+      const number = String(file || "").match(/Comment\s+(\d+)/i)?.[1];
+      return number ? Number(number) : fallbackIndex + 1;
+    }
+
     function commentEmojiChips() {
       return shuffle(studentCommentEmojis).slice(0, 2).map(emoji => `
         <span class="student-comment-emoji" aria-hidden="true">${escapeHtml(emoji)}</span>
@@ -3932,7 +3941,7 @@
               </header>
               <div class="student-comment-body">
                 <div class="student-comment-image-wrap">
-                  <div class="protected-review"><canvas data-review-canvas="${index+1}" role="img" aria-label="${escapeHtml(label)}"></canvas></div>
+                  <div class="protected-review"><canvas data-review-canvas="${studentCommentAssetNumber(file, index)}" role="img" aria-label="${escapeHtml(label)}"></canvas></div>
                 </div>
                 <div class="student-comment-emojis" aria-label="Student reaction emojis">
                   ${commentEmojiChips()}
@@ -3955,7 +3964,7 @@
         const label = studentCommentLabel(file);
         return `<article class="company-review-preview__item">
           <h3>${escapeHtml(label)}</h3>
-          <div class="protected-review"><canvas data-review-canvas="${index+1}" role="img" aria-label="${escapeHtml(label)}"></canvas></div>
+          <div class="protected-review"><canvas data-review-canvas="${studentCommentAssetNumber(file, index)}" role="img" aria-label="${escapeHtml(label)}"></canvas></div>
         </article>`;
       }).join("");
 
