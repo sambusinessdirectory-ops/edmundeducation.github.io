@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2022-stage23-and-2023-stage4-continuous-20261203-v1",
-  "scope": "Combined non-overlapping Paper 3 release: preserve the 2023 B2 Stage 4 continuous six-page source surface, all 428 units and locked Stage 5 boundary; add the 2022 B2 Stage 2/3 follow-up removing the invented Stage 2 task-choice fieldset, aligning the authentic note sheet on Stage 3 entry, projecting bidirectional audio seeks, limiting Type 6 strike to English copy, restoring transcript/pin/speed preferences without autoplay, completing 105/105 in Stage 3, and verifying 8 full cue replays plus 72/72 authentic-media cue/rate endpoints",
+  "release": "paper3-2022-stage4-atomic-20261203-v1",
+  "scope": "2022 B2 Stage 4 atomic rebuild: preserve verified Stages 1-3, replace the coarse Data File walkthrough with 212 source-reconciled units (190 text and 22 visual), four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration and first/middle/final restoration, and a fail-closed Stage 5 boundary; retain the authentic eight-cue audio system and the accepted 2025 component architecture",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1498,7 +1498,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2022-stage23-and-2023-stage4-continuous-20261203-v1",
+  "revision": "paper3-2022-stage4-atomic-20261203-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -3601,10 +3601,31 @@
       ]
     },
     {
+      "id": "P3-2022-STAGE4-ATOMIC-DATA",
+      "path": "paper3/2022-b2/stage4-data.js",
+      "status": "verified",
+      "sha256": "7773df0c165af8bf2deef6e53873e3aa2977193426f97ca0e3b6b5645bf86d06",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-ROUTE-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 46-79 source truth and six types; pp. 152-166 authentic target-paper integration; pp. 180-183 one source unit per learner step"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 stable record, exact target, route and evidence-bank contracts; educational content, source IDs and mappings regenerated from the audited 2022 authority"
+      ],
+      "verification": [
+        "Generated ledger contains 212 units (190 text and 22 visual), exactly four prompts per unit, answer-decision totals 70/18/19/10/38/47/10, four route definitions and reached-only A19/B17/C21 bank eligibility; Chromium and Firefox resolve every text and visual target"
+      ]
+    },
+    {
       "id": "P3-2022-V4-CONTROLLER",
       "path": "paper3/2022-b2/super-curation-v4.js",
       "status": "verified",
-      "sha256": "2718a923caa506ae26ede6a3ea326badb5b014cffe9e7c37585efd10084c2e8a",
+      "sha256": "9729cd2e61ba266d1da4dcd9e3c4b77b58e0591011e4a9d1c5693dbc5ee4c9fe",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-STATE-01",
@@ -3623,14 +3644,14 @@
         "2025 controller owners for stage navigation, route arrow, audio boundaries, transcript, evidence bank, source preview, task jumps, persistence and viewport refit"
       ],
       "verification": [
-        "Chromium and Firefox passed 29 Boss, 8 categorisation, 105 podcast, 230 data and 121 writing steps; Stage 2 task-choice removal, Stage 3 note-sheet entry, copy-only Type 6 ink, deterministic bidirectional seek projection, 8 full cue replays, 72/72 cue/rate endpoints, first/middle/final reload, preference restoration without autoplay, stop-before-Stage-4 completion, complete 97-unit transcript, 36 explicit essay-source visits, route return, slots, import sanitisation and viewport refit passed"
+        "Chromium and Firefox passed the preserved 29 Boss, 8 categorisation and 105 podcast sequences plus the rebuilt 221-step Stage 4 route (212 audited units, eight visit/return transactions and final audit); exact fail-closed source binding, A19/B17/C21 bank projection, rewind, keyboard activation, route history, five slots, sanitisation, first/middle/final reload, mobile fit and permanent Stage 5 lock passed"
       ]
     },
     {
       "id": "P3-2022-V4-STYLES",
       "path": "paper3/2022-b2/super-curation.css",
       "status": "verified",
-      "sha256": "7b26bc1816355bb45f0cf05f6f0a5e8683bd4e3492523d6d2730322b82d93551",
+      "sha256": "76657ce94ee43efc7fe5f622b5dba8caa28144f4edf1cc01b33cd93bd9aaa70b",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-MOTION-01",
@@ -3645,14 +3666,14 @@
         "2025 fixed rail, dock and bank workspace, transcript and preview windows, semantic marks and exact wide-desktop reader geometry"
       ],
       "verification": [
-        "Matched 1440 and 1600 viewport tests equal the current 2025 reader geometry; 390x844 no-overflow, reduced-motion, task colours, transcript sections, copy-only Type 6 rejection ink and navy source-use marker passed"
+        "Matched 1440 desktop tests equal the current 2025 reader geometry; 390x844 no-overflow, reduced-motion, semantic task/type treatments, exact text/visual current focus, confirmed/provisional source stamps and disabled Stage 5 presentation passed"
       ]
     },
     {
       "id": "P3-2022-V4-BUILD-INTEGRATION",
       "path": "tools/add-paper3-study-support.py",
       "status": "verified",
-      "sha256": "93aad62f30fc98a5ba35863fe95495b7c4da71a44ad46197295b19b8c6bb4824",
+      "sha256": "677ffce0f2e543267538cb5eec0d842fd2f5bc74c9578b3b093c3cdbb39401ef",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-GOV-01",
@@ -3665,7 +3686,7 @@
         "2025 ordered runtime loading contract; paper-specific data must load before the paper-specific controller"
       ],
       "verification": [
-        "Isolated production transform loaded curation-data, reviewed sentence-analysis-data and V4 controller in order with 20261203-stage23 cache-busted URLs and no V3 runtime reference"
+        "Production transform loads curation-data, reviewed sentence-analysis-data, generated stage4-data and the controller in deterministic order with 20261203-stage4 cache-busted URLs and no V3 runtime reference"
       ]
     },
     {
