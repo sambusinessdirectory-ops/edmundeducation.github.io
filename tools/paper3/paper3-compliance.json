@@ -3690,6 +3690,89 @@
       ]
     },
     {
+      "id": "P3-2022-STAGE4-AUDIT-MANIFEST",
+      "path": "tools/paper3/2022-b2-stage4-audit/stage4-audit-manifest.json",
+      "status": "verified",
+      "sha256": "9c5c22e62edd0e7a0b6ae54b3787467c40fa7186533de6d60f545de5bf7808a6",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-TEST-01",
+        "V7-LIVE-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 source inventory, requirement traceability, protected-release evidence, post-implementation audit and truthful certification gates"
+      ],
+      "lineByLineCitations": [
+        "The 2022 Stage 4 audit package records the complete 212-unit source ledger, paper-specific route and evidence data, exact release identity and unresolved human gates"
+      ],
+      "verification": [
+        "Generated manifest reconciles 212 units, 10 documents, all local/live automated gates, PR 311, merge dd0e8f766, production workflow 46950986160, 14 governed screenshots and the still-NOT-RUN human reviews"
+      ]
+    },
+    {
+      "id": "P3-2022-STAGE4-SCREENSHOTS",
+      "path": "tools/paper3/2022-b2-stage4-audit/screenshots/SCREENSHOT_MANIFEST.json",
+      "status": "verified",
+      "sha256": "0513b0672d7b2d6c0bdc96bd420118d9bf09ee2bcddd1e542ef870fec9e93d3c",
+      "requirementIds": [
+        "V7-VIS-01",
+        "V7-RESP-01",
+        "V7-TEST-02",
+        "V7-LIVE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 matched-stage browser screenshots, real rendered-state inspection, spotlight parity, responsive geometry and release evidence"
+      ],
+      "lineByLineCitations": [
+        "The permanent 2022 live route is captured at the required first, A/B/C, multi-task, update, rejection, revision, detour, return, bank, final and spotlight states"
+      ],
+      "verification": [
+        "Fourteen 1900x1080 Chromium captures each have a SHA-256 digest; Stage 5 is locked in every capture, the journey has zero page/console errors and agent visual inspection passed 14/14; formal human review remains NOT RUN"
+      ]
+    },
+    {
+      "id": "P3-2022-STAGE4-CAPTURE",
+      "path": "tools/capture-2022-b2-stage4-deliverables.cjs",
+      "status": "verified",
+      "sha256": "90c2778610082d0b72cf92f3338c497d46aad3704e2aca7805890de033efd970",
+      "requirementIds": [
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V7-ROUTE-01",
+        "V7-LIVE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 browser-state acceptance, source-route transactions, evidence-bank revisit behavior and screenshot release evidence"
+      ],
+      "lineByLineCitations": [
+        "The capture journey uses stable 2022 record IDs and the production test API, while the learner-facing source content remains owned by stage4-data.js"
+      ],
+      "verification": [
+        "Syntax check and permanent-live execution pass; the harness validates the canonical bank transfer, visible revisit control, actual bank detour activation, Stage 5 lock and all 14 required screenshot states"
+      ]
+    },
+    {
+      "id": "P3-2022-PART5-PLAN",
+      "path": "tools/paper3/2022-b2-stage4-audit/PART5_PLAN.md",
+      "status": "available",
+      "sha256": "2111c70d984565dca3707e4218e8ad82929d5b178567f03d3062c0c2532c6c4b",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-STATE-01",
+        "V7-ROUTE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 requires explicit scope control, owner review and preserved evidence/state contracts before Stage 5 implementation"
+      ],
+      "lineByLineCitations": [
+        "The concise plan carries forward the approved 2022 Stage 4 stable evidence IDs without implementing or exposing any model-writing content"
+      ],
+      "verification": [
+        "Documentation-only plan; Stage 5 remains locked and no Stage 5 code, model essay or final answer was added"
+      ]
+    },
+    {
       "id": "P3-2020-P3-INDEX",
       "path": "paper3/2020-b2/index.html",
       "status": "verified",

@@ -1,6 +1,6 @@
 {
   "version": "2022-b2-stage4-audit-v1",
-  "status": "IMPLEMENTED_LOCAL_AUTOMATED_VERIFICATION_PASS_UNCERTIFIED",
+  "status": "IMPLEMENTED_LIVE_AUTOMATED_VERIFICATION_PASS_UNCERTIFIED",
   "generatedFrom": "2022_B2_Paper3_Complete_Clause_by_Clause_Fact_Line_Analysis_V2.1_2026-11-12.md",
   "hashes": {
     "goldenManual": "97907daeb84c7f59667f0ba6e08dcae70f7f4a16d0f460534d06646bbba0fbc6",
@@ -15025,7 +15025,34 @@
     "localBrowserConformance": "PASS_CHROMIUM_FIREFOX",
     "architectureParity": "PASS_AGAINST_2025_REFERENCE",
     "authenticAudioBoundaries": "PASS_8_OF_8_FULL_REPLAYS_AND_72_OF_72_RATE_ENDPOINTS",
-    "liveDeployment": "NOT RUN"
+    "liveDeployment": "PASS_MERGE_DD0E8F766_WORKFLOW_46950986160_BROWSER_AND_ASSET_VERIFICATION",
+    "wideDesktopScreenshots": "PASS_14_OF_14_AT_1900_BY_1080"
+  },
+  "release": {
+    "route": "https://edmundeducation.com/paper3/2022-b2/?curation=1",
+    "pullRequest": 311,
+    "mergeCommit": "dd0e8f766d2182cec625c70519461d11915a47b6",
+    "workflowRun": 46950986160,
+    "verifiedAt": "2026-12-03T03:34:00+08:00",
+    "liveAssets": {
+      "stage4Data": "7773df0c165af8bf2deef6e53873e3aa2977193426f97ca0e3b6b5645bf86d06",
+      "controller": "9729cd2e61ba266d1da4dcd9e3c4b77b58e0591011e4a9d1c5693dbc5ee4c9fe",
+      "stylesheet": "0869296ba0d41b41b25b0e23fd37d68aa3d4389957f9a4c45ac66abbb554e5d6",
+      "stylesheetTransformation": "Expected public-media URL rewrite only"
+    }
+  },
+  "screenshots": {
+    "manifest": "tools/paper3/2022-b2-stage4-audit/screenshots/SCREENSHOT_MANIFEST.json",
+    "captureTool": "tools/capture-2022-b2-stage4-deliverables.cjs",
+    "requiredStates": 14,
+    "capturedStates": 14,
+    "viewport": {
+      "width": 1900,
+      "height": 1080
+    },
+    "automatedCapture": "AUTOMATED_CAPTURE_PASS_VISUAL_HUMAN_REVIEW_NOT_RUN",
+    "agentVisualInspection": "PASS_14_OF_14",
+    "humanVisualReview": "NOT RUN"
   },
   "humanReview": {
     "nativeReader": "NOT RUN",

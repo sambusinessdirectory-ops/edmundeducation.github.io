@@ -1,6 +1,6 @@
 # 2022 B2 Stage 4 provenance-labelled source inventory
 
-Status: **IMPLEMENTED · LOCAL AUTOMATED VERIFICATION PASS · UNCERTIFIED**
+Status: **IMPLEMENTED · LIVE AUTOMATED VERIFICATION PASS · UNCERTIFIED**
 
 | Source | Authority / role | SHA-256 | Coverage / limitation |
 | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ Status: **IMPLEMENTED · LOCAL AUTOMATED VERIFICATION PASS · UNCERTIFIED**
 | 2022 Paper 3 - local source scan (B2 pages unordered).pdf | Candidate-visible source scan | cab59106cf72107a84d6140850ca4fd52956460c2019e3cf27e271d75a5a1251 | Used to verify paper provenance; order taken from ordered extract |
 | 2022 Paper 3 Answers and Marking Scheme.pdf | Official marking context | dda06ed6db2a8905f8623345135b44be98262dc875578e35e993c2eeefefdd46 | Consulted only after independent source reasoning; never used as learner-facing reason |
 | Five extracted visual assets | Candidate-visible visual crops | repository assets | All five inspected at original resolution |
-| Three goal-listed annotated PDFs | Requested visual/code references | MISSING | Directory contains only .DS_Store; not accessed and not claimed as read |
+| Four goal-listed annotated PDFs | Requested visual/code references | MISSING | No matching file was found in the named directory, the wider Codex output tree, Downloads or the local file index; not accessed and not claimed as read |
 
 ## Candidate-visible Stage 4 documents
 

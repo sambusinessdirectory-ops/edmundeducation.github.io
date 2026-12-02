@@ -1,0 +1,284 @@
+{
+  "version": "2022-b2-stage4-screenshots-v1",
+  "source": "https://edmundeducation.com/paper3/2022-b2/?curation=1&release=dd0e8f766",
+  "releaseCommit": "dd0e8f766d2182cec625c70519461d11915a47b6",
+  "workflowRun": 46950986160,
+  "browser": "Chromium",
+  "viewport": {
+    "width": 1900,
+    "height": 1080
+  },
+  "status": "AUTOMATED_CAPTURE_PASS_VISUAL_HUMAN_REVIEW_NOT_RUN",
+  "captures": [
+    {
+      "label": "first-stage-4-step",
+      "file": "01-first-stage-4-step.png",
+      "sha256": "74f07360ef253bdb56871b7bb82c862c2b73a90531370fa77b3718caada2638e",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-p5-newspaper-clipping-from-the-hong-kong-newspaper-001",
+      "position": 0,
+      "spotlight": true,
+      "bank": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "representative-task-a-evidence",
+      "file": "02-representative-task-a-evidence.png",
+      "sha256": "b81a2966c287d6250bb264fa8365d8f0148e541463d892069c20036f0660e7c3",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-p5-hong-kong-resident-pris-fong-had-a-close-call-last-wee-004",
+      "position": 3,
+      "spotlight": true,
+      "bank": {
+        "A": 1,
+        "B": 0,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "representative-task-b-evidence",
+      "file": "03-representative-task-b-evidence.png",
+      "sha256": "230a5d4d2ccec8fabfcb07d349a200a5f41b89ba1ef954160b739152dcaf93a8",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-p7-shiny-diamond-lighting-ltd-strictly-adheres-to-the-lig-016",
+      "position": 106,
+      "spotlight": true,
+      "bank": {
+        "A": 0,
+        "B": 1,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "representative-task-c-evidence",
+      "file": "04-representative-task-c-evidence.png",
+      "sha256": "d82dbd12f355357326694fed40591f6c05e679cd87f1aea8876e7669cb67dcc6",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-p5-so-what-was-above-me-drones-029",
+      "position": 28,
+      "spotlight": true,
+      "bank": {
+        "A": 0,
+        "B": 0,
+        "C": 1
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "multi-task-evidence",
+      "file": "05-multi-task-evidence.png",
+      "sha256": "675492dd0eb1722f196b7cd1f0150bd83139709e38e76297cb782af8c5911d7e",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-p7-shiny-diamond-performance-report-001",
+      "position": 91,
+      "spotlight": true,
+      "bank": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "update-or-correction",
+      "file": "06-update-or-correction.png",
+      "sha256": "dafbd9b366dc088719b81e2f9a3908673dd8e15892510fc3f5128fcc1841945a",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-p6-doctors-confirmed-today-the-ankle-is-badly-sprained-028",
+      "position": 73,
+      "spotlight": true,
+      "bank": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "rejected-information",
+      "file": "07-rejected-information.png",
+      "sha256": "8c99a0353451235df5b6eff867ff34a589c40524743af56d2bfe9dc44fc25c15",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-p5-manaslu-meaning-mountain-of-the-spirit-008",
+      "position": 7,
+      "spotlight": true,
+      "bank": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "classification-revision",
+      "file": "08-classification-revision.png",
+      "sha256": "e4a17c03f823c85cdf99e741b91dabc7bd9f7072e2bcff4f4ff2995ffc5f768c",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-p5-emily-plays-travel-blog-023",
+      "position": 22,
+      "spotlight": true,
+      "bank": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "source-detour",
+      "file": "09-source-detour.png",
+      "sha256": "52ac7bda5277316a1605a7b3b8efb4b1ae71646121f661805097e120a0fc5252",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "route-visit-2022-data-p9-we-have-attached-the-relevant-news-story-to-jog-your-m-020",
+      "position": 157,
+      "spotlight": true,
+      "bank": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "return-route",
+      "file": "10-return-route.png",
+      "sha256": "d6c27f6a1aaff99199a1b6161802535046b6342b4a7ca27bbb51058ff6a782c4",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "route-return-2022-data-p9-we-have-attached-the-relevant-news-story-to-jog-your-m-020",
+      "position": 158,
+      "spotlight": true,
+      "bank": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "detour": {
+        "kind": "source",
+        "originStepId": "2022-data-p9-we-have-attached-the-relevant-news-story-to-jog-your-m-020",
+        "destinationStepId": "route-visit-2022-data-p9-we-have-attached-the-relevant-news-story-to-jog-your-m-020"
+      },
+      "stage5Locked": true
+    },
+    {
+      "label": "evidence-bank-revisit",
+      "file": "11-evidence-bank-revisit.png",
+      "sha256": "f536511549a81fed3f311355361b377d4a32cf20e95b312bf289b56d91603e68",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-p5-when-climbing-manaslu-mountain-005",
+      "position": 4,
+      "spotlight": true,
+      "bank": {
+        "A": 1,
+        "B": 0,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "final-stage-4-step",
+      "file": "12-final-stage-4-step.png",
+      "sha256": "4373aaadbd84a9976fce3742fa70f06195d21b644d10989b5e3fbf7edcdd6893",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-final-evidence-audit",
+      "position": 220,
+      "spotlight": true,
+      "bank": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "spotlight-view",
+      "file": "13-spotlight-view.png",
+      "sha256": "f6fb2d1b1e6d05003988bc06ba9947a6f3dec7dc91bbddf7a5c5937bdbc445d2",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-p7-shiny-diamond-lighting-ltd-strictly-adheres-to-the-lig-016",
+      "position": 106,
+      "spotlight": true,
+      "bank": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    },
+    {
+      "label": "non-spotlight-view",
+      "file": "14-non-spotlight-view.png",
+      "sha256": "9465fdd85776e3ffc3f212f48364807be3987efcfff5441716244f9a526d067c",
+      "viewport": {
+        "width": 1900,
+        "height": 1080
+      },
+      "stepId": "2022-data-p7-shiny-diamond-lighting-ltd-strictly-adheres-to-the-lig-016",
+      "position": 106,
+      "spotlight": false,
+      "bank": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "detour": null,
+      "stage5Locked": true
+    }
+  ]
+}
