@@ -1037,7 +1037,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-stage3-and-2023-stage4-v1",
+  "revision": "paper3-2018-b2-production-2023-stage4-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1094,6 +1094,106 @@
     }
   ],
   "implementationEvidence": [
+    {
+      "id": "P3-2018-INDEX-COMPLETE",
+      "path": "paper3/2018-b2/index.html",
+      "status": "verified",
+      "sha256": "d4c6690d6444063677de897f97524f68c94ae768c85900d5a6a7ad84939d9fa4",
+      "requirementIds": ["V7-BOOT-01", "V7-NAV-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Paper-specific Stage 1-5 assets must load in auditable data-before-controller order with explicit cache versions."],
+      "lineByLineCitations": ["The 2025 reference separates paper data, listening authority, Stage 4 evidence, Stage 5 writing data and reusable runtime behavior."],
+      "verification": ["Loads the complete five-stage 2018 package, retains all 17 native pages and answer fields, and uses the verified selective-Boss/controller cache keys."]
+    },
+    {
+      "id": "P3-2018-AUDIO",
+      "path": "paper3/2018-b2/part-b-podcast.m4a",
+      "status": "verified",
+      "sha256": "113b9f9dd1100c86e0fc2a21e8e3bf368db0c571984a2b275bceb3c3aeded4a7",
+      "requirementIds": ["V8-SRC-01", "V8-SRC-03", "V7-TEST-01"],
+      "goldenManualCitations": ["Listening cues and pause points must be measured against the authentic paper-specific recording."],
+      "lineByLineCitations": ["The listening stage keeps its recording asset separate from reusable player logic."],
+      "verification": ["The 2018 M4A is the audited recording used by all 20 cue timestamps and browser playback checks."]
+    },
+    {
+      "id": "P3-2018-RECORDING-PROVENANCE",
+      "path": "paper3/2018-b2/recording-provenance.json",
+      "status": "verified",
+      "sha256": "afa3ec4141b850d66ee78fe25e3fb6b0cb3f1d50d1c982dea56736c13c3148d7",
+      "requirementIds": ["V8-SRC-01", "V8-SRC-03", "V7-TEST-01"],
+      "goldenManualCitations": ["Recording duration, format, provenance and timing method must remain explicit and auditable."],
+      "lineByLineCitations": ["The reference stores recording provenance independently from transcript and cue data."],
+      "verification": ["Records the authentic audio identity, duration, source and manual timestamp-alignment method used by Stage 3."]
+    },
+    {
+      "id": "P3-2018-TRANSCRIPT",
+      "path": "paper3/2018-b2/recording-transcript-source.js",
+      "status": "verified",
+      "sha256": "6a449db4b5f177c7eb6d9bcd1fb010b4a2be3d1eacbc2e5457240f54c02577bb",
+      "requirementIds": ["V8-SRC-01", "V8-SRC-02", "V8-SRC-03", "V7-A11Y-01"],
+      "goldenManualCitations": ["Every listening answer must map to a stable transcript turn and exact distinguishing quotation."],
+      "lineByLineCitations": ["Stable transcript IDs drive targeting without making the transcript window fight manual scrolling."],
+      "verification": ["Contains 103 stable transcript turns and the exact cue targets consumed by the 29-step listening sequence."]
+    },
+    {
+      "id": "P3-2018-STAGES1-3-DATA",
+      "path": "paper3/2018-b2/super-curation-data.js",
+      "status": "verified",
+      "sha256": "aad94a980ac1da310ae10009c8448955eca0a8817eaddb642ebd7371a39674e7",
+      "requirementIds": ["V8-SRC-01", "V8-SRC-02", "V8-SRC-03", "V7-STATE-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Boss Letter contracts, classification clues and listening cues must use stable paper-specific IDs and exact sources."],
+      "lineByLineCitations": ["Phrase-level Task marks, numbered mandatory points, green source cues and data-driven listening records follow the reference architecture."],
+      "verification": ["Preserves 40 Stage 1 IDs, 13 Stage 2 steps, 29 Stage 3 steps, 20 cues, five note fields, six source routes and exactly 30 selective Boss Letter marks."]
+    },
+    {
+      "id": "P3-2018-STAGE4-AUTHORITY",
+      "path": "paper3/2018-b2/super-curation-stage4-analysis.js",
+      "status": "verified",
+      "sha256": "2ecced8abefc6bee6e315d6ffdd181fa7e27eef2b146e52a85a652c0efe11649",
+      "requirementIds": ["V8-SRC-01", "V8-SRC-02", "V8-SRC-03", "V7-TEST-01"],
+      "goldenManualCitations": ["Stage 4 must preserve exact authored evidence, classifications, explanations and source provenance."],
+      "lineByLineCitations": ["Authority data remains separate from source sequence and reusable controller logic."],
+      "verification": ["Supplies the verified 2018 clause-level authority consumed by all 106 original Stage 4 evidence steps."]
+    },
+    {
+      "id": "P3-2018-STAGE4-DATA",
+      "path": "paper3/2018-b2/super-curation-stage4-data.js",
+      "status": "verified",
+      "sha256": "dfc0baff9dedeb3dfe0c0d3e0655570a8716f74161bef360abeaab93d119e830",
+      "requirementIds": ["V8-SRC-01", "V8-SRC-02", "V8-SRC-03", "V7-STATE-02", "V7-TEST-01"],
+      "goldenManualCitations": ["Stage 4 must keep complete source runs, legal backward detours and relevant previously heard Podcast evidence at the correct task boundary."],
+      "lineByLineCitations": ["Stable descriptive IDs, exact source targets and data-driven sequence records follow the established architecture."],
+      "verification": ["All 106 original step fingerprints remain unchanged; eight visible Podcast review steps create the approved 114-ID sequence with six verified cue/field/transcript mappings."]
+    },
+    {
+      "id": "P3-2018-STAGE5-DATA",
+      "path": "paper3/2018-b2/super-curation-stage5-data.js",
+      "status": "verified",
+      "sha256": "1fdf5b539f255a60a806cbbe5bdf3939693be499f92169bff30d087c70e3c90f",
+      "requirementIds": ["V8-SRC-01", "V8-SRC-02", "V7-STATE-02", "V7-TEST-01"],
+      "goldenManualCitations": ["Writing-stage task briefs, complete models, sentence teaching units and source mappings must be paper-specific and auditable."],
+      "lineByLineCitations": ["Stage 5 keeps complete model essays and focused sentence teaching inside the continuous paper experience."],
+      "verification": ["Defines 122 stable writing steps, 47 model units and all 28 required content points for the continuous Stage 5 experience."]
+    },
+    {
+      "id": "P3-2018-STYLES",
+      "path": "paper3/2018-b2/super-curation.css",
+      "status": "verified",
+      "sha256": "781da75c72c21f7802667043e139eceebb61b8c944bf5769ed8d7a44cefab46f",
+      "requirementIds": ["V7-BADGE-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01"],
+      "goldenManualCitations": ["All five stages must remain usable in wide desktop, spotlight, non-spotlight and reduced-motion states."],
+      "lineByLineCitations": ["The established dock, rail, transcript, evidence-bank and continuous-writing hierarchy is retained."],
+      "verification": ["Provides the verified wide layout, readable five-stage panels, active transcript treatment, evidence bank and continuous Stage 5 model/writing surfaces."]
+    },
+    {
+      "id": "P3-2018-CONTROLLER",
+      "path": "paper3/2018-b2/super-curation.js",
+      "status": "verified",
+      "sha256": "b48acd591c79e6ee4d4df4e8e3cfb8d2b2bc8ed323e38f980b14c843e1662aa6",
+      "requirementIds": ["V7-NAV-01", "V7-STATE-01", "V7-STATE-02", "V7-MOTION-01", "V7-A11Y-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Stable-ID restoration, cumulative prerequisite state, deterministic focus, free stage navigation and reversible progressive reveal are mandatory."],
+      "lineByLineCitations": ["The reusable controller follows the reference interaction model while keeping all 2018 content in auditable paper-specific data."],
+      "verification": ["Drives 40/13/29/114/122 steps, cumulative direct-stage promotion, transcript/audio behavior, exact note/evidence projection, selective Boss Letter marks and fixed 220px Stage 4 targeting."]
+    },
     {
       "id": "P3-2019-P3-CONTROLLER",
       "path": "paper3/2019-b2/super-curation.js",
