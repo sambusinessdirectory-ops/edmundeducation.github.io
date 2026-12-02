@@ -1,0 +1,31 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>2018 B2 Stage 4 QA capture</title>
+<style>
+  html, body, iframe { width: 100%; height: 100%; margin: 0; border: 0; overflow: hidden; background: #eaf3f1; }
+</style>
+<iframe id="lesson" title="2018 B2 Stage 4 QA capture"></iframe>
+<script>
+  const params = new URLSearchParams(location.search);
+  const frame = document.querySelector('#lesson');
+  frame.addEventListener('load', () => {
+    const lesson = frame.contentWindow;
+    const debug = lesson.EDMUND_2018_B2_CURATION_DEBUG;
+    if (!debug) throw new Error('2018 B2 curation debug API did not load.');
+    const nativeMatchMedia = lesson.matchMedia.bind(lesson);
+    lesson.matchMedia = query => query.includes('prefers-reduced-motion')
+      ? {matches: true, media: query, onchange: null, addListener() {}, removeListener() {}, addEventListener() {}, removeEventListener() {}, dispatchEvent() { return false; }}
+      : nativeMatchMedia(query);
+    debug.open();
+    const stepId = params.get('step') || '2018-data-orientation-source-order';
+    debug.goById(stepId);
+    const step = debug.dataSteps.find(item => item.id === stepId);
+    const sourceTarget = step ? lesson.document.querySelector(step.selector) : null;
+    sourceTarget?.scrollIntoView({block: 'center', behavior: 'auto'});
+    const control = lesson.document.querySelector('#curation-spotlight');
+    control.checked = params.get('spotlight') !== '0';
+    control.dispatchEvent(new Event('change', {bubbles: true}));
+    document.documentElement.dataset.ready = 'true';
+  });
+  frame.src = '/paper3/2018-b2/?curation=1';
+</script>

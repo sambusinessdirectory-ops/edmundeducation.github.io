@@ -2,6 +2,36 @@
 
 Compliance revision: `paper3-2016-b2-stage4-v5-continuous-source-runs`
 
+## 2018 B2 complete production release
+
+The 2018 B2 Super Curation experience is approved as complete for production. The public package preserves the original 17-page paper and answer fields and adds the verified five-stage experience from the final local preview: 40 Boss Letter steps, 13 classification steps, 29 listening steps with 20 authentic recording cues, 114 Stage 4 evidence steps and 122 Stage 5 writing steps. All stages are freely selectable; direct entry cumulatively projects the completed work of every earlier stage without overwriting learner classifications, notes, bookmarks, preferences or drafts.
+
+Stage 1 uses the approved selective Boss Letter method: 27 exact contract/content/source marks, three rejected courtesy phrases and six numbered A/B/C requirements. Stage 3 uses the authentic 2018 M4A, explicit provenance, 103 stable transcript turns, five note fields and distinct normal-play/replay behavior. Stage 4 preserves all 106 original step fingerprints and adds only the approved two Podcast orientations and six verified Podcast evidence steps, producing 114 stable IDs. Stage 5 remains in the continuous Data File scroll and provides 122 steps, 47 complete-model teaching units and all 28 required content points.
+
+The completed package passed all five static suites, the live-browser journey, cumulative stage promotion, spotlight/non-spotlight behavior, fixed 220px Stage 4 targeting and the Paper 3 governance verifier. The 2018 scope is therefore **READY FOR PRODUCTION**.
+
+### 2018 governed implementation evidence
+
+| Evidence ID | File | Verified scope |
+|---|---|---|
+| `P3-2018-INDEX-COMPLETE` | `paper3/2018-b2/index.html` | Complete Stage 1–5 load order, cache versions, original 17 pages and answer fields |
+| `P3-2018-AUDIO` | `paper3/2018-b2/part-b-podcast.m4a` | Authentic recording used by all verified listening cues |
+| `P3-2018-RECORDING-PROVENANCE` | `paper3/2018-b2/recording-provenance.json` | Recording identity, duration, source and alignment method |
+| `P3-2018-TRANSCRIPT` | `paper3/2018-b2/recording-transcript-source.js` | 103 stable transcript turns and exact cue targets |
+| `P3-2018-STAGES1-3-DATA` | `paper3/2018-b2/super-curation-data.js` | 40/13/29 stable steps, 20 cues, five note fields and selective Boss Letter marks |
+| `P3-2018-STAGE4-AUTHORITY` | `paper3/2018-b2/super-curation-stage4-analysis.js` | Exact clause-level Stage 4 authority and explanations |
+| `P3-2018-STAGE4-DATA` | `paper3/2018-b2/super-curation-stage4-data.js` | 106 unchanged evidence steps plus eight approved Podcast review steps |
+| `P3-2018-STAGE5-DATA` | `paper3/2018-b2/super-curation-stage5-data.js` | 122 writing steps, 47 model units and 28/28 content points |
+| `P3-2018-STYLES` | `paper3/2018-b2/super-curation.css` | Wide, spotlight, non-spotlight, transcript, evidence-bank and continuous-writing layouts |
+| `P3-2018-CONTROLLER` | `paper3/2018-b2/super-curation.js` | Stable state, free navigation, cumulative projection, audio/transcript control and deterministic focus |
+
+### 2018 production verification
+
+- `node tools/test-2018-b2-super-curation-part1.mjs` through `part5.mjs` — PASS in the canonical completed source.
+- `node tools/test-2018-b2-super-curation-browser.cjs` — PASS against the exact port-8765 preview package; 30 selective Boss Letter marks, six numbered requirements, cumulative 40/13/29/114 promotion and six repeated 220px Stage 4 anchors.
+- `node tools/paper3/verify-paper3-compliance.mjs --changed-files <release path list>` — required release gate.
+- SHA-256 comparison — canonical source, port-8765 mirror and served Stage 1/controller assets are identical.
+
 ## Current decision
 
 The 2025 B2 Stage 4 implementation is a **verified local route correction**. Its unchanged 215 atomic source units now run as eight complete sources in a learner-derivable A→B→C route: Duncan-Henley emails → wellness poster → student interview → WhatsApp chat → sports email → sports article → Duncan-Singh emails → Influator blog. The two documents printed on page 10 retain separate source identities and phases. Four confirmation revisits remain immediately after the completed Duncan-Henley thread. Seven forward previews into unread material have been removed; the only comparison is the Duncan-Singh transport exclusion back to the already-read WhatsApp beach evidence, followed by an exact return. Two cumulative Podcast readings appear at the independently justified task boundaries, and a final evidence audit is the 224th and last Stage 4 step.
