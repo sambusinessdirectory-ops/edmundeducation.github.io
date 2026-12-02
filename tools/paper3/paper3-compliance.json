@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2019-b2-stage3-seek-projection-v1",
-  "scope": "2019 DSE Paper 3 B2 Stage 3 bidirectional listening projection: forward seeking restores every passed cue, guided stop and generated note; backward seeking removes downstream generated state while preserving learner-authored field text; all 107 transcript cues expose aligned Traditional Chinese comparison text",
+  "release": "paper3-2019-stage3-and-2023-stage4-v1",
+  "scope": "Combined governance revision preserving the 2019 B2 Stage 3 bidirectional seek projection and adding the 2023 B2 Stage 4 authority replacement: 428 atomic text and visual units across Data File pages 5-10, descriptive stable IDs, exact four-prompt analysis, legacy state aliases, restored page-10 source furniture, visible route motion with reduced-motion fallback, preserved Stages 1-3, and an explicit Stage 5 gate",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1037,7 +1037,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-b2-stage3-seek-projection-v1",
+  "revision": "paper3-2019-stage3-and-2023-stage4-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -4121,14 +4121,44 @@
       "verification": ["Twenty wide, responsive and zoom-equivalent screenshots verify the three-card dock, full essay, task bank and source-preview states; the production 390px evidence-bank header clears the current sentence without overlap."]
     },
     {
-      "id": "P3-2023-CUMULATIVE-INDEX",
+      "id": "P3-2023-STAGE4-INDEX",
       "path": "paper3/2023-b2/curation/index.html",
       "status": "verified",
-      "sha256": "ca9a0a2e565cd91516c20648862a914cc1d327d59512017e19b8521afb4b7af3",
-      "requirementIds": ["V7-GOV-01", "V7-NAV-01", "V7-STATE-01", "V7-TEST-01"],
-      "goldenManualCitations": ["The generated reader must preserve the governed source modules, five-stage journey and deterministic cumulative state in the deployable artifact."],
-      "lineByLineCitations": ["The 2025 reference keeps the five-stage rail, stable progress state and cumulative evidence projection inside the production reader."],
-      "verification": ["The deterministic builder reproduced the deployable page, and the complete Chromium, Firefox and WebKit release gate passed against the local HTTP artifact."]
+      "sha256": "027eb708acfdf1adac83956b844c21ee2df7de19439b1027f83ba33024cade13",
+      "requirementIds": ["V7-GOV-01", "V7-NAV-01", "V7-STATE-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["The deployable reader must embed the governed paper-specific unit ledger, retain cumulative earlier-stage state and stop at the approved stage boundary."],
+      "lineByLineCitations": ["The 2025 reference keeps the stage rail, source surface, exact analysis card and cumulative state inside one production reader."],
+      "verification": ["The deterministic builder embeds all 428 authority units, 14 visual selectors, the restored page-10 source surface and the explicit Stage 5 gate; static validation and the 428-forward/428-reverse Safari gate pass."]
+    },
+    {
+      "id": "P3-2023-STAGE4-LESSON",
+      "path": "paper3/2023-b2/curation/lesson.js",
+      "status": "verified",
+      "sha256": "2868f79c7ec5c69c6e816f372e377a154973d49c7398e536f95baf9dcd2d67ed",
+      "requirementIds": ["V7-STATE-01", "V7-STATE-02", "V8-SRC-03"],
+      "goldenManualCitations": ["Stable descriptive source-unit IDs, not numerical positions alone, must own progress and migration state."],
+      "lineByLineCitations": ["The reference architecture resolves the active source unit through a stable teaching key."],
+      "verification": ["Stage 4 keys resolve to generated sourceUnitId values while all earlier-stage key paths remain unchanged; JavaScript syntax and ledger checks pass."]
+    },
+    {
+      "id": "P3-2023-STAGE4-SHELL",
+      "path": "paper3/2023-b2/curation/reference-shell.js",
+      "status": "verified",
+      "sha256": "e65f8ff7d7e59ec6dfa50a51f71f33ee422b56100e56114d522c8e9fac3faabc",
+      "requirementIds": ["V7-SRC-01", "V7-A11Y-01", "V7-NAV-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Every learner-facing unit must expose its exact source, translation, semantic type, answer status and the approved analysis prompts without relying on colour alone."],
+      "lineByLineCitations": ["The reference analysis card keeps the active source phrase, task/type label and teaching explanation adjacent to the source."],
+      "verification": ["Safari verifies authority provenance/search fields, explicit type and answer-status labels, exactly four prompts, descriptive ID, visual-target support, and restored translation preference at all tested positions."]
+    },
+    {
+      "id": "P3-2023-STAGE4-CURATION-STYLES",
+      "path": "paper3/2023-b2/curation/reference/curation.css",
+      "status": "verified",
+      "sha256": "99fd6b74a286b18b9c35229d5e3fc9dd398fc19735e585b6d1bc210e1bc6a17b",
+      "requirementIds": ["V7-A11Y-01", "V7-RESP-01"],
+      "goldenManualCitations": ["Semantic type and answer status require readable text labels and a stable analysis hierarchy."],
+      "lineByLineCitations": ["The reference dock presents the active explanation as a compact, readable teaching card."],
+      "verification": ["Static CSS verification confirms separate authority-status and four-prompt treatments; 15 Safari desktop captures verify the rendered hierarchy."]
     },
     {
       "id": "P3-2023-CUMULATIVE-PODCAST",
@@ -4141,24 +4171,74 @@
       "verification": ["Direct Stage 3 remains at Cue 1 with empty notes; direct Stage 4/5 stores Cue 17 completion, all generated note fields and a reload-safe V7 audio snapshot."]
     },
     {
-      "id": "P3-2023-CUMULATIVE-CONTROLLER",
+      "id": "P3-2023-STAGE4-CONTROLLER",
       "path": "paper3/2023-b2/curation/reference/interactions.js",
       "status": "verified",
-      "sha256": "77565b3389bfc41668ec3eb18602a6449fb64151f368335fa46f2522d10055e6",
+      "sha256": "d6bf2fb06079776e9778b9b2be86759fc4eec6396bb9a2c2c1c15179fb7510d1",
       "requirementIds": ["V7-NAV-01", "V7-PROG-01", "V7-STATE-01", "V7-STATE-02", "V7-NOTE-02"],
-      "goldenManualCitations": ["Every later stage must expose the cumulative work required from earlier stages, using stable completion IDs and deterministic saved positions."],
-      "lineByLineCitations": ["The established 2025 stage rail reprojects earlier-stage work and keeps durable progress separate from the active teaching step."],
-      "verification": ["Stage buttons materialize every prerequisite row; Stage 4 adds all 17 listening cues and every sentence review; Stage 5 adds every Stage 4 unit; each transition commits the combined slot synchronously for immediate reload."]
+      "goldenManualCitations": ["Earlier-stage state must remain cumulative, final-stage completion must persist, and an unapproved next stage must not be entered."],
+      "lineByLineCitations": ["The established stage rail separates saved completion from the active unit and preserves prerequisite work on direct entry."],
+      "verification": ["Safari verifies prerequisite projection, real keyboard Next/Previous, first/middle/final reloads, final completion persistence, reload-safe disabled Next, and disabled Stage 5 rail/filter."]
     },
     {
-      "id": "P3-2023-CUMULATIVE-GATE",
+      "id": "P3-2023-STAGE4-LAYOUT",
+      "path": "paper3/2023-b2/curation/reference/layout.js",
+      "status": "verified",
+      "sha256": "6ecb8992fe577e0f8ef5b87f4a64e362a9016221ac0c9a30d591a9d5ad772eec",
+      "requirementIds": ["V7-SRC-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Candidate-visible source surfaces and meaningful visual elements must be preserved and independently targetable."],
+      "lineByLineCitations": ["The reference reader keeps the authentic page surface as the focus target rather than replacing it with a summary."],
+      "verification": ["Page 10 contains both authority emoticons, the end-of-Data-File notice, source acknowledgement and footer; all 14 visual selectors resolve in the static parser."]
+    },
+    {
+      "id": "P3-2023-STAGE4-NATIVE-STYLES",
+      "path": "paper3/2023-b2/curation/reference/native.css",
+      "status": "verified",
+      "sha256": "bd5659e3fe197c400907840bab0461aa41f6fc7a1ddf0ef9224911c601e76acc",
+      "requirementIds": ["V7-A11Y-01", "V7-MOTION-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Visual units require visible focus that does not depend on colour alone, and reduced-motion users require an immediate alternative."],
+      "lineByLineCitations": ["The active native source target remains visibly outlined while necessary page context stays readable."],
+      "verification": ["Static CSS checks confirm visual-target outline, restored emoticon/footer styling and reduced-motion handling; Safari captures verify the live desktop surface."]
+    },
+    {
+      "id": "P3-2023-STAGE4-SOURCE-FOCUS",
+      "path": "paper3/2023-b2/curation/reference/source-focus.js",
+      "status": "verified",
+      "sha256": "80387959cf55f33796f96ed4a3e70583c05462d21e764eff3b21676f733ae61d",
+      "requirementIds": ["V7-NAV-01", "V7-MOTION-01", "V7-A11Y-01"],
+      "goldenManualCitations": ["A route must visibly move to the target and back while respecting reduced-motion preferences and restoring the original teaching position."],
+      "lineByLineCitations": ["The reference source focus moves the active page/phrase into view and preserves explicit visit/return phases."],
+      "verification": ["Safari asserts the page-6 to page-8 visit and page-8 to page-6 return after each motion settles; static inspection verifies the immediate reduced-motion alternative."]
+    },
+    {
+      "id": "P3-2023-STAGE4-UNITS",
+      "path": "paper3/2023-b2/curation/source-units.js",
+      "status": "verified",
+      "sha256": "49277b11f02f14b4c91a4053809c757cd8db9a0ba1d95381e54dd34460ebd4a5",
+      "requirementIds": ["V7-SRC-01", "V7-STATE-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Every source clause, fragment and meaningful visual must map to one learner-facing unit or a documented exclusion, with one type, one answer status and four approved prompts."],
+      "lineByLineCitations": ["The 2025 reference advances through atomic source units and keeps paper-specific evidence separate from shared controller logic."],
+      "verification": ["The exhaustive validator passes 428 unique descriptive IDs, 414 text units, 14 visual units, exact page/type/status totals, four prompts each, ordered source matching and legacy aliases."]
+    },
+    {
+      "id": "P3-2023-STAGE4-LEDGER",
+      "path": "paper3/2023-b2/stage4-evidence-ledger.json",
+      "status": "verified",
+      "sha256": "3197175884b0c2d81e838c3db91181c938bfb3406517e5353c77d4b45a01c7ea",
+      "requirementIds": ["V7-GOV-01", "V7-SRC-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["A complete provenance-labelled source-unit ledger, not a count alone, is required before completion can be claimed."],
+      "lineByLineCitations": ["Paper-specific evidence records retain source, target, task/type, answer action and originating teaching step."],
+      "verification": ["The generated JSON contains all 428 records with source/page/target/translation/type/status/prompts/order and authority SHA; certification and all three human reviews are truthfully NOT RUN."]
+    },
+    {
+      "id": "P3-2023-STAGE4-CROSS-BROWSER-GATE",
       "path": "tools/check-2023-b2-v7.cjs",
       "status": "verified",
-      "sha256": "ca858782e73fb17347d12b8097456d1898476dc70f86a0a664049790272db433",
-      "requirementIds": ["V7-TEST-01", "V7-TEST-02", "V7-NAV-01", "V7-STATE-01", "V7-MEDIA-03"],
-      "goldenManualCitations": ["Acceptance must exercise the real production page, direct stage navigation, reload recovery, audio state and cross-browser behavior."],
-      "lineByLineCitations": ["The production-reference test pattern validates fresh entry, cumulative projection, forward state and restored state independently."],
-      "verification": ["Chromium entered Stage 2, Stage 3, Stage 4 and Stage 5 separately from blank storage without intermediary Next actions and verified all prerequisite rows, 17 cues, all sentence reviews, generated notes and immediate reload; the complete existing 2023 suite also passed Chromium, Firefox and WebKit."]
+      "sha256": "4705dd431dc1e47b287b2373d96853931b260efb984b61f6628cf081f02d6f14",
+      "requirementIds": ["V7-TEST-01", "V7-TEST-02", "V7-NAV-01", "V7-STATE-01", "V7-MEDIA-03", "V8-SRC-03"],
+      "goldenManualCitations": ["Acceptance must exercise the real production page, complete atomic source inventory, direct-stage preservation, reload recovery, audio state, source routes and the approved stage boundary."],
+      "lineByLineCitations": ["The production-reference pattern validates cumulative projection, every atomic unit, forward state, restored state and cross-browser listening independently."],
+      "verification": ["The CI gate now requires 428 unique authority units, 414 text targets, 14 visual targets, exact page totals, every unit through real Next routing, final completion without Stage 5, and the unchanged Chromium/Firefox/WebKit Stage 1-3 Podcast contracts."]
     }
   ]
 }

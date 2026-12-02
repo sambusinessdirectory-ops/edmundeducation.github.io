@@ -102,20 +102,15 @@ async function auditCumulativeStageEntry(page){
   assert.equal(state.active,3);assert.deepEqual(state.completedRows.slice(0,3),state.rowCounts.slice(0,3));
   assert.deepEqual(state.done.slice(0,3),[true,true,true]);assert.equal(state.podcast.completedThrough,state.cueTotal-1);
   assert.equal(state.completedCues,state.cueTotal);assert.equal(state.completedReviews,state.reviewTotal);
-  assert(state.notes.every(value=>value.trim().length>0),state.notes);
-
-  await fresh(page);
-  await page.locator('[data-chapter=writing]').click();
-  state=await snapshot();
-  assert.equal(state.active,4);assert.deepEqual(state.completedRows.slice(0,4),state.rowCounts.slice(0,4));
-  assert.deepEqual(state.done.slice(0,4),[true,true,true,true]);
+  assert(state.notes.every(value=>value.trim().length>0),state.notes);assert.equal(state.rowCounts[3],428);
+  assert.equal(await page.locator('[data-chapter=writing]').isDisabled(),true,'Stage 5 must remain locked in this Stage 4 release');
 
   await page.reload();await page.locator('#curation-step-jump').waitFor();
   state=await snapshot();
-  assert.equal(state.active,4);assert.deepEqual(state.completedRows.slice(0,4),state.rowCounts.slice(0,4));
-  assert.deepEqual(state.done.slice(0,4),[true,true,true,true]);assert.equal(state.savedPodcast.completedThrough,state.cueTotal-1);
+  assert.equal(state.active,3);assert.deepEqual(state.completedRows.slice(0,3),state.rowCounts.slice(0,3));
+  assert.deepEqual(state.done.slice(0,3),[true,true,true]);assert.equal(state.savedPodcast.completedThrough,state.cueTotal-1);
   assert.equal(state.completedCues,state.cueTotal);assert.equal(state.completedReviews,state.reviewTotal);
-  assert(state.notes.every(value=>value.trim().length>0),state.notes);
+  assert(state.notes.every(value=>value.trim().length>0),state.notes);assert.equal(await page.locator('[data-chapter=writing]').isDisabled(),true);
 }
 async function auditInitialPodcast(page){
   await waitForAudio(page);
@@ -286,40 +281,48 @@ async function auditAtomicSourceUnits(page){
     const failures=[];
     for(let p=5;p<=10;p++){
       const doc=new DOMParser().parseFromString(nativePages23[p-1],'text/html');
-      doc.querySelectorAll('.translation,details,header,textarea,.native-label,.chef-bubble>strong,.story-comments>div>strong').forEach(n=>n.remove());
-      const source=norm(doc.body.textContent), units=rows.filter(r=>r.stage===3&&r.p===p);
-      const actual=units.map(r=>norm(r.q)).join('');
-      if(source!==actual)failures.push({page:p,source,actual});
-      if(units.some(r=>!r.sourceUnitId||!r.a||r.t<1||r.t>6))failures.push({page:p,invalid:true});
+      doc.querySelectorAll('.translation,details,header,textarea').forEach(n=>n.remove());
+      const source=norm(doc.body.textContent),units=rows.filter(r=>r.stage===3&&r.p===p);let cursor=0;
+      for(const unit of units){
+        if(!unit.sourceUnitId||!unit.translation||!unit.status||unit.t<1||unit.t>6||unit.prompts?.length!==4)failures.push({page:p,id:unit.sourceUnitId,invalid:true});
+        if(unit.kind==='visual'){
+          if(!unit.visualSelector||!doc.querySelector(unit.visualSelector))failures.push({page:p,id:unit.sourceUnitId,visual:unit.visualSelector});
+          continue;
+        }
+        const needle=norm(unit.excerpt),at=source.indexOf(needle,cursor);
+        if(at<0)failures.push({page:p,id:unit.sourceUnitId,excerpt:unit.excerpt,cursor});
+        else cursor=at+needle.length;
+      }
     }
     return failures;
   });
-  assert.deepEqual(gaps,[],'Source-first coverage must include all original text in reading order');
-  const reviewed=await page.evaluate(()=>sourceUnits23.map(r=>({id:r.id,q:r.q})));
-  assert.equal(reviewed.length,219,'Reviewed V8.2 inventory changed: inspect boundaries before updating');
+  assert.deepEqual(gaps,[],'Every authority text/visual unit must resolve in source order');
+  const reviewed=await page.evaluate(()=>sourceUnits23.map(r=>({id:r.id,q:r.q,excerpt:r.excerpt,kind:r.kind})));
+  assert.equal(reviewed.length,428,'The user-approved Stage 4 authority must remain complete');
   assert.equal(new Set(reviewed.map(r=>r.id)).size,reviewed.length);
-  // Independent boundary examples: four headline units, two opening sentences,
-  // and a quoted title whose punctuation must not split its enclosing sentence.
-  assert.deepEqual(reviewed.filter(r=>/^p5-u[2356]$/.test(r.id)).map(r=>r.q),[
-    'Puddle Starts a Flood!', 'William Puddle’s disastrous cooking video goes viral',
-    'Teen NetChef TV star’s latest video did not go swimmingly','Can his career survive the soaking?']);
-  assert.equal(reviewed.find(r=>r.id==='p5-u7').q,'Viewers expressed shock on Monday at the disasters that befell celebrity chef William Puddle in the Teen NetChef TV test kitchen.');
-  assert.equal(reviewed.find(r=>r.id==='p5-u8').q,'The video, showing a series of calamitous mistakes, quickly went viral after appearing on Puddle’s social media accounts.');
-  assert.match(reviewed.find(r=>r.id==='p9-u28').q,/stupid!” is our tongue-in-cheek guide/);
+  assert.deepEqual([5,6,7,8,9,10].map(p=>reviewed.filter(r=>r.id.startsWith(`df-p${p}-`)).length),[62,40,71,61,90,104]);
+  assert.equal(reviewed.filter(r=>r.kind==='visual').length,14);assert.equal(reviewed.filter(r=>r.kind==='text').length,414);
+  assert.equal(reviewed.find(r=>r.id==='df-p5-puddle-starts-a-flood').q,'Puddle Starts a Flood!');
+  assert.equal(reviewed.find(r=>r.id==='df-p5-viewers-expressed-shock-on-monday').excerpt,'Viewers expressed shock on Monday');
+  assert(reviewed.some(r=>r.id==='df-p10-visual-review-rows-course-title-tabs-emoticons-and-page-boundary'));
   await page.evaluate(()=>jump23(rows.findIndex(r=>r.stage===3)));
   const seen=[];const norm=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
   for(let n=0;n<reviewed.length+30;n++){
     if(await page.locator('#pop[open]').count())await page.locator('#pop button').first().click();
-    const state=await page.evaluate(()=>({index:i,routing,stage:rows[i].stage,id:rows[i].sourceUnitId,q:rows[i].q,a:rows[i].a,phase:routePhase(),marked:[...native.querySelectorAll('mark.target')].map(n=>n.textContent).join(''),quote:$s('#curation-quote').textContent,ex:$s('#curation-explanation').textContent}));
+    const state=await page.evaluate(()=>({index:i,routing,stage:rows[i].stage,id:rows[i].sourceUnitId,q:rows[i].q,excerpt:rows[i].excerpt,kind:rows[i].kind,phase:routePhase(),marked:[...native.querySelectorAll('mark.target')].map(n=>n.textContent).join(''),visual:!!native.querySelector('.curation-visual-target.target'),quote:$s('#curation-quote').textContent,prompts:$s('#curation-explanation').querySelectorAll('.curation-authority-analysis dt').length,status:$s('#curation-explanation').querySelector('.curation-answer-status')?.textContent||'',last:rows[i].stage===3&&rows[i+1]?.stage===4}));
     if(state.stage!==3)break;
     if(state.phase!=='visit'){
-      assert.equal(state.quote,state.q,state.id);assert.equal(norm(state.marked),norm(state.q),state.id);assert(state.ex.includes(state.a),state.id);
+      assert.equal(state.quote,state.kind==='visual'?'視覺單位 · '+state.q:state.excerpt,state.id);
+      if(state.kind==='visual')assert.equal(state.visual,true,state.id);else assert.equal(norm(state.marked),norm(state.excerpt),state.id);
+      assert.equal(state.prompts,4,state.id);assert.match(state.status,/^作答決定：/,state.id);
       if(seen.at(-1)!==state.id)seen.push(state.id);
     }
+    if(state.last){await page.locator('#curation-next').click();assert.equal(await page.locator('#curation-next').isDisabled(),true);break;}
     await page.locator('#curation-next').click();
     await page.waitForFunction(before=>i!==before.index||routePhase()!==before.phase||routing!==before.routing||diag.open,state,{timeout:5000});
   }
   assert.deepEqual(seen,reviewed.map(r=>r.id),'Every atomic source unit must be visited separately through Next');
+  assert.equal(await page.locator('[data-chapter=writing]').isDisabled(),true);
 }
 async function auditOtherContracts(page){
   await auditAtomicSourceUnits(page);
@@ -339,14 +342,13 @@ async function auditOtherContracts(page){
   });
   assert.deepEqual(uncovered,[],'Every page 7 dialogue passage needs classified and explained reading steps');
 
-  await page.evaluate(()=>jump23(rows.findIndex(row=>row.stage===4&&row.q.startsWith('William did flood the test kitchen'))));
   const result=await page.evaluate(()=>{
-    const unit=document.querySelector('[data-current-essay-unit="true"]'),syntax=unit?.querySelector('.curation-essay-structure');
-    const contact=rows.find(row=>row.stage===3&&row.q.startsWith('Neither Puddle, nor the director'));
-    const rumour=rows.find(row=>row.stage===3&&row.q.startsWith('With rumours of a new show'));
-    return {task:unit?.classList.contains('curation-essay-task-A'),outer:getComputedStyle(unit).backgroundColor,inner:syntax&&getComputedStyle(syntax).backgroundColor,text:unit?.textContent,syntax:syntax?.textContent,contactType:contact?.t,rumourType:rumour?.t};
+    const contact=sourceUnits23.find(row=>row.excerpt.startsWith('Neither Puddle, nor the director'));
+    const rumour=sourceUnits23.find(row=>row.excerpt.startsWith('With rumours of a new show'));
+    return {contactType:contact?.t,contactStatus:contact?.status,rumourType:rumour?.t,rumourStatus:rumour?.status,writingDisabled:$s('[data-chapter=writing]').disabled,modelVisible:!!document.querySelector('[data-current-essay-unit="true"]')};
   });
-  assert.equal(result.task,true);assert.match(result.text,/William did flood/);assert.match(result.syntax,/did flood/);assert.notEqual(result.outer,result.inner);assert.equal(result.contactType,5);assert.equal(result.rumourType,6);
+  assert.equal(result.contactType,5);assert.equal(result.rumourType,6);assert.equal(result.writingDisabled,true);assert.equal(result.modelVisible,false);
+  assert(result.contactStatus&&result.rumourStatus,result);
 }
 async function chromiumRun(){
   const browser=await chromium.launch();
