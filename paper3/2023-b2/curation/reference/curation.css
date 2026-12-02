@@ -322,6 +322,10 @@ h3.curation-note-current{color:#0f665a}
 .curation-transcript-window-head .curation-transcript-translate{margin-left:auto;border:1px solid #a7d0c6;border-radius:6px;background:#f2faf7;color:#174d42;padding:5px 9px;cursor:pointer;font:700 11px/1.2 system-ui,sans-serif;touch-action:auto;white-space:nowrap}.curation-transcript-window-head .curation-transcript-translate[aria-pressed="true"]{background:#d3ede5}.curation-transcript-window.show-translation .translation{display:block;color:#43685f;font:12px/1.55 system-ui,-apple-system,"Noto Sans TC",sans-serif;margin-top:5px}
 .curation-transcript-window.show-translation .speech .translation{display:block;grid-column:2}
 .curation-manual-type-note{margin:8px 0;padding:8px 10px;border:1px dashed #8b72aa;border-radius:7px;background:#f4eef9;color:#563f70;font:700 13px/1.5 system-ui,-apple-system,"Noto Sans TC",sans-serif}
+.curation-answer-status{margin:9px 0;padding:8px 10px;border:1px solid #d9b957;border-radius:7px;background:#fff8db;color:#594711;font:800 13px/1.5 system-ui,-apple-system,"Noto Sans TC",sans-serif}
+.curation-authority-analysis{margin:12px 0;font:14px/1.55 system-ui,-apple-system,"Noto Sans TC",sans-serif}
+.curation-authority-analysis dt{margin-top:10px;color:#17483f;font-weight:800}
+.curation-authority-analysis dd{margin:2px 0 0;padding-left:12px;border-left:3px solid #cbe1da;color:#294f48}
 
 /* The essay walkthrough uses red only for the bank's "used" mark, and navy for a quoted source. */
 .curation-model-essay .curation-essay-unit{border-radius:3px;transition:box-shadow .25s ease,background-color .25s ease}

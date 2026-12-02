@@ -1,6 +1,6 @@
 # 2016 B2 Stage 4 Standards-Application Master Plan
 
-**Status:** Rebuilt locally as `2016-b2-stage4-v5-continuous-source-runs`; publication remains outside this document and was not requested.  
+**Status:** Completed as `2016-b2-stage4-v5-continuous-source-runs` and approved for production publication on 2 December 2026.  
 **Paper:** 2016 HKDSE English Language Paper 3 Part B2  
 **Stage:** Stage 4 — Data File / 逐句取證  
 **Prepared:** 2 December 2026  

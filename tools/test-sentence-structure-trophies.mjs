@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {sentenceTrophyState,sentenceTrophyCollection} from '../sentence-structure-trophies.mjs';
+import {milestoneThresholds,unlockSentenceTrophyMilestones} from '../sentence-trophy-milestones.mjs';
 const manifest=JSON.parse(await readFile(new URL('../assets/sentence-structure/library/manifest.json',import.meta.url),'utf8'));
 const lessons=manifest.lessons.map(({questionRefs,...l})=>({...l,questions:questionRefs.map(([id])=>({id}))}));
 const lesson=lessons[3],ids=lesson.questions.map(q=>q.id);
@@ -40,3 +41,15 @@ assert.equal(sentenceTrophyState(lesson,[attempt(13),attempt(13,{result:{correct
 assert.equal(sentenceTrophyState(lesson,[attempt(25,{result:{correctIds:Array(25).fill(ids[0])}})]).tier,null,'Silver requires distinct correct questions');
 assert.equal(sentenceTrophyState({...lesson,questions:lesson.questions.slice(0,25)},[attempt(25)]).tier,null,'Only 50-question modules grant trophies');
 console.log('Bronze at 25, silver at 40, gold at 50, promotion, persistence and distinct-question thresholds passed.');
+
+const milestoneStorage={values:new Map(),getItem(key){return this.values.get(key)??null;},setItem(key,value){this.values.set(key,String(value));}};
+const milestoneBase={owner:'student-1',lessonId:lesson.id,totalCount:50,storage:milestoneStorage,now:()=> '2026-12-02T00:00:00.000Z'};
+assert.deepEqual(milestoneThresholds(50).map(item=>[item.tier,item.threshold]),[['bronze',25],['silver',40],['gold',50]]);
+assert.deepEqual(unlockSentenceTrophyMilestones({...milestoneBase,correctCount:24}),[]);
+assert.deepEqual(unlockSentenceTrophyMilestones({...milestoneBase,correctCount:50}).map(item=>item.tier),['bronze','silver','gold'],'A progress jump queues every crossed tier in order');
+assert.equal(milestoneStorage.values.size,3,'Every crossed unlock is persisted immediately');
+const bronzeKey=[...milestoneStorage.values.keys()].find(key=>key.endsWith(':bronze'));
+const bronzeRecord=JSON.parse(milestoneStorage.getItem(bronzeKey));
+milestoneStorage.setItem(bronzeKey,JSON.stringify({...bronzeRecord,presentedAt:'2026-12-02T00:00:01.000Z'}));
+assert.deepEqual(unlockSentenceTrophyMilestones({...milestoneBase,correctCount:50}).map(item=>item.tier),['silver','gold'],'A reload never duplicates a presentation that was already claimed');
+console.log('Milestone immediate persistence, jump ordering and reload deduplication passed.');

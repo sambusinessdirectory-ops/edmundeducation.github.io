@@ -291,6 +291,9 @@ body[data-learning-portal="spelling"] [data-view="dashboard"][hidden] {
 .spelling-practice-metrics { display: flex; align-items: center; gap: 18px; }
 .spelling-practice-header span { color: var(--spell-muted); font-size: 12px; font-weight: 900; }
 .spelling-practice-header strong { font: 800 25px/1 Georgia, serif; }
+.spelling-homework-assignment { display: flex; align-items: center; gap: 10px; margin: 0; padding: 10px 14px; border: 1px solid rgba(36,74,122,.2); border-radius: 13px; color: #244a7a; background: rgba(235,243,252,.92); }
+.spelling-homework-assignment strong { font-size: 11px; letter-spacing: .09em; }
+.spelling-homework-assignment span { font-size: 13px; font-weight: 800; }
 .spelling-practice-metrics span { display: inline-flex; align-items: baseline; gap: 7px; }
 .spelling-typing-effect-toggle { display: inline-flex; align-items: center; gap: 7px; transition: border-color .18s ease, background .18s ease, box-shadow .18s ease, transform .18s ease; }
 .spelling-typing-effect-toggle svg { width: 18px; height: 18px; color: var(--spell-green-dark); }

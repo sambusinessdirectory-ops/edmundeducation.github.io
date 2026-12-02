@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { HOMEWORK_LINK_EXPORT_SYSTEMS, filterHomeworkLinkExportResources, formatHomeworkExport, formatHomeworkLinkExport, homeworkExportStatus, homeworkLinkExportSystem, validExportWeek } from "../schedule-homework-export.mjs";
-import { serializeScheduleMessage } from "../schedule-homework-links.mjs";
+import { normalizeHomeworkResource, serializeScheduleMessage } from "../schedule-homework-links.mjs";
 import { HOMEWORK_RESOURCE_CATALOG } from "../homework-resource-catalog.mjs";
 
 assert.equal(validExportWeek("2026-09-28"), true);
@@ -32,7 +32,21 @@ const links = formatHomeworkLinkExport({
   exportedAt: "2026-10-01T00:00:00.000Z"
 });
 const lines = links.trimEnd().split("\n");
-assert.equal(lines.length, HOMEWORK_RESOURCE_CATALOG.length + 3, "export every homework catalogue link without the picker display limit");
+const uniqueExportKeys = new Set(HOMEWORK_RESOURCE_CATALOG.map((raw) => {
+  const resource = normalizeHomeworkResource(raw);
+  assert.ok(resource, `normalise homework resource ${String(raw?.id || "unknown")}`);
+  const exportUrl = new URL(resource.url, "https://edmundeducation.com/");
+  if (resource.type === "grammar") {
+    return `grammar:${exportUrl.searchParams.get("lesson")}:practice`;
+  }
+  if (resource.type === "error-identification") {
+    return `error-identification:${exportUrl.searchParams.get("mode")}:module`;
+  }
+  return resource.id;
+}));
+const exportedRows = lines.slice(3);
+assert.equal(exportedRows.length, uniqueExportKeys.size, "export every unique homework link without the picker display limit");
+assert.match(lines[1], new RegExp(` links=${uniqueExportKeys.size}$`));
 assert.equal(lines[2], "系統\t內容\t連結");
 assert.match(links, /Flash Cards\t[^\n]+\thttps:\/\/edmundeducation\.com\/flashcards\.html\?deck=/);
 assert.match(links, /Writing Submission\t[^\n]+\thttps:\/\/edmundeducation\.com\/writing-submission\.html\?exercise=/);

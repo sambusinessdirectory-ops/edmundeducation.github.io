@@ -2,7 +2,7 @@
 
 Version: `2016-b2-super-curation-stage5-v3-unified-journey`  
 Baseline: `d434c49d800bb289b031609f696e857373128648`  
-Status: local review only; not deployed or published.
+Status: completed and approved for production publication on 2 December 2026.
 
 ## Delivered
 
@@ -31,4 +31,4 @@ Status: local review only; not deployed or published.
 
 - Teacher review: ready.
 - Student pilot: ready after teacher confirmation of the supplied model essays and optional Fanling evidence selection.
-- Production deployment: not ready. Deployment was not requested, and no publish action was taken.
+- Production deployment: approved and included in the completed 2016 B2 release.

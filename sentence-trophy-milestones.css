@@ -1,0 +1,142 @@
+.sentence-milestone-overlay,
+.sentence-milestone-dialogue {
+  position:fixed;
+  inset:0;
+  z-index:2400;
+  pointer-events:none;
+}
+
+.sentence-milestone-card {
+  --milestone-metal:#b96838;
+  --milestone-light:#ffd0a7;
+  position:absolute;
+  left:50%;
+  top:50%;
+  width:min(570px,calc(100vw - 32px));
+  min-height:210px;
+  padding:24px 28px;
+  display:grid;
+  grid-template-columns:154px minmax(0,1fr);
+  align-items:center;
+  gap:22px;
+  overflow:hidden;
+  border:1px solid color-mix(in srgb,var(--milestone-light) 70%,#54331f);
+  border-radius:24px;
+  color:#fff7ec;
+  background:radial-gradient(circle at 20% 25%,color-mix(in srgb,var(--milestone-light) 28%,transparent),transparent 42%),linear-gradient(135deg,#2f261f,#4a3023 52%,#2b221d);
+  box-shadow:0 22px 70px #21120965,inset 0 1px 0 #fff8e655,0 0 34px color-mix(in srgb,var(--milestone-metal) 38%,transparent);
+  opacity:0;
+  transform:translate(-72%,-50%) scale(.82);
+  cursor:pointer;
+  pointer-events:auto;
+  text-align:left;
+  -webkit-tap-highlight-color:transparent;
+}
+
+[data-trophy-milestone="silver"] .sentence-milestone-card { --milestone-metal:#aeb8c5; --milestone-light:#f3f8ff; }
+[data-trophy-milestone="gold"] .sentence-milestone-card { --milestone-metal:#d7a82e; --milestone-light:#fff1a8; }
+
+.sentence-milestone-overlay.is-visible .sentence-milestone-card {
+  animation:sentence-milestone-sweep-in 700ms cubic-bezier(.2,.78,.25,1.12) forwards;
+}
+
+.sentence-milestone-overlay.is-leaving .sentence-milestone-card {
+  animation:sentence-milestone-fade-out 450ms ease forwards;
+}
+
+.sentence-milestone-card:focus-visible { outline:4px solid var(--milestone-light); outline-offset:5px; }
+
+.sentence-milestone-card__badge {
+  display:block;
+  width:154px;
+  filter:drop-shadow(0 10px 12px #120a0666) drop-shadow(0 0 13px color-mix(in srgb,var(--milestone-light) 45%,transparent));
+}
+
+.sentence-milestone-card__badge img { display:block; width:100%; height:auto; }
+[data-trophy-milestone="bronze"] .sentence-milestone-card__badge img { filter:sepia(.65) saturate(1.45) hue-rotate(340deg) brightness(.9) contrast(1.08); }
+[data-trophy-milestone="silver"] .sentence-milestone-card__badge img { filter:grayscale(1) brightness(1.27) contrast(.92); }
+
+.sentence-milestone-card__copy { min-width:0; display:flex; flex-direction:column; gap:8px; }
+.sentence-milestone-card__copy small { color:var(--milestone-light); font:800 12px/1.4 system-ui,sans-serif; letter-spacing:.12em; }
+.sentence-milestone-card__copy strong { color:#fffaf1; font:800 clamp(28px,5vw,42px)/1.12 Georgia,'Noto Serif TC',serif; text-wrap:balance; }
+.sentence-milestone-card__copy span { color:#f0ddca; font:700 12px/1.4 system-ui,sans-serif; letter-spacing:.11em; }
+
+.sentence-milestone-card__sheen {
+  position:absolute;
+  inset:-20%;
+  z-index:3;
+  pointer-events:none;
+  background:linear-gradient(108deg,transparent 34%,#fff0 42%,#fff9e9c7 49%,#fff0 57%,transparent 66%);
+  transform:translateX(-115%);
+}
+
+.sentence-milestone-overlay.is-visible .sentence-milestone-card__sheen { animation:sentence-milestone-sheen 720ms ease-in-out 720ms both; }
+
+.sentence-milestone-dialogue {
+  display:grid;
+  place-items:end center;
+  padding:max(12px,env(safe-area-inset-top)) 12px max(10px,env(safe-area-inset-bottom));
+  opacity:0;
+  transition:opacity 180ms ease;
+}
+.sentence-milestone-dialogue.is-visible { opacity:1; }
+.sentence-milestone-dialogue.is-leaving { opacity:0; }
+.sentence-milestone-dialogue__button {
+  position:relative;
+  width:min(980px,96vw);
+  max-height:92dvh;
+  padding:0;
+  border:0;
+  background:transparent;
+  cursor:pointer;
+  pointer-events:auto;
+  filter:drop-shadow(0 20px 34px #1b0b064d);
+  -webkit-tap-highlight-color:transparent;
+}
+.sentence-milestone-dialogue__button:focus-visible { outline:4px solid #ffc86b; outline-offset:4px; border-radius:18px; }
+.sentence-milestone-dialogue__button img { display:block; width:100%; max-height:92dvh; object-fit:contain; object-position:center bottom; }
+.sentence-milestone-dialogue__text {
+  position:absolute;
+  left:8%;
+  right:8%;
+  bottom:9.5%;
+  color:#4a2a1c;
+  font:900 clamp(22px,4.4vw,46px)/1.25 'Noto Sans TC',system-ui,sans-serif;
+  text-align:left;
+  text-wrap:balance;
+}
+.sentence-milestone-dialogue__hint {
+  position:absolute;
+  right:9%;
+  bottom:5.5%;
+  color:#704331;
+  font:700 clamp(10px,1.5vw,14px)/1.2 system-ui,sans-serif;
+  opacity:.72;
+}
+
+@keyframes sentence-milestone-sweep-in {
+  0% { opacity:0; transform:translate(-72%,-50%) scale(.82); }
+  58% { opacity:1; transform:translate(-45%,-50%) scale(1.035); }
+  82% { transform:translate(-51.5%,-50%) scale(.995); }
+  100% { opacity:1; transform:translate(-50%,-50%) scale(1); }
+}
+@keyframes sentence-milestone-sheen { from { transform:translateX(-115%); } to { transform:translateX(115%); } }
+@keyframes sentence-milestone-fade-out { from { opacity:1; transform:translate(-50%,-50%) scale(1); } to { opacity:0; transform:translate(-47%,-50%) scale(.98); } }
+
+@media(max-width:600px) {
+  .sentence-milestone-card { min-height:170px; grid-template-columns:105px minmax(0,1fr); gap:14px; padding:18px; border-radius:19px; }
+  .sentence-milestone-card__badge { width:105px; }
+  .sentence-milestone-card__copy small { font-size:9px; letter-spacing:.07em; }
+  .sentence-milestone-card__copy strong { font-size:clamp(25px,8vw,34px); }
+  .sentence-milestone-card__copy span { font-size:9px; }
+  .sentence-milestone-dialogue__button { width:min(760px,100vw); }
+  .sentence-milestone-dialogue__text { left:7%; right:7%; bottom:9%; font-size:clamp(18px,5.6vw,28px); }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .sentence-milestone-overlay.is-visible .sentence-milestone-card,
+  .sentence-milestone-overlay.is-leaving .sentence-milestone-card { animation:none; opacity:1; transform:translate(-50%,-50%); }
+  .sentence-milestone-overlay.is-leaving .sentence-milestone-card { opacity:0; }
+  .sentence-milestone-card__sheen { display:none; }
+  .sentence-milestone-dialogue { transition:none; }
+}

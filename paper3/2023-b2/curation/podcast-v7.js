@@ -73,9 +73,10 @@ function podcastCompletedAtTimeV7(value){
 }
 function podcastStateSnapshotV7(){
   const cue=podcastCueMetaV7[cueIndex]||podcastCueMetaV7[0];
+  const mediaTime=Number(audio.currentTime),time=mediaTime>=cue.playbackStart-.08&&mediaTime<=cue.end+.08?mediaTime:podcastDesiredTimeV7;
   return {
     version:7,architecture:'continuous-single-owner',cueId:cue.id,j:cue.index,
-    time:Number(audio.currentTime)||podcastOriginV7,done:!!done,
+    time:Number(time)||podcastOriginV7,done:!!done,
     completedThrough:podcastCompletedThroughV7,field:cue.field,text:cue.text
   };
 }
@@ -298,6 +299,10 @@ function seekPodcastV7(value){
   const index=podcastCueAtTimeV7(time),cue=podcastCueMetaV7[index],atEnd=Math.abs(time-cue.end)<=.06;
   return setPodcastStateV7(index,{time,completed:atEnd,completedThrough:podcastCompletedAtTimeV7(time)});
 }
+function completePodcastV7(){
+  const cue=podcastCueMetaV7.at(-1);
+  return setPodcastStateV7(cue.index,{time:cue.end,completed:true,completedThrough:cue.index});
+}
 function resumePodcastV7(){
   if(!audio.paused){audio.pause();return}
   const index=podcastNextCueAfterTimeV7(audio.currentTime);
@@ -371,7 +376,7 @@ if(curationPrevButtonV7)curationPrevButtonV7.onclick=()=>rows[i].stage===2&&!pod
 window.podcastController23={
   version:7,cues:podcastCueMetaV7,activate:activatePodcastV7,persist:persistPodcastStateV7,
   snapshot:podcastStateSnapshotV7,replay:replayPodcastCueV7,seek:seekPodcastV7,
-  next:nextPodcastV7,previous:previousPodcastV7,paint:paintPodcastV7
+  next:nextPodcastV7,previous:previousPodcastV7,paint:paintPodcastV7,completeAll:completePodcastV7
 };
 // Compatibility names are read-only gateways to the V7 owner; no legacy timer
 // or handler remains active.

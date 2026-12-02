@@ -8,6 +8,7 @@ const {chromium} = require('/Users/sammak/.cache/codex-runtimes/codex-primary-ru
 
 const root = path.resolve(__dirname, '../..');
 const runtimePath = path.join(root, 'paper3/2014-b2/super-curation-stage4-data.js');
+const stage3Path = path.join(root, 'paper3/2014-b2/super-curation-stage3-data.js');
 const indexPath = path.join(root, 'paper3/2014-b2/index.html');
 const inventoryPath = path.join(root, 'docs/paper3/2014-b2-stage4-source-inventory.md');
 
@@ -16,6 +17,10 @@ const sandbox = {window:{}};
 vm.createContext(sandbox);
 vm.runInContext(source, sandbox);
 const previous = sandbox.window.EDMUND_2014_B2_CURATION_STAGE4;
+const stage3Sandbox = {window:{EDMUND_DSE_LISTENING_2014_TRANSCRIPT:{partB:Array.from({length:86},(_,index)=>({start:index,end:index+1,text:''}))}}};
+vm.createContext(stage3Sandbox);
+vm.runInContext(fs.readFileSync(stage3Path, 'utf8'), stage3Sandbox);
+const stage3 = stage3Sandbox.window.EDMUND_2014_B2_CURATION_STAGE3;
 const evidence = previous.evidence || previous.records;
 const evidenceById = new Map(evidence.map(item => [item.id, item]));
 const inventoryById = new Map(previous.inventory.map(item => [item.id, item]));
@@ -220,8 +225,35 @@ function findUnit(units, sourceId, test) {
       '證據庫結果':'不加入證據庫；完成路線後才繼續逐句判讀。'
     },editorial:false,matchSegments:[]
   });
+  const podcastReviewIds=[
+    'p3-cue-12-like-animals','p3-cue-13-communication','p3-cue-14-handle-animals','p3-cue-15-clinical-duties',
+    'p3-cue-16-no-release','p3-cue-17-return-shop','p3-cue-18-contact-hospital','p3-cue-19-orphan-programme','p3-cue-20-ten-years'
+  ];
+  const podcastCueById=new Map(stage3.cues.map(cue=>[cue.id,cue]));
+  const podcastReviewSteps=podcastReviewIds.map(cueId=>{
+    const cue=podcastCueById.get(cueId);
+    if(!cue||!cue.task||cue.classification!=='task-evidence')throw new Error(`Invalid Stage 4 Podcast review cue: ${cueId}`);
+    const type={A:1,B:2,C:3}[cue.task];
+    return {
+      id:`review-${cue.id}`,action:'review',task:cue.task,page:3,sourceId:null,
+      targetSelector:`#page-3 textarea[data-note="${cue.field}"]`,targetKind:'node',
+      sourcePage:`Data File · 第 3 頁 · Pet Club podcast 筆記 · ${stage3.fields[cue.field]}`,
+      heading:`Podcast 筆記重讀 · ${cue.title}`,excerpt:cue.note,quote:cue.note,
+      translation:`重讀 Stage 3 已寫入的筆記：「${cue.note}」。${cue.explanation}`,
+      kind:'podcast-review',type,typeText:`${type} ${typeLabels[type]}`,
+      decision:`收入 Task ${cue.task} 證據庫：${cue.note}`,
+      bankEligible:true,evidenceIds:[cue.id],legacyRecordIds:[],legacySafeRecordIds:[],
+      manualRoute:true,podcastReview:true,podcastCueId:cue.id,field:cue.field,
+      analysis:{
+        '這個 Podcast 筆記在說甚麼':cue.explanation,
+        '這個 Podcast 筆記有甚麼用':cue.task==='A'?'提供獸醫護士的專業素質或工作技能，供 Task A 資訊頁取材。':'提供負責任飼養、棄養處理或醫院免費服務的證據，供 Task C 回應批評。',
+        '為甚麼採用這個主要分類':`這是 Stage 3 已核實並寫入原卷筆記欄的 Task ${cue.task} 內容點；Stage 4 必須逐點重讀後才交給 Stage 5。`,
+        '證據庫結果':`收入 Task ${cue.task} 證據庫，並保留穩定來源 ID ${cue.id} 供 Stage 5 精確返回錄音原句。`
+      },editorial:false,matchSegments:[]
+    };
+  });
   const routeSteps=[
-    routeStep({id:'route-task-a-podcast-notes',action:'review',task:'A',page:3,sourceId:null,targetSelector:'#page-3 textarea[data-note="3-5"]',sourcePage:'Data File · 第 3 頁 · Pet Club podcast 筆記',heading:'Task A 起點 · 先查看 Pet Club podcast 筆記',excerpt:'You may want to start by checking your notes from the Pet Club podcast.',translation:'Kerry 明確建議 Task A 先查看已完成的 Pet Club podcast 筆記；先核對 Email 2 欄的專業素質與技能，再讀其他獸醫護士來源。',routeFrom:'p1-task-a-podcast-notes-route',routeTo:'p3-cue-12-like-animals'}),
+    ...podcastReviewSteps,
     routeStep({id:'route-squeers-money-visit',action:'visit',task:'C',page:9,sourceId:'p09-telegraph',targetSelector:'#page-9 .newspaper-sheet',sourcePage:'Data File · 第 9 頁 · Orphan Pet Finds Hope',heading:'查核來源 · 免費 Orphan Programme',excerpt:'前往同頁的 Hong Kong Telegraph 報道，查核醫院並非只為賺錢。',translation:'Squeers 指控醫院只關心金錢；先到 Orphan Programme 報道定位免費服務來源，再返回他的來信。',routeFrom:'p09-squeers-letter-u006',routeTo:'p09-telegraph-u001'}),
     routeStep({id:'route-squeers-money-return',action:'return',task:'C',page:9,sourceId:'p09-squeers-letter',targetSelector:'#page-9 .letter-sheet',sourcePage:'Data File · 第 9 頁 · Letter in the Kowloon Herald',heading:'返回主線 · Squeers 的來信',excerpt:'返回 Squeers 的來信，繼續讀下一項指控。',translation:'已定位免費服務來源；現在回到 Squeers 的原句位置，繼續按來信次序閱讀。',routeFrom:'route-squeers-money-visit',routeTo:'p09-squeers-letter-u007'}),
     routeStep({id:'route-squeers-gar-visit',action:'visit',task:'C',page:7,sourceId:'p07-hk-times',targetSelector:'#page-7 .newspaper-sheet',sourcePage:'Data File · 第 7 頁 · Foreign fish fall foul of the law',heading:'跟明示來源 · Hong Kong Times alligator gar 報道',excerpt:'Just look at the recent Hong Kong Times story about the alligator gars.',translation:'Squeers 明確叫讀者查看 Hong Kong Times 的 alligator gar 報道；下一步定位該報道，再返回原來來信。',routeFrom:'p09-squeers-letter-u011',routeTo:'p07-hk-times-u001'}),
@@ -231,22 +263,23 @@ function findUnit(units, sourceId, test) {
   ];
   const routeStepById=new Map(routeSteps.map(step=>[step.id,step]));
   const sequence=[];
-  sequence.push('route-task-a-podcast-notes');
+  sequence.push(...podcastReviewSteps.filter(step=>step.task==='A').map(step=>step.id));
   for(const unit of routeOrderedUnits){
     sequence.push(unit.id);
     if(unit.id==='p09-squeers-letter-u006')sequence.push('route-squeers-money-visit','route-squeers-money-return');
     if(unit.id==='p09-squeers-letter-u011')sequence.push('route-squeers-gar-visit','route-squeers-gar-return');
     if(unit.id==='p09-squeers-letter-u012')sequence.push('route-squeers-disease-visit','route-squeers-disease-return');
+    if(unit.id==='p09-squeers-letter-u015')sequence.push(...podcastReviewSteps.filter(step=>step.task==='C').map(step=>step.id));
   }
   const sequenceItems=sequence.map(id=>routeStepById.get(id)||routeOrderedUnits.find(unit=>unit.id===id));
   if(sequenceItems.some(item=>!item))throw new Error('Boss-route sequence contains an unknown step');
   const learnerEvidence=evidence.filter(record=>!excludedBoilerplateEvidenceIds.has(record.id));
   const learnerRecordMappings=Object.fromEntries(Object.entries(recordMappings).filter(([id])=>!excludedBoilerplateEvidenceIds.has(id)).map(([id,indices])=>[id,indices.map(index=>unitIdByIndex[index])]));
-  const runtime={version:'2014-b2-super-curation-stage4-v4-no-publication-boilerplate-v8.2',architecture:'boss-directed-source-unit-atomic-v8.2-163-plus-7-routes',manualRequirements:['V8-SRC-01','V8-SRC-02','V8-SRC-03'],sourcePath:previous.sourcePath,sourceHash:previous.sourceHash,inventory:previous.inventory,journey:Object.freeze({sourceOrder:['p03-pet-club-notes','p05-course-ad','p06-student-podcast','p07-virtual-jungle','p04-online-today','p05-gamer','p08-elderly-news','p09-squeers-letter','p09-telegraph','p07-hk-times','p10-annual-report','p11-neelay-email'],bossStarts:{A:'route-task-a-podcast-notes',B:'p07-virtual-jungle-u001',C:'p09-squeers-letter-u001'}}),counts:{sources:previous.inventory.length+1,units:routeOrderedUnits.length,routeSteps:routeSteps.length,totalSteps:sequence.length,evidenceRecords:learnerEvidence.length,auditEvidenceRecords:evidence.length,mappedEvidenceRecords:learnerEvidence.length,excludedBoilerplateEvidenceRecords:excludedBoilerplateEvidenceIds.size,types:Object.fromEntries([1,2,3,4,5,6].map(type=>[type,routeOrderedUnits.filter(unit=>unit.type===type).length])),tasks:Object.fromEntries('ABC'.split('').map(task=>[task,routeOrderedUnits.filter(unit=>unit.task===task).length])),bankEligibleEvidence:evidence.filter(record=>record.bankEligible).length},records:routeOrderedUnits,routeSteps,sequence,evidence:learnerEvidence,recordMappings:learnerRecordMappings,excludedBoilerplateEvidenceIds:[...excludedBoilerplateEvidenceIds],legacyPositionMap,evidenceUnitMap:evidenceToUnit};
+  const runtime={version:'2014-b2-super-curation-stage4-v5-podcast-review-v8.2',architecture:'boss-directed-source-unit-atomic-v8.2-163-plus-9-podcast-reviews-plus-6-routes',manualRequirements:['V8-SRC-01','V8-SRC-02','V8-SRC-03'],sourcePath:previous.sourcePath,sourceHash:previous.sourceHash,inventory:previous.inventory,journey:Object.freeze({sourceOrder:['p03-pet-club-notes','p05-course-ad','p06-student-podcast','p07-virtual-jungle','p04-online-today','p05-gamer','p08-elderly-news','p09-squeers-letter','p03-pet-club-notes','p09-telegraph','p07-hk-times','p10-annual-report','p11-neelay-email'],bossStarts:{A:'review-p3-cue-12-like-animals',B:'p07-virtual-jungle-u001',C:'p09-squeers-letter-u001'}}),counts:{sources:previous.inventory.length+1,units:routeOrderedUnits.length,routeSteps:routeSteps.length,podcastReviewSteps:podcastReviewSteps.length,totalSteps:sequence.length,evidenceRecords:learnerEvidence.length,auditEvidenceRecords:evidence.length,mappedEvidenceRecords:learnerEvidence.length,excludedBoilerplateEvidenceRecords:excludedBoilerplateEvidenceIds.size,types:Object.fromEntries([1,2,3,4,5,6].map(type=>[type,routeOrderedUnits.filter(unit=>unit.type===type).length+podcastReviewSteps.filter(step=>step.type===type).length])),tasks:Object.fromEntries('ABC'.split('').map(task=>[task,routeOrderedUnits.filter(unit=>unit.task===task).length+podcastReviewSteps.filter(step=>step.task===task).length])),bankEligibleEvidence:evidence.filter(record=>record.bankEligible).length+podcastReviewSteps.length},records:routeOrderedUnits,routeSteps,sequence,podcastReviews:podcastReviewSteps,evidence:learnerEvidence,recordMappings:learnerRecordMappings,excludedBoilerplateEvidenceIds:[...excludedBoilerplateEvidenceIds],legacyPositionMap,evidenceUnitMap:evidenceToUnit};
   fs.writeFileSync(runtimePath, `(() => {\n  'use strict';\n  window.EDMUND_2014_B2_CURATION_STAGE4 = Object.freeze(${JSON.stringify(runtime,null,2)});\n})();\n`);
   const rows=sequenceItems.map((unit,index)=>`| ${index+1} | \`${unit.id}\` | ${unit.page} | ${unit.kind} | ${unit.type} | ${unit.task||'—'} | ${(unit.evidenceIds||[]).length} | ${String(unit.quote||unit.excerpt).replace(/\|/g,'\\|')} |`);
   const sourceRows=previous.inventory.map(source=>{const owned=runtimeUnits.filter(unit=>unit.sourceId===source.id);return `| ${source.order} | ${source.page} | \`${source.id}\` | ${source.title.replace(/\|/g,'\\|')} | ${owned.length} |`;});
-  const doc=`# 2014 B2 Stage 4 reviewed atomic source inventory\n\nAuthority: Golden Manual V8.2, requirements V8-SRC-01, V8-SRC-02 and V8-SRC-03, plus the direct 1 December 2026 learner-scope correction. Source boundaries were extracted independently from the reconstructed original Data File. The learner journey follows Kerry's three explicit Boss Letter starting directions while preserving the printed/grammatical order inside every selected source. Historical Fact Line cards remain a separate evidence layer; they do not define learner-step boundaries.\n\n## Release contract\n\n- Learner-relevant native source units: **${runtimeUnits.length}**.\n- Explicit Boss/source visit-and-return steps: **${routeSteps.length}**.\n- Total Stage 4 learner steps: **${sequence.length}**.\n- Historical Fact Line evidence records retained for audit: **${evidence.length}**.\n- Historical publication-boilerplate records deliberately excluded from the learner path: **${excludedBoilerplateEvidenceIds.size}**.\n- Task A starts by reviewing the completed Pet Club podcast notes; Task B starts with *Inside the Virtual Jungle*; Task C starts with Squeers's letter.\n- Every learner-relevant source sentence, standalone headline, subheading, source field and attribution has exactly one learner step.\n- Exam-production boilerplate is not a learner step: the last-page notice, acknowledgement notice, paper code, printed page number and provider watermark remain only in the faithful original facsimile.\n- Every native learner unit has one exact quote, one primary type, a unit-specific explanation and an explicit bank outcome.\n- Existing learner-relevant Fact Line IDs resolve to the containing source unit for Stage 5 evidence and save migration.\n\n## Boss-directed source journey\n\n1. Task A: Pet Club notes → course advertisement → student veterinary-nurse podcast.\n2. Task B: *Inside the Virtual Jungle* → Online Today chart → *The Gamer* → *Elderly News*.\n3. Task C: Squeers letter → Orphan Programme report → Hong Kong Times alligator-gar report → annual report → Neelay Shah email.\n4. The money, alligator-gar and disease pointers each have a visible visit step followed by a visible return step.\n\n## Source register\n\n| Printed order | Page | Source ID | Source | Units |\n|---:|---:|---|---|---:|\n${sourceRows.join('\n')}\n\n## Complete learner sequence\n\n| # | Stable unit ID | Page | Kind | Primary type | Task | Bank facts | Exact source wording |\n|---:|---|---:|---|---:|---|---:|---|\n${rows.join('\n')}\n`;
+  const doc=`# 2014 B2 Stage 4 reviewed atomic source inventory\n\nAuthority: Golden Manual V8.2, requirements V8-SRC-01, V8-SRC-02 and V8-SRC-03, plus the direct 1–2 December 2026 learner-scope corrections. Source boundaries were extracted independently from the reconstructed original Data File. The learner journey follows Kerry's three explicit Boss Letter starting directions while preserving the printed/grammatical order inside every selected source. Historical Fact Line cards remain a separate evidence layer; they do not define learner-step boundaries.\n\n## Release contract\n\n- Learner-relevant native source units: **${runtimeUnits.length}**.\n- Explicit Podcast review and Boss/source visit-and-return steps: **${routeSteps.length}**.\n- Individual writing-relevant Podcast review steps: **${podcastReviewSteps.length}**.\n- Total Stage 4 learner steps: **${sequence.length}**.\n- Historical Fact Line evidence records retained for audit: **${evidence.length}**.\n- Historical publication-boilerplate records deliberately excluded from the learner path: **${excludedBoilerplateEvidenceIds.size}**.\n- Task A starts by reviewing four completed Pet Club Podcast evidence points; Task B starts with *Inside the Virtual Jungle*; Task C starts with Squeers's letter and then reviews five relevant Podcast points before its supporting rebuttal sources.\n- Every learner-relevant source sentence, standalone headline, subheading, source field and attribution has exactly one learner step.\n- Exam-production boilerplate is not a learner step: the last-page notice, acknowledgement notice, paper code, printed page number and provider watermark remain only in the faithful original facsimile.\n- Every native learner unit and Podcast review has one exact point, one primary type, a unit-specific explanation and an explicit bank outcome.\n- Existing learner-relevant Fact Line IDs and Podcast cue IDs remain stable for Stage 5 evidence and save migration.\n\n## Boss-directed source journey\n\n1. Task A: four individual Pet Club note points → course advertisement → student veterinary-nurse podcast.\n2. Task B: *Inside the Virtual Jungle* → Online Today chart → *The Gamer* → *Elderly News*.\n3. Task C: Squeers letter → five individual Pet Club advice/service points → Orphan Programme report → Hong Kong Times alligator-gar report → annual report → Neelay Shah email.\n4. The money, alligator-gar and disease pointers each have a visible visit step followed by a visible return step.\n\n## Source register\n\n| Printed order | Page | Source ID | Source | Units |\n|---:|---:|---|---|---:|\n${sourceRows.join('\n')}\n\n## Complete learner sequence\n\n| # | Stable unit ID | Page | Kind | Primary type | Task | Bank facts | Exact source wording |\n|---:|---|---:|---|---:|---|---:|---|\n${rows.join('\n')}\n`;
   fs.writeFileSync(inventoryPath,doc);
   console.log(JSON.stringify({runtimePath,inventoryPath,units:runtimeUnits.length,routes:routeSteps.length,totalSteps:sequence.length,evidence:evidence.length,counts:runtime.counts},null,2));
 })().catch(error=>{console.error(error);process.exitCode=1;});

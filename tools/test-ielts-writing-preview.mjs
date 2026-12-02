@@ -20,6 +20,17 @@ assert.ok(imageUrlSource, 'Task 1 image URL resolver exists');
 const imageUrl = new Function(`return ${imageUrlSource}`)();
 assert.equal(imageUrl('assets/writing-practice/questions/example.webp'), '/assets/writing-practice/questions/example.webp');
 assert.equal(imageUrl('https://edmund-site-assets.edmundeducation.workers.dev/site-assets/v1/assets/example.webp'), 'https://edmund-site-assets.edmundeducation.workers.dev/site-assets/v1/assets/example.webp', 'published R2 assets must remain absolute URLs');
+const publicAudioOrigin = app.match(/^  const PUBLIC_AUDIO_ORIGIN = '([^']+)';$/m)?.[1];
+const audioUrlSource = app.match(/^  const audioUrl = \(path, hostname = window\.location\.hostname\) => [\s\S]*?      : imageUrl\(path\);$/m)?.[0];
+assert.ok(publicAudioOrigin && audioUrlSource, 'Production audio URL resolver exists');
+const audioUrl = new Function('imageUrl', 'PUBLIC_AUDIO_ORIGIN', `${audioUrlSource}; return audioUrl;`)(imageUrl, publicAudioOrigin);
+const task1AudioPath = narration['task1:T1-001'].path;
+const task2AudioPath = narration['task2:T2-001'].path;
+assert.equal(audioUrl(task1AudioPath, 'edmundeducation.com'), `${publicAudioOrigin}/${task1AudioPath}`, 'Production Task 1 audio uses the public relay');
+assert.equal(audioUrl(task2AudioPath, 'www.edmundeducation.com'), `${publicAudioOrigin}/${task2AudioPath}`, 'Production Task 2 audio uses the public relay');
+assert.equal(audioUrl(task2AudioPath, 'localhost'), `/${task2AudioPath}`, 'Local development continues using checked-in audio');
+assert.equal(audioUrl(`${publicAudioOrigin}/${task2AudioPath}`, 'edmundeducation.com'), `${publicAudioOrigin}/${task2AudioPath}`, 'Absolute audio URLs remain unchanged');
+assert.match(page, /app\.js\?v=20261202-1/, 'The repaired audio client has a fresh cache version');
 
 assert.equal(task1.length, 60, 'All existing Task 1 diagrams should be available');
 assert.equal(task2.length, 242, 'All 242 essay prompts extracted from the 39-page source should be available');

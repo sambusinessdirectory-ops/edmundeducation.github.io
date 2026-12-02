@@ -31,6 +31,19 @@
     'duncan-henley-emails-20':'這是請對方回應的問句；下一封電郵可能更改活動選擇。'
   };
   const pageSections = {4:'boss-letter',5:'duncan-henley-emails',6:'wellness-poster',7:'student-interview',8:'whatsapp-chat',9:'duncan-singh-emails',10:'influator-blog',11:'sports-article'};
+  // Stage 4 source entry is derived from the learner's pre-reading knowledge.
+  // A printed page is not a route unit: page 10 contains separate B and C sources.
+  const stage4SourceRoute = [
+    {sourceId:'duncan-henley-emails',phase:'A',authority:'Boss Letter Task A starting source'},
+    {sourceId:'wellness-poster',phase:'A',authority:'Stage 2 Task A candidate source'},
+    {sourceId:'student-interview',phase:'A',authority:'Stage 2 provisional Task A feedback source'},
+    {sourceId:'whatsapp-chat',phase:'B',authority:'Boss Letter Task B starting source'},
+    {sourceId:'sports-email',phase:'B',authority:'Stage 2 Task B source'},
+    {sourceId:'sports-article',phase:'B',authority:'Stage 2 Task B source named by the sports email'},
+    {sourceId:'duncan-singh-emails',phase:'C',authority:'Boss Letter Task C starting source'},
+    {sourceId:'influator-blog',phase:'C',authority:'Stage 2 Task C source named by the Singh thread'}
+  ];
+  const stage4RouteBySource = new Map(stage4SourceRoute.map((source,index)=>[source.sourceId,{...source,index}]));
   const categoryPages = [
     {page:5,title:'活動篩選電郵',initial:'Boss letter 指向這串電郵，先標 Task A；只把它當來源路線，未讀完前別抄活動名。',revision:'從最早一封往最新一封讀。Task A 的舊活動要受最新決定約束；新活動的線索則留給 Task B。',tasks:['A','B']},
     {page:6,title:'2024 健康月原海報',initial:'標 Task A 的候選資料。這是 2024 年海報，不能假定每項活動在 2025 年都再辦。',revision:'逐項和第 5 頁最新電郵及錄音核對。保留獲確認活動，刪除取消或改動的細節。',tasks:['A']},
@@ -174,7 +187,7 @@
     const record=recordFor(text,section,span.parentElement?.textContent||'');
     const emailIndex=page===5?$$('#page-5 .email').indexOf(span.closest('.email')):-1;const base={id:`source-${page}-${index}`,target:span,page,quote:text,record,type:typeOf(record),order:index,section,provisional:emailIndex>0 && typeOf(record)===1};
     if(page===4) steps.boss.push({...base,chapter:'boss',title:'Boss letter · 讀任務與來源',task:null});
-    else steps.data.push({...base,chapter:'data',title:'Data File · 逐句判讀',task:inferTask(page,section,record,text)});
+    else steps.data.push({...base,chapter:'data',title:'Data File · 逐句判讀',task:inferTask(page,section,record,text),routePhase:stage4RouteBySource.get(section)?.phase||null,sourceEntryAuthority:stage4RouteBySource.get(section)?.authority||''});
   });
   categoryPages.forEach((entry,index)=>steps.categorize.push({id:`category-${entry.page}`,chapter:'categorize',title:entry.title,page:entry.page,quote:entry.title,target:$(`#page-${entry.page} .page-heading h2`),entry,order:index}));
   for(const mark of noteSheetMarks){if(!mark.target)continue;steps.categorize.push({id:`category-note-${mark.id}`,chapter:'categorize',title:`聆聽筆記表 · ${mark.title}`,page:3,quote:mark.target.textContent.trim(),target:mark.target,noteMark:mark,order:steps.categorize.length});}
@@ -182,7 +195,7 @@
   const parentCue=steps.podcast.findIndex(step=>step.id==='cue-parent-records');
   if(parentCue>=0){const route={page:9,task:'C',name:'Mr Singh 家長職責電郵'};const cue=steps.podcast[parentCue];cue.route=route;steps.podcast.splice(parentCue+1,0,{id:'podcast-parent-source-visit',chapter:'podcast',routeVisit:true,routeFrom:cue.id,route,page:9,quote:'第 9 頁 · Mr Singh 家長職責電郵',title:'跟紅箭頭核對家長職責',target:$('#page-9 .page-heading h2'),task:'C'},{id:'podcast-parent-source-return',chapter:'podcast',routeReturn:true,routeFrom:cue.id,route,page:3,quote:cue.quote,title:'回到聆聽筆記 · 繼續錄音',target:cue.target,task:'C'});}
   for(const task of ['A','B','C']) writingPrompts[task].forEach(([title,lead,hint],index)=>steps.writing.push({id:`writing-${task}-${index}`,chapter:'writing',title:`Task ${task} · ${title}`,quote:title,lead,hint,task,order:index,target:$('#practice')}));
-  // Preserve the old order only to migrate existing save-slot positions.
+  // Preserve every historical order only to migrate existing save-slot positions.
   const pageRank={A:[5,6,7,8,9,10,11],B:[8,9,10,11,5,6,7],C:[9,10,7,5,6,8,11]};
   const legacyTaskOrder=(a,b)=>{
     if(a.task!==b.task)return 'ABC'.indexOf(a.task)-'ABC'.indexOf(b.task);
@@ -195,13 +208,17 @@
     return a.order-b.order;
   };
   const candidateIds=new Set(['duncan-henley-emails-9','duncan-henley-emails-11','duncan-henley-emails-12','duncan-henley-emails-19']);
-  const legacyDataSteps=steps.data.slice().sort(legacyTaskOrder);
-  const legacyConfirmed=legacyDataSteps.filter(step=>step.task==='A'&&step.page===5&&candidateIds.has(step.record?.id)).map(step=>({...step,id:`${step.id}-confirmed`}));
-  const legacyLastA=legacyDataSteps.findLastIndex(step=>step.task==='A'&&step.page===5);
-  if(legacyLastA>=0)legacyDataSteps.splice(legacyLastA+1,0,...legacyConfirmed);
-  const legacyDataIds=legacyDataSteps.map(step=>step.id);
-  // Keep reading the current page when its evidence changes task; only email threads run oldest to newest.
-  steps.data.sort((a,b)=>{
+  const rawDataSteps=steps.data.slice();
+  const addConfirmedRevisits=sequence=>{
+    const result=sequence.slice();
+    const confirmed=sequence.filter(step=>step.page===5&&candidateIds.has(step.record?.id)).map(step=>({...step,id:`${step.id}-confirmed`,title:'回看舊電郵 · 核對後才取證',provisional:false,confirmed:true}));
+    const lastPageFive=result.findLastIndex(step=>step.section==='duncan-henley-emails');
+    if(lastPageFive>=0)result.splice(lastPageFive+1,0,...confirmed);
+    return result;
+  };
+  const legacyDataIds=addConfirmedRevisits(rawDataSteps.slice().sort(legacyTaskOrder)).map(step=>step.id);
+  // Version 2/3/4 used printed-page order; email threads alone ran oldest to newest.
+  const printedPageOrder=(a,b)=>{
     if(a.page!==b.page)return a.page-b.page;
     if([5,9].includes(a.page)){
       const emails=$$(`#page-${a.page} .email`);
@@ -209,17 +226,13 @@
       if(ai>=0&&bi>=0&&ai!==bi)return bi-ai;
     }
     return a.order-b.order;
-  });
-  // Revisit earlier proposals at the end of page 5 after the newest email confirms the choices.
-  const confirmed=steps.data.filter(step=>step.page===5&&candidateIds.has(step.record?.id)).map(step=>({...step,id:`${step.id}-confirmed`,title:'回看舊電郵 · 核對後才取證',provisional:false,confirmed:true}));
-  const lastPageFive=steps.data.findLastIndex(step=>step.page===5);
-  if(lastPageFive>=0)steps.data.splice(lastPageFive+1,0,...confirmed);
-  const v2DataIds=steps.data.map(step=>step.id);
+  };
+  const v2DataSteps=addConfirmedRevisits(rawDataSteps.slice().sort(printedPageOrder));
+  const v2DataIds=v2DataSteps.map(step=>step.id);
   const v2CategoryIds=categoryPages.filter(entry=>entry.page!==3).map(entry=>`category-${entry.page}`);
   const v3CategoryIds=['category-3',...v2CategoryIds];
   const v3PodcastIds=['july','after-exams','theme','yoga','focus','instructors','briefing','app'].map(id=>`cue-${id}`);
-  // A page cue is read in context, visited immediately, then returned to its original reading position.
-  const sourceRoutes={
+  const v4SourceRoutes={
     'duncan-henley-emails-17':{page:6,task:'A',name:'2024 健康月原海報'},
     'whatsapp-chat-14':{page:9,task:'B',name:'交通與場地電郵'},
     'whatsapp-chat-16':{page:9,task:'B',name:'Manraj 電郵'},
@@ -229,14 +242,53 @@
     'sports-email-2':{page:11,task:'B',name:'運動雜誌完整文章'},
     'sports-email-7':{page:11,task:'B',name:'運動雜誌完整文章'}
   };
-  for(let i=steps.data.length-1;i>=0;i--){
-    const cue=steps.data[i],duplicate=(cue.section==='whatsapp-chat'&&/^I[’']ll get him to ask/i.test(cue.quote))||(cue.record?.id==='sports-email-7'&&/^Have a read through/i.test(cue.quote));
-    const route=!cue.confirmed&&!duplicate&&(cue.quote.startsWith('Ask Manraj in the School Events Team')?sourceRoutes['whatsapp-chat-16']:cue.record?.id==='whatsapp-chat-16'?null:sourceRoutes[cue.record?.id]);if(!route)continue;
-    cue.route=route;cue.target.dataset.curationRoutePage=String(route.page);
-    steps.data.splice(i+1,0,
-      {id:`route-visit-${cue.id}`,chapter:'data',routeVisit:true,routeFrom:cue.id,route,page:route.page,quote:`第 ${route.page} 頁 · ${route.name}`,title:`跟線索到第 ${route.page} 頁`,target:$(`#page-${route.page} .page-heading h2`),type:5},
-      {id:`route-return-${cue.id}`,chapter:'data',routeReturn:true,routeFrom:cue.id,route,page:cue.page,quote:cue.quote,title:'回到原句 · 繼續閱讀',target:cue.target,type:5});
+  const routeForCue=(cue,routes)=>{
+    const duplicate=(cue.section==='whatsapp-chat'&&/^I[’']ll get him to ask/i.test(cue.quote))||(cue.record?.id==='sports-email-7'&&/^Have a read through/i.test(cue.quote));
+    return !cue.confirmed&&!duplicate&&(cue.quote.startsWith('Ask Manraj in the School Events Team')?routes['whatsapp-chat-16']:cue.record?.id==='whatsapp-chat-16'?null:routes[cue.record?.id]);
+  };
+  const v4DataIds=[];
+  for(const cue of v2DataSteps){v4DataIds.push(cue.id);if(routeForCue(cue,v4SourceRoutes))v4DataIds.push(`route-visit-${cue.id}`,`route-return-${cue.id}`);}
+
+  // Version 5: complete the approved A line, then B, then C. Sentence task never controls source entry.
+  const approvedSourceOrder=(a,b)=>{
+    const ar=stage4RouteBySource.get(a.section)?.index??Number.MAX_SAFE_INTEGER;
+    const br=stage4RouteBySource.get(b.section)?.index??Number.MAX_SAFE_INTEGER;
+    if(ar!==br)return ar-br;
+    if(a.section===b.section&&['duncan-henley-emails','duncan-singh-emails'].includes(a.section)){
+      const emails=$$(`#page-${a.page} .email`);
+      const ai=emails.indexOf(a.target.closest('.email')),bi=emails.indexOf(b.target.closest('.email'));
+      if(ai>=0&&bi>=0&&ai!==bi)return bi-ai;
+    }
+    return a.order-b.order;
+  };
+  steps.data=addConfirmedRevisits(rawDataSteps.slice().sort(approvedSourceOrder));
+
+  // Stage 4 rereads the task-relevant Stage 3 note fields only after the complete
+  // paper-specific reading line. These are cumulative retrieval steps, not audio cues.
+  const stage4PodcastReviews=[
+    {id:'2025-data-review-podcast-wellness',task:'A',routePhase:'A',field:'wellness',afterSource:'student-interview',beforeSource:'whatsapp-chat',title:'Podcast 回看 · 健康月內容點',quote:'回看 Stage 3 已完成的健康月筆記',cueIds:['july','after-exams','theme','yoga','focus','instructors'],bankableCueIds:['july','after-exams','theme','yoga','focus','instructors']},
+    {id:'2025-data-review-podcast-parents',task:'C',routePhase:'C',field:'parents',afterSource:'influator-blog',beforeSource:'final-audit',title:'Podcast 回看 · 家長參與內容點',quote:'回看 Stage 3 已完成的家長參與筆記',cueIds:['parent-records','briefing','app','letter'],bankableCueIds:['briefing','app']}
+  ];
+  for(const review of stage4PodcastReviews){
+    const boundary=steps.data.findLastIndex(step=>step.section===review.afterSource);
+    if(boundary<0)continue;
+    steps.data.splice(boundary+1,0,{...review,chapter:'data',podcastReview:true,page:3,target:$(`#notes-${review.field}`),type:0});
   }
+
+  // Stage 4 detours are comparisons with already-read evidence. All former forward previews are omitted.
+  const legalSourceRoutes={
+    'duncan-singh-emails-11':{page:8,task:'B',name:'三個候選海灘',destinationRecordId:'whatsapp-chat-14'}
+  };
+  for(let i=steps.data.length-1;i>=0;i--){
+    const cue=steps.data[i],route=routeForCue(cue,legalSourceRoutes);if(!route)continue;
+    const destination=steps.data.find(step=>step.record?.id===route.destinationRecordId&&!step.confirmed);if(!destination)continue;
+    cue.route={...route,destinationId:destination.id};cue.target.dataset.curationRoutePage=String(route.page);
+    steps.data.splice(i+1,0,
+      {id:`route-visit-${cue.id}`,chapter:'data',routeVisit:true,routeFrom:cue.id,route:cue.route,page:route.page,quote:destination.quote,title:`回看已讀資料 · ${route.name}`,target:destination.target,type:5,routePhase:cue.routePhase},
+      {id:`route-return-${cue.id}`,chapter:'data',routeReturn:true,routeFrom:cue.id,route:cue.route,page:cue.page,quote:cue.quote,title:'返回原句 · 繼續閱讀',target:cue.target,type:5,routePhase:cue.routePhase});
+  }
+  const finalSourceStep=steps.data.findLast(step=>step.section&&!step.routeVisit&&!step.routeReturn&&!step.confirmed);
+  steps.data.push({id:'2025-data-stage4-evidence-audit-complete',chapter:'data',finalAudit:true,title:'Stage 4 證據審核完成',page:10,quote:'八個資料來源已按 Task A、B、C 閱讀線完整審核；下一階段才開始寫作。',target:finalSourceStep?.target||$('#page-10 .page-heading h2'),type:5,task:null,routePhase:null});
   // After the guided answer pauses, every transcript sentence has its own optional review step.
   const transcriptKind=(page,quote)=>{
     if(page===12&&/Wellness Month in July/i.test(quote))return 'mixed';
@@ -460,15 +512,34 @@
   const allSteps=chapters.flatMap(ch=>steps[ch.id]);
   const stepsById=new Map(allSteps.map(step=>[step.id,step]));
   const allIds=new Set(stepsById.keys());
-  const blank=()=>({sequenceVersion:4,chapter:'boss',visited:[],positions:Object.fromEntries(chapters.map(ch=>[ch.id,0])),essayPositions:{A:-1,B:-1,C:-1},completed:[],bookmarks:[],evidence:{A:[],B:[],C:[]},drafts:{A:'',B:'',C:''},categories:{},heard:[],spotlight:true,dialogue:false,updated:Date.now()});
+  const blank=()=>({sequenceVersion:5,chapter:'boss',visited:[],positions:Object.fromEntries(chapters.map(ch=>[ch.id,0])),positionIds:Object.fromEntries(chapters.map(ch=>[ch.id,steps[ch.id][0]?.id||null])),essayPositions:{A:-1,B:-1,C:-1},completed:[],bookmarks:[],evidence:{A:[],B:[],C:[]},drafts:{A:'',B:'',C:''},categories:{},heard:[],spotlight:true,dialogue:false,updated:Date.now()});
+  const historicalIds=(version,chapter)=>{
+    if(version===2)return {boss:v2BossIds,categorize:v2CategoryIds,podcast:null,data:v2DataIds,writing:null}[chapter]||null;
+    if(version===3)return {boss:v2BossIds,categorize:v3CategoryIds,podcast:v3PodcastIds,data:v2DataIds,writing:null}[chapter]||null;
+    if(version===4)return {boss:steps.boss.map(step=>step.id),categorize:steps.categorize.map(step=>step.id),podcast:steps.podcast.map(step=>step.id),data:v4DataIds,writing:steps.writing.map(step=>step.id)}[chapter]||null;
+    return chapter==='boss'?legacyBossIds:chapter==='data'?legacyDataIds:null;
+  };
+  const migrateHistoricalPosition=(chapter,previous,version)=>{
+    const oldIds=historicalIds(version,chapter);if(!oldIds)return previous;
+    const oldId=oldIds[Math.min(previous,oldIds.length-1)];
+    const structuralOrigin=oldId?.replace(/^route-(?:visit|return)-/,'');
+    const direct=steps[chapter].findIndex(step=>step.id===oldId||step.id===structuralOrigin);if(direct>=0)return direct;
+    for(let distance=1;distance<oldIds.length;distance++)for(const candidateIndex of [previous-distance,previous+distance]){
+      const candidateId=oldIds[candidateIndex];if(!candidateId)continue;
+      const migrated=steps[chapter].findIndex(step=>step.id===candidateId);if(migrated>=0)return migrated;
+    }
+    return 0;
+  };
   const sanitize=raw=>{
     const state=blank();if(!raw||typeof raw!=='object')return state;
     if(chapters.some(ch=>ch.id===raw.chapter))state.chapter=raw.chapter;
     for(const ch of chapters){
       const previous=Math.max(Number(raw.positions?.[ch.id])||0,0);
-      const oldIds=raw.sequenceVersion===2?({boss:v2BossIds,categorize:v2CategoryIds,data:v2DataIds}[ch.id]||null):raw.sequenceVersion===3&&ch.id==='categorize'?v3CategoryIds:raw.sequenceVersion===3&&ch.id==='podcast'?v3PodcastIds:raw.sequenceVersion===3?null:ch.id==='boss'?legacyBossIds:ch.id==='data'?legacyDataIds:null;
-      const migrated=oldIds?steps[ch.id].findIndex(step=>step.id===oldIds[Math.min(previous,oldIds.length-1)]):previous;
+      const stableId=typeof raw.positionIds?.[ch.id]==='string'?raw.positionIds[ch.id]:null;
+      const stableIndex=stableId?steps[ch.id].findIndex(step=>step.id===stableId):-1;
+      const migrated=stableIndex>=0?stableIndex:raw.sequenceVersion===5?previous:migrateHistoricalPosition(ch.id,previous,raw.sequenceVersion);
       state.positions[ch.id]=Math.min(Math.max(migrated,0),Math.max(0,steps[ch.id].length-1));
+      state.positionIds[ch.id]=steps[ch.id][state.positions[ch.id]]?.id||null;
     }
     state.completed=[...new Set((Array.isArray(raw.completed)?raw.completed:[]).filter(id=>allIds.has(id)))];
     for(const task of 'ABC'){
@@ -488,7 +559,7 @@
   };
   let slots={};let activeSlot='1';let state=blank();
   try {const stored=JSON.parse(localStorage.getItem(STORAGE)||'{}');if(stored.version===VERSION){slots=stored.slots||{};activeSlot=/^[1-5]$/.test(stored.activeSlot)?stored.activeSlot:'1';state=sanitize(slots[activeSlot]);}}catch{}
-  function persist(){state.updated=Date.now();slots[activeSlot]=state;try{localStorage.setItem(STORAGE,JSON.stringify({version:VERSION,activeSlot,slots}));$('#curation-save-status').textContent=`儲存格 ${activeSlot} · 已保存在這部裝置`;}catch{$('#curation-save-status').textContent='儲存失敗，請匯出存檔。';}}
+  function persist(){state.updated=Date.now();state.sequenceVersion=5;for(const ch of chapters)state.positionIds[ch.id]=steps[ch.id][state.positions[ch.id]]?.id||null;slots[activeSlot]=state;try{localStorage.setItem(STORAGE,JSON.stringify({version:VERSION,activeSlot,slots}));$('#curation-save-status').textContent=`儲存格 ${activeSlot} · 已保存在這部裝置`;}catch{$('#curation-save-status').textContent='儲存失敗，請匯出存檔。';}}
 
   const toggle=el('button','action-btn curation-launch','✦ Super Curation');toggle.type='button';toggle.id='curation-toggle';toggle.setAttribute('aria-pressed','false');$('.toolbar').append(toggle);
   const dock=el('aside','curation-dock');dock.id='curation-dock';dock.hidden=true;dock.setAttribute('aria-label','Super Curation 指導卡');
@@ -699,7 +770,10 @@
     if(audio.readyState>=1)play();else{audio.addEventListener('loadedmetadata',play,{once:true});audio.load();}
   }
 
-  const pageLabel=step=>step.essaySource?`範文取證 · ${step.page<=11?`Data File 第 ${step.page} 頁`:`錄音稿 ${step.page-11}`}`:step.essay?`Task ${step.task} 參考範文 · 第 ${step.essayNumber} 句`:step.cue?'聆聽筆記表 · 會議錄音':step.sourceJump?(step.page===3?'錄音來源 · 第 3 頁':`Data File 第 ${step.page} 頁 · 暫標 Task ${step.tagTask}`):step.page?`Data File ${step.page<=11?`第 ${step.page} 頁`:`附加錄音稿 ${step.page-11}`} · ${step.chapter==='data'&&step.type>=4?`類型 ${step.type} · ${step.type===4?'語氣':step.type===5?'提示':'噪音'}`:step.task?`Task ${step.task}`:step.chapter==='podcast'?'Podcast':''}`:'寫作練習';
+  const reachedPodcastReviewCues=(step,heardIds=state.heard)=>podcastCues.filter(cue=>step.podcastReview&&step.cueIds.includes(cue.id)&&heardIds.includes(`cue-${cue.id}`));
+  const podcastReviewQuote=step=>{const value=$(`#notes-${step.field}`)?.value.trim();return value||'尚未有已聽取並儲存的 Podcast 筆記。';};
+  const dataUnitLabel=step=>step.finalAudit?'最終審核':step.podcastReview?`Podcast 累積回看 · Task ${step.task}`:step.type>=1&&step.type<=3?`本句支援 Task ${'ABC'[step.type-1]}`:step.type>=4?`類型 ${step.type} · ${step.type===4?'語氣／關係':step.type===5?'提示／更新':'噪音／不採用'}`:'補充原文單位';
+  const pageLabel=step=>step.essaySource?`範文取證 · ${step.page<=11?`Data File 第 ${step.page} 頁`:`錄音稿 ${step.page-11}`}`:step.essay?`Task ${step.task} 參考範文 · 第 ${step.essayNumber} 句`:step.cue?'聆聽筆記表 · 會議錄音':step.sourceJump?(step.page===3?'錄音來源 · 第 3 頁':`Data File 第 ${step.page} 頁 · 暫標 Task ${step.tagTask}`):step.podcastReview?`Stage 4 · Task ${step.task} 閱讀線 · Podcast 筆記回看`:step.chapter==='data'?`${step.page?`Data File 第 ${step.page} 頁 · `:''}${step.routePhase?`Task ${step.routePhase} 閱讀線 · `:''}${dataUnitLabel(step)}`:step.page?`Data File ${step.page<=11?`第 ${step.page} 頁`:`附加錄音稿 ${step.page-11}`} · ${step.chapter==='podcast'?'Podcast':step.task?`Task ${step.task}`:''}`:'寫作練習';
   function explanation(step){
     const box=$('#curation-explanation');box.replaceChildren();$('#curation-step-actions').replaceChildren();
     const add=(text,cls='')=>{const sentences=cls==='curation-translation'?[String(text)]:String(text).split(/(?<=。)(?![」』\]])/u).filter(Boolean);for(const sentence of sentences){const p=el('p',cls,sentence);box.append(p);}};
@@ -723,7 +797,20 @@
     }else if(step.chapter==='podcast'){
       if(step.cue){add(`聽到「${step.cue.quote}」後，錄音會暫停並寫入${step.cue.field?`「${$(`label[for=\"notes-${step.cue.field}\"]`)?.textContent.trim()}」`:'筆記表'}。`,'curation-process');add(step.cue.help);add('看清寫下的內容，再按「下一步」繼續播放到下一個關鍵點。');}
       else {add('完整錄音稿複習：先問這句是 Task A、B、C 的內容，還是更正、提示或干擾。','curation-process');const q=step.quote;if(step.bankTask)add(`這句經前後文確認，可支援 Task ${step.bankTask}。記下關鍵詞，按「下一步」才收入證據庫。`);else if(/hiking/i.test(q))add('這只是提議；後面以七月炎熱為由否定。不要採用。');else if(/school website/i.test(q))add('這是未更正的說法。繼續聽下一句，再決定報名途徑。');else if(/responsibilities|Mr Singh/i.test(q))add('這裡說話者尚未確認義工職責。先標記疑問，再去 Singh 電郵核對。');else if(/Asian Games|October|slogan|guest speaker/i.test(q))add('這句談亞運週。它在完整錄音中有用，但不是此 B2 三篇健康月寫作的內容點。');else add('暫時保留語境；核對說話者、時間和後面的更新。若沒有直接證明寫作要求，不要收入內容點。');}
+    }else if(step.podcastReview){
+      const reached=reachedPodcastReviewCues(step);
+      add(`已完成 Task ${step.task} 的整條 Data File 閱讀線。現在回看 Stage 3「${step.field==='wellness'?'健康月':'家長參與'}」欄內已聽取並儲存的內容點；這一步不會播放錄音或移動播放位置。`,'curation-process');
+      if(!reached.length)add('目前沒有已到達的對應 Podcast 筆記。先返回 Stage 3 完成聆聽；Stage 4 不會預先顯示答案。','curation-caution');
+      else for(const cue of reached){
+        const bankable=step.bankableCueIds.includes(cue.id);
+        add(`${bankable?'可用內容點':'核對／任務語境'}：${cue.note}`,bankable?'curation-result':'curation-caution');
+      }
+      add('Podcast 筆記仍由 Stage 3 擁有；倒退至這個邊界之前時，Stage 4 的可見投影會回到尚未進行這次累積回看的狀態。');
+    }else if(step.finalAudit){
+      add('八個資料來源已按批准的 Task A、B、C 閱讀線完整處理；所有跨任務關係只在其證據首次出現時追加。','curation-process');
+      add('已核對 215 個原始來源單位、四個確認回看步驟、兩個 Podcast 累積回看，以及一組只通往已讀資料的比較／返回。下一步才可進入 Stage 5 寫作。','curation-result');
     }else if(step.chapter==='data'){
+      if(step.routePhase)add(`文件路線：Task ${step.routePhase} 閱讀線。這是開啟整份文件的理由；本句的直接任務與證據類型仍按下方分析獨立判斷。`,'curation-process');
       if(step.record){
         const earlyCandidate=['duncan-henley-emails-18','duncan-henley-emails-13'].includes(step.record.id)&&!step.confirmed;
         if(earlyCandidate){
@@ -835,9 +922,14 @@
   }
   for(const task of 'ABC')$(`#curation-model-${task} summary`)?.addEventListener('click',()=>setTimeout(()=>{if($(`#curation-model-${task}`).open){if(!open)setOpen(true);openEssay(task);}},0));
   function bossSourceFile(step){return step.sourceJump&&(step.tagTask||step.tagTasks)?{page:step.page,task:step.tagTask,tasks:step.tagTasks}:null;}
+  const classificationRevisionByRecord={
+    'duncan-henley-emails-14':{page:5,task:'B'},
+    'student-interview-5':{page:7,task:'C'},
+    'duncan-singh-emails-16':{page:9,task:'B'}
+  };
   function discoveredPageTask(step){
     if(step.chapter!=='data')return null;
-    if(step.page===7&&step.record?.id==='student-interview-5')return {page:7,task:'C'};
+    if(classificationRevisionByRecord[step.record?.id])return classificationRevisionByRecord[step.record.id];
     if(step.type>=1&&step.type<=3)return {page:step.page,task:'ABC'[step.type-1]};
     return null;
   }
@@ -925,9 +1017,9 @@
     const chapterHeader=$('#curation-chapter');const description=chapters[stageIndex]?.description||'';const tail=description.slice(-7);chapterHeader.replaceChildren(document.createTextNode(description.slice(0,-7)),el('span','curation-nowrap',tail));
     $('#curation-step-jump').textContent=`${step.index+1} / ${steps[state.chapter].length} · ${step.quote.slice(0,31)}${step.quote.length>31?'…':''}　⌄`;
     $('#curation-bookmark-jump').textContent=state.bookmarks.length?`${state.bookmarks.length} 個書籤　⌄`:'選擇書籤　⌄';
-    const taskJump=$('#curation-task-jump');taskJump.replaceChildren();taskJump.hidden=!['data','writing'].includes(state.chapter);if(!taskJump.hidden)for(const t of 'ABC'){const first=steps[state.chapter].find(x=>x.task===t);if(!first)continue;const b=el('button','',`Task ${t}`);b.type='button';b.dataset.step=String(first.index);b.addEventListener('click',()=>go(first.index));taskJump.append(b);}
+    const taskJump=$('#curation-task-jump');taskJump.replaceChildren();taskJump.hidden=!['data','writing'].includes(state.chapter);if(!taskJump.hidden)for(const t of 'ABC'){const first=steps[state.chapter].find(x=>state.chapter==='data'?x.routePhase===t:x.task===t);if(!first)continue;const b=el('button','',`Task ${t}`);b.type='button';b.dataset.step=String(first.index);b.addEventListener('click',()=>go(first.index));taskJump.append(b);}
     $('#curation-step-count').textContent=`${state.positions[state.chapter]+1} / ${steps[state.chapter].length} · ${state.completed.filter(id=>steps[state.chapter].some(s=>s.id===id)).length} 已完成`;
-    $('#curation-source').textContent=pageLabel(step);$('#curation-title').textContent=step.title;$('#curation-quote').textContent=step.quote;
+    $('#curation-source').textContent=pageLabel(step);$('#curation-title').textContent=step.title;$('#curation-quote').textContent=step.podcastReview?podcastReviewQuote(step):step.quote;
     $('#curation-quote').hidden=step.chapter==='categorize'||step.sourceJump;
     $('#curation-bookmark').textContent=state.bookmarks.includes(step.id)?'★':'☆';$('#curation-bookmark').setAttribute('aria-pressed',String(state.bookmarks.includes(step.id)));
     $('#curation-prev').disabled=step.index===0;$('#curation-next').disabled=!!(step.cue&&!state.heard.includes(step.id));$('#curation-next').textContent=step.index===steps[state.chapter].length-1?(stageIndex===chapters.length-1?'返回第一章 ↺':'完成本章 ✓'):'下一步 →';

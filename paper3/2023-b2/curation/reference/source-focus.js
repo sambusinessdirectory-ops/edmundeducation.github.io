@@ -23,7 +23,7 @@
         return [...native.querySelectorAll('.curation-boss-sentence.target,mark.target')];
       case 1: case 3:
         if(routePhase()==='visit')return [...native.querySelectorAll('.paper-page > header')];
-        return [...native.querySelectorAll('mark.target')];
+        return [...native.querySelectorAll('mark.target,.curation-visual-target.target')];
       case 2: return [...document.querySelectorAll('#turns .curation-transcript-sentence.curation-target')];
       case 4: return [...surface.querySelectorAll('.curation-essay-unit.is-current')];
     }
@@ -82,8 +82,8 @@
     }
     if (focus && rows[i].stage !== 2 && (top<start || bottom>end)) {
       const anchor = start+Math.max(0,(end-start-(bottom-top))/2);
-      const routed=!!routeCue(),reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-      window.scrollBy({top:top-anchor,behavior:routed||reduced?'instant':'smooth'});
+      const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollBy({top:top-anchor,behavior:reduced?'instant':'smooth'});
       trackUntil=performance.now()+900;schedule();
       return;
     }

@@ -1,0 +1,935 @@
+{
+  "schemaVersion": 1,
+  "release": "2020-b2-stage5-v1",
+  "generatedFrom": "paper3/2020-b2/super-curation-stage5-data.js",
+  "canonicalModelAuthority": {
+    "label": "2020 Full-Mark-Potential canonical set",
+    "source": "2020_B2_Length_Controlled_Full_Mark_Model_Essays_Congruence_Safe_2026-11-12.md",
+    "sha256": "ad9da56eeb98c22ef79448afb7a2d6cec3b215dcf8a096e11c91f716aca54e10"
+  },
+  "counts": {
+    "tasks": 3,
+    "units": 29,
+    "evidenceReferences": 48
+  },
+  "tasks": {
+    "A": {
+      "question": 8,
+      "label": "Introductory Video Script",
+      "nativePage": 12,
+      "answerFields": [
+        "2020-b2-12-response",
+        "2020-b2-13-continuation"
+      ],
+      "unitCount": 10,
+      "evidenceReferenceCount": 15,
+      "units": [
+        {
+          "sequence": 1,
+          "id": "A-01",
+          "text": "Welcome, young explorers!",
+          "pedagogicalFields": {
+            "task": "以直接稱呼建立兒童向影片語氣",
+            "structure": "Welcome + 逗號 + 讀者稱呼",
+            "formMeaning": "Welcome 直接向觀眾打招呼；後面的 young explorers 指明影片正在對孩子說話。這不是資料點，而是開場語氣。",
+            "contextEffect": "影片一開始先建立友善、冒險的氣氛，孩子會知道自己是被直接邀請參與的人。",
+            "formula": "Welcome, + audience!"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "young explorers"
+            ],
+            "syntaxPhrases": [
+              "Welcome"
+            ]
+          },
+          "evidence": []
+        },
+        {
+          "sequence": 2,
+          "id": "A-02",
+          "text": "Imagine this: your spaceship has crashed on Planet Tarkov in spring.",
+          "pedagogicalFields": {
+            "task": "用冒號把想像提示接到核心情境",
+            "structure": "Imagine this: + 一個完整情境",
+            "formMeaning": "Imagine this: 叫觀眾先在腦中建立畫面；冒號後才放入真正情境。冒號後要能獨立讀成完整一句。",
+            "contextEffect": "先把孩子帶進「飛船墜落」的故事，再解釋任務，比直接列出活動資料更像影片旁白。",
+            "formula": "Imagine this: + situation."
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "spaceship has crashed on Planet Tarkov in spring"
+            ],
+            "syntaxPhrases": [
+              "Imagine this:"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "crashed on Tarkov"
+            },
+            {
+              "kind": "data",
+              "phrase": "arrive on Tarkov in spring"
+            }
+          ]
+        },
+        {
+          "sequence": 3,
+          "id": "A-03",
+          "text": "For now, the weather is pleasant—around 25°C, like Hong Kong in November—giving you time to prepare before the seasons become far more extreme than anything on Earth.",
+          "pedagogicalFields": {
+            "task": "以插入語補溫度比較，再用分詞交代結果",
+            "structure": "For now + 現況；破折號補充數字；giving… 說明帶來的時間；before… 指出之後的變化",
+            "formMeaning": "For now 表示「目前如此，但之後會變」；giving you time to prepare 說明宜人天氣帶來甚麼機會；before 把準備時間和之後的極端季節連起來。",
+            "contextEffect": "先讓孩子知道現在安全，再預告危險將至；25°C 的比較令陌生星球溫度變得容易想像。",
+            "formula": "For now, X is …—detail—, giving you time to … before …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "around 25°C",
+              "extreme than anything on Earth"
+            ],
+            "syntaxPhrases": [
+              "For now",
+              "giving you time to prepare",
+              "before"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "You arrive in spring on Tarkov"
+            },
+            {
+              "kind": "podcast",
+              "phrase": "25 degrees Celsius"
+            }
+          ]
+        },
+        {
+          "sequence": 4,
+          "id": "A-04",
+          "text": "Your mission is to survive for one full year until rescue arrives.",
+          "pedagogicalFields": {
+            "task": "一句明確說清活動目標及終點",
+            "structure": "Your mission is to + 行動；until + 終點",
+            "formMeaning": "Your mission is to 把活動目標說成一項任務；until 指明任務要持續到哪一刻，不是只「生存一段時間」。",
+            "contextEffect": "在介紹天氣前先說清勝利條件，孩子會知道所有季節資料都和「捱到救援」有關。",
+            "formula": "Your mission is to + action + until + endpoint."
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "survive for one full year",
+              "rescue arrives"
+            ],
+            "syntaxPhrases": [
+              "Your mission is to",
+              "until"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "needed to survive for a year"
+            },
+            {
+              "kind": "data",
+              "phrase": "until they were rescued"
+            }
+          ]
+        },
+        {
+          "sequence": 5,
+          "id": "A-05",
+          "text": "In summer, temperatures soar so high that the oceans boil, producing huge clouds of steam that could kill you instantly.",
+          "pedagogicalFields": {
+            "task": "用 so…that 連接極端程度和後果",
+            "structure": "so high that + 後果；producing + 再下一步後果",
+            "formMeaning": "so high that 把「溫度很高」和「海洋沸騰」連成因果；producing 再接上海洋沸騰所產生的蒸氣。兩層後果不能倒轉。",
+            "contextEffect": "一句按「高溫 → 海洋沸騰 → 蒸氣致命」排列，孩子可順着因果理解夏季危險。",
+            "formula": "In X, Y is so … that …, producing …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "oceans boil",
+              "clouds of steam",
+              "kill you instantly"
+            ],
+            "syntaxPhrases": [
+              "so high that",
+              "producing"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "podcast",
+              "phrase": "oceans boil"
+            },
+            {
+              "kind": "podcast",
+              "phrase": "steam would kill you"
+            }
+          ]
+        },
+        {
+          "sequence": 6,
+          "id": "A-06",
+          "text": "In winter, temperatures plunge so low that those oceans freeze solid.",
+          "pedagogicalFields": {
+            "task": "用平行句式對照冬季危險",
+            "structure": "so low that + 後果",
+            "formMeaning": "so low that 表示低溫達到某程度，結果海洋完全結冰；that 後面放的是結果，不是另一個無關資料點。",
+            "contextEffect": "沿用夏季句子的 so…that 節奏，令冬夏危險形成清楚對照。",
+            "formula": "In X, Y falls so low that …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "oceans freeze solid"
+            ],
+            "syntaxPhrases": [
+              "so low that"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "podcast",
+              "phrase": "oceans would freeze"
+            }
+          ]
+        },
+        {
+          "sequence": 7,
+          "id": "A-07",
+          "text": "Spring and autumn are pleasant, but the extreme summer and winter will test every team.",
+          "pedagogicalFields": {
+            "task": "以 but 對照宜人季節與真正難題",
+            "structure": "較溫和的季節 + but + 真正考驗",
+            "formMeaning": "but 把兩面資料放在一起：春秋宜人，並不代表全年安全；重點在 but 後面的冬夏考驗。",
+            "contextEffect": "這句把四季資料收束成活動難度，避免觀眾誤以為 Tarkov 一直都很危險或一直都很舒適。",
+            "formula": "X is pleasant, but Y will …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "Spring and autumn are pleasant",
+              "extreme summer and winter"
+            ],
+            "syntaxPhrases": [
+              "but"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "podcast",
+              "phrase": "spring and autumn"
+            },
+            {
+              "kind": "data",
+              "phrase": "extreme summer and winter"
+            }
+          ]
+        },
+        {
+          "sequence": 8,
+          "id": "A-08",
+          "text": "You will work in groups of five.",
+          "pedagogicalFields": {
+            "task": "直接交代最終小組人數",
+            "structure": "You + will work + in groups of + 數字",
+            "formMeaning": "will work 說明已安排的活動方式；in groups of five 表示每組五人，不是總共有五人。",
+            "contextEffect": "在說明時間安排前先交代組別大小，孩子才能理解下一句的 each group 指誰。",
+            "formula": "You will work in groups of + number."
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "groups of five"
+            ],
+            "syntaxPhrases": [
+              "will work"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "I’d say to 5"
+            },
+            {
+              "kind": "data",
+              "phrase": "group size and time"
+            }
+          ]
+        },
+        {
+          "sequence": 9,
+          "id": "A-09",
+          "text": "First, you will have one hour to solve the survival problem. A further hour will then be set aside for each group to present its ideas to the others.",
+          "pedagogicalFields": {
+            "task": "用順序副詞和平行時段交代兩階段安排",
+            "structure": "First + 第一時段；A further hour + will then be set aside + 第二用途",
+            "formMeaning": "First 標示第一步；will then be set aside 表示第二個一小時已預留作匯報。A further hour 是「另外一小時」，不是同一小時。",
+            "contextEffect": "把兩小時拆成「解難」和「匯報」兩段，觀眾可立即知道活動次序和每段用途。",
+            "formula": "First, you will have X to … . A further Y will be set aside to …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "one hour to solve",
+              "A further hour",
+              "present its ideas"
+            ],
+            "syntaxPhrases": [
+              "First",
+              "will then be set aside"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "one hour to solve the problem"
+            },
+            {
+              "kind": "data",
+              "phrase": "one hour for the groups to present"
+            }
+          ]
+        },
+        {
+          "sequence": 10,
+          "id": "A-10",
+          "text": "Are you ready to face Tarkov, outthink its deadly weather and make it to rescue? Let the challenge begin!",
+          "pedagogicalFields": {
+            "task": "以三項平行動詞及問句收束影片",
+            "structure": "Are you ready to + 三個行動？Let the challenge begin!",
+            "formMeaning": "Are you ready to 用問題直接邀請觀眾投入；三個動詞共用 to。Let the challenge begin 是宣布開始，不是要求觀眾回答。",
+            "contextEffect": "用提問和短句結束介紹，語氣由解說轉成行動，適合兒童影片收尾。",
+            "formula": "Are you ready to A, B and C? Let … begin!"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "face Tarkov",
+              "deadly weather",
+              "make it to rescue"
+            ],
+            "syntaxPhrases": [
+              "Are you ready to",
+              "Let the challenge begin"
+            ]
+          },
+          "evidence": []
+        }
+      ]
+    },
+    "B": {
+      "question": 9,
+      "label": "Incident Report",
+      "nativePage": 14,
+      "answerFields": [
+        "2020-b2-14-response",
+        "2020-b2-15-continuation"
+      ],
+      "unitCount": 9,
+      "evidenceReferenceCount": 17,
+      "units": [
+        {
+          "sequence": 1,
+          "id": "B-01",
+          "text": "Report on the M.A.T. Incident",
+          "pedagogicalFields": {
+            "task": "提供客觀、可掃讀的報告標題",
+            "structure": "Report on + 事故名稱",
+            "formMeaning": "Report on 表示「關於某事故的報告」；on 後面放主題，不放完整句子。",
+            "contextEffect": "標題讓管理層一眼知道文件處理哪宗事故，毋須從第一段猜測。",
+            "formula": "Report on + incident"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "M.A.T. Incident"
+            ],
+            "syntaxPhrases": [
+              "Report on"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "M.A.T. incident"
+            }
+          ]
+        },
+        {
+          "sequence": 2,
+          "id": "B-02",
+          "text": "Introduction\nThis report records the incident, its cause and the agreed preventive measures.",
+          "pedagogicalFields": {
+            "task": "用一個三項並列句界定報告範圍",
+            "structure": "This report records + 三項報告範圍",
+            "formMeaning": "This report records 先說明文件會記錄甚麼；incident、cause 和 preventive measures 是同一層次的三項內容。",
+            "contextEffect": "開首先列出報告範圍，讀者可預期後文會依次交代事故、原因和預防措施。",
+            "formula": "This report records A, B and C."
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "incident",
+              "cause",
+              "preventive measures"
+            ],
+            "syntaxPhrases": [
+              "This report records"
+            ]
+          },
+          "evidence": []
+        },
+        {
+          "sequence": 3,
+          "id": "B-03",
+          "text": "Incident and Medical Follow-up\nAt 9:45 a.m. on 26 March 2020, eleven-year-old Rey Liu became trapped upside down in the Multi-Axis Trainer (M.A.T.) for about 30 seconds.",
+          "pedagogicalFields": {
+            "task": "把時間、人物、事故和時長放入同一句",
+            "structure": "時間 + 人物 + became trapped + 位置／狀態 + 持續時間",
+            "formMeaning": "became trapped 表示 Rey 進入「受困」狀態；後面的 upside down 和 for about 30 seconds 分別回答怎樣受困、多久。",
+            "contextEffect": "報告先固定時間、人物、事故和時長，讓管理層可以核對紀錄，避免以情緒化敘述開場。",
+            "formula": "At + time, + age-year-old + person + became + condition + for + duration."
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "9:45 a.m. on 26 March 2020",
+              "eleven-year-old Rey Liu",
+              "upside down",
+              "about 30 seconds"
+            ],
+            "syntaxPhrases": [
+              "became trapped"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "9:45 am"
+            },
+            {
+              "kind": "data",
+              "phrase": "Patient’s Name: Ms Rey Liu"
+            },
+            {
+              "kind": "data",
+              "phrase": "Age: 11"
+            },
+            {
+              "kind": "data",
+              "phrase": "upside down"
+            },
+            {
+              "kind": "data",
+              "phrase": "about thirty seconds"
+            }
+          ]
+        },
+        {
+          "sequence": 4,
+          "id": "B-04",
+          "text": "She subsequently complained of a severe headache. As a precaution, the doctor called her parents and took her to Waglan Memorial Hospital, where no health problems were observed.",
+          "pedagogicalFields": {
+            "task": "先寫症狀，再以 where 從句交代檢查結果",
+            "structure": "subsequently + 後續症狀；As a precaution + 措施；where + 醫院結果",
+            "formMeaning": "subsequently 表示其後發生；As a precaution 說明送院是預防措施，不等於已證實重傷；where 把「沒有健康問題」接回醫院檢查。",
+            "contextEffect": "按「症狀 → 措施 → 檢查結果」排列，既不淡化事故，也不誇大醫療結果。",
+            "formula": "X subsequently complained of … . As a precaution, Y …, where …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "severe headache",
+              "called her parents",
+              "Waglan Memorial Hospital",
+              "no health problems"
+            ],
+            "syntaxPhrases": [
+              "subsequently",
+              "As a precaution",
+              "where"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "severe headache"
+            },
+            {
+              "kind": "data",
+              "phrase": "called her parents"
+            },
+            {
+              "kind": "data",
+              "phrase": "Waglan Memorial Hospital"
+            },
+            {
+              "kind": "data",
+              "phrase": "no issues regarding her health"
+            }
+          ]
+        },
+        {
+          "sequence": 5,
+          "id": "B-05",
+          "text": "Cause\nThe engineering assessment identified motor failure as the immediate fault.",
+          "pedagogicalFields": {
+            "task": "用 identified…as… 清楚標示直接故障",
+            "structure": "評估 + identified + 故障 + as + 直接原因",
+            "formMeaning": "identified X as Y 表示評估把 X 判定為 Y；這裏把 motor failure 判定為 immediate fault。as 後面不是另一個故障。",
+            "contextEffect": "用工程評估作主語，把結論歸於資料來源，而不是由報告作者自行猜測。",
+            "formula": "The assessment identified X as Y."
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "motor failure",
+              "immediate fault"
+            ],
+            "syntaxPhrases": [
+              "identified",
+              "as"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "motor failure"
+            }
+          ]
+        },
+        {
+          "sequence": 6,
+          "id": "B-06",
+          "text": "Tiny droplets of water had entered through micro cracks in the roof. Those cracks had been caused by branches falling during a storm.",
+          "pedagogicalFields": {
+            "task": "用過去完成式倒推事故前的因果鏈",
+            "structure": "had entered + 較早發生的入水；had been caused + 更早的裂縫成因",
+            "formMeaning": "had entered 表示水滴在事故前已進入；had been caused 表示裂縫在入水前已由樹枝造成。兩個 had 幫助讀者倒推原因次序。",
+            "contextEffect": "由馬達故障向前追查至入水、裂縫、樹枝和暴風，形成可採取維修行動的原因鏈。",
+            "formula": "X had entered through Y. Y had been caused by Z-ing …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "Tiny droplets of water",
+              "micro cracks in the roof",
+              "branches falling during a storm"
+            ],
+            "syntaxPhrases": [
+              "had entered",
+              "had been caused"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "tiny droplets of water"
+            },
+            {
+              "kind": "data",
+              "phrase": "micro cracks in roof"
+            },
+            {
+              "kind": "data",
+              "phrase": "Cause of roof cracks: Falling branches"
+            },
+            {
+              "kind": "data",
+              "phrase": "Cause of falling branches: Storm"
+            }
+          ]
+        },
+        {
+          "sequence": 7,
+          "id": "B-07",
+          "text": "Recommendations\nThe roof cracks should be sealed with a silicon sealant to stop further water ingress.",
+          "pedagogicalFields": {
+            "task": "用 should 被動式提出正式修復建議",
+            "structure": "問題 + should be sealed + 材料 + to stop + 目的",
+            "formMeaning": "should be sealed 提出應採取的修復；with a silicon sealant 說明用甚麼材料；to stop 說明修復目的。",
+            "contextEffect": "把建議、做法和預防目的一次交代，管理層可直接看出措施如何對應入水問題。",
+            "formula": "X should be repaired with Y to prevent Z."
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "silicon sealant",
+              "water ingress"
+            ],
+            "syntaxPhrases": [
+              "should be sealed",
+              "to stop"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "silicon sealant"
+            }
+          ]
+        },
+        {
+          "sequence": 8,
+          "id": "B-08",
+          "text": "The branches of the trees above the M.A.T. building should also be cut back.",
+          "pedagogicalFields": {
+            "task": "以 also 把第二項措施接到第一項",
+            "structure": "第二個問題 + should also be cut back",
+            "formMeaning": "should also be cut back 表示這是另一項同樣需要執行的措施；also 把它接到封裂縫的第一項建議。",
+            "contextEffect": "第二項措施處理造成裂縫的樹枝，避免報告只修屋頂卻不處理源頭。",
+            "formula": "X should also be + past participle."
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "branches of the trees above the M.A.T. building"
+            ],
+            "syntaxPhrases": [
+              "should also be cut back"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "cut back the branches"
+            }
+          ]
+        },
+        {
+          "sequence": 9,
+          "id": "B-09",
+          "text": "Together, these measures address both the water-entry point and the source of the roof damage.",
+          "pedagogicalFields": {
+            "task": "用 both…and…總結兩項措施的完整性",
+            "structure": "Together + 總結；both + 問題一 + and + 問題二",
+            "formMeaning": "Together 表示要把兩項措施合起來看；both A and B 明確指出兩個問題都被處理，both 必須和 and 配對。",
+            "contextEffect": "報告最後把建議重新連回「入水位置」和「屋頂受損源頭」，讓結論完整而不重複整段資料。",
+            "formula": "Together, these measures address both A and B."
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "water-entry point",
+              "source of the roof damage"
+            ],
+            "syntaxPhrases": [
+              "Together",
+              "both",
+              "and"
+            ]
+          },
+          "evidence": []
+        }
+      ]
+    },
+    "C": {
+      "question": 10,
+      "label": "Formal Email Reply",
+      "nativePage": 16,
+      "answerFields": [
+        "2020-b2-16-response",
+        "2020-b2-17-continuation",
+        "2020-b2-18-continuation"
+      ],
+      "unitCount": 10,
+      "evidenceReferenceCount": 16,
+      "units": [
+        {
+          "sequence": 1,
+          "id": "C-01",
+          "text": "Subject: Your request and an invitation to Star Pod Open Day",
+          "pedagogicalFields": {
+            "task": "用中性主旨同時涵蓋回覆及替代安排",
+            "structure": "Subject: + 回覆事項 + and + 替代安排",
+            "formMeaning": "Subject: 後面用短語概括郵件；and 把「回覆借用要求」和「Open Day 邀請」兩件事並列。",
+            "contextEffect": "收件人在開信前已知道郵件不只拒絕要求，還提供另一個安排。",
+            "formula": "Subject: X and Y"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "Your request",
+              "invitation to Star Pod Open Day"
+            ],
+            "syntaxPhrases": [
+              "Subject:"
+            ]
+          },
+          "evidence": []
+        },
+        {
+          "sequence": 2,
+          "id": "C-02",
+          "text": "Dear Ms Leung,",
+          "pedagogicalFields": {
+            "task": "回覆具名來信者的正式稱呼",
+            "structure": "Dear + 稱謂 + 姓氏",
+            "formMeaning": "Dear 是正式而自然的稱呼開頭；已知對方姓氏時用 Ms Leung，不需要寫全名或職位。",
+            "contextEffect": "具名稱呼表明這是針對 Ms Leung 來信的正式回覆，而不是一般公告。",
+            "formula": "Dear Ms + surname,"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "Ms Leung"
+            ],
+            "syntaxPhrases": [
+              "Dear"
+            ]
+          },
+          "evidence": []
+        },
+        {
+          "sequence": 3,
+          "id": "C-03",
+          "text": "Thank you for asking to borrow our replica Space Capsule. We greatly admire Locae Foundation’s long-standing work helping underprivileged children enjoy life-building experiences, and we are delighted that the capsule impressed you.",
+          "pedagogicalFields": {
+            "task": "先確認要求及價值，建立尊重語氣",
+            "structure": "Thank you for asking + 要求；and we are delighted that + 正面回應",
+            "formMeaning": "Thank you for asking 先確認對方提出的要求；and we are delighted that 把對方的正面感受接到機構工作的肯定。兩者都不等於答應借出。",
+            "contextEffect": "先表示尊重和理解，再進入拒絕理由，可減少回覆顯得冷淡或只顧 Star Pod 的利益。",
+            "formula": "Thank you for … . We admire …, and we are delighted that …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "replica Space Capsule",
+              "underprivileged children",
+              "life-building experiences"
+            ],
+            "syntaxPhrases": [
+              "Thank you for asking",
+              "and we are delighted that"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "request to borrow the capsule"
+            },
+            {
+              "kind": "data",
+              "phrase": "underprivileged children"
+            },
+            {
+              "kind": "data",
+              "phrase": "life-building experiences"
+            }
+          ]
+        },
+        {
+          "sequence": 4,
+          "id": "C-04",
+          "text": "Regrettably, we cannot lend or transport it. It is fragile, with indications of stress fractures on its lower section.",
+          "pedagogicalFields": {
+            "task": "先用立場副詞正式拒絕，再以 with 片語給第一個理由",
+            "structure": "Regrettably + 拒絕；with indications of + 可見證據",
+            "formMeaning": "Regrettably 表示遺憾，但拒絕仍然清楚；with indications of 引出脆弱的具體證據，即下方已有受壓裂紋跡象。",
+            "contextEffect": "先給決定，再給可核對的物件狀況；收件人知道拒絕不是隨意或針對慈善機構。",
+            "formula": "Regrettably, we cannot … . It is …, with indications of …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "fragile",
+              "stress fractures on its lower section"
+            ],
+            "syntaxPhrases": [
+              "Regrettably",
+              "with indications of"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "Fragile"
+            },
+            {
+              "kind": "data",
+              "phrase": "stress fractures"
+            }
+          ]
+        },
+        {
+          "sequence": 5,
+          "id": "C-05",
+          "text": "It is also extremely rare; if damaged, it would be difficult or impossible to replace.",
+          "pedagogicalFields": {
+            "task": "用分號連接特性與條件後果",
+            "structure": "物件特性；if damaged + 條件，would be + 後果",
+            "formMeaning": "if damaged 等於「如果它受損」；would be 表示在這個假設下會出現的替換困難，不是說太空艙已經損壞。",
+            "contextEffect": "第二個理由把「極罕有」和「難以替換」連起來，令拒絕理由更完整但不拖長。",
+            "formula": "X is rare; if damaged, it would be …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "extremely rare",
+              "difficult or impossible to replace"
+            ],
+            "syntaxPhrases": [
+              "if damaged",
+              "would be"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "extremely rare"
+            },
+            {
+              "kind": "data",
+              "phrase": "difficult / impossible to replace"
+            }
+          ]
+        },
+        {
+          "sequence": 6,
+          "id": "C-06",
+          "text": "However, as your programme focuses on space exploration, we would be delighted to welcome your children as VIP guests at Star Pod’s Open Day on 25 April.",
+          "pedagogicalFields": {
+            "task": "用 However 轉向正面替代；as 從句連接需要與安排",
+            "structure": "However + 轉向；as + 對方需要；would be delighted to + 正面邀請",
+            "formMeaning": "However 由拒絕轉到可行替代；as 在這裏表示「因為你們的計劃重視太空探索」；would be delighted to 用禮貌語氣提出真實邀請。",
+            "contextEffect": "拒絕後立即提供與對方目標相符的 VIP Open Day，讀者會把它看成有用的替代，而不是敷衍補償。",
+            "formula": "However, as X focuses on Y, we would be delighted to …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "space exploration",
+              "VIP guests",
+              "Open Day on 25 April"
+            ],
+            "syntaxPhrases": [
+              "However",
+              "as",
+              "would be delighted to"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "space exploration"
+            },
+            {
+              "kind": "podcast",
+              "phrase": "25th of April"
+            },
+            {
+              "kind": "data",
+              "phrase": "VIPs"
+            }
+          ]
+        },
+        {
+          "sequence": 7,
+          "id": "C-07",
+          "text": "This falls within the 23–27 April period you requested. The VIP arrangement will give them exclusive access to the Space Capsule only.",
+          "pedagogicalFields": {
+            "task": "核對日期並以 only 限定承諾範圍",
+            "structure": "This (= 25 April) + falls within + 日期範圍；安排 + will give + 對象 + access；only + 限定範圍",
+            "formMeaning": "falls within 表示「落在某個範圍之內」：25 April 在對方要求的 23–27 April 之內。will give 表示安排會提供甚麼；句尾 only 把承諾限於 Space Capsule，不包括其他設施。",
+            "contextEffect": "第一句證明替代日期配合原計劃；第二句清楚劃出 VIP 權益邊界，避免收件人以為可進入所有設施。",
+            "formula": "This falls within … . The arrangement will give … access to X only."
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "23–27 April",
+              "exclusive access to the Space Capsule"
+            ],
+            "syntaxPhrases": [
+              "falls within",
+              "will give",
+              "only"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "borrow the capsule from 23rd to 27th of April"
+            },
+            {
+              "kind": "data",
+              "phrase": "Space Capsule only"
+            }
+          ]
+        },
+        {
+          "sequence": 8,
+          "id": "C-08",
+          "text": "They will also meet and have lunch with our special guest, Captain Trillion Choi.",
+          "pedagogicalFields": {
+            "task": "把兩項活動用平行動詞合併",
+            "structure": "They + will also + 行動一 + and + 行動二 + with + 嘉賓",
+            "formMeaning": "will also 表示在太空艙專享安排之外再加一項好處；meet and have lunch 是同一批孩子會做的兩個行動。",
+            "contextEffect": "把「見面」和「午膳」合成一句，突出 VIP 邀請的具體吸引力而不重複嘉賓姓名。",
+            "formula": "They will also A and B with …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "meet and have lunch",
+              "Captain Trillion Choi"
+            ],
+            "syntaxPhrases": [
+              "will also"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "data",
+              "phrase": "meet the special guest"
+            },
+            {
+              "kind": "data",
+              "phrase": "Our VIP guests will have lunch with the mystery special guest."
+            }
+          ]
+        },
+        {
+          "sequence": 9,
+          "id": "C-09",
+          "text": "She was the sixth female Asian astronaut to go into space and is also an Olympic gold medallist in gymnastics.",
+          "pedagogicalFields": {
+            "task": "以 and is also 合併嘉賓兩項可信資歷",
+            "structure": "She + was + 過去成就 + and is also + 現有身分",
+            "formMeaning": "was 引出她成為第六位亞洲女性太空人的已完成成就；and is also 加上她現在仍擁有的奧運金牌得主身分。",
+            "contextEffect": "兩項已核實資歷解釋為何與她見面值得期待，讓邀請的價值來自事實而非空泛稱讚。",
+            "formula": "She was X and is also Y."
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "sixth female Asian astronaut",
+              "Olympic gold medallist in gymnastics"
+            ],
+            "syntaxPhrases": [
+              "was",
+              "and is also"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "podcast",
+              "phrase": "sixth female Asian astronaut"
+            },
+            {
+              "kind": "podcast",
+              "phrase": "gold medalist"
+            }
+          ]
+        },
+        {
+          "sequence": 10,
+          "id": "C-10",
+          "text": "We hope this alternative will give your children a valuable and memorable space experience. We very much look forward to welcoming them.\nYours sincerely,\nNico Lin",
+          "pedagogicalFields": {
+            "task": "以 hope 及 look forward to 溫和收束並使用正確結語",
+            "structure": "We hope + 預期好處；look forward to welcoming + 期待行動；Yours sincerely + 具名結語",
+            "formMeaning": "We hope 表示期望，不保證每個孩子一定有同樣感受；look forward to welcoming 中 to 後接 welcoming，不接 welcome；Yours sincerely 用於已知收件人姓名的正式結語。",
+            "contextEffect": "先以孩子可得到的體驗收束替代方案，再禮貌期待對方接受；結語和署名完成正式回覆格式。",
+            "formula": "We hope … will … . We look forward to V-ing … . Yours sincerely, …"
+          },
+          "presentationInk": {
+            "contentPhrases": [
+              "valuable and memorable space experience"
+            ],
+            "syntaxPhrases": [
+              "We hope",
+              "look forward to welcoming",
+              "Yours sincerely"
+            ]
+          },
+          "evidence": []
+        }
+      ]
+    }
+  }
+}

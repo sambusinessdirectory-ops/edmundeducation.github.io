@@ -1,0 +1,448 @@
+.learning-question-launcher {
+  display: none !important;
+}
+
+.week-book-launcher {
+  --book-cover: #346a71;
+  --book-spine: #23494f;
+  --book-cream: #fff1cc;
+  position: fixed;
+  left: calc(18px + env(safe-area-inset-left));
+  bottom: calc(18px + env(safe-area-inset-bottom));
+  z-index: 76;
+  width: 126px;
+  height: 122px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 38px;
+  background: transparent;
+  color: var(--book-cream);
+  cursor: pointer;
+  perspective: 720px;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity .22s ease, transform .22s ease, visibility .22s ease;
+}
+
+.week-book-launcher[hidden] {
+  display: none !important;
+}
+
+.week-book-launcher:focus-visible {
+  outline: 3px solid #f4c96f;
+  outline-offset: 5px;
+}
+
+.week-book-halo {
+  position: absolute;
+  left: 20px;
+  top: 14px;
+  width: 88px;
+  height: 88px;
+  border: 1px solid rgba(181, 230, 218, .58);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(197, 238, 225, .75), rgba(66, 132, 112, .22) 58%, transparent 72%);
+  box-shadow: 0 12px 28px rgba(23, 72, 61, .24);
+  opacity: .84;
+  transform: scale(.9);
+  transition: transform .52s cubic-bezier(.2, .76, .2, 1), opacity .3s ease;
+}
+
+.week-book-scene {
+  position: absolute;
+  left: 34px;
+  top: 20px;
+  width: 61px;
+  height: 78px;
+  z-index: 2;
+  transform-style: preserve-3d;
+  filter: drop-shadow(0 7px 8px rgba(18, 54, 48, .28));
+}
+
+.week-book-pages,
+.week-book-cover {
+  position: absolute;
+  inset: 0;
+  border-radius: 3px 8px 8px 3px;
+}
+
+.week-book-pages {
+  left: 5px;
+  overflow: hidden;
+  border: 1px solid #cbb98f;
+  background:
+    linear-gradient(90deg, transparent 0 9px, rgba(196, 91, 85, .25) 9px 10px, transparent 10px),
+    repeating-linear-gradient(#fff9e7 0 7px, #d8c9aa 7px 8px);
+  box-shadow: inset -5px 0 7px rgba(120, 90, 50, .12), 2px 4px 8px rgba(22, 11, 25, .24);
+}
+
+.week-book-pages::after {
+  content: "";
+  position: absolute;
+  inset: 4px 5px 4px auto;
+  width: 4px;
+  border-left: 1px solid rgba(138, 116, 78, .28);
+  border-right: 1px solid rgba(138, 116, 78, .18);
+}
+
+.week-book-cover {
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(20, 66, 65, .45);
+  border-left: 7px solid var(--book-spine);
+  background:
+    linear-gradient(115deg, rgba(255, 255, 255, .12), transparent 34%),
+    var(--book-cover);
+  box-shadow: inset 1px 0 rgba(255, 255, 255, .14), 2px 5px 10px rgba(22, 11, 25, .22);
+  color: var(--book-cream);
+  font: 800 16px/1.15 "Edmund Serif TC", "Noto Serif TC", Georgia, serif;
+  letter-spacing: .08em;
+  text-shadow: 0 1px 0 rgba(14, 55, 54, .55);
+  transform: rotateY(0deg);
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  transition: transform .52s cubic-bezier(.2, .76, .2, 1), opacity .2s ease;
+}
+
+.week-book-cover small {
+  display: block;
+  margin-top: 3px;
+  font: 700 7px/1.1 system-ui, sans-serif;
+  letter-spacing: .06em;
+  opacity: .9;
+}
+
+html.week-book-opening-active,
+html.week-chart-open {
+  overflow: hidden;
+}
+
+.week-book-opening-stage {
+  --week-book-from-x: -44vw;
+  --week-book-from-y: 42vh;
+  --week-book-target-width: min(820px, calc(100vw - 2rem - 6px));
+  --week-book-target-height: min(82vh, 1020px);
+  --week-book-start-scale: .08;
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: rgba(17, 39, 36, .68);
+  opacity: 0;
+  pointer-events: auto;
+  perspective: 1200px;
+}
+
+.week-book-opening-stage[hidden] {
+  display: none !important;
+}
+
+.week-book-opening-stage.is-opening {
+  animation: week-book-stage 980ms cubic-bezier(.2, .78, .2, 1) both;
+}
+
+.week-book-opening-glow {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: min(1040px, 112vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(218, 247, 227, .78), rgba(84, 154, 128, .28) 46%, transparent 72%);
+  filter: blur(1px);
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(.45);
+  animation: week-book-opening-glow 980ms ease both;
+}
+
+.week-book-opening-scene {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  width: var(--week-book-target-width);
+  height: var(--week-book-target-height);
+  filter: drop-shadow(0 22px 28px rgba(9, 25, 22, .34));
+  perspective: 1800px;
+  transform-style: preserve-3d;
+  animation: week-book-centre-flight 980ms cubic-bezier(.16, .78, .18, 1) both;
+}
+
+.week-book-opening-page,
+.week-book-opening-cover {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+}
+
+.week-book-opening-page {
+  z-index: 1;
+  overflow: hidden;
+  border: 2px solid #c3ac80;
+  border-radius: 24px;
+  background-color: #fff9e9;
+  background-image:
+    linear-gradient(rgba(182, 148, 91, .08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(182, 148, 91, .08) 1px, transparent 1px);
+  background-size: 16px 16px;
+  box-shadow: 0 8px 0 -3px #dfcca7, 0 22px 90px rgba(22, 44, 40, .38);
+  opacity: 0;
+  transform: scale(.985);
+  animation: week-book-full-page-reveal 980ms cubic-bezier(.2, .78, .2, 1) both;
+}
+
+.week-book-opening-page::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: clamp(70px, 9vh, 96px);
+  border-bottom: 2px dashed #c4ab81;
+  background: #faf1dc;
+}
+
+.week-book-opening-cover {
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(20, 66, 65, .5);
+  border-left: clamp(12px, 2vw, 24px) solid #23494f;
+  border-radius: 24px;
+  background:
+    linear-gradient(115deg, rgba(255, 255, 255, .14), transparent 35%),
+    #346a71;
+  box-shadow: inset 2px 0 rgba(255, 255, 255, .13), 7px 12px 20px rgba(16, 34, 31, .28);
+  color: #fff1cc;
+  font: 850 clamp(28px, 5vw, 54px)/1.1 "Edmund Serif TC", "Noto Serif TC", Georgia, serif;
+  letter-spacing: .1em;
+  text-align: center;
+  text-shadow: 0 2px 0 rgba(14, 55, 54, .52);
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  animation: week-book-centre-cover-open 980ms cubic-bezier(.18, .74, .22, 1) both;
+}
+
+.week-book-opening-cover small {
+  display: block;
+  margin-top: 8px;
+  font: 750 clamp(10px, 1.5vw, 16px)/1 system-ui, sans-serif;
+  letter-spacing: .1em;
+}
+
+.week-book-opening-hooves {
+  position: fixed;
+  left: 50%;
+  top: 52%;
+  z-index: 4;
+  width: min(896px, 98vw);
+  height: auto;
+  object-fit: contain;
+  opacity: 0;
+  pointer-events: none;
+  filter: drop-shadow(0 13px 12px rgba(60, 31, 19, .24));
+  transform-origin: center center;
+  animation: week-book-first-person-hooves 980ms cubic-bezier(.16, .78, .2, 1) both;
+}
+
+@keyframes week-book-stage {
+  0% { opacity: 0; background: rgba(17, 39, 36, 0); }
+  12%, 86% { opacity: 1; background: rgba(17, 39, 36, .68); }
+  100% { opacity: 1; background: rgba(25, 46, 43, .5); }
+}
+
+@keyframes week-book-opening-glow {
+  0%, 18% { opacity: 0; transform: translate(-50%, -50%) scale(.45); }
+  42%, 82% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.08); }
+}
+
+@keyframes week-book-centre-flight {
+  0% { opacity: .82; transform: translate(-50%, -50%) translate(var(--week-book-from-x), var(--week-book-from-y)) scale(var(--week-book-start-scale)) rotate(-4deg); }
+  34%, 100% { opacity: 1; transform: translate(-50%, -50%) translate(0, 0) scale(1) rotate(0); }
+}
+
+@keyframes week-book-full-page-reveal {
+  0%, 38% { opacity: 0; transform: scale(.985); }
+  58%, 100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes week-book-centre-cover-open {
+  0%, 38% { opacity: 1; transform: rotateY(0deg); }
+  76% { opacity: 1; transform: rotateY(-104deg); }
+  92%, 100% { opacity: 0; transform: rotateY(-112deg); }
+}
+
+@keyframes week-book-first-person-hooves {
+  0%, 28% { opacity: 0; transform: translate(-50%, -40%) translateY(90px) scale(.72); }
+  43% { opacity: 1; transform: translate(-50%, -48%) translateY(26px) scale(.9); }
+  70%, 88% { opacity: 1; transform: translate(-50%, -50%) translateY(0) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -51%) translateY(-4px) scale(1.015); }
+}
+
+.week-book-tooltip {
+  position: absolute;
+  left: 4px;
+  bottom: calc(100% + 7px);
+  width: max-content;
+  max-width: min(230px, calc(100vw - 28px));
+  padding: 7px 10px;
+  border: 1px solid rgba(43, 91, 78, .24);
+  border-radius: 999px;
+  background: rgba(255, 253, 246, .96);
+  box-shadow: 0 9px 24px rgba(26, 57, 49, .2);
+  color: #214f42;
+  font: 750 13px/1.2 system-ui, sans-serif;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(5px);
+  transition: opacity .18s ease, transform .18s ease;
+}
+
+.week-book-launcher:hover .week-book-cover,
+.week-book-launcher:focus-visible .week-book-cover,
+.week-book-launcher.is-touch-peeking .week-book-cover {
+  transform: rotateY(-72deg);
+}
+
+.week-book-launcher:hover .week-book-halo,
+.week-book-launcher:focus-visible .week-book-halo,
+.week-book-launcher.is-touch-peeking .week-book-halo {
+  opacity: 1;
+  transform: scale(1.16);
+}
+
+.week-book-launcher:hover .week-book-tooltip,
+.week-book-launcher:focus-visible .week-book-tooltip {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.week-book-launcher.is-discoverable .week-book-cover {
+  animation: week-book-micro-peek 1.35s 1.25s cubic-bezier(.2, .76, .2, 1) 1;
+}
+
+.week-book-launcher.is-discoverable .week-book-halo {
+  animation: week-book-halo-pulse 1.35s 1.25s ease 1;
+}
+
+.week-book-launcher.is-returning {
+  animation: week-book-return .46s cubic-bezier(.2, .8, .2, 1) both;
+}
+
+.week-book-launcher.is-launching,
+.week-book-launcher.is-calendar-open {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px) scale(.82);
+}
+
+@keyframes week-book-micro-peek {
+  0%, 100% { transform: rotateY(0deg); }
+  42%, 62% { transform: rotateY(-24deg); }
+}
+
+@keyframes week-book-halo-pulse {
+  0%, 100% { opacity: .84; transform: scale(.9); }
+  48%, 64% { opacity: 1; transform: scale(1.08); }
+}
+
+@keyframes week-book-return {
+  0% { opacity: .2; transform: translateY(8px) scale(.86); }
+  66% { opacity: 1; transform: translateY(-2px) scale(1.04); }
+  100% { opacity: 1; transform: none; }
+}
+
+@media (max-width: 520px) {
+  .week-book-launcher {
+    left: calc(10px + env(safe-area-inset-left));
+    bottom: calc(10px + env(safe-area-inset-bottom));
+    width: 110px;
+    height: 108px;
+  }
+
+  .week-book-halo {
+    left: 18px;
+    top: 13px;
+    width: 76px;
+    height: 76px;
+  }
+
+  .week-book-scene {
+    left: 31px;
+    top: 18px;
+    width: 53px;
+    height: 68px;
+  }
+
+  .week-book-cover {
+    font-size: 14px;
+  }
+
+  .week-book-opening-hooves {
+    top: 54%;
+    width: min(760px, 112vw);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .week-book-launcher,
+  .week-book-halo,
+  .week-book-cover,
+  .week-book-tooltip,
+  .week-book-opening-stage,
+  .week-book-opening-glow,
+  .week-book-opening-scene,
+  .week-book-opening-page,
+  .week-book-opening-cover,
+  .week-book-opening-hooves {
+    animation: none !important;
+    transition-duration: .16s !important;
+  }
+
+  .week-book-launcher:hover .week-book-cover,
+  .week-book-launcher:focus-visible .week-book-cover,
+  .week-book-launcher.is-touch-peeking .week-book-cover {
+    opacity: .18;
+    transform: none;
+  }
+
+  .week-book-opening-stage.is-opening {
+    opacity: 1;
+    animation: week-book-stage-reduced .18s ease both !important;
+  }
+
+  .week-book-opening-glow {
+    opacity: .8;
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  .week-book-opening-scene {
+    transform: translate(-50%, -50%);
+  }
+
+  .week-book-opening-page {
+    opacity: 1;
+    transform: none;
+  }
+
+  .week-book-opening-cover {
+    opacity: 0;
+    transform: none;
+  }
+
+  .week-book-opening-hooves {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@keyframes week-book-stage-reduced {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

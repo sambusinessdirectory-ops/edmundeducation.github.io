@@ -376,11 +376,46 @@
       const firstIndex = first(row.stage), endIndex = first(row.stage+1);
       $('#curation-prev').disabled = i === firstIndex;
       if (endIndex >= 0 && i === endIndex-1) $('#curation-next').textContent = '完成本章 ✓';
+      if (row.stage === 3 && endIndex >= 0 && i === endIndex-1 && completed.has(key23(row))) {
+        $('#curation-next').disabled = true;
+        $('#curation-next').textContent = 'Stage 4 已完成 ✓';
+      }
       if (row.stage === 4 && i === rows.length-1) {$('#curation-next').disabled = false; $('#curation-next').textContent = '返回第一章 ↺';}
     }
+    const gatedStage5=$('.curation-stage-item[data-chapter="practice"]');
+    if(gatedStage5){
+      gatedStage5.disabled=true;gatedStage5.setAttribute('aria-disabled','true');
+      const count=gatedStage5.querySelector('small');if(count)count.textContent='尚未開放';
+    }
   };
+  function materializePrerequisites(targetStage) {
+    for (let stage=0;stage<targetStage;stage++) {
+      const stageRows=rows.filter(row=>row.stage===stage);
+      for (const row of stageRows) completed.add(key23(row));
+      const last=stageRows.at(-1);
+      if (last) stagePositions[stage]={key:key23(last)};
+    }
+    if (targetStage>2) {
+      podcastController23.completeAll();
+      cues.forEach(cue=>completed.add(cueId(cue)));
+      reviewUnits.forEach(unit=>completed.add(reviewId(unit)));
+      for (const fact of facts) if (fact[1]===19) completed.add('heard:'+fact[2]);
+      stagePositions[2]={key:key23(rows[first(2)]),cue:cues.length-1,review:reviewUnits.length-1};
+      readerStore23.setItem(reviewKey,String(reviewUnits.length-1));
+    }
+    readerStore23.setItem(stageKey,JSON.stringify(stagePositions));
+    chaptersDone();queueSave();
+  }
   for (const [stage,button] of [...shell.querySelectorAll('.curation-stage-item')].entries()) {
+    if(stage===4){
+      button.onclick=null;
+      button.disabled=true;button.setAttribute('aria-disabled','true');
+      button.title='Stage 5 尚未在本次 Stage 4 發布中開放';
+      const count=button.querySelector('small');if(count)count.textContent='尚未開放';
+      continue;
+    }
     button.onclick = () => {
+      materializePrerequisites(stage);
       if (stage === 2 && stagePositions[2]?.key) {
         const savedReview = stagePositions[2].review;
         i = first(2); render();
@@ -393,9 +428,12 @@
         jump23(target >= 0 && rows[target].stage === stage ? target : first(stage));
       }
       update23(true);
+      saveNow(`位置 ${bundle.active} · 已保留第 1 至 ${stage+1} 階段`);
     };
   }
   const oldNext = $('#curation-next').onclick;
+  const practiceFilter=$('[data-filter="practice"]');
+  if(practiceFilter){practiceFilter.disabled=true;practiceFilter.setAttribute('aria-disabled','true');practiceFilter.title='Stage 5 尚未開放';}
   let moving = false;
   async function fly(text,from,task) {
     const to = $(`.curation-bank-${'ABC'[task-1]} summary`);
@@ -423,6 +461,12 @@
       reviewNext(); moving = false; return;
     }
     if (rows[i].stage === 2 && cueIndex === cues.length-1 && done) { enterReview(); update23(true); return; }
+    if (rows[i].stage === 3 && rows[i+1]?.stage === 4) {
+      completed.add(key23(rows[i]));chaptersDone();recordPosition();queueSave();
+      $('#curation-next').disabled=true;$('#curation-next').textContent='Stage 4 已完成 ✓';
+      status.textContent='Stage 4 已完成；Stage 5 尚未開放。';status.dataset.noticeUntil=String(Date.now()+5000);
+      return;
+    }
     if (rows[i].stage === 4 && i === rows.length-1) { completed.add(key23(rows[i])); chaptersDone(); leaveReview(0); return; }
     const row = rows[i];
     const matching = row.stage === 3 && row.t >= 1 && row.t <= 3 && row.state !== 'REJECT' && row.state !== 'SUPERSEDED' && facts.some(f => f[0] === row.t && f[1] === row.p && normalize(row.q).includes(normalize(f[2])));

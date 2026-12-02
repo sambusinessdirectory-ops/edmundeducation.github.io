@@ -104,8 +104,6 @@
     for (const field of stage3.listeningFields) next.generatedNotes[field.id] = typeof notes[field.id] === 'string' ? notes[field.id].slice(0, 12000) : '';
     next.completedThrough = Math.max(0, Math.min(Number(raw.completedThrough) || 0, stage3.recording.duration));
     next.stage3Complete = raw.stage3Complete === true && next.podcastCompletedIds.includes(podcastSteps.at(-1).id);
-    if (!next.stageComplete && next.currentStage === 'categorize') next.currentStage = 'instruction';
-    if (!next.stage2Complete && next.currentStage === 'podcast') next.currentStage = next.stageComplete ? 'categorize' : 'instruction';
     if (raw.helpDrafts && typeof raw.helpDrafts === 'object' && !Array.isArray(raw.helpDrafts)) {
       next.helpDrafts = Object.fromEntries(Object.entries(raw.helpDrafts)
         .filter(([id, value]) => allStepIds.has(id) && typeof value === 'string')
@@ -265,7 +263,7 @@
   stage.innerHTML = `
     <div class="curation-stage-line"></div><div class="curation-stage-fill"></div>
     <div class="curation-stage-items">
-      ${lesson.stages.map((item, index) => `<button type="button" class="curation-stage-item${index === 0 ? ' active' : ''}" data-stage="${item.id}" ${item.enabled ? '' : 'disabled'} aria-current="${index === 0 ? 'step' : 'false'}"><span class="curation-stage-dot">${index + 1}</span><span class="curation-stage-label">${item.label}</span><span class="curation-stage-count">${index === 0 ? `0/${steps.length}` : '未開放'}</span></button>`).join('')}
+      ${lesson.stages.map((item, index) => `<button type="button" class="curation-stage-item${index === 0 ? ' active' : ''}" data-stage="${item.id}" aria-current="${index === 0 ? 'step' : 'false'}"><span class="curation-stage-dot">${index + 1}</span><span class="curation-stage-label">${item.label}</span><span class="curation-stage-count">${index === 0 ? `0/${steps.length}` : '可進入'}</span></button>`).join('')}
     </div>`;
 
   const dock = el('aside', 'curation-dock');
@@ -273,8 +271,9 @@
   dock.setAttribute('aria-label', '2020 Super Curation 教學面板');
   dock.innerHTML = `
     <div class="curation-top"><span class="curation-kicker">2020 B2 · SUPER CURATION · STAGE 1</span><button type="button" id="curation-close" aria-label="關閉 Super Curation">×</button></div>
+    <div class="curation-actions curation-actions-top"><button type="button" id="curation-prev">← 上一步</button><button type="button" id="curation-help">需要更多協助</button><button type="button" id="curation-next">下一步 →</button></div>
     <div class="curation-header"><span>先找身分、讀者、文類、內容要求、指定來源和限制。</span><button type="button" id="curation-bookmark" aria-label="將本步加入書籤" aria-pressed="false">☆</button></div>
-    <div class="curation-jump"><label>跳至已開放步驟<select id="curation-step-jump" aria-label="跳至已開放步驟"></select></label><label>書籤<select id="curation-bookmark-jump" aria-label="跳至書籤"><option value="">選擇書籤</option></select></label></div>
+    <div class="curation-jump"><label>跳至步驟<select id="curation-step-jump" aria-label="跳至步驟"></select></label><label>書籤<select id="curation-bookmark-jump" aria-label="跳至書籤"><option value="">選擇書籤</option></select></label></div>
     <div class="curation-step-meta"><span id="curation-step-id"></span><span id="curation-bookmark-count"></span></div>
     <div class="curation-local-progress"><span id="curation-step-count"></span><progress id="curation-progress" min="0" max="${steps.length}" value="0" aria-label="Stage 1 完成進度"></progress></div>
     <div class="curation-options"><label><input type="checkbox" id="curation-spotlight"> 聚光燈</label><span id="curation-stage-label">Stage 1 / 5</span></div>
@@ -288,7 +287,6 @@
       <div id="curation-revision" class="curation-revision" hidden></div>
       <div id="curation-points" class="curation-points" hidden></div>
     </div>
-    <div class="curation-actions"><button type="button" id="curation-prev">← 上一步</button><button type="button" id="curation-help">需要更多協助</button><button type="button" id="curation-next">下一步 →</button></div>
     <div class="curation-save"><small id="curation-save-status" role="status">尚未儲存</small></div>`;
 
   const helpDialog = el('dialog', 'curation-help-dialog');
@@ -491,6 +489,8 @@
   transcriptWindow.addEventListener('lostpointercapture', endTranscriptPointer);
 
   let revisionOpen = false;
+  let cumulativeProjection = 0;
+  let cumulativeReachedOnly = false;
   const current = () => state.currentStage === 'podcast'
     ? podcastById.get(state.podcastStepId) || podcastSteps[0]
     : state.currentStage === 'categorize'
@@ -536,8 +536,13 @@
     }
   }
 
+  function projectionLevel() {
+    const currentLevel = state.currentStage === 'podcast' ? 2 : state.currentStage === 'categorize' ? 1 : 0;
+    return Math.max(cumulativeProjection, currentLevel);
+  }
+
   function visibleCueIds() {
-    return new Set(state.heardCueIds);
+    return new Set(projectionLevel() >= 3 && !cumulativeReachedOnly ? stage3.podcastCues.map(cue => cue.id) : state.heardCueIds);
   }
 
   function syncGeneratedNotes() {
@@ -594,7 +599,7 @@
       const row = transcriptTargets.get(turn.id);
       if (!row) continue;
       const answerCue = cueForTranscript.get(turn.id);
-      const endpointReached = turn.end <= state.completedThrough + .08;
+      const endpointReached = projectionLevel() >= 3 && !cumulativeReachedOnly || turn.end <= state.completedThrough + .08;
       const heardAnswer = !!answerCue && visible.has(answerCue.id);
       const usefulReached = endpointReached && turn.highlightPhrases.length > 0;
       row.classList.toggle('is-revealed', endpointReached);
@@ -765,11 +770,10 @@
 
   function syncReveal(step) {
     $$('.curation-mark').forEach(mark => mark.classList.remove('is-revealed'));
-    if (state.currentStage !== 'instruction') {
-      // Stage 2 still depends on the completed boss-letter contract. Keep its
-      // Stage 1 annotations visible while document classifications are made,
-      // matching the later-stage cutoff used by the reference implementation.
-      $$('#page-4 .curation-mark').forEach(mark => mark.classList.add('is-revealed'));
+    if (projectionLevel() >= 1) {
+      // Later stages retain the complete Stage 1 teaching layer across every
+      // source page without fabricating Stage 1 completion state.
+      $$('.curation-mark').forEach(mark => mark.classList.add('is-revealed'));
       Object.values(taskParagraphs).forEach(paragraph => paragraph?.classList.toggle(
         'curation-task-revealed',
         !!$('.curation-mark.is-revealed', paragraph)
@@ -795,8 +799,9 @@
 
   function syncCategoryStamps(step) {
     $$('.curation-category-stamps').forEach(node => node.remove());
-    if (state.currentStage !== 'categorize') return;
-    const limit = step.final ? categories.length - 2 : step.index;
+    const fullProjection = projectionLevel() >= 2;
+    if (state.currentStage !== 'categorize' && !fullProjection) return;
+    const limit = fullProjection ? categories.length - 2 : step.final ? categories.length - 2 : step.index;
     for (const item of categories.slice(0, limit + 1).filter(entry => !entry.final && !entry.authority && entry.target?.isConnected)) {
       const selection = selectionFor(item);
       const holder = el('span', 'curation-category-stamps');
@@ -804,6 +809,7 @@
       holder.classList.toggle('is-subheading', item.noteSubheading === true);
       holder.setAttribute('role', 'button');
       holder.tabIndex = 0;
+      holder.classList.toggle('is-cumulative', fullProjection);
       holder.setAttribute('aria-label', item.excluded
         ? `${item.title}：不屬 Task A、B 或 C`
         : `暫定分類：${selection.currentTasks.length ? selection.currentTasks.map(task => `Task ${task}`).join('、') : '未分類'}${selection.uncertain ? '，尚待確認' : ''}`);
@@ -811,9 +817,21 @@
       if (selection.uncertain) holder.append(el('span', 'curation-category-stamp is-uncertain', '?'));
       if (item.excluded) holder.append(el('span', 'curation-category-stamp is-excluded', '不取材'));
       else if (!selection.currentTasks.length && !selection.uncertain) holder.append(el('span', 'curation-category-stamp is-empty', '—'));
-      if (item.id === step.id) holder.classList.add('is-current');
+      if (!fullProjection && item.id === step.id) holder.classList.add('is-current');
       item.target.insertAdjacentElement('afterend', holder);
     }
+  }
+
+  function projectThroughStage(level, options = {}) {
+    cumulativeProjection = Math.max(0, Math.min(3, Number(level) || 0));
+    cumulativeReachedOnly = options?.reachedOnly === true;
+    const step = current();
+    syncReveal(step);
+    syncCategoryStamps(step);
+    syncGeneratedNotes();
+    syncTranscript();
+    document.body.dataset.curationProjection = String(projectionLevel());
+    return projectionLevel();
   }
 
   function hideSpotlight() {
@@ -885,12 +903,6 @@
     requestAnimationFrame(() => requestAnimationFrame(() => { spotlight(); route(step); }));
   }
 
-  function maxUnlockedIndex() {
-    const sequence = currentSequence();
-    const map = state.currentStage === 'podcast' ? podcastById : state.currentStage === 'categorize' ? categoryById : stepById;
-    return Math.min(sequence.length - 1, Math.max(-1, ...currentCompleted().map(id => map.get(id)?.index ?? -1)) + 1);
-  }
-
   function render(focus = false) {
     const step = current();
     const isCategory = state.currentStage === 'categorize';
@@ -910,15 +922,15 @@
       const done = completion[id] === true;
       item.classList.toggle('active', active);
       item.classList.toggle('done', done);
-      item.disabled = index > 2 || (id === 'categorize' && !state.stageComplete) || (id === 'podcast' && !state.stage2Complete);
+      item.disabled = false;
       if (active) item.setAttribute('aria-current', 'step'); else item.removeAttribute('aria-current');
       const dot = $('.curation-stage-dot', item);
       dot.textContent = done ? '✓' : String(index + 1);
       const count = $('.curation-stage-count', item);
       if (id === 'instruction') count.textContent = active ? `${state.completedIds.length}/${steps.length}` : done ? '完成' : '';
-      else if (id === 'categorize') count.textContent = active ? `${state.categoryCompletedIds.length}/${categories.length}` : done ? '完成' : state.stageComplete ? '可進入' : '未開放';
-      else if (id === 'podcast') count.textContent = active ? `${state.podcastCompletedIds.length}/${podcastSteps.length}` : done ? '完成' : state.stage2Complete ? '可進入' : '未開放';
-      else count.textContent = '未開放';
+      else if (id === 'categorize') count.textContent = active ? `${state.categoryCompletedIds.length}/${categories.length}` : done ? '完成' : '可進入';
+      else if (id === 'podcast') count.textContent = active ? `${state.podcastCompletedIds.length}/${podcastSteps.length}` : done ? '完成' : '可進入';
+      else count.textContent = '可進入';
     });
 
     dock.dataset.stage = state.currentStage;
@@ -951,7 +963,7 @@
     const podcastExplanation = step.cue
       ? `Cue ${step.cue.number} · ${fmtTime(step.cue.replayStart)} → ${fmtTime(step.cue.endpoint)} · ${step.cue.speaker}`
       : step.type === 'review'
-        ? '逐句核對這個欄目的已聽內容。未實際播放到的答案不會因快轉而解鎖。'
+        ? '逐句核對這個欄目的已聽內容。所有步驟可直接查看；快轉或跳步不會把答案誤記為已聽。'
         : step.explanation;
     explanation.replaceChildren(el('p', step.final || step.type === 'complete' ? 'curation-caution' : 'curation-process', isPodcast ? podcastExplanation : isCategory ? step.initialExplanation : step.explanation));
     if (isPodcast && step.cue) {
@@ -1004,11 +1016,9 @@
     $('#curation-bookmark').setAttribute('aria-pressed', String(bookmarked));
     $('#curation-prev').disabled = step.index === 0;
     const stage3Ready = state.heardCueIds.length === stage3.podcastCues.length && state.transcriptReviewIds.length === stage3.listeningFields.length;
-    $('#curation-next').disabled = isPodcast
-      ? !!typingCue || (step.cue && !state.heardCueIds.includes(step.cue.id)) || (step.type === 'complete' && (!stage3Ready || state.stage3Complete))
-      : isCategory ? false : false;
+    $('#curation-next').disabled = false;
     $('#curation-next').textContent = isPodcast && step.type === 'complete'
-      ? (state.stage3Complete ? 'Stage 3 已完成 ✓' : stage3Ready ? '完成 Stage 3 ✓' : '完成全部 Cue 與逐句核對後解鎖')
+      ? (state.stage3Complete ? 'Stage 3 已完成 ✓' : stage3Ready ? '完成 Stage 3 ✓' : '直接前往 Stage 4（Stage 3 尚未完成）')
       : step.final
       ? isCategory
         ? (state.stage2Complete ? 'Stage 2 已完成 ✓' : '完成 Stage 2 ✓')
@@ -1018,11 +1028,9 @@
 
     const jump = $('#curation-step-jump');
     jump.replaceChildren();
-    const unlocked = maxUnlockedIndex();
     for (const item of sequence) {
       const option = el('option', '', `${item.index + 1}. ${item.title}`);
       option.value = item.id;
-      option.disabled = item.index > unlocked && item.id !== step.id;
       jump.append(option);
     }
     jump.value = step.id;
@@ -1040,10 +1048,10 @@
     }
     syncAudioPanels();
     persist(isPodcast
-      ? state.stage3Complete ? 'Stage 3 已完成；Stage 4–5 保持鎖定。' : 'Stage 3 cue、逐句稿及筆記進度已自動儲存。'
+      ? state.stage3Complete ? 'Stage 3 已完成；Stage 4–5 可隨時進入。' : 'Stage 3 cue、逐句稿及筆記進度已自動儲存。'
       : isCategory
-      ? state.stage2Complete ? 'Stage 2 已完成；Stage 3 可進入，Stage 4–5 保持鎖定。' : 'Stage 2 分類與進度已自動儲存。'
-      : state.stageComplete ? 'Stage 1 已完成；可進入 Stage 2。' : '進度已自動儲存在此瀏覽器');
+      ? state.stage2Complete ? 'Stage 2 已完成；其他階段仍可隨時進入。' : 'Stage 2 分類與進度已自動儲存。'
+      : state.stageComplete ? 'Stage 1 已完成；其他階段仍可隨時進入。' : '進度已自動儲存在此瀏覽器');
     if (focus) focusSource(step);
     else { spotlight(); route(step); }
     window.dispatchEvent(new CustomEvent('super-curation:render', {detail: {stage: isPodcast ? 3 : isCategory ? 2 : 1, stageId: state.currentStage, stepId: step.id, index: step.index, completed, complete: isPodcast ? state.stage3Complete : isCategory ? state.stage2Complete : state.stageComplete}}));
@@ -1059,11 +1067,53 @@
     render(focus);
   }
 
+  function setReaderFilter(kind) {
+    const button = $(`[data-filter="${kind}"]`);
+    if (button && button.getAttribute('aria-pressed') !== 'true') button.click();
+  }
+
+  function openWriting(focus = true) {
+    state.open = true;
+    stage.hidden = false;
+    dock.hidden = true;
+    audio.pause();
+    audioBar.hidden = true;
+    transcriptWindow.hidden = true;
+    document.body.classList.add('curation-active', 'curation-writing-active');
+    document.body.classList.remove('curation-podcast-active');
+    launch.setAttribute('aria-pressed', 'true');
+    launch.textContent = '✦ 離開 Curation';
+    hideSpotlight();
+    routeArrow.setAttribute('hidden', '');
+    routeCallout.hidden = true;
+    $$('.curation-target').forEach(node => node.classList.remove('curation-target'));
+    const completion = {instruction: state.stageComplete, categorize: state.stage2Complete, podcast: state.stage3Complete};
+    $$('.curation-stage-item', stage).forEach((item, index) => {
+      const id = item.dataset.stage;
+      const done = completion[id] === true;
+      item.disabled = false;
+      item.classList.toggle('active', id === 'writing');
+      item.classList.toggle('done', done);
+      if (id === 'writing') item.setAttribute('aria-current', 'step'); else item.removeAttribute('aria-current');
+      $('.curation-stage-dot', item).textContent = done ? '✓' : String(index + 1);
+      $('.curation-stage-count', item).textContent = done ? '完成' : id === 'writing' ? '已開啟' : '可進入';
+    });
+    setReaderFilter('qab');
+    persist('Stage 5 寫作頁已開啟；所有階段均可隨時進入。');
+    if (focus) requestAnimationFrame(() => $('#page-12')?.scrollIntoView({block:'start', behavior:reducedMotion() ? 'auto' : 'smooth'}));
+    return true;
+  }
+
   function setStage(id, focus = true) {
-    if (id === 'categorize' && !state.stageComplete) return false;
-    if (id === 'podcast' && !state.stage2Complete) return false;
-    if (id === 'data' || id === 'writing') return false;
+    if (id === 'writing') return openWriting(focus);
+    if (id === 'data') return false;
     if (!STAGE_IDS.includes(id)) return false;
+    cumulativeProjection = 0;
+    cumulativeReachedOnly = false;
+    delete document.body.dataset.curationProjection;
+    dock.hidden = false;
+    document.body.classList.remove('curation-writing-active');
+    setReaderFilter('all');
     state.currentStage = id;
     revisionOpen = false;
     render(focus);
@@ -1071,6 +1121,11 @@
   }
 
   function setOpen(value) {
+    if (!value) {
+      cumulativeProjection = 0;
+      cumulativeReachedOnly = false;
+      delete document.body.dataset.curationProjection;
+    }
     state.open = value;
     stage.hidden = !value;
     dock.hidden = !value;
@@ -1083,6 +1138,7 @@
       audioBar.hidden = true;
       transcriptWindow.hidden = true;
       document.body.classList.remove('curation-podcast-active');
+      document.body.classList.remove('curation-writing-active');
       hideSpotlight();
       routeArrow.setAttribute('hidden', '');
       routeCallout.hidden = true;
@@ -1123,17 +1179,19 @@
     const completed = currentCompleted();
     if (state.currentStage === 'podcast') {
       audio.pause();
-      if (typingCue || (step.cue && !state.heardCueIds.includes(step.cue.id))) return;
+      if (typingCue) finishTyping();
+      const cueWasHeard = !step.cue || state.heardCueIds.includes(step.cue.id);
       if (step.type === 'review' && !state.transcriptReviewIds.includes(step.id)) state.transcriptReviewIds.push(step.id);
       if (step.type === 'complete') {
         const ready = state.heardCueIds.length === stage3.podcastCues.length && state.transcriptReviewIds.length === stage3.listeningFields.length;
-        if (!ready) { render(false); return; }
-        if (!completed.includes(step.id)) completed.push(step.id);
-        state.stage3Complete = true;
-        render(false);
+        if (ready) {
+          if (!completed.includes(step.id)) completed.push(step.id);
+          state.stage3Complete = true;
+          render(false);
+        } else $('.curation-stage-item[data-stage="data"]')?.click();
         return;
       }
-      if (!completed.includes(step.id)) completed.push(step.id);
+      if (cueWasHeard && !completed.includes(step.id)) completed.push(step.id);
       setCurrent(step.index + 1);
       return;
     }
@@ -1169,7 +1227,7 @@
   $('#curation-step-jump').addEventListener('change', event => {
     const map = state.currentStage === 'podcast' ? podcastById : state.currentStage === 'categorize' ? categoryById : stepById;
     const target = map.get(event.target.value);
-    if (!target || target.index > maxUnlockedIndex()) {
+    if (!target) {
       event.target.value = current().id;
       return;
     }
@@ -1178,15 +1236,11 @@
   $('#curation-bookmark-jump').addEventListener('change', event => {
     const id = event.target.value;
     if (podcastById.has(id)) {
-      if (state.stage2Complete) {
-        state.currentStage = 'podcast';
-        setCurrent(podcastById.get(id).index);
-      }
+      state.currentStage = 'podcast';
+      setCurrent(podcastById.get(id).index);
     } else if (categoryById.has(id)) {
-      if (state.stageComplete) {
-        state.currentStage = 'categorize';
-        setCurrent(categoryById.get(id).index);
-      }
+      state.currentStage = 'categorize';
+      setCurrent(categoryById.get(id).index);
     } else if (stepById.has(id)) {
       state.currentStage = 'instruction';
       setCurrent(stepById.get(id).index);
@@ -1274,7 +1328,7 @@
     const mark = event.target.closest?.('.curation-mark');
     if (!state.open || state.currentStage !== 'instruction' || !mark) return;
     const ids = (mark.dataset.stepIds || '').split(',');
-    const target = ids.map(id => stepById.get(id)).filter(Boolean).find(step => step.index <= current().index);
+    const target = ids.map(id => stepById.get(id)).find(Boolean);
     if (!target) return;
     event.preventDefault();
     setCurrent(target.index);
@@ -1323,10 +1377,10 @@
     next: () => $('#curation-next').click(),
     prev: () => $('#curation-prev').click(),
     goById: id => {
-      if (podcastById.has(id) && state.stage2Complete) {
+      if (podcastById.has(id)) {
         state.currentStage = 'podcast';
         setCurrent(podcastById.get(id).index);
-      } else if (categoryById.has(id) && state.stageComplete) {
+      } else if (categoryById.has(id)) {
         state.currentStage = 'categorize';
         setCurrent(categoryById.get(id).index);
       } else if (stepById.has(id)) {
@@ -1335,6 +1389,8 @@
       }
     },
     goStage: id => setStage(id),
+    projectThroughStage,
+    getProjectionLevel: () => projectionLevel(),
     setSpotlight: value => { state.spotlight = value !== false; render(false); },
     reset: () => { state = blankState(); state.open = true; render(true); }
   });

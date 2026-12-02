@@ -1,0 +1,6 @@
+paper3/2015-b2/stage4-route-spec-v1.2.json
+docs/paper3/2015_B2_STAGE4_V1_2_PREIMPLEMENTATION.md
+tools/paper3/build-2015-b2-stage4-v1.2-artifacts.mjs
+tools/paper3/verify-2015-b2-stage4-v1.2-candidate.mjs
+docs/paper3/PAPER3_COMPLIANCE_REPORT.md
+tools/paper3/paper3-compliance.json
