@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2022-stage23-and-2023-stage4-continuous-20261203-v1`
+Compliance revision: `paper3-2019-stage4-jump-plus-2022-stage23-and-2023-stage4-continuous-20261203-v1`
 
 ## 2021 B2 complete production release
 
@@ -91,16 +91,18 @@ The 2019 B2 Stage 3 listening controller follows the established 2025 bidirectio
 
 Stage 4 now starts after the Boss Letter. It contains all 208 atomic Fact File lines on physical pages 5–11 and excludes Situation, Contents, the Boss Letter and Podcast because those sources are already taught in Stages 1–3. Every unit displays all four canonical analysis fields verbatim: 208 units × 4 fields = 832 exact fields with zero omissions. The UI fails closed if an authority field is ever absent instead of inventing replacement analysis. Each step targets the smallest exact native source range; no full page or whole-paragraph textual fallback is accepted. The v8→v9 migration restores Stage 4 by stable unit ID, filters the 27 removed Boss Letter records and preserves compatible Stage 1–5 work.
 
+Direct Stage 4 selection now projects every native annotation from Step 1 through the selected cutoff independently of completion. Selecting Step 208 reveals all 208 stable annotation IDs, including all 11 physical-page-11 records; returning to Step 1 hides the later 207 marks. This visual projection does not modify `evidenceCompleted`, enter any bank evidence or bypass the final missing-step gate. Text ranges that cannot be wrapped safely use responsive per-line translucent overlays, while lazy visual evidence receives a semantic outline.
+
 The Stage 3 Chromium regression starts from blank storage, verifies all 107 English/Chinese transcript pairs, seeks across cues 9–28, confirms the exact multiline generated poster note, rewinds to cue 9, verifies generated-state removal with learner text preserved, seeks through cue 101 to verify multiline film-budget content in both the field and evidence card, reloads an old one-line saved block to prove safe migration, and seeks forward again to prove single-instance regeneration. The Stage 4 authority verifier matches 208/208 units and 832/832 fields against the 6,555-line canonical Markdown. The browser suite traverses all 208 units, rejects broad source targets, verifies first/middle/mobile states, proves stable-ID migration and reports zero console, page or resource errors.
 
 | Evidence ID | File | Verified scope |
 |---|---|---|
-| `P3-2019-P4-INDEX` | `paper3/2019-b2/index.html` | Cache-busted v9 controller/styles for the complete-analysis and multiline-note release |
-| `P3-2019-P3-CONTROLLER` | `paper3/2019-b2/super-curation.js` | Forward/backward Stage 3 projection, semicolon-preserving multiline blocks, hidden completed-note button, 208-unit Stage 4 boundary, four-field verbatim analysis, exact source targeting and stable-ID v8→v9 migration |
-| `P3-2019-P3-STYLES` | `paper3/2019-b2/super-curation.css` | Preserved generated-note line breaks plus readable, responsive four-field Stage 4 fidelity treatment |
+| `P3-2019-P4-INDEX` | `paper3/2019-b2/index.html` | Cache-busted v9 controller/styles for the complete-analysis, multiline-note and cumulative-jump release |
+| `P3-2019-P3-CONTROLLER` | `paper3/2019-b2/super-curation.js` | Forward/backward Stage 3 projection, semicolon-preserving multiline blocks, 208-unit Stage 4 boundary, four-field verbatim analysis, stable-ID migration and cursor-bound cumulative annotations independent of completion/bank state |
+| `P3-2019-P3-STYLES` | `paper3/2019-b2/super-curation.css` | Preserved generated-note line breaks plus readable inline, per-line overlay and visual-evidence Stage 4 annotations |
 | `P3-2019-P3-SEEK-TEST` | `tools/test-2019-b2-stage3-seek-projection.cjs` | Blank-state Chromium proof of 107 cue translations, forward/rewind projection, multiline rendering, label removal, legacy-save migration and idempotent regeneration |
 | `P3-2019-P4-AUTHORITY-TEST` | `tools/paper3/verify-2019-b2-stage4-analysis-fidelity.mjs` | Literal 208-unit and 832-field equality against the canonical 2019 analysis Markdown |
-| `P3-2019-P4-BROWSER-TEST` | `tools/test-2019-b2-stage4-complete-analysis.cjs` | Exhaustive 208-unit payload/target audit, first/middle/mobile rendering, v8→v9 migration and zero browser errors |
+| `P3-2019-P4-BROWSER-TEST` | `tools/test-2019-b2-stage4-complete-analysis.cjs` | Exhaustive 208-unit payload/target audit, direct Step 1→208→1 projection, zero fabricated completion/bank evidence, page-11 capture, mobile rendering, migration and zero browser errors |
 
 ## 2020 B2 historical decision
 

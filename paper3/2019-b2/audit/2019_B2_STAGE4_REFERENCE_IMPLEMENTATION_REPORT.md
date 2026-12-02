@@ -13,6 +13,7 @@ The 208 count is source-derived from physical pages 5–11. Situation, Contents,
 - Only `獨立寫入`, `合併寫入` and `只保留結論` may enter a bank, and transfer occurs automatically through Next.
 - Duplicate prevention uses stable IDs and normalized quotation identity.
 - Task 8/9/10 quick-jumps and the 208-option selector change the view without marking skipped steps complete.
+- A direct jump cumulatively reveals every annotation through the selected cutoff while leaving completion and evidence-bank state untouched; rewinding hides only later annotations.
 - Previous and arbitrary rewind project source marks and bank visibility to the selected cutoff while preserving completion history.
 - One retained cross-source route visits an exact 2019 document and returns to the exact Stage 4 unit; the eight Boss Letter routes remain in Stage 1.
 - The final gate enters Stage 5 only after all 208 units are complete; otherwise it returns to the earliest missing step.

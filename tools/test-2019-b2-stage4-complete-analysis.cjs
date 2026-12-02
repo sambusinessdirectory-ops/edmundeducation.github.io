@@ -88,6 +88,36 @@ const normalize = value => String(value || '')
     await page.screenshot({ path: path.join(qaDir, 'stage4-first-fact-line.png') });
 
     const select = page.locator('[data-evidence-jump]');
+    const firstProjection = await page.evaluate(() => ({
+      completed: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceCompleted,
+      bank: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().bank,
+      revealed: [...new Set([...document.querySelectorAll('.gm-source-mark[data-unit].is-revealed')].map(node => node.dataset.unit))],
+    }));
+    assert.deepEqual(firstProjection.completed, []);
+    assert.deepEqual(firstProjection.bank, { 8: [], 9: [], 10: [] });
+    assert.deepEqual(firstProjection.revealed, [inventory.first]);
+    await select.selectOption(String(inventory.ids.length - 1));
+    const finalProjection = await page.evaluate(() => ({
+      completed: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceCompleted,
+      bank: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().bank,
+      revealed: [...new Set([...document.querySelectorAll('.gm-source-mark[data-unit].is-revealed')].map(node => node.dataset.unit))],
+      page11: [...new Set([...document.querySelectorAll('.gm-source-mark[data-unit].is-revealed')].filter(node => {
+        const unit = window.EDMUND_2019_B2_SOURCE_UNITS.units.find(item => item.id === node.dataset.unit);
+        const overrides = new Map([['2019-B2-U0152',6],['2019-B2-U0275',10],['2019-B2-U0278',10],['2019-B2-U0290',10],['2019-B2-U0291',10],['2019-B2-U0292',10]]);
+        return (overrides.get(unit?.id) || unit?.page) === 11;
+      }).map(node => node.dataset.unit))],
+    }));
+    assert.deepEqual(finalProjection.completed, [], 'jumping must not fabricate completion');
+    assert.deepEqual(finalProjection.bank, { 8: [], 9: [], 10: [] }, 'jumping must not fabricate bank evidence');
+    const missingProjectedIds = inventory.ids.filter(id => !finalProjection.revealed.includes(id));
+    assert.equal(finalProjection.revealed.length, inventory.ids.length, `Step 208 must reveal exactly one annotation identity per source unit; missing ${missingProjectedIds.join(', ')}`);
+    assert.deepEqual(new Set(finalProjection.revealed), new Set(inventory.ids), 'Step 208 must project every annotation through the current cutoff');
+    assert.equal(finalProjection.page11.length, 11, 'all eleven final-page annotations must be visible at Step 208');
+    await page.screenshot({ path: path.join(qaDir, 'stage4-step-208-cumulative-annotations.png'), fullPage: true });
+    await page.locator('#page-11').screenshot({ path: path.join(qaDir, 'stage4-step-208-page-11-annotations.png') });
+    await select.selectOption('0');
+    const rewoundProjection = await page.evaluate(() => [...new Set([...document.querySelectorAll('.gm-source-mark[data-unit].is-revealed')].map(node => node.dataset.unit))]);
+    assert.deepEqual(rewoundProjection, [inventory.first], 'jumping back to Step 1 must hide later annotations without deleting progress');
     const targetKinds = {};
     for (let index = 0; index < inventory.ids.length; index += 1) {
       await select.selectOption(String(index));
