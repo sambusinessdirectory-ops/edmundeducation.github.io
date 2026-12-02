@@ -11,6 +11,30 @@ SCRIPT = Path(__file__).with_name("pages-artifact-inventory.py")
 
 
 class ArtifactInventoryTests(unittest.TestCase):
+    def test_removes_paper3_audit_evidence_but_keeps_stage4_runtime(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            runtime = root / "paper3" / "2023-b2" / "curation" / "source-units.js"
+            runtime.parent.mkdir(parents=True)
+            runtime.write_text("learner runtime", encoding="utf-8")
+            audit_inputs = [
+                root / "docs" / "paper3" / "2020-b2-stage4-screenshots" / "step.png",
+                root / "docs" / "paper3" / "2023-b2-stage4-screenshots" / "step.png",
+                root / "docs" / "paper3" / "PAPER3_COMPLIANCE_REPORT.md",
+                root / "docs" / "paper3" / "2023_B2_STAGE4_SOURCE_MAPPING.md",
+                root / "docs" / "paper3" / "2023_B2_STAGE4_IMPLEMENTATION_AND_QA.md",
+                root / "tools" / "paper3" / "paper3-compliance.json",
+                root / "paper3" / "2023-b2" / "stage4-evidence-ledger.json",
+            ]
+            for item in audit_inputs:
+                item.parent.mkdir(parents=True, exist_ok=True)
+                item.write_text("audit evidence", encoding="utf-8")
+
+            subprocess.run([sys.executable, str(SCRIPT), str(root)], check=True, capture_output=True, text=True)
+
+            self.assertTrue(runtime.exists())
+            self.assertTrue(all(not item.exists() for item in audit_inputs))
+
     def test_removes_generated_editorial_ledgers(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
