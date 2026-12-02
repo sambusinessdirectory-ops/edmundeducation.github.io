@@ -30,21 +30,14 @@ for editorial_input in (
     args.site / "content" / "idiom-super-curation-item-review-ledger-001-108.csv",
 ):
     editorial_input.unlink(missing_ok=True)
-# Browser screenshots are retained in the repository as Paper 3 QA evidence,
-# but they are not student-facing runtime assets. Keep them out of the Pages
-# artifact so audit evidence cannot consume the public-site upload budget.
-for screenshot_evidence in (
-    "2020-b2-stage4-screenshots",
-    "2023-b2-stage4-screenshots",
-):
-    shutil.rmtree(args.site / "docs" / "paper3" / screenshot_evidence, ignore_errors=True)
-# Stage 4 source mappings, QA notes and evidence ledgers are repository audit
-# records rather than learner-facing files. Preserve them in Git while keeping
-# every Pages builder focused on the runtime assets students actually use.
+# Paper 3 documentation contains only repository audit records and QA
+# screenshots; the student runtime is wholly under paper3/. Preserve the full
+# evidence tree in Git while excluding it from every public Pages artifact.
+shutil.rmtree(args.site / "docs" / "paper3", ignore_errors=True)
+# Machine-readable compliance and evidence ledgers are also build inputs rather
+# than learner-facing assets. Keep every Pages builder focused on the runtime
+# files students actually use.
 for paper3_audit in (
-    args.site / "docs" / "paper3" / "PAPER3_COMPLIANCE_REPORT.md",
-    args.site / "docs" / "paper3" / "2023_B2_STAGE4_SOURCE_MAPPING.md",
-    args.site / "docs" / "paper3" / "2023_B2_STAGE4_IMPLEMENTATION_AND_QA.md",
     args.site / "tools" / "paper3" / "paper3-compliance.json",
     args.site / "paper3" / "2023-b2" / "stage4-evidence-ledger.json",
 ):

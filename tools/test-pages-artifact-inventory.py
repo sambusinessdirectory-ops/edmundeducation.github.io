@@ -23,6 +23,7 @@ class ArtifactInventoryTests(unittest.TestCase):
                 root / "docs" / "paper3" / "PAPER3_COMPLIANCE_REPORT.md",
                 root / "docs" / "paper3" / "2023_B2_STAGE4_SOURCE_MAPPING.md",
                 root / "docs" / "paper3" / "2023_B2_STAGE4_IMPLEMENTATION_AND_QA.md",
+                root / "docs" / "paper3" / "2016_B2_STAGE5_IMPLEMENTATION_REPORT.md",
                 root / "tools" / "paper3" / "paper3-compliance.json",
                 root / "paper3" / "2023-b2" / "stage4-evidence-ledger.json",
             ]
