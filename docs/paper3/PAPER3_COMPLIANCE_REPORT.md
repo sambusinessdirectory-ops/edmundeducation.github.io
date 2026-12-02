@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2022-b2-stage23-followup-20261203-v1`
+Compliance revision: `paper3-2022-stage23-and-2023-stage4-continuous-20261203-v1`
 
 ## 2021 B2 complete production release
 
@@ -85,17 +85,22 @@ The route is derived from the pre-Stage-4 knowledge snapshot rather than final c
 
 The independent oracle is `tools/paper3/2025-b2-stage4-approved-route.json`; the human derivation is `docs/paper3/2025_B2_STAGE4_ROUTE_DERIVATION.md`; and `tools/paper3/check-2025-b2-stage4-order.mjs` executes the unmodified production assets in jsdom. It rejects an early-C route, a forward detour, a final-state classification jump and a Podcast review placed after only the Boss-named source. It verifies 224 displayed steps, exact source-run order, both Podcast fields and content-point ledgers, heard-only projection, revision triggers, detour direction/return, final audit placement and all 235 schema-4 cursor migrations. Syntax, route oracle, whitespace and governance checks pass locally. No public deployment or live-SHA claim is made.
 
-## 2019 B2 Stage 3 decision
+## 2019 B2 Stage 3 multiline notes and Stage 4 complete analysis
 
-The 2019 B2 Stage 3 listening controller now follows the established 2025 bidirectional media-time projection. An intentional forward seek marks every crossed cue as heard, completes crossed guided stops and writes each reached generated answer into the authentic note field. A backward seek removes only downstream generated lines and downstream cue/completion state; learner-authored text remains intact. Repeating the same seek is idempotent and never duplicates a generated line. Every semicolon-separated generated content point begins on its own line in the authentic field, green evidence display and mirrored preview; persisted one-line generated blocks migrate in place without changing learner-authored text. All 107 transcript cues expose a separate aligned Traditional Chinese comparison, while rejection ink remains confined to the rejected English copy.
+The 2019 B2 Stage 3 listening controller follows the established 2025 bidirectional media-time projection. An intentional forward seek marks every crossed cue as heard, completes crossed guided stops and writes each reached generated answer into the authentic note field. A backward seek removes only downstream generated lines and downstream cue/completion state; learner-authored text remains intact. Repeating the same seek is idempotent and never duplicates a generated line. Every semicolon-separated generated content point begins on its own line in the authentic field, green evidence display and mirrored preview; persisted one-line generated blocks migrate in place without changing learner-authored text. The obsolete `已寫入（重播不重複）` button label is not rendered after completion. All 107 transcript cues expose a separate aligned Traditional Chinese comparison, while rejection ink remains confined to the rejected English copy.
 
-The Chromium regression starts from blank storage, verifies all 107 English/Chinese transcript pairs, seeks across cues 9–28, confirms the exact multiline generated poster note, rewinds to cue 9, verifies generated-state removal with learner text preserved, seeks through cue 101 to verify multiline film-budget content in both the field and evidence card, reloads an old one-line saved block to prove safe migration, and seeks forward again to prove single-instance regeneration. Syntax, browser behavior, whitespace and governance checks pass locally.
+Stage 4 now starts after the Boss Letter. It contains all 208 atomic Fact File lines on physical pages 5–11 and excludes Situation, Contents, the Boss Letter and Podcast because those sources are already taught in Stages 1–3. Every unit displays all four canonical analysis fields verbatim: 208 units × 4 fields = 832 exact fields with zero omissions. The UI fails closed if an authority field is ever absent instead of inventing replacement analysis. Each step targets the smallest exact native source range; no full page or whole-paragraph textual fallback is accepted. The v8→v9 migration restores Stage 4 by stable unit ID, filters the 27 removed Boss Letter records and preserves compatible Stage 1–5 work.
+
+The Stage 3 Chromium regression starts from blank storage, verifies all 107 English/Chinese transcript pairs, seeks across cues 9–28, confirms the exact multiline generated poster note, rewinds to cue 9, verifies generated-state removal with learner text preserved, seeks through cue 101 to verify multiline film-budget content in both the field and evidence card, reloads an old one-line saved block to prove safe migration, and seeks forward again to prove single-instance regeneration. The Stage 4 authority verifier matches 208/208 units and 832/832 fields against the 6,555-line canonical Markdown. The browser suite traverses all 208 units, rejects broad source targets, verifies first/middle/mobile states, proves stable-ID migration and reports zero console, page or resource errors.
 
 | Evidence ID | File | Verified scope |
 |---|---|---|
-| `P3-2019-P3-CONTROLLER` | `paper3/2019-b2/super-curation.js` | Forward/backward media-time projection, semicolon-preserving multiline generated blocks, saved-state migration, authentic-field note ownership, learner/generated separation, 107 aligned Traditional Chinese comparisons and English-copy-only rejection ink |
-| `P3-2019-P3-STYLES` | `paper3/2019-b2/super-curation.css` | Preserved line breaks in green evidence cards and mirrored generated-note previews |
-| `P3-2019-P3-SEEK-TEST` | `tools/test-2019-b2-stage3-seek-projection.cjs` | Blank-state Chromium proof of 107 cue translations, forward cue/note projection, backward generated-state removal, learner-text preservation, multiline field/evidence rendering, legacy-save migration and idempotent regeneration |
+| `P3-2019-P4-INDEX` | `paper3/2019-b2/index.html` | Cache-busted v9 controller/styles for the complete-analysis and multiline-note release |
+| `P3-2019-P3-CONTROLLER` | `paper3/2019-b2/super-curation.js` | Forward/backward Stage 3 projection, semicolon-preserving multiline blocks, hidden completed-note button, 208-unit Stage 4 boundary, four-field verbatim analysis, exact source targeting and stable-ID v8→v9 migration |
+| `P3-2019-P3-STYLES` | `paper3/2019-b2/super-curation.css` | Preserved generated-note line breaks plus readable, responsive four-field Stage 4 fidelity treatment |
+| `P3-2019-P3-SEEK-TEST` | `tools/test-2019-b2-stage3-seek-projection.cjs` | Blank-state Chromium proof of 107 cue translations, forward/rewind projection, multiline rendering, label removal, legacy-save migration and idempotent regeneration |
+| `P3-2019-P4-AUTHORITY-TEST` | `tools/paper3/verify-2019-b2-stage4-analysis-fidelity.mjs` | Literal 208-unit and 832-field equality against the canonical 2019 analysis Markdown |
+| `P3-2019-P4-BROWSER-TEST` | `tools/test-2019-b2-stage4-complete-analysis.cjs` | Exhaustive 208-unit payload/target audit, first/middle/mobile rendering, v8→v9 migration and zero browser errors |
 
 ## 2020 B2 historical decision
 
@@ -825,6 +830,19 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2023-STAGE4-LEDGER`: the complete generated evidence ledger retains source/page/target/translation/type/status/prompts/order and authority digest for every unit.
 - `P3-2023-STAGE4-CROSS-BROWSER-GATE`: the deployment browser gate now requires the 428-unit authority, all text/visual targets through real Next routing, the final Stage 4 stop, locked Stage 5, and the unchanged cross-browser Stage 1–3 Podcast contracts.
 - Verification: `test-2023-b2-stage4-ledger.py`, JavaScript syntax, Python compilation, `git diff --check`, and the pre-existing 49/49 verbatim/provenance audit pass. Safari 18.5 then passes fresh direct entry, keyboard navigation, first/middle/final reload, 428 units forward and reverse, page-6→page-8→page-6 detour/return, spotlight/translation restoration, the final Stage 5 gate, zero captured browser errors, and 15 wide-desktop screenshots. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`.
+
+
+## 2023 B2 — continuous six-page Stage 4 source surface
+
+- Release: `paper3-2023-b2-stage4-continuous-pages-v1`.
+- Defect: the 2023 Stage 4 renderer replaced the centre source with only the active Data File page. This contradicted the 2025 interactive reference, whose source pages remain in one vertically scrolling reading surface while the active unit moves into view.
+- Reference review: all 235 pages of the code-annotated 2025 Stage 4 screenshot PDF were rendered and visually inspected before implementation. The Golden Manual v8.2 description of the interactive reference as “vertically scrolling source pages” and its Stage 4 requirement to show complete source context confirm the same model.
+- `P3-2023-STAGE4-INDEX`: the rebuilt single-file deployment embeds the corrected continuous renderer.
+- `P3-2023-STAGE4-SHELL`: Stage 4 now mounts Data File pages 5, 6, 7, 8, 9 and 10 together, in printed order, and decorates each page without removing the others.
+- `P3-2023-STAGE4-CONTROLLER`: all six pages receive their current cumulative stamps and clickable source targets after every Stage 4 move.
+- `P3-2023-STAGE4-SOURCE-FOCUS`: the active exact text/visual target controls Next and Previous motion; detours focus only the destination header, then return to the original sentence. Reduced-motion users receive immediate positioning.
+- Browser evidence: Safari 18.5 verifies six present and visible pages at the first, middle and final saved positions; page 5→6 Next movement changes the scroll position visibly and settles the page-6 target inside the readable viewport; page 6→8→6 detour/return retains all pages; 428 steps pass forward and reverse; reloads preserve the correct active page; 15 screenshots were visually reviewed; no browser errors occurred.
+- Content and gate preservation: the authority remains 428 units with the same page/type/status totals, Stages 1–3 remain cumulative and Stage 5 remains locked. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`; the artifact therefore remains `UNCERTIFIED`.
 
 
 ## 2016 B2 Super Curation — cumulative Stage 1–4 annotations

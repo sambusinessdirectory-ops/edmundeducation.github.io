@@ -6,8 +6,9 @@
   const modelGuides=window.EDMUND_2019_B2_MODEL_GUIDES;
   if(!sourceData||!listeningData||!modelData||!modelGuides||!document.querySelector('#reader')||document.querySelector('#super-curation'))return;
 
-  const VERSION='2019-b2-super-curation-v8';
-  const STORAGE='edmund-paper3-2019-b2-curation-v8';
+  const VERSION='2019-b2-super-curation-v9';
+  const STORAGE='edmund-paper3-2019-b2-curation-v9';
+  const LEGACY_STORAGE_V8='edmund-paper3-2019-b2-curation-v8';
   const LEGACY_STORAGE_V7='edmund-paper3-2019-b2-curation-v7';
   const LEGACY_STORAGE_V6='edmund-paper3-2019-b2-curation-v6';
   const LEGACY_STORAGE_V5='edmund-paper3-2019-b2-curation-v5';
@@ -31,10 +32,23 @@
     ['2019-B2-U0292',10]
   ]);
   const sourcePage=unit=>EVIDENCE_PAGE_OVERRIDES.get(unit?.id)||unit?.page;
-  const evidenceUnits=units.filter(unit=>sourcePage(unit)>=4&&sourcePage(unit)<=11).sort((a,b)=>sourcePage(a)-sourcePage(b)||a.ordinal-b.ordinal);
+  // Stage 1 already owns the Situation, Contents page and Boss Letter, while
+  // Stage 3 already owns the complete Podcast. Stage 4 begins with the first
+  // post-Boss-Letter Fact File source and keeps every physical source line on
+  // pages 5-11, including the one canonical cross-reference whose stored page
+  // metadata is corrected by EVIDENCE_PAGE_OVERRIDES.
+  const legacyEvidenceUnits=units.filter(unit=>sourcePage(unit)>=4&&sourcePage(unit)<=11).sort((a,b)=>sourcePage(a)-sourcePage(b)||a.ordinal-b.ordinal);
+  const evidenceUnits=legacyEvidenceUnits.filter(unit=>sourcePage(unit)>=5);
   const evidenceIds=new Set(evidenceUnits.map(unit=>unit.id));
   const evidenceIndexById=new Map(evidenceUnits.map((unit,index)=>[unit.id,index]));
   const evidenceBankableIds=new Set(evidenceUnits.filter(unit=>BANKABLE.has(unit.decision)&&unit.tasks.some(task=>[8,9,10].includes(task))).map(unit=>unit.id));
+  const ANALYSIS_FIELDS=[
+    ['says','1 · 這句在說甚麼'],
+    ['use','2 · 這句有甚麼用'],
+    ['reason','3 · 為何是這個決定'],
+    ['treatment','4 · 答案怎樣處理']
+  ];
+  const missingStage4Analysis=evidenceUnits.flatMap(unit=>ANALYSIS_FIELDS.filter(([key])=>typeof unit.prompts?.[key]!=='string'||!unit.prompts[key].trim()).map(([key])=>`${unit.id}:${key}`));
   const normalizeEvidence=value=>String(value||'').replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim().toLocaleLowerCase();
   const EVIDENCE_ROUTES=new Map([
     ['2019-B2-U0062',{page:6,task:8,label:'委員會會議紀錄',selector:'#page-6 .meeting-minutes'}],
@@ -141,8 +155,8 @@
     const validIds=new Set(units.map(unit=>unit.id));const validCue=index=>Number.isInteger(index)&&index>=0&&index<listeningData.cueCount;
     const stage2Compatible=[VERSION,'2019-b2-super-curation-v7','2019-b2-super-curation-v6','2019-b2-super-curation-v5'].includes(saved.version);
     const stage3Compatible=[VERSION,'2019-b2-super-curation-v7','2019-b2-super-curation-v6'].includes(saved.version);
-    const stage4Compatible=[VERSION,'2019-b2-super-curation-v7'].includes(saved.version);
-    const stage5Compatible=saved.version===VERSION;
+    const stage4Compatible=[VERSION,'2019-b2-super-curation-v8','2019-b2-super-curation-v7'].includes(saved.version);
+    const stage5Compatible=[VERSION,'2019-b2-super-curation-v8'].includes(saved.version);
     const clean={...fresh,version:VERSION};
     clean.tab=['contracts','categorize','listen','evidence','writing'].includes(saved.tab)?saved.tab:'contracts';
     clean.contractIndex=Number.isInteger(saved.contractIndex)?Math.max(0,Math.min(26,saved.contractIndex)):0;
@@ -150,7 +164,8 @@
     clean.categoryCompleted=[...new Set(stage2Compatible&&Array.isArray(saved.categoryCompleted)?saved.categoryCompleted.filter(id=>categoryStepIds.has(id)):[])];
     clean.listenIndex=stage3Compatible&&Number.isInteger(saved.listenIndex)?Math.max(0,Math.min(LISTEN_STEP_COUNT-1,saved.listenIndex)):0;
     clean.listenCompleted=[...new Set(stage3Compatible&&Array.isArray(saved.listenCompleted)?saved.listenCompleted.filter(id=>typeof id==='string'&&(/^(guide|transcript)-/.test(id))):[])];
-    clean.evidenceIndex=stage4Compatible&&Number.isInteger(saved.evidenceIndex)?Math.max(0,Math.min(evidenceUnits.length-1,saved.evidenceIndex)):0;
+    const savedEvidenceId=typeof saved.unitId==='string'?saved.unitId:(Number.isInteger(saved.evidenceIndex)?legacyEvidenceUnits[saved.evidenceIndex]?.id:null);
+    clean.evidenceIndex=stage4Compatible&&evidenceIds.has(savedEvidenceId)?evidenceIndexById.get(savedEvidenceId):0;
     clean.evidenceCompleted=[...new Set(stage4Compatible&&Array.isArray(saved.evidenceCompleted)?saved.evidenceCompleted.filter(id=>evidenceIds.has(id)):[])];
     clean.unitId=evidenceUnits[clean.evidenceIndex].id;
     clean.bank={8:[],9:[],10:[]};for(const task of [8,9,10])clean.bank[task]=[...new Set(Array.isArray(saved.bank?.[task])?saved.bank[task].filter(id=>evidenceBankableIds.has(id)&&unitById.get(id)?.tasks.includes(task)):[])];
@@ -188,6 +203,7 @@
   }
   function loadEnvelope(){
     try{const stored=JSON.parse(localStorage.getItem(STORAGE)||'null');if(stored?.version===VERSION&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
+    try{const stored=JSON.parse(localStorage.getItem(LEGACY_STORAGE_V8)||'null');if(stored?.version==='2019-b2-super-curation-v8'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
     try{const stored=JSON.parse(localStorage.getItem(LEGACY_STORAGE_V7)||'null');if(stored?.version==='2019-b2-super-curation-v7'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
     try{const stored=JSON.parse(localStorage.getItem(LEGACY_STORAGE_V6)||'null');if(stored?.version==='2019-b2-super-curation-v6'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
     try{const stored=JSON.parse(localStorage.getItem(LEGACY_STORAGE_V5)||'null');if(stored?.version==='2019-b2-super-curation-v5'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
@@ -221,18 +237,30 @@
     const range=document.createRange();range.setStart(first.node,start-first.start);range.setEnd(last.node,start+phrase.length-last.start);const rect=range.getBoundingClientRect();if(!rect.width||!rect.height)return null;
     removeExactTargetOverlay();exactTargetOverlay=document.createElement('span');exactTargetOverlay.className='gm-exact-target-overlay';exactTargetOverlay.dataset.evidenceTarget=unitId;exactTargetOverlay.setAttribute('aria-hidden','true');Object.assign(exactTargetOverlay.style,{left:`${window.scrollX+rect.left}px`,top:`${window.scrollY+rect.top}px`,width:`${rect.width}px`,height:`${rect.height}px`});document.body.append(exactTargetOverlay);return exactTargetOverlay;
   }
+  function tokenRangeOverlay(root,tokens,unitId){
+    const text=root.textContent,canonical=text.replace(/[’‘]/g,"'").toLocaleLowerCase(),positions=tokens.map(token=>({token,at:canonical.indexOf(token)})).filter(item=>item.at>=0);if(positions.length<2)return null;
+    const start=Math.min(...positions.map(item=>item.at)),end=Math.max(...positions.map(item=>item.at+item.token.length));
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:node=>node.parentElement?.closest('.translation')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}),nodes=[];let node,offset=0;
+    while((node=walker.nextNode())){nodes.push({node,start:offset,end:offset+node.length});offset+=node.length;}
+    const first=nodes.find(item=>item.end>start),last=nodes.find(item=>item.end>=end);if(!first||!last)return null;
+    const range=document.createRange();range.setStart(first.node,start-first.start);range.setEnd(last.node,end-last.start);const rect=range.getBoundingClientRect();if(!rect.width||!rect.height)return null;
+    removeExactTargetOverlay();exactTargetOverlay=document.createElement('span');exactTargetOverlay.className='gm-exact-target-overlay';exactTargetOverlay.dataset.evidenceTarget=unitId;exactTargetOverlay.setAttribute('aria-hidden','true');Object.assign(exactTargetOverlay.style,{left:`${window.scrollX+rect.left}px`,top:`${window.scrollY+rect.top}px`,width:`${rect.width}px`,height:`${rect.height}px`});document.body.append(exactTargetOverlay);return exactTargetOverlay;
+  }
   function nativeTargetForUnit(unit){
     if(!unit)return null;
     const exact=$(`[data-unit="${unit.id}"]`);if(exact){removeExactTargetOverlay();return exact;}
     const page=$(`#page-${sourcePage(unit)}`);if(!page)return null;
     const authored=EVIDENCE_AUTHORED_TARGETS.get(unit.id);if(authored){const target=$(authored);if(target){removeExactTargetOverlay();return target;}}
-    const raw=String(unit.excerpt||unit.heading||'').replace(/[\[\]*]/g,'').replace(/^“|”$/g,'').trim();
-    const phrases=[raw,...raw.split(/\s*(?:\.{2,}|…)\s*/)].map(value=>value.trim()).filter(value=>value.length>=4).sort((a,b)=>b.length-a.length);
+    const original=String(unit.excerpt||unit.heading||'').replace(/^“|”$/g,'').trim();
+    const raw=original.replace(/[\[\]*]/g,'');
+    const withoutEditorialInsertions=original.replace(/\[[^\]]+\]/g,' ').replace(/\*/g,' ').replace(/\s+/g,' ').trim();
+    const semanticTails=[raw,withoutEditorialInsertions].flatMap(value=>value.includes(':')?[value.slice(value.lastIndexOf(':')+1).trim()]:[]);
+    const phrases=[raw,withoutEditorialInsertions,...semanticTails,...raw.split(/\s*(?:\.{2,}|…)\s*/),...withoutEditorialInsertions.split(/\s*(?:\.{2,}|…)\s*/)].map(value=>value.trim()).filter((value,index,list)=>value.length>=4&&list.indexOf(value)===index).sort((a,b)=>b.length-a.length);
     const canonical=value=>value.replace(/[’‘]/g,"'").replace(/[│|]/g,'|').toLocaleLowerCase();
     const candidates=$$('p,h1,h2,h3,h4,li,dt,dd,td,th,blockquote,figcaption,img,svg text,[aria-label]',page).filter(node=>!node.matches('[lang="zh-Hant"]')&&!node.closest('.translation,.native-label,.reference-scan')&&!node.querySelector('p,h1,h2,h3,h4,li,dt,dd,td,th,blockquote'));
     for(const candidatePhrase of phrases){const variants=[candidatePhrase,candidatePhrase.replace(/[.!?,;:]+$/,'').trim()].filter((value,index,list)=>value.length>=4&&list.indexOf(value)===index);for(const phrase of variants){const match=candidates.filter(node=>canonical(node.textContent).includes(canonical(phrase))).sort((a,b)=>a.textContent.length-b.textContent.length)[0];if(match){const overlay=exactRangeOverlay(match,phrase,unit.id);if(overlay)return overlay;}}}
     const literal=String(unit.excerpt||unit.heading||'').replace(/\[[^\]]+\]/g,' ').replace(/visual element:/ig,' ').replace(/[“”‘’*]/g,' '),tokens=[...new Set((literal.toLocaleLowerCase().match(/[a-z0-9]+/g)||[]).filter(token=>token.length>=3&&!['the','and','for','with','from','that','this'].includes(token)))];
-    if(tokens.length){const scored=candidates.map(node=>{const text=canonical(node.getAttribute?.('alt')||node.getAttribute?.('aria-label')||node.textContent||''),hits=tokens.filter(token=>text.includes(token)).length;return {node,hits,ratio:hits/tokens.length,length:text.length};}).filter(item=>item.hits>=Math.min(2,tokens.length)&&item.ratio>=.4).sort((a,b)=>b.ratio-a.ratio||b.hits-a.hits||a.length-b.length);if(scored[0]){removeExactTargetOverlay();return scored[0].node;}}
+    if(tokens.length){const scored=candidates.map(node=>{const text=canonical(node.getAttribute?.('alt')||node.getAttribute?.('aria-label')||node.textContent||''),hits=tokens.filter(token=>text.includes(token)).length;return {node,hits,ratio:hits/tokens.length,length:text.length};}).filter(item=>item.hits>=Math.min(2,tokens.length)&&item.ratio>=.4).sort((a,b)=>b.ratio-a.ratio||b.hits-a.hits||a.length-b.length);if(scored[0]){const overlay=tokenRangeOverlay(scored[0].node,tokens,unit.id);if(overlay)return overlay;removeExactTargetOverlay();return scored[0].node;}}
     removeExactTargetOverlay();
     return $('.native-document',page)||page;
   }
@@ -552,7 +580,7 @@
   }
 
   function explorerLayout(panel,mode){
-    panel.innerHTML=`<div class="gm-evidence-progress"><strong class="gm-unit-index"></strong><span><i></i></span><small class="gm-reviewed-count"></small></div><label class="gm-evidence-jump">跳至 Stage 4 步驟<select data-evidence-jump aria-label="跳至 Stage 4 步驟"></select></label><div class="gm-evidence-task-jump" aria-label="跳至任務的第一個 Data File 單位">${[8,9,10].map(task=>`<button type="button" class="task${task}" data-evidence-task="${task}">Task ${task}</button>`).join('')}</div><div class="gm-evidence-legend" aria-label="資料標記顏色"><span class="task8">A · Task 8</span><span class="task9">B · Task 9</span><span class="task10">C · Task 10</span><span class="hint">Type 4/5</span><span class="reject">Type 6</span></div><p class="gm-evidence-instruction">按 Data File 原頁順序閱讀；只有答案決定容許使用的內容，才會在按「下一步」後自動進入右側證據庫。</p><article class="gm-card gm-unit" tabindex="-1"></article>`;
+    panel.innerHTML=`<div class="gm-evidence-progress"><strong class="gm-unit-index"></strong><span><i></i></span><small class="gm-reviewed-count"></small></div><label class="gm-evidence-jump">跳至 Stage 4 步驟<select data-evidence-jump aria-label="跳至 Stage 4 步驟"></select></label><div class="gm-evidence-task-jump" aria-label="跳至任務的第一個 Data File 單位">${[8,9,10].map(task=>`<button type="button" class="task${task}" data-evidence-task="${task}">Task ${task}</button>`).join('')}</div><div class="gm-evidence-legend" aria-label="資料標記顏色"><span class="task8">A · Task 8</span><span class="task9">B · Task 9</span><span class="task10">C · Task 10</span><span class="hint">Type 4/5</span><span class="reject">Type 6</span></div><p class="gm-evidence-instruction">Stage 4 只逐行處理 Boss Letter 之後的 Fact File（原卷第 5–11 頁）；Situation、Contents、Boss Letter 及 Podcast 已在 Stage 1–3 完成，不在此重複。每一步只顯示一個原稿 fact line，完整保留四項分析；只有答案決定容許使用的內容，才會在按「下一步」後自動進入右側證據庫。</p><article class="gm-card gm-unit" tabindex="-1"></article>`;
     panel.dataset.mode=mode;
     renderExplorer(panel);
   }
@@ -582,7 +610,8 @@
     const jump=$('[data-evidence-jump]',panel);jump.innerHTML=list.map((item,itemIndex)=>`<option value="${itemIndex}" data-unit-id="${item.id}" ${itemIndex===index?'selected':''}>${itemIndex+1}. P${String(sourcePage(item)).padStart(2,'0')} · ${escape(item.excerpt.slice(0,58))}${item.excerpt.length>58?'…':''}</option>`).join('');
     if(routeGhostUnit&&routeGhostUnit!==unit.id)routeGhostUnit=null;
     const cue=unit.audioCue?`<button class="gm-pill" data-seek-unit="${unit.audioCue.index}">🎧 ${formatTime(unit.audioCue.start)} · cue ${unit.audioCue.index+1}</button>`:'';
-    const decisionUi=`<div class="gm-decision"><strong>${escape(unit.decision)}</strong><span>${escape(unit.type)}</span></div><div class="gm-prompt-list"><div class="gm-prompt"><h4>1 · 這句在說甚麼</h4><p>${escape(unit.prompts.says||'以原句和上下文辨認資料功能。')}</p></div><div class="gm-prompt"><h4>2 · 這句有甚麼用</h4><p>${escape(unit.prompts.use||'用來判斷來源路線、任務界線或答案內容。')}</p></div><div class="gm-prompt"><h4>3 · 為何是這個決定</h4><p>${escape(unit.prompts.reason||'依任務要求及其他來源核對後作此決定。')}</p></div><div class="gm-prompt"><h4>4 · 答案怎樣處理</h4><p>${escape(unit.prompts.treatment||unit.decision)}</p></div></div>`;
+    const analysisRows=ANALYSIS_FIELDS.map(([key,label])=>{const value=unit.prompts?.[key];return `<div class="gm-prompt" data-analysis-field="${key}"><h4>${label}</h4><p>${escape(typeof value==='string'&&value.trim()?value:'原稿此欄缺失；系統沒有自行補寫。')}</p></div>`;}).join('');
+    const decisionUi=`<div class="gm-decision"><strong>${escape(unit.decision)}</strong><span>${escape(unit.type)}</span></div><div class="gm-analysis-fidelity"><strong>完整原稿分析 · ${ANALYSIS_FIELDS.length}/4</strong><span>Fact-line analysis line ${unit.analysisLine}</span></div><div class="gm-prompt-list">${analysisRows}</div>`;
     const excerpt=unit.decision==='不寫入答案'?`<span class="gm-rejected-exact">${escape(unit.excerpt)}</span>`:escape(unit.excerpt),result=tasks.length?`按「下一步」會自動收入 ${tasks.map(task=>`Task ${task}`).join(' + ')} 證據庫。`:`${escape(unit.decision)}：這項只保留閱讀／判斷功能，不會進入證據庫。`;
     const unitNode=$('.gm-unit',panel);unitNode.classList.remove('is-entering','has-stamp');unitNode.innerHTML=`<p class="gm-evidence-source">Data File 第 ${page} 頁 · ${escape(unit.part)} · ${escape(unit.section)}</p><div class="gm-unit-meta"><span class="gm-pill">${unit.id}</span><span class="gm-pill">Type ${unit.typeNumber}</span>${taskPills(unit)}${cue}</div><h3>${escape(unit.heading)}</h3><blockquote class="gm-excerpt">${excerpt}</blockquote>${unit.translation?`<p class="gm-translation" lang="zh-Hant">${escape(unit.translation)}</p>`:''}${decisionUi}<p class="gm-evidence-result ${tasks.length?'is-bankable':'is-reference'}">${result}</p>${routeHtml(unit)}`;
     unitNode.classList.add('is-entering');
@@ -680,7 +709,7 @@
   function updateAudioState(audio){
     const active=activeCueIndex(audio.currentTime);const cue=listeningData.cues[active];
     const now=$('.gm-now p');if(now)now.textContent=cue?`${formatTime(cue.start)} · ${cue.speaker}: ${cue.text}`:'錄音尚未開始。';
-    for(const note of noteDefinitions){const card=$(`[data-note-card="${note.id}"]`);const heard=state.heardCues.includes(note.cue),generated=Boolean(state.generatedNotes[note.id]);card.classList.toggle('is-heard',heard);card.classList.toggle('is-revealed',heard&&state.noteRevealed.includes(note.id));const reveal=$(`[data-reveal-note="${note.id}"]`);reveal.disabled=!heard||noteTyping?.id===note.id;reveal.textContent=generated?'已寫入（重播不重複）':noteTyping?.id===note.id?'正在寫入…':'寫入建議筆記';}
+    for(const note of noteDefinitions){const card=$(`[data-note-card="${note.id}"]`);const heard=state.heardCues.includes(note.cue),generated=Boolean(state.generatedNotes[note.id]);card.classList.toggle('is-heard',heard);card.classList.toggle('is-revealed',heard&&state.noteRevealed.includes(note.id));const reveal=$(`[data-reveal-note="${note.id}"]`);reveal.hidden=generated;reveal.disabled=!heard||noteTyping?.id===note.id;reveal.textContent=noteTyping?.id===note.id?'正在寫入…':'寫入建議筆記';}
     const play=$('[data-audio-play]');if(play){play.textContent=audio.paused?'▶':'❚❚';play.setAttribute('aria-label',audio.paused?'播放目前 cue':'暫停錄音');}
     const seek=$('[data-audio-seek]');if(seek){seek.max=String(Number.isFinite(audio.duration)?audio.duration:listeningData.lastEnd);seek.value=String(Math.min(audio.currentTime,Number(seek.max)));}
     const time=$('.gm-player-time');if(time)time.textContent=`${formatTime(audio.currentTime)} / ${formatTime(audio.duration||listeningData.lastEnd)}`;
@@ -879,5 +908,5 @@
   renderAll();
   const nativeMarks=markNativePhrases();
   syncNativeSource({scroll:true});renderEvidenceRail();
-  window.EDMUND_2019_B2_CURATION_DIAGNOSTICS=Object.freeze({version:VERSION,contractStepCount:contractSteps.length,contractBossCount:contractBossSteps.length,contractRouteCount:contractSteps.filter(step=>step.kind==='route').length,categoryStepCount:categorySteps.length,categoryPageCount:categorySteps.filter(step=>step.kind==='page').length,categoryNoteCount:categorySteps.filter(step=>step.kind==='note').length,listeningStepCount:listeningSteps.length,listeningGuideCount:listeningGuideSteps.length,listeningTranscriptCount:listeningTranscriptSteps.length,evidenceStepCount:evidenceUnits.length,evidenceIds:evidenceUnits.map(unit=>unit.id),evidenceFirstId:evidenceUnits[0].id,evidenceLastId:evidenceUnits.at(-1).id,evidencePageCounts:Object.fromEntries([...new Set(evidenceUnits.map(sourcePage))].map(page=>[page,evidenceUnits.filter(unit=>sourcePage(unit)===page).length])),evidenceBankableCounts:Object.fromEntries([8,9,10].map(task=>[task,evidenceUnits.filter(unit=>bankTasks(unit).includes(task)).length])),writingStepCount:writingSteps.length,writingPrepCount:writingSteps.filter(step=>step.kind==='prep').length,writingTeachingCount:writingSteps.filter(step=>step.kind==='model').length,writingSourceCount:writingSteps.filter(step=>step.kind==='source').length,writingReturnCount:writingSteps.filter(step=>step.kind==='return').length,writingTaskCounts:Object.fromEntries([8,9,10].map(task=>[task,writingSteps.filter(step=>step.task===task).length])),writingTeachingCounts:Object.fromEntries([8,9,10].map(task=>[task,writingTeachingUnits[task].length])),writingSteps:writingSteps.map(step=>({id:step.id,index:step.index,task:step.task,kind:step.kind,sourceId:step.sourceId||null,teachingId:step.teachingId||null})),unitCount:units.length,decisionCount:DECISIONS.length,cueCount:listeningData.cueCount,audioOwnerCount:$$('#gm-audio').length,nativeMarks,nativeTaskParagraphs:$$('.gm-source-paragraph,.gm-contract-paragraph').length,saveSlotCount:5,missingModelSources,getState:()=>JSON.parse(JSON.stringify(state)),getEnvelope:()=>JSON.parse(JSON.stringify({version:VERSION,activeSlot,slots}))});
+  window.EDMUND_2019_B2_CURATION_DIAGNOSTICS=Object.freeze({version:VERSION,contractStepCount:contractSteps.length,contractBossCount:contractBossSteps.length,contractRouteCount:contractSteps.filter(step=>step.kind==='route').length,categoryStepCount:categorySteps.length,categoryPageCount:categorySteps.filter(step=>step.kind==='page').length,categoryNoteCount:categorySteps.filter(step=>step.kind==='note').length,listeningStepCount:listeningSteps.length,listeningGuideCount:listeningGuideSteps.length,listeningTranscriptCount:listeningTranscriptSteps.length,evidenceStepCount:evidenceUnits.length,evidenceIds:evidenceUnits.map(unit=>unit.id),evidenceFirstId:evidenceUnits[0].id,evidenceLastId:evidenceUnits.at(-1).id,evidencePageCounts:Object.fromEntries([...new Set(evidenceUnits.map(sourcePage))].map(page=>[page,evidenceUnits.filter(unit=>sourcePage(unit)===page).length])),evidenceBankableCounts:Object.fromEntries([8,9,10].map(task=>[task,evidenceUnits.filter(unit=>bankTasks(unit).includes(task)).length])),missingStage4Analysis,writingStepCount:writingSteps.length,writingPrepCount:writingSteps.filter(step=>step.kind==='prep').length,writingTeachingCount:writingSteps.filter(step=>step.kind==='model').length,writingSourceCount:writingSteps.filter(step=>step.kind==='source').length,writingReturnCount:writingSteps.filter(step=>step.kind==='return').length,writingTaskCounts:Object.fromEntries([8,9,10].map(task=>[task,writingSteps.filter(step=>step.task===task).length])),writingTeachingCounts:Object.fromEntries([8,9,10].map(task=>[task,writingTeachingUnits[task].length])),writingSteps:writingSteps.map(step=>({id:step.id,index:step.index,task:step.task,kind:step.kind,sourceId:step.sourceId||null,teachingId:step.teachingId||null})),unitCount:units.length,decisionCount:DECISIONS.length,cueCount:listeningData.cueCount,audioOwnerCount:$$('#gm-audio').length,nativeMarks,nativeTaskParagraphs:$$('.gm-source-paragraph,.gm-contract-paragraph').length,saveSlotCount:5,missingModelSources,getState:()=>JSON.parse(JSON.stringify(state)),getEnvelope:()=>JSON.parse(JSON.stringify({version:VERSION,activeSlot,slots}))});
 })();

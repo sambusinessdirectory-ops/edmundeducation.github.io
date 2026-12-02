@@ -11,14 +11,14 @@
 |---|---:|---|
 | R01 source inventory | PASS | 19 full scans, four embedded visuals, authentic audio/provenance, 107 cues, canonical analysis/models and generated manifests |
 | R02 atomic units | PASS | 420 sequential stable IDs; one source unit/decision/route per learner step |
-| R03 statuses/prompts | PASS | Seven-status distribution validated; all four learner prompts populated on every unit |
+| R03 statuses/prompts | PASS | Seven-status distribution validated; all four canonical prompts preserved verbatim on every one of the 208 Stage 4 units |
 | R04 task routes | PASS | Task 8/9/10 contracts plus deterministic native-source routes and exact return |
 | R05 single audio owner | PASS | One authoritative media element; URL, bytes, ETag and cue extent agree |
 | R06 cue transaction | PASS | Endpoint pause, cue gate, forward-seek protection, replay and rewind reconstruction |
 | R07 note pipeline | PASS | Six authentic page-3 textareas; cue-boundary typing; no synthetic worksheet |
 | R08 marks/bank | PASS | Persistent semantic marks, permitted-status gate, task isolation and stable-ID return links |
 | R09 choreography | PASS | Five chapters, exact route/return, spotlight preference and bounded focus/scroll behaviour |
-| R10 persistence/reset | PASS | Five independent v8 slots, conservative v1–v7 migration, scoped reset and validated import/export |
+| R10 persistence/reset | PASS | Five independent v9 slots, conservative v1–v8 migration, stable-ID Stage 4 cursor migration, scoped reset and validated import/export |
 | R11 writing/models | PASS | 12 draft-first states; 47 progressive title/heading/sentence teaching units; 111 exact source visits and 111 explicit returns; A→M and M→A congruence clean |
 | R12 accessibility/responsive | PASS (machine) | Keyboard/state labels, 1440/1100/768/390, 200% scale, print and reduced motion |
 | R13 motion contract | PASS (machine) | M01–M22 implemented; M-Q01–M-Q34 represented and machine-clean |
@@ -33,7 +33,7 @@ The source coverage ledger records every original paper/media class and the cano
 
 - Static suite: 61/61 PASS.
 - Matched-state browser suite: 76/76 PASS in Chromium and Firefox.
-- Focused suites: Stage 1 10/10, Stage 2 15/15, Stage 3 19/19, Stage 4 16/16, Stage 5 13/13.
+- Focused suites: Stage 1 10/10, Stage 2 15/15, Stage 3 seek/multiline PASS, Stage 4 208-unit/832-field exhaustive PASS, Stage 5 13/13.
 - Stage 5 full completion: 281/281 states, comprising 12 preparation states, 47 teaching units, 111 exact source visits and 111 explicit returns.
 - Normal/reduced-motion proof: route, note transaction, model evidence consumption and reduced-equivalence WebM/frame bundles captured.
 - Console/page errors: none in tested states.

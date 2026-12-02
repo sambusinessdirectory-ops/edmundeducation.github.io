@@ -609,7 +609,7 @@
     return [...tasks].sort();
   }
   function decorateSource(page) {
-    const article = native.querySelector('.paper-page'); if (!article) return;
+    const article = native.querySelector('#page-'+page) || native.querySelector('.paper-page'); if (!article) return;
     const marks = [...article.querySelectorAll('mark')];
     for (const mark of marks) {
       const candidate = rows[Number(mark.dataset.stepIndex)];
@@ -659,7 +659,11 @@
     };
   }
   const oldNative = nativePage;
-  nativePage = function(page,row) {oldNative(page,row);decorateSource(page);};
+  nativePage = function(page,row) {
+    oldNative(page,row);
+    if(row.stage===3)for(let sourcePage=5;sourcePage<=10;sourcePage++)decorateSource(sourcePage);
+    else decorateSource(page);
+  };
   const oldUpdateNative = update23;
   let lastDecorated = '';
   update23 = function(force=false) {
@@ -668,8 +672,13 @@
       const tasks=currentTasks(rows[i].leaf);
       [...shell.querySelectorAll('.curation-category-choices input')].forEach((box,index)=>{box.checked=tasks.includes('ABC'[index]);});
     }
-    const signature = `${i}:${rows[i].leaf || 4}:${lastNative}`;
-    if (opened && !nativeHost.hidden && (force || signature !== lastDecorated)) {decorateSource(Number(native.querySelector('.paper-page')?.id.split('-')[1]) || rows[i].leaf || 4);lastDecorated = signature;}
+    const activePage=Number(native.querySelector('[data-curation-active-page]')?.id.split('-')[1]) || rows[i].leaf || 4;
+    const signature = `${i}:${activePage}:${lastNative}`;
+    if (opened && !nativeHost.hidden && (force || signature !== lastDecorated)) {
+      if(rows[i].stage===3)for(let sourcePage=5;sourcePage<=10;sourcePage++)decorateSource(sourcePage);
+      else decorateSource(activePage);
+      lastDecorated = signature;
+    }
   };
   // Reapply category stamps immediately when a learner changes a provisional task.
   shell.addEventListener('change',event => {if (event.target.closest('.curation-category-choices')) {decorateSource(rows[i].leaf || 4);lastDecorated = '';queueSave();}});

@@ -81,7 +81,7 @@ This is the controlling requirement register for adapting the 2025 B2 Super Cura
 - Task colours, status badges, source marks, exclusions and update/correction marks encode meaning and remain visible in matched interaction states.
 - Evidence may enter a task bank only after its decision permits use; rejected/overridden/metadata evidence cannot silently enter.
 - Bank entries retain source-unit IDs and return links.
-- Stage 4 follows one fixed 235-step source sequence for the 2019 Data File. Permitted decisions transfer automatically on Next; there is no learner-facing manual add/remove control.
+- Stage 4 follows one fixed 208-step sequence for the 2019 Fact File after the Boss Letter. Every atomic line retains all four canonical analysis fields. Permitted decisions transfer automatically on Next; there is no learner-facing manual add/remove control.
 - Duplicate prevention is semantic as well as ID-based: the same normalized quotation cannot enter the same task bank twice.
 - Rewinding projects marks and bank visibility back to the selected source point without falsifying or deleting the learner's completed-state history.
 
@@ -91,7 +91,7 @@ This is the controlling requirement register for adapting the 2025 B2 Super Cura
 - Next/previous, jump-to-source, cross-source detours and returns are deterministic.
 - Spotlight, dimming, scrolling and focus never hide the target, steal input focus, or strand keyboard/mobile users.
 - Stage 3 uses seven guided answer-stop states, then a complete 107-cue transcript sequence. Jumping may change the current view but must not mark skipped steps heard/reviewed or allow final completion to bypass missing steps.
-- Stage 4 uses the same non-falsifying jump rule across 235 source decisions. Task quick-jumps and the step selector change the current view only; completion requires every step, and the final gate returns to the earliest missing source unit.
+- Stage 4 uses the same non-falsifying jump rule across 208 source decisions. Task quick-jumps and the step selector change the current view only; completion requires every step, and the final gate returns to the earliest missing source unit.
 - Stage 5 preserves independent plan/draft work before benchmark inspection, then reveals one title, heading or sentence at a time. Every factual source reference becomes an explicit original-source visit followed by an explicit return; per-task positions remain isolated and rewinding removes only later uses in that task.
 
 ### R10 — Persistence and reset
@@ -99,8 +99,9 @@ This is the controlling requirement register for adapting the 2025 B2 Super Cura
 - Progress, active step, notes, evidence bank and drafts persist under a versioned key.
 - Reset is scoped, explicit and deterministic. Version migration must not reinterpret old indexes as new stable IDs.
 - The v5→v6 migration retains authentic notes, heard cues, Stage 2 state, evidence and drafts, but resets the incompatible old Stage 3 index/completion and routes later-stage sessions back to the rebuilt Stage 3.
-- The v6→v7 migration retains compatible Stage 1–3 progress, valid bank evidence, notes and drafts, but resets the incompatible old Stage 4 filter/index/review state and routes later-stage sessions to the rebuilt 235-step Stage 4.
+- The v6→v7 migration retains compatible Stage 1–3 progress, valid bank evidence, notes and drafts, but resets the incompatible old Stage 4 filter/index/review state.
 - The v7→v8 migration retains compatible Stage 1–4 progress, bank evidence, notes, plans and drafts, but resets the incompatible old Stage 5 unlock/use state and its completion flag.
+- The v8→v9 migration maps Stage 4 position by stable unit ID, removes only Boss Letter units from Stage 4 completion/bank projection and preserves compatible Stage 1–5 work.
 
 ### R11 — Writing and model answers
 

@@ -19,10 +19,10 @@
     if (!opened || diag.open) return [];
     switch (rows[i].stage) {
       case 0:
-        if(routePhase()==='visit')return [...native.querySelectorAll('.paper-page > header')];
+        if(routePhase()==='visit')return [...native.querySelectorAll('[data-curation-route-target]')];
         return [...native.querySelectorAll('.curation-boss-sentence.target,mark.target')];
       case 1: case 3:
-        if(routePhase()==='visit')return [...native.querySelectorAll('.paper-page > header')];
+        if(routePhase()==='visit')return [...native.querySelectorAll('[data-curation-route-target]')];
         return [...native.querySelectorAll('mark.target,.curation-visual-target.target')];
       case 2: return [...document.querySelectorAll('#turns .curation-transcript-sentence.curation-target')];
       case 4: return [...surface.querySelectorAll('.curation-essay-unit.is-current')];
