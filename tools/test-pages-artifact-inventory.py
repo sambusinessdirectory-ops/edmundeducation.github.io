@@ -18,7 +18,9 @@ class ArtifactInventoryTests(unittest.TestCase):
             runtime.parent.mkdir(parents=True)
             runtime.write_text("learner runtime", encoding="utf-8")
             audit_inputs = [
+                root / "docs" / "paper3" / "screenshots" / "2012-b2-part5" / "step.png",
                 root / "docs" / "paper3" / "2020-b2-stage4-screenshots" / "step.png",
+                root / "docs" / "paper3" / "2020-b2-stage5-screenshots" / "step.png",
                 root / "docs" / "paper3" / "2023-b2-stage4-screenshots" / "step.png",
                 root / "docs" / "paper3" / "PAPER3_COMPLIANCE_REPORT.md",
                 root / "docs" / "paper3" / "2023_B2_STAGE4_SOURCE_MAPPING.md",

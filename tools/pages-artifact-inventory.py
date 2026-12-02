@@ -34,7 +34,9 @@ for editorial_input in (
 # but they are not student-facing runtime assets. Keep them out of the Pages
 # artifact so audit evidence cannot consume the public-site upload budget.
 for screenshot_evidence in (
+    "screenshots",
     "2020-b2-stage4-screenshots",
+    "2020-b2-stage5-screenshots",
     "2023-b2-stage4-screenshots",
 ):
     shutil.rmtree(args.site / "docs" / "paper3" / screenshot_evidence, ignore_errors=True)
