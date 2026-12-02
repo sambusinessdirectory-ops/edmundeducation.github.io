@@ -1,6 +1,6 @@
 # 2022 B2 Golden Manual Compliance Index — V4 Candidate
 
-Status: `IMPLEMENTED AND LOCALLY TESTED · UNCERTIFIED · NOT PUBLISHED`
+Status: `IMPLEMENTED AND LOCALLY TESTED · UNCERTIFIED · PUBLICATION PENDING`
 
 The earlier V2/V3 all-PASS and “verified live” conclusions are withdrawn. They did not establish full semantic or source-level parity. This index reports only evidence observed for the V4 repair candidate.
 
@@ -30,8 +30,12 @@ The earlier V2/V3 all-PASS and “verified live” conclusions are withdrawn. Th
 | Task quick jumps | PASS | A/B/C owner is present in Data and Writing stages |
 | Route visit/return | PASS | Normalized SVG path, visit/return direction, faded history and exact return journey tested |
 | Podcast hierarchy | PASS | Five authentic section containers and 97 synchronized official transcript units |
-| Cue state machine | PASS | Real recording test completed 8/8 intervals; each boundary stopped within asserted tolerance and wrote its authentic field |
-| Seek/rewind integrity | PASS | Forward seek does not invent heard state; backward seek removes future generated projection without deleting independent learner text |
+| Cue state machine | PASS | Real recording test completed 8/8 full cue replays and 72/72 endpoint-rate stops across all nine supported speeds; each boundary stopped within tolerance and wrote only its authentic field |
+| Seek/rewind integrity | PASS | Forward seek deterministically projects every crossed cue, generated note and transcript mark; backward seek removes downstream generated projection without deleting independent learner text |
+| Stage 2 task-choice removal | PASS | Both browsers confirm the invented `這頁支援哪個任務？` Task A/B/C fieldset is absent while the eight stable categorisation steps remain |
+| Stage 3 note-sheet entry | PASS | Clicking Stage 3 aligns the authentic Data File page-3 note sheet below the fixed rail once; later transcript work does not force main-document scrolling |
+| Stage 3 completion boundary | PASS | Final completion marks 105/105, remains in Stage 3 and cannot spill automatically into Stage 4 |
+| Podcast restore preferences | PASS | Translation, cue pins and playback speed restore by slot/reload; first/middle/final Stage 3 IDs restore paused without autoplay; audio `currentTime` is intentionally not persisted |
 | Note mirrors | PASS | Five authentic fields retained; mirrors are non-destructive and `aria-hidden` |
 | Evidence bank | PASS | Next banks one transaction; Back removes future projection; current model use has a separate new-use state |
 | Revised model essays | PASS | The three supplied revised essays are used; structure/evidence layers and explicit source routes are present |
@@ -51,13 +55,14 @@ The earlier V2/V3 all-PASS and “verified live” conclusions are withdrawn. Th
 
 - `node tools/test-2022-b2-super-curation-v4.cjs` — PASS in Chromium and Firefox.
 - `node tools/test-2022-b2-vs-2025-parity.cjs` — PASS; inner semantics, 342-unit binding, transcript hierarchy, boss marks, essay layers, explicit routes and exact geometry.
-- `node tools/test-2022-b2-real-audio-boundaries.cjs` — PASS, 8/8 authentic intervals.
+- `node tools/test-2022-b2-real-audio-boundaries.cjs` — PASS, 8/8 full authentic cue replays plus 72/72 cue/rate endpoint stops, pause/resume, Previous, rapid Replay and natural media end.
+- `node tools/capture-2022-b2-stage3-followup.cjs` — PASS, nine manually inspected 1800×1100 Stage 3 screenshots.
 - `node --check paper3/2022-b2/sentence-analysis-data.js` — PASS.
 - `node --check paper3/2022-b2/super-curation-v4.js` — PASS.
 
 ## Truthful release state
 
-- Implementation: `COMPLETE FOR THE IDENTIFIED V4 REPAIR SCOPE`
+- Implementation: `COMPLETE FOR THE IDENTIFIED V4 + STAGE 2/3 FOLLOW-UP SCOPE`
 - Automated tests: `PASS LOCALLY`
 - Human reviews: `NOT RUN`
 - Live deployment: `NOT RUN`
