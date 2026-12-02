@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "paper": "2018 DSE Paper 3 B2",
+  "stage": "Part 3 - Podcast / Listening Recording",
+  "sourceRecording": {
+    "path": "/Volumes/(Pro-G) Sam's Data/Downloads SSD/DSE/2018/18 lis.mp4",
+    "sha256": "81ad6d966a5f3bdd3287d238623d8117b87bd7aef36458002ad77f74a28971b4",
+    "durationSeconds": 3096.055873,
+    "streams": ["H.264 video", "AAC audio, 44.1 kHz, stereo"],
+    "partBStartSeconds": 2233.275873,
+    "podcastCutStartSeconds": 2680.055873
+  },
+  "lessonRecording": {
+    "path": "paper3/2018-b2/part-b-podcast.m4a",
+    "sha256": "113b9f9dd1100c86e0fc2a21e8e3bf368db0c571984a2b275bceb3c3aeded4a7",
+    "durationSeconds": 389.6,
+    "format": "AAC in M4A, 44.1 kHz, stereo, 128 kbps",
+    "extraction": "Sample-accurate ffmpeg extraction from source offset 2680.055873 through 3069.655873 seconds"
+  },
+  "transcript": {
+    "sourcePath": "/Volumes/(Pro-G) Sam's Data/CodexData/user-data/Documents/ChatGPT/Astra/work/writing-completed-topics-20261106/dse-listening-2018-transcript.js",
+    "copiedPath": "paper3/2018-b2/recording-transcript-source.js",
+    "sha256": "6a449db4b5f177c7eb6d9bcd1fb010b4a2be3d1eacbc2e5457240f54c02577bb",
+    "language": "English with aligned Traditional Chinese instructional translation",
+    "podcastSourceRows": "24-126 inclusive",
+    "lessonTurnCount": 103,
+    "chineseTranscriptAvailable": true,
+    "chineseTranscriptStatus": "A Traditional Chinese teaching translation was prepared turn-by-turn from the verified English transcript for the Super Curation interface. It is not an official HKEAA translation and does not alter the auditable English source copy.",
+    "transcriptUseClassification": "Each of the 103 turns is classified as Task A, Task C, listening-only, or Type 6 strike/noise. Task B has no podcast source in the 2018 Boss Letter and therefore receives no fabricated podcast badge.",
+    "corrections": "Speaker roles and a small number of obvious ASR spellings were checked against the actual recording; the untouched copied source remains available for audit."
+  },
+  "alignment": {
+    "cueCount": 20,
+    "method": "Part B timestamp transcript aligned to the actual source recording, converted to podcast-cut-relative time, then each replay start and endpoint checked against the extracted audio at all supported speeds.",
+    "supportedPlaybackSpeeds": [0.75, 1, 1.25, 1.5],
+    "confidence": "high for all 20 cue endpoints",
+    "audioCurrentTimePersistence": false,
+    "audioCurrentTimeRationale": "Reload restores the stable Stage 3 step and heard-cue state, but deliberately starts the player at 0:00 and never autoplays. This prevents an unexpected restart in the middle of speech."
+  }
+}
