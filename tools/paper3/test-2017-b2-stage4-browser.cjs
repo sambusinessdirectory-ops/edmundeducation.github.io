@@ -38,7 +38,7 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     await page.locator('#curation-dock').waitFor({state:'visible'});
     for (const stageId of ['instruction','categorize','podcast']) assert.equal(await page.locator(`[data-stage-id="${stageId}"] .curation-stage-status`).innerText(),'完成');
     const recovered=await page.evaluate(()=>JSON.parse(localStorage.getItem('edmund-paper3-2017-b2-curation')));
-    assert.equal(recovered.schema,5);
+    assert.equal(recovered.schema,6);
     assert.equal(recovered.state.stage4PrerequisitesRecovered,true);
     assert.ok(recovered.state.completedIds.length>0);
     assert.ok(recovered.state.categoryCompletedIds.length>0);
@@ -79,7 +79,8 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     assert.match(await page.locator('#notes-2017-jade-problems').inputValue(),/litter on the beaches/);
 
     // Now seed completed Stages 1–3 and prove that completion, contracts and
-    // all generated notes remain projected in the same cumulative Stage 4.
+    // Stage 3 notes remain visible in their original fields, but they do not
+    // enter the Stage 4 evidence bank until their explicit reading steps.
     await page.evaluate(()=>{
       const saved=JSON.parse(localStorage.getItem('edmund-paper3-2017-b2-curation'));
       const stage1=window.EDMUND_2017_B2_SUPER_CURATION_PART1;
@@ -96,7 +97,8 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     await page.locator('#curation-dock').waitFor({state:'visible'});
     for (const stageId of ['instruction','categorize','podcast']) assert.equal(await page.locator(`[data-stage-id="${stageId}"] .curation-stage-status`).innerText(),'完成');
     const cumulativeBank=await page.locator('#curation-contract-bank').innerText();
-    for (const label of ['Stage 1 · 任務指示','Stage 2 · 資料分類','Stage 3 · 聆聽錄音']) assert.ok(cumulativeBank.includes(label),label);
+    for (const label of ['Stage 1 · 任務指示','Stage 2 · 資料分類']) assert.ok(cumulativeBank.includes(label),label);
+    assert.ok(!cumulativeBank.includes('Stage 3 · 聆聽錄音'));
     assert.ok(await page.locator('.curation-category-stamps').count()>0);
     await page.waitForFunction(()=>document.querySelector('#notes-2017-mall').value.length>0&&document.querySelector('#notes-2017-island').value.length>0);
     assert.ok((await page.locator('#notes-2017-mall').inputValue()).length>0);
@@ -117,9 +119,11 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     assert.deepEqual(diagnostics.ambiguous,[]);
     assert.equal(diagnostics.authorityUnits,424);
     assert.equal(diagnostics.resolvedUnits,301);
-    assert.equal(diagnostics.uniqueSourceSteps,221);
+    assert.equal(diagnostics.uniqueSourceSteps,230);
+    assert.equal(diagnostics.sourceUnitSteps,220);
     assert.equal(diagnostics.routePairs,4);
     assert.equal(diagnostics.reviewSteps,2);
+    assert.equal(diagnostics.podcastReadingSteps,9);
     assert.equal(diagnostics.duplicateUnitsMerged,7);
     assert.equal(diagnostics.activeRecordUnits,227);
     assert.equal(diagnostics.removedPreludeSteps,78);
@@ -130,7 +134,7 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     assert.equal(mappedType6Ids.length,112,'every Type 6 authority record has a red-strike target');
 
     // Exact regression for the reported contradictory state: jumping to the
-    // final audit must not turn position 231/231 into a false completion claim.
+    // final audit must not turn position 240/240 into a false completion claim.
     await page.evaluate(()=>{
       const saved=JSON.parse(localStorage.getItem('edmund-paper3-2017-b2-curation'));
       const stage4=window.EDMUND_2017_B2_SUPER_CURATION_STAGE4;
@@ -144,11 +148,11 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     });
     await page.reload({waitUntil:'domcontentloaded'});
     await page.locator('#curation-dock').waitFor({state:'visible'});
-    assert.equal(await page.locator('#curation-step-count').innerText(),'231 / 231');
+    assert.equal(await page.locator('#curation-step-count').innerText(),'240 / 240');
     assert.equal(await page.locator('#curation-completion-count').innerText(),'68 已完成');
-    assert.equal(await page.locator('[data-stage-id="data"] .curation-stage-status').innerText(),'68/231 已完成');
+    assert.equal(await page.locator('[data-stage-id="data"] .curation-stage-status').innerText(),'68/240 已完成');
     assert.equal(await page.locator('[data-stage-id="writing"] .curation-stage-status').innerText(),`0/${writingTotal}`);
-    assert.match(await page.locator('#curation-next').innerText(),/尚有 162 步未完成/);
+    assert.match(await page.locator('#curation-next').innerText(),/尚有 171 步未完成/);
     await page.screenshot({path:path.join(output,'00-reported-final-position-incomplete.png')});
     await page.locator('[data-stage-id="writing"]').click();
     assert.equal(await page.locator('#curation-writing-workspace').isVisible(),true);
@@ -157,12 +161,12 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     for(const stageId of ['instruction','categorize','podcast','data'])assert.equal(await page.locator(`[data-stage-id="${stageId}"] .curation-stage-status`).innerText(),'完成');
     const promoted=await page.evaluate(()=>JSON.parse(localStorage.getItem('edmund-paper3-2017-b2-curation')).state);
     assert.equal(promoted.stage4Complete,true);
-    assert.equal(promoted.dataCompletedIds.length,231);
+    assert.equal(promoted.dataCompletedIds.length,240);
     await page.locator('[data-stage-id="instruction"]').click();
     page.once('dialog',dialog=>dialog.accept());
     await page.locator('#curation-reset').click();
     await page.locator('[data-stage-id="data"]').click();
-    assert.match(await page.locator('#curation-step-count').innerText(),/^1 \/ 231$/);
+    assert.match(await page.locator('#curation-step-count').innerText(),/^1 \/ 240$/);
     assert.equal(await page.locator('#curation-title').innerText(),'“Email from Norman Kwok to Activities and Engineering Teams, 2 March”');
     const firstStage4Id=await page.evaluate(()=>window.EDMUND_2017_B2_SUPER_CURATION_STAGE4.steps[0].id);
     assert.ok((await page.locator('.curation-data-inline.curation-data-current').first().getAttribute('data-curation-step-ids')).includes(firstStage4Id));
@@ -170,11 +174,11 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     assert.equal(await page.locator('.curation-data-focus-layer,.curation-data-ink-layer').count(),0);
     await page.screenshot({path:path.join(output,'01-fresh-entry.png')});
 
-    // Regression: at 2/231, later Type 6 decisions must not leak onto the
+    // Regression: at 2/240, later Type 6 decisions must not leak onto the
     // document. Only the three Stage 1 rejections plus Type 6 records authored
     // by the first two Stage 4 steps may be visible.
     await page.locator('#curation-next').click();
-    assert.equal(await page.locator('#curation-step-count').innerText(),'2 / 231');
+    assert.equal(await page.locator('#curation-step-count').innerText(),'2 / 240');
     const earlyType6=await page.evaluate(()=>{
       const stage4=window.EDMUND_2017_B2_SUPER_CURATION_STAGE4;
       const stage4Type6=new Set(stage4.steps.flatMap(step=>(step.records||[]).filter(record=>record.type===6).map(record=>record.id)));
@@ -190,7 +194,7 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     await page.screenshot({path:path.join(output,'01b-step-2-no-future-red-strikes.png')});
     await page.locator('#curation-prev').click();
     await page.locator('#curation-step-jump').click();
-    assert.equal(await page.locator('.curation-picker-option').count(),231);
+    assert.equal(await page.locator('.curation-picker-option').count(),240);
     await page.locator('#curation-picker-close').click();
 
     const runtimeAudit = await page.evaluate(()=>window.EDMUND_2017_B2_SUPER_CURATION_STAGE4.steps.map(step=>({
@@ -205,14 +209,18 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     const expectedSourceRuns=[
       ['df-concept-email',0,14],['df-concept-plan',15,19],['df-mari-email',20,38],['df-ripple-email',39,59],
       ['df-norman-query',60,71],['df-alison-reply',72,88],['df-forwarding-email',89,96],['df-skype-chat',97,132],
-      ['df-real-estate-article',134,152],['df-flora-extract',153,165],['df-team-minutes',167,208],['df-mariana-profile',209,229]
+      ['df-real-estate-article',137,155],['df-flora-extract',156,168],['df-team-minutes',176,217],['df-mariana-profile',218,238]
     ];
-    assert.equal(runtime.length,231);
-    assert.equal(runtime[133].id,'2017-review-stage3-task-a-mall');
-    assert.equal(runtime[166].id,'2017-review-stage3-task-b-island');
-    assert.equal(runtime[230].id,'2017-data-final-verification');
+    assert.equal(runtime.length,240);
+    assert.deepEqual(runtime.slice(133,136).map(step=>step.kind),['podcast-reading','podcast-reading','podcast-reading']);
+    assert.deepEqual(runtime.slice(133,136).map(step=>step.tasks[0]),['A','A','A']);
+    assert.equal(runtime[136].id,'2017-review-stage3-task-a-mall');
+    assert.deepEqual(runtime.slice(169,175).map(step=>step.kind),Array(6).fill('podcast-reading'));
+    assert.deepEqual(runtime.slice(169,175).map(step=>step.tasks[0]),Array(6).fill('B'));
+    assert.equal(runtime[175].id,'2017-review-stage3-task-b-island');
+    assert.equal(runtime[239].id,'2017-data-final-verification');
     for(const [sourceId,start,end] of expectedSourceRuns){
-      const substantive=runtime.map((step,index)=>({step,index})).filter(({step})=>step.sourceId===sourceId&&!['route','return','review','complete'].includes(step.kind));
+      const substantive=runtime.map((step,index)=>({step,index})).filter(({step})=>step.sourceId===sourceId&&!['route','return','review','podcast-reading','complete'].includes(step.kind));
       assert.ok(substantive.length>0,sourceId);
       assert.equal(substantive[0].index,start,`${sourceId} starts at approved position`);
       assert.ok(substantive.at(-1).index<=end,`${sourceId} ends within approved continuous run`);
@@ -220,14 +228,31 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
       assert.ok(runtime.slice(start,end+1).every(step=>step.sourceId===sourceId||['route','return'].includes(step.kind)),`${sourceId} is not split by another unread source`);
     }
     const firstRead=new Map();
-    runtime.forEach((step,index)=>{if(!firstRead.has(step.sourceId)&&!['route','return','review','complete'].includes(step.kind))firstRead.set(step.sourceId,index);});
+    runtime.forEach((step,index)=>{if(!firstRead.has(step.sourceId)&&!['route','return','review','podcast-reading','complete'].includes(step.kind))firstRead.set(step.sourceId,index);});
     for(const step of runtime.filter(item=>item.kind==='route')) assert.ok(step.routeTo==='df-listening-sheet'||firstRead.get(step.routeTo)<step.index,`${step.id} only visits already-read evidence`);
     assert.deepEqual(runtime.filter(step=>step.kind==='route').map(step=>step.routeId),[
       '2017-route-forwarded-email-to-listening','2017-route-alison-to-ripple-claim','2017-route-minutes-to-coral-donation','2017-route-profile-to-minutes-decision'
     ]);
-    assert.equal(runtime.filter(step=>step.records&&step.matchMode==='contextual-authority').length,0);
-    assert.equal(runtime.filter(step=>step.records&&step.matchMode!=='visual-authority'&&step.inlineTargetCount===0).length,0);
+    assert.equal(runtime.filter(step=>step.recordIds.length&&step.matchMode==='contextual-authority').length,0);
+    assert.equal(runtime.filter(step=>step.recordIds.length&&step.matchMode!=='visual-authority'&&step.inlineTargetCount===0).length,0);
     const goto = async index => { await page.locator('#curation-step-jump').click(); await page.locator('.curation-picker-option').nth(index).click(); };
+
+    // Stage 3 obtains the notes; Stage 4 must read and curate each relevant
+    // argument before it appears as Stage 4 evidence for Stage 5.
+    await goto(132);
+    const taskABeforePodcast=Number((await page.locator('[data-contract-count="A"]').innerText()).match(/\d+/)[0]);
+    await page.locator('#curation-next').click();
+    assert.equal(await page.locator('#curation-step-count').innerText(),'134 / 240');
+    assert.match(await page.locator('#curation-type').innerText(),/錄音論點閱讀 · Task A/);
+    assert.match(await page.locator('#curation-explanation').innerText(),/Stage 3 筆記/);
+    assert.equal(await page.locator('[data-replay-cue="2017-cue-mall-waterfall-forty-metres"]').locator('xpath=ancestor::details').getAttribute('open'),'');
+    assert.equal(Number((await page.locator('[data-contract-count="A"]').innerText()).match(/\d+/)[0]),taskABeforePodcast+1);
+    await goto(168);
+    const taskBBeforePodcast=Number((await page.locator('[data-contract-count="B"]').innerText()).match(/\d+/)[0]);
+    await page.locator('#curation-next').click();
+    assert.equal(await page.locator('#curation-step-count').innerText(),'170 / 240');
+    assert.match(await page.locator('#curation-type').innerText(),/錄音論點閱讀 · Task B/);
+    assert.equal(Number((await page.locator('[data-contract-count="B"]').innerText()).match(/\d+/)[0]),taskBBeforePodcast+1);
     const shotKind = async (number,predicate,name) => { const index=runtime.findIndex(predicate); assert.ok(index>=0,name); await goto(index); await page.screenshot({path:path.join(output,`${String(number).padStart(2,'0')}-${name}.png`)}); return index; };
     await shotKind(2,s=>s.types?.includes(1),'type-1-task-a');
     await shotKind(3,s=>s.types?.includes(2),'type-2-task-b');
@@ -311,13 +336,13 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     await page.screenshot({path:path.join(output,'18-ripple-castle-no-spotlight-inline.png')});
     await page.locator('#curation-spotlight').check();
     await page.evaluate(()=>document.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight',altKey:true,bubbles:true})));
-    assert.equal(await page.locator('#curation-step-count').innerText(),`${rippleCastleIndex+2} / 231`);
+    assert.equal(await page.locator('#curation-step-count').innerText(),`${rippleCastleIndex+2} / 240`);
 
     await goto(0);
     const started=Date.now();
-    for(let index=0;index<230;index+=1) await page.locator('#curation-next').click();
+    for(let index=0;index<239;index+=1) await page.locator('#curation-next').click();
     const traversalMs=Date.now()-started;
-    assert.match(await page.locator('#curation-step-count').innerText(),/^231 \/ 231$/);
+    assert.match(await page.locator('#curation-step-count').innerText(),/^240 \/ 240$/);
     assert.equal(await page.locator('#curation-next').isEnabled(),true);
     await page.locator('#curation-next').click();
     assert.equal(await page.locator('[data-stage-id="data"] .curation-stage-status').innerText(),'完成');
@@ -325,10 +350,10 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     assert.equal(await page.locator('[data-stage-id="writing"] .curation-stage-status').innerText(),`0/${writingTotal}`);
     assert.doesNotMatch(await page.locator('#curation-stage').innerText(),/尚未實作/);
     let saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('edmund-paper3-2017-b2-curation')));
-    assert.equal(saved.schema,5);
+    assert.equal(saved.schema,6);
     assert.equal(saved.state.stage4Complete,true);
-    assert.equal(saved.state.dataCompletedIds.length,231);
-    assert.equal(saved.state.dataVisitedIds.length,231);
+    assert.equal(saved.state.dataCompletedIds.length,240);
+    assert.equal(saved.state.dataVisitedIds.length,240);
     assert.equal(Object.keys(saved.state.dataClassificationRevisions).length,17);
     await page.screenshot({path:path.join(output,'14-stage4-complete-stage5-ready.png')});
 
@@ -341,7 +366,7 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
 
     await page.reload({waitUntil:'domcontentloaded'});
     await page.locator('[data-stage-id="data"]').click();
-    assert.match(await page.locator('#curation-step-count').innerText(),/^231 \/ 231$/);
+    assert.match(await page.locator('#curation-step-count').innerText(),/^240 \/ 240$/);
     assert.equal(await page.locator('#curation-next').innerText(),'Stage 4 已完成 ✓');
 
     // Rewind Stage 4 to an early step and explicitly clear Stage 4 completion.
@@ -364,7 +389,7 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
     await page.reload({waitUntil:'domcontentloaded'});
     await page.locator('[data-stage-id="data"]').click();
     await goto(81);
-    assert.equal(await page.locator('#curation-step-count').innerText(),'82 / 231');
+    assert.equal(await page.locator('#curation-step-count').innerText(),'82 / 240');
     const visibleType6=await page.locator('[data-type6-record-ids]').evaluateAll((nodes,limit)=>{
       const byId=new Map();
       for(const node of nodes){
@@ -429,7 +454,7 @@ const url = process.env.CURATION_URL || 'http://127.0.0.1:8766/paper3/2017-b2/?c
 
     assert.equal((await fs.promises.readdir(output)).filter(name=>name.endsWith('.png')).length,21);
     assert.deepEqual(errors,[]);
-    const summary={ok:true,browsers:['chromium','firefox'],steps:231,resolvedUnits:301,activeRecordUnits:227,removedPreludeSteps:78,type6AuthorityUnits:112,type6DataUnits:62,type6RecordingUnits:50,type6Progressive:true,routes:4,reviews:2,screenshots:21,traversalMs,output};
+    const summary={ok:true,browsers:['chromium','firefox'],steps:240,resolvedUnits:301,activeRecordUnits:227,removedPreludeSteps:78,type6AuthorityUnits:112,type6DataUnits:62,type6RecordingUnits:50,type6Progressive:true,routes:4,reviews:2,screenshots:21,traversalMs,output};
     fs.writeFileSync(path.join(output,'test-summary.json'),JSON.stringify(summary,null,2));
     console.log(JSON.stringify(summary,null,2));
   }finally{await browser.close();}

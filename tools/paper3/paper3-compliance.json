@@ -3881,11 +3881,11 @@
       "id": "P3-2017-INDEX",
       "path": "paper3/2017-b2/index.html",
       "status": "verified",
-      "sha256": "f70250dba9cf6d44cb376fbe27c6d2107d3151aa329f3e581600df75eb8acf54",
+      "sha256": "0bcace08d158a3a44870f8cc19d243bb7054ca8619bfe9fd96506b14915a6d37",
       "requirementIds": ["V7-BOOT-01", "V7-NAV-01", "V7-TEST-01"],
       "goldenManualCitations": ["Paper-specific Stage 1–5 authority, runtime and presentation assets load in stable dependency order while the native paper remains intact."],
       "lineByLineCitations": ["The established reader keeps the original paper as the central surface and mounts each curation layer additively."],
-      "verification": ["The 17-page native reader loads Stage 1–5 cache keys v1/v1/v4/v13/v10/v19/v16 with Stage 5 presentation v8, retains Task 8–10 fields and exposes the complete five-stage route."]
+      "verification": ["The 17-page native reader loads Stage 1–5 cache keys v1/v1/v4/v13/v14/v10/v20/v16 with Stage 5 presentation v8, retains Task 8–10 fields and exposes the complete five-stage route."]
     },
     {
       "id": "P3-2017-AUDIO",
@@ -3961,21 +3961,21 @@
       "id": "P3-2017-P4-BUILDER",
       "path": "paper3/2017-b2/super-curation-stage4.js",
       "status": "verified",
-      "sha256": "3fc60c1e7ac3ac1fd2c7a4e4672c40975a02d87004385bbe93dd23bbce7f0672",
+      "sha256": "f32802f569ccbebe8785a311bc87160ad8ac579c580b9df53f817bbf78f9a0aa",
       "requirementIds": ["V7-SRC-01", "V7-NAV-01", "V7-TEST-01"],
       "goldenManualCitations": ["Complete-source runs, explicit review boundaries and backward-only evidence detours determine the final route."],
       "lineByLineCitations": ["Exact source targets, stable IDs and detour/return pairs mirror the established architecture."],
-      "verification": ["The 231-step route contains 220 source units, four visit/return pairs, two cumulative reviews and one final audit with zero unresolved mappings."]
+      "verification": ["The 240-step route contains 220 document source units, four visit/return pairs, three Task A and six Task B podcast-argument readings, two cumulative reviews and one final audit; all nine podcast targets and all retained document targets resolve with zero unresolved mappings."]
     },
     {
       "id": "P3-2017-CONTROLLER",
       "path": "paper3/2017-b2/super-curation.js",
       "status": "verified",
-      "sha256": "adc9323ffc5a3a729e129d20d11f69681ca79b60bd2a492c49d58c2b02ef9652",
+      "sha256": "d25aea05d16d9cc70eb93f39e3b5d7f93e55e06c6214247d39bbff50b1a11c04",
       "requirementIds": ["V7-NAV-01", "V7-STATE-02", "V7-A11Y-01", "V7-TEST-01"],
       "goldenManualCitations": ["Stable-ID migration, reversible cumulative projection, free navigation and aggregate completion are required."],
       "lineByLineCitations": ["The established controller pattern keeps durable state separate from the active viewing position."],
-      "verification": ["Stages 1–4 remain freely selectable; all 112 Type 6 targets reveal progressively; Stage 5 receives the exact 231 approved IDs without corrupting learner state."]
+      "verification": ["Stages 1–4 remain freely selectable; schema 6 preserves prior stable IDs but requires the nine new podcast-reading IDs before completion; each Stage 4 podcast step opens the original note evidence and transfers its A/B argument progressively without replay; Task C receives no invented podcast material; all 112 Type 6 targets remain rewind-safe; Stage 5 receives exactly 240 approved IDs without corrupting learner state."]
     },
     {
       "id": "P3-2017-STYLES",
