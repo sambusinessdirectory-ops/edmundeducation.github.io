@@ -1,0 +1,9 @@
+{
+  "version": "2016-b2-stage4-detour-legality-v2",
+  "policy": "zero cross-file detours by explicit product-owner instruction",
+  "prohibitedStepKinds": [
+    "routeVisit",
+    "routeReturn"
+  ],
+  "detours": []
+}

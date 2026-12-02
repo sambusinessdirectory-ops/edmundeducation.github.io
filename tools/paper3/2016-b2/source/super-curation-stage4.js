@@ -263,6 +263,23 @@
     }
   }
 
+  // Stage 5 consumes the complete, audited evidence set without advancing or
+  // rewriting the learner's saved Stage 4 position. Project the final
+  // annotation boundary, then restore the state object immediately.
+  function showAllAnnotations() {
+    const previous = {currentId:state.currentId, complete:state.complete, active:state.active};
+    state.currentId = records.at(-1).id;
+    state.complete = true;
+    state.active = true;
+    renderHighlights();
+    renderStamps();
+    $$('.curation-stage4-current').forEach(node => node.classList.remove('curation-stage4-current'));
+    currentRangeLayer.replaceChildren();
+    state.currentId = previous.currentId;
+    state.complete = previous.complete;
+    state.active = previous.active;
+  }
+
   function rebuildSelects() {
     const query = canonical($('#curation-stage4-search').value);
     const visible = records.filter(record => !query || canonical(`${record.id} ${record.sourceTitle} ${record.heading} ${record.excerpt}`).includes(query));
@@ -288,7 +305,9 @@
     stage3.classList.add('complete'); $('.curation-stage-dot',stage3).textContent='✓';
     stage4.disabled=false; stage4.classList.add('active'); stage4.classList.toggle('complete',state.complete); stage4.setAttribute('aria-current','step');
     $('.curation-stage-dot',stage4).textContent=state.complete?'✓':'4'; $('.curation-stage-count',stage4).textContent=`${completedIds().length}/${records.length}`;
-    const stage5=$('.curation-stage-item[data-stage="writing"]'); stage5.disabled=true; $('.curation-stage-count',stage5).textContent='未開放';
+    const stage5=$('.curation-stage-item[data-stage="writing"]');
+    stage5.disabled=!window.EDMUND_2016_B2_CURATION_STAGE5_DEBUG;
+    if(stage5.disabled)$('.curation-stage-count',stage5).textContent='載入中';
   }
   function renderDock() {
     const record = current();
@@ -402,7 +421,7 @@
   function next() {
     const record=current();
     flyToBank(record);
-    if (record.index===records.length-1) { state.complete=true; showRecord(false); persist('Stage 4 已完成；Stage 5 保持未開放。'); return; }
+    if (record.index===records.length-1) { state.complete=true; showRecord(false); persist('Stage 4 已完成；可自由進入 Stage 5。'); return; }
     go(record.index+1,true);
   }
 
@@ -467,7 +486,7 @@
       return audit;
     },
     getState:()=>({...state,position:currentIndex(),stepId:current().id,completedIds:completedIds(),bankIds:records.slice(0,currentIndex()+(state.complete?1:0)).filter(record=>record.bankEligible).map(record=>record.id)}),
-    enter,leave:()=>leave({switchStage:true}),next,prev:()=>go(currentIndex()-1,true),goById:id=>{const record=byId.get(id);if(record)go(record.index,true);},
+    enter,leave:options=>leave({switchStage:true,...(options||{})}),showAllAnnotations,next,prev:()=>go(currentIndex()-1,true),goById:id=>{const record=byId.get(id);if(record)go(record.index,true);},
     beginRoute:id=>{const route=routes.find(item=>item.id===id);if(route)beginRoute(route);},returnRoute,
     setSpotlight:value=>{state.spotlight=value!==false;showRecord(false);},reset:()=>{state=blankState();state.active=true;enter();}
   });
