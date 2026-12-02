@@ -1,0 +1,54 @@
+# 2022 B2 Stage 3 cue ledger
+
+Status: `AUTOMATEDLY VERIFIED · UNCERTIFIED`
+
+The 2022 Part B podcast is the timing authority: **445.370 seconds**, MP3, SHA-256 `fc303a195a2d87f836d2097fd0d352ce79e8e489ec84ccc7a727bcbd7a6299f9`. It was cut from `2022 DSE Listening.mp4` (SHA-256 `37d0a5871616ea31587524587055ae9b50333e476a77b6a81b8cb6f6bba7b9ab`) at 2597.90–3043.27 seconds. The remote object is `DSE Listening - Recordings/DSE 2022 Part B.mp3`; full remote readback matched the recorded hash.
+
+Cue endpoints below were tested against the actual MP3 by `tools/test-2022-b2-real-audio-boundaries.cjs`. Cue times are high-confidence transaction boundaries. The 97 sentence spans are medium-confidence navigation targets proportionally placed inside five manually verified section bands; they are not claimed as word-perfect subtitle timings.
+
+## Authentic note-sheet fields
+
+| Field | Printed heading | Page |
+|---|---|---:|
+| `3-1` | Awards | Data File 3 |
+| `3-2` | Products and Services of Shiny Diamond Lighting Ltd | Data File 3 |
+| `3-3` | History of Shiny Diamond Lighting Ltd | Data File 3 |
+| `3-4` | Jobs at Shiny Diamond Lighting Ltd | Data File 3 |
+| `3-5` | 3D Projections and Neon | Data File 3 |
+
+## Cue transactions
+
+| # | Stable cue ID | Start → endpoint | Replay start | Speaker | Exact distinguishing quotation(s) | Field / note | Task | Decision / correction | Chinese teaching explanation | Transcript target(s) | Confidence |
+|---:|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | `opening` | 0:00.00 → 0:30.80 | 0:00.00 | Julia | “Hello listeners wherever you are, and once again I Wish You Were Here with my two spectacular guests: Pris Fong, owner of Shiny Diamond Lighting, and the company’s chief designer and neon artist Rick Lai.” | No field — orientation | None | Orientation only; None; identifies host and guests rather than an answer. | 先辨認 Julia、Pris 和 Rick 的身分；這是資料來源，不是答案。 | `2022-podcast-136-01`, `2022-podcast-137-01`, `2022-podcast-137-02`, `2022-podcast-138-01`, `2022-podcast-138-02` | High cue boundary / medium sentence span |
+| 2 | `awards` | 0:30.80 → 0:54.80 | 0:30.80 | Pris / Rick | “Well, it has to be the one we were awarded last year—the 2021 Neon Award.” / “Winning the 2021 Neon Award is something we are very, very proud of.” | `3-1` Awards — 2021 Neon Award | A | Final award evidence; None; “last year” is resolved to the named 2021 Neon Award. | 獎項名稱和年份都是 Task 8 recognition 的直接證據。 | `2022-podcast-138-02`, `2022-podcast-139-01`, `2022-podcast-140-01`, `2022-podcast-141-01`, `2022-podcast-141-02`, `2022-podcast-141-03` | High cue boundary / medium sentence span |
+| 3 | `products` | 0:54.80 → 3:02.80 | 0:54.80 | Julia / Pris / Rick | “Yeah, 34 cm by 20 cm for the small size.” / “This small UFO is only $600.” / “You will need to wait until the 7th of June.” / “Through our webpage, customers can send us their designs and our neon artists, like Rick here, will make those into a neon sign.” / “Well, the customer can tell us the name and the age of the birthday boy or girl and we will put their name and age onto the birthday cake sign.” | `3-2` Products and Services of Shiny Diamond Lighting Ltd — UFO sizes and price; Hong Kong Skyline available 7 June; custom neon signs | None | Final note-sheet details; not B2 writing evidence; Earlier unchecked small-size wording is superseded by the repeated 34 cm × 20 cm confirmation. | 這些是聆聽筆記答案，但不應直接搬入三篇 B2 寫作。 | `2022-podcast-142-01`, `2022-podcast-142-02`, `2022-podcast-142-03`, `2022-podcast-143-01`, `2022-podcast-143-02`, `2022-podcast-143-03`, `2022-podcast-144-01`, `2022-podcast-144-02`, `2022-podcast-144-03`, `2022-podcast-144-04`, `2022-podcast-145-01`, `2022-podcast-145-02`, `2022-podcast-145-03`, `2022-podcast-145-04`, `2022-podcast-146-01`, `2022-podcast-146-02`, `2022-podcast-147-01`, `2022-podcast-147-02`, `2022-podcast-147-03`, `2022-podcast-148-01`, `2022-podcast-148-02`, `2022-podcast-148-03`, `2022-podcast-149-01`, `2022-podcast-150-01`, `2022-podcast-150-02`, `2022-podcast-151-01`, `2022-podcast-151-02`, `2022-podcast-151-03`, `2022-podcast-152-01`, `2022-podcast-153-01`, `2022-podcast-153-02`, `2022-podcast-153-03`, `2022-podcast-153-04` | High cue boundary / medium sentence span |
+| 4 | `history-start` | 3:02.80 → 3:50.80 | 3:02.80 | Pris | “In 1980, when I decided I wanted to start my own company, I realised I needed training from the best—and the best back in 1980, and still today, is Rick.” / “I was thinking about starting a company in 1980, but I didn’t actually found the company until the next year, in 1981.” / “Rick Lai, back in 1980, was the number one neon master in Asia.” | `3-3` History of Shiny Diamond Lighting Ltd — 1980: decided to start company; trained by Rick Lai, Asia’s no. 1 neon master | A | 1980 decision and trainer confirmed; 1980 is not the founding year; Pris explicitly corrects it to 1981 after training. | 先分清 1980 的構思和 1981 的正式創辦。 | `2022-podcast-154-01`, `2022-podcast-154-02`, `2022-podcast-155-01`, `2022-podcast-155-02`, `2022-podcast-155-03`, `2022-podcast-156-01`, `2022-podcast-157-01`, `2022-podcast-157-02` | High cue boundary / medium sentence span |
+| 5 | `history-finish` | 3:50.80 → 4:32.80 | 3:50.80 | Pris | “In 1981, once I’d finished my training with Rick, I founded Shiny Diamond Lighting.” / “You know, Rick trained me for six months.” / “He was a wonderful teacher, but it was six long months of learning and very hard work.” | `3-3` History of Shiny Diamond Lighting Ltd — Six months of hard training; founded Shiny Diamond Lighting in 1981 | A | 1981 founding and six-month training confirmed; Do not merge the current paid trainee programme with Pris’s historical training. | 六個月訓練和 1981 創辦年份完成 Task 8 的 dream-to-reality 時間線。 | `2022-podcast-157-02`, `2022-podcast-157-03`, `2022-podcast-157-04`, `2022-podcast-157-05`, `2022-podcast-157-06`, `2022-podcast-158-01`, `2022-podcast-159-01`, `2022-podcast-159-02`, `2022-podcast-160-01`, `2022-podcast-160-02` | High cue boundary / medium sentence span |
+| 6 | `jobs` | 4:32.80 → 5:49.80 | 4:32.80 | Pris | “We are looking for trainees, particularly young people, to become neon light makers.” / “We will train each trainee for six months, and during that six months you will be paid.” / “We will start the training programme in September this year.” | `3-4` Jobs at Shiny Diamond Lighting Ltd — Trainees; six months’ paid training; programme starts in September | None | Current recruitment details confirmed; Recruitment details belong in the listening notes, not any of the three B2 writing products. | 這是筆記表答案，但屬招聘干擾，不能誤當 Pris 當年的訓練。 | `2022-podcast-161-01`, `2022-podcast-161-02`, `2022-podcast-162-01`, `2022-podcast-162-02`, `2022-podcast-162-03`, `2022-podcast-162-04`, `2022-podcast-162-05`, `2022-podcast-163-01`, `2022-podcast-163-02`, `2022-podcast-163-03`, `2022-podcast-163-04`, `2022-podcast-163-05`, `2022-podcast-163-06` | High cue boundary / medium sentence span |
+| 7 | `projections` | 5:49.80 → 6:30.80 | 5:49.80 | Pris / Rick | “The technology to produce the kind of 3D projections we see in science fiction films does not exist currently.” / “However, we can still create a kind of 3D projection using certain tricks.” / “Actually, in our current products brochure we highlight a couple of ‘futuristic’ 3D projection products that we sell.” | `3-5` 3D Projections and Neon — Science-fiction 3D technology does not currently exist; 3D-like effects use tricks | C | Correction followed by usable Task C explanation; True science-fiction-style 3D projections do not currently exist; only 3D-like effects made with tricks are retained. | 先交代真正科幻式投影仍不存在，再連到產品冊的 3D-like examples。 | `2022-podcast-164-01`, `2022-podcast-164-02`, `2022-podcast-164-03`, `2022-podcast-165-01`, `2022-podcast-165-02`, `2022-podcast-166-01`, `2022-podcast-166-02`, `2022-podcast-166-03`, `2022-podcast-167-01`, `2022-podcast-167-02` | High cue boundary / medium sentence span |
+| 8 | `neon` | 6:30.80 → 7:23.50 | 6:30.80 | Pris / Rick | “Neon gas comes from the inside of stars.” / “Customers also love the art and craft of neon.” / “Many customers have told me this is why they prefer neon signs to newer technologies like LEDs.” | `3-5` 3D Projections and Neon — Neon gas comes from inside stars; customers value its art and craft | C | Task C reasons confirmed; LEDs are the comparison, not the preferred answer; customers prefer neon for its art and craft. | 這兩個理由支援 Task 10 的 lasting appeal。 | `2022-podcast-167-02`, `2022-podcast-168-01`, `2022-podcast-169-01`, `2022-podcast-169-02`, `2022-podcast-169-03`, `2022-podcast-169-04`, `2022-podcast-170-01`, `2022-podcast-170-02`, `2022-podcast-171-01`, `2022-podcast-171-02`, `2022-podcast-172-01`, `2022-podcast-172-02`, `2022-podcast-173-01`, `2022-podcast-173-02`, `2022-podcast-173-03` | High cue boundary / medium sentence span |
+
+## Corrections and rejected information
+
+| Cue | Earlier, distracting or superseded information | Final answer action |
+|---|---|---|
+| `opening` | None; identifies host and guests rather than an answer. | Orientation only. |
+| `awards` | None; “last year” is resolved to the named 2021 Neon Award. | Final award evidence; write only to `3-1`. |
+| `products` | Earlier unchecked small-size wording is superseded by the repeated 34 cm × 20 cm confirmation. | Final note-sheet details; not B2 writing evidence; write only to `3-2`. |
+| `history-start` | 1980 is not the founding year; Pris explicitly corrects it to 1981 after training. | 1980 decision and trainer confirmed; write only to `3-3`. |
+| `history-finish` | Do not merge the current paid trainee programme with Pris’s historical training. | 1981 founding and six-month training confirmed; write only to `3-3`. |
+| `jobs` | Recruitment details belong in the listening notes, not any of the three B2 writing products. | Current recruitment details confirmed; write only to `3-4`. |
+| `projections` | True science-fiction-style 3D projections do not currently exist; only 3D-like effects made with tricks are retained. | Correction followed by usable Task C explanation; write only to `3-5`. |
+| `neon` | LEDs are the comparison, not the preferred answer; customers prefer neon for its art and craft. | Task C reasons confirmed; write only to `3-5`. |
+
+## Provenance and review status
+
+- Candidate-visible note surface: native reconstruction of Data File page 3 in `paper3/2022-b2/index.html`.
+- Spoken source: official recording/tapescript layer represented by the 97 `official-recording-tapescript` records in `sentence-analysis-data.js`.
+- Chinese transcript: interface-authored Traditional Chinese teaching translation from the revised benchmark analysis; it is not labelled as an official transcript.
+- Native-reader review: `NOT RUN`.
+- Student-without-marking-scheme review: `NOT RUN`.
+- Project-owner approval: `NOT RUN`.
+
+The artifact therefore remains **UNCERTIFIED** even when automated checks pass.
