@@ -121,6 +121,7 @@ const bodyRows=rows.filter(r=>r.stage===3).sort((a,b)=>a.p-b.p||leaves[a.p].inde
 E('jump23').replaceChildren(...rows.map((r,j)=>new Option((j+1)+' · '+(r.q||r.a).slice(0,48),j)));
 const routeView=render;render=function(){routeView();let r=rows[i];let button=E('refs').querySelector('.route23');if(button){button.firstChild.textContent=button.firstChild.textContent.replace('➜ ','');button.insertAdjacentHTML('afterbegin','<svg width="46" height="26" viewBox="0 0 46 26" aria-hidden="true"><path d="M2 23 Q13 1 37 8 M30 2 L39 8 L31 15" fill="none" stroke="#d0282d" stroke-width="2.5" stroke-linecap="round"/></svg>')}if(r.stage===3){E('meta').textContent='Data File 第 '+r.p+' 頁 · 逐句判讀 · 類型 '+r.t+(r.topic?' · Task '+['A','B','C'][r.topic-1]:'');if(r.state==='SUPERSEDED'&&r.p===6){E('a').textContent='這是故事板初稿。先保留候選，讀過 William 的聊天及 Dante 的更新才判斷是否採用。'}}};render();
 const key23=r=>{
+  if(r.stage===3&&r.sourceUnitId)return r.sourceUnitId;
   const base=[r.stage,r.originalType??r.t,r.p,r.legacyQuote??r.originalQuote??r.q].join('|');
   if(r.stage!==4 || r.q!=='VOICEOVER:')return base;
   const occurrence=rows.filter(item=>item.stage===4 && item.t===r.t && item.q===r.q).indexOf(r);

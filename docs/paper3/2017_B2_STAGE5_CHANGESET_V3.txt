@@ -1,8 +1,0 @@
-docs/paper3/2017_B2_Full_Marks_Target_Model_Essays.md
-docs/paper3/2017_B2_STAGE5_COMPLETION_AUDIT.md
-docs/paper3/2017_B2_STAGE5_IMPLEMENTATION_AND_QA_REPORT.md
-docs/paper3/2017_B2_STAGE5_CHANGESET_V3.txt
-docs/paper3/PAPER3_COMPLIANCE_REPORT.md
-tools/paper3/paper3-compliance.json
-tools/paper3/test-2017-b2-stage5-browser.cjs
-tools/test-2017-b2-super-curation-part5.mjs
