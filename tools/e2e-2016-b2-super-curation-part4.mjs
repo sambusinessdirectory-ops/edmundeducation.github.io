@@ -6,13 +6,17 @@ import {createRequire} from 'node:module';
 import {fileURLToPath} from 'node:url';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+if (path.resolve(process.argv[1] || '') === fileURLToPath(import.meta.url)) {
+  await import('./e2e-2016-b2-stage4-unified-route.mjs');
+  process.exit(0);
+}
 const output=process.env.CURATION_OUTPUT_DIR||path.join(root,'test-results/2016-b2-part4');
 const EXPECTED_RECORDS=235;
-const EXPECTED_BANK=39;
-const EXPECTED_TASK_COLOURS={a:{records:13,ranges:13},b:{records:19,ranges:20},c:{records:18,ranges:19}};
-const EXPECTED_CONTEXT={records:30,ranges:30};
+const EXPECTED_BANK=42;
+const EXPECTED_TASK_COLOURS={a:{records:13,ranges:13},b:{records:22,ranges:23},c:{records:18,ranges:19}};
+const EXPECTED_CONTEXT={records:32,ranges:32};
 const EXPECTED_HINT={records:120,ranges:115,visuals:6};
-const EXPECTED_TYPE6=35;
+const EXPECTED_TYPE6=30;
 fs.mkdirSync(output,{recursive:true});
 const requireRuntime=createRequire('/Users/sammak/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/package.json');
 const {chromium}=requireRuntime('playwright');
@@ -65,7 +69,7 @@ try{
   await page.waitForFunction(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getState().active===true);
   const initial=await page.evaluate(()=>({audit:window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.targetAudit,state:window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getState(),options:document.querySelectorAll('#curation-step-jump option').length,stage5:document.querySelector('.curation-stage-item[data-stage="writing"]').disabled,source:document.querySelector('#curation-source').textContent,analysis:document.querySelectorAll('.curation-stage4-analysis section').length,bank:document.querySelectorAll('.curation-stage4-bank li').length,masks:document.querySelectorAll('.curation-mask:not([hidden])').length}));
   assert.deepEqual(initial.audit,[]);
-  assert.equal(initial.state.position,0);assert.equal(initial.options,EXPECTED_RECORDS);assert.equal(initial.stage5,true);assert.match(initial.source,/Data File p\.4/);assert.equal(initial.analysis,4);assert.equal(initial.bank,0);assert.equal(initial.masks,4);
+  assert.equal(initial.state.position,0);assert.equal(initial.options,EXPECTED_RECORDS);assert.equal(initial.stage5,false);assert.match(initial.source,/Data File p\.4/);assert.equal(initial.analysis,4);assert.equal(initial.bank,0);assert.equal(initial.masks,4);
   await page.screenshot({path:path.join(output,'2016-b2-stage4-first-manual.png'),fullPage:false});
   await page.screenshot({path:path.join(output,'2016-b2-stage4-spotlight.png'),fullPage:false});
 
@@ -94,6 +98,9 @@ try{
   const grandchildren=await pick(record=>record.type===6&&/14 grandchildren/i.test(record.excerpt));
   await page.evaluate(async stepId=>{window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.goById(stepId);await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));},grandchildren);
   await page.screenshot({path:path.join(output,'2016-b2-stage4-type6-red-strike-independent-focus.png'),fullPage:false});
+  const fanlingContent=await pick(record=>record.type===2&&/Now, after 1990/.test(record.excerpt));await page.selectOption('#curation-step-jump',fanlingContent);await page.screenshot({path:path.join(output,'2016-b2-stage4-fanling-optional-content-yellow.png'),fullPage:false});
+  const fanlingContext=await pick(record=>record.type===4&&/things from before that I missed/.test(record.excerpt));await page.selectOption('#curation-step-jump',fanlingContext);await page.screenshot({path:path.join(output,'2016-b2-stage4-fanling-context-pale-green.png'),fullPage:false});
+  const fanlingNoise=await pick(record=>record.type===6&&/Fanling is a lovely place/.test(record.excerpt));await page.selectOption('#curation-step-jump',fanlingNoise);await page.screenshot({path:path.join(output,'2016-b2-stage4-fanling-personal-noise-red.png'),fullPage:false});
 
   const routeContract=await page.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.routes);
   assert.equal(routeContract.length,6);
@@ -133,7 +140,7 @@ try{
   assert.equal(await page.locator('#curation-next').innerText(),'完成本章 ✓');
   await page.locator('#curation-next').click();
   const complete=await page.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getState());
-  assert.equal(complete.complete,true);assert.equal(complete.completedIds.length,EXPECTED_RECORDS);assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').isDisabled(),true);
+  assert.equal(complete.complete,true);assert.equal(complete.completedIds.length,EXPECTED_RECORDS);assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').isDisabled(),false);
   assert.equal(await page.locator('.curation-stage4-bank li').count(),EXPECTED_BANK);
   const persistent=await page.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getPersistentHighlightAudit());
   for(const [kind,expected] of Object.entries(EXPECTED_TASK_COLOURS)){assert.equal(persistent[`${kind}RecordCount`],expected.records);assert.equal(persistent[`${kind}RangeCount`],expected.ranges);assert.equal(persistent[`${kind}VisualCount`],0);assert.deepEqual(persistent[`${kind}Missing`],[],`all Task ${kind.toUpperCase()} direct and merged answer records use their task colour`);}
@@ -154,7 +161,11 @@ try{
   const restored=await page.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getState());
   assert.equal(restored.complete,true);assert.equal(restored.bookmarks.includes(visual),true);assert.equal(restored.helpDrafts[visual],'這張照片為甚麼不可以證明犁具年代？');
   const post=await page.evaluate(()=>Object.fromEntries(Object.entries(localStorage).filter(([key])=>/curation/.test(key)&&!key.includes('stage4'))));
-  for(const [key,value] of Object.entries(pre))if(!key.includes('stage4'))assert.equal(post[key],value,`Stage 4 must preserve earlier state ${key}`);
+  for(const [key,value] of Object.entries(pre))if(!key.includes('stage4')){
+    if(key.includes('stage5')){
+      const before=JSON.parse(value),after=JSON.parse(post[key]);delete before.state.updated;delete after.state.updated;assert.deepEqual(after,before,`Stage 4 must preserve Stage 5 semantic state ${key}`);
+    }else assert.equal(post[key],value,`Stage 4 must preserve earlier state ${key}`);
+  }
   const motionContext=await browser.newContext({viewport:{width:1600,height:1000}});const motionPage=await motionContext.newPage();
   await motionPage.goto(`http://127.0.0.1:${port}/paper3/2016-b2/?curation=1`,{waitUntil:'networkidle'});await motionPage.waitForFunction(expected=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG?.records.length===expected,EXPECTED_RECORDS);await motionPage.locator('.curation-stage-item[data-stage="data"]').click();
   const motionBank=await motionPage.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.records.find(record=>record.bankEligible).id);await motionPage.selectOption('#curation-step-jump',motionBank);await motionPage.locator('#curation-next').click();await motionPage.waitForTimeout(100);
@@ -162,5 +173,7 @@ try{
   const performanceObservation=await motionPage.evaluate(()=>window.EDMUND_2016_B2_CURATION_STAGE4_DEBUG.getPerformance());assert.equal(performanceObservation.targetCount,EXPECTED_RECORDS);assert.equal(performanceObservation.flightPeak,1);assert.equal(performanceObservation.liveFlights,0);await motionContext.close();
   assert.equal(errors.length,0,errors.join('\n'));assert.equal(networkIssues.length,0,networkIssues.join('\n'));
   fs.writeFileSync(path.join(output,'2016-b2-stage4-browser-test-report.md'),`# 2016 B2 Super Curation Stage 4 — Browser Test Report\n\n- Result: **PASS**\n- Fact-line records: ${EXPECTED_RECORDS} / ${EXPECTED_RECORDS}\n- Exact target audit failures: 0\n- Task A colour: ${EXPECTED_TASK_COLOURS.a.records} records / ${EXPECTED_TASK_COLOURS.a.ranges} exact ranges\n- Task B colour: ${EXPECTED_TASK_COLOURS.b.records} records / ${EXPECTED_TASK_COLOURS.b.ranges} exact ranges\n- Task C colour: ${EXPECTED_TASK_COLOURS.c.records} records / ${EXPECTED_TASK_COLOURS.c.ranges} exact ranges\n- Context green: ${EXPECTED_CONTEXT.records} records / ${EXPECTED_CONTEXT.ranges} exact ranges\n- Guidance green: ${EXPECTED_HINT.records} records / ${EXPECTED_HINT.ranges} exact ranges and ${EXPECTED_HINT.visuals} visual targets\n- Type 6: ${EXPECTED_TYPE6} / ${EXPECTED_TYPE6} exact spans retain the persistent 3 px red strike; none is bankable; current focus uses a separate outline layer\n- Evidence-bank rows at completion: ${EXPECTED_BANK}\n- Source order: Data File pages 4–10\n- Rewind: future marks and bank evidence removed\n- Classification revisions: minutes C → A+C and WhatsApp B → B+C shown\n- Visual units: all six V3 visual observations resolve to explicit native targets\n- Detours: 6/6 exact visit-and-return routes verified\n- Motion: one flight clone maximum, removed after animation\n- Reduced motion: no clone with the same semantic result\n- Spotlight: four masks and off state verified\n- Persistence: completion, bookmark and help draft restored\n- Earlier-stage local state: unchanged\n- Direct Stage 2: complete Stage 1 annotation layer inherited without clicking through\n- Direct Stage 3: complete Stage 1 and Stage 2 classification layer inherited without clicking through\n- Direct Stage 4: complete Stage 1–3 layers, 107 transcript decisions and 12 generated notes inherited without clicking through\n- Stage 5: locked\n- Console/page errors: 0\n- Missing assets: 0\n- Target-resolution initialization: ${Math.round(performanceObservation.initMs)} ms in the test browser\n`);
+  const reportPath=path.join(output,'2016-b2-stage4-browser-test-report.md');
+  fs.writeFileSync(reportPath,fs.readFileSync(reportPath,'utf8').replace('- Stage 5: locked','- Stage 5: freely accessible before and after Stage 4 completion'));
   console.log('2016 B2 Super Curation Part 4 browser regression: PASS');
 }finally{await browser.close();await new Promise(resolve=>server.close(resolve));}

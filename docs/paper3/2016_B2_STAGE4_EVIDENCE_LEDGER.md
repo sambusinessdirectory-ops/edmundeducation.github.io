@@ -158,11 +158,11 @@ The ledger keeps provisional, related, contextual, rejected and confirmed eviden
 | 152 | `p4-resident-interview-they-carved-it-when-they-were-waiting-to-be-rescued-b501dfa` | B | confirmed | yes | 刻字是在兩姐妹受困、等待救援期間完成。 | 寫 `As they waited for rescue, they carved a prayer to Guanyin on its left door.` |
 | 153 | `p4-resident-interview-oh-really-20eb696` | B | rejected | no | Dr Jones 得知刻字在 left door 後表示意外。 | 完全省略。 |
 | 154 | `p4-resident-interview-my-mistake-then-c7dd17f` | B | provisional | no | Dr Jones 正式撤回 `right door` 的錯誤猜測。 | 排除 right door，保留 left door。 |
-| 155 | `p4-resident-interview-now-after-1990-you-moved-to-your-present-home-in-98a67b1` | B | rejected | no | Mrs Wang 在村落被水塘淹沒後搬往 Fanling。 | 省略整段搬到粉嶺後的生活資料。 |
-| 156 | `p4-resident-interview-was-that-a-big-change-ecbb91a` | B | context | no | Dr Jones 詢問由 Wang Chung 搬到 Fanling 對 Mrs Wang 的影響。 | 省略問句及整個個人近況分支。 |
-| 157 | `p4-resident-interview-well-of-course-there-were-some-things-from-before-that-16f1ee7` | B | rejected | no | Mrs Wang 搬到 Fanling 後懷念過往生活。 | 完全省略，不把個人鄉愁寫成整條村的歷史事實。 |
-| 158 | `p4-resident-interview-especially-to-begin-with-ea247ff` | B | rejected | no | 她在搬遷初期最強烈地懷念舊生活。 | 完全省略。 |
-| 159 | `p4-resident-interview-the-first-few-years-i-found-it-quite-difficult-to-7f7d940` | B | rejected | no | Mrs Wang 描述搬遷後的適應困難。 | 完全省略。 |
+| 155 | `p4-resident-interview-now-after-1990-you-moved-to-your-present-home-in-98a67b1` | B | confirmed | yes | Mrs Wang 在村落被水塘淹沒後搬往 Fanling。 | 可與 `difficult to adapt to city life` 合併成一句簡短的人文補充；篇幅不足時可刪。 |
+| 156 | `p4-resident-interview-was-that-a-big-change-ecbb91a` | B | context | no | Dr Jones 詢問由 Wang Chung 搬到 Fanling 對 Mrs Wang 的影響。 | 不抄問句；只考慮保留搬遷與適應困難，排除其餘 Fanling 私人生活資料。 |
+| 157 | `p4-resident-interview-well-of-course-there-were-some-things-from-before-that-16f1ee7` | B | related | no | Mrs Wang 搬到 Fanling 後懷念過往生活。 | 可用來理解下句，通常不單獨寫入；若採用，只能歸因於 Mrs Wang。 |
+| 158 | `p4-resident-interview-especially-to-begin-with-ea247ff` | B | related | no | 她在搬遷初期最強烈地懷念舊生活。 | 與下一句合併理解，不單獨抄寫。 |
+| 159 | `p4-resident-interview-the-first-few-years-i-found-it-quite-difficult-to-7f7d940` | B | confirmed | yes | Mrs Wang 描述搬遷後的適應困難。 | 可寫 `After moving to Fanling in 1990, one former resident found city life difficult to adapt to at first.`；不要延伸至她其後的屋苑活動。 |
 | 160 | `p4-resident-interview-but-fanling-is-a-lovely-place-698d0dc` | B | rejected | no | Mrs Wang 在談適應困難後，對 Fanling 作正面評價。 | 完全省略。 |
 | 161 | `p4-resident-interview-there-s-so-much-i-can-do-here-0600a6c` | B | rejected | no | 她表示 Fanling 的生活很充實。 | 完全省略。 |
 | 162 | `p4-resident-interview-i-m-a-member-of-the-residents-association-on-the-6d5d648` | B | rejected | no | Mrs Wang 現時參與 Fanling 屋苑的居民協會。 | 完全省略。 |
@@ -171,7 +171,7 @@ The ledger keeps provisional, related, contextual, rejected and confirmed eviden
 | 165 | `p4-resident-interview-but-there-are-others-younger-than-me-that-need-help-6a2219e` | B | rejected | no | 她即使年長，仍會協助有需要的較年輕居民。 | 完全省略。 |
 | 166 | `p4-resident-interview-and-in-the-end-it-s-family-and-friends-that-490ebac` | B | rejected | no | Mrs Wang 總結自己重視家人和朋友。 | 完全省略。 |
 | 167 | `p4-resident-interview-i-have-14-grandchildren-and-one-great-granddaughter-790d6ae` | B | rejected | no | 她交代現時家庭成員數目。 | 完全省略。 |
-| 168 | `p4-resident-interview-i-had-family-and-friends-in-wang-chung-and-still-cd6d677` | B | rejected | no | Mrs Wang 認為兩個居住地都有人際支持。 | 完全省略。 |
+| 168 | `p4-resident-interview-i-had-family-and-friends-in-wang-chung-and-still-cd6d677` | B | confirmed | yes | Mrs Wang 搬到 Fanling 後，仍保留與 Wang Chung 家人和朋友的關係。 | 可簡短寫 `Mrs Wang kept her family and friendship ties after moving to Fanling.`，並清楚歸因；篇幅不足時可刪。 |
 | 169 | `p4-resident-interview-recording-ends-0553d5f` | B | rejected | no | 訪談謄本到此結束。 | 完全省略。 |
 | 170 | `p4-news-survey-visual-browser-window-frame-and-address-bar-e196507` | — | provisional | no | 版面把 newspaper article 和 online survey 呈現為外部網頁資料。 | 使用頁面內的文字和數字；不寫網址、瀏覽器介面或查閱過程。 |
 | 171 | `p4-news-survey-article-from-hong-kong-news-august-30-1983-260a445` | B | provisional | no | 報道在救援翌日刊出，屬接近事件發生時間的來源。 | 使用其確認的事實，不寫 citation。 |

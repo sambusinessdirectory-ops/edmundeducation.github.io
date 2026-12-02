@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-stage3-and-2023-stage4-v1",
-  "scope": "Combined governance revision preserving the 2019 B2 Stage 3 bidirectional seek projection and adding the 2023 B2 Stage 4 authority replacement: 428 atomic text and visual units across Data File pages 5-10, descriptive stable IDs, exact four-prompt analysis, legacy state aliases, restored page-10 source furniture, visible route motion with reduced-motion fallback, preserved Stages 1-3, and an explicit Stage 5 gate",
+  "release": "2016-b2-super-curation-stage5-v3-unified-journey",
+  "scope": "Completed 2016 DSE Paper 3 B2 Super Curation Stages 1–5, including the 241-step continuous-source Stage 4 route and the 133-step Stage 5 journey, merged with the latest governed Paper 3 evidence on main.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -539,7 +539,7 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "f12c8a626bfaed61d52e1c83cdc751a1063c81e99dfc5096c0c5b323f94445bb",
+      "sha256": "fd591fce406187aa5f18b6460bde6fc425264767a1086700d78a2ca7e271c412",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
@@ -1011,6 +1011,456 @@
       ],
       "evidence": "Binds all 19 cue transactions and bilingual transcript turns to the authentic recording with stable identifiers and exact task/note ownership",
       "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE4_EVIDENCE_LEDGER.md",
+      "sha256": "baf95ede65fa017a94e4b867e062731066d2dea5eddfc5e9fef533c22ec7c210",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE4_SOURCE_INVENTORY.md",
+      "sha256": "d95d49bed6c31fa2baa8bdcf2fd2373a937bf25e87472e3e0804fb119d870cd8",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE4_SOURCE_MAPPING.md",
+      "sha256": "9a8a160a41ecd1eed3dcb5bcffdc68fc6879b4a4b95bcb35dc1cbea915de4475",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE5_TASK_CONTRACTS.md",
+      "sha256": "e799f5e11dc6aa460989874efb2e56a2da88538116700a5e475caa79bda113de",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE5_MODEL_EVIDENCE_MAPPING.md",
+      "sha256": "6282d874b877937b4bd61636473c4a170be001b861681858713555919b835e85",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE5_IMPLEMENTATION_REPORT.md",
+      "sha256": "132c1e092f5eef374ffbd89f1cf83036518ef5e8f60f1edfb56e4e984585556c",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2016-b2/index.html",
+      "sha256": "607cf50977585c5e606a0ee8b4c0516d50533e83f634e6d8fab8df5b6100dd0f",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2016-b2/stage4-runtime.js.gz",
+      "sha256": "18ef21694e58441d4fa37e7838cb43e0063e9ba28905a57486a6688e8bd322a0",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2016-b2/stage5-runtime.js.gz",
+      "sha256": "0325b91491801b0cd7840579ff2b9e1b570de9aa9c9c71fc76baebbb5216c814",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2016-b2/super-curation.css",
+      "sha256": "fe3e6a3c792819eaf005af7fe6e76bf81e13358bb0c0a61aacc97558c0b49697",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2016-b2/super-curation-stage5-loader.js",
+      "sha256": "0706840b3a05d121053d02b439cfc8b7418a059ed581dbba131a88b2f0b0dddf",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/e2e-2016-b2-super-curation-part3.mjs",
+      "sha256": "8c736cfd5427ff0c1ddfdf2e8847c197836b3478fd90813e9a144fbf2dbbfba7",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/e2e-2016-b2-super-curation-part4.mjs",
+      "sha256": "63102e7e90061adfba0c943d1ae1421b974a114be0716d076358b61047a1554f",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/e2e-2016-b2-super-curation-part5.mjs",
+      "sha256": "dc7848c16abefe996205bee058db0d3dbb1b2fac7777d5d11e0ac2970caeadd7",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/audit/2016_B2_Paper3_Complete_Source_Reconciled_Line_by_Line_Deep_Analysis_V3.0_2026-12-01.md",
+      "sha256": "04808c4e36882231fbdf97ad26cb1cf8e569883a7a7dcb49ba89aa899ff1f2ed",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/audit/stage4-factline-records.json",
+      "sha256": "0ec1a7323e86496380abebed7ceb4bf71f42dd95203acda7d1b69407e3c2dc7c",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/source/super-curation-stage4-data.js",
+      "sha256": "bcaff4c60c64c417875766a93bc6896542f7c8c4714c7bfc1ceb2800da6ada69",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/source/super-curation-stage4.js",
+      "sha256": "79d0fcbfc9ae3615784f8ece09d8b9134126834c0314e8846c31973997d86bc4",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/source/super-curation-stage5-data.js",
+      "sha256": "4050da4672df2e1c2b3269040d7fc4d19408626beaca7be96102157075863b29",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/source/super-curation-stage5.js",
+      "sha256": "1acbfacb77c30b7d32875fa3f5662477c50a87e2f1a9e909b8657aa63d4fb703",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/build-2016-b2-stage5-runtime.mjs",
+      "sha256": "feb3363fe97c6c4e30dba2a8d9589ba76d01b9bfd1631fa797c53dd8b23cacb9",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/changed-2016-b2-stage5.txt",
+      "sha256": "f2d16f2114d7a7707fc60972ed92e325e75e1b53a5683c752eb063f575e0fafb",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/update-2016-b2-stage5-compliance.mjs",
+      "sha256": "7950f601a3e71ce1df7d9226cb05f56b9c063902bde74b4a691bddff88b6e8d0",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/test-2016-b2-super-curation-part4.mjs",
+      "sha256": "61b37cc76c648cfa217087827f02f9c5084fd9db654ea7e231c892459ad95151",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/test-2016-b2-super-curation-part5.mjs",
+      "sha256": "87689adf11a7e08694776ceeba015f345b9a681c1744479e1a408c9f4f556792",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
     }
   ],
   "verificationCommands": [
@@ -1034,10 +1484,16 @@
     "node tools/test-2015-b2-stage4.mjs",
     "node tools/test-2015-b2-stage5.mjs",
     "node tools/test-2015-b2-stage5-model-preview.mjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <release changed files>"
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <release changed files>",
+    "node tools/test-2016-b2-super-curation-part3.mjs",
+    "node tools/e2e-2016-b2-super-curation-part3.mjs",
+    "node tools/test-2016-b2-super-curation-part4.mjs",
+    "node tools/e2e-2016-b2-super-curation-part4.mjs",
+    "node tools/test-2016-b2-super-curation-part5.mjs",
+    "node tools/e2e-2016-b2-super-curation-part5.mjs"
   ],
   "result": "verified",
-  "revision": "paper3-2018-b2-production-2023-stage4-v1",
+  "revision": "paper3-2016-b2-stage4-v5-continuous-source-runs",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1099,100 +1555,212 @@
       "path": "paper3/2018-b2/index.html",
       "status": "verified",
       "sha256": "d4c6690d6444063677de897f97524f68c94ae768c85900d5a6a7ad84939d9fa4",
-      "requirementIds": ["V7-BOOT-01", "V7-NAV-01", "V7-TEST-01", "V8-SRC-03"],
-      "goldenManualCitations": ["Paper-specific Stage 1-5 assets must load in auditable data-before-controller order with explicit cache versions."],
-      "lineByLineCitations": ["The 2025 reference separates paper data, listening authority, Stage 4 evidence, Stage 5 writing data and reusable runtime behavior."],
-      "verification": ["Loads the complete five-stage 2018 package, retains all 17 native pages and answer fields, and uses the verified selective-Boss/controller cache keys."]
+      "requirementIds": [
+        "V7-BOOT-01",
+        "V7-NAV-01",
+        "V7-TEST-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Paper-specific Stage 1-5 assets must load in auditable data-before-controller order with explicit cache versions."
+      ],
+      "lineByLineCitations": [
+        "The 2025 reference separates paper data, listening authority, Stage 4 evidence, Stage 5 writing data and reusable runtime behavior."
+      ],
+      "verification": [
+        "Loads the complete five-stage 2018 package, retains all 17 native pages and answer fields, and uses the verified selective-Boss/controller cache keys."
+      ]
     },
     {
       "id": "P3-2018-AUDIO",
       "path": "paper3/2018-b2/part-b-podcast.m4a",
       "status": "verified",
       "sha256": "113b9f9dd1100c86e0fc2a21e8e3bf368db0c571984a2b275bceb3c3aeded4a7",
-      "requirementIds": ["V8-SRC-01", "V8-SRC-03", "V7-TEST-01"],
-      "goldenManualCitations": ["Listening cues and pause points must be measured against the authentic paper-specific recording."],
-      "lineByLineCitations": ["The listening stage keeps its recording asset separate from reusable player logic."],
-      "verification": ["The 2018 M4A is the audited recording used by all 20 cue timestamps and browser playback checks."]
+      "requirementIds": [
+        "V8-SRC-01",
+        "V8-SRC-03",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Listening cues and pause points must be measured against the authentic paper-specific recording."
+      ],
+      "lineByLineCitations": [
+        "The listening stage keeps its recording asset separate from reusable player logic."
+      ],
+      "verification": [
+        "The 2018 M4A is the audited recording used by all 20 cue timestamps and browser playback checks."
+      ]
     },
     {
       "id": "P3-2018-RECORDING-PROVENANCE",
       "path": "paper3/2018-b2/recording-provenance.json",
       "status": "verified",
       "sha256": "afa3ec4141b850d66ee78fe25e3fb6b0cb3f1d50d1c982dea56736c13c3148d7",
-      "requirementIds": ["V8-SRC-01", "V8-SRC-03", "V7-TEST-01"],
-      "goldenManualCitations": ["Recording duration, format, provenance and timing method must remain explicit and auditable."],
-      "lineByLineCitations": ["The reference stores recording provenance independently from transcript and cue data."],
-      "verification": ["Records the authentic audio identity, duration, source and manual timestamp-alignment method used by Stage 3."]
+      "requirementIds": [
+        "V8-SRC-01",
+        "V8-SRC-03",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Recording duration, format, provenance and timing method must remain explicit and auditable."
+      ],
+      "lineByLineCitations": [
+        "The reference stores recording provenance independently from transcript and cue data."
+      ],
+      "verification": [
+        "Records the authentic audio identity, duration, source and manual timestamp-alignment method used by Stage 3."
+      ]
     },
     {
       "id": "P3-2018-TRANSCRIPT",
       "path": "paper3/2018-b2/recording-transcript-source.js",
       "status": "verified",
       "sha256": "6a449db4b5f177c7eb6d9bcd1fb010b4a2be3d1eacbc2e5457240f54c02577bb",
-      "requirementIds": ["V8-SRC-01", "V8-SRC-02", "V8-SRC-03", "V7-A11Y-01"],
-      "goldenManualCitations": ["Every listening answer must map to a stable transcript turn and exact distinguishing quotation."],
-      "lineByLineCitations": ["Stable transcript IDs drive targeting without making the transcript window fight manual scrolling."],
-      "verification": ["Contains 103 stable transcript turns and the exact cue targets consumed by the 29-step listening sequence."]
+      "requirementIds": [
+        "V8-SRC-01",
+        "V8-SRC-02",
+        "V8-SRC-03",
+        "V7-A11Y-01"
+      ],
+      "goldenManualCitations": [
+        "Every listening answer must map to a stable transcript turn and exact distinguishing quotation."
+      ],
+      "lineByLineCitations": [
+        "Stable transcript IDs drive targeting without making the transcript window fight manual scrolling."
+      ],
+      "verification": [
+        "Contains 103 stable transcript turns and the exact cue targets consumed by the 29-step listening sequence."
+      ]
     },
     {
       "id": "P3-2018-STAGES1-3-DATA",
       "path": "paper3/2018-b2/super-curation-data.js",
       "status": "verified",
       "sha256": "aad94a980ac1da310ae10009c8448955eca0a8817eaddb642ebd7371a39674e7",
-      "requirementIds": ["V8-SRC-01", "V8-SRC-02", "V8-SRC-03", "V7-STATE-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Boss Letter contracts, classification clues and listening cues must use stable paper-specific IDs and exact sources."],
-      "lineByLineCitations": ["Phrase-level Task marks, numbered mandatory points, green source cues and data-driven listening records follow the reference architecture."],
-      "verification": ["Preserves 40 Stage 1 IDs, 13 Stage 2 steps, 29 Stage 3 steps, 20 cues, five note fields, six source routes and exactly 30 selective Boss Letter marks."]
+      "requirementIds": [
+        "V8-SRC-01",
+        "V8-SRC-02",
+        "V8-SRC-03",
+        "V7-STATE-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Boss Letter contracts, classification clues and listening cues must use stable paper-specific IDs and exact sources."
+      ],
+      "lineByLineCitations": [
+        "Phrase-level Task marks, numbered mandatory points, green source cues and data-driven listening records follow the reference architecture."
+      ],
+      "verification": [
+        "Preserves 40 Stage 1 IDs, 13 Stage 2 steps, 29 Stage 3 steps, 20 cues, five note fields, six source routes and exactly 30 selective Boss Letter marks."
+      ]
     },
     {
       "id": "P3-2018-STAGE4-AUTHORITY",
       "path": "paper3/2018-b2/super-curation-stage4-analysis.js",
       "status": "verified",
       "sha256": "2ecced8abefc6bee6e315d6ffdd181fa7e27eef2b146e52a85a652c0efe11649",
-      "requirementIds": ["V8-SRC-01", "V8-SRC-02", "V8-SRC-03", "V7-TEST-01"],
-      "goldenManualCitations": ["Stage 4 must preserve exact authored evidence, classifications, explanations and source provenance."],
-      "lineByLineCitations": ["Authority data remains separate from source sequence and reusable controller logic."],
-      "verification": ["Supplies the verified 2018 clause-level authority consumed by all 106 original Stage 4 evidence steps."]
+      "requirementIds": [
+        "V8-SRC-01",
+        "V8-SRC-02",
+        "V8-SRC-03",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Stage 4 must preserve exact authored evidence, classifications, explanations and source provenance."
+      ],
+      "lineByLineCitations": [
+        "Authority data remains separate from source sequence and reusable controller logic."
+      ],
+      "verification": [
+        "Supplies the verified 2018 clause-level authority consumed by all 106 original Stage 4 evidence steps."
+      ]
     },
     {
       "id": "P3-2018-STAGE4-DATA",
       "path": "paper3/2018-b2/super-curation-stage4-data.js",
       "status": "verified",
       "sha256": "dfc0baff9dedeb3dfe0c0d3e0655570a8716f74161bef360abeaab93d119e830",
-      "requirementIds": ["V8-SRC-01", "V8-SRC-02", "V8-SRC-03", "V7-STATE-02", "V7-TEST-01"],
-      "goldenManualCitations": ["Stage 4 must keep complete source runs, legal backward detours and relevant previously heard Podcast evidence at the correct task boundary."],
-      "lineByLineCitations": ["Stable descriptive IDs, exact source targets and data-driven sequence records follow the established architecture."],
-      "verification": ["All 106 original step fingerprints remain unchanged; eight visible Podcast review steps create the approved 114-ID sequence with six verified cue/field/transcript mappings."]
+      "requirementIds": [
+        "V8-SRC-01",
+        "V8-SRC-02",
+        "V8-SRC-03",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Stage 4 must keep complete source runs, legal backward detours and relevant previously heard Podcast evidence at the correct task boundary."
+      ],
+      "lineByLineCitations": [
+        "Stable descriptive IDs, exact source targets and data-driven sequence records follow the established architecture."
+      ],
+      "verification": [
+        "All 106 original step fingerprints remain unchanged; eight visible Podcast review steps create the approved 114-ID sequence with six verified cue/field/transcript mappings."
+      ]
     },
     {
       "id": "P3-2018-STAGE5-DATA",
       "path": "paper3/2018-b2/super-curation-stage5-data.js",
       "status": "verified",
       "sha256": "1fdf5b539f255a60a806cbbe5bdf3939693be499f92169bff30d087c70e3c90f",
-      "requirementIds": ["V8-SRC-01", "V8-SRC-02", "V7-STATE-02", "V7-TEST-01"],
-      "goldenManualCitations": ["Writing-stage task briefs, complete models, sentence teaching units and source mappings must be paper-specific and auditable."],
-      "lineByLineCitations": ["Stage 5 keeps complete model essays and focused sentence teaching inside the continuous paper experience."],
-      "verification": ["Defines 122 stable writing steps, 47 model units and all 28 required content points for the continuous Stage 5 experience."]
+      "requirementIds": [
+        "V8-SRC-01",
+        "V8-SRC-02",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Writing-stage task briefs, complete models, sentence teaching units and source mappings must be paper-specific and auditable."
+      ],
+      "lineByLineCitations": [
+        "Stage 5 keeps complete model essays and focused sentence teaching inside the continuous paper experience."
+      ],
+      "verification": [
+        "Defines 122 stable writing steps, 47 model units and all 28 required content points for the continuous Stage 5 experience."
+      ]
     },
     {
       "id": "P3-2018-STYLES",
       "path": "paper3/2018-b2/super-curation.css",
       "status": "verified",
       "sha256": "781da75c72c21f7802667043e139eceebb61b8c944bf5769ed8d7a44cefab46f",
-      "requirementIds": ["V7-BADGE-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01"],
-      "goldenManualCitations": ["All five stages must remain usable in wide desktop, spotlight, non-spotlight and reduced-motion states."],
-      "lineByLineCitations": ["The established dock, rail, transcript, evidence-bank and continuous-writing hierarchy is retained."],
-      "verification": ["Provides the verified wide layout, readable five-stage panels, active transcript treatment, evidence bank and continuous Stage 5 model/writing surfaces."]
+      "requirementIds": [
+        "V7-BADGE-01",
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "All five stages must remain usable in wide desktop, spotlight, non-spotlight and reduced-motion states."
+      ],
+      "lineByLineCitations": [
+        "The established dock, rail, transcript, evidence-bank and continuous-writing hierarchy is retained."
+      ],
+      "verification": [
+        "Provides the verified wide layout, readable five-stage panels, active transcript treatment, evidence bank and continuous Stage 5 model/writing surfaces."
+      ]
     },
     {
       "id": "P3-2018-CONTROLLER",
       "path": "paper3/2018-b2/super-curation.js",
       "status": "verified",
       "sha256": "b48acd591c79e6ee4d4df4e8e3cfb8d2b2bc8ed323e38f980b14c843e1662aa6",
-      "requirementIds": ["V7-NAV-01", "V7-STATE-01", "V7-STATE-02", "V7-MOTION-01", "V7-A11Y-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Stable-ID restoration, cumulative prerequisite state, deterministic focus, free stage navigation and reversible progressive reveal are mandatory."],
-      "lineByLineCitations": ["The reusable controller follows the reference interaction model while keeping all 2018 content in auditable paper-specific data."],
-      "verification": ["Drives 40/13/29/114/122 steps, cumulative direct-stage promotion, transcript/audio behavior, exact note/evidence projection, selective Boss Letter marks and fixed 220px Stage 4 targeting."]
+      "requirementIds": [
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Stable-ID restoration, cumulative prerequisite state, deterministic focus, free stage navigation and reversible progressive reveal are mandatory."
+      ],
+      "lineByLineCitations": [
+        "The reusable controller follows the reference interaction model while keeping all 2018 content in auditable paper-specific data."
+      ],
+      "verification": [
+        "Drives 40/13/29/114/122 steps, cumulative direct-stage promotion, transcript/audio behavior, exact note/evidence projection, selective Boss Letter marks and fixed 220px Stage 4 targeting."
+      ]
     },
     {
       "id": "P3-2019-P3-CONTROLLER",
@@ -1791,47 +2359,61 @@
       "id": "P3-2016-STAGE4-INDEX",
       "path": "paper3/2016-b2/index.html",
       "status": "verified",
-      "sha256": "11833a3bfabb57677e2b88f95d74613f15773418364020e91d7efea7f33aad85",
       "requirementIds": [
-        "V7-BOOT-01",
-        "V7-TEST-01"
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 deterministic boot and released-asset consistency gate"
+        "Golden Manual 2025 B2 v8.2 Stage 4 source-continuous route, cumulative-state, Podcast-boundary, accessibility and responsive contracts"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 production page loads versioned style and controller assets"
+        "2025 Stage 4 native reader, single-route dock, progressive classification, Podcast reading review and evidence-bank architecture; no 2025 answer content copied"
       ],
       "verification": [
-        "The task-colour-audit runtime cache keys plus the two exact printed-source corrections are present in the production 2016 page"
-      ]
+        "Loads the 20261202 v5 continuous-source Stage 4 loader while retaining the native Data File and Question-Answer Book fields."
+      ],
+      "sha256": "607cf50977585c5e606a0ee8b4c0516d50533e83f634e6d8fab8df5b6100dd0f"
     },
     {
       "id": "P3-2016-STAGE4-RUNTIME",
       "path": "paper3/2016-b2/stage4-runtime.js.gz",
       "status": "verified",
-      "sha256": "034c256e9c9f17171779c9809f0bd4e6a3f1766b04035ac25972de09e47541b3",
       "requirementIds": [
+        "V7-GOV-01",
         "V7-SRC-01",
-        "V7-MOTION-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
         "V7-A11Y-01",
-        "V7-TEST-01"
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 semantic reveal, Type 6 permanent red strike, independent current-sentence outline and exact-span release gates"
+        "Golden Manual 2025 B2 v8.2 and Step Arrangement manual: source-continuous A-to-C journey, Podcast reading boundaries, progressive revisions, explicit owner-controlled detour policy, reversible projection and fail-closed completion"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 uses A/B/C colours for answer material, green for context and red pen strikes for rejected spans; the 2016 audit applies the same semantic distinction to complete and mergeable answer material while current focus remains separate"
+        "2025 Stage 4 native-source progression, cumulative marks, evidence bank and Podcast review architecture; 2016 owner ruling disables cross-file visits; no 2025 answer content copied"
       ],
       "verification": [
-        "Production Chromium verifies all 235 V3 records resolve exactly: 50 answer/merge records use task colours (A 13 records/13 ranges, B 19/20, C 18/19); the remaining 30 Type 4 records use 30 pale-green context ranges; the remaining 120 Type 5 records use 115 green hint ranges plus six visual targets; all 35 Type 6 ranges remain in stage4-rejected and non-bankable; current focus uses an independent exact-range outline"
-      ]
+        "235 existing records retain payload SHA-256 c0d92d8d5dcf200ed564a3369e3dfbee62ad1c72210023152d1af1b48ea3425b inside one 241-step route; all eight sources are uninterrupted; routeVisit/routeReturn are rejected; highlights, stamps and bank entries project only through the current cursor; two Podcast reviews, two delayed revisions, zero detours, explicit Stage 4 preview absence, truthful old-state migration, fail-closed audit and the 49-entry final bank pass static and browser regressions."
+      ],
+      "sha256": "18ef21694e58441d4fa37e7838cb43e0063e9ba28905a57486a6688e8bd322a0"
     },
     {
       "id": "P3-2016-STAGE4-LOADER",
       "path": "paper3/2016-b2/super-curation-stage4-loader.js",
       "status": "verified",
-      "sha256": "a43f2da276e0ce076f0ad21e8afbf2b3db7bcb62c4a804563e48ceb3f5c1d463",
+      "sha256": "00764c41dc5b29f0d9fb63243d976d5069d90ead033b9eda4197fa70dd58f90b",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-TEST-01"
@@ -1843,29 +2425,35 @@
         "2025 Stage 4 loader preserves ordered runtime mounting"
       ],
       "verification": [
-        "The loader requests the cache-busted V3 task-colour-audited runtime and retains the existing failure path"
+        "The loader requests the cache-busted 20261202 v5 continuous-source runtime and retains the existing failure path"
       ]
     },
     {
       "id": "P3-2016-STAGE4-STYLES",
       "path": "paper3/2016-b2/super-curation.css",
       "status": "verified",
-      "sha256": "073fb8877e9a2d3b2bd66c5a2489fc3c7f520bdbbf42b12ef070decd8581f185",
       "requirementIds": [
-        "V7-MOTION-01",
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
         "V7-A11Y-01",
         "V7-RESP-01",
-        "V7-TEST-01"
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 semantic-layer distinction, Type 6 exact-span 3 px red strike and independent current-source outline"
+        "Golden Manual 2025 B2 v8.2 Stage 4 native-source annotation, document stamp, accessibility, reduced-motion and responsive contracts; the movable source preview is reserved for Stage 5"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 green context and red pen treatments remain visible beneath the exact current-source outline"
+        "2025 Stage 4 dock/native-source/bank layout, heading-level document classifications, original-source review and established highlight grammar"
       ],
       "verification": [
-        "Static and browser tests confirm Type 4 #dff2d8 pale green, Type 5 #b9e7aa green, Type 6 #c7222c 3 px strikes, no stage4-current Custom Highlight and a transparent dark-green outline layer"
-      ]
+        "Heading-level stamps, native Podcast-field focus, Task A/B/C colours, pale-green Type 4, green Type 5, 3 px red Type 6 source strikes, reduced motion, mobile bounds and explicit absence of Stage 4 preview rules pass browser QA."
+      ],
+      "sha256": "fe3e6a3c792819eaf005af7fe6e76bf81e13358bb0c0a61aacc97558c0b49697"
     },
     {
       "id": "P3-2014-P1-INDEX",
@@ -3002,40 +3590,84 @@
       "path": "paper3/2020-b2/stage5-task-briefs.json",
       "status": "verified",
       "sha256": "1b4bf202cfa13fb444097ae25ba15de5c20f61f80a7546a166a03b175ea74f67",
-      "requirementIds": ["V7-SRC-01", "V7-GOV-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Golden Manual v8.2 requires task/reader/genre/content/source authority before model analysis; the project owner requires this planning authority to remain internal rather than learner-facing"],
-      "lineByLineCitations": ["The 2025 reference separates task authority from rendered model/source steps"],
-      "verification": ["Internal-only JSON records exact Question 8–10 instruction, audience, purpose, permitted sources and canonical model word count; the Stage 5 browser test proves none of the task-brief/planning UI is rendered"]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-GOV-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 requires task/reader/genre/content/source authority before model analysis; the project owner requires this planning authority to remain internal rather than learner-facing"
+      ],
+      "lineByLineCitations": [
+        "The 2025 reference separates task authority from rendered model/source steps"
+      ],
+      "verification": [
+        "Internal-only JSON records exact Question 8–10 instruction, audience, purpose, permitted sources and canonical model word count; the Stage 5 browser test proves none of the task-brief/planning UI is rendered"
+      ]
     },
     {
       "id": "P3-2020-P5-CONTENT-LEDGER",
       "path": "paper3/2020-b2/stage5-content-ledger.json",
       "status": "verified",
       "sha256": "b2f7710c309887ec9b95ea70426fb38d5b5a079321e717ca9a48ee5dafb5fc86",
-      "requirementIds": ["V7-SRC-01", "V7-STATE-02", "V7-TEST-01"],
-      "goldenManualCitations": ["Golden Manual v8.2 requires traceable sentence/evidence mappings and source-visit chronology"],
-      "lineByLineCitations": ["The 2025 Stage 5 architecture binds each stable model unit to explicit source references and presentation marks"],
-      "verification": ["Generated from the released Stage 5 data and asserts 3 tasks, 29 canonical units, 48 evidence references, five pedagogical fields, 29 unique sentence-specific explanations and task/syntax ink phrases"]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 requires traceable sentence/evidence mappings and source-visit chronology"
+      ],
+      "lineByLineCitations": [
+        "The 2025 Stage 5 architecture binds each stable model unit to explicit source references and presentation marks"
+      ],
+      "verification": [
+        "Generated from the released Stage 5 data and asserts 3 tasks, 29 canonical units, 48 evidence references, five pedagogical fields, 29 unique sentence-specific explanations and task/syntax ink phrases"
+      ]
     },
     {
       "id": "P3-2020-P5-DATA",
       "path": "paper3/2020-b2/super-curation-stage5-data.js",
       "status": "verified",
       "sha256": "79c2acb769bd8f28ab35b65d12796e0aa6d8a2179ee4b221dad6760bb7784607",
-      "requirementIds": ["V7-SRC-01", "V7-STATE-02", "V7-TRANS-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Golden Manual v8.2 Stage 5 requires full canonical models, sentence-by-sentence source/pattern analysis, task-colour content and pale-purple structure marks"],
-      "lineByLineCitations": ["The 2025 reference stores paper-specific complete models, model units, evidence references and analysis separately from the renderer"],
-      "verification": ["Exact supplied Task A/B/C models are divided into 10/9/10 stable units with 48 evidence references and unchanged canonical wording. Every unit has unique plain-language 句式地圖, 形式與語意 and 語境與篇章 text; every highlighted syntax phrase is explicitly explained, and the rejected generic 主幹／從句／分詞 and reader/genre boilerplate is absent"]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-TRANS-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 Stage 5 requires full canonical models, sentence-by-sentence source/pattern analysis, task-colour content and pale-purple structure marks"
+      ],
+      "lineByLineCitations": [
+        "The 2025 reference stores paper-specific complete models, model units, evidence references and analysis separately from the renderer"
+      ],
+      "verification": [
+        "Exact supplied Task A/B/C models are divided into 10/9/10 stable units with 48 evidence references and unchanged canonical wording. Every unit has unique plain-language 句式地圖, 形式與語意 and 語境與篇章 text; every highlighted syntax phrase is explicitly explained, and the rejected generic 主幹／從句／分詞 and reader/genre boilerplate is absent"
+      ]
     },
     {
       "id": "P3-2020-P5-RUNTIME",
       "path": "paper3/2020-b2/super-curation-stage5.js",
       "status": "verified",
       "sha256": "6049e4cfcf2654a05caa2895f5e28ef9a78445b19cd54b8004c82a6e28102109",
-      "requirementIds": ["V7-NAV-01", "V7-STATE-01", "V7-STATE-02", "V7-A11Y-01", "V7-RESP-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Golden Manual v8.2 Stage 5 complete-model visibility, explicit source visits/returns, evidence-use marks, stable navigation and independent help/source surfaces"],
-      "lineByLineCitations": ["The inspected 2025 Stage 5 renderer keeps the full model readable while dock focus, evidence bank and source preview update independently"],
-      "verification": ["Chromium passes 125 model/source/return steps with 48/48 evidence references resolved; every Podcast citation carries its corresponding Stage 4 review ID. All 48 source previews, three exact canonical models, 29 units, cumulative Stages 1–4 projection, task/syntax ink, preview, bookmarks/help/spotlight and exclusive 5→4→3 navigation pass with zero browser errors"]
+      "requirementIds": [
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 Stage 5 complete-model visibility, explicit source visits/returns, evidence-use marks, stable navigation and independent help/source surfaces"
+      ],
+      "lineByLineCitations": [
+        "The inspected 2025 Stage 5 renderer keeps the full model readable while dock focus, evidence bank and source preview update independently"
+      ],
+      "verification": [
+        "Chromium passes 125 model/source/return steps with 48/48 evidence references resolved; every Podcast citation carries its corresponding Stage 4 review ID. All 48 source previews, three exact canonical models, 29 units, cumulative Stages 1–4 projection, task/syntax ink, preview, bookmarks/help/spotlight and exclusive 5→4→3 navigation pass with zero browser errors"
+      ]
     },
     {
       "id": "P3-2020-P3-AUDIO",
@@ -4085,260 +4717,606 @@
       "path": "paper3/2017-b2/index.html",
       "status": "verified",
       "sha256": "0bcace08d158a3a44870f8cc19d243bb7054ca8619bfe9fd96506b14915a6d37",
-      "requirementIds": ["V7-BOOT-01", "V7-NAV-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Paper-specific Stage 1–5 authority, runtime and presentation assets load in stable dependency order while the native paper remains intact."],
-      "lineByLineCitations": ["The established reader keeps the original paper as the central surface and mounts each curation layer additively."],
-      "verification": ["The 17-page native reader loads Stage 1–5 cache keys v1/v1/v4/v13/v14/v10/v20/v16 with Stage 5 presentation v8, retains Task 8–10 fields and exposes the complete five-stage route."]
+      "requirementIds": [
+        "V7-BOOT-01",
+        "V7-NAV-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Paper-specific Stage 1–5 authority, runtime and presentation assets load in stable dependency order while the native paper remains intact."
+      ],
+      "lineByLineCitations": [
+        "The established reader keeps the original paper as the central surface and mounts each curation layer additively."
+      ],
+      "verification": [
+        "The 17-page native reader loads Stage 1–5 cache keys v1/v1/v4/v13/v14/v10/v20/v16 with Stage 5 presentation v8, retains Task 8–10 fields and exposes the complete five-stage route."
+      ]
     },
     {
       "id": "P3-2017-AUDIO",
       "path": "paper3/2017-b2/part-b-recording.mp3",
       "status": "verified",
       "sha256": "3ff30f329e83b04488bab941d485be6c6387446ed11867fba861f6e7f105d213",
-      "requirementIds": ["V7-AUDIO-01", "V7-SRC-01"],
-      "goldenManualCitations": ["The authentic paper recording must be retained with explicit provenance and stable cue authority."],
-      "lineByLineCitations": ["The Stage 3 timeline uses the paper-specific audio source rather than copied reference content."],
-      "verification": ["The complete 2017 Part B recording is the audio source used by the verified Stage 3 cue timeline."]
+      "requirementIds": [
+        "V7-AUDIO-01",
+        "V7-SRC-01"
+      ],
+      "goldenManualCitations": [
+        "The authentic paper recording must be retained with explicit provenance and stable cue authority."
+      ],
+      "lineByLineCitations": [
+        "The Stage 3 timeline uses the paper-specific audio source rather than copied reference content."
+      ],
+      "verification": [
+        "The complete 2017 Part B recording is the audio source used by the verified Stage 3 cue timeline."
+      ]
     },
     {
       "id": "P3-2017-PROVENANCE",
       "path": "paper3/2017-b2/recording-provenance.json",
       "status": "verified",
       "sha256": "5db27ef6f43ec4cb440b200b84f5fd14700433d899a59248ff8f34561c51df09",
-      "requirementIds": ["V7-AUDIO-01", "V7-GOV-01"],
-      "goldenManualCitations": ["Audio provenance, source identity and verification must remain auditable."],
-      "lineByLineCitations": ["Recording metadata is stored separately from the Stage 3 interaction runtime."],
-      "verification": ["The provenance record binds the deployed MP3 to its 2017 source and transcript authority."]
+      "requirementIds": [
+        "V7-AUDIO-01",
+        "V7-GOV-01"
+      ],
+      "goldenManualCitations": [
+        "Audio provenance, source identity and verification must remain auditable."
+      ],
+      "lineByLineCitations": [
+        "Recording metadata is stored separately from the Stage 3 interaction runtime."
+      ],
+      "verification": [
+        "The provenance record binds the deployed MP3 to its 2017 source and transcript authority."
+      ]
     },
     {
       "id": "P3-2017-TRANSCRIPT",
       "path": "paper3/2017-b2/recording-transcript-source.js",
       "status": "verified",
       "sha256": "568b60404d0483a17168ffc5c4a5a1e579d46513fa319b54478d5c725e79da87",
-      "requirementIds": ["V7-AUDIO-01", "V7-SRC-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Transcript rows and timestamps must be paper-specific, aligned and independently auditable."],
-      "lineByLineCitations": ["The transcript authority is separate from the player and cue projection."],
-      "verification": ["The deployed authority contains the verified bilingual Stage 3 transcript rows and cue-alignment source."]
+      "requirementIds": [
+        "V7-AUDIO-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Transcript rows and timestamps must be paper-specific, aligned and independently auditable."
+      ],
+      "lineByLineCitations": [
+        "The transcript authority is separate from the player and cue projection."
+      ],
+      "verification": [
+        "The deployed authority contains the verified bilingual Stage 3 transcript rows and cue-alignment source."
+      ]
     },
     {
       "id": "P3-2017-P1-DATA",
       "path": "paper3/2017-b2/super-curation-stage1-data.js",
       "status": "verified",
       "sha256": "c8e49c4d8c9af8f5732fb4282b3af8c91d0f916ae60d3205a40d59a1071e4f7b",
-      "requirementIds": ["V7-SRC-01", "V7-NAV-01", "V7-STATE-02"],
-      "goldenManualCitations": ["Stage 1 task requirements must use stable IDs and paper-specific Boss-letter authority."],
-      "lineByLineCitations": ["Task extraction is data-driven and separate from runtime rendering."],
-      "verification": ["All 44 Stage 1 requirement steps and six routes pass the static and browser regressions."]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-02"
+      ],
+      "goldenManualCitations": [
+        "Stage 1 task requirements must use stable IDs and paper-specific Boss-letter authority."
+      ],
+      "lineByLineCitations": [
+        "Task extraction is data-driven and separate from runtime rendering."
+      ],
+      "verification": [
+        "All 44 Stage 1 requirement steps and six routes pass the static and browser regressions."
+      ]
     },
     {
       "id": "P3-2017-P2-DATA",
       "path": "paper3/2017-b2/super-curation-stage2-data.js",
       "status": "verified",
       "sha256": "07687780a910800f48bf8fd9b48a77e920c6eb5df8692b673e5953d42053577f",
-      "requirementIds": ["V7-SRC-01", "V7-NAV-01", "V7-STATE-02"],
-      "goldenManualCitations": ["Stage 2 classification must preserve the native written-source inventory and stable cumulative projection."],
-      "lineByLineCitations": ["Source classification is stored independently from reading and sentence-task state."],
-      "verification": ["All 15 source classifications plus completion pass the static regression and remain freely accessible."]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-02"
+      ],
+      "goldenManualCitations": [
+        "Stage 2 classification must preserve the native written-source inventory and stable cumulative projection."
+      ],
+      "lineByLineCitations": [
+        "Source classification is stored independently from reading and sentence-task state."
+      ],
+      "verification": [
+        "All 15 source classifications plus completion pass the static regression and remain freely accessible."
+      ]
     },
     {
       "id": "P3-2017-P3-DATA",
       "path": "paper3/2017-b2/super-curation-stage3-data.js",
       "status": "verified",
       "sha256": "716634a4e2472f7eb43c313287941fe646b2fd84a285da323aba57ecdbe46df8",
-      "requirementIds": ["V7-AUDIO-01", "V7-NAV-01", "V7-STATE-02", "V7-TEST-01"],
-      "goldenManualCitations": ["Stage 3 must bind stable listening cues to the authentic recording and bilingual transcript."],
-      "lineByLineCitations": ["Cue data, transcript authority and runtime playback remain separate."],
-      "verification": ["The verified Stage 3 package contains 16 cues, 92 bilingual transcript rows and the complete 20-step route."]
+      "requirementIds": [
+        "V7-AUDIO-01",
+        "V7-NAV-01",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Stage 3 must bind stable listening cues to the authentic recording and bilingual transcript."
+      ],
+      "lineByLineCitations": [
+        "Cue data, transcript authority and runtime playback remain separate."
+      ],
+      "verification": [
+        "The verified Stage 3 package contains 16 cues, 92 bilingual transcript rows and the complete 20-step route."
+      ]
     },
     {
       "id": "P3-2017-P4-DATA",
       "path": "paper3/2017-b2/super-curation-stage4-data.js",
       "status": "verified",
       "sha256": "e4ff28941132fbb90a1b68aed69d38f653437f2415646839435415c9e95522a8",
-      "requirementIds": ["V7-SRC-01", "V7-STATE-02", "V7-TEST-01"],
-      "goldenManualCitations": ["Stage 4 freezes the complete paper-specific source inventory, independent task authority and legal backward detours."],
-      "lineByLineCitations": ["Source metadata, chronology and task classification use stable data records."],
-      "verification": ["The authority contains 424 analysis units, 278 Data File units, 23 repairs, 17 sources and the independently approved A→B→C route."]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Stage 4 freezes the complete paper-specific source inventory, independent task authority and legal backward detours."
+      ],
+      "lineByLineCitations": [
+        "Source metadata, chronology and task classification use stable data records."
+      ],
+      "verification": [
+        "The authority contains 424 analysis units, 278 Data File units, 23 repairs, 17 sources and the independently approved A→B→C route."
+      ]
     },
     {
       "id": "P3-2017-P4-BUILDER",
       "path": "paper3/2017-b2/super-curation-stage4.js",
       "status": "verified",
       "sha256": "f32802f569ccbebe8785a311bc87160ad8ac579c580b9df53f817bbf78f9a0aa",
-      "requirementIds": ["V7-SRC-01", "V7-NAV-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Complete-source runs, explicit review boundaries and backward-only evidence detours determine the final route."],
-      "lineByLineCitations": ["Exact source targets, stable IDs and detour/return pairs mirror the established architecture."],
-      "verification": ["The 240-step route contains 220 document source units, four visit/return pairs, three Task A and six Task B podcast-argument readings, two cumulative reviews and one final audit; all nine podcast targets and all retained document targets resolve with zero unresolved mappings."]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Complete-source runs, explicit review boundaries and backward-only evidence detours determine the final route."
+      ],
+      "lineByLineCitations": [
+        "Exact source targets, stable IDs and detour/return pairs mirror the established architecture."
+      ],
+      "verification": [
+        "The 240-step route contains 220 document source units, four visit/return pairs, three Task A and six Task B podcast-argument readings, two cumulative reviews and one final audit; all nine podcast targets and all retained document targets resolve with zero unresolved mappings."
+      ]
     },
     {
       "id": "P3-2017-CONTROLLER",
       "path": "paper3/2017-b2/super-curation.js",
       "status": "verified",
       "sha256": "d25aea05d16d9cc70eb93f39e3b5d7f93e55e06c6214247d39bbff50b1a11c04",
-      "requirementIds": ["V7-NAV-01", "V7-STATE-02", "V7-A11Y-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Stable-ID migration, reversible cumulative projection, free navigation and aggregate completion are required."],
-      "lineByLineCitations": ["The established controller pattern keeps durable state separate from the active viewing position."],
-      "verification": ["Stages 1–4 remain freely selectable; schema 6 preserves prior stable IDs but requires the nine new podcast-reading IDs before completion; each Stage 4 podcast step opens the original note evidence and transfers its A/B argument progressively without replay; Task C receives no invented podcast material; all 112 Type 6 targets remain rewind-safe; Stage 5 receives exactly 240 approved IDs without corrupting learner state."]
+      "requirementIds": [
+        "V7-NAV-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Stable-ID migration, reversible cumulative projection, free navigation and aggregate completion are required."
+      ],
+      "lineByLineCitations": [
+        "The established controller pattern keeps durable state separate from the active viewing position."
+      ],
+      "verification": [
+        "Stages 1–4 remain freely selectable; schema 6 preserves prior stable IDs but requires the nine new podcast-reading IDs before completion; each Stage 4 podcast step opens the original note evidence and transfers its A/B argument progressively without replay; Task C receives no invented podcast material; all 112 Type 6 targets remain rewind-safe; Stage 5 receives exactly 240 approved IDs without corrupting learner state."
+      ]
     },
     {
       "id": "P3-2017-STYLES",
       "path": "paper3/2017-b2/super-curation.css",
       "status": "verified",
       "sha256": "604ff290f08bd7e9aec273fd35e514d86547e5f4d633bd2f7858f421918123db",
-      "requirementIds": ["V7-A11Y-01", "V7-RESP-01", "V7-MOTION-01"],
-      "goldenManualCitations": ["Evidence meaning may not rely on colour alone; wide, responsive and reduced-motion states must remain usable."],
-      "lineByLineCitations": ["The dock, source surface and evidence bank preserve the established three-column hierarchy."],
-      "verification": ["Exact source fills, rejection strikes, dock controls and responsive states remain readable across the verified viewports."]
+      "requirementIds": [
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-MOTION-01"
+      ],
+      "goldenManualCitations": [
+        "Evidence meaning may not rely on colour alone; wide, responsive and reduced-motion states must remain usable."
+      ],
+      "lineByLineCitations": [
+        "The dock, source surface and evidence bank preserve the established three-column hierarchy."
+      ],
+      "verification": [
+        "Exact source fills, rejection strikes, dock controls and responsive states remain readable across the verified viewports."
+      ]
     },
     {
       "id": "P3-2017-P5-DATA",
       "path": "paper3/2017-b2/super-curation-stage5-data.js",
       "status": "verified",
       "sha256": "4a6be8c66859494b174911999b47eb8b9b50b47c71fb27f81fba45e0a575845d",
-      "requirementIds": ["V7-SRC-01", "V7-STATE-02", "V7-TEST-01"],
-      "goldenManualCitations": ["Writing-stage model provenance, evidence ledgers and stable step IDs must be paper-specific and auditable."],
-      "lineByLineCitations": ["Task-specific evidence and model units are separated from the Stage 5 renderer."],
-      "verification": ["151 stable steps, 31 sentence/heading units, 53 source visits and returns, 27 content points and five retained pedagogical fields pass the static audit."]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Writing-stage model provenance, evidence ledgers and stable step IDs must be paper-specific and auditable."
+      ],
+      "lineByLineCitations": [
+        "Task-specific evidence and model units are separated from the Stage 5 renderer."
+      ],
+      "verification": [
+        "151 stable steps, 31 sentence/heading units, 53 source visits and returns, 27 content points and five retained pedagogical fields pass the static audit."
+      ]
     },
     {
       "id": "P3-2017-P5-RUNTIME",
       "path": "paper3/2017-b2/super-curation-stage5.js",
       "status": "verified",
       "sha256": "4855fbbc1e56e06809fe5f60ef1295adb3e1e31416fb7615218aad854465d5e0",
-      "requirementIds": ["V7-NAV-01", "V7-STATE-02", "V7-A11Y-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Stage 5 source visits are explicit stable steps and evidence-use projection must survive rewind and reload."],
-      "lineByLineCitations": ["The model remains readable while the teaching dock, bank and bounded source preview update independently."],
-      "verification": ["All 151 steps pass forward/reverse traversal; Task A 29/29, Task B 14/14 and Task C 11/11 banks become fully red and remain red after rewind; all 53 source previews and responsive layouts pass."]
+      "requirementIds": [
+        "V7-NAV-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Stage 5 source visits are explicit stable steps and evidence-use projection must survive rewind and reload."
+      ],
+      "lineByLineCitations": [
+        "The model remains readable while the teaching dock, bank and bounded source preview update independently."
+      ],
+      "verification": [
+        "All 151 steps pass forward/reverse traversal; Task A 29/29, Task B 14/14 and Task C 11/11 banks become fully red and remain red after rewind; all 53 source previews and responsive layouts pass."
+      ]
     },
     {
       "id": "P3-2017-P5-STYLES",
       "path": "paper3/2017-b2/super-curation-stage5.css",
       "status": "verified",
       "sha256": "fd23298d26015f4a096f62f435cdd32478073a91ae059e3f23a128734f06cef7",
-      "requirementIds": ["V7-A11Y-01", "V7-RESP-01", "V7-MOTION-01"],
-      "goldenManualCitations": ["The Stage 5 teaching dock, complete model and evidence bank must remain usable across desktop, narrow and zoomed views."],
-      "lineByLineCitations": ["Task-colour keywords, structure marks and semantic source strokes follow the established presentation grammar."],
-      "verification": ["Twenty wide, responsive and zoom-equivalent screenshots verify the three-card dock, full essay, task bank and source-preview states; the production 390px evidence-bank header clears the current sentence without overlap."]
+      "requirementIds": [
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-MOTION-01"
+      ],
+      "goldenManualCitations": [
+        "The Stage 5 teaching dock, complete model and evidence bank must remain usable across desktop, narrow and zoomed views."
+      ],
+      "lineByLineCitations": [
+        "Task-colour keywords, structure marks and semantic source strokes follow the established presentation grammar."
+      ],
+      "verification": [
+        "Twenty wide, responsive and zoom-equivalent screenshots verify the three-card dock, full essay, task bank and source-preview states; the production 390px evidence-bank header clears the current sentence without overlap."
+      ]
     },
     {
       "id": "P3-2023-STAGE4-INDEX",
       "path": "paper3/2023-b2/curation/index.html",
       "status": "verified",
       "sha256": "027eb708acfdf1adac83956b844c21ee2df7de19439b1027f83ba33024cade13",
-      "requirementIds": ["V7-GOV-01", "V7-NAV-01", "V7-STATE-01", "V7-TEST-01", "V8-SRC-03"],
-      "goldenManualCitations": ["The deployable reader must embed the governed paper-specific unit ledger, retain cumulative earlier-stage state and stop at the approved stage boundary."],
-      "lineByLineCitations": ["The 2025 reference keeps the stage rail, source surface, exact analysis card and cumulative state inside one production reader."],
-      "verification": ["The deterministic builder embeds all 428 authority units, 14 visual selectors, the restored page-10 source surface and the explicit Stage 5 gate; static validation and the 428-forward/428-reverse Safari gate pass."]
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-TEST-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "The deployable reader must embed the governed paper-specific unit ledger, retain cumulative earlier-stage state and stop at the approved stage boundary."
+      ],
+      "lineByLineCitations": [
+        "The 2025 reference keeps the stage rail, source surface, exact analysis card and cumulative state inside one production reader."
+      ],
+      "verification": [
+        "The deterministic builder embeds all 428 authority units, 14 visual selectors, the restored page-10 source surface and the explicit Stage 5 gate; static validation and the 428-forward/428-reverse Safari gate pass."
+      ]
     },
     {
       "id": "P3-2023-STAGE4-LESSON",
       "path": "paper3/2023-b2/curation/lesson.js",
       "status": "verified",
       "sha256": "2868f79c7ec5c69c6e816f372e377a154973d49c7398e536f95baf9dcd2d67ed",
-      "requirementIds": ["V7-STATE-01", "V7-STATE-02", "V8-SRC-03"],
-      "goldenManualCitations": ["Stable descriptive source-unit IDs, not numerical positions alone, must own progress and migration state."],
-      "lineByLineCitations": ["The reference architecture resolves the active source unit through a stable teaching key."],
-      "verification": ["Stage 4 keys resolve to generated sourceUnitId values while all earlier-stage key paths remain unchanged; JavaScript syntax and ledger checks pass."]
+      "requirementIds": [
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Stable descriptive source-unit IDs, not numerical positions alone, must own progress and migration state."
+      ],
+      "lineByLineCitations": [
+        "The reference architecture resolves the active source unit through a stable teaching key."
+      ],
+      "verification": [
+        "Stage 4 keys resolve to generated sourceUnitId values while all earlier-stage key paths remain unchanged; JavaScript syntax and ledger checks pass."
+      ]
     },
     {
       "id": "P3-2023-STAGE4-SHELL",
       "path": "paper3/2023-b2/curation/reference-shell.js",
       "status": "verified",
       "sha256": "e65f8ff7d7e59ec6dfa50a51f71f33ee422b56100e56114d522c8e9fac3faabc",
-      "requirementIds": ["V7-SRC-01", "V7-A11Y-01", "V7-NAV-01", "V8-SRC-03"],
-      "goldenManualCitations": ["Every learner-facing unit must expose its exact source, translation, semantic type, answer status and the approved analysis prompts without relying on colour alone."],
-      "lineByLineCitations": ["The reference analysis card keeps the active source phrase, task/type label and teaching explanation adjacent to the source."],
-      "verification": ["Safari verifies authority provenance/search fields, explicit type and answer-status labels, exactly four prompts, descriptive ID, visual-target support, and restored translation preference at all tested positions."]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-A11Y-01",
+        "V7-NAV-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Every learner-facing unit must expose its exact source, translation, semantic type, answer status and the approved analysis prompts without relying on colour alone."
+      ],
+      "lineByLineCitations": [
+        "The reference analysis card keeps the active source phrase, task/type label and teaching explanation adjacent to the source."
+      ],
+      "verification": [
+        "Safari verifies authority provenance/search fields, explicit type and answer-status labels, exactly four prompts, descriptive ID, visual-target support, and restored translation preference at all tested positions."
+      ]
     },
     {
       "id": "P3-2023-STAGE4-CURATION-STYLES",
       "path": "paper3/2023-b2/curation/reference/curation.css",
       "status": "verified",
       "sha256": "99fd6b74a286b18b9c35229d5e3fc9dd398fc19735e585b6d1bc210e1bc6a17b",
-      "requirementIds": ["V7-A11Y-01", "V7-RESP-01"],
-      "goldenManualCitations": ["Semantic type and answer status require readable text labels and a stable analysis hierarchy."],
-      "lineByLineCitations": ["The reference dock presents the active explanation as a compact, readable teaching card."],
-      "verification": ["Static CSS verification confirms separate authority-status and four-prompt treatments; 15 Safari desktop captures verify the rendered hierarchy."]
+      "requirementIds": [
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Semantic type and answer status require readable text labels and a stable analysis hierarchy."
+      ],
+      "lineByLineCitations": [
+        "The reference dock presents the active explanation as a compact, readable teaching card."
+      ],
+      "verification": [
+        "Static CSS verification confirms separate authority-status and four-prompt treatments; 15 Safari desktop captures verify the rendered hierarchy."
+      ]
     },
     {
       "id": "P3-2023-CUMULATIVE-PODCAST",
       "path": "paper3/2023-b2/curation/podcast-v7.js",
       "status": "verified",
       "sha256": "d7a05bacef2ce24ffbfd67cb1bdcf321d3d492082fb1724952077990883c0d9d",
-      "requirementIds": ["V7-MEDIA-03", "V7-NOTE-02", "V7-STATE-01", "V7-STATE-02"],
-      "goldenManualCitations": ["Later-stage cumulative projection must use deterministic cue completion and generated-note state without falsely moving a normal fresh Stage 3 entry past Cue 1."],
-      "lineByLineCitations": ["The 2025 Podcast controller separates current playback position, completed cue projection and generated notes so later stages can reuse reached evidence safely."],
-      "verification": ["Direct Stage 3 remains at Cue 1 with empty notes; direct Stage 4/5 stores Cue 17 completion, all generated note fields and a reload-safe V7 audio snapshot."]
+      "requirementIds": [
+        "V7-MEDIA-03",
+        "V7-NOTE-02",
+        "V7-STATE-01",
+        "V7-STATE-02"
+      ],
+      "goldenManualCitations": [
+        "Later-stage cumulative projection must use deterministic cue completion and generated-note state without falsely moving a normal fresh Stage 3 entry past Cue 1."
+      ],
+      "lineByLineCitations": [
+        "The 2025 Podcast controller separates current playback position, completed cue projection and generated notes so later stages can reuse reached evidence safely."
+      ],
+      "verification": [
+        "Direct Stage 3 remains at Cue 1 with empty notes; direct Stage 4/5 stores Cue 17 completion, all generated note fields and a reload-safe V7 audio snapshot."
+      ]
     },
     {
       "id": "P3-2023-STAGE4-CONTROLLER",
       "path": "paper3/2023-b2/curation/reference/interactions.js",
       "status": "verified",
       "sha256": "d6bf2fb06079776e9778b9b2be86759fc4eec6396bb9a2c2c1c15179fb7510d1",
-      "requirementIds": ["V7-NAV-01", "V7-PROG-01", "V7-STATE-01", "V7-STATE-02", "V7-NOTE-02"],
-      "goldenManualCitations": ["Earlier-stage state must remain cumulative, final-stage completion must persist, and an unapproved next stage must not be entered."],
-      "lineByLineCitations": ["The established stage rail separates saved completion from the active unit and preserves prerequisite work on direct entry."],
-      "verification": ["Safari verifies prerequisite projection, real keyboard Next/Previous, first/middle/final reloads, final completion persistence, reload-safe disabled Next, and disabled Stage 5 rail/filter."]
+      "requirementIds": [
+        "V7-NAV-01",
+        "V7-PROG-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-NOTE-02"
+      ],
+      "goldenManualCitations": [
+        "Earlier-stage state must remain cumulative, final-stage completion must persist, and an unapproved next stage must not be entered."
+      ],
+      "lineByLineCitations": [
+        "The established stage rail separates saved completion from the active unit and preserves prerequisite work on direct entry."
+      ],
+      "verification": [
+        "Safari verifies prerequisite projection, real keyboard Next/Previous, first/middle/final reloads, final completion persistence, reload-safe disabled Next, and disabled Stage 5 rail/filter."
+      ]
     },
     {
       "id": "P3-2023-STAGE4-LAYOUT",
       "path": "paper3/2023-b2/curation/reference/layout.js",
       "status": "verified",
       "sha256": "6ecb8992fe577e0f8ef5b87f4a64e362a9016221ac0c9a30d591a9d5ad772eec",
-      "requirementIds": ["V7-SRC-01", "V8-SRC-03"],
-      "goldenManualCitations": ["Candidate-visible source surfaces and meaningful visual elements must be preserved and independently targetable."],
-      "lineByLineCitations": ["The reference reader keeps the authentic page surface as the focus target rather than replacing it with a summary."],
-      "verification": ["Page 10 contains both authority emoticons, the end-of-Data-File notice, source acknowledgement and footer; all 14 visual selectors resolve in the static parser."]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Candidate-visible source surfaces and meaningful visual elements must be preserved and independently targetable."
+      ],
+      "lineByLineCitations": [
+        "The reference reader keeps the authentic page surface as the focus target rather than replacing it with a summary."
+      ],
+      "verification": [
+        "Page 10 contains both authority emoticons, the end-of-Data-File notice, source acknowledgement and footer; all 14 visual selectors resolve in the static parser."
+      ]
     },
     {
       "id": "P3-2023-STAGE4-NATIVE-STYLES",
       "path": "paper3/2023-b2/curation/reference/native.css",
       "status": "verified",
       "sha256": "bd5659e3fe197c400907840bab0461aa41f6fc7a1ddf0ef9224911c601e76acc",
-      "requirementIds": ["V7-A11Y-01", "V7-MOTION-01", "V8-SRC-03"],
-      "goldenManualCitations": ["Visual units require visible focus that does not depend on colour alone, and reduced-motion users require an immediate alternative."],
-      "lineByLineCitations": ["The active native source target remains visibly outlined while necessary page context stays readable."],
-      "verification": ["Static CSS checks confirm visual-target outline, restored emoticon/footer styling and reduced-motion handling; Safari captures verify the live desktop surface."]
+      "requirementIds": [
+        "V7-A11Y-01",
+        "V7-MOTION-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Visual units require visible focus that does not depend on colour alone, and reduced-motion users require an immediate alternative."
+      ],
+      "lineByLineCitations": [
+        "The active native source target remains visibly outlined while necessary page context stays readable."
+      ],
+      "verification": [
+        "Static CSS checks confirm visual-target outline, restored emoticon/footer styling and reduced-motion handling; Safari captures verify the live desktop surface."
+      ]
     },
     {
       "id": "P3-2023-STAGE4-SOURCE-FOCUS",
       "path": "paper3/2023-b2/curation/reference/source-focus.js",
       "status": "verified",
       "sha256": "80387959cf55f33796f96ed4a3e70583c05462d21e764eff3b21676f733ae61d",
-      "requirementIds": ["V7-NAV-01", "V7-MOTION-01", "V7-A11Y-01"],
-      "goldenManualCitations": ["A route must visibly move to the target and back while respecting reduced-motion preferences and restoring the original teaching position."],
-      "lineByLineCitations": ["The reference source focus moves the active page/phrase into view and preserves explicit visit/return phases."],
-      "verification": ["Safari asserts the page-6 to page-8 visit and page-8 to page-6 return after each motion settles; static inspection verifies the immediate reduced-motion alternative."]
+      "requirementIds": [
+        "V7-NAV-01",
+        "V7-MOTION-01",
+        "V7-A11Y-01"
+      ],
+      "goldenManualCitations": [
+        "A route must visibly move to the target and back while respecting reduced-motion preferences and restoring the original teaching position."
+      ],
+      "lineByLineCitations": [
+        "The reference source focus moves the active page/phrase into view and preserves explicit visit/return phases."
+      ],
+      "verification": [
+        "Safari asserts the page-6 to page-8 visit and page-8 to page-6 return after each motion settles; static inspection verifies the immediate reduced-motion alternative."
+      ]
     },
     {
       "id": "P3-2023-STAGE4-UNITS",
       "path": "paper3/2023-b2/curation/source-units.js",
       "status": "verified",
       "sha256": "49277b11f02f14b4c91a4053809c757cd8db9a0ba1d95381e54dd34460ebd4a5",
-      "requirementIds": ["V7-SRC-01", "V7-STATE-01", "V7-TEST-01", "V8-SRC-03"],
-      "goldenManualCitations": ["Every source clause, fragment and meaningful visual must map to one learner-facing unit or a documented exclusion, with one type, one answer status and four approved prompts."],
-      "lineByLineCitations": ["The 2025 reference advances through atomic source units and keeps paper-specific evidence separate from shared controller logic."],
-      "verification": ["The exhaustive validator passes 428 unique descriptive IDs, 414 text units, 14 visual units, exact page/type/status totals, four prompts each, ordered source matching and legacy aliases."]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-TEST-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Every source clause, fragment and meaningful visual must map to one learner-facing unit or a documented exclusion, with one type, one answer status and four approved prompts."
+      ],
+      "lineByLineCitations": [
+        "The 2025 reference advances through atomic source units and keeps paper-specific evidence separate from shared controller logic."
+      ],
+      "verification": [
+        "The exhaustive validator passes 428 unique descriptive IDs, 414 text units, 14 visual units, exact page/type/status totals, four prompts each, ordered source matching and legacy aliases."
+      ]
     },
     {
       "id": "P3-2023-STAGE4-LEDGER",
       "path": "paper3/2023-b2/stage4-evidence-ledger.json",
       "status": "verified",
       "sha256": "3197175884b0c2d81e838c3db91181c938bfb3406517e5353c77d4b45a01c7ea",
-      "requirementIds": ["V7-GOV-01", "V7-SRC-01", "V7-TEST-01", "V8-SRC-03"],
-      "goldenManualCitations": ["A complete provenance-labelled source-unit ledger, not a count alone, is required before completion can be claimed."],
-      "lineByLineCitations": ["Paper-specific evidence records retain source, target, task/type, answer action and originating teaching step."],
-      "verification": ["The generated JSON contains all 428 records with source/page/target/translation/type/status/prompts/order and authority SHA; certification and all three human reviews are truthfully NOT RUN."]
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "A complete provenance-labelled source-unit ledger, not a count alone, is required before completion can be claimed."
+      ],
+      "lineByLineCitations": [
+        "Paper-specific evidence records retain source, target, task/type, answer action and originating teaching step."
+      ],
+      "verification": [
+        "The generated JSON contains all 428 records with source/page/target/translation/type/status/prompts/order and authority SHA; certification and all three human reviews are truthfully NOT RUN."
+      ]
     },
     {
       "id": "P3-2023-STAGE4-CROSS-BROWSER-GATE",
       "path": "tools/check-2023-b2-v7.cjs",
       "status": "verified",
       "sha256": "4705dd431dc1e47b287b2373d96853931b260efb984b61f6628cf081f02d6f14",
-      "requirementIds": ["V7-TEST-01", "V7-TEST-02", "V7-NAV-01", "V7-STATE-01", "V7-MEDIA-03", "V8-SRC-03"],
-      "goldenManualCitations": ["Acceptance must exercise the real production page, complete atomic source inventory, direct-stage preservation, reload recovery, audio state, source routes and the approved stage boundary."],
-      "lineByLineCitations": ["The production-reference pattern validates cumulative projection, every atomic unit, forward state, restored state and cross-browser listening independently."],
-      "verification": ["The CI gate now requires 428 unique authority units, 414 text targets, 14 visual targets, exact page totals, every unit through real Next routing, final completion without Stage 5, and the unchanged Chromium/Firefox/WebKit Stage 1-3 Podcast contracts."]
+      "requirementIds": [
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-MEDIA-03",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Acceptance must exercise the real production page, complete atomic source inventory, direct-stage preservation, reload recovery, audio state, source routes and the approved stage boundary."
+      ],
+      "lineByLineCitations": [
+        "The production-reference pattern validates cumulative projection, every atomic unit, forward state, restored state and cross-browser listening independently."
+      ],
+      "verification": [
+        "The CI gate now requires 428 unique authority units, 414 text targets, 14 visual targets, exact page totals, every unit through real Next routing, final completion without Stage 5, and the unchanged Chromium/Firefox/WebKit Stage 1-3 Podcast contracts."
+      ]
+    },
+    {
+      "id": "P3-2016-STAGE4-ROUTE",
+      "path": "tools/paper3/2016-b2/route/stage4-approved-route.json",
+      "status": "verified",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Step Arrangement manual §§34–45: learner-knowledge route derivation, complete-source continuity, owner approval, independent oracle, stable-ID migration and count-last construction"
+      ],
+      "lineByLineCitations": [
+        "2025 guide: the Data File sequence follows the document being read even when task meaning changes; visible marks rebuild from the current position"
+      ],
+      "verification": [
+        "Eight source runs contain all 235 evidence IDs once in authored order; the 241-step count is derived after assembly; detours are empty; routeVisit/routeReturn are prohibited; owner approval and obsolete-step migration are explicit."
+      ],
+      "sha256": "a90c5783d2afcfb547c66c1d2e407835a4e7c62f0f74ded117703242fbcdacd9"
+    },
+    {
+      "id": "P3-2016-STAGE5-LOADER",
+      "path": "paper3/2016-b2/super-curation-stage5-loader.js",
+      "status": "verified",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 full-essay Stage 5, cumulative-state, source-return, accessibility and responsive contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 5 complete-model visibility, unit focus, evidence-bank use and source-return architecture; no 2025 answer content copied"
+      ],
+      "verification": [
+        "Waits for Stage 4, decompresses the local governed bundle and mounts without missing resources."
+      ],
+      "sha256": "0706840b3a05d121053d02b439cfc8b7418a059ed581dbba131a88b2f0b0dddf"
+    },
+    {
+      "id": "P3-2016-STAGE5-RUNTIME",
+      "path": "paper3/2016-b2/stage5-runtime.js.gz",
+      "status": "verified",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 full-essay Stage 5, cumulative-state, source-return, accessibility and responsive contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 5 complete-model visibility, unit focus, evidence-bank use and source-return architecture; no 2025 answer content copied"
+      ],
+      "verification": [
+        "One 133-step A-to-C journey, 35 exact supplied model units, 49 automatic source visits, 49 paired returns, exact navy source marks, v1/v2 migration and one persistent stable cursor pass static/browser acceptance."
+      ],
+      "sha256": "0325b91491801b0cd7840579ff2b9e1b570de9aa9c9c71fc76baebbb5216c814"
     }
   ]
 }

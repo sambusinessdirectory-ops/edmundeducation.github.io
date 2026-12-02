@@ -5,7 +5,7 @@
   "architectureVersion": "golden-manual-2025-b2-v8.2-stage4-v3-task-colour-audit",
   "storageKey": "edmund-2016-b2-super-curation-stage4-v2",
   "generatedFrom": "2016_B2_Paper3_Complete_Source_Reconciled_Line_by_Line_Deep_Analysis_V3.0_2026-12-01.md",
-  "sourceSha256": "3b3e06c4e54cb52b49427e21216898c687501c9d1fa0821eaeb5e9cdd145b44f",
+  "sourceSha256": "04808c4e36882231fbdf97ad26cb1cf8e569883a7a7dcb49ba89aa899ff1f2ed",
   "generatedAt": "2026-12-01",
   "sources": [
     {
@@ -4693,19 +4693,19 @@
       "heading": "“Now, after 1990 you moved to your present home in Fanling.”",
       "excerpt": "“Now, after 1990 you moved to your present home in Fanling.”",
       "translation": "「1990 年後，你搬到粉嶺現居住所。」",
-      "type": 6,
-      "typeLabel": "6 不採用／個人搬遷",
-      "decision": "不寫入答案",
+      "type": 2,
+      "typeLabel": "2 Task 9 直接可用／村民搬遷",
+      "decision": "可選內容點",
       "analysis": {
         "meaning": "Mrs Wang 在村落被水塘淹沒後搬往 Fanling。",
-        "use": "只引出她適應城市生活的個人故事。",
-        "rationale": "Task 9 要介紹 farmhouse、village facts 和 cupboard，不要求居民近況。",
-        "treatment": "省略整段搬到粉嶺後的生活資料。"
+        "use": "它把 1990 年村落消失的歷史事件連到一名原居民的實際搬遷，屬可用的人文角度。",
+        "rationale": "Task 9 要介紹 Wang Chung Village 的有趣資料；村民在水塘興建後搬離是相關事實，但不是 farmhouse 或 cupboard 的必須點。",
+        "treatment": "可與 `difficult to adapt to city life` 合併成一句簡短的人文補充；篇幅不足時可刪。"
       },
       "visual": false,
       "task": "B",
-      "bankEligible": false,
-      "status": "rejected",
+      "bankEligible": true,
+      "status": "confirmed",
       "matchParts": [
         "Now, after 1990 you moved to your present home in Fanling."
       ],
@@ -4728,9 +4728,9 @@
       "decision": "只作指路",
       "analysis": {
         "meaning": "Dr Jones 詢問由 Wang Chung 搬到 Fanling 對 Mrs Wang 的影響。",
-        "use": "它引出一整段個人適應、社區參與和家庭近況。",
-        "rationale": "這些資料不回答 Lara 指定的 farmhouse、village facts 或 cupboard story。",
-        "treatment": "省略問句及整個個人近況分支。"
+        "use": "它引出兩類資料：搬遷初期的適應困難可作 village 的人文補充；其後 Fanling 屋苑、年齡和家庭數目則屬個人近況。",
+        "rationale": "問句本身不是內容點，但提示考生不要把整段一律刪除，應再分辨下文。",
+        "treatment": "不抄問句；只考慮保留搬遷與適應困難，排除其餘 Fanling 私人生活資料。"
       },
       "visual": false,
       "task": "B",
@@ -4753,19 +4753,19 @@
       "heading": "“Well, of course there were some things from before that I missed a lot.”",
       "excerpt": "“Well, of course there were some things from before that I missed a lot.”",
       "translation": "「搬走後，我當然很懷念以往的一些事物。」",
-      "type": 6,
-      "typeLabel": "6 不採用／居民個人感受",
-      "decision": "不寫入答案",
+      "type": 4,
+      "typeLabel": "4 語義相關／搬遷後的懷舊感受",
+      "decision": "只作背景",
       "analysis": {
         "meaning": "Mrs Wang 搬到 Fanling 後懷念過往生活。",
-        "use": "它回答搬遷對她的情感影響，沒有指出一項具體 village feature，也沒有補充 cupboard story。",
-        "rationale": "刪去這句後，website 仍可完整交代 farmhouse 發現、village 特色和 cupboard 生還故事；這項個人懷念不會改變任何必要內容。",
-        "treatment": "完全省略，不把個人鄉愁寫成整條村的歷史事實。"
+        "use": "它支持搬遷對原居民造成情感影響，但沒有指出一項可獨立核對的 village feature。",
+        "rationale": "它與 Wang Chung 的人文背景有關，卻不應被放大成整條村的共同經歷。",
+        "treatment": "可用來理解下句，通常不單獨寫入；若採用，只能歸因於 Mrs Wang。"
       },
       "visual": false,
       "task": "B",
       "bankEligible": false,
-      "status": "rejected",
+      "status": "related",
       "matchParts": [
         "Well, of course there were some things from before that I missed a lot."
       ],
@@ -4783,19 +4783,19 @@
       "heading": "“Especially to begin with.”",
       "excerpt": "“Especially to begin with.”",
       "translation": "「剛搬走的初期尤其如此。」",
-      "type": 6,
-      "typeLabel": "6 不採用／個人感受的時間補充",
-      "decision": "不寫入答案",
+      "type": 4,
+      "typeLabel": "4 語義相關／懷舊感受的時間補充",
+      "decision": "只作背景",
       "analysis": {
         "meaning": "她在搬遷初期最強烈地懷念舊生活。",
-        "use": "它只補充上一句個人感受的時間程度。",
-        "rationale": "它沒有增加 Task 9 所需的任何歷史、景觀或事件資料。",
-        "treatment": "完全省略。"
+        "use": "它限定懷念與適應困難主要發生在搬遷初期。",
+        "rationale": "有助準確理解時間範圍，但不能獨立成為內容點。",
+        "treatment": "與下一句合併理解，不單獨抄寫。"
       },
       "visual": false,
       "task": "B",
       "bankEligible": false,
-      "status": "rejected",
+      "status": "related",
       "matchParts": [
         "Especially to begin with."
       ],
@@ -4813,19 +4813,19 @@
       "heading": "“The first few years I found it quite difficult to adapt to city life.”",
       "excerpt": "“The first few years I found it quite difficult to adapt to city life.”",
       "translation": "「最初幾年，我很難適應城市生活。」",
-      "type": 6,
-      "typeLabel": "6 不採用／個人生活",
-      "decision": "不寫入答案",
+      "type": 2,
+      "typeLabel": "2 Task 9 直接可用／搬遷的人文影響",
+      "decision": "可選內容點",
       "analysis": {
         "meaning": "Mrs Wang 描述搬遷後的適應困難。",
-        "use": "它不回答 Lara 指定的三項 website content。",
-        "rationale": "加入會把篇幅從歷史展品轉向居民傳記。",
-        "treatment": "完全省略。"
+        "use": "它提供原居民由鄉村搬到城市後的具體適應經歷，可令 village 介紹多一個人文層面。",
+        "rationale": "Lara 要求 `interesting facts about Wang Chung Village`，並沒有把資料限制於農業或節慶；這項資料相關但仍屬可選。",
+        "treatment": "可寫 `After moving to Fanling in 1990, one former resident found city life difficult to adapt to at first.`；不要延伸至她其後的屋苑活動。"
       },
       "visual": false,
       "task": "B",
-      "bankEligible": false,
-      "status": "rejected",
+      "bankEligible": true,
+      "status": "confirmed",
       "matchParts": [
         "The first few years I found it quite difficult to adapt to city life."
       ],
@@ -5083,19 +5083,19 @@
       "heading": "“I had family and friends in Wang Chung and still have them now I’m in Fanling.”",
       "excerpt": "“I had family and friends in Wang Chung and still have them now I’m in Fanling.”",
       "translation": "「我在 Wang Chung 有家人和朋友，搬到 Fanling 後仍然有家人和朋友陪伴。」",
-      "type": 6,
-      "typeLabel": "6 不採用／搬遷後的人際生活",
-      "decision": "不寫入答案",
+      "type": 2,
+      "typeLabel": "2 Task 9 直接可用／村民關係延續",
+      "decision": "可選內容點",
       "analysis": {
-        "meaning": "Mrs Wang 認為兩個居住地都有人際支持。",
-        "use": "它完成個人搬遷故事，沒有提供原村落的共同歷史或特色。",
-        "rationale": "這句談的是她個人的關係延續；刪去後，三組指定網站內容仍然完整。",
-        "treatment": "完全省略。"
+        "meaning": "Mrs Wang 搬到 Fanling 後，仍保留與 Wang Chung 家人和朋友的關係。",
+        "use": "它提供一項可歸因於受訪者的社群延續資料，補充村民搬遷後並非完全失去舊有聯繫。",
+        "rationale": "這是與 Wang Chung community 直接相連的可選人文資料；但它不是所有村民的統計結論，也不是題目必須點。",
+        "treatment": "可簡短寫 `Mrs Wang kept her family and friendship ties after moving to Fanling.`，並清楚歸因；篇幅不足時可刪。"
       },
       "visual": false,
       "task": "B",
-      "bankEligible": false,
-      "status": "rejected",
+      "bankEligible": true,
+      "status": "confirmed",
       "matchParts": [
         "I had family and friends in Wang Chung and still have them now I’m in Fanling."
       ],
