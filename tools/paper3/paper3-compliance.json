@@ -1971,7 +1971,7 @@
       "id": "P3-2019-P3-CONTROLLER",
       "path": "paper3/2019-b2/super-curation.js",
       "status": "verified",
-      "sha256": "52b185ea9a7f44bdd476a6dbbe614d0d2300468c5ed8754f714f970b37fb25a3",
+      "sha256": "bba89119a188cf418d7d030e94e3371e663109e2f2527e6bc915a429ce525f7a",
       "requirementIds": [
         "V7-PLAYER-01",
         "V7-MEDIA-03",
@@ -2006,7 +2006,7 @@
       "id": "P3-2019-P3-STYLES",
       "path": "paper3/2019-b2/super-curation.css",
       "status": "verified",
-      "sha256": "2bf97646486aa4cc03fa1e419b6ca020d2d048a18acb65eeab6a2d3f8f0f03b7",
+      "sha256": "ade0550fb7bd45d0c348d1c5ac727bddc3e6ef83178a8b92b5ca864c64866d1b",
       "requirementIds": [
         "V7-NOTE-01",
         "V7-A11Y-01",
@@ -2072,7 +2072,7 @@
       "id": "P3-2019-P4-BROWSER-TEST",
       "path": "tools/test-2019-b2-stage4-complete-analysis.cjs",
       "status": "verified",
-      "sha256": "3ea058e8ef0c0bd66353bc7d262edc301d9bd0ecbaea7df42605b12b30895488",
+      "sha256": "70bc4217b3d6ab31a3eb0df479f9dac6de102607040172f9cb9ad310e1b91eae",
       "requirementIds": [
         "V7-NAV-01",
         "V7-STATE-01",

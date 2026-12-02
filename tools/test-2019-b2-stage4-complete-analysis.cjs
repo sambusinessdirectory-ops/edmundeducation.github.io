@@ -133,16 +133,19 @@ const normalize = value => String(value || '')
 
     const page11Start = inventory.ids.length - inventory.pageCounts[11];
     await select.selectOption(String(page11Start));
+    await page.waitForTimeout(300);
+    const manualScrollBefore = await page.evaluate(() => ({ y: window.scrollY, pageTop: document.querySelector('#page-11').getBoundingClientRect().top }));
+    await page.evaluate(() => window.scrollBy(0, 260));
     await page.waitForTimeout(100);
-    await page.evaluate(() => {
-      const source = document.querySelector('#page-11');
-      window.scrollTo({ top: window.scrollY + source.getBoundingClientRect().top + 260, behavior: 'auto' });
-    });
-    const samePageBefore = await page.evaluate(() => window.scrollY);
+    const manualScrollAfter = await page.evaluate(() => ({ y: window.scrollY, pageTop: document.querySelector('#page-11').getBoundingClientRect().top }));
+    const manualScroll = { before: manualScrollBefore, after: manualScrollAfter };
+    assert.ok(manualScrollAfter.y - manualScrollBefore.y >= 250, `manual scrolling must remain available inside one fact-file page: ${JSON.stringify(manualScroll)}`);
+    const samePageBefore = await page.evaluate(() => ({ y: window.scrollY, max: document.documentElement.scrollHeight - innerHeight, pageTop: document.querySelector('#page-11').getBoundingClientRect().top }));
     await page.locator('#gm-next-step').click();
     await page.waitForFunction(expected => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceIndex === expected, page11Start + 1);
-    const samePageAfter = await page.evaluate(() => window.scrollY);
-    assert.ok(Math.abs(samePageAfter - samePageBefore) <= 1, `next step on the same fact-file page moved the viewport by ${samePageAfter - samePageBefore}px`);
+    await page.waitForTimeout(80);
+    const samePageAfter = await page.evaluate(() => ({ y: window.scrollY, max: document.documentElement.scrollHeight - innerHeight, pageTop: document.querySelector('#page-11').getBoundingClientRect().top }));
+    assert.ok(Math.abs(samePageAfter.y - samePageBefore.y) <= 1, `next step on the same fact-file page moved the viewport: ${JSON.stringify({ manualScroll, before: samePageBefore, after: samePageAfter, delta: samePageAfter.y - samePageBefore.y })}`);
 
     await select.selectOption(String(page11Start - 1));
     await page.waitForTimeout(100);

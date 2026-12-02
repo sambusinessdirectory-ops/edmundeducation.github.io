@@ -444,9 +444,9 @@
   writingPractice.id='gm-writing-practice';writingPractice.className='gm-writing-practice';writingPractice.hidden=true;writingPractice.setAttribute('aria-label','2019 B2 PP writing practice');
   $('#reader').append(writingPractice);
   const launch=document.createElement('button');launch.type='button';launch.id='gm-curation-toggle';launch.className='curation-launch';launch.textContent='✦ 離開 Curation';$('.toolbar')?.append(launch);
-  document.body.classList.add('gm-curation-active');
+  document.body.classList.add('gm-curation-active');document.documentElement.classList.add('gm-curation-active-root');
   let curationOpen=true;
-  function setCurationOpen(value){curationOpen=Boolean(value);shell.hidden=!curationOpen;document.body.classList.toggle('gm-curation-active',curationOpen);launch.textContent=curationOpen?'✦ 離開 Curation':'✦ Super Curation';launch.setAttribute('aria-pressed',String(curationOpen));if(curationOpen)requestAnimationFrame(()=>{syncNativeSource({scroll:true});trackSpotlight();});else{suspendSpotlight();removeExactTargetOverlay();}}
+  function setCurationOpen(value){curationOpen=Boolean(value);shell.hidden=!curationOpen;document.body.classList.toggle('gm-curation-active',curationOpen);document.documentElement.classList.toggle('gm-curation-active-root',curationOpen);launch.textContent=curationOpen?'✦ 離開 Curation':'✦ Super Curation';launch.setAttribute('aria-pressed',String(curationOpen));if(curationOpen)requestAnimationFrame(()=>{syncNativeSource({scroll:true});trackSpotlight();});else{suspendSpotlight();removeExactTargetOverlay();}}
   const footer=$('body>footer');if(footer)footer.textContent='來源：2019 Paper 3.pdf、原裝 Part B 錄音、canonical fact-line analysis 及 length-controlled model set。19 頁已逐頁核對；中文只作學習輔助，英文原卷為準。';
   $('#gm-slot').value=activeSlot;
 
@@ -611,7 +611,8 @@
     renderExplorer(panel);
   }
   function currentUnit(){state.evidenceIndex=Math.max(0,Math.min(evidenceUnits.length-1,Number(state.evidenceIndex)||0));state.unitId=evidenceUnits[state.evidenceIndex].id;return {list:evidenceUnits,index:state.evidenceIndex,unit:evidenceUnits[state.evidenceIndex]};}
-  function goEvidenceIndex(index,{focus=true}={}){state.evidenceIndex=Math.max(0,Math.min(evidenceUnits.length-1,Number(index)||0));state.unitId=evidenceUnits[state.evidenceIndex].id;save();const panel=currentExplorerPanel();if(panel)renderExplorer(panel);if(focus)$('.gm-unit',panel)?.focus({preventScroll:true});announce(`Stage 4 unit ${state.evidenceIndex+1} of ${evidenceUnits.length}: ${state.unitId}.`);}
+  function restoreEvidenceScroll(top,page){if(state.tab!=='evidence'||sourcePage(evidenceUnits[state.evidenceIndex])!==page)return;const root=document.documentElement,previous=root.style.scrollBehavior;root.style.scrollBehavior='auto';window.scrollTo({top,behavior:'auto'});root.style.scrollBehavior=previous;}
+  function goEvidenceIndex(index,{focus=true}={}){const previousPage=sourcePage(evidenceUnits[state.evidenceIndex]),nextIndex=Math.max(0,Math.min(evidenceUnits.length-1,Number(index)||0)),nextPage=sourcePage(evidenceUnits[nextIndex]),stableScroll=previousPage===nextPage?window.scrollY:null;state.evidenceIndex=nextIndex;state.unitId=evidenceUnits[state.evidenceIndex].id;save();const panel=currentExplorerPanel();if(panel)renderExplorer(panel);if(stableScroll!=null)restoreEvidenceScroll(stableScroll,nextPage);if(focus)$('.gm-unit',panel)?.focus({preventScroll:true});announce(`Stage 4 unit ${state.evidenceIndex+1} of ${evidenceUnits.length}: ${state.unitId}.`);}
   function taskPills(unit){return unit.tasks.length?unit.tasks.map(task=>`<span class="gm-pill task${task}">Task ${task}</span>${contentPointMaps[task].has(unit.id)?`<span class="gm-pill point task${task}" title="Numbered content point for Task ${task}">CP T${task}-${String(contentPointMaps[task].get(unit.id)).padStart(2,'0')}</span>`:''}`).join(''):'<span class="gm-pill">Route / context</span>';}
   function bankTasks(unit){return BANKABLE.has(unit.decision)?unit.tasks.filter(task=>[8,9,10].includes(task)):[];}
   function visibleBankIds(task){if(state.tab!=='evidence')return state.bank[task].slice();const cutoff=state.evidenceIndex,completed=new Set(state.evidenceCompleted);return state.bank[task].filter(id=>completed.has(id)&&(evidenceIndexById.get(id)??Infinity)<=cutoff);}
