@@ -1,6 +1,44 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2018-b2-production-2023-stage4-v1`
+Compliance revision: `paper3-2021-b2-production-v1`
+
+## 2021 B2 complete production release
+
+The approved 2021 B2 Super Curation package is released at the permanent route `/paper3/2021-b2/`. It preserves the native paper and answer fields and adds the complete five-stage experience with learner-facing rail totals of 52 Stage 1 steps, 14 Stage 2 steps, 185 Stage 3 review steps, 221 Stage 4 steps and 142 Stage 5 steps. Every stage remains freely selectable; later-stage entry cumulatively projects earlier completed teaching without overwriting learner classifications, notes, bookmarks or saved cursors.
+
+Stage 4 contains all 216 authored source/visual records, four cumulative Podcast reviews and one final audit. The Podcast fields are revisited in the approved reading order at step 90 (`Charities`, Task A), step 146 (`Concerns`, Task B), step 147 (`Tickets`, Task B) and step 218 (`Advertising`, Task C), immediately before their corresponding Task 8, 9 and 10 answer-frame boundaries. These reviews reuse the completed Stage 3 note fields without replaying audio or moving its cursor; backward navigation removes only later derived bank projection.
+
+Stage 5 keeps each complete essay visible while focusing the current unit, uses mainly Traditional Chinese sentence analysis, and traces factual content through the evidence bank to an in-place original-source preview. The disapproved planning, draft, checklist, option-button and repeated per-highlight label interfaces are absent. The release is byte-for-byte based on approved preview commit `26f8a1f663907df98f1d56b71a188664774833ce` and passed the complete 2021 static suite, browser journey, production package checks and Paper 3 governance verifier.
+
+### 2021 governed implementation evidence
+
+| Evidence ID | File | Verified scope |
+|---|---|---|
+| `P3-2021-PRODUCTION-LOADER` | `paper3/native-facsimile.js` | Route-scoped 2021 Stage 1–5 asset loading; existing years remain unchanged |
+| `P3-2021-PRODUCTION-INDEX` | `paper3/2021-b2/index.html` | Permanent 2021 reader route and cache-busted production bootstrap |
+| `P3-2021-TRANSCRIPT-ZH` | `paper3/2021-b2/dse-listening-2021-transcript-zh.js` | Aligned Traditional Chinese learning transcript |
+| `P3-2021-TRANSCRIPT-EN` | `paper3/2021-b2/dse-listening-2021-transcript.js` | Complete English listening transcript authority |
+| `P3-2021-STAGE4-LEDGER` | `paper3/2021-b2/stage4-evidence-ledger.json` | Machine-readable Stage 4 evidence provenance |
+| `P3-2021-STAGE5-LEDGER` | `paper3/2021-b2/stage5-content-ledger.json` | Machine-readable writing-content provenance |
+| `P3-2021-STAGE2-DATA` | `paper3/2021-b2/super-curation-category-data.js` | Boss-letter-derivable source classification records |
+| `P3-2021-STAGE2-STYLES` | `paper3/2021-b2/super-curation-category.css` | One page-level task stamp per source and responsive classification display |
+| `P3-2021-STAGE1-DATA` | `paper3/2021-b2/super-curation-data.js` | Selective Boss Letter units, routes and Stage 1 teaching state |
+| `P3-2021-STAGE3-DATA` | `paper3/2021-b2/super-curation-podcast-data.js` | Authentic recording, fields, cues, stops and reversible note projection |
+| `P3-2021-STAGE3-STYLES` | `paper3/2021-b2/super-curation-podcast.css` | Open transcript, active cue and responsive listening layouts |
+| `P3-2021-STAGE4-DATA` | `paper3/2021-b2/super-curation-stage4-data.js` | 221 ordered steps with four Podcast reviews and final audit |
+| `P3-2021-STAGE4-STYLES` | `paper3/2021-b2/super-curation-stage4.css` | Source focus, task/type semantics, strike and evidence-bank presentation |
+| `P3-2021-STAGE5-DATA` | `paper3/2021-b2/super-curation-stage5-data.js` | Three complete model essays and Chinese pedagogical analysis |
+| `P3-2021-STAGE5-FLOW` | `paper3/2021-b2/super-curation-stage5-flow.js` | 142 stable writing, evidence-preview and return steps |
+| `P3-2021-STAGE5-STYLES` | `paper3/2021-b2/super-curation-stage5.css` | Full-essay focus and bounded in-place source preview layout |
+| `P3-2021-SHARED-STYLES` | `paper3/2021-b2/super-curation.css` | Five-stage rail, side panel, highlights, state and accessibility styling |
+| `P3-2021-CONTROLLER` | `paper3/2021-b2/super-curation.js` | Free stage access, cumulative projection, reversible navigation and persistent state |
+
+### 2021 production verification
+
+- `node --test --test-reporter=dot tests/*.test.cjs` — PASS in approved preview commit `26f8a1f663907df98f1d56b71a188664774833ce`.
+- Browser regression — PASS for exact Stage 4 steps 90/146/147/218, reversible bank projection, Stage 5 source visits/returns and zero console errors.
+- `node tools/test-2021-b2-live-package.mjs` — production package and loader contract.
+- `node tools/paper3/verify-paper3-compliance.mjs --changed-files <release path list>` — required release gate.
 
 ## 2018 B2 complete production release
 

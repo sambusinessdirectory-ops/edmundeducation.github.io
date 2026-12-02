@@ -1037,7 +1037,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2018-b2-production-2023-stage4-v1",
+  "revision": "paper3-2021-b2-production-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1094,6 +1094,186 @@
     }
   ],
   "implementationEvidence": [
+    {
+      "id": "P3-2021-PRODUCTION-LOADER",
+      "path": "paper3/native-facsimile.js",
+      "status": "verified",
+      "sha256": "3e3216c9ddf07a0163bebf1c14fd60a6c34367c1102cb1121b3e6253c5967c48",
+      "requirementIds": ["V7-GOV-01", "V7-BOOT-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Paper-specific data and controllers must load in a deterministic order while shared reader behavior remains compatible with other years."],
+      "lineByLineCitations": ["The established reference loads paper-specific stage data before activating the shared five-stage controller."],
+      "verification": ["The loader adds assets only when id is 2021-b2 and uses the approved stage4-podcast-boundaries-v10 cache key; the 2016 route is unchanged."]
+    },
+    {
+      "id": "P3-2021-PRODUCTION-INDEX",
+      "path": "paper3/2021-b2/index.html",
+      "status": "verified",
+      "sha256": "636d11b77e5115e9db2948c8b6dbe7bac1af772992101a9c96ddd18e0dc20b80",
+      "requirementIds": ["V7-GOV-01", "V7-BOOT-01", "V7-RESP-01", "V7-TEST-01"],
+      "goldenManualCitations": ["The authentic paper surface must remain the primary source context and the five-stage experience must mount without replacing it."],
+      "lineByLineCitations": ["The production reader keeps the native paper, page structure and answer fields while attaching the curation overlay."],
+      "verification": ["Permanent /paper3/2021-b2/ route boots the approved 2021 package and retains all existing native assets."]
+    },
+    {
+      "id": "P3-2021-TRANSCRIPT-ZH",
+      "path": "paper3/2021-b2/dse-listening-2021-transcript-zh.js",
+      "status": "verified",
+      "sha256": "193e9fefcf5f53e39c8326998653a3640c2d2bdf056883c34310607408ffd46e",
+      "requirementIds": ["V7-SRC-01", "V7-NOTE-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Listening transcript lines may expose an aligned learning translation while rejection ink stays on the corresponding English source wording."],
+      "lineByLineCitations": ["The Podcast reference presents English source turns with separate Traditional Chinese comparison text."],
+      "verification": ["All aligned Traditional Chinese turns are present and load before Stage 3 interaction."]
+    },
+    {
+      "id": "P3-2021-TRANSCRIPT-EN",
+      "path": "paper3/2021-b2/dse-listening-2021-transcript.js",
+      "status": "verified",
+      "sha256": "55f2d4c85f5fcc47dc451069653d008d5078ac06358c6eb414492d5da67859cb",
+      "requirementIds": ["V7-SRC-01", "V7-NOTE-01", "V7-NOTE-02", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Listening cues must be grounded in the authentic complete transcript and each generated note must have one source span."],
+      "lineByLineCitations": ["The Podcast reference separates transcript review units from audio-stop progress while keeping exact source ownership."],
+      "verification": ["The complete English transcript resolves every Stage 3 cue and all four Stage 4 Podcast review fields."]
+    },
+    {
+      "id": "P3-2021-STAGE4-LEDGER",
+      "path": "paper3/2021-b2/stage4-evidence-ledger.json",
+      "status": "verified",
+      "sha256": "a15e578635e1f1b59db1e353f6738431eb8f996fd480351f14fce05ea60b158d",
+      "requirementIds": ["V7-GOV-01", "V7-SRC-01", "V7-STATE-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Every source unit requires explicit classification, inclusion result and evidence-bank provenance rather than count-only completion."],
+      "lineByLineCitations": ["Paper-specific evidence records preserve source identity, task/type, answer action and teaching-step traceability."],
+      "verification": ["Ledger matches the approved 216 authored records, four Podcast reviews and final Stage 4 audit."]
+    },
+    {
+      "id": "P3-2021-STAGE5-LEDGER",
+      "path": "paper3/2021-b2/stage5-content-ledger.json",
+      "status": "verified",
+      "sha256": "dad3ab85356fd1c9b46d208e75e7929b68885b4d85e2e62c30548adad56705fa",
+      "requirementIds": ["V7-GOV-01", "V7-SRC-01", "V7-STATE-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Every factual model unit must trace back through the evidence bank to its original paper-specific source."],
+      "lineByLineCitations": ["The writing reference keeps content evidence separate from sentence-form teaching and records each source visit."],
+      "verification": ["All three 2021 essays retain exact evidence IDs and source provenance used by the 142-step writing flow."]
+    },
+    {
+      "id": "P3-2021-STAGE2-DATA",
+      "path": "paper3/2021-b2/super-curation-category-data.js",
+      "status": "verified",
+      "sha256": "ac8f9afa1f8347451fc0d9f24b0d43cb1931fbbca21ee10dc34b0bba97862b98",
+      "requirementIds": ["V7-SRC-01", "V7-NAV-01", "V7-STATE-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Stage 2 initial classification must be derivable from the Boss Letter, document title and document type without previewing unread facts."],
+      "lineByLineCitations": ["The reference categorization stage distinguishes initial routing from later evidence-based revisions."],
+      "verification": ["All thirteen 2021 source records use Boss-letter-derivable initial classifications and page-level outcomes."]
+    },
+    {
+      "id": "P3-2021-STAGE2-STYLES",
+      "path": "paper3/2021-b2/super-curation-category.css",
+      "status": "verified",
+      "sha256": "defbab879e9464edb0deb1d727452fabafd6abd8dbf6a27b9deaca561e231a4d",
+      "requirementIds": ["V7-RESP-01", "V7-A11Y-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Each document or note heading needs its corresponding page-level stamp; stamps must not be repeated on every sentence."],
+      "lineByLineCitations": ["The classification reference uses source-level task marking while preserving readable native document content."],
+      "verification": ["Responsive layouts keep one source-level stamp and readable focus on wide and narrow viewports."]
+    },
+    {
+      "id": "P3-2021-STAGE1-DATA",
+      "path": "paper3/2021-b2/super-curation-data.js",
+      "status": "verified",
+      "sha256": "672e05440abdb6255a77a0aaaee49352579063ffdb2960ddacc5b29cfd426bcb",
+      "requirementIds": ["V7-BOSS-01", "V7-SRC-01", "V7-NAV-01", "V7-STATE-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Stage 1 reads only the situation and Boss Letter to identify writer, reader, genre, task requirements, source route and restrictions."],
+      "lineByLineCitations": ["The reference task-instruction stage marks only instruction-contract material and keeps answer evidence for later sources."],
+      "verification": ["Selective 2021 Boss Letter units, red-struck metadata and A/B/C routes pass the approved Stage 1 contract suite."]
+    },
+    {
+      "id": "P3-2021-STAGE3-DATA",
+      "path": "paper3/2021-b2/super-curation-podcast-data.js",
+      "status": "verified",
+      "sha256": "5d590b70a755d73aa1e5864a3331d61a5a6859a744720bce4be661d93fa92b89",
+      "requirementIds": ["V7-MEDIA-03", "V7-NOTE-01", "V7-NOTE-02", "V7-NAV-02", "V7-STATE-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Audio starts from the real segment, pauses at exact cue endpoints, reveals the matching transcript span, writes once to the authentic field and reverses later generated state on backward travel."],
+      "lineByLineCitations": ["The Podcast reference keeps cue ownership, transcript review and note-field state distinct but synchronized."],
+      "verification": ["Authentic recording metadata, six note fields, reversible cue state, complete open transcript and reload-safe stable playback start passed the approved tests."]
+    },
+    {
+      "id": "P3-2021-STAGE3-STYLES",
+      "path": "paper3/2021-b2/super-curation-podcast.css",
+      "status": "verified",
+      "sha256": "ee73c55164a28e9f51684f3d2db89412b77b8c6d72ab837a62f5e79dcae12f3d",
+      "requirementIds": ["V7-RESP-01", "V7-A11Y-01", "V7-MOTION-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Recording, transcript and note sheet remain usable together; current focus must remain visible without hiding unplayed transcript lines."],
+      "lineByLineCitations": ["The listening reference provides a readable transcript surface, active cue outline and equivalent reduced-motion state."],
+      "verification": ["Desktop and responsive transcript, cue, control and note-field presentation passed the approved browser suite."]
+    },
+    {
+      "id": "P3-2021-STAGE4-DATA",
+      "path": "paper3/2021-b2/super-curation-stage4-data.js",
+      "status": "verified",
+      "sha256": "96b77fbaea8b5b997c2cbd93fb5c5db614a4f03bc6a87be6355216a7dc6c602b",
+      "requirementIds": ["V7-SRC-01", "V7-NAV-01", "V7-STATE-01", "V7-PROG-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["One source unit has one learner step; Stage 4 revisits completed Podcast fields at justified task boundaries without replaying audio or reanalysing the transcript."],
+      "lineByLineCitations": ["The reference advances through stable source units, preserves document order and routes only to controlling evidence."],
+      "verification": ["Exactly 221 records: 216 authored units, Podcast reviews at 90/146/147/218 and one final audit; forward and reverse projection passed."]
+    },
+    {
+      "id": "P3-2021-STAGE4-STYLES",
+      "path": "paper3/2021-b2/super-curation-stage4.css",
+      "status": "verified",
+      "sha256": "b17f2971a6054866ae6e7763497afe240c89a88910a144700b12f996c9fd68a8",
+      "requirementIds": ["V7-RESP-01", "V7-A11Y-01", "V7-MOTION-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Stage 4 preserves complete source context, exact focus, Type 6 red strike and explicit task/type text rather than color-only meaning."],
+      "lineByLineCitations": ["The reference keeps the active unit outlined within the full readable document and uses visible visit/return states."],
+      "verification": ["Source focus, rejection ink, Podcast review cards, evidence bank and reduced-motion layouts passed browser QA."]
+    },
+    {
+      "id": "P3-2021-STAGE5-DATA",
+      "path": "paper3/2021-b2/super-curation-stage5-data.js",
+      "status": "verified",
+      "sha256": "363f630729f769599c150363d09940b759f7c85d07121fd59be9b02e105422c7",
+      "requirementIds": ["V7-SRC-01", "V7-STATE-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["The complete essay remains visible in natural paragraphs while the current unit receives local content and sentence-form focus grounded in original evidence."],
+      "lineByLineCitations": ["The writing reference connects task content, English form, reader effect and transferable use without inventing paper facts."],
+      "verification": ["Three complete 2021 essays, factual evidence mappings and mainly Traditional Chinese sentence analyses passed the approved Stage 5 suite."]
+    },
+    {
+      "id": "P3-2021-STAGE5-FLOW",
+      "path": "paper3/2021-b2/super-curation-stage5-flow.js",
+      "status": "verified",
+      "sha256": "2d19e5aa28194f6619bf5490e715b42d5bbc9abffe6303f70213c817e08fdcd4",
+      "requirementIds": ["V7-NAV-01", "V7-STATE-01", "V7-PROG-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Each evidence-using model unit focuses the sentence, marks the bank point used, opens the source in place, marks exact original evidence and returns without page drift."],
+      "lineByLineCitations": ["The reference writing journey uses stable focus, source visit and return phases while preserving task-specific state."],
+      "verification": ["All 142 stable steps, A/B/C switching, source previews, returns, reverse removal and reload restoration passed."]
+    },
+    {
+      "id": "P3-2021-STAGE5-STYLES",
+      "path": "paper3/2021-b2/super-curation-stage5.css",
+      "status": "verified",
+      "sha256": "e9b16d1af25b99904847c6afcfc767dffee5665e555fc4e5a63e8800e2ed17ad",
+      "requirementIds": ["V7-RESP-01", "V7-A11Y-01", "V7-MOTION-01", "V7-TEST-01"],
+      "goldenManualCitations": ["The original-source preview must remain bounded and movable without causing the background essay to jump, and focus must remain visible when spotlight is off."],
+      "lineByLineCitations": ["The writing reference preserves complete-model context while containing source inspection in a stable overlay."],
+      "verification": ["Full-essay, analysis, evidence-bank and bounded source-preview layouts passed desktop, reverse-navigation and no-background-drift QA."]
+    },
+    {
+      "id": "P3-2021-SHARED-STYLES",
+      "path": "paper3/2021-b2/super-curation.css",
+      "status": "verified",
+      "sha256": "1c7593ead47da3e94d4723db538d5db4d11de67ed4392749b96a8c895dcf8a6c",
+      "requirementIds": ["V7-RESP-01", "V7-A11Y-01", "V7-MOTION-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Back, Next, stage rail, step picker, bookmark and optional spotlight remain findable and preserve equivalent meaning across responsive and reduced-motion layouts."],
+      "lineByLineCitations": ["The reference uses a persistent stage controller and readable document surface rather than replacing paper context with cards."],
+      "verification": ["Five-stage rail, fixed navigation, focus outline, responsive panel, highlights and non-spotlight state passed approved browser QA."]
+    },
+    {
+      "id": "P3-2021-CONTROLLER",
+      "path": "paper3/2021-b2/super-curation.js",
+      "status": "verified",
+      "sha256": "d67a40e111056247bddc46e9a6e6bd6667b427f16355ed3b6577f508326118a8",
+      "requirementIds": ["V7-BOOT-01", "V7-NAV-01", "V7-NAV-02", "V7-STATE-01", "V7-PROG-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Stages remain freely selectable; later entry cumulatively projects earlier teaching, reverse navigation removes only future generated marks, and learner-authored text persists."],
+      "lineByLineCitations": ["The reference controller separates saved completion, active step, generated projection and learner-authored state across stage changes and reloads."],
+      "verification": ["Approved browser QA verified 52/14/185/221/142 rail totals, unrestricted direct steps, exact Podcast boundaries, reversible evidence strikes, stable source previews and reload-safe state."]
+    },
     {
       "id": "P3-2018-INDEX-COMPLETE",
       "path": "paper3/2018-b2/index.html",

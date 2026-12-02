@@ -1,0 +1,27 @@
+/* 2021 Stage 2: provisional document categorization. */
+body[data-curation-stage="categorize"] .curation-file-stamps{display:none!important}
+body:not(.curation-active) .curation-category-stamps,body:not([data-curation-stage="categorize"]) .curation-category-stamps{display:none!important}
+body[data-curation-stage="categorize"] .curation-category-heading{position:relative;min-height:54px;padding-left:72px!important;transition:padding .35s ease}
+.curation-category-stamps{position:absolute;top:50%;left:7px;transform:translateY(-50%);display:flex;gap:5px;align-items:center;z-index:3}
+.curation-category-stamps[hidden]{display:none!important}
+.curation-category-stamps .curation-file-stamp:nth-child(2){transform:rotate(5deg);margin-left:-9px}
+.curation-category-stamps .curation-file-stamp:nth-child(3){transform:rotate(-3deg);margin-left:-9px}
+.curation-file-stamp-excluded{color:#b8323d;background:#fbe8eb;border-style:dashed}
+.curation-category-heading-label{position:relative;z-index:1}
+body[data-curation-stage="categorize"] #page-3 .notes-form-body h3.curation-category-heading{display:flex;align-items:center;box-sizing:border-box;margin-block:18px 8px;padding-block:11px!important}
+body[data-curation-stage="categorize"] #page-3 .notes-form-body h3.is-category-excluded .curation-category-heading-label{text-decoration-line:line-through;text-decoration-color:#c7222c;text-decoration-thickness:3px;text-decoration-skip-ink:none;color:#552c31}
+.curation-target[data-curation-current="excluded"]{outline-color:#c84e57!important}
+.curation-target.curation-category-target{outline-color:#d3a62a!important;outline-width:4px!important;background:#fff9d8!important}
+.curation-category-meta{display:grid;grid-template-columns:auto 1fr;gap:5px 9px;margin:0 0 11px;padding:10px;border:1px solid #c8d8ce;border-radius:10px;background:#f6faf6;font-size:11px;line-height:1.4}
+.curation-category-meta[hidden]{display:none!important}
+.curation-category-meta dt{font-weight:850;color:#486a5f}.curation-category-meta dd{margin:0;color:#203f36}
+.curation-category-status{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;padding:5px 8px;border-radius:999px;background:#fff1bc;color:#72520b;font-size:11px;font-weight:850}
+.curation-category-status[hidden]{display:none!important}
+.curation-category-status.is-excluded{background:#f6e3e6;color:#8f303b}
+.curation-category-validation{min-height:1.4em;margin:7px 2px 0;color:#9a3b42;font-size:11px;font-weight:760}.curation-category-validation.is-valid{color:#547165;font-weight:650}
+.curation-category-summary[hidden],.curation-contract-summary[hidden]{display:none!important}
+.curation-category-summary h2{margin-bottom:4px}.curation-category-summary>p{margin:0 0 10px;color:#61776b;font-size:11px}
+.curation-category-group{margin:8px 0;border:1px solid #bed2c8;border-radius:10px;background:#fff;overflow:hidden}.curation-category-group h3{display:flex;justify-content:space-between;align-items:center;margin:0;padding:8px 10px;font-size:13px}.curation-category-group h3 span{display:grid;place-items:center;min-width:23px;height:23px;border-radius:50%;background:#fff;font-size:10px}.curation-category-group ul{margin:0;padding:7px 10px 9px 25px;font-size:10px;line-height:1.35}.curation-category-group li+li{margin-top:4px}.curation-category-group-A h3{border-left:7px solid #69cdd4;background:#e5f8f9}.curation-category-group-B h3{border-left:7px solid #eec856;background:#fff7d9}.curation-category-group-C h3{border-left:7px solid #e9a2ad;background:#fdecef}.curation-category-group-excluded h3{border-left:7px solid #c84e57;background:#f7e5e8}
+.curation-stage-item[data-stage="categorize"]:not(.locked){cursor:pointer}
+@media(max-width:620px){body[data-curation-stage="categorize"] .curation-category-heading{padding:75px 0 0!important}.curation-category-stamps{top:10px;left:0;transform:none}.curation-category-meta{grid-template-columns:1fr}.curation-category-meta dt{margin-top:3px}}
+@media(prefers-reduced-motion:reduce){body[data-curation-stage="categorize"] .curation-category-heading{transition:none}}
