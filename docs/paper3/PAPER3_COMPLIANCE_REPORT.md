@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2020-b2-visible-type6-strikes-v1`
+Compliance revision: `paper3-2023-b2-cumulative-direct-stage-v1`
 
 ## 2015 B2 completed live release
 
@@ -700,3 +700,15 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - Correction: the active Stage 1–4 rail item now displays its current stable position; inactive stages continue to display durable completion totals. The dock continues to show current position and completed count separately.
 - Cache release: `super-curation.js?v=20261201d`; data, sequence and saved progress are unchanged.
 - Verification: all 209 Stage 4 journey positions assert the rail’s exact current position in both directions. At Step 1 after 55 or more saved completions, the rail reads `1/207`, the dock retains the saved completion total, and the evidence bank remains correctly rewound. Stage 1 (52), Stage 2 (14), Stage 3 (185), Stage 4 and Stage 5 (180) browser suites pass.
+
+
+## 2023 B2 — cumulative direct-stage entry
+
+- Release: `2023-b2-cumulative-direct-stage-v1`.
+- Direct-entry contract: selecting Stage 2 materializes every Stage 1 stable row; selecting Stage 3 materializes Stages 1–2 but deliberately leaves a first-time Stage 3 learner at Cue 1; selecting Stage 4 materializes Stages 1–3, including all 17 Podcast cues, every sentence-review unit and all six generated note fields; selecting Stage 5 materializes every Stage 1–4 stable row.
+- Preservation: existing completion IDs, learner notes, generated Podcast notes, review state and saved stage positions remain cumulative. No prerequisite Next-button replay is required.
+- Immediate durability: every stage-button transition synchronously commits the combined active save slot after the new stage position is recorded, so an immediate reload cannot restore an older pre-transition bundle.
+- `P3-2023-CUMULATIVE-INDEX`: the deterministic builder embeds the governed cumulative controller and Podcast runtime in the deployable reader.
+- `P3-2023-CUMULATIVE-PODCAST`: the V7 owner exposes an exact final-cue projection while retaining the normal fresh Stage 3 Cue 1 rule and a valid persisted audio time.
+- `P3-2023-CUMULATIVE-CONTROLLER`: direct stage selection applies all prerequisite stable IDs, Podcast cues/reviews, heard facts and stage positions, then commits the save slot synchronously.
+- `P3-2023-CUMULATIVE-GATE`: a fresh browser enters Stage 2, Stage 3, Stage 4 and Stage 5 separately from blank storage without intermediary Next actions, checks all prerequisite counts and notes, reloads immediately on Stage 5, and verifies the same cumulative state. The complete pre-existing 2023 source, transcript, sentence-alignment, Podcast and atomic-unit audits pass in Chromium, Firefox and WebKit.
