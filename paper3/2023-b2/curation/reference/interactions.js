@@ -379,8 +379,27 @@
       if (row.stage === 4 && i === rows.length-1) {$('#curation-next').disabled = false; $('#curation-next').textContent = '返回第一章 ↺';}
     }
   };
+  function materializePrerequisites(targetStage) {
+    for (let stage=0;stage<targetStage;stage++) {
+      const stageRows=rows.filter(row=>row.stage===stage);
+      for (const row of stageRows) completed.add(key23(row));
+      const last=stageRows.at(-1);
+      if (last) stagePositions[stage]={key:key23(last)};
+    }
+    if (targetStage>2) {
+      podcastController23.completeAll();
+      cues.forEach(cue=>completed.add(cueId(cue)));
+      reviewUnits.forEach(unit=>completed.add(reviewId(unit)));
+      for (const fact of facts) if (fact[1]===19) completed.add('heard:'+fact[2]);
+      stagePositions[2]={key:key23(rows[first(2)]),cue:cues.length-1,review:reviewUnits.length-1};
+      readerStore23.setItem(reviewKey,String(reviewUnits.length-1));
+    }
+    readerStore23.setItem(stageKey,JSON.stringify(stagePositions));
+    chaptersDone();queueSave();
+  }
   for (const [stage,button] of [...shell.querySelectorAll('.curation-stage-item')].entries()) {
     button.onclick = () => {
+      materializePrerequisites(stage);
       if (stage === 2 && stagePositions[2]?.key) {
         const savedReview = stagePositions[2].review;
         i = first(2); render();
@@ -393,6 +412,7 @@
         jump23(target >= 0 && rows[target].stage === stage ? target : first(stage));
       }
       update23(true);
+      saveNow(`位置 ${bundle.active} · 已保留第 1 至 ${stage+1} 階段`);
     };
   }
   const oldNext = $('#curation-next').onclick;

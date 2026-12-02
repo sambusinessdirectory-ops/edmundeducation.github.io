@@ -4409,8 +4409,27 @@ const button=document.createElement('button');button.className='learning-questio
       if (row.stage === 4 && i === rows.length-1) {$('#curation-next').disabled = false; $('#curation-next').textContent = '返回第一章 ↺';}
     }
   };
+  function materializePrerequisites(targetStage) {
+    for (let stage=0;stage<targetStage;stage++) {
+      const stageRows=rows.filter(row=>row.stage===stage);
+      for (const row of stageRows) completed.add(key23(row));
+      const last=stageRows.at(-1);
+      if (last) stagePositions[stage]={key:key23(last)};
+    }
+    if (targetStage>2) {
+      podcastController23.completeAll();
+      cues.forEach(cue=>completed.add(cueId(cue)));
+      reviewUnits.forEach(unit=>completed.add(reviewId(unit)));
+      for (const fact of facts) if (fact[1]===19) completed.add('heard:'+fact[2]);
+      stagePositions[2]={key:key23(rows[first(2)]),cue:cues.length-1,review:reviewUnits.length-1};
+      readerStore23.setItem(reviewKey,String(reviewUnits.length-1));
+    }
+    readerStore23.setItem(stageKey,JSON.stringify(stagePositions));
+    chaptersDone();queueSave();
+  }
   for (const [stage,button] of [...shell.querySelectorAll('.curation-stage-item')].entries()) {
     button.onclick = () => {
+      materializePrerequisites(stage);
       if (stage === 2 && stagePositions[2]?.key) {
         const savedReview = stagePositions[2].review;
         i = first(2); render();
@@ -4423,6 +4442,7 @@ const button=document.createElement('button');button.className='learning-questio
         jump23(target >= 0 && rows[target].stage === stage ? target : first(stage));
       }
       update23(true);
+      saveNow(`位置 ${bundle.active} · 已保留第 1 至 ${stage+1} 階段`);
     };
   }
   const oldNext = $('#curation-next').onclick;
@@ -5112,9 +5132,10 @@ function podcastCompletedAtTimeV7(value){
 }
 function podcastStateSnapshotV7(){
   const cue=podcastCueMetaV7[cueIndex]||podcastCueMetaV7[0];
+  const mediaTime=Number(audio.currentTime),time=mediaTime>=cue.playbackStart-.08&&mediaTime<=cue.end+.08?mediaTime:podcastDesiredTimeV7;
   return {
     version:7,architecture:'continuous-single-owner',cueId:cue.id,j:cue.index,
-    time:Number(audio.currentTime)||podcastOriginV7,done:!!done,
+    time:Number(time)||podcastOriginV7,done:!!done,
     completedThrough:podcastCompletedThroughV7,field:cue.field,text:cue.text
   };
 }
@@ -5337,6 +5358,10 @@ function seekPodcastV7(value){
   const index=podcastCueAtTimeV7(time),cue=podcastCueMetaV7[index],atEnd=Math.abs(time-cue.end)<=.06;
   return setPodcastStateV7(index,{time,completed:atEnd,completedThrough:podcastCompletedAtTimeV7(time)});
 }
+function completePodcastV7(){
+  const cue=podcastCueMetaV7.at(-1);
+  return setPodcastStateV7(cue.index,{time:cue.end,completed:true,completedThrough:cue.index});
+}
 function resumePodcastV7(){
   if(!audio.paused){audio.pause();return}
   const index=podcastNextCueAfterTimeV7(audio.currentTime);
@@ -5410,7 +5435,7 @@ if(curationPrevButtonV7)curationPrevButtonV7.onclick=()=>rows[i].stage===2&&!pod
 window.podcastController23={
   version:7,cues:podcastCueMetaV7,activate:activatePodcastV7,persist:persistPodcastStateV7,
   snapshot:podcastStateSnapshotV7,replay:replayPodcastCueV7,seek:seekPodcastV7,
-  next:nextPodcastV7,previous:previousPodcastV7,paint:paintPodcastV7
+  next:nextPodcastV7,previous:previousPodcastV7,paint:paintPodcastV7,completeAll:completePodcastV7
 };
 // Compatibility names are read-only gateways to the V7 owner; no legacy timer
 // or handler remains active.
