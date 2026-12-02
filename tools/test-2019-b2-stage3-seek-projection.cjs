@@ -90,18 +90,25 @@ const server = http.createServer((request, response) => {
       state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
       field: document.querySelector('[data-curation-note="film-budget"]').value,
       evidence: document.querySelector('[data-note-card="film-budget"] .gm-note-check').innerText,
+      revealHidden: document.querySelector('[data-note-card="film-budget"] [data-reveal-note]').hidden,
     }));
     assert.equal(multiline.state.generatedNotes['film-budget'], expectedFilmBudget);
     assert.equal(multiline.field, expectedFilmBudget);
     assert.equal(multiline.evidence, expectedFilmBudget);
+    assert.equal(multiline.revealHidden, true);
+    assert.equal(await page.getByText('已寫入（重播不重複）', { exact: true }).count(), 0);
 
     await page.evaluate(oldLine => {
-      const key = 'edmund-paper3-2019-b2-curation-v8';
-      const envelope = JSON.parse(localStorage.getItem(key));
+      const currentKey = 'edmund-paper3-2019-b2-curation-v9';
+      const legacyKey = 'edmund-paper3-2019-b2-curation-v8';
+      const envelope = JSON.parse(localStorage.getItem(currentKey));
+      envelope.version = '2019-b2-super-curation-v8';
       const slot = String(envelope.activeSlot);
+      envelope.slots[slot].version = '2019-b2-super-curation-v8';
       envelope.slots[slot].generatedNotes['film-budget'] = oldLine;
       envelope.slots[slot].notes['film-budget'] = `Learner note\n${oldLine}`;
-      localStorage.setItem(key, JSON.stringify(envelope));
+      localStorage.setItem(legacyKey, JSON.stringify(envelope));
+      localStorage.removeItem(currentKey);
     }, expectedFilmBudget.replace('\n', ' '));
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForSelector('[data-curation-note="film-budget"]');

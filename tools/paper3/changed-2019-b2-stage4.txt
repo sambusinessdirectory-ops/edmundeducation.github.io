@@ -1,0 +1,15 @@
+docs/paper3/PAPER3_COMPLIANCE_REPORT.md
+paper3/2019-b2/audit/2019_B2_CORRECTION_LOG.md
+paper3/2019-b2/audit/2019_B2_STAGE4_REFERENCE_IMPLEMENTATION_REPORT.md
+paper3/2019-b2/audit/2025_TO_TARGET_IMPLEMENTATION_TRACEABILITY.md
+paper3/2019-b2/audit/GOLDEN_MANUAL_2025_REFERENCE_REGISTER.md
+paper3/2019-b2/audit/GOLDEN_MANUAL_COMPLIANCE_REPORT.md
+paper3/2019-b2/audit/REFERENCE_READING_COVERAGE.md
+paper3/2019-b2/index.html
+paper3/2019-b2/super-curation.css
+paper3/2019-b2/super-curation.js
+tools/paper3/changed-2019-b2-stage4.txt
+tools/paper3/paper3-compliance.json
+tools/paper3/verify-2019-b2-stage4-analysis-fidelity.mjs
+tools/test-2019-b2-stage3-seek-projection.cjs
+tools/test-2019-b2-stage4-complete-analysis.cjs
