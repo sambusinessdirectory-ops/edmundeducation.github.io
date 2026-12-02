@@ -9,7 +9,7 @@
   if (!lesson || !categorization || !podcast || !dataFile || !toolbar || !document.querySelector('#p1-letter-task-a')) return;
 
   const STORAGE = 'edmund-paper3-2017-b2-curation';
-  const STORAGE_SCHEMA = 5;
+  const STORAGE_SCHEMA = 6;
   const steps = lesson.steps.map((step,index) => ({...step,index,total:lesson.steps.length}));
   const categories = categorization.steps.map((step,index) => ({...step,index,total:categorization.steps.length}));
   const stepById = new Map(steps.map(step => [step.id,step]));
@@ -265,7 +265,7 @@
   let state = blankState();
   try {
     const stored = JSON.parse(localStorage.getItem(STORAGE) || '{}');
-    if ([1,2,3,4,STORAGE_SCHEMA].includes(stored.schema)) state = sanitize(stored.state);
+    if ([1,2,3,4,5,STORAGE_SCHEMA].includes(stored.schema)) state = sanitize(stored.state);
   } catch {}
 
   function writingStageStatus() {
@@ -403,6 +403,10 @@
     }));
     evidence.append(summary,evidenceBody);
     textarea.insertAdjacentElement('afterend',evidence);
+  }
+  for (const step of dataSteps.filter(item => item.kind === 'podcast-reading')) {
+    step.target = document.querySelector(step.selector);
+    if (!step.target) throw new Error(`Missing Stage 4 podcast-reading target for ${step.id}: ${step.selector}`);
   }
 
   const fmtTime = seconds => {
@@ -736,7 +740,6 @@
         for (const classification of categories.slice(0,priorCategoryLimit() + 1).filter(item => !item.final)) {
           if (state.categorySelections[classification.id]?.currentTasks.includes(task)) add(classification.title,'Stage 2 · 資料分類');
         }
-        for (const cue of podcast.podcastCues.filter(item => item.task === task && state.heardCueIds.includes(item.id) && item.note)) add(cue.note,'Stage 3 · 聆聽錄音');
         const dataLimit = current().index;
         for (const sourceStep of dataSteps.slice(0,dataLimit + 1)) for (const entry of sourceStep.bankEntries || []) {
           if (entry.task === task) add(entry.text,`Stage 4 · ${sourceStep.source?.title || sourceStep.sourceId}`,sourceStep.id);
@@ -892,6 +895,10 @@
       if (row) transcriptBody.scrollTo({top:Math.max(0,row.offsetTop - transcriptBody.clientHeight * .35),behavior:reducedMotion() ? 'instant' : 'smooth'});
       spotlight();
       return;
+    }
+    if (isData() && step.kind === 'podcast-reading') {
+      const evidence = step.target?.closest('details.curation-notes-evidence');
+      if (evidence) evidence.open = true;
     }
     const page = step.target?.closest('[data-kind]');
     if (page?.hidden) $('[data-filter="all"]')?.click();
@@ -1289,7 +1296,7 @@
     const limit = current().index;
     const reachedSources = new Map();
     for (const step of dataSteps.slice(0,limit + 1)) {
-      if (step.final || step.kind === 'route' || step.kind === 'return' || step.kind === 'review') continue;
+      if (step.final || step.kind === 'route' || step.kind === 'return' || step.kind === 'review' || step.kind === 'podcast-reading') continue;
       if (step.inlineTargets?.length) step.inlineTargets.forEach(mark => mark.classList.add('is-revealed'));
       else if (step.target && step.matchMode === 'visual-authority') {
         step.target.classList.add('curation-data-revealed',`curation-data-${step.kind}`);
@@ -1315,7 +1322,7 @@
         step.focusTarget.dataset.curationDataCurrent = step.kind;
       }
     }
-    else if (step.target && (step.matchMode === 'visual-authority' || step.kind === 'route' || step.kind === 'return' || step.kind === 'review')) step.target.classList.add('curation-data-current');
+    else if (step.target && (step.matchMode === 'visual-authority' || step.kind === 'route' || step.kind === 'return' || step.kind === 'review' || step.kind === 'podcast-reading')) step.target.classList.add('curation-data-current');
     for (const [sourceId,tasks] of reachedSources) {
       const root = dataFile.sourceRoots.get(sourceId);
       if (!root || !tasks.size) continue;
@@ -1372,17 +1379,26 @@
     $('#curation-quote').textContent = step.quote || '';
     const type = $('#curation-type');
     type.className = `curation-type curation-type-${step.kind}`;
-    type.textContent = step.final ? 'Stage 4 完成核對' : step.kind === 'route' ? '來源路線 · 前往核對' : step.kind === 'return' ? '來源路線 · 返回原句' : `${step.typeLabel || step.types.map(value => `Type ${value}`).join(' + ')}${step.tasks.length ? ` · ${step.tasks.map(task => `Task ${task}`).join(' + ')}` : ''}`;
+    type.textContent = step.final ? 'Stage 4 完成核對' : step.kind === 'route' ? '來源路線 · 前往核對' : step.kind === 'return' ? '來源路線 · 返回原句' : step.kind === 'podcast-reading' ? `錄音論點閱讀 · Task ${step.cue.task}` : `${step.typeLabel || step.types.map(value => `Type ${value}`).join(' + ')}${step.tasks.length ? ` · ${step.tasks.map(task => `Task ${task}`).join(' + ')}` : ''}`;
     const explanation = $('#curation-explanation');
     explanation.replaceChildren();
     if (step.final) {
       const d = dataFile.diagnostics;
       explanation.append(
         el('p','curation-process',`Fact File 完整核對：${d.activeRecordUnits} 個逐句分析單位；未配對 0，歧義 0。`),
-        el('p','',`${d.uniqueSourceSteps} 個獨立來源步驟；${d.duplicateUnitsMerged} 個重複分析單位已併入同一原句；${d.routePairs} 組來源來回路線。`),
+        el('p','',`${d.sourceUnitSteps} 個文件來源步驟；${d.podcastReadingSteps} 個錄音論點閱讀步驟；${d.duplicateUnitsMerged} 個重複分析單位已併入同一原句；${d.routePairs} 組來源來回路線。`),
         el('p','',`已移除 ${d.removedPreludeSteps} 個前置步驟；Situation、聆聽筆記及 Boss Letter 已在 Stages 1-3 處理，不會在 Fact File 重複。`),
         el('p','curation-process','Stage 5 已實作；完成本步後可進入三篇寫作。')
       );
+    } else if (step.kind === 'podcast-reading') {
+      explanation.append(
+        el('p','curation-process','Stage 3 已把這個內容點寫入原卷筆記欄；現在於 Stage 4 閱讀原句、核對用途，並把可用論點轉入證據庫。'),
+        el('p','curation-generated-note',`Stage 3 筆記：${step.cue.note}`),
+        el('p','',step.translation)
+      );
+      if (step.cue.rejectedAlternatives?.length) explanation.append(el('p','curation-caution',`已淘汰／更正：${step.cue.rejectedAlternatives.join('；')}`));
+      if (!step.cue.finalDecision) explanation.append(el('p','curation-caution','這是錄音中的原方案／承諾，須與本閱讀線的文件證據一併核對，不可當成最終設計細節。'));
+      explanation.append(el('p','curation-bank-result',`證據庫：加入 Task ${step.cue.task}，供 Stage 5 選用。`));
     } else if (step.kind === 'review') {
       const field = podcast.listeningFields.find(item => item.id === step.reviewField);
       const notes = field ? generatedForField(field.id) : [];

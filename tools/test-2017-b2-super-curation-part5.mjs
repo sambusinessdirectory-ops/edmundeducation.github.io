@@ -104,7 +104,7 @@ for(const required of ['completeStagesOneToFourForWriting','edmund:2017-b2-stage
 for(const forbidden of ['step.type===\'analysis\'','step.type===\'plan\'','step.type===\'check\''])assert.equal(controller.includes(forbidden),false,`Removed preparation screen was restored: ${forbidden}`);
 
 const html=fs.readFileSync(new URL('paper3/2017-b2/index.html',root),'utf8');
-for(const required of ['super-curation-stage5.css?v=2017-part5-v8','super-curation-stage5-data.js?v=2017-part5-v10','super-curation-stage5.js?v=2017-part5-v16','super-curation.js?v=2017-part4-v19'])assert(html.includes(required));
+for(const required of ['super-curation-stage5.css?v=2017-part5-v8','super-curation-stage5-data.js?v=2017-part5-v10','super-curation-stage5.js?v=2017-part5-v16','super-curation.js?v=2017-part4-v20'])assert(html.includes(required));
 assert.equal(paper3TopicRoute('paper3-2017-b2-task-8'),'/paper3/2017-b2/?curation=1&stage=writing&task=A');
 assert.equal(paper3TopicRoute('paper3-2017-b2-task-9'),'/paper3/2017-b2/?curation=1&stage=writing&task=B');
 assert.equal(paper3TopicRoute('paper3-2017-b2-task-10'),'/paper3/2017-b2/?curation=1&stage=writing&task=C');

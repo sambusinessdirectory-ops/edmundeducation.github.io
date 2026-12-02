@@ -33,7 +33,7 @@ async function prepare(page,task){const slug=task.toLowerCase(),plan=`2017-writi
     assert.equal(await page.locator('#curation-writing-step-count').innerText(),'1 / 151');
     for(const stage of ['instruction','categorize','podcast','data'])assert.equal(await page.locator(`[data-stage-id="${stage}"] .curation-stage-status`).innerText(),'完成');
     const promoted=await page.evaluate(()=>JSON.parse(localStorage.getItem('edmund-paper3-2017-b2-curation')).state);
-    assert.deepEqual([promoted.completedIds.length,promoted.categoryCompletedIds.length,promoted.podcastCompletedIds.length,promoted.dataCompletedIds.length],[44,16,20,231]);
+    assert.deepEqual([promoted.completedIds.length,promoted.categoryCompletedIds.length,promoted.podcastCompletedIds.length,promoted.dataCompletedIds.length],[44,16,20,240]);
     pass('opening Stage 5 completes Stages 1–4 and starts the 151-step flow');await shot(page,'first-stage5-step');
 
     await page.locator('#curation-writing-jump').selectOption('2017-writing-a-model-a-s1');await page.waitForTimeout(30);assert.equal(await page.locator('#curation-writing-jump').inputValue(),'2017-writing-a-model-a-s1');pass('all Stage 5 steps remain directly accessible without completion gates');

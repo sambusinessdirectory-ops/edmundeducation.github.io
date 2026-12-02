@@ -36,8 +36,8 @@ async function completeWritingInput(page){const plan=page.locator('[data-writing
     await expectStep(page,19,20);await page.locator('#curation-next').click();await expectStep(page,20,20);await page.locator('#curation-next').click();
     assert.equal(await page.locator('[data-stage-id="podcast"] .curation-stage-status').innerText(),'完成');
 
-    await page.locator('[data-stage-id="data"]').click();await expectStep(page,1,231);
-    for(let expected=2;expected<=231;expected++){await page.locator('#curation-next').click();await expectStep(page,expected,231);}
+    await page.locator('[data-stage-id="data"]').click();await expectStep(page,1,240);
+    for(let expected=2;expected<=240;expected++){await page.locator('#curation-next').click();await expectStep(page,expected,240);}
     await page.locator('#curation-next').click();
     assert.equal(await page.locator('[data-stage-id="data"] .curation-stage-status').innerText(),'完成');
 
@@ -50,13 +50,13 @@ async function completeWritingInput(page){const plan=page.locator('[data-writing
 
     const main=await page.evaluate(()=>JSON.parse(localStorage.getItem('edmund-paper3-2017-b2-curation')).state);
     const writing=await page.evaluate(()=>JSON.parse(localStorage.getItem('edmund-paper3-2017-b2-writing-v1')).state);
-    assert.deepEqual([main.completedIds.length,main.categoryCompletedIds.length,main.podcastCompletedIds.length,main.dataCompletedIds.length],[44,16,20,231]);
+    assert.deepEqual([main.completedIds.length,main.categoryCompletedIds.length,main.podcastCompletedIds.length,main.dataCompletedIds.length],[44,16,20,240]);
     assert.equal(main.stageComplete&&main.stage2Complete&&main.stage3Complete&&main.stage4Complete,true);
     assert.equal(writing.completedIds.length,stage5Total);
     assert.equal(writing.completedIds.at(-1),'2017-writing-stage-complete');
     assert.deepEqual(errors,[]);
     await page.screenshot({path:path.join(output,'stages1-5-complete.png'),fullPage:false});
-    const summary={ok:true,url,samePage:true,reloadsAfterStart:0,stages:{stage1:44,stage2:16,stage3:20,stage4:231,stage5:stage5Total},finalId:writing.completedIds.at(-1),screenshot:path.join(output,'stages1-5-complete.png')};
+    const summary={ok:true,url,samePage:true,reloadsAfterStart:0,stages:{stage1:44,stage2:16,stage3:20,stage4:240,stage5:stage5Total},finalId:writing.completedIds.at(-1),screenshot:path.join(output,'stages1-5-complete.png')};
     fs.writeFileSync(path.join(output,'test-summary.json'),JSON.stringify(summary,null,2));console.log(JSON.stringify(summary,null,2));
   }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

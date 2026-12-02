@@ -62,8 +62,8 @@ Final browser verification is run against both the canonical development preview
 | 34 | Type 6 exclusions cannot enter Stage 5 evidence or model guidance | PASS |
 | 35 | No production deployment or publication action | PASS |
 | 36 | Stage 5 progress bar opens at step 1/151 and never shows the obsolete unavailable label | PASS |
-| 37 | Final-position jump with 68 completed Stage 4 steps reports 68/231 and 162 remaining; it cannot masquerade as Stage 4 completion | PASS |
-| 38 | One uninterrupted same-page Stage 1→5 run completes 44/16/20/231/151 stable steps with no post-start reload | PASS |
+| 37 | Final-position jump with 68 completed Stage 4 steps reports 68/240 and 171 remaining; it cannot masquerade as Stage 4 completion | PASS |
+| 38 | One uninterrupted same-page Stage 1→5 run completes 44/16/20/240/151 stable steps with no post-start reload | PASS |
 
 | 39 | All 31 sentence/heading units contain the five retained pedagogical fields; no rendered “可遷移”, “限制” or “寫作提示” row remains | PASS |
 

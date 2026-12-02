@@ -17,7 +17,7 @@ The Stage 5 addition is isolated from the existing Stage 1–4 state. The Stage 
 | `node tools/paper3/test-2017-b2-stage4-browser.cjs` | Stage 4 traversal, exact inline marks, 112 Type 6 strikes and Stage 5 handoff |
 | `node tools/test-2017-b2-super-curation-part5.mjs` | Stage 5 static authority |
 | `node tools/paper3/test-2017-b2-stage5-browser.cjs` | Stage 5 151-step browser, 53 automatic source visits/returns, bridge, persistence and 20 screenshots |
-| `node tools/paper3/test-2017-b2-stages1-5-journey.cjs` | One uninterrupted same-page journey through 44/16/20/231/151 stable steps |
+| `node tools/paper3/test-2017-b2-stages1-5-journey.cjs` | One uninterrupted same-page journey through 44/16/20/240/151 stable steps |
 
 ## Invariants
 
@@ -26,7 +26,7 @@ The Stage 5 addition is isolated from the existing Stage 1–4 state. The Stage 
 - Stage 4 continues to omit the first 78 duplicated prerequisite steps.
 - Stage 3 fast-forward restores notes; rewind removes later notes; pause and bilingual highlight alignment remain authoritative.
 - Stage 4 resolves all 112 Type 6 targets while revealing red strikes progressively; step 2 and rewind do not expose later rejection answers.
-- A jump to Stage 4 step 231/231 does not imply completion: the top bar is derived from stable completed IDs (the reported 68-completed state now shows `68/231 已完成` and 162 remaining).
+- A jump to Stage 4 step 240/240 does not imply completion: the top bar is derived from stable completed IDs (the reported 68-completed state now shows `68/240 已完成` and 171 remaining).
 - Stage 5 shows its saved progress (for example, `0/151`) instead of `尚未實作`; clicking it from any earlier state marks Stages 1–4 complete and opens the writing flow at step 1/151.
 - The user-removed task-brief, content-plan and fact/tone-check screens remain absent for Tasks A, B and C; the retained independent draft does not lock navigation.
 - Stage 5 shows the complete Task A/B/C essays during Traditional-Chinese sentence/heading analysis.

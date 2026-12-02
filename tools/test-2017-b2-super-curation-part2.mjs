@@ -49,9 +49,9 @@ for (const fragment of [
   'super-curation-stage2-data.js?v=2017-part2-v1',
   'super-curation-stage3-data.js?v=2017-part3-v4',
   'super-curation-stage4-data.js?v=2017-part4-v13',
-  'super-curation-stage4.js?v=2017-part4-v13',
+  'super-curation-stage4.js?v=2017-part4-v14',
   'super-curation-stage5-data.js?v=2017-part5-v10',
-  'super-curation.js?v=2017-part4-v19',
+  'super-curation.js?v=2017-part4-v20',
   'super-curation-stage5.js?v=2017-part5-v16'
 ]) assert.ok(html.includes(fragment),`reader boot order is missing ${fragment}`);
 assert.ok(html.indexOf('super-curation-stage1-data.js') < html.indexOf('super-curation-stage2-data.js'));
@@ -59,12 +59,12 @@ assert.ok(html.indexOf('super-curation-stage2-data.js') < html.indexOf('super-cu
 assert.ok(html.indexOf('super-curation-stage3-data.js') < html.indexOf('super-curation-stage4-data.js'));
 assert.ok(html.indexOf('super-curation-stage4-data.js') < html.indexOf('super-curation-stage4.js'));
 assert.ok(html.indexOf('super-curation-stage4.js') < html.indexOf('super-curation-stage5-data.js'));
-assert.ok(html.indexOf('super-curation-stage5-data.js') < html.indexOf('super-curation.js?v=2017-part4-v19'));
-assert.ok(html.indexOf('super-curation.js?v=2017-part4-v19') < html.indexOf('super-curation-stage5.js'));
+assert.ok(html.indexOf('super-curation-stage5-data.js') < html.indexOf('super-curation.js?v=2017-part4-v20'));
+assert.ok(html.indexOf('super-curation.js?v=2017-part4-v20') < html.indexOf('super-curation-stage5.js'));
 
 const controller = read(controllerPath);
 for (const token of [
-  'const STORAGE_SCHEMA = 5',
+  'const STORAGE_SCHEMA = 6',
   "categorySequenceVersion:categorization.version",
   "currentStage:'instruction'",
   'categoryStepId',
@@ -72,7 +72,7 @@ for (const token of [
   'categorySelections',
   'originalTasks:[...step.initialTasks]',
   'stage2Complete',
-  '[1,2,3,4,STORAGE_SCHEMA].includes(stored.schema)',
+  '[1,2,3,4,5,STORAGE_SCHEMA].includes(stored.schema)',
   "state.currentStage = 'categorize'",
   'Stage 3 尚未進入'
 ]) assert.ok(controller.includes(token),`controller is missing ${token}`);

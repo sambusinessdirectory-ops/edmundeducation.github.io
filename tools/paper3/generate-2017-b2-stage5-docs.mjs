@@ -38,15 +38,6 @@ for (const line of stage4Map.split('\n')) {
   }
 }
 
-const cueAliases = new Map([
-  ['2017-cue-mall-uk-clouds-power-failure', '2017-fact-350-the-waterfall-caused-clouds-to-form-inside-the-shopping-ce'],
-  ['2017-cue-island-protect-orchids-butterflies', '2017-fact-389-we-are-going-to-protect-the-orchids-and-the-butterflies'],
-  ['2017-cue-island-environmental-consultants', '2017-fact-391-employed-a-firm-of-environmental-consultants'],
-  ['2017-cue-island-nature-park-seventy-percent', '2017-fact-399-let-s-commit-to-keeping-70-of-the-island-as-a-nature-park'],
-  ['2017-cue-island-vegetation-wall', '2017-fact-403-put-up-a-wall-of-vegetation'],
-  ['2017-cue-island-wall-position-butterflies', '2017-fact-412-between-the-shopping-mall-and-the-nature-park'],
-  ['2017-cue-island-no-vehicles-walking-paths', '2017-fact-419-no-buses-no-cars-no-trains']
-]);
 const recordingFactToCue = new Map([
   ['2017-fact-350-the-waterfall-caused-clouds-to-form-inside-the-shopping-ce', '2017-cue-mall-uk-clouds-power-failure'],
   ['2017-fact-352-they-interfered-with-the-electricity-supply', '2017-cue-mall-uk-clouds-power-failure'],
@@ -62,13 +53,14 @@ const recordingFactToCue = new Map([
   ['2017-fact-419-no-buses-no-cars-no-trains', '2017-cue-island-no-vehicles-walking-paths'],
   ['2017-fact-420-just-beautiful-paths-to-walk-on', '2017-cue-island-no-vehicles-walking-paths']
 ]);
+const stage4PodcastReadingId = cueId => `2017-stage4-read-${cueId.replace(/^2017-cue-/, '')}`;
 
 function evidence(id) {
   const cue = cueById.get(id);
   if (cue) return {
     id, source: 'Business Matters Part B recording', page: 3,
     phrase: cue.quote || cue.note || id, type: ({ A: 1, B: 2, C: 3 })[cue.task] || 5,
-    origin: stage4StepByEvidence.get(cueAliases.get(id)) || `Stage 3 cue ${id}`
+    origin: stage4PodcastReadingId(id)
   };
   const record = recordById.get(id);
   if (!record) return { id, source: 'Unresolved authority', page: '—', phrase: id, type: '—', origin: '—' };
@@ -76,7 +68,7 @@ function evidence(id) {
     const cueId = recordingFactToCue.get(id);
     return {
       id, source: 'Business Matters Part B recording', page: 3, phrase: record.quote,
-      type: record.type, origin: cueId ? `Stage 3 cue ${cueId}` : `Stage 3 record ${id}`
+      type: record.type, origin: cueId ? stage4PodcastReadingId(cueId) : `Stage 3 record ${id}`
     };
   }
   const source = sourceById.get(record.sourceCandidates?.find(candidate => sourceById.has(candidate)));
@@ -122,7 +114,7 @@ const ledger = ['# 2017 B2 Stage 5 · Content ledger', '',
   '|---|---|---|---|---|---|---|---|---|---|---|---|'];
 for (const item of allContent) {
   const sources = item.evidence.map(id => { const ev = evidence(id); return `${ev.source} p.${ev.page}: ${quote(ev.phrase)}`; }).join('<br>');
-  const cues = [...new Set(item.evidence.map(id => evidence(id).origin).filter(origin => String(origin).startsWith('Stage 3 cue ')).map(origin => origin.replace('Stage 3 cue ', '')))];
+  const cues = [...new Set(item.evidence.map(id => cueById.has(id) ? id : recordingFactToCue.get(id)).filter(Boolean))];
   const unit = stage5.tasks[item.task].model.units.find(value => value.id === item.modelUnit);
   ledger.push(`| ${item.task} | \`${item.id}\` | ${mdCell(item.purpose)} | ${item.evidence.map(id => `\`${id}\``).join('<br>')} | ${mdCell(sources)} | ${cues.map(id => `\`${id}\``).join('<br>') || '—'} | ${item.confirmed ? 'confirmed' : 'provisional'}${item.replacesEarlier ? '; replaces earlier' : ''} | ${item.mandatory ? 'yes' : 'optional'} | ${item.paraphrase ? 'required' : 'not required'} | \`${item.modelUnit}\`<br>${mdCell(unit?.text || '—')} | ${mdCell(item.location)} | ${mdCell([item.risk, item.doNotCopy].filter(Boolean).join('; ') || '—')} |`);
 }
@@ -186,8 +178,8 @@ const qa = ['# 2017 B2 Stage 5 · Implementation and QA report', '',
   `| ${checks.length + 6} | Type 6 exclusions cannot enter Stage 5 evidence or model guidance | PASS |`,
   `| ${checks.length + 7} | No production deployment or publication action | PASS |`,
   `| ${checks.length + 8} | Stage 5 progress bar opens at step 1/${stage5.steps.length} and never shows the obsolete unavailable label | PASS |`,
-  `| ${checks.length + 9} | Final-position jump with 68 completed Stage 4 steps reports 68/231 and 162 remaining; it cannot masquerade as Stage 4 completion | PASS |`,
-  `| ${checks.length + 10} | One uninterrupted same-page Stage 1→5 run completes 44/16/20/231/${stage5.steps.length} stable steps with no post-start reload | PASS |`, '',
+  `| ${checks.length + 9} | Final-position jump with 68 completed Stage 4 steps reports 68/240 and 171 remaining; it cannot masquerade as Stage 4 completion | PASS |`,
+  `| ${checks.length + 10} | One uninterrupted same-page Stage 1→5 run completes 44/16/20/240/${stage5.steps.length} stable steps with no post-start reload | PASS |`, '',
   `| ${checks.length + 11} | All 31 sentence/heading units contain the five retained pedagogical fields; no rendered “可遷移”, “限制” or “寫作提示” row remains | PASS |`, '',
   '## Screenshot evidence', '',
   '| # | File | Reviewed state |', '|---:|---|---|',
@@ -223,7 +215,7 @@ The Stage 5 addition is isolated from the existing Stage 1–4 state. The Stage 
 | \`node tools/paper3/test-2017-b2-stage4-browser.cjs\` | Stage 4 traversal, exact inline marks, 112 Type 6 strikes and Stage 5 handoff |
 | \`node tools/test-2017-b2-super-curation-part5.mjs\` | Stage 5 static authority |
 | \`node tools/paper3/test-2017-b2-stage5-browser.cjs\` | Stage 5 151-step browser, 53 automatic source visits/returns, bridge, persistence and 20 screenshots |
-| \`node tools/paper3/test-2017-b2-stages1-5-journey.cjs\` | One uninterrupted same-page journey through 44/16/20/231/151 stable steps |
+| \`node tools/paper3/test-2017-b2-stages1-5-journey.cjs\` | One uninterrupted same-page journey through 44/16/20/240/151 stable steps |
 
 ## Invariants
 
@@ -232,7 +224,7 @@ The Stage 5 addition is isolated from the existing Stage 1–4 state. The Stage 
 - Stage 4 continues to omit the first 78 duplicated prerequisite steps.
 - Stage 3 fast-forward restores notes; rewind removes later notes; pause and bilingual highlight alignment remain authoritative.
 - Stage 4 resolves all 112 Type 6 targets while revealing red strikes progressively; step 2 and rewind do not expose later rejection answers.
-- A jump to Stage 4 step 231/231 does not imply completion: the top bar is derived from stable completed IDs (the reported 68-completed state now shows \`68/231 已完成\` and 162 remaining).
+- A jump to Stage 4 step 240/240 does not imply completion: the top bar is derived from stable completed IDs (the reported 68-completed state now shows \`68/240 已完成\` and 171 remaining).
 - Stage 5 shows its saved progress (for example, \`0/151\`) instead of \`尚未實作\`; clicking it from any earlier state marks Stages 1–4 complete and opens the writing flow at step 1/151.
 - The user-removed task-brief, content-plan and fact/tone-check screens remain absent for Tasks A, B and C; the retained independent draft does not lock navigation.
 - Stage 5 shows the complete Task A/B/C essays during Traditional-Chinese sentence/heading analysis.

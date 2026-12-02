@@ -123,7 +123,7 @@ const seek = (page, time) => page.locator('#curation-audio-seek').evaluate((inpu
     assert.equal(await page.locator('[data-stage-id="writing"]').getAttribute('aria-current'), 'step');
     saved = await page.evaluate(() => JSON.parse(localStorage.getItem('edmund-paper3-2017-b2-curation')).state);
     assert.equal(saved.stageComplete && saved.stage2Complete && saved.stage3Complete && saved.stage4Complete, true);
-    assert.deepEqual([saved.completedIds.length,saved.categoryCompletedIds.length,saved.podcastCompletedIds.length,saved.dataCompletedIds.length],[44,16,20,231]);
+    assert.deepEqual([saved.completedIds.length,saved.categoryCompletedIds.length,saved.podcastCompletedIds.length,saved.dataCompletedIds.length],[44,16,20,240]);
     assert.equal(saved.stage3Complete, true);
     assert.equal(saved.podcastCompletedIds.length, 20);
     assert.equal(saved.heardCueIds.length, 16);

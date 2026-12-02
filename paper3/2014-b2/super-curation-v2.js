@@ -8,8 +8,9 @@
   const stage5 = window.EDMUND_2014_B2_CURATION_STAGE5;
   if (!lesson?.steps?.length || !stage2?.steps?.length || !stage3?.cues?.length || !stage4?.records?.length || !stage5?.steps?.length || !document.querySelector('#page-4 .email-window')) return;
 
-  const SCHEMA = 7;
+  const SCHEMA = 8;
   const VERSION = stage4.version;
+  const PREVIOUS_VERSION_PODCAST_PLACEHOLDER = '2014-b2-super-curation-stage4-v4-no-publication-boilerplate-v8.2';
   const PREVIOUS_VERSION_ATOMIC = '2014-b2-super-curation-stage4-v2-atomic-v8.2';
   const PREVIOUS_VERSION_CURRENT = stage5.version;
   const LEGACY_VERSION = '2014-b2-super-curation-stage1-v3';
@@ -167,7 +168,7 @@
   function restoreReorderedStage4(raw) {
     const clean = restore(raw);
     const oldCompleted = new Set(Array.isArray(raw?.completed?.data) ? raw.completed.data : []);
-    clean.completed.data = stepsByStage.data.filter(step => !step.manualRoute && oldCompleted.has(step.id)).map(step => step.id);
+    clean.completed.data = stepsByStage.data.filter(step => !step.podcastReview && oldCompleted.has(step.id)).map(step => step.id);
     const position = stepById.get(raw?.positions?.data);
     clean.positions.data = position?.stage === 'data' ? position.id : stepsByStage.data[0].id;
     const reached = [stepById.get(clean.positions.data), ...clean.completed.data.map(id => stepById.get(id))].filter(step => step?.stage === 'data');
@@ -208,6 +209,7 @@
   try {
     const stored = JSON.parse(localStorage.getItem(lesson.storageKey) || 'null');
     if (stored?.schema === SCHEMA && stored.version === VERSION) state = restore(stored.state);
+    else if (stored?.schema === 7 && stored.version === PREVIOUS_VERSION_PODCAST_PLACEHOLDER) state = restoreReorderedStage4(stored.state);
     else if (stored?.schema === 6 && stored.version === PREVIOUS_VERSION_ATOMIC) state = restoreReorderedStage4(stored.state);
     else if (stored?.schema === 5 && stored.version === PREVIOUS_VERSION_CURRENT) state = restore(stored.state, true);
     else if (stored?.schema === 4 && stored.version === PREVIOUS_VERSION_STAGE5) state = restore(stored.state, true);
@@ -653,7 +655,30 @@
     const route = make('small', 'curation-note-route', `${label} · 錄音證據會在相應停頓點寫入；你原有的文字會保留。`);
     route.hidden = true;
     field.insertAdjacentElement('afterend', route);
-    noteFields.set(fieldId, {field, route});
+    const reviews = stepsByStage.data.filter(step => step.podcastReview && step.field === fieldId);
+    let reviewPanel = null;
+    if (reviews.length) {
+      reviewPanel = make('section', 'curation-stage4-podcast-review');
+      reviewPanel.dataset.reviewField = fieldId;
+      reviewPanel.setAttribute('aria-label', `Stage 4 重讀：${label}`);
+      reviewPanel.append(make('h4', '', `Stage 4 · Podcast 筆記逐點重讀`));
+      const list = make('ol');
+      for (const review of reviews) {
+        const row = make('li');
+        row.dataset.podcastReviewId = review.id;
+        const mark = make('mark', `curation-stage4-mark curation-stage4-mark-${review.task}`, review.excerpt);
+        mark.dataset.stepIds = review.id;
+        mark.dataset.task = review.task;
+        mark.dataset.type = String(review.type);
+        row.append(mark);
+        list.append(row);
+        review.target = mark;
+        stage4MarksByStep.set(review.id, [mark]);
+      }
+      reviewPanel.append(list);
+      route.insertAdjacentElement('afterend', reviewPanel);
+    }
+    noteFields.set(fieldId, {field, route, reviewPanel});
   }
   for (const step of stepsByStage.podcast) step.target = step.field ? noteFields.get(step.field)?.field : $('#page-3 .conference-notes');
 
@@ -663,6 +688,7 @@
     if (unit) stage4RecordById.set(evidenceId, unit);
   }
   const stage3CueById = new Map(stepsByStage.podcast.map(step => [step.id, step]));
+  const stage4PodcastReviewByCue = new Map(stepsByStage.data.filter(step => step.podcastReview).map(step => [step.podcastCueId, step]));
   const practice = make('article', 'paper-page curation-practice-page');
   practice.id = 'practice'; practice.dataset.kind = 'practice';
   practice.innerHTML = '<header><span>Stage 5 · Three writing tasks</span></header><div class="curation-practice-intro"><small>2014 B2 · SUPER CURATION</small><h1>Three Writing Tasks</h1><p>先完成自己的構思和草稿，再逐句檢視參考範文。所有草稿只儲存在此瀏覽器。</p></div><div class="curation-draft-cards"></div>';
@@ -824,10 +850,19 @@
     }
   }
 
+  function reachedStage4Evidence(step) {
+    const nativeEvidence = (stage4.evidence || []).filter(record => record.bankEligible)
+      .map(record => ({record, unit:stage4RecordById.get(record.id)}))
+      .filter(item => item.unit && item.unit.index <= step.index);
+    const podcastEvidence = stepsByStage.data.filter(unit => unit.podcastReview && unit.bankEligible && unit.index <= step.index)
+      .map(unit => ({record:{id:unit.id, task:unit.task, heading:unit.heading}, unit}));
+    return [...nativeEvidence, ...podcastEvidence].sort((left, right) => left.unit.index - right.unit.index);
+  }
+
   function renderDataMap(step) {
     $('#curation-map-title').textContent = 'Stage 4 · 證據庫';
     $('#curation-map-intro').textContent = '主線按原卷來源單位逐步閱讀；證據庫只收錄目前位置以前可直接取用的 Fact Line。點選任何證據可返回它所在的完整來源句。';
-    const reachedEvidence = (stage4.evidence || []).filter(record => record.bankEligible).map(record => ({record, unit:stage4RecordById.get(record.id)})).filter(item => item.unit && item.unit.index <= step.index);
+    const reachedEvidence = reachedStage4Evidence(step);
     for (const task of ['A', 'B', 'C', '?']) {
       const card = $(`.curation-task-map [data-task="${task}"]`);
       card.hidden = task === '?';
@@ -841,7 +876,8 @@
         const button = make('button', 'curation-evidence-jump', item.record.heading);
         button.type = 'button'; button.dataset.evidenceId = item.record.id;
         button.setAttribute('aria-label', `返回來源：${item.record.heading}`);
-        li.append(button, make('small', '', `第 ${item.unit.page} 頁 · ${stage4SourceById.get(item.unit.sourceId).title}`));
+        const sourceLabel = item.unit.podcastReview ? 'Pet Club podcast 筆記' : stage4SourceById.get(item.unit.sourceId)?.title || '來源查核';
+        li.append(button, make('small', '', `第 ${item.unit.page} 頁 · ${sourceLabel}`));
         return li;
       }));
     }
@@ -852,7 +888,10 @@
     const item = stage4RecordById.get(id), evidenceItem = stage4EvidenceById.get(id);
     if (item) return {id,kind:'Stage 4',title:evidenceItem?.heading || item.heading,page:item.page,source:stage4SourceById.get(item.sourceId)?.title || item.sourceId,phrase:evidenceItem?.excerpt || item.excerpt,reached:item.index <= state.data.highestReached};
     const cue = stage3CueById.get(id);
-    if (cue) return {id,kind:'Stage 3',title:cue.title,page:'錄音',source:'Pet Club podcast',phrase:cue.quote || cue.note,reached:state.heard.includes(id)};
+    if (cue) {
+      const review = stage4PodcastReviewByCue.get(id);
+      return {id,kind:'Stage 3 → Stage 4',title:cue.title,page:'錄音',source:'Pet Club podcast',phrase:cue.quote || cue.note,reached:review ? review.index <= state.data.highestReached : state.heard.includes(id)};
+    }
     return {id,kind:'來源',title:id,page:'—',source:'未找到',phrase:'',reached:false};
   };
 
@@ -1320,7 +1359,7 @@
         const back=make('button','curation-writing-return','返回 Stage 5 原來位置');back.type='button';back.dataset.returnWritingStep=state.writing.sourceOrigin;explanation.append(back);
       }
       const mobileBank = make('details', 'curation-mobile-evidence-bank');
-      const available = (stage4.evidence || []).filter(record => record.bankEligible).map(record => ({record, unit:stage4RecordById.get(record.id)})).filter(item => item.unit && item.unit.index <= step.index);
+      const available = reachedStage4Evidence(step);
       mobileBank.append(make('summary', '', `流動版證據庫 · ${available.length} 項`));
       for (const task of ['A', 'B', 'C']) {
         const relevant = available.filter(item => item.record.task === task);
