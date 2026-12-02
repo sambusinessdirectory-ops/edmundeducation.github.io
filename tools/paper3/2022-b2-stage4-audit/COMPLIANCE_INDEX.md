@@ -1,13 +1,15 @@
 # 2022 B2 Stage 4 compliance index
 
-Status: **IMPLEMENTED · LOCAL AUTOMATED VERIFICATION PASS · UNCERTIFIED**
+Status: **IMPLEMENTED · LIVE AUTOMATED VERIFICATION PASS · UNCERTIFIED**
 
 - Golden Manual: 183/183 pages read; SHA-256 `97907daeb84c7f59667f0ba6e08dcae70f7f4a16d0f460534d06646bbba0fbc6`.
 - 2022 implementation guide: 4,083/4,083 lines read; SHA-256 `65194d8dc871bede9640ec7ef2b603678d67edf3d0373551385b850b6633b13d`.
 - Governing V2.1 analysis: 6,358/6,358 lines read; SHA-256 `2ba08135a2192ba665db4856e69480c464ce7ac9d34bbd9e02d0a75072f50fd2`.
 - Stage 4 source ledger: 212/212 units (190 text + 22 visual).
 - Decision reconciliation: `{"不寫入答案":70,"只作指路":18,"只保留結論":19,"只控制語氣／格式":10,"只用來判斷證據狀態":38,"合併寫入":47,"獨立寫入":10}`.
-- Annotated goal PDFs: **BLOCKED / MISSING** (not claimed as read).
+- Annotated goal PDFs: **BLOCKED / MISSING** (four named files; not claimed as read).
+- Protected release: PR #311 → merge `dd0e8f766d2182cec625c70519461d11915a47b6` → workflow `46950986160` **PASS**.
+- Permanent live route: `https://edmundeducation.com/paper3/2022-b2/?curation=1`.
 - Formal native-reader review: **NOT RUN**.
 - Student-without-marking-scheme review: **NOT RUN**.
 - Project-owner approval: **NOT RUN**.
@@ -27,7 +29,7 @@ Status: **IMPLEMENTED · LOCAL AUTOMATED VERIFICATION PASS · UNCERTIFIED**
 
 **VALIDATION:** static schema/coverage; exact-binding uniqueness; complete forward/reverse traversal; Chromium/Firefox; reload at first/middle/final; evidence/revision/detour restoration; spotlight on/off; keyboard/reduced motion/mobile; Stage 1–3 regression; Stage 5 lock; screenshots.
 
-**BLOCKERS:** three goal-listed annotated PDFs are unavailable. They are supplemental references; the complete current manual, implementation guide, source scans, original-resolution visuals and authoritative 212-unit analysis are accessible. Implementation proceeded without inventing their content; final reporting retains the missing-reference limitation.
+**BLOCKERS:** four goal-listed annotated PDFs are unavailable. No matching file was found in the named directory, the wider Codex output tree, Downloads or the local file index. They are supplemental references; the complete current manual, implementation guide, source scans, original-resolution visuals and authoritative 212-unit analysis are accessible. Implementation proceeded without inventing their content; final reporting retains the missing-reference limitation.
 
 ## Post-implementation audit
 
@@ -42,9 +44,19 @@ Status: **IMPLEMENTED · LOCAL AUTOMATED VERIFICATION PASS · UNCERTIFIED**
 | Stage 1–3 preservation | PASS | 29/8/105 prior-stage sequences and authentic eight-cue audio regression remain passing |
 | Stage 5 lock | PASS | Final Stage 4 audit remains in Stage 4; model content stays hidden |
 | 2025 architecture parity | PASS | Fixed rail/dock/bank, player, transcript, preview, route, resize, masks, slots and geometry compared in browser |
-| Live deployment | NOT VERIFIED | Must be cache-busted and checked after the release commit is published |
+| Live deployment | PASS | Protected merge `dd0e8f766`; workflow `46950986160`; cache-busted browser PASS; 19 pages, five stages, 212 records, 221 Stage 4 steps, A19/B17/C21, keyboard/mobile/Stage 5 lock, no console or page errors |
+| Live governed assets | PASS | Stage 4 data and controller match local tested SHA-256; stylesheet differs only by the expected public-media URL rewrite |
 | Formal native-reader review | NOT RUN | Human gate not performed |
 | Student-without-marking-scheme review | NOT RUN | Human gate not performed |
 | Project-owner approval | NOT RUN | Human gate not performed |
 
-Automated status is **PASS locally**. Certification remains **UNCERTIFIED** until the listed human gates are truthfully completed.
+Automated status is **PASS locally and live**. Certification remains **UNCERTIFIED** until the listed human gates are truthfully completed.
+
+## Governed screenshot evidence
+
+- Required wide-desktop states: **PASS 14/14** at **1900 × 1080**.
+- Capture manifest: `screenshots/SCREENSHOT_MANIFEST.json` with one SHA-256 digest per image.
+- Capture harness: `tools/capture-2022-b2-stage4-deliverables.cjs`.
+- Stage 5 remained locked in every capture; the capture journey reported zero page and console errors.
+- Agent visual inspection: **PASS 14/14**.
+- Formal human visual review: **NOT RUN**.
