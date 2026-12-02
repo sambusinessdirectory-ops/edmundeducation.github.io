@@ -113,8 +113,47 @@ const normalize = value => String(value || '')
     assert.equal(finalProjection.revealed.length, inventory.ids.length, `Step 208 must reveal exactly one annotation identity per source unit; missing ${missingProjectedIds.join(', ')}`);
     assert.deepEqual(new Set(finalProjection.revealed), new Set(inventory.ids), 'Step 208 must project every annotation through the current cutoff');
     assert.equal(finalProjection.page11.length, 11, 'all eleven final-page annotations must be visible at Step 208');
+    const overlayAlignment = await page.evaluate(() => {
+      const overlays = [...document.querySelectorAll('.gm-source-overlay')];
+      const misplaced = overlays.flatMap(node => {
+        const host = node.closest('.paper-page');
+        const expectedId = `page-${node.dataset.sourcePage}`;
+        if (!host || host.id !== expectedId) return [{ unit: node.dataset.unit, host: host?.id || null, expectedId }];
+        const mark = node.getBoundingClientRect(), page = host.getBoundingClientRect(), tolerance = 2;
+        return mark.left < page.left - tolerance || mark.right > page.right + tolerance || mark.top < page.top - tolerance || mark.bottom > page.bottom + tolerance
+          ? [{ unit: node.dataset.unit, host: host.id, mark: { left: mark.left, top: mark.top, right: mark.right, bottom: mark.bottom }, page: { left: page.left, top: page.top, right: page.right, bottom: page.bottom } }]
+          : [];
+      });
+      return { count: overlays.length, misplaced };
+    });
+    assert.ok(overlayAlignment.count > 0, 'persistent non-inline annotations must exist');
+    assert.deepEqual(overlayAlignment.misplaced, [], 'persistent annotations must remain inside their own fact-file page coordinate box');
     await page.screenshot({ path: path.join(qaDir, 'stage4-step-208-cumulative-annotations.png'), fullPage: true });
     await page.locator('#page-11').screenshot({ path: path.join(qaDir, 'stage4-step-208-page-11-annotations.png') });
+
+    const page11Start = inventory.ids.length - inventory.pageCounts[11];
+    await select.selectOption(String(page11Start));
+    await page.waitForTimeout(100);
+    await page.evaluate(() => {
+      const source = document.querySelector('#page-11');
+      window.scrollTo({ top: window.scrollY + source.getBoundingClientRect().top + 260, behavior: 'auto' });
+    });
+    const samePageBefore = await page.evaluate(() => window.scrollY);
+    await page.locator('#gm-next-step').click();
+    await page.waitForFunction(expected => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceIndex === expected, page11Start + 1);
+    const samePageAfter = await page.evaluate(() => window.scrollY);
+    assert.ok(Math.abs(samePageAfter - samePageBefore) <= 1, `next step on the same fact-file page moved the viewport by ${samePageAfter - samePageBefore}px`);
+
+    await select.selectOption(String(page11Start - 1));
+    await page.waitForTimeout(100);
+    await page.evaluate(() => window.scrollBy({ top: 220, behavior: 'auto' }));
+    await page.locator('#gm-next-step').click();
+    await page.waitForFunction(expected => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceIndex === expected, page11Start);
+    const pageTransition = await page.evaluate(() => ({
+      top: document.querySelector('#page-11').getBoundingClientRect().top,
+      expected: innerWidth <= 1099 ? 150 : 174,
+    }));
+    assert.ok(Math.abs(pageTransition.top - pageTransition.expected) <= 2, `entering the next fact-file page aligned it at ${pageTransition.top}px instead of ${pageTransition.expected}px`);
     await select.selectOption('0');
     const rewoundProjection = await page.evaluate(() => [...new Set([...document.querySelectorAll('.gm-source-mark[data-unit].is-revealed')].map(node => node.dataset.unit))]);
     assert.deepEqual(rewoundProjection, [inventory.first], 'jumping back to Step 1 must hide later annotations without deleting progress');

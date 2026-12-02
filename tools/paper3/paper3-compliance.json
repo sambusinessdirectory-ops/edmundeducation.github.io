@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-stage4-jump-plus-2022-stage23-and-2023-stage4-continuous-20261203-v1",
-  "scope": "Combined non-overlapping Paper 3 release: fix 2019 B2 Stage 4 direct selection so every native annotation from Step 1 through the selected cutoff is projected without fabricating completion or task-bank content; preserve the 2023 B2 Stage 4 continuous six-page source surface, all 428 units and locked Stage 5 boundary; preserve the 2022 B2 Stage 2/3 follow-up with authentic note-sheet alignment, bidirectional audio seeking, Type 6 English-only strike, restored transcript/pin/speed preferences without autoplay, 105/105 Stage 3 completion, 8 full cue replays and 72/72 authentic-media cue/rate endpoints",
+  "release": "paper3-2019-stage4-alignment-scroll-plus-2022-stage23-and-2023-stage4-continuous-20261203-v1",
+  "scope": "Combined non-overlapping Paper 3 release: fix 2019 B2 Stage 4 annotations so non-inline ranges stay aligned inside their owning Fact File page and same-page Next preserves manual scrolling while physical page transitions align once; preserve cumulative direct-selection projection without fabricated completion or bank content; preserve the 2023 B2 Stage 4 continuous six-page source surface, all 428 units and locked Stage 5 boundary; preserve the 2022 B2 Stage 2/3 follow-up with authentic note-sheet alignment, bidirectional audio seeking, Type 6 English-only strike, restored transcript/pin/speed preferences without autoplay, 105/105 Stage 3 completion, 8 full cue replays and 72/72 authentic-media cue/rate endpoints",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1498,7 +1498,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-stage4-jump-plus-2022-stage23-and-2023-stage4-continuous-20261203-v1",
+  "revision": "paper3-2019-stage4-alignment-scroll-plus-2022-stage23-and-2023-stage4-continuous-20261203-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1951,7 +1951,7 @@
       "id": "P3-2019-P4-INDEX",
       "path": "paper3/2019-b2/index.html",
       "status": "verified",
-      "sha256": "b6d27eaf06d509b60477204b50c020aee05945ed856490fa88d6299047a19a3f",
+      "sha256": "de5d1b796961418467a783f9614addd9c0a30326ff626579096f36aacddd181c",
       "requirementIds": [
         "V7-GOV-01",
         "V7-STATE-01",
@@ -1964,14 +1964,14 @@
         "The 2025 reference loader version-locks the stage controller and styles that implement the inspected interaction state."
       ],
       "verification": [
-        "The page loads the v9 controller and 20261203-stage4-jump-projection assets; local browser suites exercise those exact production URLs."
+        "The page loads the v9 controller and 20261203-stage4-alignment-scroll assets; local browser suites exercise those exact production URLs."
       ]
     },
     {
       "id": "P3-2019-P3-CONTROLLER",
       "path": "paper3/2019-b2/super-curation.js",
       "status": "verified",
-      "sha256": "ab85db9439408a089161d2cd4011d39828cfaa1741eb4cbd3d73e742989ade2c",
+      "sha256": "52b185ea9a7f44bdd476a6dbbe614d0d2300468c5ed8754f714f970b37fb25a3",
       "requirementIds": [
         "V7-PLAYER-01",
         "V7-MEDIA-03",
@@ -1999,14 +1999,14 @@
       "verification": [
         "node --check paper3/2019-b2/super-curation.js",
         "node tools/test-2019-b2-stage3-seek-projection.cjs — verifies semicolon-preserving multiline generation, completed-label removal, legacy-save migration, learner-text preservation, rewind and replay",
-        "node tools/test-2019-b2-stage4-complete-analysis.cjs — verifies 208 atomic source units, 832 exact analysis fields, Step 1→208→1 annotation projection, empty completion/banks after jumping, exact native targets, mobile rendering and stable-ID migration"
+        "node tools/test-2019-b2-stage4-complete-analysis.cjs — verifies 208 atomic source units, 832 exact analysis fields, Step 1→208→1 projection, empty completion/banks after jumping, page-owned overlay bounds, same-page scroll preservation, next-page fixed alignment, mobile rendering and stable-ID migration"
       ]
     },
     {
       "id": "P3-2019-P3-STYLES",
       "path": "paper3/2019-b2/super-curation.css",
       "status": "verified",
-      "sha256": "36eca240f292ff6f37575a47d3672ad941aa5e5cf984b53f8a378769d3f2f26c",
+      "sha256": "2bf97646486aa4cc03fa1e419b6ca020d2d048a18acb65eeab6a2d3f8f0f03b7",
       "requirementIds": [
         "V7-NOTE-01",
         "V7-A11Y-01",
@@ -2020,7 +2020,7 @@
         "The 2025 presentation grammar keeps generated evidence visually separated without changing its wording or ownership and preserves cumulative native-source ink through the active Stage 4 position."
       ],
       "verification": [
-        "Chromium preserves generated-note newlines and verifies readable task-colour highlights, green context, red rejection strokes, translucent per-line overlays and lazy-image outlines at the direct Step 208 state and after responsive reflow."
+        "Chromium preserves generated-note newlines and verifies readable task-colour highlights, green context, red rejection strokes, page-anchored translucent per-line overlays and lazy-image outlines at the direct Step 208 state and after responsive reflow."
       ]
     },
     {
@@ -2072,7 +2072,7 @@
       "id": "P3-2019-P4-BROWSER-TEST",
       "path": "tools/test-2019-b2-stage4-complete-analysis.cjs",
       "status": "verified",
-      "sha256": "75be7119986afdf71cb27941ea48b89488789860b483eb4f3f0df3e5d64cf317",
+      "sha256": "3ea058e8ef0c0bd66353bc7d262edc301d9bd0ecbaea7df42605b12b30895488",
       "requirementIds": [
         "V7-NAV-01",
         "V7-STATE-01",
@@ -2088,7 +2088,7 @@
         "The 2025 Stage 4 acceptance pattern validates exact source targeting, complete active analysis, source-led order, deterministic navigation and stable state migration."
       ],
       "verification": [
-        "Chromium traverses all 208 units and four fields, directly jumps Step 1→208→1, proves 208/208 cumulative stable IDs and 11/11 final-page annotations, proves zero fabricated completion/bank entries, checks page-11 and mobile rendering plus migration, and reports zero console/page/resource errors."
+        "Chromium traverses all 208 units and four fields, directly jumps Step 1→208→1, proves 208/208 cumulative stable IDs and 11/11 final-page annotations, proves every overlay stays inside its declared Fact File page, preserves manual scroll within one page, aligns page 11 once on the page 10→11 boundary, checks mobile rendering plus migration, and reports zero console/page/resource errors."
       ]
     },
     {
