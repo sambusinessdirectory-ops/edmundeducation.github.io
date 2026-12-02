@@ -19,7 +19,7 @@ fs.mkdirSync(output, {recursive:true});
     await page.waitForFunction(() => window.EDMUND_2014_B2_CURATION_DEBUG?.stage4Version);
 
     const counts = await page.evaluate(() => Object.fromEntries(Object.entries(window.EDMUND_2014_B2_CURATION_DEBUG.stepsByStage).map(([stage, steps]) => [stage, steps.length])));
-    assert.deepEqual(counts, {instruction:47, categorize:20, podcast:21, data:170, writing:237});
+    assert.deepEqual(counts, {instruction:47, categorize:20, podcast:21, data:178, writing:237});
     assert.deepEqual(await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.targetAudit), []);
     const atomicAudit = await page.evaluate(() => {
       const debug=window.EDMUND_2014_B2_CURATION_DEBUG, units=debug.sourceUnitInventory, steps=debug.stepsByStage.data;
@@ -34,9 +34,12 @@ fs.mkdirSync(output, {recursive:true});
         sourceCounts:Object.fromEntries(debug.stage4Inventory.map(source=>[source.id,units.filter(unit=>unit.sourceId===source.id).length])),
         nativeSteps:steps.filter(step=>!step.manualRoute).length,
         routeSteps:steps.filter(step=>step.manualRoute).map(step=>step.id),
+        podcastReviews:steps.filter(step=>step.podcastReview).map(step=>({id:step.id,cue:step.podcastCueId,task:step.task,field:step.field,bankEligible:step.bankEligible,evidenceIds:step.evidenceIds})),
         everyNativeUnitOnce:steps.filter(step=>!step.manualRoute).length===units.length&&new Set(steps.filter(step=>!step.manualRoute).map(step=>step.id)).size===units.length&&units.every(unit=>steps.filter(step=>!step.manualRoute).some(step=>step.id===unit.id)),
         firstStep:steps[0].id,
         bossStarts:{B:steps.findIndex(step=>step.id==='p07-virtual-jungle-u001'),C:steps.findIndex(step=>step.id==='p09-squeers-letter-u001')},
+        taskAReviewFirst:steps.slice(0,4).every((step,index)=>step.id===['review-p3-cue-12-like-animals','review-p3-cue-13-communication','review-p3-cue-14-handle-animals','review-p3-cue-15-clinical-duties'][index]),
+        taskCReviewAfterSqueers:steps.slice(steps.findIndex(step=>step.id==='p09-squeers-letter-u015')+1,steps.findIndex(step=>step.id==='p09-squeers-letter-u015')+6).every((step,index)=>step.id===['review-p3-cue-16-no-release','review-p3-cue-17-return-shop','review-p3-cue-18-contact-hospital','review-p3-cue-19-orphan-programme','review-p3-cue-20-ten-years'][index]),
         routePairs:[['route-squeers-money-visit','route-squeers-money-return'],['route-squeers-gar-visit','route-squeers-gar-return'],['route-squeers-disease-visit','route-squeers-disease-return']].every(([visit,back])=>steps.findIndex(step=>step.id===back)===steps.findIndex(step=>step.id===visit)+1),
         everyUnitClassified:units.every(unit=>Number.isInteger(unit.type)&&unit.type>=1&&unit.type<=6),
         everyUnitExplained:units.every(unit=>Object.keys(unit.analysis||{}).length===4&&String(unit.decision||'').length>0),
@@ -54,9 +57,13 @@ fs.mkdirSync(output, {recursive:true});
     assert.equal(atomicAudit.uniqueIds, 163);
     assert.deepEqual(atomicAudit.sourceCounts, {'p04-online-today':6,'p05-course-ad':13,'p05-gamer':13,'p06-student-podcast':33,'p07-virtual-jungle':10,'p07-hk-times':15,'p08-elderly-news':24,'p09-squeers-letter':15,'p09-telegraph':9,'p10-annual-report':11,'p11-neelay-email':14});
     assert.equal(atomicAudit.nativeSteps, 163);
-    assert.deepEqual(atomicAudit.routeSteps, ['route-task-a-podcast-notes','route-squeers-money-visit','route-squeers-money-return','route-squeers-gar-visit','route-squeers-gar-return','route-squeers-disease-visit','route-squeers-disease-return']);
+    assert.deepEqual(atomicAudit.routeSteps, ['review-p3-cue-12-like-animals','review-p3-cue-13-communication','review-p3-cue-14-handle-animals','review-p3-cue-15-clinical-duties','route-squeers-money-visit','route-squeers-money-return','route-squeers-gar-visit','route-squeers-gar-return','route-squeers-disease-visit','route-squeers-disease-return','review-p3-cue-16-no-release','review-p3-cue-17-return-shop','review-p3-cue-18-contact-hospital','review-p3-cue-19-orphan-programme','review-p3-cue-20-ten-years']);
+    assert.equal(atomicAudit.podcastReviews.length, 9);
+    assert.equal(atomicAudit.podcastReviews.every(step=>step.bankEligible&&step.evidenceIds.length===1&&step.evidenceIds[0]===step.cue&&['A','C'].includes(step.task)&&['3-5','3-6'].includes(step.field)), true);
     assert.equal(atomicAudit.everyNativeUnitOnce, true);
-    assert.equal(atomicAudit.firstStep, 'route-task-a-podcast-notes');
+    assert.equal(atomicAudit.firstStep, 'review-p3-cue-12-like-animals');
+    assert.equal(atomicAudit.taskAReviewFirst, true);
+    assert.equal(atomicAudit.taskCReviewAfterSqueers, true);
     assert(atomicAudit.bossStarts.B > 0 && atomicAudit.bossStarts.C > atomicAudit.bossStarts.B);
     assert.equal(atomicAudit.routePairs, true);
     assert.equal(atomicAudit.everyUnitClassified, true);
@@ -81,15 +88,19 @@ fs.mkdirSync(output, {recursive:true});
     assert.equal(neelayMetadata.includes('來源 11/11'), false, 'generated source-order metadata must not be shown');
     assert.equal(neelayMetadata.includes('Neelay Shah（AFCD） → Kerry Lam'), false, 'generated writer/reader metadata must not be shown');
     assert.equal(neelayMetadata.includes('recent AFCD open day 之後'), false, 'generated source-date metadata must not be shown');
-    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('route-task-a-podcast-notes'));
+    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('review-p3-cue-12-like-animals'));
     const first = await page.evaluate(() => ({
       step:window.EDMUND_2014_B2_CURATION_DEBUG.getState().stepId,
       visibleSourceBars:[...document.querySelectorAll('.curation-stage4-source-bar')].filter(node => !node.hidden).length,
+      reviewLines:document.querySelectorAll('.curation-stage4-podcast-review [data-podcast-review-id]').length,
+      currentReview:document.querySelector('.curation-stage4-podcast-review .curation-stage4-mark.is-current')?.textContent.trim(),
       readerWidth:document.querySelector('#reader').getBoundingClientRect().width,
       writingDisabled:document.querySelector('.curation-stage-item[data-stage="writing"]').disabled
     }));
-    assert.equal(first.step, 'route-task-a-podcast-notes');
+    assert.equal(first.step, 'review-p3-cue-12-like-animals');
     assert.equal(first.visibleSourceBars, 0);
+    assert.equal(first.reviewLines, 9);
+    assert.equal(first.currentReview, 'like animals and be interested in them');
     assert(first.readerWidth >= 900, `wide reader expected, got ${first.readerWidth}`);
     assert.equal(first.writingDisabled, false);
     await page.screenshot({path:path.join(output, 'stage4-first-source.png'), fullPage:false});
@@ -153,7 +164,7 @@ fs.mkdirSync(output, {recursive:true});
     await page.locator('#curation-next').click();
     const finalState = await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.getState());
     assert(finalState.completedStages.includes('data'));
-    assert.equal(finalState.completed.data.length, 170);
+    assert.equal(finalState.completed.data.length, 178);
     assert.equal(await page.locator('.curation-stage-item[data-stage="writing"]').isEnabled(), true);
     await page.screenshot({path:path.join(output, 'stage4-final-all-sources.png'), fullPage:false});
 
@@ -208,7 +219,7 @@ fs.mkdirSync(output, {recursive:true});
     }
 
     await page.setViewportSize({width:390, height:844});
-    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('route-task-a-podcast-notes'));
+    await page.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.goById('review-p3-cue-12-like-animals'));
     await page.waitForTimeout(50);
     const mobile = await page.evaluate(() => ({
       overflow:document.documentElement.scrollWidth - innerWidth,
@@ -234,8 +245,8 @@ fs.mkdirSync(output, {recursive:true});
     assert.deepEqual(pageErrors, []);
     const migration = await page.evaluate(() => {
       const lesson=window.EDMUND_2014_B2_CURATION, debug=window.EDMUND_2014_B2_CURATION_DEBUG;
-      const previousAtomic={currentStage:'data',positions:{data:'p04-online-today-u001'},completed:{instruction:[],categorize:[],podcast:[],data:['p04-online-today-u001'],writing:[]},completedStages:['data'],bookmarks:['p04-online-today-u001'],data:{highestReached:0},writing:{}};
-      return {key:lesson.storageKey,payload:JSON.stringify({schema:6,version:'2014-b2-super-curation-stage4-v2-atomic-v8.2',state:previousAtomic})};
+      const previousAtomic={currentStage:'data',positions:{data:'p04-online-today-u001'},completed:{instruction:[],categorize:[],podcast:[],data:['p04-online-today-u001','route-squeers-gar-visit'],writing:[]},completedStages:['data'],bookmarks:['p04-online-today-u001'],data:{highestReached:0},writing:{}};
+      return {key:lesson.storageKey,payload:JSON.stringify({schema:7,version:'2014-b2-super-curation-stage4-v4-no-publication-boilerplate-v8.2',state:previousAtomic})};
     });
     const migrationContext = await browser.newContext({viewport:{width:1440,height:900}});
     const migrationPage = await migrationContext.newPage();
@@ -245,7 +256,8 @@ fs.mkdirSync(output, {recursive:true});
     const migrated = await migrationPage.evaluate(() => window.EDMUND_2014_B2_CURATION_DEBUG.getState());
     assert.equal(migrated.stepId, 'p04-online-today-u001');
     assert.equal(migrated.completed.data.includes('p04-online-today-u001'), true, 'the existing atomic unit completion should be retained');
-    assert.equal(migrated.completed.data.includes('route-task-a-podcast-notes'), false, 'new Boss-route steps must not be falsely completed');
+    assert.equal(migrated.completed.data.includes('route-squeers-gar-visit'), true, 'existing route completion should be retained');
+    assert.equal(migrated.completed.data.some(id=>id.startsWith('review-p3-cue-')), false, 'new Podcast review steps must not be falsely completed');
     assert.equal(migrated.bookmarks.includes('p04-online-today-u001'), true);
     assert.equal(migrated.completedStages.includes('data'), false);
     await migrationContext.close();
