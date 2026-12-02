@@ -1,0 +1,130 @@
+{
+  "version": "2016-b2-stage4-knowledge-state-v2",
+  "frozenBeforeStage4": true,
+  "sources": [
+    {
+      "sourceId": "2016-source-ip-email",
+      "bossReference": "Boss Letter explicit reference + Stage 2 A",
+      "stage2CurrentTasks": [
+        "A"
+      ],
+      "knownDependency": "Defines the questions Task A must answer.",
+      "permittedFirstPhase": "A",
+      "finalDiscoveredTasksAuditOnly": [
+        "A"
+      ]
+    },
+    {
+      "sourceId": "2016-source-manual",
+      "bossReference": "none",
+      "stage2CurrentTasks": [
+        "A"
+      ],
+      "knownDependency": "Answers the already-read safety, transport, cost and damage questions.",
+      "permittedFirstPhase": "A",
+      "finalDiscoveredTasksAuditOnly": [
+        "A"
+      ]
+    },
+    {
+      "sourceId": "2016-source-whatsapp",
+      "bossReference": "Boss Letter explicit reference + Stage 2 B",
+      "stage2CurrentTasks": [
+        "B"
+      ],
+      "knownDependency": "Provides the resident-interview and flood-story routes; later changes subject to the smoking report.",
+      "permittedFirstPhase": "B",
+      "finalDiscoveredTasksAuditOnly": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "sourceId": "2016-source-resident-interview",
+      "bossReference": "none",
+      "stage2CurrentTasks": [
+        "B"
+      ],
+      "knownDependency": "Confirms village and cupboard facts and corrects the door detail.",
+      "permittedFirstPhase": "B",
+      "finalDiscoveredTasksAuditOnly": [
+        "B"
+      ]
+    },
+    {
+      "sourceId": "2016-source-news-article",
+      "bossReference": "none",
+      "stage2CurrentTasks": [
+        "B"
+      ],
+      "knownDependency": "Corroborates the cupboard survival narrative.",
+      "permittedFirstPhase": "B",
+      "finalDiscoveredTasksAuditOnly": [
+        "B"
+      ]
+    },
+    {
+      "sourceId": "2016-source-oconnor-email",
+      "bossReference": "Boss Letter explicit reference + Stage 2 C",
+      "stage2CurrentTasks": [
+        "C"
+      ],
+      "knownDependency": "Defines the problems, incidents and requested improvements.",
+      "permittedFirstPhase": "C",
+      "finalDiscoveredTasksAuditOnly": [
+        "C"
+      ]
+    },
+    {
+      "sourceId": "2016-source-minutes",
+      "bossReference": "Boss Letter explicit reference + Stage 2 C",
+      "stage2CurrentTasks": [
+        "C"
+      ],
+      "knownDependency": "Adds formal decisions and directs the learner to the survey.",
+      "permittedFirstPhase": "C",
+      "finalDiscoveredTasksAuditOnly": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "sourceId": "2016-source-visitor-survey",
+      "bossReference": "none",
+      "stage2CurrentTasks": [
+        "C"
+      ],
+      "knownDependency": "Quantifies the signage complaint.",
+      "permittedFirstPhase": "C",
+      "finalDiscoveredTasksAuditOnly": [
+        "C"
+      ]
+    }
+  ],
+  "stage3Fields": [
+    {
+      "id": "3-1",
+      "currentTasks": [],
+      "status": "listening-only"
+    },
+    {
+      "id": "3-2",
+      "currentTasks": [
+        "B"
+      ],
+      "status": "task-bearing"
+    },
+    {
+      "id": "3-3",
+      "currentTasks": [],
+      "status": "listening-only"
+    },
+    {
+      "id": "3-4",
+      "currentTasks": [
+        "A"
+      ],
+      "status": "task-bearing"
+    }
+  ]
+}

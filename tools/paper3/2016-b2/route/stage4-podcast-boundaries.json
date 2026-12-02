@@ -1,0 +1,101 @@
+{
+  "version": "2016-b2-stage4-podcast-boundaries-v2",
+  "reviews": [
+    {
+      "id": "2016-p4-review-a-plough",
+      "phase": "A",
+      "field": "3-4",
+      "afterSourceId": "2016-source-manual",
+      "beforeSourceId": "2016-source-whatsapp",
+      "headingSelector": "#page-3 .notes-form-body > h3:nth-of-type(4)",
+      "fieldSelector": "textarea[data-note=\"3-4\"]",
+      "cueStepIds": [
+        "p3-cue-plough-exhibition",
+        "p3-cue-plough-qualified-uniqueness"
+      ],
+      "rationale": "All currently known A print sources are complete. Review only the saved/heard plough notes before entering B.",
+      "noAudioMovement": true,
+      "cueSteps": [
+        {
+          "id": "p3-cue-plough-exhibition",
+          "kind": "cue",
+          "cueId": "plough-exhibition",
+          "title": "記下借犁的展覽目的",
+          "sourcePage": "Data File p.3 · Chang Yee Tak Plough",
+          "quote": "an exhibition on farming in the New Territories ... hoping to display the Chang Yee Tak Plough",
+          "translation": "「Farming in the New Territories」展覽希望展出該犁。",
+          "explanation": "這是借用目的。hoping 保留仍待借出者同意的狀態，不可寫成已獲批准。"
+        },
+        {
+          "id": "p3-cue-plough-qualified-uniqueness",
+          "kind": "cue",
+          "cueId": "plough-qualified-uniqueness",
+          "title": "等完整修正後才記獨特價值",
+          "sourcePage": "Data File p.3 · Chang Yee Tak Plough",
+          "quote": "the only one from the 18th century that’s not damaged ... almost perfect condition",
+          "translation": "唯一沒有損壞的十八世紀木鐵犁；保存狀況近乎完美。",
+          "explanation": "前面的半句和 Patty 的猜測都不完整。必須等 Dr Jones 加上 18th century、not damaged 和 almost perfect condition 的限制。"
+        }
+      ]
+    },
+    {
+      "id": "2016-p4-review-b-farmhouse",
+      "phase": "B",
+      "field": "3-2",
+      "afterSourceId": "2016-source-news-article",
+      "beforeSourceId": "2016-source-oconnor-email",
+      "headingSelector": "#page-3 .notes-form-body > h3:nth-of-type(2)",
+      "fieldSelector": "textarea[data-note=\"3-2\"]",
+      "cueStepIds": [
+        "p3-cue-farmhouse-rebuilt",
+        "p3-cue-farmhouse-reservoir",
+        "p3-cue-village-submerged",
+        "p3-cue-pineapple-festival"
+      ],
+      "rationale": "Every source currently known as B is complete. Review only the saved/heard farmhouse/village notes before entering C.",
+      "noAudioMovement": true,
+      "cueSteps": [
+        {
+          "id": "p3-cue-farmhouse-rebuilt",
+          "kind": "cue",
+          "cueId": "farmhouse-rebuilt",
+          "title": "記下農舍的搬遷與重建",
+          "sourcePage": "Data File p.3 · Wang Chung Traditional Farmhouse and Village",
+          "quote": "moved to the museum brick by brick and reconstructed inside the museum ... in 2015",
+          "translation": "逐磚搬遷，並於 2015 年在博物館內重建。",
+          "explanation": "把方法、地點和年份合併成一項完整歷程；不必抄寫「very difficult」的評語。"
+        },
+        {
+          "id": "p3-cue-farmhouse-reservoir",
+          "kind": "cue",
+          "cueId": "farmhouse-reservoir",
+          "title": "確認農舍的發現地點",
+          "sourcePage": "Data File p.3 · Wang Chung Traditional Farmhouse and Village",
+          "quote": "at the bottom of the Wang Chung reservoir",
+          "translation": "在 Wang Chung Reservoir 水塘底被發現。",
+          "explanation": "先聽到 a reservoir，再等 Dr Jones 具體確認為 Wang Chung Reservoir 才落筆。"
+        },
+        {
+          "id": "p3-cue-village-submerged",
+          "kind": "cue",
+          "cueId": "village-submerged",
+          "title": "記下村落消失的年份與原因",
+          "sourcePage": "Data File p.3 · Wang Chung Traditional Farmhouse and Village",
+          "quote": "disappeared under water in 1990 when they built the reservoir",
+          "translation": "1990 年興建水塘時，村落被水淹沒。",
+          "explanation": "事件、年份和因果要一併保留，才能解釋農舍為何出現在水塘底。"
+        },
+        {
+          "id": "p3-cue-pineapple-festival",
+          "kind": "cue",
+          "cueId": "pineapple-festival",
+          "title": "完成菠蘿節文化筆記",
+          "sourcePage": "Data File p.3 · Wang Chung Traditional Farmhouse and Village",
+          "quote": "Farmers would offer pineapples to the god of farming",
+          "translation": "著名菠蘿節：農民向農神供奉菠蘿。",
+          "explanation": "節日名稱和儀式合在一起，才構成可放入網站介紹的完整文化事實。"
+        }
+      ]
+    }
+  ]
+}

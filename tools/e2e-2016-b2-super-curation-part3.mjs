@@ -218,7 +218,7 @@ async function openStage3(browserType, name, full = false) {
     await page.mouse.up();
     const moved = await page.locator('.curation-transcript-window').boundingBox();
     assert.notEqual(Math.round(moved.x), Math.round(before.x));
-    const handle = await page.locator('.curation-resize-se').boundingBox();
+    const handle = await page.locator('.curation-transcript-window .curation-resize-se').boundingBox();
     await page.mouse.move(handle.x + 10, handle.y + 10);
     await page.mouse.down();
     await page.mouse.move(handle.x + 55, handle.y + 45, {steps:5});

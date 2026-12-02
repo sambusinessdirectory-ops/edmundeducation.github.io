@@ -1,0 +1,37 @@
+{
+  "version": "2016-b2-stage4-migration-v2",
+  "obsoleteStructuralToEvidence": {
+    "2016-p4-detour-b-left-door-visit": "p4-resident-interview-no-she-told-me-it-was-the-left-e94f61f",
+    "2016-p4-detour-b-left-door-return": "p4-resident-interview-no-she-told-me-it-was-the-left-e94f61f",
+    "2016-p4-detour-b-prayer-visit": "p4-news-survey-they-asked-guanyin-to-save-them-0b46eb9",
+    "2016-p4-detour-b-prayer-return": "p4-news-survey-they-asked-guanyin-to-save-them-0b46eb9",
+    "2016-p4-detour-a-cover-visit": "p4-minutes-according-to-policy-a-glass-cover-must-be-placed-over-a9a1303",
+    "2016-p4-detour-a-cover-return": "p4-minutes-according-to-policy-a-glass-cover-must-be-placed-over-a9a1303",
+    "2016-p4-detour-c-smoking-visit": "p4-minutes-13-visitors-were-caught-smoking-in-the-toilets-at-different-7546716",
+    "2016-p4-detour-c-smoking-return": "p4-minutes-13-visitors-were-caught-smoking-in-the-toilets-at-different-7546716",
+    "2016-p4-detour-c-staff-visit": "p4-minutes-he-recommended-that-in-response-to-the-complaint-all-members-5d7d35e",
+    "2016-p4-detour-c-staff-return": "p4-minutes-he-recommended-that-in-response-to-the-complaint-all-members-5d7d35e",
+    "2016-p4-detour-c-signage-visit": "p4-news-survey-not-eye-catching-401-579bf6c",
+    "2016-p4-detour-c-signage-return": "p4-news-survey-not-eye-catching-401-579bf6c"
+  },
+  "from": [
+    {
+      "oldVersion": "2016-b2-stage4-route-v1",
+      "oldStorageKey": "edmund-2016-b2-super-curation-stage4-v3-unified-route",
+      "evidenceRule": "Preserve every stable evidence ID, Podcast-review ID and classification-revision ID that still exists.",
+      "currentRule": "Map an obsolete visit/return current step to its origin evidence; never keep a removed structural ID.",
+      "incompleteRule": "Keep only completed IDs present in the rebuilt route; do not turn cursor position into completion.",
+      "completeRule": "Treat the rebuilt route as complete only when every retained rebuilt step was actually completed in the old state.",
+      "bankRule": "Recompute the bank from the migrated cursor; never copy a future projected entry."
+    },
+    {
+      "oldVersion": "2016-b2-super-curation-stage4-v2",
+      "oldStorageKey": "edmund-2016-b2-super-curation-stage4-v2",
+      "evidenceRule": "Preserve stable record IDs byte-for-byte.",
+      "currentRule": "Map currentId to the same evidence ID in the new global sequence.",
+      "incompleteRule": "Preserve current ID, bookmarks and drafts; do not fabricate completed prefix IDs.",
+      "completeRule": "Preserve all 235 evidence IDs as completed, clear stageComplete, and require the new structural events/final audit.",
+      "bankRule": "Re-filter raw saved bank IDs and add Podcast/derived entries only when their new boundary has been reached."
+    }
+  ]
+}
