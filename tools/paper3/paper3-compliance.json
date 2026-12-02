@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-b2-stage4-jump-projection-v1",
-  "scope": "2019 DSE Paper 3 B2 Stage 4 cumulative jump correction: direct selection projects every native annotation from Step 1 through the selected cutoff, including all 208 IDs at Step 208, while completion and all task banks remain unchanged; rewind removes later projected marks; non-wrappable text uses responsive per-line translucent overlays and lazy visual evidence uses semantic outlines",
+  "release": "paper3-2019-stage4-jump-plus-2022-stage23-and-2023-stage4-continuous-20261203-v1",
+  "scope": "Combined non-overlapping Paper 3 release: fix 2019 B2 Stage 4 direct selection so every native annotation from Step 1 through the selected cutoff is projected without fabricating completion or task-bank content; preserve the 2023 B2 Stage 4 continuous six-page source surface, all 428 units and locked Stage 5 boundary; preserve the 2022 B2 Stage 2/3 follow-up with authentic note-sheet alignment, bidirectional audio seeking, Type 6 English-only strike, restored transcript/pin/speed preferences without autoplay, 105/105 Stage 3 completion, 8 full cue replays and 72/72 authentic-media cue/rate endpoints",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1498,7 +1498,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-b2-stage4-jump-projection-v1",
+  "revision": "paper3-2019-stage4-jump-plus-2022-stage23-and-2023-stage4-continuous-20261203-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -3604,7 +3604,7 @@
       "id": "P3-2022-V4-CONTROLLER",
       "path": "paper3/2022-b2/super-curation-v4.js",
       "status": "verified",
-      "sha256": "fa7df3bd79cbdb71af0087cb9c2d505422b5b0f410608f9993a552b113ab0541",
+      "sha256": "2718a923caa506ae26ede6a3ea326badb5b014cffe9e7c37585efd10084c2e8a",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-STATE-01",
@@ -3623,14 +3623,14 @@
         "2025 controller owners for stage navigation, route arrow, audio boundaries, transcript, evidence bank, source preview, task jumps, persistence and viewport refit"
       ],
       "verification": [
-        "Chromium and Firefox passed 29 Boss, 8 categorisation, 105 podcast, 230 data and 121 writing steps; complete 97-unit transcript, 36 explicit essay-source visits, route return, rewind, slots, import sanitisation and viewport refit passed"
+        "Chromium and Firefox passed 29 Boss, 8 categorisation, 105 podcast, 230 data and 121 writing steps; Stage 2 task-choice removal, Stage 3 note-sheet entry, copy-only Type 6 ink, deterministic bidirectional seek projection, 8 full cue replays, 72/72 cue/rate endpoints, first/middle/final reload, preference restoration without autoplay, stop-before-Stage-4 completion, complete 97-unit transcript, 36 explicit essay-source visits, route return, slots, import sanitisation and viewport refit passed"
       ]
     },
     {
       "id": "P3-2022-V4-STYLES",
       "path": "paper3/2022-b2/super-curation.css",
       "status": "verified",
-      "sha256": "400156b4cfcd87c0a1af30040b7e07d3266b270bd45cf1e5eb85f8321e1cd471",
+      "sha256": "7b26bc1816355bb45f0cf05f6f0a5e8683bd4e3492523d6d2730322b82d93551",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-MOTION-01",
@@ -3645,14 +3645,14 @@
         "2025 fixed rail, dock and bank workspace, transcript and preview windows, semantic marks and exact wide-desktop reader geometry"
       ],
       "verification": [
-        "Matched 1440 and 1600 viewport tests equal the current 2025 reader geometry; 390x844 no-overflow, reduced-motion, task colours, transcript sections and navy source-use marker passed"
+        "Matched 1440 and 1600 viewport tests equal the current 2025 reader geometry; 390x844 no-overflow, reduced-motion, task colours, transcript sections, copy-only Type 6 rejection ink and navy source-use marker passed"
       ]
     },
     {
       "id": "P3-2022-V4-BUILD-INTEGRATION",
       "path": "tools/add-paper3-study-support.py",
       "status": "verified",
-      "sha256": "a4b46fb9c1bf31e770e4f22237ae33140140a3b63494495900235f2e4c8faa40",
+      "sha256": "93aad62f30fc98a5ba35863fe95495b7c4da71a44ad46197295b19b8c6bb4824",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-GOV-01",
@@ -3665,7 +3665,7 @@
         "2025 ordered runtime loading contract; paper-specific data must load before the paper-specific controller"
       ],
       "verification": [
-        "Isolated production transform loaded curation-data, reviewed sentence-analysis-data and V4 controller in order with cache-busted URLs and no V3 runtime reference"
+        "Isolated production transform loaded curation-data, reviewed sentence-analysis-data and V4 controller in order with 20261203-stage23 cache-busted URLs and no V3 runtime reference"
       ]
     },
     {
