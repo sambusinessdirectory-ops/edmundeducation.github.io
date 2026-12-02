@@ -86,7 +86,7 @@ try {
   await page.click('[data-stage="data"]');
   await page.waitForFunction(() => window.EDMUND_2020_B2_STAGE4_DEBUG.getState().active === true);
   assert.equal(await page.evaluate(() => document.querySelector('[data-stage="writing"]').disabled), false);
-  const stage4Ids = await page.evaluate(() => window.EDMUND_2020_B2_STAGE4_DEBUG.records.map(record => record.id));
+  const stage4Ids = await page.evaluate(() => window.EDMUND_2020_B2_STAGE4_DEBUG.steps.map(step => step.id));
   await assertOpenStepMenu('Stage 4', stage4Ids, () => window.EDMUND_2020_B2_STAGE4_DEBUG.getState().stepId);
   assert.equal(await page.evaluate(() => window.EDMUND_2020_B2_STAGE4_DEBUG.getState().completedIds.length), 0, 'Stage 4 direct step access must not fabricate completion');
   const stage4Projection = await page.evaluate(() => ({
@@ -94,9 +94,9 @@ try {
     stage2Stamps:document.querySelectorAll('.curation-category-stamps').length,
     expectedStage2Stamps:window.EDMUND_2020_B2_CURATION_DEBUG.categories.filter(item => !item.final && !item.authority).length,
     stage3Notes:document.querySelectorAll('.curation-generated-note:not([hidden]) li').length,
-    expectedStage3Notes:window.EDMUND_2020_B2_CURATION_DEBUG.podcastCues.length,
+    expectedStage3Notes:window.EDMUND_2020_B2_CURATION_DEBUG.getState().heardCueIds.length,
     transcriptReached:document.querySelectorAll('.curation-transcript-turn[data-reached="true"]').length,
-    expectedTranscriptTurns:window.EDMUND_2020_B2_CURATION_DEBUG.transcriptTurns.length,
+    expectedTranscriptTurns:window.EDMUND_2020_B2_CURATION_DEBUG.transcriptTurns.filter(turn => turn.end <= window.EDMUND_2020_B2_CURATION_DEBUG.getState().completedThrough + .08).length,
     level:window.EDMUND_2020_B2_CURATION_DEBUG.getProjectionLevel()
   }));
   assert.equal(stage4Projection.stage1Complete, true);

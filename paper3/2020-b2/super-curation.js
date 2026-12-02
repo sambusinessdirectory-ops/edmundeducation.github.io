@@ -271,6 +271,7 @@
   dock.setAttribute('aria-label', '2020 Super Curation 教學面板');
   dock.innerHTML = `
     <div class="curation-top"><span class="curation-kicker">2020 B2 · SUPER CURATION · STAGE 1</span><button type="button" id="curation-close" aria-label="關閉 Super Curation">×</button></div>
+    <div class="curation-actions curation-actions-top"><button type="button" id="curation-prev">← 上一步</button><button type="button" id="curation-help">需要更多協助</button><button type="button" id="curation-next">下一步 →</button></div>
     <div class="curation-header"><span>先找身分、讀者、文類、內容要求、指定來源和限制。</span><button type="button" id="curation-bookmark" aria-label="將本步加入書籤" aria-pressed="false">☆</button></div>
     <div class="curation-jump"><label>跳至步驟<select id="curation-step-jump" aria-label="跳至步驟"></select></label><label>書籤<select id="curation-bookmark-jump" aria-label="跳至書籤"><option value="">選擇書籤</option></select></label></div>
     <div class="curation-step-meta"><span id="curation-step-id"></span><span id="curation-bookmark-count"></span></div>
@@ -286,7 +287,6 @@
       <div id="curation-revision" class="curation-revision" hidden></div>
       <div id="curation-points" class="curation-points" hidden></div>
     </div>
-    <div class="curation-actions"><button type="button" id="curation-prev">← 上一步</button><button type="button" id="curation-help">需要更多協助</button><button type="button" id="curation-next">下一步 →</button></div>
     <div class="curation-save"><small id="curation-save-status" role="status">尚未儲存</small></div>`;
 
   const helpDialog = el('dialog', 'curation-help-dialog');
@@ -490,6 +490,7 @@
 
   let revisionOpen = false;
   let cumulativeProjection = 0;
+  let cumulativeReachedOnly = false;
   const current = () => state.currentStage === 'podcast'
     ? podcastById.get(state.podcastStepId) || podcastSteps[0]
     : state.currentStage === 'categorize'
@@ -541,7 +542,7 @@
   }
 
   function visibleCueIds() {
-    return new Set(projectionLevel() >= 3 ? stage3.podcastCues.map(cue => cue.id) : state.heardCueIds);
+    return new Set(projectionLevel() >= 3 && !cumulativeReachedOnly ? stage3.podcastCues.map(cue => cue.id) : state.heardCueIds);
   }
 
   function syncGeneratedNotes() {
@@ -598,7 +599,7 @@
       const row = transcriptTargets.get(turn.id);
       if (!row) continue;
       const answerCue = cueForTranscript.get(turn.id);
-      const endpointReached = projectionLevel() >= 3 || turn.end <= state.completedThrough + .08;
+      const endpointReached = projectionLevel() >= 3 && !cumulativeReachedOnly || turn.end <= state.completedThrough + .08;
       const heardAnswer = !!answerCue && visible.has(answerCue.id);
       const usefulReached = endpointReached && turn.highlightPhrases.length > 0;
       row.classList.toggle('is-revealed', endpointReached);
@@ -821,8 +822,9 @@
     }
   }
 
-  function projectThroughStage(level) {
+  function projectThroughStage(level, options = {}) {
     cumulativeProjection = Math.max(0, Math.min(3, Number(level) || 0));
+    cumulativeReachedOnly = options?.reachedOnly === true;
     const step = current();
     syncReveal(step);
     syncCategoryStamps(step);
@@ -1107,6 +1109,7 @@
     if (id === 'data') return false;
     if (!STAGE_IDS.includes(id)) return false;
     cumulativeProjection = 0;
+    cumulativeReachedOnly = false;
     delete document.body.dataset.curationProjection;
     dock.hidden = false;
     document.body.classList.remove('curation-writing-active');
@@ -1120,6 +1123,7 @@
   function setOpen(value) {
     if (!value) {
       cumulativeProjection = 0;
+      cumulativeReachedOnly = false;
       delete document.body.dataset.curationProjection;
     }
     state.open = value;

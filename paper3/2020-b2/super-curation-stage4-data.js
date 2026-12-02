@@ -1,8 +1,8 @@
 (() => {
   'use strict';
   window.EDMUND_2020_B2_STAGE4 = {
-  "version": "2020-b2-super-curation-stage4-v1",
-  "architectureVersion": "golden-manual-2025-b2-v8.2-stage4",
+  "version": "2020-b2-super-curation-stage4-v2-sequenced",
+  "architectureVersion": "golden-manual-2025-b2-v8.2-stage4-sequenced",
   "storageKey": "edmund-2020-b2-super-curation-stage4-v1",
   "generatedFrom": "2020_B2_Paper3_Complete_Clause_by_Clause_Fact_Line_Analysis_V2.1_2026-11-12.md",
   "generatedAt": "2026-12-01",
@@ -9611,64 +9611,114 @@
       "prerequisite": "p4-capsule-assessment-visual-element-photograph-of-the-replica-space-capsule-e03d051"
     }
   ],
+  "sequenceVersion": "2020-b2-stage4-route-v2-236",
+  "sourceOrder": [
+    "minutes",
+    "tarkov-slide",
+    "feedback",
+    "podcast-task-a",
+    "medical-form",
+    "mat-assessment",
+    "locae-letter",
+    "capsule-assessment",
+    "website",
+    "podcast-task-c",
+    "audit"
+  ],
+  "podcastReviews": [
+    {"id":"2020-review-podcast-tarkov-extreme-seasons","cueId":"2020-cue-tarkov-extreme-seasons","group":"podcast-task-a"},
+    {"id":"2020-review-podcast-tarkov-summer","cueId":"2020-cue-tarkov-summer","group":"podcast-task-a"},
+    {"id":"2020-review-podcast-tarkov-winter","cueId":"2020-cue-tarkov-winter","group":"podcast-task-a"},
+    {"id":"2020-review-podcast-tarkov-spring-autumn","cueId":"2020-cue-tarkov-spring-autumn","group":"podcast-task-a"},
+    {"id":"2020-review-podcast-open-day-date-guest","cueId":"2020-cue-open-day-date-guest","group":"podcast-task-c"},
+    {"id":"2020-review-podcast-open-day-astronaut","cueId":"2020-cue-open-day-astronaut","group":"podcast-task-c"},
+    {"id":"2020-review-podcast-open-day-olympic-gold","cueId":"2020-cue-open-day-olympic-gold","group":"podcast-task-c"}
+  ],
   "routes": [
     {
-      "id": "minutes-feedback",
-      "fromId": "p4-minutes-feedback-provided-by-last-year-s-instructors-07b653d",
-      "toId": "p4-feedback-instructors-feedback-from-last-year-s-planet-tarkov-problem-solving-8ec708a",
-      "label": "查看導師意見及 Sunita 批註",
-      "title": "Minutes → instructor feedback",
-      "purpose": "Check the detailed recommendations and Sunita Chawla’s decisions, then return to the minutes."
+      "id":"feedback-adoption-to-minutes-approval",
+      "routeStepId":"2020-route-feedback-adoption-to-minutes-approval",
+      "returnStepId":"2020-return-minutes-approval-to-feedback-adoption",
+      "afterId":"p4-feedback-i-would-agree-to-adopt-all-of-these-9b29a25",
+      "fromId":"p4-feedback-i-would-agree-to-adopt-all-of-these-9b29a25",
+      "toId":"p4-minutes-ms-ochoa-agreed-with-ms-chawla-s-comments-184b558",
+      "label":"由導師意見回看委員會批准",
+      "title":"Feedback → minutes approval",
+      "purpose":"Confirm that the committee adopted Sunita Chawla’s comments, then return to the feedback table."
     },
     {
-      "id": "minutes-mat",
-      "fromId": "p4-minutes-mr-wong-presented-the-findings-from-his-multi-axis-trainer-2a849e8",
-      "toId": "p4-mat-assessment-multi-axis-trainer-m-a-t-engineering-assessment-by-scotty-7064a5a",
-      "label": "查看 M.A.T. 工程評估",
-      "title": "Minutes → M.A.T. assessment",
-      "purpose": "Inspect the technical cause chain and repair recommendation, then return to the committee decision."
+      "id":"feedback-five-to-slide-ten",
+      "routeStepId":"2020-route-feedback-five-to-slide-ten",
+      "returnStepId":"2020-return-slide-ten-to-feedback-five",
+      "afterId":"p4-feedback-i-d-say-to-5-78b92cc",
+      "fromId":"p4-feedback-i-d-say-to-5-78b92cc",
+      "toId":"p4-tarkov-slide-10-people-per-group-f7ab875",
+      "label":"由五人新決定回看十人舊資料",
+      "title":"Feedback revision → old slide",
+      "purpose":"Compare the accepted five-person group size with the superseded ten-person slide, then return to the accepted update."
     },
     {
-      "id": "minutes-letter",
-      "fromId": "p4-minutes-ms-ochoa-referred-the-committee-to-the-letter-received-from-5af38c0",
-      "toId": "p4-locae-letter-locae-foundation-108a105",
-      "label": "查看 Locae 原來信",
-      "title": "Minutes → Locae letter",
-      "purpose": "Read the original request and dates, then return to the committee response."
+      "id":"mat-failure-to-medical-account",
+      "routeStepId":"2020-route-mat-failure-to-medical-account",
+      "returnStepId":"2020-return-medical-account-to-mat-failure",
+      "afterId":"p4-mat-assessment-fault-problem-motor-failure-99f8658",
+      "fromId":"p4-mat-assessment-fault-problem-motor-failure-99f8658",
+      "toId":"p4-medical-form-being-stuck-in-that-machine-the-m-a-t-18d3a01",
+      "label":"由工程原因回看傷者敘述",
+      "title":"Engineering cause → medical account",
+      "purpose":"Connect the verified motor failure with the earlier first-person account, then return to the engineering report."
     },
     {
-      "id": "minutes-capsule",
-      "fromId": "p4-minutes-mr-wong-presented-his-space-capsule-transport-feasibility-assessment-b991532",
-      "toId": "p4-capsule-assessment-space-capsule-transport-feasibility-assessment-by-scotty-wong-ba709cf",
-      "label": "查看太空艙運送評估",
-      "title": "Minutes → capsule assessment",
-      "purpose": "Inspect fragility and replacement risk, then return to the final committee decision."
+      "id":"mat-seal-to-minutes-silicon",
+      "routeStepId":"2020-route-mat-seal-to-minutes-silicon",
+      "returnStepId":"2020-return-minutes-silicon-to-mat-seal",
+      "afterId":"p4-mat-assessment-recommendations-seal-micro-cracks-on-roof-6a2e50b",
+      "fromId":"p4-mat-assessment-recommendations-seal-micro-cracks-on-roof-6a2e50b",
+      "toId":"p4-minutes-confirmed-that-a-silicon-sealant-would-be-used-0266b2c",
+      "label":"由工程建議回看已批准的矽膠密封方案",
+      "title":"Engineering recommendation → approved action",
+      "purpose":"Verify that the general sealing recommendation became the committee’s silicon-sealant action, then return to the assessment."
     },
     {
-      "id": "slide-feedback",
-      "fromId": "p4-tarkov-slide-10-people-per-group-f7ab875",
-      "toId": "p4-feedback-reduce-the-group-size-down-from-ten-c9f1f5b",
-      "label": "核對較後的人數修訂",
-      "title": "Old slide → later feedback",
-      "purpose": "Compare the original group size with the later five-person revision."
+      "id":"locae-dates-to-minutes-coincides",
+      "routeStepId":"2020-route-locae-dates-to-minutes-coincides",
+      "returnStepId":"2020-return-minutes-coincides-to-locae-dates",
+      "afterId":"p4-locae-letter-borrow-the-capsule-from-23rd-to-27th-of-april-03f6e36",
+      "fromId":"p4-locae-letter-borrow-the-capsule-from-23rd-to-27th-of-april-03f6e36",
+      "toId":"p4-minutes-it-coincides-with-one-of-the-days-they-requested-33d960c",
+      "label":"由借用日期回看替代活動日期",
+      "title":"Locae dates → committee date match",
+      "purpose":"Check why the Open Day alternative falls within the requested 23–27 April period, then return to the letter."
     },
     {
-      "id": "medical-engineering",
-      "fromId": "p4-medical-form-being-stuck-in-that-machine-the-m-a-t-18d3a01",
-      "toId": "p4-mat-assessment-fault-problem-motor-failure-99f8658",
-      "label": "追查事故技術原因",
-      "title": "Medical account → engineering cause",
-      "purpose": "Connect the child’s experience to the engineer’s technical explanation."
+      "id":"capsule-decline-to-minutes-agreement",
+      "routeStepId":"2020-route-capsule-decline-to-minutes-agreement",
+      "returnStepId":"2020-return-minutes-agreement-to-capsule-decline",
+      "afterId":"p4-capsule-assessment-based-on-the-above-management-should-decline-locae-s-request-1a6f08d",
+      "fromId":"p4-capsule-assessment-based-on-the-above-management-should-decline-locae-s-request-1a6f08d",
+      "toId":"p4-minutes-ms-ochoa-agreed-with-the-conclusions-in-mr-wong-s-d081273",
+      "label":"由工程拒絕建議回看管理層決定",
+      "title":"Capsule recommendation → committee agreement",
+      "purpose":"Verify that management accepted the engineer’s conclusion, then return to the feasibility assessment."
     },
     {
-      "id": "minutes-website",
-      "fromId": "p4-minutes-they-could-join-the-open-day-and-meet-the-special-115a7be",
-      "toId": "p4-website-a-very-very-very-special-mystery-special-guest-e331940",
-      "label": "核對 Open Day 嘉賓資料",
-      "title": "Minutes → Open Day website",
-      "purpose": "Check the published VIP/special-guest context, then return to the alternative offer."
+      "id":"website-vip-to-minutes-alternative",
+      "routeStepId":"2020-route-website-vip-to-minutes-alternative",
+      "returnStepId":"2020-return-minutes-alternative-to-website-vip",
+      "afterId":"p4-website-our-vip-guests-will-have-lunch-with-the-mystery-special-490015c",
+      "fromId":"p4-website-our-vip-guests-will-have-lunch-with-the-mystery-special-490015c",
+      "toId":"p4-minutes-they-could-join-the-open-day-and-meet-the-special-115a7be",
+      "label":"由網站 VIP 安排回看委員會替代方案",
+      "title":"Website VIP arrangement → committee alternative",
+      "purpose":"Connect the published VIP access with the committee’s alternative offer, then return to the website."
     }
   ],
+  "auditStep": {
+    "id":"2020-stage4-evidence-audit-complete",
+    "group":"audit",
+    "title":"Stage 4 完成 · 核對來源、Podcast 筆記與證據庫",
+    "purpose":"Verify all 214 source records, seven explicit route/return pairs, seven reached Podcast reviews and the final evidence-bank totals without changing any source wording."
+  },
   "includedParts": [
     "IV",
     "V",
@@ -9685,7 +9735,7 @@
     "Contents",
     "listening note-taking sheet",
     "Ellen Ochoa instruction email",
-    "podcast",
+    "Podcast branches not used by Task A, B or C",
     "page-layout appendix",
     "discourse-marker appendix"
   ],

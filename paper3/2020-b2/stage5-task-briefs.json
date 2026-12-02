@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "paper": "2020 DSE English Language Paper 3 Part B2",
+  "visibility": "internal-only; never rendered in the learner Stage 5 interface",
+  "tasks": {
+    "A": {
+      "question": 8,
+      "genre": "Introductory video script",
+      "audience": "Children attending the Planet Tarkov Problem-Solving Activity",
+      "purpose": "Explain the scenario, dangers, group size and two-hour activity sequence in an engaging spoken register",
+      "officialInstruction": "Write a script for the Planet Tarkov Problem-Solving Activity introductory video using information from the B2 Data File and your notes. Write around 150 words.",
+      "allowedSources": ["B2 Data File", "Podcast notes"],
+      "canonicalModelWordCount": 157
+    },
+    "B": {
+      "question": 9,
+      "genre": "Incident report",
+      "audience": "Star Pod management",
+      "purpose": "Record the M.A.T. incident, medical follow-up, engineering cause and preventive measures objectively",
+      "officialInstruction": "Write an incident report for what happened on the M.A.T. using information from the B2 Data File. Write around 150 words.",
+      "allowedSources": ["B2 Data File"],
+      "canonicalModelWordCount": 153
+    },
+    "C": {
+      "question": 10,
+      "genre": "Formal email reply",
+      "audience": "Ms Nicky Leung of Locae Foundation",
+      "purpose": "Refuse the Space Capsule loan with evidence and offer a precise Open Day alternative in an appropriate formal tone",
+      "officialInstruction": "Write an email replying to the Locae Foundation using information from the B2 Data File and your notes. Write around 200 words.",
+      "allowedSources": ["B2 Data File", "Podcast notes"],
+      "canonicalModelWordCount": 189
+    }
+  }
+}

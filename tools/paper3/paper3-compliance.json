@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "2023-b2-cumulative-direct-stage-v1",
-  "scope": "2023 DSE Paper 3 B2 cumulative direct-stage entry: Stage 2 materializes Stage 1, Stage 3 materializes Stages 1-2 while retaining a fresh Cue 1 entry, Stage 4 materializes Stages 1-3 including all listening cues and sentence reviews, and Stage 5 materializes Stages 1-4 with synchronous reload-safe persistence",
+  "release": "2020-b2-production-v1",
+  "scope": "Production-approved complete 2020 DSE Paper 3 B2 Super Curation: unrestricted cumulative Stages 1-5; authentic bidirectional Stage 3 podcast projection; 236-step Stage 4 route with seven reached-only Podcast readings, seven backward visit/return routes, a 68-entry evidence bank and all 27 Type 6 ranges visibly red-struck; and three complete canonical Stage 5 models with 125 source/model/return steps, 48/48 resolved evidence references and 29 unique plain-language sentence analyses grounded in the supplied sentence-structure manual",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -15,7 +15,9 @@
     "2015_B2_Fact_Line_Deep_Analysis.md",
     "2015_B2_Full_Marks_Target_Model_Essays.md",
     "2015 native Data File and Question-Answer Book pages",
-    "2015 authentic Part B conference recording and cue ledger"
+    "2015 authentic Part B conference recording and cue ledger",
+    "2020_B2_Length_Controlled_Full_Mark_Model_Essays_Congruence_Safe_2026-11-12.md",
+    "English_Sentence_Structures_Pedagogical_Analysis_TC.pdf"
   ],
   "files": [
     {
@@ -1022,6 +1024,9 @@
     "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage3-seek.mjs",
     "CURATION_BASE_URL=http://127.0.0.1:8768 node tools/paper3/test-2020-b2-stage-access.mjs",
     "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage-access.mjs",
+    "node tools/paper3/build-2020-b2-stage5-ledger.mjs",
+    "CURATION_BASE_URL=http://127.0.0.1:8768 node tools/paper3/test-2020-b2-stage5.mjs",
+    "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage5.mjs",
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>",
     "node paper3/2015-b2/tests/stage3-conformance.mjs",
     "node tools/acceptance-2015-b2-stage4.mjs",
@@ -1032,7 +1037,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2023-b2-cumulative-direct-stage-v1",
+  "revision": "paper3-2020-b2-production-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -2650,7 +2655,7 @@
       "id": "P3-2020-P3-INDEX",
       "path": "paper3/2020-b2/index.html",
       "status": "verified",
-      "sha256": "e10602a044cdd65f603273614552cbdfe32d4098d341a14ad3df821571a96cad",
+      "sha256": "4dc654fefb8fc387666d7800e7d23b5148712b8e79e09676d421e6afc96ff0ab",
       "requirementIds": [
         "V7-GOV-01",
         "V7-BOOT-01",
@@ -2664,7 +2669,7 @@
         "The 2025 runtime loads paper data before the controller and exposes a stable five-stage shell"
       ],
       "verification": [
-        "The all-steps-open cache chain loads Stage 1–3 before the 214-record Stage 4 manifest/controller, exposes all five navigation controls immediately and cache-busts the corrected stylesheet so browsers receive the unrestricted step menus, cumulative projection and visible Type 6 rejection strikes"
+        "The local cache chain loads Stages 1–4 before Stage 5, preserves the native 18-page reader and answer fields, exposes all five navigation controls immediately, and cache-busts the reached-only base projection, 236-step Stage 4 sequence, Stage 4 review-link runtime and shared styles"
       ]
     },
     {
@@ -2737,7 +2742,7 @@
       "id": "P3-2020-P3-CONTROLLER",
       "path": "paper3/2020-b2/super-curation.js",
       "status": "verified",
-      "sha256": "24de39d1b956d717659f09c29762ecab31c5a56c565549be27dcfd5fe557a290",
+      "sha256": "111615f4b7426e2ea0041bb7f5b71a98a7d6e83405e9a50c0b8005783eab5b25",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-BOOT-01",
@@ -2759,14 +2764,14 @@
         "The inspected 2025 reference keeps speaker and copy separate, applies red ink only to rejected copy and exposes sentence decisions progressively; the 2020 controller applies the same contract at exact phrase/complement granularity"
       ],
       "verification": [
-        "Every transcript line is reconstructed from exact evidence marks plus rejected-copy spans; forward timeline travel projects crossed marks, backward travel retracts them and Play resumes from the selected playhead. Every Stage 1, Stage 2 and Stage 3 step is present and enabled in its jump menu from a blank state, direct future selection is accepted, and navigation never fabricates completion, heard cues, generated notes or flags. Cumulative direct entry still projects all earlier teaching layers"
+        "Every transcript line is reconstructed from exact evidence marks plus rejected-copy spans; forward timeline travel projects crossed marks, backward travel retracts them and Play resumes from the selected playhead. Every Stage 1, Stage 2 and Stage 3 step remains enabled. Stage 4 requests reached-only Podcast projection, so direct entry preserves actual heard cues/generated notes without disclosing unheard answers; Stage 5 retains its separate full display-only projection"
       ]
     },
     {
       "id": "P3-2020-P3-STYLES",
       "path": "paper3/2020-b2/super-curation.css",
       "status": "verified",
-      "sha256": "be4f7150f20bf4bd76db001b2b1b68107bc8b7966b3a156d0eddc531a0952f3d",
+      "sha256": "b37454ab29bbca6bec4c02eba897114bf21e99fac08791b23ec243d4108f2e15",
       "requirementIds": [
         "V7-VIS-01",
         "V7-MOTION-01",
@@ -2783,14 +2788,14 @@
         "The 2025 Stage 4 reference uses a fixed teaching dock, independent evidence bank, semantic source marks, spotlight masks, route callouts and responsive fallbacks"
       ],
       "verification": [
-        "Stages 1–3 retain their established styles; Stage 4 registers all 27 exact Type 6 CSS Highlight ranges and renders them with the supported red 3 px line-through plus pale-red rejection wash. Chromium and Firefox computed-style assertions verify the visible result; visual-unit outlines, evidence-bank flight, source stamps, wide/mobile layouts and reduced-motion parity remain intact"
+        "Stages 1–3 retain their established styles; Stage 4 renders 27 ordinary inline Type 6 targets with red 3 px line-through plus pale-red rejection wash, distinct reached/unreached Podcast review cards and explicit route/return states. Stage 5 retains task-colour content ink, pale-purple syntax ink, the fixed teaching dock, independent bank and responsive source preview"
       ]
     },
     {
       "id": "P3-2020-P4-DATA",
       "path": "paper3/2020-b2/super-curation-stage4-data.js",
       "status": "verified",
-      "sha256": "f65a7814aeee96d84768b20f9559d47d0e31c277161103d4e24c0a090c0bb275",
+      "sha256": "6aeeb86c44ac664b6a331d235c8d75330e7dca3defeb4274214f004de1c2c519",
       "requirementIds": [
         "V7-SRC-01",
         "V7-STATE-01",
@@ -2799,20 +2804,20 @@
         "V7-TYPE-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 exhaustive atomic Data File coverage, original source chronology, stable IDs, six-type semantics, rejected/obsolete separation and curated-bank contracts"
+        "Golden Manual v8.2 exhaustive atomic coverage, stable IDs, six-type semantics, reached Podcast review boundaries, legal backward source visits/returns and curated-bank contracts"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 keeps current Data File order, stable originating-step evidence, explicit source visits/returns and separate exact benchmark phrases/task classifications"
+        "2025 Stage 4 keeps complete source runs, stable originating-step evidence, explicit source visits/returns and Podcast transcript-review evidence separate from playback"
       ],
       "verification": [
-        "Generated from the complete 2020 clause-by-clause analysis: 214/214 atomic records across eight sources in pages 5–11, 61 bank-eligible entries, seven visual units, seven paper-owned detour/return records, requested route/prerequisite/classification fields, Types 1–6, unique stable IDs and explicit exclusions for Situation, Contents, Boss Letter and Podcast"
+        "All 214 source record objects remain byte-identical at the JSON-record level (SHA-256 e931c3d5679733fdd31e5ae52a34350a2b79a0eefdae96f48bee803b61f97e8b). Added authority defines 236 displayed steps: seven reached Podcast reviews, seven backward route/return pairs, the approved source-group order and one final audit"
       ]
     },
     {
       "id": "P3-2020-P4-CONTROLLER",
       "path": "paper3/2020-b2/super-curation-stage4.js",
       "status": "verified",
-      "sha256": "6a4d6532ce39ffffdc3eb0a226b9bbaced36c673965d7c649a5f7bc67ed37f50",
+      "sha256": "c5228e8ed0ef715d760fe4a504da99816a8e3c8c1d1239dfe4b12e67e6292fff",
       "requirementIds": [
         "V7-SRC-01",
         "V7-STATE-01",
@@ -2825,14 +2830,54 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 exact scoped DOM resolution, reversible progressive reveal, stable restoration, source stamps, evidence bank and legal detour/return contracts; the project owner's later direct instructions remove stage-access prerequisites and require cumulative prior-stage visibility"
+        "Golden Manual v8.2 exact scoped DOM resolution, reached-only Podcast review, reversible progressive reveal, stable restoration, source stamps, evidence bank, aggregate audit and legal detour/return contracts; the project owner's direct instructions remove navigation prerequisites"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 controller patterns inspected for source-continuous navigation, progressive data marks, bank insertion, source stamps, route arrow, spotlight, persistence and keyboard operation"
+        "2025 Stage 4 controller patterns inspected for complete source runs, later Podcast transcript review, progressive data marks, bank insertion, explicit route/return steps, spotlight, persistence and keyboard operation"
       ],
       "verification": [
-        "Chromium and Firefox pass all 214 steps forward/reverse with zero target gaps, A/B/C bank filters, stable-ID revisit/return, persisted detours, reloads, keyboard controls and mobile bounds. The Stage 4 learner picker always contains all 214 stable records, accepts direct first/middle/final jumps from a blank state and retains every option after rewind while completion and evidence-bank state remain truthful. Cumulative direct entry still displays the complete Stage 1–3 teaching layer without changing saved prior-stage progress"
+        "Chromium and Firefox pass all 236 steps forward/reverse with zero source-target gaps: 214 immutable records, seven reached-only Podcast reviews, seven explicit backward visits, seven returns and one audit. The completed bank is A18/B25/C25; a blank Stage 3 state exposes no Podcast answer, completion or bank item but still permits navigation. Stable-ID legacy migration, 27 inline rejection spans, bank rewind/revisit, reload, keyboard controls, mobile bounds and Stage 5 display-only projection pass"
       ]
+    },
+    {
+      "id": "P3-2020-P5-TASK-BRIEFS",
+      "path": "paper3/2020-b2/stage5-task-briefs.json",
+      "status": "verified",
+      "sha256": "1b4bf202cfa13fb444097ae25ba15de5c20f61f80a7546a166a03b175ea74f67",
+      "requirementIds": ["V7-SRC-01", "V7-GOV-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 requires task/reader/genre/content/source authority before model analysis; the project owner requires this planning authority to remain internal rather than learner-facing"],
+      "lineByLineCitations": ["The 2025 reference separates task authority from rendered model/source steps"],
+      "verification": ["Internal-only JSON records exact Question 8–10 instruction, audience, purpose, permitted sources and canonical model word count; the Stage 5 browser test proves none of the task-brief/planning UI is rendered"]
+    },
+    {
+      "id": "P3-2020-P5-CONTENT-LEDGER",
+      "path": "paper3/2020-b2/stage5-content-ledger.json",
+      "status": "verified",
+      "sha256": "b2f7710c309887ec9b95ea70426fb38d5b5a079321e717ca9a48ee5dafb5fc86",
+      "requirementIds": ["V7-SRC-01", "V7-STATE-02", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 requires traceable sentence/evidence mappings and source-visit chronology"],
+      "lineByLineCitations": ["The 2025 Stage 5 architecture binds each stable model unit to explicit source references and presentation marks"],
+      "verification": ["Generated from the released Stage 5 data and asserts 3 tasks, 29 canonical units, 48 evidence references, five pedagogical fields, 29 unique sentence-specific explanations and task/syntax ink phrases"]
+    },
+    {
+      "id": "P3-2020-P5-DATA",
+      "path": "paper3/2020-b2/super-curation-stage5-data.js",
+      "status": "verified",
+      "sha256": "79c2acb769bd8f28ab35b65d12796e0aa6d8a2179ee4b221dad6760bb7784607",
+      "requirementIds": ["V7-SRC-01", "V7-STATE-02", "V7-TRANS-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 Stage 5 requires full canonical models, sentence-by-sentence source/pattern analysis, task-colour content and pale-purple structure marks"],
+      "lineByLineCitations": ["The 2025 reference stores paper-specific complete models, model units, evidence references and analysis separately from the renderer"],
+      "verification": ["Exact supplied Task A/B/C models are divided into 10/9/10 stable units with 48 evidence references and unchanged canonical wording. Every unit has unique plain-language 句式地圖, 形式與語意 and 語境與篇章 text; every highlighted syntax phrase is explicitly explained, and the rejected generic 主幹／從句／分詞 and reader/genre boilerplate is absent"]
+    },
+    {
+      "id": "P3-2020-P5-RUNTIME",
+      "path": "paper3/2020-b2/super-curation-stage5.js",
+      "status": "verified",
+      "sha256": "6049e4cfcf2654a05caa2895f5e28ef9a78445b19cd54b8004c82a6e28102109",
+      "requirementIds": ["V7-NAV-01", "V7-STATE-01", "V7-STATE-02", "V7-A11Y-01", "V7-RESP-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 Stage 5 complete-model visibility, explicit source visits/returns, evidence-use marks, stable navigation and independent help/source surfaces"],
+      "lineByLineCitations": ["The inspected 2025 Stage 5 renderer keeps the full model readable while dock focus, evidence bank and source preview update independently"],
+      "verification": ["Chromium passes 125 model/source/return steps with 48/48 evidence references resolved; every Podcast citation carries its corresponding Stage 4 review ID. All 48 source previews, three exact canonical models, 29 units, cumulative Stages 1–4 projection, task/syntax ink, preview, bookmarks/help/spotlight and exclusive 5→4→3 navigation pass with zero browser errors"]
     },
     {
       "id": "P3-2020-P3-AUDIO",

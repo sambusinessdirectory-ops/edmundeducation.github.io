@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-12-02",
+  "viewport": {"width": 1680, "height": 1050},
+  "browser": "Chromium headless",
+  "files": [
+    {
+      "path": "task-a-complete-model.png",
+      "sha256": "e944ed9f2436a02ffa57431930a8457bfb8dc0c0c556ee62736185c9036f1a43",
+      "evidence": "Task A complete canonical model is visible on the native writing page with cyan content ink, pale-purple sentence-structure ink, top dock navigation and the right evidence bank."
+    },
+    {
+      "path": "task-b-complete-model.png",
+      "sha256": "0ee2b43eaffc4c68f30edaa13f7d02996028fb285a11c699c6a19676f4b3e0a9",
+      "evidence": "Task B complete canonical incident report is visible with yellow content ink and pale-purple sentence-structure ink."
+    },
+    {
+      "path": "task-c-complete-model.png",
+      "sha256": "360d6a8b6392f5d851c041efe0ff2a628c9d8ac2b212302a5816c86dba3e39fd",
+      "evidence": "Task C complete canonical email is visible with rose content ink and pale-purple sentence-structure ink."
+    },
+    {
+      "path": "stage4-type6-inline-strike.png",
+      "sha256": "b65566930b76fd53890d9f384fd1bf20fddeeff7206926781127b827adca34de",
+      "evidence": "The Stage 4 NASA-webpage Type 6 phrase is rendered by a real inline span with a visible 3 px red strike, representative of all 27 verified Type 6 units."
+    },
+    {
+      "path": "source-podcast-multiturn.png",
+      "sha256": "d164ac20a93fbeaeeb851e2196767f4022e895099d6ad6d59589a14233205eb6",
+      "evidence": "A Podcast citation spanning two authentic transcript turns is reconstructed as the shortest exact excerpt and visibly inks “25 degrees Celsius”."
+    },
+    {
+      "path": "source-visual-diagram.png",
+      "sha256": "1268e762489f7bc87babc0c33c68c201947170e15945970ea4d5c97e4eab6494",
+      "evidence": "An image-only engineering-diagram fact retains the cloned native source and adds an explicit inked visual-source callout for the authoritative phrase."
+    },
+    {
+      "path": "task-c-falls-within-analysis.png",
+      "sha256": "971986d4f5257db67b911bc96d9eb35961186fb8efb294c190babea55db1bb24",
+      "evidence": "The corrected C-07 teaching card explicitly explains how falls within relates 25 April to the 23–27 April range, how will give states the benefit and how sentence-final only limits the promise."
+    }
+  ]
+}
