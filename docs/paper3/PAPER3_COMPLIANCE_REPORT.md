@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2019-b2-stage4-complete-analysis-v1`
+Compliance revision: `paper3-2023-b2-stage4-continuous-pages-v1`
 
 ## 2021 B2 complete production release
 
@@ -828,6 +828,19 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2023-STAGE4-LEDGER`: the complete generated evidence ledger retains source/page/target/translation/type/status/prompts/order and authority digest for every unit.
 - `P3-2023-STAGE4-CROSS-BROWSER-GATE`: the deployment browser gate now requires the 428-unit authority, all text/visual targets through real Next routing, the final Stage 4 stop, locked Stage 5, and the unchanged cross-browser Stage 1–3 Podcast contracts.
 - Verification: `test-2023-b2-stage4-ledger.py`, JavaScript syntax, Python compilation, `git diff --check`, and the pre-existing 49/49 verbatim/provenance audit pass. Safari 18.5 then passes fresh direct entry, keyboard navigation, first/middle/final reload, 428 units forward and reverse, page-6→page-8→page-6 detour/return, spotlight/translation restoration, the final Stage 5 gate, zero captured browser errors, and 15 wide-desktop screenshots. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`.
+
+
+## 2023 B2 — continuous six-page Stage 4 source surface
+
+- Release: `paper3-2023-b2-stage4-continuous-pages-v1`.
+- Defect: the 2023 Stage 4 renderer replaced the centre source with only the active Data File page. This contradicted the 2025 interactive reference, whose source pages remain in one vertically scrolling reading surface while the active unit moves into view.
+- Reference review: all 235 pages of the code-annotated 2025 Stage 4 screenshot PDF were rendered and visually inspected before implementation. The Golden Manual v8.2 description of the interactive reference as “vertically scrolling source pages” and its Stage 4 requirement to show complete source context confirm the same model.
+- `P3-2023-STAGE4-INDEX`: the rebuilt single-file deployment embeds the corrected continuous renderer.
+- `P3-2023-STAGE4-SHELL`: Stage 4 now mounts Data File pages 5, 6, 7, 8, 9 and 10 together, in printed order, and decorates each page without removing the others.
+- `P3-2023-STAGE4-CONTROLLER`: all six pages receive their current cumulative stamps and clickable source targets after every Stage 4 move.
+- `P3-2023-STAGE4-SOURCE-FOCUS`: the active exact text/visual target controls Next and Previous motion; detours focus only the destination header, then return to the original sentence. Reduced-motion users receive immediate positioning.
+- Browser evidence: Safari 18.5 verifies six present and visible pages at the first, middle and final saved positions; page 5→6 Next movement changes the scroll position visibly and settles the page-6 target inside the readable viewport; page 6→8→6 detour/return retains all pages; 428 steps pass forward and reverse; reloads preserve the correct active page; 15 screenshots were visually reviewed; no browser errors occurred.
+- Content and gate preservation: the authority remains 428 units with the same page/type/status totals, Stages 1–3 remain cumulative and Stage 5 remains locked. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`; the artifact therefore remains `UNCERTIFIED`.
 
 
 ## 2016 B2 Super Curation — cumulative Stage 1–4 annotations

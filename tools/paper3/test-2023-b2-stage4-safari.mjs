@@ -27,6 +27,7 @@ async function screenshot(name) {
 }
 const root = `var host=Array.from(document.querySelectorAll('body>div')).find(function(d){return d.shadowRoot&&d.shadowRoot.querySelector('.ref-root')});var s=host.shadowRoot;`;
 const goto = (predicate, spotlight=false) => execute(`${root}var at=rows.findIndex(function(r){return r.stage===3&&(${predicate})});if(at<0)throw Error('missing screenshot unit');jump23(at);var spot=s.querySelector('#curation-spotlight');spot.checked=${spotlight};spot.onchange({target:spot});return {id:rows[at].sourceUnitId,count:s.querySelector('#curation-step-count').innerText};`);
+const visiblePages = () => execute(`${root}var pages=Array.from(native.querySelectorAll('.source>.paper-page'));return {ids:pages.map(function(p){return p.id}),visible:pages.filter(function(p){var c=getComputedStyle(p);return !p.hidden&&c.display!=='none'&&c.visibility!=='hidden'}).map(function(p){return p.id}),active:native.querySelector('[data-curation-active-page]')?.id||null,target:native.querySelector('mark.target,.curation-visual-target.target')?.closest('.paper-page')?.id||null};`);
 
 await wd('POST','/window/rect',{width:1600,height:1100});
 await wd('POST','/url',{url:page});
@@ -35,6 +36,9 @@ await wd('POST','/url',{url:page+(page.includes('?')?'&':'?')+'fresh='+Date.now(
 await new Promise(resolve=>setTimeout(resolve,250));
 const entry = await execute(`${root}s.querySelector('[data-chapter=data]').click();return {count:s.querySelector('#curation-step-count').innerText,stage5:s.querySelector('[data-chapter=writing]').disabled,prior:Array.from(s.querySelectorAll('.curation-stage-item')).slice(0,3).every(function(b){return b.classList.contains('done')})};`);
 if (entry.count !== '1 / 428 · 0 已完成' || !entry.stage5 || !entry.prior) throw new Error(`direct entry failed ${JSON.stringify(entry)}`);
+const entryPages = await visiblePages();
+const expectedPages = ['page-5','page-6','page-7','page-8','page-9','page-10'];
+if (JSON.stringify(entryPages.ids)!==JSON.stringify(expectedPages) || JSON.stringify(entryPages.visible)!==JSON.stringify(expectedPages) || entryPages.active!=='page-5' || entryPages.target!=='page-5') throw new Error(`continuous entry pages failed ${JSON.stringify(entryPages)}`);
 
 await execute(`${root}s.querySelector('#curation-next').focus();return s.activeElement===s.querySelector('#curation-next');`);
 await wd('POST','/actions',{actions:[{type:'key',id:'keyboard',actions:[{type:'keyDown',value:'\uE007'},{type:'keyUp',value:'\uE007'}]}]});
@@ -49,6 +53,11 @@ await new Promise(resolve=>setTimeout(resolve,650));
 await wd('POST','/refresh',{}); await new Promise(resolve=>setTimeout(resolve,200));
 const reloadMiddle = await execute(`${root}return s.querySelector('#curation-step-count').innerText;`);
 if (!reloadMiddle.startsWith('214 / 428')) throw new Error(`middle reload failed ${reloadMiddle}`);
+const middlePages = await visiblePages();
+if (middlePages.visible.length!==6 || middlePages.active!==middlePages.target) throw new Error(`continuous middle pages failed ${JSON.stringify(middlePages)}`);
+
+const boundaryScroll = await executeAsync(`${root}var done=arguments[arguments.length-1];(async function(){var indices=rows.map(function(r,j){return r.stage===3?j:-1}).filter(function(j){return j>=0});var firstPage6=indices.findIndex(function(idx){return rows[idx].p===6});jump23(indices[firstPage6-1]);await new Promise(function(r){setTimeout(r,950)});var before=scrollY;s.querySelector('#curation-next').click();await new Promise(function(r){setTimeout(r,90)});var during=scrollY;await new Promise(function(r){setTimeout(r,950)});var after=scrollY;var pages=Array.from(native.querySelectorAll('.source>.paper-page'));var target=native.querySelector('mark.target,.curation-visual-target.target');done({before:before,during:during,after:after,count:s.querySelector('#curation-step-count').innerText,visible:pages.filter(function(p){return getComputedStyle(p).display!=='none'&&!p.hidden}).length,active:native.querySelector('[data-curation-active-page]')?.id,target:target?.closest('.paper-page')?.id,targetTop:target?.getBoundingClientRect().top});})().catch(function(e){done({fatal:String(e),stack:e.stack})});`);
+if (boundaryScroll.fatal || !boundaryScroll.count.startsWith('63 / 428') || boundaryScroll.visible!==6 || boundaryScroll.active!=='page-6' || boundaryScroll.target!=='page-6' || boundaryScroll.after===boundaryScroll.before || boundaryScroll.targetTop<120 || boundaryScroll.targetTop>900) throw new Error(`continuous boundary scroll failed ${JSON.stringify(boundaryScroll)}`);
 
 const traversal = await executeAsync(`${root}var done=arguments[arguments.length-1];(async function(){var indices=rows.map(function(r,j){return r.stage===3?j:-1}).filter(function(j){return j>=0});var failures=[];var start=performance.now();for(var pass=0;pass<2;pass++){var order=pass===0?indices:indices.slice().reverse();for(var k=0;k<order.length;k++){var idx=order[k],row=rows[idx];jump23(idx);var expected=indices.indexOf(idx)+1;var source=native.querySelector('.source');var target=row.kind==='visual'?source.querySelector('.curation-visual-target'):source.querySelector('mark.target');var future=Array.from(source.querySelectorAll('[data-step-index].is-revealed')).some(function(el){return Number(el.dataset.stepIndex)>idx});if(!s.querySelector('#curation-step-count').innerText.startsWith(expected+' / 428')||s.querySelectorAll('.curation-authority-analysis dt').length!==4||!s.querySelector('.curation-answer-status')||!target||future)failures.push(row.sourceUnitId);if(k%25===0)await new Promise(function(r){setTimeout(r,0)});}}done({forward:indices.length,reverse:indices.length,failures:failures,ms:Math.round(performance.now()-start),errors:window.__browserErrors||[]});})().catch(function(e){done({fatal:String(e),stack:e.stack})});`);
 if (traversal.fatal || traversal.failures.length || traversal.errors.length) throw new Error(`traversal failed ${JSON.stringify(traversal)}`);
@@ -64,11 +73,11 @@ await goto("r.kind==='visual'"); await screenshot('08-visual-unit');
 
 await goto("r.sourceUnitId==='df-p6-check-which-delivery-company'");
 await execute(`${root}setRoutePhase('');return {phase:routePhase(),page:native.querySelector('.paper-page')?.id};`); await screenshot('09-source-detour-origin');
-const routeVisit = await executeAsync(`${root}var done=arguments[arguments.length-1];Promise.resolve(s.querySelector('#curation-next').onclick()).then(function(){setTimeout(function(){done({phase:routePhase(),source:s.querySelector('#curation-source').innerText,page:native.querySelector('.paper-page')?.id,title:s.querySelector('#curation-title').innerText})},950)});`);
-if (routeVisit.phase !== 'visit' || routeVisit.page !== 'page-8') throw new Error(`route visit failed ${JSON.stringify(routeVisit)}`);
+const routeVisit = await executeAsync(`${root}var done=arguments[arguments.length-1];Promise.resolve(s.querySelector('#curation-next').onclick()).then(function(){setTimeout(function(){done({phase:routePhase(),source:s.querySelector('#curation-source').innerText,page:native.querySelector('[data-curation-active-page]')?.id,title:s.querySelector('#curation-title').innerText,visible:native.querySelectorAll('.source>.paper-page').length})},950)});`);
+if (routeVisit.phase !== 'visit' || routeVisit.page !== 'page-8' || routeVisit.visible!==6) throw new Error(`route visit failed ${JSON.stringify(routeVisit)}`);
 await screenshot('10-source-detour-destination');
-const routeReturn = await executeAsync(`${root}var done=arguments[arguments.length-1];Promise.resolve(s.querySelector('#curation-next').onclick()).then(function(){setTimeout(function(){done({phase:routePhase(),page:native.querySelector('.paper-page')?.id,count:s.querySelector('#curation-step-count').innerText})},950)});`);
-if (routeReturn.phase !== 'returned' || routeReturn.page !== 'page-6') throw new Error(`route return failed ${JSON.stringify(routeReturn)}`);
+const routeReturn = await executeAsync(`${root}var done=arguments[arguments.length-1];Promise.resolve(s.querySelector('#curation-next').onclick()).then(function(){setTimeout(function(){done({phase:routePhase(),page:native.querySelector('[data-curation-active-page]')?.id,count:s.querySelector('#curation-step-count').innerText,visible:native.querySelectorAll('.source>.paper-page').length})},950)});`);
+if (routeReturn.phase !== 'returned' || routeReturn.page !== 'page-6' || routeReturn.visible!==6) throw new Error(`route return failed ${JSON.stringify(routeReturn)}`);
 await screenshot('11-source-detour-return');
 
 await goto("r.t===2&&r.status==='獨立寫入'");
@@ -86,5 +95,7 @@ await wd('POST','/refresh',{});
 await new Promise(resolve=>setTimeout(resolve,250));
 const restored = await execute(`${root}return {count:s.querySelector('#curation-step-count').innerText,next:s.querySelector('#curation-next').innerText,disabled:s.querySelector('#curation-next').disabled,stage5:s.querySelector('[data-chapter=writing]').disabled,translation:s.querySelector('#show-translation').checked,spotlight:s.querySelector('#curation-spotlight').checked,errors:window.__browserErrors||[]};`);
 if (!restored.count.startsWith('428 / 428') || restored.next !== 'Stage 4 已完成 ✓' || !restored.disabled || !restored.stage5 || !restored.translation || !restored.spotlight || restored.errors.length) throw new Error(`reload failed ${JSON.stringify(restored)}`);
+const finalPages = await visiblePages();
+if(finalPages.visible.length!==6 || finalPages.active!=='page-10' || finalPages.target!=='page-10') throw new Error(`continuous final pages failed ${JSON.stringify(finalPages)}`);
 
-console.log(JSON.stringify({entry,keyboard,reloadFirst,reloadMiddle,traversal,preferences,finish,restored,screenshots:15},null,2));
+console.log(JSON.stringify({entry,entryPages,keyboard,reloadFirst,reloadMiddle,middlePages,boundaryScroll,traversal,preferences,finish,restored,finalPages,screenshots:15},null,2));
