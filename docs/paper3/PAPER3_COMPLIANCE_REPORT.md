@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2018-b2-production-2023-stage4-v1`
+Compliance revision: `paper3-2019-b2-stage3-multiline-notes-v1`
 
 ## 2018 B2 complete production release
 
@@ -49,14 +49,15 @@ The independent oracle is `tools/paper3/2025-b2-stage4-approved-route.json`; the
 
 ## 2019 B2 Stage 3 decision
 
-The 2019 B2 Stage 3 listening controller now follows the established 2025 bidirectional media-time projection. An intentional forward seek marks every crossed cue as heard, completes crossed guided stops and writes each reached generated answer into the authentic note field. A backward seek removes only downstream generated lines and downstream cue/completion state; learner-authored text remains intact. Repeating the same seek is idempotent and never duplicates a generated line. All 107 transcript cues expose a separate aligned Traditional Chinese comparison, while rejection ink remains confined to the rejected English copy.
+The 2019 B2 Stage 3 listening controller now follows the established 2025 bidirectional media-time projection. An intentional forward seek marks every crossed cue as heard, completes crossed guided stops and writes each reached generated answer into the authentic note field. A backward seek removes only downstream generated lines and downstream cue/completion state; learner-authored text remains intact. Repeating the same seek is idempotent and never duplicates a generated line. Every semicolon-separated generated content point begins on its own line in the authentic field, green evidence display and mirrored preview; persisted one-line generated blocks migrate in place without changing learner-authored text. All 107 transcript cues expose a separate aligned Traditional Chinese comparison, while rejection ink remains confined to the rejected English copy.
 
-The Chromium regression starts from blank storage, verifies all 107 English/Chinese transcript pairs, seeks across cues 9–28, confirms the exact generated poster note, rewinds to cue 9, verifies generated-state removal with learner text preserved, and seeks forward again to prove single-instance regeneration. Syntax, browser behavior, whitespace and governance checks pass locally.
+The Chromium regression starts from blank storage, verifies all 107 English/Chinese transcript pairs, seeks across cues 9–28, confirms the exact multiline generated poster note, rewinds to cue 9, verifies generated-state removal with learner text preserved, seeks through cue 101 to verify multiline film-budget content in both the field and evidence card, reloads an old one-line saved block to prove safe migration, and seeks forward again to prove single-instance regeneration. Syntax, browser behavior, whitespace and governance checks pass locally.
 
 | Evidence ID | File | Verified scope |
 |---|---|---|
-| `P3-2019-P3-CONTROLLER` | `paper3/2019-b2/super-curation.js` | Forward/backward media-time projection, authentic-field note ownership, learner/generated separation, 107 aligned Traditional Chinese comparisons and English-copy-only rejection ink |
-| `P3-2019-P3-SEEK-TEST` | `tools/test-2019-b2-stage3-seek-projection.cjs` | Blank-state Chromium proof of 107 cue translations, forward cue/note projection, backward generated-state removal, learner-text preservation and idempotent regeneration |
+| `P3-2019-P3-CONTROLLER` | `paper3/2019-b2/super-curation.js` | Forward/backward media-time projection, semicolon-preserving multiline generated blocks, saved-state migration, authentic-field note ownership, learner/generated separation, 107 aligned Traditional Chinese comparisons and English-copy-only rejection ink |
+| `P3-2019-P3-STYLES` | `paper3/2019-b2/super-curation.css` | Preserved line breaks in green evidence cards and mirrored generated-note previews |
+| `P3-2019-P3-SEEK-TEST` | `tools/test-2019-b2-stage3-seek-projection.cjs` | Blank-state Chromium proof of 107 cue translations, forward cue/note projection, backward generated-state removal, learner-text preservation, multiline field/evidence rendering, legacy-save migration and idempotent regeneration |
 
 ## 2020 B2 historical decision
 
