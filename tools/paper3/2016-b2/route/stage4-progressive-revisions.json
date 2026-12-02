@@ -1,0 +1,37 @@
+{
+  "version": "2016-b2-stage4-progressive-revisions-v2",
+  "revisions": [
+    {
+      "id": "2016-p4-revision-whatsapp-b-c",
+      "sourceId": "2016-source-whatsapp",
+      "triggerId": "p4-whatsapp-i-was-thinking-about-the-report-about-the-smoking-problems-03027b2",
+      "from": [
+        "B"
+      ],
+      "add": "C",
+      "to": [
+        "B",
+        "C"
+      ],
+      "rewind": [
+        "B"
+      ]
+    },
+    {
+      "id": "2016-p4-revision-minutes-c-a",
+      "sourceId": "2016-source-minutes",
+      "triggerId": "p4-minutes-according-to-policy-a-glass-cover-must-be-placed-over-a9a1303",
+      "from": [
+        "C"
+      ],
+      "add": "A",
+      "to": [
+        "A",
+        "C"
+      ],
+      "rewind": [
+        "C"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "2020-b2-stage4-v1",
+  "release": "2016-b2-super-curation-stage5-v3-unified-journey",
   "scope": "2020 DSE Paper 3 B2 Super Curation Stage 4 only: 214 atomic Data File records on pages 5-11, with Stages 1-3 preserved and Stage 5 locked",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
@@ -528,12 +528,470 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "1b25f3ff19f9bbf9e678c5feb1c05f03e6f0409f949d378d4c6ad543809106f1",
+      "sha256": "28921b93a4e70d2f0ace4c6fdb578ab62a10750e8ff856f502d87cea2c12e79e",
       "requirements": [
         "V7-GOV-01",
-        "V7-TEST-02"
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
       ],
-      "evidence": "Records the active-stage current-position rail correction, cache release and complete cross-stage verification.",
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE4_EVIDENCE_LEDGER.md",
+      "sha256": "baf95ede65fa017a94e4b867e062731066d2dea5eddfc5e9fef533c22ec7c210",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE4_SOURCE_INVENTORY.md",
+      "sha256": "d95d49bed6c31fa2baa8bdcf2fd2373a937bf25e87472e3e0804fb119d870cd8",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE4_SOURCE_MAPPING.md",
+      "sha256": "9a8a160a41ecd1eed3dcb5bcffdc68fc6879b4a4b95bcb35dc1cbea915de4475",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE5_TASK_CONTRACTS.md",
+      "sha256": "e799f5e11dc6aa460989874efb2e56a2da88538116700a5e475caa79bda113de",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE5_MODEL_EVIDENCE_MAPPING.md",
+      "sha256": "6282d874b877937b4bd61636473c4a170be001b861681858713555919b835e85",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2016_B2_STAGE5_IMPLEMENTATION_REPORT.md",
+      "sha256": "b391ec74c1c835192f027ca3cae920d5a95684aa6bbb24d1fbb9373e1559b0d4",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2016-b2/index.html",
+      "sha256": "43ced4c8d56da1430955ae41c3c5e6c8d420dfab85350cb0a1bedbb6c74536e1",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2016-b2/stage4-runtime.js.gz",
+      "sha256": "5945676e881c37fee0b0ccace4a4d3b0d3b8e28726db48a8d483fabc6b6e2c41",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2016-b2/stage5-runtime.js.gz",
+      "sha256": "0325b91491801b0cd7840579ff2b9e1b570de9aa9c9c71fc76baebbb5216c814",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2016-b2/super-curation.css",
+      "sha256": "fd89ec97875d2c3aff64227e921f03a18d8c03f2bc8c9142ea692a200912087d",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2016-b2/super-curation-stage5-loader.js",
+      "sha256": "0706840b3a05d121053d02b439cfc8b7418a059ed581dbba131a88b2f0b0dddf",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/e2e-2016-b2-super-curation-part3.mjs",
+      "sha256": "8c736cfd5427ff0c1ddfdf2e8847c197836b3478fd90813e9a144fbf2dbbfba7",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/e2e-2016-b2-super-curation-part4.mjs",
+      "sha256": "3ad99b949e37f5e8dd111205b9172ba59b63d44e698c6455c7e7645af3aaab12",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/e2e-2016-b2-super-curation-part5.mjs",
+      "sha256": "dc7848c16abefe996205bee058db0d3dbb1b2fac7777d5d11e0ac2970caeadd7",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/audit/2016_B2_Paper3_Complete_Source_Reconciled_Line_by_Line_Deep_Analysis_V3.0_2026-12-01.md",
+      "sha256": "04808c4e36882231fbdf97ad26cb1cf8e569883a7a7dcb49ba89aa899ff1f2ed",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/audit/stage4-factline-records.json",
+      "sha256": "0ec1a7323e86496380abebed7ceb4bf71f42dd95203acda7d1b69407e3c2dc7c",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/source/super-curation-stage4-data.js",
+      "sha256": "bcaff4c60c64c417875766a93bc6896542f7c8c4714c7bfc1ceb2800da6ada69",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/source/super-curation-stage4.js",
+      "sha256": "79d0fcbfc9ae3615784f8ece09d8b9134126834c0314e8846c31973997d86bc4",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/source/super-curation-stage5-data.js",
+      "sha256": "4050da4672df2e1c2b3269040d7fc4d19408626beaca7be96102157075863b29",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2016-b2/source/super-curation-stage5.js",
+      "sha256": "1acbfacb77c30b7d32875fa3f5662477c50a87e2f1a9e909b8657aa63d4fb703",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/build-2016-b2-stage5-runtime.mjs",
+      "sha256": "feb3363fe97c6c4e30dba2a8d9589ba76d01b9bfd1631fa797c53dd8b23cacb9",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/changed-2016-b2-stage5.txt",
+      "sha256": "f2d16f2114d7a7707fc60972ed92e325e75e1b53a5683c752eb063f575e0fafb",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/update-2016-b2-stage5-compliance.mjs",
+      "sha256": "7950f601a3e71ce1df7d9226cb05f56b9c063902bde74b4a691bddff88b6e8d0",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/test-2016-b2-super-curation-part4.mjs",
+      "sha256": "856b2d01ac4c9825d60a6cfdb83f63f027f06e941bf5395c60e4c2a4c3f5c785",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/test-2016-b2-super-curation-part5.mjs",
+      "sha256": "87689adf11a7e08694776ceeba015f345b9a681c1744479e1a408c9f4f556792",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
       "status": "verified"
     }
   ],
@@ -546,10 +1004,16 @@
     "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage4.mjs",
     "CURATION_BASE_URL=http://127.0.0.1:8768 node tools/paper3/test-2020-b2-stage3-seek.mjs",
     "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage3-seek.mjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>"
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>",
+    "node tools/test-2016-b2-super-curation-part3.mjs",
+    "node tools/e2e-2016-b2-super-curation-part3.mjs",
+    "node tools/test-2016-b2-super-curation-part4.mjs",
+    "node tools/e2e-2016-b2-super-curation-part4.mjs",
+    "node tools/test-2016-b2-super-curation-part5.mjs",
+    "node tools/e2e-2016-b2-super-curation-part5.mjs"
   ],
-  "result": "verified",
-  "revision": "paper3-2016-b2-stage4-task-colour-audit-v1",
+  "result": "verified-local-review",
+  "revision": "paper3-2016-b2-stage4-v5-continuous-source-runs",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1092,47 +1556,83 @@
       "id": "P3-2016-STAGE4-INDEX",
       "path": "paper3/2016-b2/index.html",
       "status": "verified",
-      "sha256": "11833a3bfabb57677e2b88f95d74613f15773418364020e91d7efea7f33aad85",
       "requirementIds": [
-        "V7-BOOT-01",
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 Stage 4 source-continuous route, cumulative-state, Podcast-boundary, accessibility and responsive contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 native reader, single-route dock, progressive classification, Podcast reading review and evidence-bank architecture; no 2025 answer content copied"
+      ],
+      "verification": [
+        "Loads the 20261202 v5 continuous-source Stage 4 loader while retaining the native Data File and Question-Answer Book fields."
+      ],
+      "sha256": "607cf50977585c5e606a0ee8b4c0516d50533e83f634e6d8fab8df5b6100dd0f"
+    },
+    {
+      "id": "P3-2016-STAGE4-ROUTE",
+      "path": "tools/paper3/2016-b2/route/stage4-approved-route.json",
+      "status": "verified",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 deterministic boot and released-asset consistency gate"
+        "Step Arrangement manual §§34–45: learner-knowledge route derivation, complete-source continuity, owner approval, independent oracle, stable-ID migration and count-last construction"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 production page loads versioned style and controller assets"
+        "2025 guide: the Data File sequence follows the document being read even when task meaning changes; visible marks rebuild from the current position"
       ],
       "verification": [
-        "The task-colour-audit runtime cache keys plus the two exact printed-source corrections are present in the production 2016 page"
-      ]
+        "Eight source runs contain all 235 evidence IDs once in authored order; the 241-step count is derived after assembly; detours are empty; routeVisit/routeReturn are prohibited; owner approval and obsolete-step migration are explicit."
+      ],
+      "sha256": "a90c5783d2afcfb547c66c1d2e407835a4e7c62f0f74ded117703242fbcdacd9"
     },
     {
       "id": "P3-2016-STAGE4-RUNTIME",
       "path": "paper3/2016-b2/stage4-runtime.js.gz",
       "status": "verified",
-      "sha256": "034c256e9c9f17171779c9809f0bd4e6a3f1766b04035ac25972de09e47541b3",
       "requirementIds": [
+        "V7-GOV-01",
         "V7-SRC-01",
-        "V7-MOTION-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
         "V7-A11Y-01",
-        "V7-TEST-01"
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 semantic reveal, Type 6 permanent red strike, independent current-sentence outline and exact-span release gates"
+        "Golden Manual 2025 B2 v8.2 and Step Arrangement manual: source-continuous A-to-C journey, Podcast reading boundaries, progressive revisions, explicit owner-controlled detour policy, reversible projection and fail-closed completion"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 uses A/B/C colours for answer material, green for context and red pen strikes for rejected spans; the 2016 audit applies the same semantic distinction to complete and mergeable answer material while current focus remains separate"
+        "2025 Stage 4 native-source progression, cumulative marks, evidence bank and Podcast review architecture; 2016 owner ruling disables cross-file visits; no 2025 answer content copied"
       ],
       "verification": [
-        "Production Chromium verifies all 235 V3 records resolve exactly: 50 answer/merge records use task colours (A 13 records/13 ranges, B 19/20, C 18/19); the remaining 30 Type 4 records use 30 pale-green context ranges; the remaining 120 Type 5 records use 115 green hint ranges plus six visual targets; all 35 Type 6 ranges remain in stage4-rejected and non-bankable; current focus uses an independent exact-range outline"
-      ]
+        "235 existing records retain payload SHA-256 c0d92d8d5dcf200ed564a3369e3dfbee62ad1c72210023152d1af1b48ea3425b inside one 241-step route; all eight sources are uninterrupted; routeVisit/routeReturn are rejected; highlights, stamps and bank entries project only through the current cursor; two Podcast reviews, two delayed revisions, zero detours, explicit Stage 4 preview absence, truthful old-state migration, fail-closed audit and the 49-entry final bank pass static and browser regressions."
+      ],
+      "sha256": "18ef21694e58441d4fa37e7838cb43e0063e9ba28905a57486a6688e8bd322a0"
     },
     {
       "id": "P3-2016-STAGE4-LOADER",
       "path": "paper3/2016-b2/super-curation-stage4-loader.js",
       "status": "verified",
-      "sha256": "a43f2da276e0ce076f0ad21e8afbf2b3db7bcb62c4a804563e48ceb3f5c1d463",
+      "sha256": "00764c41dc5b29f0d9fb63243d976d5069d90ead033b9eda4197fa70dd58f90b",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-TEST-01"
@@ -1144,29 +1644,35 @@
         "2025 Stage 4 loader preserves ordered runtime mounting"
       ],
       "verification": [
-        "The loader requests the cache-busted V3 task-colour-audited runtime and retains the existing failure path"
+        "The loader requests the cache-busted 20261202 v5 continuous-source runtime and retains the existing failure path"
       ]
     },
     {
       "id": "P3-2016-STAGE4-STYLES",
       "path": "paper3/2016-b2/super-curation.css",
       "status": "verified",
-      "sha256": "073fb8877e9a2d3b2bd66c5a2489fc3c7f520bdbbf42b12ef070decd8581f185",
       "requirementIds": [
-        "V7-MOTION-01",
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
         "V7-A11Y-01",
         "V7-RESP-01",
-        "V7-TEST-01"
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 semantic-layer distinction, Type 6 exact-span 3 px red strike and independent current-source outline"
+        "Golden Manual 2025 B2 v8.2 Stage 4 native-source annotation, document stamp, accessibility, reduced-motion and responsive contracts; the movable source preview is reserved for Stage 5"
       ],
       "lineByLineCitations": [
-        "2025 Stage 4 green context and red pen treatments remain visible beneath the exact current-source outline"
+        "2025 Stage 4 dock/native-source/bank layout, heading-level document classifications, original-source review and established highlight grammar"
       ],
       "verification": [
-        "Static and browser tests confirm Type 4 #dff2d8 pale green, Type 5 #b9e7aa green, Type 6 #c7222c 3 px strikes, no stage4-current Custom Highlight and a transparent dark-green outline layer"
-      ]
+        "Heading-level stamps, native Podcast-field focus, Task A/B/C colours, pale-green Type 4, green Type 5, 3 px red Type 6 source strikes, reduced motion, mobile bounds and explicit absence of Stage 4 preview rules pass browser QA."
+      ],
+      "sha256": "fe3e6a3c792819eaf005af7fe6e76bf81e13358bb0c0a61aacc97558c0b49697"
     },
     {
       "id": "P3-2014-P1-INDEX",
@@ -2491,6 +2997,60 @@
         "Stage 5 waits for durable shared restoration, shows corrected Stage 4 state, and preserves genuine earlier-stage data through reload and a new tab"
       ],
       "sha256": "3d3c5a711bec840c75755fa606493361f3323540ee166d1a75816379ff132e2a"
+    },
+    {
+      "id": "P3-2016-STAGE5-LOADER",
+      "path": "paper3/2016-b2/super-curation-stage5-loader.js",
+      "status": "verified",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 full-essay Stage 5, cumulative-state, source-return, accessibility and responsive contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 5 complete-model visibility, unit focus, evidence-bank use and source-return architecture; no 2025 answer content copied"
+      ],
+      "verification": [
+        "Waits for Stage 4, decompresses the local governed bundle and mounts without missing resources."
+      ],
+      "sha256": "0706840b3a05d121053d02b439cfc8b7418a059ed581dbba131a88b2f0b0dddf"
+    },
+    {
+      "id": "P3-2016-STAGE5-RUNTIME",
+      "path": "paper3/2016-b2/stage5-runtime.js.gz",
+      "status": "verified",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 full-essay Stage 5, cumulative-state, source-return, accessibility and responsive contracts"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 5 complete-model visibility, unit focus, evidence-bank use and source-return architecture; no 2025 answer content copied"
+      ],
+      "verification": [
+        "One 133-step A-to-C journey, 35 exact supplied model units, 49 automatic source visits, 49 paired returns, exact navy source marks, v1/v2 migration and one persistent stable cursor pass static/browser acceptance."
+      ],
+      "sha256": "0325b91491801b0cd7840579ff2b9e1b570de9aa9c9c71fc76baebbb5216c814"
     }
   ]
 }

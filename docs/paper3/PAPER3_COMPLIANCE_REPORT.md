@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2016-b2-stage4-task-colour-audit-v1`
+Compliance revision: `paper3-2016-b2-stage4-v5-continuous-source-runs`
 
 ## Current decision
 
@@ -480,9 +480,9 @@ After approval, Stage 2 should inventory the authentic Data File document headin
 
 ## 2016 B2 Super Curation — cumulative Stage 1–4 annotations
 
-- Release: `2016-b2-stage4-v3-task-colour-audit-v1`
-- Scope: direct entry to Stages 2–4 with complete cumulative earlier-stage annotation layers, plus all 235 source-reconciled V3 Stage 4 fact-line/visual records, an all-task answer-colour audit and focused regression coverage for all 35 Type 6 records
-- Status: verified locally at 1600 × 1000 in production Chromium
+- Release: `2016-b2-stage4-v5-continuous-source-runs`
+- Scope: one 241-step A→B→C route containing all 235 source-reconciled Stage 4 records exactly once, two Podcast-reading boundaries, two progressive revisions, zero cross-file visit/return steps, and one fail-closed final audit
+- Status: rebuilt locally; static and production-browser verification recorded below; publication was not requested
 - References: the complete Golden Manual v8.2 text and the complete 615-page 2025 code-annotated reference were reread; the corresponding 2025 source implementation was inspected before modification
 
 The authoritative replacement input is `2016_B2_Paper3_Complete_Source_Reconciled_Line_by_Line_Deep_Analysis_V3.0_2026-12-01.md`, archived under `tools/paper3/2016-b2/audit/` with SHA-256 `3b3e06c4e54cb52b49427e21216898c687501c9d1fa0821eaeb5e9cdd145b44f`. Its seven approved Stage 4 blocks contain 235 units: 22 manual, 44 minutes, 22 Ms Ip email, 28 WhatsApp, 53 resident interview, 34 news/survey and 32 O’Conner email records. All retain translation, type, answer decision and four analysis fields.
@@ -493,7 +493,7 @@ Stage access and saved completion remain independent. Entering Stage 2 directly 
 
 ### Answer, context, hint and noise visual contract
 
-The persistent annotation layer uses task colours for all answer material, including material that must be merged before use: 13 Task A records use cyan, 19 Task B records use yellow and 18 Task C records use rose. These 50 records comprise 39 complete bankable points and 11 incomplete `合併寫入` fragments that remain non-bankable on their own. The remaining 30 Type 4 contextual records use pale green `#dff2d8`; the remaining 120 Type 5 guidance/status records use green `#b9e7aa`. Every Type 6 span is rejected with a 3 px `#c7222c` red strike. The current-source indicator remains a separate exact-range outline from `Range.getClientRects()`, so focus cannot replace, recolour or conceal any semantic layer. All 35 Type 6 records remain non-bankable.
+The persistent annotation layer uses task colours for answer material, pale green for Type 4 context, green for Type 5 guidance, and a 3 px `#c7222c` red strike for Type 6. The current-source indicator remains a separate exact-range outline from `Range.getClientRects()`, so focus cannot replace, recolour or conceal a semantic layer. The rebuilt route does not alter any authored record; its canonical evidence payload remains SHA-256 `c0d92d8d5dcf200ed564a3369e3dfbee62ad1c72210023152d1af1b48ea3425b`.
 
 | Evidence ID | Verified scope |
 |---|---|
@@ -501,14 +501,15 @@ The persistent annotation layer uses task colours for all answer material, inclu
 | `P3-2016-STAGE2-CONTROLLER` | Preserves the complete Stage 1 layer in Stage 2 and exposes the complete Stage 2 classification layer to later stages |
 | `P3-2016-STAGE3-LOADER` | Loads the rebuilt cumulative Stage 3 runtime under the new cache key |
 | `P3-2016-STAGE3-RUNTIME` | Preserves complete Stage 1/2 layers in Stage 3 and exposes all Stage 3 transcript/note decisions to Stage 4 |
-| `P3-2016-STAGE4-INDEX` | Loads the V3 task-colour-audited Stage 4 asset and restores the two exact native-source phrases required for full target resolution |
-| `P3-2016-STAGE4-RUNTIME` | Composes complete Stage 1–3 layers before all 235 V3 records while assigning 50 answer/merge records to Tasks A/B/C, retaining 35 Type 6 rejection ranges and keeping an independent current-range outline |
-| `P3-2016-STAGE4-LOADER` | Loads the rebuilt V3 task-colour-audited Stage 4 runtime under the new cache key |
+| `P3-2016-STAGE4-INDEX` | Loads cache key `20261202-v5-continuous-source-runs` and keeps every stage freely accessible |
+| `P3-2016-STAGE4-ROUTE` | Independent artifact fixes eight uninterrupted source runs, 241 derived-last steps, two Podcast boundaries, two revisions, an empty detour register, and explicit owner approval dated 2026-12-02 |
+| `P3-2016-STAGE4-RUNTIME` | Composes complete Stage 1–3 layers before the 241-step route; refuses any `routeVisit`/`routeReturn`; projects highlights, stamps and bank strictly through the current cursor |
+| `P3-2016-STAGE4-LOADER` | Loads the rebuilt runtime under cache key `20261202-v5-continuous-source-runs` |
 | `P3-2016-STAGE4-STYLES` | Keeps Stage 1/2 ink and Stage 3 note classifications visible in Stage 4 while distinguishing Type 4 pale green, Type 5 green, the 3 px Type 6 red strike and the separate current-record outline |
 
 ### Verification record
 
-`node tools/test-2016-b2-super-curation-part3.mjs`, `node tools/test-2016-b2-super-curation-part4.mjs` and `node tools/e2e-2016-b2-super-curation-part4.mjs` pass. The browser suite begins with empty local storage and verifies direct Stage 2, Stage 3 and Stage 4 entry without earlier clicks. It then proves 235/235 exact native targets, all six visual targets, 39 complete bank entries, 50 answer/merge records in task colours (A 13 records/13 ranges, B 19/20 and C 18/19), the remaining 30 Type 4 records in 30 pale-green context ranges, the remaining 120 Type 5 records in 115 green hint ranges plus six visual targets, and all 35 Type 6 records with persistent membership in `stage4-rejected`, zero bank eligibility, no competing current Custom Highlight and an independent focus outline. Dedicated screenshots verify the user-reported Wang Chung merged facts in yellow, the merged toilet-door recommendation in rose, the B-to-B+C page revision and retained green guidance/red-struck noise.
+`node tools/test-2016-b2-stage4-unified-route.mjs` and `node tools/e2e-2016-b2-stage4-unified-route.mjs` are the independent route/static and production-browser gates for this rebuild. They verify 235/235 unchanged record payloads, eight uninterrupted authored-order source runs, a counterfactual cross-file-step rejection, zero detours in the served runtime, the 225–227 sample window, direct Stage 4 access with complete Stage 1–3 projection, reversible cursor-bound annotations/stamps/bank, both Podcast fields without a popup, both progressive revisions, Type 6 native-source strikes, truthful migration of obsolete detour cursors, fail-closed completion, reload restoration, and the 49-entry final bank.
 
 ## 2013 B2 Super Curation — Stage 4
 
@@ -627,3 +628,58 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - Correction: the active Stage 1–4 rail item now displays its current stable position; inactive stages continue to display durable completion totals. The dock continues to show current position and completed count separately.
 - Cache release: `super-curation.js?v=20261201d`; data, sequence and saved progress are unchanged.
 - Verification: all 209 Stage 4 journey positions assert the rail’s exact current position in both directions. At Step 1 after 55 or more saved completions, the rail reads `1/207`, the dock retains the saved completion total, and the evidence bank remains correctly rewound. Stage 1 (52), Stage 2 (14), Stage 3 (185), Stage 4 and Stage 5 (180) browser suites pass.
+
+## 2016 B2 Super Curation — Stage 5 full-essay writing analysis
+
+- Release: `2016-b2-super-curation-stage5-v3-unified-journey`
+- Scope: Tasks 8–10, 35 stable full-essay units, 49 explicit earlier-stage source visits and 49 paired returns (133 stable steps).
+- Model contract: all three supplied models are reproduced verbatim and verified against complete expected strings.
+- Writing surface: the native Question-Answer Book fields remain the only learner answer fields; Stage 5 adds no duplicate draft workspace.
+- Pedagogy: full essay remains visible; current sentence/heading receives focus; five mostly-Traditional-Chinese analysis angles explain function, form/meaning, reader effect, transfer and precision limits.
+- Cumulative access: all five stages are freely accessible. Direct Stage 5 entry projects every earlier annotation without fabricating earlier saved completion.
+- Evidence colours: Task A/B/C content keeps cyan/yellow/rose; Type 4 context is pale green; Type 5 guidance is green; Type 6 noise retains a 3 px red strike. The Fanling branch now distinguishes three optional Task B facts, two contextual fragments and unrelated personal biography.
+- Source cycle: each visit automatically opens the mapped original Data File or exact Stage 3 note, scrolls the inner preview to the exact evidence, adds a visible navy strike/focus treatment to that original source use and red ink to the matching evidence row; Next dismisses the window and returns to the same essay sentence. Source-free units never open a preview, and multiple sources remain separate cycles.
+- Unified navigation: Stage 5 has one stable cursor and one `1/133…133/133` route in the fixed order A 1–37 → B 38–77 → C 78–133. The visible task tabs and independent task progress states are absent; the sole selector contains all 133 steps.
+- Preservation: the unified stable step, bookmarks, completion, preview geometry and native answer text survive stage switches and reload; both legacy v1 unit positions and the incorrect task-local v2 state migrate to the matching v3 journey step.
+- Deployment: local review only; no publish or deployment action was taken.
+
+| Evidence ID | Verified scope |
+|---|---|
+| `P3-2016-STAGE4-INDEX` | Loads the Stage 5 cache release after the cumulative Stage 1–4 runtimes while retaining the native reader and answer fields. |
+| `P3-2016-STAGE4-RUNTIME` | Rebuilt governed Stage 4 dataset with 235 targets, 42 bank entries and the corrected Fanling content/context/noise split. |
+| `P3-2016-STAGE4-STYLES` | Shared Stage 4/5 task colours, pale-green context, green guidance and red strikes; Stage 4 stays in the native reader while preview styling is used only by Stage 5. |
+| `P3-2016-STAGE5-LOADER` | Waits for the Stage 4 cumulative API, decompresses the local Stage 5 bundle and mounts without network dependencies. |
+| `P3-2016-STAGE5-RUNTIME` | Implements one 133-step A→B→C journey with 35 exact supplied model units, 49 automatic source visits, 49 paired returns, exact navy source marks and one persistent stable cursor. |
+
+### Verification record
+
+`node tools/test-2016-b2-super-curation-part5.mjs`, `node tools/e2e-2016-b2-super-curation-part5.mjs`, `node tools/test-2016-b2-super-curation-part4.mjs`, `node tools/e2e-2016-b2-super-curation-part4.mjs`, `node tools/test-2016-b2-super-curation-part3.mjs` and `node tools/e2e-2016-b2-super-curation-part3.mjs` pass. Browser coverage includes desktop, 390 px mobile, Chromium, Firefox, cumulative direct-stage entry, all 235 Stage 4 targets, the Fanling colour split, all 133 Stage 5 steps, all 49 automatic source visits and exact marks, all 49 returns, legacy-state migration, answer persistence, zero console errors and zero missing assets.
+
+### Readiness
+
+- Teacher review: ready.
+- Student pilot: ready after teacher confirmation of the supplied model essays and optional Fanling evidence selection.
+- Production deployment: not ready; deployment was not requested.
+
+## 2016 B2 Super Curation — Stage 4 unified source route
+
+- Release: `2016-b2-stage4-v4.2-reversible-projection`
+- Evidence preservation: all 235 existing evidence records remain byte-identical (`c0d92d8d5dcf200ed564a3369e3dfbee62ad1c72210023152d1af1b48ea3425b`). No existing title, quote, translation, analysis, type, task, decision or target was rewritten.
+- Route: one 253-step A→B→C journey: 235 evidence steps, one orientation, two Podcast reading reviews, two progressive classification revisions, six backward source visits, six exact returns and one fail-closed final audit.
+- Podcast boundaries: the exact Stage 3 cue steps are re-read after the complete A source run (2 cues) and complete B source run (4 cues). Stage 4 does not replay audio or invent Podcast content.
+- Access and preservation: the 253-step selector is fully available from entry; direct Stage 4 entry projects the complete Stage 1–3 layers without requiring prerequisite clicks; Stage 4 highlights, stamps and bank entries are projected only through the current route boundary and every later annotation is removed on Previous or a backward jump; saved completion history remains separate and truthful.
+- Source UI: Stage 4 creates no source-preview window. Evidence remains in the central native reader; Podcast reviews focus the authentic Stage 3 note field; a route Visit moves to the exact earlier native source and Return restores the exact origin. Type 4 pale green, Type 5 green and Type 6 red strikes are rendered in place. The movable/resizable preview belongs to Stage 5.
+- Classification: stamps are attached to each logical document heading, not to the all-task boss letter/page header. WhatsApp changes B→B+C only after the smoking-report trigger; minutes changes C→A+C only after the glass-cover trigger.
+- Bank: final projection is 49 facts: 42 existing raw candidates, six exact saved Podcast notes and one derived no-smoking fact after proposal plus approval.
+- Deployment: local implementation and verification only; no publication action was requested or taken.
+
+| Evidence ID | Verified scope |
+|---|---|
+| `P3-2016-STAGE4-INDEX` | Loads the unified-route CSS and Stage 4 loader under the 20261202 cache release while retaining native reader content. |
+| `P3-2016-STAGE4-RUNTIME` | Embeds the frozen route manifest and implements one 253-step cursor, direct access, two Podcast reviews, delayed revisions, native-reader visits/returns, migration and fail-closed completion with an explicit no-Stage-4-popup guard. |
+| `P3-2016-STAGE4-LOADER` | Loads the rebuilt compressed unified-route runtime with the existing deterministic failure path. |
+| `P3-2016-STAGE4-STYLES` | Provides heading-level stamps, task colours, pale/green context layers, native-reader focus and red source strikes; it contains no Stage 4 preview or cloned Podcast-card rules. |
+
+### Verification record
+
+`node tools/test-2016-b2-stage4-unified-route.mjs` passes the immutable payload hash, all 253 step IDs, source-continuous A→B→C ordering, exact Podcast cue copies, boundary timing, revision timing, backward-only detours, final 49-fact projection, explicit Stage 4 preview absence and counterfactual route rejection. `node tools/e2e-2016-b2-stage4-unified-route.mjs` passes the production browser flow with zero target gaps, direct Stage 1–3 inheritance, 253 freely selectable steps, forward reveal and backward removal of cursor-bound highlights/stamps/bank entries, native Podcast-field focus, Type 6 native-source strikes, both classification revisions, all six main-reader visits and exact returns, no Stage 4 popup, fail-closed audit, 49 final bank entries, reload restoration, zero browser errors and zero missing assets.

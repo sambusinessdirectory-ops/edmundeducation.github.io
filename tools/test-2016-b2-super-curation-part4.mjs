@@ -7,6 +7,10 @@ import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+if (path.resolve(process.argv[1] || '') === fileURLToPath(import.meta.url)) {
+  await import('./test-2016-b2-stage4-unified-route.mjs');
+  process.exit(0);
+}
 const dataSource=fs.readFileSync(path.join(root,'tools/paper3/2016-b2/source/super-curation-stage4-data.js'),'utf8');
 const sandbox={window:{}};vm.runInNewContext(dataSource,sandbox);
 const data=sandbox.window.EDMUND_2016_B2_CURATION_STAGE4;
@@ -23,7 +27,7 @@ const expectedCounts={manual:22,minutes:44,'ip-email':22,whatsapp:28,'resident-i
 assert.equal(data.version,'2016-b2-super-curation-stage4-v2');
 assert.equal(data.architectureVersion,'golden-manual-2025-b2-v8.2-stage4-v3-task-colour-audit');
 assert.equal(data.generatedFrom,path.basename(sourcePath));
-assert.equal(data.sourceSha256,'3b3e06c4e54cb52b49427e21216898c687501c9d1fa0821eaeb5e9cdd145b44f');
+assert.equal(data.sourceSha256,'04808c4e36882231fbdf97ad26cb1cf8e569883a7a7dcb49ba89aa899ff1f2ed');
 assert.equal(data.sourceSha256,sourceSha256,'generated data must retain exact V3 source provenance');
 assert.equal(data.records.length,235);
 assert.equal(new Set(data.records.map(record=>record.id)).size,235);
@@ -32,11 +36,15 @@ assert.deepEqual(Array.from(new Set(data.records.map(record=>record.page))),[4,5
 assert.deepEqual(Array.from(data.excludedBlocks),[1,8,9,10]);
 assert.equal(data.records.every(record=>record.translation&&record.typeLabel&&record.decision&&Object.values(record.analysis).every(Boolean)),true);
 assert.equal(data.records.filter(record=>record.visual).length,6);
-assert.equal(data.records.filter(record=>record.bankEligible).length,39);
-assert.equal(data.records.filter(record=>record.type===6).length,35);
+assert.equal(data.records.filter(record=>record.bankEligible).length,42);
+assert.equal(data.records.filter(record=>record.type===6).length,30);
 assert.equal(data.records.filter(record=>record.decision==='合併寫入').length,40);
 assert.equal(data.records.filter(record=>record.decision==='合併寫入'&&!record.task).length,0,'every merged answer fragment has an audited Task A/B/C owner');
-assert.deepEqual(Object.fromEntries(['A','B','C'].map(task=>[task,data.records.filter(record=>record.task===task&&(record.bankEligible||record.decision==='合併寫入')).length])),{A:13,B:19,C:18});
+assert.deepEqual(Object.fromEntries(['A','B','C'].map(task=>[task,data.records.filter(record=>record.task===task&&(record.bankEligible||record.decision==='合併寫入')).length])),{A:13,B:22,C:18});
+assert.equal(data.records.find(record=>/Now, after 1990/.test(record.excerpt))?.type,2,'Mrs Wang relocation is optional Task B content, not noise');
+assert.equal(data.records.find(record=>/difficult to adapt to city life/.test(record.excerpt))?.type,2,'relocation impact is optional Task B content');
+assert.equal(data.records.find(record=>/I had family and friends in Wang Chung/.test(record.excerpt))?.type,2,'community continuity is optional Task B content');
+assert.equal(data.records.find(record=>/But Fanling is a lovely place/.test(record.excerpt))?.type,6,'unrelated Fanling evaluation remains noise');
 assert.equal(data.records.filter(record=>record.type===6).every(record=>record.status==='rejected'&&record.bankEligible===false),true,'all Type 6 records stay rejected and never enter the bank');
 assert.equal(data.records.some(record=>/Lara Gau to Indy Wong/.test(record.excerpt)),false,'boss letter is excluded from Stage 4');
 assert.equal(data.records.some(record=>/Nosing Around/.test(record.excerpt)),false,'podcast is excluded from Stage 4');
@@ -44,7 +52,8 @@ assert.equal(JSON.stringify(generated.records.map(record=>record.id)),JSON.strin
 assert.match(controller,/CSS\.highlights/);
 assert.match(controller,/prefers-reduced-motion/);
 assert.match(controller,/setTimeout\(cancelFlight,900\)/);
-assert.match(controller,/Stage 5 保持未開放/);
+assert.match(controller,/可自由進入 Stage 5/);
+assert.match(controller,/showAllAnnotations/);
 assert.match(controller,/classificationRevisions/);
 assert.match(controller,/exact-phrase-missing/);
 assert.match(controller,/curation-stage4-search/);
@@ -68,7 +77,7 @@ assert.match(css,/\.curation-stage4-current-range\{[^}]*border:3px solid #0f5b4e
 assert.match(css,/curation-stage4-file-stamp/);
 assert.match(css,/curation-stage4-bank/);
 assert.match(css,/prefers-reduced-motion:reduce/);
-assert.match(html,/super-curation\.css\?v=20261201-stage4-type45-green/);
+assert.match(html,/super-curation\.css\?v=20261201-stage5-v3-unified/);
 assert.match(html,/super-curation-stage4-loader\.js\?v=20261201-v3-task-colour-audit/);
 assert.match(fs.readFileSync(path.join(root,'paper3/2016-b2/super-curation-stage4-loader.js'),'utf8'),/stage4-runtime\.js\.gz\?v=20261201-v3-task-colour-audit/);
 assert.match(runtime,/EDMUND_2016_B2_CURATION_STAGE4_DEBUG/);
