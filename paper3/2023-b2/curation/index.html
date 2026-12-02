@@ -16796,8 +16796,11 @@ function appendPodcastEvidenceTextV4(target,turnIndex){
 function makeEvidenceV4(sheet,config){
   const field=sheet.querySelector('#notes-'+config.id);if(!field||sheet.querySelector('[data-notes-section="'+config.id+'"]'))return;
   const details=document.createElement('details');details.className='notes-evidence';details.dataset.notesSection=config.id;
-  const preferenceKey='cur23-notes-evidence-open:'+config.id,stored=safePodcastReadV4(preferenceKey);
-  details.open=stored===null||stored==='1';
+  // V2 deliberately ignores the earlier default-open preference. That build
+  // wrote "1" without a learner action, so reusing it would keep existing
+  // learners auto-expanded. A section is now closed until manually opened.
+  const preferenceKey='cur23-notes-evidence-open-v2:'+config.id,stored=safePodcastReadV4(preferenceKey);
+  details.open=stored==='1';
   const summary=document.createElement('summary');summary.textContent=details.open?'收起相關錄音內容':'顯示相關錄音內容';summary.setAttribute('aria-label',config.title+'：顯示或收起相關錄音內容');
   const content=document.createElement('div');content.className='notes-evidence-content';
   const scope=document.createElement('p');scope.className='notes-evidence-scope';scope.textContent=config.tasks?'三篇寫作 · '+config.tasks.split('').map(task=>'Task '+task).join(' + '):'聆聽筆記 · 不納入三篇寫作';

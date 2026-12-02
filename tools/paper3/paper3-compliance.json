@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-stage4-alignment-scroll-plus-2023-related-audio-20261203-v1",
-  "scope": "Combined non-overlapping Paper 3 release: fix 2019 B2 Stage 4 annotations so non-inline ranges stay aligned inside their owning Fact File page and same-page Next preserves manual scrolling while physical page transitions align once, while retaining cumulative direct-selection projection without fabricated completion or bank content; preserve the 2023 B2 related-audio correction so all six note-sheet extracts default open with an explicit manual disclosure preference, reuse the approved Stage 3 sentence resolver for Task A/B/C and Type 5 projection, apply Type 6 red strike at exact clause level, and retain the continuous six-page Stage 4 surface, all 428 units and locked Stage 5 boundary.",
+  "release": "paper3-2019-stage4-alignment-scroll-plus-2023-related-audio-collapsed-20261203-v2",
+  "scope": "Combined non-overlapping Paper 3 release: preserve the 2019 B2 Stage 4 annotation alignment and same-page scroll correction; correct the 2023 B2 related-audio disclosure so all six note-sheet extracts default collapsed, ignore the faulty release's automatically written open preference, open only after a learner action, reuse the approved Stage 3 sentence resolver for Task A/B/C and Type 5 projection, apply Type 6 red strike at exact clause level, and retain the continuous six-page Stage 4 surface, all 428 units and locked Stage 5 boundary.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1498,7 +1498,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-stage4-alignment-scroll-plus-2023-related-audio-20261203-v1",
+  "revision": "paper3-2019-stage4-alignment-scroll-plus-2023-related-audio-collapsed-20261203-v2",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -5268,7 +5268,7 @@
       "id": "P3-2023-STAGE4-INDEX",
       "path": "paper3/2023-b2/curation/index.html",
       "status": "verified",
-      "sha256": "53417c441906b6aa782224d6ce5b45731e3230dad027523b50442ab95dc8b2ca",
+      "sha256": "ae496c213f2703fe30408e6bce4f84126a36b324c2ac6a4a2e9171520abb5414",
       "requirementIds": [
         "V7-GOV-01",
         "V7-NAV-01",
@@ -5283,7 +5283,7 @@
         "The 2025 reference keeps the stage rail, source surface, exact analysis card and cumulative state inside one production reader."
       ],
       "verification": [
-        "The deterministic builder embeds all 428 authority units, the continuous pages 5-10 source surface and the related-audio correction; static validation plus the 428-forward/428-reverse Safari gate pass."
+        "The deterministic builder embeds all 428 authority units, the continuous pages 5-10 source surface and the default-collapsed related-audio correction; static validation plus the 428-forward/428-reverse Safari gate pass."
       ]
     },
     {
@@ -5352,7 +5352,7 @@
       "id": "P3-2023-RELATED-AUDIO-PROJECTION",
       "path": "paper3/2023-b2/curation/podcast-v4.js",
       "status": "verified",
-      "sha256": "b7f3380e4bcc4bf30597279a8b1d21643e0685f55fa74d203fea35cda87abe35",
+      "sha256": "5b1e19999a93b24fc508f3240052055fe1c936dd7024022b3f8bb1f050917230",
       "requirementIds": [
         "V7-MEDIA-03",
         "V7-TYPE-01",
@@ -5366,7 +5366,7 @@
         "The reference transcript projects A/B/C answer evidence and red-struck non-answer clauses from the same classification ledger rather than a second summary layer."
       ],
       "verification": [
-        "Safari verifies six default-open sections labelled 收起相關錄音內容, a persisted manual close labelled 顯示相關錄音內容, 10 Task A marks, 7 Task B marks, 9 Task C marks and 18 exact Type 6 strikes."
+        "Safari seeds the faulty release's legacy open keys, verifies all six sections still default closed and show 顯示相關錄音內容, then verifies a manual open persists under the V2 key and shows 收起相關錄音內容; 10 Task A marks, 7 Task B marks, 9 Task C marks and 18 exact Type 6 strikes remain intact."
       ]
     },
     {
