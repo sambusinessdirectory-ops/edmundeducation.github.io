@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2020-b2-production-v1`
+Compliance revision: `paper3-2019-b2-stage3-seek-projection-v1`
 
 ## Current decision
 
@@ -16,6 +16,17 @@ The route is derived from the pre-Stage-4 knowledge snapshot rather than final c
 | `P3-2025-P4-CONTROLLER` | `paper3/2025-b2/super-curation.js` | Eight uninterrupted source runs, 215 source units, four confirmation revisits, two cumulative Podcast readings, one legal backward detour/return, three progressive revisions, final audit and schema-4→5 stable-ID migration |
 
 The independent oracle is `tools/paper3/2025-b2-stage4-approved-route.json`; the human derivation is `docs/paper3/2025_B2_STAGE4_ROUTE_DERIVATION.md`; and `tools/paper3/check-2025-b2-stage4-order.mjs` executes the unmodified production assets in jsdom. It rejects an early-C route, a forward detour, a final-state classification jump and a Podcast review placed after only the Boss-named source. It verifies 224 displayed steps, exact source-run order, both Podcast fields and content-point ledgers, heard-only projection, revision triggers, detour direction/return, final audit placement and all 235 schema-4 cursor migrations. Syntax, route oracle, whitespace and governance checks pass locally. No public deployment or live-SHA claim is made.
+
+## 2019 B2 Stage 3 decision
+
+The 2019 B2 Stage 3 listening controller now follows the established 2025 bidirectional media-time projection. An intentional forward seek marks every crossed cue as heard, completes crossed guided stops and writes each reached generated answer into the authentic note field. A backward seek removes only downstream generated lines and downstream cue/completion state; learner-authored text remains intact. Repeating the same seek is idempotent and never duplicates a generated line. All 107 transcript cues expose a separate aligned Traditional Chinese comparison, while rejection ink remains confined to the rejected English copy.
+
+The Chromium regression starts from blank storage, verifies all 107 English/Chinese transcript pairs, seeks across cues 9–28, confirms the exact generated poster note, rewinds to cue 9, verifies generated-state removal with learner text preserved, and seeks forward again to prove single-instance regeneration. Syntax, browser behavior, whitespace and governance checks pass locally.
+
+| Evidence ID | File | Verified scope |
+|---|---|---|
+| `P3-2019-P3-CONTROLLER` | `paper3/2019-b2/super-curation.js` | Forward/backward media-time projection, authentic-field note ownership, learner/generated separation, 107 aligned Traditional Chinese comparisons and English-copy-only rejection ink |
+| `P3-2019-P3-SEEK-TEST` | `tools/test-2019-b2-stage3-seek-projection.cjs` | Blank-state Chromium proof of 107 cue translations, forward cue/note projection, backward generated-state removal, learner-text preservation and idempotent regeneration |
 
 ## 2020 B2 historical decision
 
