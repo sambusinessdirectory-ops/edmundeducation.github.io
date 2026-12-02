@@ -255,6 +255,8 @@ function createFrontendHarness() {
     reactSentenceJourney() {},
     // Canvas/interaction behaviour is exercised by the real-browser map fixture.
     createExpressionMap: () => ({update(){},setActive(){},reset(){}}),
+    syncSentenceTrophyMilestones() {},
+    resetSentenceTrophyMilestones() {},
     sessionStorage,
     localStorage,
     fetch,

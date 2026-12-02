@@ -44,6 +44,7 @@ try {
     types:[...new Set(window.EDMUND_2020_B2_STAGE4_DEBUG.records.map(record => record.type))].sort(),
     minuteTasks:[...new Set(window.EDMUND_2020_B2_STAGE4_DEBUG.records.filter(record => record.sourceKey === 'minutes' && record.task).map(record => record.task))].sort(),
     visual:window.EDMUND_2020_B2_STAGE4_DEBUG.records.filter(record => record.visual).length,
+    type6:window.EDMUND_2020_B2_STAGE4_DEBUG.records.filter(record => record.type === 6).length,
     bank:window.EDMUND_2020_B2_STAGE4_DEBUG.records.filter(record => record.bankEligible).length,
     bankByTask:Object.fromEntries(['A','B','C'].map(task => [task, window.EDMUND_2020_B2_STAGE4_DEBUG.records.filter(record => record.bankEligible && record.task === task).length])),
     sourceMetadataComplete:window.EDMUND_2020_B2_STAGE4_DEBUG.sources.every(source => ['key','documentType','writer','audience','dateTime','provisionalTasks','revisedTasks','references','chronology','obsoleteOrCorrected','rootSelector','translationSelector'].every(key => source[key]?.length)),
@@ -54,6 +55,7 @@ try {
   assert.deepEqual(semantics.types, [1,2,3,4,5,6]);
   assert.deepEqual(semantics.minuteTasks, ['A','B','C']);
   assert.equal(semantics.visual, 7);
+  assert.equal(semantics.type6, 27, 'the fact-line ledger requires exactly 27 Stage 4 Type 6 rejection units');
   assert.equal(semantics.bank, 61);
   assert.deepEqual(semantics.bankByTask, {A:14,B:25,C:22});
   assert.equal(semantics.sourceMetadataComplete, true);
@@ -153,6 +155,23 @@ try {
   assert.equal(complete.state.bankIds.length, 61);
   assert.equal(complete.bankRows, 61);
   assert.equal(complete.stage5Disabled, false);
+
+  const rejectedStyle = await page.evaluate(() => {
+    const highlight = CSS.highlights.get('stage4-rejected');
+    const style = getComputedStyle(document.documentElement, '::highlight(stage4-rejected)');
+    return {
+      ranges:highlight?.size ?? 0,
+      line:style.textDecorationLine,
+      color:style.textDecorationColor,
+      thickness:style.textDecorationThickness,
+      background:style.backgroundColor
+    };
+  });
+  assert.equal(rejectedStyle.ranges, 27, 'all 27 Type 6 exact ranges must be registered once the full Data File is revealed');
+  assert.match(rejectedStyle.line, /line-through/, 'Type 6 text must render with a visible line-through');
+  assert.equal(rejectedStyle.color, 'rgb(199, 34, 44)', 'Type 6 line-through must use the red rejection ink');
+  assert.equal(rejectedStyle.thickness, '3px');
+  assert.equal(rejectedStyle.background, 'rgb(248, 215, 218)', 'Type 6 text must retain its pale-red rejection wash');
 
   await page.click('[data-bank-filter="B"]');
   const filtered = await page.evaluate(() => ({
@@ -387,7 +406,7 @@ try {
   assert.ok(mobile.dock.left >= 0 && mobile.dock.right <= mobile.width + 1);
   assert.ok(mobile.bank.left >= 0 && mobile.bank.right <= mobile.width + 1);
   assert.deepEqual(errors, []);
-  console.log(`${browserName}: 2020 B2 Stage 4 passed — 214 exact targets in ${initial.performance.initMs.toFixed(1)}ms, Types 1–6, 61 bank entries, reversible reveal/bank, routes, persistence, mobile bounds and open Stage 5 access.`);
+  console.log(`${browserName}: 2020 B2 Stage 4 passed — 214 exact targets in ${initial.performance.initMs.toFixed(1)}ms, all 27 Type 6 ranges visibly red-struck, 61 bank entries, reversible reveal/bank, routes, persistence, mobile bounds and open Stage 5 access.`);
 } finally {
   await browser.close();
 }

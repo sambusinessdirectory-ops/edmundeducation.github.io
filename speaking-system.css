@@ -3140,31 +3140,44 @@ button:disabled {
   box-shadow: 0 22px 55px rgba(28, 56, 72, .2);
 }
 
-.recorder-card-anchor {
-  display: block;
-  width: 100%;
-  height: 0;
-  pointer-events: none;
-}
-
-.recorder-card-anchor.is-reserving {
-  width: 100%;
-}
-
-.exercise-view.has-floating-recorder {
-  padding-bottom: var(--floating-recorder-reserve, 0);
-}
-
-.recorder-card.is-floating {
+.recorder-dock {
   position: fixed;
   right: max(18px, env(safe-area-inset-right));
-  bottom: calc(var(--recorder-floating-bottom, 12px) + env(safe-area-inset-bottom));
+  bottom: calc(18px + env(safe-area-inset-bottom));
   z-index: 45;
-  width: min(470px, calc(100vw - 36px - env(safe-area-inset-left) - env(safe-area-inset-right)));
-  max-height: min(70vh, 620px);
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 13px;
+}
+
+.recorder-dock-launcher {
+  display: inline-flex;
+  min-width: 94px;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid rgba(119, 50, 42, .22);
+  border-radius: 999px;
+  padding: 10px 17px;
+  color: #fff;
+  background: linear-gradient(135deg, #9e463a, #c9614f);
+  box-shadow: 0 12px 30px rgba(50, 30, 27, .26);
+  font: 800 15px/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.recorder-dock-launcher:hover,
+.recorder-dock-launcher:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(50, 30, 27, .31);
+}
+
+.recorder-dock .recorder-card {
+  width: min(420px, calc(100vw - 36px - env(safe-area-inset-left) - env(safe-area-inset-right)));
+  max-height: min(72dvh, 580px);
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  gap: 14px;
   overflow: auto;
+  overflow-x: hidden;
   overscroll-behavior: contain;
   padding: 17px;
   background:
@@ -3174,30 +3187,118 @@ button:disabled {
   animation: recorder-float-in .18s ease-out;
 }
 
-.recorder-card.is-floating > div:first-child > p,
-.recorder-card.is-floating .page-recording-history {
+.recorder-dock .recorder-card > * {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.recorder-card[hidden],
+.recorder-dock-launcher[hidden] {
   display: none;
 }
 
-.recorder-card.is-floating h2 {
+.recorder-dock .recorder-card-heading {
+  position: relative;
+  min-width: 0;
+  padding-right: 42px;
+}
+
+.recorder-panel-close {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid rgba(119, 50, 42, .2);
+  border-radius: 50%;
+  color: #71352e;
+  background: #fffaf5;
+  font: 700 25px/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.recorder-dock .recorder-card h2 {
   font-size: 23px;
 }
 
-.recorder-card.is-floating .recording-status {
+.recorder-dock .recorder-card .recording-status {
   margin-top: 6px;
   font-size: 12px;
 }
 
-.recorder-card.is-floating .recording-preview {
+.recorder-dock .recorder-card .recording-preview {
   padding-top: 12px;
 }
 
-.recorder-card.is-floating .recording-preview audio {
+.recorder-dock .recorder-card .recording-preview audio {
   margin-bottom: 9px;
 }
 
-.recorder-card.is-floating .save-note {
+.recorder-dock .recorder-card .save-note {
   display: none;
+}
+
+.recorder-dock .recorder-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  min-width: 0;
+  justify-content: stretch;
+}
+
+.recorder-dock .recorder-controls > *,
+.recorder-dock .record-button,
+.recorder-dock .finish-recording-button {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.recorder-dock [data-reading-choice] {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.recorder-dock [data-reading-choice][hidden] {
+  display: none;
+}
+
+.recorder-dock [data-reading-model] {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  border: 1px solid rgba(124, 58, 50, .2);
+  border-radius: 11px;
+  padding: 8px 34px 8px 10px;
+  color: var(--ink);
+  background: #fff;
+  font: 13px/1.35 system-ui, sans-serif;
+  text-overflow: ellipsis;
+}
+
+.recorder-dock [data-transcription-control] {
+  grid-column: 1 / -1;
+  min-width: 0;
+  margin: 0;
+  padding: 12px 14px;
+  overflow-wrap: anywhere;
+}
+
+.recorder-dock [data-transcription-control] label {
+  align-items: flex-start;
+  line-height: 1.45;
+}
+
+.recorder-dock [data-transcription-status] {
+  margin-bottom: 0;
 }
 
 @keyframes recorder-float-in {
@@ -3789,26 +3890,26 @@ button:disabled {
     justify-self: stretch;
   }
 
-  .recorder-card.is-floating {
+  .recorder-dock {
     right: max(7px, env(safe-area-inset-right));
+    bottom: calc(7px + env(safe-area-inset-bottom));
+  }
+
+  .recorder-dock .recorder-card {
     width: calc(100vw - 14px - env(safe-area-inset-left) - env(safe-area-inset-right));
     gap: 12px;
-    max-height: min(72vh, 580px);
+    max-height: min(72dvh, 560px);
     padding: 16px;
     background:
       radial-gradient(circle at 95% 0, rgba(242, 158, 128, .13), transparent 13rem),
       rgba(255, 253, 249, .97);
   }
 
-  .recorder-card.is-floating h2 {
+  .recorder-dock .recorder-card h2 {
     font-size: 23px;
   }
 
-  .recorder-card.is-floating > div:first-child > p {
-    display: none;
-  }
-
-  .recorder-card.is-floating .recording-status {
+  .recorder-dock .recorder-card .recording-status {
     margin-top: 7px;
   }
 
@@ -5046,8 +5147,7 @@ button:disabled {
   .site-header,
   .breadcrumbs,
   .audio-panel,
-  .recorder-card,
-  .recorder-card-anchor,
+  .recorder-dock,
   .part1-animation-toggle,
   .part1-message-audio,
   .part3-reading-guide,
@@ -5055,10 +5155,6 @@ button:disabled {
   .part3-exercise-nav,
   .toast-region {
     display: none !important;
-  }
-
-  .exercise-view.has-floating-recorder {
-    padding-bottom: 0 !important;
   }
 
   body {

@@ -1890,6 +1890,15 @@
       font-weight: 850;
     }
     .homework-picker-search { width: 100%; min-height: 42px; }
+    .spelling-homework-options { display: grid; gap: 9px; border: 1px solid rgba(36,74,122,.2); border-radius: 13px; padding: 11px; background: rgba(232,241,251,.86); }
+    .spelling-homework-options[hidden] { display: none; }
+    .spelling-homework-presets { display: flex; flex-wrap: wrap; gap: 6px; }
+    .spelling-homework-presets button { border: 1px solid rgba(36,74,122,.2); border-radius: 999px; padding: 6px 10px; color: #244a7a; background: #fff; cursor: pointer; font-weight: 800; }
+    .spelling-homework-presets button[aria-pressed="true"] { color: #fff; background: #244a7a; }
+    .spelling-homework-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 8px; }
+    .spelling-homework-fields label { display: grid; gap: 4px; color: #476781; font-size: 11px; font-weight: 800; }
+    .spelling-homework-fields select, .spelling-homework-fields input { width: 100%; min-height: 38px; }
+    .spelling-homework-options small { color: #58748c; line-height: 1.45; }
     .homework-picker-results { display: grid; gap: 7px; height: min(244px, 30dvh); max-height: 244px; overflow: auto; overscroll-behavior: contain; }
     .homework-picker-result {
       display: grid;
@@ -2220,9 +2229,12 @@
 #week-chart{box-sizing:border-box;width:min(820px,94vw);max-height:82vh;padding:0;border:1px solid #cbdacf;border-radius:22px;background:#fafcf9;color:#183c2e;box-shadow:0 20px 90px #12291f45;font-family:system-ui,sans-serif}
 #week-chart::backdrop{background:#192e2b80;backdrop-filter:blur(4px)}
 #week-chart[open]:not(.is-closing){animation:week-journal-open .34s cubic-bezier(.2,.8,.2,1) both}
+#week-chart[open].is-opening-from-book:not(.is-closing){animation:week-journal-from-book .14s ease-out both}
+#week-chart.is-measuring:not([open]){display:block!important;position:fixed;left:-200vw;top:0;visibility:hidden;pointer-events:none}
 #week-chart.is-closing{pointer-events:none;animation:week-journal-close .34s cubic-bezier(.4,0,.8,.2) both}
 #week-chart.is-closing::backdrop{animation:week-journal-backdrop-close .34s ease both}
 @keyframes week-journal-open{from{opacity:0;transform:translateY(20px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes week-journal-from-book{from{opacity:.86;transform:none}to{opacity:1;transform:none}}
 @keyframes week-journal-close{from{opacity:1;transform:translate(0,0) scale(1)}to{opacity:0;transform:translate(var(--week-chart-exit-x,0),var(--week-chart-exit-y,24px)) scale(.18) rotate(-3deg)}}
 @keyframes week-journal-backdrop-close{to{background:#192e2b00;backdrop-filter:blur(0)}}
 .week-chart-head{position:sticky;top:0;z-index:1;background:#fafcf9;border-bottom:1px solid #dfe8df;padding:16px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
@@ -2255,7 +2267,7 @@
 #week-chart-grid button:nth-child(3n) .week-assigned-sticker{transform:rotate(7deg)}
 </style>
   <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
-<style>.day-header{position:relative}.challenge-log-book{position:absolute;bottom:6px;right:7px;width:32px;height:37px;background:none;border:0;cursor:pointer;perspective:120px}.book-cover,.book-pages{position:absolute;inset:3px;border-radius:2px 5px 5px 2px}.book-pages{background:repeating-linear-gradient(#fff9dc 0 3px,#d2bd85 4px 5px);border:1px solid #977f45}.book-cover{transform-origin:left;transition:transform .3s;background:#8b5168;color:#fff5c6;border-left:4px solid #59374c;display:grid;place-items:center;z-index:1}.challenge-log-book:hover .book-cover,.challenge-log-book:focus-visible .book-cover{transform:rotateY(-65deg)}.challenge-log-dialog{width:min(650px,90vw);border:1px solid #c5b38c;border-radius:20px;padding:28px;background:#fffdf5;color:#56422e}.challenge-log-dialog::backdrop{background:#25344280}.challenge-log-dialog textarea{display:block;box-sizing:border-box;width:100%;margin-top:15px;line-height:32px;border:0;background:repeating-linear-gradient(transparent 0 31px,#d6c7a3 31px 32px);font:17px/32px system-ui;resize:vertical}.challenge-log-dialog button{padding:10px 16px;margin:8px;border-radius:10px;border:1px solid #c5b38c;cursor:pointer}@media(prefers-reduced-motion:reduce){.book-cover{transition:none}}</style><style>.challenge-log-dialog{font:15px/1.6 system-ui;box-sizing:border-box;max-height:85dvh;overflow:auto;box-shadow:0 24px 90px #24192c55}.challenge-log-dialog textarea{height:min(320px,36dvh);min-height:180px}.challenge-log-dialog h2{font:700 25px/1.3 Georgia}.challenge-log-dialog button{font:650 14px system-ui;background:#fffaf0;color:#604f37;border-radius:999px;padding:12px 19px}.challenge-log-dialog .challenge-save-button{background:#7b4b61;color:white;border-color:#7b4b61;box-shadow:0 3px 0 #563546}.challenge-log-dialog .challenge-history-button{display:block;width:100%;margin:16px 0 0;background:#efe7f2;color:#61456e;border-color:#d7c5df}.challenge-history-dialog{max-height:85vh;overflow:auto}.challenge-history-entry{display:flex!important;width:100%;text-align:left;flex-direction:column;gap:6px;border-radius:14px!important;margin:10px 0!important}.challenge-history-entry span{font-weight:400;white-space:pre-wrap}.homework-arrangement-progress{padding:18px 20px;margin:0 0 20px;border:1px solid #c8ddc9;border-radius:16px;background:#f0f7ed}.homework-arrangement-progress>div{display:flex;justify-content:space-between;gap:12px}.homework-arrangement-progress progress{display:block;width:100%;height:16px;margin:10px 0;accent-color:#39855a}.homework-arrangement-progress small{color:#547158}</style><link rel="stylesheet" href="schedule-purpose-books.css?v=20260924-values1"><script type="module" src="schedule-purpose-books.mjs?v=20260924-values1"></script><link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
+<style>.day-header{position:relative}.challenge-log-book{position:absolute;bottom:6px;right:7px;width:32px;height:37px;background:none;border:0;cursor:pointer;perspective:120px}.book-cover,.book-pages{position:absolute;inset:3px;border-radius:2px 5px 5px 2px}.book-pages{background:repeating-linear-gradient(#fff9dc 0 3px,#d2bd85 4px 5px);border:1px solid #977f45}.book-cover{transform-origin:left;transition:transform .3s;background:#8b5168;color:#fff5c6;border-left:4px solid #59374c;display:grid;place-items:center;z-index:1}.challenge-log-book:hover .book-cover,.challenge-log-book:focus-visible .book-cover{transform:rotateY(-65deg)}.challenge-log-dialog{width:min(650px,90vw);border:1px solid #c5b38c;border-radius:20px;padding:28px;background:#fffdf5;color:#56422e}.challenge-log-dialog::backdrop{background:#25344280}.challenge-log-dialog textarea{display:block;box-sizing:border-box;width:100%;margin-top:15px;line-height:32px;border:0;background:repeating-linear-gradient(transparent 0 31px,#d6c7a3 31px 32px);font:17px/32px system-ui;resize:vertical}.challenge-log-dialog button{padding:10px 16px;margin:8px;border-radius:10px;border:1px solid #c5b38c;cursor:pointer}@media(prefers-reduced-motion:reduce){.book-cover{transition:none}}</style><style>.challenge-log-dialog{font:15px/1.6 system-ui;box-sizing:border-box;max-height:85dvh;overflow:auto;box-shadow:0 24px 90px #24192c55}.challenge-log-dialog textarea{height:min(320px,36dvh);min-height:180px}.challenge-log-dialog h2{font:700 25px/1.3 Georgia}.challenge-log-dialog button{font:650 14px system-ui;background:#fffaf0;color:#604f37;border-radius:999px;padding:12px 19px}.challenge-log-dialog .challenge-save-button{background:#7b4b61;color:white;border-color:#7b4b61;box-shadow:0 3px 0 #563546}.challenge-log-dialog .challenge-history-button{display:block;width:100%;margin:16px 0 0;background:#efe7f2;color:#61456e;border-color:#d7c5df}.challenge-history-dialog{max-height:85vh;overflow:auto}.challenge-history-entry{display:flex!important;width:100%;text-align:left;flex-direction:column;gap:6px;border-radius:14px!important;margin:10px 0!important}.challenge-history-entry span{font-weight:400;white-space:pre-wrap}.homework-arrangement-progress{padding:18px 20px;margin:0 0 20px;border:1px solid #c8ddc9;border-radius:16px;background:#f0f7ed}.homework-arrangement-progress>div{display:flex;justify-content:space-between;gap:12px}.homework-arrangement-progress progress{display:block;width:100%;height:16px;margin:10px 0;accent-color:#39855a}.homework-arrangement-progress small{color:#547158}</style><link rel="stylesheet" href="schedule-purpose-books.css?v=20260924-values1"><link rel="stylesheet" href="schedule-week-book-launcher.css?v=20261202-fullpage1"><script type="module" src="schedule-purpose-books.mjs?v=20260924-values1"></script><link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
 <style>
 [data-homework-writing-categories]{display:grid;gap:10px;margin:12px 0}
 [data-homework-writing-categories][hidden]{display:none}
@@ -2508,7 +2520,7 @@
         <button class="jump-to-homework-slots" type="button" data-jump-homework-slots><span aria-hidden="true">↓</span>直接到本週功課格</button>
 
         <div class="toolbar-actions schedule-tools" aria-label="本週工具">
-          <div class="week-shortcuts"><button type="button" class="small-button" data-week-chart>▦　選擇星期</button><button class="secondary-button schedule-today" type="button" data-current-week>本星期</button></div>
+          <div class="week-shortcuts"><button type="button" class="small-button" data-week-chart aria-haspopup="dialog" aria-controls="week-chart" aria-expanded="false">▦　選擇星期</button><button class="secondary-button schedule-today" type="button" data-current-week>本星期</button></div>
           <div class="schedule-tools__utilities">
             <button class="secondary-button" type="button" data-copy-week-link><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 13 4-4m-6 6-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 2 1-1a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0"/></svg>複製本週連結</button>
             <button class="secondary-button" type="button" data-export-pdf aria-describedby="schedule-export-help"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></svg>匯出 / 列印 PDF</button>
@@ -2765,6 +2777,20 @@
             <button class="homework-picker-close" type="button" data-close-homework-picker aria-label="關閉練習清單">關閉</button>
           </div>
           <input class="homework-picker-search" data-homework-picker-search type="search" autocomplete="off" placeholder="搜尋題目、年份或卡組…">
+          <section class="spelling-homework-options" data-spelling-homework-options hidden>
+            <div class="spelling-homework-presets" aria-label="常用拼寫功課模式">
+              <button type="button" data-spelling-homework-preset="standard" aria-pressed="true">Standard · 全部</button>
+              <button type="button" data-spelling-homework-preset="random-10" aria-pressed="false">Random 10</button>
+              <button type="button" data-spelling-homework-preset="first-10" aria-pressed="false">First 10</button>
+              <button type="button" data-spelling-homework-preset="ordered" aria-pressed="false">Ordered · 全部</button>
+            </div>
+            <div class="spelling-homework-fields">
+              <label>模式<select data-spelling-homework-mode><option value="standard">Standard · 全部（正常模式）</option><option value="random">Random · 隨機抽卡</option><option value="range">Range · 指定連續範圍</option><option value="ordered">Ordered · 全部依序</option></select></label>
+              <label data-spelling-homework-start-field hidden>由第幾張開始<input data-spelling-homework-start type="number" min="1" max="9999" value="1" inputmode="numeric"></label>
+              <label data-spelling-homework-count-field hidden>卡片數量<input data-spelling-homework-count type="number" min="1" max="9999" value="10" inputmode="numeric"></label>
+            </div>
+            <small data-spelling-homework-mode-note>選擇模組後，學生會以正常隨機次序練習該模組全部卡片。</small>
+          </section>
           <section class="manual-writing-topic-creator" data-manual-writing-topic-creator hidden>
             <strong>立即建立 Writing Submission 題目</strong>
             <small>題目會同時儲存到 Writing Submission 題庫，並立即加入這一格功課。</small>
@@ -2977,7 +3003,7 @@
   <script defer src="eddy-schedule-incomplete-dialogue.js?v=20261127-sounds4"></script>
   <script defer src="eddy-schedule-self-rating-dialogue.js?v=20261101-motivation1"></script>
   <script defer src="eddy-schedule-return-dialogue.js?v=20261111-media1"></script>
-  <script type="module" src="schedule-system.js?v=20261127-ui-sounds3"></script>
+  <script type="module" src="schedule-system.js?v=20261202-spelling-homework1"></script>
   <script src="student-activity-log.js?v=20260910-1"></script>
   <script defer src="schedule-toolbar.js?v=20261028-1"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
@@ -2986,5 +3012,21 @@
 <audio data-homework-celebration-sound preload="auto" src="schedule-homework-celebration.mp3?v=20261118-1" aria-hidden="true"></audio>
 <audio data-homework-uncompleted-sound preload="auto" src="schedule-homework-uncompleted.mp3?v=20261118-1" aria-hidden="true"></audio>
 <audio data-schedule-two-day-streak-sound preload="auto" src="schedule-two-day-login-streak.mp3?v=20261118-1" aria-hidden="true"></audio>
+<button class="week-book-launcher" type="button" data-floating-week-chart hidden aria-label="營地週曆 · 選擇星期" aria-describedby="week-book-tooltip" title="營地週曆 · 選擇星期" aria-haspopup="dialog" aria-controls="week-chart" aria-expanded="false">
+  <span class="week-book-halo" aria-hidden="true"></span>
+  <span class="week-book-scene" aria-hidden="true">
+    <span class="week-book-pages"></span>
+    <span class="week-book-cover">週曆<small>WEEK BOOK</small></span>
+  </span>
+  <span class="week-book-tooltip" id="week-book-tooltip" role="tooltip">營地週曆 · 選擇星期</span>
+</button>
+<div class="week-book-opening-stage" data-week-book-opening hidden aria-hidden="true">
+  <span class="week-book-opening-glow"></span>
+  <span class="week-book-opening-scene">
+    <span class="week-book-opening-page"></span>
+    <span class="week-book-opening-cover">週曆<small>WEEK BOOK</small></span>
+  </span>
+  <img class="week-book-opening-hooves" src="homework-eddy/eddy-week-book-hooves-wide-v2.webp?v=20261202-2" width="896" height="512" alt="" draggable="false">
+</div>
 <dialog id="week-chart" aria-labelledby="week-chart-title" tabindex="-1" autofocus><header class="week-chart-head"><div class="week-journal-label"><img src="homework-eddy/week-journal-shirtless.png?v=20261106-shirtless3" width="58" height="58" alt=""><div><small>EDDY’S CAMP JOURNAL</small><h2 id="week-chart-title">營地週曆 · 選擇星期</h2><span data-week-marker-status role="status"></span></div></div><label>年份 <select id="week-chart-year"></select></label><form method="dialog" data-week-chart-close><button aria-label="關閉週曆">關閉 ×</button></form></header><div id="week-chart-grid"></div></dialog></body>
 </html>

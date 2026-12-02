@@ -16,7 +16,13 @@
   const DEVICE_KEY = 'edmund-ielts-preview-device-v1';
   const SPEED_KEY = 'edmund-ielts-preview-speed-v1';
   const SIZE_KEY = 'edmund-ielts-preview-size-v1';
+  const PUBLIC_AUDIO_ORIGIN = 'https://ookkxzgpdclzrrhfmvqx.supabase.co/functions/v1/public-audio-relay/public';
   const imageUrl = (path) => /^https?:\/\//i.test(path) ? path : `/${path.replace(/^\//, '')}`;
+  const audioUrl = (path, hostname = window.location.hostname) => /^https?:\/\//i.test(path)
+    ? path
+    : /(^|\.)edmundeducation\.com$/i.test(hostname)
+      ? `${PUBLIC_AUDIO_ORIGIN}/${path.replace(/^\//, '')}`
+      : imageUrl(path);
   const $ = (id) => document.getElementById(id);
   const node = (name, className, text) => {
     const element = document.createElement(name);
@@ -440,7 +446,7 @@
       questionAudio.pause();
       if (playingButton) { playingButton.classList.remove('is-playing'); playingButton.setAttribute('aria-pressed', 'false'); }
       playingButton = button;
-      questionAudio.src = imageUrl(clip.path);
+      questionAudio.src = audioUrl(clip.path);
       button.classList.add('is-playing');
       button.setAttribute('aria-pressed', 'true');
       button.querySelector('.question-audio__text').textContent = '聆聽題目';

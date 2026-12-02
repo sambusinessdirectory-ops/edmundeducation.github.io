@@ -13,6 +13,7 @@ const {
   createMask,
   isAnswerCorrect,
   letterPositions,
+  parseSpellingHomeworkAssignment,
   searchMatches,
   searchTokens,
   selectRandomIds,
@@ -55,6 +56,28 @@ assert.deepEqual(selectRangeIds(["a", "b", "c", "d"], 2, 2), ["b", "c"]);
 const randomSelection = selectRandomIds(["a", "b", "c", "d"], 3, () => 0);
 assert.equal(randomSelection.length, 3);
 assert.equal(new Set(randomSelection).size, 3);
+const homeworkDecks = [{
+  id: "ielts-opinion-5",
+  label: "Model Essay 5 IELTS - Opinion",
+  libraryId: "model-essays",
+  groupId: "ielts",
+  sectionId: "opinions",
+  entryIds: ["a", "b", "c", "d", "e"]
+}];
+const standardAssignment = parseSpellingHomeworkAssignment("?deck=ielts-opinion-5&mode=standard", homeworkDecks);
+assert.deepEqual([...standardAssignment.selectedIds], ["a", "b", "c", "d", "e"]);
+assert.equal(standardAssignment.queueMode, "random", "Standard homework should retain the normal shuffled practice mode.");
+assert.equal(parseSpellingHomeworkAssignment("?deck=ielts-opinion-5&mode=ordered", homeworkDecks).queueMode, "ordered");
+const randomAssignment = parseSpellingHomeworkAssignment("?deck=ielts-opinion-5&mode=random&count=3", homeworkDecks, () => 0);
+assert.equal(randomAssignment.selectedIds.length, 3);
+assert.equal(new Set(randomAssignment.selectedIds).size, 3);
+const firstTwoAssignment = parseSpellingHomeworkAssignment("?deck=ielts-opinion-5&mode=range&start=1&count=2", homeworkDecks);
+assert.deepEqual([...firstTwoAssignment.selectedIds], ["a", "b"]);
+assert.equal(firstTwoAssignment.queueMode, "ordered");
+assert.equal(parseSpellingHomeworkAssignment("?deck=ielts-opinion-5&mode=random&count=6", homeworkDecks), null);
+assert.equal(parseSpellingHomeworkAssignment("?deck=ielts-opinion-5&mode=range&start=5&count=2", homeworkDecks), null);
+assert.equal(parseSpellingHomeworkAssignment("?deck=ielts-opinion-5&mode=standard&count=1", homeworkDecks), null);
+assert.equal(parseSpellingHomeworkAssignment("?deck=ielts-opinion-5&deck=ielts-opinion-5&mode=standard", homeworkDecks), null);
 const attemptRecords = summarizeAttempts([
   { at: 10, wordId: "sp-001", word: "alien", answer: "alein", correct: false },
   { at: 20, wordId: "sp-001", word: "alien", answer: "alien", correct: true },

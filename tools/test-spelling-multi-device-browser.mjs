@@ -15,7 +15,7 @@ let revision = 0;
 const student = { id: '11111111-1111-4111-8111-111111111111', name: 'Spelling QA', role: 'student' };
 const supabaseShim = `window.supabase={createClient:()=>({auth:{getSession:async()=>({data:{session:null},error:null}),signInAnonymously:async()=>({data:{session:{user:{id:'qa'}}},error:null}),onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}})},rpc:()=>Promise.resolve({data:[],error:null})})};`;
 
-async function makeDevice(token, user = student, device = {}) {
+async function makeDevice(token, user = student, device = {}, pagePath = '/spelling-system.html') {
   const context = await browser.newContext({ serviceWorkers: 'block', ...device });
   const page = await context.newPage();
   page.setDefaultTimeout(15000);
@@ -43,7 +43,7 @@ async function makeDevice(token, user = student, device = {}) {
     }
     return route.continue();
   });
-  await page.goto(`${base}/spelling-system.html`);
+  await page.goto(`${base}${pagePath}`);
   await page.waitForFunction(() => window.__spellingSyncQa);
   await page.evaluate(() => window.__spellingSyncQa.setup());
   return { context, page };
@@ -53,6 +53,20 @@ try {
   const first = await makeDevice('qa-same-account');
   const second = await makeDevice('qa-same-account', student, { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
   const isolated = await makeDevice('qa-different-account', { ...student, id: '22222222-2222-4222-8222-222222222222' }, { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  const assigned = await makeDevice(
+    'qa-homework-assignment',
+    { ...student, id: '33333333-3333-4333-8333-333333333333' },
+    {},
+    '/spelling-system.html?deck=ielts-t2-whahqf&mode=range&start=1&count=10'
+  );
+
+  const assignedState = await assigned.page.evaluate(() => __spellingSyncQa.state());
+  assert.equal(assignedState.phase, 'practice', 'a valid Homework deep link should start its round automatically');
+  assert.equal(assignedState.selectedIds.length, 10);
+  assert.equal(assignedState.queueMode, 'ordered');
+  assert.equal(assignedState.currentId, assignedState.selectedIds[0]);
+  assert.deepEqual(assignedState.queue, assignedState.selectedIds, 'First 10 Homework must preserve catalogue order');
+  assert.match(assignedState.assignmentLabel, /Model Essay 5.*Cards 1–10/);
 
   assert.equal((await first.page.evaluate(() => __spellingSyncQa.state())).selectedIds.length, 0, 'My Word Bank must start with no automatic selections.');
   assert.equal(await first.page.locator('[data-word-select]:checked').count(), 0, 'No word-bank checkbox may be pre-checked.');
@@ -281,8 +295,8 @@ try {
   if (process.env.SPELLING_QA_SCREENSHOT) await isolated.page.locator('.spelling-quick-modes').screenshot({ path: `${process.env.SPELLING_QA_SCREENSHOT}-mobile.png` });
   assert.ok(await isolated.page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'Mobile setup must not overflow horizontally.');
   assert.deepEqual(errors, []);
-  await Promise.all([first.context.close(), second.context.close(), isolated.context.close()]);
-  console.log('PASS spelling live sync and feature QA: audible typing/erase effects, Space/Enter next, Eddy streak, record re-practice, custom dropdowns and green completion.');
+  await Promise.all([first.context.close(), second.context.close(), isolated.context.close(), assigned.context.close()]);
+  console.log('PASS spelling Homework deep links, live sync and feature QA: ordered ranges, audible typing/erase effects, Space/Enter next, Eddy streak, record re-practice, custom dropdowns and green completion.');
 } finally {
   await browser.close();
 }

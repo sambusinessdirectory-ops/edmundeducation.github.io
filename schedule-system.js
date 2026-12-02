@@ -54,7 +54,7 @@ import {
   normalizeHomeworkResource,
   parseScheduleMessage,
   serializeScheduleMessage
-} from "./schedule-homework-links.mjs?v=20261106-advanced-native-homework1";
+} from "./schedule-homework-links.mjs?v=20261202-spelling-homework1";
 import { HOMEWORK_LINK_EXPORT_SYSTEMS, filterHomeworkLinkExportResources, formatHomeworkExport, formatHomeworkLinkExport, validExportWeek } from "./schedule-homework-export.mjs?v=20261121-module-links1";
 import {
   ScheduleGroupShiftError,
@@ -106,7 +106,7 @@ const COUNTDOWN_STEP = COUNTDOWN_BATCH_SIZE;
 const SPAN_COLUMN_BRIDGE_PX = 32;
 const LONG_PRESS_MS = 2000;
 const MARQUEE_START_DISTANCE = 6;
-const HOMEWORK_CATALOG_URL = "./homework-resource-catalog.mjs?v=20261106-advanced-native-homework1";
+const HOMEWORK_CATALOG_URL = "./homework-resource-catalog.mjs?v=20261202-spelling-homework1";
 const VIDEO_CLASS_HOMEWORK_CATALOG_URL = "https://edmund-video-class.edmundeducation.workers.dev/v1/homework-resources";
 const STUDENT_PROGRESS_WORKER_URL = "https://edmund-student-progress.edmundeducation.workers.dev";
 const STUDENT_ACCOUNT_PAGE_SIZE = 100;
@@ -393,6 +393,13 @@ const elements = {
   homeworkPicker: document.querySelector("[data-homework-picker]"),
   homeworkPickerTitle: document.querySelector("[data-homework-picker-title]"),
   homeworkPickerSearch: document.querySelector("[data-homework-picker-search]"),
+  spellingHomeworkOptions: document.querySelector("[data-spelling-homework-options]"),
+  spellingHomeworkMode: document.querySelector("[data-spelling-homework-mode]"),
+  spellingHomeworkStart: document.querySelector("[data-spelling-homework-start]"),
+  spellingHomeworkCount: document.querySelector("[data-spelling-homework-count]"),
+  spellingHomeworkStartField: document.querySelector("[data-spelling-homework-start-field]"),
+  spellingHomeworkCountField: document.querySelector("[data-spelling-homework-count-field]"),
+  spellingHomeworkModeNote: document.querySelector("[data-spelling-homework-mode-note]"),
   homeworkPickerCount: document.querySelector("[data-homework-picker-count]"),
   homeworkPickerResults: document.querySelector("[data-homework-picker-results]"),
   homeworkPickerClose: document.querySelector("[data-close-homework-picker]"),
@@ -837,8 +844,73 @@ function closeHomeworkPicker({ keepSearch = false } = {}) {
   state.homeworkPickerReplacement = null;
   elements.homeworkPicker.hidden = true;
   if (elements.manualWritingTopicCreator) elements.manualWritingTopicCreator.hidden = true;
+  if (elements.spellingHomeworkOptions) elements.spellingHomeworkOptions.hidden = true;
   if (elements.manualWritingTopicStatus) elements.manualWritingTopicStatus.textContent = "";
   if (!keepSearch) elements.homeworkPickerSearch.value = "";
+}
+
+function updateSpellingHomeworkOptions(type = state.homeworkPickerType) {
+  if (!elements.spellingHomeworkOptions) return;
+  const visible = type === "spelling";
+  elements.spellingHomeworkOptions.hidden = !visible;
+  if (!visible) return;
+  const mode = elements.spellingHomeworkMode.value;
+  elements.spellingHomeworkStartField.hidden = mode !== "range";
+  elements.spellingHomeworkCountField.hidden = !["random", "range"].includes(mode);
+  const notes = {
+    standard: "選擇模組後，學生會以正常隨機次序練習該模組全部卡片。",
+    ordered: "選擇模組後，學生會依原有卡片次序練習全部卡片。",
+    random: "輸入卡片數量；每個新功課連結會從該模組隨機抽選指定數量。",
+    range: "輸入起始卡片及數量；例如開始 1、數量 10 即 First 10 cards。"
+  };
+  elements.spellingHomeworkModeNote.textContent = notes[mode] || notes.standard;
+  const preset = mode === "standard" ? "standard"
+    : mode === "ordered" ? "ordered"
+      : mode === "random" && Number(elements.spellingHomeworkCount.value) === 10 ? "random-10"
+        : mode === "range" && Number(elements.spellingHomeworkStart.value) === 1 && Number(elements.spellingHomeworkCount.value) === 10 ? "first-10" : "";
+  elements.spellingHomeworkOptions.querySelectorAll("[data-spelling-homework-preset]").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.spellingHomeworkPreset === preset));
+  });
+}
+
+function configuredSpellingHomeworkResource(raw, { report = false } = {}) {
+  if (raw?.type !== "spelling") return raw;
+  const cards = Math.max(0, Math.floor(Number(raw.cards) || 0));
+  const deck = String(raw.id || "").match(/^spelling:([a-z0-9-]+):standard$/i)?.[1] || "";
+  const mode = elements.spellingHomeworkMode?.value || "standard";
+  const count = Math.floor(Number(elements.spellingHomeworkCount?.value) || 0);
+  const start = Math.floor(Number(elements.spellingHomeworkStart?.value) || 0);
+  const invalid = !deck || !cards
+    || (["random", "range"].includes(mode) && (count < 1 || count > cards))
+    || (mode === "range" && (start < 1 || start + count - 1 > cards));
+  if (invalid) {
+    if (report) {
+      const message = `這個模組共有 ${cards} 張卡；請輸入有效的卡片數量及範圍。`;
+      setStatus(elements.entryStatus, message, "error");
+      showToast(message, "error");
+    }
+    return null;
+  }
+  const params = new URLSearchParams({ deck, mode });
+  let suffix = mode;
+  let modeLabel = mode === "standard" ? `Standard · all ${cards} cards` : `Ordered · all ${cards} cards`;
+  if (mode === "random") {
+    params.set("count", String(count));
+    suffix = `${mode}:${count}`;
+    modeLabel = `Random ${count} cards`;
+  } else if (mode === "range") {
+    params.set("start", String(start));
+    params.set("count", String(count));
+    suffix = `${mode}:${start}:${count}`;
+    modeLabel = start === 1 ? `First ${count} cards · ordered` : `Cards ${start}–${start + count - 1} · ordered`;
+  }
+  return Object.freeze({
+    ...raw,
+    id: `spelling:${deck}:${suffix}`,
+    label: `${raw.label} · ${modeLabel}`,
+    detail: `Spelling · ${modeLabel}`,
+    url: `spelling-system.html?${params.toString()}`
+  });
 }
 
 let homeworkWritingCategory = '';
@@ -880,6 +952,7 @@ function renderHomeworkPickerResults() {
     elements.homeworkPickerCount.textContent = "";
     return;
   }
+  updateSpellingHomeworkOptions(type);
   if (!homeworkResourceCatalog) {
     elements.homeworkPickerCount.textContent = "正在載入練習清單…";
     const loading = document.createElement("p");
@@ -914,19 +987,29 @@ function renderHomeworkPickerResults() {
   }
   const fragment = document.createDocumentFragment();
   for (const resource of result.items) {
+    const configuredResource = configuredSpellingHomeworkResource(resource);
     const button = document.createElement("button");
     button.type = "button";
     button.className = "homework-picker-result";
     button.dataset.homeworkResourceId = resource.id;
-    const history = state.homeworkResourceUsage.get(resource.id) || state.homeworkResourceUsage.get(resource.url);
+    if (!configuredResource) {
+      button.disabled = true;
+      button.dataset.invalid = "true";
+    }
+    const history = configuredResource && (
+      state.homeworkResourceUsage.get(configuredResource.id) || state.homeworkResourceUsage.get(configuredResource.url)
+    );
     if (history) button.dataset.history = history.status;
-    const selected = Array.isArray(state.editing?.resources) && state.editing.resources.some((item) => item.id === resource.id);
+    const selected = configuredResource && Array.isArray(state.editing?.resources)
+      && state.editing.resources.some((item) => item.id === configuredResource.id);
     if (selected) button.dataset.selected = "true";
     button.setAttribute("role", "option");
     const title = document.createElement("strong");
-    title.textContent = resource.label;
+    title.textContent = configuredResource?.label || resource.label;
     const detail = document.createElement("small");
-    detail.textContent = resource.detail || homeworkTypeDefinition(type)?.label || "練習";
+    detail.textContent = configuredResource?.detail
+      || (type === "spelling" ? `這個模組共有 ${resource.cards || 0} 張卡；目前設定超出範圍。` : resource.detail)
+      || homeworkTypeDefinition(type)?.label || "練習";
     button.append(title, detail);
     if (type === "writing-submission") {
       const lines = Array.isArray(resource.questionPrompt) ? resource.questionPrompt : [resource.questionPrompt];
@@ -1110,7 +1193,7 @@ function renderHomeworkAttachments() {
 function addHomeworkResource(resourceId) {
   if (!state.editing || elements.entryMessage.readOnly) return;
   const raw = homeworkResourceCatalog?.find((resource) => resource.id === resourceId);
-  const resource = normalizeHomeworkResource(raw);
+  const resource = normalizeHomeworkResource(configuredSpellingHomeworkResource(raw, { report: true }));
   if (!resource) return;
   const resources = Array.isArray(state.editing.resources) ? state.editing.resources : [];
   if (resources.some((item) => item.id === resource.id)) {
@@ -1172,6 +1255,8 @@ function updateHomeworkAutocomplete() {
 
 function showView(name) {
   for (const view of elements.views) view.hidden = view.dataset.view !== name;
+  const floatingWeekBook = document.querySelector("[data-floating-week-chart]");
+  if (floatingWeekBook) floatingWeekBook.hidden = name !== "calendar";
   if (name !== "calendar") elements.selfRatingDock.hidden = true;
   const loggedIn = Boolean(state.currentUser);
   elements.userPill.hidden = !loggedIn;
@@ -8394,6 +8479,32 @@ elements.entryMessage.addEventListener("keydown", (event) => {
 elements.entryMessage.addEventListener("input", updateHomeworkAutocomplete);
 elements.entryMessage.addEventListener("click", updateHomeworkAutocomplete);
 elements.homeworkPickerSearch?.addEventListener("input", () => {homeworkWritingLimit=60;renderHomeworkPickerResults();});
+elements.spellingHomeworkMode?.addEventListener("change", () => {
+  updateSpellingHomeworkOptions();
+  renderHomeworkPickerResults();
+});
+[elements.spellingHomeworkStart, elements.spellingHomeworkCount].forEach((input) => {
+  input?.addEventListener("input", () => {
+    updateSpellingHomeworkOptions();
+    renderHomeworkPickerResults();
+  });
+});
+elements.spellingHomeworkOptions?.addEventListener("click", (event) => {
+  const preset = event.target.closest("[data-spelling-homework-preset]")?.dataset.spellingHomeworkPreset;
+  if (!preset) return;
+  if (preset === "standard" || preset === "ordered") {
+    elements.spellingHomeworkMode.value = preset;
+  } else if (preset === "random-10") {
+    elements.spellingHomeworkMode.value = "random";
+    elements.spellingHomeworkCount.value = "10";
+  } else if (preset === "first-10") {
+    elements.spellingHomeworkMode.value = "range";
+    elements.spellingHomeworkStart.value = "1";
+    elements.spellingHomeworkCount.value = "10";
+  }
+  updateSpellingHomeworkOptions();
+  renderHomeworkPickerResults();
+});
 elements.homeworkPickerClose?.addEventListener("click", () => {
   closeHomeworkPicker();
   elements.entryMessage.focus();
@@ -8422,38 +8533,101 @@ elements.togglePreviousIncomplete.addEventListener("click", toggleEntryPreviousI
 elements.cancelDelete.addEventListener("click", () => elements.deleteDialog.close());
 elements.confirmDelete.addEventListener("click", deleteEntry);
 elements.closeTeacherMove?.addEventListener("click", () => elements.teacherMoveDialog.close());
-const chart=document.querySelector('#week-chart'), chartYear=chart.querySelector('select'), weekGrid=chart.querySelector('#week-chart-grid'), chartTrigger=document.querySelector('[data-week-chart]'), weekChartOpenSound=document.querySelector('[data-week-chart-open-sound]');
-let chartCloseTimer=0;
+const chart=document.querySelector('#week-chart'), chartYear=chart.querySelector('select'), weekGrid=chart.querySelector('#week-chart-grid'), chartTrigger=document.querySelector('[data-week-chart]'), floatingChartTrigger=document.querySelector('[data-floating-week-chart]'), weekBookOpeningStage=document.querySelector('[data-week-book-opening]'), weekChartOpenSound=document.querySelector('[data-week-chart-open-sound]');
+let chartCloseTimer=0,chartOpenTimer=0,touchPeekTimer=0,weekBookOpeningTimer=0,chartOpening=false,chartReturnTrigger=chartTrigger;
+const WEEK_BOOK_DISCOVERED_KEY='edmund-week-book-discovered-v1';
+const WEEK_BOOK_OPENING_MS=980;
+function removeLegacyQuestionLauncher(){
+ const legacy=document.querySelector('.learning-question-launcher');
+ if(!legacy)return false;
+ legacy.onclick=null;legacy.remove();return true;
+}
+const legacyQuestionObserver=new MutationObserver(()=>{if(removeLegacyQuestionLauncher())legacyQuestionObserver.disconnect();});
+if(!removeLegacyQuestionLauncher()){
+ legacyQuestionObserver.observe(document.body,{childList:true});
+ window.setTimeout(()=>legacyQuestionObserver.disconnect(),10000);
+}
+function setWeekChartExpanded(open){
+ chartTrigger.setAttribute('aria-expanded',String(open));
+ floatingChartTrigger?.setAttribute('aria-expanded',String(open));
+ floatingChartTrigger?.classList.toggle('is-calendar-open',open);
+ document.documentElement.classList.toggle('week-chart-open',open);
+}
+function markWeekBookDiscovered(){
+ floatingChartTrigger?.classList.remove('is-discoverable');
+ try{localStorage.setItem(WEEK_BOOK_DISCOVERED_KEY,'true');}catch{}
+}
+try{if(localStorage.getItem(WEEK_BOOK_DISCOVERED_KEY)!=='true')floatingChartTrigger?.classList.add('is-discoverable');}catch{floatingChartTrigger?.classList.add('is-discoverable');}
 function playWeekChartOpenSound(){
  if(!weekChartOpenSound)return;
  weekChartOpenSound.pause();weekChartOpenSound.currentTime=0;
  const playback=weekChartOpenSound.play();
  if(playback?.catch)playback.catch(()=>{});
 }
-function wiggleWeekChartTrigger(){
- chartTrigger.classList.remove('week-chart-wiggle');void chartTrigger.offsetWidth;chartTrigger.classList.add('week-chart-wiggle');
- window.setTimeout(()=>chartTrigger.classList.remove('week-chart-wiggle'),650);
+function wiggleWeekChartTrigger(trigger=chartReturnTrigger){
+ const className=trigger===floatingChartTrigger?'is-returning':'week-chart-wiggle';
+ trigger?.classList.remove(className);if(trigger)void trigger.offsetWidth;trigger?.classList.add(className);
+ window.setTimeout(()=>trigger?.classList.remove(className),650);
 }
 function setWeekChartExitVector(){
- const dialogRect=chart.getBoundingClientRect(),triggerRect=chartTrigger.getBoundingClientRect();
+ const exitTrigger=chartReturnTrigger?.isConnected?chartReturnTrigger:chartTrigger;
+ const dialogRect=chart.getBoundingClientRect(),triggerRect=exitTrigger.getBoundingClientRect();
  chart.style.setProperty('--week-chart-exit-x',(triggerRect.left+triggerRect.width/2-dialogRect.left-dialogRect.width/2)+'px');
  chart.style.setProperty('--week-chart-exit-y',(triggerRect.top+triggerRect.height/2-dialogRect.top-dialogRect.height/2)+'px');
 }
 function closeWeekChart({wiggle=true,onClosed}={}){
  if(!chart.open||chart.classList.contains('is-closing'))return;
  let finished=false;
- const finish=()=>{if(finished)return;finished=true;window.clearTimeout(chartCloseTimer);chartCloseTimer=0;if(chart.open)chart.close();chart.classList.remove('is-closing');if(wiggle)wiggleWeekChartTrigger();onClosed?.();};
+ const finish=()=>{if(finished)return;finished=true;window.clearTimeout(chartCloseTimer);chartCloseTimer=0;const returnTarget=chartReturnTrigger?.isConnected?chartReturnTrigger:chartTrigger;if(chart.open)chart.close();chart.classList.remove('is-closing');setWeekChartExpanded(false);if(wiggle)wiggleWeekChartTrigger();requestAnimationFrame(()=>returnTarget?.focus?.({preventScroll:true}));onClosed?.();};
  if(matchMedia('(prefers-reduced-motion: reduce)').matches){finish();return;}
  setWeekChartExitVector();chart.classList.add('is-closing');
  chart.addEventListener('animationend',event=>{if(event.target===chart)finish();},{once:true});
  chartCloseTimer=window.setTimeout(finish,420);
 }
-function openWeekChart(){
- if(chart.open)return;
+function prepareWeekChart(){
  chartYear.replaceChildren();for(let y=addDays(firstWeekStart(),3).getFullYear();y<=addDays(lastWeekStart(),3).getFullYear();y++)chartYear.add(new Option(y,y));
- chartYear.value=addDays(parseISODate(state.weekStart),3).getFullYear();drawWeeks();chart.classList.remove('is-closing');chart.showModal();playWeekChartOpenSound();
+ chartYear.value=addDays(parseISODate(state.weekStart),3).getFullYear();drawWeeks();
+}
+function sizeWeekBookOpening(){
+ chart.classList.add('is-measuring');
+ const targetRect=chart.getBoundingClientRect();
+ chart.classList.remove('is-measuring');
+ if(!targetRect.width||!targetRect.height)return;
+ const targetWidth=Math.min(targetRect.width,Math.max(1,document.documentElement.clientWidth-38));
+ weekBookOpeningStage.style.setProperty('--week-book-target-width',targetWidth+'px');
+ weekBookOpeningStage.style.setProperty('--week-book-target-height',targetRect.height+'px');
+ const startScale=Math.max(.06,Math.min(.22,Math.min(68/targetWidth,84/targetRect.height)));
+ weekBookOpeningStage.style.setProperty('--week-book-start-scale',String(startScale));
+}
+function openWeekChart(trigger=chartTrigger,{fromBook=false,prepared=false}={}){
+ if(chart.open||chartOpening)return;
+ chartOpening=true;chartReturnTrigger=trigger?.isConnected?trigger:chartTrigger;
+ chart.classList.toggle('is-opening-from-book',fromBook);
+ window.clearTimeout(chartOpenTimer);chartOpenTimer=window.setTimeout(()=>{chartOpening=false;chart.classList.remove('is-opening-from-book');},360);
+ if(chartReturnTrigger===floatingChartTrigger)markWeekBookDiscovered();
+ if(!prepared)prepareWeekChart();
+ chart.classList.remove('is-closing');setWeekChartExpanded(true);chart.showModal();playWeekChartOpenSound();
  chart.focus({preventScroll:true});
  requestAnimationFrame(()=>weekGrid.querySelector('[aria-current="true"]')?.scrollIntoView({block:'nearest'}));
+}
+function openFloatingWeekBook(){
+ if(chart.open||chartOpening||weekBookOpeningTimer)return;
+ if(!floatingChartTrigger||!weekBookOpeningStage){openWeekChart(floatingChartTrigger||chartTrigger);return;}
+ chartOpening=true;chartReturnTrigger=floatingChartTrigger;markWeekBookDiscovered();
+ window.clearTimeout(touchPeekTimer);touchPeekTimer=0;floatingChartTrigger.classList.remove('is-touch-peeking');
+ document.documentElement.classList.add('week-book-opening-active');
+ prepareWeekChart();sizeWeekBookOpening();
+ const triggerRect=floatingChartTrigger.getBoundingClientRect();
+ weekBookOpeningStage.style.setProperty('--week-book-from-x',(triggerRect.left+triggerRect.width/2-window.innerWidth/2)+'px');
+ weekBookOpeningStage.style.setProperty('--week-book-from-y',(triggerRect.top+triggerRect.height/2-window.innerHeight/2)+'px');
+ floatingChartTrigger.classList.add('is-launching');
+ weekBookOpeningStage.hidden=false;weekBookOpeningStage.classList.remove('is-opening');void weekBookOpeningStage.offsetWidth;weekBookOpeningStage.classList.add('is-opening');
+ const duration=matchMedia('(prefers-reduced-motion: reduce)').matches?180:WEEK_BOOK_OPENING_MS;
+ weekBookOpeningTimer=window.setTimeout(()=>{
+  weekBookOpeningTimer=0;chartOpening=false;openWeekChart(floatingChartTrigger,{fromBook:true,prepared:true});
+  weekBookOpeningStage.classList.remove('is-opening');weekBookOpeningStage.hidden=true;
+  document.documentElement.classList.remove('week-book-opening-active');floatingChartTrigger.classList.remove('is-launching');
+ },duration);
 }
 function drawAssignedWeekRing(button) {
  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
@@ -8501,7 +8675,13 @@ function drawWeeks(){
  }
  void markAssignedWeeks(year);
 }
-chartTrigger.onclick=openWeekChart;
+chartTrigger.onclick=()=>openWeekChart(chartTrigger);
+floatingChartTrigger?.addEventListener('pointerdown',event=>{
+ if(event.pointerType==='mouse')return;
+ window.clearTimeout(touchPeekTimer);floatingChartTrigger.classList.add('is-touch-peeking');
+ touchPeekTimer=window.setTimeout(()=>{floatingChartTrigger.classList.remove('is-touch-peeking');touchPeekTimer=0;},180);
+});
+floatingChartTrigger?.addEventListener('click',openFloatingWeekBook);
 chart.querySelector('[data-week-chart-close]').addEventListener('submit',event=>{event.preventDefault();closeWeekChart();});
 chart.addEventListener('cancel',event=>{event.preventDefault();closeWeekChart();});
 chart.addEventListener('click',event=>{
