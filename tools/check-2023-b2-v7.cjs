@@ -63,6 +63,60 @@ async function auditBoss(page){
   const message=JSON.stringify(result);assert(result.count>=16,message);assert(result.page4>=15,message);assert.equal(result.required,true,message);
   assert.equal(result.futureHidden,true,message);assert.equal(result.synthetic,0,message);
 }
+async function auditCumulativeStageEntry(page){
+  const snapshot=()=>page.evaluate(()=>{
+    const stageButtons=[...shell.querySelectorAll('.curation-stage-item')];
+    const noteFields=[...document.querySelector('.native-reader-host').shadowRoot.querySelectorAll('.note-sheet textarea')];
+    const stageRows=[0,1,2,3,4].map(stage=>rows.filter(row=>row.stage===stage));
+    const positions=JSON.parse(readerStore23.getItem('cur23-v11-stage-positions')||'{}');
+    return {
+      active:rows[i].stage,
+      done:stageButtons.map(button=>button.classList.contains('done')),
+      rowCounts:stageRows.map(group=>group.length),
+      completedRows:stageRows.map(group=>group.filter(row=>completed.has(key23(row))).length),
+      cueTotal:cues.length,
+      reviewTotal:reviewUnits23.length,
+      completedCues:cues.filter(cue=>completed.has('cue:'+cue[0])).length,
+      completedReviews:reviewUnits23.filter(unit=>completed.has(`review:${unit.turn}:${unit.part}`)).length,
+      podcast:podcastController23.snapshot(),
+      savedPodcast:JSON.parse(readerStore23.getItem('cur23-audioState')||'null'),
+      notes:noteFields.map(field=>field.value),
+      positions
+    };
+  });
+
+  await page.locator('[data-chapter=categorize]').click();
+  let state=await snapshot();
+  assert.equal(state.active,1);assert.equal(state.completedRows[0],state.rowCounts[0]);assert.equal(state.done[0],true);
+
+  await fresh(page);
+  await page.locator('[data-chapter=podcast]').click();await waitForAudio(page);
+  state=await snapshot();
+  assert.equal(state.active,2);assert.equal(state.completedRows[1],state.rowCounts[1]);assert.equal(state.done[1],true);
+  assert.equal(state.podcast.completedThrough,-1,'Direct Stage 3 entry must remain fresh at Cue 1');
+  assert.equal(state.completedCues,0);assert.equal(state.completedReviews,0);assert(state.notes.every(value=>value===''));
+
+  await fresh(page);
+  await page.locator('[data-chapter=data]').click();
+  state=await snapshot();
+  assert.equal(state.active,3);assert.deepEqual(state.completedRows.slice(0,3),state.rowCounts.slice(0,3));
+  assert.deepEqual(state.done.slice(0,3),[true,true,true]);assert.equal(state.podcast.completedThrough,state.cueTotal-1);
+  assert.equal(state.completedCues,state.cueTotal);assert.equal(state.completedReviews,state.reviewTotal);
+  assert(state.notes.every(value=>value.trim().length>0),state.notes);
+
+  await fresh(page);
+  await page.locator('[data-chapter=writing]').click();
+  state=await snapshot();
+  assert.equal(state.active,4);assert.deepEqual(state.completedRows.slice(0,4),state.rowCounts.slice(0,4));
+  assert.deepEqual(state.done.slice(0,4),[true,true,true,true]);
+
+  await page.reload();await page.locator('#curation-step-jump').waitFor();
+  state=await snapshot();
+  assert.equal(state.active,4);assert.deepEqual(state.completedRows.slice(0,4),state.rowCounts.slice(0,4));
+  assert.deepEqual(state.done.slice(0,4),[true,true,true,true]);assert.equal(state.savedPodcast.completedThrough,state.cueTotal-1);
+  assert.equal(state.completedCues,state.cueTotal);assert.equal(state.completedReviews,state.reviewTotal);
+  assert(state.notes.every(value=>value.trim().length>0),state.notes);
+}
 async function auditInitialPodcast(page){
   await waitForAudio(page);
   const state=await page.evaluate(()=>{
@@ -298,7 +352,7 @@ async function chromiumRun(){
   const browser=await chromium.launch();
   try{
     const page=await browser.newPage({reducedMotion:'no-preference'}),errors=[];page.on('pageerror',error=>errors.push(error.message));
-    await auditEntryLaunch(page);await fresh(page);await auditBoss(page);await enterPodcast(page);await waitForAudio(page);await auditInitialPodcast(page);await auditSentenceAlignment(page);await auditListeningJourney(page);await auditOtherContracts(page);
+    await auditEntryLaunch(page);await fresh(page);await auditCumulativeStageEntry(page);await fresh(page);await auditBoss(page);await enterPodcast(page);await waitForAudio(page);await auditInitialPodcast(page);await auditSentenceAlignment(page);await auditListeningJourney(page);await auditOtherContracts(page);
     assert.deepEqual(errors,[]);
   }finally{await browser.close()}
 }
