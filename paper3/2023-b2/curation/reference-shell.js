@@ -4,12 +4,12 @@ const $s=q=>shell.querySelector(q), allS=q=>[...shell.querySelectorAll(q)], chap
 const section23=document.querySelector('main>section'),nativeHost=document.createElement('div');nativeHost.className='native-reader-host';section23.prepend(nativeHost);const native=nativeHost.attachShadow({mode:'open'});native.innerHTML='<link rel="stylesheet" href="reference/native.css"><link rel="stylesheet" href="reference/curation.css"><style>:host{display:block}.paper-page{margin:0;width:100%;border:0}.translation{display:none}.translated .translation{display:block}mark{border-radius:3px}article header{position:static}.native-document{overflow:visible}</style><div class="source curation-active"></div>';
 function read23List(key){try{const value=JSON.parse(readerStore23.getItem(key)||'[]');return Array.isArray(value)?value.filter(item=>typeof item==='string'):[]}catch{return []}}
 const migrateGuideKey23=key=>{const index=entry23(key);return index>=0?key23(rows[index]):key};
-let help=false,lang=false,opened=true,firstView=true,tab='all',lastNative='',lastSync='',books=read23List('cur23-stars').map(migrateGuideKey23),completed=new Set(read23List('cur23-done').map(migrateGuideKey23));const chaptersDone=()=>readerStore23.setItem('cur23-done',JSON.stringify([...completed]));
+let help=false,lang=readerStore23.getItem('cur23-translation')==='1',opened=true,firstView=true,tab='all',lastNative='',lastSync='',books=read23List('cur23-stars').map(migrateGuideKey23),completed=new Set(read23List('cur23-done').map(migrateGuideKey23));const chaptersDone=()=>readerStore23.setItem('cur23-done',JSON.stringify([...completed]));
 const instructions=['先找寫作身分、文類、讀者、內容要求和指定來源。','按文件標題暫標任務，讀到新線索再核對。','聽到答案後暫停，逐項寫入筆記。','按資料頁連續閱讀，核對原句和任務。','先組織自己的內容與草稿，再按任務要求校對。'];
 const names23=['Boss letter · 讀任務與來源','Data File · 資料分類','會議錄音 · 邊聽邊記筆記','Data File · 逐句判讀','三篇寫作 · 逐句核對'];
 const types=['','1 Task A 直接可用','2 Task B 直接可用','3 Task C 直接可用','4 語義相關／可轉述','5 提示／指路','6 無關噪音／行政語'];
-const provenance23={manual:'原版導讀 · 逐字',evidence:'補充取證',editorial:'編輯補充'};
-function curationSearchText23(r){return [r.q,r.a,r.manualQuote,r.manualType,...(r.manualAnalysis||[]),provenance23[r.origin]||''].filter(Boolean).join(' ')}
+const provenance23={manual:'原版導讀 · 逐字',evidence:'補充取證',editorial:'編輯補充',authority:'使用者核准分析 · V1.0'};
+function curationSearchText23(r){return [r.q,r.excerpt,r.translation,r.status,r.typeLabel,r.a,r.manualQuote,r.manualType,...(r.prompts||[]).flatMap(prompt=>[prompt.label,prompt.text]),...(r.manualAnalysis||[]),provenance23[r.origin]||''].filter(Boolean).join(' ')}
 function jump23(j){E('jump23').value=j;E('jump23').dispatchEvent(new Event('change'));firstView=false;tab='all';update23(true)}
 function renderBossLetter23(root){
  const bossRows=rows.map((row,index)=>({row,index})).filter(({row})=>row.stage===0&&row.leaf===4);
@@ -89,6 +89,14 @@ function nativePage(page,r){
    node.replaceWith(fragment);
  }
  const currentMark=root.querySelector(`mark[data-step-index="${i}"]`);if(currentMark){void root.offsetWidth;currentMark.classList.add('is-revealed');}
+ if(r.kind==='visual'&&r.visualSelector){
+   const target=root.querySelector(r.visualSelector);
+   if(!target)throw Error('Visual source target not found: '+r.sourceUnitId+' '+r.visualSelector);
+   target.classList.add('curation-visual-target','target','curation-target','is-revealed');
+   target.dataset.stepIndex=String(i);target.dataset.curationType=String(r.t);
+   target.dataset.curationCurrent=r.t>=1&&r.t<=3?'ABC'[r.t-1]:r.t===4?'type-4':'neutral';
+   target.setAttribute('aria-label',(target.getAttribute('aria-label')||r.q)+' · current visual unit');
+ }
 }
 function syncBank(){const groups=$s('#curation-bank-groups'),open=new Set([...groups.children].filter(x=>x.open).map(x=>x.dataset.t));groups.replaceChildren();for(let t=1;t<=3;t++){let d=document.createElement('details');d.className='curation-bank-'+['A','B','C'][t-1];d.dataset.t=t;d.open=open.has(String(t))||(rows[i].pattern&&rows[i].t===t);let buttons=[...E('bank').children[t-1].querySelectorAll('button')].filter(b=>{let f=facts.find(f=>f[0]===t&&f[2]===b.textContent);if(!f)return false;if(rows[i].stage===4)return true;if(b.classList.contains('spent'))return true;if(f[1]===19)return completed.has('heard:'+f[2]);return rows.some(x=>x.stage===3&&x.t===f[0]&&x.p===f[1]&&x.q.includes(f[2])&&completed.has(key23(x))) });let summary=document.createElement('summary');summary.innerHTML='<span>Task '+['A','B','C'][t-1]+'</span><strong data-count>'+buttons.length+' 句</strong>';d.append(summary);let ol=document.createElement('ol');for(let b of buttons){let li=document.createElement('li'),btn=document.createElement('button'),small=document.createElement('small');btn.textContent=b.textContent;small.textContent=b.nextElementSibling?.textContent||'';btn.onclick=()=>b.click();if(b.classList.contains('spent'))btn.style.textDecoration='line-through 3px #cb2530';li.append(btn,small);ol.append(li)}d.append(ol);groups.append(d)}}
 function update23(force=false){let r=rows[i],ss=rows.filter(x=>x.stage===r.stage),num=r.stage===2?cueIndex+1:ss.indexOf(r)+1,total=r.stage===2?cues.length:ss.length;let key=[i,num,done,visitIndex,E('next').disabled,help,lang,opened,tab,firstView,diag.open,completed.size].join(':');if(!force&&lastSync===key)return;lastSync=key;document.body.classList.toggle('cur23-open',opened);document.body.classList.toggle('curation-active',opened);$s('.ref-root').classList.toggle('curation-podcast-active',r.stage===2&&opened);$s('.ref-root').classList.toggle('curation-active',opened);for(let s of ['.curation-dock','.curation-bank','.curation-stage'])$s(s).hidden=!opened;$s('#curation-toggle').textContent=opened?'✦ 離開 Curation':'✦ 進入 Curation';$s('#show-translation').checked=lang;allS('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.filter===tab));allS('.curation-stage-item').forEach((b,j)=>{const stageRows=rows.filter(x=>x.stage===j),finished=stageRows.every(x=>completed.has(key23(x)));b.classList.toggle('active',j===r.stage);b.setAttribute('aria-current',j===r.stage?'step':'false');b.classList.toggle('done',finished);b.querySelector('.curation-stage-dot').textContent=finished?'✓':j+1;b.querySelector('small').textContent=j===r.stage?num+'/'+total:finished?'完成':''});$s('.curation-stage-fill').style.width=r.stage*20+'%';
@@ -107,16 +115,24 @@ if(r.stage===0&&!E('refs').querySelector('[data-destination]')){
 }
 $s('#curation-quote').hidden=false;
 if(r.stage===3){
-  $s('#curation-quote').textContent=r.q;
+  $s('#curation-quote').textContent=r.kind==='visual'?'視覺單位 · '+r.q:(r.excerpt||r.q);
   ex.replaceChildren();
   const badge=document.createElement('p');badge.className='curation-provenance curation-provenance-'+r.origin;badge.textContent=provenance23[r.origin]||'補充取證';ex.append(badge);
-  const runtimeType='類型：'+types[r.t];
+  const runtimeType='類型：'+(r.typeLabel||types[r.t]);
   const banner=document.createElement('p');banner.className='curation-type curation-type-'+r.t;banner.textContent=runtimeType;ex.append(banner);
   if(r.manualType&&r.manualType!==runtimeType){const authored=document.createElement('p');authored.className='curation-manual-type-note';authored.textContent='原版跨句標籤（僅供來源核對，不是本句分類）：'+r.manualType;ex.append(authored)}
   if(r.origin==='manual'){
     const heading=document.createElement('p');heading.className='curation-analysis-heading';heading.textContent='分析（原文）';
     const list=document.createElement('ul');list.className='curation-verbatim-analysis';for(const line of r.manualAnalysis){const item=document.createElement('li');item.textContent=line;list.append(item)}
     ex.append(heading,list);$s('#curation-source').textContent='Data File 第 '+r.p+' 頁 · 原版導讀逐字收錄 · PDF 第 '+r.manualPdfLabel+' 頁';
+  }else if(r.origin==='authority'){
+    const status=document.createElement('p');status.className='curation-answer-status';status.textContent='作答決定：'+r.status;
+    const translation=document.createElement('p');translation.className='curation-translation';translation.lang='zh-Hant';translation.textContent=(r.kind==='visual'?'中文說明：':'中文翻譯：')+r.translation;
+    const analysis=document.createElement('dl');analysis.className='curation-authority-analysis';
+    for(const prompt of r.prompts){const term=document.createElement('dt'),answer=document.createElement('dd');term.textContent=prompt.label;answer.textContent=prompt.text;analysis.append(term,answer)}
+    ex.append(status,translation,analysis);
+    const note=document.createElement('p');note.className='curation-analysis-heading';note.textContent=(r.kind==='visual'?'視覺判讀 · ':'逐句判讀 · ')+r.sourceUnitId;ex.prepend(note);
+    $s('#curation-source').textContent='Data File 第 '+r.p+' 頁 · 使用者核准分析 · '+r.sourceUnitId;
   }else{
     const paragraph=document.createElement('p');paragraph.textContent=r.a;ex.append(paragraph);
     if(r.sourceUnitId){const note=document.createElement('p');note.className='curation-analysis-heading';note.textContent='逐句判讀 · '+r.sourceUnitId+(r.speaker?' · '+r.speaker:'');ex.prepend(note);
@@ -134,7 +150,7 @@ function pick(book){let picker=$s('.curation-picker'),box=$s('.choices'),search=
 $s('.curation-picker-head button').onclick=()=>$s('.curation-picker').close();$s('#curation-step-jump').onclick=()=>pick(false);$s('#curation-bookmark-jump').onclick=()=>pick(true);$s('#curation-bookmark').onclick=()=>{let k=key23(rows[i]);books=books.includes(k)?books.filter(v=>v!==k):[...books,k];readerStore23.setItem('cur23-stars',JSON.stringify(books));update23(true)};
 for(let id of ['prev','next'])$s('#curation-'+id).onclick=()=>{if(id==='next'){completed.add(key23(rows[i]));if(active&&done)for(let f of facts)if(f[1]===19&&transcript[cues[cueIndex][0]].text.includes(f[2]))completed.add('heard:'+f[2]);chaptersDone()}E(id).click();firstView=false;help=false;update23(true)};
 $s('#curation-help').onclick=()=>{help=!help;update23(true)};$s('#curation-spotlight').onchange=()=>E('spot23').click();$s('#curation-dialogue').onchange=e=>{$s('.curation-dock').classList.toggle('dialogue',e.target.checked);$s('.curation-character').hidden=!e.target.checked};for(let id of ['curation-toggle','curation-close'])$s('#'+id).onclick=()=>{opened=!opened;update23(true)};
-allS('.curation-stage-item').forEach((b,j)=>b.onclick=()=>jump23(rows.findIndex(r=>r.stage===j)));allS('[data-filter]').forEach(b=>b.onclick=()=>{let filter=b.dataset.filter;jump23(rows.findIndex(r=>r.stage===({all:0,data:3,transcript:2,practice:4}[filter])));tab=filter;update23(true)});$s('#show-translation').onchange=e=>{lang=e.target.checked;if(active&&typeof window.setPodcastTranslationV7==='function')window.setPodcastTranslationV7(lang);else if(active&&language.getAttribute('aria-pressed')!==String(lang))language.click();update23(true)};$s('#print-reader').onclick=()=>print();let mob=$s('#page-jump');mob.replaceChildren(new Option('跳至頁面',''));for(let j=1;j<=10;j++)mob.add(new Option(j+' · '+leaves[j].split('\n')[0],j));mob.onchange=()=>{let j=rows.findIndex(r=>r.leaf===+mob.value);if(j>=0)jump23(j);else nativePage(+mob.value,rows[i])};
+allS('.curation-stage-item').forEach((b,j)=>b.onclick=()=>jump23(rows.findIndex(r=>r.stage===j)));allS('[data-filter]').forEach(b=>b.onclick=()=>{let filter=b.dataset.filter;jump23(rows.findIndex(r=>r.stage===({all:0,data:3,transcript:2,practice:4}[filter])));tab=filter;update23(true)});$s('#show-translation').onchange=e=>{lang=e.target.checked;readerStore23.setItem('cur23-translation',lang?'1':'0');if(active&&typeof window.setPodcastTranslationV7==='function')window.setPodcastTranslationV7(lang);else if(active&&language.getAttribute('aria-pressed')!==String(lang))language.click();update23(true)};$s('#print-reader').onclick=()=>print();let mob=$s('#page-jump');mob.replaceChildren(new Option('跳至頁面',''));for(let j=1;j<=10;j++)mob.add(new Option(j+' · '+leaves[j].split('\n')[0],j));mob.onchange=()=>{let j=rows.findIndex(r=>r.leaf===+mob.value);if(j>=0)jump23(j);else nativePage(+mob.value,rows[i])};
 for(let j=1;j<=5;j++)$s('#curation-slot').add(new Option('位置 '+j,j));$s('#curation-slot').onchange=e=>slot.value=e.target.value;$s('#curation-save-now').onclick=()=>{sb[0].click();$s('#curation-save-status').textContent='已儲存'};$s('#curation-export').onclick=()=>sb[2].click();$s('#curation-import').onchange=async e=>{restore(JSON.parse(await e.target.files[0].text()));update23(true)};let load=document.createElement('button');load.textContent='載入';load.onclick=()=>{sb[1].click();update23(true)};$s('#curation-save-now').after(load);update23(true);let lastAudioState='';
 setInterval(()=>{
   if(!opened || !active)return;
