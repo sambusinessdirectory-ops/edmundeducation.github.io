@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-b2-stage3-multiline-notes-v1",
-  "scope": "2019 DSE Paper 3 B2 Stage 3 multiline generated-note release: every semicolon-separated content point starts on its own line in the authentic note field, green evidence display and note mirror; existing one-line generated blocks migrate without changing learner-authored text; bidirectional seek projection and all 107 Traditional Chinese transcript comparisons remain verified",
+  "release": "paper3-2023-b2-stage4-continuous-pages-v1",
+  "scope": "2023 DSE Paper 3 B2 Stage 4 continuous source release: all six governed Data File pages 5-10 remain visible in one vertically scrolling source surface; Next, Previous and source detours move the active target into view without swapping out other pages; reduced-motion keeps immediate positioning; all 428 units and the locked Stage 5 boundary remain verified",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1493,7 +1493,7 @@
     "node tools/e2e-2016-b2-super-curation-part5.mjs"
   ],
   "result": "verified",
-  "revision": "paper3-2021-b2-production-2019-stage3-multiline-v1",
+  "revision": "paper3-2023-b2-stage4-continuous-pages-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -5198,7 +5198,7 @@
       "id": "P3-2023-STAGE4-INDEX",
       "path": "paper3/2023-b2/curation/index.html",
       "status": "verified",
-      "sha256": "027eb708acfdf1adac83956b844c21ee2df7de19439b1027f83ba33024cade13",
+      "sha256": "f168b001d5faccb192520dff5c03c25a06a89d1d7314e192e4b794530f4d9e78",
       "requirementIds": [
         "V7-GOV-01",
         "V7-NAV-01",
@@ -5213,7 +5213,7 @@
         "The 2025 reference keeps the stage rail, source surface, exact analysis card and cumulative state inside one production reader."
       ],
       "verification": [
-        "The deterministic builder embeds all 428 authority units, 14 visual selectors, the restored page-10 source surface and the explicit Stage 5 gate; static validation and the 428-forward/428-reverse Safari gate pass."
+        "The deterministic builder embeds all 428 authority units, the continuous pages 5-10 source surface, 14 visual selectors, the restored page-10 furniture and the explicit Stage 5 gate; static validation and the 428-forward/428-reverse Safari gate pass."
       ]
     },
     {
@@ -5240,11 +5240,12 @@
       "id": "P3-2023-STAGE4-SHELL",
       "path": "paper3/2023-b2/curation/reference-shell.js",
       "status": "verified",
-      "sha256": "e65f8ff7d7e59ec6dfa50a51f71f33ee422b56100e56114d522c8e9fac3faabc",
+      "sha256": "a73b370c5eba8a4f94bddf413f27d03a7348d7d72f5cb5b5d02a038aa0b63766",
       "requirementIds": [
         "V7-SRC-01",
         "V7-A11Y-01",
         "V7-NAV-01",
+        "V7-MOTION-01",
         "V8-SRC-03"
       ],
       "goldenManualCitations": [
@@ -5254,7 +5255,7 @@
         "The reference analysis card keeps the active source phrase, task/type label and teaching explanation adjacent to the source."
       ],
       "verification": [
-        "Safari verifies authority provenance/search fields, explicit type and answer-status labels, exactly four prompts, descriptive ID, visual-target support, and restored translation preference at all tested positions."
+        "Safari verifies that pages 5-10 remain simultaneously present and visible at first, middle and final positions; the active source page and exact text/visual target agree at all 428 positions while authority provenance, type, status and four prompts remain intact."
       ]
     },
     {
@@ -5301,7 +5302,7 @@
       "id": "P3-2023-STAGE4-CONTROLLER",
       "path": "paper3/2023-b2/curation/reference/interactions.js",
       "status": "verified",
-      "sha256": "d6bf2fb06079776e9778b9b2be86759fc4eec6396bb9a2c2c1c15179fb7510d1",
+      "sha256": "d66fed042879944837755e1c1ff0aa8bbb92488163be43b73361a67467f2a5fe",
       "requirementIds": [
         "V7-NAV-01",
         "V7-PROG-01",
@@ -5316,7 +5317,7 @@
         "The established stage rail separates saved completion from the active unit and preserves prerequisite work on direct entry."
       ],
       "verification": [
-        "Safari verifies prerequisite projection, real keyboard Next/Previous, first/middle/final reloads, final completion persistence, reload-safe disabled Next, and disabled Stage 5 rail/filter."
+        "Safari verifies prerequisite projection, six-page decoration on every Stage 4 render, real keyboard Next/Previous, first/middle/final reloads, final completion persistence, reload-safe disabled Next, and disabled Stage 5 rail/filter."
       ]
     },
     {
@@ -5362,7 +5363,7 @@
       "id": "P3-2023-STAGE4-SOURCE-FOCUS",
       "path": "paper3/2023-b2/curation/reference/source-focus.js",
       "status": "verified",
-      "sha256": "80387959cf55f33796f96ed4a3e70583c05462d21e764eff3b21676f733ae61d",
+      "sha256": "e226bf05c4d5dc9fa6d4357f137dca362f89bfaf85f809492147acd3fbabdc84",
       "requirementIds": [
         "V7-NAV-01",
         "V7-MOTION-01",
@@ -5375,7 +5376,7 @@
         "The reference source focus moves the active page/phrase into view and preserves explicit visit/return phases."
       ],
       "verification": [
-        "Safari asserts the page-6 to page-8 visit and page-8 to page-6 return after each motion settles; static inspection verifies the immediate reduced-motion alternative."
+        "Safari records a visible page-5 to page-6 boundary scroll, then asserts the page-6 to page-8 visit and page-8 to page-6 return while all six pages remain visible; static inspection verifies the immediate reduced-motion alternative."
       ]
     },
     {
