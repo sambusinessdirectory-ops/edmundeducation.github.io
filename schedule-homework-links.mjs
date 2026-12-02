@@ -31,6 +31,15 @@ export const HOMEWORK_RESOURCE_TYPES = Object.freeze([
   }),
   Object.freeze({ type: "ielts-question-types", trigger: "IELTS Question Types", label: "IELTS Question Types", color: "#5b6364" }),
   Object.freeze({ type: "flashcards", trigger: "Flash Cards", label: "Flash Cards", color: "#3f73d8" }),
+  Object.freeze({
+    type: "spelling",
+    trigger: "Spelling",
+    aliases: Object.freeze(["Spelling System", "拼寫"]),
+    label: "Spelling",
+    pickerTitle: "選擇 Spelling 模組及卡片模式",
+    pickerNoun: "拼寫模組",
+    color: "#244a7a"
+  }),
   Object.freeze({ type: "fill-blanks", trigger: "Fill in the blanks", label: "Fill in the blanks", color: "#e49a31" }),
   Object.freeze({
     type: "model-essay-memorization",
@@ -153,6 +162,7 @@ const ALLOWED_PAGES_BY_TYPE = Object.freeze({
   "dse-practical-writing": Object.freeze(["/dse-practical-writing.html"]),
   "ielts-question-types": Object.freeze(["/ielts-writing-question-preview.html"]),
   flashcards: Object.freeze(["/flashcards.html"]),
+  spelling: Object.freeze(["/spelling-system.html"]),
   "fill-blanks": Object.freeze(["/writing-practice.html"]),
   "model-essay-memorization": Object.freeze(["/essay-memorization.html"]),
   "writing-submission": Object.freeze(["/writing-submission.html"]),
@@ -282,7 +292,7 @@ const EXPECTED_PARAMETERS_BY_PAGE = Object.freeze({
   "/part-of-speech-system.html": Object.freeze([]),
   "/error-identifier-system.html": Object.freeze([]),
   "/learning-roadmap.html": Object.freeze([]),
-  "/spelling-system.html": Object.freeze([]),
+  "/spelling-system.html": Object.freeze(["deck", "mode"]),
   "/reading-logic-system.html": Object.freeze([]),
   "/translation-skills-system.html": Object.freeze([]),
   "/business-school-system.html": Object.freeze([]),
@@ -307,6 +317,29 @@ function decodeBase64Url(value) {
   return new TextDecoder("utf-8", { fatal: true }).decode(Uint8Array.from(binary, (character) => character.charCodeAt(0)));
 }
 
+function spellingHomeworkIdentity(parsed) {
+  if (parsed.pathname !== "/spelling-system.html") return null;
+  const deck = parsed.searchParams.get("deck") || "";
+  const mode = parsed.searchParams.get("mode") || "";
+  if (!/^[a-z0-9][a-z0-9-]{0,79}$/i.test(deck) || !["standard", "ordered", "random", "range"].includes(mode)) return null;
+  const expected = mode === "random"
+    ? ["deck", "mode", "count"]
+    : mode === "range"
+      ? ["deck", "mode", "start", "count"]
+      : ["deck", "mode"];
+  const actual = [...parsed.searchParams.keys()];
+  if (new Set(actual).size !== actual.length || actual.length !== expected.length || actual.some((key) => !expected.includes(key))) return null;
+  const positive = (key) => /^[1-9]\d{0,3}$/.test(parsed.searchParams.get(key) || "") ? Number(parsed.searchParams.get(key)) : 0;
+  const count = ["random", "range"].includes(mode) ? positive("count") : 0;
+  const start = mode === "range" ? positive("start") : 0;
+  if ((mode === "random" && !count) || (mode === "range" && (!start || !count))) return null;
+  const suffix = mode === "random" ? `${mode}:${count}` : mode === "range" ? `${mode}:${start}:${count}` : mode;
+  const canonical = new URLSearchParams({ deck, mode });
+  if (mode === "range") canonical.set("start", String(start));
+  if (["random", "range"].includes(mode)) canonical.set("count", String(count));
+  return Object.freeze({ id: `spelling:${deck}:${suffix}`, href: `spelling-system.html?${canonical.toString()}` });
+}
+
 export function normalizeHomeworkResource(value) {
   if (!value || typeof value !== "object" || Array.isArray(value)) return null;
   const type = String(value.type || "");
@@ -328,6 +361,7 @@ export function normalizeHomeworkResource(value) {
   if (!url) return null;
   const parsed = new URL(url, "https://edmundeducation.com/");
   if (!ALLOWED_PAGES_BY_TYPE[type]?.includes(parsed.pathname)) return null;
+  if (type === "spelling" && id !== spellingHomeworkIdentity(parsed)?.id) return null;
   if (type === "advanced-native" && id !== `advanced-native:${parsed.searchParams.get("module")}`) return null;
   if (type === "ielts-question-types" && id !== `ielts-question-types:${parsed.hash.slice(1)}`) return null;
   if (type === "dse-practical-writing") {
@@ -392,6 +426,10 @@ export function normalizeHomeworkHref(value) {
     return `ielts-writing-question-preview.html${parsed.hash}`;
   }
   if (parsed.hash) return null;
+  if (parsed.pathname === "/spelling-system.html") {
+    if (!parsed.search) return "spelling-system.html";
+    return spellingHomeworkIdentity(parsed)?.href || null;
+  }
   if (/^\/reading-logic-module-[1-6]\.html$/.test(parsed.pathname)) return parsed.search ? null : parsed.pathname.slice(1);
   if (!Object.hasOwn(EXPECTED_PARAMETERS_BY_PAGE, parsed.pathname)) return null;
   if (["/grammar-system.html", "/error-identifier-system.html", "/junior-exam-prep.html"].includes(parsed.pathname)) {
