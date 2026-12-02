@@ -1,0 +1,15 @@
+docs/paper3/PAPER3_COMPLIANCE_REPORT.md
+paper3/2020-b2/index.html
+paper3/2020-b2/super-curation.js
+paper3/2020-b2/super-curation.css
+paper3/2020-b2/super-curation-stage4-data.js
+paper3/2020-b2/super-curation-stage4.js
+paper3/2020-b2/stage5-content-ledger.json
+paper3/2020-b2/stage5-task-briefs.json
+paper3/2020-b2/super-curation-stage5-data.js
+paper3/2020-b2/super-curation-stage5.js
+tools/paper3/2020-b2-stage4-route-oracle.json
+tools/paper3/paper3-compliance.json
+tools/paper3/test-2020-b2-stage-access.mjs
+tools/paper3/test-2020-b2-stage4.mjs
+tools/paper3/test-2020-b2-stage5.mjs

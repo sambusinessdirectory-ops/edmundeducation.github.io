@@ -1,0 +1,45 @@
+{
+  "authority": "Paper_3_Super_Curation_Golden_Manual_2012_B2_v1.2 plus 2025 B2 reference behaviour, adapted to the 2020 B2 fact-line ledger",
+  "version": "2020-b2-stage4-route-v2-236",
+  "totalSteps": 236,
+  "sourceRecordCount": 214,
+  "podcastReviewCount": 7,
+  "routeCount": 7,
+  "returnCount": 7,
+  "auditCount": 1,
+  "groups": [
+    {"key":"minutes","from":1,"to":35,"count":35},
+    {"key":"tarkov-slide","from":36,"to":49,"count":14},
+    {"key":"feedback","from":50,"to":98,"count":49},
+    {"key":"podcast-task-a","from":99,"to":102,"count":4},
+    {"key":"medical-form","from":103,"to":127,"count":25},
+    {"key":"mat-assessment","from":128,"to":148,"count":21},
+    {"key":"locae-letter","from":149,"to":179,"count":31},
+    {"key":"capsule-assessment","from":180,"to":208,"count":29},
+    {"key":"website","from":209,"to":232,"count":24},
+    {"key":"podcast-task-c","from":233,"to":235,"count":3},
+    {"key":"audit","from":236,"to":236,"count":1}
+  ],
+  "podcastReviews": [
+    {"id":"2020-review-podcast-tarkov-extreme-seasons","cueId":"2020-cue-tarkov-extreme-seasons","task":"A"},
+    {"id":"2020-review-podcast-tarkov-summer","cueId":"2020-cue-tarkov-summer","task":"A"},
+    {"id":"2020-review-podcast-tarkov-winter","cueId":"2020-cue-tarkov-winter","task":"A"},
+    {"id":"2020-review-podcast-tarkov-spring-autumn","cueId":"2020-cue-tarkov-spring-autumn","task":"A"},
+    {"id":"2020-review-podcast-open-day-date-guest","cueId":"2020-cue-open-day-date-guest","task":"C"},
+    {"id":"2020-review-podcast-open-day-astronaut","cueId":"2020-cue-open-day-astronaut","task":"C"},
+    {"id":"2020-review-podcast-open-day-olympic-gold","cueId":"2020-cue-open-day-olympic-gold","task":"C"}
+  ],
+  "routes": [
+    {"id":"feedback-adoption-to-minutes-approval","routeStepId":"2020-route-feedback-adoption-to-minutes-approval","returnStepId":"2020-return-minutes-approval-to-feedback-adoption","fromId":"p4-feedback-i-would-agree-to-adopt-all-of-these-9b29a25","toId":"p4-minutes-ms-ochoa-agreed-with-ms-chawla-s-comments-184b558"},
+    {"id":"feedback-five-to-slide-ten","routeStepId":"2020-route-feedback-five-to-slide-ten","returnStepId":"2020-return-slide-ten-to-feedback-five","fromId":"p4-feedback-i-d-say-to-5-78b92cc","toId":"p4-tarkov-slide-10-people-per-group-f7ab875"},
+    {"id":"mat-failure-to-medical-account","routeStepId":"2020-route-mat-failure-to-medical-account","returnStepId":"2020-return-medical-account-to-mat-failure","fromId":"p4-mat-assessment-fault-problem-motor-failure-99f8658","toId":"p4-medical-form-being-stuck-in-that-machine-the-m-a-t-18d3a01"},
+    {"id":"mat-seal-to-minutes-silicon","routeStepId":"2020-route-mat-seal-to-minutes-silicon","returnStepId":"2020-return-minutes-silicon-to-mat-seal","fromId":"p4-mat-assessment-recommendations-seal-micro-cracks-on-roof-6a2e50b","toId":"p4-minutes-confirmed-that-a-silicon-sealant-would-be-used-0266b2c"},
+    {"id":"locae-dates-to-minutes-coincides","routeStepId":"2020-route-locae-dates-to-minutes-coincides","returnStepId":"2020-return-minutes-coincides-to-locae-dates","fromId":"p4-locae-letter-borrow-the-capsule-from-23rd-to-27th-of-april-03f6e36","toId":"p4-minutes-it-coincides-with-one-of-the-days-they-requested-33d960c"},
+    {"id":"capsule-decline-to-minutes-agreement","routeStepId":"2020-route-capsule-decline-to-minutes-agreement","returnStepId":"2020-return-minutes-agreement-to-capsule-decline","fromId":"p4-capsule-assessment-based-on-the-above-management-should-decline-locae-s-request-1a6f08d","toId":"p4-minutes-ms-ochoa-agreed-with-the-conclusions-in-mr-wong-s-d081273"},
+    {"id":"website-vip-to-minutes-alternative","routeStepId":"2020-route-website-vip-to-minutes-alternative","returnStepId":"2020-return-minutes-alternative-to-website-vip","fromId":"p4-website-our-vip-guests-will-have-lunch-with-the-mystery-special-490015c","toId":"p4-minutes-they-could-join-the-open-day-and-meet-the-special-115a7be"}
+  ],
+  "auditStepId": "2020-stage4-evidence-audit-complete",
+  "completedBank": {"A":18,"B":25,"C":25,"total":68},
+  "access": {"stagesUnlocked":true,"stepsUnlocked":true,"missingPodcastCueBlocksNavigation":false,"missingPodcastCueBlocksCompletion":true},
+  "contentMutationPolicy": "The 214 source record objects and their semantic fields must remain unchanged; sequence steps clone them and add only routing metadata."
+}
