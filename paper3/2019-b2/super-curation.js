@@ -824,10 +824,28 @@
     ];
     return `<section class="gm-sentence-analysis" aria-label="句式教學分析">${rows.map(([zh,en,text])=>`<article class="gm-analysis-row"><h4>${escape(zh)}${en?` <small>${escape(en)}</small>`:''}</h4><p>${escape(text)}</p></article>`).join('')}</section>`;
   }
+  function practiceUnitHtml(unit,currentUnit,tag){
+    if(!unit)return '';
+    const current=unit.id===currentUnit?.id;
+    return `<${tag} class="gm-practice-unit gm-practice-${unit.modelKind} is-revealed ${current?'is-current':''}" data-writing-unit="${unit.id}">${markedModelHtml(unit.text,unit.guide,unit.task)}</${tag}>`;
+  }
+  function practiceModelHtml(task,currentUnit){
+    const model=modelData.tasks[task],units=writingTeachingUnits[task],title=units.find(unit=>unit.modelKind==='title');
+    const sections=model.sections.map(section=>{
+      const heading=units.find(unit=>unit.modelKind==='heading'&&unit.section===section.heading);
+      const sentences=units.filter(unit=>unit.modelKind==='sentence'&&unit.section===section.heading);
+      const authoredCounts=Array.isArray(section.paragraphSentenceCounts)?section.paragraphSentenceCounts:[];
+      const counts=authoredCounts.length&&authoredCounts.every(count=>Number.isInteger(count)&&count>0)&&authoredCounts.reduce((sum,count)=>sum+count,0)===sentences.length?authoredCounts:[sentences.length];
+      let offset=0;
+      const paragraphs=counts.map(count=>{const paragraph=sentences.slice(offset,offset+count);offset+=count;return `<p class="gm-practice-paragraph" data-sentence-count="${paragraph.length}">${paragraph.map(unit=>practiceUnitHtml(unit,currentUnit,'span')).join(' ')}</p>`;}).join('');
+      return `${practiceUnitHtml(heading,currentUnit,'h3')}${paragraphs}`;
+    }).join('');
+    return `${practiceUnitHtml(title,currentUnit,'h2')}${sections}`;
+  }
   function renderWritingPractice(step){
     const task=step.task,info=tasks[task],model=modelData.tasks[task],currentUnit=currentTeachingUnit(step);
     const taskTabs=`<nav class="gm-practice-tabs" role="tablist" aria-label="Writing task practice">${[8,9,10].map(number=>`<button type="button" role="tab" data-writing-task="${number}" aria-selected="${number===task}">Task ${number}</button>`).join('')}</nav>`;
-    const modelUnits=writingTeachingUnits[task].map(unit=>{const current=unit.id===currentUnit?.id,tag=unit.modelKind==='title'?'h2':unit.modelKind==='heading'?'h3':'p';return `<${tag} class="gm-practice-unit gm-practice-${unit.modelKind} is-revealed ${current?'is-current':''}" data-writing-unit="${unit.id}">${markedModelHtml(unit.text,unit.guide,task)}</${tag}>`;}).join('');
+    const modelUnits=practiceModelHtml(task,currentUnit);
     writingPractice.innerHTML=`${taskTabs}<article class="gm-practice-paper task${task}"><header><span>PP Writing Practice · Task ${task}</span><strong>${escape(info.genre)} · target ${escape(info.words)}</strong></header><section class="gm-practice-contract"><p class="gm-kicker">Authentic 2019 task</p><h2>${escape(info.name)}</h2><p>${escape(info.purpose)}</p><small>${escape(info.audience)} · ${escape(info.sources)}</small></section><section class="gm-benchmark" aria-labelledby="gm-model-essay-${task}"><h2 class="gm-model-essay-label" id="gm-model-essay-${task}">Model essay</h2><article class="gm-benchmark-copy" lang="en">${modelUnits}</article><aside class="gm-prohibited"><strong>Do not claim:</strong><ul>${model.prohibited.map(item=>`<li>${escape(item)}</li>`).join('')}</ul></aside></section><details class="gm-draft-workspace"><summary>自己的寫作準備</summary><label><strong>Plan／selection table</strong><textarea data-writing-plan="${task}" rows="6" placeholder="列出內容點、來源和段落功能…">${escape(state.plans[task])}</textarea></label><label><strong>Your independent draft</strong><textarea data-writing-draft="${task}" rows="14" spellcheck="true" placeholder="先寫自己的完整版本…">${escape(state.drafts[task])}</textarea></label><div class="gm-practice-actions"><span data-writing-count>${wordCount(state.drafts[task])} words · target ${escape(info.words)}</span><button type="button" data-copy-qab="${task}">複製到 QAB</button><button type="button" data-native-page="${info.page}">看原題</button></div></details></article>`;
     const plan=$(`[data-writing-plan="${task}"]`,writingPractice),draft=$(`[data-writing-draft="${task}"]`,writingPractice);plan?.addEventListener('input',()=>{state.plans[task]=plan.value;save();});draft?.addEventListener('input',()=>{state.drafts[task]=draft.value;const count=$('[data-writing-count]',writingPractice);if(count)count.textContent=`${wordCount(draft.value)} words · target ${info.words}`;save();});
   }
