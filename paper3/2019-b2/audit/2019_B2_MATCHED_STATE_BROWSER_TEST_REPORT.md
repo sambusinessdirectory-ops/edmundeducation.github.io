@@ -18,7 +18,7 @@
 - Categorisation: canonical answer hidden until learner interaction; persistent accessible task/route stamps; exact rejected span and truthful empty-filter state.
 - Route and evidence: coherent M12 path, immediate source visit, exact return with one M13 ghost, one-clone M14 transfer, duplicate/Type-6 guard and 700 ms missing-event fallback.
 - Listening: six authentic page-3 textareas, no synthetic worksheet, no premature cue completion, two-character/28 ms typing, user interruption, replay guard, rewind reconstruction and all 107 reduced-motion cue transactions.
-- Writing: 12 draft-first states, 47 title/heading/sentence teaching units, 111 source visits, 111 explicit returns, stable source IDs, red evidence-bank consumption, navy exact-span use, podcast-note mirror and exact return to draft.
+- Writing: 12 optional preparation states, three complete models with 47 visible title/heading/sentence teaching units, a 281-option direct selector, 111 source visits, 111 explicit returns, stable source IDs, red evidence-bank consumption, navy exact-span use and exact return to the full model.
 - Persistence: slot isolation, validated export/import, conservative v1–v7 migration, per-task writing position/rewind, reload restore and versioned v8 state.
 - Accessibility/layout: keyboard unit navigation, accessible stamp labels, live states, 1440/1100/768/390 widths, 200% visual scale, print, reduced motion, Firefox geometry and lifecycle.
 - Negative/error state: no console warnings or page errors in the tested Chromium, mobile and Firefox runs.

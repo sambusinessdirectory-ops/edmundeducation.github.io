@@ -6,8 +6,10 @@ Stage 5 now follows the complete 2025 writing interaction grammar while retainin
 
 ## Reference-derived behaviour
 
-- Learners plan and draft before benchmark inspection.
-- The benchmark reveals one title, heading or sentence teaching unit at a time.
+- The complete Model essay is visible immediately for the selected task; no reveal gate or prior click-through is required.
+- A 281-option Stage 5 selector supports direct jumps, including step 77, without marking skipped work complete.
+- The current title, heading or sentence remains outlined inside the otherwise complete essay.
+- Sentence analysis follows the five requested manual fields: 原註解、形式與語意、教學設計、語境與效果、句子公式. The manual's sixth Accuracy & limits field is intentionally omitted.
 - Task-colour marks identify content; pale-purple marks identify reusable structure.
 - Every factual source reference opens its exact original evidence, receives navy consumption ink and returns explicitly to the same writing unit.
 - The right evidence bank retains red used-state marks, current-source state and stable-ID reopening.
@@ -28,11 +30,11 @@ The 2025 paired screenshot references contain 183 states. The Golden Manual trea
 
 ## Persistence and migration
 
-The release uses `2019-b2-super-curation-v8` and `edmund-paper3-2019-b2-curation-v8`. A v7 save keeps compatible Stages 1–4, bank evidence, plans and drafts. Old Stage 5 unlock/use completion is deliberately reset because its schema cannot be interpreted as the 281-state sequence.
+The release uses `2019-b2-super-curation-v9` and `edmund-paper3-2019-b2-curation-v9`. The complete model and direct step selector preserve the existing Stage 5 cursor, plans, drafts and non-falsifying completion semantics.
 
 ## Verification
 
-- Focused Stage 5: 13/13 PASS.
+- Focused Stage 5 full-model test: PASS for 16/10/21 visible units, all 281 jump options, exact step-77 restore, five-field sentence analysis and 390 px geometry.
 - Full Stage 5 completion: 281/281 states.
 - Static: 61/61 PASS.
 - Cross-stage browser conformance: 76/76 PASS in Chromium/Firefox plus 390 px mobile, 768 px tablet, 200% zoom, print and reduced motion.

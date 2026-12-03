@@ -97,13 +97,13 @@ window.EDMUND_2019_B2_MODEL_GUIDES=Object.freeze({
     9:[
       {title:'拆解 programme-text 任務',lead:'為 Visual Media Festival programme 撰寫《The Electronic Durian》簡介；必須有 theme、plot 和 stand-out scene。',hint:'場刊已印出的 director、cast、category、time 和 venue 不需重複。'},
       {title:'建立宣傳骨架',lead:'用 hook、theme、plot opening、turning point、stand-out scene 和 call to action 組織短文。',hint:'保持約 120 字，先服務觀眾理解與吸引力，再考慮細節。'},
-      {title:'先寫自己的 programme text',lead:'先獨立完成你的版本，再逐句核對 benchmark。',hint:'不要把演員拍攝時戴隱形眼鏡的困難誤寫成電影情節。'},
+      {title:'先寫自己的 programme text',lead:'先獨立完成你的版本，再對照完整 Model essay 核對。',hint:'不要把演員拍攝時戴隱形眼鏡的困難誤寫成電影情節。'},
       {title:'校對 Task 9',lead:'核對 corporation、special lenses、Sammi、real world 和 metal-noodles scene。',hint:'plot 要連貫；宣傳語可以有吸引力，但不能補作來源沒有交代的強迫方式。'}
     ],
     10:[
       {title:'拆解 introductory-speech 任務',lead:'在放映後的台上討論前，以完整講稿介紹 Current State of Cinema 的兩條討論線。',hint:'兩條線是 home／cinema viewing，以及 blockbusters／low-budget films。'},
       {title:'建立平衡論證骨架',lead:'安排 greeting、screening link、兩組正反觀點、discussion questions、invitation 和 closing。',hint:'每組都要呈現兩面，避免把論壇誇張說法當成確定事實。'},
-      {title:'先寫自己的 speech',lead:'先獨立寫出可自然朗讀的完整講稿，再開 benchmark 逐句比較。',hint:'用 spoken signposts 和 audience questions，而不是把資料寫成報告清單。'},
+      {title:'先寫自己的 speech',lead:'先獨立寫出可自然朗讀的完整講稿，再對照完整 Model essay。',hint:'用 spoken signposts 和 audience questions，而不是把資料寫成報告清單。'},
       {title:'校對 Task 10',lead:'核對 home VR、shared cinema experience、studio resources、marketing inequality 和 independent talent。',hint:'保留可能性語氣；不要斷言戲院必然消失或 low-budget films 沒有價值。'}
     ]
   },
@@ -114,7 +114,7 @@ window.EDMUND_2019_B2_MODEL_GUIDES=Object.freeze({
   },
   headings:{
     8:{Purpose:{why:'先交代 report 的目的和完整評估事件。',structure:'Purpose 是正式 report 的功能型小標題。',keywords:['Purpose'],patterns:['Purpose']},Findings:{why:'把逐項核實的場地問題集中在 findings，而不是在引言先下結論。',structure:'Findings 是由證據支持的調查結果段。',keywords:['Findings'],patterns:['Findings']},Recommendation:{why:'最後把已證實的問題轉成委員會可執行的決定。',structure:'Recommendation + should 可把證據轉為正式建議。',keywords:['Recommendation'],patterns:['Recommendation']}},
-    9:{Model:{why:'programme text 本身不需要把「Model」抄進答案；這個標籤只界定 benchmark 正文。',structure:'真正答案由 hook 直接開始，不必使用 report 式小標題。',keywords:[],patterns:['Model']}},
+    9:{Model:{why:'programme text 本身不需要把「Model」抄進答案；這個標籤只界定 Model essay 正文。',structure:'真正答案由 hook 直接開始，不必使用 report 式小標題。',keywords:[],patterns:['Model']}},
     10:{Opening:{why:'開場先建立觀眾關係、場合及兩條討論線。',structure:'Opening 由 greeting + occasion link + roadmap 組成。',keywords:['Opening'],patterns:['Opening']},'Home viewing and cinemas':{why:'第一個內容段平衡家中便利與戲院共同體驗。',structure:'X and Y 小標題提醒作者同時處理兩面。',keywords:['Home viewing','cinemas'],patterns:['and']},'Blockbusters and low-budget films':{why:'第二個內容段比較資源、競爭與創作價值。',structure:'比較型小標題把相對概念並列，避免只寫一方。',keywords:['Blockbusters','low-budget films'],patterns:['and']},Close:{why:'結尾把論點交回現場討論，並以 spoken closing 收束。',structure:'Close = questions + invitation + thanks。',keywords:['Close'],patterns:['Close']}}
   },
   sentences:{
@@ -159,6 +159,61 @@ window.EDMUND_2019_B2_MODEL_GUIDES=Object.freeze({
       {why:'第二個問題把 low-budget cinema 的生存與行業影響交給討論。',structure:'Can + subject + continue to + two coordinated verbs?。',keywords:['independent cinema','industry'],patterns:['Can','continue to','and']},
       {why:'明確邀請觀眾參與今晚的討論，完成 introductory speech 的行動。',structure:'I invite you to + verb + in + event。',keywords:['tonight’s discussion'],patterns:['I invite you to consider']},
       {why:'以最自然的 spoken closing 收束，不再加入新論點。',structure:'Thank you. 是正式演說的簡潔結語。',keywords:[],patterns:['Thank you']}
+    ]
+  },
+  transferExamples:{
+    8:[
+      'Report on the Suitability of Riverside Hall',
+      'Purpose',
+      'This report explains why Riverside Hall should not host the careers fair.',
+      'Findings',
+      'Ms Lee will attend in a wheelchair, so step-free access is essential.',
+      'However, the hall can be reached only by stairs.',
+      'At least six helpers are required to register visitors promptly.',
+      'The venue can provide no more than two, which could delay admission.',
+      'The hall also bans external equipment.',
+      'This would prevent our planned robotics demonstration—one of the fair’s main attractions.',
+      'There are further transport and safety concerns.',
+      'The venue failed an inspection last year, although the faults have since been repaired.',
+      'It is checked only once a month despite the weekly requirement.',
+      'Finally, the alarm works, but its instructions are in English only instead of both English and Chinese as required.',
+      'Recommendation',
+      'Given these access, staffing and safety problems, the committee should choose another venue.'
+    ],
+    9:[
+      'Programme Text for Moonlight Code',
+      'Begin directly with the hook; no report-style heading is needed.',
+      'What if every memory you trusted had been written by a machine?',
+      'Moonlight Code explores how technology can reshape identity, hiding danger behind a helpful interface.',
+      'Set in 2040, the story follows Maya as she starts work at a secret laboratory.',
+      'The company tricks its staff into using devices that alter what they remember.',
+      'When Maya switches off her device, she finally uncovers the truth—and the chase begins.',
+      'Do not miss the breathtaking rooftop escape.',
+      'It had the whole audience cheering and is one of the film’s most exciting highlights.',
+      'Enter Maya’s uncertain world and decide whom you can trust for yourself.'
+    ],
+    10:[
+      'Introductory Speech',
+      'Opening',
+      'Good afternoon, everyone.',
+      'Having just heard the presentation, let us consider two questions about our school: how are our study habits changing, and what support will students need?',
+      'Online learning and classroom study',
+      'First, online platforms such as Moodle give students access to lessons at home.',
+      'Recorded lessons can now offer detailed explanations from the comfort of a bedroom.',
+      'This convenience may reduce classroom attendance.',
+      'Yet classrooms provide a shared learning experience that online study cannot fully replace, so students may continue to value them.',
+      'Large companies and small businesses',
+      'The technology sector presents a similar tension.',
+      'Over the past five years, major firms have increasingly invested in artificial intelligence because successful products can generate larger profits.',
+      'These firms run global campaigns that small companies cannot match, making new customers harder for them to reach.',
+      'However, small companies remain essential.',
+      'They nurture talented developers who may create tomorrow’s leading products.',
+      'Affordable software also gives these teams greater freedom to experiment, while large firms may take fewer creative risks.',
+      'Close',
+      'Will convenience eventually keep us away from classrooms?',
+      'Can small businesses continue to survive and shape the market?',
+      'I invite you to consider these questions in today’s discussion.',
+      'Thank you.'
     ]
   }
 });

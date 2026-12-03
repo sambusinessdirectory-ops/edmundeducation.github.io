@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v8",
-  "scope": "Combined non-overlapping Paper 3 release: correct 2019 B2 source-level classification so FilmTalk Forum is B+C, the continued Plato's Cave interview is C and Government Regulations is A, with separate heading-owned stamp groups and canonical later-stage projection; preserve all six complete Stage 3 transcript notes, sparse-save healing, read-only Stage 4-5 note projection, the complete Stage 4 evidence set, transparent large-target outlines and stable annotation/scroll behavior; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 whole-source learner units with all 428 analyses and its locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
+  "release": "paper3-2019-stage5-full-model-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v9",
+  "scope": "Combined non-overlapping Paper 3 release: preserve the corrected 2019 B2 source ownership, complete Stage 3 notes and 208-unit Stage 4 projection while upgrading Stage 5 to immediate complete 16/10/21-unit Model essays, a 281-option direct selector and five-field manual-based sentence analysis with 句子公式 and no Accuracy & limits row; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 whole-source learner units with all 428 analyses and its locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1495,10 +1495,11 @@
     "node tools/test-2019-b2-stage3-seek-projection.cjs",
     "node tools/paper3/verify-2019-b2-stage4-analysis-fidelity.mjs <canonical-2019-analysis.md>",
     "node tools/test-2019-b2-stage4-complete-analysis.cjs",
+    "node tools/test-2019-b2-stage5-full-model.cjs",
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v8",
+  "revision": "paper3-2019-stage5-full-model-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v9",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1951,7 +1952,7 @@
       "id": "P3-2019-P4-INDEX",
       "path": "paper3/2019-b2/index.html",
       "status": "verified",
-      "sha256": "71334f1cb7d240e7617464eed7dc89a571e28841aa9074dfdaf5f83c164b03de",
+      "sha256": "bf33950afa8f6daaa74674964f1dd83e2428c0cbda6972c9bafd81f1381b6739",
       "requirementIds": [
         "V7-GOV-01",
         "V7-STATE-01",
@@ -1964,14 +1965,14 @@
         "The 2025 reference loader version-locks the stage controller and styles that implement the inspected interaction state."
       ],
       "verification": [
-        "The page loads the v9 controller and 20261203-source-stamp-ownership assets; local browser suites exercise those exact production URLs."
+        "The page loads the v9 controller and 20261203-stage5-full-model assets; local browser suites exercise those exact production URLs."
       ]
     },
     {
       "id": "P3-2019-P3-CONTROLLER",
       "path": "paper3/2019-b2/super-curation.js",
       "status": "verified",
-      "sha256": "67774ce61f2e5f0e58f6d12002d547b6ca992fc02b0b3dd2dd7290465a74a7db",
+      "sha256": "c54b8952afccbc4eaf7b243ca4374dbecf2891c50a7853937430266ee64fe0f6",
       "requirementIds": [
         "V7-PLAYER-01",
         "V7-MEDIA-03",
@@ -1999,14 +2000,15 @@
       "verification": [
         "node --check paper3/2019-b2/super-curation.js",
         "node tools/test-2019-b2-stage3-seek-projection.cjs — verifies all six complete generated notes, semicolon-preserving multiline generation, reached-cue sparse-save repair, legacy compressed-block migration, learner-text preservation, rewind and replay",
-        "node tools/test-2019-b2-stage4-complete-analysis.cjs — verifies exact FilmTalk B+C, continued-interview C and Government-Regulations A source-heading stamps; blank-state Stage 2→5 projection including six read-only Stage 3 notes with unchanged saved state; complete 18/19/26 Stage 5 evidence projection; 208 atomic source units; 832 exact analysis fields; Step 1→208→1; page-owned overlay bounds; scroll/alignment; mobile rendering and stable-ID migration"
+        "node tools/test-2019-b2-stage4-complete-analysis.cjs — verifies exact FilmTalk B+C, continued-interview C and Government-Regulations A source-heading stamps; blank-state Stage 2→5 projection including six read-only Stage 3 notes with unchanged saved state; complete 18/19/26 Stage 5 evidence projection; 208 atomic source units; 832 exact analysis fields; Step 1→208→1; page-owned overlay bounds; scroll/alignment; mobile rendering and stable-ID migration",
+        "node tools/test-2019-b2-stage5-full-model.cjs — verifies complete 16/10/21-unit models, 281 direct jump options, step 77 without fabricated completion, five requested analysis rows, reload and 390 px layout"
       ]
     },
     {
       "id": "P3-2019-P3-STYLES",
       "path": "paper3/2019-b2/super-curation.css",
       "status": "verified",
-      "sha256": "6ead99d0782ded09a0dd1084d3fcebdbcd6f4ac335e6068d8043cfedc957f128",
+      "sha256": "e4b12f95bf97a3a3467040803d8330c20147b03ec51d1e1ba9892d6ce96fae8f",
       "requirementIds": [
         "V7-NOTE-01",
         "V7-A11Y-01",
@@ -2020,7 +2022,28 @@
         "The 2025 presentation grammar keeps generated evidence visually separated without changing its wording or ownership and preserves cumulative native-source ink through the active Stage 4 position."
       ],
       "verification": [
-        "Chromium preserves source-heading stamp alignment and ownership on combined page 9, generated-note newlines and read-only later-stage note projection, while verifying quiet task highlights, red rejection strokes, transparent large-target edge outlines, page-anchored per-line overlays and responsive reflow."
+        "Chromium preserves source-heading stamp alignment and ownership on combined page 9, generated-note newlines and read-only later-stage note projection, while verifying quiet task highlights, red rejection strokes, transparent large-target edge outlines, page-anchored per-line overlays, the five-row sentence panel and responsive reflow."
+      ]
+    },
+    {
+      "id": "P3-2019-P5-MODELS",
+      "path": "paper3/2019-b2/model-essays.js",
+      "status": "verified",
+      "sha256": "a22d1e273f510f0a78999f5b70070d45200d5032ee2572655971204b1b629196",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-A11Y-01",
+        "V7-TEST-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Writing-stage models and sentence teaching must remain paper-specific, source-grounded and reusable rather than copying source wording blindly."
+      ],
+      "lineByLineCitations": [
+        "The writing reference keeps the complete model readable while linking the focused unit to its communicative function, form and source evidence."
+      ],
+      "verification": [
+        "Defines the authentic Task 8/9/10 model units and one fresh transfer example for every one of the 16/10/21 teaching units consumed by the five-field sentence analysis."
       ]
     },
     {
