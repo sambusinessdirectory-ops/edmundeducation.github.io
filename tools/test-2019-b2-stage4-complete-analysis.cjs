@@ -79,14 +79,17 @@ const expectedStage3Notes = {
       contractRevealed: document.querySelectorAll('.gm-contract-mark.is-revealed').length,
       noteTotal: document.querySelectorAll('.gm-category-note-target').length,
       noteRevealed: document.querySelectorAll('.gm-category-note-target.is-revealed').length,
-      pageGroups: [...document.querySelectorAll('.gm-category-page-stamps')].map(node => ({ count: node.children.length, tasks: node.dataset.tasks })),
+      pageGroups: [...document.querySelectorAll('.gm-category-page-stamps')].map(node => ({ id: node.dataset.categoryStampGroup, count: node.children.length, tasks: node.dataset.tasks, stamps: [...node.children].map(stamp => stamp.textContent) })),
       status: document.querySelector('#gm-cumulative-status')?.innerText || '',
       state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
     }));
     assert.equal(stage3Projection.contractRevealed, stage3Projection.contractTotal);
     assert.equal(stage3Projection.noteRevealed, stage3Projection.noteTotal, 'Stage 3 must project every Stage 2 note classification');
-    assert.equal(stage3Projection.pageGroups.length, 8, 'Stage 3 must retain all eight Stage 2 page-classification targets');
+    assert.equal(stage3Projection.pageGroups.length, 9, 'Stage 3 must retain the eight Stage 2 source steps and split page 9 into two source-owned stamp groups');
     assert.ok(stage3Projection.pageGroups.every(group => group.tasks !== undefined), 'Stage 3 must resolve every Stage 2 page classification, including intentionally empty routes');
+    assert.deepEqual(stage3Projection.pageGroups.find(group => group.id === 'category-page-5'), { id: 'category-page-5', count: 2, tasks: '9,10', stamps: ['B', 'C'] }, 'FilmTalk Forum must carry both B and C');
+    assert.deepEqual(stage3Projection.pageGroups.find(group => group.id === 'page9-interview'), { id: 'page9-interview', count: 1, tasks: '10', stamps: ['C'] }, 'the continued Plato’s Cave interview must carry only C');
+    assert.deepEqual(stage3Projection.pageGroups.find(group => group.id === 'page9-regulations'), { id: 'page9-regulations', count: 1, tasks: '8', stamps: ['A'] }, 'Government Regulations must own the A stamp');
     assert.match(stage3Projection.status, /Stage 1–2.*顯示投影/);
     assert.equal(stage3Projection.state.categoryIndex, 0, 'Stage 3 projection must not advance Stage 2 progress');
     assert.deepEqual(stage3Projection.state.categoryCompleted, []);
@@ -136,6 +139,7 @@ const expectedStage3Notes = {
     assert.deepEqual(stage5Projection.state.generatedNotes, {});
     assert.ok(stage5Projection.blockOverlays.length > 0, 'large source targets must use the block-overlay treatment');
     assert.ok(stage5Projection.blockOverlays.every(item => item.backgroundColor === 'rgba(0, 0, 0, 0)' && item.backgroundImage === 'none'), `large targets must never receive a page-sized colour wash: ${JSON.stringify(stage5Projection.blockOverlays)}`);
+    await page.locator('#page-5').screenshot({ path: path.join(qaDir, 'stage5-page-5-filmtalk-b-c-stamps.png') });
     await page.locator('#page-9').screenshot({ path: path.join(qaDir, 'stage5-page-9-no-green-wash.png') });
     await page.screenshot({ path: path.join(qaDir, 'stage5-full-prior-stage-projection.png'), fullPage: true });
 

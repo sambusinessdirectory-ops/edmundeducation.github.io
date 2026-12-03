@@ -105,11 +105,11 @@
     return `${before}${after}`.replace(/^\n+|\n+$/g,'');
   }
   const categoryPageDefinitions=[
-    {page:5,title:'FilmTalk Forum 完整討論',initial:'Boss letter 先指向 FilmTalk Forum，為 Task 9 尋找電影主題與觀眾反應；先標 Task 9。',revision:'前半段的主題與 metal-noodles 觀眾反應支援 Task 9；後半段的 Netflix 與共同觀影爭論則支援 Task 10。',tasks:[9,10],initialTasks:[9]},
+    {page:5,title:'FilmTalk Forum 完整討論',initial:'Boss letter 同時把 FilmTalk Forum 指向 Task 9 的電影內容和 Task 10 的電影業討論；一開始就標 Task 9 + Task 10。',revision:'前半段的主題與 metal-noodles 觀眾反應支援 Task 9；後半段的 Netflix 與共同觀影爭論支援 Task 10，所以保留 B + C。',tasks:[9,10],initialTasks:[9,10]},
     {page:6,title:'委員會會議紀錄',initial:'Boss letter 指向會議紀錄處理 Brighthouse 場地報告，先標 Task 8。',revision:'台口尺寸、輪椅上台需要、預算取向和場地疑慮都要和 site visit、政府規例及錄音核對；這頁只支援 Task 8。',tasks:[8],initialTasks:[8]},
     {page:7,title:'Brighthouse 實地考察筆記',initial:'Boss letter 指向 Alia 的 site visit notes，先標 Task 8。',revision:'把舞台、無障礙、出口、外來食物、清潔及人手逐項和場地要求、政府規例及錄音核對；裝潢和氣味不會自動成為反對理由。',tasks:[8],initialTasks:[8]},
     {page:8,title:'Isabel Luna 完整訪問（上）',initial:'Boss letter 指向 Isabel Luna 訪問，為 Task 9 尋找 theme、plot 和 stand-out scene；先標 Task 9。',revision:'保留 corporation 控制視野、Sammi 摘下 lenses 後看見真實世界和 metal-noodles 轉折；演員戴 contact lenses 的拍攝困難不是 plot。',tasks:[9],initialTasks:[9]},
-    {page:9,title:'訪問（下）與戲院規例',initial:'這頁有兩種文件：低成本電影訪問指向 Task 10；戲院規例指向 Task 8。先同時標兩項。',revision:'訪問提供低成本導演與大片公司的相互需要；規例用來核對清潔、升降機及出口。Category III 規例不適用於已列為 IIA 的電影。',tasks:[10,8],initialTasks:[8,10]},
+    {page:9,title:'訪問（下）與戲院規例',initial:'這頁有兩種文件：低成本電影訪問指向 Task 10；戲院規例指向 Task 8。兩個標記要分別放在各自的文件標題。',revision:'訪問提供低成本導演與大片公司的相互需要，只標 Task 10／C；規例用來核對清潔、升降機及出口，只標 Task 8／A。Category III 規例不適用於已列為 IIA 的電影。',tasks:[10,8],initialTasks:[8,10],stampTargets:[{id:'page9-interview',selector:'#page-9 .recreated-page.interview>h2:first-of-type',tasks:[10]},{id:'page9-regulations',selector:'#page-9 .recreated-page.interview>h2:nth-of-type(2)',tasks:[8]}]},
     {page:10,title:'Committee WhatsApp（上）',initial:'Boss letter 把 WhatsApp group 指向 Task 10，先標 Task 10。',revision:'低成本電影與 VR 的討論支援 Task 10；metal-noodles scene 的觀眾反應亦可補 Task 9，所以讀後追加 Task 9。',tasks:[10,9],initialTasks:[10]},
     {page:11,title:'Committee WhatsApp（下）',initial:'這是 WhatsApp 討論的續頁，仍先標 Task 10。',revision:'cheap technology、獨立創作自由與 blockbusters 避險的對比支援 Task 10；Nico 的 speech 提示確認用途。',tasks:[10],initialTasks:[10]},
     {page:3,title:'聆聽筆記表',initial:'先看筆記表欄目。Brighthouse Cinema 指向 Task 8；Introductory Speech 兩欄指向 Task 10；Short Video Competition 和 Prize Giving Ceremony 是這三篇作文的干擾。',revision:'錄音核對後，把場地需要寫進 Task 8，把觀影習慣和低成本電影論點寫進 Task 10。Task 9 不使用聆聽筆記。',tasks:[8,10],initialTasks:[]}
@@ -388,9 +388,10 @@
       step.target.dataset.categoryStep=step.id;
       if(step.kind==='page'){
         const page=step.target.closest('.recreated-page');if(!page)continue;
-        page.classList.add('gm-category-page');let holder=$('.gm-category-page-stamps',page);
-        if(!holder){holder=document.createElement('div');holder.className='gm-category-page-stamps';holder.setAttribute('aria-label','這頁的暫定任務標記');page.insertBefore(holder,step.target);}
-        step.stampHolder=holder;
+        page.classList.add('gm-category-page');const stampTargets=step.entry.stampTargets||[{id:step.id,target:step.target,tasks:step.entry.tasks}];step.stampGroups=[];
+        for(const spec of stampTargets){const target=spec.target||$(spec.selector);if(!target)continue;target.classList.add('gm-category-source-heading');target.dataset.categoryStampOwner=step.id;let holder=$(`[data-category-stamp-group="${spec.id}"]`,target);
+          if(!holder){holder=document.createElement('span');holder.className='gm-category-page-stamps';holder.dataset.categoryStampGroup=spec.id;holder.setAttribute('aria-label','這份來源的任務標記');target.prepend(holder);}
+          step.stampGroups.push({holder,target,tasks:spec.tasks});}
       }else{
         step.target.classList.add('gm-category-note-target');if(step.entry.kind==='task')step.target.classList.add('gm-category-note-task',`gm-category-note-task-${step.entry.task}`);else step.target.classList.add('gm-category-note-noise');
         step.target.dataset.categoryLetter=step.entry.task?categoryTaskLetter[step.entry.task]:'×';
@@ -400,15 +401,16 @@
     }
   }
   function selectedCategoryTasks(step){return Object.hasOwn(state.categories,step.id)?state.categories[step.id]:step.entry.initialTasks;}
+  function displayedCategoryTasks(step){return stagePosition(state.tab)>stagePosition('categorize')?step.entry.tasks:selectedCategoryTasks(step);}
   function syncCategoryMarks(animate=null){
     const cutoff=categoryCutoff();
     for(const step of categorySteps){
       const reached=step.index<=cutoff;
       if(step.kind==='page'){
-        const selected=reached?selectedCategoryTasks(step):[];const holder=step.stampHolder;if(!holder)continue;
-        const signature=selected.join(',');
-        if(holder.dataset.tasks!==signature){holder.dataset.tasks=signature;holder.replaceChildren();for(const task of selected){const stamp=document.createElement('span');stamp.className=`gm-category-page-stamp task${task}`;stamp.textContent=categoryTaskLetter[task];stamp.dataset.task=String(task);stamp.setAttribute('role','img');stamp.setAttribute('aria-label',`暫定標記：Task ${task}`);if(animate?.page===step.page&&animate.task===task)stamp.classList.add('is-new');holder.append(stamp);}}
-        holder.closest('.gm-category-page')?.classList.toggle('has-category-stamps',selected.length>0);
+        const selected=reached?displayedCategoryTasks(step):[];
+        for(const group of step.stampGroups||[]){const owned=selected.filter(task=>group.tasks.includes(task)),signature=owned.join(','),{holder,target}=group;
+          if(holder.dataset.tasks!==signature){holder.dataset.tasks=signature;holder.replaceChildren();for(const task of owned){const stamp=document.createElement('span');stamp.className=`gm-category-page-stamp task${task}`;stamp.textContent=categoryTaskLetter[task];stamp.dataset.task=String(task);stamp.setAttribute('role','img');stamp.setAttribute('aria-label',`來源分類：Task ${task}`);if(animate?.page===step.page&&animate.task===task)stamp.classList.add('is-new');holder.append(stamp);}}
+          target.classList.toggle('has-category-stamps',owned.length>0);}
       }else step.target?.classList.toggle('is-revealed',reached);
     }
     const animated=$('.gm-category-page-stamp.is-new');if(animated)afterMotion(animated,'animationend',760,()=>animated.classList.remove('is-new'));

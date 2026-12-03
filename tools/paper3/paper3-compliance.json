@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-complete-stage3-notes-plus-2022-stage4-objective-plus-2023-continuous-reader-20261203-v6",
-  "scope": "Combined non-overlapping Paper 3 release: complete all six 2019 B2 Stage 3 transcript note fields, self-heal reached cues with missing saved notes, preserve the full Brighthouse and blockbuster arguments, and project all six authentic note fields read-only into Stages 4-5 without mutating note/cue/completion state; retain display-only cumulative prior-stage projection, the complete Stage 4 evidence set in Stage 5, transparent large-target outlines and stable annotation/scroll behavior; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, while adding exhaustive 221-step forward/reverse verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure, 219 whole-source Stage 4 units and all 428 analyses while keeping all 18 original pages in one continuous source reader across every stage, appending rather than replacing the Stage 5 writing workspace, and smoothly centring ordinary Next targets with an immediate reduced-motion equivalent.",
+  "release": "paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-continuous-reader-20261203-v7",
+  "scope": "Combined non-overlapping Paper 3 release: correct 2019 B2 source-level classification so FilmTalk Forum is B+C, the continued Plato's Cave interview is C and Government Regulations is A, with separate heading-owned stamp groups and canonical later-stage projection; preserve all six complete Stage 3 transcript notes, sparse-save healing, read-only Stage 4-5 note projection, the complete Stage 4 evidence set, transparent large-target outlines and stable annotation/scroll behavior; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and cumulative Stages 1-3 while correcting Stage 4 to the Golden Manual v8.2 total of 219 whole-source learner units, preserving all 428 clause/fragment/visual analyses and its locked Stage 5 boundary; keep all 18 original pages in one continuous source reader across every stage, append rather than replace the Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1498,7 +1498,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-complete-stage3-notes-plus-2022-stage4-objective-plus-2023-continuous-reader-20261203-v6",
+  "revision": "paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-continuous-reader-20261203-v7",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1951,7 +1951,7 @@
       "id": "P3-2019-P4-INDEX",
       "path": "paper3/2019-b2/index.html",
       "status": "verified",
-      "sha256": "c01e1e71797ab1461e4504b5658f34f79183ba55782458f392aebfce27082b19",
+      "sha256": "71334f1cb7d240e7617464eed7dc89a571e28841aa9074dfdaf5f83c164b03de",
       "requirementIds": [
         "V7-GOV-01",
         "V7-STATE-01",
@@ -1964,14 +1964,14 @@
         "The 2025 reference loader version-locks the stage controller and styles that implement the inspected interaction state."
       ],
       "verification": [
-        "The page loads the v9 controller and 20261203-complete-stage3-notes assets; local browser suites exercise those exact production URLs."
+        "The page loads the v9 controller and 20261203-source-stamp-ownership assets; local browser suites exercise those exact production URLs."
       ]
     },
     {
       "id": "P3-2019-P3-CONTROLLER",
       "path": "paper3/2019-b2/super-curation.js",
       "status": "verified",
-      "sha256": "f093b6f30ebb2da3584121916098c65babbff66fde30e6133f80ec92cf9b16a7",
+      "sha256": "67774ce61f2e5f0e58f6d12002d547b6ca992fc02b0b3dd2dd7290465a74a7db",
       "requirementIds": [
         "V7-PLAYER-01",
         "V7-MEDIA-03",
@@ -1999,14 +1999,14 @@
       "verification": [
         "node --check paper3/2019-b2/super-curation.js",
         "node tools/test-2019-b2-stage3-seek-projection.cjs — verifies all six complete generated notes, semicolon-preserving multiline generation, reached-cue sparse-save repair, legacy compressed-block migration, learner-text preservation, rewind and replay",
-        "node tools/test-2019-b2-stage4-complete-analysis.cjs — verifies blank-state Stage 2→5 prerequisite projection including six read-only Stage 3 notes with unchanged saved note/cue/completion state, complete 18/19/26 Stage 5 evidence projection, transparent large-target backgrounds, 208 atomic source units, 832 exact analysis fields, Step 1→208→1 projection, empty saved completion/banks, page-owned overlay bounds, scroll/alignment, mobile rendering and stable-ID migration"
+        "node tools/test-2019-b2-stage4-complete-analysis.cjs — verifies exact FilmTalk B+C, continued-interview C and Government-Regulations A source-heading stamps; blank-state Stage 2→5 projection including six read-only Stage 3 notes with unchanged saved state; complete 18/19/26 Stage 5 evidence projection; 208 atomic source units; 832 exact analysis fields; Step 1→208→1; page-owned overlay bounds; scroll/alignment; mobile rendering and stable-ID migration"
       ]
     },
     {
       "id": "P3-2019-P3-STYLES",
       "path": "paper3/2019-b2/super-curation.css",
       "status": "verified",
-      "sha256": "47c77675da38025b33d15c6573bf963cbb440c26e7d224b3f4590a451ccda875",
+      "sha256": "6ead99d0782ded09a0dd1084d3fcebdbcd6f4ac335e6068d8043cfedc957f128",
       "requirementIds": [
         "V7-NOTE-01",
         "V7-A11Y-01",
@@ -2020,7 +2020,7 @@
         "The 2025 presentation grammar keeps generated evidence visually separated without changing its wording or ownership and preserves cumulative native-source ink through the active Stage 4 position."
       ],
       "verification": [
-        "Chromium preserves generated-note newlines, distinguishes read-only later-stage note projection and verifies the explicit colour key, quiet task highlights, green context, red rejection strokes, transparent large-target edge outlines, page-anchored per-line overlays and lazy-image outlines after responsive reflow."
+        "Chromium preserves source-heading stamp alignment and ownership on combined page 9, generated-note newlines and read-only later-stage note projection, while verifying quiet task highlights, red rejection strokes, transparent large-target edge outlines, page-anchored per-line overlays and responsive reflow."
       ]
     },
     {
@@ -2072,7 +2072,7 @@
       "id": "P3-2019-P4-BROWSER-TEST",
       "path": "tools/test-2019-b2-stage4-complete-analysis.cjs",
       "status": "verified",
-      "sha256": "6897f5a04a4886808853a9fb75101403ec052087e507b33830202a1788e68896",
+      "sha256": "a72b60d45d178f580b64b273d2978eaf0f8c2d364c22825626d96600e8d33992",
       "requirementIds": [
         "V7-NAV-01",
         "V7-STATE-01",
@@ -2088,7 +2088,7 @@
         "The 2025 Stage 4 acceptance pattern validates exact source targeting, complete active analysis, source-led order, deterministic navigation and stable state migration."
       ],
       "verification": [
-        "Chromium starts from blank storage and proves Stage 2→5 cumulative prerequisite display without progress mutation, all six read-only Stage 3 notes in Stages 4–5 with empty saved note/generated/cue/completion state, all 107 transcript cues, all 208 Stage 4 annotations, exact 18/19/26 Stage 5 evidence totals and zero opaque large overlays; it then traverses all 208 units and four fields, directly jumps Step 1→208→1, verifies page-owned bounds, scroll/alignment, mobile rendering, migration and zero console/page/resource errors."
+        "Chromium starts from blank storage and proves FilmTalk B+C, continued-interview C and Government-Regulations A at separate source headings; Stage 2→5 cumulative display without progress mutation; all six read-only Stage 3 notes; all 107 transcript cues; all 208 Stage 4 annotations; exact 18/19/26 Stage 5 evidence totals and zero opaque large overlays; it then traverses all 208 units and four fields, directly jumps Step 1→208→1, verifies page-owned bounds, scroll/alignment, mobile rendering, migration and zero console/page/resource errors."
       ]
     },
     {
