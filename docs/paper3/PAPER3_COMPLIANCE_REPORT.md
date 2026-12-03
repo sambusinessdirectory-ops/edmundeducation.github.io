@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2022-stage4-atomic-plus-current-main-20261203-v1`
+Compliance revision: `paper3-2022-stage4-plus-2023-cue-disclosure-20261203-v1`
 
 ## 2021 B2 complete production release
 
@@ -857,13 +857,15 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 
 ## 2023 B2 — related-audio disclosure and transcript annotations
 
-- Release: `paper3-2023-b2-related-audio-collapsed-20261203-v2`.
-- Defects corrected: the first related-audio release defaulted all six extracts open and automatically saved that state. This contradicted the learner-controlled disclosure requirement. The copied transcript text also originally omitted the task-colour and Type 6 layers already present in the guided Stage 3 review.
+- Release: `paper3-2023-b2-no-cue-auto-open-20261203-v4`.
+- Defects corrected: the first related-audio release defaulted all six extracts open and automatically saved that state. The second correction closed them during construction but missed two later cue-focus mutations in Podcast V6 and V7, which reopened the active section—most visibly Viewer’s Choice at Cue 17. The copied transcript text also originally omitted the task-colour and Type 6 layers already present in the guided Stage 3 review.
 - `P3-2023-RELATED-AUDIO-PROJECTION`: all six extracts now start closed and display `顯示相關錄音內容`. Only a learner action opens an individual extract and changes its control to `收起相關錄音內容`. A versioned preference key deliberately ignores the old automatically written open state while preserving future genuine learner choices. Each English clause resolves through the approved Stage 3 sentence classifier, so the extract cannot drift from the guided transcript.
 - `P3-2023-STAGE4-CURATION-STYLES`: related transcript clauses use cyan Task A, yellow Task B, rose Task C, green Type 5 and the persistent red Type 6 strike. These marks are visible independently of the active cue.
 - `P3-2023-STAGE4-CONTROLLER`: the single sentence resolver is shared with the note-sheet projection; no source wording, translation, task decision or cue timing changed.
+- `P3-2023-PODCAST-V6-FOCUS`: the fallback cue-focus layer still highlights and scrolls to the destination field but no longer opens its related-audio disclosure.
+- `P3-2023-CUMULATIVE-PODCAST`: the V7 owner likewise keeps cue focus separate from disclosure state; restored audio and Cue 1–17 transitions cannot open a section.
 - `P3-2023-STAGE4-INDEX`: the deterministic single-file reader was rebuilt from the corrected source modules.
-- Browser evidence: Safari 18.5 first seeds all six faulty legacy open keys, then verifies six default-closed controls labelled `顯示相關錄音內容`. It manually opens William Puddle’s extract, verifies the V2 preference and `收起相關錄音內容`, and confirms 10 Task A marks, 7 Task B marks, 9 Task C marks and 18 exact Type 6 strikes. The same run passes all 428 Stage 4 units forward and reverse, the page 6→8→6 source route, first/middle/final reloads, six-page continuity, the locked Stage 5 boundary and zero browser errors; 16 screenshots are produced in total.
+- Browser gate: the Safari journey seeds all six faulty legacy open keys, requires six default-closed controls labelled `顯示相關錄音內容`, drives the V7 owner to Cue 17, requires Viewer’s Choice to remain closed, and permits only a trusted summary click to open and persist it. The Chromium/Firefox/WebKit release gate independently requires the same closed initial state and checks Cue 17 after the real 17-cue audio journey. Local browser execution for this revision is `NOT RUN` because Playwright is unavailable in the worktree; publication must remain blocked until the deployment workflow executes the cross-browser gate successfully. Static compliance, the 428-unit ledger, the 49/49 provenance audit, JavaScript syntax and the explicit no-`details.open=true` mutation audit pass locally.
 - Review status: this release changes only the projection of existing approved classifications. Native-reader, student-without-marking-scheme and project-owner reviews were not newly performed and remain `NOT RUN`; the artifact remains `UNCERTIFIED`.
 
 
