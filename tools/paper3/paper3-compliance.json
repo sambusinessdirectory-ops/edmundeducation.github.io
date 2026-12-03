@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-stage5-paragraphs-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v11",
+  "release": "paper3-2021-b1-part1-20261203-v1",
   "scope": "Combined non-overlapping Paper 3 release: preserve the corrected 2019 B2 source ownership, complete Stage 3 notes and 208-unit Stage 4 projection while upgrading Stage 5 to immediate complete 16/10/21-unit Model essays arranged into 6/4/8 authored paragraphs, retaining each sentence as an individually selectable teaching unit, a 281-option direct selector, five-field manual-based sentence analysis with 句子公式 and no Accuracy & limits row, and a fixed document viewport during within-Stage-5 Next navigation; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 navigation units with all 428 approved clause/fragment/visual analyses, project each clause's own Task A/B/C, context or rejection treatment instead of flattening a mixed sentence to one green mark, clear the route-arrow SVG whenever no route is active, and retain the locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
+  "currentReleaseNote": "2021 B1 Part 1 only: 38 authentic Situation/Boss Letter units plus 11 named-source visits; Stages 2–5 locked pending review; exact 2021 B1 reference PDFs unavailable and not invented.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -17,7 +18,8 @@
     "2015 native Data File and Question-Answer Book pages",
     "2015 authentic Part B conference recording and cue ledger",
     "2020_B2_Length_Controlled_Full_Mark_Model_Essays_Congruence_Safe_2026-11-12.md",
-    "English_Sentence_Structures_Pedagogical_Analysis_TC.pdf"
+    "English_Sentence_Structures_Pedagogical_Analysis_TC.pdf",
+    "2021 B1 native Data File and Question-Answer Book source"
   ],
   "files": [
     {
@@ -1496,10 +1498,14 @@
     "node tools/paper3/verify-2019-b2-stage4-analysis-fidelity.mjs <canonical-2019-analysis.md>",
     "node tools/test-2019-b2-stage4-complete-analysis.cjs",
     "node tools/test-2019-b2-stage5-full-model.cjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>",
+    "node --check paper3/2021-b1/super-curation-data.js",
+    "node --check paper3/2021-b1/super-curation.js",
+    "node tools/paper3/check-2021-b1-part1.mjs",
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2021 B1 Part 1 changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-stage5-paragraphs-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v11",
+  "revision": "paper3-2021-b1-part1-20261203-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -5803,6 +5809,46 @@
         "One 133-step A-to-C journey, 35 exact supplied model units, 49 automatic source visits, 49 paired returns, exact navy source marks, v1/v2 migration and one persistent stable cursor pass static/browser acceptance."
       ],
       "sha256": "0325b91491801b0cd7840579ff2b9e1b570de9aa9c9c71fc76baebbb5216c814"
+    },
+    {
+      "id": "P3-2021-B1-PART1-INDEX",
+      "path": "paper3/2021-b1/index.html",
+      "status": "verified",
+      "requirementIds": ["V7-GOV-01", "V7-BOOT-01", "V7-SRC-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 Boss Letter contract: preserve the native source, mount one controller, and keep Stages 2–5 unavailable until their governed data exists."],
+      "lineByLineCitations": ["2025 guide lines 7–17: Boss Letter units are addressable before Super Curation and the five teaching chapters remain separate."],
+      "verification": ["Loads the three Part 1 assets after the native reader with one cache release; the original 14-page source and answer fields remain present."],
+      "sha256": "dd2baa4ead6141436179c8fd2b5d9bc513f55647a517c0e808693afad308ca21"
+    },
+    {
+      "id": "P3-2021-B1-PART1-DATA",
+      "path": "paper3/2021-b1/super-curation-data.js",
+      "status": "verified",
+      "requirementIds": ["V7-GOV-01", "V7-BOSS-01", "V7-SRC-01", "V7-NAV-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Golden Manual v8.2 lines 10 and 1228–1230: one source unit per learner step; future Boss Letter marks absent; current unit reveals at its deciding step; Back rewinds cleanly."],
+      "lineByLineCitations": ["2025 guide Boss Letter section beginning line 799: exact phrase annotations and inserted visits to referenced documents."],
+      "verification": ["Static gate derives 49 unique stable steps from 38 source units and 11 routes, checks all route origins/destinations, and requires the six approved metadata/courtesy red strikes."],
+      "sha256": "c2c643a6accb0366e13470ccaf3f12baea8861ae56ea244e598dcfdee550b264"
+    },
+    {
+      "id": "P3-2021-B1-PART1-CONTROLLER",
+      "path": "paper3/2021-b1/super-curation.js",
+      "status": "verified",
+      "requirementIds": ["V7-BOSS-01", "V7-NAV-01", "V7-STATE-01", "V7-MOTION-01", "V7-A11Y-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 lines 850, 1228–1230 and 2925: future marks remain absent, Back reconstructs state, and Back/Help/Next stay stable."],
+      "lineByLineCitations": ["2025 guide State and re-entry: stable IDs persist while visible marks are rebuilt from the current position; Boss Letter return routes restore the instruction sequence."],
+      "verification": ["Real browser traversed all 49 steps forward and reverse with zero mismatches; reloads at 1/25/49 restored exact reached marks; step 49 to step 1 removed all eight later strikes; routes jump without animated page travel."],
+      "sha256": "708f50aef541423e8e9c163ec4697eed76cbd3e8f37861fde3a3b14f93addf76"
+    },
+    {
+      "id": "P3-2021-B1-PART1-STYLES",
+      "path": "paper3/2021-b1/super-curation.css",
+      "status": "verified",
+      "requirementIds": ["V7-BADGE-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 five-stage wide-desktop architecture, A/B/C colour contract, foreground Type 6 strike and reduced-motion equivalence."],
+      "lineByLineCitations": ["2025 Boss Letter implementation uses exact-range marks by teaching role and a fixed guidance dock; no 2025 content is copied."],
+      "verification": ["Four 1905×1072 wide screenshots verify the five-stage rail, fixed dock, cyan/yellow/rose/green marks, foreground red strikes, route callout and spotlight-off completion state."],
+      "sha256": "15d4282e602f785a3bff20babacce8c44359bc4fa43e698a93f3305b099249f9"
     }
   ]
 }
