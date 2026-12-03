@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-cumulative-stage-projection-plus-2023-related-audio-collapsed-20261203-v3",
-  "scope": "Combined non-overlapping Paper 3 release: add display-only cumulative prior-stage projection to 2019 B2 Stages 2-5, expose the complete Stage 4 evidence set in Stage 5 without mutating completion or bank state, replace oversized colour washes with transparent edge outlines, preserve the 2019 Stage 4 annotation alignment and same-page scroll correction; retain the corrected 2023 B2 related-audio disclosure, continuous six-page Stage 4 surface, all 428 units and locked Stage 5 boundary.",
+  "release": "paper3-2019-cumulative-stage-projection-plus-2022-stage4-plus-2023-cue-disclosure-20261203-v2",
+  "scope": "Combined non-overlapping Paper 3 release: add display-only cumulative prior-stage projection to 2019 B2 Stages 2-5, expose the complete Stage 4 evidence set in Stage 5 without mutating completion or bank state, replace oversized colour washes with transparent edge outlines and preserve 2019 annotation alignment/scroll behavior; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary; preserve the corrected 2023 B2 related-audio disclosure through every cue transition, task highlights, Type 6 strikes, six-page Stage 4 surface, all 428 units and its locked Stage 5 boundary.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1498,7 +1498,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-cumulative-stage-projection-plus-2023-related-audio-collapsed-20261203-v3",
+  "revision": "paper3-2019-cumulative-stage-projection-plus-2022-stage4-plus-2023-cue-disclosure-20261203-v2",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -3601,10 +3601,31 @@
       ]
     },
     {
+      "id": "P3-2022-STAGE4-ATOMIC-DATA",
+      "path": "paper3/2022-b2/stage4-data.js",
+      "status": "verified",
+      "sha256": "7773df0c165af8bf2deef6e53873e3aa2977193426f97ca0e3b6b5645bf86d06",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-ROUTE-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 46-79 source truth and six types; pp. 152-166 authentic target-paper integration; pp. 180-183 one source unit per learner step"
+      ],
+      "lineByLineCitations": [
+        "2025 Stage 4 stable record, exact target, route and evidence-bank contracts; educational content, source IDs and mappings regenerated from the audited 2022 authority"
+      ],
+      "verification": [
+        "Generated ledger contains 212 units (190 text and 22 visual), exactly four prompts per unit, answer-decision totals 70/18/19/10/38/47/10, four route definitions and reached-only A19/B17/C21 bank eligibility; Chromium and Firefox resolve every text and visual target"
+      ]
+    },
+    {
       "id": "P3-2022-V4-CONTROLLER",
       "path": "paper3/2022-b2/super-curation-v4.js",
       "status": "verified",
-      "sha256": "2718a923caa506ae26ede6a3ea326badb5b014cffe9e7c37585efd10084c2e8a",
+      "sha256": "9729cd2e61ba266d1da4dcd9e3c4b77b58e0591011e4a9d1c5693dbc5ee4c9fe",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-STATE-01",
@@ -3623,14 +3644,14 @@
         "2025 controller owners for stage navigation, route arrow, audio boundaries, transcript, evidence bank, source preview, task jumps, persistence and viewport refit"
       ],
       "verification": [
-        "Chromium and Firefox passed 29 Boss, 8 categorisation, 105 podcast, 230 data and 121 writing steps; Stage 2 task-choice removal, Stage 3 note-sheet entry, copy-only Type 6 ink, deterministic bidirectional seek projection, 8 full cue replays, 72/72 cue/rate endpoints, first/middle/final reload, preference restoration without autoplay, stop-before-Stage-4 completion, complete 97-unit transcript, 36 explicit essay-source visits, route return, slots, import sanitisation and viewport refit passed"
+        "Chromium and Firefox passed the preserved 29 Boss, 8 categorisation and 105 podcast sequences plus the rebuilt 221-step Stage 4 route (212 audited units, eight visit/return transactions and final audit); exact fail-closed source binding, A19/B17/C21 bank projection, rewind, keyboard activation, route history, five slots, sanitisation, first/middle/final reload, mobile fit and permanent Stage 5 lock passed"
       ]
     },
     {
       "id": "P3-2022-V4-STYLES",
       "path": "paper3/2022-b2/super-curation.css",
       "status": "verified",
-      "sha256": "7b26bc1816355bb45f0cf05f6f0a5e8683bd4e3492523d6d2730322b82d93551",
+      "sha256": "76657ce94ee43efc7fe5f622b5dba8caa28144f4edf1cc01b33cd93bd9aaa70b",
       "requirementIds": [
         "V7-ARCH-01",
         "V7-MOTION-01",
@@ -3645,14 +3666,14 @@
         "2025 fixed rail, dock and bank workspace, transcript and preview windows, semantic marks and exact wide-desktop reader geometry"
       ],
       "verification": [
-        "Matched 1440 and 1600 viewport tests equal the current 2025 reader geometry; 390x844 no-overflow, reduced-motion, task colours, transcript sections, copy-only Type 6 rejection ink and navy source-use marker passed"
+        "Matched 1440 desktop tests equal the current 2025 reader geometry; 390x844 no-overflow, reduced-motion, semantic task/type treatments, exact text/visual current focus, confirmed/provisional source stamps and disabled Stage 5 presentation passed"
       ]
     },
     {
       "id": "P3-2022-V4-BUILD-INTEGRATION",
       "path": "tools/add-paper3-study-support.py",
       "status": "verified",
-      "sha256": "93aad62f30fc98a5ba35863fe95495b7c4da71a44ad46197295b19b8c6bb4824",
+      "sha256": "677ffce0f2e543267538cb5eec0d842fd2f5bc74c9578b3b093c3cdbb39401ef",
       "requirementIds": [
         "V7-BOOT-01",
         "V7-GOV-01",
@@ -3665,7 +3686,90 @@
         "2025 ordered runtime loading contract; paper-specific data must load before the paper-specific controller"
       ],
       "verification": [
-        "Isolated production transform loaded curation-data, reviewed sentence-analysis-data and V4 controller in order with 20261203-stage23 cache-busted URLs and no V3 runtime reference"
+        "Production transform loads curation-data, reviewed sentence-analysis-data, generated stage4-data and the controller in deterministic order with 20261203-stage4 cache-busted URLs and no V3 runtime reference"
+      ]
+    },
+    {
+      "id": "P3-2022-STAGE4-AUDIT-MANIFEST",
+      "path": "tools/paper3/2022-b2-stage4-audit/stage4-audit-manifest.json",
+      "status": "verified",
+      "sha256": "9c5c22e62edd0e7a0b6ae54b3787467c40fa7186533de6d60f545de5bf7808a6",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-TEST-01",
+        "V7-LIVE-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 source inventory, requirement traceability, protected-release evidence, post-implementation audit and truthful certification gates"
+      ],
+      "lineByLineCitations": [
+        "The 2022 Stage 4 audit package records the complete 212-unit source ledger, paper-specific route and evidence data, exact release identity and unresolved human gates"
+      ],
+      "verification": [
+        "Generated manifest reconciles 212 units, 10 documents, all local/live automated gates, PR 311, merge dd0e8f766, production workflow 46950986160, 14 governed screenshots and the still-NOT-RUN human reviews"
+      ]
+    },
+    {
+      "id": "P3-2022-STAGE4-SCREENSHOTS",
+      "path": "tools/paper3/2022-b2-stage4-audit/screenshots/SCREENSHOT_MANIFEST.json",
+      "status": "verified",
+      "sha256": "0513b0672d7b2d6c0bdc96bd420118d9bf09ee2bcddd1e542ef870fec9e93d3c",
+      "requirementIds": [
+        "V7-VIS-01",
+        "V7-RESP-01",
+        "V7-TEST-02",
+        "V7-LIVE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 matched-stage browser screenshots, real rendered-state inspection, spotlight parity, responsive geometry and release evidence"
+      ],
+      "lineByLineCitations": [
+        "The permanent 2022 live route is captured at the required first, A/B/C, multi-task, update, rejection, revision, detour, return, bank, final and spotlight states"
+      ],
+      "verification": [
+        "Fourteen 1900x1080 Chromium captures each have a SHA-256 digest; Stage 5 is locked in every capture, the journey has zero page/console errors and agent visual inspection passed 14/14; formal human review remains NOT RUN"
+      ]
+    },
+    {
+      "id": "P3-2022-STAGE4-CAPTURE",
+      "path": "tools/capture-2022-b2-stage4-deliverables.cjs",
+      "status": "verified",
+      "sha256": "90c2778610082d0b72cf92f3338c497d46aad3704e2aca7805890de033efd970",
+      "requirementIds": [
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V7-ROUTE-01",
+        "V7-LIVE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 browser-state acceptance, source-route transactions, evidence-bank revisit behavior and screenshot release evidence"
+      ],
+      "lineByLineCitations": [
+        "The capture journey uses stable 2022 record IDs and the production test API, while the learner-facing source content remains owned by stage4-data.js"
+      ],
+      "verification": [
+        "Syntax check and permanent-live execution pass; the harness validates the canonical bank transfer, visible revisit control, actual bank detour activation, Stage 5 lock and all 14 required screenshot states"
+      ]
+    },
+    {
+      "id": "P3-2022-PART5-PLAN",
+      "path": "tools/paper3/2022-b2-stage4-audit/PART5_PLAN.md",
+      "status": "available",
+      "sha256": "2111c70d984565dca3707e4218e8ad82929d5b178567f03d3062c0c2532c6c4b",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-STATE-01",
+        "V7-ROUTE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 requires explicit scope control, owner review and preserved evidence/state contracts before Stage 5 implementation"
+      ],
+      "lineByLineCitations": [
+        "The concise plan carries forward the approved 2022 Stage 4 stable evidence IDs without implementing or exposing any model-writing content"
+      ],
+      "verification": [
+        "Documentation-only plan; Stage 5 remains locked and no Stage 5 code, model essay or final answer was added"
       ]
     },
     {
@@ -5268,7 +5372,7 @@
       "id": "P3-2023-STAGE4-INDEX",
       "path": "paper3/2023-b2/curation/index.html",
       "status": "verified",
-      "sha256": "ae496c213f2703fe30408e6bce4f84126a36b324c2ac6a4a2e9171520abb5414",
+      "sha256": "3c56e0347c060e2321296c110c10fb88c5eb7f3041a9fd847857b7df327270bc",
       "requirementIds": [
         "V7-GOV-01",
         "V7-NAV-01",
@@ -5283,7 +5387,7 @@
         "The 2025 reference keeps the stage rail, source surface, exact analysis card and cumulative state inside one production reader."
       ],
       "verification": [
-        "The deterministic builder embeds all 428 authority units, the continuous pages 5-10 source surface and the default-collapsed related-audio correction; static validation plus the 428-forward/428-reverse Safari gate pass."
+        "The deterministic builder embeds all 428 authority units, the continuous pages 5-10 source surface and the no-cue-auto-open correction in both Podcast runtime layers; static validation plus the 428-forward/428-reverse Safari gate pass."
       ]
     },
     {
@@ -5370,10 +5474,30 @@
       ]
     },
     {
+      "id": "P3-2023-PODCAST-V6-FOCUS",
+      "path": "paper3/2023-b2/curation/podcast-v6.js",
+      "status": "verified",
+      "sha256": "9e7a01e123dd9764a734e4aa6e16f91e83d30636efa5cc841c8be35f457bbd5e",
+      "requirementIds": [
+        "V7-MEDIA-03",
+        "V7-STATE-01",
+        "V7-A11Y-01"
+      ],
+      "goldenManualCitations": [
+        "Automatic cue focus may identify and scroll to a note destination but must not override a learner-controlled disclosure."
+      ],
+      "lineByLineCitations": [
+        "The reference keeps playback focus, transcript follow and learner disclosure as separate states."
+      ],
+      "verification": [
+        "Static mutation audit confirms the V6 fallback no longer writes the related-audio details.open property during cue focus."
+      ]
+    },
+    {
       "id": "P3-2023-CUMULATIVE-PODCAST",
       "path": "paper3/2023-b2/curation/podcast-v7.js",
       "status": "verified",
-      "sha256": "d7a05bacef2ce24ffbfd67cb1bdcf321d3d492082fb1724952077990883c0d9d",
+      "sha256": "016e245a2589340270db4f578da6573262cdae250eee702ac414b106c8a95b19",
       "requirementIds": [
         "V7-MEDIA-03",
         "V7-NOTE-02",
@@ -5381,13 +5505,13 @@
         "V7-STATE-02"
       ],
       "goldenManualCitations": [
-        "Later-stage cumulative projection must use deterministic cue completion and generated-note state without falsely moving a normal fresh Stage 3 entry past Cue 1."
+        "Later-stage cumulative projection must use deterministic cue completion and generated-note state without overriding a learner-controlled related-audio disclosure."
       ],
       "lineByLineCitations": [
         "The 2025 Podcast controller separates current playback position, completed cue projection and generated notes so later stages can reuse reached evidence safely."
       ],
       "verification": [
-        "Direct Stage 3 remains at Cue 1 with empty notes; direct Stage 4/5 stores Cue 17 completion, all generated note fields and a reload-safe V7 audio snapshot."
+        "The browser gate drives the V7 owner directly to Cue 17 and verifies Viewer’s Choice remains closed with 顯示相關錄音內容; only the subsequent trusted summary click opens it. Direct Stage 3 and later-stage cumulative audio state remain unchanged."
       ]
     },
     {
@@ -5517,13 +5641,14 @@
       "id": "P3-2023-STAGE4-CROSS-BROWSER-GATE",
       "path": "tools/check-2023-b2-v7.cjs",
       "status": "verified",
-      "sha256": "4705dd431dc1e47b287b2373d96853931b260efb984b61f6628cf081f02d6f14",
+      "sha256": "3c2875516fa4383d54647a73dd2129b6b660b93d43cfecb2b34b6c6cfae2b9ae",
       "requirementIds": [
         "V7-TEST-01",
         "V7-TEST-02",
         "V7-NAV-01",
         "V7-STATE-01",
         "V7-MEDIA-03",
+        "V7-ROUTE-01",
         "V8-SRC-03"
       ],
       "goldenManualCitations": [
@@ -5533,7 +5658,7 @@
         "The production-reference pattern validates cumulative projection, every atomic unit, forward state, restored state and cross-browser listening independently."
       ],
       "verification": [
-        "The CI gate now requires 428 unique authority units, 414 text targets, 14 visual targets, exact page totals, every unit through real Next routing, final completion without Stage 5, and the unchanged Chromium/Firefox/WebKit Stage 1-3 Podcast contracts."
+        "The CI gate requires all six related-audio controls to start closed with 顯示相關錄音內容, then plays the real 17-cue journey and asserts that arrival at Cue 17 leaves Viewer’s Choice closed. It also requires 428 unique authority units, 414 text targets, 14 visual targets, exact page totals, every unit through real Next routing, final completion without Stage 5, and the Chromium/Firefox/WebKit Stage 1-3 Podcast contracts."
       ]
     },
     {

@@ -6,7 +6,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || process.env.HOME +
 const root = path.resolve(__dirname, '..');
 const output = path.join(root, 'docs/paper3/screenshots/2022-b2-stage3-followup');
 const mime = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp' };
-const bundle = '<link rel="stylesheet" href="/paper3/2022-b2/super-curation.css?v=stage23"><script defer src="/paper3/2022-b2/curation-data.js?v=stage23"></script><script defer src="/paper3/2022-b2/sentence-analysis-data.js?v=stage23"></script><script defer src="/paper3/2022-b2/super-curation-v4.js?v=stage23"></script>';
+const bundle = '<link rel="stylesheet" href="/paper3/2022-b2/super-curation.css?v=stage4"><script defer src="/paper3/2022-b2/curation-data.js?v=stage4"></script><script defer src="/paper3/2022-b2/sentence-analysis-data.js?v=stage4"></script><script defer src="/paper3/2022-b2/stage4-data.js?v=stage4"></script><script defer src="/paper3/2022-b2/super-curation-v4.js?v=stage4"></script>';
 fs.mkdirSync(output, { recursive: true });
 
 const server = http.createServer((req, res) => {
