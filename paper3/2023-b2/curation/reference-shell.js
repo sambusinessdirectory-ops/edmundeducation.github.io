@@ -64,9 +64,14 @@ function annotateNativePage23(root,page,r){
    if(offsets.length)nodes.push({node,start,offsets});
  }
  const spans=[];
- for(let index=0;index<=i;index++){
+ // Stage 2 classifications and Stage 4 fact-line decisions remain on the
+ // continuous source when the learner enters a later stage. Earlier stages
+ // are fully projected; the active stage is revealed only through its current
+ // step. Podcast results use the note-sheet/transcript projection instead.
+ for(let index=0;index<rows.length;index++){
    const row=rows[index];
-   if(row.stage!==r.stage||row.leaf!==page)continue;
+   if(![1,3].includes(row.stage)||row.stage>r.stage||row.leaf!==page)continue;
+   if(row.stage===r.stage&&index>i)continue;
    const text=normalize(row.q),start=row.sourceStart??normalized.indexOf(text);
    if(text&&start>=0)spans.push({start,end:start+text.length,row,index});
  }
@@ -112,10 +117,12 @@ function nativePage(page,r){
  // documents. Keep every original page in one vertical source stream and
  // change only the annotations/focus belonging to the current stage.
  root.innerHTML=nativePages23.join('');
- if(r.stage===0)renderBossLetter23(root.querySelector('#page-4')||root);
- else if(r.stage===3){
-   for(let sourcePage=5;sourcePage<=10;sourcePage++)annotateNativePage23(root.querySelector('#page-'+sourcePage),sourcePage,r);
- }else if(r.stage===1)annotateNativePage23(root.querySelector('#page-'+page),page,r);
+ // Stage 1 is the foundation of every later stage, so its task instructions
+ // stay annotated on page 4. Stages 2 and 4 share pages 5-10; annotate them in
+ // one pass so a later decision can supersede an overlapping provisional mark
+ // without erasing the earlier-stage work from the rest of the source.
+ renderBossLetter23(root.querySelector('#page-4')||root);
+ if(r.stage>=1)for(let sourcePage=5;sourcePage<=10;sourcePage++)annotateNativePage23(root.querySelector('#page-'+sourcePage),sourcePage,r);
  const active=root.querySelector('#page-'+page);
  if(active){active.dataset.curationActivePage='true';active.querySelector(':scope > header')?.setAttribute('data-curation-route-target','true');}
 }
