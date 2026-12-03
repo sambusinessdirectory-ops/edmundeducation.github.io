@@ -15,10 +15,10 @@ pages = json.loads(layout_text.split('const nativePages23=', 1)[1].split('];cons
 
 EXPECTED_SOURCE = {5:28, 6:21, 7:46, 8:27, 9:47, 10:50}
 EXPECTED_ANALYSIS = {5:62, 6:40, 7:71, 8:61, 9:90, 10:104}
-EXPECTED_TYPES = {1:14, 2:18, 3:10, 4:10, 5:121, 6:46}
+EXPECTED_TYPES = {1:22, 2:65, 3:32, 4:1, 5:55, 6:44}
 EXPECTED_STATUSES = {
-    '不寫入答案':88, '只作指路':33, '只保留結論':10, '只控制語氣／格式':14,
-    '只用來判斷證據狀態':27, '合併寫入':43, '獨立寫入':4,
+    '不寫入答案':92, '只作指路':27, '只保留結論':17, '只控制語氣／格式':14,
+    '只用來判斷證據狀態':16, '合併寫入':48, '獨立寫入':5,
 }
 PROMPTS = ['這句在說甚麼', '這句有甚麼用', '為甚麼採用這個作答決定', '答案可以怎樣處理']
 
@@ -50,10 +50,11 @@ assert len({unit['id'] for unit in units}) == 219
 assert Counter(unit['p'] for unit in units) == EXPECTED_SOURCE
 assert Counter(unit['t'] for unit in units) == EXPECTED_TYPES
 assert Counter(unit['status'] for unit in units) == EXPECTED_STATUSES
-assert [(unit['id'], unit['p'], unit['q'], unit['t']) for unit in units] == [
-    (unit['id'], unit['p'], unit['q'], unit['t']) for unit in boundaries['units']
+assert [(unit['id'], unit['p'], unit['q']) for unit in units] == [
+    (unit['id'], unit['p'], unit['q']) for unit in boundaries['units']
 ]
 
+inventory = {item['id']: item for item in ledger['clauseAnalysisInventory']}
 mapped, excluded = [], []
 for page in range(5, 11):
     page_units = [unit for unit in units if unit['p'] == page]
@@ -68,6 +69,13 @@ for page in range(5, 11):
         assert [prompt['label'] for prompt in unit['prompts']] == PROMPTS
         assert all(prompt['text'] for prompt in unit['prompts'])
         assert unit['componentCount'] == len(unit['componentIds']) > 0
+        text_components = [inventory[item] for item in unit['componentIds'] if inventory[item]['kind'] == 'text']
+        assert [mark['id'] for mark in unit['componentMarks']] == [item['id'] for item in text_components]
+        assert all(mark['q'] == item['excerpt'] and mark['t'] == item['t'] and mark['sourceStart'] >= 0
+                   for mark, item in zip(unit['componentMarks'], text_components))
+        task_types = {item['t'] for item in text_components if 1 <= item['t'] <= 3}
+        assert len(task_types) <= 1
+        if task_types: assert unit['t'] == next(iter(task_types)), f"task clue flattened in {unit['id']}"
         assert len(unit['legacyKeys']) >= len(unit['componentIds'])
         mapped.extend(unit['componentIds'])
         excluded.extend(item['analysisId'] for item in unit['documentedExclusions'])

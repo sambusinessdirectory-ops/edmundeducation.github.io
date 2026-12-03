@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2019-stage5-full-model-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v9`
+Compliance revision: `paper3-2019-stage5-full-model-plus-2022-stage4-objective-plus-2023-clause-marks-20261203-v10`
 
 ## 2021 B2 complete production release
 
@@ -888,6 +888,18 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2023-STAGE4-INDEX`: the deterministic single-file reader was rebuilt from the corrected source modules.
 - Browser gate: the Safari journey seeds all six faulty legacy open keys, requires six default-closed controls labelled `顯示相關錄音內容`, drives the V7 owner to Cue 17, requires Viewer’s Choice to remain closed, and permits only a trusted summary click to open and persist it. The Chromium/Firefox/WebKit release gate independently requires the same closed initial state and checks Cue 17 after the real 17-cue audio journey. The focused 219-unit Chromium Stage 4 journey passes locally; the full range-audio cross-browser journey remains for CI because the local server does not match CI’s range-capable audio server. Static compliance, the 219-unit/428-analysis ledger, the 49/49 provenance audit, JavaScript syntax and the explicit no-`details.open=true` mutation audit pass locally.
 - Review status: this release changes only the projection of existing approved classifications. Native-reader, student-without-marking-scheme and project-owner reviews were not newly performed and remain `NOT RUN`; the artifact remains `UNCERTIFIED`.
+
+
+## 2023 B2 — clause-accurate source marks and route-arrow cleanup
+
+- Release: `paper3-2023-b2-clause-marks-and-arrow-cleanup-20261203-v1`.
+- Defects corrected: the 219 sentence-level navigation boundaries were incorrectly reused as the visual classification boundaries. A mixed sentence therefore received one aggregate green Type 4/5 mark even when its approved analysis contained Task A/B/C evidence or Type 6 wording. Separately, the red route-arrow SVG could retain its previous path after a route cue ended and appear as a curved red stroke over later pages.
+- `P3-2023-STAGE4-UNITS`: each navigation unit now carries the exact text, source offset, type and answer status of every approved textual component. If a unit contains a Task A/B/C clause, that task becomes the unit's primary type instead of being downgraded to generic context.
+- `P3-2023-STAGE4-SHELL`: source annotation is rendered from those component records. On page 10, Task B selection/elimination clues are yellow, supporting or personal context remains green, and Type 6 wording receives the red strike inside the same sentence where necessary.
+- `P3-2023-STAGE4-SOURCE-FOCUS`: clearing a route now hides the SVG and callout, removes stale path data and resets route animation classes. The same cleanup runs immediately after any update with no active route.
+- `P3-2023-STAGE4-INDEX`: the deterministic deployment page embeds the regenerated 219 navigation units and all 428 clause/fragment/visual analyses without changing the continuous 18-page reader, cumulative Stages 1–3 or locked Stage 5 boundary.
+- `P3-2023-STAGE4-LEDGER`: the generated ledger retains the complete 428-entry authority inventory; all review fields remain truthfully `NOT RUN` and the artifact remains `UNCERTIFIED`.
+- Verification: `test-2023-b2-stage4-ledger.py` checks all 219 navigation units, all 428 analyses, exact component offsets and the invariant that a Task A/B/C component cannot be flattened to a generic primary type. `test-2023-b2-page10-annotations.cjs` first draws the real page-6 route arrow, performs its visit/return sequence, then verifies page 10 has Task B, context and rejection marks simultaneously and that the arrow is hidden with no remaining path data. The static 2023 browser check also passes.
 
 
 ## 2016 B2 Super Curation — cumulative Stage 1–4 annotations

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-stage5-full-model-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v9",
-  "scope": "Combined non-overlapping Paper 3 release: preserve the corrected 2019 B2 source ownership, complete Stage 3 notes and 208-unit Stage 4 projection while upgrading Stage 5 to immediate complete 16/10/21-unit Model essays, a 281-option direct selector and five-field manual-based sentence analysis with 句子公式 and no Accuracy & limits row; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 whole-source learner units with all 428 analyses and its locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
+  "release": "paper3-2019-stage5-full-model-plus-2022-stage4-objective-plus-2023-clause-marks-20261203-v10",
+  "scope": "Combined non-overlapping Paper 3 release: preserve the corrected 2019 B2 source ownership, complete Stage 3 notes and 208-unit Stage 4 projection while upgrading Stage 5 to immediate complete 16/10/21-unit Model essays, a 281-option direct selector and five-field manual-based sentence analysis with 句子公式 and no Accuracy & limits row; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 navigation units with all 428 approved clause/fragment/visual analyses, project each clause's own Task A/B/C, context or rejection treatment instead of flattening a mixed sentence to one green mark, clear the route-arrow SVG whenever no route is active, and retain the locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1499,7 +1499,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-stage5-full-model-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v9",
+  "revision": "paper3-2019-stage5-full-model-plus-2022-stage4-objective-plus-2023-clause-marks-20261203-v10",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -5439,7 +5439,7 @@
       "id": "P3-2023-STAGE4-INDEX",
       "path": "paper3/2023-b2/curation/index.html",
       "status": "verified",
-      "sha256": "450d825d916ae28569b808ffc61d3e587bfe50215620338a1c0b83da2b13b98b",
+      "sha256": "23ede599a0adc093c6d527e0afd3f766990581b517f96cc00664d6623a111965",
       "requirementIds": [
         "V7-GOV-01",
         "V7-NAV-01",
@@ -5454,7 +5454,7 @@
         "The 2025 reference keeps all original source pages in one document and changes chapter state without replacing the source reader."
       ],
       "verification": [
-        "The deterministic builder embeds 219 reviewed whole-source units, all 428 reconciled analyses and the corrected cumulative continuous reader; Chromium verifies pages 1-18 plus the 26 instruction, eight classification and six note-field carry-forward layers, and the exhaustive static validator passes."
+        "The deterministic builder embeds 219 reviewed navigation units, all 428 reconciled analyses and their clause-level mark metadata; Chromium verifies the corrected page-10 Task B/context/rejection rendering, cleared route arrow, pages 1-18 and cumulative carry-forward layers."
       ]
     },
     {
@@ -5481,7 +5481,7 @@
       "id": "P3-2023-STAGE4-SHELL",
       "path": "paper3/2023-b2/curation/reference-shell.js",
       "status": "verified",
-      "sha256": "30ad26162f41a6a2b2d93f2874f7e8b44029fac4d2c21228ff3543882fcba9c3",
+      "sha256": "fb9fb36a0ee8eb57ad7a183ceeecb399d8bef22cf82c660f662e2471ffa99301",
       "requirementIds": [
         "V7-SRC-01",
         "V7-A11Y-01",
@@ -5496,7 +5496,7 @@
         "The reference analysis card changes the active phrase and explanation while the complete original page sequence remains in the reader."
       ],
       "verification": [
-        "The shell keeps original pages 1-18 mounted in printed order and renders prior instruction/classification layers together with the active stage, while preserving each 219-unit excerpt, translation, type, status, four prompts and strict completion migration."
+        "The shell keeps original pages 1-18 mounted in printed order and renders each approved clause with its own Task A/B/C, context or Type 6 treatment while retaining 219 sentence-level navigation steps, four-prompt cards and strict completion migration."
       ]
     },
     {
@@ -5646,7 +5646,7 @@
       "id": "P3-2023-STAGE4-SOURCE-FOCUS",
       "path": "paper3/2023-b2/curation/reference/source-focus.js",
       "status": "verified",
-      "sha256": "b340a12efbbac9b61973fea491214af79483f1d5d386f00bec779cabc0fac3d0",
+      "sha256": "e8ad597d9b711c3a94f59d18d2dfa28a9924ae7344eb6af78a23080a4294a98f",
       "requirementIds": [
         "V7-NAV-01",
         "V7-MOTION-01",
@@ -5659,14 +5659,14 @@
         "The reference focus controller scrolls the persistent source document to the active phrase and preserves explicit visit/return phases."
       ],
       "verification": [
-        "Chromium records intermediate positions during the page-5 to page-6 smooth transition and a centred final target while all 18 pages remain visible; the page-6 to page-8 visit/return and immediate reduced-motion alternative remain verified."
+        "Chromium exercises the page-6 route arrow, its page-8 visit and return, then jumps to page 10 and verifies the SVG is hidden, its path data is removed and its callout is hidden; ordinary motion and reduced-motion behavior remain unchanged."
       ]
     },
     {
       "id": "P3-2023-STAGE4-UNITS",
       "path": "paper3/2023-b2/curation/source-units.js",
       "status": "verified",
-      "sha256": "90d255a7f61c6e77179333eaa398a257be425e39e22b28159a0be6ed548e4ae6",
+      "sha256": "b9a8360be02bc128785ed55f3f93e156938122fde1c51af1cfade443b03c1615",
       "requirementIds": [
         "V7-SRC-01",
         "V7-STATE-01",
@@ -5680,14 +5680,14 @@
         "The 2025 reference advances through atomic source units and keeps paper-specific evidence separate from shared controller logic."
       ],
       "verification": [
-        "The exhaustive validator passes 219 unique pN-uN whole-source IDs in 28/21/46/27/47/50 page order, exact type/status totals, four prompts each, 14 attached visual selectors, 424 displayed analyses, four documented exclusions and legacy aliases for all former fragments."
+        "The exhaustive validator passes 219 unique pN-uN navigation IDs in 28/21/46/27/47/50 page order, 424 clause marks with exact source offsets and approved types, four prompts each, 14 attached visual selectors, four documented exclusions and legacy aliases for all former fragments."
       ]
     },
     {
       "id": "P3-2023-STAGE4-LEDGER",
       "path": "paper3/2023-b2/stage4-evidence-ledger.json",
       "status": "verified",
-      "sha256": "ea4b165d68dd18fa90cf9d7629c19d73ca333d5d04c1a88b1d1145c98f57ede5",
+      "sha256": "2452f0bfd131463e5a75740a3489c88a31fb74454ad3b03f40fbd414446a15a6",
       "requirementIds": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -5701,7 +5701,7 @@
         "Paper-specific evidence records retain source, target, task/type, answer action and originating teaching step."
       ],
       "verification": [
-        "The generated JSON contains 219 learner-facing source units plus a complete 428-entry analysis inventory, exact mappings, four documented administrative exclusions and both authority hashes; certification and all three human reviews are truthfully NOT RUN."
+        "The generated JSON contains 219 learner-facing navigation units plus the complete 428-entry analysis inventory; the validator proves every unit with a Task A/B/C clause receives that task as its primary type, with four documented exclusions and truthful NOT RUN reviews."
       ]
     },
     {

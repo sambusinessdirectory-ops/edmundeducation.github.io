@@ -118,16 +118,25 @@ const primaryTypeLabels={1:'1 Task A 直接可用',2:'2 Task B 直接可用',3:'
 const units=boundaries.map(boundary=>{
  const components=componentsByBoundary.get(boundary.id);
  if(!components.some(component=>component.kind==='text'))throw Error(`Reviewed source unit has no text analysis: ${boundary.id}`);
- const statuses=components.map(component=>component.status),status=statusPriority[boundary.t].find(value=>statuses.includes(value))||statuses[0];
+ const textComponents=components.filter(component=>component.kind==='text');
+ const taskTypes=[...new Set(textComponents.map(component=>component.t).filter(type=>type>=1&&type<=3))];
+ if(taskTypes.length>1)throw Error(`Source unit mixes task-specific types and must be split: ${boundary.id} ${taskTypes.join(',')}`);
+ // Sentence boundaries control learner navigation; the approved clause
+ // analysis controls the primary task and every source mark. Otherwise a
+ // Task A/B/C clue is flattened into generic green merely because its
+ // sentence also contains context or an aside.
+ const primaryType=taskTypes[0]||boundary.t;
+ const statuses=components.map(component=>component.status),status=statusPriority[primaryType].find(value=>statuses.includes(value))||statuses[0];
  if(!approvedStatuses.has(status))throw Error(`Unapproved primary status on ${boundary.id}: ${status}`);
- const translations=components.filter(component=>component.kind==='text').map(component=>component.translation);
+ const translations=textComponents.map(component=>component.translation);
  const translation=translations.length===1?translations[0]:translations.map((value,index)=>`（${index+1}）${value}`).join(' ');
  const prompts=standardPrompts.map((label,index)=>{
   const detail=components.map(component=>`${component.kind==='visual'?`視覺「${component.q}」`:`「${component.excerpt}」`}：${component.prompts[index].text}`);
   if(index===1)detail.unshift(`整句判斷：${boundary.a}`);return{label,text:detail.join(' ')};
  });
  const documentedExclusions=exclusionsByBoundary.get(boundary.id).map(component=>({analysisId:component.id,exactPhrase:component.excerpt,reason:'出版來源聲明屬頁底行政資料；Golden Manual v8.2 的已審核第 10 頁 50 個 learner-facing source units 明確不另設一步。'}));
- return{id:boundary.id,p:boundary.p,kind:'text',q:boundary.q,excerpt:boundary.q,translation,t:boundary.t,typeLabel:primaryTypeLabels[boundary.t],status,prompts,a:prompts.map(prompt=>`${prompt.label}：${prompt.text}`).join('\\n'),authorityHeading:boundary.q,componentIds:components.map(component=>component.id),componentCount:components.length,legacyKeys:components.map(component=>component.id),relatedVisualSelectors:components.filter(component=>component.kind==='visual').map(component=>component.visualSelector),documentedExclusions};
+ const componentMarks=textComponents.map(component=>({id:component.id,q:component.excerpt,t:component.t,typeLabel:component.typeLabel,status:component.status,sourceStart:componentRanges.get(component.id).start}));
+ return{id:boundary.id,p:boundary.p,kind:'text',q:boundary.q,excerpt:boundary.q,translation,t:primaryType,typeLabel:primaryTypeLabels[primaryType],status,prompts,a:prompts.map(prompt=>`${prompt.label}：${prompt.text}`).join('\\n'),authorityHeading:boundary.q,componentIds:components.map(component=>component.id),componentCount:components.length,componentMarks,legacyKeys:components.map(component=>component.id),relatedVisualSelectors:components.filter(component=>component.kind==='visual').map(component=>component.visualSelector),documentedExclusions};
 });
 const mappedIds=units.flatMap(unit=>unit.componentIds),excludedIds=units.flatMap(unit=>unit.documentedExclusions.map(item=>item.analysisId)),accounted=[...mappedIds,...excludedIds];
 if(accounted.length!==428||new Set(accounted).size!==428||clauseUnits.some(component=>!accounted.includes(component.id)))throw Error(`Clause reconciliation failed: mapped ${mappedIds.length}, excluded ${excludedIds.length}`);
