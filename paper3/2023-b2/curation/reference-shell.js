@@ -4,7 +4,16 @@ const $s=q=>shell.querySelector(q), allS=q=>[...shell.querySelectorAll(q)], chap
 const section23=document.querySelector('main>section'),nativeHost=document.createElement('div');nativeHost.className='native-reader-host';section23.prepend(nativeHost);const native=nativeHost.attachShadow({mode:'open'});native.innerHTML='<link rel="stylesheet" href="reference/native.css"><link rel="stylesheet" href="reference/curation.css"><style>:host{display:block}.paper-page{margin:0;width:100%;border:0}.source.curation-continuous{display:grid;gap:32px}.source.curation-continuous .paper-page{scroll-margin-top:128px}.translation{display:none}.translated .translation{display:block}mark{border-radius:3px}article header{position:static}.native-document{overflow:visible}@media(max-width:800px){.source.curation-continuous{gap:20px}}@media(prefers-reduced-motion:reduce){.source.curation-continuous .paper-page{scroll-behavior:auto}}</style><div class="source curation-active"></div>';
 function read23List(key){try{const value=JSON.parse(readerStore23.getItem(key)||'[]');return Array.isArray(value)?value.filter(item=>typeof item==='string'):[]}catch{return []}}
 const migrateGuideKey23=key=>{const index=entry23(key);return index>=0?key23(rows[index]):key};
-let help=false,lang=readerStore23.getItem('cur23-translation')==='1',opened=true,firstView=true,tab='all',lastNative='',lastSync='',books=read23List('cur23-stars').map(migrateGuideKey23),completed=new Set(read23List('cur23-done').map(migrateGuideKey23));const chaptersDone=()=>readerStore23.setItem('cur23-done',JSON.stringify([...completed]));
+const migrateGuideDoneKeys23=keys=>{
+ const saved=new Set(keys),migrated=[];
+ for(const key of keys){const index=entry23(key);if(index<0||rows[index].stage!==3||!rows[index].componentIds?.length)migrated.push(index>=0?key23(rows[index]):key);}
+ for(const row of rows.filter(entry=>entry.stage===3)){
+  const current=key23(row);
+  if(saved.has(current)||row.componentIds.every(id=>saved.has(id)))migrated.push(current);
+ }
+ return [...new Set(migrated)];
+};
+let help=false,lang=readerStore23.getItem('cur23-translation')==='1',opened=true,firstView=true,tab='all',lastNative='',lastSync='',books=read23List('cur23-stars').map(migrateGuideKey23),completed=new Set(migrateGuideDoneKeys23(read23List('cur23-done')));const chaptersDone=()=>readerStore23.setItem('cur23-done',JSON.stringify([...completed]));
 const instructions=['先找寫作身分、文類、讀者、內容要求和指定來源。','按文件標題暫標任務，讀到新線索再核對。','聽到答案後暫停，逐項寫入筆記。','按資料頁連續閱讀，核對原句和任務。','先組織自己的內容與草稿，再按任務要求校對。'];
 const names23=['Boss letter · 讀任務與來源','Data File · 資料分類','會議錄音 · 邊聽邊記筆記','Data File · 逐句判讀','三篇寫作 · 逐句核對'];
 const types=['','1 Task A 直接可用','2 Task B 直接可用','3 Task C 直接可用','4 語義相關／可轉述','5 提示／指路','6 無關噪音／行政語'];
@@ -142,7 +151,7 @@ if(r.stage===3){
     const analysis=document.createElement('dl');analysis.className='curation-authority-analysis';
     for(const prompt of r.prompts){const term=document.createElement('dt'),answer=document.createElement('dd');term.textContent=prompt.label;answer.textContent=prompt.text;analysis.append(term,answer)}
     ex.append(status,translation,analysis);
-    const note=document.createElement('p');note.className='curation-analysis-heading';note.textContent=(r.kind==='visual'?'視覺判讀 · ':'逐句判讀 · ')+r.sourceUnitId;ex.prepend(note);
+    const note=document.createElement('p');note.className='curation-analysis-heading';note.textContent='原句判讀 · '+r.sourceUnitId;ex.prepend(note);
     $s('#curation-source').textContent='Data File 第 '+r.p+' 頁 · 使用者核准分析 · '+r.sourceUnitId;
   }else{
     const paragraph=document.createElement('p');paragraph.textContent=r.a;ex.append(paragraph);

@@ -102,7 +102,7 @@ async function auditCumulativeStageEntry(page){
   assert.equal(state.active,3);assert.deepEqual(state.completedRows.slice(0,3),state.rowCounts.slice(0,3));
   assert.deepEqual(state.done.slice(0,3),[true,true,true]);assert.equal(state.podcast.completedThrough,state.cueTotal-1);
   assert.equal(state.completedCues,state.cueTotal);assert.equal(state.completedReviews,state.reviewTotal);
-  assert(state.notes.every(value=>value.trim().length>0),state.notes);assert.equal(state.rowCounts[3],428);
+  assert(state.notes.every(value=>value.trim().length>0),state.notes);assert.equal(state.rowCounts[3],219);
   assert.equal(await page.locator('[data-chapter=writing]').isDisabled(),true,'Stage 5 must remain locked in this Stage 4 release');
 
   await page.reload();await page.locator('#curation-step-jump').waitFor();
@@ -307,14 +307,14 @@ async function auditAtomicSourceUnits(page){
     return failures;
   });
   assert.deepEqual(gaps,[],'Every authority text/visual unit must resolve in source order');
-  const reviewed=await page.evaluate(()=>sourceUnits23.map(r=>({id:r.id,q:r.q,excerpt:r.excerpt,kind:r.kind})));
-  assert.equal(reviewed.length,428,'The user-approved Stage 4 authority must remain complete');
+  const reviewed=await page.evaluate(()=>sourceUnits23.map(r=>({id:r.id,p:r.p,q:r.q,excerpt:r.excerpt,kind:r.kind,componentIds:r.componentIds,relatedVisualSelectors:r.relatedVisualSelectors})));
+  assert.equal(reviewed.length,219,'The Golden Manual v8.2 whole-source Stage 4 inventory must remain complete');
   assert.equal(new Set(reviewed.map(r=>r.id)).size,reviewed.length);
-  assert.deepEqual([5,6,7,8,9,10].map(p=>reviewed.filter(r=>r.id.startsWith(`df-p${p}-`)).length),[62,40,71,61,90,104]);
-  assert.equal(reviewed.filter(r=>r.kind==='visual').length,14);assert.equal(reviewed.filter(r=>r.kind==='text').length,414);
-  assert.equal(reviewed.find(r=>r.id==='df-p5-puddle-starts-a-flood').q,'Puddle Starts a Flood!');
-  assert.equal(reviewed.find(r=>r.id==='df-p5-viewers-expressed-shock-on-monday').excerpt,'Viewers expressed shock on Monday');
-  assert(reviewed.some(r=>r.id==='df-p10-visual-review-rows-course-title-tabs-emoticons-and-page-boundary'));
+  assert.deepEqual([5,6,7,8,9,10].map(p=>reviewed.filter(r=>r.p===p).length),[28,21,46,27,47,50]);
+  assert.equal(reviewed.flatMap(r=>r.relatedVisualSelectors).length,14);assert.equal(reviewed.filter(r=>r.kind==='text').length,219);assert.equal(new Set(reviewed.flatMap(r=>r.componentIds)).size,424);
+  assert.equal(reviewed.find(r=>r.id==='p5-u2').q,'Puddle Starts a Flood!');
+  assert.equal(reviewed.find(r=>r.id==='p5-u7').excerpt,'Viewers expressed shock on Monday at the disasters that befell celebrity chef William Puddle in the Teen NetChef TV test kitchen.');
+  assert(reviewed.find(r=>r.id==='p10-u50').relatedVisualSelectors.includes('.chef-reviews'));
   await page.evaluate(()=>jump23(rows.findIndex(r=>r.stage===3)));
   const seen=[];const norm=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
   for(let n=0;n<reviewed.length+30;n++){
