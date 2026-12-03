@@ -3693,7 +3693,7 @@
       "id": "P3-2022-STAGE4-AUDIT-MANIFEST",
       "path": "tools/paper3/2022-b2-stage4-audit/stage4-audit-manifest.json",
       "status": "verified",
-      "sha256": "cd4d2e2fbefd517847d7dfb1581255a67f9b789593b808d23cb39dc5bb493d73",
+      "sha256": "284cbaf0494040c518e5632ac2c9a52b3694ac90660aed59e51a2c50757ccf14",
       "requirementIds": [
         "V7-GOV-01",
         "V7-TEST-01",
@@ -3707,14 +3707,14 @@
         "The 2022 Stage 4 audit package records the complete 212-unit source ledger, paper-specific route and evidence data, exact release identity and unresolved human gates"
       ],
       "verification": [
-        "Generated manifest reconciles 212 units, 10 documents, all local/live automated gates, PR 311, merge dd0e8f766, production workflow 46950986160, 14 governed screenshots and the still-NOT-RUN human reviews"
+        "Generated manifest reconciles 212 units, 10 documents, all local/live automated gates, PR 314, merge 514ca533a, production workflow 47034860336, the exhaustive 221-step objective gate, 14 governed screenshots and the still-NOT-RUN human reviews"
       ]
     },
     {
       "id": "P3-2022-STAGE4-OBJECTIVE-MATRIX",
       "path": "tools/paper3/2022-b2-stage4-audit/OBJECTIVE_COMPLETION_MATRIX.md",
       "status": "verified",
-      "sha256": "18366c01958cb82d773d584f7c716fd15445c1075eb658d6d82c029d9d388259",
+      "sha256": "ba09ce222577f26b4cf66015601e958559a526128f86bd6bb19179bf194f0e7e",
       "requirementIds": [
         "V7-GOV-01",
         "V7-TEST-01",
@@ -3729,7 +3729,7 @@
         "The objective matrix reconciles every requested Stage 4 acceptance test, acceptance criterion and deliverable to observed automated evidence without converting missing references or human reviews into PASS"
       ],
       "verification": [
-        "All 31 requested automated test rows are evidence-mapped; 16 deliverables are located; manual exact-phrase review, three human gates and four unavailable PDFs remain explicitly NOT VERIFIED, NOT RUN or BLOCKED"
+        "All 31 requested automated test rows are evidence-mapped; 16 deliverables are located; local and cache-busted live gates pass; manual exact-phrase review, three human gates and four unavailable PDFs remain explicitly NOT VERIFIED, NOT RUN or BLOCKED"
       ]
     },
     {

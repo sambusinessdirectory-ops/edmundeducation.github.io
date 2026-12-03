@@ -1,6 +1,6 @@
 # 2022 B2 Stage 4 objective-completion matrix
 
-Status: **IMPLEMENTED · LOCAL AUTOMATED GATES PASS · LIVE UPDATE PENDING · UNCERTIFIED**
+Status: **IMPLEMENTED · LOCAL AND LIVE AUTOMATED GATES PASS · UNCERTIFIED**
 
 This matrix maps the persistent Stage 4 work order to observed evidence. `PASS` means the stated automated or document check was actually run. It does not replace the three required human reviews. Four named annotated reference PDFs remain unavailable and are not claimed as read.
 
@@ -104,5 +104,7 @@ This matrix maps the persistent Stage 4 work order to observed evidence. `PASS` 
 - `node tools/test-2022-b2-super-curation-v4.cjs` — **PASS** in Chromium and Firefox.
 - `node tools/test-2022-b2-vs-2025-parity.cjs` — **PASS**.
 - `node tools/test-2022-b2-real-audio-boundaries.cjs` — **PASS**; 8/8 full authentic replays and 72/72 endpoint-rate stops.
+- `PAPER3_LIVE_URL='https://edmundeducation.com/paper3/2022-b2/?curation=1&release=514ca533a2fc78a6680bc89af8412ee7652a3b52' node tools/capture-2022-b2-stage4-deliverables.cjs` — **PASS**; 14/14 live 1900×1080 states, Stage 5 locked.
+- Live `stage4-data.js` SHA-256 — **PASS**; `005c25e849dbe35d06563f09316c2d103481a93b7c7bea9aff05bd9d2d439017`, identical to the tested source.
 
-Final status at this point: **PARTIALLY VERIFIED**. The implementation and all identified automated Stage 4 gates pass locally, but the live update, four unavailable references and three human review gates prevent a claim of full certification.
+Final status at this point: **PARTIALLY VERIFIED**. The implementation and all identified automated Stage 4 gates pass locally and live, but four unavailable references and three human review gates prevent a claim of full certification.
