@@ -36,6 +36,15 @@ const normalize = value => String(value || '')
   .trim()
   .toLocaleLowerCase();
 
+const expectedStage3Notes = {
+  poster: 'Correct URL: www.isvms.hk;\nQR code at the bottom-left corner.',
+  deadline: 'Extended deadline: 13 May.',
+  brighthouse: 'Isabel will still attend the screening in a wheelchair;\nwheelchair access and a ramp to the stage are required;\n3D headsets must be distributed quickly to avoid delays;\nat least 10 ushers are needed;\nnoodles will be given out during the metal noodles scene as a key fun element;\npermission to bring in outside food is essential.',
+  prize: 'Cultural Plaza, Central;\nSaturday 22 June;\n7:30 p.m.',
+  'cinema-home': 'Home VR can provide the same 360-degree experience from the sofa;\nthere is no need to go to the cinema.',
+  'film-budget': 'Big studios focus more resources on expensive blockbusters;\nsuccessful blockbusters can make bigger profits;\nstudios launch enormous multi-million-dollar advertising and marketing campaigns;\nsmall low-budget filmmakers cannot compete.',
+};
+
 (async () => {
   fs.mkdirSync(qaDir, { recursive: true });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
@@ -86,13 +95,22 @@ const normalize = value => String(value || '')
     const stage4PriorProjection = await page.evaluate(() => ({
       cues: document.querySelectorAll('.gm-floating-cue').length,
       projectedCues: document.querySelectorAll('.gm-floating-cue.is-reviewed.is-projected').length,
+      notes: Object.fromEntries([...document.querySelectorAll('[data-curation-note]')].map(field => [field.dataset.curationNote, field.value])),
+      readonlyNotes: [...document.querySelectorAll('[data-curation-note]')].filter(field => field.readOnly && field.dataset.projected === 'true').length,
+      projectedCards: document.querySelectorAll('.gm-native-evidence.is-revealed.is-projected').length,
       status: document.querySelector('#gm-cumulative-status')?.innerText || '',
       state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
     }));
     assert.equal(stage4PriorProjection.projectedCues, stage4PriorProjection.cues, 'Stage 4 must project all Stage 3 transcript teaching');
+    assert.deepEqual(stage4PriorProjection.notes, expectedStage3Notes, 'Stage 4 must project all six completed Stage 3 transcript notes');
+    assert.equal(stage4PriorProjection.readonlyNotes, 6, 'Stage 4 note projection must be visibly read-only');
+    assert.equal(stage4PriorProjection.projectedCards, 6);
     assert.match(stage4PriorProjection.status, /Stage 1–3.*顯示投影/);
     assert.deepEqual(stage4PriorProjection.state.listenCompleted, []);
     assert.deepEqual(stage4PriorProjection.state.heardCues, []);
+    assert.deepEqual(stage4PriorProjection.state.notes, {}, 'Stage 4 projection must not fabricate saved notes');
+    assert.deepEqual(stage4PriorProjection.state.generatedNotes, {}, 'Stage 4 projection must not fabricate generated-note completion');
+    assert.deepEqual(stage4PriorProjection.state.noteRevealed, []);
 
     await page.locator('[data-tab="writing"]').click();
     const stage5Projection = await page.evaluate(() => {
@@ -103,13 +121,19 @@ const normalize = value => String(value || '')
         const style = getComputedStyle(node);
         return { unit: node.dataset.unit, backgroundColor: style.backgroundColor, backgroundImage: style.backgroundImage };
       });
-      return { state, visibleIds, bankCounts, blockOverlays, status: document.querySelector('#gm-cumulative-status')?.innerText || '' };
+      const notes = Object.fromEntries([...document.querySelectorAll('[data-curation-note]')].map(field => [field.dataset.curationNote, field.value]));
+      const readonlyNotes = [...document.querySelectorAll('[data-curation-note]')].filter(field => field.readOnly && field.dataset.projected === 'true').length;
+      return { state, visibleIds, bankCounts, blockOverlays, notes, readonlyNotes, status: document.querySelector('#gm-cumulative-status')?.innerText || '' };
     });
     assert.equal(stage5Projection.visibleIds.length, 208, 'Stage 5 must project all Stage 4 source annotations');
     assert.deepEqual(stage5Projection.bankCounts, { 8: 18, 9: 19, 10: 26 }, 'Stage 5 must expose the complete Stage 4 evidence bank without click-through');
     assert.match(stage5Projection.status, /Stage 1–4.*顯示投影/);
+    assert.deepEqual(stage5Projection.notes, expectedStage3Notes, 'Stage 5 must preserve the complete Stage 3 notes');
+    assert.equal(stage5Projection.readonlyNotes, 6);
     assert.deepEqual(stage5Projection.state.evidenceCompleted, [], 'Stage 5 projection must not fabricate Stage 4 completion');
     assert.deepEqual(stage5Projection.state.bank, { 8: [], 9: [], 10: [] }, 'Stage 5 projection must not mutate the saved evidence bank');
+    assert.deepEqual(stage5Projection.state.notes, {});
+    assert.deepEqual(stage5Projection.state.generatedNotes, {});
     assert.ok(stage5Projection.blockOverlays.length > 0, 'large source targets must use the block-overlay treatment');
     assert.ok(stage5Projection.blockOverlays.every(item => item.backgroundColor === 'rgba(0, 0, 0, 0)' && item.backgroundImage === 'none'), `large targets must never receive a page-sized colour wash: ${JSON.stringify(stage5Projection.blockOverlays)}`);
     await page.locator('#page-9').screenshot({ path: path.join(qaDir, 'stage5-page-9-no-green-wash.png') });

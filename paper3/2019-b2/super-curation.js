@@ -76,6 +76,10 @@
   const contentPointMaps={8:new Map(),9:new Map(),10:new Map()};
   for(const task of [8,9,10])units.filter(unit=>unit.tasks.includes(task)&&[1,2,3].includes(unit.typeNumber)&&BANKABLE.has(unit.decision)).forEach((unit,index)=>contentPointMaps[task].set(unit.id,index+1));
   const NOTE_IDS=new Set(['poster','deadline','brighthouse','prize','cinema-home','film-budget']);
+  const LEGACY_GENERATED_NOTE_REPLACEMENTS=new Map([
+    ['Isabel still attending in a wheelchair;\nramp to stage required;\nat least 10 ushers;\nnoodles/outside-food permission is essential.','Isabel will still attend the screening in a wheelchair;\nwheelchair access and a ramp to the stage are required;\n3D headsets must be distributed quickly to avoid delays;\nat least 10 ushers are needed;\nnoodles will be given out during the metal noodles scene as a key fun element;\npermission to bring in outside food is essential.'],
+    ['Studios focus resources on blockbusters for bigger profits;\nhuge marketing campaigns leave low-budget filmmakers unable to compete.','Big studios focus more resources on expensive blockbusters;\nsuccessful blockbusters can make bigger profits;\nstudios launch enormous multi-million-dollar advertising and marketing campaigns;\nsmall low-budget filmmakers cannot compete.']
+  ]);
   const LISTEN_GUIDE_TARGETS=[28,34,69,80,93,101,102];
   const LISTEN_GUIDE_COUNT=LISTEN_GUIDE_TARGETS.length;
   const LISTEN_STEP_COUNT=LISTEN_GUIDE_COUNT+listeningData.cueCount;
@@ -175,8 +179,9 @@
     clean.bank={8:[],9:[],10:[]};for(const task of [8,9,10])clean.bank[task]=[...new Set(Array.isArray(saved.bank?.[task])?saved.bank[task].filter(id=>evidenceBankableIds.has(id)&&unitById.get(id)?.tasks.includes(task)):[])];
     clean.notes=saved.notes&&typeof saved.notes==='object'?{...saved.notes}:{};
     clean.generatedNotes={};if(saved.generatedNotes&&typeof saved.generatedNotes==='object')for(const [id,value] of Object.entries(saved.generatedNotes))if(NOTE_IDS.has(id)&&typeof value==='string'){
-      const previous=value.slice(0,2000),formatted=formatGeneratedContentPoints(previous);clean.generatedNotes[id]=formatted;
-      if(previous!==formatted&&typeof clean.notes[id]==='string'&&hasExactGeneratedBlock(clean.notes[id],previous))clean.notes[id]=replaceExactGeneratedBlock(clean.notes[id],previous,formatted);
+      const previous=value.slice(0,2000),formatted=formatGeneratedContentPoints(previous),canonical=LEGACY_GENERATED_NOTE_REPLACEMENTS.get(formatted)||formatted;clean.generatedNotes[id]=canonical;
+      if(previous!==canonical&&typeof clean.notes[id]==='string'&&hasExactGeneratedBlock(clean.notes[id],previous))clean.notes[id]=replaceExactGeneratedBlock(clean.notes[id],previous,canonical);
+      else if(formatted!==canonical&&typeof clean.notes[id]==='string'&&hasExactGeneratedBlock(clean.notes[id],formatted))clean.notes[id]=replaceExactGeneratedBlock(clean.notes[id],formatted,canonical);
     }
     clean.noteRevealed=[...new Set(Array.isArray(saved.noteRevealed)?saved.noteRevealed.filter(id=>NOTE_IDS.has(id)):[])];
     clean.heardCues=[...new Set(Array.isArray(saved.heardCues)?saved.heardCues.filter(validCue):[])].sort((a,b)=>a-b);
@@ -360,10 +365,10 @@
   const noteDefinitions=[
     {id:'poster',label:'Short Video Competition · Poster',cue:28,check:'Correct URL: www.isvms.hk; QR code at the bottom-left corner.'},
     {id:'deadline',label:'Short Video Competition · Deadline',cue:34,check:'Extended deadline: 13 May.'},
-    {id:'brighthouse',label:'Brighthouse Cinema',cue:69,check:'Isabel still attending in a wheelchair; ramp to stage required; at least 10 ushers; noodles/outside-food permission is essential.'},
+    {id:'brighthouse',label:'Brighthouse Cinema',cue:69,check:'Isabel will still attend the screening in a wheelchair; wheelchair access and a ramp to the stage are required; 3D headsets must be distributed quickly to avoid delays; at least 10 ushers are needed; noodles will be given out during the metal noodles scene as a key fun element; permission to bring in outside food is essential.'},
     {id:'prize',label:'Prize Giving Ceremony',cue:80,check:'Cultural Plaza, Central; Saturday 22 June; 7:30 p.m.'},
     {id:'cinema-home',label:'Speech · cinema vs home',cue:93,check:'Home VR can provide the same 360-degree experience from the sofa; there is no need to go to the cinema.'},
-    {id:'film-budget',label:'Speech · blockbusters vs low-budget films',cue:101,check:'Studios focus resources on blockbusters for bigger profits; huge marketing campaigns leave low-budget filmmakers unable to compete.'}
+    {id:'film-budget',label:'Speech · blockbusters vs low-budget films',cue:101,check:'Big studios focus more resources on expensive blockbusters; successful blockbusters can make bigger profits; studios launch enormous multi-million-dollar advertising and marketing campaigns; small low-budget filmmakers cannot compete.'}
   ];
   const nativeNoteSheet=$('#page-3 .conference-notes');
   const nativeNoteAnchor=document.createComment('2019 B2 native note sheet mount point');
@@ -565,7 +570,18 @@
       if(!field.dataset.gmBound){field.dataset.gmBound='1';field.addEventListener('input',event=>{if(noteTyping?.id===note.id&&event.isTrusted)cancelNoteTyping();state.notes[note.id]=field.value;save();});field.addEventListener('focus',()=>shell.classList.add('is-native-note-focused'));field.addEventListener('blur',()=>shell.classList.remove('is-native-note-focused'));}
     }
   }
-  function mountNativeNoteSheet(){if(!nativeNoteSheet)return;prepareNativeNoteSheet();restoreNativeNoteSheet();nativeNoteSheet.hidden=false;const host=$('#gm-native-note-host');if(host)host.innerHTML='<p class="gm-native-host-note">筆記直接寫在中央原卷第 3 頁；此處不再複製 worksheet。</p>';}
+  function listeningNotesProjected(){return stagePosition(state.tab)>stagePosition('listen');}
+  function syncProjectedListeningNotes(){
+    if(!nativeNoteSheet)return;
+    const projectAll=listeningNotesProjected();
+    for(const note of noteDefinitions){
+      const field=$(`[data-curation-note="${note.id}"]`),line=formatGeneratedContentPoints(note.check);if(!field)continue;
+      const saved=state.notes[note.id]||'';
+      if(projectAll){const prefix=saved.trim()&&!hasExactGeneratedBlock(saved,line)?`${saved.replace(/\n+$/,'')}\n`:'';field.value=hasExactGeneratedBlock(saved,line)?saved:`${prefix}${line}`;field.readOnly=true;field.dataset.projected='true';field.classList.add('gm-note-projected');}
+      else{field.value=saved;field.readOnly=false;delete field.dataset.projected;field.classList.remove('gm-note-projected');}
+    }
+  }
+  function mountNativeNoteSheet(){if(!nativeNoteSheet)return;prepareNativeNoteSheet();restoreNativeNoteSheet();nativeNoteSheet.hidden=false;if(state.tab==='listen'&&projectGeneratedNotesAt(listeningData.lastEnd))save();syncProjectedListeningNotes();const host=$('#gm-native-note-host');if(host)host.innerHTML='<p class="gm-native-host-note">筆記直接寫在中央原卷第 3 頁；此處不再複製 worksheet。</p>';}
 
   function contractBossNode(step){
     if(!step||step.kind==='route')return null;
@@ -675,6 +691,7 @@
   function playCue(index){const audio=$('#gm-audio'),cue=listeningData.cues[index];if(!audio||!cue)return;playbackGuide=null;playbackCue=index;audioStopLock=false;audio.currentTime=cue.start;lastAudioTime=cue.start;updateAudioState(audio);audio.play().catch(()=>{playbackCue=null;announce('錄音未能播放；請再按一次播放。');});announce(`Playing cue ${cue.index+1}: ${cue.text}`);}
   function markHeardRange(from,end){for(const cue of listeningData.cues)if(cue.end>from-.06&&cue.end<=end+.06&&!state.heardCues.includes(cue.index))state.heardCues.push(cue.index);state.heardCues.sort((a,b)=>a-b);}
   function projectGeneratedNotesAt(time){
+    let changed=false;
     for(const note of noteDefinitions){
       const cue=listeningData.cues[note.cue];
       if(!cue||cue.end>time+.06||!state.heardCues.includes(note.cue))continue;
@@ -683,11 +700,14 @@
       if(!hasExactGeneratedBlock(field.value,line)){
         const prefix=field.value.trim()?`${field.value.replace(/\n+$/,'')}\n`:'';
         field.value=`${prefix}${line}`;
+        changed=true;
       }
+      if(state.notes[note.id]!==field.value||state.generatedNotes[note.id]!==line||!state.noteRevealed.includes(note.id))changed=true;
       state.notes[note.id]=field.value;
       state.generatedNotes[note.id]=line;
       if(!state.noteRevealed.includes(note.id))state.noteRevealed.push(note.id);
     }
+    return changed;
   }
   function projectListeningForward(from,time){
     if(noteTyping)cancelNoteTyping({restore:true,reason:'快轉已改用目前時間重建筆記。'});
@@ -739,7 +759,8 @@
   function updateAudioState(audio){
     const active=activeCueIndex(audio.currentTime);const cue=listeningData.cues[active];
     const now=$('.gm-now p');if(now)now.textContent=cue?`${formatTime(cue.start)} · ${cue.speaker}: ${cue.text}`:'錄音尚未開始。';
-    for(const note of noteDefinitions){const card=$(`[data-note-card="${note.id}"]`);const heard=state.heardCues.includes(note.cue),generated=Boolean(state.generatedNotes[note.id]);card.classList.toggle('is-heard',heard);card.classList.toggle('is-revealed',heard&&state.noteRevealed.includes(note.id));const reveal=$(`[data-reveal-note="${note.id}"]`);reveal.hidden=generated;reveal.disabled=!heard||noteTyping?.id===note.id;reveal.textContent=noteTyping?.id===note.id?'正在寫入…':'寫入建議筆記';}
+    const projectAll=listeningNotesProjected();
+    for(const note of noteDefinitions){const card=$(`[data-note-card="${note.id}"]`);if(!card)continue;const heard=projectAll||state.heardCues.includes(note.cue),generated=projectAll||Boolean(state.generatedNotes[note.id]);card.classList.toggle('is-heard',heard);card.classList.toggle('is-revealed',projectAll||(heard&&state.noteRevealed.includes(note.id)));card.classList.toggle('is-projected',projectAll&&!state.generatedNotes[note.id]);const label=$('small',card);if(label)label.textContent=projectAll?'Stage 3 完整筆記 · 顯示投影（不改寫進度）':`Evidence gate: 完成 cue ${note.cue+1}`;const reveal=$(`[data-reveal-note="${note.id}"]`);if(!reveal)continue;reveal.hidden=generated;reveal.disabled=!heard||noteTyping?.id===note.id;reveal.textContent=noteTyping?.id===note.id?'正在寫入…':'寫入建議筆記';}
     const play=$('[data-audio-play]');if(play){play.textContent=audio.paused?'▶':'❚❚';play.setAttribute('aria-label',audio.paused?'播放目前 cue':'暫停錄音');}
     const seek=$('[data-audio-seek]');if(seek){seek.max=String(Number.isFinite(audio.duration)?audio.duration:listeningData.lastEnd);seek.value=String(Math.min(audio.currentTime,Number(seek.max)));}
     const time=$('.gm-player-time');if(time)time.textContent=`${formatTime(audio.currentTime)} / ${formatTime(audio.duration||listeningData.lastEnd)}`;
@@ -802,6 +823,7 @@
     $$('.gm-tab').forEach(button=>{const selected=button.dataset.tab===tab;button.setAttribute('aria-selected',String(selected));button.tabIndex=selected?0:-1;});
     $$('.gm-panel').forEach(panel=>panel.hidden=panel.dataset.panel!==tab);writingPractice.hidden=tab!=='writing';if(tab==='writing')renderWriting();updateContractNativeMarks();syncCategoryMarks();syncListeningMarks();refreshNativeMarks();
     if(tab!=='listen'){if(noteTyping)cancelNoteTyping();restoreNativeNoteSheet();$('#gm-transcript-window').hidden=true;$('#gm-audio')?.pause();}else{mountNativeNoteSheet();if(state.transcriptOpen)openTranscriptWindow();}
+    syncProjectedListeningNotes();const audio=$('#gm-audio');if(audio)updateAudioState(audio);
     if(!['writing','evidence'].includes(tab))closeModelPreview();
     if(!['categorize','evidence'].includes(tab))routeGhostUnit=null;const activePanel=$(`.gm-panel[data-panel="${tab}"]`);animateArrival(activePanel);if(focus)$(`.gm-tab[data-tab="${tab}"]`).focus();announce(`Opened chapter ${tab}`);updateController();renderEvidenceRail();syncNativeSource({scroll:true});requestAnimationFrame(()=>{syncNativeSource({scroll:true});trackSpotlight();});
   }
