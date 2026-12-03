@@ -1,6 +1,24 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2019-stage5-paragraphs-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v11`
+Compliance revision: `paper3-2021-b1-part1-20261203-v1`
+
+## 2021 B1 Super Curation — Part 1 only
+
+- Release: `paper3-2021-b1-part1-20261203-v1`.
+- Scope boundary: Situation and Boss Letter analysis only. The rail shows all five stages, but Stages 2–5 are disabled and have no controller or answer payload.
+- Source inventory: 38 authentic B1 source units plus 11 named source-route visits produce 49 stable learner steps. The count is derived after the inventory.
+- Rewind contract: visible marks are rebuilt from the current stable cursor. The complete step-49 state has 38 source marks and eight red strikes; direct return to step 1 has one mark and zero stale strikes.
+- Source fidelity: all exact text comes from the current 2021 B1 native reconstruction. The 2025 guide and implementation supply architecture only; no 2025/B2 facts or answers are present.
+- Reference limitation: the named 2021 B1 line-by-line manual and two annotated B1 PDFs were unavailable at the supplied paths. The generic Golden Manual v8.2 and authentic 2021 B1 source were used, and the implementation report records this explicitly.
+
+| Evidence ID | Verified scope |
+|---|---|
+| `P3-2021-B1-PART1-INDEX` | Native 14-page reader plus cache-busted Part 1-only bootstrap |
+| `P3-2021-B1-PART1-DATA` | Immutable 49-step ledger: 38 source units, 11 routes, stable IDs and exact 2021 phrases |
+| `P3-2021-B1-PART1-CONTROLLER` | Current-position reveal/rewind, direct selection, persistence, Help, bookmarks, spotlight and non-animated routes |
+| `P3-2021-B1-PART1-STYLES` | Wide rail/dock, semantic task colours, foreground red strikes and reduced-motion parity |
+
+Verification passed: JavaScript syntax, the deterministic static contract, all 49 steps forward, all 49 backward, reload at beginning/middle/end, step 49→1 stale-strike regression, locked later stages, spotlight, bookmark and Help input. Four 1905×1072 browser screenshots and the complete source mapping are stored with the release. Part 2 remains unimplemented pending user review.
 
 ## 2021 B2 complete production release
 
