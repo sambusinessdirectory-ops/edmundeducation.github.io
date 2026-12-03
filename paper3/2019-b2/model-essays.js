@@ -1,5 +1,5 @@
 window.EDMUND_2019_B2_MODELS=Object.freeze({
-  version:'2019-b2-model-essays-v1',
+  version:'2019-b2-model-essays-v2',
   sourceExclusions:{
     '2019-B2-U0120':'Forum hyperbole (Cinema is dead) is deliberately tempered into a possibility; it is not repeated as fact.',
     '2019-B2-U0121':'The celebratory Netflix slogan duplicates the home-viewing stance and is excluded for tone and word control.',
@@ -11,10 +11,10 @@ window.EDMUND_2019_B2_MODELS=Object.freeze({
       genre:'Report',
       targetWords:180,
       sections:[
-        {heading:'Purpose',sentences:[
+        {heading:'Purpose',paragraphSentenceCounts:[1],sentences:[
           {text:'This report explains why Brighthouse Cinema should not host the screening of The Electronic Durian and its post-screening discussion.',sources:['2019-B2-U0061','2019-B2-U0152','2019-B2-U0153'],function:'States the report purpose and the complete event being assessed.'}
         ]},
-        {heading:'Findings',sentences:[
+        {heading:'Findings',paragraphSentenceCounts:[2,2,2,4],sentences:[
           {text:'Isabel Luna will attend the discussion in a wheelchair, so ramp access to the stage is essential.',sources:['2019-B2-U0158','2019-B2-U0343','2019-B2-U0345','2019-B2-U0348','2019-B2-U0350'],function:'Combines confirmed attendance, wheelchair need, discussion role and the ramp requirement.'},
           {text:'However, the stage can be reached only by stairs.',sources:['2019-B2-U0185'],function:'Contrasts the required access with the verified stage plan.'},
           {text:'At least ten ushers are required to distribute the 3D headsets promptly.',sources:['2019-B2-U0354','2019-B2-U0355','2019-B2-U0358','2019-B2-U0359'],function:'States the operational requirement and its reason.'},
@@ -26,7 +26,7 @@ window.EDMUND_2019_B2_MODELS=Object.freeze({
           {text:'It is cleaned only once every two days despite the daily requirement.',sources:['2019-B2-U0198','2019-B2-U0265'],function:'Compares verified practice with the regulation.'},
           {text:'Finally, its illuminated exit signs work, but they are in English only instead of both English and Chinese as required.',sources:['2019-B2-U0186','2019-B2-U0187','2019-B2-U0188','2019-B2-U0189','2019-B2-U0271'],function:'Preserves compliant lighting/operation facts while identifying the bilingual-signage breach.'}
         ]},
-        {heading:'Recommendation',sentences:[
+        {heading:'Recommendation',paragraphSentenceCounts:[1],sentences:[
           {text:'Given these access, staffing, food, hygiene and safety problems, the committee should select another venue.',sources:['2019-B2-U0061'],function:'Synthesises the evidenced findings into the requested recommendation.'}
         ]}
       ],
@@ -37,7 +37,7 @@ window.EDMUND_2019_B2_MODELS=Object.freeze({
       genre:'Programme text',
       targetWords:120,
       sections:[
-        {heading:'Model',sentences:[
+        {heading:'Model',paragraphSentenceCounts:[2,3,2,1],sentences:[
           {text:'What if the world before your eyes had been designed by someone else?',sources:[],function:'Rhetorical hook; it introduces the theme without adding a factual claim.'},
           {text:'The Electronic Durian explores how powerful corporations can control what people see, hiding reality behind an apparently ideal world.',sources:['2019-B2-U0067','2019-B2-U0106','2019-B2-U0228','2019-B2-U0239','2019-B2-U0240','2019-B2-U0241'],function:'States the theme by joining the corporation-control and false-world evidence.'},
           {text:'Set in the near future, the story follows Sammi as she begins her first job at a powerful corporation.',sources:['2019-B2-U0068','2019-B2-U0233','2019-B2-U0235','2019-B2-U0279','2019-B2-U0280'],function:'Establishes setting, protagonist and plot opening.'},
@@ -55,17 +55,17 @@ window.EDMUND_2019_B2_MODELS=Object.freeze({
       genre:'Speech',
       targetWords:200,
       sections:[
-        {heading:'Opening',sentences:[
+        {heading:'Opening',paragraphSentenceCounts:[1,1],sentences:[
           {text:'Good evening, everyone.',sources:[],function:'Audience greeting.'},
           {text:'Having just watched The Electronic Durian, let us consider two questions about the current state of cinema: how are our viewing habits changing, and what does the future hold for blockbusters and low-budget films?',sources:['2019-B2-U0020','2019-B2-U0073','2019-B2-U0075','2019-B2-U0076','2019-B2-U0077','2019-B2-U0078','2019-B2-U0088','2019-B2-U0089','2019-B2-U0393','2019-B2-U0396','2019-B2-U0397','2019-B2-U0398'],function:'Links the screening to the two required discussion branches.'}
         ]},
-        {heading:'Home viewing and cinemas',sentences:[
+        {heading:'Home viewing and cinemas',paragraphSentenceCounts:[3,1],sentences:[
           {text:'First, streaming services such as Netflix give viewers access to hundreds of films at home.',sources:['2019-B2-U0130'],function:'States the convenience and breadth of home streaming.'},
           {text:'Home VR can now offer the same immersive 3D 360-degree experience from the comfort of a sofa.',sources:['2019-B2-U0290','2019-B2-U0291','2019-B2-U0402','2019-B2-U0405','2019-B2-U0406'],function:'Combines the headset capability with the recording’s home-viewing comparison.'},
           {text:'This convenience may reduce cinema attendance.',sources:['2019-B2-U0130','2019-B2-U0131','2019-B2-U0407','2019-B2-U0409'],function:'Presents the supported home-viewing risk as a possibility, not a certainty.'},
           {text:'Yet cinemas provide a shared group experience that home viewing cannot fully replace, so audiences may continue to visit them.',sources:['2019-B2-U0123','2019-B2-U0133','2019-B2-U0136','2019-B2-U0139','2019-B2-U0140'],function:'Balances the argument with the social reason cinemas persist.'}
         ]},
-        {heading:'Blockbusters and low-budget films',sentences:[
+        {heading:'Blockbusters and low-budget films',paragraphSentenceCounts:[3,3],sentences:[
           {text:'The film industry presents a similar tension.',sources:[],function:'Transition to the second discussion branch.'},
           {text:'Over the past decade, major studios have increasingly concentrated their resources on expensive blockbusters because a successful hit can generate larger profits.',sources:['2019-B2-U0411','2019-B2-U0412','2019-B2-U0414'],function:'Combines the trend and its commercial motive.'},
           {text:'These films are supported by multi-million-dollar marketing campaigns that low-budget filmmakers cannot match, making mainstream screenings harder for them to secure.',sources:['2019-B2-U0244','2019-B2-U0246','2019-B2-U0249','2019-B2-U0254','2019-B2-U0416','2019-B2-U0417'],function:'Links marketing inequality to the documented distribution difficulty.'},
@@ -73,7 +73,7 @@ window.EDMUND_2019_B2_MODELS=Object.freeze({
           {text:'They nurture talented independent directors who may create tomorrow’s blockbusters.',sources:['2019-B2-U0257','2019-B2-U0258','2019-B2-U0259','2019-B2-U0260','2019-B2-U0261'],function:'Explains the industry’s dependence on low-budget talent.'},
           {text:'Affordable technology such as VR also gives these filmmakers greater freedom to experiment, while major productions may take fewer creative risks.',sources:['2019-B2-U0288','2019-B2-U0295','2019-B2-U0298','2019-B2-U0299','2019-B2-U0301'],function:'Contrasts low-cost creative freedom with blockbuster risk aversion.'}
         ]},
-        {heading:'Close',sentences:[
+        {heading:'Close',paragraphSentenceCounts:[2,2],sentences:[
           {text:'Will convenience eventually keep us at home?',sources:[],function:'Discussion question based on the balanced viewing-habits evidence.'},
           {text:'Can independent cinema continue to survive and shape the industry?',sources:[],function:'Discussion question based on the second evidence branch.'},
           {text:'I invite you to consider these questions in tonight’s discussion.',sources:[],function:'Invites the audience into the scheduled discussion.'},
