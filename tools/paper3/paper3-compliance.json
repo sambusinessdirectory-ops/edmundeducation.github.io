@@ -23,6 +23,62 @@
   ],
   "files": [
     {
+      "path": "paper3/2013-b1/index.html",
+      "sha256": "c370a5f2dfb8ed18854240ed82d17fb964a2186df005026c465396b6d72e5f33",
+      "requirements": ["V7-GOV-01", "V7-SRC-01", "V7-A11Y-01", "V7-RESP-01", "V7-TEST-01"],
+      "evidence": "Loads the isolated 2013 B1 Stage 1 data, controller and styles after the unchanged native reader; Stages 2–5 have no runtime or teaching content.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b1/super-curation-data.js",
+      "sha256": "0e42c017c579284662f2053c6bc03df69b2f6381bca11af697a1fc3a1fe49def",
+      "requirements": ["V7-SRC-01", "V7-BOSS-01", "V7-NAV-01", "V7-A11Y-01"],
+      "evidence": "Contains 81 unique descriptive IDs derived from the 2013 B1 situation, Casey email and Task 5–7 instructions, including 11 source visits, 11 returns and an explicit Stage 1 boundary.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b1/super-curation.js",
+      "sha256": "d128490f2f92d9ed3a08f8b6d57307866cf5b0fb3d14ce77a8fda34783cad5b9",
+      "requirements": ["V7-BOSS-01", "V7-NAV-01", "V7-STATE-01", "V7-A11Y-01", "V7-TEST-01"],
+      "evidence": "Implements exact-range marking, deterministic rewind, stable-ID restoration, bookmarks, spotlight, square route stamps, source return and contextual writable help without later-stage answers.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2013-b1/super-curation.css",
+      "sha256": "5913d513cffef713c7b79d3037bb106670845696e594bb6e2296c7f0a01c171c",
+      "requirements": ["V7-BOSS-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01"],
+      "evidence": "Provides the wide five-stage product layout, task colours, non-content strike, source-route geometry, square A/B/C stamps, focus states and reduced-motion handling.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/test-2013-b1-part1-browser.mjs",
+      "sha256": "bdcbeb93683f694eb5cc49e0e6e3b41d5e67a3c5109a533e1dd2017ce173c32c",
+      "requirements": ["V7-TEST-01", "V7-BOSS-01", "V7-NAV-01", "V7-STATE-01", "V7-A11Y-01"],
+      "evidence": "Chromium and Firefox gates prove 81 forward steps, 80 reverse transitions, exact phrase audit, no future-mark leaks, reload restoration, spotlight, help draft, route stamp and four wide screenshots.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/build-2013-b1-stage1-mapping.mjs",
+      "sha256": "fb36c8348ee32ff3ccbe2040e42fac45d7add2c69ac4fe16d792a75ab4f8ca6d",
+      "requirements": ["V7-SRC-01", "V7-TEST-01"],
+      "evidence": "Generates the complete stable-ID source mapping directly from the released lesson data and records the implementation line for every step.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2013_B1_STAGE1_SOURCE_MAPPING.md",
+      "sha256": "dda7b8af6fdfe123acb7d0f0f215622b4d0958e3e9b0a8d3fb425914f2e2e862",
+      "requirements": ["V7-SRC-01", "V7-TEST-01"],
+      "evidence": "Maps all 81 stable IDs to the 2013 source page, exact phrase or final label, and implementation file and line.",
+      "status": "verified"
+    },
+    {
+      "path": "docs/paper3/2013_B1_STAGE1_IMPLEMENTATION_REPORT.md",
+      "sha256": "989056aae4b77d33af23bfa3844f4337b02275ac9b7c244a5c49c79a054e2b1f",
+      "requirements": ["V7-GOV-01", "V7-SRC-01", "V7-TEST-01"],
+      "evidence": "Records the implemented flow, exact count, tests, missing B1-specific references, strict Stage 2 boundary and approval-gated Part 2 plan.",
+      "status": "verified"
+    },
+    {
       "path": "docs/paper3/2013_B2_STAGE2_SOURCE_INVENTORY.md",
       "sha256": "93570a9594efa4d147b823bf9e728d8341925951009ae180c4d16b784f576f41",
       "requirements": [
@@ -1562,6 +1618,46 @@
     }
   ],
   "implementationEvidence": [
+    {
+      "id": "P3-2013-B1-STAGE1-INDEX",
+      "path": "paper3/2013-b1/index.html",
+      "status": "verified",
+      "sha256": "c370a5f2dfb8ed18854240ed82d17fb964a2186df005026c465396b6d72e5f33",
+      "requirementIds": ["V7-GOV-01", "V7-SRC-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 Stage 1 contract: analyse the situation and instruction document one requirement at a time while later-stage evidence remains hidden."],
+      "lineByLineCitations": ["2025 reference architecture loads paper-specific teaching data separately from the reusable Super Curation controller and reader."],
+      "verification": ["The production entrypoint loads only the 2013 B1 Stage 1 stylesheet, data and controller after the unchanged native reader; Chromium confirms one active stage and four disabled later stages."]
+    },
+    {
+      "id": "P3-2013-B1-STAGE1-DATA",
+      "path": "paper3/2013-b1/super-curation-data.js",
+      "status": "verified",
+      "sha256": "0e42c017c579284662f2053c6bc03df69b2f6381bca11af697a1fc3a1fe49def",
+      "requirementIds": ["V7-SRC-01", "V7-BOSS-01", "V7-NAV-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 Boss Letter contract: teach writer, audience, genre, requested content and source hints in source order, treating source hints as routes rather than answers."],
+      "lineByLineCitations": ["2025 Stage 1 uses atomic stable steps, exact native phrases, Traditional Chinese teaching notes and explicit source destinations."],
+      "verification": ["The generated mapping records all 81 unique IDs and exact source locations; the browser target audit reports zero missing selectors or phrases and balances 11 visits with 11 returns."]
+    },
+    {
+      "id": "P3-2013-B1-STAGE1-CONTROLLER",
+      "path": "paper3/2013-b1/super-curation.js",
+      "status": "verified",
+      "sha256": "d128490f2f92d9ed3a08f8b6d57307866cf5b0fb3d14ce77a8fda34783cad5b9",
+      "requirementIds": ["V7-BOSS-01", "V7-NAV-01", "V7-STATE-01", "V7-A11Y-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 navigation contract: Next completes the current stable step, Previous recomputes reached state, bookmarks use stable IDs, spotlight is optional and re-entry restores safely."],
+      "lineByLineCitations": ["2025 controller keeps native text intact, projects a separate annotation layer and routes to source headings without revealing evidence early."],
+      "verification": ["Chromium and Firefox pass 81 forward steps, 80 reverse transitions with no future-only marks, beginning/middle/final reload, spotlight on/off, help draft persistence, exact source returns and the final 81/81 state."]
+    },
+    {
+      "id": "P3-2013-B1-STAGE1-STYLES",
+      "path": "paper3/2013-b1/super-curation.css",
+      "status": "verified",
+      "sha256": "5913d513cffef713c7b79d3037bb106670845696e594bb6e2296c7f0a01c171c",
+      "requirementIds": ["V7-BOSS-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01"],
+      "goldenManualCitations": ["Golden Manual v8.2 visual contract: A/B/C task colours, green source hints, red rejection marks, persistent stage rail, left dock and optional spotlight must remain distinguishable without exposing future answers."],
+      "lineByLineCitations": ["2025 desktop reference uses a wide fixed teaching dock, five-stage progress rail, task stamps, route line and reduced-motion fallback."],
+      "verification": ["Four 1920×1200 screenshots verify first, middle, source-route and final states; the source route shows the square Task B stamp and the browser run records no page errors."]
+    },
     {
       "id": "P3-2021-PRODUCTION-LOADER",
       "path": "paper3/native-facsimile.js",

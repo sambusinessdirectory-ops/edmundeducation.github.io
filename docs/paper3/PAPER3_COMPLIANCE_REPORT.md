@@ -985,3 +985,24 @@ The persistent annotation layer uses task colours for answer material, pale gree
 - Teacher review: ready.
 - Student pilot: ready after teacher confirmation of the supplied model essays and optional Fanling evidence selection.
 - Production deployment: approved for `/paper3/2016-b2/` and included in this release.
+
+
+## 2013 B1 Super Curation — Stage 1 instruction analysis
+
+- Release: `2013-b1-stage1-v1.0.0`.
+- Scope: Stage 1 only; 81 stable instruction-analysis steps, 11 source visits and 11 paired returns. Stages 2–5 remain disabled and contain no later-stage evidence or answers.
+- Source separation: all teaching content is independently derived from the authentic 2013 B1 situation, Casey Wong email and Task 5–7 Question-Answer Book instructions. No 2025 answer wording or evidence is copied.
+- Provenance: `docs/paper3/2013_B1_STAGE1_SOURCE_MAPPING.md` maps every stable step ID to the exact 2013 source page, phrase and implementation line.
+- Progressive disclosure: future marks are absent; reached marks persist forward; reverse navigation recomputes the visible layer and removes future-only annotations.
+- Source routing: each destination visit focuses only the authentic heading, displays the task’s square A/B/C stamp and returns to the exact instruction without exposing source evidence.
+- State: the versioned stable-ID save restores current step, completion IDs, bookmarks, spotlight, Stage 1 completion and contextual help drafts after reload.
+- Accessibility: keyboard navigation, accessible control labels, non-colour task labels, writable help focus and reduced-motion rules are present.
+- Verification: `node tools/test-2013-b1-part1-browser.mjs` passes in Chromium and Firefox: 81 forward steps, 80 reverse transitions, zero target-audit failures, beginning/middle/final reload, spotlight off/on, square route stamp, help draft persistence, locked Stages 2–5 and four 1920×1200 screenshots without page errors.
+- Reference limitation: the B1-specific line-by-line Markdown, B1-specific Golden Manual PDF and named B1 annotated screenshot PDFs were absent from the stated paths. The available generic Golden Manual v8.2, required 2025 line-by-line reference, actual 2025 architecture, authentic 2013 B1 reconstruction and included page scans were used; no missing material was assumed.
+
+| Evidence ID | Verified scope |
+|---|---|
+| `P3-2013-B1-STAGE1-INDEX` | Loads only the paper-specific Stage 1 data, controller and styles after the unchanged native reader; later stages remain disabled. |
+| `P3-2013-B1-STAGE1-DATA` | Defines all 81 exact-source stable steps, 11 source visits, 11 paired returns and the strict Stage 1 completion boundary. |
+| `P3-2013-B1-STAGE1-CONTROLLER` | Owns deterministic reveal/rewind, stable restoration, bookmarks, spotlight, keyboard navigation, square stamps and contextual help. |
+| `P3-2013-B1-STAGE1-STYLES` | Matches the established wide desktop product, task colours, non-content strikes, source-route treatment, square stamps and reduced-motion behaviour. |
