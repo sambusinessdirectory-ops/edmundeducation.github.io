@@ -80,12 +80,16 @@
       if (right>b.left && left<b.right) start = Math.max(start,b.bottom+8);
       end = Math.min(end,dock.getBoundingClientRect().top-8);
     }
-    if (focus && rows[i].stage !== 2 && (top<start || bottom>end)) {
+    if (focus && rows[i].stage !== 2) {
       const anchor = start+Math.max(0,(end-start-(bottom-top))/2);
-      const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-      window.scrollBy({top:top-anchor,behavior:reduced?'instant':'smooth'});
-      trackUntil=performance.now()+900;schedule();
-      return;
+      const movement=top-anchor;
+      if(Math.abs(movement)>2){
+        const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const routeVisit=routePhase()==='visit';
+        window.scrollBy({top:movement,behavior:reduced||routeVisit?'instant':'smooth'});
+        trackUntil=performance.now()+900;schedule();
+        return;
+      }
     }
     const y = Math.max(0,top), z = Math.min(innerHeight,bottom);
     const visible = $s('#curation-spotlight').checked && right>left && z>y;

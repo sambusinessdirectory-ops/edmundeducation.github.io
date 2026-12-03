@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-source-units-20261203-v6`
+Compliance revision: `paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-continuous-reader-20261203-v7`
 
 ## 2021 B2 complete production release
 
@@ -857,6 +857,18 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2023-STAGE4-SOURCE-FOCUS`: the active exact text/visual target controls Next and Previous motion; detours focus only the destination header, then return to the original sentence. Reduced-motion users receive immediate positioning.
 - Browser evidence for the continuous-surface release verified all six pages, boundary movement and the page 6→8→6 detour/return. The current 219-unit correction retains that controller and updates the deployment gate to traverse the corrected sequence before publication.
 - Content and gate preservation: the current authority is 219 learner-facing whole-source units with all 428 analyses reconciled; Stages 1–3 remain cumulative and Stage 5 remains locked. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`; the artifact therefore remains `UNCERTIFIED`.
+
+
+## 2023 B2 — one continuous source reader across all stages
+
+- Release: `paper3-2023-b2-continuous-reader-all-stages-20261203-v1`.
+- Defect: the earlier correction kept only Data File pages 5–10 together during Stage 4. Other stages still remounted a single page or stage-specific subset, and Stage 5 hid the source reader entirely. That confused the five-stage teaching state with document presentation.
+- `P3-2023-STAGE4-INDEX`: the deterministic single-file deployment embeds the corrected cross-stage reader, writing-shell and focus controller.
+- `P3-2023-STAGE4-SHELL`: all 18 original pages remain mounted, visible and in printed order in one vertical source stream. Stage changes alter only guidance, current annotations, evidence state and focus.
+- `P3-2023-STAGE4-CONTROLLER`: Stage 5 appends its writing workspace after the same reader instead of replacing or hiding the source document.
+- `P3-2023-STAGE4-SOURCE-FOCUS`: every ordinary Next step smoothly centres the exact source target in the safe reading area. Explicit route visits and reduced-motion mode retain immediate positioning.
+- Browser evidence: bundled Chromium verifies 18/18 visible pages in each of the five stages, a stable `page-1`→`page-18` order, manual scrolling without step mutation, visible page-boundary movement with intermediate scroll positions, a centred target, zero page errors and the existing 219-unit, 14-visual, route, migration and Stage 5-lock contracts.
+- Review status: source content and learner decisions are unchanged. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`; the artifact remains `UNCERTIFIED`.
 
 
 ## 2023 B2 — related-audio disclosure and transcript annotations
