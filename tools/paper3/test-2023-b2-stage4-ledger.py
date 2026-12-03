@@ -8,8 +8,19 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 units_text = (ROOT / 'paper3/2023-b2/curation/source-units.js').read_text(encoding='utf-8')
 units = json.loads(units_text.split('const sourceUnits23 = ', 1)[1].split('\nconst archivedDataRows23=', 1)[0].rstrip(';\n'))
+ledger = json.loads((ROOT / 'paper3/2023-b2/stage4-evidence-ledger.json').read_text(encoding='utf-8'))
+boundaries = json.loads((ROOT / 'tools/paper3/2023-b2-stage4-reviewed-boundaries.json').read_text(encoding='utf-8'))
 layout_text = (ROOT / 'paper3/2023-b2/curation/reference/layout.js').read_text(encoding='utf-8')
 pages = json.loads(layout_text.split('const nativePages23=', 1)[1].split('];const referenceShell23=', 1)[0] + ']')
+
+EXPECTED_SOURCE = {5:28, 6:21, 7:46, 8:27, 9:47, 10:50}
+EXPECTED_ANALYSIS = {5:62, 6:40, 7:71, 8:61, 9:90, 10:104}
+EXPECTED_TYPES = {1:14, 2:18, 3:10, 4:10, 5:121, 6:46}
+EXPECTED_STATUSES = {
+    '不寫入答案':88, '只作指路':33, '只保留結論':10, '只控制語氣／格式':14,
+    '只用來判斷證據狀態':27, '合併寫入':43, '獨立寫入':4,
+}
+PROMPTS = ['這句在說甚麼', '這句有甚麼用', '為甚麼採用這個作答決定', '答案可以怎樣處理']
 
 def norm(value):
     return ''.join(char.lower() for char in value if char.isalnum())
@@ -30,52 +41,70 @@ class SourceParser(HTMLParser):
         elif excluded:
             self.skip = 1
     def handle_endtag(self, tag):
-        if self.skip:
-            self.skip -= 1
+        if self.skip: self.skip -= 1
     def handle_data(self, data):
-        if not self.skip:
-            self.text.append(data)
+        if not self.skip: self.text.append(data)
 
-assert len(units) == 428
-assert len({unit['id'] for unit in units}) == 428
-assert Counter(unit['p'] for unit in units) == {5:62, 6:40, 7:71, 8:61, 9:90, 10:104}
-assert Counter(unit['t'] for unit in units) == {1:35, 2:99, 3:55, 4:1, 5:167, 6:71}
-assert Counter(unit['status'] for unit in units) == {
-    '不寫入答案':206, '只作指路':46, '只保留結論':26, '只控制語氣／格式':25,
-    '只用來判斷證據狀態':39, '合併寫入':80, '獨立寫入':6,
-}
+assert len(units) == 219
+assert len({unit['id'] for unit in units}) == 219
+assert Counter(unit['p'] for unit in units) == EXPECTED_SOURCE
+assert Counter(unit['t'] for unit in units) == EXPECTED_TYPES
+assert Counter(unit['status'] for unit in units) == EXPECTED_STATUSES
+assert [(unit['id'], unit['p'], unit['q'], unit['t']) for unit in units] == [
+    (unit['id'], unit['p'], unit['q'], unit['t']) for unit in boundaries['units']
+]
 
-for unit in units:
-    assert unit['id'].startswith(f"df-p{unit['p']}-")
-    assert unit['kind'] in {'text', 'visual'}
-    assert unit['translation'] and unit['typeLabel'] and len(unit['prompts']) == 4
-    assert len({prompt['label'] for prompt in unit['prompts']}) == 4
-
+mapped, excluded = [], []
 for page in range(5, 11):
+    page_units = [unit for unit in units if unit['p'] == page]
+    assert [unit['id'] for unit in page_units] == [f'p{page}-u{index}' for index in range(1, EXPECTED_SOURCE[page] + 1)]
     parser = SourceParser(); parser.feed(pages[page - 1])
     source = norm(' '.join(parser.text))
     cursor = 0
-    for unit in (item for item in units if item['p'] == page):
-        if unit['kind'] == 'visual':
-            required_classes = re.findall(r'\.([a-zA-Z0-9_-]+)', unit['visualSelector'])
-            assert all(parser.classes[name] for name in required_classes), f"missing visual target class: {unit['id']} {unit['visualSelector']}"
-            nth = re.search(r'nth-child\((\d+)\)', unit['visualSelector'])
-            if nth: assert parser.classes['story-frame'] >= int(nth.group(1)), f"missing storyboard frame: {unit['id']}"
-            continue
+    for unit in page_units:
+        assert unit['kind'] == 'text'
+        assert unit['q'] == unit['excerpt'] and unit['translation']
+        assert unit['typeLabel'] and unit['status'] in EXPECTED_STATUSES
+        assert [prompt['label'] for prompt in unit['prompts']] == PROMPTS
+        assert all(prompt['text'] for prompt in unit['prompts'])
+        assert unit['componentCount'] == len(unit['componentIds']) > 0
+        assert len(unit['legacyKeys']) >= len(unit['componentIds'])
+        mapped.extend(unit['componentIds'])
+        excluded.extend(item['analysisId'] for item in unit['documentedExclusions'])
         needle = norm(unit['excerpt'])
         position = source.find(needle, cursor)
-        assert position >= 0, f"missing/inverted text unit: {unit['id']} {unit['excerpt']!r} after {cursor}"
+        assert position >= 0, f"missing/inverted source unit: {unit['id']} {unit['excerpt']!r} after {cursor}"
         cursor = position + len(needle)
+        for selector in unit['relatedVisualSelectors']:
+            required_classes = re.findall(r'\.([a-zA-Z0-9_-]+)', selector)
+            assert all(parser.classes[name] for name in required_classes), f"missing visual target: {unit['id']} {selector}"
+            nth = re.search(r'nth-child\((\d+)\)', selector)
+            if nth: assert parser.classes['story-frame'] >= int(nth.group(1))
+
+assert len(mapped) == 424 and len(set(mapped)) == 424
+assert len(excluded) == 4 and len(set(excluded)) == 4
+assert len(set(mapped + excluded)) == 428
+assert ledger['total'] == 219 and ledger['byPage'] == {str(k):v for k,v in EXPECTED_SOURCE.items()}
+assert ledger['clauseAnalysisTotal'] == 428
+assert ledger['clauseAnalysisByPage'] == {str(k):v for k,v in EXPECTED_ANALYSIS.items()}
+assert len(ledger['units']) == 219 and len(ledger['clauseAnalysisInventory']) == 428
+assert {item['id'] for item in ledger['clauseAnalysisInventory']} == set(mapped + excluded)
+assert Counter(item['disposition'] for item in ledger['clauseAnalysisInventory']) == {
+    'learner-facing analysis':424, 'documented administrative exclusion':4
+}
+assert ledger['reviewStatus'] == {'nativeReader':'NOT RUN', 'studentWithoutMarkingScheme':'NOT RUN', 'projectOwner':'NOT RUN'}
+assert ledger['certification'] == 'UNCERTIFIED'
 
 index = (ROOT / 'paper3/2023-b2/curation/index.html').read_text(encoding='utf-8')
-assert 'const sourceUnits23Meta = ' in index and '"total": 428' in index
+shell = (ROOT / 'paper3/2023-b2/curation/reference-shell.js').read_text(encoding='utf-8')
+assert 'const sourceUnits23Meta = ' in index and '"total": 219' in index and '"clauseAnalysisTotal": 428' in index
 assert 'Stage 4 已完成；Stage 5 尚未開放。' in index
-assert 'curation-authority-analysis' in index
-assert 'curation-visual-target' in index
+assert 'curation-authority-analysis' in index and 'curation-visual-target' in index
 assert 'review-emoticon-smile' in index and 'review-emoticon-wink' in index
 assert 'Sources of materials used in this paper will be acknowledged' in index
+assert 'migrateGuideDoneKeys23' in shell and 'row.componentIds.every' in shell
 assert "readerStore23.getItem('cur23-translation')==='1'" in index
 assert "readerStore23.setItem('cur23-translation',lang?'1':'0')" in index
 assert '\nrender();\n' not in units_text
 
-print('PASS: 428 Stage 4 units, source order, visual targets, schema, gating and embedded reader verified.')
+print('PASS: 219 whole-source Stage 4 units, 428 reconciled analyses, source order, visuals, schema, migration and gating verified.')

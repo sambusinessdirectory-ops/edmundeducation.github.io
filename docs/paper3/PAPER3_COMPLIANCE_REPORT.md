@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2019-complete-stage3-notes-plus-2022-stage4-objective-plus-2023-cue-disclosure-20261203-v4`
+Compliance revision: `paper3-2019-complete-stage3-notes-plus-2022-stage4-objective-plus-2023-source-units-20261203-v5`
 
 ## 2021 B2 complete production release
 
@@ -826,23 +826,24 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2023-CUMULATIVE-GATE`: a fresh browser enters Stage 2, Stage 3, Stage 4 and Stage 5 separately from blank storage without intermediary Next actions, checks all prerequisite counts and notes, reloads immediately on Stage 5, and verifies the same cumulative state. The complete pre-existing 2023 source, transcript, sentence-alignment, Podcast and atomic-unit audits pass in Chromium, Firefox and WebKit.
 
 
-## 2023 B2 — 428-unit Stage 4 authority replacement
+## 2023 B2 — 219 whole-source Stage 4 correction
 
-- Release: `2023-b2-stage4-authority-v1`.
-- Scope: the user-approved clause-by-clause authority replaces only Stage 4 with 428 atomic units across Data File pages 5–10. Stages 1–3 remain cumulative; Stage 5 is explicitly unavailable.
-- Provenance: authority SHA-256 `be8b8c23eb9e36a0be9c255c33657ec8eb3f5bbea9b2aea3cd1b41808ed8fdaf`; artifact status `UNCERTIFIED`; native-reader, student-without-marking-scheme and project-owner reviews are `NOT RUN`.
-- `P3-2023-STAGE4-INDEX`: generated production reader embeds all 428 units, restored page-10 visual furniture and the Stage 5 gate.
-- `P3-2023-STAGE4-LESSON`: descriptive `sourceUnitId` values own Stage 4 progress while prior stage key paths remain unchanged.
-- `P3-2023-STAGE4-SHELL`: the learner card exposes exact source/visual observation, Traditional Chinese, type, answer status and exactly four authority prompts.
-- `P3-2023-STAGE4-CURATION-STYLES`: authority answer status and prompt hierarchy have explicit readable treatments.
-- `P3-2023-STAGE4-CONTROLLER`: direct Stage 4 preserves prerequisites; final completion persists and cannot enter Stage 5, including after reload.
-- `P3-2023-STAGE4-LAYOUT`: page 10 restores both emoticons, the end notice, source acknowledgement and footer; all visual selector classes exist.
-- `P3-2023-STAGE4-NATIVE-STYLES`: visual focus, page-10 furniture and reduced-motion styles are present without colour-only meaning.
-- `P3-2023-STAGE4-SOURCE-FOCUS`: route visits and returns request visible smooth motion, with immediate positioning for reduced-motion users.
-- `P3-2023-STAGE4-UNITS`: 428 unique IDs, `62/40/71/61/90/104` page totals, `35/99/55/1/167/71` type totals, 414 text units, 14 visual units and four prompts per unit pass the exhaustive static validator.
-- `P3-2023-STAGE4-LEDGER`: the complete generated evidence ledger retains source/page/target/translation/type/status/prompts/order and authority digest for every unit.
-- `P3-2023-STAGE4-CROSS-BROWSER-GATE`: the deployment browser gate now requires the 428-unit authority, all text/visual targets through real Next routing, the final Stage 4 stop, locked Stage 5, and the unchanged cross-browser Stage 1–3 Podcast contracts.
-- Verification: `test-2023-b2-stage4-ledger.py`, JavaScript syntax, Python compilation, `git diff --check`, and the pre-existing 49/49 verbatim/provenance audit pass. Safari 18.5 then passes fresh direct entry, keyboard navigation, first/middle/final reload, 428 units forward and reverse, page-6→page-8→page-6 detour/return, spotlight/translation restoration, the final Stage 5 gate, zero captured browser errors, and 15 wide-desktop screenshots. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`.
+- Release: `2023-b2-stage4-v8-source-units-v1`.
+- Scope: Stage 4 now follows the Golden Manual v8.2 reviewed inventory of 219 whole-source learner units across Data File pages 5–10: `28/21/46/27/47/50`. Stages 1–3 remain cumulative; Stage 5 is explicitly unavailable.
+- Provenance: deep-analysis authority SHA-256 `be8b8c23eb9e36a0be9c255c33657ec8eb3f5bbea9b2aea3cd1b41808ed8fdaf`; boundary-manifest SHA-256 `5c0d823110c7c62a13031236586d06af689f683e4b8919849a4446c87625b60a`; artifact status `UNCERTIFIED`; native-reader, student-without-marking-scheme and project-owner reviews are `NOT RUN`.
+- Reconciliation: all 428 supplied clause/fragment/visual analyses remain accounted for exactly once. 424 are shown inside their whole-source unit’s four prompts; four page-footer publication fragments are documented administrative exclusions under `p10-u50`.
+- `P3-2023-STAGE4-INDEX`: the deterministic reader embeds 219 whole-source units, 428 reconciled analyses, the continuous six-page source surface, cumulative Stages 1–3 and the locked Stage 5 boundary.
+- `P3-2023-STAGE4-LESSON`: descriptive `sourceUnitId` values continue to own Stage 4 progress while prior-stage key paths remain unchanged.
+- `P3-2023-STAGE4-SHELL`: each learner card exposes the exact whole source, Traditional Chinese translation, one primary type, one answer status and exactly four prompts. Old fragment completion marks a merged unit complete only when every displayed component had been completed.
+- `P3-2023-STAGE4-CURATION-STYLES`: authority answer status and prompt hierarchy retain explicit readable treatments.
+- `P3-2023-STAGE4-CONTROLLER`: direct Stage 4 preserves prerequisites; final completion persists and cannot enter Stage 5.
+- `P3-2023-STAGE4-LAYOUT`: the authentic source surface retains both emoticons, the end notice, source acknowledgement and footer; all 14 attached visual selectors exist.
+- `P3-2023-STAGE4-NATIVE-STYLES`: visual focus, page-10 furniture and reduced-motion styles remain present without colour-only meaning.
+- `P3-2023-STAGE4-SOURCE-FOCUS`: Dante’s delivery-company clue visibly visits the later email and returns to the original sentence; reduced-motion users retain immediate positioning.
+- `P3-2023-STAGE4-UNITS`: 219 unique `pN-uN` IDs, exact page/type/status totals, 14 attached visual relationships, four prompts each and legacy aliases pass the exhaustive validator.
+- `P3-2023-STAGE4-LEDGER`: the generated ledger contains both the 219 learner-facing units and complete 428-entry analysis inventory, including exact ownership and documented exclusions.
+- `P3-2023-STAGE4-CROSS-BROWSER-GATE`: the deployment gate requires the 219-unit inventory, every whole-source target through real Next routing, the visit/return journey, final Stage 4 stop, locked Stage 5 and unchanged cross-browser Stage 1–3 Podcast contracts.
+- Local verification: generator reconciliation, JavaScript syntax, deterministic embedding and `test-2023-b2-stage4-ledger.py` pass. Bundled Chromium then traverses all 219 units with zero target/schema failures, asserts the omitted Archie lines and whole-sentence boundary, verifies page 6→8→6 visit/return, checks all-components-required save migration and stops at the locked Stage 5 boundary. The full range-audio Chromium/Firefox/WebKit CI gate remains required before publication. Human reviews remain `NOT RUN`, so the artifact remains `UNCERTIFIED`.
 
 
 ## 2023 B2 — continuous six-page Stage 4 source surface
@@ -854,8 +855,8 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2023-STAGE4-SHELL`: Stage 4 now mounts Data File pages 5, 6, 7, 8, 9 and 10 together, in printed order, and decorates each page without removing the others.
 - `P3-2023-STAGE4-CONTROLLER`: all six pages receive their current cumulative stamps and clickable source targets after every Stage 4 move.
 - `P3-2023-STAGE4-SOURCE-FOCUS`: the active exact text/visual target controls Next and Previous motion; detours focus only the destination header, then return to the original sentence. Reduced-motion users receive immediate positioning.
-- Browser evidence: Safari 18.5 verifies six present and visible pages at the first, middle and final saved positions; page 5→6 Next movement changes the scroll position visibly and settles the page-6 target inside the readable viewport; page 6→8→6 detour/return retains all pages; 428 steps pass forward and reverse; reloads preserve the correct active page; 15 screenshots were visually reviewed; no browser errors occurred.
-- Content and gate preservation: the authority remains 428 units with the same page/type/status totals, Stages 1–3 remain cumulative and Stage 5 remains locked. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`; the artifact therefore remains `UNCERTIFIED`.
+- Browser evidence for the continuous-surface release verified all six pages, boundary movement and the page 6→8→6 detour/return. The current 219-unit correction retains that controller and updates the deployment gate to traverse the corrected sequence before publication.
+- Content and gate preservation: the current authority is 219 learner-facing whole-source units with all 428 analyses reconciled; Stages 1–3 remain cumulative and Stage 5 remains locked. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`; the artifact therefore remains `UNCERTIFIED`.
 
 
 ## 2023 B2 — related-audio disclosure and transcript annotations
@@ -868,7 +869,7 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2023-PODCAST-V6-FOCUS`: the fallback cue-focus layer still highlights and scrolls to the destination field but no longer opens its related-audio disclosure.
 - `P3-2023-CUMULATIVE-PODCAST`: the V7 owner likewise keeps cue focus separate from disclosure state; restored audio and Cue 1–17 transitions cannot open a section.
 - `P3-2023-STAGE4-INDEX`: the deterministic single-file reader was rebuilt from the corrected source modules.
-- Browser gate: the Safari journey seeds all six faulty legacy open keys, requires six default-closed controls labelled `顯示相關錄音內容`, drives the V7 owner to Cue 17, requires Viewer’s Choice to remain closed, and permits only a trusted summary click to open and persist it. The Chromium/Firefox/WebKit release gate independently requires the same closed initial state and checks Cue 17 after the real 17-cue audio journey. Local browser execution for this revision is `NOT RUN` because Playwright is unavailable in the worktree; publication must remain blocked until the deployment workflow executes the cross-browser gate successfully. Static compliance, the 428-unit ledger, the 49/49 provenance audit, JavaScript syntax and the explicit no-`details.open=true` mutation audit pass locally.
+- Browser gate: the Safari journey seeds all six faulty legacy open keys, requires six default-closed controls labelled `顯示相關錄音內容`, drives the V7 owner to Cue 17, requires Viewer’s Choice to remain closed, and permits only a trusted summary click to open and persist it. The Chromium/Firefox/WebKit release gate independently requires the same closed initial state and checks Cue 17 after the real 17-cue audio journey. The focused 219-unit Chromium Stage 4 journey passes locally; the full range-audio cross-browser journey remains for CI because the local server does not match CI’s range-capable audio server. Static compliance, the 219-unit/428-analysis ledger, the 49/49 provenance audit, JavaScript syntax and the explicit no-`details.open=true` mutation audit pass locally.
 - Review status: this release changes only the projection of existing approved classifications. Native-reader, student-without-marking-scheme and project-owner reviews were not newly performed and remain `NOT RUN`; the artifact remains `UNCERTIFIED`.
 
 
