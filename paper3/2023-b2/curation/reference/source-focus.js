@@ -34,10 +34,14 @@
     if (!frame) frame = requestAnimationFrame(position);
   }
   function routeCue(){return E('refs').querySelector('[data-destination]')}
+  function clearRouteArrow(){
+    routeArrow.hidden=true;routeCallout.hidden=true;routePath.removeAttribute('d');
+    routeArrow.classList.remove('is-drawing','is-faded');routeCallout.classList.remove('is-faded');lastArrowKey='';
+  }
   function updateRouteArrow(rects){
     const cue=routeCue(),phase=routePhase();
     if(!opened||!cue||!rects.length||![0,3].includes(rows[i].stage)){
-      routeArrow.hidden=true;routeCallout.hidden=true;lastArrowKey='';return;
+      clearRouteArrow();return;
     }
     const r={left:Math.min(...rects.map(x=>x.left)),right:Math.max(...rects.map(x=>x.right)),top:Math.min(...rects.map(x=>x.top)),bottom:Math.max(...rects.map(x=>x.bottom))};
     if(r.bottom<148||r.top>innerHeight-70){routeArrow.hidden=true;routeCallout.hidden=true;return;}
@@ -106,6 +110,7 @@
   const update = update23;
   update23 = function(force=false) {
     update(force);
+    if(!opened||!routeCue()||![0,3].includes(rows[i].stage))clearRouteArrow();
     const row=rows[i], key=[opened,i,diag.open,visitIndex,lang,routePhase(),row.stage===2?$s('#curation-step-jump').textContent:''].join('|');
     if (key!==lastStep || force) {
       const guide=$s('#curation-explanation'), target=native.querySelector('mark.target');
