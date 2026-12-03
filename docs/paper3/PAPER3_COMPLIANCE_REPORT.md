@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2023-b2-no-cue-auto-open-20261203-v4`
+Compliance revision: `paper3-2022-stage4-plus-2023-cue-disclosure-20261203-v1`
 
 ## 2021 B2 complete production release
 
@@ -393,30 +393,38 @@ Detailed evidence:
 
 Stage 5 is now immediately accessible and opens the paper's existing Question-Answer Book writing pages (Tasks 8–10). This access change does not fabricate a Stage 5 teaching/model-answer system: the learner-owned answer fields remain unchanged, and all Stage 1–4 progress remains preserved when moving between stages.
 
-## 2022 B2 Super Curation V4 — Stage 2/3 corrected permanent review candidate
+## 2022 B2 Super Curation — atomic Stage 4 live release
 
-- Status: the corrected candidate passes local implementation, authentic-media, nine-speed, restore, completion and parity gates. Human native-reader, student-without-marking-scheme and project-owner reviews are `NOT RUN`, so it remains an `UNCERTIFIED` review candidate. Publication and cache-busted live identity are pending this protected release.
-- Intended permanent route after the protected release gate: `/paper3/2022-b2/?curation=1`.
+- Status: **IMPLEMENTED · LIVE AUTOMATED VERIFICATION PASS · UNCERTIFIED**.
+- Permanent route: `https://edmundeducation.com/paper3/2022-b2/?curation=1`.
+- Protected release evidence: PR `#311`, merge `dd0e8f766d2182cec625c70519461d11915a47b6`, production workflow `46950986160` **PASS**.
+- Scope: preserve the verified 29-step Stage 1, eight-step Stage 2 and 105-step Stage 3 systems; replace Stage 4 with the audited pages 5–11 source route; keep Stage 5 locked and keep all model answers hidden.
 
-This candidate replaces the reduced 2022 adapter with the accepted 2025 interaction architecture while retaining authentic 2022 paper content and configuration. It provides the five-stage state controller, exact stage navigation and reverse projection, a single-owner podcast state machine, cue-boundary completion, transcript following, evidence banking and return routes, source preview, model-source connections, five save slots, validated import, viewport fitting, keyboard operation and reduced-motion equivalents. Paper-specific source records, stable IDs, routes, cue timings, fields and essay links were regenerated for 2022 rather than copied from the 2025 paper.
+The Stage 4 authority contains 212 learner units: 190 exact textual units and 22 visual units. Every unit has one primary Type 1–6 classification, one approved answer decision, Traditional Chinese guidance and exactly four approved prompts. The runtime adds four source visit/return pairs and one terminal audit, producing 221 Stage 4 steps. Only reached, answer-usable evidence enters the bank: Task A 19, Task B 17 and Task C 21. The final transaction remains in Stage 4 and cannot reveal Stage 5.
 
-The Stage 2/3 follow-up removes the invented Task A/B/C checkbox fieldset from Stage 2, aligns the authentic note sheet on Stage 3 rail entry, projects crossed cues/notes/marks in both seek directions, limits Type 6 rejection ink to English transcript copy, restores transcript/pin/speed preferences without autoplay, and makes the final Stage 3 transaction complete 105/105 while remaining in Stage 3. The full cue ledger, 105-step map, implementation report and nine wide screenshots are committed under `docs/paper3/2022_B2_STAGE3_*` and `docs/paper3/screenshots/2022-b2-stage3-followup/`.
+The source matcher now preserves punctuation and fails closed when an exact source phrase, split metadata line or visual selector cannot be bound. Thirteen audited source-layout exceptions—quotation marks, bullet line breaks, split meeting metadata and one split date/venue unit—are recorded as source-exact matching overrides rather than approximate regular expressions. Original paper wording remains visible; the third-party analysis is not presented as official source authority.
 
-### 2022 V4 governed implementation evidence
+### 2022 Stage 4 governed implementation evidence
 
 | Evidence ID | File | SHA-256 | Automated verification |
 |---|---|---|---|
-| `P3-2022-V4-ANALYSIS-DATA` | `paper3/2022-b2/sentence-analysis-data.js` | `5173841dcb486d5c2d160797e2253e77e1007485f758492408ff7ce594b68cd3` | 342 reviewed records; zero missing browser bindings or provisional statuses; exactly four prompts per learner-facing textual unit |
-| `P3-2022-V4-CONTROLLER` | `paper3/2022-b2/super-curation-v4.js` | `2718a923caa506ae26ede6a3ea326badb5b014cffe9e7c37585efd10084c2e8a` | Chromium and Firefox passed 29 Boss, 8 classification, 105 podcast, 230 data and 121 writing steps; Stage 2 prompt removal, note-sheet entry, seek projection, Type 6 strike scope, first/middle/final reload, restored display/audio preferences and stop-before-Stage-4 completion passed |
-| `P3-2022-V4-STYLES` | `paper3/2022-b2/super-curation.css` | `7b26bc1816355bb45f0cf05f6f0a5e8683bd4e3492523d6d2730322b82d93551` | 1440/1600 desktop parity, 390x844 no-overflow, semantic colours, transcript sections, copy-only Type 6 ink, navy source-use and reduced-motion checks passed |
-| `P3-2022-V4-BUILD-INTEGRATION` | `tools/add-paper3-study-support.py` | `93aad62f30fc98a5ba35863fe95495b7c4da71a44ad46197295b19b8c6bb4824` | Isolated production transform loads reviewed 2022 data before the V4 controller with `20261203-stage23` cache-busted URLs and no V3 runtime reference |
+| `P3-2022-STAGE4-ATOMIC-DATA` | `paper3/2022-b2/stage4-data.js` | `7773df0c165af8bf2deef6e53873e3aa2977193426f97ca0e3b6b5645bf86d06` | 212 records; 190 text + 22 visual; four prompts per unit; four routes; A19/B17/C21 bank eligibility |
+| `P3-2022-V4-CONTROLLER` | `paper3/2022-b2/super-curation-v4.js` | `9729cd2e61ba266d1da4dcd9e3c4b77b58e0591011e4a9d1c5693dbc5ee4c9fe` | Chromium and Firefox pass 221 Stage 4 steps, exact source binding, route/return, rewind, reload, slots, sanitisation, keyboard and the Stage 5 lock |
+| `P3-2022-V4-STYLES` | `paper3/2022-b2/super-curation.css` | `76657ce94ee43efc7fe5f622b5dba8caa28144f4edf1cc01b33cd93bd9aaa70b` | Desktop reference geometry, 390×844 mobile fit, semantic Type/task treatments, source stamps and disabled Stage 5 presentation |
+| `P3-2022-V4-BUILD-INTEGRATION` | `tools/add-paper3-study-support.py` | `677ffce0f2e543267538cb5eec0d842fd2f5bc74c9578b3b093c3cdbb39401ef` | Production transform loads `stage4-data.js` before the controller with the `20261203-stage4` cache key |
+| `P3-2022-STAGE4-AUDIT-MANIFEST` | `tools/paper3/2022-b2-stage4-audit/stage4-audit-manifest.json` | `9c5c22e62edd0e7a0b6ae54b3787467c40fa7186533de6d60f545de5bf7808a6` | Source, unit, release, test, screenshot and truthful human-gate status in one machine-readable record |
+| `P3-2022-STAGE4-SCREENSHOTS` | `tools/paper3/2022-b2-stage4-audit/screenshots/SCREENSHOT_MANIFEST.json` | `0513b0672d7b2d6c0bdc96bd420118d9bf09ee2bcddd1e542ef870fec9e93d3c` | All 14 required 1900×1080 states, Stage 5 locked in every capture, zero page/console errors, agent visual inspection 14/14 |
+| `P3-2022-STAGE4-CAPTURE` | `tools/capture-2022-b2-stage4-deliverables.cjs` | `90c2778610082d0b72cf92f3338c497d46aad3704e2aca7805890de033efd970` | Reproducible permanent-route capture journey including real evidence-bank revisit activation |
+| `P3-2022-PART5-PLAN` | `tools/paper3/2022-b2-stage4-audit/PART5_PLAN.md` | `2111c70d984565dca3707e4218e8ad82929d5b178567f03d3062c0c2532c6c4b` | Concise Part 5 plan; no Stage 5 code or model content implemented |
 
-### 2022 V4 test evidence and limits
+### 2022 Stage 4 verification and limits
 
-- `tools/test-2022-b2-super-curation-v4.cjs`: passed in Chromium and Firefox with 342 atomic analysis records and 97 complete transcript units.
-- `tools/test-2022-b2-vs-2025-parity.cjs`: passed matched 2022/2025 architecture and reader-geometry comparisons.
-- Real 2022 audio boundary suite: passed 8/8 full cue replays and 72/72 endpoint-rate stops across all nine supported speeds, plus manual pause/resume, Previous during playback, rapid repeated Replay without duplicate note writes and natural media end.
-- Publication is not represented as Golden Manual certification. The three required human review/approval gates listed above remain `NOT RUN`; the deployed page is a stable review surface for completing them.
+- `tools/test-2022-b2-super-curation-v4.cjs`: **PASS** in Chromium and Firefox. It verifies all 212 records, exact binding, 221 route steps, evidence eligibility, source stamps, forward/rewind projection, first/middle/final reload, five slots, keyboard, reduced motion, mobile fit and the permanent Stage 5 lock.
+- `tools/test-2022-b2-vs-2025-parity.cjs`: **PASS**. It compares fixed rail/dock/bank geometry and the player, transcript, preview, route, resize handles, masks, save slots and keyboard contracts with the actual 2025 implementation.
+- `tools/test-2022-b2-real-audio-boundaries.cjs`: **PASS** for 8/8 full authentic cue replays and 72/72 endpoint-rate stops across all nine supported speeds.
+- Fourteen required Stage 4 browser screenshots were recaptured from the permanent live route at 1900×1080: first step, representative A/B/C evidence, multi-task evidence, update/correction, rejection, classification revision, detour, return, bank revisit, final audit, spotlight and non-spotlight. The capture harness passed with Stage 5 locked and zero page/console errors; all 14 images passed agent visual inspection. Formal human visual review remains `NOT RUN`.
+- `tools/paper3/2022-b2-stage4-audit/UNIT_CHANGE_REGISTER.md` records the defect status, implemented correction and automated evidence for all 212 units; no earlier unit was presumed correct.
+- Four goal-listed annotated PDFs were unavailable after checks of the named paths, wider Codex output tree, Downloads and local file index; they are not claimed as read. Formal native-reader review, student-without-marking-scheme review and project-owner approval remain `NOT RUN`; certification remains `UNCERTIFIED`.
 
 ## 2012 B2 Super Curation — complete five-stage production release
 

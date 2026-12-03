@@ -2,12 +2,13 @@
   "use strict";
   const data = window.EDMUND_2022_B2_CURATION;
   const analysis = window.EDMUND_2022_B2_ANALYSIS;
-  if (!data || !analysis?.records || document.body.dataset.reader !== "2022-b2") return;
+  const stage4 = window.EDMUND_2022_B2_STAGE4;
+  if (!data || !analysis?.records || !stage4?.records || document.body.dataset.reader !== "2022-b2") return;
   if (window.__EDMUND_2022_CURATION_V4_MOUNTED__) return;
   window.__EDMUND_2022_CURATION_V4_MOUNTED__ = true;
-  const VERSION = "2022-b2-super-curation-v4",
-    STORAGE = "edmund-paper3-2022-b2-curation-v4",
-    LEGACY = "edmund-paper3-2022-b2-curation-v3";
+  const VERSION = "2022-b2-super-curation-v5-stage4",
+    STORAGE = "edmund-paper3-2022-b2-curation-v5-stage4",
+    LEGACY = "edmund-paper3-2022-b2-curation-v4";
   const chapters = [
     {
       id: "boss",
@@ -110,7 +111,7 @@
   }
   function atomicSource() {
     const out = [];
-    for (let page = 1; page <= 11; page++) {
+    for (let page = 1; page <= 4; page++) {
       const root = $("#page-" + page + " .native-document");
       if (!root) continue;
       let ordinal = 0;
@@ -208,7 +209,7 @@
   function bindReviewedUnits(nativeUnits) {
     const claimed = new Set();
     const bindings = [];
-    const records = analysis.records.filter((record) => record.section !== "podcast");
+    const records = analysis.records.filter((record) => ["situation", "listening-notes", "boss-letter"].includes(record.section));
     for (const record of records) {
       const page = sectionPages[record.section];
       const candidates = nativeUnits.filter((unit) => unit.page === page && !claimed.has(unit));
@@ -268,9 +269,137 @@
     return record;
   }
 
+  function stage4Index(root) {
+    const chars = [], map = [], nodes = [];
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        return node.parentElement?.closest(".translation,.reference-scan,.native-label,script,style,textarea")
+          ? NodeFilter.FILTER_REJECT
+          : NodeFilter.FILTER_ACCEPT;
+      },
+    });
+    let node;
+    const addSpace = (source, offset) => {
+      if (chars.length && chars.at(-1) !== " ") {
+        chars.push(" ");
+        map.push({ node: source, offset });
+      }
+    };
+    while ((node = walker.nextNode())) {
+      nodes.push(node);
+      for (let offset = 0; offset < node.data.length; offset++) {
+        const normalized = node.data[offset]
+          .normalize("NFKC")
+          .replace(/[’‘]/g, "'")
+          .replace(/[“”]/g, '"')
+          .replace(/[‐‑‒–—]/g, "-");
+        for (const character of normalized) {
+          if (/\s/.test(character)) addSpace(node, offset);
+          else {
+            chars.push(character.toLowerCase());
+            map.push({ node, offset });
+          }
+        }
+      }
+      addSpace(node, node.data.length);
+    }
+    return { root, text: chars.join("").trimEnd(), map, nodes };
+  }
+  function stage4Canonical(value) {
+    return String(value || "")
+      .normalize("NFKC")
+      .toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[‐‑‒–—]/g, "-")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+  function wrapStage4Plan(plan) {
+    if (plan.visual) {
+      const target = document.querySelector(plan.record.target.selector);
+      if (!target) throw new Error(`Stage 4 visual target missing: ${plan.record.id}`);
+      target.classList.add("curation-visual-item");
+      if (target.tabIndex < 0) target.tabIndex = 0;
+      target.setAttribute("role", "button");
+      target.dataset.stage4Ids = [target.dataset.stage4Ids, plan.record.id].filter(Boolean).join(" ");
+      return { target, fragments: [target] };
+    }
+    const fragments = [];
+    for (const segment of [...plan.segments].reverse()) {
+      const segmentFragments = [];
+      const startIndex = plan.index.nodes.indexOf(segment.start.node);
+      const endIndex = plan.index.nodes.indexOf(segment.end.node);
+      for (let nodeIndex = endIndex; nodeIndex >= startIndex; nodeIndex--) {
+        const node = plan.index.nodes[nodeIndex];
+        if (!node?.isConnected) continue;
+        const from = nodeIndex === startIndex ? segment.start.offset : 0;
+        const to = nodeIndex === endIndex ? segment.end.offset + 1 : node.data.length;
+        if (to <= from) continue;
+        const range = document.createRange();
+        range.setStart(node, from);
+        range.setEnd(node, Math.min(to, node.data.length));
+        const span = make("span", "sentence-item curation-stage4-fragment");
+        span.dataset.stage4Id = plan.record.id;
+        span.append(range.extractContents());
+        range.insertNode(span);
+        segmentFragments.unshift(span);
+      }
+      fragments.unshift(...segmentFragments);
+    }
+    if (!fragments.length) throw new Error(`Stage 4 text target could not be wrapped: ${plan.record.id}`);
+    const target = fragments[0];
+    target.tabIndex = 0;
+    target.setAttribute("role", "button");
+    target.dataset.curationUnit = plan.record.id;
+    fragments.slice(1).forEach((fragment) => fragment.setAttribute("aria-hidden", "true"));
+    return { target, fragments };
+  }
+  function bindStage4Records() {
+    if (stage4.records.length !== 212) throw new Error(`Stage 4 record count mismatch: ${stage4.records.length}`);
+    const indexes = new Map();
+    const cursors = new Map();
+    const plans = [];
+    for (const record of stage4.records) {
+      if (record.unitKind === "visual") {
+        plans.push({ record, visual: true });
+        continue;
+      }
+      let index = indexes.get(record.sourceId);
+      if (!index) {
+        const root = document.querySelector(record.target.scope);
+        if (!root) throw new Error(`Stage 4 source scope missing: ${record.sourceId}`);
+        index = stage4Index(root);
+        indexes.set(record.sourceId, index);
+      }
+      let cursor = cursors.get(record.sourceId) || 0;
+      const segments = [];
+      let matchCount = 0;
+      for (const phrase of record.matchPhrases || [record.exactPhrase]) {
+        const wanted = stage4Canonical(phrase);
+        let at = index.text.indexOf(wanted, cursor);
+        if (at < 0) at = index.text.indexOf(wanted);
+        if (at < 0) throw new Error(`Stage 4 exact phrase not found: ${record.id} · ${phrase}`);
+        const occurrences = [];
+        for (let found = index.text.indexOf(wanted); found >= 0; found = index.text.indexOf(wanted, found + 1)) occurrences.push(found);
+        const start = index.map[at], end = index.map[at + wanted.length - 1];
+        if (!start || !end) throw new Error(`Stage 4 phrase map missing: ${record.id}`);
+        segments.push({ start, end, matchOffset: at });
+        matchCount += occurrences.length;
+        cursor = at + wanted.length;
+      }
+      plans.push({ record, index, segments, visual: false, matchCount });
+      cursors.set(record.sourceId, cursor);
+    }
+    const bindings = new Map();
+    for (const plan of [...plans].reverse()) bindings.set(plan.record.id, { ...plan, ...wrapStage4Plan(plan) });
+    return stage4.records.map((record) => bindings.get(record.id));
+  }
+
   upgradeReader();
   const nativeUnits = atomicSource(),
     units = bindReviewedUnits(nativeUnits),
+    stage4Units = bindStage4Records(),
     steps = { boss: [], categorize: [], podcast: [], data: [], writing: [] };
   for (const u of units) {
     const record = u.record;
@@ -291,8 +420,57 @@
         title: u.page === 4 ? "Boss letter · 逐句拆解" : "Data File · 原子取證",
       };
     if (u.page === 4) steps.boss.push({ ...base, chapter: "boss" });
-    else steps.data.push({ ...base, chapter: "data", noteHeading: u.page === 3 });
   }
+  const stage4Routes = new Map(stage4.routes.map((route) => [route.triggerStepId, route]));
+  for (const binding of stage4Units) {
+    const record = binding.record;
+    const routeRecord = stage4Routes.get(record.id);
+    const routeDocument = routeRecord ? stage4.documents.find((document) => document.id === routeRecord.toSource) : null;
+    steps.data.push({
+      id: record.id,
+      chapter: "data",
+      stage4: true,
+      sourceId: record.sourceId,
+      target: binding.target,
+      fragments: binding.fragments,
+      page: record.page,
+      quote: record.exactPhrase,
+      translation: record.translation,
+      answerStatus: record.decision,
+      prompts: record.prompts,
+      record: { ...record, analysis: record.prompts[1]?.text || record.decision },
+      type: record.type,
+      task: record.bankTask,
+      bankTask: record.evidence.addToBank ? record.bankTask : null,
+      addToBank: record.evidence.addToBank,
+      sourceStamp: record.sourceStamp,
+      order: record.order,
+      title: record.heading,
+      matchCount: binding.matchCount || 1,
+      route: routeRecord && routeDocument ? { page: routeDocument.page, task: routeDocument.tasks[0] || null, name: routeDocument.title, sourceId: routeDocument.id, routeId: routeRecord.id, returnSourceId: routeRecord.returnTo } : null,
+    });
+  }
+  steps.data.push({
+    id: "2022-data-final-evidence-audit",
+    chapter: "data",
+    stage4: true,
+    finalAudit: true,
+    page: 11,
+    target: $("#page-11 .source-end") || $("#page-11 .diamond-minutes"),
+    quote: "Stage 4 evidence audit · 212 source units reviewed",
+    translation: "第四階段證據核對：212 個文字及視覺單位已逐一判讀。",
+    answerStatus: "stage-complete-no-model-reveal",
+    prompts: [
+      { label: "先定位", text: "確認閱讀範圍只包括 Data File 第 5 至 11 頁。" },
+      { label: "再判讀", text: "核對可用證據、語氣線索、更新、改正及明確排除的資料。" },
+      { label: "答案動作", text: "證據庫只保留已到達而且真正可用的 Task A、B、C 資料。" },
+      { label: "最後核對", text: "完成 Stage 4；Stage 5 範文及完整答案仍然鎖定。" },
+    ],
+    type: 5,
+    task: null,
+    bankTask: null,
+    title: "最終證據核對 · 不進入範文",
+  });
   for (const chapter of ["boss", "data"])
     for (let i = steps[chapter].length - 1; i >= 0; i--) {
       const cue = steps[chapter][i];
@@ -303,6 +481,8 @@
         {
           id: "route-visit-" + cue.id,
           chapter,
+          stage4: chapter === "data",
+          sourceId: cue.route.sourceId,
           routeVisit: true,
           routeFrom: cue.id,
           route: cue.route,
@@ -317,6 +497,8 @@
         {
           id: "route-return-" + cue.id,
           chapter,
+          stage4: chapter === "data",
+          sourceId: cue.sourceId,
           routeReturn: true,
           routeFrom: cue.id,
           route: cue.route,
@@ -509,6 +691,7 @@
     );
   const models = make("section", "curation-models curation-model-essay");
   models.id = "curation-models";
+  models.hidden = true;
   const essaySourceMap = {
     "A-2": ["source-2022-page-5-028-01"],
     "A-3": ["source-2022-page-6-063-01"],
@@ -663,9 +846,14 @@
   ];
   for (const step of [...steps.boss, ...steps.data]) {
     if (step.routeVisit || step.routeReturn) continue;
-    step.target.dataset.curationType = String(step.type);
-    if (step.type === 6) attachStrike(step);
-    else if (step.chapter !== "boss" && color[step.type]) {
+    const targets = step.fragments?.length ? step.fragments : [step.target];
+    targets.filter(Boolean).forEach((target) => {
+      target.dataset.curationType = String(step.type);
+      if (step.stage4 && step.type === 6) target.classList.add("curation-strike");
+      if (step.stage4 && color[step.type]) target.classList.add("curation-source-mark", `curation-reference-${color[step.type]}`);
+    });
+    if (!step.stage4 && step.type === 6) attachStrike(step);
+    else if (!step.stage4 && step.chapter !== "boss" && color[step.type]) {
       const source = wrapExactPhrase(
         step.target,
         step.quote,
@@ -708,7 +896,7 @@
 
   const playbackRates = [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.5, 3];
   const blank = () => ({
-    sequenceVersion: 4,
+    sequenceVersion: 5,
     chapter: "boss",
     positions: Object.fromEntries(chapters.map((ch) => [ch.id, 0])),
     essayPositions: { A: -1, B: -1, C: -1 },
@@ -717,8 +905,14 @@
     heard: [],
     bookmarks: [],
     evidence: { A: [], B: [], C: [] },
+    reachedEvidence: [],
     drafts: { A: "", B: "", C: "" },
     categories: {},
+    revisedClassifications: {},
+    sourceStamps: {},
+    detour: null,
+    stage4StepId: null,
+    stage4Complete: false,
     spotlight: true,
     dialogue: false,
     translation: false,
@@ -729,10 +923,10 @@
   function sanitize(raw) {
     const n = blank();
     if (!raw || typeof raw !== "object") return n;
-    if (chapters.some((ch) => ch.id === raw.chapter)) n.chapter = raw.chapter;
+    if (chapters.some((ch) => ch.id === raw.chapter) && raw.chapter !== "writing") n.chapter = raw.chapter;
     for (const ch of chapters)
       n.positions[ch.id] = Math.min(
-        Math.max(Number(raw.positions?.[ch.id]) || 0, 0),
+        Math.max(ch.id === "data" && Number(raw.sequenceVersion) < 5 ? 0 : Number(raw.positions?.[ch.id]) || 0, 0),
         Math.max(0, steps[ch.id].length - 1),
       );
     for (const key of ["completed", "visited", "heard", "bookmarks"])
@@ -757,11 +951,26 @@
           ? raw.drafts[task].slice(0, 30000)
           : "";
     }
+    n.reachedEvidence = [...new Set((Array.isArray(raw.reachedEvidence) ? raw.reachedEvidence : []).filter((id) => allIds.has(id)))];
     const knownCategoryIds = new Set(categoryPages.map(([page]) => "category-" + page));
     if (raw.categories && typeof raw.categories === "object")
       for (const [key, value] of Object.entries(raw.categories))
         if (knownCategoryIds.has(key) && Array.isArray(value))
           n.categories[key] = [...new Set(value.filter((t) => "ABC".includes(t)))];
+    if (raw.revisedClassifications && typeof raw.revisedClassifications === "object")
+      for (const [key, value] of Object.entries(raw.revisedClassifications))
+        if (stage4.documents.some((document) => document.id === key) && Array.isArray(value))
+          n.revisedClassifications[key] = [...new Set(value.filter((t) => "ABC".includes(t)))];
+    if (raw.sourceStamps && typeof raw.sourceStamps === "object")
+      for (const [key, value] of Object.entries(raw.sourceStamps))
+        if (stage4.documents.some((document) => document.id === key) && typeof value === "string") n.sourceStamps[key] = value.slice(0, 120);
+    if (raw.detour && typeof raw.detour === "object" && allIds.has(raw.detour.originStepId) && allIds.has(raw.detour.destinationStepId))
+      n.detour = { kind: raw.detour.kind === "bank" ? "bank" : "source", originStepId: raw.detour.originStepId, destinationStepId: raw.detour.destinationStepId };
+    if (typeof raw.stage4StepId === "string" && allIds.has(raw.stage4StepId) && byId.get(raw.stage4StepId)?.chapter === "data") {
+      n.stage4StepId = raw.stage4StepId;
+      n.positions.data = byId.get(raw.stage4StepId).index;
+    }
+    n.stage4Complete = raw.stage4Complete === true && n.completed.includes("2022-data-final-evidence-audit");
     n.spotlight = raw.spotlight !== false;
     n.dialogue = raw.dialogue === true;
     n.translation = raw.translation === true;
@@ -778,15 +987,10 @@
       for (let i = 1; i <= 5; i++) {
         const old = legacy.slots?.[i];
         if (!old) continue;
-        const migrated = blank();
-        migrated.chapter = chapters.some((ch) => ch.id === old.chapter) ? old.chapter : "boss";
-        migrated.spotlight = old.spotlight !== false;
-        migrated.dialogue = old.dialogue === true;
-        migrated.translation = old.translation === true;
-        migrated.pins = old.pins === true;
-        migrated.speed = playbackRates.includes(Number(old.speed)) ? Number(old.speed) : 1;
-        for (const task of "ABC")
-          migrated.drafts[task] = typeof old.drafts?.[task] === "string" ? old.drafts[task].slice(0, 30000) : "";
+        const migrated = sanitize({ ...old, sequenceVersion: 4, chapter: old.chapter === "writing" ? "data" : old.chapter });
+        migrated.positions.data = 0;
+        migrated.stage4StepId = null;
+        migrated.stage4Complete = false;
         slots[i] = migrated;
       }
       return {
@@ -868,6 +1072,11 @@
     const b = make("button", "curation-stage-item");
     b.type = "button";
     b.dataset.chapter = ch.id;
+    if (ch.id === "writing") {
+      b.disabled = true;
+      b.title = "Stage 5 尚未開放；完成 Stage 4 不會顯示範文。";
+      b.setAttribute("aria-label", "三篇寫作，Stage 5 尚未開放");
+    }
     b.innerHTML = `<span class="curation-stage-dot">${i + 1}</span><span class="curation-stage-label">${ch.short}</span><small class="curation-stage-count"></small>`;
     nav.append(b);
   });
@@ -1114,7 +1323,7 @@
     }
   }
   const bankTask = (s) =>
-      s.bankTask || (s.type >= 1 && s.type <= 3 ? taskOf(s.type) : null),
+      s?.stage4 ? (s.addToBank ? s.bankTask : null) : s?.bankTask || (s?.type >= 1 && s?.type <= 3 ? taskOf(s.type) : null),
     usedSources = () =>
       new Set(
         steps.writing
@@ -1156,6 +1365,7 @@
       }
     }
     state.evidence[task].push(step.id);
+    if (!state.reachedEvidence.includes(step.id)) state.reachedEvidence.push(step.id);
     persist();
   }
   function visibleEvidence(task) {
@@ -1187,6 +1397,8 @@
         const b = make("button");
         b.append(make("span", "curation-bank-ink", s.quote));
         b.addEventListener("click", () => {
+          const origin = current();
+          state.detour = { kind: "bank", originStepId: origin.id, destinationStepId: s.id };
           state.chapter = s.chapter;
           state.positions[s.chapter] = s.index;
           render();
@@ -1210,13 +1422,16 @@
               chapters.findIndex((ch) => ch.id === chapter)
             ? steps[chapter].length - 1
             : state.positions[chapter];
+      const revealByTarget = new Map();
       for (const step of steps[chapter]) {
-        if (!step.target?.matches?.(".sentence-item,.curation-visual-item")) continue;
-        const revealed = step.index <= cutoff;
-        step.target.classList.toggle("is-revealed", revealed);
-        $$(".curation-mark,.curation-source-mark", step.target).forEach((mark) =>
-          mark.classList.toggle("is-revealed", revealed),
-        );
+        const targets = step.fragments?.length ? step.fragments : [step.target];
+        for (const target of targets.filter(Boolean))
+          revealByTarget.set(target, (revealByTarget.get(target) || false) || step.index <= cutoff);
+      }
+      for (const [target, revealed] of revealByTarget) {
+        if (!target.matches?.(".sentence-item,.curation-visual-item,.curation-stage4-fragment")) continue;
+        target.classList.toggle("is-revealed", revealed);
+        $$(".curation-mark,.curation-source-mark", target).forEach((mark) => mark.classList.toggle("is-revealed", revealed));
       }
     }
     $$('#page-4 [data-curation-task]').forEach((paragraph) =>
@@ -1240,15 +1455,22 @@
           chapters.findIndex((ch) => ch.id === state.chapter) > 1 ||
           (state.chapter === "categorize" &&
             step.index <= state.positions.categorize),
-        tasks = visible ? state.categories[step.id] || defaults : [],
+        reachedSourceIds = new Set(
+          state.chapter === "data"
+            ? steps.data.filter((item) => item.stage4 && !item.finalAudit && item.page === page && item.index <= state.positions.data).map((item) => item.sourceId)
+            : [],
+        ),
+        confirmedTasks = [...new Set([...reachedSourceIds].flatMap((sourceId) => stage4.documents.find((document) => document.id === sourceId)?.tasks || []))],
+        tasks = visible ? (confirmedTasks.length ? confirmedTasks : state.categories[step.id] || defaults) : [],
         stamps = tasks.map((task) => {
+          const confirmed = confirmedTasks.includes(task);
           const stamp = make(
             "span",
-            "curation-file-stamp curation-file-stamp-" + task,
-            task,
+            "curation-file-stamp curation-file-stamp-" + task + (confirmed ? " is-confirmed" : " is-provisional"),
+            task + (confirmed ? " 已確認" : " 暫定"),
           );
           stamp.setAttribute("role", "img");
-          stamp.setAttribute("aria-label", "暫定標記：Task " + task);
+          stamp.setAttribute("aria-label", (confirmed ? "已確認" : "暫定") + "來源關係：Task " + task);
           return stamp;
         });
       holder.replaceChildren(...stamps);
@@ -1705,6 +1927,7 @@
     } else if (s.chapter === "data") {
       addRecordGuidance(s);
       if (s.route) add("跨頁核對：" + s.route.name + "。", "curation-result");
+      if (s.finalAudit) add("Stage 5 仍然鎖定；本步不會顯示範文或完整答案。", "curation-result");
     } else if (s.essay) {
       if (s.essaySource) {
         add(
@@ -1731,6 +1954,20 @@
       });
       actions.append(area);
     }
+    if (state.detour?.kind === "bank" && state.detour.destinationStepId === s.id) {
+      const origin = byId.get(state.detour.originStepId);
+      if (origin) {
+        const back = make("button", "curation-small", "↩ 返回原來步驟");
+        back.setAttribute("aria-label", "返回證據庫跳轉前的步驟");
+        back.addEventListener("click", () => {
+          state.chapter = origin.chapter;
+          state.positions[origin.chapter] = origin.index;
+          state.detour = null;
+          render();
+        });
+        actions.append(back);
+      }
+    }
   }
   function render(focus = true, preserveAudio = false) {
     if (!open) return;
@@ -1739,6 +1976,16 @@
     if (lastStep !== s.id && !preserveAudio) audio.pause();
     lastStep = s.id;
     if (!state.visited.includes(s.id)) state.visited.push(s.id);
+    if (s.chapter === "data") {
+      state.stage4StepId = s.id;
+      if (s.sourceId) {
+        const documentRecord = stage4.documents.find((document) => document.id === s.sourceId);
+        if (documentRecord) {
+          state.sourceStamps[s.sourceId] = s.sourceStamp || documentRecord.revised;
+          state.revisedClassifications[s.sourceId] = [...documentRecord.tasks];
+        }
+      }
+    }
     const ci = chapters.findIndex((ch) => ch.id === state.chapter);
     $$("#curation-stage [data-chapter]").forEach((b, i) => {
       const active = i === ci,
@@ -1773,7 +2020,7 @@
           : s.essay
             ? "參考範文"
             : s.page
-              ? "Data File 第 " + s.page + " 頁"
+              ? (s.sourceId ? (stage4.documents.find((document) => document.id === s.sourceId)?.title || "Data File") + " · 第 " + s.page + " 頁" : "Data File 第 " + s.page + " 頁")
               : "寫作練習";
     $("#curation-title").textContent = s.title;
     $("#curation-quote").textContent = s.quote;
@@ -1786,11 +2033,14 @@
     const podcastComplete =
       s.chapter === "podcast" &&
       s.index === steps.podcast.length - 1 &&
-      state.completed.includes(s.id);
+      state.completed.includes(s.id),
+      dataComplete = s.chapter === "data" && s.finalAudit && state.stage4Complete;
     $("#curation-next").disabled =
-      !!(s.cue && !state.heard.includes(s.id)) || noteTyping || podcastComplete;
+      !!(s.cue && !state.heard.includes(s.id)) || noteTyping || podcastComplete || dataComplete;
     $("#curation-next").textContent =
-      podcastComplete
+      dataComplete
+        ? "Stage 4 已完成 ✓"
+        : podcastComplete
         ? "本章已完成 ✓"
         : s.index === steps[state.chapter].length - 1
         ? ci === 4
@@ -1805,9 +2055,11 @@
       delete n.dataset.curationCurrent;
     });
     if (s.target && s.chapter !== "podcast") {
-      s.target.classList.add("curation-target");
-      s.target.dataset.curationCurrent =
-        s.task || (s.type === 4 ? "type-4" : "neutral");
+      const activeTargets = s.fragments?.length ? s.fragments : [s.target];
+      activeTargets.forEach((target) => {
+        target.classList.add("curation-target");
+        target.dataset.curationCurrent = s.task || (s.type === 4 ? "type-4" : "neutral");
+      });
     }
     const taskJump = $("#curation-task-jump");
     taskJump.hidden = !["data", "writing"].includes(s.chapter);
@@ -1905,7 +2157,7 @@
   $("#curation-close").addEventListener("click", () => setOpen(false));
   nav.addEventListener("click", (e) => {
     const id = e.target.closest("[data-chapter]")?.dataset.chapter;
-    if (id) {
+    if (id && id !== "writing") {
       state.chapter = id;
       render(id !== "podcast");
       if (id === "podcast") focusPodcastNoteSheet();
@@ -1929,9 +2181,17 @@
   $("#curation-next").addEventListener("click", async () => {
     if (noteTyping) return;
     const s = current();
+    if (s.routeVisit) state.detour = { kind: "source", originStepId: s.routeFrom, destinationStepId: s.id };
+    if (s.routeReturn) state.detour = null;
     if (["data", "podcast"].includes(s.chapter) && bankTask(s))
       await flyToBank(s);
     if (!state.completed.includes(s.id)) state.completed.push(s.id);
+    if (s.chapter === "data" && s.finalAudit) {
+      state.stage4Complete = true;
+      state.stage4StepId = s.id;
+      render(false);
+      return;
+    }
     if (s.index < steps[state.chapter].length - 1) go(s.index + 1);
     else if (s.chapter === "podcast") {
       const complete = new Set(state.completed);
@@ -2056,7 +2316,7 @@
   });
   const activate = (target, e) => {
     if (!open || !target) return;
-    const s = [...steps.boss, ...steps.data].find((x) => x.target === target);
+    const s = [...steps.boss, ...steps.data].find((x) => x.target === target || x.fragments?.includes(target));
     if (!s) return;
     e.preventDefault();
     state.chapter = s.chapter;
