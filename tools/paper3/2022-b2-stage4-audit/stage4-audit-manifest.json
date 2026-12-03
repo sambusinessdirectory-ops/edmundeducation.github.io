@@ -15025,17 +15025,18 @@
     "localBrowserConformance": "PASS_CHROMIUM_FIREFOX",
     "architectureParity": "PASS_AGAINST_2025_REFERENCE",
     "authenticAudioBoundaries": "PASS_8_OF_8_FULL_REPLAYS_AND_72_OF_72_RATE_ENDPOINTS",
-    "liveDeployment": "PASS_MERGE_DD0E8F766_WORKFLOW_46950986160_BROWSER_AND_ASSET_VERIFICATION",
+    "exhaustiveObjectiveGate": "PASS_221_FORWARD_221_REVERSE_8_ROUTE_EVENTS_A19_B17_C21",
+    "liveDeployment": "PASS_MERGE_514CA533A_WORKFLOW_47034860336_BROWSER_AND_ASSET_VERIFICATION",
     "wideDesktopScreenshots": "PASS_14_OF_14_AT_1900_BY_1080"
   },
   "release": {
     "route": "https://edmundeducation.com/paper3/2022-b2/?curation=1",
-    "pullRequest": 311,
-    "mergeCommit": "dd0e8f766d2182cec625c70519461d11915a47b6",
-    "workflowRun": 46950986160,
-    "verifiedAt": "2026-12-03T03:34:00+08:00",
+    "pullRequest": 314,
+    "mergeCommit": "514ca533a2fc78a6680bc89af8412ee7652a3b52",
+    "workflowRun": 47034860336,
+    "verifiedAt": "2026-12-03T12:42:00+08:00",
     "liveAssets": {
-      "stage4Data": "7773df0c165af8bf2deef6e53873e3aa2977193426f97ca0e3b6b5645bf86d06",
+      "stage4Data": "005c25e849dbe35d06563f09316c2d103481a93b7c7bea9aff05bd9d2d439017",
       "controller": "9729cd2e61ba266d1da4dcd9e3c4b77b58e0591011e4a9d1c5693dbc5ee4c9fe",
       "stylesheet": "0869296ba0d41b41b25b0e23fd37d68aa3d4389957f9a4c45ac66abbb554e5d6",
       "stylesheetTransformation": "Expected public-media URL rewrite only"
