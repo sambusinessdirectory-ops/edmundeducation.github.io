@@ -78,12 +78,20 @@ const snapshot = page => page.evaluate(() => ({
     assert.ok(step77.rows.every(row => !/06|Accuracy\s*&\s*limits|可遷移句型/i.test(row)));
     assert.match(await page.locator('.gm-analysis-row').first().innerText(), /[\u3400-\u9fff]/, 'the original-note analysis must use the Traditional Chinese guide');
 
+    const practiceTop = await page.locator('#gm-writing-practice').evaluate(node => node.getBoundingClientRect().top + window.scrollY);
+    await page.evaluate(top => window.scrollTo({ top: top + 720, behavior: 'auto' }), practiceTop);
+    const scrollBeforeNext = await page.evaluate(() => window.scrollY);
+    await page.locator('#gm-next-step').click();
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    const scrollAfterNext = await page.evaluate(() => window.scrollY);
+    assert.ok(Math.abs(scrollAfterNext - scrollBeforeNext) <= 1, `Next Step moved the Stage 5 viewport from ${scrollBeforeNext} to ${scrollAfterNext}`);
+
     await page.reload({ waitUntil: 'domcontentloaded' });
     const restored = await snapshot(page);
-    assert.equal(restored.jumpValue, '76', 'the direct step must persist after reload');
+    assert.equal(restored.jumpValue, '77', 'the Next Step destination must persist after reload');
     assert.equal(restored.units, 16);
     assert.equal(restored.hidden, 0);
-    assert.deepEqual(restored.state.writingCompleted, []);
+    assert.equal(restored.state.writingCompleted.length, 1, 'Next Step must complete only the step that the student advanced from');
 
     await page.setViewportSize({ width: 390, height: 844 });
     const mobile = await page.evaluate(() => [...document.querySelectorAll('.gm-analysis-row')].map(row => ({ client: row.clientWidth, scroll: row.scrollWidth })));
@@ -91,7 +99,7 @@ const snapshot = page => page.evaluate(() => ({
     assert.ok(mobile.every(row => row.scroll <= row.client + 1), `sentence-analysis rows overflow on mobile: ${JSON.stringify(mobile)}`);
     await page.screenshot({ path: path.join(qaDir, 'stage5-step-77-mobile.png') });
     assert.deepEqual(errors, []);
-    console.log(JSON.stringify({ status: 'PASS', taskUnits: { 8: task8.units, 9: task9.units, 10: task10.units }, jumpOptions: task8.jumpOptions, step: Number(restored.jumpValue) + 1, analysisRows: restored.rows.length, errors }, null, 2));
+    console.log(JSON.stringify({ status: 'PASS', taskUnits: { 8: task8.units, 9: task9.units, 10: task10.units }, jumpOptions: task8.jumpOptions, step: Number(restored.jumpValue) + 1, viewportDelta: scrollAfterNext - scrollBeforeNext, analysisRows: restored.rows.length, errors }, null, 2));
   } finally {
     await browser.close();
     await new Promise(resolve => server.close(resolve));
