@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-continuous-reader-20261203-v7`
+Compliance revision: `paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v8`
 
 ## 2021 B2 complete production release
 
@@ -816,14 +816,15 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 
 ## 2023 B2 — cumulative direct-stage entry
 
-- Release: `2023-b2-cumulative-direct-stage-v1`.
+- Release: `2023-b2-cumulative-direct-stage-v2`.
 - Direct-entry contract: selecting Stage 2 materializes every Stage 1 stable row; selecting Stage 3 materializes Stages 1–2 but deliberately leaves a first-time Stage 3 learner at Cue 1; selecting Stage 4 materializes Stages 1–3, including all 17 Podcast cues, every sentence-review unit and all six generated note fields; selecting Stage 5 materializes every Stage 1–4 stable row.
 - Preservation: existing completion IDs, learner notes, generated Podcast notes, review state and saved stage positions remain cumulative. No prerequisite Next-button replay is required.
 - Immediate durability: every stage-button transition synchronously commits the combined active save slot after the new stage position is recorded, so an immediate reload cannot restore an older pre-transition bundle.
+- Visible carry-forward: direct Stage 2 keeps all 26 Stage 1 instruction marks on the continuous source; direct Stage 3 keeps those marks plus all eight Stage 2 classification marks; direct Stage 4 keeps both layers and all six completed Stage 3 note fields. The active stage adds only its own current focus, so no prerequisite Next-button replay is needed and earlier work is not reduced to rail checkmarks.
 - `P3-2023-CUMULATIVE-INDEX`: the deterministic builder embeds the governed cumulative controller and Podcast runtime in the deployable reader.
 - `P3-2023-CUMULATIVE-PODCAST`: the V7 owner exposes an exact final-cue projection while retaining the normal fresh Stage 3 Cue 1 rule and a valid persisted audio time.
 - `P3-2023-CUMULATIVE-CONTROLLER`: direct stage selection applies all prerequisite stable IDs, Podcast cues/reviews, heard facts and stage positions, then commits the save slot synchronously.
-- `P3-2023-CUMULATIVE-GATE`: a fresh browser enters Stage 2, Stage 3, Stage 4 and Stage 5 separately from blank storage without intermediary Next actions, checks all prerequisite counts and notes, reloads immediately on Stage 5, and verifies the same cumulative state. The complete pre-existing 2023 source, transcript, sentence-alignment, Podcast and atomic-unit audits pass in Chromium, Firefox and WebKit.
+- `P3-2023-CUMULATIVE-GATE`: a fresh browser enters Stage 2, Stage 3 and Stage 4 separately from blank storage without intermediary Next actions and checks the visible 26 → 26+8 → 26+8+6 carry-forward, all prerequisite completion IDs and the unchanged 18-page source stack. Stage 5 remains locked in this release; its future controller uses the same cumulative projection rule. The complete 219-unit source, transcript, sentence-alignment, Podcast and atomic-unit audits remain required by the deployment gate.
 
 
 ## 2023 B2 — 219 whole-source Stage 4 correction
@@ -866,8 +867,9 @@ The clean deployment checkout passed all 180 steps forward and backward, all 39 
 - `P3-2023-STAGE4-INDEX`: the deterministic single-file deployment embeds the corrected cross-stage reader, writing-shell and focus controller.
 - `P3-2023-STAGE4-SHELL`: all 18 original pages remain mounted, visible and in printed order in one vertical source stream. Stage changes alter only guidance, current annotations, evidence state and focus.
 - `P3-2023-STAGE4-CONTROLLER`: Stage 5 appends its writing workspace after the same reader instead of replacing or hiding the source document.
+- Cumulative projection: stage changes retain the earlier instruction marks, classification marks, file stamps and completed listening notes on that same source stack. Current-stage marks supersede only overlapping provisional marks and do not erase the rest of the earlier work.
 - `P3-2023-STAGE4-SOURCE-FOCUS`: every ordinary Next step smoothly centres the exact source target in the safe reading area. Explicit route visits and reduced-motion mode retain immediate positioning.
-- Browser evidence: bundled Chromium verifies 18/18 visible pages in each of the five stages, a stable `page-1`→`page-18` order, manual scrolling without step mutation, visible page-boundary movement with intermediate scroll positions, a centred target, zero page errors and the existing 219-unit, 14-visual, route, migration and Stage 5-lock contracts.
+- Browser evidence: bundled Chromium verifies 18/18 visible pages in each stage, a stable `page-1`→`page-18` order, the exact cumulative 26 instruction marks / eight classification marks / six note fields, manual scrolling without step mutation, visible page-boundary movement with intermediate scroll positions, a centred target, zero page errors and the existing 219-unit, 14-visual, route, migration and Stage 5-lock contracts.
 - Review status: source content and learner decisions are unchanged. Native-reader, student-without-marking-scheme and project-owner reviews remain `NOT RUN`; the artifact remains `UNCERTIFIED`.
 
 

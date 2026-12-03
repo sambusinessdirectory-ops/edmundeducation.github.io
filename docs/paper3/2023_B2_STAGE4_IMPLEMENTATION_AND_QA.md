@@ -10,7 +10,7 @@ Project-owner approval: **NOT RUN**
 
 ## Scope and authority
 
-This release preserves the approved 2023 B2 Stage 4 Data File / Fact File curation for printed pages 5–10 and corrects the shared presentation shell: all 18 original pages now remain in one continuous reader across Stages 1–5. Stages 1–3 remain available and cumulative; Stage 5 remains locked.
+This release preserves the approved 2023 B2 Stage 4 Data File / Fact File curation for printed pages 5–10 and corrects the shared presentation shell: all 18 original pages remain in one continuous reader, while each later stage visibly carries forward every earlier teaching layer. Stages 1–4 remain directly available; Stage 5 remains locked.
 
 Provenance inventory:
 
@@ -83,6 +83,7 @@ Stages 1–3, Podcast cue state, note fields, task classifications, translations
 | Documentation called 219 “legacy” and 428 authoritative | Reversed and corrected: 219 learner units, 428 preserved analyses |
 | Source-unit count alone was treated as coverage proof | Added two-way boundary/component reconciliation and source-order validation |
 | Stage changes replaced the centre reader with a stage-specific page or subset | Keep original pages 1–18 mounted, visible and in printed order for every stage; stages now change guidance, marks and focus only |
+| Direct entry marked prerequisite stage tabs complete but did not retain their annotations on the source | Project all 26 Stage 1 instruction marks into Stages 2–4, all eight Stage 2 classification marks into Stages 3–4, and all six completed Stage 3 note fields into Stage 4 without replaying prior Next actions |
 | Stage 5 hid the source reader when it opened the writing workspace | Append the writing workspace after the same continuous reader instead of replacing it |
 | Ordinary Next movement only centred a target after it was fully outside the viewport | Smoothly centre every ordinary source target in the safe reading area; keep reduced-motion and explicit route-visit positioning immediate |
 
@@ -102,6 +103,7 @@ Stages 1–3, Podcast cue state, note fields, task classifications, translations
 | Old-fragment completion migration | PASS | partial component set stays incomplete; complete component set restores the whole unit |
 | Final Stage 4 boundary | PASS | completed final unit disables Next and keeps Stage 5 locked |
 | Cross-stage continuous reader | PASS | Chromium confirms 18/18 visible pages, `page-1` through `page-18`, in Stages 1–5 with the correct active source page |
+| Cumulative direct-stage projection | PASS | Fresh-state Stage 2/3/4 entry retains 26 instruction marks, then eight classifications, then six completed note fields; all prior stage tabs and stable IDs are materialized without intermediary Next actions |
 | Manual scrolling | PASS | scrolling from the active Stage 4 unit to page 10 leaves the curation step and all 18 pages intact |
 | Page-boundary motion | PASS | page 5 → page 6 produces intermediate scroll positions and settles the exact target at the centre-safe position; reduced-motion remains immediate |
 | Full Chromium/Firefox/WebKit audio and reverse-traversal deployment gate | NOT RUN locally | worktree server cannot provide the CI range-capable audio path; CI must pass before publication |
