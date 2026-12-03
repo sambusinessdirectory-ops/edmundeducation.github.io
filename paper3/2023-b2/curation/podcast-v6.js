@@ -131,8 +131,8 @@ function paintPodcastV6(forceFollow=false){
 function focusCueDestinationV6(cue,{scroll=false}={}){
   const root=podcastRootV4(),field=podcastFieldV4(fieldIds[cue.index]);if(!root||!field)return;
   root.querySelectorAll('.curation-note-current').forEach(node=>node.classList.remove('curation-note-current'));
-  const heading=root.querySelector('#notes-heading-'+cue.field),details=root.querySelector('[data-notes-section="'+cue.field+'"]');
-  field.classList.add('curation-note-current');heading?.classList.add('curation-note-current');if(details)details.open=true;
+  const heading=root.querySelector('#notes-heading-'+cue.field);
+  field.classList.add('curation-note-current');heading?.classList.add('curation-note-current');
   if(scroll)field.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
 }
 function applyPodcastStateV5(index,{time,completed=false,play=false,persist=true}={}){
