@@ -50,6 +50,71 @@ const normalize = value => String(value || '')
     await page.evaluate(() => localStorage.clear());
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForSelector('[data-tab="evidence"]', { timeout: 60000 });
+
+    await page.locator('[data-tab="categorize"]').click();
+    const stage2Projection = await page.evaluate(() => ({
+      total: document.querySelectorAll('.gm-contract-mark').length,
+      revealed: document.querySelectorAll('.gm-contract-mark.is-revealed').length,
+      status: document.querySelector('#gm-cumulative-status')?.innerText || '',
+      state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
+    }));
+    assert.ok(stage2Projection.total > 0);
+    assert.equal(stage2Projection.revealed, stage2Projection.total, 'Stage 2 must project every Stage 1 teaching mark');
+    assert.match(stage2Projection.status, /Stage 1.*顯示投影/);
+    assert.equal(stage2Projection.state.contractIndex, 0, 'Stage 2 projection must not advance Stage 1 progress');
+    assert.deepEqual(stage2Projection.state.completedTabs, []);
+
+    await page.locator('[data-tab="listen"]').click();
+    const stage3Projection = await page.evaluate(() => ({
+      contractTotal: document.querySelectorAll('.gm-contract-mark').length,
+      contractRevealed: document.querySelectorAll('.gm-contract-mark.is-revealed').length,
+      noteTotal: document.querySelectorAll('.gm-category-note-target').length,
+      noteRevealed: document.querySelectorAll('.gm-category-note-target.is-revealed').length,
+      pageGroups: [...document.querySelectorAll('.gm-category-page-stamps')].map(node => ({ count: node.children.length, tasks: node.dataset.tasks })),
+      status: document.querySelector('#gm-cumulative-status')?.innerText || '',
+      state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
+    }));
+    assert.equal(stage3Projection.contractRevealed, stage3Projection.contractTotal);
+    assert.equal(stage3Projection.noteRevealed, stage3Projection.noteTotal, 'Stage 3 must project every Stage 2 note classification');
+    assert.equal(stage3Projection.pageGroups.length, 8, 'Stage 3 must retain all eight Stage 2 page-classification targets');
+    assert.ok(stage3Projection.pageGroups.every(group => group.tasks !== undefined), 'Stage 3 must resolve every Stage 2 page classification, including intentionally empty routes');
+    assert.match(stage3Projection.status, /Stage 1–2.*顯示投影/);
+    assert.equal(stage3Projection.state.categoryIndex, 0, 'Stage 3 projection must not advance Stage 2 progress');
+    assert.deepEqual(stage3Projection.state.categoryCompleted, []);
+
+    await page.locator('[data-tab="evidence"]').click();
+    const stage4PriorProjection = await page.evaluate(() => ({
+      cues: document.querySelectorAll('.gm-floating-cue').length,
+      projectedCues: document.querySelectorAll('.gm-floating-cue.is-reviewed.is-projected').length,
+      status: document.querySelector('#gm-cumulative-status')?.innerText || '',
+      state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
+    }));
+    assert.equal(stage4PriorProjection.projectedCues, stage4PriorProjection.cues, 'Stage 4 must project all Stage 3 transcript teaching');
+    assert.match(stage4PriorProjection.status, /Stage 1–3.*顯示投影/);
+    assert.deepEqual(stage4PriorProjection.state.listenCompleted, []);
+    assert.deepEqual(stage4PriorProjection.state.heardCues, []);
+
+    await page.locator('[data-tab="writing"]').click();
+    const stage5Projection = await page.evaluate(() => {
+      const state = window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState();
+      const visibleIds = [...new Set([...document.querySelectorAll('.gm-source-mark[data-unit].is-revealed')].map(node => node.dataset.unit))];
+      const bankCounts = Object.fromEntries([8, 9, 10].map(task => [task, Number(document.querySelector(`.gm-rail-task.task${task} summary strong`)?.textContent.match(/\d+/)?.[0] || 0)]));
+      const blockOverlays = [...document.querySelectorAll('.gm-source-overlay-block.is-revealed')].map(node => {
+        const style = getComputedStyle(node);
+        return { unit: node.dataset.unit, backgroundColor: style.backgroundColor, backgroundImage: style.backgroundImage };
+      });
+      return { state, visibleIds, bankCounts, blockOverlays, status: document.querySelector('#gm-cumulative-status')?.innerText || '' };
+    });
+    assert.equal(stage5Projection.visibleIds.length, 208, 'Stage 5 must project all Stage 4 source annotations');
+    assert.deepEqual(stage5Projection.bankCounts, { 8: 18, 9: 19, 10: 26 }, 'Stage 5 must expose the complete Stage 4 evidence bank without click-through');
+    assert.match(stage5Projection.status, /Stage 1–4.*顯示投影/);
+    assert.deepEqual(stage5Projection.state.evidenceCompleted, [], 'Stage 5 projection must not fabricate Stage 4 completion');
+    assert.deepEqual(stage5Projection.state.bank, { 8: [], 9: [], 10: [] }, 'Stage 5 projection must not mutate the saved evidence bank');
+    assert.ok(stage5Projection.blockOverlays.length > 0, 'large source targets must use the block-overlay treatment');
+    assert.ok(stage5Projection.blockOverlays.every(item => item.backgroundColor === 'rgba(0, 0, 0, 0)' && item.backgroundImage === 'none'), `large targets must never receive a page-sized colour wash: ${JSON.stringify(stage5Projection.blockOverlays)}`);
+    await page.locator('#page-9').screenshot({ path: path.join(qaDir, 'stage5-page-9-no-green-wash.png') });
+    await page.screenshot({ path: path.join(qaDir, 'stage5-full-prior-stage-projection.png'), fullPage: true });
+
     await page.locator('[data-tab="evidence"]').click();
 
     const inventory = await page.evaluate(() => {
