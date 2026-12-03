@@ -60,3 +60,11 @@ Automated status is **PASS locally and live**. Certification remains **UNCERTIFI
 - Stage 5 remained locked in every capture; the capture journey reported zero page and console errors.
 - Agent visual inspection: **PASS 14/14**.
 - Formal human visual review: **NOT RUN**.
+
+## Current verification-hardening release
+
+- PR #314 → merge `514ca533a2fc78a6680bc89af8412ee7652a3b52` → workflow `47034860336` **PASS** (build, publish, verify-live and snapshot).
+- Exhaustive objective gate: **PASS** for 221 forward positions, 221 reverse positions, all eight source route events, A19/B17/C21 and Stage 5 lock.
+- Cache-busted live 14-state Chromium journey: **PASS**.
+- Live Stage 4 data SHA-256: `005c25e849dbe35d06563f09316c2d103481a93b7c7bea9aff05bd9d2d439017`, identical to the tested source.
+- The earlier PR #311 and workflow #46950986160 remain the historical atomic implementation release; PR #314 records the exhaustive verification and corrected observed-binding status.

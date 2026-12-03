@@ -250,7 +250,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-newspaper-clipping-from-the-hong-kong-newspaper-001\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -319,7 +319,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-lucky-escape-for-hong-kong-mountaineer-inspires-a-new--002\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -388,7 +388,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-kathmandu-14th-october-1980-003\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -457,7 +457,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-hong-kong-resident-pris-fong-had-a-close-call-last-wee-004\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -526,7 +526,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-when-climbing-manaslu-mountain-005\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -595,7 +595,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-recovering-after-her-rescue-006\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -664,7 +664,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-the-lucky-lady-said-that-her-adventuring-days-may-be-o-007\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -733,7 +733,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-manaslu-meaning-mountain-of-the-spirit-008\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -802,7 +802,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-is-located-in-the-nepalese-himalayas-009\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -871,7 +871,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-standing-at-8-163m-above-sea-level-010\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -940,7 +940,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-it-is-the-eighth-highest-mountain-in-the-world-011\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -1009,7 +1009,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-first-climbed-in-1956-012\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -1078,7 +1078,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-the-mountain-has-developed-a-reputation-as-a-place-of--013\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -1147,7 +1147,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-injured-during-the-climb-014\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -1216,7 +1216,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-ms-fong-believes-that-the-experience-has-given-her-the-015\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -1285,7 +1285,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-and-even-the-company-name-016\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -1354,7 +1354,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-ms-fong-expressed-deep-gratitude-to-her-rescuers-017\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -1423,7 +1423,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-mountain-climbing-has-been-a-real-passion-of-mine-for--018\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -1492,7 +1492,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-i-thank-all-the-people-who-were-involved-in-bringing-m-019\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -1561,7 +1561,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-and-of-course-the-wonderful-medical-staff-who-are-taki-020\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -1630,7 +1630,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-the-weather-forecast-for-the-coming-week-on-the-mounta-021\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -1699,7 +1699,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-mountaineers-are-being-warned-to-avoid-the-area-for-no-022\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -1768,7 +1768,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-emily-plays-travel-blog-023\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -1837,7 +1837,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-tokyo-2020-s-world-wow-web-024\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -1906,7 +1906,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-tokyo-23rd-july-2021-025\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -1975,7 +1975,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-i-looked-up-into-the-sky-last-night-in-tokyo-and-saw-s-026\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -2044,7 +2044,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-space-invaders-northern-lights-spirits-taking-flight-027\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -2113,7 +2113,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-none-of-the-above-028\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -2182,7 +2182,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-so-what-was-above-me-drones-029\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -2251,7 +2251,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-nearly-2000-of-them-030\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -2320,7 +2320,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-lighting-up-the-night-sky-like-a-giant-spider-web-031\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -2389,7 +2389,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-as-part-of-tokyo-s-incredible-olympic-games-opening-ce-032\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -2458,7 +2458,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-i-felt-extraordinarily-lucky-to-witness-the-spectacle-033\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -2527,7 +2527,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-with-peter-o-rourke-the-ceo-of-flashbangs-034\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -2596,7 +2596,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-asia-s-leading-fireworks-company-035\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -2665,7 +2665,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-we-were-both-stunned-into-silence-by-the-magnificent-d-036\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -2734,7 +2734,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-mr-o-rourke-is-a-leading-expert-on-outdoor-lighting-di-037\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -2803,7 +2803,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-i-couldn-t-resist-asking-him-if-what-we-were-seeing-re-038\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -2874,7 +2874,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-his-reply-i-don-t-think-so-039\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -2943,7 +2943,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-oh-really-mr-o-rourke-that-didn-t-seem-likely-040\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -3014,7 +3014,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-you-try-programming-thousands-of-drones-to-perform-at--041\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -3083,7 +3083,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-i-was-worried-i-d-overstepped-the-mark-042\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -3154,7 +3154,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-it-s-complicated-043\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -3223,7 +3223,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-and-expensive-too-he-nodded-in-agreement-044\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -3292,7 +3292,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-it-seems-traditional-lighting-displays-are-safe-from-d-045\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -3361,7 +3361,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-5 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p5-we-made-up-over-a-sushi-buffet-and-some-very-very-nice-046\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -3430,7 +3430,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-extracts-from-pris-fong-s-diary-001\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -3499,7 +3499,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-7th-october-1980-002\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -3568,7 +3568,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-lucky-escape-on-the-mountain-last-night-003\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -3637,7 +3637,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-i-m-in-agony-004\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -3706,7 +3706,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-not-sure-how-i-will-get-down-005\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -3775,7 +3775,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-camping-here-overnight-006\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -3844,7 +3844,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-but-it-s-freezing-007\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -3913,7 +3913,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-all-we-have-is-sour-tea-008\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -3982,7 +3982,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-and-a-small-fire-to-keep-warm-009\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -4051,7 +4051,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-i-hope-this-won-t-be-my-last-diary-entry-010\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -4120,7 +4120,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-8th-october-1980-011\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -4189,7 +4189,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-one-of-the-longest-days-of-my-life-012\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -4258,7 +4258,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-never-felt-so-much-pain-for-so-long-013\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -4327,7 +4327,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-but-we-made-it-down-014\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -4396,7 +4396,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-i-am-indebted-to-my-guide-for-carrying-me-015\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -4465,7 +4465,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-what-an-incredible-woman-she-is-a-true-hero-016\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -4534,7 +4534,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-she-risked-her-life-to-save-me-017\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -4603,7 +4603,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-when-i-thought-all-hope-was-lost-018\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -4672,7 +4672,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-i-m-truly-grateful-just-to-be-alive-019\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -4741,7 +4741,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-9th-october-1980-020\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -4810,7 +4810,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-flown-to-kathmandu-hospital-by-helicopter-today-021\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -4879,7 +4879,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-incredible-view-of-manaslu-as-we-left-022\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -4948,7 +4948,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-made-this-sketch-of-what-the-icy-peak-looked-like-in-t-023\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -5017,7 +5017,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-unforgettable-024\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -5086,7 +5086,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "#page-6 .diary-entry:nth-of-type(3) figure",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -5155,7 +5155,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "#page-6 .diary-entry:nth-of-type(3) figure",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -5224,7 +5224,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-10th-october-1980-027\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -5293,7 +5293,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-doctors-confirmed-today-the-ankle-is-badly-sprained-028\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -5362,7 +5362,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-believe-it-or-not-i-feel-lucky-that-s-all-029\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -5431,7 +5431,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-i-ll-be-off-my-feet-for-a-while-the-doctors-say-030\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -5500,7 +5500,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-i-ve-been-thinking-a-lot-about-my-future-these-few-day-031\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -5569,7 +5569,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-more-of-that-as-i-recover-i-suppose-032\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -5638,7 +5638,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-11th-october-1980-033\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -5707,7 +5707,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-i-can-t-wait-to-get-home-to-hong-kong-and-see-everyone-034\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -5776,7 +5776,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-but-after-that-i-m-going-to-see-what-it-takes-to-live--035\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -5845,7 +5845,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-making-neon-lights-036\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -5914,7 +5914,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-and-the-company-name-037\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -5983,7 +5983,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-i-think-my-sketch-says-it-all-038\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -6052,7 +6052,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "#page-6 .diary-ellipsis",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -6121,7 +6121,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-30th-october-1980-040\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -6190,7 +6190,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-made-it-back-to-hong-kong-041\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -6259,7 +6259,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-time-to-take-the-first-gentle-step-on-my-new-adventure-042\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -6328,7 +6328,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-first-things-first-i-need-to-get-some-training-043\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -6397,7 +6397,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-let-s-see-if-i-can-do-this-044\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -6466,7 +6466,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-6 .diamond-diary",
         "selector": "[data-stage4-id=\"2022-data-p6-the-journey-starts-today-045\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -6536,7 +6536,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-shiny-diamond-performance-report-001\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -6606,7 +6606,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-growth-information-for-investors-as-at-31-3-2022-002\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -6676,7 +6676,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "#page-7 .diamond-graph:nth-of-type(1)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -6745,7 +6745,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "#page-7 .diamond-graph:nth-of-type(1)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -6814,7 +6814,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "#page-7 .diamond-graph:nth-of-type(1)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -6884,7 +6884,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "#page-7 .diamond-graph:nth-of-type(2)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -6953,7 +6953,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "#page-7 .diamond-graph:nth-of-type(2)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -7022,7 +7022,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "#page-7 .diamond-graph:nth-of-type(2)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -7092,7 +7092,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-asia-s-top-5-largest-lighting-companies-009\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -7162,7 +7162,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "#page-7 .diamond-ranking thead",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -7231,7 +7231,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "#page-7 .diamond-ranking tbody",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -7300,7 +7300,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "#page-7 .diamond-ranking tbody tr:nth-child(2)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -7370,7 +7370,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "#page-7 .diamond-ranking tbody",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -7440,7 +7440,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-our-commitment-014\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -7510,7 +7510,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-ethical-business-is-good-business-015\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -7579,7 +7579,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-shiny-diamond-lighting-ltd-strictly-adheres-to-the-lig-016\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -7648,7 +7648,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-set-by-the-environmental-protection-department-epd-017\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -7717,7 +7717,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-our-customers-can-relax-in-the-knowledge-018\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -7786,7 +7786,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-our-experienced-team-is-committed-to-finding-the-right-019\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -7855,7 +7855,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-choose-shiny-diamond-for-all-your-lighting-needs-020\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -7924,7 +7924,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-we-won-t-let-you-down-021\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -7993,7 +7993,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-footnote-022\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -8062,7 +8062,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-1-epd-light-emission-guidelines-extract-023\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -8131,7 +8131,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-section-1-8-1-light-pollution-prevention-in-outdoor-li-024\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -8203,7 +8203,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-light-emitted-must-not-exceed-levels-which-interfere-w-025\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -8272,7 +8272,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "#page-7 .diamond-guidelines",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -8341,7 +8341,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-section-1-8-2-safety-in-indoor-lighting-displays-027\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -8413,7 +8413,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-7 .diamond-report",
         "selector": "[data-stage4-id=\"2022-data-p7-light-surface-temperature-must-be-within-the-range-spe-028\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -8482,7 +8482,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-survey",
         "selector": "[data-stage4-id=\"2022-data-p8-2022-shiny-diamond-customer-survey-results-001\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -8551,7 +8551,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-survey",
         "selector": "[data-stage4-id=\"2022-data-p8-take-note-our-recent-customer-survey-speaks-for-itself-002\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -8620,7 +8620,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-survey",
         "selector": "#page-8 .diamond-survey thead th:nth-child(1)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -8689,7 +8689,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-survey",
         "selector": "#page-8 .diamond-survey thead th:nth-child(2)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -8758,7 +8758,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-survey",
         "selector": "#page-8 .diamond-survey tbody tr:nth-child(1)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -8827,7 +8827,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-survey",
         "selector": "#page-8 .diamond-survey tbody tr:nth-child(2)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -8896,7 +8896,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-survey",
         "selector": "#page-8 .diamond-survey table",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -8965,7 +8965,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-brochure",
         "selector": "[data-stage4-id=\"2022-data-p8-shiny-diamond-products-brochure-page-008\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -9034,7 +9034,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-brochure",
         "selector": "[data-stage4-id=\"2022-data-p8-special-feature-our-futuristic-lighting-products-3d-li-009\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -9103,7 +9103,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-brochure",
         "selector": "[data-stage4-id=\"2022-data-p8-product-name-the-breeze-010\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -9172,7 +9172,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-brochure",
         "selector": "#page-8 .diamond-product:nth-of-type(1) .product-pictures img:nth-child(1)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -9241,7 +9241,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-brochure",
         "selector": "[data-stage4-id=\"2022-data-p8-rotating-blade-of-light-012\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -9310,7 +9310,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-brochure",
         "selector": "#page-8 .diamond-product:nth-of-type(1) .product-pictures img:nth-child(2)",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -9379,7 +9379,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-brochure",
         "selector": "[data-stage4-id=\"2022-data-p8-remarkable-3d-like-visuals-014\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -9448,7 +9448,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-brochure",
         "selector": "[data-stage4-id=\"2022-data-p8-product-name-the-wall-015\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -9517,7 +9517,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-brochure",
         "selector": "#page-8 .diamond-product:nth-of-type(2) .product-pictures",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -9586,7 +9586,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-brochure",
         "selector": "[data-stage4-id=\"2022-data-p8-projection-onto-wall-of-water-looks-just-like-real-3d-017\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -9655,7 +9655,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-8 .diamond-brochure",
         "selector": "[data-stage4-id=\"2022-data-p8-ask-in-store-for-prices-018\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -9724,7 +9724,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-email-from-wan-yuen-estate-residents-association-001\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -9793,7 +9793,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-to-contact-us-shiny-diamond-lighting-ltd-002\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -9862,7 +9862,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-sent-april-20-2022-11-27-am-003\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -9931,7 +9931,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-from-eric-chan-004\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -10000,7 +10000,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-subject-concerns-over-fortune-phoenix-towers-lighting--005\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -10069,7 +10069,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-to-whom-it-may-concern-006\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -10138,7 +10138,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-we-are-a-group-of-concerned-residents-007\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -10207,7 +10207,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-who-live-in-wan-yuen-estate-008\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -10276,7 +10276,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-we-are-aware-that-fortune-phoenix-towers-intends-to-ha-009\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -10345,7 +10345,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-measuring-50-metres-by-300-metres-010\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -10414,7 +10414,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-plans-that-we-have-acquired-also-show-a-rotating-cube--011\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -10483,7 +10483,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-that-will-project-images-012\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -10552,7 +10552,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-as-residents-we-hold-two-major-concerns-013\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -10621,7 +10621,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-the-first-is-light-pollution-014\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -10690,7 +10690,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-surely-such-a-large-display-at-night-will-make-the-nig-015\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -10759,7 +10759,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-to-any-apartment-that-faces-fortune-phoenix-towers-016\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -10828,7 +10828,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-our-second-concern-is-about-the-safety-of-the-rotating-017\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -10897,7 +10897,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-we-refer-to-the-incident-where-a-similar-moving-displa-018\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -10966,7 +10966,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-and-destroyed-a-car-in-2015-019\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -11035,7 +11035,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-we-have-attached-the-relevant-news-story-to-jog-your-m-020\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -11104,7 +11104,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-we-look-forward-to-a-prompt-response-021\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -11173,7 +11173,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-to-our-very-serious-concerns-022\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -11242,7 +11242,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-yours-faithfully-023\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -11313,7 +11313,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-9 .diamond-email",
         "selector": "[data-stage4-id=\"2022-data-p9-mr-chan-kat-yi-eric-chairperson-wan-yuen-estate-reside-024\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -11382,7 +11382,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-attachment-to-the-wan-yuen-estate-residents-associatio-001\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -11451,7 +11451,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-flash-bang-wallop-002\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -11520,7 +11520,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-hong-kong-21st-march-2015-003\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -11589,7 +11589,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-harold-tsang-got-the-shock-of-his-life-last-wednesday--004\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -11658,7 +11658,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-when-he-found-his-car-crushed-under-a-5-metre-high-lig-005\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -11729,7 +11729,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-i-saw-this-flash-outside-my-window-006\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -11798,7 +11798,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-then-heard-a-terrific-bang-and-wallop-007\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -11867,7 +11867,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-i-looked-out-the-window-and-saw-my-car-totally-smashed-008\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -11936,7 +11936,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-with-a-huge-sign-sticking-out-its-roof-009\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -12005,7 +12005,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-the-display-which-ironically-advertised-accident-insur-010\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -12074,7 +12074,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-had-come-loose-and-broke-off-the-north-dragon-gardens--011\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -12143,7 +12143,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-no-one-was-hurt-012\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -12212,7 +12212,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-rick-lai-on-behalf-of-shiny-diamond-lighting-ltd-013\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -12281,7 +12281,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-the-company-which-installed-the-display-014\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -12350,7 +12350,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-the-early-theory-about-the-accident-was-that-it-was-du-015\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -12419,7 +12419,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-eddie-bong-the-leader-of-an-independent-team-of-engine-016\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -12488,7 +12488,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-later-confirmed-this-017\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -12557,7 +12557,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-the-original-installation-had-passed-all-safety-checks-018\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -12628,7 +12628,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-we-re-all-lucky-that-no-one-was-hurt-said-local-reside-019\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -12699,7 +12699,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-anyone-could-have-been-crushed-under-the-display-020\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -12770,7 +12770,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-terrible-021\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -12839,7 +12839,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-10 .diamond-press",
         "selector": "[data-stage4-id=\"2022-data-p10-north-dragon-gardens-building-management-declined-to-g-022\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -12909,7 +12909,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-meeting-minutes-of-the-shiny-diamond-management-commit-001\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -12982,7 +12982,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-friday-22nd-april-2022-2pm-main-conference-room-002\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -13055,7 +13055,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-in-attendance-ms-pris-fong-mr-bati-khatoon-mr-rick-lai-003\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -13124,7 +13124,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-item-1-response-to-the-wan-yuen-estate-residents-assoc-004\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -13194,7 +13194,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-ms-fong-asked-mr-khatoon-whether-the-concerns-had-any--005\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -13264,7 +13264,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-shiny-diamond-seemed-to-have-been-unfairly-blamed-006\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -13334,7 +13334,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-for-something-which-was-not-our-fault-007\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -13404,7 +13404,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-and-quite-frankly-out-of-our-control-008\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -13473,7 +13473,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-by-law-all-outdoor-lighting-displays-had-to-be-dimmed-009\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -13542,7 +13542,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-by-the-building-s-management-010\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -13611,7 +13611,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-by-11pm-011\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -13681,7 +13681,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-among-other-relevant-regulations-012\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "rejected",
@@ -13750,7 +13750,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-since-the-incident-shiny-diamond-now-worked-closely-wi-013\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -13819,7 +13819,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-to-ensure-regular-maintenance-was-carried-out-014\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -13888,7 +13888,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-these-two-facts-should-be-highlighted-in-any-response-015\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -13957,7 +13957,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-shiny-diamond-should-offer-to-meet-members-of-the-wan--016\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -14026,7 +14026,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-the-company-cared-deeply-about-residents-living-near-o-017\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -14097,7 +14097,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-avoiding-mr-khatoon-s-language-about-fault-and-blame-018\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -14166,7 +14166,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-item-2-the-commercial-use-of-drone-displays-019\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -14235,7 +14235,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-it-was-important-for-shiny-diamond-to-consider-offerin-020\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -14305,7 +14305,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-she-distributed-printed-copies-of-the-emily-plays-trav-021\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -14374,7 +14374,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-mr-lai-agreed-with-the-overall-message-of-the-blog-022\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -14443,7 +14443,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-although-the-display-had-been-impressive-023\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -14512,7 +14512,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-drones-safety-issues-meant-their-use-would-be-limited-024\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -14581,7 +14581,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-they-required-good-weather-conditions-025\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -14651,7 +14651,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-view-the-most-recent-customer-survey-026\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
@@ -14720,7 +14720,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-which-demonstrated-the-nature-of-neon-lights-lasting-a-027\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -14789,7 +14789,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-this-should-therefore-be-the-continuing-focus-of-the-c-028\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "confirmed-usable",
@@ -14859,7 +14859,7 @@ window.EDMUND_2022_B2_STAGE4 = {
       "target": {
         "scope": "#page-11 .diamond-minutes",
         "selector": "[data-stage4-id=\"2022-data-p11-ms-fong-agreed-and-brought-the-meeting-to-a-close-029\"]",
-        "status": "PLANNED_UNVERIFIED_UNTIL_BROWSER_BINDING"
+        "status": "VERIFIED_EXACT_BINDING_CHROMIUM_FIREFOX"
       },
       "evidence": {
         "status": "context-only",
