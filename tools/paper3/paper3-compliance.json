@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2022-stage4-atomic-plus-current-main-20261203-v1",
+  "release": "paper3-2022-stage4-atomic-plus-current-main-20261203-v2",
   "scope": "Combined non-overlapping Paper 3 release: preserve the current main-branch 2019 B2 Stage 4 annotation alignment/same-page scroll correction and 2023 B2 collapsed related-audio projection; add the 2022 B2 Stage 4 atomic rebuild with 212 source-reconciled units (190 text and 22 visual), four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration and first/middle/final restoration, a fail-closed Stage 5 boundary, the authentic eight-cue audio system and the accepted 2025 component architecture.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
@@ -1498,7 +1498,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2022-stage4-atomic-plus-current-main-20261203-v1",
+  "revision": "paper3-2022-stage4-atomic-plus-current-main-20261203-v2",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -3604,7 +3604,7 @@
       "id": "P3-2022-STAGE4-ATOMIC-DATA",
       "path": "paper3/2022-b2/stage4-data.js",
       "status": "verified",
-      "sha256": "7773df0c165af8bf2deef6e53873e3aa2977193426f97ca0e3b6b5645bf86d06",
+      "sha256": "005c25e849dbe35d06563f09316c2d103481a93b7c7bea9aff05bd9d2d439017",
       "requirementIds": [
         "V7-SRC-01",
         "V7-STATE-01",
@@ -3693,7 +3693,7 @@
       "id": "P3-2022-STAGE4-AUDIT-MANIFEST",
       "path": "tools/paper3/2022-b2-stage4-audit/stage4-audit-manifest.json",
       "status": "verified",
-      "sha256": "9c5c22e62edd0e7a0b6ae54b3787467c40fa7186533de6d60f545de5bf7808a6",
+      "sha256": "cd4d2e2fbefd517847d7dfb1581255a67f9b789593b808d23cb39dc5bb493d73",
       "requirementIds": [
         "V7-GOV-01",
         "V7-TEST-01",
@@ -3708,6 +3708,50 @@
       ],
       "verification": [
         "Generated manifest reconciles 212 units, 10 documents, all local/live automated gates, PR 311, merge dd0e8f766, production workflow 46950986160, 14 governed screenshots and the still-NOT-RUN human reviews"
+      ]
+    },
+    {
+      "id": "P3-2022-STAGE4-OBJECTIVE-MATRIX",
+      "path": "tools/paper3/2022-b2-stage4-audit/OBJECTIVE_COMPLETION_MATRIX.md",
+      "status": "verified",
+      "sha256": "18366c01958cb82d773d584f7c716fd15445c1075eb658d6d82c029d9d388259",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-TEST-01",
+        "V7-STATE-01",
+        "V7-ROUTE-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pre-coding traceability, complete browser-state verification, post-implementation audit and truthful unverified/human-gate reporting"
+      ],
+      "lineByLineCitations": [
+        "The objective matrix reconciles every requested Stage 4 acceptance test, acceptance criterion and deliverable to observed automated evidence without converting missing references or human reviews into PASS"
+      ],
+      "verification": [
+        "All 31 requested automated test rows are evidence-mapped; 16 deliverables are located; manual exact-phrase review, three human gates and four unavailable PDFs remain explicitly NOT VERIFIED, NOT RUN or BLOCKED"
+      ]
+    },
+    {
+      "id": "P3-2022-STAGE4-OBJECTIVE-TEST",
+      "path": "tools/test-2022-b2-stage4-objective.cjs",
+      "status": "verified",
+      "sha256": "a5dede87913a80bf851756b0bb11786165c9411971901fc3f7498d4dac492f38",
+      "requirementIds": [
+        "V7-TEST-01",
+        "V7-STATE-01",
+        "V7-ROUTE-01",
+        "V7-PERF-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 atomic source coverage, stable state projection, forward/rewind equivalence, route return, persistence, performance and release-blocking test gates"
+      ],
+      "lineByLineCitations": [
+        "The paper-specific objective gate drives the actual 2022 controller and source DOM rather than testing class-name presence or an isolated data fixture"
+      ],
+      "verification": [
+        "Chromium PASS: all 221 positions forward and reverse, all eight source route transactions, every document classification, exact A19/B17/C21 bank, duplicate prevention, bank return, reload, Stage 5 lock and zero page errors in 14.514 seconds"
       ]
     },
     {
