@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2019-stage5-full-model-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v9`
+Compliance revision: `paper3-2019-stage5-viewport-lock-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v10`
 
 ## 2021 B2 complete production release
 
@@ -99,8 +99,8 @@ The Stage 3 Chromium regression starts from blank storage, verifies all 107 Engl
 
 | Evidence ID | File | Verified scope |
 |---|---|---|
-| `P3-2019-P4-INDEX` | `paper3/2019-b2/index.html` | Cache-busted v9 controller, styles and Stage 5 model data for the complete-model release |
-| `P3-2019-P3-CONTROLLER` | `paper3/2019-b2/super-curation.js` | Preserves corrected Stage 1–4 projection and adds immediate complete models, 281-option direct navigation and the exact five-field sentence-analysis panel |
+| `P3-2019-P4-INDEX` | `paper3/2019-b2/index.html` | Cache-busted v10 controller plus the governed styles and model data |
+| `P3-2019-P3-CONTROLLER` | `paper3/2019-b2/super-curation.js` | Preserves corrected Stage 1–4 projection, immediate complete models, 281-option direct navigation and the exact five-field sentence-analysis panel; within-Stage-5 navigation updates teaching state without moving the document viewport |
 | `P3-2019-P3-STYLES` | `paper3/2019-b2/super-curation.css` | Preserves source annotation geometry and adds responsive direct-step and five-row sentence-analysis layouts |
 | `P3-2019-P5-MODELS` | `paper3/2019-b2/model-essays.js` | Authentic 16/10/21-unit models, source mappings and fresh transfer examples for every Stage 5 teaching unit |
 | `P3-2019-P3-SEEK-TEST` | `tools/test-2019-b2-stage3-seek-projection.cjs` | Chromium proof of all six complete note fields, 107 cue translations, forward/rewind projection, learner-text preservation, self-healing, legacy-save migration and idempotent regeneration |
