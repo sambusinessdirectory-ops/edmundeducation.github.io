@@ -85,31 +85,43 @@ const server = http.createServer((request, response) => {
 
     await page.locator('[data-audio-seek]').fill(String(times.filmBudget));
     await page.waitForTimeout(80);
-    const expectedFilmBudget = 'Studios focus resources on blockbusters for bigger profits;\nhuge marketing campaigns leave low-budget filmmakers unable to compete.';
+    const expectedNotes = {
+      poster: 'Correct URL: www.isvms.hk;\nQR code at the bottom-left corner.',
+      deadline: 'Extended deadline: 13 May.',
+      brighthouse: 'Isabel will still attend the screening in a wheelchair;\nwheelchair access and a ramp to the stage are required;\n3D headsets must be distributed quickly to avoid delays;\nat least 10 ushers are needed;\nnoodles will be given out during the metal noodles scene as a key fun element;\npermission to bring in outside food is essential.',
+      prize: 'Cultural Plaza, Central;\nSaturday 22 June;\n7:30 p.m.',
+      'cinema-home': 'Home VR can provide the same 360-degree experience from the sofa;\nthere is no need to go to the cinema.',
+      'film-budget': 'Big studios focus more resources on expensive blockbusters;\nsuccessful blockbusters can make bigger profits;\nstudios launch enormous multi-million-dollar advertising and marketing campaigns;\nsmall low-budget filmmakers cannot compete.',
+    };
+    const expectedFilmBudget = expectedNotes['film-budget'];
     const multiline = await page.evaluate(() => ({
       state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
       field: document.querySelector('[data-curation-note="film-budget"]').value,
       evidence: document.querySelector('[data-note-card="film-budget"] .gm-note-check').innerText,
       revealHidden: document.querySelector('[data-note-card="film-budget"] [data-reveal-note]').hidden,
+      notes: Object.fromEntries([...document.querySelectorAll('[data-curation-note]')].map(field => [field.dataset.curationNote, field.value])),
+      hiddenButtons: [...document.querySelectorAll('[data-reveal-note]')].filter(button => button.hidden).length,
     }));
     assert.equal(multiline.state.generatedNotes['film-budget'], expectedFilmBudget);
     assert.equal(multiline.field, expectedFilmBudget);
     assert.equal(multiline.evidence, expectedFilmBudget);
     assert.equal(multiline.revealHidden, true);
+    assert.deepEqual(multiline.notes, { ...expectedNotes, poster: `My own note\n${expectedNotes.poster}` }, 'seeking through the final note cue must reconstruct all six transcript notes without deleting learner writing');
+    assert.equal(multiline.hiddenButtons, 6, 'every reached transcript note must be generated automatically');
     assert.equal(await page.getByText('已寫入（重播不重複）', { exact: true }).count(), 0);
 
-    await page.evaluate(oldLine => {
+    await page.evaluate(({ legacyLine }) => {
       const currentKey = 'edmund-paper3-2019-b2-curation-v9';
       const legacyKey = 'edmund-paper3-2019-b2-curation-v8';
       const envelope = JSON.parse(localStorage.getItem(currentKey));
       envelope.version = '2019-b2-super-curation-v8';
       const slot = String(envelope.activeSlot);
       envelope.slots[slot].version = '2019-b2-super-curation-v8';
-      envelope.slots[slot].generatedNotes['film-budget'] = oldLine;
-      envelope.slots[slot].notes['film-budget'] = `Learner note\n${oldLine}`;
+      envelope.slots[slot].generatedNotes['film-budget'] = legacyLine;
+      envelope.slots[slot].notes['film-budget'] = `Learner note\n${legacyLine}`;
       localStorage.setItem(legacyKey, JSON.stringify(envelope));
       localStorage.removeItem(currentKey);
-    }, expectedFilmBudget.replace('\n', ' '));
+    }, { legacyLine: 'Studios focus resources on blockbusters for bigger profits; huge marketing campaigns leave low-budget filmmakers unable to compete.' });
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForSelector('[data-curation-note="film-budget"]');
     const migrated = await page.evaluate(() => ({
@@ -118,8 +130,30 @@ const server = http.createServer((request, response) => {
     }));
     assert.equal(migrated.state.generatedNotes['film-budget'], expectedFilmBudget);
     assert.equal(migrated.field, `Learner note\n${expectedFilmBudget}`);
+
+    await page.evaluate(() => {
+      const currentKey = 'edmund-paper3-2019-b2-curation-v9';
+      const envelope = JSON.parse(localStorage.getItem(currentKey));
+      const slot = String(envelope.activeSlot);
+      envelope.slots[slot].tab = 'listen';
+      envelope.slots[slot].heardCues = [69];
+      delete envelope.slots[slot].generatedNotes.brighthouse;
+      delete envelope.slots[slot].notes.brighthouse;
+      envelope.slots[slot].noteRevealed = envelope.slots[slot].noteRevealed.filter(id => id !== 'brighthouse');
+      localStorage.setItem(currentKey, JSON.stringify(envelope));
+    });
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('[data-curation-note="brighthouse"]');
+    const healed = await page.evaluate(() => ({
+      state: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState(),
+      field: document.querySelector('[data-curation-note="brighthouse"]').value,
+      revealHidden: document.querySelector('[data-note-card="brighthouse"] [data-reveal-note]').hidden,
+    }));
+    assert.equal(healed.state.generatedNotes.brighthouse, expectedNotes.brighthouse, 'a reached cue must self-heal a missing saved note');
+    assert.equal(healed.field, expectedNotes.brighthouse);
+    assert.equal(healed.revealHidden, true);
     assert.equal(errors.length, 0, errors.join('\n'));
-    console.log(JSON.stringify({ status: 'PASS', forward, backward, replayed, multiline, migrated }, null, 2));
+    console.log(JSON.stringify({ status: 'PASS', forward, backward, replayed, multiline, migrated, healed }, null, 2));
   } finally {
     await browser.close();
     server.close();
