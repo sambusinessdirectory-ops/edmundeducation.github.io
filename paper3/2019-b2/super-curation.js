@@ -843,7 +843,7 @@
     $('#gm-writing').innerHTML=`${tabs}${jump}<div class="gm-writing-progress"><strong>${step.index+1} / ${writingSteps.length}</strong><span><i style="width:${Math.round((step.index+1)/writingSteps.length*100)}%"></i></span><small>Task ${task} · ${taskPosition}/${taskLength}</small></div><article class="gm-card gm-writing-step" data-writing-kind="${step.kind}" tabindex="-1">${body}</article>`;
     renderWritingPractice(step);writingPractice.hidden=state.tab!=='writing';
     if(step.kind==='source')openModelPreview([step.sourceId]);else closeModelPreview();
-    renderEvidenceRail();updateController();syncNativeSource({scroll:false});requestAnimationFrame(()=>{syncNativeSource({scroll:true});});
+    renderEvidenceRail();updateController();syncNativeSource({scroll:false});
   }
   function goWritingIndex(index,{rewind=true}={}){const previous=currentWritingStep(),next=writingSteps[Math.max(0,Math.min(writingSteps.length-1,index))];if(!next)return;if(rewind&&previous.task===next.task&&next.index<state.writingPositions[next.task])state.writingCompleted=state.writingCompleted.filter(id=>{const item=writingSteps.find(step=>step.id===id);return !item||item.task!==next.task||item.index<=next.index;});state.writingTask=next.task;state.writingIndex=next.index;state.writingPositions[next.task]=next.index;save();renderWriting();announce(`Stage 5 unit ${next.index+1} of ${writingSteps.length} · Task ${next.task}.`);}
 
