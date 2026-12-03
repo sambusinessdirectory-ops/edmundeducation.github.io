@@ -1,0 +1,9 @@
+docs/paper3/2023_B2_STAGE4_IMPLEMENTATION_AND_QA.md
+docs/paper3/PAPER3_COMPLIANCE_REPORT.md
+paper3/2023-b2/curation/index.html
+paper3/2023-b2/curation/reference-shell.js
+paper3/2023-b2/curation/reference/interactions.js
+paper3/2023-b2/curation/reference/source-focus.js
+tools/paper3/changed-2023-b2-continuous-reader-all-stages.txt
+tools/paper3/paper3-compliance.json
+tools/paper3/test-2023-b2-stage4-safari.mjs
