@@ -823,11 +823,12 @@
   const previousDisplayUpdate=update23;
   update23=function(force=false){
     previousDisplayUpdate(force);
-    const row=rows[i],showNative=!opened||row.stage===0||row.stage===1||row.stage===3;
-    nativeHost.hidden=!showNative;
-    if(showNative)nativeHost.style.removeProperty('display');
-    else nativeHost.style.setProperty('display','none','important');
-    section23.classList.toggle('native-active',showNative);
+    const row=rows[i];
+    // Stage 5 adds its writing workspace after the same source reader. It must
+    // not replace or hide the document the learner has been reading.
+    nativeHost.hidden=false;
+    nativeHost.style.removeProperty('display');
+    section23.classList.add('native-active');
     E('title').hidden=opened&&row.stage===4;
     E('open').hidden=opened&&row.stage===4;
     if(opened&&row.stage===4){
