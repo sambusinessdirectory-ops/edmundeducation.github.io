@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-continuous-reader-20261203-v7",
-  "scope": "Combined non-overlapping Paper 3 release: correct 2019 B2 source-level classification so FilmTalk Forum is B+C, the continued Plato's Cave interview is C and Government Regulations is A, with separate heading-owned stamp groups and canonical later-stage projection; preserve all six complete Stage 3 transcript notes, sparse-save healing, read-only Stage 4-5 note projection, the complete Stage 4 evidence set, transparent large-target outlines and stable annotation/scroll behavior; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and cumulative Stages 1-3 while correcting Stage 4 to the Golden Manual v8.2 total of 219 whole-source learner units, preserving all 428 clause/fragment/visual analyses and its locked Stage 5 boundary; keep all 18 original pages in one continuous source reader across every stage, append rather than replace the Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
+  "release": "paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v8",
+  "scope": "Combined non-overlapping Paper 3 release: correct 2019 B2 source-level classification so FilmTalk Forum is B+C, the continued Plato's Cave interview is C and Government Regulations is A, with separate heading-owned stamp groups and canonical later-stage projection; preserve all six complete Stage 3 transcript notes, sparse-save healing, read-only Stage 4-5 note projection, the complete Stage 4 evidence set, transparent large-target outlines and stable annotation/scroll behavior; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 whole-source learner units with all 428 analyses and its locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1498,7 +1498,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-continuous-reader-20261203-v7",
+  "revision": "paper3-2019-source-stamp-ownership-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v8",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -5416,7 +5416,7 @@
       "id": "P3-2023-STAGE4-INDEX",
       "path": "paper3/2023-b2/curation/index.html",
       "status": "verified",
-      "sha256": "ab3e6af321d236af6a0144c2c09bc8112ccd07d120b7049a1ed33930048dfd99",
+      "sha256": "450d825d916ae28569b808ffc61d3e587bfe50215620338a1c0b83da2b13b98b",
       "requirementIds": [
         "V7-GOV-01",
         "V7-NAV-01",
@@ -5431,7 +5431,7 @@
         "The 2025 reference keeps all original source pages in one document and changes chapter state without replacing the source reader."
       ],
       "verification": [
-        "The deterministic builder embeds 219 reviewed whole-source units, all 428 reconciled analyses and the corrected all-stage continuous reader; Chromium verifies pages 1-18 remain visible in every stage and the exhaustive static validator passes."
+        "The deterministic builder embeds 219 reviewed whole-source units, all 428 reconciled analyses and the corrected cumulative continuous reader; Chromium verifies pages 1-18 plus the 26 instruction, eight classification and six note-field carry-forward layers, and the exhaustive static validator passes."
       ]
     },
     {
@@ -5458,7 +5458,7 @@
       "id": "P3-2023-STAGE4-SHELL",
       "path": "paper3/2023-b2/curation/reference-shell.js",
       "status": "verified",
-      "sha256": "0e9ddb831170a46ac6eea9b3702b089ce4323a0d4395b043811e401f1948c01f",
+      "sha256": "30ad26162f41a6a2b2d93f2874f7e8b44029fac4d2c21228ff3543882fcba9c3",
       "requirementIds": [
         "V7-SRC-01",
         "V7-A11Y-01",
@@ -5473,7 +5473,7 @@
         "The reference analysis card changes the active phrase and explanation while the complete original page sequence remains in the reader."
       ],
       "verification": [
-        "The shell keeps original pages 1-18 mounted in printed order across Stages 1-5 while preserving each 219-unit excerpt, translation, type, status, four prompts and strict completion migration."
+        "The shell keeps original pages 1-18 mounted in printed order and renders prior instruction/classification layers together with the active stage, while preserving each 219-unit excerpt, translation, type, status, four prompts and strict completion migration."
       ]
     },
     {
@@ -5562,7 +5562,7 @@
       "id": "P3-2023-STAGE4-CONTROLLER",
       "path": "paper3/2023-b2/curation/reference/interactions.js",
       "status": "verified",
-      "sha256": "cde8782a16b6985ea565a14e88cb82c493986aeb780133abc5cacd069088d587",
+      "sha256": "dd9c15b96d2a7a072ed5897285dac7689d5d0fed8927605a7a7ca386b73facaa",
       "requirementIds": [
         "V7-NAV-01",
         "V7-PROG-01",
@@ -5577,7 +5577,7 @@
         "The established stage rail changes teaching state over one page stack; the Stage 5 workspace is added without removing the original sources."
       ],
       "verification": [
-        "Chromium verifies 18/18 source pages remain visible in each of the five stages, Stage 5 appends its workspace, manual scroll preserves the step, and the existing prerequisite, keyboard, reload, completion and lock contracts remain intact."
+        "Chromium verifies 18/18 source pages remain visible, direct Stage 2/3/4 entry retains 26 instruction marks, eight classification marks and six completed note fields without prior Next actions, manual scroll preserves the step, and the existing keyboard, reload, 219-unit completion and Stage 5-lock contracts remain intact."
       ]
     },
     {

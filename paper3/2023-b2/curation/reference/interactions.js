@@ -665,8 +665,10 @@
   const oldNative = nativePage;
   nativePage = function(page,row) {
     oldNative(page,row);
-    if(row.stage===3)for(let sourcePage=5;sourcePage<=10;sourcePage++)decorateSource(sourcePage);
-    else decorateSource(page);
+    const pages=new Set([page,4]);
+    if(row.stage>=1)for(let sourcePage=5;sourcePage<=10;sourcePage++)pages.add(sourcePage);
+    if(row.stage>=2)pages.add(3);
+    for(const sourcePage of pages)decorateSource(sourcePage);
   };
   const oldUpdateNative = update23;
   let lastDecorated = '';
@@ -679,8 +681,10 @@
     const activePage=Number(native.querySelector('[data-curation-active-page]')?.id.split('-')[1]) || rows[i].leaf || 4;
     const signature = `${i}:${activePage}:${lastNative}`;
     if (opened && !nativeHost.hidden && (force || signature !== lastDecorated)) {
-      if(rows[i].stage===3)for(let sourcePage=5;sourcePage<=10;sourcePage++)decorateSource(sourcePage);
-      else decorateSource(activePage);
+      const pages=new Set([activePage,4]);
+      if(rows[i].stage>=1)for(let sourcePage=5;sourcePage<=10;sourcePage++)pages.add(sourcePage);
+      if(rows[i].stage>=2)pages.add(3);
+      for(const sourcePage of pages)decorateSource(sourcePage);
       lastDecorated = signature;
     }
   };
