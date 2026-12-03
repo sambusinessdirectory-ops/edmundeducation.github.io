@@ -72,8 +72,11 @@ function annotateNativePage23(root,page,r){
    const row=rows[index];
    if(![1,3].includes(row.stage)||row.stage>r.stage||row.leaf!==page)continue;
    if(row.stage===r.stage&&index>i)continue;
-   const text=normalize(row.q),start=row.sourceStart??normalized.indexOf(text);
-   if(text&&start>=0)spans.push({start,end:start+text.length,row,index});
+   const decisions=row.stage===3&&row.componentMarks?.length?row.componentMarks:[{q:row.q,t:row.t,status:row.status,sourceStart:row.sourceStart}];
+   for(const decision of decisions){
+     const text=normalize(decision.q),start=decision.sourceStart??normalized.indexOf(text);
+     if(text&&start>=0)spans.push({start,end:start+text.length,row,index,decision});
+   }
  }
  for(const {node,start,offsets} of nodes){
    const segments=spans.filter(s=>s.start<start+offsets.length&&s.end>start).map(s=>({
@@ -87,19 +90,19 @@ function annotateNativePage23(root,page,r){
      const from=cuts[j-1],to=cuts[j],text=node.data.slice(from,to);
      const span=segments.filter(s=>s.from<=from&&s.to>=to).at(-1);
      if(!span){fragment.append(text);continue;}
-     const {row,index}=span,mark=document.createElement('mark');
-     const rejected=row.t===6||row.state==='REJECT',task=row.t===5&&row.state==='REJECT'?row.topic:row.t;
-     mark.dataset.stepIndex=index;mark.dataset.curationType=String(row.t);
+     const {row,index,decision}=span,mark=document.createElement('mark');
+     const rejected=decision.t===6||decision.state==='REJECT',task=decision.t===5&&decision.state==='REJECT'?decision.topic:decision.t;
+     mark.dataset.stepIndex=index;mark.dataset.curationType=String(decision.t);
      mark.classList.add('curation-mark');if(index<i)mark.classList.add('is-revealed');
      if(task>=1&&task<=3)mark.classList.add('curation-mark-'+'ABC'[task-1]);
      else if(task===4||task===5)mark.classList.add('curation-mark-hint');
      if(rejected){mark.classList.add('curation-strike');const pen=document.createElement('span');pen.className='curation-pen-line';pen.textContent=text;mark.append(pen);}else mark.textContent=text;
-     if(index===i){mark.classList.add('target','curation-target');mark.dataset.type=row.t;mark.dataset.curationCurrent=row.t>=1&&row.t<=3?'ABC'[row.t-1]:row.t===4?'type-4':'neutral';}
+     if(index===i){mark.classList.add('target','curation-target');mark.dataset.type=decision.t;mark.dataset.curationCurrent=row.t>=1&&row.t<=3?'ABC'[row.t-1]:row.t===4?'type-4':'neutral';}
      fragment.append(mark);
    }
    node.replaceWith(fragment);
  }
- const currentMark=root.querySelector(`mark[data-step-index="${i}"]`);if(currentMark){void root.offsetWidth;currentMark.classList.add('is-revealed');}
+ const currentMarks=[...root.querySelectorAll(`mark[data-step-index="${i}"]`)];if(currentMarks.length){void root.offsetWidth;currentMarks.forEach(mark=>mark.classList.add('is-revealed'));}
  if(r.kind==='visual'&&r.p===page&&r.visualSelector){
    const target=root.querySelector(r.visualSelector);
    if(!target)throw Error('Visual source target not found: '+r.sourceUnitId+' '+r.visualSelector);
