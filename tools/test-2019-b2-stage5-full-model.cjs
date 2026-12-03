@@ -24,6 +24,9 @@ const snapshot = page => page.evaluate(() => ({
   label: document.querySelector('.gm-model-essay-label')?.textContent.trim(),
   units: document.querySelectorAll('.gm-benchmark .gm-practice-unit').length,
   hidden: document.querySelectorAll('.gm-benchmark .gm-practice-unit[hidden]').length,
+  paragraphs: document.querySelectorAll('.gm-benchmark .gm-practice-paragraph').length,
+  paragraphSentenceCounts: [...document.querySelectorAll('.gm-benchmark .gm-practice-paragraph')].map(node => node.querySelectorAll('.gm-practice-sentence').length),
+  nonInlineSentences: document.querySelectorAll('.gm-benchmark .gm-practice-sentence:not(span)').length,
   jumpOptions: document.querySelectorAll('[data-writing-jump] option').length,
   jumpValue: document.querySelector('[data-writing-jump]')?.value,
   rows: [...document.querySelectorAll('.gm-analysis-row h4')].map(node => node.textContent.replace(/\s+/g, ' ').trim()),
@@ -48,6 +51,9 @@ const snapshot = page => page.evaluate(() => ({
     assert.equal(task8.label, 'Model essay');
     assert.equal(task8.units, 16);
     assert.equal(task8.hidden, 0, 'all Task 8 model units must be visible immediately');
+    assert.equal(task8.paragraphs, 6);
+    assert.deepEqual(task8.paragraphSentenceCounts, [1, 2, 2, 2, 4, 1]);
+    assert.equal(task8.nonInlineSentences, 0, 'Task 8 sentences must remain individually selectable inside paragraphs');
     assert.equal(task8.jumpOptions, 281, 'the direct step list must expose every Stage 5 step');
     assert.doesNotMatch(await page.locator('#gm-writing-practice').innerText(), /Revised benchmark essay|teaching units/i);
 
@@ -55,11 +61,17 @@ const snapshot = page => page.evaluate(() => ({
     const task9 = await snapshot(page);
     assert.equal(task9.units, 10);
     assert.equal(task9.hidden, 0, 'all Task 9 model units must be visible immediately');
+    assert.equal(task9.paragraphs, 4);
+    assert.deepEqual(task9.paragraphSentenceCounts, [2, 3, 2, 1]);
+    assert.equal(task9.nonInlineSentences, 0, 'Task 9 sentences must remain individually selectable inside paragraphs');
 
     await page.locator('#gm-writing [data-writing-task="10"]').click();
     const task10 = await snapshot(page);
     assert.equal(task10.units, 21);
     assert.equal(task10.hidden, 0, 'all Task 10 model units must be visible immediately');
+    assert.equal(task10.paragraphs, 8);
+    assert.deepEqual(task10.paragraphSentenceCounts, [1, 1, 3, 1, 3, 3, 2, 2]);
+    assert.equal(task10.nonInlineSentences, 0, 'Task 10 sentences must remain individually selectable inside paragraphs');
 
     await page.locator('[data-writing-jump]').selectOption('76');
     const step77 = await snapshot(page);
@@ -97,9 +109,12 @@ const snapshot = page => page.evaluate(() => ({
     const mobile = await page.evaluate(() => [...document.querySelectorAll('.gm-analysis-row')].map(row => ({ client: row.clientWidth, scroll: row.scrollWidth })));
     assert.equal(mobile.length, 5);
     assert.ok(mobile.every(row => row.scroll <= row.client + 1), `sentence-analysis rows overflow on mobile: ${JSON.stringify(mobile)}`);
+    const mobileParagraphs = await page.evaluate(() => [...document.querySelectorAll('.gm-practice-paragraph')].map(paragraph => ({ client: paragraph.clientWidth, scroll: paragraph.scrollWidth })));
+    assert.equal(mobileParagraphs.length, 6);
+    assert.ok(mobileParagraphs.every(paragraph => paragraph.scroll <= paragraph.client + 1), `model paragraphs overflow on mobile: ${JSON.stringify(mobileParagraphs)}`);
     await page.screenshot({ path: path.join(qaDir, 'stage5-step-77-mobile.png') });
     assert.deepEqual(errors, []);
-    console.log(JSON.stringify({ status: 'PASS', taskUnits: { 8: task8.units, 9: task9.units, 10: task10.units }, jumpOptions: task8.jumpOptions, step: Number(restored.jumpValue) + 1, viewportDelta: scrollAfterNext - scrollBeforeNext, analysisRows: restored.rows.length, errors }, null, 2));
+    console.log(JSON.stringify({ status: 'PASS', taskUnits: { 8: task8.units, 9: task9.units, 10: task10.units }, paragraphs: { 8: task8.paragraphs, 9: task9.paragraphs, 10: task10.paragraphs }, jumpOptions: task8.jumpOptions, step: Number(restored.jumpValue) + 1, viewportDelta: scrollAfterNext - scrollBeforeNext, analysisRows: restored.rows.length, errors }, null, 2));
   } finally {
     await browser.close();
     await new Promise(resolve => server.close(resolve));

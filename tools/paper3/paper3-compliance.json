@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-stage5-viewport-lock-plus-2022-stage4-objective-plus-2023-clause-marks-20261203-v11",
-  "scope": "Combined non-overlapping Paper 3 release: preserve the corrected 2019 B2 source ownership, complete Stage 3 notes and 208-unit Stage 4 projection while upgrading Stage 5 to immediate complete 16/10/21-unit Model essays, a 281-option direct selector and five-field manual-based sentence analysis with 句子公式 and no Accuracy & limits row, and keep the document viewport fixed during within-Stage-5 Next navigation; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 navigation units with all 428 approved clause/fragment/visual analyses, project each clause's own Task A/B/C, context or rejection treatment instead of flattening a mixed sentence to one green mark, clear the route-arrow SVG whenever no route is active, and retain the locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
+  "release": "paper3-2019-stage5-paragraphs-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v11",
+  "scope": "Combined non-overlapping Paper 3 release: preserve the corrected 2019 B2 source ownership, complete Stage 3 notes and 208-unit Stage 4 projection while upgrading Stage 5 to immediate complete 16/10/21-unit Model essays arranged into 6/4/8 authored paragraphs, retaining each sentence as an individually selectable teaching unit, a 281-option direct selector, five-field manual-based sentence analysis with 句子公式 and no Accuracy & limits row, and a fixed document viewport during within-Stage-5 Next navigation; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 navigation units with all 428 approved clause/fragment/visual analyses, project each clause's own Task A/B/C, context or rejection treatment instead of flattening a mixed sentence to one green mark, clear the route-arrow SVG whenever no route is active, and retain the locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -539,12 +539,12 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "fd591fce406187aa5f18b6460bde6fc425264767a1086700d78a2ca7e271c412",
+      "sha256": "4559a859cee718e217f9e1bbae82a5e298b341115f8e573898ae82a8a3ddd0ed",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-02"
       ],
-      "evidence": "Records the corrected 27 visible Type 6 rejection strikes, cache release and complete cross-stage verification.",
+      "evidence": "Records the governed 2019 Stage 5 paragraph release, cache keys, sentence-level teaching preservation and complete cross-stage verification.",
       "status": "verified"
     },
     {
@@ -1499,7 +1499,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2019-stage5-viewport-lock-plus-2022-stage4-objective-plus-2023-clause-marks-20261203-v11",
+  "revision": "paper3-2019-stage5-paragraphs-plus-2022-stage4-objective-plus-2023-cumulative-projection-20261203-v11",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -1952,7 +1952,7 @@
       "id": "P3-2019-P4-INDEX",
       "path": "paper3/2019-b2/index.html",
       "status": "verified",
-      "sha256": "9374bfd1aa3e2be5c0dcb940ad4710089d7ed31b8240f23f0ca164c8028559d6",
+      "sha256": "fb00d9942b124b15ce941238117c340cda8283338f0cc0b6d9977b34cc1f4f24",
       "requirementIds": [
         "V7-GOV-01",
         "V7-STATE-01",
@@ -1965,14 +1965,14 @@
         "The 2025 reference loader version-locks the stage controller and styles that implement the inspected interaction state."
       ],
       "verification": [
-        "The page loads the v10 controller under 20261203-stage5-viewport-lock while retaining the governed Stage 5 model and style assets; local browser suites exercise those exact production URLs."
+        "The page loads the paragraph-aware controller, model and styles under 20261203-stage5-paragraphs; local browser suites exercise those exact production URLs."
       ]
     },
     {
       "id": "P3-2019-P3-CONTROLLER",
       "path": "paper3/2019-b2/super-curation.js",
       "status": "verified",
-      "sha256": "f55d2cc3487f4746774d787784a1e8687e8359228be91868cb7de8e95f284e9f",
+      "sha256": "f6cd463db5fe4131f6aae8af4e07244e4733f5b14f51513c37080b6c0e1a5794",
       "requirementIds": [
         "V7-PLAYER-01",
         "V7-MEDIA-03",
@@ -2001,14 +2001,14 @@
         "node --check paper3/2019-b2/super-curation.js",
         "node tools/test-2019-b2-stage3-seek-projection.cjs — verifies all six complete generated notes, semicolon-preserving multiline generation, reached-cue sparse-save repair, legacy compressed-block migration, learner-text preservation, rewind and replay",
         "node tools/test-2019-b2-stage4-complete-analysis.cjs — verifies exact FilmTalk B+C, continued-interview C and Government-Regulations A source-heading stamps; blank-state Stage 2→5 projection including six read-only Stage 3 notes with unchanged saved state; complete 18/19/26 Stage 5 evidence projection; 208 atomic source units; 832 exact analysis fields; Step 1→208→1; page-owned overlay bounds; scroll/alignment; mobile rendering and stable-ID migration",
-        "node tools/test-2019-b2-stage5-full-model.cjs — verifies complete 16/10/21-unit models, 281 direct jump options, step 77 without fabricated completion, a zero-pixel viewport delta after Next Step, five requested analysis rows, reload and 390 px layout"
+        "node tools/test-2019-b2-stage5-full-model.cjs — verifies complete 16/10/21-unit models arranged as 6/4/8 authored paragraphs, individually selectable sentences, 281 direct jump options, step 77 without fabricated completion, a zero-pixel viewport delta after Next Step, five requested analysis rows, reload and 390 px layout"
       ]
     },
     {
       "id": "P3-2019-P3-STYLES",
       "path": "paper3/2019-b2/super-curation.css",
       "status": "verified",
-      "sha256": "e4b12f95bf97a3a3467040803d8330c20147b03ec51d1e1ba9892d6ce96fae8f",
+      "sha256": "76a44e7650ca8a2d38bd7852ce2f63ba75c0224c86f0a504870d8535f41dc107",
       "requirementIds": [
         "V7-NOTE-01",
         "V7-A11Y-01",
@@ -2022,14 +2022,14 @@
         "The 2025 presentation grammar keeps generated evidence visually separated without changing its wording or ownership and preserves cumulative native-source ink through the active Stage 4 position."
       ],
       "verification": [
-        "Chromium preserves source-heading stamp alignment and ownership on combined page 9, generated-note newlines and read-only later-stage note projection, while verifying quiet task highlights, red rejection strokes, transparent large-target edge outlines, page-anchored per-line overlays, the five-row sentence panel and responsive reflow."
+        "Chromium preserves source-heading stamp alignment and ownership on combined page 9, generated-note newlines and read-only later-stage note projection, while verifying quiet task highlights, red rejection strokes, transparent large-target edge outlines, page-anchored per-line overlays, responsive authored model paragraphs, the five-row sentence panel and responsive reflow."
       ]
     },
     {
       "id": "P3-2019-P5-MODELS",
       "path": "paper3/2019-b2/model-essays.js",
       "status": "verified",
-      "sha256": "a22d1e273f510f0a78999f5b70070d45200d5032ee2572655971204b1b629196",
+      "sha256": "65337325bb751ca35bc3bf387343cc379e2d1117e516a1e59b3056e3ae5b723c",
       "requirementIds": [
         "V7-SRC-01",
         "V7-A11Y-01",
@@ -2043,7 +2043,7 @@
         "The writing reference keeps the complete model readable while linking the focused unit to its communicative function, form and source evidence."
       ],
       "verification": [
-        "Defines the authentic Task 8/9/10 model units and one fresh transfer example for every one of the 16/10/21 teaching units consumed by the five-field sentence analysis."
+        "Defines the authentic Task 8/9/10 model units, explicit 6/4/8 paragraph plans and one fresh transfer example for every one of the 16/10/21 teaching units consumed by the five-field sentence analysis."
       ]
     },
     {
