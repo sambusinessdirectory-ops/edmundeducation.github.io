@@ -1,6 +1,6 @@
 import {createReadingQuestionRenderer} from './reading-question-controls.mjs?v=20261024-curation1';
 import { calculateAnswerProgress, scanningSections, BOOKMARK_LABELS, bookmarkTarget, readingBookmarkLink, validateReadingAudioTimings } from './reading-comprehension-features.mjs?v=20261018-dse-word-bookmarks1';
-import { buildReadingSubmissionQuestions, createReadingSubmissionsController } from './reading-student-submissions.mjs?v=20261204-writing-style1';
+import { buildReadingSubmissionQuestions, createReadingSubmissionsController } from './reading-student-submissions.mjs?v=20261204-writing-style2';
 
 import { DEEP_ANALYSIS_ARTICLES, createDeepAnalysisReader } from './dse-deep-analysis.mjs?v=20261018-analysis-batch1';
 const questionRenderer = createReadingQuestionRenderer({escapeHtml,dseTranslationCopy,isDse:()=>state.system==='dse',getChinese:(...args)=>window.DseReadingTranslations?.get(...args),interactiveWords});
