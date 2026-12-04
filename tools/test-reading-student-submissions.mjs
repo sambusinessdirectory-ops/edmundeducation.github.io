@@ -3,15 +3,19 @@ import { readFile } from 'node:fs/promises';
 import { buildReadingSubmissionQuestions } from '../reading-student-submissions.mjs';
 import { normalizeReadingRuns } from '../reading-submission-rich-text.mjs';
 
-const [html, runtime, studentRuntime, richRuntime, adminHtml, adminCss, adminRuntime, sql] = await Promise.all([
+const [html, runtime, studentRuntime, sourceRuntime, css, richRuntime, adminHtml, adminCss, adminRuntime, sql, tick, cross] = await Promise.all([
   readFile(new URL('../reading-comprehension.html', import.meta.url), 'utf8'),
   readFile(new URL('../reading-comprehension.js', import.meta.url), 'utf8'),
   readFile(new URL('../reading-student-submissions.mjs', import.meta.url), 'utf8'),
+  readFile(new URL('../reading-submission-source.mjs', import.meta.url), 'utf8'),
+  readFile(new URL('../reading-comprehension.css', import.meta.url), 'utf8'),
   readFile(new URL('../reading-submission-rich-text.mjs', import.meta.url), 'utf8'),
   readFile(new URL('../reading-submission-admin.html', import.meta.url), 'utf8'),
   readFile(new URL('../reading-submission-admin.css', import.meta.url), 'utf8'),
   readFile(new URL('../reading-submission-admin.js', import.meta.url), 'utf8'),
-  readFile(new URL('../supabase-reading-student-submissions.sql', import.meta.url), 'utf8')
+  readFile(new URL('../supabase-reading-student-submissions.sql', import.meta.url), 'utf8'),
+  readFile(new URL('../reading-feedback-icons/tick.webp', import.meta.url)),
+  readFile(new URL('../reading-feedback-icons/cross.webp', import.meta.url))
 ]);
 
 assert.match(html, /data-enter-student-submissions/);
@@ -23,7 +27,7 @@ assert.match(runtime, /await transferCurrentReadingSubmission\(payload\)/);
 assert.match(runtime, /await transferCurrentReadingSubmission\(\)/);
 assert.match(adminHtml, /data-admin-login-form/);
 assert.match(adminHtml, /data-proxy-form/);
-assert.match(adminHtml, /reading-submission-admin\.css\?v=20261204-writing-style2/);
+assert.match(adminHtml, /reading-submission-admin\.css\?v=20261204-feedback-reader2/);
 assert.match(adminCss, /\[hidden\]\{display:none!important\}/);
 assert.match(adminRuntime, /reading_submission_admin_save_feedback/);
 assert.match(adminRuntime, /reading_submission_admin_proxy_submit/);
@@ -33,6 +37,21 @@ assert.match(studentRuntime, /reading-submission-rich-text\.mjs\?v=20261204-2/);
 assert.match(adminCss, /--midnight:#272757/);
 assert.match(adminCss, /reading-highlight-button\.is-orange/);
 assert.doesNotMatch(`${studentRuntime}\n${adminRuntime}`, /建議寫法\s*-\s*抄寫/);
+assert.doesNotMatch(studentRuntime, /已提交/);
+assert.match(html, /data-reading-feedback-progress/);
+assert.match(html, /data-reading-passage-window/);
+assert.match(studentRuntime, /reading-feedback-icons\/tick\.webp/);
+assert.match(studentRuntime, /reading-feedback-icons\/cross\.webp/);
+assert.match(studentRuntime, /reading-submission-question-nav/);
+assert.match(studentRuntime, /reading-question-bookmark/);
+assert.match(studentRuntime, /partFeedback/);
+assert.match(adminRuntime, /data\.questionEvidence|questionEvidence/);
+assert.match(adminRuntime, /partFeedback/);
+assert.match(sourceRuntime, /appendReadingQuestionStructure/);
+assert.match(sourceRuntime, /reading-feedback-source-table/);
+assert.match(sourceRuntime, /reading-feedback-source-figure/);
+assert.match(css, /reading-passage-resize\.is-nw/);
+assert.ok(tick.length > 100 && cross.length > 100);
 assert.match(adminRuntime, /ui\.loginView\.hidden = true; ui\.app\.hidden = false; setStatus\(ui\.loginStatus\)/);
 
 for (const table of ['reading_student_submissions', 'reading_student_submission_feedback', 'reading_submission_admin_sessions']) {
@@ -53,8 +72,8 @@ const questions = buildReadingSubmissionQuestions({ questions: [
 });
 
 assert.deepEqual(questions, [
-  { key: 'q1', number: 1, prompt: 'Choose the best answer.', context: '', type: 'choice', answer: 'B', correctAnswer: 'A', isCorrect: false },
-  { key: 'q2', number: 2, prompt: 'Complete both parts.', context: '(i) ___ (ii) ___', type: 'parts', answer: '(i) alpha\n(ii) beta', correctAnswer: '', isCorrect: null }
+  { key: 'q1', number: 1, prompt: 'Choose the best answer.', context: '', type: 'choice', parts: [{ key: '', label: '', answer: 'B' }], answer: 'B', correctAnswer: 'A', isCorrect: false },
+  { key: 'q2', number: 2, prompt: 'Complete both parts.', context: '(i) ___ (ii) ___', type: 'parts', parts: [{ key: 'i', label: '(i)', answer: 'alpha' }, { key: 'ii', label: '(ii)', answer: 'beta' }], answer: '(i) alpha\n(ii) beta', correctAnswer: '', isCorrect: null }
 ]);
 
 assert.deepEqual(normalizeReadingRuns('Edmund feedback', [
@@ -63,4 +82,4 @@ assert.deepEqual(normalizeReadingRuns('Edmund feedback', [
   { start: 7, end: 15, highlight: 'unknown' }
 ]), [{ start: 0, end: 6, highlight: 'orange' }]);
 
-console.log('Reading student submissions passed: capture, admin feedback, Writing-style horse markers, persistent highlights, RLS RPCs, and question snapshots.');
+console.log('Reading student submissions passed: source-faithful questions, compact result icons, passage window, progress, bookmarks, evidence, sub-parts, admin feedback, and RLS RPCs.');
