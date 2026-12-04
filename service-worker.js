@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "edmund-pwa-";
-const RELEASE_ID = "2f4416ddc7b8a6a0041beb5347996dff67f862de";
+const RELEASE_ID = "7eaf3ef8d1e6c3896d871a3b73da4906dfd0ba95";
 const CACHE_NAME = `${CACHE_PREFIX}${RELEASE_ID}`;
 const HARPER_CACHE_PREFIX = "edmund-vendor-harper-";
 const HARPER_CACHE_NAME = "edmund-vendor-harper-2.7.0";
