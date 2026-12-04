@@ -1,6 +1,6 @@
 import {createReadingQuestionRenderer} from './reading-question-controls.mjs?v=20261024-curation1';
 import { calculateAnswerProgress, scanningSections, BOOKMARK_LABELS, bookmarkTarget, readingBookmarkLink, validateReadingAudioTimings } from './reading-comprehension-features.mjs?v=20261018-dse-word-bookmarks1';
-import { buildReadingSubmissionQuestions, createReadingSubmissionsController } from './reading-student-submissions.mjs?v=20261204-writing-style2';
+import { buildReadingSubmissionQuestions, createReadingSubmissionsController } from './reading-student-submissions.mjs?v=20261204-feedback-reader2';
 
 import { DEEP_ANALYSIS_ARTICLES, createDeepAnalysisReader } from './dse-deep-analysis.mjs?v=20261018-analysis-batch1';
 const questionRenderer = createReadingQuestionRenderer({escapeHtml,dseTranslationCopy,isDse:()=>state.system==='dse',getChinese:(...args)=>window.DseReadingTranslations?.get(...args),interactiveWords});
@@ -169,7 +169,20 @@ const readingSubmissions = createReadingSubmissionsController({
   rpc,
   getToken: () => state.token,
   showView,
-  showToast
+  showToast,
+  isBookmarked: ({ submission, question }) => state.bookmarks.has(`${submission.sourceId}:question:${Number(question.number)}`),
+  toggleBookmark: async ({ submission, question }) => {
+    const key = `${submission.sourceId}:question:${Number(question.number)}`;
+    const item = {
+      key,
+      title: `[題目] ${submission.title || submission.sourceId} · Question ${Number(question.number)}`,
+      detail: String(question.prompt || '').slice(0, 2800),
+      href: readingBookmarkLink({ article: submission.sourceId, kind: 'question', number: Number(question.number) }),
+      label: `Question ${Number(question.number)}`
+    };
+    await toggleReadingBookmark(item);
+    return state.bookmarks.has(key);
+  }
 });
 
 async function transferCurrentReadingSubmission(resultPayload = null) {
