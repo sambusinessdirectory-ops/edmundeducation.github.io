@@ -3,6 +3,8 @@ import {
   compactDeckLabel,
   createMask,
   isAnswerCorrect,
+  letterForKeyboardCase,
+  normalizeSpellingAnswer,
   parseSpellingHomeworkAssignment,
   requiredCorrectTotal,
   searchMatches,
@@ -72,6 +74,7 @@ function defaultState() {
     wordFilter: "all",
     typingEffectOn: true,
     touchKeyboardOn: true,
+    touchKeyboardUppercase: false,
     autoPlayAudio: false,
     phase: "setup",
     correctById: {},
@@ -127,10 +130,6 @@ function buildQueue(ids, frequency, ordered = false) {
   return ordered ? queue : shuffled(queue);
 }
 
-function normalizeAnswer(value) {
-  return String(value || "").toLocaleLowerCase("en").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
-}
-
 function formatDuration(seconds) {
   const safe = Math.max(0, Math.floor(Number(seconds) || 0));
   const hours = Math.floor(safe / 3600);
@@ -152,7 +151,7 @@ function validDraft(mask, candidate) {
   const allowed = new Set(mask.map(String));
   return Object.fromEntries(Object.entries(candidate)
     .filter(([position]) => allowed.has(String(position)))
-    .map(([position, value]) => [position, String(value || "").replace(/[^a-z]/gi, "").slice(-1).toLocaleLowerCase("en")])
+    .map(([position, value]) => [position, String(value || "").replace(/[^a-z]/gi, "").slice(-1)])
     .filter(([, value]) => value));
 }
 
@@ -236,6 +235,7 @@ function normalizeState(candidate) {
     wordFilter: ["all", "unmastered", "mastered"].includes(candidate.wordFilter) ? candidate.wordFilter : "all",
     typingEffectOn: candidate.typingEffectOn !== false,
     touchKeyboardOn: candidate.touchKeyboardOn !== false,
+    touchKeyboardUppercase: candidate.touchKeyboardUppercase === true,
     autoPlayAudio: candidate.autoPlayAudio === true,
     phase,
     correctById,
@@ -695,15 +695,15 @@ function renderMask(entry) {
 }
 
 function submittedAnswer(entry, values = {}) {
-  if (appState.displayMode === "line") return normalizeAnswer(values.line || "");
+  if (appState.displayMode === "line") return normalizeSpellingAnswer(values.line || "");
   return [...entry.word].map((character, position) => /[a-z]/i.test(character) && appState.mask.includes(position)
-    ? String(values[position] || "").toLocaleLowerCase("en")
+    ? String(values[position] || "")
     : character).join("");
 }
 
 function comparisonHtml(answer, expected) {
-  const actual = [...normalizeAnswer(answer)];
-  const target = [...normalizeAnswer(expected)];
+  const actual = [...normalizeSpellingAnswer(answer)];
+  const target = [...normalizeSpellingAnswer(expected)];
   const rows = Array.from({ length: actual.length + 1 }, () => Array(target.length + 1).fill(0));
   for (let index = 0; index <= actual.length; index += 1) rows[index][0] = index;
   for (let index = 0; index <= target.length; index += 1) rows[0][index] = index;
@@ -731,11 +731,11 @@ function comparisonHtml(answer, expected) {
 
 function wholeLineHintLetters(entry) {
   const mask = new Set(appState.mask);
-  const visible = [...entry.word.toLocaleLowerCase("en")]
+  const visible = [...entry.word]
     .map((character, index) => ({ character, index }))
-    .filter(({ character, index }) => /[a-z]/.test(character) && !mask.has(index))
+    .filter(({ character, index }) => /[a-z]/i.test(character) && !mask.has(index))
     .map(({ character }) => character);
-  const letters = [...entry.word.toLocaleLowerCase("en")].filter((character) => /[a-z]/.test(character));
+  const letters = [...entry.word].filter((character) => /[a-z]/i.test(character));
   const fallback = [letters[0], letters[Math.floor(letters.length / 2)], letters.at(-1)].filter(Boolean);
   return [...new Set(visible.length ? visible : fallback)].slice(0, 5);
 }
@@ -750,8 +750,19 @@ function touchKeyboardActive() {
 
 function touchKeyboardMarkup() {
   if (!touchKeyboardActive() || appState.feedback === "correct" || appState.awaitingNext) return "";
-  const rows = TOUCH_KEYBOARD_ROWS.map((letters, rowIndex) => `<div class="spelling-touch-keyboard__row" data-keyboard-row="${rowIndex + 1}">${[...letters].map((letter) => `<button type="button" data-touch-key="${letter}" aria-label="輸入字母 ${letter.toUpperCase()}">${letter.toUpperCase()}</button>`).join("")}${rowIndex === 2 ? '<button class="spelling-touch-keyboard__delete" type="button" data-touch-backspace aria-label="刪除上一個字母">⌫</button>' : ""}</div>`).join("");
-  return `<div class="spelling-touch-keyboard" role="group" aria-label="簡易英文字母鍵盤"><span class="sr-only">只包含英文字母及刪除鍵</span>${rows}</div>`;
+  const uppercase = appState.touchKeyboardUppercase === true;
+  const caseLabel = uppercase ? "abc" : "ABC";
+  const caseAction = uppercase ? "切換至小寫字母" : "切換至大寫字母";
+  const rows = TOUCH_KEYBOARD_ROWS.map((letters, rowIndex) => {
+    const caseToggle = rowIndex === 2 ? `<button class="spelling-touch-keyboard__case" type="button" data-touch-case aria-pressed="${uppercase}" aria-label="${caseAction}">${caseLabel}</button>` : "";
+    const keys = [...letters].map((letter) => {
+      const character = letterForKeyboardCase(letter, uppercase);
+      return `<button type="button" data-touch-key="${character}" aria-label="輸入字母 ${character}">${character}</button>`;
+    }).join("");
+    const backspace = rowIndex === 2 ? '<button class="spelling-touch-keyboard__delete" type="button" data-touch-backspace aria-label="刪除上一個字母">⌫</button>' : "";
+    return `<div class="spelling-touch-keyboard__row" data-keyboard-row="${rowIndex + 1}">${caseToggle}${keys}${backspace}</div>`;
+  }).join("");
+  return `<div class="spelling-touch-keyboard" data-uppercase="${uppercase}" role="group" aria-label="簡易英文字母鍵盤"><span class="sr-only">英文字母、大小寫切換及刪除鍵</span>${rows}</div>`;
 }
 
 function answerArea(entry) {
@@ -1121,7 +1132,7 @@ function handleAnswer(form) {
   }
   const answer = submittedAnswer(entry, values);
   appState.totalAttempts += 1;
-  const correct = appState.displayMode === "line" ? normalizeAnswer(answer) === normalizeAnswer(entry.word) : isAnswerCorrect(entry.word, values);
+  const correct = appState.displayMode === "line" ? normalizeSpellingAnswer(answer) === normalizeSpellingAnswer(entry.word) : isAnswerCorrect(entry.word, values);
   const previousStreak = appState.streak;
   appState.streak = correct ? previousStreak + 1 : 0;
   appState.bestStreak = Math.max(appState.bestStreak, appState.streak);
@@ -1437,7 +1448,7 @@ document.addEventListener("focusin", (event) => {
 });
 
 document.addEventListener("pointerdown", (event) => {
-  if (event.target.closest?.("[data-touch-key], [data-touch-backspace]")) event.preventDefault();
+  if (event.target.closest?.("[data-touch-key], [data-touch-case], [data-touch-backspace]")) event.preventDefault();
 });
 
 document.addEventListener("input", (event) => {
@@ -1457,7 +1468,7 @@ document.addEventListener("input", (event) => {
     updateSetupSummary(app);
   }
   if (event.target.matches("[data-letter-position]")) {
-    event.target.value = event.target.value.replace(/[^a-z]/gi, "").slice(-1).toLocaleLowerCase("en");
+    event.target.value = event.target.value.replace(/[^a-z]/gi, "").slice(-1);
     const position = String(event.target.dataset.letterPosition);
     if (event.target.value) appState.draftLetters[position] = event.target.value;
     else delete appState.draftLetters[position];
@@ -1630,6 +1641,12 @@ document.addEventListener("click", (event) => {
   if (!event.target.closest("[data-spelling-dropdown]")) closeAllDropdowns();
   const app = event.target.closest("[data-spelling-app]");
   if (!app || !appState) return;
+  if (event.target.closest("[data-touch-case]")) {
+    appState.touchKeyboardUppercase = !appState.touchKeyboardUppercase;
+    render();
+    persistAndPublish();
+    return;
+  }
   const touchKey = event.target.closest("[data-touch-key]");
   if (touchKey) {
     applyTouchKeyboardInput(app, touchKey.dataset.touchKey);

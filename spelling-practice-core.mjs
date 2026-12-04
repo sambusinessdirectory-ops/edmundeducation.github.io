@@ -127,8 +127,17 @@ export function createMask(word, percentage, random = Math.random) {
 
 export function isAnswerCorrect(word, valuesByPosition) {
   return Object.entries(valuesByPosition).every(([position, value]) => {
-    return String(value || "").trim().toLocaleLowerCase("en") === [...word][Number(position)].toLocaleLowerCase("en");
+    return String(value || "").trim() === [...word][Number(position)];
   });
+}
+
+export function normalizeSpellingAnswer(value) {
+  return String(value || "").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
+}
+
+export function letterForKeyboardCase(letter, uppercase = false) {
+  const normalized = String(letter || "").replace(/[^a-z]/gi, "").slice(0, 1).toLocaleLowerCase("en");
+  return uppercase ? normalized.toLocaleUpperCase("en") : normalized;
 }
 
 export function requiredCorrectTotal(selectedCount, frequency) {
