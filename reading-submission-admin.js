@@ -1,3 +1,5 @@
+import { createReadingHighlightToolbar, createReadingHorseBadge, readReadingRichText, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-1';
+
 const CONFIG = window.EDMUND_SUPABASE || {};
 const SESSION_KEY = 'edmund-reading-submission-admin-v1';
 const state = { supabase: null, token: '', adminName: '', students: [], submissions: [], selectedStudentId: '', selectedSubmissionId: '', currentDetail: null, busy: false };
@@ -150,17 +152,21 @@ async function refreshDashboard() {
   renderProxyStudents(); renderStudents(); renderSubmissions();
 }
 
-function feedbackMap(detail) { return new Map((detail.feedback?.questionFeedback || []).map((item) => [String(item.key), String(item.feedback || '')])); }
+function feedbackMap(detail) { return new Map((detail.feedback?.questionFeedback || []).map((item) => [String(item.key), item])); }
 function renderDetail(detail) {
   state.currentDetail = detail; ui.detail.replaceChildren();
   const header = create('header', 'rsa-detail-header'); header.innerHTML = '<p class="rsa-eyebrow">STUDENT SUBMISSION</p><h2></h2><p></p>';
   $('h2', header).textContent = detail.title || detail.sourceId; $('p:last-child', header).textContent = `${detail.studentName} · ${String(detail.system).toUpperCase()}${detail.examYear ? ` ${detail.examYear}` : ''} · ${formatDate(detail.submittedAt)}`; ui.detail.append(header);
-  const saved = feedbackMap(detail); (detail.questions || []).forEach((question) => {
+  const saved = feedbackMap(detail); (detail.questions || []).forEach((question, index) => {
     const card = create('article', 'rsa-feedback-question'); card.dataset.questionKey = question.key;
-    const title = create('h3', '', `Question ${Number(question.number || 0)}`); const prompt = create('p', 'rsa-feedback-question__prompt', question.prompt || ''); card.append(title, prompt);
+    const title = create('h3'); title.append(createReadingHorseBadge(index, `Question ${Number(question.number || 0)}`), document.createTextNode(`Question ${Number(question.number || 0)}`)); const prompt = create('p', 'rsa-feedback-question__prompt', question.prompt || ''); card.append(title, prompt);
     if (question.context) card.append(create('blockquote', '', question.context));
-    const answer = create('div', 'rsa-student-answer'); answer.innerHTML = '<strong>學生答案</strong><span></span>'; $('span', answer).textContent = question.answer || ''; card.append(answer);
-    const label = create('label'); label.textContent = '本題詳細評語'; const textarea = create('textarea'); textarea.dataset.questionFeedback = question.key; textarea.placeholder = '分析學生的理解、取證、選項判斷或文字答案；可逐步指出問題及改善方法。'; textarea.value = saved.get(String(question.key)) || ''; label.append(textarea); card.append(label); ui.detail.append(card);
+    const row = saved.get(String(question.key)) || {};
+    const answer = create('section', 'rsa-student-answer'); answer.innerHTML = '<strong>學生答案 · 可選取文字標記</strong><div class="reading-rich-editor rsa-answer-editor" contenteditable="true" role="textbox"></div>';
+    const answerEditor = $('.rsa-answer-editor', answer); answerEditor.dataset.answerHighlight = question.key; renderReadingRichText(answerEditor, question.answer || '', row.answerRuns); answerEditor.addEventListener('beforeinput', (event) => event.preventDefault()); answerEditor.addEventListener('paste', (event) => event.preventDefault()); answer.append(createReadingHighlightToolbar(answerEditor, { onMissingSelection: () => toast('請先選取學生答案中的文字。') })); card.append(answer);
+    const feedback = create('section', 'rsa-feedback-editor'); feedback.append(create('strong', '', 'Edmund 評語'));
+    const editor = create('div', 'reading-rich-editor'); editor.contentEditable = 'true'; editor.role = 'textbox'; editor.dataset.questionFeedback = question.key; editor.dataset.placeholder = '分析學生的理解、取證、選項判斷或文字答案；可逐步指出問題及改善方法。'; renderReadingRichText(editor, row.feedback || '', row.feedbackRuns);
+    feedback.append(createReadingHighlightToolbar(editor, { onMissingSelection: () => toast('請先選取評語中的文字。') }), editor); card.append(feedback); ui.detail.append(card);
   });
   const overall = create('label', 'rsa-overall-feedback'); overall.textContent = '整體評語'; const overallText = create('textarea'); overallText.dataset.overallFeedback = ''; overallText.placeholder = '總結這份閱讀練習的優點、常見問題及下一步。'; overallText.value = detail.feedback?.overallComment || ''; overall.append(overallText); ui.detail.append(overall);
   const actions = create('div', 'rsa-feedback-actions'); const status = create('span', 'rsa-feedback-status', detail.feedback ? `目前：${detail.feedback.status === 'published' ? '已發表' : '草稿'}${detail.feedback.studentReadAt ? ' · 學生已閱讀' : ''}` : '尚未儲存評語');
@@ -175,14 +181,17 @@ async function openSubmission(id) {
 
 async function saveFeedback(status) {
   if (!state.currentDetail || state.busy) return;
-  const feedback = $$('[data-question-feedback]', ui.detail).map((textarea) => ({ key: textarea.dataset.questionFeedback, feedback: textarea.value.trim() }));
+  const feedback = $$('[data-question-feedback]', ui.detail).map((editor) => {
+    const richFeedback = readReadingRichText(editor); const answerEditor = ui.detail.querySelector(`[data-answer-highlight="${CSS.escape(editor.dataset.questionFeedback)}"]`); const richAnswer = answerEditor ? readReadingRichText(answerEditor) : { runs: [] };
+    return { key: editor.dataset.questionFeedback, feedback: richFeedback.text.trim(), feedbackRuns: richFeedback.runs, answerRuns: richAnswer.runs };
+  });
   const overall = $('[data-overall-feedback]', ui.detail)?.value.trim() || '';
-  state.busy = true; $$('button,textarea', ui.detail).forEach((node) => { node.disabled = true; });
+  state.busy = true; $$('button,textarea,[contenteditable]', ui.detail).forEach((node) => { if ('disabled' in node) node.disabled = true; else node.contentEditable = 'false'; });
   try {
     await rpc('reading_submission_admin_save_feedback', { p_token: state.token, p_submission_id: state.currentDetail.id, p_question_feedback: feedback, p_overall_comment: overall, p_status: status });
     toast(status === 'published' ? '逐題評語已發表給學生。' : '評語草稿已安全儲存。'); await refreshDashboard(); await openSubmission(state.currentDetail.id);
   } catch (error) { toast(error.message || '未能儲存評語。'); }
-  finally { state.busy = false; $$('button,textarea', ui.detail).forEach((node) => { node.disabled = false; }); }
+  finally { state.busy = false; $$('button,textarea,[contenteditable]', ui.detail).forEach((node) => { if ('disabled' in node) node.disabled = false; else node.contentEditable = 'true'; }); }
 }
 
 async function logout() { try { if (state.token) await rpc('reading_submission_admin_logout', { p_token: state.token }); } catch {} showLogin(); }

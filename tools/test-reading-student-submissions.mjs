@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { buildReadingSubmissionQuestions } from '../reading-student-submissions.mjs';
+import { normalizeReadingRuns } from '../reading-submission-rich-text.mjs';
 
 const [html, runtime, studentRuntime, adminHtml, adminCss, adminRuntime, sql] = await Promise.all([
   readFile(new URL('../reading-comprehension.html', import.meta.url), 'utf8'),
@@ -20,10 +21,15 @@ assert.match(runtime, /await transferCurrentReadingSubmission\(payload\)/);
 assert.match(runtime, /await transferCurrentReadingSubmission\(\)/);
 assert.match(adminHtml, /data-admin-login-form/);
 assert.match(adminHtml, /data-proxy-form/);
-assert.match(adminHtml, /reading-submission-admin\.css\?v=20261204-2/);
+assert.match(adminHtml, /reading-submission-admin\.css\?v=20261204-writing-style1/);
 assert.match(adminCss, /\[hidden\]\{display:none!important\}/);
 assert.match(adminRuntime, /reading_submission_admin_save_feedback/);
 assert.match(adminRuntime, /reading_submission_admin_proxy_submit/);
+assert.match(adminRuntime, /createReadingHorseBadge/);
+assert.match(adminRuntime, /feedbackRuns/);
+assert.match(adminCss, /--midnight:#272757/);
+assert.match(adminCss, /reading-highlight-button\.is-orange/);
+assert.doesNotMatch(`${studentRuntime}\n${adminRuntime}`, /建議寫法\s*-\s*抄寫/);
 assert.match(adminRuntime, /ui\.loginView\.hidden = true; ui\.app\.hidden = false; setStatus\(ui\.loginStatus\)/);
 
 for (const table of ['reading_student_submissions', 'reading_student_submission_feedback', 'reading_submission_admin_sessions']) {
@@ -48,4 +54,10 @@ assert.deepEqual(questions, [
   { key: 'q2', number: 2, prompt: 'Complete both parts.', context: '(i) ___ (ii) ___', type: 'parts', answer: '(i) alpha\n(ii) beta', correctAnswer: '', isCorrect: null }
 ]);
 
-console.log('Reading student submissions passed: third module, automatic DSE/IELTS capture, admin proxy entry, RLS RPCs, and question snapshots.');
+assert.deepEqual(normalizeReadingRuns('Edmund feedback', [
+  { start: 0, end: 6, highlight: 'orange' },
+  { start: -1, end: 2, highlight: 'red' },
+  { start: 7, end: 15, highlight: 'unknown' }
+]), [{ start: 0, end: 6, highlight: 'orange' }]);
+
+console.log('Reading student submissions passed: capture, admin feedback, Writing-style horse markers, persistent highlights, RLS RPCs, and question snapshots.');

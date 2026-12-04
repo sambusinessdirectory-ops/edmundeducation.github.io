@@ -1,3 +1,5 @@
+import { createReadingHorseBadge, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-1';
+
 export function buildReadingSubmissionQuestions(data, answers = {}, resultPayload = null) {
   const results = resultPayload?.question_results || resultPayload?.results || [];
   const resultByNumber = new Map((Array.isArray(results) ? results : []).map((row) => [Number(row.question_number), row]));
@@ -71,7 +73,8 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
       button.dataset.readingSubmissionId = text(submission.id);
       const system = text(submission.system).toUpperCase();
       const year = submission.examYear ? ` · ${submission.examYear}` : '';
-      button.innerHTML = `<span class="reading-submission-row__number">${index + 1}</span><span><strong></strong><small></small></span><b></b>`;
+      button.innerHTML = '<span class="reading-submission-row__number"></span><span><strong></strong><small></small></span><b></b>';
+      button.querySelector('.reading-submission-row__number').append(createReadingHorseBadge(index, `第 ${index + 1} 份提交`));
       button.querySelector('strong').textContent = text(submission.title || submission.sourceId);
       button.querySelector('small').textContent = `${system}${year} · ${Number(submission.questionCount || 0)} 題 · ${formatDate(submission.submittedAt)}`;
       button.querySelector('b').textContent = submission.feedbackPublished ? '已收到評語' : '等待評語';
@@ -92,13 +95,13 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
     heading.querySelector('p:last-child').textContent = meta;
     detail.append(heading);
 
-    const feedbackRows = new Map((submission.feedback?.questionFeedback || []).map((item) => [text(item.key), text(item.feedback)]));
+    const feedbackRows = new Map((submission.feedback?.questionFeedback || []).map((item) => [text(item.key), item]));
     const questions = Array.isArray(submission.questions) ? submission.questions : [];
-    questions.forEach((question) => {
+    questions.forEach((question, index) => {
       const card = document.createElement('article');
       card.className = 'reading-submission-question-card';
       const title = document.createElement('h3');
-      title.textContent = `Question ${Number(question.number || 0)}`;
+      title.append(createReadingHorseBadge(index, `Question ${Number(question.number || 0)}`), document.createTextNode(`Question ${Number(question.number || 0)}`));
       const prompt = document.createElement('p');
       prompt.className = 'reading-submission-question-card__prompt';
       prompt.textContent = text(question.prompt);
@@ -111,7 +114,8 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
       const answer = document.createElement('section');
       answer.className = 'reading-submission-answer';
       answer.innerHTML = '<span>你的答案</span><pre></pre>';
-      answer.querySelector('pre').textContent = text(question.answer);
+      const feedbackRow = feedbackRows.get(text(question.key));
+      renderReadingRichText(answer.querySelector('pre'), text(question.answer), feedbackRow?.answerRuns);
       if (question.isCorrect === true) answer.dataset.result = 'correct';
       if (question.isCorrect === false) answer.dataset.result = 'wrong';
       const result = document.createElement('small');
@@ -122,8 +126,9 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
       const teacher = document.createElement('section');
       teacher.className = 'reading-submission-teacher-feedback';
       teacher.innerHTML = '<span>Edmund 老師逐題評語</span><p></p>';
-      teacher.querySelector('p').textContent = feedbackRows.get(text(question.key)) || '老師尚未發表本題評語。';
-      if (!feedbackRows.get(text(question.key))) teacher.classList.add('is-pending');
+      const feedbackText = text(feedbackRow?.feedback);
+      renderReadingRichText(teacher.querySelector('p'), feedbackText || '老師尚未發表本題評語。', feedbackText ? feedbackRow?.feedbackRuns : []);
+      if (!feedbackText) teacher.classList.add('is-pending');
       card.append(teacher);
       detail.append(card);
     });
