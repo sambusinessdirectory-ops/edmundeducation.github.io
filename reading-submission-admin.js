@@ -41,7 +41,7 @@ function showLogin(message = '') {
   state.token = ''; state.adminName = ''; state.students = []; state.submissions = []; state.currentDetail = null; forget();
   ui.loginView.hidden = false; ui.app.hidden = true; setStatus(ui.loginStatus, message, message ? 'error' : '');
 }
-function showApp() { ui.loginView.hidden = true; ui.app.hidden = false; ui.adminName.textContent = `${state.adminName} · 管理員`; }
+function showApp() { ui.loginView.hidden = true; ui.app.hidden = false; setStatus(ui.loginStatus); ui.adminName.textContent = `${state.adminName} · 管理員`; }
 
 async function login(event) {
   event.preventDefault();
