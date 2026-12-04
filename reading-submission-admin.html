@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#352144">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="閱讀提交評改">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; connect-src 'self' https://ookkxzgpdclzrrhfmvqx.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Reading Submission Admin｜EdmundEducation</title>
+  <link rel="manifest" href="/pwa-manifests/reading-comprehension.webmanifest">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="167x167" href="/assets/icons/apple-touch-icon-167x167.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
+  <link rel="stylesheet" href="/pwa-ui.css">
+  <link rel="stylesheet" href="reading-submission-admin.css?v=20261204-1">
+  <script defer src="/pwa-register.js"></script>
+</head>
+<body>
+  <main class="rsa-shell">
+    <section class="rsa-login" data-admin-login-view>
+      <div class="rsa-login__copy">
+        <p class="rsa-eyebrow">READING SUBMISSION ADMIN</p>
+        <h1>逐題閱讀評改</h1>
+        <p>查看學生在 DSE 及 IELTS 提交的每一道答案，儲存草稿，再把逐題分析發表給學生。</p>
+        <a href="reading-comprehension.html">← 返回閱讀理解系統</a>
+      </div>
+      <form class="rsa-login__form" data-admin-login-form>
+        <h2>管理員登入</h2>
+        <label>用戶名稱<input name="username" autocomplete="username" required maxlength="100"></label>
+        <label>密碼<input name="password" type="password" autocomplete="current-password" required maxlength="200"></label>
+        <button type="submit">安全登入</button>
+        <p data-admin-login-status role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="rsa-app" data-admin-app hidden>
+      <header class="rsa-header">
+        <div><p class="rsa-eyebrow">READING SUBMISSION ADMIN</p><h1>學生提交與逐題評語</h1></div>
+        <div><span data-admin-name></span><button type="button" data-admin-refresh>重新整理</button><button type="button" data-admin-logout>登出</button></div>
+      </header>
+
+      <details class="rsa-proxy" data-proxy-panel>
+        <summary><span><strong>代學生提交閱讀答案</strong><small>選擇學生、系統及正確年份，再輸入題目與答案</small></span><b>展開 ↓</b></summary>
+        <form data-proxy-form>
+          <div class="rsa-form-grid">
+            <label>學生<select name="studentId" data-proxy-student required></select></label>
+            <label>系統<select name="system" data-proxy-system><option value="dse">DSE</option><option value="ielts">IELTS</option></select></label>
+            <label>年份<input name="examYear" data-proxy-year type="number" min="2000" max="2100" placeholder="例如 2024"></label>
+            <label>試卷／文章編號<input name="sourceId" required maxlength="160" placeholder="例如 dse-2024-a 或 p1-069-albert-einstein"></label>
+            <label class="rsa-span-2">標題<input name="title" required maxlength="500" placeholder="文章或試卷標題"></label>
+          </div>
+          <div class="rsa-proxy-questions" data-proxy-questions></div>
+          <div class="rsa-proxy-actions"><button type="button" data-add-proxy-question>＋ 加一題</button><button class="rsa-primary" type="submit">代學生安全提交</button></div>
+          <p data-proxy-status role="status" aria-live="polite"></p>
+        </form>
+      </details>
+
+      <section class="rsa-toolbar">
+        <label>搜尋學生或提交<input type="search" data-admin-search placeholder="學生、標題、年份、試卷編號"></label>
+        <label>評語狀態<select data-admin-status-filter><option value="all">全部</option><option value="none">未開始</option><option value="draft">草稿</option><option value="published">已發表</option></select></label>
+        <p><strong data-admin-submission-count>0</strong> 份提交</p>
+      </section>
+
+      <div class="rsa-workspace">
+        <aside class="rsa-students"><h2>學生</h2><div data-admin-students></div></aside>
+        <section class="rsa-submissions"><h2>提交記錄</h2><div data-admin-submissions></div></section>
+        <section class="rsa-detail" data-admin-detail><p class="rsa-empty">請選擇一份提交開始逐題評改。</p></section>
+      </div>
+    </section>
+  </main>
+  <div class="rsa-toast" data-admin-toast hidden role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.110.8/dist/umd/supabase.js" integrity="sha384-M65KxMm/JqBppck6onbmAgPVMBHrmPCf1L17Q+71EcvI9/VVI8j5cqoxQf6lj6h2" crossorigin="anonymous"></script>
+  <script src="supabase-config.js"></script>
+  <script type="module" src="reading-submission-admin.js?v=20261204-1"></script>
+</body>
+</html>

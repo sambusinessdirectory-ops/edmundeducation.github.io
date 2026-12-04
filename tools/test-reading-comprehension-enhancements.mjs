@@ -79,6 +79,8 @@ const calls = [];
 const context = vm.createContext({
   console, URL, URLSearchParams, Map, Set, Number, String, Date, JSON,
   calculateAnswerProgress, scanningSections, BOOKMARK_LABELS, bookmarkTarget, readingBookmarkLink, createReadingQuestionRenderer,
+  buildReadingSubmissionQuestions: () => [],
+  createReadingSubmissionsController: () => ({ open: async () => {}, refresh: async () => {}, capture: async () => null }),
   window: { EDMUND_SUPABASE: {}, scrollTo() {} }, location,
   history: { replaceState(_state, _title, href) { location.href = new URL(href, location.href).href; } },
   document: { querySelector: node, querySelectorAll: (selector) => groups.get(selector) || [], documentElement: node('html'), body: node('body'), getElementById: () => null },

@@ -24,7 +24,8 @@ const associatedPasswordPages = Object.freeze({
   "advanced-native.html": "advanced-native",
   "essay-memorization.html": "writing",
   "essay-memory-recordings.html": "writing",
-  "model-essay-downloads.html": "downloads"
+  "model-essay-downloads.html": "downloads",
+  "reading-submission-admin.html": "reading-comprehension"
 });
 
 function pngSize(buffer) {

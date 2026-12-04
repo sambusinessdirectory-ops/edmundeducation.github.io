@@ -1,5 +1,6 @@
 import {createReadingQuestionRenderer} from './reading-question-controls.mjs?v=20261024-curation1';
 import { calculateAnswerProgress, scanningSections, BOOKMARK_LABELS, bookmarkTarget, readingBookmarkLink, validateReadingAudioTimings } from './reading-comprehension-features.mjs?v=20261018-dse-word-bookmarks1';
+import { buildReadingSubmissionQuestions, createReadingSubmissionsController } from './reading-student-submissions.mjs?v=20261204-1';
 
 import { DEEP_ANALYSIS_ARTICLES, createDeepAnalysisReader } from './dse-deep-analysis.mjs?v=20261018-analysis-batch1';
 const questionRenderer = createReadingQuestionRenderer({escapeHtml,dseTranslationCopy,isDse:()=>state.system==='dse',getChinese:(...args)=>window.DseReadingTranslations?.get(...args),interactiveWords});
@@ -164,6 +165,28 @@ async function ensureSession() {
   if (!created.data?.session?.user?.id) throw new Error("未能建立安全登入連線。"); return client;
 }
 async function rpc(name, args) { const client = await ensureSession(); const { data, error } = await client.rpc(name, args); if (error) throw error; return data; }
+const readingSubmissions = createReadingSubmissionsController({
+  rpc,
+  getToken: () => state.token,
+  showView,
+  showToast
+});
+
+async function transferCurrentReadingSubmission(resultPayload = null) {
+  const questions = buildReadingSubmissionQuestions(state.data, state.answers, resultPayload);
+  if (!questions.length) return null;
+  const yearMatch = String(ARTICLE_ID || '').match(/20\d{2}/u);
+  const year = Number(state.data?.year || yearMatch?.[0] || 0) || null;
+  return readingSubmissions.capture({
+    attemptId: state.system === 'dse' ? state.dseAttemptId : state.attemptId,
+    system: state.system,
+    sourceId: ARTICLE_ID,
+    sourceRevision: state.data?.questionRevision || 'v1',
+    title: state.data?.title || ARTICLE_ID,
+    examYear: year,
+    questions
+  });
+}
 function saveSession() { try { sessionStorage.setItem(SESSION_KEY, JSON.stringify({ ...state.user, token: state.token, role: "student" })); } catch {} }
 function clearSession() { superReader?.destroy(); superReader = null; superReaderUserId = null; state.token = ""; state.user = null; state.mockExam = null; state.fullExam = null; state.dseRemoteReady = false; clearTimeout(state.dseSaveTimer); state.bookmarks.clear(); state.bookmarkItems.clear(); state.exerciseReady = false; state.bookmarkError = false; closePopovers(); clearInterval(state.timerHandle); clearInterval(state.autosaveHandle); setBookmarkLibraryOpen(false); updateBookmarkControls(); try { sessionStorage.removeItem(SESSION_KEY); } catch {} }
 function readSession() { try { return JSON.parse(sessionStorage.getItem(SESSION_KEY) || "null"); } catch { return null; } }
@@ -1083,6 +1106,7 @@ async function saveDseAttempt(action = 'save', silent = false) {
       showDseAttemptState();
       el.submissionStatus.textContent = '試卷已正式提交並儲存到帳戶。此卷暫未提供自動評分；可在已有解析的題目查看參考答案。';
       showToast('試卷已提交。');
+      await transferCurrentReadingSubmission();
     } else if (!silent) showToast('答案已儲存到帳戶。');
     return true;
   } catch (error) {
@@ -1230,6 +1254,7 @@ async function submitAnswers(partial = false, force = false) {
   if (incompleteMultiple && !force) return showToast(`第 ${incompleteMultiple.number} 題需要選擇 ${incompleteMultiple.slots} 項。`);
   if (!count) return showToast("請先作答至少一題。"); if (!partial && !force && count < state.data.questions.length) return showToast(`尚有 ${state.data.questions.length - count} 題未作答；可先提交已作答題目。`);
   el.submissionStatus.textContent = "正在提交答案…"; const payload = await saveAttempt(true, force); if (payload && payload.status === "in_progress") el.submissionStatus.textContent = `已批改 ${payload.answered_count ?? count} 題；可繼續完成其餘題目。${payload.review_count ? `另有 ${payload.review_count} 題待教師核對。` : ''}`;
+  if (payload) await transferCurrentReadingSubmission(payload);
   const graded=(payload?.question_results||payload?.results||[]).filter(row=>typeof row.correct==='boolean');if(graded.length)window.EdmundAnswerSound?.play(graded.every(row=>row.correct));
   if (!payload) el.submissionStatus.textContent = '未能提交；目前答案仍保留在此頁，請稍後再試。';
 }
@@ -1806,6 +1831,7 @@ wordRemoveDialog.addEventListener('cancel', (event) => { event.preventDefault();
 wordRemoveDialog.addEventListener('click', (event) => { if (event.target === wordRemoveDialog) finishWordRemoval(false); });
 $('[data-enter-ielts]').addEventListener('click', enterIeltsReading);
 $('[data-enter-dse]').addEventListener('click', openDseDashboard);
+$('[data-enter-student-submissions]').addEventListener('click', () => void readingSubmissions.open());
 $('[data-open-dse-question-finder]')?.addEventListener('click', async () => {
   await openDseDashboard();
   dseFinder.open = true;
