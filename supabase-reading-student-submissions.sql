@@ -219,9 +219,11 @@ declare v_token uuid; v_expiry timestamptz;
 begin
   if (select auth.uid()) is null then raise exception 'Authentication required' using errcode='42501'; end if;
   if not public.flashcard_admin_ok(p_name, p_password) then return; end if;
-  delete from public.reading_submission_admin_sessions where expires_at <= pg_catalog.now();
+  delete from public.reading_submission_admin_sessions as session_row
+    where session_row.expires_at <= pg_catalog.now();
   insert into public.reading_submission_admin_sessions(admin_name)
-    values (pg_catalog.btrim(p_name)) returning token, expires_at into v_token, v_expiry;
+    values (pg_catalog.btrim(p_name))
+    returning token, reading_submission_admin_sessions.expires_at into v_token, v_expiry;
   return query select pg_catalog.btrim(p_name), v_token, v_expiry;
 end;
 $$;
