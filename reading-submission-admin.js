@@ -1,4 +1,4 @@
-import { createReadingHighlightToolbar, createReadingHorseBadge, readReadingRichText, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-1';
+import { createReadingHighlightToolbar, createReadingHorseBadge, readReadingRichText, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-2';
 
 const CONFIG = window.EDMUND_SUPABASE || {};
 const SESSION_KEY = 'edmund-reading-submission-admin-v1';

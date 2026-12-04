@@ -1,4 +1,4 @@
-import { createReadingHorseBadge, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-1';
+import { createReadingHorseBadge, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-2';
 
 export function buildReadingSubmissionQuestions(data, answers = {}, resultPayload = null) {
   const results = resultPayload?.question_results || resultPayload?.results || [];

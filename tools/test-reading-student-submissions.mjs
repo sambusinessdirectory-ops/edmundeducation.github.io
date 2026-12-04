@@ -3,10 +3,11 @@ import { readFile } from 'node:fs/promises';
 import { buildReadingSubmissionQuestions } from '../reading-student-submissions.mjs';
 import { normalizeReadingRuns } from '../reading-submission-rich-text.mjs';
 
-const [html, runtime, studentRuntime, adminHtml, adminCss, adminRuntime, sql] = await Promise.all([
+const [html, runtime, studentRuntime, richRuntime, adminHtml, adminCss, adminRuntime, sql] = await Promise.all([
   readFile(new URL('../reading-comprehension.html', import.meta.url), 'utf8'),
   readFile(new URL('../reading-comprehension.js', import.meta.url), 'utf8'),
   readFile(new URL('../reading-student-submissions.mjs', import.meta.url), 'utf8'),
+  readFile(new URL('../reading-submission-rich-text.mjs', import.meta.url), 'utf8'),
   readFile(new URL('../reading-submission-admin.html', import.meta.url), 'utf8'),
   readFile(new URL('../reading-submission-admin.css', import.meta.url), 'utf8'),
   readFile(new URL('../reading-submission-admin.js', import.meta.url), 'utf8'),
@@ -17,16 +18,18 @@ assert.match(html, /data-enter-student-submissions/);
 assert.match(html, /data-view="student-submissions"/);
 assert.match(html, /reading-submission-admin\.html/);
 assert.match(studentRuntime, /reading_submission_capture/);
+assert.match(richRuntime, /reading-feedback-mascots\/\$\{mascot\}\.png/);
 assert.match(runtime, /await transferCurrentReadingSubmission\(payload\)/);
 assert.match(runtime, /await transferCurrentReadingSubmission\(\)/);
 assert.match(adminHtml, /data-admin-login-form/);
 assert.match(adminHtml, /data-proxy-form/);
-assert.match(adminHtml, /reading-submission-admin\.css\?v=20261204-writing-style1/);
+assert.match(adminHtml, /reading-submission-admin\.css\?v=20261204-writing-style2/);
 assert.match(adminCss, /\[hidden\]\{display:none!important\}/);
 assert.match(adminRuntime, /reading_submission_admin_save_feedback/);
 assert.match(adminRuntime, /reading_submission_admin_proxy_submit/);
 assert.match(adminRuntime, /createReadingHorseBadge/);
 assert.match(adminRuntime, /feedbackRuns/);
+assert.match(studentRuntime, /reading-submission-rich-text\.mjs\?v=20261204-2/);
 assert.match(adminCss, /--midnight:#272757/);
 assert.match(adminCss, /reading-highlight-button\.is-orange/);
 assert.doesNotMatch(`${studentRuntime}\n${adminRuntime}`, /建議寫法\s*-\s*抄寫/);
