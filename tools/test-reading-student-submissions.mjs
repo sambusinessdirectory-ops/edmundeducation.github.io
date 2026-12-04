@@ -2,11 +2,12 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { buildReadingSubmissionQuestions } from '../reading-student-submissions.mjs';
 
-const [html, runtime, studentRuntime, adminHtml, adminRuntime, sql] = await Promise.all([
+const [html, runtime, studentRuntime, adminHtml, adminCss, adminRuntime, sql] = await Promise.all([
   readFile(new URL('../reading-comprehension.html', import.meta.url), 'utf8'),
   readFile(new URL('../reading-comprehension.js', import.meta.url), 'utf8'),
   readFile(new URL('../reading-student-submissions.mjs', import.meta.url), 'utf8'),
   readFile(new URL('../reading-submission-admin.html', import.meta.url), 'utf8'),
+  readFile(new URL('../reading-submission-admin.css', import.meta.url), 'utf8'),
   readFile(new URL('../reading-submission-admin.js', import.meta.url), 'utf8'),
   readFile(new URL('../supabase-reading-student-submissions.sql', import.meta.url), 'utf8')
 ]);
@@ -19,8 +20,11 @@ assert.match(runtime, /await transferCurrentReadingSubmission\(payload\)/);
 assert.match(runtime, /await transferCurrentReadingSubmission\(\)/);
 assert.match(adminHtml, /data-admin-login-form/);
 assert.match(adminHtml, /data-proxy-form/);
+assert.match(adminHtml, /reading-submission-admin\.css\?v=20261204-2/);
+assert.match(adminCss, /\[hidden\]\{display:none!important\}/);
 assert.match(adminRuntime, /reading_submission_admin_save_feedback/);
 assert.match(adminRuntime, /reading_submission_admin_proxy_submit/);
+assert.match(adminRuntime, /ui\.loginView\.hidden = true; ui\.app\.hidden = false; setStatus\(ui\.loginStatus\)/);
 
 for (const table of ['reading_student_submissions', 'reading_student_submission_feedback', 'reading_submission_admin_sessions']) {
   assert.match(sql, new RegExp(`alter table public\\.${table} enable row level security`, 'i'));
@@ -28,6 +32,7 @@ for (const table of ['reading_student_submissions', 'reading_student_submission_
 }
 assert.match(sql, /flashcard_session_student_id\(p_token\)/);
 assert.match(sql, /flashcard_admin_ok\(p_name, p_password\)/);
+assert.match(sql, /session_row\.expires_at <= pg_catalog\.now\(\)/);
 assert.match(sql, /revoke all on function public\.reading_submission_admin_save_feedback[^;]+ from public/i);
 
 const questions = buildReadingSubmissionQuestions({ questions: [
