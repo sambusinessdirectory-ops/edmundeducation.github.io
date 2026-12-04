@@ -99,6 +99,8 @@ const rpc = async (name,args) => {
 const context = vm.createContext({
   console,URL,URLSearchParams,Map,Set,Number,String,Date,JSON,
   calculateAnswerProgress,scanningSections,BOOKMARK_LABELS,bookmarkTarget,readingBookmarkLink,createReadingQuestionRenderer,
+  buildReadingSubmissionQuestions:()=>[],
+  createReadingSubmissionsController:()=>({open:async()=>{},refresh:async()=>{},capture:async()=>null}),
   window:{EDMUND_SUPABASE:{},scrollTo(){}},location,
   history:{replaceState(_s,_t,href){location.href=new URL(href,location.href).href;}},
   document:{body:node('body'),querySelector:node,querySelectorAll:s=>groups.get(s)||[],documentElement:node('html'),getElementById:()=>null},
