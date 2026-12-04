@@ -1,0 +1,46 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { buildReadingSubmissionQuestions } from '../reading-student-submissions.mjs';
+
+const [html, runtime, studentRuntime, adminHtml, adminRuntime, sql] = await Promise.all([
+  readFile(new URL('../reading-comprehension.html', import.meta.url), 'utf8'),
+  readFile(new URL('../reading-comprehension.js', import.meta.url), 'utf8'),
+  readFile(new URL('../reading-student-submissions.mjs', import.meta.url), 'utf8'),
+  readFile(new URL('../reading-submission-admin.html', import.meta.url), 'utf8'),
+  readFile(new URL('../reading-submission-admin.js', import.meta.url), 'utf8'),
+  readFile(new URL('../supabase-reading-student-submissions.sql', import.meta.url), 'utf8')
+]);
+
+assert.match(html, /data-enter-student-submissions/);
+assert.match(html, /data-view="student-submissions"/);
+assert.match(html, /reading-submission-admin\.html/);
+assert.match(studentRuntime, /reading_submission_capture/);
+assert.match(runtime, /await transferCurrentReadingSubmission\(payload\)/);
+assert.match(runtime, /await transferCurrentReadingSubmission\(\)/);
+assert.match(adminHtml, /data-admin-login-form/);
+assert.match(adminHtml, /data-proxy-form/);
+assert.match(adminRuntime, /reading_submission_admin_save_feedback/);
+assert.match(adminRuntime, /reading_submission_admin_proxy_submit/);
+
+for (const table of ['reading_student_submissions', 'reading_student_submission_feedback', 'reading_submission_admin_sessions']) {
+  assert.match(sql, new RegExp(`alter table public\\.${table} enable row level security`, 'i'));
+  assert.match(sql, new RegExp(`revoke all on table public\\.${table} from anon, authenticated`, 'i'));
+}
+assert.match(sql, /flashcard_session_student_id\(p_token\)/);
+assert.match(sql, /flashcard_admin_ok\(p_name, p_password\)/);
+assert.match(sql, /revoke all on function public\.reading_submission_admin_save_feedback[^;]+ from public/i);
+
+const questions = buildReadingSubmissionQuestions({ questions: [
+  { number: 1, type: 'choice', prompt: 'Choose the best answer.' },
+  { number: 2, type: 'parts', prompt: 'Complete both parts.', context: '(i) ___ (ii) ___', parts: [{ key: 'i', label: '(i)' }, { key: 'ii', label: '(ii)' }] },
+  { number: 3, type: 'text', prompt: 'Not answered.' }
+] }, { q1: 'B', q2_i: 'alpha', q2_ii: 'beta' }, {
+  question_results: [{ question_number: 1, correct: false, correct_answer: 'A' }]
+});
+
+assert.deepEqual(questions, [
+  { key: 'q1', number: 1, prompt: 'Choose the best answer.', context: '', type: 'choice', answer: 'B', correctAnswer: 'A', isCorrect: false },
+  { key: 'q2', number: 2, prompt: 'Complete both parts.', context: '(i) ___ (ii) ___', type: 'parts', answer: '(i) alpha\n(ii) beta', correctAnswer: '', isCorrect: null }
+]);
+
+console.log('Reading student submissions passed: third module, automatic DSE/IELTS capture, admin proxy entry, RLS RPCs, and question snapshots.');
