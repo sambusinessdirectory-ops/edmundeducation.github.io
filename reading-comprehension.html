@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="/pwa-ui.css">
   <script defer src="/pwa-register.js"></script>
   <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
-  <link rel="stylesheet" href="reading-comprehension.css?v=20261030-curation6">
+  <link rel="stylesheet" href="reading-comprehension.css?v=20261204-student-submissions1">
   <link rel="stylesheet" href="learning-word-bookmarks.css?v=20260901-word-brush1">
   <link rel="stylesheet" href="dse-deep-analysis.css?v=20261018-analysis-batch1">
 <link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
@@ -68,6 +68,7 @@
             <p class="form-status" data-login-status role="status" aria-live="polite"></p>
             <button class="primary-button" type="submit" data-login-button>登入並開始學習</button>
           </form>
+          <a class="reading-admin-entry" href="reading-submission-admin.html">管理員：查看及批改學生閱讀提交 →</a>
         </section>
       </div>
     </section>
@@ -76,7 +77,7 @@
       <section class="reading-home-hero panel" aria-labelledby="reading-home-title">
         <p class="eyebrow">CHOOSE YOUR READING SYSTEM</p>
         <h1 id="reading-home-title">選擇閱讀理解系統</h1>
-        <p>請選擇 DSE 或 IELTS 閱讀理解。之後亦可隨時返回這個頁面切換系統。</p>
+        <p>請選擇 DSE、IELTS 閱讀理解，或查看 Student’s Submission。之後亦可隨時返回這個頁面切換系統。</p>
       </section>
       <div class="reading-system-choice-grid" role="group" aria-label="閱讀理解系統選擇">
         <button class="reading-system-card panel is-dse" type="button" data-enter-dse>
@@ -93,6 +94,32 @@
           <small>可按 Passage、文章或題型搜尋</small>
           <b aria-hidden="true">開始練習 →</b>
         </button>
+        <button class="reading-system-card panel is-submissions" type="button" data-enter-student-submissions>
+          <span class="reading-system-card-kicker">STUDENT’S SUBMISSION</span>
+          <strong>學生提交</strong>
+          <span>逐題查看已提交答案與老師詳細評語</span>
+          <small>DSE + IELTS · 正確及錯誤答案均會保存</small>
+          <b aria-hidden="true">查看提交 →</b>
+        </button>
+      </div>
+    </section>
+
+    <section class="view reading-submissions-view" data-view="student-submissions" hidden>
+      <section class="reading-submissions-hero panel">
+        <div>
+          <button class="text-button" type="button" data-back-reading-home>← 返回選擇閱讀系統</button>
+          <p class="eyebrow">STUDENT’S SUBMISSION</p>
+          <h1>我的閱讀答案與老師評語</h1>
+          <p>DSE 及 IELTS 每次提交的答案都會按題目保存。選擇一份提交，查看題目、你的答案及 Edmund 老師的逐題分析。</p>
+        </div>
+        <div class="reading-submission-count"><strong data-reading-submission-count>0</strong><span>份提交</span></div>
+      </section>
+      <p class="reading-submission-status" data-reading-submission-status role="status" aria-live="polite"></p>
+      <div class="reading-submissions-layout">
+        <aside class="reading-submission-list panel" data-reading-submission-list></aside>
+        <section class="reading-submission-detail" data-reading-submission-detail>
+          <p class="reading-submission-empty">請選擇一份提交查看逐題答案及老師評語。</p>
+        </section>
       </div>
     </section>
 
@@ -384,7 +411,7 @@
   <script src="eddy-global-dialogues.js?v=20261027-homeonly1"></script><script src="shared-system-nav.js?v=20261128-no-transition3"></script>
   <script src="learning-word-bookmarks.js?v=20260901-word-brush1"></script>
   <script src="dse-reading-translations.js?v=20260904-dse-zh-hant-1"></script>
-  <script type="module" src="reading-comprehension.js?v=20261030-curation6"></script>
+  <script type="module" src="reading-comprehension.js?v=20261204-student-submissions1"></script>
 <script type="module" src="reading-teaching-tools.mjs?v=20261018-hide-words1"></script>
 <script type="module" src="reading-exam-selects.mjs?v=20261018-glass-selects1"></script>
 <script type="module" src="study-support.mjs?v=20260907-study4"></script><script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
