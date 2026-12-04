@@ -1,8 +1,9 @@
 import { createReadingHighlightToolbar, createReadingHorseBadge, readReadingRichText, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-2';
+import { appendReadingGroupIntro, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261204-feedback-reader2';
 
 const CONFIG = window.EDMUND_SUPABASE || {};
 const SESSION_KEY = 'edmund-reading-submission-admin-v1';
-const state = { supabase: null, token: '', adminName: '', students: [], submissions: [], selectedStudentId: '', selectedSubmissionId: '', currentDetail: null, busy: false };
+const state = { supabase: null, token: '', adminName: '', students: [], submissions: [], selectedStudentId: '', selectedSubmissionId: '', currentDetail: null, currentSource: null, busy: false };
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const ui = {
@@ -153,37 +154,48 @@ async function refreshDashboard() {
 }
 
 function feedbackMap(detail) { return new Map((detail.feedback?.questionFeedback || []).map((item) => [String(item.key), item])); }
-function renderDetail(detail) {
+function createFeedbackEditor(key, row = {}, partKey = '') {
+  const section = create('section', partKey ? 'rsa-feedback-editor rsa-part-feedback-editor' : 'rsa-feedback-editor');
+  section.append(create('strong', '', partKey ? `Edmund 分題評語 · ${partKey}` : 'Edmund 評語'));
+  const editor = create('div', 'reading-rich-editor'); editor.contentEditable = 'true'; editor.role = 'textbox'; editor.dataset.questionFeedback = key; if (partKey) editor.dataset.questionFeedbackPart = partKey;
+  editor.dataset.placeholder = '分析學生的理解、取證、選項判斷或文字答案；可逐步指出問題及改善方法。'; renderReadingRichText(editor, row.feedback || '', row.feedbackRuns);
+  section.append(createReadingHighlightToolbar(editor, { onMissingSelection: () => toast('請先選取評語中的文字。') }), editor); return section;
+}
+
+function renderDetail(detail, source = null) {
   state.currentDetail = detail; ui.detail.replaceChildren();
   const header = create('header', 'rsa-detail-header'); header.innerHTML = '<p class="rsa-eyebrow">STUDENT SUBMISSION</p><h2></h2><p></p>';
   $('h2', header).textContent = detail.title || detail.sourceId; $('p:last-child', header).textContent = `${detail.studentName} · ${String(detail.system).toUpperCase()}${detail.examYear ? ` ${detail.examYear}` : ''} · ${formatDate(detail.submittedAt)}`; ui.detail.append(header);
-  const saved = feedbackMap(detail); (detail.questions || []).forEach((question, index) => {
+  const overall = create('label', 'rsa-overall-feedback'); overall.textContent = '整體評語'; const overallText = create('textarea'); overallText.dataset.overallFeedback = ''; overallText.placeholder = '總結這份閱讀練習的優點、常見問題及下一步。'; overallText.value = detail.feedback?.overallComment || ''; overall.append(overallText); ui.detail.append(overall);
+  const saved = feedbackMap(detail); let previousGroup = ''; (detail.questions || []).forEach((question, index) => {
+    const sourceQuestion = questionSource(source, question.number); if (sourceQuestion?.group && sourceQuestion.group !== previousGroup) { appendReadingGroupIntro(ui.detail, source, sourceQuestion); previousGroup = sourceQuestion.group; }
     const card = create('article', 'rsa-feedback-question'); card.dataset.questionKey = question.key;
-    const title = create('h3'); title.append(createReadingHorseBadge(index, `Question ${Number(question.number || 0)}`), document.createTextNode(`Question ${Number(question.number || 0)}`)); const prompt = create('p', 'rsa-feedback-question__prompt', question.prompt || ''); card.append(title, prompt);
+    const title = create('h3'); title.append(createReadingHorseBadge(index, `Question ${Number(question.number || 0)}`), document.createTextNode(`Question ${Number(question.number || 0)}`)); const prompt = create('p', 'rsa-feedback-question__prompt', sourceQuestion?.prompt || question.prompt || ''); card.append(title, prompt); appendReadingQuestionStructure(card, sourceQuestion);
     if (question.context) card.append(create('blockquote', '', question.context));
     const row = saved.get(String(question.key)) || {};
     const answer = create('section', 'rsa-student-answer'); answer.innerHTML = '<strong>學生答案 · 可選取文字標記</strong><div class="reading-rich-editor rsa-answer-editor" contenteditable="true" role="textbox"></div>';
     const answerEditor = $('.rsa-answer-editor', answer); answerEditor.dataset.answerHighlight = question.key; renderReadingRichText(answerEditor, question.answer || '', row.answerRuns); answerEditor.addEventListener('beforeinput', (event) => event.preventDefault()); answerEditor.addEventListener('paste', (event) => event.preventDefault()); answer.append(createReadingHighlightToolbar(answerEditor, { onMissingSelection: () => toast('請先選取學生答案中的文字。') })); card.append(answer);
-    const feedback = create('section', 'rsa-feedback-editor'); feedback.append(create('strong', '', 'Edmund 評語'));
-    const editor = create('div', 'reading-rich-editor'); editor.contentEditable = 'true'; editor.role = 'textbox'; editor.dataset.questionFeedback = question.key; editor.dataset.placeholder = '分析學生的理解、取證、選項判斷或文字答案；可逐步指出問題及改善方法。'; renderReadingRichText(editor, row.feedback || '', row.feedbackRuns);
-    feedback.append(createReadingHighlightToolbar(editor, { onMissingSelection: () => toast('請先選取評語中的文字。') }), editor); card.append(feedback); ui.detail.append(card);
+    card.append(createFeedbackEditor(question.key, row));
+    let submittedParts = Array.isArray(question.parts) ? question.parts : []; if (submittedParts.length <= 1 && Array.isArray(sourceQuestion?.parts) && sourceQuestion.parts.length > 1) { const lines = String(question.answer || '').split(/\n/u); submittedParts = sourceQuestion.parts.map((part, partIndex) => ({ key: String(part.key || partIndex + 1), label: String(part.label || ''), answer: String(lines[partIndex] || '') })); }
+    if (submittedParts.length > 1) { const partWrap = create('section', 'rsa-part-feedbacks'); partWrap.append(create('h4', '', '分題評語')); submittedParts.forEach((part, partIndex) => { const savedPart = row.partFeedback?.find((item) => String(item.key) === String(part.key)) || {}; const panel = create('article', 'rsa-part-feedback-panel'); panel.append(create('strong', '', part.label || `分題 ${partIndex + 1}`), create('p', '', `學生答案：${part.answer || ''}`), createFeedbackEditor(question.key, savedPart, String(part.key || partIndex + 1))); partWrap.append(panel); }); card.append(partWrap); }
+    const evidence = create('label', 'rsa-evidence-editor'); evidence.textContent = '引用文章證據'; const evidenceText = create('textarea'); evidenceText.dataset.questionEvidence = question.key; evidenceText.placeholder = '貼上文章中的相關句子；學生端會以置中矩形證據框顯示。'; evidenceText.value = row.evidence || ''; evidence.append(evidenceText); card.append(evidence); ui.detail.append(card);
   });
-  const overall = create('label', 'rsa-overall-feedback'); overall.textContent = '整體評語'; const overallText = create('textarea'); overallText.dataset.overallFeedback = ''; overallText.placeholder = '總結這份閱讀練習的優點、常見問題及下一步。'; overallText.value = detail.feedback?.overallComment || ''; overall.append(overallText); ui.detail.append(overall);
   const actions = create('div', 'rsa-feedback-actions'); const status = create('span', 'rsa-feedback-status', detail.feedback ? `目前：${detail.feedback.status === 'published' ? '已發表' : '草稿'}${detail.feedback.studentReadAt ? ' · 學生已閱讀' : ''}` : '尚未儲存評語');
   const draft = create('button', '', '儲存草稿'); draft.type = 'button'; draft.addEventListener('click', () => void saveFeedback('draft')); const publish = create('button', 'rsa-primary', '發表給學生'); publish.type = 'button'; publish.addEventListener('click', () => void saveFeedback('published')); actions.append(status, draft, publish); ui.detail.append(actions);
 }
 
 async function openSubmission(id) {
   state.selectedSubmissionId = id; renderSubmissions(); ui.detail.replaceChildren(empty('正在載入提交及評語…'));
-  try { const detail = await rpc('reading_submission_admin_detail', { p_token: state.token, p_submission_id: id }); if (state.selectedSubmissionId === id) renderDetail(detail); }
+  try { const detail = await rpc('reading_submission_admin_detail', { p_token: state.token, p_submission_id: id }); const source = await loadReadingSubmissionSource(detail); if (state.selectedSubmissionId === id) { state.currentSource = source; renderDetail(detail, source); } }
   catch (error) { if (state.selectedSubmissionId === id) ui.detail.replaceChildren(empty(error.message || '未能載入提交。')); }
 }
 
 async function saveFeedback(status) {
   if (!state.currentDetail || state.busy) return;
-  const feedback = $$('[data-question-feedback]', ui.detail).map((editor) => {
-    const richFeedback = readReadingRichText(editor); const answerEditor = ui.detail.querySelector(`[data-answer-highlight="${CSS.escape(editor.dataset.questionFeedback)}"]`); const richAnswer = answerEditor ? readReadingRichText(answerEditor) : { runs: [] };
-    return { key: editor.dataset.questionFeedback, feedback: richFeedback.text.trim(), feedbackRuns: richFeedback.runs, answerRuns: richAnswer.runs };
+  const feedback = $$('[data-question-key]', ui.detail).map((card) => {
+    const key = card.dataset.questionKey; const editor = card.querySelector(`[data-question-feedback="${CSS.escape(key)}"]:not([data-question-feedback-part])`); const richFeedback = readReadingRichText(editor); const answerEditor = card.querySelector(`[data-answer-highlight="${CSS.escape(key)}"]`); const richAnswer = answerEditor ? readReadingRichText(answerEditor) : { runs: [] };
+    const partFeedback = $$('[data-question-feedback-part]', card).map((partEditor) => { const rich = readReadingRichText(partEditor); return { key: partEditor.dataset.questionFeedbackPart, feedback: rich.text.trim(), feedbackRuns: rich.runs }; });
+    return { key, feedback: richFeedback.text.trim(), feedbackRuns: richFeedback.runs, answerRuns: richAnswer.runs, evidence: card.querySelector(`[data-question-evidence="${CSS.escape(key)}"]`)?.value.trim() || '', partFeedback };
   });
   const overall = $('[data-overall-feedback]', ui.detail)?.value.trim() || '';
   state.busy = true; $$('button,textarea,[contenteditable]', ui.detail).forEach((node) => { if ('disabled' in node) node.disabled = true; else node.contentEditable = 'false'; });

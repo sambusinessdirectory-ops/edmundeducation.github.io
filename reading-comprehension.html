@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="/pwa-ui.css">
   <script defer src="/pwa-register.js"></script>
   <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
-  <link rel="stylesheet" href="reading-comprehension.css?v=20261204-writing-style2">
+  <link rel="stylesheet" href="reading-comprehension.css?v=20261204-feedback-reader2">
   <link rel="stylesheet" href="learning-word-bookmarks.css?v=20260901-word-brush1">
   <link rel="stylesheet" href="dse-deep-analysis.css?v=20261018-analysis-batch1">
 <link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
@@ -97,7 +97,7 @@
         <button class="reading-system-card panel is-submissions" type="button" data-enter-student-submissions>
           <span class="reading-system-card-kicker">STUDENT’S SUBMISSION</span>
           <strong>學生提交</strong>
-          <span>逐題查看已提交答案與老師詳細評語</span>
+          <span>逐題查看學生答案與老師詳細評語</span>
           <small>DSE + IELTS · 正確及錯誤答案均會保存</small>
           <b aria-hidden="true">查看提交 →</b>
         </button>
@@ -105,6 +105,10 @@
     </section>
 
     <section class="view reading-submissions-view" data-view="student-submissions" hidden>
+      <div class="reading-feedback-progress" data-reading-feedback-progress hidden>
+        <progress max="100" value="0" data-reading-feedback-progress-bar>0%</progress>
+        <strong data-reading-feedback-progress-label>Feedback · 評語 0%</strong>
+      </div>
       <section class="reading-submissions-hero panel">
         <div>
           <button class="text-button" type="button" data-back-reading-home>← 返回選擇閱讀系統</button>
@@ -114,6 +118,10 @@
         </div>
         <div class="reading-submission-count"><strong data-reading-submission-count>0</strong><span>份提交</span></div>
       </section>
+      <div class="reading-submission-view-tools">
+        <button class="reading-submission-tab" type="button" data-toggle-submission-list aria-expanded="true">隱藏提交記錄</button>
+        <button class="reading-submission-tab" type="button" data-open-reading-passage disabled>開啟文章視窗</button>
+      </div>
       <p class="reading-submission-status" data-reading-submission-status role="status" aria-live="polite"></p>
       <div class="reading-submissions-layout">
         <aside class="reading-submission-list panel" data-reading-submission-list></aside>
@@ -121,6 +129,15 @@
           <p class="reading-submission-empty">請選擇一份提交查看逐題答案及老師評語。</p>
         </section>
       </div>
+      <section class="reading-passage-window" data-reading-passage-window hidden aria-label="閱讀文章視窗">
+        <header data-reading-passage-drag>
+          <div><p>READING PASSAGE</p><strong data-reading-passage-title>文章</strong></div>
+          <button type="button" data-close-reading-passage aria-label="關閉文章視窗">×</button>
+        </header>
+        <div class="reading-passage-window__body" data-reading-passage-content></div>
+        <i class="reading-passage-resize is-nw" data-reading-passage-resize="nw"></i><i class="reading-passage-resize is-ne" data-reading-passage-resize="ne"></i>
+        <i class="reading-passage-resize is-sw" data-reading-passage-resize="sw"></i><i class="reading-passage-resize is-se" data-reading-passage-resize="se"></i>
+      </section>
     </section>
 
     <section class="view dse-dashboard-view" data-view="dse-dashboard" hidden>
@@ -411,7 +428,7 @@
   <script src="eddy-global-dialogues.js?v=20261027-homeonly1"></script><script src="shared-system-nav.js?v=20261128-no-transition3"></script>
   <script src="learning-word-bookmarks.js?v=20260901-word-brush1"></script>
   <script src="dse-reading-translations.js?v=20260904-dse-zh-hant-1"></script>
-  <script type="module" src="reading-comprehension.js?v=20261204-writing-style2"></script>
+  <script type="module" src="reading-comprehension.js?v=20261204-feedback-reader2"></script>
 <script type="module" src="reading-teaching-tools.mjs?v=20261018-hide-words1"></script>
 <script type="module" src="reading-exam-selects.mjs?v=20261018-glass-selects1"></script>
 <script type="module" src="study-support.mjs?v=20260907-study4"></script><script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
