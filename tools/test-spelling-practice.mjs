@@ -12,7 +12,9 @@ const {
   compactDeckLabel,
   createMask,
   isAnswerCorrect,
+  letterForKeyboardCase,
   letterPositions,
+  normalizeSpellingAnswer,
   parseSpellingHomeworkAssignment,
   searchMatches,
   searchTokens,
@@ -47,9 +49,21 @@ const commonTrapWords = new Set(commonTrapSandbox.window.SPELLING_SELECTION_CATA
 assert.equal(commonTrapWords.size, 494, "Common Spelling Traps must retain all unique terms.");
 assert.ok([...commonTrapWords].every((word) => commonTrapSandbox.window.EDMUND_COMMON_TRAPS_AUDIO[word]), "Every Common Spelling Traps term needs a mapped recording.");
 assert.equal(commonTrapSandbox.window.EDMUND_COMMON_TRAPS_AUDIO_META.voice, "af_heart", "Common traps must use the American female Kokoro voice.");
+const selectionSandbox = { window: {} };
+vm.runInNewContext(fs.readFileSync(new URL("../spelling-selection-catalog.js", import.meta.url), "utf8"), selectionSandbox);
+const capitalizedSelectionWords = selectionSandbox.window.SPELLING_SELECTION_CATALOG.entries.map((entry) => entry.word).filter((word) => /[A-Z]/.test(word));
+assert.ok(capitalizedSelectionWords.length > 800, "The spelling catalogue must preserve its substantial set of capitalized names and phrases.");
+assert.ok(capitalizedSelectionWords.includes("a big part of Chinese culture"), "Stored internal capitals must remain intact.");
+assert.ok(commonTrapWords.has("January"), "Common Spelling Traps must preserve initial capitals.");
 assert.equal(requiredCorrectTotal(10, 2), 20);
-assert.equal(isAnswerCorrect("alien", { 0: "A", 2: "i", 4: "n" }), true, "Checking must be case-insensitive.");
+assert.equal(isAnswerCorrect("alien", { 0: "A", 2: "i", 4: "n" }), false, "An uppercase answer must not match a lowercase stored letter.");
+assert.equal(isAnswerCorrect("Alien", { 0: "A", 2: "i", 4: "n" }), true, "The exact stored capitalization must be accepted.");
+assert.equal(isAnswerCorrect("Alien", { 0: "a", 2: "i", 4: "n" }), false, "A lowercase answer must not match an uppercase stored letter.");
 assert.equal(isAnswerCorrect("alien", { 0: "e", 2: "i", 4: "n" }), false);
+assert.equal(normalizeSpellingAnswer("  Alien   name  "), "Alien name");
+assert.notEqual(normalizeSpellingAnswer("Alien"), normalizeSpellingAnswer("alien"), "Whole-line checking must preserve case.");
+assert.equal(letterForKeyboardCase("q", false), "q");
+assert.equal(letterForKeyboardCase("q", true), "Q");
 assert.equal(compactDeckLabel("Model Essay 20 - IELTS - Cause _ Solution Type - (Band 9 示範) - Task 2"), "Model Essay 20");
 assert.equal(searchMatches("Model Essay 20 - Problem and Cause 問題與成因題", searchTokens("essay 20 成因")), true);
 assert.deepEqual(selectRangeIds(["a", "b", "c", "d"], 2, 2), ["b", "c"]);
