@@ -81,7 +81,7 @@ export function createReadingHighlightToolbar(editor, { onMissingSelection } = {
 export function createReadingHorseBadge(index, label = '') {
   const badge = document.createElement('span'); badge.className = 'reading-horse-badge';
   const mascot = READING_FEEDBACK_MASCOTS[index % READING_FEEDBACK_MASCOTS.length];
-  const image = document.createElement('img'); image.src = `https://edmund-site-assets.edmundeducation.workers.dev/site-assets/v1/assets/writing-submission/mascot-heads/${mascot}.png?v=20261204-reading`; image.alt = ''; image.loading = 'lazy';
+  const image = document.createElement('img'); image.src = `reading-feedback-mascots/${mascot}.png?v=20261204-reading2`; image.alt = ''; image.loading = 'lazy';
   const number = document.createElement('b'); number.textContent = String(index + 1); badge.append(image, number);
   badge.setAttribute('aria-label', label || `第 ${index + 1} 題`); return badge;
 }
