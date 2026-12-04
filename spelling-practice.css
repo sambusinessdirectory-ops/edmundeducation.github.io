@@ -370,6 +370,8 @@ body[data-learning-portal="spelling"] [data-view="dashboard"][hidden] {
 .spelling-touch-keyboard button:active,
 .spelling-touch-keyboard button:focus-visible { color: #fff; border-color: #ff761f; background: linear-gradient(180deg, #f36b14, #d94d00); box-shadow: inset 0 1px 0 rgba(255,255,255,.24), 0 1px 0 #7f2b00, 0 0 14px rgba(244,92,8,.45); transform: translateY(2px); outline: none; }
 .spelling-touch-keyboard .spelling-touch-keyboard__delete { width: clamp(58px, 8vw, 82px); color: #ff8a47; font-size: clamp(21px, 2.6vw, 28px); }
+.spelling-touch-keyboard .spelling-touch-keyboard__case { width: clamp(58px, 8vw, 82px); color: #fff; font-size: clamp(15px, 1.8vw, 19px); letter-spacing: .04em; text-transform: none; }
+.spelling-touch-keyboard .spelling-touch-keyboard__case[aria-pressed="true"] { color: #fff; border-color: #ff761f; background: linear-gradient(180deg, #f36b14, #d94d00); box-shadow: inset 0 1px 0 rgba(255,255,255,.24), 0 3px 0 #7f2b00, 0 5px 8px rgba(0,0,0,.32); }
 .spelling-slot[data-touch-active="true"],
 .spelling-line-answer[data-touch-active="true"] { filter: drop-shadow(0 0 8px rgba(233,92,16,.28)); }
 .spelling-slot[data-touch-active="true"] { border-color: #e95c10; background: #fff0e7; }
@@ -734,6 +736,7 @@ body[data-learning-portal="spelling"] {
   .spelling-touch-keyboard__row { gap: 3px; }
   .spelling-touch-keyboard button { width: min(39px, calc((100% - 27px) / 10)); min-width: 0; height: 43px; border-radius: 5px; font-size: 15px; box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 2px 0 #080809, 0 3px 5px rgba(0,0,0,.28); }
   .spelling-touch-keyboard .spelling-touch-keyboard__delete { width: min(52px, calc((100% - 18px) / 7)); font-size: 20px; }
+  .spelling-touch-keyboard .spelling-touch-keyboard__case { width: min(52px, calc((100% - 18px) / 7)); font-size: 13px; }
 }
 
 /* Records, collection search, completion states and quick practice modes. */
