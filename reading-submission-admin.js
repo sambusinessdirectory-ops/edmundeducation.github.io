@@ -1,5 +1,5 @@
 import { createReadingHighlightToolbar, createReadingHorseBadge, readReadingRichText, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-2';
-import { appendReadingGroupIntro, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261204-feedback-reader2';
+import { appendReadingGroupIntro, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261205-feedback-header3';
 
 const CONFIG = window.EDMUND_SUPABASE || {};
 const SESSION_KEY = 'edmund-reading-submission-admin-v1';
@@ -175,6 +175,10 @@ function renderDetail(detail, source = null) {
     const row = saved.get(String(question.key)) || {};
     const answer = create('section', 'rsa-student-answer'); answer.innerHTML = '<strong>學生答案 · 可選取文字標記</strong><div class="reading-rich-editor rsa-answer-editor" contenteditable="true" role="textbox"></div>';
     const answerEditor = $('.rsa-answer-editor', answer); answerEditor.dataset.answerHighlight = question.key; renderReadingRichText(answerEditor, question.answer || '', row.answerRuns); answerEditor.addEventListener('beforeinput', (event) => event.preventDefault()); answerEditor.addEventListener('paste', (event) => event.preventDefault()); answer.append(createReadingHighlightToolbar(answerEditor, { onMissingSelection: () => toast('請先選取學生答案中的文字。') })); card.append(answer);
+    const grading = create('section', 'rsa-answer-grading'); grading.innerHTML = '<strong>答案結果</strong><label>判定<select data-question-correctness><option value="">尚未評定</option><option value="correct">正確 ✓</option><option value="wrong">錯誤 ✕</option></select></label><label>參考答案（選填）<input data-question-correct-answer maxlength="10000"></label>';
+    const savedCorrectness = typeof row.isCorrect === 'boolean' ? row.isCorrect : question.isCorrect;
+    $('[data-question-correctness]', grading).value = savedCorrectness === true ? 'correct' : savedCorrectness === false ? 'wrong' : '';
+    $('[data-question-correct-answer]', grading).value = row.correctAnswer || question.correctAnswer || ''; card.append(grading);
     card.append(createFeedbackEditor(question.key, row));
     let submittedParts = Array.isArray(question.parts) ? question.parts : []; if (submittedParts.length <= 1 && Array.isArray(sourceQuestion?.parts) && sourceQuestion.parts.length > 1) { const lines = String(question.answer || '').split(/\n/u); submittedParts = sourceQuestion.parts.map((part, partIndex) => ({ key: String(part.key || partIndex + 1), label: String(part.label || ''), answer: String(lines[partIndex] || '') })); }
     if (submittedParts.length > 1) { const partWrap = create('section', 'rsa-part-feedbacks'); partWrap.append(create('h4', '', '分題評語')); submittedParts.forEach((part, partIndex) => { const savedPart = row.partFeedback?.find((item) => String(item.key) === String(part.key)) || {}; const panel = create('article', 'rsa-part-feedback-panel'); panel.append(create('strong', '', part.label || `分題 ${partIndex + 1}`), create('p', '', `學生答案：${part.answer || ''}`), createFeedbackEditor(question.key, savedPart, String(part.key || partIndex + 1))); partWrap.append(panel); }); card.append(partWrap); }
@@ -195,7 +199,8 @@ async function saveFeedback(status) {
   const feedback = $$('[data-question-key]', ui.detail).map((card) => {
     const key = card.dataset.questionKey; const editor = card.querySelector(`[data-question-feedback="${CSS.escape(key)}"]:not([data-question-feedback-part])`); const richFeedback = readReadingRichText(editor); const answerEditor = card.querySelector(`[data-answer-highlight="${CSS.escape(key)}"]`); const richAnswer = answerEditor ? readReadingRichText(answerEditor) : { runs: [] };
     const partFeedback = $$('[data-question-feedback-part]', card).map((partEditor) => { const rich = readReadingRichText(partEditor); return { key: partEditor.dataset.questionFeedbackPart, feedback: rich.text.trim(), feedbackRuns: rich.runs }; });
-    return { key, feedback: richFeedback.text.trim(), feedbackRuns: richFeedback.runs, answerRuns: richAnswer.runs, evidence: card.querySelector(`[data-question-evidence="${CSS.escape(key)}"]`)?.value.trim() || '', partFeedback };
+    const correctness = card.querySelector('[data-question-correctness]')?.value || '';
+    return { key, feedback: richFeedback.text.trim(), feedbackRuns: richFeedback.runs, answerRuns: richAnswer.runs, evidence: card.querySelector(`[data-question-evidence="${CSS.escape(key)}"]`)?.value.trim() || '', partFeedback, isCorrect: correctness === 'correct' ? true : correctness === 'wrong' ? false : null, correctAnswer: card.querySelector('[data-question-correct-answer]')?.value.trim() || '' };
   });
   const overall = $('[data-overall-feedback]', ui.detail)?.value.trim() || '';
   state.busy = true; $$('button,textarea,[contenteditable]', ui.detail).forEach((node) => { if ('disabled' in node) node.disabled = true; else node.contentEditable = 'false'; });

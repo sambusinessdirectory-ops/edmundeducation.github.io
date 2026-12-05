@@ -27,7 +27,7 @@ assert.match(runtime, /await transferCurrentReadingSubmission\(payload\)/);
 assert.match(runtime, /await transferCurrentReadingSubmission\(\)/);
 assert.match(adminHtml, /data-admin-login-form/);
 assert.match(adminHtml, /data-proxy-form/);
-assert.match(adminHtml, /reading-submission-admin\.css\?v=20261204-feedback-reader2/);
+assert.match(adminHtml, /reading-submission-admin\.css\?v=20261205-result-grading1/);
 assert.match(adminCss, /\[hidden\]\{display:none!important\}/);
 assert.match(adminRuntime, /reading_submission_admin_save_feedback/);
 assert.match(adminRuntime, /reading_submission_admin_proxy_submit/);
@@ -47,6 +47,8 @@ assert.match(studentRuntime, /reading-question-bookmark/);
 assert.match(studentRuntime, /partFeedback/);
 assert.match(adminRuntime, /data\.questionEvidence|questionEvidence/);
 assert.match(adminRuntime, /partFeedback/);
+assert.match(adminRuntime, /data-question-correctness/);
+assert.match(adminRuntime, /isCorrect: correctness === 'correct'/);
 assert.match(sourceRuntime, /appendReadingQuestionStructure/);
 assert.match(sourceRuntime, /reading-feedback-source-table/);
 assert.match(sourceRuntime, /reading-feedback-source-figure/);
@@ -75,6 +77,16 @@ assert.deepEqual(questions, [
   { key: 'q1', number: 1, prompt: 'Choose the best answer.', context: '', type: 'choice', parts: [{ key: '', label: '', answer: 'B' }], answer: 'B', correctAnswer: 'A', isCorrect: false },
   { key: 'q2', number: 2, prompt: 'Complete both parts.', context: '(i) ___ (ii) ___', type: 'parts', parts: [{ key: 'i', label: '(i)', answer: 'alpha' }, { key: 'ii', label: '(ii)', answer: 'beta' }], answer: '(i) alpha\n(ii) beta', correctAnswer: '', isCorrect: null }
 ]);
+
+const alternateResultShape = buildReadingSubmissionQuestions({ questions: [
+  { number: 7, type: 'choice', prompt: 'Alternate result fields.' }
+] }, { q7: 'C' }, {
+  questionResults: { 7: { is_correct: true, correctAnswer: 'C' } }
+});
+assert.deepEqual(alternateResultShape[0], {
+  key: 'q7', number: 7, prompt: 'Alternate result fields.', context: '', type: 'choice',
+  parts: [{ key: '', label: '', answer: 'C' }], answer: 'C', correctAnswer: 'C', isCorrect: true
+});
 
 assert.deepEqual(normalizeReadingRuns('Edmund feedback', [
   { start: 0, end: 6, highlight: 'orange' },

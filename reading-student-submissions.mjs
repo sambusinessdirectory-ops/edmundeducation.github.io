@@ -1,16 +1,18 @@
 import { createReadingHorseBadge, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-2';
-import { appendReadingGroupIntro, appendReadingPassage, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261204-feedback-reader2';
+import { applyReadingSubmissionTranslation, appendReadingGroupIntro, appendReadingPassage, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261205-feedback-header3';
 
 export function buildReadingSubmissionQuestions(data, answers = {}, resultPayload = null) {
-  const results = resultPayload?.question_results || resultPayload?.results || [];
-  const resultByNumber = new Map((Array.isArray(results) ? results : []).map((row) => [Number(row.question_number), row]));
+  const rawResults = resultPayload?.question_results || resultPayload?.questionResults || resultPayload?.results || resultPayload?.questions || [];
+  const results = Array.isArray(rawResults) ? rawResults : Object.entries(rawResults || {}).map(([number, row]) => ({ question_number: number, ...(row || {}) }));
+  const resultByNumber = new Map(results.map((row) => [Number(row.question_number ?? row.questionNumber ?? row.number), row]));
   return (Array.isArray(data?.questions) ? data.questions : []).flatMap((question) => {
     const number = Number(question?.number); if (!Number.isInteger(number) || number < 1 || number > 999) return [];
     const parts = Array.isArray(question.parts) && question.parts.length ? question.parts.map((part) => ({ key: String(part.key || ''), label: String(part.label || part.key || '').trim() })) : [{ key: '', label: '' }];
     const submittedParts = parts.flatMap((part) => { const name = part.key ? `q${number}_${part.key}` : `q${number}`; const answer = String(answers[name] || '').trim(); return answer ? [{ key: part.key, label: part.label, answer }] : []; });
     if (!submittedParts.length) return [];
     const result = resultByNumber.get(number);
-    return [{ key: `q${number}`, number, prompt: String(question.prompt || `Question ${number}`).trim(), context: String(question.context || '').trim(), type: String(question.type || '').trim(), parts: submittedParts, answer: submittedParts.map((part) => `${part.label ? `${part.label} ` : ''}${part.answer}`.trim()).join('\n'), correctAnswer: String(result?.correct_answer || '').trim(), isCorrect: typeof result?.correct === 'boolean' ? result.correct : null }];
+    const rawCorrect = result?.correct ?? result?.is_correct ?? result?.isCorrect;
+    return [{ key: `q${number}`, number, prompt: String(question.prompt || `Question ${number}`).trim(), context: String(question.context || '').trim(), type: String(question.type || '').trim(), parts: submittedParts, answer: submittedParts.map((part) => `${part.label ? `${part.label} ` : ''}${part.answer}`.trim()).join('\n'), correctAnswer: String(result?.correct_answer ?? result?.correctAnswer ?? '').trim(), isCorrect: typeof rawCorrect === 'boolean' ? rawCorrect : null }];
   });
 }
 
@@ -24,8 +26,9 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
   const count = document.querySelector('[data-reading-submission-count]'); const status = document.querySelector('[data-reading-submission-status]');
   const listToggle = document.querySelector('[data-toggle-submission-list]'); const passageButton = document.querySelector('[data-open-reading-passage]');
   const passageWindow = document.querySelector('[data-reading-passage-window]'); const passageContent = document.querySelector('[data-reading-passage-content]'); const passageTitle = document.querySelector('[data-reading-passage-title]');
+  const passageTranslationButton = document.querySelector('[data-toggle-reading-passage-translation]');
   const progress = document.querySelector('[data-reading-feedback-progress]'); const progressBar = document.querySelector('[data-reading-feedback-progress-bar]'); const progressLabel = document.querySelector('[data-reading-feedback-progress-label]');
-  let submissions = []; let requestGeneration = 0; let activeSubmission = null; let activeSource = null; let listCollapsed = false;
+  let submissions = []; let requestGeneration = 0; let activeSubmission = null; let activeSource = null; let listCollapsed = false; let passageTranslationVisible = false;
   const setStatus = (message = '', kind = '') => { if (status) { status.textContent = message; status.dataset.state = kind; } };
   const empty = (message) => create('p', 'reading-submission-empty', message);
 
@@ -35,6 +38,27 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
     const first = cards[0].getBoundingClientRect().top + scrollY; const last = cards.at(-1).getBoundingClientRect().bottom + scrollY - innerHeight * .55;
     const percent = Math.max(0, Math.min(100, Math.round(((scrollY + innerHeight * .35 - first) / Math.max(1, last - first)) * 100)));
     progressBar.value = percent; progressBar.textContent = `${percent}%`; progressLabel.textContent = `Feedback · 評語 ${percent}%`;
+  }
+
+  async function loadPassageTranslations(submission, source) {
+    if (!source?.paragraphs?.length || source.paragraphs.every((paragraph) => paragraph.translation)) return source;
+    try {
+      if (text(submission.system).toLowerCase() === 'dse') {
+        const payload = await rpc('dse_reading_article_translation', { p_token: getToken(), p_article_id: submission.sourceId });
+        if (payload) window.DseReadingTranslations?.apply(source, payload);
+      } else {
+        const payload = await rpc('reading_comprehension_article_translation', { p_token: getToken(), p_article_id: submission.sourceId });
+        applyReadingSubmissionTranslation(source, payload);
+      }
+    } catch (error) { console.warn('Reading feedback translation unavailable', error); }
+    return source;
+  }
+
+  function setPassageTranslation(visible) {
+    passageTranslationVisible = Boolean(visible);
+    passageContent?.querySelectorAll('.reading-feedback-passage-translation').forEach((node) => { node.hidden = !passageTranslationVisible; });
+    passageTranslationButton?.setAttribute('aria-pressed', String(passageTranslationVisible));
+    if (passageTranslationButton) passageTranslationButton.textContent = passageTranslationVisible ? '隱藏中文' : '中文翻譯';
   }
 
   function questionNavigation(submission) {
@@ -64,20 +88,21 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
   }
 
   function renderAnswerPanel(question, feedbackRow, sourceQuestion) {
+    const gradedQuestion = { ...question, isCorrect: typeof feedbackRow?.isCorrect === 'boolean' ? feedbackRow.isCorrect : question.isCorrect, correctAnswer: text(feedbackRow?.correctAnswer || question.correctAnswer) };
     let parts = Array.isArray(question.parts) && question.parts.length > 1 ? question.parts : null;
     if (!parts && Array.isArray(sourceQuestion?.parts) && sourceQuestion.parts.length > 1) {
       const lines = text(question.answer).split(/\n/u); parts = sourceQuestion.parts.map((part, index) => ({ key: text(part.key), label: text(part.label), answer: text(lines[index] || '').replace(new RegExp(`^${text(part.label).replace(/[.*+?^${}()|[\]\\]/gu, '\\$&')}\\s*`, 'u'), '') }));
     }
-    if (!parts) { const answer = create('section', 'reading-submission-answer'); answer.innerHTML = '<span>你的答案</span><pre></pre>'; renderReadingRichText(answer.querySelector('pre'), text(question.answer), feedbackRow?.answerRuns); if (typeof question.isCorrect === 'boolean') answer.dataset.result = question.isCorrect ? 'correct' : 'wrong'; appendResult(answer, question); return answer; }
+    if (!parts) { const answer = create('section', 'reading-submission-answer'); answer.innerHTML = '<span>你的答案</span><pre></pre>'; renderReadingRichText(answer.querySelector('pre'), text(question.answer), feedbackRow?.answerRuns); if (typeof gradedQuestion.isCorrect === 'boolean') answer.dataset.result = gradedQuestion.isCorrect ? 'correct' : 'wrong'; appendResult(answer, gradedQuestion); return answer; }
     const group = create('section', 'reading-submission-subquestions'); group.append(create('h4', '', '分題答案與評語'));
-    parts.forEach((part, index) => { const saved = feedbackRow?.partFeedback?.find((item) => text(item.key) === text(part.key)) || {}; const sourcePart = sourceQuestion?.parts?.find((item) => text(item.key) === text(part.key)); const panel = create('article', 'reading-submission-subquestion'); panel.append(create('strong', '', text(part.label || sourcePart?.label || `分題 ${index + 1}`))); const answer = create('p', 'reading-submission-subquestion__answer'); answer.append(create('span', '', '你的答案：')); const copy = create('span'); renderReadingRichText(copy, text(part.answer), saved.answerRuns); answer.append(copy); panel.append(answer); const feedback = create('div', 'reading-submission-teacher-feedback'); feedback.append(create('span', '', 'Edmund 老師評語')); const paragraph = create('p'); renderReadingRichText(paragraph, text(saved.feedback || feedbackRow?.feedback) || '老師尚未發表本分題評語。', saved.feedbackRuns || feedbackRow?.feedbackRuns); feedback.append(paragraph); if (!saved.feedback && !feedbackRow?.feedback) feedback.classList.add('is-pending'); panel.append(feedback); group.append(panel); }); appendResult(group, question); return group;
+    parts.forEach((part, index) => { const saved = feedbackRow?.partFeedback?.find((item) => text(item.key) === text(part.key)) || {}; const sourcePart = sourceQuestion?.parts?.find((item) => text(item.key) === text(part.key)); const panel = create('article', 'reading-submission-subquestion'); panel.append(create('strong', '', text(part.label || sourcePart?.label || `分題 ${index + 1}`))); const answer = create('p', 'reading-submission-subquestion__answer'); answer.append(create('span', '', '你的答案：')); const copy = create('span'); renderReadingRichText(copy, text(part.answer), saved.answerRuns); answer.append(copy); panel.append(answer); const feedback = create('div', 'reading-submission-teacher-feedback'); feedback.append(create('span', '', 'Edmund 老師評語')); const paragraph = create('p'); renderReadingRichText(paragraph, text(saved.feedback || feedbackRow?.feedback) || '老師尚未發表本分題評語。', saved.feedbackRuns || feedbackRow?.feedbackRuns); feedback.append(paragraph); if (!saved.feedback && !feedbackRow?.feedback) feedback.classList.add('is-pending'); panel.append(feedback); group.append(panel); }); appendResult(group, gradedQuestion); return group;
   }
 
   async function toggleQuestionBookmark(button, submission, question) { button.disabled = true; try { const active = await toggleBookmark({ submission, question }); button.classList.toggle('is-bookmarked', active); button.textContent = active ? '★ 已收藏' : '☆ 收藏'; } catch (error) { showToast(error.message || '未能更新收藏。'); } finally { button.disabled = false; } }
 
   function renderDetail(submission, source) {
     if (!detail) return; detail.replaceChildren(); activeSubmission = submission; activeSource = source; passageButton.disabled = !source;
-    const heading = create('header', 'reading-submission-detail__heading'); heading.innerHTML = '<p class="eyebrow">STUDENT SUBMISSION</p><h2></h2><p></p>'; heading.querySelector('h2').textContent = text(submission.title || submission.sourceId); heading.querySelector('p:last-child').textContent = [text(submission.system).toUpperCase(), submission.examYear, formatDate(submission.submittedAt)].filter(Boolean).join(' · '); detail.append(heading);
+    const heading = create('header', 'reading-submission-detail__heading'); heading.innerHTML = '<p class="eyebrow">READING FEEDBACK</p><h2></h2><p></p>'; heading.querySelector('h2').textContent = text(submission.title || submission.sourceId); heading.querySelector('p:last-child').textContent = [text(submission.system).toUpperCase(), submission.examYear, formatDate(submission.submittedAt)].filter(Boolean).join(' · '); detail.append(heading);
     const overall = create('section', 'reading-submission-overall panel'); overall.innerHTML = '<p class="eyebrow">OVERALL FEEDBACK</p><h3>整體評語</h3><p></p>'; overall.querySelector('p:last-child').textContent = text(submission.feedback?.overallComment || '老師尚未發表整體評語。'); detail.append(overall);
     const feedbackRows = new Map((submission.feedback?.questionFeedback || []).map((item) => [text(item.key), item])); let previousGroup = '';
     (submission.questions || []).forEach((question, index) => {
@@ -90,14 +115,21 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
     progress.hidden = false; progressBar.value = 0; progressLabel.textContent = 'Feedback · 評語 0%'; renderList(); requestAnimationFrame(updateProgress);
   }
 
-  async function openDetail(id) { const generation = ++requestGeneration; detail?.replaceChildren(empty('正在載入提交內容…')); try { const submission = await rpc('reading_submission_detail', { p_token: getToken(), p_submission_id: id }); const source = await loadReadingSubmissionSource(submission); if (generation !== requestGeneration) return; renderDetail(submission, source); } catch (error) { if (generation === requestGeneration) detail?.replaceChildren(empty(error.message || '未能載入提交內容。')); } }
+  async function openDetail(id) { const generation = ++requestGeneration; detail?.replaceChildren(empty('正在載入提交內容…')); try { const submission = await rpc('reading_submission_detail', { p_token: getToken(), p_submission_id: id }); const source = await loadReadingSubmissionSource(submission); await loadPassageTranslations(submission, source); if (generation !== requestGeneration) return; renderDetail(submission, source); } catch (error) { if (generation === requestGeneration) detail?.replaceChildren(empty(error.message || '未能載入提交內容。')); } }
   async function refresh() { setStatus('正在載入提交記錄…'); activeSubmission = null; activeSource = null; progress.hidden = true; passageButton.disabled = true; list?.replaceChildren(empty('正在載入…')); try { const payload = await rpc('reading_submission_list', { p_token: getToken() }); submissions = Array.isArray(payload) ? payload : []; renderList(); detail?.replaceChildren(empty(submissions.length ? '請選擇一份提交查看逐題答案及老師評語。' : '完成閱讀題目後，提交內容會在這裡顯示。')); setStatus(''); } catch (error) { submissions = []; renderList(); setStatus(error.message || '未能載入提交記錄。', 'error'); } }
   async function open() { showView('student-submissions'); await refresh(); }
-  async function capture({ attemptId, system, sourceId, sourceRevision = 'v1', title, examYear = null, questions }) { if (!attemptId || !Array.isArray(questions) || !questions.length) return null; try { return await rpc('reading_submission_capture', { p_token: getToken(), p_attempt_id: attemptId, p_system: system, p_source_id: sourceId, p_source_revision: sourceRevision, p_title: title, p_exam_year: examYear, p_questions: questions }); } catch (error) { console.warn('Reading submission transfer failed', error); showToast('答案已送出，但暫時未能同步到 Student’s Submission；請稍後重試。'); return null; } }
+  async function capture({ attemptId, system, sourceId, sourceRevision = 'v1', title, examYear = null, questions }) { if (!attemptId || !Array.isArray(questions) || !questions.length) return null; try { return await rpc('reading_submission_capture', { p_token: getToken(), p_attempt_id: attemptId, p_system: system, p_source_id: sourceId, p_source_revision: sourceRevision, p_title: title, p_exam_year: examYear, p_questions: questions }); } catch (error) { console.warn('Reading submission transfer failed', error); showToast('答案已送出，但暫時未能同步到閱讀評語；請稍後重試。'); return null; } }
 
   list?.addEventListener('click', (event) => { const button = event.target.closest('[data-reading-submission-id]'); if (button) void openDetail(button.dataset.readingSubmissionId); }); listToggle?.addEventListener('click', () => { listCollapsed = !listCollapsed; layout?.classList.toggle('is-list-collapsed', listCollapsed); listToggle.setAttribute('aria-expanded', String(!listCollapsed)); listToggle.textContent = listCollapsed ? '顯示提交記錄' : '隱藏提交記錄'; });
-  passageButton?.addEventListener('click', () => { if (!activeSource) return; appendReadingPassage(passageContent, activeSource); passageTitle.textContent = activeSubmission?.title || activeSubmission?.sourceId || '文章'; passageWindow.hidden = false; }); document.querySelector('[data-close-reading-passage]')?.addEventListener('click', () => { passageWindow.hidden = true; }); window.addEventListener('scroll', updateProgress, { passive: true }); window.addEventListener('resize', updateProgress, { passive: true });
-  const drag = document.querySelector('[data-reading-passage-drag]'); let interaction = null; const move = (event) => { if (!interaction) return; event.preventDefault(); const dx = event.clientX - interaction.x; const dy = event.clientY - interaction.y; const minW = 320; const minH = 260; let { left, top, width, height } = interaction.rect; if (interaction.kind === 'drag') { left += dx; top += dy; } else { if (interaction.kind.includes('e')) width = Math.max(minW, width + dx); if (interaction.kind.includes('s')) height = Math.max(minH, height + dy); if (interaction.kind.includes('w')) { const next = Math.max(minW, width - dx); left += width - next; width = next; } if (interaction.kind.includes('n')) { const next = Math.max(minH, height - dy); top += height - next; height = next; } } left = Math.max(0, Math.min(innerWidth - width, left)); top = Math.max(0, Math.min(innerHeight - height, top)); Object.assign(passageWindow.style, { left: `${left}px`, top: `${top}px`, width: `${Math.min(width, innerWidth)}px`, height: `${Math.min(height, innerHeight)}px`, right: 'auto', bottom: 'auto' }); };
+  const minimumPassageTop = () => Math.max(8, Math.ceil(document.querySelector('.edmund-system-header')?.getBoundingClientRect().bottom || 0) + 8);
+  function constrainPassageWindow() {
+    if (!passageWindow || passageWindow.hidden) return;
+    const rect = passageWindow.getBoundingClientRect(); const top = Math.max(minimumPassageTop(), rect.top); const width = Math.min(rect.width, innerWidth - 8); const left = Math.max(4, Math.min(innerWidth - width - 4, rect.left)); const height = Math.max(220, Math.min(rect.height, innerHeight - top - 8));
+    Object.assign(passageWindow.style, { left: `${left}px`, top: `${top}px`, width: `${width}px`, height: `${height}px`, right: 'auto', bottom: 'auto' });
+  }
+  passageButton?.addEventListener('click', () => { if (!activeSource) return; appendReadingPassage(passageContent, activeSource); passageTitle.textContent = activeSubmission?.title || activeSubmission?.sourceId || '文章'; const translated = Boolean(passageContent.querySelector('.reading-feedback-passage-translation')); passageTranslationButton.disabled = !translated; passageTranslationButton.title = translated ? '顯示或隱藏完整中文翻譯' : '這篇文章暫未有中文翻譯'; setPassageTranslation(false); passageWindow.hidden = false; requestAnimationFrame(constrainPassageWindow); });
+  passageTranslationButton?.addEventListener('click', () => setPassageTranslation(!passageTranslationVisible)); document.querySelector('[data-close-reading-passage]')?.addEventListener('click', () => { passageWindow.hidden = true; }); window.addEventListener('scroll', updateProgress, { passive: true }); window.addEventListener('resize', () => { updateProgress(); constrainPassageWindow(); }, { passive: true });
+  const drag = document.querySelector('[data-reading-passage-drag]'); let interaction = null; const move = (event) => { if (!interaction) return; event.preventDefault(); const dx = event.clientX - interaction.x; const dy = event.clientY - interaction.y; const minW = Math.min(320, innerWidth - 8); const minH = 220; const minTop = minimumPassageTop(); let { left, top, width, height } = interaction.rect; if (interaction.kind === 'drag') { left += dx; top += dy; } else { if (interaction.kind.includes('e')) width = Math.max(minW, width + dx); if (interaction.kind.includes('s')) height = Math.max(minH, height + dy); if (interaction.kind.includes('w')) { const next = Math.max(minW, width - dx); left += width - next; width = next; } if (interaction.kind.includes('n')) { const next = Math.max(minH, height - dy); top += height - next; height = next; } } width = Math.min(width, innerWidth - 8); left = Math.max(4, Math.min(innerWidth - width - 4, left)); top = Math.max(minTop, Math.min(innerHeight - minH - 8, top)); height = Math.max(minH, Math.min(height, innerHeight - top - 8)); Object.assign(passageWindow.style, { left: `${left}px`, top: `${top}px`, width: `${width}px`, height: `${height}px`, right: 'auto', bottom: 'auto' }); };
   const start = (event, kind) => { if (event.button !== 0) return; const rect = passageWindow.getBoundingClientRect(); interaction = { kind, x: event.clientX, y: event.clientY, rect: { left: rect.left, top: rect.top, width: rect.width, height: rect.height } }; document.addEventListener('pointermove', move); document.addEventListener('pointerup', () => { interaction = null; document.removeEventListener('pointermove', move); }, { once: true }); };
   drag?.addEventListener('pointerdown', (event) => { if (!event.target.closest('button')) start(event, 'drag'); }); document.querySelectorAll('[data-reading-passage-resize]').forEach((handle) => handle.addEventListener('pointerdown', (event) => start(event, handle.dataset.readingPassageResize)));
   return { open, refresh, capture };

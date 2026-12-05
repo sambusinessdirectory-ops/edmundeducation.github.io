@@ -41,6 +41,16 @@ export function questionSource(source, number) {
   return source?.questions?.find((item) => Number(item.number) === Number(number)) || null;
 }
 
+export function applyReadingSubmissionTranslation(source, translation) {
+  if (!source || !translation || translation.articleId !== source.id || translation.locale !== 'zh-Hant' || !Array.isArray(translation.paragraphs) || translation.paragraphs.length !== source.paragraphs?.length) return false;
+  if (!source.paragraphs.every((paragraph, index) => {
+    const copy = translation.paragraphs[index];
+    return Number(copy?.number) === Number(paragraph.number) && copy.source === paragraph.text && typeof copy.translation === 'string' && copy.translation.trim();
+  })) return false;
+  source.paragraphs.forEach((paragraph, index) => { paragraph.translation = translation.paragraphs[index].translation; });
+  source.titleTranslation = translation.title || ''; source.headingTranslation = translation.heading || ''; return true;
+}
+
 export function appendReadingQuestionStructure(container, question) {
   if (!question) return;
   const figures = question.figures || (question.figure ? [question.figure] : []);
@@ -76,6 +86,8 @@ export function appendReadingPassage(container, source) {
     const section = create('section', 'reading-feedback-passage-paragraph');
     section.append(create('strong', '', value(paragraph.label || paragraph.number)));
     (paragraph.images || (paragraph.image ? [paragraph.image] : [])).forEach((figure) => appendFigure(section, figure, 'reading-feedback-passage-figure'));
-    const copy = create('p', '', paragraph.text); section.append(copy); if (paragraph.table) appendTable(section, paragraph.table); container.append(section);
+    const copy = create('p', 'reading-feedback-passage-copy', paragraph.text); section.append(copy);
+    if (paragraph.translation) { const translated = create('p', 'reading-feedback-passage-translation', paragraph.translation); translated.lang = 'zh-Hant'; translated.hidden = true; section.append(translated); }
+    if (paragraph.table) appendTable(section, paragraph.table); container.append(section);
   });
 }
