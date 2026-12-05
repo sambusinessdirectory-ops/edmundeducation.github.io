@@ -25,6 +25,8 @@
   })();
   const DSE_TRANSLATIONS = window.EDMUND_DSE_SPEAKING_TRANSLATIONS || {};
   const DSE_MODE = window.EDMUND_DSE_SPEAKING_MODE || {};
+  const IMPROMPTU_DATA = window.EDMUND_SPEAKING_IMPROMPTU_HKPF || { singleWord: [], shortPhrase: [] };
+  const IMPROMPTU_UI = window.EDMUND_SPEAKING_IMPROMPTU_HKPF_UI || {};
   const SESSION_KEY = "edmundSpeakingSessionV1";
   const RATE_KEY = "edmundSpeakingAudioRateV1";
   const HIGHLIGHT_KEY = "edmundSpeakingHighlightV1";
@@ -73,6 +75,7 @@
 
   const EXAM_ACCESS_KEYS = {
     freestyle: "exam.ielts",
+    impromptu: "exam.ielts",
     dse: "exam.dse",
     ielts: "exam.ielts",
     business: "exam.business",
@@ -206,6 +209,9 @@
     dseWordBookmarks: new Set(),
     dseWordBookmarksLoaded: false,
     dseSession: null,
+    impromptuListQuery: "",
+    impromptuPracticeQuestion: null,
+    impromptuHintVisible: false,
     dsePrepTimer: 0,
     dseVoiceAudio: null,
     dseVoiceAbortController: null,
@@ -289,6 +295,7 @@
     if (!route || state.user?.role === "admin") return [];
     if (route.view === "bookmarks") return ["bookmarks"];
     if (["exams", "attempts", "admin"].includes(route.view)) return [];
+    if (["impromptu-agencies", "impromptu-hkpf", "impromptu-list", "impromptu-practice"].includes(route.view)) return ["exam.ielts"];
     const dseViews = ["dse-sections", "dse-catalog", "dse-modes", "dse-practice", "dse-types", "dse-themes", "dse-question"];
     if (dseViews.includes(route.view)) return ["exam.dse"];
     const ieltsViews = ["parts", "books", "exercises", "exercise", "ielts-part3-types", "ielts-themes", "exam-modes", "exam-practice"];
@@ -331,7 +338,7 @@
   }
 
   function examAvailable(examId) {
-    return ["dse", "ielts", "freestyle"].includes(examId);
+    return ["dse", "ielts", "freestyle", "impromptu"].includes(examId);
   }
 
   function bookAvailable(part, book) {
@@ -944,6 +951,10 @@
       case "parts": return "IELTS 說話考試";
       case "exam-modes": return "考試練習模式";
       case "exam-practice": return examModeDefinition(route.modeId)?.shortLabel || "考試練習";
+      case "impromptu-agencies": return "Impromptu 即興題";
+      case "impromptu-hkpf": return "HKPF 香港警務處";
+      case "impromptu-list": return IMPROMPTU_UI.kindMeta?.(route.kind)?.label || "題目庫";
+      case "impromptu-practice": return "練習模式 Practice Mode";
       case "books": return `Part ${route.part}`;
       case "exercises": return `Book ${route.book}`;
       case "exercise": return `Exercise ${route.exerciseIndex}`;
@@ -1031,6 +1042,7 @@
     if (!routesEqual(route, state.route)) state.routeGeneration += 1;
     state.route = { ...route, presentation: route.view === "exams" || route.exam === "dse" ? "" : (route.presentation ?? state.route.presentation ?? "") };
     document.body.classList.toggle("speaking-freestyle",state.route.presentation === "freestyle");
+    document.body.classList.toggle("speaking-impromptu", state.route.presentation === "impromptu");
     renderRoute();
     window.scrollTo({ top: 0, behavior: preferredScrollBehavior() });
     document.querySelector("#main-content")?.focus({ preventScroll: true });
@@ -1092,6 +1104,14 @@
       crumbs.push({ label: `Exercise ${route.exerciseIndex}`, route: null });
     }
     if (route.view === "ielts-part3-types") crumbs.push({ label: "按題型練習", route: null });
+    if (["impromptu-agencies", "impromptu-hkpf", "impromptu-list", "impromptu-practice"].includes(route.view)) {
+      crumbs.push({ label: "Impromptu 即興題", route: route.view === "impromptu-agencies" ? null : { view: "impromptu-agencies", exam: "impromptu", presentation: "impromptu" } });
+    }
+    if (["impromptu-hkpf", "impromptu-list", "impromptu-practice"].includes(route.view)) {
+      crumbs.push({ label: "HKPF", route: route.view === "impromptu-hkpf" ? null : { view: "impromptu-hkpf", exam: "impromptu", agency: "hkpf", presentation: "impromptu" } });
+    }
+    if (route.view === "impromptu-list") crumbs.push({ label: IMPROMPTU_UI.kindMeta?.(route.kind)?.label || "題目庫", route: null });
+    if (route.view === "impromptu-practice") crumbs.push({ label: "練習模式", route: null });
     if (route.view === "attempts") {
       crumbs.push({ label: state.user?.role === "admin" ? "所有錄音" : "我的錄音", route: null });
     }
@@ -1157,6 +1177,18 @@
         break;
       case "exam-practice":
         renderExamPractice();
+        break;
+      case "impromptu-agencies":
+        renderImpromptuAgencies();
+        break;
+      case "impromptu-hkpf":
+        renderImpromptuHkpf();
+        break;
+      case "impromptu-list":
+        renderImpromptuList();
+        break;
+      case "impromptu-practice":
+        renderImpromptuPractice();
         break;
       case "attempts":
         renderAttemptsPage();
@@ -1968,19 +2000,22 @@
           <div class="speaking-search-results" data-speaking-search-results></div>
         </div>
         <div class="choice-grid">
-          ${[...EXAMS, {id:"freestyle",title:"Freestyle Speaking",description:"自由英語會話 · 日常話題、示範回答與完整練習模式"}].map((exam, index) => {
+          ${[...EXAMS,
+            { id: "freestyle", title: "Freestyle Speaking", description: "自由英語會話 · 日常話題、示範回答與完整練習模式" },
+            { id: "impromptu", title: "Impromptu 即興題", description: "紀律部隊面試 · 單字題、短句題及隨機練習模式" }
+          ].map((exam, index) => {
             const available = examAvailable(exam.id);
             const allowed = hasAccess([EXAM_ACCESS_KEYS[exam.id]]);
             const bookmark = { kind: "exam", exam: exam.id === "freestyle" ? "ielts" : exam.id };
             return `
               <div class="selection-card-wrap choice-card-wrap">
                 <button class="choice-card${available ? "" : " coming-soon"}${allowed ? "" : " access-locked"}" type="button" data-exam="${escapeHtml(exam.id)}" ${allowed ? "" : 'aria-disabled="true"'}>
-                  <span class="card-number">0${exam.id === "freestyle" ? 7 : index + 1} · SPEAKING</span>
+                  <span class="card-number">0${exam.id === "freestyle" ? 7 : exam.id === "impromptu" ? 8 : index + 1} · SPEAKING</span>
                   <strong>${escapeHtml(exam.title)}</strong>
                   <small>${escapeHtml(exam.description)}</small>
                   ${allowed ? "" : '<span class="availability">尚未開放</span>'}
                 </button>
-                ${allowed ? bookmarkButtonHtml(bookmark) : ""}
+                ${allowed && exam.id !== "impromptu" ? bookmarkButtonHtml(bookmark) : ""}
               </div>`;
           }).join("")}
           ${hasAccess(["bookmarks"]) && state.user?.role === "student" ? `
@@ -2034,6 +2069,62 @@
         ${hasAccess(["exam.ielts", "ielts.part.3"]) ? '<a class="choice-card dse-type-entry" href="speaking-system.html?view=ielts-part3-types" data-open-ielts-part3-types><span class="card-number">IELTS PART 3 · QUESTION TYPE FINDER</span><strong>By Question Type · 按題型練習</strong><small>搜尋你的國家、應否、原因、影響、比較等常見問題。</small></a>' : ''}
       </section>
     `;
+  }
+
+  function renderImpromptuAgencies() {
+    dom.content.innerHTML = `
+      <section class="content-panel impromptu-shell">
+        ${sectionHeader("Impromptu 即興題", "選擇你要準備的紀律部隊或政府部門。這階段先開放 HKPF 香港警務處。", "DISCIPLINED SERVICES")}
+        <div class="impromptu-intro-note"><span>即興應答訓練</span><p>由題目理解、思路組織到完整回答，逐步建立面試時的臨場表達能力。</p></div>
+        ${IMPROMPTU_UI.agenciesHtml?.() || ""}
+      </section>`;
+  }
+
+  function renderImpromptuHkpf() {
+    dom.content.innerHTML = `
+      <section class="content-panel impromptu-shell">
+        ${sectionHeader("HKPF 香港警務處", "選擇題庫瀏覽題目，或進入隨機練習模式。", `${IMPROMPTU_DATA.singleWord.length + IMPROMPTU_DATA.shortPhrase.length} QUESTIONS`)}
+        <div class="impromptu-hkpf-banner">
+          <span>HONG KONG POLICE FORCE · INTERVIEW PREPARATION</span>
+          <strong>Think clearly. Speak with purpose.</strong>
+          <p>先看題目，再按需要揭示 Type、思路及完整講稿欄位。</p>
+        </div>
+        ${IMPROMPTU_UI.categoriesHtml?.() || ""}
+      </section>`;
+  }
+
+  function renderImpromptuListRows(query = state.impromptuListQuery) {
+    const list = dom.content.querySelector("[data-impromptu-question-list]");
+    if (!list) return;
+    const kind = state.route.kind === "phrase" ? "phrase" : "single";
+    list.innerHTML = IMPROMPTU_UI.questionRowsHtml?.(kind, query) || "";
+    const count = dom.content.querySelector("[data-impromptu-result-count]");
+    if (count) count.textContent = `${IMPROMPTU_UI.filteredCount?.(kind, query) || 0} / ${IMPROMPTU_UI.pool?.(kind)?.length || 0}`;
+  }
+
+  function renderImpromptuList() {
+    const kind = state.route.kind === "phrase" ? "phrase" : "single";
+    const meta = IMPROMPTU_UI.kindMeta?.(kind) || { label: "題目", labelEn: "Questions", kicker: "HKPF", count: 0 };
+    state.impromptuListQuery = "";
+    dom.content.innerHTML = `
+      <section class="content-panel impromptu-shell">
+        ${sectionHeader(`${meta.label} ${meta.labelEn}`, "先閱讀題目；按下題目後才會展開 Type、思路及完整講稿欄位。", `${meta.count} QUESTIONS`)}
+        <div class="impromptu-library-toolbar">
+          <label><span>${meta.kicker}</span><strong>搜尋題目 Search</strong><input type="search" data-impromptu-search placeholder="輸入題目、Type 或思路關鍵字" autocomplete="off"></label>
+          <output data-impromptu-result-count>${meta.count} / ${meta.count}</output>
+        </div>
+        <div class="impromptu-question-list" data-impromptu-question-list></div>
+      </section>`;
+    renderImpromptuListRows("");
+  }
+
+  function renderImpromptuPractice() {
+    if (!state.impromptuPracticeQuestion) state.impromptuPracticeQuestion = IMPROMPTU_UI.drawQuestion?.() || null;
+    dom.content.innerHTML = `
+      <section class="content-panel impromptu-shell impromptu-practice-shell">
+        ${sectionHeader("練習模式 Practice Mode", "系統會從單字題及短句題隨機抽題。先自行組織答案，需要時才按提示。", "HKPF · RANDOM DRAW")}
+        ${IMPROMPTU_UI.practiceHtml?.(state.impromptuPracticeQuestion, state.impromptuHintVisible) || ""}
+      </section>`;
   }
 
   function dseStorageOwner() {
@@ -7755,12 +7846,50 @@
         return;
       }
 
+      const impromptuAgency = event.target.closest("[data-impromptu-agency]");
+      if (impromptuAgency) {
+        if (impromptuAgency.getAttribute("aria-disabled") === "true") {
+          toast("這個部門的題庫仍在準備中；現階段先開放 HKPF。", "info");
+        } else {
+          navigate({ view: "impromptu-hkpf", exam: "impromptu", agency: "hkpf", presentation: "impromptu" });
+        }
+        return;
+      }
+
+      const impromptuCategory = event.target.closest("[data-impromptu-category]");
+      if (impromptuCategory) {
+        const category = impromptuCategory.dataset.impromptuCategory;
+        if (category === "practice") {
+          state.impromptuPracticeQuestion = IMPROMPTU_UI.drawQuestion?.() || null;
+          state.impromptuHintVisible = false;
+          navigate({ view: "impromptu-practice", exam: "impromptu", agency: "hkpf", presentation: "impromptu" });
+        } else {
+          navigate({ view: "impromptu-list", exam: "impromptu", agency: "hkpf", kind: category === "phrase" ? "phrase" : "single", presentation: "impromptu" });
+        }
+        return;
+      }
+
+      if (event.target.closest("[data-impromptu-hint]")) {
+        state.impromptuHintVisible = !state.impromptuHintVisible;
+        renderImpromptuPractice();
+        return;
+      }
+
+      if (event.target.closest("[data-impromptu-next]")) {
+        state.impromptuPracticeQuestion = IMPROMPTU_UI.drawQuestion?.(state.impromptuPracticeQuestion?.id) || null;
+        state.impromptuHintVisible = false;
+        renderImpromptuPractice();
+        return;
+      }
+
       const exam = event.target.closest("[data-exam]");
       if (exam) {
         if (exam.getAttribute("aria-disabled") === "true") {
           toast("你的帳戶尚未開放這個練習範圍。", "error");
         } else if (!examAvailable(exam.dataset.exam)) {
           toast("這個練習範疇正在準備中。", "info");
+        } else if (exam.dataset.exam === "impromptu") {
+          navigate({ view: "impromptu-agencies", exam: "impromptu", presentation: "impromptu" });
         } else navigate(exam.dataset.exam === "dse" ? { view: "dse-sections", exam: "dse" } : { view: "parts", exam: "ielts", presentation: exam.dataset.exam === "freestyle" ? "freestyle" : "" });
         return;
       }
@@ -8177,6 +8306,12 @@
     });
 
     document.addEventListener("input", event => {
+      const impromptuSearch = event.target.closest("[data-impromptu-search]");
+      if (impromptuSearch) {
+        state.impromptuListQuery = impromptuSearch.value;
+        renderImpromptuListRows(impromptuSearch.value);
+        return;
+      }
       const speakingSearch = event.target.closest("[data-speaking-search-input]");
       if (speakingSearch) {
         renderSpeakingSearchResults(speakingSearch.value);
