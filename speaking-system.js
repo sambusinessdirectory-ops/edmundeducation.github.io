@@ -2001,7 +2001,7 @@
         </div>
         <div class="choice-grid">
           ${[...EXAMS,
-            { id: "freestyle", title: "Freestyle Speaking", description: "自由英語會話 · 日常話題、示範回答與完整練習模式" },
+            {id:"freestyle",title:"Freestyle Speaking",description:"自由英語會話 · 日常話題、示範回答與完整練習模式"},
             { id: "impromptu", title: "Impromptu 即興題", description: "紀律部隊面試 · 單字題、短句題及隨機練習模式" }
           ].map((exam, index) => {
             const available = examAvailable(exam.id);
