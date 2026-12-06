@@ -565,6 +565,9 @@ body[data-learning-portal="spelling"] {
 .spelling-library-card[aria-pressed="true"] { border-color: #e2bb3f; background: linear-gradient(145deg, #fffdf5, #fff8c5); box-shadow: inset 0 0 0 3px rgba(255, 247, 123, .55); }
 .spelling-library-card--1[aria-pressed="true"] { border-color: var(--spell-mint); background: linear-gradient(145deg, #fffdf5, #e8faf6); }
 .spelling-library-card--2[aria-pressed="true"] { border-color: #f0b088; background: linear-gradient(145deg, #fffdf5, #fff1e6); }
+.spelling-library-card--student-custom { border-color: rgba(74, 92, 143, .23); background: linear-gradient(145deg, #fffdf8, #eef2ff); }
+.spelling-library-card--student-custom[aria-pressed="true"] { border-color: #677bb6; background: linear-gradient(145deg, #fffdf5, #e8edff); box-shadow: inset 0 0 0 3px rgba(144, 160, 214, .22); }
+.spelling-library-card--student-custom .spelling-library-card__number { color: #41578f; border-color: #a7b3d8; background: #f2f4ff; }
 .spelling-library-card__number { width: 44px; height: 44px; display: grid; place-items: center; color: var(--spell-red); border: 1px solid var(--spell-gold); border-radius: 14px; background: #fff9df; font-weight: 950; }
 .spelling-library-card > span:last-child { min-width: 0; display: grid; gap: 6px; }
 .spelling-library-card strong { font-size: 20px; }
