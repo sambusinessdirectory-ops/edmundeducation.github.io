@@ -24,7 +24,7 @@ await context.route("**/*", async (route) => {
   if (url.pathname === "/spelling-practice.js") {
     const response = await route.fetch();
     const source = await response.text();
-    return route.fulfill({ response, body: `${source}\nwindow.__jaydenDecemberSpellingQa={activateUser:(user)=>{document.querySelector('[data-learning-portal-root] [data-view="login"]')?.setAttribute('hidden','');document.querySelector('[data-learning-portal-root] [data-view="dashboard"]')?.removeAttribute('hidden');activate(user);},state:()=>structuredClone(appState)};` });
+    return route.fulfill({ response, body: `${source}\nwindow.__jaydenDecemberSpellingQa={activateUser:(user)=>{document.querySelector('[data-learning-portal-root] [data-view="login"]')?.setAttribute('hidden','');document.querySelector('[data-learning-portal-root] [data-view="dashboard"]')?.removeAttribute('hidden');activate(user);},state:()=>structuredClone(appState),capitalHint:()=>{const entry=VOCABULARY.find(row=>row.word==='Raphael');appState.phase='practice';appState.selectedIds=[entry.id];appState.currentId=entry.id;appState.queue=[entry.id];appState.mask=[1,2,3,4,5,6];appState.draftLetters={};appState.feedback='';appState.awaitingNext=false;render();}};` });
   }
   return route.continue();
 });
@@ -47,6 +47,11 @@ try {
   await december.click();
   assert.equal((await page.evaluate(() => __jaydenDecemberSpellingQa.state())).selectedIds.length, 114);
   assert.equal(await page.locator("[data-word-row]").count(), 114);
+  await page.evaluate(() => __jaydenDecemberSpellingQa.capitalHint());
+  const capitalHint = page.locator('.spelling-slot:not(.spelling-slot--blank)').first();
+  assert.equal(await capitalHint.textContent(), 'R', 'Raphael hint must display an uppercase R');
+  assert.equal(await capitalHint.evaluate((slot) => getComputedStyle(slot).textTransform), 'none');
+  assert.equal(await page.locator('.spelling-slot--blank input').first().evaluate((input) => getComputedStyle(input).textTransform), 'none');
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, "Mobile layout must not overflow.");
   if (process.env.SPELLING_QA_SCREENSHOT) await page.screenshot({ path: process.env.SPELLING_QA_SCREENSHOT, fullPage: true });
 
