@@ -599,7 +599,9 @@ jobs:
 
       - name: Validate focused learning portal family release
         if: ${{ contains(inputs.release_tags, '[fast-deploy]') && (contains(inputs.release_tags, '[learning-portal-release]') || contains(inputs.release_tags, '[grammar-release]') || contains(inputs.release_tags, '[irregular-release]') || contains(inputs.release_tags, '[synonyms-release]') || contains(inputs.release_tags, '[error-id-release]') || contains(inputs.release_tags, '[reading-release]')) }}
-        run: node tools/test-learning-portal-scaffolds.mjs
+        run: |
+          node tools/test-learning-portal-scaffolds.mjs
+          node tools/test-spelling-jayden-december.mjs
 
       - name: Validate focused bookmark directory release
         if: ${{ contains(inputs.release_tags, '[fast-deploy]') && contains(inputs.release_tags, '[bookmark-release]') }}
