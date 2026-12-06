@@ -47,6 +47,24 @@ const CATALOG_DECKS = Array.isArray(SELECTION_CATALOG.decks) ? SELECTION_CATALOG
 const LIBRARY_IDS = new Set(["core", ...(SELECTION_CATALOG.libraries || []).map((library) => library.id)]);
 const ALL_DECK_IDS = new Set(CATALOG_DECKS.map((deck) => deck.id));
 const CORE_IDS = VOCABULARY.filter((entry) => entry.libraryId === "core").map((entry) => entry.id);
+const VOCABULARY_BY_ID = new Map(VOCABULARY.map((entry) => [entry.id, entry]));
+
+function normalizeAccountName(value) {
+  return String(value || "").normalize("NFKC").trim().toLocaleLowerCase("en");
+}
+
+function canAccessLibrary(libraryId) {
+  if (libraryId === "core") return true;
+  const library = (SELECTION_CATALOG.libraries || []).find((item) => item.id === libraryId);
+  if (!library) return false;
+  const studentName = normalizeAccountName(library.studentName);
+  return !studentName || studentName === normalizeAccountName(activeUser?.name);
+}
+
+function canAccessEntryId(entryId) {
+  const entry = VOCABULARY_BY_ID.get(entryId);
+  return Boolean(entry && canAccessLibrary(entry.libraryId));
+}
 
 function escapeHtml(value) {
   return String(value).replace(/[&<>'"]/g, (character) => ({
@@ -160,7 +178,7 @@ function normalizeState(candidate) {
   if (!candidate || typeof candidate !== "object") return fallback;
   const validIds = new Set(VOCABULARY.map((entry) => entry.id));
   let selectedIds = Array.isArray(candidate.selectedIds)
-    ? candidate.selectedIds.filter((id) => validIds.has(id))
+    ? candidate.selectedIds.filter((id) => validIds.has(id) && canAccessEntryId(id))
     : fallback.selectedIds;
   const needsLegacySelectionMigration = Number(candidate.selectionDefaultsVersion || 0) < SELECTION_DEFAULTS_VERSION
     && (!candidate.phase || candidate.phase === "setup");
@@ -168,9 +186,12 @@ function normalizeState(candidate) {
     const coreIds = new Set(CORE_IDS);
     selectedIds = selectedIds.filter((id) => !coreIds.has(id));
   }
-  const libraryId = LIBRARY_IDS.has(candidate.libraryId) ? candidate.libraryId : "core";
+  const libraryId = LIBRARY_IDS.has(candidate.libraryId) && canAccessLibrary(candidate.libraryId) ? candidate.libraryId : "core";
   const selectedDeckIds = Array.isArray(candidate.selectedDeckIds)
-    ? [...new Set(candidate.selectedDeckIds.filter((id) => ALL_DECK_IDS.has(id)))]
+    ? [...new Set(candidate.selectedDeckIds.filter((id) => {
+      const deck = CATALOG_DECKS.find((item) => item.id === id);
+      return ALL_DECK_IDS.has(id) && deck && canAccessLibrary(deck.libraryId);
+    }))]
     : [];
   const libraryGroups = (SELECTION_CATALOG.libraries || []).find((library) => library.id === libraryId)?.groups || [];
   const libraryGroupId = libraryGroups.some((group) => group.id === candidate.libraryGroupId)
@@ -535,6 +556,7 @@ function recordViewMarkup(kind) {
 
 function activeLibraryEntries() {
   if (appState.libraryId === "core") return VOCABULARY.filter((entry) => entry.libraryId === "core");
+  if (!canAccessLibrary(appState.libraryId)) return [];
   const decks = new Set(appState.selectedDeckIds);
   return VOCABULARY.filter((entry) => entry.libraryId === appState.libraryId && entry.deckIds.some((id) => decks.has(id)));
 }
@@ -543,10 +565,10 @@ function libraryNavigationMarkup() {
   const libraries = [
     { id: "core", label: "My Word Bank", zh: "我的生字", description: "已建立的個人詞彙及課堂詞組" },
     ...(SELECTION_CATALOG.libraries || [])
-  ];
+  ].filter((library) => canAccessLibrary(library.id));
   return `<section class="spelling-library" aria-labelledby="spelling-library-heading">
     <div class="spelling-library__heading"><div><p class="spelling-eyebrow">CHOOSE YOUR ADVENTURE · 選擇詞庫</p><h2 id="spelling-library-heading">從哪一個詞庫開始？</h2></div><p>每個詞庫保留原有分組；你可以整組加入，再逐項調整。</p></div>
-    <div class="spelling-library__tabs">${libraries.map((library, index) => `<button type="button" data-library-id="${escapeHtml(library.id)}" aria-pressed="${appState.libraryId === library.id}" class="spelling-library-card spelling-library-card--${index % 3}"><span class="spelling-library-card__number">${String(index + 1).padStart(2, "0")}</span><span><strong>${escapeHtml(library.label)}</strong><small>${escapeHtml(library.zh || "")}</small><em>${escapeHtml(library.description || "")}</em></span></button>`).join("")}</div>
+    <div class="spelling-library__tabs">${libraries.map((library, index) => `<button type="button" data-library-id="${escapeHtml(library.id)}" aria-pressed="${appState.libraryId === library.id}" class="spelling-library-card spelling-library-card--${index % 3}${library.id === "student-custom" ? " spelling-library-card--student-custom" : ""}"><span class="spelling-library-card__number">${String(index + 1).padStart(2, "0")}</span><span><strong>${escapeHtml(library.label)}</strong><small>${escapeHtml(library.zh || "")}</small><em>${escapeHtml(library.description || "")}</em></span></button>`).join("")}</div>
   </section>`;
 }
 
@@ -587,7 +609,10 @@ function deckExplorerMarkup() {
   const sections = [...new Map(groupDecks.map((deck) => [deck.sectionId, { id: deck.sectionId, label: deck.sectionLabel, zh: deck.sectionZh }])).values()];
   const selected = new Set(appState.selectedDeckIds);
   const activeSection = sections.find((section) => section.id === appState.librarySectionId);
-  const visibleDecks = activeSection
+  const directDecks = library.directDecks === true;
+  const visibleDecks = directDecks
+    ? groupDecks.sort((a, b) => a.label.localeCompare(b.label, "en", { numeric: true }))
+    : activeSection
     ? groupDecks.filter((deck) => deck.sectionId === activeSection.id).sort((a, b) => a.label.localeCompare(b.label, "en", { numeric: true }))
     : [];
   const mastered = masteredIds();
@@ -595,7 +620,7 @@ function deckExplorerMarkup() {
     <div class="spelling-deck-explorer__top"><div><p class="spelling-eyebrow">COLLECTION · 分類選擇</p><h2>${escapeHtml(library.label)}</h2></div><div class="spelling-deck-actions"><span>${appState.selectedDeckIds.length} 個分組已加入</span>${activeSection ? '<button type="button" data-select-visible-decks>加入本頁全部</button>' : ''}<button type="button" data-clear-library-decks>清除本詞庫</button></div></div>
     <div class="spelling-deck-search-area"><label class="spelling-deck-search"><span>搜尋練習分組</span><input type="search" data-deck-search value="${escapeHtml(appState.deckSearch)}" placeholder="輸入 Model Essay 編號、年份或分類" autocomplete="off"></label><div class="spelling-deck-search-results" data-deck-search-results aria-live="polite">${deckSearchResultsMarkup()}</div></div>
     ${groups.length > 1 ? `<div class="spelling-group-tabs">${groups.map((group) => `<button type="button" data-library-group="${escapeHtml(group.id)}" aria-pressed="${group.id === activeGroup?.id}"><strong>${escapeHtml(group.label)}</strong><span>${escapeHtml(group.zh || "")}</span></button>`).join("")}</div>` : ""}
-    ${activeSection ? `<div class="spelling-section-stage"><button type="button" class="spelling-section-back" data-library-section-back>← 返回分類</button><div><p class="spelling-eyebrow">${escapeHtml(activeGroup?.label || "")}</p><h3>${escapeHtml(activeSection.label)}</h3><p>${escapeHtml(activeSection.zh || "")}</p></div></div><div class="spelling-deck-grid spelling-deck-grid--stage">${visibleDecks.map((deck) => {
+    ${activeSection || directDecks ? `${activeSection ? `<div class="spelling-section-stage"><button type="button" class="spelling-section-back" data-library-section-back>← 返回分類</button><div><p class="spelling-eyebrow">${escapeHtml(activeGroup?.label || "")}</p><h3>${escapeHtml(activeSection.label)}</h3><p>${escapeHtml(activeSection.zh || "")}</p></div></div>` : ""}<div class="spelling-deck-grid spelling-deck-grid--stage">${visibleDecks.map((deck) => {
       const progress = completionForIds(deck.entryIds, mastered);
       return `<button class="${progress.complete ? "is-complete" : ""}" type="button" data-deck-id="${escapeHtml(deck.id)}" aria-pressed="${selected.has(deck.id)}"><span class="spelling-deck-check" aria-hidden="true">${progress.complete || selected.has(deck.id) ? "✓" : "+"}</span><span><strong>${escapeHtml(compactDeckLabel(deck.label))}</strong><small>${deck.entryIds.length} 項${progress.complete ? " · 已完成" : ""}</small></span></button>`;
     }).join("")}</div>` : `<div class="spelling-section-menu">${sections.map((section, sectionIndex) => {
@@ -921,6 +946,7 @@ function storedAudioSource(entry) {
   const manifests = [
     window.EDMUND_COMMON_TRAPS_AUDIO || {},
     window.EDMUND_FLASHCARD_AUDIO || {},
+    window.EDMUND_JAYDEN_DECEMBER_SPELLING_AUDIO || {},
     window.EDMUND_SPELLING_AUDIO || {}
   ];
   for (const manifest of manifests) {
@@ -1707,7 +1733,7 @@ document.addEventListener("click", (event) => {
   }
   const libraryButton = event.target.closest("[data-library-id]");
   if (libraryButton) {
-    appState.libraryId = LIBRARY_IDS.has(libraryButton.dataset.libraryId) ? libraryButton.dataset.libraryId : "core";
+    appState.libraryId = LIBRARY_IDS.has(libraryButton.dataset.libraryId) && canAccessLibrary(libraryButton.dataset.libraryId) ? libraryButton.dataset.libraryId : "core";
     const groups = (SELECTION_CATALOG.libraries || []).find((library) => library.id === appState.libraryId)?.groups || [];
     appState.libraryGroupId = groups[0]?.id || "";
     appState.librarySectionId = "";
@@ -1740,7 +1766,7 @@ document.addEventListener("click", (event) => {
   const deckButton = event.target.closest("[data-deck-id]");
   if (deckButton) {
     const deck = CATALOG_DECKS.find((item) => item.id === deckButton.dataset.deckId);
-    if (!deck) return;
+    if (!deck || !canAccessLibrary(deck.libraryId)) return;
     const selectedDecks = new Set(appState.selectedDeckIds);
     const selectedWords = new Set(appState.selectedIds);
     if (selectedDecks.has(deck.id)) {
@@ -1875,7 +1901,7 @@ const classroomLive = createClassroomLiveSync({
 
 function launchHomeworkAssignment() {
   const assignment = parseSpellingHomeworkAssignment(window.location.search, CATALOG_DECKS);
-  if (!assignment || appState.assignmentKey === assignment.key) return false;
+  if (!assignment || !canAccessLibrary(assignment.libraryId) || appState.assignmentKey === assignment.key) return false;
   appState.selectedIds = [...assignment.selectedIds];
   appState.selectedDeckIds = [assignment.deckId];
   appState.libraryId = assignment.libraryId;
