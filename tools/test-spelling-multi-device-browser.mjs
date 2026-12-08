@@ -262,6 +262,18 @@ try {
   await isolated.page.locator('[data-touch-key="q"]').click();
   await isolated.page.locator('[data-touch-key="w"]').click();
   assert.equal(Object.keys((await isolated.page.evaluate(() => __spellingSyncQa.state())).draftLetters).length, 2, 'Touch letters must advance across separate blank slots.');
+  const activeBeforeCaseToggle = await isolated.page.evaluate(() => document.activeElement?.dataset.letterPosition);
+  const valuesBeforeCaseToggle = await isolated.page.locator('[data-letter-position]').evaluateAll((inputs) => inputs.map((input) => input.value));
+  await isolated.page.locator('[data-touch-case]').click();
+  assert.equal(await isolated.page.evaluate(() => document.activeElement?.dataset.letterPosition), activeBeforeCaseToggle, 'Uppercase toggle must preserve the active blank.');
+  assert.deepEqual(await isolated.page.locator('[data-letter-position]').evaluateAll((inputs) => inputs.map((input) => input.value)), valuesBeforeCaseToggle, 'Uppercase toggle must preserve typed letters.');
+  assert.equal(await isolated.page.locator('[data-touch-case]').getAttribute('aria-pressed'), 'true');
+  assert.equal(await isolated.page.locator('[data-touch-key="Q"]').count(), 1);
+  await isolated.page.locator('[data-touch-case]').click();
+  assert.equal(await isolated.page.evaluate(() => document.activeElement?.dataset.letterPosition), activeBeforeCaseToggle, 'Lowercase toggle must preserve the active blank.');
+  assert.deepEqual(await isolated.page.locator('[data-letter-position]').evaluateAll((inputs) => inputs.map((input) => input.value)), valuesBeforeCaseToggle, 'Lowercase toggle must preserve typed letters.');
+  assert.equal(await isolated.page.locator('[data-touch-case]').getAttribute('aria-pressed'), 'false');
+  assert.equal(await isolated.page.locator('[data-touch-key="q"]').count(), 1);
   await isolated.page.locator('[data-touch-backspace]').click();
   await isolated.page.locator('[data-touch-backspace]').click();
   assert.equal(Object.keys((await isolated.page.evaluate(() => __spellingSyncQa.state())).draftLetters).length, 0, 'Repeated touch backspace must move backward through slots.');
