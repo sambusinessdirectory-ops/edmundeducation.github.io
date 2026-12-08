@@ -790,6 +790,12 @@ function touchKeyboardMarkup() {
   return `<div class="spelling-touch-keyboard" data-uppercase="${uppercase}" role="group" aria-label="簡易英文字母鍵盤"><span class="sr-only">英文字母、大小寫切換及刪除鍵</span>${rows}</div>`;
 }
 
+function refreshTouchKeyboardCase(app) {
+  const keyboard = app?.querySelector(".spelling-touch-keyboard");
+  if (!keyboard) return;
+  keyboard.outerHTML = touchKeyboardMarkup();
+}
+
 function answerArea(entry) {
   const touchKeyboard = touchKeyboardActive();
   if (appState.displayMode === "line") {
@@ -1669,7 +1675,7 @@ document.addEventListener("click", (event) => {
   if (!app || !appState) return;
   if (event.target.closest("[data-touch-case]")) {
     appState.touchKeyboardUppercase = !appState.touchKeyboardUppercase;
-    render();
+    refreshTouchKeyboardCase(app);
     persistAndPublish();
     return;
   }
