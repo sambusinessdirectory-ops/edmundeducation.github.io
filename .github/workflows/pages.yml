@@ -125,6 +125,12 @@ jobs:
           esac
 
           case "${RELEASE_TAGS}" in
+            *'[learning-portal-release]'*)
+              echo '/flashcard-custom-audio/jayden-december-spelling-2026/' >> .git/info/sparse-checkout
+              ;;
+          esac
+
+          case "${RELEASE_TAGS}" in
             *'[homework-release]'*)
               cat >> .git/info/sparse-checkout <<'PATTERNS'
           /homework-resource-catalog.mjs
