@@ -2,6 +2,9 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import vm from "node:vm";
 
+const spellingHtml = fs.readFileSync(new URL("../spelling-system.html", import.meta.url), "utf8");
+assert.match(spellingHtml, /spelling-practice\.js\?v=20261210-case-focus1/, "The case-toggle focus fix needs a fresh browser cache pin.");
+
 const deckSandbox = { window: {} };
 vm.runInNewContext(fs.readFileSync(new URL("../flashcards-jayden-test-november-2026-data.js", import.meta.url), "utf8"), deckSandbox);
 globalThis.window = deckSandbox.window;
