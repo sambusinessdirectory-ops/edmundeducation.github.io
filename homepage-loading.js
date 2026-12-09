@@ -13,30 +13,35 @@
     elsie: 'homepage-elsie-loading-animated.svg?v=20261102-elsie1'
   };
   const animationUrl = animationUrls[variant] || animationUrls.eddy;
-  if (variant === 'elsie') {
-    if (window.EdmundUISounds?.play('/ui-sounds/elsie-loading.mp3')) {
-      // The shared player queues this until the first iPad interaction.
-    } else {
-      const sound = new Audio('/ui-sounds/elsie-loading.mp3');
-      sound.preload = 'auto';
-      sound.play().catch(() => {
-        let retried = false;
-        const retry = () => {
-          if (retried) return;
-          retried = true;
-          sound.play().catch(() => {});
-        };
-        document.addEventListener('pointerdown', retry, { once: true, capture: true });
-        document.addEventListener('keydown', retry, { once: true, capture: true });
-      });
-    }
+  // Loading effects must never wait in the shared queue after the loader ends.
+  const elsieSound = variant === 'elsie' ? new Audio('/ui-sounds/elsie-loading.mp3') : null;
+  if (elsieSound) { elsieSound.preload = 'auto'; elsieSound.playsInline = true; }
+  let loaderVisible = false;
+  let soundStarted = false;
+  let soundPending = false;
+  function playElsieSound() {
+    if (!elsieSound || !loaderVisible || soundStarted || soundPending) return;
+    try { if (localStorage.getItem('edmund-answer-sounds-v1') === 'off') return; } catch {}
+    soundPending = true;
+    const attempt = elsieSound.play();
+    Promise.resolve(attempt).then(() => {
+      soundPending = false;
+      soundStarted = true;
+      if (!loaderVisible) elsieSound.pause();
+    }).catch(() => { soundPending = false; });
   }
+  // Autoplay may be blocked; retry only while the animation is still visible.
+  const gestureEvents = ['pointerdown', 'touchend', 'keydown'];
+  if (elsieSound) gestureEvents.forEach(type => document.addEventListener(type, playElsieSound, { capture: true, passive: true }));
   let pageReady = document.readyState !== 'loading';
   let animationReady = false;
   let playbackStart = 0;
   let hideTimer;
 
   function hide() {
+    loaderVisible = false;
+    gestureEvents.forEach(type => document.removeEventListener(type, playElsieSound, true));
+    elsieSound?.pause();
     loader.classList.add('is-hidden');
     loader.setAttribute('aria-busy', 'false');
     window.setTimeout(() => {
@@ -57,6 +62,8 @@
     window.requestAnimationFrame(() => window.requestAnimationFrame(() => {
       animationReady = true;
       playbackStart = performance.now();
+      loaderVisible = true;
+      playElsieSound();
       scheduleHide();
     }));
   }

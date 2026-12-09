@@ -100,3 +100,7 @@ eddy-dialogue-crops/eddy-writing-ielts-process-dialogue.jpg
 eddy-dialogue-crops/eddy-writing-ielts-tables-dialogue.jpg
 eddy-dialogue-crops/eddy-writing-submission-dialogue.jpg
 paper3/2023-b2/assets/2023-b2-chef-hat.webp
+
+ui-sounds/bronze-trophy-obtained.mp3
+ui-sounds/homepage-login-success.mp3
+ui-sounds/eddy-armour-ready.mp3

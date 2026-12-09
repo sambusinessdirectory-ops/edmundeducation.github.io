@@ -27,6 +27,13 @@ test('uses the existing shared week-chart dialog controller', () => {
   assert.match(js, /if\(chart\.open\|\|chartOpening\|\|weekBookOpeningTimer\)return/);
 });
 
+test('keeps assigned-week animations connected while the book is opening', () => {
+  assert.match(js, /\(!chart\.open&&!chartOpening\)/);
+  assert.doesNotMatch(js, /\|\|!chart\.open\|\|state\.currentUser/);
+  assert.match(js, /chart\.addEventListener\('close',\(\)=>\{assignedWeekRequest\+\+;\}\)/);
+  assert.match(js, /drawAssignedWeekRing\(button\)/);
+});
+
 test('uses first-person Eddy hooves only in the centred full-page opening sequence', async () => {
   assert.match(html, /data-week-book-opening/);
   assert.match(html, /eddy-week-book-hooves-wide-v2\.webp/);
@@ -72,5 +79,5 @@ test('keeps safe-area spacing and hides behind the calendar backdrop', () => {
 
 test('cache-busts the centred opening assets together', () => {
   assert.match(html, /schedule-week-book-launcher\.css\?v=20261202-fullpage1/);
-  assert.match(html, /schedule-system\.js\?v=20261202-fullpage1/);
+  assert.match(html, /schedule-system\.js\?v=20261210-character-level-test1/);
 });

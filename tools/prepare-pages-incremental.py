@@ -12,6 +12,8 @@ from pathlib import Path, PurePosixPath
 
 ALWAYS_FULL = {
     ".gitmodules",
+    "schedule-character-level/eddy-level-adventure-v1.gif",
+    "schedule-character-level/eddy-level-classic-v1.gif",
     "ielts-reading-analysis-availability.js",
     "paper3/reader-batch.zip",
     "ielts-reading-analysis-loader.mjs",

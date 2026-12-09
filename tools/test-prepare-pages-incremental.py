@@ -105,6 +105,8 @@ class PreparePagesIncrementalTests(unittest.TestCase):
 
     def test_sensitive_publication_rules_require_full_build(self):
         for path in (
+            "schedule-character-level/eddy-level-adventure-v1.gif",
+            "schedule-character-level/eddy-level-classic-v1.gif",
             "paper3/reader-batch.zip",
             "ielts-reading-analysis-availability.js",
             "ielts-reading-analysis-data/locked.json",

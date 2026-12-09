@@ -417,7 +417,9 @@
     window.location.assign(target.href);
   }
 
-  const SUCCESSFUL_STUDENT_LOGIN_SOUND = "/shared-student-login-success.mp3?v=20261118-1";
+  const SUCCESSFUL_STUDENT_LOGIN_SOUND = isHomepage()
+    ? "/ui-sounds/homepage-login-success.mp3"
+    : "/shared-student-login-success.mp3?v=20261118-1";
   let pendingStudentLoginSound = null;
   let pendingStudentLoginTimer = 0;
 
