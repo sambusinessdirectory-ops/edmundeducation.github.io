@@ -25,6 +25,7 @@
   <link rel="stylesheet" href="eddy-schedule-homework-completion-dialogue.css?v=20261025-five1">
   <link rel="stylesheet" href="eddy-schedule-two-day-dialogue.css?v=20261026-1">
   <link rel="stylesheet" href="eddy-schedule-return-dialogue.css?v=20261026-1">
+  <link rel="stylesheet" href="schedule-character-level.css?v=20261210-test1">
   <script defer src="/pwa-register.js"></script>
   <style>
     @font-face {
@@ -2545,6 +2546,55 @@
         </div>
       </div>
 
+      <section class="character-level-panel" data-character-level hidden aria-labelledby="character-level-title">
+        <div class="character-level-stage" aria-label="Eddy 角色展示">
+          <div class="character-level-aura" aria-hidden="true"></div>
+          <img
+            class="character-level-eddy"
+            data-character-level-eddy
+            src="assets/schedule/eddy-level-classic-v1.gif"
+            alt="Eddy 學習夥伴"
+            width="512"
+            height="512"
+          >
+          <div class="character-level-mode" role="group" aria-label="Eddy 造型">
+            <button type="button" data-character-level-mode="classic" aria-pressed="true">經典模式</button>
+            <button type="button" data-character-level-mode="adventure" aria-pressed="false">冒險模式</button>
+          </div>
+        </div>
+
+        <div class="character-level-content">
+          <p class="character-level-kicker">EDDY COMPANION · 學習夥伴</p>
+          <div class="character-level-heading">
+            <div>
+              <h2 id="character-level-title"><span data-character-level-name>Test</span> 的冒險檔案</h2>
+              <p data-character-level-rank>初心學徒</p>
+            </div>
+            <span class="character-level-badge">LV. <strong data-character-level-number>1</strong></span>
+          </div>
+
+          <div class="character-level-progress-copy">
+            <strong>本級經驗</strong>
+            <span><b data-character-level-xp-current>0</b> / <b data-character-level-xp-next>100</b> XP</span>
+          </div>
+          <div class="character-level-progress" data-character-level-progress role="progressbar" aria-label="角色等級經驗" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <span data-character-level-progress-fill></span>
+          </div>
+
+          <div class="character-level-stats" aria-label="學習進度摘要">
+            <div><span>本週完成</span><strong data-character-level-week>0</strong></div>
+            <div><span>累計完成</span><strong data-character-level-total>0</strong></div>
+            <div><span>連續學習</span><strong><b data-character-level-streak>0</b> 日</strong></div>
+            <div><span>學習日數</span><strong><b data-character-level-days>0</b> 日</strong></div>
+          </div>
+
+          <div class="character-level-reward">
+            <span aria-hidden="true">✦</span>
+            <div><small>下一級獎勵預覽</small><strong data-character-level-reward>星光圍巾</strong></div>
+          </div>
+        </div>
+      </section>
+
       <div class="weekly-reflection-panels">
         <section class="daily-quote-panel" id="schedule-daily-quote" data-daily-quote aria-labelledby="daily-quote-title">
           <p class="reflection-kicker" id="daily-quote-title">QUOTE OF THE DAY · 每日名人語錄</p>
@@ -3003,7 +3053,7 @@
   <script defer src="eddy-schedule-incomplete-dialogue.js?v=20261127-sounds4"></script>
   <script defer src="eddy-schedule-self-rating-dialogue.js?v=20261101-motivation1"></script>
   <script defer src="eddy-schedule-return-dialogue.js?v=20261111-media1"></script>
-  <script type="module" src="schedule-system.js?v=20261210-week-markers1"></script>
+  <script type="module" src="schedule-system.js?v=20261210-character-level-test1"></script>
   <script src="student-activity-log.js?v=20260910-1"></script>
   <script defer src="schedule-toolbar.js?v=20261028-1"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
