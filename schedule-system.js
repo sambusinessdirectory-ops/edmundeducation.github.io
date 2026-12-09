@@ -91,6 +91,12 @@ import {
 
 const ADMIN_NAME = "Sam Admind Schedule";
 const SESSION_KEY = "edmund-schedule-session-v1";
+const CHARACTER_LEVEL_TEST_STUDENT_IDS = new Set(["9aa7f9cd-38b9-4c83-8014-b7a36b8d1342"]);
+const CHARACTER_LEVEL_MODE_STORAGE_PREFIX = "edmund-schedule-character-level-mode-v1";
+const CHARACTER_LEVEL_ASSETS = Object.freeze({
+  classic: "schedule-character-level/eddy-level-classic-v1.gif",
+  adventure: "schedule-character-level/eddy-level-adventure-v1.gif"
+});
 const MOTIVATION_PENDING_STORAGE_KEY = "edmund-schedule-motivation-pending-v1";
 const MOTIVATION_HIDDEN_STORAGE_PREFIX = "edmund-schedule-motivation-hidden-v1";
 const WELLBEING_PENDING_STORAGE_KEY = "edmund-schedule-wellbeing-pending-v1";
@@ -2764,9 +2770,13 @@ async function saveLanguageOpportunities() {
 function renderLearningDayCounters() {
   const show = state.currentUser?.role === "student";
   elements.learningDayCounters.hidden = !show;
-  if (!show) return;
+  if (!show) {
+    renderCharacterLevelView();
+    return;
+  }
   elements.dayStreak.textContent = String(state.learningDaySummary.streak || 0);
   elements.learningDays.textContent = String(state.learningDaySummary.total || 0);
+  renderCharacterLevelView();
 }
 
 async function loadLearningDayCounters() {
@@ -2881,6 +2891,86 @@ async function deleteLearningPurpose() {
   }
 }
 
+function characterLevelRank(level) {
+  if (level >= 30) return "學習大師";
+  if (level >= 20) return "英語勇者";
+  if (level >= 10) return "知識騎士";
+  if (level >= 5) return "勤學旅人";
+  return "初心學徒";
+}
+
+function characterLevelReward(level) {
+  const rewards = ["星光圍巾", "月紋徽章", "秘法書袋", "紫晶護符", "金羽披風"];
+  return rewards[Math.max(0, level - 1) % rewards.length];
+}
+
+function characterLevelModeStorageKey() {
+  return `${CHARACTER_LEVEL_MODE_STORAGE_PREFIX}:${state.currentUser?.id || "guest"}`;
+}
+
+function readCharacterLevelMode() {
+  try {
+    const value = localStorage.getItem(characterLevelModeStorageKey());
+    return Object.hasOwn(CHARACTER_LEVEL_ASSETS, value) ? value : "classic";
+  } catch {
+    return "classic";
+  }
+}
+
+function setCharacterLevelMode(mode, { persist = true } = {}) {
+  const normalized = Object.hasOwn(CHARACTER_LEVEL_ASSETS, mode) ? mode : "classic";
+  const image = document.querySelector("[data-character-level-eddy]");
+  if (image) image.src = CHARACTER_LEVEL_ASSETS[normalized];
+  document.querySelectorAll("[data-character-level-mode]").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.characterLevelMode === normalized));
+  });
+  if (!persist) return;
+  try {
+    localStorage.setItem(characterLevelModeStorageKey(), normalized);
+  } catch {
+    // The visual switch still works when storage is unavailable.
+  }
+}
+
+function renderCharacterLevelView() {
+  const panel = document.querySelector("[data-character-level]");
+  if (!panel) return;
+  const isTestStudent = state.currentUser?.role === "student"
+    && CHARACTER_LEVEL_TEST_STUDENT_IDS.has(String(state.currentUser.id));
+  panel.hidden = !isTestStudent;
+  if (!isTestStudent) return;
+
+  const metrics = state.weekPayload?.metrics || emptyWeekPayload().metrics;
+  const weekCompleted = Math.max(0, Number(metrics.weekCompleted) || 0);
+  const totalCompleted = Math.max(0, Number(metrics.totalCompleted) || 0);
+  const streak = Math.max(0, Number(state.learningDaySummary.streak) || 0);
+  const learningDays = Math.max(0, Number(state.learningDaySummary.total) || 0);
+  const totalXp = totalCompleted * 25 + learningDays * 10 + streak * 5;
+  const level = Math.floor(totalXp / 100) + 1;
+  const levelXp = totalXp % 100;
+  const setText = (selector, value) => {
+    const target = panel.querySelector(selector);
+    if (target) target.textContent = String(value);
+  };
+
+  setText("[data-character-level-name]", state.currentUser.name || "同學");
+  setText("[data-character-level-rank]", characterLevelRank(level));
+  setText("[data-character-level-number]", level);
+  setText("[data-character-level-xp-current]", levelXp);
+  setText("[data-character-level-xp-next]", 100);
+  setText("[data-character-level-week]", weekCompleted);
+  setText("[data-character-level-total]", totalCompleted);
+  setText("[data-character-level-streak]", streak);
+  setText("[data-character-level-days]", learningDays);
+  setText("[data-character-level-reward]", characterLevelReward(level + 1));
+
+  const progress = panel.querySelector("[data-character-level-progress]");
+  const fill = panel.querySelector("[data-character-level-progress-fill]");
+  progress?.setAttribute("aria-valuenow", String(levelXp));
+  if (fill) fill.style.width = `${levelXp}%`;
+  setCharacterLevelMode(readCharacterLevelMode(), { persist: false });
+}
+
 function renderMetrics() {
   if (!activeStudent()) {
     setMetricsUnavailable();
@@ -2892,6 +2982,7 @@ function renderMetrics() {
   elements.metricWeekCompleted.textContent = String(Number(metrics.weekCompleted) || 0);
   elements.metricTotalCompleted.textContent = String(Number(metrics.totalCompleted) || 0);
   renderHomeworkTypeDashboard(metrics.homeworkTypeCounts);
+  renderCharacterLevelView();
 }
 
 function setMetricsUnavailable() {
@@ -2900,6 +2991,7 @@ function setMetricsUnavailable() {
   elements.metricWeekCompleted.textContent = "—";
   elements.metricTotalCompleted.textContent = "—";
   renderHomeworkTypeDashboard();
+  renderCharacterLevelView();
 }
 
 function renderHomeworkTypeDashboard(rawCounts = {}) {
@@ -8930,6 +9022,12 @@ document.addEventListener("keydown", (event) => {
 
 document.addEventListener("copy", handleScheduleCopy);
 document.addEventListener("paste", handleSchedulePaste);
+
+document.querySelector("[data-character-level]")?.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-character-level-mode]");
+  if (!button || !CHARACTER_LEVEL_TEST_STUDENT_IDS.has(String(state.currentUser?.id))) return;
+  setCharacterLevelMode(button.dataset.characterLevelMode);
+});
 
 window.addEventListener("beforeunload", (event) => {
   if (!state.massEditMode || !state.massEditChanges.size) return;
