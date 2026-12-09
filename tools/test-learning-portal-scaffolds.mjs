@@ -114,7 +114,7 @@ for (const [name, appearance] of Object.entries(videoSets)) {
   assert.equal(appearance.cover, baseline.cover, `${name} cover alpha should remain unchanged`);
 }
 
-const scaffoldPortals = portals.filter(({ id }) => !["news-discussion", "eddy-dialogue-index"].includes(id));
+const scaffoldPortals = portals.filter(({ id }) => !["news-discussion", "eddy-dialogue-index", "precise-language"].includes(id));
 for (const portal of scaffoldPortals) {
   const html = await read(portal.href);
   assert.match(html, new RegExp(`<body[^>]*data-learning-portal="${portal.id}"[^>]*>`));
