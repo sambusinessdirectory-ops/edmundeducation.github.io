@@ -3,42 +3,1054 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes, viewport-fit=cover">
-  <meta name="description" content="EdmundEducation Precise Language 精準措詞系統學生入口。">
-  <meta name="theme-color" content="#9b3d2f">
+  <meta name="description" content="EdmundEducation 精準英文試驗練習：診斷、理解、修正及跨主題遷移。">
+  <meta name="theme-color" content="#163247">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <title>Precise Language｜精準措詞系統｜EdmundEducation</title>
+  <meta name="apple-mobile-web-app-title" content="精準英文">
+  <title>精準英文試驗練習｜Precise Language｜EdmundEducation</title>
   <link rel="canonical" href="https://edmundeducation.com/precise-language-system.html">
   <link rel="manifest" href="/pwa-manifests/precise-language.webmanifest">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="apple-touch-icon" sizes="167x167" href="/assets/icons/apple-touch-icon-167x167.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
   <link rel="stylesheet" href="/pwa-ui.css">
   <script defer src="/pwa-register.js"></script>
-  <link rel="stylesheet" href="learning-portal-scaffold.css?v=20260908-loading1">
   <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
-<link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
-  <meta name="apple-mobile-web-app-title" content="精準措詞">
+  <style>
+    :root {
+      --ink: #13283a;
+      --muted: #5f6f7b;
+      --paper: #fffdf9;
+      --canvas: #edf4f4;
+      --navy: #163247;
+      --navy-2: #244f62;
+      --coral: #d75f4a;
+      --coral-dark: #a63d31;
+      --gold: #ecb657;
+      --mint: #d8eee8;
+      --blue-soft: #e7f0f6;
+      --border: #cfdcde;
+      --good: #197557;
+      --bad: #b33e36;
+      --shadow: 0 18px 55px rgba(19, 40, 58, .13);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 8%, rgba(236, 182, 87, .22), transparent 28rem),
+        radial-gradient(circle at 93% 21%, rgba(69, 139, 148, .18), transparent 30rem),
+        var(--canvas);
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    button, textarea, input { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button { color: inherit; }
+
+    :focus-visible {
+      outline: 3px solid #f2a93b;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: fixed;
+      z-index: 9999;
+      left: 1rem;
+      top: -5rem;
+      padding: .7rem 1rem;
+      color: #fff;
+      background: var(--navy);
+      border-radius: .7rem;
+    }
+
+    .skip-link:focus { top: 1rem; }
+
+    .edmund-system-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 253, 249, .94);
+      border-bottom: 1px solid rgba(19, 40, 58, .12);
+      backdrop-filter: blur(16px);
+    }
+
+    .edmund-system-header__inner {
+      max-width: 1180px;
+      min-height: 70px;
+      margin: 0 auto;
+      padding: .65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .edmund-system-switcher__trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      border: 0;
+      padding: .4rem;
+      background: transparent;
+      border-radius: .75rem;
+      cursor: pointer;
+    }
+
+    .edmund-system-switcher__logo {
+      width: 43px;
+      height: 43px;
+      object-fit: contain;
+    }
+
+    .edmund-system-switcher__copy {
+      display: grid;
+      text-align: left;
+      line-height: 1.15;
+    }
+
+    .edmund-system-switcher__copy strong { font-size: .98rem; }
+    .edmund-system-switcher__copy small { margin-top: .2rem; color: var(--muted); font-size: .76rem; }
+    .edmund-system-switcher__chevron { color: var(--muted); }
+
+    .home-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: .55rem .9rem;
+      color: var(--navy);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: #fff;
+      text-decoration: none;
+      font-weight: 750;
+    }
+
+    .page-shell {
+      width: min(1120px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 3rem 0 5rem;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(280px, .7fr);
+      gap: 1.5rem;
+      align-items: stretch;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-copy, .hero-map, .exercise-card {
+      border: 1px solid rgba(19, 40, 58, .12);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-copy {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(1.6rem, 4vw, 3.4rem);
+      color: #fff;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, .08), transparent 42%),
+        linear-gradient(135deg, var(--navy), var(--navy-2));
+    }
+
+    .hero-copy::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      right: -70px;
+      bottom: -105px;
+      border: 36px solid rgba(255,255,255,.08);
+      border-radius: 50%;
+    }
+
+    .eyebrow {
+      margin: 0 0 .55rem;
+      color: #ffe0a7;
+      font-size: .82rem;
+      font-weight: 850;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 16ch;
+      margin: 0;
+      font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+      font-size: clamp(2.25rem, 6vw, 4.65rem);
+      line-height: 1.04;
+      letter-spacing: -.04em;
+    }
+
+    .hero-lead {
+      max-width: 44rem;
+      margin: 1.25rem 0 0;
+      color: rgba(255,255,255,.84);
+      font-size: 1.05rem;
+    }
+
+    .hero-map {
+      padding: 1.4rem;
+      background: rgba(255,253,249,.92);
+    }
+
+    .hero-map h2 { margin: 0 0 .35rem; font-size: 1.1rem; }
+    .hero-map > p { margin: 0 0 1rem; color: var(--muted); font-size: .92rem; }
+
+    .pillar-list {
+      display: grid;
+      gap: .65rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .pillar-list li {
+      display: grid;
+      grid-template-columns: 2.1rem 1fr;
+      gap: .7rem;
+      align-items: center;
+      padding: .65rem .75rem;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    .pillar-list span {
+      display: grid;
+      place-items: center;
+      width: 2.1rem;
+      height: 2.1rem;
+      border-radius: 10px;
+      color: #fff;
+      background: var(--navy);
+      font-weight: 900;
+    }
+
+    .pillar-list strong { display: block; line-height: 1.25; }
+    .pillar-list small { color: var(--muted); font-size: .78rem; }
+
+    .exercise-card {
+      overflow: hidden;
+      background: var(--paper);
+    }
+
+    .exercise-topbar {
+      padding: 1rem clamp(1rem, 3vw, 2rem);
+      color: #fff;
+      background: #102838;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .exercise-topbar strong { font-size: 1.04rem; }
+    .exercise-topbar span { color: rgba(255,255,255,.72); font-size: .88rem; }
+
+    .stepper {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: #f4f7f6;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .step-button {
+      position: relative;
+      min-height: 70px;
+      padding: .8rem .45rem;
+      border: 0;
+      border-right: 1px solid var(--border);
+      color: var(--muted);
+      background: transparent;
+      cursor: default;
+      font-weight: 760;
+    }
+
+    .step-button:last-child { border-right: 0; }
+    .step-button small { display: block; margin-bottom: .1rem; font-size: .72rem; font-weight: 800; }
+
+    .step-button.is-active {
+      color: var(--navy);
+      background: #fff;
+    }
+
+    .step-button.is-active::after,
+    .step-button.is-done::after {
+      content: "";
+      position: absolute;
+      left: 12%;
+      right: 12%;
+      bottom: 0;
+      height: 4px;
+      border-radius: 4px 4px 0 0;
+      background: var(--coral);
+    }
+
+    .step-button.is-done { color: var(--good); cursor: pointer; }
+
+    .stage {
+      min-height: 620px;
+      padding: clamp(1.2rem, 4vw, 2.8rem);
+    }
+
+    .stage-panel { display: none; animation: stage-in .32s ease both; }
+    .stage-panel.is-active { display: block; }
+
+    @keyframes stage-in {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .stage-kicker {
+      margin: 0 0 .35rem;
+      color: var(--coral-dark);
+      font-size: .79rem;
+      font-weight: 900;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+
+    .stage h2 {
+      margin: 0;
+      font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+      font-size: clamp(1.65rem, 4vw, 2.5rem);
+      line-height: 1.25;
+    }
+
+    .stage-intro { max-width: 48rem; margin: .7rem 0 1.4rem; color: var(--muted); }
+
+    .context-card {
+      margin: 1.2rem 0;
+      padding: 1rem 1.1rem;
+      color: #3e5361;
+      background: var(--blue-soft);
+      border-left: 5px solid #5d91ae;
+      border-radius: 8px 15px 15px 8px;
+    }
+
+    .context-card strong { color: var(--navy); }
+
+    .sentence-card {
+      margin: 1.25rem 0;
+      padding: clamp(1.1rem, 3vw, 1.7rem);
+      background: #fff;
+      border: 2px solid var(--border);
+      border-radius: 20px;
+    }
+
+    .sentence-label {
+      display: block;
+      margin-bottom: .65rem;
+      color: var(--muted);
+      font-size: .78rem;
+      font-weight: 850;
+      letter-spacing: .06em;
+    }
+
+    .sentence-text {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.25rem, 3.5vw, 1.85rem);
+      line-height: 1.55;
+    }
+
+    .sentence-part {
+      display: inline;
+      margin: 0 .1rem;
+      padding: .15rem .25rem;
+      border: 0;
+      border-radius: .35rem;
+      background: transparent;
+      cursor: pointer;
+      font: inherit;
+      text-align: left;
+    }
+
+    .sentence-part:hover { background: #fff1d5; }
+    .sentence-part.is-selected { color: #812b23; background: #ffe0d8; box-shadow: 0 0 0 2px #e47a69; }
+
+    .question-block {
+      margin-top: 1.4rem;
+      padding-top: 1.35rem;
+      border-top: 1px dashed var(--border);
+    }
+
+    .question-title { margin: 0 0 .8rem; font-weight: 850; }
+
+    .choice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .75rem;
+    }
+
+    .choice {
+      min-height: 74px;
+      padding: .85rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: #fff;
+      text-align: left;
+      cursor: pointer;
+      transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+    }
+
+    .choice:hover { transform: translateY(-2px); border-color: #8caeb5; box-shadow: 0 8px 18px rgba(19,40,58,.08); }
+    .choice strong { display: block; color: var(--ink); }
+    .choice small { display: block; margin-top: .15rem; color: var(--muted); font-size: .8rem; }
+    .choice.is-correct { border-color: #58a88b; background: #eaf7f1; box-shadow: 0 0 0 2px rgba(25,117,87,.13); }
+    .choice.is-wrong { border-color: #d77c75; background: #fff0ee; }
+
+    .feedback {
+      min-height: 1.8rem;
+      margin: .9rem 0 0;
+      color: var(--muted);
+      font-weight: 690;
+    }
+
+    .feedback.good { color: var(--good); }
+    .feedback.bad { color: var(--bad); }
+
+    .primary-button, .secondary-button {
+      min-height: 48px;
+      padding: .72rem 1.15rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 850;
+    }
+
+    .primary-button {
+      color: #fff;
+      border: 1px solid var(--coral-dark);
+      background: var(--coral);
+      box-shadow: 0 8px 20px rgba(166,61,49,.18);
+    }
+
+    .primary-button:hover { background: var(--coral-dark); }
+    .primary-button:disabled { cursor: not-allowed; opacity: .42; box-shadow: none; }
+
+    .secondary-button {
+      color: var(--navy);
+      border: 1px solid var(--border);
+      background: #fff;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .7rem;
+      align-items: center;
+      margin-top: 1.4rem;
+    }
+
+    .reader-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+
+    .reader-card {
+      position: relative;
+      min-height: 145px;
+      padding: 1.1rem 1.1rem 1.1rem 4.4rem;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+
+    .reader-avatar {
+      position: absolute;
+      left: 1rem;
+      top: 1.1rem;
+      display: grid;
+      place-items: center;
+      width: 2.7rem;
+      height: 2.7rem;
+      color: #fff;
+      background: var(--navy-2);
+      border-radius: 50%;
+      font-weight: 900;
+    }
+
+    .reader-card strong { display: block; margin-bottom: .35rem; }
+    .reader-card p { margin: 0; color: #4f606b; }
+
+    .reveal-card {
+      margin-top: 1rem;
+      padding: 1rem 1.1rem;
+      background: #fff7e7;
+      border: 1px solid #e9c783;
+      border-radius: 16px;
+    }
+
+    .reveal-card[hidden] { display: none; }
+    .reveal-card strong { color: #7e5420; }
+    .reveal-card p { margin: .35rem 0 0; }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .65rem;
+      margin: 1rem 0;
+    }
+
+    .chip {
+      padding: .58rem .82rem;
+      border: 1px solid #9fb6bb;
+      border-radius: 999px;
+      background: #fff;
+      cursor: pointer;
+      font-weight: 760;
+    }
+
+    .chip.is-selected { color: #fff; border-color: var(--navy); background: var(--navy); }
+
+    .editor-label {
+      display: block;
+      margin: 1.2rem 0 .45rem;
+      font-weight: 850;
+    }
+
+    .sentence-editor {
+      width: 100%;
+      min-height: 125px;
+      resize: vertical;
+      padding: 1rem;
+      color: var(--ink);
+      background: #fff;
+      border: 2px solid #aebfc3;
+      border-radius: 16px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.12rem;
+      line-height: 1.55;
+    }
+
+    .defence-panel {
+      margin-top: 1rem;
+      padding: 1rem;
+      background: var(--mint);
+      border: 1px solid #9bc9ba;
+      border-radius: 18px;
+    }
+
+    .defence-panel[hidden] { display: none; }
+    .defence-panel h3 { margin: 0 0 .25rem; font-size: 1.05rem; }
+    .defence-panel p { margin: 0 0 .7rem; color: #45645a; }
+
+    .defence-chip {
+      padding: .62rem .8rem;
+      border: 1px solid #7caf9d;
+      border-radius: 12px;
+      background: rgba(255,255,255,.74);
+      cursor: pointer;
+      font-weight: 760;
+    }
+
+    .defence-chip.is-selected { color: #fff; border-color: var(--good); background: var(--good); }
+
+    .fact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: .75rem;
+      margin: 1rem 0;
+    }
+
+    .fact-card {
+      padding: .9rem;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+    }
+
+    .fact-card small { display: block; color: var(--muted); font-size: .78rem; }
+    .fact-card strong { display: block; margin-top: .15rem; color: var(--navy); }
+
+    .check-list {
+      display: grid;
+      gap: .5rem;
+      margin: 1rem 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .check-list li {
+      padding: .65rem .75rem;
+      background: #f4f6f5;
+      border-radius: 11px;
+    }
+
+    .check-list li::before { content: "○"; margin-right: .55rem; color: var(--muted); font-weight: 900; }
+    .check-list li.pass { color: var(--good); background: #eaf7f1; }
+    .check-list li.pass::before { content: "✓"; color: var(--good); }
+    .check-list li.fail { color: var(--bad); background: #fff0ee; }
+    .check-list li.fail::before { content: "!"; color: var(--bad); }
+
+    .completion {
+      margin-top: 1.2rem;
+      padding: 1.25rem;
+      color: #fff;
+      background: linear-gradient(135deg, #176449, #27826a);
+      border-radius: 20px;
+    }
+
+    .completion[hidden] { display: none; }
+    .completion h3 { margin: 0; font-size: 1.25rem; }
+    .completion p { margin: .35rem 0 0; color: rgba(255,255,255,.84); }
+
+    .pilot-note {
+      margin-top: 1.25rem;
+      padding: 1rem 1.1rem;
+      color: #52636e;
+      background: rgba(255,255,255,.72);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      font-size: .9rem;
+    }
+
+    .pilot-note strong { color: var(--ink); }
+
+    @media (max-width: 760px) {
+      .page-shell { width: min(100% - 1rem, 1120px); padding-top: 1rem; }
+      .hero { grid-template-columns: 1fr; }
+      .hero-copy, .hero-map, .exercise-card { border-radius: 20px; }
+      .choice-grid, .reader-grid, .fact-grid { grid-template-columns: 1fr; }
+      .step-button { min-height: 63px; font-size: .82rem; }
+      .stage { min-height: 720px; }
+      .edmund-system-switcher__copy small { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+    }
+  </style>
 </head>
 <body data-learning-portal="precise-language">
-  <a class="learning-portal-skip" href="#learning-portal-main">跳至主要內容</a>
+  <a class="skip-link" href="#pilot-exercise">跳至試驗練習</a>
   <header class="edmund-system-header">
     <div class="edmund-system-header__inner">
       <div class="edmund-system-switcher" data-edmund-system-switcher data-system="precise-language">
-        <button class="edmund-system-switcher__trigger" type="button" data-system-switcher-trigger aria-label="開啟 EdmundEducation 系統快速切換"><img class="edmund-system-switcher__logo" src="Company Logo for Cover Page.png" alt=""><span class="edmund-system-switcher__copy"><strong>EdmundEducation</strong><small>Precise Language</small></span><span class="edmund-system-switcher__chevron" aria-hidden="true">⌄</span></button>
+        <button class="edmund-system-switcher__trigger" type="button" data-system-switcher-trigger aria-label="開啟 EdmundEducation 系統快速切換">
+          <img class="edmund-system-switcher__logo" src="Company Logo for Cover Page.png" alt="">
+          <span class="edmund-system-switcher__copy"><strong>EdmundEducation</strong><small>Precise Language · 試驗版</small></span>
+          <span class="edmund-system-switcher__chevron" aria-hidden="true">⌄</span>
+        </button>
       </div>
-      <div class="edmund-system-header__actions"><span class="connection-pill" data-connection-status data-state="checking">正在連接</span><span class="user-pill" data-user-pill hidden></span><button class="learning-portal-header-button" type="button" data-logout hidden>登出</button></div>
+      <a class="home-link" href="/">返回主頁</a>
     </div>
   </header>
-  <main class="learning-portal-shell" id="learning-portal-main" data-learning-portal-root></main>
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="supabase-config.js"></script>
-  <script src="learning-portal-config.js?v=20260812-1"></script>
-  <script src="eddy-global-dialogues.js?v=20261027-homeonly1"></script><script src="shared-system-nav.js?v=20261128-no-transition3"></script>
-  <script src="learning-portal-scaffold.js?v=20261127-login2"></script>
-<script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
+
+  <main class="page-shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Pilot Exercise · 試驗練習</p>
+        <h1 id="page-title">精準英文<br>練習室</h1>
+        <p class="hero-lead">不是做九道重複選擇題，而是在一個連續任務中完成診斷、理解、修正及跨主題遷移。這個試驗版約需 5–8 分鐘。</p>
+      </div>
+      <aside class="hero-map" aria-label="四種精準英文檢查方法">
+        <h2>四種檢查方法</h2>
+        <p>先找出讀者需要猜測的地方，再選擇合適工具。</p>
+        <ol class="pillar-list">
+          <li><span>名</span><div><strong>名稱要清楚</strong><small>誰、甚麼、哪一個？</small></div></li>
+          <li><span>界</span><div><strong>界線要清楚</strong><small>多少、多久、適用於誰？</small></div></li>
+          <li><span>連</span><div><strong>連結要清楚</strong><small>因果、條件及步驟是否成立？</small></div></li>
+          <li><span>準</span><div><strong>程度要準確</strong><small>證據足以支持多強的語氣？</small></div></li>
+        </ol>
+      </aside>
+    </section>
+
+    <section class="exercise-card" id="pilot-exercise" aria-labelledby="exercise-title">
+      <div class="exercise-topbar">
+        <strong id="exercise-title">試驗任務：抽象句子變具體</strong>
+        <span>1 個原例句 · 1 個跨主題遷移</span>
+      </div>
+
+      <nav class="stepper" aria-label="練習進度">
+        <button class="step-button is-active" type="button" data-step-button="0" aria-current="step"><small>01</small>診斷</button>
+        <button class="step-button" type="button" data-step-button="1"><small>02</small>理解</button>
+        <button class="step-button" type="button" data-step-button="2"><small>03</small>修正</button>
+        <button class="step-button" type="button" data-step-button="3"><small>04</small>遷移</button>
+      </nav>
+
+      <div class="stage">
+        <section class="stage-panel is-active" data-stage="0" aria-labelledby="stage-0-title">
+          <p class="stage-kicker">診斷 · Spot & Classify</p>
+          <h2 id="stage-0-title">讀者需要猜甚麼？</h2>
+          <p class="stage-intro">先閱讀背景，再按一下你認為不夠精準的部分。這一次點選同時完成「找出問題位置」。</p>
+
+          <div class="context-card"><strong>寫作背景：</strong>學生正在討論學校應如何處理學生使用人工智能完成習作的問題。</div>
+
+          <div class="sentence-card">
+            <span class="sentence-label">學生原句</span>
+            <p class="sentence-text" aria-label="Therefore, education is more important.">
+              <button class="sentence-part" type="button" data-spot="connector">Therefore,</button>
+              <button class="sentence-part" type="button" data-spot="target">education is more important.</button>
+            </p>
+          </div>
+
+          <div class="question-block" data-category-block hidden>
+            <p class="question-title">你會使用哪一種精準工具？</p>
+            <div class="choice-grid">
+              <button class="choice" type="button" data-category="name"><strong>名稱要清楚</strong><small>句子沒有說清楚「教甚麼」或「比甚麼重要」</small></button>
+              <button class="choice" type="button" data-category="bound"><strong>界線要清楚</strong><small>句子的數量、頻率或適用範圍太闊</small></button>
+              <button class="choice" type="button" data-category="link"><strong>連結要清楚</strong><small>句子的因果、條件或步驟不成立</small></button>
+              <button class="choice" type="button" data-category="calibrate"><strong>程度要準確</strong><small>句子的語氣比證據所支持的程度更強</small></button>
+              <button class="choice" type="button" data-category="none"><strong>句子已夠精準</strong><small>讀者毋須補充資料也能確定作者意思</small></button>
+            </div>
+          </div>
+
+          <p class="feedback" data-feedback="spot" aria-live="polite">請先按一下原句中不夠精準的部分。</p>
+          <div class="actions"><button class="primary-button" type="button" data-next="1" disabled>看看兩位讀者的理解</button></div>
+        </section>
+
+        <section class="stage-panel" data-stage="1" aria-labelledby="stage-1-title">
+          <p class="stage-kicker">理解 · Reader Effect & Writing Trap</p>
+          <h2 id="stage-1-title">同一句話，兩位讀者想到不同意思</h2>
+          <p class="stage-intro">我們不猜作者的心理，而是觀察句子令讀者產生甚麼問題。</p>
+
+          <div class="sentence-card">
+            <span class="sentence-label">學生原句</span>
+            <p class="sentence-text">Therefore, education is more important.</p>
+          </div>
+
+          <div class="reader-grid">
+            <article class="reader-card"><span class="reader-avatar" aria-hidden="true">甲</span><strong>讀者甲</strong><p>「意思是教育比全面禁止 AI 更重要嗎？」</p></article>
+            <article class="reader-card"><span class="reader-avatar" aria-hidden="true">乙</span><strong>讀者乙</strong><p>「還是說教授查證資料，比教學生使用 AI 更重要？」</p></article>
+          </div>
+
+          <div class="question-block">
+            <p class="question-title">兩位讀者的分歧，顯示原句欠缺甚麼？</p>
+            <div class="choice-grid">
+              <button class="choice" type="button" data-effect="missing"><strong>欠缺具體內容及比較對象</strong><small>讀者不知道要教甚麼，也不知道「更重要」是跟甚麼比較</small></button>
+              <button class="choice" type="button" data-effect="number"><strong>欠缺準確百分比</strong><small>必須加入統計數字，句子才算精準</small></button>
+              <button class="choice" type="button" data-effect="grammar"><strong>只欠缺文法修正</strong><small>句子的意思本來已經完全清楚</small></button>
+              <button class="choice" type="button" data-effect="tone"><strong>語氣不夠強烈</strong><small>應加入 definitely 或 extremely 加強立場</small></button>
+            </div>
+          </div>
+
+          <div class="reveal-card" data-trap-reveal hidden>
+            <strong>可能的寫作陷阱</strong>
+            <p>作者可能使用「education」這個聽起來重要的抽象大詞，卻沒有把心中的具體內容寫出來。這是可能的寫作習慣，不是對作者心理的判斷。</p>
+          </div>
+
+          <p class="feedback" data-feedback="effect" aria-live="polite">請選擇讀者真正需要猜測的資料。</p>
+          <div class="actions"><button class="secondary-button" type="button" data-back="0">返回診斷</button><button class="primary-button" type="button" data-next="2" disabled>開始句子手術</button></div>
+        </section>
+
+        <section class="stage-panel" data-stage="2" aria-labelledby="stage-2-title">
+          <p class="stage-kicker">修正 · Strategy, Revision & Defence</p>
+          <h2 id="stage-2-title">先選修正材料，再動手改句</h2>
+          <p class="stage-intro">按下兩項必要資料。這個動作同時代表你已選擇修正策略，不需要再做一題選擇題。</p>
+
+          <div class="question-block">
+            <p class="question-title">這句話必須補上哪些資料？</p>
+            <div class="chip-grid" aria-label="修正材料">
+              <button class="chip" type="button" data-detail="teach">具體教甚麼</button>
+              <button class="chip" type="button" data-detail="compare">跟哪個做法比較</button>
+              <button class="chip" type="button" data-detail="percentage">一個百分比</button>
+              <button class="chip" type="button" data-detail="adjective">一個更強烈的形容詞</button>
+            </div>
+          </div>
+
+          <label class="editor-label" for="source-revision">你的英文修訂</label>
+          <textarea class="sentence-editor" id="source-revision" spellcheck="true">Therefore, education is more important.</textarea>
+
+          <div class="actions">
+            <button class="secondary-button" type="button" data-use-model>以所選材料組合句子</button>
+            <button class="primary-button" type="button" data-check-revision>檢查修訂</button>
+          </div>
+          <p class="feedback" data-feedback="revision" aria-live="polite">先選擇修正材料，然後改寫英文句子。</p>
+
+          <div class="defence-panel" data-defence-panel hidden>
+            <h3>為你的修訂辯護</h3>
+            <p>按下修訂真正做到的三件事。這是「解釋為何更好」，不是另一組 MC。</p>
+            <div class="chip-grid">
+              <button class="defence-chip" type="button" data-defence="content">指出學生要學會解釋及查證</button>
+              <button class="defence-chip" type="button" data-defence="comparison">寫出與「單純禁止 AI」的比較</button>
+              <button class="defence-chip" type="button" data-defence="meaning">保留原本重視教育的立場</button>
+            </div>
+          </div>
+
+          <div class="actions"><button class="secondary-button" type="button" data-back="1">返回理解</button><button class="primary-button" type="button" data-next="3" disabled>進入跨主題遷移</button></div>
+        </section>
+
+        <section class="stage-panel" data-stage="3" aria-labelledby="stage-3-title">
+          <p class="stage-kicker">遷移 · Far Transfer</p>
+          <h2 id="stage-3-title">換主題、換文體，但使用同一條規則</h2>
+          <p class="stage-intro">這次不是教育議論文，而是公司內部項目報告。請把抽象的「greatly improved」改成有時間及可觀察結果的句子。</p>
+
+          <div class="context-card"><strong>文體：</strong>公司內部項目報告　<strong>主題：</strong>預約系統效率</div>
+
+          <div class="sentence-card">
+            <span class="sentence-label">待修訂句子</span>
+            <p class="sentence-text">The new booking system greatly improved office operations.</p>
+          </div>
+
+          <p class="question-title">報告提供的資料</p>
+          <div class="fact-grid">
+            <div class="fact-card"><small>觀察時段</small><strong>啟用後首月</strong></div>
+            <div class="fact-card"><small>原來平均時間</small><strong>每次 8 分鐘</strong></div>
+            <div class="fact-card"><small>新平均時間</small><strong>每次 5 分鐘</strong></div>
+          </div>
+
+          <label class="editor-label" for="transfer-revision">你的英文修訂</label>
+          <textarea class="sentence-editor" id="transfer-revision" spellcheck="true">The new booking system greatly improved office operations.</textarea>
+
+          <div class="actions">
+            <button class="primary-button" type="button" data-check-transfer>檢查遷移</button>
+            <button class="secondary-button" type="button" data-show-transfer-model>查看示範修訂</button>
+          </div>
+
+          <ul class="check-list" data-transfer-checks aria-live="polite">
+            <li data-transfer-check="time">加入觀察時段</li>
+            <li data-transfer-check="metric">加入 8 分鐘及 5 分鐘</li>
+            <li data-transfer-check="direction">清楚表達時間下降</li>
+            <li data-transfer-check="vague">移除抽象的 greatly improved</li>
+          </ul>
+          <p class="feedback" data-feedback="transfer" aria-live="polite">請使用資料卡，把抽象評價改成可觀察的結果。</p>
+
+          <div class="reveal-card" data-transfer-model hidden>
+            <strong>示範修訂</strong>
+            <p lang="en">During its first month, the new booking system reduced the average appointment-processing time from eight minutes to five.</p>
+          </div>
+
+          <div class="completion" data-completion hidden>
+            <h3>你已完成試驗練習</h3>
+            <p>你完成了找出問題、分類、理解讀者影響、辨認寫作陷阱、選擇策略、修訂、辯護，以及跨主題遷移。</p>
+          </div>
+
+          <div class="actions"><button class="secondary-button" type="button" data-back="2">返回修正</button><button class="secondary-button" type="button" data-restart>重新開始</button></div>
+        </section>
+      </div>
+    </section>
+
+    <aside class="pilot-note"><strong>這是試驗版。</strong>目前只包含一個完整任務，用來測試內容密度、操作節奏、繁體中文說明及跨主題遷移是否合適；不會記錄或上載學生答案。</aside>
+  </main>
+
+  <script src="shared-system-nav.js?v=20261128-no-transition3"></script>
+  <script>
+    (() => {
+      const modelRevision = 'Teaching students to explain and check their own work matters more than simply banning AI.';
+      const transferModel = 'During its first month, the new booking system reduced the average appointment-processing time from eight minutes to five.';
+      const state = {
+        current: 0,
+        highest: 0,
+        spotted: false,
+        category: false,
+        effect: false,
+        details: new Set(),
+        revision: false,
+        defence: new Set(),
+        transfer: false
+      };
+
+      const stages = [...document.querySelectorAll('[data-stage]')];
+      const stepButtons = [...document.querySelectorAll('[data-step-button]')];
+      const spotFeedback = document.querySelector('[data-feedback="spot"]');
+      const categoryBlock = document.querySelector('[data-category-block]');
+      const sourceEditor = document.querySelector('#source-revision');
+      const transferEditor = document.querySelector('#transfer-revision');
+
+      function setFeedback(element, message, kind = '') {
+        element.textContent = message;
+        element.classList.remove('good', 'bad');
+        if (kind) element.classList.add(kind);
+      }
+
+      function showStage(index) {
+        if (index > state.highest) return;
+        state.current = index;
+        stages.forEach((stage, stageIndex) => stage.classList.toggle('is-active', stageIndex === index));
+        stepButtons.forEach((button, buttonIndex) => {
+          button.classList.toggle('is-active', buttonIndex === index);
+          button.classList.toggle('is-done', buttonIndex < state.highest || (buttonIndex < index));
+          if (buttonIndex === index) button.setAttribute('aria-current', 'step');
+          else button.removeAttribute('aria-current');
+        });
+        document.querySelector('#pilot-exercise').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      function unlock(index) {
+        state.highest = Math.max(state.highest, index);
+        stepButtons.forEach((button, buttonIndex) => button.classList.toggle('is-done', buttonIndex < state.highest));
+      }
+
+      function updateFirstNext() {
+        document.querySelector('[data-next="1"]').disabled = !(state.spotted && state.category);
+      }
+
+      document.querySelectorAll('[data-spot]').forEach(button => {
+        button.addEventListener('click', () => {
+          document.querySelectorAll('[data-spot]').forEach(item => item.classList.remove('is-selected'));
+          if (button.dataset.spot === 'target') {
+            button.classList.add('is-selected');
+            state.spotted = true;
+            categoryBlock.hidden = false;
+            setFeedback(spotFeedback, '找對了：education 及 more important 都沒有寫出具體內容。現在選擇精準工具。', 'good');
+          } else {
+            state.spotted = false;
+            categoryBlock.hidden = true;
+            state.category = false;
+            setFeedback(spotFeedback, 'Therefore 表示結論關係；真正需要讀者猜測的是後面的抽象內容。', 'bad');
+          }
+          updateFirstNext();
+        });
+      });
+
+      document.querySelectorAll('[data-category]').forEach(button => {
+        button.addEventListener('click', () => {
+          document.querySelectorAll('[data-category]').forEach(item => item.classList.remove('is-correct', 'is-wrong'));
+          if (button.dataset.category === 'name') {
+            button.classList.add('is-correct');
+            state.category = true;
+            setFeedback(spotFeedback, '正確：首要問題是沒有「點名」教育的具體內容及比較對象。句子也有次要的連結問題，但先處理主要問題。', 'good');
+          } else {
+            button.classList.add('is-wrong');
+            state.category = false;
+            setFeedback(spotFeedback, '再想一想：這裏沒有數字或證據問題；讀者首先不知道 education 具體指甚麼。', 'bad');
+          }
+          updateFirstNext();
+        });
+      });
+
+      document.querySelectorAll('[data-effect]').forEach(button => {
+        button.addEventListener('click', () => {
+          document.querySelectorAll('[data-effect]').forEach(item => item.classList.remove('is-correct', 'is-wrong'));
+          const feedback = document.querySelector('[data-feedback="effect"]');
+          if (button.dataset.effect === 'missing') {
+            button.classList.add('is-correct');
+            state.effect = true;
+            document.querySelector('[data-trap-reveal]').hidden = false;
+            document.querySelector('[data-next="2"]').disabled = false;
+            setFeedback(feedback, '正確：讀者要補出「教甚麼」和「與甚麼比較」，所以可能得到不同解讀。', 'good');
+          } else {
+            button.classList.add('is-wrong');
+            state.effect = false;
+            document.querySelector('[data-trap-reveal]').hidden = true;
+            document.querySelector('[data-next="2"]').disabled = true;
+            setFeedback(feedback, '這個選項沒有解釋兩位讀者為何會得到不同意思。', 'bad');
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-detail]').forEach(button => {
+        button.addEventListener('click', () => {
+          const value = button.dataset.detail;
+          if (state.details.has(value)) state.details.delete(value);
+          else state.details.add(value);
+          button.classList.toggle('is-selected', state.details.has(value));
+          const correct = state.details.has('teach') && state.details.has('compare');
+          const hasWrong = state.details.has('percentage') || state.details.has('adjective');
+          const feedback = document.querySelector('[data-feedback="revision"]');
+          if (correct && !hasWrong) setFeedback(feedback, '材料正確：現在把具體學習內容及比較對象寫進英文句子。', 'good');
+          else if (hasWrong) setFeedback(feedback, '加入數字或更強烈形容詞不會填補句子的意思空缺。', 'bad');
+          else setFeedback(feedback, '還需要選出兩項真正能填補意思空缺的資料。');
+        });
+      });
+
+      document.querySelector('[data-use-model]').addEventListener('click', () => {
+        if (!(state.details.has('teach') && state.details.has('compare')) || state.details.has('percentage') || state.details.has('adjective')) {
+          setFeedback(document.querySelector('[data-feedback="revision"]'), '先選出正確的兩項修正材料，系統才會替你組合。', 'bad');
+          return;
+        }
+        sourceEditor.value = modelRevision;
+        sourceEditor.focus();
+      });
+
+      document.querySelector('[data-check-revision]').addEventListener('click', () => {
+        const value = sourceEditor.value.toLowerCase();
+        const hasContent = /teach|teaching|students/.test(value) && /explain|check|verify/.test(value);
+        const hasComparison = /more than|rather than|instead of/.test(value) && /ban|banning|prohibit/.test(value);
+        const feedback = document.querySelector('[data-feedback="revision"]');
+        if (hasContent && hasComparison) {
+          state.revision = true;
+          document.querySelector('[data-defence-panel]').hidden = false;
+          setFeedback(feedback, '修訂方向正確。現在按下三個理由，確認你的句子如何變得更精準。', 'good');
+        } else {
+          state.revision = false;
+          document.querySelector('[data-defence-panel]').hidden = true;
+          document.querySelector('[data-next="3"]').disabled = true;
+          setFeedback(feedback, '句子仍需同時寫出具體學習內容，以及它與「單純禁止 AI」的比較。你可自行再改，或使用組合功能。', 'bad');
+        }
+      });
+
+      document.querySelectorAll('[data-defence]').forEach(button => {
+        button.addEventListener('click', () => {
+          const value = button.dataset.defence;
+          if (state.defence.has(value)) state.defence.delete(value);
+          else state.defence.add(value);
+          button.classList.toggle('is-selected', state.defence.has(value));
+          const ready = state.revision && state.defence.size === 3;
+          document.querySelector('[data-next="3"]').disabled = !ready;
+          if (ready) setFeedback(document.querySelector('[data-feedback="revision"]'), '完成辯護：你的修訂更具體，也保留了作者原意。', 'good');
+        });
+      });
+
+      function evaluateTransfer() {
+        const value = transferEditor.value.trim();
+        const lower = value.toLowerCase();
+        const checks = {
+          time: /first month|first 30 days|one month|initial month/.test(lower),
+          metric: /\b(8|eight)\b/.test(lower) && /\b(5|five)\b/.test(lower) && /minute/.test(lower),
+          direction: /reduc|cut|decreas|fell|drop|shorten|from\s+(8|eight).*to\s+(5|five)/.test(lower),
+          vague: !/greatly improved/.test(lower)
+        };
+        Object.entries(checks).forEach(([key, pass]) => {
+          const item = document.querySelector(`[data-transfer-check="${key}"]`);
+          item.classList.toggle('pass', pass);
+          item.classList.toggle('fail', !pass);
+        });
+        const score = Object.values(checks).filter(Boolean).length;
+        const feedback = document.querySelector('[data-feedback="transfer"]');
+        if (score === 4) {
+          state.transfer = true;
+          document.querySelector('[data-completion]').hidden = false;
+          document.querySelector('[data-transfer-model]').hidden = false;
+          setFeedback(feedback, '遷移成功：你在完全不同的公司報告中，仍能把抽象評價改成有時段及可觀察結果的句子。', 'good');
+        } else {
+          state.transfer = false;
+          document.querySelector('[data-completion]').hidden = true;
+          setFeedback(feedback, `目前完成 ${score}/4 項。請根據紅色提示補回資料；你也可查看示範後再自行修訂。`, 'bad');
+        }
+      }
+
+      document.querySelector('[data-check-transfer]').addEventListener('click', evaluateTransfer);
+      document.querySelector('[data-show-transfer-model]').addEventListener('click', () => {
+        document.querySelector('[data-transfer-model]').hidden = false;
+        transferEditor.value = transferModel;
+        transferEditor.focus();
+        setFeedback(document.querySelector('[data-feedback="transfer"]'), '已顯示示範。請觀察它如何加入時段、數字及變化方向，再按「檢查遷移」。');
+      });
+
+      document.querySelectorAll('[data-next]').forEach(button => {
+        button.addEventListener('click', () => {
+          const next = Number(button.dataset.next);
+          unlock(next);
+          showStage(next);
+        });
+      });
+
+      document.querySelectorAll('[data-back]').forEach(button => button.addEventListener('click', () => showStage(Number(button.dataset.back))));
+      stepButtons.forEach(button => button.addEventListener('click', () => showStage(Number(button.dataset.stepButton))));
+
+      document.querySelector('[data-restart]').addEventListener('click', () => {
+        window.location.reload();
+      });
+    })();
+  </script>
 </body>
 </html>
