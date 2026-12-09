@@ -59,12 +59,34 @@
     return `<ol class="impromptu-idea-steps">${steps.map((step, index) => `<li><span>${String(index + 1).padStart(2, "0")}</span><p>${escapeHtml(step)}</p></li>`).join("")}</ol>`;
   }
 
+  function scriptParagraphs(script) {
+    const normalized = String(script || "").trim();
+    if (!normalized) return [];
+    return normalized
+      .split(/(?=First of all,|So, how can |In conclusion,|On the one hand,|On the other hand,)/)
+      .map(paragraph => paragraph.trim())
+      .filter(Boolean);
+  }
+
   function detailsHtml(question) {
     if (!question) return "";
+    const paragraphs = scriptParagraphs(question.script);
+    const audioUrl = question.audio
+      ? (typeof window.EDMUND_AUDIO_URL === "function" ? window.EDMUND_AUDIO_URL(question.audio) : question.audio)
+      : "";
+    const scriptHtml = paragraphs.length
+      ? `<div class="impromptu-script-copy">${paragraphs.map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join("")}</div>`
+      : '<div class="impromptu-script-blank" aria-label="完整講稿尚未提供"></div>';
+    const audioHtml = audioUrl
+      ? `<div class="impromptu-script-audio">
+          <div><strong>聆聽完整講稿</strong><span>Young British male · Kokoro</span></div>
+          <audio controls preload="none" src="${escapeHtml(audioUrl)}" aria-label="${escapeHtml(question.question)} 完整講稿錄音"></audio>
+        </div>`
+      : "";
     return `<div class="impromptu-answer-guide">
       <div class="impromptu-type-card"><span>題型 · TYPE</span><strong>Type ${escapeHtml(question.type)}</strong></div>
       <section class="impromptu-ideas-card"><h3>思路 <span>Thinking Path</span></h3>${ideasHtml(question.ideas)}</section>
-      <section class="impromptu-script-card"><h3>完整講稿 <span>Full Script</span></h3><div class="impromptu-script-blank" aria-label="完整講稿尚未提供"></div></section>
+      <section class="impromptu-script-card"><h3>完整講稿 <span>Full Script</span></h3>${audioHtml}${scriptHtml}</section>
     </div>`;
   }
 

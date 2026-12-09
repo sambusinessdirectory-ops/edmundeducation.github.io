@@ -5631,6 +5631,14 @@ button:disabled {
 .impromptu-idea-steps p { margin: 3px 0 0; color: #3e5667; line-height: 1.65; }
 .impromptu-script-card { grid-column: 1 / -1; }
 .impromptu-script-blank { min-height: 118px; border: 1px dashed rgba(90, 111, 123, .24); border-radius: 14px; background: rgba(255, 255, 255, .58); }
+.impromptu-script-audio { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin: 0 0 20px; border: 1px solid rgba(15, 119, 117, .16); border-radius: 16px; padding: 14px 16px; background: linear-gradient(135deg, #eaf7f4, #fff8ed); }
+.impromptu-script-audio > div { display: grid; gap: 3px; }
+.impromptu-script-audio strong { color: var(--impromptu-navy); font-size: 14px; }
+.impromptu-script-audio span { color: #6f7e89; font-size: 11px; font-weight: 700; letter-spacing: .03em; }
+.impromptu-script-audio audio { width: min(100%, 420px); height: 42px; }
+.impromptu-script-copy { max-width: 88ch; color: #334d5f; font-size: 16px; line-height: 1.82; }
+.impromptu-script-copy p { margin: 0; }
+.impromptu-script-copy p + p { margin-top: 1.05em; }
 .impromptu-empty { display: grid; justify-items: center; gap: 8px; border: 1px dashed rgba(25, 72, 96, .2); border-radius: 20px; padding: 52px 20px; color: #71808d; background: rgba(255, 255, 255, .6); }
 .impromptu-empty strong { color: var(--impromptu-navy); font-size: 20px; }
 
@@ -5666,6 +5674,8 @@ button:disabled {
   .impromptu-answer-guide { grid-template-columns: 1fr; padding: 14px; }
   .impromptu-type-card { justify-items: start; text-align: left; }
   .impromptu-script-card { grid-column: auto; }
+  .impromptu-script-audio { align-items: stretch; flex-direction: column; }
+  .impromptu-script-audio audio { width: 100%; }
   .impromptu-random-card { min-height: 320px; border-radius: 26px; padding: 44px 20px; }
   .impromptu-practice-actions { align-items: stretch; flex-direction: column; width: 100%; }
   .impromptu-practice-actions > button { width: 100%; }
