@@ -94,8 +94,8 @@ const SESSION_KEY = "edmund-schedule-session-v1";
 const CHARACTER_LEVEL_TEST_STUDENT_IDS = new Set(["9aa7f9cd-38b9-4c83-8014-b7a36b8d1342"]);
 const CHARACTER_LEVEL_MODE_STORAGE_PREFIX = "edmund-schedule-character-level-mode-v1";
 const CHARACTER_LEVEL_ASSETS = Object.freeze({
-  classic: "assets/schedule/eddy-level-classic-v1.gif",
-  adventure: "assets/schedule/eddy-level-adventure-v1.gif"
+  classic: "schedule-character-level/eddy-level-classic-v1.gif",
+  adventure: "schedule-character-level/eddy-level-adventure-v1.gif"
 });
 const MOTIVATION_PENDING_STORAGE_KEY = "edmund-schedule-motivation-pending-v1";
 const MOTIVATION_HIDDEN_STORAGE_PREFIX = "edmund-schedule-motivation-hidden-v1";

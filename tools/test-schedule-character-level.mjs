@@ -14,7 +14,7 @@ assert.match(script, /panel\.hidden = !isTestStudent/, "Non-test accounts must k
 assert.match(styles, /@media \(max-width: 850px\)/, "Tablet layout is missing");
 assert.match(styles, /@media \(max-width: 560px\)/, "Phone layout is missing");
 
-await access(new URL("../assets/schedule/eddy-level-classic-v1.gif", import.meta.url));
-await access(new URL("../assets/schedule/eddy-level-adventure-v1.gif", import.meta.url));
+await access(new URL("../schedule-character-level/eddy-level-classic-v1.gif", import.meta.url));
+await access(new URL("../schedule-character-level/eddy-level-adventure-v1.gif", import.meta.url));
 
 console.log("Schedule character-level test-account gate checks passed.");
