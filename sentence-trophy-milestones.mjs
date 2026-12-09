@@ -114,7 +114,10 @@ function dialogueFrame(item, kind) {
   </button>`;
   document.body.append(overlay);
   runtime.node = overlay;
-  requestAnimationFrame(() => overlay.classList.add("is-visible"));
+  requestAnimationFrame(() => {
+    overlay.classList.add("is-visible");
+    if (isTrophy && item.tier === "bronze") window.EdmundUISounds?.play("/ui-sounds/bronze-trophy-obtained.mp3");
+  });
   return overlay;
 }
 
