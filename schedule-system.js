@@ -8651,7 +8651,7 @@ async function markAssignedWeeks(year){
  status.textContent='正在查閱功課…';
  try{
   const rows=await callRpc('schedule_assigned_weeks',{p_token:user.role==='admin'?user.adminToken:user.studentToken,p_year:year,p_student:user.role==='admin'?student.id:null});
-  if(ticket!==assignedWeekRequest||!chart.open||state.currentUser!==user||activeStudent()?.id!==student.id)return;
+  if(ticket!==assignedWeekRequest||(!chart.open&&!chartOpening)||state.currentUser!==user||activeStudent()?.id!==student.id)return;
   const dates=new Set(rows.map(row=>row.week_start));
   for(const button of weekGrid.querySelectorAll('button'))if(dates.has(button.dataset.week)){
    button.dataset.assigned='true';button.setAttribute('aria-label',button.getAttribute('aria-label')+' · 已安排功課');
