@@ -241,6 +241,7 @@
     overlay.innerHTML = `<button class="eddy-first-question-dismiss" type="button" aria-label="${spokenMessage.replace(/\n/g, ' ')} 點擊、輕觸或按鍵繼續"><span class="eddy-first-question-art"><img src="${art}" alt="" aria-hidden="true"><span class="eddy-first-question-message${[20, 40, 60].includes(stage) ? ' eddy-first-question-message--milestone' : ''}${stage === 60 ? ' eddy-first-question-message--uniform' : ''}${stage === 80 ? ' eddy-first-question-message--fortieth' : ''}${sequence ? ' eddy-first-question-message--fiftieth' : ''}" lang="zh-Hant"${stage === 80 || sequence ? ' role="status" aria-live="polite"' : ''}>${dialogue}</span></span></button>`;
     overlay.addEventListener('click', advance);
     document.body.append(overlay);
+    if (stage === 1) window.EdmundUISounds?.play('/ui-sounds/eddy-armour-ready.mp3');
     overlay.querySelector('button').focus({ preventScroll: true });
     document.addEventListener('keydown', onKey, true);
   }
