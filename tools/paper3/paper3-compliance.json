@@ -1505,7 +1505,7 @@
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2021 B1 Part 1 changed files>"
   ],
   "result": "verified",
-  "revision": "paper3-2021-b1-part1-20261203-v1",
+  "revision": "paper3-2015-b1-stage1-production-20261210-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -5849,6 +5849,46 @@
       "lineByLineCitations": ["2025 Boss Letter implementation uses exact-range marks by teaching role and a fixed guidance dock; no 2025 content is copied."],
       "verification": ["Four 1905×1072 wide screenshots verify the five-stage rail, fixed dock, cyan/yellow/rose/green marks, foreground red strikes, route callout and spotlight-off completion state."],
       "sha256": "15d4282e602f785a3bff20babacce8c44359bc4fa43e698a93f3305b099249f9"
+    },
+    {
+      "id": "P3-2015-B1-STAGE1-INDEX",
+      "path": "paper3/2015-b1/index.html",
+      "status": "verified",
+      "sha256": "ca8419fb7f426ede55f34e36bb75efd3f7539142b25200025362d41e2af2d113",
+      "requirementIds": ["V7-GOV-01", "V7-BOOT-01", "V7-NAV-01", "V7-A11Y-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual pp.27, 56, 127 and 140: retain the native Boss Letter, mount a separate Stage 1 annotation layer and show the five-stage rail without opening later stages."],
+      "lineByLineCitations": ["2025 line-by-line Stage 1 pattern: the native reader remains intact while paper-specific data and the curation controller load in deterministic order."],
+      "verification": ["Static conformance verifies the cache-busted Stage 1 assets and launch control; Firefox verifies the native 13-page reader and five-stage rail with only Stage 1 enabled."]
+    },
+    {
+      "id": "P3-2015-B1-STAGE1-DATA",
+      "path": "paper3/2015-b1/super-curation-stage1-data.js",
+      "status": "verified",
+      "sha256": "803870baa86a5d1f7616a21872615909ba02403127117b15a157c503dd7f7543",
+      "requirementIds": ["V7-GOV-01", "V7-SRC-01", "V7-STATE-01", "V7-TEST-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Golden Manual pp.27 and 56: Stage 1 must derive writer, reader, genre, requirements, qualifications and named source routes from the Boss Letter without revealing source answers."],
+      "lineByLineCitations": ["2025 line-by-line Stage 1 pattern: exact Boss Letter phrases form stable teaching units and named sources become explicit visit routes rather than early evidence."],
+      "verification": ["The static suite verifies 36 unique descriptive IDs, every exact phrase in the authentic 2015 B1 page, 13 valid routes and zero Stage 2–5 teaching chapters; the browser suite resolves every target."]
+    },
+    {
+      "id": "P3-2015-B1-STAGE1-CONTROLLER",
+      "path": "paper3/2015-b1/super-curation.js",
+      "status": "verified",
+      "sha256": "9976c19adf503defdea482301ec558a3efe322d8c2e4d88904d8432adf880621",
+      "requirementIds": ["V7-NAV-01", "V7-STATE-01", "V7-STATE-02", "V7-MOTION-01", "V7-A11Y-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual pp.127 and 140: square A/B/C page stamps accumulate on shared sources, Back removes only future state, routes return to the instruction and reduced motion remains equivalent."],
+      "lineByLineCitations": ["2025 controller pattern: rebuild visible marks from the stable current step, preserve saved state by ID, focus the exact phrase and keep source visit/return explicit."],
+      "verification": ["Firefox passes 36 forward steps, 36 reverse steps, three reload positions, all 13 routes, spotlight on/off, shared A/C and B/C stamps, final completion and deterministic rewind."]
+    },
+    {
+      "id": "P3-2015-B1-STAGE1-STYLES",
+      "path": "paper3/2015-b1/super-curation.css",
+      "status": "verified",
+      "sha256": "9e68029a4cfb3002ad68d8bf15eba787ca20dd72b3df043dfc4f81e23b946084",
+      "requirementIds": ["V7-RESP-01", "V7-A11Y-01", "V7-MOTION-01", "V7-NAV-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Golden Manual pp.56, 127 and 140: use cyan A, yellow B, rose C, green source routes, numbered requirements, 46×50 page stamps and an equivalent reduced-motion state."],
+      "lineByLineCitations": ["2025 visual reference: wide left dock, sticky five-stage rail, progressive exact-phrase ink, task colours, source-route green and spotlight/non-spotlight presentation."],
+      "verification": ["Four 1920×1200 Firefox captures verify first, middle, shared-source and final states; static inspection verifies reduced-motion and print fallbacks."]
     }
   ]
 }
