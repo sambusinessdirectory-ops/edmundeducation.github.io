@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2014-b1-stage1-v1.4-exact-source-highlights",
+  "release": "paper3-2017-b1-stage1-production-20261210-v1",
   "scope": "Combined non-overlapping Paper 3 release: preserve the corrected 2019 B2 source ownership, complete Stage 3 notes and 208-unit Stage 4 projection while upgrading Stage 5 to immediate complete 16/10/21-unit Model essays arranged into 6/4/8 authored paragraphs, retaining each sentence as an individually selectable teaching unit, a 281-option direct selector, five-field manual-based sentence analysis with 句子公式 and no Accuracy & limits row, and a fixed document viewport during within-Stage-5 Next navigation; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 navigation units with all 428 approved clause/fragment/visual analyses, project each clause's own Task A/B/C, context or rejection treatment instead of flattening a mixed sentence to one green mark, clear the route-arrow SVG whenever no route is active, and retain the locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
-  "currentReleaseNote": "2014 B1 Stage 1 production release: 74 stable instruction-analysis steps, exact green Forum/Foreword marks, 12 source visits and paired returns; Stages 2–5 remain locked.",
+  "currentReleaseNote": "2017 B1 Stage 1 production: 63 paper-derived task-instruction steps, ten bounded source routes, reverse-safe stable-ID projection and native-reader preservation; Stages 2–5 remain disabled.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1600,7 +1600,7 @@
     "node tools/test-2014-b1-part1-browser.mjs"
   ],
   "result": "verified",
-  "revision": "paper3-2014-b1-stage1-v1.4-exact-source-highlights",
+  "revision": "paper3-2017-b1-stage1-production-20261210-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -6450,6 +6450,46 @@
       "verification": [
         "Five 1920×1200 screenshots verify the first step, middle Task B requirement, grouped Task B sources, stamped source destination and final step with readable source/dock/task-map geometry."
       ]
+    },
+    {
+      "id": "P3-2017-B1-STAGE1-INDEX",
+      "path": "paper3/2017-b1/index.html",
+      "status": "verified",
+      "requirementIds": ["V7-GOV-01", "V7-BOOT-01", "V7-SRC-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: keep the requested stage boundary, preserve the native source and verify the complete learner journey before declaring completion."],
+      "lineByLineCitations": ["2025 line-by-line and actual source architecture: load a paper-specific annotation layer without replacing the native reader; no 2025 answer content is copied."],
+      "verification": ["Loads the native reader before the versioned 2017 B1 Stage 1 data/controller; browser regression confirms all 13 pages, filters, translation toggle, answer-field count and zero page errors."],
+      "sha256": "8fcf99ce596a705e70c9c15b725843df0113e0214624c8f68ef4eee8ae4da804"
+    },
+    {
+      "id": "P3-2017-B1-STAGE1-DATA",
+      "path": "paper3/2017-b1/super-curation-data.js",
+      "status": "verified",
+      "requirementIds": ["V7-GOV-01", "V7-BOSS-01", "V7-SRC-01", "V7-PROG-01", "V8-SRC-03"],
+      "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: use exact source ranges, progressive reveal, strict scope control and evidence-backed completion."],
+      "lineByLineCitations": ["2025 exact-phrase/task-role architecture; the 2017-specific 63-step phrases are independently mapped to the reconstructed 2017 B1 source in docs/paper3/2017_B1_PART1_SOURCE_MAPPING.md."],
+      "verification": ["63 unique stable IDs resolve to 62 exact authored phrases plus one synthesis step; ten routes stop at source headings or the blank note sheet; only Stage 1 is enabled."],
+      "sha256": "00b4b1601c486ef890aaf801ed8a2f901a7919394eec5b416c2c17c10f7d0b73"
+    },
+    {
+      "id": "P3-2017-B1-STAGE1-CONTROLLER",
+      "path": "paper3/2017-b1/super-curation.js",
+      "status": "verified",
+      "requirementIds": ["V7-GOV-01", "V7-STATE-01", "V7-NAV-02", "V7-ROUTE-01", "V7-A11Y-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: backward-safe progression, truthful counts, saved re-entry, source routing and complete verification."],
+      "lineByLineCitations": ["2025 controller patterns for exact target ownership, cumulative projection and route visibility; 2017 content remains paper-specific."],
+      "verification": ["Chromium walked all 63 steps forward and 62 transitions backward, rejected future-only mark leakage, restored beginning/middle/final stable IDs, exercised spotlight, bookmark, help and Task C source routing, and reported targetAudit 0."],
+      "sha256": "c740d82e99d462295e8a9c32303f81f9aa342fbee918aa57cd47a027db1e1b03"
+    },
+    {
+      "id": "P3-2017-B1-STAGE1-STYLES",
+      "path": "paper3/2017-b1/super-curation.css",
+      "status": "verified",
+      "requirementIds": ["V7-GOV-01", "V7-BADGE-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01", "V7-TRANS-02"],
+      "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: preserve the approved task-colour grammar, visible source routing, spotlight parity and wide-desktop readability."],
+      "lineByLineCitations": ["2025/2017 B2 visual grammar for cyan Task A, amber Task B, pink Task C, green source cues and red exclusion marks."],
+      "verification": ["Four 1920×1200 screenshots verify first, middle, source-route and final states; reduced-motion rules, keyboard focus states and narrow-width containment are present."],
+      "sha256": "5913d513cffef713c7b79d3037bb106670845696e594bb6e2296c7f0a01c171c"
     }
   ]
 }
