@@ -6479,8 +6479,8 @@
       "requirementIds": ["V7-GOV-01", "V7-BOOT-01", "V7-SRC-01", "V7-TEST-01"],
       "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: keep the requested stage boundary, preserve the native source and verify the complete learner journey before declaring completion."],
       "lineByLineCitations": ["2025 line-by-line and actual source architecture: load a paper-specific annotation layer without replacing the native reader; no 2025 answer content is copied."],
-      "verification": ["Loads the native reader before the versioned 2017 B1 Stage 1 data/controller; browser regression confirms all 13 pages, filters, translation toggle, answer-field count and zero page errors."],
-      "sha256": "8fcf99ce596a705e70c9c15b725843df0113e0214624c8f68ef4eee8ae4da804"
+      "verification": ["Loads the native reader before the fresh source-stamp cache release; Chromium and Firefox regressions confirm all 13 pages, filters, translation toggle, answer-field count and zero page errors."],
+      "sha256": "8e07f45dc4b9c7470f118f0f432662c79c5ddf9005913c9ff5df7d611335d088"
     },
     {
       "id": "P3-2017-B1-STAGE1-DATA",
@@ -6499,8 +6499,8 @@
       "requirementIds": ["V7-GOV-01", "V7-STATE-01", "V7-NAV-02", "V7-ROUTE-01", "V7-A11Y-01", "V7-TEST-01"],
       "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: backward-safe progression, truthful counts, saved re-entry, source routing and complete verification."],
       "lineByLineCitations": ["2025 controller patterns for exact target ownership, cumulative projection and route visibility; 2017 content remains paper-specific."],
-      "verification": ["Chromium walked all 63 steps forward and 62 transitions backward, rejected future-only mark leakage, restored beginning/middle/final stable IDs, exercised spotlight, bookmark, help and Task C source routing, and reported targetAudit 0."],
-      "sha256": "c740d82e99d462295e8a9c32303f81f9aa342fbee918aa57cd47a027db1e1b03"
+      "verification": ["Chromium and Firefox walked all 63 steps forward and 62 transitions backward, rejected future-only mark and source-stamp leakage, restored beginning/middle/final stable IDs, verified seven stamped source headings plus A+C/B+C shared-source accumulation, exercised reset, spotlight, bookmark and help, and reported targetAudit 0."],
+      "sha256": "8dfb1329cdf9903852f5710d52be265d639a3b2f71483adfc38d74d1a98fb6a9"
     },
     {
       "id": "P3-2017-B1-STAGE1-STYLES",
@@ -6509,8 +6509,8 @@
       "requirementIds": ["V7-GOV-01", "V7-BADGE-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01", "V7-TRANS-02"],
       "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: preserve the approved task-colour grammar, visible source routing, spotlight parity and wide-desktop readability."],
       "lineByLineCitations": ["2025/2017 B2 visual grammar for cyan Task A, amber Task B, pink Task C, green source cues and red exclusion marks."],
-      "verification": ["Four 1920×1200 screenshots verify first, middle, source-route and final states; reduced-motion rules, keyboard focus states and narrow-width containment are present."],
-      "sha256": "673f7b4ce89d86a29099725cea5c6968bbe2cb90c8ea32303598e145998f8c86"
+      "verification": ["Four 1920×1200 screenshots verify first, middle, source-route and final states; the route screenshot shows square B+C stamps on WhatsApp, and reduced-motion rules, keyboard focus states and narrow-width containment are present."],
+      "sha256": "df8f19139f462fcb6e020aa91fb48753eefc6447a5b03ed366f435daa3fa848d"
     }
   ]
 }

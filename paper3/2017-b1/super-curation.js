@@ -134,6 +134,45 @@
     }
   }
 
+  const sourceStampEntries = steps.filter(step => step.sourceJump && /^[ABC]$/.test(step.task || '')).map(step => {
+    const heading = step.target?.closest('h2');
+    if (!heading) {
+      targetAudit.push({stepId:step.id, selector:step.selector, phrase:step.phrase, reason:'source-stamp-heading-missing'});
+      return null;
+    }
+    heading.classList.add('curation-source-file-heading');
+    let holder = $('.curation-file-stamps', heading);
+    if (!holder) {
+      holder = make('span', 'curation-file-stamps');
+      holder.hidden = true;
+      holder.setAttribute('aria-label', '這份來源文件的任務標記');
+      heading.append(holder);
+    }
+    return {step, holder};
+  }).filter(Boolean);
+
+  function syncFileStamps(step) {
+    const holders = [...new Set(sourceStampEntries.map(entry => entry.holder))];
+    for (const holder of holders) {
+      const visible = sourceStampEntries.filter(entry => entry.holder === holder && entry.step.index <= step.index);
+      const tasks = [...new Set(visible.map(entry => entry.step.task))].sort();
+      const currentTask = visible.find(entry => entry.step.id === step.id)?.step.task;
+      holder.replaceChildren(...tasks.map(task => {
+        const routeEntry = visible.find(entry => entry.step.task === task);
+        const badge = make('span', `curation-file-stamp curation-file-stamp-${task}`, task);
+        badge.dataset.task = task;
+        if (routeEntry) badge.dataset.routeStepId = routeEntry.step.id;
+        badge.setAttribute('role', 'img');
+        badge.setAttribute('aria-label', `來源文件標記：Task ${task}`);
+        if (task === currentTask) badge.classList.add('curation-file-stamp-enter');
+        return badge;
+      }));
+      holder.hidden = tasks.length === 0;
+      holder.setAttribute('aria-label', tasks.length ? `這份來源文件支援 Task ${tasks.join('、')}` : '這份來源文件的任務標記');
+      holder.parentElement?.classList.toggle('curation-has-file-stamps', tasks.length > 0);
+    }
+  }
+
   const launch = make('button', 'curation-launch', '✦ Super Curation');
   launch.type = 'button';
   launch.id = 'curation-toggle';
@@ -197,13 +236,7 @@
       paragraph.classList.toggle('curation-task-revealed', step.index >= first);
     });
     if (step.target?.isConnected) step.target.classList.add('curation-target');
-    $$('.curation-route-stamp').forEach(stamp => stamp.remove());
-    if (step.sourceJump && step.task && step.target?.isConnected) {
-      const sheet = step.target.closest('.recreated-page') || step.target;
-      const stamp = make('span', `curation-route-stamp task-${step.task}`, step.task);
-      stamp.setAttribute('aria-label', `Task ${step.task} 來源`);
-      sheet.prepend(stamp);
-    }
+    syncFileStamps(step);
   }
 
   function renderTaskMap(step) {
