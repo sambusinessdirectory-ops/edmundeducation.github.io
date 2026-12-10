@@ -9,6 +9,7 @@ assert.match(html, /data-character-level hidden/, "Character panel must be hidde
 assert.match(html, /data-character-level-mode="classic"/, "Classic Eddy mode is missing");
 assert.match(html, /data-character-level-mode="adventure"/, "Adventure Eddy mode is missing");
 assert.match(html, /data-character-level-rig/, "Smooth classic Eddy rig is missing");
+assert.match(html, /character-level-rig-rear-mane/, "Independent rear-mane layer is missing");
 assert.match(html, /data-character-level-mode-state="classic"/, "Classic rig must be the initial mode");
 assert.match(script, /art\.dataset\.characterLevelModeState = normalized/, "Mode switch must control the rig state");
 assert.match(script, /state\.currentUser\?\.role === "student"[\s\S]*CHARACTER_LEVEL_TEST_STUDENT_IDS\.has\(String\(state\.currentUser\.id\)\)/, "Panel must require a student login with an allowlisted UUID");
@@ -19,6 +20,7 @@ assert.match(styles, /@media \(max-width: 560px\)/, "Phone layout is missing");
 assert.match(styles, /@keyframes eddy-idle-breathe/, "Anchored breathing animation is missing");
 assert.match(styles, /@keyframes eddy-idle-head/, "Head idle animation is missing");
 assert.match(styles, /@keyframes eddy-idle-mane/, "Mane idle animation is missing");
+assert.match(styles, /@keyframes eddy-idle-rear-mane/, "Rear-mane idle animation is missing");
 assert.match(styles, /@keyframes eddy-idle-tail/, "Tail idle animation is missing");
 assert.match(styles, /@keyframes eddy-idle-blink/, "Blink animation is missing");
 assert.match(styles, /transform-origin:\s*50% 92%/, "The character motion must remain anchored near the hoof baseline");
