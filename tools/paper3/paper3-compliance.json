@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-b2-stage4-route-production-20261210-v1",
-  "scope": "Combined non-overlapping Paper 3 release: publish the corrected 2019 B2 Stage 4 route as 214 unchanged source-analysis units, three cumulative Podcast reading steps and one final audit in 218 displayed steps, with exact source-run boundaries, v9→v10 stable-ID migration, unchanged Stage 3 state and complete 18/19/26 evidence banking; preserve the corrected 2019 source ownership, complete Stage 3 notes and immediate complete 16/10/21-unit Stage 5 Model essays arranged into 6/4/8 authored paragraphs, retaining each sentence as an individually selectable teaching unit, a 281-option direct selector, five-field manual-based sentence analysis with 句子公式 and no Accuracy & limits row, and a fixed document viewport during within-Stage-5 Next navigation; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 navigation units with all 428 approved clause/fragment/visual analyses, project each clause's own Task A/B/C, context or rejection treatment instead of flattening a mixed sentence to one green mark, clear the route-arrow SVG whenever no route is active, and retain the locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
-  "currentReleaseNote": "2019 B2 Stage 4 production route: 214 unchanged source units, three cumulative Podcast reading steps and one final audit across 218 displayed steps; exact source ordering, v9→v10 stable-ID migration, unchanged Stage 3 state and 18/19/26 evidence totals verified in Chromium.",
+  "release": "paper3-2019-b2-stage4-ux-cleanup-20261210-v1",
+  "scope": "Combined non-overlapping Paper 3 release: simplify the learner-facing 2019 B2 curation UI by removing stable unit IDs, CP codes and internal projection explanations from all visible Stage 3–5 surfaces; replace the Stage 4 evidence-flight wait with synchronous batched banking, cache the 218-option step selector, remove repeated entry animation and preserve all v10 work through a v10→v11 migration; retain the corrected 2019 B2 Stage 4 route as 214 unchanged source-analysis units, three Podcast reading steps and one final audit in 218 displayed steps with exact source-run boundaries, unchanged Stage 3 state and complete 18/19/26 evidence banking; preserve immediate complete 16/10/21-unit Stage 5 Model essays arranged into 6/4/8 authored paragraphs, retaining each sentence as an individually selectable teaching unit, a 281-option direct selector, five-field manual-based sentence analysis with 句子公式 and no Accuracy & limits row, and a fixed document viewport during within-Stage-5 Next navigation; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 navigation units with all 428 approved clause/fragment/visual analyses, project each clause's own Task A/B/C, context or rejection treatment instead of flattening a mixed sentence to one green mark, clear the route-arrow SVG whenever no route is active, and retain the locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
+  "currentReleaseNote": "2019 B2 Stage 4 learner-facing cleanup: hide internal IDs, CP codes and projection explanations; make Next immediate by removing the 700 ms evidence-flight wait and rebuilding the 218-option selector only once; preserve all curation content, route order, evidence totals and v10 learner progress under v11.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1600,7 +1600,7 @@
     "node tools/test-2014-b1-part1-browser.mjs"
   ],
   "result": "verified",
-  "revision": "paper3-2019-b2-stage4-route-production-20261210-v1",
+  "revision": "paper3-2019-b2-stage4-ux-cleanup-20261210-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -2344,7 +2344,7 @@
       "id": "P3-2019-P4-INDEX",
       "path": "paper3/2019-b2/index.html",
       "status": "verified",
-      "sha256": "293bb21a5d35c9d4d368cf35e87e273e573bc7b41ee8eee51e33484e43e7f252",
+      "sha256": "7a00424dda74a171760ce6e1f55d28f46c214cd726e4eea526a151c0821cdba4",
       "requirementIds": [
         "V7-GOV-01",
         "V7-STATE-01",
@@ -2357,14 +2357,14 @@
         "The 2025 reference loader version-locks the stage controller and styles that implement the inspected interaction state."
       ],
       "verification": [
-        "The page loads the Stage 4 golden-route controller under 20261210-stage4-golden-route while retaining the governed Stage 5 model and styles; local browser suites exercise those production assets."
+        "The page loads the learner-facing cleanup controller under 20261210-stage4-ux-cleanup while retaining the governed Stage 5 model and styles; local browser suites exercise those production assets."
       ]
     },
     {
       "id": "P3-2019-P3-CONTROLLER",
       "path": "paper3/2019-b2/super-curation.js",
       "status": "verified",
-      "sha256": "1cf062af6ff1769873cad1d81a5cc16909fba1c01a335e3af49e3a72e302e3a5",
+      "sha256": "2a0df44ea0d654d907ad43ec14deb93533639b09bca0a7c50c48d3da8a6939b8",
       "requirementIds": [
         "V7-PLAYER-01",
         "V7-MEDIA-03",
@@ -2392,7 +2392,7 @@
       "verification": [
         "node --check paper3/2019-b2/super-curation.js",
         "node tools/test-2019-b2-stage3-seek-projection.cjs — verifies all six complete generated notes, semicolon-preserving multiline generation, reached-cue sparse-save repair, legacy compressed-block migration, learner-text preservation, rewind and replay",
-        "node tools/test-2019-b2-stage4-complete-analysis.cjs — traverses all 218 displayed steps: 214 unchanged source-analysis units, cumulative Brighthouse/cinema-home/film-budget Podcast readings and the final audit; verifies the six exact source runs, Podcast alignment, unchanged Stage 3 state, complete 18/19/26 evidence totals, source targeting, viewport behavior, mobile rendering and v9→v10 stable-ID migration",
+        "node tools/test-2019-b2-stage4-complete-analysis.cjs — traverses all 218 displayed steps: 214 unchanged source-analysis units, cumulative Brighthouse/cinema-home/film-budget Podcast readings and the final audit; verifies the six exact source runs, Podcast alignment, unchanged Stage 3 state, complete 18/19/26 evidence totals, no learner-facing IDs/CP/projection explanations, normal-motion Next under 500 ms, source targeting, viewport behavior, mobile rendering and v10→v11 work preservation",
         "node tools/test-2019-b2-stage5-full-model.cjs — verifies complete 16/10/21-unit models arranged as 6/4/8 authored paragraphs, individually selectable sentences, 281 direct jump options, step 77 without fabricated completion, a zero-pixel viewport delta after Next Step, five requested analysis rows, reload and 390 px layout"
       ]
     },
@@ -2421,7 +2421,7 @@
       "id": "P3-2019-P3-STYLES",
       "path": "paper3/2019-b2/super-curation.css",
       "status": "verified",
-      "sha256": "76a44e7650ca8a2d38bd7852ce2f63ba75c0224c86f0a504870d8535f41dc107",
+      "sha256": "c3267a709410552a3c0afccfd587da31468fb45993c01b4337b0d12af23faca6",
       "requirementIds": [
         "V7-NOTE-01",
         "V7-A11Y-01",
@@ -2435,7 +2435,7 @@
         "The 2025 presentation grammar keeps generated evidence visually separated without changing its wording or ownership and preserves cumulative native-source ink through the active Stage 4 position."
       ],
       "verification": [
-        "Chromium preserves source-heading stamp alignment and ownership on combined page 9, generated-note newlines and read-only later-stage note projection, while verifying quiet task highlights, red rejection strokes, transparent large-target edge outlines, page-anchored per-line overlays, responsive authored model paragraphs, the five-row sentence panel and responsive reflow."
+        "Chromium preserves source-heading stamp alignment and ownership on combined page 9, generated-note newlines and read-only later-stage note projection, while verifying quiet task highlights, red rejection strokes, transparent large-target edge outlines, page-anchored per-line overlays, responsive authored model paragraphs, the five-row sentence panel and responsive reflow; the obsolete evidence-flight animation is absent."
       ]
     },
     {
@@ -2463,7 +2463,7 @@
       "id": "P3-2019-P3-SEEK-TEST",
       "path": "tools/test-2019-b2-stage3-seek-projection.cjs",
       "status": "verified",
-      "sha256": "feb3f6dfef1099a8d7627e29db72b80101c2b6869ea2b50bcc02adfb3a3d6beb",
+      "sha256": "c134dcc287a5f15c57536aef2894e7e0cb738c28adbd8e7a86682b8eff11f6a5",
       "requirementIds": [
         "V7-MEDIA-03",
         "V7-NOTE-02",
@@ -2508,7 +2508,7 @@
       "id": "P3-2019-P4-BROWSER-TEST",
       "path": "tools/test-2019-b2-stage4-complete-analysis.cjs",
       "status": "verified",
-      "sha256": "a04990a54170cc0b373eb598148833e29504cce4972b760bd02ff0a10eaf6838",
+      "sha256": "20faf5283da2bc2fe61b99fc9e0876be70211b539a35bab45c76f1e9eb38dc4b",
       "requirementIds": [
         "V7-NAV-01",
         "V7-STATE-01",
@@ -2524,7 +2524,7 @@
         "The 2025 Stage 4 acceptance pattern validates exact source targeting, complete active analysis, source-led order, deterministic navigation and stable state migration."
       ],
       "verification": [
-        "Chromium starts from blank storage, proves source-stamp and prior-stage projection integrity, then traverses all 218 displayed Stage 4 steps: 214 source units in the exact six-run route, three cumulative Podcast readings and one final audit. It verifies all four source fields unchanged, Podcast note-card alignment, exact 18/19/26 evidence totals, unchanged Stage 3 state, viewport behavior, mobile rendering, v9→v10 migration and zero console/page/resource errors."
+        "Chromium starts from blank storage, proves source-stamp and prior-stage projection integrity, then traverses all 218 displayed Stage 4 steps: 214 source units in the exact six-run route, three cumulative Podcast readings and one final audit. It verifies all four source fields unchanged, Podcast note-card alignment, exact 18/19/26 evidence totals, absence of learner-facing unit IDs, CP codes and projection explanations, normal-motion Next under 500 ms, unchanged Stage 3 state, viewport behavior, mobile rendering, v10→v11 work preservation and zero console/page/resource errors."
       ]
     },
     {

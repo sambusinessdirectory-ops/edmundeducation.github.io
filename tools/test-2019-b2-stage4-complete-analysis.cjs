@@ -74,7 +74,7 @@ const sourceAnalysisSha256 = crypto.createHash('sha256').update(fs.readFileSync(
     }));
     assert.ok(stage2Projection.total > 0);
     assert.equal(stage2Projection.revealed, stage2Projection.total, 'Stage 2 must project every Stage 1 teaching mark');
-    assert.match(stage2Projection.status, /Stage 1.*顯示投影/);
+    assert.equal(stage2Projection.status, '', 'internal projection notices must stay hidden from learners');
     assert.equal(stage2Projection.state.contractIndex, 0, 'Stage 2 projection must not advance Stage 1 progress');
     assert.deepEqual(stage2Projection.state.completedTabs, []);
 
@@ -95,7 +95,7 @@ const sourceAnalysisSha256 = crypto.createHash('sha256').update(fs.readFileSync(
     assert.deepEqual(stage3Projection.pageGroups.find(group => group.id === 'category-page-5'), { id: 'category-page-5', count: 2, tasks: '9,10', stamps: ['B', 'C'] }, 'FilmTalk Forum must carry both B and C');
     assert.deepEqual(stage3Projection.pageGroups.find(group => group.id === 'page9-interview'), { id: 'page9-interview', count: 1, tasks: '10', stamps: ['C'] }, 'the continued Plato’s Cave interview must carry only C');
     assert.deepEqual(stage3Projection.pageGroups.find(group => group.id === 'page9-regulations'), { id: 'page9-regulations', count: 1, tasks: '8', stamps: ['A'] }, 'Government Regulations must own the A stamp');
-    assert.match(stage3Projection.status, /Stage 1–2.*顯示投影/);
+    assert.equal(stage3Projection.status, '', 'internal projection notices must stay hidden from learners');
     assert.equal(stage3Projection.state.categoryIndex, 0, 'Stage 3 projection must not advance Stage 2 progress');
     assert.deepEqual(stage3Projection.state.categoryCompleted, []);
 
@@ -113,7 +113,7 @@ const sourceAnalysisSha256 = crypto.createHash('sha256').update(fs.readFileSync(
     assert.deepEqual(stage4PriorProjection.notes, expectedStage3Notes, 'Stage 4 must project all six completed Stage 3 transcript notes');
     assert.equal(stage4PriorProjection.readonlyNotes, 6, 'Stage 4 note projection must be visibly read-only');
     assert.equal(stage4PriorProjection.projectedCards, 6);
-    assert.match(stage4PriorProjection.status, /Stage 1–3.*顯示投影/);
+    assert.equal(stage4PriorProjection.status, '', 'internal projection notices must stay hidden from learners');
     assert.deepEqual(stage4PriorProjection.state.listenCompleted, []);
     assert.deepEqual(stage4PriorProjection.state.heardCues, []);
     assert.deepEqual(stage4PriorProjection.state.notes, {}, 'Stage 4 projection must not fabricate saved notes');
@@ -135,13 +135,15 @@ const sourceAnalysisSha256 = crypto.createHash('sha256').update(fs.readFileSync(
     });
     assert.equal(stage5Projection.visibleIds.length, 214, 'Stage 5 must project all Stage 4 source annotations, including six source-title units');
     assert.deepEqual(stage5Projection.bankCounts, { 8: 18, 9: 19, 10: 26 }, 'Stage 5 must expose the complete Stage 4 evidence bank without click-through');
-    assert.match(stage5Projection.status, /Stage 1–4.*顯示投影/);
+    assert.equal(stage5Projection.status, '', 'internal projection notices must stay hidden from learners');
     assert.deepEqual(stage5Projection.notes, expectedStage3Notes, 'Stage 5 must preserve the complete Stage 3 notes');
     assert.equal(stage5Projection.readonlyNotes, 6);
     assert.deepEqual(stage5Projection.state.evidenceCompleted, [], 'Stage 5 projection must not fabricate Stage 4 completion');
     assert.deepEqual(stage5Projection.state.bank, { 8: [], 9: [], 10: [] }, 'Stage 5 projection must not mutate the saved evidence bank');
     assert.deepEqual(stage5Projection.state.notes, {});
     assert.deepEqual(stage5Projection.state.generatedNotes, {});
+    assert.doesNotMatch(await page.locator('#gm-rail-groups').innerText(), /2019-B2-U\d+/i, 'evidence rail must show readable evidence, not internal IDs');
+    assert.doesNotMatch(await page.locator('#gm-rail-groups').innerText(), /完整投影|不改寫進度/i, 'evidence rail must not expose projection implementation notes');
     assert.ok(stage5Projection.blockOverlays.length > 0, 'large source targets must use the block-overlay treatment');
     assert.ok(stage5Projection.blockOverlays.every(item => item.backgroundColor === 'rgba(0, 0, 0, 0)' && item.backgroundImage === 'none'), `large targets must never receive a page-sized colour wash: ${JSON.stringify(stage5Projection.blockOverlays)}`);
     await page.locator('#page-5').screenshot({ path: path.join(qaDir, 'stage5-page-5-filmtalk-b-c-stamps.png') });
@@ -173,7 +175,7 @@ const sourceAnalysisSha256 = crypto.createHash('sha256').update(fs.readFileSync(
         missingAnalysis: diagnostics.missingStage4Analysis,
       };
     });
-    assert.equal(inventory.version, '2019-b2-super-curation-v10');
+    assert.equal(inventory.version, '2019-b2-super-curation-v11');
     assert.equal(inventory.count, 218);
     assert.equal(inventory.sourceCount, 214);
     assert.equal(inventory.reviewCount, 3);
@@ -196,7 +198,11 @@ const sourceAnalysisSha256 = crypto.createHash('sha256').update(fs.readFileSync(
     assert.equal(inventory.steps[215].id, '2019-review-podcast-cinema-home');
     assert.equal(inventory.steps[216].id, '2019-review-podcast-film-budget');
     assert.equal(inventory.steps[217].id, '2019-stage4-final-evidence-audit');
-    assert.match(await page.locator('.gm-evidence-instruction').innerText(), /三個相關 Podcast 筆記欄/);
+    assert.match(await page.locator('.gm-evidence-instruction').innerText(), /三組相關 Podcast 筆記/);
+    const learnerFacingStage4Text = await page.locator('#super-curation').innerText();
+    assert.doesNotMatch(learnerFacingStage4Text, /2019-B2-U\d+/i, 'stable unit IDs must not be learner-facing');
+    assert.doesNotMatch(learnerFacingStage4Text, /CP T\d+-\d+/i, 'internal content-point codes must not be learner-facing');
+    assert.doesNotMatch(learnerFacingStage4Text, /顯示投影|完整投影|不改寫進度|不會冒充/i, 'internal state-projection explanations must not be learner-facing');
     await page.screenshot({ path: path.join(qaDir, 'stage4-first-fact-line.png') });
 
     const select = page.locator('[data-evidence-jump]');
@@ -362,28 +368,19 @@ const sourceAnalysisSha256 = crypto.createHash('sha256').update(fs.readFileSync(
     }
 
     const migrationFixture = await page.evaluate(() => {
-      const currentKey = 'edmund-paper3-2019-b2-curation-v10';
-      const legacyKey = 'edmund-paper3-2019-b2-curation-v9';
+      const currentKey = 'edmund-paper3-2019-b2-curation-v11';
+      const legacyKey = 'edmund-paper3-2019-b2-curation-v10';
       const current = JSON.parse(localStorage.getItem(currentKey));
       const slotId = String(current.activeSlot);
       const slot = current.slots[slotId];
       const currentIds = window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.evidenceIds;
       const targetId = currentIds[73];
-      const overrides = new Map([
-        ['2019-B2-U0152', 6], ['2019-B2-U0275', 10], ['2019-B2-U0278', 10],
-        ['2019-B2-U0290', 10], ['2019-B2-U0291', 10], ['2019-B2-U0292', 10],
-      ]);
-      const sourcePage = unit => overrides.get(unit.id) || unit.page;
-      const oldIds = window.EDMUND_2019_B2_SOURCE_UNITS.units
-        .filter(unit => sourcePage(unit) >= 4 && sourcePage(unit) <= 11)
-        .sort((a, b) => sourcePage(a) - sourcePage(b) || a.ordinal - b.ordinal)
-        .map(unit => unit.id);
-      current.version = '2019-b2-super-curation-v9';
-      slot.version = '2019-b2-super-curation-v9';
+      current.version = '2019-b2-super-curation-v10';
+      slot.version = '2019-b2-super-curation-v10';
       slot.tab = 'evidence';
       slot.unitId = targetId;
-      slot.evidenceIndex = oldIds.indexOf(targetId);
-      slot.evidenceCompleted = ['2019-B2-U0044', targetId];
+      slot.evidenceIndex = currentIds.indexOf(targetId);
+      slot.evidenceCompleted = [targetId];
       slot.completedTabs = ['contracts', 'categorize', 'listen', 'evidence', 'writing'];
       localStorage.setItem(legacyKey, JSON.stringify(current));
       localStorage.removeItem(currentKey);
@@ -392,24 +389,29 @@ const sourceAnalysisSha256 = crypto.createHash('sha256').update(fs.readFileSync(
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForSelector('[data-tab="evidence"]');
     const migrated = await page.evaluate(() => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState());
-    assert.equal(migrated.version, '2019-b2-super-curation-v10');
+    assert.equal(migrated.version, '2019-b2-super-curation-v11');
     assert.equal(migrated.unitId, migrationFixture.targetId);
     assert.equal(migrated.evidenceIndex, migrationFixture.newIndex);
     assert.deepEqual(migrated.evidenceCompleted, [migrationFixture.targetId]);
-    assert.deepEqual(migrated.completedTabs, ['contracts', 'categorize', 'listen'], 'v9 completion must not bypass the new Podcast reading checkpoints');
+    assert.deepEqual(migrated.completedTabs, ['contracts', 'categorize', 'listen', 'evidence', 'writing'], 'the UX-only v10→v11 migration must preserve completed stages');
 
     await page.evaluate(() => localStorage.clear());
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForSelector('[data-tab="evidence"]');
     await page.locator('[data-tab="evidence"]').click();
+    await page.emulateMedia({ reducedMotion: 'no-preference' });
+    const nextDurations = [];
     for (let index = 0; index < inventory.count; index += 1) {
+      const started = Date.now();
       await page.locator('#gm-next-step').click();
       if (index < inventory.count - 1) {
         await page.waitForFunction(expected => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceIndex === expected, index + 1);
       } else {
         await page.waitForFunction(() => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().tab === 'writing');
       }
+      if (index < 12) nextDurations.push(Date.now() - started);
     }
+    assert.ok(Math.max(...nextDurations) < 500, `Stage 4 Next must not wait on per-step animation/loading: ${JSON.stringify(nextDurations)}`);
     const completedRoute = await page.evaluate(() => {
       const state = window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState();
       return {
