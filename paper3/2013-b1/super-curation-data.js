@@ -110,7 +110,7 @@
 
   window.EDMUND_2013_B1_CURATION = Object.freeze({
     lessonId:'2013-b1-super-curation-stage1',
-    version:'2013-b1-stage2-v1.0.0',
+    version:'2013-b1-stage2-v1.0.1',
     storageKey:'edmund.paper3.2013-b1.super-curation.stage1.v1',
     stages:[
       {id:'instruction',label:'任務指示',enabled:true},

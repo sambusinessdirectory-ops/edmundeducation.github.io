@@ -24,7 +24,7 @@
   "files": [
     {
       "path": "paper3/2013-b1/index.html",
-      "sha256": "46d06d0997f4c76cd77f44ec4919888c852006346a20b773b8b077245f5aced6",
+      "sha256": "8ae07d4d281d5c0ec05ba1d22d9914d14a5ede79c83e762cd92522b273215ad1",
       "requirements": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -37,7 +37,7 @@
     },
     {
       "path": "paper3/2013-b1/super-curation-data.js",
-      "sha256": "50a6a286577393df3f65e95dec0d7be6a1767078a084cf7f3bde4f144f15b6e8",
+      "sha256": "2f734e17f6191db33b207dd5f170d85240b8d72ed891a43af4dc399eadd160eb",
       "requirements": [
         "V7-SRC-01",
         "V7-BOSS-01",
@@ -1524,19 +1524,19 @@
     },
     {
       "path": "paper3/2013-b1/super-curation-stage2-data.js",
-      "sha256": "c182249721fc3e5f72a10a99030b81e8888ee7c55f83f9e6cff07aff1e518381",
+      "sha256": "91b56e411fa79411e8fe49beed429fa3ed1bdc85cd2579588ce4cc3d7c577f12",
       "requirements": [
         "V7-SRC-01",
         "V7-CLASS-01",
         "V7-BADGE-01",
         "V7-TEST-01"
       ],
-      "evidence": "Defines 13 unique source-ordered classification steps, a nine-document inventory, written routes A/C/C/A/A+C/B/B and authentic podcast-heading routes A/listening-only/A/C/listening-only with no recording answers.",
+      "evidence": "Defines 13 unique source-ordered classification steps with complete document metadata, a nine-document inventory, written routes A/C/C/A/A+C/B/B and authentic podcast-heading routes A/listening-only/A/C/listening-only with no recording answers.",
       "status": "verified"
     },
     {
       "path": "tools/test-2013-b1-super-curation-part2.cjs",
-      "sha256": "42042ac0c38001663c3c58dd1e534bf91ffc6ed131a4f6c3e7fab90cc96ce09e",
+      "sha256": "8d6764aab3194194dbef96b545abbd678d7de5359e48632630a611c2f5afef0a",
       "requirements": [
         "V7-TEST-01",
         "V7-NAV-01",
@@ -1545,7 +1545,7 @@
         "V7-A11Y-01",
         "V7-RESP-01"
       ],
-      "evidence": "Runs the unmodified production assets through all 13 steps forward and reverse in Chromium and Firefox, verifies reload and stage preservation, and captures six 1680×1050 screenshots per engine.",
+      "evidence": "Runs the unmodified production assets through all 13 steps forward and reverse in Chromium and Firefox, validates every required inventory field, verifies reload and stage preservation, and captures six 1680×1050 screenshots per engine.",
       "status": "verified"
     },
     {
@@ -1694,7 +1694,7 @@
       "id": "P3-2013-B1-STAGE1-INDEX",
       "path": "paper3/2013-b1/index.html",
       "status": "verified",
-      "sha256": "46d06d0997f4c76cd77f44ec4919888c852006346a20b773b8b077245f5aced6",
+      "sha256": "8ae07d4d281d5c0ec05ba1d22d9914d14a5ede79c83e762cd92522b273215ad1",
       "requirementIds": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -1714,7 +1714,7 @@
       "id": "P3-2013-B1-STAGE1-DATA",
       "path": "paper3/2013-b1/super-curation-data.js",
       "status": "verified",
-      "sha256": "50a6a286577393df3f65e95dec0d7be6a1767078a084cf7f3bde4f144f15b6e8",
+      "sha256": "2f734e17f6191db33b207dd5f170d85240b8d72ed891a43af4dc399eadd160eb",
       "requirementIds": [
         "V7-SRC-01",
         "V7-BOSS-01",
@@ -6549,21 +6549,21 @@
       "id": "P3-2013-B1-STAGE2-DATA",
       "path": "paper3/2013-b1/super-curation-stage2-data.js",
       "status": "verified",
-      "sha256": "c182249721fc3e5f72a10a99030b81e8888ee7c55f83f9e6cff07aff1e518381",
+      "sha256": "91b56e411fa79411e8fe49beed429fa3ed1bdc85cd2579588ce4cc3d7c577f12",
       "requirementIds": ["V7-SRC-01", "V7-CLASS-01", "V7-BADGE-01", "V7-TEST-01"],
       "goldenManualCitations": ["Document classification is provisional, multi-task meaning remains explicit, and listening-only means note-taking remains required even when a heading is not used by the writing tasks."],
       "lineByLineCitations": ["2025/2013 B2 Stage 2 architecture: written sources precede one note-sheet overview and heading-level classifications; paper answers are independently derived from the 2013 B1 Boss Letter and Task 5–7 QAB frames."],
-      "verification": ["The static and browser audits confirm 13 unique IDs, written classifications A/C/C/A/A+C/B/B, podcast classifications A/listening-only/A/C/listening-only, and no recording or sentence-evidence payload."]
+      "verification": ["The static and browser audits confirm 13 unique IDs, complete page/DOM/type/writer/reader/date/reference/route/reminder metadata, written classifications A/C/C/A/A+C/B/B, podcast classifications A/listening-only/A/C/listening-only, and no recording or sentence-evidence payload."]
     },
     {
       "id": "P3-2013-B1-STAGE2-TEST",
       "path": "tools/test-2013-b1-super-curation-part2.cjs",
       "status": "verified",
-      "sha256": "42042ac0c38001663c3c58dd1e534bf91ffc6ed131a4f6c3e7fab90cc96ce09e",
+      "sha256": "8d6764aab3194194dbef96b545abbd678d7de5359e48632630a611c2f5afef0a",
       "requirementIds": ["V7-TEST-01", "V7-STATE-02", "V7-NAV-01", "V7-A11Y-01"],
       "goldenManualCitations": ["Release evidence must exercise the complete learner journey, reload boundaries, rewind projection, spotlight parity and exact production scripts before publication."],
       "lineByLineCitations": ["Reference acceptance pattern: verify first, representative middle, shared source, note overview, listening-only and final completion states at a wide desktop viewport."],
-      "verification": ["The unmodified production assets pass the same 13-step regression in Chromium and Firefox and produce six browser screenshots per engine."]
+      "verification": ["The unmodified production assets pass the same 13-step regression and metadata audit in Chromium and Firefox and produce the complete six-view wide-desktop deliverable set per engine."]
     }
   ]
 }

@@ -20,11 +20,24 @@ const server=http.createServer((req,res)=>{const file=path.resolve(root,'.'+deco
     stage1:window.EDMUND_2013_B1_CURATION_DEBUG.steps.length,
     stage2:window.EDMUND_2013_B1_CURATION_DEBUG.categories.length,
     ids:window.EDMUND_2013_B1_CURATION_DEBUG.categories.map(item=>item.id),
+    metadata:window.EDMUND_2013_B1_CURATION_DEBUG.categories.map(item=>({
+      id:item.id, page:item.page, selector:item.selector, documentType:item.documentType,
+      writerOrSpeaker:item.writerOrSpeaker, intendedReader:item.intendedReader,
+      hasDate:Object.hasOwn(item,'date'), sourceReference:item.sourceReference,
+      possibleFinalTasks:item.possibleFinalTasks, verificationReminder:item.verificationReminder
+    })),
     targetAudit:window.EDMUND_2013_B1_CURATION_DEBUG.targetAudit
   }));
   assert.equal(debug.stage1,81,'Stage 1 remains exactly 81 steps');
   assert.equal(debug.stage2,13,'Stage 2 has 13 real source-classification steps');
   assert.equal(new Set(debug.ids).size,13,'Stage 2 IDs are stable and unique');
+  for(const item of debug.metadata){
+    assert.ok(Number.isInteger(item.page),`${item.id} has a printed page`);
+    assert.match(item.selector,/^#source-2013-b1-/,`${item.id} has a stable DOM target`);
+    for(const field of ['documentType','writerOrSpeaker','intendedReader','sourceReference','verificationReminder'])assert.ok(item[field],`${item.id} has ${field}`);
+    assert.equal(item.hasDate,true,`${item.id} records the date or an explicit null`);
+    assert.ok(Array.isArray(item.possibleFinalTasks),`${item.id} stores possible later task routes`);
+  }
   assert.deepEqual(debug.targetAudit,[],'all Stage 1 and Stage 2 targets resolve');
   assert.match(await page.locator('#curation-step-count').innerText(),/步驟 1 \/ 81/);
   assert.equal(await page.locator('[data-stage="categorization"]').isDisabled(),false);
