@@ -24,7 +24,7 @@
   "files": [
     {
       "path": "paper3/2013-b1/index.html",
-      "sha256": "c370a5f2dfb8ed18854240ed82d17fb964a2186df005026c465396b6d72e5f33",
+      "sha256": "06e7e8d5032de58981c88acea240a2240407f0f8c99c5af28dffbbefefbba172",
       "requirements": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -37,7 +37,7 @@
     },
     {
       "path": "paper3/2013-b1/super-curation-data.js",
-      "sha256": "0e42c017c579284662f2053c6bc03df69b2f6381bca11af697a1fc3a1fe49def",
+      "sha256": "a87fe745cf4716b7d9723c9c95f83880d196a67f4dda11dbbf80bce608f263a1",
       "requirements": [
         "V7-SRC-01",
         "V7-BOSS-01",
@@ -49,7 +49,7 @@
     },
     {
       "path": "paper3/2013-b1/super-curation.js",
-      "sha256": "d128490f2f92d9ed3a08f8b6d57307866cf5b0fb3d14ce77a8fda34783cad5b9",
+      "sha256": "ac47141f87888c171ee3e8d8131f12559899e37e57192208c0c001108fca1fd3",
       "requirements": [
         "V7-BOSS-01",
         "V7-NAV-01",
@@ -57,24 +57,24 @@
         "V7-A11Y-01",
         "V7-TEST-01"
       ],
-      "evidence": "Implements exact-range marking, deterministic rewind, stable-ID restoration, bookmarks, spotlight, square route stamps, source return and contextual writable help without later-stage answers.",
+      "evidence": "Implements exact-range marking, deterministic rewind, stable-ID restoration, bookmarks, spotlight and cumulative heading-level A/B/C route stamps, including shared A+C sources, without later-stage answers.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b1/super-curation.css",
-      "sha256": "5913d513cffef713c7b79d3037bb106670845696e594bb6e2296c7f0a01c171c",
+      "sha256": "673f7b4ce89d86a29099725cea5c6968bbe2cb90c8ea32303598e145998f8c86",
       "requirements": [
         "V7-BOSS-01",
         "V7-MOTION-01",
         "V7-A11Y-01",
         "V7-RESP-01"
       ],
-      "evidence": "Provides the wide five-stage product layout, task colours, non-content strike, source-route geometry, square A/B/C stamps, focus states and reduced-motion handling.",
+      "evidence": "Provides the wide five-stage product layout, task colours, non-content strike, source-route geometry, square heading-level A/B/C stamps, shared-source stacking, focus states and reduced-motion handling.",
       "status": "verified"
     },
     {
       "path": "tools/test-2013-b1-part1-browser.mjs",
-      "sha256": "bdcbeb93683f694eb5cc49e0e6e3b41d5e67a3c5109a533e1dd2017ce173c32c",
+      "sha256": "b50433179d16f2d7e7e3b5df9717785de6b5befd81376f86c3657e0a346ea8cc",
       "requirements": [
         "V7-TEST-01",
         "V7-BOSS-01",
@@ -82,7 +82,7 @@
         "V7-STATE-01",
         "V7-A11Y-01"
       ],
-      "evidence": "Chromium and Firefox gates prove 81 forward steps, 80 reverse transitions, exact phrase audit, no future-mark leaks, reload restoration, spotlight, help draft, route stamp and four wide screenshots.",
+      "evidence": "Chromium and Firefox gates prove 81 forward steps, 80 reverse transitions, exact phrase audit, no future-mark or future-stamp leaks, eight stamped headings, ten total stamps, two A+C shared sources, reload restoration, spotlight, help draft and four wide screenshots.",
       "status": "verified"
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "path": "docs/paper3/2013_B1_STAGE1_SOURCE_MAPPING.md",
-      "sha256": "dda7b8af6fdfe123acb7d0f0f215622b4d0958e3e9b0a8d3fb425914f2e2e862",
+      "sha256": "25a1e989b476ccbd8d3d852e9cd05e7c7ffc89e8de0211a42eec380300eab8a9",
       "requirements": [
         "V7-SRC-01",
         "V7-TEST-01"
@@ -107,7 +107,7 @@
     },
     {
       "path": "docs/paper3/2013_B1_STAGE1_IMPLEMENTATION_REPORT.md",
-      "sha256": "989056aae4b77d33af23bfa3844f4337b02275ac9b7c244a5c49c79a054e2b1f",
+      "sha256": "ac6d7ff42a59efc13dd79a3b925e21a1b0fc807b8bc6eb717a097e2a4a0c0f2b",
       "requirements": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -1661,7 +1661,7 @@
       "id": "P3-2013-B1-STAGE1-INDEX",
       "path": "paper3/2013-b1/index.html",
       "status": "verified",
-      "sha256": "c370a5f2dfb8ed18854240ed82d17fb964a2186df005026c465396b6d72e5f33",
+      "sha256": "06e7e8d5032de58981c88acea240a2240407f0f8c99c5af28dffbbefefbba172",
       "requirementIds": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -1681,7 +1681,7 @@
       "id": "P3-2013-B1-STAGE1-DATA",
       "path": "paper3/2013-b1/super-curation-data.js",
       "status": "verified",
-      "sha256": "0e42c017c579284662f2053c6bc03df69b2f6381bca11af697a1fc3a1fe49def",
+      "sha256": "a87fe745cf4716b7d9723c9c95f83880d196a67f4dda11dbbf80bce608f263a1",
       "requirementIds": [
         "V7-SRC-01",
         "V7-BOSS-01",
@@ -1701,7 +1701,7 @@
       "id": "P3-2013-B1-STAGE1-CONTROLLER",
       "path": "paper3/2013-b1/super-curation.js",
       "status": "verified",
-      "sha256": "d128490f2f92d9ed3a08f8b6d57307866cf5b0fb3d14ce77a8fda34783cad5b9",
+      "sha256": "ac47141f87888c171ee3e8d8131f12559899e37e57192208c0c001108fca1fd3",
       "requirementIds": [
         "V7-BOSS-01",
         "V7-NAV-01",
@@ -1716,14 +1716,14 @@
         "2025 controller keeps native text intact, projects a separate annotation layer and routes to source headings without revealing evidence early."
       ],
       "verification": [
-        "Chromium and Firefox pass 81 forward steps, 80 reverse transitions with no future-only marks, beginning/middle/final reload, spotlight on/off, help draft persistence, exact source returns and the final 81/81 state."
+        "Chromium and Firefox pass 81 forward steps, 80 reverse transitions with no future-only marks or stamps, all eight source headings and ten task stamps, both A+C shared sources, beginning/middle/final reload, spotlight on/off, help draft persistence, exact source returns and the final 81/81 state."
       ]
     },
     {
       "id": "P3-2013-B1-STAGE1-STYLES",
       "path": "paper3/2013-b1/super-curation.css",
       "status": "verified",
-      "sha256": "5913d513cffef713c7b79d3037bb106670845696e594bb6e2296c7f0a01c171c",
+      "sha256": "673f7b4ce89d86a29099725cea5c6968bbe2cb90c8ea32303598e145998f8c86",
       "requirementIds": [
         "V7-BOSS-01",
         "V7-MOTION-01",
@@ -1737,7 +1737,7 @@
         "2025 desktop reference uses a wide fixed teaching dock, five-stage progress rail, task stamps, route line and reduced-motion fallback."
       ],
       "verification": [
-        "Four 1920×1200 screenshots verify first, middle, source-route and final states; the source route shows the square Task B stamp and the browser run records no page errors."
+        "Four 1920×1200 screenshots verify first, middle, source-route and final states; the source route shows its square Task B heading stamp, automated final-state assertions prove eight headings and ten stamps including both A+C shared sources, and the browser run records no page errors."
       ]
     },
     {
@@ -6489,7 +6489,7 @@
       "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: preserve the approved task-colour grammar, visible source routing, spotlight parity and wide-desktop readability."],
       "lineByLineCitations": ["2025/2017 B2 visual grammar for cyan Task A, amber Task B, pink Task C, green source cues and red exclusion marks."],
       "verification": ["Four 1920×1200 screenshots verify first, middle, source-route and final states; reduced-motion rules, keyboard focus states and narrow-width containment are present."],
-      "sha256": "5913d513cffef713c7b79d3037bb106670845696e594bb6e2296c7f0a01c171c"
+      "sha256": "673f7b4ce89d86a29099725cea5c6968bbe2cb90c8ea32303598e145998f8c86"
     }
   ]
 }

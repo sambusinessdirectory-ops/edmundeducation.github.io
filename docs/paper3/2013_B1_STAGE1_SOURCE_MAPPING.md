@@ -1,6 +1,6 @@
 # 2013 B1 Super Curation · Stage 1 source mapping
 
-- Lesson version: `2013-b1-stage1-v1.0.0`
+- Lesson version: `2013-b1-stage1-v1.0.1`
 - Exact Stage 1 step count: **81**
 - Scope: instruction/situation analysis only. No Stage 2–5 evidence or answers are included.
 - Primary reconstructed source: `paper3/2013-b1/index.html` (Data File pp.2–9 and Question-Answer Book pp.1–3).
