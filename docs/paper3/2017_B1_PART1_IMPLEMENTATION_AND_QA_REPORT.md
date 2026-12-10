@@ -1,7 +1,7 @@
 # 2017 DSE Paper 3 B1 — Part 1 implementation and QA report
 
-Date: 2026-12-03  
-Release scope: **Super Curation Stage 1 only**
+Date: 2026-12-10
+Release scope: **Super Curation Stage 1 only, including persistent Boss Letter source stamps**
 
 ## Outcome
 
@@ -15,6 +15,7 @@ The five-stage rail is present for orientation. Only Stage 1 is enabled in this 
 - A wide-desktop Stage 1 shell adds the fixed five-stage rail, left teaching dock, right three-task map, previous/next navigation, a 63-step direct picker, truthful current/completed counters, bookmarks, local help drafts and spotlight control.
 - Exact source phrases are progressively revealed in authored order. Task A uses cyan, Task B amber and Task C pink; source directions are green; administrative/non-content wording receives a red strike.
 - Ten source-route checkpoints navigate only to a source heading or the blank Business Matters note sheet. They do not disclose the later-stage evidence stored in those sources.
+- Every Boss Letter source route now applies a persistent square task stamp to that source heading. Pages shared by two tasks accumulate both stamps: the Business Matters note sheet and residents’ email show A+C, while WhatsApp shows B+C. Rewinding removes only stamps introduced by future route steps; reset removes every stamp.
 - State is stored under `edmund.paper3.2017-b1.super-curation.stage1.v1` using stable step IDs. Beginning, middle and final positions restore after reload.
 - Reverse navigation rebuilds the cumulative view only through the selected step, so future-only marks are removed.
 
@@ -36,20 +37,20 @@ Result:
 
 ```text
 ok: true
-browser: chromium
+browser: chromium and firefox
 stepCount: 63
 targetAudit: 0
 forwardSteps: 63
 reverseSteps: 62
 reloadChecks: beginning, middle, final
 spotlightChecks: off, on
-routeStamp: C
+sourceStampChecks: persistent, shared, rewind, reset, all-seven-sources
 bookmark: true
 helpDraft: true
 screenshots: 4
 ```
 
-The test loads the production HTML and scripts, clears storage, verifies all 13 native pages, both page filters, the Chinese comparison toggle and a native answer-field word count, checks all five rail entries and the Stage 2–5 lock, verifies unique stable IDs and exact target resolution, walks every step forward, walks every transition backward while rejecting future-mark leakage, tests beginning/middle/final reloads, toggles spotlight, exercises a Task C engineering-report route, saves a bookmark and help draft, and rejects browser console/page errors.
+The test loads the production HTML and scripts, clears storage, verifies all 13 native pages, both page filters, the Chinese comparison toggle and a native answer-field word count, checks all five rail entries and the Stage 2–5 lock, verifies unique stable IDs and exact target resolution, walks every step forward, walks every transition backward while rejecting future-mark and future-stamp leakage, tests beginning/middle/final reloads, toggles spotlight, verifies all seven stamped source headings plus A+C/B+C shared-source accumulation, rewinds before Task C, resets all stamps, saves a bookmark and help draft, and rejects browser console/page errors. The complete journey passes in Chromium and Firefox.
 
 Visual evidence:
 
