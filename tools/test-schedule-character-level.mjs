@@ -8,13 +8,25 @@ const styles = await readFile(new URL("../schedule-character-level.css", import.
 assert.match(html, /data-character-level hidden/, "Character panel must be hidden before authentication");
 assert.match(html, /data-character-level-mode="classic"/, "Classic Eddy mode is missing");
 assert.match(html, /data-character-level-mode="adventure"/, "Adventure Eddy mode is missing");
+assert.match(html, /data-character-level-rig/, "Smooth classic Eddy rig is missing");
+assert.match(html, /data-character-level-mode-state="classic"/, "Classic rig must be the initial mode");
+assert.match(script, /art\.dataset\.characterLevelModeState = normalized/, "Mode switch must control the rig state");
 assert.match(script, /state\.currentUser\?\.role === "student"[\s\S]*CHARACTER_LEVEL_TEST_STUDENT_IDS\.has\(String\(state\.currentUser\.id\)\)/, "Panel must require a student login with an allowlisted UUID");
 assert.match(script, /9aa7f9cd-38b9-4c83-8014-b7a36b8d1342/, "The designated Test account UUID is missing");
 assert.match(script, /panel\.hidden = !isTestStudent/, "Non-test accounts must keep the panel hidden");
 assert.match(styles, /@media \(max-width: 850px\)/, "Tablet layout is missing");
 assert.match(styles, /@media \(max-width: 560px\)/, "Phone layout is missing");
+assert.match(styles, /@keyframes eddy-idle-breathe/, "Anchored breathing animation is missing");
+assert.match(styles, /@keyframes eddy-idle-head/, "Head idle animation is missing");
+assert.match(styles, /@keyframes eddy-idle-mane/, "Mane idle animation is missing");
+assert.match(styles, /@keyframes eddy-idle-tail/, "Tail idle animation is missing");
+assert.match(styles, /@keyframes eddy-idle-blink/, "Blink animation is missing");
+assert.match(styles, /transform-origin:\s*50% 92%/, "The character motion must remain anchored near the hoof baseline");
+assert.match(styles, /prefers-reduced-motion:[\s\S]*character-level-rig-motion[\s\S]*animation:\s*none/, "Reduced-motion users must receive a static Eddy");
 
 await access(new URL("../schedule-character-level/eddy-level-classic-v1.gif", import.meta.url));
 await access(new URL("../schedule-character-level/eddy-level-adventure-v1.gif", import.meta.url));
+await access(new URL("../schedule-character-level/eddy-level-classic-camera-v2-master.png", import.meta.url));
+await access(new URL("../schedule-character-level/eddy-level-classic-camera-v2-blink.png", import.meta.url));
 
 console.log("Schedule character-level test-account gate checks passed.");

@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="eddy-schedule-homework-completion-dialogue.css?v=20261025-five1">
   <link rel="stylesheet" href="eddy-schedule-two-day-dialogue.css?v=20261026-1">
   <link rel="stylesheet" href="eddy-schedule-return-dialogue.css?v=20261026-1">
-  <link rel="stylesheet" href="schedule-character-level.css?v=20261210-test1">
+  <link rel="stylesheet" href="schedule-character-level.css?v=20261210-idle-rig1">
   <script defer src="/pwa-register.js"></script>
   <style>
     @font-face {
@@ -2549,14 +2549,25 @@
       <section class="character-level-panel" data-character-level hidden aria-labelledby="character-level-title">
         <div class="character-level-stage" aria-label="Eddy 角色展示">
           <div class="character-level-aura" aria-hidden="true"></div>
-          <img
-            class="character-level-eddy"
-            data-character-level-eddy
-            src="schedule-character-level/eddy-level-classic-v1.gif"
-            alt="Eddy 學習夥伴"
-            width="512"
-            height="512"
-          >
+          <div class="character-level-art" data-character-level-art data-character-level-mode-state="classic">
+            <div class="character-level-rig" data-character-level-rig role="img" aria-label="Eddy 學習夥伴">
+              <div class="character-level-rig-motion">
+                <img class="character-level-rig-frame character-level-rig-base" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512">
+                <img class="character-level-rig-frame character-level-rig-tail" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512" aria-hidden="true">
+                <img class="character-level-rig-frame character-level-rig-mane" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512" aria-hidden="true">
+                <img class="character-level-rig-frame character-level-rig-head" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512" aria-hidden="true">
+                <img class="character-level-rig-frame character-level-rig-blink" src="schedule-character-level/eddy-level-classic-camera-v2-blink.png" alt="" width="512" height="512" aria-hidden="true">
+              </div>
+            </div>
+            <img
+              class="character-level-eddy character-level-eddy-fallback"
+              data-character-level-eddy
+              src="schedule-character-level/eddy-level-adventure-v1.gif"
+              alt="Eddy 學習夥伴"
+              width="512"
+              height="512"
+            >
+          </div>
           <div class="character-level-mode" role="group" aria-label="Eddy 造型">
             <button type="button" data-character-level-mode="classic" aria-pressed="true">經典模式</button>
             <button type="button" data-character-level-mode="adventure" aria-pressed="false">冒險模式</button>
@@ -3053,7 +3064,7 @@
   <script defer src="eddy-schedule-incomplete-dialogue.js?v=20261127-sounds4"></script>
   <script defer src="eddy-schedule-self-rating-dialogue.js?v=20261101-motivation1"></script>
   <script defer src="eddy-schedule-return-dialogue.js?v=20261111-media1"></script>
-  <script type="module" src="schedule-system.js?v=20261210-character-level-test1"></script>
+  <script type="module" src="schedule-system.js?v=20261210-character-level-idle-rig1"></script>
   <script src="student-activity-log.js?v=20260910-1"></script>
   <script defer src="schedule-toolbar.js?v=20261028-1"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
