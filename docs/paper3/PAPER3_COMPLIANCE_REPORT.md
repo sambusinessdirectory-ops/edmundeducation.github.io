@@ -1041,6 +1041,28 @@ The persistent annotation layer uses task colours for answer material, pale gree
 | `P3-2013-B1-STAGE1-STYLES` | Matches the established wide desktop product, task colours, non-content strikes, source-route treatment, square heading stamps and reduced-motion behaviour. |
 
 
+## 2013 B1 Super Curation — Stage 2 data categorization
+
+- Release: `2013-b1-stage2-v1.0.0`.
+- Scope: Stage 2 only; 13 stable classification steps covering seven written sources, one native podcast-note overview and five authentic podcast headings. Stage 1 remains 81/81 and Stages 3–5 remain disabled.
+- Source inventory: the Boss Letter is retained as the instruction document rather than duplicated as a classification step. Written sources classify A, C, C, A, A+C, B, B in native page order.
+- Podcast sub-classification: `Why people travel` and `Adrian’s statistics` are Task A; `Unusual hotels` is Task C; `Information about travel and tourism in the past` and `Effects of travel and tourism` are listening-only. Listening-only remains a note-taking obligation and is not treated as useless content.
+- Progressive disclosure: Stage 2 classifies source documents and native note headings only. It exposes no recording answers, sentence evidence, evidence bank or writing model. Reverse navigation removes future podcast-heading stamps/strikes without erasing saved selections.
+- State: schema 2 migrates the existing Stage 1 envelope, restores both stable cursors, preserves original and current category selections, saves uncertain/listening-only choices, bookmarks, spotlight and reference-revision visibility.
+- Cumulative access: entering Stage 2 projects Stage 1 as 81/81 complete without requiring 81 repeated clicks; switching back and forth preserves the independent stable cursor for each stage.
+- Verification: Chromium and Firefox run the production scripts through all 13 Stage 2 steps forward and reverse, first/middle/final reload, A+C shared selection, uncertain and listening-only state, spotlight, bookmark, completion, Stage 1↔2 re-entry, target audit and Stage 3–5 boundary. The separate preservation gate also reruns all 81 Stage 1 steps forward and 80 reverse transitions in both browsers with the original eight headings and ten stamps. Six 1680×1050 Stage 2 screenshots cover first, shared, middle, podcast-overview, listening-only and completed-final states.
+- Reference limitation: the five named B1-specific Markdown/PDF references were absent at their stated paths. The authentic 2013 B1 native reconstruction and scans, Task 5–7 QAB frames, repository Golden Manual requirements and actual reference controllers were used; no missing source was invented and no 2013 B2 answer was transferred.
+
+| Evidence ID | Verified scope |
+|---|---|
+| `P3-2013-B1-STAGE1-INDEX` | Cumulative entrypoint adds stable native heading anchors, loads paper-specific Stage 2 data before the controller and keeps Stage 3–5 disabled. |
+| `P3-2013-B1-STAGE1-DATA` | The original 81 Stage 1 IDs and source routes remain unchanged while only the separate Stage 2 chapter is enabled. |
+| `P3-2013-B1-STAGE2-DATA` | Defines the 13-step source-ordered inventory, the A/C/B shared routes and the independently derived B1 podcast-heading classifications. |
+| `P3-2013-B1-STAGE1-CONTROLLER` | Cumulative controller migrates Stage 1 state, projects 81/81 on later-stage entry, restores stable Stage 2 selections, supports A/B/C/uncertain/listening-only choices, deterministic rewind, spotlight, bookmarks and re-entry. |
+| `P3-2013-B1-STAGE1-STYLES` | Cumulative stylesheet preserves the wide desktop dock and square task stamps while adding accessible category controls, source inventory, reference-revision disclosure and listening-only strikes. |
+| `P3-2013-B1-STAGE2-TEST` | Exercises the full 13-step forward/reverse/reload/state boundary against unmodified production assets and captures six wide screenshots. |
+
+
 ## 2014 B1 Super Curation — Stage 1 production release
 
 - Release: `2014-b1-super-curation-stage1-v1.4-exact-source-highlights`.

@@ -8,7 +8,7 @@ const {chromium, firefox} = require('/Users/sammak/.cache/codex-runtimes/codex-p
 const browserName = process.env.BROWSER === 'firefox' ? 'firefox' : 'chromium';
 const browserType = browserName === 'firefox' ? firefox : chromium;
 const pageUrl = process.env.PAGE_URL || 'http://127.0.0.1:8899/paper3/2013-b1/?curation=1';
-const screenshotDir = path.resolve('docs/paper3/screenshots/2013-b1-part1');
+const screenshotDir = path.resolve(process.env.SCREENSHOT_DIR || 'docs/paper3/screenshots/2013-b1-part1');
 await mkdir(screenshotDir, {recursive:true});
 
 const browser = await browserType.launch({headless:true});
@@ -61,7 +61,8 @@ const stepCount = await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.steps.l
 assert.equal(stepCount, 81, 'Unexpected Part 1 step count.');
 assert.deepEqual(audit, [], 'Every step must resolve to its exact source phrase.');
 assert.equal(await debug(() => document.querySelectorAll('.curation-stage-item').length), 5);
-assert.equal(await debug(() => [...document.querySelectorAll('.curation-stage-item')].slice(1).every(button => button.disabled)), true, 'Stages 2–5 must remain unavailable.');
+assert.equal(await debug(() => document.querySelector('.curation-stage-item[data-stage="categorization"]').disabled), false, 'Stage 2 must be available after its implementation.');
+assert.equal(await debug(() => [...document.querySelectorAll('.curation-stage-item')].slice(2).every(button => button.disabled)), true, 'Stages 3–5 must remain unavailable.');
 
 await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.reset());
 await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.setSpotlight(false));
