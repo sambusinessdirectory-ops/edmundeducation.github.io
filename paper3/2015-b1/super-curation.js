@@ -14,6 +14,8 @@
   const seenTaskAnchors = new Map();
   let routeReturnY = 0;
   let lastStampKey = '';
+  let focusGeneration = 0;
+  let focusTimers = [];
 
   const safeState = () => ({
     version: data.version,
@@ -211,42 +213,72 @@
     return (step.targets || []).map(target => target.text).join(' · ');
   }
 
-  function focusStep(step) {
-    const target = wrappedByStep.get(step.id)?.[0];
-    if (!target) return;
+  function cancelFocusSchedule() {
+    focusGeneration += 1;
+    focusTimers.forEach(timer => clearTimeout(timer));
+    focusTimers = [];
+    return focusGeneration;
+  }
+
+  function focusTarget(target, offset, generation) {
+    if (!target || generation !== focusGeneration || !state.active) return;
     const page = target.closest('.paper-page');
     if (page?.hidden) document.querySelector('[data-filter="all"]')?.click();
     requestAnimationFrame(() => {
+      if (generation !== focusGeneration || !state.active) return;
       const rect = target.getBoundingClientRect();
-      const top = window.scrollY + rect.top - Math.min(190, window.innerHeight * .22);
-      window.scrollTo({ top: Math.max(0, top), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      const top = window.scrollY + rect.top - offset;
+      window.scrollTo({ top: Math.max(0, top), behavior: 'instant' });
     });
   }
 
-  function visitRoute(step) {
-    const page = step.route?.pages?.[0];
+  function scheduleFocus(target, offset, { stabilize = false } = {}) {
+    const generation = cancelFocusSchedule();
+    focusTarget(target, offset, generation);
+    const delays = stabilize ? [90, 220, 480] : [120];
+    focusTimers = delays.map(delay => setTimeout(() => focusTarget(target, offset, generation), delay));
+  }
+
+  function focusBossStep(step, options) {
+    const target = wrappedByStep.get(step.id)?.[0];
+    if (!target) return;
+    scheduleFocus(target, Math.min(190, window.innerHeight * .22), options);
+  }
+
+  function focusRoutePage(step, page = step.route?.pages?.[0], options) {
     const target = document.querySelector(`#page-${page}`);
     if (!target) return;
+    scheduleFocus(target, Math.min(170, window.innerHeight * .18), options);
+  }
+
+  function focusStep(step, options) {
+    if (step.route?.pages?.length) focusRoutePage(step, step.route.pages[0], options);
+    else focusBossStep(step, options);
+  }
+
+  function visitRoute(step, page) {
     routeReturnY = window.scrollY;
-    if (target.hidden) document.querySelector('[data-filter="all"]')?.click();
-    target.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    focusRoutePage(step, page);
   }
 
   function renderRouteActions(step) {
     const holder = $('#curation-route-actions');
     holder.innerHTML = '';
     if (!step.route) return;
-    const visit = document.createElement('button');
-    visit.type = 'button';
-    visit.textContent = step.route.label;
-    visit.addEventListener('click', () => visitRoute(step));
-    holder.append(visit);
+    step.route.pages.forEach(page => {
+      const visit = document.createElement('button');
+      visit.type = 'button';
+      visit.dataset.routePage = String(page);
+      visit.textContent = step.route.pages.length > 1 ? `前往 Data File 第 ${page} 頁` : step.route.label;
+      visit.addEventListener('click', () => visitRoute(step, page));
+      holder.append(visit);
+    });
     const back = document.createElement('button');
     back.type = 'button';
     back.textContent = '返回 Boss Letter';
     back.addEventListener('click', () => {
-      if (routeReturnY) window.scrollTo({ top: routeReturnY, behavior: 'auto' });
-      focusStep(step);
+      if (routeReturnY) window.scrollTo({ top: routeReturnY, behavior: 'instant' });
+      focusBossStep(step);
     });
     holder.append(back);
   }
@@ -291,10 +323,12 @@
     rail.hidden = false;
     dock.hidden = false;
     launch?.setAttribute('aria-pressed', 'true');
-    render();
+    render({ focus: false });
+    focusStep(currentStep(), { stabilize: true });
   }
 
   function close() {
+    cancelFocusSchedule();
     state.active = false;
     body.classList.remove('curation-active');
     root.classList.remove('curation-spotlight-on');

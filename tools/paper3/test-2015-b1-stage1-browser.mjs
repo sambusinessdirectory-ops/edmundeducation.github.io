@@ -71,6 +71,8 @@ const initial = await json(`({
   steps: window.PAPER3_2015_B1_STAGE1.steps.length
 })`);
 assert.deepEqual(initial, { active: true, dockVisible: true, railVisible: true, stages: 5, enabledStages: 1, steps: 36 });
+const initialFocus = await json(`(() => { const page=document.querySelector('#page-4'); const current=document.querySelector('.curation-phrase.curation-current'); const p=page.getBoundingClientRect(); const c=current.getBoundingClientRect(); return { pageNear:p.top < innerHeight && p.bottom > 0, currentNear:c.top >= 0 && c.top < innerHeight }; })()`);
+assert.deepEqual(initialFocus, { pageNear: true, currentNear: true }, 'opening Stage 1 did not restore the Boss Letter');
 
 const stepIds = await json(`window.PAPER3_2015_B1_STAGE1.steps.map(step => step.id)`);
 const routeById = await json(`Object.fromEntries(window.PAPER3_2015_B1_STAGE1.steps.filter(step => step.route).map(step => [step.id, step.route.pages]))`);
@@ -147,15 +149,30 @@ assert.deepEqual(spotlight, { checked: false, active: false });
 
 for (const [id, pages] of Object.entries(routeById)) {
   await selectStep(id);
-  await evaluate(`document.querySelector('#curation-route-actions button').click()`);
-  await pause(320);
+  await pause(180);
   const destination = await json(`(() => { const el=document.querySelector('#page-${pages[0]}'); const r=el.getBoundingClientRect(); return { page:el.id, nearViewport:r.top < innerHeight && r.bottom > 0 }; })()`);
   assert.equal(destination.page, `page-${pages[0]}`);
-  assert.equal(destination.nearViewport, true, `${id} did not visit page ${pages[0]}`);
-  await evaluate(`document.querySelectorAll('#curation-route-actions button')[1].click()`);
-  await pause(80);
+  assert.equal(destination.nearViewport, true, `${id} did not automatically visit page ${pages[0]}`);
+  const routeButtons = await json(`[...document.querySelectorAll('#curation-route-actions [data-route-page]')].map(button=>Number(button.dataset.routePage))`);
+  assert.deepEqual(routeButtons, pages, `${id} did not expose every referenced source page`);
+  await command('browsingContext.reload', { context, wait: 'complete' });
+  await pause(540);
+  const restoredRoute = await json(`(() => { const el=document.querySelector('#page-${pages[0]}'); const r=el.getBoundingClientRect(); return { selected:document.querySelector('#curation-step-select').value, nearViewport:r.top < innerHeight && r.bottom > 0 }; })()`);
+  assert.deepEqual(restoredRoute, { selected:id, nearViewport:true }, `${id} route position did not survive reload`);
+  await evaluate(`document.querySelector('#curation-route-actions button:last-child').click()`);
+  await pause(160);
+  const returnedBoss = await json(`(() => { const el=document.querySelector('.curation-phrase.curation-current'); const r=el.getBoundingClientRect(); return r.top >= 0 && r.top < innerHeight; })()`);
+  assert.equal(returnedBoss, true, `${id} did not return to its Boss Letter phrase`);
+  const index = stepIds.indexOf(id);
+  const ordinary = stepIds.slice(index + 1).find(candidate => !routeById[candidate]);
+  if (ordinary) {
+    await selectStep(ordinary);
+    await pause(180);
+    const ordinaryFocus = await json(`(() => { const el=document.querySelector('.curation-phrase.curation-current'); const page=el.closest('.paper-page'); const r=el.getBoundingClientRect(); return { page:page.id, nearViewport:r.top >= 0 && r.top < innerHeight }; })()`);
+    assert.deepEqual(ordinaryFocus, { page:'page-4', nearViewport:true }, `${ordinary} did not return to the Boss Letter`);
+  }
 }
 
 socket.close();
-console.log(`2015 B1 Stage 1 browser journey: PASS (36 forward, 36 reverse, 3 reloads, 13 routes, spotlight on/off)`);
+console.log(`2015 B1 Stage 1 browser journey: PASS (36 forward, 36 reverse, opening focus, 3 position reloads, 13 automatic route reloads, Boss Letter returns, spotlight on/off)`);
 console.log(`Screenshots: ${screenshots}`);
