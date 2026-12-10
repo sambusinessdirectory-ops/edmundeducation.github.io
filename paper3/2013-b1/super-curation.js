@@ -134,6 +134,31 @@
     }
   }
 
+  // Boss Letter source routes belong to exact source-document headings. Keep
+  // the stamp holder attached to that heading so a reached route remains
+  // visible after returning to the letter, and shared sources can show A + C.
+  const factRouteGroups = new Map();
+  for (const item of steps.filter(step => step.sourceJump && step.task && step.target)) {
+    const heading = item.target.closest('h1,h2,h3');
+    if (!heading) {
+      targetAudit.push({stepId:item.id, selector:item.selector, phrase:item.phrase, reason:'source-heading-missing'});
+      continue;
+    }
+    if (!factRouteGroups.has(heading)) {
+      factRouteGroups.set(heading, {heading, routes:[], holder:null, wrapper:null, signature:''});
+    }
+    factRouteGroups.get(heading).routes.push(item);
+  }
+  for (const group of factRouteGroups.values()) {
+    const wrapper = make('div', 'curation-fact-heading');
+    const holder = make('div', 'curation-fact-stamps');
+    holder.setAttribute('aria-label', '來源路線 Task 標記');
+    group.heading.before(wrapper);
+    wrapper.append(holder, group.heading);
+    group.wrapper = wrapper;
+    group.holder = holder;
+  }
+
   const launch = make('button', 'curation-launch', '✦ Super Curation');
   launch.type = 'button';
   launch.id = 'curation-toggle';
@@ -185,6 +210,32 @@
   const completedCount = () => state.completedIds.length;
   const typeLabel = step => step.final ? 'Stage 1 · 完成檢查' : step.kind === 'A' ? 'Task A · 任務要求' : step.kind === 'B' ? 'Task B · 任務要求' : step.kind === 'C' ? 'Task C · 任務要求' : step.kind === 'noise' ? '不寫入答案' : '來源／格式提示';
 
+  function syncFactRouteStamps(step) {
+    for (const group of factRouteGroups.values()) {
+      const visibleByTask = new Map();
+      for (const routeStep of group.routes) {
+        if (routeStep.index <= step.index && !visibleByTask.has(routeStep.task)) {
+          visibleByTask.set(routeStep.task, routeStep);
+        }
+      }
+      const signature = [...visibleByTask.keys()].join('');
+      if (signature === group.signature) continue;
+      const previous = group.signature;
+      group.holder.replaceChildren();
+      for (const [task, routeStep] of visibleByTask) {
+        const stamp = make('span', `curation-fact-stamp curation-fact-stamp-${task}`, task);
+        stamp.dataset.task = task;
+        stamp.dataset.curationRouteStep = routeStep.id;
+        stamp.setAttribute('role', 'img');
+        stamp.setAttribute('aria-label', `來源路線標記：Task ${task}`);
+        if (!previous.includes(task)) stamp.classList.add('curation-fact-stamp-enter');
+        group.holder.append(stamp);
+      }
+      group.wrapper.classList.toggle('has-stamps', visibleByTask.size > 0);
+      group.signature = signature;
+    }
+  }
+
   function reveal(step) {
     $$('.curation-mark').forEach(mark => mark.classList.remove('is-revealed', 'curation-target'));
     for (const item of steps.slice(0, step.index + 1)) {
@@ -197,13 +248,7 @@
       paragraph.classList.toggle('curation-task-revealed', step.index >= first);
     });
     if (step.target?.isConnected) step.target.classList.add('curation-target');
-    $$('.curation-route-stamp').forEach(stamp => stamp.remove());
-    if (step.sourceJump && step.task && step.target?.isConnected) {
-      const sheet = step.target.closest('.recreated-page') || step.target;
-      const stamp = make('span', `curation-route-stamp task-${step.task}`, step.task);
-      stamp.setAttribute('aria-label', `Task ${step.task} 來源`);
-      sheet.prepend(stamp);
-    }
+    syncFactRouteStamps(step);
   }
 
   function renderTaskMap(step) {
