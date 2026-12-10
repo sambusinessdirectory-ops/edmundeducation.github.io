@@ -111,7 +111,7 @@ const server = http.createServer((request, response) => {
     assert.equal(await page.getByText('已寫入（重播不重複）', { exact: true }).count(), 0);
 
     await page.evaluate(({ legacyLine }) => {
-      const currentKey = 'edmund-paper3-2019-b2-curation-v9';
+      const currentKey = 'edmund-paper3-2019-b2-curation-v10';
       const legacyKey = 'edmund-paper3-2019-b2-curation-v8';
       const envelope = JSON.parse(localStorage.getItem(currentKey));
       envelope.version = '2019-b2-super-curation-v8';
@@ -132,7 +132,7 @@ const server = http.createServer((request, response) => {
     assert.equal(migrated.field, `Learner note\n${expectedFilmBudget}`);
 
     await page.evaluate(() => {
-      const currentKey = 'edmund-paper3-2019-b2-curation-v9';
+      const currentKey = 'edmund-paper3-2019-b2-curation-v10';
       const envelope = JSON.parse(localStorage.getItem(currentKey));
       const slot = String(envelope.activeSlot);
       envelope.slots[slot].tab = 'listen';
