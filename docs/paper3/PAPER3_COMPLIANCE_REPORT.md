@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2019-b2-stage4-route-production-20261210-v1`
+Compliance revision: `paper3-2015-b1-stage1-scroll-restoration-20261210-v1`
 
 ## 2017 B1 Super Curation — Stage 1 production release
 
@@ -21,16 +21,16 @@ Verification passed: 63 forward steps, 62 reverse transitions, zero unresolved t
 
 The permanent `/paper3/2015-b1/` route now contains the first Super Curation teaching stage for the authentic Bubblegum / Atlantic Plaza paper. Its 36-step Boss Letter sequence identifies Malcolm Parker as writer, Starsky Chung as the instruction recipient, the three required products, intended readers, every required content point, qualifications and all named source routes. Stages 2–5 remain visible but disabled; no source classification, Podcast evidence reading, Data File curation or writing content is exposed.
 
-The flow uses exact Data File page 4 phrases. Task A is cyan, Task B yellow, Task C rose and source routes green. Thirteen route steps add 46×50 square task stamps to pages 3, 5, 6, 7, 8 and 9; shared pages accumulate stamps. Visible marks and stamps are reconstructed from the stable current step, so Back removes future state. Saved progress restores by descriptive ID, all steps are directly selectable, spotlight is optional, and the final step completes only Stage 1.
+The flow uses exact Data File page 4 phrases. Task A is cyan, Task B yellow, Task C rose and source routes green. Thirteen route steps add 46×50 square task stamps to pages 3, 5, 6, 7, 8 and 9; shared pages accumulate stamps. Opening or returning to an ordinary step holds the exact Boss Letter phrase in view; entering or restoring a source-route step automatically opens its first referenced Data File page, and multi-page routes retain one explicit control per page. A generation token cancels stale delayed focus work during rapid navigation. Visible marks and stamps are reconstructed from the stable current step, so Back removes future state. Saved progress restores by descriptive ID, all steps are directly selectable, spotlight is optional, and the final step completes only Stage 1.
 
 | Evidence ID | Verified scope |
 |---|---|
 | `P3-2015-B1-STAGE1-INDEX` | Native 13-page reader plus cache-busted Stage 1 bootstrap and launch control |
 | `P3-2015-B1-STAGE1-DATA` | 36 exact-phrase steps, 13 named-source routes, independent 2015 B1 teaching copy and strict Stage 1 boundary |
-| `P3-2015-B1-STAGE1-CONTROLLER` | Stable-ID navigation, saved re-entry, direct jump, reversible marks/stamps, visit/return, bookmark, keyboard and spotlight behavior |
+| `P3-2015-B1-STAGE1-CONTROLLER` | Stable-ID navigation, saved re-entry, automatic Boss/source focus, multi-page routes, reversible marks/stamps, bookmark, keyboard and spotlight behavior |
 | `P3-2015-B1-STAGE1-STYLES` | Wide dock, five-stage rail, A/B/C/route colours, numbered requirements, page stamps and reduced-motion/print fallbacks |
 
-Verification passed: 36 forward steps, 36 reverse steps, reload restoration at beginning/middle/final, all 13 source visits/returns, deterministic stamp rewind, spotlight on/off, the static source contract, JavaScript syntax, whitespace and the Paper 3 governance gate. Four 1920×1200 screenshots and the full source map accompany the release.
+Verification passed: 36 forward steps, 36 reverse steps, opening Boss Letter focus, reload restoration at beginning/middle/final, all 13 automatic source-route restores, explicit Boss Letter returns, both pages of the multi-page WhatsApp route, deterministic stamp rewind, spotlight on/off, the static source contract, JavaScript syntax, whitespace and the Paper 3 governance gate. Four 1920×1200 screenshots and the full source map accompany the release.
 
 ## 2021 B1 Super Curation — Part 1 only
 
