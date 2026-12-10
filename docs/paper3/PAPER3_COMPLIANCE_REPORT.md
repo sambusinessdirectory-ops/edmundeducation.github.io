@@ -1,6 +1,21 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2021-b1-part1-20261203-v1`
+Compliance revision: `paper3-2015-b1-stage1-production-20261210-v1`
+
+## 2015 B1 Super Curation — Stage 1 production release
+
+The permanent `/paper3/2015-b1/` route now contains the first Super Curation teaching stage for the authentic Bubblegum / Atlantic Plaza paper. Its 36-step Boss Letter sequence identifies Malcolm Parker as writer, Starsky Chung as the instruction recipient, the three required products, intended readers, every required content point, qualifications and all named source routes. Stages 2–5 remain visible but disabled; no source classification, Podcast evidence reading, Data File curation or writing content is exposed.
+
+The flow uses exact Data File page 4 phrases. Task A is cyan, Task B yellow, Task C rose and source routes green. Thirteen route steps add 46×50 square task stamps to pages 3, 5, 6, 7, 8 and 9; shared pages accumulate stamps. Visible marks and stamps are reconstructed from the stable current step, so Back removes future state. Saved progress restores by descriptive ID, all steps are directly selectable, spotlight is optional, and the final step completes only Stage 1.
+
+| Evidence ID | Verified scope |
+|---|---|
+| `P3-2015-B1-STAGE1-INDEX` | Native 13-page reader plus cache-busted Stage 1 bootstrap and launch control |
+| `P3-2015-B1-STAGE1-DATA` | 36 exact-phrase steps, 13 named-source routes, independent 2015 B1 teaching copy and strict Stage 1 boundary |
+| `P3-2015-B1-STAGE1-CONTROLLER` | Stable-ID navigation, saved re-entry, direct jump, reversible marks/stamps, visit/return, bookmark, keyboard and spotlight behavior |
+| `P3-2015-B1-STAGE1-STYLES` | Wide dock, five-stage rail, A/B/C/route colours, numbered requirements, page stamps and reduced-motion/print fallbacks |
+
+Verification passed: 36 forward steps, 36 reverse steps, reload restoration at beginning/middle/final, all 13 source visits/returns, deterministic stamp rewind, spotlight on/off, the static source contract, JavaScript syntax, whitespace and the Paper 3 governance gate. Four 1920×1200 screenshots and the full source map accompany the release.
 
 ## 2021 B1 Super Curation — Part 1 only
 
@@ -985,3 +1000,24 @@ The persistent annotation layer uses task colours for answer material, pale gree
 - Teacher review: ready.
 - Student pilot: ready after teacher confirmation of the supplied model essays and optional Fanling evidence selection.
 - Production deployment: approved for `/paper3/2016-b2/` and included in this release.
+
+
+## 2013 B1 Super Curation — Stage 1 instruction analysis
+
+- Release: `2013-b1-stage1-v1.0.0`.
+- Scope: Stage 1 only; 81 stable instruction-analysis steps, 11 source visits and 11 paired returns. Stages 2–5 remain disabled and contain no later-stage evidence or answers.
+- Source separation: all teaching content is independently derived from the authentic 2013 B1 situation, Casey Wong email and Task 5–7 Question-Answer Book instructions. No 2025 answer wording or evidence is copied.
+- Provenance: `docs/paper3/2013_B1_STAGE1_SOURCE_MAPPING.md` maps every stable step ID to the exact 2013 source page, phrase and implementation line.
+- Progressive disclosure: future marks are absent; reached marks persist forward; reverse navigation recomputes the visible layer and removes future-only annotations.
+- Source routing: each destination visit focuses only the authentic heading, displays the task’s square A/B/C stamp and returns to the exact instruction without exposing source evidence.
+- State: the versioned stable-ID save restores current step, completion IDs, bookmarks, spotlight, Stage 1 completion and contextual help drafts after reload.
+- Accessibility: keyboard navigation, accessible control labels, non-colour task labels, writable help focus and reduced-motion rules are present.
+- Verification: `node tools/test-2013-b1-part1-browser.mjs` passes in Chromium and Firefox: 81 forward steps, 80 reverse transitions, zero target-audit failures, beginning/middle/final reload, spotlight off/on, square route stamp, help draft persistence, locked Stages 2–5 and four 1920×1200 screenshots without page errors.
+- Reference limitation: the B1-specific line-by-line Markdown, B1-specific Golden Manual PDF and named B1 annotated screenshot PDFs were absent from the stated paths. The available generic Golden Manual v8.2, required 2025 line-by-line reference, actual 2025 architecture, authentic 2013 B1 reconstruction and included page scans were used; no missing material was assumed.
+
+| Evidence ID | Verified scope |
+|---|---|
+| `P3-2013-B1-STAGE1-INDEX` | Loads only the paper-specific Stage 1 data, controller and styles after the unchanged native reader; later stages remain disabled. |
+| `P3-2013-B1-STAGE1-DATA` | Defines all 81 exact-source stable steps, 11 source visits, 11 paired returns and the strict Stage 1 completion boundary. |
+| `P3-2013-B1-STAGE1-CONTROLLER` | Owns deterministic reveal/rewind, stable restoration, bookmarks, spotlight, keyboard navigation, square stamps and contextual help. |
+| `P3-2013-B1-STAGE1-STYLES` | Matches the established wide desktop product, task colours, non-content strikes, source-route treatment, square stamps and reduced-motion behaviour. |
