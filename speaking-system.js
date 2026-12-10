@@ -210,6 +210,7 @@
     dseWordBookmarksLoaded: false,
     dseSession: null,
     impromptuListQuery: "",
+    impromptuPracticeKind: "",
     impromptuPracticeQuestion: null,
     impromptuHintVisible: false,
     dsePrepTimer: 0,
@@ -2119,12 +2120,15 @@
   }
 
   function renderImpromptuPractice() {
-    if (!state.impromptuPracticeQuestion) state.impromptuPracticeQuestion = IMPROMPTU_UI.drawQuestion?.() || null;
+    const kind = ["single", "phrase", "both"].includes(state.impromptuPracticeKind) ? state.impromptuPracticeKind : "";
+    if (kind && !state.impromptuPracticeQuestion) state.impromptuPracticeQuestion = IMPROMPTU_UI.drawQuestion?.("", kind) || null;
     dom.content.innerHTML = `
       <section class="content-panel impromptu-shell impromptu-practice-shell">
-        ${sectionHeader("練習模式 Practice Mode", "系統會從單字題及短句題隨機抽題。先自行組織答案，需要時才按提示。", "HKPF · RANDOM DRAW")}
-        ${IMPROMPTU_UI.practiceHtml?.(state.impromptuPracticeQuestion, state.impromptuHintVisible) || ""}
+        ${sectionHeader("練習模式 Practice Mode", "先選擇單字題、短句題或混合題庫，再隨機抽題。先自行組織答案，需要時才按提示。", "HKPF · RANDOM DRAW")}
+        ${IMPROMPTU_UI.practiceModePickerHtml?.(kind) || ""}
+        ${kind ? (IMPROMPTU_UI.practiceHtml?.(state.impromptuPracticeQuestion, state.impromptuHintVisible) || "") : '<div class="impromptu-practice-waiting"><strong>請先選擇練習題型</strong><span>Choose Single Word, Short Phrase, or both.</span></div>'}
       </section>`;
+    IMPROMPTU_UI.syncControls?.(dom.content);
   }
 
   function dseStorageOwner() {
@@ -7860,11 +7864,24 @@
       if (impromptuCategory) {
         const category = impromptuCategory.dataset.impromptuCategory;
         if (category === "practice") {
-          state.impromptuPracticeQuestion = IMPROMPTU_UI.drawQuestion?.() || null;
+          state.impromptuPracticeKind = "";
+          state.impromptuPracticeQuestion = null;
           state.impromptuHintVisible = false;
           navigate({ view: "impromptu-practice", exam: "impromptu", agency: "hkpf", presentation: "impromptu" });
         } else {
           navigate({ view: "impromptu-list", exam: "impromptu", agency: "hkpf", kind: category === "phrase" ? "phrase" : "single", presentation: "impromptu" });
+        }
+        return;
+      }
+
+      const impromptuPracticeKind = event.target.closest("[data-impromptu-practice-kind]");
+      if (impromptuPracticeKind) {
+        const kind = impromptuPracticeKind.dataset.impromptuPracticeKind;
+        if (["single", "phrase", "both"].includes(kind)) {
+          state.impromptuPracticeKind = kind;
+          state.impromptuPracticeQuestion = IMPROMPTU_UI.drawQuestion?.("", kind) || null;
+          state.impromptuHintVisible = false;
+          renderImpromptuPractice();
         }
         return;
       }
@@ -7876,7 +7893,7 @@
       }
 
       if (event.target.closest("[data-impromptu-next]")) {
-        state.impromptuPracticeQuestion = IMPROMPTU_UI.drawQuestion?.(state.impromptuPracticeQuestion?.id) || null;
+        state.impromptuPracticeQuestion = IMPROMPTU_UI.drawQuestion?.(state.impromptuPracticeQuestion?.id, state.impromptuPracticeKind || "both") || null;
         state.impromptuHintVisible = false;
         renderImpromptuPractice();
         return;

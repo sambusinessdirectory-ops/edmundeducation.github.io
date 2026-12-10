@@ -47,17 +47,32 @@ const categories = ui.categoriesHtml();
 for (const label of ["單字題", "Single Word", "短句題", "Short Phrase", "練習模式", "Practice Mode"]) assert.match(categories, new RegExp(label));
 const singleRows = ui.questionRowsHtml("single", "Integrity");
 assert.match(singleRows, /Integrity/);
-assert.match(singleRows, /Type A/);
-assert.match(singleRows, /完整講稿/);
-assert.match(singleRows, /Good morning, everyone/);
-assert.match(singleRows, /<audio controls preload="none"/, "completed passages need a Kokoro player");
-assert.match(singleRows, /edmund-neural-audio\.edmundeducation\.workers\.dev/);
-assert.match(ui.questionRowsHtml("single", "Blockchain"), /impromptu-script-blank[^>]*><\/div>/, "questions absent from Sheet1 must remain blank");
+assert.match(singleRows, /data-impromptu-details/, "question guides should render lazily when opened");
+const integrityGuide = ui.detailsHtml(data.singleWord.find(item => item.question === "Integrity"));
+assert.match(integrityGuide, /Type A/);
+assert.match(integrityGuide, /完整講稿/);
+assert.match(integrityGuide.replace(/<[^>]+>/g, ""), /Good morning, everyone/);
+assert.match(integrityGuide, /<audio controls preload="none"/, "completed passages need a Kokoro player");
+assert.match(integrityGuide, /edmund-neural-audio\.edmundeducation\.workers\.dev/);
+assert.match(ui.detailsHtml(data.singleWord.find(item => item.question === "Blockchain")), /impromptu-script-blank[^>]*><\/div>/, "questions absent from Sheet1 must remain blank");
 
 const practice = ui.practiceHtml({ ...data.shortPhrase[0], kind: "phrase" }, false);
 assert.match(practice, /Blind Loyalty/);
 assert.doesNotMatch(practice, /Thinking Path/, "practice hints stay hidden initially");
 assert.match(ui.practiceHtml({ ...data.shortPhrase[0], kind: "phrase" }, true), /Thinking Path/);
+const picker = ui.practiceModePickerHtml("");
+for (const label of ["Single Word", "Short Phrase", "Single Word and Short Phrase"]) assert.match(picker, new RegExp(label));
+assert.equal(ui.drawQuestion("", "single").kind, "single");
+assert.equal(ui.drawQuestion("", "phrase").kind, "phrase");
+const timedGuide = ui.detailsHtml({
+  ...data.singleWord[0],
+  timings: [["Good", 0.12, 0.35], ["morning", 0.36, 0.8], ["everyone", 0.81, 1.2]]
+});
+assert.match(timedGuide, /data-impromptu-rate="0\.75" aria-pressed="true"/);
+assert.match(timedGuide, /data-impromptu-highlight/);
+assert.match(timedGuide, /data-impromptu-timing-index="0" data-start="0\.120"/);
+assert.match(timedGuide, /role="button" tabindex="0"/);
+assert.match(timedGuide, /<option value="5">5X<\/option>/);
 
 assert.ok(html.indexOf("speaking-impromptu-hkpf-scripts.js") < html.indexOf("speaking-impromptu-hkpf-data.js"), "scripts must load before data normalization");
 assert.ok(html.indexOf("speaking-impromptu-hkpf-audio-manifest.js") < html.indexOf("speaking-impromptu-hkpf-data.js"), "audio must load before data normalization");
@@ -70,9 +85,13 @@ assert.match(styles, /\.choice-card-wrap:has\(\[data-exam="impromptu"\]\)\s*\{\s
 assert.match(styles, /@media \(max-width: 680px\)[\s\S]*\.impromptu-agency-grid,[\s\S]*grid-template-columns:\s*1fr/);
 assert.match(styles, /\.impromptu-script-copy/);
 assert.match(styles, /\.impromptu-script-audio/);
+assert.match(styles, /\.impromptu-reader-controls/);
+assert.match(styles, /\.impromptu-timed-word\.is-spoken/);
+assert.match(styles, /\.impromptu-practice-picker/);
 
 const audio = context.window.EDMUND_SPEAKING_IMPROMPTU_HKPF_AUDIO;
 const audioMeta = context.window.EDMUND_SPEAKING_IMPROMPTU_HKPF_AUDIO_META;
+const audioTimings = context.window.EDMUND_SPEAKING_IMPROMPTU_HKPF_AUDIO_TIMINGS;
 assert.equal(audioMeta.engine, "Kokoro-82M");
 assert.equal(audioMeta.voice, "bm_fable");
 assert.equal(audioMeta.language, "en-gb");
@@ -81,5 +100,12 @@ assert.equal(audioMeta.complete, true);
 assert.equal(Object.keys(audio).length, 333);
 assert.equal(new Set(Object.values(audio)).size, 333);
 assert.ok(Object.values(audio).every(path => path.startsWith("assets/speaking-system/audio/edmund-neural/part3/impromptu-hkpf/v1/") && path.endsWith(".mp3")));
+assert.equal(Object.keys(audioTimings).length, 333, "every completed passage needs audio-derived synchronization timings");
+assert.equal(Object.values(audioTimings).reduce((total, rows) => total + rows.length, 0), 101304);
+const visibleWordPattern = /[\p{L}\p{N}]+(?:[’'][\p{L}\p{N}]+)*(?:-[\p{L}\p{N}]+)*/gu;
+for (const question of data.singleWord.filter(item => item.script)) {
+  assert.equal(question.timings.length, question.script.match(visibleWordPattern)?.length || 0, `${question.question}: timing count must match visible words`);
+  assert.ok(question.timings.every((row, index) => row[0] && Number.isFinite(row[1]) && Number.isFinite(row[2]) && row[2] > row[1] && (!index || row[1] >= question.timings[index - 1][2])), `${question.question}: timings must be positive and monotonic`);
+}
 
-console.log("HKPF Impromptu: 333 Sheet1 passages, 333 young British male Kokoro clips, reveal-on-click guides, random practice hinting and responsive styling passed.");
+console.log("HKPF Impromptu: 333 synchronized Kokoro passages, lazy reveal guides, playback/text controls, filtered random practice and responsive styling passed.");

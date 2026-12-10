@@ -52,11 +52,27 @@ try {
   assert.match(await loyalty.locator(".impromptu-script-copy").innerText(), /^Good morning, everyone\./);
   assert.equal(await loyalty.locator("audio").count(), 1);
   assert.match(await loyalty.locator("audio").getAttribute("src"), /impromptu-hkpf\/v1\/.+\.mp3$/);
+  assert.equal(await loyalty.locator("[data-impromptu-rate]").count(), 6);
+  assert.equal(await loyalty.locator('[data-impromptu-rate="0.75"]').getAttribute("aria-pressed"), "true");
+  assert.ok(await loyalty.locator("[data-impromptu-timing-index]").count() > 250);
+  assert.equal(await loyalty.locator("[data-impromptu-text-scale] option").count(), 19);
+  await loyalty.locator("[data-impromptu-text-scale]").selectOption("5");
+  assert.equal(await loyalty.locator(".impromptu-script-copy").evaluate(node => node.style.getPropertyValue("--impromptu-text-scale")), "5");
+  await loyalty.locator('[data-impromptu-rate="1.25"]').click();
+  await loyalty.locator("audio").dispatchEvent("play");
+  assert.equal(await loyalty.locator("audio").evaluate(node => node.playbackRate), 1.25);
+  await loyalty.locator("audio").dispatchEvent("pause");
+  const highlight = loyalty.locator("[data-impromptu-highlight]");
+  assert.equal(await highlight.locator("[data-impromptu-highlight-state]").innerText(), "ON");
+  await highlight.click();
+  assert.equal(await highlight.locator("[data-impromptu-highlight-state]").innerText(), "OFF");
+  await highlight.click();
 
   const search = page.locator("[data-impromptu-search]");
   await search.fill("Blockchain");
   const blockchain = page.locator('[data-impromptu-question="single-197"]');
   await blockchain.locator("summary").click();
+  await blockchain.locator(".impromptu-script-blank").waitFor();
   assert.equal(await blockchain.locator(".impromptu-script-blank").count(), 1);
   assert.equal(await blockchain.locator("audio").count(), 0);
 
@@ -64,10 +80,22 @@ try {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.locator('[data-impromptu-question="single-001"] summary').click();
   const audioBox = await page.locator(".impromptu-script-audio").boundingBox();
-  assert.ok(audioBox && audioBox.x >= 0 && audioBox.x + audioBox.width <= 390);
+  assert.ok(audioBox && audioBox.x >= 0 && audioBox.x + audioBox.width <= 390, `mobile audio bounds: ${JSON.stringify(audioBox)}`);
+  await page.locator("[data-impromptu-text-scale]").selectOption("1");
   await page.screenshot({ path: `${output}/single-word-script-mobile.png`, fullPage: true });
+  await page.setViewportSize({ width: 1280, height: 950 });
+  await page.locator("[data-back]").click();
+  await page.locator('[data-impromptu-category="practice"]').click();
+  assert.equal(await page.locator(".impromptu-practice-waiting").count(), 1);
+  assert.equal(await page.locator("[data-impromptu-practice-kind]").count(), 3);
+  await page.locator('[data-impromptu-practice-kind="single"]').click();
+  assert.match(await page.locator(".impromptu-random-card > span").innerText(), /單字題/);
+  await page.locator('[data-impromptu-practice-kind="phrase"]').click();
+  assert.match(await page.locator(".impromptu-random-card > span").innerText(), /短句題/);
+  await page.locator('[data-impromptu-practice-kind="both"]').click();
+  assert.equal(await page.locator('[data-impromptu-practice-kind="both"]').getAttribute("aria-pressed"), "true");
   assert.deepEqual(errors, []);
-  console.log("HKPF Impromptu browser: navigation, 344-question list, Sheet1 script reveal, Kokoro player, blank fallback and mobile layout passed.");
+  console.log("HKPF Impromptu browser: synchronized script, playback/text controls, practice filters, blank fallback and mobile layout passed.");
 } finally {
   await browser.close();
 }
