@@ -6,8 +6,9 @@
   const modelGuides=window.EDMUND_2019_B2_MODEL_GUIDES;
   if(!sourceData||!listeningData||!modelData||!modelGuides||!document.querySelector('#reader')||document.querySelector('#super-curation'))return;
 
-  const VERSION='2019-b2-super-curation-v9';
-  const STORAGE='edmund-paper3-2019-b2-curation-v9';
+  const VERSION='2019-b2-super-curation-v10';
+  const STORAGE='edmund-paper3-2019-b2-curation-v10';
+  const LEGACY_STORAGE_V9='edmund-paper3-2019-b2-curation-v9';
   const LEGACY_STORAGE_V8='edmund-paper3-2019-b2-curation-v8';
   const LEGACY_STORAGE_V7='edmund-paper3-2019-b2-curation-v7';
   const LEGACY_STORAGE_V6='edmund-paper3-2019-b2-curation-v6';
@@ -22,10 +23,11 @@
   const stagePosition=tab=>STAGE_ORDER.indexOf(tab);
   const units=sourceData.units;
   const unitById=new Map(units.map(unit=>[unit.id,unit]));
-  // The canonical analysis keeps stable unit IDs, but six source-page fields
-  // point to a quoted cross-reference instead of the unit's physical Data File
-  // location. Stage 4 corrects only that routing metadata.
-  const EVIDENCE_PAGE_OVERRIDES=new Map([
+  // The canonical analysis keeps stable unit IDs. Six fact lines and six source
+  // titles carry cross-reference page metadata rather than their physical Data
+  // File location, so Stage 4 corrects routing metadata without changing any
+  // authored curation content.
+  const LEGACY_EVIDENCE_PAGE_OVERRIDES=new Map([
     ['2019-B2-U0152',6],
     ['2019-B2-U0275',10],
     ['2019-B2-U0278',10],
@@ -33,24 +35,47 @@
     ['2019-B2-U0291',10],
     ['2019-B2-U0292',10]
   ]);
+  const EVIDENCE_PAGE_OVERRIDES=new Map([
+    ...LEGACY_EVIDENCE_PAGE_OVERRIDES,
+    ['2019-B2-U0090',5],
+    ['2019-B2-U0141',6],
+    ['2019-B2-U0172',7],
+    ['2019-B2-U0208',8],
+    ['2019-B2-U0263',9],
+    ['2019-B2-U0274',10]
+  ]);
   const sourcePage=unit=>EVIDENCE_PAGE_OVERRIDES.get(unit?.id)||unit?.page;
-  // Stage 1 already owns the Situation, Contents page and Boss Letter, while
-  // Stage 3 already owns the complete Podcast. Stage 4 begins with the first
-  // post-Boss-Letter Fact File source and keeps every physical source line on
-  // pages 5-11, including the one canonical cross-reference whose stored page
-  // metadata is corrected by EVIDENCE_PAGE_OVERRIDES.
-  const legacyEvidenceUnits=units.filter(unit=>sourcePage(unit)>=4&&sourcePage(unit)<=11).sort((a,b)=>sourcePage(a)-sourcePage(b)||a.ordinal-b.ordinal);
-  const evidenceUnits=legacyEvidenceUnits.filter(unit=>sourcePage(unit)>=5);
+  const legacySourcePage=unit=>LEGACY_EVIDENCE_PAGE_OVERRIDES.get(unit?.id)||unit?.page;
+  // v9 and earlier used physical page order. Keep that exact array solely for
+  // index-based save migration; the v10 teaching route below is independently
+  // derived from the 2019 Stage 1-3 knowledge state.
+  const legacyEvidenceUnits=units.filter(unit=>legacySourcePage(unit)>=4&&legacySourcePage(unit)<=11).sort((a,b)=>legacySourcePage(a)-legacySourcePage(b)||a.ordinal-b.ordinal);
+  const sourceRun=(first,last)=>units.filter(unit=>unit.ordinal>=first&&unit.ordinal<=last).map(unit=>({...unit,kind:'source'}));
+  const podcastReview=(id,noteId,task,title)=>({id,kind:'podcast-review',noteId,tasks:[task],page:3,excerpt:title,heading:title,decision:'重讀 Stage 3 已完成筆記',type:'Podcast cumulative review',typeNumber:5});
+  const stage4Audit={id:'2019-stage4-final-evidence-audit',kind:'audit',tasks:[8,9,10],page:11,excerpt:'Final Stage 4 evidence audit',heading:'Stage 4 最終證據核對',decision:'完成核對',type:'Stage boundary audit',typeNumber:5};
+  const evidenceUnits=[
+    ...sourceRun(141,171),
+    ...sourceRun(172,207),
+    ...sourceRun(263,273),
+    podcastReview('2019-review-podcast-brighthouse','brighthouse',8,'Podcast notes · Brighthouse Cinema'),
+    ...sourceRun(208,262),
+    ...sourceRun(90,140),
+    ...sourceRun(274,303),
+    podcastReview('2019-review-podcast-cinema-home','cinema-home',10,'Podcast notes · Going to the cinema vs watching films at home'),
+    podcastReview('2019-review-podcast-film-budget','film-budget',10,'Podcast notes · Blockbusters vs low-budget films'),
+    stage4Audit
+  ];
+  const sourceEvidenceUnits=evidenceUnits.filter(unit=>unit.kind==='source');
   const evidenceIds=new Set(evidenceUnits.map(unit=>unit.id));
   const evidenceIndexById=new Map(evidenceUnits.map((unit,index)=>[unit.id,index]));
-  const evidenceBankableIds=new Set(evidenceUnits.filter(unit=>BANKABLE.has(unit.decision)&&unit.tasks.some(task=>[8,9,10].includes(task))).map(unit=>unit.id));
+  const evidenceBankableIds=new Set(sourceEvidenceUnits.filter(unit=>BANKABLE.has(unit.decision)&&unit.tasks.some(task=>[8,9,10].includes(task))).map(unit=>unit.id));
   const ANALYSIS_FIELDS=[
     ['says','1 · 這句在說甚麼'],
     ['use','2 · 這句有甚麼用'],
     ['reason','3 · 為何是這個決定'],
     ['treatment','4 · 答案怎樣處理']
   ];
-  const missingStage4Analysis=evidenceUnits.flatMap(unit=>ANALYSIS_FIELDS.filter(([key])=>typeof unit.prompts?.[key]!=='string'||!unit.prompts[key].trim()).map(([key])=>`${unit.id}:${key}`));
+  const missingStage4Analysis=sourceEvidenceUnits.flatMap(unit=>ANALYSIS_FIELDS.filter(([key])=>typeof unit.prompts?.[key]!=='string'||!unit.prompts[key].trim()).map(([key])=>`${unit.id}:${key}`));
   const normalizeEvidence=value=>String(value||'').replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim().toLocaleLowerCase();
   const EVIDENCE_ROUTES=new Map([
     ['2019-B2-U0062',{page:6,task:8,label:'委員會會議紀錄',selector:'#page-6 .meeting-minutes'}],
@@ -161,10 +186,10 @@
   function sanitizeState(saved){
     const fresh=defaultState();if(!saved||typeof saved!=='object')return fresh;
     const validIds=new Set(units.map(unit=>unit.id));const validCue=index=>Number.isInteger(index)&&index>=0&&index<listeningData.cueCount;
-    const stage2Compatible=[VERSION,'2019-b2-super-curation-v7','2019-b2-super-curation-v6','2019-b2-super-curation-v5'].includes(saved.version);
-    const stage3Compatible=[VERSION,'2019-b2-super-curation-v7','2019-b2-super-curation-v6'].includes(saved.version);
-    const stage4Compatible=[VERSION,'2019-b2-super-curation-v8','2019-b2-super-curation-v7'].includes(saved.version);
-    const stage5Compatible=[VERSION,'2019-b2-super-curation-v8'].includes(saved.version);
+    const stage2Compatible=[VERSION,'2019-b2-super-curation-v9','2019-b2-super-curation-v7','2019-b2-super-curation-v6','2019-b2-super-curation-v5'].includes(saved.version);
+    const stage3Compatible=[VERSION,'2019-b2-super-curation-v9','2019-b2-super-curation-v7','2019-b2-super-curation-v6'].includes(saved.version);
+    const stage4Compatible=[VERSION,'2019-b2-super-curation-v9','2019-b2-super-curation-v8','2019-b2-super-curation-v7'].includes(saved.version);
+    const stage5Compatible=[VERSION,'2019-b2-super-curation-v9','2019-b2-super-curation-v8'].includes(saved.version);
     const clean={...fresh,version:VERSION};
     clean.tab=['contracts','categorize','listen','evidence','writing'].includes(saved.tab)?saved.tab:'contracts';
     clean.contractIndex=Number.isInteger(saved.contractIndex)?Math.max(0,Math.min(26,saved.contractIndex)):0;
@@ -194,6 +219,7 @@
     if(!stage3Compatible){clean.completedTabs=clean.completedTabs.filter(tab=>tab!=='listen');if(['listen','evidence','writing'].includes(clean.tab))clean.tab='listen';}
     if(!stage4Compatible){clean.completedTabs=clean.completedTabs.filter(tab=>!['evidence','writing'].includes(tab));if(['evidence','writing'].includes(clean.tab))clean.tab='evidence';}
     if(!stage5Compatible)clean.completedTabs=clean.completedTabs.filter(tab=>tab!=='writing');
+    if(saved.version!==VERSION)clean.completedTabs=clean.completedTabs.filter(tab=>!['evidence','writing'].includes(tab));
     clean.writingTask=[8,9,10].includes(Number(saved.writingTask))?Number(saved.writingTask):8;
     clean.writingPositions=defaultWritingPositions();
     if(stage5Compatible&&saved.writingPositions&&typeof saved.writingPositions==='object')for(const task of [8,9,10])clean.writingPositions[task]=Math.max(writingTaskBounds[task].first,Math.min(writingTaskBounds[task].last,Number(saved.writingPositions[task])||writingTaskBounds[task].first));
@@ -212,6 +238,7 @@
   }
   function loadEnvelope(){
     try{const stored=JSON.parse(localStorage.getItem(STORAGE)||'null');if(stored?.version===VERSION&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
+    try{const stored=JSON.parse(localStorage.getItem(LEGACY_STORAGE_V9)||'null');if(stored?.version==='2019-b2-super-curation-v9'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
     try{const stored=JSON.parse(localStorage.getItem(LEGACY_STORAGE_V8)||'null');if(stored?.version==='2019-b2-super-curation-v8'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
     try{const stored=JSON.parse(localStorage.getItem(LEGACY_STORAGE_V7)||'null');if(stored?.version==='2019-b2-super-curation-v7'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
     try{const stored=JSON.parse(localStorage.getItem(LEGACY_STORAGE_V6)||'null');if(stored?.version==='2019-b2-super-curation-v6'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
@@ -258,6 +285,8 @@
   }
   function nativeTargetForUnit(unit){
     if(!unit)return null;
+    if(unit.kind==='podcast-review')return $(`[data-note-card="${unit.noteId}"]`)||$(`[data-curation-note="${unit.noteId}"]`)||nativeNoteSheet||$('#page-3 .native-document');
+    if(unit.kind==='audit')return $('#page-11 .native-document')||$('#page-11');
     const exact=$(`.gm-source-mark[data-unit="${unit.id}"]`);if(exact){removeExactTargetOverlay();return exact;}
     const page=$(`#page-${sourcePage(unit)}`);if(!page)return null;
     const authored=EVIDENCE_AUTHORED_TARGETS.get(unit.id);if(authored){const target=$(authored);if(target){removeExactTargetOverlay();return target;}}
@@ -278,7 +307,7 @@
   function buildPersistentEvidenceOverlays(){
     persistentEvidenceOverlays.forEach(node=>node.remove());persistentEvidenceOverlays=[];
     let built=0;
-    for(const unit of evidenceUnits){
+    for(const unit of sourceEvidenceUnits){
       if($(`mark.gm-source-mark[data-unit="${unit.id}"]`))continue;
       const target=nativeTargetForUnit(unit);if(!target||target.matches('.native-document,.paper-page,[id^="page-"]'))continue;
       const rect=target.getBoundingClientRect();
@@ -311,7 +340,7 @@
     let target=null;
     if(state.tab==='contracts')target=contractNativeTarget(contractSteps[state.contractIndex]);
     else if(state.tab==='categorize')target=currentCategoryStep()?.target||$(`#page-${currentCategoryStep()?.page} .native-document`);
-    else if(state.tab==='evidence'){const panel=currentExplorerPanel(),unit=panel?currentUnit(panel).unit:null,page=unit?sourcePage(unit):null,pageChanged=page!=null&&page!==lastEvidenceNativePage;target=nativeTargetForUnit(unit);setNativeTarget(target,{scroll:false});if(scroll&&pageChanged){lastEvidenceNativePage=page;alignEvidencePage(page);}return;}
+    else if(state.tab==='evidence'){const panel=currentExplorerPanel(),unit=panel?currentUnit(panel).unit:null,page=unit?sourcePage(unit):null,pageChanged=page!=null&&page!==lastEvidenceNativePage;target=nativeTargetForUnit(unit);if(unit?.kind==='podcast-review'){lastEvidenceNativePage=page;setNativeTarget(target,{scroll});return;}setNativeTarget(target,{scroll:false});if(scroll&&pageChanged){lastEvidenceNativePage=page;alignEvidencePage(page);}return;}
     else if(state.tab==='listen'){const step=currentListeningStep();if(step?.kind==='guide'&&step.noteId)target=$(`[data-curation-note="${step.noteId}"]`);else if(step?.kind==='transcript'&&!$('#gm-transcript-window')?.hidden)target=$(`[data-floating-cue="${step.cue}"]`);target=target||nativeNoteSheet||$('#page-3 .native-document');}
     else if(state.tab==='writing'){const step=currentWritingStep();target=step?.kind==='source'?$(`[data-preview-ink="${step.sourceId}"]`,$('#gm-model-preview')):$(`[data-writing-unit="${step?.teachingId||step?.id}"]`,writingPractice)||writingPractice;}
     setNativeTarget(target,{scroll});
@@ -627,7 +656,7 @@
   }
 
   function explorerLayout(panel,mode){
-    panel.innerHTML=`<div class="gm-evidence-progress"><strong class="gm-unit-index"></strong><span><i></i></span><small class="gm-reviewed-count"></small></div><label class="gm-evidence-jump">跳至 Stage 4 步驟<select data-evidence-jump aria-label="跳至 Stage 4 步驟"></select></label><div class="gm-evidence-task-jump" aria-label="跳至任務的第一個 Data File 單位">${[8,9,10].map(task=>`<button type="button" class="task${task}" data-evidence-task="${task}">Task ${task}</button>`).join('')}</div><div class="gm-evidence-legend" aria-label="資料標記顏色"><span class="task8">青色＝Task A／8 可用內容</span><span class="task9">黃色＝Task B／9 可用內容</span><span class="task10">粉紅＝Task C／10 可用內容</span><span class="hint">綠色＝背景／來源路線</span><span class="reject">紅線＝不寫入</span></div><p class="gm-evidence-instruction">Stage 4 只逐行處理 Boss Letter 之後的 Fact File（原卷第 5–11 頁）；Situation、Contents、Boss Letter 及 Podcast 已在 Stage 1–3 完成，不在此重複。每一步只顯示一個原稿 fact line，完整保留四項分析；只有答案決定容許使用的內容，才會在按「下一步」後自動進入右側證據庫。</p><article class="gm-card gm-unit" tabindex="-1"></article>`;
+    panel.innerHTML=`<div class="gm-evidence-progress"><strong class="gm-unit-index"></strong><span><i></i></span><small class="gm-reviewed-count"></small></div><label class="gm-evidence-jump">跳至 Stage 4 步驟<select data-evidence-jump aria-label="跳至 Stage 4 步驟"></select></label><div class="gm-evidence-task-jump" aria-label="跳至任務的第一個 Data File 單位">${[8,9,10].map(task=>`<button type="button" class="task${task}" data-evidence-task="${task}">Task ${task}</button>`).join('')}</div><div class="gm-evidence-legend" aria-label="資料標記顏色"><span class="task8">青色＝Task A／8 可用內容</span><span class="task9">黃色＝Task B／9 可用內容</span><span class="task10">粉紅＝Task C／10 可用內容</span><span class="hint">綠色＝背景／來源路線</span><span class="reject">紅線＝不寫入</span></div><p class="gm-evidence-instruction">Stage 4 按任務依據重排六份完整 Fact File 來源，並在正確邊界重讀 Stage 3 已完成的三個相關 Podcast 筆記欄。每個原稿 fact line 的四項分析保持原文；Podcast 步驟只重讀已取得內容，不重播錄音，也不改寫 Stage 3 進度。</p><article class="gm-card gm-unit" tabindex="-1"></article>`;
     panel.dataset.mode=mode;
     renderExplorer(panel);
   }
@@ -650,18 +679,40 @@
   function commitBankTransfer(unit,task){if(!hasEquivalentBankEvidence(task,unit))state.bank[task].push(unit.id);bankTransfers.delete(`${task}:${unit.id}`);renderEvidenceRail();save();}
   function animateBankTransfer(unit,task){return new Promise(resolve=>{const key=`${task}:${unit.id}`;if(bankTransfers.has(key)||hasEquivalentBankEvidence(task,unit)){resolve();return;}bankTransfers.add(key);const source=nativeTargetForUnit(unit)||$('.gm-excerpt',currentExplorerPanel()),target=$(`.gm-rail-task.task${task} summary`);if(reduceMotion||!source||!target){commitBankTransfer(unit,task);resolve();return;}const from=source.getBoundingClientRect(),to=target.getBoundingClientRect(),clone=document.createElement('div');clone.className=`gm-bank-flight task${task}`;clone.setAttribute('aria-hidden','true');clone.textContent=unit.excerpt;Object.assign(clone.style,{left:`${from.left}px`,top:`${from.top}px`,width:`${Math.min(Math.max(from.width,180),520)}px`,'--flight-x':`${to.left-from.left+Math.min(to.width,120)}px`,'--flight-y':`${to.top-from.top+24}px`});document.body.append(clone);let committed=false;const finish=()=>{if(committed)return;committed=true;clone.remove();commitBankTransfer(unit,task);resolve();};afterMotion(clone,'animationend',700,finish);});}
   async function transferEvidenceUnit(unit){for(const task of bankTasks(unit))await animateBankTransfer(unit,task);}
+  function evidenceStepLabel(item){
+    if(item.kind==='podcast-review')return `Podcast · ${item.heading.replace(/^Podcast notes · /,'')}`;
+    if(item.kind==='audit')return 'Final Stage 4 evidence audit';
+    return `P${String(sourcePage(item)).padStart(2,'0')} · ${item.excerpt.slice(0,58)}${item.excerpt.length>58?'…':''}`;
+  }
+  function podcastReviewContent(unit){
+    const note=noteDefinitions.find(item=>item.id===unit.noteId);
+    return String(state.notes[unit.noteId]||state.generatedNotes[unit.noteId]||formatGeneratedContentPoints(note?.check||'')).trim();
+  }
+  function renderPodcastReview(unit){
+    const content=podcastReviewContent(unit),task=unit.tasks[0],note=noteDefinitions.find(item=>item.id===unit.noteId);
+    return `<p class="gm-evidence-source">Stage 4 · Podcast cumulative reading · 原卷第 3 頁</p><div class="gm-unit-meta"><span class="gm-pill">${unit.id}</span><span class="gm-pill task${task}">Task ${task}</span><span class="gm-pill">Stage 3 已完成筆記</span></div><h3>${escape(note?.label||unit.heading)}</h3><p class="gm-evidence-result is-reference">這一步重讀 Stage 3 已取得的相關內容，作為完成這條任務閱讀線的一部分。系統不會重播錄音、移動 Stage 3 cursor 或改寫任何聆聽完成狀態。</p><blockquote class="gm-excerpt gm-podcast-review-text">${escape(content).replace(/\n/g,'<br>')}</blockquote><div class="gm-decision"><strong>Stage 4 閱讀</strong><span>按「下一步」只記錄本次重讀完成。</span></div>`;
+  }
+  function renderStage4Audit(){
+    const sourceDone=sourceEvidenceUnits.filter(unit=>state.evidenceCompleted.includes(unit.id)).length,reviews=evidenceUnits.filter(unit=>unit.kind==='podcast-review'),reviewDone=reviews.filter(unit=>state.evidenceCompleted.includes(unit.id)).length;
+    return `<p class="gm-evidence-source">Stage 4 · final boundary audit</p><div class="gm-unit-meta"><span class="gm-pill">${stage4Audit.id}</span><span class="gm-pill task8">Task 8</span><span class="gm-pill task9">Task 9</span><span class="gm-pill task10">Task 10</span></div><h3>${escape(stage4Audit.heading)}</h3><p class="gm-evidence-result is-reference">完成前核對：六份來源只讀一次且不中斷；三個相關 Podcast 欄已在指定邊界重讀；所有 evidence bank 項目仍以原有 stable unit ID 保存。</p><ul class="gm-listen-map"><li>Data File atomic units：${sourceDone}/${sourceEvidenceUnits.length} 已完成</li><li>Podcast reading checkpoints：${reviewDone}/${reviews.length} 已完成</li><li>Task 8 evidence bank：${state.bank[8].length}/18</li><li>Task 9 evidence bank：${state.bank[9].length}/19</li><li>Task 10 evidence bank：${state.bank[10].length}/26</li></ul><div class="gm-decision"><strong>Final audit</strong><span>若曾跳過任何步驟，系統會返回第一個未完成項目，不會冒充 Stage 4 已完成。</span></div>`;
+  }
   function renderExplorer(panel){
     const {list,index,unit}=currentUnit(panel);
     const completed=new Set(state.evidenceCompleted),progress=Math.round(completed.size/list.length*100),tasks=bankTasks(unit),page=sourcePage(unit);
     $('.gm-unit-index',panel).textContent=`${index+1} / ${list.length}`;
     $('.gm-evidence-progress i',panel).style.width=`${progress}%`;$('.gm-reviewed-count',panel).textContent=`${completed.size} 已完成`;
-    const jump=$('[data-evidence-jump]',panel);jump.innerHTML=list.map((item,itemIndex)=>`<option value="${itemIndex}" data-unit-id="${item.id}" ${itemIndex===index?'selected':''}>${itemIndex+1}. P${String(sourcePage(item)).padStart(2,'0')} · ${escape(item.excerpt.slice(0,58))}${item.excerpt.length>58?'…':''}</option>`).join('');
+    const jump=$('[data-evidence-jump]',panel);jump.innerHTML=list.map((item,itemIndex)=>`<option value="${itemIndex}" data-unit-id="${item.id}" ${itemIndex===index?'selected':''}>${itemIndex+1}. ${escape(evidenceStepLabel(item))}</option>`).join('');
     if(routeGhostUnit&&routeGhostUnit!==unit.id)routeGhostUnit=null;
+    const unitNode=$('.gm-unit',panel);unitNode.classList.remove('is-entering','has-stamp');
+    if(unit.kind==='podcast-review')unitNode.innerHTML=renderPodcastReview(unit);
+    else if(unit.kind==='audit')unitNode.innerHTML=renderStage4Audit();
+    else{
     const cue=unit.audioCue?`<button class="gm-pill" data-seek-unit="${unit.audioCue.index}">🎧 ${formatTime(unit.audioCue.start)} · cue ${unit.audioCue.index+1}</button>`:'';
     const analysisRows=ANALYSIS_FIELDS.map(([key,label])=>{const value=unit.prompts?.[key];return `<div class="gm-prompt" data-analysis-field="${key}"><h4>${label}</h4><p>${escape(typeof value==='string'&&value.trim()?value:'原稿此欄缺失；系統沒有自行補寫。')}</p></div>`;}).join('');
     const decisionUi=`<div class="gm-decision"><strong>${escape(unit.decision)}</strong><span>${escape(unit.type)}</span></div><div class="gm-analysis-fidelity"><strong>完整原稿分析 · ${ANALYSIS_FIELDS.length}/4</strong><span>Fact-line analysis line ${unit.analysisLine}</span></div><div class="gm-prompt-list">${analysisRows}</div>`;
     const excerpt=unit.decision==='不寫入答案'?`<span class="gm-rejected-exact">${escape(unit.excerpt)}</span>`:escape(unit.excerpt),result=tasks.length?`按「下一步」會自動收入 ${tasks.map(task=>`Task ${task}`).join(' + ')} 證據庫。`:`${escape(unit.decision)}：這項只保留閱讀／判斷功能，不會進入證據庫。`;
-    const unitNode=$('.gm-unit',panel);unitNode.classList.remove('is-entering','has-stamp');unitNode.innerHTML=`<p class="gm-evidence-source">Data File 第 ${page} 頁 · ${escape(unit.part)} · ${escape(unit.section)}</p><div class="gm-unit-meta"><span class="gm-pill">${unit.id}</span><span class="gm-pill">Type ${unit.typeNumber}</span>${taskPills(unit)}${cue}</div><h3>${escape(unit.heading)}</h3><blockquote class="gm-excerpt">${excerpt}</blockquote>${unit.translation?`<p class="gm-translation" lang="zh-Hant">${escape(unit.translation)}</p>`:''}${decisionUi}<p class="gm-evidence-result ${tasks.length?'is-bankable':'is-reference'}">${result}</p>${routeHtml(unit)}`;
+    unitNode.innerHTML=`<p class="gm-evidence-source">Data File 第 ${page} 頁 · ${escape(unit.part)} · ${escape(unit.section)}</p><div class="gm-unit-meta"><span class="gm-pill">${unit.id}</span><span class="gm-pill">Type ${unit.typeNumber}</span>${taskPills(unit)}${cue}</div><h3>${escape(unit.heading)}</h3><blockquote class="gm-excerpt">${excerpt}</blockquote>${unit.translation?`<p class="gm-translation" lang="zh-Hant">${escape(unit.translation)}</p>`:''}${decisionUi}<p class="gm-evidence-result ${tasks.length?'is-bankable':'is-reference'}">${result}</p>${routeHtml(unit)}`;
+    }
     unitNode.classList.add('is-entering');
     renderEvidenceRail();refreshNativeMarks();updateController();syncNativeSource({scroll:true});requestAnimationFrame(()=>{drawCurrentRoute(panel);trackSpotlight();});
   }
@@ -898,7 +949,7 @@
   }
   function markNativePhrases(){
     let marked=0;
-    for(const unit of evidenceUnits.filter(item=>sourcePage(item)!==4&&item.typeNumber>=1&&item.typeNumber<=6)){
+    for(const unit of sourceEvidenceUnits.filter(item=>sourcePage(item)!==4&&item.typeNumber>=1&&item.typeNumber<=6)){
       const phrase=unit.excerpt.replace(/[\[\]*]/g,'').replace(/^“|”$/g,'').trim();if(phrase.length<8||phrase.includes('...'))continue;
       const candidates=$$(`#page-${sourcePage(unit)} [lang="en"]`).filter(node=>!node.closest('.translation'));
       for(const candidate of candidates){
@@ -938,10 +989,10 @@
     else if(kind==='evidence'){const index=evidenceIndexById.get(value);if(index!=null)state.evidenceIndex=index;state.unitId=evidenceUnits[state.evidenceIndex].id;setTab('evidence');renderEvidence();}
     else if(kind==='listen'){const index=listeningSteps.findIndex(step=>step.id===value);if(index>=0)state.listenIndex=index;setTab('listen');goListeningStep(state.listenIndex,{focusTranscript:true});}
     else if(kind==='writing'){const step=writingSteps.find(item=>item.id===value);if(step){state.writingTask=step.task;state.writingIndex=step.index;state.writingPositions[step.task]=step.index;}else if([8,9,10].includes(Number(value)))setWritingTask(Number(value));setTab('writing');}else if(kind==='contracts'){state.contractIndex=Math.max(0,Math.min(contractSteps.length-1,Number(value)||0));renderContracts();setTab('contracts');}else setTab('contracts');save();}
-  function openHelp(){const help={contracts:'依 Ringo 電郵的原文順序閱讀 27 個單位：19 個 boss-email 單位加八次即時來源探訪。顏色只標示任務或來源；圈號才是指定內容點；Type 6 紅線表示不寫入答案。',categorize:'依文件標題先做 8 個 page-level 暫定分類，再逐項判讀聆聽筆記表的 8 個欄目。跨任務頁會在「讀後修正」追加標記；這一章不提前抽取句子。',listen:'先完成 7 個 guided answer stops：連續播放會在指定句末自動停止，並把純錄音證據寫進原卷欄位。之後按原序逐句核對 107 個 transcript cues。跳步不冒充已聽或已完成；倒帶會重建之後的錄音狀態。',evidence:'按原卷第 5–11 頁完成 208 個 Fact File 單位。跳步只改變目前畫面；按「下一步」才記錄完成並把「獨立寫入／合併寫入／只保留結論」自動收入正確 Task 證據庫。拒絕、被更新、metadata 和 route 單位不會入庫。',writing:`完整 Model essay 進入 Stage 5 即時顯示；可用步驟下拉表直接前往 ${writingSteps.length} 個固定步驟。句式分析依「原註解、形式與語意、教學設計、語境與效果、句子公式」五欄顯示；來源探訪和返回仍保留。`};$('#gm-help-content').innerHTML=`<p>${help[state.tab]}</p><p><strong>目前位置：</strong> ${escape($('#gm-step-status').textContent)}</p>`;$('#gm-question-draft').value=state.questionDraft;const dialog=$('#gm-help-dialog');if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}
+  function openHelp(){const help={contracts:'依 Ringo 電郵的原文順序閱讀 27 個單位：19 個 boss-email 單位加八次即時來源探訪。顏色只標示任務或來源；圈號才是指定內容點；Type 6 紅線表示不寫入答案。',categorize:'依文件標題先做 8 個 page-level 暫定分類，再逐項判讀聆聽筆記表的 8 個欄目。跨任務頁會在「讀後修正」追加標記；這一章不提前抽取句子。',listen:'先完成 7 個 guided answer stops：連續播放會在指定句末自動停止，並把純錄音證據寫進原卷欄位。之後按原序逐句核對 107 個 transcript cues。跳步不冒充已聽或已完成；倒帶會重建之後的錄音狀態。',evidence:`按 2019 任務閱讀線完成 ${sourceEvidenceUnits.length} 個原有 Fact File 單位、三個相關 Podcast 重讀步驟及一次最終核對。Podcast 步驟只讀 Stage 3 已取得的筆記，不重播或改寫 Stage 3 狀態。跳步不冒充完成；所有原有四欄分析保持不變。`,writing:`完整 Model essay 進入 Stage 5 即時顯示；可用步驟下拉表直接前往 ${writingSteps.length} 個固定步驟。句式分析依「原註解、形式與語意、教學設計、語境與效果、句子公式」五欄顯示；來源探訪和返回仍保留。`};$('#gm-help-content').innerHTML=`<p>${help[state.tab]}</p><p><strong>目前位置：</strong> ${escape($('#gm-step-status').textContent)}</p>`;$('#gm-question-draft').value=state.questionDraft;const dialog=$('#gm-help-dialog');if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}
   function switchSlot(next){save();activeSlot=String(next);state=sanitizeState(slots[activeSlot]);renderAll();$('#gm-save-status').textContent=`Slot ${activeSlot} · 已切換並自動儲存`;announce(`Switched to save slot ${activeSlot}.`);}
   function exportSlot(){save();const payload={format:'edmund-paper3-curation-save',version:VERSION,year:2019,level:'B2',slot:activeSlot,createdAt:new Date().toISOString(),state:sanitizeState(state)};const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));const anchor=document.createElement('a');anchor.href=url;anchor.download=`paper3-2019-b2-curation-slot-${activeSlot}.json`;anchor.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-  async function importSlot(file){try{if(!file||file.size>1024*1024)throw Error('存檔缺失或超過 1 MB');const payload=JSON.parse(await file.text());if(payload?.format!=='edmund-paper3-curation-save'||payload.version!==VERSION||payload.year!==2019||String(payload.level).toUpperCase()!=='B2'||!payload.state||typeof payload.state!=='object')throw Error('這不是 2019 B2 v8 的有效存檔');state=sanitizeState(payload.state);save();renderAll();$('#gm-save-status').textContent=`已驗證並匯入至 Slot ${activeSlot}`;}catch(error){$('#gm-save-status').textContent=`匯入失敗：${error.message}`;}}
+  async function importSlot(file){try{if(!file||file.size>1024*1024)throw Error('存檔缺失或超過 1 MB');const payload=JSON.parse(await file.text());if(payload?.format!=='edmund-paper3-curation-save'||payload.version!==VERSION||payload.year!==2019||String(payload.level).toUpperCase()!=='B2'||!payload.state||typeof payload.state!=='object')throw Error('這不是 2019 B2 v10 的有效存檔');state=sanitizeState(payload.state);save();renderAll();$('#gm-save-status').textContent=`已驗證並匯入至 Slot ${activeSlot}`;}catch(error){$('#gm-save-status').textContent=`匯入失敗：${error.message}`;}}
 
   launch.addEventListener('click',()=>setCurationOpen(!curationOpen));$('#gm-close-curation').addEventListener('click',()=>setCurationOpen(false));
   $('#gm-prev-step').addEventListener('click',controllerPrev);$('#gm-next-step').addEventListener('click',controllerNext);$('#gm-help').addEventListener('click',openHelp);
@@ -1013,5 +1064,5 @@
   document.fonts?.ready.then(schedulePersistentEvidenceOverlayRefresh);
   const reader=$('#reader');reader?.addEventListener('load',event=>{if(event.target.matches?.('img'))schedulePersistentEvidenceOverlayRefresh();},true);reader?.addEventListener('toggle',schedulePersistentEvidenceOverlayRefresh,true);
   if('ResizeObserver' in window){persistentOverlayObserver=new ResizeObserver(schedulePersistentEvidenceOverlayRefresh);$$('.paper-page').forEach(page=>persistentOverlayObserver.observe(page));}
-  window.EDMUND_2019_B2_CURATION_DIAGNOSTICS=Object.freeze({version:VERSION,contractStepCount:contractSteps.length,contractBossCount:contractBossSteps.length,contractRouteCount:contractSteps.filter(step=>step.kind==='route').length,categoryStepCount:categorySteps.length,categoryPageCount:categorySteps.filter(step=>step.kind==='page').length,categoryNoteCount:categorySteps.filter(step=>step.kind==='note').length,listeningStepCount:listeningSteps.length,listeningGuideCount:listeningGuideSteps.length,listeningTranscriptCount:listeningTranscriptSteps.length,evidenceStepCount:evidenceUnits.length,evidenceIds:evidenceUnits.map(unit=>unit.id),evidenceFirstId:evidenceUnits[0].id,evidenceLastId:evidenceUnits.at(-1).id,evidencePageCounts:Object.fromEntries([...new Set(evidenceUnits.map(sourcePage))].map(page=>[page,evidenceUnits.filter(unit=>sourcePage(unit)===page).length])),evidenceBankableCounts:Object.fromEntries([8,9,10].map(task=>[task,evidenceUnits.filter(unit=>bankTasks(unit).includes(task)).length])),missingStage4Analysis,writingStepCount:writingSteps.length,writingPrepCount:writingSteps.filter(step=>step.kind==='prep').length,writingTeachingCount:writingSteps.filter(step=>step.kind==='model').length,writingSourceCount:writingSteps.filter(step=>step.kind==='source').length,writingReturnCount:writingSteps.filter(step=>step.kind==='return').length,writingTaskCounts:Object.fromEntries([8,9,10].map(task=>[task,writingSteps.filter(step=>step.task===task).length])),writingTeachingCounts:Object.fromEntries([8,9,10].map(task=>[task,writingTeachingUnits[task].length])),writingSteps:writingSteps.map(step=>({id:step.id,index:step.index,task:step.task,kind:step.kind,sourceId:step.sourceId||null,teachingId:step.teachingId||null})),unitCount:units.length,decisionCount:DECISIONS.length,cueCount:listeningData.cueCount,audioOwnerCount:$$('#gm-audio').length,nativeMarks,persistentNativeMarks,nativeTaskParagraphs:$$('.gm-source-paragraph,.gm-contract-paragraph').length,saveSlotCount:5,missingModelSources,getState:()=>JSON.parse(JSON.stringify(state)),getEnvelope:()=>JSON.parse(JSON.stringify({version:VERSION,activeSlot,slots}))});
+  window.EDMUND_2019_B2_CURATION_DIAGNOSTICS=Object.freeze({version:VERSION,contractStepCount:contractSteps.length,contractBossCount:contractBossSteps.length,contractRouteCount:contractSteps.filter(step=>step.kind==='route').length,categoryStepCount:categorySteps.length,categoryPageCount:categorySteps.filter(step=>step.kind==='page').length,categoryNoteCount:categorySteps.filter(step=>step.kind==='note').length,listeningStepCount:listeningSteps.length,listeningGuideCount:listeningGuideSteps.length,listeningTranscriptCount:listeningTranscriptSteps.length,evidenceStepCount:evidenceUnits.length,evidenceSourceUnitCount:sourceEvidenceUnits.length,evidencePodcastReviewCount:evidenceUnits.filter(unit=>unit.kind==='podcast-review').length,evidenceAuditCount:evidenceUnits.filter(unit=>unit.kind==='audit').length,evidenceIds:evidenceUnits.map(unit=>unit.id),evidenceSteps:evidenceUnits.map(unit=>({id:unit.id,kind:unit.kind,noteId:unit.noteId||null,page:sourcePage(unit)})),evidenceFirstId:evidenceUnits[0].id,evidenceLastId:evidenceUnits.at(-1).id,evidencePageCounts:Object.fromEntries([...new Set(sourceEvidenceUnits.map(sourcePage))].map(page=>[page,sourceEvidenceUnits.filter(unit=>sourcePage(unit)===page).length])),evidenceStepPageCounts:Object.fromEntries([...new Set(evidenceUnits.map(sourcePage))].map(page=>[page,evidenceUnits.filter(unit=>sourcePage(unit)===page).length])),evidenceBankableCounts:Object.fromEntries([8,9,10].map(task=>[task,sourceEvidenceUnits.filter(unit=>bankTasks(unit).includes(task)).length])),missingStage4Analysis,writingStepCount:writingSteps.length,writingPrepCount:writingSteps.filter(step=>step.kind==='prep').length,writingTeachingCount:writingSteps.filter(step=>step.kind==='model').length,writingSourceCount:writingSteps.filter(step=>step.kind==='source').length,writingReturnCount:writingSteps.filter(step=>step.kind==='return').length,writingTaskCounts:Object.fromEntries([8,9,10].map(task=>[task,writingSteps.filter(step=>step.task===task).length])),writingTeachingCounts:Object.fromEntries([8,9,10].map(task=>[task,writingTeachingUnits[task].length])),writingSteps:writingSteps.map(step=>({id:step.id,index:step.index,task:step.task,kind:step.kind,sourceId:step.sourceId||null,teachingId:step.teachingId||null})),unitCount:units.length,decisionCount:DECISIONS.length,cueCount:listeningData.cueCount,audioOwnerCount:$$('#gm-audio').length,nativeMarks,persistentNativeMarks,nativeTaskParagraphs:$$('.gm-source-paragraph,.gm-contract-paragraph').length,saveSlotCount:5,missingModelSources,getState:()=>JSON.parse(JSON.stringify(state)),getEnvelope:()=>JSON.parse(JSON.stringify({version:VERSION,activeSlot,slots}))});
 })();
