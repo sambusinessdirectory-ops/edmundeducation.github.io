@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2015-b1-stage1-production-20261210-v1`
+Compliance revision: `paper3-2014-b1-stage1-v1.4-exact-source-highlights`
 
 ## 2015 B1 Super Curation — Stage 1 production release
 
@@ -1021,3 +1021,25 @@ The persistent annotation layer uses task colours for answer material, pale gree
 | `P3-2013-B1-STAGE1-DATA` | Defines all 81 exact-source stable steps, 11 source visits, 11 paired returns and the strict Stage 1 completion boundary. |
 | `P3-2013-B1-STAGE1-CONTROLLER` | Owns deterministic reveal/rewind, stable restoration, bookmarks, spotlight, keyboard navigation, square stamps and contextual help. |
 | `P3-2013-B1-STAGE1-STYLES` | Matches the established wide desktop product, task colours, non-content strikes, source-route treatment, square stamps and reduced-motion behaviour. |
+
+
+## 2014 B1 Super Curation — Stage 1 production release
+
+- Release: `2014-b1-super-curation-stage1-v1.4-exact-source-highlights`.
+- Scope: 74 stable instruction-analysis steps; 12 source-heading visits and 12 paired returns; Stages 2–5 visible but disabled.
+- Content authority: the reconstructed 2014 B1 Data File and Question-Answer Book at `paper3/2014-b1/index.html`. No 2014 B2 or 2025 answer content is reused.
+- State contract: explicit lesson/version envelope, stable-ID sanitization across compatible sequence revisions, local progress, bookmarks and help drafts, correct beginning/middle/final restoration.
+- Rewind contract: visible marks are rebuilt through the selected stable step; every reverse position rejects future-only annotations.
+- Task B source correction: the Forum and Foreword phrases use exact static green marks, eliminating browser-dependent range wrapping and preventing the later Podcast sentence from being highlighted at the three-written-source step.
+- Stage boundary: Data Categorization, Podcast, Data File evidence reading and Writing are not implemented or revealed.
+
+| Evidence ID | File | Verified scope |
+|---|---|---|
+| `P3-2014-B1-STAGE1-INDEX` | `paper3/2014-b1/index.html` | Preserves the native reader and loads the paper-specific Stage 1 stylesheet, data and controller. |
+| `P3-2014-B1-STAGE1-DATA` | `paper3/2014-b1/super-curation-data.js` | Defines all 74 stable steps, exact 2014 phrases, the three grouped Task B written-source tips, 12 source visits and 12 returns, and keeps Stages 2–5 disabled. |
+| `P3-2014-B1-STAGE1-CONTROLLER` | `paper3/2014-b1/super-curation.js` | Implements exact phrase targeting, unrestricted step browsing, Previous/Next, counters, bookmarks, help drafts, Spotlight, resilient restore, reversible visible state and progressive square source stamps. |
+| `P3-2014-B1-STAGE1-STYLES` | `paper3/2014-b1/super-curation.css` | Provides the five-stage rail, teaching dock, task map, task/source/noise marks, source-route callout, square A/B/C stamps and reduced-motion treatment. |
+
+### Verification record
+
+Firefox 160 at 1920×1200 passed 74/74 exact phrase targets, 74 forward steps, 73 reverse transitions, future-only-mark checks, beginning/middle/final reloads, final 74/74 completion restoration, Spotlight on/off, exact green Forum/Foreword source marks, progressive source-stamp checks for A, A+B, rewind, C and reset, and five wide screenshots.
