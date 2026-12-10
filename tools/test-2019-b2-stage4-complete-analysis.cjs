@@ -1,4 +1,5 @@
 const assert = require('node:assert/strict');
+const crypto = require('node:crypto');
 const fs = require('node:fs');
 const http = require('node:http');
 const path = require('node:path');
@@ -44,8 +45,12 @@ const expectedStage3Notes = {
   'cinema-home': 'Home VR can provide the same 360-degree experience from the sofa;\nthere is no need to go to the cinema.',
   'film-budget': 'Big studios focus more resources on expensive blockbusters;\nsuccessful blockbusters can make bigger profits;\nstudios launch enormous multi-million-dollar advertising and marketing campaigns;\nsmall low-budget filmmakers cannot compete.',
 };
+const routeManifest = JSON.parse(fs.readFileSync(path.join(root, 'tools', '2019-b2-stage4-route-manifest.json'), 'utf8'));
+const sourceAnalysisSha256 = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, 'paper3', '2019-b2', 'source-units.js'))).digest('hex');
 
 (async () => {
+  assert.equal(sourceAnalysisSha256, routeManifest.sourceAnalysis.sha256, 'Stage 4 routing must not modify the canonical per-step curation source');
+  assert.deepEqual(routeManifest.canonicalCounts, { sourceRuns: 6, sourceAtomicUnits: 214, podcastReviews: 3, finalAudits: 1, displayedStage4Steps: 218 });
   fs.mkdirSync(qaDir, { recursive: true });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   const browser = await chromium.launch({ headless: true });
@@ -128,7 +133,7 @@ const expectedStage3Notes = {
       const readonlyNotes = [...document.querySelectorAll('[data-curation-note]')].filter(field => field.readOnly && field.dataset.projected === 'true').length;
       return { state, visibleIds, bankCounts, blockOverlays, notes, readonlyNotes, status: document.querySelector('#gm-cumulative-status')?.innerText || '' };
     });
-    assert.equal(stage5Projection.visibleIds.length, 208, 'Stage 5 must project all Stage 4 source annotations');
+    assert.equal(stage5Projection.visibleIds.length, 214, 'Stage 5 must project all Stage 4 source annotations, including six source-title units');
     assert.deepEqual(stage5Projection.bankCounts, { 8: 18, 9: 19, 10: 26 }, 'Stage 5 must expose the complete Stage 4 evidence bank without click-through');
     assert.match(stage5Projection.status, /Stage 1–4.*顯示投影/);
     assert.deepEqual(stage5Projection.notes, expectedStage3Notes, 'Stage 5 must preserve the complete Stage 3 notes');
@@ -147,37 +152,51 @@ const expectedStage3Notes = {
 
     const inventory = await page.evaluate(() => {
       const diagnostics = window.EDMUND_2019_B2_CURATION_DIAGNOSTICS;
-      const overrides = new Map([
-        ['2019-B2-U0152', 6],
-        ['2019-B2-U0275', 10],
-        ['2019-B2-U0278', 10],
-        ['2019-B2-U0290', 10],
-        ['2019-B2-U0291', 10],
-        ['2019-B2-U0292', 10],
-      ]);
-      const sourcePage = unit => overrides.get(unit.id) || unit.page;
-      const byId = new Map(window.EDMUND_2019_B2_SOURCE_UNITS.units.map(unit => [unit.id, unit]));
+      const sourceSteps = diagnostics.evidenceSteps
+        .map((step, index) => ({ ...step, index }))
+        .filter(step => step.kind === 'source');
       return {
         version: diagnostics.version,
         count: diagnostics.evidenceStepCount,
+        sourceCount: diagnostics.evidenceSourceUnitCount,
+        reviewCount: diagnostics.evidencePodcastReviewCount,
+        auditCount: diagnostics.evidenceAuditCount,
         ids: diagnostics.evidenceIds,
+        steps: diagnostics.evidenceSteps,
+        sourceSteps,
+        sourceIds: sourceSteps.map(step => step.id),
+        reviews: diagnostics.evidenceSteps.filter(step => step.kind === 'podcast-review'),
         first: diagnostics.evidenceFirstId,
         last: diagnostics.evidenceLastId,
         pageCounts: diagnostics.evidencePageCounts,
         bankableCounts: diagnostics.evidenceBankableCounts,
         missingAnalysis: diagnostics.missingStage4Analysis,
-        excluded: diagnostics.evidenceIds.filter(id => sourcePage(byId.get(id)) < 5),
       };
     });
-    assert.equal(inventory.version, '2019-b2-super-curation-v9');
-    assert.equal(inventory.count, 208);
-    assert.equal(inventory.first, '2019-B2-U0091');
-    assert.equal(inventory.last, '2019-B2-U0303');
-    assert.deepEqual(inventory.pageCounts, { 5: 50, 6: 30, 7: 35, 8: 34, 9: 30, 10: 18, 11: 11 });
+    assert.equal(inventory.version, '2019-b2-super-curation-v10');
+    assert.equal(inventory.count, 218);
+    assert.equal(inventory.sourceCount, 214);
+    assert.equal(inventory.reviewCount, 3);
+    assert.equal(inventory.auditCount, 1);
+    assert.equal(inventory.first, '2019-B2-U0141');
+    assert.equal(inventory.last, '2019-stage4-final-evidence-audit');
+    assert.deepEqual(inventory.pageCounts, { 5: 51, 6: 31, 7: 36, 8: 35, 9: 31, 10: 19, 11: 11 });
     assert.deepEqual(inventory.bankableCounts, { 8: 18, 9: 19, 10: 26 });
     assert.deepEqual(inventory.missingAnalysis, []);
-    assert.deepEqual(inventory.excluded, []);
-    assert.match(await page.locator('.gm-evidence-instruction').innerText(), /Situation、Contents、Boss Letter 及 Podcast.*不在此重複/);
+    assert.deepEqual(inventory.reviews.map(step => [step.id, step.noteId]), [
+      ['2019-review-podcast-brighthouse', 'brighthouse'],
+      ['2019-review-podcast-cinema-home', 'cinema-home'],
+      ['2019-review-podcast-film-budget', 'film-budget'],
+    ]);
+    assert.deepEqual(inventory.steps.map(step => step.id).slice(0, 4), ['2019-B2-U0141', '2019-B2-U0142', '2019-B2-U0143', '2019-B2-U0144']);
+    assert.equal(inventory.steps[78].id, '2019-review-podcast-brighthouse');
+    assert.equal(inventory.steps[79].id, '2019-B2-U0208');
+    assert.equal(inventory.steps[134].id, '2019-B2-U0090');
+    assert.equal(inventory.steps[185].id, '2019-B2-U0274');
+    assert.equal(inventory.steps[215].id, '2019-review-podcast-cinema-home');
+    assert.equal(inventory.steps[216].id, '2019-review-podcast-film-budget');
+    assert.equal(inventory.steps[217].id, '2019-stage4-final-evidence-audit');
+    assert.match(await page.locator('.gm-evidence-instruction').innerText(), /三個相關 Podcast 筆記欄/);
     await page.screenshot({ path: path.join(qaDir, 'stage4-first-fact-line.png') });
 
     const select = page.locator('[data-evidence-jump]');
@@ -202,10 +221,10 @@ const expectedStage3Notes = {
     }));
     assert.deepEqual(finalProjection.completed, [], 'jumping must not fabricate completion');
     assert.deepEqual(finalProjection.bank, { 8: [], 9: [], 10: [] }, 'jumping must not fabricate bank evidence');
-    const missingProjectedIds = inventory.ids.filter(id => !finalProjection.revealed.includes(id));
-    assert.equal(finalProjection.revealed.length, inventory.ids.length, `Step 208 must reveal exactly one annotation identity per source unit; missing ${missingProjectedIds.join(', ')}`);
-    assert.deepEqual(new Set(finalProjection.revealed), new Set(inventory.ids), 'Step 208 must project every annotation through the current cutoff');
-    assert.equal(finalProjection.page11.length, 11, 'all eleven final-page annotations must be visible at Step 208');
+    const missingProjectedIds = inventory.sourceIds.filter(id => !finalProjection.revealed.includes(id));
+    assert.equal(finalProjection.revealed.length, inventory.sourceIds.length, `the final audit must reveal exactly one annotation identity per source unit; missing ${missingProjectedIds.join(', ')}`);
+    assert.deepEqual(new Set(finalProjection.revealed), new Set(inventory.sourceIds), 'the final audit must project every source annotation through the current cutoff');
+    assert.equal(finalProjection.page11.length, 11, 'all eleven final-page annotations must be visible at the final audit');
     const overlayAlignment = await page.evaluate(() => {
       const overlays = [...document.querySelectorAll('.gm-source-overlay')];
       const misplaced = overlays.flatMap(node => {
@@ -221,10 +240,10 @@ const expectedStage3Notes = {
     });
     assert.ok(overlayAlignment.count > 0, 'persistent non-inline annotations must exist');
     assert.deepEqual(overlayAlignment.misplaced, [], 'persistent annotations must remain inside their own fact-file page coordinate box');
-    await page.screenshot({ path: path.join(qaDir, 'stage4-step-208-cumulative-annotations.png'), fullPage: true });
-    await page.locator('#page-11').screenshot({ path: path.join(qaDir, 'stage4-step-208-page-11-annotations.png') });
+    await page.screenshot({ path: path.join(qaDir, 'stage4-final-audit-cumulative-annotations.png'), fullPage: true });
+    await page.locator('#page-11').screenshot({ path: path.join(qaDir, 'stage4-final-audit-page-11-annotations.png') });
 
-    const page11Start = inventory.ids.length - inventory.pageCounts[11];
+    const page11Start = inventory.sourceSteps.find(step => step.page === 11).index;
     await select.selectOption(String(page11Start));
     await page.waitForTimeout(300);
     const manualScrollBefore = await page.evaluate(() => ({ y: window.scrollY, pageTop: document.querySelector('#page-11').getBoundingClientRect().top }));
@@ -254,8 +273,9 @@ const expectedStage3Notes = {
     const rewoundProjection = await page.evaluate(() => [...new Set([...document.querySelectorAll('.gm-source-mark[data-unit].is-revealed')].map(node => node.dataset.unit))]);
     assert.deepEqual(rewoundProjection, [inventory.first], 'jumping back to Step 1 must hide later annotations without deleting progress');
     const targetKinds = {};
-    for (let index = 0; index < inventory.ids.length; index += 1) {
-      await select.selectOption(String(index));
+    for (let sourceIndex = 0; sourceIndex < inventory.sourceSteps.length; sourceIndex += 1) {
+      const sourceStep = inventory.sourceSteps[sourceIndex];
+      await select.selectOption(String(sourceStep.index));
       const snapshot = await page.evaluate(expectedId => {
         const unit = window.EDMUND_2019_B2_SOURCE_UNITS.units.find(item => item.id === expectedId);
         const fields = Object.fromEntries([...document.querySelectorAll('.gm-unit [data-analysis-field]')].map(node => [
@@ -279,8 +299,8 @@ const expectedStage3Notes = {
             broad: current.matches('.native-document,.paper-page,[id^="page-"]'),
           } : null,
         };
-      }, inventory.ids[index]);
-      assert.equal(snapshot.id, inventory.ids[index]);
+      }, sourceStep.id);
+      assert.equal(snapshot.id, sourceStep.id);
       assert.equal(normalize(snapshot.excerpt), normalize(snapshot.expectedExcerpt));
       assert.deepEqual(snapshot.fields, snapshot.expectedPrompts, `${snapshot.id} omitted or rewrote canonical analysis`);
       assert.match(snapshot.fidelity, /完整原稿分析 · 4\/4/);
@@ -304,12 +324,46 @@ const expectedStage3Notes = {
         );
       }
       targetKinds[snapshot.target.classes || snapshot.target.tag] = (targetKinds[snapshot.target.classes || snapshot.target.tag] || 0) + 1;
-      if (index === 100) await page.screenshot({ path: path.join(qaDir, 'stage4-mid-fact-line.png') });
+      if (sourceIndex === 100) await page.screenshot({ path: path.join(qaDir, 'stage4-mid-fact-line.png') });
+    }
+
+    for (const review of inventory.reviews) {
+      const reviewIndex = inventory.steps.findIndex(step => step.id === review.id);
+      await select.selectOption(String(reviewIndex));
+      await page.waitForTimeout(100);
+      const snapshot = await page.evaluate(() => ({
+        id: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().unitId,
+        text: document.querySelector('.gm-podcast-review-text')?.innerText || '',
+        listenCompleted: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().listenCompleted,
+        heardCues: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().heardCues,
+        notes: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().notes,
+        generatedNotes: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().generatedNotes,
+        targetNote: document.querySelector('.gm-native-current')?.dataset.noteCard || document.querySelector('.gm-native-current')?.dataset.curationNote || '',
+        targetTop: document.querySelector('.gm-native-current')?.getBoundingClientRect().top ?? null,
+      }));
+      assert.equal(snapshot.id, review.id);
+      assert.equal(snapshot.text, expectedStage3Notes[review.noteId]);
+      assert.deepEqual(snapshot.listenCompleted, []);
+      assert.deepEqual(snapshot.heardCues, []);
+      assert.deepEqual(snapshot.notes, {});
+      assert.deepEqual(snapshot.generatedNotes, {});
+      assert.equal(snapshot.targetNote, review.noteId, `${review.id} must target its exact Stage 3 note field`);
+      assert.ok(Math.abs(snapshot.targetTop - 174) <= 2, `${review.id} note field must be aligned to the fixed desktop reading position: ${snapshot.targetTop}`);
+      if (review.noteId === 'brighthouse') await page.screenshot({ path: path.join(qaDir, 'stage4-podcast-brighthouse-reading.png') });
+      await page.locator('#gm-next-step').click();
+      const after = await page.evaluate(id => ({
+        completed: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceCompleted.includes(id),
+        listenCompleted: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().listenCompleted,
+        heardCues: window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().heardCues,
+      }), review.id);
+      assert.equal(after.completed, true, `${review.id} must be a genuine Stage 4 completion step`);
+      assert.deepEqual(after.listenCompleted, []);
+      assert.deepEqual(after.heardCues, []);
     }
 
     const migrationFixture = await page.evaluate(() => {
-      const currentKey = 'edmund-paper3-2019-b2-curation-v9';
-      const legacyKey = 'edmund-paper3-2019-b2-curation-v8';
+      const currentKey = 'edmund-paper3-2019-b2-curation-v10';
+      const legacyKey = 'edmund-paper3-2019-b2-curation-v9';
       const current = JSON.parse(localStorage.getItem(currentKey));
       const slotId = String(current.activeSlot);
       const slot = current.slots[slotId];
@@ -324,12 +378,13 @@ const expectedStage3Notes = {
         .filter(unit => sourcePage(unit) >= 4 && sourcePage(unit) <= 11)
         .sort((a, b) => sourcePage(a) - sourcePage(b) || a.ordinal - b.ordinal)
         .map(unit => unit.id);
-      current.version = '2019-b2-super-curation-v8';
-      slot.version = '2019-b2-super-curation-v8';
+      current.version = '2019-b2-super-curation-v9';
+      slot.version = '2019-b2-super-curation-v9';
       slot.tab = 'evidence';
       slot.unitId = targetId;
       slot.evidenceIndex = oldIds.indexOf(targetId);
       slot.evidenceCompleted = ['2019-B2-U0044', targetId];
+      slot.completedTabs = ['contracts', 'categorize', 'listen', 'evidence', 'writing'];
       localStorage.setItem(legacyKey, JSON.stringify(current));
       localStorage.removeItem(currentKey);
       return { targetId, newIndex: currentIds.indexOf(targetId) };
@@ -337,12 +392,47 @@ const expectedStage3Notes = {
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForSelector('[data-tab="evidence"]');
     const migrated = await page.evaluate(() => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState());
-    assert.equal(migrated.version, '2019-b2-super-curation-v9');
+    assert.equal(migrated.version, '2019-b2-super-curation-v10');
     assert.equal(migrated.unitId, migrationFixture.targetId);
     assert.equal(migrated.evidenceIndex, migrationFixture.newIndex);
     assert.deepEqual(migrated.evidenceCompleted, [migrationFixture.targetId]);
+    assert.deepEqual(migrated.completedTabs, ['contracts', 'categorize', 'listen'], 'v9 completion must not bypass the new Podcast reading checkpoints');
+
+    await page.evaluate(() => localStorage.clear());
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('[data-tab="evidence"]');
+    await page.locator('[data-tab="evidence"]').click();
+    for (let index = 0; index < inventory.count; index += 1) {
+      await page.locator('#gm-next-step').click();
+      if (index < inventory.count - 1) {
+        await page.waitForFunction(expected => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().evidenceIndex === expected, index + 1);
+      } else {
+        await page.waitForFunction(() => window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState().tab === 'writing');
+      }
+    }
+    const completedRoute = await page.evaluate(() => {
+      const state = window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState();
+      return {
+        tab: state.tab,
+        completedTabs: state.completedTabs,
+        completedCount: state.evidenceCompleted.length,
+        bankCounts: Object.fromEntries([8, 9, 10].map(task => [task, state.bank[task].length])),
+        reviews: ['2019-review-podcast-brighthouse', '2019-review-podcast-cinema-home', '2019-review-podcast-film-budget'].map(id => state.evidenceCompleted.includes(id)),
+        listenCompleted: state.listenCompleted,
+        heardCues: state.heardCues,
+      };
+    });
+    assert.equal(completedRoute.tab, 'writing');
+    assert.ok(completedRoute.completedTabs.includes('evidence'));
+    assert.equal(completedRoute.completedCount, inventory.count);
+    assert.deepEqual(completedRoute.bankCounts, { 8: 18, 9: 19, 10: 26 });
+    assert.deepEqual(completedRoute.reviews, [true, true, true]);
+    assert.deepEqual(completedRoute.listenCompleted, []);
+    assert.deepEqual(completedRoute.heardCues, []);
+
     await page.setViewportSize({ width: 390, height: 844 });
     await page.locator('[data-tab="evidence"]').click();
+    await page.locator('[data-evidence-jump]').selectOption('0');
     assert.equal(await page.locator('.gm-unit [data-analysis-field]').count(), 4);
     await page.screenshot({ path: path.join(qaDir, 'stage4-mobile-fact-line.png') });
     assert.equal(errors.length, 0, errors.join('\n'));

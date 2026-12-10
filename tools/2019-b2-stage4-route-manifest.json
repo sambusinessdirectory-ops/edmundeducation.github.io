@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "2019-b2-stage4-route-v1",
+  "derivedFrom": "Step Arragement - 2012_B2_STAGE4_GOLDEN_MANUAL_v1.2.md",
+  "ownerApproval": "The user approved the stated six-source sequence and required the three relevant Stage 3 Podcast fields to become genuine Stage 4 reading steps, with all existing per-step curation content left unchanged.",
+  "sourceAnalysis": {
+    "path": "paper3/2019-b2/source-units.js",
+    "sha256": "6811f69bc0f8412fbe324a62b0886e9e99f63763d41926c967b1f9996f34eeaa",
+    "contentPolicy": "All existing source-unit excerpts, translations, decisions, types and four authored analysis fields are reused verbatim. Stage 4 changes only route order and adds cumulative Podcast-reading boundary steps plus a final audit."
+  },
+  "preStage4KnowledgeSnapshot": {
+    "task8": {
+      "bossNamed": [
+        "committee-meeting-minutes",
+        "brighthouse-site-visit",
+        "podcast-brighthouse"
+      ],
+      "stage2Confirmed": [
+        "government-cinema-regulations"
+      ]
+    },
+    "task9": {
+      "bossNamed": [
+        "isabel-luna-interview",
+        "filmtalk-forum"
+      ],
+      "stage2ConfirmedShared": [
+        "committee-whatsapp"
+      ]
+    },
+    "task10": {
+      "bossNamed": [
+        "filmtalk-forum",
+        "committee-whatsapp",
+        "podcast-cinema-home",
+        "podcast-film-budget"
+      ],
+      "stage2ConfirmedShared": [
+        "isabel-luna-interview"
+      ]
+    },
+    "excludedPodcastFields": [
+      "poster",
+      "deadline",
+      "prize"
+    ]
+  },
+  "sourceRuns": [
+    {
+      "id": "committee-meeting-minutes",
+      "stableIdRange": ["2019-B2-U0141", "2019-B2-U0171"],
+      "atomicUnitCount": 31,
+      "routePhase": "Task 8",
+      "entryAuthority": "Boss Letter names the committee meeting minutes first.",
+      "whyHere": "It establishes venue requirements, committee positions and the site-visit commission before later evidence is compared.",
+      "whyNotLater": "The site visit and regulations need the requirements and chronology established here."
+    },
+    {
+      "id": "brighthouse-site-visit",
+      "stableIdRange": ["2019-B2-U0172", "2019-B2-U0207"],
+      "atomicUnitCount": 36,
+      "routePhase": "Task 8",
+      "entryAuthority": "Boss Letter names Alia's site-visit notes; the minutes commission the visit.",
+      "whyHere": "It tests the previously read venue requirements against the cinema's actual facilities, staffing, food rule and hygiene record.",
+      "whyNotEarlier": "The learner first needs the committee's requirements and reason for the visit.",
+      "whyNotLater": "Government rules interpret several site findings, so the actual findings must already be known."
+    },
+    {
+      "id": "government-cinema-regulations",
+      "stableIdRange": ["2019-B2-U0263", "2019-B2-U0273"],
+      "atomicUnitCount": 11,
+      "routePhase": "Task 8",
+      "entryAuthority": "Stage 2 confirms the regulations as Task 8 material.",
+      "whyHere": "The regulations provide the formal standards needed to judge the already-read cleaning and exit-sign findings.",
+      "whyNotEarlier": "The learner needs the site facts before evaluating compliance.",
+      "whyNotLater": "No Task 8 written source may remain unread when the Task 8 Podcast boundary is reached."
+    },
+    {
+      "id": "isabel-luna-interview",
+      "stableIdRange": ["2019-B2-U0208", "2019-B2-U0262"],
+      "atomicUnitCount": 55,
+      "routePhase": "Task 9 / shared Task 10",
+      "entryAuthority": "Boss Letter names the interview first for Task 9; Stage 2 identifies the continued low-budget-film subsection as Task 10.",
+      "whyHere": "It is the primary-authority source for theme and plot, then continues into Task 10 industry evidence.",
+      "continuityRule": "Pages 8 and 9 form one interview and are read without interruption even when the topic changes.",
+      "whyNotLater": "The FilmTalk and WhatsApp claims are checked against this higher-authority interview."
+    },
+    {
+      "id": "filmtalk-forum",
+      "stableIdRange": ["2019-B2-U0090", "2019-B2-U0140"],
+      "atomicUnitCount": 51,
+      "routePhase": "Task 9 / shared Task 10",
+      "entryAuthority": "Boss Letter names FilmTalk for both Tasks 9 and 10; Stage 2 confirms B+C.",
+      "whyHere": "It adds audience interpretation, stand-out-scene reaction and the cinema-versus-home debate after the interview establishes authoritative film content.",
+      "whyNotEarlier": "Forum claims about theme and plot should not precede the director interview used to verify them."
+    },
+    {
+      "id": "committee-whatsapp",
+      "stableIdRange": ["2019-B2-U0274", "2019-B2-U0303"],
+      "atomicUnitCount": 30,
+      "routePhase": "Task 9 / shared Task 10",
+      "entryAuthority": "Boss Letter names WhatsApp for Task 10; Stage 2 has already confirmed that the exchange also supplies Task 9 scene and plot material.",
+      "whyHere": "It cross-checks the already-read interview and forum, then completes the written-source line with VR and low-budget-film innovation evidence.",
+      "continuityRule": "Pages 10 and 11 form one WhatsApp exchange and are read without interruption.",
+      "whyNotLater": "Deferring this known B+C source would manufacture a false separate Task 10 source phase and leave Task 9 material unread."
+    }
+  ],
+  "podcastBoundaryRegister": [
+    {
+      "id": "2019-review-podcast-brighthouse",
+      "field": "brighthouse",
+      "task": 8,
+      "precedingSourceSet": [
+        "committee-meeting-minutes",
+        "brighthouse-site-visit",
+        "government-cinema-regulations"
+      ],
+      "followingSourceSet": [
+        "isabel-luna-interview",
+        "filmtalk-forum",
+        "committee-whatsapp"
+      ],
+      "rationale": "This closes the complete Task 8 reading line by pairing Stage 3 requirements about wheelchair access, ushers and outside food with all written venue and compliance evidence.",
+      "projectionRule": "Display the saved Stage 3 field, or its complete read-only Stage 3 projection, without replaying audio or mutating listenIndex, heardCues, notes, generatedNotes or noteRevealed."
+    },
+    {
+      "id": "2019-review-podcast-cinema-home",
+      "field": "cinema-home",
+      "task": 10,
+      "precedingSourceSet": [
+        "isabel-luna-interview",
+        "filmtalk-forum",
+        "committee-whatsapp"
+      ],
+      "followingSourceSet": [],
+      "rationale": "All written B+C sources are complete; the learner now rereads the home-VR point alongside the forum's home-versus-shared-cinema discussion.",
+      "projectionRule": "Read-only cumulative retrieval; no audio replay or Stage 3 state mutation."
+    },
+    {
+      "id": "2019-review-podcast-film-budget",
+      "field": "film-budget",
+      "task": 10,
+      "precedingSourceSet": [
+        "isabel-luna-interview",
+        "filmtalk-forum",
+        "committee-whatsapp"
+      ],
+      "followingSourceSet": [],
+      "rationale": "This follows the cinema-home subsection in the original note-sheet and speech structure, adding studio resources, profits and marketing competition after the written low-budget-film evidence is complete.",
+      "projectionRule": "Read-only cumulative retrieval; no audio replay or Stage 3 state mutation."
+    }
+  ],
+  "progressiveRevisionRegister": [],
+  "progressiveRevisionRationale": "No new document-level task relationship is invented in Stage 4. The completed Stage 2 B/C and split-page stamps remain projected; Stage 4 reveals only the existing sentence-level classifications in the approved source runs.",
+  "detourLegalityRegister": [],
+  "detourRationale": "This release introduces no new cross-source detours. Existing authored analysis may name earlier or later corroboration, but the Stage 4 navigation route remains six uninterrupted source runs plus boundary events.",
+  "evidenceBankEligibility": {
+    "task8": {
+      "minutes": 5,
+      "siteVisit": 11,
+      "regulations": 2,
+      "total": 18
+    },
+    "task9": {
+      "interview": 12,
+      "forum": 3,
+      "whatsapp": 4,
+      "total": 19
+    },
+    "task10": {
+      "interview": 9,
+      "forum": 10,
+      "whatsapp": 7,
+      "total": 26
+    },
+    "podcastReviewsCreateBankDuplicates": false
+  },
+  "migrationRegister": {
+    "fromVersion": "2019-b2-super-curation-v9",
+    "toVersion": "2019-b2-super-curation-v10",
+    "preserve": [
+      "stable source-unit completion IDs",
+      "task evidence-bank IDs",
+      "Stage 1-3 progress and notes",
+      "Stage 5 positions, completions, plans and drafts"
+    ],
+    "remap": "Current Stage 4 position is remapped by stable unitId into the new route.",
+    "invalidate": "Older evidence/writing tab-completion flags are cleared because the three new Podcast-reading steps and final audit have not yet been completed.",
+    "neverFabricate": "Migration does not mark source-title units, Podcast reviews or the final audit complete."
+  },
+  "canonicalCounts": {
+    "sourceRuns": 6,
+    "sourceAtomicUnits": 214,
+    "podcastReviews": 3,
+    "finalAudits": 1,
+    "displayedStage4Steps": 218
+  }
+}

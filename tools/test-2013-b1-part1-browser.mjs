@@ -41,6 +41,20 @@ const assertNoFutureMarks = async () => {
   });
   assert.deepEqual(leaks, [], 'Backward navigation revealed a future-only annotation.');
 };
+const sourceStamps = () => debug(() => [...document.querySelectorAll('.curation-fact-heading.has-stamps')].map(wrapper => ({
+  heading:wrapper.querySelector('h1,h2,h3')?.textContent.trim(),
+  tasks:[...wrapper.querySelectorAll('.curation-fact-stamp')].map(stamp => stamp.dataset.task).join('')
+})));
+const expectedFinalSourceStamps = [
+  {heading:'Listening note-taking sheet for podcast of Travel Report show', tasks:'AC'},
+  {heading:'Travel statistics from the World Travel Organisation', tasks:'A'},
+  {heading:'Advertisements from holiday companies', tasks:'C'},
+  {heading:'Webpage for the Beacon Hotel', tasks:'C'},
+  {heading:'Press conference excerpt from the International Airport Committee', tasks:'A'},
+  {heading:'Travel bloggers webpage', tasks:'AC'},
+  {heading:'Minutes from sales meeting at Asia Life magazine', tasks:'B'},
+  {heading:'Advertisement for the next issue from the Plaza Hotel', tasks:'B'}
+];
 
 const audit = await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.targetAudit);
 const stepCount = await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.steps.length);
@@ -54,6 +68,7 @@ await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.setSpotlight(false));
 assert.equal((await state()).position, 0);
 assert.equal((await state()).spotlight, false);
 assert.equal(await debug(() => [...document.querySelectorAll('.curation-mask')].every(mask => mask.hidden)), true);
+assert.deepEqual(await sourceStamps(), [], 'Step 1 must not reveal any future source-document stamp.');
 await shot('01-first-step.png');
 
 for (let expected = 0; expected < stepCount; expected += 1) {
@@ -70,6 +85,15 @@ for (let expected = stepCount - 2; expected >= 0; expected -= 1) {
   await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.prev());
   assert.equal((await state()).position, expected, `Reverse position mismatch at ${expected}.`);
   await assertNoFutureMarks();
+  const futureStamps = await debug(() => {
+    const api = window.EDMUND_2013_B1_CURATION_DEBUG;
+    const current = api.getState().position;
+    const index = new Map(api.steps.map((step, position) => [step.id, position]));
+    return [...document.querySelectorAll('.curation-fact-stamp')]
+      .filter(stamp => index.get(stamp.dataset.curationRouteStep) > current)
+      .map(stamp => stamp.dataset.curationRouteStep);
+  });
+  assert.deepEqual(futureStamps, [], 'Backward navigation revealed a future source-document stamp.');
 }
 
 await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.reset());
@@ -85,7 +109,7 @@ assert.equal((await state()).stepId, middleBefore.stepId, 'Middle reload did not
 
 await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.goById('route-task-b-advert-visit'));
 await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.setSpotlight(false));
-assert.equal(await debug(() => document.querySelector('.curation-route-stamp.task-B')?.textContent), 'B', 'Route destination is missing the square Task B stamp.');
+assert.equal(await debug(() => document.querySelector('[data-curation-route-step="route-task-b-advert-visit"]')?.textContent), 'B', 'Route destination is missing the square Task B stamp.');
 await shot('03-source-route.png');
 
 await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.setSpotlight(true));
@@ -103,6 +127,9 @@ await page.click('#curation-help-close');
 await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.reset());
 for (let index = 0; index < stepCount; index += 1) await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.next());
 await debug(() => window.EDMUND_2013_B1_CURATION_DEBUG.setSpotlight(false));
+assert.deepEqual(await sourceStamps(), expectedFinalSourceStamps, 'Final Stage 1 source headings must show all eight Boss Letter routes, including both shared A+C sources.');
+assert.equal(await debug(() => document.querySelectorAll('.curation-fact-stamp').length), 10, 'Final Stage 1 must show ten task stamps across eight source headings.');
+assert.equal(await debug(() => document.querySelectorAll('.curation-route-stamp').length), 0, 'The obsolete current-route-only stamp must not exist.');
 await shot('04-final-step.png');
 await reload();
 const finalReload = await state();
@@ -114,7 +141,7 @@ assert.deepEqual(errors, [], 'Browser emitted page errors.');
 console.log(JSON.stringify({
   ok:true, browser:browserName, stepCount, targetAudit:audit.length, forwardSteps:stepCount,
   reverseSteps:stepCount-1, reloadChecks:['beginning','middle','final'],
-  spotlightChecks:['off','on'], routeStamp:'B', helpDraft:true, screenshots:4
+  spotlightChecks:['off','on'], routeStamps:{headings:8,total:10,shared:['AC','AC']}, helpDraft:true, screenshots:4
 }, null, 2));
 
 await browser.close();
