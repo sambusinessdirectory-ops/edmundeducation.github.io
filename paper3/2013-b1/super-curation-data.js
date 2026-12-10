@@ -110,11 +110,11 @@
 
   window.EDMUND_2013_B1_CURATION = Object.freeze({
     lessonId:'2013-b1-super-curation-stage1',
-    version:'2013-b1-stage1-v1.0.1',
+    version:'2013-b1-stage2-v1.0.0',
     storageKey:'edmund.paper3.2013-b1.super-curation.stage1.v1',
     stages:[
       {id:'instruction',label:'任務指示',enabled:true},
-      {id:'categorization',label:'資料分類',enabled:false},
+      {id:'categorization',label:'資料分類',enabled:true},
       {id:'podcast',label:'聆聽錄音',enabled:false},
       {id:'data-file',label:'逐句取證',enabled:false},
       {id:'writing',label:'三篇寫作',enabled:false}
