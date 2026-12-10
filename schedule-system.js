@@ -94,7 +94,7 @@ const SESSION_KEY = "edmund-schedule-session-v1";
 const CHARACTER_LEVEL_TEST_STUDENT_IDS = new Set(["9aa7f9cd-38b9-4c83-8014-b7a36b8d1342"]);
 const CHARACTER_LEVEL_MODE_STORAGE_PREFIX = "edmund-schedule-character-level-mode-v1";
 const CHARACTER_LEVEL_ASSETS = Object.freeze({
-  classic: "schedule-character-level/eddy-level-classic-v1.gif",
+  classic: "schedule-character-level/eddy-level-classic-camera-v2-master.png",
   adventure: "schedule-character-level/eddy-level-adventure-v1.gif"
 });
 const MOTIVATION_PENDING_STORAGE_KEY = "edmund-schedule-motivation-pending-v1";
@@ -2919,8 +2919,10 @@ function readCharacterLevelMode() {
 
 function setCharacterLevelMode(mode, { persist = true } = {}) {
   const normalized = Object.hasOwn(CHARACTER_LEVEL_ASSETS, mode) ? mode : "classic";
+  const art = document.querySelector("[data-character-level-art]");
   const image = document.querySelector("[data-character-level-eddy]");
-  if (image) image.src = CHARACTER_LEVEL_ASSETS[normalized];
+  if (art) art.dataset.characterLevelModeState = normalized;
+  if (image && normalized === "adventure") image.src = CHARACTER_LEVEL_ASSETS.adventure;
   document.querySelectorAll("[data-character-level-mode]").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.characterLevelMode === normalized));
   });
