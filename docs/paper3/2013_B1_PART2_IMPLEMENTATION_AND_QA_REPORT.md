@@ -2,7 +2,7 @@
 
 ## Implemented teaching flow
 
-Stage 2 contains **13 stable steps**: seven written source documents in Data File order, one authentic `Travel Report` note-sheet overview, and the five authentic note headings in their original order. It teaches source-level provisional classification, shared A+C sources, listening-only headings, uncertainty, and later revision without extracting any sentence evidence or recording answers.
+Stage 2 release `2013-b1-stage2-v1.0.1` contains **13 stable steps**: seven written source documents in Data File order, one authentic `Travel Report` note-sheet overview, and the five authentic note headings in their original order. It teaches source-level provisional classification, shared A+C sources, listening-only headings, uncertainty, and later revision without extracting any sentence evidence or recording answers.
 
 Entering Stage 2 projects Stage 1 as 81/81 complete so the learner does not have to click through it again. Returning to Stage 1 preserves its state; returning to Stage 2 restores the saved stable step, selections, completion, bookmarks, spotlight state and revealed reference classifications.
 
@@ -31,7 +31,7 @@ Entering Stage 2 projects Stage 1 as 81/81 complete so the learner does not have
 
 ## Verification
 
-The focused browser gate checks fresh entry, all 13 steps in order and reverse, 13 unique stable IDs, resolved native targets, A/B/C and A+C selection, uncertain and listening-only states, reference-revision disclosure, beginning/middle/final reload, Stage 1↔2 state preservation, spotlight on/off, bookmarking, final completion, future podcast-annotation removal during rewind, and disabled Stage 3–5 controls. It captures six 1680×1050 desktop screenshots.
+The focused browser gate checks fresh entry, all 13 steps in order and reverse, 13 unique stable IDs, complete inventory metadata, resolved native targets, A/B/C and A+C selection, uncertain and listening-only states, reference-revision disclosure, beginning/middle/final reload, Stage 1↔2 state preservation, spotlight on/off, bookmarking, final completion, future podcast-annotation removal during rewind, and disabled Stage 3–5 controls. It captures 1680×1050 desktop screenshots.
 
 ```text
 node --check paper3/2013-b1/super-curation.js
@@ -44,14 +44,14 @@ BROWSER=firefox PAGE_URL=<local-2013-b1-url> SCREENSHOT_DIR=<temporary-dir> node
 node tools/paper3/verify-paper3-compliance.mjs --changed-files <changed Paper 3 paths>
 ```
 
-Screenshots are generated under `tmp/2013-b1-part2-screenshots/chromium/` and `tmp/2013-b1-part2-screenshots/firefox/`:
+The complete deliverable screenshots are under `tmp/2013-b1-part2-deliverable-screenshots/chromium/` and `tmp/2013-b1-part2-deliverable-screenshots/firefox/`:
 
-1. first WTO Task A step;
-2. shared Travel Bloggers A+C step;
-3. representative middle step with reference classification;
-4. podcast note-sheet overview;
-5. listening-only podcast heading;
-6. completed final Stage 2 step.
+1. `01-first-stage2-step-wto.png` — first Stage 2 step;
+2. `02-representative-task-a-airport.png` — representative Task A source;
+3. `03-representative-task-b-sales-minutes.png` — representative Task B source;
+4. `04-representative-task-c-beacon.png` — representative Task C source;
+5. `05-multi-task-travel-bloggers-a-c.png` — shared A+C source;
+6. `06-final-stage2-complete.png` — completed final Stage 2 step.
 
 ## Known limitations
 
