@@ -24,7 +24,7 @@
   "files": [
     {
       "path": "paper3/2013-b1/index.html",
-      "sha256": "06e7e8d5032de58981c88acea240a2240407f0f8c99c5af28dffbbefefbba172",
+      "sha256": "46d06d0997f4c76cd77f44ec4919888c852006346a20b773b8b077245f5aced6",
       "requirements": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -32,24 +32,24 @@
         "V7-RESP-01",
         "V7-TEST-01"
       ],
-      "evidence": "Loads the isolated 2013 B1 Stage 1 data, controller and styles after the unchanged native reader; Stages 2–5 have no runtime or teaching content.",
+      "evidence": "Loads the isolated 2013 B1 Stage 1 and Stage 2 data before the shared controller, retains stable native source anchors and keeps Stages 3–5 without runtime or teaching content.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b1/super-curation-data.js",
-      "sha256": "a87fe745cf4716b7d9723c9c95f83880d196a67f4dda11dbbf80bce608f263a1",
+      "sha256": "50a6a286577393df3f65e95dec0d7be6a1767078a084cf7f3bde4f144f15b6e8",
       "requirements": [
         "V7-SRC-01",
         "V7-BOSS-01",
         "V7-NAV-01",
         "V7-A11Y-01"
       ],
-      "evidence": "Contains 81 unique descriptive IDs derived from the 2013 B1 situation, Casey email and Task 5–7 instructions, including 11 source visits, 11 returns and an explicit Stage 1 boundary.",
+      "evidence": "Contains the unchanged 81 unique Stage 1 IDs, 11 source visits, 11 returns and explicit Stage 1 boundary while enabling only the separately owned Stage 2 chapter.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b1/super-curation.js",
-      "sha256": "ac47141f87888c171ee3e8d8131f12559899e37e57192208c0c001108fca1fd3",
+      "sha256": "bb1db140bc2bdb6d6ff9c104566cd1eb4cd3c21bcd2cbba4b91bba849a2330f6",
       "requirements": [
         "V7-BOSS-01",
         "V7-NAV-01",
@@ -57,24 +57,24 @@
         "V7-A11Y-01",
         "V7-TEST-01"
       ],
-      "evidence": "Implements exact-range marking, deterministic rewind, stable-ID restoration, bookmarks, spotlight and cumulative heading-level A/B/C route stamps, including shared A+C sources, without later-stage answers.",
+      "evidence": "Implements exact-range Stage 1 marking plus 13-step Stage 2 selection, deterministic rewind, schema migration, independent stable cursors, bookmarks, spotlight, source inventory and heading-level A/B/C/listening-only projection without later-stage answers.",
       "status": "verified"
     },
     {
       "path": "paper3/2013-b1/super-curation.css",
-      "sha256": "673f7b4ce89d86a29099725cea5c6968bbe2cb90c8ea32303598e145998f8c86",
+      "sha256": "e03a092b739f4fcb9ab9b89f60f57e81527620564fc27f88e941a4fb217e8177",
       "requirements": [
         "V7-BOSS-01",
         "V7-MOTION-01",
         "V7-A11Y-01",
         "V7-RESP-01"
       ],
-      "evidence": "Provides the wide five-stage product layout, task colours, non-content strike, source-route geometry, square heading-level A/B/C stamps, shared-source stacking, focus states and reduced-motion handling.",
+      "evidence": "Provides the wide five-stage product layout, task colours, source-route geometry, square A/B/C stamps, Stage 2 category controls, source inventory, listening-only strikes, focus states and reduced-motion handling.",
       "status": "verified"
     },
     {
       "path": "tools/test-2013-b1-part1-browser.mjs",
-      "sha256": "b50433179d16f2d7e7e3b5df9717785de6b5befd81376f86c3657e0a346ea8cc",
+      "sha256": "d1f515b267507bcc4a5edfaf7bcc216004ae340b1db4ad448cc40d82da539c5f",
       "requirements": [
         "V7-TEST-01",
         "V7-BOSS-01",
@@ -1523,6 +1523,32 @@
       "status": "verified"
     },
     {
+      "path": "paper3/2013-b1/super-curation-stage2-data.js",
+      "sha256": "c182249721fc3e5f72a10a99030b81e8888ee7c55f83f9e6cff07aff1e518381",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-CLASS-01",
+        "V7-BADGE-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Defines 13 unique source-ordered classification steps, a nine-document inventory, written routes A/C/C/A/A+C/B/B and authentic podcast-heading routes A/listening-only/A/C/listening-only with no recording answers.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/test-2013-b1-super-curation-part2.cjs",
+      "sha256": "42042ac0c38001663c3c58dd1e534bf91ffc6ed131a4f6c3e7fab90cc96ce09e",
+      "requirements": [
+        "V7-TEST-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Runs the unmodified production assets through all 13 steps forward and reverse in Chromium and Firefox, verifies reload and stage preservation, and captures six 1680×1050 screenshots per engine.",
+      "status": "verified"
+    },
+    {
       "path": "tools/test-2016-b2-super-curation-part4.mjs",
       "sha256": "61b37cc76c648cfa217087827f02f9c5084fd9db654ea7e231c892459ad95151",
       "requirements": [
@@ -1560,6 +1586,13 @@
     }
   ],
   "verificationCommands": [
+    "node --check paper3/2013-b1/super-curation.js",
+    "node --check paper3/2013-b1/super-curation-data.js",
+    "node --check paper3/2013-b1/super-curation-stage2-data.js",
+    "node tools/test-2013-b1-super-curation-part2.cjs",
+    "BROWSER=firefox node tools/test-2013-b1-super-curation-part2.cjs",
+    "PAGE_URL=<local-2013-b1-url> SCREENSHOT_DIR=<temporary-dir> node tools/test-2013-b1-part1-browser.mjs",
+    "BROWSER=firefox PAGE_URL=<local-2013-b1-url> SCREENSHOT_DIR=<temporary-dir> node tools/test-2013-b1-part1-browser.mjs",
     "node --check paper3/2020-b2/super-curation-stage4-data.js",
     "node --check paper3/2020-b2/super-curation-stage4.js",
     "node --check tools/paper3/generate-2020-b2-stage4-data.mjs",
@@ -1661,27 +1694,27 @@
       "id": "P3-2013-B1-STAGE1-INDEX",
       "path": "paper3/2013-b1/index.html",
       "status": "verified",
-      "sha256": "06e7e8d5032de58981c88acea240a2240407f0f8c99c5af28dffbbefefbba172",
+      "sha256": "46d06d0997f4c76cd77f44ec4919888c852006346a20b773b8b077245f5aced6",
       "requirementIds": [
         "V7-GOV-01",
         "V7-SRC-01",
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 Stage 1 contract: analyse the situation and instruction document one requirement at a time while later-stage evidence remains hidden."
+        "Golden Manual stage boundary: keep the native source surface, preserve the completed instruction layer and classify documents and authentic note headings before any sentence evidence or recording answer is revealed."
       ],
       "lineByLineCitations": [
-        "2025 reference architecture loads paper-specific teaching data separately from the reusable Super Curation controller and reader."
+        "2025 reference architecture loads paper-specific Stage 1 and Stage 2 teaching data separately from the reusable Super Curation controller and reader."
       ],
       "verification": [
-        "The production entrypoint loads only the 2013 B1 Stage 1 stylesheet, data and controller after the unchanged native reader; Chromium confirms one active stage and four disabled later stages."
+        "The entrypoint loads native reader, unchanged 81-step Stage 1 data, 13-step Stage 2 data and the cumulative controller in order; both browsers resolve all native anchors and keep Stage 3–5 disabled."
       ]
     },
     {
       "id": "P3-2013-B1-STAGE1-DATA",
       "path": "paper3/2013-b1/super-curation-data.js",
       "status": "verified",
-      "sha256": "a87fe745cf4716b7d9723c9c95f83880d196a67f4dda11dbbf80bce608f263a1",
+      "sha256": "50a6a286577393df3f65e95dec0d7be6a1767078a084cf7f3bde4f144f15b6e8",
       "requirementIds": [
         "V7-SRC-01",
         "V7-BOSS-01",
@@ -1694,14 +1727,14 @@
         "2025 Stage 1 uses atomic stable steps, exact native phrases, Traditional Chinese teaching notes and explicit source destinations."
       ],
       "verification": [
-        "The generated mapping records all 81 unique IDs and exact source locations; the browser target audit reports zero missing selectors or phrases and balances 11 visits with 11 returns."
+        "The generated mapping still records all 81 unique IDs and exact source locations; Stage 2 enablement changes no Stage 1 ID, phrase, route or completion boundary."
       ]
     },
     {
       "id": "P3-2013-B1-STAGE1-CONTROLLER",
       "path": "paper3/2013-b1/super-curation.js",
       "status": "verified",
-      "sha256": "ac47141f87888c171ee3e8d8131f12559899e37e57192208c0c001108fca1fd3",
+      "sha256": "bb1db140bc2bdb6d6ff9c104566cd1eb4cd3c21bcd2cbba4b91bba849a2330f6",
       "requirementIds": [
         "V7-BOSS-01",
         "V7-NAV-01",
@@ -1710,20 +1743,20 @@
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 navigation contract: Next completes the current stable step, Previous recomputes reached state, bookmarks use stable IDs, spotlight is optional and re-entry restores safely."
+        "Golden Manual navigation and classification contract: stable IDs own restoration, later-stage entry projects the complete prior layer, Back removes future annotations, bookmarks and spotlight persist, and listening-only remains distinct from useless content."
       ],
       "lineByLineCitations": [
-        "2025 controller keeps native text intact, projects a separate annotation layer and routes to source headings without revealing evidence early."
+        "2025 controller keeps native text intact, projects separate instruction and source-classification layers, retains initial/current selections and rebuilds heading marks from the active stable cursor."
       ],
       "verification": [
-        "Chromium and Firefox pass 81 forward steps, 80 reverse transitions with no future-only marks or stamps, all eight source headings and ten task stamps, both A+C shared sources, beginning/middle/final reload, spotlight on/off, help draft persistence, exact source returns and the final 81/81 state."
+        "Chromium and Firefox retain the 81-step Stage 1 contract and pass all 13 Stage 2 steps forward/reverse, schema migration, first/middle/final reload, 81/81 projection, A+C/uncertain/listening-only selections, spotlight, bookmarks and Stage 1↔2 re-entry."
       ]
     },
     {
       "id": "P3-2013-B1-STAGE1-STYLES",
       "path": "paper3/2013-b1/super-curation.css",
       "status": "verified",
-      "sha256": "673f7b4ce89d86a29099725cea5c6968bbe2cb90c8ea32303598e145998f8c86",
+      "sha256": "e03a092b739f4fcb9ab9b89f60f57e81527620564fc27f88e941a4fb217e8177",
       "requirementIds": [
         "V7-BOSS-01",
         "V7-MOTION-01",
@@ -1731,13 +1764,13 @@
         "V7-RESP-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 visual contract: A/B/C task colours, green source hints, red rejection marks, persistent stage rail, left dock and optional spotlight must remain distinguishable without exposing future answers."
+        "Golden Manual visual contract: A/B/C task colours, square stamps, explicit listening-only strikes, persistent stage rail, left dock, accessible category controls and optional spotlight remain distinguishable without exposing future answers."
       ],
       "lineByLineCitations": [
-        "2025 desktop reference uses a wide fixed teaching dock, five-stage progress rail, task stamps, route line and reduced-motion fallback."
+        "2025 Stage 2 desktop reference uses a wide fixed teaching dock, five-stage rail, task selections, source inventory, task stamps, reference-revision disclosure and reduced-motion fallback."
       ],
       "verification": [
-        "Four 1920×1200 screenshots verify first, middle, source-route and final states; the source route shows its square Task B heading stamp, automated final-state assertions prove eight headings and ten stamps including both A+C shared sources, and the browser run records no page errors."
+        "Six 1680×1050 screenshots per browser verify first, shared A+C, middle, note overview, listening-only and completed-final states without overlap or page errors."
       ]
     },
     {
@@ -6511,6 +6544,26 @@
       "lineByLineCitations": ["2025/2017 B2 visual grammar for cyan Task A, amber Task B, pink Task C, green source cues and red exclusion marks."],
       "verification": ["Four 1920×1200 screenshots verify first, middle, source-route and final states; reduced-motion rules, keyboard focus states and narrow-width containment are present."],
       "sha256": "673f7b4ce89d86a29099725cea5c6968bbe2cb90c8ea32303598e145998f8c86"
+    },
+    {
+      "id": "P3-2013-B1-STAGE2-DATA",
+      "path": "paper3/2013-b1/super-curation-stage2-data.js",
+      "status": "verified",
+      "sha256": "c182249721fc3e5f72a10a99030b81e8888ee7c55f83f9e6cff07aff1e518381",
+      "requirementIds": ["V7-SRC-01", "V7-CLASS-01", "V7-BADGE-01", "V7-TEST-01"],
+      "goldenManualCitations": ["Document classification is provisional, multi-task meaning remains explicit, and listening-only means note-taking remains required even when a heading is not used by the writing tasks."],
+      "lineByLineCitations": ["2025/2013 B2 Stage 2 architecture: written sources precede one note-sheet overview and heading-level classifications; paper answers are independently derived from the 2013 B1 Boss Letter and Task 5–7 QAB frames."],
+      "verification": ["The static and browser audits confirm 13 unique IDs, written classifications A/C/C/A/A+C/B/B, podcast classifications A/listening-only/A/C/listening-only, and no recording or sentence-evidence payload."]
+    },
+    {
+      "id": "P3-2013-B1-STAGE2-TEST",
+      "path": "tools/test-2013-b1-super-curation-part2.cjs",
+      "status": "verified",
+      "sha256": "42042ac0c38001663c3c58dd1e534bf91ffc6ed131a4f6c3e7fab90cc96ce09e",
+      "requirementIds": ["V7-TEST-01", "V7-STATE-02", "V7-NAV-01", "V7-A11Y-01"],
+      "goldenManualCitations": ["Release evidence must exercise the complete learner journey, reload boundaries, rewind projection, spotlight parity and exact production scripts before publication."],
+      "lineByLineCitations": ["Reference acceptance pattern: verify first, representative middle, shared source, note overview, listening-only and final completion states at a wide desktop viewport."],
+      "verification": ["The unmodified production assets pass the same 13-step regression in Chromium and Firefox and produce six browser screenshots per engine."]
     }
   ]
 }
