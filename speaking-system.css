@@ -5629,20 +5629,42 @@ button:disabled {
 .impromptu-idea-steps li { display: grid; grid-template-columns: 34px minmax(0, 1fr); align-items: start; gap: 10px; }
 .impromptu-idea-steps li > span { display: grid; width: 31px; height: 31px; place-items: center; border-radius: 50%; color: #fff; background: var(--impromptu-teal); font-size: 10px; font-weight: 900; }
 .impromptu-idea-steps p { margin: 3px 0 0; color: #3e5667; line-height: 1.65; }
-.impromptu-script-card { grid-column: 1 / -1; }
+.impromptu-script-card { min-width: 0; grid-column: 1 / -1; }
 .impromptu-script-blank { min-height: 118px; border: 1px dashed rgba(90, 111, 123, .24); border-radius: 14px; background: rgba(255, 255, 255, .58); }
+.impromptu-reader-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 0 0 14px; border: 1px solid rgba(15, 119, 117, .14); border-radius: 18px; padding: 12px; background: rgba(240, 248, 247, .86); }
+.impromptu-control-group { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.impromptu-control-group > span,
+.impromptu-text-size > span { color: #526c79; font-size: 10px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; }
+.impromptu-reader-controls .rate-selector { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; }
+.impromptu-reader-controls .highlight-toggle:disabled { opacity: .45; cursor: not-allowed; }
+.impromptu-text-size { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.impromptu-text-size select { min-height: 42px; border: 1px solid rgba(23, 105, 170, .18); border-radius: 999px; padding: 0 34px 0 13px; color: var(--impromptu-navy); background: #fff; font-weight: 900; }
 .impromptu-script-audio { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin: 0 0 20px; border: 1px solid rgba(15, 119, 117, .16); border-radius: 16px; padding: 14px 16px; background: linear-gradient(135deg, #eaf7f4, #fff8ed); }
 .impromptu-script-audio > div { display: grid; gap: 3px; }
 .impromptu-script-audio strong { color: var(--impromptu-navy); font-size: 14px; }
 .impromptu-script-audio span { color: #6f7e89; font-size: 11px; font-weight: 700; letter-spacing: .03em; }
 .impromptu-script-audio audio { width: min(100%, 420px); height: 42px; }
-.impromptu-script-copy { max-width: 88ch; color: #334d5f; font-size: 16px; line-height: 1.82; }
+.impromptu-script-copy { min-width: 0; max-width: 88ch; color: #334d5f; font-size: calc(16px * var(--impromptu-text-scale, 1)); line-height: 1.82; overflow-wrap: anywhere; transition: font-size .16s ease; }
 .impromptu-script-copy p { margin: 0; }
 .impromptu-script-copy p + p { margin-top: 1.05em; }
+.impromptu-timed-word { border-radius: .28em; cursor: pointer; transition: color .12s ease, background .12s ease, box-shadow .12s ease; }
+.impromptu-timed-word:hover,
+.impromptu-timed-word:focus-visible { color: var(--impromptu-navy); background: rgba(213, 237, 248, .8); outline: none; }
+.impromptu-timed-word.is-spoken { color: #073e2e; background: #87efaa; box-shadow: 0 0 0 2px rgba(84, 201, 124, .19); }
 .impromptu-empty { display: grid; justify-items: center; gap: 8px; border: 1px dashed rgba(25, 72, 96, .2); border-radius: 20px; padding: 52px 20px; color: #71808d; background: rgba(255, 255, 255, .6); }
 .impromptu-empty strong { color: var(--impromptu-navy); font-size: 20px; }
 
 .impromptu-practice-stage { display: grid; gap: 22px; }
+.impromptu-practice-picker { display: grid; gap: 12px; margin-bottom: 22px; border: 1px solid rgba(25, 72, 96, .12); border-radius: 24px; padding: 18px; background: rgba(255, 255, 255, .78); box-shadow: 0 14px 30px rgba(25, 62, 78, .08); }
+.impromptu-practice-picker > p { margin: 0; color: var(--impromptu-teal); }
+.impromptu-practice-picker > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.impromptu-practice-picker button { display: grid; gap: 4px; min-height: 76px; border: 1px solid rgba(15, 119, 117, .2); border-radius: 17px; padding: 12px 15px; color: var(--impromptu-navy); background: #fff; cursor: pointer; text-align: left; }
+.impromptu-practice-picker button:hover,
+.impromptu-practice-picker button:focus-visible { border-color: var(--impromptu-teal); box-shadow: 0 8px 20px rgba(15, 119, 117, .12); }
+.impromptu-practice-picker button.active { color: #fff; border-color: transparent; background: linear-gradient(135deg, #0f7775, #175b6e); }
+.impromptu-practice-picker button span { font-size: 11px; opacity: .75; }
+.impromptu-practice-waiting { display: grid; justify-items: center; gap: 7px; border: 1px dashed rgba(25, 72, 96, .2); border-radius: 24px; padding: 54px 20px; color: #71808d; background: rgba(255, 255, 255, .58); text-align: center; }
+.impromptu-practice-waiting strong { color: var(--impromptu-navy); font-size: 20px; }
 .impromptu-random-card { position: relative; overflow: hidden; min-height: 360px; display: flex; flex-direction: column; justify-content: center; align-items: center; border-radius: 34px; padding: clamp(34px, 6vw, 72px); color: #fff; text-align: center; background: radial-gradient(circle at 82% 12%, rgba(100, 180, 194, .26), transparent 30%), linear-gradient(135deg, #102f5d, #283c82 58%, #5a317f); box-shadow: 0 28px 62px rgba(26, 47, 94, .23); }
 .impromptu-random-card::before { content: ""; position: absolute; inset: 14px; border: 1px solid rgba(255, 255, 255, .17); border-radius: 25px; pointer-events: none; }
 .impromptu-random-card > span { position: relative; z-index: 1; font-size: 11px; font-weight: 900; letter-spacing: .13em; opacity: .75; }
@@ -5676,6 +5698,11 @@ button:disabled {
   .impromptu-script-card { grid-column: auto; }
   .impromptu-script-audio { align-items: stretch; flex-direction: column; }
   .impromptu-script-audio audio { width: 100%; }
+  .impromptu-reader-controls { align-items: stretch; flex-direction: column; }
+  .impromptu-control-group { align-items: stretch; flex-direction: column; }
+  .impromptu-reader-controls .rate-selector { width: 100%; }
+  .impromptu-text-size { justify-content: space-between; margin-left: 0; }
+  .impromptu-practice-picker > div { grid-template-columns: 1fr; }
   .impromptu-random-card { min-height: 320px; border-radius: 26px; padding: 44px 20px; }
   .impromptu-practice-actions { align-items: stretch; flex-direction: column; width: 100%; }
   .impromptu-practice-actions > button { width: 100%; }
