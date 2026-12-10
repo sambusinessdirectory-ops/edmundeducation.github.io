@@ -1,21 +1,21 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2019-b2-stage4-route-production-20261210-v1`
+Compliance revision: `paper3-2017-b1-stage1-source-stamps-20261210-v1`
 
 ## 2017 B1 Super Curation — Stage 1 production release
 
 The permanent `/paper3/2017-b1/` route now contains a 63-step, paper-derived Stage 1 Super Curation journey while preserving all 13 reconstructed source pages, translations, filters, read-state controls and answer fields. The five-stage rail is visible for orientation, but Stages 2–5 remain disabled and contain no future-stage evidence or answers.
 
-The implementation traces every step to the reconstructed 2017 B1 paper in `docs/paper3/2017_B1_PART1_SOURCE_MAPPING.md`. Ten routes stop at source headings or the blank Business Matters note sheet without revealing later-stage source content. Stable-ID persistence, reverse-safe cumulative projection, truthful counts, spotlight parity, bookmarks, help drafts and beginning/middle/final reload recovery were exercised by the production browser test.
+The implementation traces every step to the reconstructed 2017 B1 paper in `docs/paper3/2017_B1_PART1_SOURCE_MAPPING.md`. Ten routes stop at source headings or the blank Business Matters note sheet without revealing later-stage source content. The seven distinct Boss Letter source headings receive persistent square A/B/C stamps when their route is reached; shared sources accumulate A+C or B+C. Stable-ID persistence, reverse-safe cumulative projection, truthful counts, spotlight parity, bookmarks, help drafts and beginning/middle/final reload recovery were exercised by the production browser test.
 
 | Evidence ID | Verified scope |
 |---|---|
 | `P3-2017-B1-STAGE1-INDEX` | Native 13-page reader plus cache-busted Stage 1 bootstrap and launch control |
 | `P3-2017-B1-STAGE1-DATA` | 63 unique stable steps, exact authored phrases, ten bounded routes and Stage 1-only enablement |
-| `P3-2017-B1-STAGE1-CONTROLLER` | Progressive reveal, reverse projection, stable persistence, routes, spotlight, help and bookmarks |
-| `P3-2017-B1-STAGE1-STYLES` | Wide-desktop shell, A/B/C/source/non-content grammar, route pen, focus and reduced-motion states |
+| `P3-2017-B1-STAGE1-CONTROLLER` | Progressive reveal, reverse projection, persistent shared source stamps, stable persistence, routes, spotlight, help and bookmarks |
+| `P3-2017-B1-STAGE1-STYLES` | Wide-desktop shell, square A/B/C source stamps, task/source/non-content grammar, route pen, focus and reduced-motion states |
 
-Verification passed: 63 forward steps, 62 reverse transitions, zero unresolved targets, beginning/middle/final reload checks, spotlight off/on, Task C route stamping, bookmark/help persistence, native-reader regression checks, four 1920×1200 screenshots and zero browser errors.
+Verification passed in Chromium and Firefox: 63 forward steps, 62 reverse transitions, zero unresolved targets, beginning/middle/final reload checks, spotlight off/on, all seven stamped source headings, A+C/B+C shared-source accumulation, future-stamp rewind, stamp reset, bookmark/help persistence, native-reader regression checks, four 1920×1200 screenshots and zero browser errors.
 
 ## 2015 B1 Super Curation — Stage 1 production release
 
