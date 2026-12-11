@@ -8,6 +8,8 @@ const styles = await readFile(new URL("../schedule-character-level.css", import.
 assert.match(html, /data-character-level hidden/, "Character panel must be hidden before authentication");
 assert.match(html, /data-character-level-mode="classic"/, "Classic Eddy mode is missing");
 assert.match(html, /data-character-level-mode="adventure"/, "Adventure Eddy mode is missing");
+assert.deepEqual([...html.matchAll(/<button[^>]+data-character-level-mode="([^"]+)"/g)].map((m) => m[1]), ["classic", "adventure", "3d"]);
+assert.doesNotMatch(html, /(?:src|href)="[^"]*(?:eddy-classic-3d|schedule-character-3d|vendor\/three)/, "3D resources must load on selection only");
 assert.match(html, /data-character-level-rig/, "Smooth classic Eddy rig is missing");
 assert.match(html, /character-level-rig-rear-mane/, "Independent rear-mane layer is missing");
 assert.match(html, /data-character-level-mode-state="classic"/, "Classic rig must be the initial mode");
@@ -30,5 +32,12 @@ await access(new URL("../schedule-character-level/eddy-level-classic-v1.gif", im
 await access(new URL("../schedule-character-level/eddy-level-adventure-v1.gif", import.meta.url));
 await access(new URL("../schedule-character-level/eddy-level-classic-camera-v2-master.png", import.meta.url));
 await access(new URL("../schedule-character-level/eddy-level-classic-camera-v2-blink.png", import.meta.url));
+await access(new URL("../schedule-character-level/eddy-classic-3d-v1.webp", import.meta.url));
+const glb = await readFile(new URL("../schedule-character-level/eddy-classic-3d-v1.glb", import.meta.url));
+assert.equal(glb.toString("ascii", 0, 4), "glTF");
+assert.equal(glb.readUInt32LE(4), 2);
+assert.equal(glb.readUInt32LE(8), glb.length);
+const model = JSON.parse(glb.toString("utf8", 20, 20 + glb.readUInt32LE(12)));
+assert(model.skins?.length && model.animations?.some((clip) => clip.name === "Idle"), "3D mode needs the rigged Eddy idle");
 
 console.log("Schedule character-level test-account gate checks passed.");

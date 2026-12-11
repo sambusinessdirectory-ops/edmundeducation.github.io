@@ -95,8 +95,10 @@ const CHARACTER_LEVEL_TEST_STUDENT_IDS = new Set(["9aa7f9cd-38b9-4c83-8014-b7a36
 const CHARACTER_LEVEL_MODE_STORAGE_PREFIX = "edmund-schedule-character-level-mode-v1";
 const CHARACTER_LEVEL_ASSETS = Object.freeze({
   classic: "schedule-character-level/eddy-level-classic-camera-v2-master.png",
-  adventure: "schedule-character-level/eddy-level-adventure-v1.gif"
+  adventure: "schedule-character-level/eddy-level-adventure-v1.gif",
+  "3d": "schedule-character-level/eddy-classic-3d-v1.glb"
 });
+let character3dController = null;
 const MOTIVATION_PENDING_STORAGE_KEY = "edmund-schedule-motivation-pending-v1";
 const MOTIVATION_HIDDEN_STORAGE_PREFIX = "edmund-schedule-motivation-hidden-v1";
 const WELLBEING_PENDING_STORAGE_KEY = "edmund-schedule-wellbeing-pending-v1";
@@ -2917,12 +2919,43 @@ function readCharacterLevelMode() {
   }
 }
 
+function canShowCharacterLevel() {
+  return state.currentUser?.role === "student"
+    && CHARACTER_LEVEL_TEST_STUDENT_IDS.has(String(state.currentUser.id));
+}
+
+function stopCharacter3d() {
+  character3dController?.abort();
+  character3dController = null;
+}
+
+async function showCharacter3d(host) {
+  if (!host || character3dController || !canShowCharacterLevel()) return;
+  const controller = new AbortController();
+  character3dController = controller;
+  const poster = host.querySelector("[data-character-level-3d-poster]");
+  if (!poster.hasAttribute("src")) poster.src = "schedule-character-level/eddy-classic-3d-v1.webp";
+  try {
+    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261211-1");
+    if (!controller.signal.aborted && canShowCharacterLevel()) {
+      await playEddyIdle(host, CHARACTER_LEVEL_ASSETS["3d"], controller.signal);
+    }
+  } catch (error) {
+    if (!controller.signal.aborted) console.warn("Eddy 3D is showing its still portrait.", error);
+  }
+}
+
 function setCharacterLevelMode(mode, { persist = true } = {}) {
+  if (!canShowCharacterLevel()) return;
   const normalized = Object.hasOwn(CHARACTER_LEVEL_ASSETS, mode) ? mode : "classic";
   const art = document.querySelector("[data-character-level-art]");
   const image = document.querySelector("[data-character-level-eddy]");
   if (art) art.dataset.characterLevelModeState = normalized;
-  if (image && normalized === "adventure") image.src = CHARACTER_LEVEL_ASSETS.adventure;
+  if (image && normalized === "adventure" && image.getAttribute("src") !== CHARACTER_LEVEL_ASSETS.adventure) {
+    image.src = CHARACTER_LEVEL_ASSETS.adventure;
+  }
+  if (normalized === "3d") void showCharacter3d(art?.querySelector("[data-character-level-3d]"));
+  else stopCharacter3d();
   document.querySelectorAll("[data-character-level-mode]").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.characterLevelMode === normalized));
   });
@@ -2937,10 +2970,12 @@ function setCharacterLevelMode(mode, { persist = true } = {}) {
 function renderCharacterLevelView() {
   const panel = document.querySelector("[data-character-level]");
   if (!panel) return;
-  const isTestStudent = state.currentUser?.role === "student"
-    && CHARACTER_LEVEL_TEST_STUDENT_IDS.has(String(state.currentUser.id));
+  const isTestStudent = canShowCharacterLevel();
   panel.hidden = !isTestStudent;
-  if (!isTestStudent) return;
+  if (!isTestStudent) {
+    stopCharacter3d();
+    return;
+  }
 
   const metrics = state.weekPayload?.metrics || emptyWeekPayload().metrics;
   const weekCompleted = Math.max(0, Number(metrics.weekCompleted) || 0);
@@ -4215,6 +4250,7 @@ async function logout() {
   clearStoredScheduleClipboard();
   if (user?.role === "student") window.EdmundSystemNav?.forgetStudentSession();
   state.currentUser = null;
+  renderCharacterLevelView();
   state.selectedStudent = null;
   state.adminStudents = [];
   state.adminParents = [];
@@ -9027,7 +9063,7 @@ document.addEventListener("paste", handleSchedulePaste);
 
 document.querySelector("[data-character-level]")?.addEventListener("click", (event) => {
   const button = event.target.closest("[data-character-level-mode]");
-  if (!button || !CHARACTER_LEVEL_TEST_STUDENT_IDS.has(String(state.currentUser?.id))) return;
+  if (!button) return;
   setCharacterLevelMode(button.dataset.characterLevelMode);
 });
 
