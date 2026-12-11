@@ -4,11 +4,9 @@ import {
 } from "./vendor/three/three.module.js";
 import { GLTFLoader } from "./vendor/three/loaders/GLTFLoader.js";
 
-// The approved portrait camera in glTF's Y-up coordinates. The scene owns no input controls.
-const portraitTarget = new Vector3(.0951, .6058, .0059);
+// Both portraits share a fixed three-quarter viewing angle.
 const yaw = 33.4 * Math.PI / 180;
 const elevation = 5.5 * Math.PI / 180;
-const viewHeight = 1.48;
 
 function disposeModel(root) {
   const materials = new Set();
@@ -36,7 +34,7 @@ function disposeModel(root) {
   for (const skeleton of skeletons) skeleton.dispose();
 }
 
-export async function playEddyIdle(host, url, signal) {
+export async function playEddyIdle(host, { model: url, cameraTarget, viewHeight }, signal) {
   signal.throwIfAborted();
   const response = await fetch(url, { signal });
   if (!response.ok) throw new Error(`Eddy model returned HTTP ${response.status}`);
@@ -83,6 +81,7 @@ export async function playEddyIdle(host, url, signal) {
     host.append(renderer.domElement);
 
     const scene = new Scene();
+    const portraitTarget = new Vector3(...cameraTarget);
     const camera = new OrthographicCamera(-1, 1, viewHeight / 2, -viewHeight / 2, .01, 12);
     camera.position.set(Math.sin(yaw) * Math.cos(elevation), Math.sin(elevation), Math.cos(yaw) * Math.cos(elevation))
       .multiplyScalar(4).add(portraitTarget);
