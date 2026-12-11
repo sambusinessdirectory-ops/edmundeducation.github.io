@@ -34,8 +34,8 @@ await access(new URL("../schedule-character-level/eddy-level-classic-v1.gif", im
 await access(new URL("../schedule-character-level/eddy-level-classic-camera-v2-master.png", import.meta.url));
 await access(new URL("../schedule-character-level/eddy-level-classic-camera-v2-blink.png", import.meta.url));
 for (const [mode, stem] of [["3d", "eddy-classic-3d-v1"], ["adventure", "eddy-upright-3d-v1"]]) {
-  assert(script.includes(`model: "schedule-character-level/${stem}.glb"`));
-  assert(script.includes(`poster: "schedule-character-level/${stem}.webp"`));
+  assert(script.includes(`model: "schedule-character-level/${stem}.glb?v=20261212-posture1"`));
+  assert(script.includes(`poster: "schedule-character-level/${stem}.webp?v=20261212-posture1"`));
   assert(styles.includes(`[data-character-level-mode-state="${mode}"] .character-level-3d`));
   await access(new URL(`../schedule-character-level/${stem}.webp`, import.meta.url));
   const glb = await readFile(new URL(`../schedule-character-level/${stem}.glb`, import.meta.url));
@@ -45,6 +45,12 @@ for (const [mode, stem] of [["3d", "eddy-classic-3d-v1"], ["adventure", "eddy-up
   const model = JSON.parse(glb.toString("utf8", 20, 20 + glb.readUInt32LE(12)));
   const idle = model.animations?.find((clip) => clip.name === "Idle");
   assert(model.skins?.length && idle, `${mode} needs a rigged Idle clip`);
+  if (mode === "3d") {
+    for (const name of ["HappyJump", "ForehoofWave"]) {
+      assert(model.animations.some((animation) => animation.name === name), name + " is missing");
+      assert(html.includes('data-character-action="' + name + '"'), name + " has no playback control");
+    }
+  }
   if (mode === "adventure") {
     assert(idle.channels.some(({ target }) => model.nodes[target.node].name === "Hand.R"), "The upright fist must animate");
     assert(idle.channels.some(({ target }) => target.path === "weights"), "The upright blink must animate");
