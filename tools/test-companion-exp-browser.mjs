@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
-const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || '/Users/sammak/Documents/Codex/2026-11-16/you-are-implementing-a-2012-dse/work/edmundeducation-site/node_modules/playwright');
+const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
 const base = process.env.EXP_TEST_URL || 'http://localhost:8876';
 const id = '11111111-1111-4111-8111-111111111111';
 const token = '22222222-2222-4222-8222-222222222222';
