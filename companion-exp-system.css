@@ -1,0 +1,24 @@
+:root { color-scheme: light; --gold: #ffca62; --ink: #192c42; }
+* { box-sizing: border-box; } [hidden] { display: none !important; }
+body { margin: 0; color: var(--ink); background: #e9e5dc; font-family: Georgia, 'Songti TC', serif; }
+button,input,select { font: inherit; } button,a { touch-action: manipulation; }
+button { cursor: pointer; min-height: 44px; border: 1px solid #c29e54; border-radius: 13px; padding: 10px 17px; background: linear-gradient(140deg,#ffe6a4,#edba50); color: #3c291b; font-weight: 700; }
+button:disabled { cursor: wait; opacity: .5; }
+a { color: #1b6674; } :focus-visible { outline: 3px solid #00859d; outline-offset: 4px; }
+.edmund-system-header { background: #fffaf0; } .edmund-system-header__actions { display: flex; gap: 14px; align-items: center; }
+.exp-main { width: min(1180px,94%); margin: 32px auto 80px; }
+.exp-hero { min-height: 300px; border: 1px solid #bba16d; border-radius: 30px; padding: 50px clamp(25px,5vw,65px); background: #122235 url('schedule-character-level/eddy-companion-hall.png') center/cover; color: #fff7df; box-shadow: 0 20px 60px #18304324; }
+.exp-hero>p:first-child { font: 700 11px/1.4 system-ui,sans-serif; letter-spacing: .18em; color: var(--gold); }
+h1 { margin: 10px 0; font-size: clamp(30px,5vw,53px); line-height: 1.08; } h1 span { color: var(--gold); } h2 { margin-top: 0; }
+.exp-card { min-width: 0; padding: clamp(24px,3vw,36px); margin-bottom: 22px; border: 1px solid #c5ba9d; border-radius: 26px; background: #fffaf2; box-shadow: 0 16px 34px #20374b12; }
+.exp-login { max-width: 520px; margin: 24px auto; } label { display: grid; gap: 8px; font-size: 14px; font-weight: 700; margin-bottom: 16px; }
+input,select { min-width: 0; width: 100%; padding: 12px; border: 1px solid #bdc8cf; border-radius: 11px; background: white; color: var(--ink); }
+#exp-status { min-height: 24px; overflow-wrap: anywhere; color: #8f3d2b; }
+.exp-page-tools { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 12px 0; }
+.exp-profile { background: linear-gradient(135deg,#162438,#214b54); color: #fff8e3; }.exp-profile a { color: var(--gold); }
+.exp-level-line { display: flex; align-items: center; flex-wrap: wrap; gap: 20px; margin-bottom: 25px; }.exp-level-line>strong { font-size: 42px; color: var(--gold); }
+.exp-progress-copy { display: flex; justify-content: space-between; gap: 14px; } progress { width: 100%; height: 20px; margin: 12px 0 24px; accent-color: #efbf59; }
+.exp-summary { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }.exp-summary>div { background: #ffffff12; padding: 16px; border: 1px solid #ffffff24; border-radius: 16px; }.exp-summary span,.exp-summary strong { display: block; }.exp-summary strong { margin-top: 8px; font-size: 25px; color: var(--gold); }
+.exp-admin-grid { display: grid; grid-template-columns: minmax(260px,.7fr) minmax(0,1.3fr); gap: 22px; } #exp-students { display: grid; gap: 8px; margin-top: 20px; max-height: 60dvh; overflow: auto; } #exp-students button { text-align: left; background: #edf4f3; color: #21434c; border-color: #c4d5d2; }.exp-pagination { display:flex; justify-content:space-between; gap: 12px; margin-top: 18px; }
+.exp-fields { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; } #exp-change-preview { color: #835316; font-weight: 700; }
+@media(max-width:760px) { .exp-admin-grid { grid-template-columns: 1fr; }.exp-fields { grid-template-columns: 1fr; }.exp-summary { gap: 7px; }.exp-summary>div { padding: 12px 8px; }.exp-summary span { font-size: 12px; }.exp-hero { padding-top: 35px; min-height: 260px; } }
