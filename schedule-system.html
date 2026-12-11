@@ -26,6 +26,7 @@
   <link rel="stylesheet" href="eddy-schedule-two-day-dialogue.css?v=20261026-1">
   <link rel="stylesheet" href="eddy-schedule-return-dialogue.css?v=20261026-1">
   <link rel="stylesheet" href="schedule-character-level.css?v=20261211-companion-polish3">
+  <link rel="stylesheet" href="companion-exp-shared.css?v=20261212-1">
   <script defer src="/pwa-register.js"></script>
   <style>
     @font-face {
@@ -2624,16 +2625,16 @@
           <div class="character-level-heading">
             <div>
               <h2 id="character-level-title"><span data-character-level-name>Test</span> 的冒險檔案</h2>
-              <p data-character-level-rank>初心學徒</p>
+              <button type="button" class="character-level-rank-picker" data-character-level-rank aria-haspopup="dialog" title="選擇已獲得的稱號">新手小馬</button>
             </div>
-            <span class="character-level-badge">LV. <strong data-character-level-number>1</strong></span>
+            <a class="character-level-badge" href="companion-exp-system.html" aria-label="開啟 Edmund Companian EXP system">LV. <strong data-character-level-number>1</strong></a>
           </div>
 
           <div class="character-level-progress-copy">
             <strong>本級經驗</strong>
-            <span><b data-character-level-xp-current>0</b> / <b data-character-level-xp-next>100</b> XP</span>
+            <span><b data-character-level-xp-current>0</b> / <b data-character-level-xp-next>1000</b> XP</span>
           </div>
-          <div class="character-level-progress" data-character-level-progress role="progressbar" aria-label="角色等級經驗" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="character-level-progress" data-character-level-progress role="progressbar" aria-label="角色等級經驗" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="0">
             <span data-character-level-progress-fill></span>
           </div>
 
@@ -2648,7 +2649,7 @@
 
           <div class="character-level-reward">
             <span aria-hidden="true">✦</span>
-            <div><small>下一級獎勵預覽</small><strong data-character-level-reward>星光圍巾</strong></div>
+            <div><small>下一個稱號</small><strong data-character-level-reward>LV. 3 · 初試蹄聲</strong></div>
           </div>
         </div>
       </section>
@@ -3037,7 +3038,7 @@
   <script defer src="eddy-schedule-incomplete-dialogue.js?v=20261127-sounds4"></script>
   <script defer src="eddy-schedule-self-rating-dialogue.js?v=20261101-motivation1"></script>
   <script defer src="eddy-schedule-return-dialogue.js?v=20261111-media1"></script>
-  <script type="module" src="schedule-system.js?v=20261211-companion-polish3"></script>
+  <script type="module" src="schedule-system.js?v=20261212-exp1"></script>
   <script src="student-activity-log.js?v=20260910-1"></script>
   <script defer src="schedule-toolbar.js?v=20261028-1"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>

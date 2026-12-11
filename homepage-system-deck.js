@@ -13,7 +13,7 @@
   if (!sources.length) return;
   const allCards = sources.map((source, index) => {
     const card = source.cloneNode(true);
-    card.dataset.cardNumber = String(index + 1).padStart(2, "0");
+    card.dataset.cardNumber = source.dataset.homepageCard || String(index + 1).padStart(2, "0");
     card.id = `system-card-deck-option-${index}`;
     card.setAttribute("role", "option");
     card.tabIndex = -1;

@@ -1,0 +1,12 @@
+.companion-title-dialog { width: min(780px, 92vw); max-height: 85dvh; overflow: auto; box-sizing: border-box; border: 1px solid #bd913d; border-radius: 24px; padding: 26px; color: #fff5d3; background: linear-gradient(135deg,#201831,#123340); box-shadow: 0 22px 100px #0008; }
+.companion-title-dialog::backdrop { background: #071326a8; }
+.companion-title-dialog h2 { margin: 0 0 12px; }
+.companion-title-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
+.companion-title-dialog button { min-height: 44px; padding: 10px 13px; border: 1px solid #a88a4c; border-radius: 12px; background: #fff6df; color: #422c1b; font: inherit; cursor: pointer; }
+.companion-title-list button[aria-pressed=true] { background: #ffca62; box-shadow: inset 0 0 0 2px #7a4d12; }
+.companion-title-list button:disabled { opacity: .4; cursor: not-allowed; }
+.character-level-rank-picker { margin: 8px 0 0; padding: 0 0 4px; border: 0; border-bottom: 1px dashed #efcf7780; background: none; color: #efcf77; font-family: inherit; font-weight: 900; font-size: 18px; line-height: 1.4; cursor: pointer; text-align: start; }
+.character-level-rank-picker:disabled { cursor: default; }
+.character-level-badge { text-decoration: none; }
+.character-level-rank-picker:focus-visible { outline: 2px solid #ffca62; outline-offset: 4px; }
+@media(max-width:520px) { .companion-title-list { grid-template-columns: 1fr; } }
