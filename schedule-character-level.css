@@ -190,7 +190,6 @@
   display: block;
 }
 
-.character-level-3d > img,
 .character-level-3d > canvas {
   position: absolute;
   inset: 0;
@@ -200,8 +199,7 @@
   object-fit: contain;
 }
 
-.character-level-3d:not([data-ready]) > canvas,
-.character-level-3d[data-ready] > img {
+.character-level-3d:not([data-ready]) > canvas {
   visibility: hidden;
 }
 
@@ -324,6 +322,8 @@
 }
 
 .character-level-badge strong { font-size: 22px; }
+.character-level-panel .character-level-badge { margin-inline-end: clamp(24px, 6vw, 110px); align-self: center; }
+.character-level-panel .character-level-stats strong { color: #ffca62; text-shadow: 0 0 14px rgba(255, 174, 58, .2); }
 
 .character-level-progress-copy {
   display: flex;
