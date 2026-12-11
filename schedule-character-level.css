@@ -26,10 +26,9 @@
 .companion-lamp { position: absolute; left: 83%; top: 4%; width: 18%; height: 65%; background: radial-gradient(ellipse at 50% 20%, rgba(255,185,73,.4), rgba(255,177,60,.12) 32%, transparent 70%); mix-blend-mode: screen; animation: companion-lantern-glow 4.8s ease-in-out infinite alternate; }
 @keyframes companion-banner-breeze { from { transform: skewX(-.6deg) rotate(-.3deg); } to { transform: skewX(.6deg) rotate(.3deg); } }
 @keyframes companion-lantern-glow { from { opacity: .3; } to { opacity: .85; } }
-.character-level-panel .character-level-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.character-level-panel .character-level-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .character-level-panel .character-level-stats > div { background: rgba(12, 24, 43, .65); border-color: rgba(237,205,125,.28); padding: 12px 15px; }
 .character-level-panel .character-level-stats span { color: #e5dbc8; }
-.character-level-panel .companion-study-days { margin-top: 10px; }
 .calendar-toolbar > .weekly-reflection-panels { grid-column: 1 / -1; width: 100%; margin: 0; padding-top: 20px; border-top: 1px solid rgba(113,86,65,.2); }
 .calendar-toolbar .daily-quote-panel, .calendar-toolbar .weekly-encouragement-panel, .calendar-toolbar .reminder-email-panel { min-width: 0; }
 .calendar-toolbar .daily-quote-text { font-size: clamp(18px, 1.9vw, 26px); }

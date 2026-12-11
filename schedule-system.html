@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="eddy-schedule-homework-completion-dialogue.css?v=20261025-five1">
   <link rel="stylesheet" href="eddy-schedule-two-day-dialogue.css?v=20261026-1">
   <link rel="stylesheet" href="eddy-schedule-return-dialogue.css?v=20261026-1">
-  <link rel="stylesheet" href="schedule-character-level.css?v=20261211-hall-layout2">
+  <link rel="stylesheet" href="schedule-character-level.css?v=20261211-hall-grid3">
   <script defer src="/pwa-register.js"></script>
   <style>
     @font-face {
@@ -2647,13 +2647,11 @@
             <span data-character-level-progress-fill></span>
           </div>
 
-          <div class="character-level-stats" aria-label="學習進度摘要">
+          <div class="character-level-stats" aria-label="學習進度摘要" data-learning-day-counters hidden>
             <div><span>本週已設定目標</span><strong data-metric-week-goals>—</strong></div>
             <div><span>累計目標總數</span><strong data-metric-total-goals>—</strong></div>
             <div><span>本週已完成目標</span><strong data-metric-week-completed data-character-level-week>0</strong></div>
             <div><span>累計已完成目標</span><strong data-metric-total-completed data-character-level-total>0</strong></div>
-          </div>
-          <div class="character-level-stats companion-study-days" data-learning-day-counters hidden>
             <div><span>連續學習日數</span><strong><b data-day-streak data-character-level-streak>0</b> 日</strong></div>
             <div><span>總學習日數</span><strong><b data-learning-days data-character-level-days>0</b> 日</strong></div>
           </div>
