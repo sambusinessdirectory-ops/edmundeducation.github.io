@@ -94,10 +94,21 @@ const SESSION_KEY = "edmund-schedule-session-v1";
 const CHARACTER_LEVEL_TEST_STUDENT_IDS = new Set(["9aa7f9cd-38b9-4c83-8014-b7a36b8d1342"]);
 const CHARACTER_LEVEL_MODE_STORAGE_PREFIX = "edmund-schedule-character-level-mode-v1";
 const CHARACTER_LEVEL_ASSETS = Object.freeze({
-  adventure: "schedule-character-level/eddy-level-adventure-v1.gif",
-  "3d": "schedule-character-level/eddy-classic-3d-v1.glb"
+  adventure: {
+    model: "schedule-character-level/eddy-upright-3d-v1.glb",
+    poster: "schedule-character-level/eddy-upright-3d-v1.webp",
+    cameraTarget: [.049, .671, -.110],
+    viewHeight: 1.54
+  },
+  "3d": {
+    model: "schedule-character-level/eddy-classic-3d-v1.glb",
+    poster: "schedule-character-level/eddy-classic-3d-v1.webp",
+    cameraTarget: [.0951, .6058, .0059],
+    viewHeight: 1.48
+  }
 });
 let character3dController = null;
+let character3dMode = null;
 const MOTIVATION_PENDING_STORAGE_KEY = "edmund-schedule-motivation-pending-v1";
 const MOTIVATION_HIDDEN_STORAGE_PREFIX = "edmund-schedule-motivation-hidden-v1";
 const WELLBEING_PENDING_STORAGE_KEY = "edmund-schedule-wellbeing-pending-v1";
@@ -2925,18 +2936,22 @@ function canShowCharacterLevel() {
 function stopCharacter3d() {
   character3dController?.abort();
   character3dController = null;
+  character3dMode = null;
 }
 
-async function showCharacter3d(host) {
-  if (!host || character3dController || !canShowCharacterLevel()) return;
+async function showCharacter3d(host, mode) {
+  if (!host || !canShowCharacterLevel() || character3dMode === mode) return;
+  stopCharacter3d();
+  const asset = CHARACTER_LEVEL_ASSETS[mode];
   const controller = new AbortController();
   character3dController = controller;
+  character3dMode = mode;
   const poster = host.querySelector("[data-character-level-3d-poster]");
-  if (!poster.hasAttribute("src")) poster.src = "schedule-character-level/eddy-classic-3d-v1.webp";
+  poster.src = asset.poster;
   try {
-    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261211-1");
+    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261211-upright1");
     if (!controller.signal.aborted && canShowCharacterLevel()) {
-      await playEddyIdle(host, CHARACTER_LEVEL_ASSETS["3d"], controller.signal);
+      await playEddyIdle(host, asset, controller.signal);
     }
   } catch (error) {
     if (!controller.signal.aborted) console.warn("Eddy 3D is showing its still portrait.", error);
@@ -2947,13 +2962,8 @@ function setCharacterLevelMode(mode, { persist = true } = {}) {
   if (!canShowCharacterLevel()) return;
   const normalized = Object.hasOwn(CHARACTER_LEVEL_ASSETS, mode) ? mode : "3d";
   const art = document.querySelector("[data-character-level-art]");
-  const image = document.querySelector("[data-character-level-eddy]");
   if (art) art.dataset.characterLevelModeState = normalized;
-  if (image && normalized === "adventure" && image.getAttribute("src") !== CHARACTER_LEVEL_ASSETS.adventure) {
-    image.src = CHARACTER_LEVEL_ASSETS.adventure;
-  }
-  if (normalized === "3d") void showCharacter3d(art?.querySelector("[data-character-level-3d]"));
-  else stopCharacter3d();
+  void showCharacter3d(art?.querySelector("[data-character-level-3d]"), normalized);
   document.querySelectorAll("[data-character-level-mode]").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.characterLevelMode === normalized));
   });
