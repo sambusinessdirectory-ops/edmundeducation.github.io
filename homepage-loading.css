@@ -206,34 +206,3 @@ html[data-homepage-loading-variant="elsie"] .homepage-loader.has-animation::befo
 html[data-homepage-loading-variant="elsie"] .homepage-loader__art {
   z-index: 1;
 }
-
-.homepage-loader__play,
-.homepage-loader__skip {
-  position: absolute;
-  z-index: 2;
-  left: 50%;
-  transform: translateX(-50%);
-  border: 1px solid rgba(255,255,255,.65);
-  border-radius: 999px;
-  padding: 12px 22px;
-  font: 700 16px/1.4 system-ui, sans-serif;
-  white-space: nowrap;
-  cursor: pointer;
-}
-.homepage-loader__play {
-  top: min(calc(50% + var(--homepage-loader-art-size) / 2 + 10px), calc(100% - 100px));
-  color: #54246e;
-  background: #fff7d1;
-}
-.homepage-loader__skip {
-  top: min(calc(50% + var(--homepage-loader-art-size) / 2 + 68px), calc(100% - 44px));
-  padding: 5px 14px;
-  color: #fff;
-  background: rgba(40,15,65,.5);
-  font-size: 13px;
-}
-.homepage-loader__play:focus-visible,
-.homepage-loader__skip:focus-visible {
-  outline: 3px solid #fff;
-  outline-offset: 4px;
-}

@@ -52,61 +52,66 @@ let origin;
   origin = 'http://127.0.0.1:' + server.address().port;
   {
     const { page, errors } = await setup('document-user-activation-required');
-    const play = page.getByRole('button', { name: '▶ 播放 Elsie 動畫與音效' });
-    await play.waitFor();
-    await page.waitForTimeout(1750);
-    assert.equal(await page.locator('[data-homepage-loader]').count(), 1, 'Autoplay rejection must not discard Elsie before the user can start sound');
-    assert.ok(await page.evaluate(() => audioLog.some(event => event.kind === 'NotAllowedError')), 'Real browser autoplay rejection is reproduced');
-    assert.ok(await page.locator('[data-homepage-loading-scene]').evaluate(node => node.getAnimations({ subtree: true }).every(animation => animation.playState === 'paused')), 'Elsie waits at frame zero');
-    await play.click();
-    await page.waitForFunction(() => window.elsieAudio?.currentTime > .05 && !elsieAudio.paused);
-    assert.equal(await page.locator('.homepage-loader__play').count(), 0);
-    assert.ok(await page.locator('[data-homepage-loading-scene]').evaluate(node => node.getAnimations({ subtree: true }).some(animation => animation.playState === 'running')), 'Animation runs while real audio is playing');
+    await page.waitForFunction(() => audioLog.some(event => event.kind === 'NotAllowedError'));
+    assert.equal(await page.locator('button').count(), 0, 'Never create playback controls');
+    assert.ok(await page.locator('[data-homepage-loading-scene]').evaluate(node => node.getAnimations({ subtree: true }).some(animation => animation.playState === 'running')), 'Animation autoplays even when audio is blocked');
     await page.locator('[data-homepage-loader]').waitFor({ state: 'detached' });
-    const log = await page.evaluate(() => audioLog);
-    assert.ok(log.some(event => event.kind === 'ended'), 'Full audio must finish before dismissing Elsie');
-    assert.ok(log.filter(event => event.kind === 'playing').every(event => !event.hidden), 'No audio starts after the animation disappears');
-    const count = log.filter(event => event.kind === 'playing').length;
+    assert.ok(await page.evaluate(() => !audioLog.some(event => event.kind === 'playing')));
     await page.mouse.click(10, 10);
     await page.waitForTimeout(100);
-    assert.equal(await page.evaluate(() => audioLog.filter(event => event.kind === 'playing').length), count, 'No late queued audio');
+    assert.ok(await page.evaluate(() => !audioLog.some(event => event.kind === 'playing')), 'No late audio after animation ends');
     assert.deepEqual(errors, []);
-    console.log('PASS: real autoplay block, tap-to-start, concurrent animation/audio, complete sound and no late replay');
+    console.log('PASS: blocked audio never freezes animation, creates buttons, or plays late');
+    await browser.close();
+  }
+  {
+    const { page, errors } = await setup('no-user-gesture-required');
+    await page.waitForFunction(() => window.elsieAudio?.currentTime > .05 && !elsieAudio.paused);
+    assert.ok(await page.evaluate(() => !elsieAudio.muted && elsieAudio.volume > 0));
+    assert.ok(await page.locator('[data-homepage-loading-scene]').evaluate(node => node.getAnimations({ subtree: true }).some(animation => animation.playState === 'running')));
+    assert.equal(await page.locator('button').count(), 0);
+    await page.locator('[data-homepage-loader]').waitFor({ state: 'detached' });
+    const log = await page.evaluate(() => audioLog);
+    assert.ok(log.some(event => event.kind === 'ended'), 'Complete sound plays automatically');
+    assert.ok(log.filter(event => event.kind === 'playing').every(event => !event.hidden));
+    assert.deepEqual(errors, []);
+    console.log('PASS: actual unmuted audio and animation play automatically, without clicks');
+    await browser.close();
+  }
+  {
+    const { page, errors } = await setup('document-user-activation-required');
+    await page.waitForFunction(() => audioLog.some(event => event.kind === 'NotAllowedError'));
+    await page.mouse.click(180, 300);
+    await page.waitForFunction(() => window.elsieAudio?.currentTime > .05 && !elsieAudio.paused);
+    assert.equal(await page.locator('button').count(), 0);
+    await page.locator('[data-homepage-loader]').waitFor({ state: 'detached' });
+    assert.ok(await page.evaluate(() => audioLog.some(event => event.kind === 'ended')));
+    assert.deepEqual(errors, []);
+    console.log('PASS: normal interaction can unlock sound during the animation without playback controls');
     await browser.close();
   }
   {
     const { page, errors } = await setup('no-user-gesture-required', { delayAudio: 2200 });
     await page.waitForTimeout(1600);
-    assert.equal(await page.locator('[data-homepage-loader]').count(), 1, 'Slow audio cannot consume the loader lifetime');
+    assert.equal(await page.locator('[data-homepage-loader]').count(), 1);
+    assert.ok(await page.locator('[data-homepage-loading-scene]').evaluate(node => node.getAnimations({ subtree: true }).some(animation => animation.playState === 'running')), 'Slow media never pauses animation');
     await page.waitForFunction(() => window.elsieAudio?.currentTime > .05 && !elsieAudio.paused);
-    assert.equal(await page.locator('.homepage-loader__play').count(), 0, 'Allowed autoplay needs no button');
+    assert.equal(await page.locator('button').count(), 0);
     await page.locator('[data-homepage-loader]').waitFor({ state: 'detached' });
     assert.ok(await page.evaluate(() => audioLog.some(event => event.kind === 'ended')));
     assert.deepEqual(errors, []);
-    console.log('PASS: real autoplay and delayed MP3 load remain synchronized');
+    console.log('PASS: slow audio loads and plays automatically while animation remains running');
     await browser.close();
   }
   for (const options of [{ muted: true }, { badAudio: true }, { variant: 'eddy' }]) {
     const { page, errors } = await setup('no-user-gesture-required', options);
     await page.locator('[data-homepage-loader]').waitFor({ state: 'detached' });
-    assert.equal(await page.locator('.homepage-loader__play').count(), 0);
+    assert.equal(await page.locator('button').count(), 0);
     assert.ok(await page.evaluate(() => !audioLog.some(event => event.kind === 'playing')));
     assert.deepEqual(errors, []);
     await browser.close();
   }
-  {
-    const { page } = await setup('document-user-activation-required', { viewport: { width: 844, height: 390 } });
-    const skip = page.getByRole('button', { name: '靜音繼續' });
-    await skip.waitFor();
-    const box = await skip.boundingBox();
-    assert.ok(box.y >= 0 && box.y + box.height <= 390, 'Controls fit landscape phones');
-    await skip.click();
-    await page.locator('[data-homepage-loader]').waitFor({ state: 'detached' });
-    await page.mouse.click(10, 10);
-    assert.ok(await page.evaluate(() => !audioLog.some(event => event.kind === 'playing')));
-    await browser.close();
-  }
-  console.log('PASS: mute preference, unavailable audio, other characters, silent skip and landscape layout');
+  console.log('PASS: mute preference, unavailable audio and other loaders continue automatically');
 })().catch(error => { console.error(error); process.exitCode = 1; }).finally(async () => {
   await browser?.close();
   server.closeAllConnections();

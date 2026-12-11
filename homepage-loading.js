@@ -23,24 +23,16 @@
   let soundPending = false;
   let soundPlaying = false;
   let finished = false;
-  let sceneReady = false;
   let audioUnavailable = false;
-  let playButton;
-  let skipButton;
+  const gestureEvents = ['pointerdown', 'touchend', 'keydown'];
 
   function soundsEnabled() {
     try { return localStorage.getItem('edmund-answer-sounds-v1') !== 'off'; } catch { return true; }
   }
 
-  function clearPrompt() {
-    playButton?.remove();
-    skipButton?.remove();
-    playButton = skipButton = null;
-  }
-
   function hide() {
     finished = true;
-    clearPrompt();
+    gestureEvents.forEach(type => document.removeEventListener(type, playElsieSound, true));
     window.clearTimeout(mediaTimer);
     elsieSound?.pause();
     loader.classList.add('is-hidden');
@@ -52,99 +44,68 @@
   }
 
   function scheduleHide() {
-    if (!pageReady || !animationReady || soundPlaying) return;
+    if (!pageReady || !animationReady || soundPending || soundPlaying) return;
     window.clearTimeout(hideTimer);
     const remaining = Math.max(0, playbackStart + minimumPlaybackMs - performance.now());
     hideTimer = window.setTimeout(hide, remaining);
   }
 
-  function beginAnimation() {
-    if (finished || animationReady) return;
-    clearPrompt();
-    scene.querySelectorAll('*').forEach(node => { node.style.animationPlayState = 'running'; });
-    loader.classList.add('has-animation');
-    animationReady = true;
-    playbackStart = performance.now();
-    scheduleHide();
-  }
-
-  function continueSilently() {
+  function stopSound() {
     window.clearTimeout(mediaTimer);
     elsieSound?.pause();
+    soundPending = false;
     soundPlaying = false;
     audioUnavailable = true;
-    if (sceneReady) beginAnimation();
     scheduleHide();
-  }
-
-  function offerPlayback() {
-    if (finished || playButton) return;
-    window.clearTimeout(mediaTimer);
-    playButton = document.createElement('button');
-    playButton.type = 'button';
-    playButton.className = 'homepage-loader__play';
-    playButton.textContent = '▶ 播放 Elsie 動畫與音效';
-    // play() runs directly inside the trusted click, including on iPhone/iPad.
-    playButton.addEventListener('click', playElsieSound);
-    skipButton = document.createElement('button');
-    skipButton.type = 'button';
-    skipButton.className = 'homepage-loader__skip';
-    skipButton.textContent = '靜音繼續';
-    skipButton.addEventListener('click', continueSilently);
-    loader.append(playButton, skipButton);
   }
 
   function playElsieSound() {
-    if (finished || animationReady || soundPending) return;
-    if (!soundsEnabled()) { continueSilently(); return; }
+    if (!elsieSound || finished || !animationReady || audioUnavailable || soundPending || soundPlaying || !soundsEnabled()) return;
+    // Start automatically alongside the visible animation. Never queue a late effect.
+    window.clearTimeout(hideTimer);
     soundPending = true;
-    // A slow media load must not consume the animation's 1.5-second lifetime.
-    mediaTimer = window.setTimeout(offerPlayback, 8000);
+    mediaTimer = window.setTimeout(stopSound, 8000);
     let attempt;
     try { attempt = elsieSound.play(); }
     catch (error) { playbackFailed(error); return; }
     Promise.resolve(attempt).then(() => {
       soundPending = false;
-      window.clearTimeout(mediaTimer);
-      if (finished || animationReady) { elsieSound.pause(); return; }
+      if (finished || audioUnavailable) { elsieSound.pause(); return; }
       soundPlaying = true;
-      beginAnimation();
-      // Recover if media stalls after playback starts.
-      mediaTimer = window.setTimeout(continueSilently, 8000);
     }).catch(playbackFailed);
   }
 
   function playbackFailed(error) {
     soundPending = false;
     window.clearTimeout(mediaTimer);
-    if (finished || animationReady) return;
-    if (error?.name === 'NotAllowedError') offerPlayback();
-    else continueSilently();
+    if (error?.name !== 'NotAllowedError') audioUnavailable = true;
+    // A browser refusal must never pause the animation or require a button.
+    // Normal interactions can retry only during this animation's visible lifetime.
+    scheduleHide();
   }
 
   if (elsieSound) {
     elsieSound.addEventListener('ended', () => {
       soundPlaying = false;
+      audioUnavailable = true;
       window.clearTimeout(mediaTimer);
       scheduleHide();
     });
-    elsieSound.addEventListener('error', continueSilently);
+    elsieSound.addEventListener('error', stopSound);
+    gestureEvents.forEach(type => document.addEventListener(type, playElsieSound, { capture: true, passive: true }));
   }
 
   function startPlayback() {
-    sceneReady = true;
-    if (elsieSound && !audioUnavailable && soundsEnabled()) {
-      // Show Elsie ready at frame zero; start her animation only with the audio.
-      scene.querySelectorAll('*').forEach(node => { node.style.animationPlayState = 'paused'; });
-      loader.classList.add('has-animation');
-      playElsieSound();
-    } else {
-      loader.classList.add('has-animation');
-      window.requestAnimationFrame(() => window.requestAnimationFrame(beginAnimation));
-    }
+    // The animation always starts immediately, independently of audio permission.
+    loader.classList.add('has-animation');
+    animationReady = true;
+    playbackStart = performance.now();
+    playElsieSound();
+    scheduleHide();
   }
 
   function usePlainFallback() {
+    audioUnavailable = true;
     animationReady = true;
     playbackStart = performance.now();
     scheduleHide();
