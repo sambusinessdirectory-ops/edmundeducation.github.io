@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="eddy-schedule-homework-completion-dialogue.css?v=20261025-five1">
   <link rel="stylesheet" href="eddy-schedule-two-day-dialogue.css?v=20261026-1">
   <link rel="stylesheet" href="eddy-schedule-return-dialogue.css?v=20261026-1">
-  <link rel="stylesheet" href="schedule-character-level.css?v=20261211-eddy-3d1">
+  <link rel="stylesheet" href="schedule-character-level.css?v=20261211-hall-layout1">
   <script defer src="/pwa-register.js"></script>
   <style>
     @font-face {
@@ -2503,10 +2503,7 @@
         <div class="viewing-student">
           <span data-viewing-label>我的安排</span><br>
           <strong data-viewing-student>學生</strong>
-          <div class="learning-day-counters" data-learning-day-counters hidden>
-            <div class="learning-day-counter"><img src="assets/schedule/day-streak-fire.gif" alt=""><div><strong data-day-streak>—</strong><span>連續學習日數</span></div></div>
-            <div class="learning-day-counter"><img src="assets/schedule/lifetime-learning-days.gif" alt=""><div><strong data-learning-days>—</strong><span>總學習日數</span></div></div>
-          </div>
+
         </div>
 
         <div class="week-navigation">
@@ -2544,73 +2541,6 @@
             </details>
           </div>
         </div>
-      </div>
-
-      <section class="character-level-panel" data-character-level hidden aria-labelledby="character-level-title">
-        <div class="character-level-stage" aria-label="Eddy 角色展示">
-          <div class="character-level-aura" aria-hidden="true"></div>
-          <div class="character-level-art" data-character-level-art data-character-level-mode-state="classic">
-            <div class="character-level-rig" data-character-level-rig role="img" aria-label="Eddy 學習夥伴">
-              <div class="character-level-rig-motion">
-                <img class="character-level-rig-frame character-level-rig-base" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512">
-                <img class="character-level-rig-frame character-level-rig-tail" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512" aria-hidden="true">
-                <img class="character-level-rig-frame character-level-rig-rear-mane" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512" aria-hidden="true">
-                <img class="character-level-rig-frame character-level-rig-mane" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512" aria-hidden="true">
-                <img class="character-level-rig-frame character-level-rig-head" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512" aria-hidden="true">
-                <img class="character-level-rig-frame character-level-rig-blink" src="schedule-character-level/eddy-level-classic-camera-v2-blink.png" alt="" width="512" height="512" aria-hidden="true">
-              </div>
-            </div>
-            <img
-              class="character-level-eddy character-level-eddy-fallback"
-              data-character-level-eddy
-              src="schedule-character-level/eddy-level-adventure-v1.gif"
-              alt="Eddy 學習夥伴"
-              width="512"
-              height="512"
-            >
-            <div class="character-level-3d" data-character-level-3d role="img" aria-label="3D Eddy 學習夥伴">
-              <img data-character-level-3d-poster alt="" width="512" height="512" decoding="async">
-            </div>
-          </div>
-          <div class="character-level-mode" role="group" aria-label="Eddy 造型">
-            <button type="button" data-character-level-mode="classic" aria-pressed="true">經典模式</button>
-            <button type="button" data-character-level-mode="adventure" aria-pressed="false">冒險模式</button>
-            <button type="button" data-character-level-mode="3d" aria-pressed="false">3D 模式</button>
-          </div>
-        </div>
-
-        <div class="character-level-content">
-          <p class="character-level-kicker">EDDY COMPANION · 學習夥伴</p>
-          <div class="character-level-heading">
-            <div>
-              <h2 id="character-level-title"><span data-character-level-name>Test</span> 的冒險檔案</h2>
-              <p data-character-level-rank>初心學徒</p>
-            </div>
-            <span class="character-level-badge">LV. <strong data-character-level-number>1</strong></span>
-          </div>
-
-          <div class="character-level-progress-copy">
-            <strong>本級經驗</strong>
-            <span><b data-character-level-xp-current>0</b> / <b data-character-level-xp-next>100</b> XP</span>
-          </div>
-          <div class="character-level-progress" data-character-level-progress role="progressbar" aria-label="角色等級經驗" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-            <span data-character-level-progress-fill></span>
-          </div>
-
-          <div class="character-level-stats" aria-label="學習進度摘要">
-            <div><span>本週完成</span><strong data-character-level-week>0</strong></div>
-            <div><span>累計完成</span><strong data-character-level-total>0</strong></div>
-            <div><span>連續學習</span><strong><b data-character-level-streak>0</b> 日</strong></div>
-            <div><span>學習日數</span><strong><b data-character-level-days>0</b> 日</strong></div>
-          </div>
-
-          <div class="character-level-reward">
-            <span aria-hidden="true">✦</span>
-            <div><small>下一級獎勵預覽</small><strong data-character-level-reward>星光圍巾</strong></div>
-          </div>
-        </div>
-      </section>
-
       <div class="weekly-reflection-panels">
         <section class="daily-quote-panel" id="schedule-daily-quote" data-daily-quote aria-labelledby="daily-quote-title">
           <p class="reflection-kicker" id="daily-quote-title">QUOTE OF THE DAY · 每日名人語錄</p>
@@ -2663,6 +2593,79 @@
           </section>
         </div>
       </div>
+      </div>
+
+      <section class="character-level-panel" data-character-level hidden aria-labelledby="character-level-title">
+        <div class="companion-atmosphere" aria-hidden="true"><span class="companion-flag companion-flag-left"></span><span class="companion-flag companion-flag-right"></span><span class="companion-lamp"></span></div>
+        <div class="character-level-stage" aria-label="Eddy 角色展示">
+          <div class="character-level-aura" aria-hidden="true"></div>
+          <div class="character-level-art" data-character-level-art data-character-level-mode-state="classic">
+            <div class="character-level-rig" data-character-level-rig role="img" aria-label="Eddy 學習夥伴">
+              <div class="character-level-rig-motion">
+                <img class="character-level-rig-frame character-level-rig-base" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512">
+                <img class="character-level-rig-frame character-level-rig-tail" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512" aria-hidden="true">
+                <img class="character-level-rig-frame character-level-rig-rear-mane" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512" aria-hidden="true">
+                <img class="character-level-rig-frame character-level-rig-mane" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512" aria-hidden="true">
+                <img class="character-level-rig-frame character-level-rig-head" src="schedule-character-level/eddy-level-classic-camera-v2-master.png" alt="" width="512" height="512" aria-hidden="true">
+                <img class="character-level-rig-frame character-level-rig-blink" src="schedule-character-level/eddy-level-classic-camera-v2-blink.png" alt="" width="512" height="512" aria-hidden="true">
+              </div>
+            </div>
+            <img
+              class="character-level-eddy character-level-eddy-fallback"
+              data-character-level-eddy
+              src="schedule-character-level/eddy-level-adventure-v1.gif"
+              alt="Eddy 學習夥伴"
+              width="512"
+              height="512"
+            >
+            <div class="character-level-3d" data-character-level-3d role="img" aria-label="3D Eddy 學習夥伴">
+              <img data-character-level-3d-poster alt="" width="512" height="512" decoding="async">
+            </div>
+          </div>
+          <div class="character-level-mode" role="group" aria-label="Eddy 造型">
+            <button type="button" data-character-level-mode="classic" aria-pressed="true">經典模式</button>
+            <button type="button" data-character-level-mode="adventure" aria-pressed="false">冒險模式</button>
+            <button type="button" data-character-level-mode="3d" aria-pressed="false">3D 模式</button>
+          </div>
+        </div>
+
+        <div class="character-level-content">
+          <p class="character-level-kicker">EDDY COMPANION · 學習夥伴</p>
+          <div class="character-level-heading">
+            <div>
+              <h2 id="character-level-title"><span data-character-level-name>Test</span> 的冒險檔案</h2>
+              <p data-character-level-rank>初心學徒</p>
+            </div>
+            <span class="character-level-badge">LV. <strong data-character-level-number>1</strong></span>
+          </div>
+
+          <div class="character-level-progress-copy">
+            <strong>本級經驗</strong>
+            <span><b data-character-level-xp-current>0</b> / <b data-character-level-xp-next>100</b> XP</span>
+          </div>
+          <div class="character-level-progress" data-character-level-progress role="progressbar" aria-label="角色等級經驗" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <span data-character-level-progress-fill></span>
+          </div>
+
+          <div class="character-level-stats" aria-label="學習進度摘要">
+            <div><span>本週已設定目標</span><strong data-metric-week-goals>—</strong></div>
+            <div><span>累計目標總數</span><strong data-metric-total-goals>—</strong></div>
+            <div><span>本週已完成目標</span><strong data-metric-week-completed data-character-level-week>0</strong></div>
+            <div><span>累計已完成目標</span><strong data-metric-total-completed data-character-level-total>0</strong></div>
+          </div>
+          <div class="character-level-stats companion-study-days" data-learning-day-counters hidden>
+            <div><span>連續學習日數</span><strong><b data-day-streak data-character-level-streak>0</b> 日</strong></div>
+            <div><span>總學習日數</span><strong><b data-learning-days data-character-level-days>0</b> 日</strong></div>
+          </div>
+
+          <div class="character-level-reward">
+            <span aria-hidden="true">✦</span>
+            <div><small>下一級獎勵預覽</small><strong data-character-level-reward>星光圍巾</strong></div>
+          </div>
+        </div>
+      </section>
+
+
 
       <div id="schedule-table-region" data-table-region>
         <div class="legend">
@@ -2763,30 +2766,7 @@
       </div>
       <p class="calendar-status" data-calendar-status role="status" aria-live="polite"></p>
 
-      <section class="progress-dashboard glass-card" aria-labelledby="schedule-progress-heading">
-        <div class="progress-heading">
-          <p>GOAL PROGRESS</p>
-          <h2 id="schedule-progress-heading">目標進度</h2>
-        </div>
-        <div class="metric-grid">
-          <article class="metric-card">
-            <span>本週已設定目標</span>
-            <strong data-metric-week-goals>—</strong>
-          </article>
-          <article class="metric-card">
-            <span>累計目標總數</span>
-            <strong data-metric-total-goals>—</strong>
-          </article>
-          <article class="metric-card completed">
-            <span>本週已完成目標</span>
-            <strong data-metric-week-completed>—</strong>
-          </article>
-          <article class="metric-card completed">
-            <span>累計已完成目標</span>
-            <strong data-metric-total-completed>—</strong>
-          </article>
-        </div>
-      </section>
+
 
       <section class="homework-type-dashboard glass-card" aria-labelledby="schedule-homework-type-heading">
         <div class="homework-type-summary">
@@ -3069,7 +3049,7 @@
   <script defer src="eddy-schedule-incomplete-dialogue.js?v=20261127-sounds4"></script>
   <script defer src="eddy-schedule-self-rating-dialogue.js?v=20261101-motivation1"></script>
   <script defer src="eddy-schedule-return-dialogue.js?v=20261111-media1"></script>
-  <script type="module" src="schedule-system.js?v=20261211-eddy-3d1"></script>
+  <script type="module" src="schedule-system.js?v=20261211-hall-layout1"></script>
   <script src="student-activity-log.js?v=20260910-1"></script>
   <script defer src="schedule-toolbar.js?v=20261028-1"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>

@@ -2913,15 +2913,14 @@ function characterLevelModeStorageKey() {
 function readCharacterLevelMode() {
   try {
     const value = localStorage.getItem(characterLevelModeStorageKey());
-    return Object.hasOwn(CHARACTER_LEVEL_ASSETS, value) ? value : "classic";
+    return Object.hasOwn(CHARACTER_LEVEL_ASSETS, value) ? value : "3d";
   } catch {
-    return "classic";
+    return "3d";
   }
 }
 
 function canShowCharacterLevel() {
-  return state.currentUser?.role === "student"
-    && CHARACTER_LEVEL_TEST_STUDENT_IDS.has(String(state.currentUser.id));
+  return Boolean(activeStudent());
 }
 
 function stopCharacter3d() {
