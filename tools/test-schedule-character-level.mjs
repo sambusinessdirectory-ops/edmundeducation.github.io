@@ -6,9 +6,9 @@ const script = await readFile(new URL("../schedule-system.js", import.meta.url),
 const styles = await readFile(new URL("../schedule-character-level.css", import.meta.url), "utf8");
 
 assert.match(html, /data-character-level hidden/, "Character panel must be hidden before authentication");
-assert.match(html, /data-character-level-mode="classic"/, "Classic Eddy mode is missing");
+assert.match(html, /data-character-level-mode="3d" aria-pressed="true">經典模式/, "3D Eddy must be labeled Classic and selected by default");
 assert.match(html, /data-character-level-mode="adventure"/, "Adventure Eddy mode is missing");
-assert.deepEqual([...html.matchAll(/<button[^>]+data-character-level-mode="([^"]+)"/g)].map((m) => m[1]), ["classic", "adventure", "3d"]);
+assert.deepEqual([...html.matchAll(/<button[^>]+data-character-level-mode="([^"]+)"/g)].map((m) => m[1]), ["3d", "adventure"]);
 assert.doesNotMatch(html, /(?:src|href)="[^"]*(?:eddy-classic-3d|schedule-character-3d|vendor\/three)/, "3D resources must load on selection only");
 assert.match(html, /data-character-level-rig/, "Smooth classic Eddy rig is missing");
 assert.match(html, /character-level-rig-rear-mane/, "Independent rear-mane layer is missing");
