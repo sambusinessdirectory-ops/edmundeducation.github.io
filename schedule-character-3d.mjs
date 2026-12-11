@@ -1,5 +1,5 @@
 import {
-  AnimationMixer, DirectionalLight, HemisphereLight, OrthographicCamera, Scene,
+  AnimationMixer, DirectionalLight, HemisphereLight, LoopOnce, OrthographicCamera, Scene,
   SRGBColorSpace, Vector3, WebGLRenderer
 } from "./vendor/three/three.module.js";
 import { GLTFLoader } from "./vendor/three/loaders/GLTFLoader.js";
@@ -34,7 +34,7 @@ function disposeModel(root) {
   for (const skeleton of skeletons) skeleton.dispose();
 }
 
-export async function playEddyIdle(host, { model: url, cameraTarget, viewHeight }, signal) {
+export async function playEddyIdle(host, { model: url, cameraTarget, viewHeight }, signal, controls = null) {
   signal.throwIfAborted();
   const response = await fetch(url, { signal });
   if (!response.ok) throw new Error(`Eddy model returned HTTP ${response.status}`);
@@ -65,6 +65,8 @@ export async function playEddyIdle(host, { model: url, cameraTarget, viewHeight 
       renderer.dispose();
       renderer.forceContextLoss();
     }
+    if (controls) controls.hidden = true;
+    delete host.dataset.playing;
     delete host.dataset.ready;
   }
   signal.addEventListener("abort", close, { once: true });
@@ -93,7 +95,34 @@ export async function playEddyIdle(host, { model: url, cameraTarget, viewHeight 
     rim.position.set(2, 2, -3);
     scene.add(key, rim);
     mixer = new AnimationMixer(model);
-    mixer.clipAction(clip).play();
+    const idle = mixer.clipAction(clip).play();
+    let oneShot = null;
+    let returnToIdle = false;
+    const buttons = controls ? [...controls.querySelectorAll("[data-character-action]")] : [];
+    const clips = new Map(gltf.animations.map((animation) => [animation.name, animation]));
+    function markPlaying(name) {
+      host.dataset.playing = name;
+      for (const button of buttons) button.disabled = name !== "Idle";
+    }
+    markPlaying("Idle");
+    if (buttons.length && buttons.every((button) => clips.has(button.dataset.characterAction))) {
+      for (const button of buttons) {
+        button.addEventListener("click", () => {
+          if (oneShot) return;
+          const name = button.dataset.characterAction;
+          oneShot = mixer.clipAction(clips.get(name)).reset().setLoop(LoopOnce, 1);
+          oneShot.clampWhenFinished = true;
+          oneShot.play();
+          idle.crossFadeTo(oneShot, .1, false);
+          markPlaying(name);
+          syncPlayback();
+        }, { signal: lifetime.signal });
+      }
+      mixer.addEventListener("finished", (event) => {
+        if (event.action === oneShot) returnToIdle = true;
+      });
+      controls.hidden = false;
+    }
     mixer.update(0);
 
     function draw() {
@@ -112,19 +141,29 @@ export async function playEddyIdle(host, { model: url, cameraTarget, viewHeight 
     }
     function tick(time) {
       if (previous) mixer.update(Math.min((time - previous) / 1000, .08));
+      if (returnToIdle) {
+        returnToIdle = false;
+        oneShot.stop();
+        oneShot = null;
+        idle.reset().setEffectiveWeight(1).play();
+        mixer.update(0);
+        markPlaying("Idle");
+      }
       previous = time;
       draw();
-      frame = requestAnimationFrame(tick);
+      if (!motion.matches || oneShot) frame = requestAnimationFrame(tick);
     }
     function syncPlayback() {
       cancelAnimationFrame(frame);
       previous = 0;
-      if (motion.matches) {
-        mixer.setTime(0);
+      if (document.hidden || !onScreen) return;
+      if (motion.matches && !oneShot) {
+        idle.time = 0;
+        mixer.update(0);
         draw();
-      } else if (!document.hidden && onScreen) {
-        frame = requestAnimationFrame(tick);
+        return;
       }
+      frame = requestAnimationFrame(tick);
     }
     resize = new ResizeObserver(fit);
     resize.observe(host);
