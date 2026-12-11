@@ -14,7 +14,8 @@ assert.match(html, /data-character-level-rig/, "Smooth classic Eddy rig is missi
 assert.match(html, /character-level-rig-rear-mane/, "Independent rear-mane layer is missing");
 assert.match(html, /data-character-level-mode-state="classic"/, "Classic rig must be the initial mode");
 assert.match(script, /art\.dataset\.characterLevelModeState = normalized/, "Mode switch must control the rig state");
-assert.match(script, /state\.currentUser\?\.role === "student"[\s\S]*CHARACTER_LEVEL_TEST_STUDENT_IDS\.has\(String\(state\.currentUser\.id\)\)/, "Panel must require a student login with an allowlisted UUID");
+assert.match(script, /function canShowCharacterLevel\(\) \{\s*return Boolean\(activeStudent\(\)\)/, "Companion counters must be available for the active student");
+assert.match(script, /Object\.hasOwn\(CHARACTER_LEVEL_ASSETS, value\) \? value : "3d"/, "New users default to 3D while saved opt-out modes are respected");
 assert.match(script, /9aa7f9cd-38b9-4c83-8014-b7a36b8d1342/, "The designated Test account UUID is missing");
 assert.match(script, /panel\.hidden = !isTestStudent/, "Non-test accounts must keep the panel hidden");
 assert.match(styles, /@media \(max-width: 850px\)/, "Tablet layout is missing");
