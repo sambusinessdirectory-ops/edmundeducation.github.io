@@ -130,14 +130,16 @@ end $$;
 revoke all on all tables in schema companion_exp from public,anon,authenticated;
 
 -- Mirror the homework formula at 10x using server-owned records, never client XP.
-create function companion_exp.base(p_student uuid) returns jsonb language plpgsql security definer set search_path='' as $$
+create or replace function companion_exp.base(p_student uuid) returns jsonb language plpgsql security definer set search_path='' as $$
 declare completed bigint; days date[]; total_days integer; streak integer:=0; latest date; today date:=(now() at time zone 'Asia/Hong_Kong')::date; i integer;
 begin
  if not exists(select 1 from public.flashcard_students where id=p_student and deleted_at is null) then raise exception 'Student not found' using errcode='42501'; end if;
  select count(*) into completed from public.schedule_entries e where e.student_id=p_student and e.is_completed and
  (e.span_group_id is null or e.schedule_date=(select min(m.schedule_date) from public.schedule_entries m where m.student_id=e.student_id and m.span_group_id=e.span_group_id));
  select array_agg(distinct (item->>'date')::date order by (item->>'date')::date) into days
- from jsonb_each(coalesce(public._student_progress_snapshot(p_student)->'sources','{}')) s,
+ from jsonb_each(coalesce(public._student_progress_snapshot(p_student)->'sources','{}') || jsonb_build_object(
+  'falseFriends',public._student_progress_learning_portal_source(p_student,'false-friends'),
+  'readingComprehension',public._student_progress_reading_comprehension_source(p_student))) s,
  lateral jsonb_array_elements(coalesce(s.value->'activityDays','[]') || coalesce(s.value->'timeDays','[]')) item
  where item->>'date' ~ '^\d{4}-\d{2}-\d{2}$';
  total_days:=coalesce(array_length(days,1),0);
