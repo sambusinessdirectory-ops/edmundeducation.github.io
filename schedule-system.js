@@ -91,7 +91,6 @@ import {
 
 const ADMIN_NAME = "Sam Admind Schedule";
 const SESSION_KEY = "edmund-schedule-session-v1";
-const CHARACTER_LEVEL_TEST_STUDENT_IDS = new Set(["9aa7f9cd-38b9-4c83-8014-b7a36b8d1342"]);
 const CHARACTER_LEVEL_MODE_STORAGE_PREFIX = "edmund-schedule-character-level-mode-v1";
 const CHARACTER_LEVEL_ASSETS = Object.freeze({
   adventure: {
@@ -2946,15 +2945,16 @@ async function showCharacter3d(host, mode) {
   const controller = new AbortController();
   character3dController = controller;
   character3dMode = mode;
-  const poster = host.querySelector("[data-character-level-3d-poster]");
-  poster.src = asset.poster;
   try {
     const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261211-upright1");
     if (!controller.signal.aborted && canShowCharacterLevel()) {
       await playEddyIdle(host, asset, controller.signal);
     }
   } catch (error) {
-    if (!controller.signal.aborted) console.warn("Eddy 3D is showing its still portrait.", error);
+    if (!controller.signal.aborted) {
+      if (character3dController === controller) stopCharacter3d();
+      console.warn("Eddy 3D could not start.", error);
+    }
   }
 }
 
@@ -2978,9 +2978,9 @@ function setCharacterLevelMode(mode, { persist = true } = {}) {
 function renderCharacterLevelView() {
   const panel = document.querySelector("[data-character-level]");
   if (!panel) return;
-  const isTestStudent = canShowCharacterLevel();
-  panel.hidden = !isTestStudent;
-  if (!isTestStudent) {
+  const hasStudent = canShowCharacterLevel();
+  panel.hidden = !hasStudent;
+  if (!hasStudent) {
     stopCharacter3d();
     return;
   }
