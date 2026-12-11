@@ -481,8 +481,10 @@ assert.match(scheduleHtml, /\[data-student-list\]\s*\{[^}]*grid-template-columns
 assert.match(scheduleHtml, /@media\s*\(max-width:\s*980px\)[\s\S]*?\[data-student-list\]\s*\{[^}]*repeat\(2,/s);
 assert.match(scheduleHtml, /@media\s*\(max-width:\s*680px\)[\s\S]*?\[data-student-list\]\s*\{[^}]*minmax\(0,\s*1fr\)/s);
 
-const metricCards = [...scheduleHtml.matchAll(/<article\s+class="metric-card(?:\s[^"]*)?"/g)];
-assert.equal(metricCards.length, 4, "schedule progress dashboard must contain exactly four metric cards");
+const companionPanel = scheduleHtml.split('<section class="character-level-panel"')[1].split('</section>')[0];
+const metricCards = [...companionPanel.matchAll(/data-metric-(?:week|total)-(?:goals|completed)\b/g)];
+assert.equal(metricCards.length, 4, "Eddy companion must contain all four goal counters");
+assert.doesNotMatch(scheduleHtml, /<section class="progress-dashboard/, "The redundant goal dashboard must be removed");
 for (const metric of [
   "week-goals",
   "total-goals",
