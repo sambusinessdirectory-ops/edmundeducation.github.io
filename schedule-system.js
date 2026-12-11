@@ -91,7 +91,6 @@ import {
 
 const ADMIN_NAME = "Sam Admind Schedule";
 const SESSION_KEY = "edmund-schedule-session-v1";
-const CHARACTER_LEVEL_TEST_STUDENT_IDS = new Set(["9aa7f9cd-38b9-4c83-8014-b7a36b8d1342"]);
 const CHARACTER_LEVEL_MODE_STORAGE_PREFIX = "edmund-schedule-character-level-mode-v1";
 const CHARACTER_LEVEL_ASSETS = Object.freeze({
   adventure: "schedule-character-level/eddy-level-adventure-v1.gif",
@@ -2931,15 +2930,16 @@ async function showCharacter3d(host) {
   if (!host || character3dController || !canShowCharacterLevel()) return;
   const controller = new AbortController();
   character3dController = controller;
-  const poster = host.querySelector("[data-character-level-3d-poster]");
-  if (!poster.hasAttribute("src")) poster.src = "schedule-character-level/eddy-classic-3d-v1.webp";
   try {
     const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261211-1");
     if (!controller.signal.aborted && canShowCharacterLevel()) {
       await playEddyIdle(host, CHARACTER_LEVEL_ASSETS["3d"], controller.signal);
     }
   } catch (error) {
-    if (!controller.signal.aborted) console.warn("Eddy 3D is showing its still portrait.", error);
+    if (!controller.signal.aborted) {
+      if (character3dController === controller) character3dController = null;
+      console.warn("Eddy 3D could not start.", error);
+    }
   }
 }
 
@@ -2953,7 +2953,7 @@ function setCharacterLevelMode(mode, { persist = true } = {}) {
     image.src = CHARACTER_LEVEL_ASSETS.adventure;
   }
   if (normalized === "3d") void showCharacter3d(art?.querySelector("[data-character-level-3d]"));
-  else stopCharacter3d();
+  // Keep the same animated scene across mode switches; visibility pauses its loop.
   document.querySelectorAll("[data-character-level-mode]").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.characterLevelMode === normalized));
   });
@@ -2968,9 +2968,9 @@ function setCharacterLevelMode(mode, { persist = true } = {}) {
 function renderCharacterLevelView() {
   const panel = document.querySelector("[data-character-level]");
   if (!panel) return;
-  const isTestStudent = canShowCharacterLevel();
-  panel.hidden = !isTestStudent;
-  if (!isTestStudent) {
+  const hasStudent = canShowCharacterLevel();
+  panel.hidden = !hasStudent;
+  if (!hasStudent) {
     stopCharacter3d();
     return;
   }

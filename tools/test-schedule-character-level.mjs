@@ -16,8 +16,9 @@ assert.match(html, /data-character-level-mode-state="classic"/, "Classic rig mus
 assert.match(script, /art\.dataset\.characterLevelModeState = normalized/, "Mode switch must control the rig state");
 assert.match(script, /function canShowCharacterLevel\(\) \{\s*return Boolean\(activeStudent\(\)\)/, "Companion counters must be available for the active student");
 assert.match(script, /Object\.hasOwn\(CHARACTER_LEVEL_ASSETS, value\) \? value : "3d"/, "New users default to 3D while saved opt-out modes are respected");
-assert.match(script, /9aa7f9cd-38b9-4c83-8014-b7a36b8d1342/, "The designated Test account UUID is missing");
-assert.match(script, /panel\.hidden = !isTestStudent/, "Non-test accounts must keep the panel hidden");
+assert.doesNotMatch(script, /CHARACTER_LEVEL_TEST_STUDENT_IDS/, "Companion access must not use a Test account allowlist");
+assert.match(script, /panel\.hidden = !hasStudent/, "Every active student should see the companion panel");
+assert.doesNotMatch(html, /data-character-level-3d-poster/, "Mode switches must not show the frozen portrait");
 assert.match(styles, /@media \(max-width: 850px\)/, "Tablet layout is missing");
 assert.match(styles, /@media \(max-width: 560px\)/, "Phone layout is missing");
 assert.match(styles, /@keyframes eddy-idle-breathe/, "Anchored breathing animation is missing");
