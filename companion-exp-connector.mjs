@@ -43,7 +43,7 @@ export function mountHomeworkExp({ rpc, session, changed }) {
       pendingTask = rpc(s.role === 'student' ? 'companion_exp_student' : 'companion_exp_schedule_snapshot', s.role === 'student' ? { p_token: s.token } : { p_admin_token: s.token, p_student: s.id });
       const next = await pendingTask;
       if (identity() !== key) return;
-      profile = next; changed();
+      if (!profile || next.revision >= profile.revision) { profile = next; changed(); }
     } catch (error) { if (identity() === key) console.warn('Companion EXP sync unavailable.', error.message); }
     finally { if (pending === key) pending = ''; }
   }

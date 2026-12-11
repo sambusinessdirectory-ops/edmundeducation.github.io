@@ -110,7 +110,8 @@ create table companion_exp.profiles (
  adjustment bigint not null default 0,
  selected_title integer references companion_exp.titles(level),
  highest_level integer not null default 1,
- revision bigint not null default 0
+ revision bigint not null default 0,
+ last_observed_xp bigint
 );
 create table companion_exp.awards (
  student_id uuid not null references public.flashcard_students(id) on delete cascade,
@@ -153,14 +154,14 @@ begin
  return jsonb_build_object('xp',completed*250+total_days*100+streak*50,'completedGoals',completed,'learningDays',total_days,'streak',streak);
 end $$;
 
-create function companion_exp.snapshot(p_student uuid) returns jsonb language plpgsql security definer set search_path='' as $$
+create or replace function companion_exp.snapshot(p_student uuid) returns jsonb language plpgsql security definer set search_path='' as $$
 declare b jsonb:=companion_exp.base(p_student); p companion_exp.profiles%rowtype; total bigint; lvl integer; earned integer; picked integer; extra bigint;
 begin
  insert into companion_exp.profiles(student_id) values(p_student) on conflict do nothing;
  select * into p from companion_exp.profiles where student_id=p_student for update;
  select coalesce(sum(xp),0) into extra from companion_exp.awards where student_id=p_student;
  total:=greatest(0,(b->>'xp')::bigint+extra+p.adjustment); lvl:=(total/1000+1)::integer; earned:=greatest(p.highest_level,lvl);
- if earned<>p.highest_level then update companion_exp.profiles set highest_level=earned,revision=revision+1 where student_id=p_student returning * into p; end if;
+ if earned<>p.highest_level or total is distinct from p.last_observed_xp then update companion_exp.profiles set highest_level=earned,last_observed_xp=total,revision=revision+1 where student_id=p_student returning * into p; end if;
  picked:=coalesce(p.selected_title,(select max(level) from companion_exp.titles where level<=earned));
  return jsonb_build_object('id',p_student,'name',(select name from public.flashcard_students where id=p_student),'totalXp',total,'level',lvl,'levelXp',total%1000,'xpPerLevel',1000,'highestLevel',earned,'selectedTitle',picked,'title',(select name from companion_exp.titles where level=picked),'revision',p.revision,'adjustment',p.adjustment,'connectorXp',extra,'base',b);
 end $$;
