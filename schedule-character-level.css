@@ -167,12 +167,41 @@
   object-fit: contain;
 }
 
-.character-level-art[data-character-level-mode-state="adventure"] .character-level-rig {
+.character-level-art[data-character-level-mode-state="adventure"] .character-level-rig,
+.character-level-art[data-character-level-mode-state="3d"] .character-level-rig {
   display: none;
 }
 
 .character-level-art[data-character-level-mode-state="adventure"] .character-level-eddy-fallback {
   display: block;
+}
+
+.character-level-3d {
+  display: none;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 14px 14px rgba(5, 3, 14, .34));
+}
+
+.character-level-art[data-character-level-mode-state="3d"] .character-level-3d {
+  display: block;
+}
+
+.character-level-3d > img,
+.character-level-3d > canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.character-level-3d:not([data-ready]) > canvas,
+.character-level-3d[data-ready] > img {
+  visibility: hidden;
 }
 
 @keyframes eddy-idle-breathe {
