@@ -94,16 +94,16 @@ const SESSION_KEY = "edmund-schedule-session-v1";
 const CHARACTER_LEVEL_MODE_STORAGE_PREFIX = "edmund-schedule-character-level-mode-v1";
 const CHARACTER_LEVEL_ASSETS = Object.freeze({
   adventure: {
-    model: "schedule-character-level/eddy-upright-3d-v1.glb",
-    poster: "schedule-character-level/eddy-upright-3d-v1.webp",
+    model: "schedule-character-level/eddy-upright-3d-v1.glb?v=20261212-posture1",
+    poster: "schedule-character-level/eddy-upright-3d-v1.webp?v=20261212-posture1",
     cameraTarget: [.049, .671, -.110],
     viewHeight: 1.54
   },
   "3d": {
-    model: "schedule-character-level/eddy-classic-3d-v1.glb",
-    poster: "schedule-character-level/eddy-classic-3d-v1.webp",
-    cameraTarget: [.0951, .6058, .0059],
-    viewHeight: 1.48
+    model: "schedule-character-level/eddy-classic-3d-v1.glb?v=20261212-posture1",
+    poster: "schedule-character-level/eddy-classic-3d-v1.webp?v=20261212-posture1",
+    cameraTarget: [.0951, .726, .0059],
+    viewHeight: 1.74
   }
 });
 let character3dController = null;
@@ -2946,9 +2946,10 @@ async function showCharacter3d(host, mode) {
   character3dController = controller;
   character3dMode = mode;
   try {
-    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261211-upright1");
+    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261212-posture1");
     if (!controller.signal.aborted && canShowCharacterLevel()) {
-      await playEddyIdle(host, asset, controller.signal);
+      const controls = mode === "3d" ? document.querySelector("[data-character-actions]") : null;
+      await playEddyIdle(host, asset, controller.signal, controls);
     }
   } catch (error) {
     if (!controller.signal.aborted) {

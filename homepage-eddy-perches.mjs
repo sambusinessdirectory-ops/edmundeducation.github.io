@@ -1,7 +1,7 @@
 // Reuse the approved rigged models, camera and reduced-motion behavior.
 const placements = [
-  { selector: '.category.about-card', model: 'schedule-character-level/eddy-classic-3d-v1.glb', cameraTarget: [.0951, .6058, .0059], viewHeight: 1.48 },
-  { selector: '#latest-courses .offer-card:nth-child(3)', model: 'schedule-character-level/eddy-upright-3d-v1.glb', cameraTarget: [.049, .671, -.110], viewHeight: 1.54 }
+  { selector: '.category.about-card', model: 'schedule-character-level/eddy-classic-3d-v1.glb?v=20261212-posture1', cameraTarget: [.0951, .6058, .0059], viewHeight: 1.48 },
+  { selector: '#latest-courses .offer-card:nth-child(3)', model: 'schedule-character-level/eddy-upright-3d-v1.glb?v=20261212-posture1', cameraTarget: [.049, .671, -.110], viewHeight: 1.54 }
 ];
 const lifetime = new AbortController();
 const perches = [];
@@ -31,7 +31,7 @@ const observer = new IntersectionObserver(async entries => {
     perch.started = true;
     observer.unobserve(perch.target);
     try {
-      const { playEddyIdle } = await import('./schedule-character-3d.mjs?v=20261211-upright1');
+      const { playEddyIdle } = await import('./schedule-character-3d.mjs?v=20261212-posture1');
       if (!lifetime.signal.aborted) await playEddyIdle(perch.host, perch.asset, lifetime.signal);
     } catch (error) { if (!lifetime.signal.aborted) console.warn('Homepage Eddy could not start.', error); }
   }
