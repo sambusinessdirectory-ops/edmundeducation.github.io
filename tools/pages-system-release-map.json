@@ -3,6 +3,7 @@
   "description": "Canonical release ownership for every learning or service route exposed by the homepage deck or shared system directory.",
   "families": {
     "[homework-release]": [
+      "companion-exp-system.html",
       "schedule-system.html"
     ],
     "[writing-release]": [

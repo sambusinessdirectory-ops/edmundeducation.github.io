@@ -332,6 +332,10 @@
       "tools/test-indefinite-pronouns-import.mjs"
     ],
     "[homework-release]": [
+      "companion-exp-*",
+      "supabase-companion-exp.sql",
+      "docs/companion-exp.md",
+      "tools/test-companion-exp*",
       "assets/model-essays/**",
       "assets/schedule/**",
       "homework-eddy*",
