@@ -487,6 +487,15 @@ export const EDMUND_PWA_APPS = Object.freeze([
     "manifest": "/pwa-manifests/eddie-farm.webmanifest"
   },
   {
+    "id": "companion-exp",
+    "href": "companion-exp-system.html",
+    "zh": "Edmund Companian EXP 系統",
+    "en": "Edmund Companian EXP system",
+    "name": "Edmund Companian EXP 系統｜EdmundEducation",
+    "shortName": "Companian EXP",
+    "manifest": "/pwa-manifests/companion-exp.webmanifest"
+  },
+  {
     "id": "country-name-spelling",
     "href": "country-name-spelling.html",
     "zh": "國家名稱拼寫",

@@ -1,4 +1,7 @@
 import {mountEntryDraftGuard} from './schedule-entry-draft-guard.mjs?v=20261028-1';
+import { mountHomeworkExp } from './companion-exp-connector.mjs?v=20261212-1';
+import { titleForLevel, EXP_TITLES } from './companion-exp-titles.mjs';
+let companionExpView;
 import { TOPIC_PICKER_TRACKS, TOPIC_PICKER_LEAVES, writingTopicInPickerCategory } from './writing-topic-categories.mjs?v=20261028';
 import {mountSystemAccess,loadAccessCatalog} from './system-access-admin.mjs';
 import {
@@ -94,16 +97,16 @@ const SESSION_KEY = "edmund-schedule-session-v1";
 const CHARACTER_LEVEL_MODE_STORAGE_PREFIX = "edmund-schedule-character-level-mode-v1";
 const CHARACTER_LEVEL_ASSETS = Object.freeze({
   adventure: {
-    model: "schedule-character-level/eddy-upright-3d-v1.glb",
-    poster: "schedule-character-level/eddy-upright-3d-v1.webp",
+    model: "schedule-character-level/eddy-upright-3d-v1.glb?v=20261212-posture1",
+    poster: "schedule-character-level/eddy-upright-3d-v1.webp?v=20261212-posture1",
     cameraTarget: [.049, .671, -.110],
     viewHeight: 1.54
   },
   "3d": {
-    model: "schedule-character-level/eddy-classic-3d-v1.glb",
-    poster: "schedule-character-level/eddy-classic-3d-v1.webp",
-    cameraTarget: [.0951, .6058, .0059],
-    viewHeight: 1.48
+    model: "schedule-character-level/eddy-classic-3d-v1.glb?v=20261212-posture1",
+    poster: "schedule-character-level/eddy-classic-3d-v1.webp?v=20261212-posture1",
+    cameraTarget: [.0951, .726, .0059],
+    viewHeight: 1.74
   }
 });
 let character3dController = null;
@@ -2903,11 +2906,7 @@ async function deleteLearningPurpose() {
 }
 
 function characterLevelRank(level) {
-  if (level >= 30) return "學習大師";
-  if (level >= 20) return "英語勇者";
-  if (level >= 10) return "知識騎士";
-  if (level >= 5) return "勤學旅人";
-  return "初心學徒";
+  return titleForLevel(level).name;
 }
 
 function characterLevelReward(level) {
@@ -2946,9 +2945,10 @@ async function showCharacter3d(host, mode) {
   character3dController = controller;
   character3dMode = mode;
   try {
-    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261211-upright1");
+    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261212-posture1");
     if (!controller.signal.aborted && canShowCharacterLevel()) {
-      await playEddyIdle(host, asset, controller.signal);
+      const controls = mode === "3d" ? document.querySelector("[data-character-actions]") : null;
+      await playEddyIdle(host, asset, controller.signal, controls);
     }
   } catch (error) {
     if (!controller.signal.aborted) {
@@ -2990,29 +2990,38 @@ function renderCharacterLevelView() {
   const totalCompleted = Math.max(0, Number(metrics.totalCompleted) || 0);
   const streak = Math.max(0, Number(state.learningDaySummary.streak) || 0);
   const learningDays = Math.max(0, Number(state.learningDaySummary.total) || 0);
-  const totalXp = totalCompleted * 25 + learningDays * 10 + streak * 5;
-  const level = Math.floor(totalXp / 100) + 1;
-  const levelXp = totalXp % 100;
+  companionExpView ||= mountHomeworkExp({ rpc: callRpc, changed: renderCharacterLevelView, session: () => {
+    const student = activeStudent();
+    return student ? { id: student.id, role: state.currentUser?.role, token: state.currentUser?.studentToken || state.currentUser?.adminToken } : null;
+  } });
+  void companionExpView.refresh();
+  const exp = companionExpView.snapshot();
+  const totalXp = exp?.totalXp ?? (totalCompleted * 250 + learningDays * 100 + streak * 50);
+  const level = Math.floor(totalXp / 1000) + 1;
+  const levelXp = totalXp % 1000;
   const setText = (selector, value) => {
     const target = panel.querySelector(selector);
     if (target) target.textContent = String(value);
   };
 
   setText("[data-character-level-name]", state.currentUser.name || "同學");
-  setText("[data-character-level-rank]", characterLevelRank(level));
+  setText("[data-character-level-rank]", exp?.title || characterLevelRank(level));
+  const titleButton = panel.querySelector('[data-character-level-rank]');
+  if (titleButton) titleButton.disabled = state.currentUser?.role !== 'student';
   setText("[data-character-level-number]", level);
   setText("[data-character-level-xp-current]", levelXp);
-  setText("[data-character-level-xp-next]", 100);
+  setText("[data-character-level-xp-next]", 1000);
   setText("[data-character-level-week]", weekCompleted);
   setText("[data-character-level-total]", totalCompleted);
   setText("[data-character-level-streak]", streak);
   setText("[data-character-level-days]", learningDays);
-  setText("[data-character-level-reward]", characterLevelReward(level + 1));
+  const nextTitle = EXP_TITLES.find(title => title.level > (exp?.highestLevel || level));
+  setText("[data-character-level-reward]", nextTitle ? `LV. ${nextTitle.level} · ${nextTitle.name}` : '所有稱號已解鎖');
 
   const progress = panel.querySelector("[data-character-level-progress]");
   const fill = panel.querySelector("[data-character-level-progress-fill]");
   progress?.setAttribute("aria-valuenow", String(levelXp));
-  if (fill) fill.style.width = `${levelXp}%`;
+  if (fill) fill.style.width = `${levelXp / 10}%`;
   setCharacterLevelMode(readCharacterLevelMode(), { persist: false });
 }
 

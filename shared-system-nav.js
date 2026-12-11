@@ -272,6 +272,7 @@
     { id: "execution", href: "execution-system.html", zh: "執行動力系統", en: "Execution Psychology" },
     { id: "reading-comprehension", href: "reading-comprehension.html", zh: "閱讀理解學習系統", en: "Reading Comprehension" },
     { id: "eddie-farm", href: "eddie-farm.html", zh: "Edmund Coin System 金幣系統", en: "Edmund Coin System" },
+    { id: "companion-exp", href: "companion-exp-system.html", zh: "Edmund Companian EXP 系統", en: "Edmund Companian EXP system", homepageCard: 94 },
     { id: "country-name-spelling", href: "country-name-spelling.html", zh: "國家名稱拼寫", en: "Country Name Spelling", homepageCard: 68 },
     { id: "speech-curation", href: "speech-curation.html", zh: "名人／偉人演講精選", en: "Speech Curation", homepageCard: 69 },
     { id: "chip-course", href: "chip-course.html", zh: "晶片設計課程", en: "Chip Design Course", homepageCard: 70 },
