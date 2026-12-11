@@ -94,7 +94,6 @@ const SESSION_KEY = "edmund-schedule-session-v1";
 const CHARACTER_LEVEL_TEST_STUDENT_IDS = new Set(["9aa7f9cd-38b9-4c83-8014-b7a36b8d1342"]);
 const CHARACTER_LEVEL_MODE_STORAGE_PREFIX = "edmund-schedule-character-level-mode-v1";
 const CHARACTER_LEVEL_ASSETS = Object.freeze({
-  classic: "schedule-character-level/eddy-level-classic-camera-v2-master.png",
   adventure: "schedule-character-level/eddy-level-adventure-v1.gif",
   "3d": "schedule-character-level/eddy-classic-3d-v1.glb"
 });
@@ -2946,7 +2945,7 @@ async function showCharacter3d(host) {
 
 function setCharacterLevelMode(mode, { persist = true } = {}) {
   if (!canShowCharacterLevel()) return;
-  const normalized = Object.hasOwn(CHARACTER_LEVEL_ASSETS, mode) ? mode : "classic";
+  const normalized = Object.hasOwn(CHARACTER_LEVEL_ASSETS, mode) ? mode : "3d";
   const art = document.querySelector("[data-character-level-art]");
   const image = document.querySelector("[data-character-level-eddy]");
   if (art) art.dataset.characterLevelModeState = normalized;
