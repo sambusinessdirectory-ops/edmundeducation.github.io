@@ -13,6 +13,7 @@ Rules are prospective. Each recorded success consumes a stable server-side high-
 - Writing submissions: one award per nonempty submission, including protection against edit/delete/restore duplicates.
 - Writing practice: correct-count increases per attempt, resolving legacy writing accounts to shared student identities.
 - Reading comprehension: server-graded correct results per attempt/question.
+- Spelling: correct-attempt increases in durable spelling round history.
 - Speaking: one award when the recording reaches ready storage state.
 - Song appreciation: correct-count increases per attempt.
 - Writing structure and six common-expression systems: durable completion identities.
