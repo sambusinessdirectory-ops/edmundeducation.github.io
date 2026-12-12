@@ -1,5 +1,5 @@
 import {mountEntryDraftGuard} from './schedule-entry-draft-guard.mjs?v=20261028-1';
-import { mountHomeworkExp } from './companion-exp-connector.mjs?v=20261212-1';
+import { mountHomeworkExp } from './companion-exp-connector.mjs?v=20261212-rules1';
 import { titleForLevel, EXP_TITLES } from './companion-exp-titles.mjs';
 let companionExpView;
 import { TOPIC_PICKER_TRACKS, TOPIC_PICKER_LEAVES, writingTopicInPickerCategory } from './writing-topic-categories.mjs?v=20261028';
@@ -3016,7 +3016,7 @@ function renderCharacterLevelView() {
   setText("[data-character-level-streak]", streak);
   setText("[data-character-level-days]", learningDays);
   const nextTitle = EXP_TITLES.find(title => title.level > (exp?.highestLevel || level));
-  setText("[data-character-level-reward]", nextTitle ? `LV. ${nextTitle.level} · ${nextTitle.name}` : '所有稱號已解鎖');
+  setText("[data-character-level-reward]", nextTitle ? '?' : '所有稱號已解鎖');
 
   const progress = panel.querySelector("[data-character-level-progress]");
   const fill = panel.querySelector("[data-character-level-progress-fill]");

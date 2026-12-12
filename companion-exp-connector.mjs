@@ -13,7 +13,8 @@ export function openTitlePicker(profile, save) {
     const locked = title.level > profile.highestLevel;
     button.disabled = locked;
     button.setAttribute('aria-pressed', String(profile.selectedTitle === title.id));
-    button.textContent = `${locked ? '🔒 ' : ''}${title.name} · LV. ${title.level}`;
+    button.textContent = locked ? '?' : `${title.name} · LV. ${title.level}`;
+    if (locked) { button.className = 'companion-title-unknown'; button.setAttribute('aria-label', '尚未解鎖的稱號'); }
     button.onclick = async () => {
       if (busy) return;
       busy = true; status.textContent = '正在儲存…';

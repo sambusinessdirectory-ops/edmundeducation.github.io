@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#18263b"><meta name="description" content="Edmund Companian EXP system · 學習等級、經驗及已解鎖稱號。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; connect-src 'self' https://ookkxzgpdclzrrhfmvqx.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>EXP 獲取規則｜EdmundEducation</title>
+  <link rel="canonical" href="https://edmundeducation.com/companion-exp-rules.html">
+  <link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
+  <link rel="stylesheet" href="companion-exp-shared.css?v=20261212-rules1">
+  <link rel="stylesheet" href="companion-exp-system.css?v=20261212-rules1">
+  <link rel="manifest" href="/pwa-manifests/companion-exp.webmanifest">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Companian EXP">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="167x167" href="/assets/icons/apple-touch-icon-167x167.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
+  <link rel="stylesheet" href="/pwa-ui.css">
+  <script defer src="/pwa-register.js"></script>
+</head>
+<body data-system="companion-exp" data-exp-page="rules">
+  <header class="edmund-system-header"><div class="edmund-system-header__inner">
+    <div class="edmund-system-switcher" data-edmund-system-switcher data-system="companion-exp"><button class="edmund-system-switcher__trigger" type="button" data-system-switcher-trigger><img class="edmund-system-switcher__logo" src="apple-touch-icon.png" alt=""><span class="edmund-system-switcher__copy"><strong>EdmundEducation</strong><small>Companian · EXP system</small></span><span aria-hidden="true">⌄</span></button></div>
+    <div class="edmund-system-header__actions"><a href="schedule-system.html">返回功課系統</a></div>
+  </div></header>
+  <main class="exp-main">
+    <section class="exp-hero"><p>YOUR JOURNEY · 你的學習足跡</p><h1>Edmund Companian<br><span>EXP 獲取規則</span></h1><p>設定每個系統的活動獎勵。</p></section>
+    <div class="exp-page-tools"><p id="exp-status" role="status" aria-live="polite"></p><button type="button" id="exp-logout" hidden>登出 EXP 系統</button></div>
+    <nav id="exp-admin-nav" class="exp-admin-nav" aria-label="EXP 管理" hidden><a href="companion-exp-system.html">學生 EXP 管理</a><a href="companion-exp-rules.html" aria-current="page">EXP 獲取規則</a></nav>
+    <section class="exp-card exp-login" id="exp-login"><h2>管理 EXP 獎勵機制</h2><p>使用 EXP 管理員帳戶登入。</p>
+      <form id="exp-login-form"><label>登入身分<select name="role"><option value="admin">EXP 管理員 Administrator</option></select></label><label>帳戶名稱<input name="username" autocomplete="username" required maxlength="100"></label><label>密碼<input name="password" type="password" autocomplete="current-password" required maxlength="200"></label><button type="submit">登入 · Continue</button></form>
+    </section>
+    <section id="exp-student" hidden>
+      <article class="exp-card exp-profile"><p>EDDY · 你的學習夥伴</p><h2 id="exp-student-name"></h2><div class="exp-level-line"><strong id="exp-level"></strong><button type="button" id="exp-title" aria-haspopup="dialog"></button></div><div class="exp-progress-copy"><span>本級經驗</span><strong id="exp-progress-text"></strong></div><progress id="exp-progress" max="1000" value="0"></progress><div class="exp-summary"><div><span>累計經驗</span><strong id="exp-total"></strong></div><div><span>已解鎖稱號</span><strong id="exp-unlocked"></strong></div><div><span>最高到達等級</span><strong id="exp-highest"></strong></div></div><p id="exp-next-title"></p><button type="button" id="exp-refresh">重新整理</button> <a href="schedule-system.html">繼續學習 →</a></article>
+      <article class="exp-card"><h2>經驗從哪裡來？</h2><p>功課目標完成：每項 250 XP · 累計學習日：每日 100 XP · 連續學習日：每日 50 XP。另有各系統活動獎勵，由管理員設定。</p><p>功課系統與本頁使用同一份進度。已獲得的稱號可以隨時切換。</p></article>
+    </section>
+    <section id="exp-admin" hidden><div class="exp-admin-grid">
+      <aside class="exp-card"><h2>學生帳戶</h2><form id="exp-search-form"><label>搜尋姓名<input id="exp-search" maxlength="100" placeholder="輸入學生姓名"></label><button type="submit">搜尋</button></form><div id="exp-students"></div><div class="exp-pagination"><button id="exp-prev" type="button">上一頁</button><button id="exp-next" type="button">下一頁</button></div></aside>
+      <article class="exp-card"><h2 id="exp-edit-name">選擇學生以管理 EXP</h2><form id="exp-edit-form" hidden><p id="exp-current"></p><div class="exp-fields"><label>等級 LV.<input name="level" type="number" min="1" max="1000001" step="1" required></label><label>本級 XP<input name="levelXp" type="number" min="0" max="999" step="1" required></label><label>累計 XP<input name="totalXp" type="number" min="0" max="1000000000" step="1" required></label></div><label>調整原因<input name="reason" maxlength="500" required placeholder="例如：補發課堂經驗"></label><p id="exp-change-preview"></p><button type="submit">儲存此學生的 EXP</button><button id="exp-reload-student" type="button">重新讀取學生</button><p>新的學習經驗會繼續累加；已獲得的稱號會保留。</p></form></article>
+    </div></section>
+    <section id="exp-rules" class="exp-card" hidden>
+      <h2>EXP 獲取規則</h2>
+      <p class="exp-rules-note">設定每項活動可獲得的 EXP，輸入 0 或取消「啟用獎勵」即可暫停。新設定只影響儲存後的新活動，已賺取的 EXP 保持不變。同一項成功記錄不會因重複儲存而再獲獎勵。</p>
+      <p class="exp-rules-note">原有功課目標及學習日獎勵繼續累加。只有系統已記錄的活動才會計算；時間記錄本身不會當作完成題目。</p>
+      <label class="exp-rules-filter">搜尋系統<input id="exp-rules-filter" type="search" placeholder="例如：Flashcards、片語、寫作"></label>
+      <form id="exp-rules-form"><div id="exp-rules-list"></div><p id="exp-rules-empty" hidden>找不到相符的系統。</p>
+        <div class="exp-rules-actions"><button type="submit" id="exp-rules-save" disabled>儲存 EXP 規則</button><button type="button" id="exp-rules-reload">重新讀取</button><span id="exp-rules-count" role="status"></span></div>
+      </form>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.110.8/dist/umd/supabase.js" integrity="sha384-M65KxMm/JqBppck6onbmAgPVMBHrmPCf1L17Q+71EcvI9/VVI8j5cqoxQf6lj6h2" crossorigin="anonymous"></script>
+  <script src="supabase-config.js"></script><script src="shared-system-nav.js?v=20261128-no-transition3"></script>
+  <script type="module" src="companion-exp-system.mjs?v=20261212-rules1"></script>
+</body></html>

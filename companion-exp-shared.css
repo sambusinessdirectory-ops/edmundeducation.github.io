@@ -4,7 +4,8 @@
 .companion-title-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
 .companion-title-dialog button { min-height: 44px; padding: 10px 13px; border: 1px solid #a88a4c; border-radius: 12px; background: #fff6df; color: #422c1b; font: inherit; cursor: pointer; }
 .companion-title-list button[aria-pressed=true] { background: #ffca62; box-shadow: inset 0 0 0 2px #7a4d12; }
-.companion-title-list button:disabled { opacity: .4; cursor: not-allowed; }
+.companion-title-list button:disabled { opacity: 1; cursor: default; }
+.companion-title-list .companion-title-unknown { background: #000; color: #fff; border-color: #363636; font: 700 24px/1.2 Georgia,serif; }
 .character-level-rank-picker { margin: 8px 0 0; padding: 0 0 4px; border: 0; border-bottom: 1px dashed #efcf7780; background: none; color: #efcf77; font-family: inherit; font-weight: 900; font-size: 18px; line-height: 1.4; cursor: pointer; text-align: start; }
 .character-level-rank-picker:disabled { cursor: default; }
 .character-level-badge { text-decoration: none; }
