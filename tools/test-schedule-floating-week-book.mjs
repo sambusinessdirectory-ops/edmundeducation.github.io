@@ -79,5 +79,5 @@ test('keeps safe-area spacing and hides behind the calendar backdrop', () => {
 
 test('cache-busts the centred opening assets together', () => {
   assert.match(html, /schedule-week-book-launcher\.css\?v=20261202-fullpage1/);
-  assert.match(html, /schedule-system\.js\?v=20261212-rules1/);
+  assert.match(html, /schedule-system\.js\?v=20261212-wardrobe1/);
 });
