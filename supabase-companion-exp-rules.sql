@@ -188,6 +188,17 @@ begin
  picked:=coalesce(p.selected_title,(select max(level) from companion_exp.titles where level<=earned));
  return jsonb_build_object('id',p_student,'name',(select name from public.flashcard_students where id=p_student),'totalXp',total,'level',lvl,'levelXp',total%1000,'xpPerLevel',1000,'highestLevel',earned,'selectedTitle',picked,'title',(select name from companion_exp.titles where level=picked),'revision',p.revision,'adjustment',p.adjustment,'connectorXp',extra,'activityXp',activity,'base',b);
 end $$;
-revoke all on function companion_exp.observe(text,uuid,text,bigint,boolean),companion_exp.consume(text,jsonb,boolean),companion_exp.activity_trigger(),companion_exp.manage_rules(uuid,jsonb),public.companion_exp_rules(uuid,jsonb) from public,anon,authenticated;
+-- Spelling has its own durable history rather than learning-portal events.
+create function companion_exp.spelling_activity_trigger() returns trigger language plpgsql security definer set search_path='' as $$
+begin
+ if tg_op='UPDATE' then perform companion_exp.observe('portal-spelling',old.student_id,'spelling-round:'||old.round_id,old.correct_attempts,true); end if;
+ perform companion_exp.observe('portal-spelling',new.student_id,'spelling-round:'||new.round_id,new.correct_attempts,false);
+ return new;
+end $$;
+lock table spelling_private.attempts in share row exclusive mode;
+select companion_exp.observe('portal-spelling',student_id,'spelling-round:'||round_id,correct_attempts,true) from spelling_private.attempts;
+create trigger companion_exp_activity after insert or update on spelling_private.attempts for each row execute function companion_exp.spelling_activity_trigger();
+update companion_exp.rules set activity_name='每次正確拼寫' where key='portal-spelling';
+revoke all on function companion_exp.spelling_activity_trigger(),companion_exp.observe(text,uuid,text,bigint,boolean),companion_exp.consume(text,jsonb,boolean),companion_exp.activity_trigger(),companion_exp.manage_rules(uuid,jsonb),public.companion_exp_rules(uuid,jsonb) from public,anon,authenticated;
 grant execute on function companion_exp.manage_rules(uuid,jsonb),public.companion_exp_rules(uuid,jsonb) to authenticated;
 commit;
