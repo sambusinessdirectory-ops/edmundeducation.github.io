@@ -1,4 +1,4 @@
-import { CHARACTER_LEVEL_ASSETS } from "./schedule-character-wardrobe.mjs?v=20261212-wardrobe1";
+import { CHARACTER_LEVEL_ASSETS } from "./schedule-character-wardrobe.mjs?v=20261212-outfits2";
 import {mountEntryDraftGuard} from './schedule-entry-draft-guard.mjs?v=20261028-1';
 import { mountHomeworkExp } from './companion-exp-connector.mjs?v=20261212-rules1';
 import { titleForLevel, EXP_TITLES } from './companion-exp-titles.mjs';
@@ -2941,7 +2941,7 @@ async function showCharacter3d(host, mode) {
   character3dController = controller;
   character3dProfile = profile;
   try {
-    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261212-wardrobe1");
+    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261212-outfits2");
     if (!controller.signal.aborted) await playEddyIdle(host, asset, controller.signal, studentId);
   } catch (error) {
     if (!controller.signal.aborted) {

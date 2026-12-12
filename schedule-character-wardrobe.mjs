@@ -3,7 +3,7 @@ export const CHARACTER_LEVEL_ASSETS = Object.freeze({
   "3d": {
     modeLabel: "經典模式",
     model: "https://edmund-public-media.edmundeducation.workers.dev/schedule-character-level/wardrobe-v1/classic-eddy.glb",
-    scarf: "https://edmund-public-media.edmundeducation.workers.dev/schedule-character-level/wardrobe-v1/classic-scarf.glb",
+    scarf: "https://edmund-public-media.edmundeducation.workers.dev/schedule-character-level/wardrobe-v1/classic-scarf-v2.glb",
     sweater: "https://edmund-public-media.edmundeducation.workers.dev/schedule-character-level/wardrobe-v1/classic-sweater.glb",
     poster: "schedule-character-level/eddy-classic-3d-v1.webp?v=20261212-posture1",
     cameraTarget: [.0951, .726, .0059],
@@ -11,8 +11,8 @@ export const CHARACTER_LEVEL_ASSETS = Object.freeze({
   },
   adventure: {
     modeLabel: "冒險模式",
-    model: "https://edmund-public-media.edmundeducation.workers.dev/schedule-character-level/wardrobe-v1/upright-eddy.glb",
-    scarf: "https://edmund-public-media.edmundeducation.workers.dev/schedule-character-level/wardrobe-v1/upright-scarf.glb",
+    model: "https://edmund-public-media.edmundeducation.workers.dev/schedule-character-level/wardrobe-v1/upright-eddy-v2.glb",
+    scarf: "https://edmund-public-media.edmundeducation.workers.dev/schedule-character-level/wardrobe-v1/upright-scarf-v2.glb",
     sweater: "https://edmund-public-media.edmundeducation.workers.dev/schedule-character-level/wardrobe-v1/upright-sweater.glb",
     poster: "schedule-character-level/eddy-upright-3d-v1.webp?v=20261212-posture1",
     cameraTarget: [.049, .671, -.110],
@@ -22,6 +22,7 @@ export const CHARACTER_LEVEL_ASSETS = Object.freeze({
 
 export const SCARVES = [
   { id: "none", label: "不戴圍巾" },
+  { id: "christmas", label: "聖誕圍巾", material: "Original Christmas" },
   { id: "oat-mist", label: "燕麥霧灰", material: "Oat & Mist" },
   { id: "plum-lilac", label: "深紫丁香", material: "Plum & Lilac" },
   { id: "black-cream", label: "墨黑奶油", material: "Black & Cream" },
@@ -43,19 +44,37 @@ const outfits = new Map();
 function cleanOutfit(value) {
   return { scarf: SCARVES.some(s => s.id === value?.scarf) ? value.scarf : "none", sweater: value?.sweater === true };
 }
-function outfitKey(studentId) { return `edmund-schedule-character-outfit-v1:${studentId}`; }
-function readOutfit(studentId) {
-  if (outfits.has(studentId)) return outfits.get(studentId);
-  try { return cleanOutfit(JSON.parse(localStorage.getItem(outfitKey(studentId)))); }
-  catch { return cleanOutfit(null); }
-}
-function saveOutfit(studentId, outfit) {
-  outfits.set(studentId, outfit);
-  try { localStorage.setItem(outfitKey(studentId), JSON.stringify(outfit)); }
-  catch { /* Keep the outfit for this visit when browser storage is unavailable. */ }
+function outfitKey(studentId, mode) {
+  return `edmund-schedule-character-outfit-v2:${mode}:${studentId}`;
 }
 
-export function mountPortraitControls(stage, { studentId, asset, clips, play, dress, signal }) {
+export function readOutfit(studentId, mode) {
+  const key = outfitKey(studentId, mode);
+  if (outfits.has(key)) return outfits.get(key);
+  try {
+    const saved = localStorage.getItem(key);
+    if (saved !== null) return cleanOutfit(JSON.parse(saved));
+    const legacy = localStorage.getItem(`edmund-schedule-character-outfit-v1:${studentId}`);
+    if (legacy !== null) {
+      const inherited = cleanOutfit(JSON.parse(legacy));
+      saveOutfit(studentId, mode, inherited);
+      return inherited;
+    }
+  } catch { /* A missing or unreadable preference opens the default outfit. */ }
+  return cleanOutfit(null);
+}
+
+export function saveOutfit(studentId, mode, outfit) {
+  const key = outfitKey(studentId, mode);
+  try {
+    localStorage.setItem(key, JSON.stringify(outfit));
+    outfits.delete(key);
+  } catch {
+    outfits.set(key, outfit);
+  }
+}
+
+export function mountPortraitControls(stage, { studentId, mode, asset, clips, play, dress, signal }) {
   const toolbar = stage.querySelector("[data-eddy-tools]");
   const status = stage.querySelector("[data-eddy-status]");
   const sweater = toolbar.querySelector("[data-eddy-sweater]");
@@ -64,7 +83,7 @@ export function mountPortraitControls(stage, { studentId, asset, clips, play, dr
   const scarfList = toolbar.querySelector("[data-eddy-scarf-list]");
   const emoteList = toolbar.querySelector("[data-eddy-emote-list]");
   let opened = null, revision = 0;
-  let applied = cleanOutfit(null), desired = readOutfit(studentId);
+  let applied = cleanOutfit(null), desired = readOutfit(studentId, mode);
   const panel = trigger => document.getElementById(trigger.getAttribute("aria-controls"));
 
   function makeButton(text) {
@@ -106,7 +125,7 @@ export function mountPortraitControls(stage, { studentId, asset, clips, play, dr
       await dress(next);
       if (request !== revision || signal.aborted) return;
       applied = next;
-      if (persist) saveOutfit(studentId, applied);
+      if (persist) saveOutfit(studentId, mode, applied);
       status.textContent = "";
     } catch (error) {
       if (request !== revision || signal.aborted) return;
