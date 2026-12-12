@@ -1,4 +1,4 @@
-import { CHARACTER_LEVEL_ASSETS, SCARVES, emotesFor } from "../schedule-character-wardrobe.mjs";
+import { CHARACTER_LEVEL_ASSETS, SCARVES, emotesFor, readOutfit, saveOutfit } from "../schedule-character-wardrobe.mjs";
 import assert from "node:assert/strict";
 import { access, readFile } from "node:fs/promises";
 
@@ -46,8 +46,32 @@ assert.match(html, /data-eddy-picker="emotes"[^>]+aria-controls="eddy-emotes"/);
 assert.match(html, /data-eddy-picker="scarves"[^>]+aria-controls="eddy-scarves"/);
 assert.match(html, /data-eddy-sweater[^>]+aria-pressed="false"/);
 assert.match(html, /data-eddy-tools hidden/);
-assert.equal(new Set(SCARVES.map(s => s.id)).size, 5);
+assert.equal(new Set(SCARVES.map(s => s.id)).size, 6);
+assert(SCARVES.some(s => s.id === "christmas" && s.material === "Original Christmas"));
+assert(styles.includes('[data-swatch="christmas"]'));
 assert.deepEqual(emotesFor(["Idle","NewGesture"]).map(x => x.label), ["New Gesture"]);
+
+const stored = new Map();
+Object.defineProperty(globalThis, "localStorage", { configurable: true, value: {
+  getItem: key => stored.get(key) ?? null,
+  setItem: (key, value) => stored.set(key, value)
+} });
+const inherited = { scarf: "oat-mist", sweater: true };
+const festive = { scarf: "christmas", sweater: false };
+const plain = { scarf: "none", sweater: false };
+stored.set("edmund-schedule-character-outfit-v1:student-a", JSON.stringify(inherited));
+assert.deepEqual(readOutfit("student-a", "3d"), inherited);
+saveOutfit("student-a", "3d", festive);
+assert.deepEqual(readOutfit("student-a", "adventure"), inherited);
+saveOutfit("student-a", "adventure", plain);
+assert.deepEqual(readOutfit("student-a", "3d"), festive);
+assert.deepEqual(readOutfit("student-a", "adventure"), plain);
+assert.deepEqual(readOutfit("student-b", "3d"), plain);
+assert.deepEqual(readOutfit("student-b", "adventure"), plain);
+Object.defineProperty(globalThis, "localStorage", { configurable: true, get() { throw new Error("Storage unavailable"); } });
+saveOutfit("private-session", "adventure", festive);
+assert.deepEqual(readOutfit("private-session", "adventure"), festive);
+assert.deepEqual(readOutfit("private-session", "3d"), plain);
 
 for (const [mode, asset] of Object.entries(CHARACTER_LEVEL_ASSETS)) {
   const expected = mode === "3d" ? ["HappyDance", "HappyJump", "ForehoofWave"] : ["HypeCheer", "VictoryJump"];
@@ -59,6 +83,20 @@ for (const [mode, asset] of Object.entries(CHARACTER_LEVEL_ASSETS)) {
   assert(body.materials.some(m => m.extras?.eddyCoveredBySweater && !m.alphaMode), "Uncovered fur must be visible without the sweater");
   assert.deepEqual(body.materials.find(m => m.extras?.eddyCoveredBySweater).pbrMetallicRoughness,
     body.materials.find(m => m.name === "Eddy · Coat").pbrMetallicRoughness, "Removing the sweater must restore Eddy’s coat colour");
+  if (mode === "adventure") {
+    const reference = await glb("schedule-character-level/eddy-upright-3d-v1.glb");
+    const originalCoat = reference.materials.find(m => m.name === "Eddy · Coat");
+    const fur = body.meshes.flatMap(mesh => mesh.primitives).filter(primitive => {
+      const mat = body.materials[primitive.material];
+      return mat.name === "Eddy · Coat" || mat.extras?.eddyCoveredBySweater;
+    });
+    assert.equal(fur.length, 2);
+    for (const { material, attributes } of fur) {
+      assert.deepEqual(body.materials[material].pbrMetallicRoughness, originalCoat.pbrMetallicRoughness);
+      assert.equal(body.accessors[attributes.COLOR_0]?.count, body.accessors[attributes.POSITION].count,
+        "Both sections of the articulated fur must carry the original painted pigment on every vertex");
+    }
+  }
   const idle = body.animations.find(a => a.name === "Idle");
   assert(idle.channels.some(({ target }) => target.path === "weights"), "The face must blink");
   if (mode === "adventure") assert(idle.channels.some(({ target }) => body.nodes[target.node].name === "Hand.R"));
@@ -73,10 +111,20 @@ for (const [mode, asset] of Object.entries(CHARACTER_LEVEL_ASSETS)) {
       assert.equal(part.accessors[a.output].count, part.accessors[a.input].count * part.meshes[0].weights.length);
     }
   }
-  assert.deepEqual(scarf.extensions.KHR_materials_variants.variants.map(v => v.name), SCARVES.filter(s => s.material).map(s => s.material));
+  const variantNames = scarf.extensions.KHR_materials_variants.variants.map(v => v.name);
+  assert.deepEqual([...variantNames].sort(), SCARVES.filter(s => s.material).map(s => s.material).sort());
+  const christmas = variantNames.indexOf("Original Christmas");
+  const christmasMaterials = scarf.meshes[0].primitives.map(primitive => {
+    const mapping = primitive.extensions.KHR_materials_variants.mappings.find(row => row.variants.includes(christmas));
+    return scarf.materials[mapping.material];
+  });
+  const yarn = christmasMaterials[0].pbrMetallicRoughness.baseColorTexture;
+  assert.equal(scarf.images[scarf.textures[yarn.index].source].name, "Christmas-wool");
+  assert.equal(christmasMaterials[0].normalTexture.texCoord, 1);
+  assert.deepEqual(christmasMaterials.slice(1).map(m => m.name), ["Fringe • Cranberry", "Fringe • Warm ivory", "Fringe • Pine"]);
   assert(scarf.meshes[0].extras.targetNames.includes("Over sweater"));
   for (const primitive of scarf.meshes[0].primitives) {
-    assert.deepEqual(primitive.extensions.KHR_materials_variants.mappings.flatMap(row => row.variants).sort(), [0,1,2,3]);
+    assert.deepEqual(primitive.extensions.KHR_materials_variants.mappings.flatMap(row => row.variants).sort(), variantNames.map((_, index) => index));
   }
   assert(sweater.materials.some(m => m.name.includes("chest intarsia") && m.pbrMetallicRoughness.baseColorTexture));
 }
