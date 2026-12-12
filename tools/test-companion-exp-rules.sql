@@ -2,7 +2,7 @@
 begin;
 do $$
 declare sid uuid:=gen_random_uuid(); actor uuid:=gen_random_uuid(); token uuid:=gen_random_uuid(); aid uuid:=gen_random_uuid();
- essay uuid:=gen_random_uuid(); attempt text:=gen_random_uuid()::text; snap jsonb; rules jsonb; revision bigint; expected bigint:=0; actual bigint; blocked boolean; sample public.phrasal_verb_system_attempts%rowtype; copy_id uuid;
+ essay uuid:=gen_random_uuid(); spelling_round uuid:=gen_random_uuid(); attempt text:=gen_random_uuid()::text; snap jsonb; rules jsonb; revision bigint; expected bigint:=0; actual bigint; blocked boolean; sample public.phrasal_verb_system_attempts%rowtype; copy_id uuid;
 begin
  insert into public.flashcard_students(id,name,password_hash) values(sid,'EXP rules regression '||sid,'unused-test-hash');
  insert into companion_exp.admin_accounts(id,name,password_hash) values(aid,'EXP rules regression '||aid,'unused-test-hash');
@@ -15,6 +15,12 @@ begin
  insert into public.writing_submissions(id,student_id,topic,answer,word_count) values(essay,sid,'Regression','Test essay',2);
  update public.writing_submissions set answer='Changed essay',word_count=2 where id=essay;
  expected:=50;
+ update companion_exp.rules set xp=11,enabled=true where key='portal-spelling';
+ insert into spelling_private.attempts(student_id,round_id,started_at,selected_count,required_correct,total_attempts,correct_attempts,display_mode,difficulty,frequency)
+ values(sid,spelling_round,now(),5,5,2,2,'slots',50,1);
+ update spelling_private.attempts set correct_attempts=2 where student_id=sid and round_id=spelling_round;
+ update spelling_private.attempts set total_attempts=3,correct_attempts=3 where student_id=sid and round_id=spelling_round;
+ expected:=expected+33;
  insert into flashcard_integrity.attempt_records(student_id,attempt_id,payload,payload_checksum,answered_count) values(sid,attempt,'{"green":1}', 'fixture',1);
  update flashcard_integrity.attempt_records set payload='{"green":2}',answered_count=2 where student_id=sid and attempt_id=attempt;
  update flashcard_integrity.attempt_records set payload='{"green":2}' where student_id=sid and attempt_id=attempt;
