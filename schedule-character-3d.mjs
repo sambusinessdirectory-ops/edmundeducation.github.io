@@ -4,7 +4,7 @@ import {
 } from "./vendor/three/three.module.js";
 import { MeshoptDecoder } from "./schedule-character-level/wardrobe-v1/meshopt-decoder.mjs";
 import { GLTFLoader } from "./vendor/three/loaders/GLTFLoader.js";
-import { mountPortraitControls, SCARVES } from "./schedule-character-wardrobe.mjs?v=20261212-wardrobe1";
+import { mountPortraitControls, SCARVES } from "./schedule-character-wardrobe.mjs?v=20261212-outfits2";
 
 const yaw = 33.4 * Math.PI / 180;
 const elevation = 5.5 * Math.PI / 180;
@@ -137,7 +137,7 @@ export async function playEddyIdle(host, asset, signal, studentId) {
   const body = await loadPart(asset.model, signal);
   if (signal.aborted) { body.dispose(); return; }
   const art = host.closest("[data-character-level-art]");
-  const stage = art.closest(".character-level-stage");
+  const stage = art?.closest(".character-level-stage");
   const lifetime = new AbortController();
   const alive = lifetime.signal;
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -171,10 +171,10 @@ export async function playEddyIdle(host, asset, signal, studentId) {
     renderer.domElement.setAttribute("aria-hidden", "true");
     renderer.domElement.addEventListener("webglcontextlost", () => {
       close();
-      art.toggleAttribute("data-eddy-fallback", true);
+      art?.toggleAttribute("data-eddy-fallback", true);
     }, { signal: alive });
     host.append(renderer.domElement);
-    art.removeAttribute("data-eddy-fallback");
+    art?.removeAttribute("data-eddy-fallback");
 
     const scene = new Scene();
     const target = new Vector3(...asset.cameraTarget);
@@ -292,7 +292,12 @@ export async function playEddyIdle(host, asset, signal, studentId) {
     document.addEventListener("visibilitychange", syncPlayback, { signal: alive });
     host.dataset.playing = "Idle";
     fit();
-    mountPortraitControls(stage, { studentId, asset, clips: [...body.actions.keys()], play, dress, signal: alive });
+    if (stage && studentId) {
+      mountPortraitControls(stage, {
+        studentId, mode: art.dataset.characterLevelModeState, asset,
+        clips: [...body.actions.keys()], play, dress, signal: alive
+      });
+    }
     syncPlayback();
   } catch (error) {
     close();

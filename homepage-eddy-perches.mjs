@@ -31,7 +31,7 @@ const observer = new IntersectionObserver(async entries => {
     perch.started = true;
     observer.unobserve(perch.target);
     try {
-      const { playEddyIdle } = await import('./schedule-character-3d.mjs?v=20261212-posture1');
+      const { playEddyIdle } = await import('./schedule-character-3d.mjs?v=20261212-outfits2');
       if (!lifetime.signal.aborted) await playEddyIdle(perch.host, perch.asset, lifetime.signal);
     } catch (error) { if (!lifetime.signal.aborted) console.warn('Homepage Eddy could not start.', error); }
   }

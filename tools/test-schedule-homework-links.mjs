@@ -1121,7 +1121,7 @@ assert.match(scheduleJs, /schedule-homework-links\.mjs\?v=20261202-spelling-home
 assert.match(scheduleJs, /schedule-homework-export\.mjs\?v=20261121-module-links1/, "Homework export cache key is stale");
 assert.match(scheduleHtml, /data-spelling-homework-options/, "Spelling Homework mode controls must be present");
 assert.match(scheduleJs, /function configuredSpellingHomeworkResource\(/, "Spelling Homework selection must build an exact mode link");
-assert.match(scheduleHtml, /schedule-system\.js\?v=20261212-wardrobe1/, "Schedule application cache key is stale");
+assert.match(scheduleHtml, /schedule-system\.js\?v=20261212-outfits2/, "Schedule application cache key is stale");
 assert.match(hotKeysHtml, /schedule-homework-hotkeys-admin\.js\?v=20261202-spelling-homework1/, "Homework Hot Keys application cache key is stale");
 assert.match(hotKeysJs, /schedule-homework-links\.mjs\?v=20261202-spelling-homework1/, "Homework Hot Keys helper cache key is stale");
 assert.match(scheduleJs, /homeworkLinkContent\(link, resource, isDownload\)/, "homework links should render a consistent vector icon");
