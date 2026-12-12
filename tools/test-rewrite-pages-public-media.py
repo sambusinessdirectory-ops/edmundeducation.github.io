@@ -34,6 +34,17 @@ class RewritePublicMediaTests(unittest.TestCase):
             "sentence-celeste/celeste-sentence-lab.gif": [0, 14, 4, "image/gif", "oid4"],
         }}))
 
+    def test_indexed_avatar_models_use_the_media_worker(self):
+        model = "schedule-character-level/wardrobe-v1/classic-scarf.glb"
+        index = json.loads(self.index.read_text())
+        index["entries"][model] = [0, 20, 4, "model/gltf-binary", "model-oid"]
+        self.index.write_text(json.dumps(index))
+        module = self.site / "schedule-character-wardrobe.mjs"
+        module.write_text(f'const scarf = "{model}"; const poster = "unindexed.glb";')
+        rewrite.rewrite(self.site, self.index, rewrite.DEFAULT_ORIGIN)
+        self.assertIn(f'"{rewrite.DEFAULT_ORIGIN}/{model}"', module.read_text())
+        self.assertIn('"unindexed.glb"', module.read_text())
+
     def test_audio_uses_immutable_origin_while_other_media_uses_worker(self):
         page = self.site / "lesson" / "index.html"
         page.write_text("""<meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src 'self'">

@@ -41,13 +41,16 @@ def main():
     parser.add_argument("--wrangler", required=True)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    def files(roots):
-        return subprocess.check_output(["git", "ls-tree", "-rz", args.snapshot, "--", *roots]).split(b"\0")
+    def files(roots, ref=args.snapshot):
+        return subprocess.check_output(["git", "ls-tree", "-rz", ref, "--", *roots]).split(b"\0")
     # Keep the original packs stable when additional course families are mirrored.
     art = [line for line in subprocess.check_output(["git", "ls-tree", "-z", args.snapshot]).split(b"\0")
            if b"\teddy-" in line and line.endswith(b".png")]
+    # Wardrobe binaries live in source control after their verified Pages replicas are pruned.
+    wardrobe_root = "schedule-character-level/wardrobe-v1"
+    wardrobe = [line for line in files([wardrobe_root], "HEAD") if line.endswith(b".glb")]
     rows = (files(ROOTS) + [b"boundary"] + files(COURSE_MEDIA)
-            + [b"boundary"] + art)
+            + [b"boundary"] + art + [b"boundary"] + wardrobe)
     entries = {}
     jobs = []
     with tempfile.TemporaryDirectory() as work:
@@ -68,7 +71,8 @@ def main():
                 continue
             header, raw_path = line.split(b"\t",1)
             path = Path(raw_path.decode())
-            if path.suffix.lower() not in EXTENSIONS:
+            wardrobe_model = path.parent.as_posix() == wardrobe_root and path.suffix.lower() == ".glb"
+            if path.suffix.lower() not in EXTENSIONS and not wardrobe_model:
                 continue
             oid = header.split()[2].decode()
             # Source readers may differ from their generated published files.
@@ -81,7 +85,8 @@ def main():
                 raise ValueError(f"Working file differs from deployed snapshot: {path}")
             if data and len(data)+len(content)>LIMIT:
                 finish()
-            entries[str(path)] = [len(jobs),len(data),len(content),mimetypes.guess_type(path)[0] or "application/octet-stream", oid]
+            mime = "model/gltf-binary" if wardrobe_model else mimetypes.guess_type(path)[0] or "application/octet-stream"
+            entries[str(path)] = [len(jobs),len(data),len(content),mime, oid]
             data.extend(content)
         if data:
             finish()

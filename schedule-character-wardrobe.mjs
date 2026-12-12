@@ -1,17 +1,23 @@
-const MODEL_DIR = "schedule-character-level/wardrobe-v1";
-function portrait(stem, modeLabel, cameraTarget, viewHeight) {
-  return {
-    model: `${MODEL_DIR}/${stem}-eddy.glb`,
-    scarf: `${MODEL_DIR}/${stem}-scarf.glb`,
-    sweater: `${MODEL_DIR}/${stem}-sweater.glb`,
-    poster: `schedule-character-level/eddy-${stem}-3d-v1.webp?v=20261212-posture1`,
-    modeLabel, cameraTarget, viewHeight
-  };
-}
-
+// The Pages publisher rewrites indexed media URLs to the school’s verified media origin.
 export const CHARACTER_LEVEL_ASSETS = Object.freeze({
-  "3d": portrait("classic", "經典模式", [.0951, .726, .0059], 1.74),
-  adventure: portrait("upright", "冒險模式", [.049, .671, -.110], 1.54)
+  "3d": {
+    modeLabel: "經典模式",
+    model: "schedule-character-level/wardrobe-v1/classic-eddy.glb",
+    scarf: "schedule-character-level/wardrobe-v1/classic-scarf.glb",
+    sweater: "schedule-character-level/wardrobe-v1/classic-sweater.glb",
+    poster: "schedule-character-level/eddy-classic-3d-v1.webp?v=20261212-posture1",
+    cameraTarget: [.0951, .726, .0059],
+    viewHeight: 1.74
+  },
+  adventure: {
+    modeLabel: "冒險模式",
+    model: "schedule-character-level/wardrobe-v1/upright-eddy.glb",
+    scarf: "schedule-character-level/wardrobe-v1/upright-scarf.glb",
+    sweater: "schedule-character-level/wardrobe-v1/upright-sweater.glb",
+    poster: "schedule-character-level/eddy-upright-3d-v1.webp?v=20261212-posture1",
+    cameraTarget: [.049, .671, -.110],
+    viewHeight: 1.54
+  }
 });
 
 export const SCARVES = [
