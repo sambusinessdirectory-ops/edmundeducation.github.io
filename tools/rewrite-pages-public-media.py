@@ -14,7 +14,7 @@ from urllib.parse import quote, unquote, urlsplit
 DEFAULT_ORIGIN = "https://edmund-public-media.edmundeducation.workers.dev"
 DEFAULT_NEURAL_AUDIO_ORIGIN = "https://edmund-neural-audio.edmundeducation.workers.dev"
 TEXT_EXTENSIONS = {".html", ".css", ".js", ".mjs", ".cjs", ".json", ".webmanifest", ".xml", ".svg", ".txt"}
-MEDIA_EXTENSIONS = "mp3|wav|m4a|ogg|webp|jpg|jpeg|png|pdf|mp4|gif|ttf"
+MEDIA_EXTENSIONS = "mp3|wav|m4a|ogg|webp|jpg|jpeg|png|pdf|mp4|gif|ttf|glb"
 AUDIO_EXTENSIONS = {".mp3", ".wav", ".m4a", ".ogg"}
 QUOTED_URL = re.compile(
     rf"(?P<quote>[\"'`])(?P<url>[^\"'`\r\n]+?\.(?:{MEDIA_EXTENSIONS})(?:[?#][^\"'`\r\n]*)?)(?P=quote)",
