@@ -21,6 +21,7 @@ const customApps = Object.freeze({
   idioms: { name: "Edmund 英文成語", page: "idiom-system.html" }
 });
 const associatedPasswordPages = Object.freeze({
+  "companion-exp-rules.html": "companion-exp",
   "advanced-native.html": "advanced-native",
   "essay-memorization.html": "writing",
   "essay-memory-recordings.html": "writing",

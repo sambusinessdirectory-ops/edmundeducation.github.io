@@ -21,4 +21,13 @@ input,select { min-width: 0; width: 100%; padding: 12px; border: 1px solid #bdc8
 .exp-summary { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }.exp-summary>div { background: #ffffff12; padding: 16px; border: 1px solid #ffffff24; border-radius: 16px; }.exp-summary span,.exp-summary strong { display: block; }.exp-summary strong { margin-top: 8px; font-size: 25px; color: var(--gold); }
 .exp-admin-grid { display: grid; grid-template-columns: minmax(260px,.7fr) minmax(0,1.3fr); gap: 22px; } #exp-students { display: grid; gap: 8px; margin-top: 20px; max-height: 60dvh; overflow: auto; } #exp-students button { text-align: left; background: #edf4f3; color: #21434c; border-color: #c4d5d2; }.exp-pagination { display:flex; justify-content:space-between; gap: 12px; margin-top: 18px; }
 .exp-fields { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; } #exp-change-preview { color: #835316; font-weight: 700; }
+.exp-admin-nav { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 22px; }
+.exp-admin-nav a { border: 1px solid #b69b60; border-radius: 14px; padding: 12px 18px; text-decoration: none; background: #fffaf2; font-weight: 700; }
+.exp-admin-nav a[aria-current=page] { background: #f8d383; color: #3c291b; }
+.exp-rule-row { display: grid; grid-template-columns: minmax(0,1fr) 130px 130px; align-items: center; gap: 20px; padding: 22px 0; border-bottom: 1px solid #d8ceb7; }
+.exp-rule-row h3 { margin: 0 0 7px; font-size: 19px; overflow-wrap: anywhere; }.exp-rule-row p { margin: 0; color: #5b656c; }.exp-rule-row label { margin: 0; }
+.exp-rule-toggle { display: flex; align-items: center; gap: 9px; }.exp-rule-toggle input { width: 22px; height: 22px; accent-color: #ad7922; }
+.exp-rules-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; position: sticky; bottom: 0; background: #fffaf2f5; padding: 18px 0 8px; border-top: 1px solid #c5ba9d; }
+.exp-rules-note { line-height: 1.7; }.exp-rules-filter { max-width: 480px; }
+@media(max-width:600px) { .exp-rule-row { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 14px; }.exp-rule-row>div { grid-column: 1 / -1; } }
 @media(max-width:760px) { .exp-admin-grid { grid-template-columns: 1fr; }.exp-fields { grid-template-columns: 1fr; }.exp-summary { gap: 7px; }.exp-summary>div { padding: 12px 8px; }.exp-summary span { font-size: 12px; }.exp-hero { padding-top: 35px; min-height: 260px; } }

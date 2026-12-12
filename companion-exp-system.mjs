@@ -1,9 +1,11 @@
 import { EXP_TITLES } from './companion-exp-titles.mjs';
-import { openTitlePicker } from './companion-exp-connector.mjs?v=20261212-1';
+import { openTitlePicker } from './companion-exp-connector.mjs?v=20261212-rules1';
+import { mountRulesEditor } from './companion-exp-rules.mjs?v=20261212-rules1';
 const $ = id => document.getElementById(`exp-${id}`);
 const config = window.EDMUND_SUPABASE;
 const client = window.supabase.createClient(config.url, config.anonKey, { auth: { persistSession: true, detectSessionInUrl: false } });
 const adminKey = 'edmund-companion-exp-admin-v1';
+const rulesPage = document.body.dataset.expPage === 'rules';
 let adminToken = sessionStorage.getItem(adminKey) || '', profile = null, student = null, offset = 0, count = 0, epoch = 0;
 const status = message => { $('status').textContent = message || ''; };
 const number = value => Number(value).toLocaleString('en-HK');
@@ -16,8 +18,11 @@ async function rpc(name, args) {
   return data;
 }
 function view(role) {
-  $('login').hidden = role !== 'login'; $('student').hidden = role !== 'student'; $('admin').hidden = role !== 'admin'; $('logout').hidden = role === 'login';
+  $('login').hidden = role !== 'login'; $('student').hidden = role !== 'student'; $('admin').hidden = role !== 'admin' || rulesPage; $('logout').hidden = role === 'login';
+  $('admin-nav').hidden = role !== 'admin';
+  if ($('rules')) $('rules').hidden = role !== 'admin' || !rulesPage;
 }
+const rulesEditor = rulesPage ? mountRulesEditor({ request: changes => rpc('companion_exp_rules', { p_token: adminToken, ...(changes ? { p_changes: changes } : {}) }), status }) : null;
 function studentSession() { const s = window.EdmundSystemNav?.getStudentSession?.(); return s?.role === 'student' && !s.impersonatedByAdmin ? s : null; }
 function renderStudent() {
   $('student-name').textContent = `${profile.name} 的學習旅程`;
@@ -26,9 +31,10 @@ function renderStudent() {
   $('total').textContent = `${number(profile.totalXp)} XP`; $('highest').textContent = `LV. ${number(profile.highestLevel)}`;
   const unlocked = EXP_TITLES.filter(t => t.level <= profile.highestLevel); $('unlocked').textContent = `${unlocked.length} / ${EXP_TITLES.length}`;
   const next = EXP_TITLES.find(t => t.level > profile.highestLevel);
-  $('next-title').textContent = next ? `下一個稱號：LV. ${next.level} · ${next.name}` : '所有稱號已解鎖！';
+  $('next-title').textContent = next ? '下一個稱號：?' : '所有稱號已解鎖！';
 }
 async function showStudent() {
+  if (rulesPage) { view('login'); return; }
   student = studentSession(); if (!student) { view('login'); return; }
   const run = ++epoch, result = await rpc('companion_exp_student', { p_token: student.token });
   if (run !== epoch) return;
@@ -36,6 +42,7 @@ async function showStudent() {
 }
 async function admin(action, payload = {}) { return rpc('companion_exp_admin', { p_token: adminToken, p_action: action, p_payload: payload }); }
 async function search() {
+  if (rulesPage) { await rulesEditor.load(); view('admin'); return; }
   const run = ++epoch;
   $('students').textContent = '正在搜尋…';
   const result = await admin('search', { query: $('search').value.trim(), offset });

@@ -334,6 +334,7 @@
     "[homework-release]": [
       "companion-exp-*",
       "supabase-companion-exp.sql",
+      "supabase-companion-exp-rules.sql",
       "docs/companion-exp.md",
       "tools/test-companion-exp*",
       "assets/model-essays/**",
