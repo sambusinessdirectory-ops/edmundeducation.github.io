@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="eddy-schedule-homework-completion-dialogue.css?v=20261025-five1">
   <link rel="stylesheet" href="eddy-schedule-two-day-dialogue.css?v=20261026-1">
   <link rel="stylesheet" href="eddy-schedule-return-dialogue.css?v=20261026-1">
-  <link rel="stylesheet" href="schedule-character-level.css?v=20261212-posture1">
+  <link rel="stylesheet" href="schedule-character-level.css?v=20261212-wardrobe1">
   <link rel="stylesheet" href="companion-exp-shared.css?v=20261212-rules1">
   <script defer src="/pwa-register.js"></script>
   <style>
@@ -2614,10 +2614,30 @@
             <div class="character-level-3d" data-character-level-3d role="img" aria-label="3D Eddy 學習夥伴">
             </div>
           </div>
-          <div class="character-level-actions" data-character-actions role="group" aria-label="Eddy 動作" hidden>
-            <button type="button" data-character-action="HappyJump">跳一下</button>
-            <button type="button" data-character-action="ForehoofWave">揮揮蹄</button>
+          <div class="eddy-tools" data-eddy-tools hidden>
+            <div class="eddy-tools-actions">
+              <button type="button" class="eddy-tool" data-eddy-picker="emotes" aria-label="Eddy 動作" title="Eddy 動作" aria-controls="eddy-emotes" aria-expanded="false">
+                <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><circle cx="20.4" cy="6.2" r="3.1"/><path d="M18.5 10.2c1.3-.7 3-.4 4.1.5l3.1 2.8 1.2-3.7c.4-1.5 2.7-.9 2.3.6l-1.4 5.7c-.3 1.2-1.5 1.7-2.5 1.1l-4.1-2.6-1.8 5.2 2.6 3.1c.3.4.4.9.4 1.4l-.6 5.4c-.1 2-3 1.8-3-.2v-4.7l-3.5-3.3-3.6 3.7-3.1 4.8c-1.1 1.8-3.7.2-2.6-1.6l2.9-5.3 4.1-5.5 1.6-5.2-4.4-.9L3.9 7.4c-1.4-.9-.2-3 1.3-2.2l6.7 3.5 6.6 1.5Z"/></svg>
+              </button>
+              <div id="eddy-emotes" class="eddy-picker eddy-emotes" role="group" aria-labelledby="eddy-emotes-title" hidden>
+                <strong id="eddy-emotes-title" data-eddy-emote-title></strong>
+                <div data-eddy-emote-list></div>
+              </div>
+            </div>
+            <div class="eddy-tools-outfit" role="group" aria-label="Eddy 衣櫥">
+              <button type="button" class="eddy-tool" data-eddy-picker="scarves" aria-label="選擇圍巾" title="選擇圍巾" aria-controls="eddy-scarves" aria-expanded="false">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7c2-3 13-3 16 0l-1 5c-1 3-13 4-16 0Z"/><path d="M8 7c2 3 12 3 16 0M10 14l-3 8 6 2 4-9m1 0 2 10 6-1-3-12M8 23l-1 3m4-2-1 3m11-2v3m3-4 1 3M9 18l5 2m6 0 5-1"/></svg>
+              </button>
+              <button type="button" class="eddy-tool" data-eddy-sweater aria-label="Edmund Education 針織毛衣" title="Edmund Education 針織毛衣" aria-pressed="false">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 6-4 2-5 8 5 3 3-4v12h12V15l3 4 5-3-5-8-4-2c-2 4-8 4-10 0Z"/><path d="M11 6c1 7 9 7 10 0M10 24.5h12M4 14l4.5 3m15-1L28 14"/></svg>
+              </button>
+              <div id="eddy-scarves" class="eddy-picker eddy-scarves" role="group" aria-labelledby="eddy-scarves-title" hidden>
+                <strong id="eddy-scarves-title">圍巾款式</strong>
+                <div data-eddy-scarf-list></div>
+              </div>
+            </div>
           </div>
+          <div class="eddy-stage-status" data-eddy-status role="status" aria-live="polite"></div>
           <div class="character-level-mode" role="group" aria-label="Eddy 造型">
             <button type="button" data-character-level-mode="3d" aria-pressed="true">經典模式</button>
             <button type="button" data-character-level-mode="adventure" aria-pressed="false">冒險模式</button>
@@ -3042,7 +3062,7 @@
   <script defer src="eddy-schedule-incomplete-dialogue.js?v=20261127-sounds4"></script>
   <script defer src="eddy-schedule-self-rating-dialogue.js?v=20261101-motivation1"></script>
   <script defer src="eddy-schedule-return-dialogue.js?v=20261111-media1"></script>
-  <script type="module" src="schedule-system.js?v=20261212-rules1"></script>
+  <script type="module" src="schedule-system.js?v=20261212-wardrobe1"></script>
   <script src="student-activity-log.js?v=20260910-1"></script>
   <script defer src="schedule-toolbar.js?v=20261028-1"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>

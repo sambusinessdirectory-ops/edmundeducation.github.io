@@ -1,3 +1,4 @@
+import { CHARACTER_LEVEL_ASSETS } from "./schedule-character-wardrobe.mjs?v=20261212-wardrobe1";
 import {mountEntryDraftGuard} from './schedule-entry-draft-guard.mjs?v=20261028-1';
 import { mountHomeworkExp } from './companion-exp-connector.mjs?v=20261212-rules1';
 import { titleForLevel, EXP_TITLES } from './companion-exp-titles.mjs';
@@ -95,22 +96,9 @@ import {
 const ADMIN_NAME = "Sam Admind Schedule";
 const SESSION_KEY = "edmund-schedule-session-v1";
 const CHARACTER_LEVEL_MODE_STORAGE_PREFIX = "edmund-schedule-character-level-mode-v1";
-const CHARACTER_LEVEL_ASSETS = Object.freeze({
-  adventure: {
-    model: "schedule-character-level/eddy-upright-3d-v1.glb?v=20261212-posture1",
-    poster: "schedule-character-level/eddy-upright-3d-v1.webp?v=20261212-posture1",
-    cameraTarget: [.049, .671, -.110],
-    viewHeight: 1.54
-  },
-  "3d": {
-    model: "schedule-character-level/eddy-classic-3d-v1.glb?v=20261212-posture1",
-    poster: "schedule-character-level/eddy-classic-3d-v1.webp?v=20261212-posture1",
-    cameraTarget: [.0951, .726, .0059],
-    viewHeight: 1.74
-  }
-});
+const characterModes = new Map();
 let character3dController = null;
-let character3dMode = null;
+let character3dProfile = null;
 const MOTIVATION_PENDING_STORAGE_KEY = "edmund-schedule-motivation-pending-v1";
 const MOTIVATION_HIDDEN_STORAGE_PREFIX = "edmund-schedule-motivation-hidden-v1";
 const WELLBEING_PENDING_STORAGE_KEY = "edmund-schedule-wellbeing-pending-v1";
@@ -2915,10 +2903,12 @@ function characterLevelReward(level) {
 }
 
 function characterLevelModeStorageKey() {
-  return `${CHARACTER_LEVEL_MODE_STORAGE_PREFIX}:${state.currentUser?.id || "guest"}`;
+  return `${CHARACTER_LEVEL_MODE_STORAGE_PREFIX}:${activeStudent()?.id || "guest"}`;
 }
 
 function readCharacterLevelMode() {
+  const saved = characterModes.get(characterLevelModeStorageKey());
+  if (saved) return saved;
   try {
     const value = localStorage.getItem(characterLevelModeStorageKey());
     return Object.hasOwn(CHARACTER_LEVEL_ASSETS, value) ? value : "3d";
@@ -2934,26 +2924,30 @@ function canShowCharacterLevel() {
 function stopCharacter3d() {
   character3dController?.abort();
   character3dController = null;
-  character3dMode = null;
+  character3dProfile = null;
 }
 
 async function showCharacter3d(host, mode) {
-  if (!host || !canShowCharacterLevel() || character3dMode === mode) return;
+  const studentId = activeStudent()?.id;
+  if (!host || !studentId) return;
+  const profile = JSON.stringify([studentId, mode]);
+  if (character3dProfile === profile) return;
   stopCharacter3d();
   const asset = CHARACTER_LEVEL_ASSETS[mode];
+  const art = host.closest("[data-character-level-art]");
+  art.removeAttribute("data-eddy-fallback");
+  art.style.setProperty("--eddy-poster", `url("${asset.poster}")`);
   const controller = new AbortController();
   character3dController = controller;
-  character3dMode = mode;
+  character3dProfile = profile;
   try {
-    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261212-posture1");
-    if (!controller.signal.aborted && canShowCharacterLevel()) {
-      const controls = mode === "3d" ? document.querySelector("[data-character-actions]") : null;
-      await playEddyIdle(host, asset, controller.signal, controls);
-    }
+    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261212-wardrobe1");
+    if (!controller.signal.aborted) await playEddyIdle(host, asset, controller.signal, studentId);
   } catch (error) {
     if (!controller.signal.aborted) {
-      if (character3dController === controller) stopCharacter3d();
+      art.toggleAttribute("data-eddy-fallback", true);
       console.warn("Eddy 3D could not start.", error);
+      if (character3dController === controller) stopCharacter3d();
     }
   }
 }
@@ -2968,6 +2962,7 @@ function setCharacterLevelMode(mode, { persist = true } = {}) {
     button.setAttribute("aria-pressed", String(button.dataset.characterLevelMode === normalized));
   });
   if (!persist) return;
+  characterModes.set(characterLevelModeStorageKey(), normalized);
   try {
     localStorage.setItem(characterLevelModeStorageKey(), normalized);
   } catch {
