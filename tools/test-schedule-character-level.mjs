@@ -1,3 +1,4 @@
+import { CHARACTER_LEVEL_ASSETS, SCARVES, emotesFor } from "../schedule-character-wardrobe.mjs";
 import assert from "node:assert/strict";
 import { access, readFile } from "node:fs/promises";
 
@@ -33,28 +34,51 @@ assert.match(styles, /prefers-reduced-motion:[\s\S]*character-level-rig-motion[\
 await access(new URL("../schedule-character-level/eddy-level-classic-v1.gif", import.meta.url));
 await access(new URL("../schedule-character-level/eddy-level-classic-camera-v2-master.png", import.meta.url));
 await access(new URL("../schedule-character-level/eddy-level-classic-camera-v2-blink.png", import.meta.url));
-for (const [mode, stem] of [["3d", "eddy-classic-3d-v1"], ["adventure", "eddy-upright-3d-v1"]]) {
-  assert(script.includes(`model: "schedule-character-level/${stem}.glb?v=20261212-posture1"`));
-  assert(script.includes(`poster: "schedule-character-level/${stem}.webp?v=20261212-posture1"`));
+function glb(relative) {
+  return readFile(new URL("../" + relative, import.meta.url)).then(bytes => {
+    assert.equal(bytes.toString("ascii", 0, 4), "glTF");
+    assert.equal(bytes.readUInt32LE(4), 2);
+    assert.equal(bytes.readUInt32LE(8), bytes.length);
+    return JSON.parse(bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)));
+  });
+}
+assert.match(html, /data-eddy-picker="emotes"[^>]+aria-controls="eddy-emotes"/);
+assert.match(html, /data-eddy-picker="scarves"[^>]+aria-controls="eddy-scarves"/);
+assert.match(html, /data-eddy-sweater[^>]+aria-pressed="false"/);
+assert.match(html, /data-eddy-tools hidden/);
+assert.equal(new Set(SCARVES.map(s => s.id)).size, 5);
+assert.deepEqual(emotesFor(["Idle","NewGesture"]).map(x => x.label), ["New Gesture"]);
+
+for (const [mode, asset] of Object.entries(CHARACTER_LEVEL_ASSETS)) {
+  const expected = mode === "3d" ? ["HappyDance", "HappyJump", "ForehoofWave"] : ["HypeCheer", "VictoryJump"];
   assert(styles.includes(`[data-character-level-mode-state="${mode}"] .character-level-3d`));
-  await access(new URL(`../schedule-character-level/${stem}.webp`, import.meta.url));
-  const glb = await readFile(new URL(`../schedule-character-level/${stem}.glb`, import.meta.url));
-  assert.equal(glb.toString("ascii", 0, 4), "glTF");
-  assert.equal(glb.readUInt32LE(4), 2);
-  assert.equal(glb.readUInt32LE(8), glb.length);
-  const model = JSON.parse(glb.toString("utf8", 20, 20 + glb.readUInt32LE(12)));
-  const idle = model.animations?.find((clip) => clip.name === "Idle");
-  assert(model.skins?.length && idle, `${mode} needs a rigged Idle clip`);
-  if (mode === "3d") {
-    for (const name of ["HappyJump", "ForehoofWave"]) {
-      assert(model.animations.some((animation) => animation.name === name), name + " is missing");
-      assert(html.includes('data-character-action="' + name + '"'), name + " has no playback control");
+  await access(new URL("../" + asset.poster.split("?")[0], import.meta.url));
+  const [body, scarf, sweater] = await Promise.all([asset.model, asset.scarf, asset.sweater].map(glb));
+  const jointNames = model => model.skins[0].joints.map(i => model.nodes[i].name);
+  assert.deepEqual(emotesFor(body.animations.map(a => a.name)).map(x => x.name), expected);
+  assert(body.materials.some(m => m.extras?.eddyCoveredBySweater && !m.alphaMode), "Uncovered fur must be visible without the sweater");
+  assert.deepEqual(body.materials.find(m => m.extras?.eddyCoveredBySweater).pbrMetallicRoughness,
+    body.materials.find(m => m.name === "Eddy · Coat").pbrMetallicRoughness, "Removing the sweater must restore Eddy’s coat colour");
+  const idle = body.animations.find(a => a.name === "Idle");
+  assert(idle.channels.some(({ target }) => target.path === "weights"), "The face must blink");
+  if (mode === "adventure") assert(idle.channels.some(({ target }) => body.nodes[target.node].name === "Hand.R"));
+  for (const part of [scarf, sweater]) {
+    assert.deepEqual(jointNames(part), jointNames(body), "The two assets must share the exact joint order");
+    assert.equal(part.meshes.length, 1, "Garments must not ship another character");
+    assert.deepEqual(part.animations.map(a => a.name).sort(), ["Idle", ...expected].sort());
+    for (const clip of part.animations) {
+      assert.equal(clip.channels.length, 1);
+      assert.equal(clip.channels[0].target.path, "weights", "Garment correctives must animate independently from the shared bones");
+      const a = clip.samplers[0];
+      assert.equal(part.accessors[a.output].count, part.accessors[a.input].count * part.meshes[0].weights.length);
     }
   }
-  if (mode === "adventure") {
-    assert(idle.channels.some(({ target }) => model.nodes[target.node].name === "Hand.R"), "The upright fist must animate");
-    assert(idle.channels.some(({ target }) => target.path === "weights"), "The upright blink must animate");
+  assert.deepEqual(scarf.extensions.KHR_materials_variants.variants.map(v => v.name), SCARVES.filter(s => s.material).map(s => s.material));
+  assert(scarf.meshes[0].extras.targetNames.includes("Over sweater"));
+  for (const primitive of scarf.meshes[0].primitives) {
+    assert.deepEqual(primitive.extensions.KHR_materials_variants.mappings.flatMap(row => row.variants).sort(), [0,1,2,3]);
   }
+  assert(sweater.materials.some(m => m.name.includes("chest intarsia") && m.pbrMetallicRoughness.baseColorTexture));
 }
 
-console.log("Schedule companion modes and artwork checks passed.");
+console.log("Schedule companion modes, emotes, and fitted wardrobe passed.");
