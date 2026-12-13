@@ -8,7 +8,7 @@ import {formatHomeworkLinkExport} from '../schedule-homework-export.mjs';
 const read=file=>fs.readFile(new URL('../'+file,import.meta.url),'utf8');
 const require=createRequire(new URL('./email-qa/package.json',import.meta.url));
 const {JSDOM}=require('jsdom');
-const expected={grammar:468,'error-identification':5,'junior-exam-prep':19};
+const expected={grammar:468,'error-identification':5,'junior-exam-prep':20};
 for(const [type,count] of Object.entries(expected)){
  const resources=catalog.filter(r=>r.type===type);assert.equal(resources.length,count);
  for(const resource of resources){
