@@ -1,0 +1,1492 @@
+{
+  "module": "dec-exam-prep",
+  "formGroups": [
+    [
+      "maturely",
+      [
+        [
+          "maturely",
+          "成熟地"
+        ]
+      ]
+    ],
+    [
+      "celebrities",
+      [
+        [
+          "celebrities",
+          "名人"
+        ]
+      ]
+    ],
+    [
+      "on safe ground",
+      [
+        [
+          "on safe ground",
+          "在安全地帶；有把握"
+        ]
+      ]
+    ],
+    [
+      "peers",
+      [
+        [
+          "peers",
+          "同輩"
+        ]
+      ]
+    ],
+    [
+      "influential",
+      [
+        [
+          "influential",
+          "有影響力的"
+        ]
+      ]
+    ],
+    [
+      "petrified",
+      [
+        [
+          "petrified",
+          "非常害怕的"
+        ]
+      ]
+    ],
+    [
+      "relatable",
+      [
+        [
+          "relatable",
+          "令人產生共鳴的"
+        ]
+      ]
+    ],
+    [
+      "festive",
+      [
+        [
+          "festive",
+          "有節日氣氛的"
+        ]
+      ]
+    ],
+    [
+      "in unison",
+      [
+        [
+          "in unison",
+          "齊聲；一致地"
+        ]
+      ]
+    ],
+    [
+      "brought to life",
+      [
+        [
+          "brought to life",
+          "使栩栩如生"
+        ]
+      ]
+    ],
+    [
+      "massive",
+      [
+        [
+          "massive",
+          "巨大的"
+        ]
+      ]
+    ],
+    [
+      "craftsmanship",
+      [
+        [
+          "craftsmanship",
+          "工藝；手藝"
+        ]
+      ]
+    ],
+    [
+      "permanent",
+      [
+        [
+          "permanent",
+          "永久的"
+        ]
+      ]
+    ],
+    [
+      "cheesy",
+      [
+        [
+          "cheesy",
+          "俗套的"
+        ]
+      ]
+    ],
+    [
+      "anonymous",
+      [
+        [
+          "anonymous",
+          "匿名的"
+        ]
+      ]
+    ]
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "sentence": "The audience found the play's portrayal of sibling rivalry particularly _____ because they had experienced similar arguments at home.",
+      "translation": "觀眾覺得劇中對兄弟姊妹競爭的描寫特別能引起共鳴，因為他們在家中也經歷過類似爭執。",
+      "answer": "relatable"
+    },
+    {
+      "number": 2,
+      "sentence": "The musicians performed _____ songs to celebrate the arrival of Christmas.",
+      "translation": "音樂家演奏節日歌曲，慶祝聖誕節來臨。",
+      "answer": "festive"
+    },
+    {
+      "number": 3,
+      "sentence": "The old poem was published as an _____ work because no surviving record identified its author.",
+      "translation": "由於沒有現存紀錄能確定作者身份，這首古詩以無名氏作品的形式出版。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 4,
+      "sentence": "The athlete's honest description of her failures made her seem more _____ to young beginners.",
+      "translation": "運動員坦誠描述自己的失敗，令年輕初學者更容易對她產生共鳴。",
+      "answer": "relatable"
+    },
+    {
+      "number": 5,
+      "sentence": "After crossing the unstable bridge, the hikers were relieved to be _____ again.",
+      "translation": "越過不穩固的橋樑後，遠足人士終於再次踏上安全的地面，鬆了一口氣。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 6,
+      "sentence": "The hospital collected _____ feedback forms that contained no information identifying individual patients.",
+      "translation": "醫院收集匿名意見表，表格不含任何可識別個別病人的資料。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 7,
+      "sentence": "The handmade shoes cost more than factory-made ones because of the time and _____ required to shape and stitch each pair.",
+      "translation": "手工鞋比工廠製造的鞋昂貴，因為塑造和縫製每雙鞋都需要時間及工藝。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 8,
+      "sentence": "The scientist's discoveries were _____ far beyond medicine, changing how researchers understood the human body.",
+      "translation": "這位科學家的發現影響深遠，不限於醫學領域，更改變了研究人員對人體的理解。",
+      "answer": "influential"
+    },
+    {
+      "number": 9,
+      "sentence": "The flood caused _____ damage to hundreds of homes, leaving entire streets uninhabitable.",
+      "translation": "水災對數百間房屋造成嚴重破壞，令多條街道無法居住。",
+      "answer": "massive"
+    },
+    {
+      "number": 10,
+      "sentence": "The new actor stood backstage, _____ at the thought of forgetting his lines in front of hundreds of people.",
+      "translation": "新演員站在後台，一想到可能在數百人面前忘記對白，便嚇得不知所措。",
+      "answer": "petrified"
+    },
+    {
+      "number": 11,
+      "sentence": "Many _____ employ security guards because their public appearances attract large crowds of admirers.",
+      "translation": "許多名人聘用保安人員，因為他們公開露面時會吸引大批仰慕者。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 12,
+      "sentence": "The shops displayed _____ gift boxes decorated with traditional New Year patterns.",
+      "translation": "商店陳列飾有傳統新年圖案的節日禮盒。",
+      "answer": "festive"
+    },
+    {
+      "number": 13,
+      "sentence": "The television drama's _____ dialogue made the supposedly romantic scene feel embarrassingly artificial.",
+      "translation": "電視劇老套肉麻的對白，令本應浪漫的場景顯得尷尬而造作。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 14,
+      "sentence": "The documentary highlighted an _____ environmental campaigner whose efforts led to new conservation laws.",
+      "translation": "紀錄片重點介紹一位具影響力的環保倡議者，其努力促成了新的保育法例。",
+      "answer": "influential"
+    },
+    {
+      "number": 15,
+      "sentence": "The bakery introduced a range of _____ biscuits shaped like snowflakes and Christmas trees.",
+      "translation": "麵包店推出一系列雪花及聖誕樹形狀的節日餅乾。",
+      "answer": "festive"
+    },
+    {
+      "number": 16,
+      "sentence": "The researcher removed names and identifying details to ensure that the interview responses remained _____.",
+      "translation": "研究員刪除姓名及可識別身份的資料，以確保訪談回答保持匿名。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 17,
+      "sentence": "Some _____ use their large social media followings to raise awareness of endangered animals.",
+      "translation": "一些名人利用自己在社交媒體上的大量追隨者，提高公眾對瀕危動物的關注。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 18,
+      "sentence": "The audience clapped _____, matching the beat of the drummer.",
+      "translation": "觀眾跟隨鼓手的節拍，一起有節奏地拍掌。",
+      "answer": "in unison"
+    },
+    {
+      "number": 19,
+      "sentence": "The rescue team guided the climber away from the crumbling cliff until she was _____.",
+      "translation": "救援隊引導攀山者離開正在崩塌的懸崖，直至她抵達安全地帶。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 20,
+      "sentence": "The novel's main character is highly _____ because many teenagers recognise their own worries about friendship in her experiences.",
+      "translation": "小說的主角很容易引起共鳴，因為許多青少年從她的經歷中看見自己對友誼的憂慮。",
+      "answer": "relatable"
+    },
+    {
+      "number": 21,
+      "sentence": "Despite receiving rude comments online, the young creator behaved _____ and avoided replying with insults.",
+      "translation": "儘管在網上收到無禮的留言，這位年輕創作者仍表現成熟，避免以侮辱性的言詞回應。",
+      "answer": "maturely"
+    },
+    {
+      "number": 22,
+      "sentence": "The potato bake had a crisp, _____ topping made from grated cheddar.",
+      "translation": "焗薯仔表面鋪上以磨碎車打芝士製成的香脆芝士層。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 23,
+      "sentence": "The pasta had a rich, _____ sauce made with melted cheddar and parmesan.",
+      "translation": "意大利粉配上以融化的車打芝士和巴馬臣芝士製成、芝士味濃郁的醬汁。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 24,
+      "sentence": "The sudden appearance of a snake left the gardener _____ with fear.",
+      "translation": "一條蛇突然出現，把園丁嚇得魂不附體。",
+      "answer": "petrified"
+    },
+    {
+      "number": 25,
+      "sentence": "The archaeologist felt she was _____ when dating the coins using clear inscriptions rather than guesses.",
+      "translation": "考古學家根據清晰的銘文而非猜測判定錢幣年代，覺得自己的判斷有可靠依據。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 26,
+      "sentence": "The documentary examines how ordinary people become overnight _____ after their videos go viral.",
+      "translation": "這部紀錄片探討普通人如何在影片爆紅後一夜成名。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 27,
+      "sentence": "The company introduced an _____ reporting system to let employees raise concerns without revealing their identities.",
+      "translation": "公司引入匿名舉報系統，讓員工在不透露身份的情況下反映問題。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 28,
+      "sentence": "The rescue workers remained _____ while waiting for engineers to examine the damaged railway embankment.",
+      "translation": "救援人員留在安全地帶，等候工程師檢查受損的鐵路路堤。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 29,
+      "sentence": "After sliding down the muddy slope, the cyclist finally found herself _____ beside the road.",
+      "translation": "單車手沿泥濘斜坡滑下後，終於到了路旁的安全地面。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 30,
+      "sentence": "The family decided to make Hong Kong their _____ home rather than stay for only a few months.",
+      "translation": "一家人決定在香港長期定居，而不是只停留數個月。",
+      "answer": "permanent"
+    },
+    {
+      "number": 31,
+      "sentence": "The veteran coach was _____ in developing the captain's leadership skills and changing the team's training culture.",
+      "translation": "這位資深教練對培養隊長的領導能力和改變球隊的訓練文化具有重大影響力。",
+      "answer": "influential"
+    },
+    {
+      "number": 32,
+      "sentence": "The cheerful music put shoppers in a _____ mood as they prepared for the coming holiday.",
+      "translation": "歡快的音樂令正在為假期作準備的顧客感受到喜慶的心情。",
+      "answer": "festive"
+    },
+    {
+      "number": 33,
+      "sentence": "When discussing the experiment, you are _____ as long as you limit your claims to the evidence you have collected.",
+      "translation": "討論實驗時，只要把論點限制在已收集的證據範圍內，你便有穩妥的依據。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 34,
+      "sentence": "The mechanical arms moved _____, lifting both sides of the heavy platform at exactly the same moment.",
+      "translation": "機械臂同步移動，在完全相同的時刻抬起沉重平台的兩側。",
+      "answer": "in unison"
+    },
+    {
+      "number": 35,
+      "sentence": "The community centre organised a _____ gathering with games, traditional food and performances for Diwali.",
+      "translation": "社區中心舉辦充滿節日氣氛的排燈節聚會，設有遊戲、傳統食品及表演。",
+      "answer": "festive"
+    },
+    {
+      "number": 36,
+      "sentence": "Instead of portraying a perfect hero, the writer created a _____ character who makes mistakes and learns from them.",
+      "translation": "作者沒有塑造完美的英雄，而是創造了一個容易讓人產生共鳴、會犯錯並從中學習的角色。",
+      "answer": "relatable"
+    },
+    {
+      "number": 37,
+      "sentence": "The boy dealt with disappointment _____ when his birthday outing was cancelled, recognising that his sick mother needed rest.",
+      "translation": "生日外出活動取消後，男孩成熟地面對失望，明白生病的母親需要休息。",
+      "answer": "maturely"
+    },
+    {
+      "number": 38,
+      "sentence": "The bakery's _____ bread rolls contained melted mozzarella in the centre.",
+      "translation": "麵包店的芝士麵包卷中央含有融化的馬蘇里拉芝士。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 39,
+      "sentence": "The rowers pulled their oars _____ so that the boat moved smoothly through the water.",
+      "translation": "划艇隊員同步划槳，讓船在水中平穩前進。",
+      "answer": "in unison"
+    },
+    {
+      "number": 40,
+      "sentence": "The school hall looked particularly _____ with its bright banners, balloons and decorations for the anniversary celebration.",
+      "translation": "學校禮堂掛上鮮豔的橫額、氣球及校慶裝飾，顯得格外喜慶。",
+      "answer": "festive"
+    },
+    {
+      "number": 41,
+      "sentence": "Collectors value the watch for its fine _____, particularly the precision of its handmade mechanical parts.",
+      "translation": "收藏家欣賞這款手錶的精湛工藝，尤其是手工機械零件的精密程度。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 42,
+      "sentence": "The student received an _____ birthday card with no signature or clue to the sender's identity.",
+      "translation": "學生收到一張匿名生日卡，卡上沒有署名，也沒有透露寄件人身份的線索。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 43,
+      "sentence": "The exhibition highlights the _____ involved in making ceramic bowls with smooth surfaces and balanced shapes.",
+      "translation": "展覽重點介紹製作表面光滑、形狀勻稱的陶瓷碗所涉及的工藝。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 44,
+      "sentence": "The café served _____ chips covered with a thick layer of melted cheese.",
+      "translation": "咖啡店供應鋪上厚厚一層融化芝士的薯條。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 45,
+      "sentence": "The advertisement seemed rather _____ because it relied on forced smiles and an embarrassingly sentimental slogan.",
+      "translation": "廣告依賴牽強的笑容和令人尷尬的煽情口號，顯得相當俗套。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 46,
+      "sentence": "The two church bells rang _____ at noon, producing simultaneous sounds across the village.",
+      "translation": "中午時，兩口教堂大鐘同時響起，鐘聲傳遍村莊。",
+      "answer": "in unison"
+    },
+    {
+      "number": 47,
+      "sentence": "The company made a _____ investment of several billion dollars in renewable energy projects.",
+      "translation": "公司在可再生能源項目上作出高達數十億元的巨額投資。",
+      "answer": "massive"
+    },
+    {
+      "number": 48,
+      "sentence": "The birdwatcher _____ through his binoculars whenever he hears an unfamiliar call in the trees.",
+      "translation": "觀鳥者每當聽見樹林中陌生的鳥鳴，便透過望遠鏡仔細察看。",
+      "answer": "peers"
+    },
+    {
+      "number": 49,
+      "sentence": "Her funny video about forgetting homework was especially _____ to students who had experienced the same problem.",
+      "translation": "她那段有關忘記做功課的搞笑影片，尤其能引起有相同經歷的學生共鳴。",
+      "answer": "relatable"
+    },
+    {
+      "number": 50,
+      "sentence": "Visitors admired the _____ of the ancient stone bridge, which had been built with perfectly fitted blocks.",
+      "translation": "訪客欣賞古老石橋的精湛工藝，橋身由完美嵌合的石塊建成。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 51,
+      "sentence": "The restored temple preserves the remarkable _____ of the original builders, including their finely carved roof decorations.",
+      "translation": "修復後的廟宇保留了原建造者卓越的工藝，包括精雕細琢的屋頂裝飾。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 52,
+      "sentence": "Instead of comparing herself with famous adults, the swimmer measured her progress against that of her _____.",
+      "translation": "游泳選手沒有把自己與成年名人比較，而是以同輩的進度衡量自己的表現。",
+      "answer": "peers"
+    },
+    {
+      "number": 53,
+      "sentence": "The apprentice was taught that excellent _____ requires patience, accuracy and careful attention to every detail of the finished object.",
+      "translation": "學徒獲教導，精湛工藝需要耐心、準確度，以及對成品每項細節的仔細關注。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 54,
+      "sentence": "The charity received a _____ donation of ten million dollars, enough to build several new classrooms.",
+      "translation": "慈善機構收到一千萬元的巨額捐款，足以興建數間新課室。",
+      "answer": "massive"
+    },
+    {
+      "number": 55,
+      "sentence": "The advertisement uses a busy parent struggling to prepare breakfast as a _____ example of everyday life.",
+      "translation": "廣告以一名忙於準備早餐的家長為例，呈現容易讓人產生共鳴的日常生活。",
+      "answer": "relatable"
+    },
+    {
+      "number": 56,
+      "sentence": "The musician was _____ in the development of a new style that later spread around the world.",
+      "translation": "這位音樂家對一種新風格的發展具有重大影響力，而該風格後來傳遍世界。",
+      "answer": "influential"
+    },
+    {
+      "number": 57,
+      "sentence": "The charity recruited an _____ business leader who could persuade other companies to support its campaign.",
+      "translation": "慈善機構招募了一位具影響力的商界領袖，希望他能說服其他公司支持其活動。",
+      "answer": "influential"
+    },
+    {
+      "number": 58,
+      "sentence": "During the _____ season, many families exchange gifts and gather for special meals.",
+      "translation": "佳節期間，許多家庭互相交換禮物，並聚首享用節日大餐。",
+      "answer": "festive"
+    },
+    {
+      "number": 59,
+      "sentence": "A _____ explosion shattered windows in buildings several streets away.",
+      "translation": "一場威力巨大的爆炸震碎了數條街道以外的建築物窗戶。",
+      "answer": "massive"
+    },
+    {
+      "number": 60,
+      "sentence": "The newspaper published an _____ letter because the writer had requested that their name be kept secret.",
+      "translation": "報章刊登一封匿名信件，因為作者要求將姓名保密。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 61,
+      "sentence": "The company was legally _____ after obtaining written permission to use the photographs in its advertisement.",
+      "translation": "公司取得書面許可在廣告中使用照片後，在法律上便有了穩妥的保障。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 62,
+      "sentence": "As an _____ member of the committee, she persuaded the board to fund the community library.",
+      "translation": "身為委員會中具影響力的一員，她說服董事會資助社區圖書館。",
+      "answer": "influential"
+    },
+    {
+      "number": 63,
+      "sentence": "After making a serious mistake at rehearsal, the actor responded _____ to the director's criticism and corrected it.",
+      "translation": "演員在綵排時犯了嚴重錯誤，成熟地回應導演的批評，並加以改正。",
+      "answer": "maturely"
+    },
+    {
+      "number": 64,
+      "sentence": "The witness was _____ at the sight of the approaching wild boar and froze in the middle of the path.",
+      "translation": "目擊者看見野豬逐漸靠近，嚇得僵在路中央。",
+      "answer": "petrified"
+    },
+    {
+      "number": 65,
+      "sentence": "Children learn valuable social skills by playing and cooperating with their _____ at school.",
+      "translation": "兒童在學校與同輩玩耍和合作，從中學習寶貴的社交技巧。",
+      "answer": "peers"
+    },
+    {
+      "number": 66,
+      "sentence": "The siblings settled the argument _____ by agreeing to share their computer time fairly.",
+      "translation": "兄弟姊妹成熟地解決爭執，同意公平分配使用電腦的時間。",
+      "answer": "maturely"
+    },
+    {
+      "number": 67,
+      "sentence": "The architect's original sketches were _____ when the completed building opened to the public.",
+      "translation": "落成的建築物向公眾開放時，建築師最初的草圖變成了現實。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 68,
+      "sentence": "The violinists played the opening notes _____ rather than performing separate parts.",
+      "translation": "小提琴手齊奏開首的音符，而不是各自演奏不同聲部。",
+      "answer": "in unison"
+    },
+    {
+      "number": 69,
+      "sentence": "The child was so _____ by the frightening mask that she refused to enter the haunted house.",
+      "translation": "孩子被恐怖的面具嚇壞了，拒絕進入鬼屋。",
+      "answer": "petrified"
+    },
+    {
+      "number": 70,
+      "sentence": "Instead of shouting when her proposal was rejected, Emily handled the disagreement _____ by listening to the other side.",
+      "translation": "艾米莉的建議被否決後，沒有大聲吵鬧，而是成熟地處理分歧，聆聽對方的意見。",
+      "answer": "maturely"
+    },
+    {
+      "number": 71,
+      "sentence": "The members of the committee spoke _____ against the proposal, expressing exactly the same objection together.",
+      "translation": "委員會成員一致反對該建議，共同表達完全相同的反對意見。",
+      "answer": "in unison"
+    },
+    {
+      "number": 72,
+      "sentence": "The mountain road was blocked by a _____ rock that no one could move without heavy machinery.",
+      "translation": "山路被一塊巨石阻擋，沒有重型機械便無法移動它。",
+      "answer": "massive"
+    },
+    {
+      "number": 73,
+      "sentence": "The singer's _____ music video featured fake rose petals and an exaggerated slow-motion reunion.",
+      "translation": "歌手那段俗套肉麻的音樂影片使用假玫瑰花瓣，並安排誇張的慢動作重逢場面。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 74,
+      "sentence": "Although his teammates blamed him for the defeat, Jason responded _____ and discussed how they could improve together.",
+      "translation": "雖然隊友把落敗歸咎於傑森，他仍成熟地回應，並與大家討論如何共同改進。",
+      "answer": "maturely"
+    },
+    {
+      "number": 75,
+      "sentence": "The jeweller explained how years of training were needed to achieve such delicate _____ in miniature silver ornaments.",
+      "translation": "珠寶工匠解釋，要製作工藝如此精細的微型銀飾，需要多年的訓練。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 76,
+      "sentence": "The council introduced a _____ ban on parking outside the emergency entrance, with no planned expiry date.",
+      "translation": "議會在緊急入口外實施永久泊車禁令，沒有預定的終止日期。",
+      "answer": "permanent"
+    },
+    {
+      "number": 77,
+      "sentence": "The abandoned courtyard was _____ by colourful murals, weekend markets and outdoor performances.",
+      "translation": "荒廢的庭院因色彩繽紛的壁畫、週末市集和戶外表演而重現生氣。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 78,
+      "sentence": "When her friend received a higher mark, Chloe reacted _____ by congratulating her instead of becoming jealous.",
+      "translation": "朋友取得較高分數時，克洛伊成熟地作出反應，向她道賀，而不是心生妒忌。",
+      "answer": "maturely"
+    },
+    {
+      "number": 79,
+      "sentence": "The restaurant became a popular meeting place for _____ after several famous musicians were seen dining there.",
+      "translation": "多位著名音樂家被目睹在該餐廳用餐後，那裏便成為名人喜愛的聚會地點。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 80,
+      "sentence": "The airport was crowded with reporters hoping to photograph the _____ arriving for the international film festival.",
+      "translation": "機場擠滿記者，希望拍攝前來參加國際電影節的名人。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 81,
+      "sentence": "The school faced a _____ increase in applications, receiving five times as many as it had the previous year.",
+      "translation": "學校的入學申請數目大幅增加，收到的申請是上一年的五倍。",
+      "answer": "massive"
+    },
+    {
+      "number": 82,
+      "sentence": "The marching band stepped forward _____, with every musician keeping exactly the same pace.",
+      "translation": "步操樂團整齊一致地向前踏步，每位樂手的步速完全相同。",
+      "answer": "in unison"
+    },
+    {
+      "number": 83,
+      "sentence": "The website allows users to leave _____ comments without displaying their real names.",
+      "translation": "網站容許使用者在不顯示真實姓名的情況下留下匿名留言。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 84,
+      "sentence": "The critic praised the novel's _____, especially the author's skilful use of structure, dialogue and imagery.",
+      "translation": "評論家讚揚小說的創作技巧，尤其是作者對結構、對白和意象的巧妙運用。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 85,
+      "sentence": "In the museum, visitors examined a piece of _____ wood that had slowly been replaced by minerals over millions of years.",
+      "translation": "訪客在博物館仔細觀察一塊經過數百萬年逐漸被礦物取代的石化木。",
+      "answer": "petrified"
+    },
+    {
+      "number": 86,
+      "sentence": "The police received an _____ tip from a person who refused to provide a name or contact number.",
+      "translation": "警方收到匿名線報，提供消息的人拒絕透露姓名或聯絡電話。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 87,
+      "sentence": "Fashion reporters described the outfits worn by _____ walking along the red carpet at the awards ceremony.",
+      "translation": "時裝記者描述頒獎典禮上走紅地氈的名人所穿的服裝。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 88,
+      "sentence": "The magazine interviewed three _____ about how they cope with fame and constant media attention.",
+      "translation": "該雜誌訪問了三位名人，了解他們如何應付名氣及傳媒持續的關注。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 89,
+      "sentence": "A _____ whale surfaced beside the small fishing boat, making it look tiny in comparison.",
+      "translation": "一條巨大的鯨魚浮出水面，令旁邊的小漁船顯得格外細小。",
+      "answer": "massive"
+    },
+    {
+      "number": 90,
+      "sentence": "The construction workers used two cranes to lift the _____ steel beam, which weighed several tonnes.",
+      "translation": "建築工人利用兩部起重機吊起重達數噸的巨大鋼樑。",
+      "answer": "massive"
+    },
+    {
+      "number": 91,
+      "sentence": "The museum displayed a portrait by an _____ artist whose identity historians had never discovered.",
+      "translation": "博物館展出一幅無名畫家的肖像畫，歷史學家一直未能查明畫家的身份。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 92,
+      "sentence": "The judges assessed the _____ competition entries, which were identified only by numbers rather than students' names.",
+      "translation": "評判評審匿名參賽作品，作品只以編號而非學生姓名識別。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 93,
+      "sentence": "The famous chef became more _____ when he admitted that he sometimes burnt his own dinner.",
+      "translation": "這位名廚承認自己有時也會煮焦晚餐，令大家更容易對他產生共鳴。",
+      "answer": "relatable"
+    },
+    {
+      "number": 94,
+      "sentence": "The school counsellor advised the boy not to copy harmful behaviour simply to gain acceptance from his _____.",
+      "translation": "學校輔導員勸告男孩，不要只為獲得同輩認同而模仿有害行為。",
+      "answer": "peers"
+    },
+    {
+      "number": 95,
+      "sentence": "The swimmers dived into the pool _____ as part of their carefully timed routine.",
+      "translation": "游泳選手按照精心安排的時間，一致跳入泳池，完成表演動作的一部分。",
+      "answer": "in unison"
+    },
+    {
+      "number": 96,
+      "sentence": "The young athlete trained with _____ of a similar ability rather than competing against much older professionals.",
+      "translation": "年輕運動員與能力相若的同輩一起訓練，而不是與年長得多的職業選手競爭。",
+      "answer": "peers"
+    },
+    {
+      "number": 97,
+      "sentence": "During the fitness class, participants bent their knees _____ as they followed the instructor's count.",
+      "translation": "健身課堂上，參加者跟隨導師數拍，同步屈膝。",
+      "answer": "in unison"
+    },
+    {
+      "number": 98,
+      "sentence": "The anxious student often asks her _____ for advice before approaching a teacher.",
+      "translation": "這名焦慮的學生在向老師求助之前，經常先徵詢同輩的意見。",
+      "answer": "peers"
+    },
+    {
+      "number": 99,
+      "sentence": "The injury left a _____ scar on his arm that remained visible many years later.",
+      "translation": "傷患在他的手臂上留下永久疤痕，多年後仍清晰可見。",
+      "answer": "permanent"
+    },
+    {
+      "number": 100,
+      "sentence": "The campaign featured _____ from popular films and television shows who encouraged young people to read more books.",
+      "translation": "這項宣傳活動邀請熱門電影和電視節目中的名人鼓勵年輕人多閱讀書籍。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 101,
+      "sentence": "The new pupil found it easier to make friends after joining a group of _____ who shared her interest in chess.",
+      "translation": "新生加入一群同樣喜愛國際象棋的同輩後，發現結交朋友變得容易。",
+      "answer": "peers"
+    },
+    {
+      "number": 102,
+      "sentence": "The online account was completely _____, displaying neither its owner's real name nor any identifying information.",
+      "translation": "該網上帳戶完全匿名，既沒有顯示持有人的真實姓名，也沒有提供任何可識別身份的資料。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 103,
+      "sentence": "I was _____ of injections as a child and used to cry before entering the doctor's room.",
+      "translation": "我小時候非常害怕打針，每次進入醫生診症室之前都會哭。",
+      "answer": "petrified"
+    },
+    {
+      "number": 104,
+      "sentence": "The architect became an _____ figure in urban planning after her designs inspired cities to create more public spaces.",
+      "translation": "這位建築師的設計啟發多個城市增設公共空間，令她成為城市規劃界具影響力的人物。",
+      "answer": "influential"
+    },
+    {
+      "number": 105,
+      "sentence": "The greeting card contained a _____ poem with predictable rhymes about love lasting forever.",
+      "translation": "賀卡內有一首關於愛情永恆、押韻方式毫無新意的肉麻詩歌。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 106,
+      "sentence": "The student council discovered that older pupils were especially _____ in shaping younger students' attitudes towards recycling.",
+      "translation": "學生會發現，高年級學生對塑造低年級學生的回收態度尤其具有影響力。",
+      "answer": "influential"
+    },
+    {
+      "number": 107,
+      "sentence": "A _____ crowd of more than fifty thousand fans filled the stadium before the concert began.",
+      "translation": "演唱會開始前，超過五萬名歌迷組成的龐大人群擠滿體育場。",
+      "answer": "massive"
+    },
+    {
+      "number": 108,
+      "sentence": "Although the lift had stopped for only a minute, Sam was _____ of being trapped inside it.",
+      "translation": "雖然升降機只停了一分鐘，森姆卻非常害怕被困在裏面。",
+      "answer": "petrified"
+    },
+    {
+      "number": 109,
+      "sentence": "Leo accepted the referee's decision _____ even though it cost his team a place in the final.",
+      "translation": "儘管裁判的決定令球隊失去決賽資格，里奧仍成熟地接受了這個決定。",
+      "answer": "maturely"
+    },
+    {
+      "number": 110,
+      "sentence": "The intricate paper lantern demonstrated the artist's _____ through its perfectly cut patterns and carefully assembled frame.",
+      "translation": "精巧的紙燈籠透過完美裁剪的圖案和精心組裝的框架，展現藝術家的工藝。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 111,
+      "sentence": "The science teacher made the topic of friction more _____ by connecting it to pupils’ own experiences of slipping on wet floors.",
+      "translation": "科學老師把摩擦力這個題目與學生在濕滑地板上滑倒的親身經歷連繫起來，使題目更貼近他們的生活。",
+      "answer": "relatable"
+    },
+    {
+      "number": 112,
+      "sentence": "The school invited local _____, including a famous athlete and a television presenter, to speak at its anniversary celebration.",
+      "translation": "學校邀請本地名人，包括一位著名運動員和一位電視節目主持人，在校慶上致辭。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 113,
+      "sentence": "The lawyer was _____ when explaining the existing law but became more cautious when discussing possible reforms.",
+      "translation": "律師解釋現行法律時有穩妥的依據，但談及可能的改革時則更加審慎。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 114,
+      "sentence": "The artist used _____ ink so that the writing would not wash off in the rain.",
+      "translation": "藝術家使用不易褪去的永久性墨水，使字跡不會被雨水沖走。",
+      "answer": "permanent"
+    },
+    {
+      "number": 115,
+      "sentence": "The chef added cream cheese to give the dip a smooth texture and a _____ flavour.",
+      "translation": "廚師加入忌廉芝士，使蘸醬口感順滑，並帶有芝士味。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 116,
+      "sentence": "After working on a six-month contract, the employee was offered a _____ position with no fixed end date.",
+      "translation": "完成六個月合約後，該員工獲提供一個沒有指定終止日期的長期職位。",
+      "answer": "permanent"
+    },
+    {
+      "number": 117,
+      "sentence": "The scientist presented her research to her _____, who were experts working in the same field.",
+      "translation": "科學家向同行展示研究成果，他們都是在相同領域工作的專家。",
+      "answer": "peers"
+    },
+    {
+      "number": 118,
+      "sentence": "The museum's display celebrates traditional _____ by showing how local artisans weave baskets by hand.",
+      "translation": "博物館透過展示本地工匠如何手工編織籃子，彰顯傳統工藝。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 119,
+      "sentence": "The witness chose to remain _____ because she feared unwanted attention from the media.",
+      "translation": "目擊者因擔心受到傳媒不必要的關注，選擇保持匿名。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 120,
+      "sentence": "Rather than making excuses for breaking the vase, the child acted _____ and admitted responsibility.",
+      "translation": "孩子打破花瓶後沒有找藉口，而是成熟地承認責任。",
+      "answer": "maturely"
+    },
+    {
+      "number": 121,
+      "sentence": "The violin's rich sound and carefully shaped wooden body reflect the maker's outstanding _____.",
+      "translation": "小提琴豐富的音色和精心製作的木製琴身，反映製琴師出色的工藝。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 122,
+      "sentence": "By comparing saving money to collecting points in a game, the presenter made financial planning _____ to younger listeners.",
+      "translation": "講者把儲蓄比作在遊戲中累積分數，令理財規劃更貼近年輕聽眾的生活經驗。",
+      "answer": "relatable"
+    },
+    {
+      "number": 123,
+      "sentence": "The software asked users to confirm the _____ deletion of files because they could not be restored afterwards.",
+      "translation": "軟件要求使用者確認永久刪除檔案，因為事後無法還原。",
+      "answer": "permanent"
+    },
+    {
+      "number": 124,
+      "sentence": "The library found a _____ solution to its storage problem by building a new wing instead of renting another room.",
+      "translation": "圖書館透過興建新翼而非租用另一房間，找到了長久解決儲存問題的方法。",
+      "answer": "permanent"
+    },
+    {
+      "number": 125,
+      "sentence": "The children's imaginary underwater world was _____ through a combination of digital artwork, sound effects and projected images.",
+      "translation": "透過數碼藝術、音效和投射影像，孩子們想像中的水底世界活現眼前。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 126,
+      "sentence": "The soup tasted wonderfully _____ after the cook stirred in a generous handful of grated cheese.",
+      "translation": "廚師拌入一大把磨碎的芝士後，湯便充滿美味的芝士香濃味道。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 127,
+      "sentence": "Online rumours about the private lives of _____ often spread much faster than verified news.",
+      "translation": "有關名人私生活的網上傳聞，往往比經過核實的新聞傳播得更快。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 128,
+      "sentence": "Even at thirteen, Maya could discuss sensitive social issues _____ without mocking people who disagreed with her.",
+      "translation": "瑪雅年僅十三歲，已能成熟地討論敏感的社會議題，不嘲笑意見與她不同的人。",
+      "answer": "maturely"
+    },
+    {
+      "number": 129,
+      "sentence": "The boat builder took pride in his _____, ensuring that every wooden joint fitted tightly without gaps.",
+      "translation": "造船工匠以自己的工藝為榮，確保每個木製接合處都緊密貼合，沒有縫隙。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 130,
+      "sentence": "In the Greek myth, those who looked directly at Medusa were _____ and became stone statues.",
+      "translation": "在希臘神話中，直視美杜莎的人會被石化，變成石像。",
+      "answer": "petrified"
+    },
+    {
+      "number": 131,
+      "sentence": "In the science-fiction story, the lifeless robot was _____ by a mysterious source of energy and began to think for itself.",
+      "translation": "在科幻故事中，沒有生命的機械人被神秘能源賦予生命，並開始獨立思考。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 132,
+      "sentence": "The old theatre was _____ again when local drama groups began staging regular performances after its restoration.",
+      "translation": "古老劇院修復後，本地劇團開始定期演出，令劇院再次重現生氣。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 133,
+      "sentence": "The restaurant offered a special _____ menu featuring traditional dishes for the Mid-Autumn Festival.",
+      "translation": "餐廳推出特別的節日餐單，提供中秋節的傳統菜式。",
+      "answer": "festive"
+    },
+    {
+      "number": 134,
+      "sentence": "The reporter knew she was _____ when she quoted the published figures rather than repeating unverified rumours.",
+      "translation": "記者知道引用已公布的數據而非轉述未經核實的傳聞，是穩妥的做法。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 135,
+      "sentence": "Her research was particularly _____ in shaping international guidelines on food safety.",
+      "translation": "她的研究對制定國際食物安全指引尤其具有影響力。",
+      "answer": "influential"
+    },
+    {
+      "number": 136,
+      "sentence": "The software failure led to a _____ loss of data, affecting millions of customer records.",
+      "translation": "軟件故障導致大量資料遺失，影響數以百萬計的客戶紀錄。",
+      "answer": "massive"
+    },
+    {
+      "number": 137,
+      "sentence": "The tailor advised against using a _____ fabric dye if the customer wanted to restore the original colour later.",
+      "translation": "裁縫建議，若顧客日後想恢復原來的顏色，就不應使用永久性布料染劑。",
+      "answer": "permanent"
+    },
+    {
+      "number": 138,
+      "sentence": "The television quiz invites well-known _____ to compete against members of the public for charity.",
+      "translation": "這個電視問答節目邀請知名人士與普通市民競賽，為慈善事業籌款。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 139,
+      "sentence": "The little girl was absolutely _____ when a large spider crawled across her pillow, and she was too frightened to scream.",
+      "translation": "一隻大蜘蛛爬過小女孩的枕頭時，她嚇得魂不附體，甚至不敢尖叫。",
+      "answer": "petrified"
+    },
+    {
+      "number": 140,
+      "sentence": "The tailor's excellent _____ was evident in the even stitching and neatly finished seams of the suit.",
+      "translation": "西裝均勻的針腳和整齊的接縫，顯示裁縫精湛的工藝。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 141,
+      "sentence": "Unable to read the tiny print, Grandfather _____ at the medicine label through a magnifying glass.",
+      "translation": "祖父看不清細小的字體，便透過放大鏡仔細察看藥物標籤。",
+      "answer": "peers"
+    },
+    {
+      "number": 142,
+      "sentence": "The young class monitor dealt with the dispute _____, refusing to take sides before hearing both accounts.",
+      "translation": "年輕的班長成熟地處理爭執，在聽取雙方說法之前拒絕偏袒任何一方。",
+      "answer": "maturely"
+    },
+    {
+      "number": 143,
+      "sentence": "Rather than hiring famous _____ from the entertainment industry to advertise the product, the company invited ordinary customers to share their experiences.",
+      "translation": "公司沒有聘請名人宣傳產品，而是邀請普通顧客分享使用經驗。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 144,
+      "sentence": "The educator was highly _____ in changing the way local schools supported children with learning difficulties.",
+      "translation": "這位教育工作者對改變本地學校支援有學習困難兒童的方式具有重大影響力。",
+      "answer": "influential"
+    },
+    {
+      "number": 145,
+      "sentence": "With dramatic changes in lighting and sound, the performers _____ the poet's descriptions of a thunderstorm.",
+      "translation": "表演者透過富有戲劇效果的燈光及聲音變化，生動地呈現詩人筆下的雷暴。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 146,
+      "sentence": "The students managed their limited project budget _____, saving enough money for unexpected expenses.",
+      "translation": "學生們成熟地管理有限的專題研習預算，預留足夠金錢應付意外開支。",
+      "answer": "maturely"
+    },
+    {
+      "number": 147,
+      "sentence": "The souvenir shop sold polished slices of _____ wood that looked like timber but felt as hard as rock.",
+      "translation": "紀念品店出售經打磨的石化木切片，外觀看似木材，摸起來卻像岩石般堅硬。",
+      "answer": "petrified"
+    },
+    {
+      "number": 148,
+      "sentence": "The dancers raised their arms _____, making the group look as though it were a single moving figure.",
+      "translation": "舞者們整齊一致地舉起雙臂，令整個團體看起來像一個移動中的人物。",
+      "answer": "in unison"
+    },
+    {
+      "number": 149,
+      "sentence": "At the end of the ceremony, the graduates stood up _____ when their names were announced as a group.",
+      "translation": "典禮結束時，主持人一併宣讀畢業生的名字，畢業生們便同時站起來。",
+      "answer": "in unison"
+    },
+    {
+      "number": 150,
+      "sentence": "The charity received an _____ donation from someone who did not wish to reveal their identity.",
+      "translation": "慈善機構收到一筆匿名捐款，捐款人不希望公開身份。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 151,
+      "sentence": "The football supporters chanted the team's name _____, creating one powerful voice in the stadium.",
+      "translation": "足球球迷齊聲高喊球隊名稱，聲音在球場內匯成一股強大的聲浪。",
+      "answer": "in unison"
+    },
+    {
+      "number": 152,
+      "sentence": "The organisation offers a support group where new parents can discuss challenges with their _____.",
+      "translation": "該機構設有支援小組，讓初為父母的人與處境相若的人討論面對的挑戰。",
+      "answer": "peers"
+    },
+    {
+      "number": 153,
+      "sentence": "The teacher encouraged the students to give their _____ constructive feedback on their presentations.",
+      "translation": "教師鼓勵學生就同輩的匯報提出具建設性的意見。",
+      "answer": "peers"
+    },
+    {
+      "number": 154,
+      "sentence": "During the debate, Ben remained _____ by speaking only about facts that he could verify.",
+      "translation": "辯論期間，本只談及自己能核實的事實，確保論點有穩妥的依據。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 155,
+      "sentence": "The pupils recited the poem _____, pronouncing each line at the same time.",
+      "translation": "學生們齊聲朗誦詩歌，同時讀出每一行詩句。",
+      "answer": "in unison"
+    },
+    {
+      "number": 156,
+      "sentence": "When questioned about the accident, the captain answered _____, accepting his share of the blame without accusing others.",
+      "translation": "被問及事故時，隊長成熟地回答，承擔自己應負的責任，沒有指責他人。",
+      "answer": "maturely"
+    },
+    {
+      "number": 157,
+      "sentence": "The illustrator's drawings were _____ on screen when animators gave the characters voices and movements.",
+      "translation": "動畫師為角色配上聲音和動作後，插畫家的圖畫便在銀幕上活現眼前。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 158,
+      "sentence": "The campers were _____ when they heard a strange growl outside their tent and could barely move.",
+      "translation": "露營人士聽見帳篷外傳來奇怪的低吼聲，嚇得幾乎動彈不得。",
+      "answer": "petrified"
+    },
+    {
+      "number": 159,
+      "sentence": "The novel remains one of the most _____ works in modern literature, inspiring generations of writers.",
+      "translation": "這本小說仍是現代文學中最具影響力的作品之一，啟發了一代又一代的作家。",
+      "answer": "influential"
+    },
+    {
+      "number": 160,
+      "sentence": "The school conducted an _____ survey so that students could answer honestly without writing their names.",
+      "translation": "學校進行匿名問卷調查，讓學生毋須填寫姓名便可坦誠作答。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 161,
+      "sentence": "A review by an _____ food critic can significantly change the reputation of a small restaurant.",
+      "translation": "一位具影響力的食評家的評論，可以大幅改變小餐廳的聲譽。",
+      "answer": "influential"
+    },
+    {
+      "number": 162,
+      "sentence": "My brother told a _____ joke with an obvious punchline that made everyone groan instead of laugh.",
+      "translation": "哥哥說了一個笑點顯而易見的老套笑話，大家不但沒有笑，反而發出無奈的嘆息。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 163,
+      "sentence": "The newspaper has become an _____ voice in public debates because many policymakers read its editorials.",
+      "translation": "由於許多政策制定者閱讀這份報章的社論，它已成為公共辯論中具影響力的聲音。",
+      "answer": "influential"
+    },
+    {
+      "number": 164,
+      "sentence": "The poem about missing home was deeply _____ to students studying abroad.",
+      "translation": "這首有關思鄉的詩，深深引起海外留學生的共鳴。",
+      "answer": "relatable"
+    },
+    {
+      "number": 165,
+      "sentence": "The sudden closure of the railway station caused _____ disruption to transport across the city.",
+      "translation": "鐵路車站突然關閉，令全市交通受到大規模影響。",
+      "answer": "massive"
+    },
+    {
+      "number": 166,
+      "sentence": "The passenger looked _____ as the roller coaster climbed towards its steepest drop.",
+      "translation": "過山車爬升至最陡峭的下坡位置時，那名乘客看起來驚恐萬分。",
+      "answer": "petrified"
+    },
+    {
+      "number": 167,
+      "sentence": "The cartoon uses _____ situations, such as losing one's keys or missing a bus, to make readers laugh.",
+      "translation": "漫畫利用遺失鑰匙或錯過巴士等容易讓人產生共鳴的情境逗讀者發笑。",
+      "answer": "relatable"
+    },
+    {
+      "number": 168,
+      "sentence": "The hotel's lobby was filled with _____ decorations, including a giant Christmas wreath and strings of lights.",
+      "translation": "酒店大堂擺滿節日裝飾，包括巨型聖誕花環和一串串燈飾。",
+      "answer": "festive"
+    },
+    {
+      "number": 169,
+      "sentence": "The telescope detected a _____ star with many times the mass of the Sun.",
+      "translation": "望遠鏡探測到一顆質量是太陽許多倍的巨大恆星。",
+      "answer": "massive"
+    },
+    {
+      "number": 170,
+      "sentence": "The temporary road signs were removed when the _____ traffic signs were installed.",
+      "translation": "永久交通標誌安裝後，臨時路牌便被移除。",
+      "answer": "permanent"
+    },
+    {
+      "number": 171,
+      "sentence": "The characters in the novel were _____ on stage through expressive acting and carefully designed costumes.",
+      "translation": "小說中的角色透過富有表現力的演技和精心設計的服裝，在舞台上栩栩如生地呈現。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 172,
+      "sentence": "Despite the cold weather, the market remained _____, with carol singers and stalls selling Christmas ornaments.",
+      "translation": "儘管天氣寒冷，市集仍充滿節日氣氛，有唱聖誕頌歌的人和出售聖誕裝飾品的攤檔。",
+      "answer": "festive"
+    },
+    {
+      "number": 173,
+      "sentence": "The geologist told the visitors to stay _____ rather than step onto the unstable edge of the crater.",
+      "translation": "地質學家吩咐訪客留在安全地帶，不要踏上火山口不穩固的邊緣。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 174,
+      "sentence": "The series became popular because its ordinary family arguments were so _____ to viewers.",
+      "translation": "這套劇集大受歡迎，因為劇中平凡的家庭爭執令觀眾很有共鳴。",
+      "answer": "relatable"
+    },
+    {
+      "number": 175,
+      "sentence": "The children wore _____ costumes decorated with stars and ribbons for the holiday parade.",
+      "translation": "孩子們穿上飾有星星和彩帶的節日服裝，參加節日巡遊。",
+      "answer": "festive"
+    },
+    {
+      "number": 176,
+      "sentence": "The students' ideas for a solar-powered model car were _____ when their finished prototype successfully travelled across the classroom.",
+      "translation": "完成的原型車成功駛過課室時，學生設計太陽能模型車的構想得以實現。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 177,
+      "sentence": "The workshop allows junior doctors to share difficult cases with their _____ and learn from one another.",
+      "translation": "工作坊讓初級醫生與同行分享疑難個案，互相學習。",
+      "answer": "peers"
+    },
+    {
+      "number": 178,
+      "sentence": "The neglected garden was _____ by volunteers who planted flowers and created a space for community activities.",
+      "translation": "義工種植花卉，並設置社區活動空間，令荒廢的花園重現生氣。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 179,
+      "sentence": "The professor's book was _____ in persuading historians to reconsider the accepted account of the event.",
+      "translation": "教授的著作對說服歷史學家重新審視該事件的普遍說法具有重大影響力。",
+      "answer": "influential"
+    },
+    {
+      "number": 180,
+      "sentence": "The teacher _____ a distant historical period by asking pupils to act out scenes from everyday life at that time.",
+      "translation": "老師請學生演出當時日常生活的場景，生動地呈現一段久遠的歷史時期。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 181,
+      "sentence": "The old castle was protected by _____ stone walls that were several metres thick.",
+      "translation": "古堡由厚達數米的巨大石牆保護。",
+      "answer": "massive"
+    },
+    {
+      "number": 182,
+      "sentence": "By following the official marking guidelines, the teacher knew she was _____ when assessing the projects.",
+      "translation": "教師遵循官方評分指引，因此知道評核專題研習時有可靠的依據。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 183,
+      "sentence": "Several film stars and pop singers attended the charity gala, where fans queued for photographs with the _____.",
+      "translation": "多位電影明星和流行歌手出席慈善晚宴，粉絲排隊與這些名人合照。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 184,
+      "sentence": "It took the volunteers weeks to clear the _____ pile of rubbish that had accumulated along the beach.",
+      "translation": "義工花了數星期才清理堆積在海灘上的大量垃圾。",
+      "answer": "massive"
+    },
+    {
+      "number": 185,
+      "sentence": "Teenagers sometimes feel pressure to dress like their _____ because they want to fit in with others of the same age.",
+      "translation": "青少年有時感到壓力，要穿得像同輩一樣，因為他們希望融入同齡人的圈子。",
+      "answer": "peers"
+    },
+    {
+      "number": 186,
+      "sentence": "The campaign demonstrated how _____ social media accounts can shape the purchasing decisions of thousands of followers.",
+      "translation": "這項活動展示具影響力的社交媒體帳戶如何左右數以千計追隨者的購買決定。",
+      "answer": "influential"
+    },
+    {
+      "number": 187,
+      "sentence": "The discovery was a _____ success for the research team, attracting worldwide attention and millions of dollars in new funding.",
+      "translation": "這項發現是研究團隊的巨大成功，吸引全球關注及數百萬元的新資助。",
+      "answer": "massive"
+    },
+    {
+      "number": 188,
+      "sentence": "The school replaced the temporary wooden shelters with _____ concrete structures designed to last for decades.",
+      "translation": "學校以可使用數十年的永久混凝土構築物取代臨時木製遮蔽設施。",
+      "answer": "permanent"
+    },
+    {
+      "number": 189,
+      "sentence": "The village took on a _____ appearance as residents hung colourful flags for the annual carnival.",
+      "translation": "居民為一年一度的嘉年華掛上彩旗，令村莊呈現一片喜慶景象。",
+      "answer": "festive"
+    },
+    {
+      "number": 190,
+      "sentence": "The school play deliberately used a _____ ending in which every problem disappeared after a predictable speech about friendship.",
+      "translation": "校園話劇刻意採用老套的結局，在一段毫無新意的友誼演說後，所有問題便迎刃而解。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 191,
+      "sentence": "The dentist explained that the child's baby teeth would gradually be replaced by _____ teeth.",
+      "translation": "牙醫解釋，孩子的乳齒將逐漸被恆齒取代。",
+      "answer": "permanent"
+    },
+    {
+      "number": 192,
+      "sentence": "Through vivid descriptions, the author _____ the sounds, smells and colours of the busy street.",
+      "translation": "作者透過生動的描寫，讓繁忙街道的聲音、氣味和色彩活現眼前。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 193,
+      "sentence": "The blogger's account of feeling nervous on her first day at work was _____ to many new employees.",
+      "translation": "網誌作者描述首日上班的緊張心情，令許多新員工產生共鳴。",
+      "answer": "relatable"
+    },
+    {
+      "number": 194,
+      "sentence": "The mythical creatures were _____ by the game designers, allowing players to watch them move and interact with their surroundings.",
+      "translation": "遊戲設計師令神話生物栩栩如生，讓玩家觀看牠們活動及與周遭環境互動。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 195,
+      "sentence": "The romantic film ended with a _____ speech full of exaggerated declarations of eternal love.",
+      "translation": "浪漫電影以一段充滿誇張永恆愛情宣言、十分老套肉麻的演說作結。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 196,
+      "sentence": "Having never swum in deep water, the boy was _____ when he could no longer touch the bottom of the pool.",
+      "translation": "男孩從未在深水中游泳，當他的腳再也碰不到池底時，便害怕極了。",
+      "answer": "petrified"
+    },
+    {
+      "number": 197,
+      "sentence": "At the fan convention, visitors collected autographs from _____ who had starred in popular television dramas.",
+      "translation": "在粉絲聚會上，訪客收集曾演出熱門電視劇的名人的親筆簽名。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 198,
+      "sentence": "The counsellor shared a personal story to make her advice on exam stress feel more _____ to anxious pupils.",
+      "translation": "輔導員分享個人故事，使應付考試壓力的建議更能引起焦慮學生的共鳴。",
+      "answer": "relatable"
+    },
+    {
+      "number": 199,
+      "sentence": "An _____ caller reported the damaged streetlight without giving any personal details.",
+      "translation": "一名匿名來電者舉報損壞的街燈，沒有提供任何個人資料。",
+      "answer": "anonymous"
+    },
+    {
+      "number": 200,
+      "sentence": "For the city's anniversary, the organisers planned a _____ programme of street performances and colourful processions.",
+      "translation": "為慶祝城市周年紀念，主辦單位策劃了充滿喜慶氣氛的街頭表演和彩色巡遊活動。",
+      "answer": "festive"
+    },
+    {
+      "number": 201,
+      "sentence": "The new employee was _____ when following the approved procedure, even though she had never handled that type of complaint before.",
+      "translation": "新員工雖然從未處理過該類投訴，但遵循獲批准的程序便有穩妥的保障。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 202,
+      "sentence": "Doctors warned that prolonged exposure to extremely loud noise could cause _____ hearing loss that would never fully recover.",
+      "translation": "醫生警告，長期接觸極大噪音可能造成無法完全復原的永久性聽力損失。",
+      "answer": "permanent"
+    },
+    {
+      "number": 203,
+      "sentence": "The souvenir shop sold _____ ornaments covered in glitter and decorated with badly painted hearts.",
+      "translation": "紀念品店出售佈滿閃粉、飾有粗劣手繪心形圖案的俗氣裝飾品。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 204,
+      "sentence": "The loud explosion left the puppy _____, hiding under the sofa and trembling uncontrollably.",
+      "translation": "巨大的爆炸聲把小狗嚇壞了，牠躲在梳化底下，不停顫抖。",
+      "answer": "petrified"
+    },
+    {
+      "number": 205,
+      "sentence": "The leather bag's durable seams and carefully finished edges are signs of high-quality _____.",
+      "translation": "皮袋耐用的接縫和精心處理的邊緣，都是優質工藝的標誌。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 206,
+      "sentence": "When the teacher asked whether they were ready, the entire class shouted 'Yes!' _____.",
+      "translation": "老師問學生是否準備好時，全班異口同聲地喊道：「準備好了！」",
+      "answer": "in unison"
+    },
+    {
+      "number": 207,
+      "sentence": "At the conductor's signal, every member of the choir began singing _____, following the same melody and rhythm.",
+      "translation": "指揮發出信號後，合唱團所有成員便齊聲歌唱，跟隨相同的旋律和節奏。",
+      "answer": "in unison"
+    },
+    {
+      "number": 208,
+      "sentence": "The wax museum displays lifelike figures of _____ from the worlds of music, sport and cinema.",
+      "translation": "蠟像館展出音樂界、體育界和電影界名人的逼真蠟像。",
+      "answer": "celebrities"
+    },
+    {
+      "number": 209,
+      "sentence": "The young inventor earned the respect of her _____ by sharing her knowledge with other students of the same age in the science club.",
+      "translation": "年輕發明家與科學學會中其他同齡學生分享知識，贏得同輩的尊重。",
+      "answer": "peers"
+    },
+    {
+      "number": 210,
+      "sentence": "The instructor checked that every pupil was _____ before allowing the last person to leave the climbing wall.",
+      "translation": "導師確認每位學生都已踏在安全的地面上，才讓最後一人離開攀石牆。",
+      "answer": "on safe ground"
+    },
+    {
+      "number": 211,
+      "sentence": "The student used her new freedom _____ by setting responsible limits on entertainment and completing her schoolwork first.",
+      "translation": "這名學生成熟地運用新獲得的自由，有責任感地限制娛樂時間，並先完成學業。",
+      "answer": "maturely"
+    },
+    {
+      "number": 212,
+      "sentence": "The journalist received a _____ press pass with no expiry date, unlike the temporary passes issued to visiting reporters.",
+      "translation": "記者獲發沒有有效期限的長期採訪證，與發給到訪記者的臨時證件不同。",
+      "answer": "permanent"
+    },
+    {
+      "number": 213,
+      "sentence": "Colourful lanterns and red decorations created a _____ atmosphere throughout the shopping centre during Lunar New Year.",
+      "translation": "農曆新年期間，色彩繽紛的燈籠和紅色裝飾令整個商場充滿節日氣氛。",
+      "answer": "festive"
+    },
+    {
+      "number": 214,
+      "sentence": "The temporary exhibition will close next month, but the museum's _____ collection will remain on display.",
+      "translation": "臨時展覽將於下月結束，但博物館的永久館藏將繼續展出。",
+      "answer": "permanent"
+    },
+    {
+      "number": 215,
+      "sentence": "The desert contains a forest of _____ trees whose ancient trunks have turned into stone.",
+      "translation": "沙漠中有一片石化森林，古老的樹幹已變成石頭。",
+      "answer": "petrified"
+    },
+    {
+      "number": 216,
+      "sentence": "In the fairy tale, the wooden puppet was magically _____ and began to walk and speak like a real boy.",
+      "translation": "在童話中，木偶被魔法賦予生命，開始像真正的男孩一樣走路和說話。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 217,
+      "sentence": "The family prepared a _____ feast to mark the end of Ramadan.",
+      "translation": "一家人準備節日盛宴，慶祝齋戒月結束。",
+      "answer": "festive"
+    },
+    {
+      "number": 218,
+      "sentence": "The intricate carvings on the wooden cabinet revealed the exceptional _____ of the furniture maker.",
+      "translation": "木櫃上精細的雕刻展現了傢俬製作者卓越的工藝。",
+      "answer": "craftsmanship"
+    },
+    {
+      "number": 219,
+      "sentence": "The teenager spoke _____ about her parents' separation, explaining her feelings without blaming either of them.",
+      "translation": "這名青少年成熟地談及父母分居一事，表達自己的感受而不責怪任何一方。",
+      "answer": "maturely"
+    },
+    {
+      "number": 220,
+      "sentence": "The conservation group feared that destroying the wetland would result in the _____ loss of a unique habitat.",
+      "translation": "保育團體擔心破壞濕地會導致獨特棲息地永久消失。",
+      "answer": "permanent"
+    },
+    {
+      "number": 221,
+      "sentence": "Whenever the submarine approaches the surface, the officer _____ through the periscope to check for nearby ships.",
+      "translation": "每當潛艇接近水面，軍官便透過潛望鏡仔細察看附近有沒有船隻。",
+      "answer": "peers"
+    },
+    {
+      "number": 222,
+      "sentence": "Using costumes and reconstructed market stalls, the museum _____ the history of the old fishing village for its visitors.",
+      "translation": "博物館利用服裝和重建的市集攤檔，向訪客生動呈現古老漁村的歷史。",
+      "answer": "brought to life"
+    },
+    {
+      "number": 223,
+      "sentence": "The speaker made a difficult topic more _____ by using examples from everyday school life.",
+      "translation": "講者利用日常校園生活的例子，使艱深的題目更貼近聽眾的生活。",
+      "answer": "relatable"
+    },
+    {
+      "number": 224,
+      "sentence": "The children enjoyed the _____ popcorn coated with powdered cheddar at the cinema.",
+      "translation": "孩子們在戲院享用裹上車打芝士粉、充滿芝士味的爆谷。",
+      "answer": "cheesy"
+    },
+    {
+      "number": 225,
+      "sentence": "Once the flood victims were _____ above the rising water, the firefighters checked them for injuries.",
+      "translation": "水災災民抵達高於上漲水位的安全地帶後，消防員檢查他們有否受傷。",
+      "answer": "on safe ground"
+    }
+  ]
+}

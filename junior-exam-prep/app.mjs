@@ -1,7 +1,7 @@
 import {juniorHighlightToolbar, mountJuniorHighlighter} from '../junior-text-highlighter.mjs?v=20261021-study3';
 
 const JAYDEN_ID = 'df2a3ba9-25be-4b0c-823a-304d4c29c2ba';
-import {MODULES} from './modules.mjs?v=20261019-homework1';
+import {MODULES} from './modules.mjs?v=dec225';
 const host = document.createElement('section');
 host.className = 'junior-app junior-advanced-app';
 host.setAttribute('aria-label', '考試溫習內容');

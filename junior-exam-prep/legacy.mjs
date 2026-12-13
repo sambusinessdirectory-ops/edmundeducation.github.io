@@ -168,6 +168,13 @@ async function openLegacyModule() {
 
 async function loadModule() {
   if (questions && clips) return;
+  if (MODULE_KEY === 'dec-exam-prep') {
+    const data = await (await fetch('./junior-exam-prep/dec225.json')).json();
+    if (data.module !== MODULE_KEY || data.questions.length !== TOTAL || data.formGroups.length !== 15) throw new Error('教材資料未通過完整性檢查。');
+    questions = data.questions; FORM_GROUPS = data.formGroups;
+    clips = window.speechSynthesis ? Object.fromEntries(questions.map(q => [key(q.number), {speech:q.sentence.replace('_____', q.answer)}])) : {};
+    return;
+  }
   if (MODULE_KEY === 'word-forms-35-oct-2026') {
     const [response, answerResponse] = await Promise.all([
       fetch('./junior-exam-prep/word-forms-35-questions.json?v=20261024-1'),
@@ -233,7 +240,7 @@ function renderModule() {
   for (let start = 0; start < TOTAL; start += 20) {
     groups.push(`<section class="junior-question-group" aria-labelledby="junior-group-${start + 1}"><h3 id="junior-group-${start + 1}">Questions ${String(start + 1).padStart(3, '0')}–${String(Math.min(start + 20, TOTAL)).padStart(3, '0')}</h3>${questions.slice(start, start + 20).map(questionCard).join('')}</section>`);
   }
-  host.innerHTML = `<div class="junior-module-heading"><button type="button" class="junior-back" data-back>← 所有模組</button><p class="junior-eyebrow">S2 · OCTOBER 2026</p><h2>${escapeHtml(TITLE)}</h2><p>每題填入一個詞或片語。可以先提交已填答案，或填妥 ${TOTAL} 題後作完整提交。</p></div>
+  host.innerHTML = `<div class="junior-module-heading"><button type="button" class="junior-back" data-back>← 所有模組</button><p class="junior-eyebrow">S2 · ${MODULE_KEY === 'dec-exam-prep' ? 'DECEMBER' : 'OCTOBER'} 2026</p><h2>${escapeHtml(TITLE)}</h2><p>每題填入一個詞或片語。可以先提交已填答案，或填妥 ${TOTAL} 題後作完整提交。</p></div>
   ${juniorHighlightToolbar()}
   <aside class="junior-vocab-window" data-vocab-window aria-label="可移動及調整大小的詞形參考表" ${tableVisible ? '' : 'hidden'}><div class="junior-table-head" data-vocab-drag><div><span class="junior-eyebrow">REFERENCE TABLE · 拖曳移動</span><h3>${FORM_COUNT} 個詞形一覽</h3></div><button type="button" data-toggle-table aria-expanded="${tableVisible}">關閉詞形表</button></div><div class="junior-table-scroll"><table><thead><tr><th>詞族</th><th>詞形</th><th>用法與意思</th></tr></thead><tbody>${tableRows()}</tbody></table></div><span class="junior-vocab-resize is-nw" data-vocab-resize="nw" aria-hidden="true"></span><span class="junior-vocab-resize is-ne" data-vocab-resize="ne" aria-hidden="true"></span><span class="junior-vocab-resize is-sw" data-vocab-resize="sw" aria-hidden="true"></span><span class="junior-vocab-resize is-se" data-vocab-resize="se" aria-hidden="true"></span></aside>
   <div class="junior-exam-toolbar"><span><strong data-answered-count>${answeredCount()}</strong> / ${TOTAL} 題已填</span><button type="button" data-toggle-table aria-expanded="${tableVisible}">${tableVisible ? '隱藏詞形表' : '顯示詞形表'}</button>${translationButton()}<label>跳至題目 <input type="number" min="1" max="${TOTAL}" data-jump aria-label="跳至題目編號"></label><button type="button" data-jump-button>前往</button><span data-submitted-count>${Object.keys(submitted).length} 題已提交</span><button type="button" data-submit-now="partial">提交已填答案</button><button type="button" data-submit-now="final" ${answeredCount() === TOTAL ? '' : 'disabled'}>提交全部</button><span class="junior-toolbar-status" role="status" aria-live="polite" data-toolbar-status></span></div>
@@ -320,6 +327,11 @@ host.addEventListener('click', async (event) => {
     const button = event.target.closest('[data-play]');
     const clip = clips?.[button.dataset.play];
     if (!clip) return;
+    if (clip.speech) {
+      speechSynthesis.cancel();
+      const line = new SpeechSynthesisUtterance(clip.speech);
+      line.lang = 'en-GB'; speechSynthesis.speak(line); return;
+    }
     if (player.src.endsWith(`/q${button.dataset.play}.mp3`) && !player.paused) { player.pause(); return; }
     player.pause(); player.src = `./${clip.path}`;
     try { await player.play(); } catch { button.textContent = '音檔暫時無法播放'; }
@@ -337,6 +349,9 @@ function syncSession() {
   TOTAL = custom ? 138 : 470; TITLE = custom ? '35 Words · Word Form Practice' : 'S2 Exam Prep - Oct 2026';
   assignedOwner = custom ? WORD_FORMS_OWNER : JAYDEN_ID;
   FORM_GROUPS = LEGACY_FORM_GROUPS; FORM_COUNT = custom ? 138 : 47;
+  if (owner === JAYDEN_ID && new URLSearchParams(location.search).get('module') === 'dec-exam-prep') {
+    MODULE_KEY = 'dec-exam-prep'; TOTAL = 225; TITLE = 'Dec Exam Prep'; FORM_COUNT = 15;
+  }
   questions = null; clips = null;
   player.pause(); answers = {}; submitted = {}; view = 'home';
   if (!owner) { host.replaceChildren(); return; }
