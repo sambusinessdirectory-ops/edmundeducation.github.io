@@ -53750,6 +53750,14 @@ export const HOMEWORK_RESOURCE_CATALOG = Object.freeze([
     "url": "ielts-writing-question-preview.html#task2"
   },
   {
+    "id": "junior-exam-prep:dec-exam-prep",
+    "type": "junior-exam-prep",
+    "ordinal": 0,
+    "label": "Dec Exam Prep",
+    "detail": "Jayden · 225 題 · 需以獲分配的學生帳戶登入",
+    "url": "junior-exam-prep.html?module=dec-exam-prep"
+  },
+  {
     "id": "junior-exam-prep:s2-exam-prep-advanced-articles",
     "type": "junior-exam-prep",
     "ordinal": 0,

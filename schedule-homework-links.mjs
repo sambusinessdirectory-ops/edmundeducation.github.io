@@ -452,9 +452,9 @@ export function normalizeHomeworkHref(value) {
       if (target && keys.length === 2 && !positive(target, 1000000)) return null;
     } else {
       const module = parsed.searchParams.get("module");
-      if (!["s2-exam-prep-oct-2026", "s2-exam-prep-advanced-tense", "s2-exam-prep-advanced-articles", "s2-exam-prep-advanced-non-tense-non-articles"].includes(module)) return null;
+      if (!["dec-exam-prep", "s2-exam-prep-oct-2026", "s2-exam-prep-advanced-tense", "s2-exam-prep-advanced-articles", "s2-exam-prep-advanced-non-tense-non-articles"].includes(module)) return null;
       if (keys.some(key => !["module", "question"].includes(key)) || keys.length > 2) return null;
-      if (keys.length === 2 && (module === "s2-exam-prep-oct-2026" || !positive("question", 50))) return null;
+      if (keys.length === 2 && (["dec-exam-prep", "s2-exam-prep-oct-2026"].includes(module) || !positive("question", 50))) return null;
     }
     return `${parsed.pathname.slice(1)}?${parsed.searchParams.toString()}`;
   }
