@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eddy's Mansion · EdmundEducation</title>
+<meta name="theme-color" content="#21160d">
+<meta name="description" content="Explore Eddy's Mansion in 3D. Walk through the Grand Hall, the library and eleven more spaces across two floors.">
+<link rel="canonical" href="https://edmundeducation.com/eddys-mansion/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://eddy-mansion-assets.edmundeducation.workers.dev" crossorigin>
+<link rel="preload" href="./grand-hall.webp" as="image" fetchpriority="high">
+<meta property="og:title" content="Eddy's Mansion">
+<meta property="og:description" content="Walk through 13 rooms and spaces in a two-storey 3D mansion.">
+<meta property="og:image" content="https://edmundeducation.com/eddys-mansion/grand-hall.webp">
+<meta property="og:url" content="https://edmundeducation.com/eddys-mansion/">
+<style>
+*{box-sizing:border-box}html,body{background:#1e1712;color:#fcf4e5;font:14px/1.4 "Helvetica Neue",Arial,sans-serif;margin:0;width:100%;height:100%;overflow:hidden;--pad:clamp(20px,3.4vw,60px);--gold:#ebca91}
+body{user-select:none;-webkit-user-select:none}
+canvas,#shade,#veil{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+canvas{cursor:grab;outline:none}canvas:active{cursor:grabbing}
+#shade,#veil{pointer-events:none}
+#shade{background:linear-gradient(#100c09a8,transparent 19%,transparent 70%,#0c0806bf),radial-gradient(ellipse 72% 78% at 50% 47%,transparent 50%,#180e0755)}
+#veil{background:#160f0b;opacity:0;transition:opacity .15s;z-index:3}
+header,footer{display:flex;align-items:center;justify-content:space-between;left:var(--pad);right:var(--pad);position:absolute;pointer-events:none}
+header{top:clamp(21px,4.1vh,52px)} footer{bottom:clamp(21px,5.3vh,60px);align-items:flex-end}
+h1,h2,h3{margin:0;font:normal 26px/1.07 Georgia,'Times New Roman',serif;letter-spacing:-.03em}
+h1{display:flex;align-items:center;gap:13px;font-size:clamp(21px,1.85vw,32px);text-shadow:0 1px 14px #160a00a1}
+h1 svg{color:var(--gold);width:35px;height:42px}
+svg{vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round;width:19px;height:19px}
+nav{display:flex;gap:11px;align-items:center;pointer-events:auto}
+button{background:transparent;color:inherit;border:0;cursor:pointer;font:inherit;padding:0;transition:background .22s,border-color .22s}
+header button,footer button,.close{height:44px;width:44px;display:flex;align-items:center;justify-content:center;border:1px solid #f2e5ca61;border-radius:50%;background:#190f098c;backdrop-filter:blur(13px)}
+header button:hover,footer button:hover,.close:hover{border-color:var(--gold);background:#70553ada}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+#planBtn{padding:0 18px;width:auto;border-radius:26px;gap:10px;font-size:14px;font-weight:500}
+#planBtn svg{width:18px}
+#caption{filter:drop-shadow(0 2px 6px #1d0f05b3)}
+.overline{display:flex;align-items:center;gap:12px;font-size:10.5px;color:var(--gold);text-transform:uppercase;letter-spacing:.22em;font-weight:550}
+.overline::before{content:'';height:1px;width:32px;background:var(--gold)}
+h2{font-size:clamp(34px,3.55vw,65px);margin-top:10px;line-height:1.03}
+#count{font:15px Georgia,serif;font-variant-numeric:tabular-nums;margin-right:10px;display:flex;align-items:center;gap:9px}
+#count i{width:1px;background:#fffbdd82;height:15px;transform:rotate(25deg)}
+#count em{font-style:normal;opacity:.72}
+footer nav{padding-bottom:3px}
+#hints{position:fixed;pointer-events:none;bottom:clamp(23px,5.55vh,63px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;white-space:nowrap;background:#170f0a91;border:1px solid #fff1d438;border-radius:35px;height:46px;padding:0 20px;backdrop-filter:blur(12px);font-size:13px;transition:opacity .4s}
+#hints b{display:flex;gap:3px}kbd{font:500 11px/20px Arial;border-radius:4px;width:21px;text-align:center;border:1px solid #fff9e589;color:inherit}
+#hints span{margin:0 5px;height:17px;width:1px;background:#fcf4e54a}
+dialog{position:absolute;inset:0;border:1px solid #ad936856;border-radius:14px;padding:32px 36px;max-width:min(890px,94vw);width:100%;max-height:93dvh;background:#211b16f7;color:#fcf4e5;box-shadow:0 22px 100px #130d0954}
+dialog::backdrop{backdrop-filter:blur(11px);background:#0e0906a9}
+.close{position:absolute;right:24px;top:22px;width:37px;height:37px}
+h3{font-size:34px}
+#tabs{margin:22px 0 10px;display:flex;gap:28px;border-bottom:1px solid #ecd6b633}
+#tabs button{opacity:.65;padding:6px 0 10px;font-size:14px;border-bottom:1.5px solid transparent}
+#tabs button.on{opacity:1;border-color:var(--gold);color:var(--gold)}
+#sheet{display:grid;grid-template-columns:2.2fr 1fr;gap:24px;align-items:center}
+#drawing{width:100%;height:auto;stroke:none;overflow:visible}
+#drawing text{text-anchor:middle;font:600 .87px Arial}
+#drawing g[data-go]{cursor:pointer;outline:none}
+#drawing g[data-go]:hover circle,#drawing g[data-go]:focus-visible circle{fill:white}
+#rooms button{padding:10px;width:100%;display:flex;align-items:center;gap:14px;text-align:left;border-radius:6px;font-size:14px}
+#rooms button:hover,#rooms .on{background:#f6e4cc12;color:var(--gold)}
+#rooms small{color:var(--gold);opacity:.75;font:12px Georgia,serif}
+#help{border-top:1px solid #ecd6b633;padding:16px 0 0;color:#cfbeaa;font-size:12px;line-height:1.7}
+#stick{display:none;position:fixed;touch-action:none;left:24px;bottom:126px;border:1px solid #fff4;width:102px;height:102px;background:#180f0a50;backdrop-filter:blur(4px);border-radius:50%}
+#stick i{display:block;width:42px;height:42px;margin:29px;border:1px solid #fffc;background:#fcf4e539;border-radius:50%}
+#notice{max-width:490px;margin:22vh auto;padding:28px;position:relative}
+[hidden]{display:none!important}
+@media (max-width:960px){#hints{font-size:12px;bottom:125px}#sheet{grid-template-columns:1.7fr 1fr}}
+@media (pointer:coarse){#stick{display:block}#hints{display:none}}
+@media(max-width:640px){#planBtn{padding:0;width:40px}#planBtn span,#count,#full{display:none}h1 svg{width:26px}h1{gap:9px}h2{font-size:30px}footer button{width:36px;height:36px}footer nav{gap:6px}.overline{font-size:9px}dialog{padding:24px 18px}#sheet{display:block}#rooms{display:grid;grid-template-columns:1fr 1fr}#rooms button{font-size:12px;padding:9px 3px;gap:6px}#hints{bottom:106px}}
+@media(max-height:480px){#stick{bottom:93px;scale:.8}h2{font-size:28px}#hints{display:none}header{top:14px}footer{bottom:14px}}
+.quiet header,.quiet footer,.quiet #hints{display:none!important}
+.quiet #shade{background:radial-gradient(ellipse 72% 78% at 50% 47%,transparent 50%,#180e073d)}
+h1 small{font:500 10px/1.8 Arial,sans-serif;color:var(--gold);padding-left:14px;margin-left:2px;border-left:1px solid #ebca9177;letter-spacing:.17em;text-transform:uppercase}
+@media(max-width:650px){h1 small{display:none}}
+#details{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px 12px;padding:6px 0 23px}
+#details button{text-align:left;min-width:0;color:#fff1d7;line-height:1.3}
+#details button>span{display:block;overflow:hidden;position:relative;border:1px solid #ecd5a244;border-radius:5px;aspect-ratio:1.67;background:#39291f}
+#details img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+#details button:hover img,#details button:focus-visible img{transform:scale(1.062)}
+#details button:hover span,#details button:focus-visible span{border-color:var(--gold)}
+#details span:after{position:absolute;top:7px;right:7px;background:#190e08a6;color:white;content:'↗';border:1px solid #fffbdd56;display:grid;place-items:center;border-radius:50%;width:24px;height:24px}
+#details strong{display:block;margin:6px 0 3px;font:normal 18px/1.1 Georgia,serif}
+#details small{display:block;color:#d2b687;letter-spacing:.08em;text-transform:uppercase;font-size:9px}
+@media(max-height:770px) and (min-width:641px){#details button>span{aspect-ratio:2.2}#details{gap:12px}#tabs{margin-top:14px}}
+@media(max-width:640px){#details{grid-template-columns:repeat(2,minmax(0,1fr))}#details strong{font-size:16px}#tabs{gap:17px}#tabs button{font-size:13px}}
+@media(max-width:350px){#tabs{gap:10px}#tabs button{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+header{top:max(env(safe-area-inset-top),clamp(16px,4vh,48px))}
+footer{bottom:max(env(safe-area-inset-bottom),clamp(18px,5vh,60px))}
+header,footer{left:max(var(--pad),env(safe-area-inset-left));right:max(var(--pad),env(safe-area-inset-right))}
+a{color:inherit}
+#home{display:grid;place-items:center;text-decoration:none;width:38px;height:42px;pointer-events:auto;border-radius:50%;margin-left:-7px}
+#home:hover{background:#24160d96}
+#home svg{width:21px;height:21px;color:#fff5e5}
+h1{gap:11px}
+h1>svg{width:31px}
+#home:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#options{width:min(475px,92vw)}
+#options h4{font:normal 23px Georgia,serif;margin:24px 0 10px}
+#options p{margin:9px 0;color:#e3d6c3;font-size:14px;line-height:1.55}
+#modes{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:18px}
+#modes button{display:block;padding:14px 0;border:1px solid #e8cba349;border-radius:9px;font:17px Georgia,serif}
+#modes small{display:block;font:11px/1.42 "Helvetica Neue",sans-serif;margin-top:6px;color:#dfc9ad}
+#modes button[aria-pressed=true]{border-color:#f2cf8c;background:#e8c08422;color:#ffdb9a}
+#modes button:hover{background:#e8c08414}
+.credit{display:flex;justify-content:space-between;font-size:12px;color:var(--gold);padding-top:18px;margin-top:20px;border-top:1px solid #e8cba34d}
+.credit a{text-decoration:none}
+.credit a:hover{text-decoration:underline}
+#loading{position:fixed;inset:0;z-index:9;display:flex;align-items:flex-end;justify-content:center;background:#26180e;color:#fff5df;isolation:isolate;overflow:auto;transition:opacity .4s}
+#loading::before,#loading::after{content:'';position:absolute;inset:0;z-index:-1}
+#loading::before{background:url(./grand-hall.webp) 50% 43%/cover}
+#loading::after{background:linear-gradient(180deg,#170e09a3,transparent 25%,#140d081f 45%,#130c06e0 86%,#120b07f2),radial-gradient(ellipse at 50% 37%,transparent 25%,#1b0b0566)}
+#loading.arrived{opacity:0;pointer-events:none}
+#loading .leave{position:absolute;left:max(var(--pad),env(safe-area-inset-left));top:max(env(safe-area-inset-top),4dvh);font-size:14px;text-shadow:0 2px 9px #120800;text-decoration:none}
+.welcome{padding:30px 12px max(10dvh,env(safe-area-inset-bottom));text-align:center;text-shadow:0 2px 16px #110905;max-width:100%}
+.welcome h3{font-size:clamp(38px,5vw,78px);line-height:1.08;letter-spacing:-.045em}
+.crest{display:flex;align-items:center;justify-content:center;gap:20px;color:#f3d190;margin:0 auto 16px;filter:drop-shadow(0 1px 5px #241409)}
+.crest::before,.crest::after{content:'';height:1px;background:#f9d9a6a3;width:62px}
+.crest svg{width:35px;height:35px}
+#meter,#progress{width:min(324px,75vw);margin:auto}
+#meter{margin-top:32px;height:2px;background:#fff2dc4a;overflow:hidden}
+#bar{height:100%;background:#f8ce88;transform:scaleX(0);transform-origin:left;transition:transform .22s}
+#progress{display:flex;justify-content:space-between;gap:10px;margin-top:13px;font:14px/1.4 Georgia,serif;letter-spacing:.01em}
+#percent{font:12px/1.6 Arial,sans-serif;font-variant-numeric:tabular-nums;color:#f4ce94}
+#notice{padding:0;margin:18px auto 0;max-width:440px}
+#notice p{line-height:1.55;font-size:16px}
+#notice a{display:inline-block;text-decoration:none;border-radius:30px;border:1px solid #fcdfa98c;padding:10px 16px;background:#24170ecc;margin:6px}
+#notice a:first-of-type{background:#eac891;color:#311f0e;text-shadow:none}
+#stream,#touchHint,#opening{pointer-events:none;position:fixed;left:50%;transform:translateX(-50%);white-space:nowrap;z-index:4;border-radius:25px;background:#201309c9;padding:8px 14px;font-size:12px}
+#touchHint,.touch{display:none}
+#stream{top:clamp(78px,12dvh,110px)}
+#opening{top:46%;padding:12px 18px;font-size:15px}
+@media(pointer:coarse){
+  .touch,#touchHint{display:block}
+  #touchHint{top:clamp(108px,17dvh,155px)}
+  .keys{display:none}
+  #stick{left:max(23px,env(safe-area-inset-left));bottom:max(110px,calc(96px + env(safe-area-inset-bottom)))}
+}
+@media(max-width:740px){
+  h1{gap:6px;font-size:clamp(18px,5.25vw,24px)}
+  h1>svg{width:23px;height:33px}
+  #home{width:32px;margin-left:-6px}
+  nav{gap:7px}
+  #planBtn,#settings{width:42px;height:42px}
+  #planBtn{padding:0}#planBtn span{display:none}
+  h2{font-size:clamp(23px,6.6vw,34px)}
+  footer button{width:42px;height:42px}
+  #modes button{font-size:15px}
+  #modes small{font-size:10px}
+  .welcome{padding-bottom:max(12dvh,env(safe-area-inset-bottom))}
+}
+@media(max-width:365px){h1>svg{display:none}#modes small{letter-spacing:-.025em}}
+@media(max-height:500px){
+ .welcome{padding-bottom:7dvh}
+ .welcome h3{font-size:38px}.crest{display:none}#meter{margin-top:16px}
+ #stick{bottom:74px}header{top:11px}footer{bottom:max(env(safe-area-inset-bottom),12px)}
+ #touchHint{top:92px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+</style>
+</head>
+<body>
+<main id="tour" inert>
+<canvas id="world" tabindex="0" aria-label="3D walkthrough. WASD to move. Drag or use arrow keys to look. M opens the floor plan."></canvas>
+<div id="shade"></div>
+<header>
+<h1><a id="home" href="/" title="Back to EdmundEducation" aria-label="Back to EdmundEducation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a><svg viewBox="0 0 40 48" aria-hidden="true"><path d="M4 41V20a16 16 0 0 1 32 0v21M8 41V20a12 12 0 0 1 24 0v21M8 20h24m-12-12v33M8 20h24m-12 0-8-9m8 9 8-9M14 20v21m12-21v21M4 41h32M1 45h38"/></svg>Eddy's Mansion</h1>
+<nav>
+<button id="planBtn" aria-label="Floor plan" title="Floor plan (M)"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3ZM3 14h6m0-11v7m0 6v5m0-11h5m3 0h4m-6 5v6"/></svg><span>Floor plan</span></button>
+<button id="settings" title="Display and controls" aria-label="Display and controls"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg></button>
+<button id="full" aria-label="Toggle fullscreen" title="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+</nav>
+</header>
+<footer>
+<div id="caption" aria-live="polite"><div class="overline" id="level">Ground floor</div><h2 id="name">Grand Hall</h2></div>
+<nav><div id="count"><span id="idx">01</span><i></i><em>13</em></div>
+<button id="prev" aria-label="Previous room" title="Previous room"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg></button>
+<button id="next" aria-label="Next room" title="Next room"><svg viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></svg></button></nav>
+</footer>
+<div id="hints"><b><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></b>Move<span></span><svg viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="6.5"/><path d="M12 6v4"/></svg>Drag to look</div>
+<div id="touchHint">Use the joystick to walk · Drag to look</div>
+<div id="stream" hidden role="status">Preparing nearby rooms</div>
+<div id="opening" hidden role="status">Opening the room…</div>
+<div id="stick"><i></i></div>
+<div id="veil"></div>
+<dialog id="plan" aria-label="Floor plan and close-ups">
+<button class="close" id="close" aria-label="Close floor plan"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<h3>Floor plan</h3>
+<div id="tabs"><button>Ground floor</button><button>Upper floor</button><button>Close-ups</button></div>
+<section id="details" aria-label="Detail views" hidden></section>
+<div id="sheet"><svg id="drawing" viewBox="-24.7 -18.5 45.6 30.2" aria-label="Room locations"></svg><div id="rooms"></div></div>
+<div id="help">Select a room to visit. Move with WASD, hold Shift to walk faster, and drag or use the arrow keys to look around. Press H to hide or restore the controls. Press M for this plan.</div>
+</dialog>
+<dialog id="options" aria-labelledby="preferencesTitle">
+<button class="close" id="closeSettings" aria-label="Close display settings"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<h3 id="preferencesTitle">Display</h3>
+<p>Picture quality stays fixed as you move.</p>
+<div id="modes" role="group" aria-label="Picture quality">
+<button data-mode="full">Original<small>Finest detail</small></button>
+<button data-mode="balanced">Balanced<small>For mobile</small></button>
+<button data-mode="light">Light<small>Fewer pixels</small></button>
+</div>
+<h4>Exploring the house</h4>
+<p class="keys">Move with WASD. Hold Shift to walk faster. Drag or use the arrow keys to look around.</p>
+<p class="keys">Press M for the floor plan, H to hide or restore the controls and F for full screen.</p>
+<p class="touch">Use the joystick to move and drag anywhere else to look around. Tap the floor plan to jump to a room.</p>
+<p>Use the arrows beside the room name to tour both floors. Open Close-ups on the floor plan to see the finer details.</p>
+<div class="credit"><a href="./credits.txt" target="_blank" rel="noopener">Art &amp; credits ↗</a><a href="/">EdmundEducation ↗</a></div>
+</dialog>
+</main>
+<div id="loading">
+<a class="leave" href="/">← &nbsp; EdmundEducation</a>
+<div class="welcome">
+<div class="crest" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M5 42V22a19 19 0 1 1 38 0v20M10 42V22a14 14 0 0 1 28 0v20M10 22h28M24 8v34M16 22v20m16-20v20M14 12l10 10 10-10M4 42h40M1 46h46"/></svg></div>
+<h3>Eddy's Mansion</h3>
+<div id="meter" role="progressbar" aria-label="Loading the mansion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="bar"></div></div>
+<div id="progress"><span id="status" role="status">Opening the house</span><span id="percent">0%</span></div>
+<section id="notice" role="alert" hidden><p id="reason"></p><a id="retry" href="">Try again</a><a href="/">Back to home</a></section>
+<noscript>Enable JavaScript to explore the house.</noscript>
+</div>
+</div>
+<script>
+window.mansionError=function(message){
+ const layer=document.getElementById('loading')
+ if(!layer){location.reload();return}
+ clearTimeout(window.dismissIntro)
+ layer.hidden=false;layer.classList.remove('arrived')
+ document.getElementById('reason').textContent=message
+ document.getElementById('meter').hidden=true
+ document.getElementById('progress').hidden=true
+ document.getElementById('notice').hidden=false
+ document.getElementById('retry').onclick=function(e){e.preventDefault();location.reload()}
+}
+</script>
+<!--bundle-->
+</body></html>

@@ -1,0 +1,19 @@
+{
+  "name": "eddy-mansion-assets",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "restore": "node tools/restore.mjs",
+    "verify": "node tools/verify.mjs",
+    "test": "node tools/web-test.mjs",
+    "motion": "node tools/motion.mjs"
+  },
+  "dependencies": {
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.64.1"
+  }
+}

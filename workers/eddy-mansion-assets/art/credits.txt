@@ -1,0 +1,52 @@
+# Eddy’s Mansion · Ashcombe House, Phase III
+
+Geometry, fixtures, architectural studies, textile prints, wallpapers, playing cards, decorative labels, book bindings, stationery and lighting were created for this project except where credited below. The letter and book text are fictional.
+
+## Open Access collection at The Metropolitan Museum of Art
+
+The Met marks the following images as public domain. See the [Open Access policy](https://www.metmuseum.org/policies/image-resources).
+
+- Thomas Cole, [The Oxbow](https://www.metmuseum.org/art/collection/search/10497)
+- John Frederick Kensett, [Lake George](https://www.metmuseum.org/art/collection/search/11311)
+- Albert Bierstadt, [The Rocky Mountains, Lander’s Peak](https://www.metmuseum.org/art/collection/search/10154) and [Merced River, Yosemite Valley](https://www.metmuseum.org/art/collection/search/10150)
+- Claude Lorrain, [Pastoral scene with a bridge](https://www.metmuseum.org/art/collection/search/397659) and [Roman Landscape](https://www.metmuseum.org/art/collection/search/459361)
+- [Library carpet](https://www.metmuseum.org/art/collection/search/450506), [runner](https://www.metmuseum.org/art/collection/search/451494) and [medallion carpet](https://www.metmuseum.org/art/collection/search/448422)
+
+## Poly Haven
+
+The following assets are distributed under [CC0](https://polyhaven.com/license). Their geometry or texture data was repacked for this walkthrough.
+
+- Rico Cilliers — [Marble Bust 01](https://polyhaven.com/a/marble_bust_01), [Horse Statue 01](https://polyhaven.com/a/horse_statue_01) and [Mantel Clock 01](https://polyhaven.com/a/mantel_clock_01) with rigging by Yann Kervran
+- James Ray Cock — [Antique Ceramic Vase 01](https://polyhaven.com/a/antique_ceramic_vase_01) and [Vintage Grandfather Clock 01](https://polyhaven.com/a/vintage_grandfather_clock_01) with rigging by Yann Kervran
+- Jenelle van Heerden — [Walnut Veneer](https://polyhaven.com/a/walnut_veneer)
+- Rob Tuytel — [Fine Grained Wood](https://polyhaven.com/a/fine_grained_wood) and [Brown Leather](https://polyhaven.com/a/brown_leather)
+- Sergej Majboroda — [Meadow](https://polyhaven.com/a/meadow) and [Herringbone Parquet](https://polyhaven.com/a/herringbone_parquet), with parquet processing by Jenelle van Heerden
+
+## Geography and software
+
+The library globe uses [Natural Earth land polygons](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/). Natural Earth data is [public domain](https://www.naturalearthdata.com/about/terms-of-use/).
+
+Three.js is used under the MIT license. Its full copyright and permission notice is included below. The offline lighting tool uses the system WebP encoder.
+
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

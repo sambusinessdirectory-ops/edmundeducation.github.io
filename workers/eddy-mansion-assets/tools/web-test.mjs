@@ -1,0 +1,68 @@
+import assert from 'node:assert/strict'
+import {startBrowser} from './browser.mjs'
+import {writeFileSync} from 'node:fs'
+import {webkit,firefox} from 'playwright'
+const url=process.env.URL||'http://127.0.0.1:8394/eddys-mansion/'
+const phone=process.env.PHONE==='1',engine=process.env.ENGINE||'chromium'
+const prefix=process.env.TAG||engine+(phone?'-phone':'')
+const browser=await (engine==='chromium'?startBrowser():engine==='webkit'?webkit.launch({executablePath:process.env.WEBKIT_PATH}):firefox.launch())
+const errors=[],times=[]
+try{
+ const page=await browser.newPage({viewport:phone?{width:390,height:844}:{width:1312,height:808},deviceScaleFactor:phone?3:1,hasTouch:phone,isMobile:phone&&engine!=='firefox'})
+ page.on('pageerror',e=>{errors.push(e.message);console.log(e.message.slice(0,180))})
+ page.on('console',e=>{if(e.type()==='error'||/WebGL/.test(e.text()))console.log(e.type(),e.text().slice(0,140))})
+ page.on('requestfailed',r=>console.log('failed',r.url().slice(0,85),r.failure()))
+ let count=0
+ page.on('request',r=>{if(r.url().endsWith('.bin'))count++})
+ const shot=name=>page.screenshot({path:'checks/'+prefix+'-'+name+'.jpg',quality:91,scale:'css'})
+ const load=async warm=>{
+  const start=Date.now()
+  await page.goto(url,{waitUntil:'domcontentloaded',timeout:70000})
+  if(!warm)await shot('loading')
+  await page.waitForSelector('#world[data-ready],#notice:not([hidden])',{state:'attached',timeout:80000})
+  if(!await page.locator('#notice').getAttribute('hidden')&&await page.locator('#notice').isVisible())throw Error(await page.locator('#notice').innerText())
+  await page.waitForSelector('#world[data-complete]',{timeout:70000})
+  await page.waitForTimeout(500)
+  const metrics=await page.evaluate(()=>{const c=document.getElementById('world');return {marks:performance.getEntriesByType('mark').map(m=>[m.name,Math.round(m.startTime)]),resolution:[c.width,c.height],quality:c.dataset.quality,label:document.querySelector('#name').innerText,overflow:document.body.scrollWidth>innerWidth}})
+  console.log(prefix,warm?'warm':'cold',Date.now()-start,'ms',count,'requests',JSON.stringify(metrics))
+  times.push({count,...metrics})
+  assert.equal(metrics.overflow,false)
+ }
+ await load(false)
+ await shot('arrival')
+ if(phone){
+  const s=await page.locator('#stick').boundingBox()
+  assert.ok(s)
+  if(engine==='chromium'){
+   const cd=await page.context().newCDPSession(page)
+   const touch=(type,points)=>cd.send('Input.dispatchTouchEvent',{type,touchPoints:points})
+   await touch('touchStart',[{x:s.x+51,y:s.y+51}]);await touch('touchMove',[{x:s.x+51,y:s.y+8}])
+   await page.waitForTimeout(780)
+   await touch('touchEnd',[])
+   await shot('moved')
+  }
+ }
+ await page.locator('#settings').click()
+ await shot('options')
+ for(const m of ['light','full','balanced']){
+  await page.locator('[data-mode='+m+']').click()
+  assert.equal(await page.locator('canvas').getAttribute('data-quality'),m)
+ }
+ await page.locator('#closeSettings').click()
+ await page.locator('#next').click()
+ await page.waitForFunction(()=>document.getElementById('name').textContent==='West Passage')
+ await page.locator('#planBtn').click()
+ await page.getByText('Upper floor',{exact:true}).first().click()
+ await page.locator('#rooms button').filter({hasText:'Private Study'}).click()
+ await page.waitForFunction(()=>document.getElementById('name').textContent==='Private Study')
+ await page.waitForTimeout(450)
+ await shot('study')
+ if(!process.env.QUICK){
+  count=0
+  await page.goto('about:blank')
+  await load(true)
+  assert.equal(count,0)
+ }
+ assert.deepEqual(errors,[])
+ writeFileSync('checks/'+prefix+'-timing.json',JSON.stringify(times,null,2))
+}finally{await browser.close()}
