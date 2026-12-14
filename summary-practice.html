@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-HK"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>文章大綱寫作練習系統 · Edmund Education</title>
+<link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
+<link rel="stylesheet" href="summary-practice.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.110.8/dist/umd/supabase.js" integrity="sha384-M65KxMm/JqBppck6onbmAgPVMBHrmPCf1L17Q+71EcvI9/VVI8j5cqoxQf6lj6h2" crossorigin="anonymous"></script>
+<script src="supabase-config.js"></script>
+<script src="writing-submission-config.js"></script>
+<script src="shared-system-nav.js?v=20261128-no-transition3"></script>
+<script type="module" src="summary-practice.mjs"></script>
+</head><body>
+<div class="wrap">
+<header><a href="./">← Edmund Education</a><a href="writing-submission.html">交文及老師評語 ↗</a><button id="account">登入</button></header>
+<div class="mast"><div><small>94　 /　 SUMMARY WRITING</small><h1>文章大綱寫作練習系統</h1></div><span class="bars" aria-hidden="true"></span></div>
+<div id="notice" role="status"></div>
+<main>載入練習中…</main>
+<dialog id="login"><form id="auth">
+<h2>登入練習系統</h2>
+<select name="role" aria-label="身分"><option value="student">學生</option><option value="admin">交文系統管理員</option></select>
+<input name="username" autocomplete="username" placeholder="用戶名稱" required>
+<input type="password" name="password" autocomplete="current-password" placeholder="密碼" required>
+<p role="alert"></p><button class="primary">登入</button> <button type="button" id="cancel">取消</button>
+</form></dialog>
+</div></body></html>
