@@ -18,6 +18,7 @@ assert.equal(new Set(systems.map(({ href }) => href)).size, systems.length, "sys
 
 const shortNames = Object.freeze({
   "companion-exp": "Companian EXP",
+  "summary-practice": "文章大綱寫作",
   "question-collection": "提問集", "background-music": "背景音樂系統",
   progress: "Edmund 英文發展進度表", flashcards: "Flashcards", writing: "寫作練習", "writing-submission": "Writing 交文",
   speaking: "Edmund 英語說話", listening: "Edmund 英語聆聽", sentence: "句子結構", idioms: "Edmund 英文成語",

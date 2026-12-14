@@ -496,6 +496,15 @@ export const EDMUND_PWA_APPS = Object.freeze([
     "manifest": "/pwa-manifests/companion-exp.webmanifest"
   },
   {
+    "id": "summary-practice",
+    "href": "summary-practice.html",
+    "zh": "文章大綱寫作練習系統",
+    "en": "Summary Writing",
+    "name": "文章大綱寫作練習系統｜EdmundEducation",
+    "shortName": "文章大綱寫作",
+    "manifest": "/pwa-manifests/summary-practice.webmanifest"
+  },
+  {
     "id": "country-name-spelling",
     "href": "country-name-spelling.html",
     "zh": "國家名稱拼寫",
