@@ -155,6 +155,9 @@
       "tools/test-professional-discussion-timing.mjs"
     ],
     "[writing-release]": [
+      "summary-practice.*",
+      "summary-sets.mjs",
+      "summary-schema.sql",
       "essay-memorization.*",
       "writing-practice-*",
       "writing-practice.*",
