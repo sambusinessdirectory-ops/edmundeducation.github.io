@@ -29,7 +29,11 @@ assert.ok([...data.singleWord, ...data.shortPhrase].every(item => /^[A-E]$/.test
 assert.ok([...data.singleWord, ...data.shortPhrase].every(item => item.question && item.ideas.includes("→")), "each prompt needs a question and thinking path");
 assert.equal(data.singleWord.filter(item => item.script).length, 333, "the supplied Sheet1 PDF must populate 333 Single Word passages");
 assert.equal(data.singleWord.filter(item => !item.script).length, 11, "questions absent from the supplied sheet must remain blank");
-assert.ok(data.shortPhrase.every(item => item.script === ""), "Short Phrase scripts are outside this release");
+assert.deepEqual(Array.from(data.shortPhrase.filter(item => !item.script), item => item.question), ["Ministerial System"]);
+assert.ok(data.shortPhrase.filter(item => item.script).every(item =>
+  item.script.startsWith("Good morning,") && item.script.length > 1500 &&
+  !/Topic Type|思路|世界衛生組織/.test(item.script) && item.audio));
+assert.ok(data.shortPhrase.filter(item => !item.script).every(item => !item.audio && !item.timings.length));
 assert.ok(data.singleWord.filter(item => item.script).every(item => item.script.startsWith("Good morning, everyone.")), "every supplied passage needs the authored opening");
 assert.ok(data.singleWord.filter(item => item.script).every(item => item.script.length > 900), "every supplied passage must be complete");
 assert.ok(data.singleWord.filter(item => item.script).every(item => !/Edmund Education|highest dividends|instagram\.com/.test(item.script)), "PDF headers and footers must not leak into passages");
@@ -60,6 +64,7 @@ const practice = ui.practiceHtml({ ...data.shortPhrase[0], kind: "phrase" }, fal
 assert.match(practice, /Blind Loyalty/);
 assert.doesNotMatch(practice, /Thinking Path/, "practice hints stay hidden initially");
 assert.match(ui.practiceHtml({ ...data.shortPhrase[0], kind: "phrase" }, true), /Thinking Path/);
+assert.match(ui.practiceHtml({ ...data.shortPhrase[0], kind: "phrase" }, true), /<audio controls/);
 const picker = ui.practiceModePickerHtml("");
 for (const label of ["Single Word", "Short Phrase", "Single Word and Short Phrase"]) assert.match(picker, new RegExp(label));
 assert.equal(ui.drawQuestion("", "single").kind, "single");
@@ -95,17 +100,17 @@ const audioTimings = context.window.EDMUND_SPEAKING_IMPROMPTU_HKPF_AUDIO_TIMINGS
 assert.equal(audioMeta.engine, "Kokoro-82M");
 assert.equal(audioMeta.voice, "bm_fable");
 assert.equal(audioMeta.language, "en-gb");
-assert.equal(audioMeta.count, 333);
+assert.equal(audioMeta.count, 712);
 assert.equal(audioMeta.complete, true);
-assert.equal(Object.keys(audio).length, 333);
-assert.equal(new Set(Object.values(audio)).size, 333);
+assert.equal(Object.keys(audio).length, 712);
+assert.equal(new Set(Object.values(audio)).size, 712);
 assert.ok(Object.values(audio).every(path => path.startsWith("assets/speaking-system/audio/edmund-neural/part3/impromptu-hkpf/v1/") && path.endsWith(".mp3")));
-assert.equal(Object.keys(audioTimings).length, 333, "every completed passage needs audio-derived synchronization timings");
-assert.equal(Object.values(audioTimings).reduce((total, rows) => total + rows.length, 0), 101304);
+assert.equal(Object.keys(audioTimings).length, 712, "every completed passage needs audio-derived synchronization timings");
+assert.equal(Object.values(audioTimings).reduce((total, rows) => total + rows.length, 0), 101304 + 115396);
 const visibleWordPattern = /[\p{L}\p{N}]+(?:[’'][\p{L}\p{N}]+)*(?:-[\p{L}\p{N}]+)*/gu;
-for (const question of data.singleWord.filter(item => item.script)) {
+for (const question of [...data.singleWord, ...data.shortPhrase].filter(item => item.script)) {
   assert.equal(question.timings.length, question.script.match(visibleWordPattern)?.length || 0, `${question.question}: timing count must match visible words`);
   assert.ok(question.timings.every((row, index) => row[0] && Number.isFinite(row[1]) && Number.isFinite(row[2]) && row[2] > row[1] && (!index || row[1] >= question.timings[index - 1][2])), `${question.question}: timings must be positive and monotonic`);
 }
 
-console.log("HKPF Impromptu: 333 synchronized Kokoro passages, lazy reveal guides, playback/text controls, filtered random practice and responsive styling passed.");
+console.log("HKPF Impromptu: 712 synchronized Kokoro passages, lazy reveal guides, playback/text controls, filtered random practice and responsive styling passed.");

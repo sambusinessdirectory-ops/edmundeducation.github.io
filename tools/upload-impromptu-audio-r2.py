@@ -64,13 +64,14 @@ def main() -> None:
     parser.add_argument("--upload-checkpoint", type=Path, required=True)
     parser.add_argument("--jobs", type=int, default=4)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--expected-count", type=int, default=333)
     args = parser.parse_args()
 
     generated: dict[str, dict[str, object]] = {}
     for path in args.checkpoints:
         generated.update(json.loads(path.read_text(encoding="utf-8")))
-    if len(generated) != 333:
-        raise SystemExit(f"expected 333 generated clips, found {len(generated)}")
+    if len(generated) != args.expected_count:
+        raise SystemExit(f"expected {args.expected_count} generated clips, found {len(generated)}")
 
     validated: list[tuple[str, Path, str]] = []
     for question, entry in sorted(generated.items()):
