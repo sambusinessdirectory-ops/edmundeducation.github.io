@@ -4,7 +4,7 @@ import {
 } from "./vendor/three/three.module.js";
 import { MeshoptDecoder } from "./schedule-character-level/wardrobe-v1/meshopt-decoder.mjs";
 import { GLTFLoader } from "./vendor/three/loaders/GLTFLoader.js";
-import { mountPortraitControls, SCARVES } from "./schedule-character-wardrobe.mjs?v=20261212-outfits2";
+import { mountPortraitControls, SCARVES } from "./schedule-character-wardrobe.mjs?v=20261215-touch1";
 
 const yaw = 33.4 * Math.PI / 180;
 const elevation = 5.5 * Math.PI / 180;
