@@ -145,7 +145,7 @@ export function mountPortraitControls(stage, { studentId, mode, asset, clips, pl
     if (focus) opened.focus({ preventScroll: true });
     opened = null;
   }
-  function toggle(trigger) {
+  function toggle(trigger, keyboard) {
     const repeat = opened === trigger;
     close();
     if (repeat) return;
@@ -153,13 +153,13 @@ export function mountPortraitControls(stage, { studentId, mode, asset, clips, pl
     const list = panel(opened);
     list.hidden = false;
     opened.setAttribute("aria-expanded", "true");
-    (list.querySelector('[aria-pressed="true"]') || list.querySelector("button"))?.focus({ preventScroll: true });
+    if (keyboard) (list.querySelector('[aria-pressed="true"]') || list.querySelector("button"))?.focus({ preventScroll: true });
   }
 
   toolbar.addEventListener("click", event => {
     const button = event.target.closest("button");
     if (!button) return;
-    if (button.dataset.eddyPicker) return toggle(button);
+    if (button.dataset.eddyPicker) return toggle(button, event.detail === 0);
     if (button === sweater) {
       close();
       void selectOutfit({ ...desired, sweater: !desired.sweater });
@@ -172,7 +172,9 @@ export function mountPortraitControls(stage, { studentId, mode, asset, clips, pl
     }
   }, { signal });
   document.addEventListener("pointerdown", event => { if (!toolbar.contains(event.target)) close(); }, { signal });
-  toolbar.addEventListener("focusout", event => { if (!toolbar.contains(event.relatedTarget)) close(); }, { signal });
+  // Safari can blur a button with no relatedTarget before dispatching a tap.
+  // Close on actual outside focus so the tapped option stays mounted until click.
+  document.addEventListener("focusin", event => { if (!toolbar.contains(event.target)) close(); }, { signal });
   toolbar.addEventListener("keydown", event => {
     if (!opened) return;
     if (event.key === "Escape") { event.preventDefault(); close(true); return; }
