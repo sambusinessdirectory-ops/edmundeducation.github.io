@@ -6,6 +6,11 @@ const html = await readFile(new URL("../schedule-system.html", import.meta.url),
 const script = await readFile(new URL("../schedule-system.js", import.meta.url), "utf8");
 const styles = await readFile(new URL("../schedule-character-level.css", import.meta.url), "utf8");
 
+const renderer = await readFile(new URL("../schedule-character-3d.mjs", import.meta.url), "utf8");
+for (const [source, moduleName] of [[script, "3d"], [script, "wardrobe"], [renderer, "wardrobe"]]) {
+  assert.ok(source.includes("schedule-character-" + moduleName + ".mjs?v=20261215-touch1"), "Load the touch-compatible portrait modules");
+}
+
 assert.match(html, /data-character-level hidden/, "Character panel must be hidden before authentication");
 assert.match(html, /data-character-level-mode="3d" aria-pressed="true">經典模式/, "3D Eddy must be labeled Classic and selected by default");
 assert.match(html, /data-character-level-mode="adventure"/, "Adventure Eddy mode is missing");
