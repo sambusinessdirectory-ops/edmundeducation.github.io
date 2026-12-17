@@ -1,6 +1,6 @@
 """Publish the exact original character GLBs and compatible wearable assets.
 
-Run with Python, NumPy and Pillow. The first argument is the SSD's Shared Character
+Run with Python, NumPy, SciPy and Pillow. The first argument is the SSD's Shared Character
 Animations/Wardrobe directory. The second is a staging directory outside the website.
 """
 import argparse
@@ -10,7 +10,9 @@ import hashlib
 import io
 import json
 from pathlib import Path
+import os
 import struct
+import sys
 import numpy as np
 from PIL import Image
 
@@ -108,44 +110,73 @@ def pack(source):
     return (struct.pack("<4sIII4s", b"glTF", 2, 28 + len(payload) + len(output), len(payload), b"JSON")
             + payload + struct.pack("<I4s", len(output), b"BIN\0") + output)
 
+def content_file(raw, staging):
+    digest = hashlib.sha256(raw).hexdigest()
+    (staging / (digest + ".glb.gz")).write_bytes(gzip.compress(raw, compresslevel=6, mtime=0))
+    return digest
+
+
+def attachment(wardrobe, staging, model, original, destination):
+    from motion_data import Rig
+    from native_binding import NativeFit
+    from native_motion import Attachment
+    from native_clothing import Clothing
+    who, stance = model.split("-")
+    source = wardrobe.parent.parent / original["source"]
+    if hashlib.sha256(source.read_bytes()).hexdigest() != original["sha256"]:
+        raise ValueError(f"Original model hash mismatch for {model}")
+    folder = wardrobe / stance / who
+    rig = Rig(folder / (model + "-Wardrobe-Base.glb"))
+    fit = NativeFit(who, stance, source, rig)
+    binding = Attachment(fit, original["sha256"])
+    binding.surfaces()
+    binding.effects()
+    binding.actions(source)
+    clothes = Clothing(binding)
+    for part, suffix in FILENAMES.items():
+        clothes.garment(part, folder / "Wearables" / (model + "-" + suffix + ".glb"))
+    binding.w.save(destination)
+    return content_file(destination.read_bytes(), staging)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("wardrobe", type=Path)
     ap.add_argument("staging", type=Path)
     ap.add_argument("--manifest", type=Path, required=True)
     args = ap.parse_args()
-    args.staging.mkdir(parents=True, exist_ok=True)
+    wardrobe = args.wardrobe.resolve()
+    staging = args.staging.resolve()
+    staging.mkdir(parents=True, exist_ok=True)
+    intermediates = staging / "bindings"
+    intermediates.mkdir(exist_ok=True)
+    os.environ.setdefault("WARDROBE_WORK", str(intermediates))
+    sys.path.insert(0, str(wardrobe / "Tools"))
+    import contact
+    # Compile and load the shared surface-query library before parallel builds.
+    contact.LIB = contact.library()
     originals = json.loads(Path(__file__).with_name("originals.json").read_text())
-    project = args.wardrobe.resolve().parent.parent
-    jobs = []
-    manifest = {}
-    for model, original in originals.items():
-        manifest[model] = {"body": original["sha256"], "camera": original["camera"]}
-        jobs.append((model, "body", project / original["source"], original["sha256"]))
-        if motions := original.get("motions"):
-            jobs.append((model, "motions", project / motions["source"], motions["sha256"]))
+
+    def build(model):
+        original = originals[model]
         who, stance = model.split("-")
-        if who == "Eddy":
-            for part, suffix in FILENAMES.items():
-                path = args.wardrobe / stance / who / "Wearables" / (model + "-" + suffix + ".glb")
-                jobs.append((model, part, path, None))
+        raw = (wardrobe.parent.parent / original["source"]).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != original["sha256"]:
+            raise ValueError(f"Original model hash mismatch for {model}")
+        body = content_file(raw, staging)
+        act = attachment(wardrobe, staging, model, original, intermediates / (model + ".glb"))
+        parts = {"body": body, "camera": original["camera"], "rig": act}
+        for part, suffix in FILENAMES.items():
+            source = wardrobe / stance / who / "Wearables" / (model + "-" + suffix + ".glb")
+            parts[part] = content_file(pack(source), staging)
+        print(model, body, act, flush=True)
+        return model, parts
 
-    def process(job):
-        model, part, path, original_hash = job
-        raw = path.read_bytes() if original_hash else pack(path)
-        digest = hashlib.sha256(raw).hexdigest()
-        if original_hash and original_hash != digest:
-            raise ValueError(f"{path} differs from the listed original export")
-        compressed = gzip.compress(raw, compresslevel=6, mtime=0)
-        (args.staging / (digest + ".glb.gz")).write_bytes(compressed)
-        print(model, part, len(compressed), flush=True)
-        return model, part, digest
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+        models = dict(pool.map(build, originals))
+    args.manifest.write_text("// Original GLBs, separate motion bindings and fitted clothing.\n"
+                             + "export const models = " + json.dumps(models, indent=2) + ";\n")
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        for model, part, digest in pool.map(process, jobs):
-            manifest[model][part] = digest
-    args.manifest.write_text("// Original GLB hashes and their authored portrait cameras.\n"
-                             + "export const models = " + json.dumps(manifest, indent=2) + ";\n")
 
 if __name__ == "__main__":
     main()

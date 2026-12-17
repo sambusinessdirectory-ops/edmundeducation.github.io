@@ -11,10 +11,6 @@
         0.6057678,
         -0.0911613
       ]
-    },
-    "motions": {
-      "source": "eddy-threejs-model/Eddy-Classic/Actions/Eddy-Classic-Actions.glb",
-      "sha256": "5deec02d46097d94f53e15b5f6f195ddf9f99cbb449e39a4fc5f2628e2529706"
     }
   },
   "Eddy-Upright": {

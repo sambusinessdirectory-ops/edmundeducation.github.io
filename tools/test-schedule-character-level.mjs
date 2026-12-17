@@ -10,7 +10,7 @@ const styles = await readFile(new URL("../schedule-character-level.css", import.
 
 const renderer = await readFile(new URL("../schedule-companion-portrait.mjs", import.meta.url), "utf8");
 for (const [source, moduleName] of [[script, "portrait"], [script, "wardrobe"], [renderer, "wardrobe"]]) {
-  assert.ok(source.includes("schedule-companion-" + moduleName + ".mjs?v=20261217-authored1"), "Load the touch-compatible portrait modules");
+  assert.ok(source.includes("schedule-companion-" + moduleName + ".mjs?v=20261217-native-motion1"), "Load the touch-compatible portrait modules");
 }
 
 assert.match(html, /data-character-level hidden/, "Character panel must be hidden before authentication");
@@ -150,15 +150,60 @@ for (const name of profile.characters) for (const mode of Object.keys(profile.mo
   const original = approved[name + "-" + profile.modes[mode].stance];
   assert.ok(asset.url("body").endsWith("/" + original.sha256 + ".glb"));
   assert.deepEqual(asset.camera, original.camera);
-  assert.equal(asset.wardrobe, name === "Eddy");
-  assert.equal(asset.motions, name === "Eddy" && mode === "3d");
-  if (!asset.wardrobe) assert.throws(() => asset.url("edmund"));
-  for (const part of ["body", ...(asset.wardrobe ? Object.keys(profile.items) : [])]) {
+  assert.equal(asset.bodyHash, original.sha256);
+  assert.notEqual(asset.url("body"), asset.url("rig"));
+  for (const part of ["body", "rig", ...Object.keys(profile.items)]) {
     assert.match(asset.url(part), /^https:\/\/edmund-companion-wardrobe\.edmundeducation\.workers\.dev\/v1\/[a-f0-9]{64}\.glb$/);
   }
 }
 assert.equal(Object.keys(models).length, 10);
 assert.deepEqual(profile.emotesFor(["WinkStep","Idle","NewGesture","WinkStep"]).map(c => c.name), ["WinkStep","NewGesture"]);
+
+// A character exported as a static sculpt must gain emotes and clothing on its own geometry.
+{
+  const { Bone, BufferAttribute, BufferGeometry, Float32BufferAttribute, Group, Matrix4, Mesh, MeshBasicMaterial, Skeleton, Vector3 } = await import("../vendor/three/three.module.js");
+  const { bindOriginal } = await import("../schedule-companion-binding.mjs");
+  const geometry = new BufferGeometry();
+  const authoredFaces = [0, 1, 2, 0, 2, 3];
+  geometry.setAttribute("position", new Float32BufferAttribute([0,0,0, 1,0,0, 1,1,0, 0,1,0], 3));
+  geometry.setIndex(authoredFaces);
+  const positions = geometry.attributes.position;
+  const mesh = new Mesh(geometry, new MeshBasicMaterial());
+  const original = { scene: new Group(), parser: { associations: new Map([[mesh, { meshes: 0, primitives: 0 }]]) } };
+  original.scene.add(mesh);
+  const root = new Bone();
+  const skeleton = new Skeleton([root]);
+  const binding = { original: "original-file", garmentInverses: 0, faceActions: { Idle: {} }, outfits: {},
+    primitives: [{ mesh: 0, primitive: 0, count: 4, joints: 1, weights: 2, sweaterFaces: 3 }] };
+  const data = [
+    new Float32BufferAttribute(new Matrix4().elements, 16),
+    new BufferAttribute(new Uint16Array(16), 4),
+    new Float32BufferAttribute(Array.from({ length: 16 }, (_, i) => Number(i % 4 === 0)), 4),
+    new BufferAttribute(new Uint32Array([0]), 1)
+  ];
+  const motion = { scene: new Group(), animations: [{ name: "Idle", tracks: [] }], parser: {
+    json: { asset: { extras: { binding } } }, getDependency: (type, i) => type === "skin" ? skeleton : data[i]
+  } };
+  motion.scene.add(root);
+  const signal = new AbortController().signal;
+  await assert.rejects(bindOriginal(original, motion, "different-file", signal), /does not match/);
+  const attached = await bindOriginal(original, motion, "original-file", signal);
+  const visible = original.scene.children.find(o => o.isSkinnedMesh);
+  assert.equal(visible.geometry.attributes.position, positions);
+  assert.equal(visible.material, mesh.material);
+  assert.deepEqual([...geometry.index.array], authoredFaces);
+  attached.sweater(true);
+  assert.equal(geometry.drawRange.count, 3);
+  assert.deepEqual([...geometry.index.array.slice(0, 3)], [0, 2, 3]);
+  attached.sweater(false);
+  assert.deepEqual([...geometry.index.array], authoredFaces);
+  assert.equal(geometry.drawRange.count, 6);
+  root.position.x = 2;
+  original.scene.updateMatrixWorld(true);
+  assert.deepEqual(visible.applyBoneTransform(1, new Vector3(1, 0, 0)).toArray(), [3, 0, 0]);
+  attached.dispose();
+}
+
 
 const play = new profile.CompanionPlayback([{name:"Idle",duration:6},{name:"Short",duration:2},{name:"Long",duration:15}], () => .999);
 play.advance(9.9, true);
