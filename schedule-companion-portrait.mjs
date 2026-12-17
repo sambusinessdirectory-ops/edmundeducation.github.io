@@ -3,11 +3,13 @@ import {
   Scene, SRGBColorSpace, Vector3, WebGLRenderer
 } from "./vendor/three/three.module.js";
 import { GLTFLoader } from "./vendor/three/loaders/GLTFLoader.js";
-import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261217-authored1";
+import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261217-native-motion1";
+
+import { bindOriginal } from "./schedule-companion-binding.mjs?v=20261217-native-motion1";
 
 const variants = "KHR_materials_variants";
 
-async function loadGLB(url, signal) {
+async function readGLB(url, signal) {
   const response = await fetch(url, { signal });
   if (!response.ok) throw new Error("Character media returned HTTP " + response.status);
   let data = await response.arrayBuffer();
@@ -18,7 +20,15 @@ async function loadGLB(url, signal) {
     data = await new Response(decoded).arrayBuffer();
   }
   signal.throwIfAborted();
-  return new GLTFLoader().parseAsync(data, new URL(".", response.url).href);
+  return { data, path: new URL(".", response.url).href };
+}
+
+function parseGLB({ data, path }) {
+  return new GLTFLoader().parseAsync(data, path);
+}
+
+async function loadGLB(url, signal) {
+  return parseGLB(await readGLB(url, signal));
 }
 
 // Track materials loaded later by a colour change as well as the initial meshes.
@@ -76,14 +86,7 @@ function sampler(root, clips) {
   };
 }
 
-// Only the two native Eddy rigs share the wardrobe's bind matrices.
-function wardrobeBody(scene) {
-  let body;
-  scene.traverse(mesh => { if (mesh.isSkinnedMesh && !body) body = mesh; });
-  return body;
-}
-
-async function loadWearable(asset, part, body, signal) {
+async function loadWearable(asset, part, rig, signal) {
   const gltf = await loadGLB(asset.url(part), signal);
   const owned = resources(gltf);
   try {
@@ -92,16 +95,10 @@ async function loadWearable(asset, part, body, signal) {
     gltf.scene.traverse(o => { if (o.userData.wardrobeItem === part) item = o; });
     if (!item) throw new Error("The selected garment is missing");
     const meshes = [];
-    item.traverse(mesh => {
-      if (!mesh.isSkinnedMesh) return;
-      const from = mesh.skeleton, to = body.skeleton;
-      if (from.bones.length !== to.bones.length || from.bones.some((b, i) =>
-        b.name !== to.bones[i].name || !from.boneInverses[i].equals(to.boneInverses[i]))) {
-        throw new Error("The selected garment has a different rig");
-      }
-      mesh.bind(to, mesh.bindMatrix.clone());
-      meshes.push(mesh);
-    });
+    item.traverse(mesh => { if (mesh.isSkinnedMesh) meshes.push(mesh); });
+    if (!meshes.length) throw new Error("Garment has no fitted geometry");
+    await Promise.all(meshes.map(mesh => rig.fit(mesh, part, gltf.parser.associations.get(mesh).primitives)));
+    signal.throwIfAborted();
     const animation = sampler(item, gltf.animations);
     const palette = gltf.parser.json.extensions?.[variants]?.variants || [];
     let readers = 0, retired = false;
@@ -129,15 +126,7 @@ async function loadWearable(asset, part, body, signal) {
         owned.materials.add(mesh.material);
       }
     }, pose(action, time, idleSeconds, weight) {
-      if (animation.pose(action, time, idleSeconds, weight)) return;
-      // New same-rig actions can still follow the body correctives and bones.
-      const map = item.userData.bodyMap;
-      if (!map?.length) return;
-      const values = map.map(row => row.reduce((sum, k, j) => sum + k * (body.morphTargetInfluences?.[j] || 0), 0));
-      for (const mesh of meshes) if (mesh.morphTargetInfluences) {
-        mesh.morphTargetInfluences.fill(0);
-        for (let i = 0; i < values.length; i++) mesh.morphTargetInfluences[i] = values[i];
-      }
+      animation.pose(action, time, idleSeconds, weight);
     }, dispose() {
       if (retired) return;
       retired = true;
@@ -152,13 +141,12 @@ const lift = { VictoryJump: .27, HypeCheer: .08, StarHop: .20, HeartEyes: .11, D
   HappyJump: .17, FroggyDance: .23, VictoryCircles: .20, DiscoStrutPart1: .07, DiscoStrutPart2: .07, ShuffleSpin: .08 };
 
 export async function mountPortrait(host, asset, student, signal, onFailure) {
-  const gltf = await loadGLB(asset.url("body"), signal);
-  const owned = resources(gltf);
-  if (signal.aborted) { owned.dispose(); return; }
+  if (signal.aborted) return;
+  let gltf, owned;
   const life = new AbortController();
   const alive = life.signal;
   const active = new Map(), loading = new Map();
-  let resize, observer, renderer, animation, frame = 0, previous = null, inView = true;
+  let resize, observer, renderer, animation, rig, attachmentResources, frame = 0, previous = null, inView = true;
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   function close() {
     if (alive.aborted) return;
@@ -169,31 +157,26 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
     for (const req of loading.values()) req.abort();
     for (const entry of active.values()) entry.dispose();
     animation?.dispose();
-    owned.dispose();
+    rig?.dispose();
+    attachmentResources?.dispose();
+    owned?.dispose();
     if (renderer) {
       renderer.domElement.remove();
       renderer.dispose();
       renderer.forceContextLoss();
     }
-    for (const key of ["ready", "playing", "neck", "hat", "cape", "sweater"]) delete host.dataset[key];
+    for (const key of ["ready", "interactive", "playing", "neck", "hat", "cape", "sweater"]) delete host.dataset[key];
   }
   signal.addEventListener("abort", close, { once: true });
+  const bodyRequest = loadGLB(asset.url("body"), alive);
+  // Download both files together. Parse and display the original character first.
+  const bindingFile = readGLB(asset.url("rig"), alive).then(file => ({ file }), error => ({ error }));
   try {
-    const body = asset.wardrobe ? wardrobeBody(gltf.scene) : null;
-    const clips = [...gltf.animations];
-    if (asset.motions) {
-      // Read the authored jump and wave tracks. Only the selected original scene is rendered.
-      try {
-        const motions = await loadGLB(asset.url("motions"), alive);
-        clips.push(...motions.animations.filter(clip => clip.name === "HappyJump" || clip.name === "ForehoofWave"));
-        resources(motions).dispose();
-      } catch (error) {
-        if (!alive.aborted) console.warn("Companion actions could not load", error);
-      }
-      if (alive.aborted) return;
-    }
-    if (clips.length) animation = sampler(gltf.scene, clips);
-    const playback = new CompanionPlayback(clips);
+    gltf = await bodyRequest;
+    owned = resources(gltf);
+    if (alive.aborted) { owned.dispose(); return; }
+    if (gltf.animations.length) animation = sampler(gltf.scene, gltf.animations);
+    let playback = new CompanionPlayback(gltf.animations);
     renderer = new WebGLRenderer({ alpha: true, antialias: true, powerPreference: "low-power" });
     renderer.setClearColor(0x000000, 0);
     renderer.outputColorSpace = SRGBColorSpace;
@@ -208,7 +191,7 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
     const portrait = asset.camera;
     const yaw = portrait.yaw * Math.PI / 180, elev = portrait.elevation * Math.PI / 180;
     const offset = new Vector3(Math.sin(yaw) * Math.cos(elev), Math.sin(elev), Math.cos(yaw) * Math.cos(elev)).multiplyScalar(4);
-    const root = gltf.scene.getObjectByName("Root");
+    let root = gltf.scene.getObjectByName("Root");
     const rest = new Vector3(), rootPos = new Vector3(), target = new Vector3();
     const center = new Vector3(...portrait.target);
     root?.getWorldPosition(rest);
@@ -250,7 +233,7 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
       let entry;
       try {
         if (choice) {
-          entry = old?.part === choice.part ? old : await loadWearable(asset, choice.part, body, req.signal);
+          entry = old?.part === choice.part ? old : await loadWearable(asset, choice.part, rig, req.signal);
           const materials = await entry.fabric(choice.material);
           req.signal.throwIfAborted();
           entry.apply(materials);
@@ -262,6 +245,7 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
           active.delete(slot);
         }
         if (old && old !== entry) old.dispose();
+        if (slot === "sweater") rig.sweater(active.has(slot));
         host.dataset[slot] = choice?.id || "";
         draw();
       } finally {
@@ -295,8 +279,29 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
     observer.observe(host);
     document.addEventListener("visibilitychange", resume, { signal: alive });
     motion.addEventListener("change", resume, { signal: alive });
-    if (body) mountControls(host.closest(".character-level-stage"), { asset, student, clips: playback.durations.keys(),
-      equip, play(name) { playback.play(name); draw(); resume(); }, signal: alive });
     resume();
+    try {
+      const { file, error } = await bindingFile;
+      if (error) throw error;
+      alive.throwIfAborted();
+      const attachment = await parseGLB(file);
+      attachmentResources = resources(attachment);
+      if (alive.aborted) { attachmentResources.dispose(); return; }
+      animation?.dispose();
+      animation = null;
+      rig = await bindOriginal(gltf, attachment, asset.bodyHash, alive);
+      if (alive.aborted) { rig.dispose(); return; }
+      animation = sampler(attachment.scene, rig.clips);
+      playback = new CompanionPlayback(rig.clips);
+      root = rig.root;
+      root.getWorldPosition(rest);
+      mountControls(host.closest(".character-level-stage"), { asset, student, clips: playback.durations.keys(),
+        equip, play(name) { playback.play(name); draw(); resume(); }, signal: alive });
+      host.dataset.interactive = "";
+      draw();
+      resume();
+    } catch (error) {
+      if (!alive.aborted) { error.companionControls = true; onFailure(error); }
+    }
   } catch (error) { close(); throw error; }
 }
