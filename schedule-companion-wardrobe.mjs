@@ -1,4 +1,4 @@
-import { models } from "./schedule-character-assets.mjs?v=20261217-wardrobe1";
+import { models } from "./schedule-character-assets.mjs?v=20261217-wardrobe2";
 
 export const characters = ["Eddy", "Noir", "Phoebe", "Celeste", "Elsie"];
 export const modes = {

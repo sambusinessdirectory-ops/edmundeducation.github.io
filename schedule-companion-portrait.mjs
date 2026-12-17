@@ -3,14 +3,20 @@ import {
   Scene, SRGBColorSpace, Vector3, WebGLRenderer
 } from "./vendor/three/three.module.js";
 import { GLTFLoader } from "./vendor/three/loaders/GLTFLoader.js";
-import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261217-wardrobe1";
+import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261217-wardrobe2";
 
 const variants = "KHR_materials_variants";
 
 async function loadGLB(url, signal) {
   const response = await fetch(url, { signal });
   if (!response.ok) throw new Error("Character media returned HTTP " + response.status);
-  const data = await response.arrayBuffer();
+  let data = await response.arrayBuffer();
+  // Some intermediaries return the stored gzip body after removing its encoding header.
+  const magic = new Uint8Array(data, 0, Math.min(data.byteLength, 4));
+  if (magic[0] === 0x1f && magic[1] === 0x8b) {
+    const decoded = new Blob([data]).stream().pipeThrough(new DecompressionStream("gzip"));
+    data = await new Response(decoded).arrayBuffer();
+  }
   signal.throwIfAborted();
   return new GLTFLoader().parseAsync(data, new URL(".", response.url).href);
 }
