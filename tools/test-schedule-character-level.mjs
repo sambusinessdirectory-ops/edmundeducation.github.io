@@ -1,3 +1,5 @@
+import * as profile from "../schedule-companion-wardrobe.mjs";
+import { models } from "../schedule-character-assets.mjs";
 import { CHARACTER_LEVEL_ASSETS, SCARVES, emotesFor, readOutfit, saveOutfit } from "../schedule-character-wardrobe.mjs";
 import assert from "node:assert/strict";
 import { access, readFile } from "node:fs/promises";
@@ -6,9 +8,9 @@ const html = await readFile(new URL("../schedule-system.html", import.meta.url),
 const script = await readFile(new URL("../schedule-system.js", import.meta.url), "utf8");
 const styles = await readFile(new URL("../schedule-character-level.css", import.meta.url), "utf8");
 
-const renderer = await readFile(new URL("../schedule-character-3d.mjs", import.meta.url), "utf8");
-for (const [source, moduleName] of [[script, "3d"], [script, "wardrobe"], [renderer, "wardrobe"]]) {
-  assert.ok(source.includes("schedule-character-" + moduleName + ".mjs?v=20261215-touch1"), "Load the touch-compatible portrait modules");
+const renderer = await readFile(new URL("../schedule-companion-portrait.mjs", import.meta.url), "utf8");
+for (const [source, moduleName] of [[script, "portrait"], [script, "wardrobe"], [renderer, "wardrobe"]]) {
+  assert.ok(source.includes("schedule-companion-" + moduleName + ".mjs?v=20261217-wardrobe1"), "Load the touch-compatible portrait modules");
 }
 
 assert.match(html, /data-character-level hidden/, "Character panel must be hidden before authentication");
@@ -48,8 +50,8 @@ function glb(relative) {
   });
 }
 assert.match(html, /data-eddy-picker="emotes"[^>]+aria-controls="eddy-emotes"/);
-assert.match(html, /data-eddy-picker="scarves"[^>]+aria-controls="eddy-scarves"/);
-assert.match(html, /data-eddy-sweater[^>]+aria-pressed="false"/);
+assert.match(html, /data-eddy-picker="accessories"[^>]+aria-controls="companion-accessories"/);
+assert.match(html, /data-eddy-picker="clothes"[^>]+aria-controls="companion-clothes"/);
 assert.match(html, /data-eddy-tools hidden/);
 assert.equal(new Set(SCARVES.map(s => s.id)).size, 6);
 assert(SCARVES.some(s => s.id === "christmas" && s.material === "Original Christmas"));
@@ -133,5 +135,67 @@ for (const [mode, asset] of Object.entries(CHARACTER_LEVEL_ASSETS)) {
   }
   assert(sweater.materials.some(m => m.name.includes("chest intarsia") && m.pbrMetallicRoughness.baseColorTexture));
 }
+
+const roster = /<select data-companion-choice[^>]*>([\s\S]*?)<\/select>/.exec(html);
+assert.deepEqual([...roster[1].matchAll(/<option>([^<]+)<\/option>/g)].map(m => m[1]), profile.characters);
+assert.deepEqual([...html.matchAll(/data-outfit-slot="([^"]+)"/g)].map(m => m[1]).sort(), Object.keys(profile.slots).sort());
+let looks = 0;
+for (const [part, { slot, colours }] of Object.entries(profile.items)) {
+  for (const [material] of colours) {
+    assert.equal(profile.choiceFor(slot, part + ":" + material).part, part);
+    looks++;
+  }
+}
+assert.equal(looks, 28);
+for (const name of profile.characters) for (const mode of Object.keys(profile.modes)) {
+  const asset = profile.assetFor(name, mode);
+  await access(new URL("../" + asset.poster.split("?")[0], import.meta.url));
+  for (const part of ["body", ...Object.keys(profile.items)]) {
+    assert.match(asset.url(part), /^https:\/\/edmund-companion-wardrobe\.edmundeducation\.workers\.dev\/v1\/[a-f0-9]{64}\.glb$/);
+  }
+}
+assert.equal(Object.keys(models).length, 10);
+assert.deepEqual(profile.emotesFor(["WinkStep","Idle","NewGesture","WinkStep"]).map(c => c.name), ["WinkStep","NewGesture"]);
+
+const play = new profile.CompanionPlayback([{name:"Idle",duration:6},{name:"Short",duration:2},{name:"Long",duration:15}], () => .999);
+play.advance(9.9, true);
+assert.equal(play.action, "Idle");
+play.advance(.101, true);
+assert.equal(play.action, "Long");
+play.advance(10, true);
+assert.equal(play.action, "Long", "A long action must finish before another timer starts");
+play.advance(5, true);
+assert.equal(play.action, "Idle");
+play.advance(9.99, true);
+assert.equal(play.action, "Idle");
+play.advance(.02, true);
+assert.equal(play.action, "Long");
+play.play("OtherStance");
+assert.equal(play.action, "Long");
+play.play("Short");
+play.advance(2, false);
+play.advance(60, false);
+assert.equal(play.action, "Idle");
+assert.equal(play.wait, 10);
+
+stored.clear();
+Object.defineProperty(globalThis, "localStorage", { configurable:true, value:{
+  getItem: key => stored.get(key) ?? null, setItem: (key, val) => stored.set(key, val)
+} });
+stored.set("edmund-schedule-character-outfit-v2:3d:learner",JSON.stringify({scarf:"christmas",sweater:true}));
+const festiveOutfit = profile.readOutfit("learner", "Eddy", "3d");
+assert.equal(festiveOutfit.neck,"scarf:Original Christmas");
+assert.equal(festiveOutfit.sweater,"edmund:Edmund Navy");
+assert.equal(profile.readOutfit("learner","Elsie","3d").neck,"");
+const elsieOutfit = {...festiveOutfit, hat:"wizard:Ghosty Gray",cape:"cape:Ghosty Gray"};
+profile.saveOutfit("learner","Elsie","3d",elsieOutfit);
+assert.deepEqual(profile.readOutfit("learner","Elsie","3d"),elsieOutfit);
+assert.equal(profile.readOutfit("learner","Elsie","adventure").hat,"");
+assert.equal(profile.readOutfit("someone-else","Elsie","3d").hat,"");
+assert.equal(profile.readOutfit("learner","Eddy","3d").hat,"");
+profile.saveCharacter("learner","Elsie");
+assert.equal(profile.readCharacter("learner"),"Elsie");
+assert.equal(profile.readCharacter("someone-else"),"Eddy");
+
 
 console.log("Schedule companion modes, emotes, and fitted wardrobe passed.");

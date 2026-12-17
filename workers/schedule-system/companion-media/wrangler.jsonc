@@ -1,0 +1,13 @@
+{
+  "name": "edmund-companion-wardrobe",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "r2_buckets": [
+    {
+      "binding": "WARDROBE",
+      "bucket_name": "edmund-assets"
+    }
+  ]
+}
