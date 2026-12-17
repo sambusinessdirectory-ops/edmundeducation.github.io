@@ -136,6 +136,8 @@
   pointer-events: none;
 }
 .eddy-tools-actions, .eddy-tools-outfit { display: flex; gap: 6px; pointer-events: auto; }
+.eddy-tools-actions[hidden] { display: none; }
+.eddy-tools-outfit { margin-inline-start: auto; }
 .eddy-tool {
   display: grid;
   width: 44px;

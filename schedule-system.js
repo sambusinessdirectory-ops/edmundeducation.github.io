@@ -1,4 +1,4 @@
-import { assetFor, modes as CHARACTER_LEVEL_ASSETS, readCharacter, saveCharacter } from "./schedule-companion-wardrobe.mjs?v=20261217-personal-idle1";
+import { assetFor, modes as CHARACTER_LEVEL_ASSETS, readCharacter, saveCharacter } from "./schedule-companion-wardrobe.mjs?v=20261217-authored1";
 import {mountEntryDraftGuard} from './schedule-entry-draft-guard.mjs?v=20261028-1';
 import { mountHomeworkExp } from './companion-exp-connector.mjs?v=20261212-rules1';
 import { titleForLevel, EXP_TITLES } from './companion-exp-titles.mjs';
@@ -2953,7 +2953,7 @@ async function showCharacter3d(host, mode) {
     console.warn("Companion portrait", error);
   }
   try {
-    const { mountPortrait } = await import("./schedule-companion-portrait.mjs?v=20261217-personal-idle1");
+    const { mountPortrait } = await import("./schedule-companion-portrait.mjs?v=20261217-authored1");
     if (controller.signal.aborted) return;
     await mountPortrait(host, asset, studentId, controller.signal, failed);
     if (!controller.signal.aborted && status.textContent === "正在載入 " + character + "…") status.textContent = "";

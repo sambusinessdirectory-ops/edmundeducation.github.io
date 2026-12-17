@@ -1,9 +1,9 @@
 import {
-  AnimationMixer, BufferAttribute, DirectionalLight, HemisphereLight, OrthographicCamera,
+  AnimationMixer, DirectionalLight, HemisphereLight, OrthographicCamera,
   Scene, SRGBColorSpace, Vector3, WebGLRenderer
 } from "./vendor/three/three.module.js";
 import { GLTFLoader } from "./vendor/three/loaders/GLTFLoader.js";
-import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261217-personal-idle1";
+import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261217-authored1";
 
 const variants = "KHR_materials_variants";
 
@@ -76,33 +76,11 @@ function sampler(root, clips) {
   };
 }
 
-function bodyFit(gltf) {
+// Only the two native Eddy rigs share the wardrobe's bind matrices.
+function wardrobeBody(scene) {
   let body;
-  const groom = [];
-  gltf.scene.traverse(mesh => {
-    if (mesh.isSkinnedMesh && mesh.userData.sweaterCoveredFaces) body = mesh;
-    if (mesh.morphTargetDictionary?.["Cowboy tuck"] !== undefined) groom.push(mesh);
-  });
-  if (!body) throw new Error("Wardrobe torso missing");
-  const index = body.geometry.index.array;
-  const covered = new Set(body.userData.sweaterCoveredFaces);
-  const visibleCount = index.length - covered.size * 3;
-  const sorted = new index.constructor(index.length);
-  let visible = 0, hidden = visibleCount;
-  for (let i = 0; i < index.length; i += 3) {
-    const hide = covered.has(i / 3);
-    sorted.set(index.subarray(i, i + 3), hide ? hidden : visible);
-    if (hide) hidden += 3; else visible += 3;
-  }
-  body.geometry.setIndex(new BufferAttribute(sorted, 1));
-  return { body, update(sweater, hat) {
-    body.geometry.setDrawRange(0, sweater ? visibleCount : sorted.length);
-    for (const mesh of groom) {
-      const keys = mesh.morphTargetDictionary;
-      mesh.morphTargetInfluences[keys["Cowboy tuck"]] = Number(hat === "cowboy");
-      mesh.morphTargetInfluences[keys["Wizard tuck"]] = Number(hat === "wizard");
-    }
-  } };
+  scene.traverse(mesh => { if (mesh.isSkinnedMesh && !body) body = mesh; });
+  return body;
 }
 
 async function loadWearable(asset, part, body, signal) {
@@ -155,7 +133,7 @@ async function loadWearable(asset, part, body, signal) {
       // New same-rig actions can still follow the body correctives and bones.
       const map = item.userData.bodyMap;
       if (!map?.length) return;
-      const values = map.map(row => row.reduce((sum, k, j) => sum + k * (body.morphTargetInfluences[j] || 0), 0));
+      const values = map.map(row => row.reduce((sum, k, j) => sum + k * (body.morphTargetInfluences?.[j] || 0), 0));
       for (const mesh of meshes) if (mesh.morphTargetInfluences) {
         mesh.morphTargetInfluences.fill(0);
         for (let i = 0; i < values.length; i++) mesh.morphTargetInfluences[i] = values[i];
@@ -201,10 +179,21 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
   }
   signal.addEventListener("abort", close, { once: true });
   try {
-    const fit = bodyFit(gltf);
-    if (!gltf.animations.some(c => c.name === "Idle" && c.duration > 0)) throw new Error("Idle is missing");
-    animation = sampler(gltf.scene, gltf.animations);
-    const playback = new CompanionPlayback(gltf.animations);
+    const body = asset.wardrobe ? wardrobeBody(gltf.scene) : null;
+    const clips = [...gltf.animations];
+    if (asset.motions) {
+      // Read the authored jump and wave tracks. Only the selected original scene is rendered.
+      try {
+        const motions = await loadGLB(asset.url("motions"), alive);
+        clips.push(...motions.animations.filter(clip => clip.name === "HappyJump" || clip.name === "ForehoofWave"));
+        resources(motions).dispose();
+      } catch (error) {
+        if (!alive.aborted) console.warn("Companion actions could not load", error);
+      }
+      if (alive.aborted) return;
+    }
+    if (clips.length) animation = sampler(gltf.scene, clips);
+    const playback = new CompanionPlayback(clips);
     renderer = new WebGLRenderer({ alpha: true, antialias: true, powerPreference: "low-power" });
     renderer.setClearColor(0x000000, 0);
     renderer.outputColorSpace = SRGBColorSpace;
@@ -216,10 +205,12 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
     }, { signal: alive });
     host.append(renderer.domElement);
     const scene = new Scene(), camera = new OrthographicCamera(-1, 1, 1, -1, .01, 12);
-    const yaw = 33.4 * Math.PI / 180, elev = 5.5 * Math.PI / 180;
+    const portrait = asset.camera;
+    const yaw = portrait.yaw * Math.PI / 180, elev = portrait.elevation * Math.PI / 180;
     const offset = new Vector3(Math.sin(yaw) * Math.cos(elev), Math.sin(elev), Math.cos(yaw) * Math.cos(elev)).multiplyScalar(4);
     const root = gltf.scene.getObjectByName("Root");
     const rest = new Vector3(), rootPos = new Vector3(), target = new Vector3();
+    const center = new Vector3(...portrait.target);
     root?.getWorldPosition(rest);
     scene.add(gltf.scene, new HemisphereLight(0xfff4e6, 0xd6c7cc, 1.65));
     const key = new DirectionalLight(0xfff1e4, 2.31), rim = new DirectionalLight(0xffedda, .88);
@@ -227,18 +218,22 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
     let aspect = 1;
     function draw() {
       const { action, time } = playback;
-      const duration = playback.durations.get(action);
+      const duration = playback.durations.get(action) || 1;
       const idleSeconds = time < duration / 2 ? playback.departure + time : 0;
       const progress = Math.min(1, time / .24, Math.max(0, duration - time) / .28);
       const weight = progress * progress * (3 - 2 * progress);
-      animation.pose(action, time, idleSeconds, weight);
+      animation?.pose(action, time, idleSeconds, weight);
       for (const entry of active.values()) entry.pose(action, time, idleSeconds, weight);
       const hat = active.get("hat")?.part;
       const ease = Math.min(1, time / .25, Math.max(0, duration - time) / .25);
       const extra = (lift[action] || 0) * ease;
-      const half = (hat === "wizard" ? 1.16 : hat === "cowboy" ? 1.015 : .875) + extra;
+      const headroom = (hat === "wizard" ? .33 : hat === "cowboy" ? .16 : 0) + extra;
+      const half = (portrait.height / 2 + headroom) / Math.min(1, aspect);
       root?.getWorldPosition(rootPos);
-      target.set(.035 + .82 * (rootPos.x - rest.x), .715 + (half - .875) * .85, .04 + .82 * (rootPos.z - rest.z));
+      target.copy(center);
+      target.x += .82 * (rootPos.x - rest.x);
+      target.z += .82 * (rootPos.z - rest.z);
+      target.y += headroom * .85;
       camera.position.copy(target).add(offset);
       camera.lookAt(target);
       camera.top = half; camera.bottom = -half; camera.right = half * aspect; camera.left = -camera.right;
@@ -255,7 +250,7 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
       let entry;
       try {
         if (choice) {
-          entry = old?.part === choice.part ? old : await loadWearable(asset, choice.part, fit.body, req.signal);
+          entry = old?.part === choice.part ? old : await loadWearable(asset, choice.part, body, req.signal);
           const materials = await entry.fabric(choice.material);
           req.signal.throwIfAborted();
           entry.apply(materials);
@@ -267,7 +262,6 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
           active.delete(slot);
         }
         if (old && old !== entry) old.dispose();
-        fit.update(active.has("sweater"), active.get("hat")?.part);
         host.dataset[slot] = choice?.id || "";
         draw();
       } finally {
@@ -286,7 +280,7 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
       cancelAnimationFrame(frame);
       previous = null;
       if (document.hidden || !inView || alive.aborted) return;
-      if (motion.matches && playback.action === "Idle") { playback.time = 0; draw(); return; }
+      if (!animation || (motion.matches && playback.action === "Idle")) { playback.time = 0; draw(); return; }
       frame = requestAnimationFrame(tick);
     }
     function size() {
@@ -301,7 +295,7 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
     observer.observe(host);
     document.addEventListener("visibilitychange", resume, { signal: alive });
     motion.addEventListener("change", resume, { signal: alive });
-    mountControls(host.closest(".character-level-stage"), { asset, student, clips: playback.durations.keys(),
+    if (body) mountControls(host.closest(".character-level-stage"), { asset, student, clips: playback.durations.keys(),
       equip, play(name) { playback.play(name); draw(); resume(); }, signal: alive });
     resume();
   } catch (error) { close(); throw error; }
