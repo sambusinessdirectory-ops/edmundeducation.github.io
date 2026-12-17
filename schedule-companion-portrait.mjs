@@ -3,7 +3,7 @@ import {
   Scene, SRGBColorSpace, Vector3, WebGLRenderer
 } from "./vendor/three/three.module.js";
 import { GLTFLoader } from "./vendor/three/loaders/GLTFLoader.js";
-import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261217-wardrobe2";
+import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261217-personal-idle1";
 
 const variants = "KHR_materials_variants";
 
@@ -49,19 +49,28 @@ function resources(gltf) {
 function sampler(root, clips) {
   const mixer = new AnimationMixer(root);
   const byName = new Map(clips.map(c => [c.name, c]));
+  const rest = byName.get("Idle");
+  const idle = rest ? mixer.clipAction(rest).play() : null;
+  if (idle) idle.paused = true;
   let playing = null;
   return {
-    pose(name, seconds) {
-      const clip = byName.get(name);
+    pose(name, seconds, idleSeconds, weight) {
+      const clip = name === "Idle" ? null : byName.get(name);
       if (playing?.getClip() !== clip) {
         playing?.stop();
         playing = clip ? mixer.clipAction(clip).reset().play() : null;
         if (playing) playing.paused = true;
       }
-      if (!playing) return false;
-      playing.time = Math.min(seconds, clip.duration);
+      if (idle) {
+        idle.time = (name === "Idle" ? seconds : idleSeconds) % rest.duration;
+        idle.setEffectiveWeight(name === "Idle" ? 1 : playing ? 1 - weight : 0);
+      }
+      if (playing) {
+        playing.time = Math.min(seconds, clip.duration);
+        playing.setEffectiveWeight(weight);
+      }
       mixer.update(0);
-      return true;
+      return Boolean(playing || (idle && name === "Idle"));
     },
     dispose() { mixer.stopAllAction(); mixer.uncacheRoot(root); }
   };
@@ -141,8 +150,8 @@ async function loadWearable(asset, part, body, signal) {
         gltf.parser.assignFinalMaterial(mesh);
         owned.materials.add(mesh.material);
       }
-    }, pose(action, time) {
-      if (animation.pose(action, time)) return;
+    }, pose(action, time, idleSeconds, weight) {
+      if (animation.pose(action, time, idleSeconds, weight)) return;
       // New same-rig actions can still follow the body correctives and bones.
       const map = item.userData.bodyMap;
       if (!map?.length) return;
@@ -212,16 +221,19 @@ export async function mountPortrait(host, asset, student, signal, onFailure) {
     const root = gltf.scene.getObjectByName("Root");
     const rest = new Vector3(), rootPos = new Vector3(), target = new Vector3();
     root?.getWorldPosition(rest);
-    scene.add(gltf.scene, new HemisphereLight(0xfff4e6, 0xd6c7cc, 1.5));
-    const key = new DirectionalLight(0xfff1e4, 2.1), rim = new DirectionalLight(0xffedda, .8);
+    scene.add(gltf.scene, new HemisphereLight(0xfff4e6, 0xd6c7cc, 1.65));
+    const key = new DirectionalLight(0xfff1e4, 2.31), rim = new DirectionalLight(0xffedda, .88);
     key.position.set(-2, 4, 3); rim.position.set(2, 2, -3); scene.add(key, rim);
     let aspect = 1;
     function draw() {
       const { action, time } = playback;
-      animation.pose(action, time);
-      for (const entry of active.values()) entry.pose(action, time);
-      const hat = active.get("hat")?.part;
       const duration = playback.durations.get(action);
+      const idleSeconds = time < duration / 2 ? playback.departure + time : 0;
+      const progress = Math.min(1, time / .24, Math.max(0, duration - time) / .28);
+      const weight = progress * progress * (3 - 2 * progress);
+      animation.pose(action, time, idleSeconds, weight);
+      for (const entry of active.values()) entry.pose(action, time, idleSeconds, weight);
+      const hat = active.get("hat")?.part;
       const ease = Math.min(1, time / .25, Math.max(0, duration - time) / .25);
       const extra = (lift[action] || 0) * ease;
       const half = (hat === "wizard" ? 1.16 : hat === "cowboy" ? 1.015 : .875) + extra;
