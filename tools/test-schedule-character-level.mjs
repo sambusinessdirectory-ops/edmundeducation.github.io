@@ -10,7 +10,7 @@ const styles = await readFile(new URL("../schedule-character-level.css", import.
 
 const renderer = await readFile(new URL("../schedule-companion-portrait.mjs", import.meta.url), "utf8");
 for (const [source, moduleName] of [[script, "portrait"], [script, "wardrobe"], [renderer, "wardrobe"]]) {
-  assert.ok(source.includes("schedule-companion-" + moduleName + ".mjs?v=20261217-wardrobe2"), "Load the touch-compatible portrait modules");
+  assert.ok(source.includes("schedule-companion-" + moduleName + ".mjs?v=20261217-personal-idle1"), "Load the touch-compatible portrait modules");
 }
 
 assert.match(html, /data-character-level hidden/, "Character panel must be hidden before authentication");
@@ -18,9 +18,7 @@ assert.match(html, /data-character-level-mode="3d" aria-pressed="true">經典模
 assert.match(html, /data-character-level-mode="adventure"/, "Adventure Eddy mode is missing");
 assert.deepEqual([...html.matchAll(/<button[^>]+data-character-level-mode="([^"]+)"/g)].map((m) => m[1]), ["3d", "adventure"]);
 assert.doesNotMatch(html, /(?:src|href)="[^"]*(?:eddy-(?:classic|upright)-3d|schedule-character-3d|vendor\/three|eddy-level-adventure-v1\.gif)/, "Mode artwork must load on selection only");
-assert.match(html, /data-character-level-rig/, "Smooth classic Eddy rig is missing");
-assert.match(html, /character-level-rig-rear-mane/, "Independent rear-mane layer is missing");
-assert.match(html, /data-character-level-mode-state="classic"/, "Classic rig must be the initial mode");
+assert.match(html, /data-character-level-mode-state="3d"/, "Classic rig must be the initial mode");
 assert.match(script, /art\.dataset\.characterLevelModeState = normalized/, "Mode switch must control the rig state");
 assert.match(script, /function canShowCharacterLevel\(\) \{\s*return Boolean\(activeStudent\(\)\)/, "Companion counters must be available for the active student");
 assert.match(script, /Object\.hasOwn\(CHARACTER_LEVEL_ASSETS, value\) \? value : "3d"/, "New users default to 3D while saved opt-out modes are respected");
@@ -29,14 +27,6 @@ assert.match(script, /panel\.hidden = !hasStudent/, "Every active student should
 assert.doesNotMatch(html, /data-character-level-3d-poster/, "Mode switches must not show the frozen portrait");
 assert.match(styles, /@media \(max-width: 850px\)/, "Tablet layout is missing");
 assert.match(styles, /@media \(max-width: 560px\)/, "Phone layout is missing");
-assert.match(styles, /@keyframes eddy-idle-breathe/, "Anchored breathing animation is missing");
-assert.match(styles, /@keyframes eddy-idle-head/, "Head idle animation is missing");
-assert.match(styles, /@keyframes eddy-idle-mane/, "Mane idle animation is missing");
-assert.match(styles, /@keyframes eddy-idle-rear-mane/, "Rear-mane idle animation is missing");
-assert.match(styles, /@keyframes eddy-idle-tail/, "Tail idle animation is missing");
-assert.match(styles, /@keyframes eddy-idle-blink/, "Blink animation is missing");
-assert.match(styles, /transform-origin:\s*50% 92%/, "The character motion must remain anchored near the hoof baseline");
-assert.match(styles, /prefers-reduced-motion:[\s\S]*character-level-rig-motion[\s\S]*animation:\s*none/, "Reduced-motion users must receive a static Eddy");
 
 await access(new URL("../schedule-character-level/eddy-level-classic-v1.gif", import.meta.url));
 await access(new URL("../schedule-character-level/eddy-level-classic-camera-v2-master.png", import.meta.url));
@@ -136,6 +126,12 @@ for (const [mode, asset] of Object.entries(CHARACTER_LEVEL_ASSETS)) {
   assert(sweater.materials.some(m => m.name.includes("chest intarsia") && m.pbrMetallicRoughness.baseColorTexture));
 }
 
+const stageHTML = html.split('class="character-level-stage"')[1].split('class="character-level-content"')[0];
+assert.doesNotMatch(stageHTML, /<img\b|data-character-level-rig/);
+assert.doesNotMatch(styles + script, /--eddy-poster/);
+assert.match(renderer, /new HemisphereLight\(0xfff4e6, 0xd6c7cc, 1\.65\)/);
+assert.match(renderer, /new DirectionalLight\(0xfff1e4, 2\.31\)/);
+assert.match(renderer, /new DirectionalLight\(0xffedda, \.88\)/);
 const roster = /<select data-companion-choice[^>]*>([\s\S]*?)<\/select>/.exec(html);
 assert.deepEqual([...roster[1].matchAll(/<option>([^<]+)<\/option>/g)].map(m => m[1]), profile.characters);
 assert.deepEqual([...html.matchAll(/data-outfit-slot="([^"]+)"/g)].map(m => m[1]).sort(), Object.keys(profile.slots).sort());
@@ -149,7 +145,7 @@ for (const [part, { slot, colours }] of Object.entries(profile.items)) {
 assert.equal(looks, 28);
 for (const name of profile.characters) for (const mode of Object.keys(profile.modes)) {
   const asset = profile.assetFor(name, mode);
-  await access(new URL("../" + asset.poster.split("?")[0], import.meta.url));
+  assert.equal(asset.poster, undefined);
   for (const part of ["body", ...Object.keys(profile.items)]) {
     assert.match(asset.url(part), /^https:\/\/edmund-companion-wardrobe\.edmundeducation\.workers\.dev\/v1\/[a-f0-9]{64}\.glb$/);
   }

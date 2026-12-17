@@ -1,4 +1,4 @@
-import { assetFor, modes as CHARACTER_LEVEL_ASSETS, readCharacter, saveCharacter } from "./schedule-companion-wardrobe.mjs?v=20261217-wardrobe2";
+import { assetFor, modes as CHARACTER_LEVEL_ASSETS, readCharacter, saveCharacter } from "./schedule-companion-wardrobe.mjs?v=20261217-personal-idle1";
 import {mountEntryDraftGuard} from './schedule-entry-draft-guard.mjs?v=20261028-1';
 import { mountHomeworkExp } from './companion-exp-connector.mjs?v=20261212-rules1';
 import { titleForLevel, EXP_TITLES } from './companion-exp-titles.mjs';
@@ -2936,14 +2936,11 @@ async function showCharacter3d(host, mode) {
   stopCharacter3d();
   const asset = assetFor(character, mode);
   const panel = host.closest("[data-character-level]");
-  const art = host.closest("[data-character-level-art]");
   const status = panel.querySelector("[data-eddy-status]");
   const retry = panel.querySelector("[data-companion-retry]");
   panel.querySelector("[data-companion-choice]").value = character;
   panel.querySelector("[data-companion-name]").textContent = character;
   host.setAttribute("aria-label", character + " · " + asset.label);
-  art.style.setProperty("--eddy-poster", `url("${asset.poster}")`);
-  art.removeAttribute("data-eddy-fallback");
   status.textContent = "正在載入 " + character + "…";
   retry.hidden = true;
   const controller = new AbortController();
@@ -2951,13 +2948,12 @@ async function showCharacter3d(host, mode) {
   character3dProfile = profile;
   function failed(error) {
     if (controller.signal.aborted) return;
-    art.toggleAttribute("data-eddy-fallback", true);
     status.textContent = "暫時無法顯示 3D 夥伴。";
     retry.hidden = false;
     console.warn("Companion portrait", error);
   }
   try {
-    const { mountPortrait } = await import("./schedule-companion-portrait.mjs?v=20261217-wardrobe2");
+    const { mountPortrait } = await import("./schedule-companion-portrait.mjs?v=20261217-personal-idle1");
     if (controller.signal.aborted) return;
     await mountPortrait(host, asset, studentId, controller.signal, failed);
     if (!controller.signal.aborted && status.textContent === "正在載入 " + character + "…") status.textContent = "";

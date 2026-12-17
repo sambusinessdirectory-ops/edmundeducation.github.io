@@ -1,6 +1,6 @@
 """Package the school's fitted GLBs without changing vertex order, joint order or animation timing.
 
-Run with Python, NumPy and Pillow. The first argument is the SSD's Shared Character
+Run with Python, NumPy, SciPy and Pillow. The first argument is the SSD's Shared Character
 Animations/Wardrobe directory. The second is a staging directory outside the website.
 """
 import argparse
@@ -11,6 +11,8 @@ import io
 import json
 from pathlib import Path
 import struct
+import sys
+import tempfile
 import numpy as np
 from PIL import Image
 
@@ -116,6 +118,9 @@ def main():
     args = ap.parse_args()
     args.staging.mkdir(parents=True, exist_ok=True)
     library = json.loads((args.wardrobe.parent / "Library.json").read_text())
+    # The local shared-library tools read the source sculpts and native animation curves.
+    sys.path.insert(0, str(args.wardrobe.resolve() / "Tools"))
+    from personal_idle import personalize
     jobs = []
     for who in library["characters"]:
         for stance in library["stances"]:
@@ -128,7 +133,14 @@ def main():
 
     def process(job):
         model, part, path = job
-        raw = pack(path)
+        who, stance = model.split("-")
+        if part == "body" and who != "Eddy":
+            with tempfile.TemporaryDirectory() as folder:
+                fitted = Path(folder) / (model + ".glb")
+                personalize(path, fitted, args.wardrobe.resolve(), who, stance)
+                raw = pack(fitted)
+        else:
+            raw = pack(path)
         digest = hashlib.sha256(raw).hexdigest()
         compressed = gzip.compress(raw, compresslevel=6, mtime=0)
         (args.staging / (digest + ".glb.gz")).write_bytes(compressed)

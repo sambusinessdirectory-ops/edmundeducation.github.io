@@ -19,7 +19,7 @@ export const models = {
     "cape": "1a801ffb304071527cd4b50a41897254f9c50284057eff5ee1247314e8d307c8"
   },
   "Phoebe-Classic": {
-    "body": "cf3d588ae3961e4f6e2e7d1fe59beb3f61a14f0577dac40018540841dae2a353",
+    "body": "e6a2fa40b17331ed4d25c1bf42a88ce300651c57c324c04f2531839a0eb1a717",
     "scarf": "b6501e2d2a2c4737f81c37dce8394d311fc37dc8c2f4170606df0e9578198a5d",
     "bow": "358ac468daa861b9c5510e5bb01714ca108707a1e9bb0a8ef44bb7641fb06c05",
     "edmund": "2474ea8ec0d85ab2c71c2890c774f78330745645ab598f90d1879f18e951cd8a",
@@ -28,7 +28,7 @@ export const models = {
     "cape": "5faf3fddea47c861e143fe8d731247afb4a7dfa2af6e592a89a41788ddc5e38d"
   },
   "Phoebe-Upright": {
-    "body": "91fb847bf5ddbcb255953889ac5f2fa11887e3df49d8b41645048f4b7aac9b1b",
+    "body": "78c75efae3d86255d94e71ba5164fa1ca4bd1f983bb878380d4112b85fd8e9d6",
     "scarf": "9f5ae4db5ca9e962c50e8a7679b1a8e5fa28f6d1417df1138cb0878f3ed5a8e9",
     "bow": "56b5c9a9e85adc1f16196c3f23fe938a1d95823e343feaf33545d67f31f18aed",
     "edmund": "277df1621644da1cb3f8f681fca159f1e131bb30a38bb001949236c46b73c15b",
@@ -37,7 +37,7 @@ export const models = {
     "cape": "86dec83ae2157882e0317b95142b0572dbadb8a8f651c78f4740c61c037fd1b7"
   },
   "Noir-Classic": {
-    "body": "cbb0cb30b716e00f254c0ecd824300fcd4ca2ba0bc50b57e2a95b36010207139",
+    "body": "567d5955c8f67497d05d294d2965f20f053a583fd87ab81d33d32a0697168231",
     "scarf": "16f548dda5661c306cb47e4e382cdb794df5496db06f5c149dc3d6b46ffb3b77",
     "bow": "8da8d6c083cca9ef358675b65a06bf3a6dbdcad7aee4af9705e83fa422a06d5c",
     "edmund": "a2994cbf4d83065600352ba08895b920b6048fac7547d1c07c58611225b4f2b4",
@@ -46,7 +46,7 @@ export const models = {
     "cape": "0d542fe9ba7062a53b6d79aabe1ebef5235158fea44d720b77bdfda5d968b39c"
   },
   "Noir-Upright": {
-    "body": "d43b7bff5d7acd5d70d6c02244bdcfb654d135187caff173c5c44856fcbe724f",
+    "body": "1d803514ccf236e94d5d45757d01d1cfcda020b3199686b94b5699c3c75de4f4",
     "scarf": "2f50b59d31cacc9ca883ede7176e7d9aba31d9b3206c0471f494adcdec4edc8e",
     "bow": "754ed38b5acea78b25727b54ca31e84a96ea6178599d03d77ce52d15807acbe9",
     "edmund": "166ff055614ddee8695d88b416a17307a35c91965814df6fe07fd163f7073888",
@@ -55,7 +55,7 @@ export const models = {
     "cape": "9744ed174da2a1485e4520f801adf367a251af82cfcb353542a9406a69546a59"
   },
   "Celeste-Classic": {
-    "body": "0ab49b8247288fb96ff7aaeb9ad41e2255084df8b4d55fb65af40aab15e2c23e",
+    "body": "36f0c01f263ed9cc5940bda43f6764cdce471ad7830db5f4fc1be4fbd627aa6f",
     "scarf": "f38b97ab48681a2901a9b24d2e6f39763e7e60531bcbbc809173177e79d078da",
     "bow": "152a6309ba6671e3feb81040c6823599f049f37dddc3a070767ff09a2a3a084b",
     "edmund": "69b08274989658ba60d110f9acddad961a98aa86b204f5454ba9b75506dddf2e",
@@ -64,7 +64,7 @@ export const models = {
     "cape": "e3ba437029f7d8756ba91a4d83c5acd287ab9e68f16531c49147f4e45eeb23f1"
   },
   "Celeste-Upright": {
-    "body": "c94baff3db361cb98fde6db5d9b889f0eb5e3f6807e71925eb960b30d1b491b0",
+    "body": "dcf091754910e21aee184a730d7a2defd0d233b04df7e5a0061c1579a457eda2",
     "scarf": "63b2f5f91730bca56459b443898ee7475f9dd25b07ffb9280f2c4b5596793750",
     "bow": "5274dd60361421426621ae5a9fd644d6e3705d37abdf09c68ca305d285e37339",
     "edmund": "46c4e22af392bea640b6d86a22dd4f733279a821ac0f049ee7853c44f16aed5a",
@@ -73,7 +73,7 @@ export const models = {
     "cape": "a574150f58c755aa640c746a21ed8bd814a3ea25d177066ad100ffc9595efac6"
   },
   "Elsie-Classic": {
-    "body": "4df5ad77002dd4ac5e99b9fb73e2e0db1e1efcc7de763995d9468120d297d87d",
+    "body": "9214589649b57f8e4790027045483a4594a158ebb585ffb6a7fc7c94a5226f56",
     "scarf": "2d5079ec7feb46dfa2e760ee9e0570406e9c3228c88ee0aadc21bd0770ae0055",
     "bow": "41ca9bb00a9510dc7857914a67250cd44cbe7bc7add8c9dc2a27defc1450c689",
     "edmund": "2f2d76d74939a17a97c2b971c359149e2be9177da8f2ec1675fe8b543e4bdf19",
@@ -82,7 +82,7 @@ export const models = {
     "cape": "5dc84b5d6b243309c08ad0aba3238644af2d628d322757a59a6dcc503e7e84ee"
   },
   "Elsie-Upright": {
-    "body": "7191599b95a8418d334308ac9e9e00904868d46485ec07c1afef90d81f348aa7",
+    "body": "4aa61f3c976b5525cb47cc1167a250152fd3e7dd5e68b62424181ac6210a5c23",
     "scarf": "8eb60e93fb0b88c9bc35283c72521cfcafefd2d6e633c28e9891666627c4ee62",
     "bow": "72b7a2c1d067875fa44d8578543c532685ad9129ef31275a0ce3871883e9ba58",
     "edmund": "0f046d1157d096af6c5c1c1978afbd307789c5a7df564904e4ff9157730a65ff",

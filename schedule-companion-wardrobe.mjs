@@ -1,4 +1,4 @@
-import { models } from "./schedule-character-assets.mjs?v=20261217-wardrobe2";
+import { models } from "./schedule-character-assets.mjs?v=20261217-personal-idle1";
 
 export const characters = ["Eddy", "Noir", "Phoebe", "Celeste", "Elsie"];
 export const modes = {
@@ -42,10 +42,7 @@ export function choiceFor(slot, id) {
 export function assetFor(character, mode) {
   const { stance, label } = modes[mode];
   const model = models[character + "-" + stance];
-  const poster = character === "Eddy"
-    ? (stance === "Classic" ? "schedule-character-level/eddy-classic-3d-v1.webp?v=20261212-posture1" : "schedule-character-level/eddy-upright-3d-v1.webp?v=20261212-posture1")
-    : "schedule-character-level/companions-v1/" + (character + "-" + stance).toLowerCase() + ".webp";
-  return { character, mode, label, poster, url(part) {
+  return { character, mode, label, url(part) {
     if (!model?.[part]) throw new Error("Missing fitted asset " + part);
     return "https://edmund-companion-wardrobe.edmundeducation.workers.dev/v1/" + model[part] + ".glb";
   } };
@@ -220,9 +217,11 @@ export class CompanionPlayback {
     this.action = "Idle";
     this.time = 0;
     this.wait = 10;
+    this.departure = 0;
   }
   play(name) {
     if (name === "Idle" || !this.durations.has(name)) return;
+    this.departure = this.action === "Idle" ? this.time : 0;
     this.action = name;
     this.time = 0;
   }
