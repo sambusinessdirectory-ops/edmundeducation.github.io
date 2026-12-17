@@ -1,6 +1,6 @@
-"""Package the school's fitted GLBs without changing vertex order, joint order or animation timing.
+"""Publish the exact original character GLBs and compatible wearable assets.
 
-Run with Python, NumPy, SciPy and Pillow. The first argument is the SSD's Shared Character
+Run with Python, NumPy and Pillow. The first argument is the SSD's Shared Character
 Animations/Wardrobe directory. The second is a staging directory outside the website.
 """
 import argparse
@@ -11,13 +11,11 @@ import io
 import json
 from pathlib import Path
 import struct
-import sys
-import tempfile
 import numpy as np
 from PIL import Image
 
 FILENAMES = {
-    "body": "Wardrobe-Base", "scarf": "Knitted-Scarf", "bow": "Velvet-Bow-Tie",
+    "scarf": "Knitted-Scarf", "bow": "Velvet-Bow-Tie",
     "edmund": "Knit-Sweaters", "cowboy": "Cowboy-Hat", "wizard": "Wizard-Hat", "cape": "Wizard-Cape"
 }
 
@@ -117,41 +115,36 @@ def main():
     ap.add_argument("--manifest", type=Path, required=True)
     args = ap.parse_args()
     args.staging.mkdir(parents=True, exist_ok=True)
-    library = json.loads((args.wardrobe.parent / "Library.json").read_text())
-    # The local shared-library tools read the source sculpts and native animation curves.
-    sys.path.insert(0, str(args.wardrobe.resolve() / "Tools"))
-    from personal_idle import personalize
+    originals = json.loads(Path(__file__).with_name("originals.json").read_text())
+    project = args.wardrobe.resolve().parent.parent
     jobs = []
-    for who in library["characters"]:
-        for stance in library["stances"]:
-            model = who + "-" + stance
+    manifest = {}
+    for model, original in originals.items():
+        manifest[model] = {"body": original["sha256"], "camera": original["camera"]}
+        jobs.append((model, "body", project / original["source"], original["sha256"]))
+        if motions := original.get("motions"):
+            jobs.append((model, "motions", project / motions["source"], motions["sha256"]))
+        who, stance = model.split("-")
+        if who == "Eddy":
             for part, suffix in FILENAMES.items():
-                folder = args.wardrobe / stance / who
-                if part != "body":
-                    folder /= "Wearables"
-                jobs.append((model, part, folder / (model + "-" + suffix + ".glb")))
+                path = args.wardrobe / stance / who / "Wearables" / (model + "-" + suffix + ".glb")
+                jobs.append((model, part, path, None))
 
     def process(job):
-        model, part, path = job
-        who, stance = model.split("-")
-        if part == "body" and who != "Eddy":
-            with tempfile.TemporaryDirectory() as folder:
-                fitted = Path(folder) / (model + ".glb")
-                personalize(path, fitted, args.wardrobe.resolve(), who, stance)
-                raw = pack(fitted)
-        else:
-            raw = pack(path)
+        model, part, path, original_hash = job
+        raw = path.read_bytes() if original_hash else pack(path)
         digest = hashlib.sha256(raw).hexdigest()
+        if original_hash and original_hash != digest:
+            raise ValueError(f"{path} differs from the listed original export")
         compressed = gzip.compress(raw, compresslevel=6, mtime=0)
         (args.staging / (digest + ".glb.gz")).write_bytes(compressed)
         print(model, part, len(compressed), flush=True)
         return model, part, digest
 
-    manifest = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         for model, part, digest in pool.map(process, jobs):
-            manifest.setdefault(model, {})[part] = digest
-    args.manifest.write_text("// Content hashes identify the immutable fitted model and wardrobe parts.\n"
+            manifest[model][part] = digest
+    args.manifest.write_text("// Original GLB hashes and their authored portrait cameras.\n"
                              + "export const models = " + json.dumps(manifest, indent=2) + ";\n")
 
 if __name__ == "__main__":

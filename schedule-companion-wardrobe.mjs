@@ -1,4 +1,4 @@
-import { models } from "./schedule-character-assets.mjs?v=20261217-personal-idle1";
+import { models } from "./schedule-character-assets.mjs?v=20261217-authored1";
 
 export const characters = ["Eddy", "Noir", "Phoebe", "Celeste", "Elsie"];
 export const modes = {
@@ -42,7 +42,7 @@ export function choiceFor(slot, id) {
 export function assetFor(character, mode) {
   const { stance, label } = modes[mode];
   const model = models[character + "-" + stance];
-  return { character, mode, label, url(part) {
+  return { character, mode, label, camera: model.camera, wardrobe: Boolean(model.scarf), motions: Boolean(model.motions), url(part) {
     if (!model?.[part]) throw new Error("Missing fitted asset " + part);
     return "https://edmund-companion-wardrobe.edmundeducation.workers.dev/v1/" + model[part] + ".glb";
   } };
@@ -115,6 +115,7 @@ export function mountControls(stage, { asset, student, clips, play, equip, signa
   }));
 
   const selects = [...toolbar.querySelectorAll("[data-outfit-slot]")];
+  toolbar.querySelector(".eddy-tools-actions").hidden = !emotes.childElementCount;
   const desired = readOutfit(student, asset.character, asset.mode);
   const applied = clean(null);
   const pending = new Map();
@@ -236,7 +237,8 @@ export class CompanionPlayback {
       return;
     }
     if (!automatic) return;
-    this.time = (this.time + seconds) % this.durations.get("Idle");
+    const idleDuration = this.durations.get("Idle");
+    if (idleDuration) this.time = (this.time + seconds) % idleDuration;
     this.wait -= seconds;
     if (this.wait <= 0 && this.names.length) this.play(this.names[Math.floor(this.random() * this.names.length)]);
   }

@@ -1,0 +1,146 @@
+{
+  "Eddy-Classic": {
+    "source": "eddy-threejs-model/Eddy-Classic/Eddy.glb",
+    "sha256": "f1f384c4a8eb466f2f106dd09e895023828a06c2b4ba0a11af5d116d4ba968dd",
+    "camera": {
+      "yaw": 33.4,
+      "elevation": 5.5,
+      "height": 1.442857,
+      "target": [
+        0.032294,
+        0.6057678,
+        -0.0911613
+      ]
+    },
+    "motions": {
+      "source": "eddy-threejs-model/Eddy-Classic/Actions/Eddy-Classic-Actions.glb",
+      "sha256": "5deec02d46097d94f53e15b5f6f195ddf9f99cbb449e39a4fc5f2628e2529706"
+    }
+  },
+  "Eddy-Upright": {
+    "source": "eddy-threejs-model/Eddy-Upright/Eddy-Upright.glb",
+    "sha256": "aec3874b4c500b76564b94115cfbac4e10bc9b7345e87acad8f93e14d136608a",
+    "camera": {
+      "yaw": 33.4,
+      "elevation": 5.5,
+      "height": 1.535802,
+      "target": [
+        0.04895,
+        0.6709708,
+        -0.109664
+      ]
+    }
+  },
+  "Noir-Classic": {
+    "source": "Noir-3D/Noir-Classic/Noir.glb",
+    "sha256": "d55a879d8c0f77dba0b2fb091787e273ea48aafea9be58e32a101e16f96eca4f",
+    "camera": {
+      "yaw": 30.0,
+      "elevation": 4.1,
+      "height": 1.672,
+      "target": [
+        -0.0080323,
+        0.5785152,
+        -0.0432467
+      ]
+    }
+  },
+  "Noir-Upright": {
+    "source": "Noir-3D/Noir-Upright/Noir-Upright.glb",
+    "sha256": "31cf96307a7b430d5024ec856fc5681fa4494bf4d85acfecca5c27183936f478",
+    "camera": {
+      "yaw": 30.0,
+      "elevation": 4.1,
+      "height": 1.538462,
+      "target": [
+        0.0659599,
+        0.6874678,
+        -0.0949845
+      ]
+    }
+  },
+  "Phoebe-Classic": {
+    "source": "Phoebe-3D/Phoebe-Classic/Phoebe.glb",
+    "sha256": "caaf48a925c1028b6540a212515ddf9129643bb3df997a8fbfe66226a66ba3c5",
+    "camera": {
+      "yaw": 30.0,
+      "elevation": 4.6,
+      "height": 1.672,
+      "target": [
+        -0.0100749,
+        0.5661709,
+        -0.0467834
+      ]
+    }
+  },
+  "Phoebe-Upright": {
+    "source": "Phoebe-3D/Phoebe-Upright/Phoebe-Upright.glb",
+    "sha256": "b429b90623bae242be9d29d01353f7f15866f7761ce937dcd0a492192ffc617f",
+    "camera": {
+      "yaw": 30.0,
+      "elevation": 4.6,
+      "height": 1.54321,
+      "target": [
+        0.0264285,
+        0.6719034,
+        -0.0776815
+      ]
+    }
+  },
+  "Celeste-Classic": {
+    "source": "Celeste-3D/Celeste-Classic-v2/Celeste.glb",
+    "sha256": "5b56c2ddf60d20565059df1e985eed4f6ab26b6124cea56c1266bb7e6ffc621d",
+    "camera": {
+      "yaw": 30.0,
+      "elevation": 4.1,
+      "height": 1.672,
+      "target": [
+        -0.0080323,
+        0.5785152,
+        -0.0432467
+      ]
+    }
+  },
+  "Celeste-Upright": {
+    "source": "Celeste-3D/Celeste-Upright/Celeste-Upright.glb",
+    "sha256": "b4328662094bfbda6538b7af2687fb743532c0007f2dd6e9773b097c2952bdc9",
+    "camera": {
+      "yaw": 30.0,
+      "elevation": 4.1,
+      "height": 1.578045,
+      "target": [
+        0.072655,
+        0.7083024,
+        -0.100574
+      ]
+    }
+  },
+  "Elsie-Classic": {
+    "source": "Elsie-3D/Elsie-Classic-v3/Elsie.glb",
+    "sha256": "51750f86d75b6d8b8b8de15c11677c591596663fc5a5e8de2d606757a3986842",
+    "camera": {
+      "yaw": 30.0,
+      "elevation": 4.1,
+      "height": 1.53271,
+      "target": [
+        -0.0586343,
+        0.6338872,
+        -0.0186148
+      ]
+    }
+  },
+  "Elsie-Upright": {
+    "source": "Elsie-3D/Elsie-Upright/Elsie-Upright.glb",
+    "sha256": "2306f15d6f9dd686f9ee41b5368dc54840eb057819fd956a8fa5727313b5f2a8",
+    "camera": {
+      "yaw": 30.0,
+      "elevation": 4.1,
+      "height": 1.578045,
+      "target": [
+        0.0488861,
+        0.7083031,
+        -0.0868521
+      ]
+    }
+  }
+}

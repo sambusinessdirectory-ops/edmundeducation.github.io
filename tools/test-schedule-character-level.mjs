@@ -10,7 +10,7 @@ const styles = await readFile(new URL("../schedule-character-level.css", import.
 
 const renderer = await readFile(new URL("../schedule-companion-portrait.mjs", import.meta.url), "utf8");
 for (const [source, moduleName] of [[script, "portrait"], [script, "wardrobe"], [renderer, "wardrobe"]]) {
-  assert.ok(source.includes("schedule-companion-" + moduleName + ".mjs?v=20261217-personal-idle1"), "Load the touch-compatible portrait modules");
+  assert.ok(source.includes("schedule-companion-" + moduleName + ".mjs?v=20261217-authored1"), "Load the touch-compatible portrait modules");
 }
 
 assert.match(html, /data-character-level hidden/, "Character panel must be hidden before authentication");
@@ -143,10 +143,17 @@ for (const [part, { slot, colours }] of Object.entries(profile.items)) {
   }
 }
 assert.equal(looks, 28);
+const approved = JSON.parse(await readFile(new URL("../workers/schedule-system/companion-media/originals.json", import.meta.url)));
 for (const name of profile.characters) for (const mode of Object.keys(profile.modes)) {
   const asset = profile.assetFor(name, mode);
   assert.equal(asset.poster, undefined);
-  for (const part of ["body", ...Object.keys(profile.items)]) {
+  const original = approved[name + "-" + profile.modes[mode].stance];
+  assert.ok(asset.url("body").endsWith("/" + original.sha256 + ".glb"));
+  assert.deepEqual(asset.camera, original.camera);
+  assert.equal(asset.wardrobe, name === "Eddy");
+  assert.equal(asset.motions, name === "Eddy" && mode === "3d");
+  if (!asset.wardrobe) assert.throws(() => asset.url("edmund"));
+  for (const part of ["body", ...(asset.wardrobe ? Object.keys(profile.items) : [])]) {
     assert.match(asset.url(part), /^https:\/\/edmund-companion-wardrobe\.edmundeducation\.workers\.dev\/v1\/[a-f0-9]{64}\.glb$/);
   }
 }
