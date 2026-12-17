@@ -530,3 +530,31 @@
 @media print {
   .character-level-panel { display: none !important; }
 }
+
+.character-level-3d:not([data-ready]) { background: var(--eddy-poster) center / contain no-repeat; }
+.companion-outfit:not([hidden]) { right: 0; width: min(232px, 100%); padding: 12px; }
+.companion-outfit label { display: grid; gap: 5px; color: #f5d798; font-size: 13px; }
+.companion-outfit label + label { margin-top: 10px; }
+.companion-outfit select, .companion-choice select, .companion-retry {
+  border: 1px solid #a38a61;
+  color: #fff5da;
+  background: #281e36;
+  font: inherit;
+  cursor: pointer;
+}
+.companion-outfit select { width: 100%; min-height: 40px; padding: 4px 6px; border-radius: 8px; font-size: 14px; }
+.companion-choice { position: absolute; z-index: 2; right: 14px; bottom: 19px; }
+.companion-choice select { min-height: 42px; padding: 6px 8px; border-radius: 12px; font-size: 14px; font-weight: 700; }
+.companion-choice select:focus-visible, .companion-outfit select:focus-visible, .companion-retry:focus-visible {
+  outline: 2px solid #ffe4a3; outline-offset: 2px;
+}
+.companion-retry:not([hidden]) {
+  position: absolute; z-index: 3; bottom: 108px; left: 50%; transform: translateX(-50%);
+  min-height: 36px; padding: 5px 13px; border-radius: 10px;
+}
+@container (max-width: 420px) {
+  .character-level-mode { left: 10px; bottom: 10px; }
+  .character-level-mode button { min-height: 36px; padding-inline: 10px; }
+  .companion-choice { right: 10px; bottom: 12px; }
+  .eddy-emotes:not([hidden]) { max-height: min(225px, 51cqw); }
+}

@@ -1,4 +1,4 @@
-import { CHARACTER_LEVEL_ASSETS } from "./schedule-character-wardrobe.mjs?v=20261215-touch1";
+import { assetFor, modes as CHARACTER_LEVEL_ASSETS, readCharacter, saveCharacter } from "./schedule-companion-wardrobe.mjs?v=20261217-wardrobe1";
 import {mountEntryDraftGuard} from './schedule-entry-draft-guard.mjs?v=20261028-1';
 import { mountHomeworkExp } from './companion-exp-connector.mjs?v=20261212-rules1';
 import { titleForLevel, EXP_TITLES } from './companion-exp-titles.mjs';
@@ -2930,26 +2930,38 @@ function stopCharacter3d() {
 async function showCharacter3d(host, mode) {
   const studentId = activeStudent()?.id;
   if (!host || !studentId) return;
-  const profile = JSON.stringify([studentId, mode]);
+  const character = readCharacter(studentId);
+  const profile = JSON.stringify([studentId, character, mode]);
   if (character3dProfile === profile) return;
   stopCharacter3d();
-  const asset = CHARACTER_LEVEL_ASSETS[mode];
+  const asset = assetFor(character, mode);
+  const panel = host.closest("[data-character-level]");
   const art = host.closest("[data-character-level-art]");
-  art.removeAttribute("data-eddy-fallback");
+  const status = panel.querySelector("[data-eddy-status]");
+  const retry = panel.querySelector("[data-companion-retry]");
+  panel.querySelector("[data-companion-choice]").value = character;
+  panel.querySelector("[data-companion-name]").textContent = character;
+  host.setAttribute("aria-label", character + " · " + asset.label);
   art.style.setProperty("--eddy-poster", `url("${asset.poster}")`);
+  art.removeAttribute("data-eddy-fallback");
+  status.textContent = "正在載入 " + character + "…";
+  retry.hidden = true;
   const controller = new AbortController();
   character3dController = controller;
   character3dProfile = profile;
-  try {
-    const { playEddyIdle } = await import("./schedule-character-3d.mjs?v=20261215-touch1");
-    if (!controller.signal.aborted) await playEddyIdle(host, asset, controller.signal, studentId);
-  } catch (error) {
-    if (!controller.signal.aborted) {
-      art.toggleAttribute("data-eddy-fallback", true);
-      console.warn("Eddy 3D could not start.", error);
-      if (character3dController === controller) stopCharacter3d();
-    }
+  function failed(error) {
+    if (controller.signal.aborted) return;
+    art.toggleAttribute("data-eddy-fallback", true);
+    status.textContent = "暫時無法顯示 3D 夥伴。";
+    retry.hidden = false;
+    console.warn("Companion portrait", error);
   }
+  try {
+    const { mountPortrait } = await import("./schedule-companion-portrait.mjs?v=20261217-wardrobe1");
+    if (controller.signal.aborted) return;
+    await mountPortrait(host, asset, studentId, controller.signal, failed);
+    if (!controller.signal.aborted && status.textContent === "正在載入 " + character + "…") status.textContent = "";
+  } catch (error) { failed(error); }
 }
 
 function setCharacterLevelMode(mode, { persist = true } = {}) {
@@ -9072,6 +9084,17 @@ document.addEventListener("keydown", (event) => {
 
 document.addEventListener("copy", handleScheduleCopy);
 document.addEventListener("paste", handleSchedulePaste);
+
+document.querySelector("[data-companion-choice]")?.addEventListener("change", event => {
+  const student = activeStudent()?.id;
+  if (!student) return;
+  saveCharacter(student, event.currentTarget.value);
+  setCharacterLevelMode(readCharacterLevelMode(), { persist: false });
+});
+document.querySelector("[data-companion-retry]")?.addEventListener("click", () => {
+  stopCharacter3d();
+  setCharacterLevelMode(readCharacterLevelMode(), { persist: false });
+});
 
 document.querySelector("[data-character-level]")?.addEventListener("click", (event) => {
   const button = event.target.closest("[data-character-level-mode]");
