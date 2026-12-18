@@ -136,6 +136,10 @@ assert.ok(readingView.includes(`reading-passage-evidence.mjs?v=${readingVersion}
   "Deploy the reading evidence module with the student review assets");
 assert.match(readingPortalCss, /\.passage-quote-label/);
 assert.match(readingView, /panel\.dataset\.reviewLabel/);
+const answerJump = readingView.match(/function jumpToAnswer\(label\) \{[\s\S]*?\n  \}/)?.[0] || '';
+assert.match(answerJump, /target\.scrollIntoView/);
+assert.doesNotMatch(answerJump, /passageWindow\.hidden|clearPassage\(|passageContent\.replaceChildren/,
+  "Jumping to an answer must leave the current passage open");
 assert.match(readingPortalCss, /\.passage-jump-dialog/);
 assert.match(readingPortalCss, /\.reading-submission-list-item\.has-feedback/);
 for (const grade of ["correct", "partial", "wrong"]) {
