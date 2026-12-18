@@ -187,19 +187,36 @@ pilot.type='button';
 pilot.id='pie-launch';
 pilot.hidden=true;
 pilot.textContent='▶  Edmund Sir 動態拆解 · Animated Analysis';
-$('.chart-toolbar').before(pilot);
+const motion=document.createElement('button');
+motion.type='button';
+motion.id='motion-launch';
+motion.hidden=true;
+motion.textContent='▶  02　動態導學 · Motion Lesson';
+$('.chart-toolbar').before(pilot,motion);
+motion.onclick=async()=>{
+ motion.disabled=true;
+ try{
+  const {openMotion}=await import('./motion-lesson.mjs?v=2');
+  if(!motion.hidden && !document.querySelector('#pie-five'))openMotion(reconstructions['T1-022'].panels,()=>pilot.click());
+ }catch(error){console.error(error);notice('動態導學暫時未能載入，請再試。');}
+ finally{motion.disabled=false;}
+};
 pilot.onclick=async()=>{
  pilot.disabled=true;
  try{
   const {openLesson}=await import('./pie-five.mjs?v=1');
-  if(!pilot.hidden) openLesson(reconstructions['T1-022']);
+  if(!pilot.hidden && !document.querySelector('#motion-five')) openLesson(reconstructions['T1-022']);
  }catch(error){console.error(error);notice('動畫暫時未能載入，請再試。');}
  finally{pilot.disabled=false;}
 };
 function selectQuestion(id,updateHash=false){
  const question=catalog.find(item=>item.id===id)||catalog.find(item=>item.id==='T1-005');if(!question)return;
- pilot.hidden=question.id!=='T1-022';
- if(pilot.hidden) $('#pie-five')?.close();
+ motion.hidden=pilot.hidden=question.id!=='T1-022';
+ if(pilot.hidden){
+  $('#pie-five')?.close();
+  $('#motion-five .ml-notes')?.close();
+  $('#motion-five')?.close();
+ }
  currentQuestion=question;key=question.id==='T1-005'?electricityKey:`edmund-chart-studio-task1-v1:${window.chartStudentId}:${question.id}`;loadState();
  $('#chart-selector').value=question.id;const index=catalog.indexOf(question);$('#chart-position').textContent=`${index+1} / ${catalog.length}`;
  $('#previous-chart').disabled=index===0;$('#next-chart').disabled=index===catalog.length-1;
