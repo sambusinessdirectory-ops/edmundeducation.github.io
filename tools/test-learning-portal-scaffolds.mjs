@@ -114,6 +114,21 @@ for (const [name, appearance] of Object.entries(videoSets)) {
   assert.equal(appearance.cover, baseline.cover, `${name} cover alpha should remain unchanged`);
 }
 
+// The reading portal loads its submission view through a second browser cache key.
+// A new entry page must not silently load an older, whole-question feedback renderer.
+const readingPage = await read("reading-comprehension.html");
+const readingEntry = await read("reading-comprehension.js");
+const readingView = await read("reading-student-submissions.mjs");
+const readingVersion = readingPage.match(/src="reading-comprehension\.js\?v=([^"]+)"/)?.[1];
+assert.ok(readingVersion, "Version the reading portal entry point");
+assert.ok(readingEntry.includes(`reading-student-submissions.mjs?v=${readingVersion}`),
+  "Update the reading submission view cache key with the entry point");
+assert.match(readingView, /partFeedback/);
+assert.doesNotMatch(readingView, /saved\??\.feedback\s*\|\|\s*feedbackRow\??\.feedback/,
+  "Whole-question comments must not be repeated under individual answers");
+assert.match(await read("reading-comprehension.css"), /\.reading-submission-teacher-feedback p\s*\{[^}]*white-space:\s*pre-wrap/,
+  "Preserve each teacher comment’s line breaks");
+
 const scaffoldPortals = portals.filter(({ id }) => !["news-discussion", "eddy-dialogue-index", "precise-language"].includes(id));
 for (const portal of scaffoldPortals) {
   const html = await read(portal.href);
