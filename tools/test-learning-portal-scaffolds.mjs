@@ -135,6 +135,8 @@ assert.match(readingPage, /data-passage-evidence-legend/);
 assert.ok(readingView.includes(`reading-passage-evidence.mjs?v=${readingVersion}`),
   "Deploy the reading evidence module with the student review assets");
 assert.match(readingPortalCss, /\.passage-quote-label/);
+assert.match(readingView, /panel\.dataset\.reviewLabel/);
+assert.match(readingPortalCss, /\.passage-jump-dialog/);
 assert.match(readingPortalCss, /\.reading-submission-list-item\.has-feedback/);
 for (const grade of ["correct", "partial", "wrong"]) {
   assert.ok(readingPortalCss.includes(`[data-grade="${grade}"]`), `Missing navigation colour for ${grade}`);
