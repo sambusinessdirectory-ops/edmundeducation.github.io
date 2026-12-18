@@ -160,6 +160,7 @@ function createFeedbackEditor(key, row = {}, partKey = '') {
   const editor = create('div', 'reading-rich-editor'); editor.contentEditable = 'true'; editor.role = 'textbox'; editor.dataset.questionFeedback = key; if (partKey) editor.dataset.questionFeedbackPart = partKey;
   editor.dataset.placeholder = '分析學生的理解、取證、選項判斷或文字答案；可逐步指出問題及改善方法。'; renderReadingRichText(editor, row.feedback || '', row.feedbackRuns);
   if (row.feedbackLayout === 'skill-practice') editor.dataset.feedbackLayout = row.feedbackLayout;
+  if (Array.isArray(row.passageRefs)) editor.passageRefs = row.passageRefs;
   section.append(createReadingHighlightToolbar(editor, { onMissingSelection: () => toast('請先選取評語中的文字。') }), editor); return section;
 }
 
@@ -216,6 +217,7 @@ function commentFields(editor) {
   })).filter(run => run.end > run.start);
   const result = { feedback, feedbackRuns };
   if (editor.dataset.feedbackLayout) result.feedbackLayout = editor.dataset.feedbackLayout;
+  if (editor.passageRefs) result.passageRefs = editor.passageRefs;
   return result;
 }
 
