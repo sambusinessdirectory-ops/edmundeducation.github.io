@@ -130,6 +130,11 @@ assert.ok(readingView.includes('detail.append(overall)') &&
 assert.doesNotMatch(readingView, /button\.querySelector\(['"]b['"]\)\.textContent/,
   "Do not overwrite the submission mascot number with the feedback status");
 const readingPortalCss = await read("reading-comprehension.css");
+assert.match(readingPage, /data-toggle-passage-evidence[\s\S]+data-toggle-reading-passage-translation/);
+assert.match(readingPage, /data-passage-evidence-legend/);
+assert.ok(readingView.includes(`reading-passage-evidence.mjs?v=${readingVersion}`),
+  "Deploy the reading evidence module with the student review assets");
+assert.match(readingPortalCss, /\.passage-quote-label/);
 assert.match(readingPortalCss, /\.reading-submission-list-item\.has-feedback/);
 for (const grade of ["correct", "partial", "wrong"]) {
   assert.ok(readingPortalCss.includes(`[data-grade="${grade}"]`), `Missing navigation colour for ${grade}`);

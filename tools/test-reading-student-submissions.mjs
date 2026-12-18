@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { buildReadingSubmissionQuestions, readingQuestionGrade, readingFeedbackSections } from '../reading-student-submissions.mjs';
 import { normalizeReadingRuns } from '../reading-submission-rich-text.mjs';
+import { passageReferences, passageSegments } from '../reading-passage-evidence.mjs';
 
 const [html, runtime, studentRuntime, sourceRuntime, css, richRuntime, adminHtml, adminCss, adminRuntime, sql, tick, cross] = await Promise.all([
   readFile(new URL('../reading-comprehension.html', import.meta.url), 'utf8'),
@@ -54,6 +55,23 @@ assert.doesNotMatch(`${studentRuntime}\n${adminRuntime}`, /建議寫法\s*-\s*�
 assert.doesNotMatch(studentRuntime, /已提交/);
 assert.match(html, /data-reading-feedback-progress/);
 assert.match(html, /data-reading-passage-window/);
+const article = { paragraphs: [{text: 'one two three four'}, {text: 'one more'}] };
+const review = {questions: [{key:'q1', number:1},{key:'q2', number:2}],feedback: {questionFeedback:[
+  {key:'q1',passageRefs:[{paragraph:0,quote:'one two'}, {paragraph:0,quote:'four'}]},
+  {key:'q2',partFeedback:[{key:'ii',passageRefs:[{paragraph:0,quote:'two three',kind:'possible'}]}]}
+]}};
+const quotes = passageReferences(review, article);
+assert.deepEqual(quotes.map(r => r.label), ['Q1','Q1','Q2(ii)']);
+assert.deepEqual(passageSegments(quotes).map(r => r.kind), ['evidence','shared','possible','evidence']);
+assert.equal(passageReferences({...review,feedback:null},article).length,0);
+assert.equal(passageReferences(review,{paragraphs:[{text:'replaced'}]}).length,0);
+const oldReview = {questions:review.questions, feedback:{questionFeedback:[
+  {key:'q1',feedback:'“one two”',evidence:'one two'},
+  {key:'q2',feedback:'“one more”'}
+]}};
+assert.deepEqual(passageReferences(oldReview, article).map(ref=>ref.index),[0,1]);
+assert.deepEqual(passageReferences(oldReview,{paragraphs:[{text:'one two and one two'}]}),[]);
+assert.match(adminRuntime, /result\.passageRefs/);
 assert.match(studentRuntime, /reading-feedback-icons\/tick\.webp/);
 assert.match(studentRuntime, /reading-feedback-icons\/cross\.webp/);
 assert.match(studentRuntime, /reading-submission-question-nav/);
