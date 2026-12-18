@@ -182,8 +182,24 @@ $('#point-form').addEventListener('submit',event=>{
  else{pins.push(pin);if(mode==='colour'&&active!=='eraser')marks[`point-${pin.id}`]=[active];if(mode==='organize')organization.push(pin.id);}
  $('#point-dialog').close();pendingPoint=null;renderPins();groups();renderOrganization();renderCalculator();save();
 });
+const pilot=document.createElement('button');
+pilot.type='button';
+pilot.id='pie-launch';
+pilot.hidden=true;
+pilot.textContent='▶  Edmund Sir 動態拆解 · Animated Analysis';
+$('.chart-toolbar').before(pilot);
+pilot.onclick=async()=>{
+ pilot.disabled=true;
+ try{
+  const {openLesson}=await import('./pie-five.mjs?v=1');
+  if(!pilot.hidden) openLesson(reconstructions['T1-022']);
+ }catch(error){console.error(error);notice('動畫暫時未能載入，請再試。');}
+ finally{pilot.disabled=false;}
+};
 function selectQuestion(id,updateHash=false){
  const question=catalog.find(item=>item.id===id)||catalog.find(item=>item.id==='T1-005');if(!question)return;
+ pilot.hidden=question.id!=='T1-022';
+ if(pilot.hidden) $('#pie-five')?.close();
  currentQuestion=question;key=question.id==='T1-005'?electricityKey:`edmund-chart-studio-task1-v1:${window.chartStudentId}:${question.id}`;loadState();
  $('#chart-selector').value=question.id;const index=catalog.indexOf(question);$('#chart-position').textContent=`${index+1} / ${catalog.length}`;
  $('#previous-chart').disabled=index===0;$('#next-chart').disabled=index===catalog.length-1;
