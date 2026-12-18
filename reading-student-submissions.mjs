@@ -1,6 +1,28 @@
 import { createReadingHorseBadge, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-2';
 import { applyReadingSubmissionTranslation, appendReadingGroupIntro, appendReadingPassage, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261205-feedback-header3';
 
+// Ordinary comments may also contain blank lines. Only split feedback explicitly
+// formatted as analysis, skill and practice, preserving the original mark offsets.
+export function readingFeedbackSections(row) {
+  if (row?.feedbackLayout !== 'skill-practice') return null;
+  const value = text(row.feedback);
+  const breaks = [...value.matchAll(/\r?\n(?:[ \t]*\r?\n)+/gu)];
+  if (breaks.length !== 2) return null;
+  const result = [];
+  let start = 0;
+  for (const boundary of [...breaks, null]) {
+    const end = boundary?.index ?? value.length;
+    const content = value.slice(start, end);
+    if (!content.trim()) return null;
+    const runs = (Array.isArray(row.feedbackRuns) ? row.feedbackRuns : [])
+      .filter(run => run.start < end && run.end > start)
+      .map(run => ({ ...run, start: Math.max(start, run.start) - start, end: Math.min(end, run.end) - start }));
+    result.push({ content, runs });
+    if (boundary) start = end + boundary[0].length;
+  }
+  return result;
+}
+
 export function buildReadingSubmissionQuestions(data, answers = {}, resultPayload = null) {
   const rawResults = resultPayload?.question_results || resultPayload?.questionResults || resultPayload?.results || resultPayload?.questions || [];
   const results = Array.isArray(rawResults) ? rawResults : Object.entries(rawResults || {}).map(([number, row]) => ({ question_number: number, ...(row || {}) }));
@@ -58,7 +80,7 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
 
   function updateProgress() {
     if (!activeSubmission || !progress || view?.hidden) return;
-    const cards = [...detail.querySelectorAll('.reading-submission-question-card')]; if (!cards.length) return;
+    const cards = [...detail.querySelectorAll('.reading-submission-question-card, .reading-submission-overall')]; if (!cards.length) return;
     const first = cards[0].getBoundingClientRect().top + scrollY; const last = cards.at(-1).getBoundingClientRect().bottom + scrollY - innerHeight * .55;
     const percent = Math.max(0, Math.min(100, Math.round(((scrollY + innerHeight * .35 - first) / Math.max(1, last - first)) * 100)));
     progressBar.value = percent; progressBar.textContent = `${percent}%`; progressLabel.textContent = `Feedback · 評語 ${percent}%`;
@@ -188,7 +210,22 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
   function teacherComment(row, label, pending) {
     const teacher = create('section', 'reading-submission-teacher-feedback');
     const paragraph = create('p');
-    renderReadingRichText(paragraph, text(row?.feedback) || pending, row?.feedback ? row.feedbackRuns : []);
+    const sections = readingFeedbackSections(row);
+    if (sections) {
+      paragraph.classList.add('reading-feedback-sections');
+      const names = ['analysis', 'skill', 'practice'];
+      const labels = ['答案分析', '閱讀技巧', '延伸練習與解答'];
+      sections.forEach(({ content, runs }, index) => {
+        const block = create('span', 'reading-feedback-' + names[index]);
+        block.setAttribute('role', 'group');
+        block.setAttribute('aria-label', labels[index]);
+        renderReadingRichText(block, content, runs);
+        if (index) paragraph.append(document.createTextNode('\n\n'));
+        paragraph.append(block);
+      });
+    } else {
+      renderReadingRichText(paragraph, text(row?.feedback) || pending, row?.feedback ? row.feedbackRuns : []);
+    }
     teacher.append(create('span', '', label), paragraph);
     if (!row?.feedback) teacher.classList.add('is-pending');
     return teacher;
@@ -204,7 +241,6 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
     const comment = submission.feedback?.overallComment;
     renderReadingRichText(overall.querySelector('p:last-child'), comment || '老師尚未發表整體評語。',
       comment ? submission.feedback.questionFeedback?.[0]?.overallRuns : []);
-    detail.append(overall);
     const feedbackRows = new Map((submission.feedback?.questionFeedback || []).map((item) => [text(item.key), item])); let previousGroup = '';
     (submission.questions || []).forEach((question, index) => {
       const sourceQuestion = questionSource(source, question.number); if (sourceQuestion?.group && sourceQuestion.group !== previousGroup) { appendReadingGroupIntro(detail, source, sourceQuestion); previousGroup = sourceQuestion.group; }
@@ -219,6 +255,7 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
       }
       if (feedbackRow.evidence) { const evidence = create('aside', 'reading-feedback-evidence'); evidence.append(create('strong', '', '文章證據')); evidence.append(create('blockquote', '', text(feedbackRow.evidence))); card.append(evidence); } detail.append(card);
     });
+    detail.append(overall);
     progress.hidden = false; progressBar.value = 0; progressLabel.textContent = 'Feedback · 評語 0%'; renderList(); requestAnimationFrame(updateProgress);
   }
 
