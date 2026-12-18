@@ -1,4 +1,4 @@
-import { models } from "./schedule-character-assets.mjs?v=20261217-native-motion1";
+import { models } from "./schedule-character-assets.mjs?v=20261218-friends360-1";
 
 export const characters = ["Eddy", "Noir", "Phoebe", "Celeste", "Elsie"];
 export const modes = {
@@ -41,6 +41,7 @@ export function choiceFor(slot, id) {
 
 export function assetFor(character, mode) {
   const { stance, label } = modes[mode];
+  if (stance === "Upright") return { character, mode, label, upright360: true };
   const model = models[character + "-" + stance];
   return { character, mode, label, camera: model.camera, bodyHash: model.body, url(part) {
     if (!model?.[part]) throw new Error("Missing fitted asset " + part);
@@ -49,6 +50,7 @@ export function assetFor(character, mode) {
 }
 
 const titles = {
+  Walk: "快樂漫步", Run: "輕快慢跑", DiscoStrut: "的士高舞步",
   HappyJump: "跳一下", ForehoofWave: "揮揮蹄", HappyDance: "開心跳舞", WateryEyes: "淚眼汪汪",
   CheekyTongue: "調皮吐舌", FroggyDance: "青蛙舞", VictoryCircles: "勝利轉圈", DiscoDance: "的士高舞",
   VictoryJump: "勝利跳躍", HypeCheer: "歡呼打氣", Groove: "跟著節拍", Sway: "輕輕搖擺",
