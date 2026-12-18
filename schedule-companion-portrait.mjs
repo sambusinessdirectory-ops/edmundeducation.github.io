@@ -3,9 +3,9 @@ import {
   Scene, SRGBColorSpace, Vector3, WebGLRenderer
 } from "./vendor/three/three.module.js";
 import { GLTFLoader } from "./vendor/three/loaders/GLTFLoader.js";
-import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261217-native-motion1";
+import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261218-friends360-1";
 
-import { bindOriginal } from "./schedule-companion-binding.mjs?v=20261217-native-motion1";
+import { bindOriginal } from "./schedule-companion-binding.mjs?v=20261218-friends360-1";
 
 const variants = "KHR_materials_variants";
 
@@ -141,6 +141,11 @@ const lift = { VictoryJump: .27, HypeCheer: .08, StarHop: .20, HeartEyes: .11, D
   HappyJump: .17, FroggyDance: .23, VictoryCircles: .20, DiscoStrutPart1: .07, DiscoStrutPart2: .07, ShuffleSpin: .08 };
 
 export async function mountPortrait(host, asset, student, signal, onFailure) {
+  if (asset.upright360) {
+    const { mountAdventure } = await import("./schedule-companion-upright.mjs?v=20261218-friends360-1");
+    if (!signal.aborted) await mountAdventure(host, asset, student, signal, onFailure, mountControls);
+    return;
+  }
   if (signal.aborted) return;
   let gltf, owned;
   const life = new AbortController();

@@ -1,5 +1,6 @@
 // Build from the isolated mansion directory. Only the small shell goes to Pages.
-import {build} from 'esbuild'
+import './tools/build-portrait.mjs'
+import {build,transform} from 'esbuild'
 import {createHash} from 'node:crypto'
 import {readFileSync as read,writeFileSync as write,copyFileSync as copy,mkdirSync,readdirSync} from 'node:fs'
 import assert from 'node:assert/strict'
@@ -8,7 +9,12 @@ const root='../../eddys-mansion'
 const sha=data=>createHash('sha256').update(data).digest('hex')
 const scene=JSON.parse(read('src/scene.json'))
 const packs=JSON.parse(read('allowlist.json'))
-const list={}
+const list={...JSON.parse(read('prior-web.json')),...JSON.parse(read('src/friends.json')).assets}
+for(const [key,len] of Object.entries(list)){
+ const b=read('public/web/'+key)
+ assert.equal(b.length,len)
+ assert.equal(sha(b),key.split('.')[0])
+}
 mkdirSync(root,{recursive:true})
 mkdirSync('public/web',{recursive:true})
 copy('_headers','public/_headers')
@@ -34,7 +40,11 @@ const js=await build({define:{REFERENCE_RENDER:'false',MANSION_MEDIA:JSON.string
 const code=js.outputFiles[0].contents
 const script=publish(code,'js')
 const sri='sha384-'+createHash('sha384').update(code).digest('base64')
+const css=Buffer.from((await transform(read('src/interface.css','utf8'),{loader:'css',minify:true,target:'safari15.4'})).code)
+const theme=publish(css,'css')
+const styleIntegrity='sha384-'+createHash('sha384').update(css).digest('base64')
 const html=read('src/shell.html','utf8')
+ .replace('<!--controls-->',()=>'<link rel="stylesheet" href="'+theme+'" crossorigin="anonymous" integrity="'+styleIntegrity+'">')
  .replaceAll('https://edmundeducation.com/eddys-mansion/grand-hall.webp',poster)
  .replaceAll('./grand-hall.webp',poster)
  .replace('./credits.txt',credits)

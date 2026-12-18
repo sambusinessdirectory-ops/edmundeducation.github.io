@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Eddy's Mansion · EdmundEducation</title>
+<title>Eddy's Mansion · Five Friends · EdmundEducation</title>
 <meta name="theme-color" content="#21160d">
-<meta name="description" content="Explore Eddy's Mansion in 3D. Walk through the Grand Hall, the library and eleven more spaces across two floors.">
+<meta name="description" content="Explore Eddy's Mansion with Eddy, Phoebe, Noir, Celeste and Elsie. Walk through the Grand Hall, the library and eleven more spaces across two floors.">
 <link rel="canonical" href="https://edmundeducation.com/eddys-mansion/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="preconnect" href="https://eddy-mansion-assets.edmundeducation.workers.dev" crossorigin>
@@ -39,9 +39,6 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 .overline{display:flex;align-items:center;gap:12px;font-size:10.5px;color:var(--gold);text-transform:uppercase;letter-spacing:.22em;font-weight:550}
 .overline::before{content:'';height:1px;width:32px;background:var(--gold)}
 h2{font-size:clamp(34px,3.55vw,65px);margin-top:10px;line-height:1.03}
-#count{font:15px Georgia,serif;font-variant-numeric:tabular-nums;margin-right:10px;display:flex;align-items:center;gap:9px}
-#count i{width:1px;background:#fffbdd82;height:15px;transform:rotate(25deg)}
-#count em{font-style:normal;opacity:.72}
 footer nav{padding-bottom:3px}
 #hints{position:fixed;pointer-events:none;bottom:clamp(23px,5.55vh,63px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;white-space:nowrap;background:#170f0a91;border:1px solid #fff1d438;border-radius:35px;height:46px;padding:0 20px;backdrop-filter:blur(12px);font-size:13px;transition:opacity .4s}
 #hints b{display:flex;gap:3px}kbd{font:500 11px/20px Arial;border-radius:4px;width:21px;text-align:center;border:1px solid #fff9e589;color:inherit}
@@ -162,30 +159,59 @@ h1>svg{width:31px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 </style>
+<!--controls-->
 </head>
 <body>
 <main id="tour" inert>
 <canvas id="world" tabindex="0" aria-label="3D walkthrough. WASD to move. Drag or use arrow keys to look. M opens the floor plan."></canvas>
 <div id="shade"></div>
 <header>
-<h1><a id="home" href="/" title="Back to EdmundEducation" aria-label="Back to EdmundEducation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a><svg viewBox="0 0 40 48" aria-hidden="true"><path d="M4 41V20a16 16 0 0 1 32 0v21M8 41V20a12 12 0 0 1 24 0v21M8 20h24m-12-12v33M8 20h24m-12 0-8-9m8 9 8-9M14 20v21m12-21v21M4 41h32M1 45h38"/></svg>Eddy's Mansion</h1>
-<nav>
-<button id="planBtn" aria-label="Floor plan" title="Floor plan (M)"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3ZM3 14h6m0-11v7m0 6v5m0-11h5m3 0h4m-6 5v6"/></svg><span>Floor plan</span></button>
-<button id="settings" title="Display and controls" aria-label="Display and controls"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg></button>
-<button id="full" aria-label="Toggle fullscreen" title="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+<a id="home" href="/" title="Back to EdmundEducation" aria-label="Back to EdmundEducation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
+<nav id="playbar" aria-label="Player controls">
+<button id="rotate" aria-label="Rotate character 360° (R)" title="Rotate character 360° (R)" aria-pressed="false">
+<svg viewBox="0 0 36 32" aria-hidden="true"><path d="M5 12C-4 23 12 29 27 23Q37 19 31 12" stroke-width="2.1"/><path d="m25 19 4 4-2 5" stroke-width="2.3"/><text x="18" y="16" fill="currentColor" text-anchor="middle" stroke="none" font-family="Arial,sans-serif" font-size="12" font-weight="bold">360°</text></svg></button>
+<button id="wardrobe" title="Wardrobe (C)" aria-label="Wardrobe" aria-expanded="false" aria-controls="closet"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M11 7a3 3 0 1 1 5 2.2c-1.7 1.3-2 1-2 3M14 12 3.7 19a1.9 1.9 0 0 0 1 3.6h18.6a1.9 1.9 0 0 0 1-3.6Z" stroke-width="2.1"/><path d="M14 12q-8-6-6 1-.6 4.5 6-.3 7 5 6 .3 1-7-6-1Z" fill="#d88057" stroke-width="1.4"/><circle cx="14" cy="12.5" r="1.8" fill="#ffcc62"/></svg><span>Wardrobe</span></button>
+<button id="actions" title="Actions (G)" aria-label="Actions" aria-expanded="false" aria-controls="closet"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M11.5 5Q13 14 21 15.5Q13 17 11.5 26Q10 17 2 15.5Q10 14 11.5 5Z" stroke-width="1.65" fill="#f7b642"/><path d="M21 2v8m-4-4h8m-2 13v5m-2.5-2.5h5" stroke-width="1.95"/></svg><span>Actions</span></button>
+<button id="characters" title="Switch character (X)" aria-controls="roster" aria-expanded="false" aria-label="Switch character"><span class="medal"><img alt="" draggable="false"></span><b id="current-name">Eddy</b><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-width="2.5"/></svg></button>
 </nav>
 </header>
+<section id="roster" hidden aria-labelledby="cast-title">
+<div class="cast-head"><h2 id="cast-title">Characters</h2><button id="cast-close" title="Close (Esc)" aria-label="Close characters"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+<div id="friends"></div>
+</section>
+<div id="switch-error" role="alert" hidden></div>
 <footer>
+<nav id="places" aria-label="Room navigation"><button id="prev" aria-label="Previous room" title="Previous room"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg></button>
 <div id="caption" aria-live="polite"><div class="overline" id="level">Ground floor</div><h2 id="name">Grand Hall</h2></div>
-<nav><div id="count"><span id="idx">01</span><i></i><em>13</em></div>
-<button id="prev" aria-label="Previous room" title="Previous room"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg></button>
-<button id="next" aria-label="Next room" title="Next room"><svg viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></svg></button></nav>
-</footer>
-<div id="hints"><b><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></b>Move<span></span><svg viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="6.5"/><path d="M12 6v4"/></svg>Drag to look</div>
-<div id="touchHint">Use the joystick to walk · Drag to look</div>
+<span id="idx" hidden></span><button id="next" aria-label="Next room" title="Next room"><svg viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></svg></button></nav>
+<nav id="utilities" aria-label="View and sound"><button id="mode" aria-label="First person (V)" title="First person (V)"><svg viewBox="0 0 24 24"><path d="M2 12Q6 5 12 5t10 7q-4 7-10 7T2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span>First person</span></button><button id="planBtn" aria-label="Floor plan" title="Floor plan (M)"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3ZM3 14h6m0-11v7m0 6v5m0-11h5m3 0h4m-6 5v6"/></svg><span>Floor plan</span></button><button id="sound" title="Mute footsteps" aria-label="Mute footsteps" aria-pressed="false">
+<svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z" fill="currentColor"/><g class="volume"><path d="M15.8 8.8a5 5 0 0 1 0 6.4M18.7 6a9 9 0 0 1 0 12"/></g><path class="silent" d="m16 9 6 6m0-6-6 6"/></svg></button><button id="settings" title="Display and controls" aria-label="Display and controls"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg></button><button id="full" aria-label="Toggle fullscreen" title="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m6 0h5v-5"/></svg></button></nav></footer>
+<div id="hints" aria-hidden="true"><b><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></b>Move<span></span><kbd class="wide">Shift</kbd>Run<span></span><em>Drag to orbit</em><i>Drag to look</i></div>
+<button id="sprint" aria-pressed="false" title="Toggle running">Run</button><div id="stick"><i></i></div>
+<aside id="closet" aria-labelledby="drawerTitle" hidden>
+ <div class="drawerHead">
+  <h2 id="drawerTitle">Wardrobe</h2>
+  <button id="spinBack" title="Face the camera" aria-label="Face the camera"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.6"/><path d="M4 8V5h4m8 0h4v3m0 8v3h-4m-8 0H4v-3"/></svg></button>
+  <button id="drawerClose" title="Close (Esc)" aria-label="Close panel"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+ </div>
+ <div class="drawerScroll">
+ <section id="gearPane">
+  <div class="subline"><span id="wearCount"></span><button id="removeClothes">Clear outfit</button></div>
+  <label class="stancePicker"><span>Idle pose</span><select id="resting" aria-label="Idle pose"></select></label>
+  <div id="wardrobeList"></div>
+ </section>
+ <section id="actPane" hidden>
+  <div class="subline"><span>Move to interrupt</span><button id="cancelAction">Stop action</button></div>
+  <div id="gestureList"></div>
+ </section>
+ </div>
+ <div class="drawerFoot"><span>Drag to look around</span><button id="done">Done</button></div>
+</aside>
+<div id="nowPlaying" hidden><span id="nowName"></span><button id="stopAction" title="Stop action" aria-label="Stop action"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/></svg></button></div>
+<div id="feedback" role="status" aria-live="polite"></div>
+<div id="touchHint">Joystick to walk · Drag to look</div>
 <div id="stream" hidden role="status">Preparing nearby rooms</div>
 <div id="opening" hidden role="status">Opening the room…</div>
-<div id="stick"><i></i></div>
 <div id="veil"></div>
 <dialog id="plan" aria-label="Floor plan and close-ups">
 <button class="close" id="close" aria-label="Close floor plan"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -193,7 +219,7 @@ h1>svg{width:31px}
 <div id="tabs"><button>Ground floor</button><button>Upper floor</button><button>Close-ups</button></div>
 <section id="details" aria-label="Detail views" hidden></section>
 <div id="sheet"><svg id="drawing" viewBox="-24.7 -18.5 45.6 30.2" aria-label="Room locations"></svg><div id="rooms"></div></div>
-<div id="help">Select a room to visit. Move with WASD, hold Shift to walk faster, and drag or use the arrow keys to look around. Press H to hide or restore the controls. Press M for this plan.</div>
+<div id="help">Select a room to visit. X opens Characters. Keys 1 to 5 switch friends. U toggles footsteps. Move with WASD, hold Shift to run and drag to look around. Scroll to zoom. Press R for a 360° turn. C opens the wardrobe and G opens actions. V switches between Eddy and first person. Press H to hide or restore the controls. Press M for this plan.</div>
 </dialog>
 <dialog id="options" aria-labelledby="preferencesTitle">
 <button class="close" id="closeSettings" aria-label="Close display settings"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -204,8 +230,10 @@ h1>svg{width:31px}
 <button data-mode="balanced">Balanced<small>For mobile</small></button>
 <button data-mode="light">Light<small>Fewer pixels</small></button>
 </div>
-<h4>Exploring the house</h4>
-<p class="keys">Move with WASD. Hold Shift to walk faster. Drag or use the arrow keys to look around.</p>
+<h4>Exploring with friends</h4>
+<p>Choose a portrait to switch characters. Each friend keeps their own wardrobe. The speaker button toggles quiet footsteps.</p>
+<p class="keys">Use X or 1–5 to switch, C for Wardrobe, G for Actions, R to turn, V for first person and U for sound.</p>
+<p class="keys">Move with WASD. Hold Shift to run. Drag or use the arrow keys to look around.</p>
 <p class="keys">Press M for the floor plan, H to hide or restore the controls and F for full screen.</p>
 <p class="touch">Use the joystick to move and drag anywhere else to look around. Tap the floor plan to jump to a room.</p>
 <p>Use the arrows beside the room name to tour both floors. Open Close-ups on the floor plan to see the finer details.</p>
@@ -216,7 +244,7 @@ h1>svg{width:31px}
 <a class="leave" href="/">← &nbsp; EdmundEducation</a>
 <div class="welcome">
 <div class="crest" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M5 42V22a19 19 0 1 1 38 0v20M10 42V22a14 14 0 0 1 28 0v20M10 22h28M24 8v34M16 22v20m16-20v20M14 12l10 10 10-10M4 42h40M1 46h46"/></svg></div>
-<h3>Eddy's Mansion</h3>
+<h3>Eddy's Mansion</h3><p class="edition">Five Friends</p>
 <div id="meter" role="progressbar" aria-label="Loading the mansion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="bar"></div></div>
 <div id="progress"><span id="status" role="status">Opening the house</span><span id="percent">0%</span></div>
 <section id="notice" role="alert" hidden><p id="reason"></p><a id="retry" href="">Try again</a><a href="/">Back to home</a></section>

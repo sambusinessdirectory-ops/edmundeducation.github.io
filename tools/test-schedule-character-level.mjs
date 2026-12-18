@@ -10,7 +10,7 @@ const styles = await readFile(new URL("../schedule-character-level.css", import.
 
 const renderer = await readFile(new URL("../schedule-companion-portrait.mjs", import.meta.url), "utf8");
 for (const [source, moduleName] of [[script, "portrait"], [script, "wardrobe"], [renderer, "wardrobe"]]) {
-  assert.ok(source.includes("schedule-companion-" + moduleName + ".mjs?v=20261217-native-motion1"), "Load the touch-compatible portrait modules");
+  assert.ok(source.includes("schedule-companion-" + moduleName + ".mjs?v=20261218-friends360-1"), "Load the touch-compatible portrait modules");
 }
 
 assert.match(html, /data-character-level hidden/, "Character panel must be hidden before authentication");
@@ -147,6 +147,20 @@ const approved = JSON.parse(await readFile(new URL("../workers/schedule-system/c
 for (const name of profile.characters) for (const mode of Object.keys(profile.modes)) {
   const asset = profile.assetFor(name, mode);
   assert.equal(asset.poster, undefined);
+  if (mode === "adventure") {
+    assert.equal(asset.upright360, true);
+    assert.equal(asset.url, undefined);
+    const manifest = JSON.parse(await readFile(new URL("../workers/eddy-mansion-assets/src/friends.json", import.meta.url)));
+    const entry = manifest.cast[name];
+    const module = await readFile(new URL("../schedule-companion-upright.mjs", import.meta.url),"utf8");
+    for (const pack of [entry.model, entry.outfit]) {
+      assert.match(pack.sha, /^[a-f0-9]{64}$/);
+      assert.ok(manifest.assets[pack.file] > 0);
+      assert.ok(module.includes(pack.file));
+      assert.notEqual(pack.sha, approved[name + "-Upright"].sha256);
+    }
+    continue;
+  }
   const original = approved[name + "-" + profile.modes[mode].stance];
   assert.ok(asset.url("body").endsWith("/" + original.sha256 + ".glb"));
   assert.deepEqual(asset.camera, original.camera);

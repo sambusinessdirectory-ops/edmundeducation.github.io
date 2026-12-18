@@ -1,3 +1,4 @@
+import {registerMat} from './footing.js'
 import {garden} from './conservatory.js'
 import {bar} from './bar.js'
 import {lounge} from './lounge.js'
@@ -18,7 +19,7 @@ const walnut='6a412a1',oak='8651311',dark='36221c1',ebony='261a171',wood='543323
 
 const V=T.Vector3,M=T.Matrix4, v=new V(), n=new V(), m=new M(), nm=new T.Matrix3(),quat=new T.Quaternion(),up=new V(0,1,0)
 const geo={box:new T.BoxGeometry(),face:new T.PlaneGeometry(),ball:new T.SphereGeometry(1,10,7),post:new T.CylinderGeometry(1,1,1,10),rod:new T.CylinderGeometry(1,1,1,6)}
-const scene=new T.Scene(),floorMeshes=[],batches=[]
+export const scene=new T.Scene(),floorMeshes=[],batches=[]
 let transform=new M(),zone,buf,tex
 const screen=new T.Vector2()
 const target=new T.WebGLRenderTarget(512,384,{generateMipmaps:true,minFilter:T.LinearMipMapLinearFilter})
@@ -114,7 +115,11 @@ function emit(shape,x,y,z,w,h,d,k,q){
   if(buf.k.length>175000)flush()
 }
 function box(x,y,z,w,h,d,k,angle=0){emit(geo.box,x,y,z,w,h,d,k,angle?quat.setFromAxisAngle(up,angle):null)}
-function face(x,y,z,w,h,k,flat=false){emit(geo.face,x,y,z,w,h,1,k,flat?quat.setFromAxisAngle(v.set(1,0,0),-PI/2):null)}
+function face(x,y,z,w,h,k,flat=false){
+ if(flat && [14,26,27,28].includes(+k.slice(6))){
+  registerMat(point(x,y,z),point(x+w/2,y,z),point(x,y,z+h/2),zone.id)
+ }
+ emit(geo.face,x,y,z,w,h,1,k,flat?quat.setFromAxisAngle(v.set(1,0,0),-PI/2):null)}
 function ball(x,y,z,w,h,d,k){emit(geo.ball,x,y,z,w,h,d,k)}
 function cyl(x,y,z,r,h,k,t=1,segments=16){
   const key=segments+'-'+t

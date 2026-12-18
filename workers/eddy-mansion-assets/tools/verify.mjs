@@ -7,7 +7,7 @@ for(const [hash,bytes] of Object.entries(JSON.parse(read('allowlist.json'))))fil
 const jobs=files.flatMap(([file,bytes])=>['','/r2'].map(path=>({url:base+path+'/'+file,hash:file.split('/')[1].split('.')[0],bytes,path})))
 const report=[]
 const get=async(url,method='GET')=>fetch(url,{method,headers:{origin:'https://edmundeducation.com'},signal:AbortSignal.timeout(65000)})
-await Promise.all(Array.from({length:5},async()=>{
+await Promise.all(Array.from({length:4},async()=>{
  while(jobs.length){
   const {url,hash,bytes,path}=jobs.shift()
   const start=Date.now()
@@ -15,6 +15,8 @@ await Promise.all(Array.from({length:5},async()=>{
   assert.equal(res.status,200,url+' '+res.status)
   assert.equal(res.headers.get('access-control-allow-origin'),'*')
   assert.match(res.headers.get('cache-control'),/immutable/)
+  if(url.endsWith('.css'))assert.match(res.headers.get('content-type'),/text\/css/)
+  if(url.endsWith('.png'))assert.match(res.headers.get('content-type'),/image\/png/)
   if(url.endsWith('.js'))assert.match(res.headers.get('content-type'),/javascript/)
   assert.equal(res.headers.get('x-mansion-source'),path?'r2':null)
   const data=Buffer.from(await res.arrayBuffer())

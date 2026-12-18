@@ -1,3 +1,10 @@
+import {controls} from './collection.js'
+import {loadFamily,entry,geometryProbe} from './engine.js'
+import {family} from './vault.js'
+import {buildCharacter} from './character.js'
+import {characterMenu} from './chooser.js'
+import {footsteps} from './sound.js'
+import {scene} from './model.js'
 import {views,closeups} from './views.js'
 import * as T from 'three'
 import {H,mid,areas,doors,places,areaAt,travel} from './plan.js'
@@ -7,7 +14,37 @@ const el=id=>document.getElementById(id),canvas=el('world'),plan=el('plan')
 const pad=i=>String(i+1).padStart(2,'0')
 const pose={x:0,y:0,z:0,yaw:0,pitch:0}
 let current=-1,marker='',dirty=true,keys=new Set(),drag=null,joy=[0,0],moving=false
-let renderer,camera
+let renderer,camera,game,drawer,chooser
+const audio=footsteps(el('sound'))
+const view=el('mode'),run=el('sprint')
+function switchView(play){
+  if(!game)return
+  if(!play&&drawer?.open)drawer.panel('')
+  game.active=play
+  camera.clearViewOffset()
+  view.title=(play?'First person':'Play as '+game.profile.name)+' (V)'
+  view.setAttribute('aria-label',view.title)
+  view.querySelector('span').textContent=play?'First person':'Play as '+game.profile.name
+  view.setAttribute('aria-pressed',String(play))
+  document.body.classList.toggle('tour',!play)
+  if(play){pose.pitch=.09;game.reset(pose)}
+  else{pose.pitch=0;camera.fov=64+Math.max(0,1.6-camera.aspect)*17;camera.updateProjectionMatrix()}
+  resize();dirty=true
+}
+function rotate(){
+ if(!game||plan.open)return
+ if(!game.active)switchView(true)
+ release();hint()
+ game.turn(!game.turning)
+}
+const spinButton=el('rotate')
+spinButton.onclick=rotate
+view.onclick=()=>switchView(!game.active)
+run.onclick=()=>run.setAttribute('aria-pressed',String(run.getAttribute('aria-pressed')!=='true'))
+canvas.addEventListener('wheel',e=>{
+ if(!game?.active||plan.open||e.ctrlKey)return
+ e.preventDefault();game.zoom(e.deltaY*(e.deltaMode?14:1))
+},{passive:false})
 import {houseSteps,roomsInView,links} from './model.js'
 import {bindBake} from './atlas.js'
 import {baked} from './resources.js'
@@ -52,7 +89,10 @@ function prepare(ids){
  const need=new Set()
  for(const key of ids)if(!warmed.has(key)&&bindBake(key))need.add(key)
  if(need.size){
-  captureInteriors(renderer,need)
+  const player=scene.getObjectByName('Family')
+  const visible=player?.visible
+  if(player)player.visible=false
+  try{captureInteriors(renderer,need)}finally{if(player)player.visible=visible}
   for(const key of need)warmed.add(key)
   dirty=true
  }
@@ -87,6 +127,8 @@ async function init(){
  steerCamera()
  const first=around(group(areaAt(pose)))
  for(const id of roomsInView(camera,pose))first.add(id)
+ // Start only the chosen body in parallel with the high priority rooms.
+ const lead=buildCharacter(family,entry()).then(value=>({value}),error=>({error}))
  pipeline=loadScene([...first],p=>{progress=p;loadStatus()})
  performance.mark('mansion-start')
  await pipeline.ready
@@ -96,6 +138,8 @@ async function init(){
   mark('Preparing the rooms',.12+step*.034)
   await pause()
  }
+ // Probe positions and indices before compact GPU uploads release attributes.
+ const cast=geometryProbe(scene)
  performance.mark('mansion-geometry')
  mark('Lighting the rooms',.57)
  await pipeline.waitFor(first)
@@ -110,6 +154,31 @@ async function init(){
   if(i%2===0)await frame()
  }
  if(failed)return
+ mark('Welcoming '+entry(),.98)
+ const arriving=await lead
+ if(arriving.error)throw Error('Could not load the character. Please check your connection and try again.',{cause:arriving.error})
+ game=await loadFamily(family,scene,audio,cast,arriving.value)
+ const {icons,cast:friends}=family
+  drawer=controls(game,{icons,enter(){
+    chooser?.hide()
+    if(plan.open)plan.close()
+    release()
+    if(!game.active)switchView(true)
+    document.body.classList.remove('quiet')
+    hint()
+  }})
+  chooser=characterMenu(game,friends,()=>{
+    if(drawer.open)drawer.panel('')
+    if(!game.active)switchView(true)
+    document.body.classList.remove('quiet')
+    release();hint()
+  },()=>{
+    drawer.sync();dirty=true
+    spinButton.title=game.turning?'Stop rotation (R)':'Rotate '+game.profile.name+' 360° (R)'
+    spinButton.setAttribute('aria-label',spinButton.title)
+  })
+
+ switchView(true)
  initDetails(thumbs)
  window.addEventListener('hashchange',visitHash)
  visitHash()
@@ -153,6 +222,8 @@ async function finishView(ids){
  }
 }
 function settings(){
+ chooser?.hide()
+ if(drawer?.open)drawer.panel('')
  release()
  if(options.open)options.close()
  else options.showModal()
@@ -178,6 +249,8 @@ function loadPreviews(){
 }
 
 function visitHash(){
+ chooser?.hide()
+ if(drawer?.open)drawer.panel('')
  precise=true
  clearTimeout(change)
  if(plan.open)plan.close()
@@ -185,6 +258,7 @@ function visitHash(){
  el('veil').style.opacity='0'
  const id=location.hash.slice(1)
  if(Object.hasOwn(views,id)){
+   if(game)switchView(false)
    const [x,y,z,yaw,pitch]=views[id]
    Object.assign(pose,{x,y,z,yaw,pitch})
    dirty=true;identify()
@@ -223,6 +297,7 @@ function go(i,fade=true){
     precise=true
     const [id,title,l,x,z,yaw,pitch]=places[(i+places.length)%places.length]
     Object.assign(pose,{x,z,y:l*H,yaw,pitch})
+    if(game?.active)game.arrive(pose,id)
     if(fade)history.replaceState(null,'','#'+id)
     dirty=true;identify()
     el('veil').style.opacity='0'
@@ -233,6 +308,7 @@ function go(i,fade=true){
 }
 function hint(){hold=performance.now();if(!moving){el('touchHint').hidden=true;moving=true;el('hints').style.opacity='0'}}
 function look(dx,dy){
+  if(game?.turning)game.turn(false)
   pose.yaw+=dx;pose.pitch=T.MathUtils.clamp(pose.pitch+dy,-1.38,1.38)
   dirty=true
 }
@@ -245,21 +321,39 @@ function update(t){
   if(document.hidden){previous=t;requestAnimationFrame(tick);return}
   warmLater()
   const dt=Math.min(.16,(t-previous)*.001);previous=t
+  const play=game.active, beforeX=pose.x,beforeZ=pose.z
+  const running=keys.has('ShiftLeft')||keys.has('ShiftRight')||run.getAttribute('aria-pressed')==='true'
   if(!plan.open&&!options.open&&!pending){
     let forward=keys.has('KeyW')-keys.has('KeyS')-joy[1],right=keys.has('KeyD')-keys.has('KeyA')+joy[0]
     const pan=keys.has('ArrowLeft')-keys.has('ArrowRight'),tilt=keys.has('ArrowUp')-keys.has('ArrowDown')
     if(pan||tilt){look(pan*dt*1.7,tilt*dt*1.36);hint()}
     if(forward||right){
-      const speed=dt*(keys.has('ShiftLeft')||keys.has('ShiftRight')?4.28:2.32)/Math.max(1,Math.hypot(forward,right))
+      if(play)game.gestures.stop()
+      const speed=dt*(play?(running?2.06:.94):(running?4.28:2.32))/Math.max(1,Math.hypot(forward,right))
       const c=Math.cos(pose.yaw),s=Math.sin(pose.yaw)
       travel(pose,(right*c-s*forward)*speed,(-forward*c-right*s)*speed)
       dirty=true;hint()
     }
   }
-  if(dirty){
-    steerCamera()
+  if(dirty||pending||(play&&!plan.open&&!options.open)){
+    let at=pose
+    if(play){
+      game.sizes=drawer.sizes
+      at=game.update(dt,pose,camera,pose.x-beforeX,pose.z-beforeZ,running)
+    }
+    else{
+      audio.firstPerson(pose,Math.hypot(pose.x-beforeX,pose.z-beforeZ),running)
+      camera.position.set(pose.x,pose.y+1.63,pose.z)
+      camera.rotation.set(pose.pitch,pose.yaw,0,'YXZ')
+    }
+    if(spinButton.getAttribute('aria-pressed')!==String(game.turning)){
+      spinButton.setAttribute('aria-pressed',String(game.turning))
+      const title=game.turning?'Stop rotation (R)':'Rotate '+game.profile.name+' 360° (R)'
+      spinButton.title=title;spinButton.setAttribute('aria-label',title)
+    }
+    drawer.update()
     if(!streamed){
-      const ids=roomsInView(camera,pose)
+      const ids=roomsInView(camera,at)
       if(!pending){
        const unlit=missing(ids)
        if(unlit.length){
@@ -276,7 +370,7 @@ function update(t){
       if(pending){requestAnimationFrame(tick);return}
     }
     precise=false
-    render(renderer,camera,pose)
+    render(renderer,camera,at)
     identify()
     dirty=false
     if(!canvas.dataset.ready){
@@ -288,6 +382,7 @@ function update(t){
       window.dismissIntro=setTimeout(()=>{el('loading').hidden=true},450)
       setTimeout(()=>el('touchHint').hidden=true,6900)
       canvas.focus({preventScroll:true})
+      setTimeout(hint,10500)
     }
   }
   requestAnimationFrame(tick)
@@ -356,9 +451,11 @@ function drawMap(f){
 }
 function goUpperStair(){
   precise=true;release()
-  plan.close();Object.assign(pose,{x:-18.35,y:H,z:6.5,yaw:1.57,pitch:-.21});identify();dirty=true
+  plan.close();Object.assign(pose,{x:-18.35,y:H,z:6.5,yaw:1.57,pitch:-.08});if(game.active)game.reset(pose);identify();dirty=true
 }
 function toggleMap(){
+  chooser?.hide()
+  if(drawer?.open)drawer.panel('')
   release()
   if(plan.open)plan.close()
   else{drawMap(+(pose.y>mid));plan.showModal()}
@@ -383,9 +480,27 @@ plan.addEventListener('click',e=>{
 })
 window.addEventListener('keydown',e=>{
   if(!available||options.open||e.metaKey||e.ctrlKey||e.altKey)return
+  if(e.target?.tagName==='SELECT' && !['Escape','KeyC','KeyG','KeyR','KeyH'].includes(e.code))return
+  if(!game)return
+  if(!plan.open&&chooser?.key(e)){e.preventDefault();return}
+  if(e.code==='KeyU'&&!e.repeat&&!plan.open){el('sound').click();return}
   if(e.code==='KeyM'&&!e.repeat)toggleMap()
   else if(!plan.open){
-    if(e.code==='KeyH'&&!e.repeat)document.body.classList.toggle('quiet')
+    if(e.code==='KeyH'&&!e.repeat){
+      if(drawer?.open)drawer.panel('')
+      document.body.classList.toggle('quiet')
+    }
+    if(drawer&&!e.repeat){
+      if(e.code==='KeyR')rotate()
+      if(e.code==='KeyC')drawer.panel('wardrobe')
+      if(e.code==='KeyG')drawer.panel('actions')
+      if(e.code==='Escape'){
+        if(drawer.open)drawer.panel('')
+        else if(game.turning)game.turn(false)
+        else game.gestures.stop()
+      }
+    }
+    if(e.code==='KeyV'&&!e.repeat&&game)switchView(!game.active)
     if(e.code==='KeyF'&&!e.repeat)fullscreen()
     if(e.code.startsWith('Arrow'))e.preventDefault()
     keys.add(e.code)
