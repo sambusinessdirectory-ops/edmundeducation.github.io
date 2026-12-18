@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { buildReadingSubmissionQuestions, readingQuestionGrade } from '../reading-student-submissions.mjs';
+import { buildReadingSubmissionQuestions, readingQuestionGrade, readingFeedbackSections } from '../reading-student-submissions.mjs';
 import { normalizeReadingRuns } from '../reading-submission-rich-text.mjs';
 
 const [html, runtime, studentRuntime, sourceRuntime, css, richRuntime, adminHtml, adminCss, adminRuntime, sql, tick, cross] = await Promise.all([
@@ -59,6 +59,16 @@ assert.match(studentRuntime, /reading-feedback-icons\/cross\.webp/);
 assert.match(studentRuntime, /reading-submission-question-nav/);
 assert.match(studentRuntime, /reading-question-bookmark/);
 assert.match(studentRuntime, /partFeedback/);
+const segmented = {feedbackLayout: 'skill-practice', feedback: '解釋。\n再讀。\n\n技巧。\n\n練習。', feedbackRuns: [
+  {start: 0, end: 2, highlight: 'red'}, { start: 9, end: 11, highlight: 'orange' },
+  {start: 14, end: 16, highlight: 'green'}
+]};
+const sections = readingFeedbackSections(segmented);
+assert.deepEqual(sections.map(item => item.content), ['解釋。\n再讀。', '技巧。', '練習。']);
+assert.deepEqual(sections.map(({ content, runs }) => content.slice(runs[0].start, runs[0].end)), ['解釋', '技巧', '練習']);
+assert.equal(readingFeedbackSections({feedback: segmented.feedback}), null);
+assert.equal(readingFeedbackSections({...segmented, feedback:'One\n\nTwo'}), null);
+assert.match(adminRuntime, /result\.feedbackLayout/);
 assert.match(adminRuntime, /data\.questionEvidence|questionEvidence/);
 assert.match(adminRuntime, /partFeedback/);
 assert.match(adminRuntime, /data-question-correctness/);

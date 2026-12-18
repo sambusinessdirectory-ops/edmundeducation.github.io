@@ -124,6 +124,9 @@ assert.ok(readingVersion, "Version the reading portal entry point");
 assert.ok(readingEntry.includes(`reading-student-submissions.mjs?v=${readingVersion}`),
   "Update the reading submission view cache key with the entry point");
 assert.match(readingView, /partFeedback/);
+assert.ok(readingView.includes('detail.append(overall)') &&
+  readingView.indexOf('detail.append(overall)') > readingView.indexOf('detail.append(card)'),
+  "The overall feedback panel must follow the question cards");
 assert.doesNotMatch(readingView, /button\.querySelector\(['"]b['"]\)\.textContent/,
   "Do not overwrite the submission mascot number with the feedback status");
 const readingPortalCss = await read("reading-comprehension.css");
