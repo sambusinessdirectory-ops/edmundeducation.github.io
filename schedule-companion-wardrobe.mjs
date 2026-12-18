@@ -1,4 +1,4 @@
-import { models } from "./schedule-character-assets.mjs?v=20261218-friends360-1";
+import { models } from "./schedule-character-assets.mjs?v=20261218-elsie360-2";
 
 export const characters = ["Eddy", "Noir", "Phoebe", "Celeste", "Elsie"];
 export const modes = {
