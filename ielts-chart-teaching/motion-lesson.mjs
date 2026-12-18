@@ -1,0 +1,210 @@
+import {chapters,steps,scenes,startOf} from './motion-story.mjs?v=2';
+import {analysis} from './pie-five-text.mjs?v=2';
+import {compose} from './motion-art.mjs?v=2';
+
+const icons={
+ left:'M14 5l-7 7 7 7',right:'M10 5l7 7-7 7',close:'M6 6l12 12M6 18L18 6',
+ replay:'M4 4v6h6M4 10a8 8 0 1 1 2 8',full:'M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5',
+ play:'M7 4l12 8-12 8Z',pause:'M8 5v14M16 5v14',
+ book:'M12 6C8 3 5 4 2 5v14c3-1 6-2 10 1 4-3 7-2 10-1V5c-3-1-6-2-10 1v14',
+ layers:'M2 8l10-5 10 5-10 5ZM3 12l9 5 9-5M3 16l9 5 9-5'
+};
+const icon=name=>`<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[name]}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>`;
+const pad=n=>String(n).padStart(2,'0');
+const markup=`
+ <header><div class="ml-brand"><i></i><div>PIE CHART 05 <span>／ 動態導學</span></div></div>
+ <button data-do="analysis" aria-label="查看 Edmund Sir 完整分析">${icon('book')}<span>完整分析</span></button>
+ <button data-do="classic" aria-label="切換到版本一">${icon('layers')}<span>版本一</span></button>
+ <button data-do="expand" aria-pressed="false" aria-label="全螢幕">${icon('full')}</button>
+ <button data-do="close" aria-label="關閉">${icon('close')}</button></header>
+ <nav aria-label="選擇章節">${chapters.map(([step,name,zh],i)=>`<button data-step="${step}" aria-label="${name} · ${zh}"><small>${pad(i+1)}</small>${name}</button>`).join('')}</nav>
+ <div class="ml-scroll">
+  <div class="ml-topic">
+   <label><select aria-label="選擇教學步驟">${steps.map(([name],i)=>`<option value="${i}">${pad(i+1)} / 16　${name}</option>`).join('')}</select></label>
+   <h2 aria-live="polite"></h2>
+   <button data-do="return" hidden>↩ 返回原句</button>
+  </div>
+  <div class="ml-stage"></div>
+  <p class="ml-note"></p>
+ </div>
+ <footer>
+  <div class="ml-progress"><i></i></div>
+  <div class="ml-transport">
+   <button data-do="auto" aria-pressed="false" title="自動播放">連播</button>
+   <button data-do="play"></button>
+   <button data-do="replay" aria-label="重播動畫" title="重播動畫">${icon('replay')}</button>
+   <select class="ml-speed" aria-label="動畫速度">${[.5,.75,1,1.25,1.5,2].map(n=>`<option value="${n}" ${n===1?'selected':''}>${n}×</option>`).join('')}</select>
+  </div>
+  <div class="ml-index"><div></div><span></span></div>
+  <div class="ml-move"><button data-do="prev">${icon('left')}上一步</button><button data-do="next"></button></div>
+ </footer>
+ <dialog class="ml-notes" aria-label="Edmund Sir 完整分析">
+  <header><strong>Edmund Sir　完整分析</strong><button data-do="dismiss" aria-label="關閉完整分析">${icon('close')}</button></header>
+  <div></div>
+ </dialog>`;
+
+export function openMotion(panels,onClassic){
+ const dialog=document.createElement('dialog');
+ dialog.id='motion-five';
+ dialog.setAttribute('aria-label','Edmund Sir 動態導學 · Pie Chart 05');
+ dialog.innerHTML=markup;
+ document.body.append(dialog);
+ const $=selector=>dialog.querySelector(selector);
+ const button=action=>$('[data-do="'+action+'"]');
+ const select=$('.ml-topic select'),stage=$('.ml-stage'),notes=$('.ml-notes');
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ const speed=$('.ml-speed'), play=button('play'),auto=button('auto');
+ const end=scenes.length-1;
+ let resumeAfterNotes=false;
+ let position=0,origin=null,timeline,frame,elapsed=0,last=0,hold=0,playing=false,continuous=false;
+ const cleanup=new AbortController();
+ const listen=(el,type,fn)=>el.addEventListener(type,fn,{signal:cleanup.signal});
+ function controls(){
+  const state=playing?'暫停':elapsed<timeline.duration?'繼續播放':continuous?'繼續連播':'播放動畫';
+  play.setAttribute('aria-label',state);
+  play.title=state;
+  play.innerHTML=icon(playing?'pause':'play');
+  play.disabled=reduce.matches&&!continuous;
+  auto.setAttribute('aria-pressed',continuous);
+ }
+ function pause(){
+  cancelAnimationFrame(frame);
+  playing=false;
+  controls();
+ }
+ function tick(now){
+  if(!playing)return;
+  const moving=elapsed<timeline.duration;
+  elapsed+=Math.max(0,now-last)*Number(speed.value);
+  last=now;
+  if(moving)timeline.seek(Math.min(elapsed,timeline.duration));
+  if(elapsed>=timeline.duration){
+   if(!continuous||position===end){
+    if(position===end)continuous=false;
+    pause();return;
+   }
+   if(elapsed>=timeline.duration+hold){show(position+1);return;}
+  }
+  frame=requestAnimationFrame(tick);
+ }
+ function run(){
+  cancelAnimationFrame(frame);
+  playing=true;
+  last=performance.now();
+  controls();
+  frame=requestAnimationFrame(tick);
+ }
+ function show(next,replay=false){
+  if(next<0||next>end)return;
+  const backwards=next<position;
+  position=next;
+  cancelAnimationFrame(frame);
+  timeline?.stop();
+  const scene=scenes[next];
+  elapsed=0;
+  $('.ml-scroll').scrollTop=0;
+  select.value=scene.step;
+  for(const b of dialog.querySelectorAll('nav button')){
+   b.setAttribute('aria-current',Number(b.dataset.step)===chapters[scene.chapter][0]?'step':'false');
+  }
+  $('h2').textContent=scene.title;
+  $('.ml-note').textContent=scene.note;
+  button('return').hidden=origin===null;
+  button('prev').disabled=next===0;
+  button('next').innerHTML=next===end?'完成 ✓':'下一步 '+icon('right');
+  $('.ml-index div').innerHTML=Array.from({length:scene.count},(_,i)=>
+    `<button data-scene="${startOf(scene.step)+i}" aria-current="${i===scene.part}" aria-label="第 ${i+1} 幕"></button>`).join('');
+  $('.ml-index span').textContent=`${scene.part+1} / ${scene.count}　·　${pad(position+1)} / ${scenes.length}`;
+  $('.ml-progress i').style.width=(100*(next+1)/scenes.length)+'%';
+  timeline=compose(stage,scene,panels,reduce.matches,replay,backwards);
+  hold=Math.max(4000,scene.note.length*135+stage.innerText.split(/\s+/).length*310);
+  if(!reduce.matches){
+   const hint=$('.ml-note').animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],
+     {duration:480,delay:Math.max(0,timeline.duration-450),fill:'both'});
+   hint.pause();hint.currentTime=0;
+   const base=timeline;
+   timeline={duration:base.duration+30,seek(t){base.seek(t);hint.currentTime=t;},stop(){hint.cancel();base.stop();}};
+  }
+  if(timeline.duration||continuous)run();else pause();
+ }
+ function go(next){origin=null;show(next);}
+ function showNotes(){
+  resumeAfterNotes=playing;
+  pause();
+  const {pages,name}=scenes[position];
+  const body=$('.ml-notes div');
+  body.replaceChildren();
+  const title=document.createElement('h3');
+  title.textContent=name;
+  body.append(title);
+  for(const page of pages){
+   const p=document.createElement('p');
+   p.textContent=analysis[page].replace(/ (所以我寫|我用|我先寫|然後我|這一句|因為|題目說|葉門：|意大利：|[123]\. )/g,'\n$1');
+   body.append(p);
+  }
+  notes.showModal();notes.scrollTop=0;
+ }
+ notes.onclose=()=>{
+  if(resumeAfterNotes&&dialog.open&&!document.hidden)run();
+ };
+ select.onchange=()=>go(startOf(Number(select.value)));
+ dialog.onclick=e=>{
+  const b=e.target.closest('button');
+  if(!b)return;
+  const d=b.dataset;
+  if(d.step!==undefined)return go(startOf(Number(d.step)));
+  if(d.scene!==undefined)return go(Number(d.scene));
+  if(d.evidence){
+   const [step,part]=d.evidence.split(',').map(Number);
+   continuous=false;origin={position,link:d.evidence,scroll:stage.scrollTop,outer:$('.ml-scroll').scrollTop};
+   show(startOf(step)+part);button('return').focus({preventScroll:true});return;
+  }
+  switch(d.do){
+   case 'return':{
+    const saved=origin;
+    go(saved.position);
+    const passage=stage.querySelector('[data-evidence="'+saved.link+'"]');
+    passage.classList.add('ml-returned');
+    passage.focus({preventScroll:true});
+    stage.scrollTop=saved.scroll;
+    $('.ml-scroll').scrollTop=saved.outer;
+    break;
+   }
+   case 'prev':go(position-1);break;
+   case 'next':if(position===end)dialog.close();else go(position+1);break;
+   case 'replay':show(position,true);break;
+   case 'play':
+    if(playing)pause();
+    else if(elapsed>=timeline.duration&&!continuous)show(position,true);
+    else run();
+    break;
+   case 'auto':
+    continuous=!continuous;
+    if(continuous&&position===end)go(0);
+    else if(continuous){elapsed=Math.min(elapsed,timeline.duration);run();}
+    else if(elapsed>=timeline.duration)pause();
+    else controls();
+    break;
+   case 'analysis':showNotes();break;
+   case 'dismiss':notes.close();break;
+   case 'classic':dialog.close('classic');break;
+   case 'expand':b.setAttribute('aria-pressed',dialog.classList.toggle('ml-full'));break;
+   case 'close':dialog.close();break;
+  }
+ };
+ dialog.onkeydown=e=>{
+  if(notes.open||e.target.matches('select')||e.metaKey||e.altKey||e.ctrlKey)return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+   e.preventDefault();go(position+(e.key==='ArrowRight'?1:-1));
+  }
+ };
+ listen(reduce,'change',()=>{show(position,true);if(notes.open)pause();});
+ listen(document,'visibilitychange',()=>{if(document.hidden)pause();});
+ dialog.onclose=()=>{
+  cleanup.abort();cancelAnimationFrame(frame);timeline?.stop();dialog.remove();
+  if(dialog.returnValue==='classic')onClassic();
+  else document.querySelector('#motion-launch')?.focus({preventScroll:true});
+ };
+ dialog.showModal();
+ show(0);
+}
