@@ -58,12 +58,14 @@ export function passageSegments(refs) {
     const negative = covering.some(ref => ref.possible);
     const kind = positive && negative ? 'shared' : negative ? 'possible' : 'evidence';
     const labels = covering.filter(ref => ref.start === start);
-    segments.push({ start, end, kind, labels });
+    // A reference can continue through a second question's highlighted range.
+    const targets = [...new Set(covering.map(ref => ref.label))];
+    segments.push({ start, end, kind, labels, targets });
   }
   return segments;
 }
 
-function paintParagraph(node, references) {
+function paintParagraph(node, references, jumpToAnswer) {
   const original = node.textContent;
   node.classList.toggle('has-passage-refs', references.length > 0);
   node.replaceChildren();
@@ -74,6 +76,13 @@ function paintParagraph(node, references) {
     const mark = document.createElement('mark');
     mark.className = 'passage-quote';
     mark.dataset.kind = kind;
+    mark.title = '查看學生答案與評語 · ' + segment.targets.join('、');
+    mark.addEventListener('click', event => {
+      const tag = event.target.closest('.passage-quote-label');
+      const selection = window.getSelection();
+      if (!tag && selection && !selection.isCollapsed && node.contains(selection.anchorNode)) return;
+      jumpToAnswer(tag ? [tag.dataset.label] : segment.targets);
+    });
     const phrase = original.slice(start, end);
     if (labels.length) {
       // Keep each set of labels above the start of its quote. The inline
@@ -87,13 +96,13 @@ function paintParagraph(node, references) {
         const description = label + (possible ? ' 可能誤讀' : ' 答題依據');
         if (used.has(description)) continue;
         used.add(description);
-        const tag = document.createElement('span');
+        const tag = document.createElement('button');
+        tag.type = 'button';
         tag.className = 'passage-quote-label';
         tag.dataset.label = label;
         tag.dataset.kind = possible ? 'possible' : 'evidence';
-        tag.title = description;
-        tag.setAttribute('role', 'img');
-        tag.setAttribute('aria-label', description);
+        tag.title = description + ' · 前往學生答案與評語';
+        tag.setAttribute('aria-label', tag.title);
         tags.append(tag);
       }
       const words = document.createElement('span');
@@ -117,7 +126,41 @@ function paintParagraph(node, references) {
   node.append(original.slice(cursor));
 }
 
-export function createPassageEvidence(windowNode) {
+function chooseAnswer(labels, onJump) {
+  if (labels.length === 1) return onJump(labels[0]);
+  const dialog = document.createElement('dialog');
+  dialog.className = 'passage-jump-dialog';
+  dialog.setAttribute('aria-label', '選擇題號');
+  const title = document.createElement('strong');
+  title.textContent = '查看哪一題的答案與評語？';
+  const choices = document.createElement('div');
+  for (const label of labels) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = label;
+    button.addEventListener('click', () => {
+      dialog.close();
+      onJump(label);
+    });
+    choices.append(button);
+  }
+  const cancel = document.createElement('button');
+  cancel.type = 'button';
+  cancel.textContent = '取消';
+  cancel.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const rect = dialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+  });
+  dialog.addEventListener('close', () => dialog.remove(), { once: true });
+  dialog.append(title, choices, cancel);
+  document.body.append(dialog);
+  dialog.showModal();
+}
+
+export function createPassageEvidence(windowNode, onJump) {
   const toggle = windowNode.querySelector('[data-toggle-passage-evidence]');
   const legend = windowNode.querySelector('[data-passage-evidence-legend]');
   const filter = legend.querySelector('select');
@@ -136,7 +179,9 @@ export function createPassageEvidence(windowNode) {
     legend.hidden = !visible;
     copies.forEach((node, index) => {
       const active = visible ? refs.filter(ref => ref.index === index && (!filter.value || ref.label === filter.value)) : [];
-      if (active.length || node.classList.contains('has-passage-refs')) paintParagraph(node, active);
+      if (active.length || node.classList.contains('has-passage-refs')) {
+        paintParagraph(node, active, labels => chooseAnswer(labels, onJump));
+      }
     });
     if (fraction) {
       const after = current.getBoundingClientRect();

@@ -63,6 +63,9 @@ const review = {questions: [{key:'q1', number:1},{key:'q2', number:2}],feedback:
 const quotes = passageReferences(review, article);
 assert.deepEqual(quotes.map(r => r.label), ['Q1','Q1','Q2(ii)']);
 assert.deepEqual(passageSegments(quotes).map(r => r.kind), ['evidence','shared','possible','evidence']);
+assert.deepEqual(passageSegments(quotes).map(r => r.targets), [['Q1'],['Q1','Q2(ii)'],['Q2(ii)'],['Q1']]);
+const samePart = [quotes[0], {...quotes[0], possible:true, start:1, end:2}];
+assert.deepEqual(passageSegments(samePart).map(r=>r.targets), [['Q1'],['Q1'],['Q1']]);
 assert.equal(passageReferences({...review,feedback:null},article).length,0);
 assert.equal(passageReferences(review,{paragraphs:[{text:'replaced'}]}).length,0);
 const oldReview = {questions:review.questions, feedback:{questionFeedback:[

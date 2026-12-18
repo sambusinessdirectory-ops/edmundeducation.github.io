@@ -1,5 +1,5 @@
 import { createReadingHorseBadge, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-2';
-import { createPassageEvidence } from './reading-passage-evidence.mjs?v=20261218-evidence1';
+import { createPassageEvidence } from './reading-passage-evidence.mjs?v=20261218-jump1';
 import { applyReadingSubmissionTranslation, appendReadingGroupIntro, appendReadingPassage, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261205-feedback-header3';
 
 // Ordinary comments may also contain blank lines. Only split feedback explicitly
@@ -74,8 +74,22 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
   const listToggle = document.querySelector('[data-toggle-submission-list]'); const passageButton = document.querySelector('[data-open-reading-passage]');
   const passageWindow = document.querySelector('[data-reading-passage-window]'); const passageContent = document.querySelector('[data-reading-passage-content]'); const passageTitle = document.querySelector('[data-reading-passage-title]');
   const passageTranslationButton = document.querySelector('[data-toggle-reading-passage-translation]');
-  const passageEvidence = createPassageEvidence(passageWindow);
+  let passageReturn = null;
+  function jumpToAnswer(label) {
+    const answers = [...detail.querySelectorAll('[data-review-label]')];
+    const target = answers.find(node => node.dataset.reviewLabel === label)
+      || answers.find(node => node.dataset.reviewLabel === label.split('(')[0]);
+    if (!target) return;
+    passageReturn = { top: passageContent.scrollTop, focus: passageWindow.querySelector(':focus') };
+    passageWindow.hidden = true;
+    target.tabIndex = -1;
+    target.setAttribute('aria-label', target.dataset.reviewLabel + ' 學生答案與評語');
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }
+  const passageEvidence = createPassageEvidence(passageWindow, jumpToAnswer);
   function clearPassage() {
+    passageReturn = null;
     passageWindow.hidden = true;
     passageContent.replaceChildren();
     passageButton.disabled = true;
@@ -200,6 +214,7 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
       const saved = byPart.get(text(part.key));
       const sourcePart = sourceParts.find(item => text(item.key) === text(part.key));
       const panel = create('article', 'reading-submission-subquestion');
+      panel.dataset.reviewLabel = `Q${question.number}(${part.key})`;
       panel.append(create('strong', '', text(part.label || sourcePart?.label || `分題 ${index + 1}`)));
       const answer = create('p', 'reading-submission-subquestion__answer');
       const copy = create('span');
@@ -256,6 +271,7 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
       card.append(create('p', 'reading-submission-question-card__prompt', text(sourceQuestion?.prompt || question.prompt))); appendReadingQuestionStructure(card, sourceQuestion); if (question.context) card.append(create('blockquote', '', text(question.context)));
       const feedbackRow = feedbackRows.get(text(question.key)) || {};
       const panel = renderAnswerPanel(question, feedbackRow, sourceQuestion);
+      panel.dataset.reviewLabel = 'Q' + question.number;
       card.append(panel);
       // A whole-question comment belongs to the card once, never to individual parts.
       if (feedbackRow.feedback || !panel.classList.contains('reading-submission-subquestions')) {
@@ -281,6 +297,14 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
   }
   passageButton?.addEventListener('click', () => {
     if (!activeSource) return;
+    if (passageReturn) {
+      passageWindow.hidden = false;
+      constrainPassageWindow();
+      passageContent.scrollTop = passageReturn.top;
+      (passageReturn.focus || passageTranslationButton).focus({ preventScroll: true });
+      passageReturn = null;
+      return;
+    }
     appendReadingPassage(passageContent, activeSource);
     passageTitle.textContent = activeSubmission?.title || activeSubmission?.sourceId || '文章';
     const translated = Boolean(passageContent.querySelector('.reading-feedback-passage-translation'));
