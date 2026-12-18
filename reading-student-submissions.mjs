@@ -89,13 +89,57 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
 
   function renderAnswerPanel(question, feedbackRow, sourceQuestion) {
     const gradedQuestion = { ...question, isCorrect: typeof feedbackRow?.isCorrect === 'boolean' ? feedbackRow.isCorrect : question.isCorrect, correctAnswer: text(feedbackRow?.correctAnswer || question.correctAnswer) };
-    let parts = Array.isArray(question.parts) && question.parts.length > 1 ? question.parts : null;
-    if (!parts && Array.isArray(sourceQuestion?.parts) && sourceQuestion.parts.length > 1) {
-      const lines = text(question.answer).split(/\n/u); parts = sourceQuestion.parts.map((part, index) => ({ key: text(part.key), label: text(part.label), answer: text(lines[index] || '').replace(new RegExp(`^${text(part.label).replace(/[.*+?^${}()|[\]\\]/gu, '\\$&')}\\s*`, 'u'), '') }));
+    const supplied = Array.isArray(question.parts) ? question.parts : [];
+    const sourceParts = Array.isArray(sourceQuestion?.parts) ? sourceQuestion.parts : [];
+    let parts = supplied;
+    if (!parts.length && sourceParts.length > 1) {
+      // Legacy free text is safe to split only when every part has a line.
+      const lines = text(question.answer).split(/\r?\n/u);
+      if (lines.length === sourceParts.length) {
+        parts = sourceParts.map(({ key, label }, index) => {
+          const line = lines[index].trim();
+          return { key, label, answer: label && line.startsWith(label) ? line.slice(label.length).trim() : line };
+        });
+      }
     }
-    if (!parts) { const answer = create('section', 'reading-submission-answer'); answer.innerHTML = '<span>你的答案</span><pre></pre>'; renderReadingRichText(answer.querySelector('pre'), text(question.answer), feedbackRow?.answerRuns); if (typeof gradedQuestion.isCorrect === 'boolean') answer.dataset.result = gradedQuestion.isCorrect ? 'correct' : 'wrong'; appendResult(answer, gradedQuestion); return answer; }
-    const group = create('section', 'reading-submission-subquestions'); group.append(create('h4', '', '分題答案與評語'));
-    parts.forEach((part, index) => { const saved = feedbackRow?.partFeedback?.find((item) => text(item.key) === text(part.key)) || {}; const sourcePart = sourceQuestion?.parts?.find((item) => text(item.key) === text(part.key)); const panel = create('article', 'reading-submission-subquestion'); panel.append(create('strong', '', text(part.label || sourcePart?.label || `分題 ${index + 1}`))); const answer = create('p', 'reading-submission-subquestion__answer'); answer.append(create('span', '', '你的答案：')); const copy = create('span'); renderReadingRichText(copy, text(part.answer), saved.answerRuns); answer.append(copy); panel.append(answer); const feedback = create('div', 'reading-submission-teacher-feedback'); feedback.append(create('span', '', 'Edmund 老師評語')); const paragraph = create('p'); renderReadingRichText(paragraph, text(saved.feedback || feedbackRow?.feedback) || '老師尚未發表本分題評語。', saved.feedbackRuns || feedbackRow?.feedbackRuns); feedback.append(paragraph); if (!saved.feedback && !feedbackRow?.feedback) feedback.classList.add('is-pending'); panel.append(feedback); group.append(panel); }); appendResult(group, gradedQuestion); return group;
+    const byPart = new Map((feedbackRow?.partFeedback || []).map(item => [text(item.key), item]));
+    if (parts.length < 2 && !parts.some(part => byPart.has(text(part.key)))) {
+      const answer = create('section', 'reading-submission-answer');
+      answer.innerHTML = '<span>學生答案</span><pre></pre>';
+      renderReadingRichText(answer.querySelector('pre'), text(question.answer), feedbackRow?.answerRuns);
+      if (typeof gradedQuestion.isCorrect === 'boolean') answer.dataset.result = gradedQuestion.isCorrect ? 'correct' : 'wrong';
+      appendResult(answer, gradedQuestion);
+      return answer;
+    }
+
+    const group = create('section', 'reading-submission-subquestions');
+    group.append(create('h4', '', '分題答案與評語'));
+    parts.forEach((part, index) => {
+      const saved = byPart.get(text(part.key));
+      const sourcePart = sourceParts.find(item => text(item.key) === text(part.key));
+      const panel = create('article', 'reading-submission-subquestion');
+      panel.append(create('strong', '', text(part.label || sourcePart?.label || `分題 ${index + 1}`)));
+      const answer = create('p', 'reading-submission-subquestion__answer');
+      const copy = create('span');
+      renderReadingRichText(copy, text(part.answer), saved?.answerRuns);
+      answer.append(create('span', '', '學生答案：'), copy);
+      panel.append(answer);
+      if (saved?.feedback || !feedbackRow?.feedback) {
+        panel.append(teacherComment(saved, 'Edmund 老師評語', '老師尚未發表本分題評語。'));
+      }
+      group.append(panel);
+    });
+    appendResult(group, gradedQuestion);
+    return group;
+  }
+
+  function teacherComment(row, label, pending) {
+    const teacher = create('section', 'reading-submission-teacher-feedback');
+    const paragraph = create('p');
+    renderReadingRichText(paragraph, text(row?.feedback) || pending, row?.feedback ? row.feedbackRuns : []);
+    teacher.append(create('span', '', label), paragraph);
+    if (!row?.feedback) teacher.classList.add('is-pending');
+    return teacher;
   }
 
   async function toggleQuestionBookmark(button, submission, question) { button.disabled = true; try { const active = await toggleBookmark({ submission, question }); button.classList.toggle('is-bookmarked', active); button.textContent = active ? '★ 已收藏' : '☆ 收藏'; } catch (error) { showToast(error.message || '未能更新收藏。'); } finally { button.disabled = false; } }
@@ -109,7 +153,13 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
       const sourceQuestion = questionSource(source, question.number); if (sourceQuestion?.group && sourceQuestion.group !== previousGroup) { appendReadingGroupIntro(detail, source, sourceQuestion); previousGroup = sourceQuestion.group; }
       const card = create('article', 'reading-submission-question-card'); card.id = `reading-feedback-question-${Number(question.number)}`; const title = create('h3'); const titleLabel = create('span', '', `Question ${Number(question.number || 0)}`); const bookmarked = isBookmarked({ submission, question }); const bookmark = create('button', `reading-question-bookmark${bookmarked ? ' is-bookmarked' : ''}`, bookmarked ? '★ 已收藏' : '☆ 收藏'); bookmark.type = 'button'; bookmark.addEventListener('click', () => void toggleQuestionBookmark(bookmark, submission, question)); title.append(createReadingHorseBadge(index, titleLabel.textContent), titleLabel, bookmark); card.append(title);
       card.append(create('p', 'reading-submission-question-card__prompt', text(sourceQuestion?.prompt || question.prompt))); appendReadingQuestionStructure(card, sourceQuestion); if (question.context) card.append(create('blockquote', '', text(question.context)));
-      const feedbackRow = feedbackRows.get(text(question.key)) || {}; const hasParts = (question.parts?.length || sourceQuestion?.parts?.length || 0) > 1; card.append(renderAnswerPanel(question, feedbackRow, sourceQuestion)); if (!hasParts) { const teacher = create('section', 'reading-submission-teacher-feedback'); teacher.append(create('span', '', 'Edmund 老師逐題評語')); const paragraph = create('p'); const feedbackText = text(feedbackRow.feedback); renderReadingRichText(paragraph, feedbackText || '老師尚未發表本題評語。', feedbackText ? feedbackRow.feedbackRuns : []); teacher.append(paragraph); if (!feedbackText) teacher.classList.add('is-pending'); card.append(teacher); }
+      const feedbackRow = feedbackRows.get(text(question.key)) || {};
+      const panel = renderAnswerPanel(question, feedbackRow, sourceQuestion);
+      card.append(panel);
+      // A whole-question comment belongs to the card once, never to individual parts.
+      if (feedbackRow.feedback || !panel.classList.contains('reading-submission-subquestions')) {
+        card.append(teacherComment(feedbackRow, 'Edmund 老師逐題評語', '老師尚未發表本題評語。'));
+      }
       if (feedbackRow.evidence) { const evidence = create('aside', 'reading-feedback-evidence'); evidence.append(create('strong', '', '文章證據')); evidence.append(create('blockquote', '', text(feedbackRow.evidence))); card.append(evidence); } detail.append(card);
     });
     progress.hidden = false; progressBar.value = 0; progressLabel.textContent = 'Feedback · 評語 0%'; renderList(); requestAnimationFrame(updateProgress);
