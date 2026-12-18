@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="/pwa-ui.css">
   <script defer src="/pwa-register.js"></script>
   <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
-  <link rel="stylesheet" href="reading-comprehension.css?v=20261218-panels1">
+  <link rel="stylesheet" href="reading-comprehension.css?v=20261218-evidence1">
   <link rel="stylesheet" href="learning-word-bookmarks.css?v=20260901-word-brush1">
   <link rel="stylesheet" href="dse-deep-analysis.css?v=20261018-analysis-batch1">
 <link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
@@ -131,10 +131,15 @@
         <header data-reading-passage-drag>
           <div><p>READING PASSAGE</p><strong data-reading-passage-title>文章</strong></div>
           <div class="reading-passage-window__actions">
+            <button type="button" data-toggle-passage-evidence aria-pressed="true" hidden>隱藏標示</button>
             <button type="button" data-toggle-reading-passage-translation aria-pressed="false" disabled>中文翻譯</button>
             <button type="button" data-close-reading-passage aria-label="關閉文章視窗">×</button>
           </div>
         </header>
+        <div class="passage-evidence-legend" data-passage-evidence-legend hidden>
+          <span>答題依據</span><span title="按原答推測，未必是作答時實際參考的內容">可能誤讀</span>
+          <select aria-label="篩選文章標示的題號"></select>
+        </div>
         <div class="reading-passage-window__body" data-reading-passage-content></div>
         <i class="reading-passage-resize is-nw" data-reading-passage-resize="nw"></i><i class="reading-passage-resize is-ne" data-reading-passage-resize="ne"></i>
         <i class="reading-passage-resize is-sw" data-reading-passage-resize="sw"></i><i class="reading-passage-resize is-se" data-reading-passage-resize="se"></i>
@@ -429,7 +434,7 @@
   <script src="eddy-global-dialogues.js?v=20261027-homeonly1"></script><script src="shared-system-nav.js?v=20261128-no-transition3"></script>
   <script src="learning-word-bookmarks.js?v=20260901-word-brush1"></script>
   <script src="dse-reading-translations.js?v=20260904-dse-zh-hant-1"></script>
-  <script type="module" src="reading-comprehension.js?v=20261218-panels1"></script>
+  <script type="module" src="reading-comprehension.js?v=20261218-evidence1"></script>
 <script type="module" src="reading-teaching-tools.mjs?v=20261018-hide-words1"></script>
 <script type="module" src="reading-exam-selects.mjs?v=20261018-glass-selects1"></script>
 <script type="module" src="study-support.mjs?v=20260907-study4"></script><script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>

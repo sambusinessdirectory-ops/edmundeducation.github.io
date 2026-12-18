@@ -1,4 +1,5 @@
 import { createReadingHorseBadge, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-2';
+import { createPassageEvidence } from './reading-passage-evidence.mjs?v=20261218-evidence1';
 import { applyReadingSubmissionTranslation, appendReadingGroupIntro, appendReadingPassage, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261205-feedback-header3';
 
 // Ordinary comments may also contain blank lines. Only split feedback explicitly
@@ -73,6 +74,13 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
   const listToggle = document.querySelector('[data-toggle-submission-list]'); const passageButton = document.querySelector('[data-open-reading-passage]');
   const passageWindow = document.querySelector('[data-reading-passage-window]'); const passageContent = document.querySelector('[data-reading-passage-content]'); const passageTitle = document.querySelector('[data-reading-passage-title]');
   const passageTranslationButton = document.querySelector('[data-toggle-reading-passage-translation]');
+  const passageEvidence = createPassageEvidence(passageWindow);
+  function clearPassage() {
+    passageWindow.hidden = true;
+    passageContent.replaceChildren();
+    passageButton.disabled = true;
+    activeSource = null;
+  }
   const progress = document.querySelector('[data-reading-feedback-progress]'); const progressBar = document.querySelector('[data-reading-feedback-progress-bar]'); const progressLabel = document.querySelector('[data-reading-feedback-progress-label]');
   let submissions = []; let requestGeneration = 0; let activeSubmission = null; let activeSource = null; let listCollapsed = false; let passageTranslationVisible = false;
   const setStatus = (message = '', kind = '') => { if (status) { status.textContent = message; status.dataset.state = kind; } };
@@ -259,8 +267,8 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
     progress.hidden = false; progressBar.value = 0; progressLabel.textContent = 'Feedback · 評語 0%'; renderList(); requestAnimationFrame(updateProgress);
   }
 
-  async function openDetail(id) { const generation = ++requestGeneration; detail?.replaceChildren(empty('正在載入提交內容…')); try { const submission = await rpc('reading_submission_detail', { p_token: getToken(), p_submission_id: id }); const source = await loadReadingSubmissionSource(submission); await loadPassageTranslations(submission, source); if (generation !== requestGeneration) return; renderDetail(submission, source); } catch (error) { if (generation === requestGeneration) detail?.replaceChildren(empty(error.message || '未能載入提交內容。')); } }
-  async function refresh() { setStatus('正在載入提交記錄…'); activeSubmission = null; activeSource = null; progress.hidden = true; passageButton.disabled = true; list?.replaceChildren(empty('正在載入…')); try { const payload = await rpc('reading_submission_list', { p_token: getToken() }); submissions = Array.isArray(payload) ? payload : []; renderList(); detail?.replaceChildren(empty(submissions.length ? '請選擇一份提交查看逐題答案及老師評語。' : '完成閱讀題目後，提交內容會在這裡顯示。')); setStatus(''); } catch (error) { submissions = []; renderList(); setStatus(error.message || '未能載入提交記錄。', 'error'); } }
+  async function openDetail(id) { clearPassage(); const generation = ++requestGeneration; detail?.replaceChildren(empty('正在載入提交內容…')); try { const submission = await rpc('reading_submission_detail', { p_token: getToken(), p_submission_id: id }); const source = await loadReadingSubmissionSource(submission); await loadPassageTranslations(submission, source); if (generation !== requestGeneration) return; renderDetail(submission, source); } catch (error) { if (generation === requestGeneration) detail?.replaceChildren(empty(error.message || '未能載入提交內容。')); } }
+  async function refresh() { setStatus('正在載入提交記錄…'); ++requestGeneration; activeSubmission = null; clearPassage(); progress.hidden = true; list?.replaceChildren(empty('正在載入…')); try { const payload = await rpc('reading_submission_list', { p_token: getToken() }); submissions = Array.isArray(payload) ? payload : []; renderList(); detail?.replaceChildren(empty(submissions.length ? '請選擇一份提交查看逐題答案及老師評語。' : '完成閱讀題目後，提交內容會在這裡顯示。')); setStatus(''); } catch (error) { submissions = []; renderList(); setStatus(error.message || '未能載入提交記錄。', 'error'); } }
   async function open() { showView('student-submissions'); await refresh(); }
   async function capture({ attemptId, system, sourceId, sourceRevision = 'v1', title, examYear = null, questions }) { if (!attemptId || !Array.isArray(questions) || !questions.length) return null; try { return await rpc('reading_submission_capture', { p_token: getToken(), p_attempt_id: attemptId, p_system: system, p_source_id: sourceId, p_source_revision: sourceRevision, p_title: title, p_exam_year: examYear, p_questions: questions }); } catch (error) { console.warn('Reading submission transfer failed', error); showToast('答案已送出，但暫時未能同步到閱讀評語；請稍後重試。'); return null; } }
 
@@ -271,7 +279,18 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
     const rect = passageWindow.getBoundingClientRect(); const top = Math.max(minimumPassageTop(), rect.top); const width = Math.min(rect.width, innerWidth - 8); const left = Math.max(4, Math.min(innerWidth - width - 4, rect.left)); const height = Math.max(220, Math.min(rect.height, innerHeight - top - 8));
     Object.assign(passageWindow.style, { left: `${left}px`, top: `${top}px`, width: `${width}px`, height: `${height}px`, right: 'auto', bottom: 'auto' });
   }
-  passageButton?.addEventListener('click', () => { if (!activeSource) return; appendReadingPassage(passageContent, activeSource); passageTitle.textContent = activeSubmission?.title || activeSubmission?.sourceId || '文章'; const translated = Boolean(passageContent.querySelector('.reading-feedback-passage-translation')); passageTranslationButton.disabled = !translated; passageTranslationButton.title = translated ? '顯示或隱藏完整中文翻譯' : '這篇文章暫未有中文翻譯'; setPassageTranslation(false); passageWindow.hidden = false; requestAnimationFrame(constrainPassageWindow); });
+  passageButton?.addEventListener('click', () => {
+    if (!activeSource) return;
+    appendReadingPassage(passageContent, activeSource);
+    passageTitle.textContent = activeSubmission?.title || activeSubmission?.sourceId || '文章';
+    const translated = Boolean(passageContent.querySelector('.reading-feedback-passage-translation'));
+    passageTranslationButton.disabled = !translated;
+    passageTranslationButton.title = translated ? '顯示或隱藏完整中文翻譯' : '這篇文章暫未有中文翻譯';
+    setPassageTranslation(false);
+    passageWindow.hidden = false;
+    passageEvidence.open(activeSubmission, activeSource);
+    requestAnimationFrame(constrainPassageWindow);
+  });
   passageTranslationButton?.addEventListener('click', () => setPassageTranslation(!passageTranslationVisible)); document.querySelector('[data-close-reading-passage]')?.addEventListener('click', () => { passageWindow.hidden = true; }); window.addEventListener('scroll', updateProgress, { passive: true }); window.addEventListener('resize', () => { updateProgress(); constrainPassageWindow(); }, { passive: true });
   const drag = document.querySelector('[data-reading-passage-drag]'); let interaction = null; const move = (event) => { if (!interaction) return; event.preventDefault(); const dx = event.clientX - interaction.x; const dy = event.clientY - interaction.y; const minW = Math.min(320, innerWidth - 8); const minH = 220; const minTop = minimumPassageTop(); let { left, top, width, height } = interaction.rect; if (interaction.kind === 'drag') { left += dx; top += dy; } else { if (interaction.kind.includes('e')) width = Math.max(minW, width + dx); if (interaction.kind.includes('s')) height = Math.max(minH, height + dy); if (interaction.kind.includes('w')) { const next = Math.max(minW, width - dx); left += width - next; width = next; } if (interaction.kind.includes('n')) { const next = Math.max(minH, height - dy); top += height - next; height = next; } } width = Math.min(width, innerWidth - 8); left = Math.max(4, Math.min(innerWidth - width - 4, left)); top = Math.max(minTop, Math.min(innerHeight - minH - 8, top)); height = Math.max(minH, Math.min(height, innerHeight - top - 8)); Object.assign(passageWindow.style, { left: `${left}px`, top: `${top}px`, width: `${width}px`, height: `${height}px`, right: 'auto', bottom: 'auto' }); };
   const start = (event, kind) => { if (event.button !== 0) return; const rect = passageWindow.getBoundingClientRect(); interaction = { kind, x: event.clientX, y: event.clientY, rect: { left: rect.left, top: rect.top, width: rect.width, height: rect.height } }; document.addEventListener('pointermove', move); document.addEventListener('pointerup', () => { interaction = null; document.removeEventListener('pointermove', move); }, { once: true }); };
