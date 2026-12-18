@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { buildReadingSubmissionQuestions } from '../reading-student-submissions.mjs';
+import { buildReadingSubmissionQuestions, readingQuestionGrade } from '../reading-student-submissions.mjs';
 import { normalizeReadingRuns } from '../reading-submission-rich-text.mjs';
 
 const [html, runtime, studentRuntime, sourceRuntime, css, richRuntime, adminHtml, adminCss, adminRuntime, sql, tick, cross] = await Promise.all([
@@ -27,7 +27,21 @@ assert.match(runtime, /await transferCurrentReadingSubmission\(payload\)/);
 assert.match(runtime, /await transferCurrentReadingSubmission\(\)/);
 assert.match(adminHtml, /data-admin-login-form/);
 assert.match(adminHtml, /data-proxy-form/);
-assert.match(adminHtml, /reading-submission-admin\.css\?v=20261205-result-grading1/);
+const adminVersion = adminHtml.match(/reading-submission-admin\.css\?v=([\w-]+)/)?.[1];
+assert.ok(adminVersion && adminHtml.includes('reading-submission-admin.js?v=' + adminVersion));
+assert.match(adminRuntime, /overallRuns/);
+assert.match(studentRuntime, /overallRuns/);
+const pair = { parts: [{ key: 'i' }, { key: 'ii' }] };
+const gradedPair = (first, second) => ({ partFeedback: [
+  { key: 'ii', feedback: second }, { key: 'i', feedback: first }
+] });
+assert.equal(readingQuestionGrade(pair, gradedPair('（1/1）', '（1/1）')), 'correct');
+assert.equal(readingQuestionGrade(pair, gradedPair('（0/1）', '（1/1）')), 'partial');
+assert.equal(readingQuestionGrade(pair, gradedPair('（0/1）', '（0/1）')), 'wrong');
+assert.equal(readingQuestionGrade(pair, gradedPair('（1/1）', '')), '');
+assert.equal(readingQuestionGrade({}, { feedback: '(2/4) Example' }), 'partial');
+assert.equal(readingQuestionGrade({}, { feedback: 'See 1/2 of the text.' }), '');
+assert.equal(readingQuestionGrade({ isCorrect: true }, { isCorrect: false }), 'wrong');
 assert.match(adminCss, /\[hidden\]\{display:none!important\}/);
 assert.match(adminRuntime, /reading_submission_admin_save_feedback/);
 assert.match(adminRuntime, /reading_submission_admin_proxy_submit/);
