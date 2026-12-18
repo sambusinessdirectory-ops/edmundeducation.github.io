@@ -124,6 +124,13 @@ assert.ok(readingVersion, "Version the reading portal entry point");
 assert.ok(readingEntry.includes(`reading-student-submissions.mjs?v=${readingVersion}`),
   "Update the reading submission view cache key with the entry point");
 assert.match(readingView, /partFeedback/);
+assert.doesNotMatch(readingView, /button\.querySelector\(['"]b['"]\)\.textContent/,
+  "Do not overwrite the submission mascot number with the feedback status");
+const readingPortalCss = await read("reading-comprehension.css");
+assert.match(readingPortalCss, /\.reading-submission-list-item\.has-feedback/);
+for (const grade of ["correct", "partial", "wrong"]) {
+  assert.ok(readingPortalCss.includes(`[data-grade="${grade}"]`), `Missing navigation colour for ${grade}`);
+}
 assert.doesNotMatch(readingView, /saved\??\.feedback\s*\|\|\s*feedbackRow\??\.feedback/,
   "Whole-question comments must not be repeated under individual answers");
 assert.match(await read("reading-comprehension.css"), /\.reading-submission-teacher-feedback p\s*\{[^}]*white-space:\s*pre-wrap/,

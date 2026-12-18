@@ -20,6 +20,30 @@ const text = (value) => String(value ?? '');
 const create = (tag, className = '', copy = '') => { const node = document.createElement(tag); if (className) node.className = className; if (copy) node.textContent = copy; return node; };
 function formatDate(value) { const date = new Date(value); return Number.isNaN(date.valueOf()) ? '' : date.toLocaleString('zh-HK', { dateStyle: 'medium', timeStyle: 'short' }); }
 
+// Use only an explicit grade or a score at the beginning of a comment.
+// Fractions in quotes and worked examples are not marks.
+function feedbackGrade(row) {
+  if (typeof row?.isCorrect === 'boolean') return row.isCorrect ? 'correct' : 'wrong';
+  const match = text(row?.feedback).match(/^\s*[（(]\s*(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)\s*[）)]/u);
+  if (!match) return '';
+  const earned = Number(match[1]), possible = Number(match[2]);
+  if (!possible || earned > possible) return '';
+  return earned === possible ? 'correct' : earned ? 'partial' : 'wrong';
+}
+
+export function readingQuestionGrade(question, row) {
+  const whole = feedbackGrade(row);
+  if (whole) return whole;
+  if (row?.partFeedback?.length) {
+    const byKey = new Map(row.partFeedback.map(part => [text(part.key), feedbackGrade(part)]));
+    const parts = question.parts?.length ? question.parts : row.partFeedback;
+    const grades = parts.map(part => byKey.get(text(part.key)));
+    if (grades.every(Boolean)) return grades.every(value => value === grades[0]) ? grades[0] : 'partial';
+    if (grades.some(Boolean)) return '';
+  }
+  return typeof question.isCorrect === 'boolean' ? (question.isCorrect ? 'correct' : 'wrong') : '';
+}
+
 export function createReadingSubmissionsController({ rpc, getToken, showView, showToast, isBookmarked = () => false, toggleBookmark = async () => false }) {
   const view = document.querySelector('[data-view="student-submissions"]'); const layout = view?.querySelector('.reading-submissions-layout');
   const list = document.querySelector('[data-reading-submission-list]'); const detail = document.querySelector('[data-reading-submission-detail]');
@@ -62,8 +86,33 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
   }
 
   function questionNavigation(submission) {
-    const nav = create('nav', 'reading-submission-question-nav'); nav.setAttribute('aria-label', '快速前往題目');
-    (submission.questions || []).forEach((question) => { const button = create('button', '', text(question.number)); button.type = 'button'; button.addEventListener('click', (event) => { event.stopPropagation(); document.querySelector(`#reading-feedback-question-${Number(question.number)}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); nav.append(button); }); return nav;
+    const nav = create('nav', 'reading-submission-question-nav');
+    nav.setAttribute('aria-label', '快速前往題目');
+    const rows = new Map((submission.feedback?.questionFeedback || []).map(row => [text(row.key), row]));
+    const labels = { correct: '全部正確', partial: '部分正確', wrong: '答錯' };
+    const legend = create('div', 'reading-question-legend');
+    legend.setAttribute('aria-hidden', 'true');
+    for (const [result, label] of Object.entries(labels)) {
+      const item = create('span', '', label);
+      item.dataset.grade = result;
+      legend.append(item);
+    }
+    nav.append(legend);
+    (submission.questions || []).forEach(question => {
+      const button = create('button', '', text(question.number));
+      button.type = 'button';
+      const grade = readingQuestionGrade(question, rows.get(text(question.key)));
+      const label = `第 ${question.number} 題，${labels[grade] || '未評分'}`;
+      if (grade) button.dataset.grade = grade;
+      button.title = label;
+      button.setAttribute('aria-label', label);
+      button.addEventListener('click', event => {
+        event.stopPropagation();
+        document.querySelector(`#reading-feedback-question-${Number(question.number)}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      nav.append(button);
+    });
+    return nav;
   }
 
   function renderList() {
@@ -72,10 +121,13 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
     submissions.forEach((submission, index) => {
       const wrapper = create('section', `reading-submission-list-item${activeSubmission?.id === submission.id ? ' is-selected' : ''}`);
       const button = create('button', 'reading-submission-row'); button.type = 'button'; button.dataset.readingSubmissionId = text(submission.id);
-      button.innerHTML = '<span class="reading-submission-row__number"></span><span><strong></strong><small></small></span><b></b>';
+      button.innerHTML = '<span class="reading-submission-row__number"></span><span><strong></strong><small></small></span>';
       button.querySelector('.reading-submission-row__number').append(createReadingHorseBadge(index, `第 ${index + 1} 份提交`)); button.querySelector('strong').textContent = text(submission.title || submission.sourceId);
       const year = submission.examYear ? ` · ${submission.examYear}` : ''; button.querySelector('small').textContent = `${text(submission.system).toUpperCase()}${year} · ${Number(submission.questionCount || 0)} 題 · ${formatDate(submission.submittedAt)}`;
-      button.querySelector('b').textContent = submission.feedbackPublished ? '已收到評語' : '等待評語'; if (submission.feedbackPublished) button.classList.add('has-feedback'); wrapper.append(button);
+      if (submission.feedbackPublished) wrapper.classList.add('has-feedback');
+      button.setAttribute('aria-label', [button.querySelector('strong').textContent, button.querySelector('small').textContent,
+        submission.feedbackPublished ? '已收到評語' : '等待評語'].join('，'));
+      wrapper.append(button);
       if (activeSubmission?.id === submission.id) { const toggle = create('button', 'reading-submission-question-nav-toggle', '題目快速跳轉 ▾'); toggle.type = 'button'; toggle.setAttribute('aria-expanded', 'false'); const nav = questionNavigation(activeSubmission); nav.hidden = true; toggle.addEventListener('click', () => { nav.hidden = !nav.hidden; toggle.setAttribute('aria-expanded', String(!nav.hidden)); toggle.textContent = nav.hidden ? '題目快速跳轉 ▾' : '收起題目導航 ▴'; }); wrapper.append(toggle, nav); }
       list.append(wrapper);
     });
@@ -147,7 +199,12 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
   function renderDetail(submission, source) {
     if (!detail) return; detail.replaceChildren(); activeSubmission = submission; activeSource = source; passageButton.disabled = !source;
     const heading = create('header', 'reading-submission-detail__heading'); heading.innerHTML = '<p class="eyebrow">READING FEEDBACK</p><h2></h2><p></p>'; heading.querySelector('h2').textContent = text(submission.title || submission.sourceId); heading.querySelector('p:last-child').textContent = [text(submission.system).toUpperCase(), submission.examYear, formatDate(submission.submittedAt)].filter(Boolean).join(' · '); detail.append(heading);
-    const overall = create('section', 'reading-submission-overall panel'); overall.innerHTML = '<p class="eyebrow">OVERALL FEEDBACK</p><h3>整體評語</h3><p></p>'; overall.querySelector('p:last-child').textContent = text(submission.feedback?.overallComment || '老師尚未發表整體評語。'); detail.append(overall);
+    const overall = create('section', 'reading-submission-overall panel');
+    overall.innerHTML = '<p class="eyebrow">OVERALL FEEDBACK</p><h3>整體評語</h3><p></p>';
+    const comment = submission.feedback?.overallComment;
+    renderReadingRichText(overall.querySelector('p:last-child'), comment || '老師尚未發表整體評語。',
+      comment ? submission.feedback.questionFeedback?.[0]?.overallRuns : []);
+    detail.append(overall);
     const feedbackRows = new Map((submission.feedback?.questionFeedback || []).map((item) => [text(item.key), item])); let previousGroup = '';
     (submission.questions || []).forEach((question, index) => {
       const sourceQuestion = questionSource(source, question.number); if (sourceQuestion?.group && sourceQuestion.group !== previousGroup) { appendReadingGroupIntro(detail, source, sourceQuestion); previousGroup = sourceQuestion.group; }
