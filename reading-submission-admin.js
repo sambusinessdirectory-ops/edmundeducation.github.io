@@ -166,7 +166,19 @@ function renderDetail(detail, source = null) {
   state.currentDetail = detail; ui.detail.replaceChildren();
   const header = create('header', 'rsa-detail-header'); header.innerHTML = '<p class="rsa-eyebrow">STUDENT SUBMISSION</p><h2></h2><p></p>';
   $('h2', header).textContent = detail.title || detail.sourceId; $('p:last-child', header).textContent = `${detail.studentName} · ${String(detail.system).toUpperCase()}${detail.examYear ? ` ${detail.examYear}` : ''} · ${formatDate(detail.submittedAt)}`; ui.detail.append(header);
-  const overall = create('label', 'rsa-overall-feedback'); overall.textContent = '整體評語'; const overallText = create('textarea'); overallText.dataset.overallFeedback = ''; overallText.placeholder = '總結這份閱讀練習的優點、常見問題及下一步。'; overallText.value = detail.feedback?.overallComment || ''; overall.append(overallText); ui.detail.append(overall);
+  const overall = create('section', 'rsa-overall-feedback');
+  const overallText = create('div', 'reading-rich-editor');
+  overallText.contentEditable = 'true';
+  overallText.dataset.overallFeedback = '';
+  overallText.setAttribute('role', 'textbox');
+  overallText.setAttribute('aria-label', '整體評語');
+  overallText.setAttribute('aria-multiline', 'true');
+  overallText.dataset.placeholder = '總結這份閱讀練習的優點、常見問題及下一步。';
+  renderReadingRichText(overallText, detail.feedback?.overallComment || '', detail.feedback?.questionFeedback?.[0]?.overallRuns);
+  overall.append(create('strong', '', '整體評語'), createReadingHighlightToolbar(overallText, {
+    onMissingSelection: () => toast('請先選取評語中的文字。')
+  }), overallText);
+  ui.detail.append(overall);
   const saved = feedbackMap(detail); let previousGroup = ''; (detail.questions || []).forEach((question, index) => {
     const sourceQuestion = questionSource(source, question.number); if (sourceQuestion?.group && sourceQuestion.group !== previousGroup) { appendReadingGroupIntro(ui.detail, source, sourceQuestion); previousGroup = sourceQuestion.group; }
     const card = create('article', 'rsa-feedback-question'); card.dataset.questionKey = question.key;
@@ -202,7 +214,16 @@ async function saveFeedback(status) {
     const correctness = card.querySelector('[data-question-correctness]')?.value || '';
     return { key, feedback: richFeedback.text.trim(), feedbackRuns: richFeedback.runs, answerRuns: richAnswer.runs, evidence: card.querySelector(`[data-question-evidence="${CSS.escape(key)}"]`)?.value.trim() || '', partFeedback, isCorrect: correctness === 'correct' ? true : correctness === 'wrong' ? false : null, correctAnswer: card.querySelector('[data-question-correct-answer]')?.value.trim() || '' };
   });
-  const overall = $('[data-overall-feedback]', ui.detail)?.value.trim() || '';
+  const overallRich = readReadingRichText($('[data-overall-feedback]', ui.detail));
+  const overall = overallRich.text.trim();
+  // The RPC keeps the overall comment as plain text. Store its optional styling
+  // once on the first feedback row so legacy readers still get clean text.
+  if (feedback.length && overallRich.runs.length) {
+    const offset = overallRich.text.length - overallRich.text.trimStart().length;
+    feedback[0].overallRuns = overallRich.runs.map(run => ({
+      ...run, start: Math.max(0, run.start - offset), end: Math.min(overall.length, run.end - offset)
+    })).filter(run => run.end > run.start);
+  }
   state.busy = true; $$('button,textarea,[contenteditable]', ui.detail).forEach((node) => { if ('disabled' in node) node.disabled = true; else node.contentEditable = 'false'; });
   try {
     await rpc('reading_submission_admin_save_feedback', { p_token: state.token, p_submission_id: state.currentDetail.id, p_question_feedback: feedback, p_overall_comment: overall, p_status: status });
