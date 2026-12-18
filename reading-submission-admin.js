@@ -159,6 +159,7 @@ function createFeedbackEditor(key, row = {}, partKey = '') {
   section.append(create('strong', '', partKey ? `Edmund 分題評語 · ${partKey}` : 'Edmund 評語'));
   const editor = create('div', 'reading-rich-editor'); editor.contentEditable = 'true'; editor.role = 'textbox'; editor.dataset.questionFeedback = key; if (partKey) editor.dataset.questionFeedbackPart = partKey;
   editor.dataset.placeholder = '分析學生的理解、取證、選項判斷或文字答案；可逐步指出問題及改善方法。'; renderReadingRichText(editor, row.feedback || '', row.feedbackRuns);
+  if (row.feedbackLayout === 'skill-practice') editor.dataset.feedbackLayout = row.feedbackLayout;
   section.append(createReadingHighlightToolbar(editor, { onMissingSelection: () => toast('請先選取評語中的文字。') }), editor); return section;
 }
 
@@ -178,7 +179,6 @@ function renderDetail(detail, source = null) {
   overall.append(create('strong', '', '整體評語'), createReadingHighlightToolbar(overallText, {
     onMissingSelection: () => toast('請先選取評語中的文字。')
   }), overallText);
-  ui.detail.append(overall);
   const saved = feedbackMap(detail); let previousGroup = ''; (detail.questions || []).forEach((question, index) => {
     const sourceQuestion = questionSource(source, question.number); if (sourceQuestion?.group && sourceQuestion.group !== previousGroup) { appendReadingGroupIntro(ui.detail, source, sourceQuestion); previousGroup = sourceQuestion.group; }
     const card = create('article', 'rsa-feedback-question'); card.dataset.questionKey = question.key;
@@ -196,6 +196,7 @@ function renderDetail(detail, source = null) {
     if (submittedParts.length > 1) { const partWrap = create('section', 'rsa-part-feedbacks'); partWrap.append(create('h4', '', '分題評語')); submittedParts.forEach((part, partIndex) => { const savedPart = row.partFeedback?.find((item) => String(item.key) === String(part.key)) || {}; const panel = create('article', 'rsa-part-feedback-panel'); panel.append(create('strong', '', part.label || `分題 ${partIndex + 1}`), create('p', '', `學生答案：${part.answer || ''}`), createFeedbackEditor(question.key, savedPart, String(part.key || partIndex + 1))); partWrap.append(panel); }); card.append(partWrap); }
     const evidence = create('label', 'rsa-evidence-editor'); evidence.textContent = '引用文章證據'; const evidenceText = create('textarea'); evidenceText.dataset.questionEvidence = question.key; evidenceText.placeholder = '貼上文章中的相關句子；學生端會以置中矩形證據框顯示。'; evidenceText.value = row.evidence || ''; evidence.append(evidenceText); card.append(evidence); ui.detail.append(card);
   });
+  ui.detail.append(overall);
   const actions = create('div', 'rsa-feedback-actions'); const status = create('span', 'rsa-feedback-status', detail.feedback ? `目前：${detail.feedback.status === 'published' ? '已發表' : '草稿'}${detail.feedback.studentReadAt ? ' · 學生已閱讀' : ''}` : '尚未儲存評語');
   const draft = create('button', '', '儲存草稿'); draft.type = 'button'; draft.addEventListener('click', () => void saveFeedback('draft')); const publish = create('button', 'rsa-primary', '發表給學生'); publish.type = 'button'; publish.addEventListener('click', () => void saveFeedback('published')); actions.append(status, draft, publish); ui.detail.append(actions);
 }
@@ -206,13 +207,27 @@ async function openSubmission(id) {
   catch (error) { if (state.selectedSubmissionId === id) ui.detail.replaceChildren(empty(error.message || '未能載入提交。')); }
 }
 
+function commentFields(editor) {
+  const rich = readReadingRichText(editor);
+  const feedback = rich.text.trim();
+  const offset = rich.text.length - rich.text.trimStart().length;
+  const feedbackRuns = rich.runs.map(run => ({
+    ...run, start: Math.max(0, run.start - offset), end: Math.min(feedback.length, run.end - offset)
+  })).filter(run => run.end > run.start);
+  const result = { feedback, feedbackRuns };
+  if (editor.dataset.feedbackLayout) result.feedbackLayout = editor.dataset.feedbackLayout;
+  return result;
+}
+
 async function saveFeedback(status) {
   if (!state.currentDetail || state.busy) return;
   const feedback = $$('[data-question-key]', ui.detail).map((card) => {
-    const key = card.dataset.questionKey; const editor = card.querySelector(`[data-question-feedback="${CSS.escape(key)}"]:not([data-question-feedback-part])`); const richFeedback = readReadingRichText(editor); const answerEditor = card.querySelector(`[data-answer-highlight="${CSS.escape(key)}"]`); const richAnswer = answerEditor ? readReadingRichText(answerEditor) : { runs: [] };
-    const partFeedback = $$('[data-question-feedback-part]', card).map((partEditor) => { const rich = readReadingRichText(partEditor); return { key: partEditor.dataset.questionFeedbackPart, feedback: rich.text.trim(), feedbackRuns: rich.runs }; });
+    const key = card.dataset.questionKey; const editor = card.querySelector(`[data-question-feedback="${CSS.escape(key)}"]:not([data-question-feedback-part])`); const answerEditor = card.querySelector(`[data-answer-highlight="${CSS.escape(key)}"]`); const richAnswer = answerEditor ? readReadingRichText(answerEditor) : { runs: [] };
+    const partFeedback = $$('[data-question-feedback-part]', card).map(partEditor => ({
+      key: partEditor.dataset.questionFeedbackPart, ...commentFields(partEditor)
+    }));
     const correctness = card.querySelector('[data-question-correctness]')?.value || '';
-    return { key, feedback: richFeedback.text.trim(), feedbackRuns: richFeedback.runs, answerRuns: richAnswer.runs, evidence: card.querySelector(`[data-question-evidence="${CSS.escape(key)}"]`)?.value.trim() || '', partFeedback, isCorrect: correctness === 'correct' ? true : correctness === 'wrong' ? false : null, correctAnswer: card.querySelector('[data-question-correct-answer]')?.value.trim() || '' };
+    return { key, ...commentFields(editor), answerRuns: richAnswer.runs, evidence: card.querySelector(`[data-question-evidence="${CSS.escape(key)}"]`)?.value.trim() || '', partFeedback, isCorrect: correctness === 'correct' ? true : correctness === 'wrong' ? false : null, correctAnswer: card.querySelector('[data-question-correct-answer]')?.value.trim() || '' };
   });
   const overallRich = readReadingRichText($('[data-overall-feedback]', ui.detail));
   const overall = overallRich.text.trim();
