@@ -10,7 +10,7 @@ const styles = await readFile(new URL("../schedule-character-level.css", import.
 
 const renderer = await readFile(new URL("../schedule-companion-portrait.mjs", import.meta.url), "utf8");
 for (const [source, moduleName] of [[script, "portrait"], [script, "wardrobe"], [renderer, "wardrobe"]]) {
-  assert.ok(source.includes("schedule-companion-" + moduleName + ".mjs?v=20261218-friends360-1"), "Load the touch-compatible portrait modules");
+  assert.ok(source.includes("schedule-companion-" + moduleName + ".mjs?v=20261218-elsie360-2"), "Load the touch-compatible portrait modules");
 }
 
 assert.match(html, /data-character-level hidden/, "Character panel must be hidden before authentication");

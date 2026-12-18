@@ -3,9 +3,9 @@ import {
   Scene, SRGBColorSpace, Vector3, WebGLRenderer
 } from "./vendor/three/three.module.js";
 import { GLTFLoader } from "./vendor/three/loaders/GLTFLoader.js";
-import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261218-friends360-1";
+import { CompanionPlayback, mountControls } from "./schedule-companion-wardrobe.mjs?v=20261218-elsie360-2";
 
-import { bindOriginal } from "./schedule-companion-binding.mjs?v=20261218-friends360-1";
+import { bindOriginal } from "./schedule-companion-binding.mjs?v=20261218-elsie360-2";
 
 const variants = "KHR_materials_variants";
 
@@ -142,7 +142,7 @@ const lift = { VictoryJump: .27, HypeCheer: .08, StarHop: .20, HeartEyes: .11, D
 
 export async function mountPortrait(host, asset, student, signal, onFailure) {
   if (asset.upright360) {
-    const { mountAdventure } = await import("./schedule-companion-upright.mjs?v=20261218-friends360-1");
+    const { mountAdventure } = await import("./schedule-companion-upright.mjs?v=20261218-elsie360-2");
     if (!signal.aborted) await mountAdventure(host, asset, student, signal, onFailure, mountControls);
     return;
   }
