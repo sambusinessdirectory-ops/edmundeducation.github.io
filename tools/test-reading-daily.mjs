@@ -40,8 +40,10 @@ assert.equal(questionRows.reduce((sum,match)=>sum+Number(match[3]),0),40,'questi
 for(const operation of ["type:'choice'","type:'select'","type:'multi'","type:'text'","type:'textarea'"])assert.match(runtime,new RegExp(operation));
 for(const phrase of ['True (T), False (F), or Not Given (NG)','back-end software fault','Digital Policy Office','12.15pm','Factual and cautious'])assert.match(runtime,new RegExp(phrase.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')));
 
-assert.match(homepage,/data-system-card-deck-position>01 \/ 93</);
-assert.match(homepage,/data-system-card-deck-last[^>]*>93<\/button>/);
+const cards=[...homepage.matchAll(/<a\b(?=[^>]*class="[^"]*\bcategory\b)[^>]*>/g)];
+assert.match(cards[83]?.[0] || '',/href="daily-reading\.html"/,'Daily Reading should be card 84');
+assert.equal(Number(homepage.match(/data-system-card-deck-position>01 \/ (\d+)</)?.[1]),cards.length,'deck count must match the homepage links');
+assert.equal(Number(homepage.match(/data-system-card-deck-last[^>]*>(\d+)<\/button>/)?.[1]),cards.length,'last-card control must match the homepage links');
 assert.match(homepage,/href="news-reader\.html"[^>]*aria-label="日常聆聽系統 Daily Listening Practice"/);
 assert.match(homepage,/href="daily-reading\.html"[^>]*aria-label="日常閱讀理解系統 Daily Reading Comprehension"/);
 assert.match(nav,/id: "news-reader"[^\n]+zh: "日常聆聽系統"[^\n]+homepageCard: 82/);
