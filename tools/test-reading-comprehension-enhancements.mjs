@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';
 import { calculateAnswerProgress, scanningSections, BOOKMARK_LABELS, bookmarkTarget, readingBookmarkLink } from '../reading-comprehension-features.mjs';
 import { createReadingQuestionRenderer } from '../reading-question-controls.mjs';
+import { usefulReadingInstruction } from '../reading-submission-source.mjs';
 
 const read = (path) => readFile(new URL(`../${path}`, import.meta.url), 'utf8');
 const [source, html, css, dataText, analysisText, flashcardsHtml, embedCss, professionalCss, professionalHtml] = await Promise.all([
@@ -77,6 +78,7 @@ const location = new URL(`https://edmundeducation.com/reading-comprehension.html
 const storage = new Map();
 const calls = [];
 const context = vm.createContext({
+  usefulReadingInstruction,
   console, URL, URLSearchParams, Map, Set, Number, String, Date, JSON,
   calculateAnswerProgress, scanningSections, BOOKMARK_LABELS, bookmarkTarget, readingBookmarkLink, createReadingQuestionRenderer,
   buildReadingSubmissionQuestions: () => [],
