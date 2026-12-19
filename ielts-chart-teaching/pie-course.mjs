@@ -1,6 +1,6 @@
 // Authoring primitives. A cell is [panel, category] in the chart catalogue.
 // Wording and page numbers are local to each booklet. All geometry comes from the chart.
-import {ring,kinetic} from './motion-art.mjs?v=4';
+import {ring,kinetic} from './motion-art.mjs?v=5';
 
 export const scene=(title,graphic,note,evidence)=>({title,graphic,note,evidence});
 export const look=(title,...rest)=>scene(title+'（靜態分析）',...rest);
@@ -95,13 +95,18 @@ function artwork(g,ctx){
   const values=panels[id].values;
   const focus=selection===null?[]:selection==='max'||selection==='min'?
    values.flatMap((n,c)=>n===Math[selection](...values)?[c]:[]):list(selection);
-  const unit=add?(g.type==='complement'?'至少一種':'合計'):focus.length===1?keys[focus[0]]:'合計';
-  return ring(panels[id],id,null,slot,{keys,caption:titles[id],unit,focus,sum:add,previous});
+  // A tie has one value per highlighted slice. Keep those values separate.
+  const tied=focus.length>1&&(selection==='min'||selection==='max');
+  const unit=tied?(selection==='min'?'並列最低':'並列最高'):add?(g.type==='complement'?'至少一種':'合計'):focus.length===1?keys[focus[0]]:'合計';
+  return ring(panels[id],id,null,slot,{keys,caption:titles[id],unit,focus,sum:add,previous,tied});
  };
  switch(g.type){
+ case 'scope':return `<div class="ml-scope">
+  ${[['營養素',titles],['餐次',ctx.categories],['地點',[g.place]]].map(([label,items])=>
+    `<div class="ml-term"><div class="ml-caption">${label}</div><div lang="en">${items.map(x=>`<span>${x}</span>`).join(' ')}</div></div>`).join('')}</div>`;
  case 'wheels':{
   const {ids,focus,move}=g;
-  return `<div class="ml-collection count-${ids.length} keys-${keys.length}">
+  return `<div class="ml-collection count-${ids.length} keys-${keys.length}"${g.group?` data-group="${g.group}"`:''}>
    ${ids.map((id,i)=>wheel(id,i,focus,move&&i?ids[i-1]:undefined)).join('')}</div>`;
  }
  case 'phrase':return `<div class="ml-pair ml-focused">${wheel(g.id,0,g.category)}<div class="ml-type"><div class="ml-source">${key(g.category,keys[g.category])}</div>${keyword(g)}</div></div>`;
@@ -147,8 +152,8 @@ export function course({number,keys,titles,paragraphs,analysis,blocks,review}){
   }
  });
  const linked=mapEvidence(essay,scenes);
- return ({panels})=>{
-  const ctx={panels,keys,titles,paired,paragraphs,linked};
+ return ({panels,categories})=>{
+  const ctx={panels,categories,keys,titles,paired,paragraphs,linked};
   return {number,chapters,steps,scenes,analysis,keys,paired,titles,artwork:g=>artwork(g,ctx),
    startOf:step=>scenes.findIndex(s=>s.step===step)};
  };

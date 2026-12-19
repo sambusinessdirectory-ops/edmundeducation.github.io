@@ -41,6 +41,29 @@ const base=process.env.PIE_URL||'http://localhost:8764';
   const data=reconstructions[id];
   const {lesson}=await import('../ielts-chart-teaching/pie-'+num+'.mjs');
   const {scenes,steps,paired,analysis,keys,titles,artwork,startOf}=lesson(data);
+  if(id==='T1-018'){
+   // Learners get an unmarked comparison before each answer, even from a chapter jump.
+   const intro=scenes.filter(s=>s.chapter===0).map(s=>s.graphic);
+   const overview=scenes.filter(s=>s.chapter===1).map(s=>s.graphic);
+   assert.deepEqual(intro.slice(0,3).map(g=>g.reveal),['titles','keys','total']);
+   for(const g of intro.filter(g=>g.type==='wheels')){
+    assert.deepEqual(g.ids,[0,1,2]);
+    assert.equal(g.focus,null);
+   }
+   assert.equal(intro[3].type,'scope');
+   assert.equal(intro[3].place,'the USA');
+   assert.deepEqual(overview.slice(0,4).map(g=>g.focus),[null,'max','max','max']);
+   assert.deepEqual(overview.slice(2,4).map(g=>g.group),['pair','exception']);
+   const low=overview.findIndex(g=>g.focus==='min');
+   assert(low>0&&overview[low-1].focus===null);
+   for(const [g,answers] of [[overview[1],['43%','37%','42%']],[overview[low],['14%','16%','16%']]]){
+    assert(g.stagger>0);
+    const html=artwork(g);
+    assert.deepEqual([...html.matchAll(/class="ml-digit">([^<]+)/g)].map(m=>m[1]),answers);
+   }
+   assert.match(artwork(overview[low]),/data-focus="0,3"/);
+   assert.match(artwork(overview[low]),/並列最低/);
+  }
   assert.equal(data.categories.length,keys.length);
   assert.equal(data.panels.length,titles.length);
   assert.deepEqual([...new Set(scenes.flatMap(s=>s.pages))].sort((a,b)=>a-b),analysis.map((_,i)=>i));

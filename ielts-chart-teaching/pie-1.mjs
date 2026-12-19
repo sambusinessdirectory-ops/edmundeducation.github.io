@@ -1,14 +1,18 @@
-import {course,scene,look,pies,bars,within,across,word,phrase,line,read} from './pie-course.mjs?v=1';
+import {course,scene,look,pies,bars,within,across,word,phrase,line,read} from './pie-course.mjs?v=2';
 import {paragraphs,analysis} from './pie-1-text.mjs?v=1';
 const all=[0,1,2];
+const survey=reveal=>({...pies(all),reveal});
+const extremes=focus=>({...pies(all,focus),stagger:430});
+const compareLeaders=group=>({...pies(all,'max'),group});
 export const lesson=course({
  number:1,paragraphs,analysis,keys:['早餐','午餐','晚餐','零食'],titles:['Sodium','Saturated fat','Added sugar'],
  blocks:[
  [
   ['讀題',[8,9],
-   scene('一張圖代表一種營養素',pies(all),'先讀三個圖名。每個圓代表美國人攝取該種營養素的總量。'),
-   look('把一天的鈉分給四個餐次',pies([0]),'沿圓周讀四個比例。早餐、午餐、晚餐和零食合計 100%。'),
-   look('晚餐在三幅圖中各佔多少？',pies(all,2),'固定晚餐，逐圖讀出佔比。每幅圖的總量不同，三個比例要分開看。')],
+   scene('三幅圖分別展示甚麼？',survey('titles'),'依次讀出三個圖名，找出題目中的三種營養素。'),
+   scene('三幅圖都包括哪四個餐次？',survey('keys'),'對照圖例。早餐、午餐、晚餐和零食在三幅圖中各有固定的顏色。'),
+   scene('每幅圖的 100% 代表甚麼？',survey('total'),'每個圓代表一種營養素的總攝取量。圖內四個餐次的百分比合計為 100%。'),
+   scene('找出引言要交代的資料',{type:'scope',place:'the USA'},'從圖名找出三種營養素，從圖例找出四個餐次，再從題目找出地點。')],
   ['改寫題目',[8,9],
    scene('交代圖表數目和比較動作',word('The charts below show','The three pie charts compare','compare','三個圓餅圖比較'),'數清圖表，再用 compare 引出比較對象。',0),
    scene('把百分比改寫成佔比',word('the average percentages','the average shares','shares','平均所佔比例'),'在 shares of 後列出三種營養素，讓讀者知道每張圖量度甚麼。'),
@@ -17,21 +21,23 @@ export const lesson=course({
    scene('用攝取動作連接餐次',word('typical meals in the USA','consumed','consumed','攝入的'),'把 consumed 放在三種營養素之後，接上進食時段和地點。'),
    scene('把三張圖合成一句',line(0,'average shares','consumed'),'讀一次引言，核對三種營養素、四個餐次和地點。')]
  ],[
-  ['概述一 · 找出首位',11,
-   look('哪個餐次佔鈉最多？',pies([0],2),'晚餐佔 43%，高於午餐的 29%。先圈出最大的扇形。'),
-   look('飽和脂肪的首位相同嗎？',pies([0,1],2),'晚餐在兩圖都排第一。把鈉和飽和脂肪放進同一句。',1),
-   look('把兩個第一名合寫',phrase(1,2,'the main contributor','main','主要來源'),'用 main 指出排名。37% 已是最大份額，無須超過一半。')],
-  ['概述一 · 找出例外',12,
-   look('添加糖由哪個餐次領先？',pies([2],3),'零食佔 42%，晚餐佔 23%。把主語從 dinner 換成 snacks。',[1,'whereas snacks']),
-   look('並排核對三個首位',pies(all,'max'),'首兩圖由晚餐領先，第三圖由零食領先。把轉折放在第三項之前。'),
-   scene('用一個連接詞換主語',word('dinner   /   snacks','whereas','whereas','而、相對地'),'在 whereas 後寫 snacks，再指出它在添加糖中排第一。'),
+  ['概述一 · 找出首位',[11,12],
+   look('逐圖找出最大的扇形',pies(all),'先看每幅圖中哪一塊最大，再用圖例核對百分比。記下三個餐次，看看哪個重複出現。'),
+   look('各圖佔比最高的是哪個餐次？',extremes('max'),'逐圖核對最高值。鈉為 43%，飽和脂肪為 37%，添加糖為 42%。'),
+   look('哪兩幅圖的首位相同？',compareLeaders('pair'),'鈉和飽和脂肪都以晚餐佔比最高，可以合寫。',1)],
+  ['概述一 · 找出例外',[11,12],
+   look('哪一幅圖的首位不同？',compareLeaders('exception'),'添加糖以零食佔比最高。用零食的 42% 對照晚餐的 23%。',[1,'whereas snacks']),
+   look('兩項都居首，怎樣合寫？',word('Dinner · Sodium 43% · Saturated fat 37%','the main contributor','main','主要來源'),'43% 和 37% 在各自的圖中都排第一。用 main 表示佔比最大，無須超過一半。'),
+   scene('用 whereas 帶出例外',word('dinner   /   snacks','whereas','whereas','而、相對地'),'先寫晚餐在哪兩項居首，再用 whereas 引出零食在添加糖中佔比最高。'),
    scene('先合併，再轉折',line(1,'main contributor','whereas'),'讀到 whereas 時停一停，確認後半句換了餐次和營養素。')],
   ['概述二 · 分辨並列',13,
-   look('固定早餐，逐圖找最低值',pies(all,0),'早餐在三圖分別佔 14%、16% 和 16%。逐圖檢查有沒有同樣低的餐次。'),
+   look('再找每幅圖中最小的扇形',pies(all),'逐圖找出最低的百分比。如果有兩個餐次並列最低，兩個都要記下。'),
+   look('哪個餐次每次都佔最小份額？',extremes('min'),'早餐在三圖都佔最小份額。再看鈉的圖例，哪個餐次也佔 14%？'),
    look('鈉的最低值由誰並列？',bars(within(0,0,3),'gap','joint-smallest','並列最低'),'兩條線都停在 14%。加入 joint，保留早餐和零食並列的細節。',2),
    look('另外兩圖也並列嗎？',pies([1,2],0),'兩個 16% 都各自排末位。用 smallest，再補充鈉的並列情況。')],
   ['概述二 · 中間位置',14,
-   look('把午餐放回三個排名',pies(all,1),'午餐在鈉和飽和脂肪中排第二，在添加糖中排第三。',[2,'while lunch']),
+   look('哪個餐次從未排第一或最後？',pies(all),'列出各圖佔比最高和最低的餐次，再找出餘下的一個。'),
+   look('核對午餐在三幅圖中的名次',pies(all,1),'午餐在鈉和飽和脂肪中排第二，在添加糖中排第三。三次都居中。',[2,'while lunch']),
    look('第三名也在中間嗎？',bars(within(2,3,2,1,0),'list','an intermediate position','居於中間位置'),'19% 低於 42% 和 23%，高於 16%。用 intermediate 涵蓋兩種名次。'),
    scene('把名次寫成整體特徵',line(2,'joint-smallest','intermediate position'),'用 consistently 概括早餐，再用 while 轉到午餐。')],
   ['核對概述',[11,12,13,14],

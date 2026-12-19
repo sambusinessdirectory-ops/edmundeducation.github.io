@@ -288,3 +288,23 @@ body:has(#motion-five[open]){overflow:hidden}
 #motion-five .ml-notes [data-source-page]::before{content:'P. ' attr(data-source-page);display:block;font:700 12px/2 var(--sans);color:#337160;letter-spacing:.12em}
 #motion-five .ml-notes [lang=en]{font:500 21px/1.5 var(--book)}
 #motion-five .ml-notes .ml-zh{display:block;margin-top:5px;font-size:15px}
+
+/* Pie 1. Keep both leading dinners together across columns or stacked phone rows. */
+#motion-five .ml-scope{display:grid;gap:5cqh;max-width:100%;font:600 clamp(23px,min(4cqw,9cqh),60px)/1.18 var(--book);letter-spacing:-.035em;text-wrap:balance}
+#motion-five .ml-scope .ml-caption{margin-bottom:1.3cqh}
+#motion-five .ml-scope span{white-space:nowrap}
+#motion-five .ml-scope span+span::before{content:'· ';color:#628276}
+#motion-five .ml-collection[data-group]{position:relative;isolation:isolate}
+#motion-five .ml-collection[data-group]::before{content:'';position:absolute;inset:0 34% 0 0;border-radius:22px;background:#f5b33612;border:2px solid #c47b234d;z-index:-1}
+#motion-five .ml-collection[data-group=exception]::before{inset:0 0 0 68%;background:#9760d514;border-color:#7840ab59}
+#motion-five .ml-collection[data-group=pair] .ml-disc:last-child .ml-parts,
+#motion-five .ml-collection[data-group=exception] .ml-disc:not(:last-child) .ml-parts{opacity:.28}
+@container (max-width:650px){
+ #motion-five .ml-scope{gap:3cqh;font-size:clamp(18px,min(6.8cqw,6.8cqh),30px)}
+ #motion-five .ml-scope span+span::before{content:none}
+ #motion-five .ml-scope [lang=en]{display:grid;gap:.1em .7em}
+ #motion-five .ml-scope .ml-term:nth-child(2) [lang=en]{grid-template-columns:auto auto}
+ #motion-five .ml-collection[data-group] .ml-disc{padding-block:6px}
+ #motion-five .ml-collection[data-group]::before{inset:0 0 34%}
+ #motion-five .ml-collection[data-group=exception]::before{inset:68% 0 0}
+}
