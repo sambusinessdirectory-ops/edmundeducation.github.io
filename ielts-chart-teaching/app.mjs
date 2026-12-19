@@ -193,17 +193,17 @@ motion.id='motion-launch';
 motion.hidden=true;
 const pieLessons={
  'T1-018':()=>import('./pie-1.mjs?v=2'),
- 'T1-019':()=>import('./pie-2.mjs?v=1'),
- 'T1-020':()=>import('./pie-3.mjs?v=1'),
- 'T1-021':()=>import('./pie-4.mjs?v=1'),
- 'T1-023':()=>import('./pie-6.mjs?v=1')
+ 'T1-019':()=>import('./pie-2.mjs?v=2'),
+ 'T1-020':()=>import('./pie-3.mjs?v=2'),
+ 'T1-021':()=>import('./pie-4.mjs?v=2'),
+ 'T1-023':()=>import('./pie-6.mjs?v=2')
 };
 $('.chart-toolbar').before(pilot,motion);
 motion.onclick=async()=>{
  motion.disabled=true;
  try{
   const question=currentQuestion;
-  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=6'),pieLessons[question.id]?.()]);
+  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=7'),pieLessons[question.id]?.()]);
   if(currentQuestion!==question||motion.hidden||document.querySelector('#pie-five,#motion-five'))return;
   const data=reconstructions[question.id];
   openMotion(data.panels,module?null:()=>pilot.click(),module?.lesson(data));

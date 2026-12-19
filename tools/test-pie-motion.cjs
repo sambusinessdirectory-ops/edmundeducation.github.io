@@ -30,14 +30,28 @@ const base=process.env.PIE_URL||'http://localhost:8764';
   return require('fs').existsSync(path)?r.fulfill({path}):r.abort();
  });
  await p.goto(base+'/ielts-chart-teaching.html#T1-022');
- const {scenes}=await import('../ielts-chart-teaching/motion-story.mjs');
+ const {scenes,startOf}=await import('../ielts-chart-teaching/motion-story.mjs');
  const {essay,analysis}=await import('../ielts-chart-teaching/pie-five-text.mjs');
  const {chinese}=await import('../ielts-chart-teaching/motion-art.mjs');
  assert.equal(chinese.length,essay.length);
- assert.equal(scenes.length,58);
+ assert.equal(scenes.length,72);
+ assert.deepEqual(scenes.slice(0,3).map(s=>s.graphic.reveal),['titles','keys','total']);
+ for(const {graphic:g} of scenes.slice(0,3)){
+  assert.deepEqual(g.ids,[0,1,2,3]);
+  assert.equal(g.age,null);
+ }
+ assert.equal(scenes[3].graphic.type,'brief');
+ const first=scenes.slice(startOf(3),startOf(4)).map(s=>s.graphic);
+ assert.deepEqual(first.map(g=>g.type),['pies','scan','scan','pies','pies','compare']);
+ assert.deepEqual(first[0].ids,[0,1,2,3]);
+ assert.equal(first[0].age,null);
+ assert.equal(first[1].rule,undefined);
+ assert.equal(first[2].rule,'largest');
+ assert.equal(scenes[startOf(6)].graphic.age,null);
+ assert.equal(scenes[startOf(12)].graphic.age,null);
  assert.doesNotMatch(JSON.stringify(scenes),/四張圖，先看哪裏|顏色代表甚麼|哪個年份屬於預測|交代清楚/);
- for(const i of [8,9,10,11])assert.match(scenes[i].title,/靜態分析/);
- for(const i of [15,19,20])assert.match(scenes[i].title,/動態分析/);
+ for(const s of scenes.filter(s=>[3,4,10,12].includes(s.step)))assert.match(s.title,/靜態分析/);
+ for(const s of scenes.filter(s=>[5,6,7,11,14].includes(s.step)))assert.match(s.title,/動態分析/);
  assert.doesNotMatch(JSON.stringify([analysis,scenes]),/不是|而是/);
  await p.click('#motion-launch');
  const d=p.locator('#motion-five');
@@ -57,9 +71,10 @@ const base=process.env.PIE_URL||'http://localhost:8764';
  await d.locator('[data-do="play"][aria-label="暫停"]').waitFor();
  await d.locator('.ml-speed').selectOption('2');
  await click('auto');
- await p.waitForFunction(()=>document.querySelector('#motion-five .ml-index span').textContent.includes('02 / 58'),null,{timeout:12000});
+ await p.waitForFunction(total=>document.querySelector('#motion-five .ml-index span').textContent.includes('02 / '+total),scenes.length,{timeout:12000});
  await click('auto');
  await d.locator('.ml-topic select').selectOption('5');
+ await click('next');
  await p.waitForTimeout(1700);
  assert.equal(await d.locator('.ml-digit').first().textContent(),'37.0%');
  await p.keyboard.press('ArrowLeft');
@@ -71,7 +86,7 @@ const base=process.env.PIE_URL||'http://localhost:8764';
  for(const [width,height] of [[1280,850],[1440,750],[820,1030],[390,844],[320,650],[768,530]]){
   await p.setViewportSize({width,height});
   await d.locator('nav button').first().click();
-  for(let n=0;n<58;n++){
+  for(let n=0;n<scenes.length;n++){
    const info=await d.evaluate((dialog,n)=>{
     if(n)dialog.querySelector('[data-do="next"]').click();
     const overflow=[...dialog.querySelectorAll('nav,header,footer,.ml-scroll,.ml-stage,.ml-disc,.ml-pair,.ml-wheels,.ml-keyword,.ml-line,.ml-comparison,.ml-contrast,.ml-ranking')].filter(el=>el.clientWidth&&el.scrollWidth>el.clientWidth+2).map(el=>[el.className||el.tagName,el.scrollWidth-el.clientWidth]);
@@ -87,11 +102,15 @@ const base=process.env.PIE_URL||'http://localhost:8764';
    assert.equal(info.title,scenes[n].title);
    assert.ok(info.bilingual);
    const g=scenes[n].graphic;
+   if(g.type==='scan'&&g.rule){
+    const values=await d.locator('tr.is-match .ml-result').allTextContents();
+    assert.deepEqual(values,{largest:['35.8'],fall:['−2.8','−15.4'],rise:['+18.2']}[g.rule]);
+   }
    if(g.type==='line')assert.deepEqual(info.zh,[chinese[g.id]]);
    if(g.type==='read')assert.equal(info.zh.join(''),chinese.slice(g.start,g.end).join(''));
    assert.ok(info.zh.every(t=>t&&!t.includes('undefined')));
    if(info.overflow.length||info.clipped.length)failures.push({width,n,...info});
-   if(process.env.CAPTURE&&[1280,390].includes(width)&&[0,2,8,11,14,32,33,34,35,36,37,39,51,53,57].includes(n))await p.screenshot({path:'/tmp/ml-'+width+'-'+n+'.png'});
+   if(process.env.CAPTURE&&[1280,390].includes(width)&&[0,2,3,9,10,11,24,25,29,32,42,50,56,67,71].includes(n))await p.screenshot({path:'/tmp/ml-'+width+'-'+n+'.png'});
   }
   // The Overview bookmark must survive replay and movement across multiple graphics.
   await d.locator('nav button').last().click();
@@ -106,17 +125,20 @@ const base=process.env.PIE_URL||'http://localhost:8764';
   await click('replay');
   await click('prev');
   await back.click();
-  assert.equal(await d.locator('h2').textContent(),scenes[53].title);
+  assert.equal(await d.locator('h2').textContent(),scenes[startOf(15)+1].title);
   assert.ok(await excerpt.evaluate(el=>el===document.activeElement&&el.classList.contains('ml-returned')));
   assert.equal(await back.isVisible(),false);
-  await d.locator('[data-scene="57"]').click();
+  await d.locator('[data-scene="'+(scenes.length-1)+'"]').click();
  }
  if(failures.length)console.log(failures.length,JSON.stringify(failures.slice(0,5)),JSON.stringify(failures.slice(-3)));
  assert.equal((await d.locator('.ml-reading p').allTextContents()).join(' '),essay.join(' '));
  const links=d.locator('[data-evidence]');
+ assert.equal(await links.count(),16);
+ const expected=['line','compare','pies','type','pies','pies','half','compare','rank','pies','pies','pies','line','phrase','compare','pies'];
  for(const link of await links.all()){
   const target=await link.getAttribute('data-evidence');
   await link.click();
+  assert.equal(await d.locator('.ml-stage').getAttribute('data-scene'),expected.shift());
   const [step,part]=target.split(',').map(Number);
   assert.equal(await d.locator('h2').textContent(),scenes.find(s=>s.step===step&&s.part===part).title);
   await click('return');
@@ -135,6 +157,6 @@ const base=process.env.PIE_URL||'http://localhost:8764';
  assert.equal(await p.locator('#motion-launch').isVisible(),false);
  assert.deepEqual(errors,[]);
  assert.equal(failures.length,0);
- console.log('PASS: all 58 scenes, 6 sizes, controls, evidence and classic mode.');
+ console.log('PASS: all 72 scenes, 6 sizes, controls, evidence and classic mode.');
  }finally{await browser.close()}
 })()

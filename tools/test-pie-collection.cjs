@@ -63,6 +63,32 @@ const base=process.env.PIE_URL||'http://localhost:8764';
    }
    assert.match(artwork(overview[low]),/data-focus="0,3"/);
    assert.match(artwork(overview[low]),/並列最低/);
+  }else{
+   const intro=scenes.filter(s=>s.chapter===0).map(s=>s.graphic);
+   const overview=scenes.filter(s=>s.chapter===1).map(s=>s.graphic);
+   assert.deepEqual(intro.slice(0,3).map(g=>g.reveal),['titles','keys','total']);
+   assert.equal(intro[3].type,'brief');
+   for(const g of [...intro.slice(0,3),overview[0]]){
+    assert.equal(g.type,'wheels');
+    assert.deepEqual(g.ids,data.panels.map((_,i)=>i));
+    assert.equal(g.focus,null);
+   }
+   for(const chapter of [2,3]){
+    const g=scenes.find(s=>s.chapter===chapter).graphic;
+    assert(g.focus===null||g.type==='scan'&&!g.rule);
+   }
+   if(num!=='3')assert.equal(overview[1].focus,'max');
+   if(num==='2'){
+    for(const leader of [0,2]){
+     const g=overview.find(g=>g.leader===leader);
+     assert.equal(artwork(g).split('ml-leader').length-1,leader===0?4:2);
+    }
+   }
+   const matches={3:{rise:[3,4,5],lastTie:[0,1,2],flat:[2]},4:{largest:[0],highest:[3],twice:[2,4]},6:{steadyFall:[3],sameStart:[1,2]}};
+   for(const [rule,expected] of Object.entries(matches[num]||{})){
+    const html=artwork(scenes.find(s=>s.graphic.rule===rule).graphic);
+    assert.deepEqual([...html.matchAll(/<tr class="age(\d+) is-match"/g)].map(m=>+m[1]),expected);
+   }
   }
   assert.equal(data.categories.length,keys.length);
   assert.equal(data.panels.length,titles.length);
