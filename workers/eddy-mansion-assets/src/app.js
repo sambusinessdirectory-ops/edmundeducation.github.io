@@ -48,7 +48,7 @@ canvas.addEventListener('wheel',e=>{
  if(!game?.active||plan.open||e.ctrlKey)return
  e.preventDefault();game.zoom(e.deltaY*(e.deltaMode?14:1))
 },{passive:false})
-import {houseSteps,roomsInView,links} from './model.js'
+import {houseSteps,roomsInView,planView,links} from './model.js'
 import {bindBake} from './atlas.js'
 import {baked} from './resources.js'
 import {loadScene,thumbs,promote} from './delivery.js'
@@ -374,8 +374,9 @@ function update(t){
       spinButton.title=title;spinButton.setAttribute('aria-label',title)
     }
     drawer.update()
+    const sight=planView(camera,at)
     if(!streamed){
-      const ids=roomsInView(camera,at)
+      const ids=sight.ids
       if(!pending){
        const unlit=missing(ids)
        if(unlit.length){
@@ -392,11 +393,11 @@ function update(t){
       if(pending){requestAnimationFrame(tick);return}
     }
     precise=false
-    const visible=roomsInView(camera,at)
+    const visible=sight.ids
     game.others(dt,pose,visible)
     marks(dt,pose,visible,game.life.showBooks)
     actionsUI.update()
-    render(renderer,camera,at)
+    render(renderer,camera,at,sight)
     actionsUI.track(camera)
     identify()
     dirty=false

@@ -54,7 +54,7 @@ function here(x,y,z,r,fn){
   fn();transform=parent
 }
 function point(x,y,z){return new V(x,y,z).applyMatrix4(transform)}
-function mat(k){if(!/^[a-f0-9]{6}[0-9]{1,3}$/.test(k))throw Error("Bad finish "+k);return [parseInt(k.slice(0,2),16)/255,parseInt(k.slice(2,4),16)/255,parseInt(k.slice(4,6),16)/255,+k.slice(6)]}
+function mat(k){if(!/^[a-f0-9]{6}[0-9]{1,3}$/.test(k))throw Error("Bad finish "+k);return [parseInt(k.slice(0,2),16),parseInt(k.slice(2,4),16),parseInt(k.slice(4,6),16),+k.slice(6)]}
 function start(id,bounds=areas[id],base=0,height=4.18){
   const [x,X,z,Z]=bounds
   const aoMap=tex.grain
@@ -62,32 +62,39 @@ function start(id,bounds=areas[id],base=0,height=4.18){
   zone={id,bounds,base,height,sparks:[],sources:[],ao:aoMap,lamps:lights(),daylight:lights().slice(0,5)}
   reset()
 }
-function reset(){buf={p:[],n:[],c:[],uv:[],k:[],i:[],boards:[],rects:[],folds:[],drinks:[]}}
+const needsCutout=k=>k===112||k===139||k===141||k===142
+function reset(){buf={p:[],n:[],c:[],uv:[],i:[],rects:[],folds:[],drinks:[],cutout:false}}
 function flush(reflect=false){
   if(!buf.i.length)return
   const geometry=new T.BufferGeometry()
-  for(const [name,key,count] of [['position','p',3],['normal','n',3],['color','c',3],['uv','uv',2],['style','k',1]])
+  for(const [name,key,count] of [['position','p',3],['normal','n',3],['uv','uv',2]])
     geometry.setAttribute(name,new T.Float32BufferAttribute(buf[key],count))
+  // Store the exact three colour bytes and finish ID directly in one
+  // aligned attribute. Avoid allocating a second float copy of the house.
+  geometry.setAttribute('style',new T.Uint8BufferAttribute(buf.c,4,true))
   if(buf.drinks.length){
-    const items=new Uint8Array(buf.k.length)
+    const items=new Uint8Array(buf.p.length/3)
     for(const [idx,n,slot] of buf.drinks)items.fill(slot,idx,idx+n)
     geometry.setAttribute('goblet',new T.Uint8BufferAttribute(items,1))
   }
-  if(isHeritage(zone.id))geometry.setAttribute('boardUV',new T.Float32BufferAttribute(buf.boards,2))
   geometry.setIndex(buf.i)
   if(buf.folds.length){
-    const cloth=new Float32Array(4*buf.k.length)
+    const cloth=new Float32Array(4*(buf.p.length/3))
     for(const [idx,delta,x,y,z] of buf.folds)cloth.set([x,y,z,delta],idx*4)
     geometry.setAttribute('fold',new T.BufferAttribute(cloth,4))
   }
   const args={...tex,...maps,lightmap:zone.ao,hasLightmap:false,roomProbe:null,hasProbe:false,ao:zone.ao,bounds:new T.Vector4(...zone.bounds),levels:new T.Vector2(zone.base,zone.base+zone.height),
     lamps:zone.lamps,daylight:zone.daylight,mirror:reflect?target.texture:zone.ao,shiny:reflect,screen}
   const uniforms=Object.fromEntries(Object.entries(args).map(([k,value])=>[k,{value}]))
-  const mesh=new T.Mesh(geometry,new T.ShaderMaterial({vertexShader:vs,fragmentShader:fs,vertexColors:true,uniforms,side:T.FrontSide}))
+  const mesh=new T.Mesh(geometry,new T.ShaderMaterial({vertexShader:vs,fragmentShader:fs,uniforms,side:T.FrontSide}))
   if(buf.folds.length){mesh.material.defines={CURTAINS:1};mesh.frustumCulled=false}
   if(buf.drinks.length){
     mesh.material.defines={...mesh.material.defines,DRINKS:1};uniforms.taken={value:taken}
   }
+  // Most batches are solid. Keep discard out of their shader entirely so
+  // tile GPUs can reject covered fragments before evaluating the finishes.
+  if(buf.cutout)
+    mesh.material.defines={...mesh.material.defines,CUTOUT:1}
   if(isHeritage(zone.id)){
     mesh.userData.rects=buf.rects
     mesh.userData.sources=zone.sources
@@ -136,7 +143,8 @@ function lightHalos(){
 function emit(shape,x,y,z,w,h,d,k,q){
   m.compose(v.set(x,y,z),q||quat.identity(),n.set(w,h,d)).premultiply(transform)
   nm.getNormalMatrix(m)
-  const a=shape.attributes,p=a.position,count=p.count,offset=buf.k.length,[r,g,b,t]=mat(k)
+  const a=shape.attributes,p=a.position,count=p.count,offset=buf.p.length/3,[r,g,b,t]=mat(k)
+  if(needsCutout(t))buf.cutout=true
   if(carried)buf.drinks.push([offset,count,carried.index])
   if(t===9||t===137||t===139){
     const c=new V().setFromMatrixPosition(m)
@@ -148,11 +156,13 @@ function emit(shape,x,y,z,w,h,d,k,q){
   if(fine&&(shape===geo.box||shape===geo.face))buf.rects.push([offset,count])
   const shift=(offset*.132739)%1,ori=w>h&&w>=d?0:h>d?1:2
   for(let i=0;i<count;i++){
-    if(fine){
+    // Walnut uses oriented grain coordinates exclusively. Reuse the same
+    // full-precision UV pair as all other finishes instead of storing both.
+    if(t===1){
       const X=p.getX(i)*w,Y=p.getY(i)*h,Z=p.getZ(i)*d
       const u=ori===0?X:ori===1?Y:Z,other=ori===0?Y+Z:ori===1?X+Z:X+Y
-      buf.boards.push(other*.62+shift,u*.426+shift*.5)
-    }
+      buf.uv.push(other*.62+shift,u*.426+shift*.5)
+    }else buf.uv.push(a.uv?.getX(i)||0,a.uv?.getY(i)||0)
     v.fromBufferAttribute(p,i).applyMatrix4(m);n.fromBufferAttribute(a.normal,i).applyNormalMatrix(nm)
     if(fabric){
       const {item:o,side,u}=fabric
@@ -164,12 +174,11 @@ function emit(shape,x,y,z,w,h,d,k,q){
       const sway=.034*Math.sin((t||0)*49+v.y*2.1)
       buf.folds.push([offset+i,o.index+1,dx*o.right.x+sway*o.inward.x,0,dx*o.right.z+sway*o.inward.z])
     }
-    buf.p.push(v.x,v.y,v.z);buf.n.push(n.x,n.y,n.z);buf.c.push(r,g,b);buf.k.push(t)
-    buf.uv.push(a.uv?.getX(i)||0,a.uv?.getY(i)||0)
+    buf.p.push(v.x,v.y,v.z);buf.n.push(n.x,n.y,n.z);buf.c.push(r,g,b,t)
   }
   if(shape.index)for(const j of shape.index.array)buf.i.push(offset+j)
   else for(let j=0;j<count;j++)buf.i.push(offset+j)
-  if(buf.k.length>175000)flush()
+  if(buf.p.length>3*175000)flush()
 }
 function box(x,y,z,w,h,d,k,angle=0){emit(geo.box,x,y,z,w,h,d,k,angle?quat.setFromAxisAngle(up,angle):null)}
 function face(x,y,z,w,h,k,flat=false){
@@ -349,13 +358,11 @@ export function* houseSteps(strict=false,compact=false){
   setupLighting(batches,bulbs,drapes);yield 11
   if(typeof window!=='undefined'){
     // Preserve full precision for positions, light coordinates and grain direction.
-    // Vertex tints and finish indices are already exact 8-bit quantities.
+    // Bounds are computed before compact GPU uploads release CPU arrays.
     for(let mesh of batches){
       const g=mesh.geometry,a=g.attributes
-      g.setAttribute('color',new T.Uint8BufferAttribute(Uint8Array.from(a.color.array,c=>Math.round(255*c)),3,true))
-      g.setAttribute('style',new T.Uint8BufferAttribute(a.style.array,1))
       g.setAttribute('normal',new T.Int16BufferAttribute(Int16Array.from(a.normal.array,c=>Math.round(c*32767)),3,true))
-      if(!floorMeshes.includes(mesh)&&!a.fold)indexBatches(mesh)
+      if(!floorMeshes.includes(mesh))indexBatches(mesh)
       // The static house has no deformations. Keep draw ranges and bounds for
       // culling, releasing duplicate CPU vertex arrays after GPU upload on mobile.
       if(compact){
@@ -382,34 +389,64 @@ const portal=doors.map(([x,z,axis,w,f])=>{
 // One reflection probe per lit room, including the upper gallery in the hall.
 // Index short runs of triangles once. Reusing the original vertex and index
 // buffers keeps adjacent pieces continuous when a doorway clips a distant room.
+const rangeSize=3*512
 function indexBatches(mesh){
   const g=mesh.geometry,points=g.attributes.position.array,indices=g.index.array
-  const ranges=[],size=3*2048
+  const ranges=[],size=rangeSize
+  const folds=g.attributes.fold?.array
+  const cutouts=mesh.material.defines.CUTOUT&&g.attributes.style.array
+  let segment=0
   for(let start=0;start<indices.length;start+=size){
     const end=Math.min(indices.length,start+size)
     let x=Infinity,y=x,z=x,X=-x,Y=X,Z=X
+    let material=+!!cutouts
     for(let i=start;i<end;i++){
       const a=3*indices[i],u=points[a],v=points[a+1],w=points[a+2]
       x=Math.min(x,u);y=Math.min(y,v);z=Math.min(z,w)
       X=Math.max(X,u);Y=Math.max(Y,v);Z=Math.max(Z,w)
+      // A curtain only moves between the two rail positions plus a small
+      // vertical flutter. Include its complete sweep, not the whole room.
+      const j=4*indices[i]
+      if(material){
+        const k=cutouts[j+3]
+        if(needsCutout(k))material=0
+      }
+      if(folds&&folds[j+3]){
+        const U=u+folds[j],V=v+folds[j+1],W=w+folds[j+2]
+        x=Math.min(x,U);y=Math.min(y,V-.026);z=Math.min(z,W)
+        X=Math.max(X,U);Y=Math.max(Y,V+.026);Z=Math.max(Z,W)
+      }
     }
     const box=new T.Box3(new V(x,y,z),new V(X,Y,Z)).expandByScalar(.017)
-    ranges.push({start,count:end-start,box})
+    if(ranges.length&&ranges[ranges.length-1].material!==material)segment++
+    ranges.push({start,count:end-start,box,material,segment})
   }
   mesh.userData.ranges=ranges
+  mesh.userData.runs=[]
   mesh.userData.materials=[mesh.material]
+  if(cutouts){
+    // Only the runs with round cut-outs or fire require fragment discard.
+    // Both variants follow the same lights, drinks, curtains and probes.
+    const defines={...mesh.material.defines}
+    delete defines.CUTOUT
+    mesh.userData.materials.push(new T.ShaderMaterial({defines,vertexShader:vs,
+      fragmentShader:fs,uniforms:mesh.material.uniforms,side:T.FrontSide}))
+  }
 }
 function clipRanges(mesh,volume){
   const g=mesh.geometry
   if(!mesh.userData.ranges)return
   g.clearGroups()
+  const pool=mesh.userData.runs
   let run
   for(const r of mesh.userData.ranges){
     if(!volume.intersectsBox(r.box))continue
-    if(run&&run.start+run.count===r.start)run.count+=r.count
+    // Bridge a single gap rather than issuing many tiny calls on WebKit.
+    if(run&&r.segment===run.segment&&r.start-run.start-run.count<=rangeSize)run.count=r.start+r.count-run.start
     else{
-      g.addGroup(r.start,r.count,0)
-      run=g.groups[g.groups.length-1]
+      run=pool[g.groups.length]??={}
+      run.materialIndex=r.material;run.segment=r.segment
+      run.start=r.start;run.count=r.count;g.groups.push(run)
     }
   }
   if(g.groups.length===0)mesh.visible=false
@@ -454,7 +491,7 @@ export function captureInteriors(renderer,selection){
 // for arches and for the near plane, and still sees through multiple openings.
 const reference=typeof REFERENCE_RENDER!=='undefined'&&REFERENCE_RENDER
 const frustum=new T.Frustum(),pv=new M(),corner=new V(),whole=[-1,-1,1,1]
-function throughDoors(camera,id){
+function throughDoors(camera,id,aperture=whole){
   pv.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse)
   frustum.setFromProjectionMatrix(pv)
   const windows=portal.map(box=>{
@@ -485,9 +522,9 @@ function throughDoors(camera,id){
       enter(key===a?b:a,[x0,y0,x1,y1],used|(1<<i),depth+1)
     }
   }
-  enter(id,whole,0,0)
+  enter(id,aperture,0,0)
   for(let [i,box] of portal.entries())if(box.distanceToPoint(camera.position)<.69)
-    for(const key of links[i])if(!visible.has(key))enter(key,whole,1<<i,1)
+    for(const key of links[i])if(!visible.has(key))enter(key,aperture,1<<i,1)
   for(const info of visible.values()){
     const cut=info.volume=frustum.clone()
     const e=pv.elements,q=info.region
@@ -518,35 +555,89 @@ function reflectedCamera(camera){
  mirrorCam.updateMatrixWorld(true)
  return mirrorCam
 }
-export function roomsInView(camera,pose){
- camera.updateMatrixWorld()
- const location=areaAt(pose)
- const id=location==='steps'||location==='gallery'?'hall':location
- const ids=new Set(throughDoors(camera,id).keys())
- if(abs(pose.x)<9&&pose.z>-6.5&&ids.has('hall'))
-  for(const k of throughDoors(reflectedCamera(camera),'hall').keys())ids.add(k)
- return ids
+// Only the marble in the hall samples the mirror. Project its quadrilateral,
+// clipping the edges in homogeneous coordinates before dividing by w. This
+// also works with a shifted lens, or when standing directly above the floor.
+const floorCorners=Array.from({length:4},()=>new T.Vector4())
+const hit=new T.Vector4()
+function mirrorWindow(region){
+  const [left,right,back,front]=areas.hall
+  const p=floorCorners
+  p[0].set(left,0,back,1).applyMatrix4(pv)
+  p[1].set(left,0,front,1).applyMatrix4(pv)
+  p[2].set(right,0,front,1).applyMatrix4(pv)
+  p[3].set(right,0,back,1).applyMatrix4(pv)
+  let l=Infinity,r=-Infinity,b=Infinity,t=-Infinity
+  function add(v){
+    const x=v.x/v.w,y=v.y/v.w
+    l=Math.min(l,x);r=Math.max(r,x);b=Math.min(b,y);t=Math.max(t,y)
+  }
+  for(let i=0;i<4;i++){
+    const a=p[i],d=p[(i+1)%4],u=a.z+a.w,v=d.z+d.w
+    if(u>=0)add(a)
+    if((u<0)!==(v<0))add(hit.lerpVectors(a,d,u/(u-v)))
+  }
+  l=Math.max(l,region[0],-1);r=Math.min(r,region[2],1)
+  b=Math.max(b,region[1],-1);t=Math.min(t,region[3],1)
+  if(l>=r||b>=t)return null
+  // Mirror lookup flips Y. Leave a generous border for waviness and filtered
+  // mip levels so that a moving camera never reveals a cropped reflection.
+  const padX=.012+40/Math.max(1,target.width),padY=.012+40/Math.max(1,target.height)
+  return [Math.max(-1,l-padX),Math.max(-1,-t-padY),Math.min(1,r+padX),Math.min(1,-b+padY)]
 }
-export function render(renderer,camera,pose){
-  renderer.getDrawingBufferSize(screen)
-  const {x,z}=camera.position
-  const central=abs(x)<9&&z>-6.5
+// Share one set of portal tests between streaming, residents and drawing.
+export function planView(camera,pose){
   camera.updateMatrixWorld()
   const location=areaAt(pose)
   const id=location==='steps'||location==='gallery'?'hall':location
-  const visible=throughDoors(camera,id)
-  if(central&&visible.has("hall")){
+  const visible=throughDoors(camera,id),ids=new Set(visible.keys())
+  const {x,z}=camera.position
+  const aperture=abs(x)<9&&z>-6.5&&visible.has('hall')&&
+    (reference?whole:mirrorWindow(visible.get('hall').region))
+  const reflection=aperture?throughDoors(reflectedCamera(camera),'hall',aperture):null
+  if(reflection)for(const k of reflection.keys())ids.add(k)
+  return {visible,reflection,ids}
+}
+export function roomsInView(camera,pose){return planView(camera,pose).ids}
+
+// A skinned mesh's original bounds describe its bind pose. Test the complete
+// moving figure once per camera instead, leaving animation and navigation live.
+const envelope=new T.Box3()
+function drawPass(renderer,camera,visible,reflected){
+  show(visible,reflected)
+  const hidden=[]
+  const field=visible.values().next().value.volume
+  const family=scene.children.find(m=>m.name==='Family')
+  if(!reference&&family?.visible)for(const group of family.children){
+    const {resident,radius,room}=group.userData
+    if(!resident||!radius||!group.visible)continue
+    const {x,y,z}=group.position
+    envelope.min.set(x-radius,y-.43,z-radius)
+    envelope.max.set(x+radius,y+2.92,z+radius)
+    // An actor straddling a doorway can project into either room.
+    const crossing=portal.some((box,i)=>links[i].includes(room)&&box.intersectsBox(envelope))
+    const info=visible.get(room)
+    const volume=crossing?field:info?.volume
+    if(!volume?.intersectsBox(envelope)){
+      group.visible=false
+      hidden.push(group)
+    }
+  }
+  try{renderer.render(scene,camera)}
+  finally{for(const group of hidden)group.visible=true}
+}
+export function render(renderer,camera,pose,view=planView(camera,pose)){
+  renderer.getDrawingBufferSize(screen)
+  const {visible,reflection}=view
+  if(reflection){
     const w=Math.max(240,Math.round(Math.min(760,screen.x*.545))),h=Math.round(w*screen.y/screen.x)
     if(target.width!==w||target.height!==h)target.setSize(w,h)
-    reflectedCamera(camera)
-    show(throughDoors(mirrorCam,'hall'),true)
     renderer.setRenderTarget(target)
-    renderer.render(scene,mirrorCam)
-    renderer.setRenderTarget(null)
+    try{drawPass(renderer,mirrorCam,reflection,true)}
+    finally{renderer.setRenderTarget(null)}
   }
-  for(const m of floorMeshes)m.material.uniforms.shiny.value=central
-  show(visible)
-  renderer.render(scene,camera)
+  for(const m of floorMeshes)m.material.uniforms.shiny.value=!!reflection
+  drawPass(renderer,camera,visible,false)
 }
 
 // Shared construction tools used by the detailed rooms. All geometry is

@@ -5,7 +5,7 @@ export const vs=`
 attribute float goblet;
 uniform float taken[96];
 #endif
-attribute float style;
+attribute vec4 style;
 attribute vec4 circuit;
 uniform float dimmer[48];
 uniform vec3 roomPower;
@@ -14,14 +14,14 @@ varying vec3 power;
 attribute vec4 fold;
 uniform float drawn[16];
 #endif
-attribute vec2 boardUV,lightCoord;
+attribute vec2 lightCoord;
 uniform sampler2D lightmap;
 uniform bool hasLightmap;
 varying vec3 P,N,C,L;
-varying vec2 U,B,Q;
+varying vec2 U,Q;
 flat varying float K;
 void main(){
- P=position;N=normal;C=color;U=uv;B=boardUV;K=style;Q=lightCoord;
+ P=position;N=normal;C=style.rgb;U=uv;Q=lightCoord;K=style.w*255.;
  float f=dimmer[int(circuit.x)];
  float fill=mix(f,dimmer[int(circuit.y)],circuit.z/255.);
  float brightness=mix(roomPower.x,roomPower.y,smoothstep(3.9,5.,position.y));
@@ -33,7 +33,7 @@ void main(){
    P.y+=.025*sin(3.141593*power.z)*sin(6.*P.y+4.*P.x);
  }
  #endif
- L=vec3(.0);
+ L=vec3(0.);
  if(lightCoord.x<0.&&hasLightmap)L=textureLod(lightmap,abs(lightCoord),0.).rgb*2.;
  gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);
  #ifdef DRINKS
@@ -49,7 +49,7 @@ uniform bool shiny,hasLightmap,hasProbe;
 uniform samplerCube roomProbe;
 uniform sampler2D rugWeaveMap,vintageRunnerMap,printMap,detailMap;
 varying vec3 P,N,C,L;
-varying vec2 U,B,Q;
+varying vec2 U,Q;
 flat varying float K;
 float sq(float x){return x*x;}
 float sat(float x){return clamp(x,0.,1.);}
@@ -123,8 +123,8 @@ void main(){
   float gloss=.043,hard=42.;
   if(k==0||k==17)base*=.903+.174*tex.g;
   if(k==1){
-    vec3 wood=texture2D(walnutMap,B.yx).rgb;
-    vec3 trace=texture2D(patinaMap,B.xy).rgb;
+    vec3 wood=texture2D(walnutMap,U.yx).rgb;
+    vec3 trace=texture2D(patinaMap,U.xy).rgb;
     base*=vec3(.94,.92,.946)*(.028+wood.r*1.13+trace.r*.52+tex.x*.249);
     gloss=.269;hard=46.;
   }
@@ -178,7 +178,9 @@ void main(){
     base*=texture2D(libraryMap,cell(U,mod(j,16.)+(3.-floor(j/16.))*16.,vec2(16,4),.007)).rgb;
     gloss=.144;hard=28.;
   }
+  #ifdef CUTOUT
   if((k==112||k==141||k==142)&&length(U-.5)>.5)discard;
+  #endif
   if(k==141||k==142){
     if(k==141)base*=.71+.463*tex.b;
     else base*=.19+texture2D(walnutMap,tu*.44).rgb*.957+.316*tex.g;
@@ -224,6 +226,7 @@ void main(){
     gl_FragColor=vec4(mix(.28*shade*C,mix(C*vec3(1.095,.928,.785)*f*reed,vec3(1.,.953,.785),.351*f),power.x),1.);
     return;
   }
+  #ifdef CUTOUT
   if(k==139){
     if(power.x<.02)discard;
     float t=sat(U.y);
@@ -232,6 +235,7 @@ void main(){
     vec3 fire=mix(ember,vec3(1.,.946,.62),core*(1.-smoothstep(.03,.8,t)));
     gl_FragColor=vec4(power.x*fire*(1.-.317*t*t),1.);return;
   }
+  #endif
   if(k==138){gloss=.739;hard=93.;}
   vec3 diffuse=vec3(.55,.479,.438)+.13*n.y;
   if(hasLightmap)diffuse=Q.x<0.?L:texture2D(lightmap,Q).rgb*2.;
