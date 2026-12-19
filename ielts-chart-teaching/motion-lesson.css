@@ -208,3 +208,83 @@ body:has(#motion-five[open]){overflow:hidden}
  #motion-five nav button{min-height:28px}
 }
 @media(prefers-reduced-motion:reduce){#motion-five *{transition:none!important}}
+
+/* The collection keeps the pilot's type scale, lighting, transport and clock.
+   Category identity stays fixed when a row changes rank. */
+#motion-five .age3{--tone:#7346ae;--light:#c4a4ff}
+#motion-five .age4{--tone:#ac4145;--light:#ff9f91}
+#motion-five .age5{--tone:#106b7c;--light:#78d3e1}
+#motion-five:not([data-pie="5"]) .ml-stage{overflow:auto;align-items:safe center;overscroll-behavior:contain}
+#motion-five .ml-collection{display:grid;width:100%;height:100%;gap:2cqh 2cqw;grid-template-columns:minmax(0,1fr);grid-auto-rows:minmax(0,1fr)}
+#motion-five .count-2,#motion-five .count-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+#motion-five .count-3,#motion-five .count-6{grid-template-columns:repeat(3,minmax(0,1fr))}
+#motion-five .count-6{min-height:0}
+#motion-five .count-6 .ml-disc,#motion-five .count-4 .ml-disc{gap:0;padding:0;border-bottom:1px solid #18423420}
+#motion-five .ml-collection figcaption,#motion-five .ml-focused figcaption{font-size:clamp(18px,min(3.1cqw,7.5cqh),44px);white-space:normal;text-wrap:balance}
+#motion-five :is(.count-6,.count-4) figcaption{font-size:clamp(16px,min(2.4cqw,5.4cqh),30px)}
+#motion-five :is(.ml-collection,.ml-focused) .ml-labels{display:grid;grid-template-columns:repeat(2,auto);gap:3px 1.6cqw;font-size:clamp(14px,min(1.65cqw,4.1cqh),21px);line-height:1.45}
+#motion-five .keys-3 .ml-labels{grid-template-columns:repeat(3,auto);font-size:clamp(13px,min(1.45cqw,3.6cqh),19px);gap:.9cqw}
+#motion-five :is(.ml-collection,.ml-focused) .ml-labels span{justify-content:space-between;white-space:nowrap}
+#motion-five .ml-collection .ml-labels b,#motion-five .ml-focused .ml-labels b{font-size:.92em}
+#motion-five .ml-focused .ml-type{min-width:0}
+#motion-five .ml-focused .ml-keyword{font-size:clamp(26px,min(5.4cqw,12cqh),84px)}
+#motion-five:not([data-pie="5"]) .ml-type{min-width:0;grid-template-columns:minmax(0,1fr)}
+#motion-five:not([data-pie="5"]) .ml-keyword{overflow-wrap:anywhere}
+#motion-five:not([data-pie="5"]) .ml-chunk{max-width:100%}
+#motion-five .ml-equation{font:600 clamp(24px,min(4.4cqw,10cqh),68px)/1.35 var(--book);letter-spacing:-.035em}
+#motion-five .ml-term{display:inline-block;color:var(--tone)}
+#motion-five .ml-proof{display:block}
+#motion-five .ml-list{width:min(86%,870px);min-height:min-content}
+#motion-five .ml-list:not(.is-pair) .ml-bar{display:block}
+#motion-five .ml-list:not(.is-pair) .ml-bars{gap:2.4cqh}
+#motion-five .ml-list:not(.is-pair) .ml-bar>div:first-child{font-size:clamp(14px,min(2.35cqw,4.8cqh),30px)}
+#motion-five .ml-list:not(.is-pair) .ml-track{height:clamp(8px,2.9cqh,19px)}
+#motion-five .ml-list:is([data-rows="5"],[data-rows="6"]) .ml-bar>div:first-child{font-size:clamp(13px,min(2.2cqw,3.6cqh),22px)}
+#motion-five .ml-list .ml-track{position:relative}
+#motion-five .ml-list .ml-track:has(.ml-multiple) i{border-radius:20px 0 0 20px}
+#motion-five .ml-multiple{position:absolute;inset-block:0;transform-origin:left;border:1.5px dashed var(--tone);background:repeating-linear-gradient(-45deg,transparent 0 4px,var(--light) 4px 7px);border-radius:0 20px 20px 0}
+#motion-five .ml-list .ml-keyword,#motion-five .ml-series .ml-keyword{margin-top:3cqh;font-size:clamp(24px,min(5.6cqw,10cqh),74px)}
+#motion-five .ml-series{width:min(96%,125cqh,880px);font-family:var(--sans);font-weight:650}
+#motion-five .ml-series svg{display:block;fill:var(--forest);width:100%}
+#motion-five .ml-series .ml-source{font-size:clamp(16px,2.2cqw,28px)}
+#motion-five .ml-series .ml-keyword{font-family:var(--book)}
+@container (max-width:850px){
+ #motion-five .keys-3 .ml-labels span{display:grid;gap:1px;justify-items:center}
+ #motion-five .keys-3 .ml-labels{gap:1.5cqw;line-height:1.15;padding-bottom:4px}
+ #motion-five .ml-collection .ml-labels{font-size:14px}
+}
+@container (max-width:650px){
+ #motion-five .ml-collection{gap:2cqh 2cqw}
+ #motion-five .count-6,#motion-five .count-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #motion-five .count-6{min-height:0}
+ #motion-five .count-4{min-height:0}
+ #motion-five .count-3{grid-template-columns:100%}
+ #motion-five .count-3 .ml-disc{grid-template-columns:42% 58%;grid-template-rows:auto 1fr;gap:2px;padding:0}
+ #motion-five .count-3 svg{grid-row:1/3;grid-column:1}
+ #motion-five .count-3 figcaption{align-self:end}
+ #motion-five .count-3 .ml-labels{align-self:center}
+ #motion-five .ml-collection .ml-labels{gap:2px 3cqw;font-size:clamp(12px,3.4cqw,17px)}
+ #motion-five .ml-collection.count-2 .ml-labels{grid-template-columns:1fr;gap:2px;font-size:clamp(13px,3.8cqw,18px)}
+ #motion-five .ml-collection.count-2 .ml-labels span{display:flex;gap:2cqw}
+ #motion-five .ml-collection figcaption{font-size:clamp(15px,5.3cqw,22px)}
+ #motion-five .count-6 figcaption{font-size:clamp(14px,4.4cqw,20px)}
+ #motion-five .keys-3 .ml-labels{gap:1cqw}
+ #motion-five .ml-list{width:95%}
+ #motion-five .ml-list .ml-bar>div:first-child{font-size:clamp(13px,4.4cqw,22px);gap:7px}
+ #motion-five .ml-list .ml-bar .ml-age{font-size:1em}
+ #motion-five .ml-list .ml-difference{font-size:clamp(14px,4.4cqw,20px)}
+ #motion-five .ml-list .ml-keyword,#motion-five .ml-series .ml-keyword{font-size:clamp(24px,9cqw,42px)}
+ #motion-five .ml-proof{display:inline}
+ #motion-five .ml-focused .ml-keyword{font-size:clamp(25px,9cqw,43px)}
+ #motion-five:not([data-pie="5"]) .ml-chunk{display:inline-block;text-wrap:balance}
+}
+
+@container (max-width:370px){
+ #motion-five .count-3.keys-5 .ml-disc{grid-template-columns:32% minmax(0,1fr)}
+ #motion-five .count-3.keys-5 .ml-labels{column-gap:1.8cqw}
+ #motion-five .count-3.keys-5 .ml-labels b:before{margin-right:2px}
+}
+#motion-five .ml-notes [data-source-page]{font-size:17px;line-height:1.75;overflow-wrap:anywhere}
+#motion-five .ml-notes [data-source-page]::before{content:'P. ' attr(data-source-page);display:block;font:700 12px/2 var(--sans);color:#337160;letter-spacing:.12em}
+#motion-five .ml-notes [lang=en]{font:500 21px/1.5 var(--book)}
+#motion-five .ml-notes .ml-zh{display:block;margin-top:5px;font-size:15px}
