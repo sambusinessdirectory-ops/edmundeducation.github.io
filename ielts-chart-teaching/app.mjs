@@ -196,7 +196,7 @@ $('.chart-toolbar').before(pilot,motion);
 motion.onclick=async()=>{
  motion.disabled=true;
  try{
-  const {openMotion}=await import('./motion-lesson.mjs?v=2');
+  const {openMotion}=await import('./motion-lesson.mjs?v=3');
   if(!motion.hidden && !document.querySelector('#pie-five'))openMotion(reconstructions['T1-022'].panels,()=>pilot.click());
  }catch(error){console.error(error);notice('動態導學暫時未能載入，請再試。');}
  finally{motion.disabled=false;}

@@ -1,6 +1,6 @@
-import {chapters,steps,scenes,startOf} from './motion-story.mjs?v=2';
+import {chapters,steps,scenes,startOf} from './motion-story.mjs?v=3';
 import {analysis} from './pie-five-text.mjs?v=2';
-import {compose} from './motion-art.mjs?v=2';
+import {compose} from './motion-art.mjs?v=3';
 
 const icons={
  left:'M14 5l-7 7 7 7',right:'M10 5l7 7-7 7',close:'M6 6l12 12M6 18L18 6',
@@ -13,6 +13,7 @@ const icon=name=>`<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="t
 const pad=n=>String(n).padStart(2,'0');
 const markup=`
  <header><div class="ml-brand"><i></i><div>PIE CHART 05 <span>／ 動態導學</span></div></div>
+ <button data-do="return" hidden>${icon('left')}返回範文<span></span></button>
  <button data-do="analysis" aria-label="查看 Edmund Sir 完整分析">${icon('book')}<span>完整分析</span></button>
  <button data-do="classic" aria-label="切換到版本一">${icon('layers')}<span>版本一</span></button>
  <button data-do="expand" aria-pressed="false" aria-label="全螢幕">${icon('full')}</button>
@@ -22,7 +23,6 @@ const markup=`
   <div class="ml-topic">
    <label><select aria-label="選擇教學步驟">${steps.map(([name],i)=>`<option value="${i}">${pad(i+1)} / 16　${name}</option>`).join('')}</select></label>
    <h2 aria-live="polite"></h2>
-   <button data-do="return" hidden>↩ 返回原句</button>
   </div>
   <div class="ml-stage"></div>
   <p class="ml-note"></p>
@@ -83,7 +83,7 @@ export function openMotion(panels,onClassic){
     if(position===end)continuous=false;
     pause();return;
    }
-   if(elapsed>=timeline.duration+hold){show(position+1);return;}
+   if(elapsed>=timeline.duration+hold){go(position+1);return;}
   }
   frame=requestAnimationFrame(tick);
  }
@@ -107,9 +107,19 @@ export function openMotion(panels,onClassic){
   for(const b of dialog.querySelectorAll('nav button')){
    b.setAttribute('aria-current',Number(b.dataset.step)===chapters[scene.chapter][0]?'step':'false');
   }
-  $('h2').textContent=scene.title;
+  const heading=$('h2');
+  const [title,mode]=scene.title.split(/(?=（[靜動]態分析）$)/);
+  heading.textContent=title;
+  if(mode){
+   const label=document.createElement('span');
+   label.className=mode.includes('靜')?'ml-static':'ml-dynamic';
+   label.textContent=mode;
+   heading.append(label);
+  }
   $('.ml-note').textContent=scene.note;
   button('return').hidden=origin===null;
+  $('.ml-brand').hidden=origin!==null;
+  if(origin)button('return').querySelector('span').textContent=' · '+origin.section;
   button('prev').disabled=next===0;
   button('next').innerHTML=next===end?'完成 ✓':'下一步 '+icon('right');
   $('.ml-index div').innerHTML=Array.from({length:scene.count},(_,i)=>
@@ -117,7 +127,8 @@ export function openMotion(panels,onClassic){
   $('.ml-index span').textContent=`${scene.part+1} / ${scene.count}　·　${pad(position+1)} / ${scenes.length}`;
   $('.ml-progress i').style.width=(100*(next+1)/scenes.length)+'%';
   timeline=compose(stage,scene,panels,reduce.matches,replay,backwards);
-  hold=Math.max(4000,scene.note.length*135+stage.innerText.split(/\s+/).length*310);
+  const translationLength=Array.from(stage.querySelectorAll('.ml-zh')).reduce((n,node)=>n+node.textContent.length,0);
+  hold=Math.max(4000,scene.note.length*135+translationLength*130+stage.innerText.split(/\s+/).length*310);
   if(!reduce.matches){
    const hint=$('.ml-note').animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],
      {duration:480,delay:Math.max(0,timeline.duration-450),fill:'both'});
@@ -127,7 +138,24 @@ export function openMotion(panels,onClassic){
   }
   if(timeline.duration||continuous)run();else pause();
  }
- function go(next){origin=null;show(next);}
+ // A detour can span several graphics. Keep the bookmark until the reader returns.
+ function go(next){
+  if(origin?.position===next)return returnToEssay();
+  show(next);
+ }
+ function returnToEssay(){
+  const saved=origin;
+  origin=null;
+  continuous=false;
+  show(saved.position);
+  const passage=stage.querySelector('[data-evidence="'+saved.link+'"]');
+  passage.classList.add('ml-returned');
+  passage.focus({preventScroll:true});
+  stage.scrollTop=saved.scroll;
+  $('.ml-scroll').scrollTop=saved.outer;
+  const rect=passage.getBoundingClientRect(),viewport=stage.getBoundingClientRect();
+  if(rect.bottom<=viewport.top||rect.top>=viewport.bottom)passage.scrollIntoView({block:'center'});
+ }
  function showNotes(){
   resumeAfterNotes=playing;
   pause();
@@ -156,20 +184,13 @@ export function openMotion(panels,onClassic){
   if(d.scene!==undefined)return go(Number(d.scene));
   if(d.evidence){
    const [step,part]=d.evidence.split(',').map(Number);
-   continuous=false;origin={position,link:d.evidence,scroll:stage.scrollTop,outer:$('.ml-scroll').scrollTop};
+   continuous=false;
+   const section=b.closest('section').querySelector('small').textContent;
+   origin={position,section,link:d.evidence,scroll:stage.scrollTop,outer:$('.ml-scroll').scrollTop};
    show(startOf(step)+part);button('return').focus({preventScroll:true});return;
   }
   switch(d.do){
-   case 'return':{
-    const saved=origin;
-    go(saved.position);
-    const passage=stage.querySelector('[data-evidence="'+saved.link+'"]');
-    passage.classList.add('ml-returned');
-    passage.focus({preventScroll:true});
-    stage.scrollTop=saved.scroll;
-    $('.ml-scroll').scrollTop=saved.outer;
-    break;
-   }
+   case 'return':returnToEssay();break;
    case 'prev':go(position-1);break;
    case 'next':if(position===end)dialog.close();else go(position+1);break;
    case 'replay':show(position,true);break;
