@@ -34,7 +34,7 @@ export function ring(panel,id,age,slot,options={}){
  const colors=palette.slice(0,panel.values.length);
  const percent=caption?n=>n+'%':pct;
  const active=i=>focus.includes(i);
- const total=focus.length===1||sum?focus.reduce((n,i)=>n+panel.values[i],0):100;
+ const total=options.tied?panel.values[focus[0]]:focus.length===1||sum?focus.reduce((n,i)=>n+panel.values[i],0):100;
  const [country,year]=panel.title.split(' · ');
  const label=panel.values.map((v,i)=>keys[i]+(caption?' ':' 歲 ')+percent(v)).join('，');
  const key='ml-'+slot+'-';
@@ -188,7 +188,20 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
   const dx=shift?shift.x-box.x+(shift.width-box.width)/2:from*32;
   const dy=shift?shift.y-box.y+(shift.height-box.height)/2:18;
   const scale=shift?Math.min(shift.width,shift.height)/Math.max(1,Math.min(box.width,box.height)):.82;
-  for(const label of el.querySelectorAll('figcaption,.ml-labels'))rise(label,shift?210:90+i*65,460);
+  const labelTime=shift?210:90+i*65;
+  rise(el.querySelector('figcaption'),g.reveal==='titles'?100+i*390:labelTime,460);
+  const legend=el.querySelector('.ml-labels');
+  if(g.reveal==='keys'){
+   // Introduce the same meal in all charts at once, in legend order.
+   [...legend.children].forEach((row,j)=>rise(row,140+j*370,460));
+  }else rise(legend,labelTime,460);
+  if(g.reveal==='total'){
+   for(const text of svg.querySelectorAll('text'))rise(text,330+i*240,520);
+  }
+  if(g.group){
+   const muted=g.group==='pair'?i===2:i!==2;
+   if(muted)animate(el.querySelector('.ml-parts'),[{opacity:1},{opacity:.28}],200,620);
+  }
   animate(svg,[{transform:`translate(${dx}px,${dy}px) scale(${scale})`,opacity:shift?1:0},
    {transform:'translate(0,-3px) scale(1.018)',opacity:1,offset:.78},{transform:'none',opacity:1}],i*65,810,glide);
   const paths=el.querySelectorAll('path'),digit=el.querySelector('.ml-digit');
@@ -197,7 +210,7 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
   const morph=el.dataset.from!==''||(g.change&&id%2===1);
   const origin=morph?panels[el.dataset.from!==''?Number(el.dataset.from):id-1].values:target;
   const percent=render===artwork?pct:n=>Math.round(n)+'%';
-  const start=180+i*85;
+  const start=180+i*(g.stagger??85);
   duration=Math.max(duration,start+1250);
   const draw=t=>{
    const u=ease(clamp((t-start)/1200)),emphasis=ease(clamp((t-start-130)/640));
@@ -217,6 +230,12 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
   draw(reduced?Infinity:0);
   if(!reduced&&(morph||focus.length))updates.push(draw);
   if(focus.length)animate(digit,[{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],start,430);
+  if(g.stagger){
+   rise(el.querySelector('.ml-unit'),start,430);
+   for(const row of legend.querySelectorAll('.emph')){
+    animate(row,[{boxShadow:'0 0 transparent'},{boxShadow:'0 2px var(--tone)'}],start,500);
+   }
+  }
   if(!shift)animate(el.querySelector('.ml-parts'),[{transform:'rotate(-28deg) scale(.77)'},{transform:'none'}],i*65,850,pop);
  });
  each('.ml-between path,.ml-ranking path',(node,i)=>animate(node,[{strokeDasharray:'1',strokeDashoffset:'1'},{strokeDasharray:'1',strokeDashoffset:'0'}],360+120*i,800));
