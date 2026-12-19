@@ -203,7 +203,7 @@ motion.onclick=async()=>{
  motion.disabled=true;
  try{
   const question=currentQuestion;
-  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=5'),pieLessons[question.id]?.()]);
+  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=6'),pieLessons[question.id]?.()]);
   if(currentQuestion!==question||motion.hidden||document.querySelector('#pie-five,#motion-five'))return;
   const data=reconstructions[question.id];
   openMotion(data.panels,module?null:()=>pilot.click(),module?.lesson(data));

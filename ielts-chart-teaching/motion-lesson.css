@@ -32,7 +32,7 @@ body:has(#motion-five[open]){overflow:hidden}
 #motion-five nav small{font:700 10px var(--sans);letter-spacing:.05em;color:#789487}
 #motion-five nav [aria-current=step]{background:#e5f4e9;color:var(--forest)}
 #motion-five nav [aria-current=step] small{color:#087853}
-#motion-five .ml-scroll{position:relative;display:grid;grid-template-rows:auto minmax(0,1fr) auto;min-height:0;overflow:auto;overscroll-behavior:contain;text-align:center;gap:10px;padding:clamp(14px,2.4vh,34px) 4% clamp(16px,3vh,38px);
+#motion-five .ml-scroll{position:relative;display:grid;grid-template-rows:auto minmax(0,1fr) auto;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;text-align:center;gap:10px;padding:clamp(14px,2.4vh,34px) 4% clamp(16px,3vh,38px);
  background:radial-gradient(ellipse at 4% 95%,#bcf4e066,transparent 46%),radial-gradient(ellipse at 97% 4%,#f9edbd66,transparent 41%),radial-gradient(#38594712 .8px,transparent 1px) center/20px 20px,#f8faf6}
 #motion-five .ml-topic{position:relative}
 #motion-five .ml-topic label{display:inline-flex;position:relative;align-items:center}
@@ -46,7 +46,9 @@ body:has(#motion-five[open]){overflow:hidden}
 #motion-five header [data-do=return]:hover{background:#ffefc6}
 #motion-five header [data-do=return] span{font-weight:600}
 #motion-five .ml-note{font:550 clamp(18px,1.65vw,26px)/1.6 var(--sans);color:#244d42;max-width:45em;margin:0 auto;text-wrap:balance}
-#motion-five .ml-stage{container-type:size;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);align-items:center;justify-items:center;min-height:0;min-width:0;overflow:hidden;position:relative}
+/* Keep graphic animation inside a fixed viewport. Only the reading scenes
+   need an inner scroll area. The outer column can still scroll on short screens. */
+#motion-five .ml-stage{container-type:size;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);align-items:center;justify-items:center;min-height:0;min-width:0;overflow:hidden;overflow:clip;position:relative}
 #motion-five .age0{--tone:#04815f;--light:#38dca6}
 #motion-five .age1{--tone:#365bb7;--light:#8cafff}
 #motion-five .age2{--tone:#a96110;--light:#ffbb40}
@@ -114,7 +116,7 @@ body:has(#motion-five[open]){overflow:hidden}
 #motion-five .ml-line p{margin:3cqh 0;font:500 clamp(22px,min(3.9cqw,9cqh),58px)/1.28 var(--book);letter-spacing:-.023em;text-wrap:balance}
 #motion-five .ml-chunk{display:inline-block;vertical-align:bottom}
 #motion-five mark{background:linear-gradient(transparent 60%,#ffe399 60% 95%,transparent 95%) no-repeat;color:#006849;font-style:italic}
-#motion-five .ml-stage[data-scene=read],#motion-five .ml-stage[data-scene=line]{overflow:auto;align-items:safe center}
+#motion-five .ml-stage[data-scene=read],#motion-five .ml-stage[data-scene=line]{overflow-x:hidden;overflow-y:auto;align-items:safe center;overscroll-behavior:contain}
 #motion-five .ml-zh{font:500 clamp(15px,1.55cqw,20px)/1.65 var(--sans);color:#435e88;letter-spacing:.015em;text-wrap:pretty}
 #motion-five .ml-keyword .ml-zh{display:block;margin-top:1.2cqh;line-height:1.35}
 #motion-five .ml-line .ml-zh{max-width:42em;margin-inline:auto;text-wrap:balance}
@@ -214,7 +216,6 @@ body:has(#motion-five[open]){overflow:hidden}
 #motion-five .age3{--tone:#7346ae;--light:#c4a4ff}
 #motion-five .age4{--tone:#ac4145;--light:#ff9f91}
 #motion-five .age5{--tone:#106b7c;--light:#78d3e1}
-#motion-five:not([data-pie="5"]) .ml-stage{overflow:auto;align-items:safe center;overscroll-behavior:contain}
 #motion-five .ml-collection{display:grid;width:100%;height:100%;gap:2cqh 2cqw;grid-template-columns:minmax(0,1fr);grid-auto-rows:minmax(0,1fr)}
 #motion-five .count-2,#motion-five .count-4{grid-template-columns:repeat(2,minmax(0,1fr))}
 #motion-five .count-3,#motion-five .count-6{grid-template-columns:repeat(3,minmax(0,1fr))}
