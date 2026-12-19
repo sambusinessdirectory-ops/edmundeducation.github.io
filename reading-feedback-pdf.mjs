@@ -1,5 +1,5 @@
 import { appendReadingPassage } from './reading-submission-source.mjs?v=20261219-review1';
-import { passageReferences, passageSegments } from './reading-passage-evidence.mjs?v=20261218-jump2';
+import { passageReferences, passageSegments } from './reading-passage-evidence.mjs?v=20261219-review1';
 
 const css = `
   @page { size:A4 portrait; margin:0 }
