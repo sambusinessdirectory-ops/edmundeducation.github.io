@@ -11,6 +11,7 @@ const css = `
   nav button { padding:8px 17px;margin-left:12px;background:#ffe1aa;border:0;border-radius:20px;font-weight:bold;cursor:pointer }
   .sheet { width:210mm;height:296.7mm;background:white;padding:12mm 14mm 10mm;margin:18px auto;display:flex;flex-direction:column;break-after:page }
   .sheet:last-child { break-after:auto }
+  .sheet,.part { scroll-margin-top:64px }
   header,footer { display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:9pt;font-weight:600;flex:none }
   header { border-bottom:2px solid #272757;padding:0 0 8px;margin-bottom:13px }
   header b { font:700 15pt Georgia;letter-spacing:.5px }
@@ -189,7 +190,10 @@ function paginator(doc, title) {
     const hasContent = body.childElementCount > (heading ? 1 : 0);
     body.append(block);
     if (reserve) block.style.paddingBottom = reserve + 'px';
-    if (!fits() && hasContent && !block.matches('.overall')) {
+    const remaining = body.getBoundingClientRect().bottom - block.getBoundingClientRect().top;
+    const splitHere = block.matches('.overall') ||
+      (remaining > 210 && block.offsetHeight > body.clientHeight && block.matches('.reading-feedback-passage-paragraph,.analysis,.answer,.skill,.practice'));
+    if (!fits() && hasContent && !splitHere) {
       block.remove();
       start(section, heading);
       body.append(block);
