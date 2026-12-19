@@ -1,5 +1,6 @@
 import * as T from 'three'
 import {progress,blend} from './life.js'
+import {heldScale} from './sipping.js'
 import {distance} from './paths.js'
 const vec=(x=0,y=0,z=0)=>new T.Vector3(x,y,z)
 const drinks={Teacup:'Tea',Tumbler:'Apple juice','Stem glass':'Grape juice'}
@@ -113,7 +114,8 @@ export function glassManager(vessels,taken){
    obj.position.lerpVectors(start,point,f)
    obj.position.y+=Math.sin(f*Math.PI)*.19
    obj.rotation.set(tilt+Math.PI*(item.flip?1-f:0),yaw,-.045*Math.sin(f*Math.PI),'YXZ')
-   obj.scale.setScalar(far?f:blend(1,1.12,f))
+   // Distance changes the return animation, never the held rim geometry.
+   obj.scale.setScalar(blend(far?0:1,heldScale,f))
  }
  return {nearby,take,release,act,tick,fit}
 }

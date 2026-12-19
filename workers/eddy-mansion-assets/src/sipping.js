@@ -4,6 +4,7 @@ import {progress} from './life.js'
 // Local to the Head bone in both the full and resident rigs. The muzzle
 // slopes away below each nose. Fit a small lip to its measured curvature.
 // y, z at lip centre, slope, vertical and horizontal curvature, width, height.
+export const heldScale=1.12
 const shape={
  Eddy:   [.018,.3389,.23,1.4,2.9,.032,.0245],
  Phoebe: [-.007,.3144,.95,23,6.2,.024,.017],
@@ -25,7 +26,7 @@ export function sipContact(body,head,d){
  const tilt=-amount*(.84+.13*progress((2-d.amount-(d.sipped?progress((d.sip-.4)/.45):0))*.9))
  const yaw=amount*Math.atan2(forward.x,forward.z)
  const rot=new T.Euler(tilt,yaw,0,'YXZ')
- const size=1.12/body.scale.x
+ const size=heldScale/body.scale.x
  const rim=new T.Vector3(0,d.h,-radius).multiplyScalar(size).applyEuler(rot)
  const base=lipPoint(body.name,new T.Vector3()).applyMatrix4(local).sub(rim)
  const grip=new T.Vector3(tea?-.113:stem?-.076:-.096,tea?.052:stem?.085:.057,-.015)

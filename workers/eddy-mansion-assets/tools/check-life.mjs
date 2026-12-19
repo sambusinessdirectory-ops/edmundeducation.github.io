@@ -1,7 +1,8 @@
 // Exercise the real collision mesh, navigation graph and room/prop states.
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {Group} from 'three'
+import {Group,Vector3} from 'three'
+import {sipContact} from '../src/sipping.js'
 import {furniture,drapes,bulbs,vessels} from './house-data.mjs'
 import {books,pathways,distance,canStand,readingView} from '../src/paths.js'
 import {lamps,setFixtures,changeFixture,animateRooms,roomId} from '../src/rooms.js'
@@ -80,6 +81,23 @@ for(const item of vessels){
  assert(!drinks.take(life.everyone[2],item))
  assert.equal(taken[item.index],1)
  for(let i=0;i<13;i++)drinks.tick(lead,.08)
+ // Check the contact point with the same item near and far from the table.
+ const body=new Group(),palm=new Group(),head=new Group()
+ body.name='Eddy';body.scale.setScalar(1.09);palm.name='HandR'
+ head.position.set(0,.785,.025);head.rotation.set(-.14,.19,.05)
+ body.add(palm,head);lead.holder.add(body);lead.model={body}
+ const d=lead.drink
+ d.lift=1
+ for(const delta of [0,7]){
+   lead.holder.position.set(item.x+delta,item.y,item.z)
+   lead.holder.updateMatrixWorld(true)
+   d.contact=sipContact(body,head,d)
+   drinks.fit(lead)
+   const rim=d.obj.localToWorld(new Vector3(0,d.h,item.type==='Teacup'?-.09:item.type==='Tumbler'?-.053:-.036))
+   const lip=head.localToWorld(new Vector3(0,.016,.3489))
+   assert(rim.distanceTo(lip)<.00001,'rim contact '+item.id)
+ }
+ lead.holder.position.set(0,0,0);body.removeFromParent();lead.model=null;d.lift=0
  for(const n of [2,1,0,3]){
    drinks.act(lead,'sip')
    for(let i=0;i<24;i++)drinks.tick(lead,.08)
