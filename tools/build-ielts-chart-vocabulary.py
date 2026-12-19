@@ -306,7 +306,7 @@ spelling|拼字''')
 source[76]['tables'][1]=[['Active-like idea','Passive Task 1 style'],['workers crush limestone','limestone is crushed'],['a machine heats the mixture','the mixture is heated'],['people pack cement','cement is packed into bags']]
 source[76]['text']=re.sub(r'Process examples.*','Process examples\nworkers crush limestone → limestone is crushed\na machine heats the mixture → the mixture is heated\npeople pack cement → cement is packed into bags',source[76]['text'],flags=re.S)
 result={'source':{'title':'IELTS Writing - Task 1 - Skills Overview · Book 1 (Basic)','pages':110,'sha256':'d89f19e4991327998b9ded70f10006ce7d0bd9f6ded56315c181ae9499d188a4'},'categories':[{'id':k,'label':v} for k,v in categories.items()],'entries':entries,'bookPages':source}
-(root/'ielts-chart-teaching/vocabulary-data.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
+(root/'ielts-chart-teaching/vocabulary-data.json').write_text(json.dumps(result,ensure_ascii=False,separators=(',',':')))
 assert len(source)==110 and all(1<=p<=110 for e in entries for p in e['pages'])
 assert all(any(e['category']==cat for e in entries) for cat in categories)
 print(f'Built {len(entries)} entries in {len(categories)} scenarios; retained all 110 source pages and {sum(len(p["tables"]) for p in source)} tables.')
