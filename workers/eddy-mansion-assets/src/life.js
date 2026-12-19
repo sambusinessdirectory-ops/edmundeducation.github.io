@@ -41,6 +41,7 @@ export function createLife(cast,objects,curtains){
    actors.set(name,{name,p,spin,clock:range(0,6),wait:range(6,18),route:[],rest:null,
      phase:random()*3,motion:0,pace:0,blocked:0,stride:.78+random()*.14,model:null,emote:'',next:'',goal:null,err:0})
  }
+ let showBooks=recall('studyBooks',true)!==false
  let current,roam=recall('wander',true)!==false,show=recall('company',true)!==false
  const everyone=[...actors.values()]
  for(const point of points){
@@ -196,7 +197,7 @@ export function createLife(cast,objects,curtains){
      const a=Math.cos(angle(p,o)-p.yaw)
      list.push({key:o.key||o.id,kind:o.kind,text,item:o,rank:d+.24*a+bias})
    }
-   for(const o of books)if(o.room===at&&Math.abs(o.y-p.y)<.8)add(o,1.59,'Open study book',-.55)
+   if(showBooks)for(const o of books)if(o.room===at&&Math.abs(o.y-p.y)<.8)add(o,1.59,'Open study book',-.55)
    for(const s of points){
      if(s.room!==room||Math.abs(s.y-p.y)>.73||occupied(s,r))continue
      add(s,s.bed?1.51:1.33,s.bed?'Sit on bed':'Sit on '+s.kind)
@@ -234,7 +235,8 @@ export function createLife(cast,objects,curtains){
      begin(a,s,!!s.bed,true)
    }
  }
- return {actors,everyone,points,books,move,prime,transfer,tick,choices,toggle,reset,occupied,
+ return {get showBooks(){return showBooks},set showBooks(on){showBooks=on;remember('studyBooks',on)},
+  actors,everyone,points,books,move,prime,transfer,tick,choices,toggle,reset,occupied,
   sit:s=>begin(current,s),sleep(){if(current.rest?.seat.bed){current.rest.goal='sleep';current.wait=range(35,65)}},
   stand:()=>leave(current),get current(){return current},get roaming(){return roam},get show(){return show},
   where(name){const a=actors.get(name);return roomName(roomId(a.p))+' · '+activity(a)}}

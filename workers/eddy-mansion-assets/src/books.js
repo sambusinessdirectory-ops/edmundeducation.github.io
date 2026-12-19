@@ -69,10 +69,10 @@ export function studyMarkers(family){
    return {parent,book,sparks,loop,o}
  })
  let clock=0
- return (dt,p,visible)=>{
+ return (dt,p,visible,enabled=true)=>{
    clock+=dt
    for(const {parent,book,sparks,o} of groups){
-     parent.visible=visible.has(zoneId(o.room))&&Math.abs(p.y-o.y)<3.5
+     parent.visible=enabled&&visible.has(zoneId(o.room))&&Math.abs(p.y-o.y)<3.5
      if(!parent.visible)continue
      const d=distance(p,o)
      const face=Math.atan2(p.x-o.x,p.z-o.z)

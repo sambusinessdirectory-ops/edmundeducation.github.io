@@ -499,16 +499,16 @@
     }
 
     .homepage-mansion-card img {
-      width: 65%;
+      width: 58%;
       object-fit: cover;
-      object-position: 50% 48%;
+      object-position: 50% 56%;
       transition: transform .6s ease;
     }
 
     .homepage-mansion-card::before {
       content: "";
       width: 100%;
-      background: linear-gradient(98deg, #132f2c 16%, #142f2c 37%, rgba(20,47,44,.92) 45%, rgba(20,47,44,.22) 69%, rgba(8,16,14,.1));
+      background: linear-gradient(94deg, #112d2b 6%, #163b37 34%, #142f2c 41.5%, rgba(20,47,44,.38) 45%, transparent 50%);
       z-index: 0;
     }
 
@@ -519,7 +519,9 @@
     }
 
     .homepage-mansion-card strong {
-      font: 700 clamp(21px, 1.9vw, 30px)/1.12 Georgia, "Times New Roman", serif;
+      width: 43%;
+      text-wrap: balance;
+      font: 700 clamp(21px, 1.55vw, 27px)/1.04 Georgia, "Times New Roman", serif;
       letter-spacing: -.035em;
     }
 
@@ -540,7 +542,18 @@
       box-shadow: 0 20px 50px rgba(12,39,35,.32);
     }
 
-    .homepage-mansion-card:hover img { transform: scale(1.055); }
+    .homepage-mansion-card:hover img { transform: scale(1.02); }
+    @media (max-width: 600px) {
+      .homepage-mansion-card { padding: 12px 15px; }
+      .homepage-mansion-card span { font-size: 11px; gap: 5px; }
+      .homepage-mansion-card span svg { width: 18px; }
+    }
+    @media (min-width: 751px) and (max-width: 1000px), (max-width: 360px) {
+      .homepage-mansion-card { padding: 10px 12px; }
+      .homepage-mansion-card strong { font-size: 18px; }
+      .homepage-mansion-card span { font-size: 10px; gap: 4px; letter-spacing: .02em; }
+      .homepage-mansion-card span svg { width: 13px; }
+    }
     .homepage-mansion-card:focus-visible { outline: 4px solid #1e6454; outline-offset: 4px; }
     @media (prefers-reduced-motion: reduce) {
       .homepage-mansion-card, .homepage-mansion-card img { transition: none; transform: none !important; }
@@ -3384,7 +3397,7 @@
             <span>Mascot Introduction</span>
           </a>
           <a class="homepage-mansion-card" href="eddys-mansion/" aria-label="Eddy's Mansion">
-            <img src="https://eddy-mansion-assets.edmundeducation.workers.dev/web/54280153afae70b72701634147729c97b9464029ff0fc1a7b3302959ac04e5bc.webp" width="640" height="360" loading="lazy" decoding="async" fetchpriority="low" alt="">
+            <img src="https://eddy-mansion-assets.edmundeducation.workers.dev/web/976dd0f994d2e05584260837aac7a2c466aba9acfba136e37102a4656274f8d7.webp" width="1280" height="800" loading="lazy" decoding="async" fetchpriority="low" alt="">
             <strong lang="en">Eddy's Mansion</strong>
             <span lang="zh-Hant">3D 大宅漫遊 <svg aria-hidden="true" width="25" height="14" viewBox="0 0 25 14" fill="none"><path d="M1 7h22m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </a>

@@ -394,9 +394,10 @@ function update(t){
     precise=false
     const visible=roomsInView(camera,at)
     game.others(dt,pose,visible)
-    marks(dt,pose,visible)
+    marks(dt,pose,visible,game.life.showBooks)
     actionsUI.update()
     render(renderer,camera,at)
+    actionsUI.track(camera)
     identify()
     dirty=false
     if(!canvas.dataset.ready){
@@ -505,7 +506,7 @@ plan.addEventListener('click',e=>{
   if(e.target===plan&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))plan.close()
 })
 window.addEventListener('keydown',e=>{
-  if(!available||options.open||actionsUI?.modal||e.metaKey||e.ctrlKey||e.altKey)return
+  if(e.defaultPrevented||e.isComposing||e.target?.closest?.('input,textarea,[contenteditable],#study')||!available||options.open||actionsUI?.modal||e.metaKey||e.ctrlKey||e.altKey)return
   if(e.target?.tagName==='SELECT' && !['Escape','KeyC','KeyG','KeyR','KeyH'].includes(e.code))return
   if(!game)return
   if(!plan.open&&chooser?.key(e)){e.preventDefault();return}
@@ -551,6 +552,7 @@ canvas.addEventListener('webglcontextlost',e=>{
 })
 let tap
 canvas.onpointerdown=e=>{
+ canvas.focus({preventScroll:true})
  tap=!drag&&e.button===0?e:null
  canvas.setPointerCapture(e.pointerId);drag=e
 }

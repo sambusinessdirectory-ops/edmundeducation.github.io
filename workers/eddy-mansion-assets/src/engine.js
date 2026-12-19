@@ -61,6 +61,7 @@ export function entry(){const name=recall('character');return ['Eddy','Phoebe','
 import {furniture,drapes,vessels,taken} from './model.js'
 import {createLife,visual,turn} from './life.js'
 import {brightness,roomId,zoneId} from './rooms.js'
+import {fitExpression,express} from './sipping.js'
 import {unpose,poseRest} from './rest.js'
 import {glassManager} from './drinks.js'
 import {distance} from './paths.js'
@@ -102,6 +103,7 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
     }
     r.model=m
     if(m){
+      fitExpression(m.body)
       r.holder.add(m.body)
       for(const st of m.stances)st.share=st.id===m.clothing.idlePose?1:0
       m.Idle.time=r.clock%10
@@ -209,6 +211,7 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
     Run.time=((r.phase+.125)%5)*48/60
     mixer.update(dt)
     poseRest(body,at,r)
+    express(body,r.drink)
     const {holder,pool,feet}=r
     holder.rotation.y=at.spin
     const id=areaAt(r.p),stairs=id==='steps'||id==='stair'||(r.p.y>0&&r.p.y<H)||(id==='music'&&r.p.y<0)

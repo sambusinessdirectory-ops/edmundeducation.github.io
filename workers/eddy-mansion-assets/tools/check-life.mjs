@@ -26,6 +26,10 @@ assert.equal(drapes.length,9)
 assert.equal(vessels.length,40)
 assert.equal(books.length,6)
 assert.equal(lamps.reduce((n,l)=>n+l.total,0),bulbs.length)
+setFixtures(lamps,false);animateRooms(2)
+assert(lamps.every(l=>!l.on&&l.value===0))
+setFixtures(lamps,true);animateRooms(2)
+assert(lamps.every(l=>l.on&&l.value===1))
 for(const [id] of places){
  const group=lamps.filter(l=>l.room===id)
  assert(group.length,id)
@@ -39,6 +43,10 @@ for(const o of books){
  const p=readingView(o)
  assert(canStand(p)&&roomId(p)===o.room,o.room)
  assert(nav.route(base,p).length)
+ assert.equal(life.choices(p)[0]?.key,o.id)
+ life.showBooks=false
+ assert(!life.choices(p).some(v=>v.kind==='book'))
+ life.showBooks=true
  assert.equal(life.choices(p)[0]?.key,o.id)
 }
 for(const d of drapes){

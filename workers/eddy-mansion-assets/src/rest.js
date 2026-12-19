@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {sipContact} from './sipping.js'
 import {progress,blend} from './life.js'
 
 // Overlay an articulated pose on the existing breathing, ears and eye keys.
@@ -44,6 +45,27 @@ function prepare(body){
    q.setFromEuler(new T.Euler(angle,0,roll,'ZXY'))
    b.quaternion.premultiply(p.clone().invert().multiply(q).multiply(p))
  }
+ function reach(d,t){
+   // Swing the shoulder forward, bend the elbow outwards and solve the
+   // two segments to meet the handle or side of the glass without stretching.
+   direct('ShoulderR',-.84,.22,.65,t)
+   bones.Head.updateWorldMatrix(true,false)
+   bones.UpperArmR.updateWorldMatrix(true,false)
+   const {grip}=d.contact=sipContact(body,bones.Head,d)
+   const from=body.worldToLocal(new T.Vector3().setFromMatrixPosition(bones.UpperArmR.matrixWorld))
+   const direction=grip.clone().sub(from)
+   const a=bones.ForearmR.position.length(),b=bones.HandR.position.length()+.079
+   const length=T.MathUtils.clamp(direction.length(),Math.abs(a-b)+.001,a+b-.001)
+   direction.normalize()
+   const pole=new T.Vector3(-1,-.73,0)
+   pole.addScaledVector(direction,-pole.dot(direction)).normalize()
+   const along=(length*length+a*a-b*b)/(2*length)
+   const elbow=pole.multiplyScalar(Math.sqrt(Math.max(0,a*a-along*along))).addScaledVector(direction,along)
+   const forearm=direction.multiplyScalar(length).sub(elbow)
+   direct('UpperArmR',elbow.x,elbow.y,elbow.z,t)
+   direct('ForearmR',forearm.x,forearm.y,forearm.z,t)
+   direct('HandR',forearm.x,forearm.y,forearm.z,t)
+ }
  function apply(v,r){
    const {sit:s,lie:l,bounce}=v
    const clock=r.clock
@@ -68,13 +90,15 @@ function prepare(body){
      direct('UpperArmR',-.53,-.48+.61*sip,.77,k)
      direct('ForearmR',.36+.22*sip,.32+.026*sip,.83,k)
      direct('HandR',.11+.25*sip,.29-.04*sip,.78,k)
+     if(sip>0)reach(r.drink,sip)
    }
    // Bring the tail round the hip rather than leaving it behind the seat back.
    direct('Tail',.97,.41-.13*l,-.27+.055*sway,s)
    direct('Tailmid',.96,-.14+.36*l,.08+.12*sway,s)
    direct('Tailtip',.34,-.95+.96*l,.22+.62*l,s)
    for(const {keys,o,base} of channels){
-     const close=progress((l-.22)/.67)
+     const sipBlink=progress((1.28-(r.drink?.sip||0))/.18)*progress(((r.drink?.sip||0)-.56)/.23)*sip
+     const close=Math.max(progress((l-.22)/.67),sipBlink)
      for(const [j,[k,i]] of keys.entries()){
        const values=o.morphTargetInfluences
        base[j]=values[i]

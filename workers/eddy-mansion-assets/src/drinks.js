@@ -18,7 +18,7 @@ function design(type){
  const add=(geo,mat,y=0)=>{
   const o=new T.Mesh(geo,mat);o.position.y=y;mesh.add(o);return o
  }
- const rim=material(0xffd47a,1,.72),crystal=material(0xf3ffff,.46),porcelain=material(0xfff6e3),china=tea?porcelain:crystal
+ const rim=material(0xffd47a,1,.72),crystal=material(0xe7faff,.26),porcelain=material(0xfff6e3),china=tea?porcelain:crystal
  const points=tea?[[0,0],[.05,0],[.052,.01],[.076,.036],[.088,.064],[.091,h],[.085,h],[.08,.062],[.072,.036],[.05,.016],[0,.016]]:
  stem?[[0,0],[.04,0],[.04,.006],[.007,.011],[.004,.096],[.026,.105],[r,.133],[.043,.163],[.036,h],[.033,h],[.04,.16],[.041,.133],[.022,.11],[0,.105]]:
  [[0,0],[.047,0],[r,h],[r-.004,h],[.043,.014],[0,.014]]
@@ -36,7 +36,7 @@ function design(type){
    s.position.x=.049*Math.sin(a);s.position.z=.049*Math.cos(a)
  }
  const fill=add(new T.CylinderGeometry(tea?.081:stem?.034:.047,tea?.048:stem?.021:.042,1,28),material(tea?0xa05121:stem?0x811d3d:0xf89322,.94),0)
- fill.name='Drink'
+ fill.name='Drink';fill.renderOrder=1
  const result={mesh,h,base,fill}
  shapes.set(type,result)
  return result
@@ -85,7 +85,7 @@ export function glassManager(vessels,taken){
    d.sip=Math.max(0,d.sip-dt)
    if(d.sip>0&&d.sip<.85&&!d.sipped){d.amount--;d.sipped=true}
    d.refill=Math.max(0,(d.refill||0)-dt)
-   d.lift=progress((1.78-d.sip)/.64)*progress(d.sip/.72)*d.hand
+   d.lift=progress((1.65-d.sip)/.61)*progress((d.sip-.16)/.61)*d.hand
    const vol=d.amount+(d.sipped?progress((d.sip-.4)/.45):0)
    const level=Math.max(.002,(d.h-d.base)*.79*vol/3*(1-d.refill/.6))
    d.fill.scale.y=level;d.fill.position.y=d.base+level*.5
@@ -98,27 +98,21 @@ export function glassManager(vessels,taken){
    if(d.model!==r.model){
      d.model=r.model
      d.palm=d.model.body.getObjectByName('HandR')
-     d.head=d.model.body.getObjectByName('Head')
    }
    const group=r.holder
    inv.copy(group.matrixWorld).invert()
    const reach=item.type==='Teacup'?.144:.106
    point.set(.0,.087,0).applyMatrix4(d.palm.matrixWorld).applyMatrix4(inv)
    point.x+=reach*.84;point.z+=.022;point.y-=h*.32
-   const lip=r.name==='Eddy'?.349:r.name==='Phoebe'?.32:.332
-   const tilt=-t*(d.amount<2?.97:.84)
-   const mouth=vec(0,.0,lip).applyMatrix4(d.head.matrixWorld).applyMatrix4(inv)
-   mouth.z+=Math.abs(Math.sin(tilt))*h+.028
-   mouth.y-=Math.cos(tilt)*h+.011
-   mouth.x-=.013
-   point.lerp(mouth,t)
+   const {tilt=0,yaw=0,base}=t>0&&d.contact||{}
+   if(base)point.lerp(base,t)
    const f=progress(d.t/.79)
    start.set(item.x,item.y,item.z).applyMatrix4(inv)
    const far=d.returning&&start.length()>2.25||start.length()>4.5
    if(far)start.copy(point).add(vec(.05,-.12,.13))
    obj.position.lerpVectors(start,point,f)
    obj.position.y+=Math.sin(f*Math.PI)*.19
-   obj.rotation.set(tilt+Math.PI*(item.flip?1-f:0),0,-.045*Math.sin(f*Math.PI))
+   obj.rotation.set(tilt+Math.PI*(item.flip?1-f:0),yaw,-.045*Math.sin(f*Math.PI),'YXZ')
    obj.scale.setScalar(far?f:blend(1,1.12,f))
  }
  return {nearby,take,release,act,tick,fit}

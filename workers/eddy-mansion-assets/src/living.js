@@ -1,3 +1,5 @@
+import {studyWindow} from './study-window.js'
+import {speechBar} from './speech.js'
 import {Vector3} from 'three'
 import {drapes} from './model.js'
 import {lamps,roomName,roomId,changeFixture,setFixtures} from './rooms.js'
@@ -30,27 +32,10 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
  const menu=dialog('nearby','Nearby objects')
  const book=dialog('study','Study book')
  const close=icon('M6 6l12 12M6 18 18 6')
- book.innerHTML='<button class="book-exit" aria-label="Return to mansion">'+close+'</button>'
  const home=$('world')
  const restore=()=>{release();redraw();home.focus({preventScroll:true})}
- function openBook(){
-   if(book.open)return
-   release()
-   if(location.protocol==='file:'){
-     window.open('https://edmundeducation.com/eddys-mansion/study.html','_blank','noopener,noreferrer')
-     return
-   }
-   const frame=document.createElement('iframe')
-   frame.title='Edmund study book'
-   frame.src='/eddys-mansion/study.html'
-   frame.allow='microphone \'self\'; fullscreen \'self\''
-   book.append(frame);book.showModal()
- }
- book.querySelector('button').onclick=()=>book.close()
- book.onclose=()=>{book.querySelector('iframe')?.remove();restore()}
- window.addEventListener('message',e=>{
-   if(book.open&&e.source===book.querySelector('iframe')?.contentWindow&&e.origin===location.origin&&e.data==='mansion:close-book')book.close()
- })
+ const reader=studyWindow(book,release,restore)
+ const track=speechBar(life,home,release,hint)
  const jump=document.createElement('section')
  jump.id='studySpots';jump.innerHTML='<b>'+glyph.book+' Study spots</b><span>Every book opens the full collection</span><div></div>'
  $('help').before(jump)
@@ -65,13 +50,36 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
  const panel=document.createElement('section')
  panel.id='domestic'
  $('preferencesTitle').after(panel)
- panel.innerHTML=`<div class="room-label">CURRENT ROOM</div><h4 id="roomTitle"></h4>
+ panel.innerHTML=`<div class="room-label">WHOLE MANSION</div>
+ <div class="controls-row" id="allLights"></div>
+ <button id="showBooks" class="slider" role="switch"><span>Show study books<small>Display the six study spots and their shortcuts</small></span><i></i></button>
+ <div class="room-label">CURRENT ROOM</div><h4 id="roomTitle"></h4>
  <div class="controls-row" id="lights"></div><div class="controls-row" id="drapery"></div>
  <details id="fixtureDetails"><summary>Individual controls</summary><div></div></details>
  <h4>Friends</h4>
  <button id="company" class="slider" role="switch"><span>Show the other friends</span><i></i></button>
  <button id="wander" class="slider" role="switch"><span>Autonomous behaviour<small>Walk, rest and perform on their own</small></span><i></i></button>
  <h4>Picture quality</h4>`
+ const toast=document.createElement('div')
+ toast.id='bookToast';toast.hidden=true;toast.setAttribute('role','status');$('tour').append(toast)
+ let hideToast
+ function syncBooks(){
+   jump.hidden=!life.showBooks
+   $('showBooks').setAttribute('aria-checked',String(life.showBooks))
+ }
+ function toggleBooks(enabled){
+   life.showBooks=enabled
+   syncBooks();update();redraw()
+   clearTimeout(hideToast);toast.hidden=true
+ }
+ syncBooks()
+ $('showBooks').onclick=()=>toggleBooks(!life.showBooks)
+ function hideBooks(){
+   toggleBooks(false)
+   toast.textContent='Books hidden · Restore in Settings'
+   toast.hidden=false;hideToast=setTimeout(()=>toast.hidden=true,3600)
+   restore()
+ }
  function setting(id){
    const b=$(id)
    const on=id==='wander'?life.roaming:life.show
@@ -86,7 +94,9 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
    const curtains=drapes.filter(d=>d.room===room)
    const details=$('fixtureDetails').lastElementChild
    details.replaceChildren()
-   function row(list,id,title,symbol,yes,no){
+   const sync=[]
+   const refresh=()=>sync.forEach(fn=>fn())
+   function row(list,id,title,symbol,yes,no,individual=true){
      const host=$(id)
      host.hidden=!list.length
      if(!list.length)return
@@ -95,29 +105,29 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
      for(const value of [true,false]){
        const b=document.createElement('button')
        b.textContent=value?yes:no;b.dataset.set=id+'-'+(value?'on':'off')
-       b.setAttribute('aria-pressed',String(list.every(o=>on(o)===value)))
+       sync.push(()=>{
+         const matching=list.filter(o=>on(o)===value).length
+         b.setAttribute('aria-pressed',matching===list.length?'true':matching?'mixed':'false')
+       })
        b.onclick=()=>{setFixtures(list,value);refresh();redraw()}
        host.append(b)
      }
-     for(const o of list){
+     if(individual)for(const o of list){
        const b=document.createElement('button')
        b.dataset.fixture=o.id;b.title=o.title
        b.innerHTML=symbol+'<span>'+o.title+'</span><i></i>'
        b.onclick=()=>{changeFixture(o);refresh();redraw()}
-       details.append(b)
-     }
-     function refresh(){
-       for(const b of host.querySelectorAll('button'))b.setAttribute('aria-pressed',String(list.every(o=>on(o)===b.dataset.set.endsWith('-on'))))
-       list.forEach(o=>{
-         const b=details.querySelector('[data-fixture="'+o.id+'"]')
+       sync.push(()=>{
          b.setAttribute('aria-pressed',String(on(o)))
          b.lastElementChild.textContent=on(o)?yes:no
        })
+       details.append(b)
      }
-     refresh()
    }
+   row(lamps,'allLights','All lights',glyph.lamp,'On','Off',false)
    row(curtains,'drapery','Curtains',glyph.curtain,'Open','Close')
-   row(all,'lights','All lights',glyph.lamp,'On','Off')
+   row(all,'lights','Room lights',glyph.lamp,'On','Off')
+   refresh()
    $('fixtureDetails').open=false
    setting('company');setting('wander')
    $('options').scrollTop=0
@@ -143,9 +153,17 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
      if(!a.rest&&(distance(o,here)<1.15||!possibilities.length)&&possibilities[0]?.kind!=='book')possibilities.unshift(d)
      else possibilities.splice(1,0,d)
    }
-   if(!a.rest&&allow&&!possibilities.some(c=>c.kind==='book')){
+   if(life.showBooks&&!a.rest&&allow&&!possibilities.some(c=>c.kind==='book')){
      const near=books.find(o=>roomId(pose)===o.room&&distance(o,pose)<1.7&&Math.abs(o.y-pose.y)<.6)
      if(near)possibilities.unshift({kind:'book',key:near.id,item:near,text:'Open study book'})
+   }
+   const which=possibilities.findIndex(c=>c.kind==='book')
+   if(which>=0){
+     // Reserve space beside the book for its dismiss action. Other actions
+     // remain accessible through More or Q, including while holding a cup.
+     if(!held&&which>0)possibilities.unshift(...possibilities.splice(which,1))
+     const item=possibilities.find(c=>c.kind==='book')
+     if(reader.floating)item.text='Resume study'
    }
    return possibilities
  }
@@ -177,7 +195,7 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
    if(a.key==='more'){openMenu(false);return}
    if(a.key==='stand')life.stand()
    else if(a.key==='sleep'){life.sleep();game.focusBed()}
-   else if(a.kind==='book')openBook()
+   else if(a.kind==='book'){if(life.showBooks)reader.open()}
    else if(a.kind==='lamp'||a.kind==='curtain')changeFixture(item)
    else if(a.kind==='drink'){
      if(a.key==='take'&&drinking.length>1){openMenu(true);return}
@@ -185,7 +203,7 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
      else glasses.act(actor,a.key)
    }
    else if(life.sit(item))game.focusSeat(item)
-   if(!book.open)home.focus({preventScroll:true})
+   if(!book.open||reader.floating&&a.kind!=='book')home.focus({preventScroll:true})
    redraw()
  }
  function update(){
@@ -195,14 +213,22 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
    signature=id
    prompt.replaceChildren();prompt.hidden=!id
    document.body.classList.toggle('hasAction',!!id)
-   for(const [i,c] of choices.slice(0,2).entries()){
+   const limit=choices[0]?.kind==='book'?1:2
+   for(const [i,c] of choices.slice(0,limit).entries()){
      const b=document.createElement('button')
      b.dataset.use=c.key;b.disabled=!!c.disabled
      b.innerHTML=(i?'':'<kbd>E</kbd>')+(glyph[c.kind]||glyph.sit)+'<span>'+c.text+'</span>'
      b.onclick=()=>perform(c)
      prompt.append(b)
+     if(c.kind==='book'){
+       const hide=document.createElement('button')
+       hide.id='hideBooks';hide.title='Hide all study books. Restore in Settings.'
+       hide.innerHTML=icon('M2 12q10-15 20 0-10 15-20 0ZM3 3l18 18M10 10a3 3 0 0 0 4 4')+'<span>Hide books</span>'
+       hide.onclick=hideBooks
+       prompt.append(hide)
+     }
    }
-   if(choices.length>2){
+   if(choices.length>limit){
      const b=document.createElement('button');b.id='moreActions';b.title='All nearby actions (Q)'
      b.setAttribute('aria-label','More actions');b.innerHTML=glyph.more
      b.onclick=()=>openMenu(false)
@@ -212,7 +238,7 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
  // Resolve a deliberate tap in screen space. The same proximity, room and
  // ownership checks apply as for E and Q. Dragging continues to orbit.
  function tap(e,camera){
-   if(!game.active||book.open||menu.open||document.body.matches('.choosing,.quiet,.picking'))return
+   if(!game.active||reader.modal||menu.open||document.body.matches('.choosing,.quiet,.picking'))return
    update()
    const {left,top,width,height}=home.getBoundingClientRect()
    const v=new Vector3(),pad=e.pointerType==='touch'?24:13
@@ -235,7 +261,7 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
    }
    if(best)perform(best)
  }
- return {tap,update,renderRoom,get modal(){return menu.open||book.open},use(more){
+ return {tap,track,update,renderRoom,get modal(){return menu.open||reader.modal},use(more){
    update()
    if(!choices.length)return
    if(more&&choices.length>1)openMenu(false)
