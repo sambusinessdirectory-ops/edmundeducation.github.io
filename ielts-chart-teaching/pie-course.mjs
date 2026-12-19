@@ -24,7 +24,7 @@ const keyword=({words,accent=words,zh})=>words?`<div class="ml-keyword" lang="en
 const gloss=text=>`<div class="ml-zh" lang="zh-Hant">${text}</div>`;
 
 // Match the exact beginning of each clickable clause. The essay remains a single source.
-function mapEvidence(essay,scenes){
+export function mapEvidence(essay,scenes){
  const links=essay.map(()=>[]);
  for(const {step,part,evidence} of scenes){
   if(evidence===undefined)continue;
@@ -90,7 +90,7 @@ function history(g,{keys,panels,titles}){
  <text text-anchor="middle" x="${x(j)+(j===0?18:0)}" y="${y(v)+(lines.length>1&&(v<lines[1-i][j]||(i===1&&v===lines[0][j]))?31:-16)}" fill="var(--tone)" font-size="26">${v}%</text></g>`).join('')}</g>`).join('')}</svg>${keyword(g)}</div>`;
 }
 
-function artwork(g,ctx){
+export function artwork(g,ctx){
  const {keys,titles,panels,paired,paragraphs,linked}=ctx;
  const wheel=(id,slot,selection,previous,add=false)=>{
   const values=panels[id].values;
