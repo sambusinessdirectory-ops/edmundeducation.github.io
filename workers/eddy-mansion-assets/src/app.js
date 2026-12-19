@@ -11,9 +11,11 @@ import {scene} from './model.js'
 import {views,closeups} from './views.js'
 import * as T from 'three'
 import {H,mid,areas,doors,places,areaAt,travel} from './plan.js'
-import {render,captureInteriors} from './model.js'
+import {render,captureInteriors,adjustWork,relief,reusingRoom} from './model.js'
+import {governor,frameMeter} from './pacing.js'
 
 const el=id=>document.getElementById(id),canvas=el('world'),plan=el('plan')
+const pace=governor(),meter=frameMeter()
 const pad=i=>String(i+1).padStart(2,'0')
 const pose={x:0,y:0,z:0,yaw:0,pitch:0}
 let current=-1,marker='',dirty=true,keys=new Set(),drag=null,joy=[0,0],moving=false
@@ -132,7 +134,15 @@ async function init(){
  for(const id of roomsInView(camera,pose))first.add(id)
  // Start only the chosen body in parallel with the high priority rooms.
  const lead=buildCharacter(family,entry()).then(value=>({value}),error=>({error}))
- pipeline=loadScene([...first],p=>{progress=p;loadStatus()})
+ const astc=compact&&renderer.extensions.has('WEBGL_compressed_texture_astc')&&
+   renderer.extensions.get('WEBGL_compressed_texture_astc')?.getSupportedProfiles?.()?.includes('ldr')!==false
+ pipeline=loadScene([...first],p=>{progress=p;loadStatus()},map=>{
+   renderer.initTexture(map)
+   if(map.isCompressedTexture){
+     const gl=renderer.getContext()
+     if(gl.getError()!==gl.NO_ERROR)throw Error('Using original lighting')
+   }
+ },!!astc)
  performance.mark('mansion-start')
  await pipeline.ready
  mark('Preparing the rooms',.12)
@@ -281,6 +291,7 @@ function visitHash(){
  }else go(Math.max(0,places.findIndex(p=>p[0]===id)),false)
 }
 function resize(){
+  pace.pause()
   if(!camera||failed)return
   const w=innerWidth,h=innerHeight
   // Only a viewport change can resize the framebuffer. Walk, drag and idle use identical settings.
@@ -335,8 +346,10 @@ function tick(t){
   try{update(t)}catch(e){showError(e)}
 }
 function update(t){
-  if(document.hidden||actionsUI?.modal){previous=t;requestAnimationFrame(tick);return}
+  if(document.hidden||actionsUI?.modal){pace.pause();previous=t;requestAnimationFrame(tick);return}
   warmLater()
+  const observe=!plan.open&&!options.open&&!pending&&el('loading').hidden
+  if(!observe)pace.pause()
   const dt=Math.min(.16,(t-previous)*.001);previous=t
   if(animateRooms(dt))dirty=true
   const play=game.active, beforeX=pose.x,beforeZ=pose.z
@@ -374,6 +387,9 @@ function update(t){
       spinButton.title=title;spinButton.setAttribute('aria-label',title)
     }
     drawer.update()
+    const fps=observe?pace.sample(t,reusingRoom):0
+    if(observe&&pace.tier!==relief)adjustWork(pace.tier)
+    meter(fps,relief,canvas)
     const sight=planView(camera,at)
     if(!streamed){
       const ids=sight.ids
@@ -394,7 +410,7 @@ function update(t){
     }
     precise=false
     const visible=sight.ids
-    game.others(dt,pose,visible)
+    game.others(dt,pose,visible,sight)
     marks(dt,pose,visible,game.life.showBooks)
     actionsUI.update()
     render(renderer,camera,at,sight)
@@ -412,7 +428,7 @@ function update(t){
       canvas.focus({preventScroll:true})
       setTimeout(hint,10500)
     }
-  }
+  }else pace.pause()
   requestAnimationFrame(tick)
 }
 const tabs=[...el('tabs').children]

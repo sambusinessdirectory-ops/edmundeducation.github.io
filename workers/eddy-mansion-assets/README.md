@@ -29,6 +29,9 @@ The public route is [Eddy's Mansion](https://edmundeducation.com/eddys-mansion/)
 - Three shared packs and the arrival room, its neighbours and visible reflections are prioritised. Farther lighting can finish after entry. Requests have stall timeouts and retry on the R2 route. A file is checked for size and SHA-256 before use, including Cache Storage hits. The browser may evict cached resources.
 - The render target changes on display choice or viewport change. Walking and standing use the same pixel budget. Original uses Phase III's DPR and pixel limits. Touch or constrained devices start at Balanced and can choose Original. Those devices release static shading arrays after GPU upload and retain the triangle data used by camera and foot placement. A lost WebGL context offers reload.
 - The renderer shares doorway visibility between streaming and drawing. The mirror sees only the projected marble area, with a border for filtering. Each camera tests whole figures separately. Curtain bounds include the complete motion. Skinned parts sharing their material, parent, transform and wardrobe morphs can render together. The player retains the original mesh detail at every quality level.
+- The renderer observes the time between active frames. Slow stretches switch on Auto, which selects lighter index ranges for curved surfaces at distance and for reflections. The original vertices, normals, texture coordinates and light charts are shared. The camera and hoof tests always use the original triangles. Only distant companions and mirrored characters can use fewer triangles. The active character always has the full mesh in the main view. The optional frame rate display in Settings counts rendered frames locally for this visit and shows the drawing buffer size.
+- On a steady camera in Auto, a colour and depth cache holds the full-detail architecture. Residents, props in hand, study markers, lamp glows and the reflective floor are composited live. Moving the lens, picking up a cup, changing a fixture, loading a room or resizing invalidates the cache. If the GPU cannot allocate the target, the regular live renderer remains available.
+- Touch and memory-constrained devices with ASTC support can load the 12 original-size lighting atlases as compressed GPU blocks. Each room retries its R2 copy and falls back to the original WebP pack on failure. To rebuild after changing a lighting bake, run `node tools/lighting.mjs` with Xcode's TextureConverter available. The ordinary restore and release paths use the verified files from `src/light-packs.json` and need no converter.
 - A direct URL fragment selects a destination, for example `#library`, `#master` or `#garden`. M opens the floor plan, H toggles controls and F toggles full screen where supported.
 
 ## Rebuild and test
@@ -40,6 +43,7 @@ npm ci
 npm run restore
 npm run build
 node tools/check-friends.mjs
+node tools/check-detail.mjs
 node ../../tools/test-schedule-character-level.mjs
 npm run verify
 mkdir -p checks

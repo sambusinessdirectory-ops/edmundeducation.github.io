@@ -60,7 +60,7 @@ export function setupLighting(batches,bulbs,curtains){
     lamps.push(c)
    }
    const bank=new Float32Array(48).fill(1)
-   const data={bank,day:curtains.filter(d=>d.room===room),level:new T.Vector3(1,1,1),spec:[],sun:[]}
+   const data={bank,day:curtains.filter(d=>d.room===room),level:new T.Vector3(1,1,1),spec:[],sun:[],clusters:new Float32Array(80)}
    uniforms[room]=data
    for(const mesh of batches.filter(b=>b.name===room)){
      const a=mesh.geometry.attributes, count=a.position.count, field=new Uint8Array(count*4)
@@ -82,6 +82,7 @@ export function setupLighting(batches,bulbs,curtains){
      mesh.geometry.setAttribute('circuit',new T.Uint8BufferAttribute(field,4))
      const {uniforms:u}=mesh.material
      u.dimmer={value:bank};u.roomPower={value:data.level};u.drawn={value:blinds}
+     u.clusters={value:data.clusters}
      if(!data.spec.length){
        for(const p of u.lamps.value)if(p.w)data.spec.push([p,p.w,near(g,p.x,p.y,p.z)])
        for(const p of u.daylight.value)if(p.w)data.sun.push([p,p.w])
@@ -109,6 +110,15 @@ export function setFixtures(items,on){
  if(items.some(o=>o.kind==='lamp'))remember('lights.v2',Object.fromEntries(lamps.map(l=>[l.id,l.on])))
 }
 export function changeFixture(item){setFixtures([item],item.kind==='curtain'?item.closed:!item.on)}
+// Rows of four lights let the fragment shader evaluate one vector of
+// highlights at once. Positions and powers are shared by every room batch.
+function cluster(target,lights,start){
+ for(let i=0;i<lights.length;i++){
+   const p=lights[i][0],k=start+16*(i>>2)+(i&3)
+   target[k]=p.x;target[k+4]=p.y;target[k+8]=p.z;target[k+12]=p.w
+ }
+}
+export let roomRevision=0
 export function animateRooms(dt){
  let moving=false
  const change=(o,t,k)=>{
@@ -118,7 +128,7 @@ export function animateRooms(dt){
    moving=true
  }
  for(const [id,g] of groups){
-   const {bank,level,day,sun,spec}=uniforms[id]
+   const {bank,level,day,sun,spec,clusters}=uniforms[id]
    let a=0,b=0,count=0
    for(const l of g){
      change(l,+l.on,3.3)
@@ -137,7 +147,9 @@ export function animateRooms(dt){
    level.set(brightness(a),brightness(b),cover)
    for(const [p,w,n] of spec)p.w=w*(.00001+.99999*bank[n])
    for(const [p,w] of sun)p.w=w*(1-.98*cover)
+   cluster(clusters,spec,0);cluster(clusters,sun,48)
  }
+ if(moving)roomRevision++
  return moving
 }
 export function brightness(p){

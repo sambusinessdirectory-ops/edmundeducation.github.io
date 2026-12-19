@@ -1,4 +1,6 @@
-import {setupLighting,glowControls} from './rooms.js'
+import {setupLighting,glowControls,roomRevision} from './rooms.js'
+import {backdrop} from './still.js'
+import {doorway,marble,inView} from './apertures.js'
 import {registerMat} from './footing.js'
 import {garden} from './conservatory.js'
 import {bar} from './bar.js'
@@ -8,6 +10,7 @@ import {suites} from './suites.js'
 import {library,study,spiral} from './collections.js'
 import {hall} from './reception.js'
 import {vs,fs} from './heritage.js'
+import {component,partition,rigView} from './detail.js'
 import * as T from 'three'
 import {isHeritage,layouts,layout} from './atlas.js'
 import {maps} from './resources.js'
@@ -63,8 +66,11 @@ function start(id,bounds=areas[id],base=0,height=4.18){
   reset()
 }
 const needsCutout=k=>k===112||k===139||k===141||k===142
-function reset(){buf={p:[],n:[],c:[],uv:[],i:[],rects:[],folds:[],drinks:[],cutout:false}}
-function flush(reflect=false){
+// Keep the authored grain seed independent of the GPU index width.
+let grainOffset=0
+function reset(){buf={parts:[],p:[],n:[],c:[],uv:[],i:[],rects:[],folds:[],drinks:[],cutout:false}}
+function flush(reflect=false,split=false){
+  if(!split)grainOffset=0
   if(!buf.i.length)return
   const geometry=new T.BufferGeometry()
   for(const [name,key,count] of [['position','p',3],['normal','n',3],['uv','uv',2]])
@@ -87,6 +93,7 @@ function flush(reflect=false){
     lamps:zone.lamps,daylight:zone.daylight,mirror:reflect?target.texture:zone.ao,shiny:reflect,screen}
   const uniforms=Object.fromEntries(Object.entries(args).map(([k,value])=>[k,{value}]))
   const mesh=new T.Mesh(geometry,new T.ShaderMaterial({vertexShader:vs,fragmentShader:fs,uniforms,side:T.FrontSide}))
+  if(reflect)mesh.material.defines={MARBLE:1}
   if(buf.folds.length){mesh.material.defines={CURTAINS:1};mesh.frustumCulled=false}
   if(buf.drinks.length){
     mesh.material.defines={...mesh.material.defines,DRINKS:1};uniforms.taken={value:taken}
@@ -100,6 +107,7 @@ function flush(reflect=false){
     mesh.userData.sources=zone.sources
     mesh.userData.sparks=zone.sparks
   }
+  if(buf.parts.length&&!reflect)mesh.userData.parts=buf.parts
   mesh.name=zone.id;scene.add(mesh);batches.push(mesh)
   if(reflect)floorMeshes.push(mesh)
   reset()
@@ -143,7 +151,10 @@ function lightHalos(){
 function emit(shape,x,y,z,w,h,d,k,q){
   m.compose(v.set(x,y,z),q||quat.identity(),n.set(w,h,d)).premultiply(transform)
   nm.getNormalMatrix(m)
-  const a=shape.attributes,p=a.position,count=p.count,offset=buf.p.length/3,[r,g,b,t]=mat(k)
+  const a=shape.attributes,p=a.position,count=p.count,[r,g,b,t]=mat(k)
+  const browser=typeof window!=='undefined'
+  if(browser&&buf.p.length/3+count>65534)flush(false,true)
+  const offset=buf.p.length/3,first=buf.i.length
   if(needsCutout(t))buf.cutout=true
   if(carried)buf.drinks.push([offset,count,carried.index])
   if(t===9||t===137||t===139){
@@ -154,7 +165,7 @@ function emit(shape,x,y,z,w,h,d,k,q){
   }
   const fine=isHeritage(zone.id)
   if(fine&&(shape===geo.box||shape===geo.face))buf.rects.push([offset,count])
-  const shift=(offset*.132739)%1,ori=w>h&&w>=d?0:h>d?1:2
+  const shift=(grainOffset*.132739)%1,ori=w>h&&w>=d?0:h>d?1:2
   for(let i=0;i<count;i++){
     // Walnut uses oriented grain coordinates exclusively. Reuse the same
     // full-precision UV pair as all other finishes instead of storing both.
@@ -178,7 +189,9 @@ function emit(shape,x,y,z,w,h,d,k,q){
   }
   if(shape.index)for(const j of shape.index.array)buf.i.push(offset+j)
   else for(let j=0;j<count;j++)buf.i.push(offset+j)
-  if(buf.p.length>3*175000)flush()
+  if(browser)buf.parts.push(component(shape,offset,first,buf.i.length-first,needsCutout(t)))
+  grainOffset+=count
+  if(grainOffset>175000)flush()
 }
 function box(x,y,z,w,h,d,k,angle=0){emit(geo.box,x,y,z,w,h,d,k,angle?quat.setFromAxisAngle(up,angle):null)}
 function face(x,y,z,w,h,k,flat=false){
@@ -214,6 +227,7 @@ function arc(x,y,z,rx,ry,r,k,from=0,to=PI,count=28){
   const g=new T.BufferGeometry()
   g.setAttribute('position',new T.Float32BufferAttribute(p,3))
   g.setAttribute('uv',new T.Float32BufferAttribute(uv,2))
+  g.userData.grid=[1,steps,4]
   g.setIndex(index);g.computeVertexNormals()
   emit(g,0,0,0,1,1,1,k)
 }
@@ -385,43 +399,15 @@ const portal=doors.map(([x,z,axis,w,f])=>{
   const dx=axis==='x'?.27:w*.5,dz=axis==='x'?w*.5:.27
   return new T.Box3(new V(x-dx,f*H-.2,z-dz),new V(x+dx,f*H+3.68,z+dz))
 })
-// Capture the surrounding architecture for polished timber, brass and crystal.
-// One reflection probe per lit room, including the upper gallery in the hall.
-// Index short runs of triangles once. Reusing the original vertex and index
-// buffers keeps adjacent pieces continuous when a doorway clips a distant room.
-const rangeSize=3*512
+export let relief=0,reusingRoom=false
+export function adjustWork(value){
+  relief=value;sceneRevision++
+  document.documentElement.classList.toggle('economy',value>0)
+}
 function indexBatches(mesh){
-  const g=mesh.geometry,points=g.attributes.position.array,indices=g.index.array
-  const ranges=[],size=rangeSize
-  const folds=g.attributes.fold?.array
-  const cutouts=mesh.material.defines.CUTOUT&&g.attributes.style.array
-  let segment=0
-  for(let start=0;start<indices.length;start+=size){
-    const end=Math.min(indices.length,start+size)
-    let x=Infinity,y=x,z=x,X=-x,Y=X,Z=X
-    let material=+!!cutouts
-    for(let i=start;i<end;i++){
-      const a=3*indices[i],u=points[a],v=points[a+1],w=points[a+2]
-      x=Math.min(x,u);y=Math.min(y,v);z=Math.min(z,w)
-      X=Math.max(X,u);Y=Math.max(Y,v);Z=Math.max(Z,w)
-      // A curtain only moves between the two rail positions plus a small
-      // vertical flutter. Include its complete sweep, not the whole room.
-      const j=4*indices[i]
-      if(material){
-        const k=cutouts[j+3]
-        if(needsCutout(k))material=0
-      }
-      if(folds&&folds[j+3]){
-        const U=u+folds[j],V=v+folds[j+1],W=w+folds[j+2]
-        x=Math.min(x,U);y=Math.min(y,V-.026);z=Math.min(z,W)
-        X=Math.max(X,U);Y=Math.max(Y,V+.026);Z=Math.max(Z,W)
-      }
-    }
-    const box=new T.Box3(new V(x,y,z),new V(X,Y,Z)).expandByScalar(.017)
-    if(ranges.length&&ranges[ranges.length-1].material!==material)segment++
-    ranges.push({start,count:end-start,box,material,segment})
-  }
-  mesh.userData.ranges=ranges
+  const cutouts=!!mesh.material.defines.CUTOUT
+  partition(mesh,mesh.userData.parts,cutouts)
+  delete mesh.userData.parts
   mesh.userData.runs=[]
   mesh.userData.materials=[mesh.material]
   if(cutouts){
@@ -433,31 +419,57 @@ function indexBatches(mesh){
       fragmentShader:fs,uniforms:mesh.material.uniforms,side:T.FrontSide}))
   }
 }
-function clipRanges(mesh,volume){
+function clipRanges(mesh,info,camera,reflected,quality){
   const g=mesh.geometry
   if(!mesh.userData.ranges)return
   g.clearGroups()
+  g.setDrawRange(0,Infinity)
   const pool=mesh.userData.runs
-  let run
-  for(const r of mesh.userData.ranges){
-    if(!volume.intersectsBox(r.box))continue
-    // Bridge a single gap rather than issuing many tiny calls on WebKit.
-    if(run&&r.segment===run.segment&&r.start-run.start-run.count<=rangeSize)run.count=r.start+r.count-run.start
-    else{
-      run=pool[g.groups.length]??={}
-      run.materialIndex=r.material;run.segment=r.segment
-      run.start=r.start;run.count=r.count;g.groups.push(run)
+  const scale=1.65/camera.projectionMatrix.elements[5]
+  const factor=quality?(quality===2?1:.62)*(reflected?2.4:1)*scale:0
+  const spans=mesh.userData.ranges
+  for(const r of spans){
+    if(!inView(info,r.box)){r.level=-1;continue}
+    const d=factor&&factor*r.box.distanceToPoint(camera.position)
+    // Give the ceilings a little more detail. Use independent thresholds
+    // in each direction so small camera movements don't flip a mesh back.
+    const last=reflected?r.mirrorLevel:r.mainLevel
+    const near=r.box.min.y-camera.position.y>1.5?3.7:3.05
+    r.level=d>(last===2?7.75:8.25)?2:d>(last?near-.24:near+.12)?1:0
+    if(reflected)r.mirrorLevel=r.level
+    else r.mainLevel=r.level
+  }
+  for(let level=0;level<=(factor?2:0);level++){
+    let run
+    const bridge=3*(level?1070:1800)
+    for(const r of spans){
+      if(r.level!==level){if(r.level!==-1)run=null;continue}
+      const start=level===2?r.far:level?r.mid:r.start
+      const count=level===2?r.farCount:level?r.midCount:r.count
+      // A short gap can be cheaper than an extra WebGL call. Never cross a
+      // visible span from a different level or it would draw both meshes.
+      if(run&&r.material===run.materialIndex&&start-run.start-run.count<=bridge)
+        run.count=start+count-run.start
+      else{
+        run=pool[g.groups.length]??={}
+        run.materialIndex=r.material
+        run.start=start;run.count=count;g.groups.push(run)
+      }
     }
   }
   if(g.groups.length===0)mesh.visible=false
   else mesh.material=mesh.userData.materials
 }
+let sceneRevision=0
+// One reflection probe per lit room, including the upper gallery in the hall.
 const probes=new Map()
 export function captureInteriors(renderer,selection){
+ sceneRevision++
  const bg=scene.background
  for(const mesh of batches)if(mesh.userData.ranges){
    mesh.material=mesh.userData.materials[0]
    mesh.geometry.clearGroups()
+   mesh.geometry.setDrawRange(0,mesh.userData.originalCount)
  }
  scene.background=new T.Color(0x513e32)
  for(const h of halos)h.visible=false
@@ -507,19 +519,22 @@ function throughDoors(camera,id,aperture=whole){
     return r
   })
   const visible=new Map()
-  function enter(key,clip,used,depth){
+  const test=windows.map((r,i)=>r&&doorway(camera.position,i))
+  const floor=camera===mirrorCam?marble(camera.position):null
+  function enter(key,clip,used,depth,route=[]){
     const existing=visible.get(key)
     if(existing){
+      existing.routes.push(route)
       existing.depth=Math.min(depth,existing.depth)
       for(let i=0;i<4;i++)existing.region[i]=i<2?Math.min(existing.region[i],clip[i]):Math.max(existing.region[i],clip[i])
-    }else visible.set(key,{depth,region:clip.slice()})
+    }else visible.set(key,{depth,region:clip.slice(),routes:[route],floor})
     for(let i=0;i<links.length;i++){
       const [a,b]=links[i],r=windows[i]
       if((used&(1<<i))||!r||(key!==a&&key!==b))continue
       const x0=Math.max(clip[0],r[0]),x1=Math.min(clip[2],r[2])
       const y0=Math.max(clip[1],r[1]),y1=Math.min(clip[3],r[3])
       if(x0>=x1||y0>=y1)continue
-      enter(key===a?b:a,[x0,y0,x1,y1],used|(1<<i),depth+1)
+      enter(key===a?b:a,[x0,y0,x1,y1],used|(1<<i),depth+1,test[i]?route.concat(test[i]):route)
     }
   }
   enter(id,aperture,0,0)
@@ -538,12 +553,13 @@ function throughDoors(camera,id,aperture=whole){
   }
   return visible
 }
-function show(visible,reflected=false){
+function show(camera,visible,reflected,cache){
   for(const mesh of batches){
-    mesh.visible=visible.has(mesh.name)&&(!reflected||!floorMeshes.includes(mesh))
+    const floor=floorMeshes.includes(mesh)
+    mesh.visible=visible.has(mesh.name)&&(floor?!reflected:cache!==2)
     const info=visible.get(mesh.name)
     mesh.renderOrder=info?.depth??0
-    if(mesh.visible&&!reference)clipRanges(mesh,info.volume)
+    if(mesh.visible&&!reference)clipRanges(mesh,info,camera,reflected,cache===1?0:relief)
   }
   for(const glow of halos)glow.visible=!reflected&&visible.has(glow.name)
 }
@@ -603,32 +619,91 @@ export function roomsInView(camera,pose){return planView(camera,pose).ids}
 // A skinned mesh's original bounds describe its bind pose. Test the complete
 // moving figure once per camera instead, leaving animation and navigation live.
 const envelope=new T.Box3()
+let background,reflectionBase
+const held=taken.slice()
+function depthOnly(on){
+  for(const mesh of batches){
+    if(!mesh.visible)continue
+    const data=mesh.userData
+    if(!data.materials)continue
+    if(!data.depth){
+      data.depth=data.materials.map(mat=>new T.ShaderMaterial({
+        defines:mat.defines,uniforms:mat.uniforms,vertexShader:vs,colorWrite:false,
+        fragmentShader:`
+          varying vec2 U;
+          varying vec3 power;
+          flat varying float K;
+          void main(){
+            #ifdef CUTOUT
+            int k=int(K+.5);
+            if((k==112||k==141||k==142)&&length(U-.5)>.5)discard;
+            if(k==139&&power.x<.02)discard;
+            #endif
+            gl_FragColor=vec4(0.);
+          }`
+      }))
+    }
+    mesh.material=on?data.depth:data.materials
+  }
+}
 function drawPass(renderer,camera,visible,reflected){
-  show(visible,reflected)
+  const base=reflected?reflectionBase:background
+  const size=reflected?target:null
+  let cache=base.check(!reference&&relief>0,camera,size?.width??screen.x,size?.height??screen.y,sceneRevision+roomRevision)
+  show(camera,visible,reflected,cache)
   const hidden=[]
   const field=visible.values().next().value.volume
   const family=scene.children.find(m=>m.name==='Family')
+  if(cache===1){
+    const actors=family?.visible
+    if(family)family.visible=false
+    for(const h of halos)h.visible=false
+    for(const m of floorMeshes)m.visible=false
+    if(!base.record(renderer,camera,depthOnly))cache=0
+    if(family)family.visible=actors
+    show(camera,visible,reflected,cache?2:0)
+  }
+  if(!reflected)reusingRoom=cache===2
+  base.image.visible=!!cache
   if(!reference&&family?.visible)for(const group of family.children){
-    const {resident,radius,room}=group.userData
-    if(!resident||!radius||!group.visible)continue
+    const {resident,radius,room,marker}=group.userData
+    if(marker&&group.visible){
+      const {x,y,z}=group.position
+      envelope.min.set(x-.67,y-.1,z-.67);envelope.max.set(x+.67,y+1.6,z+.67)
+      if(!inView(visible.get(marker),envelope)){
+        group.visible=false;hidden.push(group)
+      }
+    }
+    if(!resident||!group.visible)continue
+    if(!radius){
+      if(group.userData.detail)rigView(group.userData.detail,false)
+      continue
+    }
     const {x,y,z}=group.position
     envelope.min.set(x-radius,y-.43,z-radius)
     envelope.max.set(x+radius,y+2.92,z+radius)
     // An actor straddling a doorway can project into either room.
     const crossing=portal.some((box,i)=>links[i].includes(room)&&box.intersectsBox(envelope))
     const info=visible.get(room)
-    const volume=crossing?field:info?.volume
-    if(!volume?.intersectsBox(envelope)){
+    if(!(crossing?field.intersectsBox(envelope):inView(info,envelope))){
       group.visible=false
       hidden.push(group)
+    }else if(group.userData.detail){
+      const distant=!group.userData.lead&&group.position.distanceToSquared(camera.position)>(relief===2?26:49)
+      rigView(group.userData.detail,!!relief&&(reflected||distant))
     }
   }
   try{renderer.render(scene,camera)}
-  finally{for(const group of hidden)group.visible=true}
+  finally{base.image.visible=false;for(const group of hidden)group.visible=true}
 }
 export function render(renderer,camera,pose,view=planView(camera,pose)){
   renderer.getDrawingBufferSize(screen)
   const {visible,reflection}=view
+  background??=backdrop(scene)
+  reflectionBase??=backdrop(scene,true)
+  for(let i=1;i<taken.length;i++)if(held[i]!==taken[i]){
+    held.set(taken);sceneRevision++;break
+  }
   if(reflection){
     const w=Math.max(240,Math.round(Math.min(760,screen.x*.545))),h=Math.round(w*screen.y/screen.x)
     if(target.width!==w||target.height!==h)target.setSize(w,h)

@@ -27,7 +27,8 @@ export function geometryProbe(scene){
   for(const m of scene.children){
     const g=m.geometry
     if(!m.isMesh||!g?.index||!g.attributes.position||!g.attributes.style)continue
-    const vertices=g.attributes.position.array, ids=g.index.array
+    const vertices=g.attributes.position.array, ids=m.userData.collision||g.index.array
+    delete m.userData.collision
     const boxes=[]
     for(let i=0;i<ids.length;i+=size){
       const box=new T.Box3(),end=Math.min(ids.length,i+size)
@@ -75,7 +76,8 @@ import {recall,remember} from './settings.js'
 import {contact} from './footing.js'
 import {buildCharacter,lighting} from './character.js'
 export function entry(){const name=recall('character');return ['Eddy','Phoebe','Noir','Celeste','Elsie'].includes(name)?name:'Eddy'}
-import {furniture,drapes,vessels,taken} from './model.js'
+import {furniture,drapes,vessels,taken,relief} from './model.js'
+import {prepareRig} from './detail.js'
 import {createLife,visual,turn} from './life.js'
 import {brightness,roomId,zoneId} from './rooms.js'
 import {fitExpression,express} from './sipping.js'
@@ -162,10 +164,15 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
     if(m){
       batchRig(m)
       fitExpression(m.body)
+      prepareRig(m)
+      r.holder.userData.detail=m.detail
       r.holder.add(m.body)
       for(const st of m.stances)st.share=st.id===m.clothing.idlePose?1:0
       m.Idle.time=r.clock%10
-    }else r.holder.visible=false
+    }else{
+      r.holder.visible=false
+      delete r.holder.userData.detail
+    }
   }
   full.set(initial.profile.name,initial)
   function trim(){
@@ -284,6 +291,7 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
     holder.position.set(at.x,at.y+.002,at.z)
     // Include hats, tails, jumps and both ends of a reclining pose. A returning
     // drink can travel outside this envelope, so let it complete unculled.
+    holder.userData.lead=leading
     holder.userData.radius=r.drink&&r.drink.t<.8?0:r.rest?1.95:1.33
     holder.userData.room=zoneId(roomId(r.p))
     holder.updateMatrixWorld(true)
@@ -308,7 +316,7 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
     })
     return at
   }
-  function others(dt,p,visible){
+  function others(dt,p,visible,sight){
     const base=brightness(p)
     for(const l of leadLights)l.intensity=levels.get(l)*(.17+.83*base)
     for(const r of life.everyone){
@@ -319,13 +327,20 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
       const near=life.show&&d<19&&(!visible||visible.has(zoneId(roomId(r.p))))
       // Load once in an adjoining room; never stop the navigation clock offscreen.
       if(life.show&&(near||d<5.3)&&!r.model)ambient(r)
+      const appeared=!r.holder.visible&&near
       r.holder.visible=!!(r.model&&near)
       r.lag+=dt
       if(!near&&compact&&r.lo&&d>17&&r.lag>.04){
         if(r.model===r.lo)attach(r,null)
         r.lo.dispose();r.lo=null
       }
-      if(near||r.drink||r.lag>.13){
+      // Keep the navigation clock live. Rig sampling for a distant idle
+      // resident can run less often than it does for a nearby companion.
+      const room=zoneId(roomId(r.p))
+      const hidden=sight&&!sight.visible.has(room)
+      const distant=relief&&near&&d>7&&!r.rest&&!r.emote&&!r.model?.gestures.current
+      const interval=!near ? .13 : distant ? (hidden ? .08 : .038) : 0
+      if(appeared||r.drink||r.lag>=interval){
         animate(r,r.lag,r.p.x-(r.px??x),r.p.z-(r.pz??z),false,false)
         r.px=r.p.x;r.pz=r.p.z;r.lag=0
       }

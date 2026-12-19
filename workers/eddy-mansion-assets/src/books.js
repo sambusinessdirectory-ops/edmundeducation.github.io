@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js'
 import {books,distance} from './paths.js'
 import {roomId,zoneId} from './rooms.js'
 
@@ -47,6 +48,13 @@ function folio(){
  }
  body(0,.01,0,.034,.064,.509,gold)
  body(.069,.062,.206,.04,.01,.218,new T.MeshBasicMaterial({color:0xae322a}),.14)
+ // The leaves, corners and covers move as one book.
+ for(const mat of [gold,leather,sheet]){
+   const pieces=group.children.filter(m=>m.material===mat)
+   const joined=mergeGeometries(pieces.map(m=>{m.updateMatrix();return m.geometry.applyMatrix4(m.matrix)}))
+   group.remove(...pieces)
+   group.add(new T.Mesh(joined,mat))
+ }
  group.rotation.x=.54
  return group
 }
@@ -57,17 +65,16 @@ export function studyMarkers(family){
    parent.add(book)
    const loop=new T.Mesh(new T.TorusGeometry(.43,.009,6,60),gold)
    loop.rotation.x=-Math.PI/2;loop.position.y=.035;parent.add(loop)
-   const sparks=new T.Group()
    const gem=new T.OctahedronGeometry(.016)
-   for(let i=0;i<10;i++){
-     const dot=new T.Mesh(gem,gold),a=i*2.4
-     dot.position.set(.398*Math.sin(a),0,.398*Math.cos(a))
-     sparks.add(dot)
-   }
+   const sparks=new T.InstancedMesh(gem,gold,10)
+   sparks.instanceMatrix.setUsage(T.DynamicDrawUsage)
+   sparks.boundingSphere=new T.Sphere(new T.Vector3(0,.75,0),.89)
    parent.add(sparks)
+   parent.userData.marker=zoneId(o.room)
    parent.position.set(o.x,o.y,o.z);parent.rotation.y=o.spin;family.add(parent)
    return {parent,book,sparks,loop,o}
  })
+ const matrix=new T.Matrix4()
  let clock=0
  return (dt,p,visible,enabled=true)=>{
    clock+=dt
@@ -81,12 +88,12 @@ export function studyMarkers(family){
      book.rotation.z=.037*Math.sin(clock*1.34)
      book.scale.setScalar(d<.57?.23:1)
      sparks.rotation.y=clock*.27
-     for(const [i,dot] of sparks.children.entries()){
-       const t=(i*.317+clock*.285)%1
-       dot.position.y=.07+t*1.37
-       dot.scale.setScalar(.18+Math.sin(t*Math.PI))
-       dot.scale.y*=2
+     for(let i=0;i<sparks.count;i++){
+       const t=(i*.317+clock*.285)%1,a=i*2.4,s=.18+Math.sin(t*Math.PI)
+       matrix.makeScale(s,s*2,s).setPosition(.398*Math.sin(a),.07+t*1.37,.398*Math.cos(a))
+       sparks.setMatrixAt(i,matrix)
      }
+     sparks.instanceMatrix.needsUpdate=true
    }
  }
 }

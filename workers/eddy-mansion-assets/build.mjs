@@ -9,7 +9,7 @@ const root='../../eddys-mansion'
 const sha=data=>createHash('sha256').update(data).digest('hex')
 const scene=JSON.parse(read('src/scene.json'))
 const packs=JSON.parse(read('allowlist.json'))
-const list={...JSON.parse(read('src/residents.json')).assets,...JSON.parse(read('prior-web.json')),...JSON.parse(read('src/friends.json')).assets}
+const list={...JSON.parse(read('src/light-packs.json')).assets,...JSON.parse(read('src/residents.json')).assets,...JSON.parse(read('prior-web.json')),...JSON.parse(read('src/friends.json')).assets}
 for(const [key,len] of Object.entries(list)){
  const b=read('public/web/'+key)
  assert.equal(b.length,len)

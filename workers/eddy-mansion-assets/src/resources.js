@@ -1,4 +1,5 @@
 import {prints} from './patterns.js'
+import {gunzipSync} from 'three/addons/libs/fflate.module.js'
 import * as T from 'three'
 export const objects={}, maps={}, baked={}
 export function parseObjects(meshes,buffer){
@@ -11,6 +12,7 @@ export function parseObjects(meshes,buffer){
       g.setAttribute(name,new T.BufferAttribute(data,length))
     }
     g.setIndex(new T.BufferAttribute(new Uint16Array(buffer,offset+16*vcount,count),1))
+    g.userData.sculpture=true
     objects[k]={g,finish:'ffffff'+(29+ix),aspect}
   }
 }
@@ -18,9 +20,20 @@ function surface(w,h=w){
   const c=document.createElement('canvas');c.width=w;c.height=h
   return c.getContext('2d')
 }
+// Authored textures are immutable. A WebGL context loss already reloads
+// the scene from verified packs. Release the decoded image or canvas as
+// soon as its final mip chain is resident instead of retaining both copies.
+function afterUpload(t){
+  const image=t.image
+  t.onUpdate=null
+  t.image=null
+  if(image instanceof HTMLCanvasElement)image.width=image.height=1
+  else if(image instanceof HTMLImageElement)image.removeAttribute('src')
+}
 function texture(image,wrap=false){
   const t=new T.Texture(image)
   if(wrap)t.wrapS=t.wrapT=T.RepeatWrapping
+  if(typeof window!=='undefined')t.onUpdate=afterUpload
   t.anisotropy=8
   t.needsUpdate=true
   return t
@@ -192,19 +205,35 @@ function ornament(){
   g.restore()
   return texture(g.canvas)
 }
+export function attachBlocks(name,{width,height},buffer,upload){
+  const data=gunzipSync(new Uint8Array(buffer))
+  if(data.length!==Math.ceil(width/5)*Math.ceil(height/5)*16)throw Error('Lighting block count')
+  const t=new T.CompressedTexture([{width,height,data}],width,height,T.RGBA_ASTC_5x5_Format)
+  t.minFilter=t.magFilter=T.LinearFilter
+  t.onUpdate=()=>{t.mipmaps[0].data=null;t.onUpdate=null}
+  t.needsUpdate=true
+  try{upload(t)}catch(error){t.dispose();throw error}
+  baked[name]=t
+}
 export function attachImage(name,image){
   const t=texture(image)
   t.flipY=false;t.generateMipmaps=false;t.anisotropy=1;t.minFilter=t.magFilter=T.LinearFilter
   baked[name]=t
 }
 const breathe=()=>new Promise(r=>setTimeout(r,0))
-export async function prepareTextures(img,land){
-  for(const n of ['walnut','patina','hide','parquet','meadow','rugWeave','vintageRunner'])maps[n+'Map']=texture(img[n],true)
-  maps.art=makeArt(img,land)
-  await breathe()
-  maps.libraryMap=books()
-  maps.ornament=ornament()
-  await breathe()
-  maps.printMap=texture(prints(surface))
-  maps.detailMap=texture(prints(surface,true))
+export async function prepareTextures(img,land,upload){
+  const commit=async(key,value)=>{
+    maps[key]=value
+    if(upload)upload(value)
+    await breathe()
+  }
+  for(const n of ['walnut','patina','hide','parquet','meadow','rugWeave','vintageRunner'])
+    await commit(n+'Map',texture(img[n],true))
+  // Finish one at a time. Two 4096² canvases would otherwise coexist
+  // with all of the decoded artwork and the GPU copies during loading.
+  await commit('art',makeArt(img,land))
+  await commit('libraryMap',books())
+  await commit('ornament',ornament())
+  await commit('printMap',texture(prints(surface)))
+  await commit('detailMap',texture(prints(surface,true)))
 }

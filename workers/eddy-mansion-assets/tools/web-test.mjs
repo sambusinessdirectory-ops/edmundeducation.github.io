@@ -67,7 +67,18 @@ try{
   await page.locator('[data-mode='+m+']').click()
   assert.equal(await page.locator('canvas').getAttribute('data-quality'),m)
  }
+ if(tablet){
+  await page.locator('#showRate').click()
+  assert.equal(await page.locator('#showRate').getAttribute('aria-checked'),'true')
+ }
  await page.locator('#closeSettings').click()
+ if(tablet){
+   await page.waitForFunction(()=>/fps.*2266 × 1488/.test(document.querySelector('#frameRate').textContent))
+   await page.locator('#settings').click()
+   await page.locator('#showRate').click()
+   await page.locator('#closeSettings').click()
+   assert.ok(await page.locator('#frameRate').isHidden())
+ }
  await page.locator('#next').click()
  await page.waitForFunction(()=>document.getElementById('name').textContent==='West Passage')
  await page.locator('#planBtn').click()

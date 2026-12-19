@@ -1,0 +1,90 @@
+{
+  "rooms": {
+    "master": {
+      "sha": "4e95df667a55632228efe4b87350cbd184c764a5cf3f8683bf2f6db818600efd",
+      "bytes": 1388927,
+      "width": 2432,
+      "height": 1946
+    },
+    "guest": {
+      "sha": "8a32b63bc3af63dfde4b5d14585acdca7b5cc0910e298cc9b17bff73ed1f475b",
+      "bytes": 1270289,
+      "width": 2048,
+      "height": 1958
+    },
+    "cards": {
+      "sha": "f5a3f3b4c9d5ecfb706563c164dbce87edb0af6d1aa94a784672887142a75444",
+      "bytes": 1389606,
+      "width": 2176,
+      "height": 2043
+    },
+    "bar": {
+      "sha": "bcc79063727524c03d3220cb311cd97bf8733c974d1aacea1f61e7879638f082",
+      "bytes": 1423334,
+      "width": 2304,
+      "height": 1953
+    },
+    "music": {
+      "sha": "0f9f1fd43bd13c0ebad9a4f8562b277e32e4cc75608ba99bb012be580df76d8d",
+      "bytes": 1259039,
+      "width": 2176,
+      "height": 2051
+    },
+    "garden": {
+      "sha": "3ea12d6908634ea7f86b0d2e37d3d8f633c65d14f64ea26061dc514451ae7a4c",
+      "bytes": 1243755,
+      "width": 2048,
+      "height": 1663
+    },
+    "west": {
+      "sha": "1b0b1dfd5210f291e0ad6842167ea69daf0a4665ac7c8227a20dc7598b6c3f0b",
+      "bytes": 580532,
+      "width": 1664,
+      "height": 1263
+    },
+    "east": {
+      "sha": "5cf86681eefceaaaed13f76f8249c34bb661e826a942f5469b79d371f1e5d431",
+      "bytes": 569737,
+      "width": 1664,
+      "height": 1255
+    },
+    "hall": {
+      "sha": "380c01b3f17f64ef93a548542e2c9250cf8865eac9f1c54a64bdedd173bf486a",
+      "bytes": 2684630,
+      "width": 2560,
+      "height": 3740
+    },
+    "library": {
+      "sha": "e6505e129fd8e7388e09d20e63e22230ed237a42564486591884190cb0b8a60a",
+      "bytes": 1762930,
+      "width": 2304,
+      "height": 2653
+    },
+    "study": {
+      "sha": "ac65240fc1e28ba9734e334179019b501a30f3b954785a6af1498531549feaf4",
+      "bytes": 1420000,
+      "width": 2048,
+      "height": 2132
+    },
+    "stair": {
+      "sha": "86c229daaf243829ff191f2b8148bee3b3e987b56a63986ea3eec3cc51193773",
+      "bytes": 643284,
+      "width": 1536,
+      "height": 1207
+    }
+  },
+  "assets": {
+    "4e95df667a55632228efe4b87350cbd184c764a5cf3f8683bf2f6db818600efd.bin": 1388927,
+    "8a32b63bc3af63dfde4b5d14585acdca7b5cc0910e298cc9b17bff73ed1f475b.bin": 1270289,
+    "f5a3f3b4c9d5ecfb706563c164dbce87edb0af6d1aa94a784672887142a75444.bin": 1389606,
+    "bcc79063727524c03d3220cb311cd97bf8733c974d1aacea1f61e7879638f082.bin": 1423334,
+    "0f9f1fd43bd13c0ebad9a4f8562b277e32e4cc75608ba99bb012be580df76d8d.bin": 1259039,
+    "3ea12d6908634ea7f86b0d2e37d3d8f633c65d14f64ea26061dc514451ae7a4c.bin": 1243755,
+    "1b0b1dfd5210f291e0ad6842167ea69daf0a4665ac7c8227a20dc7598b6c3f0b.bin": 580532,
+    "5cf86681eefceaaaed13f76f8249c34bb661e826a942f5469b79d371f1e5d431.bin": 569737,
+    "380c01b3f17f64ef93a548542e2c9250cf8865eac9f1c54a64bdedd173bf486a.bin": 2684630,
+    "e6505e129fd8e7388e09d20e63e22230ed237a42564486591884190cb0b8a60a.bin": 1762930,
+    "ac65240fc1e28ba9734e334179019b501a30f3b954785a6af1498531549feaf4.bin": 1420000,
+    "86c229daaf243829ff191f2b8148bee3b3e987b56a63986ea3eec3cc51193773.bin": 643284
+  }
+}

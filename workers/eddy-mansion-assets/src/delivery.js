@@ -1,6 +1,8 @@
 // Content-addressed scene packs. The published assets and the R2 recovery
 // path must pass the same byte count and SHA-256 before any data is decoded.
 import manifest from './scene.json'
+import lightPacks from './light-packs.json'
+import {attachBlocks} from './resources.js'
 import {attachImage,parseObjects,prepareTextures} from './resources.js'
 import land from './source/land.json'
 const {packs,thumbs,meshes}=manifest
@@ -12,7 +14,7 @@ const completed=new Map()
 const settle=new Map(),job=new Map(),queue=[]
 let active=0,stored,initial=[],loader=null
 const img={},limit=navigator.connection?.saveData?3:5
-const base=host+'/v1/'
+let blocks=false,sendTexture
 const wait=ms=>new Promise(r=>setTimeout(r,ms))
 const storage=async()=>{
  try {
@@ -34,8 +36,8 @@ function progress(key,n){
  }
  loader(size/total)
 }
-async function network(key,url,attempt){
- const abort=new AbortController(),pack=packs[key]
+async function network(key,url,attempt,pack){
+ const abort=new AbortController()
  let timer
  function reset(){
   clearTimeout(timer)
@@ -62,8 +64,9 @@ async function network(key,url,attempt){
   return target.buffer
  }finally{clearTimeout(timer)}
 }
-async function read(key){
- const pack=packs[key],file=pack.sha+'.bin',url=base+file
+async function read(key,compressed=false){
+ const pack=compressed?lightPacks.rooms[key]:packs[key]
+ const file=(compressed?'/web/':'/v1/')+pack.sha+'.bin',url=host+file
  const cache=await storage()
  if(cache){
   try{
@@ -81,17 +84,28 @@ async function read(key){
  for(let n=0;n<3;n++){
   try{
    if(n===2)await wait(750)
-   const bytes=await network(key,n===1?host+'/r2/v1/'+file:url,n)
+   const bytes=await network(key,n===1?host+'/r2'+file:url,n,pack)
    if(!await matches(bytes,pack))throw Error('Pack integrity check')
    progress(key,pack.bytes)
    if(cache)cache.put(url,new Response(bytes,{headers:{'content-type':'application/octet-stream'}})).catch(()=>{})
    return bytes
   }catch(e){
-   if(n===2)throw new Error('A mansion file could not be loaded. Please check your connection and try again.',{cause:e})
+   if(n===2||(compressed&&n===1))throw new Error('A mansion file could not be loaded. Please check your connection and try again.',{cause:e})
   }
  }
 }
 async function unpack(key){
+ if(blocks&&lightPacks.rooms[key]){
+   try{
+     const data=await read(key,true)
+     attachBlocks(key,lightPacks.rooms[key],data,sendTexture)
+     progress(key,packs[key].bytes)
+     return
+   }catch{
+     // A cache or CDN failure must never block a room or dim its lights.
+     // Use the original verified pack and normal image decoder instead.
+   }
+ }
  const data=await read(key)
  await Promise.all(packs[key].items.map(async([name,offset,count,ext])=>{
   const bytes=new Uint8Array(data,offset,count)
@@ -122,7 +136,8 @@ export function promote(ids){
   if(i>=0){queue.splice(i,1);queue.unshift(id)}
  }
 }
-export function loadScene(ordered,update){
+export function loadScene(ordered,update,upload,useBlocks=false){
+ blocks=useBlocks;sendTexture=upload
  initial=[...common,...ordered]
  loader=update
  for(const key of new Set([...initial,...Object.keys(packs)])){
@@ -131,7 +146,7 @@ export function loadScene(ordered,update){
  }
  pump()
  const ready=Promise.all(common.map(k=>job.get(k))).then(async()=>{
-  await prepareTextures(img,land)
+  await prepareTextures(img,land,upload)
   for(const key in img)delete img[key]
  })
  const full=Promise.all(job.values())

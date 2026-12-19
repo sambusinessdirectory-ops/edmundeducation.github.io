@@ -180,3 +180,17 @@ body:has(footer.stacked):not(.tour) #stick{bottom:calc(var(--foot) + 132px)}
  #interact{bottom:auto;top:calc(var(--roof) + var(--bh) + 19px)}
  .hasAction #stream{display:none}
 }
+
+/* Match the live walnut glass with a nearly opaque finish when real-time
+   background blurs compete with the 3D view for compositor time. */
+html.economy body{--glass:linear-gradient(155deg,#452a1efa,#23130ef7 88%)}
+html.economy body :is(#home,#stick,#sprint,#places,#utilities,#speech,#nowPlaying,#roster,#closet,#interact,#hints,header button,footer button){
+  -webkit-backdrop-filter:none;backdrop-filter:none
+}
+html.economy #stick{background:radial-gradient(#39231987,#27170fa6)}
+#showRate{margin-top:8px;color:#ffedc6}
+#showRate small{display:block;color:#dfc9ad;font:12px/1.35 "Helvetica Neue",Arial,sans-serif;margin-top:4px}
+#frameRate{position:fixed;pointer-events:none;user-select:none;top:calc(var(--pad) + var(--bh) + 14px);
+ left:var(--pad);padding:7px 11px;border:1px solid #e4be7e80;border-radius:9px;
+ font:600 12px/1.25 "Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums;
+ color:#ffdfaa;background:#24130eef;box-shadow:0 2px 5px #160c071f;z-index:2}

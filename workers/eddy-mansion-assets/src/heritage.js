@@ -34,7 +34,7 @@ void main(){
  }
  #endif
  L=vec3(0.);
- if(lightCoord.x<0.&&hasLightmap)L=textureLod(lightmap,abs(lightCoord),0.).rgb*2.;
+ if(lightCoord.x<0.&&hasLightmap)L=texelFetch(lightmap,ivec2(abs(lightCoord)*vec2(textureSize(lightmap,0))),0).rgb*2.;
  gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);
  #ifdef DRINKS
  if(goblet>.5&&taken[int(goblet)]>.5)gl_Position=vec4(3.,3.,3.,1.);
@@ -43,7 +43,7 @@ void main(){
 export const fs=`
 uniform sampler2D grain,mirror,art,libraryMap,ornament,lightmap,walnutMap,patinaMap,hideMap,parquetMap,meadowMap;
 varying vec3 power;
-uniform vec4 bounds,lamps[10],daylight[5];
+uniform vec4 clusters[20];
 uniform vec2 levels,screen;
 uniform bool shiny,hasLightmap,hasProbe;
 uniform samplerCube roomProbe;
@@ -100,6 +100,22 @@ vec3 floorStone(vec2 st,vec3 tex){
    float vein=texture2D(grain,st*.29+.16*piece).b;
    return stone*(.66+.49*vein+.122*tex.z);
 }
+// Four visible-source highlights per vector. Keep all the lit fixtures,
+// and skip the power operation if the entire group faces away.
+vec2 highlights(vec4 a,vec4 b,vec4 c,vec4 strength,float pad,float exponent,vec3 ray,vec3 normal){
+  if(strength.x<=0.)return vec2(0.);
+  vec4 x=a-P.x,y=b-P.y,z=c-P.z;
+  vec4 d=x*x+y*y+z*z;
+  vec4 f=strength/(d+pad);
+  vec4 inv=inversesqrt(max(d,vec4(.000001)));
+  vec4 hot=(x*ray.x+y*ray.y+z*ray.z)*inv;
+  float spec=0.;
+  if(any(greaterThan(hot,vec4(0.))))
+    spec=dot(f,pow(clamp(hot,0.,1.),vec4(exponent)));
+  if(hasLightmap)return vec2(spec,0.);
+  vec4 source=clamp((x*normal.x+y*normal.y+z*normal.z)*inv,0.,1.);
+  return vec2(spec,dot(f,pad<1. ? .137+.51*source : .24+.614*source));
+}
 vec3 glazing(vec3 v,vec3 n,vec3 tex){
   vec3 ray=normalize(-v+.003*(tex.rgg-.5));
   vec2 p=vec2(atan(ray.z,ray.x)*.15915494+.281,asin(clamp(ray.y,-1.,1.))*.309+.518);
@@ -113,7 +129,11 @@ void main(){
   vec3 n=normalize(N),v=normalize(cameraPosition-P),R=reflect(-v,n);
   if(power.z>.001)n=normalize(mix(n,normalize(cross(dFdx(P),dFdy(P))),.86*power.z));
   vec3 shade=mix(vec3(.65,.79,1.02),vec3(1.),power.y)*power.y;
+  #ifdef MARBLE
+  const int k=4;
+  #else
   int k=int(K+.5);
+  #endif
   float nv=sat(dot(n,v)),edge=fifth(1.-nv);
   vec2 tu=abs(n.y)>.62?P.xz:vec2(abs(n.x)>abs(n.z)?P.z:P.x,P.y);
   vec3 tex=texture2D(grain,tu*.66).rgb;
@@ -239,22 +259,13 @@ void main(){
   if(k==138){gloss=.739;hard=93.;}
   vec3 diffuse=vec3(.55,.479,.438)+.13*n.y;
   if(hasLightmap)diffuse=Q.x<0.?L:texture2D(lightmap,Q).rgb*2.;
-  vec3 spec=vec3(0.);
-  for(int j=0;j<10;j++){
-    vec4 a=lamps[j];if(a.w<=0.)break;
-    vec3 b=a.xyz-P;float d=dot(b,b);
-    float f=a.w/(d+.943);
-    float hot=sat(dot(R,normalize(b)));
-    spec+=vec3(1.,.705,.369)*f*pow(hot,hard*.62);
-    if(!hasLightmap)diffuse+=vec3(1.,.704,.384)*f*(.137+.51*sat(dot(n,normalize(b))));
-  }
-  for(int j=0;j<5;j++){
-    vec4 a=daylight[j];if(a.w<=0.)break;
-    vec3 b=a.xyz-P;float d=dot(b,b);
-    float f=a.w/(d+4.);
-    spec+=vec3(.978,.981,1.)*f*pow(sat(dot(R,normalize(b))),hard*.21);
-    if(!hasLightmap)diffuse+=vec3(.79,.875,.93)*f*(.24+.614*sat(dot(n,normalize(b))));
-  }
+  vec2 warmLights=highlights(clusters[0],clusters[1],clusters[2],clusters[3],.943,hard*.62,R,n)
+    +highlights(clusters[4],clusters[5],clusters[6],clusters[7],.943,hard*.62,R,n)
+    +highlights(clusters[8],clusters[9],clusters[10],clusters[11],.943,hard*.62,R,n);
+  vec2 windows=highlights(clusters[12],clusters[13],clusters[14],clusters[15],4.,hard*.21,R,n)
+    +highlights(clusters[16],clusters[17],clusters[18],clusters[19],4.,hard*.21,R,n);
+  vec3 spec=vec3(1.,.705,.369)*warmLights.x+vec3(.978,.981,1.)*windows.x;
+  if(!hasLightmap)diffuse+=vec3(1.,.704,.384)*warmLights.y+vec3(.79,.875,.93)*windows.y;
   vec3 c=base*diffuse;
   if(k==138){
     vec3 env=roomLight(R,1.13);

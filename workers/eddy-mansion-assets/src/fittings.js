@@ -27,6 +27,7 @@ export function surface(w,h,fn,reverse=false){
   }
   const g=new T.BufferGeometry()
   g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setAttribute('uv',new T.Float32BufferAttribute(uv,2))
+  g.userData.grid=[w,h,1]
   g.setIndex(tri);g.computeVertexNormals()
   return g
 }
