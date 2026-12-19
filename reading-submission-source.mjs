@@ -67,12 +67,16 @@ export function appendReadingQuestionStructure(container, question) {
   if (question.figuresAfterControls) figures.forEach((figure) => appendFigure(container, figure));
 }
 
+export function usefulReadingInstruction(value) {
+  return /^answer every question using the passage\.?$/i.test(String(value || '').trim()) ? '' : value;
+}
+
 export function appendReadingGroupIntro(container, source, question) {
   if (!source || !question?.group) return;
   const section = create('section', 'reading-feedback-group-intro'); const heading = source.instructions?.[question.group];
-  if (heading) section.append(create('strong', '', value(heading)));
+  if (usefulReadingInstruction(heading)) section.append(create('strong', '', value(heading)));
   const group = source.questionGroups?.find((item) => item.id === question.group);
-  if (group?.text) section.append(create('p', '', value(group.text)));
+  if (usefulReadingInstruction(group?.text)) section.append(create('p', '', value(group.text)));
   if (section.childNodes.length) container.append(section);
 }
 

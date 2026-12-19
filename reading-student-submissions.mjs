@@ -1,6 +1,6 @@
 import { createReadingHorseBadge, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-2';
 import { createPassageEvidence } from './reading-passage-evidence.mjs?v=20261218-jump2';
-import { applyReadingSubmissionTranslation, appendReadingGroupIntro, appendReadingPassage, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261205-feedback-header3';
+import { applyReadingSubmissionTranslation, appendReadingGroupIntro, appendReadingPassage, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261219-review1';
 
 // Ordinary comments may also contain blank lines. Only split feedback explicitly
 // formatted as analysis, skill and practice, preserving the original mark offsets.
@@ -67,6 +67,15 @@ export function readingQuestionGrade(question, row) {
   return typeof question.isCorrect === 'boolean' ? (question.isCorrect ? 'correct' : 'wrong') : '';
 }
 
+const filters = [
+  ['all', '全部'], ['correct', '全部正確'], ['partial', '部分正確'],
+  ['wrong', '答錯'], ['review', '部分正確及答錯']
+];
+
+export function matchesReadingGrade(filter, grade) {
+  return filter === 'all' || (filter === 'review' ? grade === 'partial' || grade === 'wrong' : filter === grade);
+}
+
 export function createReadingSubmissionsController({ rpc, getToken, showView, showToast, isBookmarked = () => false, toggleBookmark = async () => false }) {
   const view = document.querySelector('[data-view="student-submissions"]'); const layout = view?.querySelector('.reading-submissions-layout');
   const list = document.querySelector('[data-reading-submission-list]'); const detail = document.querySelector('[data-reading-submission-detail]');
@@ -79,6 +88,7 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
     const target = answers.find(node => node.dataset.reviewLabel === label)
       || answers.find(node => node.dataset.reviewLabel === label.split('(')[0]);
     if (!target) return;
+    if (target.closest('.reading-submission-question-card')?.hidden) applyFilter('all');
     // Scroll only the answer page so the passage remains available for comparison.
     target.tabIndex = -1;
     target.setAttribute('aria-label', target.dataset.reviewLabel + ' 學生答案與評語');
@@ -99,7 +109,8 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
 
   function updateProgress() {
     if (!activeSubmission || !progress || view?.hidden) return;
-    const cards = [...detail.querySelectorAll('.reading-submission-question-card, .reading-submission-overall')]; if (!cards.length) return;
+    const cards = [...detail.querySelectorAll('.reading-submission-question-card, .reading-submission-overall')].filter(card => !card.hidden);
+    if (!cards.length) { progressBar.value = 0; progressLabel.textContent = 'Feedback · 評語 0%'; return; }
     const first = cards[0].getBoundingClientRect().top + scrollY; const last = cards.at(-1).getBoundingClientRect().bottom + scrollY - innerHeight * .55;
     const percent = Math.max(0, Math.min(100, Math.round(((scrollY + innerHeight * .35 - first) / Math.max(1, last - first)) * 100)));
     progressBar.value = percent; progressBar.textContent = `${percent}%`; progressLabel.textContent = `Feedback · 評語 ${percent}%`;
@@ -253,6 +264,76 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
 
   async function toggleQuestionBookmark(button, submission, question) { button.disabled = true; try { const active = await toggleBookmark({ submission, question }); button.classList.toggle('is-bookmarked', active); button.textContent = active ? '★ 已收藏' : '☆ 收藏'; } catch (error) { showToast(error.message || '未能更新收藏。'); } finally { button.disabled = false; } }
 
+  function applyFilter(filter) {
+    const cards = [...detail.querySelectorAll('.reading-submission-question-card')];
+    let visible = 0;
+    for (const card of cards) {
+      card.hidden = !matchesReadingGrade(filter, card.dataset.grade);
+      if (!card.hidden) visible++;
+    }
+    for (const intro of detail.querySelectorAll('.reading-feedback-group-intro')) {
+      let sibling = intro.nextElementSibling;
+      intro.hidden = true;
+      while (sibling?.matches('.reading-submission-question-card')) {
+        if (!sibling.hidden) { intro.hidden = false; break; }
+        sibling = sibling.nextElementSibling;
+      }
+    }
+    for (const button of detail.querySelectorAll('[data-review-filter]')) {
+      button.setAttribute('aria-pressed', String(button.dataset.reviewFilter === filter));
+    }
+    for (const button of list.querySelectorAll('.reading-submission-question-nav button')) {
+      button.hidden = !matchesReadingGrade(filter, button.dataset.grade);
+    }
+    detail.querySelector('.reading-submission-overall').hidden = filter !== 'all';
+    detail.querySelector('.reading-filter-empty').hidden = visible > 0;
+    requestAnimationFrame(updateProgress);
+  }
+
+  function reviewControls(heading, submission, source) {
+    const controls = create('div', 'reading-review-controls');
+    const group = create('div', 'reading-review-filters');
+    group.setAttribute('role', 'group');
+    group.setAttribute('aria-label', '按整題得分篩選');
+    const cards = [...detail.querySelectorAll('.reading-submission-question-card')];
+    for (const [key, label] of filters) {
+      const button = create('button', '', label);
+      button.type = 'button';
+      button.dataset.reviewFilter = key;
+      button.setAttribute('aria-pressed', String(key === 'all'));
+      button.append(create('span', '', String(cards.filter(card => matchesReadingGrade(key, card.dataset.grade)).length)));
+      button.addEventListener('click', () => applyFilter(key));
+      group.append(button);
+    }
+    controls.append(group);
+    if (submission.feedback) {
+      const button = create('button', 'reading-export-pdf', '匯出完整 PDF');
+      button.type = 'button';
+      button.addEventListener('click', async () => {
+        const popup = window.open('', '_blank');
+        if (!popup) return showToast('請允許此網站開啟彈出式視窗，再匯出 PDF。');
+        popup.document.body.textContent = '正在準備文章、翻譯及完整評語…';
+        button.disabled = true;
+        const snapshot = detail.cloneNode(true);
+        try {
+          const { printReadingFeedback } = await import('./reading-feedback-pdf.mjs?v=20261219-review1');
+          if (!source?.paragraphs?.length) throw new Error('原文未能載入，請重新開啟這份提交再試。');
+          await loadPassageTranslations(submission, source);
+          if (!popup.closed) await printReadingFeedback(popup, submission, source, snapshot);
+        } catch (error) {
+          if (!popup.closed) popup.document.body.textContent = error.message || '匯出失敗，請重新整理後再試。';
+        } finally { button.disabled = false; }
+      });
+      controls.append(button);
+    }
+    heading.append(controls);
+    const message = empty('沒有符合這項篩選的題目。請選擇其他分類。');
+    message.classList.add('reading-filter-empty');
+    message.setAttribute('role', 'status');
+    message.hidden = true;
+    heading.after(message);
+  }
+
   function renderDetail(submission, source) {
     if (!detail) return; detail.replaceChildren(); activeSubmission = submission; activeSource = source; passageButton.disabled = !source;
     const heading = create('header', 'reading-submission-detail__heading'); heading.innerHTML = '<p class="eyebrow">READING FEEDBACK</p><h2></h2><p></p>'; heading.querySelector('h2').textContent = text(submission.title || submission.sourceId); heading.querySelector('p:last-child').textContent = [text(submission.system).toUpperCase(), submission.examYear, formatDate(submission.submittedAt)].filter(Boolean).join(' · '); detail.append(heading);
@@ -265,8 +346,12 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
     (submission.questions || []).forEach((question, index) => {
       const sourceQuestion = questionSource(source, question.number); if (sourceQuestion?.group && sourceQuestion.group !== previousGroup) { appendReadingGroupIntro(detail, source, sourceQuestion); previousGroup = sourceQuestion.group; }
       const card = create('article', 'reading-submission-question-card'); card.id = `reading-feedback-question-${Number(question.number)}`; const title = create('h3'); const titleLabel = create('span', '', `Question ${Number(question.number || 0)}`); const bookmarked = isBookmarked({ submission, question }); const bookmark = create('button', `reading-question-bookmark${bookmarked ? ' is-bookmarked' : ''}`, bookmarked ? '★ 已收藏' : '☆ 收藏'); bookmark.type = 'button'; bookmark.addEventListener('click', () => void toggleQuestionBookmark(bookmark, submission, question)); title.append(createReadingHorseBadge(index, titleLabel.textContent), titleLabel, bookmark); card.append(title);
-      card.append(create('p', 'reading-submission-question-card__prompt', text(sourceQuestion?.prompt || question.prompt))); appendReadingQuestionStructure(card, sourceQuestion); if (question.context) card.append(create('blockquote', '', text(question.context)));
+      card.append(create('p', 'reading-submission-question-card__prompt', text(sourceQuestion?.prompt || question.prompt)));
+      appendReadingQuestionStructure(card, sourceQuestion);
+      const context = sourceQuestion?.context || question.context;
+      if (context) card.append(create('blockquote', '', text(context)));
       const feedbackRow = feedbackRows.get(text(question.key)) || {};
+      card.dataset.grade = readingQuestionGrade(question, feedbackRow);
       const panel = renderAnswerPanel(question, feedbackRow, sourceQuestion);
       panel.dataset.reviewLabel = 'Q' + question.number;
       card.append(panel);
@@ -277,6 +362,7 @@ export function createReadingSubmissionsController({ rpc, getToken, showView, sh
       if (feedbackRow.evidence) { const evidence = create('aside', 'reading-feedback-evidence'); evidence.append(create('strong', '', '文章證據')); evidence.append(create('blockquote', '', text(feedbackRow.evidence))); card.append(evidence); } detail.append(card);
     });
     detail.append(overall);
+    reviewControls(heading, submission, source);
     progress.hidden = false; progressBar.value = 0; progressLabel.textContent = 'Feedback · 評語 0%'; renderList(); requestAnimationFrame(updateProgress);
   }
 
