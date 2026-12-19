@@ -1,3 +1,4 @@
+import {seat,vessel} from './model.js'
 import {chair,cushion} from './upholstery.js'
 import * as T from 'three'
 import {start,flush,here,local,emit,box,face,cyl,ball,line,frame,arc,solid,source,halo,room,panels,lintel,windowPane} from './model.js'
@@ -284,6 +285,7 @@ export function spiral(){
 
 function crestChair(x,z,rotation){
  here(x,0,z,rotation,()=>{
+   seat('desk chair',0,.608,.098)
    solid(0,0,.962,.821)
    // Five brass casters and a hydraulic spindle beneath a tall leather swivel.
    for(let i=0;i<5;i++)here(0,0,0,i*tau/5,()=>{
@@ -377,8 +379,10 @@ function executiveDesk(){
    writingTools(.395,.925,.225)
    // A fluted tumbler on a coaster.
    cyl(.847,.926,-.234,.094,.014,leather)
+   vessel('Tumbler',.847,.929,-.234)
    cyl(.847,.979,-.234,.049,.099,'d4a57713',1.1,12)
    hoop(.847,1.032,-.234,.057,.057,.004,gold,true,18)
+   vessel()
    for(let j=0;j<4;j++)box(-.776,.928+j*.015,-.357,.27,.015,.199,j===3?leather:ivoryPaper,-.085)
  })
  crestChair(x,3.23,.116)

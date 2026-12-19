@@ -7,6 +7,7 @@
     "restore": "node tools/restore.mjs",
     "verify": "node tools/verify.mjs",
     "test": "node tools/web-test.mjs",
+    "test:life": "node tools/check-life.mjs",
     "motion": "node tools/motion.mjs"
   },
   "dependencies": {

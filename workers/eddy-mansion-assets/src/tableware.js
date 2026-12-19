@@ -1,5 +1,5 @@
 import * as T from 'three'
-import {here,local,emit,box,face,cyl,line,solid,frame,source,halo} from './model.js'
+import {vessel,here,local,emit,box,face,cyl,line,solid,frame,source,halo} from './model.js'
 import {pi,tau,sin,cos,both,seed,shape,surface,turned,bead,hoop,strand,flower,object,cream,stone,ivory,black,iron,gold,bronze,walnut,wood,oak,dark,ebony,opal,flame,honey,crystal} from './fittings.js'
 import {cushion} from './upholstery.js'
 import {disk} from './decor.js'
@@ -7,6 +7,7 @@ import {disk} from './decor.js'
 export const glass='91a19e138'
 export function tumbler(x,y,z,amount=.5){
  here(x,y,z,0,()=>{
+   vessel('Tumbler')
    const r=.048
    cyl(0,.008,0,.047,.016,glass,1,20)
    const part=amount*.067
@@ -23,6 +24,7 @@ export function tumbler(x,y,z,amount=.5){
      const a=j*tau/12
      line([r*cos(a),.01,r*sin(a)],[r*1.045*cos(a+.14),.069,r*1.045*sin(a+.14)],.0019,j%2?glass:crystal)
    }
+   vessel()
  })
 }
 export function decanter(x,y,z){
@@ -51,10 +53,12 @@ export function bottle(x,y,z,id=0,scale=1){
 }
 export function wineGlass(x,y,z,flip=false){
  local(x,y+(flip?.203:0),z,flip?pi:0,0,0,()=>{
+    vessel('Stem glass',0,0,0,flip)
     cyl(0,.003,0,.039,.006,glass,1,12)
     cyl(0,.059,0,.004,.114,crystal,1,9)
     turned(0,.095,0,.046,.108,glass,[[0,0],[.616,.092],[1,.34],[.97,.62],[.791,1],[.765,1],[.929,.56],[.954,.357],[.61,.127],[0,.06]],14)
     hoop(0,.203,0,.036,.036,.0015,crystal,true,16)
+    vessel()
  })
 }
 export function trayBar(x,y,z){
@@ -107,10 +111,12 @@ export function tea(x,y,z){
    here(x+i*.41,y,z+i*.161,i*1.097,()=>{
      turned(0,0,0,.143,.021,ivory,[[0,.28],[.596,0],[1,.71],[1,1],[.55,.46],[0,.42]],28)
      hoop(0,.022,0,.138,.138,.0026,bronze,true)
+     vessel('Teacup',0,.017)
      turned(0,.017,0,.091,.096,glaze,[[.53,0],[.549,.07],[.851,.326],[.978,.647],[1,1],[.957,1],[.932,.658],[.766,.339],[0,.207]],24)
      hoop(0,.113,0,.09,.09,.003,gold,true)
      hoop(.096,.069,0,.03,.032,.005,ivory)
      face(0,.099,0,.158,.158,'873d11141',true)
+     vessel()
      line([-.124,.029,.066],[-.041,.029,.122],.004,bronze)
      bead(-.116,.032,.069,.014,gold,.44)
    })

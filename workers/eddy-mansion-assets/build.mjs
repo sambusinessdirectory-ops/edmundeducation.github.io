@@ -9,7 +9,7 @@ const root='../../eddys-mansion'
 const sha=data=>createHash('sha256').update(data).digest('hex')
 const scene=JSON.parse(read('src/scene.json'))
 const packs=JSON.parse(read('allowlist.json'))
-const list={...JSON.parse(read('prior-web.json')),...JSON.parse(read('src/friends.json')).assets}
+const list={...JSON.parse(read('src/residents.json')).assets,...JSON.parse(read('prior-web.json')),...JSON.parse(read('src/friends.json')).assets}
 for(const [key,len] of Object.entries(list)){
  const b=read('public/web/'+key)
  assert.equal(b.length,len)
@@ -40,7 +40,7 @@ const js=await build({define:{REFERENCE_RENDER:'false',MANSION_MEDIA:JSON.string
 const code=js.outputFiles[0].contents
 const script=publish(code,'js')
 const sri='sha384-'+createHash('sha384').update(code).digest('base64')
-const css=Buffer.from((await transform(read('src/interface.css','utf8'),{loader:'css',minify:true,target:'safari15.4'})).code)
+const css=Buffer.from((await transform(read('src/interface.css','utf8')+'\n'+read('src/living.css','utf8'),{loader:'css',minify:true,target:'safari15.4'})).code)
 const theme=publish(css,'css')
 const styleIntegrity='sha384-'+createHash('sha384').update(css).digest('base64')
 const html=read('src/shell.html','utf8')

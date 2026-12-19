@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<base href="/">
+<meta name="theme-color" content="#251710">
+<meta name="robots" content="noindex">
+<title>The Study Book · Eddy’s Mansion</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/shared-system-nav.css?v=20261128-no-transition3">
+<link rel="stylesheet" href="/eddys-mansion/study.css?v=1">
+</head>
+<body>
+<main id="library">
+  <header>
+    <div class="plate">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 16Q14 9 4 13v24q10-4 20 3 10-7 20-3V13q-10-4-20 3v24M9 18q5-1 10 2m-10 5q5-1 10 2m10-7q5-3 10-2m-10 9q5-3 10-2"/><path d="M24 1q0 7-7 7 7 0 7 6 0-6 7-6-7 0-7-7Z" fill="currentColor"/></svg>
+      <div><small>EDMUND EDUCATION</small><h1>The Study Book</h1></div>
+    </div>
+    <label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+      <input id="search" type="search" autocomplete="off" placeholder="Find a subject · 搜尋" aria-label="Search by subject or keyword"></label>
+    <div data-homepage-student-access data-logged-in="false">
+      <span data-homepage-student-greeting hidden></span>
+      <button data-homepage-student-login>Sign in · 學生登入</button>
+      <button data-homepage-student-logout hidden>Sign out</button>
+    </div>
+  </header>
+  <nav id="chapters" aria-label="Subjects"></nav>
+  <section id="binding" aria-label="Study collection">
+    <div class="spread">
+      <article><div class="folio"><span id="subject">Collection</span><i>✦</i></div><div class="entries"></div><div class="number"></div></article>
+      <article><div class="folio"><span>The Mansion Library</span><i>✦</i></div><div class="entries"></div><div class="number"></div></article>
+    </div>
+    <div id="empty" role="status">Opening the collection…</div>
+  </section>
+  <footer>
+    <button id="previous" aria-label="Previous pages"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    <div aria-live="polite" id="count"></div>
+    <button id="next" aria-label="Next pages"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+  </footer>
+</main>
+<section id="lesson" hidden aria-label="Learning system">
+ <div class="reader">
+   <button id="back"><svg viewBox="0 0 24 24"><path d="m10 5-7 7 7 7M4 12h17"/></svg> Book</button>
+   <h2></h2><a id="separate" target="_blank" rel="noopener" title="Open system in a new tab">New tab <span>↗</span></a>
+ </div>
+ <div id="desk"></div>
+</section>
+<dialog data-homepage-login-dialog aria-labelledby="login-title">
+ <form data-homepage-login-form method="dialog" novalidate>
+  <small>EDMUND EDUCATION</small>
+  <h2 id="login-title">Student sign in · 學生登入</h2>
+  <p id="intro">Use your Edmund student account to open a learning system.</p>
+  <label>Student name · 學生名稱<input name="username" type="text" autocomplete="username" maxlength="120" required></label>
+  <label>Password · 密碼<span class="password"><input name="password" type="password" autocomplete="current-password" maxlength="200" required><button type="button" data-homepage-password-toggle>顯示</button></span></label>
+  <p data-homepage-login-status role="status" aria-live="polite"></p>
+  <div class="actions"><button type="button" data-homepage-login-cancel>Cancel</button><button type="submit" data-homepage-login-submit>Sign in · 登入</button></div>
+ </form>
+</dialog>
+<dialog id="notice" aria-labelledby="title">
+ <small>EDMUND EDUCATION</small><h2 id="title"></h2><p id="message"></p>
+ <div class="actions"><button id="dismiss">Back to book</button><button id="retry">Retry</button></div>
+</dialog>
+<script src="/supabase-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.110.8/dist/umd/supabase.js" integrity="sha384-M65KxMm/JqBppck6onbmAgPVMBHrmPCf1L17Q+71EcvI9/VVI8j5cqoxQf6lj6h2" crossorigin="anonymous"></script>
+<script src="/shared-system-nav.js?v=20261128-no-transition3"></script>
+<script src="/homepage-student-login.js?v=20261111-1"></script>
+<script type="module" src="/eddys-mansion/study.mjs?v=1"></script>
+</body>
+</html>

@@ -58,73 +58,245 @@ import {recall,remember} from './settings.js'
 import {contact} from './footing.js'
 import {buildCharacter,lighting} from './character.js'
 export function entry(){const name=recall('character');return ['Eddy','Phoebe','Noir','Celeste','Elsie'].includes(name)?name:'Eddy'}
-export async function loadFamily(pack,scene,audio,cast,initial){
-  const actor=new T.Group()
-  actor.name='Family'
-  const pool=shadow(actor,1.85,1.30,.38)
-  const contacts=[0,1].map(()=>shadow(actor,.69,.62,.65))
-  scene.add(actor)
+import {furniture,drapes,vessels,taken} from './model.js'
+import {createLife,visual,turn} from './life.js'
+import {brightness,roomId,zoneId} from './rooms.js'
+import {unpose,poseRest} from './rest.js'
+import {glassManager} from './drinks.js'
+import {distance} from './paths.js'
+import lod from './residents.json'
+
+export async function loadFamily(pack,scene,audio,cast,initial,pose){
+  const family=new T.Group()
+  family.name='Family';scene.add(family)
+  const life=createLife(pack.cast,furniture,drapes)
+  const glasses=glassManager(vessels,taken)
   const light=lighting(scene)
-  const loaded=new Map(),loading=new Map()
-  if(initial)loaded.set(initial.profile.name,initial)
-  const names=Object.keys(pack.cast)
+  Object.assign(pack.assets,lod.assets)
   const compact=matchMedia('(pointer:coarse)').matches||navigator.deviceMemory<=4
-  const limitModels=compact?2:names.length
-  let current,requested='',serial=0,gestures,clothing,hooves,mixer,actions,Idle,Walk,Run,stances
+  const loads=new Map(),full=new Map()
+  let serial=0,requested='',current,turning=false,face=false,trackX=0,trackY=0,adjustY=0,wide=0
+  let reading=null,landing=true,lift=0,limit=3,last='',stop=3,pitch=.12,dist=2.92,active=true,ready=false
+  const centre=new Vec(),dir=new Vec(),down=new Vec(0,-1,0),temp=new Vec()
+  const leadLights=scene.children.filter(c=>c.isLight)
+  const levels=new Map()
+  for(const r of life.everyone){
+    const holder=new T.Group()
+    holder.name=r.name+' resident'
+    holder.visible=false
+    family.add(holder)
+    const pool=shadow(holder,1.85,1.30,.38)
+    Object.assign(r,{holder,pool,feet:[shadow(holder,.69,.62,.65),shadow(holder,.69,.62,.65)],lastStep:'',lag:0})
+  }
+  const attach=(r,m)=>{
+    if(r.model===m)return
+    const prior=r.model
+    if(prior){
+      unpose(prior.body)
+      prior.body.removeFromParent()
+      const a=prior.gestures.current
+      if(a&&m){
+        m.gestures.reset();m.gestures.play(a.id)
+        m.gestures.current.age=a.age;m.gestures.current.act.time=a.age
+      }
+    }
+    r.model=m
+    if(m){
+      r.holder.add(m.body)
+      for(const st of m.stances)st.share=st.id===m.clothing.idlePose?1:0
+      m.Idle.time=r.clock%10
+    }else r.holder.visible=false
+  }
+  full.set(initial.profile.name,initial)
   function trim(){
-    for(const [n,model] of loaded){
-      if(loaded.size<=limitModels)break
-      if(n===requested||model===current)continue
-      loaded.delete(n);model.dispose()
+    // A resident's position and activity survive unloading an unseen rig.
+    for(const [key,value] of full){
+      if(full.size<=(compact?1:2))break
+      if(key===current?.name||key===requested)continue
+      const r=life.actors.get(key)
+      if(r.model===value){
+        // Replace a visible rig as soon as its smaller version is ready.
+        if(!r.lo&&life.show&&r.holder.visible){
+          ambient(r)
+          if(r.loading){r.loading.then(trim);continue}
+        }
+        attach(r,r.lo||null)
+      }
+      full.delete(key);value.dispose()
     }
   }
-  function warm(name){
-    if(loaded.has(name))return Promise.resolve(loaded.get(name))
-    if(!loading.has(name)){
-      const job=buildCharacter(pack,name).then(asset=>{
-        loaded.set(name,asset);trim()
-        return asset
-      }).finally(()=>loading.delete(name))
-      loading.set(name,job)
+  async function warm(name){
+    if(!life.actors.has(name))throw Error('Unknown friend')
+    if(full.has(name))return full.get(name)
+    if(!loads.has(name)){
+      const task=buildCharacter(pack,name).then(m=>{
+        full.set(name,m)
+        if(name!==requested)setTimeout(trim,5000)
+        return m
+      }).finally(()=>loads.delete(name))
+      loads.set(name,task)
     }
-    return loading.get(name)
+    return loads.get(name)
+  }
+  function ambient(r){
+    if(r.lo){attach(r,r.lo);return}
+    if(r.loading||performance.now()<r.err)return
+    const cast={[r.name]:{...pack.cast[r.name],model:lod.models[r.name]}}
+    r.loading=buildCharacter({...pack,cast},r.name).then(m=>{
+      r.lo=m
+      if(r!==current&&(!r.model||r.model===full.get(r.name)))attach(r,m)
+    }).catch(()=>{r.err=performance.now()+10000}).finally(()=>{r.loading=null})
   }
   async function choose(name){
-    if(!names.includes(name))return false
-    const ticket=++serial
-    requested=name
-    const model=await warm(name)
+    if(!life.actors.has(name))return false
+    const ticket=++serial;requested=name
+    const m=await warm(name)
     if(ticket!==serial)return false
-    if(current===model)return true
-    if(current){current.gestures.reset();actor.remove(current.body)}
-    current=model
-    ;({gestures,clothing,hooves,mixer,actions,Idle,Walk,Run,stances}=model)
-    for(const st of stances)st.share=st.id===clothing.idlePose?1:0
-    actor.add(model.body);light(name);remember('character',name)
+    if(current?.name===name)return true
+    if(current){
+      // A worn outfit can change while the lightweight copy is unloaded.
+      if(current.lo){current.lo.dispose();current.lo=null}
+      current.p.yaw=pose.yaw;current.p.pitch=pose.pitch
+    }
+    reading=null
+    current=life.transfer(name,pose)
+    attach(current,m)
+    light(name)
+    for(const l of leadLights)levels.set(l,l.intensity)
+    remember('character',name)
+    turning=face=false;last='';landing=true;ready=true
+    current.lastStep=''
+    current.lag=0;current.px=current.p.x;current.pz=current.p.z
     trim()
     return true
   }
-  await choose(initial?.profile.name||entry())
-  let turning=false,face=false,trackX=0,trackY=0,adjustY=0,wide=0
-  let motion=0,pace=0,phase=0,spin=0,stepY=0,dist=2.92,scale=1.09
-  let landing=true, lift=0, limit=3, last='',stop=3,pitch=.12
-  let active=true,ready=false
-  const centre=new Vec(),dir=new Vec(),down=new Vec(0,-1,0),temp=new Vec()
+  await choose(initial.profile.name)
+  life.prime()
+
+  function animate(r,dt,dx,dz,running,leading){
+    const speed=Math.hypot(dx,dz)/Math.max(.0001,dt)
+    const moving=speed>.045&&!r.rest
+    if(moving)r.spin=turn(r.spin,Math.atan2(dx,dz),1-Math.exp(-dt*16))
+    r.motion=damp(r.motion,moving?1:0,15,dt)
+    r.pace=damp(r.pace,running&&moving?1:0,12,dt)
+    const {motion,pace}=r,prev=r.phase
+    if(moving||motion>.03){
+      const length=lerp(.58*64/60,1.28*48/60,pace)*1.09
+      r.phase+=dt*(moving?clamp(speed/length,.35,2.28):1.05*motion)
+    }
+    glasses.tick(r,dt)
+    const at=visual(r)
+    if(!r.holder.visible||!r.model){
+      // Do not freeze a gesture timer simply because the door hides its mesh.
+      if(r.model?.gestures.live.size){r.model.gestures.tick(dt,moving);r.model.mixer.update(dt)}
+      r.emote=''
+      return at
+    }
+    const {hooves,mixer,gestures,clothing,Walk,Run,Idle,stances,body}=r.model
+    unpose(body)
+    if(r.next&&!r.rest){gestures.play(r.next);r.next='';if(leading)face=true}
+    if(r.emote){if(!r.drink)gestures.play(r.emote);r.emote=''}
+    const locomotion=gestures.tick(dt,moving||!!r.rest)
+    for(const st of stances){
+      st.share=damp(st.share,st.id===clothing.idlePose?1:0,13,dt)
+      if(st.action!==Idle)st.action.time=Idle.time
+      st.action.setEffectiveWeight((1-motion)*locomotion*st.share)
+    }
+    Walk.setEffectiveWeight(motion*(1-pace)*locomotion)
+    Run.setEffectiveWeight(motion*pace*locomotion)
+    Walk.paused=Run.paused=true
+    Walk.time=((r.phase+.25)%4)*64/60
+    Run.time=((r.phase+.125)%5)*48/60
+    mixer.update(dt)
+    poseRest(body,at,r)
+    const {holder,pool,feet}=r
+    holder.rotation.y=at.spin
+    const id=areaAt(r.p),stairs=id==='steps'||id==='stair'||(r.p.y>0&&r.p.y<H)||(id==='music'&&r.p.y<0)
+    if(!r.rest&&stairs){
+      const key=at.x+','+at.y+','+at.z
+      if(r.lastStep!==key){
+        const hit=cast(temp.set(at.x,at.y+.24,at.z),down,.50)
+        r.step=hit<.495?at.y+.24-hit:at.y;r.lastStep=key
+      }
+      at.y=r.step
+    }
+    holder.position.set(at.x,at.y+.002,at.z)
+    holder.updateMatrixWorld(true)
+    glasses.fit(r)
+    const f=hooves.map(o=>holder.worldToLocal(o.getWorldPosition(new Vec())))
+    clothing.drape(hooves,f,dt,Math.max(at.sit,1-(1-motion)*locomotion))
+    if(leading&&moving&&locomotion>.4){
+      const index=contact(prev,r.phase,pace)
+      const hoof=index!==null&&hooves.find(o=>o.name.endsWith(index))
+      if(hoof){const p=hoof.getWorldPosition(temp);audio.step(p.x,at.y,p.z,pace)}
+    }
+    const floor=Math.max(0,Math.min(...f.map(a=>a.y))-.127)
+    pool.position.set((f[0].x+f[1].x)*.38,.008,.035+(f[0].z+f[1].z)*.35)
+    pool.material.uniforms.strength.value=Math.max(.045,.38-floor)
+    if(at.sit){
+      pool.position.set(0,.011+at.seat.top-at.y,0)
+      pool.material.uniforms.strength.value=.31*at.sit
+    }
+    f.forEach((a,i)=>{
+      const m=feet[i];m.position.set(a.x,.01,a.z+.052)
+      m.material.uniforms.strength.value=.62*clamp(1-(a.y-.12)*6,0,1)*(1-at.sit)
+    })
+    return at
+  }
+  function others(dt,p,visible){
+    const base=brightness(p)
+    for(const l of leadLights)l.intensity=levels.get(l)*(.17+.83*base)
+    for(const r of life.everyone){
+      if(r===current)continue
+      const x=r.p.x,z=r.p.z
+      life.tick(r,dt)
+      const d=distance(p,r.p)
+      const near=life.show&&d<19&&(!visible||visible.has(zoneId(roomId(r.p))))
+      // Load once in an adjoining room; never stop the navigation clock offscreen.
+      if(life.show&&(near||d<5.3)&&!r.model)ambient(r)
+      r.holder.visible=!!(r.model&&near)
+      r.lag+=dt
+      if(!near&&compact&&r.lo&&d>17&&r.lag>.04){
+        if(r.model===r.lo)attach(r,null)
+        r.lo.dispose();r.lo=null
+      }
+      if(near||r.drink||r.lag>.13){
+        animate(r,r.lag,r.p.x-(r.px??x),r.p.z-(r.pz??z),false,false)
+        r.px=r.p.x;r.pz=r.p.z;r.lag=0
+      }
+    }
+  }
   const api={
-    get gestures(){return gestures},
-    get clothing(){return clothing},
-    get profile(){return current.profile},
-    warm,
-    choose,
-    get readyNames(){return [...loaded.keys()]},
+    life,glasses,others,
+    get gestures(){return current.model.gestures},
+    get clothing(){return current.model.clothing},
+    get profile(){return current.model.profile},
+    warm,choose,
+    get readyNames(){return [...full.keys()]},
     sizes:[0,0],
     get turning(){return turning},
     turn(on){face=false;turning=on},
     faceCamera(){turning=false;face=true},
-    duration(id){return actions[id].getClip().duration},
+    leaveForAction(id){
+      if(!current.rest)return false
+      life.stand();current.next=id;return true
+    },
+    duration(id){return current.model.actions[id].getClip().duration},
     get active(){return active},
-    set active(value){turning=face=false;active=actor.visible=value;ready=false;gestures.reset()},
+    set active(value){turning=face=false;active=value;current.holder.visible=value;ready=false;current.model.gestures.reset()},
     zoom(delta){dist=clamp(dist*Math.exp(delta*.0011),1.68,4.9);last=''},
+    focusBook(o){reading=o},
+    focusSeat(s){
+      reading=null
+      turning=face=false
+      current.cameraGoal=s.spin+(s.kind==='chair'?.83:.52)
+      if(s.kind==='chair')pose.pitch=-.06
+    },
+    focusBed(){
+      const rest=current.rest
+      if(rest?.seat.bed)current.cameraGoal=rest.seat.bed.spin+.77
+    },
+    freeCamera(){current.cameraGoal=null;reading=null},
     // Preserve each authored view by looking for a clear stretch of floor
     // between that viewpoint and its subject, including two shoulder rays.
     arrive(p,id){
@@ -158,58 +330,41 @@ export async function loadFamily(pack,scene,audio,cast,initial){
       api.reset(p)
     },
     reset(p){
-      gestures.reset();ready=true;turning=face=false;landing=true;last='';spin=p.yaw-.49;motion=pace=phase=0;stepY=p.y
+      reading=null
+      life.reset(p)
+      const {gestures,Walk,Run,Idle}=current.model
+      gestures.reset();ready=true;turning=face=false;landing=true;last=''
+      current.cameraGoal=null
+      current.lastStep=''
       Idle.time=0;Walk.time=0;Run.time=0
     },
-    update(dt,p,camera,dx,dz,running){
-      if(!ready)api.reset(p)
-      const speed=Math.hypot(dx,dz)/Math.max(.0001,dt)
-      const moving=speed>.045
-      if(turning&&!moving)spin-=dt*Math.PI/6
-      if(face&&!moving){
-        const a=p.yaw-.45-spin
-        spin+=Math.atan2(Math.sin(a),Math.cos(a))*(1-Math.exp(-dt*14))
-        if(Math.abs(Math.sin(a*.5))<.008)face=false
+    update(dt,pose,camera,dx,dz,running){
+      if(!ready)api.reset(pose)
+      const {gestures,clothing}=current.model
+      const moving=Math.hypot(dx,dz)>.0004
+      if(moving){turning=face=false;current.cameraGoal=null;reading=null}
+      if(current.rest&&current.cameraGoal!=null&&!turning)pose.yaw=turn(pose.yaw,current.cameraGoal,1-Math.exp(-dt*4.6))
+      if(turning){
+        if(current.rest)pose.yaw+=dt*Math.PI/6
+        else current.spin-=dt*Math.PI/6
       }
-      if(moving){
-        turning=face=false
-        const diff=Math.atan2(dx,dz)-spin
-        spin+=Math.atan2(Math.sin(diff),Math.cos(diff))*(1-Math.exp(-dt*16))
+      if(face){
+        if(current.rest){pose.yaw=visual(current).spin+.28;face=false}
+        else current.spin=turn(current.spin,pose.yaw-.45,1-Math.exp(-dt*14))
       }
-      motion=damp(motion,moving?1:0,15,dt)
-      pace=damp(pace,running&&moving?1:0,12,dt)
-      const w=motion*(1-pace),j=motion*pace
-      const locomotion=gestures.tick(dt,moving)
-      const target=clothing.idlePose
-      for(const st of stances){
-        st.share=damp(st.share,st.id===target?1:0,13,dt)
-        if(st.action!==Idle)st.action.time=Idle.time
-        st.action.setEffectiveWeight((1-motion)*locomotion*st.share)
-      }
-      Walk.setEffectiveWeight(w*locomotion);Run.setEffectiveWeight(j*locomotion)
-      const prevPhase=phase
-      if(moving||motion>.03){
-        const length=lerp(.58*64/60,1.28*48/60,pace)*scale
-        phase+=dt*(moving?clamp(speed/length,.35,2.28):1.05*motion)
-      }
-      // Match right-foot support on both loops so a Shift change keeps the planted foot.
-      Walk.paused=Run.paused=true
-      Walk.time=((phase+.25)%4)*64/60
-      Run.time=((phase+.125)%5)*48/60
-      mixer.update(dt)
-      actor.rotation.y=spin
-      const id=areaAt(p)
-      const stairs=id==='steps'||id==='stair'||(p.y>0&&p.y<H)||(id==='music'&&p.y<0)
-      const sig=[p.x,p.z,p.y,p.yaw,p.pitch,dist,camera.aspect].join(',')
+      const seated=!!current.rest
+      Object.assign(current.p,pose)
+      current.holder.visible=true
+      life.tick(current,dt)
+      if(seated&&!current.rest){current.cameraGoal=null;pose.x=current.p.x;pose.z=current.p.z;pose.y=current.p.y}
+      const at=animate(current,dt,dx,dz,running,true)
+      const p={...pose,x:at.x,z:at.z,y:at.y-.36*at.lie}
+      const sig=[p.x,p.z,p.y,p.yaw,p.pitch,dist,camera.aspect,at.sit,at.lie].join(',')
       if(last!==sig){
         last=sig
-        if(stairs){
-          const hit=cast(temp.set(p.x,p.y+.24,p.z),down,.50)
-          stepY=hit<.495?p.y+.24-hit:p.y
-        }else stepY=p.y
         const d=dist*(camera.aspect<.8?1.11:1)
         const X=Math.sin(p.yaw),Z=Math.cos(p.yaw)
-        const base=clamp(.24-p.pitch,-.055,1.28)
+        const base=clamp(.24-p.pitch+.19*at.sit+.28*at.lie,-.055,1.28)
         const clearance=(theta,max)=>{
           dir.set(X*Math.cos(theta),Math.sin(theta),Z*Math.cos(theta))
           return clamp(cast(centre,dir,max+.18)-.16,.25,max)
@@ -239,27 +394,6 @@ export async function loadFamily(pack,scene,audio,cast,initial){
         if(clear<1.22&&raising){pitch=lift;stop=limit}
         else stop=Math.min(stop,Math.max(.55,clear))
       }
-      actor.position.set(p.x,stepY+.002,p.z)
-      actor.updateMatrixWorld(true)
-      const f=hooves.map(o=>actor.worldToLocal(o.getWorldPosition(new Vec())))
-      clothing.drape(hooves,f,dt,1-(1-motion)*locomotion)
-      if(moving&&locomotion>.4){
-        const index=contact(prevPhase,phase,pace)
-        if(index!==null){
-          const hoof=hooves.find(o=>o.name.endsWith(index))
-          if(hoof){
-            const point=hoof.getWorldPosition(new Vec())
-            audio.step(point.x,stepY,point.z,pace)
-          }
-        }
-      }
-      const floor=Math.max(0,Math.min(...f.map(a=>a.y))-.127)
-      pool.position.set((f[0].x+f[1].x)*.38,.008,.035+(f[0].z+f[1].z)*.35)
-      pool.material.uniforms.strength.value=Math.max(.045,.38-floor)
-      f.forEach((a,i)=>{
-        const m=contacts[i];m.position.set(a.x,.01,a.z+.052)
-        m.material.uniforms.strength.value=.62*clamp(1-(a.y-.12)*6,0,1)
-      })
       centre.set(p.x,p.y+.86,p.z)
       const h=Math.cos(pitch)*stop
       const wizard=clothing.wardrobe.hat==='Wizard',cowboy=clothing.wardrobe.hat==='Cowboy'
@@ -267,14 +401,16 @@ export async function loadFamily(pack,scene,audio,cast,initial){
       const headroom=(wizard?.245:cowboy?.06:0)+(high?.167:0)
       adjustY=landing?headroom:damp(adjustY,headroom,9,dt)
       const mobile=api.sizes[1]>0
-      const xOffset=api.sizes[0]*.49,yOffset=mobile?(api.sizes[1]-62)*.49:0
+      // On a portrait phone share the frame between the reader and the book.
+      const spread=reading&&!mobile?((reading.x-p.x)*Math.cos(p.yaw)-(reading.z-p.z)*Math.sin(p.yaw))*clamp((.86-camera.aspect)*.46,0,.19)*innerWidth:0
+      const xOffset=api.sizes[0]*.49+spread,yOffset=mobile?(api.sizes[1]-62)*.49:0
       trackX=damp(trackX,xOffset,22,dt);trackY=damp(trackY,yOffset,22,dt)
       if(Math.abs(trackX-xOffset)<.3)trackX=xOffset
       if(Math.abs(trackY-yOffset)<.3)trackY=yOffset
       camera.position.set(p.x+Math.sin(p.yaw)*h,centre.y+adjustY+Math.sin(pitch)*stop,p.z+Math.cos(p.yaw)*h)
       camera.rotation.set(-pitch,p.yaw,0,'YXZ')
       const lens=54+Math.max(0,1-camera.aspect)*10+Math.min(24,Math.max(0,2.21-stop)*21)
-      const extra=(wizard?7:0)+(high?7:0)+(gestures.current?.id==='HeartEyes'?5:0)
+      const extra=(reading?clamp((.82-camera.aspect)*24,0,12):0)+(wizard?7:0)+(high?7:0)+(gestures.current?.id==='HeartEyes'?5:0)
       const mobileView=mobile?Math.max(15,(wizard?31:22)+Math.min(9,Math.max(0,660-innerHeight)*.04)):0
       wide=landing?extra+mobileView:damp(wide,extra+mobileView,13,dt)
       landing=false
@@ -284,7 +420,7 @@ export async function loadFamily(pack,scene,audio,cast,initial){
       if(trackX||trackY)camera.setViewOffset(innerWidth,innerHeight,trackX,trackY,innerWidth,innerHeight)
       else if(camera.view?.enabled)camera.clearViewOffset()
       else camera.updateProjectionMatrix()
-      return {x:camera.position.x,z:camera.position.z,y:p.y}
+      return {x:camera.position.x,z:camera.position.z,y:pose.y}
     }
   }
   return api

@@ -1,5 +1,5 @@
 import * as T from 'three'
-import {here,local,point,emit,box,face,ball,cyl,line,arc,solid,frame,source,halo} from './model.js'
+import {windowSet,here,local,point,emit,box,face,ball,cyl,line,arc,solid,frame,source,halo} from './model.js'
 import {objects} from './resources.js'
 export const pi=Math.PI,tau=pi*2,{cos,sin,abs}=Math, both=[-1,1]
 export const walnut='73452d1',oak='945d391',dark='41251a1',ebony='281a141',wood='5833221',iron='1817170',
@@ -122,7 +122,7 @@ export function bracket(x,y,z,arms=2,scale=1){
   },scale)
 }
 export function curtain(x,z,w,top,bottom,k=port,draw=.48){
- const height=top-bottom
+ const height=top-bottom,drawing=windowSet(x,z,w,top,bottom)
  // Variations along each pleat are modelled in 3D. The hems meet the sill.
  for(let i of both)here(x+i*w/2,bottom,z,0,()=>{
    const fn=(u,t)=>{
@@ -131,11 +131,14 @@ export function curtain(x,z,w,top,bottom,k=port,draw=.48){
      const span=draw*(1.28-gather+.24*(1-t))
      return [(u-.5)*span+i*(gather*.21-.04),height*t+.032*sin(phase*1.27)*(1-t),.175+(.078-.032*gather)*sin(phase)+.057*cos(t*8+u)]
    }
+   drawing(i)
    shape(surface(68,21,fn),k)
    for(let edge of [0,1]){
+     drawing(i,edge)
      const pts=Array.from({length:24},(_,j)=>fn(edge,j/23))
      strand(pts,.011,gold,28)
    }
+   drawing(i,-1)
    const p=fn(.5,.38)
    hoop(p[0],p[1],p[2],draw*.413,.154,.015,gold,true)
    const ax=p[0]-.115*i
@@ -143,6 +146,7 @@ export function curtain(x,z,w,top,bottom,k=port,draw=.48){
    turned(ax-.064*i,p[1]-.541,p[2]+.213,.049,.181,gold,'base')
    bead(ax-.064*i,p[1]-.34,p[2]+.213,.043,bronze,1.33)
  })
+ drawing()
  line([x-w/2-.48,top,z+.169],[x+w/2+.48,top,z+.169],.028,gold)
  for(let i of both)bead(x+i*(w/2+.491),top,z+.169,.073,bronze)
 }

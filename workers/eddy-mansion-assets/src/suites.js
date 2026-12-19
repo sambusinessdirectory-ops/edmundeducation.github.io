@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {seat} from './model.js'
 import {here,local,box,face,cyl,line,frame,emit,start,room,solid,flush,windowPane,source} from './model.js'
 import {H,areas} from './plan.js'
 import {pi,tau,sin,cos,both,shape,surface,turned,bead,hoop,strand,flower,moulding,object,picture,curtain,bracket,cream,stone,ivory,sand,black,iron,gold,bronze,walnut,wood,oak,dark,ebony,opal,flame,honey,crystal} from './fittings.js'
@@ -58,6 +59,7 @@ function headboard(guest){
 }
 function bed(x,z,r,guest){
  here(x,0,z,r,()=>{
+   seat('bed',0,.982,1.951)
    headboard(guest)
    madeBed(guest)
    bench(0,3.589,2.09,guest?'977b5812':'88906b12')

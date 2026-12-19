@@ -1,7 +1,19 @@
 // All finishes read the same baked diffuse lighting. Specular light and
 // view-dependent reflections are evaluated separately while navigating.
 export const vs=`
+#ifdef DRINKS
+attribute float goblet;
+uniform float taken[96];
+#endif
 attribute float style;
+attribute vec4 circuit;
+uniform float dimmer[48];
+uniform vec3 roomPower;
+varying vec3 power;
+#ifdef CURTAINS
+attribute vec4 fold;
+uniform float drawn[16];
+#endif
 attribute vec2 boardUV,lightCoord;
 uniform sampler2D lightmap;
 uniform bool hasLightmap;
@@ -10,12 +22,27 @@ varying vec2 U,B,Q;
 flat varying float K;
 void main(){
  P=position;N=normal;C=color;U=uv;B=boardUV;K=style;Q=lightCoord;
+ float f=dimmer[int(circuit.x)];
+ float fill=mix(f,dimmer[int(circuit.y)],circuit.z/255.);
+ float brightness=mix(roomPower.x,roomPower.y,smoothstep(3.9,5.,position.y));
+ power=vec3(f,brightness*(1.-(1.-fill)*circuit.w*.52/255.),0.);
+ #ifdef CURTAINS
+ if(fold.w>0.){
+   power.z=drawn[int(fold.w)-1];
+   P+=fold.xyz*power.z;
+   P.y+=.025*sin(3.141593*power.z)*sin(6.*P.y+4.*P.x);
+ }
+ #endif
  L=vec3(.0);
  if(lightCoord.x<0.&&hasLightmap)L=textureLod(lightmap,abs(lightCoord),0.).rgb*2.;
- gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);
+ gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);
+ #ifdef DRINKS
+ if(goblet>.5&&taken[int(goblet)]>.5)gl_Position=vec4(3.,3.,3.,1.);
+ #endif
 }`
 export const fs=`
 uniform sampler2D grain,mirror,art,libraryMap,ornament,lightmap,walnutMap,patinaMap,hideMap,parquetMap,meadowMap;
+varying vec3 power;
 uniform vec4 bounds,lamps[10],daylight[5];
 uniform vec2 levels,screen;
 uniform bool shiny,hasLightmap,hasProbe;
@@ -84,12 +111,14 @@ vec3 glazing(vec3 v,vec3 n,vec3 tex){
 }
 void main(){
   vec3 n=normalize(N),v=normalize(cameraPosition-P),R=reflect(-v,n);
+  if(power.z>.001)n=normalize(mix(n,normalize(cross(dFdx(P),dFdy(P))),.86*power.z));
+  vec3 shade=mix(vec3(.65,.79,1.02),vec3(1.),power.y)*power.y;
   int k=int(K+.5);
   float nv=sat(dot(n,v)),edge=fifth(1.-nv);
   vec2 tu=abs(n.y)>.62?P.xz:vec2(abs(n.x)>abs(n.z)?P.z:P.x,P.y);
   vec3 tex=texture2D(grain,tu*.66).rgb;
   if(k==8){gl_FragColor=vec4(glazing(v,n,tex),1.);return;}
-  if(k==9){gl_FragColor=vec4(C*(.99+.035*tex.y),1.);return;}
+  if(k==9){gl_FragColor=vec4(C*(.99+.035*tex.y)*mix(.14*shade,vec3(1.),power.x),1.);return;}
   vec3 base=C;
   float gloss=.043,hard=42.;
   if(k==0||k==17)base*=.903+.174*tex.g;
@@ -122,7 +151,7 @@ void main(){
     vec3 c=mix(vec3(.24,.206,.113),vec3(.856,.759,.556),glint);
     if(hasProbe)c=mix(c,roomLight(r,.2)*1.14,.56);
     c=mix(c,vec3(1.,.993,.961),pow(glint,3.));
-    gl_FragColor=vec4(c*C,1.);return;
+    gl_FragColor=vec4(c*C*shade,1.);return;
   }
   if(k==14||k==15||k==16||k==18){
     float idx=k==14?2.:k==15?3.:k==16?0.:1.;
@@ -192,15 +221,16 @@ void main(){
   if(k==137){
     float f=1.-abs(U.y-.458)*.58;
     float reed=.902+.098*sin(U.x*201.062);
-    gl_FragColor=vec4(mix(C*vec3(1.095,.928,.785)*f*reed,vec3(1.,.953,.785),.351*f),1.);
+    gl_FragColor=vec4(mix(.28*shade*C,mix(C*vec3(1.095,.928,.785)*f*reed,vec3(1.,.953,.785),.351*f),power.x),1.);
     return;
   }
   if(k==139){
+    if(power.x<.02)discard;
     float t=sat(U.y);
     float core=pow(nv,.93)*(.77+.39*texture2D(grain,vec2(P.x*3.54,P.y*1.28)).g);
     vec3 ember=mix(vec3(.59,.122,.021),C*1.16,core);
     vec3 fire=mix(ember,vec3(1.,.946,.62),core*(1.-smoothstep(.03,.8,t)));
-    gl_FragColor=vec4(fire*(1.-.317*t*t),1.);return;
+    gl_FragColor=vec4(power.x*fire*(1.-.317*t*t),1.);return;
   }
   if(k==138){gloss=.739;hard=93.;}
   vec3 diffuse=vec3(.55,.479,.438)+.13*n.y;
@@ -251,5 +281,5 @@ void main(){
     c=mix(c,ref*vec3(1.,.954,.899),.19+.395*pow(1.-nv,3.));
   }
   c=mix(c,vec3(.946,.814,.64),.005*max(0.,length(P-cameraPosition)-4.));
-  gl_FragColor=vec4(c,1.);
+  gl_FragColor=vec4(c*shade,1.);
 }`

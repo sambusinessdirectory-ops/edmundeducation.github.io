@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {seat} from './model.js'
 import {here,local,box,face,cyl,line,frame,emit,start,solid,flush,source,halo,windowPane,panels,lintel,arc,column} from './model.js'
 import {pi,tau,sin,cos,both,seed,shape,surface,turned,bead,hoop,strand,flower,moulding,object,picture,bracket,cream,stone,ivory,sand,black,iron,gold,bronze,walnut,wood,oak,dark,ebony,opal,flame,honey,crystal} from './fittings.js'
 import {lustre,disk,ceilingPrint,overhead} from './decor.js'
@@ -132,6 +133,7 @@ function plinth(){
 // Bentwood tea chairs with a laced oval panel, bound cane legs and curved arms.
 function bentwood(x,z,angle){
  here(x,0,z,angle,()=>{
+   seat('tea chair',0,.54,.06)
    solid(0,0,.606,.61)
    for(let i of both)for(let j of both){
      strand([[.293*i,.029,j*.293],[.249*i,.147,j*.24],[.223*i,.338,j*.216],[.219*i,.473,j*.227]],.026,oiled,12,7)

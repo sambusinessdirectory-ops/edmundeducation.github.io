@@ -1,0 +1,84 @@
+/* Actions are buttons on every device. Labels match the map and the key hints. */
+#interact{position:fixed;display:flex;left:50%;transform:translateX(-50%);bottom:calc(var(--foot) + 82px);
+ z-index:3;max-width:96vw;gap:5px;padding:6px;border:1px solid #d8af78;border-radius:40px;
+ background:var(--glass);box-shadow:var(--shade);backdrop-filter:blur(16px);width:max-content}
+#interact button{display:flex;align-items:center;justify-content:center;gap:9px;min-height:43px;padding:6px 16px;color:#fff1cf;border-radius:30px;font:600 14px/1.2 "Helvetica Neue",sans-serif}
+#interact button:first-child{background:var(--brass);box-shadow:var(--bevel);color:var(--ink)}
+#interact kbd{background:#59341f;color:#ffe9c3;font-weight:700;line-height:23px;width:24px;border-radius:7px}
+#interact svg,#domestic svg,#nearby svg{flex:none;width:21px;height:21px;stroke-width:1.7}
+#interact #moreActions{width:43px;padding:0;border:1px solid #ffe1a56b}
+#interact #moreActions svg{stroke-width:3.5}
+#interact button:not(:first-child):hover,#studySpots button:hover,#nearby div button:hover,#fixtureDetails button:hover{background:#eab7702e}
+#interact button:disabled,#nearby button:disabled,#domestic button:disabled{opacity:.6;cursor:default}
+.hasAction #hints,.hasAction #touchHint,.quiet #interact,.picking #interact,.choosing #interact{display:none}
+#friends .identity small{display:block;font:500 11.5px/1.25 "Helvetica Neue",Arial,sans-serif;margin-top:4px;opacity:.83}
+#friends .identity{text-align:left}
+#roster{width:min(348px,96vw)}
+#nearby,#options{width:min(496px,94vw);max-height:90dvh;overscroll-behavior:contain;
+ background:radial-gradient(ellipse at 50% 0%,#603e2a66,transparent 52%),linear-gradient(162deg,#3b251a,#22130f 85%);
+ border-color:#e2b575a3;box-shadow:var(--shade);border-radius:24px;padding:29px 31px}
+#nearby h3,#options h3{font:normal 33px Georgia,serif;color:#ffefcb}
+#nearby p,.room-label{font:600 10px/1.5 Arial;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin:12px 0 4px}
+#nearby>div,#fixtureDetails>div,#studySpots>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
+#nearby div button,.controls-row button,#fixtureDetails button,#studySpots button{display:flex;align-items:center;gap:12px;text-align:left;border:1px solid #fdd99f44;background:#fff3d808;color:#ffedc6;min-height:45px;border-radius:13px;font-size:14px;padding:10px 14px}
+#nearby small,.slider small{display:block;opacity:.78;font:12px/1.4 Arial;margin-top:3px}
+#nearby div button{font:18px/1.15 Georgia,serif}
+#nearby div button svg{color:var(--gold)}
+#domestic{border-top:1px solid #ffe1a52e;margin-top:17px}
+#options h4{margin:20px 0 9px;color:#fff1d7}
+#domestic .room-label{margin:16px 0 1px}
+#domestic #roomTitle{margin:0 0 14px}
+#domestic>h4:not(#roomTitle){padding-top:17px;border-top:1px solid #ffe1a533}
+.controls-row,.controls-row b,.slider{display:flex;align-items:center;gap:9px;font-size:15px}
+.controls-row{margin-bottom:9px}
+.controls-row b{font-weight:500;flex:1;color:#ffefce}
+.controls-row button{justify-content:center;min-height:37px;padding:6px 0;width:71px}
+.controls-row [aria-pressed=true]{background:var(--brass);color:var(--ink);font-weight:600}
+#fixtureDetails{margin:13px 0 16px}
+#fixtureDetails summary{color:var(--gold);font-size:14px;cursor:pointer;padding:6px 0}
+#fixtureDetails>div{grid-template-columns:1fr;max-height:clamp(163px,29vh,300px);overflow:auto;margin-top:7px;padding:4px}
+#fixtureDetails button{font-size:14px;padding:8px 12px;color:#ffeddab3;min-height:40px}
+#fixtureDetails button[aria-pressed=true]{background:#fbd69518;color:#ffe5b8}
+#fixtureDetails button i{margin-left:auto;font:600 12px Arial}
+.slider{justify-content:space-between;text-align:left;width:100%;padding:7px 0;font-size:15px}
+.slider i{display:block;border:1px solid #ffdfb380;border-radius:19px;height:26px;width:46px;flex:none;background:#26140d}
+.slider i:after{content:"";display:block;height:18px;width:18px;margin:3px;background:#ead5b7;border-radius:50%;transition:transform .2s}
+.slider[aria-checked=true] i{background:var(--brass)}
+.slider[aria-checked=true] i:after{transform:translateX(20px);background:var(--ink)}
+#studySpots{margin:16px 0 20px;border-top:1px solid #ecd6b633;padding-top:15px}
+#studySpots b{font:22px Georgia,serif;color:var(--gold)}
+#studySpots span{display:inline-block;font:13px/1.5 Arial;margin:4px 0 0 12px;color:#f4dfc4}
+#studySpots b svg{margin-right:10px}
+#studySpots>div{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:10px}
+#studySpots button{justify-content:center;text-align:center;min-height:40px;padding:6px}
+#study{position:fixed;width:100%;height:100%;max-width:none;max-height:none;padding:0;margin:0;border:0;border-radius:0;overflow:hidden;background:transparent}
+#study::backdrop{background:#140c0aab;backdrop-filter:blur(7px)}
+#study iframe{display:block;width:100%;height:100%;border:0}
+.book-exit{position:absolute;z-index:2;top:max(9px,env(safe-area-inset-top));right:max(13px,env(safe-area-inset-right));width:40px;height:40px;border:1px solid #fddda780;border-radius:50%;background:var(--glass);display:grid;place-items:center;color:#fff0d6}
+.book-exit:hover{background:#835a37}
+@media(max-width:1020px){#interact{bottom:calc(var(--foot) + 84px)}}
+@media(pointer:coarse){#interact kbd{display:none}}
+@media(max-width:720px),(max-height:590px){
+ #roster{width:min(402px,100vw - 2 * var(--pad))}
+ #friends .identity{text-align:center;width:100%}
+ #friends .identity small{font-size:10px;white-space:normal;overflow-wrap:anywhere;padding:0 2px}
+ #interact{bottom:calc(var(--foot) + 68px);gap:3px;padding:4px}
+ #interact button{min-height:39px;gap:6px;padding:5px 11px;font-size:13px}
+ #interact #moreActions{width:39px}
+ #interact button:not(:first-child) svg{display:none}
+ #interact #moreActions svg{display:block}
+ #interact svg{width:18px;height:18px}
+ #studySpots>div{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #studySpots span{display:block;margin:5px 0 8px}
+ #nearby,#options{padding:20px}
+ #nearby div button{font-size:16px;gap:7px;padding:10px}
+ #nearby .close,#options .close{top:15px;right:16px}
+}
+@media(pointer:coarse) and (max-width:720px) and (orientation:portrait){
+ #interact{bottom:auto;top:calc(var(--roof) + var(--bh) + 24px)}
+ .hasAction #stream{display:none}
+}
+@media(max-height:590px) and (orientation:landscape){#interact{bottom:var(--foot);max-width:calc(100vw - 445px)}
+ #interact button{font-size:12px;padding:4px 8px}#interact kbd,#interact button:first-child svg{display:none}}
+@media(max-height:590px) and (max-width:730px) and (orientation:landscape){#interact{bottom:calc(var(--foot) + 56px);max-width:calc(100vw - 244px)}}
+@media(max-width:400px){#nearby div button svg{display:none}#interact button{font-size:12px;padding:4px 8px}#interact kbd{display:none}.controls-row button{width:61px}}

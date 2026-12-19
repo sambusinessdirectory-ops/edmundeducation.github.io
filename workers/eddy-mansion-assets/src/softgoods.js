@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {seat} from './model.js'
 import {here,local,emit,box,face,cyl,line,solid} from './model.js'
 import {pi,tau,abs,sin,cos,both,seed,shape,surface,turned,bead,hoop,strand,flower,wood,walnut,oak,dark,bronze,gold,stone,cream,ivory,leather} from './fittings.js'
 import {cushion} from './upholstery.js'
@@ -162,6 +163,7 @@ export function tuft(x,y,z,w,h,k,nx,ny,depth=.053,backTilt=0){
 }
 export function bench(x,z,w,k){
  here(x,0,z,0,()=>{
+   seat('bench',0,.578,.018,0,w)
    solid(0,0,w,.613)
    for(let i of [-1,0,1])for(let j of both){
      const X=i*(w/2-.087),Z=j*.229
@@ -199,6 +201,7 @@ export function bench(x,z,w,k){
 export function settee(x,z,yaw,w,k,low=false){
  here(x,0,z,yaw,()=>{
    const B=low?.804:1.105,D=low?.88:.953,arm=low?.133:.216
+   seat('sofa',0,.532,.135,0,w)
    solid(0,0,w-.06,D-.035)
    const rand=seed(142)
    for(let sign of both)for(let i of both){
