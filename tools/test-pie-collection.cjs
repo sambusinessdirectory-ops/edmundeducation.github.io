@@ -93,7 +93,7 @@ const base=process.env.PIE_URL||'http://localhost:8764';
   assert.equal(await d.locator('[data-do="classic"]').count(),0);
   if(!process.env.QUICK){
    await click('replay');await click('play');
-   const still=()=>d.locator('.ml-disc svg').first().evaluate(n=>getComputedStyle(n).transform);
+   const still=()=>d.locator('.ml-disc svg').first().evaluate(n=>getComputedStyle(n).opacity);
    const paused=await still(); await p.waitForTimeout(150);assert.equal(await still(),paused);
    await click('analysis');await click('dismiss');
    await click('play');await click('analysis');await click('dismiss');
@@ -109,6 +109,35 @@ const base=process.env.PIE_URL||'http://localhost:8764';
    await click('auto');
    await p.waitForFunction(()=>document.querySelector('#motion-five .ml-index span').textContent.includes('02 / '),null,{timeout:18000});
    await click('auto');
+  }
+  if(id==='T1-018'){
+   // The transient scrollbar disappeared before our reduced-motion layout pass.
+   // Exercise the real transition between dinner and snacks, including replay.
+   await p.setViewportSize({width:1520,height:1030});
+   await d.locator('.ml-topic select').selectOption('3');
+   await d.locator('button[data-scene="'+(startOf(3)+2)+'"]').click();
+   await d.locator('.ml-speed').selectOption('1');
+   const drift=await d.evaluate(async dialog=>{
+    const stage=dialog.querySelector('.ml-stage');
+    const bounds=()=>[...stage.querySelectorAll('.ml-disc svg')].flatMap(svg=>{
+     const r=svg.getBoundingClientRect();
+     return [r.x,r.y,r.width,r.height];
+    });
+    const before=bounds();
+    if(before.length!==12)return 'expected three plots';
+    for(const command of ['next','replay','prev']){
+     dialog.querySelector('[data-do="'+command+'"]').click();
+     const start=performance.now();
+     do{
+      await new Promise(requestAnimationFrame);
+      if(stage.scrollWidth>stage.clientWidth||stage.scrollHeight>stage.clientHeight)return 'overflow during '+command;
+      const now=bounds();
+      if(now.length!==before.length||now.some((v,i)=>Math.abs(v-before[i])>.5))return 'plot moved during '+command;
+     }while(performance.now()-start<1100);
+    }
+    return null;
+   });
+   assert.equal(drift,null);
   }
   await p.emulateMedia({reducedMotion:'reduce'});
   for(const [width,height] of [[1280,850],[1440,750],[820,1030],[390,844],[320,650],[768,530]]){

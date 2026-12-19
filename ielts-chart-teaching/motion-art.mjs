@@ -149,9 +149,15 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
    if(rect.width&&!anchors.has(key))anchors.set(key,rect);
   }
  }
- const last=[...stage.querySelectorAll('.ml-disc')].map(el=>({
-  id:Number(el.dataset.panel),country:el.dataset.country,box:el.querySelector('svg').getBoundingClientRect()
- }));
+ // Keep each plot in its final layout. Carry the slice selection over without
+ // measuring or animating the outer SVG, even on a rapid step change.
+ const previous=new Map();
+ if(!replay&&!reduced){
+  for(const disc of stage.querySelectorAll('.ml-disc')){
+   previous.set(disc.dataset.panel,{focus:disc.dataset.focus,
+    opacity:getComputedStyle(disc.querySelector('.ml-parts')).opacity});
+  }
+ }
  const motion=[],updates=[];
  let duration=0;
  function animate(el,frames,delay=0,ms=600,easing=glide){
@@ -176,37 +182,33 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
    {transform:'none'}],delay,720,glide);
   return true;
  }
- const from=backwards?-1:1;
  stage.dataset.scene=g.type;
  stage.innerHTML=render(g,panels);
  stage.scrollTop=0;
  each('.ml-disc',(el,i)=>{
   const id=Number(el.dataset.panel),target=panels[id].values;
-  const previous=last.find(x=>x.id===id)||last.find(x=>x.country===el.dataset.country&&!g.ids?.includes(x.id));
-  const svg=el.querySelector('svg'),box=svg.getBoundingClientRect();
-  const shift=previous&&!replay?previous.box:null;
-  const dx=shift?shift.x-box.x+(shift.width-box.width)/2:from*32;
-  const dy=shift?shift.y-box.y+(shift.height-box.height)/2:18;
-  const scale=shift?Math.min(shift.width,shift.height)/Math.max(1,Math.min(box.width,box.height)):.82;
-  const labelTime=shift?210:90+i*65;
-  rise(el.querySelector('figcaption'),g.reveal==='titles'?100+i*390:labelTime,460);
+  const last=previous.get(el.dataset.panel);
+  const svg=el.querySelector('svg'),parts=el.querySelector('.ml-parts');
+  const fade=(node,delay,ms=460)=>animate(node,[{opacity:0},{opacity:1}],delay,ms);
+  const labelTime=90+i*65;
+  if(!last)fade(svg,i*65,650);
+  if(!last||g.reveal==='titles')fade(el.querySelector('figcaption'),g.reveal==='titles'?100+i*390:labelTime);
   const legend=el.querySelector('.ml-labels');
   if(g.reveal==='keys'){
-   // Introduce the same meal in all charts at once, in legend order.
-   [...legend.children].forEach((row,j)=>rise(row,140+j*370,460));
-  }else rise(legend,labelTime,460);
+   [...legend.children].forEach((row,j)=>fade(row,140+j*370));
+  }else if(!last)fade(legend,labelTime);
   if(g.reveal==='total'){
-   for(const text of svg.querySelectorAll('text'))rise(text,330+i*240,520);
+   for(const text of svg.querySelectorAll('text'))fade(text,330+i*240,520);
   }
-  if(g.group){
-   const muted=g.group==='pair'?i===2:i!==2;
-   if(muted)animate(el.querySelector('.ml-parts'),[{opacity:1},{opacity:.28}],200,620);
+  if(last){
+   const opacity=getComputedStyle(parts).opacity;
+   if(opacity!==last.opacity)animate(parts,[{opacity:last.opacity},{opacity}],0,620);
   }
-  animate(svg,[{transform:`translate(${dx}px,${dy}px) scale(${scale})`,opacity:shift?1:0},
-   {transform:'translate(0,-3px) scale(1.018)',opacity:1,offset:.78},{transform:'none',opacity:1}],i*65,810,glide);
   const paths=el.querySelectorAll('path'),digit=el.querySelector('.ml-digit');
   const labels=el.querySelectorAll('.ml-labels i');
   const focus=el.dataset.focus?el.dataset.focus.split(',').map(Number):[];
+  const prior=last?.focus?last.focus.split(',').map(Number):[];
+  const changed=last?.focus!==el.dataset.focus;
   const morph=el.dataset.from!==''||(g.change&&id%2===1);
   const origin=morph?panels[el.dataset.from!==''?Number(el.dataset.from):id-1].values:target;
   const percent=render===artwork?pct:n=>Math.round(n)+'%';
@@ -217,10 +219,14 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
    let angle=0;
    for(let j=0;j<target.length;j++){
     const value=origin[j]+(target[j]-origin[j])*u;
-    const d=sector(angle,angle+value,104+(focus.includes(j)?6*emphasis:0));
+    const selected=Number(focus.includes(j)),wasSelected=Number(prior.includes(j));
+    const radius=104+6*(wasSelected+(selected-wasSelected)*emphasis);
+    const before=prior.length&&!wasSelected ? .24 : 1;
+    const after=focus.length&&!selected ? .24 : 1;
+    const d=sector(angle,angle+value,radius);
     for(let k=j;k<paths.length;k+=target.length){
      paths[k].setAttribute('d',d);
-     paths[k].style.opacity=!focus.length||focus.includes(j)?1:1-.76*emphasis;
+     paths[k].style.opacity=before+(after-before)*emphasis;
     }
     if(morph)labels[j].textContent=percent(value);
     if(focus.length===1&&focus[0]===j)digit.textContent=percent(value);
@@ -228,15 +234,14 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
    }
   };
   draw(reduced?Infinity:0);
-  if(!reduced&&(morph||focus.length))updates.push(draw);
-  if(focus.length)animate(digit,[{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],start,430);
+  if(!reduced&&(morph||changed))updates.push(draw);
+  if(changed&&focus.length)fade(digit,start,430);
   if(g.stagger){
-   rise(el.querySelector('.ml-unit'),start,430);
+   fade(el.querySelector('.ml-unit'),start,430);
    for(const row of legend.querySelectorAll('.emph')){
     animate(row,[{boxShadow:'0 0 transparent'},{boxShadow:'0 2px var(--tone)'}],start,500);
    }
   }
-  if(!shift)animate(el.querySelector('.ml-parts'),[{transform:'rotate(-28deg) scale(.77)'},{transform:'none'}],i*65,850,pop);
  });
  each('.ml-between path,.ml-ranking path',(node,i)=>animate(node,[{strokeDasharray:'1',strokeDashoffset:'1'},{strokeDasharray:'1',strokeDashoffset:'0'}],360+120*i,800));
  each('.ml-ranking g[transform^="translate(530"]',(node,i)=>animate(node,[{opacity:0},{opacity:1}],850+i*120,360));
