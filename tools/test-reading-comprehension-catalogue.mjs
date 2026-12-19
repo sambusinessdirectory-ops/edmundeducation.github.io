@@ -4,6 +4,7 @@ import { readFile, stat } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import vm from 'node:vm';
 import { createReadingQuestionRenderer } from '../reading-question-controls.mjs';
+import { usefulReadingInstruction } from '../reading-submission-source.mjs';
 import { inventory } from './reading-translations.mjs';
 import { calculateAnswerProgress, scanningSections, BOOKMARK_LABELS, bookmarkTarget, readingBookmarkLink } from '../reading-comprehension-features.mjs';
 
@@ -97,6 +98,7 @@ const rpc = async (name,args) => {
   return [];
 };
 const context = vm.createContext({
+  usefulReadingInstruction,
   console,URL,URLSearchParams,Map,Set,Number,String,Date,JSON,
   calculateAnswerProgress,scanningSections,BOOKMARK_LABELS,bookmarkTarget,readingBookmarkLink,createReadingQuestionRenderer,
   buildReadingSubmissionQuestions:()=>[],
