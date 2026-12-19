@@ -1,6 +1,6 @@
-import {chapters,steps,scenes,startOf} from './motion-story.mjs?v=3';
-import {analysis} from './pie-five-text.mjs?v=2';
-import {compose} from './motion-art.mjs?v=3';
+import * as pilot from './motion-story.mjs?v=3';
+import {analysis as pilotAnalysis} from './pie-five-text.mjs?v=2';
+import {compose} from './motion-art.mjs?v=4';
 
 const icons={
  left:'M14 5l-7 7 7 7',right:'M10 5l7 7-7 7',close:'M6 6l12 12M6 18L18 6',
@@ -11,8 +11,8 @@ const icons={
 };
 const icon=name=>`<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[name]}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>`;
 const pad=n=>String(n).padStart(2,'0');
-const markup=`
- <header><div class="ml-brand"><i></i><div>PIE CHART 05 <span>／ 動態導學</span></div></div>
+const markup=({number,steps,chapters})=>`
+ <header><div class="ml-brand"><i></i><div>PIE CHART ${pad(number)} <span>／ 動態導學</span></div></div>
  <button data-do="return" hidden>${icon('left')}返回範文<span></span></button>
  <button data-do="analysis" aria-label="查看 Edmund Sir 完整分析">${icon('book')}<span>完整分析</span></button>
  <button data-do="classic" aria-label="切換到版本一">${icon('layers')}<span>版本一</span></button>
@@ -21,7 +21,7 @@ const markup=`
  <nav aria-label="選擇章節">${chapters.map(([step,name,zh],i)=>`<button data-step="${step}" aria-label="${name} · ${zh}"><small>${pad(i+1)}</small>${name}</button>`).join('')}</nav>
  <div class="ml-scroll">
   <div class="ml-topic">
-   <label><select aria-label="選擇教學步驟">${steps.map(([name],i)=>`<option value="${i}">${pad(i+1)} / 16　${name}</option>`).join('')}</select></label>
+   <label><select aria-label="選擇教學步驟">${steps.map(([name],i)=>`<option value="${i}">${pad(i+1)} / ${steps.length}　${name}</option>`).join('')}</select></label>
    <h2 aria-live="polite"></h2>
   </div>
   <div class="ml-stage"></div>
@@ -43,11 +43,14 @@ const markup=`
   <div></div>
  </dialog>`;
 
-export function openMotion(panels,onClassic){
+export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:pilotAnalysis}){
+ const {chapters,scenes,startOf,analysis,number,artwork}=lesson;
  const dialog=document.createElement('dialog');
  dialog.id='motion-five';
- dialog.setAttribute('aria-label','Edmund Sir 動態導學 · Pie Chart 05');
- dialog.innerHTML=markup;
+ dialog.setAttribute('aria-label','Edmund Sir 動態導學 · Pie Chart '+pad(number));
+ dialog.innerHTML=markup(lesson);
+ dialog.dataset.pie=number;
+ if(!onClassic)dialog.querySelector('[data-do="classic"]').remove();
  document.body.append(dialog);
  const $=selector=>dialog.querySelector(selector);
  const button=action=>$('[data-do="'+action+'"]');
@@ -126,7 +129,7 @@ export function openMotion(panels,onClassic){
     `<button data-scene="${startOf(scene.step)+i}" aria-current="${i===scene.part}" aria-label="第 ${i+1} 幕"></button>`).join('');
   $('.ml-index span').textContent=`${scene.part+1} / ${scene.count}　·　${pad(position+1)} / ${scenes.length}`;
   $('.ml-progress i').style.width=(100*(next+1)/scenes.length)+'%';
-  timeline=compose(stage,scene,panels,reduce.matches,replay,backwards);
+  timeline=compose(stage,scene,panels,reduce.matches,replay,backwards,artwork);
   const translationLength=Array.from(stage.querySelectorAll('.ml-zh')).reduce((n,node)=>n+node.textContent.length,0);
   hold=Math.max(4000,scene.note.length*135+translationLength*130+stage.innerText.split(/\s+/).length*310);
   if(!reduce.matches){
@@ -148,13 +151,13 @@ export function openMotion(panels,onClassic){
   origin=null;
   continuous=false;
   show(saved.position);
-  const passage=stage.querySelector('[data-evidence="'+saved.link+'"]');
+  const passage=stage.querySelectorAll('[data-evidence]')[saved.index];
   passage.classList.add('ml-returned');
   passage.focus({preventScroll:true});
   stage.scrollTop=saved.scroll;
   $('.ml-scroll').scrollTop=saved.outer;
   const rect=passage.getBoundingClientRect(),viewport=stage.getBoundingClientRect();
-  if(rect.bottom<=viewport.top||rect.top>=viewport.bottom)passage.scrollIntoView({block:'center'});
+  if(rect.bottom<=Math.max(viewport.top,dialog.querySelector('nav').getBoundingClientRect().bottom)||rect.top>=Math.min(viewport.bottom,dialog.querySelector('footer').getBoundingClientRect().top))passage.scrollIntoView({block:'center'});
  }
  function showNotes(){
   resumeAfterNotes=playing;
@@ -167,7 +170,24 @@ export function openMotion(panels,onClassic){
   body.append(title);
   for(const page of pages){
    const p=document.createElement('p');
-   p.textContent=analysis[page].replace(/ (所以我寫|我用|我先寫|然後我|這一句|因為|題目說|葉門：|意大利：|[123]\. )/g,'\n$1');
+   if(lesson.paired){
+    p.dataset.sourcePage=page+8;
+    const lines=analysis[page].split('\n');
+    lines.forEach((text,i)=>{
+     const match=lesson.paired.find(([english])=>english===text);
+     if(i)p.append('\n');
+     if(!match){p.append(text);return;}
+     const quote=document.createElement('span'),translation=document.createElement('span');
+     quote.lang='en';
+     quote.textContent=text;
+     translation.lang='zh-Hant';
+     translation.className='ml-zh';
+     translation.textContent=match[1];
+     p.append(quote,translation);
+    });
+   }else{
+    p.textContent=analysis[page].replace(/ (所以我寫|我用|我先寫|然後我|這一句|因為|題目說|葉門：|意大利：|[123]\. )/g,'\n$1');
+   }
    body.append(p);
   }
   notes.showModal();notes.scrollTop=0;
@@ -186,7 +206,7 @@ export function openMotion(panels,onClassic){
    const [step,part]=d.evidence.split(',').map(Number);
    continuous=false;
    const section=b.closest('section').querySelector('small').textContent;
-   origin={position,section,link:d.evidence,scroll:stage.scrollTop,outer:$('.ml-scroll').scrollTop};
+   origin={position,section,index:[...stage.querySelectorAll('[data-evidence]')].indexOf(b),scroll:stage.scrollTop,outer:$('.ml-scroll').scrollTop};
    show(startOf(step)+part);button('return').focus({preventScroll:true});return;
   }
   switch(d.do){
@@ -223,7 +243,7 @@ export function openMotion(panels,onClassic){
  listen(document,'visibilitychange',()=>{if(document.hidden)pause();});
  dialog.onclose=()=>{
   cleanup.abort();cancelAnimationFrame(frame);timeline?.stop();dialog.remove();
-  if(dialog.returnValue==='classic')onClassic();
+  if(dialog.returnValue==='classic')onClassic?.();
   else document.querySelector('#motion-launch')?.focus({preventScroll:true});
  };
  dialog.showModal();
