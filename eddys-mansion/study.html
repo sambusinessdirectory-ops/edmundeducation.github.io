@@ -9,7 +9,7 @@
 <title>The Study Book · Eddy’s Mansion</title>
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="/shared-system-nav.css?v=20261128-no-transition3">
-<link rel="stylesheet" href="/eddys-mansion/study.css?v=1">
+<link rel="stylesheet" href="/eddys-mansion/study.css?v=2">
 </head>
 <body>
 <main id="library">
@@ -27,6 +27,11 @@
     </div>
   </header>
   <nav id="chapters" aria-label="Subjects"></nav>
+  <div id="daily" hidden>
+    <b>Today’s homework</b><span id="today"></span>
+    <button id="reload-day" aria-label="Refresh today’s homework" title="Refresh today’s homework"><svg viewBox="0 0 24 24"><path d="M20 5v6h-6M20 11a8 8 0 1 0-1 6"/></svg></button>
+    <button id="schedule">Schedule ↗</button>
+  </div>
   <section id="binding" aria-label="Study collection">
     <div class="spread">
       <article><div class="folio"><span id="subject">Collection</span><i>✦</i></div><div class="entries"></div><div class="number"></div></article>
@@ -47,7 +52,14 @@
  </div>
  <div id="desk"></div>
 </section>
-<dialog data-homepage-login-dialog aria-labelledby="login-title">
+<div id="feedback" role="status" hidden></div>
+<dialog id="assignment" aria-labelledby="task-title">
+ <small id="task-label"></small>
+ <h2 id="task-title"></h2>
+ <p id="task-meta"></p><div id="resources"></div>
+ <div class="actions"><button id="task-back">Back to book</button><button id="task-done">Mark complete</button></div>
+</dialog>
+<dialog data-study-book data-homepage-login-dialog aria-labelledby="login-title">
  <form data-homepage-login-form method="dialog" novalidate>
   <small>EDMUND EDUCATION</small>
   <h2 id="login-title">Student sign in · 學生登入</h2>
@@ -65,7 +77,7 @@
 <script src="/supabase-config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.110.8/dist/umd/supabase.js" integrity="sha384-M65KxMm/JqBppck6onbmAgPVMBHrmPCf1L17Q+71EcvI9/VVI8j5cqoxQf6lj6h2" crossorigin="anonymous"></script>
 <script src="/shared-system-nav.js?v=20261128-no-transition3"></script>
-<script src="/homepage-student-login.js?v=20261111-1"></script>
-<script type="module" src="/eddys-mansion/study.mjs?v=1"></script>
+<script src="/homepage-student-login.js?v=20261219-study"></script>
+<script type="module" src="/eddys-mansion/study.mjs?v=2"></script>
 </body>
 </html>

@@ -45,6 +45,8 @@
     }
     return { client: supabaseClient, session: current.data?.session || null };
   }
+  // The mansion signs in here and calls the schedule RPCs on the same client.
+  if (dialog.hasAttribute("data-study-book")) dialog.studyConnection = authenticated;
   async function restore() {
     try {
       const auth = await authenticated({ create: false });
