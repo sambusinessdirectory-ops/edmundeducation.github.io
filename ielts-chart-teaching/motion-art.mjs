@@ -1,4 +1,18 @@
 import {essay} from './pie-five-text.mjs?v=2';
+// Writing Practice, essay-memory-lessons/model-essay-5-ielts-task1-pie-charts.js
+// Same sentence order as the original essay. Only punctuation spacing is normalised.
+export const chinese=[
+  "這些圓餅圖比較了葉門和意大利在 2000 年的人口年齡結構，並展示了 2050 年的預測。",
+  "整體而言，葉門在 2000 年的人口明顯比意大利年輕，而這種情況預計在 2050 年仍會維持。",
+  "然而，兩國人口都預計會老化：兒童所佔比例將會下降，而較年長的群體會變得更突出，尤其是意大利 60 歲及以上的人口。",
+  "在葉門，0 至 14 歲兒童在 2000 年佔人口略多於一半，為 50.1%，稍高於 15 至 59 歲人口的 46.3%。",
+  "到 2050 年，這種模式預計會逆轉，工作年齡人口將上升至 57.3%，而兒童比例則下降至 37.0%。",
+  "老年人口仍會相對較少，儘管預計會從 3.6% 上升至 5.7%。",
+  "意大利則呈現出明顯更老化的人口結構。",
+  "在 2000 年，15 至 59 歲人口佔最大比例，為 61.6%；60 歲以上人口佔 24.1%；兒童則只佔 14.3%。",
+  "到 2050 年，60 歲以上人口預計會大幅上升至 42.3%，接近工作年齡人口的 46.2%；相反，最年輕組別將小幅下降至 11.5%。"
+];
+const translation=(start,end=start+1)=>`<div class="ml-zh" lang="zh-Hant">${chinese.slice(start,end).join('')}</div>`;
 const palette=[['#35d59b','#008765','#005946'],['#8ab6ff','#406be1','#254694'],['#ffda70','#ed9427','#b96915']];
 const ages=['0–14','15–59','60+'];
 const pct=n=>n.toFixed(1)+'%';
@@ -32,10 +46,18 @@ function ring(panel,id,age,slot){
  </figure>`;
 }
 
+const meanings={
+ 'The pie charts':'這些圓餅圖',compare:'比較','age profiles':'年齡結構',
+ 'show projections for 2050':'展示 2050 年的預測',markedly:'明顯地',younger:'較年輕',
+ 'markedly younger population':'明顯較年輕的人口','the share of children will decline':'兒童所佔比例將會下降',
+ especially:'尤其是','just over half':'略多於一半','slightly exceeding':'稍高於',reverse:'逆轉',
+ 'surge to 42.3%':'大幅上升至 42.3%','close to':'接近','shrink slightly':'小幅下降',whereas:'相反'
+};
 function kinetic(words,accent){
  const pos=words.indexOf(accent);
  const bits=[words.slice(0,pos),accent,words.slice(pos+accent.length)];
- return bits.map((bit,i)=>bit?`<span class="ml-mask"><span class="ml-word ${i===1?'ml-ink':''}">${bit.trim()}</span></span>`:'').join(' ');
+ const english=bits.map((bit,i)=>bit?`<span class="ml-mask"><span class="ml-word ${i===1?'ml-ink':''}">${bit.trim()}</span></span>`:'').join(' ');
+ return english+`<span class="ml-zh" lang="zh-Hant">${meanings[words]}</span>`;
 }
 const evidence=[
  [['',2,1]],
@@ -102,8 +124,8 @@ function artwork(g,panels){
    <div class="ml-keyword">${kinetic('reverse','reverse')}</div></div>`;
  case 'contrast':return `<div class="ml-contrast"><div class="age2">${ageLabel(2)}<strong>+18.2</strong>個百分點<b>surge</b></div>
  <div class="ml-keyword">${kinetic('whereas','whereas')}</div><div class="age0">${ageLabel(0)}<strong>−2.8</strong>個百分點<b>shrink slightly</b></div></div>`;
- case 'line':return `<div class="ml-line"><div>MODEL SENTENCE　 /　${String(g.id+1).padStart(2,'0')}</div><p>${assemble(g.id,g.phrase)}</p></div>`;
- case 'read':return `<div class="ml-reading">${[[0,1,'Introduction'],[1,3,'Overview'],[3,6,'Body 1'],[6,9,'Body 2']].filter(([i])=>i>=g.start&&i<g.end).map(([a,b,name])=>`<section><small>${name}</small><p>${essay.slice(a,b).map((_,i)=>linked(a+i)).join(' ')}</p></section>`).join('')}</div>`;
+ case 'line':return `<div class="ml-line"><div class="ml-caption">MODEL SENTENCE　 /　${String(g.id+1).padStart(2,'0')}</div><p lang="en">${assemble(g.id,g.phrase)}</p>${translation(g.id)}</div>`;
+ case 'read':return `<div class="ml-reading">${[[0,1,'Introduction'],[1,3,'Overview'],[3,6,'Body 1'],[6,9,'Body 2']].filter(([i])=>i>=g.start&&i<g.end).map(([a,b,name])=>`<section><small>${name}</small><p lang="en">${essay.slice(a,b).map((_,i)=>linked(a+i)).join(' ')}</p>${translation(a,b)}</section>`).join('')}</div>`;
  }
 }
 
@@ -191,7 +213,7 @@ export function compose(stage,scene,panels,reduced,replay,backwards){
  each('.ml-between path,.ml-ranking path',(node,i)=>animate(node,[{strokeDasharray:'1',strokeDashoffset:'1'},{strokeDasharray:'1',strokeDashoffset:'0'}],360+120*i,800));
  each('.ml-ranking g[transform^="translate(530"]',(node,i)=>animate(node,[{opacity:0},{opacity:1}],850+i*120,360));
  each('.ml-between b,.ml-between small',node=>rise(node,1020));
- each('.ml-source,.ml-years,.ml-line>div',node=>rise(node,0));
+ each('.ml-source,.ml-years,.ml-caption',node=>rise(node,0));
  each('.ml-stem',node=>animate(node,[{transform:'scaleY(0)'},{transform:'scaleY(1)'}],300,490));
  each('.ml-word',(node,i)=>{
   if(transfer(node,0)){
@@ -208,6 +230,7 @@ export function compose(stage,scene,panels,reduced,replay,backwards){
   const mark=chunk.querySelector('mark');
   if(mark)animate(mark,[{backgroundSize:'0% 100%'},{backgroundSize:'100% 100%'}],640+i*270,630);
  });
+ each('.ml-line .ml-zh,.ml-keyword .ml-zh',node=>rise(node,Math.max(0,duration-170),400));
  each('.ml-reading section',(node,i)=>rise(node,i*115));
  each('.ml-track i',(node,i)=>animate(node,[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],i*155,850));
  each('.ml-bar b',(node,i)=>{
