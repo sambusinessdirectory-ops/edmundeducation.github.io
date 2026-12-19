@@ -3,10 +3,10 @@ let playwright;
 try{playwright=require('playwright');}catch{
  playwright=require(process.env.HOME+'/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 }
-const {chromium}=playwright;
+const browserType=playwright[process.env.PIE_BROWSER||'chromium'];
 const base=process.env.PIE_URL||'http://localhost:8764';
 (async()=>{
- const browser=await chromium.launch();
+ const browser=await browserType.launch();
  try{
  const p=await browser.newPage({viewport:{width:1280,height:850}});
  const errors=[];
@@ -32,7 +32,12 @@ const base=process.env.PIE_URL||'http://localhost:8764';
  await p.goto(base+'/ielts-chart-teaching.html#T1-022');
  const {scenes}=await import('../ielts-chart-teaching/motion-story.mjs');
  const {essay,analysis}=await import('../ielts-chart-teaching/pie-five-text.mjs');
+ const {chinese}=await import('../ielts-chart-teaching/motion-art.mjs');
+ assert.equal(chinese.length,essay.length);
  assert.equal(scenes.length,58);
+ assert.doesNotMatch(JSON.stringify(scenes),/四張圖，先看哪裏|顏色代表甚麼|哪個年份屬於預測|交代清楚/);
+ for(const i of [8,9,10,11])assert.match(scenes[i].title,/靜態分析/);
+ for(const i of [15,19,20])assert.match(scenes[i].title,/動態分析/);
  assert.doesNotMatch(JSON.stringify([analysis,scenes]),/不是|而是/);
  await p.click('#motion-launch');
  const d=p.locator('#motion-five');
@@ -72,12 +77,39 @@ const base=process.env.PIE_URL||'http://localhost:8764';
     const overflow=[...dialog.querySelectorAll('nav,header,footer,.ml-scroll,.ml-stage,.ml-disc,.ml-pair,.ml-wheels,.ml-keyword,.ml-line,.ml-comparison,.ml-contrast,.ml-ranking')].filter(el=>el.clientWidth&&el.scrollWidth>el.clientWidth+2).map(el=>[el.className||el.tagName,el.scrollWidth-el.clientWidth]);
     const clipped=[...dialog.querySelectorAll('.ml-stage:not([data-scene=read],[data-scene=line]),.ml-disc')].filter(el=>el.scrollHeight>el.clientHeight+3).map(el=>[el.className,el.scrollHeight-el.clientHeight]);
     const title=dialog.querySelector('h2').textContent;
-    return {title,overflow,clipped};
+    const zh=[...dialog.querySelectorAll('.ml-zh')].map(el=>el.textContent);
+    const bilingual=[...dialog.querySelectorAll('.ml-stage p')].every(el=>{
+     const en=getComputedStyle(el),cn=getComputedStyle(el.nextElementSibling);
+     return el.nextElementSibling.matches('.ml-zh')&&en.color!==cn.color&&parseFloat(en.fontSize)>parseFloat(cn.fontSize);
+    });
+    return {title,overflow,clipped,zh,bilingual};
    },n);
    assert.equal(info.title,scenes[n].title);
+   assert.ok(info.bilingual);
+   const g=scenes[n].graphic;
+   if(g.type==='line')assert.deepEqual(info.zh,[chinese[g.id]]);
+   if(g.type==='read')assert.equal(info.zh.join(''),chinese.slice(g.start,g.end).join(''));
+   assert.ok(info.zh.every(t=>t&&!t.includes('undefined')));
    if(info.overflow.length||info.clipped.length)failures.push({width,n,...info});
-   if(process.env.CAPTURE&&[1280,390].includes(width)&&[0,8,11,14,32,33,34,35,36,37,51,57].includes(n))await p.screenshot({path:'/tmp/ml-'+width+'-'+n+'.png'});
+   if(process.env.CAPTURE&&[1280,390].includes(width)&&[0,2,8,11,14,32,33,34,35,36,37,39,51,53,57].includes(n))await p.screenshot({path:'/tmp/ml-'+width+'-'+n+'.png'});
   }
+  // The Overview bookmark must survive replay and movement across multiple graphics.
+  await d.locator('nav button').last().click();
+  await click('next');
+  const excerpt=d.getByRole('button',{name:'while older groups,',exact:true});
+  await excerpt.click();
+  const back=d.getByRole('button',{name:/返回範文/});
+  assert.ok(await back.isVisible());
+  assert.ok(await back.evaluate(b=>b.getBoundingClientRect().top>=0&&b.getBoundingClientRect().right<=innerWidth));
+  if(process.env.CAPTURE&&[1280,390].includes(width))await p.screenshot({path:'/tmp/ml-'+width+'-return.png'});
+  await click('next');
+  await click('replay');
+  await click('prev');
+  await back.click();
+  assert.equal(await d.locator('h2').textContent(),scenes[53].title);
+  assert.ok(await excerpt.evaluate(el=>el===document.activeElement&&el.classList.contains('ml-returned')));
+  assert.equal(await back.isVisible(),false);
+  await d.locator('[data-scene="57"]').click();
  }
  if(failures.length)console.log(failures.length,JSON.stringify(failures.slice(0,5)),JSON.stringify(failures.slice(-3)));
  assert.equal((await d.locator('.ml-reading p').allTextContents()).join(' '),essay.join(' '));
