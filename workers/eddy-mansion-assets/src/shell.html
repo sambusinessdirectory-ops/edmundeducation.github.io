@@ -185,8 +185,8 @@ h1>svg{width:31px}
 <div id="caption" aria-live="polite"><div class="overline" id="level">Ground floor</div><h2 id="name">Grand Hall</h2></div>
 <span id="idx" hidden></span><button id="next" aria-label="Next room" title="Next room"><svg viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></svg></button></nav>
 <nav id="utilities" aria-label="View and sound"><button id="mode" aria-label="First person (V)" title="First person (V)"><svg viewBox="0 0 24 24"><path d="M2 12Q6 5 12 5t10 7q-4 7-10 7T2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span>First person</span></button><button id="planBtn" aria-label="Floor plan" title="Floor plan (M)"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3ZM3 14h6m0-11v7m0 6v5m0-11h5m3 0h4m-6 5v6"/></svg><span>Floor plan</span></button><button id="sound" title="Mute footsteps" aria-label="Mute footsteps" aria-pressed="false">
-<svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z" fill="currentColor"/><g class="volume"><path d="M15.8 8.8a5 5 0 0 1 0 6.4M18.7 6a9 9 0 0 1 0 12"/></g><path class="silent" d="m16 9 6 6m0-6-6 6"/></svg></button><button id="settings" title="Display and controls" aria-label="Display and controls"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg></button><button id="full" aria-label="Toggle fullscreen" title="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m6 0h5v-5"/></svg></button></nav></footer>
-<div id="hints" aria-hidden="true"><b><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></b>Move<span></span><kbd class="wide">Shift</kbd>Run<span></span><em>Drag to orbit</em><i>Drag to look</i></div>
+<svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z" fill="currentColor"/><g class="volume"><path d="M15.8 8.8a5 5 0 0 1 0 6.4M18.7 6a9 9 0 0 1 0 12"/></g><path class="silent" d="m16 9 6 6m0-6-6 6"/></svg></button><button id="settings" title="Settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg></button><button id="full" aria-label="Toggle fullscreen" title="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m6 0h5v-5"/></svg></button></nav></footer>
+<div id="hints" aria-hidden="true"><b><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></b>Move<span></span><kbd>E</kbd>Use<span></span><kbd>Q</kbd>More<span></span><em>Drag to orbit</em><i>Drag to look</i></div>
 <button id="sprint" aria-pressed="false" title="Toggle running">Run</button><div id="stick"><i></i></div>
 <aside id="closet" aria-labelledby="drawerTitle" hidden>
  <div class="drawerHead">
@@ -209,7 +209,7 @@ h1>svg{width:31px}
 </aside>
 <div id="nowPlaying" hidden><span id="nowName"></span><button id="stopAction" title="Stop action" aria-label="Stop action"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/></svg></button></div>
 <div id="feedback" role="status" aria-live="polite"></div>
-<div id="touchHint">Joystick to walk · Drag to look</div>
+<div id="touchHint">Walk close and tap an action</div>
 <div id="stream" hidden role="status">Preparing nearby rooms</div>
 <div id="opening" hidden role="status">Opening the room…</div>
 <div id="veil"></div>
@@ -219,11 +219,11 @@ h1>svg{width:31px}
 <div id="tabs"><button>Ground floor</button><button>Upper floor</button><button>Close-ups</button></div>
 <section id="details" aria-label="Detail views" hidden></section>
 <div id="sheet"><svg id="drawing" viewBox="-24.7 -18.5 45.6 30.2" aria-label="Room locations"></svg><div id="rooms"></div></div>
-<div id="help">Select a room to visit. X opens Characters. Keys 1 to 5 switch friends. U toggles footsteps. Move with WASD, hold Shift to run and drag to look around. Scroll to zoom. Press R for a 360° turn. C opens the wardrobe and G opens actions. V switches between Eddy and first person. Press H to hide or restore the controls. Press M for this plan.</div>
+<div id="help">E uses the nearest object. Q shows nearby actions. X opens Characters. Keys 1 to 5 switch friends. U toggles footsteps. Move with WASD, hold Shift to run and drag to look around. Scroll to zoom. Press R for a 360° turn. C opens the wardrobe and G opens actions. V switches between Eddy and first person. Press H to hide or restore the controls. Press M for this plan.</div>
 </dialog>
 <dialog id="options" aria-labelledby="preferencesTitle">
-<button class="close" id="closeSettings" aria-label="Close display settings"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-<h3 id="preferencesTitle">Display</h3>
+<button class="close" id="closeSettings" aria-label="Close settings"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<h3 id="preferencesTitle">Settings</h3>
 <p>Picture quality stays fixed as you move.</p>
 <div id="modes" role="group" aria-label="Picture quality">
 <button data-mode="full">Original<small>Finest detail</small></button>
@@ -231,7 +231,7 @@ h1>svg{width:31px}
 <button data-mode="light">Light<small>Fewer pixels</small></button>
 </div>
 <h4>Exploring with friends</h4>
-<p>Choose a portrait to switch characters. Each friend keeps their own wardrobe. The speaker button toggles quiet footsteps.</p>
+<p>Walk up to a seat, bed, drink, curtain or book. Tap an action or press E. Press Q for more choices. Use the map to find all six study spots.</p>
 <p class="keys">Use X or 1–5 to switch, C for Wardrobe, G for Actions, R to turn, V for first person and U for sound.</p>
 <p class="keys">Move with WASD. Hold Shift to run. Drag or use the arrow keys to look around.</p>
 <p class="keys">Press M for the floor plan, H to hide or restore the controls and F for full screen.</p>

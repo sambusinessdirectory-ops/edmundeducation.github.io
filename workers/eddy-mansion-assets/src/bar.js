@@ -1,3 +1,4 @@
+import {seat} from './model.js'
 import {here,local,box,face,cyl,line,frame,arc,emit,start,room,solid,flush,source,halo} from './model.js'
 import {pi,tau,sin,cos,both,seed,shape,surface,turned,bead,hoop,strand,flower,moulding,object,picture,bracket,cream,stone,ivory,sand,black,iron,gold,bronze,walnut,wood,oak,dark,ebony,opal,flame,honey,crystal} from './fittings.js'
 import {endTable,lustre,drawers,readingLamp,cornice,overhead,tray,disk,ceilingPrint} from './decor.js'
@@ -80,6 +81,7 @@ function bottleWall(){
 }
 function stool(x,z,k){
  here(x,0,z,0,()=>{
+   seat('stool',0,.853,0,Math.PI)
    solid(0,0,.513,.512)
    for(let j=0;j<4;j++)here(0,0,0,pi*.25+j*pi/2,()=>{
      local(.253,.021,0,0,0,.109,()=>turned(0,0,0,.041,.698,wood,'baluster',11))

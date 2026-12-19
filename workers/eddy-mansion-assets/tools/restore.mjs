@@ -1,7 +1,7 @@
 import {createHash} from 'node:crypto'
 import {existsSync,readFileSync as read,writeFileSync as write,mkdirSync} from 'node:fs'
 import assert from 'node:assert/strict'
-const inputs={...JSON.parse(read('prior-web.json')),...JSON.parse(read('src/friends.json')).assets}
+const inputs={...JSON.parse(read('src/residents.json')).assets,...JSON.parse(read('prior-web.json')),...JSON.parse(read('src/friends.json')).assets}
 const queue=[...Object.entries(JSON.parse(read('allowlist.json'))).map(([hash,size])=>['v1/'+hash+'.bin',size]),
  ...Object.entries(inputs).map(([name,size])=>['web/'+name,size])]
 mkdirSync('public/v1',{recursive:true})

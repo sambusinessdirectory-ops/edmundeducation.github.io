@@ -1,0 +1,31 @@
+{
+  "models": {
+    "Eddy": {
+      "file": "8f4249eee714207e0e6f4effb1fd7f581a1d52cd4727a51c4a3386d985f334d9.bin",
+      "sha": "b93aa92b03b4d9dfa806c634ebf6d98fa15b9b2cd6aa5ab54dc1f3cdbaf5a833"
+    },
+    "Phoebe": {
+      "file": "d75eacfa0878fad27455c3461d106f36cb45ee9a6a65b6c204625d565f68acbf.bin",
+      "sha": "63364e22d719f15780232242a283a37a8827ff4e95ff2fd6318f56eabc9044c3"
+    },
+    "Noir": {
+      "file": "b31b55504eeed8bcfd1eb87831abbfb9467056810b208dee4b6966afed26f67b.bin",
+      "sha": "8d3a273deb1ae2fd1bb0be3055d9ae719a4c41b7a2efe8a4d5bf5db77fadd6bd"
+    },
+    "Celeste": {
+      "file": "bf18ae64e1d3a73c2eba2666962df995ddb262858234f68018cc5e87c1de08a9.bin",
+      "sha": "a78741523eb3fb82efe7f0c24acff91912c1ade1a47bbad952e6cf48db74754b"
+    },
+    "Elsie": {
+      "file": "d037786cb09ba003c4d5f637cafd6631dd260b85a21e90c7b5bf28ce9dbe8506.bin",
+      "sha": "383c0b4afe229f8e155a77244e8a655292c8dfbd9eb885c2c1dad4466bcf94b8"
+    }
+  },
+  "assets": {
+    "8f4249eee714207e0e6f4effb1fd7f581a1d52cd4727a51c4a3386d985f334d9.bin": 4000752,
+    "d75eacfa0878fad27455c3461d106f36cb45ee9a6a65b6c204625d565f68acbf.bin": 3977018,
+    "b31b55504eeed8bcfd1eb87831abbfb9467056810b208dee4b6966afed26f67b.bin": 4437807,
+    "bf18ae64e1d3a73c2eba2666962df995ddb262858234f68018cc5e87c1de08a9.bin": 7830752,
+    "d037786cb09ba003c4d5f637cafd6631dd260b85a21e90c7b5bf28ce9dbe8506.bin": 7939110
+  }
+}

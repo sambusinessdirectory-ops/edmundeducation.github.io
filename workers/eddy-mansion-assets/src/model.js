@@ -1,3 +1,4 @@
+import {setupLighting,glowControls} from './rooms.js'
 import {registerMat} from './footing.js'
 import {garden} from './conservatory.js'
 import {bar} from './bar.js'
@@ -21,6 +22,31 @@ const V=T.Vector3,M=T.Matrix4, v=new V(), n=new V(), m=new M(), nm=new T.Matrix3
 const geo={box:new T.BoxGeometry(),face:new T.PlaneGeometry(),ball:new T.SphereGeometry(1,10,7),post:new T.CylinderGeometry(1,1,1,10),rod:new T.CylinderGeometry(1,1,1,6)}
 export const scene=new T.Scene(),floorMeshes=[],batches=[]
 let transform=new M(),zone,buf,tex
+// Capture interaction points using the very same transforms as the furniture.
+export const furniture=[],drapes=[],bulbs=[]
+export function seat(kind,x,y,z,yaw=0,span=0){
+ const f=point(x,y,z),v=point(x+Math.sin(yaw),y,z+Math.cos(yaw)).sub(f)
+ const id=kind+'-'+furniture.length
+ furniture.push({id,kind,room:zone.id, x:f.x,y:f.y-y,z:f.z,top:f.y,spin:Math.atan2(v.x,v.z),span})
+}
+export const vessels=[],taken=new Float32Array(96)
+let carried
+export function vessel(type,x=0,y=0,z=0,flip=false){
+ if(!type){carried=null;return}
+ const i=vessels.length
+ if(i+1>=taken.length)throw Error('Too many drinking vessels')
+ const p=point(x,y,z)
+ carried={kind:'drink',id:'cup-'+i,index:i+1,type,room:zone.id,x:p.x,y:p.y,z:p.z,flip}
+ vessels.push(carried)
+}
+let fabric
+export function windowSet(x,z,w,top,bottom){
+ const c=point(x,bottom,z),right=point(x+1,bottom,z).sub(c),inward=point(x,bottom,z+1).sub(c)
+ const item={id:'curtain-'+drapes.length,index:drapes.length,kind:'curtain',room:zone.id,
+  x:c.x,y:c.y-bottom,z:c.z,bottom:c.y,height:top-bottom,w,right,inward}
+ drapes.push(item)
+ return (side=0,u)=>{fabric=side?{item,side,u}:null}
+}
 const screen=new T.Vector2()
 const target=new T.WebGLRenderTarget(512,384,{generateMipmaps:true,minFilter:T.LinearMipMapLinearFilter})
 function here(x,y,z,r,fn){
@@ -36,18 +62,32 @@ function start(id,bounds=areas[id],base=0,height=4.18){
   zone={id,bounds,base,height,sparks:[],sources:[],ao:aoMap,lamps:lights(),daylight:lights().slice(0,5)}
   reset()
 }
-function reset(){buf={p:[],n:[],c:[],uv:[],k:[],i:[],boards:[],rects:[]}}
+function reset(){buf={p:[],n:[],c:[],uv:[],k:[],i:[],boards:[],rects:[],folds:[],drinks:[]}}
 function flush(reflect=false){
   if(!buf.i.length)return
   const geometry=new T.BufferGeometry()
   for(const [name,key,count] of [['position','p',3],['normal','n',3],['color','c',3],['uv','uv',2],['style','k',1]])
     geometry.setAttribute(name,new T.Float32BufferAttribute(buf[key],count))
+  if(buf.drinks.length){
+    const items=new Uint8Array(buf.k.length)
+    for(const [idx,n,slot] of buf.drinks)items.fill(slot,idx,idx+n)
+    geometry.setAttribute('goblet',new T.Uint8BufferAttribute(items,1))
+  }
   if(isHeritage(zone.id))geometry.setAttribute('boardUV',new T.Float32BufferAttribute(buf.boards,2))
   geometry.setIndex(buf.i)
+  if(buf.folds.length){
+    const cloth=new Float32Array(4*buf.k.length)
+    for(const [idx,delta,x,y,z] of buf.folds)cloth.set([x,y,z,delta],idx*4)
+    geometry.setAttribute('fold',new T.BufferAttribute(cloth,4))
+  }
   const args={...tex,...maps,lightmap:zone.ao,hasLightmap:false,roomProbe:null,hasProbe:false,ao:zone.ao,bounds:new T.Vector4(...zone.bounds),levels:new T.Vector2(zone.base,zone.base+zone.height),
     lamps:zone.lamps,daylight:zone.daylight,mirror:reflect?target.texture:zone.ao,shiny:reflect,screen}
   const uniforms=Object.fromEntries(Object.entries(args).map(([k,value])=>[k,{value}]))
   const mesh=new T.Mesh(geometry,new T.ShaderMaterial({vertexShader:vs,fragmentShader:fs,vertexColors:true,uniforms,side:T.FrontSide}))
+  if(buf.folds.length){mesh.material.defines={CURTAINS:1};mesh.frustumCulled=false}
+  if(buf.drinks.length){
+    mesh.material.defines={...mesh.material.defines,DRINKS:1};uniforms.taken={value:taken}
+  }
   if(isHeritage(zone.id)){
     mesh.userData.rects=buf.rects
     mesh.userData.sources=zone.sources
@@ -72,15 +112,15 @@ function lightHalos(){
     geometry.setAttribute('position',new T.Float32BufferAttribute(z.flatMap(p=>p.slice(0,3)),3))
     geometry.setAttribute('flare',new T.Float32BufferAttribute(z.flatMap(p=>p.slice(3)),2))
     const mat=new T.ShaderMaterial({
-      uniforms:{screen:{value:screen}},transparent:true,depthWrite:false,blending:T.AdditiveBlending,
-      vertexShader:`attribute vec2 flare;uniform vec2 screen;varying float a;
+      uniforms:{screen:{value:screen},dimmer:glowControls(mesh.name,geometry)},transparent:true,depthWrite:false,blending:T.AdditiveBlending,
+      vertexShader:`attribute vec2 flare;attribute float lightID;uniform float dimmer[48];uniform vec2 screen;varying float a;
         void main(){
           vec4 at=modelViewMatrix*vec4(position,1.);
           float d=max(.1,-at.z);
           at.z+=min(d*.045,.127);
           gl_Position=projectionMatrix*at;
           gl_PointSize=clamp(flare.x*screen.y*projectionMatrix[1].y/d,3.,432.);
-          a=flare.y;
+          a=flare.y*dimmer[int(lightID)];
         }`,
       fragmentShader:`varying float a;
         void main(){
@@ -97,6 +137,13 @@ function emit(shape,x,y,z,w,h,d,k,q){
   m.compose(v.set(x,y,z),q||quat.identity(),n.set(w,h,d)).premultiply(transform)
   nm.getNormalMatrix(m)
   const a=shape.attributes,p=a.position,count=p.count,offset=buf.k.length,[r,g,b,t]=mat(k)
+  if(carried)buf.drinks.push([offset,count,carried.index])
+  if(t===9||t===137||t===139){
+    const c=new V().setFromMatrixPosition(m)
+    if(!shape.boundingBox)shape.computeBoundingBox()
+    shape.boundingBox.getCenter(c).applyMatrix4(m)
+    bulbs.push({x:c.x,y:c.y,z:c.z,room:zone.id,t})
+  }
   const fine=isHeritage(zone.id)
   if(fine&&(shape===geo.box||shape===geo.face))buf.rects.push([offset,count])
   const shift=(offset*.132739)%1,ori=w>h&&w>=d?0:h>d?1:2
@@ -107,6 +154,16 @@ function emit(shape,x,y,z,w,h,d,k,q){
       buf.boards.push(other*.62+shift,u*.426+shift*.5)
     }
     v.fromBufferAttribute(p,i).applyMatrix4(m);n.fromBufferAttribute(a.normal,i).applyNormalMatrix(nm)
+    if(fabric){
+      const {item:o,side,u}=fabric
+      const t=u==null?a.uv.getX(i):u, amount=side===1?t:1-t
+      const d=(v.x-o.x)*o.right.x+(v.z-o.z)*o.right.z
+      // Keep the outer hem on the rail. Loose pleats fan out from the centre.
+      const reach=u===-1?o.w*.5+.12:amount*(o.w*.5+.147)-.018
+      const dx=u===-1?side*.25:side*reach-d
+      const sway=.034*Math.sin((t||0)*49+v.y*2.1)
+      buf.folds.push([offset+i,o.index+1,dx*o.right.x+sway*o.inward.x,0,dx*o.right.z+sway*o.inward.z])
+    }
     buf.p.push(v.x,v.y,v.z);buf.n.push(n.x,n.y,n.z);buf.c.push(r,g,b);buf.k.push(t)
     buf.uv.push(a.uv?.getX(i)||0,a.uv?.getY(i)||0)
   }
@@ -288,7 +345,8 @@ export function* houseSteps(strict=false,compact=false){
   yield 5;lounge();yield 6;bar();yield 7;garden()
   yield 8;study();yield 9;suites();yield 10
   buf=null
-  layout(scene,strict);yield 11
+  layout(scene,strict)
+  setupLighting(batches,bulbs,drapes);yield 11
   if(typeof window!=='undefined'){
     // Preserve full precision for positions, light coordinates and grain direction.
     // Vertex tints and finish indices are already exact 8-bit quantities.
@@ -297,7 +355,7 @@ export function* houseSteps(strict=false,compact=false){
       g.setAttribute('color',new T.Uint8BufferAttribute(Uint8Array.from(a.color.array,c=>Math.round(255*c)),3,true))
       g.setAttribute('style',new T.Uint8BufferAttribute(a.style.array,1))
       g.setAttribute('normal',new T.Int16BufferAttribute(Int16Array.from(a.normal.array,c=>Math.round(c*32767)),3,true))
-      if(!floorMeshes.includes(mesh))indexBatches(mesh)
+      if(!floorMeshes.includes(mesh)&&!a.fold)indexBatches(mesh)
       // The static house has no deformations. Keep draw ranges and bounds for
       // culling, releasing duplicate CPU vertex arrays after GPU upload on mobile.
       if(compact){

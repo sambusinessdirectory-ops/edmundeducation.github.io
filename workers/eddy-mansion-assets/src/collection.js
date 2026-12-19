@@ -327,7 +327,7 @@ export function controls(actor,session){
    b.type='button';b.className='cue';b.dataset.clip=id
    b.setAttribute('aria-pressed','false')
    b.innerHTML=photo(id)+'<span>'+label+'<small>'+Number(d.toFixed(1))+' s</small></span><i></i>'
-   b.onclick=()=>{performer.play(id);actor.faceCamera();announce.textContent=performer.current?label:'Stopped'}
+   b.onclick=()=>{if(actor.leaveForAction?.(id)){panel('');return}performer.play(id);actor.faceCamera();announce.textContent=performer.current?label:'Stopped'}
    list.append(b)
  }
  el('wardrobe').onclick=()=>panel('wardrobe')

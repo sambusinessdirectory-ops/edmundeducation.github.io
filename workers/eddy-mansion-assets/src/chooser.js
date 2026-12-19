@@ -14,6 +14,7 @@ export function characterMenu(game,cast,open,changed){
   toggle.setAttribute('aria-label','Switch character, playing as '+name)
   toggle.setAttribute('aria-busy',String(!!pending))
   for(const [id,b] of items){
+   b.querySelector('small').textContent=game.life.where(id)
    b.setAttribute('aria-pressed',String(id===name))
    b.setAttribute('aria-busy',String(id===pending))
   }
@@ -27,6 +28,7 @@ export function characterMenu(game,cast,open,changed){
  function show(){
   if(!panel.hidden){hide(true);return}
   open()
+  refresh()
   panel.hidden=false;document.body.classList.add('picking')
   toggle.setAttribute('aria-expanded','true')
   items.get(game.profile.name).focus({preventScroll:true})
@@ -56,7 +58,7 @@ export function characterMenu(game,cast,open,changed){
   b.type='button';b.dataset.character=name
   b.title=name+' ('+(i+1)+')'
   b.style.setProperty('--tint',colors[i])
-  b.innerHTML='<span class="medal"><img alt="" draggable="false"></span><span>'+name+'</span><i>'+check+'</i>'
+  b.innerHTML='<span class="medal"><img alt="" draggable="false"></span><span class="identity">'+name+'<small></small></span><i>'+check+'</i>'
   b.querySelector('img').src=cast[name].portrait
   b.onclick=()=>select(name)
   b.onpointerenter=e=>{
@@ -72,6 +74,7 @@ export function characterMenu(game,cast,open,changed){
  document.addEventListener('focusin',e=>{
   if(!panel.contains(e.target)&&!toggle.contains(e.target))hide()
  })
+ setInterval(()=>{if(!panel.hidden)refresh()},900)
  refresh()
  return {hide,key(e){
   if(e.code==='KeyX'){if(!e.repeat)show();return true}

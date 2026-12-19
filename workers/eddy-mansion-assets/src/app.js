@@ -1,3 +1,6 @@
+import {interactive} from './living.js'
+import {studyMarkers} from './books.js'
+import {animateRooms} from './rooms.js'
 import {controls} from './collection.js'
 import {loadFamily,entry,geometryProbe} from './engine.js'
 import {family} from './vault.js'
@@ -14,7 +17,7 @@ const el=id=>document.getElementById(id),canvas=el('world'),plan=el('plan')
 const pad=i=>String(i+1).padStart(2,'0')
 const pose={x:0,y:0,z:0,yaw:0,pitch:0}
 let current=-1,marker='',dirty=true,keys=new Set(),drag=null,joy=[0,0],moving=false
-let renderer,camera,game,drawer,chooser
+let renderer,camera,game,drawer,chooser,actionsUI,marks
 const audio=footsteps(el('sound'))
 const view=el('mode'),run=el('sprint')
 function switchView(play){
@@ -157,7 +160,18 @@ async function init(){
  mark('Welcoming '+entry(),.98)
  const arriving=await lead
  if(arriving.error)throw Error('Could not load the character. Please check your connection and try again.',{cause:arriving.error})
- game=await loadFamily(family,scene,audio,cast,arriving.value)
+ game=await loadFamily(family,scene,audio,cast,arriving.value,pose)
+ marks=studyMarkers(scene.getObjectByName('Family'))
+ actionsUI=interactive(game,pose,{release,hint,redraw(){dirty=true},visit(o,at){
+   clearTimeout(change)
+   plan.close();chooser.hide();release()
+   if(!game.active)switchView(true)
+   Object.assign(pose,at,{pitch:.015})
+   game.reset(pose);game.focusBook(o)
+   history.replaceState(null,'','#'+o.room)
+   el('veil').style.opacity='0'
+   identify();dirty=precise=true;hint()
+ }})
  const {icons,cast:friends}=family
   drawer=controls(game,{icons,enter(){
     chooser?.hide()
@@ -173,7 +187,9 @@ async function init(){
     document.body.classList.remove('quiet')
     release();hint()
   },()=>{
-    drawer.sync();dirty=true
+    drawer.sync();release();identify();dirty=precise=true
+    history.replaceState(null,'','#'+places[current][0])
+    if(!matchMedia('(prefers-reduced-motion:reduce)').matches)el('veil').animate([{opacity:.85},{opacity:0}],{duration:410,easing:'ease-out'})
     spinButton.title=game.turning?'Stop rotation (R)':'Rotate '+game.profile.name+' 360° (R)'
     spinButton.setAttribute('aria-label',spinButton.title)
   })
@@ -226,7 +242,7 @@ function settings(){
  if(drawer?.open)drawer.panel('')
  release()
  if(options.open)options.close()
- else options.showModal()
+ else{actionsUI?.renderRoom();options.showModal()}
 }
 el('settings').onclick=settings
 el('closeSettings').onclick=settings
@@ -308,6 +324,7 @@ function go(i,fade=true){
 }
 function hint(){hold=performance.now();if(!moving){el('touchHint').hidden=true;moving=true;el('hints').style.opacity='0'}}
 function look(dx,dy){
+  game?.freeCamera()
   if(game?.turning)game.turn(false)
   pose.yaw+=dx;pose.pitch=T.MathUtils.clamp(pose.pitch+dy,-1.38,1.38)
   dirty=true
@@ -318,9 +335,10 @@ function tick(t){
   try{update(t)}catch(e){showError(e)}
 }
 function update(t){
-  if(document.hidden){previous=t;requestAnimationFrame(tick);return}
+  if(document.hidden||actionsUI?.modal){previous=t;requestAnimationFrame(tick);return}
   warmLater()
   const dt=Math.min(.16,(t-previous)*.001);previous=t
+  if(animateRooms(dt))dirty=true
   const play=game.active, beforeX=pose.x,beforeZ=pose.z
   const running=keys.has('ShiftLeft')||keys.has('ShiftRight')||run.getAttribute('aria-pressed')==='true'
   if(!plan.open&&!options.open&&!pending){
@@ -328,14 +346,18 @@ function update(t){
     const pan=keys.has('ArrowLeft')-keys.has('ArrowRight'),tilt=keys.has('ArrowUp')-keys.has('ArrowDown')
     if(pan||tilt){look(pan*dt*1.7,tilt*dt*1.36);hint()}
     if(forward||right){
+      if(play&&game.life.current.rest){
+        game.life.stand()
+      }else{
       if(play)game.gestures.stop()
       const speed=dt*(play?(running?2.06:.94):(running?4.28:2.32))/Math.max(1,Math.hypot(forward,right))
       const c=Math.cos(pose.yaw),s=Math.sin(pose.yaw)
-      travel(pose,(right*c-s*forward)*speed,(-forward*c-right*s)*speed)
+      ;(play?game.life.move:travel)(pose,(right*c-s*forward)*speed,(-forward*c-right*s)*speed)
       dirty=true;hint()
+      }
     }
   }
-  if(dirty||pending||(play&&!plan.open&&!options.open)){
+  if(dirty||pending||((play||game.life.show)&&!plan.open&&!options.open)){
     let at=pose
     if(play){
       game.sizes=drawer.sizes
@@ -370,6 +392,10 @@ function update(t){
       if(pending){requestAnimationFrame(tick);return}
     }
     precise=false
+    const visible=roomsInView(camera,at)
+    game.others(dt,pose,visible)
+    marks(dt,pose,visible)
+    actionsUI.update()
     render(renderer,camera,at)
     identify()
     dirty=false
@@ -465,7 +491,7 @@ function fullscreen(){
   else document.documentElement.requestFullscreen?.().catch(()=>{})
 }
 function release(){
-  keys.clear();drag=null;joy=[0,0];el('stick').firstChild.style.transform=''
+  keys.clear();drag=null;tap=null;joy=[0,0];el('stick').firstChild.style.transform=''
 }
 tabs.forEach((b,j)=>b.onclick=()=>drawMap(j))
 el('prev').onclick=()=>go(current-1)
@@ -479,10 +505,19 @@ plan.addEventListener('click',e=>{
   if(e.target===plan&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))plan.close()
 })
 window.addEventListener('keydown',e=>{
-  if(!available||options.open||e.metaKey||e.ctrlKey||e.altKey)return
+  if(!available||options.open||actionsUI?.modal||e.metaKey||e.ctrlKey||e.altKey)return
   if(e.target?.tagName==='SELECT' && !['Escape','KeyC','KeyG','KeyR','KeyH'].includes(e.code))return
   if(!game)return
   if(!plan.open&&chooser?.key(e)){e.preventDefault();return}
+  if(!plan.open&&!drawer?.open&&['KeyE','KeyQ'].includes(e.code)){
+    e.preventDefault()
+    if(!e.repeat){
+      chooser.hide()
+      if(!game.active)switchView(true)
+      actionsUI.use(e.code==='KeyQ')
+    }
+    return
+  }
   if(e.code==='KeyU'&&!e.repeat&&!plan.open){el('sound').click();return}
   if(e.code==='KeyM'&&!e.repeat)toggleMap()
   else if(!plan.open){
@@ -514,14 +549,23 @@ canvas.addEventListener('webglcontextlost',e=>{
  e.preventDefault()
  showError(Error('The 3D view was interrupted. Close other graphics-heavy tabs, then try again.'))
 })
-canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=e}
+let tap
+canvas.onpointerdown=e=>{
+ tap=!drag&&e.button===0?e:null
+ canvas.setPointerCapture(e.pointerId);drag=e
+}
+canvas.onpointerup=e=>{
+ if(tap?.pointerId===e.pointerId&&e.timeStamp-tap.timeStamp<560)actionsUI?.tap(e,camera)
+ tap=null
+}
 canvas.onpointermove=e=>{
   if(drag?.pointerId!==e.pointerId)return
+  if(tap&&Math.hypot(e.clientX-tap.clientX,e.clientY-tap.clientY)>6)tap=null
   const k=e.pointerType==='touch'?.005:.00325
   look((drag.clientX-e.clientX)*k,(drag.clientY-e.clientY)*k)
   drag=e;hint()
 }
-canvas.onlostpointercapture=()=>drag=null
+canvas.onlostpointercapture=()=>{tap=null;drag=null}
 const stick=el('stick')
 stick.onpointerdown=e=>{stick.setPointerCapture(e.pointerId);steer(e)}
 function steer(e){

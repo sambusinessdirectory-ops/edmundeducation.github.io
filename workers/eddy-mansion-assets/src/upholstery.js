@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {seat} from './model.js'
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js'
 import {here,local,emit,box,ball,line,cyl,solid} from './model.js'
 import {walnut,wood,dark,leather,gold,bronze,turned,bead,flower,both,tau,sin,cos,shape,surface,strand} from './fittings.js'
@@ -23,6 +24,7 @@ function welt(w,d,y,z,r,trim){
 export function chair(x,z,yaw,k=leather,club=false){
  const w=club?.927:.624,d=club?.826:.599,h=club?1.213:1.167
  here(x,0,z,yaw,()=>{
+   seat(club?'armchair':'chair',0,.544,club?.104:.06)
    solid(0,0,w,d)
    for(let a of both)for(let b of both){
      const xx=a*(w*.5-.063),zz=b*(d*.5-.06)
