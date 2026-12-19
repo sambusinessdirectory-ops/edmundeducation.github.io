@@ -1,5 +1,5 @@
 import { createReadingHighlightToolbar, createReadingHorseBadge, readReadingRichText, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-2';
-import { appendReadingGroupIntro, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261205-feedback-header3';
+import { appendReadingGroupIntro, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261219-review1';
 
 const CONFIG = window.EDMUND_SUPABASE || {};
 const SESSION_KEY = 'edmund-reading-submission-admin-v1';
