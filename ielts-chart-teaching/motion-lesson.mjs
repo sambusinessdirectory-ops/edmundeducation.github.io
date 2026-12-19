@@ -1,6 +1,6 @@
 import * as pilot from './motion-story.mjs?v=3';
 import {analysis as pilotAnalysis} from './pie-five-text.mjs?v=2';
-import {compose} from './motion-art.mjs?v=5';
+import {compose} from './motion-art.mjs?v=6';
 
 const icons={
  left:'M14 5l-7 7 7 7',right:'M10 5l7 7-7 7',close:'M6 6l12 12M6 18L18 6',
@@ -133,7 +133,7 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   const translationLength=Array.from(stage.querySelectorAll('.ml-zh')).reduce((n,node)=>n+node.textContent.length,0);
   hold=Math.max(4000,scene.note.length*135+translationLength*130+stage.innerText.split(/\s+/).length*310);
   if(!reduce.matches){
-   const hint=$('.ml-note').animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],
+   const hint=$('.ml-note').animate([{opacity:0},{opacity:1}],
      {duration:480,delay:Math.max(0,timeline.duration-450),fill:'both'});
    hint.pause();hint.currentTime=0;
    const base=timeline;
