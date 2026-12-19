@@ -43,7 +43,7 @@ export function layout(scene,strict=false){
     mesh.userData.base=nv
     for(const [first,count] of mesh.userData.rects){
       for(let i=first;i<first+count;i+=4){
-        const t=a.style.getX(i)
+        const t=a.style.array[4*i+3]
         if(t===8||t===9||t===13)continue
         const v=new T.Vector3().fromBufferAttribute(a.position,i)
         const dist=j=>v.distanceTo(new T.Vector3().fromBufferAttribute(a.position,j))

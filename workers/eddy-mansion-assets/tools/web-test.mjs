@@ -3,12 +3,15 @@ import {startBrowser} from './browser.mjs'
 import {writeFileSync} from 'node:fs'
 import {webkit,firefox} from 'playwright'
 const url=process.env.URL||'http://127.0.0.1:8394/eddys-mansion/'
-const phone=process.env.PHONE==='1',engine=process.env.ENGINE||'chromium'
-const prefix=process.env.TAG||engine+(phone?'-phone':'')
+const tablet=process.env.TABLET==='1',phone=process.env.PHONE==='1',touch=phone||tablet
+const engine=process.env.ENGINE||'chromium'
+const prefix=process.env.TAG||engine+(tablet?'-tablet':phone?'-phone':'')
 const browser=await (engine==='chromium'?startBrowser():engine==='webkit'?webkit.launch({executablePath:process.env.WEBKIT_PATH}):firefox.launch())
 const errors=[],times=[]
 try{
- const page=await browser.newPage({viewport:phone?{width:390,height:844}:{width:1312,height:808},deviceScaleFactor:phone?3:1,hasTouch:phone,isMobile:phone&&engine!=='firefox'})
+ const viewport=tablet?{width:1133,height:744}:phone?{width:390,height:844}:{width:1312,height:808}
+ const page=await browser.newPage({viewport,deviceScaleFactor:tablet?2:phone?3:1,hasTouch:touch,isMobile:touch&&engine!=='firefox'})
+ if(tablet)await page.addInitScript(()=>localStorage.setItem('eddy-render-mode','full'))
  page.on('pageerror',e=>{errors.push(e.message);console.log(e.message.slice(0,180))})
  page.on('console',e=>{if(e.type()==='error'||/WebGL/.test(e.text()))console.log(e.type(),e.text().slice(0,140))})
  page.on('requestfailed',r=>console.log('failed',r.url().slice(0,85),r.failure()))
@@ -30,7 +33,23 @@ try{
  }
  await load(false)
  await shot('arrival')
- if(phone){
+ if(tablet){
+   const check=async(w,h)=>{
+     await page.waitForFunction(([w,h])=>{
+       const c=document.getElementById('world')
+       return c.dataset.quality==='full'&&c.width===2*w&&c.height===2*h
+     },[w,h])
+   }
+   for(const [width,height] of [[1133,744],[744,1133],[1024,768],[1133,744]]){
+     await page.setViewportSize({width,height})
+     await check(width,height)
+     await page.keyboard.down('ArrowLeft')
+     await page.waitForTimeout(230)
+     await page.keyboard.up('ArrowLeft')
+     await check(width,height)
+   }
+ }
+ if(touch){
   const s=await page.locator('#stick').boundingBox()
   assert.ok(s)
   if(engine==='chromium'){
@@ -44,7 +63,7 @@ try{
  }
  await page.locator('#settings').click()
  await shot('options')
- for(const m of ['light','full','balanced']){
+ for(const m of (tablet?['light','balanced','full']:['light','full','balanced'])){
   await page.locator('[data-mode='+m+']').click()
   assert.equal(await page.locator('canvas').getAttribute('data-quality'),m)
  }

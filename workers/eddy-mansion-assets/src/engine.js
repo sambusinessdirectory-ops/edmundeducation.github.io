@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js'
 import {areaAt,H,travel} from './plan.js'
 
 const {clamp,damp,lerp}=T.MathUtils
@@ -7,7 +8,21 @@ const angleCost=theta=>.48*theta+.39*Math.max(0,theta-.62)
 // The tour's portalling changes mesh draw groups, so keep an independent, read-only
 // triangle index for camera stops and step heights. House batches are in world space.
 export function geometryProbe(scene){
-  const cells=[],size=384
+  const cells=[],size=3*64
+  // Group nearby triangle runs, leaving the actual render and collision
+  // indices untouched. A short camera ray can skip whole wings at once.
+  function branch(boxes){
+    if(boxes.length===1)return boxes[0]
+    const box=new T.Box3()
+    for(const item of boxes)box.union(item.box)
+    if(boxes.length<=8)return {box,children:boxes}
+    const span=box.getSize(new Vec())
+    const axis=span.x>span.z?(span.x>span.y?'x':'y'):(span.z>span.y?'z':'y')
+    const center=o=>o.box.min[axis]+o.box.max[axis]
+    boxes.sort((a,b)=>center(a)-center(b))
+    const mid=boxes.length>>1
+    return {box,children:[branch(boxes.slice(0,mid)),branch(boxes.slice(mid))]}
+  }
   const a=new Vec(),b=new Vec(),c=new Vec(),point=new Vec(),ray=new T.Ray()
   for(const m of scene.children){
     const g=m.geometry
@@ -20,17 +35,19 @@ export function geometryProbe(scene){
       boxes.push({box,start:i,end})
     }
     g.computeBoundingBox()
-    cells.push({boxes,vertices,ids,bounds:g.boundingBox})
+    if(boxes.length)cells.push({root:branch(boxes),vertices,ids})
   }
-  const target=new Vec(),region=new T.Box3()
+  const target=new Vec(),region=new T.Box3(),stack=[]
   return (from,dir,len)=>{
     ray.set(from,dir)
     target.copy(from).addScaledVector(dir,len)
     region.makeEmpty().expandByPoint(from).expandByPoint(target)
-    for(const {boxes,vertices,ids,bounds} of cells){
-      if(!bounds.intersectsBox(region))continue
-      for(const {box,start,end} of boxes){
+    for(const {root,vertices,ids} of cells){
+      stack.push(root)
+      while(stack.length){
+        const {box,children,start,end}=stack.pop()
         if(!region.intersectsBox(box)||!ray.intersectsBox(box))continue
+        if(children){stack.push(...children);continue}
         for(let i=start;i<end;i+=3){
           a.fromArray(vertices,3*ids[i]); b.fromArray(vertices,3*ids[i+1]);c.fromArray(vertices,3*ids[i+2])
           if(ray.intersectTriangle(a,b,c,false,point)){
@@ -67,6 +84,45 @@ import {glassManager} from './drinks.js'
 import {distance} from './paths.js'
 import lod from './residents.json'
 
+// Many individual pieces of hair and tack use one skin, material and
+// transform. Join compatible siblings before their first draw. Keep every
+// vertex, joint, texture and garment morph. Leave animated nodes, faces,
+// effects and the independently loaded wardrobe alone.
+function batchRig(model){
+  if(model.batched)return
+  model.batched=true
+  const animated=new Set(),groups=new Map()
+  for(const act of Object.values(model.actions))
+    for(const t of act.getClip().tracks)animated.add(t.name.split('.')[0])
+  model.body.children[0].traverseVisible(o=>{
+    if(!o.isSkinnedMesh||o.children.length||animated.has(o.name)||o.name.startsWith('Effect_'))return
+    const {material:m,geometry:g}=o
+    if(!g.index||g.groups.length||Array.isArray(m)||m.transparent||/smile|eyes|lid|brows|face/i.test(m.name))return
+    // Only wardrobe channels that are driven in unison may be joined.
+    if(Object.keys(o.morphTargetDictionary||{}).some(k=>k!=='Tucked'&&!/Under.?.?brim/i.test(k)))return
+    o.updateMatrix()
+    const key=JSON.stringify([o.parent.id,m.id,o.skeleton.uuid,o.bindMatrix.elements,o.matrix.elements,
+      o.morphTargetDictionary,o.morphTargetInfluences,g.morphTargetsRelative,Object.keys(g.morphAttributes),
+      Object.entries(g.attributes).map(([k,a])=>[k,a.itemSize,a.array.constructor.name,a.normalized])])
+    if(!groups.has(key))groups.set(key,[])
+    groups.get(key).push(o)
+  })
+  for(const nodes of groups.values()){
+    if(nodes.length<2)continue
+    const combined=mergeGeometries(nodes.map(o=>o.geometry))
+    if(!combined)continue
+    // GLTF stores deltas. Preserve this flag explicitly after concatenation
+    // or the hat morph will replace the entire mane with its offsets.
+    combined.morphTargetsRelative=nodes[0].geometry.morphTargetsRelative
+    // The wardrobe may retain a reference for a synchronized morph. Do
+    // not leave the unmerged vertex arrays attached to those references.
+    for(const o of nodes){
+      o.geometry=combined
+      if(o!==nodes[0])o.removeFromParent()
+    }
+  }
+}
+
 export async function loadFamily(pack,scene,audio,cast,initial,pose){
   const family=new T.Group()
   family.name='Family';scene.add(family)
@@ -84,6 +140,7 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
   for(const r of life.everyone){
     const holder=new T.Group()
     holder.name=r.name+' resident'
+    holder.userData.resident=true
     holder.visible=false
     family.add(holder)
     const pool=shadow(holder,1.85,1.30,.38)
@@ -103,6 +160,7 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
     }
     r.model=m
     if(m){
+      batchRig(m)
       fitExpression(m.body)
       r.holder.add(m.body)
       for(const st of m.stances)st.share=st.id===m.clothing.idlePose?1:0
@@ -224,6 +282,10 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
       at.y=r.step
     }
     holder.position.set(at.x,at.y+.002,at.z)
+    // Include hats, tails, jumps and both ends of a reclining pose. A returning
+    // drink can travel outside this envelope, so let it complete unculled.
+    holder.userData.radius=r.drink&&r.drink.t<.8?0:r.rest?1.95:1.33
+    holder.userData.room=zoneId(roomId(r.p))
     holder.updateMatrixWorld(true)
     glasses.fit(r)
     const f=hooves.map(o=>holder.worldToLocal(o.getWorldPosition(new Vec())))

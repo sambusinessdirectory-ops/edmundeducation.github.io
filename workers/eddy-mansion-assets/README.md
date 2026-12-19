@@ -28,6 +28,7 @@ The public route is [Eddy's Mansion](https://edmundeducation.com/eddys-mansion/)
 - Cloudflare serves the versioned code, credits, posters, detail images and the fifteen binary packs. R2 holds identical copies under `edmund-assets/eddy-mansion/{web,v1}/`. An exact allowlist limits fallback reads. No object listing, write handler, public bucket or account secret is needed in the browser.
 - Three shared packs and the arrival room, its neighbours and visible reflections are prioritised. Farther lighting can finish after entry. Requests have stall timeouts and retry on the R2 route. A file is checked for size and SHA-256 before use, including Cache Storage hits. The browser may evict cached resources.
 - The render target changes on display choice or viewport change. Walking and standing use the same pixel budget. Original uses Phase III's DPR and pixel limits. Touch or constrained devices start at Balanced and can choose Original. Those devices release static shading arrays after GPU upload and retain the triangle data used by camera and foot placement. A lost WebGL context offers reload.
+- The renderer shares doorway visibility between streaming and drawing. The mirror sees only the projected marble area, with a border for filtering. Each camera tests whole figures separately. Curtain bounds include the complete motion. Skinned parts sharing their material, parent, transform and wardrobe morphs can render together. The player retains the original mesh detail at every quality level.
 - A direct URL fragment selects a destination, for example `#library`, `#master` or `#garden`. M opens the floor plan, H toggles controls and F toggles full screen where supported.
 
 ## Rebuild and test
@@ -53,6 +54,7 @@ In another shell in this folder, use an installed Playwright Chromium. For other
 export URL=http://127.0.0.1:8394/eddys-mansion/
 npm test
 PHONE=1 npm test
+TABLET=1 ENGINE=webkit QUICK=1 npm test
 ENGINE=webkit QUICK=1 npm test
 node tools/closeups-test.mjs
 W=1512 H=900 DPR=2 TOUR=1 npm run motion
