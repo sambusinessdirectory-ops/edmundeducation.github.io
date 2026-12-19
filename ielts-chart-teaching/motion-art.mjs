@@ -1,3 +1,4 @@
+import {guideArt} from './pie-guide.mjs?v=1';
 import {essay} from './pie-five-text.mjs?v=2';
 // Writing Practice, essay-memory-lessons/model-essay-5-ielts-task1-pie-charts.js
 // Same sentence order as the original essay. Only punctuation spacing is normalised.
@@ -38,7 +39,8 @@ export function ring(panel,id,age,slot,options={}){
  const [country,year]=panel.title.split(' · ');
  const label=panel.values.map((v,i)=>keys[i]+(caption?' ':' 歲 ')+percent(v)).join('，');
  const key='ml-'+slot+'-';
- return `<figure class="ml-disc" data-panel="${id}" data-country="${caption||country}" data-focus="${focus.join(',')}" data-from="${previous??''}">
+ const group=options.leader===undefined?'':active(options.leader)?' ml-leader age'+options.leader:' ml-muted';
+ return `<figure class="ml-disc${group}" data-panel="${id}" data-country="${caption||country}" data-focus="${focus.join(',')}" data-from="${previous??''}">
  <figcaption>${caption||`${country} <b>${year}</b>${year==='2050'?'<small>預測</small>':''}`}</figcaption>
  <svg viewBox="-122 -122 244 250" role="img" aria-label="${panel.title}，${label}">
  <defs>${colors.map(([hi,mid],i)=>`<linearGradient id="${key+i}" x2=".55" y2="1"><stop stop-color="${hi}"/><stop offset="1" stop-color="${mid}"/></linearGradient>`).join('')}</defs>
@@ -67,12 +69,12 @@ export function kinetic(words,accent,gloss=meanings[words]){
 }
 const evidence=[
  [['',2,1]],
- [['and this',3,3],['',5,1]],
- [['while older',6,3],['especially',7,0],['',7,2]],
- [['slightly exceeding',10,2],['',10,3]],
- [['',11,0]],[['',11,2]],[['',12,0]],
- [['while those',12,2],['',12,3]],
- [['close to',13,1],['whereas',13,3],['',14,0]]
+ [['and this',3,5],['',5,2]],
+ [['while older',6,5],['especially',7,1],['',7,4]],
+ [['slightly exceeding',10,2],['',10,4]],
+ [['',11,1]],[['',11,3]],[['',12,1]],
+ [['while those',12,4],['',12,5]],
+ [['close to',13,2],['whereas',13,4],['',14,0]]
 ];
 function linked(i){
  let rest=essay[i];
@@ -96,6 +98,7 @@ function assemble(id,accent){
 function artwork(g,panels){
  const wheel=(id,i=0)=>ring(panels[id],id,g.age,i);
  switch(g.type){
+ case 'brief':case 'scan':return guideArt(g,panels,ages.map(a=>a+' 歲'),n=>n.toFixed(1));
  case 'pies':{
   const delta=g.change&&g.ids[1]%2===1&&g.ids[0]+1===g.ids[1]?
    panels[g.ids[1]].values[g.age]-panels[g.ids[0]].values[g.age]:null;
@@ -250,6 +253,12 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
  each('.ml-stem',node=>animate(node,[{transform:'scaleY(0)'},{transform:'scaleY(1)'}],300,490));
  each('.ml-series path',(node,i)=>animate(node,[{strokeDashoffset:'1'},{strokeDashoffset:'0'}],180+i*190,1230,'ease-in-out'));
  each('.ml-series .ml-point',node=>rise(node,200+Number(node.dataset.stop)*515,410));
+ each('.ml-scan tbody tr',(row,i)=>{
+  const start=100+i*140;
+  animate(row,[{opacity:0},{opacity:1}],start,380);
+  for(const bar of row.querySelectorAll('td i'))animate(bar,[{transform:'scaleX(0)'},{transform:'none'}],start,590);
+  animate(row.querySelector('.ml-result'),[{opacity:0},{opacity:1}],start+450,340);
+ });
  each('.ml-term', (node,i)=>rise(node,160+i*250,490));
  each('.ml-proof',node=>rise(node,Math.max(1020,duration-70)));
  each('.ml-word',(node,i)=>{

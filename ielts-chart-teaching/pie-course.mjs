@@ -1,6 +1,7 @@
 // Authoring primitives. A cell is [panel, category] in the chart catalogue.
 // Wording and page numbers are local to each booklet. All geometry comes from the chart.
-import {ring,kinetic} from './motion-art.mjs?v=5';
+import {ring,kinetic} from './motion-art.mjs?v=7';
+import {guideArt} from './pie-guide.mjs?v=1';
 
 export const scene=(title,graphic,note,evidence)=>({title,graphic,note,evidence});
 export const look=(title,...rest)=>scene(title+'（靜態分析）',...rest);
@@ -98,9 +99,10 @@ function artwork(g,ctx){
   // A tie has one value per highlighted slice. Keep those values separate.
   const tied=focus.length>1&&(selection==='min'||selection==='max');
   const unit=tied?(selection==='min'?'並列最低':'並列最高'):add?(g.type==='complement'?'至少一種':'合計'):focus.length===1?keys[focus[0]]:'合計';
-  return ring(panels[id],id,null,slot,{keys,caption:titles[id],unit,focus,sum:add,previous,tied});
+  return ring(panels[id],id,null,slot,{keys,caption:titles[id],unit,focus,sum:add,previous,tied,leader:g.leader});
  };
  switch(g.type){
+ case 'brief':case 'scan':return guideArt(g,panels,keys);
  case 'scope':return `<div class="ml-scope">
   ${[['營養素',titles],['餐次',ctx.categories],['地點',[g.place]]].map(([label,items])=>
     `<div class="ml-term"><div class="ml-caption">${label}</div><div lang="en">${items.map(x=>`<span>${x}</span>`).join(' ')}</div></div>`).join('')}</div>`;
