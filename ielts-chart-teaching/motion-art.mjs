@@ -13,7 +13,8 @@ export const chinese=[
   "到 2050 年，60 歲以上人口預計會大幅上升至 42.3%，接近工作年齡人口的 46.2%；相反，最年輕組別將小幅下降至 11.5%。"
 ];
 const translation=(start,end=start+1)=>`<div class="ml-zh" lang="zh-Hant">${chinese.slice(start,end).join('')}</div>`;
-const palette=[['#35d59b','#008765','#005946'],['#8ab6ff','#406be1','#254694'],['#ffda70','#ed9427','#b96915']];
+const palette=[['#35d59b','#008765','#005946'],['#8ab6ff','#406be1','#254694'],['#ffda70','#ed9427','#b96915'],
+ ['#ccafff','#8455c3','#513681'],['#ffab99','#d85858','#923539'],['#81d9e2','#16899d','#0f5665']];
 const ages=['0–14','15–59','60+'];
 const pct=n=>n.toFixed(1)+'%';
 const clamp=t=>Math.max(0,Math.min(1,t));
@@ -28,21 +29,26 @@ function sector(start,end,r){
  const large=end-start>50?1:0;
  return `M${point(r,start)}A${r} ${r} 0 ${large} 1 ${point(r,end)}L${point(64,end)}A64 64 0 ${large} 0 ${point(64,start)}Z`;
 }
-function ring(panel,id,age,slot){
+export function ring(panel,id,age,slot,options={}){
+ const {keys=ages,caption,unit,focus=age===null?[]:[age],sum=false,previous}=options;
+ const colors=palette.slice(0,panel.values.length);
+ const percent=caption?n=>n+'%':pct;
+ const active=i=>focus.includes(i);
+ const total=focus.length===1||sum?focus.reduce((n,i)=>n+panel.values[i],0):100;
  const [country,year]=panel.title.split(' · ');
- const label=panel.values.map((v,i)=>ages[i]+' 歲 '+pct(v)).join('，');
+ const label=panel.values.map((v,i)=>keys[i]+(caption?' ':' 歲 ')+percent(v)).join('，');
  const key='ml-'+slot+'-';
- return `<figure class="ml-disc" data-panel="${id}" data-country="${country}">
- <figcaption>${country} <b>${year}</b>${year==='2050'?'<small>預測</small>':''}</figcaption>
+ return `<figure class="ml-disc" data-panel="${id}" data-country="${caption||country}" data-focus="${focus.join(',')}" data-from="${previous??''}">
+ <figcaption>${caption||`${country} <b>${year}</b>${year==='2050'?'<small>預測</small>':''}`}</figcaption>
  <svg viewBox="-122 -122 244 250" role="img" aria-label="${panel.title}，${label}">
- <defs>${palette.map(([hi,mid],i)=>`<linearGradient id="${key+i}" x2=".55" y2="1"><stop stop-color="${hi}"/><stop offset="1" stop-color="${mid}"/></linearGradient>`).join('')}</defs>
+ <defs>${colors.map(([hi,mid],i)=>`<linearGradient id="${key+i}" x2=".55" y2="1"><stop stop-color="${hi}"/><stop offset="1" stop-color="${mid}"/></linearGradient>`).join('')}</defs>
  <circle r="112" fill="#fff" opacity=".88"/>
  <circle r="116" fill="none" stroke="#305b4936" stroke-width=".9" stroke-dasharray="1 5.074"/>
- <g class="ml-parts">${[true,false].map(base=>palette.map((colors,i)=>`<path transform="translate(0 ${base?3:0})" fill="${base?colors[2]:'url(#'+key+i+')'}" stroke="${base?'none':'#ffffff'}" stroke-width="1.6" stroke-linejoin="round"/>`).join('')).join('')}</g>
- <text text-anchor="middle" y="7" class="ml-digit">${age===null?'100%':pct(panel.values[age])}</text>
- <text text-anchor="middle" y="31" class="ml-unit">${age===null?'總人口':ages[age]+' 歲'}</text>
+ <g class="ml-parts">${[true,false].map(base=>colors.map((colors,i)=>`<path transform="translate(0 ${base?3:0})" fill="${base?colors[2]:'url(#'+key+i+')'}" stroke="${base?'none':'#ffffff'}" stroke-width="1.6" stroke-linejoin="round"/>`).join('')).join('')}</g>
+ <text text-anchor="middle" y="7" class="ml-digit">${percent(total)}</text>
+ <text text-anchor="middle" y="31" class="ml-unit">${unit??(age===null?'總人口':ages[age]+' 歲')}</text>
  </svg>
- <div class="ml-labels">${panel.values.map((n,i)=>`<span class="age${i} ${age===i?'emph':''}"><b>${ages[i]}</b><i>${pct(n)}</i></span>`).join('')}</div>
+ <div class="ml-labels">${panel.values.map((n,i)=>`<span class="age${i} ${active(i)?'emph':''}"><b>${keys[i]}</b><i data-key="${id}-${i}">${percent(n)}</i></span>`).join('')}</div>
  </figure>`;
 }
 
@@ -53,11 +59,11 @@ const meanings={
  especially:'尤其是','just over half':'略多於一半','slightly exceeding':'稍高於',reverse:'逆轉',
  'surge to 42.3%':'大幅上升至 42.3%','close to':'接近','shrink slightly':'小幅下降',whereas:'相反'
 };
-function kinetic(words,accent){
+export function kinetic(words,accent,gloss=meanings[words]){
  const pos=words.indexOf(accent);
  const bits=[words.slice(0,pos),accent,words.slice(pos+accent.length)];
  const english=bits.map((bit,i)=>bit?`<span class="ml-mask"><span class="ml-word ${i===1?'ml-ink':''}">${bit.trim()}</span></span>`:'').join(' ');
- return english+`<span class="ml-zh" lang="zh-Hant">${meanings[words]}</span>`;
+ return english+`<span class="ml-zh" lang="zh-Hant">${gloss}</span>`;
 }
 const evidence=[
  [['',2,1]],
@@ -131,14 +137,16 @@ function artwork(g,panels){
 
 // One clock drives the vector geometry, Web Animations and reading holds.
 // A paused animation owns no timers and can be discarded on any navigation.
-export function compose(stage,scene,panels,reduced,replay,backwards){
+export function compose(stage,scene,panels,reduced,replay,backwards,render=artwork){
  const g=scene.graphic;
  // Hand the same number or phrase to its next position across a cut.
  const anchors=new Map();
+ const identity=el=>render===artwork?el.textContent:el.dataset.key||el.textContent;
  if(!replay&&!reduced){
-  for(const el of stage.querySelectorAll('.ml-digit,.ml-labels i,.ml-ink,mark')){
+  for(const el of stage.querySelectorAll('.ml-digit,.ml-labels i,.ml-bar b,.ml-ink,mark')){
    const rect=el.getBoundingClientRect();
-   if(rect.width&&!anchors.has(el.textContent))anchors.set(el.textContent,rect);
+   const key=identity(el);
+   if(rect.width&&!anchors.has(key))anchors.set(key,rect);
   }
  }
  const last=[...stage.querySelectorAll('.ml-disc')].map(el=>({
@@ -156,7 +164,7 @@ export function compose(stage,scene,panels,reduced,replay,backwards){
  const each=(selector,fn)=>stage.querySelectorAll(selector).forEach(fn);
  const rise=(node,delay,ms=550)=>animate(node,[{transform:'translateY(17px)',opacity:0},{transform:'translateY(0)',opacity:1}],delay,ms);
  function transfer(node,delay){
-  const old=anchors.get(node.textContent);
+  const old=anchors.get(identity(node));
   if(!old)return false;
   const box=node.getBoundingClientRect();
   const dx=old.x-box.x+(old.width-box.width)/2;
@@ -170,7 +178,7 @@ export function compose(stage,scene,panels,reduced,replay,backwards){
  }
  const from=backwards?-1:1;
  stage.dataset.scene=g.type;
- stage.innerHTML=artwork(g,panels);
+ stage.innerHTML=render(g,panels);
  stage.scrollTop=0;
  each('.ml-disc',(el,i)=>{
   const id=Number(el.dataset.panel),target=panels[id].values;
@@ -185,29 +193,30 @@ export function compose(stage,scene,panels,reduced,replay,backwards){
    {transform:'translate(0,-3px) scale(1.018)',opacity:1,offset:.78},{transform:'none',opacity:1}],i*65,810,glide);
   const paths=el.querySelectorAll('path'),digit=el.querySelector('.ml-digit');
   const labels=el.querySelectorAll('.ml-labels i');
-  const age=g.type==='half'?0:g.age;
-  const morph=g.change&&id%2===1;
-  const origin=morph?panels[id-1].values:target;
+  const focus=el.dataset.focus?el.dataset.focus.split(',').map(Number):[];
+  const morph=el.dataset.from!==''||(g.change&&id%2===1);
+  const origin=morph?panels[el.dataset.from!==''?Number(el.dataset.from):id-1].values:target;
+  const percent=render===artwork?pct:n=>Math.round(n)+'%';
   const start=180+i*85;
   duration=Math.max(duration,start+1250);
   const draw=t=>{
    const u=ease(clamp((t-start)/1200)),emphasis=ease(clamp((t-start-130)/640));
    let angle=0;
-   for(let j=0;j<3;j++){
+   for(let j=0;j<target.length;j++){
     const value=origin[j]+(target[j]-origin[j])*u;
-    const d=sector(angle,angle+value,104+(age===j?6*emphasis:0));
-    for(let k=j;k<6;k+=3){
+    const d=sector(angle,angle+value,104+(focus.includes(j)?6*emphasis:0));
+    for(let k=j;k<paths.length;k+=target.length){
      paths[k].setAttribute('d',d);
-     paths[k].style.opacity=age===null||age===j?1:1-.76*emphasis;
+     paths[k].style.opacity=!focus.length||focus.includes(j)?1:1-.76*emphasis;
     }
-    if(morph)labels[j].textContent=pct(value);
-    if(j===age)digit.textContent=pct(value);
+    if(morph)labels[j].textContent=percent(value);
+    if(focus.length===1&&focus[0]===j)digit.textContent=percent(value);
     angle+=value;
    }
   };
   draw(reduced?Infinity:0);
-  if(!reduced&&(morph||age!==null))updates.push(draw);
-  if(age!==null)animate(digit,[{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],start,430);
+  if(!reduced&&(morph||focus.length))updates.push(draw);
+  if(focus.length)animate(digit,[{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],start,430);
   if(!shift)animate(el.querySelector('.ml-parts'),[{transform:'rotate(-28deg) scale(.77)'},{transform:'none'}],i*65,850,pop);
  });
  each('.ml-between path,.ml-ranking path',(node,i)=>animate(node,[{strokeDasharray:'1',strokeDashoffset:'1'},{strokeDasharray:'1',strokeDashoffset:'0'}],360+120*i,800));
@@ -215,6 +224,10 @@ export function compose(stage,scene,panels,reduced,replay,backwards){
  each('.ml-between b,.ml-between small',node=>rise(node,1020));
  each('.ml-source,.ml-years,.ml-caption',node=>rise(node,0));
  each('.ml-stem',node=>animate(node,[{transform:'scaleY(0)'},{transform:'scaleY(1)'}],300,490));
+ each('.ml-series path',(node,i)=>animate(node,[{strokeDashoffset:'1'},{strokeDashoffset:'0'}],180+i*190,1230,'ease-in-out'));
+ each('.ml-series .ml-point',node=>rise(node,200+Number(node.dataset.stop)*515,410));
+ each('.ml-term', (node,i)=>rise(node,160+i*250,490));
+ each('.ml-proof',node=>rise(node,Math.max(1020,duration-70)));
  each('.ml-word',(node,i)=>{
   if(transfer(node,0)){
    node.parentElement.style.overflow='visible';
@@ -222,7 +235,7 @@ export function compose(stage,scene,panels,reduced,replay,backwards){
   }
   const second=g.type==='half'||g.type==='compare'||g.type==='rank'||g.type==='contrast';
   const addQualifier=['slightly','markedly','just over'].includes(g.accent);
-  const delay=(second?1400:570)+(addQualifier&&node.classList.contains('ml-ink')?420:i*120);
+  const delay=g.cue?(g.cue+i*120):(second?1400:570)+(addQualifier&&node.classList.contains('ml-ink')?420:i*120);
   animate(node,[{transform:'translateY(108%) scale(.92)',opacity:0},{transform:'translateY(-3%) scale(1.015)',opacity:1,offset:.8},{transform:'none',opacity:1}],delay,720);
  });
  each('.ml-chunk',(node,i)=>animate(node,[{clipPath:'inset(0 100% 0 0)',opacity:0},{clipPath:'inset(0 0 0 0)',opacity:1}],180+i*270,690));
@@ -230,12 +243,14 @@ export function compose(stage,scene,panels,reduced,replay,backwards){
   const mark=chunk.querySelector('mark');
   if(mark)animate(mark,[{backgroundSize:'0% 100%'},{backgroundSize:'100% 100%'}],640+i*270,630);
  });
- each('.ml-line .ml-zh,.ml-keyword .ml-zh',node=>rise(node,Math.max(0,duration-170),400));
+ const glossTime=Math.max(0,duration-170);
+ each('.ml-line .ml-zh,.ml-keyword .ml-zh',node=>rise(node,glossTime,400));
  each('.ml-reading section',(node,i)=>rise(node,i*115));
  each('.ml-track i',(node,i)=>animate(node,[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],i*155,850));
  each('.ml-bar b',(node,i)=>{
   if(!transfer(node,i*90))rise(node,i*155+300);
  });
+ each('.ml-multiple',node=>animate(node,[{transform:'scaleX(0)',opacity:0},{transform:'none',opacity:1}],900,540));
  each('.ml-bracket',node=>animate(node,[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],900,450));
  each('.ml-difference',node=>rise(node,1090));
  each('.ml-lens',node=>animate(node,[{opacity:0,transform:'scaleX(.08)'},{opacity:1,transform:'scaleX(1)'}],340,700,pop));

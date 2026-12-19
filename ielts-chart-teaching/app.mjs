@@ -191,13 +191,22 @@ const motion=document.createElement('button');
 motion.type='button';
 motion.id='motion-launch';
 motion.hidden=true;
-motion.textContent='▶  02　動態導學 · Motion Lesson';
+const pieLessons={
+ 'T1-018':()=>import('./pie-1.mjs?v=1'),
+ 'T1-019':()=>import('./pie-2.mjs?v=1'),
+ 'T1-020':()=>import('./pie-3.mjs?v=1'),
+ 'T1-021':()=>import('./pie-4.mjs?v=1'),
+ 'T1-023':()=>import('./pie-6.mjs?v=1')
+};
 $('.chart-toolbar').before(pilot,motion);
 motion.onclick=async()=>{
  motion.disabled=true;
  try{
-  const {openMotion}=await import('./motion-lesson.mjs?v=3');
-  if(!motion.hidden && !document.querySelector('#pie-five'))openMotion(reconstructions['T1-022'].panels,()=>pilot.click());
+  const question=currentQuestion;
+  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=4'),pieLessons[question.id]?.()]);
+  if(currentQuestion!==question||motion.hidden||document.querySelector('#pie-five,#motion-five'))return;
+  const data=reconstructions[question.id];
+  openMotion(data.panels,module?null:()=>pilot.click(),module?.lesson(data));
  }catch(error){console.error(error);notice('動態導學暫時未能載入，請再試。');}
  finally{motion.disabled=false;}
 };
@@ -211,8 +220,10 @@ pilot.onclick=async()=>{
 };
 function selectQuestion(id,updateHash=false){
  const question=catalog.find(item=>item.id===id)||catalog.find(item=>item.id==='T1-005');if(!question)return;
- motion.hidden=pilot.hidden=question.id!=='T1-022';
- if(pilot.hidden){
+ pilot.hidden=question.id!=='T1-022';
+ motion.hidden=pilot.hidden&&!pieLessons[question.id];
+ motion.textContent=pilot.hidden?'▶  動態導學 · Motion Lesson':'▶  02　動態導學 · Motion Lesson';
+ if(question.id!==currentQuestion.id){
   $('#pie-five')?.close();
   $('#motion-five .ml-notes')?.close();
   $('#motion-five')?.close();
