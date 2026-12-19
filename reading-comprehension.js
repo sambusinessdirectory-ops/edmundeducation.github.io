@@ -1,6 +1,7 @@
 import {createReadingQuestionRenderer} from './reading-question-controls.mjs?v=20261024-curation1';
 import { calculateAnswerProgress, scanningSections, BOOKMARK_LABELS, bookmarkTarget, readingBookmarkLink, validateReadingAudioTimings } from './reading-comprehension-features.mjs?v=20261018-dse-word-bookmarks1';
-import { buildReadingSubmissionQuestions, createReadingSubmissionsController } from './reading-student-submissions.mjs?v=20261218-jump2';
+import { buildReadingSubmissionQuestions, createReadingSubmissionsController } from './reading-student-submissions.mjs?v=20261219-review1';
+import { usefulReadingInstruction } from './reading-submission-source.mjs?v=20261219-review1';
 
 import { DEEP_ANALYSIS_ARTICLES, createDeepAnalysisReader } from './dse-deep-analysis.mjs?v=20261018-analysis-batch1';
 const questionRenderer = createReadingQuestionRenderer({escapeHtml,dseTranslationCopy,isDse:()=>state.system==='dse',getChinese:(...args)=>window.DseReadingTranslations?.get(...args),interactiveWords});
@@ -1038,7 +1039,11 @@ function renderQuestions() {
   const groupLabels = state.data.instructions || {}; let group = "";
   el.questions.innerHTML = state.data.questions.map((question) => {
     const sourceGroup = state.data.questionGroups?.find((item) => item.id === question.group);
-    const heading = group !== question.group ? `<p class="question-group-heading">${escapeHtml(groupLabels[question.group])}${dseTranslationCopy(groupLabels, question.group)}</p>${sourceGroup ? `<div class="original-question-group">${state.system === 'dse' ? escapeHtml(sourceGroup.text) : interactiveWords(sourceGroup.text, `g${sourceGroup.start}`)}${dseTranslationCopy(sourceGroup, 'text')}</div>` : ''}` : ""; group = question.group;
+    const newGroup = group !== question.group;
+    const instruction = usefulReadingInstruction(groupLabels[question.group]);
+    const heading = (newGroup && instruction ? `<p class="question-group-heading">${escapeHtml(instruction)}${dseTranslationCopy(groupLabels, question.group)}</p>` : '') +
+      (newGroup && usefulReadingInstruction(sourceGroup?.text) ? `<div class="original-question-group">${state.system === 'dse' ? escapeHtml(sourceGroup.text) : interactiveWords(sourceGroup.text, `g${sourceGroup.start}`)}${dseTranslationCopy(sourceGroup, 'text')}</div>` : '');
+    group = question.group;
     const controls = renderQuestionControls(question);
     const scanButtons = state.data.paragraphs.map((p) => `<button type="button" data-scan-choice="${question.number}:${p.number}">P${escapeHtml(p.label || p.number)}</button>`).join("");
     const figure = renderContentFigures(question.figures || (question.figure ? [question.figure] : []), 'question-figure');

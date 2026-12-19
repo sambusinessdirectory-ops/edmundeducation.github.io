@@ -758,6 +758,28 @@ html:has(body.dse-paper-mode){scroll-padding-top:20px}
 .reading-submissions-view .has-feedback .reading-submission-row:is(:hover,:focus-visible){background:#d4f2de}
 .has-feedback .reading-submission-question-nav-toggle{display:block;background:#cff1dd;color:#16412e;border:0;border-block:1px solid #9bdabb}
 .reading-submission-question-nav[hidden]{display:none}
+.reading-submissions-view [hidden]{display:none!important}
+.reading-submission-detail__heading>p:nth-child(3){color:#575774;margin-bottom:0}
+.reading-review-controls,.reading-review-filters{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.reading-review-controls{margin-top:16px;padding-top:14px;border-top:1px solid #e8e2d7;justify-content:space-between;gap:12px}
+.reading-review-controls button{border:1px solid #d6d5de;background:white;color:#272757;border-radius:18px;display:inline-flex;gap:6px;align-items:center;padding:6px 11px;min-height:34px;cursor:pointer;font:700 .86rem/1.25 system-ui,sans-serif}
+.reading-review-filters button:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--dot,#9292af)}
+.reading-review-filters [data-review-filter=all]:before{display:none}
+.reading-review-filters [data-review-filter=correct]{--dot:#20a65c}
+.reading-review-filters [data-review-filter=partial]{--dot:#e5ae07}
+.reading-review-filters [data-review-filter=wrong]{--dot:#ed5360}
+.reading-review-filters [data-review-filter=review]{--dot:linear-gradient(90deg,#e5ae07 50%,#ed5360 50%)}
+.reading-review-filters button span{opacity:.82;font-variant-numeric:tabular-nums}
+.reading-review-controls button:hover{border-color:#272757}
+.reading-review-filters button[aria-pressed=true]{background:#272757;color:white;border-color:#272757}
+.reading-review-controls .reading-export-pdf{background:#fff0d7;border-color:#efac68;color:#823a09}
+.reading-review-controls .reading-export-pdf:before{content:"↓";font-size:1rem}
+.reading-review-controls button:focus-visible{outline:3px solid #ed812f;outline-offset:2px}
+.reading-review-controls button:disabled{opacity:.55;cursor:progress}
+@media(max-width:650px){
+  .reading-submission-detail__heading{padding:16px}
+  .reading-review-controls button{padding:7px 9px;font-size:.8rem}
+}
 .reading-submission-question-nav{gap:8px;padding:12px}
 .reading-question-legend{display:flex;flex-basis:100%;flex-wrap:wrap;gap:6px 14px;font-size:.76rem;font-weight:700;margin-bottom:3px}
 .reading-question-legend span{display:inline-flex;align-items:center;gap:5px}

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { buildReadingSubmissionQuestions, readingQuestionGrade, readingFeedbackSections } from '../reading-student-submissions.mjs';
+import { buildReadingSubmissionQuestions, readingQuestionGrade, readingFeedbackSections, matchesReadingGrade } from '../reading-student-submissions.mjs';
+import { usefulReadingInstruction } from '../reading-submission-source.mjs';
 import { normalizeReadingRuns } from '../reading-submission-rich-text.mjs';
 import { passageReferences, passageSegments } from '../reading-passage-evidence.mjs';
 
@@ -33,6 +34,14 @@ assert.ok(adminVersion && adminHtml.includes('reading-submission-admin.js?v=' + 
 assert.match(adminRuntime, /overallRuns/);
 assert.match(studentRuntime, /overallRuns/);
 const pair = { parts: [{ key: 'i' }, { key: 'ii' }] };
+assert.equal(usefulReadingInstruction('Answer every question using the passage.'), '');
+assert.equal(usefulReadingInstruction('Choose TWO answers.'), 'Choose TWO answers.');
+const grades = ['correct', 'partial', 'wrong', ''];
+for (const [filter, expected] of Object.entries({
+  all: grades, correct: ['correct'], partial: ['partial'], wrong: ['wrong'], review: ['partial', 'wrong']
+})) {
+  assert.deepEqual(grades.filter(grade => matchesReadingGrade(filter, grade)), expected);
+}
 const gradedPair = (first, second) => ({ partFeedback: [
   { key: 'ii', feedback: second }, { key: 'i', feedback: first }
 ] });
