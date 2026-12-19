@@ -1,5 +1,5 @@
 import { createReadingHorseBadge, renderReadingRichText } from './reading-submission-rich-text.mjs?v=20261204-2';
-import { createPassageEvidence } from './reading-passage-evidence.mjs?v=20261218-jump2';
+import { createPassageEvidence } from './reading-passage-evidence.mjs?v=20261219-review1';
 import { applyReadingSubmissionTranslation, appendReadingGroupIntro, appendReadingPassage, appendReadingQuestionStructure, loadReadingSubmissionSource, questionSource } from './reading-submission-source.mjs?v=20261219-review1';
 
 // Ordinary comments may also contain blank lines. Only split feedback explicitly
