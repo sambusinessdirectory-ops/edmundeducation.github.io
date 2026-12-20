@@ -592,39 +592,18 @@
     elements.connection.textContent = label;
   }
 
-  const trialStage = document.querySelector("[data-trial-stage]");
-  const trialFull = document.querySelector("[data-trial-fullscreen]");
-  trialFull.addEventListener("click", async () => {
-    if (document.fullscreenElement === trialStage) return document.exitFullscreen();
-    if (trialStage.classList.contains("expanded")) {
-      trialStage.classList.remove("expanded");
-      trialFull.textContent = "全螢幕";
-      return;
-    }
-    try { await trialStage.requestFullscreen(); }
-    catch { trialStage.classList.add("expanded"); }
-    trialFull.textContent = "離開全螢幕";
-  });
-  document.addEventListener("fullscreenchange", () => {
-    trialFull.textContent = document.fullscreenElement === trialStage ? "離開全螢幕" : "全螢幕";
-  });
-  const trialPlayer = document.querySelector("[data-trial-player]");
-  trialPlayer.addEventListener("contextmenu", event => event.preventDefault());
-  const trialError = document.querySelector("[data-trial-error]");
-  trialPlayer?.addEventListener("error", () => {
-    if (trialPlayer.hasAttribute("src")) trialError.hidden = false;
-  });
+  const trialMount = document.querySelector("[data-trial-mount]");
+  const trialZoom = document.querySelector("[data-trial-zoom]");
+  const playerHome = document.createComment("standard lesson player");
+  elements.playerSection.before(playerHome);
 
   function showView(name) {
-    if (name !== "trial" && trialPlayer?.hasAttribute("src")) {
-      clearWatermarkTimers();
-      elements.player.append(elements.watermarkLayer);
-      trialStage.classList.remove("expanded");
-      trialFull.textContent = "全螢幕";
-      if (document.fullscreenElement === trialStage) void document.exitFullscreen();
-      trialPlayer.pause();
-      trialPlayer.removeAttribute("src");
-      trialPlayer.load();
+    if (name !== "trial" && trialMount.contains(elements.playerSection)) {
+      if (document.fullscreenElement === elements.player) void document.exitFullscreen();
+      elements.player.classList.remove("expanded");
+      resetTrialZoom();
+      trialZoom.hidden = true;
+      playerHome.after(elements.playerSection);
     }
     elements.views.forEach(view => { view.hidden = view.dataset.view !== name; });
     document.body.dataset.portalView = name;
@@ -1220,10 +1199,9 @@
       if (elements.studentNav) elements.studentNav.hidden = true;
       suspendStudentInactivity();
       showView("trial");
-      trialError.hidden = true;
-      trialStage.append(elements.watermarkLayer);
-      configureWatermark(session.profile);
-      trialPlayer.src = apiBase + "/v1/trial/listening?token=" + encodeURIComponent(session.profile.trialMedia);
+      trialMount.append(elements.playerSection);
+      trialZoom.hidden = false;
+      await startPlayback({ id: "listening-trial", title: "DSE Listening 試堂", viewCount: 0, clips: [] });
       return;
     }
     elements.studentGreeting.textContent = session.profile.name || "你好";
@@ -3591,6 +3569,17 @@
     }
   }
 
+  // The shared player consumes the trial's signed media URL without opening
+  // a paid playback session or writing student progress.
+  function trialGrant(profile) {
+    return {
+      playbackToken: profile.trialMedia,
+      playbackSessionId: profile.sessionCode,
+      videoUrl: apiBase + "/v1/trial/listening?token=" + encodeURIComponent(profile.trialMedia),
+      watermark: { videoKey: profile.videoKey, sessionCode: profile.sessionCode, mode: profile.watermarkMode }
+    };
+  }
+
   async function startPlayback(lesson) {
     if (!state.studentSession?.token || !lesson?.id) return;
     if (!closePlayer({ saveProgress: true, hideSection: false, preservePlaybackSequence: true })) return;
@@ -3634,7 +3623,7 @@
     }
 
     try {
-      const payload = await apiRequest("/v1/playback/grant", {
+      const payload = state.studentSession.profile.trialMedia ? trialGrant(state.studentSession.profile) : await apiRequest("/v1/playback/grant", {
         method: "POST",
         token: state.studentSession.token,
         body: { lessonId: lesson.id, lessonSlug: lesson.slug }
@@ -3709,8 +3698,8 @@
       elements.watermarkRepeats.forEach(item => { item.textContent = ""; });
       return;
     }
-    const trial = Boolean(playback.trialMedia);
-    const video = trial ? trialPlayer : elements.video;
+    const trial = Boolean(state.studentSession?.profile?.trialMedia);
+    const video = elements.video;
     const timer = window.setInterval(async () => {
       if (video.paused || document.hidden) return;
       try {
@@ -3797,12 +3786,14 @@
   }
 
   function beginHeartbeat() {
+    if (state.studentSession?.profile?.trialMedia) return;
     window.clearInterval(state.heartbeatTimer);
     if (window.EdmundIdleBreak?.isPaused?.()) return;
     state.heartbeatTimer = window.setInterval(() => sendHeartbeat("heartbeat"), heartbeatIntervalMs);
   }
 
   async function sendHeartbeat(eventType = "heartbeat", keepalive = false) {
+    if (state.studentSession?.profile?.trialMedia) return;
     if (window.EdmundIdleBreak?.isPaused?.() && !["pause", "close", "pagehide", "hidden"].includes(eventType)) return;
     if (!state.studentSession?.token || !state.activeLesson || !state.playback || state.heartbeatInFlight) return;
     const lesson = state.activeLesson;
@@ -3907,7 +3898,7 @@
     if (hideSection) {
       elements.playerSection.hidden = true;
       setTheatreMode(false);
-      if (state.role === "student" && saveProgress && !state.isLoggingOut) {
+      if (state.role === "student" && !state.studentSession?.profile?.trialMedia && saveProgress && !state.isLoggingOut) {
         void loadLessons();
         if (progressSave) void Promise.resolve(progressSave).finally(() => loadAnalytics());
         else void loadAnalytics();
@@ -4058,7 +4049,9 @@
     resetPlayerPlaceholder();
     elements.playerPlaceholder.querySelector("strong").textContent = reason === "seek-timeout" ? "正在恢復跳轉播放⋯" : "正在更新安全播放連結⋯";
     try {
-      const payload = await apiRequest("/v1/playback/refresh", {
+      const payload = state.studentSession.profile.trialMedia
+        ? trialGrant((await apiRequest("/v1/student/session", { token })).student)
+        : await apiRequest("/v1/playback/refresh", {
         method: "POST",
         token,
         body: { lessonId: lesson.id, lessonSlug: lesson.slug, playbackSessionId: state.playback?.sessionId || "" },
@@ -4207,13 +4200,80 @@
     }
   }
 
+  const zoom = { scale: 1, x: 0, y: 0, drag: null };
+  function resetTrialZoom() {
+    Object.assign(zoom, { scale: 1, x: 0, y: 0, drag: null });
+    elements.player.removeAttribute("data-zoomed");
+    elements.video.style.removeProperty("transform");
+    elements.watermarkLayer.style.removeProperty("inset");
+    trialZoom.textContent = "放大 1×";
+  }
+
+  function fitTrialPicture() {
+    if (!trialMount.contains(elements.playerSection)) return;
+    const box = elements.player.getBoundingClientRect();
+    if (!box.width || !box.height) return;
+    const ratio = elements.video.videoWidth / elements.video.videoHeight || 4 / 3;
+    const w = Math.min(box.width, box.height * ratio) * zoom.scale;
+    const h = w / ratio;
+    const dx = Math.max(0, (w - box.width) / 2);
+    const dy = Math.max(0, (h - box.height) / 2);
+    zoom.x = Math.max(-dx, Math.min(dx, zoom.x));
+    zoom.y = Math.max(-dy, Math.min(dy, zoom.y));
+    elements.video.style.transform = `translate(${zoom.x}px,${zoom.y}px) scale(${zoom.scale})`;
+    // Anchor the marks to the visible picture, excluding black bars and
+    // areas outside the viewport when the browser is pinch-zoomed.
+    const viewport = window.visualViewport;
+    const x = Math.max(0, (box.width - w) / 2);
+    const y = Math.max(0, (box.height - h) / 2);
+    const left = viewport?.offsetLeft || 0;
+    const top = viewport?.offsetTop || 0;
+    const bounds = [Math.max(y, top - box.top), Math.max(x, box.right - left - (viewport?.width || innerWidth)),
+      Math.max(y, box.bottom - top - (viewport?.height || innerHeight)), Math.max(x, left - box.left)];
+    elements.watermarkLayer.style.inset = bounds.map(n => n + "px").join(" ");
+  }
+
+  trialZoom.addEventListener("click", () => {
+    zoom.scale = ({ 1: 1.5, 1.5: 2, 2: 3, 3: 1 })[zoom.scale];
+    elements.player.toggleAttribute("data-zoomed", zoom.scale > 1);
+    trialZoom.textContent = zoom.scale === 3 ? "重設 3×" : "放大 " + zoom.scale + "×";
+    fitTrialPicture();
+    showControlsTemporarily();
+  });
+  elements.video.addEventListener("pointerdown", event => {
+    if (zoom.scale === 1 || !event.isPrimary) return;
+    zoom.drag = { id: event.pointerId, x: event.clientX - zoom.x, y: event.clientY - zoom.y };
+    elements.video.setPointerCapture(event.pointerId);
+  });
+  elements.video.addEventListener("pointermove", event => {
+    if (zoom.drag?.id !== event.pointerId) return;
+    zoom.x = event.clientX - zoom.drag.x;
+    zoom.y = event.clientY - zoom.drag.y;
+    fitTrialPicture();
+  });
+  elements.video.addEventListener("lostpointercapture", () => { zoom.drag = null; });
+  elements.video.addEventListener("webkitbeginfullscreen", () => {
+    if (trialMount.contains(elements.playerSection)) elements.video.webkitExitFullscreen?.();
+  });
+  new ResizeObserver(fitTrialPicture).observe(elements.player);
+  window.visualViewport?.addEventListener("resize", fitTrialPicture);
+  window.visualViewport?.addEventListener("scroll", fitTrialPicture);
+  window.addEventListener("scroll", fitTrialPicture, { passive: true });
+
   async function toggleFullscreen() {
+    if (elements.player.classList.contains("expanded")) {
+      elements.player.classList.remove("expanded");
+      return;
+    }
     try {
       if (document.fullscreenElement === elements.player) await document.exitFullscreen();
       else if (elements.player.requestFullscreen) await elements.player.requestFullscreen();
       else throw new Error("FULLSCREEN_UNAVAILABLE");
     } catch {
-      showToast("此瀏覽器不支援安全全螢幕模式。", "error");
+      if (trialMount.contains(elements.playerSection)) {
+        setTheatreMode(false);
+        elements.player.classList.add("expanded");
+      } else showToast("此瀏覽器不支援安全全螢幕模式。", "error");
     }
   }
 
@@ -4426,6 +4486,11 @@
       window.clearInterval(state.heartbeatTimer);
       void sendHeartbeat("ended");
       resetStudentInactivity();
+      if (state.studentSession?.profile?.trialMedia) {
+        elements.player.dataset.controlsHidden = "false";
+        elements.centrePlay.hidden = false;
+        return;
+      }
       showFeedbackOverlay({ pause: false });
       showToast("課堂播放完畢，進度已儲存。", "success");
     });
@@ -4463,7 +4528,7 @@
       if (!elements.video.paused && !elements.player.contains(document.activeElement)) elements.player.dataset.controlsHidden = "true";
     });
     elements.player.addEventListener("keydown", handlePlayerKeydown);
-    elements.video.addEventListener("click", () => void togglePlayback());
+    elements.video.addEventListener("click", () => { if (zoom.scale === 1) void togglePlayback(); });
     elements.mobileSeekZones.forEach(zone => {
       zone.addEventListener("pointerup", handleMobileSeekPointer);
       zone.addEventListener("click", event => event.preventDefault());
