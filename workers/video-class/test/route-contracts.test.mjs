@@ -522,6 +522,9 @@ test("listening trial isolates sessions and only streams the fixed object", asyn
     },
     get: async (key, options) => {
       if (key.startsWith("settings/")) return null;
+      if (key === "trials/dse-listening/2023-task-1-stereo-20261220.mp4.practice-v1.json") {
+        return { body: JSON.stringify({ questions: [{ cue: 2 }] }) };
+      }
       if (key === "trials/dse-listening/2023-task-1-stereo-20261220.mp4.zh-Hant.vtt") return { body: "WEBVTT\n\n" };
       return { body: new Uint8Array(options.range.length) };
     }
@@ -552,6 +555,15 @@ test("listening trial isolates sessions and only streams the fixed object", asyn
   assert.match(await track.text(), /^WEBVTT/);
   assert.ok((await worker.fetch(request(captions, "GET", ""), env)).status >= 400);
   assert.equal((await worker.fetch(request(captions.replace("listening-trial", LESSON_A), "GET", a.token), env)).status, 403);
+  const practice = "/v1/lessons/listening-trial/practice";
+  const bank = await worker.fetch(request(practice, "GET", a.token), env);
+  assert.equal(bank.status, 200);
+  assert.match(bank.headers.get("content-type"), /application\/json/);
+  assert.match(bank.headers.get("cache-control"), /private, no-store/);
+  assert.deepEqual(await bank.json(), { questions: [{ cue: 2 }] });
+  assert.ok((await worker.fetch(request(practice, "GET", ""), env)).status >= 400);
+  assert.equal((await worker.fetch(request(practice, "POST", a.token), env)).status, 403);
+  assert.equal((await worker.fetch(request(practice.replace("listening-trial", LESSON_A), "GET", a.token), env)).status, 403);
   for (const { token } of [a, b]) {
     assert.equal((await worker.fetch(request("/v1/student/session", "GET", token), env)).status, 200);
     for (const path of ["lessons", "analytics", "playback/grant", "playback/heartbeat", "admin/students"]) {

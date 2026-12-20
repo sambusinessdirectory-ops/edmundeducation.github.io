@@ -2,7 +2,7 @@
 <html lang="zh-Hant" class="frame-guard">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://edmund-video-class.edmundeducation.workers.dev; font-src 'self'; connect-src 'self' https://edmund-video-class.edmundeducation.workers.dev https://challenges.cloudflare.com https://edmund-speaking-system.edmundeducation.workers.dev; media-src https://edmund-video-class.edmundeducation.workers.dev https://edmund-speaking-system.edmundeducation.workers.dev; frame-src https://challenges.cloudflare.com; worker-src 'self'; manifest-src 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://edmund-video-class.edmundeducation.workers.dev; font-src 'self'; connect-src 'self' https://edmund-video-class.edmundeducation.workers.dev https://challenges.cloudflare.com https://edmund-speaking-system.edmundeducation.workers.dev; media-src https://edmund-video-class.edmundeducation.workers.dev https://edmund-speaking-system.edmundeducation.workers.dev 'self' data:; frame-src https://challenges.cloudflare.com; worker-src 'self'; manifest-src 'self'; form-action 'self'">
   <title>Edmund Sir 錄影班學習平台 | EdmundEducation</title>
   <meta name="description" content="EdmundEducation 錄影班學生學習平台。">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -21,7 +21,7 @@
   <style>.frame-guard body{display:none!important}</style>
   <script src="video-class-frame-guard.js?v=20260810-1"></script>
   <link rel="stylesheet" href="/pwa-ui.css">
-  <link rel="stylesheet" href="video-class.css?v=20261220-cc1">
+  <link rel="stylesheet" href="video-class.css?v=20261220-practice1">
   <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
   <script defer src="/pwa-register.js"></script>
 <link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
@@ -434,6 +434,7 @@
           </div>
           </div>
 
+          <button type="button" class="practice-return" data-practice-return hidden>↓ 返回練習</button>
           <div class="player-notice">
             <span aria-hidden="true">◈</span>
             <p><strong>安全播放提示</strong>影片會顯示你的個人識別 Key、播放階段及時間。請勿錄影、分享或公開課堂內容。</p>
@@ -471,6 +472,7 @@
             <p class="lesson-attachments__empty" data-attachments-empty>本影片沒有可下載筆記</p>
             <p class="form-status" data-attachments-status role="status" aria-live="polite"></p>
           </section>
+          <section class="lesson-practice" data-lesson-practice aria-label="課後練習" tabindex="-1" hidden></section>
           <p class="player-error" data-player-error role="alert" hidden></p>
         </section>
       </section>
@@ -969,7 +971,7 @@
   <script defer src="supabase-config.js"></script>
   <script src="eddy-global-dialogues.js?v=20261027-homeonly1"></script><script defer src="shared-system-nav.js?v=20261128-no-transition3"></script>
   <script defer src="video-class-zip.js?v=20260812-1"></script>
-  <script defer src="video-class.js?v=20261220-cc1"></script>
+  <script defer src="video-class.js?v=20261220-practice1"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
 </body>
 </html>
