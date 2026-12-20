@@ -1,5 +1,11 @@
 # Eddy's Mansion · Five Friends
 
+## Conversations
+
+Meet a friend and press **E** or tap them. Use **1–3** for replies and **Esc** to return to the mansion. Choose **Q** or the three dots for other nearby actions. Settings → Greetings & thoughts controls automatic speech. See [the conversation guide](CONVERSATIONS.md) for the dialogue format, authored stories, local rotation, privacy and tests.
+
+## Website
+
 The public route is [Eddy's Mansion](https://edmundeducation.com/eddys-mansion/). The homepage feature stack links to it immediately after Mascot Introduction. The original Ashcombe House art, furniture, room names and credits remain in the interior. The three standalone editions are separate from this build.
 
 ## Five Friends and the homework stage
@@ -44,6 +50,8 @@ npm run restore
 npm run build
 node tools/check-friends.mjs
 node tools/check-detail.mjs
+npm run test:dialogue
+npm run test:encounters
 node ../../tools/test-schedule-character-level.mjs
 npm run verify
 mkdir -p checks

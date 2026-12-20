@@ -166,7 +166,7 @@ export function createLife(cast,objects,curtains){
  }
  function tick(r,dt){
    r.clock+=dt
-   const auto=r!==current&&roam&&show
+   const auto=r!==current&&roam&&show&&!r.partner&&!(r.helloUntil>performance.now())
    if(r.rest){
      const rest=r.rest
      rest.time+=dt

@@ -1,4 +1,5 @@
 import {studyWindow} from './study-window.js'
+import {conversations} from './talk.js'
 import {speechBar} from './speech.js'
 import {Vector3} from 'three'
 import {drapes} from './model.js'
@@ -8,6 +9,7 @@ import {visual} from './life.js'
 const $=s=>document.getElementById(s)
 const icon=path=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+path+'"/></svg>'
 const glyph={
+ talk:icon('M20 11a8 8 0 0 1-8 8 10 10 0 0 1-3-.5L4 21l.9-5A8 8 0 1 1 20 11ZM8 11h.3m3.5 0h.3m3.5 0h.3'),
  lamp:icon('M5 14 8 4h8l3 10H5Zm7 0v6m-4 0h8m1-6v3'),
  curtain:icon('M2 3h20M4 4v16h5l-2-8c3-3 3-6 3-8m10 0v16h-5l2-8c-3-3-3-6-3-8M4 12h3m10 0h3'),
  sit:icon('M6 12V6c0-3 12-3 12 0v6M6 21v-4h12v4M5 10a2 2 0 0 0-2 2v3q0 2 2 2h14q2 0 2-2v-3a2 2 0 1 0-4 0v1H7v-1q0-2-2-2'),
@@ -35,7 +37,7 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
  const home=$('world')
  const restore=()=>{release();redraw();home.focus({preventScroll:true})}
  const reader=studyWindow(book,release,restore)
- const track=speechBar(life,home,release,hint)
+ const speech=speechBar(life,home,release,hint)
  const jump=document.createElement('section')
  jump.id='studySpots';jump.innerHTML='<b>'+glyph.book+' Study spots</b><span>Every book opens the full collection</span><div></div>'
  $('help').before(jump)
@@ -59,7 +61,10 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
  <h4>Friends</h4>
  <button id="company" class="slider" role="switch"><span>Show the other friends</span><i></i></button>
  <button id="wander" class="slider" role="switch"><span>Autonomous behaviour<small>Walk, rest and perform on their own</small></span><i></i></button>
+ <button id="smallTalk" class="slider" role="switch"><span>Greetings &amp; thoughts<small>Friends speak as you pass. You can always talk with E or a tap.</small></span><i></i></button>
  <h4>Picture quality</h4>`
+ const chats=conversations(game,home,{release,hint,restore})
+ function track(camera){speech(camera);chats.track(camera)}
  const toast=document.createElement('div')
  toast.id='bookToast';toast.hidden=true;toast.setAttribute('role','status');$('tour').append(toast)
  let hideToast
@@ -85,6 +90,7 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
    const on=id==='wander'?life.roaming:life.show
    b.setAttribute('aria-checked',String(on))
    b.disabled=id==='wander'&&!life.show
+   $('smallTalk').disabled=!life.show
    b.onclick=()=>{life.toggle(id,!on);setting('company');setting('wander');redraw()}
  }
  function renderRoom(){
@@ -167,6 +173,17 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
    }
    return possibilities
  }
+ function allActions(){
+   const list=find()
+   const near=chats.actions()
+   if(near.length){
+     // Talk remains available even beside a chair, a cup or a book.
+     // Preserve life-cycle actions such as getting up in the same menu.
+     list.splice(0,0,near.shift())
+     list.push(...near)
+   }
+   return list
+ }
  function openMenu(cups){
    release()
    menu.innerHTML='<button aria-label="Close" class="close">'+close+'</button><h3>'+(cups?'Choose a drink':'Nearby')+'</h3><p>'+roomName(roomId(pose))+'</p><div></div>'
@@ -192,6 +209,7 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
    if(!a||a.disabled)return
    const actor=life.current,item=a.item
    release();hint()
+   if(a.kind==='talk'){chats.start(a.actor);return}
    if(a.key==='more'){openMenu(false);return}
    if(a.key==='stand')life.stand()
    else if(a.key==='sleep'){life.sleep();game.focusBed()}
@@ -207,8 +225,8 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
    redraw()
  }
  function update(){
-   choices=game.active?find():[]
-   const id=choices.map(c=>c.key+c.text).join('|')
+   chats.update();choices=game.active&&!chats.open?allActions():[]
+   const id=choices.map(c=>c.key+c.text+!!c.disabled).join('|')
    if(id===signature)return
    signature=id
    prompt.replaceChildren();prompt.hidden=!id
@@ -255,13 +273,17 @@ export function interactive(game,pose,{release,visit,redraw,hint}){
    if(!best)for(const a of choices){
      const o=a.item
      if(!o)continue
-     if(a.kind==='book')test(o,a,o.y+.97,.30)
+     if(a.kind==='talk'){
+       test(o,a,o.y+.66,.31)
+       test(o,a,o.y+1.07,.35)
+     }
+     else if(a.kind==='book')test(o,a,o.y+.97,.30)
      else if(o.top)test(o,a,o.top+.08,.38)
      else if(a.kind==='lamp')test(o,a,o.y,.17)
    }
    if(best)perform(best)
  }
- return {tap,track,update,renderRoom,get modal(){return menu.open||reader.modal},use(more){
+ return {tap,track,update,renderRoom,get talking(){return chats.open},get modal(){return menu.open||reader.modal},use(more){
    update()
    if(!choices.length)return
    if(more&&choices.length>1)openMenu(false)

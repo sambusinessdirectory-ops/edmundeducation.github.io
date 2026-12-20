@@ -47,7 +47,7 @@ spinButton.onclick=rotate
 view.onclick=()=>switchView(!game.active)
 run.onclick=()=>run.setAttribute('aria-pressed',String(run.getAttribute('aria-pressed')!=='true'))
 canvas.addEventListener('wheel',e=>{
- if(!game?.active||plan.open||e.ctrlKey)return
+ if(!game?.active||plan.open||actionsUI?.talking||e.ctrlKey)return
  e.preventDefault();game.zoom(e.deltaY*(e.deltaMode?14:1))
 },{passive:false})
 import {houseSteps,roomsInView,planView,links} from './model.js'
@@ -354,7 +354,7 @@ function update(t){
   if(animateRooms(dt))dirty=true
   const play=game.active, beforeX=pose.x,beforeZ=pose.z
   const running=keys.has('ShiftLeft')||keys.has('ShiftRight')||run.getAttribute('aria-pressed')==='true'
-  if(!plan.open&&!options.open&&!pending){
+  if(!plan.open&&!options.open&&!pending&&!actionsUI?.talking){
     let forward=keys.has('KeyW')-keys.has('KeyS')-joy[1],right=keys.has('KeyD')-keys.has('KeyA')+joy[0]
     const pan=keys.has('ArrowLeft')-keys.has('ArrowRight'),tilt=keys.has('ArrowUp')-keys.has('ArrowDown')
     if(pan||tilt){look(pan*dt*1.7,tilt*dt*1.36);hint()}
@@ -523,7 +523,7 @@ plan.addEventListener('click',e=>{
   if(e.target===plan&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))plan.close()
 })
 window.addEventListener('keydown',e=>{
-  if(e.defaultPrevented||e.isComposing||e.target?.closest?.('input,textarea,[contenteditable],#study')||!available||options.open||actionsUI?.modal||e.metaKey||e.ctrlKey||e.altKey)return
+  if(actionsUI?.talking||e.defaultPrevented||e.isComposing||e.target?.closest?.('input,textarea,[contenteditable],#study')||!available||options.open||actionsUI?.modal||e.metaKey||e.ctrlKey||e.altKey)return
   if(e.target?.tagName==='SELECT' && !['Escape','KeyC','KeyG','KeyR','KeyH'].includes(e.code))return
   if(!game)return
   if(!plan.open&&chooser?.key(e)){e.preventDefault();return}
@@ -592,6 +592,6 @@ function steer(e){
   joy=[x/d,y/d]
   stick.firstChild.style.transform='translate('+joy[0]*33+'px,'+joy[1]*33+'px)'
 }
-stick.onpointermove=e=>{if(stick.hasPointerCapture(e.pointerId))steer(e)}
+stick.onpointermove=e=>{if(!actionsUI?.talking&&stick.hasPointerCapture(e.pointerId))steer(e)}
 stick.onlostpointercapture=release
 init().catch(showError)

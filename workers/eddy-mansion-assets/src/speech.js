@@ -2,7 +2,7 @@ import {Vector3} from 'three'
 
 // Only the currently displayed line exists. Never bridge speech into student
 // sessions, request payloads, saved settings, URLs, analytics or form history.
-const emblems={
+export const emblems={
  Eddy:'<path d="M16 2l3.9 9.1L30 12l-7.6 6.8L25 29l-9-5.3L7 29l2.6-10.2L2 12l10-1z"/><path d="M16 10v9m-4-5h8" class="inlay"/>',
  Phoebe:'<path d="M16 10C6-4 2 9 9 13-5 14 3 28 12 21c-5 13 13 13 8 0 9 7 17-7 3-8 7-4 3-17-7-3Z"/><circle cx="16" cy="16" r="4" class="inlay"/>',
  Noir:'<path d="M16 1 27 14 16 31 5 14Z"/><path class="inlay" d="M16 3l5 11-5 15-5-15zM6 14h20"/><path d="M3 3v5M1 5h5m22 18v6m-3-3h6"/>',

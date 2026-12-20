@@ -194,3 +194,78 @@ html.economy #stick{background:radial-gradient(#39231987,#27170fa6)}
  left:var(--pad);padding:7px 11px;border:1px solid #e4be7e80;border-radius:9px;
  font:600 12px/1.25 "Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums;
  color:#ffdfaa;background:#24130eef;box-shadow:0 2px 5px #160c071f;z-index:2}
+
+/* Five Friends — crests repeat the identity in the player's speech bar. */
+:is(#npcLine,#friendTalk){
+ --accent:#ffda93;--mid:#804725;--base:#371d14;--edge:#c48944;--shape:21px 21px 21px 6px;
+ --han:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;
+ font-family:var(--han);line-break:strict;overflow-wrap:anywhere
+}
+:is(#npcLine,#friendTalk)[data-friend=Phoebe]{--accent:#ffe1a0;--mid:#863a40;--base:#40191f;--edge:#db9169;--shape:25px 10px}
+:is(#npcLine,#friendTalk)[data-friend=Noir]{--accent:#d8e9ff;--mid:#374d6e;--base:#131d32;--edge:#8eabc8;--shape:6px 20px}
+:is(#npcLine,#friendTalk)[data-friend=Celeste]{--accent:#f6daff;--mid:#775288;--base:#372044;--edge:#c39bda;--shape:28px}
+:is(#npcLine,#friendTalk)[data-friend=Elsie]{--accent:#cdeaff;--mid:#215a96;--base:#112a56;--edge:#80b2ec;--shape:10px 25px}
+#npcLine{
+ pointer-events:none;position:fixed;top:0;left:0;z-index:2;padding:10px 19px 14px;min-width:148px;
+ max-width:min(322px,82vw);width:max-content;font-size:17px;font-weight:550;line-height:1.5;
+ color:#fff9eb;background:radial-gradient(ellipse at 16% -10%,var(--mid),transparent 76%),var(--base);
+ border-radius:var(--shape);border:1px solid var(--accent);
+ box-shadow:0 0 0 2px var(--base),inset 0 0 0 3px var(--base),inset 0 0 0 4px var(--edge),0 8px 18px #11060361
+}
+#npcLine[data-kind=think] .tail{border-radius:100%;border:1px solid var(--accent);bottom:-12px;width:12px;height:12px}
+#npcLine[data-kind=think] .tail:after{content:"";position:absolute;width:5px;height:5px;left:13px;top:12px;border-radius:50%;background:var(--base);border:1px solid var(--accent)}
+.inTalk :is(header,footer,#interact,#stick,#sprint,#hints,#touchHint,#speechBubble,#npcLine,#roster,#study,#rotate,#bookToast),.quiet #npcLine,.choosing #npcLine,.picking #npcLine{visibility:hidden}
+#friendTalk{position:fixed;inset:auto 0 max(24px,env(safe-area-inset-bottom)) 0;margin:0 auto;max-width:none;width:min(835px,94vw);padding:5px;background:linear-gradient(115deg,var(--mid),var(--base) 32% 70%,var(--mid));border:1px solid #ffdc98;border-radius:25px;box-shadow:0 20px 60px #120504a6,0 0 0 3px #210e0bd9;overscroll-behavior:contain;max-height:88vh;max-height:88dvh;overflow-y:auto}
+#friendTalk::backdrop{background:linear-gradient(180deg,#0b030a28,transparent 24% 46%,#0e060969 87%);backdrop-filter:none;-webkit-backdrop-filter:none}
+.chatFrame{position:relative;border:1px solid var(--edge);border-radius:20px;padding:18px 22px 20px;background:radial-gradient(ellipse at 7% 6%,var(--mid),transparent 46%),linear-gradient(124deg,var(--base) 39%,#140f19);color:#fff6e2}
+.chatTop{display:flex;align-items:center;gap:20px;margin-bottom:18px}
+.chatPage{flex:1;min-width:0}
+.cameo{position:relative;width:86px;height:86px;border-radius:50%;flex:none;border:2px solid #ffedba;box-shadow:0 0 0 3px #32160d,0 0 0 4px var(--edge),0 6px 15px #1205094a;background:radial-gradient(circle,#fff9dc,#ecc18a)}
+.cameo img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.cameo svg{position:absolute;bottom:-4px;right:-5px;width:30px;height:30px;fill:var(--accent);border:1px solid var(--accent);padding:4px;background:var(--base);border-radius:50%;color:var(--accent)}
+.cameo .inlay{stroke:var(--mid);fill:var(--edge)}
+.chatRule{display:flex;gap:16px;align-items:center;padding-right:46px;color:var(--accent);font:normal 27px/1.2 Georgia,serif}
+.chatRule i{height:1px;background:linear-gradient(90deg,var(--edge),#ffda9f52);flex:1;position:relative}
+.chatRule i::before,.chatRule i::after{content:"";position:absolute;top:-2px;left:0;width:5px;height:5px;transform:rotate(45deg);background:var(--accent)}
+.chatRule i::after{left:auto;right:0}
+.chatRule span{font:600 10px/1.3 "Avenir Next",Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase}
+#talkText{margin:8px 0 0;font:520 20px/1.55 var(--han);padding-right:22px;white-space:pre-line;letter-spacing:.025em}
+#friendTalk .leave{position:absolute;right:12px;top:10px;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;color:var(--accent);border:1px solid #ffedc449;background:#190d132e}
+#friendTalk .leave:hover{background:#fff2}
+.answers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.answers button{display:flex;align-items:center;gap:10px;min-height:56px;border-radius:13px;border:1px solid #ffedc1;color:#3d2316;letter-spacing:.005em;background:linear-gradient(172deg,#fff8e7 5%,#ffedc8 74%,#f0cd97);box-shadow:inset 0 0 0 3px #fff8, inset 0 0 0 4px #b986487d,0 3px 0 #835333;padding:11px 13px;font:600 16px/1.42 var(--han);text-align:left;touch-action:manipulation}
+.answers kbd{width:24px;height:24px;line-height:23px;font:700 14px/23px Georgia,serif;text-align:center;background:var(--base);color:var(--accent);border:1px solid var(--edge);border-radius:50%;flex:none}
+.answers.farewell{grid-template-columns:1fr 1fr}
+.answers.farewell button{justify-content:center}
+.answers button:focus-visible,#friendTalk .leave:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(hover:hover){.answers button:hover{background:linear-gradient(#fff4c3,#ffce70);box-shadow:inset 0 0 0 3px #fffb, inset 0 0 0 4px #bd8844,0 3px 0 #835333}}
+.answers button:active{transform:translateY(2px)}
+@media(prefers-reduced-motion:no-preference){
+ #npcLine,#friendTalk[open]{animation:hello .23s ease-out}
+ @keyframes hello{from{opacity:0;scale:.97}to{opacity:1;scale:1}}
+}
+@media(max-width:735px),(max-height:525px){
+ #npcLine{padding:8px 15px 10px;font-size:15px}
+ #friendTalk{bottom:max(10px,env(safe-area-inset-bottom));width:min(96vw,780px);padding:4px;border-radius:20px}
+ .chatFrame{padding:12px 14px 15px;border-radius:16px}
+ .chatTop{gap:13px;margin-bottom:12px}
+ .cameo{width:57px;height:57px}
+ .cameo svg{width:23px;height:23px;padding:3px}
+ .chatRule{font-size:22px}
+ .chatRule span{font-size:9px}
+ #talkText{font-size:17px;line-height:1.45;margin-top:5px;padding:0}
+ .answers{gap:7px}
+ .answers button{font-size:15px;min-height:46px;gap:7px;padding:9px 11px}
+ #friendTalk .leave{width:34px;height:34px;top:7px;right:7px}
+}
+@media(max-width:625px) and (min-height:520px){
+ .answers:not(.farewell){grid-template-columns:1fr}
+ .chatTop{align-items:flex-start}.cameo{margin-top:4px}
+ .chatRule span{display:none}
+}
+@media(max-height:490px){
+ .chatFrame{padding:8px 12px 12px}.chatRule{font-size:18px}.chatTop{gap:12px;margin-bottom:9px}
+ #talkText{font-size:15px;margin:1px 0 0;padding-right:17px}
+ .cameo{width:46px;height:46px}.answers button{font-size:14px;min-height:43px;padding:7px 10px}
+ .chatRule span{font-size:9px}
+}

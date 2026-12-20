@@ -76,6 +76,11 @@ function prepare(body){
    pitch('Chest',-.048*tuck-.03*l-.13*bounce+.022*breath*s)
    pitch('Neck',.014*tuck+.087*l)
    pitch('Head',-.125*sip-.061*tuck+.16*l+.032*sway*s+.09*bounce,(-.103*l+.035*tuck*sin(clock*.73)))
+   if(r.headTurn){
+     const node=bones.Head
+     saved.push([node,node.quaternion.clone()])
+     node.quaternion.premultiply(q.setFromAxisAngle(axis.set(0,1,0).applyQuaternion(parentRotation(node).invert()),r.headTurn))
+   }
    for(const sign of [1,-1]){
      const side=sign===1?'L':'R',kick=sin(clock*2.12+sign*1.02)
      direct('Thigh'+side,.21*sign,-.045+.13*l,.996,s)
@@ -98,7 +103,7 @@ function prepare(body){
    direct('Tailtip',.34,-.95+.96*l,.22+.62*l,s)
    for(const {keys,o,base} of channels){
      const sipBlink=progress((1.28-(r.drink?.sip||0))/.18)*progress(((r.drink?.sip||0)-.56)/.23)*sip
-     const close=Math.max(progress((l-.22)/.67),sipBlink)
+     const close=Math.max(progress((l-.22)/.67),sipBlink,r.helloEyes||0)
      for(const [j,[k,i]] of keys.entries()){
        const values=o.morphTargetInfluences
        base[j]=values[i]
@@ -112,5 +117,5 @@ function prepare(body){
 }
 export function unpose(body){states.get(body)?.rewind()}
 export function poseRest(body,at,r){
- if(at.sit||at.bounce||r.drink)(states.get(body)||prepare(body)).apply(at,r)
+ if(at.sit||at.bounce||r.drink||r.helloEyes||r.headTurn)(states.get(body)||prepare(body)).apply(at,r)
 }

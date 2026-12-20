@@ -8,6 +8,9 @@
     "verify": "node tools/verify.mjs",
     "test": "node tools/web-test.mjs",
     "test:life": "node tools/check-life.mjs",
+    "test:dialogue": "node tools/test-dialogue.mjs",
+    "test:encounters": "node tools/test-encounters.mjs",
+    "test:conversation-ui": "node tools/smoke-talk.mjs",
     "motion": "node tools/motion.mjs"
   },
   "dependencies": {

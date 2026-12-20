@@ -78,7 +78,7 @@ import {buildCharacter,lighting} from './character.js'
 export function entry(){const name=recall('character');return ['Eddy','Phoebe','Noir','Celeste','Elsie'].includes(name)?name:'Eddy'}
 import {furniture,drapes,vessels,taken,relief} from './model.js'
 import {prepareRig} from './detail.js'
-import {createLife,visual,turn} from './life.js'
+import {createLife,visual,turn,progress} from './life.js'
 import {brightness,roomId,zoneId} from './rooms.js'
 import {fitExpression,express} from './sipping.js'
 import {unpose,poseRest} from './rest.js'
@@ -244,6 +244,20 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
     const speed=Math.hypot(dx,dz)/Math.max(.0001,dt)
     const moving=speed>.045&&!r.rest
     if(moving)r.spin=turn(r.spin,Math.atan2(dx,dz),1-Math.exp(-dt*16))
+    // Overlay a one-second happy eye hold, restoring the original lid keys
+    // before each mixer update. Conversation turns never displace a seated body.
+    const now=performance.now(),age=(now-(r.helloAt??-1e5))*.001
+    r.helloEyes=age>=0&&age<1.24?Math.min(progress(age/.1),progress((1.24-age)/.14)):0
+    const friend=r.partner||(r.helloUntil>now?r.visitor:null)
+    let gaze=0
+    if(friend&&!r.drink?.sip){
+      const here=visual(r),there=visual(friend)
+      const aim=Math.atan2(there.x-here.x,there.z-here.z)
+      if(!r.rest&&!moving)r.spin=turn(r.spin,aim,1-Math.exp(-dt*6.3))
+      else if(r.rest)gaze=clamp(turn(here.spin,aim,1)-here.spin,-.49,.49)
+    }
+    r.headTurn=damp(r.headTurn||0,gaze,9,dt)
+    if(Math.abs(r.headTurn)<.002)r.headTurn=0
     r.motion=damp(r.motion,moving?1:0,15,dt)
     r.pace=damp(r.pace,running&&moving?1:0,12,dt)
     const {motion,pace}=r,prev=r.phase
@@ -352,6 +366,13 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
     get clothing(){return current.model.clothing},
     get profile(){return current.model.profile},
     warm,choose,
+    // One eye-height ray per nearby resident on the contact clock.
+    canHear(a,b){
+      centre.set(a.x,a.y+1.02,a.z)
+      dir.set(b.x,b.y+1.02,b.z).sub(centre)
+      const span=dir.length()
+      return span>.05&&cast(centre,dir.normalize(),span)>=span-.09
+    },
     get readyNames(){return [...full.keys()]},
     sizes:[0,0],
     get turning(){return turning},
@@ -365,6 +386,20 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
     get active(){return active},
     set active(value){turning=face=false;active=value;current.holder.visible=value;ready=false;current.model.gestures.reset()},
     zoom(delta){dist=clamp(dist*Math.exp(delta*.0011),1.68,4.9);last=''},
+    beginConversation(){
+      const prior={yaw:pose.yaw,goal:current.cameraGoal}
+      // Choose one side once. Re-evaluating at the angle boundary can cause flips.
+      const other=visual(current.partner),here=visual(current)
+      const aim=Math.atan2(other.x-here.x,other.z-here.z)
+      current.talkSide=Math.sin(aim-pose.yaw)>=0?1:-1
+      current.cameraGoal=null
+      reading=null
+      return prior
+    },
+    endConversation(prior){
+      pose.yaw=prior.yaw;current.cameraGoal=prior.goal
+      last='';landing=true
+    },
     focusBook(o){reading=o},
     focusSeat(s){
       reading=null
@@ -439,10 +474,23 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
       if(seated&&!current.rest){current.cameraGoal=null;pose.x=current.p.x;pose.z=current.p.z;pose.y=current.p.y}
       const at=animate(current,dt,dx,dz,running,true)
       const p={...pose,x:at.x,z:at.z,y:at.y-.36*at.lie}
-      const sig=[p.x,p.z,p.y,p.yaw,p.pitch,dist,camera.aspect,at.sit,at.lie].join(',')
+      // Compose a medium two-shot while keeping the boom collision test.
+      if(current.partner){
+        const other=visual(current.partner),aim=Math.atan2(other.x-at.x,other.z-at.z)
+        const side=current.talkSide
+        const shift=clamp(1.14-(1-camera.aspect)*.44,.54,1.13)
+        const target=aim+Math.PI+side*shift
+        p.yaw=turn(p.yaw,target,1-Math.exp(-dt*7))
+        pose.yaw=p.yaw
+        p.pitch=.04
+        p.x+=(other.x-p.x)*.44
+        p.z+=(other.z-p.z)*.44
+        p.y+=(other.y-p.y)*.45
+      }
+      const sig=[p.x,p.z,p.y,p.yaw,p.pitch,dist,camera.aspect,at.sit,at.lie,!!current.partner].join(',')
       if(last!==sig){
         last=sig
-        const d=dist*(camera.aspect<.8?1.11:1)
+        const d=(current.partner?Math.max(2.85,dist):dist)*(camera.aspect<.8?1.11:1)
         const X=Math.sin(p.yaw),Z=Math.cos(p.yaw)
         const base=clamp(.24-p.pitch+.19*at.sit+.28*at.lie,-.055,1.28)
         const clearance=(theta,max)=>{
@@ -483,14 +531,14 @@ export async function loadFamily(pack,scene,audio,cast,initial,pose){
       const mobile=api.sizes[1]>0
       // On a portrait phone share the frame between the reader and the book.
       const spread=reading&&!mobile?((reading.x-p.x)*Math.cos(p.yaw)-(reading.z-p.z)*Math.sin(p.yaw))*clamp((.86-camera.aspect)*.46,0,.19)*innerWidth:0
-      const xOffset=api.sizes[0]*.49+spread,yOffset=mobile?(api.sizes[1]-62)*.49:0
+      const xOffset=api.sizes[0]*.49+spread,yOffset=current.partner?Math.min(innerHeight*.17,(current.talkHeight||220)*.47):mobile?(api.sizes[1]-62)*.49:0
       trackX=damp(trackX,xOffset,22,dt);trackY=damp(trackY,yOffset,22,dt)
       if(Math.abs(trackX-xOffset)<.3)trackX=xOffset
       if(Math.abs(trackY-yOffset)<.3)trackY=yOffset
       camera.position.set(p.x+Math.sin(p.yaw)*h,centre.y+adjustY+Math.sin(pitch)*stop,p.z+Math.cos(p.yaw)*h)
       camera.rotation.set(-pitch,p.yaw,0,'YXZ')
       const lens=54+Math.max(0,1-camera.aspect)*10+Math.min(24,Math.max(0,2.21-stop)*21)
-      const extra=(reading?clamp((.82-camera.aspect)*24,0,12):0)+(wizard?7:0)+(high?7:0)+(gestures.current?.id==='HeartEyes'?5:0)
+      const extra=(current.partner?clamp(3+(1-camera.aspect)*24,0,20):0)+(reading?clamp((.82-camera.aspect)*24,0,12):0)+(wizard?7:0)+(high?7:0)+(gestures.current?.id==='HeartEyes'?5:0)
       const mobileView=mobile?Math.max(15,(wizard?31:22)+Math.min(9,Math.max(0,660-innerHeight)*.04)):0
       wide=landing?extra+mobileView:damp(wide,extra+mobileView,13,dt)
       landing=false
