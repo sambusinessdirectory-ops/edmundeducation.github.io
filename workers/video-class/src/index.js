@@ -110,6 +110,22 @@ async function route(request, env, ctx) {
     return json(request, env, { error: "Origin not allowed" }, 403);
   }
 
+  if (url.pathname === "/v1/trial/listening" && ["GET", "HEAD"].includes(request.method)) {
+    await verifyTrial(request, env, url.searchParams.get("token"), "trial-media");
+    return streamAuthorizedVideo(request, env, {
+      object_key: TRIAL_KEY, content_type: "video/mp4", lesson_id: "listening-trial"
+    }, ctx);
+  }
+  const trial = /^Bearer trial\.(.+)$/i.exec(request.headers.get("Authorization") || "");
+  if (trial) {
+    const claims = await verifyTrial(request, env, trial[1], "trial-session");
+    if (url.pathname === "/v1/student/session") {
+      if (request.method === "GET") return trialSession(request, env, claims);
+      if (["DELETE", "POST"].includes(request.method)) return json(request, env, { ok: true }, 200);
+    }
+    throw new HttpError(403, "Trial access is limited to one video");
+  }
+
   if (url.pathname === "/v1/homework-resources" && request.method === "GET") {
     return listHomeworkResources(request, env);
   }
@@ -412,6 +428,48 @@ async function route(request, env, ctx) {
   return json(request, env, { error: "Not found" }, 404);
 }
 
+// Public trial sessions have no Flashcard identity, course grants or progress rows.
+const TRIAL_NAME = "DSE Listening Trial Video";
+const TRIAL_KEY = "trials/dse-listening/2023-task-1-stereo-20261220.mp4";
+
+// Public trial only. The password itself is never bundled.
+const TRIAL_SALT = "0bb277d9e1d6f4ce726eac249017dabb";
+const TRIAL_VERIFIER = "f4524f19619d4389f0e9b0bf4f430a41c8bd53d7350486d0e5718c0dcc39dcfa";
+
+async function validTrialPassword(password) {
+  const key = await crypto.subtle.importKey("raw", encoder.encode(password), "PBKDF2", false, ["deriveBits"]);
+  const bits = await crypto.subtle.deriveBits({
+    name: "PBKDF2", salt: encoder.encode(TRIAL_SALT), iterations: 100000, hash: "SHA-256"
+  }, key, 256);
+  const bytes = new Uint8Array(bits);
+  let diff = 0;
+  for (let i = 0; i < bytes.length; i++) diff |= bytes[i] ^ parseInt(TRIAL_VERIFIER.slice(i * 2, i * 2 + 2), 16);
+  return diff === 0;
+}
+
+async function verifyTrial(request, env, token, audience) {
+  requireSigningKey(env);
+  const claims = token && token.length <= 2048 && await verifyPlaybackToken(token, env.VIDEO_CLASS_SIGNING_KEY, audience);
+  if (!claims || claims.slug !== "listening-trial") {
+    throw new HttpError(401, "Trial session is invalid or expired");
+  }
+  const fp = await requestFingerprint(request, env);
+  if (claims.uah !== fp.userAgentHash || claims.neth !== fp.networkHash) {
+    throw new HttpError(401, "Trial session does not match this device or network");
+  }
+  return claims;
+}
+
+async function trialSession(request, env, claims) {
+  const key = env.VIDEO_CLASS_SIGNING_KEY;
+  const token = "trial." + await signPlaybackToken(claims, key);
+  const trialMedia = await signPlaybackToken({ ...claims, aud: "trial-media" }, key);
+  return json(request, env, {
+    token, expiresAt: new Date(claims.exp * 1000).toISOString(),
+    student: { name: TRIAL_NAME, trialMedia }
+  }, 200);
+}
+
 async function studentLogin(request, env) {
   await enforceRateLimit(request, env, "STUDENT_LOGIN_RATE_LIMITER", "student-login", 60);
   const body = await readJson(request, 4096);
@@ -432,6 +490,19 @@ async function studentLogin(request, env) {
     throw new HttpError(403, "Security verification is invalid or expired", {
       code: "TURNSTILE_INVALID",
       challengeRequired: true
+    });
+  }
+
+  if (name.toLowerCase() === TRIAL_NAME.toLowerCase()) {
+    if (!await validTrialPassword(password)) {
+      throw new HttpError(401, "Invalid credentials");
+    }
+    const fp = await requestFingerprint(request, env);
+    const iat = Math.floor(Date.now() / 1000);
+    return trialSession(request, env, {
+      v: 1, aud: "trial-session", slug: "listening-trial",
+      sub: crypto.randomUUID(), pid: crypto.randomUUID(), lid: crypto.randomUUID(),
+      uah: fp.userAgentHash, neth: fp.networkHash, iat, exp: iat + PLAYBACK_TOKEN_TTL_SECONDS
     });
   }
 
@@ -2246,6 +2317,10 @@ async function streamVideo(request, env, slug, token, qualityCode, ctx) {
   }
   if (!env.VIDEO_CLASSES) throw new HttpError(503, "Video storage is not configured");
 
+  return streamAuthorizedVideo(request, env, authorization, ctx);
+}
+
+async function streamAuthorizedVideo(request, env, authorization, ctx) {
   const objectKey = safeObjectKey(authorization.object_key);
   if (!objectKey) {
     throw new HttpError(502, "Video metadata is invalid");
@@ -2262,7 +2337,7 @@ async function streamVideo(request, env, slug, token, qualityCode, ctx) {
 
   const expectedBytes = nullablePositiveInteger(authorization.byte_length);
   if (expectedBytes != null && expectedBytes !== head.size) {
-    console.error(`${SERVICE_NAME}: R2/database size mismatch for lesson ${claims.lid}`);
+    console.error(`${SERVICE_NAME}: R2/database size mismatch for lesson ${authorization.lesson_id}`);
     throw new HttpError(503, "Video is temporarily unavailable");
   }
 
@@ -2400,7 +2475,7 @@ async function signPlaybackToken(payload, secret) {
   return `${signingInput}.${base64UrlEncode(new Uint8Array(signature))}`;
 }
 
-async function verifyPlaybackToken(value, secret) {
+async function verifyPlaybackToken(value, secret, audience = "video") {
   const parts = String(value).split(".");
   if (parts.length !== 3 || parts[0] !== "v1") return null;
   try {
@@ -2410,7 +2485,7 @@ async function verifyPlaybackToken(value, secret) {
     if (!valid) return null;
     const payload = JSON.parse(decoder.decode(base64UrlDecode(parts[1])));
     const now = Math.floor(Date.now() / 1000);
-    if (payload?.v !== 1 || payload?.aud !== "video") return null;
+    if (payload?.v !== 1 || payload?.aud !== audience) return null;
     if (!UUID_RE.test(String(payload.sub || "")) || !UUID_RE.test(String(payload.pid || "")) || !UUID_RE.test(String(payload.lid || ""))) return null;
     if (!SLUG_RE.test(String(payload.slug || ""))) return null;
     if (typeof payload.uah !== "string" || typeof payload.neth !== "string") return null;
