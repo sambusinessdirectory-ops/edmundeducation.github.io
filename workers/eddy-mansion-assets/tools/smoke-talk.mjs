@@ -48,6 +48,10 @@ try{
  for(const [width,height] of [[744,1133],[390,844],[844,390]]){
    if(!tablet)break
    await page.setViewportSize({width,height});await wait(460)
+   await page.waitForFunction(([w,h])=>{
+     const c=document.getElementById('world')
+     return c.width===w*2&&c.height===h*2
+   },[width,height],{timeout:6000})
    await shot(width)
    assert.equal(await page.evaluate(()=>document.querySelector('#friendTalk').scrollWidth>document.querySelector('#friendTalk').clientWidth+1),false)
  }

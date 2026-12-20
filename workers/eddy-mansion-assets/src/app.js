@@ -290,10 +290,14 @@ function visitHash(){
    dirty=true;identify()
  }else go(Math.max(0,places.findIndex(p=>p[0]===id)),false)
 }
+let viewportW=0,viewportH=0
 function resize(){
   pace.pause()
   if(!camera||failed)return
-  const w=innerWidth,h=innerHeight
+  // During rotation, mobile browsers can briefly include the outgoing controls
+  // in innerWidth. Use the fixed canvas box after layout and follow its final size.
+  const w=canvas.clientWidth||innerWidth,h=canvas.clientHeight||innerHeight
+  viewportW=w;viewportH=h
   // Only a viewport change can resize the framebuffer. Walk, drag and idle use identical settings.
   const [limit,pixels]=quality==='full'?[2.5,9600000]:quality==='balanced'?[2,3350000]:[1.25,1800000]
   const dpr=Math.min(window.devicePixelRatio||1,limit)
@@ -562,6 +566,11 @@ window.addEventListener('keydown',e=>{
 window.addEventListener('keyup',e=>{keys.delete(e.code)})
 window.addEventListener('blur',release)
 window.addEventListener('resize',resize)
+const viewportWatch=new ResizeObserver(()=>{
+  if(canvas.clientWidth&&canvas.clientHeight&&
+     (viewportW!==canvas.clientWidth||viewportH!==canvas.clientHeight))resize()
+})
+viewportWatch.observe(canvas)
 document.addEventListener('visibilitychange',()=>{release();dirty=true})
 canvas.addEventListener('webglcontextlost',e=>{
  e.preventDefault()
