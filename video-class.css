@@ -2121,25 +2121,21 @@ button:disabled { cursor: wait; opacity: 0.62; }
   opacity: .26;
   text-shadow: 0 1px 2px white;
 }
-.trial-stage {
-  position: relative;
-  width: min(100%, 96vh);
-  aspect-ratio: 4/3;
-  margin: auto;
-  overflow: hidden;
-  border-radius: 12px;
-  background: #111;
+[data-trial-mount] :is(.player-heading,.player-resource-buttons,.player-notice,.clip-rail,
+  [data-previous-video],[data-next-video],[data-pin-clip],[data-open-feedback],
+  .player-select-control:has([data-playback-quality])) { display: none !important; }
+[data-trial-mount] .player-section { margin-top: 12px; }
+[data-trial-mount] [data-trial-zoom] { white-space: nowrap; padding: 0 8px; }
+[data-trial-mount] .protected-player[data-zoomed] video { cursor: grab; touch-action: none; }
+[data-trial-mount] .protected-player[data-zoomed] .mobile-seek-zones { display: none; }
+[data-trial-mount] .protected-player.expanded {
+  position: fixed; inset: 0; width: 100vw; height: 100dvh; max-width: none;
+  z-index: 10000; border-radius: 0;
 }
-.trial-stage video { display: block; width: 100%; height: 100%; object-fit: contain; }
-.trial-stage:fullscreen, .trial-stage.expanded {
-  position: fixed; inset: 0; z-index: 10000; width: 100vw; height: 100dvh; border-radius: 0;
-}
-.trial-stage [data-trial-fullscreen] {
-  position: absolute; top: 8px; right: 8px; z-index: 6; padding: 6px 12px;
-  background: #101828bb; color: white; border: 1px solid #ffffff66;
-  font-size: 13px; border-radius: 8px; cursor: pointer;
-}
-.trial-stage video::-webkit-media-controls-fullscreen-button { display: none; }
+[data-trial-mount] .protected-player video::-webkit-media-controls { display: none !important; }
+[data-trial-mount] .watermark-layer { container-type: inline-size; }
+[data-trial-mount] .watermark-repeat { font-size: clamp(5px, 1.5cqw, 14px); }
+[data-trial-mount] .watermark-main { font-size: clamp(7px, 1.85cqw, 16px); }
 .trial-mode-setting {
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px;
   padding: 14px 16px; background: #fff6ec; border-radius: 12px; margin-top: 18px;

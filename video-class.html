@@ -21,7 +21,7 @@
   <style>.frame-guard body{display:none!important}</style>
   <script src="video-class-frame-guard.js?v=20260810-1"></script>
   <link rel="stylesheet" href="/pwa-ui.css">
-  <link rel="stylesheet" href="video-class.css?v=20261220-wm2">
+  <link rel="stylesheet" href="video-class.css?v=20261220-player4">
   <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
   <script defer src="/pwa-register.js"></script>
 <link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
@@ -154,13 +154,7 @@
     <section data-view="trial" hidden style="max-width:960px;margin:0 auto;width:100%">
       <h1>DSE Listening 試堂</h1>
       <p>2023 · Part A · Task 1　｜　15 分 15 秒　｜　立體聲</p>
-      <div class="trial-stage" data-trial-stage>
-        <video data-trial-player controls controlslist="nodownload nofullscreen noremoteplayback"
-          disablepictureinpicture disableremoteplayback playsinline crossorigin="anonymous"
-          preload="metadata" aria-label="DSE Listening 2023 Task 1"></video>
-        <button type="button" data-trial-fullscreen>全螢幕</button>
-      </div>
-      <p data-trial-error hidden role="alert">播放連結已失效或網絡中斷，請重新登入。</p>
+      <div data-trial-mount></div>
     </section>
 
     <section class="student-view" data-view="student" hidden>
@@ -437,6 +431,7 @@
                     <option value="max" selected>Max（最高畫質）</option>
                   </select>
                 </label>
+                <button type="button" data-trial-zoom hidden title="放大後可拖動畫面">放大 1×</button>
                 <button type="button" data-theatre-mode aria-label="切換劇院模式" aria-pressed="false"><span aria-hidden="true">▭</span><span class="control-label">劇院</span></button>
                 <button type="button" data-fullscreen aria-label="全螢幕播放"><span aria-hidden="true">⛶</span></button>
               </div>
@@ -979,7 +974,7 @@
   <script defer src="supabase-config.js"></script>
   <script src="eddy-global-dialogues.js?v=20261027-homeonly1"></script><script defer src="shared-system-nav.js?v=20261128-no-transition3"></script>
   <script defer src="video-class-zip.js?v=20260812-1"></script>
-  <script defer src="video-class.js?v=20261220-wm3"></script>
+  <script defer src="video-class.js?v=20261220-player4"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
 </body>
 </html>
