@@ -513,3 +513,44 @@ test("R2 batch deletion helper uses the service limit and is a no-op for an empt
   assert.deepEqual(calls.map(batch => batch.length), [1000, 1000, 1]);
   assert.deepEqual(calls.flat(), keys);
 });
+
+test("listening trial isolates sessions and only streams the fixed object", async () => {
+  const env = makeEnv(makeBucket({
+    head: async key => {
+      assert.equal(key, "trials/dse-listening/2023-task-1-stereo-20261220.mp4");
+      return { size: 100 };
+    },
+    get: async (key, options) => ({ body: new Uint8Array(options.range.length) })
+  }));
+  // Replace the public verifier with a fixture without committing the login.
+  const source = await readFile(new URL("../src/index.js", import.meta.url), "utf8");
+  const salt = source.match(/const TRIAL_SALT = "([a-f0-9]+)"/)[1];
+  const { pbkdf2Sync } = await import("node:crypto");
+  const fixture = pbkdf2Sync("test-only", salt, 100000, 32, "sha256").toString("hex");
+  const moduleText = source.replace(/const TRIAL_VERIFIER = "[a-f0-9]+"/, 'const TRIAL_VERIFIER = "' + fixture + '"');
+  const { default: worker } = await import("data:text/javascript;base64," + Buffer.from(moduleText).toString("base64"));
+  env.STUDENT_LOGIN_RATE_LIMITER = { limit: async () => ({ success: true }) };
+  const login = password => worker.fetch(request("/v1/student/login", "POST", "", {
+    username: "DSE Listening Trial Video", password
+  }), env);
+  assert.equal((await login("wrong")).status, 401);
+  const a = await (await login("test-only")).json();
+  const b = await (await login("test-only")).json();
+  assert.ok(a.token);
+  assert.notEqual(a.token, b.token);
+  for (const { token } of [a, b]) {
+    assert.equal((await worker.fetch(request("/v1/student/session", "GET", token), env)).status, 200);
+    for (const path of ["lessons", "analytics", "playback/grant", "playback/heartbeat", "admin/students"]) {
+      assert.equal((await worker.fetch(request("/v1/" + path, path.startsWith("playback") ? "POST" : "GET", token), env)).status, 403);
+    }
+  }
+  const stream = token => {
+    const req = request("/v1/trial/listening?token=" + token, "GET", "");
+    req.headers.set("Range", "bytes=25-49");
+    return worker.fetch(req, env);
+  };
+  assert.equal((await stream(a.token.slice(6))).status, 401);
+  const res = await stream(a.student.trialMedia);
+  assert.equal(res.status, 206);
+  assert.equal(res.headers.get("Content-Range"), "bytes 25-49/100");
+});

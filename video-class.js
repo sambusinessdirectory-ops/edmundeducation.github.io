@@ -592,7 +592,18 @@
     elements.connection.textContent = label;
   }
 
+  const trialPlayer = document.querySelector("[data-trial-player]");
+  const trialError = document.querySelector("[data-trial-error]");
+  trialPlayer?.addEventListener("error", () => {
+    if (trialPlayer.hasAttribute("src")) trialError.hidden = false;
+  });
+
   function showView(name) {
+    if (name !== "trial" && trialPlayer?.hasAttribute("src")) {
+      trialPlayer.pause();
+      trialPlayer.removeAttribute("src");
+      trialPlayer.load();
+    }
     elements.views.forEach(view => { view.hidden = view.dataset.view !== name; });
     document.body.dataset.portalView = name;
     window.scrollTo({ top: 0, behavior: "auto" });
@@ -631,6 +642,7 @@
     return {
       id: String(profile.id || profile.studentId || profile.student_id || ""),
       name: String(profile.name || profile.username || profile.displayName || profile.display_name || (role === "admin" ? "管理員" : "學生")),
+      trialMedia: String(profile.trialMedia || ""),
       videoKey: String(profile.videoKey || profile.video_key || ""),
       enabled: profile.enabled !== false && profile.accessEnabled !== false && profile.access_enabled !== false,
       courseCodes: courseCodes.map(String),
@@ -1180,6 +1192,14 @@
     state.courses = COURSE_CATALOG.map(course => ({ ...course, entitled: false, lessonCount: 0 }));
     resetDashboardExpansion();
     setHeaderIdentity("student", session.profile);
+    if (session.profile.trialMedia) {
+      if (elements.studentNav) elements.studentNav.hidden = true;
+      suspendStudentInactivity();
+      showView("trial");
+      trialError.hidden = true;
+      trialPlayer.src = apiBase + "/v1/trial/listening?token=" + encodeURIComponent(session.profile.trialMedia);
+      return;
+    }
     elements.studentGreeting.textContent = session.profile.name || "你好";
     elements.studentKey.textContent = session.profile.videoKey || "尚未派發";
     showView("student");
@@ -1276,6 +1296,7 @@
   }
 
   function resetStudentInactivity() {
+    if (state.studentSession?.profile?.trialMedia) return;
     if (state.role !== "student" || !state.studentSession?.token || state.isLoggingOut) return;
     suspendStudentInactivity();
     if (state.playback && !elements.video.paused && !elements.video.ended) return;
