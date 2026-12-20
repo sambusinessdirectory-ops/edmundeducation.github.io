@@ -592,19 +592,7 @@
     elements.connection.textContent = label;
   }
 
-  const trialMount = document.querySelector("[data-trial-mount]");
-  const trialZoom = document.querySelector("[data-trial-zoom]");
-  const playerHome = document.createComment("standard lesson player");
-  elements.playerSection.before(playerHome);
-
   function showView(name) {
-    if (name !== "trial" && trialMount.contains(elements.playerSection)) {
-      if (document.fullscreenElement === elements.player) void document.exitFullscreen();
-      elements.player.classList.remove("expanded");
-      resetTrialZoom();
-      trialZoom.hidden = true;
-      playerHome.after(elements.playerSection);
-    }
     elements.views.forEach(view => { view.hidden = view.dataset.view !== name; });
     document.body.dataset.portalView = name;
     window.scrollTo({ top: 0, behavior: "auto" });
@@ -643,6 +631,7 @@
     return {
       id: String(profile.id || profile.studentId || profile.student_id || ""),
       name: String(profile.name || profile.username || profile.displayName || profile.display_name || (role === "admin" ? "管理員" : "學生")),
+      sharedAccess: profile.sharedAccess === true || Boolean(profile.trialMedia),
       trialMedia: String(profile.trialMedia || ""),
       sessionCode: String(profile.sessionCode || ""),
       watermarkMode: profile.watermarkMode === "gray" ? "gray" : "white",
@@ -684,6 +673,11 @@
   function clearSession(role) {
     removeStorage(STORAGE_KEYS[role]);
     if (role === "student") {
+      if (sharedAccess()) {
+        removeStorage(PERSONAL_KEY);
+        document.body.removeAttribute("data-shared-access");
+        elements.noteContent.value = "";
+      }
       revokeThumbnailUrls();
       state.studentSession = null;
       state.lessons = [];
@@ -1195,20 +1189,19 @@
     state.courses = COURSE_CATALOG.map(course => ({ ...course, entitled: false, lessonCount: 0 }));
     resetDashboardExpansion();
     setHeaderIdentity("student", session.profile);
-    if (session.profile.trialMedia) {
-      if (elements.studentNav) elements.studentNav.hidden = true;
-      suspendStudentInactivity();
-      showView("trial");
-      trialMount.append(elements.playerSection);
-      trialZoom.hidden = false;
-      await startPlayback({ id: "listening-trial", title: "DSE Listening 試堂", viewCount: 0, clips: [] });
-      return;
-    }
+    document.body.toggleAttribute("data-shared-access", session.profile.sharedAccess);
+    document.querySelector(".course-selector-heading p:last-child").textContent = session.profile.sharedAccess
+      ? "選擇試堂課程，隨時從上方選單返回。"
+      : "九類課程一覽；你可進入已獲授權的課程，並隨時從上方選單返回這裡。";
     elements.studentGreeting.textContent = session.profile.name || "你好";
     elements.studentKey.textContent = session.profile.videoKey || "尚未派發";
     showView("student");
     resetStudentInactivity();
     await loadLessons();
+    if (session.profile.sharedAccess && state.lessons.length === 1) {
+      await openLesson(state.lessons[0]);
+      return;
+    }
     void loadAnalytics();
     const openedHomeworkTarget = await openRequestedHomeworkTarget();
     if (!openedHomeworkTarget) showStudentPage("courses");
@@ -1300,7 +1293,7 @@
   }
 
   function resetStudentInactivity() {
-    if (state.studentSession?.profile?.trialMedia) return;
+    if (sharedAccess()) return;
     if (state.role !== "student" || !state.studentSession?.token || state.isLoggingOut) return;
     suspendStudentInactivity();
     if (state.playback && !elements.video.paused && !elements.video.ended) return;
@@ -1447,8 +1440,31 @@
     return hours ? `${hours}:${String(minutes).padStart(2, "0")}:${String(secs).padStart(2, "0")}` : `${minutes}:${String(secs).padStart(2, "0")}`;
   }
 
+  // Public logins share a video entitlement, but never a notebook. Persist
+  // only personal edits in this tab, keyed to the current sign-in.
+  const PERSONAL_KEY = "edmund-video-class-session-edits";
+  function sharedAccess() {
+    return state.studentSession?.profile?.sharedAccess === true;
+  }
+
+  function sessionEdits() {
+    if (!sharedAccess()) return null;
+    const saved = readStorage(PERSONAL_KEY);
+    return saved?.owner === state.studentSession.token ? saved : null;
+  }
+
+  function saveSessionEdits() {
+    if (!sharedAccess()) return;
+    const lessons = state.lessons.map(({id, note, noteUpdatedAt, clips, bookmarked, playlistIds, feedback}) =>
+      ({id, note, noteUpdatedAt, clips, bookmarked, playlistIds, feedback}));
+    if (!writeStorage(PERSONAL_KEY, {owner: state.studentSession.token, lessons, playlists: state.playlists})) {
+      showToast("瀏覽器未能保留本次修改，重新載入後將會清除。", "error");
+    }
+  }
+
   function normalizeLesson(value, index) {
-    const lesson = value && typeof value === "object" ? value : {};
+    const edits = sessionEdits()?.lessons?.find(item => item.id === value?.id);
+    const lesson = { ...value, ...edits };
     const progress = lesson.progress && typeof lesson.progress === "object" ? lesson.progress : {};
     const course = lesson.course && typeof lesson.course === "object" ? lesson.course : {};
     const noteValue = lesson.note && typeof lesson.note === "object" ? (lesson.note.text ?? lesson.note.note ?? lesson.note.content ?? "") : (lesson.note ?? lesson.noteText ?? lesson.note_text ?? "");
@@ -1843,6 +1859,7 @@
   }
 
   async function loadAnalytics() {
+    if (sharedAccess()) return;
     if (!state.studentSession?.token) return;
     const token = state.studentSession.token;
     const generation = ++state.analyticsGeneration;
@@ -1940,7 +1957,12 @@
       if (append) parameters.set("cursor", state.studentLessonsCursor);
       if (normalizedCourse) parameters.set("course", normalizedCourse);
       if (normalizedQuery) parameters.set("q", normalizedQuery);
-      const payload = await apiRequest(`/v1/lessons?${parameters}`, { token });
+      const payload = state.studentSession.profile.trialMedia ? {
+        courses: [{ code: "dse", title: "DSE Listening 試堂", lessonCount: 1, description: "2023 · Part A · Task 1" }],
+        lessons: [{ id: "listening-trial", title: "DSE Listening 2023 · Part A · Task 1", courseCode: "dse",
+          description: "立體聲 ｜ 試堂期間的筆記、書籤、播放列表、片段及評分只保留至本次登出。", durationSeconds: 915 }],
+        totalCount: 1, totalDurationSeconds: 915
+      } : await apiRequest(`/v1/lessons?${parameters}`, { token });
       if (generation !== state.lessonLoadGeneration || token !== state.studentSession?.token) return;
       const value = unwrap(payload);
       const rows = Array.isArray(value) ? value : (value?.lessons || value?.items || []);
@@ -1950,7 +1972,7 @@
       state.lessons = [...lessonById.values()].sort(compareLessons);
       if (!append) {
         state.libraryRandomOrder.clear();
-        state.playlists = (Array.isArray(value?.playlists) ? value.playlists : []).map(normalizePlaylist).filter(playlist => playlist.id);
+        state.playlists = sessionEdits()?.playlists || (Array.isArray(value?.playlists) ? value.playlists : []).map(normalizePlaylist).filter(playlist => playlist.id);
         state.officialPlaylists = (Array.isArray(value?.officialPlaylists || value?.official_playlists) ? (value.officialPlaylists || value.official_playlists) : []).map(normalizeOfficialPlaylist).filter(playlist => playlist.id);
         const officialOrder = value?.officialPlaylistOrder || value?.official_playlist_order || {};
         state.officialSeriesOrderMode = String(officialOrder.mode || officialOrder.orderMode || officialOrder.order_mode || "manual") === "random" ? "random" : "manual";
@@ -1970,7 +1992,8 @@
       const returnedCourses = Array.isArray(value?.courses) ? value.courses.map(normalizeCourse) : [];
       const byId = new Map(returnedCourses.map(course => [course.id, course]));
       const profileCodes = new Set((state.studentSession.profile.courseCodes || []).map(code => String(code).toLowerCase()));
-      state.courses = COURSE_CATALOG.map((catalogCourse, index) => {
+      const catalog = sharedAccess() ? returnedCourses : COURSE_CATALOG;
+      state.courses = catalog.map((catalogCourse, index) => {
         const returned = byId.get(catalogCourse.id);
         const lessonCount = state.lessons.filter(lesson => lesson.courseCodes.includes(catalogCourse.id)).length;
         return {
@@ -2007,6 +2030,7 @@
   }
 
   async function loadStudentCollection(view, playlistId = "") {
+    if (sharedAccess()) return;
     if (!state.studentSession?.token || !["bookmarks", "notes", "playlist", "official"].includes(view)) return;
     const loadKey = `${view}:${playlistId}`;
     if (state.studentCollectionLoads.has(loadKey)) return;
@@ -2417,6 +2441,11 @@
       && lessonSearchText(lesson).includes(normalizedQuery));
     state.lessonSearchResults = localResults;
     state.lessonSearchResultCount = localResults.length;
+    if (sharedAccess()) {
+      state.lessonSearchLoading = false;
+      renderLessonSearchResults();
+      return;
+    }
     state.lessonSearchLoading = true;
     renderLessonSearchResults();
 
@@ -2641,12 +2670,13 @@
     const bookmarked = !lesson.bookmarked;
     button.disabled = true;
     try {
-      await apiRequest(`/v1/lessons/${encodeURIComponent(lesson.id)}/bookmark`, {
+      if (!sharedAccess()) await apiRequest(`/v1/lessons/${encodeURIComponent(lesson.id)}/bookmark`, {
         method: "PATCH",
         token: state.studentSession.token,
         body: { bookmarked }
       });
       lesson.bookmarked = bookmarked;
+      saveSessionEdits();
       renderLessons();
       renderBookmarks();
       showToast(bookmarked ? "已加入我的書籤。" : "已從書籤移除。", "success");
@@ -2823,7 +2853,7 @@
     elements.createPlaylistInline.disabled = true;
     elements.playlistStatus.textContent = "正在建立播放列表⋯";
     try {
-      const payload = await apiRequest("/v1/playlists", {
+      const payload = sharedAccess() ? { id: crypto.randomUUID(), name } : await apiRequest("/v1/playlists", {
         method: "POST",
         token: state.studentSession.token,
         body: { name }
@@ -2831,6 +2861,7 @@
       const playlist = normalizePlaylist(unwrap(payload)?.playlist || unwrap(payload));
       if (!playlist.id) throw new ApiError("未能建立播放列表。", 0, "INVALID_PLAYLIST");
       state.playlists.push(playlist);
+      saveSessionEdits();
       state.selectedPlaylistId = playlist.id;
       elements.newPlaylistName.value = "";
       renderPlaylists();
@@ -2860,7 +2891,7 @@
     elements.playlistChooserForm.querySelectorAll("input, button").forEach(control => { control.disabled = true; });
     elements.playlistStatus.textContent = "正在儲存播放列表⋯";
     try {
-      await Promise.all(changes.map(playlist => apiRequest(`/v1/playlists/${encodeURIComponent(playlist.id)}/lessons/${encodeURIComponent(lesson.id)}`, {
+      if (!sharedAccess()) await Promise.all(changes.map(playlist => apiRequest(`/v1/playlists/${encodeURIComponent(playlist.id)}/lessons/${encodeURIComponent(lesson.id)}`, {
         method: desired.has(playlist.id) ? "PUT" : "DELETE",
         token: state.studentSession.token
       })));
@@ -2869,6 +2900,7 @@
         playlist.lessonIds = playlist.lessonIds.filter(id => id !== lesson.id);
         if (desired.has(playlist.id)) playlist.lessonIds.push(lesson.id);
       });
+      saveSessionEdits();
       closePlaylistDialog();
       renderLessons();
       renderPlaylists();
@@ -2889,12 +2921,13 @@
     if (!window.confirm(`確定刪除播放列表「${playlist.name}」？影片本身及觀看進度不會被刪除。`)) return;
     elements.deletePlaylist.disabled = true;
     try {
-      await apiRequest(`/v1/playlists/${encodeURIComponent(playlist.id)}`, {
+      if (!sharedAccess()) await apiRequest(`/v1/playlists/${encodeURIComponent(playlist.id)}`, {
         method: "DELETE",
         token: state.studentSession.token
       });
       state.playlists = state.playlists.filter(item => item.id !== playlist.id);
       state.lessons.forEach(lesson => { lesson.playlistIds = lesson.playlistIds.filter(id => id !== playlist.id); });
+      saveSessionEdits();
       state.selectedPlaylistId = state.playlists[0]?.id || "";
       renderLessons();
       renderPlaylists();
@@ -2915,7 +2948,7 @@
     elements.playlistRemoveSelected.disabled = true;
     elements.playlistSelectToggle.disabled = true;
     try {
-      await Promise.all(lessonIds.map(lessonId => apiRequest(`/v1/playlists/${encodeURIComponent(playlist.id)}/lessons/${encodeURIComponent(lessonId)}`, {
+      if (!sharedAccess()) await Promise.all(lessonIds.map(lessonId => apiRequest(`/v1/playlists/${encodeURIComponent(playlist.id)}/lessons/${encodeURIComponent(lessonId)}`, {
         method: "DELETE",
         token: state.studentSession.token
       })));
@@ -2924,6 +2957,7 @@
       state.lessons.forEach(lesson => {
         if (removed.has(lesson.id)) lesson.playlistIds = lesson.playlistIds.filter(id => id !== playlist.id);
       });
+      saveSessionEdits();
       resetPlaylistSelection();
       renderLessons();
       renderBookmarks();
@@ -3079,7 +3113,7 @@
     const saveButton = elements.noteForm.querySelector("[data-save-note]");
     if (saveButton) saveButton.disabled = true;
     try {
-      const payload = await apiRequest(`/v1/lessons/${encodeURIComponent(lesson.id)}/note`, {
+      const payload = sharedAccess() ? { note: text } : await apiRequest(`/v1/lessons/${encodeURIComponent(lesson.id)}/note`, {
         method: "PUT",
         token: state.studentSession.token,
         body: { note: text }
@@ -3088,6 +3122,7 @@
       const returnedNote = value.note && typeof value.note === "object" ? (value.note.text ?? value.note.note ?? value.note.content) : (value.text ?? value.note);
       lesson.note = String(returnedNote ?? text);
       lesson.noteUpdatedAt = String(value.updatedAt || value.updated_at || value.note?.updatedAt || value.note?.updated_at || new Date().toISOString());
+      saveSessionEdits();
       renderNotes();
       closeNoteDialog(true, { restoreFocus: false });
       elements.openNote?.focus({ preventScroll: true });
@@ -3225,7 +3260,7 @@
     });
     elements.playbackQuality.value = state.playback.activeQuality;
     elements.playbackQuality.disabled = sources.size <= 1;
-    elements.playbackQuality.title = sources.has("1080p") ? "選擇影片畫質" : "原片最高為 720p，因此不會虛假放大至 1080p";
+    elements.playbackQuality.title = sources.size > 1 ? "選擇影片畫質" : "此影片只提供一種畫質";
   }
 
   function switchPlaybackQuality(qualityCode) {
@@ -3348,12 +3383,13 @@
     if (!window.confirm(`確定刪除「${label}」？`)) return;
     button.disabled = true;
     try {
-      await apiRequest(`/v1/clips/${encodeURIComponent(clip.id)}`, {
+      if (!sharedAccess()) await apiRequest(`/v1/clips/${encodeURIComponent(clip.id)}`, {
         method: "DELETE",
         token: state.studentSession.token
       });
       if (state.activeLesson?.id !== lesson.id) return;
       lesson.clips = lesson.clips.filter(item => item.id !== clip.id);
+      saveSessionEdits();
       renderClips();
       showToast("精彩片段已刪除。", "success");
     } catch (error) {
@@ -3426,7 +3462,10 @@
     elements.clipStatus.textContent = "正在儲存精彩片段⋯";
     elements.clipStatus.dataset.state = "success";
     try {
-      const payload = await apiRequest(`/v1/lessons/${encodeURIComponent(lesson.id)}/clips`, {
+      const payload = sharedAccess() ? {
+        id: crypto.randomUUID(), lessonId: lesson.id, positionSeconds: state.clipPosition,
+        title: String(title || "").trim(), clipNumber: lesson.clips.length + 1, createdAt: new Date().toISOString()
+      } : await apiRequest(`/v1/lessons/${encodeURIComponent(lesson.id)}/clips`, {
         method: "POST",
         token: state.studentSession.token,
         body: { positionSeconds: state.clipPosition, title: String(title || "").trim() }
@@ -3434,6 +3473,7 @@
       const clip = normalizeClip(unwrap(payload)?.clip || unwrap(payload));
       if (!clip.id) throw new ApiError("未能儲存精彩片段。", 0, "INVALID_CLIP");
       lesson.clips = [...lesson.clips.filter(item => item.id !== clip.id), clip].sort((a, b) => a.positionSeconds - b.positionSeconds);
+      saveSessionEdits();
       renderClips();
       cancelClipCreation({ resume: true });
       showToast(`已儲存「${clip.title || `Clip ${clip.clipNumber || lesson.clips.length}`}」。`, "success");
@@ -3544,15 +3584,16 @@
     elements.feedbackStatus.textContent = "正在儲存評分⋯";
     elements.feedbackStatus.dataset.state = "";
     try {
-      const payload = await apiRequest(`/v1/lessons/${encodeURIComponent(lesson.id)}/feedback`, {
+      const payload = state.studentSession.profile.trialMedia ? values : await apiRequest(`/v1/lessons/${encodeURIComponent(lesson.id)}/feedback`, {
         method: "PUT",
         token: state.studentSession.token,
         body: values
       });
       if (generation !== state.feedbackSaveGeneration || state.activeLesson?.id !== lesson.id) return;
       lesson.feedback = normalizeLessonFeedback(unwrap(payload)?.feedback || unwrap(payload));
+      saveSessionEdits();
       configureFeedbackForm(lesson);
-      elements.feedbackStatus.textContent = "評分已儲存；你可隨時更改。";
+      elements.feedbackStatus.textContent = state.studentSession.profile.trialMedia ? "此評分只保留於本次試堂，未傳送給老師。" : "評分已儲存；你可隨時更改。";
       elements.feedbackStatus.dataset.state = "success";
     } catch (error) {
       if (generation !== state.feedbackSaveGeneration) return;
@@ -3572,10 +3613,12 @@
   // The shared player consumes the trial's signed media URL without opening
   // a paid playback session or writing student progress.
   function trialGrant(profile) {
+    const videoUrl = apiBase + "/v1/trial/listening?token=" + encodeURIComponent(profile.trialMedia);
     return {
+      sources: [{ url: videoUrl, qualityCode: "max", height: 1200, isDefault: true }],
       playbackToken: profile.trialMedia,
       playbackSessionId: profile.sessionCode,
-      videoUrl: apiBase + "/v1/trial/listening?token=" + encodeURIComponent(profile.trialMedia),
+      videoUrl,
       watermark: { videoKey: profile.videoKey, sessionCode: profile.sessionCode, mode: profile.watermarkMode }
     };
   }
@@ -3602,7 +3645,7 @@
     state.qualitySwitch = null;
     elements.playerTitle.textContent = lesson.title;
     elements.playerDescription.textContent = lesson.description || "";
-    elements.playerViewCount.textContent = `觀看次數：${lesson.viewCount.toLocaleString("zh-HK")}`;
+    elements.playerViewCount.textContent = sharedAccess() ? "" : `觀看次數：${lesson.viewCount.toLocaleString("zh-HK")}`;
     elements.playerSection.hidden = false;
     elements.playerError.hidden = true;
     elements.playerError.classList.remove("private-video-message");
@@ -3722,12 +3765,8 @@
         second: "2-digit",
         hour12: false
       }).format(new Date());
-      if (trial) {
-        elements.watermarkMain.textContent = `${playback.videoKey} · ${playback.sessionCode} · ${timestamp}`;
-      } else {
-        if (state.playback !== playback) return;
-        elements.watermarkMain.textContent = `${state.playback.videoKey} · ${state.playback.sessionCode} · ${timestamp}`;
-      }
+      if (state.playback !== playback) return;
+      elements.watermarkMain.textContent = `${state.playback.videoKey} · ${state.playback.sessionCode} · ${timestamp}`;
       const repeatText = `${playback.videoKey} · ${playback.sessionCode}`;
       elements.watermarkRepeats.forEach(item => { item.textContent = repeatText; });
     };
@@ -3786,14 +3825,14 @@
   }
 
   function beginHeartbeat() {
-    if (state.studentSession?.profile?.trialMedia) return;
+    if (sharedAccess()) return;
     window.clearInterval(state.heartbeatTimer);
     if (window.EdmundIdleBreak?.isPaused?.()) return;
     state.heartbeatTimer = window.setInterval(() => sendHeartbeat("heartbeat"), heartbeatIntervalMs);
   }
 
   async function sendHeartbeat(eventType = "heartbeat", keepalive = false) {
-    if (state.studentSession?.profile?.trialMedia) return;
+    if (sharedAccess()) return;
     if (window.EdmundIdleBreak?.isPaused?.() && !["pause", "close", "pagehide", "hidden"].includes(eventType)) return;
     if (!state.studentSession?.token || !state.activeLesson || !state.playback || state.heartbeatInFlight) return;
     const lesson = state.activeLesson;
@@ -3819,7 +3858,7 @@
       if (qualifiesAsView && !playback.viewCountRecorded && state.playback === playback && state.activeLesson === lesson) {
         playback.viewCountRecorded = true;
         lesson.viewCount += 1;
-        elements.playerViewCount.textContent = `觀看次數：${lesson.viewCount.toLocaleString("zh-HK")}`;
+        elements.playerViewCount.textContent = sharedAccess() ? "" : `觀看次數：${lesson.viewCount.toLocaleString("zh-HK")}`;
       }
     } catch (error) {
       if (error.status === 401) handleExpiredSession("student");
@@ -3877,6 +3916,8 @@
     state.playback = null;
     state.activeLesson = null;
     elements.player.removeAttribute("data-playback-ready");
+    elements.player.classList.remove("expanded");
+    elements.watermarkLayer.style.removeProperty("inset");
     elements.player.style.removeProperty("--video-aspect");
     elements.player.style.removeProperty("--video-fit-width");
     window.clearTimeout(state.mobileTapTimer);
@@ -3898,7 +3939,7 @@
     if (hideSection) {
       elements.playerSection.hidden = true;
       setTheatreMode(false);
-      if (state.role === "student" && !state.studentSession?.profile?.trialMedia && saveProgress && !state.isLoggingOut) {
+      if (state.role === "student" && !sharedAccess() && saveProgress && !state.isLoggingOut) {
         void loadLessons();
         if (progressSave) void Promise.resolve(progressSave).finally(() => loadAnalytics());
         else void loadAnalytics();
@@ -4200,27 +4241,13 @@
     }
   }
 
-  const zoom = { scale: 1, x: 0, y: 0, drag: null };
-  function resetTrialZoom() {
-    Object.assign(zoom, { scale: 1, x: 0, y: 0, drag: null });
-    elements.player.removeAttribute("data-zoomed");
-    elements.video.style.removeProperty("transform");
-    elements.watermarkLayer.style.removeProperty("inset");
-    trialZoom.textContent = "放大 1×";
-  }
-
-  function fitTrialPicture() {
-    if (!trialMount.contains(elements.playerSection)) return;
+  function fitWatermarkToPicture() {
+    if (!state.playback || elements.playerSection.hidden) return;
     const box = elements.player.getBoundingClientRect();
-    if (!box.width || !box.height) return;
-    const ratio = elements.video.videoWidth / elements.video.videoHeight || 4 / 3;
-    const w = Math.min(box.width, box.height * ratio) * zoom.scale;
+    if (!box.width || !box.height || !elements.video.videoHeight) return;
+    const ratio = elements.video.videoWidth / elements.video.videoHeight;
+    const w = Math.min(box.width, box.height * ratio);
     const h = w / ratio;
-    const dx = Math.max(0, (w - box.width) / 2);
-    const dy = Math.max(0, (h - box.height) / 2);
-    zoom.x = Math.max(-dx, Math.min(dx, zoom.x));
-    zoom.y = Math.max(-dy, Math.min(dy, zoom.y));
-    elements.video.style.transform = `translate(${zoom.x}px,${zoom.y}px) scale(${zoom.scale})`;
     // Anchor the marks to the visible picture, excluding black bars and
     // areas outside the viewport when the browser is pinch-zoomed.
     const viewport = window.visualViewport;
@@ -4233,32 +4260,14 @@
     elements.watermarkLayer.style.inset = bounds.map(n => n + "px").join(" ");
   }
 
-  trialZoom.addEventListener("click", () => {
-    zoom.scale = ({ 1: 1.5, 1.5: 2, 2: 3, 3: 1 })[zoom.scale];
-    elements.player.toggleAttribute("data-zoomed", zoom.scale > 1);
-    trialZoom.textContent = zoom.scale === 3 ? "重設 3×" : "放大 " + zoom.scale + "×";
-    fitTrialPicture();
-    showControlsTemporarily();
-  });
-  elements.video.addEventListener("pointerdown", event => {
-    if (zoom.scale === 1 || !event.isPrimary) return;
-    zoom.drag = { id: event.pointerId, x: event.clientX - zoom.x, y: event.clientY - zoom.y };
-    elements.video.setPointerCapture(event.pointerId);
-  });
-  elements.video.addEventListener("pointermove", event => {
-    if (zoom.drag?.id !== event.pointerId) return;
-    zoom.x = event.clientX - zoom.drag.x;
-    zoom.y = event.clientY - zoom.drag.y;
-    fitTrialPicture();
-  });
-  elements.video.addEventListener("lostpointercapture", () => { zoom.drag = null; });
   elements.video.addEventListener("webkitbeginfullscreen", () => {
-    if (trialMount.contains(elements.playerSection)) elements.video.webkitExitFullscreen?.();
+    if (state.playback?.watermarkEnabled) elements.video.webkitExitFullscreen?.();
   });
-  new ResizeObserver(fitTrialPicture).observe(elements.player);
-  window.visualViewport?.addEventListener("resize", fitTrialPicture);
-  window.visualViewport?.addEventListener("scroll", fitTrialPicture);
-  window.addEventListener("scroll", fitTrialPicture, { passive: true });
+  new ResizeObserver(fitWatermarkToPicture).observe(elements.player);
+  elements.video.addEventListener("loadedmetadata", fitWatermarkToPicture);
+  window.visualViewport?.addEventListener("resize", fitWatermarkToPicture);
+  window.visualViewport?.addEventListener("scroll", fitWatermarkToPicture);
+  window.addEventListener("scroll", fitWatermarkToPicture, { passive: true });
 
   async function toggleFullscreen() {
     if (elements.player.classList.contains("expanded")) {
@@ -4270,7 +4279,7 @@
       else if (elements.player.requestFullscreen) await elements.player.requestFullscreen();
       else throw new Error("FULLSCREEN_UNAVAILABLE");
     } catch {
-      if (trialMount.contains(elements.playerSection)) {
+      if (state.playback) {
         setTheatreMode(false);
         elements.player.classList.add("expanded");
       } else showToast("此瀏覽器不支援安全全螢幕模式。", "error");
@@ -4486,13 +4495,8 @@
       window.clearInterval(state.heartbeatTimer);
       void sendHeartbeat("ended");
       resetStudentInactivity();
-      if (state.studentSession?.profile?.trialMedia) {
-        elements.player.dataset.controlsHidden = "false";
-        elements.centrePlay.hidden = false;
-        return;
-      }
       showFeedbackOverlay({ pause: false });
-      showToast("課堂播放完畢，進度已儲存。", "success");
+      if (!sharedAccess()) showToast("課堂播放完畢，進度已儲存。", "success");
     });
     elements.video.addEventListener("volumechange", updateMuteControl);
     elements.video.addEventListener("error", () => {
@@ -4528,7 +4532,7 @@
       if (!elements.video.paused && !elements.player.contains(document.activeElement)) elements.player.dataset.controlsHidden = "true";
     });
     elements.player.addEventListener("keydown", handlePlayerKeydown);
-    elements.video.addEventListener("click", () => { if (zoom.scale === 1) void togglePlayback(); });
+    elements.video.addEventListener("click", () => void togglePlayback());
     elements.mobileSeekZones.forEach(zone => {
       zone.addEventListener("pointerup", handleMobileSeekPointer);
       zone.addEventListener("click", event => event.preventDefault());
