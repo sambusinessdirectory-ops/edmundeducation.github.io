@@ -520,7 +520,7 @@ test("listening trial isolates sessions and only streams the fixed object", asyn
       assert.equal(key, "trials/dse-listening/2023-task-1-stereo-20261220.mp4");
       return { size: 100 };
     },
-    get: async (key, options) => ({ body: new Uint8Array(options.range.length) })
+    get: async (key, options) => key.startsWith("settings/") ? null : ({ body: new Uint8Array(options.range.length) })
   }));
   // Replace the public verifier with a fixture without committing the login.
   const source = await readFile(new URL("../src/index.js", import.meta.url), "utf8");
@@ -537,6 +537,8 @@ test("listening trial isolates sessions and only streams the fixed object", asyn
   const a = await (await login("test-only")).json();
   const b = await (await login("test-only")).json();
   assert.ok(a.token);
+  assert.equal(a.student.watermarkMode, "gray");
+  assert.notEqual(a.student.sessionCode, b.student.sessionCode);
   assert.notEqual(a.token, b.token);
   for (const { token } of [a, b]) {
     assert.equal((await worker.fetch(request("/v1/student/session", "GET", token), env)).status, 200);
@@ -553,4 +555,38 @@ test("listening trial isolates sessions and only streams the fixed object", asyn
   const res = await stream(a.student.trialMedia);
   assert.equal(res.status, 206);
   assert.equal(res.headers.get("Content-Range"), "bytes 25-49/100");
+});
+
+test("only admins set persistent, independent trial and regular lesson colours", async () => {
+  let data;
+  const env = makeEnv(makeBucket({
+    get: async () => data && ({ etag: "tag", json: async () => JSON.parse(data) }),
+    put: async (key, body, options) => {
+      assert.equal(key, "settings/video-watermarks-v1.json");
+      assert.deepEqual(options.onlyIf, data ? { etagMatches: "tag" } : { etagDoesNotMatch: "*" });
+      data = body;
+      return { etag: "tag" };
+    }
+  }));
+  const save = (id, mode, token = ADMIN_TOKEN) =>
+    worker.fetch(request("/v1/admin/watermark-mode", "PUT", token, { id, mode }), env);
+  const list = async () => (await worker.fetch(request("/v1/admin/lessons", "GET", ADMIN_TOKEN), env)).json();
+  await withRpcStub((name, body) => {
+    if (name === "video_class_admin_me") return body.p_admin_token === ADMIN_TOKEN ? [{ admin_id: ADMIN_ID }] : [];
+    if (name === "video_class_admin_list_lessons_page") return { lessons: [{ lesson_id: LESSON_A }, { lesson_id: LESSON_B }] };
+    throw new Error(name);
+  }, async () => {
+    const first = await list();
+    assert.equal(first.trialWatermarkMode, "gray");
+    assert.equal(first.lessons[0].watermarkMode, "white");
+    assert.equal((await save(LESSON_A, "gray", STUDENT_TOKEN)).status, 401);
+    assert.equal((await save("trial", "off")).status, 400);
+    assert.equal((await save(LESSON_A, "gray")).status, 200);
+    assert.equal((await save("trial", "white")).status, 200);
+    const next = await list();
+    assert.equal(next.trialWatermarkMode, "white");
+    assert.deepEqual(next.lessons.map(row => row.watermarkMode), ["gray", "white"]);
+    assert.equal((await save(LESSON_A, "white")).status, 200);
+    assert.equal((await list()).lessons[0].watermarkMode, "white");
+  });
 });

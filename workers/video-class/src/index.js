@@ -126,6 +126,31 @@ async function route(request, env, ctx) {
     throw new HttpError(403, "Trial access is limited to one video");
   }
 
+  if (url.pathname === "/v1/admin/watermark-mode" && request.method === "PUT") {
+    await assertAdminSession(env, requireBearerToken(request));
+    const { id, mode } = await readJson(request, 4096);
+    if (typeof id !== "string" || (id !== "trial" && !UUID_RE.test(id)) || !["white", "gray"].includes(mode)) {
+      throw new HttpError(400, "Invalid watermark setting");
+    }
+    const { modes, etag } = await readModes(env);
+    modes[id.toLowerCase()] = mode;
+    const saved = await env.VIDEO_CLASSES.put(MODES_KEY, JSON.stringify(modes), {
+      onlyIf: etag ? { etagMatches: etag } : { etagDoesNotMatch: "*" },
+      httpMetadata: { contentType: "application/json" }
+    });
+    if (!saved) throw new HttpError(409, "設定已變更，請重新整理再試。");
+    return json(request, env, { mode }, 200);
+  }
+  if (url.pathname === "/v1/playback/watermark-mode" && request.method === "POST") {
+    const { playbackToken } = await readJson(request, 4096);
+    requireSigningKey(env);
+    const claims = await verifyPlaybackToken(playbackToken, env.VIDEO_CLASS_SIGNING_KEY);
+    if (!claims) throw new HttpError(401, "Invalid playback");
+    const fp = await requestFingerprint(request, env);
+    if (claims.uah !== fp.userAgentHash || claims.neth !== fp.networkHash) throw new HttpError(403, "Invalid playback");
+    return json(request, env, { mode: await lessonMode(env, claims.lid) }, 200);
+  }
+
   if (url.pathname === "/v1/homework-resources" && request.method === "GET") {
     return listHomeworkResources(request, env);
   }
@@ -460,13 +485,39 @@ async function verifyTrial(request, env, token, audience) {
   return claims;
 }
 
+const MODES_KEY = "settings/video-watermarks-v1.json";
+
+async function readModes(env) {
+  const object = await env.VIDEO_CLASSES.get(MODES_KEY);
+  if (!object) return { modes: {}, etag: null };
+  return { modes: await object.json(), etag: object.etag };
+}
+
+function modeFor(modes, id) {
+  const mode = modes[String(id).toLowerCase()];
+  return mode === "gray" || mode === "white" ? mode : id === "trial" ? "gray" : "white";
+}
+
+async function lessonMode(env, id) {
+  try {
+    return modeFor((await readModes(env)).modes, id);
+  } catch {
+    console.error("Unable to read watermark preferences");
+    return modeFor({}, id);
+  }
+}
+
 async function trialSession(request, env, claims) {
   const key = env.VIDEO_CLASS_SIGNING_KEY;
   const token = "trial." + await signPlaybackToken(claims, key);
   const trialMedia = await signPlaybackToken({ ...claims, aud: "trial-media" }, key);
   return json(request, env, {
     token, expiresAt: new Date(claims.exp * 1000).toISOString(),
-    student: { name: TRIAL_NAME, trialMedia }
+    student: {
+      name: TRIAL_NAME, trialMedia, videoKey: "EDU-DSE-TRIAL",
+      sessionCode: claims.pid.slice(0, 8).toUpperCase(),
+      watermarkMode: await lessonMode(env, "trial")
+    }
   }, 200);
 }
 
@@ -710,8 +761,12 @@ async function adminListLessons(request, env, url) {
     throw new HttpError(502, "Lesson inventory could not be loaded");
   }
   const nextCursor = String(value.next_cursor || value.nextCursor || "");
+  const { modes } = await readModes(env);
   return json(request, env, {
-    lessons: value.lessons.map(mapAdminLesson),
+    trialWatermarkMode: modeFor(modes, "trial"),
+    lessons: value.lessons.map(mapAdminLesson).map(lesson => ({
+      ...lesson, watermarkMode: modeFor(modes, lesson.id)
+    })),
     cursor: UUID_RE.test(nextCursor) ? nextCursor : null,
     truncated: value.truncated === true && UUID_RE.test(nextCursor)
   }, 200);
@@ -2241,6 +2296,7 @@ async function grantPlayback(request, env, requestUrl, options = {}) {
     resumeAtSeconds: finiteNonNegative(row.resume_seconds, 0),
     watermark: {
       enabled: watermarkEnabled,
+      mode: await lessonMode(env, returnedLessonId),
       videoKey: watermarkEnabled ? String(row.video_key || "") : "",
       sessionCode: watermarkEnabled ? sessionCode : ""
     }
