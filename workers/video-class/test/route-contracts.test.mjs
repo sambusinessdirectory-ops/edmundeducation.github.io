@@ -520,7 +520,11 @@ test("listening trial isolates sessions and only streams the fixed object", asyn
       assert.equal(key, "trials/dse-listening/2023-task-1-stereo-20261220.mp4");
       return { size: 100 };
     },
-    get: async (key, options) => key.startsWith("settings/") ? null : ({ body: new Uint8Array(options.range.length) })
+    get: async (key, options) => {
+      if (key.startsWith("settings/")) return null;
+      if (key === "trials/dse-listening/2023-task-1-stereo-20261220.mp4.zh-Hant.vtt") return { body: "WEBVTT\n\n" };
+      return { body: new Uint8Array(options.range.length) };
+    }
   }));
   // Replace the public verifier with a fixture without committing the login.
   const source = await readFile(new URL("../src/index.js", import.meta.url), "utf8");
@@ -540,6 +544,14 @@ test("listening trial isolates sessions and only streams the fixed object", asyn
   assert.equal(a.student.watermarkMode, "gray");
   assert.notEqual(a.student.sessionCode, b.student.sessionCode);
   assert.notEqual(a.token, b.token);
+  const captions = "/v1/lessons/listening-trial/captions/zh-Hant";
+  const track = await worker.fetch(request(captions, "GET", a.token), env);
+  assert.equal(track.status, 200);
+  assert.match(track.headers.get("content-type"), /text\/vtt/);
+  assert.match(track.headers.get("cache-control"), /no-store/);
+  assert.match(await track.text(), /^WEBVTT/);
+  assert.ok((await worker.fetch(request(captions, "GET", ""), env)).status >= 400);
+  assert.equal((await worker.fetch(request(captions.replace("listening-trial", LESSON_A), "GET", a.token), env)).status, 403);
   for (const { token } of [a, b]) {
     assert.equal((await worker.fetch(request("/v1/student/session", "GET", token), env)).status, 200);
     for (const path of ["lessons", "analytics", "playback/grant", "playback/heartbeat", "admin/students"]) {
