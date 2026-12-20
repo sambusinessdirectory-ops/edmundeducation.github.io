@@ -609,6 +609,7 @@
     trialFull.textContent = document.fullscreenElement === trialStage ? "離開全螢幕" : "全螢幕";
   });
   const trialPlayer = document.querySelector("[data-trial-player]");
+  trialPlayer.addEventListener("contextmenu", event => event.preventDefault());
   const trialError = document.querySelector("[data-trial-error]");
   trialPlayer?.addEventListener("error", () => {
     if (trialPlayer.hasAttribute("src")) trialError.hidden = false;
@@ -3732,7 +3733,12 @@
         second: "2-digit",
         hour12: false
       }).format(new Date());
-      elements.watermarkMain.textContent = `${playback.videoKey} · ${playback.sessionCode} · ${timestamp}`;
+      if (trial) {
+        elements.watermarkMain.textContent = `${playback.videoKey} · ${playback.sessionCode} · ${timestamp}`;
+      } else {
+        if (state.playback !== playback) return;
+        elements.watermarkMain.textContent = `${state.playback.videoKey} · ${state.playback.sessionCode} · ${timestamp}`;
+      }
       const repeatText = `${playback.videoKey} · ${playback.sessionCode}`;
       elements.watermarkRepeats.forEach(item => { item.textContent = repeatText; });
     };
