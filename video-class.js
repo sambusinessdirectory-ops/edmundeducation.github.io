@@ -592,7 +592,24 @@
     elements.connection.textContent = label;
   }
 
+  const trialStage = document.querySelector("[data-trial-stage]");
+  const trialFull = document.querySelector("[data-trial-fullscreen]");
+  trialFull.addEventListener("click", async () => {
+    if (document.fullscreenElement === trialStage) return document.exitFullscreen();
+    if (trialStage.classList.contains("expanded")) {
+      trialStage.classList.remove("expanded");
+      trialFull.textContent = "全螢幕";
+      return;
+    }
+    try { await trialStage.requestFullscreen(); }
+    catch { trialStage.classList.add("expanded"); }
+    trialFull.textContent = "離開全螢幕";
+  });
+  document.addEventListener("fullscreenchange", () => {
+    trialFull.textContent = document.fullscreenElement === trialStage ? "離開全螢幕" : "全螢幕";
+  });
   const trialPlayer = document.querySelector("[data-trial-player]");
+  trialPlayer.addEventListener("contextmenu", event => event.preventDefault());
   const trialError = document.querySelector("[data-trial-error]");
   trialPlayer?.addEventListener("error", () => {
     if (trialPlayer.hasAttribute("src")) trialError.hidden = false;
@@ -600,6 +617,11 @@
 
   function showView(name) {
     if (name !== "trial" && trialPlayer?.hasAttribute("src")) {
+      clearWatermarkTimers();
+      elements.player.append(elements.watermarkLayer);
+      trialStage.classList.remove("expanded");
+      trialFull.textContent = "全螢幕";
+      if (document.fullscreenElement === trialStage) void document.exitFullscreen();
       trialPlayer.pause();
       trialPlayer.removeAttribute("src");
       trialPlayer.load();
@@ -643,6 +665,8 @@
       id: String(profile.id || profile.studentId || profile.student_id || ""),
       name: String(profile.name || profile.username || profile.displayName || profile.display_name || (role === "admin" ? "管理員" : "學生")),
       trialMedia: String(profile.trialMedia || ""),
+      sessionCode: String(profile.sessionCode || ""),
+      watermarkMode: profile.watermarkMode === "gray" ? "gray" : "white",
       videoKey: String(profile.videoKey || profile.video_key || ""),
       enabled: profile.enabled !== false && profile.accessEnabled !== false && profile.access_enabled !== false,
       courseCodes: courseCodes.map(String),
@@ -1197,6 +1221,8 @@
       suspendStudentInactivity();
       showView("trial");
       trialError.hidden = true;
+      trialStage.append(elements.watermarkLayer);
+      configureWatermark(session.profile);
       trialPlayer.src = apiBase + "/v1/trial/listening?token=" + encodeURIComponent(session.profile.trialMedia);
       return;
     }
@@ -3179,6 +3205,7 @@
       resumeAt: lesson.completed ? 0 : Number(grant.resumeAt || grant.resume_at || grant.positionSeconds || grant.position_seconds || lesson.positionSeconds || 0),
       videoKey: String(watermark.videoKey || watermark.video_key || grant.videoKey || grant.video_key || state.studentSession?.profile?.videoKey || "已驗證學生"),
       sessionCode: String(watermark.sessionCode || watermark.session_code || grant.sessionCode || grant.session_code || sessionId.slice(-10)).toUpperCase(),
+      watermarkMode: watermark.mode === "gray" ? "gray" : "white",
       watermarkEnabled: !watermarksDisabled && watermark.enabled !== false && grant.watermarkEnabled !== false && grant.watermark_enabled !== false && state.studentSession?.profile?.watermarkEnabled !== false
     };
   }
@@ -3671,17 +3698,32 @@
     elements.playerPlaceholder.hidden = false;
   }
 
-  function configureWatermark() {
+  function configureWatermark(playback = state.playback) {
     clearWatermarkTimers();
-    const enabled = state.playback?.watermarkEnabled !== false;
+    const layer = elements.watermarkLayer;
+    layer.dataset.mode = playback.watermarkMode;
+    const enabled = playback?.watermarkEnabled !== false;
     elements.watermarkLayer.hidden = !enabled;
     if (!enabled) {
       elements.watermarkMain.textContent = "";
       elements.watermarkRepeats.forEach(item => { item.textContent = ""; });
       return;
     }
+    const trial = Boolean(playback.trialMedia);
+    const video = trial ? trialPlayer : elements.video;
+    const timer = window.setInterval(async () => {
+      if (video.paused || document.hidden) return;
+      try {
+        const result = trial
+          ? await apiRequest("/v1/student/session", { token: state.studentSession.token })
+          : await apiRequest("/v1/playback/watermark-mode", { method: "POST", body: { playbackToken: playback.playbackToken } });
+        const mode = trial ? result.student.watermarkMode : result.mode;
+        if (state.modeTimer === timer && ["white", "gray"].includes(mode)) layer.dataset.mode = mode;
+      } catch { /* Keep the current overlay if a refresh fails. */ }
+    }, 30000);
+    state.modeTimer = timer;
     const updateText = () => {
-      if (!state.playback) return;
+      if (!playback) return;
       const timestamp = new Intl.DateTimeFormat("zh-HK", {
         year: "numeric",
         month: "2-digit",
@@ -3691,8 +3733,13 @@
         second: "2-digit",
         hour12: false
       }).format(new Date());
-      elements.watermarkMain.textContent = `${state.playback.videoKey} · ${state.playback.sessionCode} · ${timestamp}`;
-      const repeatText = `${state.playback.videoKey} · ${state.playback.sessionCode}`;
+      if (trial) {
+        elements.watermarkMain.textContent = `${playback.videoKey} · ${playback.sessionCode} · ${timestamp}`;
+      } else {
+        if (state.playback !== playback) return;
+        elements.watermarkMain.textContent = `${state.playback.videoKey} · ${state.playback.sessionCode} · ${timestamp}`;
+      }
+      const repeatText = `${playback.videoKey} · ${playback.sessionCode}`;
       elements.watermarkRepeats.forEach(item => { item.textContent = repeatText; });
     };
     updateText();
@@ -3704,6 +3751,8 @@
   }
 
   function clearWatermarkTimers() {
+    window.clearInterval(state.modeTimer);
+    state.modeTimer = 0;
     window.clearInterval(state.watermarkTimer);
     window.clearInterval(state.watermarkClock);
     window.clearInterval(state.companyWatermarkTimer);
@@ -3717,7 +3766,7 @@
   }
 
   function showCompanyWatermarks() {
-    if (!state.playback || state.playback.watermarkEnabled === false) return;
+    if (elements.watermarkLayer.hidden) return;
     const positions = ["top-left", "top-right", "bottom-right", "bottom-left"];
     const position = positions[state.companyWatermarkCornerIndex % positions.length];
     state.companyWatermarkCornerIndex += 1;
@@ -3741,8 +3790,10 @@
   }
 
   function moveWatermark() {
-    elements.player.style.setProperty("--wm-x", `${randomBetween(17, 83).toFixed(1)}%`);
-    elements.player.style.setProperty("--wm-y", `${randomBetween(15, 70).toFixed(1)}%`);
+    const width = elements.watermarkLayer.clientWidth;
+    const inset = width ? Math.min(50, Math.max(17, 50 * (elements.watermarkMain.offsetWidth + 12) / width)) : 17;
+    elements.watermarkLayer.style.setProperty("--wm-x", `${randomBetween(inset, 100 - inset).toFixed(1)}%`);
+    elements.watermarkLayer.style.setProperty("--wm-y", `${randomBetween(15, 70).toFixed(1)}%`);
   }
 
   function beginHeartbeat() {
@@ -5455,6 +5506,7 @@
     const primaryCourseCode = String(lesson.courseCode || lesson.course_code || "").toLowerCase();
     return {
       id: String(lesson.id || lesson.lessonId || lesson.lesson_id || ""),
+      watermarkMode: lesson.watermarkMode === "gray" ? "gray" : "white",
       slug: String(lesson.slug || ""),
       title: String(lesson.title || lesson.name || `課堂 ${index + 1}`),
       description: String(lesson.description || ""),
@@ -5645,6 +5697,9 @@
       const byId = new Map((append ? state.adminLessons : []).map(lesson => [lesson.id, lesson]));
       rows.map(normalizeAdminLesson).filter(lesson => lesson.id).forEach(lesson => byId.set(lesson.id, lesson));
       state.adminLessons = [...byId.values()];
+      document.querySelector("[data-trial-mode]").replaceChildren(watermarkPicker({
+        id: "trial", title: "DSE Listening 試堂", watermarkMode: value.trialWatermarkMode
+      }));
       state.adminLessonsCursor = String(value?.cursor || value?.nextCursor || value?.next_cursor || "");
       state.adminLessonsTruncated = value?.truncated === true && Boolean(state.adminLessonsCursor);
       renderAdminLessons();
@@ -5657,6 +5712,33 @@
       if (elements.adminLessonsRefresh) elements.adminLessonsRefresh.disabled = false;
       if (elements.adminLessonsLoadMore) elements.adminLessonsLoadMore.disabled = false;
     }
+  }
+
+  function watermarkPicker(lesson) {
+    const label = document.createElement("label");
+    label.className = "watermark-picker";
+    label.textContent = "水印 ";
+    const select = document.createElement("select");
+    select.setAttribute("aria-label", lesson.title + " 水印顏色");
+    select.add(new Option("白色（標準）", "white"));
+    select.add(new Option("灰色（淺色背景）", "gray"));
+    select.value = lesson.watermarkMode;
+    select.addEventListener("change", async () => {
+      select.disabled = true;
+      try {
+        const saved = await apiRequest("/v1/admin/watermark-mode", {
+          method: "PUT", token: state.adminSession.token, body: { id: lesson.id, mode: select.value }
+        });
+        lesson.watermarkMode = saved.mode;
+        showToast("已儲存水印顏色", "success");
+      } catch (error) {
+        select.value = lesson.watermarkMode;
+        if (error.status === 401) return handleExpiredSession("admin");
+        showToast(error.message, "error");
+      } finally { select.disabled = false; }
+    });
+    label.append(select);
+    return label;
   }
 
   function renderAdminLessons() {
@@ -5705,7 +5787,7 @@
       title.textContent = lesson.title;
       const course = document.createElement("small");
       course.textContent = lesson.courseCodes.map(code => state.adminCourses.find(item => item.id === code)?.title || code.toUpperCase()).join(" · ") || "未分類";
-      titleWrap.append(title, course);
+      titleWrap.append(title, course, watermarkPicker(lesson));
       titleCell.append(titleWrap);
 
       const duration = document.createElement("td");
