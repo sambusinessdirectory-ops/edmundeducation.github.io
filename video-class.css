@@ -2140,3 +2140,30 @@ body[data-shared-access] :is(.learning-dashboard, [data-student-route="progress"
   white-space: normal;
   text-align: center;
 }
+
+
+/* Reserve space outside the picture so CC never covers the worksheet. */
+.protected-player.has-captions {
+  box-sizing: content-box;
+  padding-bottom: var(--cc-height);
+  background: #101017;
+}
+.protected-player.has-captions:fullscreen,
+.protected-player.has-captions.expanded { box-sizing: border-box; }
+.protected-player.has-captions video {
+  position: absolute; inset: 0 0 auto; height: calc(100% - var(--cc-height));
+}
+.protected-player.has-captions .player-controls { bottom: var(--cc-height); }
+.protected-player.has-captions .mobile-seek-zones { margin-bottom: var(--cc-height); }
+.protected-player [data-captions] {
+  position: absolute; z-index: 5; left: 50%; transform: translate(-50%, 50%);
+  bottom: calc(var(--cc-height) / 2); max-width: 96%;
+  pointer-events: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+.player-controls button[data-cc] { font-weight: 900; letter-spacing: .04em; }
+.player-controls button[data-cc][aria-pressed="true"] { box-shadow: inset 0 -3px var(--pink); background: #fff; color: #19151b; }
+.protected-player:has([data-cc]:not([hidden])) .player-controls__actions { overflow-x: auto; scrollbar-width: none; }
+@media (max-width: 650px) {
+  .protected-player:has([data-cc]:not([hidden])) .player-controls__actions [data-cc] { order: -1; }
+  .protected-player:has([data-cc]:not([hidden])) .player-controls__actions [data-play-toggle] { order: -2; }
+}

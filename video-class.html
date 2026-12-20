@@ -21,7 +21,7 @@
   <style>.frame-guard body{display:none!important}</style>
   <script src="video-class-frame-guard.js?v=20260810-1"></script>
   <link rel="stylesheet" href="/pwa-ui.css">
-  <link rel="stylesheet" href="video-class.css?v=20261220-portal5">
+  <link rel="stylesheet" href="video-class.css?v=20261220-cc1">
   <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
   <script defer src="/pwa-register.js"></script>
 <link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
@@ -299,6 +299,7 @@
               <span aria-hidden="true">▶</span>
             </button>
 
+            <canvas data-captions lang="zh-Hant" role="img" aria-label="繁體中文字幕" hidden></canvas>
             <div class="watermark-layer" data-watermark-layer aria-hidden="true">
               <span class="watermark-repeat" data-watermark-repeat></span>
               <span class="watermark-repeat" data-watermark-repeat></span>
@@ -399,6 +400,7 @@
                 <button type="button" data-next-video aria-label="下一部影片" disabled><span aria-hidden="true">⏭</span><span class="control-label">下一部</span></button>
                 <button type="button" data-pin-clip aria-label="在影片進度列選擇精彩片段位置" aria-pressed="false"><span aria-hidden="true">⌖</span><span class="control-label">片段</span></button>
                 <button type="button" data-open-feedback aria-label="為這堂影片評分"><span aria-hidden="true">☆</span><span class="control-label">評分</span></button>
+                <button type="button" data-cc hidden aria-label="繁體中文字幕" aria-pressed="true" title="關閉繁體中文字幕">CC</button>
                 <button type="button" data-mute-toggle aria-label="靜音"><span aria-hidden="true">聲音</span></button>
                 <label class="volume-control">
                   <span class="visually-hidden">音量</span>
@@ -967,7 +969,7 @@
   <script defer src="supabase-config.js"></script>
   <script src="eddy-global-dialogues.js?v=20261027-homeonly1"></script><script defer src="shared-system-nav.js?v=20261128-no-transition3"></script>
   <script defer src="video-class-zip.js?v=20260812-1"></script>
-  <script defer src="video-class.js?v=20261220-portal5"></script>
+  <script defer src="video-class.js?v=20261220-cc1"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
 </body>
 </html>
