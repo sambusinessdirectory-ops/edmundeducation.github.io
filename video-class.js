@@ -3212,6 +3212,7 @@
       playbackToken,
       sessionId,
       videoUrl: defaultSource.url,
+      captionLanguage: grant.captionLanguage === "zh-Hant" ? "zh-Hant" : null,
       sources,
       activeQuality: defaultSource.qualityCode,
       expiresAt: String(grant.expiresAt || grant.expires_at || ""),
@@ -3246,6 +3247,155 @@
     if (elements.playbackSpeed) elements.playbackSpeed.value = String(rate);
     savePlaybackRate(rate);
   }
+
+  // A separate authenticated WebVTT sidecar. Only the current cue is painted;
+  // there is no selectable transcript, and copy/paste in notes stays intact.
+  const ccButton = document.querySelector("[data-cc]");
+  const ccCanvas = document.querySelector("[data-captions]");
+  const ccPreference = "edmund-video-class-cc-zh-Hant";
+  let ccEnabled = true;
+  try { ccEnabled = localStorage.getItem(ccPreference) !== "off"; } catch { /* Default on. */ }
+  let captionLoad = null;
+  let cues = [];
+  let lastCue = null;
+
+  function resetCaptions() {
+    captionLoad?.abort();
+    captionLoad = null;
+    cues = [];
+    lastCue = null;
+    ccButton.hidden = true;
+    ccCanvas.hidden = true;
+    ccCanvas.width = 1;
+    elements.player.classList.remove("has-captions");
+    elements.player.style.removeProperty("--cc-height");
+  }
+
+  // The publisher exports plain UTF-8 cues with full millisecond timestamps.
+  function parseCaptions(source) {
+    const blocks = source.trim().split(/\r?\n\r?\n/);
+    if (blocks.shift() !== "WEBVTT" || !blocks.length) throw new Error("Invalid VTT");
+    function seconds(stamp) {
+      const [h, m, s] = stamp.split(":").map(Number);
+      return h * 3600 + m * 60 + s;
+    }
+    let previousEnd = 0;
+    return blocks.map(block => {
+      const [timing, ...lines] = block.split(/\r?\n/);
+      const [start, end] = timing.split(" --> ").map(seconds);
+      if (!(start >= previousEnd && end > start && lines.length)) throw new Error("Invalid cue");
+      previousEnd = end;
+      return { start, end, lines };
+    });
+  }
+
+  function sizeCaptionStrip() {
+    const size = Math.max(14, Math.min(38, Math.round(elements.player.clientWidth * .026), Math.round(window.innerHeight * .043)));
+    const height = 2 * Math.ceil(size * 1.32) + 12;
+    elements.player.style.setProperty("--cc-height", height + "px");
+    return size;
+  }
+
+  function drawCaptions(force = false) {
+    if (!cues.length || !ccEnabled) return;
+    const time = elements.video.currentTime;
+    const cue = cues.find(item => time >= item.start && time < item.end);
+    if (!force && lastCue === cue) return;
+    const size = sizeCaptionStrip();
+    lastCue = cue;
+    ccCanvas.hidden = !cue;
+    if (!cue) return;
+    const w = elements.player.clientWidth;
+    const h = elements.player.clientHeight;
+    if (!w || !h) return;
+    const ctx = ccCanvas.getContext("2d");
+    const font = '600 ' + size + 'px "PingFang HK","Microsoft JhengHei",sans-serif';
+    ctx.font = font;
+    const maxWidth = w * .91 - 20;
+    const rows = [];
+    for (const line of cue.lines) {
+      const measured = ctx.measureText(line).width;
+      const target = measured > maxWidth ? Math.min(maxWidth, measured * .55) : maxWidth;
+      let row = "";
+      for (const token of line.match(/[A-Za-z0-9'’-]+|./gu) || []) {
+        if (row && !rows.length && cue.lines.length === 1 &&
+            ctx.measureText(row + token).width > target && !/^[，。！？、）」,.!?]/.test(token)) {
+          rows.push(row.trim());
+          row = "";
+        }
+        row += token;
+      }
+      if (row.trim()) rows.push(row.trim());
+    }
+    const width = Math.min(Math.ceil(Math.max(...rows.map(row => ctx.measureText(row).width))) + 24, w * .96);
+    const lineHeight = Math.ceil(size * 1.32);
+    const height = rows.length * lineHeight + 10;
+    const ratio = Math.min(3, window.devicePixelRatio || 1);
+    ccCanvas.width = Math.ceil(width * ratio);
+    ccCanvas.height = Math.ceil(height * ratio);
+    ccCanvas.style.width = width + "px";
+    ccCanvas.style.height = height + "px";
+    ctx.scale(ratio, ratio);
+    ctx.font = font;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = "rgba(13,14,20,.88)";
+    ctx.fillRect(0, 0, width, height);
+    ctx.fillStyle = "white";
+    rows.forEach((row, i) => ctx.fillText(row, width / 2, 5 + (i + .5) * lineHeight, width - 16));
+  }
+
+  async function configureCaptions() {
+    const language = state.playback?.captionLanguage;
+    if (!language || !state.activeLesson || !state.studentSession) return;
+    ccButton.hidden = false;
+    ccButton.setAttribute("aria-pressed", String(ccEnabled));
+    ccButton.title = ccEnabled ? "關閉繁體中文字幕" : "開啟繁體中文字幕";
+    ccCanvas.hidden = true;
+    elements.player.classList.toggle("has-captions", ccEnabled);
+    if (!ccEnabled) return;
+    sizeCaptionStrip();
+    if (cues.length) return drawCaptions(true);
+    if (captionLoad) return;
+    const load = new AbortController();
+    captionLoad = load;
+    const timeout = setTimeout(() => load.abort(), requestTimeoutMs);
+    try {
+      const url = apiBase + "/v1/lessons/" + encodeURIComponent(state.activeLesson.id) + "/captions/" + encodeURIComponent(language);
+      const response = await fetch(url, {
+        headers: { Authorization: "Bearer " + state.studentSession.token },
+        signal: load.signal, cache: "no-store", redirect: "error"
+      });
+      if (!response.ok) throw new Error("Caption request failed");
+      const source = await response.text();
+      if (captionLoad !== load) return;
+      cues = parseCaptions(source);
+      drawCaptions(true);
+    } catch {
+      if (captionLoad === load) {
+        ccButton.setAttribute("aria-pressed", "false");
+        elements.player.classList.remove("has-captions");
+        ccButton.title = "重新載入繁體中文字幕";
+        showToast("未能載入字幕，請按 CC 重試。", "error");
+      }
+    } finally {
+      clearTimeout(timeout);
+      if (captionLoad === load) captionLoad = null;
+    }
+  }
+
+  ccButton.addEventListener("click", () => {
+    ccEnabled = ccButton.getAttribute("aria-pressed") !== "true";
+    try { localStorage.setItem(ccPreference, ccEnabled ? "on" : "off"); } catch { /* Session only. */ }
+    void configureCaptions();
+    showControlsTemporarily();
+  });
+  for (const event of ["loadedmetadata", "seeked", "seeking", "timeupdate", "ended"]) {
+    elements.video.addEventListener(event, () => drawCaptions());
+  }
+  const captionResize = new ResizeObserver(() => window.requestAnimationFrame(() => drawCaptions(true)));
+  captionResize.observe(elements.player);
+  captionResize.observe(elements.playerControls);
 
   function configureQualitySelector() {
     if (!elements.playbackQuality || !state.playback) return;
@@ -3616,6 +3766,7 @@
     const videoUrl = apiBase + "/v1/trial/listening?token=" + encodeURIComponent(profile.trialMedia);
     return {
       sources: [{ url: videoUrl, qualityCode: "max", height: 1200, isDefault: true }],
+      captionLanguage: "zh-Hant",
       playbackToken: profile.trialMedia,
       playbackSessionId: profile.sessionCode,
       videoUrl,
@@ -3674,6 +3825,7 @@
       if (state.activeLesson?.id !== lesson.id) return;
       state.playback = { ...extractPlaybackGrant(payload, lesson), viewCountRecorded: false };
       configureWatermark();
+      void configureCaptions();
       configureQualitySelector();
       applyPlaybackRate(state.playbackRate);
       elements.video.src = state.playback.videoUrl;
@@ -3913,6 +4065,7 @@
       elements.video.removeAttribute("src");
       elements.video.load();
     }
+    resetCaptions();
     state.playback = null;
     state.activeLesson = null;
     elements.player.removeAttribute("data-playback-ready");
@@ -4104,6 +4257,7 @@
       state.playbackRecovery.pendingSeekPosition = position;
       state.qualitySwitch = { position, wasPlaying, volume, muted, rate };
       configureWatermark();
+      void configureCaptions();
       configureQualitySelector();
       elements.video.src = state.playback.videoUrl;
       elements.video.load();
@@ -4243,7 +4397,7 @@
 
   function fitWatermarkToPicture() {
     if (!state.playback || elements.playerSection.hidden) return;
-    const box = elements.player.getBoundingClientRect();
+    const box = elements.video.getBoundingClientRect();
     if (!box.width || !box.height || !elements.video.videoHeight) return;
     const ratio = elements.video.videoWidth / elements.video.videoHeight;
     const w = Math.min(box.width, box.height * ratio);
@@ -4256,14 +4410,14 @@
     const left = viewport?.offsetLeft || 0;
     const top = viewport?.offsetTop || 0;
     const bounds = [Math.max(y, top - box.top), Math.max(x, box.right - left - (viewport?.width || innerWidth)),
-      Math.max(y, box.bottom - top - (viewport?.height || innerHeight)), Math.max(x, left - box.left)];
+      Math.max(y, box.bottom - top - (viewport?.height || innerHeight)) + Math.max(0, elements.player.clientHeight - box.height), Math.max(x, left - box.left)];
     elements.watermarkLayer.style.inset = bounds.map(n => n + "px").join(" ");
   }
 
   elements.video.addEventListener("webkitbeginfullscreen", () => {
     if (state.playback?.watermarkEnabled) elements.video.webkitExitFullscreen?.();
   });
-  new ResizeObserver(fitWatermarkToPicture).observe(elements.player);
+  new ResizeObserver(fitWatermarkToPicture).observe(elements.video);
   elements.video.addEventListener("loadedmetadata", fitWatermarkToPicture);
   window.visualViewport?.addEventListener("resize", fitWatermarkToPicture);
   window.visualViewport?.addEventListener("scroll", fitWatermarkToPicture);

@@ -119,6 +119,14 @@ async function route(request, env, ctx) {
   const trial = /^Bearer trial\.(.+)$/i.exec(request.headers.get("Authorization") || "");
   if (trial) {
     const claims = await verifyTrial(request, env, trial[1], "trial-session");
+    if (url.pathname === "/v1/lessons/listening-trial/captions/zh-Hant" && request.method === "GET") {
+      const track = await env.VIDEO_CLASSES.get(TRIAL_KEY + ".zh-Hant.vtt");
+      if (!track?.body) throw new HttpError(404, "Captions unavailable");
+      const headers = responseHeaders(request, env);
+      headers.set("Content-Type", "text/vtt; charset=utf-8");
+      headers.set("X-Robots-Tag", "noindex, noarchive");
+      return new Response(track.body, { headers });
+    }
     if (url.pathname === "/v1/student/session") {
       if (request.method === "GET") return trialSession(request, env, claims);
       if (["DELETE", "POST"].includes(request.method)) return json(request, env, { ok: true }, 200);
