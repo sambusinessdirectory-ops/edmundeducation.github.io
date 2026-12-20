@@ -119,13 +119,15 @@ async function route(request, env, ctx) {
   const trial = /^Bearer trial\.(.+)$/i.exec(request.headers.get("Authorization") || "");
   if (trial) {
     const claims = await verifyTrial(request, env, trial[1], "trial-session");
-    if (url.pathname === "/v1/lessons/listening-trial/captions/zh-Hant" && request.method === "GET") {
-      const track = await env.VIDEO_CLASSES.get(TRIAL_KEY + ".zh-Hant.vtt");
-      if (!track?.body) throw new HttpError(404, "Captions unavailable");
+    const captions = url.pathname === "/v1/lessons/listening-trial/captions/zh-Hant";
+    const practice = url.pathname === "/v1/lessons/listening-trial/practice";
+    if ((captions || practice) && request.method === "GET") {
+      const resource = await env.VIDEO_CLASSES.get(TRIAL_KEY + (captions ? ".zh-Hant.vtt" : ".practice-v1.json"));
+      if (!resource?.body) throw new HttpError(404, "Lesson resource unavailable");
       const headers = responseHeaders(request, env);
-      headers.set("Content-Type", "text/vtt; charset=utf-8");
+      headers.set("Content-Type", (captions ? "text/vtt" : "application/json") + "; charset=utf-8");
       headers.set("X-Robots-Tag", "noindex, noarchive");
-      return new Response(track.body, { headers });
+      return new Response(resource.body, { headers });
     }
     if (url.pathname === "/v1/student/session") {
       if (request.method === "GET") return trialSession(request, env, claims);

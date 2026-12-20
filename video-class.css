@@ -2167,3 +2167,82 @@ body[data-shared-access] :is(.learning-dashboard, [data-student-route="progress"
   .protected-player:has([data-cc]:not([hidden])) .player-controls__actions [data-cc] { order: -1; }
   .protected-player:has([data-cc]:not([hidden])) .player-controls__actions [data-play-toggle] { order: -2; }
 }
+
+/* Lesson exercise sits outside the protected picture and note panels. */
+.lesson-practice {
+  width: min(100%, 920px);
+  margin: clamp(24px, 4vw, 52px) auto 0;
+  padding: clamp(20px, 3.2vw, 40px);
+  border: 1px solid #eadfe1;
+  border-radius: 22px;
+  box-shadow: 0 12px 42px rgba(65, 32, 51, .07);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  scroll-margin-block: 18px;
+  overflow-wrap: anywhere;
+}
+.is-theatre .lesson-practice { width: min(calc(100% - 28px), 920px); }
+.practice-header, .practice-row, .practice-footer {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+}
+.practice-header .section-kicker { font-family: var(--serif); margin-bottom: 8px; color: #bf174f; }
+.practice-header h2 { font-weight: 900; margin: 0; font-size: clamp(24px, 3vw, 32px); line-height: 1.25; }
+.practice-count { color: #655861; font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.practice-progress {
+  appearance: none; display: block; border: 0; overflow: hidden; width: 100%; height: 6px;
+  border-radius: 4px; margin: 18px 0; background: #f6eaf0; color: var(--pink);
+}
+.practice-progress::-webkit-progress-bar { background: #f6eaf0; }
+.practice-progress::-webkit-progress-value { background: var(--pink); }
+.practice-progress::-moz-progress-bar { background: var(--pink); }
+.practice-topic { color: #b21750; font-size: 15px; line-height: 1.5; }
+.practice-time, .practice-return, .practice-skip {
+  border-radius: 999px; padding: 8px 15px; min-height: 44px; font: 700 14px/1.4 var(--serif);
+  font-variant-numeric: tabular-nums; color: #ac1649; border: 1px solid #ffc6d9; background: #fff4f8;
+}
+.practice-return { display: block; margin: 10px auto; scroll-margin-bottom: 10px; }
+.practice-skip { color: #58505b; border-color: #e1dfe4; background: white; }
+.practice-prompt, .practice-result h3 { font-weight: 900; margin: 16px 0 22px; font-size: clamp(19px, 2vw, 24px); line-height: 1.55; }
+.practice-options { display: grid; gap: 10px; }
+.practice-option {
+  width: 100%; border: 1px solid #e2dfe4; border-radius: 14px; background: white; color: var(--ink);
+  display: flex; align-items: center; padding: 14px 18px; gap: 15px;
+  text-align: left; font: 700 17px/1.65 var(--serif);
+}
+.practice-letter {
+  display: grid; place-items: center; flex: 0 0 34px; height: 34px;
+  border-radius: 10px; background: #f5f2f4; font-size: 15px; font-weight: 800;
+}
+.practice-copy, .practice-reason { display: block; }
+.practice-copy { min-width: 0; }
+.practice-name { white-space: nowrap; }
+.practice-reason { margin-top: 5px; font: 600 16px/1.65 var(--serif); color: #534f58; }
+.practice-status { margin: 0 0 14px; font-weight: 800; line-height: 1.6; }
+.practice-status[data-result="correct"], .practice-option[data-mark="right"] .practice-reason { color: #09633f; }
+.practice-status[data-result="wrong"], .practice-option[data-mark="wrong"] .practice-reason { color: #a52438; }
+.practice-option[data-mark="right"] { border-color: #52b690; background: #effbf5; }
+.practice-option[data-mark="wrong"] { border-color: #f29ca9; background: #fff4f4; }
+.practice-option[data-mark="right"] .practice-letter { background: #117551; color: white; }
+.practice-option[data-mark="wrong"] .practice-letter { background: #bb324d; color: white; }
+.practice-footer { margin-top: 18px; justify-content: flex-end; }
+.practice-footer small { color: #68616b; margin-right: auto; line-height: 1.55; }
+.lesson-practice .primary-button { font: 900 16px/1.5 var(--serif); background: #bf174f; box-shadow: none; }
+.practice-result { text-align: center; padding: 8px 0; line-height: 1.6; }
+.practice-recap { border-top: 1px solid #e9e3e6; padding: 18px 0; line-height: 1.6; }
+.practice-recap p { margin: 6px 0 12px; }
+@media (hover:hover) {
+  button.practice-option:hover, .practice-time:hover, .practice-return:hover, .practice-skip:hover {
+    background: #fff6fa; border-color: var(--pink);
+  }
+  button.practice-option:hover .practice-letter { background: #ffe0ed; color: #a21146; }
+}
+@media (max-width: 620px) {
+  .lesson-practice { padding: 18px 14px; border-radius: 16px; }
+  .practice-option { gap: 10px; padding: 12px; font-size: 16px; }
+  .practice-letter { flex-basis: 29px; height: 29px; }
+  .practice-count, .practice-topic, .practice-time { font-size: 13px; }
+  .practice-row { gap: 6px; }
+  .practice-time { padding: 8px 11px; }
+  .practice-footer .primary-button { width: 100%; justify-content: center; }
+}

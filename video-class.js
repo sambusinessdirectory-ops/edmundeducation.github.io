@@ -3397,6 +3397,75 @@
   captionResize.observe(elements.player);
   captionResize.observe(elements.playerControls);
 
+  const practiceHost = document.querySelector("[data-lesson-practice]");
+  const returnToPractice = document.querySelector("[data-practice-return]");
+  let practiceLoad = null;
+
+  function clearPractice() {
+    practiceLoad?.abort();
+    practiceLoad = null;
+    delete practiceHost.dataset.practiceIndex;
+    practiceHost.hidden = true;
+    practiceHost.replaceChildren();
+    returnToPractice.hidden = true;
+  }
+
+  function focusQuiz() {
+    practiceHost.focus({ preventScroll: true });
+    practiceHost.scrollIntoView({ block: "start" });
+  }
+
+  returnToPractice.addEventListener("click", () => {
+    elements.video.pause();
+    returnToPractice.hidden = true;
+    focusQuiz();
+  });
+
+  function replayPracticePoint(seconds) {
+    if (!state.playback || elements.player.dataset.playbackReady !== "true") {
+      showToast("影片仍在載入，請稍後再試。", "error");
+      return;
+    }
+    if (!elements.clipEditor.hidden) {
+      showToast("請先儲存或取消正在編輯的片段。");
+      return;
+    }
+    if (!elements.endedOverlay.hidden) closeFeedbackOverlay({ resume: false, restoreFocus: false });
+    returnToPractice.hidden = false;
+    seekToPosition(seconds);
+    if (elements.video.paused) void togglePlayback();
+    elements.player.focus({ preventScroll: true });
+    returnToPractice.scrollIntoView({ block: "end" });
+    showControlsTemporarily();
+  }
+
+  async function loadPractice(lesson) {
+    if (lesson.id !== "listening-trial" || !state.studentSession?.profile.trialMedia) return;
+    clearPractice();
+    const load = new AbortController();
+    practiceLoad = load;
+    practiceHost.hidden = false;
+    practiceHost.textContent = "正在載入課後練習⋯";
+    try {
+      const [{ mountPractice }, bank] = await Promise.all([
+        import("./video-class-practice.mjs?v=20261220-practice1"),
+        apiRequest("/v1/lessons/listening-trial/practice", { token: state.studentSession.token, signal: load.signal })
+      ]);
+      if (load.signal.aborted) return;
+      mountPractice(practiceHost, bank?.questions, {
+        replay: replayPracticePoint, pause: () => elements.video.pause(), focusQuiz, clock: formatDuration
+      });
+    } catch {
+      if (load.signal.aborted) return;
+      const retry = document.createElement("button");
+      retry.type = "button";
+      retry.className = "practice-time";
+      retry.textContent = "重新載入";
+      retry.addEventListener("click", () => void loadPractice(lesson));
+      practiceHost.replaceChildren("暫時未能載入課後練習。", retry);
+    }
+  }
+
   function configureQualitySelector() {
     if (!elements.playbackQuality || !state.playback) return;
     const sources = new Map(state.playback.sources.map(source => [source.qualityCode, source]));
@@ -3743,7 +3812,7 @@
       lesson.feedback = normalizeLessonFeedback(unwrap(payload)?.feedback || unwrap(payload));
       saveSessionEdits();
       configureFeedbackForm(lesson);
-      elements.feedbackStatus.textContent = state.studentSession.profile.trialMedia ? "此評分只保留於本次試堂，未傳送給老師。" : "評分已儲存；你可隨時更改。";
+      elements.feedbackStatus.textContent = state.studentSession.profile.trialMedia ? "此評分只保留於本次試堂，未傳送給 Edmund Sir。" : "評分已儲存；你可隨時更改。";
       elements.feedbackStatus.dataset.state = "success";
     } catch (error) {
       if (generation !== state.feedbackSaveGeneration) return;
@@ -3826,6 +3895,7 @@
       state.playback = { ...extractPlaybackGrant(payload, lesson), viewCountRecorded: false };
       configureWatermark();
       void configureCaptions();
+      void loadPractice(lesson);
       configureQualitySelector();
       applyPlaybackRate(state.playbackRate);
       elements.video.src = state.playback.videoUrl;
@@ -4066,6 +4136,7 @@
       elements.video.load();
     }
     resetCaptions();
+    clearPractice();
     state.playback = null;
     state.activeLesson = null;
     elements.player.removeAttribute("data-playback-ready");
