@@ -1696,12 +1696,19 @@ test("the last three original questions do not extend a round", () => {
   assert.equal(round.state.missed.size, 4);
 });
 
-test("reviews can be deferred, but first answers cannot be skipped or marked twice", () => {
+test("navigation preserves answers and reviews can be deferred without scoring", () => {
   const round = startRound(fixture(9));
   round.advance();
-  assert.equal(round.state.current.index, 0);
+  assert.equal(round.state.current.index, 1);
+  assert.equal(round.state.completed, 0);
+  round.go(0);
   assert.equal(round.answer(-1), null);
+  const order = round.state.order;
   round.answer(1);
+  round.go(7);
+  round.go(0);
+  assert.equal(round.state.order, order);
+  assert.equal(round.state.feedback.choice, 1);
   assert.equal(round.answer(0), null);
   round.advance();
   for (let i = 0; i < 3; i++) respond(round, false);
