@@ -21,7 +21,7 @@
   <style>.frame-guard body{display:none!important}</style>
   <script src="video-class-frame-guard.js?v=20260810-1"></script>
   <link rel="stylesheet" href="/pwa-ui.css">
-  <link rel="stylesheet" href="video-class.css?v=20261220-practice1">
+  <link rel="stylesheet" href="video-class.css?v=20261221-study1">
   <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
   <script defer src="/pwa-register.js"></script>
 <link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
@@ -66,9 +66,8 @@
 
 	<section class="login-view" data-view="login" hidden>
 	  <div class="login-introduction">
-		<p class="eyebrow">EDMUND SIR · LEARN ANYTIME</p>
-		<h1>你的錄影課室，<br><em>隨時繼續。</em></h1>
-		<p class="login-lead">使用你現有的 EdmundEducation 用戶名稱及密碼登入。獲授權的課程會自動出現在你的課堂首頁。</p>
+		<h1>你的錄影課室</h1>
+		<p class="login-lead">使用你現有的 EdmundEducation 用戶名稱及密碼登入。<br>獲授權的課程會自動出現在你的課堂首頁。</p>
 		<div class="trust-list" aria-label="平台特色">
 		  <div><span aria-hidden="true">01</span><p><strong>沿用現有帳戶</strong><small>毋須建立另一個密碼</small></p></div>
 		  <div><span aria-hidden="true">02</span><p><strong>自動記錄進度</strong><small>下次由上次位置繼續</small></p></div>
@@ -118,7 +117,7 @@
 			  <span>進入我的課堂</span><span aria-hidden="true">→</span>
 			</button>
 		  </form>
-		  <p class="login-help">帳戶資料與 EdmundEducation 其他學生系統相同。如未獲錄影班權限，請聯絡 Edmund Sir。</p>
+		  <p class="login-help">帳戶資料與 EdmundEducation 其他學生系統相同。<br>如未獲錄影班權限，請聯絡 Edmund Sir。</p>
 		</div>
 
 		<div id="admin-login-panel" role="tabpanel" aria-labelledby="admin-tab" data-login-panel="admin" hidden>
@@ -401,6 +400,11 @@
 				<button type="button" data-pin-clip aria-label="在影片進度列選擇精彩片段位置" aria-pressed="false"><span aria-hidden="true">⌖</span><span class="control-label">片段</span></button>
 				<button type="button" data-open-feedback aria-label="為這堂影片評分"><span aria-hidden="true">☆</span><span class="control-label">評分</span></button>
 				<button type="button" data-cc hidden aria-label="繁體中文字幕" aria-pressed="true" title="關閉繁體中文字幕">CC</button>
+                <span class="cc-sizes" role="group" aria-label="字幕大小" hidden>
+                  <button type="button" aria-label="小字幕">小</button>
+                  <button type="button" aria-label="中字幕">中</button>
+                  <button type="button" aria-label="大字幕">大</button>
+                </span>
 				<button type="button" data-mute-toggle aria-label="靜音"><span aria-hidden="true">聲音</span></button>
 				<label class="volume-control">
 				  <span class="visually-hidden">音量</span>
@@ -971,7 +975,7 @@
   <script defer src="supabase-config.js"></script>
   <script src="eddy-global-dialogues.js?v=20261027-homeonly1"></script><script defer src="shared-system-nav.js?v=20261128-no-transition3"></script>
   <script defer src="video-class-zip.js?v=20260812-1"></script>
-  <script defer src="video-class.js?v=20261220-practice1"></script>
+  <script defer src="video-class.js?v=20261221-study1"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
 </body>
 </html>
