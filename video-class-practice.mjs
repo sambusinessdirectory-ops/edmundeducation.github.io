@@ -260,7 +260,7 @@ export function mountPractice(host, questions, { replay, pause, focusQuiz, clock
     const letter = i => "ABCD"[order.indexOf(i)];
     if (feedback) {
       const message = feedback.correct ? "答對了！" : "你選了 " + letter(feedback.choice) + "，正確答案是 " +
-        letter(question.answer) + "。" + (feedback.retry && missed.get(index) === false ? "稍後會重溫這題。" : "完成後可在錯題回顧中溫習。");
+        letter(question.answer) + "。" + (feedback.retry && state.missed.get(index) === false ? "稍後會重溫這題。" : "完成後可在錯題回顧中溫習。");
       const status = element("div", "practice-status", message);
       status.dataset.result = feedback.correct ? "correct" : "wrong";
       status.tabIndex = -1;
