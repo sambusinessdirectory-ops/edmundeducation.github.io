@@ -1960,7 +1960,7 @@
       const payload = state.studentSession.profile.trialMedia ? {
         courses: [{ code: "dse", title: "DSE Listening 試堂", lessonCount: 1, description: "2023 · Part A · Task 1" }],
         lessons: [{ id: "listening-trial", title: "DSE Listening 2023 · Part A · Task 1", courseCode: "dse",
-          description: "立體聲 ｜ 試堂期間的筆記、書籤、播放列表、片段及評分只保留至本次登出。", durationSeconds: 915 }],
+          description: "", durationSeconds: 915 }],
         totalCount: 1, totalDurationSeconds: 915
       } : await apiRequest(`/v1/lessons?${parameters}`, { token });
       if (generation !== state.lessonLoadGeneration || token !== state.studentSession?.token) return;
@@ -3255,6 +3255,24 @@
   const ccPreference = "edmund-video-class-cc-zh-Hant";
   let ccEnabled = true;
   try { ccEnabled = localStorage.getItem(ccPreference) !== "off"; } catch { /* Default on. */ }
+  const sizes = document.querySelector(".cc-sizes");
+  let ccScale = 1;
+  try { ccScale = Number(localStorage.getItem(ccPreference + "-size") ?? 1); } catch {}
+  if (![0,1,2].includes(ccScale)) ccScale = 1;
+  function showSize() {
+    Array.from(sizes.children).forEach((b,i) => b.setAttribute("aria-pressed", String(i === ccScale)));
+  }
+  showSize();
+  sizes.addEventListener("click", e => {
+    const i = Array.from(sizes.children).indexOf(e.target);
+    if (i < 0) return;
+    ccScale = i;
+    try { localStorage.setItem(ccPreference + "-size", i); } catch {}
+    showSize();
+    sizeCaptionStrip();
+    drawCaptions(true);
+    showControlsTemporarily();
+  });
   let captionLoad = null;
   let cues = [];
   let lastCue = null;
@@ -3264,6 +3282,7 @@
     captionLoad = null;
     cues = [];
     lastCue = null;
+    sizes.hidden = true;
     ccButton.hidden = true;
     ccCanvas.hidden = true;
     ccCanvas.width = 1;
@@ -3290,7 +3309,8 @@
   }
 
   function sizeCaptionStrip() {
-    const size = Math.max(14, Math.min(38, Math.round(elements.player.clientWidth * .026), Math.round(window.innerHeight * .043)));
+    const medium = Math.max(14, Math.min(38, Math.round(elements.player.clientWidth * .026), Math.round(window.innerHeight * .043)));
+    const size = Math.round(medium * [.8, 1, 1.25][ccScale]);
     const height = 2 * Math.ceil(size * 1.32) + 12;
     elements.player.style.setProperty("--cc-height", height + "px");
     return size;
@@ -3348,6 +3368,7 @@
   async function configureCaptions() {
     const language = state.playback?.captionLanguage;
     if (!language || !state.activeLesson || !state.studentSession) return;
+    sizes.hidden = !ccEnabled;
     ccButton.hidden = false;
     ccButton.setAttribute("aria-pressed", String(ccEnabled));
     ccButton.title = ccEnabled ? "關閉繁體中文字幕" : "開啟繁體中文字幕";
@@ -3412,6 +3433,7 @@
 
   function focusQuiz() {
     practiceHost.focus({ preventScroll: true });
+    if (practiceHost.closest(".study-window")) { practiceHost.scrollTop = 0; return; }
     practiceHost.scrollIntoView({ block: "start" });
   }
 
@@ -3431,11 +3453,11 @@
       return;
     }
     if (!elements.endedOverlay.hidden) closeFeedbackOverlay({ resume: false, restoreFocus: false });
-    returnToPractice.hidden = false;
+    returnToPractice.hidden = !!practiceHost.closest(".study-window");
     seekToPosition(seconds);
     if (elements.video.paused) void togglePlayback();
     elements.player.focus({ preventScroll: true });
-    returnToPractice.scrollIntoView({ block: "end" });
+    (returnToPractice.hidden ? elements.player : returnToPractice).scrollIntoView({ block: returnToPractice.hidden ? "center" : "end" });
     showControlsTemporarily();
   }
 
@@ -3448,12 +3470,12 @@
     practiceHost.textContent = "正在載入課後練習⋯";
     try {
       const [{ mountPractice }, bank] = await Promise.all([
-        import("./video-class-practice.mjs?v=20261220-practice1"),
+        import("./video-class-practice.mjs?v=20261221-study1"),
         apiRequest("/v1/lessons/listening-trial/practice", { token: state.studentSession.token, signal: load.signal })
       ]);
       if (load.signal.aborted) return;
       mountPractice(practiceHost, bank?.questions, {
-        replay: replayPracticePoint, pause: () => elements.video.pause(), focusQuiz, clock: formatDuration
+        signal: load.signal, replay: replayPracticePoint, pause: () => elements.video.pause(), focusQuiz, clock: formatDuration
       });
     } catch {
       if (load.signal.aborted) return;
@@ -3864,6 +3886,7 @@
     };
     state.qualitySwitch = null;
     elements.playerTitle.textContent = lesson.title;
+    elements.playerDescription.hidden = !lesson.description;
     elements.playerDescription.textContent = lesson.description || "";
     elements.playerViewCount.textContent = sharedAccess() ? "" : `觀看次數：${lesson.viewCount.toLocaleString("zh-HK")}`;
     elements.playerSection.hidden = false;
