@@ -122,12 +122,7 @@ async function route(request, env, ctx) {
     const captions = url.pathname === "/v1/lessons/listening-trial/captions/zh-Hant";
     const practice = url.pathname === "/v1/lessons/listening-trial/practice";
     if ((captions || practice) && request.method === "GET") {
-      const resource = await env.VIDEO_CLASSES.get(TRIAL_KEY + (captions ? ".zh-Hant.vtt" : ".practice-v1.json"));
-      if (!resource?.body) throw new HttpError(404, "Lesson resource unavailable");
-      const headers = responseHeaders(request, env);
-      headers.set("Content-Type", (captions ? "text/vtt" : "application/json") + "; charset=utf-8");
-      headers.set("X-Robots-Tag", "noindex, noarchive");
-      return new Response(resource.body, { headers });
+      return lessonResource(request, env, TRIAL_KEY, captions);
     }
     if (url.pathname === "/v1/student/session") {
       if (request.method === "GET") return trialSession(request, env, claims);
@@ -446,6 +441,13 @@ async function route(request, env, ctx) {
   }
   if (url.pathname === "/v1/playback/heartbeat" && request.method === "POST") {
     return recordHeartbeat(request, env);
+  }
+
+  const study = url.pathname.match(/^\/v1\/lessons\/([0-9a-f-]+)\/(captions\/zh-Hant|practice)$/i);
+  if (study && request.method === "GET" && UUID_RE.test(study[1])) {
+    const token = /^Bearer (\S+)$/i.exec(request.headers.get("Authorization") || "")?.[1];
+    const authorization = await authorizePlayback(request, env, token, "max", { lessonId: study[1] });
+    return lessonResource(request, env, authorization.object_key, study[2] === "captions/zh-Hant");
   }
 
   const videoMatch = url.pathname.match(/^\/v1\/video\/([^/]+)$/);
@@ -2287,9 +2289,16 @@ async function grantPlayback(request, env, requestUrl, options = {}) {
     || sources[sources.length - 1];
   const videoUrl = defaultSource.url;
   const sessionCode = playbackId.replaceAll("-", "").slice(0, 8).toUpperCase();
+  const [captions, practice, mode] = await Promise.all([
+    hasResource(env, row.object_key, true),
+    hasResource(env, row.object_key, false),
+    lessonMode(env, returnedLessonId)
+  ]);
   const watermarkEnabled = row.watermark_enabled !== false;
 
   return json(request, env, {
+    captionLanguage: captions ? "zh-Hant" : null,
+    hasPractice: practice,
     refreshed: options.refreshed === true,
     playbackId,
     playbackSessionId: playbackId,
@@ -2306,7 +2315,7 @@ async function grantPlayback(request, env, requestUrl, options = {}) {
     resumeAtSeconds: finiteNonNegative(row.resume_seconds, 0),
     watermark: {
       enabled: watermarkEnabled,
-      mode: await lessonMode(env, returnedLessonId),
+      mode,
       videoKey: watermarkEnabled ? String(row.video_key || "") : "",
       sessionCode: watermarkEnabled ? sessionCode : ""
     }
@@ -2353,13 +2362,46 @@ async function recordHeartbeat(request, env) {
   }, 200);
 }
 
+// Resolve companion files from the authorised master only. Never accept an R2 path from the client.
+function resourceKey(key, captions) {
+  const master = safeObjectKey(key);
+  return master ? master + (captions ? ".zh-Hant.vtt" : ".practice-v1.json") : null;
+}
+
+async function hasResource(env, key, captions) {
+  const path = resourceKey(key, captions);
+  if (!path) return false;
+  try {
+    return !!(await env.VIDEO_CLASSES.head(path))?.size;
+  } catch {
+    console.error("Lesson resource check failed");
+    return false;
+  }
+}
+
+async function lessonResource(request, env, key, captions) {
+  const path = resourceKey(key, captions);
+  const resource = path && await env.VIDEO_CLASSES.get(path);
+  if (!resource?.body) throw new HttpError(404, "Lesson resource unavailable");
+  const headers = responseHeaders(request, env);
+  headers.set("Content-Type", (captions ? "text/vtt" : "application/json") + "; charset=utf-8");
+  headers.set("X-Robots-Tag", "noindex, noarchive");
+  return new Response(resource.body, { headers });
+}
+
 async function streamVideo(request, env, slug, token, qualityCode, ctx) {
   if (!SLUG_RE.test(slug) || !QUALITY_CODE_RE.test(qualityCode) || !token || token.length > 2048) {
     throw new HttpError(404, "Video not found");
   }
+  const authorization = await authorizePlayback(request, env, token, qualityCode, { slug });
+  return streamAuthorizedVideo(request, env, authorization, ctx);
+}
+
+async function authorizePlayback(request, env, token, qualityCode, expected) {
+  if (!token || token.length > 2048) throw new HttpError(401, "Playback required");
   requireSigningKey(env);
   const claims = await verifyPlaybackToken(token, env.VIDEO_CLASS_SIGNING_KEY);
-  if (!claims || claims.slug !== slug) {
+  if (!claims || (expected.lessonId ? claims.lid !== expected.lessonId : claims.slug !== expected.slug)) {
     throw new HttpError(401, "Playback link is invalid or expired", { code: "PLAYBACK_TOKEN_INVALID" });
   }
 
@@ -2383,7 +2425,7 @@ async function streamVideo(request, env, slug, token, qualityCode, ctx) {
   }
   if (!env.VIDEO_CLASSES) throw new HttpError(503, "Video storage is not configured");
 
-  return streamAuthorizedVideo(request, env, authorization, ctx);
+  return authorization;
 }
 
 async function streamAuthorizedVideo(request, env, authorization, ctx) {
