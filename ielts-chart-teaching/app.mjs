@@ -1,4 +1,4 @@
-import {loadMaterial} from './motion-material.mjs?v=cloud1';
+import {loadMaterial} from './motion-material.mjs?v=cloud2';
 import {installVocabulary} from './vocabulary.mjs?v=20261031-6';
 import {data,palette,title,format,calculate} from './data.mjs';
 import {reconstructions} from './reconstructions.mjs?v=20261101-5';
@@ -198,7 +198,8 @@ const motionLessons=[
  [18,23,()=>import('./pie-course.mjs?v=20'),(m,n,body,src,data)=>m.course(body)(data)],
  [24,32,()=>import('./process-course.mjs?v=20'),(m,n,body,src)=>m.processLesson(n,body,src)],
  [33,42,()=>import('./map-course.mjs?v=20'),(m,n,body,src)=>m.mapLesson(n,body,src)],
- [43,53,()=>import('./table-course.mjs?v=20'),(m,n,body,src,data)=>m.tableLesson(n,body,data,src)]
+ [43,53,()=>import('./table-course.mjs?v=20'),(m,n,body,src,data)=>m.tableLesson(n,body,data,src)],
+ [54,60,()=>import('./mixed-course.mjs?v=1'),(m,n,body,src,data)=>m.mixedLesson(n,body,data,src)]
 ];
 function motionRoute(id){
  const i=Number(id.slice(3));
@@ -224,7 +225,7 @@ motion.onclick=async()=>{
  motion.disabled=true;
  try{
   const question=currentQuestion;
-  const [{openMotion},lesson]=await Promise.all([import('./motion-lesson.mjs?v=20'),lessonFor(question)]);
+  const [{openMotion},lesson]=await Promise.all([import('./motion-lesson.mjs?v=21'),lessonFor(question)]);
   if(currentQuestion!==question||motion.hidden||document.querySelector('#pie-five,#motion-five'))return;
   const data=reconstructions[question.id];
   openMotion(data?.panels,question.id==='T1-022'?()=>pilot.click():null,lesson);

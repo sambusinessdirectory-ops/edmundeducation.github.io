@@ -10,7 +10,7 @@ const icons={
 const icon=name=>`<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[name]}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>`;
 const pad=n=>String(n).padStart(2,'0');
 const markup=({number,steps,chapters,kind="Pie"})=>`
- <header><div class="ml-brand"><i></i><div>${kind==='Table'?'TABLE':kind==='Map'?'MAP':kind==='Process'?'PROCESS DIAGRAM':kind==='Line'?'LINE GRAPH':kind.toUpperCase()+' CHART'} ${pad(number)} <span>／ 動態導學</span></div></div>
+ <header><div class="ml-brand"><i></i><div>${kind==='Mixed'?'MIXED CHARTS':kind==='Table'?'TABLE':kind==='Map'?'MAP':kind==='Process'?'PROCESS DIAGRAM':kind==='Line'?'LINE GRAPH':kind.toUpperCase()+' CHART'} ${pad(number)} <span>／ 動態導學</span></div></div>
  <button data-do="return" hidden>${icon('left')}返回範文<span></span></button>
  <button data-do="analysis" aria-label="查看 Edmund Sir 完整分析">${icon('book')}<span>完整分析</span></button>
  <button data-do="classic" aria-label="切換到版本一">${icon('layers')}<span>版本一</span></button>
@@ -45,9 +45,9 @@ export function openMotion(panels,onClassic,lesson){
  const {chapters,scenes,startOf,analysis,number,artwork}=lesson;
  const dialog=document.createElement('dialog');
  dialog.id='motion-five';
- dialog.setAttribute('aria-label','Edmund Sir 動態導學 · '+(lesson.kind==='Table'?'Table ':lesson.kind==='Map'?'Map ':lesson.kind==='Process'?'Process Diagram ':lesson.kind==='Line'?'Line Graph ':(lesson.kind||'Pie')+' Chart ')+pad(number));
+ dialog.setAttribute('aria-label','Edmund Sir 動態導學 · '+(lesson.kind==='Mixed'?'Mixed Charts ':lesson.kind==='Table'?'Table ':lesson.kind==='Map'?'Map ':lesson.kind==='Process'?'Process Diagram ':lesson.kind==='Line'?'Line Graph ':(lesson.kind||'Pie')+' Chart ')+pad(number));
  dialog.innerHTML=markup(lesson);
- if(['Bar','Line','Process','Map','Table'].includes(lesson.kind)){
+ if(['Bar','Line','Process','Map','Table','Mixed'].includes(lesson.kind)){
   dialog.dataset[lesson.kind.toLowerCase()]=number;
   dialog.querySelector('.ml-move').prepend(dialog.querySelector('[data-do=return]'));
  }
@@ -136,7 +136,7 @@ export function openMotion(panels,onClassic,lesson){
   }
   $('.ml-note').textContent=scene.note;
   button('return').hidden=origin===null;
-  $('.ml-brand').hidden=origin!==null&&!dialog.dataset.bar&&!dialog.dataset.line&&!dialog.dataset.process&&!dialog.dataset.map&&!dialog.dataset.table;
+  $('.ml-brand').hidden=origin!==null&&!dialog.dataset.bar&&!dialog.dataset.line&&!dialog.dataset.process&&!dialog.dataset.map&&!dialog.dataset.table&&!dialog.dataset.mixed;
   if(origin)button('return').querySelector('span').textContent=' · '+origin.section;
   button('prev').disabled=next===0;
   button('next').innerHTML=next===end?'完成 ✓':'下一步 '+icon('right');
@@ -149,14 +149,14 @@ export function openMotion(panels,onClassic,lesson){
   const translationLength=Array.from(stage.querySelectorAll('.ml-zh')).reduce((n,node)=>n+node.textContent.length,0);
   // The accessible table duplicates the whole chart. Exclude that transcript
   // and all earlier readings from the end-of-scene reading hold.
-  const reading=scene.graphic.type==='table'?scene.graphic.beats.at(-1)?.title||'':['process','map'].includes(scene.graphic.type)?scene.graphic.beats.at(-1)?.en||'':scene.graphic.type==='trace'?scene.graphic.beats.at(-1)?.formula||'':stage.innerText;
+  const reading=['table','mixed'].includes(scene.graphic.type)?scene.graphic.beats.at(-1)?.title||'':['process','map'].includes(scene.graphic.type)?scene.graphic.beats.at(-1)?.en||'':scene.graphic.type==='trace'?scene.graphic.beats.at(-1)?.formula||'':stage.innerText;
   hold=Math.max(4000,scene.note.length*135+translationLength*130+reading.split(/\s+/).length*310);
   // Still prompts have no timeline to drive a fade. Show their full
   // instruction immediately. A short drawing must also finish its caption.
   const artworkDuration=timeline.duration;
   if(!reduce.matches&&artworkDuration>0){
    const guided=scene.graphic.scan||scene.graphic.beats;
-   const waitForEvidence=['trace','proof','reveal'].includes(scene.graphic.phase)&&['process','map','table'].includes(scene.graphic.type);
+   const waitForEvidence=['trace','proof','reveal'].includes(scene.graphic.phase)&&['process','map','table','mixed'].includes(scene.graphic.type);
    const duration=guided?250:480;
    const delay=guided&&!waitForEvidence?0:Math.max(0,artworkDuration-450);
    const hint=$('.ml-note').animate([{opacity:0},{opacity:1}],{duration,delay,fill:'both'});
@@ -200,9 +200,9 @@ export function openMotion(panels,onClassic,lesson){
   body.replaceChildren();
   notes.classList.toggle('lg-source',source);
   const process=source&&lesson.kind==='Process';
-  notes.querySelector('strong').textContent=process?'原題圖 · 目前標記':'Edmund Sir　完整分析';
-  notes.setAttribute('aria-label',process?'放大原題圖':'Edmund Sir 完整分析');
-  button('dismiss').setAttribute('aria-label',process?'關閉原題圖':'關閉完整分析');
+  notes.querySelector('strong').textContent=process?'原題圖 · 目前標記':source?'原題圖':'Edmund Sir　完整分析';
+  notes.setAttribute('aria-label',source?'放大原題圖':'Edmund Sir 完整分析');
+  button('dismiss').setAttribute('aria-label',source?'關閉原題圖':'關閉完整分析');
   if(process){
    const sheet=stage.querySelector('.pc-sheet');
    if(!sheet){body.textContent='原圖未能載入。請檢查連線後重試。';notes.showModal();return}
@@ -228,7 +228,7 @@ export function openMotion(panels,onClassic,lesson){
   if(source){
    const img=document.createElement('img');
    img.src=lesson.reference;
-   img.alt=(lesson.kind==='Table'?'Table ':lesson.kind==='Map'?'Map ':lesson.kind==='Process'?'Process Diagram ':'Line Graph ')+number+' 原題圖';
+   img.alt=(lesson.kind==='Mixed'?'Mixed Charts ':lesson.kind==='Table'?'Table ':lesson.kind==='Map'?'Map ':lesson.kind==='Process'?'Process Diagram ':'Line Graph ')+number+' 原題圖';
    img.onerror=()=>{if(body.contains(img))body.replaceChildren('原圖未能載入。請檢查連線後重試。')};
    body.append(img);
    notes.showModal();notes.scrollTop=0;
