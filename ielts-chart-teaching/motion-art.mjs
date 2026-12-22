@@ -163,9 +163,9 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
  }
  const motion=[],updates=[];
  let duration=0;
- function animate(el,frames,delay=0,ms=600,easing=glide){
+ function animate(el,frames,delay=0,ms=600,easing=glide,fill='both'){
   if(!el||reduced)return;
-  const a=el.animate(frames,{duration:ms,delay,fill:'both',easing});
+  const a=el.animate(frames,{duration:ms,delay,fill,easing});
   a.pause();a.currentTime=0;
   motion.push(a);
   duration=Math.max(duration,delay+ms);
@@ -271,7 +271,14 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
   const delay=g.cue?(g.cue+i*120):(second?1400:570)+(addQualifier&&node.classList.contains('ml-ink')?420:i*120);
   animate(node,[{transform:'translateY(108%) scale(.92)',opacity:0},{transform:'translateY(-3%) scale(1.015)',opacity:1,offset:.8},{transform:'none',opacity:1}],delay,720);
  });
- each('.ml-chunk',(node,i)=>animate(node,[{clipPath:'inset(0 100% 0 0)',opacity:0},{clipPath:'inset(0 0 0 0)',opacity:1}],180+i*270,690));
+ // A clip rectangle on a wrapping inline phrase hides later fragments.
+ // Fade those phrases and release the animation layer after each reveal.
+ const inline=stage.closest('[data-bar]');
+ each('.ml-chunk',(node,i)=>{
+  const delay=180+i*270;
+  if(inline)animate(node,[{opacity:0},{opacity:1}],delay,690,glide,'backwards');
+  else animate(node,[{clipPath:'inset(0 100% 0 0)',opacity:0},{clipPath:'inset(0 0 0 0)',opacity:1}],delay,690);
+ });
  each('.ml-chunk',(chunk,i)=>{
   const mark=chunk.querySelector('mark');
   if(mark)animate(mark,[{backgroundSize:'0% 100%'},{backgroundSize:'100% 100%'}],640+i*270,630);

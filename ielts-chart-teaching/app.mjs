@@ -194,7 +194,7 @@ motion.hidden=true;
 const barLessons=Object.fromEntries(Array.from({length:8},(_,i)=>{
  const n=i+1;
  return ['T1-00'+n,async()=>{
-  const [{barLesson},material]=await Promise.all([import('./bar-course.mjs?v=1'),import('./bar-'+n+'.mjs?v=1')]);
+  const [{barLesson},material]=await Promise.all([import('./bar-course.mjs?v=2'),import('./bar-'+n+'.mjs?v=2')]);
   return {lesson:()=>barLesson(n,material)};
  }];
 }));
@@ -211,7 +211,7 @@ motion.onclick=async()=>{
  motion.disabled=true;
  try{
   const question=currentQuestion;
-  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=8'),motionLessons[question.id]?.()]);
+  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=9'),motionLessons[question.id]?.()]);
   if(currentQuestion!==question||motion.hidden||document.querySelector('#pie-five,#motion-five'))return;
   const data=reconstructions[question.id];
   openMotion(data?.panels,module?null:()=>pilot.click(),module?.lesson(data));
