@@ -130,7 +130,7 @@ const base=process.env.PIE_URL||'http://localhost:8764';
     for(let i=0;i<6;i++)el.querySelector('[data-do=next]').click();
     for(let i=0;i<3;i++)el.querySelector('[data-do=prev]').click();
    });
-   assert.equal(await d.locator('h2').textContent(),scenes[3].title);
+   assert.equal(await d.locator('h2').textContent(),scenes[0].title);
    await d.locator('.ml-topic select').selectOption('0');
    await click('auto');
    await p.waitForFunction(()=>document.querySelector('#motion-five .ml-index span').textContent.includes('02 / '),null,{timeout:18000});
@@ -143,6 +143,7 @@ const base=process.env.PIE_URL||'http://localhost:8764';
    await d.locator('.ml-topic select').selectOption('3');
    await d.locator('button[data-scene="'+(startOf(3)+2)+'"]').click();
    await d.locator('.ml-speed').selectOption('1');
+   await d.locator('[data-do=next]:enabled').waitFor();
    const drift=await d.evaluate(async dialog=>{
     const stage=dialog.querySelector('.ml-stage');
     const bounds=()=>[...stage.querySelectorAll('.ml-disc svg')].flatMap(svg=>{
