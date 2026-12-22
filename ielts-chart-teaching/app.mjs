@@ -235,7 +235,7 @@ motion.onclick=async()=>{
  motion.disabled=true;
  try{
   const question=currentQuestion;
-  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=12'),motionLessons[question.id]?.(question)]);
+  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=13'),motionLessons[question.id]?.(question)]);
   if(currentQuestion!==question||motion.hidden||document.querySelector('#pie-five,#motion-five'))return;
   const data=reconstructions[question.id];
   openMotion(data?.panels,module?null:()=>pilot.click(),module?.lesson(data));
@@ -245,7 +245,7 @@ motion.onclick=async()=>{
 pilot.onclick=async()=>{
  pilot.disabled=true;
  try{
-  const {openLesson}=await import('./pie-five.mjs?v=1');
+  const {openLesson}=await import('./pie-five.mjs?v=2');
   if(!pilot.hidden && !document.querySelector('#motion-five')) openLesson(reconstructions['T1-022']);
  }catch(error){console.error(error);notice('動畫暫時未能載入，請再試。');}
  finally{pilot.disabled=false;}

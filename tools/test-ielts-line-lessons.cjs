@@ -191,7 +191,8 @@ const base=process.env.LINE_URL||'http://localhost:8764';
      for(const [i,s] of scenes.entries()){
       const g=s.graphic;
       if(i&&scenes[i-1].chapter!==s.chapter){
-       jump(scenes[i-1]);go('next');step(950);
+       jump(scenes[i-1]);if(q('[data-do=next]').disabled)step(600000);
+       go('next');step(950);
        check(q('.bc-chapter')&&getComputedStyle(q('.bc-chapter')).opacity>.95,'chapter');
        go('skip');check(!q('.bc-chapter')&&q('h2').textContent===s.title,'skip');
        go('prev');check(q('.bc-chapter'),'backwards');step(2000);check(!q('.bc-chapter'),'stale chapter');

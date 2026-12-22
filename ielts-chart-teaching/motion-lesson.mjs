@@ -61,12 +61,19 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
  const select=$('.ml-topic select'),stage=$('.ml-stage'),notes=$('.ml-notes');
  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
  const speed=$('.ml-speed'), play=button('play'),auto=button('auto');
- const end=scenes.length-1;
+ const end=scenes.length-1,nextButton=button('next');
+ // Use the scene clock for both pointer and keyboard navigation. The
+ // reading hold after playback is optional, even in continuous mode.
+ function syncNext(){
+  nextButton.disabled=elapsed<timeline.duration;
+  nextButton.title=nextButton.disabled?(playing?'動畫播放完畢後可前進':'請先繼續播放動畫'):'';
+ }
  let resumeAfterNotes=false,stepBy;
  let position=0,origin=null,timeline,frame,elapsed=0,last=0,hold=0,playing=false,continuous=false;
  const cleanup=new AbortController();
  const listen=(el,type,fn)=>el.addEventListener(type,fn,{signal:cleanup.signal});
  function controls(){
+  syncNext();
   const state=playing?'暫停':elapsed<timeline.duration?'繼續播放':continuous?'繼續連播':'播放動畫';
   play.setAttribute('aria-label',state);
   play.title=state;
@@ -86,6 +93,7 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   last=now;
   if(moving)timeline.seek(Math.min(elapsed,timeline.duration));
   if(elapsed>=timeline.duration){
+   if(moving)syncNext();
    if(!continuous||position===end){
     if(position===end)continuous=false;
     pause();return;
@@ -139,23 +147,33 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   $('.ml-index span').textContent=`${scene.part+1} / ${scene.count}　·　${pad(position+1)} / ${scenes.length}`;
   $('.ml-progress i').style.width=(100*(next+1)/scenes.length)+'%';
   timeline=(lesson.compose||compose)(stage,scene,panels,reduce.matches,replay,backwards,artwork);
-  stepBy=timeline.stepBy;
+  const readMark=timeline.stepBy;
   const translationLength=Array.from(stage.querySelectorAll('.ml-zh')).reduce((n,node)=>n+node.textContent.length,0);
   // The accessible table duplicates the whole chart. Exclude that transcript
   // and all earlier readings from the end-of-scene reading hold.
   const reading=['process','map'].includes(scene.graphic.type)?scene.graphic.beats.at(-1)?.en||'':scene.graphic.type==='trace'?scene.graphic.beats.at(-1)?.formula||'':stage.innerText;
   hold=Math.max(4000,scene.note.length*135+translationLength*130+reading.split(/\s+/).length*310);
-  if(!reduce.matches){
+  // Still prompts have no timeline to drive a fade. Show their full
+  // instruction immediately. A short drawing must also finish its caption.
+  const artworkDuration=timeline.duration;
+  if(!reduce.matches&&artworkDuration>0){
    const guided=scene.graphic.scan||scene.graphic.beats;
    const waitForEvidence=['trace','proof','reveal'].includes(scene.graphic.phase)&&['process','map'].includes(scene.graphic.type);
-   const hint=$('.ml-note').animate([{opacity:0},{opacity:1}],
-     {duration:guided?250:480,delay:guided&&!waitForEvidence?0:Math.max(0,timeline.duration-450),fill:'both'});
+   const duration=guided?250:480;
+   const delay=guided&&!waitForEvidence?0:Math.max(0,artworkDuration-450);
+   const hint=$('.ml-note').animate([{opacity:0},{opacity:1}],{duration,delay,fill:'both'});
    hint.pause();hint.currentTime=0;
    const base=timeline;
-   timeline={duration:base.duration+30,seek(t){base.seek(t);hint.currentTime=t;},stop(){hint.cancel();base.stop();}};
+   timeline={duration:Math.max(artworkDuration,delay+duration),seek(t){base.seek(Math.min(t,artworkDuration));hint.currentTime=t;},stop(){hint.cancel();base.stop();}};
   }
   if(cross&&from!==scene.chapter&&lesson.chapterIntro&&!reduce.matches)
    timeline=lesson.chapterIntro(dialog,timeline,from,scene.chapter,chapters,lesson.goals);
+  // Mark navigation stops 1 ms before the next reading. At the last
+  // mark settle the entire scene, including any remaining caption fade.
+  stepBy=readMark&&((delta)=>{
+   const t=readMark(delta);
+   return t>=artworkDuration-1?timeline.duration:(timeline.lead||0)+t;
+  });
   if(timeline.duration||continuous)run();else pause();
  }
  // A detour can span several graphics. Keep the bookmark until the reader returns.
@@ -269,7 +287,7 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
     elapsed=timeline.lead;timeline.seek(elapsed);run();break;
    case 'return':returnToEssay();break;
    case 'prev':go(position-1);break;
-   case 'next':if(position===end)dialog.close();else go(position+1);break;
+   case 'next':if(nextButton.disabled)return;if(position===end)dialog.close();else go(position+1);break;
    case 'replay':show(position,true);break;
    case 'play':
     if(playing)pause();
@@ -287,7 +305,7 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
    case 'earlier':case 'later':
     if(stepBy){
      continuous=false;pause();
-     elapsed=(timeline.lead||0)+stepBy(d.do==='later'?1:-1);
+     elapsed=stepBy(d.do==='later'?1:-1);
      if(!reduce.matches)timeline.seek(elapsed);
      controls();
     }
@@ -302,7 +320,9 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
  dialog.onkeydown=e=>{
   if(e.defaultPrevented||notes.open||e.target.matches('select,textarea,input')||e.metaKey||e.altKey||e.ctrlKey)return;
   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
-   e.preventDefault();go(position+(e.key==='ArrowRight'?1:-1));
+   e.preventDefault();
+   if(e.key==='ArrowRight'&&(nextButton.disabled||e.repeat))return;
+   go(position+(e.key==='ArrowRight'?1:-1));
   }
  };
  listen(reduce,'change',()=>{show(position,true);if(notes.open)pause();});
