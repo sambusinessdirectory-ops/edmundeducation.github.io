@@ -1,6 +1,6 @@
 import {fmt,describe} from './line-analysis.mjs?v=1';
-import {barCompose} from './bar-art.mjs?v=2';
-import {compose} from './motion-art.mjs?v=9';
+import {barCompose} from './bar-art.mjs?v=20';
+import {compose} from './motion-art.mjs?v=20';
 
 const symbols=['●','◆','▲','■','✚','✦'];
 const clamp=x=>Math.max(0,Math.min(1,x));

@@ -1,6 +1,6 @@
 // A row represents a printed group, a column a series. IDs stay attached to the
 // source marks even when the comparison changes direction or the layout stacks.
-import {compose} from './motion-art.mjs?v=8';
+import {compose} from './motion-art.mjs?v=20';
 import {format} from './data.mjs';
 
 const colour=c=>'bc-'+c;

@@ -1,19 +1,4 @@
 import {guideArt} from './pie-guide.mjs?v=1';
-import {essay} from './pie-five-text.mjs?v=2';
-// Writing Practice, essay-memory-lessons/model-essay-5-ielts-task1-pie-charts.js
-// Same sentence order as the original essay. Only punctuation spacing is normalised.
-export const chinese=[
-  "這些圓餅圖比較了葉門和意大利在 2000 年的人口年齡結構，並展示了 2050 年的預測。",
-  "整體而言，葉門在 2000 年的人口明顯比意大利年輕，而這種情況預計在 2050 年仍會維持。",
-  "然而，兩國人口都預計會老化：兒童所佔比例將會下降，而較年長的群體會變得更突出，尤其是意大利 60 歲及以上的人口。",
-  "在葉門，0 至 14 歲兒童在 2000 年佔人口略多於一半，為 50.1%，稍高於 15 至 59 歲人口的 46.3%。",
-  "到 2050 年，這種模式預計會逆轉，工作年齡人口將上升至 57.3%，而兒童比例則下降至 37.0%。",
-  "老年人口仍會相對較少，儘管預計會從 3.6% 上升至 5.7%。",
-  "意大利則呈現出明顯更老化的人口結構。",
-  "在 2000 年，15 至 59 歲人口佔最大比例，為 61.6%；60 歲以上人口佔 24.1%；兒童則只佔 14.3%。",
-  "到 2050 年，60 歲以上人口預計會大幅上升至 42.3%，接近工作年齡人口的 46.2%；相反，最年輕組別將小幅下降至 11.5%。"
-];
-const translation=(start,end=start+1)=>`<div class="ml-zh" lang="zh-Hant">${chinese.slice(start,end).join('')}</div>`;
 const palette=[['#35d59b','#008765','#005946'],['#8ab6ff','#406be1','#254694'],['#ffda70','#ed9427','#b96915'],
  ['#ccafff','#8455c3','#513681'],['#ffab99','#d85858','#923539'],['#81d9e2','#16899d','#0f5665']];
 const ages=['0–14','15–59','60+'];
@@ -76,7 +61,7 @@ const evidence=[
  [['while those',12,4],['',12,5]],
  [['close to',13,2],['whereas',13,4],['',14,0]]
 ];
-function linked(i){
+function linked(i,essay){
  let rest=essay[i];
  return evidence[i].map(([cut,step,part])=>{
   const n=cut?rest.indexOf(cut):rest.length;
@@ -85,7 +70,7 @@ function linked(i){
   return `<button data-evidence="${step},${part}">${words}</button>`;
  }).join(' ');
 }
-function assemble(id,accent){
+function assemble(id,accent,essay){
  const text=essay[id];
  const fragments=text.split(/(?<=,|:|;) | (?=and show|the age profiles|just over half|will become|with the working|though it|in 2000 and)/);
  const highlights=id===3?[accent,'slightly exceeding']:[accent];
@@ -95,7 +80,8 @@ function assemble(id,accent){
  }).join(' ');
 }
 
-function artwork(g,panels){
+export function pilotArtwork(g,panels,{essay,chinese}){
+ const translation=(start,end=start+1)=>`<div class="ml-zh" lang="zh-Hant">${chinese.slice(start,end).join('')}</div>`;
  const wheel=(id,i=0)=>ring(panels[id],id,g.age,i);
  switch(g.type){
  case 'brief':case 'scan':return guideArt(g,panels,ages.map(a=>a+' 歲'),n=>n.toFixed(1));
@@ -133,18 +119,18 @@ function artwork(g,panels){
    <div class="ml-keyword">${kinetic('reverse','reverse')}</div></div>`;
  case 'contrast':return `<div class="ml-contrast"><div class="age2">${ageLabel(2)}<strong>+18.2</strong>個百分點<b>surge</b></div>
  <div class="ml-keyword">${kinetic('whereas','whereas')}</div><div class="age0">${ageLabel(0)}<strong>−2.8</strong>個百分點<b>shrink slightly</b></div></div>`;
- case 'line':return `<div class="ml-line"><div class="ml-caption">MODEL SENTENCE　 /　${String(g.id+1).padStart(2,'0')}</div><p lang="en">${assemble(g.id,g.phrase)}</p>${translation(g.id)}</div>`;
- case 'read':return `<div class="ml-reading">${[[0,1,'Introduction'],[1,3,'Overview'],[3,6,'Body 1'],[6,9,'Body 2']].filter(([i])=>i>=g.start&&i<g.end).map(([a,b,name])=>`<section><small>${name}</small><p lang="en">${essay.slice(a,b).map((_,i)=>linked(a+i)).join(' ')}</p>${translation(a,b)}</section>`).join('')}</div>`;
+ case 'line':return `<div class="ml-line"><div class="ml-caption">MODEL SENTENCE　 /　${String(g.id+1).padStart(2,'0')}</div><p lang="en">${assemble(g.id,g.phrase,essay)}</p>${translation(g.id)}</div>`;
+ case 'read':return `<div class="ml-reading">${[[0,1,'Introduction'],[1,3,'Overview'],[3,6,'Body 1'],[6,9,'Body 2']].filter(([i])=>i>=g.start&&i<g.end).map(([a,b,name])=>`<section><small>${name}</small><p lang="en">${essay.slice(a,b).map((_,i)=>linked(a+i,essay)).join(' ')}</p>${translation(a,b)}</section>`).join('')}</div>`;
  }
 }
 
 // One clock drives the vector geometry, Web Animations and reading holds.
 // A paused animation owns no timers and can be discarded on any navigation.
-export function compose(stage,scene,panels,reduced,replay,backwards,render=artwork){
+export function compose(stage,scene,panels,reduced,replay,backwards,render){
  const g=scene.graphic;
  // Hand the same number or phrase to its next position across a cut.
  const anchors=new Map();
- const identity=el=>render===artwork?el.textContent:el.dataset.key||el.textContent;
+ const identity=el=>stage.closest('[data-pie="5"]')?el.textContent:el.dataset.key||el.textContent;
  if(!replay&&!reduced){
   for(const el of stage.querySelectorAll('.ml-digit,.ml-labels i,.ml-bar b,.ml-ink,mark')){
    const rect=el.getBoundingClientRect();
@@ -214,7 +200,7 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
   const changed=last?.focus!==el.dataset.focus;
   const morph=el.dataset.from!==''||(g.change&&id%2===1);
   const origin=morph?panels[el.dataset.from!==''?Number(el.dataset.from):id-1].values:target;
-  const percent=render===artwork?pct:n=>Math.round(n)+'%';
+  const percent=stage.closest('[data-pie="5"]')?pct:n=>Math.round(n)+'%';
   const start=180+i*(g.stagger??85);
   duration=Math.max(duration,start+1250);
   const draw=t=>{
