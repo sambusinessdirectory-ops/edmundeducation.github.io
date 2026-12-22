@@ -44,10 +44,11 @@ for paper3_audit_tree in (
 # the checked JavaScript source-unit package instead.
 (args.site / "paper3" / "2023-b2" / "stage4-evidence-ledger.json").unlink(missing_ok=True)
 # Keep readable sources in Git. Compact the generated Pages copies only,
-# including the indented IELTS practice JSON alongside the app manifests.
+# including the indented IELTS data alongside the app manifests.
 compact_files = [
     *(args.site / "pwa-manifests").glob("*.webmanifest"),
     *(args.site / "ielts-curation-data").glob("practice-*.json"),
+    *args.site.glob("ielts-speaking-part3-question-types.json"),
 ]
 for path in compact_files:
     original = path.read_bytes()
