@@ -32,7 +32,15 @@ const base=process.env.BAR_URL||'http://localhost:8764';
  const {barLesson}=await import('../ielts-chart-teaching/bar-course.mjs');
  const numbers=process.env.BARS||'12345678';
  const d=p.locator('#motion-five'), failures=[];
- await p.emulateMedia({reducedMotion:'reduce'});
+ async function changeMotion(reduce){
+  await p.emulateMedia({reducedMotion:reduce?'reduce':'no-preference'});
+  // WebKit can update an existing MediaQueryList one frame after fresh queries.
+  await p.waitForFunction(value=>{
+   const btn=document.querySelector('#motion-five [data-do=play]');
+   return matchMedia('(prefers-reduced-motion: reduce)').matches===value&&(!btn||btn.disabled===value);
+  },reduce);
+ }
+ await changeMotion(true);
  await p.goto(base+'/ielts-chart-teaching.html#T1-00'+numbers[0]);
  const sizes=[[1440,750],[1280,850],[820,1030],[390,844],[320,568],[768,530],[1024,645],[1520,1030],[375,667]];
  let total=0,count=0;
@@ -76,7 +84,7 @@ const base=process.env.BAR_URL||'http://localhost:8764';
      check(dialog.scrollWidth<=dialog.clientWidth+1,'controls');
      const area=stage.getBoundingClientRect();
      if(!['type','line','read'].includes(s.graphic.type)){
-      const elements=[stage.firstElementChild,...stage.querySelectorAll('.bc-vertical b,.bc-horizontal b,.bc-group>strong,.bc-audit table,.bc-meta,.bc-proof,.bc-scope strong')];
+      const elements=[stage.firstElementChild,...stage.querySelectorAll('.bc-vertical b,.bc-horizontal b,.bc-group>strong,.bc-audit table,.bc-steps,.bc-caption,.bc-meta,.bc-proof,.bc-scope strong')];
       if(!q('.bc-wide')?.offsetWidth&&q('.bc-table'))elements.push(q('.bc-table'));
       for(const el of elements){
        const b=el.getBoundingClientRect();if(!b.width)continue;
@@ -130,6 +138,8 @@ const base=process.env.BAR_URL||'http://localhost:8764';
      const b=passages()[j];b.scrollIntoView({block:'center'});
      const [step,part]=b.dataset.evidence.split(',').map(Number);
      b.click();
+     const back=q('[data-do=return]'),prev=q('[data-do=prev]');
+     if(back.nextElementSibling!==prev||back.hidden||back.getBoundingClientRect().right>prev.getBoundingClientRect().left||dialog.scrollWidth>dialog.clientWidth+1)throw Error('return placement');
      if(q('h2').textContent!==scenes.find(x=>x.step===step&&x.part===part).title)throw Error('destination');
      q('[data-do=next]').click();q('[data-do=replay]').click();q('[data-do=return]').click();
      if(q('h2').textContent!==s.title||document.activeElement!==passages()[j])throw Error('bookmark');
@@ -140,8 +150,125 @@ const base=process.env.BAR_URL||'http://localhost:8764';
    return links;
   },{scenes,paired});
   total+=scenes.length;count+=result;
+  // Exercise the player clock at points inside each comparison. This catches
+  // stationary tables, stale masks, wrong coordinates and obscured evidence.
+  await changeMotion(false);
+  for(const [width,height] of [[1350,922],[320,568]]){
+   await p.setViewportSize({width,height});
+   await d.evaluate((e,scenes)=>{
+    const q=s=>e.querySelector(s),go=a=>q('[data-do='+a+']').click();
+    let tick;
+    const raf=window.requestAnimationFrame;
+    const check=(ok,msg)=>{if(!ok)throw Error(msg+' '+q('.ml-index span').textContent)};
+    const jump=s=>{const select=q('.ml-topic select');select.value=s.step;select.dispatchEvent(new Event('change'));q('[data-scene="'+scenes.indexOf(s)+'"]').click()};
+    const step=ms=>tick(performance.now()+ms);
+    try{
+     window.requestAnimationFrame=fn=>{tick=fn;return 0};
+     for(const [i,s] of scenes.entries()){
+      const g=s.graphic;
+      if(i&&scenes[i-1].chapter!==s.chapter){
+       jump(scenes[i-1]);go('next');step(950);
+       check(q('.bc-chapter')&&getComputedStyle(q('.bc-chapter')).opacity>.95,'chapter');
+       go('skip');check(!q('.bc-chapter')&&q('h2').textContent===s.title,'skip');
+       go('prev');check(q('.bc-chapter'),'backwards');step(2000);check(!q('.bc-chapter'),'stale chapter');
+      }
+      if(g.scan){
+       jump(s);
+       const board=q('.bc-wide').offsetWidth?q('.bc-wide'):q('.bc-table');
+       const marks=[...board.querySelectorAll('.bc-mark')];
+       const delays=new Map();
+       for(const mark of marks)for(const a of mark.getAnimations()){
+        const {delay,duration}=a.effect.getTiming();
+        if(a.effect.getKeyframes().some(f=>f.boxShadow))delays.set(delay,duration);
+       }
+       const scans=g.scan.split(',');
+       check(delays.size===scans.length,'scan count');
+       let j=0;
+       for(const [delay,duration] of [...delays].sort(([a],[b])=>a-b)){
+        step(delay+duration/2);
+        const masks=scans[j++].split(' ');
+        for(const mark of marks){
+         const rc=mark.dataset.cell.split(':');
+         const expected=masks.some(mask=>rc.every((v,i)=>mask[i]==='*'||mask[i]===v));
+         const lit=getComputedStyle(mark.querySelector('b')).backgroundColor==='rgb(255, 223, 131)';
+         check(lit===expected,'search '+j+' cell '+rc);
+        }
+       }
+      }
+      if(g.type==='detail'){
+       jump(scenes[i-1]);step(10000);go('next');step(350);
+       check(q('.bc-ghost')&&[...e.querySelectorAll('.bc-measure i')].every(el=>getComputedStyle(el).transform!=='none'),'chart handoff');
+       step(6000);check(getComputedStyle(q('.bc-proof')).opacity==='1','proof');
+      }
+      if(g.type==='audit'){
+       jump(s);
+       const spans=[...e.querySelectorAll('.bc-steps span')];
+       for(const [j,[mask,text]] of g.beats.entries()){
+        const a=spans[j].getAnimations()[0].effect.getTiming();
+        step(a.delay+a.duration/2);
+        check(getComputedStyle(spans[j]).opacity>.95&&spans[j].textContent.endsWith(text),'explanation');
+        const rows=q('tbody').rows;
+        const indices=(x,n)=>x==='*'?Array.from({length:n},(_,k)=>k):[Number(x)];
+        for(const [r,c] of mask.split(' ')){
+         for(const row of indices(r,rows.length)){
+          for(const col of indices(c,rows[row].cells.length-1)){
+           const el=rows[row].cells[col+1];
+           check(el&&getComputedStyle(el).backgroundColor==='rgb(255, 227, 153)','missing focus '+mask+' '+text);
+          }
+         }
+        }
+       }
+       step(30000);
+       check(q('.bc-answer')&&getComputedStyle(spans.at(-1)).opacity==='1','conclusion');
+      }
+      if(g.type==='line'){
+       jump(s);step(30000);
+       for(const chunk of e.querySelectorAll('.ml-chunk')){
+        const css=getComputedStyle(chunk);
+        check(css.clipPath==='none'&&css.opacity==='1','clipped model');
+       }
+      }
+     }
+    }finally{window.requestAnimationFrame=raf}
+   },scenes);
+  }
+  if(process.env.PIXELS){
+   for(const [width,height] of [[1461,927],[1350,922],[390,844]]){
+    await p.setViewportSize({width,height});
+    for(const [i,s] of scenes.entries()){
+     if(s.graphic.type!=='line')continue;
+     await d.evaluate((e,[step,i])=>{
+      const select=e.querySelector('.ml-topic select');select.value=step;select.dispatchEvent(new Event('change'));
+      e.querySelector('[data-scene="'+i+'"]').click();
+      const b=e.querySelector('[data-do=play]');if(b.title==='暫停')b.click();
+      for(const a of e.querySelectorAll('.ml-line *'))for(const anim of a.getAnimations())anim.currentTime=anim.effect.getComputedTiming().endTime;
+     },[s.step,i]);
+     const model=d.locator('.ml-line p');
+     const rendered=await model.screenshot();
+     await model.evaluate(el=>el.querySelectorAll('.ml-chunk').forEach(c=>{c.getAnimations().forEach(a=>a.cancel());c.style.setProperty('clip-path','none','important')}));
+     const reference=await model.screenshot();
+     if(!rendered.equals(reference)){
+      // A layer promotion can change antialiasing at a glyph edge. Compare
+      // the decoded pixels, never tolerate a missing stroke or shifted text.
+      const changed=await p.evaluate(async urls=>{
+       const [a,b]=await Promise.all(urls.map(async data=>{
+        const image=new Image();image.src='data:image/png;base64,'+data;await image.decode();
+        const canvas=document.createElement('canvas');
+        canvas.width=image.width;canvas.height=image.height;
+        const ctx=canvas.getContext('2d');ctx.drawImage(image,0,0);
+        return ctx.getImageData(0,0,image.width,image.height).data;
+       }));
+       if(a.length!==b.length)return Infinity;
+       let n=0;for(let k=0;k<a.length;k++)if(Math.abs(a[k]-b[k])>12)n++;
+       return n;
+      },[rendered,reference].map(b=>b.toString('base64')));
+      assert.equal(changed,0,'painted model differs '+id+' step '+(i+1)+' width '+width);
+     }
+    }
+   }
+  }
   if(!process.env.QUICK){
-   await p.setViewportSize({width:1280,height:850});await p.emulateMedia({reducedMotion:'no-preference'});
+   await p.setViewportSize({width:1280,height:850});
    const drift=await d.evaluate(async dialog=>{
     const q=s=>dialog.querySelector(s);
     const jump=q('.ml-topic select');jump.value='2';jump.dispatchEvent(new Event('change'));
@@ -162,8 +289,9 @@ const base=process.env.BAR_URL||'http://localhost:8764';
     }
     return samples;
    });
-   assert(drift.every(n=>n>1));await p.emulateMedia({reducedMotion:'reduce'});
+   assert(drift.every(n=>n>1));
   }
+  await changeMotion(true);
   await d.locator('[data-do=close]').click();await d.waitFor({state:'detached'});
   console.log(id,scenes.length,'scenes',result,'round trips',failures.length,'cumulative layout failures');
  }

@@ -1,6 +1,6 @@
 import * as pilot from './motion-story.mjs?v=4';
 import {analysis as pilotAnalysis} from './pie-five-text.mjs?v=2';
-import {compose} from './motion-art.mjs?v=7';
+import {compose} from './motion-art.mjs?v=8';
 
 const icons={
  left:'M14 5l-7 7 7 7',right:'M10 5l7 7-7 7',close:'M6 6l12 12M6 18L18 6',
@@ -49,7 +49,10 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
  dialog.id='motion-five';
  dialog.setAttribute('aria-label','Edmund Sir 動態導學 · '+(lesson.kind||'Pie')+' Chart '+pad(number));
  dialog.innerHTML=markup(lesson);
- if(lesson.kind==='Bar')dialog.dataset.bar=number;
+ if(lesson.kind==='Bar'){
+  dialog.dataset.bar=number;
+  dialog.querySelector('.ml-move').prepend(dialog.querySelector('[data-do=return]'));
+ }
  else dialog.dataset.pie=number;
  if(!onClassic)dialog.querySelector('[data-do="classic"]').remove();
  document.body.append(dialog);
@@ -102,7 +105,8 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   controls();
   frame=requestAnimationFrame(tick);
  }
- function show(next,replay=false){
+ function show(next,replay=false,cross=false){
+  const from=scenes[position].chapter;
   if(next<0||next>end)return;
   const backwards=next<position;
   position=next;
@@ -126,7 +130,7 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   }
   $('.ml-note').textContent=scene.note;
   button('return').hidden=origin===null;
-  $('.ml-brand').hidden=origin!==null;
+  $('.ml-brand').hidden=origin!==null&&!dialog.dataset.bar;
   if(origin)button('return').querySelector('span').textContent=' · '+origin.section;
   button('prev').disabled=next===0;
   button('next').innerHTML=next===end?'完成 ✓':'下一步 '+icon('right');
@@ -138,18 +142,21 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   const translationLength=Array.from(stage.querySelectorAll('.ml-zh')).reduce((n,node)=>n+node.textContent.length,0);
   hold=Math.max(4000,scene.note.length*135+translationLength*130+stage.innerText.split(/\s+/).length*310);
   if(!reduce.matches){
+   const guided=scene.graphic.scan||scene.graphic.beats;
    const hint=$('.ml-note').animate([{opacity:0},{opacity:1}],
-     {duration:480,delay:Math.max(0,timeline.duration-450),fill:'both'});
+     {duration:guided?250:480,delay:guided?0:Math.max(0,timeline.duration-450),fill:'both'});
    hint.pause();hint.currentTime=0;
    const base=timeline;
    timeline={duration:base.duration+30,seek(t){base.seek(t);hint.currentTime=t;},stop(){hint.cancel();base.stop();}};
   }
+  if(cross&&from!==scene.chapter&&lesson.chapterIntro&&!reduce.matches)
+   timeline=lesson.chapterIntro(dialog,timeline,from,scene.chapter,chapters,lesson.goals);
   if(timeline.duration||continuous)run();else pause();
  }
  // A detour can span several graphics. Keep the bookmark until the reader returns.
  function go(next){
   if(origin?.position===next)return returnToEssay();
-  show(next);
+  show(next,false,Math.abs(next-position)===1);
  }
  function returnToEssay(){
   const saved=origin;
@@ -216,6 +223,8 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
    show(startOf(step)+part);button('return').focus({preventScroll:true});return;
   }
   switch(d.do){
+   case 'skip':
+    elapsed=timeline.lead;timeline.seek(elapsed);run();break;
    case 'return':returnToEssay();break;
    case 'prev':go(position-1);break;
    case 'next':if(position===end)dialog.close();else go(position+1);break;
