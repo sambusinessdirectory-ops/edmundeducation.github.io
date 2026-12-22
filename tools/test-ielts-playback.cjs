@@ -37,7 +37,7 @@ const base=process.env.LESSON_URL||'http://localhost:8764';
  await p.goto(base+'/ielts-chart-teaching.html#T1-033');
  const d=p.locator('#motion-five');
  const result={lessons:0,scenes:0,animated:0};
- for(let n=1;n<=53;n++){
+ for(let n=1;n<=60;n++){
   const route='T1-'+String(n).padStart(3,'0');
   await p.locator('#chart-selector').selectOption(route);
   await p.locator('#motion-launch').click();await d.waitFor();

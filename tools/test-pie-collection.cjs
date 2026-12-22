@@ -237,7 +237,9 @@ const base=process.env.PIE_URL||'http://localhost:8764';
  await p.locator('#chart-selector').selectOption('T1-053');
  assert.equal(await p.locator('#motion-launch').isVisible(),true);
  await p.locator('#chart-selector').selectOption('T1-054');
- assert.equal(await p.locator('#motion-launch').isVisible(),false);
+ assert.equal(await p.locator('#motion-launch').isVisible(),true);
+ await p.locator('#chart-selector').selectOption('T1-060');
+ assert.equal(await p.locator('#motion-launch').isVisible(),true);
  console.log(JSON.stringify(failures.slice(0,24)));
  assert.deepEqual(errors,[]);assert.equal(failures.length,0);
  }finally{await browser.close()}
