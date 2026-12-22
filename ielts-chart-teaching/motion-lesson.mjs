@@ -12,7 +12,7 @@ const icons={
 const icon=name=>`<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[name]}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>`;
 const pad=n=>String(n).padStart(2,'0');
 const markup=({number,steps,chapters,kind="Pie"})=>`
- <header><div class="ml-brand"><i></i><div>${kind==='Process'?'PROCESS DIAGRAM':kind==='Line'?'LINE GRAPH':kind.toUpperCase()+' CHART'} ${pad(number)} <span>／ 動態導學</span></div></div>
+ <header><div class="ml-brand"><i></i><div>${kind==='Map'?'MAP':kind==='Process'?'PROCESS DIAGRAM':kind==='Line'?'LINE GRAPH':kind.toUpperCase()+' CHART'} ${pad(number)} <span>／ 動態導學</span></div></div>
  <button data-do="return" hidden>${icon('left')}返回範文<span></span></button>
  <button data-do="analysis" aria-label="查看 Edmund Sir 完整分析">${icon('book')}<span>完整分析</span></button>
  <button data-do="classic" aria-label="切換到版本一">${icon('layers')}<span>版本一</span></button>
@@ -47,9 +47,9 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
  const {chapters,scenes,startOf,analysis,number,artwork}=lesson;
  const dialog=document.createElement('dialog');
  dialog.id='motion-five';
- dialog.setAttribute('aria-label','Edmund Sir 動態導學 · '+(lesson.kind==='Process'?'Process Diagram ':lesson.kind==='Line'?'Line Graph ':(lesson.kind||'Pie')+' Chart ')+pad(number));
+ dialog.setAttribute('aria-label','Edmund Sir 動態導學 · '+(lesson.kind==='Map'?'Map ':lesson.kind==='Process'?'Process Diagram ':lesson.kind==='Line'?'Line Graph ':(lesson.kind||'Pie')+' Chart ')+pad(number));
  dialog.innerHTML=markup(lesson);
- if(['Bar','Line','Process'].includes(lesson.kind)){
+ if(['Bar','Line','Process','Map'].includes(lesson.kind)){
   dialog.dataset[lesson.kind.toLowerCase()]=number;
   dialog.querySelector('.ml-move').prepend(dialog.querySelector('[data-do=return]'));
  }
@@ -130,7 +130,7 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   }
   $('.ml-note').textContent=scene.note;
   button('return').hidden=origin===null;
-  $('.ml-brand').hidden=origin!==null&&!dialog.dataset.bar&&!dialog.dataset.line&&!dialog.dataset.process;
+  $('.ml-brand').hidden=origin!==null&&!dialog.dataset.bar&&!dialog.dataset.line&&!dialog.dataset.process&&!dialog.dataset.map;
   if(origin)button('return').querySelector('span').textContent=' · '+origin.section;
   button('prev').disabled=next===0;
   button('next').innerHTML=next===end?'完成 ✓':'下一步 '+icon('right');
@@ -143,11 +143,11 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   const translationLength=Array.from(stage.querySelectorAll('.ml-zh')).reduce((n,node)=>n+node.textContent.length,0);
   // The accessible table duplicates the whole chart. Exclude that transcript
   // and all earlier readings from the end-of-scene reading hold.
-  const reading=scene.graphic.type==='process'?scene.graphic.beats.at(-1)?.en||'':scene.graphic.type==='trace'?scene.graphic.beats.at(-1)?.formula||'':stage.innerText;
+  const reading=['process','map'].includes(scene.graphic.type)?scene.graphic.beats.at(-1)?.en||'':scene.graphic.type==='trace'?scene.graphic.beats.at(-1)?.formula||'':stage.innerText;
   hold=Math.max(4000,scene.note.length*135+translationLength*130+reading.split(/\s+/).length*310);
   if(!reduce.matches){
    const guided=scene.graphic.scan||scene.graphic.beats;
-   const waitForEvidence=['trace','proof','reveal'].includes(scene.graphic.phase)&&scene.graphic.type==='process';
+   const waitForEvidence=['trace','proof','reveal'].includes(scene.graphic.phase)&&['process','map'].includes(scene.graphic.type);
    const hint=$('.ml-note').animate([{opacity:0},{opacity:1}],
      {duration:guided?250:480,delay:guided&&!waitForEvidence?0:Math.max(0,timeline.duration-450),fill:'both'});
    hint.pause();hint.currentTime=0;
@@ -212,7 +212,7 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   if(source){
    const img=document.createElement('img');
    img.src=lesson.reference;
-   img.alt=(lesson.kind==='Process'?'Process Diagram ':'Line Graph ')+number+' 原題圖';
+   img.alt=(lesson.kind==='Map'?'Map ':lesson.kind==='Process'?'Process Diagram ':'Line Graph ')+number+' 原題圖';
    img.onerror=()=>{if(body.contains(img))body.replaceChildren('原圖未能載入。請檢查連線後重試。')};
    body.append(img);
    notes.showModal();notes.scrollTop=0;
@@ -300,7 +300,7 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   }
  };
  dialog.onkeydown=e=>{
-  if(notes.open||e.target.matches('select')||e.metaKey||e.altKey||e.ctrlKey)return;
+  if(e.defaultPrevented||notes.open||e.target.matches('select,textarea,input')||e.metaKey||e.altKey||e.ctrlKey)return;
   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
    e.preventDefault();go(position+(e.key==='ArrowRight'?1:-1));
   }
