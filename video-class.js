@@ -3212,6 +3212,7 @@
 	  playbackToken,
 	  sessionId,
 	  videoUrl: defaultSource.url,
+	  hasPractice: grant.hasPractice === true,
 	  captionLanguage: grant.captionLanguage === "zh-Hant" ? "zh-Hant" : null,
 	  sources,
 	  activeQuality: defaultSource.qualityCode,
@@ -3365,6 +3366,10 @@
 	rows.forEach((row, i) => ctx.fillText(row, width / 2, 5 + (i + .5) * lineHeight, width - 16));
   }
 
+  function studyToken() {
+	return state.studentSession.profile.trialMedia ? state.studentSession.token : state.playback.playbackToken;
+  }
+
   async function configureCaptions() {
 	const language = state.playback?.captionLanguage;
 	if (!language || !state.activeLesson || !state.studentSession) return;
@@ -3384,7 +3389,7 @@
 	try {
 	  const url = apiBase + "/v1/lessons/" + encodeURIComponent(state.activeLesson.id) + "/captions/" + encodeURIComponent(language);
 	  const response = await fetch(url, {
-		headers: { Authorization: "Bearer " + state.studentSession.token },
+		headers: { Authorization: "Bearer " + studyToken() },
 		signal: load.signal, cache: "no-store", redirect: "error"
 	  });
 	  if (!response.ok) throw new Error("Caption request failed");
@@ -3462,7 +3467,7 @@
   }
 
   async function loadPractice(lesson) {
-	if (lesson.id !== "listening-trial" || !state.studentSession?.profile.trialMedia) return;
+	if (!state.playback?.hasPractice || state.activeLesson?.id !== lesson.id) return;
 	clearPractice();
 	const load = new AbortController();
 	practiceLoad = load;
@@ -3471,7 +3476,7 @@
 	try {
 	  const [{ mountPractice }, bank] = await Promise.all([
 		import("./video-class-practice.mjs?v=20261221-study1"),
-		apiRequest("/v1/lessons/listening-trial/practice", { token: state.studentSession.token, signal: load.signal })
+		apiRequest("/v1/lessons/" + encodeURIComponent(lesson.id) + "/practice", { token: studyToken(), signal: load.signal })
 	  ]);
 	  if (load.signal.aborted) return;
 	  mountPractice(practiceHost, bank?.questions, {
@@ -3857,7 +3862,7 @@
 	const videoUrl = apiBase + "/v1/trial/listening?token=" + encodeURIComponent(profile.trialMedia);
 	return {
 	  sources: [{ url: videoUrl, qualityCode: "max", height: 1200, isDefault: true }],
-	  captionLanguage: "zh-Hant",
+	  captionLanguage: "zh-Hant", hasPractice: true,
 	  playbackToken: profile.trialMedia,
 	  playbackSessionId: profile.sessionCode,
 	  videoUrl,

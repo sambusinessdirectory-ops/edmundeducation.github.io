@@ -614,3 +614,52 @@ test("only admins set persistent, independent trial and regular lesson colours",
     assert.equal((await list()).lessons[0].watermarkMode, "white");
   });
 });
+
+test("regular lessons bind private captions and practice to the authorised master and active playback", async () => {
+  const key = "courses/dse/page-two.mp4";
+  const files = new Map([[key + ".zh-Hant.vtt", "WEBVTT\n\n"], [key + ".practice-v1.json", '{"questions":[]}']]);
+  const env = makeEnv(makeBucket({
+    head: async path => files.has(path) ? { size: files.get(path).length } : null,
+    get: async path => files.has(path) ? { body: files.get(path) } : null
+  }));
+  let revoked = false;
+  await withRpcStub((name, body) => {
+    if (name === "video_class_student_me") return [{ student_id: STUDENT_ID }];
+    if (name === "video_class_create_playback") return [{
+      student_id: STUDENT_ID, lesson_id: LESSON_A, playback_id: PLAYBACK_ID, slug: "page-two",
+      object_key: key, expires_at: new Date(Date.now() + 3600000).toISOString()
+    }];
+    if (name === "video_class_playback_list_renditions") return [{ quality_code: "max", is_default: true }];
+    if (name === "video_class_authorize_rendition") {
+      assert.equal(body.p_quality_code, "max");
+      assert.equal(body.p_playback_id, PLAYBACK_ID);
+      return revoked ? [] : [{ lesson_id: LESSON_A, object_key: key }];
+    }
+    throw new Error(name);
+  }, async () => {
+    const grant = async () => (await worker.fetch(request("/v1/playback/grant", "POST", STUDENT_TOKEN,
+      { lessonId: LESSON_A, lessonSlug: "page-two" }), env)).json();
+    const g = await grant();
+    assert.equal(g.captionLanguage, "zh-Hant");
+    assert.equal(g.hasPractice, true);
+    assert.ok(!JSON.stringify(g).includes(key));
+    const get = (suffix, id = LESSON_A, token = g.playbackToken) =>
+      worker.fetch(request("/v1/lessons/" + id + "/" + suffix, "GET", token), env);
+    for (const [route, file] of [["practice", ".practice-v1.json"], ["captions/zh-Hant", ".zh-Hant.vtt"]]) {
+      const r = await get(route);
+      assert.equal(r.status, 200);
+      assert.match(r.headers.get("cache-control"), /no-store/);
+      assert.equal(await r.text(), files.get(key + file));
+      assert.equal((await get(route, LESSON_B)).status, 401);
+      assert.equal((await get(route, LESSON_A, STUDENT_TOKEN)).status, 401);
+      revoked = true;
+      assert.equal((await get(route)).status, 403);
+      revoked = false;
+    }
+    files.delete(key + ".practice-v1.json");
+    assert.equal((await grant()).hasPractice, false);
+    assert.equal((await get("practice")).status, 404);
+    files.clear();
+    assert.equal((await grant()).captionLanguage, null);
+  });
+});
