@@ -1,0 +1,109 @@
+/* Reserve separate spaces for the source, magnified detail and controls.
+   The diagram never fits itself to the selected node or phrase. */
+#motion-five[data-process] .ml-brand i{background:linear-gradient(#ffe5a1,#ffe5a1) center/100% 3px no-repeat;position:relative}
+#motion-five[data-process] .ml-brand i:before,#motion-five[data-process] .ml-brand i:after{content:"";position:absolute;width:34%;height:34%;top:33%;background:#4fd9ab;border-radius:50%;left:0}
+#motion-five[data-process] .ml-brand i:after{left:66%;background:#ffe5a1}
+#motion-five[data-process] .ml-note{min-height:3.2em}
+#motion-five[data-process] .ml-stage .ml-type{overflow-wrap:anywhere}
+#motion-five[data-process] .ml-stage[data-scene=process]{overflow:clip}
+#motion-five .pc-root{height:100%;width:100%;display:grid;grid-template-columns:minmax(0,1.34fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:2cqw;text-align:center}
+#motion-five .pc-paper{container-type:size;display:grid;place-items:center;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);background:white;border-radius:18px;box-shadow:0 2px 15px #163e310b;border:1px solid #d6e8df;overflow:hidden;padding:6px}
+#motion-five .pc-sheet{position:relative}
+#motion-five .pc-sheet :is(img,svg){position:absolute;display:block;inset:0;width:100%;height:100%;max-width:none;max-height:none}
+#motion-five .pc-root:is([data-phase=predict],[data-phase=observe]) .pc-sheet{cursor:crosshair}
+#motion-five .pc-side{min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;align-items:center;gap:1.2cqh;min-width:0}
+#motion-five .pc-toolbar{display:flex;align-items:center;justify-content:space-between;color:#386659;letter-spacing:.11em;font-size:clamp(12px,1.2cqw,16px);font-weight:750}
+#motion-five .pc-root button{background:#e0efe6;border-radius:10px;font:700 14px var(--sans);padding:8px 12px;color:var(--forest);white-space:nowrap}
+#motion-five .pc-root button:hover:not(:disabled){background:#c9e5d8}
+#motion-five .pc-root button:disabled{opacity:.38}
+#motion-five .pc-task{align-self:center;text-align:left;max-width:31em;padding:0 3%;font-size:clamp(16px,min(2.3cqw,5.6cqh),38px);line-height:1.28;text-wrap:pretty}
+#motion-five .pc-task small,#motion-five .pc-tag{font:750 clamp(12px,1.25cqw,18px) var(--sans);letter-spacing:.1em;color:#097456}
+#motion-five .pc-task strong{display:block;font-family:var(--book);margin:.55em 0}
+#motion-five .pc-task strong[lang=zh-Hant]{font-family:var(--sans)}
+#motion-five .pc-task p{font:600 clamp(14px,min(1.5cqw,4cqh),22px)/1.55 var(--sans);color:#345988;margin:0}
+#motion-five .pc-reading{height:100%;display:flex;flex-direction:column;gap:2.2cqh;align-items:center;justify-content:center;min-height:0}
+#motion-five .pc-pair{width:100%;display:flex;align-items:center;gap:.72cqw;max-height:58%;height:100%}
+#motion-five .pc-card{min-width:0;flex:1;display:flex;flex-direction:column;gap:.8cqh;align-items:center;justify-content:center;height:100%}
+#motion-five .pc-window{container-type:size;display:grid;place-items:center;width:100%;max-width:35cqh;max-height:32cqh;flex:1;min-height:0;background:white;border-radius:14px;padding:6px;box-shadow:0 6px 14px #244d3b0c;overflow:clip;border:1px solid #dfebe4;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+#motion-five .pc-window div{position:relative;overflow:clip}
+#motion-five .pc-window img{position:absolute;display:block;height:auto;max-width:none;max-height:none}
+#motion-five .pc-arrow{color:#098361;font-size:1.5em;padding-bottom:10%}
+#motion-five .pc-card strong,#motion-five .pc-explain strong{display:block;font:700 clamp(15px,min(2cqw,5.2cqh),32px)/1.13 var(--book);overflow-wrap:anywhere}
+#motion-five .pc-card small,#motion-five .pc-explain span{display:block;font:650 clamp(13px,min(1.4cqw,3.7cqh),20px)/1.35 var(--sans);color:#355e92}
+#motion-five .pc-pair:is([data-count="3"],[data-count="4"]) .pc-card strong{font-size:clamp(13px,min(1.45cqw,4cqh),22px)}
+#motion-five .pc-explain span{margin-top:.36em}
+#motion-five .pc-explain b{display:block;background:linear-gradient(transparent 63%,#ffeab1 63%);font-size:1.12em}
+#motion-five .pc-explain:empty{display:none}
+#motion-five .pc-keys{display:flex;align-items:center;justify-content:center;gap:1.1em}
+#motion-five .pc-keys button{font-size:24px;width:42px;padding:1px 5px;height:36px}
+#motion-five .pc-keys div{display:grid;gap:4px;font-size:13px;font-weight:700}
+#motion-five .pc-keys progress{width:9em;accent-color:#087951;height:5px}
+#motion-five .pc-failed .pc-window{display:none}
+@container (height < 340px){
+ #motion-five .pc-reading{gap:4px}
+ #motion-five .pc-pair{max-height:51%}
+ #motion-five .pc-task{font-size:clamp(15px,min(2cqw,6.8cqh),23px)}
+ #motion-five .pc-root button{padding:4px 9px;font-size:12px}
+ #motion-five .pc-keys button{height:28px;font-size:18px;padding:0}
+ #motion-five .pc-card strong,#motion-five .pc-explain strong{font-size:clamp(14px,5.7cqh,19px)}
+ #motion-five .pc-card small,#motion-five .pc-explain span{font-size:12px}
+}
+@container (width < 650px) and (height > 250px){
+ #motion-five .pc-root{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:6px}
+ #motion-five .pc-paper{border-radius:12px;padding:1px}
+ #motion-five .pc-side{grid-template-rows:auto auto;grid-template-columns:minmax(0,1fr) auto;gap:4px}
+ #motion-five .pc-task,#motion-five .pc-reading{grid-column:1/-1;grid-row:1;text-align:center;padding:0}
+ #motion-five .pc-task{font-size:clamp(14px,4.1cqw,22px);max-width:none}
+ #motion-five .pc-task strong{margin:0}
+ #motion-five .pc-task small,#motion-five .pc-toolbar span,#motion-five .pc-window,#motion-five .pc-tag{display:none}
+ #motion-five .pc-task p{font-size:13px}
+ #motion-five .pc-reading{gap:4px;height:130px}
+ #motion-five .pc-pair{height:auto;gap:5px;flex-wrap:wrap;max-height:none}
+ #motion-five .pc-pair[data-count="4"] .pc-card{flex-basis:45%}
+ #motion-five .pc-card{height:auto;gap:2px}
+ #motion-five .pc-arrow{padding:0}
+ #motion-five .pc-toolbar{justify-content:flex-start}
+ #motion-five .pc-root button{font-size:12px;padding:6px 10px}
+ #motion-five .pc-keys{gap:6px}
+ #motion-five .pc-keys button{font-size:20px;width:32px;height:29px;padding:0}
+ #motion-five .pc-keys progress{width:6em}
+ #motion-five .pc-explain strong,#motion-five .pc-card strong{font-size:clamp(14px,4.2cqw,20px)}
+ #motion-five .pc-card small,#motion-five .pc-explain span{font-size:12px;margin:0}
+}
+@container (height < 246px){
+ #motion-five :is(.pc-window,.pc-tag,.pc-task small){display:none}
+ #motion-five .pc-pair{height:auto}
+ #motion-five .pc-task strong{font-size:14px;margin:0 0 3px}
+ #motion-five .pc-task p{font-size:12px;line-height:1.25}
+}
+@media(max-width:740px) and (max-height:680px){
+ #motion-five[data-process] .ml-scroll{grid-template-rows:auto minmax(245px,1fr) auto;padding-block:4px}
+ #motion-five[data-process] .ml-note{font-size:14px;line-height:1.36;min-height:2.8em}
+ #motion-five[data-process] h2{font-size:18px}
+}
+
+#motion-five[data-process] .ml-brand i{mask:none}
+#motion-five[data-process] .lg-source>div{display:grid;gap:8px;justify-items:center;grid-template-columns:minmax(0,1fr)}
+#motion-five[data-process] .lg-source>div>button{background:#e1f2e9;color:#095643;border-radius:9px;font-size:14px}
+#motion-five .pc-pan{width:100%;overflow:auto;max-height:62dvh;overscroll-behavior:contain;background:white}
+#motion-five .pc-pan .pc-sheet{width:100%!important;margin:auto}
+#motion-five .pc-pan.pc-zoom .pc-sheet{width:200%!important}
+#motion-five .pc-sheet .pc-track circle{stroke-dasharray:none}
+#motion-five .pc-task button{margin:0}
+@container (width < 650px) and (height > 250px){
+ #motion-five .pc-side{position:relative}
+ #motion-five .pc-task button{position:absolute;right:0;bottom:0}
+ #motion-five .pc-reading{height:clamp(106px,26cqh,130px)}
+ #motion-five .pc-pair .pc-card strong{font-size:clamp(13px,4.2cqw,19px)}
+}
+@container (width < 650px) and (height < 380px) and (height > 250px){
+ #motion-five .pc-reading .pc-pair:has(.pc-arrow) small{display:none}
+ #motion-five .pc-root{gap:3px}
+ #motion-five .pc-reading{gap:2px}
+}
+
+#motion-five .pc-key{font-size:clamp(12px,1.1cqw,17px);letter-spacing:0;line-height:1.35}
+@container (width < 650px) and (height > 250px){
+ #motion-five .pc-toolbar span:has(.pc-key){display:block;position:absolute;top:0;left:0;right:0}
+ #motion-five .pc-side:has(.pc-key) .pc-reading{padding-top:16px}
+}

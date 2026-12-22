@@ -273,7 +273,7 @@ export function compose(stage,scene,panels,reduced,replay,backwards,render=artwo
  });
  // A clip rectangle on a wrapping inline phrase hides later fragments.
  // Fade those phrases and release the animation layer after each reveal.
- const inline=stage.closest('[data-bar],[data-line]');
+ const inline=stage.closest('[data-bar],[data-line],[data-process]');
  each('.ml-chunk',(node,i)=>{
   const delay=180+i*270;
   if(inline)animate(node,[{opacity:0},{opacity:1}],delay,690,glide,'backwards');
