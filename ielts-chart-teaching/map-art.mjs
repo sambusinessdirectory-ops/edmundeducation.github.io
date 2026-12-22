@@ -24,11 +24,14 @@ function mark(beat,k,i){
  const [label,shape]=item,path=shape.replace(/^[~!]/,''),route=path!==shape;
  const colour=beat.anchor?'#31659e':k?'#007358':'#9a5009';
  const dash=shape[0]==='!'?'13 8':beat.anchor?'4 6':'';
+ // SVG restarts the dash pattern at every move command. Give each
+ // disconnected stroke its own mask so the count and drawing agree.
+ const strokes=path.match(/M[^M]+/g);
  const id='mp-'+k+'-'+i;
  return `<g data-key="${beat.key}" data-index="${i}" class="mp-mark" opacity="0">
   <title>${label}</title>
   <defs><mask id="${id}" maskUnits="userSpaceOnUse" x="0" y="0" width="2000" height="2000">
-   <path d="${path}" fill="none" stroke="white" stroke-width="28" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1"/>
+   ${strokes.map(d=>`<path d="${d}" fill="none" stroke="white" stroke-width="28" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" opacity="0"/>`).join('')}
   </mask></defs>
   ${route||beat.gates?'':'<path d="'+path+'" stroke="none" fill="'+colour+'" fill-opacity=".14"/>'}
   <g mask="url(#${id})">
@@ -181,8 +184,25 @@ export function mapCompose(stage,scene,panels,reduced,replay,backwards,render){
  const rows=beats.map((b,i)=>svg.map(s=>{
   const el=s.querySelector('[data-index="'+i+'"]');
   if(!el)return null;
-  const path=el.querySelector('mask path');
-  return {el,path,length:path.getTotalLength(),dot:el.querySelector('circle')};
+  const paths=Array.from(el.querySelectorAll('mask path'));
+  const lengths=paths.map(path=>path.getTotalLength());
+  const total=lengths.reduce((a,b)=>a+b,0);
+  const dot=el.querySelector('circle');
+  function reveal(progress,follow=false){
+   let remaining=progress*(beats[i].gates?paths.length:total);
+   paths.forEach((path,j)=>{
+    const span=beats[i].gates?1:lengths[j];
+    const fraction=progress>=1?1:clamp(remaining/span);
+    path.setAttribute('opacity',fraction>0?'1':'0');
+    path.setAttribute('stroke-dashoffset',1-fraction);
+    if(follow&&remaining>0&&remaining<=span){
+     const point=path.getPointAtLength(fraction*lengths[j]);
+     dot.setAttribute('cx',point.x);dot.setAttribute('cy',point.y);
+    }
+    remaining-=span;
+   });
+  }
+  return {el,reveal,dot};
  }));
  const labels=root.querySelectorAll('.mp-read span'),index=root.querySelector('.mp-read small');
  const prev=root.querySelector('[data-do=earlier]'),next=root.querySelector('[data-do=later]');
@@ -204,18 +224,18 @@ export function mapCompose(stage,scene,panels,reduced,replay,backwards,render){
     const past=j<n;
     cell.el.setAttribute('opacity',past?'.4':'0');
     cell.dot.setAttribute('opacity','0');
-    cell.path.setAttribute('stroke-dashoffset',past?'0':'1');
+    cell.reveal(past?1:0);
    }));
   }
   rows[n].forEach((cell,k)=>{
    if(!cell)return;
-   const {el,path,length,dot}=cell;
+   const {el,reveal,dot}=cell;
    const local=t-(k&&b.marks[0]?(b.route?760:365):0);
    if(b.gates){
     const count=Math.min(b.gates,1+Math.floor(local/325));
     const progress=clamp((local%325)/210);
     el.setAttribute('opacity','1');
-    path.setAttribute('stroke-dashoffset',1-Math.min(1,(count-1+progress)/b.gates+(local>=325*b.gates?1:0)));
+    reveal(local>=325*b.gates?1:(count-1+progress)/b.gates);
     const text=(k?'B':'A')+' · '+(local>=b.gates*325?b.labels[k]:'閘口 '+count);
     if(labels[k].textContent!==text)labels[k].textContent=text;
     labels[k].style.opacity='1';
@@ -230,11 +250,7 @@ export function mapCompose(stage,scene,panels,reduced,replay,backwards,render){
    const f=clamp(local/(b.route?700:b.anchor?350:440));
    const u=f*f*(3-2*f);
    el.setAttribute('opacity',ease(local/210));
-   path.setAttribute('stroke-dashoffset',1-u);
-   if(b.route&&u>0&&u<1){
-    const p=path.getPointAtLength(length*u);
-    dot.setAttribute('cx',p.x);dot.setAttribute('cy',p.y);
-   }
+   reveal(u,b.route);
    dot.setAttribute('opacity',b.route&&u>0&&u<1?'1':'0');
    labels[k].style.opacity=ease((local-230)/330);
   });

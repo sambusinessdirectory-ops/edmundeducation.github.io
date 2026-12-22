@@ -213,12 +213,16 @@ const base=process.env.MAP_URL||'http://localhost:8764';
         const nodes=[...root.querySelectorAll('.mp-mark[data-index="'+j+'"]')];
         check(nodes.length===m.marks.filter(Boolean).length,'missing operand');
         tick(start+elapsed+(m.anchor?130:205));
-        const dash=+nodes[0].querySelector('mask path').getAttribute('stroke-dashoffset');
+        const strokes=[...nodes[0].querySelectorAll('mask path')];
+        const dash=strokes.reduce((sum,p)=>sum+Number(p.getAttribute('stroke-dashoffset')),0)/strokes.length;
         check(dash>0&&dash<1,'no motion '+m.key+' '+dash);
         if(m.gates){
          for(let k=0;k<m.gates;k++){
           tick(start+elapsed+265+325*k);
           check(q('.mp-read').textContent.includes('閘口 '+(k+1)),'gate number');
+          check(strokes.length===m.gates&&strokes.every((path,index)=>
+           +path.getAttribute('opacity')===(index<=k?1:0)&&
+           +path.getAttribute('stroke-dashoffset')===(index<=k?0:1)),'gate reveal '+(k+1));
          }
         }
         tick(start+elapsed+m.duration-80);
@@ -226,8 +230,8 @@ const base=process.env.MAP_URL||'http://localhost:8764';
         for(const el of nodes){
          const side=el.closest('[data-panel]').dataset.panel==='A'?0:1;
          const path=el.querySelector('mask path');
-         check(el.dataset.key===m.key&&path.getAttribute('d')===m.marks[side][1].replace(/^[~!]/,''),'identity '+m.key);
-         check(+el.getAttribute('opacity')===1&&+path.getAttribute('stroke-dashoffset')===0,'absent mark '+m.key);
+         check(el.dataset.key===m.key&&[...el.querySelectorAll('mask path')].map(p=>p.getAttribute('d')).join('')===m.marks[side][1].replace(/^[~!]/,''),'identity '+m.key);
+         check(+el.getAttribute('opacity')===1&&[...el.querySelectorAll('mask path')].every(p=>+p.getAttribute('opacity')===1&&+p.getAttribute('stroke-dashoffset')===0),'absent mark '+m.key);
          const svg=el.closest('svg'),box=svg.viewBox.baseVal;
          const point=path.getPointAtLength(0);
          const rect=svg.getBoundingClientRect(),scale=Math.min(rect.width/box.width,rect.height/box.height);
