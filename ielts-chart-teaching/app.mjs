@@ -215,7 +215,7 @@ const processLessons=Object.fromEntries(Array.from({length:9},(_,i)=>{
 const mapLessons=Object.fromEntries(Array.from({length:10},(_,i)=>{
  const n=i+1;
  return ['T1-'+String(n+32).padStart(3,'0'),async question=>{
-  const [{mapLesson},material]=await Promise.all([import('./map-course.mjs?v=1'),import('./map-'+n+'.mjs?v=1')]);
+  const [{mapLesson},material]=await Promise.all([import('./map-course.mjs?v=2'),import('./map-'+n+'.mjs?v=1')]);
   return {lesson:()=>mapLesson(n,material,imageUrl(question.image))};
  }];
 }));
