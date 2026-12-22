@@ -1,6 +1,6 @@
 // Authoring checkout. The Pages build replaces this entry point only after
 // all current sources have verified, immutable Cloudflare copies.
-export const groups=[['bar',8],['line',9],['pie',6],['process',9],['map',10],['table',11]];
+export const groups=[['bar',8],['line',9],['pie',6],['process',9],['map',10],['table',11],['mixed',7]];
 export const sources={};
 let serial=0;
 for(const [type,count] of groups){
