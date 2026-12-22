@@ -226,6 +226,9 @@ const base=process.env.PIE_URL||'http://localhost:8764';
   console.log(id,scenes.length,'scenes',count,'excerpt links',failures.length,'cumulative issues');
  }
  await p.locator('#chart-selector').selectOption('T1-024');
+ assert.equal(await p.locator('#motion-launch').isVisible(),true);
+ assert.equal(await p.locator('#pie-launch').isVisible(),false);
+ await p.locator('#chart-selector').selectOption('T1-033');
  assert.equal(await p.locator('#motion-launch').isVisible(),false);
  console.log(JSON.stringify(failures.slice(0,24)));
  assert.deepEqual(errors,[]);assert.equal(failures.length,0);
