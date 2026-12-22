@@ -43,13 +43,18 @@ for paper3_audit_tree in (
 # The 2023 JSON ledger is also a repository audit copy; the learner runtime uses
 # the checked JavaScript source-unit package instead.
 (args.site / "paper3" / "2023-b2" / "stage4-evidence-ledger.json").unlink(missing_ok=True)
-# Keep app manifests readable in source and compact in the Pages upload.
-for manifest in (args.site / "pwa-manifests").glob("*.webmanifest"):
-    original = manifest.read_bytes()
+# Keep readable sources in Git. Compact the generated Pages copies only,
+# including the indented IELTS practice JSON alongside the app manifests.
+compact_files = [
+    *(args.site / "pwa-manifests").glob("*.webmanifest"),
+    *(args.site / "ielts-curation-data").glob("practice-*.json"),
+]
+for path in compact_files:
+    original = path.read_bytes()
     payload = json.loads(original)
     compact = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     if len(compact) < len(original) and json.loads(compact) == payload:
-        manifest.write_bytes(compact)
+        path.write_bytes(compact)
 
 directories = Counter()
 largest_files = []
