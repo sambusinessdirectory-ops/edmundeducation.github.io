@@ -12,7 +12,7 @@ const icons={
 const icon=name=>`<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[name]}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>`;
 const pad=n=>String(n).padStart(2,'0');
 const markup=({number,steps,chapters,kind="Pie"})=>`
- <header><div class="ml-brand"><i></i><div>${kind.toUpperCase()} CHART ${pad(number)} <span>／ 動態導學</span></div></div>
+ <header><div class="ml-brand"><i></i><div>${kind==='Line'?'LINE GRAPH':kind.toUpperCase()+' CHART'} ${pad(number)} <span>／ 動態導學</span></div></div>
  <button data-do="return" hidden>${icon('left')}返回範文<span></span></button>
  <button data-do="analysis" aria-label="查看 Edmund Sir 完整分析">${icon('book')}<span>完整分析</span></button>
  <button data-do="classic" aria-label="切換到版本一">${icon('layers')}<span>版本一</span></button>
@@ -47,10 +47,10 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
  const {chapters,scenes,startOf,analysis,number,artwork}=lesson;
  const dialog=document.createElement('dialog');
  dialog.id='motion-five';
- dialog.setAttribute('aria-label','Edmund Sir 動態導學 · '+(lesson.kind||'Pie')+' Chart '+pad(number));
+ dialog.setAttribute('aria-label','Edmund Sir 動態導學 · '+(lesson.kind==='Line'?'Line Graph ':(lesson.kind||'Pie')+' Chart ')+pad(number));
  dialog.innerHTML=markup(lesson);
- if(lesson.kind==='Bar'){
-  dialog.dataset.bar=number;
+ if(lesson.kind==='Bar'||lesson.kind==='Line'){
+  dialog.dataset[lesson.kind.toLowerCase()]=number;
   dialog.querySelector('.ml-move').prepend(dialog.querySelector('[data-do=return]'));
  }
  else dialog.dataset.pie=number;
@@ -62,7 +62,7 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
  const speed=$('.ml-speed'), play=button('play'),auto=button('auto');
  const end=scenes.length-1;
- let resumeAfterNotes=false;
+ let resumeAfterNotes=false,stepBy;
  let position=0,origin=null,timeline,frame,elapsed=0,last=0,hold=0,playing=false,continuous=false;
  const cleanup=new AbortController();
  const listen=(el,type,fn)=>el.addEventListener(type,fn,{signal:cleanup.signal});
@@ -130,7 +130,7 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   }
   $('.ml-note').textContent=scene.note;
   button('return').hidden=origin===null;
-  $('.ml-brand').hidden=origin!==null&&!dialog.dataset.bar;
+  $('.ml-brand').hidden=origin!==null&&!dialog.dataset.bar&&!dialog.dataset.line;
   if(origin)button('return').querySelector('span').textContent=' · '+origin.section;
   button('prev').disabled=next===0;
   button('next').innerHTML=next===end?'完成 ✓':'下一步 '+icon('right');
@@ -139,8 +139,12 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   $('.ml-index span').textContent=`${scene.part+1} / ${scene.count}　·　${pad(position+1)} / ${scenes.length}`;
   $('.ml-progress i').style.width=(100*(next+1)/scenes.length)+'%';
   timeline=(lesson.compose||compose)(stage,scene,panels,reduce.matches,replay,backwards,artwork);
+  stepBy=timeline.stepBy;
   const translationLength=Array.from(stage.querySelectorAll('.ml-zh')).reduce((n,node)=>n+node.textContent.length,0);
-  hold=Math.max(4000,scene.note.length*135+translationLength*130+stage.innerText.split(/\s+/).length*310);
+  // The accessible table duplicates the whole chart. Exclude that transcript
+  // and all earlier readings from the end-of-scene reading hold.
+  const reading=scene.graphic.type==='trace'?scene.graphic.beats.at(-1)?.formula||'':stage.innerText;
+  hold=Math.max(4000,scene.note.length*135+translationLength*130+reading.split(/\s+/).length*310);
   if(!reduce.matches){
    const guided=scene.graphic.scan||scene.graphic.beats;
    const hint=$('.ml-note').animate([{opacity:0},{opacity:1}],
@@ -171,12 +175,22 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
   const rect=passage.getBoundingClientRect(),viewport=stage.getBoundingClientRect();
   if(rect.bottom<=Math.max(viewport.top,dialog.querySelector('nav').getBoundingClientRect().bottom)||rect.top>=Math.min(viewport.bottom,dialog.querySelector('footer').getBoundingClientRect().top))passage.scrollIntoView({block:'center'});
  }
- function showNotes(){
+ function showNotes(source=false){
   resumeAfterNotes=playing;
   pause();
   const {pages,name}=scenes[position];
   const body=$('.ml-notes div');
   body.replaceChildren();
+  notes.classList.toggle('lg-source',source);
+  if(source){
+   const img=document.createElement('img');
+   img.src=lesson.reference;
+   img.alt='Line Graph '+number+' 原題圖';
+   img.onerror=()=>{if(body.contains(img))body.replaceChildren('原圖未能載入。請檢查連線後重試。')};
+   body.append(img);
+   notes.showModal();notes.scrollTop=0;
+   return;
+  }
   const title=document.createElement('h3');
   title.textContent=name;
   body.append(title);
@@ -240,6 +254,15 @@ export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:p
     else if(continuous){elapsed=Math.min(elapsed,timeline.duration);run();}
     else if(elapsed>=timeline.duration)pause();
     else controls();
+    break;
+   case 'source':showNotes(true);break;
+   case 'earlier':case 'later':
+    if(stepBy){
+     continuous=false;pause();
+     elapsed=(timeline.lead||0)+stepBy(d.do==='later'?1:-1);
+     if(!reduce.matches)timeline.seek(elapsed);
+     controls();
+    }
     break;
    case 'analysis':showNotes();break;
    case 'dismiss':notes.close();break;
