@@ -219,7 +219,15 @@ const mapLessons=Object.fromEntries(Array.from({length:10},(_,i)=>{
   return {lesson:()=>mapLesson(n,material,imageUrl(question.image))};
  }];
 }));
+const tableLessons=Object.fromEntries(Array.from({length:11},(_,i)=>{
+ const n=i+1;
+ return ['T1-'+String(n+42).padStart(3,'0'),async question=>{
+  const [{tableLesson},material]=await Promise.all([import('./table-course.mjs?v=1'),import('./table-'+n+'.mjs?v=1')]);
+  return {lesson:data=>tableLesson(n,material,data,imageUrl(question.image))};
+ }];
+}));
 const motionLessons={
+ ...tableLessons,
  ...mapLessons,
  ...processLessons,
  ...lineLessons,
@@ -235,7 +243,7 @@ motion.onclick=async()=>{
  motion.disabled=true;
  try{
   const question=currentQuestion;
-  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=13'),motionLessons[question.id]?.(question)]);
+  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=14'),motionLessons[question.id]?.(question)]);
   if(currentQuestion!==question||motion.hidden||document.querySelector('#pie-five,#motion-five'))return;
   const data=reconstructions[question.id];
   openMotion(data?.panels,module?null:()=>pilot.click(),module?.lesson(data));

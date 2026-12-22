@@ -24,7 +24,7 @@ const base=process.env.LESSON_URL||'http://localhost:8764';
  await p.route('**/*',r=>{
   const u=new URL(r.request().url());
   if((process.env.LESSON_URL||process.env.LESSON_CATALOGUE)&&u.origin==='https://edmund-site-assets.edmundeducation.workers.dev'&&
-   /^\/site-assets\/v1\/assets\/writing-practice\/questions\/ielts-task1\/model-essay-(?:[1-9]|10)-ielts-task1-[a-z-]*\.webp$/.test(u.pathname))return r.continue();
+   /^\/site-assets\/v1\/assets\/writing-practice\/questions\/ielts-task1\/model-essay-(?:[1-9]|1[01])-ielts-task1-[a-z-]*\.webp$/.test(u.pathname))return r.continue();
   if(u.origin!==base)return r.abort();
   if(['shared-system-nav.js','supabase-config.js','pwa-register.js'].includes(u.pathname.slice(1)))return r.fulfill({contentType:'text/javascript',body:''});
   if(process.env.LESSON_CATALOGUE&&u.pathname==='/ielts-writing-preview/task1-diagrams.json')
@@ -36,7 +36,7 @@ const base=process.env.LESSON_URL||'http://localhost:8764';
  await p.goto(base+'/ielts-chart-teaching.html#T1-033');
  const d=p.locator('#motion-five');
  const result={lessons:0,scenes:0,animated:0};
- for(let n=1;n<=42;n++){
+ for(let n=1;n<=53;n++){
   const route='T1-'+String(n).padStart(3,'0');
   await p.locator('#chart-selector').selectOption(route);
   await p.locator('#motion-launch').click();await d.waitFor();
