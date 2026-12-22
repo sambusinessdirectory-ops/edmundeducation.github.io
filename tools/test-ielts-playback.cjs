@@ -25,6 +25,7 @@ const base=process.env.LESSON_URL||'http://localhost:8764';
   const u=new URL(r.request().url());
   if((process.env.LESSON_URL||process.env.LESSON_CATALOGUE)&&u.origin==='https://edmund-site-assets.edmundeducation.workers.dev'&&
    /^\/site-assets\/v1\/assets\/writing-practice\/questions\/ielts-task1\/model-essay-(?:[1-9]|1[01])-ielts-task1-[a-z-]*\.webp$/.test(u.pathname))return r.continue();
+  if(u.origin==='https://edmund-ielts-motion.edmundeducation.workers.dev' && /^\/v1\/T1-0\d\d\/[a-f0-9]{64}\.json$/.test(u.pathname))return r.continue();
   if(u.origin!==base)return r.abort();
   if(['shared-system-nav.js','supabase-config.js','pwa-register.js'].includes(u.pathname.slice(1)))return r.fulfill({contentType:'text/javascript',body:''});
   if(process.env.LESSON_CATALOGUE&&u.pathname==='/ielts-writing-preview/task1-diagrams.json')

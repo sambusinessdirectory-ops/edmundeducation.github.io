@@ -4,7 +4,7 @@ const all=[0,1,2];
 const survey=reveal=>({...pies(all),reveal});
 const extremes=focus=>({...pies(all,focus),stagger:430});
 const compareLeaders=group=>({...pies(all,'max'),group});
-export const lesson=course({
+export const specification={
  number:1,paragraphs,analysis,keys:['早餐','午餐','晚餐','零食'],titles:['Sodium','Saturated fat','Added sugar'],
  blocks:[
  [
@@ -81,4 +81,5 @@ export const lesson=course({
  ['正文二 · 晚餐與零食','把 almost double 的比較基準讀出來。'],
  ['回想','說出晚餐領先的兩項，再解釋早餐為何要用 joint-smallest。']
  ]
-});
+};
+export const lesson=course(specification);

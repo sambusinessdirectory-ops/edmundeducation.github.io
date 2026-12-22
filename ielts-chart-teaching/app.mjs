@@ -1,3 +1,4 @@
+import {loadMaterial} from './motion-material.mjs?v=cloud1';
 import {installVocabulary} from './vocabulary.mjs?v=20261031-6';
 import {data,palette,title,format,calculate} from './data.mjs';
 import {reconstructions} from './reconstructions.mjs?v=20261101-5';
@@ -191,77 +192,57 @@ const motion=document.createElement('button');
 motion.type='button';
 motion.id='motion-launch';
 motion.hidden=true;
-const barLessons=Object.fromEntries(Array.from({length:8},(_,i)=>{
- const n=i+1;
- return ['T1-00'+n,async()=>{
-  const [{barLesson},material]=await Promise.all([import('./bar-course.mjs?v=2'),import('./bar-'+n+'.mjs?v=2')]);
-  return {lesson:()=>barLesson(n,material)};
- }];
-}));
-const lineLessons=Object.fromEntries(Array.from({length:9},(_,i)=>{
- const n=i+1;
- return ['T1-'+String(n+8).padStart(3,'0'),async question=>{
-  const [{lineLesson},material]=await Promise.all([import('./line-course.mjs?v=1'),import('./line-'+n+'.mjs?v=1')]);
-  return {lesson:()=>lineLesson(n,material,imageUrl(question.image))};
- }];
-}));
-const processLessons=Object.fromEntries(Array.from({length:9},(_,i)=>{
- const n=i+1;
- return ['T1-'+String(n+23).padStart(3,'0'),async question=>{
-  const [{processLesson},material]=await Promise.all([import('./process-course.mjs?v=1'),import('./process-'+n+'.mjs?v=1')]);
-  return {lesson:()=>processLesson(n,material,imageUrl(question.image))};
- }];
-}));
-const mapLessons=Object.fromEntries(Array.from({length:10},(_,i)=>{
- const n=i+1;
- return ['T1-'+String(n+32).padStart(3,'0'),async question=>{
-  const [{mapLesson},material]=await Promise.all([import('./map-course.mjs?v=2'),import('./map-'+n+'.mjs?v=1')]);
-  return {lesson:()=>mapLesson(n,material,imageUrl(question.image))};
- }];
-}));
-const tableLessons=Object.fromEntries(Array.from({length:11},(_,i)=>{
- const n=i+1;
- return ['T1-'+String(n+42).padStart(3,'0'),async question=>{
-  const [{tableLesson},material]=await Promise.all([import('./table-course.mjs?v=1'),import('./table-'+n+'.mjs?v=1')]);
-  return {lesson:data=>tableLesson(n,material,data,imageUrl(question.image))};
- }];
-}));
-const motionLessons={
- ...tableLessons,
- ...mapLessons,
- ...processLessons,
- ...lineLessons,
- ...barLessons,
- 'T1-018':()=>import('./pie-1.mjs?v=2'),
- 'T1-019':()=>import('./pie-2.mjs?v=2'),
- 'T1-020':()=>import('./pie-3.mjs?v=2'),
- 'T1-021':()=>import('./pie-4.mjs?v=2'),
- 'T1-023':()=>import('./pie-6.mjs?v=2')
-};
+const motionLessons=[
+ [1,8,()=>import('./bar-course.mjs?v=20'),(m,n,body)=>m.barLesson(n,body)],
+ [9,17,()=>import('./line-course.mjs?v=20'),(m,n,body,src)=>m.lineLesson(n,body,src)],
+ [18,23,()=>import('./pie-course.mjs?v=20'),(m,n,body,src,data)=>m.course(body)(data)],
+ [24,32,()=>import('./process-course.mjs?v=20'),(m,n,body,src)=>m.processLesson(n,body,src)],
+ [33,42,()=>import('./map-course.mjs?v=20'),(m,n,body,src)=>m.mapLesson(n,body,src)],
+ [43,53,()=>import('./table-course.mjs?v=20'),(m,n,body,src,data)=>m.tableLesson(n,body,data,src)]
+];
+function motionRoute(id){
+ const i=Number(id.slice(3));
+ return motionLessons.find(([a,b])=>i>=a&&i<=b);
+}
+async function lessonFor(question){
+ const {id}=question,data=reconstructions[id];
+ if(id==='T1-022'){
+  const [{pilotArtwork},material]=await Promise.all([import('./motion-art.mjs?v=20'),loadMaterial(id)]);
+  const {steps,chapters,analysis}=material;
+  const scenes=steps.flatMap(([name,pages,frames],step)=>frames.map((item,part)=>({
+   ...item,name,pages,step,part,count:frames.length,chapter:chapters.findLastIndex(([n])=>step>=n)
+  })));
+  return {number:5,steps,chapters,scenes,analysis,startOf:step=>scenes.findIndex(s=>s.step===step),
+   artwork:(g,panels)=>pilotArtwork(g,panels,material)};
+ }
+ const [start,,engine,build]=motionRoute(id);
+ const [module,material]=await Promise.all([engine(),loadMaterial(id)]);
+ return build(module,Number(id.slice(3))-start+1,material,imageUrl(question.image),data);
+}
 $('.chart-toolbar').before(pilot,motion);
 motion.onclick=async()=>{
  motion.disabled=true;
  try{
   const question=currentQuestion;
-  const [{openMotion},module]=await Promise.all([import('./motion-lesson.mjs?v=14'),motionLessons[question.id]?.(question)]);
+  const [{openMotion},lesson]=await Promise.all([import('./motion-lesson.mjs?v=20'),lessonFor(question)]);
   if(currentQuestion!==question||motion.hidden||document.querySelector('#pie-five,#motion-five'))return;
   const data=reconstructions[question.id];
-  openMotion(data?.panels,module?null:()=>pilot.click(),module?.lesson(data));
+  openMotion(data?.panels,question.id==='T1-022'?()=>pilot.click():null,lesson);
  }catch(error){console.error(error);notice('動態導學暫時未能載入，請再試。');}
  finally{motion.disabled=false;}
 };
 pilot.onclick=async()=>{
  pilot.disabled=true;
  try{
-  const {openLesson}=await import('./pie-five.mjs?v=2');
-  if(!pilot.hidden && !document.querySelector('#motion-five')) openLesson(reconstructions['T1-022']);
+  const [{openLesson},material]=await Promise.all([import('./pie-five.mjs?v=20'),loadMaterial('T1-022')]);
+  if(!pilot.hidden && !document.querySelector('#motion-five')) openLesson(reconstructions['T1-022'],material);
  }catch(error){console.error(error);notice('動畫暫時未能載入，請再試。');}
  finally{pilot.disabled=false;}
 };
 function selectQuestion(id,updateHash=false){
  const question=catalog.find(item=>item.id===id)||catalog.find(item=>item.id==='T1-005');if(!question)return;
  pilot.hidden=question.id!=='T1-022';
- motion.hidden=pilot.hidden&&!motionLessons[question.id];
+ motion.hidden=pilot.hidden&&!motionRoute(question.id);
  motion.textContent=pilot.hidden?'▶  動態導學 · Motion Lesson':'▶  02　動態導學 · Motion Lesson';
  if(question.id!==currentQuestion.id){
   $('#pie-five')?.close();

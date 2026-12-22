@@ -10,6 +10,7 @@ const base=process.env.PIE_URL||'http://localhost:8764';
  p.setDefaultTimeout(9000);
  await p.route('**/*',r=>{
   const u=new URL(r.request().url());
+  if(u.origin==='https://edmund-ielts-motion.edmundeducation.workers.dev' && /^\/v1\/T1-0\d\d\/[a-f0-9]{64}\.json$/.test(u.pathname))return r.continue();
   if(u.origin!==base)return r.abort();
   if(u.pathname.endsWith('/auth.mjs'))return r.fulfill({contentType:'text/javascript',body:"window.chartStudentId='test';document.querySelector('#student-login').hidden=true;document.querySelector('#student-workspace').hidden=false;import('./app.mjs?v=20261218-pie5');"});
   if(process.env.PIE_URL)return r.continue();

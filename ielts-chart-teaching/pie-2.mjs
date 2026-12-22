@@ -2,7 +2,7 @@ import {survey,brief,ranked} from './pie-guide.mjs?v=1';
 import {course,scene,look,pies,bars,within,across,word,phrase,line,read} from './pie-course.mjs?v=3';
 import {paragraphs,analysis} from './pie-2-text.mjs?v=1';
 const all=[0,1,2,3,4,5],industry=[2,0],farm=[4,3,5,1];
-export const lesson=course({
+export const specification={
  number:2,paragraphs,analysis,keys:['農業','家庭','工業'],
  titles:['North America','South America','Europe','Africa','Central Asia','South East Asia'],
  blocks:[
@@ -88,4 +88,5 @@ export const lesson=course({
  ['正文二 · 農業組','找出南美的例外，以及工業用水的上下限。'],
  ['回想','先按主導用途把六地分組，再說出家庭用水的共同特徵。']
  ]
-});
+};
+export const lesson=course(specification);

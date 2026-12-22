@@ -6,6 +6,8 @@ from collections import Counter
 import os
 from pathlib import Path
 import shutil
+import subprocess
+import sys
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("site", type=Path)
@@ -56,6 +58,10 @@ for path in compact_files:
     compact = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     if len(compact) < len(original) and json.loads(compact) == payload:
         path.write_bytes(compact)
+
+# Complete builds and incremental snapshots share the same publication guard.
+if (args.site / "ielts-chart-teaching" / "motion-material.mjs").is_file():
+    subprocess.run([sys.executable, str(Path(__file__).with_name("pack-ielts-motion.py")), str(args.site)], check=True)
 
 directories = Counter()
 largest_files = []

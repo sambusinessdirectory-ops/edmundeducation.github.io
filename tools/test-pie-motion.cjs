@@ -23,6 +23,7 @@ const base=process.env.PIE_URL||'http://localhost:8764';
  });
  await p.route('**/*',r=>{
   const u=new URL(r.request().url());
+  if(u.origin==='https://edmund-ielts-motion.edmundeducation.workers.dev' && /^\/v1\/T1-0\d\d\/[a-f0-9]{64}\.json$/.test(u.pathname))return r.continue();
   if(u.origin!==base)return r.abort();
   if(['shared-system-nav.js','supabase-config.js','pwa-register.js'].includes(u.pathname.slice(1)))return r.fulfill({contentType:'text/javascript',body:''});
   if(process.env.PIE_URL)return r.continue();
@@ -32,7 +33,7 @@ const base=process.env.PIE_URL||'http://localhost:8764';
  await p.goto(base+'/ielts-chart-teaching.html#T1-022');
  const {scenes,startOf}=await import('../ielts-chart-teaching/motion-story.mjs');
  const {essay,analysis}=await import('../ielts-chart-teaching/pie-five-text.mjs');
- const {chinese}=await import('../ielts-chart-teaching/motion-art.mjs');
+ const {chinese}=await import('../ielts-chart-teaching/pie-five-text.mjs');
  assert.equal(chinese.length,essay.length);
  assert.equal(scenes.length,72);
  assert.deepEqual(scenes.slice(0,3).map(s=>s.graphic.reveal),['titles','keys','total']);

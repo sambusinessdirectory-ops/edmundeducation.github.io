@@ -1,6 +1,4 @@
-import * as pilot from './motion-story.mjs?v=4';
-import {analysis as pilotAnalysis} from './pie-five-text.mjs?v=2';
-import {compose} from './motion-art.mjs?v=9';
+import {compose} from './motion-art.mjs?v=20';
 
 const icons={
  left:'M14 5l-7 7 7 7',right:'M10 5l7 7-7 7',close:'M6 6l12 12M6 18L18 6',
@@ -43,7 +41,7 @@ const markup=({number,steps,chapters,kind="Pie"})=>`
   <div></div>
  </dialog>`;
 
-export function openMotion(panels,onClassic,lesson={...pilot,number:5,analysis:pilotAnalysis}){
+export function openMotion(panels,onClassic,lesson){
  const {chapters,scenes,startOf,analysis,number,artwork}=lesson;
  const dialog=document.createElement('dialog');
  dialog.id='motion-five';

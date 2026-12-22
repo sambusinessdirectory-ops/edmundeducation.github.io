@@ -1,6 +1,6 @@
 // Authoring primitives. A cell is [panel, category] in the chart catalogue.
 // Wording and page numbers are local to each booklet. All geometry comes from the chart.
-import {ring,kinetic} from './motion-art.mjs?v=8';
+import {ring,kinetic} from './motion-art.mjs?v=20';
 import {guideArt} from './pie-guide.mjs?v=1';
 
 export const scene=(title,graphic,note,evidence)=>({title,graphic,note,evidence});

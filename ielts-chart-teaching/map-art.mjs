@@ -1,5 +1,5 @@
-import {barCompose} from './bar-art.mjs?v=2';
-import {compose} from './motion-art.mjs?v=11';
+import {barCompose} from './bar-art.mjs?v=20';
+import {compose} from './motion-art.mjs?v=20';
 
 const clamp=t=>Math.max(0,Math.min(1,t));
 const ease=t=>1-(1-clamp(t))**3;

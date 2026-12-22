@@ -1,4 +1,3 @@
-import {essay,analysis} from './pie-five-text.mjs';
 
 const chapters = [[0,'Introduction'],[3,'Overview'],[9,'Body 1'],[12,'Body 2'],[15,'範文']];
 const all = [0,1,2,3], yemen = [0,1], italy = [2,3], baseline = [0,2];
@@ -25,7 +24,7 @@ const steps = [
 ];
 
 const routes = [[2],[3,5],[6,7],[10],[11],[11],[12],[12],[13,14]];
-function essayLinks(ids) {
+function essayLinks(ids,essay) {
  return ids.map(i=>{
   const cut = [null,', and this',', while older',null,null,null,null,null,', whereas'][i];
   const at = cut ? essay[i].indexOf(cut)+2 : essay[i].length;
@@ -60,7 +59,7 @@ function draw(card,values,focus,progress) {
  label.textContent=focus===null?'':ages[focus]+' 歲';
 }
 
-export function openLesson({panels}) {
+export function openLesson({panels},{essay,analysis}) {
  const dialog=document.createElement('dialog');
  dialog.id='pie-five';
  dialog.setAttribute('aria-label','Pie Chart 05 · Edmund Sir 動態拆解');
@@ -95,7 +94,7 @@ export function openLesson({panels}) {
   if(summary||overview){
    const groups=summary?[[0],[1,2],[3,4,5],[6,7,8]]:[[1,2]];
    article.innerHTML=heading+`<p>${obs} ${why}</p><small>點選句子重看圖解 ↗</small>`+
-    groups.map(group=>`<p class="pf-essay">${essayLinks(group)}</p>`).join('');
+    groups.map(group=>`<p class="pf-essay">${essayLinks(group,essay)}</p>`).join('');
   }else{
    article.innerHTML=heading+`<h3>我觀察到甚麼？</h3><p>${obs}</p><h3>為甚麼這樣寫？</h3><p>${why}</p>
    <h3>所以我寫……</h3><blockquote>${modeled}</blockquote>`;
