@@ -2,7 +2,7 @@ import {survey,brief,ranked,scan} from './pie-guide.mjs?v=1';
 import {course,scene,look,pies,bars,within,across,word,phrase,line,read,sum} from './pie-course.mjs?v=3';
 import {paragraphs,analysis} from './pie-4-text.mjs?v=1';
 const both=[0,1], pair=(c,...args)=>bars(across(both,c),...args);
-export const lesson=course({
+export const specification={
  number:4,paragraphs,analysis,keys:['供暖','熱水加熱','冷藏','其他電器','照明','冷氣'],titles:['Energy use','Emissions'],
  blocks:[
  [
@@ -86,4 +86,5 @@ export const lesson=course({
  ['正文二 · 排放比例','找出一項接近兩倍和兩項剛好兩倍的用途。'],
  ['回想','哪一張圖較集中？哪項用途的能源佔比最大，排放佔比卻排第三？']
  ]
-});
+};
+export const lesson=course(specification);

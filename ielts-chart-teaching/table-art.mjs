@@ -1,5 +1,5 @@
-import {compose} from './motion-art.mjs?v=9';
-import {barCompose} from './bar-art.mjs?v=2';
+import {compose} from './motion-art.mjs?v=20';
+import {barCompose} from './bar-art.mjs?v=20';
 
 function panel(d,table,pick){
  const head=table.rows[0].ids.map(id=>d.cells[id]);

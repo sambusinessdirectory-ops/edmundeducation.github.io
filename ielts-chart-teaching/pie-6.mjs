@@ -2,7 +2,7 @@ import {survey,brief,ranked,scan} from './pie-guide.mjs?v=1';
 import {course,scene,look,trend,pies,bars,within,across,word,phrase,line,read,sum,series} from './pie-course.mjs?v=3';
 import {paragraphs,analysis} from './pie-6-text.mjs?v=1';
 const all=[0,1,2],pay=[0,3];
-export const lesson=course({
+export const specification={
  number:6,paragraphs,analysis,keys:['教師薪資','家具設備','書本等資源','其他員工','保險'],titles:['1981','1991','2001'],
  blocks:[
  [
@@ -87,4 +87,5 @@ export const lesson=course({
  ['正文二 · 其餘三項','分別找出高點、低點和持續上升的項目。'],
  ['回想','先說教師薪資的排名和高峰，再概括另兩項物資的相反走勢。']
  ]
-});
+};
+export const lesson=course(specification);

@@ -1,7 +1,7 @@
 import {data as electricity} from './data.mjs';
 import {reconstructions} from './reconstructions.mjs?v=20261101-5';
-import {artwork,mapEvidence,scene,word,line,read} from './pie-course.mjs?v=5';
-import {draw,barCompose} from './bar-art.mjs?v=2';
+import {artwork,mapEvidence,scene,word,line,read} from './pie-course.mjs?v=20';
+import {draw,barCompose} from './bar-art.mjs?v=20';
 import {chapterIntro} from './bar-chapter.mjs?v=1';
 
 

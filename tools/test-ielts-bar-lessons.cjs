@@ -23,6 +23,7 @@ const base=process.env.BAR_URL||'http://localhost:8764';
  });
  await p.route('**/*',r=>{
   const u=new URL(r.request().url());
+  if(u.origin==='https://edmund-ielts-motion.edmundeducation.workers.dev' && /^\/v1\/T1-0\d\d\/[a-f0-9]{64}\.json$/.test(u.pathname))return r.continue();
   if(u.origin!==base)return r.abort();
   if(['shared-system-nav.js','supabase-config.js','pwa-register.js'].includes(u.pathname.slice(1)))return r.fulfill({contentType:'text/javascript',body:''});
   if(process.env.BAR_URL)return r.continue();

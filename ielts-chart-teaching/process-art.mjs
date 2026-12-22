@@ -1,5 +1,5 @@
-import {barCompose} from './bar-art.mjs?v=2';
-import {compose} from './motion-art.mjs?v=10';
+import {barCompose} from './bar-art.mjs?v=20';
+import {compose} from './motion-art.mjs?v=20';
 
 const ease=x=>1-(1-Math.max(0,Math.min(1,x)))**3;
 const sums={

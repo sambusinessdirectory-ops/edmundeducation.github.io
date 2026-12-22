@@ -1,7 +1,7 @@
-import {artwork,mapEvidence,scene,word,line,read} from './pie-course.mjs?v=5';
+import {artwork,mapEvidence,scene,word,line,read} from './pie-course.mjs?v=20';
 import {chapterIntro} from './bar-chapter.mjs?v=1';
-import {draw} from './bar-art.mjs?v=2';
-import {figure,mapCompose,operations} from './map-art.mjs?v=2';
+import {draw} from './bar-art.mjs?v=20';
+import {figure,mapCompose,operations} from './map-art.mjs?v=20';
 
 const sections=['Introduction','Overview','Body 1','Body 2','Essay'];
 const names=['引言','概述','正文一','正文二','範文'];

@@ -3,7 +3,7 @@ import {course,scene,look,trend,pies,bars,within,across,word,phrase,line,read,co
 import {paragraphs,analysis} from './pie-3-text.mjs?v=1';
 const both=[0,1];
 const change=(c,...labels)=>bars(across(both,c),'change',...labels);
-export const lesson=course({
+export const specification={
  number:3,paragraphs,analysis,keys:['僅英語','僅法語','僅德語','僅西班牙語','另一種','另兩種'],titles:['2000','2010'],
  blocks:[
  [
@@ -90,4 +90,5 @@ export const lesson=course({
  ['正文二 · 2010 年','辨認三組上升、兩組下降和一組不變。'],
  ['回想','說出會其他語言的學生比例如何變化，再指出兩年都領先的組別。']
  ]
-});
+};
+export const lesson=course(specification);
