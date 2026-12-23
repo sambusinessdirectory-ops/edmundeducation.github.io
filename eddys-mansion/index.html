@@ -266,29 +266,63 @@ window.mansionError=function(message){
 </script>
 <template id="regularMansion"><script src="https://eddy-mansion-assets.edmundeducation.workers.dev/web/2b2fe2dbb89f15c60c90834fd731ee97cac13dfacabd36b7bd98c23e0cdfb761.js" integrity="sha384-vmDxDSkm5x8T4FK1DyPvv9sah8wO1DiCHr0hxCBv9HOg5Kc4Pjy6h9WdME89lO1f" crossorigin="anonymous" defer onerror="window.mansionError('The tour could not start. Check your connection and try again.')"></script></template>
 <script>;(function(){
+ // The lightweight Farm lobby and the two games share these keys on the site origin.
+// A failed persistent write can still survive a same-tab visit to the other game.
+const languageKey='eddys.language.v1', soundKey='eddy.farm.sound3'
+function preference(key){
+ try{
+  const value=sessionStorage.getItem(key+'.fallback')
+  if(value!=null)return value
+ }catch{}
+ try{return localStorage.getItem(key)}catch{return null}
+}
+function storePreference(key,value){
+ try{
+  localStorage.setItem(key,value)
+  if(localStorage.getItem(key)===value){
+   try{sessionStorage.removeItem(key+'.fallback')}catch{}
+   return
+  }
+ }catch{}
+ try{sessionStorage.setItem(key+'.fallback',value)}catch{}
+}
+function observePreference(key,apply){
+ const sync=()=>{const v=preference(key);if(v!=null)apply(v)}
+ window.addEventListener?.('storage',e=>{if(e.key===key||e.key===key+'.fallback')sync()})
+ window.addEventListener?.('pageshow',e=>{if(e.persisted)sync()})
+ document.addEventListener?.('visibilitychange',()=>{if(!document.hidden)sync()})
+}
+
  const original=document.getElementById('regularMansion').content.firstElementChild
  let visit
  if(new URLSearchParams(location.search).get('from')==='farm'){
   try{visit=JSON.parse(sessionStorage.getItem('eddy.mansion.visit.v1')||'null')}catch{}
   const back=document.getElementById('home')
-  const label=localStorage.getItem('eddys.language.v1')==='zh'?'返回農場':'Back to the farm'
-  back.title=label;back.setAttribute('aria-label',label)
-  for(const a of [back,document.querySelector('a.leave')]){
-   if(!a)continue
-   a.href='/eddy-carrot-patch/'
-   if(a!==back)a.textContent='← '+label
-   if(visit&&history.length>1&&document.referrer.split('?')[0]===location.origin+'/eddy-carrot-patch/')a.addEventListener('click',e=>{
-    if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();history.back()}
-   })
+  const leave=document.querySelector('a.leave')
+  const farm='/eddy-carrot-patch/?from=mansion'
+  function update(){
+   const label=(document.documentElement.lang.startsWith('zh')||!window.eddyLobbyLanguage&&preference(languageKey)==='zh')?'返回農場':'Back to the farm'
+   back.title=label;back.setAttribute('aria-label',label)
+   if(leave)leave.textContent='← '+label
   }
+  update();window.addEventListener('eddy-language',update)
+  // A normal link works even in a new tab or on browsers without a referrer.
+  for(const a of [back,leave])if(a)a.href=farm
+  document.addEventListener('click',e=>{
+   const link=e.target.closest('a')
+   if(!link||![back,leave,document.getElementById('farmDoor')].includes(link)||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button>0)return
+   e.preventDefault()
+   if(visit)try{sessionStorage.setItem('eddy.mansion.visit.v1',JSON.stringify({...visit,returnAt:Date.now()}))}catch{}
+   location.replace(farm)
+  })
  }
- function load(src,integrity,fail){
+  function load(src,integrity,fail){
   const js=document.createElement('script')
   js.integrity=integrity;js.crossOrigin='anonymous';js.src=src;js.onerror=fail;document.head.append(js)
  }
  function regular(){load(original.src,original.getAttribute('integrity'),()=>window.mansionError('The tour could not start. Check your connection and try again.'))}
  window.farmVisitors=visit&&Date.now()-visit.at<=3600000&&visit.info||{}
- const pack={"sha":"107410dbeda7024c9c0e735d573cc41879c1436b3afd5a14779e3dffc59fb469","bytes":1398167,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/107410dbeda7024c9c0e735d573cc41879c1436b3afd5a14779e3dffc59fb469.js","sri":"sha384-XAXpj6PVr5C1V/N73tUeLwIGMPA3xyjMdxGvFe7d34tOpGB6njbeIfhuZl3NZsN3"}
+ const pack={"sha":"6c41cdab36693c7e3d335e44c35b6bee89baebbcac981487aaa1941307dbda93","bytes":1400739,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/6c41cdab36693c7e3d335e44c35b6bee89baebbcac981487aaa1941307dbda93.js","sri":"sha384-W5sGrDqqEj+SbsT1j3qPAoMaSBF2n0om9oBggyCPrGW6h/pM97982A/XK3/0Wh+G"}
  load(pack.url,pack.sri,()=>load(pack.url.replace('/v1/','/r2/v1/'),pack.sri,regular))
 })()
 </script>

@@ -1,12 +1,39 @@
 (function(){
  'use strict'
+ // The lightweight Farm lobby and the two games share these keys on the site origin.
+// A failed persistent write can still survive a same-tab visit to the other game.
+const languageKey='eddys.language.v1', soundKey='eddy.farm.sound3'
+function preference(key){
+ try{
+  const value=sessionStorage.getItem(key+'.fallback')
+  if(value!=null)return value
+ }catch{}
+ try{return localStorage.getItem(key)}catch{return null}
+}
+function storePreference(key,value){
+ try{
+  localStorage.setItem(key,value)
+  if(localStorage.getItem(key)===value){
+   try{sessionStorage.removeItem(key+'.fallback')}catch{}
+   return
+  }
+ }catch{}
+ try{sessionStorage.setItem(key+'.fallback',value)}catch{}
+}
+function observePreference(key,apply){
+ const sync=()=>{const v=preference(key);if(v!=null)apply(v)}
+ window.addEventListener?.('storage',e=>{if(e.key===key||e.key===key+'.fallback')sync()})
+ window.addEventListener?.('pageshow',e=>{if(e.persisted)sync()})
+ document.addEventListener?.('visibilitychange',()=>{if(!document.hidden)sync()})
+}
+
  const $=id=>document.getElementById(id)
  const gate=$('gameStartGate'),button=$('gameStartButton'),warning=$('mobileDataWarning'),warningContinue=$('mobileDataContinue'),warningCancel=$('mobileDataCancel')
  const manifest=JSON.parse($('farmManifest').textContent),pack=manifest.runtime
  const SAFE_CONNECTION_TYPES=new Set(['wifi','ethernet'])
  let mobileDataConfirmed=false,started=false,failed=false,zh=false,student=false,timer
  try{
-  zh=localStorage.getItem('eddys.language.v1')==='zh'
+  zh=preference(languageKey)==='zh'
   const s=JSON.parse(sessionStorage.getItem('edmund-universal-student-session-v1')||'null')
   student=!!(s?.role==='student'&&s.token&&!s.impersonatedByAdmin)
  }catch{}
@@ -35,7 +62,18 @@
 
  const form=$('studentForm'),film=$('orchardFilm'),toggle=$('filmToggle'),name=$('studentName'),pass=$('studentPass')
  let signing=false,preview=false,ready=false,pausedByUser=false
- const direct=/(?:^|[?&])from=mansion(?:&|$)/.test(window.location?.search||'')||!!window.history?.state?.farmReturn
+ // Some embedded browsers omit the referrer or drop a query during navigation.
+ let visit
+ try{visit=JSON.parse(sessionStorage.getItem('eddy.mansion.visit.v1'))}catch{}
+ const recent=visit&&Date.now()>=visit.at&&Date.now()-visit.at<3600000
+ const ticket=recent&&visit.returnAt&&Math.abs(Date.now()-visit.returnAt)<30000
+ const direct=ticket||/(?:^|[?&])from=mansion(?:&|$)/.test(window.location?.search||'')||!!window.history?.state?.farmReturn
+ if(direct){
+  if(recent)window.eddyFarmReturn=visit.returnTo
+  try{sessionStorage.removeItem('eddy.mansion.visit.v1')}catch{}
+ }
+ const network=()=>String(connectionInfo()?.type||'unknown')+'-'+!!connectionInfo()?.saveData
+ if(direct&&recent&&visit.consent===network())mobileDataConfirmed=true
  const reduced=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches
  const rendition=()=>{
   const info=connectionInfo()
@@ -48,6 +86,9 @@
   $('farmLang').textContent=t('繁中','English')
   $('farmPitch').textContent=t('Grow your first carrots, meet the pets and explore Honeybridge.','種下第一批紅蘿蔔，\n認識毛孩，\n一起漫遊蜜橋村。')
   $('gateLabel').textContent=failed?t('Try again','重試'):t('Play now','開始遊戲')
+  button.hidden=started&&!failed
+  $('gateInfo').hidden=started&&!failed
+  if(direct&&started&&!failed)$('farmPitch').textContent=t('Returning from the Mansion…','正在從大宅返回農場…')
   form.hidden=started&&!failed||student&&!failed
   name.placeholder=t('Username','學生帳號');pass.placeholder=t('Password','密碼')
   name.setAttribute?.('aria-label',name.placeholder);pass.setAttribute?.('aria-label',pass.placeholder)
@@ -97,7 +138,8 @@
  })
  label()
  if(window.location?.search.includes('login=1')&&!student)name.focus()
- $('farmLang').onclick=()=>{zh=!zh;try{localStorage.setItem('eddys.language.v1',zh?'zh':'en')}catch{}label()}
+ $('farmLang').onclick=()=>{zh=!zh;storePreference(languageKey,zh?'zh':'en');label()}
+ observePreference(languageKey,value=>{if(!started){zh=value==='zh';label()}})
  function closeWarning(){warning.close();button.focus()}
  const status=(n,msg)=>{$('gateMeter').value=n;$('gateStatus').textContent=msg}
  function fail(kind){
@@ -116,12 +158,12 @@
  }
  async function beginRuntime(){
   if(started)return
-  started=true;window.eddyLobbyLanguage=zh?'zh':'en';form.hidden=true;pass.value=''
+  started=true;window.eddyDataConsent=mobileDataConfirmed?network():null;window.eddyLobbyLanguage=zh?'zh':'en';form.hidden=true;pass.value=''
   if(!pausedByUser&&!reduced()&&!connectionInfo()?.saveData)preview=true
   playback();label();button.hidden=true;$('farmLang').hidden=true;$('gateStep').hidden=false
   window.farmFail=fail
   window.__EDDY_PUBLIC_LOADER__={
-   progress(bytes){const n=Math.min(88,Math.round(5+bytes/manifest.initial*83));status(n,t('Opening the farm','正在開啟農場')+' · '+n+'%')},
+   progress(bytes){if(ready||failed)return;const n=Math.min(88,Math.round(5+bytes/manifest.initial*83));status(n,t('Opening the farm','正在開啟農場')+' · '+n+'%')},
    preparing(){status(92,t('Meeting the five friends…','正在迎接五位好朋友…'))},
    markReady(){if(failed)return;ready=true;film.pause?.();clearTimeout(timer);status(100,t('Welcome!','歡迎！'));gate.hidden=true;document.body.dataset.farmReady='true'}
   }
@@ -145,7 +187,7 @@
  warningCancel.addEventListener("click", closeWarning)
  // Direct visitors may still decline a first cellular download.
  if(direct&&!window.location?.search.includes('login=1')){
-  if(requiresMobileDataWarning())warning.showModal()
+  if(!mobileDataConfirmed&&requiresMobileDataWarning())warning.showModal()
   else beginRuntime()
  }
  window.EddyGameLaunchGate=Object.freeze({requiresMobileDataWarning})
