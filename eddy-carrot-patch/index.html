@@ -1,217 +1,87 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#477a45" />
-    <title>Eddy's Carrot Patch</title>
-    <style>
-      [hidden] { display: none !important; }
-      * { box-sizing: border-box; }
-      html, body { min-height: 100%; }
-      body {
-        margin: 0;
-        color: #203424;
-        font-family: Inter, ui-rounded, "Avenir Next", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        background: linear-gradient(145deg, #e8f2df, #c7dfba 58%, #afcc9f);
-      }
-      .start-gate {
-        min-height: 100vh;
-        min-height: 100dvh;
-        display: grid;
-        place-items: center;
-        padding: 24px;
-      }
-      .start-gate-card {
-        width: min(560px, 100%);
-        padding: clamp(26px, 5vw, 46px);
-        border: 1px solid rgba(40, 83, 49, .18);
-        border-radius: 28px;
-        color: #fff;
-        background:
-          radial-gradient(circle at 84% 16%, rgba(255, 220, 111, .28), transparent 28%),
-          linear-gradient(145deg, #183f2a, #2f7149 58%, #6e4b24);
-        box-shadow: 0 28px 80px rgba(25, 59, 32, .24);
-        text-align: center;
-      }
-      .start-gate-icon { font-size: clamp(42px, 8vw, 68px); line-height: 1; }
-      .start-gate-eyebrow {
-        margin: 18px 0 8px;
-        color: #ffe28a;
-        font-size: .72rem;
-        font-weight: 900;
-        letter-spacing: .16em;
-      }
-      .start-gate h1 { margin: 0; font: 700 clamp(2rem, 7vw, 3.5rem)/.96 Georgia, "Times New Roman", serif; }
-      .start-gate-copy { margin: 18px auto 22px; max-width: 39ch; color: rgba(255,255,255,.84); line-height: 1.55; }
-      .start-gate-button,
-      .data-warning-button {
-        border: 0;
-        border-radius: 999px;
-        padding: 13px 22px;
-        color: #14331f;
-        background: #ffd768;
-        box-shadow: 0 10px 24px rgba(0,0,0,.2);
-        cursor: pointer;
-        font: 900 1rem/1 system-ui, sans-serif;
-      }
-      .start-gate-button:disabled { cursor: wait; opacity: .7; }
-      .start-gate-note { margin: 16px 0 0; color: rgba(255,255,255,.68); font-size: .76rem; line-height: 1.4; }
-      .start-gate-status { min-height: 1.3em; margin: 12px 0 0; color: #ffe28a; font-size: .8rem; font-weight: 800; }
-      .start-gate-home { display: inline-block; margin-bottom: 20px; color: #fff; font-weight: 800; text-underline-offset: 4px; }
-      .data-warning {
-        width: min(500px, calc(100% - 32px));
-        padding: 0;
-        border: 0;
-        border-radius: 24px;
-        color: #243426;
-        background: #fffdf4;
-        box-shadow: 0 30px 90px rgba(11, 28, 16, .42);
-      }
-      .data-warning::backdrop { background: rgba(15, 35, 20, .72); backdrop-filter: blur(5px); }
-      .data-warning-card { padding: 26px; text-align: left; }
-      .data-warning h2 { margin: 0 0 10px; font: 700 1.65rem/1.05 Georgia, "Times New Roman", serif; }
-      .data-warning p { margin: 0 0 18px; color: #536157; line-height: 1.55; }
-      .data-warning-actions { display: flex; flex-wrap: wrap; gap: 10px; }
-      .data-warning-cancel { padding: 12px 16px; border: 1px solid #ccd6ca; border-radius: 999px; color: #33483a; background: #fff; cursor: pointer; font-weight: 800; }
-      .data-warning-fallback { position: fixed; inset: 0; z-index: 2000; margin: auto; }
-      @media (max-width: 560px) {
-        .start-gate { padding: 14px; }
-        .start-gate-card { border-radius: 22px; }
-        .data-warning-actions > * { width: 100%; text-align: center; }
-      }
-    </style>
-  </head>
-  <body>
-    <section id="gameStartGate" class="start-gate" aria-labelledby="startGateTitle">
-      <div class="start-gate-card">
-        <a class="start-gate-home" href="../index.html">← Back to EdmundEducation</a>
-        <div class="start-gate-icon" aria-hidden="true">🐴🥕</div>
-        <p class="start-gate-eyebrow">EDDY'S CARROT PATCH</p>
-        <h1 id="startGateTitle">Ready to visit Eddy's farm?</h1>
-        <p class="start-gate-copy">The game is kept completely separate from the learning website. No game images or runtime files load until you press Start.</p>
-        <button id="gameStartButton" class="start-gate-button" type="button">Start game · 開始遊戲</button>
-        <p class="start-gate-note">This game contains many illustrated assets. A mobile-data warning is shown before loading on phones and tablets.</p>
-        <p id="startGateStatus" class="start-gate-status" role="status" aria-live="polite"></p>
-      </div>
-    </section>
-
-    <dialog id="mobileDataWarning" class="data-warning" aria-labelledby="mobileDataWarningTitle">
-      <div class="data-warning-card">
-        <h2 id="mobileDataWarningTitle">Mobile data warning · 流動數據提示</h2>
-        <p>The game downloads many images. If you are using 3G, 4G, 5G or other mobile data, it may use a significant part of your data allowance. No game files have been downloaded yet.</p>
-        <div class="data-warning-actions">
-          <button id="mobileDataContinue" class="data-warning-button" type="button">Continue and load game</button>
-          <button id="mobileDataCancel" class="data-warning-cancel" type="button">Not now</button>
-          <a class="data-warning-cancel" href="../index.html">Back to website</a>
-        </div>
-      </div>
-    </dialog>
-
-    <div id="gameLoadingScreen" class="game-loading-screen" role="status" aria-live="polite" aria-label="Loading Eddy's Carrot Patch" hidden>
-      <img data-src="assets/game-cover.png" alt="Eddy's Carrot Patch" />
-      <div class="loading-progress" aria-hidden="true"><span></span></div>
-      <p>Loading the carrot patch…</p>
-    </div>
-    <main id="gameShell" class="page-shell" hidden>
-      <header class="topbar">
-        <div class="title-block">
-          <a id="backToHome" class="back-home" href="../index.html" aria-label="Back to home">← Back to home</a>
-          <img id="eddyPortrait" class="eddy-portrait" alt="Eddy" hidden />
-          <h1>Eddy's Carrot Patch</h1>
-          <p class="subtitle">Plant, grow, harvest and collect.</p>
-        </div>
-        <div class="stats" role="group" aria-label="Farm status">
-          <button id="farmShopToggle" class="stat-pill farm-shop-toggle" type="button" aria-haspopup="dialog"><span aria-hidden="true">🛍️</span><strong id="farmPointBalance">—</strong><span>Coins · Seed & outfit shop</span></button>
-          <button id="inventoryToggle" class="stat-pill inventory-toggle" type="button" aria-expanded="false" aria-controls="inventoryPanel">
-            <span id="inventoryIcon" class="stat-icon" aria-hidden="true">🥕</span>
-            <strong id="carrotCount">0</strong>
-            <span>Inventory</span>
-          </button>
-          <button id="seedSelector" class="stat-pill seed-selector" type="button" aria-label="Select crop seed">
-            <span id="seedIcon" class="stat-icon" aria-hidden="true">🌱</span>
-            <strong id="seedName">Carrot</strong>
-            <span>seed</span>
-          </button>
-          <div class="stat-pill"><strong id="readyCount">0</strong><span>ready</span></div>
-          <div id="clockPill" class="stat-pill clock-pill" aria-label="Farm time">
-            <span id="phaseIcon" class="stat-icon" aria-hidden="true">🌅</span>
-            <strong id="gameTime">06:00</strong>
-            <span id="dayPhase">Sunrise</span>
-          </div>
-        </div>
-      </header>
-
-      <section class="game-card" aria-labelledby="game-heading">
-        <h2 id="game-heading" class="sr-only">Eddy farming game</h2>
-        <div class="game-toolbar" role="group" aria-label="Keyboard controls">
-          <div class="control-hint">
-            <span class="keycap">WASD</span>
-            <span aria-hidden="true">/</span>
-            <span class="keycap">↑ ↓ ← →</span>
-            <span>move</span>
-            <span class="hint-divider" aria-hidden="true">·</span>
-            <span class="keycap">E</span>
-            <span aria-hidden="true">/</span>
-            <span class="keycap">Space</span>
-            <span>interact</span>
-          </div>
-        </div>
-
-        <div class="canvas-wrap" id="canvasWrap">
-          <canvas
-            id="gameCanvas"
-            width="1280"
-            height="720"
-            tabindex="0"
-            aria-label="A grassy farm with Eddy the horse and eight carrot plots. Use arrow keys or WASD to walk in eight directions. Press E or Space near a plot to plant or harvest."
-          ></canvas>
-          <div id="toast" class="toast" role="status" aria-live="polite"></div>
-          <div id="inventoryHotbar" class="inventory-hotbar" aria-label="Inventory quick bar"></div>
-
-          <aside id="inventoryPanel" class="inventory-panel" role="dialog" aria-modal="true" aria-labelledby="inventoryHeading" hidden>
-            <div class="inventory-panel-heading">
-              <div>
-                <span class="eyebrow">EDDY'S PACK</span>
-                <h3 id="inventoryHeading">Inventory</h3>
-              </div>
-              <button id="inventoryClose" class="inventory-close" type="button" aria-label="Close inventory">×</button>
-            </div>
-            <div id="inventoryGrid" class="inventory-grid" role="list" aria-label="Twelve inventory slots"></div>
-            <p id="inventoryCapacity" class="inventory-capacity">12 slots · stacks hold up to 999</p>
-          </aside>
-
-        </div>
-
-        <div class="mobile-controls" role="group" aria-label="Touch controls">
-          <div class="dpad" role="group" aria-label="Eight-direction movement pad">
-            <button type="button" data-dir="nw" aria-label="Move northwest">↖</button>
-            <button type="button" data-dir="n" aria-label="Move north">↑</button>
-            <button type="button" data-dir="ne" aria-label="Move northeast">↗</button>
-            <button type="button" data-dir="w" aria-label="Move west">←</button>
-            <span class="dpad-center" aria-hidden="true">🐴</span>
-            <button type="button" data-dir="e" aria-label="Move east">→</button>
-            <button type="button" data-dir="sw" aria-label="Move southwest">↙</button>
-            <button type="button" data-dir="s" aria-label="Move south">↓</button>
-            <button type="button" data-dir="se" aria-label="Move southeast">↘</button>
-          </div>
-          <button id="actionButton" class="action-button" type="button" disabled>
-            Walk near a garden bed
-          </button>
-        </div>
-
-        <p id="gameStatus" class="sr-only" aria-live="polite">
-          Eddy is ready to farm. Progress is saved on this device.
-        </p>
-      </section>
-    </main>
-    <dialog id="farmShop" class="farm-shop" aria-labelledby="farmShopTitle">
-      <header><div><small>EDDIE FARM</small><h2 id="farmShopTitle">Seed shop</h2></div><button id="farmShopClose" type="button" aria-label="Close seed shop">✕</button></header>
-      <p id="farmShopSummary">Log in to see your coins, seeds and cosmetics.</p>
-      <p id="farmShopStatus" role="status" aria-live="polite"></p>
-      <div class="farm-shop-actions"><a href="../eddie-farm.html?return=farm">My account · Log in</a><button id="farmShopRefresh" type="button">Refresh</button></div>
-      <div id="farmShopSeeds" class="farm-shop-seeds"></div>
-    </dialog>
-    <script src="start-gate.js?v=20260924-closet-coins1" defer></script>
-  </body>
-</html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Eddy’s Farm · Edmund Education</title>
+<meta name="description" content="Plant a crop, play with pets and explore Honeybridge with Eddy and friends. Use Edmund Coins from English practice to grow your farm.">
+<link rel="canonical" href="https://edmundeducation.com/eddy-carrot-patch/">
+<link rel="icon" href="/favicon.ico">
+<meta name="theme-color" content="#133f36">
+<style>
+#play{position:fixed;inset:0;max-width:100vw;max-height:100%}
+body{margin:0;background:#133f36}
+#gameStartGate,#gameStartGate *{box-sizing:border-box}
+#gameStartGate{position:fixed;inset:0;isolation:isolate;overflow:auto;background:#133f36;color:#fff8da;z-index:2147483640;display:flex;flex-direction:column;align-items:flex-start;font:600 clamp(15px,1.35vw,21px)/1.48 ui-rounded,"Avenir Next",system-ui,sans-serif;--edge:clamp(24px,7vw,170px);padding:calc(26px + env(safe-area-inset-top)) max(var(--edge),env(safe-area-inset-right)) calc(42px + env(safe-area-inset-bottom)) max(var(--edge),env(safe-area-inset-left))}
+#gameStartGate [hidden],#gameStartGate[hidden]{display:none!important}
+#gameStartGate .orchard{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,34,27,.96),rgba(6,44,32,.86) 19%,rgba(10,39,30,.61) 34%,rgba(15,28,18,.04) 55%,transparent 69%),linear-gradient(0deg,#25180838,transparent 33%)}
+#gameStartGate .orchard img{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover;object-position:right 22%}
+#gameStartGate .orchard:after{content:"";position:absolute;inset:0;background:inherit}
+#gameStartGate nav{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+#gameStartGate a{color:inherit;text-underline-offset:.24em}
+#gameStartGate nav a{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:.86em;letter-spacing:.02em;text-shadow:0 1px 4px #051f17}
+#gameStartGate nav svg{width:clamp(40px,4vw,65px);height:auto;filter:drop-shadow(0 3px 4px #2d221c59)}
+#gameStartGate button{font:inherit;border:0;cursor:pointer;color:#fff8da;padding:10px 20px;border-radius:100px;background:#113b32ed;box-shadow:inset 0 0 0 1px #fff0ab80}
+#gameStartGate #farmLang{font-size:15px;padding:10px 17px}
+#gameStartGate .farmWelcome{margin:auto 0;padding:30px 0;max-width:35vw;width:23em}
+#gameStartGate h1{font:900 clamp(65px,8.8vw,175px)/.92 Georgia,serif;letter-spacing:-.055em;margin:0 0 .22em;color:#fff5d2;text-shadow:0 .046em #522f16,0 6px 14px #1a1a1180}
+#gameStartGate h1 span{display:block;color:#ffcc5d}
+#gameStartGate p{margin:0 0 1.25em;max-width:20em;text-wrap:pretty}
+#gameStartGate #farmPitch{font-weight:500;text-shadow:0 2px 4px #153221}
+#gameStartGate .gateGold{color:#42280e;background:linear-gradient(#ffdf80,#ffb734);font-weight:850;padding:.82em 2em;box-shadow:inset 0 0 0 2px #fff3b9,0 4px #a4591d,0 7px 14px #25140061}
+#gameStartGate #gameStartButton{font-size:1.16em;display:inline-flex;align-items:center;justify-content:center;gap:.65em}
+#gameStartGate button:hover{filter:brightness(1.08);transform:translateY(-2px)}
+#gameStartGate :focus-visible{outline:3px solid white;outline-offset:4px}
+#gameStartGate .gateAccount{margin:1.7em 0 0;font-size:.84em;max-width:26em}
+#gameStartGate .gateAccount a{color:#ffdc88}
+#gameStartGate progress{display:block;appearance:none;width:100%;height:12px;border:none;background:#ffffff38;border-radius:12px;overflow:hidden;accent-color:#ffcb66;margin:0 0 .8em}
+#gameStartGate progress::-webkit-progress-bar{background:transparent}
+#gameStartGate progress::-webkit-progress-value{background:#ffcb66;border-radius:12px;transition:width .2s}
+#gameStartGate #mobileDataWarning{inset:0;position:fixed;max-width:min(412px,91vw);margin:auto;padding:26px;background:#fff6da;border:2px solid #ffe0a0;box-shadow:0 15px 40px #172b2477;border-radius:24px;text-align:left;font-size:16px;color:#193d34}
+#mobileDataWarning::backdrop{background:#071e1bcc}
+#gameStartGate h2{font:bold 1.65em/1.15 Georgia,serif;margin:0 0 12px}
+#gameStartGate #mobileDataContinue{padding:10px 18px;margin:4px 6px 4px 0}
+#gameStartGate #mobileDataCancel{background:none;box-shadow:none;color:#193d34}
+@media (max-aspect-ratio:7/5) and (min-aspect-ratio:11/10){
+ #gameStartGate{--edge:5vw}#gameStartGate .orchard img{height:82%;mask-image:linear-gradient(#000 73%,transparent)}
+ #gameStartGate .farmWelcome{max-width:36vw}
+}
+@media(max-aspect-ratio:11/10){
+ #gameStartGate{--edge:5vw;text-align:center;padding-top:max(16px,env(safe-area-inset-top));padding-bottom:max(24px,env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr;grid-template-rows:min(52vh,94vw) auto;align-items:start}
+ #gameStartGate .orchard{background:linear-gradient(#092a2180,transparent 12%,transparent 68%,#133f36);height:64%;max-height:108vw}
+ #gameStartGate .orchard img{object-position:90% 4%}
+ #gameStartGate .farmWelcome{padding:0;margin:auto;width:100%;max-width:none;align-self:center}
+ #gameStartGate h1{font-size:clamp(46px,12.2vw,84px);line-height:1.1;margin-bottom:12px}
+ #gameStartGate h1 span{display:inline}
+ #gameStartGate p,#gameStartGate .gateAccount,#gameStartGate progress{margin-left:auto;margin-right:auto}
+ #gameStartGate progress{max-width:280px}
+ #gameStartGate #farmPitch{max-width:24em}
+}
+@media(max-height:520px) and (orientation:landscape){
+ #gameStartGate{--edge:5vw;font-size:14px;padding-top:10px;padding-bottom:12px}
+ #gameStartGate h1{font-size:min(8vw,14vh);line-height:1.05}
+ #gameStartGate h1 span{display:inline}
+ #gameStartGate .farmWelcome{padding:10px 0;max-width:39vw}
+ #gameStartGate p{margin-bottom:.8em}
+ #gameStartGate .gateAccount{margin-top:1.2em}
+ #gameStartGate nav svg{width:36px}
+}
+</style></head>
+<body>
+<main id="gameStartGate" data-original>
+<div class="orchard"><img alt="" src="./arrival.webp" fetchpriority="high" width="1600" height="940"></div>
+<nav><a href="/"><svg aria-hidden="true" viewBox="0 0 80 80">
+<circle cx="40" cy="40" r="37" fill="#193e33" stroke="#efb551" stroke-width="3"/>
+<circle cx="40" cy="40" r="33.5" fill="#82c7c2" stroke="#fff5cc" stroke-width="2"/>
+<clipPath id="coverClip"><circle cx="40" cy="40" r="33"/></clipPath><g clip-path="url(#coverClip)"><circle cx="53" cy="25" r="11" fill="#ffe184"/><path d="M0 49Q48 24 84 42V77H0" fill="#88af4c"/><path d="M15 54V32L32 19 49 32V54" fill="#b64125" stroke="#732e17" stroke-width="2"/><path d="M11 35L32 17 53 35M16 34V54H48V34M25 54V39H40V54M25 40L40 54M40 40L25 54" stroke="#fff3c7" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M29 28H36V34H29Z" fill="#ffe7a0"/>
+<path d="M0 70Q31 49 80 43V80H0" fill="#427347"/><path d="M0 52Q41 51 76 75H0" fill="#edb241"/><path d="M5 56Q40 56 59 78M6 61Q32 61 41 75" stroke="#90592a" stroke-width="2" fill="none"/></g></svg> Edmund Education</a><button id="farmLang" type="button">繁中</button></nav>
+<section class="farmWelcome"><h1>Eddy’s <span>Farm</span></h1>
+<p id="farmPitch">Grow your first carrots, meet the pets and explore Honeybridge.</p>
+<button id="gameStartButton" class="gateGold" type="button"><svg width="17" height="19" viewBox="0 0 18 20" aria-hidden="true"><path fill="currentColor" d="M1 3Q1 0 4 1L16 8Q19 10 16 12L4 19Q1 20 1 17Z"/></svg><span id="gateLabel">Play now</span></button>
+<div id="gateStep" hidden><progress max="100" value="0" aria-label="Loading" id="gateMeter"></progress><div role="status" id="gateStatus"></div></div>
+<p class="gateAccount"><a href="/eddie-farm.html?return=farm" id="gateLogin">Student sign-in</a> <span id="gateInfo">to save your farm and use Edmund Coins.</span></p>
+<noscript>Turn on JavaScript to open the farm.</noscript></section>
+<dialog id="mobileDataWarning" aria-labelledby="dataTitle"><h2 id="dataTitle">Use mobile data?</h2><p id="dataCopy"></p><button id="mobileDataContinue" class="gateGold">Continue</button><button id="mobileDataCancel">Not now</button></dialog>
+</main>
+<script type="application/json" id="farmManifest">{"origin":"https://eddy-farm-honeybridge.edmundeducation.workers.dev","sculpt":{"sha":"7b1b16f02288d95db6f81cc2024657d3cea5c33dd217fc717c7b474a1e723f0e","bytes":4884132},"art":[{"sha":"bbcd1ab3ebe8b150232490b7def052df41b483d48d997967f64eb735bf0dfa44","bytes":1394405},{"sha":"ce7ed3970b1a397c8a800774a348e63f50c7ddfda336d6e3a674ce6c29d1deda","bytes":4542491},{"sha":"916134b321299d3a287764b95c826cee7b3bfba3173e6da86b3e1e6ca76e0064","bytes":3568514},{"sha":"d8f50b1673f891deb3c940034f65690689580cdef2c35539706512397875932d","bytes":2180191},{"sha":"24144f5c3710b035686976abac8f464fb1e887e952bdedf788c113480b603e40","bytes":1919826}],"models":{"Eddy":{"sha":"3f8d1a4f8f510a29f73f2dc39fdac437604afb4594aceca6be29bb3afcd7a7dc","bytes":982491},"Noir":{"sha":"199688e26a7a7e76d7bdfeb8ffccb0b26311f882d8631f4486f9255c15ab64fc","bytes":2262434},"Celeste":{"sha":"1563b50e8d81667da2536ff0e0c3810ef77335e0d0d541fee83c4101a0dbb288","bytes":2453597},"Elsie":{"sha":"67d762beb11330ff320dfbea2503b347f8fd42e663f9d1f1975efb2a6fab3b2e","bytes":2595463},"Phoebe":{"sha":"063a2505ffb5b61a52e3ec3872ee1dba3bb61578d8410a62bbca5b5829f565ad","bytes":1692253},"ginger":{"sha":"9768a76c4b5f130b41b5eb9477deaa440f3b28a64ae9b62f05c5d9802adcc895","bytes":1400148},"willow":{"sha":"a4373b5e28add9c585360203d9006ccf10371e9edf3fb403b2eca5b1c640b6aa","bytes":1449758},"misty":{"sha":"056c86d3aa18ce332a669303738e650748ba8724428053bbf41e5e330541bac8","bytes":1368801},"juno":{"sha":"3c27138878709ea6e32da006089ae1b1a7f1296256073c2826c46fe2b0ad28d8","bytes":1375690},"mallow":{"sha":"68018b1514b468845ed5c7599de2b5ffa76f0c64820dc3a6045a9d07013c45a7","bytes":1386597},"chai":{"sha":"1a8a4182252e8e217fc4b663bd3c59dbf640e122a483437d384a4a3b15c25dae","bytes":1524121},"pepper":{"sha":"a62937c5db1063bf89cc98d7e0dba2c45e996b33ff31609cd3fe9da29988bdfc","bytes":1461639},"sunny":{"sha":"e72bc69b6564a47fdff466630ff10f14ceac6a939caa46132af037cc47229610","bytes":3168182},"biscuit":{"sha":"46a159e9dd473d714da9d430930a7dbcb834603958ede9ebc823b0afb46583fc","bytes":3009785}},"runtime":{"sha":"3eed5786fe05f94a051ada3581753a9b3940113593e3147bc8a977857999d461","bytes":1507010,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/3eed5786fe05f94a051ada3581753a9b3940113593e3147bc8a977857999d461.js","sri":"sha384-3x9+HTbdEX0ImJPdtmK1KVlgf6bHh1gxOSZLTyUwtJdT+G21t6AE7SVTd6HZII8Z"},"arrival":{"sha":"28c7bae57ab8355cc17ffc8da5ad38f510b4b99e918a4b6c2250b0bd4fb4abf2","bytes":1391613,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/28c7bae57ab8355cc17ffc8da5ad38f510b4b99e918a4b6c2250b0bd4fb4abf2.js","sri":"sha384-zEP61HstvV5/oV5NEN+AdaOBiTwCm8DnBQJKPVynFktl/YOgDqhWeNWvZPuIGR6U"},"initial":28475797}</script>
+<script src="./start-gate.js?v=a6297b1161e7" integrity="sha384-GQu5iPEgWTEwjJJLvHNXkiACXeQ886BTrs9fzLj3tPD6GZn0GoWcP4u/7pKgq7Rw" crossorigin="anonymous" defer></script>
+</body></html>

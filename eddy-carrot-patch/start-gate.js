@@ -1,30 +1,16 @@
-(function () {
-  "use strict";
-
-  var RUNTIME_SCRIPTS = Object.freeze([
-    "../supabase-config.js",
-    "../shared-system-nav.js?v=20260924-wallet1",
-    "../eddie-farm-api.js?v=20260924-closet-coins1",
-    "loader.js",
-    "asset-registry.js",
-    "production-runtime.js",
-    "game.js"
-  ]);
-  var SAFE_CONNECTION_TYPES = new Set(["wifi", "ethernet"]);
-  var runtimeRequested = false;
-  var mobileDataConfirmed = false;
-
-  var startGate = document.getElementById("gameStartGate");
-  var startButton = document.getElementById("gameStartButton");
-  var startStatus = document.getElementById("startGateStatus");
-  var warning = document.getElementById("mobileDataWarning");
-  var warningContinue = document.getElementById("mobileDataContinue");
-  var warningCancel = document.getElementById("mobileDataCancel");
-  var loadingScreen = document.getElementById("gameLoadingScreen");
-  var gameShell = document.getElementById("gameShell");
-  var cover = loadingScreen && loadingScreen.querySelector("img[data-src]");
-
-  function connectionInfo() {
+(function(){
+ 'use strict'
+ const $=id=>document.getElementById(id)
+ const gate=$('gameStartGate'),button=$('gameStartButton'),warning=$('mobileDataWarning'),warningContinue=$('mobileDataContinue'),warningCancel=$('mobileDataCancel')
+ const manifest=JSON.parse($('farmManifest').textContent),pack=manifest.runtime
+ const SAFE_CONNECTION_TYPES=new Set(['wifi','ethernet'])
+ let mobileDataConfirmed=false,started=false,failed=false,zh=false,student=false,timer
+ try{
+  zh=localStorage.getItem('eddys.language.v1')==='zh'
+  const s=JSON.parse(sessionStorage.getItem('edmund-universal-student-session-v1')||'null')
+  student=!!(s?.role==='student'&&s.token&&!s.impersonatedByAdmin)
+ }catch{}
+   function connectionInfo() {
     return navigator.connection || navigator.mozConnection || navigator.webkitConnection || null;
   }
 
@@ -33,7 +19,7 @@
     var ua = String(navigator.userAgent || "");
     if (/Android|iPhone|iPad|iPod|Mobile|IEMobile|Opera Mini/i.test(ua)) return true;
     if (/Macintosh/i.test(ua) && Number(navigator.maxTouchPoints || 0) > 1) return true;
-    return Number(navigator.maxTouchPoints || 0) > 0
+    return (Number(navigator.maxTouchPoints || 0) > 0 || /Macintosh/i.test(ua))
       && typeof window.matchMedia === "function"
       && window.matchMedia("(pointer: coarse)").matches;
   }
@@ -47,98 +33,64 @@
     return !SAFE_CONNECTION_TYPES.has(type);
   }
 
-  function openWarning() {
-    if (!warning) return;
-    if (typeof warning.showModal === "function") {
-      if (!warning.open) warning.showModal();
-      return;
-    }
-    warning.hidden = false;
-    warning.setAttribute("open", "");
-    warning.classList.add("data-warning-fallback");
+ const t=(en,cn)=>zh?cn:en
+ function label(){
+  document.documentElement.lang=zh?'zh-Hant':'en'
+  $('farmLang').textContent=t('繁中','English')
+  $('farmPitch').textContent=t('Grow your first carrots, meet the pets and explore Honeybridge.','種下第一批紅蘿蔔，認識毛孩，一起漫遊蜜橋村。')
+  $('gateLabel').textContent=failed?t('Try again','重試'):t('Play now','開始遊戲')
+  $('gateLogin').hidden=student&&!failed
+  $('gateLogin').textContent=t('Student sign-in','學生登入')
+  $('gateInfo').textContent=failed?'':student?t('Student account · Your farm saves automatically.','學生帳戶 · 農場進度會自動儲存。'):t('to save your farm and use Edmund Coins.','後即可儲存農場進度及使用愛德蒙幣。')
+  $('dataTitle').textContent=t('Use mobile data?','使用流動數據？')
+  const mb=Math.ceil((manifest.initial+pack.bytes)/1e6)
+  $('dataCopy').textContent=t('The first visit downloads about '+mb+' MB. Pets load separately. You can wait for Wi-Fi.','首次進入需下載約 '+mb+' MB。寵物會另行載入。你可以等連上 Wi-Fi 再玩。')
+  warningContinue.textContent=t('Continue','繼續')
+  warningCancel.textContent=t('Not now','稍後再玩')
+ }
+ label()
+ $('farmLang').onclick=()=>{zh=!zh;try{localStorage.setItem('eddys.language.v1',zh?'zh':'en')}catch{}label()}
+ function closeWarning(){warning.close();button.focus()}
+ const status=(n,msg)=>{$('gateMeter').value=n;$('gateStatus').textContent=msg}
+ function fail(kind){
+  clearTimeout(timer);failed=true
+  for(const d of document.querySelectorAll('dialog[open]'))d.close()
+  gate.hidden=false;button.hidden=false;$('gateStep').hidden=true;label()
+  $('farmPitch').textContent=kind==='account'?t('We couldn’t open your farm. Check your connection or sign in again.','未能開啟農場，請檢查網絡連線或重新登入。'):kind==='graphics'?t('3D graphics stopped. Close other tabs and try again.','3D 畫面已停止。請關閉其他分頁後重試。'):t('Check your connection and use a browser with WebGL 2, then try again.','請檢查網絡連線，並使用支援 WebGL 2 的瀏覽器重試。')
+  button.focus()
+ }
+ function script(src,sri){
+  return new Promise((ok,no)=>{
+   const s=document.createElement('script')
+   if(sri){s.crossOrigin='anonymous';s.integrity=sri}
+   s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)
+  })
+ }
+ async function beginRuntime(){
+  if(started)return
+  started=true;button.hidden=true;$('farmLang').hidden=true;$('gateStep').hidden=false
+  window.farmFail=fail
+  window.__EDDY_PUBLIC_LOADER__={
+   progress(bytes){const n=Math.min(88,Math.round(5+bytes/manifest.initial*83));status(n,t('Opening the farm','正在開啟農場')+' · '+n+'%')},
+   preparing(){status(92,t('Meeting the five friends…','正在迎接五位好朋友…'))},
+   markReady(){if(failed)return;clearTimeout(timer);status(100,t('Welcome!','歡迎！'));gate.hidden=true;document.body.dataset.farmReady='true'}
   }
-
-  function closeWarning() {
-    if (!warning) return;
-    if (typeof warning.close === "function" && warning.open) warning.close();
-    warning.removeAttribute("open");
-    warning.classList.remove("data-warning-fallback");
-  }
-
-  function loadStylesheet(href) {
-    return new Promise(function (resolve, reject) {
-      var link = document.createElement("link");
-      link.rel = "stylesheet";
-      link.href = href;
-      link.dataset.eddyRuntime = "stylesheet";
-      link.addEventListener("load", resolve, { once: true });
-      link.addEventListener("error", function () {
-        reject(new Error("The game stylesheet could not be loaded."));
-      }, { once: true });
-      document.head.appendChild(link);
-    });
-  }
-
-  function loadScript(src) {
-    return new Promise(function (resolve, reject) {
-      var script = document.createElement("script");
-      script.src = src;
-      script.async = false;
-      script.dataset.eddyRuntime = "script";
-      script.addEventListener("load", resolve, { once: true });
-      script.addEventListener("error", function () {
-        reject(new Error(src + " could not be loaded."));
-      }, { once: true });
-      document.body.appendChild(script);
-    });
-  }
-
-  async function beginRuntime() {
-    if (runtimeRequested) return;
-    runtimeRequested = true;
-    if (startButton) startButton.disabled = true;
-    if (startStatus) startStatus.textContent = "Preparing the farm…";
-
-    try {
-      await loadStylesheet("styles.css");
-      if (cover && !cover.getAttribute("src")) cover.src = cover.dataset.src;
-      if (loadingScreen) loadingScreen.hidden = false;
-      if (gameShell) gameShell.hidden = false;
-      if (startGate) startGate.hidden = true;
-      document.documentElement.classList.add("eddy-runtime-requested");
-
-      for (var src of RUNTIME_SCRIPTS) await loadScript(src);
-    } catch (error) {
-      console.error("Eddy's Carrot Patch could not start", error);
-      if (loadingScreen) loadingScreen.hidden = true;
-      if (gameShell) gameShell.hidden = true;
-      if (startGate) startGate.hidden = false;
-      if (startStatus) startStatus.textContent = "The game could not load. Please refresh and try again.";
-    }
-  }
-
-  function requestStart() {
-    if (runtimeRequested) return;
-    if (!mobileDataConfirmed && requiresMobileDataWarning()) {
-      openWarning();
-      return;
-    }
-    void beginRuntime();
-  }
-
-  if (startButton) startButton.addEventListener("click", requestStart);
-  if (warningContinue) {
-    warningContinue.addEventListener("click", function () {
-      mobileDataConfirmed = true;
-      closeWarning();
-      void beginRuntime();
-    });
-  }
-  if (warningCancel) warningCancel.addEventListener("click", closeWarning);
-
-  window.EddyGameLaunchGate = Object.freeze({
-    get runtimeRequested() { return runtimeRequested; },
-    requiresMobileDataWarning: requiresMobileDataWarning,
-    requestStart: requestStart
-  });
-})();
+  status(3,t('Opening the gate…','正在打開閘門…'))
+  timer=setTimeout(()=>fail('startup'),210000)
+  try{
+   await script('/supabase-config.js')
+   await script(pack.url,pack.sri).catch(()=>script(pack.url.replace('/v1/','/r2/v1/'),pack.sri))
+  }catch{fail('startup')}
+ }
+ button.addEventListener('click',()=>{
+  if(failed){location.reload();return}
+  if (!mobileDataConfirmed && requiresMobileDataWarning()) {warning.showModal();return}
+  beginRuntime()
+ })
+ warningContinue.addEventListener("click",()=>{
+  mobileDataConfirmed = true
+  closeWarning();beginRuntime()
+ })
+ warningCancel.addEventListener("click", closeWarning)
+ window.EddyGameLaunchGate=Object.freeze({requiresMobileDataWarning})
+})()
