@@ -10,9 +10,14 @@ export function mascotDirection(cameraAzimuth, facingYaw) {
 export function idleFrame(seconds, reducedMotion = false) {
   return reducedMotion ? 1 : ((Math.floor(Math.max(0, seconds) * 6) % 12) + 1);
 }
+// Keep the unmodified source sheets beside the other classroom artwork.
+// The public site already serves these exact files from Edmund’s media packs.
+const eddyIdleRoot = import.meta.url.startsWith('file:')
+  ? new URL('./assets/speaking-system/mascots/eddy-idle-v1/', import.meta.url)
+  : 'https://edmund-site-assets.edmundeducation.workers.dev/site-assets/v1/eddy-carrot-patch/assets/production-v2/packages/animseq_eddy_idle_001/v001/';
 export function eddyFrameURL(direction, frame = 1) {
   if (!VIEW_DIRECTIONS.includes(direction) || !Number.isInteger(frame) || frame < 1 || frame > 12) throw new RangeError('Unknown Eddy frame');
-  return new URL(`./speaking-eddy/idle-v1/${direction}/animseq_eddy_idle_001__${direction}__idle__v001__f${String(frame).padStart(3, '0')}.png`, import.meta.url).href;
+  return new URL(`${direction}/animseq_eddy_idle_001__${direction}__idle__v001__f${String(frame).padStart(3, '0')}.png`, eddyIdleRoot).href;
 }
 export function atlasFrame(name, direction) {
   const {size: [width, height], frames} = MASCOT_ART[name];
