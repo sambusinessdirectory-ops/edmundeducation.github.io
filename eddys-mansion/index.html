@@ -287,9 +287,8 @@ window.mansionError=function(message){
   js.integrity=integrity;js.crossOrigin='anonymous';js.src=src;js.onerror=fail;document.head.append(js)
  }
  function regular(){load(original.src,original.getAttribute('integrity'),()=>window.mansionError('The tour could not start. Check your connection and try again.'))}
- if(!visit||Date.now()-visit.at>3600000||!visit.info)return regular()
- window.farmVisitors=visit.info
- const pack={"sha":"28c7bae57ab8355cc17ffc8da5ad38f510b4b99e918a4b6c2250b0bd4fb4abf2","bytes":1391613,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/28c7bae57ab8355cc17ffc8da5ad38f510b4b99e918a4b6c2250b0bd4fb4abf2.js","sri":"sha384-zEP61HstvV5/oV5NEN+AdaOBiTwCm8DnBQJKPVynFktl/YOgDqhWeNWvZPuIGR6U"}
+ window.farmVisitors=visit&&Date.now()-visit.at<=3600000&&visit.info||{}
+ const pack={"sha":"90553e567acf7fe9c44912ead06c9a2fad704a98358d3e360f4763e21cc84710","bytes":1396517,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/90553e567acf7fe9c44912ead06c9a2fad704a98358d3e360f4763e21cc84710.js","sri":"sha384-buern8ZgBM+zAJPRf0jOR4C1MbAiUW4A3OxDLmFgqvpdHVhLCyIsCFuwZ01a6iP+"}
  load(pack.url,pack.sri,()=>load(pack.url.replace('/v1/','/r2/v1/'),pack.sri,regular))
 })()
 </script>

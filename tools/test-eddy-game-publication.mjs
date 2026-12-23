@@ -103,7 +103,13 @@ test("public farm is a small cover with integrity-pinned launch code",async()=>{
   assert.match(html, /<link rel="canonical" href="https:\/\/edmundeducation\.com\/eddy-carrot-patch\/">/);
   assert.match(html, /id="gameStartGate"/);
   assert.match(html, /src="\.\/arrival.webp"/);
-  assert.match(html, /href="\/eddie-farm.html\?return=farm"/);
+  assert.doesNotMatch(html+gate,/eddie-farm\.html\?return=farm/);
+  assert.match(html, /id="studentForm"/);
+  assert.match(html, /autocomplete="current-password"/);
+  assert.match(gate,/flashcard_student_login/);
+  assert.match(html,/muted playsinline loop preload="none"/);
+  assert.match(registry.preview.sha,/^[0-9a-f]{64}$/);
+  assert.ok(registry.preview.bytes < 2000000);
   const scripts = [...html.matchAll(/<script\b[^>]*\bsrc=[^>]*>/gi)];
   assert.equal(scripts.length,1);
   assert.match(attribute(scripts[0][0],"src"),/^\.\/start-gate\.js\?v=[a-f0-9]{12}$/);
@@ -119,7 +125,8 @@ test("all five playable characters, seven cats and two retrievers have unique ha
   assert.equal(registry.origin,"https://eddy-farm-honeybridge.edmundeducation.workers.dev");
   assert.ok(registry.art.length>=3);
   const initial=[registry.sculpt,...registry.art,...names.map(k=>registry.models[k])];
-  const all=[...initial,...pets.map(k=>registry.models[k]),registry.runtime,registry.arrival];
+  for(const pack of [registry.motions,registry.effects])assert.deepEqual(Object.keys(pack).sort(),[...names].sort());
+  const all=[...initial,...pets.map(k=>registry.models[k]),...Object.values(registry.motions),...Object.values(registry.effects),registry.runtime,registry.arrival,registry.preview];
   assert.equal(new Set(all.map(p=>p.sha)).size,all.length);
   for(const p of all){
     assert.match(p.sha,/^[0-9a-f]{64}$/);

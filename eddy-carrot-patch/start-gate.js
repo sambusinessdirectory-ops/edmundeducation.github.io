@@ -33,22 +33,63 @@
     return !SAFE_CONNECTION_TYPES.has(type);
   }
 
+ const form=$('studentForm'),film=$('orchardFilm'),toggle=$('filmToggle'),name=$('studentName'),pass=$('studentPass')
+ let signing=false,preview=false
  const t=(en,cn)=>zh?cn:en
  function label(){
   document.documentElement.lang=zh?'zh-Hant':'en'
   $('farmLang').textContent=t('繁中','English')
-  $('farmPitch').textContent=t('Grow your first carrots, meet the pets and explore Honeybridge.','種下第一批紅蘿蔔，認識毛孩，一起漫遊蜜橋村。')
+  $('farmPitch').textContent=t('Grow your first carrots, meet the pets and explore Honeybridge.','種下第一批紅蘿蔔，\n認識毛孩，\n一起漫遊蜜橋村。')
   $('gateLabel').textContent=failed?t('Try again','重試'):t('Play now','開始遊戲')
-  $('gateLogin').hidden=student&&!failed
+  form.hidden=started&&!failed||student&&!failed
+  name.placeholder=t('Username','學生帳號');pass.placeholder=t('Password','密碼')
+  name.setAttribute?.('aria-label',name.placeholder);pass.setAttribute?.('aria-label',pass.placeholder)
+  toggle.textContent=preview?t('Ⅱ Pause','Ⅱ 暫停'):t('▶ Preview','▶ 預覽')
   $('gateLogin').textContent=t('Student sign-in','學生登入')
-  $('gateInfo').textContent=failed?'':student?t('Student account · Your farm saves automatically.','學生帳戶 · 農場進度會自動儲存。'):t('to save your farm and use Edmund Coins.','後即可儲存農場進度及使用愛德蒙幣。')
+  $('gateInfo').textContent=failed?'':student?t('Student account · Your farm saves automatically.','學生帳戶 · 農場進度會自動儲存。'):t('Sign in to save your farm and use Edmund Coins.','登入後即可儲存進度及使用 Edmund Coins。')
   $('dataTitle').textContent=t('Use mobile data?','使用流動數據？')
   const mb=Math.ceil((manifest.initial+pack.bytes)/1e6)
   $('dataCopy').textContent=t('The first visit downloads about '+mb+' MB. Pets load separately. You can wait for Wi-Fi.','首次進入需下載約 '+mb+' MB。寵物會另行載入。你可以等連上 Wi-Fi 再玩。')
   warningContinue.textContent=t('Continue','繼續')
   warningCancel.textContent=t('Not now','稍後再玩')
  }
+ function playback(){
+  if(!film.play)return
+  if(!preview||started||document.hidden){film.pause();return}
+  if(!film.src)film.src=manifest.origin+'/v1/'+manifest.preview.sha+'.mp4'
+  film.muted=true
+  film.play().catch(()=>{if(!started&&!document.hidden){preview=false;label()}})
+ }
+ film.addEventListener('playing',()=>film.classList.add('ready'))
+ toggle.onclick=()=>{preview=!preview;playback();label()}
+ document.addEventListener?.('visibilitychange',playback)
+ if(!requiresMobileDataWarning()&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){preview=true;playback()}
+ const config=()=>window.EDMUND_SUPABASE?Promise.resolve():script('/supabase-config.js')
+ form.addEventListener('submit',async e=>{
+  e.preventDefault()
+  if(signing||started&&!failed||!name.value.trim())return
+  signing=button.disabled=$('gateLogin').disabled=true
+  $('loginError').textContent=''
+  try{
+   await config()
+   const {url,anonKey}=window.EDMUND_SUPABASE
+   const res=await fetch(url+'/rest/v1/rpc/flashcard_student_login',{method:'POST',cache:'no-store',credentials:'omit',
+    headers:{apikey:anonKey,'Content-Type':'application/json'},signal:AbortSignal.timeout(18000),
+    body:JSON.stringify({p_name:name.value.trim(),p_password:pass.value})})
+   const data=res.ok?(await res.json())?.[0]:null
+   if(data?.role!=='student'&&data?.role!=null||!data?.session_token||!data.name||!data.id){
+    $('loginError').textContent=t('Check your username and password and try again.','請檢查帳號和密碼後再試。');return
+   }
+   sessionStorage.setItem('edmund-universal-student-session-v1',JSON.stringify({role:'student',id:String(data.id),name:data.name,token:data.session_token}))
+   sessionStorage.removeItem('eddie-farm-admin-session-v1')
+   student=true;name.value=''
+   if(failed){location.reload();return}
+   label();button.focus()
+  }catch{$('loginError').textContent=t('Couldn’t sign in. Check your connection and browser storage.','未能登入，請檢查網絡連線及瀏覽器儲存設定。')}
+  finally{pass.value='';signing=button.disabled=$('gateLogin').disabled=false}
+ })
  label()
+ if(window.location?.search.includes('login=1')&&!student)name.focus()
  $('farmLang').onclick=()=>{zh=!zh;try{localStorage.setItem('eddys.language.v1',zh?'zh':'en')}catch{}label()}
  function closeWarning(){warning.close();button.focus()}
  const status=(n,msg)=>{$('gateMeter').value=n;$('gateStatus').textContent=msg}
@@ -68,7 +109,8 @@
  }
  async function beginRuntime(){
   if(started)return
-  started=true;button.hidden=true;$('farmLang').hidden=true;$('gateStep').hidden=false
+  started=true;window.eddyLobbyLanguage=zh?'zh':'en';form.hidden=true;pass.value=''
+  toggle.hidden=true;playback();button.hidden=true;$('farmLang').hidden=true;$('gateStep').hidden=false
   window.farmFail=fail
   window.__EDDY_PUBLIC_LOADER__={
    progress(bytes){const n=Math.min(88,Math.round(5+bytes/manifest.initial*83));status(n,t('Opening the farm','正在開啟農場')+' · '+n+'%')},
@@ -78,11 +120,12 @@
   status(3,t('Opening the gate…','正在打開閘門…'))
   timer=setTimeout(()=>fail('startup'),210000)
   try{
-   await script('/supabase-config.js')
+   await config()
    await script(pack.url,pack.sri).catch(()=>script(pack.url.replace('/v1/','/r2/v1/'),pack.sri))
   }catch{fail('startup')}
  }
  button.addEventListener('click',()=>{
+  if(signing)return
   if(failed){location.reload();return}
   if (!mobileDataConfirmed && requiresMobileDataWarning()) {warning.showModal();return}
   beginRuntime()
