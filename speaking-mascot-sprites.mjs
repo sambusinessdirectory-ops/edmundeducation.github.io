@@ -12,7 +12,7 @@ export function idleFrame(seconds, reducedMotion = false) {
 }
 export function eddyFrameURL(direction, frame = 1) {
   if (!VIEW_DIRECTIONS.includes(direction) || !Number.isInteger(frame) || frame < 1 || frame > 12) throw new RangeError('Unknown Eddy frame');
-  return new URL(`./eddy-carrot-patch/assets/production-v2/packages/animseq_eddy_idle_001/v001/${direction}/animseq_eddy_idle_001__${direction}__idle__v001__f${String(frame).padStart(3, '0')}.png`, import.meta.url).href;
+  return new URL(`./assets/speaking-system/mascots/eddy-idle-v1/${direction}/animseq_eddy_idle_001__${direction}__idle__v001__f${String(frame).padStart(3, '0')}.png`, import.meta.url).href;
 }
 export function atlasFrame(name, direction) {
   const {size: [width, height], frames} = MASCOT_ART[name];
