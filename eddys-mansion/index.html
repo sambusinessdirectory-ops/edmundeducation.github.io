@@ -264,5 +264,33 @@ window.mansionError=function(message){
  document.getElementById('retry').onclick=function(e){e.preventDefault();location.reload()}
 }
 </script>
-<script src="https://eddy-mansion-assets.edmundeducation.workers.dev/web/2b2fe2dbb89f15c60c90834fd731ee97cac13dfacabd36b7bd98c23e0cdfb761.js" integrity="sha384-vmDxDSkm5x8T4FK1DyPvv9sah8wO1DiCHr0hxCBv9HOg5Kc4Pjy6h9WdME89lO1f" crossorigin="anonymous" defer onerror="window.mansionError('The tour could not start. Check your connection and try again.')"></script>
+<template id="regularMansion"><script src="https://eddy-mansion-assets.edmundeducation.workers.dev/web/2b2fe2dbb89f15c60c90834fd731ee97cac13dfacabd36b7bd98c23e0cdfb761.js" integrity="sha384-vmDxDSkm5x8T4FK1DyPvv9sah8wO1DiCHr0hxCBv9HOg5Kc4Pjy6h9WdME89lO1f" crossorigin="anonymous" defer onerror="window.mansionError('The tour could not start. Check your connection and try again.')"></script></template>
+<script>;(function(){
+ const original=document.getElementById('regularMansion').content.firstElementChild
+ let visit
+ if(new URLSearchParams(location.search).get('from')==='farm'){
+  try{visit=JSON.parse(sessionStorage.getItem('eddy.mansion.visit.v1')||'null')}catch{}
+  const back=document.getElementById('home')
+  const label=localStorage.getItem('eddys.language.v1')==='zh'?'返回農場':'Back to the farm'
+  back.title=label;back.setAttribute('aria-label',label)
+  for(const a of [back,document.querySelector('a.leave')]){
+   if(!a)continue
+   a.href='/eddy-carrot-patch/'
+   if(a!==back)a.textContent='← '+label
+   if(visit&&history.length>1&&document.referrer.split('?')[0]===location.origin+'/eddy-carrot-patch/')a.addEventListener('click',e=>{
+    if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();history.back()}
+   })
+  }
+ }
+ function load(src,integrity,fail){
+  const js=document.createElement('script')
+  js.integrity=integrity;js.crossOrigin='anonymous';js.src=src;js.onerror=fail;document.head.append(js)
+ }
+ function regular(){load(original.src,original.getAttribute('integrity'),()=>window.mansionError('The tour could not start. Check your connection and try again.'))}
+ if(!visit||Date.now()-visit.at>3600000||!visit.info)return regular()
+ window.farmVisitors=visit.info
+ const pack={"sha":"28c7bae57ab8355cc17ffc8da5ad38f510b4b99e918a4b6c2250b0bd4fb4abf2","bytes":1391613,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/28c7bae57ab8355cc17ffc8da5ad38f510b4b99e918a4b6c2250b0bd4fb4abf2.js","sri":"sha384-zEP61HstvV5/oV5NEN+AdaOBiTwCm8DnBQJKPVynFktl/YOgDqhWeNWvZPuIGR6U"}
+ load(pack.url,pack.sri,()=>load(pack.url.replace('/v1/','/r2/v1/'),pack.sri,regular))
+})()
+</script>
 </body></html>
