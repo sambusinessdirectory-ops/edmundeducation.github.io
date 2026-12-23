@@ -34,7 +34,14 @@
   }
 
  const form=$('studentForm'),film=$('orchardFilm'),toggle=$('filmToggle'),name=$('studentName'),pass=$('studentPass')
- let signing=false,preview=false
+ let signing=false,preview=false,ready=false,pausedByUser=false
+ const direct=/(?:^|[?&])from=mansion(?:&|$)/.test(window.location?.search||'')||!!window.history?.state?.farmReturn
+ const reduced=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches
+ const rendition=()=>{
+  const info=connectionInfo()
+  return !manifest.hd||likelyMobileDevice()||info?.saveData||
+   /^(?:slow-)?2g|3g$/.test(info?.effectiveType||'')||window.innerWidth<760?manifest.preview:manifest.hd
+ }
  const t=(en,cn)=>zh?cn:en
  function label(){
   document.documentElement.lang=zh?'zh-Hant':'en'
@@ -55,15 +62,15 @@
  }
  function playback(){
   if(!film.play)return
-  if(!preview||started||document.hidden){film.pause();return}
-  if(!film.src)film.src=manifest.origin+'/v1/'+manifest.preview.sha+'.mp4'
+  if(!preview||ready||document.hidden){film.pause();return}
+  if(!film.src)film.src=manifest.origin+'/v1/'+rendition().sha+'.mp4'
   film.muted=true
   film.play().catch(()=>{if(!started&&!document.hidden){preview=false;label()}})
  }
  film.addEventListener('playing',()=>film.classList.add('ready'))
- toggle.onclick=()=>{preview=!preview;playback();label()}
+ toggle.onclick=()=>{preview=!preview;pausedByUser=!preview;playback();label()}
  document.addEventListener?.('visibilitychange',playback)
- if(!requiresMobileDataWarning()&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){preview=true;playback()}
+ if(!requiresMobileDataWarning()&&!reduced()){preview=true;playback()}
  const config=()=>window.EDMUND_SUPABASE?Promise.resolve():script('/supabase-config.js')
  form.addEventListener('submit',async e=>{
   e.preventDefault()
@@ -110,12 +117,13 @@
  async function beginRuntime(){
   if(started)return
   started=true;window.eddyLobbyLanguage=zh?'zh':'en';form.hidden=true;pass.value=''
-  toggle.hidden=true;playback();button.hidden=true;$('farmLang').hidden=true;$('gateStep').hidden=false
+  if(!pausedByUser&&!reduced()&&!connectionInfo()?.saveData)preview=true
+  playback();label();button.hidden=true;$('farmLang').hidden=true;$('gateStep').hidden=false
   window.farmFail=fail
   window.__EDDY_PUBLIC_LOADER__={
    progress(bytes){const n=Math.min(88,Math.round(5+bytes/manifest.initial*83));status(n,t('Opening the farm','正在開啟農場')+' · '+n+'%')},
    preparing(){status(92,t('Meeting the five friends…','正在迎接五位好朋友…'))},
-   markReady(){if(failed)return;clearTimeout(timer);status(100,t('Welcome!','歡迎！'));gate.hidden=true;document.body.dataset.farmReady='true'}
+   markReady(){if(failed)return;ready=true;film.pause?.();clearTimeout(timer);status(100,t('Welcome!','歡迎！'));gate.hidden=true;document.body.dataset.farmReady='true'}
   }
   status(3,t('Opening the gate…','正在打開閘門…'))
   timer=setTimeout(()=>fail('startup'),210000)
@@ -135,5 +143,10 @@
   closeWarning();beginRuntime()
  })
  warningCancel.addEventListener("click", closeWarning)
+ // Direct visitors may still decline a first cellular download.
+ if(direct&&!window.location?.search.includes('login=1')){
+  if(requiresMobileDataWarning())warning.showModal()
+  else beginRuntime()
+ }
  window.EddyGameLaunchGate=Object.freeze({requiresMobileDataWarning})
 })()
