@@ -12,6 +12,7 @@ const bundleDir = path.join(siteDir, bundlePath);
 const publicOrigin = "https://edmundeducation.com";
 const gameUrl = `${publicOrigin}/eddy-carrot-patch/`;
 const startGateScript = "start-gate.js";
+const coverName = "homepage-eddys-farm-06d4a214d3ad.webp";
 import {createHash} from "node:crypto";
 const tests = [];
 const test = (name, run) => tests.push({ name, run });
@@ -51,21 +52,28 @@ test("homepage prioritizes the lightweight Eddy cover immediately after the comp
   assert.equal(covers.length, 1, "the homepage card must keep one lightweight Game cover image");
   const coverTag = covers[0][0];
   assert.equal(attribute(coverTag, "id"), "homepageGameCover");
-  assert.equal(attribute(coverTag, "src"), "assets/homepage-optimized/game-cover.webp");
+  assert.equal(attribute(coverTag, "src"), coverName);
+  assert.equal(attribute(cardTag, "aria-label"), "Play Eddy's Farm");
+  assert.equal(attribute(coverTag, "width"), "1200");
+  assert.equal(attribute(coverTag, "height"), "676");
+  const artwork = await readFile(path.join(siteDir, coverName));
+  assert.equal(artwork.toString("ascii", 8, 12), "WEBP");
+  assert.ok(artwork.length < 200000, "the homepage cover stays below 200 kB");
+  assert.equal("homepage-eddys-farm-" + createHash("sha256").update(artwork).digest("hex").slice(0,12) + ".webp", coverName);
   assert.equal(attribute(coverTag, "loading"), "eager");
   assert.equal(attribute(coverTag, "fetchpriority"), "auto");
-  assert.equal((homepage.match(/assets\/homepage-optimized\/game-cover\.webp/gi) || []).length, 2,
+  assert.equal(homepage.split(coverName).length - 1, 2,
     "the optimized Eddy cover should appear once in preload and once in the visible card");
   assert.doesNotMatch(homepage, /assets\/eddy-game\//i, "no full-size game media may appear on the homepage");
   const companyPreload = homepage.indexOf('<link rel="preload" as="image" href="assets/homepage-optimized/company-logo.webp" fetchpriority="high">');
-  const gamePreload = homepage.indexOf('<link rel="preload" as="image" href="assets/homepage-optimized/game-cover.webp" fetchpriority="auto">');
+  const gamePreload = homepage.indexOf('<link rel="preload" as="image" href="' + coverName + '" fetchpriority="auto">');
   const backgroundVideoSchedule = homepage.indexOf("scheduleInitialBackgroundVideo();");
   assert.ok(companyPreload >= 0 && gamePreload > companyPreload,
-    "the company logo must be discovered before the Eddie's Farm cover");
+    "the company logo must be discovered before the Eddy's Farm cover");
   assert.ok(backgroundVideoSchedule > gamePreload,
     "background video startup must remain after the two priority hero images");
   assert.doesNotMatch(homepage, /loadCoverLast|cover\.dataset\.src/,
-    "Eddie's Farm must no longer wait until the page load event");
+    "Eddy's Farm must no longer wait until the page load event");
   assert.doesNotMatch(
     homepage,
     /<link\b[^>]*\brel\s*=\s*(["'])(?:preload|prefetch|prerender)\1[^>]*eddy-carrot-patch/i,

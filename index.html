@@ -20,7 +20,7 @@
   <link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
   <link rel="preload" as="image" href="edmund-fantasy-title-transparent-cropped-v1.png" fetchpriority="high">
   <link rel="preload" as="image" href="assets/homepage-optimized/company-logo.webp" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/homepage-optimized/game-cover.webp" fetchpriority="auto">
+  <link rel="preload" as="image" href="homepage-eddys-farm-06d4a214d3ad.webp" fetchpriority="auto">
   <link rel="stylesheet" href="/pwa-ui.css">
   <link rel="stylesheet" href="/site-announcements.css?v=20261101-eddy-attached2">
   <link rel="stylesheet" href="/homepage-system-directory.css?v=20260813-1">
@@ -383,6 +383,7 @@
     }
 
     .homepage-game-card {
+      container-type: inline-size;
       position: relative;
       display: block;
       aspect-ratio: 16 / 9;
@@ -395,6 +396,7 @@
     }
 
     .homepage-game-card img {
+      object-position: center top;
       display: block;
       width: 100%;
       height: 100%;
@@ -3317,6 +3319,15 @@
       border-color:#101010;
       --category-key-lip:#111;
     }
+    /* Keep the five faces clear when the column is narrow. The whole card is a link. */
+    @container (max-width: 290px) {
+      .homepage-game-card span {
+        bottom: 5px;
+        right: 6px;
+        padding: 5px 9px;
+        font-size: 11px;
+      }
+    }
   </style>
   <link rel="stylesheet" href="homepage-review-preview.css?v=20261102-honor-frame2">
   <link rel="stylesheet" href="homepage-eddy-perches.css?v=20261212-1">
@@ -3388,8 +3399,8 @@
             </section>
             <img class="company-review-honor-frame" src="homepage-review-honor-frame-v1.webp" alt="" aria-hidden="true" width="1254" height="1254" decoding="async" fetchpriority="low">
           </div>
-          <a class="homepage-game-card" href="eddy-carrot-patch/" aria-label="Play Eddie's Farm">
-            <img id="homepageGameCover" src="assets/homepage-optimized/game-cover.webp" alt="Eddie's Farm game cover" width="960" height="540" loading="eager" decoding="async" fetchpriority="auto">
+          <a class="homepage-game-card" href="eddy-carrot-patch/" aria-label="Play Eddy's Farm">
+            <img id="homepageGameCover" src="homepage-eddys-farm-06d4a214d3ad.webp" alt="Eddy's Farm with Eddy, Phoebe, Noir, Celeste and Elsie" width="1200" height="676" loading="eager" decoding="async" fetchpriority="auto">
             <span aria-hidden="true">Play now · 立即遊玩</span>
           </a>
           <a class="homepage-mascot-card" href="mascot-introduction.html" aria-label="吉祥物介紹 Mascot Introduction">
