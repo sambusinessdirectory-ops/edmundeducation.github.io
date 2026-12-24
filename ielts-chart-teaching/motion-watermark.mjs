@@ -16,7 +16,7 @@ export function protect(dialog,mark){
   layer.className='lesson-watermark'+(mark.enhanced?' enhanced':'');
   layer.setAttribute('aria-hidden','true');
   layer.inert=true;
-  const copies=Array.from({length:mark.enhanced?9:6},()=>{
+  const copies=Array.from({length:mark.enhanced?9:4},()=>{
    const item=document.createElement('span');
    layer.append(item);return item;
   });

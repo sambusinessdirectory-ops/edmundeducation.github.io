@@ -41,7 +41,7 @@ const base=process.env.LESSON_URL||'http://localhost:8764';
   const route='T1-'+String(n).padStart(3,'0');
   await p.locator('#chart-selector').selectOption(route);
   await p.locator('#motion-launch').click();await d.waitFor();
-  assert.equal(await d.locator(':scope > .lesson-watermark > span').count(),7);
+  assert.equal(await d.locator(':scope > .lesson-watermark > span').count(),5);
   assert.match(await d.locator(':scope > .lesson-watermark .lesson-stamp').textContent(),new RegExp('A123456789 · F01234567890 · '+route));
   const counts=await d.evaluate((el,id)=>{
    const q=s=>el.querySelector(s),select=q('.ml-topic select'),next=q('[data-do=next]');
