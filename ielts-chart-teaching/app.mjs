@@ -1,4 +1,4 @@
-import {issueMark,protect} from './motion-watermark.mjs?v=1';
+import {issueMark,protect} from './motion-watermark.mjs?v=2';
 let issue;
 export function setLessonIssuer(fn){issue=fn}
 import {loadMaterial} from './motion-material.mjs?v=cloud2';
