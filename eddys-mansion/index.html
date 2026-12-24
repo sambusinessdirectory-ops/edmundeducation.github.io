@@ -274,12 +274,30 @@ window.mansionError=function(message){
  // The lightweight Farm lobby and the two games share these keys on the site origin.
 // A failed persistent write can still survive a same-tab visit to the other game.
 const languageKey='eddys.language.v1', soundKey='eddy.farm.sound3'
+const filesKey='eddy.farm.files.v1'
+const exitKey='eddy.farm.logout.v1'
+// A previous page restored by Back must not reveal the prior player's farm.
+try{
+ const at=sessionStorage.getItem(exitKey)
+ window.addEventListener?.('pageshow',e=>{
+  if(e.persisted&&at!==sessionStorage.getItem(exitKey)){
+   e.stopImmediatePropagation()
+   document.documentElement.hidden=true
+   location.replace('/eddy-carrot-patch/?login=1')
+  }
+ },true)
+}catch{}
 function preference(key){
  try{
   const value=sessionStorage.getItem(key+'.fallback')
   if(value!=null)return value
  }catch{}
- try{return localStorage.getItem(key)}catch{return null}
+ try{
+  const value=localStorage.getItem(key)
+  if(value!=null)return value
+  if(key===soundKey&&localStorage.getItem('family.v1.muted')==='true')return '0'
+ }catch{}
+ return key===soundKey?'1':null
 }
 function storePreference(key,value){
  try{
@@ -317,7 +335,10 @@ function observePreference(key,apply){
    const link=e.target.closest('a')
    if(!link||![back,leave,document.getElementById('farmDoor')].includes(link)||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button>0)return
    e.preventDefault()
-   if(visit)try{sessionStorage.setItem('eddy.mansion.visit.v1',JSON.stringify({...visit,returnAt:Date.now()}))}catch{}
+   if(visit)try{
+    const key='eddy.mansion.visit.v1',saved=JSON.parse(sessionStorage.getItem(key))
+    if(saved&&saved.at===visit.at)sessionStorage.setItem(key,JSON.stringify({...saved,returnAt:Date.now()}))
+   }catch{}
    location.replace(farm)
   })
  }
@@ -326,8 +347,10 @@ function observePreference(key,apply){
   js.integrity=integrity;js.crossOrigin='anonymous';js.src=src;js.onerror=fail;document.head.append(js)
  }
  function regular(){load(original.src,original.getAttribute('integrity'),()=>window.mansionError('The tour could not start. Check your connection and try again.'))}
- window.farmVisitors=visit&&Date.now()-visit.at<=3600000&&visit.info||{}
- const pack={"sha":"ed4944e9b878b10c1a557422adbed28a21ea563b210fefafc25006320791033d","bytes":1406687,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/ed4944e9b878b10c1a557422adbed28a21ea563b210fefafc25006320791033d.js","sri":"sha384-HkNKgIDyAZlf0RoVPpGj5Py7khauvSZyIH71rwxg3fiEr3vcrIHk8aMgP9kMv6pH"}
+ // The return ticket describes the journey. Only the current account's
+ // Mansion read can supply companions, even after a sign-out in this tab.
+ window.farmVisitors={}
+ const pack={"sha":"d994ef3269d243f3d8924f3e19187c33201c3cd4367ae4722b5d45de43fa46ed","bytes":1443005,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/d994ef3269d243f3d8924f3e19187c33201c3cd4367ae4722b5d45de43fa46ed.js","sri":"sha384-LFo9Je5gzWkhEaooj9bIwh3X0rn0h3in1RX802pRxiIDzx91ngG51qnfKobtkkRk"}
  load(pack.url,pack.sri,()=>load(pack.url.replace('/v1/','/r2/v1/'),pack.sri,regular))
 })()
 </script>
