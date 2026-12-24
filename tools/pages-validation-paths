@@ -12,6 +12,8 @@
 /tools/test-rewrite-pages-public-media.py
 /tools/pages-media-saved-links.txt
 /workers/edmund-public-media/src/media.json
+/edmund-coins/
+/supabase/migrations/20260827103531_eddie_farm_points.sql
 /grammar-eddy-dialogues/
 /paper3/reader-batch.zip
 /paper3/index.html
