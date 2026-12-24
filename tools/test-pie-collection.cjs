@@ -18,7 +18,7 @@ const base=process.env.PIE_URL||'http://localhost:8764';
   window.EDMUND_SUPABASE={};
   window.supabase={createClient:()=>({
    auth:{getSession:async()=>({data:{session:{}}})},
-   rpc:async name=>({data:name==='flashcard_student_session_profile'?[{name:'Test',id:'test'}]:[]})
+   rpc:async name=>({data:name==='flashcard_student_session_profile'?[{name:'Test',id:'test'}]:name==='ielts_motion_open'?{account:'A123456789',playback:'F01234567890',started:new Date().toISOString()}:[]})
   })};
  });
  await p.route('**/*',r=>{

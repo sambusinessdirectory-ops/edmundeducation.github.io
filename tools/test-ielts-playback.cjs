@@ -18,7 +18,7 @@ const base=process.env.LESSON_URL||'http://localhost:8764';
   window.EDMUND_SUPABASE={};
   window.supabase={createClient:()=>({
    auth:{getSession:async()=>({data:{session:{}}})},
-   rpc:async name=>({data:name==='flashcard_student_session_profile'?[{name:'Test',id:'test'}]:[]})
+   rpc:async name=>({data:name==='flashcard_student_session_profile'?[{name:'Test',id:'test'}]:name==='ielts_motion_open'?{account:'A123456789',playback:'F01234567890',started:new Date().toISOString()}:[]})
   })};
  });
  await p.route('**/*',r=>{
@@ -41,11 +41,15 @@ const base=process.env.LESSON_URL||'http://localhost:8764';
   const route='T1-'+String(n).padStart(3,'0');
   await p.locator('#chart-selector').selectOption(route);
   await p.locator('#motion-launch').click();await d.waitFor();
+  assert.equal(await d.locator(':scope > .lesson-watermark > span').count(),7);
+  assert.match(await d.locator(':scope > .lesson-watermark .lesson-stamp').textContent(),new RegExp('A123456789 · F01234567890 · '+route));
   const counts=await d.evaluate((el,id)=>{
    const q=s=>el.querySelector(s),select=q('.ml-topic select'),next=q('[data-do=next]');
    const go=k=>q('[data-do='+k+']').click();
    const index=()=>q('.ml-index span').textContent;
    const check=(ok,why)=>{if(!ok)throw Error(id+' '+index()+' '+why)};
+   const layer=q(':scope > .lesson-watermark');
+   check(layer&&getComputedStyle(layer).pointerEvents==='none'&&layer.clientWidth>0&&layer.clientHeight>0,'watermark bounds');
    const old=window.requestAnimationFrame;
    let tick,scenes=0,animated=0;
    try{
@@ -56,6 +60,7 @@ const base=process.env.LESSON_URL||'http://localhost:8764';
      for(const target of targets){
       q('button[data-scene="'+target+'"]').click();
       scenes++;
+      check(layer.isConnected&&layer.querySelector('.lesson-stamp').textContent.includes(id),'missing watermark');
       const start=index();
       if(next.disabled){
        animated++;
@@ -86,7 +91,9 @@ const base=process.env.LESSON_URL||'http://localhost:8764';
  await d.locator('.ml-topic select').selectOption('2');
  await next.click();await d.locator('.ml-speed').selectOption('2');
  assert(await next.isDisabled());
- await d.locator('[data-do=analysis]').click();assert(await next.isDisabled());
+ await d.locator('[data-do=analysis]').click();
+ await d.locator('.ml-notes .lesson-stamp').waitFor();
+ assert(await next.isDisabled());
  await d.locator('[data-do=dismiss]').click();
  await d.locator('[data-do=next]:enabled').waitFor();
  await d.locator('[data-do=replay]').click();assert(await next.isDisabled());
@@ -100,7 +107,7 @@ const base=process.env.LESSON_URL||'http://localhost:8764';
  await p.locator('#chart-selector').selectOption('T1-022');await p.click('#motion-launch');
  await d.locator('[data-do=classic]').click();
  const legacy=p.locator('#pie-five [data-next]');
- assert(await legacy.isDisabled());await p.keyboard.press('ArrowRight');
+ await p.locator('#pie-five .lesson-stamp').waitFor();assert(await legacy.isDisabled());await p.keyboard.press('ArrowRight');
  await p.locator('#pie-five [data-next]:enabled').waitFor();
  assert.match(await p.locator('#pie-five footer span').textContent(),/^1 \/ /);
  await legacy.click();assert(await legacy.isDisabled());

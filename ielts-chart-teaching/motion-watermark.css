@@ -1,0 +1,34 @@
+/* Video Class paper treatment. Each modal needs its own top-layer copy. */
+:is(#motion-five,#pie-five) .lesson-watermark{
+ position:absolute;inset:0 0 auto;z-index:2147483646;overflow:hidden;pointer-events:none;
+ user-select:none;-webkit-user-select:none;contain:strict;container-type:inline-size;
+ background:none;border:none;margin:0;padding:0;display:block;line-height:1.35;
+}
+.lesson-watermark>span{
+ position:absolute;display:block;white-space:nowrap;font:850 clamp(8px,1.06cqw,12px)/1.35 system-ui,sans-serif;
+ letter-spacing:.025em;color:#30343a;opacity:.19;text-shadow:0 1px 2px white;
+ transform:rotate(-18deg);text-align:center;
+}
+.lesson-watermark.enhanced>span{opacity:.28}
+.lesson-watermark>span:nth-child(1){left:5%;top:19%}
+.lesson-watermark>span:nth-child(2){right:7%;top:27%}
+.lesson-watermark>span:nth-child(3){left:19%;top:44%}
+.lesson-watermark>span:nth-child(4){right:12%;top:55%}
+.lesson-watermark>span:nth-child(5){left:6%;top:77%}
+.lesson-watermark>span:nth-child(6){right:4%;top:85%}
+.lesson-watermark>span:nth-child(7){left:42%;top:31%}
+.lesson-watermark>span:nth-child(8){left:35%;top:65%}
+.lesson-watermark>span:nth-child(9){left:28%;top:89%}
+.lesson-watermark>span.lesson-stamp{
+ width:max-content;max-width:calc(100% - 12px);white-space:normal;overflow-wrap:anywhere;
+ padding:6px 9px;border-radius:7px;border:1px solid #373c4159;background:#ffffff95;
+ transform:translate(-50%,-50%);opacity:.27;font-size:clamp(9px,1.2cqw,14px);
+}
+.lesson-watermark.enhanced>.lesson-stamp{opacity:.38}
+.lesson-watermark.moving>.lesson-stamp{transition:left 1.15s ease,top 1.15s ease}
+@container (max-width:620px){
+ .lesson-watermark>span:not(.lesson-stamp){max-width:47%;white-space:normal;overflow-wrap:anywhere}
+ .lesson-watermark>span:nth-child(3){left:4%}
+ .lesson-watermark>span:nth-child(4){right:4%}
+ .lesson-watermark>span:nth-child(7){left:24%}
+}

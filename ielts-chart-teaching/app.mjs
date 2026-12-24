@@ -1,3 +1,6 @@
+import {issueMark,protect} from './motion-watermark.mjs?v=1';
+let issue;
+export function setLessonIssuer(fn){issue=fn}
 import {loadMaterial} from './motion-material.mjs?v=cloud2';
 import {installVocabulary} from './vocabulary.mjs?v=20261031-6';
 import {data,palette,title,format,calculate} from './data.mjs';
@@ -227,8 +230,11 @@ motion.onclick=async()=>{
   const question=currentQuestion;
   const [{openMotion},lesson]=await Promise.all([import('./motion-lesson.mjs?v=21'),lessonFor(question)]);
   if(currentQuestion!==question||motion.hidden||document.querySelector('#pie-five,#motion-five'))return;
+  const mark=await issueMark(issue,question.id);
+  if(currentQuestion!==question||motion.hidden||document.querySelector('#pie-five,#motion-five'))return;
   const data=reconstructions[question.id];
   openMotion(data?.panels,question.id==='T1-022'?()=>pilot.click():null,lesson);
+  protect(document.querySelector('#motion-five'),mark);
  }catch(error){console.error(error);notice('動態導學暫時未能載入，請再試。');}
  finally{motion.disabled=false;}
 };
@@ -236,7 +242,11 @@ pilot.onclick=async()=>{
  pilot.disabled=true;
  try{
   const [{openLesson},material]=await Promise.all([import('./pie-five.mjs?v=20'),loadMaterial('T1-022')]);
-  if(!pilot.hidden && !document.querySelector('#motion-five')) openLesson(reconstructions['T1-022'],material);
+  if(pilot.hidden||document.querySelector('#pie-five,#motion-five'))return;
+  const mark=await issueMark(issue,'T1-022',true);
+  if(pilot.hidden||document.querySelector('#pie-five,#motion-five'))return;
+  openLesson(reconstructions['T1-022'],material);
+  protect(document.querySelector('#pie-five'),mark);
  }catch(error){console.error(error);notice('動畫暫時未能載入，請再試。');}
  finally{pilot.disabled=false;}
 };
