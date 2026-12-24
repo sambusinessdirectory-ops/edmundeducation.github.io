@@ -12,10 +12,10 @@
 .lesson-watermark.enhanced>span{opacity:.28}
 .lesson-watermark>span:nth-child(1){left:5%;top:19%}
 .lesson-watermark>span:nth-child(2){right:7%;top:27%}
-.lesson-watermark>span:nth-child(3){left:19%;top:44%}
-.lesson-watermark>span:nth-child(4){right:12%;top:55%}
-.lesson-watermark>span:nth-child(5){left:6%;top:77%}
-.lesson-watermark>span:nth-child(6){right:4%;top:85%}
+.lesson-watermark>span:nth-child(5){left:19%;top:44%}
+.lesson-watermark>span:nth-child(6){right:12%;top:55%}
+.lesson-watermark>span:nth-child(3){left:6%;top:77%}
+.lesson-watermark>span:nth-child(4){right:4%;top:85%}
 .lesson-watermark>span:nth-child(7){left:42%;top:31%}
 .lesson-watermark>span:nth-child(8){left:35%;top:65%}
 .lesson-watermark>span:nth-child(9){left:28%;top:89%}
@@ -28,7 +28,7 @@
 .lesson-watermark.moving>.lesson-stamp{transition:left 1.15s ease,top 1.15s ease}
 @container (max-width:620px){
  .lesson-watermark>span:not(.lesson-stamp){max-width:47%;white-space:normal;overflow-wrap:anywhere}
- .lesson-watermark>span:nth-child(3){left:4%}
- .lesson-watermark>span:nth-child(4){right:4%}
+ .lesson-watermark>span:nth-child(5){left:4%}
+ .lesson-watermark>span:nth-child(6){right:4%}
  .lesson-watermark>span:nth-child(7){left:24%}
 }
