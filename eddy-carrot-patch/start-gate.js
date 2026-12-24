@@ -31,10 +31,14 @@ function observePreference(key,apply){
  const gate=$('gameStartGate'),button=$('gameStartButton'),warning=$('mobileDataWarning'),warningContinue=$('mobileDataContinue'),warningCancel=$('mobileDataCancel')
  const manifest=JSON.parse($('farmManifest').textContent),pack=manifest.runtime
  const SAFE_CONNECTION_TYPES=new Set(['wifi','ethernet'])
+ const keeperKey='eddy.keeper.v1'
+ let showSignIn=/(?:^|[?&])login=1(?:&|$)/.test(window.location?.search||'')
+ let keeper=false
  let mobileDataConfirmed=false,started=false,failed=false,zh=false,student=false,timer
  try{
   zh=preference(languageKey)==='zh'
   const s=JSON.parse(sessionStorage.getItem('edmund-universal-student-session-v1')||'null')
+  keeper=!!sessionStorage.getItem(keeperKey)
   student=!!(s?.role==='student'&&s.token&&!s.impersonatedByAdmin)
  }catch{}
    function connectionInfo() {
@@ -179,6 +183,16 @@ function observePreference(key,apply){
  function signed(){emailed=!!window.eddyEmail?.id;label();button.focus()}
  door.onclick=async()=>{
   if(signing||started&&!failed)return
+  if(keeper){
+   signing=true
+   try{
+    await config()
+    const {url,anonKey}=window.EDMUND_SUPABASE
+    const t=sessionStorage.getItem(keeperKey)
+    await fetch(url+'/rest/v1/rpc/eddy_keeper_logout',{method:'POST',cache:'no-store',credentials:'omit',headers:{apikey:anonKey,'Content-Type':'application/json'},signal:AbortSignal.timeout(6500),body:JSON.stringify({p_token:t})})
+   }catch{}finally{sessionStorage.removeItem(keeperKey);location.replace('/eddy-carrot-patch/')}
+   return
+  }
   try{
    signing=true
    const auth=await email()
@@ -206,15 +220,16 @@ function observePreference(key,apply){
   button.hidden=started&&!failed
   $('gateInfo').hidden=started&&!failed
   if(direct&&started&&!failed)$('farmPitch').textContent=t('Returning from the Mansion…','正在從大宅返回農場…')
-  form.hidden=started&&!failed||(student||emailed)&&!failed
+  form.hidden=started&&!failed||(keeper||!showSignIn&&(student||emailed))&&!failed
   name.placeholder=t('Username','學生帳號');pass.placeholder=t('Password','密碼')
   name.setAttribute?.('aria-label',name.placeholder);pass.setAttribute?.('aria-label',pass.placeholder)
   toggle.textContent=preview?t('Ⅱ Pause','Ⅱ 暫停'):t('▶ Preview','▶ 預覽')
   $('gateLogin').textContent=t('Student sign-in','學生登入')
   $('gateInfo').textContent=failed?'':student?t('Student account · Your farm saves automatically.','學生帳戶 · 農場進度會自動儲存。'):t('Sign in to save your farm and use Edmund Coins.','登入後即可儲存進度及使用 Edmund Coins。')
   if(emailed)$('gateInfo').textContent=t('Email farm · Progress saved automatically','電郵帳戶 · 自動儲存進度')
-  door.hidden=student||started&&!failed
-  door.textContent=emailed?t('Sign out','登出'):t('Not a student? Free email sign-in','不是學生？免費用電郵登入')
+  if(keeper)$('gateInfo').textContent=t('Farm owner · Unlimited Edmund Coins and Amber','農場管理員 · 無限 Edmund Coins 和琥珀')
+  door.hidden=student&&!keeper||started&&!failed
+  door.textContent=keeper||emailed?t('Sign out','登出'):t('Not a student? Free email sign-in','不是學生？免費用電郵登入')
   $('dataTitle').textContent=t('Use mobile data?','使用流動數據？')
   const mb=Math.ceil((manifest.initial+pack.bytes)/1e6)
   $('dataCopy').textContent=t('The first visit downloads about '+mb+' MB. Pets load separately. You can wait for Wi-Fi.','首次進入需下載約 '+mb+' MB。寵物會另行載入。你可以等連上 Wi-Fi 再玩。')
@@ -241,23 +256,37 @@ function observePreference(key,apply){
   try{
    await config()
    const {url,anonKey}=window.EDMUND_SUPABASE
-   const res=await fetch(url+'/rest/v1/rpc/flashcard_student_login',{method:'POST',cache:'no-store',credentials:'omit',
+   // Route the reserved name without shipping it in the public page.
+   // Only the database grants access. The ordinary student session stays separate.
+   const loginName=name.value.trim()
+   const route=window.crypto?.subtle?await crypto.subtle.digest('SHA-256',new TextEncoder().encode(loginName.toLowerCase())):null
+   const isKeeper=route&&Array.from(new Uint8Array(route),x=>x.toString(16).padStart(2,'0')).join('')==='5d2dd368814eaabae3c688c8807e4c6954a48d3a2b07ff9082bb541b94794c16'
+   const res=await fetch(url+(isKeeper?'/rest/v1/rpc/eddy_keeper_login':'/rest/v1/rpc/flashcard_student_login'),{method:'POST',cache:'no-store',credentials:'omit',
     headers:{apikey:anonKey,'Content-Type':'application/json'},signal:AbortSignal.timeout(18000),
-    body:JSON.stringify({p_name:name.value.trim(),p_password:pass.value})})
-   const data=res.ok?(await res.json())?.[0]:null
+    body:JSON.stringify({p_name:loginName,p_password:pass.value})})
+   const reply=res.ok?await res.json():null
+   if(isKeeper){
+    if(reply?.role!=='keeper'||!reply?.session_token){$('loginError').textContent=t('Check your username and password and try again.','請檢查帳號和密碼後再試。');return}
+    sessionStorage.setItem(keeperKey,reply.session_token)
+    keeper=true;name.value=''
+    if(failed){location.reload();return}
+    label();button.focus();return
+   }
+   const data=reply?.[0]
    if(data?.role!=='student'&&data?.role!=null||!data?.session_token||!data.name||!data.id){
     $('loginError').textContent=t('Check your username and password and try again.','請檢查帳號和密碼後再試。');return
    }
    sessionStorage.setItem('edmund-universal-student-session-v1',JSON.stringify({role:'student',id:String(data.id),name:data.name,token:data.session_token}))
    sessionStorage.removeItem('eddie-farm-admin-session-v1')
-   student=true;name.value=''
+   sessionStorage.removeItem(keeperKey);keeper=false
+   showSignIn=false;student=true;name.value=''
    if(failed){location.reload();return}
    label();button.focus()
   }catch{$('loginError').textContent=t('Couldn’t sign in. Check your connection and browser storage.','未能登入，請檢查網絡連線及瀏覽器儲存設定。')}
   finally{pass.value='';signing=button.disabled=$('gateLogin').disabled=false}
  })
  label()
- if(window.location?.search.includes('login=1')&&!student)name.focus()
+ if(showSignIn&&!keeper)name.focus()
  $('farmLang').onclick=()=>{zh=!zh;storePreference(languageKey,zh?'zh':'en');label()}
  observePreference(languageKey,value=>{if(!started){zh=value==='zh';label()}})
  function closeWarning(){warning.close();button.focus()}
@@ -297,7 +326,7 @@ function observePreference(key,apply){
  let check,credentials
  try{
   if((window.caches||window.indexedDB)&&window.crypto?.subtle)check=scan()
-  if(!student&&(sessionStorage.getItem('eddy.free.v1')||window.location?.search.includes('code='))){
+  if(!keeper&&!student&&(sessionStorage.getItem('eddy.free.v1')||window.location?.search.includes('code='))){
    signing=button.disabled=$('gateLogin').disabled=true
    credentials=restore().finally(()=>signing=button.disabled=$('gateLogin').disabled=false)
   }
