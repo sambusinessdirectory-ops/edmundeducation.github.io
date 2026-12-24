@@ -96,6 +96,11 @@ h1{gap:11px}
 h1>svg{width:31px}
 #home:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 #options{width:min(475px,92vw)}
+#mansionFriends{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:10px 0 17px}
+#mansionFriends h4,#mansionFriends p,#mansionFriends label:first-of-type{grid-column:1/-1}
+#options #mansionFriends h4{margin:3px 0}
+#mansionFriends label{display:flex;align-items:center;gap:10px;background:#52352099;border:1px solid #dca95555;border-radius:11px;padding:10px;font-size:15px;color:#ffebc7;cursor:pointer}
+#mansionFriends input{accent-color:#dfb65e;width:19px;height:19px;margin:0}
 #options h4{font:normal 23px Georgia,serif;margin:24px 0 10px}
 #options p{margin:9px 0;color:#e3d6c3;font-size:14px;line-height:1.55}
 #modes{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:18px}
@@ -322,7 +327,7 @@ function observePreference(key,apply){
  }
  function regular(){load(original.src,original.getAttribute('integrity'),()=>window.mansionError('The tour could not start. Check your connection and try again.'))}
  window.farmVisitors=visit&&Date.now()-visit.at<=3600000&&visit.info||{}
- const pack={"sha":"b90ba3d299cc907cb61b42ce8dd70b914b45454c8d2a620f1988e8f3acc1d3cb","bytes":1401721,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/b90ba3d299cc907cb61b42ce8dd70b914b45454c8d2a620f1988e8f3acc1d3cb.js","sri":"sha384-p23K03nZmeGPHJvA+ZRrt8efsGE8xPeCMnG8DkLg73s7kfG0DanvvBItuG8oktoC"}
+ const pack={"sha":"f3b57b5caeac5d10be2ab04cf22bd98cb96845f1614a8cfacd8c1cb1357269f6","bytes":1406093,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/f3b57b5caeac5d10be2ab04cf22bd98cb96845f1614a8cfacd8c1cb1357269f6.js","sri":"sha384-ro5cu0lthUlUoDG5tkba58qwvwHbpEPCfnvcA3tFZsock3oghAm3sInZiaRPE2b0"}
  load(pack.url,pack.sri,()=>load(pack.url.replace('/v1/','/r2/v1/'),pack.sri,regular))
 })()
 </script>
