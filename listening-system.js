@@ -5,7 +5,7 @@ import { createListeningTrophyProgress } from './listening-trophy-progress.mjs?v
 import { mountFloatingWindow } from './floating-window.mjs?v=20260911';
 import { mountListeningTypes } from './listening-question-types.mjs?v=20261104-dse1';
 import { mountDseListeningTypes } from './dse-listening-question-types.mjs?v=20261104-dse1';
-import { createListeningStudy } from './listening-study.js?v=20260904-guide1';
+import { createListeningStudy } from './listening-study.js?v=20260904-guide1-boost1';
 import { safeBookmarkHref } from './listening-study-core.mjs?v=20260904-guide1';
 import { createDseStudy, getDseGuide, hasDseGuide, loadDseGuide, dseGuideFailed, dseAnswerReplayStart } from './dse-listening-study.mjs?v=20260917-dse-all-years1';
 import { loadPractice } from './listening-practice-loader.mjs?v=20260827-import1';
@@ -13,6 +13,9 @@ import { answerTokens, nativeBlock, questionNumbers, handleNativeInput, handleMa
 import { mountListeningSearch } from './listening-search.mjs?v=20260904-archiveguides1';
 import { upgradeDseImages } from './dse-listening-images.mjs?v=20260904-reconstruct3';
 
+import { createListeningBoost } from './listening-volume-boost.mjs?v=lessons1';
+
+const boost = createListeningBoost(showToast, selectedAudio);
 const SUPABASE_CONFIG = window.EDMUND_SUPABASE || {};
 const CATALOGUE = window.EDMUND_LISTENING_CATALOG || { practices: [] };
 const registeredPractices = new Set(CATALOGUE.practices.map(item => item.practice));
@@ -209,6 +212,7 @@ function showToast(message) {
 }
 
 function showView(name, { scroll = true } = {}) {
+  if (state.view !== name) boost.reset();
   state.view = name;
   ieltsMap?.setActive(name === 'ielts');
   elements.views.forEach((view) => { view.hidden = view.dataset.view !== name; });
@@ -403,9 +407,11 @@ function openSection(section, options = {}) {
   } else {
     const requestedYear = Number(options.year);
     if (!DSE_CONTENT.has(requestedYear)) {
+      boost.reset();
       state.dseYear = 0;
       elements.dseYearGrid.hidden = false;
       elements.dseWorkspace.hidden = true;
+      boost.release(elements.dseWorkspace);
       elements.dseWorkspace.replaceChildren();
     }
     renderDseYearGrid();
@@ -741,6 +747,7 @@ function renderDseTask(taskNumber) {
   const content = DSE_CONTENT.get(state.dseYear);
   const task = content?.tasks?.find((item) => item.number === Number(taskNumber));
   if (!task || !elements.dseWorkspace) return;
+  boost.release(elements.dseWorkspace);
   state.dseTask = task.number;
   elements.dseWorkspace.querySelectorAll("[data-dse-task-tab]").forEach((button) => button.setAttribute("aria-selected", String(Number(button.dataset.dseTaskTab) === task.number)));
   const track = state.dseTracks.get(`${state.dseYear}:part-a:${task.number}`);
@@ -751,7 +758,7 @@ function renderDseTask(taskNumber) {
     ? (state.dseYear === 2016 ? render2016PaperWorkspace(task) : renderArchivePaperWorkspace(task))
     : `<p class="dse-layout-switch"><button class="secondary-button" type="button" data-toggle-dse-layout>📄 返回數碼原卷 · Digital paper</button><span>目前使用選用的自訂練習版。</span></p><div class="dse-paper-sheet">${task.blocks.map(renderDseBlock).join("")}</div>`;
   host.innerHTML = `<article class="dse-task"><header class="dse-task__head"><div><p class="eyebrow">TASK ${task.number} · ${task.marks} MARKS</p><h2>${escapeHtml(task.title)}</h2><p>${escapeHtml(task.instruction)}</p></div></header>
-    <section class="dse-task-audio"><div><strong>Task ${task.number} 錄音</strong><small>${track ? "已按題冊 Task 精準分段" : "錄音暫時未能載入"}</small></div>${track ? `<audio controls preload="metadata" data-dse-audio-task="${task.number}" src="${escapeHtml(track.url)}">您的瀏覽器不支援音訊播放器。</audio><label>播放速度<select data-dse-speed>${SPEEDS.map((speed) => `<option value="${speed}"${speed === state.speed ? " selected" : ""}>${speed}×</option>`).join("")}</select></label>` : ""}</section>
+    <section class="dse-task-audio"><div><strong>Task ${task.number} 錄音</strong><small>${track ? "已按題冊 Task 精準分段" : "錄音暫時未能載入"}</small></div>${track ? `<audio controls preload="metadata" crossorigin="anonymous" data-dse-audio-task="${task.number}" src="${escapeHtml(track.url)}">您的瀏覽器不支援音訊播放器。</audio><label>播放速度<select data-dse-speed>${SPEEDS.map((speed) => `<option value="${speed}"${speed === state.speed ? " selected" : ""}>${speed}×</option>`).join("")}</select></label>` : ""}</section>
     ${questionArea}
     ${getDseGuide(state.dseYear) ? dseStudy.renderAnalysis(state.dseYear, task.number) : hasDseGuide(state.dseYear) ? `<aside class="dse-no-analysis" role="status">${dseGuideFailed(state.dseYear) ? '<strong>題解書暫時未能載入</strong><button type="button" class="secondary-button" data-dse-retry-guide>重新載入答案及雙語錄音稿</button>' : '<strong>正在載入答案、解析及雙語錄音稿…</strong>'}</aside>` : '<aside class="dse-no-analysis"><strong>答案與解析尚未加入</strong><span>目前可完成題目、播放分段錄音及閱讀角色錄音稿；系統不會顯示或猜測答案。</span></aside>'}
     ${renderDseTranscript(task.number)}</article>`;
@@ -762,11 +769,11 @@ function renderDseTask(taskNumber) {
     launch.addEventListener('click', async () => {
       launch.disabled = true;
       try {
-        const { openDseSuperCuration } = await import('./dse-super-curation.mjs?v=20261026-dse1');
+        const { openDseSuperCuration } = await import('./dse-super-curation.mjs?v=20261026-dse1-boost1');
         if (!launch.isConnected || state.dseYear !== 2018) return;
         pauseAllAudio(); study.stopReplay();
         saveOriginalAnswers(state.user?.id, state.dseAnswers, state.dseYear);
-        await openDseSuperCuration({data: content, guide: getDseGuide(2018), tracks: state.dseTracks, task: state.dseTask, storageScope: state.user?.id || 'local'});
+        await openDseSuperCuration({boost, data: content, guide: getDseGuide(2018), tracks: state.dseTracks, task: state.dseTask, storageScope: state.user?.id || 'local'});
       } catch (error) {
         console.warn('DSE curation could not open', error);
         showToast(error.message || 'Super Curation 暫時未能載入，請再試一次。');
@@ -776,6 +783,7 @@ function renderDseTask(taskNumber) {
   }
   dseStudy.mount(host, state.dseYear, task.number);
   if (digitalPaper) (state.dseYear === 2016 ? mount2016PaperWorkspace() : mountArchivePaperWorkspace());
+  boost.bind(host.querySelector("audio[data-dse-audio-task]"));
   bindDseTranscriptSync(task.number);
   setFloatingAudioPart(task.number);
   updateDseProgress();
@@ -831,6 +839,8 @@ function openDseYear(year, task = 1, options = {}) {
     state.dseAnswers.clear();
     restoreOriginalAnswers(state.user?.id, state.dseAnswers, selectedYear, content.questionCount);
   }
+  if (state.dseYear !== selectedYear) boost.reset();
+  boost.release(elements.dseWorkspace);
   state.dseYear = selectedYear;
   state.dseTask = Number(task) >= 1 && Number(task) <= 4 ? Number(task) : 1;
   const selectedTask = content.tasks.find(item => item.number === state.dseTask);
@@ -853,10 +863,12 @@ function openDseYear(year, task = 1, options = {}) {
 }
 
 function backToDseYears() {
+  boost.reset();
   pauseAllAudio();
   state.dseYear = 0;
   state.dseFocusQuestion = 0;
   elements.dseWorkspace.hidden = true;
+  boost.release(elements.dseWorkspace);
   elements.dseWorkspace.replaceChildren();
   elements.dseYearGrid.hidden = false;
   updateRoute("dse");
@@ -904,12 +916,13 @@ function renderTrackCards() {
     const requested = state.requestedPart === part ? " is-requested" : "";
     return `<article class="track-card${requested}" id="part-${part}" data-track-part="${part}">
       <div class="track-heading"><div><p class="eyebrow">RECORDING ${part}</p><h2>Part ${part}</h2></div><span>0${part}</span></div>
-      ${track ? `<audio controls preload="metadata" data-audio-part="${part}" src="${escapeHtml(track.url)}">您的瀏覽器不支援音訊播放器。</audio>
+      ${track ? `<audio controls preload="metadata" crossorigin="anonymous" data-audio-part="${part}" src="${escapeHtml(track.url)}">您的瀏覽器不支援音訊播放器。</audio>
         <div class="speed-row"><label>播放速度<select data-speed-part="${part}">${SPEEDS.map((speed) => `<option value="${speed}"${speed === state.speed ? " selected" : ""}>${speed}×</option>`).join("")}</select></label><button class="secondary-button" type="button" data-record-part="${part}">● 朗讀錄音練習</button></div>`
         : `<div class="track-unavailable"><strong>暫時未能找到 Part ${part} 錄音。</strong><br>請稍後再試，或通知老師檢查 Practice ${state.practice} 的 Part ${part}。</div>`}
     </article>`;
   }).join("");
   document.querySelectorAll("audio[data-audio-part]").forEach((audio) => {
+    boost.bind(audio);
     audio.defaultPlaybackRate = state.speed;
     audio.playbackRate = state.speed;
     audio.addEventListener("play", () => {
@@ -1031,10 +1044,10 @@ function renderPracticeWorkspace() {
     launch.addEventListener('click', async () => {
       launch.disabled = true;
       try {
-        const { openSuperCuration } = await import('./ielts-super-curation.mjs?v=20261026-dse1');
+        const { openSuperCuration } = await import('./ielts-super-curation.mjs?v=20261026-dse1-boost1');
         if (!state.content || !launch.isConnected) return;
         pauseAllAudio(); study.stopReplay(); saveCurrentAnswers();
-        await openSuperCuration({ content: state.content, part: state.practicePart, storageScope: state.user?.id || 'local' });
+        await openSuperCuration({ boost, content: state.content, part: state.practicePart, storageScope: state.user?.id || 'local' });
       } catch (error) {
         console.warn('IELTS curation could not open', error);
         showToast('Super Curation 暫時未能載入，請再試一次。');
@@ -1301,6 +1314,7 @@ function setFloatingAudioPart(partNumber) {
   player.hidden = !(dseActive || ieltsActive);
   player.querySelector("[data-floating-part]").textContent = dseActive ? `${state.dseYear} · Task ${partNumber}` : `Part ${partNumber}`;
   player.querySelectorAll("button, input").forEach((control) => { control.disabled = !audio; });
+  boost.sync();
   updateFloatingAudio(audio);
 }
 
@@ -1341,6 +1355,8 @@ async function openPractice(practice, part = 0, options = {}) {
     }
   }
   elements.practiceTitle.textContent = `Practice ${state.practice}`;
+  boost.reset();
+  boost.release(elements.trackGrid);
   elements.trackGrid.innerHTML = "";
   setCatalogueStatus("正在載入錄音…");
   showView("practice");
@@ -1374,6 +1390,7 @@ function pauseAllAudio() {
   document.querySelectorAll("audio").forEach((audio) => audio.pause());
 }
 
+boost.bind(document.querySelector("[data-row-audio]"));
 const study = createListeningStudy({ state, rpc, escapeHtml, showView, updateRoute, pauseAllAudio, loadAudioCatalogue, toast: showToast, openPractice });
 const dseStudy = createDseStudy({state, escapeHtml, playCue: playDseQuestionCue});
 document.querySelectorAll('[data-listening-search]').forEach(root=>mountListeningSearch(root,{

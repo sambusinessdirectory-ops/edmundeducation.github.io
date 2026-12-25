@@ -198,6 +198,8 @@ export function createListeningStudy({ state, rpc, escapeHtml: esc, showView, up
   });
   document.addEventListener('play', event => {
     if (!(event.target instanceof HTMLAudioElement)) return;
+    // The shared navigation plays a silent WAV on interaction to unlock Safari audio.
+    if (event.target.hidden && event.target.src.startsWith('data:audio/wav')) return;
     if (event.target.matches('[data-audio-part]')) { stopReplay(); recorder.pause(); }
     document.querySelectorAll('audio').forEach(audio => { if (audio !== event.target) audio.pause(); });
   }, true);
