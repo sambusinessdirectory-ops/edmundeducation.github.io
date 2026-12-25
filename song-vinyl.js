@@ -19,6 +19,23 @@
   let pool = [], songs = [], decade = 0, api, selected, generation = 0;
   let position = 0, target = 0, size = 0, pitch = 0, radius = 0;
   let peek = 0, want = 0, frame = 0, then = 0, drag, busy = false;
+  let previewTimer;
+  function cancelDwell(){
+    clearTimeout(previewTimer);previewTimer=undefined;
+  }
+  function schedulePreview(){
+    if(previewTimer || previewId!==null || listen.hidden || busy || drag)return;
+    const song=songs[mod(target,songs.length)];
+    if(!song)return;
+    previewTimer=setTimeout(()=>{
+      previewTimer=undefined;
+      if(busy || drag || previewId!==null || selected!==song.id || panel.hidden ||
+         document.hidden || !stage.matches(':hover') || !stage.clientWidth)return;
+      api.listen(song,false);
+    },650);
+  }
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'){cancelDwell();clearTimeout(hoverTimer);}});
+  document.addEventListener('visibilitychange',cancelDwell);
   let hoverTimer, wheelTimer, wheel = 0, blockClick = false, lastHoverX, lastHoverY, hoverSlot;
   let restore = false, savedY = 0;
   const palette = [
@@ -27,6 +44,7 @@
     ['#c38c38','#2b1906'],['#45384e','#ffe8d3'],['#e9e4d9','#24222a']
   ];
   function collapse(value) {
+    if(value)cancelDwell();
     if(value && shelfPreview)window.SongPreview?.stop();
     panel.hidden = value;
     toggle.setAttribute('aria-expanded',String(!value));
@@ -153,7 +171,7 @@
   }
   function choose(i,preview=0) {
     if(busy || !songs.length)return;
-    clearTimeout(hoverTimer);hoverSlot=undefined;
+    cancelDwell();clearTimeout(hoverTimer);hoverSlot=undefined;
     target = songs.length>=8 ? i : mod(i,songs.length);
     want = preview;
     label();animate();
@@ -162,7 +180,7 @@
   $('.vs-prev').onclick = () => advance(-1);
   $('.vs-next').onclick = () => advance(1);
   function clearMotion() {
-    clearTimeout(hoverTimer);clearTimeout(wheelTimer);hoverSlot=undefined;
+    cancelDwell();clearTimeout(hoverTimer);clearTimeout(wheelTimer);hoverSlot=undefined;
     cancelAnimationFrame(frame);frame=0;wheel=0;drag=null;
     stage.classList.remove('vs-drag');
     busy=false;open.disabled=false;
@@ -198,13 +216,23 @@
   }
   open.onclick=()=>extract();
   listen.onclick=()=>{
+    cancelDwell();
+    if(root.classList.contains('vs-blocked')){
+      document.querySelector('.song-hook-play')?.click();return;
+    }
     if(previewId!==null){window.SongPreview?.stop();return;}
     if(!busy && songs.length)api.listen(songs[mod(Math.round(target),songs.length)]);
   };
   function playback(id,status,fromShelf){
+    if(status==='blocked' && id===previewId){
+      root.classList.add('vs-blocked');listen.textContent='▶ 播放試聽';return;
+    }
+    if(status==='playing' && id===previewId){
+      root.classList.remove('vs-blocked');listen.textContent='■ 停止試聽';
+    }
     if(status==='stop'){
       previewId=null;shelfPreview=false;
-      root.classList.remove('vs-playing','vs-listening');
+      root.classList.remove('vs-playing','vs-listening','vs-blocked');
       listen.textContent='▶ 試聽';listen.setAttribute('aria-pressed','false');
       if(!busy){want=0;animate();}
       return;
@@ -213,7 +241,7 @@
     if(status==='loading'){
       const index=songs.findIndex(song=>song.id===id);
       if(index<0)return;
-      clearTimeout(hoverTimer);
+      cancelDwell();clearTimeout(hoverTimer);
       if(selected!==id)choose(index,1);
       previewId=id;shelfPreview=fromShelf;
       root.classList.add('vs-listening');
@@ -295,7 +323,7 @@
   stage.onpointerdown=e=>{
     if(busy || !e.isPrimary || e.button!==0)return;
     if(previewId!==null && !shelfPreview)window.SongPreview?.stop();
-    clearTimeout(hoverTimer);
+    cancelDwell();clearTimeout(hoverTimer);
     drag={x:e.clientX,at:target,start:performance.now(),i:hoverSlot ?? slot(e.target),moving:false};
     blockClick=false;
     stage.setPointerCapture(e.pointerId);
@@ -317,20 +345,33 @@
       if(songs.length<8)target=clamp(target,0,songs.length-1);
       want=0;label();animate();return;
     }
-    if(previewId!==null)return;
+    if(previewId!==null && !window.SongPreview?.hoveringShelf?.())return;
     if(e.pointerType!=='mouse' || Math.hypot(e.clientX-lastHoverX,e.clientY-lastHoverY)<3)return;
     lastHoverX=e.clientX;lastHoverY=e.clientY;hoverSlot=undefined;
     const item=slot(e.target);
     clearTimeout(hoverTimer);
-    if(item===undefined){want=0;animate();return;}
-    if(+item===target){want=1;animate();}
+    // Allow time to cross the spines on the way to the floating lyrics.
+    if(previewId!==null){
+      if(item!==undefined && +item!==target){
+        hoverTimer=setTimeout(()=>{
+          if(busy || drag || !window.SongPreview?.hoveringShelf?.())return;
+          window.SongPreview.stop();
+          choose(+item,1);hoverSlot=item;
+          if(!listen.hidden)api.listen(songs[mod(target,songs.length)],false);
+        },650);
+      }
+      return;
+    }
+    if(item===undefined){cancelDwell();want=0;animate();return;}
+    if(+item===target){want=1;animate();schedulePreview();}
     else {
-      hoverTimer=setTimeout(()=>{if(!busy&&!drag){choose(+item,1);hoverSlot=item;}},135);
+      cancelDwell();
+      hoverTimer=setTimeout(()=>{if(!busy&&!drag){choose(+item,1);hoverSlot=item;schedulePreview();}},135);
     }
   };
   stage.onpointerleave=e=>{
     if(e.pointerType!=='mouse')return;
-    hoverSlot=undefined;clearTimeout(hoverTimer);
+    cancelDwell();hoverSlot=undefined;clearTimeout(hoverTimer);
     if(!busy&&!drag&&previewId===null){want=0;animate();}
   };
   stage.onpointerup=e=>{

@@ -552,7 +552,7 @@
       try {
         songs = window.SongVinyl.sync(pool, {
           cover: thumbnailUrl,
-          listen: song => window.SongPreview?.toggleShelf?.($("[data-vinyl]"),song,previewOptions(song)),
+          listen: (song, explicit = true) => window.SongPreview?.toggleShelf?.($("[data-vinyl]"),song,previewOptions(song),explicit),
           refresh: () => renderLibrary(),
           open: async id => {
             await openSong(id);
