@@ -120,9 +120,10 @@ test("public farm is a small cover with integrity-pinned launch code",async()=>{
   assert.doesNotMatch(html+gate,/\b(?:candidate|rejected|playtest|debug|fixture|HONEYBRIDGE_FIXTURE)\b|file:\/\/|localhost|\/Users\/|\.blend\b|window\.(?:hb|farm|actors|film)\s*=/i);
 });
 
-test("all five playable characters, seven cats and two retrievers have unique hashed packs",async()=>{
+test("all five playable characters, seven cats and five dog families have unique hashed packs",async()=>{
   const names=["Eddy","Celeste","Elsie","Noir","Phoebe"];
-  const pets=["ginger","willow","misty","juno","mallow","chai","pepper","sunny","biscuit"];
+  const pets=["ginger","willow","misty","juno","mallow","chai","pepper","sunny","biscuit",
+    "bruno","scout","rex","otto","duke","coco","skye","poppy"];
   assert.deepEqual(Object.keys(registry.models).sort(),[...names,...pets].sort());
   assert.equal(registry.origin,"https://eddy-farm-honeybridge.edmundeducation.workers.dev");
   assert.ok(registry.art.length>=3);
