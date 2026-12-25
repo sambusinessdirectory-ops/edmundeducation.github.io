@@ -405,6 +405,7 @@
     destroyPlayer();
     clearSession();
     window.dispatchEvent(new Event('edmund:song-appreciation-student-closed'));
+    window.SongVinyl?.reset();
     state.songs = [];
     state.activeSong = null;
     state.bookmarks = [];
@@ -487,7 +488,13 @@
       const requestedSong = new URL(location.href).searchParams.get('song');
       if (requestedSong) {
         const target = state.songs.find(song => song.slug === requestedSong || song.id === requestedSong);
-        if (target) await openSong(target.id);
+        if (target) {
+          const session = state.session;
+          let handled = false;
+          try { handled = await window.SongVinyl?.assigned(target.id); }
+          catch (error) { console.warn("Assignment animation unavailable", error); }
+          if (!handled && state.session === session && state.activeRoute === "library") await openSong(target.id);
+        }
         else toast('找不到這首歌曲，或你目前未獲授權開啟。', 'error');
       }
     } catch (error) {
@@ -502,6 +509,10 @@
     stopMistakeNavigation();
     if (state.session?.role !== "student") return;
     const valid = pages[route] ? route : "library";
+    const returningFromSong = state.activeRoute === "song" && valid === "library";
+    const vinylEntry = valid === "song" && window.SongVinyl?.opening();
+    pages.song.classList.toggle("from-vinyl", Boolean(vinylEntry));
+    if (valid !== "library") window.SongVinyl?.leave(valid);
     state.activeRoute = valid;
     Object.entries(pages).forEach(([key, node]) => { node.hidden = key !== valid; });
     $$("[data-route]").forEach(button => {
@@ -516,7 +527,13 @@
     if (valid === "library" && !skipLibraryRender) renderLibrary();
     if (valid === "big-data") renderBigData();
     updateFloatingPlayer();
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (returningFromSong && window.SongVinyl?.back()) return;
+    if (vinylEntry) {
+      window.scrollTo({ top: 0, behavior: "instant" });
+      $(".back-button", pages.song)?.focus({ preventScroll: true });
+      return;
+    }
+    window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
   }
 
   function filteredLibrarySongs() {
@@ -529,19 +546,37 @@
   function renderLibrary(limit = Infinity, keepProgress = false) {
     window.SongPreview?.stop();
     const query = normalizeSpace($("[data-song-search]")?.value).toLocaleLowerCase("en");
-    const songs = filteredLibrarySongs();
+    const pool = filteredLibrarySongs();
+    let songs = pool;
+    if (window.SongVinyl) {
+      try {
+        songs = window.SongVinyl.sync(pool, {
+          cover: thumbnailUrl,
+          listen: song => window.SongPreview?.toggleShelf?.($("[data-vinyl]"),song,previewOptions(song)),
+          refresh: () => renderLibrary(),
+          open: async id => {
+            await openSong(id);
+            return state.activeRoute === "song" && state.activeSong?.id === id;
+          }
+        });
+      } catch (error) {
+        console.warn("Vinyl shelf unavailable", error);
+        $("[data-vinyl]").hidden = true;
+      }
+    }
     renderSelectedTags();
     const grid = $("[data-song-grid]");
     grid.replaceChildren();
     songs.slice(0, limit).forEach((song, index) => grid.append(createSongCard(song, index)));
     $("[data-library-count]").textContent = String(state.songs.length);
-    $("[data-search-status]").textContent = query || state.selectedTags.length || state.favoritesOnly ? `找到 ${songs.length} 首歌曲。` : `共 ${state.songs.length} 首歌曲。`;
+    $("[data-search-status]").textContent = query || state.selectedTags.length || state.favoritesOnly || songs.length !== pool.length ? `找到 ${songs.length} 首歌曲。` : `共 ${state.songs.length} 首歌曲。`;
     $("[data-library-state]").hidden = !keepProgress;
     grid.hidden = false;
   }
 
   function luckyPool() {
-    const filtered = filteredLibrarySongs();
+    const pool = filteredLibrarySongs();
+    const filtered = window.SongVinyl?.filter(pool) || pool;
     if (filtered.length < 2) return filtered;
     const previous = state.luckyHistory.at(-1);
     return filtered.filter(song => song.id !== previous);
@@ -679,7 +714,12 @@
     setLabel(open,"開始賞析 →");
     open.addEventListener("click", event => { event.stopPropagation(); openSong(song.id); });
     article.append(thumb, favorite, body, open);
-    window.SongPreview?.bind(article, song, {
+    window.SongPreview?.bind(article, song, previewOptions(song));
+    return article;
+  }
+
+  function previewOptions(song) {
+    return {
       allowed: () => state.session?.role === 'student' && state.activeRoute === 'library',
       pause: pausePlayer,
       load: async () => {
@@ -689,8 +729,7 @@
         if (!row || state.session?.token !== token) throw new Error('未能載入歌曲。');
         return normalizeSong(withLessonExtras(row), {includeAnswers:false});
       }
-    });
-    return article;
+    };
   }
 
   async function openSong(songId, tab = "description") {
@@ -2250,7 +2289,7 @@
     $$("[data-route]").forEach(button => button.addEventListener("click", () => routeStudent(button.dataset.route)));
     $$("[data-song-tab]").forEach(button => button.addEventListener("click", () => switchSongTab(button.dataset.songTab)));
     $$("[data-open-tab]").forEach(button => button.addEventListener("click", () => switchSongTab(button.dataset.openTab)));
-    $("[data-song-sort]").addEventListener("change", renderLibrary);
+    $("[data-song-sort]").addEventListener("change", () => renderLibrary());
     $("[data-song-search]").addEventListener("input", event => { $("[data-clear-search]").hidden = !event.target.value; renderLibrary(); });
     $("[data-clear-search]").addEventListener("click", () => { $("[data-song-search]").value = ""; $("[data-clear-search]").hidden = true; renderLibrary(); $("[data-song-search]").focus(); });
     $("[data-dashboard-toggle]").addEventListener("click", () => setDashboardExpanded($("[data-dashboard-toggle]").getAttribute("aria-expanded") !== "true"));

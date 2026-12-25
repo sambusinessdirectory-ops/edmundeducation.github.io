@@ -5,6 +5,7 @@
   function stop(){
     pinned=false;generation++;clearTimeout(dwell);clearTimeout(leave);clearTimeout(deadline);
     if(audio){audio.pause();audio.removeAttribute('src');audio.load();audio=null;}
+    if(active) window.SongVinyl?.playback(null,'stop');
     active?.classList.remove('is-previewing');active=null;
     document.body.classList.remove('song-preview-open');
     if(panel){panel.remove();panel=null;}
@@ -15,6 +16,7 @@
     stop();if(!options.allowed()||!card.isConnected)return;
     pinned=explicit;const run=generation;active=card;active.classList.add('is-previewing');options.pause();
     const hook=window.SONG_PREVIEW_HOOKS?.[song.slug];if(!hook){stop();return;}
+    window.SongVinyl?.playback(song.id,'loading',card.hasAttribute('data-vinyl'));
     const view=el('aside','song-hook-panel');panel=view;view.setAttribute('role','region');view.setAttribute('aria-label',`${song.title} 歌曲試聽與歌詞`);
     const heading=el('header','song-hook-heading'),labels=el('div');labels.append(el('span','song-hook-eyebrow','NOW PREVIEWING'),el('h2','',song.title),el('p','',song.singer));
     const close=el('button','song-hook-close','×');close.type='button';close.setAttribute('aria-label','關閉歌曲試聽');close.onclick=stop;heading.append(labels,close);
@@ -33,6 +35,12 @@
     function prepareAudio(url,immediate){
       const player=new Audio();audio=player;player.preload='auto';player.volume=.65;
       let metadataReady=false,started=false;
+      for(const event of ['playing','pause','waiting','error']){
+        player.addEventListener(event,()=>{
+          if(run!==generation || !started || player.muted)return;
+          window.SongVinyl?.playback(song.id,event==='playing' && !player.paused?'playing':'paused');
+        });
+      }
       const begin=()=>{if(run!==generation||!lyricsReady||!metadataReady||started)return;started=true;player.pause();player.muted=false;const target=Math.min(previewStart,Math.max(0,player.duration-1));const ready=()=>{if(run!==generation)return;play.disabled=false;mark(hook.lineId);void playAudio();};if(Math.abs(player.currentTime-target)>.05){player.addEventListener('seeked',ready,{once:true});player.currentTime=target;}else ready();};
       resumePrepared=begin;
       const playAudio=async()=>{if(run!==generation)return;try{await player.play();if(run!==generation){player.pause();return;}play.textContent='❚❚ 暫停試聽';clearTimeout(deadline);deadline=setTimeout(stop,30000);}catch{if(run===generation){play.textContent='▶ 播放試聽';play.disabled=false;}}};
@@ -87,5 +95,9 @@
   document.addEventListener('keydown',event=>{if(event.key==='Escape')stop();});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
   window.addEventListener('pagehide',stop);
-  window.SongPreview=Object.freeze({bind,stop});
+  function toggleShelf(root,song,options){
+    if(active===root){stop();return;}
+    void start(root,song,options,true);
+  }
+  window.SongPreview=Object.freeze({bind,stop,toggleShelf});
 })();

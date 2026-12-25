@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
   <link rel="stylesheet" href="song-preview.css?v=20261101-preview-ready-drag">
   <link rel="stylesheet" href="song-difficulty.css?v=20261029-preview2">
+  <link rel="stylesheet" href="song-vinyl.css?v=20261225-2">
   <link rel="stylesheet" href="song-appreciation.css?v=20261121-lucky1">
   <script defer src="/pwa-register.js"></script>
 <link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
@@ -122,7 +123,29 @@
         <p class="search-status" data-search-status role="status" aria-live="polite"></p>
         <section class="lucky-song-spotlight" data-lucky-spotlight hidden aria-live="polite"></section>
         <div class="inline-state" data-library-state role="status" aria-live="polite"><div class="song-load-copy"><p data-library-load-message>正在載入歌曲⋯</p><div class="song-load-track" role="progressbar" aria-label="歌曲庫載入進度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="5" data-library-progress><span data-library-progress-fill></span></div><small data-library-progress-label>準備歌曲庫…</small></div></div>
-        <div class="library-filters"><button class="filter-chip" type="button" data-open-tags><svg class="song-icon" aria-hidden="true" focusable="false"><use href="/song-icons.svg#tag"></use></svg> 選擇標籤</button><span data-selected-tags></span><button class="filter-chip" type="button" data-favorites-only aria-pressed="false"><svg class="song-icon" aria-hidden="true" focusable="false"><use href="/song-icons.svg#star"></use></svg> 只看收藏歌曲</button><label class="song-sort-control"><span>排序</span><select data-song-sort aria-label="歌曲排序"><option value="default">原來順序</option><option value="bpm:asc">BPM · 慢 → 快</option><option value="bpm:desc">BPM · 快 → 慢</option><option value="year:asc">年份 · 舊 → 新</option><option value="year:desc">年份 · 新 → 舊</option><option value="genre:asc">曲風 · Pop 優先</option><option value="genre:desc">曲風 · 其他曲風優先</option><option value="difficulty:asc">難度 · 低分 → 高分</option><option value="difficulty:desc">難度 · 高分 → 低分</option><option value="voice:asc">人聲 · 女聲 → 合唱 → 男聲</option><option value="voice:desc">人聲 · 男聲 → 合唱 → 女聲</option></select></label></div><div class="song-grid" data-song-grid hidden></div>
+        <div class="library-filters"><button class="filter-chip" type="button" data-open-tags><svg class="song-icon" aria-hidden="true" focusable="false"><use href="/song-icons.svg#tag"></use></svg> 選擇標籤</button><span data-selected-tags></span><button class="filter-chip" type="button" data-favorites-only aria-pressed="false"><svg class="song-icon" aria-hidden="true" focusable="false"><use href="/song-icons.svg#star"></use></svg> 只看收藏歌曲</button><label class="song-sort-control"><span>排序</span><select data-song-sort aria-label="歌曲排序"><option value="default">原來順序</option><option value="bpm:asc">BPM · 慢 → 快</option><option value="bpm:desc">BPM · 快 → 慢</option><option value="year:asc">年份 · 舊 → 新</option><option value="year:desc">年份 · 新 → 舊</option><option value="genre:asc">曲風 · Pop 優先</option><option value="genre:desc">曲風 · 其他曲風優先</option><option value="difficulty:asc">難度 · 低分 → 高分</option><option value="difficulty:desc">難度 · 高分 → 低分</option><option value="voice:asc">人聲 · 女聲 → 合唱 → 男聲</option><option value="voice:desc">人聲 · 男聲 → 合唱 → 女聲</option></select></label></div>
+        <section class="vs" data-vinyl hidden aria-label="黑膠唱片架">
+          <header class="vs-head">
+            <h3><i aria-hidden="true"></i> 黑膠唱片架 <span>VINYL</span></h3>
+            <div><button type="button" class="vs-skip">跳至清單 ↓</button><button type="button" class="vs-toggle" aria-controls="vs-panel" aria-expanded="true">收起唱片架 −</button></div>
+          </header>
+          <div class="vs-panel" id="vs-panel">
+            <div class="vs-years" role="group" aria-label="按年代篩選歌曲"></div>
+            <div class="vs-stage" role="button" tabindex="0" aria-describedby="vs-tip">
+              <div class="vs-window" aria-hidden="true"><div class="vs-track"></div></div>
+            </div>
+            <div class="vs-caption">
+              <button type="button" class="vs-prev" aria-label="上一首">←</button>
+              <div aria-live="polite" aria-atomic="true"><span class="vs-count"></span><h3 class="vs-title"></h3><p class="vs-artist"></p></div>
+              <button type="button" class="vs-next" aria-label="下一首">→</button>
+            </div>
+            <button type="button" class="vs-listen" aria-pressed="false" hidden>▶ 試聽</button>
+            <button type="button" class="vs-open">開始賞析 <span>↗</span></button>
+            <button type="button" class="vs-jump" hidden>跳過動畫，直接開啟 →</button>
+            <p id="vs-tip">左右拖動或使用方向鍵選歌 · 點選封面取出唱片</p>
+          </div>
+        </section>
+        <div class="song-grid" data-song-grid hidden tabindex="-1"></div>
       </section>
 
       <section class="student-page" data-page="song" hidden>
@@ -252,10 +275,11 @@
   <script src="song-appreciation-config.js?v=20260909-human1"></script>
   <script src="eddy-global-dialogues.js?v=20261027-homeonly1"></script><script src="shared-system-nav.js?v=20261128-no-transition3"></script>
   <script src="song-preview-hooks.js?v=20261030-seven-sections"></script>
-  <script src="song-preview.js?v=20261101-preview-ready-drag"></script>
+  <script src="song-preview.js?v=20261225-spin"></script>
   <script src="song-difficulty-data.js?v=20261030-seven-sections"></script>
   <script src="song-difficulty.js?v=20261030-axis-direction"></script>
-  <script src="song-appreciation.js?v=20261127-sounds4"></script>
+  <script src="song-vinyl.js?v=20261225-2"></script>
+  <script src="song-appreciation.js?v=20261225-vinyl2"></script>
   <script defer src="/eddy-portal-entry-dialogue.js?v=20261102-1"></script>
 <script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
 </body>
