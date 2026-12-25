@@ -769,11 +769,11 @@ function renderDseTask(taskNumber) {
     launch.addEventListener('click', async () => {
       launch.disabled = true;
       try {
-        const { openDseSuperCuration } = await import('./dse-super-curation.mjs?v=20261026-dse1');
+        const { openDseSuperCuration } = await import('./dse-super-curation.mjs?v=20261026-dse1-boost1');
         if (!launch.isConnected || state.dseYear !== 2018) return;
         pauseAllAudio(); study.stopReplay();
         saveOriginalAnswers(state.user?.id, state.dseAnswers, state.dseYear);
-        await openDseSuperCuration({data: content, guide: getDseGuide(2018), tracks: state.dseTracks, task: state.dseTask, storageScope: state.user?.id || 'local'});
+        await openDseSuperCuration({boost, data: content, guide: getDseGuide(2018), tracks: state.dseTracks, task: state.dseTask, storageScope: state.user?.id || 'local'});
       } catch (error) {
         console.warn('DSE curation could not open', error);
         showToast(error.message || 'Super Curation 暫時未能載入，請再試一次。');
@@ -1044,10 +1044,10 @@ function renderPracticeWorkspace() {
     launch.addEventListener('click', async () => {
       launch.disabled = true;
       try {
-        const { openSuperCuration } = await import('./ielts-super-curation.mjs?v=20261026-dse1');
+        const { openSuperCuration } = await import('./ielts-super-curation.mjs?v=20261026-dse1-boost1');
         if (!state.content || !launch.isConnected) return;
         pauseAllAudio(); study.stopReplay(); saveCurrentAnswers();
-        await openSuperCuration({ content: state.content, part: state.practicePart, storageScope: state.user?.id || 'local' });
+        await openSuperCuration({ boost, content: state.content, part: state.practicePart, storageScope: state.user?.id || 'local' });
       } catch (error) {
         console.warn('IELTS curation could not open', error);
         showToast('Super Curation 暫時未能載入，請再試一次。');

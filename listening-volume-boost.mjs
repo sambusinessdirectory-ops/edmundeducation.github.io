@@ -3,7 +3,7 @@ export function createListeningBoost(toast, selectedAudio) {
   const Context = window.AudioContext || window.webkitAudioContext;
   const graphs = new WeakMap();
   const bound = new WeakSet();
-  const players = 'audio[data-dse-audio-task], audio[data-audio-part], audio[data-row-audio]';
+  const players = 'audio[data-dse-audio-task], audio[data-audio-part], audio[data-row-audio], .isc-player audio';
   let context;
   let percent = 100;
 

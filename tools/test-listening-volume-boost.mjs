@@ -91,6 +91,13 @@ try {
   await row.press('Home');
   assert.equal(await part.inputValue(), '100');
   assert.equal(await page.locator('[data-recording-preview]').getAttribute('crossorigin'), null);
+  await page.locator('[data-row-close]').evaluate(button => button.click());
+  await page.locator('.isc-launch').evaluate(button => button.click());
+  const curated = page.locator('.isc-player [data-listening-boost] input');
+  await curated.waitFor();
+  await curated.press('End');
+  assert.equal(await part.inputValue(), '300');
+  await page.locator('.isc-exit').click();
   blocked = true;
   await open();
   assert.equal(await page.locator('[data-listening-boost]:visible').count(), 0);

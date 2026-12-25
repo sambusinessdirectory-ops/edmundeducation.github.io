@@ -1,4 +1,4 @@
-import {openSuperCuration} from './ielts-super-curation.mjs?v=20261026-dse1';
+import {openSuperCuration} from './ielts-super-curation.mjs?v=20261026-dse1-boost1';
 import {nativeBlock,handleMazeClick} from './dse-listening-question-ui.mjs?v=20261026-dse1';
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fingerprint=async value=>{
@@ -9,7 +9,7 @@ const fingerprint=async value=>{
 const image=(src,alt)=>`<a href="${esc(src)}" target="_blank" rel="noopener" aria-label="放大原題圖：${esc(alt)}"><img src="${esc(src)}" alt="${esc(alt)}" loading="eager"></a>`;
 const routes={17:{A4:'O',B4:'O',B5:'O',B6:'M'},18:{A5:'O',B5:'O',B4:'O',B3:'O',C3:'O',D3:'O',E3:'O',E4:'O',F4:'O'}};
 let cached;
-export async function openDseSuperCuration({data,guide,tracks,task=1,storageScope='local'}){
+export async function openDseSuperCuration({boost,data,guide,tracks,task=1,storageScope='local'}){
  if(data?.year!==2018||guide?.year!==2018)throw Error('目前只開放 2018 Part A 試行。');
  if(!cached){const r=await fetch('dse-curation-data/2018.json?v=20261026-dse1',{credentials:'omit'});if(!r.ok)throw Error('DSE Curation 資料未能載入。');cached=await r.json();}
  const {curation,content:base}=cached;
@@ -37,5 +37,5 @@ export async function openDseSuperCuration({data,guide,tracks,task=1,storageScop
   handleAnswerClick(target,drafts){const answers=new Map(Object.entries(drafts).map(([q,a])=>[Number(q),a]));if(!handleMazeClick(target,answers))return false;for(const [q,a] of answers)drafts[q]=a;return true;},
   renderSolution(q,cue,revealed){return q.maze&&revealed?`<div class="isc-maze-solution" aria-label="Q${q.number} 示範路線">${nativeBlock({...q.maze,example:true,cells:routes[q.number]},new Map()).replace('<h4>Example</h4>','<h4>示範路線 · 對照自己的格子</h4>')}</div>`:'';}
  };
- return openSuperCuration({prepared:{curation,content},part:task,storageScope});
+ return openSuperCuration({boost,prepared:{curation,content},part:task,storageScope});
 }

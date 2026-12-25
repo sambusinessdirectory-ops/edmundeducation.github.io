@@ -633,3 +633,6 @@ button:disabled { cursor:default; opacity:.5; }
   :is(.dse-task-audio, .track-card, .row-audio-player) [data-listening-boost] label { flex-basis:100%; justify-content:space-between; }
   :is(.dse-task-audio, .track-card, .row-audio-player) [data-listening-boost] output { margin-left:auto; }
 }
+.isc .isc-player:has([data-listening-boost]) { flex-wrap:wrap; }
+.isc-player [data-listening-boost] { order:12; max-width:540px; margin-inline:auto; }
+.isc-player [data-listening-boost] output { order:0; }
