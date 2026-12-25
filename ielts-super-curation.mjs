@@ -5,7 +5,7 @@ const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;',
 const clock = t => `${Math.floor((t||0)/60)}:${String(Math.floor((t||0)%60)).padStart(2,'0')}`;
 const roles = {evidence:'答案證據',context:'背景／連接',instruction:'試卷指示',noise:'無關語／略讀',distractor:'候選／干擾線索'};
 let opened = false;
-export async function openSuperCuration({ content, part: requestedPart = 1, onClose = () => {}, storageScope = 'local', prepared = null }) {
+export async function openSuperCuration({ boost, content, part: requestedPart = 1, onClose = () => {}, storageScope = 'local', prepared = null }) {
   if (opened) return;
   opened = true;
   let curation;
@@ -34,6 +34,10 @@ export async function openSuperCuration({ content, part: requestedPart = 1, onCl
   <aside class="isc-transcript" aria-label="完整中英錄音稿"><header><strong>錄音稿 · 自由拖動</strong><div><button data-act="zh" aria-pressed="false">中文對照</button><button data-act="position" title="恢復視窗預設位置">復位</button><button data-act="hide-transcript" aria-label="收起錄音稿">×</button></div></header><div class="isc-transcript-tools"><label><input type="checkbox" data-noise> 隱藏已略讀的無關語</label><button data-act="locate">定位目前句子</button></div><p class="isc-legend"><mark>答案證據</mark> <span class="isc-candidate">候選線索</span> <span class="isc-rejected">已排除</span> <span class="isc-noise">無關語</span><br><span data-mark-help>標記隨錄音出現 · 不會自動捲動</span></p><div class="isc-transcript-body"></div></aside></div>`;
   document.body.append(root);
   const $=s=>root.querySelector(s), $$=s=>[...root.querySelectorAll(s)], audio=$('audio');
+  if (boost) {
+    audio.crossOrigin = 'anonymous';
+    boost.bind(audio);
+  }
   function status(message){$('[data-save-status]').textContent=message;}
   function error(message){$('.isc-error').hidden=!message;$('.isc-error').replaceChildren(); if(message){$('.isc-error').append(document.createTextNode(message+' '));const retry=document.createElement('button');retry.textContent='重試錄音';retry.dataset.act='retry';$('.isc-error').append(retry);}}
   function persist(){session.parts[part.part].completedIds=part.cues.slice(0,progress.completed).map(c=>c.id);session.parts[part.part].revealedIds=(session.parts[part.part].revealedIds||[]).filter(id=>session.parts[part.part].completedIds.includes(id));session.part=part.part;try{localStorage.setItem(key,JSON.stringify(session));status('已儲存 · 此瀏覽器');}catch{status('未能自動儲存；請匯出進度。');}}
@@ -221,7 +225,7 @@ export async function openSuperCuration({ content, part: requestedPart = 1, onCl
     }
   });
   const saveOnExit=()=>persist();window.addEventListener('pagehide',saveOnExit);
-  function close(){if(closed)return;cancelTyping();audio.pause();persist();closed=true;cancelAnimationFrame(frame);window.removeEventListener('pagehide',saveOnExit);audio.removeAttribute('src');audio.load();root.remove();document.body.style.overflow=previousOverflow;inertBefore.forEach(([el,value])=>el.inert=value);opened=false;returnFocus?.focus();onClose();}
+  function close(){if(closed)return;cancelTyping();audio.pause();persist();closed=true;cancelAnimationFrame(frame);window.removeEventListener('pagehide',saveOnExit);boost?.release(root);audio.removeAttribute('src');audio.load();root.remove();document.body.style.overflow=previousOverflow;inertBefore.forEach(([el,value])=>el.inert=value);opened=false;returnFocus?.focus();onClose();}
   mountFloatingWindow($('.isc-transcript'),{dragHandle:$('.isc-transcript header'),minWidth:290,minHeight:220,isActive:()=>!closed&&innerWidth>1100});
   setPart(requestedPart);frame=requestAnimationFrame(tick);$('[data-act="next"]').focus();
   return {close};

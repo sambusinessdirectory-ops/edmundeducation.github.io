@@ -596,3 +596,43 @@ button:disabled { cursor:default; opacity:.5; }
   .login-grid .login-panel form { gap: 14px; margin-top: 18px; }
   .login-grid .login-panel .admin-login-link { font-size: .8rem; }
 }
+
+/* Lesson volume boost and its companion in the floating player */
+[data-listening-boost][hidden] { display:none !important; }
+[data-listening-boost] {
+  display:flex; align-items:center; gap:10px; min-width:0;
+  flex:1 1 100%; grid-column:1/-1; font-size:.86rem; font-weight:800;
+}
+:is(.dse-task-audio, .track-card, .row-audio-player) [data-listening-boost] { padding-top:10px; border-top:1px solid var(--line); }
+[data-listening-boost] label, :is(.dse-task-audio, .track-card, .row-audio-player) [data-listening-boost] label {
+  display:flex; flex:1; align-items:center; min-width:0; gap:12px;
+  white-space:nowrap; color:inherit; font-size:inherit;
+}
+[data-listening-boost] input[type="range"] {
+  flex:1 1 0; width:0; min-width:0; margin:0; height:36px; cursor:pointer;
+}
+:is(.dse-task-audio, .track-card, .row-audio-player) [data-listening-boost] input { accent-color:#08776a; }
+[data-listening-boost] output { min-width:4.5ch; text-align:right; font-variant-numeric:tabular-nums; }
+[data-listening-boost] button {
+  padding:6px 10px; min-height:36px; border-radius:10px; border:1px solid currentColor;
+  color:inherit; background:transparent; font:inherit; cursor:pointer;
+}
+[data-listening-boost] button:disabled { opacity:.55; cursor:default; }
+@media (max-width:480px) {
+  [data-listening-boost], [data-listening-boost] label { gap:6px; font-size:.8rem; }
+}
+/* Keep the boost usable when the floating window is narrow or the phone is in landscape. */
+.floating-audio-player:has([data-listening-boost]:not([hidden])) {
+  max-height:calc(100dvh - 36px);
+}
+@media (max-width:480px) {
+  .floating-audio-player[data-floating-audio]:has([data-listening-boost]:not([hidden])) .study-tools {
+    flex-wrap:wrap;
+  }
+  :is(.dse-task-audio, .track-card, .row-audio-player) [data-listening-boost] { flex-wrap:wrap; }
+  :is(.dse-task-audio, .track-card, .row-audio-player) [data-listening-boost] label { flex-basis:100%; justify-content:space-between; }
+  :is(.dse-task-audio, .track-card, .row-audio-player) [data-listening-boost] output { margin-left:auto; }
+}
+.isc .isc-player:has([data-listening-boost]) { flex-wrap:wrap; }
+.isc-player [data-listening-boost] { order:12; max-width:540px; margin-inline:auto; }
+.isc-player [data-listening-boost] output { order:0; }
