@@ -43,7 +43,7 @@
       }
       const begin=()=>{if(run!==generation||!lyricsReady||!metadataReady||started)return;started=true;player.pause();player.muted=false;const target=Math.min(previewStart,Math.max(0,player.duration-1));const ready=()=>{if(run!==generation)return;play.disabled=false;mark(hook.lineId);void playAudio();};if(Math.abs(player.currentTime-target)>.05){player.addEventListener('seeked',ready,{once:true});player.currentTime=target;}else ready();};
       resumePrepared=begin;
-      const playAudio=async()=>{if(run!==generation)return;try{await player.play();if(run!==generation){player.pause();return;}play.textContent='❚❚ 暫停試聽';clearTimeout(deadline);deadline=setTimeout(stop,30000);}catch{if(run===generation){play.textContent='▶ 播放試聽';play.disabled=false;}}};
+      const playAudio=async()=>{if(run!==generation)return;try{await player.play();if(run!==generation){player.pause();return;}play.textContent='❚❚ 暫停試聽';clearTimeout(deadline);deadline=setTimeout(stop,30000);}catch{if(run===generation){play.textContent='▶ 播放試聽';play.disabled=false;if(card===shelf)window.SongVinyl?.playback(song.id,'blocked');}}};
       play.onclick=()=>{if(player.paused)void playAudio();else{player.pause();play.textContent='▶ 繼續試聽';}};
       player.addEventListener('loadedmetadata',()=>{if(run!==generation)return;metadataReady=true;begin();},{once:true});
       player.addEventListener('timeupdate',()=>{if(run!==generation||!started||!lyricsReady)return;if(player.currentTime>=hook.start+hook.duration){stop();return;}const timed=rows.filter(r=>Number.isFinite(r.startSeconds)&&r.startSeconds<=player.currentTime);if(timed.length)mark(timed[timed.length-1].lineId);});
@@ -95,9 +95,12 @@
   document.addEventListener('keydown',event=>{if(event.key==='Escape')stop();});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
   window.addEventListener('pagehide',stop);
-  function toggleShelf(root,song,options){
+  const shelf=document.querySelector('[data-vinyl]');
+  shelf?.addEventListener('pointerleave',()=>{if(active===shelf)maybeLeave();});
+  shelf?.addEventListener('pointerenter',()=>{if(active===shelf)clearTimeout(leave);});
+  function toggleShelf(root,song,options,explicit=true){
     if(active===root){stop();return;}
-    void start(root,song,options,true);
+    void start(root,song,options,explicit);
   }
-  window.SongPreview=Object.freeze({bind,stop,toggleShelf});
+  window.SongPreview=Object.freeze({bind,stop,toggleShelf,hoveringShelf:()=>active===shelf && !pinned});
 })();
