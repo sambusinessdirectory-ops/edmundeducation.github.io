@@ -66,7 +66,7 @@ export function renderRichBody(page, query = '', assetUrl = filename => filename
   return rows.sort((a,b)=>a.top-b.top).map(row=>row.html).join('');
 }
 
-export function createDeepAnalysisReader({ verifySourceAdmin = async () => false } = {}) {
+export function createDeepAnalysisReader({ getReadingMark, verifySourceAdmin = async () => false } = {}) {
   const dialog = document.createElement('dialog'); dialog.className = 'deep-reader';
   dialog.setAttribute('aria-labelledby', 'deep-title'); document.body.append(dialog);
   let data, question, article, answers, userId, selected = 0, mode = 'guided', query = '', category = '', openedBy, progress = {}, supplement = false;
@@ -75,12 +75,35 @@ export function createDeepAnalysisReader({ verifySourceAdmin = async () => false
   const pages = () => (supplement ? data.supplementaryPages : question.pages).map(n => data.pages[n-1]);
   const key = () => `edmund-deep-reading:${data.version}:${userId}:${article.id}:q${question.number}`;
   function storeProgress() { try { localStorage.setItem(key(), JSON.stringify(progress)); } catch { $('[data-deep-storage]').textContent = '此瀏覽器不能儲存閱讀進度；仍可繼續研讀。'; } }
-  function close() { request++; if (dialog.open) dialog.close(); }
+  let player;
+  async function launch(direct=false) {
+    const button=$('[data-motion-go]');
+    if(!button || button.disabled || player || article.id!=='dse-2025-b1') return;
+    const generation=request;
+    const active=()=>request===generation && dialog.open;
+    button.disabled=true;
+    const status=$('[data-motion-status]');
+    status.textContent='正在載入動態精讀…';
+    try{
+      const {openReading}=await import('./reading-motion/player.mjs?v=20261226-b1a');
+      if(!active())return;
+      player=await openReading({article,analysis:data,number:question.number,answers,userId,active,
+        ticket:()=>getReadingMark(userId,article,question.number),
+        onClose:()=>{player=null;if(!active())return;if(direct)close();else button.focus({preventScroll:true})}});
+      status.textContent='';
+    }catch(error){
+      if(active()){
+        console.warn('Reading guide unavailable',error);
+        status.textContent='動態精讀暫未能載入。請按上方按鈕重試，或繼續閱讀下方的逐步解說。';
+      }
+    }finally{button.disabled=false;if(active())dialog.classList.remove('loading-motion')}
+  }
+  function close() { request++; player?.close(); player=null; if (dialog.open) dialog.close(); }
   dialog.addEventListener('close', () => { document.documentElement.classList.remove('deep-reader-open'); if (openedBy?.isConnected) openedBy.focus({ preventScroll: true }); });
   dialog.addEventListener('cancel', () => { request++; });
   function shell() {
     dialog.innerHTML = `<header class="deep-header"><div><p class="deep-eyebrow">EDMUND · DEEP READING LAB</p><h2 id="deep-title">第 ${question.number} 題 · 深度研讀</h2></div><button type="button" data-deep-close aria-label="關閉深度解析，返回作答">✕ <span>返回作答</span></button></header>
-      <div class="deep-scroll"><section class="deep-intro"><p>${esc(article.title)}</p><h3>不只知道答案，更要讀懂每一步。</h3><p>${question.referenceOnly ? "保留本題原稿參考頁" : "完整保留本題解說"} · 共 ${question.pages.length} 頁 · ${esc(questionPageLabel(question))}。分類只是導航，不是刪節。</p></section>${question.sourceNote ? `<p class="deep-source-note">${esc(question.sourceNote)}</p>` : ""}
+      <div class="deep-scroll">${article.id==='dse-2025-b1'&&getReadingMark ? '<div class="deep-motion-banner"><button type="button" class="deep-motion-go" data-motion-go>▶ 動態精讀</button><span role="status" data-motion-status>從題目出發，追蹤原文證據，逐步核對推論。</span></div>' : ''}<section class="deep-intro"><p>${esc(article.title)}</p><h3>不只知道答案，更要讀懂每一步。</h3><p>${question.referenceOnly ? "保留本題原稿參考頁" : "完整保留本題解說"} · 共 ${question.pages.length} 頁 · ${esc(questionPageLabel(question))}。分類只是導航，不是刪節。</p></section>${question.sourceNote ? `<p class="deep-source-note">${esc(question.sourceNote)}</p>` : ""}
       <details class="deep-comparison" open><summary>你的作答 ↔ 參考答案</summary><div class="deep-compare-grid"><section><h3>你的作答</h3><p class="deep-verbatim">${esc(answers)}</p></section><section><h3>${esc(question.answerLabel || "原書答案總表 · p.34")}</h3><p class="deep-verbatim">${esc(question.answer)}</p><small>供自行核對；開放題不以字面相同自動判錯。</small></section></div>${article.id === 'dse-2023-a' && question.number === 21 ? '<p class="deep-source-note">原書總表列出 good example，但第 280–301 頁的完整解說同時接受 good / not good 兩條有證據的路線。兩者均完整保留，請一起閱讀。</p>' : ''}</details>
       <div class="deep-toolbar"><div class="deep-modes" role="group" aria-label="閱讀模式"><button type="button" data-deep-mode="guided">逐步研讀</button><button type="button" data-deep-mode="full">本題全文</button>${sourceAdmin ? '<button type="button" data-deep-mode="original">原頁對照</button>' : ''}</div><label class="deep-search">搜尋完整解說<input type="search" data-deep-search placeholder="例如 unless、陷阱、mumbled" autocomplete="off"></label><button type="button" data-deep-clear>清除搜尋</button><label>字級<select data-deep-font><option value="normal">標準</option><option value="large">大字</option><option value="larger">特大</option></select></label></div>
       <p class="deep-emphasis-legend"><span class="source-highlight source-highlight-yellow">黃</span> <span class="source-highlight source-highlight-pink">粉紅</span> <span class="source-highlight source-highlight-cyan">青藍</span> · 保留原稿重點標示、粗體及文字大小層次；搜尋命中另加紫色外框。</p><div class="deep-workspace"><aside class="deep-map"><h3>研讀路線</h3><p>按主題找方向；按步驟讀完整內容。同一步可包含多種解說。</p><div class="deep-categories" role="group" aria-label="按解說功能篩選"></div><p data-deep-count role="status"></p><nav data-deep-steps aria-label="本題所有研讀步驟"></nav><details class="deep-context"><summary>對照閱讀原文</summary>${article.paragraphs.filter(p => article.id!=='dse-2023-a' || PARAGRAPHS[question.number-1]?.includes(p.number)).map(p=>`<section><h4>Paragraph ${p.number}</h4><p>${esc(p.text)}</p></section>`).join('')}</details><p class="deep-local-note" data-deep-storage>「已理解」進度只儲存在此裝置及此學生帳戶，不影響試卷分數。</p><progress data-deep-progress max="${question.pages.length}" value="0" aria-label="已標記理解的研讀步驟"></progress><p data-deep-progress-label></p><details><summary>完整來源及補充內容</summary><p>原稿的文章、翻譯及其他補充頁均完整保留。</p><button type="button" data-deep-supplement>閱讀補充頁</button>${sourceAdmin ? `<a href="${esc(analysisAssetUrl(data,data.sourcePdf||"original.pdf"))}" target="_blank" rel="noopener">開啟完整原版 PDF（${data.pageCount} 頁） ↗</a>` : ''}</details></aside><main class="deep-main" data-deep-main tabindex="-1"></main></div></div><footer class="deep-footer"><span data-deep-position aria-live="polite"></span><button type="button" data-deep-prev>← 上一步</button><button type="button" data-deep-understood>✓ 標記已理解</button><button type="button" data-deep-next>下一步 →</button></footer>`;
@@ -116,6 +139,7 @@ export function createDeepAnalysisReader({ verifySourceAdmin = async () => false
   function focusContent() { $('[data-deep-main]').focus({preventScroll:true}); $('[data-deep-main]').scrollIntoView({block:'start',behavior:'instant'}); }
   dialog.addEventListener('click', event=>{
     const button=event.target.closest('button'); if(!button) return;
+    if(button.hasAttribute('data-motion-go'))return launch();
     if(button.hasAttribute('data-deep-close')) return close();
     if(button.hasAttribute('data-deep-retry')) return open(article,question.number,userId,answers,openedBy);
     if(button.dataset.deepMode) { if(button.dataset.deepMode==='original' && !sourceAdmin) return; mode=button.dataset.deepMode; render(); return focusContent(); }
@@ -134,6 +158,7 @@ export function createDeepAnalysisReader({ verifySourceAdmin = async () => false
   async function open(nextArticle, number, nextUserId, nextAnswers, trigger=document.activeElement) {
     article=nextArticle; userId=nextUserId; answers=nextAnswers; openedBy=trigger; question={number};
     selected=0;mode='guided';query='';category='';supplement=false; progress={}; sourceAdmin=false;
+    dialog.classList.toggle('loading-motion',Boolean(trigger?.hasAttribute('data-b1-lesson')));
     const ticket=++request;
     dialog.innerHTML='<header class="deep-header"><h2 id="deep-title">正在載入完整解析…</h2><button type="button" data-deep-close>返回作答</button></header><p class="deep-loading" role="status">正在準備原文、逐步研讀及原版頁面。</p>';
     if(!dialog.open) dialog.showModal(); document.documentElement.classList.add('deep-reader-open');
@@ -146,6 +171,7 @@ export function createDeepAnalysisReader({ verifySourceAdmin = async () => false
       data=cache.get(article.id); question=data.questions.find(q=>q.number===number);if(!question) throw new Error('Question unavailable');
       try { const saved=JSON.parse(localStorage.getItem(key())||'{}'); if(saved && typeof saved==='object' && !Array.isArray(saved)) progress=saved; } catch {}
       shell(); $('[data-deep-close]').focus();
+      if(trigger?.hasAttribute('data-b1-lesson')) await launch(true);
     } catch {
       if(ticket!==request || !dialog.open) return;
       dialog.innerHTML='<header class="deep-header"><h2 id="deep-title">解析暫時未能載入</h2><button type="button" data-deep-close>返回作答</button></header><p class="deep-loading">你的作答仍然保留。請檢查連線後重試。</p><button type="button" data-deep-retry>重試載入完整解析</button>';

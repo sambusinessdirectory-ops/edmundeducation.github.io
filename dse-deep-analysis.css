@@ -11,6 +11,7 @@
 @media(max-width:850px){.deep-reader{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0}.deep-scroll{padding:18px}.deep-workspace{grid-template-columns:1fr}.deep-map nav{max-height:190px}.deep-categories{grid-template-columns:repeat(4,1fr)}.deep-categories button:first-child{grid-column:auto}.deep-map .deep-context{max-height:300px}.deep-header{padding:13px 18px}.deep-header h2{font-size:1.3rem}.deep-page{padding:20px}.deep-footer{padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:7px}.deep-footer button{font-size:.75rem;padding:.6rem}.deep-footer>span{width:100%}.deep-intro h3{font-size:1.35rem}}
 @media(max-width:480px){.deep-compare-grid{grid-template-columns:1fr}.deep-header button span{display:none}.deep-modes{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}.deep-modes button{font-size:.76rem}.deep-categories{grid-template-columns:repeat(3,1fr)}.deep-search{min-width:140px}.deep-toolbar{gap:8px}.deep-page{padding:17px}.deep-source-body{font-size:var(--deep-font);line-height:1.85}}
 @media(prefers-reduced-motion:reduce){.deep-reader *{scroll-behavior:auto!important}}
+.deep-reader.loading-motion .deep-scroll > :not(.deep-motion-banner){display:none}
 
 /* Reserve room for enlarged hanging punctuation within the source panel. */
 .deep-source-body{padding-inline-end:1.2em}
@@ -33,3 +34,8 @@
 .deep-emphasis-legend{font-size:.76rem;color:#556d60;line-height:2;margin:0 0 18px}
 .deep-reader mark{background:#f1e9ff;color:#36234d;box-shadow:0 0 0 2px #8663b0;border-radius:2px}
 @media(max-width:480px){.deep-rich-line{line-height:1.9}.deep-emphasis-legend{font-size:.7rem}}
+
+.deep-motion-banner{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin:0 0 1rem;font-weight:650;color:#285344}
+.deep-reader .deep-motion-go,.deep-entry .deep-motion-go{background:#104b3d;color:white;border:1px solid #145042;box-shadow:inset 0 1px #ffffff24,0 3px 8px #104b3d1a;min-height:44px;font-weight:750;border-radius:11px;padding:9px 17px}
+.deep-entry .deep-motion-go{margin:4px 0 4px 6px}
+.deep-motion-banner .deep-motion-go:hover,.deep-entry .deep-motion-go:hover{background:#196951;color:#fff}
