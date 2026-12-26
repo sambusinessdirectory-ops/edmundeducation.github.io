@@ -125,7 +125,7 @@ jobs:
           esac
 
           case "${RELEASE_TAGS}" in
-            *'[learning-portal-release]'*)
+            *'[learning-portal-release]'*|*'[reading-release]'*)
               echo '/flashcard-custom-audio/jayden-december-spelling-2026/' >> .git/info/sparse-checkout
               ;;
           esac
@@ -298,6 +298,8 @@ jobs:
           /dse-reading-data/
           /pwa-manifests/daily-reading.webmanifest
           /reading-curation/
+          /reading-motion/
+          /tools/dse-b1/
           /tools/dse-reading-translations/
           PATTERNS
               ;;
@@ -1002,6 +1004,7 @@ jobs:
           node tools/test-dse-native-paper-view.mjs
           node tools/test-dse-reading-question-audit.mjs
           node tools/test-dse-reading-translations.mjs
+          node tools/dse-b1/build.mjs
           node tools/test-dse-deep-analysis.mjs
           node tools/test-dse-analysis-batch.mjs
           node tools/test-ielts-reading-passage1-flashcards.mjs --data-only
