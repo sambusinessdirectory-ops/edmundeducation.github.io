@@ -714,6 +714,17 @@
       pointer-events: none;
     }
 
+    .category.eddy-review-card::before { content: "96"; }
+    a.category.portal-illustrated-card.eddy-review-card::after {
+      content: ""; display: block; position: absolute; inset: 4% 2% 4% 48%;
+      background: url("schedule-character-level/eddy-upright-3d-v1.webp") center center / contain no-repeat;
+      width: auto; height: auto; opacity: 1; border-radius: 0; transform: none;
+      filter: drop-shadow(0 6px 6px #180e2999);
+      pointer-events: none; border: 0;
+    }
+    .category.portal-illustrated-card.eddy-review-card .category-name {
+      position: relative; z-index: 1; text-shadow: 0 2px 5px #160e29;
+    }
     .category.companion-exp-card::before { content: "95"; }
     .category.outline-card::before { content: "94"; }
     .category:nth-child(-n + 3) {
@@ -3500,9 +3511,9 @@
           <div class="system-card-deck__controls">
             <button type="button" data-system-card-deck-first aria-label="前往第一張卡">01</button>
             <button type="button" data-system-card-deck-previous aria-label="上一個學習系統">↑</button>
-            <strong data-system-card-deck-position>01 / 95</strong>
+            <strong data-system-card-deck-position>01 / 96</strong>
             <button type="button" data-system-card-deck-next aria-label="下一個學習系統">↓</button>
-            <button type="button" data-system-card-deck-last aria-label="前往最後一張卡">95</button>
+            <button type="button" data-system-card-deck-last aria-label="前往最後一張卡">96</button>
           </div>
         </section>
 
@@ -3775,6 +3786,7 @@
 
         <a class="category portal-illustrated-card learning-portal-card outline-card" href="summary-practice.html" data-homepage-card="94" aria-label="文章大綱寫作 練習系統 Summary Writing" style="--portal-card-image:radial-gradient(circle at 77% 20%,#f8d693,transparent 24%),linear-gradient(145deg,#112f3c,#176867 55%,#b59968);--portal-card-hue:168"><span class="category-name">文章大綱寫作<br>練習系統</span></a>
         <a class="category portal-illustrated-card learning-portal-card companion-exp-card" href="companion-exp-system.html" data-homepage-card="95" aria-label="Edmund Companian EXP system" style="--portal-card-image:radial-gradient(circle at 75% 18%,#f5cd74,transparent 27%),linear-gradient(140deg,#142b3b,#425a65 55%,#bb9651);--portal-card-hue:42"><span class="category-name">Edmund Companian<br>EXP system</span></a>
+        <a class="category portal-illustrated-card learning-portal-card eddy-review-card" href="eddy-review.html" data-homepage-card="96" aria-label="Eddy 考考您！ 個人溫習挑戰 Memory Review" style="--portal-card-image:radial-gradient(circle at 70% 28%,#ffe7a9 0,#b07ca7 17%,transparent 43%),linear-gradient(136deg,#261839,#623573 56%,#b77158);--portal-card-hue:277"><span class="category-name">Eddy 考考您！<br><small>個人溫習挑戰</small></span></a>
       </div>
     </section>
 

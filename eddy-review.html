@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#1b112d">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="由 Eddy 隨機抽問你做過的英文題目，集中溫習錯題與容易忘記的內容。">
+  <link rel="canonical" href="https://edmundeducation.com/eddy-review.html">
+  <title>Eddy 考考您！ · Edmund Education</title>
+  <link rel="stylesheet" href="eddy-review/style.css">
+  <link rel="manifest" href="/pwa-manifests/eddy-review.webmanifest">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="https://edmund-site-assets.edmundeducation.workers.dev/site-assets/v1/assets/icons/favicon-48x48.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Eddy 考考您！">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="167x167" href="https://edmund-site-assets.edmundeducation.workers.dev/site-assets/v1/assets/icons/apple-touch-icon-167x167.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="https://edmund-site-assets.edmundeducation.workers.dev/site-assets/v1/assets/icons/apple-touch-icon-152x152.png">
+  <link rel="stylesheet" href="/pwa-ui.css">
+  <script defer src="/pwa-register.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <a id="back" href="schedule-system.html" aria-label="返回功課表"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span>功課表</span></a>
+    <div class="brand"><svg viewBox="0 0 50 42" width="41" height="36" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7"><path d="M25 35C19 29 12 28 5 28V10q13 0 20 7 7-7 20-7v18c-7 0-14 1-20 7Zm0 0V17M1 15v18q14 0 24 6 10-6 24-6V15"/><path d="M25 0q0 6 6 7-6 1-6 7-1-6-6-7 5-1 6-7" fill="currentColor"/></svg>Edmund Education</div>
+    <div class="account"><button id="stats" hidden><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 16V9M10 16V4M16 16v-5"/></svg>紀錄</button><button id="profile" hidden></button></div>
+  </header>
+  <main>
+    <div class="frame">
+      <section class="scene" aria-label="Eddy 的星夜書房">
+        <div class="spark p1"></div><div class="spark p2"></div><div class="spark p3"></div>
+        <div class="shadow"></div>
+        <button id="horse" class="horse" aria-label="跟 Eddy 打招呼" title="跟 Eddy 打招呼"><img src="schedule-character-level/eddy-upright-3d-v1.webp" alt="Eddy"></button>
+        <div id="speech" class="speech" aria-live="polite">仲記唔記得之前學過嘅英文？</div>
+      </section>
+      <div class="book">
+        <div class="paper">
+          <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+          <div id="page" tabindex="-1"><div class="loading">準備書房中…</div></div>
+        </div>
+      </div>
+    </div>
+    <footer><span id="note">EDDY’S STUDY</span><span id="status" role="status"></span></footer>
+  </main>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="inside"></div><button class="close" data-action="close" aria-label="關閉">×</button></dialog>
+  <noscript>請開啟 JavaScript 來使用 Eddy 考考您！</noscript>
+  <script type="module" src="eddy-review/app.mjs"></script>
+</body>
+</html>

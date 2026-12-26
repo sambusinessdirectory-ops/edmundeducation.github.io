@@ -1,0 +1,15 @@
+.character-level-panel .eddy-study-entry:not([hidden]) {
+  display:flex; align-items:center; justify-content:center; gap:12px; margin-left:auto;
+  color:#ffdf96; border-radius:15px; border:1px solid #d8ae6d; text-decoration:none;
+  background:linear-gradient(115deg,#55245e,#28173e); padding:9px 15px;
+  box-shadow:0 5px 18px #140a2180,inset 0 0 0 3px #ffffff09; line-height:1.4;
+}
+.character-level-panel .eddy-study-entry:hover { background:#6a3273 }
+.character-level-panel .eddy-study-entry:focus-visible { outline:3px solid #fff1c6; outline-offset:4px }
+.character-level-panel .eddy-study-entry b { color:#fff1c9; font-size:16px }
+.character-level-panel .eddy-study-entry small { font-weight:500; font-size:12px; color:#ecdaf0; letter-spacing:.03em }
+.character-level-panel .eddy-study-entry span:last-child { font-size:24px }
+@media(max-width:620px) {
+  .character-level-panel .character-level-reward { flex-wrap:wrap }
+  .character-level-panel .eddy-study-entry { flex:1 0 100%; box-sizing:border-box }
+}
