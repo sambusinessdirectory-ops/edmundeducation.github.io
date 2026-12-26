@@ -1,9 +1,9 @@
 import {createReadingQuestionRenderer} from './reading-question-controls.mjs?v=20261024-curation1';
 import { calculateAnswerProgress, scanningSections, BOOKMARK_LABELS, bookmarkTarget, readingBookmarkLink, validateReadingAudioTimings } from './reading-comprehension-features.mjs?v=20261018-dse-word-bookmarks1';
-import { buildReadingSubmissionQuestions, createReadingSubmissionsController } from './reading-student-submissions.mjs?v=20261227-b1evidence';
+import { buildReadingSubmissionQuestions, createReadingSubmissionsController } from './reading-student-submissions.mjs?v=20261227-nine1';
 import { usefulReadingInstruction } from './reading-submission-source.mjs?v=20261219-review1';
 
-import { DEEP_ANALYSIS_ARTICLES, createDeepAnalysisReader } from './dse-deep-analysis.mjs?v=20261227-b1evidence';
+import { DEEP_ANALYSIS_ARTICLES, createDeepAnalysisReader } from './dse-deep-analysis.mjs?v=20261227-nine1';
 const questionRenderer = createReadingQuestionRenderer({escapeHtml,dseTranslationCopy,isDse:()=>state.system==='dse',getChinese:(...args)=>window.DseReadingTranslations?.get(...args),interactiveWords});
 let deepReader;
 let superReader;
@@ -1054,7 +1054,7 @@ function renderQuestions() {
     const optionBank = question.optionBank ? `<div class="question-option-bank">${Array.isArray(question.optionBank) ? question.optionBank.map((option, index) => `<div>${escapeHtml(option)}${dseTranslationCopy(question.optionBank, index)}</div>`).join('') : escapeHtml(question.optionBank) + dseTranslationCopy(question, 'optionBank')}</div>` : '';
     const translation = (question.translation ? `<p class="question-translation" data-question-translation hidden>${escapeHtml(question.translation)}</p>` : '') + dseTranslationCopy(question, 'prompt');
     const bookmark = state.system === 'dse' ? '' : readingBookmarkButton('question', question.number);
-    const actions = state.system === 'dse' ? (DEEP_ANALYSIS_ARTICLES.has(ARTICLE_ID) ? `<div class="deep-entry"><button type="button" data-deep-analysis="${question.number}">查看答案 · 深度研讀 ↗</button>${ARTICLE_ID==='dse-2025-b1'&&!state.fullExam ? '<button type="button" class="deep-motion-go" data-b1-lesson="'+question.number+'">▶ 動態精讀</button>' : ''}<small>完成本題後，逐步拆解證據、推理與陷阱；原書內容完整保留。</small></div>` : '') : `<div class="question-actions"><button class="scan-button" type="button" data-scan-question="${question.number}">Scan：選擇段落</button><button class="scanning-tip-button" type="button" data-scanning-tip="${question.number}">Scanning 提示</button><button class="reveal-button" type="button" data-reveal="${question.number}">顯示答案及分析</button>${bookmark}<span class="question-result" data-question-result="${question.number}"></span></div><div class="scan-chooser" data-scan-chooser="${question.number}" hidden><span>答案最可能在哪一段？</span>${scanButtons}</div><small class="answer-timestamp" data-answer-time="${question.number}" hidden></small>`;
+    const actions = state.system === 'dse' ? (DEEP_ANALYSIS_ARTICLES.has(ARTICLE_ID) ? `<div class="deep-entry"><button type="button" data-deep-analysis="${question.number}">查看答案 · 深度研讀 ↗</button>${DEEP_ANALYSIS_ARTICLES.has(ARTICLE_ID)&&!state.fullExam ? '<button type="button" class="deep-motion-go" data-b1-lesson="'+question.number+'">▶ 動態精讀</button>' : ''}<small>完成本題後，逐步拆解證據、推理與陷阱；原書內容完整保留。</small></div>` : '') : `<div class="question-actions"><button class="scan-button" type="button" data-scan-question="${question.number}">Scan：選擇段落</button><button class="scanning-tip-button" type="button" data-scanning-tip="${question.number}">Scanning 提示</button><button class="reveal-button" type="button" data-reveal="${question.number}">顯示答案及分析</button>${bookmark}<span class="question-result" data-question-result="${question.number}"></span></div><div class="scan-chooser" data-scan-chooser="${question.number}" hidden><span>答案最可能在哪一段？</span>${scanButtons}</div><small class="answer-timestamp" data-answer-time="${question.number}" hidden></small>`;
     return `${heading}<section class="question-card" id="question-${question.number}" data-question="${question.number}"><p class="question-prompt"><span class="question-number">${question.number}</span>${state.system === 'dse' ? escapeHtml(question.prompt) : interactiveWords(question.prompt, `q${question.number}`)}</p>${marks}${translation}${context}${question.figuresAfterControls ? '' : figure}${optionBank}${controls}${question.figuresAfterControls ? figure : ''}${actions}</section>`;
   }).join("");
   if (state.system !== 'dse' && state.data.questionPages?.length) el.questions.insertAdjacentHTML('afterbegin', `<details class="original-pages"><summary>查看原題完整排版、圖表及選項</summary>${state.data.questionPages.map((src) => `<a href="${escapeHtml(src)}" target="_blank" rel="noopener"><img src="${escapeHtml(src)}" alt="原題頁面（可開啟放大）" loading="lazy"></a>`).join('')}</details>`);
@@ -1244,9 +1244,11 @@ function ensureDeepReader() {
     verifySourceAdmin: verifyDeepAnalysisSourceAdmin,
     onCourseClose: resumeDseActivity,
     async getReadingMark(owner, item, q) {
-      if (state.fullExam || state.user?.id !== owner || state.data !== item || item.id !== 'dse-2025-b1') throw Error('Reading session changed');
+      if (state.fullExam || state.user?.id !== owner || state.data !== item || !DEEP_ANALYSIS_ARTICLES.has(item.id)) throw Error('Reading session changed');
       const session = state.token;
-      const ticket = await rpc('dse_b1_motion_open', {p_token:session,p_question:q});
+      const ticket = item.id==='dse-2025-b1'
+        ? await rpc('dse_b1_motion_open', {p_token:session,p_question:q})
+        : await rpc('dse_reading_motion_open', {p_token:session,p_article:item.id,p_question:q});
       if (state.token !== session || state.fullExam || state.data !== item) throw Error('Reading session changed');
       return ticket;
     }
@@ -1254,7 +1256,7 @@ function ensureDeepReader() {
 }
 $('[data-b1-all]').addEventListener('click', event => {
   if (state.system !== 'dse' || state.view !== 'exercise' || state.fullExam || !state.user || !state.token ||
-      state.data?.id !== 'dse-2025-b1' || !state.exerciseReady) return;
+      !DEEP_ANALYSIS_ARTICLES.has(state.data?.id) || !state.exerciseReady) return;
   pauseTimer(); pauseDseActivity(); el.audio.pause(); closePopovers();
   ensureDeepReader();
   deepReader.openCourse(state.data, state.user.id, event.currentTarget);
@@ -1750,7 +1752,7 @@ async function openDseExercise(id) {
     }
     setExerciseSystem('dse');
     const entry = await loadDseArticleData(id);
-    $('[data-dse-tools-notice]').textContent = id === 'dse-2025-b1' && !state.fullExam
+    $('[data-dse-tools-notice]').textContent = DEEP_ANALYSIS_ARTICLES.has(id) && !state.fullExam
       ? '可在頁首直接開啟完整動態精讀。完成個別題目後，亦可在題下核對答案及研讀解說。'
       : DEEP_ANALYSIS_ARTICLES.has(id) ? '完成每題後，可查看參考答案及完整深度解析。' : '答案及分析會稍後加入。';
     updateReadingFlashcardLink(`dse/reading/part-${state.data.section.toLowerCase()}/${state.data.year}`);
@@ -1775,7 +1777,13 @@ async function openDseExercise(id) {
     history.replaceState({}, '', url); document.title = `${entry.title}｜DSE 閱讀理解`;
     showView('exercise'); updateTimer(); updateFloatingOffsets();
     $('[data-reading-super-entry]').hidden = id !== 'dse-2023-a' || Boolean(state.fullExam);
-    $('[data-b1-course]').hidden = id !== 'dse-2025-b1' || Boolean(state.fullExam);
+    const course=$('[data-b1-course]');
+    course.hidden = !DEEP_ANALYSIS_ARTICLES.has(id) || Boolean(state.fullExam);
+    if (!course.hidden) {
+      const items=state.data.questions;
+      course.querySelector('button span').textContent='Q'+items[0].number+'–'+items.at(-1).number;
+      course.querySelector('p').textContent='毋須先作答，可連播全部 '+items.length+' 題或直接選題。';
+    }
     if (requestedCuration && id === 'dse-2023-a' && !state.fullExam) void openReadingSuperCuration();
     if (url.hash) requestAnimationFrame(() => document.getElementById(url.hash.slice(1))?.scrollIntoView({ block: 'start' }));
   } catch (error) {
@@ -1921,7 +1929,7 @@ $('[data-clear-question-type-search]').addEventListener('click', () => { state.q
 $$('[data-passage-tab]').forEach((button) => button.addEventListener("click", () => selectPassageTab(Number(button.dataset.passageTab))));
 document.addEventListener("click", (event) => {
   const motionButton = event.target.closest('[data-b1-lesson]');
-  if (motionButton && !state.fullExam && ARTICLE_ID==='dse-2025-b1') return openDseDeepAnalysis(Number(motionButton.dataset.b1Lesson), motionButton);
+  if (motionButton && !state.fullExam && DEEP_ANALYSIS_ARTICLES.has(ARTICLE_ID)) return openDseDeepAnalysis(Number(motionButton.dataset.b1Lesson), motionButton);
   const deepButton = event.target.closest('[data-deep-analysis]'); if (deepButton) return openDseDeepAnalysis(Number(deepButton.dataset.deepAnalysis), deepButton);
   const dseExerciseButton = event.target.closest('[data-open-dse-exercise]'); if (dseExerciseButton?.dataset.openDseExercise) return openDseExercise(dseExerciseButton.dataset.openDseExercise);
   const displayMode = event.target.closest('[data-dse-display-mode]');
