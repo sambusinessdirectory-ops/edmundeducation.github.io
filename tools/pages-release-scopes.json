@@ -213,6 +213,7 @@
       "ielts-reading-*",
       "reading-*",
       "supabase/migrations/20261226133728_dse_b1_motion_trace.sql",
+      "supabase/migrations/20261226173245_dse_reading_motion_trace.sql",
       "tools/dse-b1/**",
       "tools/generate-daily-reading-*.py",
       "tools/generate-ielts-reading-question-types.mjs",

@@ -50,3 +50,21 @@ node tools/dse-b1/test.cjs --both --cdn
 ```
 
 The tests run against loopback with a simulated session and no student writes. The CDN flag fetches the real content-addressed file. The browser suite checks all 32 predictions and demonstrations, real-time controls, and the original lesson, passage and source views. It uses reduced motion for exhaustive navigation across six viewport sizes and checks the book links and return paths. It deliberately denies one watermark request and expects the existing reader to stay available. Long readings allow vertical scrolling with fixed controls and a down button. To retest the published shell, supply `B1_PUBLIC` pointing to a local snapshot of published runtime files. Release the new shell through the normal reading deployment pipeline. Keep the previous course revision available for a shell rollback.
+
+## 2023–2025 A, B1 and B2
+
+The other eight courses live under `lessons/`. Each year and section has a question file and a passage guide. Each activity supplies its method, prompt, one-based paragraph and verbatim pins, options, zero-based keys, explanation and answer. Ordered keys define the demonstration order. `@image` uses the original image. The guide records each printed reference independently. The pairs file aligns sentence counts for passages with different English and Chinese punctuation.
+
+The full route opens from practice without a submission. A question's own entry still checks the answer requirement. Only a verified mark can open a chapter. Whole-paper 原書精讀 includes all material from page 2 onward. Select the current source page to jump, or expand 核對原書全文 to compare the unedited extracted text with its typeset version. Each chapter points to its original pages, including both references for 2025 A Q15. The original reader retains covers and supplements. The two 2023 A Q7 images are the printed tables immediately after lines 4 and 1 of pages 102 and 107 respectively.
+
+Use a staging folder outside the site that already contains the previously deployed immutable files. Run both builders before the single Cloudflare deployment. Validate all hashes before activating the new site. The existing `build.mjs` entry without flags checks all nine on CI.
+
+```sh
+node tools/dse-b1/build.mjs --stage "$X/release"
+node tools/dse-b1/build-nine.mjs --stage "$X/release"
+node tools/dse-b1/build-nine.mjs --report "$X/coordinates.json"
+node tools/dse-b1/build.mjs --audit "$X/pilot.json"
+node tools/dse-b1/test-library.cjs --both
+```
+
+Apply the section migration after the pilot migration. Use `--cdn` with the browser tests to verify the immutable files. Any new lesson data changes the section hash. When releasing changes, bump the version on the sections import and the affected shell imports together. Never edit the original books to fit an exercise. Record source discrepancies in library.mjs, cite both references and label extra teaching separately. Roll back the reader by reverting the site release with both sets of course data still staged. The section RPC is additive and leaves the B1 RPC intact.

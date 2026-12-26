@@ -25,7 +25,7 @@ const plans={
  39:['拆解長句',[2,'拿走插入語，還原 a privilege 的主語',19]],
  40:['轉折與深意',[3,'哪一個詞把話題轉到更深一層？',19]],
  41:['觀點標記',[3,'找出兩段中等同 from my perspective 的短語',19,2]],
- 42:['辨認聲音',[9,'哪句評論符合漁護署的職責？',8],[18,'Huang 最怕失去甚麼？',14],[28,'廚師親口評論的是甚麼？',12],[35,'哪句話概括 Wright 的人生轉折？',17]],
+ 42:['辨認聲音',[9,'哪句評論符合漁護署的職責？',8],[18,'Huang 希望保留甚麼？',14],[28,'廚師親口評論的是甚麼？',12],[35,'哪句話概括 Wright 的人生轉折？',17]],
 };
 export function fieldScenes(ctx){
   const [section,...steps]=plans[ctx.q.number];
@@ -167,7 +167,7 @@ const boards={
    const notes=[
     '她童年已開始採集，現在是有經驗的採集者。把兩個時間點連起來，就能推斷 many years。',
     '題目把兩人的角色調轉了。原文中 her father 是 taught 的主語，her 指 Huang。',
-    '把 foraged ingredients 換回採來的 blueberries，再核對薄餅的用途 for breakfast。',
+    '把 foraged ingredients 換回採來的 blueberries，再核對班戟的用途 for breakfast。',
     'Canada 只交代她童年學習的地點。兩段都沒提及她在哪裏開始授課，無法證實或推翻這個說法。'
    ];
    const claim=['many years','Huang taught her dad','foraged ingredients','started teaching foraging in Canada'][i];
@@ -182,7 +182,7 @@ const boards={
    const bridge=[
      land('young','童年開始',790)+'<div class="timepath"></div>'+land('now','現在已有經驗',1280),
      land('who','Father',510)+`<div class="teach">taught<span data-cue="turn" data-at="760">⟶</span></div>`+land('whom','Huang',1190),
-     land('food','採摘藍莓',570)+motion('→',950)+land('use','早餐薄餅',1140),
+     land('food','採摘藍莓',570)+motion('→',950)+land('use','早餐班戟',1140),
      land('where','童年學習 · Canada',910)+stamped('開始授課 · 地點未交代',1450,'unknown')
    ][i];
    const relation=show?bridge:i===1?'<b>Father</b><div class="teach">taught<span>⟵</span></div><b>Huang</b>':'';
