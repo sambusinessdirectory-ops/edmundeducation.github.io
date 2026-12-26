@@ -1,7 +1,9 @@
 import {revision} from './revision.mjs?v=1';
 import {prepare,blocks,expand,label} from './course.mjs?v=1';
 import {e,pad,icon,brand,tag,contents,paragraph,paper} from './view.mjs?v=2';
-import {playScene} from './motion.mjs?v=1';
+import {playScene} from './motion.mjs?v=3';
+import {fieldScenes,fieldContent} from './field.mjs?v=2';
+import {studyAt,studyContent} from './study.mjs?v=1';
 import {issueMark,protect} from '../ielts-chart-teaching/motion-watermark.mjs?v=3';
 
 let cached;
@@ -23,7 +25,7 @@ function style(root,url){
     link.rel='stylesheet';link.href=new URL(url,import.meta.url).href;root.append(link);
   });
 }
-const actions={learn:'逐題圖解',guide:'逐句細讀',paper:'原題對照',source:'原書精讀'};
+const actions={field:'互動推理',learn:'逐題圖解',guide:'逐句細讀',paper:'原題對照',source:'原書精讀'};
 const control=(key,description,content)=>`<button type="button" data-action="${key}" aria-label="${description}" title="${description}">${content}</button>`;
 const toolbar=(number,whole)=>`<header><div class="brand">${brand}<span>DSE<span class="wide"> READING</span></span><b>2025 B1</b>
   ${whole?control('questions','選擇題目','<span class="qid"></span><span class="pick-label">選題</span>'+icon('down')):`<span class="qid">Q${number}</span>`}</div>
@@ -42,13 +44,16 @@ export async function openReading({article,analysis,number,userId,answers,ticket
   host.dataset.readingMotion='';
   document.body.append(host);
   try{
-    const [course]=await Promise.all([loadCourse(),style(root,'./player.css?v=2'),style(root,'../ielts-chart-teaching/motion-watermark.css?v=2')]);
+    const [course]=await Promise.all([loadCourse(),style(root,'./player.css?v=2'),style(root,'./field.css?v=2'),style(root,'../ielts-chart-teaching/motion-watermark.css?v=2')]);
     if(!active()){host.remove();return null}
     const numbers=whole?article.questions.map(q=>q.number):[number];
-    let offset=0;
+    let offset=0,fieldTotal=0;
     const lessons=numbers.map(n=>{
       const lesson={...prepare({article,analysis,course,number:n}),answers,offset};
       offset+=lesson.scenes.length;
+      lesson.field=fieldScenes(lesson);
+      lesson.fieldOffset=fieldTotal;
+      fieldTotal+=lesson.field.length;
       return lesson;
     });
     // Keep a separate, verified playback code for each visited question in this opening.
@@ -63,17 +68,17 @@ export async function openReading({article,analysis,number,userId,answers,ticket
     dialog.className='reader';
     dialog.setAttribute('aria-label',whole?'2025 B1 · 完整動態精讀':'2025 B1 · 第 '+number+' 題動態精讀');
     dialog.innerHTML=toolbar(number,whole);root.append(dialog);
-    return mount(dialog,lessons,userId,mark,onClose,{whole,getMark,active,total:offset});
+    return mount(dialog,lessons,userId,mark,onClose,{whole,getMark,active,total:offset,fieldTotal});
   }catch(error){host.remove();throw error}
 }
-function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
+function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTotal}){
   const root=d.getRootNode(),$=sel=>d.querySelector(sel),btn=a=>$(`[data-action="${a}"]`);
   let chapter=0,ctx=lessons[0],switching=false,statusTimer;
   const {guide,analysis,article}=ctx;
   const key='edmund-reading-motion:'+userId+':'+(whole?'all':ctx.q.number)+':'+revision;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const main=$('main'),index=$('.ml-index span'),next=btn('next'),prev=btn('prev');
-  let current={route:'learn',pos:0},history=[],selected=null;
+  let current={route:'field',pos:0},history=[],selected=null,walk='field';
   let speed=1,animation=null,ready=false,auto=false,paused=false,timer,closed=false,resume=0;
   const warning='原圖 E 畫的是用放大鏡觀察植物，對應 identifying。下方保留原書對 E 的不同描述，應圈的仍是 C 和 D。';
   const original=[...analysis.supplementaryPages.slice(1),...lessons.flatMap(l=>l.pages)].flatMap(n=>{
@@ -82,13 +87,18 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
       note:n===59||n===60?warning:''}));
   });
   const lists={guide,source:original};
-  const list=()=>current.route==='learn'?ctx.scenes:lists[current.route]||[];
+  const isWalk=route=>route==='learn'||route==='field';
+  const steps=(lesson,route=walk)=>route==='field'?lesson.field:lesson.scenes;
+  const list=()=>isWalk(current.route)?steps(ctx,current.route):lists[current.route]||[];
   const scene=()=>list()[current.pos];
-  const boundary=step=>current.route==='learn'&&!ctx.scenes[current.pos+step]&&!!lessons[chapter+step];
+  const boundary=step=>isWalk(current.route)&&!list()[current.pos+step]&&!!lessons[chapter+step];
   const atEnd=()=>current.pos===list().length-1&&!boundary(1);
   const chapterAt=pos=>lessons.findLastIndex(l=>l.offset<=pos);
   try{resume=Number(localStorage.getItem(key))||0}catch{}
   if(!Number.isInteger(resume)||resume<0||resume>=total)resume=0;
+  let fieldResume=0;
+  try{fieldResume=Number(localStorage.getItem(key+':field1'))}catch{}
+  if(!Number.isInteger(fieldResume)||fieldResume<0||fieldResume>=fieldTotal)fieldResume=0;
   function stop(){
     clearTimeout(timer);animation?.stop();animation=null;
     paused=false;ready=false;
@@ -100,7 +110,7 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
     else if(ready)schedule();
     if(scene())reflect();
   }
-  const needsPick=()=>['quiz','seek'].includes(scene()?.mode)&&current.pick==null;
+  const needsPick=()=>['field','quiz','seek'].includes(scene()?.mode)&&current.pick==null;
   const hasMore=()=>main.scrollTop+main.clientHeight+3<main.scrollHeight;
   const indicateScroll=()=>{btn('more').hidden=!hasMore()};
   const resize=new ResizeObserver(indicateScroll);
@@ -125,7 +135,7 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
   }
   function reflect(){
     next.disabled=!ready||(!needsPick()&&atEnd());
-    const txt=needsPick()?'看解答':atEnd()?'已完成':boundary(1)?'下一題':'下一步';
+    const txt=needsPick()?(current.route==='field'?'看示範':'看解答'):atEnd()?'已完成':boundary(1)?'下一題':'下一步';
     next.querySelector('b').textContent=txt;
     next.setAttribute('aria-label',txt);
     btn('pause').innerHTML=icon(paused||ready&&!auto?'play':'pause');
@@ -136,12 +146,44 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
   }
   function choose(value){
     if(!needsPick()||!ready)return;
+    if(current.route==='field'){
+      // Optional predictions. Nothing here touches the practice form or its answers.
+      const selected=current.prediction??=[];
+      if(value>=0){
+        const found=selected.indexOf(value);
+        if(found<0){
+          // The two perspective phrases belong to separate sentences.
+          if(ctx.q.number===41){
+            const previous=selected.findIndex(v=>Math.floor(v/2)===Math.floor(value/2));
+            if(previous>=0)selected.splice(previous,1);
+          }
+          selected.push(value);
+        }else selected.splice(found,1);
+        if(selected.length<scene().count){
+          showPrediction();schedule();return;
+        }
+      }
+      current.pick=value<0?[-1]:selected.slice();
+      render(false,false,true);return;
+    }
     current.pick=value;
     render(false,true);
+  }
+  function showPrediction(){
+    const selected=current.prediction||[],counter=main.querySelector('.counter');
+    if(!counter)return;
+    counter.textContent=selected.length+' / '+scene().count;
+    for(const b of main.querySelectorAll('[data-field]')){
+      const rank=selected.indexOf(+b.dataset.field);
+      b.setAttribute('aria-pressed',String(rank>=0));
+      const order=b.querySelector('.order');
+      if(order)order.textContent=rank>=0?rank+1:'?';
+    }
   }
   function setPosition(){
     const {route,pos}=current;
     const n=list().length;
+    if(isWalk(route))walk=route;
     const nav=route==='paragraph'?'guide':route;
     d.dataset.route=route;
     if(whole){
@@ -152,13 +194,13 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
     const back=history.at(-1);
     btn('back').hidden=!back;
     if(back){
-      const name=back.route==='learn'?'返回圖解':back.route==='guide'?'返回逐句':'返回';
+      const name=back.route==='field'?'返回推理':back.route==='learn'?'返回圖解':back.route==='guide'?'返回逐句':'返回';
       btn('back').innerHTML=icon('back')+name;btn('back').setAttribute('aria-label',name);
     }
-    const posText=route==='learn'?pad(pos+1):route==='guide'?'L'+pad(pos+1):route==='source'?'P'+scene().page+'.'+scene().unit:route==='paper'?'Q'+ctx.q.number:'¶'+current.p;
-    index.textContent=posText+(route==='source'?'':n?' / '+pad(n):'');
-    const progress=route==='learn'?ctx.offset+pos:pos;
-    $('.rail div').style.width=(n?100*(progress+1)/(route==='learn'?total:n):100)+'%';
+    const posText=isWalk(route)?pad(pos+1):route==='guide'?'L'+pad(pos+1):route==='source'?'P'+scene().page+'.'+scene().unit:route==='paper'?'Q'+ctx.q.number:'¶'+current.p;
+    const progress=route==='field'?ctx.fieldOffset+pos:route==='learn'?ctx.offset+pos:pos;
+    index.textContent=whole&&route==='field'?pad(progress+1)+' / '+pad(fieldTotal):posText+(route==='source'?'':n?' / '+pad(n):'');
+    $('.rail div').style.width=(n?100*(progress+1)/(route==='field'?fieldTotal:route==='learn'?total:n):100)+'%';
     $('.transport').hidden=!n;
     next.hidden=prev.hidden=!n;
     btn('route').disabled=!n;
@@ -170,8 +212,17 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
       resume=progress;
       try{localStorage.setItem(key,String(progress))}catch{}
     }
+    if(route==='field'&&progress>0){
+      fieldResume=progress;
+      try{localStorage.setItem(key+':field1',String(progress))}catch{}
+    }
   }
-  function render(replay=false,instant=false){
+  function render(replay=false,instant=false,reveal=false){
+    const startY=reveal?main.scrollTop:0;
+    const positions=new Map();
+    if(reveal)for(const node of main.querySelectorAll('.event')){
+      positions.set(node.dataset.field,node.getBoundingClientRect());
+    }
     const old=main.querySelector('.en');
     const rect=old?.getBoundingClientRect();
     const last=!replay&&old?{text:old.textContent,x:rect.x,y:rect.y}:null;
@@ -197,33 +248,54 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
     main.dataset.scene=mode;
     const page=mode==='source'?control('route','選擇原書頁面','選頁 '+icon('down')):
       control('ref','讀本步原書解說',icon('book')+' p. '+e(s.page));
-    const saved=lessons[chapterAt(resume)];
-    const savedLabel=(whole?'Q'+saved.q.number+' · ':'')+pad(resume-saved.offset+1);
-    const remind=resume&&chapter===0&&current.pos===0&&current.route==='learn'?control('resume','上次進度 '+savedLabel,'上次 · '+savedLabel+' ↗'):'';
+    const field=mode==='field';
+    const saved=field?lessons.findLast(l=>l.fieldOffset<=fieldResume):lessons[chapterAt(resume)];
+    const savedLabel=(whole?'Q'+saved.q.number+' · ':'')+pad((field?fieldResume-saved.fieldOffset:resume-saved.offset)+1);
+    const remind=(field?fieldResume:resume)&&chapter===0&&current.pos===0&&isWalk(current.route)?control('resume','上次進度 '+savedLabel,'上次 · '+savedLabel+' ↗'):'';
     const type=note&&note.length>60?'long-note':'';
+    const section=field?e(name)+(list().length>1?' · '+(current.pos+1)+' / '+list().length:''): (['result','skill'].includes(mode)?'':e(name)+' <i></i> ')+tag[mode];
+    const study=current.route==='learn';
+    const refs=field?control('detail','查看相關分析','詳解 '+icon('next'))+control('evidence','閱讀相關原文',label(s.p)):
+      study?control('practice','試做相關的互動推理',icon('play')+'試一試'):'';
+    const body=field?fieldContent(ctx,s,current.pick):
+      (study?studyContent:contents)(ctx,s,current.pos,current.pick);
     main.innerHTML=`<article class="stage ${type}"><div class="heading"><div class="meta">
-      <button type="button" class="chapter" data-action="route">${['result','skill'].includes(mode)?'':e(name)+' <i></i> '}${tag[mode]} ${icon('down')}</button>${page}${remind}</div>
+      <button type="button" class="chapter" data-action="route">${section} ${icon('down')}</button>${refs}${page}${remind}</div>
       <h2 aria-live="polite">${e(title)}</h2></div>
-      <div class="center">${contents(ctx,s,current.pos,current.pick)}</div>
+      <div class="center">${body}</div>
       <div class="hint" role="status" ${needsPick()||!note?'hidden':''}>${icon('pin')}<div>${e(note)}</div></div></article>`;
     if(!article.dseTranslation&&s.en){
       main.querySelector('.quote').insertAdjacentHTML('beforeend','<small>翻譯暫未載入，請重新開啟試卷再試。</small>');
     }
-    main.scrollTop=0;
+    main.scrollTop=startY;
+    // A prediction near the bottom of a small screen can put the source out
+    // of view. Start the demonstration on the evidence, then reveal the note.
+    if(field&&reveal&&!reduced.matches&&main.scrollHeight>main.clientHeight+3){
+      const paper=main.querySelector('.canvas').getBoundingClientRect();
+      main.scrollTop=Math.max(0,Math.min(startY,main.scrollTop+paper.top-main.getBoundingClientRect().top-8));
+    }
     if(root.activeElement===next||root.activeElement===prev&&prev.disabled||!root.activeElement)main.focus({preventScroll:true});
     reflect();
-    main.querySelectorAll('[data-option]').forEach(b=>{if(needsPick())b.disabled=true});
-    animation=playScene(d,{speed,reduced:reduced.matches||instant,prior:last,section:oldChapter!==name,done(){
+    const choices=needsPick()?main.querySelectorAll('[data-option],[data-field]:enabled'):main.querySelectorAll('.review-proof');
+    choices.forEach(b=>b.disabled=true);
+    if(field&&!needsPick()){
+      main.querySelectorAll('.ending').forEach(b=>b.setAttribute('aria-hidden','true'));
+    }
+    if(field&&needsPick())showPrediction();
+    animation=playScene(d,{speed,reduced:reduced.matches||instant,prior:last,section:oldChapter!==name,positions,reveal,done(){
       if(closed)return;
       ready=true;paused=false;
-      if(needsPick())main.querySelectorAll('[data-option]').forEach(b=>b.disabled=false);
+      choices.forEach(b=>b.disabled=false);
+      if(reveal&&hasMore()){
+        main.scrollTo({top:main.scrollHeight,behavior:reduced.matches?'instant':'smooth'});
+      }
       reflect();indicateScroll();schedule();
     }});
   }
   // A question change keeps the same dialog, playback settings and automation.
   // Leave the current frame in place until the next question has its own mark.
-  async function enterQuestion(i,pos=0){
-    if(switching||!lessons[i]?.scenes[pos])return;
+  async function enterQuestion(i,pos=0,route=walk){
+    if(switching||!lessons[i]||!steps(lessons[i],route)[pos])return;
     const notice=$('.course-status');
     clearTimeout(timer);clearTimeout(statusTimer);
     switching=true;
@@ -251,7 +323,7 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
     notice.hidden=true;
     Object.assign(mark,nextMark);
     chapter=i;ctx=lessons[i];
-    current={route:'learn',pos};history=[];
+    current={route,pos};history=[];
     main.dataset.section='';
     render();main.focus({preventScroll:true});
   }
@@ -262,7 +334,7 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
     if(!continuous&&paused)setAuto(false);
     if(boundary(step)){
       const i=chapter+step;
-      return enterQuestion(i,step>0?0:lessons[i].scenes.length-1);
+      return enterQuestion(i,step>0?0:steps(lessons[i]).length-1);
     }
     if(!list()[current.pos+step])return;
     current={route:current.route,pos:current.pos+step};render();
@@ -288,7 +360,10 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
     if(wasRunning)animation.pause();
     clearTimeout(timer);
     selected=document.createElement('div');selected.className='chooser';
-    const rows=questions?lessons.map(({q,scenes},i)=>{
+    const allFields=!questions&&whole&&current.route==='field';
+    const rows=allFields?lessons.flatMap((lesson,k)=>lesson.field.map(({title},j)=>
+      `<button type="button" data-board="${k}" data-jump="${lesson.fieldOffset+j}" ${k===chapter&&j===current.pos?'aria-current="step"':''}><b>${pad(lesson.fieldOffset+j+1)} · Q${lesson.q.number}</b><span>${e(title)}</span></button>`)).join(''):questions?lessons.map((lesson,i)=>{
+      const {q}=lesson,scenes=steps(lesson);
       const group=({22:'Text 2',29:'Text 3',37:'Text 4',42:'Texts 2–4'})[q.number];
       return (group?'<h3>'+group+'</h3>':'')+
         `<button type="button" data-chapter="${i}" ${i===chapter?'aria-current="step"':''}><b>Q${q.number}</b><span>${e(scenes[0].title)}</span><small>${scenes.length} 步</small></button>`;
@@ -331,8 +406,14 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
       const i=+b.dataset.chapter;dismiss();setAuto(false);return enterQuestion(i);
     }
     if(b.hasAttribute('data-option'))return choose(+b.dataset.option);
+    if(b.hasAttribute('data-field'))return choose(+b.dataset.field);
+    if(b.hasAttribute('data-passage'))return go('paragraph',0,{p:+b.dataset.passage,terms:[b.dataset.terms]});
     if(b.hasAttribute('data-jump')){
-      const pos=+b.dataset.jump;dismiss();setAuto(false);current={route:current.route,pos};render();return;
+      const board=b.hasAttribute('data-board')?+b.dataset.board:null;
+      const pos=+b.dataset.jump-(board==null?0:lessons[board].fieldOffset);
+      dismiss();setAuto(false);
+      if(board!=null&&board!==chapter)return enterQuestion(board,pos,'field');
+      current={route:current.route,pos};render();return;
     }
     if(b.hasAttribute('data-line')){
       const p=current.p||scene().p;
@@ -344,6 +425,13 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
       case 'back':back();break;
       case 'more':readMore();break;
       case 'resume':{
+        if(current.route==='field'){
+          const i=lessons.findLastIndex(l=>l.fieldOffset<=fieldResume);
+          const pos=fieldResume-lessons[i].fieldOffset;
+          if(i===chapter)go('field',pos);
+          else{setAuto(false);enterQuestion(i,pos,'field')}
+          break;
+        }
         const i=chapterAt(resume);
         if(i===chapter)go('learn',resume-ctx.offset);
         else{setAuto(false);enterQuestion(i,resume-lessons[i].offset)}
@@ -359,17 +447,41 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total}){
       }
       case 'zh':b.setAttribute('aria-pressed',String(!d.classList.toggle('no-zh')));indicateScroll();break;
       case 'close':d.close();break;
-      case 'replay':delete current.pick;render(true);break;
+      case 'show-proof':{
+        setAuto(false);
+        if(ctx.q.number===38){
+          // Recreate the shuffled card positions before measuring their paths.
+          const picks=current.pick;
+          delete current.pick;render(true,true);current.pick=picks;
+        }
+        main.scrollTop=0;render(true,false,true);break;
+      }
+      case 'replay':delete current.pick;delete current.prediction;render(true);break;
       case 'pause':pause();break;
       case 'auto':setAuto(!auto);if(auto&&paused)pause();reflect();break;
-      case 'evidence':go('paragraph',0,{p:scene().p,terms:scene().mode==='seek'&&!needsPick()?scene().focus.slice(0,1):scene().focus});break;
+      case 'evidence':{
+        const s=scene();
+        const focus=s.mode==='seek'&&!needsPick()?s.focus.slice(0,1):s.mode==='field'&&needsPick()?[]:s.focus;
+        go('paragraph',0,{p:s.p,terms:focus});break;
+      }
       case 'ref':case 'source':{
         if(current.route==='source'){listSteps();break}
         if(history.at(-1)?.route==='source' && action==='source'){back();break}
         const page=scene()?.page||String(ctx.pages[0]);
         go('source',Math.max(0,original.findIndex(v=>v.page===String(expand(page)[0]))));break;
       }
-      case 'paper':case 'learn':case 'guide':{
+      case 'practice':{
+        const pos=studyAt(ctx,current.pos).stop;
+        if(history.at(-1)?.route==='field'&&history.at(-1).pos===pos){back();break}
+        setAuto(false);
+        history.push({...current,y:main.scrollTop});
+        current={route:'field',pos};render();break;
+      }
+      case 'detail':
+        if(history.at(-1)?.route==='learn'&&history.at(-1).pos===scene().detail)back();
+        else go('learn',scene().detail);
+        break;
+      case 'paper':case 'field':case 'learn':case 'guide':{
         if(action===current.route){if(scene())listSteps();break}
         if(history.at(-1)?.route===action){back();break}
         const paragraph=current.p||scene()?.p||(ctx.q.number<29?1:ctx.q.number<37?9:15);

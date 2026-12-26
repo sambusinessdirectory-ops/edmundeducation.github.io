@@ -86,7 +86,7 @@ export function createDeepAnalysisReader({ getReadingMark, onCourseClose, verify
     const status=$('[data-motion-status]');
     status.textContent='正在載入動態精讀…';
     try{
-      const {openReading}=await import('./reading-motion/player.mjs?v=20261226-b1all');
+      const {openReading}=await import('./reading-motion/player.mjs?v=20261227-b1evidence');
       if(!active())return;
       const owner=userId,item=article;
       const opened=await openReading({article,analysis:data,number:question.number,answers,userId,active,whole,
