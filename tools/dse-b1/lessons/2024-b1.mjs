@@ -1,0 +1,215 @@
+// Hong Kong hawkers. Text 3 uses paragraph indices 1–7. Text 4 uses 8–14.
+export default {
+  24: [
+    ["syntax","把 goods 放回賣東西的句子，哪一個原文字可換走？",
+      [[1,"selling cheap food and wares"],[1,"from stalls and street carts"]],
+      ["stalls","wares","carts"],1,
+      "先找 selling 的受詞。and 把 food 和另一類出售的貨品並列，from 後的攤檔和手推車則交代售賣地點或工具。","wares"]
+  ],
+  25: [
+    ["contrast","唐伯在哪裏學做麵粉公仔？先找 learnt 所屬的地點。",
+      [[2,"selling his flour dolls in Hong Kong"],[2,"learnt the thousand-year-old craft"],[2,"in his native village in Fujian province"]],
+      ["Hong Kong","Causeway Bay","His native village in Fujian province"],2,
+      "分開賣公仔和學手藝兩個動作。香港是售賣地，題目問學藝地點。保留村落和省份，答案就夠具體。","In his native village in Fujian province."]
+  ],
+  26: [
+    ["eliminate","第 2 至 4 段中，哪一項沒有提及？",
+      [[2,"thousand-year-old craft"],[3,"children today are not interested in buying his goods"],[4,"Paterson Street, Causeway Bay"]],
+      ["A. children’s interests","B. Uncle Tang’s children","C. where Uncle Tang works","D. the age of Uncle Tang’s craft"],1,
+      "逐一刪去有證據的手藝歷史、兒童興趣和擺賣地點。children today 泛指今天的小朋友，加上 Uncle Tang’s 就多了親屬關係。","B. Uncle Tang’s children"]
+  ],
+  27: [
+    ["trace","把 them 代回 repairing them，何伯修理的是甚麼？",
+      [[6,"umbrellas were considered luxury items"],[6,"earn a living repairing them"]],
+      ["umbrellas","people","the 1950s"],0,
+      "them 要接複數先行詞，也要符合 repair 的意思。luxury items 描述當年雨傘的價值，答案宜直接寫物件名稱。","umbrellas"]
+  ],
+  28: [
+    ["contrast","哪一個原文詞組表示 wasteful attitude？",
+      [[6,"throw-away culture"],[6,"should be replaced by"],[6,"repair and restore"]],
+      ["repair and restore","luxury items","throw-away culture"],2,
+      "用 replaced by 分開舊習慣和何伯的建議。題目找浪費的態度，取舊習慣的整個名詞詞組，保留連字號。","throw-away culture"]
+  ],
+  29: [
+    ["infer","何伯離開後，Peel Street will never be the same 暗示甚麼？",
+      [[5,"over 60 years on Peel Street"],[6,"until he dies"],[6,"Peel Street will never be the same"]],
+      ["A. It would be safer.","B. It would be widened.","C. It would attract more tourists.","D. It would have a different character."],3,
+      "六十多年把人和街道連在一起。少了何伯，街道便失去原有特色。其餘選項都要額外假設安全、道路工程或旅客數目的變化。","D. Peel Street would have a different character."]
+  ],
+  30: [
+    ["syntax","梁伯為何已毋須工作？略過破折號內的補充，接回 who。",
+      [[7,"he has three children"],[7,"all are successful doctors and pharmacists"],[7,"who support him financially"]],
+      ["子女在經濟上供養他","子女每天替他開檔","他自己當過醫生"],0,
+      "把 three children 直接接到 who support him financially。子女的職業只作補充，供養他才是解釋。別漏掉 financially。","Because his three children support him financially."]
+  ],
+  31: [
+    ["match","(i) 哪句話最能概括唐伯面對的生意轉變？",
+      [[3,"Even with the added variety"],[3,"not interested in buying his goods"],[3,"mobile devices"]],
+      ["B. He wants people to have broken things fixed.","C. Children these days don’t want to buy what he sells.","D. He found out that earning a living was very difficult."],1,
+      "用 children today 對應 children these days，再把 not interested in buying 換成 don’t want to buy。增加玩具種類也未能挽回孩子的興趣。","(i) C — Uncle Tang"],
+    ["contrast","(ii) 何伯希望人們換掉的是甚麼？選最符合他立場的一句。",
+      [[6,"throw-away culture"],[6,"replaced by an attitude of repair and restore"]],
+      ["A. He wants people to replace broken things.","B. He wants people to have broken things fixed."],1,
+      "原文 replaced 的對象是隨手丟棄的習慣。對於壞掉的物件，何伯提倡修好再用。A 把「取代」放在錯誤的對象上。","(ii) B — Uncle Ho"],
+    ["match","(iii) 梁伯年輕時從學藝中體會到甚麼？",
+      [[7,"As a teen"],[7,"learnt that earning a living was hard work"]],
+      ["D. He found out that earning a living was very difficult.","A. He wants people to replace broken things.","C. Children these days don’t want to buy what he sells."],0,
+      "learnt that 換成 found out that，hard work 對應 very difficult。別讓今天子女供養的情況蓋過當年的體會。A 沒有合適人選。","(iii) D — Uncle Leung. A is unused."]
+  ],
+  32: [
+    ["scope","文章三分別介紹三位小販的經歷，屬於哪種文體？",
+      [[1,"Three hawkers talk about their experiences"],[2,"since 1978"],[5,"over 60 years"],[7,"As a child"]],
+      ["B. A book review","C. An advertisement","A. A profile","D. A career advice column"],2,
+      "先讀開首的寫作目的，再看三人的入行背景和個人經歷。提及職業和價格仍是人物資料，全文沒有招徠顧客或指導求職。","A. A profile"]
+  ],
+  33: [
+    ["cloze","政府擔心擠塞、衛生和安全，it introduced 後應接哪項措施？",
+      [[8,"in the 1970s"],[8,"took steps to limit hawking"],[8,"due to worries about hygiene, safety and street congestion"]],
+      ["steps to limit hawking","worries about hygiene","a programme to buy back licences"],0,
+      "Because 已交代原因，主句要補政府採取的行動。introduced 已是動詞，從 steps 開始取詞組。回購牌照是 2013 年的政策。","steps to limit hawking"]
+  ],
+  34: [
+    ["claim","(i) 香港的小販活動將來有可能消失嗎？",
+      [[8,"hawking may cease to exist"]],
+      ["T","F","NG"],0,
+      "同時核對動詞和肯定程度。cease to exist 與 disappear 同義，兩邊都用 may 表示可能，沒有斷言一定消失。","(i) True"],
+    ["contrast","(ii) 小販數目增加了嗎？",
+      [[8,"reduced the number of legal hawkers"],[8,"from 50,000 in 1974 to about 6,000 today"]],
+      ["T","F","NG"],1,
+      "按 from 和 to 讀出起點及終點。合法小販從五萬人減至約六千人，變化方向與 increased 相反。","(ii) False"],
+    ["claim","(iii) 政府有政策向小販買回牌照嗎？",
+      [[8,"In 2013"],[8,"a programme to buy back licences"]],
+      ["T","F","NG"],0,
+      "把政策動詞 purchase 換回 buy，再核對買家。the city 推出回購計劃，買回牌照的方向與題目相同。","(iii) True"],
+    ["scope","(iv) 世界許多城市都把小販活動視為旅遊賣點嗎？",
+      [[8,"depriving Hong Kong of an iconic tourist attraction"]],
+      ["T","F","NG"],2,
+      "文章只談香港會失去一項旅遊特色。題目把範圍擴大至世界多個城市，第一段沒有比較其他城市，無法判斷。","(iv) Not Given"]
+  ],
+  35: [
+    ["cloze","(i) 在第 2 段找一字代替 existing，形容現行政策。",
+      [[9,"The current hawker policy"]],
+      ["current","legal","necessary"],0,
+      "空格要描述目前存在的政策。current 作形容詞有「現行」的意思，legal 則說明是否合法。","current"],
+    ["cloze","(ii) 第 3 段哪個原文字放在 larger numbers 前，表示 attract？",
+      [[10,"could draw larger numbers"]],
+      ["pose","enforced","draw"],2,
+      "把 larger numbers 理解成更多人。代回 could attract larger numbers，便能鎖定 draw 的「吸引」義，保留動詞原形。","draw"],
+    ["cloze","(iii) 第 3 段哪個字形容政策更嚴厲，等同 harsher？",
+      [[10,"tighter policies"]],
+      ["larger","tighter","nearby"],1,
+      "先找 policies 前的修飾語。harsher 帶比較級，tighter 也保留「更」的程度。larger 修飾人數。","tighter"]
+  ],
+  36: [
+    ["match","(i) 1950 年代的攤檔集中在哪裏？補上 crowded, working-class ___。",
+      [[10,"In the 1950s"],[10,"high-density, low-income districts"]],
+      ["districts","stalls","officials"],0,
+      "把 crowded 配 high-density，再把 working-class 配 low-income 的語境。兩組修飾語後面的複數地點名詞可直接移到空格。","districts"],
+    ["syntax","(ii) The government ___ that ...，哪個動詞帶出政府的看法？",
+      [[10,"City officials believed there were many hawkers who operated without licences"]],
+      ["regulated","enforced","believed"],2,
+      "把 government 對應 City officials。that 後說很多小販無牌經營，官員當時相信這情況存在。填入表達看法的過去式動詞。","believed"],
+    ["syntax","(iii) regulations for ___，當年誰需要受到規管？",
+      [[10,"hawkers needed to be regulated"],[10,"a licensing system"]],
+      ["licences","hawkers","districts"],1,
+      "把被動句 X needed to be regulated 換成 regulations for X。牌照制度是規管方法，空格要填受到規管的人。","hawkers"],
+    ["contrast","(iv) 到 1970 年代，政府視擺賣為哪一類活動？",
+      [[10,"By the 1970s"],[10,"no longer viewed as a 'welfare' activity"],[10,"a commercial one"]],
+      ["welfare","residential","commercial"],2,
+      "沿 no longer 找被放棄的舊觀點，再把 one 還原成 activity。空格須寫當時的新看法。","commercial"],
+    ["trace","(v) a threat to the safety of ___，哪群人的安全受到威脅？",
+      [[10,"For residents living nearby"],[10,"hazards relating to hygiene and fire risks"]],
+      ["residents","shopkeepers","officials"],0,
+      "先從 hygiene 和 fire risks 鎖定句子，再回到 For 後找受影響的人。店主的憂慮在下一句，涉及競爭。","residents"],
+    ["infer","(vi) 小販毋須付租，店主會覺得競爭怎樣？找原文一字。",
+      [[10,"unfair competition"],[10,"because hawkers do not have to pay rent"]],
+      ["commercial","unfair","tighter"],1,
+      "用免租這個原因定位。原文以形容詞修飾 competition，摘要改為 competition is ___，形容詞位置改變，詞形照舊。","unfair"]
+  ],
+  37: [
+    ["cloze","(i) do not take part in the day-to-day ___，持牌人沒有參與甚麼？",
+      [[11,"not involved in the business at all"],[11,"the real hawkers"]],
+      ["salary","law","business"],2,
+      "take part in 等於 be involved in。兩句都是否定句，沿着原文 in 後找名詞。salary 是助手的報酬。","business"],
+    ["syntax","(ii) 持牌人須在場，the ___ states that ... 要填哪一字？",
+      [[11,"by law"],[11,"the licence holder must be present"]],
+      ["law","business","stall"],0,
+      "must be present 對應 has to be at the stall。原文用 by law 交代規定的來源，摘要把 law 提到句首作主語。","law"],
+    ["cloze","(iii) unable to legally ___ a licence，助手做不到甚麼？",
+      [[11,"cannot obtain their own licences"]],
+      ["return","obtain","transfer"],1,
+      "cannot 對應 are unable to，legally 是副詞。移回原句檢查動詞和 licences 的搭配，再填動詞原形。","obtain"]
+  ],
+  38: [
+    ["contrast","(i) 回購牌照的目的是紓緩街道擠塞嗎？",
+      [[12,"The aim was to decongest"],[12,"However, it killed off hawker streets catering to locals instead"]],
+      ["T","F","NG"],0,
+      "題目指定 aim。decongest 即令街道沒那麼擠塞。However 後面交代實際後果，結果偏離目標仍可確認原意。","(i) True"],
+    ["scope","(ii) 能否確定花園街火災中有小販喪生？",
+      [[12,"a deadly fire on Fa Yuen Street"]],
+      ["T","F","NG"],2,
+      "deadly 說明火災致命，句中沒有指出死者職業。即使火災與小販政策有關，也不能由此判斷死者身分。","(ii) Not Given"],
+    ["claim","(iii) 政府完全沒有考慮再發新牌照嗎？",
+      [[13,"considering issuing new hawking licences"],[13,"extremely hard to find such spots"]],
+      ["T","F","NG"],1,
+      "is considering 與 is not thinking about 方向相反。難找合適地點是實施上的困難，政府仍在考慮發牌。","(iii) False"]
+  ],
+  39: [
+    ["trace","Lee Tai-wing 說 we’ll shrink in numbers，we 包括哪些人？",
+      [[14,"Veteran hawker Lee Tai-wing"],[14,"we'll shrink in numbers"],[14,"Without hawkers"]],
+      ["食環署人員","小販","附近居民"],1,
+      "先核對引號內的說話者是資深小販，再看他接着討論哪群人會否消失。we 是他代表的整個群體。","Hawkers."]
+  ],
+  40: [
+    ["match","(i) Lee Tai-wing 樂觀之餘，仍然承認哪個轉變？",
+      [[14,"we'll shrink in numbers"],[14,"will we disappear altogether? I don't think so"]],
+      ["B. Our number will continue to get smaller.","D. Hawking was still welfare in the 1970s.","A. There is no intention to destroy hawking."],0,
+      "把數量減少和完全消失分開。Lee 承認前者，否定後者。因此 get smaller 與樂觀的態度可以同時成立。","(i) B — Lee Tai-wing"],
+    ["infer","(ii) Wong Tai-ming 當助手，哪句最能概括他如何謀生？",
+      [[11,"cannot obtain their own licences"],[11,"It's a business arrangement"],[11,"work as their assistants and get a salary"]],
+      ["B. Our number will continue to get smaller.","A. There is no intention to destroy hawking.","C. I can still make a living as an assistant."],2,
+      "先看助手難以自行領牌的背景，再找 Wong 本人的說法。get a salary 支持 make a living。想領牌是選項對處境的推斷。","(ii) C — Wong Tai-ming"],
+    ["eliminate","(iii) 食物及衞生局官員如何看待小販文化？留意引語的署名。",
+      [[9,"cultural significance of hawking"],[9,"not trying to kill it off"],[9,"an official of the Food and Health Bureau"],[10,"no longer viewed as a 'welfare' activity"]],
+      ["E. Balance legal hawking and hygiene.","A. We value hawker culture and have no intention to destroy it.","D. Hawking was still welfare in the 1970s."],1,
+      "recognise 和 not trying to kill it off 同時支持 A。平衡衞生是食環署發言人的說法，已作例子。D 與 no longer 相反。","(iii) A — Food and Health Bureau official. D is unused."]
+  ],
+  41: [
+    ["scope","(i) 第 1 段由五萬寫到六千，哪個標題涵蓋整段？",
+      [[8,"reduced the number of legal hawkers"],[8,"further shrinking the numbers"],[8,"hawking may cease to exist"]],
+      ["B. Buying back","E. More restrictions","G. Decreasing number of hawkers"],2,
+      "沿數字下降、繼續萎縮、可能消失這條線讀。回購和限制都是成因，下降趨勢才貫穿整段。","(i) G — Decreasing number of hawkers"],
+    ["order","(ii) 第 3 段的政策如何演變？按時序排列，找出主題。",
+      [[10,"enforced a licensing system"],[10,"By the 1970s"],[10,"tighter policies"],[10,"a recent government paper"]],
+      ["近期文件列出阻街等風險","1950 年代推行發牌制度","1970 年代關注風險，收緊管制"],[1,2,0],
+      "把發牌制度、收緊政策及相關憂慮串起來。tighter policies 是比較級，正好對應標題中的 More。","(ii) E — More restrictions"],
+    ["contrast","(iii) 第 4 段的法律規定與實際經營有甚麼落差？選最合適標題。",
+      [[11,"the licence holder must be present"],[11,"some are not involved in the business at all"],[11,"many 'assistants' are the real hawkers"]],
+      ["C. An illegal trade","F. Being hopeful","A. New sites?"],0,
+      "先看持牌人必須在場的規定，再看部分持牌人完全沒有參與。標題抓住這種違規情況，並非所有助手都違法。","(iii) C — An illegal trade"],
+    ["scope","(iv) 第 5 段用 HK$120,000 引出哪項政策？",
+      [[12,"offered lump sums of HK$120,000"],[12,"return their licences"],[12,"The aim was to decongest"]],
+      ["G. Decreasing number of hawkers","B. Buying back","E. More restrictions"],1,
+      "政府付錢，小販交還牌照。這一段集中說明回購計劃的做法、目的和後果，比只說小販數目減少更具體。","(iv) B — Buying back"],
+    ["match","(v) 第 6 段哪個標題連得起 locations、spots 和 land？",
+      [[13,"suitable locations for hawker markets"],[13,"hard to find such spots"],[13,"tight land issues"]],
+      ["A. New sites?","B. Buying back","C. An illegal trade"],0,
+      "locations 和 spots 都是地點，土地緊張解釋選址困難。標題的問號保留了能否找到合適地方的不確定性。","(v) A — New sites?"],
+    ["contrast","(vi) 第 7 段雖然承認數目會減，作者怎樣概括 Lee 的態度？",
+      [[14,"remains optimistic"],[14,"will we disappear altogether? I don't think so"]],
+      ["G. Decreasing number of hawkers","E. More restrictions","F. Being hopeful"],2,
+      "把 but 後的反問和回答放在一起。Lee 相信小販會繼續存在，這與段首 optimistic 呼應，決定整段的語氣。","(vi) F — Being hopeful"]
+  ],
+  42: [
+    ["claim","若支持保留小販，哪一項理由可由文章四直接引證？",
+      [[8,"an iconic tourist attraction"],[9,"recognise the cultural significance of hawking"]],
+      ["小販一定比商店便宜","小販活動具有文化意義","所有旅客都會光顧小販"],1,
+      "先表明立場，再從文章四選一項支持理由。官員直接承認文化價值。旅遊特色也是可用理由，卻不足以推斷所有旅客都光顧。",
+      "Yes. Hawking should be preserved because the government recognises its cultural significance."],
+    ["scope","換個立場。若反對保留街頭小販，哪項證據能支持這個看法？",
+      [[10,"For residents living nearby"],[10,"might cause obstruction"],[10,"hazards relating to hygiene and fire risks"]],
+      ["Street stalls may obstruct residents.","Every stall causes a fire.","Residents all object to hawking."],0,
+      "開放題可選不同立場。選一項文本中的風險，保留 might 的可能性。不要把風險誇大為每個攤檔都會造成的結果。考試只需選一方。",
+      "No. On-street hawking may obstruct people who live nearby."]
+  ]
+};

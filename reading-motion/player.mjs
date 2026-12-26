@@ -1,22 +1,27 @@
 import {revision} from './revision.mjs?v=1';
 import {prepare,blocks,expand,label} from './course.mjs?v=1';
-import {e,pad,icon,brand,tag,contents,paragraph,paper} from './view.mjs?v=2';
-import {playScene} from './motion.mjs?v=3';
-import {fieldScenes,fieldContent} from './field.mjs?v=2';
+import {e,pad,icon,brand,tag,contents,paragraph,paper} from './view.mjs?v=3';
+import {playScene} from './motion.mjs?v=4';
+import {fieldScenes,fieldContent} from './field.mjs?v=3';
 import {studyAt,studyContent} from './study.mjs?v=1';
 import {issueMark,protect} from '../ielts-chart-teaching/motion-watermark.mjs?v=3';
 
-let cached;
-async function loadCourse(){
-  if(cached)return cached;
+import {sectionLessons,cite,bookPages,sourceContent} from './library.mjs?v=1';
+import {activity,stepContent} from './studio.mjs?v=1';
+import {revisions} from './sections.mjs?v=1';
+
+const cache=new Map();
+async function loadCourse(revision){
+  if(!revision)throw Error('Unknown course');
+  if(cache.has(revision))return cache.get(revision);
   const response=await fetch('https://edmund-dse-reading-motion.edmundeducation.workers.dev/v1/'+revision+'.json',
     {credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(20000)});
   if(!response.ok)throw Error('Lesson data unavailable');
   const body=await response.arrayBuffer();
   const digest=new Uint8Array(await crypto.subtle.digest('SHA-256',body));
   if([...digest].map(v=>v.toString(16).padStart(2,'0')).join('')!==revision)throw Error('Lesson data changed');
-  cached=JSON.parse(new TextDecoder().decode(body));
-  return cached;
+  const course=JSON.parse(new TextDecoder().decode(body));
+  cache.set(revision,course);return course;
 }
 function style(root,url){
   return new Promise((resolve,reject)=>{
@@ -27,7 +32,7 @@ function style(root,url){
 }
 const actions={field:'互動推理',learn:'逐題圖解',guide:'逐句細讀',paper:'原題對照',source:'原書精讀'};
 const control=(key,description,content)=>`<button type="button" data-action="${key}" aria-label="${description}" title="${description}">${content}</button>`;
-const toolbar=(number,whole)=>`<header><div class="brand">${brand}<span>DSE<span class="wide"> READING</span></span><b>2025 B1</b>
+const toolbar=(number,whole,name)=>`<header><div class="brand">${brand}<span>DSE<span class="wide"> READING</span></span><b>${e(name)}</b>
   ${whole?control('questions','選擇題目','<span class="qid"></span><span class="pick-label">選題</span>'+icon('down')):`<span class="qid">Q${number}</span>`}</div>
   <div class="actions">${control('zh','顯示或隱藏中文翻譯','譯')}${control('expand','切換全屏',icon('expand'))}${control('close','返回閱讀',icon('close'))}</div></header>
   <nav aria-label="研讀模式">${Object.entries(actions).map(([k,v],i)=>control(k,v,`<small>0${i+1}</small>${v}`)).join('')}</nav>
@@ -44,14 +49,18 @@ export async function openReading({article,analysis,number,userId,answers,ticket
   host.dataset.readingMotion='';
   document.body.append(host);
   try{
-    const [course]=await Promise.all([loadCourse(),style(root,'./player.css?v=2'),style(root,'./field.css?v=2'),style(root,'../ielts-chart-teaching/motion-watermark.css?v=2')]);
+    const pilot=article.id==='dse-2025-b1';
+    const name=article.year+' '+article.section;
+    const issue=pilot?revision:revisions[article.id];
+    const [course]=await Promise.all([loadCourse(issue),style(root,'./player.css?v=2'),style(root,'./field.css?v=2'),style(root,'./studio.css?v=1'),style(root,'../ielts-chart-teaching/motion-watermark.css?v=2')]);
     if(!active()){host.remove();return null}
     const numbers=whole?article.questions.map(q=>q.number):[number];
     let offset=0,fieldTotal=0;
+    const prepareNumber=pilot?n=>prepare({article,analysis,course,number:n}):sectionLessons({article,analysis,course});
     const lessons=numbers.map(n=>{
-      const lesson={...prepare({article,analysis,course,number:n}),answers,offset};
+      const lesson={...prepareNumber(n),answers,offset};
       offset+=lesson.scenes.length;
-      lesson.field=fieldScenes(lesson);
+      if(pilot)lesson.field=fieldScenes(lesson);
       lesson.fieldOffset=fieldTotal;
       fieldTotal+=lesson.field.length;
       return lesson;
@@ -59,33 +68,29 @@ export async function openReading({article,analysis,number,userId,answers,ticket
     // Keep a separate, verified playback code for each visited question in this opening.
     const marks=new Map();
     async function getMark(n){
-      if(!marks.has(n))marks.set(n,await issueMark(()=>ticket(n),'25B1-Q'+n));
+      if(!marks.has(n))marks.set(n,await issueMark(()=>ticket(n),String(article.year).slice(-2)+article.section+'-Q'+n));
       return marks.get(n);
     }
     const mark={...await getMark(numbers[0])};
     if(!active()){host.remove();return null}
     const dialog=document.createElement('dialog');
     dialog.className='reader';
-    dialog.setAttribute('aria-label',whole?'2025 B1 · 完整動態精讀':'2025 B1 · 第 '+number+' 題動態精讀');
-    dialog.innerHTML=toolbar(number,whole);root.append(dialog);
-    return mount(dialog,lessons,userId,mark,onClose,{whole,getMark,active,total:offset,fieldTotal});
+    dialog.setAttribute('aria-label',name+(whole?' · 完整動態精讀':' · 第 '+number+' 題動態精讀'));
+    dialog.innerHTML=toolbar(number,whole,name);root.append(dialog);
+    return mount(dialog,lessons,userId,mark,onClose,{whole,getMark,active,total:offset,fieldTotal,issue,knownMark:n=>marks.get(n)});
   }catch(error){host.remove();throw error}
 }
-function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTotal}){
+function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTotal,issue,knownMark}){
   const root=d.getRootNode(),$=sel=>d.querySelector(sel),btn=a=>$(`[data-action="${a}"]`);
   let chapter=0,ctx=lessons[0],switching=false,statusTimer;
   const {guide,analysis,article}=ctx;
-  const key='edmund-reading-motion:'+userId+':'+(whole?'all':ctx.q.number)+':'+revision;
+  const key='edmund-reading-motion:'+userId+':'+(whole?'all':ctx.q.number)+':'+issue;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const main=$('main'),index=$('.ml-index span'),next=btn('next'),prev=btn('prev');
   let current={route:'field',pos:0},history=[],selected=null,walk='field';
   let speed=1,animation=null,ready=false,auto=false,paused=false,timer,closed=false,resume=0;
-  const warning='原圖 E 畫的是用放大鏡觀察植物，對應 identifying。下方保留原書對 E 的不同描述，應圈的仍是 C 和 D。';
-  const original=[...analysis.supplementaryPages.slice(1),...lessons.flatMap(l=>l.pages)].flatMap(n=>{
-    const parts=blocks(analysis.pages[n-1]);
-    return parts.map((group,i)=>({mode:'source',title:`原書第 ${n} 頁`,page:String(n),group,unit:i+1,count:parts.length,
-      note:n===59||n===60?warning:''}));
-  });
+  const original=bookPages(analysis,lessons,whole);
+  const location=p=>ctx.series?cite(article,p):label(p);
   const lists={guide,source:original};
   const isWalk=route=>route==='learn'||route==='field';
   const steps=(lesson,route=walk)=>route==='field'?lesson.field:lesson.scenes;
@@ -153,7 +158,7 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTo
         const found=selected.indexOf(value);
         if(found<0){
           // The two perspective phrases belong to separate sentences.
-          if(ctx.q.number===41){
+          if(!ctx.series&&ctx.q.number===41){
             const previous=selected.findIndex(v=>Math.floor(v/2)===Math.floor(value/2));
             if(previous>=0)selected.splice(previous,1);
           }
@@ -243,7 +248,7 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTo
     }
     const {mode,title}=s;
     const note=mode==='seek'?s.note.split('~')[Math.max(0,current.pick||0)]:s.note;
-    const name=mode==='source'?`第 ${s.unit} / ${s.count} 節`:s.section||label(s.p);
+    const name=mode==='source'?`第 ${s.unit} / ${s.count} 節`:s.section||location(s.p);
     main.dataset.section=name;
     main.dataset.scene=mode;
     const page=mode==='source'?control('route','選擇原書頁面','選頁 '+icon('down')):
@@ -253,18 +258,19 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTo
     const savedLabel=(whole?'Q'+saved.q.number+' · ':'')+pad((field?fieldResume-saved.fieldOffset:resume-saved.offset)+1);
     const remind=(field?fieldResume:resume)&&chapter===0&&current.pos===0&&isWalk(current.route)?control('resume','上次進度 '+savedLabel,'上次 · '+savedLabel+' ↗'):'';
     const type=note&&note.length>60?'long-note':'';
-    const section=field?e(name)+(list().length>1?' · '+(current.pos+1)+' / '+list().length:''): (['result','skill'].includes(mode)?'':e(name)+' <i></i> ')+tag[mode];
+    const section=field?e(name)+(list().length>1?' · '+(current.pos+1)+' / '+list().length:''): (['result','skill'].includes(mode)?'':e(name)+' <i></i> ')+(tag[mode]||({spot:'原文取證',bridge:'由證據到答案',summary:'核對答案'})[mode]||'圖解');
     const study=current.route==='learn';
-    const refs=field?control('detail','查看相關分析','詳解 '+icon('next'))+control('evidence','閱讀相關原文',label(s.p)):
+    const refs=field?control('detail','查看相關分析','詳解 '+icon('next'))+control('evidence','閱讀相關原文',location(s.p)):
       study?control('practice','試做相關的互動推理',icon('play')+'試一試'):'';
-    const body=field?fieldContent(ctx,s,current.pick):
-      (study?studyContent:contents)(ctx,s,current.pos,current.pick);
+    const body=mode==='source'?sourceContent(ctx,s):
+      ctx.series?(field?activity(ctx,s,current.pick):stepContent(ctx,s)):
+      field?fieldContent(ctx,s,current.pick):(study?studyContent:contents)(ctx,s,current.pos,current.pick);
     main.innerHTML=`<article class="stage ${type}"><div class="heading"><div class="meta">
       <button type="button" class="chapter" data-action="route">${section} ${icon('down')}</button>${refs}${page}${remind}</div>
       <h2 aria-live="polite">${e(title)}</h2></div>
       <div class="center">${body}</div>
       <div class="hint" role="status" ${needsPick()||!note?'hidden':''}>${icon('pin')}<div>${e(note)}</div></div></article>`;
-    if(!article.dseTranslation&&s.en){
+    if(!article.dseTranslation&&s.en&&main.querySelector('.quote')){
       main.querySelector('.quote').insertAdjacentHTML('beforeend','<small>翻譯暫未載入，請重新開啟試卷再試。</small>');
     }
     main.scrollTop=startY;
@@ -294,8 +300,8 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTo
   }
   // A question change keeps the same dialog, playback settings and automation.
   // Leave the current frame in place until the next question has its own mark.
-  async function enterQuestion(i,pos=0,route=walk){
-    if(switching||!lessons[i]||!steps(lessons[i],route)[pos])return;
+  async function enterQuestion(i,pos=0,route=walk,readingBook=false){
+    if(switching||!lessons[i]||!(readingBook?original:steps(lessons[i],route))[pos])return;
     const notice=$('.course-status');
     clearTimeout(timer);clearTimeout(statusTimer);
     switching=true;
@@ -323,7 +329,8 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTo
     notice.hidden=true;
     Object.assign(mark,nextMark);
     chapter=i;ctx=lessons[i];
-    current={route,pos};history=[];
+    current={route,pos};
+    if(!readingBook)history=[];
     main.dataset.section='';
     render();main.focus({preventScroll:true});
   }
@@ -337,21 +344,34 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTo
       return enterQuestion(i,step>0?0:steps(lessons[i]).length-1);
     }
     if(!list()[current.pos+step])return;
+    if(current.route==='source'&&whole){
+      const destination=original[current.pos+step];
+      if(destination.number&&destination.number!==ctx.q.number)return crossBook(destination.number,current.pos+step);
+    }
     current={route:current.route,pos:current.pos+step};render();
+  }
+  async function crossBook(n,pos){
+    const i=lessons.findIndex(l=>l.q.number===n);
+    if(i>=0)await enterQuestion(i,pos,'source',true);
   }
   function go(route,pos=0,opts={}){
     setAuto(false);
     if(current.route!==route){
       const found=history.findLastIndex(item=>item.route===route);
       if(found>=0)history=history.slice(0,found);
-      else history.push({...current,y:main.scrollTop});
+      else history.push({...current,y:main.scrollTop,chapter});
     }
     current={route,pos,...opts};render();
   }
   function back(){
     if(!history.length)return;
     setAuto(false);
-    current=history.pop();render(false,true);
+    current=history.pop();
+    if(current.chapter!==chapter){
+      chapter=current.chapter;ctx=lessons[chapter];
+      Object.assign(mark,knownMark(ctx.q.number));
+    }
+    render(false,true);
     main.scrollTop=current.y||0;
   }
   function listSteps(questions=false){
@@ -364,13 +384,13 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTo
     const rows=allFields?lessons.flatMap((lesson,k)=>lesson.field.map(({title},j)=>
       `<button type="button" data-board="${k}" data-jump="${lesson.fieldOffset+j}" ${k===chapter&&j===current.pos?'aria-current="step"':''}><b>${pad(lesson.fieldOffset+j+1)} · Q${lesson.q.number}</b><span>${e(title)}</span></button>`)).join(''):questions?lessons.map((lesson,i)=>{
       const {q}=lesson,scenes=steps(lesson);
-      const group=({22:'Text 2',29:'Text 3',37:'Text 4',42:'Texts 2–4'})[q.number];
+      const group=ctx.series?'':({22:'Text 2',29:'Text 3',37:'Text 4',42:'Texts 2–4'})[q.number];
       return (group?'<h3>'+group+'</h3>':'')+
         `<button type="button" data-chapter="${i}" ${i===chapter?'aria-current="step"':''}><b>Q${q.number}</b><span>${e(scenes[0].title)}</span><small>${scenes.length} 步</small></button>`;
     }).join(''):list().map((item,i)=>{
       if(item.mode==='source'&&item.unit>1)return '';
-      const ref=item.mode==='source'?'p. '+item.page:item.mode==='map'||item.mode==='line'?label(item.p):pad(i+1);
-      const line=item.mode==='source'?(item.group[0]?.runs.map(r=>r.text).join('')||'').slice(0,64):item.title;
+      const ref=item.mode==='source'?'p. '+item.page:item.mode==='map'||item.mode==='line'?location(item.p):pad(i+1);
+      const line=item.mode==='source'?item.section+' · '+(item.group[0]?.runs.map(r=>r.text).join('')||item.title).slice(0,64):item.short||item.title;
       const active=item.mode==='source'?item.page===scene().page:i===current.pos;
       return `<button type="button" data-jump="${i}" class="${item.mode==='map'?'book-title':''}" ${active?'aria-current="step"':''}><b>${e(ref)}</b><span>${e(line)}</span></button>`;
     }).join('');
@@ -407,12 +427,15 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTo
     }
     if(b.hasAttribute('data-option'))return choose(+b.dataset.option);
     if(b.hasAttribute('data-field'))return choose(+b.dataset.field);
-    if(b.hasAttribute('data-passage'))return go('paragraph',0,{p:+b.dataset.passage,terms:[b.dataset.terms]});
+    if(b.hasAttribute('data-example'))return go('field',+b.dataset.example);
+    if(b.hasAttribute('data-spot'))return go('learn',+b.dataset.spot);
+    if(b.hasAttribute('data-passage'))return go('paragraph',0,{p:+b.dataset.passage,terms:b.dataset.terms?[b.dataset.terms]:[]});
     if(b.hasAttribute('data-jump')){
       const board=b.hasAttribute('data-board')?+b.dataset.board:null;
       const pos=+b.dataset.jump-(board==null?0:lessons[board].fieldOffset);
       dismiss();setAuto(false);
       if(board!=null&&board!==chapter)return enterQuestion(board,pos,'field');
+      if(current.route==='source'&&whole&&original[pos]?.number&&original[pos].number!==ctx.q.number)return crossBook(original[pos].number,pos);
       current={route:current.route,pos};render();return;
     }
     if(b.hasAttribute('data-line')){
@@ -449,7 +472,7 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTo
       case 'close':d.close();break;
       case 'show-proof':{
         setAuto(false);
-        if(ctx.q.number===38){
+        if(!ctx.series&&ctx.q.number===38||scene()?.kind==='order'){
           // Recreate the shuffled card positions before measuring their paths.
           const picks=current.pick;
           delete current.pick;render(true,true);current.pick=picks;
@@ -464,17 +487,18 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTo
         const focus=s.mode==='seek'&&!needsPick()?s.focus.slice(0,1):s.mode==='field'&&needsPick()?[]:s.focus;
         go('paragraph',0,{p:s.p,terms:focus});break;
       }
+      case 'read-all':return go('source',Math.max(0,original.findIndex(v=>v.page===String(ctx.pages[0]))));
       case 'ref':case 'source':{
         if(current.route==='source'){listSteps();break}
-        if(history.at(-1)?.route==='source' && action==='source'){back();break}
+        if(history.at(-1)?.route==='source' && action==='source'&&history.at(-1)?.chapter===chapter){back();break}
         const page=scene()?.page||String(ctx.pages[0]);
         go('source',Math.max(0,original.findIndex(v=>v.page===String(expand(page)[0]))));break;
       }
       case 'practice':{
-        const pos=studyAt(ctx,current.pos).stop;
+        const pos=ctx.series?scene().stop:studyAt(ctx,current.pos).stop;
         if(history.at(-1)?.route==='field'&&history.at(-1).pos===pos){back();break}
         setAuto(false);
-        history.push({...current,y:main.scrollTop});
+        history.push({...current,y:main.scrollTop,chapter});
         current={route:'field',pos};render();break;
       }
       case 'detail':
@@ -483,9 +507,9 @@ function mount(d,lessons,userId,mark,onClose,{whole,getMark,active,total,fieldTo
         break;
       case 'paper':case 'field':case 'learn':case 'guide':{
         if(action===current.route){if(scene())listSteps();break}
-        if(history.at(-1)?.route===action){back();break}
-        const paragraph=current.p||scene()?.p||(ctx.q.number<29?1:ctx.q.number<37?9:15);
-        const priorPos=history.findLast(v=>v.route===action)?.pos;
+        if(history.at(-1)?.route===action&&history.at(-1)?.chapter===chapter){back();break}
+        const paragraph=current.p||scene()?.p||ctx.field[0]?.p||(ctx.q.number<29?1:ctx.q.number<37?9:15);
+        const priorPos=history.findLast(v=>v.chapter===chapter&&v.route===action)?.pos;
         go(action,priorPos??(action==='guide'?guide.findIndex(x=>x.p===paragraph):0));break;
       }
     }

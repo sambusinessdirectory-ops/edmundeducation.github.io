@@ -85,25 +85,34 @@ function swap(){
 function originalImage(f,alt){return `<figure><img src="${e(f.src)}" alt="${e(f.alt)}">${cn(alt)}</figure>`}
 export function paper({q,tr,answers,article}){
   const cell=(v,k)=>`<div lang="en">${e(v)}</div>${cn(tr[k])}`;
-  const options=q.number===24?'':(q.options||[]).map((x,i)=>cell(x.label,'options/'+i+'/label')).join('');
-  const parts=(q.parts||[]).map((x,i)=>x.inTable?'':`<li>${cell(x.label,'parts/'+i+'/label')}${(x.options||[]).map((v,j)=>`<span class="opt">${e(v)} ${cn(tr['parts/'+i+'/options/'+j])}</span>`).join('')}</li>`).join('');
-  const tables=(q.tables||[]).map((t,i)=>`<table>${t.rows.map((row,j)=>`<tr>${row.map((c,k)=>{
+  const options=(q.options||[]).map((x,i)=>cell(x.label??x,'options/'+i+(typeof x==='string'?'':'/label'))).join('');
+  const bank=Array.isArray(q.optionBank)?q.optionBank.map((t,i)=>cell(t,'optionBank/'+i)).join(''):q.optionBank?cell(q.optionBank,'optionBank'):'';
+  const parts=(q.parts||[]).map((x,i)=>{
+    const opts=(x.options||[]).map((v,j)=>`<span class="opt">${e(v.label??v)} ${cn(tr['parts/'+i+'/options/'+j])}</span>`).join('');
+    if(x.inTable&&!opts&&/^\(?[ivx]+\)?$/i.test(x.label||''))return '';
+    return `<li>${cell(x.label,'parts/'+i+'/label')}${opts}</li>`;
+  }).join('');
+  const tables=(q.tables||[]).map((t,i)=>`<div class="paper-grid"><table>${t.caption?'<caption>'+cell(t.caption,'tables/'+i+'/caption')+'</caption>':''}${t.rows.map((row,j)=>`<tr>${row.map((c,k)=>{
     const name=c.header?'th':'td';
-    return `<${name}>${cell(c.text||'______',`tables/${i}/rows/${j}/${k}/text`)}</${name}>`;
-  }).join('')}</tr>`).join('')}</table>`).join('');
+    const part=c.part?q.parts?.findIndex(p=>p.key===c.part):-1;
+    const guide=q.parts?.[part]?.placeholder;
+    const tip=guide?cell(guide,'parts/'+part+'/placeholder'):'';
+    return `<${name} colspan="${Number(c.colSpan)||1}" rowspan="${Number(c.rowSpan)||1}">${cell(c.text||'______',`tables/${i}/rows/${j}/${k}/text`)}${tip}</${name}>`;
+  }).join('')}</tr>`).join('')}</table></div>`).join('');
   const images=(q.figures||[]).map((f,i)=>originalImage(f,tr['figures/'+i+'/alt'])).join('');
-  const intro=['sourceLabel','title','sourceHeading','instructions/paper'].map(k=>{
-    const value=k==='instructions/paper'?article.instructions.paper:article[k];
-    if(k==='sourceHeading'&&value===article.title)return '';
+  const intro=['sourceLabel','title','sourceHeading',...Object.keys(article.instructions||{}).map(n=>'instructions/'+n)].map(k=>{
+    const value=k.startsWith('instructions/')?article.instructions[k.split('/')[1]]:article[k];
+    if(!value||k==='sourceHeading'&&value===article.title)return '';
     return `<div lang="en">${e(value)}</div>${cn(article.dseTranslation?.[k])}`;
   }).join('');
   const response=answers==null?'':`<aside><strong>你的作答</strong><div>${e(answers)}</div></aside>`;
-  return `<article class="paper">${eyebrow('2025 B1  /  Question '+q.number)}${cell(q.prompt,'prompt')}${q.context?cell(q.context,'context'):''}${options}<div class="photos">${images}</div>${tables}<ol>${parts}</ol>${response}<details><summary>試卷標題與指示</summary>${intro}</details></article>`;
+  return `<article class="paper">${eyebrow(article.year+' '+article.section+'  /  Question '+q.number)}${cell(q.prompt,'prompt')}${q.context?cell(q.context,'context'):''}${options}${bank}<div class="photos">${images}</div>${tables}<ol>${parts}</ol>${response}<details><summary>試卷標題與指示</summary>${intro}</details></article>`;
 }
 export function paragraph(ctx,index,focus=[]){
   const {article,lines}=ctx,p=article.paragraphs[index-1];
   return `<article class="paper paragraph">${eyebrow(p.label)}${cn(article.dseTranslation?.[`paragraphs/${index-1}/label`])}
     ${p.image?originalImage(p.image,article.dseTranslation?.[`paragraphs/${index-1}/image/alt`]):''}
+    ${(p.images||[]).map((im,k)=>originalImage(im,article.dseTranslation?.[`paragraphs/${index-1}/images/${k}/alt`])).join('')}
     ${lines[index-1].map((l,i)=>`<button type="button" data-line="${i}"><div lang="en">${marked(l.en,focus,false)}</div>${cn(l.zh)}<small>第 ${i+1} 句 · 逐句細讀 ↗</small></button>`).join('')}
     ${lines[index-1][0].zh?'':cn(p.translation)}</article>`;
 }

@@ -108,3 +108,6 @@ if(process.argv[2]==='--stage'){
 }
 if(process.argv[2]==='--audit')fs.writeFileSync(process.argv[3],JSON.stringify(evidence,null,2)+'\n');
 console.log({hash,count,guide:course.guide.length,originalBlocks:total,kinds,evidence:evidence.summary});
+
+// The focused Pages check for Reading runs this entry point.
+if(!process.argv[2])await import('./build-nine.mjs');
