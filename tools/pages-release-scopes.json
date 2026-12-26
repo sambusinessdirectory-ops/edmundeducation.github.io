@@ -207,9 +207,13 @@
     "[reading-release]": [
       "daily-reading.*",
       "daily-reading/**",
+      "dse-deep-analysis.css",
+      "dse-deep-analysis.mjs",
       "dse-reading-*",
       "ielts-reading-*",
       "reading-*",
+      "supabase/migrations/20261226133728_dse_b1_motion_trace.sql",
+      "tools/dse-b1/**",
       "tools/generate-daily-reading-*.py",
       "tools/generate-ielts-reading-question-types.mjs",
       "tools/test-daily-reading-*.mjs",
