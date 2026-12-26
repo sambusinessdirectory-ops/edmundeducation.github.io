@@ -1,0 +1,367 @@
+#22|誰最需要這篇指南？|Who;written for|先想想作者假設讀者已懂甚麼。把四個選項留到讀完證據才判斷。
+28 row|四個選項在比較甚麼？|A · dislike>對活動的態度;B · are new>接觸的時間;C · want to stop>有意退出;D · know a lot>已有的知識|先分清態度、意向和經驗。再找文章着重教哪一類讀者。
+29 look|第一句從哪裏教起？|1~Foraging is~identifying, collecting, and eating|作者先下定義，連採集包括哪些動作也從頭解釋。
+29 seq|定義之後，作者還提供甚麼？|What is Foraging?~第 1 段 · 定義;Foraging Guidelines~第 2–7 段 · 守則;Know the Law!~第 8 段 · 法例|依次讀小標題。文章帶讀者由認識活動走到安全實踐。
+30 seek|哪個字顯示指引適合剛入門的人？|3~begin~expert~safe|begin 指向開始學習的時間。~expert 是陪同的人，不能據此認定讀者是專家。~safe 交代要達到的目的，各個程度的讀者都要顧及安全。
+30 look|第一條守則指向哪個階段？|3~Never start solo~begin~local expert|start 和 begin 都指向起步階段。專家在這裏負責教人。
+30 look|大寫警告預計讀者有何困難？|5~POSITIVELY IDENTIFY~KNOW TO BE SAFE|作者把辨認植物和確認安全分開提醒，讀者可能連這些基本功也未掌握。
+30 look|法律提醒補上哪種知識？|8~country park~express permission|連在哪裏採摘要取得許可也要說明。把這點和定義、起步指引放在一起判斷。
+31 test|警告等於勸人放棄嗎？|A · dislike foraging>需要說服反感者改變態度;Never start solo>教讀者安全開始|文章提供做法，沒有游說反感者改變想法。排除 A。
+32 test|停止採集需要甚麼證據？|C · want to stop>預期有退出的理由;rules … should follow>說明參與時應守的規則|守則假設讀者會繼續參與。文中找不到勸退的理由。
+33 test|守則適用於誰？文章主要教誰？|every forager>所有人都應遵守;D · know a lot>已掌握很多知識|有經驗的人也要守規則，但文章從定義教起，這點令 D 欠準確。
+34 quiz|哪組線索最能判斷目標讀者？|定義、begin、基本安全提示;警告的數量;規則適用於每個人|評估作者預計讀者需要多少背景知識。警告的數量只反映安全的重要性。
+30 result|把證據接回選項|B · are new to foraging|三項證據都切合剛接觸野外採集的人。專家是同行的導師。
+34 skill|把判斷讀者的方法帶到下一篇|先看起點~作者解釋了哪些常識？;再看指令~教人開始還是深入研究？;核對對象~誰最需要這些指導？|讀者題要把教學起點與讀者已有的知識連起來。
+#23|頁首哪一項能幫讀者完成任務？|menu options;header above paragraph 1;ONCE;NOT used|先找答案的來源，再用每行的動詞判斷網站功能。
+36 look|把選項限於第一段上方|1~Home~Join Us|只讀頁首六個選單名稱。正文的小標題不在這個範圍。
+36 seek|例子已用去的選項在哪裏？|1~Join Us~About Us~Home|meet other foragers 要加入群體。先記下已用的 Join Us。~About Us 讓人認識團體，沒有邀請人加入。~Home 只標示起點。要找的是讓人加入的邀請。
+36 row|先讀已完成的例子|meet other foragers>想認識同好;認識同好>加入社群;加入社群>Join Us|題目以目的配功能。Join Us 已經用過，從候選名單劃去。
+35 seq|先圈出三個動詞|watch~觀看;read~閱讀;cook~烹調|三行都與採集有關。用動詞分辨讀者想做甚麼。
+37 part|看清楚課堂的形式|1~watch~lesson|lesson 交代內容，watch 指定接收內容的方式。
+37 seq|哪些東西可以配 watch？|watch~觀看;film · clip · tutorial~可觀看的內容;video~共同媒介|把 watch 放在不同名詞前，找出能提供影像的選單。
+38 test|同樣關於採集，哪一項提供影像？|Foraging Info>提供背景資料;watch a lesson>需要可觀看的教材|lesson 也有資料，但 Info 沒有說明可以觀看。回到動詞。
+39-40 row|逐項查核其餘功能|Recipes>教人煮食;Home>返回首頁;About Us>認識團體;Join Us>例子已用|四個選項都沒有直接指出觀看課堂的形式。
+37 fill|用頁首的原字填第一格|watch a lesson → __~Videos|選單使用複數 Videos。連尾音 s 一起抄下。
+41 part|這裏的 topic 指甚麼？|2~read more~this topic|向上找網頁主題。讀者想知道更多有關野外採集的資料。
+41 row|從閱讀目的找到兩個對應詞|this topic>foraging;read more>more information;information>Info|把主題和資料性質拼在一起，在選單找相同名稱。
+42-43 test|分辨內容、形式與作者|Videos>適合 watch;Recipes>只解答烹調問題;About Us>介紹誰製作網站|題目問這個主題，沒有指定看影片、煮食或認識團體。
+44 test|回主頁或加入社群可否直接滿足要求？|Home>回到起點;Join Us>參與活動或加入群體|兩項都欠缺閱讀專題資料這個功能，Join Us 亦已使用。
+41 fill|用完整的選單名稱填第二格|read more about this topic → __~Foraging Info|保留頁首的縮寫 Info。單寫 Foraging 會漏去功能。
+45 part|找出要處理的食材|3~cook~your finds|finds 在這裏是名詞，指採集得來的食材。
+45 seq|要怎樣使用找到的東西？|your finds~野生香草、水果或堅果;cook~需要烹調方法;recipes~列出食材與步驟|從食材走到烹調方法，便能找到最直接的網站功能。
+46 test|一般資料夠精準嗎？|Foraging Info>安全、辨認植物、法律等資料;how to cook>要求具體煮食步驟|選擇能直接回應 cook 的頁面。一般資料覆蓋的範圍太廣。
+47 test|影片也可以教煮食，應怎樣選？|watch a cooking demonstration>指定觀看示範;learn how to cook>指定學習煮食|原題沒有 watch。只按已知功能選擇，避免猜測網站有甚麼影片。
+47 row|檢查還有沒有合適選項|About Us>介紹團體;Home>範圍太廣;Join Us>用途不同且已用過|把每一項都和烹調目的比較一次。
+45 fill|用頁首的原字填第三格|learn how to cook your finds → __~Recipes|Cooking 雖然意思接近，但頁首並沒有這個選項。
+48 row|檢查每個選單只用一次|meet>Join Us;watch>Videos;read>Foraging Info;cook>Recipes|Home 和 About Us 沒有使用，符合題目所說的 Some menu options are NOT used。
+49-50 quiz|哪個名稱可以原樣抄進表格？|Foraging Info;Articles;Blog;Read More|其他網站可能有這些按鈕。答題時只認眼前的頁首。
+50 test|分清選單與內文標題|Foraging Guidelines>正文小標題;Know the Law!>正文小標題|題目指定 header。即使標題也能提供資訊，仍要回到頁首取字。
+51 result|核對三格的先後次序|(i) Videos;(ii) Foraging Info;(iii) Recipes|按 watch、read、cook 的次序逐格核對，不重複例子。
+51 skill|遇到另一個網站選單|界定範圍~header、menu 或 button;圈動詞~要完成的任務;按原字抄寫~核對拼法及次數|先問讀者要做甚麼，再問網站哪個功能最直接。
+#24|哪兩幅圖超出第一段的內容？|TWO;NOT mentioned;paragraph 1|先建立第一段的動作和物件清單，再逐圖核對。最後才圈出兩幅沒有對應的圖。
+53 pic|先觀察五幅圖的動作|all|用一個動詞或名詞描述每幅圖。暫時保留五個選項。
+54 seek|哪個動作可以只用眼睛觀察來完成？|1~identifying~collecting~eating|identifying 是判斷植物的身分，圖中可用觀察工具來表達。~collecting 涉及收集，要找拿取或盛載的動作。~eating 是進食，要找把食物送到嘴邊的動作。
+54 look|第一段列出哪三個動作？|1~identifying~collecting~eating|把辨認、採集、食用分開記下。圖片只要對應其中一個概念便有根據。
+54 look|例子有甚麼共同條件？|1~herbs, fruits, and nuts~grow wild in nature|先看植物的例子，再留意它們在自然環境中野生的條件。
+55 pic|A 圖中籃子有甚麼用途？|A~collecting plants~有提及|人物在植物叢中採集。即使看不清是哪種香草，collecting 已足以對應。
+56 pic|B 圖中人物在做甚麼？|B~eating · fruits~有提及|把吃東西的動作和手上的果實分別配回 eating 和 fruits。
+57 pic|C 圖的工具處理甚麼？|C~chopping logs~沒有提及|木材也來自樹木，但第一段只列出辨認、採集和食用野生植物，沒有劈木。
+58 pic|D 圖的水從哪裏來？|D~watering a seedling~沒有提及|人手澆水屬於栽培。grow wild in nature 描述植物自行生長，沒有提及澆水。
+59 pic|E 圖的圓框有甚麼用途？|E~identifying plants~有提及|看清楚手柄和放大的葉片。人物用放大鏡辨認植物，對應 identifying。
+59 row|核對原圖和原書說明|原圖 E>放大鏡與植物;第 59 頁的描述>椰子或堅果;按原圖取證>identifying|原書對圖像的描述有出入。依照試卷原圖仍可找到第一段的直接證據。
+60 quiz|哪些圖只靠「都與植物有關」才連得上？|C 和 D;A 和 B;B 和 E|木材和幼苗都與植物有關，然而劈木和澆水都不在定義內。
+60 pic|把已配對的圖逐一剔除|CD~C · D~保留兩幅|A、B、E 分別配到採集、食用、辨認。餘下兩項剛好符合 TWO。
+60 result|核對反向指令|C and D|題目要求圈出沒有提及的圖。答案數目和動作都已核對。
+60 skill|圖文配對要比較哪兩件事？|先讀文字~動作與物件;再看畫面~人物、工具、對象;重讀指令~要選有提及或未提及？|只憑場景相似容易誤選，試把每幅圖說成一句短句。
+#25|換字後，守則還適用於同一批人嗎？|best replaces;every;line 4|把選項放回原句，逐一檢查意思、文法和涵蓋範圍。
+62 seek|替換 every 時，哪個字決定單複數？|2~forager~rules~follow|every 直接修飾 forager，替換後要能接單數人名詞。~rules 是前面的守則，與 every 隔着 that。~follow 是動詞。沿着 every 往右看緊接的名詞。
+62 look|先看 every 後面的名詞|2~every~forager~should follow|forager 是單數。守則逐一適用於每個採集者，沒有例外。
+62 seq|訂下三個換字條件|意思~談人數或所屬？;文法~能接單數嗎？;範圍~包括每一位嗎？|換詞時保留原句其餘部分，才看得出哪一項改變了意思。
+63 fill|把 A 放回原句試讀|Here are some rules that __ forager should follow.~one|one forager 只指一人。文法通順，適用範圍卻縮小了。
+64 fill|把 B 放回原句試讀|Here are some rules that __ forager should follow.~your|your 表示所屬，變成「你的採集者」。原文沒有這層關係。
+65 fill|把 D 放回原句試讀|Here are some rules that __ forager should follow.~many|many 要接複數 foragers。即使改了名詞，也只表示人數多，仍可能有人例外。
+63 fill|把 C 放回原句試讀|Here are some rules that __ forager should follow.~each|each 可接單數，逐一包括每個人。兩個條件同時保留。
+66 quiz|哪個短語容許有人例外？|many foragers;every forager;each forager|留意題目要保留的範圍。many 表示很多，沒有包括所有人的保證。
+63 result|哪個詞保留原來的語氣？|C · each|each forager 和 every forager 在本句都把守則應用到每一位採集者。
+66 skill|三次讀出替換前後的分別|讀名詞~核對單複數;讀片語~意思是否自然？;讀整句~語氣與範圍是否一致？|就算兩個字都跟數量有關，仍要檢查它們是否同樣容許例外。
+#26|兩個空格分別缺甚麼？|paragraph 4;ONE word;taken from|每格只抄第 4 段的一個字。讀空格兩旁，先預測詞性。
+68 row|先替兩個空格定下條件|the ___ we all belong to>我們所屬的整體;look ___>看的方向|第一格要名詞，第二格要能修飾 look 的方向詞。兩格的取詞次序可以跟原文不同。
+69 part|從 belong to 找回所屬關係|1~belong to|讀「我們屬於甚麼」，再找原文中「我們是其中一部分」的說法。
+69 seek|人是某個整體的一部分。整體是哪個詞？|4~ecosystem~part~learn|of which 連回 ecosystem。把 which 換回這個名詞試讀。~part 指人的位置。要找的是 part 所屬的整體。~learn 是人要做的事，空格要填名詞。
+69 look|原句怎樣表示人與整體的關係？|4~ecosystem~of which you are a part|which 回指 ecosystem。人是其中的一部分，所屬的整體就是生態系統。
+69 row|把關係由原句轉成題目句型|you are a part of it>we all belong to it;it>the ecosystem|人稱有改動，所屬關係保留。把 it 換回名詞。
+71 test|試填同段的其他名詞|herbs · bushes · trees>個別植物種類;part>其中一部分;the ___ we all belong to>需要涵蓋人的整體|植物和 part 都不能表達我們所屬的整體。
+69 fill|把整體放在 the 後面|To understand the __ we all belong to …~ecosystem|檢查名詞之後的關係子句。we all belong to the ecosystem 意思完整。
+70 part|第二格跟在哪個動詞後？|2~look|先找原文中表示位置的片語，再抽出能單獨接在 look 後的一個字。
+70 seek|哪個字直接交代植物相對於你的位置？|4~around~trees~Familiarise|around you 交代周圍的位置。把 around 移到 look 後試讀。~trees 只是植物種類。再往後讀到 you。~Familiarise 指要熟悉環境，仍要找表示位置的字。
+70 look|哪些字指出植物的位置？|4~herbs, bushes, and trees~around you|around you 描述身邊的植物。題目改為叫讀者向四周看。
+72 test|只抄片語最後一個字會怎樣？|look you>欠缺合適的介詞;look at you>變成看着你;look around>環顧四周|把每個組合讀出來。只有最後一個同時保留方向和一字限制。
+70 fill|讓方向詞直接修飾 look|look __ and learn all you can about the local plant life.~around|原文 around you 改作 look around。第二格只需要 around。
+73 quiz|哪個字會把整體與部分倒轉？|part;ecosystem|plants 也貼近下文的 plant life，但第一格要能包含人與植物的整體。
+74 result|核對來源與每格字數|(i) ecosystem;(ii) around|兩字都來自第 4 段。填入後重新讀完整句，檢查 belong to 和 look 的配搭。
+74 skill|從句型走回原文|看空格兩旁~預測詞性;找改寫關係~part of 和 belong to;讀完整句~逐格核對字數|遇到一字填空題，用原文拼法，並保留題目的句型。
+#27|怎樣找出直接保護採集者健康的建議？|ONE piece of advice;paragraphs 3-7;health of foragers|先圈段落和受保護的對象。選一句直接減低身體風險的指示。
+76 row|逐段辨認受保護的對象|第 3 段>新手與同行安全;第 4 段>認識生態;第 5 段>避免誤食;第 6–7 段>物種及植物群落|比較每條建議的直接效果。題目問人的健康，先追查誤食的風險。
+77 seek|哪個形容詞直接說明誤食的危險？|5~poisonous~likely~identify|poisonous 修飾 plants，指出要防範的身體風險。~likely 說明遇到植物的可能性，沒有交代危險之處。~identify 是要採取的動作。先找令這個動作必要的原因。
+77 look|哪個詞直接指出身體風險？|5~identify~poisonous plants|poisonous 說明危險的性質。再讀同段下一句，找出能避免風險的行動。
+77 look|警告中有哪兩項安全條件？|5~DO NOT EAT~POSITIVELY IDENTIFY~KNOW TO BE SAFE|必須認得植物，也要確定可安全食用。作答要把禁止的行動寫清楚。
+77 seq|把危險和行動連起來|poisonous plants~危險來源;cannot identify~未能確認;do not eat~避免誤食|題目要一項建議。單寫 poisonous plants 只點出問題，仍欠做法。
+78 look|找本地專家同行也可以嗎？|3~local expert~keeping you safe|專家可教安全做法，這項有可能獲接納。第 5 段直接涉及入口的風險，證據更強。
+79-80 test|其他守則保護甚麼？|endangered species>保育及守法;time to recover>植物群落恢復;learn about the ecosystem>一般認識|把每一項接到「對人的健康有何直接作用」。這三項都缺少直接的身體風險。
+79 test|法律提醒是否在指定範圍？|Know the Law!>第 8 段;題目範圍>第 3 至 7 段|法律提醒既超出範圍，也只交代採摘許可。
+80 quiz|哪一句直接回應人的健康？|Do not eat plants you cannot identify as safe.;Give plants time to recover.;Do not pick endangered plants.|核對受保護的對象和實際危險。只有第一類建議直接預防誤食。
+75 result|寫出一項完整建議|Do not eat anything you cannot positively identify and know to be safe.|保留否定詞和安全條件。開放題可用意思相同的說法，自行核對是否完整。
+81 skill|選出最直接的建議|限制段落~先劃出範圍;找風險詞~poisonous、eat、safe;轉成行動~具體做法|若有多項合理建議，用最短的因果關係解釋它怎樣保護指定對象。
+#28|整篇指引主要在做甚麼？|main purpose;Text 2|main 把判斷範圍擴展到全文。逐部分找功能，避免一個感嘆號左右答案。
+83 row|先預測每個選項應有的證據|debate>兩方立場;inform>資料及規則;criticise>負面評價;entertain>故事或幽默|給四個選項各訂一個可見的判斷條件。
+84 seek|作者用哪一組字開始下定義？|1~Foraging is~like~in nature|Foraging is 後面列出活動的內容，屬於傳遞資訊。~like 在這裏引出植物例子，再往前找定義的開始。~in nature 交代植物生長的地方，範圍較窄。
+84 look|開首提供哪一類資料？|1~Foraging is~plants like|先定義活動，再列出例子。這部分回答「甚麼是採集」。
+84 row|中段的句首有何共通點？|Never start>起步方法;Learn to identify>辨認有毒植物;Familiarise yourself>認識瀕危物種;Don't be greedy>限制採集量|每句都告訴讀者應怎樣做。把四句合併為一組守則。
+85 look|最後引述哪個機構？|8~AFCD~illegal~permission|引述漁護署說明法律限制。整段補充合法採摘的條件。
+86 test|A 需要兩方怎樣的立場？|debate>比較支持與反對;全文>定義、守則、法例|沒有兩方討論是否應准許採集，排除 debate。
+87 test|警告是否等於批評？|Don't be greedy!>提醒採集量;it is illegal>說明限制|criticise 需要以負面評價為重心。這兩句都給讀者具體指引。
+88 test|感嘆號能否證明作者想娛樂讀者？|entertain>人物、情節或笑點;Never · Learn · Don't>直接發出指令|感嘆號加強提醒。通篇採用守則語氣，沒有發展故事。
+85 quiz|哪一項能涵蓋全部三個部分？|inform;debate;criticise;entertain|定義、守則、法律資訊都增加讀者的認識。用一個動詞概括全文。
+82 result|用全文功能核對選項|B · inform|讀者學到如何安全、合法及負責任地採集。這三方面都是資訊。
+89 skill|分清讀者題與目的題|Who?~作者預設多少知識？;Purpose?~每部分在做甚麼？;Main?~哪個功能貫穿全文？|同一篇文章可以寫給新手，也可以旨在提供資料。兩題要回答的角度不同。
+#29|四句陳述各自聲稱了甚麼？|paragraphs 1-2;True;False;Not Given|只用 Text 3 第 1、2 段。先把每句拆成人物、動作和附加條件。
+91 row|三個判斷各需要甚麼證據？|True>同一件事，原文支持;False>同一件事，原文交代相反情況;Not Given>關鍵條件欠缺，兩邊都不能證實|找相同的事件再比較。字眼一樣，人物的角色仍可不同。
+92 part|多年經驗需要哪兩個時間點？|1~has been foraging~many years|先找她現在的狀態，再往前找她何時開始接觸採集。
+92 seek|哪個字能證明她現在有經驗？|9~experienced~Hong Kong~medicinal|experienced 形容採集者的資歷。要證實多年，還得找較早的時間點。~Hong Kong 交代地域。題目問的是資歷。~medicinal 修飾植物，並沒有交代她學了多久。
+92 look|現在的 Huang 有多少經驗？|9~experienced~forager|experienced 顯示她有經驗。單憑這一字仍未能確定時間跨度。
+92 look|從甚麼時候開始接觸採集？|10~interest in foraging~started~child in Canada|先標出童年這個時間點。產生興趣後，她有沒有親自採集？
+92 look|哪件往事證明她親自採集過？|10~picked blueberries~made pancakes|picked 說明她親手採過藍莓。把這件童年往事連回現在的身分。
+92 seq|把兩段放回時間線|childhood~跟爸爸外出;blueberries~親自採集;experienced forager~現在的身分|童年已有經驗，現在仍活躍。兩個時間點合起來，支持概括為多年。
+93 quiz|沒有照抄 many years 可以怎樣判斷？|True;False;Not Given|第 (i) 句可由兩段合併推斷。欠缺一模一樣的字眼，仍有足夠線索。
+93 test|另兩個判斷缺甚麼？|False>需有剛起步等相反證據;Not Given>要連時間跨度也無從推斷|回看童年經歷和現在的身分，兩項都能協助判斷。
+94 part|圈出動詞兩邊的人物|2~Huang~taught~her dad|先按題目的句序讀一次。誰施教？誰接受指導？
+94 seq|把題目畫成一支箭嘴|Huang~施教者;taught~教導;her dad~學習者|把箭尾放在主語，箭頭指向接受指導的人。暫時只畫題目的說法。
+94 seek|誰同時做了 took 和 taught 兩個動作？|10~her father~her on outings~Huang's interest|and 後面沿用 took 的主語 her father，箭頭由爸爸出發。~took 後面的 her 是被帶去的人。把目光移到動詞前。~interest 是 started 的主語。接下來的 and 引入另一個人。
+94 look|原句的 taught 沿用哪一個主語？|10~her father~took her~taught her|and 連起 took 和 taught，兩個動作都由 her father 發出。her 指 Huang。
+94 swap|把相同的人物固定，看看方向|Huang~taught~Father|題目由 Huang 指向爸爸，原文由爸爸指向 Huang。兩人身份對調。
+95 quiz|原文交代了方向，應判哪一項？|False;True;Not Given|第 (ii) 句把同一次經歷的師生角色倒轉，與原文矛盾。
+95 test|人物和植物都相同，為何仍要排除？|True>還要有 Huang 教爸爸的證據;Not Given>原文已清楚說出誰教誰|只配對 Huang、dad、herbs 和 plants 會漏看動作方向。
+96 part|怎樣認出概括的食材？|3~foraged ingredients~breakfast|找出她採集了甚麼，再找她用來做哪一餐。
+96 seek|哪組字能證明食材來自採集？|10~picked blueberries~made pancakes~breakfast|picked 說明食材從哪裏來，接着才看它用在哪一餐。~made pancakes 是製作食物。先找取得食材的動作。~breakfast 交代餐次，沒有說明食材來源。
+96 look|早餐前接連做了哪兩件事？|10~picked blueberries~made pancakes for breakfast|前半句提供食材的來源，後半句交代用途。把兩個動作連起來讀。
+96 row|從具體例子走向概括|picked>foraged;blueberries>ingredients;pancakes for breakfast>make breakfast|題目把藍莓概括為食材，保留採集和早餐兩個條件。
+97 test|早餐的每種材料都必須採集得來嗎？|used foraged ingredients>有用到採集的材料;used only foraged ingredients>多了 only 的限制|題目沒有說全部材料。即使另有麵粉、奶和蛋也不影響判斷。
+97 quiz|原文沒有 ingredients 一字，能否判斷？|True;Not Given;False|第 (iii) 句可由採藍莓和做班戟的敘述合理推斷，文中也沒有相反資訊。
+98 part|在加拿大開始的是哪一件事？|4~started teaching~in Canada|要證實整句，必須同時知道教學的起點和發生地。
+98 seek|在加拿大開始的是哪一件事？|10~interest in foraging~taught her~identify herbs|在 started 左邊找到 interest。這個地點能證實的是興趣的起點。~taught her 的施教者是她爸爸。這裏沒有說她首次在哪裏教人。~identify herbs 是學習內容。回到 started 之前找主語。
+98 look|找出 started 前面的主語|10~interest in foraging~started~in Canada|在加拿大萌生的是採集興趣。把 started 連到它真正的主語 interest。
+99 row|分開三件容易混淆的事|interest started>加拿大童年;father taught Huang>她當時是學習者;Huang started teaching>首次授課地點未交代|即使後文提及開辦工作坊，也沒有交代她第一次在哪裏教。作答依據限於首兩段。
+100 quiz|有沒有證據指出她在別處開始授課？|Not Given;False;True|第 (iv) 句欠缺首次授課的地點。原文也沒有否定加拿大這個可能。
+100 test|要判 T 或 F，還需要哪種證據？|True>首次授課地點是加拿大;False>明確排除加拿大或指出另一地點|兩種證據都欠缺。不能用「她在加拿大學過」推算她在哪裏開始教。
+90 result|把四項判斷連回理由|(i) T · 多年經驗;(ii) F · 角色倒轉;(iii) T · 食材概括;(iv) NG · 起教地點不詳|區分合理概括與新增條件。藍莓可歸入食材，首次授課地點卻無法從童年經歷推出。
+91 skill|做判斷題時保留整項聲稱|固定事件~誰做甚麼？;核對限制~何時、何地、多少？;檢查證據~支持、相反或不足？|先檢查證據能否證實或推翻整句，最後才選 T、F 或 NG。
+#30|can 後面需要甚麼形式？|paragraph 2;can;hunter-gatherers|從空格後的歷史比較找原句，再讓動詞配合題目已給的 can。
+102 row|把空格左右的線索分開|foraging can ___>情態動詞後接動詞原形;as it did for hunter-gatherers>找狩獵採集者的比較|一邊決定文法，另一邊帶你定位。題目要求根據資料完成句子。
+103 seek|哪組字把現在的動作接到古人的做法？|10~just like~naturally~gatherers|just like 引出比較，主要動作在它之前。~naturally 形容動作的方式。向右找連接兩個時代的字。~gatherers 指比較的一方，往前找引出這一方的連接詞。
+103 look|先找原句中的歷史比較|10~just like~hunters and gatherers|hunter-gatherers 把兩個名詞合起來。由比較部分向前讀同一句的主句。
+103 look|主句怎樣形容採集？|10~Foraging happens naturally|happens 表示發生，naturally 交代方式。兩者一起保留。
+106-107 test|耕作的例子在句中有甚麼作用？|don't have to spend time farming>說明不需要的工作;ploughing · sowing>舉出耕作的例子;foraging>自然進行的活動|avoid farming 只交代避開甚麼，題目要寫採集本身如何發生。
+104 fill|只填副詞試讀一次|foraging can __ as it did …~naturally|試填後缺少主要動詞。naturally 只交代方式，句意未完整。
+105 fill|照抄原句會有甚麼問題？|foraging can __ naturally …~happens|原句的 happens 配單數主語。題目已加 can，動詞要還原。
+103 morph|保留意思，調整動詞詞尾|Foraging happens naturally~foraging can happen naturally~happens~can happen|去掉 happens 末尾的 s。副詞 naturally 留在動詞後。
+107 quiz|哪一組能同時通過兩項檢查？|can happen naturally;can naturally;can happens naturally|can 後有原形動詞，naturally 保留採集方式。
+101 result|把答案放回比較句|happen naturally|foraging can happen naturally as it did for hunter-gatherers. 讀一次 can 後的動詞，再讀比較對象。
+108 skill|填空前先判斷取詞限制|找同義句~hunter-gatherers;看句型~can + 原形;讀完整句~動詞和方式齊全|本題容許按句型調整詞形。若題目另指定 taken from，先找符合原句的字詞。
+#31|現在要形容哪一組植物？|paragraph 3;taken from;store-bought plants are|先找 are 前的主語，再從原文取出可以接在 are 後的描述。
+110 row|把比較基準和主語分開|Compared with foraged plants>用野生植物作基準;store-bought plants are>要形容商店買到的植物|先把句首的比較短語暫時遮住。留下的主語決定答案方向。
+111 seek|三個並列的比較級共同修飾哪個名詞？|11~vegetables~commercial farming~roots|三個形容詞都緊接同一個名詞 vegetables，讀到這裏便收筆。~commercial farming 是造成變化的種植方式。要找的是種出的東西。~roots 是 but 引出的另一個主語，已經離開比較級清單。
+111 look|商業種植帶來甚麼特徵？|11~commercial farming~bigger, sweeter, and faster-growing~vegetables|由 commercial farming 找到商店出售的蔬菜。圈出名詞 vegetables 前面並列的形容詞。
+111 seq|另一組植物的根怎樣吸收養分？|long roots~野生植物;deep into the soil~深入泥土;nutrients and trace minerals~吸收養分和微量礦物質|這條因果關係解釋後面的健康比較。先把兩組特徵分開。
+112 test|把兩個相關片段接到 are 後面|are their roots have shortened>多出主語和謂語;are no longer absorb …>are 不能直接接 absorb 原形|相關資料也要通過文法檢查。此處需要描述植物特徵的片語。
+113 look|healthier 形容哪個選擇？|11~healthier to eat wild plants~than store-bought vegetables|Huang 認為吃野生植物較健康。若把 healthier 放到題目主語後，方向就反了。
+114 quiz|哪個答案同時符合方向和原字限制？|bigger, sweeter, and faster-growing;healthier;less healthy|less healthy 可以推論，但原段沒有這個片語。taken from 要求照取原文。
+112 fill|把並列形容詞移到 are 後|Compared with foraged plants, store-bought plants are __.~bigger, sweeter, and faster-growing|保留三項比較級和連字號。主語已有 plants，空格不必再抄 vegetables。
+109 result|按原來順序寫出三項特徵|bigger, sweeter, and faster-growing|三個比較級依次說大小、甜度、生長速度，全部形容商業種植的蔬菜。
+114 skill|比較填空的三重檢查|方向~誰跟誰比？;句法~空格要甚麼詞性？;取詞~可否自行改寫？|每次先讀真正主語，再看 taken from 的限制。
+#32|要把題目中的字換進原文哪裏？|a word;paragraph 4;replaced by|題目給的是替換詞。把它放進原句試讀，答題時寫出被換走的原文字。
+116 row|先預測三個詞的位置|prestigious>形容地位或檔次;sector>表示行業的名詞;well-liked>表示受歡迎的形容詞|找相同詞性或相同句法位置，再看意思是否貼近。
+117 part|甚麼可以有名望或檔次？|1~prestigious|找形容餐廳級別的詞，保留它修飾的名詞。
+117 seek|哪個字說明餐廳的檔次？|12~high-end~welcomed~chefs|high-end 直接放在 restaurants 之前。保留中間的連字號。~welcomed 描述工作坊的反應。沿着 from 找餐廳前的修飾語。~chefs 是參與者，不能放在餐廳前表示其定位。
+117 look|把修飾語和餐廳連起來|12~chefs~high-end~restaurants|chefs 是人，restaurants 是地方。中間的 high-end 才交代餐廳檔次。
+117 morph|保留名詞，試換前面的形容詞|high-end restaurants~prestigious restaurants~high-end~prestigious|在形容餐廳的語境中，兩者都指向較高定位。寫回答案時保留 high-end 的連字號。
+118 test|只找相關的人或地點會有甚麼問題？|chefs>指人;restaurants>指場所|兩者都是名詞，不能充當 prestigious 修飾 restaurants 的位置。
+119 part|哪個字表示行業本身？|2~sector|找名詞。把行業的種類和「行業」這個核心詞分開。
+119 seek|把 food and beverage 遮起來，行業的中心詞是哪個？|12~industry~interest~edible|industry 可以獨自表示產業，前面的詞只界定範圍。~interest 是業界表現出的興趣。回到 from 後找出誰有興趣。~edible 表示可以食用，屬於另一個分句。
+119 look|哪部分只交代餐飲類別？|12~food and beverage~industry|food and beverage 限定範疇。去掉修飾語，留下表示行業的名詞。
+119 morph|只換走中心名詞|the food and beverage industry~the food and beverage sector~industry~sector|題目指定 a word。不要把 food and beverage 一起抄進答案。
+120 part|誰或甚麼受到歡迎？|3~well-liked|看清楚誰作出反應、甚麼東西受到正面評價。
+120 seek|哪個字表達廚師對工作坊的態度？|12~welcomed~particularly~high-end|welcomed 可換成 well-liked，保留 by chefs。~particularly 只加強程度，還需要另一個字說明態度。~high-end 表示餐廳的定位，與工作坊受歡迎的程度無關。
+120 look|which 回指哪一項活動？|12~workshops~particularly welcomed~by chefs|工作坊受到廚師歡迎。well-liked 放在同一位置，也描述工作坊所獲的反應。
+120 morph|用工作坊做主語試讀|workshops are welcomed by chefs~workshops are well-liked by chefs~welcomed~well-liked|主語和 by chefs 都保留，答案用原來的 welcomed。
+120 test|同段的 fascinated 也表示正面反應嗎？|welcomed>活動受到歡迎;fascinated>人對某事着迷|把人和活動調換會改變意思。well-liked 在本句對應活動所受的歡迎。
+116 quiz|題目給 sector，應寫回甚麼？|industry;sector;food and beverage industry|答案只需填原文被換走的一字。若寫 sector，便抄回了題目。
+115 result|三格都寫出原文的字|(i) high-end;(ii) industry;(iii) welcomed|核對連字號、單數名詞和 -ed 詞尾。
+116 skill|把替換測試做完整|預測詞性~找相同位置;試讀整句~檢查對象和意思;回到原文~只抄被替換的字|用句法位置排除相關但不同義的詞。
+#33|rich pickings 在這一句指甚麼？|rich pickings;line 18;refer to|保留整個片語，找作者緊接着給的原因和例子。暫時不要替 rich 選中文意思。
+122 seek|想由下文推算 rich pickings，要沿哪個訊號讀下去？|13~because of~provides~foragers|because of 把原因放在右邊。用原因反推左邊的結果。~provides 只指出香港能提供某些東西，繼續找原因。~foragers 是受惠的人。再向右讀，找出原因的開首。
+122 look|哪一個連接語引出原因？|13~rich pickings~because of~high biodiversity|because of 後面解釋這份「豐富」從何而來。先弄清楚 biodiversity。
+123 seq|沿着原因推回結果|high biodiversity~生物種類多;different plants~可找到不同植物;rich pickings~有豐富的採集選擇|先讀原因再推回片語。檢查下文有沒有相應的具體例子。
+124 look|兩種氣候下的植物能否同時找到？|13~both tropical plants~plants that grow in colder climates|both 和 and 帶出兩類生長條件不同的植物，支持「種類多」。
+124 look|藥用植物的數量如何描述？|13~a wide range of medicinal plants|wide range 把重點放在種類。藥用植物只佔整段例子的一部分。
+125 test|B 的味道來自哪一段？|第 4 段 · taste is much deeper>廚師形容味道;第 5 段 · high biodiversity>植物的多樣性|B 借用了上一段的真實資料，卻無法解釋這一句的原因。
+126 test|C 能涵蓋剛才所有例子嗎？|medicinal products>製成的藥用產品;plants to forage>可採集的各類植物|C 限於藥用產品，還把植物換成製成品，漏去供食用的植物。
+127 test|D 的財富解讀需要哪種證據？|high-end restaurants>第 4 段的餐廳;money from selling>第 5 段沒有談收入|第 5 段的原因是植物種類多，第 6 段 Huang 亦排除了賺錢這個目的。
+128 quiz|哪個說法既符合原因，又包得住例子？|a wide variety of plants;strong flavour;medicinal products;income from restaurants|氣候不同的植物、野草及藥用植物都屬於可供採集的多種植物。
+121 result|回到完整選項|A · A wide variety of plants to forage|rich 在這裏指選擇豐富，原因是香港有多種植物。
+128 skill|如何替多義片語選義？|先找連接語~because of;讀後面例子~both、a wide range;試換片語~能否解釋所有例子？|若某個選項只在上一段成立，回到指定句重新檢查。
+#34|用甚麼證明香港的生物種類多？|TWO examples;paragraph 5;high biodiversity|題目已給概念。兩格各選一項能具體展示植物種類的證據。
+130 row|把概念、原因和例子分類|high biodiversity>待證明的概念;subtropical zone>有利的地理條件;植物的具體類別>可以觀察的例子|先分類再取詞。重複 high biodiversity 仍未提供任何一種植物。
+131 part|第一格找一組並列的植物|1~TWO examples|留意並列結構。找出兩端的植物如何不同。
+131 seek|哪個詞提醒你第一組例子要保留兩類植物？|13~both~ideal~subtropical|both 預告稍後還有 and。讀到另一類植物的限定語才算完整。~ideal 形容生長條件，沒有指定植物的類別數目。~subtropical 說明地區氣候，繼續讀具體的植物例子。
+131 look|把 both 和 and 兩端連起來|13~both~tropical plants~and plants that grow in colder climates|熱帶和較寒冷氣候的植物都能生長。兩端放在一起才能清楚展示差異。
+131 row|由位置走到具體例子|subtropical zone>為甚麼有利;ideal conditions>有甚麼作用;tropical and colder-climate plants>有哪些類別|第一格保留兩類植物，直接展示不同品種可在同一地區生長。
+132 part|第二格另找表示種類的詞|2~high biodiversity|避開剛才的氣候分類。向下找表示「多種」的數量用語。
+132 look|哪個名詞受 wide range 修飾？|13~a wide range of~medicinal plants|保留 wide range 才顯出多樣性。只寫 plants 讀者難以看出證據。
+132 look|廿四味這個例子可以怎樣用？|13~24 flavours~wild herbs and medicinal plants|茶名後面的說明點出多種野生草藥及藥用植物，這才把飲品連回生物多樣性。
+133 test|只寫原因或茶名會缺少甚麼？|subtropical zone>欠缺植物類別;24 flavours>欠缺與多種草藥的關係|補寫植物種類或明確交代廿四味反映了哪些植物資源。
+134 quiz|哪項有具體證據？|a wide range of medicinal plants;rich pickings;high biodiversity|後兩項只重複概括。第一項列出藥用植物，並明示種類多。
+129 result|把兩組證據分格寫|(i) both tropical plants and plants that grow in colder climates;(ii) a wide range of medicinal plants|第二格亦可寫 wild herbs and medicinal plants。兩格各呈現一個不同角度。
+134 skill|由概念找例證|拆解抽象詞~多樣意味多種類別;圈信號~both … and、wide range;保留名詞~到底多了甚麼？|檢查讀者能否單憑你的例子看見種類上的差異。
+#35|三組人怎樣對應四個空格？|summary;paragraph 6;word or phrase taken|先讀每一欄的人物，再用原文的字或片語填空。第一欄有兩格。
+137 row|把表頭轉成原文的稱呼|Hong Kong Citizens>Hong Kong people;Old Village Residents>elderly villagers;Wanda Huang>Huang 說的話|每換一欄，重新找主語，避免將某人的願望填到另一人的生活情況。
+138 look|市民面對哪一個困難？|14~Hong Kong people~because~long hours|because 引出困難的原因。摘要把原因放前面，用 so 帶出結果。
+139 part|spend 後面要寫哪一類資料？|1~spend~at their job|at their job 已交代工作。空格要說明花多少時間。
+139 seek|要填 spend 後的時間，哪組字同時交代長度與單位？|14~long hours~lifestyle~the time|long 指長度，hours 指單位。spend 直接接這個時間短語。~lifestyle 是市民的生活方式。找 work 後面的時量。~the time 表示欠缺時間，沒有說工時有多長。
+139 look|原文怎樣形容工時？|14~work such long hours|保留表示長度的 long 和時間單位 hours。work 已改寫在 at their job 裏。
+139 fill|把時間放在 spend 後面|Most people today spend __ at their job …~long hours|讀作 spend long hours。若填 work，便沒有交代花多少時間。
+140 part|no time for 後面要找甚麼？|2~no time for|找因工時過長而難以做到的活動。
+140 look|回到 because 之前找活動|14~incorporate foraging~into their lifestyle|人們想把採集融入生活。lifestyle 交代融入哪裏，foraging 才是沒有時間做的活動。
+140 fill|由原因推到結果|… so they have no time for __.~foraging|for 是介詞，後面可以接表示活動的 foraging。前後兩格連起工時和活動。
+141 part|村民擁有的是哪一樣東西？|3~have~needed to forage|找與 have 意思相同的動詞，讀出它後面的受詞。
+141 seek|從 possess 後面選出村民擁有的核心資料。|14~local knowledge~edible wild plants~elderly villagers|local knowledge 是 possess 的受詞，about 之後補充知識的內容。~植物是知識涉及的對象。往左找到 about 前面的名詞。~村民是擁有者。找動詞後面他們擁有的東西。
+141 look|找到 possess 的完整受詞|14~elderly villagers~possess~local knowledge|about edible wild plants 交代知識的內容。村民擁有的核心是 knowledge。
+141 fill|哪個字能與 neighbourhood 呼應？|this group have all the __ needed to forage in their own neighbourhood.~local knowledge|local 說明這些知識與當地相關。連同 knowledge 一起保留。
+142 part|Huang 想恢復甚麼？|4~restore~to the world around them|找與 restore 對應的動作，再查看動作和 to 之間的名詞。
+142 seek|哪個名詞直接接在 re-establishing our 後面？|14~connection~money~environment|our 對應題目的 people's。只把兩個所有格後面共有的名詞填進去。~money 出現在 making 之後，未達到重建的部分。~environment 接在 to 後面，題目已用 world around them 概括。
+142 look|追蹤重建的對象|14~re-establishing~our connection~the environment and our culture|our 和 people’s 都表示所屬。環境和文化對應後面的 world around them。
+142 row|逐段對齊改寫|re-establishing>restore;our>people’s;the environment and our culture>the world around them|兩邊都交代了動作、擁有人和連繫的對象。現在補上關係本身。
+143 test|哪幾個詞容易放錯位置？|environment and culture>已在 to 後概括;money>Huang 明確排除的目的|填入後要讀成「恢復人與周遭世界的連繫」，切勿重複終點。
+142 fill|補回兩端之間的關係|Her passion is to restore people's __ to the world around them.~connection|people's 後面接名詞，connection to 讓前後自然銜接。
+143 quiz|第 (iii) 格要填村民擁有的甚麼？|local knowledge;edible wild plants;money|用 possess 找受詞，再用 about 區分知識和知識所涉及的植物。
+136 result|依表格欄次核對四格|(i) long hours;(ii) foraging;(iii) local knowledge;(iv) connection|按市民、村民、Huang 的次序重讀。四項都在第 6 段出現。
+144 skill|以動詞配對找出摘要缺口|work~spend … at their job;possess~have;re-establish~restore|先配對已寫出的部分，才把缺少的名詞或片語移到空格。
+#36|六個段落各自完成甚麼任務？|paragraphs 1-6;ONCE;cross (X)|記下例子已用的段號。依次概括六段，每配對一段便劃去一次，餘下一個標題填 X。
+146 seek|第 1 段用誰的身分開展文章？|9~Wanda Huang~Hong Kong~medicinal plants|人名在句首。這段介紹一位採集者，對應題目已給的例子。~Hong Kong 只限定人物所在地，往前找誰是主語。~medicinal plants 是這個人懂得辨認的事物。
+146 seek|第 2 段哪個動作最能說明知識傳遞？|10~taught her~started~took her|taught her 包含教導和接受，後面交代學習內容。~started 說明興趣的起點，還未交代誰教她。~took her 說明父女同行。繼續看到下一個動詞。
+146 seek|第 3 段哪個字總結前面解釋的健康差異？|11~healthier~eat~store-bought|healthier 是比較級。從 why 向上找根部和養分的原因。~eat 是行動，找表示兩種選擇有差異的形容詞。~store-bought 是比較的其中一方。留意 than 前的比較級。
+146 seek|第 4 段哪個字直接表達業界的正面反應？|12~welcomed~holds~restaurants|welcomed 表示歡迎，再從 by chefs 找出誰有這個反應。~holds 交代 Huang 舉辦活動。繼續讀參與者的反應。~restaurants 指機構，未表明它們的態度。
+146 seek|第 5 段哪組字指明所在地的氣候帶？|13~subtropical zone~ideal conditions~colder climates|lies in 後的氣候帶連起位置與植物的生長條件。~ideal conditions 是地理位置帶來的好處。找前面的原因。~colder climates 用來描述某類植物可生長的環境。找地區本身的位置。
+146 seek|第 6 段哪個字直接表達知識的價值？|14~valuable~sad~most people|valuable 是對知識的評價。do not 表示大部分人尚未肯定這份價值。~sad 是 Huang 的情緒。找她難過的原因。~most people 是作出評價的人。再向右看評價內容。
+146 row|先替首三段各寫一個動作|第 1 段 · Wanda Huang>介紹本地採集者;第 2 段 · her father taught her>回憶學習經歷;第 3 段 · roots and nutrients>解釋健康差異|例子 Meeting a local forager 已配第 1 段。剩下五個段號給六個標題。
+146 row|再看後三段如何轉移焦點|第 4 段 · workshops>餐飲業的反應;第 5 段 · subtropical zone>地理優勢;第 6 段 · elderly villagers>傳統知識的價值|把三段分為業界、地域和文化三個角度。接下來逐個查核標題。
+147 part|哪些名詞指本地商業機構？|1~Local businesses~embrace|需要同時找到行業和正面反應。只有 Hong Kong 一詞仍不夠。
+147 look|找出歡迎工作坊的是誰|12~welcomed~chefs~high-end restaurants|餐廳代表商業機構，welcomed 對應欣然接受。
+147 look|怎樣證實這是本地業界？|12~real interest~food and beverage industry~Hong Kong|兩句都指業界有興趣，配第 4 段。第 6 段的 Hong Kong people 是一般市民。
+148 part|哪一段真正解釋了定義？|2~Definition|要找解釋採集這種活動的句子。先分辨介紹人物和定義活動。
+148 look|第 1 段正在介紹誰？|9~Wanda Huang~experienced Hong Kong forager|主語是人，還說到她的生活習慣。這段已用於例子。
+148 test|記得讀過的定義出自哪篇？|Text 2 · Foraging is …>有定義，超出範圍;Text 3 · 六段>沒有以定義為主的段落|對照六段功能後，這個標題填 X。即使其他文章有同一句，也不能借用。
+149 part|哪一段討論長者智慧的價值？|3~Respect~wisdom~elderly|找長者擁有的知識及人們對知識的評價。
+149 look|誰保存了本地智慧？|14~elderly villagers~local knowledge|villagers 和 knowledge 對應 elderly 和 wisdom。再找評價的字眼。
+149 look|Huang 為何感到難過？|14~sad~do not see this knowledge as valuable|她慨嘆這些知識未獲重視，正好帶出尊重的需要。配第 6 段。
+150 part|甚麼動作顯示知識傳給下一代？|4~Passing knowledge~next generation|要看見上一代、下一代和兩者之間的教學行動。
+150 look|找出傳授者和學習者|10~father~taught her~identify herbs and plants|父親教女兒辨認植物。第 2 段把傳授的動作直接寫出來。
+149-150 row|把兩個近似標題分開|第 6 段 · possess>長者擁有知識，討論價值;第 2 段 · taught>父親傳授知識，描寫行動|只見年長人物不足以證明傳承。用動詞判斷是持有或傳授。
+151 part|they 和 better 合起來問甚麼？|5~Why~better|Why 需要完整的原因。找哪一段解釋野生植物的優點。
+151 look|哪一段給出明確比較？|11~healthier~wild plants~store-bought vegetables|Huang 認為吃野生植物較健康。回看前面有沒有提供解釋。
+151 seq|把根部和營養的因果關係連起來|long roots~根較長;deep into the soil~深入泥土;nutrients and trace minerals~吸收養分|第 3 段系統地解釋健康差異。第 4 段的廚師只從味道說明自己的看法。
+152 part|位置如何帶來優勢？|6~location~lucky|先找地理條件，再找這個條件帶來的好處。
+152 look|哪一處解釋氣候與植物的關係？|13~subtropical zone~ideal conditions~both tropical plants|第 5 段由地理位置解釋植物多樣性。第 1 段提及香港只為介紹人物。
+153 quiz|哪個動詞最直接證明兩代間的傳授？|taught;possess;welcomed|用 taught 分開第 2 與第 6 段。遇到相似標題，優先找能區分兩者的詞。
+145 result|核對所有段號和唯一的 X|(i) 4 · 本地業界;(ii) X · 定義;(iii) 6 · 長者智慧;(iv) 2 · 傳授;(v) 3 · 健康比較;(vi) 5 · 地理優勢|連同例子的第 1 段，1 至 6 各出現一次。只有定義未能配對。
+153 skill|把段落功能寫成動詞|概括全段~每段一個主要動作;對照標題~對象和動作都要吻合;清點已用段號~檢查重複與 X|看到相同關鍵字後再問一次，整段是否真的在做標題所說的事？
+#37|the species 指回哪一樣東西？|the species;line 5;refer to|由 identify 向前追蹤。先問哪些東西有物種，再看 Wright 一直想辨認哪一樣。
+155 seek|想知道 species 指甚麼，先找哪個動詞限制它的意思？|17~identify~bought~took|identify 要有被辨認的對象。回上一句追蹤他原本不認得甚麼。~bought 接的是書，書的用途要讀到後面才知道。~took 交代帶回家，還未說明要辨認甚麼。
+155 look|哪個動作需要辨認物種？|17~identify the species|the 指向已提過的對象。回到這句之前，找他未能認出的生物。
+155 look|it 第一次指甚麼？|17~a mushroom~didn't know what it was|先遇到一個蘑菇，才出現 it。把代詞換回 a mushroom，句意仍通順。
+155 look|第二個 it 還是同一物件嗎？|17~took it home~bought a book~identify the species|帶回家的是剛才遇到的東西。書在之後才買，作用是協助辨認。
+155 seq|沿着同一物件追蹤三個動作|encountered~遇到蘑菇;took it home~帶回家;identified~認出品種|三個動作都圍繞同一個蘑菇。物種屬於這個被研究的對象。
+156 test|最近的名詞一定是答案嗎？|book>辨認工具;foraging>活動名稱;John Wright>執行辨認的人|每個候選詞都要能成為被辨認的生物。單靠距離容易誤選 book。
+157 quiz|哪個答案最精準地回指 a mushroom？|the mushroom he encountered;mushrooms in general;his book|單數 a mushroom 限定這一次遇見的對象。只寫複數會失去這層指向。
+154 result|寫清楚屬於哪個蘑菇的品種|the mushroom species that Wright encountered|也可以簡答 the mushroom。先核對動作對象，再核對單複數。
+157 skill|追蹤指代的三步|找動詞~需要甚麼對象？;向前追~哪個名詞參與相同動作？;替換驗證~語義和數目是否吻合？|最近的名詞只是候選，最後由整條動作關係確認。
+#38|Wright 怎樣把挑戰發展成職業？|paragraph 3;explain how;progressed;challenge;career|先畫出起點和終點，再從原文補上中間的行動。how 要交代發展過程。
+159 row|過程中要補哪幾個位置？|challenge>遇到甚麼難題？;response>怎樣解決？;continuation>怎樣知道他持續下去？;career>哪些工作足以證明？|先留四個位置。每找一項證據，便把它放回相應的階段。
+160 seek|哪幾個字揭示他要解決的具體困難？|17~didn't know what it was~annoyed~encountered|不知道品種，才有下一步買書查證。~annoyed 是情緒。繼續讀令他煩惱的原因。~encountered 交代偶遇，還未交代困難。
+160 look|第一個難題是甚麼？|17~a mushroom~annoyed~didn't know what it was|annoyed 是反應。真正的困難是他無法辨認遇到的蘑菇。
+160 look|So 後面哪三個動作回應難題？|17~took it home~bought a book~managed to identify|帶回家、買書、成功辨認。managed to 把學習方法和結果接起來。
+160 look|哪一句證明他一直做下去？|17~carried on~ever since|carried on 表示持續，ever since 把那次經歷和後來的工作連起來。
+161 look|由甚麼活動開始成為工作？|17~teaching evening classes~lead mushroom picking trips~ninth nature guidebook|教課、帶團、撰寫指南都是職業活動。ninth 也印證他持續寫作。
+164 seq|把四段發展排成時間線|could not identify~起點;bought a book~自行學習;carried on~延續興趣;taught · led · wrote~發展成工作|用 so 連起難題與行動，再用 then 把持續學習帶到職業活動。
+162 test|只交代中段或終點會漏去甚麼？|He bought a book.>欠缺困難與職業結果;He leads trips.>欠缺起因與學習過程|每句都與原文有關，但單獨一句都不能回答 progressed from … to …。
+163 test|換成概括語句是否已經足夠？|He liked mushrooms.>沒有寫出認不出的困難;He wrote guidebooks.>跳過了自學和持續參與|用 identify 交代難題，補回他怎樣從不懂變成懂得教人。
+160 fill|先寫困難和解決方法|He could not identify a mushroom, so he __.~bought a book and learned to identify it|第一句同時交代 problem 和 response。it 回指 mushroom。
+161 fill|以持續的行動接上專業工作|He carried on, then __.~taught evening classes, led mushroom-picking trips and worked on nature guidebooks|保持第三人稱。用三個並列動詞交代職業發展。
+164 quiz|哪個片語將一次經歷延伸為長期投入？|carried on ever since;was annoyed;took it home|時間線不能由買書直接跳到當導師。補上持續發展這一步。
+158 result|連成兩句完整的過程答案|He could not identify a mushroom, so he bought a book and learned to identify it. He carried on, then taught evening classes, led mushroom-picking trips and worked on nature guidebooks.|對照自己的答案，找出難題、回應、持續和職業四部分。用自己的句式也可表達相同過程。
+164 skill|由 X 到 Y 的解釋題|起點~有甚麼困難？;轉變~採取甚麼行動？;持續~時間詞在哪裏？;終點~有甚麼成果？|每一個箭嘴都要有原文支持。把缺了的過程補回句子。
+#39|哪件事被 Wright 形容為 a privilege？|a privilege;line 11;for Wright|先在第 5 段找出目標詞所在的句子，再沿句子結構找主語。
+166 seek|在 is something very special 之前，找出被評價的事物。|19~A connection to nature~in my eyes~make a living|第一個 is 之前的主語是與大自然的連繫。稍後再看第二個 is 如何補充評價。~in my eyes 表示誰作出判斷。要找的是判斷的對象。~make a living 在 and 之後。先鎖定前半句。
+166 look|抓住句首和第二個 is|19~A connection to nature~something very special~is a privilege|句首提出一種連繫。something very special 及後面的補充都在形容它。
+166 morph|暫時抽走插入語|that, in my eyes, is a privilege~that is a privilege~in my eyes~that|in my eyes 表示誰作出評價。移開後，先看 that is a privilege 的關係。
+166 seq|沿着 that 找回句首|a privilege~評價;something very special~被形容的事物;A connection to nature~句首主語|先向前追到 something，再讀句首，找出這件特別的事情是甚麼。
+167 row|把同段幾種吸引力分開|go out and engage>接觸大自然;freedom and release>自由與解脫;connection to nature>直接連到 a privilege|本題指定一句中的稱呼。從同段相關資料中選出句法直接連到的對象。
+168 look|and 後面的幸運指甚麼？|19~I'm lucky enough~make a living from it|第二個分句換了主語 I。靠此謀生是額外的幸運，並非 a privilege 的主語。
+169 test|代入相近答案會失去甚麼？|foraging>整項活動，範圍太闊;freedom · release>出現在前一句;making a living>後一句補充的幸運|回到含有 privilege 的結構，保留 connection 的對象 nature。
+170 quiz|哪一組可以直接以 is 連起來？|A connection to nature → a privilege;A living → a privilege;Freedom → a privilege|主語是與自然的連繫。用主語和補語的關係查核。
+165 result|用動名詞短語回答 What|Having a connection to nature.|保留 to nature，說清楚和甚麼建立連繫。毋須把職業也寫進答案。
+170 skill|在長句中辨認評價對象|鎖定詞組~哪一個分句？;移開插入語~誰在表達意見？;找回主語~哪件事受評價？|把句子縮短再還原，確保指向同一件事。
+#40|哪一種吸引力較難從表面看出？|paragraph 5;less obvious;attraction|先寫下容易看見的活動，再找 Wright 從外在活動轉到內在感受的位置。
+172 look|訪問者先問了甚麼？|18~appeal~finding wild food|找到野生食物是問題的起點。答案要回到指定的第 5 段找更深入的吸引力。
+172 look|第一句先提到哪種活動？|19~go out~engage with the natural world|出外接觸自然是直接看得見的活動。繼續讀句子剩下的部分。
+173 seek|哪個字提示讀者接下來會超越表面原因？|19~but~gentle~engage|but 把目光由外出接觸自然轉到尚未提及的好處。~gentle 形容方式，繼續找引入另一層意思的連接詞。~engage 指接觸大自然，再向右找轉折。
+173 look|哪一個訊號叫你往下讀？|19~but there's so much more to it|but 引出轉折。more 提示後面還有額外的吸引力，正好呼應 less obvious。
+174 look|從現代生活中得到甚麼感受？|19~freedom~release from modern day life|freedom 是自由感。release 要讀到 from 後面，才知道從甚麼生活中抽離。
+174 look|除了抽離，還建立了甚麼？|19~connection to nature~very special|一方面從現代生活中釋放出來，另一方面與大自然建立特別的連繫。
+175-176 test|哪幾種答案偏離提問角度？|finding wild food>活動表面的目的;engage with nature>只讀到轉折前;make a living>Wright 個人的職業機遇|逐項檢查是否既深入又適用於一般參與者。職業收入只屬 Wright 的個人經歷。
+177 morph|把籠統答案寫得更具體|It helps people engage with nature.~It gives people a sense of freedom and release from modern day life.~engage with nature~freedom and release|加入心理層面的感受。最後補上與大自然建立的特別連繫。
+174 quiz|哪一處最能提示應深入一層？|but there’s so much more to it;go out;finding wild food|在轉折後找作者真正想補充的意思，別只停在開首的表面好處。
+171 result|把感受和連繫放進同一句|It gives people a sense of freedom and release from modern day life, as well as a special connection to nature.|as well as 補充另一層吸引力。兩項都來自第 5 段。
+177 skill|找出表面以外的答案|辨認限定詞~less obvious;圈轉折~but、more;往下讀~心理感受與意義|先寫出轉折前後的分別，才決定哪一邊回答問題。
+#41|哪兩個片語標示說話者的角度？|paragraph 5;paragraph 7;from my perspective|from my perspective 表示「依我看」。逐段找表明觀點屬於誰的短語。
+179 row|區分觀點標記與意見內容|誰在說？>from my perspective;他怎樣評價？>重要、特別、珍貴|先把個人角度暫時抽走。若仍然留下完整評價，抽走的部分便值得試換。
+180 part|在第 5 段找出插入語|1~Paragraph 5|先找 Wright 對大自然的評價，再看逗號之間的字。
+180 seek|哪個片語表明接下來只是 Wright 個人的看法？|19~in my eyes~a privilege~very special|in my eyes 在逗號之間。換成 from my perspective 再讀。~a privilege 是被表達的看法。找誰持有這個看法。~very special 是形容內容。找標示觀點來源的插入語。
+180 look|哪一段字可以暫時拿走？|19~in my eyes~a privilege|拿走 in my eyes，仍有 that is a privilege。被拿走的是表明角度的片語。
+180 morph|試用題目所給的短語替換|that, in my eyes, is a privilege~that, from my perspective, is a privilege~in my eyes~from my perspective|句子保留同一個評價，說話者仍是 Wright。第一格抄原來的 in my eyes。
+181 part|在第 7 段重做替換測試|2~Paragraph 7|留意他怎樣形容微小事物的重要性。找出誰認為重要。
+181 seek|在第 7 段找出同樣能標示觀點的片語。|21~for me~the little things~the most important|兩個逗號夾着 for me，說話者是 Wright。~the little things 是他正在評價的事物。留意 which 後的插入語。~the most important 是評價。試找可以抽走而保留評價的部分。
+181 look|which 後的逗號夾着甚麼？|21~the little things~for me~the most important|for me 指出這是 Wright 的個人看法。the most important 才是他給的評價。
+181 morph|檢查換詞後的句意|which, for me, are the most important~which, from my perspective, are the most important~for me~from my perspective|for me 在本句表示「對我而言」，沒有表示代別人做事。
+182 test|為何不能直接抄評價？|a privilege>他如何看待連繫;the most important>他如何評價小事|兩項回答「他怎樣看」，空格要回答「這是誰的角度」。替換後的位置也不同。
+183 quiz|哪一組只包含觀點標記？|in my eyes · for me;a privilege · for me;in my eyes · the most important|把兩個短語都換成 from my perspective，逐句讀出來，確認評價內容沒有消失。
+178 result|按指定段落次序填寫|(i) in my eyes;(ii) for me|第一格保留複數 eyes，第二格只填兩個字。切勿把替換詞當作答案。
+183 skill|辨認個人角度的三步|找評價~他說了甚麼？;隔開標記~這是誰的看法？;換入測試~原意有否改變？|有些片語在另一句的意思不同，永遠用眼前的句子驗證。
+#42|哪一句評論最能代表指定的說話者？|person or organisation;ONE comment;best represents;ONCE;NOT used|四個對象，五句評論。先分辨三篇文章中的聲音，再替每位說話者尋找最貼切的一句。
+186 seq|跨篇配對需要保留哪些資料？|角色~誰在說？;重點~關心甚麼？;語意~哪句換了說法？;餘項~誰沒有出現在名單？|文章與評論有關只是第一步。每次都要核對說話者的身份。
+186 row|先建立人物索引|Text 2>AFCD · 政府部門;Text 3>Wanda Huang · 採集者;Text 3>Uwe Opocensky · 廚師;Text 4>John Wright · 受訪者|Text 3 有兩個人。同一篇的句子要依引述者分開記下。
+187 speech|A 說的是哪一種轉變？|A~one mushroom~changed my entire life|一個具體物件帶來人生轉折。找有起點、有後續發展的故事。
+187 speech|B 把甚麼行動排在第一？|B~first speak~someone who knows|先請教懂行的人。查證時要找到提出這項建議的聲音。
+187 speech|C 邀請讀者做甚麼？|C~try them~Totally delicious|作者請人親自品嚐，重點在風味。留意哪一位直接評論味道。
+187 speech|D 的警告和 B 有何差別？|D~Know what~before|D 要當事人事先弄清楚規則或風險。它沒有規定要先跟某個人交談。
+187 speech|E 擔心甚麼流失？|E~heritage~lost|把 heritage 暫時理解為傳承下來的東西。搜尋傳統知識和文化的同義表達。
+188 part|AFCD 在哪個小標題下發言？|1~AFCD|先找機構全名與 says。留意發言的邊界，不要把全篇守則都歸給它。
+188 seek|哪一個片語點出 AFCD 提醒的許可條件？|8~express permission~country park~living or dead|express permission 指明確批准，能幫你辨認這個機構負責的內容。~country park 交代地點，繼續找到 without 後面的要求。~living or dead 交代植物的狀態。條件在句末。
+188 look|政府部門具體提醒了甚麼？|8~AFCD~illegal~express permission|Know the Law! 下的 AFCD 提及郊野公園的法律限制及明確許可。
+189 look|換成私人土地，要向誰取得許可？|8~private land~permission from the landowner|兩種地點雖然不同，共通點都是要先弄清楚可否採摘和誰能批准。
+190 row|把官方提醒換成一般警告|country park>查明是否獲明確許可;private land>先問土地擁有人;共同要求>出發前清楚限制|D 的語氣最貼近這項預先了解規則的要求。它是概括的評論。
+191 look|B 看來也合理，它來自哪裏？|3~partnering up with a local expert|這句來自第 3 段一般守則。機構的發言在第 8 段，內容關於許可。
+191 test|把 B 和 D 放回各自的位置|B · 先找懂行的人>第 3 段 · 一般建議;D · 先了解限制>第 8 段 · AFCD|用題目指定的機構作最後篩選。機構的提醒與 D 更接近。
+192 test|其餘三句能代表 AFCD 嗎？|A · 人生轉折>個人經歷;C · 美味>口味評價;E · 傳承>文化流失|政府部門這段只講許可和法律。保留 D，其他評論留給餘下人物檢查。
+190 match|第一項配對有甚麼根據？|AFCD~permission~D|由機構的發言找到許可要求，再連至出發前要弄清楚規則的 D。
+193 part|Huang 最擔心甚麼消失？|2~Wanda Huang|她的經歷包括童年採集、飲食和教學。找能反映她價值判斷的情緒詞。
+194 look|生活方式改變後，失去了甚麼？|14~supermarket~Chile~Mainland|她以超市出售的外來食物為例，說明人們如何逐漸疏遠本地環境。
+193 look|哪個情緒詞指出她在乎甚麼？|14~sad~this knowledge~valuable|她為人們不重視這種知識而難過。再往前找 this knowledge 的內容。
+194 look|誰仍然保存這些知識？|14~elderly villagers~local knowledge~edible wild plants|長者保留辨認本地可食用野生植物的知識，正是可以傳下去的生活智慧。
+195 seek|哪個字最能把 Huang 的願望連到 heritage？|14~culture~money~environment|culture 可包括代代保存的生活知識。把它連到前面長者仍掌握的技能。~Huang 排除了賺錢的動機。向後找她想重建的連繫。~environment 是其中一種連繫。再看 and 引入的另一項。
+195 look|由知識走到文化|14~re-establishing~our connection~our culture|她希望重建人與環境及文化的連繫。把這個願望和剛才的憂慮放在一起。
+195 seq|原文沒有 heritage，怎樣連過去？|local knowledge~本地知識;elderly villagers~長者保存;our culture~共同文化;heritage~傳統與傳承|這些詞合起來支持 E。她不願眼看上一代的知識失去價值。
+196 test|Huang 的童年和教學會指向 A 或 B 嗎？|A · one mushroom>她跟父親採藍莓，沒有這個人生轉折;B · ask an expert>她舉辦工作坊，未主張必須先請教人|把「本身是專家」和「要求別人先請教專家」分開。
+197 test|另兩種聲音來自誰？|C · 風味>Text 3 另一位說話者的引語;D · 事先了解限制>Text 2 的官方提醒|Huang 在結尾關心的是文化與環境連繫。別把同篇所有話都當成她說的。
+198 match|配對第二項，保留概念上的對應|Wanda Huang~local knowledge · culture~E|由具體的本地知識推到文化傳承。沒有出現 heritage 原字，仍可找到充分依據。
+199 part|怎樣找出同一篇中的另一個聲音？|3~Uwe Opocensky|從姓名讀到 says，確定引號內是誰在評論。
+199 look|先確認說話者的身份|12~Uwe Opocensky~chef-owner~says|他是上環餐廳的廚師兼東主。身份提供搜尋方向，還要用他自己的話驗證。
+200 seek|廚師直接讚賞的是哪一種特質？|12~taste~soil~Sheung Wan|taste 後面是 much deeper。從他稱讚的特質配到 delicious。~soil 解釋風味從何而來。找廚師先稱讚了甚麼。~Sheung Wan 交代餐廳的位置。到引號內看他怎樣評價食材。
+200 look|引語實際評價了哪兩項？|12~taste is much deeper~flavour~soil|他把味道的層次連到自然環境和泥土。delicious 是對風味讚賞的概括。
+201 test|逐一刪去不符引語的重點|A · 蘑菇改變人生>沒有敘述個人起點;B · 先請教人>沒有給新手指示;D · 出發前注意>沒有討論規則;E · 保存傳承>沒有提長者知識|回到引號內，留下能用 taste 和 flavour 支持的評論。
+202 row|同一篇文章，兩種觀點|Huang>健康、文化與環境連繫;Uwe>土壤帶來的風味|以姓名及引號為界。即使兩人都談野生植物，也只能把味道這句配給 Uwe。
+200 match|把廚師的引語配回評論|Uwe Opocensky~taste · flavour~C|原文談的是食材的風味。C 邀請人親自品嚐，語意最接近。
+203 part|Wright 的人生轉折從何而來？|4~John Wright|要配整段經歷，先找起點，再找現在的職業。兩端都要能支持同一句評論。
+203 seek|在 Wright 的故事裏，哪一件具體事物引發人生轉變？|17~a mushroom~annoyed~I didn't know|a mushroom 正是後來查書、學習、入行的起點。~annoyed 是受挫的情緒。找令他產生這種感受的物件。~I didn't know 描述難題。往前找他不認得的東西。
+203 look|受訪者為甚麼開始學習？|17~encountered a mushroom~annoyed~didn't know|一個認不出的蘑菇令他決定學習。留意接下來他怎樣解決問題。
+204 seq|一次辨認怎樣改變他的生活？|a mushroom~認不出;bought a book~自學辨認;carried on~一直持續;classes · trips · books~成為職業|把挑戰、行動和職業連起來，才足以支持 changed my entire life。
+205 test|他有先請教專家嗎？|B · first speak to someone>預期先諮詢他人;bought a book>原文記載他買書自學|Wright 後來成為導師，但他描述的起點是自己查書。
+206 test|其他評論為何不及 A 貼切？|C · 美味>起點是辨認困難;D · 出發前須知>他由不懂開始求知;E · 文化流失>訪問談自由、身心和天然食品|A 能同時概括那個蘑菇和延續至今的事業。
+205 match|把事件和後來的改變連起來|John Wright~mushroom · career~A|一件小事改變職業方向，與 A 的人生轉折吻合。
+207 quiz|餘下哪句在文中有根據，卻無指定說話者？|B · first speak to someone;D · Know what you’re doing;E · our heritage|第 3 段的建議來自一般守則。名單上沒有指南作者或那位本地專家。
+208 row|從人物倒查評論，檢查沒有重複|AFCD>許可與規則 · D;Wanda Huang>本地傳承 · E;Uwe Opocensky>風味 · C;John Wright>轉折 · A|四個字母各用一次。B 與採集有關，卻無法交給四個指定對象中的任何一位。
+185 result|依試卷行次核對四項|(i) AFCD · D;(ii) Wanda Huang · E;(iii) Uwe Opocensky · C;(iv) John Wright · A|沒有使用 B。先按人名核對，再看字母，避免照圖中氣泡位置抄寫。
+209 row|回看圖片、換詞與選材題|24 · 圖片>按動作和物件核對;25–26 · 換詞與填空>範圍、詞性、所屬關係;27 · 健康>尋找直接風險;28 · 目的>概括定義、守則和法律|先讀指令中的限定詞，才決定哪一種證據算數。
+209 row|回看推論與文法題|29 · 判斷>確認誰做甚麼;30–31 · 完句>核對 can、are 和取詞要求;32 · 同義詞>換入原句;33 · 片語>向後讀原因|同一個字可以在兩句中出現，動作方向和語法位置仍要分開核對。
+210 row|回看不同層次的證據|34 · 舉例>把概念化成植物類別;35 · 摘要>先對齊改寫;36 · 標題>找段落功能;37 · 指代>追蹤動作對象|先判斷證據要細至一個詞、長至一整段，還是跨越幾句。
+210 row|回看長答案與觀點題|38 · 發展>以時間線補足過程;39 · 評價對象>找主語與補語;40 · 深層意思>追蹤轉折;41 · 個人觀點>抽走標記試讀|同樣是 Wright 的回答，問題的動詞和限定詞決定你應保留的部分。
+210 skill|把跨篇配對方法帶到下一份卷|先認聲音~人名、機構與引號;再提煉觀點~用幾個詞歸納;雙向核對~評論能否追溯到本人？|先讀遍各人的說話，再用排除法核對餘項。一般背景資料也可能是干擾選項。

@@ -1,0 +1,85 @@
+#1|網頁的兩個閱讀層次|8|先分開頁首的選單和正文的定義，兩者的用途不同。
+Home;Join Us|哪一行是導覽列？|由 Home 讀到 Join Us，豎線把六個目的地分開。先辨認哪裏可以取用網站名稱。
+identifying;collecting;eating;grow wild in nature|定義要保留哪兩部分？|三個並列動作交代人做甚麼，最後的關係子句限定植物的生長環境。
+#2|從定義轉到守則|9|留意冒號。它預告下文是一組共同遵守的規則。
+rules;every forager;should follow|規則適用於多少人？|讀 every 的範圍和 should 的語氣，再向下逐條核對。
+#3|第一條守則與理由|9|先看簡短的禁令，再找作者建議的新手做法。
+Never;solo|哪種起步方式要避免？|Never 加強否定。solo 說明應避免的是獨自行動。
+begin;local expert;teach;keeping you safe|同行有哪兩項作用？|who 引出專家能做的事。教採集方法和保障安全同時發生。
+#4|由個別植物擴展至整體|10|先找描述周圍的字，再看這些植物和人共同屬於甚麼。
+herbs, bushes, and trees;around you|三個名詞共用哪個位置？|around you 同時修飾前面三類植物，不限於最後一項 trees。
+ecosystem;of which;part|which 指向哪一個整體？|把後半句重組為 you are a part of the ecosystem，便能看出部分和整體的關係。
+#5|辨認風險與禁止行動|10|把第一句的風險詞與第二句的大寫警告配成一對。
+identify;poisonous plants|先要學會哪一種辨認？|poisonous 限定需要辨認的植物，後面的子句說明有機會遇到它們。
+DO NOT EAT;POSITIVELY IDENTIFY;KNOW TO BE SAFE|警告包含哪兩個判斷？|跟着 and 讀到句末。要能準確辨認，也要確定安全。
+#6|名單與採摘限制|11|先找要認識的植物，再辨別文中提出的兩種理由。
+endangered species list;your area|哪一份名單適用？|your area 限定所在地。listed on 把植物和名單連起來。
+unethical;also illegal|作者從哪兩個角度評價？|Apart from 引出道德問題，also 再加上法律層面的限制。
+#7|怎樣給植物恢復的時間？|12|把短促警告展開為數量、時間和存疑時的做法。
+greedy|感嘆號加重了甚麼？|先保留「貪心」這個概念。下句會說明怎樣的採摘量才恰當。
+as much as you need;never take ALL|採多少和留下多少有何關係？|按需要限制採摘量，再看 never 和 ALL 怎樣避免某一種植物被採光。
+After harvesting;time to recover;before returning|兩個時間詞包住甚麼行動？|採摘後、再次到訪前，要留出足夠的恢復時間。
+If in doubt;don't collect|存疑時要怎樣做？|If 先交代條件，逗號後的否定指令才是要採取的做法。
+#8|辨認機構的發言範圍|13|先看 says 前的名字，再按地點比較文中提及的許可。
+AFCD;country park;express permission|誰在提醒郊野公園的限制？|沿着 says 找發言者。cut、pick、uproot 是受限動作，without 帶出條件。
+private land;landowner|換了地點，許可由誰給予？|also 承接限制，private land 帶出另一地點。留意 landowner 指出許可來源。
+#9|由人物身分讀到生活習慣|14|首段以 Wanda Huang 為中心，先介紹經驗，再舉日常例子。
+experienced;edible and medicinal plants|她懂得甚麼？|who 後面的內容補充她如何運用經驗，留意 edible 和 medicinal 的並列。
+incorporate;avoids;as much as possible|她選擇和避開甚麼？|把 incorporate 和 avoids 分開讀。句末表示盡量做到，沒有聲稱完全杜絕。
+even;wine and shampoos|為甚麼加 even？|even 標出可能令人意外的例子。酒與洗髮用品顯示用途不限於食物。
+#10|童年經歷如何延伸到觀點？|15|先讀人物和時間，再把童年事例與後面的反思分開。
+interest;child in Canada;her father;taught her|誰開始感興趣？誰教導？|started 的主語是 interest。後半句換成父親，took 和 taught 共用這個主語。
+picked blueberries;made pancakes;tea;nuts|哪些材料有甚麼用途？|採藍莓後做早餐，再讀松針與松果的用途。留意 and then 引出下一個動作。
+for me;fun experience;fondly|哪些字透露回憶的語氣？|for me 標明個人角度，fun 和 fondly 都支持她很喜歡這段經歷。
+don't have to;ploughing;sowing|哪些工作可以省去？|否定落在 have to，表示毋須從事後面列出的兩項農務。
+happens naturally;just like;hunters and gatherers|比較用了哪個時代的例子？|先讀主句如何描述採集，再看 just like 引出靠狩獵採集為生的人類。
+#11|根部、養分和健康的因果關係|16|先分開野生植物和商業種植蔬菜，再看 Huang 如何解釋自己的觀點。
+originated from;long roots;deep into the soil|長根屬於哪一組植物？|which 緊接 wild plants。長根能深入土壤，為下一句的養分解釋作準備。
+This means;nutrients;trace minerals|This 承接哪一個特徵？|把 This 換成根部能深入土壤這件事，再讀吸收養分的結果。
+commercial farming;bigger, sweeter, and faster-growing;but|but 前後各形容哪個部分？|三個比較級修飾蔬菜。but 後轉到根部縮短的情況。
+As a result;no longer;all|根部縮短帶來甚麼轉變？|留意 no longer 和 all 的範圍。文意是無法再吸收全部養分，並非完全沒有吸收。
+healthier;wild plants;than|哪一邊是 Huang 認為較健康的選擇？|先讀 than 前的選擇，再看比較對象。結論屬於受訪者的觀點。
+#12|分辨兩位引述者|17|餐飲業在同一段由兩人談及，一位談業界反應，另一位親述風味。
+workshops;welcomed;chefs|工作坊得到甚麼反應？|which 回指 workshops。by chefs 標明歡迎活動的是哪一群人。
+interest;food and beverage industry;fascinated|they 指哪一群人？|由行業名稱找回從業者，再看他們對身邊哪些東西可以吃感到好奇。
+Uwe Opocensky;taste;flavour;soil|哪一位親自描述味道？|引號前換了說話者。because 把味道與天然生長環境連起來。
+#13|香港有哪些植物資源？|18|由段首的概括開始，依次找原因、延伸例子和本地飲品。
+rich pickings;because of;high biodiversity|原因如何限定片語的意思？|because of 將採集選擇的豐富程度連到生物的多樣性。
+subtropical zone;both;tropical plants;colder climates|地理位置有甚麼好處？|把 both 和 and 的兩端並排讀。兩種不同氣候條件的植物都能生長。
+Apart from;also;medicinal plants|植物還可作甚麼用途？|Apart from 先保留食用用途，also 補上採集藥用植物的目的。
+24 flavours;good example;wild herbs|茶名在段落中起甚麼作用？|看 example 後面所解釋的事情，飲品用來印證野生草藥豐富。
+#14|由時間限制走到文化反思|19-20|Nevertheless 改變段落方向。把市民、村民和 Huang 的說話分開整理。
+Nevertheless;because;long hours|資源豐富，市民為何仍難以參與？|轉折後先提困難，because 再交代工時長和缺乏時間。
+supermarket;Chile;Mainland;lost|兩個產地共同說明甚麼？|把超市購物與下一句的環境連繫合讀，留意 Huang 怎樣解釋生活方式的改變。
+elderly villagers;possess;local knowledge|哪些人仍然掌握知識？|It is … who 突出長者。about 後面交代知識涉及的內容。
+sad;this knowledge;valuable|哪件事令她難過？|this knowledge 指上一句的本地植物知識。留意 do not 如何改變評價。
+making money;re-establishing;our culture|她最後提出哪一個目標？|Huang 排除賺錢的動機，強調要恢復人與環境和文化的連繫。
+#15|誰在回答網民的問題？|21|先分清提問者和受訪者，往後引語中的 I 才有清楚的指向。
+Naturalist;John Wright;answers questions|怎樣辨認受訪者的背景？|Naturalist 和 avid forager 交代兩個身分，後面的 answers 指出他負責回答。
+#16|第一個問題問起點|22|網民的動詞決定應該追蹤哪一段人生經歷。
+How;get into|get into 在這裏問甚麼？|它問怎樣開始接觸這項活動。下一段先找觸發興趣的事件。
+#17|從一次偶遇到現在的工作|22-23|留意過去、持續至今和現在的時間詞，重建發展次序。
+mushrooms;first|哪個字指出開端？|It was … that 特別突出 mushrooms，first 把它放在經歷的起點。
+a mushroom;annoyed;didn't know|情緒背後有甚麼難題？|that 後說明懊惱的原因。it 指他遇到的蘑菇。
+So;took it home;bought a book;identify the species|怎樣由問題走到解決？|So 引出行動。按先後順序分辨帶回家的物件、輔助工具和辨認結果。
+carried on;ever since|哪一句把過去和現在接起來？|現在完成式和 ever since 表示那次經歷之後一直持續。
+started teaching;now I lead;currently working|哪些字區分開始和現況？|第一項說開始教課，後兩項說帶團和正在寫作。ninth 說明已有多本著作。
+#18|第二個問題問吸引力|24|留意網民如何界定活動，再看回答把吸引力擴展到哪裏。
+appeal;finding wild food|appeal 要求哪種回答？|它問哪些方面吸引人，先把「找到食物」當作起點。
+#19|活動背後的感受|24|轉折詞把戶外活動帶到心理感受，再由一般人轉到個人經歷。
+engage;but;more to it|甚麼訊號叫你繼續往下讀？|but 和 more 表明前半句仍未說盡吸引力，留意後面的補充。
+freedom;release;modern day life|release 與甚麼連用？|讀到 from 後面，才能交代人從哪一種生活的束縛中抽離。
+connection to nature;in my eyes;privilege;make a living|兩個評價各自形容甚麼？|受訪者覺得親近自然是一份福氣，也慶幸能藉此謀生。留意 and 前後主語的轉換。
+#20|第三個問題問益處|25|benefits 是複數，預期回答有多於一種作用。
+benefits|怎樣記錄不同類型的好處？|預留幾個位置，每遇到新的效果，便寫下它影響哪一方面。
+#21|由觀察力到身心感受|25-26|從生活節奏、身體活動讀到心理層面。最後一句補充具體例子。
+slows you down;observant;for me|慢下來帶來哪兩項變化？|慢下來讓人更細心，也懂得欣賞小事。for me 標出 Wright 個人的看法。
+physical activity;low-impact;move your body|身體活動有甚麼特點？|抓住 low-impact，再讀 while 引出的同時享受戶外環境。
+also;mental health|also 帶來哪個新分類？|作者從身體轉到心理。下一句會把這個分類細分。
+can help;stress;anxiety;overall mood|例子怎樣支持上一句？|由壓力、焦慮、情緒等例子讀回心理健康。保留 can help 的可能語氣。
+#22|第四個問題問趨勢成因|27|先找人們的選擇有甚麼改變，再找問題要求解釋的原因。
+trend;Why|this 指回哪一種現象？|把 this 換成人們選擇採集的趨勢，便知道下段要解釋甚麼。
+#23|消費取向怎樣連到採集？|27|由人們關注食物，讀到生產者和製作方式，最後回到野生食物。
+I think;more attention|這是誰對趨勢的解釋？|I think 標示受訪者的看法。more 提示人們對食物的關注增加。
+how we treat our bodies;smaller producers;better quality|對身體的重視如何影響選擇？|has pushed … towards 把重視身體和選擇生產者連起來。
+organic and natural;nothing more organic;foraged wild food|最後怎樣回應網民的問題？|先說人們偏好天然製作，再以最高程度的說法突出野生食物。這是 Wright 對潮流的解釋。
