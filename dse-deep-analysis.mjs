@@ -66,7 +66,7 @@ export function renderRichBody(page, query = '', assetUrl = filename => filename
   return rows.sort((a,b)=>a.top-b.top).map(row=>row.html).join('');
 }
 
-export function createDeepAnalysisReader({ getReadingMark, verifySourceAdmin = async () => false } = {}) {
+export function createDeepAnalysisReader({ getReadingMark, onCourseClose, verifySourceAdmin = async () => false } = {}) {
   const dialog = document.createElement('dialog'); dialog.className = 'deep-reader';
   dialog.setAttribute('aria-labelledby', 'deep-title'); document.body.append(dialog);
   let data, question, article, answers, userId, selected = 0, mode = 'guided', query = '', category = '', openedBy, progress = {}, supplement = false;
@@ -79,27 +79,36 @@ export function createDeepAnalysisReader({ getReadingMark, verifySourceAdmin = a
   async function launch(direct=false) {
     const button=$('[data-motion-go]');
     if(!button || button.disabled || player || article.id!=='dse-2025-b1') return;
+    const whole=dialog.hasAttribute('data-whole');
     const generation=request;
     const active=()=>request===generation && dialog.open;
     button.disabled=true;
     const status=$('[data-motion-status]');
     status.textContent='正在載入動態精讀…';
     try{
-      const {openReading}=await import('./reading-motion/player.mjs?v=20261226-b1a');
+      const {openReading}=await import('./reading-motion/player.mjs?v=20261226-b1all');
       if(!active())return;
-      player=await openReading({article,analysis:data,number:question.number,answers,userId,active,
-        ticket:()=>getReadingMark(userId,article,question.number),
-        onClose:()=>{player=null;if(!active())return;if(direct)close();else button.focus({preventScroll:true})}});
+      const owner=userId,item=article;
+      const opened=await openReading({article,analysis:data,number:question.number,answers,userId,active,whole,
+        ticket:q=>getReadingMark(owner,item,q),
+        onClose:()=>{if(!active())return;player=null;if(direct||whole)close();else button.focus({preventScroll:true})}});
+      if(!active()){opened?.close();return}
+      player=opened;
       status.textContent='';
     }catch(error){
       if(active()){
         console.warn('Reading guide unavailable',error);
-        status.textContent='動態精讀暫未能載入。請按上方按鈕重試，或繼續閱讀下方的逐步解說。';
+        status.textContent=whole?'完整動態精讀暫未能載入。請檢查連線後重試。':'動態精讀暫未能載入。請按上方按鈕重試，或繼續閱讀下方的逐步解說。';
+        if(whole)button.hidden=false;
       }
     }finally{button.disabled=false;if(active())dialog.classList.remove('loading-motion')}
   }
   function close() { request++; player?.close(); player=null; if (dialog.open) dialog.close(); }
-  dialog.addEventListener('close', () => { document.documentElement.classList.remove('deep-reader-open'); if (openedBy?.isConnected) openedBy.focus({ preventScroll: true }); });
+  dialog.addEventListener('close', () => {
+    document.documentElement.classList.remove('deep-reader-open');
+    if(dialog.hasAttribute('data-whole'))onCourseClose?.();
+    if (openedBy?.isConnected) openedBy.focus({ preventScroll: true });
+  });
   dialog.addEventListener('cancel', () => { request++; });
   function shell() {
     dialog.innerHTML = `<header class="deep-header"><div><p class="deep-eyebrow">EDMUND · DEEP READING LAB</p><h2 id="deep-title">第 ${question.number} 題 · 深度研讀</h2></div><button type="button" data-deep-close aria-label="關閉深度解析，返回作答">✕ <span>返回作答</span></button></header>
@@ -141,7 +150,7 @@ export function createDeepAnalysisReader({ getReadingMark, verifySourceAdmin = a
     const button=event.target.closest('button'); if(!button) return;
     if(button.hasAttribute('data-motion-go'))return launch();
     if(button.hasAttribute('data-deep-close')) return close();
-    if(button.hasAttribute('data-deep-retry')) return open(article,question.number,userId,answers,openedBy);
+    if(button.hasAttribute('data-deep-retry')) return open(article,question.number,userId,answers,openedBy,dialog.hasAttribute('data-whole'));
     if(button.dataset.deepMode) { if(button.dataset.deepMode==='original' && !sourceAdmin) return; mode=button.dataset.deepMode; render(); return focusContent(); }
     if(button.hasAttribute('data-deep-category')) { category=button.dataset.deepCategory; renderNavigation(); return; }
     if(button.hasAttribute('data-deep-clear')) { query='';category='';$('[data-deep-search]').value='';render();$('[data-deep-search]').focus();return; }
@@ -155,20 +164,26 @@ export function createDeepAnalysisReader({ getReadingMark, verifySourceAdmin = a
   dialog.addEventListener('toggle',event=>{
     if(sourceAdmin && event.target.matches('.deep-original') && event.target.open) { const template=event.target.querySelector('template'); if(template) template.outerHTML=original(data.pages[Number(template.dataset.deepImage)-1]); }
   },true);
-  async function open(nextArticle, number, nextUserId, nextAnswers, trigger=document.activeElement) {
+  async function open(nextArticle, number, nextUserId, nextAnswers, trigger=document.activeElement, whole=false) {
     article=nextArticle; userId=nextUserId; answers=nextAnswers; openedBy=trigger; question={number};
+    dialog.toggleAttribute('data-whole',whole);
     selected=0;mode='guided';query='';category='';supplement=false; progress={}; sourceAdmin=false;
     dialog.classList.toggle('loading-motion',Boolean(trigger?.hasAttribute('data-b1-lesson')));
     const ticket=++request;
     dialog.innerHTML='<header class="deep-header"><h2 id="deep-title">正在載入完整解析…</h2><button type="button" data-deep-close>返回作答</button></header><p class="deep-loading" role="status">正在準備原文、逐步研讀及原版頁面。</p>';
     if(!dialog.open) dialog.showModal(); document.documentElement.classList.add('deep-reader-open');
     try {
-      const verified = await Promise.resolve().then(verifySourceAdmin).catch(() => false);
+      const verified = !whole && await Promise.resolve().then(verifySourceAdmin).catch(() => false);
       if(ticket!==request || !dialog.open) return;
       sourceAdmin = verified === true;
       if(!cache.has(article.id)) { const response=await fetch(`dse-reading-analysis/${encodeURIComponent(article.id)}/index.json?v=${ANALYSIS_REVISION}`);if(!response.ok) throw new Error('Analysis unavailable');const result=await response.json();if(result.articleId!==article.id || !result.questions?.length) throw new Error('Analysis mismatch');cache.set(article.id,result); }
       if(ticket!==request || !dialog.open) return;
       data=cache.get(article.id); question=data.questions.find(q=>q.number===number);if(!question) throw new Error('Question unavailable');
+      if(whole){
+        dialog.innerHTML='<header class="deep-header"><h2 id="deep-title">2025 B1 · 完整動態精讀</h2><button type="button" data-deep-close>返回練習</button></header><div class="deep-loading"><p role="status" data-motion-status></p><button type="button" data-motion-go hidden>重試載入</button></div>';
+        await launch(true);
+        return;
+      }
       try { const saved=JSON.parse(localStorage.getItem(key())||'{}'); if(saved && typeof saved==='object' && !Array.isArray(saved)) progress=saved; } catch {}
       shell(); $('[data-deep-close]').focus();
       if(trigger?.hasAttribute('data-b1-lesson')) await launch(true);
@@ -177,5 +192,9 @@ export function createDeepAnalysisReader({ getReadingMark, verifySourceAdmin = a
       dialog.innerHTML='<header class="deep-header"><h2 id="deep-title">解析暫時未能載入</h2><button type="button" data-deep-close>返回作答</button></header><p class="deep-loading">你的作答仍然保留。請檢查連線後重試。</p><button type="button" data-deep-retry>重試載入完整解析</button>';
     }
   }
-  return {open,close};
+  function openCourse(item,owner,trigger){
+    if(item.id!=='dse-2025-b1'||!getReadingMark||dialog.open)return;
+    return open(item,item.questions[0].number,owner,null,trigger,true);
+  }
+  return {open,openCourse,close};
 }

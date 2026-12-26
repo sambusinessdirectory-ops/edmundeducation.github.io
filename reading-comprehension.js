@@ -1,9 +1,9 @@
 import {createReadingQuestionRenderer} from './reading-question-controls.mjs?v=20261024-curation1';
 import { calculateAnswerProgress, scanningSections, BOOKMARK_LABELS, bookmarkTarget, readingBookmarkLink, validateReadingAudioTimings } from './reading-comprehension-features.mjs?v=20261018-dse-word-bookmarks1';
-import { buildReadingSubmissionQuestions, createReadingSubmissionsController } from './reading-student-submissions.mjs?v=20261226-b1a';
+import { buildReadingSubmissionQuestions, createReadingSubmissionsController } from './reading-student-submissions.mjs?v=20261226-b1all';
 import { usefulReadingInstruction } from './reading-submission-source.mjs?v=20261219-review1';
 
-import { DEEP_ANALYSIS_ARTICLES, createDeepAnalysisReader } from './dse-deep-analysis.mjs?v=20261226-b1a';
+import { DEEP_ANALYSIS_ARTICLES, createDeepAnalysisReader } from './dse-deep-analysis.mjs?v=20261226-b1all';
 const questionRenderer = createReadingQuestionRenderer({escapeHtml,dseTranslationCopy,isDse:()=>state.system==='dse',getChinese:(...args)=>window.DseReadingTranslations?.get(...args),interactiveWords});
 let deepReader;
 let superReader;
@@ -122,6 +122,7 @@ function pauseDseActivity() {
   dseActivity.started = 0;
 }
 function resumeDseActivity() {
+  if (document.querySelector('.deep-reader[data-whole][open]')) return;
   if (state.system === 'dse' && state.view === 'exercise' && !state.dseSubmitted && !document.hidden && !document.body.classList.contains('rc-open') && !dseActivity.started) dseActivity.started = Date.now();
 }
 function dsePracticeDuration() { return Math.min(86400000, Math.round(dseActivity.ms + (dseActivity.started ? Date.now() - dseActivity.started : 0))); }
@@ -796,6 +797,7 @@ async function openDashboard() {
 
 function setExerciseSystem(system) {
   $('[data-reading-super-entry]').hidden = true;
+  $('[data-b1-course]').hidden = true;
   if (system !== 'dse') restoreDsePaperReader();
   const dse = system === 'dse'; state.system = system;
   const exercise = $('[data-view="exercise"]');
@@ -1234,8 +1236,13 @@ function openDseDeepAnalysis(number, trigger) {
     const part = question.parts?.find(part => name === `q${number}_${part.key}`);
     return `${part?.label ? part.label + ': ' : ''}${state.answers[name] || ''}`;
   }).join('\n');
+  ensureDeepReader();
+  deepReader.open(state.data, number, state.user.id, answer, trigger);
+}
+function ensureDeepReader() {
   deepReader ||= createDeepAnalysisReader({
     verifySourceAdmin: verifyDeepAnalysisSourceAdmin,
+    onCourseClose: resumeDseActivity,
     async getReadingMark(owner, item, q) {
       if (state.fullExam || state.user?.id !== owner || state.data !== item || item.id !== 'dse-2025-b1') throw Error('Reading session changed');
       const session = state.token;
@@ -1244,8 +1251,14 @@ function openDseDeepAnalysis(number, trigger) {
       return ticket;
     }
   });
-  deepReader.open(state.data, number, state.user.id, answer, trigger);
 }
+$('[data-b1-all]').addEventListener('click', event => {
+  if (state.system !== 'dse' || state.view !== 'exercise' || state.fullExam || !state.user || !state.token ||
+      state.data?.id !== 'dse-2025-b1' || !state.exerciseReady) return;
+  pauseTimer(); pauseDseActivity(); el.audio.pause(); closePopovers();
+  ensureDeepReader();
+  deepReader.openCourse(state.data, state.user.id, event.currentTarget);
+});
 function restoreDseDraft() {
   if (state.system !== 'dse') return;
   try { state.answers = JSON.parse(localStorage.getItem(dseDraftKey()) || '{}') || {}; } catch { state.answers = {}; }
@@ -1737,9 +1750,9 @@ async function openDseExercise(id) {
     }
     setExerciseSystem('dse');
     const entry = await loadDseArticleData(id);
-    $('[data-dse-tools-notice]').textContent = DEEP_ANALYSIS_ARTICLES.has(id)
-      ? '完成每題後，可查看參考答案及完整深度解析。'
-      : '答案及分析會稍後加入。';
+    $('[data-dse-tools-notice]').textContent = id === 'dse-2025-b1' && !state.fullExam
+      ? '可在頁首直接開啟完整動態精讀。完成個別題目後，亦可在題下核對答案及研讀解說。'
+      : DEEP_ANALYSIS_ARTICLES.has(id) ? '完成每題後，可查看參考答案及完整深度解析。' : '答案及分析會稍後加入。';
     updateReadingFlashcardLink(`dse/reading/part-${state.data.section.toLowerCase()}/${state.data.year}`);
     resetAttemptState();
     state.dseAttemptId = null; state.dseSubmitted = false; state.dseRemoteReady = false;
@@ -1762,6 +1775,7 @@ async function openDseExercise(id) {
     history.replaceState({}, '', url); document.title = `${entry.title}｜DSE 閱讀理解`;
     showView('exercise'); updateTimer(); updateFloatingOffsets();
     $('[data-reading-super-entry]').hidden = id !== 'dse-2023-a' || Boolean(state.fullExam);
+    $('[data-b1-course]').hidden = id !== 'dse-2025-b1' || Boolean(state.fullExam);
     if (requestedCuration && id === 'dse-2023-a' && !state.fullExam) void openReadingSuperCuration();
     if (url.hash) requestAnimationFrame(() => document.getElementById(url.hash.slice(1))?.scrollIntoView({ block: 'start' }));
   } catch (error) {

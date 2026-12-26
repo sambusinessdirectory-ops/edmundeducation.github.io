@@ -22,7 +22,7 @@
   <link rel="stylesheet" href="shared-system-nav.css?v=20261128-no-transition3">
   <link rel="stylesheet" href="reading-comprehension.css?v=20261219-review1">
   <link rel="stylesheet" href="learning-word-bookmarks.css?v=20260901-word-brush1">
-  <link rel="stylesheet" href="dse-deep-analysis.css?v=20261226-b1a">
+  <link rel="stylesheet" href="dse-deep-analysis.css?v=20261226-b1all">
 <link rel="stylesheet" href="/eddy-global-dialogues.css?v=20261028-hover-guard1">
 <link rel="stylesheet" href="theme-finder.css?v=20261028-grouped">
   <meta name="apple-mobile-web-app-title" content="閱讀理解">
@@ -299,7 +299,15 @@
         <button type="button" data-answer-progress-toggle aria-expanded="true" aria-controls="answer-progress-content">隱藏進度</button>
       </div>
       <section class="exercise-header panel">
-        <div><button class="text-button" type="button" data-back-dashboard>← 返回閱讀練習</button><p class="eyebrow" data-exercise-kicker>PRACTICE 69 · IELTS READING · PASSAGE 1</p><h1 data-exercise-title>Albert Einstein</h1></div>
+        <div><button class="text-button" type="button" data-back-dashboard>← 返回閱讀練習</button><p class="eyebrow" data-exercise-kicker>PRACTICE 69 · IELTS READING · PASSAGE 1</p><h1 data-exercise-title>Albert Einstein</h1>
+          <div class="b1-course" data-b1-course hidden>
+            <button type="button" data-b1-all aria-haspopup="dialog" aria-describedby="b1-course-note">
+              <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 4a1 1 0 0 1 1.5-.87l14 8a1 1 0 0 1 0 1.74l-14 8A1 1 0 0 1 5 20Z"/></svg>
+              完整動態精讀 <span>Q22–42</span>
+            </button>
+            <p id="b1-course-note">毋須先作答，可連播全部 21 題或直接選題。</p>
+          </div>
+        </div>
         <div class="timer-card" data-timer-card>
           <div class="timer-display"><span data-timer-mode-label>計時（選用）</span><time data-timer>00:00</time></div>
           <button class="timer-toggle" type="button" data-timer-toggle>▶ 開始</button>
@@ -434,7 +442,7 @@
   <script src="eddy-global-dialogues.js?v=20261027-homeonly1"></script><script src="shared-system-nav.js?v=20261128-no-transition3"></script>
   <script src="learning-word-bookmarks.js?v=20260901-word-brush1"></script>
   <script src="dse-reading-translations.js?v=20260904-dse-zh-hant-1"></script>
-  <script type="module" src="reading-comprehension.js?v=20261226-b1a"></script>
+  <script type="module" src="reading-comprehension.js?v=20261226-b1all"></script>
 <script type="module" src="reading-teaching-tools.mjs?v=20261018-hide-words1"></script>
 <script type="module" src="reading-exam-selects.mjs?v=20261018-glass-selects1"></script>
 <script type="module" src="study-support.mjs?v=20260907-study4"></script><script defer src="/eddy-password-error-dialogue.js?v=20261030-1"></script>
