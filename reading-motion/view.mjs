@@ -97,7 +97,8 @@ export function paper({q,tr,answers,article}){
     if(k==='sourceHeading'&&value===article.title)return '';
     return `<div lang="en">${e(value)}</div>${cn(article.dseTranslation?.[k])}`;
   }).join('');
-  return `<article class="paper">${eyebrow('2025 B1  /  Question '+q.number)}${cell(q.prompt,'prompt')}${q.context?cell(q.context,'context'):''}${options}<div class="photos">${images}</div>${tables}<ol>${parts}</ol><aside><strong>你的作答</strong><div>${e(answers)}</div></aside><details><summary>試卷標題與指示</summary>${intro}</details></article>`;
+  const response=answers==null?'':`<aside><strong>你的作答</strong><div>${e(answers)}</div></aside>`;
+  return `<article class="paper">${eyebrow('2025 B1  /  Question '+q.number)}${cell(q.prompt,'prompt')}${q.context?cell(q.context,'context'):''}${options}<div class="photos">${images}</div>${tables}<ol>${parts}</ol>${response}<details><summary>試卷標題與指示</summary>${intro}</details></article>`;
 }
 export function paragraph(ctx,index,focus=[]){
   const {article,lines}=ctx,p=article.paragraphs[index-1];
@@ -130,7 +131,7 @@ function result(ctx,s){
   const rows=s.arg.split(';');
   return `<div class="answer ${rows.length>1?'many':''}">${eyebrow('Reference  /  參考答案')}
     <div class="key">${rows.map(t=>`<div data-beat="rise">${e(t)}</div>`).join('')}</div>
-    <details><summary>對照你的作答</summary><div>${e(ctx.answers)}</div></details></div>`;
+    ${ctx.answers==null?'':`<details><summary>對照你的作答</summary><div>${e(ctx.answers)}</div></details>`}</div>`;
 }
 export function sourceGroup(group){
   const paragraphs=[];
