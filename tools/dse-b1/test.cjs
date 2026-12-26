@@ -15,7 +15,7 @@ function localFile(relative){
   return relative;
 }
 function init(translation){
-  window.__b1={calls:[],enhanced:false,deny:false};
+  window.__b1={calls:[],enhanced:false,deny:false,writes:[]};
   window.supabase={createClient:()=>({
     auth:{getSession:async()=>({data:{session:{user:{id:'local-qa'}}}})},
     rpc:async(name,args)=>{
@@ -23,9 +23,14 @@ function init(translation){
       if(name==='flashcard_student_login')data=[{session_token:'test-only'}];
       if(name==='flashcard_student_session_profile')data=[{id:'local-qa',name:'Local',session_token:'test-only'}];
       if(name==='dse_reading_article_translation')data=translation;
+      if(name==='dse_reading_timed_attempt'&&args.p_action!=='get')window.__b1.writes.push(args.p_action);
+      if(name==='reading_full_exam'&&args.p_action==='active')data={
+        id:'exam-qa',status:'active',examType:'dse',endsAt:new Date(Date.now()+3600000).toISOString(),
+        articles:[{id:'dse-2025-b1',section:'B1',year:2025,title:'2025 B1'}],answers:{}
+      };
       if(name==='dse_b1_motion_open'){
         window.__b1.calls.push(args.p_question);
-        data=window.__b1.deny?null:{account:'A123456789',playback:'B1234567890A',enhanced:window.__b1.enhanced,started:new Date().toISOString()};
+        data=window.__b1.deny?null:{account:'A123456789',playback:'B123456789'+args.p_question,enhanced:window.__b1.enhanced,started:new Date().toISOString()};
       }
       return {data,error:null};
     }
@@ -90,8 +95,79 @@ async function run(engine,content,revision){
     await p.locator('input[name=username]').fill('Local');await p.locator('input[name=password]').fill('test-only');await p.locator('[data-login-button]').click();
     await q(22).waitFor().catch(async e=>{console.log([...missing],(await p.locator('body').innerText()).slice(-380));throw e});
     assert.equal(await p.locator('[data-b1-lesson]').count(),21);
+    const all=p.locator('[data-b1-all]');
+    const launch=async()=>{await all.click();await dialog.waitFor({timeout:24000})};
+    const at=async n=>{await dialog.locator('.qid').filter({hasText:'Q'+n}).waitFor({timeout:16000})};
+    const toQuestion=async n=>{
+      await btn('questions').click();
+      assert.equal(await dialog.locator('[data-chapter]').count(),21);
+      await dialog.locator('[data-chapter="'+(n-22)+'"]').click();await at(n);
+    };
+    const progress=()=>p.locator('[data-answer-progress-text]').textContent();
+    const initial=await progress();
+    await all.waitFor();await p.evaluate(()=>scrollTo({top:0,behavior:'instant'}));await shot('course');
+    await resize(390,844);await shot('course-mobile');await launch();await at(22);
+    assert.equal(await position(),'01 / 14');await shot('course-mobile-open');
+    await btn('questions').click();await shot('course-mobile-questions');await p.keyboard.press('Escape');
+    await btn('paper').click();assert.equal(await dialog.locator('.paper aside').count(),0);
+    await toQuestion(23);await btn('prev').click();await at(22);
+    assert.equal(await position(),'14 / 14');
+    assert.equal(await btn('next').innerText(),'下一題');
+    await btn('next').click();await at(23);assert.equal(await position(),'01 / 26');
+    await btn('next').click();await btn('paper').click();
+    assert.match(await dialog.locator('.paper').innerText(),/Select one of the menu/);
+    await btn('back').click();assert.equal(await position(),'02 / 26');
+    await btn('ref').click();await btn('back').click();assert.equal(await position(),'02 / 26');
+    await close();await resize(320,568);await launch();
+    assert(await dialog.evaluate(d=>['header','nav','main','footer'].every(s=>{
+      const node=d.querySelector(s);return node.scrollWidth<=node.clientWidth+1;
+    })));
+    await btn('resume').click();await at(23);assert.equal(await position(),'02 / 26');
+    await resize(1440,960);await btn('questions').click();await shot('course-questions');await p.keyboard.press('Escape');
+    await p.evaluate(()=>window.__b1.deny=true);
+    await btn('questions').click();await dialog.locator('[data-chapter="7"]').click();
+    await dialog.locator('.course-status').filter({hasText:'暫未能載入'}).waitFor();await at(23);
+    await p.evaluate(()=>window.__b1.deny=false);
+    await toQuestion(29);await jump(14);await shot('course-29');
+    await btn('source').click();await btn('route').click();
+    assert.equal(await dialog.locator('[data-jump]').count(),209);
+    await p.keyboard.press('Escape');await btn('back').click();assert.equal(await position(),'15 / 31');
+    await btn('guide').click();await btn('route').click();assert.equal(await dialog.locator('[data-jump]').count(),85);
+    await p.keyboard.press('Escape');await btn('back').click();await close();
+    await launch();await at(22);
+    const total=await dialog.evaluate(async d=>{
+      const el=s=>d.querySelector(s),action=a=>el('[data-action='+a+']'),next=action('next');
+      const assert=(v,why)=>{if(!v)throw Error(why+' '+el('.qid').textContent+' '+el('.ml-index span').textContent)};
+      let count=0,results=0,questions=0;
+      for(let safe=0;safe<500;safe++){
+        await new Promise(resolve=>setTimeout(resolve,0));
+        while(d.hasAttribute('aria-busy'))await new Promise(resolve=>setTimeout(resolve,5));
+        if(el('main').dataset.scene==='task')questions++;
+        const n=questions+21;
+        assert(el('.qid').textContent==='Q'+n,'wrong sequence');
+        assert(el('.lesson-stamp').textContent.includes('B123456789'+n+' · 25B1-Q'+n+' / '),'wrong playback code');
+        if(el('.answer')){results++;assert(!el('.answer details'),'empty comparison')}
+        if(el('.quiz:not(:has(.right)),.seek:not(:has(.right))')){
+          assert(next.innerText==='看解答','no skip');next.click();await Promise.resolve();await Promise.resolve();
+          assert(el('.right'),'answer reveal');
+        }
+        count++;
+        if(next.disabled){assert(next.innerText==='已完成','disabled early');break}
+        next.click();
+      }
+      return {count,results,questions};
+    });
+    assert.deepEqual(total,{count:367,results:21,questions:21});await close();
+    assert.equal(await progress(),initial);
+    assert.deepEqual(await p.evaluate(()=>window.__b1.writes),[]);
+    assert.equal(await p.locator('[data-answer-part]').evaluateAll(ls=>ls.some(l=>['radio','checkbox'].includes(l.type)?l.checked:!!l.value)),false);
+    await p.evaluate(()=>{window.__b1.calls=[]});
+    console.log(name,'unanswered course, all boundaries, marks, menu, references, resume, retry and zero writes OK',total);
     await q(22).click();assert.equal(await p.locator('dialog[open]').count(),0);
     await p.locator('[data-question="23"] [data-answer-part]').first().fill('test');
+    await launch();await btn('resume').click();await at(42);await close();
+    assert.equal(await p.locator('[data-question="23"] [data-answer-part]').first().inputValue(),'test');
+    await p.evaluate(()=>{window.__b1.calls=[]});
     await q(23).evaluate(b=>b.click());assert.equal(await p.locator('dialog[open]').count(),0);
     assert.deepEqual(await p.evaluate(()=>window.__b1.calls),[]);
     await open(22);
@@ -131,6 +207,14 @@ async function run(engine,content,revision){
     await jump(14);await shot('reverse');await close();
     await open(42);await btn('paper').click();await shot('paper-42');await close();
     await p.emulateMedia({reducedMotion:'no-preference'});
+    await launch();await dialog.locator('select').selectOption('2');await jump(13);
+    await btn('auto').click();await at(23);
+    assert.equal(await btn('auto').getAttribute('aria-pressed'),'true');
+    assert.equal(await dialog.locator('select').inputValue(),'2');
+    assert.equal(await position(),'01 / 26');
+    assert(await btn('next').isDisabled());
+    await p.keyboard.press('ArrowRight');assert.equal(await position(),'01 / 26');
+    await btn('auto').click();await close();console.log(name,'continuous Q22 to Q23 with motion and next lock OK');
     await open(22);await btn('pause').click();
     assert.equal(await dialog.getAttribute('data-paused'),'true');
     assert(await dialog.evaluate(d=>d.getAnimations({subtree:true}).every(a=>a.playState==='paused'||a.playState==='finished')));
@@ -149,6 +233,13 @@ async function run(engine,content,revision){
     assert.equal(await dialog.count(),0);await p.locator('[data-deep-close]').click();
     await p.evaluate(()=>window.__b1.deny=false);
     if(!options.has('--smoke'))await sweep(p,dialog,open,close,resize,shot);
+    await p.evaluate(()=>{
+      history.pushState({},'','?view=full-exam&article=dse-2025-b1');
+      window.dispatchEvent(new PopStateEvent('popstate'));
+    });
+    await p.locator('[data-view="exercise"].full-exam-active').waitFor();
+    assert(!await all.isVisible());await all.evaluate(b=>b.click());
+    assert.equal(await p.locator('dialog[open]').count(),0);
     assert.deepEqual(errors,[]);assert.deepEqual([...missing],[]);
     console.log(name,'PASS');
   }finally{await browser.close()}

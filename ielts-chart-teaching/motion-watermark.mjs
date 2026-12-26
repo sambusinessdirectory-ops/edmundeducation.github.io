@@ -10,7 +10,6 @@ export function protect(dialog,mark){
  const notes=dialog.querySelector('.ml-notes');
  const counter=dialog.querySelector(mark.classic?'footer span':'.ml-index span');
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
- const code='EDU-'+mark.account+' · '+mark.playback;
  const layers=[dialog,notes].filter(Boolean).map(host=>{
   const layer=document.createElement('aside');
   layer.className='lesson-watermark'+(mark.enhanced?' enhanced':'');
@@ -35,6 +34,8 @@ export function protect(dialog,mark){
    x=.17+.66*Math.random();y=.18+.5*Math.random();
   }
   const step=counter.textContent.split('·').at(-1).split('/')[0].trim();
+  // A continuous reading session can change question and playback ticket in place.
+  const code='EDU-'+mark.account+' · '+mark.playback;
   const ref=code+' · '+mark.lesson+(mark.classic?'C':'')+' / '+step;
   const stamp=hk.format(mark.start+elapsed).replace(',','')+' HKT';
   for(const {host,layer,copies,badge} of layers){

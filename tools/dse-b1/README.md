@@ -1,6 +1,10 @@
 # 2025 B1 動態精讀
 
-Students first complete the current question in practice. Both 動態精讀 and 查看答案 · 深度研讀 use the existing per-question completion check. Only the first path opens the player directly. Opening the player from the reader preserves its page, search and scroll position. Exercise answers remain in the existing submission system. In-lesson choices are ungraded. Only the last walkthrough position is saved locally, per account, question and course revision.
+In 2025 B1 practice, 完整動態精讀 opens all 21 questions without an answer requirement. It starts at Q22 with an optional jump to the last saved step. 選題 jumps to a question, and 上一題, 下一題 and 連播 cross question boundaries without closing the player. Each question retains its step counter. The progress line covers all 367 question steps. The other tabs provide the shared 85 passage steps, current exam question and complete book. The entry is hidden and disabled in full exams.
+
+The individual 動態精讀 and 查看答案 · 深度研讀 buttons still require a completed question. Opening the player from the reader preserves its page, search and scroll position. The whole-course path leaves attempts untouched and omits the personal answer comparison. In-lesson choices are ungraded. Progress is local to the account and revision, with a separate key for the whole course.
+
+On first visiting each question during a walkthrough, obtain a verified playback code for that question before switching the visible lesson. Reuse it on revisits within the same opening. If the request fails, keep the previous marked lesson on screen and pause continuous playback. The student can retry or close the player.
 
 ## Source and teaching structure
 
