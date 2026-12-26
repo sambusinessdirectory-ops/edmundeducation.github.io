@@ -6,6 +6,7 @@ import {createHash} from 'node:crypto';
 import {prepareTranslation} from '../dse-reading-translations.mjs';
 import {articleId,prepare,expand,normalize,blocks} from '../../reading-motion/course.mjs';
 import {marked} from '../../reading-motion/view.mjs';
+import {verifyEvidence} from './verify-evidence.mjs';
 const raw=f=>fs.readFileSync(f,'utf8');
 const json=f=>JSON.parse(raw(f));
 const article=json('dse-reading-data/'+articleId+'.json');
@@ -94,6 +95,7 @@ for(const page of data.pages){
 assert.equal(data.pages.length,210);assert.equal(article.questions.length,21);
 const payload=JSON.stringify(course);
 const hash=createHash('sha256').update(payload).digest('hex');
+const evidence=verifyEvidence({article,analysis:data,course,hash});
 if(process.argv[2]==='--stage'){
   const dir=path.resolve(process.argv[3]);
   fs.mkdirSync(path.join(dir,'v1'),{recursive:true});
@@ -104,4 +106,5 @@ if(process.argv[2]==='--stage'){
 }else{
   assert.equal((await import('../../reading-motion/revision.mjs')).revision,hash);
 }
-console.log({hash,count,guide:course.guide.length,originalBlocks:total,kinds});
+if(process.argv[2]==='--audit')fs.writeFileSync(process.argv[3],JSON.stringify(evidence,null,2)+'\n');
+console.log({hash,count,guide:course.guide.length,originalBlocks:total,kinds,evidence:evidence.summary});

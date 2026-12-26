@@ -65,6 +65,7 @@ async function run(engine,content,revision){
       return route.fulfill({path:file,.../\.m?js$/.test(rel)?{contentType:'application/javascript'}:{}});
     });
     const p=await ctx.newPage();p.setDefaultTimeout(6500);
+    p.setDefaultNavigationTimeout(30000);
     p.on('pageerror',e=>{errors.push(e.message);console.log('script error',e.message.slice(0,190))});
     p.on('console',msg=>{if(['warning','error'].includes(msg.type())&&!/Failed to load resource|status of 404/.test(msg.text()))console.log('console',msg.text().slice(0,190))});
     const shot=async file=>{if(options.has('--pictures'))await p.screenshot({path:path.join(X,name+'-'+file+'.png')})};
@@ -86,6 +87,8 @@ async function run(engine,content,revision){
       await q(n).evaluate(b=>b.click());
       await dialog.waitFor().catch(async e=>{console.log(n,await p.locator('[data-motion-status],.deep-loading').allTextContents(),[...missing]);throw e});
       assert.equal(await dialog.locator('.qid').textContent(),'Q'+n);
+      assert.equal(await dialog.getAttribute('data-route'),'field');
+      await btn('learn').click();
     };
     const close=async()=>{await btn('close').click();await p.locator('[data-reading-motion]').waitFor({state:'detached'});await p.locator('.deep-reader[open]').waitFor({state:'detached'})};
     const jump=async i=>{await btn('route').click();await dialog.locator(`[data-jump="${i}"]`).click()};
@@ -96,7 +99,8 @@ async function run(engine,content,revision){
     await q(22).waitFor().catch(async e=>{console.log([...missing],(await p.locator('body').innerText()).slice(-380));throw e});
     assert.equal(await p.locator('[data-b1-lesson]').count(),21);
     const all=p.locator('[data-b1-all]');
-    const launch=async()=>{await all.click();await dialog.waitFor({timeout:24000})};
+    const launchField=async()=>{await all.click();await dialog.waitFor({timeout:24000})};
+    const launch=async()=>{await launchField();await btn('learn').click()};
     const at=async n=>{await dialog.locator('.qid').filter({hasText:'Q'+n}).waitFor({timeout:16000})};
     const toQuestion=async n=>{
       await btn('questions').click();
@@ -105,6 +109,54 @@ async function run(engine,content,revision){
     };
     const progress=()=>p.locator('[data-answer-progress-text]').textContent();
     const initial=await progress();
+    await launchField();await at(22);
+    assert.equal(await position(),'01 / 32');
+    await shot('field-opening');
+    await dialog.locator('.waypoint').first().click();
+    assert(await dialog.locator('.paragraph mark').count());
+    await btn('back').click();
+    await fieldSweep(dialog,resize);
+    await btn('route').click();assert.equal(await dialog.locator('[data-board]').count(),32);
+    await dialog.locator('[data-jump="4"]').click();await at(24);
+    const pick=async value=>dialog.locator(`[data-field="${value}"]`).click();
+    await pick(2);
+    await btn('paper').click();await btn('back').click();
+    assert.equal(await dialog.locator('.counter').textContent(),'1 / 2');
+    await pick(2);assert.equal(await dialog.locator('.counter').textContent(),'0 / 2');
+    await pick(2);await pick(3);assert.equal(await dialog.locator('.hit').count(),2);
+    await btn('next').click();await at(25);await btn('prev').click();await at(24);
+    await jump(27);await at(41);
+    await pick(1);await pick(0);
+    assert.equal(await dialog.locator('.counter').textContent(),'1 / 2');
+    await pick(2);assert.equal(await dialog.locator('.hit').count(),2);
+    await jump(31);await at(42);await close();
+    await launchField();await btn('resume').click();await at(42);assert.equal(await position(),'32 / 32');
+    await btn('next').click();assert.equal(await btn('next').innerText(),'已完成');
+    await close();
+    await p.emulateMedia({reducedMotion:'no-preference'});
+    await launchField();await btn('pause').click();
+    assert.equal(await dialog.getAttribute('data-paused'),'true');
+    await p.keyboard.press('ArrowRight');assert.equal(await dialog.locator('.field.solved').count(),0);
+    await dialog.locator('select').selectOption('2');
+    await btn('pause').click();await pick(3);
+    assert(await btn('next').isDisabled());assert.equal(await dialog.locator('.miss').count(),1);
+    assert.match(await dialog.locator('.reason').textContent(),/expert/);
+    await btn('auto').click();await at(23);await btn('auto').click();
+    await jump(24);await at(38);
+    for(const j of [0,1,2,3])await pick(j);
+    assert.deepEqual(await dialog.locator('.event').evaluateAll(els=>els.map(b=>+b.dataset.field)),[0,1,2,3]);
+    assert.equal(await dialog.locator('.event.hit').count(),4);
+    await close();
+    if(!options.has('--smoke')){
+      await launchField();
+      await animatedWalk(dialog);
+      await close();
+      console.log(name,'32 activities with animation, demonstration and motion lock OK');
+    }
+    await p.emulateMedia({reducedMotion:'reduce'});
+    assert.equal(await progress(),initial);
+    assert.deepEqual(await p.evaluate(()=>window.__b1.writes),[]);
+    console.log(name,'interactive reading, predictions, reveal, links, resume, boundaries, playback OK');
     await all.waitFor();await p.evaluate(()=>scrollTo({top:0,behavior:'instant'}));await shot('course');
     await resize(390,844);await shot('course-mobile');await launch();await at(22);
     assert.equal(await position(),'01 / 14');await shot('course-mobile-open');
@@ -189,7 +241,7 @@ async function run(engine,content,revision){
     await btn('next').click();assert(await btn('next').isDisabled());await shot('skill');await close();
     await p.locator('[data-deep-analysis="22"]').evaluate(b=>b.click());await p.locator('[data-deep-step="1"]').click();
     const state=await p.locator('[data-deep-main]').innerText();
-    await p.locator('[data-motion-go]').click();await dialog.waitFor();await btn('resume').click();assert.match(await position(),/^14 /);
+    await p.locator('[data-motion-go]').click();await dialog.waitFor();await btn('learn').click();await btn('resume').click();assert.match(await position(),/^14 /);
     await btn('close').click();await dialog.waitFor({state:'detached'});assert.equal(await p.locator('[data-deep-main]').innerText(),state);
     await p.locator('[data-deep-close]').click();
     await p.evaluate(()=>window.__b1.enhanced=true);await open(24);
@@ -252,6 +304,125 @@ async function main(){
 }
 main().catch(error=>{console.error(error);process.exitCode=1});
 
+// Exercise WAAPI as well as the reduced-motion sweep. Move the clock into
+// every reveal and finish it, so these assertions do not need long sleeps.
+async function animatedWalk(dialog){
+  await dialog.evaluate(async d=>{
+    const el=s=>d.querySelector(s),next=el('[data-action=next]');
+    const tick=()=>new Promise(resolve=>setTimeout(resolve,12));
+    async function visit(index,solved){
+      for(let attempt=0;attempt<180;attempt++){
+        await tick();
+        if(d.hasAttribute('aria-busy'))continue;
+        if(d.dataset.running==='false'){
+          if(!el(solved?'.field.solved':'.field.open'))throw Error('lost activity '+index);
+          if(solved&&el('.review-proof').disabled)throw Error('proof replay disabled '+index);
+          return;
+        }
+        if(!next.disabled)throw Error('premature advance '+index);
+        const active=d.getAnimations({subtree:true}).filter(a=>a.playState==='running');
+        for(const a of active){
+          a.pause();a.currentTime=a.effect.getComputedTiming().endTime*.5;
+        }
+        el('main').getBoundingClientRect();
+        for(const a of active)a.finish();
+      }
+      throw Error('stalled at '+index);
+    }
+    for(let i=0;i<32;i++){
+      await visit(i,false);next.click();await visit(i,true);
+      if(i<31)next.click();
+      else if(!next.disabled)throw Error('no final stop');
+    }
+  });
+}
+
+// The expected choices are independent of the renderer. Include optional
+// demonstrations, multi-select, chronological ordering and all speaker matches.
+async function fieldSweep(d,resize){
+  const cases=[
+    [22,1],[23,2],[23,1],[23,3],[24,2,3],[25,2],[26,2],[26,0],[27,1],[28,1],
+    [29,0],[29,1],[29,0],[29,2],[30,1],[31,1],[32,0],[32,1],[32,2],[33,0],
+    [34,1,2],[35,0,1,2,3],[36,1],[37,0],[38,0,1,2,3],[39,0],[40,2],[41,0,2],
+    [42,3],[42,4],[42,2],[42,0],
+  ];
+  const sizes=options.has('--smoke')?[[1440,960],[390,844]]:[[1440,960],[390,844],[1280,720],[820,1180],[320,568],[844,390]];
+  for(const [w,h] of sizes){
+    await resize(w,h);
+    await d.evaluate(async(d,{cases,w,h})=>{
+      const $=s=>d.querySelector(s),act=a=>$('button[data-action='+a+']');
+      const ready=async()=>{
+        for(let limit=0;limit<250;limit++){
+          await new Promise(r=>setTimeout(r,0));
+          if(!d.hasAttribute('aria-busy')&&d.dataset.running==='false')return;
+        }
+        throw Error('step stuck');
+      };
+      const check=(value,msg)=>{if(!value)throw Error([w,h,$('.qid').textContent,$('.ml-index span').textContent,msg].join(' '))};
+      const bounds=()=>{
+        for(const s of ['header','nav','main','.stage','.field','.canvas','footer']){
+          const el=$(s);
+          check(el.scrollWidth<=el.clientWidth+2,'overflow '+s+' '+el.scrollWidth+'/'+el.clientWidth);
+        }
+        if(w>=1280&&$('main').scrollHeight>$('main').clientHeight+3){
+          console.log('Tall activity',w,$('.ml-index span').textContent,$('main').scrollHeight-$('main').clientHeight);
+        }
+        check(!/undefined|NaN|\)\s*welcomed\s*\)/.test($('main').innerText),'invalid copy');
+      };
+      act('route').click();$('[data-board="0"]').click();await ready();
+      for(const [j,[n,...right]] of cases.entries()){
+        check($('.field.open')&&$('.qid').textContent==='Q'+n,'opening');
+        check(!!$('.field [data-source]')&&!$('.reason,.target.hit,.field [data-land]'),'missing passage or early answer');
+        check($('.lesson-stamp').textContent.includes('25B1-Q'+n+' / '),'watermark');
+        check($('.ml-index span').textContent===String(j+1).padStart(2,'0')+' / 32','wrong progress');
+        for(const img of d.querySelectorAll('main img'))await img.decode();
+        bounds();
+        if(w===1440){
+          const page=act('ref').textContent.match(/\d+/)[0];
+          for(const [action,route] of [['detail','learn'],['ref','source'],['evidence','paragraph']]){
+            act(action).click();await ready();
+            check(d.dataset.route===route,'wrong link '+action);
+            if(action==='ref')check($('.ml-index span').textContent==='P'+page+'.1','wrong source');
+            act('back').click();await ready();check($('.field.open'),'return from '+action);
+          }
+        }
+        if(w===390)act('next').click();
+        else for(const v of right){
+          const b=$('[data-field="'+v+'"]');
+          check(b&&!b.disabled,'choice '+v);b.click();
+        }
+        await ready();
+        check($('.field.solved')&&$('.reason').innerText.trim()&&!$('.miss'),'wrong prediction');
+        for(const el of d.querySelectorAll('[data-land]')){
+          check(!!$('[data-origin="'+el.dataset.land+'"]'),'unanchored transfer '+el.dataset.land);
+        }
+        if(w===1440){
+          const initial=$('.reason').textContent;
+          act('show-proof').click();await ready();
+          check($('.reason').textContent===initial,'replay lost proof');
+          act('detail').click();await ready();
+          act('practice').click();await ready();
+          check($('.field.solved')&&$('.reason').textContent===initial,'roundtrip lost proof');
+        }
+        check(d.querySelectorAll('.hit').length===(right[0]<0?0:right.length),'wrong matches');
+        if(n===32)check(!/^\)/.test($('.change .slot').innerText),'part marker in answer');
+        if(n===31){
+          const slot=$('.comparison .slot');
+          check(slot.textContent==='bigger, sweeter, and faster-growing'&&Array.from(slot.children).every(el=>el.getBoundingClientRect().width>0),'comparative transfer '+slot.innerText);
+          check($('.original-line').innerText.includes('their roots have shortened')&&$('.reason').innerText.includes('謂語'),'missing grammar contrast');
+        }
+        if(n===40)check($('.pivot').innerText.includes('freedom and release')&&$('.pivot').innerText.includes('A connection to nature'),'missing second inference');
+        if(n===35)check([...d.querySelectorAll('.people .slot')].map(b=>b.innerText).join('|')==='long hours|foraging|local knowledge|connection','summary gaps');
+        if(n===36)check([...d.querySelectorAll('.heading-card b')].map(b=>b.innerText).join('')==='4X6235','heading alignment');
+        bounds();
+        if(j<cases.length-1){check(!act('next').disabled,'ended early');act('next').click();await ready()}
+        else check(act('next').disabled,'last step');
+      }
+    },{w,h,cases},{timeout:30000});
+  }
+  await resize(1440,960);
+}
+
 // Drive the same buttons used by students, including the animations-off path.
 async function sweep(p,d,open,close,resize,shot){
   const viewports=[[1440,960],[1280,720],[820,1180],[390,844],[320,568],[844,390]];
@@ -304,6 +475,14 @@ async function sweep(p,d,open,close,resize,shot){
               check(!!$('.right')&&!$('.hint').hidden,'quiz reveal');
             }
             reads[route]++;bounds();
+            if(links&&route==='learn'){
+              const id=$('.ml-index span').textContent;
+              for(const ref of Array.from(d.querySelectorAll('.reference-line'),b=>b.dataset.terms)){
+                Array.from(d.querySelectorAll('.reference-line')).find(b=>b.dataset.terms===ref).click();await ready();
+                check(Array.from(d.querySelectorAll('.paragraph mark'),b=>b.textContent).includes(ref),'missing quotation '+ref);
+                act('back').click();await ready();check($('.ml-index span').textContent===id,'lost source return');
+              }
+            }
             if(links&&route!=='source'){
               const id=$('.ml-index span').textContent;
               const page=act('ref').textContent.match(/\d+/)[0];
@@ -341,7 +520,7 @@ async function sweep(p,d,open,close,resize,shot){
           await through('source');act('back').click();await ready();
         }
         return reads;
-      },{n,audit:!options.has('--skip-book')&&(w===1440||w===390),links:w===1440});
+      },{n,audit:!options.has('--skip-book')&&(w===1440||w===390),links:w===1440},{timeout:30000});
       assert.deepEqual(a.err,[],dimension+' '+JSON.stringify(a.err));
       for(const k in stats)if(k!=='more')stats[k]+=a[k];
       if(stats.more.length<7)stats.more.push(...a.more);
