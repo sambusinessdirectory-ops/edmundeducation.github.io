@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#24152f">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+  <title>Eddy 考考您！ · 教師題庫</title>
+  <!-- style -->
+</head>
+<body>
+<header>
+  <div class="brand"><span class="seal">E</span><h1><em>Eddy</em> 考考您！<small>教師題庫</small></h1></div>
+  <div class="tools"><button id="random">⤨　隨機抽題</button><button id="reports">待覆核 <b id="counter">0</b></button></div>
+</header>
+<main>
+  <aside>
+    <div class="label">課程目錄</div>
+    <div class="desc" id="size">正在開啟題庫…</div>
+    <label for="subject">學習系統</label><select id="subject"></select>
+    <div class="search"><input id="search" type="search" placeholder="搜尋課題、課節編號或字詞" aria-label="搜尋課題或課節編號"></div>
+    <div id="matches" class="desc" aria-live="polite"></div>
+    <div id="lessons" aria-label="課節"></div>
+  </aside>
+  <section class="workspace">
+    <div id="ribbon"><span id="subjectName"></span><span id="unit"></span></div>
+    <article>
+      <div class="row heading">
+        <h2 id="lessonName">題目預覽</h2>
+        <div class="pager"><button id="prev" aria-label="上一題">‹</button><input aria-label="題號" id="number" type="number" min="1" value="1"><span id="count"></span><button id="next" aria-label="下一題">›</button></div>
+      </div>
+      <div class="row mini"><span class="label" id="itemId"></span><div id="variants" aria-label="題型"></div></div>
+      <div id="card" aria-live="polite"></div>
+      <div class="row foot"><button id="mark">⚑　標記待覆核</button><button id="reveal">查看答案</button></div>
+    </article>
+    <p class="desc help">離線版本只含課程內容，寫作建議使用虛構例子。教師標記只保留於本視窗，關閉前可匯出。按 ← → 切換題目，按 1 至 4 作答。</p>
+  </section>
+</main>
+<dialog id="dialog"><button id="close" aria-label="關閉">×</button><div id="details"></div></dialog>
+<!-- app -->
+</body></html>

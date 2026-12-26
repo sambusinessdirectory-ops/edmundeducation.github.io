@@ -74,7 +74,8 @@ class PagesSystemReleaseMapTests(unittest.TestCase):
         expected = {59: "eddie-farm.html", 61: "background-music.html",
                     64: "excellent-learning-system.html", 65: "polysemy-lab.html",
                     66: "natural-english.html", 82: "news-reader.html",
-                    83: "liaison.html", 84: "daily-reading.html"}
+                    83: "liaison.html", 84: "daily-reading.html",
+                    95: "companion-exp-system.html", 96: "eddy-review.html"}
         for position, href in expected.items():
             with self.subTest(position=position):
                 self.assertIn(f'href="{href}"', cards[position - 1])

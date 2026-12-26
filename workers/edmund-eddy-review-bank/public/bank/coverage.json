@@ -1,0 +1,64 @@
+{
+  "sources": {
+    "sentence": {
+      "units": 345,
+      "examined": 17250,
+      "eligible": 17250,
+      "forms": 45563
+    },
+    "common": {
+      "units": 172,
+      "examined": 5140,
+      "eligible": 5140,
+      "forms": 13018
+    },
+    "idioms": {
+      "units": 138,
+      "examined": 8280,
+      "eligible": 8280,
+      "forms": 16560
+    },
+    "proverbs": {
+      "units": 12,
+      "examined": 288,
+      "eligible": 288,
+      "forms": 575
+    },
+    "synonyms": {
+      "units": 1849,
+      "examined": 51220,
+      "eligible": 51220,
+      "forms": 97022
+    },
+    "polysemy": {
+      "units": 1089,
+      "examined": 48033,
+      "eligible": 48033,
+      "forms": 95951
+    },
+    "native": {
+      "units": 466,
+      "examined": 2281,
+      "eligible": 2281,
+      "forms": 2281
+    },
+    "advanced": {
+      "units": 2623,
+      "examined": 15738,
+      "eligible": 15738,
+      "forms": 15738
+    },
+    "flash": {
+      "units": 711,
+      "cards": 49797
+    }
+  },
+  "parts": 483,
+  "skipped": [],
+  "suppressed": {
+    "synonyms": 185,
+    "polysemy": 2,
+    "common": 2,
+    "sentence": 1
+  }
+}

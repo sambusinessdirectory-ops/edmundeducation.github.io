@@ -336,6 +336,10 @@
     ],
     "[homework-release]": [
       "companion-exp-*",
+      "eddy-review.html",
+      "eddy-review/**",
+      "tools/eddy-review/**",
+      "workers/edmund-eddy-review-bank/**",
       "supabase-companion-exp.sql",
       "supabase-companion-exp-rules.sql",
       "docs/companion-exp.md",

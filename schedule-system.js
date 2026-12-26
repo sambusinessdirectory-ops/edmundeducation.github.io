@@ -2981,6 +2981,11 @@ function setCharacterLevelMode(mode, { persist = true } = {}) {
 function renderCharacterLevelView() {
   const panel = document.querySelector("[data-character-level]");
   if (!panel) return;
+  const review = panel.querySelector("[data-eddy-review]");
+  if (review) {
+    review.hidden = state.currentUser?.role !== "student" || state.currentUser?.impersonatedByAdmin === true || state.currentUser?.access?.["system:eddy-review.html"] === false;
+    review.href = "eddy-review.html?week=" + encodeURIComponent(state.weekStart);
+  }
   const hasStudent = canShowCharacterLevel();
   panel.hidden = !hasStudent;
   if (!hasStudent) {
