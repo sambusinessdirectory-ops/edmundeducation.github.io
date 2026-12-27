@@ -1,0 +1,115 @@
+/* 2014 B1 printed Sources DF 5–10. Applies to the original and source previews.
+   The text controls and the rest of the reader keep their existing styles. */
+.recreated-page.glider-web .glider-accounts {padding:17px clamp(9px,2vw,22px)}
+.glider-web .glider-accounts>h3 {font:700 21px/1.3 Georgia,serif}
+.glider-web .glider-accounts .glider-profile img[data-fact] {
+  float:left;
+  width:min(210px,36%);
+  height:auto;
+  margin:3px 18px 12px 0
+}
+.glider-accounts .b1-byline {display:block;text-align:right;margin-top:10px}
+.glider-web .browser-strip,.recreated-page.forum-document .forum-browser {
+  overflow-wrap:anywhere;white-space:normal;
+  font:15px/1.55 Arial,sans-serif;padding:9px 13px
+}
+.recreated-page.forum-document .forum-post {
+  grid-template-columns:minmax(76px,19%) minmax(0,1fr);
+  font-size:16px;align-items:start
+}
+.recreated-page.forum-document .forum-post header span {
+  display:inline;margin:0;font:inherit;color:inherit
+}
+.forum-post .b1-post-time {font:600 15px/1.5 Arial,sans-serif;margin-bottom:6px}
+.recreated-page.forum-document .forum-footer {
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;
+  font:14px/1.55 Arial,sans-serif
+}
+.recreated-page.interview-page .transcript-sheet .dialogue-turn {display:block}
+.interview-page .dialogue-turn strong[data-fact] {color:inherit;font-weight:700}
+
+/* Keep each speaker's first-person account with the correct owner line. */
+.recreated-page.pet-newsletter .newsletter-sheet {padding:clamp(9px,1.5vw,20px)}
+.recreated-page.pet-newsletter .pet-grid {grid-template-columns:minmax(0,1fr);gap:15px}
+.recreated-page.pet-newsletter .virtual-pet {
+  display:flex;align-items:center;justify-content:flex-start;gap:clamp(13px,2vw,24px);
+  border:0;padding:0
+}
+.pet-newsletter .virtual-pet:nth-child(2) {flex-direction:row-reverse}
+.recreated-page.pet-newsletter .virtual-pet img[data-fact] {
+  width:clamp(45px,19%,135px);height:auto;max-height:160px;flex:none
+}
+.pet-newsletter .virtual-pet .pet-speech {
+  position:relative;margin:0;min-width:0;padding:1em 1.25em;
+  flex:0 1 32em;background:#fff;border-color:#627b77;border-radius:24px;
+  overflow-wrap:anywhere
+}
+.pet-newsletter .virtual-pet:first-child .pet-speech {
+  border-radius:42% / 36%;padding:1.9em 12%
+}
+.pet-newsletter .virtual-pet:nth-child(2) .pet-speech {border-radius:3px}
+.pet-newsletter .virtual-pet .pet-speech::before,
+.pet-newsletter .virtual-pet .pet-speech::after {
+  content:"";position:absolute;top:50%;left:-14px;transform:translateY(-50%);
+  width:14px;height:20px;clip-path:polygon(0 50%,100% 0,100% 100%);background:#627b77
+}
+.pet-newsletter .virtual-pet .pet-speech::after {left:-12px;background:white}
+.pet-newsletter .virtual-pet:nth-child(2) .pet-speech::before,
+.pet-newsletter .virtual-pet:nth-child(2) .pet-speech::after {
+  transform:translateY(-50%) scaleX(-1);left:auto;right:-14px
+}
+.pet-newsletter .virtual-pet:nth-child(2) .pet-speech::after {right:-12px}
+.pet-newsletter .pet-speech .b1-owner {font-weight:700;margin:0 0 10px}
+
+/* A visual observation can cover a set of bylines, speakers or owner labels.
+   Do not ink their whole messages or inherit a rejection on an ancestor. */
+.recreated-page :is([data-fact="D7-04"],[data-fact="D9-02"],[data-fact="DT-10"]) {
+  text-decoration:none
+}
+.recreated-page :is(img,[data-fact="D7-04"],[data-fact="D9-02"],[data-fact="DT-10"]):is(.b1-focus,.b1-preview-focus) {
+  outline:3px solid #1c7165;outline-offset:2px
+}
+.recreated-page img[data-fact].b1-used {box-shadow:0 0 0 3px #418ac777}
+
+/* A chart label must not depend on CSS backgrounds unsupported by SVG.
+   The exact counts are estimates in the teaching data, never printed labels. */
+.exotic-guide .virtual-pet-chart svg {font:15px/1 Arial,sans-serif;overflow:visible}
+.exotic-guide .virtual-pet-chart svg [data-fact] {text-decoration:none}
+.virtual-pet-chart text {fill:#152729}
+.virtual-pet-chart :is(text,g)[data-fact].b1-reached,
+.virtual-pet-chart g[data-fact].b1-reached text {
+  paint-order:stroke fill;stroke-linejoin:round;stroke:#d7efdc;stroke-width:5
+}
+.virtual-pet-chart :is(text,g)[data-ink="3"].b1-reached,
+.virtual-pet-chart g[data-ink="3"].b1-reached text {stroke:#fac4cf}
+.virtual-pet-chart g[data-fact].b1-reached>rect {
+  stroke:#286d57;stroke-width:2;fill:#acd4c5
+}
+.virtual-pet-chart g[data-ink="3"].b1-reached>rect,
+.virtual-pet-chart g[data-fact]>rect[data-ink="3"].b1-reached {
+  stroke:#913f5a;stroke-width:2;fill:#f2a6b9
+}
+.virtual-pet-chart text[data-fact].b1-used,
+.virtual-pet-chart g[data-fact].b1-used text {
+  text-decoration:line-through;text-decoration-color:rgba(65,138,199,.48);
+  text-decoration-thickness:2px
+}
+.virtual-pet-chart g[data-fact].b1-used>rect,
+.virtual-pet-chart g[data-fact]>rect.b1-used {stroke:#4585ac;stroke-width:3;stroke-dasharray:7 3}
+.virtual-pet-chart g[data-fact]:is(.b1-focus,.b1-preview-focus)>rect,
+.virtual-pet-chart g[data-fact]>rect:is(.b1-focus,.b1-preview-focus) {
+  stroke:#075b51;stroke-width:4;stroke-dasharray:none
+}
+.exotic-guide .virtual-pet-chart :is(text,g,svg)[data-fact]:is(.b1-focus,.b1-preview-focus) {
+  outline:3px solid #17685c;outline-offset:3px
+}
+@media(max-width:760px) {
+  .recreated-page.forum-document .forum-post {display:block;padding:9px}
+  .pet-newsletter .virtual-pet .pet-speech {padding:10px}
+  .pet-newsletter .virtual-pet:first-child .pet-speech {border-radius:18%;padding:1.5em 11%}
+  .recreated-page.exotic-guide .virtual-pet-chart {padding:12px 6px}
+}
+@media print {
+  .recreated-page.pet-newsletter .virtual-pet,
+  .exotic-guide .virtual-pet-chart {break-inside:avoid}
+}

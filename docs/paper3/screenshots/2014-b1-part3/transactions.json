@@ -1,0 +1,170 @@
+[
+  {
+    "id": "2014-b1-cue-01-definition",
+    "first": 404.74,
+    "endpoint": 476.98,
+    "field": "3-1",
+    "note": "wild animal kept as a pet (e.g. snake; not dog/cat)",
+    "completedThrough": 1
+  },
+  {
+    "id": "2014-b1-cue-02-unusual",
+    "first": 476.98,
+    "endpoint": 509.5,
+    "field": "3-2",
+    "note": "want an unusual / not ordinary pet",
+    "completedThrough": 2
+  },
+  {
+    "id": "2014-b1-cue-03-impress",
+    "first": 509.5,
+    "endpoint": 517.78,
+    "field": "3-2",
+    "note": "impress friends",
+    "completedThrough": 3
+  },
+  {
+    "id": "2014-b1-cue-04-learn",
+    "first": 517.78,
+    "endpoint": 529.68,
+    "field": "3-2",
+    "note": "learn something new about the pet",
+    "completedThrough": 4
+  },
+  {
+    "id": "2014-b1-cue-05-wolf-spider",
+    "first": 529.679999,
+    "endpoint": 550.66,
+    "field": "3-3",
+    "note": "wolf spider",
+    "completedThrough": 5
+  },
+  {
+    "id": "2014-b1-cue-06-small-pigs",
+    "first": 550.66,
+    "endpoint": 565.35,
+    "field": "3-3",
+    "note": "small pigs (must live outside)",
+    "completedThrough": 6
+  },
+  {
+    "id": "2014-b1-cue-07-frogs-turtles",
+    "first": 565.35,
+    "endpoint": 570.17,
+    "field": "3-3",
+    "note": "frogs / turtles",
+    "completedThrough": 7
+  },
+  {
+    "id": "2014-b1-cue-08-beautiful",
+    "first": 570.17,
+    "endpoint": 584.83,
+    "field": "3-2",
+    "note": "think exotic pets are beautiful",
+    "completedThrough": 8
+  },
+  {
+    "id": "2014-b1-cue-09-sugar-gliders",
+    "first": 584.83,
+    "endpoint": 616.73,
+    "field": "3-3",
+    "note": "sugar gliders — need lots of space; HK flats too small",
+    "completedThrough": 9
+  },
+  {
+    "id": "2014-b1-cue-10-snakes-legal",
+    "first": 616.73,
+    "endpoint": 655.99,
+    "field": "3-4",
+    "note": "some snakes are legal in Hong Kong; many people keep them",
+    "completedThrough": 10
+  },
+  {
+    "id": "2014-b1-cue-11-snake-feeding",
+    "first": 655.993075,
+    "endpoint": 673.58,
+    "field": "3-4",
+    "note": "feeding is easy; ask a good pet shop what the snake needs",
+    "completedThrough": 11
+  },
+  {
+    "id": "2014-b1-cue-12-like-animals",
+    "first": 673.58,
+    "endpoint": 720.36,
+    "field": "3-5",
+    "note": "like animals and be interested in them",
+    "completedThrough": 12
+  },
+  {
+    "id": "2014-b1-cue-13-communication",
+    "first": 720.36,
+    "endpoint": 735.3,
+    "field": "3-5",
+    "note": "good communication skills — talk to people; answer client emails",
+    "completedThrough": 13
+  },
+  {
+    "id": "2014-b1-cue-14-handle-animals",
+    "first": 735.3,
+    "endpoint": 745.93,
+    "field": "3-5",
+    "note": "learn how to handle animals",
+    "completedThrough": 14
+  },
+  {
+    "id": "2014-b1-cue-15-clinical-duties",
+    "first": 745.93,
+    "endpoint": 767.09,
+    "field": "3-5",
+    "note": "clinical duties — e.g. take blood correctly from an animal",
+    "completedThrough": 15
+  },
+  {
+    "id": "2014-b1-cue-16-no-release",
+    "first": 767.09,
+    "endpoint": 797.75,
+    "field": "3-6",
+    "note": "do not release unwanted pets into the wild — damages ecosystem",
+    "completedThrough": 16
+  },
+  {
+    "id": "2014-b1-cue-17-return-shop",
+    "first": 797.75,
+    "endpoint": 808.87,
+    "field": "3-6",
+    "note": "return unwanted pet to the shop it came from",
+    "completedThrough": 17
+  },
+  {
+    "id": "2014-b1-cue-18-contact-hospital",
+    "first": 808.87,
+    "endpoint": 812.73,
+    "field": "3-6",
+    "note": "contact Kowloon Exotic Pets Hospital",
+    "completedThrough": 18
+  },
+  {
+    "id": "2014-b1-cue-19-orphan-programme",
+    "first": 812.73,
+    "endpoint": 824.41,
+    "field": "3-6",
+    "note": "Orphan Programme for unwanted pets — free service",
+    "completedThrough": 19
+  },
+  {
+    "id": "2014-b1-cue-20-ten-years",
+    "first": 824.41,
+    "endpoint": 832.83,
+    "field": "3-6",
+    "note": "programme has run for 10 years",
+    "completedThrough": 20
+  },
+  {
+    "id": "2014-b1-cue-21-end",
+    "first": 832.83,
+    "endpoint": 849.81,
+    "field": null,
+    "note": null,
+    "completedThrough": 21
+  }
+]
