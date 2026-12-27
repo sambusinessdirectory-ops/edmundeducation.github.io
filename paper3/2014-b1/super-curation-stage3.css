@@ -1,0 +1,89 @@
+/* Pet Club, page 3. Reserve the rail and dock once, then share the
+   available width between the authentic sheet and the transcript. */
+body.podcast-active{--right-w:clamp(330px,26vw,495px);--left-w:clamp(320px,26vw,420px)}
+.podcast-active .curation-stage-line{background:linear-gradient(to right,#237b70 50%,#d5ddd8 50%)}
+.podcast-active .curation-task-map{height:78px;overflow:auto;padding:10px 14px}
+.podcast-active .curation-task-map:focus-within,.podcast-active .curation-task-map:hover{z-index:870;height:auto}
+.podcast-active .s2-bank :is(h2,p){margin:0 0 3px}
+.podcast-active .s2-bank summary{padding:6px;cursor:pointer;font-weight:bold}
+.s3-bank-A,.s3-badge[data-kind=A],.heard [data-kind=A]{background:var(--s2-a)}
+.s3-bank-B,.s3-badge[data-kind=B],.heard [data-kind=B]{background:var(--s2-b)}
+.s3-bank-C{background:var(--s2-c)}
+.s3-badge[data-kind=N],.heard [data-kind=N],.podcast-active .s2-key span:nth-child(4){background:#d2e9db}
+.s3-badge{display:inline-block;padding:3px 7px;margin:2px 6px 0 0;border-radius:5px;font-size:15px;font-weight:750}
+.podcast-active #curation-explanation{font-size:17px;line-height:1.7}
+.podcast-active blockquote{margin:12px 0;padding:12px;border-left:3px solid #cd8c27;background:#f4efdf;font:600 17px/1.55 Georgia,serif}
+.podcast-active .s2-key del{padding:3px;text-decoration-color:#be3428}
+.s3-eddy{background:#e5f4ed;padding:10px}
+.s3-player,.s3-pane{position:fixed;display:flex;z-index:850;border:2px solid #176f65;border-radius:12px;box-shadow:var(--s2-shadow);background:var(--s2-paper);color:#143e36;box-sizing:border-box}
+.s3-player{align-items:center;left:calc(var(--left-w) + 32px);right:calc(var(--right-w) + 32px);gap:8px;top:166px;min-height:56px;padding:9px 11px;background:#e6f5ed;white-space:nowrap;font:750 13px/1.2 system-ui}
+.s3-player :is(button,select),.s3-pane button,.s3-small{min-height:30px;border:1px solid #60948b;background:#fffefa;padding:4px 7px;border-radius:6px;color:#154e44;font:700 13px/1.4 system-ui;cursor:pointer}
+.s3-player button:hover,.s3-small:hover,.s3-player button[aria-pressed=true],#s3-play{background:#135d52;color:white}
+#s3-play{width:35px}
+.s3-player output{font-variant-numeric:tabular-nums}
+.s3-player select{margin-left:4px}
+.s3-track{position:relative;flex:1;min-width:60px}
+.s3-track input{display:block;width:100%;padding:0;margin:0;cursor:pointer}
+.s3-player.with-pins{padding-top:17px}
+.s3-pins{position:absolute;inset:-15px 8px auto;height:13px}
+.s3-player .s3-pin{position:absolute;transform:translateX(-50%);background:#99550b;border:0;min-height:0;height:10px;padding:0;width:5px;border-radius:3px}
+.s3-pin:nth-child(even){top:5px}
+.s3-pane{z-index:855;flex-direction:column;overflow:hidden}
+.s3-pane header{display:flex;align-items:center;background:#144c43;color:white;gap:5px;flex:none;cursor:move;padding:9px 10px;touch-action:none;font:750 13px/1.25 system-ui}
+.s3-pane header strong{flex:1}
+.s3-pane header button{font-size:12px;padding:3px 5px}
+.s3-pane header button[aria-pressed=true]{background:#ade4d7}
+.s3-pane.folded{height:auto!important}
+.s3-pane.folded :is(.s3-grip,.s3-scroll),.s3-pane:not(.translated) .s3-translation{display:none}
+.s3-grip{position:absolute;touch-action:none;width:13px;height:13px;border:solid #408c7c}
+.s3-grip.se{bottom:2px;right:2px;cursor:se-resize;border-width:0 3px 3px 0}
+.s3-grip.ne{top:2px;right:2px;cursor:ne-resize;border-width:3px 3px 0 0}
+.s3-grip.sw{bottom:2px;left:2px;cursor:sw-resize;border-width:0 0 3px 3px}
+.s3-grip.nw{top:2px;left:2px;cursor:nw-resize;border-width:3px 0 0 3px}
+.s3-scroll{overflow:auto;overscroll-behavior:contain;padding:5px 10px 15px}
+.s3-turn{display:grid;grid-template-columns:70px minmax(0,1fr);gap:5px;padding:11px 3px;border-bottom:1px solid #dce5dc}
+.s3-speaker{color:#166659;font:750 13px/1.9 system-ui}
+.s3-copy{font:17px/1.48 Georgia,serif;overflow-wrap:anywhere;min-width:0}
+.s3-translation{font:15px/1.6 system-ui;color:#336559;margin:6px 0 0}
+.s3-turn.speaking,.s3-source{background:#edf7f1;outline:2px solid #268170;outline-offset:-1px}
+.heard .s3-cut{text-decoration:line-through 1.5px #c0312b}
+.heard .s3-point{border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.s3-review{outline:2px solid #bd7c10}
+.s3-route{position:fixed;z-index:859;inset:0;width:100vw;height:100vh;pointer-events:none}
+.s3-related,.s3-destination{padding:7px 10px;margin-block:6px;font:700 14px/1.5 system-ui;color:#28564c;background:#fff8e4;border:1px solid #dbc795;border-radius:7px}
+.s3-related summary{cursor:pointer}
+.s3-related .s3-small,.podcast-active .s2-bank .s3-small{display:block;margin-block:5px;text-align:left}
+.podcast-active #page-3 textarea{font:18px/1.6 Georgia,serif;min-height:150px;width:100%;background:repeating-linear-gradient(white 0 27.8px,#d5e2df 27.8px 28.8px)}
+.podcast-active #page-3 textarea.s3-focus{outline:3px solid #196557;outline-offset:3px}
+.podcast-active #page-3 .notes-form-body{padding-bottom:40vh}
+.podcast-active #page-3 .s2-notes-only::after{content:'只作聆聽筆記';display:inline-block;font:700 13px/1.4 system-ui;margin-left:9px;color:#385951}
+@media(prefers-reduced-motion:no-preference){
+ .heard .s3-point,.heard .s3-cut,.s3-route,.s3-focus{animation:s3-enter .24s ease-out}
+ @keyframes s3-enter{from{opacity:.35}to{opacity:1}}
+}
+@media(min-width:1200px) and (max-width:1390px){
+ .s3-player{gap:4px;padding-inline:6px}
+ .s3-player strong{display:none}
+ .podcast-active #page-3 :is(.native-document,.notes-form-body,.recreated-page){padding-inline:16px}
+}
+@media(max-width:1199px){
+ .s3-player{right:12px}
+ .s3-player strong{display:none}
+ body.podcast-active main{padding-right:16px}
+}
+@media(max-width:900px){
+ .s3-player{left:6px;right:6px;top:132px;gap:5px;flex-wrap:wrap;padding:5px 7px;min-height:43px}
+ .s3-player strong{display:none}
+ .s3-player label{font-size:0}
+ .s3-player select{font-size:12px}
+ .podcast-active .curation-dock{height:37dvh}
+ .podcast-active #page-3 :is(.native-document,.notes-form-body,.recreated-page){padding-inline:7px}
+ .s3-pane.folded{top:auto!important;bottom:calc(37dvh + 12px)}
+ .s3-player .s3-track{order:10;flex-basis:100%}
+ .s3-player.with-pins .s3-track{margin-top:13px}
+}
+@media(max-width:540px){
+ .s3-player :is(button,select,output){font-size:11px;padding:2px 4px}
+ .s3-turn{grid-template-columns:60px 1fr}
+ .s3-speaker{font-size:12px}
+}

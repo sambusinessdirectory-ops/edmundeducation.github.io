@@ -43,6 +43,8 @@
   }
 
   let state = blankState();
+  // The optional chapter owns its own versioned save. Keep the original Stage 1 envelope.
+  let categories;
   try {
     const stored = JSON.parse(localStorage.getItem(lesson.storageKey) || 'null');
     // Stable IDs allow a compatible Part 1 sequence revision to retain known progress.
@@ -54,7 +56,7 @@
   function persist(message = '進度已自動儲存在此瀏覽器') {
     try {
       localStorage.setItem(lesson.storageKey, JSON.stringify({schema:SCHEMA, lessonId:lesson.lessonId, version:lesson.version, state}));
-      if ($('#curation-save-status')) $('#curation-save-status').textContent = message;
+      if (!categories?.active && $('#curation-save-status')) $('#curation-save-status').textContent = message;
     } catch {
       if ($('#curation-save-status')) $('#curation-save-status').textContent = '未能儲存；本次操作仍可繼續。';
     }
@@ -253,6 +255,7 @@
   function hideSpotlight() { masks.forEach(mask => { mask.hidden = true; }); }
 
   function spotlight() {
+    if (categories?.active) return state.open ? categories.spotlight() : hideSpotlight();
     const target = current().target;
     if (!state.open || !state.spotlight || !target?.isConnected) return hideSpotlight();
     const rect = target.getBoundingClientRect();
@@ -269,7 +272,7 @@
   }
 
   function route(step) {
-    if (!state.open || !step.sourceJump || !step.target?.isConnected) {
+    if (!state.open || categories?.active || !step.sourceJump || !step.target?.isConnected) {
       routeArrow.setAttribute('hidden', '');
       routeCallout.hidden = true;
       return;
@@ -315,6 +318,11 @@
   }
 
   function render(focus = true) {
+    if (categories?.active) {
+      persist();
+      categories.render(focus);
+      return;
+    }
     const step = current();
     reveal(step);
     syncFileStamps(step);
@@ -339,7 +347,18 @@
     $('#curation-bookmark').setAttribute('aria-pressed', String(state.bookmarks.includes(step.id)));
     $('#curation-bookmark-count').textContent = state.bookmarks.length ? `${state.bookmarks.length} 個書籤` : '尚無書籤';
     $('#curation-spotlight').checked = state.spotlight;
-    persist(state.stageComplete ? 'Stage 1 已完成；Stage 2–5 保持鎖定。' : undefined);
+    if (categories) {
+      categories.updateRail(state.stageComplete);
+      $(':scope > p', taskMap).textContent = '只顯示已讀到的任務規格；下一章會按標題暫定分類。';
+      if (step.final) {
+        $('#curation-explanation').textContent = step.explanation.split('Stage 2')[0] + '下一章按文件標題暫定分類。';
+        if (state.stageComplete) {
+          $('#curation-next').disabled = false;
+          $('#curation-next').textContent = '進入資料分類 →';
+        }
+      }
+    }
+    persist(state.stageComplete ? 'Stage 1 已完成' : undefined);
     if (focus) focusSource(step); else { spotlight(); route(step); }
   }
 
@@ -354,6 +373,7 @@
     dock.hidden = !open;
     taskMap.hidden = !open;
     document.body.classList.toggle('curation-active', open);
+    if (!open) categories?.onClose();
     launch.setAttribute('aria-pressed', String(open));
     launch.textContent = open ? '✦ 離開 Curation' : '✦ Super Curation';
     if (open) render(true);
@@ -370,6 +390,7 @@
   $('#curation-prev').addEventListener('click', () => setCurrent(current().index - 1));
   $('#curation-next').addEventListener('click', () => {
     const step = current();
+    if (categories && step.final && state.stageComplete) return categories.enter();
     if (!state.completedIds.includes(step.id)) state.completedIds.push(step.id);
     if (step.final) {
       state.stageComplete = true;
@@ -412,7 +433,7 @@
     $('#curation-help-status').textContent = '問題草稿已儲存於此瀏覽器；未有傳送。';
   });
   document.addEventListener('keydown', event => {
-    if (!state.open || dialog.open || /INPUT|TEXTAREA|SELECT/.test(event.target.tagName)) return;
+    if (!state.open || dialog.open || categories?.active || /INPUT|TEXTAREA|SELECT/.test(event.target.tagName)) return;
     if (event.key === 'ArrowLeft') setCurrent(current().index - 1);
     if (event.key === 'ArrowRight' && !$('#curation-next').disabled) $('#curation-next').click();
     if (event.key === 'Escape') setOpen(false);
@@ -430,13 +451,32 @@
     close:() => setOpen(false),
     next:() => $('#curation-next').click(),
     prev:() => $('#curation-prev').click(),
-    goById:id => { if (stepById.has(id)) setCurrent(stepById.get(id).index); },
+    goById:id => { if (stepById.has(id)) { categories?.leave(); setCurrent(stepById.get(id).index); } },
     setSpotlight:value => { state.spotlight = value !== false; render(false); },
-    reset:() => { state = blankState(); state.open = true; render(true); }
+    reset:() => { categories?.leave(); state = blankState(); state.open = true; render(true); }
   });
 
   const launchParams = new URLSearchParams(location.search);
   const requestedStep = launchParams.get('step');
+  if (window.createB1Categories && window.EDMUND_2014_B1_CATEGORIES) {
+    categories = window.createB1Categories(window.EDMUND_2014_B1_CATEGORIES, {
+      rail, dock, taskMap, masks, steps, hideSpotlight,
+      instruction:() => state, close:() => setOpen(false),
+      showInstructions(id) {
+        categories.leave();
+        if (stepById.has(id)) state.currentStepId = id;
+        render();
+      },
+      prepareSources() {
+        // Carry the whole instruction layer into Stage 2 without moving the saved cursor.
+        reveal({index:steps.length - 1});
+        syncFileStamps(steps.at(-1));
+        routeArrow.setAttribute('hidden', '');
+        routeCallout.hidden = true;
+      }
+    });
+    if (categories) categories.restore(launchParams, stepById.has(requestedStep));
+  }
   if (stepById.has(requestedStep)) state.currentStepId = requestedStep;
-  if (launchParams.get('curation') === '1' || state.open) setOpen(true);
+  if (launchParams.get('curation') === '1' || state.open || categories?.requested) setOpen(true);
 })();

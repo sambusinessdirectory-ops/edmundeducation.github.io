@@ -26,7 +26,7 @@
   function persist(){
     const data={zh:zh.checked};
     for(const box of checks)data[`read-${box.dataset.read}`]=box.checked;
-    for(const note of notes)data[`note-${note.dataset.note}`]=note.matches('input[type="radio"],input[type="checkbox"]')?note.checked:note.value;
+    for(const note of notes)data[`note-${note.dataset.note}`]=note.matches('input[type="radio"],input[type="checkbox"]')?note.checked:(note.dataset.curationManual ?? note.value);
     try{localStorage.setItem(key,JSON.stringify(data));}catch{}
   }
   let timer;
