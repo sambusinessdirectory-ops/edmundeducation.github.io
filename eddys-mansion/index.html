@@ -96,6 +96,9 @@ h1{gap:11px}
 h1>svg{width:31px}
 #home:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 #options{width:min(475px,92vw)}
+#mansionExit,#mansionMenu button{min-height:44px;margin:10px 4px 0 0;padding:10px 14px;background:#ffdf9f;color:#44240e;border-radius:12px;font-weight:700}
+#mansionExit{width:100%}
+#mansionMenu #cancelMansionExit{background:transparent;color:#ffdf9f;border:1px solid #c89956}
 #mansionFriends{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:10px 0 17px}
 #mansionFriends h4,#mansionFriends p,#mansionFriends label:first-of-type{grid-column:1/-1}
 #options #mansionFriends h4{margin:3px 0}
@@ -229,6 +232,8 @@ h1>svg{width:31px}
 <dialog id="options" aria-labelledby="preferencesTitle">
 <button class="close" id="closeSettings" aria-label="Close settings"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 <h3 id="preferencesTitle">Settings</h3>
+<button id="mansionExit" type="button" data-original></button>
+<section id="mansionMenu" hidden data-original><p role="status"></p><button id="cancelMansionExit" type="button"></button><button id="confirmMansionExit" type="button"></button></section>
 <p>Resolution stays fixed. Auto adjusts distant detail when needed.</p>
 <div id="modes" role="group" aria-label="Picture quality">
 <button data-mode="full">Original<small>Finest detail</small></button>
@@ -316,7 +321,92 @@ function observePreference(key,apply){
  document.addEventListener?.('visibilitychange',()=>{if(!document.hidden)sync()})
 }
 
+// Shared by the Farm lobby and the Mansion. Guests only discard the return ticket.
+const keeperKey='eddy.keeper.v1',schoolKey='edmund-universal-student-session-v1',freeKey='eddy.free.v1'
+function showFarmMenu(){
+ try{sessionStorage.removeItem('eddy.mansion.visit.v1')}catch{}
+ location.replace('/eddy-carrot-patch/?login=1')
+}
+function clearStudent(store,k){
+ try{
+  const s=JSON.parse(store.getItem(k))
+  if(s?.role==='student'&&!s.impersonatedByAdmin)store.removeItem(k)
+ }catch{}
+}
+async function revoke(owner,school,config){
+ await config()
+ const {url,anonKey:apikey}=window.EDMUND_SUPABASE
+ const post=(path,body,token)=>fetch(url+path,{method:'POST',cache:'no-store',credentials:'omit',
+  headers:{apikey,'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},
+  signal:AbortSignal.timeout(6000),body:JSON.stringify(body)})
+ const tasks=[]
+ if(owner)tasks.push(post('/rest/v1/rpc/eddy_keeper_logout',{p_token:owner}))
+ if(school)try{
+  const k='sb-'+new URL(url).hostname.split('.')[0]+'-auth-token',session=JSON.parse(localStorage.getItem(k))
+  if(session?.user?.is_anonymous===true&&session.access_token){
+   localStorage.removeItem(k)
+   tasks.push(post('/rest/v1/rpc/homepage_student_forget_device',{},session.access_token).catch(()=>{}).then(()=>post('/auth/v1/logout?scope=local',{},session.access_token)))
+  }
+ }catch{}
+ await Promise.allSettled(tasks)
+}
+async function signOutFarm(config){
+ const s=sessionStorage,owner=s.getItem(keeperKey),school=!!s.getItem(schoolKey)
+ const tasks=[revoke(owner,school,config)]
+ if(window.eddyEmail?.id)tasks.push(window.eddyEmail.revoke())
+ let done=false
+ const clean=()=>{
+  if(done)return
+  done=true
+  for(const k of Object.keys(s)){
+   if(/^edmund-.+-session-v1$|^(edmundFlashcardSession|edmundSpeakingSessionV1|edmundModelEssayDownloadSession|edmund-dse-argument-bank-student-v1)$/.test(k))clearStudent(s,k)
+   if(k.startsWith('eddy.visit.confirmed.'))s.removeItem(k)
+  }
+  for(const k of [keeperKey,freeKey,freeKey+'-user','eddie-farm-admin-session-v1','eddy.mansion.visit.v1'])s.removeItem(k)
+  try{clearStudent(localStorage,'edmundWritingSession');localStorage.removeItem(freeKey+'-code-verifier')}catch{}
+  s.setItem(exitKey,String(Date.now()))
+ }
+ window.addEventListener('pagehide',clean,{once:true})
+ await Promise.race([Promise.allSettled(tasks),new Promise(ok=>setTimeout(ok,7000))])
+ clean()
+ showFarmMenu()
+}
+
  const original=document.getElementById('regularMansion').content.firstElementChild
+ // Leave the Mansion directly without loading either farm to sign out.
+ let signed=false
+ try{
+  const student=JSON.parse(sessionStorage.getItem(schoolKey))
+  signed=!!(sessionStorage.getItem(keeperKey)||sessionStorage.getItem(freeKey)||student?.role==='student'&&student.token&&!student.impersonatedByAdmin)
+ }catch{}
+ const exit=document.getElementById('mansionExit'),confirm=document.getElementById('confirmMansionExit'),cancel=document.getElementById('cancelMansionExit')
+ const menu=document.getElementById('mansionMenu')
+ const tr=(en,zh)=>(document.documentElement.lang.startsWith('zh')||!window.eddyLobbyLanguage&&preference(languageKey)==='zh')?zh:en
+ function labels(){
+  exit.textContent=signed?tr('Log out to main menu','登出並返回主畫面'):tr('Back to Farm main menu','返回農場主畫面')
+  menu.querySelector('p').textContent=signed?tr('Sign out on this device and return to the Farm main menu? Your saved farm stays with your account.','登出此裝置的帳戶並返回農場主畫面？農場進度會保留在你的帳戶內。'):tr('End your guest visit and return to the Farm main menu?','結束訪客遊戲並返回農場主畫面？')
+  confirm.textContent=signed?tr('Log out','登出'):tr('Main menu','返回主畫面')
+  cancel.textContent=tr('Cancel','取消')
+ }
+ labels();window.addEventListener('eddy-language',labels)
+ const ask=show=>{exit.hidden=show;menu.hidden=!show}
+ exit.onclick=()=>{ask(true);cancel.focus()}
+ cancel.onclick=()=>{ask(false);exit.focus()}
+ document.getElementById('options').addEventListener('close',()=>ask(false))
+ confirm.onclick=async()=>{
+  if(!signed)return showFarmMenu()
+  exit.disabled=cancel.disabled=confirm.disabled=true
+  menu.querySelector('p').textContent=tr('Logging out…','正在登出……')
+  try{
+   await signOutFarm(()=>window.EDMUND_SUPABASE||new Promise((ok,no)=>{
+    const js=document.createElement('script')
+    js.onload=ok;js.onerror=no;js.src='/supabase-config.js';document.head.append(js)
+   }))
+  }catch{
+   exit.disabled=cancel.disabled=confirm.disabled=false
+   menu.querySelector('p').textContent=tr('Couldn’t log out. Check your browser storage and try again.','未能登出。請檢查瀏覽器的儲存設定後再試。')
+  }
+ }
  let visit
  if(new URLSearchParams(location.search).get('from')==='farm'){
   try{visit=JSON.parse(sessionStorage.getItem('eddy.mansion.visit.v1')||'null')}catch{}
@@ -324,7 +414,7 @@ function observePreference(key,apply){
   const leave=document.querySelector('a.leave')
   const farm='/eddy-carrot-patch/?from=mansion'
   function update(){
-   const label=(document.documentElement.lang.startsWith('zh')||!window.eddyLobbyLanguage&&preference(languageKey)==='zh')?'返回農場':'Back to the farm'
+   const label=tr('Back to the farm','返回農場')
    back.title=label;back.setAttribute('aria-label',label)
    if(leave)leave.textContent='← '+label
   }
@@ -350,7 +440,7 @@ function observePreference(key,apply){
  // The return ticket describes the journey. Only the current account's
  // Mansion read can supply companions, even after a sign-out in this tab.
  window.farmVisitors={}
- const pack={"sha":"e852fca16f13d7e179ec87c9a1087e00ec0c1f4c82497707e11ecc67322a58f1","bytes":1502868,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/e852fca16f13d7e179ec87c9a1087e00ec0c1f4c82497707e11ecc67322a58f1.js","sri":"sha384-v1HUGzY522NheiUiU9xQZSTT1LTSZVxWtPcImHPReIr+go9+ZB6wURMCv/yYL5NF"}
+ const pack={"sha":"434094b80ba96c71bb2aa800533b5623f77e1a6e61de6d93885df31a030fefb1","bytes":1506821,"url":"https://eddy-farm-honeybridge.edmundeducation.workers.dev/v1/434094b80ba96c71bb2aa800533b5623f77e1a6e61de6d93885df31a030fefb1.js","sri":"sha384-RqIhADxPIfhFMIGm0jVLl2PkqbxwSIzhVM1ON0YQA55oYpPpyoOVQgezu1LNEV4Q"}
  load(pack.url,pack.sri,()=>load(pack.url.replace('/v1/','/r2/v1/'),pack.sri,regular))
 })()
 </script>
