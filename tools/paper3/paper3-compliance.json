@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "release": "paper3-2024-b1-native-20261227-v1",
   "scope": "2024 B1 World City Travel, 11 Data File leaves and four original QAB leaves, archive, portal and search. Earlier release evidence retained.",
-  "currentReleaseNote": "2024 B1 structural publication. Independent human English and bilingual sign-off pending. No audio or Super Curation supplied for this change.",
+  "currentReleaseNote": "2014 B1 · Pet Club · source classification, synchronized listening, reading and three complete models. See docs/paper3/2014_B1_FINAL_REVIEW.md.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -2228,10 +2228,14 @@
     "node tools/test-paper3-b2-sentence-analysis.mjs",
     "node tools/test-paper3-b2-listening-notes.mjs",
     "node tools/paper3/test-verify-paper3-compliance.mjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt",
+    "BROWSERS=chromium node tools/test-2014-b1-part2-browser.mjs",
+    "node tools/test-2014-b1-part3.mjs",
+    "node tools/test-2014-b1-transfer.mjs",
+    "FROM_START=1 node tools/test-2014-b1-final.mjs"
   ],
   "result": "verified",
-  "revision": "paper3-2024-b1-native-20261227-v1",
+  "revision": "paper3-2014-b1-all-20261228-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -2375,21 +2379,27 @@
       "id": "P3-2021-PRODUCTION-LOADER",
       "path": "paper3/native-facsimile.js",
       "status": "verified",
-      "sha256": "3e3216c9ddf07a0163bebf1c14fd60a6c34367c1102cb1121b3e6253c5967c48",
+      "sha256": "8cb3a9ac33bba19829aa2b2cfee54f1f195f66e31e75761756dabee463f3ddbf",
       "requirementIds": [
         "V7-GOV-01",
         "V7-BOOT-01",
         "V7-TEST-01",
-        "V8-SRC-03"
+        "V8-SRC-03",
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01"
       ],
       "goldenManualCitations": [
-        "Paper-specific data and controllers must load in a deterministic order while shared reader behavior remains compatible with other years."
+        "Paper-specific data and controllers must load in a deterministic order while shared reader behavior remains compatible with other years.",
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
       ],
       "lineByLineCitations": [
-        "The established reference loads paper-specific stage data before activating the shared five-stage controller."
+        "The established reference loads paper-specific stage data before activating the shared five-stage controller.",
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
       ],
       "verification": [
-        "The loader adds assets only when id is 2021-b2 and uses the approved stage4-podcast-boundaries-v10 cache key; the 2016 route is unchanged."
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "node tools/test-2014-b1-part3.mjs"
       ]
     },
     {
@@ -7028,19 +7038,24 @@
       "id": "P3-2014-B1-STAGE1-INDEX",
       "path": "paper3/2014-b1/index.html",
       "status": "verified",
-      "sha256": "1e95405a88467ce4a44ba22b267fe9ef85012fc7a9c0d20a4331df0ff6662e22",
+      "sha256": "7ba203f6b599a090fbae8f744c28089b15365e82f0deba0134c1312731e5aea1",
       "requirementIds": [
         "V7-GOV-01",
-        "V7-TEST-01"
+        "V7-TEST-01",
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01"
       ],
       "goldenManualCitations": [
-        "The native paper remains the source surface; governed teaching assets are additive, paper-specific and acceptance-tested before release."
+        "The native paper remains the source surface; governed teaching assets are additive, paper-specific and acceptance-tested before release.",
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
       ],
       "lineByLineCitations": [
-        "2025 guide startup pattern: the reader reconstruction loads before the paper-specific Super Curation controller mounts against its required source document."
+        "2025 guide startup pattern: the reader reconstruction loads before the paper-specific Super Curation controller mounts against its required source document.",
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
       ],
       "verification": [
-        "The localhost production page returned HTTP 200, retained all 14 native pages and loaded only the new 2014 B1 Stage 1 stylesheet, data and controller."
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
       ]
     },
     {
@@ -7066,21 +7081,26 @@
       "id": "P3-2014-B1-STAGE1-CONTROLLER",
       "path": "paper3/2014-b1/super-curation.js",
       "status": "verified",
-      "sha256": "b1d614fb9adb443200043b3c85642483a664e18b9eccd48f7c649401e8c0bd86",
+      "sha256": "a0fbfe5be6b7376d6097aa6e3da6f36c49ab23ec251826071069d8c3dc312fe2",
       "requirementIds": [
         "V7-BOSS-01",
         "V7-STATE-01",
         "V7-A11Y-01",
-        "V7-TEST-01"
+        "V7-TEST-01",
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01"
       ],
       "goldenManualCitations": [
-        "Stable state, deterministic rewind, keyboard-understandable controls and production-script browser testing are mandatory acceptance evidence."
+        "Stable state, deterministic rewind, keyboard-understandable controls and production-script browser testing are mandatory acceptance evidence.",
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
       ],
       "lineByLineCitations": [
-        "2025 guide state/re-entry pattern: step IDs identify evidence across visits, indexes locate the current sequence, and visible marks rebuild from current position to prevent later-answer leakage."
+        "2025 guide state/re-entry pattern: step IDs identify evidence across visits, indexes locate the current sequence, and visible marks rebuild from current position to prevent later-answer leakage.",
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
       ],
       "verification": [
-        "Firefox passed 74 forward steps, 73 reverse transitions with no future-only mark, beginning/middle/final reload, final 74/74 restore, bookmarks/help controls, Spotlight on/off, explicit computed-green checks for the two grouped source tips and progressive source stamps for A, shared A+B, rewind removal, C and reset."
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
       ]
     },
     {
@@ -7107,40 +7127,89 @@
       "id": "P3-2017-B1-STAGE1-INDEX",
       "path": "paper3/2017-b1/index.html",
       "status": "verified",
-      "requirementIds": ["V7-GOV-01", "V7-BOOT-01", "V7-SRC-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: keep the requested stage boundary, preserve the native source and verify the complete learner journey before declaring completion."],
-      "lineByLineCitations": ["2025 line-by-line and actual source architecture: load a paper-specific annotation layer without replacing the native reader; no 2025 answer content is copied."],
-      "verification": ["Loads the native reader before the fresh source-stamp cache release; Chromium and Firefox regressions confirm all 13 pages, filters, translation toggle, answer-field count and zero page errors."],
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-BOOT-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: keep the requested stage boundary, preserve the native source and verify the complete learner journey before declaring completion."
+      ],
+      "lineByLineCitations": [
+        "2025 line-by-line and actual source architecture: load a paper-specific annotation layer without replacing the native reader; no 2025 answer content is copied."
+      ],
+      "verification": [
+        "Loads the native reader before the fresh source-stamp cache release; Chromium and Firefox regressions confirm all 13 pages, filters, translation toggle, answer-field count and zero page errors."
+      ],
       "sha256": "8e07f45dc4b9c7470f118f0f432662c79c5ddf9005913c9ff5df7d611335d088"
     },
     {
       "id": "P3-2017-B1-STAGE1-DATA",
       "path": "paper3/2017-b1/super-curation-data.js",
       "status": "verified",
-      "requirementIds": ["V7-GOV-01", "V7-BOSS-01", "V7-SRC-01", "V7-PROG-01", "V8-SRC-03"],
-      "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: use exact source ranges, progressive reveal, strict scope control and evidence-backed completion."],
-      "lineByLineCitations": ["2025 exact-phrase/task-role architecture; the 2017-specific 63-step phrases are independently mapped to the reconstructed 2017 B1 source in docs/paper3/2017_B1_PART1_SOURCE_MAPPING.md."],
-      "verification": ["63 unique stable IDs resolve to 62 exact authored phrases plus one synthesis step; ten routes stop at source headings or the blank note sheet; only Stage 1 is enabled."],
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-BOSS-01",
+        "V7-SRC-01",
+        "V7-PROG-01",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: use exact source ranges, progressive reveal, strict scope control and evidence-backed completion."
+      ],
+      "lineByLineCitations": [
+        "2025 exact-phrase/task-role architecture; the 2017-specific 63-step phrases are independently mapped to the reconstructed 2017 B1 source in docs/paper3/2017_B1_PART1_SOURCE_MAPPING.md."
+      ],
+      "verification": [
+        "63 unique stable IDs resolve to 62 exact authored phrases plus one synthesis step; ten routes stop at source headings or the blank note sheet; only Stage 1 is enabled."
+      ],
       "sha256": "00b4b1601c486ef890aaf801ed8a2f901a7919394eec5b416c2c17c10f7d0b73"
     },
     {
       "id": "P3-2017-B1-STAGE1-CONTROLLER",
       "path": "paper3/2017-b1/super-curation.js",
       "status": "verified",
-      "requirementIds": ["V7-GOV-01", "V7-STATE-01", "V7-NAV-02", "V7-ROUTE-01", "V7-A11Y-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: backward-safe progression, truthful counts, saved re-entry, source routing and complete verification."],
-      "lineByLineCitations": ["2025 controller patterns for exact target ownership, cumulative projection and route visibility; 2017 content remains paper-specific."],
-      "verification": ["Chromium and Firefox walked all 63 steps forward and 62 transitions backward, rejected future-only mark and source-stamp leakage, restored beginning/middle/final stable IDs, verified seven stamped source headings plus A+C/B+C shared-source accumulation, exercised reset, spotlight, bookmark and help, and reported targetAudit 0."],
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-STATE-01",
+        "V7-NAV-02",
+        "V7-ROUTE-01",
+        "V7-A11Y-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: backward-safe progression, truthful counts, saved re-entry, source routing and complete verification."
+      ],
+      "lineByLineCitations": [
+        "2025 controller patterns for exact target ownership, cumulative projection and route visibility; 2017 content remains paper-specific."
+      ],
+      "verification": [
+        "Chromium and Firefox walked all 63 steps forward and 62 transitions backward, rejected future-only mark and source-stamp leakage, restored beginning/middle/final stable IDs, verified seven stamped source headings plus A+C/B+C shared-source accumulation, exercised reset, spotlight, bookmark and help, and reported targetAudit 0."
+      ],
       "sha256": "8dfb1329cdf9903852f5710d52be265d639a3b2f71483adfc38d74d1a98fb6a9"
     },
     {
       "id": "P3-2017-B1-STAGE1-STYLES",
       "path": "paper3/2017-b1/super-curation.css",
       "status": "verified",
-      "requirementIds": ["V7-GOV-01", "V7-BADGE-01", "V7-MOTION-01", "V7-A11Y-01", "V7-RESP-01", "V7-TRANS-02"],
-      "goldenManualCitations": ["Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: preserve the approved task-colour grammar, visible source routing, spotlight parity and wide-desktop readability."],
-      "lineByLineCitations": ["2025/2017 B2 visual grammar for cyan Task A, amber Task B, pink Task C, green source cues and red exclusion marks."],
-      "verification": ["Four 1920×1200 screenshots verify first, middle, source-route and final states; the route screenshot shows square B+C stamps on WhatsApp, and reduced-motion rules, keyboard focus states and narrow-width containment are present."],
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-BADGE-01",
+        "V7-MOTION-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TRANS-02"
+      ],
+      "goldenManualCitations": [
+        "Paper 3 Super Curation System - All Mistakes Review, pp. 1–20: preserve the approved task-colour grammar, visible source routing, spotlight parity and wide-desktop readability."
+      ],
+      "lineByLineCitations": [
+        "2025/2017 B2 visual grammar for cyan Task A, amber Task B, pink Task C, green source cues and red exclusion marks."
+      ],
+      "verification": [
+        "Four 1920×1200 screenshots verify first, middle, source-route and final states; the route screenshot shows square B+C stamps on WhatsApp, and reduced-motion rules, keyboard focus states and narrow-width containment are present."
+      ],
       "sha256": "df8f19139f462fcb6e020aa91fb48753eefc6447a5b03ed366f435daa3fa848d"
     },
     {
@@ -7148,20 +7217,42 @@
       "path": "paper3/2013-b1/super-curation-stage2-data.js",
       "status": "verified",
       "sha256": "91b56e411fa79411e8fe49beed429fa3ed1bdc85cd2579588ce4cc3d7c577f12",
-      "requirementIds": ["V7-SRC-01", "V7-CLASS-01", "V7-BADGE-01", "V7-TEST-01"],
-      "goldenManualCitations": ["Document classification is provisional, multi-task meaning remains explicit, and listening-only means note-taking remains required even when a heading is not used by the writing tasks."],
-      "lineByLineCitations": ["2025/2013 B2 Stage 2 architecture: written sources precede one note-sheet overview and heading-level classifications; paper answers are independently derived from the 2013 B1 Boss Letter and Task 5–7 QAB frames."],
-      "verification": ["The static and browser audits confirm 13 unique IDs, complete page/DOM/type/writer/reader/date/reference/route/reminder metadata, written classifications A/C/C/A/A+C/B/B, podcast classifications A/listening-only/A/C/listening-only, and no recording or sentence-evidence payload."]
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-CLASS-01",
+        "V7-BADGE-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Document classification is provisional, multi-task meaning remains explicit, and listening-only means note-taking remains required even when a heading is not used by the writing tasks."
+      ],
+      "lineByLineCitations": [
+        "2025/2013 B2 Stage 2 architecture: written sources precede one note-sheet overview and heading-level classifications; paper answers are independently derived from the 2013 B1 Boss Letter and Task 5–7 QAB frames."
+      ],
+      "verification": [
+        "The static and browser audits confirm 13 unique IDs, complete page/DOM/type/writer/reader/date/reference/route/reminder metadata, written classifications A/C/C/A/A+C/B/B, podcast classifications A/listening-only/A/C/listening-only, and no recording or sentence-evidence payload."
+      ]
     },
     {
       "id": "P3-2013-B1-STAGE2-TEST",
       "path": "tools/test-2013-b1-super-curation-part2.cjs",
       "status": "verified",
       "sha256": "8d6764aab3194194dbef96b545abbd678d7de5359e48632630a611c2f5afef0a",
-      "requirementIds": ["V7-TEST-01", "V7-STATE-02", "V7-NAV-01", "V7-A11Y-01"],
-      "goldenManualCitations": ["Release evidence must exercise the complete learner journey, reload boundaries, rewind projection, spotlight parity and exact production scripts before publication."],
-      "lineByLineCitations": ["Reference acceptance pattern: verify first, representative middle, shared source, note overview, listening-only and final completion states at a wide desktop viewport."],
-      "verification": ["The unmodified production assets pass the same 13-step regression and metadata audit in Chromium and Firefox and produce the complete six-view wide-desktop deliverable set per engine."]
+      "requirementIds": [
+        "V7-TEST-01",
+        "V7-STATE-02",
+        "V7-NAV-01",
+        "V7-A11Y-01"
+      ],
+      "goldenManualCitations": [
+        "Release evidence must exercise the complete learner journey, reload boundaries, rewind projection, spotlight parity and exact production scripts before publication."
+      ],
+      "lineByLineCitations": [
+        "Reference acceptance pattern: verify first, representative middle, shared source, note overview, listening-only and final completion states at a wide desktop viewport."
+      ],
+      "verification": [
+        "The unmodified production assets pass the same 13-step regression and metadata audit in Chromium and Firefox and produce the complete six-view wide-desktop deliverable set per engine."
+      ]
     },
     {
       "id": "P3-2024-B1-NATIVE-01",
@@ -8458,6 +8549,501 @@
         "node tools/test-dse-paper3-2026-readers.mjs",
         "node tools/test-dse-paper3-analysis-portal.mjs",
         "node tools/test-dse-paper3-analysis-data.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-STAGE3-CONTROLLER",
+      "path": "paper3/2014-b1/podcast-v7.js",
+      "status": "verified",
+      "sha256": "227cb5f89bddaf6561fe63f8f81ad6f24b4707d010c7f99680e4bb5e52d6a17c",
+      "requirementIds": [
+        "V7-ARCH-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-CUE-02",
+        "V7-NAV-01",
+        "V7-NAV-02",
+        "V7-TRANS-01",
+        "V7-TRANS-03",
+        "V7-TRANS-04",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ROUTE-01",
+        "V7-PLAYER-01",
+        "V7-PROG-01",
+        "V7-REMOUNT-01",
+        "V7-SRC-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 28, 62, 128–129. Stage 3 no-spotlight screenshot 1. V7 applies using the 2014 recording and worksheet.",
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L572–578 and L615. Reference super-curation.js L631–633, 683–685, 732–734, 768–771.",
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "node tools/test-2014-b1-part3.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-STAGE4-SOURCES-CSS",
+      "path": "paper3/2014-b1/stage4-sources.css",
+      "sha256": "cb8adea0009c1e7caafd44a097e2b5ac732938e9c40a2118c191281c3170b30e",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-SUPER-CURATION-READING-CSS",
+      "path": "paper3/2014-b1/super-curation-reading.css",
+      "sha256": "428db72e6f76f8afa8092f8f19748e474270af2aa5d721c0cfbbe2824c652048",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-SUPER-CURATION-READING-JS",
+      "path": "paper3/2014-b1/super-curation-reading.js",
+      "sha256": "429d13692b127c9676752283b5715d3f25892f0f637c6640b45cf0dd423cc8ad",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-SUPER-CURATION-ROUTES-JS",
+      "path": "paper3/2014-b1/super-curation-routes.js",
+      "sha256": "cbd6c00b748a3ed1c634463bd6726de84a8582dde154ebbfa86c22aa342d1d2a",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-SUPER-CURATION-SEQUENCE-JS",
+      "path": "paper3/2014-b1/super-curation-sequence.js",
+      "sha256": "1d19bad5552cf8b6364598c73b29d63284eb41e7823d8d4b426bde27b6b42b83",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-STAGE2-DATA",
+      "path": "paper3/2014-b1/super-curation-stage2-data.js",
+      "status": "verified",
+      "sha256": "79452700db9fa90e3430da293fac32b47dced70310114881b21e576c45f58ccb",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-CLASS-01",
+        "V7-BADGE-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, physical pp. 56, 62, 124–127, 129: heading-first classification, stage navigation, provisional stamps, save and help. 2025 B2 Stage 2 no-spotlight screenshots 1–16.",
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md: L169, L479–491, L2069, source stamps and render chapters. Reference super-curation.js L192–193, 502, 844, 942–957, 1007–1025.",
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "BROWSERS=chromium node tools/test-2014-b1-part2-browser.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-STAGE2-STYLES",
+      "path": "paper3/2014-b1/super-curation-stage2.css",
+      "status": "verified",
+      "sha256": "36bc516a65d32b472114c7a34569b1a0a29dc6a5e1935cdccfab7ff89b1706cf",
+      "requirementIds": [
+        "V7-RESP-01",
+        "V7-MOTION-01",
+        "V7-BADGE-01",
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, physical pp. 56, 62, 124–127, 129: heading-first classification, stage navigation, provisional stamps, save and help. 2025 B2 Stage 2 no-spotlight screenshots 1–16.",
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md: L169, L479–491, L2069, source stamps and render chapters. Reference super-curation.js L192–193, 502, 844, 942–957, 1007–1025.",
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "BROWSERS=chromium node tools/test-2014-b1-part2-browser.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-STAGE2-CONTROLLER",
+      "path": "paper3/2014-b1/super-curation-stage2.js",
+      "status": "verified",
+      "sha256": "6038c0a434e544896cf7986bb9a253bbcb2c5d7f1b6f68f57b8d0198fc6ab2fa",
+      "requirementIds": [
+        "V7-NOTE-01",
+        "V7-BADGE-01",
+        "V7-A11Y-01",
+        "V7-REMOUNT-01",
+        "V7-STATE-02",
+        "V7-PROG-01",
+        "V7-SRC-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, physical pp. 56, 62, 124–127, 129: heading-first classification, stage navigation, provisional stamps, save and help. 2025 B2 Stage 2 no-spotlight screenshots 1–16.",
+        "Golden Manual 2025 B2 v8.2 pp. 28, 62, 128–129. Stage 3 no-spotlight screenshot 1. V7 applies using the 2014 recording and worksheet.",
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md: L169, L479–491, L2069, source stamps and render chapters. Reference super-curation.js L192–193, 502, 844, 942–957, 1007–1025.",
+        "2025_B2_Super_Curation_Line_by_Line.md L572–578 and L615. Reference super-curation.js L631–633, 683–685, 732–734, 768–771.",
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "BROWSERS=chromium node tools/test-2014-b1-part2-browser.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-STAGE3-DATA",
+      "path": "paper3/2014-b1/super-curation-stage3-data.js",
+      "status": "verified",
+      "sha256": "4b8eb5864317bab0d98227a5904d0283d03ab0934380b02a09ac823a48ea4425",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-CUE-01",
+        "V7-MEDIA-02",
+        "V7-TRANS-02",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 28, 62, 128–129. Stage 3 no-spotlight screenshot 1. V7 applies using the 2014 recording and worksheet.",
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L572–578 and L615. Reference super-curation.js L631–633, 683–685, 732–734, 768–771.",
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "node tools/test-2014-b1-part3.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-STAGE3-STYLES",
+      "path": "paper3/2014-b1/super-curation-stage3.css",
+      "status": "verified",
+      "sha256": "168685a444ebb84cb3ce804457f22f24e9a3e3f6918f6ff1dfa2e4c8135e0918",
+      "requirementIds": [
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-MOTION-01",
+        "V7-BADGE-01",
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 28, 62, 128–129. Stage 3 no-spotlight screenshot 1. V7 applies using the 2014 recording and worksheet.",
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L572–578 and L615. Reference super-curation.js L631–633, 683–685, 732–734, 768–771.",
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "node tools/test-2014-b1-part3.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-SUPER-CURATION-STAGE4-DATA-JS",
+      "path": "paper3/2014-b1/super-curation-stage4-data.js",
+      "sha256": "83764bd07c0d199cc9e803c23ea2aab949bf6e05b825c0fc0e3ffaa98e761bf1",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "python3 tools/2014-b1-prepare-facts.py \"$B1_TEACHER_DIR\""
+      ]
+    },
+    {
+      "id": "P3-2014-B1-SUPER-CURATION-STAGE5-DATA-JS",
+      "path": "paper3/2014-b1/super-curation-stage5-data.js",
+      "sha256": "2a07d4a9877c295e35856d9442fa635792231c593bd6aac3baa3c2e60a5f6fe6",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-WRITING-TRANSFER-JS",
+      "path": "paper3/2014-b1/writing-transfer.js",
+      "sha256": "53e5daf7bc9a64194086d238c2054bea73114b5e0c2ee0db8033ea2efe26305c",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "node tools/test-2014-b1-transfer.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-2014-B1-PREPARE-FACTS-PY",
+      "path": "tools/2014-b1-prepare-facts.py",
+      "sha256": "59d596c26b4b014a95bde769ab6834c82720f4ad7b683ab326e2d55e169a7ad3",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "python3 tools/2014-b1-prepare-facts.py \"$B1_TEACHER_DIR\""
+      ]
+    },
+    {
+      "id": "P3-2014-B1-SERVE-2014-B1-MJS",
+      "path": "tools/serve-2014-b1.mjs",
+      "sha256": "7e845d03bec818795cd53145dea5c1461535ffee5d9b134bdb316e2847c913ad",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "node tools/test-2014-b1-transfer.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-TEST-2014-B1-FINAL-MJS",
+      "path": "tools/test-2014-b1-final.mjs",
+      "sha256": "3db38b5da35cffbdc99ddeb44eeabf69be3cc068866b611ac99607c9b09d8d7b",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-TEST-2014-B1-PART2-BROWSER-MJS",
+      "path": "tools/test-2014-b1-part2-browser.mjs",
+      "sha256": "74f3108eb8ffdc5a2d6172b6a7b40d6566b1a4aaee1682895208d69ab425ae9f",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-TEST-2014-B1-PART2-FIREFOX-MJS",
+      "path": "tools/test-2014-b1-part2-firefox.mjs",
+      "sha256": "cfa348cc1e5fd97ff0dcf5a2978b5b6e22d1a009da26443bb1d809db7a48f729",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-TEST-2014-B1-PART3-MJS",
+      "path": "tools/test-2014-b1-part3.mjs",
+      "sha256": "177f3173e7406e0348cacffbd63434bc82b6445c5b46ecc55d953a151e88aa1d",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs"
+      ]
+    },
+    {
+      "id": "P3-2014-B1-TEST-2014-B1-TRANSFER-MJS",
+      "path": "tools/test-2014-b1-transfer.mjs",
+      "sha256": "0efd691544e8b69e1dd61aa7159b756a62bdbbbcbd290fb13e1d8408d0e99f10",
+      "status": "verified",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2 pp. 57, 60–64, 180–183. Source mapping, lesson flow, restoration and review."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md L256, L301–303, L449, L475 and L504. Shared reference in paper3/2025-b2/super-curation.js L253–274, L338–363 and L853–918."
+      ],
+      "verification": [
+        "FROM_START=1 node tools/test-2014-b1-final.mjs",
+        "node tools/test-2014-b1-transfer.mjs"
       ]
     }
   ]

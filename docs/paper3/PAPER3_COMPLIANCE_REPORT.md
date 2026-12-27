@@ -1,6 +1,37 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2024-b1-native-20261227-v1`
+Compliance revision: `paper3-2014-b1-all-20261228-v1`
+
+## 2014 B1 · Pet Club · five stages
+
+The [release review](2014_B1_FINAL_REVIEW.md) covers the teacher materials, the B1-specific source order and verification. The [reading map](2014_B1_STAGE4_ROUTE.md) and [writing map](2014_B1_STAGE5_MODEL_MAPPING.md) identify the shared controller, facts, exact source links and returns. Stage 1 records remain unchanged. The native saver uses the original manual value only when the B1 note projection supplies it. This protects learner text during recording seeks and stage changes.
+
+The integrated Chromium run covered 74 instructions, 14 classification steps, 21 real intervals, 276 reading positions and 219 writing positions. The source comparison checked 262 records and 1,048 explanation fields. The local draft reader checked all 18 answer fields. No live grading request was made.
+
+- P3-2014-B1-STAGE1-INDEX · paper3/2014-b1/index.html
+- P3-2014-B1-STAGE3-CONTROLLER · paper3/2014-b1/podcast-v7.js
+- P3-2014-B1-STAGE4-SOURCES-CSS · paper3/2014-b1/stage4-sources.css
+- P3-2014-B1-SUPER-CURATION-READING-CSS · paper3/2014-b1/super-curation-reading.css
+- P3-2014-B1-SUPER-CURATION-READING-JS · paper3/2014-b1/super-curation-reading.js
+- P3-2014-B1-SUPER-CURATION-ROUTES-JS · paper3/2014-b1/super-curation-routes.js
+- P3-2014-B1-SUPER-CURATION-SEQUENCE-JS · paper3/2014-b1/super-curation-sequence.js
+- P3-2014-B1-STAGE2-DATA · paper3/2014-b1/super-curation-stage2-data.js
+- P3-2014-B1-STAGE2-STYLES · paper3/2014-b1/super-curation-stage2.css
+- P3-2014-B1-STAGE2-CONTROLLER · paper3/2014-b1/super-curation-stage2.js
+- P3-2014-B1-STAGE3-DATA · paper3/2014-b1/super-curation-stage3-data.js
+- P3-2014-B1-STAGE3-STYLES · paper3/2014-b1/super-curation-stage3.css
+- P3-2014-B1-SUPER-CURATION-STAGE4-DATA-JS · paper3/2014-b1/super-curation-stage4-data.js
+- P3-2014-B1-SUPER-CURATION-STAGE5-DATA-JS · paper3/2014-b1/super-curation-stage5-data.js
+- P3-2014-B1-STAGE1-CONTROLLER · paper3/2014-b1/super-curation.js
+- P3-2014-B1-WRITING-TRANSFER-JS · paper3/2014-b1/writing-transfer.js
+- P3-2021-PRODUCTION-LOADER · paper3/native-facsimile.js
+- P3-2014-B1-2014-B1-PREPARE-FACTS-PY · tools/2014-b1-prepare-facts.py
+- P3-2014-B1-SERVE-2014-B1-MJS · tools/serve-2014-b1.mjs
+- P3-2014-B1-TEST-2014-B1-FINAL-MJS · tools/test-2014-b1-final.mjs
+- P3-2014-B1-TEST-2014-B1-PART2-BROWSER-MJS · tools/test-2014-b1-part2-browser.mjs
+- P3-2014-B1-TEST-2014-B1-PART2-FIREFOX-MJS · tools/test-2014-b1-part2-firefox.mjs
+- P3-2014-B1-TEST-2014-B1-PART3-MJS · tools/test-2014-b1-part3.mjs
+- P3-2014-B1-TEST-2014-B1-TRANSFER-MJS · tools/test-2014-b1-transfer.mjs
 
 ## 2024 B1 · World City Travel · 27 December 2026
 
