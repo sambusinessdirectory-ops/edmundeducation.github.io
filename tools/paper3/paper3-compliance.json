@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "release": "paper3-2024-b1-native-20261227-v1",
   "scope": "2024 B1 World City Travel, 11 Data File leaves and four original QAB leaves, archive, portal and search. Earlier release evidence retained.",
-  "currentReleaseNote": "2014 B1 · Pet Club · source classification, synchronized listening, reading and three complete models. See docs/paper3/2014_B1_FINAL_REVIEW.md.",
+  "currentReleaseNote": "2018 B1 · Griffin Workshop · five stages, with the original worksheet, conference form, invitation email and meeting report. See docs/paper3/2018-b1.md.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -20,7 +20,10 @@
     "2020_B2_Length_Controlled_Full_Mark_Model_Essays_Congruence_Safe_2026-11-12.md",
     "English_Sentence_Structures_Pedagogical_Analysis_TC.pdf",
     "2021 B1 native Data File and Question-Answer Book source",
-    "DSE Paper 3 Digitisation and Reconstruction Master SOP, Edition 2.0 (2026-10-02), chapters 23–34, supplied locally"
+    "DSE Paper 3 Digitisation and Reconstruction Master SOP, Edition 2.0 (2026-10-02), chapters 23–34, supplied locally",
+    "2018_B1_Paper3_逐句及圖像深度分析.md",
+    "2018_B1_Full_Marks_Target_Model_Answers_v1.0.md",
+    "Step Arragement - 2012_B2_STAGE4_GOLDEN_MANUAL_v1.2.md"
   ],
   "files": [
     {
@@ -2235,7 +2238,7 @@
     "FROM_START=1 node tools/test-2014-b1-final.mjs"
   ],
   "result": "verified",
-  "revision": "paper3-2014-b1-all-20261228-v1",
+  "revision": "paper3-2018-b1-griffin-20261228-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -8032,7 +8035,7 @@
       "id": "P3-2024-B1-NATIVE-31",
       "path": "paper3/index.html",
       "status": "verified",
-      "sha256": "a8354404d25da2a7ff6a5036a5886d2bbbea3117a47b594b73e44468e91b7e41",
+      "sha256": "e750f858713170a8608fb3df32f99a0cf32d0ab4a71eacdc9ae093509de10613",
       "requirementIds": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -8042,12 +8045,14 @@
       ],
       "goldenManualCitations": [
         "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
-        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader.",
+        "Golden Manual 2025 B2 v8.2, p. 57. Native launch and lesson entry for 2018 B1."
       ],
       "lineByLineCitations": [
-        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js.",
+        "2025_B2_Super_Curation_Line_by_Line.md, index.html, compared with the launch entry in paper3/2025-b2/index.html."
       ],
-      "evidence": "30 cards. B1 precedes 2024 B2 and discloses review status.",
+      "evidence": "30 cards. B1 precedes 2024 B2 and discloses review status. The 2018 B1 card now identifies its five stages and preserves the native reader URL.",
       "verification": [
         "node tools/paper3/test-2024-b1.cjs",
         "python3 tools/paper3/audit_native_archive.py paper3",
@@ -8055,7 +8060,8 @@
         "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt",
         "node tools/test-dse-paper3-2026-readers.mjs",
         "node tools/test-dse-paper3-analysis-portal.mjs",
-        "node tools/test-dse-paper3-analysis-data.mjs"
+        "node tools/test-dse-paper3-analysis-data.mjs",
+        "node tools/paper3/test-2018-b1.cjs"
       ]
     },
     {
@@ -9044,6 +9050,496 @@
       "verification": [
         "FROM_START=1 node tools/test-2014-b1-final.mjs",
         "node tools/test-2014-b1-transfer.mjs"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/index.html",
+      "id": "P3-2018-B1-INDEX-HTML",
+      "status": "verified",
+      "sha256": "81d2b7cf103f8aee71d7b1075d816af0c95a13e83f452e90d99f47a8e2c2575c",
+      "evidence": "One reader, thirteen pages, one lesson entry point and a deterministic local script order.",
+      "requirementIds": [
+        "V7-A11Y-01",
+        "V7-BOOT-01",
+        "V7-REMOUNT-01",
+        "V7-RESP-01",
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, pp. 12–18, 57 and 87. Native entry, persistence, stable navigation and source views."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · State and re-entry, Build dock, stage bar, bank, spotlight and preview windows, and Render, navigate and persist. Compare super-curation.js and reader.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1.cjs",
+        "node tools/paper3/test-2018-b1-restoration.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/records.js",
+      "id": "P3-2018-B1-RECORDS-JS",
+      "status": "verified",
+      "sha256": "de05164e0e90c250e163b508e58a198ee34c98b0f62f0ce24bd740cfbbf5238d",
+      "evidence": "773 source blocks, each with its original line number and four teaching questions and answers.",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-TYPE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, pp. 12–15 and 57, evidence and prompt fidelity. 2018 B1 analysis, 773 blocks."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Source matching and task inference, sentence-analysis-data.js and sentence-analysis-core.js. Compare both 2025 analysis files."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1.cjs",
+        "node tools/paper3/test-2018-b1-restoration.cjs",
+        "node tools/paper3/test-2018-b1-stage4.cjs",
+        "node tools/paper3/test-2018-b1-stage5.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/reader.js",
+      "id": "P3-2018-B1-READER-JS",
+      "status": "verified",
+      "sha256": "cd4079718fc335ee4e270c2ec69aff20267945b2f272311e7666c7c3328adec8",
+      "evidence": "Native answers and translations retained independently from generated lesson state.",
+      "requirementIds": [
+        "V7-A11Y-01",
+        "V7-BOOT-01",
+        "V7-REMOUNT-01",
+        "V7-RESP-01",
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, pp. 12–18, 57 and 87. Native entry, persistence, stable navigation and source views."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · State and re-entry, Build dock, stage bar, bank, spotlight and preview windows, and Render, navigate and persist. Compare super-curation.js and reader.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1.cjs",
+        "node tools/paper3/test-2018-b1-restoration.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/super-curation.js",
+      "id": "P3-2018-B1-SUPER-CURATION-JS",
+      "status": "verified",
+      "sha256": "eec959607bb25415f6b188312a584182a6fefc4270cf63a7efd58a3697376b6c",
+      "evidence": "Five save slots, state validation, task inventory, spotlight, route geometry, source catalogue and navigation.",
+      "requirementIds": [
+        "V7-A11Y-01",
+        "V7-BOOT-01",
+        "V7-REMOUNT-01",
+        "V7-RESP-01",
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, pp. 12–18, 57 and 87. Native entry, persistence, stable navigation and source views."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · State and re-entry, Build dock, stage bar, bank, spotlight and preview windows, and Render, navigate and persist. Compare super-curation.js and reader.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1.cjs",
+        "node tools/paper3/test-2018-b1-restoration.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/super-curation.css",
+      "id": "P3-2018-B1-SUPER-CURATION-CSS",
+      "status": "verified",
+      "sha256": "b25994e0f048fb2a34539b369fef8f79854b006e83df5da0a29307ba65a3b726",
+      "evidence": "Independent desktop column widths, narrow-screen folding, route and source motion, visible focus and reduced motion.",
+      "requirementIds": [
+        "V7-A11Y-01",
+        "V7-BOOT-01",
+        "V7-REMOUNT-01",
+        "V7-RESP-01",
+        "V7-SRC-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, pp. 12–18, 57 and 87. Native entry, persistence, stable navigation and source views."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · State and re-entry, Build dock, stage bar, bank, spotlight and preview windows, and Render, navigate and persist. Compare super-curation.js and reader.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1.cjs",
+        "node tools/paper3/test-2018-b1-restoration.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/intro.js",
+      "id": "P3-2018-B1-INTRO-JS",
+      "status": "verified",
+      "sha256": "05da6d28ab637bb6ad3db1999727407004f09579f3e974225ff25a5f00b77945",
+      "evidence": "15 situation units, all 40 letter units, seven round trips and twelve classification stops, with cumulative markings.",
+      "requirementIds": [
+        "V7-BADGE-01",
+        "V7-BOSS-01",
+        "V7-CLASS-01",
+        "V7-MOTION-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-TYPE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, pp. 12–15, 87–88. Reveal task clauses, route labels, source return and per-heading classification."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Boss Letter annotations and return routes, Data File highlights and progressive reveal, Source stamps, route arrow and spotlight. Compare super-curation.js, especially updateRouteArrow."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1.cjs",
+        "node tools/paper3/test-2018-b1-restoration.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/stage3.js",
+      "id": "P3-2018-B1-STAGE3-JS",
+      "status": "verified",
+      "sha256": "30fcc834bdc3fd6ee4d71d7dca3c886a12199d8faa69c81a3c79892d2cb56d47",
+      "evidence": "Single audio clock and cue boundary owner, teacher notes, manual additions and linked bilingual review.",
+      "requirementIds": [
+        "V7-CUE-01",
+        "V7-CUE-02",
+        "V7-MEDIA-02",
+        "V7-NAV-01",
+        "V7-NAV-02",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-PLAYER-01",
+        "V7-PROG-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-TRANS-03",
+        "V7-TRANS-04"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, §7, synchronized recording and evidence. Use the B1 ranges in recording-provenance.json and the five printed fields on Data File p. 3."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Build transcript, note-sheet and chapter steps, Note mirrors and listening controls, Time projection, generated notes and cue playback, recording-provenance.json. Compare super-curation.js and listening-notes.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1-restoration.cjs",
+        "JOURNEY=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:0.75 chromium:1 chromium:1.25 chromium:1.5 webkit:1",
+        "INTERACTIONS=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:1 webkit:1"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/stage3-data.js",
+      "id": "P3-2018-B1-STAGE3-DATA-JS",
+      "status": "verified",
+      "sha256": "d8caba3cd16b023995d7edb469609437113d964aef2e2366d06da0a384b7950c",
+      "evidence": "20 continuous intervals, five printed fields, 295 review targets and stable source IDs.",
+      "requirementIds": [
+        "V7-CUE-01",
+        "V7-CUE-02",
+        "V7-MEDIA-02",
+        "V7-NAV-01",
+        "V7-NAV-02",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-PLAYER-01",
+        "V7-PROG-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-TRANS-03",
+        "V7-TRANS-04"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, §7, synchronized recording and evidence. Use the B1 ranges in recording-provenance.json and the five printed fields on Data File p. 3."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Build transcript, note-sheet and chapter steps, Note mirrors and listening controls, Time projection, generated notes and cue playback, recording-provenance.json. Compare super-curation.js and listening-notes.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1-restoration.cjs",
+        "JOURNEY=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:0.75 chromium:1 chromium:1.25 chromium:1.5 webkit:1",
+        "INTERACTIONS=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:1 webkit:1"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/stage3.css",
+      "id": "P3-2018-B1-STAGE3-CSS",
+      "status": "verified",
+      "sha256": "fc0e8d4f02405c6c735a617c88ae5b2ab35e16a19294aab01b806d0762b7cf54",
+      "evidence": "Player and independently scrollable transcript. Stable speaker and copy columns, active turn, field focus.",
+      "requirementIds": [
+        "V7-CUE-01",
+        "V7-CUE-02",
+        "V7-MEDIA-02",
+        "V7-NAV-01",
+        "V7-NAV-02",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-PLAYER-01",
+        "V7-PROG-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-TRANS-03",
+        "V7-TRANS-04"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, §7, synchronized recording and evidence. Use the B1 ranges in recording-provenance.json and the five printed fields on Data File p. 3."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Build transcript, note-sheet and chapter steps, Note mirrors and listening controls, Time projection, generated notes and cue playback, recording-provenance.json. Compare super-curation.js and listening-notes.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1-restoration.cjs",
+        "JOURNEY=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:0.75 chromium:1 chromium:1.25 chromium:1.5 webkit:1",
+        "INTERACTIONS=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:1 webkit:1"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/the-classical.mp3",
+      "id": "P3-2018-B1-THE-CLASSICAL-MP3",
+      "status": "verified",
+      "sha256": "919044483ed1e1af18d6b359ae7bbb1b85815b0ff4f61965d33e905bccb90019",
+      "evidence": "Full 422.65-second interview from the 2018 listening source, including the host opening.",
+      "requirementIds": [
+        "V7-CUE-01",
+        "V7-CUE-02",
+        "V7-MEDIA-02",
+        "V7-NAV-01",
+        "V7-NAV-02",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-PLAYER-01",
+        "V7-PROG-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-TRANS-03",
+        "V7-TRANS-04"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, §7, synchronized recording and evidence. Use the B1 ranges in recording-provenance.json and the five printed fields on Data File p. 3."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Build transcript, note-sheet and chapter steps, Note mirrors and listening controls, Time projection, generated notes and cue playback, recording-provenance.json. Compare super-curation.js and listening-notes.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1-restoration.cjs",
+        "JOURNEY=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:0.75 chromium:1 chromium:1.25 chromium:1.5 webkit:1",
+        "INTERACTIONS=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:1 webkit:1"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/exam-directions.mp3",
+      "id": "P3-2018-B1-EXAM-DIRECTIONS-MP3",
+      "status": "verified",
+      "sha256": "7482585bc7c621dbb57f34d6aff42ae6f34e85ad767c6e5bcaeb9ac5dad2cab8",
+      "evidence": "The separate 140.95-second directions track supports the instruction transcripts.",
+      "requirementIds": [
+        "V7-CUE-01",
+        "V7-CUE-02",
+        "V7-MEDIA-02",
+        "V7-NAV-01",
+        "V7-NAV-02",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-PLAYER-01",
+        "V7-PROG-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-TRANS-03",
+        "V7-TRANS-04"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, §7, synchronized recording and evidence. Use the B1 ranges in recording-provenance.json and the five printed fields on Data File p. 3."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Build transcript, note-sheet and chapter steps, Note mirrors and listening controls, Time projection, generated notes and cue playback, recording-provenance.json. Compare super-curation.js and listening-notes.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1-restoration.cjs",
+        "JOURNEY=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:0.75 chromium:1 chromium:1.25 chromium:1.5 webkit:1",
+        "INTERACTIONS=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:1 webkit:1"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/recording-provenance.json",
+      "id": "P3-2018-B1-RECORDING-PROVENANCE-JSON",
+      "status": "verified",
+      "sha256": "feb359fd84edb25d05974151a7b9a46934f874d091a1c718f41067e860a43a3b",
+      "evidence": "Source cuts and hashes for the two local student tracks.",
+      "requirementIds": [
+        "V7-CUE-01",
+        "V7-CUE-02",
+        "V7-MEDIA-02",
+        "V7-NAV-01",
+        "V7-NAV-02",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-PLAYER-01",
+        "V7-PROG-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-TRANS-01",
+        "V7-TRANS-02",
+        "V7-TRANS-03",
+        "V7-TRANS-04"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, §7, synchronized recording and evidence. Use the B1 ranges in recording-provenance.json and the five printed fields on Data File p. 3."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Build transcript, note-sheet and chapter steps, Note mirrors and listening controls, Time projection, generated notes and cue playback, recording-provenance.json. Compare super-curation.js and listening-notes.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1-restoration.cjs",
+        "JOURNEY=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:0.75 chromium:1 chromium:1.25 chromium:1.5 webkit:1",
+        "INTERACTIONS=1 node tools/paper3/test-2018-b1-stage3.cjs chromium:1 webkit:1"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/stage4.js",
+      "id": "P3-2018-B1-STAGE4-JS",
+      "status": "verified",
+      "sha256": "8f16dc32868122b83b1227e8ca6f2ecc155f24ccea35b46c805016361faed170",
+      "evidence": "Reading order, document anchoring and restoration including six round trips.",
+      "requirementIds": [
+        "V7-BADGE-01",
+        "V7-BOSS-01",
+        "V7-MOTION-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-TYPE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, pp. 12–15 and 87–88, explicit decisions, source visits and return. Apply the v1.2 arrangement manual to 2018 B1 evidence only."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Source detours and transcript review, Data File highlights and progressive reveal, Evidence bank and model-source reveal. Compare super-curation.js and super-curation-highlights.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1-stage4.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/stage4-data.js",
+      "id": "P3-2018-B1-STAGE4-DATA-JS",
+      "status": "verified",
+      "sha256": "32428c44148804cd4e434b2fbc0343d749bb99d184a98f81551f5df908ca73f0",
+      "evidence": "289 source records, two revisions, twelve podcast links and thirty-five bank entries.",
+      "requirementIds": [
+        "V7-BADGE-01",
+        "V7-BOSS-01",
+        "V7-MOTION-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-TYPE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, pp. 12–15 and 87–88, explicit decisions, source visits and return. Apply the v1.2 arrangement manual to 2018 B1 evidence only."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Source detours and transcript review, Data File highlights and progressive reveal, Evidence bank and model-source reveal. Compare super-curation.js and super-curation-highlights.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1-stage4.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/stage4.css",
+      "id": "P3-2018-B1-STAGE4-CSS",
+      "status": "verified",
+      "sha256": "e8a28e3cf724fa855cb30bc7557c219829677d741f1ffce73cbc7824cf8cf945",
+      "evidence": "Original layout, survey sectors, progressive task colours, superseded decisions and red exclusions.",
+      "requirementIds": [
+        "V7-BADGE-01",
+        "V7-BOSS-01",
+        "V7-MOTION-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-TYPE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, pp. 12–15 and 87–88, explicit decisions, source visits and return. Apply the v1.2 arrangement manual to 2018 B1 evidence only."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Source detours and transcript review, Data File highlights and progressive reveal, Evidence bank and model-source reveal. Compare super-curation.js and super-curation-highlights.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1-stage4.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/stage5.js",
+      "id": "P3-2018-B1-STAGE5-JS",
+      "status": "verified",
+      "sha256": "5e9c0647be122027bbab4306e37cb1c11dd7c954a1045cb34483869f6b174a9f",
+      "evidence": "179 steps, original answer fields, all three supplied models, individual source visits and per-task restore.",
+      "requirementIds": [
+        "V7-MOTION-01",
+        "V7-RESP-01",
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-TEST-01",
+        "V7-TYPE-01",
+        "V7-VIS-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, pp. 13–15, preserve original models, independent task state, consumption, preview and return. See 2018 B1 answers v1.0."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Model writing and evidence references, Evidence bank and model-source reveal, model-essays.js and model-essay-guides.js. Compare 2025 model files and super-curation.css."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1-stage5.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2018-b1/stage5.css",
+      "id": "P3-2018-B1-STAGE5-CSS",
+      "status": "verified",
+      "sha256": "a4a0c1a19590dc2a1f76703a8ad853ed3d470ddb57a4c93d4ac8df0d748d7f2c",
+      "evidence": "Embedded models, task ink and separate purple syntax highlights, navy usage marks on the original notes.",
+      "requirementIds": [
+        "V7-MOTION-01",
+        "V7-RESP-01",
+        "V7-SRC-01",
+        "V7-STATE-02",
+        "V7-TEST-01",
+        "V7-TYPE-01",
+        "V7-VIS-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual 2025 B2 v8.2, pp. 13–15, preserve original models, independent task state, consumption, preview and return. See 2018 B1 answers v1.0."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md · Model writing and evidence references, Evidence bank and model-source reveal, model-essays.js and model-essay-guides.js. Compare 2025 model files and super-curation.css."
+      ],
+      "verification": [
+        "node tools/paper3/test-2018-b1-stage5.cjs"
       ]
     }
   ]

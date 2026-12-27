@@ -1,6 +1,31 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2014-b1-all-20261228-v1`
+Compliance revision: `paper3-2018-b1-griffin-20261228-v1`
+
+## 2018 B1 · Griffin Workshop
+
+2018 B1 · Griffin Workshop · five stages, with the original worksheet, conference form, invitation email and meeting report.
+
+See [the source and test record](2018-b1.md), [recording](2018-b1-stage3.md), [reading sequence](2018-b1-stage4.md) and [model mapping](2018-b1-stage5.md). Only the B1 implementation and its archive listing change. The number of note fields, cues and tasks follows the original B1 booklet and recording.
+
+- P3-2018-B1-INDEX-HTML · paper3/2018-b1/index.html
+- P3-2018-B1-RECORDS-JS · paper3/2018-b1/records.js
+- P3-2018-B1-READER-JS · paper3/2018-b1/reader.js
+- P3-2018-B1-SUPER-CURATION-JS · paper3/2018-b1/super-curation.js
+- P3-2018-B1-SUPER-CURATION-CSS · paper3/2018-b1/super-curation.css
+- P3-2018-B1-INTRO-JS · paper3/2018-b1/intro.js
+- P3-2018-B1-STAGE3-JS · paper3/2018-b1/stage3.js
+- P3-2018-B1-STAGE3-DATA-JS · paper3/2018-b1/stage3-data.js
+- P3-2018-B1-STAGE3-CSS · paper3/2018-b1/stage3.css
+- P3-2018-B1-THE-CLASSICAL-MP3 · paper3/2018-b1/the-classical.mp3
+- P3-2018-B1-EXAM-DIRECTIONS-MP3 · paper3/2018-b1/exam-directions.mp3
+- P3-2018-B1-RECORDING-PROVENANCE-JSON · paper3/2018-b1/recording-provenance.json
+- P3-2018-B1-STAGE4-JS · paper3/2018-b1/stage4.js
+- P3-2018-B1-STAGE4-DATA-JS · paper3/2018-b1/stage4-data.js
+- P3-2018-B1-STAGE4-CSS · paper3/2018-b1/stage4.css
+- P3-2018-B1-STAGE5-JS · paper3/2018-b1/stage5.js
+- P3-2018-B1-STAGE5-CSS · paper3/2018-b1/stage5.css
+- P3-2024-B1-NATIVE-31 · paper3/index.html
 
 ## 2014 B1 · Pet Club · five stages
 
