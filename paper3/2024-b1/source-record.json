@@ -1,0 +1,237 @@
+{
+  "year": 2024,
+  "section": "B1",
+  "certification_status": "UNCERTIFIED",
+  "checked_on": "2026-12-27",
+  "authority": "Paper 3 Digitisation and Reconstruction Master SOP, Edition 2.0, chapters 23–34",
+  "sources": [
+    {
+      "filename": "2024 Paper 3 B1 Data File.pdf",
+      "size": 7623518,
+      "sha256": "a997aa7f53f9d98cf39be7db9836b832aa2af461d33940cd44af65d270765793"
+    },
+    {
+      "filename": "2024 Paper 3 B1 Question-Answer Book.pdf",
+      "size": 1117786,
+      "sha256": "a2ec688d32644e6f66a23b9151188e49d668e9d92ac384a9db9e2baaa8a37437"
+    }
+  ],
+  "pages": [
+    {
+      "leaf": 1,
+      "printed": "2024-DSE-ENG LANG 3-B1-DF-1",
+      "physical": 1,
+      "book": "DF",
+      "layout_sha256": "9ef9ea47c7d044209ce91e6256e160524921476c5c7e98a189f097777b31f901",
+      "pairs": 15,
+      "fields": [],
+      "visual_check": "B1 Easy Section, year, general instruction, five Part B1 instructions, copyright and removal notice.",
+      "scan_sha256": "b93c887903947011f5ba81fa0ddc45ff60c1e76449f1d5ff93a3b333873d4a66",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 2,
+      "printed": "2024-DSE-ENG LANG 3-B1-DF-2",
+      "physical": 2,
+      "book": "DF",
+      "layout_sha256": "2e7e7be78242084188a305787cf1b1501380aeaf3673371eb4a0070c319865e9",
+      "pairs": 19,
+      "fields": [],
+      "visual_check": "Nico Lin, World City Travel, five minutes, ten linked contents entries. Both park references lead to DF5.",
+      "scan_sha256": "1ae4a7ca3a271f76188303f80e712acdc66f46d8e19a95945a7dba4ac60f9988",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 3,
+      "printed": "2024-DSE-ENG LANG 3-B1-DF-3",
+      "physical": 3,
+      "book": "DF",
+      "layout_sha256": "9805c9cf1b16887686f6d2d5347ea18ea77c517bc57d3b0413c6195538acd2d2",
+      "pairs": 10,
+      "fields": [
+        "zoom-walk",
+        "zoom-bird",
+        "zoom-findings",
+        "zoom-compensation",
+        "zoom-exhibition",
+        "zoom-fishing"
+      ],
+      "visual_check": "Five headings with two separate Sydney cruise subheadings. Six independent notes.",
+      "scan_sha256": "63cb9544c267230b25419908e23043fa6369f76b830396ded381865f283cd470",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 4,
+      "printed": "2024-DSE-ENG LANG 3-B1-DF-4",
+      "physical": 4,
+      "book": "DF",
+      "layout_sha256": "571c652f91c457b0cf9a1697456949c7d4426aca86eb00ea5b51d25bc174aa16",
+      "pairs": 23,
+      "fields": [],
+      "visual_check": "Avery to Nico, Saturday 13 April 10:05AM. Three instructions and recording reminder.",
+      "scan_sha256": "98bcba05a7020648e56f8548a4a78164a976b83c3e5eb3d177002139c568f8b0",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 5,
+      "printed": "2024-DSE-ENG LANG 3-B1-DF-5",
+      "physical": 5,
+      "book": "DF",
+      "layout_sha256": "110f2cfbd48a110123f19d0ad7c8f99e76df45b29deeb225b850ecfe281cd3b8",
+      "pairs": 14,
+      "fields": [],
+      "visual_check": "Two distinct documents. Twelve-ray sun redrawn in SVG. Four labelled dragonfly photographs in original reading order. Names in Chinese are descriptive glosses.",
+      "scan_sha256": "b135388a287ec9bdfb6cb4b91e1a30ed6e77e9ac5520ded107f0ee5569ce9c1f",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 6,
+      "printed": "2024-DSE-ENG LANG 3-B1-DF-6",
+      "physical": 6,
+      "book": "DF",
+      "layout_sha256": "59e612e6f47dd53dc5a1bb1fa98c965068f23d0460e922810630b8fd31de3890",
+      "pairs": 11,
+      "fields": [],
+      "visual_check": "Two lizards, two speech bubbles. 30% discount, two weeks, parent tickets and under six.",
+      "scan_sha256": "50da11242dadf0ffbcfcec1dc4d46413edecc306a643d7ae47edd1e45287d92e",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 7,
+      "printed": "2024-DSE-ENG LANG 3-B1-DF-7",
+      "physical": 7,
+      "book": "DF",
+      "layout_sha256": "581a92ed6403b04e124f58c35a8ecbce6ebc515b13d31dd31e678f7e9ebdaa68",
+      "pairs": 9,
+      "fields": [],
+      "visual_check": "Friday 12 April, Avery / David / Avery. 3:12pm, 3:18pm, 3:32pm. Italic side and Oggie.",
+      "scan_sha256": "9277c7af8980db944f780130ab722d4da52d8c2c209fed5d4fbfd72835d1bbc3",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 8,
+      "printed": "2024-DSE-ENG LANG 3-B1-DF-8",
+      "physical": 8,
+      "book": "DF",
+      "layout_sha256": "a481a908f61febbee87123e3f50088f3348b1599156ecc51556d5027ab955416",
+      "pairs": 16,
+      "fields": [],
+      "visual_check": "Friday 12 April, 14 turns. Shane first, Avery last. Chinese and on-request English audio, contrast between sunscreen and repellent.",
+      "scan_sha256": "a0c4a697e9d82a16589f8a87ca136cde50655cff3fb1bc123f207857ce9fd940",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 9,
+      "printed": "2024-DSE-ENG LANG 3-B1-DF-9",
+      "physical": 9,
+      "book": "DF",
+      "layout_sha256": "5e1c68bc0608490b7cd4016700e033d12ad1aa9677b3d00affda9a6ff8e1bfee",
+      "pairs": 13,
+      "fields": [],
+      "visual_check": "Thursday 11 April, 10 turns. David first, Shane last. Warning, clarification and consultation remain separate.",
+      "scan_sha256": "40b3f62894633a2e7d249af7cac227c6a154a8eed7747892cf850bb1bb23e1ab",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 10,
+      "printed": "2024-DSE-ENG LANG 3-B1-DF-10",
+      "physical": 10,
+      "book": "DF",
+      "layout_sha256": "147ec1401551c0343e5cc460a31255bbfb3cfc30d81cc31fa91cd03351fae7cc",
+      "pairs": 29,
+      "fields": [],
+      "visual_check": "Shane to Avery, 11 April reply at 8:37AM above 8:02AM original. Refund conditions preserved.",
+      "scan_sha256": "9f9de8714d3368596ebffe7bfd736b519632124e493b8a47eab57038844be777",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 11,
+      "printed": "2024-DSE-ENG LANG 3-B1-DF-11",
+      "physical": 11,
+      "book": "DF",
+      "layout_sha256": "73763267d3ceaa38bcd1ac594bb0e8ecfe90187d90e8987f90c31fd42b4f8711",
+      "pairs": 24,
+      "fields": [],
+      "visual_check": "Karen Ken, comments mailbox, 9 April versus 12 May. Signature, end marker and attribution.",
+      "scan_sha256": "f3d79cfd8809457ca32a15aa0365e7c160827181f9bff11146098a6034539a4f",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 12,
+      "printed": "2024-DSE-ENG LANG 3-B1-1",
+      "physical": 1,
+      "book": "QAB",
+      "layout_sha256": "ff7a559bb61a1662b47c75bc90d7d5bec725100a249a971d0d85a6bcb0e1e88c",
+      "pairs": 21,
+      "fields": [
+        "task5-1",
+        "task5-2",
+        "task5-3",
+        "task5-4",
+        "task5-5",
+        "task5-6",
+        "task5-7",
+        "task5-8",
+        "task5-9",
+        "task5-10",
+        "task5-11",
+        "task5-12",
+        "task5-13",
+        "task5-14",
+        "task5-15"
+      ],
+      "visual_check": "Task 5, 17 marks. Barcode and nine candidate cells are visual only. Fifteen numbered entries, two linked sentences, signature, warnings and ending.",
+      "scan_sha256": "6c5d9734c777da4b5d0a0d4ef795059d81b26b6b33e9201ac27368f7ef17822d",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 13,
+      "printed": "2024-DSE-ENG LANG 3-B1-2",
+      "physical": 2,
+      "book": "QAB",
+      "layout_sha256": "fa8d79970221d93a017a1a84231d279d8384dfa0d76ceb59f4d006a03b154298",
+      "pairs": 4,
+      "fields": [
+        "task6-subject",
+        "task6-p2"
+      ],
+      "visual_check": "Task 6, 18 marks, around 150 words. Subject separate from body lines 1–27.",
+      "scan_sha256": "2deaf33f16bc98c7f41c329d8fac783c8a4b021fd303f01f577f17bc8aaa4703",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 14,
+      "printed": "2024-DSE-ENG LANG 3-B1-3",
+      "physical": 3,
+      "book": "QAB",
+      "layout_sha256": "b40129912b5c4c9a7cf292462ae83fcd0514115ae3523b11bd6e69c08e213c93",
+      "pairs": 5,
+      "fields": [
+        "task6-p3",
+        "task7-p3"
+      ],
+      "visual_check": "Task 6 lines 28–45 and end marker before Task 7, 18 marks, around 120 words, lines 1–6.",
+      "scan_sha256": "d7c9690e8be136a3e89de6e1c500aabfd8a3af3b26d504af9557d596cf871a92",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    },
+    {
+      "leaf": 15,
+      "printed": "2024-DSE-ENG LANG 3-B1-4",
+      "physical": 4,
+      "book": "QAB",
+      "layout_sha256": "682611e9b90d82f5784e17325b8cd8cd17de838a9a9b70be73efdb93a506e76d",
+      "pairs": 3,
+      "fields": [
+        "task7-p4"
+      ],
+      "visual_check": "Task 7 lines 7–35. Both final markers present.",
+      "scan_sha256": "9fd32063f97188f22c2b857e1dbfed05d0d234c6f78b8c8db14df6de07c5e293",
+      "review": "AI source comparison, English and Traditional Chinese. Independent editorial review pending."
+    }
+  ],
+  "recording_supplied": false,
+  "scope": "DF and original QAB only. Reference WebP images retain the third-party scan watermark, excluded from exam text. Mobile side warnings are consolidated below each answer area. Chinese is a learning aid.",
+  "visuals": "Coordinates and reference viewport sizes in tools/paper3/build_native_archive.py B1_2024_PHOTOS. No external illustrations.",
+  "reviewer": null,
+  "bilingual_reviewer": null
+}

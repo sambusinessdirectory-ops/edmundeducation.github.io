@@ -1,6 +1,79 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2019-b2-stage4-ux-cleanup-20261210-v1`
+Compliance revision: `paper3-2024-b1-native-20261227-v1`
+
+## 2024 B1 · World City Travel · 27 December 2026
+
+The two supplied masters map to DF 1–11 and QAB 1–4. See `paper3/2024-b1/source-record.json` for the master hashes, page-specific comparisons, printed codes, fields and scan hashes. The English and Traditional Chinese have been checked against the supplied material by Codex. Independent human source and bilingual reviews are pending. This is a structural publication under Master SOP §31.2. Verification below covers implementation. It confers no editorial certification.
+
+The native reconstruction follows the Digitisation and Reconstruction Master SOP edition 2.0 §§23–34. Repository governance and source traceability follow AGENTS.md and V7-GOV-01 / V7-SRC-01. The reference guide's 25 numbered listings and corresponding annotations were processed programmatically. The ordinary reader and source markup were examined directly, including 2025 B2 reader.js L3–95 and index.html L1–11. The current ordinary reader.js matches the 95 guide lines. The supplied QAB replaces the need for any practice-only surface. No Super Curation, recording, scoring, submission or cross-device sync is part of this release.
+
+The targeted native archive audit returned 15 leaves, 0 structural issues and 0 missing pages. On localhost with the production files, Chromium 151 and WebKit 26.5 passed 375, 768 and 1366 px checks, 200% CSS zoom, keyboard, scan decode, filters, reload, tab reopening, failed storage, independent linked word counts, no-JS reading and a search journey to DF7. Chromium A4 output had 15 pages with Chinese on and 15 off. All 60 test lines and an end marker survived overflow. Firefox was an additional attempted check and failed to start before navigation on this Mac. No Firefox, physical-device or screen-reader certification is claimed.
+
+Run from the site root with Node, Playwright, Python and a local server on port 8784. Use the branch diff for the path list. Live verification is a separate check against release.json and the deployed bytes under §32.
+
+- `node tools/paper3/test-2024-b1.cjs`
+- `python3 tools/paper3/audit_native_archive.py paper3`
+- `BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence`
+- `node tools/test-dse-paper3-2026-readers.mjs`
+- `node tools/test-dse-paper3-analysis-portal.mjs`
+- `node tools/test-dse-paper3-analysis-data.mjs`
+- `node tools/test-paper3-b2-sentence-analysis.mjs`
+- `node tools/test-paper3-b2-listening-notes.mjs`
+- `node tools/paper3/test-verify-paper3-compliance.mjs`
+- `node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt`
+
+| Evidence | File | Verified implementation |
+| --- | --- | --- |
+| P3-2024-B1-NATIVE-01 | `dse-paper3-analysis.html` | Both archive counts are 30 and the module URL is versioned. |
+| P3-2024-B1-NATIVE-02 | `dse-paper3-analysis.js` | FULL_READERS resolves the 2024 B1 route from the year and level selectors. |
+| P3-2024-B1-NATIVE-03 | `paper3-search-index.json` | Fifteen bilingual search records link to page-1 through page-15. Earlier records unchanged. |
+| P3-2024-B1-NATIVE-04 | `paper3-search.mjs` | The versioned search index resolves from the site root, including from nested locations. |
+| P3-2024-B1-NATIVE-05 | `paper3/2024-b1/assets/asian-baller.webp` | DF5 Asian Baller photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates. |
+| P3-2024-B1-NATIVE-06 | `paper3/2024-b1/assets/blue-stripe.webp` | DF5 Blue Stripe photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates. |
+| P3-2024-B1-NATIVE-07 | `paper3/2024-b1/assets/blue-tail.webp` | DF5 Blue Tail photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates. |
+| P3-2024-B1-NATIVE-08 | `paper3/2024-b1/assets/page-01.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-1. B1 Easy Section, year, general instruction, five Part B1 instructions, copyright and removal notice. |
+| P3-2024-B1-NATIVE-09 | `paper3/2024-b1/assets/page-02.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-2. Nico Lin, World City Travel, five minutes, ten linked contents entries. Both park references lead to DF5. |
+| P3-2024-B1-NATIVE-10 | `paper3/2024-b1/assets/page-03.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-3. Five headings with two separate Sydney cruise subheadings. Six independent notes. |
+| P3-2024-B1-NATIVE-11 | `paper3/2024-b1/assets/page-04.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-4. Avery to Nico, Saturday 13 April 10:05AM. Three instructions and recording reminder. |
+| P3-2024-B1-NATIVE-12 | `paper3/2024-b1/assets/page-05.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-5. Two distinct documents. Twelve-ray sun redrawn in SVG. Four labelled dragonfly photographs in original reading order. Names in Chinese are descriptive glosses. |
+| P3-2024-B1-NATIVE-13 | `paper3/2024-b1/assets/page-06.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-6. Two lizards, two speech bubbles. 30% discount, two weeks, parent tickets and under six. |
+| P3-2024-B1-NATIVE-14 | `paper3/2024-b1/assets/page-07.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-7. Friday 12 April, Avery / David / Avery. 3:12pm, 3:18pm, 3:32pm. Italic side and Oggie. |
+| P3-2024-B1-NATIVE-15 | `paper3/2024-b1/assets/page-08.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-8. Friday 12 April, 14 turns. Shane first, Avery last. Chinese and on-request English audio, contrast between sunscreen and repellent. |
+| P3-2024-B1-NATIVE-16 | `paper3/2024-b1/assets/page-09.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-9. Thursday 11 April, 10 turns. David first, Shane last. Warning, clarification and consultation remain separate. |
+| P3-2024-B1-NATIVE-17 | `paper3/2024-b1/assets/page-10.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-10. Shane to Avery, 11 April reply at 8:37AM above 8:02AM original. Refund conditions preserved. |
+| P3-2024-B1-NATIVE-18 | `paper3/2024-b1/assets/page-11.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-11. Karen Ken, comments mailbox, 9 April versus 12 May. Signature, end marker and attribution. |
+| P3-2024-B1-NATIVE-19 | `paper3/2024-b1/assets/page-12.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-1. Task 5, 17 marks. Barcode and nine candidate cells are visual only. Fifteen numbered entries, two linked sentences, signature, warnings and ending. |
+| P3-2024-B1-NATIVE-20 | `paper3/2024-b1/assets/page-13.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-2. Task 6, 18 marks, around 150 words. Subject separate from body lines 1–27. |
+| P3-2024-B1-NATIVE-21 | `paper3/2024-b1/assets/page-14.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-3. Task 6 lines 28–45 and end marker before Task 7, 18 marks, around 120 words, lines 1–6. |
+| P3-2024-B1-NATIVE-22 | `paper3/2024-b1/assets/page-15.webp` | Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-4. Task 7 lines 7–35. Both final markers present. |
+| P3-2024-B1-NATIVE-23 | `paper3/2024-b1/assets/red-baller.webp` | DF5 Red Baller photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates. |
+| P3-2024-B1-NATIVE-24 | `paper3/2024-b1/assets/reptiles.webp` | DF6 circular photograph of two lizards. Cropped at B1_2024_PHOTOS coordinates. |
+| P3-2024-B1-NATIVE-25 | `paper3/2024-b1/audit.json` | 15 leaves. No missing pages or low coverage flags. |
+| P3-2024-B1-NATIVE-26 | `paper3/2024-b1/index.html` | Fifteen paired source layouts and initially collapsed reference scans. No curation entry or audio. |
+| P3-2024-B1-NATIVE-27 | `paper3/2024-b1/reader.css` | Document-specific layout, stacked narrow forms, original sequence, margin warnings and A4 print rules. |
+| P3-2024-B1-NATIVE-28 | `paper3/2024-b1/reader.js` | One state owner. Independent per-page progress, six notes and twenty QAB entries, aggregate counts, storage errors, hash reveal and printable text. |
+| P3-2024-B1-NATIVE-29 | `paper3/2024-b1/source-record.json` | Two master hashes, physical/printed page mappings, proof notes, per-layout and scan hashes, and independent review status. |
+| P3-2024-B1-NATIVE-30 | `paper3/2024-b1/source-text.json` | English extracted from the authored pages in physical order with translation nodes excluded. |
+| P3-2024-B1-NATIVE-31 | `paper3/index.html` | 30 cards. B1 precedes 2024 B2 and discloses review status. |
+| P3-2024-B1-NATIVE-32 | `tools/paper3/build_native_archive.py` | Physical pages 1–11 and 1–4 in separate PDFs. Native-resolution renders, five source photo rectangles, scoped runtime and bilingual notice. |
+| P3-2024-B1-NATIVE-33 | `tools/paper3/layouts/2024-b1-page-01.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-1. B1 Easy Section, year, general instruction, five Part B1 instructions, copyright and removal notice. |
+| P3-2024-B1-NATIVE-34 | `tools/paper3/layouts/2024-b1-page-02.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-2. Nico Lin, World City Travel, five minutes, ten linked contents entries. Both park references lead to DF5. |
+| P3-2024-B1-NATIVE-35 | `tools/paper3/layouts/2024-b1-page-03.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-3. Five headings with two separate Sydney cruise subheadings. Six independent notes. |
+| P3-2024-B1-NATIVE-36 | `tools/paper3/layouts/2024-b1-page-04.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-4. Avery to Nico, Saturday 13 April 10:05AM. Three instructions and recording reminder. |
+| P3-2024-B1-NATIVE-37 | `tools/paper3/layouts/2024-b1-page-05.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-5. Two distinct documents. Twelve-ray sun redrawn in SVG. Four labelled dragonfly photographs in original reading order. Names in Chinese are descriptive glosses. |
+| P3-2024-B1-NATIVE-38 | `tools/paper3/layouts/2024-b1-page-06.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-6. Two lizards, two speech bubbles. 30% discount, two weeks, parent tickets and under six. |
+| P3-2024-B1-NATIVE-39 | `tools/paper3/layouts/2024-b1-page-07.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-7. Friday 12 April, Avery / David / Avery. 3:12pm, 3:18pm, 3:32pm. Italic side and Oggie. |
+| P3-2024-B1-NATIVE-40 | `tools/paper3/layouts/2024-b1-page-08.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-8. Friday 12 April, 14 turns. Shane first, Avery last. Chinese and on-request English audio, contrast between sunscreen and repellent. |
+| P3-2024-B1-NATIVE-41 | `tools/paper3/layouts/2024-b1-page-09.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-9. Thursday 11 April, 10 turns. David first, Shane last. Warning, clarification and consultation remain separate. |
+| P3-2024-B1-NATIVE-42 | `tools/paper3/layouts/2024-b1-page-10.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-10. Shane to Avery, 11 April reply at 8:37AM above 8:02AM original. Refund conditions preserved. |
+| P3-2024-B1-NATIVE-43 | `tools/paper3/layouts/2024-b1-page-11.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-11. Karen Ken, comments mailbox, 9 April versus 12 May. Signature, end marker and attribution. |
+| P3-2024-B1-NATIVE-44 | `tools/paper3/layouts/2024-b1-page-12.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-1. Task 5, 17 marks. Barcode and nine candidate cells are visual only. Fifteen numbered entries, two linked sentences, signature, warnings and ending. |
+| P3-2024-B1-NATIVE-45 | `tools/paper3/layouts/2024-b1-page-13.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-2. Task 6, 18 marks, around 150 words. Subject separate from body lines 1–27. |
+| P3-2024-B1-NATIVE-46 | `tools/paper3/layouts/2024-b1-page-14.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-3. Task 6 lines 28–45 and end marker before Task 7, 18 marks, around 120 words, lines 1–6. |
+| P3-2024-B1-NATIVE-47 | `tools/paper3/layouts/2024-b1-page-15.html` | Bilingual layout. 2024-DSE-ENG LANG 3-B1-4. Task 7 lines 7–35. Both final markers present. |
+| P3-2024-B1-NATIVE-48 | `tools/paper3/test-2024-b1.cjs` | Verifies physical order, printed anchors, scoped state, accessible fields, three viewport widths, zoom, toggle, all scans and search. |
+| P3-2024-B1-NATIVE-49 | `tools/test-dse-paper3-2026-readers.mjs` | Catalogue count and module version follow this release. Exact card count and new route assertions added. Existing 2026 checks retained. |
 
 ## 2017 B1 Super Curation — Stage 1 production release
 

@@ -8,7 +8,7 @@ export function mountPaper3Search(root, openResult) {
   if(!term){results.replaceChildren();more.hidden=true;status.textContent='輸入關鍵字搜尋所有已提供的年份及卷別。';return;}
   status.textContent='正在搜尋…';
   try {
-   if(!rows){pending||=fetch('paper3-search-index.json?v=20260906').then(r=>{if(!r.ok)throw Error();return r.json();}).finally(()=>{pending=null;});rows=await pending;}
+   if(!rows){pending||=fetch('/paper3-search-index.json?v=20261227-2024b1').then(r=>{if(!r.ok)throw Error();return r.json();}).finally(()=>{pending=null;});rows=await pending;}
    if(current!==generation)return;
    const matches=rows.filter(row=>`${row.year} ${row.level} ${row.title} ${row.text}`.normalize('NFKC').toLocaleLowerCase().includes(term));
    status.textContent=`${matches.length} 個結果`;results.replaceChildren();more.hidden=matches.length<=limit;

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-b2-stage4-ux-cleanup-20261210-v1",
-  "scope": "Combined non-overlapping Paper 3 release: simplify the learner-facing 2019 B2 curation UI by removing stable unit IDs, CP codes and internal projection explanations from all visible Stage 3–5 surfaces; replace the Stage 4 evidence-flight wait with synchronous batched banking, cache the 218-option step selector, remove repeated entry animation and preserve all v10 work through a v10→v11 migration; retain the corrected 2019 B2 Stage 4 route as 214 unchanged source-analysis units, three Podcast reading steps and one final audit in 218 displayed steps with exact source-run boundaries, unchanged Stage 3 state and complete 18/19/26 evidence banking; preserve immediate complete 16/10/21-unit Stage 5 Model essays arranged into 6/4/8 authored paragraphs, retaining each sentence as an individually selectable teaching unit, a 281-option direct selector, five-field manual-based sentence analysis with 句子公式 and no Accuracy & limits row, and a fixed document viewport during within-Stage-5 Next navigation; preserve the complete 2022 B2 atomic Stage 4 rebuild with 212 source-reconciled units, four explicit source visit/return pairs, reached-only A19/B17/C21 evidence banking, stable migration, restoration, the authentic eight-cue audio system and fail-closed Stage 5 boundary, plus exhaustive 221-step verification and truthful exact-binding metadata; preserve the corrected 2023 B2 related-audio disclosure and Stage 4 total of 219 navigation units with all 428 approved clause/fragment/visual analyses, project each clause's own Task A/B/C, context or rejection treatment instead of flattening a mixed sentence to one green mark, clear the route-arrow SVG whenever no route is active, and retain the locked Stage 5 boundary; keep all 18 original pages in one continuous source reader and visibly carry forward Stage 1 instruction marks into Stages 2-4, Stage 2 classifications into Stages 3-4, and completed Stage 3 notes into Stage 4 without prior-stage Next replay; append rather than replace the future Stage 5 writing workspace, and smoothly centre ordinary Next targets with an immediate reduced-motion equivalent.",
-  "currentReleaseNote": "2019 B2 Stage 4 learner-facing cleanup: hide internal IDs, CP codes and projection explanations; make Next immediate by removing the 700 ms evidence-flight wait and rebuilding the 218-option selector only once; preserve all curation content, route order, evidence totals and v10 learner progress under v11.",
+  "release": "paper3-2024-b1-native-20261227-v1",
+  "scope": "2024 B1 World City Travel, 11 Data File leaves and four original QAB leaves, archive, portal and search. Earlier release evidence retained.",
+  "currentReleaseNote": "2024 B1 structural publication. Independent human English and bilingual sign-off pending. No audio or Super Curation supplied for this change.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -19,7 +19,8 @@
     "2015 authentic Part B conference recording and cue ledger",
     "2020_B2_Length_Controlled_Full_Mark_Model_Essays_Congruence_Safe_2026-11-12.md",
     "English_Sentence_Structures_Pedagogical_Analysis_TC.pdf",
-    "2021 B1 native Data File and Question-Answer Book source"
+    "2021 B1 native Data File and Question-Answer Book source",
+    "DSE Paper 3 Digitisation and Reconstruction Master SOP, Edition 2.0 (2026-10-02), chapters 23–34, supplied locally"
   ],
   "files": [
     {
@@ -1583,6 +1584,593 @@
       ],
       "evidence": "2016 B2 Stage 5 full-essay implementation, cumulative-stage preservation, governed evidence mapping or verification.",
       "status": "verified"
+    },
+    {
+      "path": "dse-paper3-analysis.html",
+      "sha256": "38cb0502b690841796687ae2febde1e07b2532abcca79a58aee5d0e70ae10737",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Both archive counts are 30 and the module URL is versioned.",
+      "status": "verified"
+    },
+    {
+      "path": "dse-paper3-analysis.js",
+      "sha256": "277ff9ab35a3257dfcbad97d209575ab13a578a5d9290e7865fe51272edaf773",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "FULL_READERS resolves the 2024 B1 route from the year and level selectors.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3-search-index.json",
+      "sha256": "8e9473f5b829fc49aff3b2fc81f2b7b079be19202a50644d2ad8337cfd581200",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Fifteen bilingual search records link to page-1 through page-15. Earlier records unchanged.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3-search.mjs",
+      "sha256": "95f8713c6aef3218b7fefcee259cf3cbea76ae1c09f1a8fa5d6bc83b230992e8",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "The versioned search index resolves from the site root, including from nested locations.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/asian-baller.webp",
+      "sha256": "08ddab51da13a7f5905f1bd66d58fd265628a735f0a0d6ea4118ee90f93b5176",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "DF5 Asian Baller photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/blue-stripe.webp",
+      "sha256": "4111e444fe6e0e95f87abb153743920653e0fb8a850d3456c81ed610b56dbe15",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "DF5 Blue Stripe photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/blue-tail.webp",
+      "sha256": "5dfd5ec78d351554e3cc1d0822925d60faaf48217bcb37aa016a841ef1fa3cc7",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "DF5 Blue Tail photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-01.webp",
+      "sha256": "b93c887903947011f5ba81fa0ddc45ff60c1e76449f1d5ff93a3b333873d4a66",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-1. B1 Easy Section, year, general instruction, five Part B1 instructions, copyright and removal notice.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-02.webp",
+      "sha256": "1ae4a7ca3a271f76188303f80e712acdc66f46d8e19a95945a7dba4ac60f9988",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-2. Nico Lin, World City Travel, five minutes, ten linked contents entries. Both park references lead to DF5.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-03.webp",
+      "sha256": "63cb9544c267230b25419908e23043fa6369f76b830396ded381865f283cd470",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-3. Five headings with two separate Sydney cruise subheadings. Six independent notes.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-04.webp",
+      "sha256": "98bcba05a7020648e56f8548a4a78164a976b83c3e5eb3d177002139c568f8b0",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-4. Avery to Nico, Saturday 13 April 10:05AM. Three instructions and recording reminder.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-05.webp",
+      "sha256": "b135388a287ec9bdfb6cb4b91e1a30ed6e77e9ac5520ded107f0ee5569ce9c1f",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-5. Two distinct documents. Twelve-ray sun redrawn in SVG. Four labelled dragonfly photographs in original reading order. Names in Chinese are descriptive glosses.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-06.webp",
+      "sha256": "50da11242dadf0ffbcfcec1dc4d46413edecc306a643d7ae47edd1e45287d92e",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-6. Two lizards, two speech bubbles. 30% discount, two weeks, parent tickets and under six.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-07.webp",
+      "sha256": "9277c7af8980db944f780130ab722d4da52d8c2c209fed5d4fbfd72835d1bbc3",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-7. Friday 12 April, Avery / David / Avery. 3:12pm, 3:18pm, 3:32pm. Italic side and Oggie.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-08.webp",
+      "sha256": "a0c4a697e9d82a16589f8a87ca136cde50655cff3fb1bc123f207857ce9fd940",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-8. Friday 12 April, 14 turns. Shane first, Avery last. Chinese and on-request English audio, contrast between sunscreen and repellent.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-09.webp",
+      "sha256": "40b3f62894633a2e7d249af7cac227c6a154a8eed7747892cf850bb1bb23e1ab",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-9. Thursday 11 April, 10 turns. David first, Shane last. Warning, clarification and consultation remain separate.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-10.webp",
+      "sha256": "9f9de8714d3368596ebffe7bfd736b519632124e493b8a47eab57038844be777",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-10. Shane to Avery, 11 April reply at 8:37AM above 8:02AM original. Refund conditions preserved.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-11.webp",
+      "sha256": "f3d79cfd8809457ca32a15aa0365e7c160827181f9bff11146098a6034539a4f",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-11. Karen Ken, comments mailbox, 9 April versus 12 May. Signature, end marker and attribution.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-12.webp",
+      "sha256": "6c5d9734c777da4b5d0a0d4ef795059d81b26b6b33e9201ac27368f7ef17822d",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-1. Task 5, 17 marks. Barcode and nine candidate cells are visual only. Fifteen numbered entries, two linked sentences, signature, warnings and ending.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-13.webp",
+      "sha256": "2deaf33f16bc98c7f41c329d8fac783c8a4b021fd303f01f577f17bc8aaa4703",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-2. Task 6, 18 marks, around 150 words. Subject separate from body lines 1–27.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-14.webp",
+      "sha256": "d7c9690e8be136a3e89de6e1c500aabfd8a3af3b26d504af9557d596cf871a92",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-3. Task 6 lines 28–45 and end marker before Task 7, 18 marks, around 120 words, lines 1–6.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/page-15.webp",
+      "sha256": "9fd32063f97188f22c2b857e1dbfed05d0d234c6f78b8c8db14df6de07c5e293",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-4. Task 7 lines 7–35. Both final markers present.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/red-baller.webp",
+      "sha256": "c67a8833256ad6ddab48b43c49fb9944b2cc5ce9c40c9a50367527ab54d90fff",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "DF5 Red Baller photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/assets/reptiles.webp",
+      "sha256": "3cb30ab9a512e3e60e622eeac3039784f7d948341a6e2184bf50f30198e16077",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "DF6 circular photograph of two lizards. Cropped at B1_2024_PHOTOS coordinates.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/audit.json",
+      "sha256": "4ce641acf3fcc86adc74b29920e13c9199a44f58ec7f9d81aa9f6f4de7be6d09",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "15 leaves. No missing pages or low coverage flags.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/index.html",
+      "sha256": "d87b8df5b5d3a11ea6a4f89d3c3d93abac514afff11c1d3aa9a8c5a74eaffec2",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Fifteen paired source layouts and initially collapsed reference scans. No curation entry or audio.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/reader.css",
+      "sha256": "48bfc79a28a0ee023e478b9f1e7181aae84978e002d2c41d28f4623b30300e26",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Document-specific layout, stacked narrow forms, original sequence, margin warnings and A4 print rules.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/reader.js",
+      "sha256": "a48d444da402a59cb5addb9b553e1f795df42befbfe03f83a279c28713237334",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "One state owner. Independent per-page progress, six notes and twenty QAB entries, aggregate counts, storage errors, hash reveal and printable text.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/source-record.json",
+      "sha256": "98e41729174402bf9d8a93dcfa1672799965f12b5a4874e25707d884c06eb90d",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Two master hashes, physical/printed page mappings, proof notes, per-layout and scan hashes, and independent review status.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2024-b1/source-text.json",
+      "sha256": "89d94d5fbd10bf1b11510d18b043aecd182d5cf1949d35447f414f83a47ef86f",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "English extracted from the authored pages in physical order with translation nodes excluded.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/index.html",
+      "sha256": "a8354404d25da2a7ff6a5036a5886d2bbbea3117a47b594b73e44468e91b7e41",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "30 cards. B1 precedes 2024 B2 and discloses review status.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/build_native_archive.py",
+      "sha256": "2a3fd8b6b5250bd7c8bc44feeb064e888a7ddb62febd0f3efeee82147ac741c4",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Physical pages 1–11 and 1–4 in separate PDFs. Native-resolution renders, five source photo rectangles, scoped runtime and bilingual notice.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-01.html",
+      "sha256": "9ef9ea47c7d044209ce91e6256e160524921476c5c7e98a189f097777b31f901",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-1. B1 Easy Section, year, general instruction, five Part B1 instructions, copyright and removal notice.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-02.html",
+      "sha256": "2e7e7be78242084188a305787cf1b1501380aeaf3673371eb4a0070c319865e9",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-2. Nico Lin, World City Travel, five minutes, ten linked contents entries. Both park references lead to DF5.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-03.html",
+      "sha256": "9805c9cf1b16887686f6d2d5347ea18ea77c517bc57d3b0413c6195538acd2d2",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-3. Five headings with two separate Sydney cruise subheadings. Six independent notes.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-04.html",
+      "sha256": "571c652f91c457b0cf9a1697456949c7d4426aca86eb00ea5b51d25bc174aa16",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-4. Avery to Nico, Saturday 13 April 10:05AM. Three instructions and recording reminder.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-05.html",
+      "sha256": "110f2cfbd48a110123f19d0ad7c8f99e76df45b29deeb225b850ecfe281cd3b8",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-5. Two distinct documents. Twelve-ray sun redrawn in SVG. Four labelled dragonfly photographs in original reading order. Names in Chinese are descriptive glosses.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-06.html",
+      "sha256": "59e612e6f47dd53dc5a1bb1fa98c965068f23d0460e922810630b8fd31de3890",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-6. Two lizards, two speech bubbles. 30% discount, two weeks, parent tickets and under six.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-07.html",
+      "sha256": "581a92ed6403b04e124f58c35a8ecbce6ebc515b13d31dd31e678f7e9ebdaa68",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-7. Friday 12 April, Avery / David / Avery. 3:12pm, 3:18pm, 3:32pm. Italic side and Oggie.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-08.html",
+      "sha256": "a481a908f61febbee87123e3f50088f3348b1599156ecc51556d5027ab955416",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-8. Friday 12 April, 14 turns. Shane first, Avery last. Chinese and on-request English audio, contrast between sunscreen and repellent.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-09.html",
+      "sha256": "5e1c68bc0608490b7cd4016700e033d12ad1aa9677b3d00affda9a6ff8e1bfee",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-9. Thursday 11 April, 10 turns. David first, Shane last. Warning, clarification and consultation remain separate.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-10.html",
+      "sha256": "147ec1401551c0343e5cc460a31255bbfb3cfc30d81cc31fa91cd03351fae7cc",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-10. Shane to Avery, 11 April reply at 8:37AM above 8:02AM original. Refund conditions preserved.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-11.html",
+      "sha256": "73763267d3ceaa38bcd1ac594bb0e8ecfe90187d90e8987f90c31fd42b4f8711",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-11. Karen Ken, comments mailbox, 9 April versus 12 May. Signature, end marker and attribution.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-12.html",
+      "sha256": "ff7a559bb61a1662b47c75bc90d7d5bec725100a249a971d0d85a6bcb0e1e88c",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-1. Task 5, 17 marks. Barcode and nine candidate cells are visual only. Fifteen numbered entries, two linked sentences, signature, warnings and ending.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-13.html",
+      "sha256": "fa8d79970221d93a017a1a84231d279d8384dfa0d76ceb59f4d006a03b154298",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-2. Task 6, 18 marks, around 150 words. Subject separate from body lines 1–27.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-14.html",
+      "sha256": "b40129912b5c4c9a7cf292462ae83fcd0514115ae3523b11bd6e69c08e213c93",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-3. Task 6 lines 28–45 and end marker before Task 7, 18 marks, around 120 words, lines 1–6.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/layouts/2024-b1-page-15.html",
+      "sha256": "682611e9b90d82f5784e17325b8cd8cd17de838a9a9b70be73efdb93a506e76d",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-4. Task 7 lines 7–35. Both final markers present.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/test-2024-b1.cjs",
+      "sha256": "af26c0794d767736f9f2a62b0387c465c6e64d3eb4bc2ab9f44d3095b887f297",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Verifies physical order, printed anchors, scoped state, accessible fields, three viewport widths, zoom, toggle, all scans and search.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/test-dse-paper3-2026-readers.mjs",
+      "sha256": "0edb108906b9f6272f576ff3b35f31c0d644042818e28665be21e3a4a4a0aeb7",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "evidence": "Catalogue count and module version follow this release. Exact card count and new route assertions added. Existing 2026 checks retained.",
+      "status": "verified"
     }
   ],
   "verificationCommands": [
@@ -1630,10 +2218,20 @@
     "node --check paper3/2021-b1/super-curation.js",
     "node tools/paper3/check-2021-b1-part1.mjs",
     "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2021 B1 Part 1 changed files>",
-    "node tools/test-2014-b1-part1-browser.mjs"
+    "node tools/test-2014-b1-part1-browser.mjs",
+    "node tools/paper3/test-2024-b1.cjs",
+    "python3 tools/paper3/audit_native_archive.py paper3",
+    "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+    "node tools/test-dse-paper3-2026-readers.mjs",
+    "node tools/test-dse-paper3-analysis-portal.mjs",
+    "node tools/test-dse-paper3-analysis-data.mjs",
+    "node tools/test-paper3-b2-sentence-analysis.mjs",
+    "node tools/test-paper3-b2-listening-notes.mjs",
+    "node tools/paper3/test-verify-paper3-compliance.mjs",
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
   ],
   "result": "verified",
-  "revision": "paper3-2019-b2-stage4-ux-cleanup-20261210-v1",
+  "revision": "paper3-2024-b1-native-20261227-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -6564,6 +7162,1303 @@
       "goldenManualCitations": ["Release evidence must exercise the complete learner journey, reload boundaries, rewind projection, spotlight parity and exact production scripts before publication."],
       "lineByLineCitations": ["Reference acceptance pattern: verify first, representative middle, shared source, note overview, listening-only and final completion states at a wide desktop viewport."],
       "verification": ["The unmodified production assets pass the same 13-step regression and metadata audit in Chromium and Firefox and produce the complete six-view wide-desktop deliverable set per engine."]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-01",
+      "path": "dse-paper3-analysis.html",
+      "status": "verified",
+      "sha256": "38cb0502b690841796687ae2febde1e07b2532abcca79a58aee5d0e70ae10737",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Both archive counts are 30 and the module URL is versioned.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt",
+        "node tools/test-dse-paper3-2026-readers.mjs",
+        "node tools/test-dse-paper3-analysis-portal.mjs",
+        "node tools/test-dse-paper3-analysis-data.mjs"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-02",
+      "path": "dse-paper3-analysis.js",
+      "status": "verified",
+      "sha256": "277ff9ab35a3257dfcbad97d209575ab13a578a5d9290e7865fe51272edaf773",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "FULL_READERS resolves the 2024 B1 route from the year and level selectors.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt",
+        "node tools/test-dse-paper3-2026-readers.mjs",
+        "node tools/test-dse-paper3-analysis-portal.mjs",
+        "node tools/test-dse-paper3-analysis-data.mjs"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-03",
+      "path": "paper3-search-index.json",
+      "status": "verified",
+      "sha256": "8e9473f5b829fc49aff3b2fc81f2b7b079be19202a50644d2ad8337cfd581200",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Fifteen bilingual search records link to page-1 through page-15. Earlier records unchanged.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt",
+        "node tools/test-dse-paper3-2026-readers.mjs",
+        "node tools/test-dse-paper3-analysis-portal.mjs",
+        "node tools/test-dse-paper3-analysis-data.mjs"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-04",
+      "path": "paper3-search.mjs",
+      "status": "verified",
+      "sha256": "95f8713c6aef3218b7fefcee259cf3cbea76ae1c09f1a8fa5d6bc83b230992e8",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "The versioned search index resolves from the site root, including from nested locations.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt",
+        "node tools/test-dse-paper3-2026-readers.mjs",
+        "node tools/test-dse-paper3-analysis-portal.mjs",
+        "node tools/test-dse-paper3-analysis-data.mjs"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-05",
+      "path": "paper3/2024-b1/assets/asian-baller.webp",
+      "status": "verified",
+      "sha256": "08ddab51da13a7f5905f1bd66d58fd265628a735f0a0d6ea4118ee90f93b5176",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "DF5 Asian Baller photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-06",
+      "path": "paper3/2024-b1/assets/blue-stripe.webp",
+      "status": "verified",
+      "sha256": "4111e444fe6e0e95f87abb153743920653e0fb8a850d3456c81ed610b56dbe15",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "DF5 Blue Stripe photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-07",
+      "path": "paper3/2024-b1/assets/blue-tail.webp",
+      "status": "verified",
+      "sha256": "5dfd5ec78d351554e3cc1d0822925d60faaf48217bcb37aa016a841ef1fa3cc7",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "DF5 Blue Tail photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-08",
+      "path": "paper3/2024-b1/assets/page-01.webp",
+      "status": "verified",
+      "sha256": "b93c887903947011f5ba81fa0ddc45ff60c1e76449f1d5ff93a3b333873d4a66",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-1. B1 Easy Section, year, general instruction, five Part B1 instructions, copyright and removal notice.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-09",
+      "path": "paper3/2024-b1/assets/page-02.webp",
+      "status": "verified",
+      "sha256": "1ae4a7ca3a271f76188303f80e712acdc66f46d8e19a95945a7dba4ac60f9988",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-2. Nico Lin, World City Travel, five minutes, ten linked contents entries. Both park references lead to DF5.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-10",
+      "path": "paper3/2024-b1/assets/page-03.webp",
+      "status": "verified",
+      "sha256": "63cb9544c267230b25419908e23043fa6369f76b830396ded381865f283cd470",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-3. Five headings with two separate Sydney cruise subheadings. Six independent notes.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-11",
+      "path": "paper3/2024-b1/assets/page-04.webp",
+      "status": "verified",
+      "sha256": "98bcba05a7020648e56f8548a4a78164a976b83c3e5eb3d177002139c568f8b0",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-4. Avery to Nico, Saturday 13 April 10:05AM. Three instructions and recording reminder.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-12",
+      "path": "paper3/2024-b1/assets/page-05.webp",
+      "status": "verified",
+      "sha256": "b135388a287ec9bdfb6cb4b91e1a30ed6e77e9ac5520ded107f0ee5569ce9c1f",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-5. Two distinct documents. Twelve-ray sun redrawn in SVG. Four labelled dragonfly photographs in original reading order. Names in Chinese are descriptive glosses.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-13",
+      "path": "paper3/2024-b1/assets/page-06.webp",
+      "status": "verified",
+      "sha256": "50da11242dadf0ffbcfcec1dc4d46413edecc306a643d7ae47edd1e45287d92e",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-6. Two lizards, two speech bubbles. 30% discount, two weeks, parent tickets and under six.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-14",
+      "path": "paper3/2024-b1/assets/page-07.webp",
+      "status": "verified",
+      "sha256": "9277c7af8980db944f780130ab722d4da52d8c2c209fed5d4fbfd72835d1bbc3",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-7. Friday 12 April, Avery / David / Avery. 3:12pm, 3:18pm, 3:32pm. Italic side and Oggie.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-15",
+      "path": "paper3/2024-b1/assets/page-08.webp",
+      "status": "verified",
+      "sha256": "a0c4a697e9d82a16589f8a87ca136cde50655cff3fb1bc123f207857ce9fd940",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-8. Friday 12 April, 14 turns. Shane first, Avery last. Chinese and on-request English audio, contrast between sunscreen and repellent.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-16",
+      "path": "paper3/2024-b1/assets/page-09.webp",
+      "status": "verified",
+      "sha256": "40b3f62894633a2e7d249af7cac227c6a154a8eed7747892cf850bb1bb23e1ab",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-9. Thursday 11 April, 10 turns. David first, Shane last. Warning, clarification and consultation remain separate.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-17",
+      "path": "paper3/2024-b1/assets/page-10.webp",
+      "status": "verified",
+      "sha256": "9f9de8714d3368596ebffe7bfd736b519632124e493b8a47eab57038844be777",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-10. Shane to Avery, 11 April reply at 8:37AM above 8:02AM original. Refund conditions preserved.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-18",
+      "path": "paper3/2024-b1/assets/page-11.webp",
+      "status": "verified",
+      "sha256": "f3d79cfd8809457ca32a15aa0365e7c160827181f9bff11146098a6034539a4f",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-DF-11. Karen Ken, comments mailbox, 9 April versus 12 May. Signature, end marker and attribution.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-19",
+      "path": "paper3/2024-b1/assets/page-12.webp",
+      "status": "verified",
+      "sha256": "6c5d9734c777da4b5d0a0d4ef795059d81b26b6b33e9201ac27368f7ef17822d",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-1. Task 5, 17 marks. Barcode and nine candidate cells are visual only. Fifteen numbered entries, two linked sentences, signature, warnings and ending.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-20",
+      "path": "paper3/2024-b1/assets/page-13.webp",
+      "status": "verified",
+      "sha256": "2deaf33f16bc98c7f41c329d8fac783c8a4b021fd303f01f577f17bc8aaa4703",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-2. Task 6, 18 marks, around 150 words. Subject separate from body lines 1–27.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-21",
+      "path": "paper3/2024-b1/assets/page-14.webp",
+      "status": "verified",
+      "sha256": "d7c9690e8be136a3e89de6e1c500aabfd8a3af3b26d504af9557d596cf871a92",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-3. Task 6 lines 28–45 and end marker before Task 7, 18 marks, around 120 words, lines 1–6.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-22",
+      "path": "paper3/2024-b1/assets/page-15.webp",
+      "status": "verified",
+      "sha256": "9fd32063f97188f22c2b857e1dbfed05d0d234c6f78b8c8db14df6de07c5e293",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Collapsed WebP scan, decoded in both browsers. 2024-DSE-ENG LANG 3-B1-4. Task 7 lines 7–35. Both final markers present.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-23",
+      "path": "paper3/2024-b1/assets/red-baller.webp",
+      "status": "verified",
+      "sha256": "c67a8833256ad6ddab48b43c49fb9944b2cc5ce9c40c9a50367527ab54d90fff",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "DF5 Red Baller photograph paired with its original caption. Cropped at B1_2024_PHOTOS coordinates.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-24",
+      "path": "paper3/2024-b1/assets/reptiles.webp",
+      "status": "verified",
+      "sha256": "3cb30ab9a512e3e60e622eeac3039784f7d948341a6e2184bf50f30198e16077",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "DF6 circular photograph of two lizards. Cropped at B1_2024_PHOTOS coordinates.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-25",
+      "path": "paper3/2024-b1/audit.json",
+      "status": "verified",
+      "sha256": "4ce641acf3fcc86adc74b29920e13c9199a44f58ec7f9d81aa9f6f4de7be6d09",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "15 leaves. No missing pages or low coverage flags.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-26",
+      "path": "paper3/2024-b1/index.html",
+      "status": "verified",
+      "sha256": "d87b8df5b5d3a11ea6a4f89d3c3d93abac514afff11c1d3aa9a8c5a74eaffec2",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Fifteen paired source layouts and initially collapsed reference scans. No curation entry or audio.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-27",
+      "path": "paper3/2024-b1/reader.css",
+      "status": "verified",
+      "sha256": "48bfc79a28a0ee023e478b9f1e7181aae84978e002d2c41d28f4623b30300e26",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Document-specific layout, stacked narrow forms, original sequence, margin warnings and A4 print rules.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-28",
+      "path": "paper3/2024-b1/reader.js",
+      "status": "verified",
+      "sha256": "a48d444da402a59cb5addb9b553e1f795df42befbfe03f83a279c28713237334",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "One state owner. Independent per-page progress, six notes and twenty QAB entries, aggregate counts, storage errors, hash reveal and printable text.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-29",
+      "path": "paper3/2024-b1/source-record.json",
+      "status": "verified",
+      "sha256": "98e41729174402bf9d8a93dcfa1672799965f12b5a4874e25707d884c06eb90d",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Two master hashes, physical/printed page mappings, proof notes, per-layout and scan hashes, and independent review status.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-30",
+      "path": "paper3/2024-b1/source-text.json",
+      "status": "verified",
+      "sha256": "89d94d5fbd10bf1b11510d18b043aecd182d5cf1949d35447f414f83a47ef86f",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "English extracted from the authored pages in physical order with translation nodes excluded.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-31",
+      "path": "paper3/index.html",
+      "status": "verified",
+      "sha256": "a8354404d25da2a7ff6a5036a5886d2bbbea3117a47b594b73e44468e91b7e41",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "30 cards. B1 precedes 2024 B2 and discloses review status.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt",
+        "node tools/test-dse-paper3-2026-readers.mjs",
+        "node tools/test-dse-paper3-analysis-portal.mjs",
+        "node tools/test-dse-paper3-analysis-data.mjs"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-32",
+      "path": "tools/paper3/build_native_archive.py",
+      "status": "verified",
+      "sha256": "2a3fd8b6b5250bd7c8bc44feeb064e888a7ddb62febd0f3efeee82147ac741c4",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Physical pages 1–11 and 1–4 in separate PDFs. Native-resolution renders, five source photo rectangles, scoped runtime and bilingual notice.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt",
+        "node tools/test-dse-paper3-2026-readers.mjs",
+        "node tools/test-dse-paper3-analysis-portal.mjs",
+        "node tools/test-dse-paper3-analysis-data.mjs"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-33",
+      "path": "tools/paper3/layouts/2024-b1-page-01.html",
+      "status": "verified",
+      "sha256": "9ef9ea47c7d044209ce91e6256e160524921476c5c7e98a189f097777b31f901",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-1. B1 Easy Section, year, general instruction, five Part B1 instructions, copyright and removal notice.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-34",
+      "path": "tools/paper3/layouts/2024-b1-page-02.html",
+      "status": "verified",
+      "sha256": "2e7e7be78242084188a305787cf1b1501380aeaf3673371eb4a0070c319865e9",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-2. Nico Lin, World City Travel, five minutes, ten linked contents entries. Both park references lead to DF5.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-35",
+      "path": "tools/paper3/layouts/2024-b1-page-03.html",
+      "status": "verified",
+      "sha256": "9805c9cf1b16887686f6d2d5347ea18ea77c517bc57d3b0413c6195538acd2d2",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-3. Five headings with two separate Sydney cruise subheadings. Six independent notes.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-36",
+      "path": "tools/paper3/layouts/2024-b1-page-04.html",
+      "status": "verified",
+      "sha256": "571c652f91c457b0cf9a1697456949c7d4426aca86eb00ea5b51d25bc174aa16",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-4. Avery to Nico, Saturday 13 April 10:05AM. Three instructions and recording reminder.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-37",
+      "path": "tools/paper3/layouts/2024-b1-page-05.html",
+      "status": "verified",
+      "sha256": "110f2cfbd48a110123f19d0ad7c8f99e76df45b29deeb225b850ecfe281cd3b8",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-5. Two distinct documents. Twelve-ray sun redrawn in SVG. Four labelled dragonfly photographs in original reading order. Names in Chinese are descriptive glosses.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-38",
+      "path": "tools/paper3/layouts/2024-b1-page-06.html",
+      "status": "verified",
+      "sha256": "59e612e6f47dd53dc5a1bb1fa98c965068f23d0460e922810630b8fd31de3890",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-6. Two lizards, two speech bubbles. 30% discount, two weeks, parent tickets and under six.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-39",
+      "path": "tools/paper3/layouts/2024-b1-page-07.html",
+      "status": "verified",
+      "sha256": "581a92ed6403b04e124f58c35a8ecbce6ebc515b13d31dd31e678f7e9ebdaa68",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-7. Friday 12 April, Avery / David / Avery. 3:12pm, 3:18pm, 3:32pm. Italic side and Oggie.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-40",
+      "path": "tools/paper3/layouts/2024-b1-page-08.html",
+      "status": "verified",
+      "sha256": "a481a908f61febbee87123e3f50088f3348b1599156ecc51556d5027ab955416",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-8. Friday 12 April, 14 turns. Shane first, Avery last. Chinese and on-request English audio, contrast between sunscreen and repellent.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-41",
+      "path": "tools/paper3/layouts/2024-b1-page-09.html",
+      "status": "verified",
+      "sha256": "5e1c68bc0608490b7cd4016700e033d12ad1aa9677b3d00affda9a6ff8e1bfee",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-9. Thursday 11 April, 10 turns. David first, Shane last. Warning, clarification and consultation remain separate.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-42",
+      "path": "tools/paper3/layouts/2024-b1-page-10.html",
+      "status": "verified",
+      "sha256": "147ec1401551c0343e5cc460a31255bbfb3cfc30d81cc31fa91cd03351fae7cc",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-10. Shane to Avery, 11 April reply at 8:37AM above 8:02AM original. Refund conditions preserved.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-43",
+      "path": "tools/paper3/layouts/2024-b1-page-11.html",
+      "status": "verified",
+      "sha256": "73763267d3ceaa38bcd1ac594bb0e8ecfe90187d90e8987f90c31fd42b4f8711",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-DF-11. Karen Ken, comments mailbox, 9 April versus 12 May. Signature, end marker and attribution.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-44",
+      "path": "tools/paper3/layouts/2024-b1-page-12.html",
+      "status": "verified",
+      "sha256": "ff7a559bb61a1662b47c75bc90d7d5bec725100a249a971d0d85a6bcb0e1e88c",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-1. Task 5, 17 marks. Barcode and nine candidate cells are visual only. Fifteen numbered entries, two linked sentences, signature, warnings and ending.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-45",
+      "path": "tools/paper3/layouts/2024-b1-page-13.html",
+      "status": "verified",
+      "sha256": "fa8d79970221d93a017a1a84231d279d8384dfa0d76ceb59f4d006a03b154298",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-2. Task 6, 18 marks, around 150 words. Subject separate from body lines 1–27.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-46",
+      "path": "tools/paper3/layouts/2024-b1-page-14.html",
+      "status": "verified",
+      "sha256": "b40129912b5c4c9a7cf292462ae83fcd0514115ae3523b11bd6e69c08e213c93",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-3. Task 6 lines 28–45 and end marker before Task 7, 18 marks, around 120 words, lines 1–6.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-47",
+      "path": "tools/paper3/layouts/2024-b1-page-15.html",
+      "status": "verified",
+      "sha256": "682611e9b90d82f5784e17325b8cd8cd17de838a9a9b70be73efdb93a506e76d",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Bilingual layout. 2024-DSE-ENG LANG 3-B1-4. Task 7 lines 7–35. Both final markers present.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-48",
+      "path": "tools/paper3/test-2024-b1.cjs",
+      "status": "verified",
+      "sha256": "af26c0794d767736f9f2a62b0387c465c6e64d3eb4bc2ab9f44d3095b887f297",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Verifies physical order, printed anchors, scoped state, accessible fields, three viewport widths, zoom, toggle, all scans and search.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt",
+        "node tools/test-dse-paper3-2026-readers.mjs",
+        "node tools/test-dse-paper3-analysis-portal.mjs",
+        "node tools/test-dse-paper3-analysis-data.mjs"
+      ]
+    },
+    {
+      "id": "P3-2024-B1-NATIVE-49",
+      "path": "tools/test-dse-paper3-2026-readers.mjs",
+      "status": "verified",
+      "sha256": "0edb108906b9f6272f576ff3b35f31c0d644042818e28665be21e3a4a4a0aeb7",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-TEST-01",
+        "V7-A11Y-01",
+        "V7-RESP-01"
+      ],
+      "goldenManualCitations": [
+        "Digitisation Master SOP 2.0 §§23–27 source map, English, original graphics and bilingual aid, §§28–31 original QAB, state, reader and verification.",
+        "Repository AGENTS.md items 1–5. V7 governance and provenance only. Curation and podcast profiles do not apply to this native reader."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md §file-13 index.html L1–11 (reader structure), §file-3 reader.js L3–51 (inputs, translation and local state), L54–95 (navigation, print, pagehide). Compared with paper3/2025-b2/index.html and reader.js."
+      ],
+      "evidence": "Catalogue count and module version follow this release. Exact card count and new route assertions added. Existing 2026 checks retained.",
+      "verification": [
+        "node tools/paper3/test-2024-b1.cjs",
+        "python3 tools/paper3/audit_native_archive.py paper3",
+        "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
+        "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt",
+        "node tools/test-dse-paper3-2026-readers.mjs",
+        "node tools/test-dse-paper3-analysis-portal.mjs",
+        "node tools/test-dse-paper3-analysis-data.mjs"
+      ]
     }
   ]
 }

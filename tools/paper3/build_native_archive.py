@@ -96,7 +96,22 @@ MANIFEST = [
     (2022, "b2", [(YEAR_FILES[2022], [28, 29, 32, 33, 36, 37, 38, 35, 34, 31, 30], "data"), (YEAR_FILES[2022], list(range(39, 47)), "qab")]),
     (2023, "b1", [(YEAR_FILES[2023], list(range(16, 26)), "data"), (YEAR_FILES[2023], list(range(12, 16)), "qab")]),
     (2023, "b2", [(YEAR_FILES[2023], list(range(34, 44)), "data"), (YEAR_FILES[2023], list(range(26, 34)), "qab")]),
+    (2024, "b1", [
+        ("2024 Paper 3 B1 Data File.pdf", list(range(1, 12)), "data"),
+        ("2024 Paper 3 B1 Question-Answer Book.pdf", list(range(1, 5)), "qab"),
+    ]),
 ]
+
+# Source coordinates in the scaled DF5 and DF6 proof images (x1,y1,x2,y2).
+B1_2024_PHOTOS = {
+    5: (924, 1320, {
+        "asian-baller": (182, 712, 381, 908),
+        "red-baller": (541, 711, 735, 906),
+        "blue-tail": (181, 974, 382, 1152),
+        "blue-stripe": (545, 974, 736, 1164),
+    }),
+    6: (909, 1320, {"reptiles": (582, 96, 754, 279)}),
+}
 
 
 def ocr_lines(image_path: Path):
@@ -206,11 +221,18 @@ def render_page(source: Path, source_page: int, output_dir: Path, leaf: int, kin
     asset_dir.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="paper3-leaf-") as tmp:
         prefix = Path(tmp) / "source"
-        subprocess.run([PDFTOPPM, "-f", str(source_page), "-l", str(source_page), "-r", "200", "-singlefile", "-png", str(source), str(prefix)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
+        # These 2024 scans already use one PDF point per source pixel.
+        dpi = "72" if output_dir.name == "2024-b1" else "200"
+        subprocess.run([PDFTOPPM, "-f", str(source_page), "-l", str(source_page), "-r", dpi, "-singlefile", "-png", str(source), str(prefix)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
         image_path = prefix.with_suffix(".png")
         lines = ocr_lines(image_path)
         image = Image.open(image_path).convert("RGB")
         width, height = image.size
+        if output_dir.name == "2024-b1" and leaf in B1_2024_PHOTOS:
+            w, h, boxes = B1_2024_PHOTOS[leaf]
+            for name, box in boxes.items():
+                rect = tuple(round(v * scale) for v, scale in zip(box, (width/w, height/h)*2))
+                image.crop(rect).save(asset_dir / f"{name}.webp", quality=93, method=6)
         if kind == "qab":
             # The answer books print the same warning vertically in both side
             # margins. OCR treats those rotated letters as meaningless English.
@@ -303,6 +325,20 @@ def build_reader(year: int, level: str, sections, source_root: Path, site_root: 
     reconstruction_note = "所有頁面均已依原卷重建為原生 HTML，含可選取文字、原件版式和答題欄；可展開原卷影像核對。" if complete else ("已核對頁面以原生 HTML 重建文件版面、文字與可作答欄位；可展開原卷影像核對。其餘頁面仍保留文字與掃描對照，待逐頁完成重建。" if any(p["verified_layout"] for p in leaves) else "目前以可選取的英文文字與原卷掃描對照；各頁仍在逐頁重建。")
     footer_status = "所有頁面已按原卷逐頁重建。" if complete else "已重建頁面依原卷核對；其餘頁面仍在逐頁校對。"
     shell = f'''<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{year} {level.upper()} · DSE Paper 3 Part B | EdmundEducation</title><link rel="stylesheet" href="/paper3/native-facsimile.css?v=20261111-curation-entry1"><script defer src="/paper3/native-facsimile.js?v=20261111-curation-entry1"></script></head><body data-reader="{year}-{level}"><a class="skip" href="#reader">跳至原卷</a><header class="top"><a href="/dse-paper3-analysis.html">← 返回綜合能力分析</a><a href="/paper3/">全部試卷</a></header><main><div class="hero"><p>DSE PAPER 3 · PART {level.upper()} · {year}</p><h1>{year} {level.upper()} Data File + Question-Answer Book</h1><p>{reconstruction_note}</p><div class="toolbar"><button type="button" data-filter="all" aria-pressed="true">全部 {len(leaves)} 頁</button><button type="button" data-filter="data" aria-pressed="false">Data File</button><button type="button" data-filter="qab" aria-pressed="false">Question-Answer Book</button><label><input type="checkbox" id="toggle-zh" checked> 中文對照</label><button type="button" id="print-reader">列印</button></div></div><div class="layout"><aside><strong>閱讀進度</strong><output id="progress">0 / {len(leaves)}</output><nav>{''.join(nav)}</nav><small>原卷圖文與補充筆記分開；筆記只儲存在此瀏覽器。</small></aside><div id="reader">{''.join(cards)}</div></div></main><footer>來源：{html.escape(', '.join(report['sources']))}。{footer_status}中文為學習輔助，請以英文原卷為準。</footer></body></html>'''
+    if (year, level) == (2024, "b1"):
+        # This reader counts linked writing areas and prints expanded draft text.
+        # Keep one owner for storage, filters and print events.
+        shell = shell.replace('<script defer src="/paper3/native-facsimile.js?v=20261111-curation-entry1"></script>',
+                              '<link rel="stylesheet" href="reader.css"><script defer src="reader.js"></script>')
+        shell = shell.replace('<div class="toolbar">', '<p class="notice">學習用重建版 · 英文及繁中對照待獨立人手校對。請以原卷為準。附件未包含錄音。</p><div class="toolbar">')
+        shell = shell.replace('</div></div><div class="layout">', '</div><p id="save-status" role="status">筆記與答案只保存在此瀏覽器，不會交卷。</p></div><div class="layout">')
+        shell = shell.replace('<nav>', '<nav aria-label="試卷頁碼">').replace('<div class="native-label">', '<div class="native-label" lang="zh-Hant">')
+        shell = shell.replace('href="/dse-paper3-analysis.html"', 'href="/dse-paper3-analysis.html#2024-b1"')
+        for i, name in enumerate(["封面", "情境及目錄", "聆聽筆記", "工作電郵", "公園指南及網頁", "展覽廣告",
+                                  "手機短訊", "WhatsApp", "Skype", "往來電郵", "查詢電郵", "任務 5", "任務 6", "任務 6、7", "任務 7"], 1):
+            label = "Data File" if i <= 11 else "Question-Answer Book"
+            code = f"DF {i}" if i <= 11 else f"QAB {i-11}"
+            shell = shell.replace(f'>{i:02d} · {label}</a>', f'>{code} · {name}</a>')
     (output / "index.html").write_text(shell, encoding="utf-8")
     return report
 
