@@ -87,6 +87,29 @@ class ArtifactInventoryTests(unittest.TestCase):
             stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
         )
 
+    def test_compacts_staged_passages_without_changing_data_or_including_sources(self):
+        import json
+        folder = self.site / "ielts-reading-analysis-data"
+        folder.mkdir()
+        sample = {"passage": "保持  spacing\nline", "answers": [1, False, None, {"b": "quoted \"text\""}]}
+        original = json.dumps(sample, indent=4).encode()
+        files = [folder / f"p{part}-001-example.json" for part in (1, 2, 3)]
+        for item in files:
+            item.write_bytes(original)
+        other = folder / "notes.json"
+        other.write_bytes(original)
+        first = self.run_inventory()
+        self.assertEqual(first.returncode, 0, first.stdout)
+        self.assertEqual(set(folder.iterdir()), {*files, other})
+        self.assertEqual(other.read_bytes(), original)
+        compact = files[0].read_bytes()
+        self.assertLess(len(compact), len(original))
+        for item in files:
+            self.assertEqual(json.loads(item.read_bytes()), sample)
+        second = self.run_inventory()
+        self.assertEqual(second.returncode, 0, second.stdout)
+        self.assertEqual(files[0].read_bytes(), compact)
+
     def test_reports_largest_directories_and_files(self):
         result = self.run_inventory("--budget", "100")
         self.assertEqual(result.returncode, 0, result.stdout)

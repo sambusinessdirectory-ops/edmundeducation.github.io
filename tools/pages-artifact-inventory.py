@@ -49,6 +49,9 @@ for paper3_audit_tree in (
 # including the indented IELTS data alongside the app manifests.
 compact_files = [
     *(args.site / "pwa-manifests").glob("*.webmanifest"),
+    # Only public passages already staged after the locked-article exclusions.
+    # Their loader uses response.json(). Preserve all data and the size gate.
+    *(args.site / "ielts-reading-analysis-data").glob("p[123]-*.json"),
     *(args.site / "ielts-curation-data").glob("practice-*.json"),
     *args.site.glob("ielts-speaking-part3-question-types.json"),
 ]
