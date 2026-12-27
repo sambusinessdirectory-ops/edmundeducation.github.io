@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "paper": "2018 HKDSE English Paper 3 B1",
+  "source": {
+    "file": "18 lis.mp4",
+    "sha256": "81ad6d966a5f3bdd3287d238623d8117b87bd7aef36458002ad77f74a28971b4",
+    "durationSeconds": 3096.055873,
+    "format": "H.264 video with stereo AAC, 44100 Hz"
+  },
+  "extracts": [
+    {
+      "file": "the-classical.mp3",
+      "sha256": "919044483ed1e1af18d6b359ae7bbb1b85815b0ff4f61965d33e905bccb90019",
+      "bytes": 2536508,
+      "durationSeconds": 422.65,
+      "spans": [
+        {
+          "sourceStart": 2647,
+          "sourceEnd": 3069.65,
+          "clipStart": 0,
+          "first": "audio-039",
+          "last": "audio-286"
+        }
+      ]
+    },
+    {
+      "file": "exam-directions.mp3",
+      "sha256": "7482585bc7c621dbb57f34d6aff42ae6f34e85ad767c6e5bcaeb9ac5dad2cab8",
+      "bytes": 846236,
+      "durationSeconds": 140.95,
+      "spans": [
+        {
+          "sourceStart": 2227,
+          "sourceEnd": 2333.1,
+          "clipStart": 0,
+          "first": "audio-001",
+          "last": "audio-036"
+        },
+        {
+          "sourceStart": 2634,
+          "sourceEnd": 2642.5,
+          "clipStart": 106.1,
+          "first": "audio-037",
+          "last": "audio-038"
+        },
+        {
+          "sourceStart": 3069.65,
+          "sourceEnd": 3096,
+          "clipStart": 114.6,
+          "first": "audio-287",
+          "last": "audio-295"
+        }
+      ]
+    }
+  ],
+  "encoding": "Decoded with ffmpeg, atrim on original sample timeline, timestamps reset, directions joined in order without the five-minute preparation interval. libmp3lame mono 24000 Hz 48000 bit/s CBR, Info index enabled.",
+  "transcript": {
+    "file": "2018_B1_Paper3_逐句及圖像深度分析.md",
+    "range": "7472–12225",
+    "records": 295,
+    "reference": "records.js",
+    "languages": [
+      "en",
+      "zh-Hant"
+    ],
+    "host": "David Choi (provisional surname in the supplied transcription)"
+  },
+  "timing": {
+    "source": "Shared turn ranges from B1 analysis. Endpoints checked by listening and inspecting the decoded clips. Adjusted transitions at audio-081, audio-094, audio-197 and audio-217. Time codes for individual clauses represent their containing turn, not word-level alignment.",
+    "cueLedger": "stage3-data.js",
+    "cues": 20,
+    "notes": 19,
+    "rates": [
+      0.75,
+      1,
+      1.25,
+      1.5
+    ],
+    "restore": "Stable cue ID, endpoint status, previous or current endpoint ID and media position. Reload paused. Review steps replay the selected turn."
+  }
+}
