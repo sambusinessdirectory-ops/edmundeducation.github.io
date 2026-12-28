@@ -1,13 +1,34 @@
 (()=>{
   'use strict';
   const sourceData=window.EDMUND_2019_B2_SOURCE_UNITS;
-  const listeningData=window.EDMUND_2019_B2_LISTENING;
+  const curriculum=window.EDMUND_2019_B2_LESSONS;
+  const originalListening=window.EDMUND_2019_B2_LISTENING;
+  if(!curriculum||!originalListening)return;
+  // Keep the original 107 bookmark addresses. Short missing turns expand
+  // within their neighbouring group without shifting any later cue number.
+  const cueName=i=>'C'+String(i+1).padStart(3,'0');
+  const listeningData={...originalListening,cues:originalListening.cues.map((cue,i)=>{
+    const c=cueName(i),row={...cue,...curriculum.voice.cues[c],index:i,id:cue.id};
+    const extras=curriculum.voice.opening.filter(part=>part.after===c&&c!=='C009'||c==='C010'&&part.after==='C009');
+    if(extras.length){
+      const parts=[{...row},...extras].sort((a,b)=>a.start-b.start);
+      row.parts=parts;row.start=parts[0].start;row.end=parts.at(-1).end;
+      row.text=parts.map(p=>p.text).join(' ');row.speaker='Mira Ray · Ringo Chow';
+      row.translation=parts.map(p=>p.translation).filter(Boolean).join(' ');
+    }
+    return row;
+  })};
+  function transcriptHTML(cue){
+    return cue.parts?cue.parts.map(p=>`<span class="speech-line"><b>${escape(p.speaker)}</b> ${escape(p.text)}</span>`).join(''):escape(cue.text);
+  }
+  listeningData.lastEnd=listeningData.cues.at(-1).end;
+  window.EDMUND_2019_B2_LISTENING=Object.freeze(listeningData);
+
   const modelData=window.EDMUND_2019_B2_MODELS;
   const modelGuides=window.EDMUND_2019_B2_MODEL_GUIDES;
   if(!sourceData||!listeningData||!modelData||!modelGuides||!document.querySelector('#reader')||document.querySelector('#super-curation'))return;
-
-  const VERSION='2019-b2-super-curation-v11';
-  const STORAGE='edmund-paper3-2019-b2-curation-v11';
+  const VERSION='2019-b2-super-curation-v12';
+  const STORAGE='edmund-paper3-2019-b2-curation-v12';
   const LEGACY_STORAGE_V10='edmund-paper3-2019-b2-curation-v10';
   const LEGACY_STORAGE_V9='edmund-paper3-2019-b2-curation-v9';
   const LEGACY_STORAGE_V8='edmund-paper3-2019-b2-curation-v8';
@@ -51,32 +72,147 @@
   // index-based save migration; the v10 teaching route below is independently
   // derived from the 2019 Stage 1-3 knowledge state.
   const legacyEvidenceUnits=units.filter(unit=>legacySourcePage(unit)>=4&&legacySourcePage(unit)<=11).sort((a,b)=>legacySourcePage(a)-legacySourcePage(b)||a.ordinal-b.ordinal);
-  const sourceRun=(first,last)=>units.filter(unit=>unit.ordinal>=first&&unit.ordinal<=last).map(unit=>({...unit,kind:'source'}));
-  const podcastReview=(id,noteId,task,title)=>({id,kind:'podcast-review',noteId,tasks:[task],page:3,excerpt:title,heading:title,decision:'重讀 Stage 3 已完成筆記',type:'Podcast cumulative review',typeNumber:5});
-  const stage4Audit={id:'2019-stage4-final-evidence-audit',kind:'audit',tasks:[8,9,10],page:11,excerpt:'Final Stage 4 evidence audit',heading:'Stage 4 最終證據核對',decision:'完成核對',type:'Stage boundary audit',typeNumber:5};
-  const evidenceUnits=[
-    ...sourceRun(141,171),
-    ...sourceRun(172,207),
-    ...sourceRun(263,273),
-    podcastReview('2019-review-podcast-brighthouse','brighthouse',8,'Podcast notes · Brighthouse Cinema'),
-    ...sourceRun(208,262),
-    ...sourceRun(90,140),
-    ...sourceRun(274,303),
-    podcastReview('2019-review-podcast-cinema-home','cinema-home',10,'Podcast notes · Going to the cinema vs watching films at home'),
-    podcastReview('2019-review-podcast-film-budget','film-budget',10,'Podcast notes · Blockbusters vs low-budget films'),
-    stage4Audit
-  ];
+  // Reading follows physical sentences. Keep all original fact-line IDs as annotations.
+  const full=u=>'2019-B2-'+u,short=id=>String(id).replace(/^2019-B2-/,'');
+  const letter=t=>({8:'A',9:'B',10:'C'})[t];
+  const {print,voice,writing,legacy}=curriculum;
+  const stepForCode=new Map(),printByCode=new Map(),evidenceUnits=[];
+  function addReading(item){
+    item.index=evidenceUnits.length;
+    evidenceUnits.push(item);
+    for(const id of item.ids){
+      if(!stepForCode.has(id))stepForCode.set(id,item);
+      if(item.kind==='source'){
+        if(!printByCode.has(id))printByCode.set(id,[]);
+        printByCode.get(id).push(item);
+      }
+    }
+  }
+  for(const doc of ['minutes','site','rules','interview','forum','chat']){
+    for(const record of print.filter(r=>r.doc===doc))addReading({...record,kind:'source'});
+    if(doc==='rules'||doc==='chat')for(const r of voice.reviews.filter(r=>r.task===(doc==='rules'?8:10))){
+      const step={...r,kind:'podcast-review',page:3,tasks:[r.task],excerpt:r.note,label:r.title};
+      addReading(step);
+      for(const u of r.useIds)stepForCode.set(u,step);
+    }
+  }
+  addReading({kind:'audit',id:'2019-stage4-final-evidence-audit',page:11,tasks:[],ids:[],label:'取證總結',excerpt:'核對文件、錄音與證據庫'});
   const sourceEvidenceUnits=evidenceUnits.filter(unit=>unit.kind==='source');
   const evidenceIds=new Set(evidenceUnits.map(unit=>unit.id));
   const evidenceIndexById=new Map(evidenceUnits.map((unit,index)=>[unit.id,index]));
-  const evidenceBankableIds=new Set(sourceEvidenceUnits.filter(unit=>BANKABLE.has(unit.decision)&&unit.tasks.some(task=>[8,9,10].includes(task))).map(unit=>unit.id));
-  const ANALYSIS_FIELDS=[
-    ['says','1 · 這句在說甚麼'],
-    ['use','2 · 這句有甚麼用'],
-    ['reason','3 · 為何是這個決定'],
-    ['treatment','4 · 答案怎樣處理']
-  ];
-  const missingStage4Analysis=sourceEvidenceUnits.flatMap(unit=>ANALYSIS_FIELDS.filter(([key])=>typeof unit.prompts?.[key]!=='string'||!unit.prompts[key].trim()).map(([key])=>`${unit.id}:${key}`));
+  const metalScene=stepForCode.get('U0282').index;
+  const historicalRead=new Map(legacy.read.map(id=>{
+    const entry=id.startsWith('2019-B2-')?stepForCode.get(short(id)):evidenceUnits.find(s=>s.noteId&&id.endsWith(s.noteId)||s.id===id);
+    return [id,entry?.id];
+  }));
+  const bankIndex=new Map(),factGroups=new Map();
+  for(const row of writing.bank){
+    const record={...row,step:row.decisionAt?evidenceUnits[evidenceIndexById.get(row.decisionAt)]:stepForCode.get(row.id)};
+    bankIndex.set(row.task+'/'+row.id,record);
+    if(row.kind!=='fact')continue;
+    if(!record.step)throw Error('Missing evidence origin '+row.id);
+    const gk=row.task+'/'+row.key;
+    if(!factGroups.has(gk))factGroups.set(gk,{task:row.task,key:row.key,text:row.text,rows:[]});
+    const group=factGroups.get(gk);
+    group.rows.push(record);
+    record.group=group;
+  }
+  const groups=[...factGroups.values()];
+  for(const group of groups){
+    group.rows.sort((a,b)=>a.step.index-b.step.index);
+    group.origin=group.rows[0].step;
+  }
+  groups.sort((a,b)=>a.origin.index-b.origin.index);
+  const admits=step=>groups.filter(g=>g.origin===step);
+  const bankTasks=step=>[...new Set(admits(step).map(x=>x.task))];
+  const readingFor=id=>evidenceUnits[evidenceIndexById.get(id)];
+  const ANALYSIS_FIELDS=[['says','這句在說甚麼'],['use','這句有甚麼用'],['reason','為何作這個決定'],['treatment','答案怎樣處理']];
+  const missingStage4Analysis=evidenceUnits.filter(x=>x.kind!=='audit').flatMap(unit=>ANALYSIS_FIELDS.filter(([key])=>!unit.prompts?.[key]?.trim()).map(([k])=>unit.id+':'+k));
+  const writingSteps=[], writingTeachingUnits={8:[],9:[],10:[]},writingTaskBounds={},writeById=new Map();
+  const historicalWrite=new Map();
+  function addWriting(item,n){
+    item.index=writingSteps.length;
+    writingSteps.push(item);writeById.set(item.id,item);
+    historicalWrite.set(legacy.write[n-1],item.id);
+  }
+  for(const task of [8,9,10]){
+    const first=writingSteps.length,list=writingTeachingUnits[task];
+    for(const m of writing.models.filter(x=>x.task===task)){
+      const entry={...m,kind:'model',modelKind:m.kind,modelOrdinal:list.length+1};
+      list.push(entry);
+      addWriting(entry,m.oldStep);
+      for(const [i,u] of m.uses.entries()){
+        const ref=bankIndex.get(task+'/'+u.id);
+        const shared={task,teachingId:entry.id,modelOrdinal:entry.modelOrdinal,sourceId:full(u.id),use:u,sourceIndex:i,ref};
+        for(const [kind,delta] of [['source',0],['return',1]]){
+          addWriting({...shared,kind,id:entry.id+'-'+kind+'-'+u.id},u.oldStep+delta);
+        }
+      }
+    }
+    writingTaskBounds[task]={first,last:writingSteps.length-1};
+  }
+  const teachingOf=step=>step.kind==='model'?step:writeById.get(step.teachingId);
+  const writingStepIds=new Set(writeById.keys());
+  // Map retired labels forward as positions only. They confer no credit.
+  const cursorMap=new Map(historicalWrite);
+  for(const [i,id] of legacy.write.entries())if(!cursorMap.has(id)){
+    const task=Number(id.split('-')[1]);
+    cursorMap.set(id,writingTeachingUnits[task].find(m=>m.oldStep>i+1)?.id||writingTeachingUnits[task].at(-1).id);
+  }
+  const defaultWritingPositions=()=>Object.fromEntries([8,9,10].map(t=>[t,writingTaskBounds[t].first]));
+  const validStringArray=a=>Array.isArray(a)?[...new Set(a.filter(s=>typeof s==='string'))]:[];
+  function rebuildBank(s){
+    const earned=new Set(s.evidenceCompleted);
+    s.bank=Object.fromEntries([8,9,10].map(t=>[t,groups.filter(g=>g.task===t&&earned.has(g.origin.id)).map(g=>full(g.key))]));
+  }
+  function setPointers(s){
+    s.writingId=writingSteps[s.writingIndex].id;
+    s.writingCursors=Object.fromEntries([8,9,10].map(t=>[t,writingSteps[s.writingPositions[t]].id]));
+    s.unitId=evidenceUnits[s.evidenceIndex].id;
+  }
+  function restoreRoutes(saved,s){
+    const isOld=saved.version!==VERSION,missing=[];
+    const readId=id=>evidenceIds.has(id)?id:historicalRead.get(id);
+    const writeId=id=>isOld?cursorMap.get(id):id;
+    const id=saved.unitId||(isOld?(/v1[01]$/.test(saved.version)?legacy.read[saved.evidenceIndex]:legacyEvidenceUnits[saved.evidenceIndex]?.id):evidenceUnits[saved.evidenceIndex]?.id);
+    s.unitId=readId(id)||evidenceUnits[0].id;
+    if(id&&!readId(id))missing.push(String(id));
+    s.evidenceIndex=evidenceIndexById.get(s.unitId);
+    const oldDone=new Set(validStringArray(saved.evidenceCompleted));
+    s.reviewedAudio=validStringArray(saved.reviewedAudio).filter(id=>readingFor(id)?.kind==='podcast-review');
+    s.playedCues=Array.isArray(saved.playedCues)?[...new Set(saved.playedCues.filter(i=>Number.isInteger(i)&&i>=0&&i<listeningData.cueCount))]:[];
+    s.listenTime=Number.isFinite(saved.listenTime)?Math.max(0,Math.min(listeningData.lastEnd,saved.listenTime)):null;
+    s.evidenceCompleted=evidenceUnits.filter(item=>isOld?
+      item.kind==='source'&&item.ids.length===1&&printByCode.get(item.ids[0])?.length===1&&oldDone.has(full(item.ids[0])):
+      oldDone.has(item.id)).map(r=>r.id);
+    rebuildBank(s);
+    s.writingTask=[8,9,10].includes(Number(saved.writingTask))?Number(saved.writingTask):8;
+    for(const t of [8,9,10]){
+      const active=t===s.writingTask;
+      const pos=active?(saved.writingIndex??saved.writingPositions?.[t]):saved.writingPositions?.[t];
+      const oldID=(active&&saved.writingId)||saved.writingCursors?.[t]||(isOld?legacy.write[pos]:writingSteps[pos]?.id);
+      const dest=writeById.get(writeId(oldID));
+      if(oldID&&dest?.task!==t)missing.push(String(oldID));
+      s.writingPositions[t]=dest?.task===t?dest.index:writingTaskBounds[t].first;
+    }
+    s.writingIndex=s.writingPositions[s.writingTask];
+    setPointers(s);
+    s.writingCompleted=validStringArray(saved.writingCompleted).map(id=>isOld?historicalWrite.get(id):id).filter(id=>writingStepIds.has(id));
+    s.useEvents=validStringArray(isOld?s.writingCompleted:saved.useEvents).filter(id=>writeById.get(id)?.kind==='source');
+    s.bookmarks=[...new Set(validStringArray(saved.bookmarks).map(k=>{
+      const [kind,val]=k.split(':');
+      if(kind==='evidence'||kind==='writing'){
+        const dest=kind==='evidence'?readId(val):writeId(val);
+        if(kind==='evidence'?evidenceIds.has(dest):writingStepIds.has(dest))return kind+':'+dest;
+        missing.push(k);return null;
+      }
+      return ['categorize','listen','contracts'].includes(kind)&&val?k:null;
+    }).filter(Boolean))];
+    s.recovery=[...new Set([...validStringArray(saved.recovery),...missing])];
+    s.migrated=isOld||!!saved.migrated;
+    s.completedTabs=s.completedTabs.filter(t=>t==='evidence'?s.evidenceCompleted.length===evidenceUnits.length:t==='writing'?s.writingCompleted.length===writingSteps.length:true);
+  }
+
   const normalizeEvidence=value=>String(value||'').replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim().toLocaleLowerCase();
   const EVIDENCE_ROUTES=new Map([
     ['2019-B2-U0062',{page:6,task:8,label:'委員會會議紀錄',selector:'#page-6 .meeting-minutes'}],
@@ -89,22 +225,12 @@
     ['2019-B2-U0079',{page:3,task:10,label:'視像會議聆聽筆記',selector:'#page-3 .conference-notes'}],
     ['2019-B2-U0182',{page:7,task:8,label:'舞台平面圖',selector:'#page-7 .stage-plan'}]
   ]);
-  const EVIDENCE_AUTHORED_TARGETS=new Map([
-    ['2019-B2-U0183','#page-7 .stage-plan svg text:nth-of-type(1)'],
-    ['2019-B2-U0184','#page-7 .stage-plan svg text:nth-of-type(2)'],
-    ['2019-B2-U0264','#page-9 .regulations-window'],
-    ['2019-B2-U0275','#page-10 .chat-heading'],
-    ['2019-B2-U0290','#page-10 .chat-original-art'],
-    ['2019-B2-U0291','#page-10 .chat-bubble:last-child p[lang="en"]'],
-    ['2019-B2-U0292','#page-10 .chat-bubble:last-child p[lang="en"]'],
-    ['2019-B2-U0303','#page-11 .chat-bubble.outgoing p[lang="en"]']
-  ]);
   const NOTE_IDS=new Set(['poster','deadline','brighthouse','prize','cinema-home','film-budget']);
   const LEGACY_GENERATED_NOTE_REPLACEMENTS=new Map([
     ['Isabel still attending in a wheelchair;\nramp to stage required;\nat least 10 ushers;\nnoodles/outside-food permission is essential.','Isabel will still attend the screening in a wheelchair;\nwheelchair access and a ramp to the stage are required;\n3D headsets must be distributed quickly to avoid delays;\nat least 10 ushers are needed;\nnoodles will be given out during the metal noodles scene as a key fun element;\npermission to bring in outside food is essential.'],
     ['Studios focus resources on blockbusters for bigger profits;\nhuge marketing campaigns leave low-budget filmmakers unable to compete.','Big studios focus more resources on expensive blockbusters;\nsuccessful blockbusters can make bigger profits;\nstudios launch enormous multi-million-dollar advertising and marketing campaigns;\nsmall low-budget filmmakers cannot compete.']
   ]);
-  const LISTEN_GUIDE_TARGETS=[28,34,69,80,93,101,102];
+  const LISTEN_GUIDE_TARGETS=[28,34,70,80,93,101,102];
   const LISTEN_GUIDE_COUNT=LISTEN_GUIDE_TARGETS.length;
   const LISTEN_STEP_COUNT=LISTEN_GUIDE_COUNT+listeningData.cueCount;
   const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -126,7 +252,7 @@
     let before=text.slice(0,index),after=text.slice(index+String(line).length);
     if(replacement)return `${before}${replacement}${after}`;
     if(before.endsWith('\n'))before=before.slice(0,-1);else if(after.startsWith('\n'))after=after.slice(1);
-    return `${before}${after}`.replace(/^\n+|\n+$/g,'');
+    return `${before}${after}`;
   }
   const categoryPageDefinitions=[
     {page:5,title:'FilmTalk Forum 完整討論',initial:'Boss letter 同時把 FilmTalk Forum 指向 Task 9 的電影內容和 Task 10 的電影業討論；一開始就標 Task 9 + Task 10。',revision:'前半段的主題與 metal-noodles 觀眾反應支援 Task 9；後半段的 Netflix 與共同觀影爭論支援 Task 10，所以保留 B + C。',tasks:[9,10],initialTasks:[9,10]},
@@ -154,41 +280,14 @@
   ].map((step,index)=>({...step,index}));
   const categoryStepIds=new Set(categorySteps.map(step=>step.id));
   const categoryPageStepIds=new Set(categorySteps.filter(step=>step.kind==='page').map(step=>step.id));
-  const writingSteps=[];
-  const writingTeachingUnits={8:[],9:[],10:[]};
-  const writingTaskBounds={};
-  for(const task of [8,9,10]){
-    const first=writingSteps.length;
-    for(const [prepIndex,prep] of modelGuides.prep[task].entries())writingSteps.push({id:`writing-${task}-prep-${prepIndex+1}`,task,kind:'prep',prepIndex,title:prep.title,quote:prep.title,lead:prep.lead,hint:prep.hint});
-    let modelOrdinal=0,sentenceOrdinal=0;
-    const addTeachingUnit=(kind,text,guide,sentence=null,section=null)=>{
-      const teaching={id:`writing-${task}-model-${++modelOrdinal}`,task,kind:'model',modelKind:kind,modelOrdinal,text,quote:text,title:`Task ${task} 範文 · 第 ${modelOrdinal} 項`,guide,sentence,section,sources:sentence?.sources||[]};
-      writingSteps.push(teaching);writingTeachingUnits[task].push(teaching);
-      for(const [sourceIndex,sourceId] of teaching.sources.entries()){
-        const source=unitById.get(sourceId);if(!source)continue;
-        writingSteps.push({id:`${teaching.id}-source-${sourceIndex+1}`,task,kind:'source',title:`Task ${task} · 核對原文`,quote:source.excerpt,teachingId:teaching.id,modelOrdinal,sourceIndex,sourceId,source,page:sourcePage(source),guide});
-        writingSteps.push({id:`${teaching.id}-return-${sourceIndex+1}`,task,kind:'return',title:`Task ${task} · 回到範文第 ${modelOrdinal} 項`,quote:text,teachingId:teaching.id,modelOrdinal,sourceIndex,sourceId,source,guide});
-      }
-    };
-    const model=modelData.tasks[task];
-    addTeachingUnit('title',model.title,modelGuides.titles[task]);
-    for(const section of model.sections){
-      addTeachingUnit('heading',section.heading,modelGuides.headings[task][section.heading],null,section.heading);
-      for(const sentence of section.sentences)addTeachingUnit('sentence',sentence.text,modelGuides.sentences[task][sentenceOrdinal++]||{why:sentence.function,structure:'檢查這句在段落中的功能和銜接。',keywords:[],patterns:[]},sentence,section.heading);
-    }
-    writingTaskBounds[task]={first,last:writingSteps.length-1,prepLast:first+3,modelFirst:first+4};
-  }
-  writingSteps.forEach((step,index)=>{step.index=index;});
-  const writingStepIds=new Set(writingSteps.map(step=>step.id));
-  const defaultWritingPositions=()=>({8:writingTaskBounds[8].first,9:writingTaskBounds[9].first,10:writingTaskBounds[10].first});
-  const defaultState=()=>({version:VERSION,tab:'contracts',contractIndex:0,categoryIndex:0,categoryCompleted:[],listenIndex:0,listenCompleted:[],evidenceIndex:0,evidenceCompleted:[],unitId:evidenceUnits[0].id,bank:{8:[],9:[],10:[]},notes:{},generatedNotes:{},noteRevealed:[],heardCues:[],categories:{},categoryRevealed:[],bookmarks:[],completedTabs:[],writingTask:8,writingIndex:writingTaskBounds[8].first,writingPositions:defaultWritingPositions(),writingCompleted:[],plans:{8:'',9:'',10:''},drafts:{8:'',9:'',10:''},questionDraft:'',playbackRate:1,transcriptOpen:true,spotlight:false,windowLayout:{transcript:null,preview:null},returnRoute:null});
+  const defaultState=()=>({version:VERSION,playedCues:[],reviewedAudio:[],listenTime:null,useEvents:[],recovery:[],tab:'contracts',contractIndex:0,categoryIndex:0,categoryCompleted:[],listenIndex:0,listenCompleted:[],evidenceIndex:0,evidenceCompleted:[],unitId:evidenceUnits[0].id,bank:{8:[],9:[],10:[]},notes:{},generatedNotes:{},noteRevealed:[],heardCues:[],categories:{},categoryRevealed:[],bookmarks:[],completedTabs:[],writingTask:8,writingIndex:writingTaskBounds[8].first,writingPositions:defaultWritingPositions(),writingCompleted:[],plans:{8:'',9:'',10:''},drafts:{8:'',9:'',10:''},questionDraft:'',playbackRate:1,transcriptOpen:true,spotlight:false,windowLayout:{transcript:null,preview:null},returnRoute:null});
   function sanitizeState(saved){
     const fresh=defaultState();if(!saved||typeof saved!=='object')return fresh;
     const validIds=new Set(units.map(unit=>unit.id));const validCue=index=>Number.isInteger(index)&&index>=0&&index<listeningData.cueCount;
-    const stage2Compatible=[VERSION,'2019-b2-super-curation-v10','2019-b2-super-curation-v9','2019-b2-super-curation-v7','2019-b2-super-curation-v6','2019-b2-super-curation-v5'].includes(saved.version);
-    const stage3Compatible=[VERSION,'2019-b2-super-curation-v10','2019-b2-super-curation-v9','2019-b2-super-curation-v7','2019-b2-super-curation-v6'].includes(saved.version);
-    const stage4Compatible=[VERSION,'2019-b2-super-curation-v10','2019-b2-super-curation-v9','2019-b2-super-curation-v8','2019-b2-super-curation-v7'].includes(saved.version);
-    const stage5Compatible=[VERSION,'2019-b2-super-curation-v10','2019-b2-super-curation-v9','2019-b2-super-curation-v8'].includes(saved.version);
+    const stage2Compatible=[VERSION,'2019-b2-super-curation-v11','2019-b2-super-curation-v10','2019-b2-super-curation-v9','2019-b2-super-curation-v7','2019-b2-super-curation-v6','2019-b2-super-curation-v5'].includes(saved.version);
+    const stage3Compatible=[VERSION,'2019-b2-super-curation-v11','2019-b2-super-curation-v10','2019-b2-super-curation-v9','2019-b2-super-curation-v7','2019-b2-super-curation-v6'].includes(saved.version);
+    const stage4Compatible=[VERSION,'2019-b2-super-curation-v11','2019-b2-super-curation-v10','2019-b2-super-curation-v9','2019-b2-super-curation-v8','2019-b2-super-curation-v7'].includes(saved.version);
+    const stage5Compatible=[VERSION,'2019-b2-super-curation-v11','2019-b2-super-curation-v10','2019-b2-super-curation-v9','2019-b2-super-curation-v8'].includes(saved.version);
     const clean={...fresh,version:VERSION};
     clean.tab=['contracts','categorize','listen','evidence','writing'].includes(saved.tab)?saved.tab:'contracts';
     clean.contractIndex=Number.isInteger(saved.contractIndex)?Math.max(0,Math.min(26,saved.contractIndex)):0;
@@ -196,14 +295,9 @@
     clean.categoryCompleted=[...new Set(stage2Compatible&&Array.isArray(saved.categoryCompleted)?saved.categoryCompleted.filter(id=>categoryStepIds.has(id)):[])];
     clean.listenIndex=stage3Compatible&&Number.isInteger(saved.listenIndex)?Math.max(0,Math.min(LISTEN_STEP_COUNT-1,saved.listenIndex)):0;
     clean.listenCompleted=[...new Set(stage3Compatible&&Array.isArray(saved.listenCompleted)?saved.listenCompleted.filter(id=>typeof id==='string'&&(/^(guide|transcript)-/.test(id))):[])];
-    const savedEvidenceId=typeof saved.unitId==='string'?saved.unitId:(Number.isInteger(saved.evidenceIndex)?legacyEvidenceUnits[saved.evidenceIndex]?.id:null);
-    clean.evidenceIndex=stage4Compatible&&evidenceIds.has(savedEvidenceId)?evidenceIndexById.get(savedEvidenceId):0;
-    clean.evidenceCompleted=[...new Set(stage4Compatible&&Array.isArray(saved.evidenceCompleted)?saved.evidenceCompleted.filter(id=>evidenceIds.has(id)):[])];
-    clean.unitId=evidenceUnits[clean.evidenceIndex].id;
-    clean.bank={8:[],9:[],10:[]};for(const task of [8,9,10])clean.bank[task]=[...new Set(Array.isArray(saved.bank?.[task])?saved.bank[task].filter(id=>evidenceBankableIds.has(id)&&unitById.get(id)?.tasks.includes(task)):[])];
     clean.notes=saved.notes&&typeof saved.notes==='object'?{...saved.notes}:{};
     clean.generatedNotes={};if(saved.generatedNotes&&typeof saved.generatedNotes==='object')for(const [id,value] of Object.entries(saved.generatedNotes))if(NOTE_IDS.has(id)&&typeof value==='string'){
-      const previous=value.slice(0,2000),formatted=formatGeneratedContentPoints(previous),canonical=LEGACY_GENERATED_NOTE_REPLACEMENTS.get(formatted)||formatted;clean.generatedNotes[id]=canonical;
+      const previous=value,formatted=formatGeneratedContentPoints(previous),canonical=saved.version!==VERSION&&voice.notes[id]&&LEGACY_GENERATED_NOTE_REPLACEMENTS.has(formatted)?voice.notes[id].join('\n'):LEGACY_GENERATED_NOTE_REPLACEMENTS.get(formatted)||formatted;clean.generatedNotes[id]=canonical;
       if(previous!==canonical&&typeof clean.notes[id]==='string'&&hasExactGeneratedBlock(clean.notes[id],previous))clean.notes[id]=replaceExactGeneratedBlock(clean.notes[id],previous,canonical);
       else if(formatted!==canonical&&typeof clean.notes[id]==='string'&&hasExactGeneratedBlock(clean.notes[id],formatted))clean.notes[id]=replaceExactGeneratedBlock(clean.notes[id],formatted,canonical);
     }
@@ -211,20 +305,13 @@
     clean.heardCues=[...new Set(Array.isArray(saved.heardCues)?saved.heardCues.filter(validCue):[])].sort((a,b)=>a-b);
     clean.categories={};if(saved.categories&&typeof saved.categories==='object')for(const [id,value] of Object.entries(saved.categories))if(categoryPageStepIds.has(id)&&Array.isArray(value))clean.categories[id]=[...new Set(value.map(Number).filter(task=>[8,9,10].includes(task)))];
     clean.categoryRevealed=[...new Set(stage2Compatible&&Array.isArray(saved.categoryRevealed)?saved.categoryRevealed.filter(id=>validIds.has(id)):[])];
-    clean.bookmarks=[...new Set(Array.isArray(saved.bookmarks)?saved.bookmarks.filter(value=>typeof value==='string'&&value.length<100&&(stage3Compatible||!value.startsWith('listen:'))&&(!value.startsWith('evidence:')||evidenceIds.has(value.slice(9)))):[])];
     clean.completedTabs=[...new Set(Array.isArray(saved.completedTabs)?saved.completedTabs.filter(tab=>['contracts','categorize','listen','evidence','writing'].includes(tab)):[])];
     if(!Number.isInteger(saved.contractIndex))clean.completedTabs=clean.completedTabs.filter(tab=>tab!=='contracts');
     if(!stage2Compatible)clean.completedTabs=clean.completedTabs.filter(tab=>tab!=='categorize');
     if(!stage3Compatible){clean.completedTabs=clean.completedTabs.filter(tab=>tab!=='listen');if(['listen','evidence','writing'].includes(clean.tab))clean.tab='listen';}
     if(!stage4Compatible){clean.completedTabs=clean.completedTabs.filter(tab=>!['evidence','writing'].includes(tab));if(['evidence','writing'].includes(clean.tab))clean.tab='evidence';}
     if(!stage5Compatible)clean.completedTabs=clean.completedTabs.filter(tab=>tab!=='writing');
-    if(![VERSION,'2019-b2-super-curation-v10'].includes(saved.version))clean.completedTabs=clean.completedTabs.filter(tab=>!['evidence','writing'].includes(tab));
-    clean.writingTask=[8,9,10].includes(Number(saved.writingTask))?Number(saved.writingTask):8;
-    clean.writingPositions=defaultWritingPositions();
-    if(stage5Compatible&&saved.writingPositions&&typeof saved.writingPositions==='object')for(const task of [8,9,10])clean.writingPositions[task]=Math.max(writingTaskBounds[task].first,Math.min(writingTaskBounds[task].last,Number(saved.writingPositions[task])||writingTaskBounds[task].first));
-    clean.writingIndex=stage5Compatible?Math.max(writingTaskBounds[clean.writingTask].first,Math.min(writingTaskBounds[clean.writingTask].last,Number(saved.writingIndex)||clean.writingPositions[clean.writingTask])):writingTaskBounds[clean.writingTask].first;
-    clean.writingPositions[clean.writingTask]=clean.writingIndex;
-    clean.writingCompleted=[...new Set(stage5Compatible&&Array.isArray(saved.writingCompleted)?saved.writingCompleted.filter(id=>writingStepIds.has(id)):[])];
+    restoreRoutes(saved,clean);
     clean.plans={...fresh.plans,...(saved.plans||{})};clean.drafts={...fresh.drafts,...(saved.drafts||{})};
     clean.questionDraft=typeof saved.questionDraft==='string'?saved.questionDraft.slice(0,5000):'';
     clean.playbackRate=[.5,.75,1,1.25,1.5,1.75,2].includes(Number(saved.playbackRate))?Number(saved.playbackRate):1;
@@ -237,6 +324,7 @@
   }
   function loadEnvelope(){
     try{const stored=JSON.parse(localStorage.getItem(STORAGE)||'null');if(stored?.version===VERSION&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
+    try{const stored=JSON.parse(localStorage.getItem('edmund-paper3-2019-b2-curation-v11')||'null');if(stored?.version==='2019-b2-super-curation-v11'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
     try{const stored=JSON.parse(localStorage.getItem(LEGACY_STORAGE_V10)||'null');if(stored?.version==='2019-b2-super-curation-v10'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
     try{const stored=JSON.parse(localStorage.getItem(LEGACY_STORAGE_V9)||'null');if(stored?.version==='2019-b2-super-curation-v9'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
     try{const stored=JSON.parse(localStorage.getItem(LEGACY_STORAGE_V8)||'null');if(stored?.version==='2019-b2-super-curation-v8'&&stored.slots&&typeof stored.slots==='object'){const activeSlot=/^[1-5]$/.test(String(stored.activeSlot))?String(stored.activeSlot):'1';const slots={};for(let index=1;index<=5;index+=1)if(stored.slots[index])slots[index]=sanitizeState(stored.slots[index]);return {activeSlot,slots};}}catch{}
@@ -250,83 +338,22 @@
     return {activeSlot:'1',slots:{}};
   }
   const envelope=loadEnvelope();let activeSlot=envelope.activeSlot;let slots=envelope.slots;let state=sanitizeState(slots[activeSlot]);
-  const save=()=>{state.version=VERSION;state.updatedAt=new Date().toISOString();slots[activeSlot]=sanitizeState(state);const status=$('#gm-save-status');try{localStorage.setItem(STORAGE,JSON.stringify({version:VERSION,activeSlot,slots}));if(status)status.textContent=`Slot ${activeSlot} · 已自動儲存在這部裝置`;}catch(error){if(status)status.textContent='本機儲存失敗；目前工作階段仍可使用，請匯出存檔。';announce('Local save failed; current session remains usable and export is available.');}};
+  const save=()=>{state.version=VERSION;setPointers(state);state.updatedAt=new Date().toISOString();slots[activeSlot]=sanitizeState(state);const status=$('#gm-save-status');try{localStorage.setItem(STORAGE,JSON.stringify({version:VERSION,activeSlot,slots}));if(status)status.textContent=`Slot ${activeSlot} · 已自動儲存在這部裝置`;}catch(error){if(status)status.textContent='本機儲存失敗；目前工作階段仍可使用，請匯出存檔。';announce('Local save failed; current session remains usable and export is available.');}};
   const announce=message=>{const live=$('#gm-live');if(live)live.textContent=message;};
   const afterMotion=(node,eventName,timeout,callback)=>{let settled=false;const finish=()=>{if(settled)return;settled=true;clearTimeout(timer);node?.removeEventListener(eventName,finish);callback();};const timer=setTimeout(finish,reduceMotion?0:timeout);node?.addEventListener(eventName,finish,{once:true});return finish;};
   const viewportBox=()=>({left:visualViewport?.offsetLeft||0,top:visualViewport?.offsetTop||0,width:visualViewport?.width||innerWidth,height:visualViewport?.height||innerHeight});
   let spotlightFrame=0,spotlightUntil=0,routeGhostUnit=null,noteTyping=null,previewInkTimer=0,currentNativeTarget=null,lastEvidenceNativePage=null;
-  const bankTransfers=new Set();
-  function spotlightTarget(){return state.spotlight&&!state.returnRoute&&state.tab!=='writing'?currentNativeTarget:null;}
+
+  function spotlightTarget(){return state.spotlight&&!state.returnRoute?currentNativeTarget:null;}
   function placeSpotlight(){const wrap=$('.gm-spotlight');const target=spotlightTarget();if(!wrap||!target){if(wrap)wrap.hidden=true;return;}const rect=target.getBoundingClientRect(),pad=9,view=viewportBox(),viewRight=view.left+view.width,viewBottom=view.top+view.height;wrap.hidden=false;const top=Math.max(view.top,rect.top-pad),left=Math.max(view.left,rect.left-pad),right=Math.min(viewRight,rect.right+pad),bottom=Math.min(viewBottom,rect.bottom+pad);Object.assign($('[data-mask="top"]',wrap).style,{left:`${view.left}px`,top:`${view.top}px`,width:`${view.width}px`,height:`${Math.max(0,top-view.top)}px`});Object.assign($('[data-mask="right"]',wrap).style,{left:`${right}px`,top:`${top}px`,width:`${Math.max(0,viewRight-right)}px`,height:`${Math.max(0,bottom-top)}px`});Object.assign($('[data-mask="bottom"]',wrap).style,{left:`${view.left}px`,top:`${bottom}px`,width:`${view.width}px`,height:`${Math.max(0,viewBottom-bottom)}px`});Object.assign($('[data-mask="left"]',wrap).style,{left:`${view.left}px`,top:`${top}px`,width:`${Math.max(0,left-view.left)}px`,height:`${Math.max(0,bottom-top)}px`});target.classList.add('gm-active-target');}
   function trackSpotlight(){cancelAnimationFrame(spotlightFrame);$$('.gm-active-target').forEach(node=>node.classList.remove('gm-active-target'));placeSpotlight();spotlightUntil=performance.now()+(reduceMotion?0:900);const follow=now=>{placeSpotlight();if(now<spotlightUntil)spotlightFrame=requestAnimationFrame(follow);};if(!reduceMotion)spotlightFrame=requestAnimationFrame(follow);}
   function suspendSpotlight(){cancelAnimationFrame(spotlightFrame);const wrap=$('.gm-spotlight');if(wrap)wrap.hidden=true;$$('.gm-active-target').forEach(node=>node.classList.remove('gm-active-target'));}
   function animateArrival(panel){if(!panel)return;panel.classList.remove('gm-arriving');void panel.offsetWidth;panel.classList.add('gm-arriving');afterMotion(panel,'animationend',550,()=>panel.classList.remove('gm-arriving'));}
   function scrollInstant(target,block='start'){if(!target)return;const root=document.documentElement,previous=root.style.scrollBehavior;root.style.scrollBehavior='auto';target.scrollIntoView({behavior:'auto',block});root.style.scrollBehavior=previous;}
   function nativePageAsset(page){const original=$(`#page-${page} .reference-scan img`);return original?.currentSrc||original?.src||new URL(`assets/page-${String(page).padStart(2,'0')}.webp`,document.baseURI).href;}
-  let exactTargetOverlay=null,persistentEvidenceOverlays=[],persistentOverlayFrame=0,persistentOverlayObserver=null;
-  function removeExactTargetOverlay(){exactTargetOverlay?.remove();exactTargetOverlay=null;}
-  function allowedTextRangeMap(root){
-    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:node=>node.parentElement?.closest('.translation')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}),nodes=[];let node,text='';
-    while((node=walker.nextNode())){nodes.push({node,start:text.length,end:text.length+node.length});text+=node.data;}
-    return {nodes,text};
-  }
-  function exactRangeOverlay(root,phrase,unitId){
-    const canonical=value=>value.replace(/[’‘]/g,"'").replace(/[│|]/g,'|').toLocaleLowerCase(),{nodes,text}=allowedTextRangeMap(root),needle=canonical(phrase),start=canonical(text).indexOf(needle),end=start+needle.length;if(start<0)return null;
-    const first=nodes.find(item=>item.end>start),last=nodes.find(item=>item.end>=end);if(!first||!last)return null;
-    const range=document.createRange();range.setStart(first.node,start-first.start);range.setEnd(last.node,end-last.start);const rect=range.getBoundingClientRect(),rects=[...range.getClientRects()].filter(item=>item.width&&item.height).map(item=>({left:window.scrollX+item.left,top:window.scrollY+item.top,width:item.width,height:item.height}));if(!rect.width||!rect.height||!rects.length)return null;
-    removeExactTargetOverlay();exactTargetOverlay=document.createElement('span');exactTargetOverlay.className='gm-exact-target-overlay';exactTargetOverlay.dataset.evidenceTarget=unitId;exactTargetOverlay.setAttribute('aria-hidden','true');exactTargetOverlay.gmClientRects=rects;Object.assign(exactTargetOverlay.style,{left:`${window.scrollX+rect.left}px`,top:`${window.scrollY+rect.top}px`,width:`${rect.width}px`,height:`${rect.height}px`});document.body.append(exactTargetOverlay);return exactTargetOverlay;
-  }
-  function tokenRangeOverlay(root,tokens,unitId){
-    const {nodes,text}=allowedTextRangeMap(root),canonical=text.replace(/[’‘]/g,"'").toLocaleLowerCase(),positions=tokens.map(token=>({token,at:canonical.indexOf(token)})).filter(item=>item.at>=0);if(positions.length<2)return null;
-    const start=Math.min(...positions.map(item=>item.at)),end=Math.max(...positions.map(item=>item.at+item.token.length));
-    const first=nodes.find(item=>item.end>start),last=nodes.find(item=>item.end>=end);if(!first||!last)return null;
-    const range=document.createRange();range.setStart(first.node,start-first.start);range.setEnd(last.node,end-last.start);const rect=range.getBoundingClientRect(),rects=[...range.getClientRects()].filter(item=>item.width&&item.height).map(item=>({left:window.scrollX+item.left,top:window.scrollY+item.top,width:item.width,height:item.height}));if(!rect.width||!rect.height||!rects.length)return null;
-    removeExactTargetOverlay();exactTargetOverlay=document.createElement('span');exactTargetOverlay.className='gm-exact-target-overlay';exactTargetOverlay.dataset.evidenceTarget=unitId;exactTargetOverlay.setAttribute('aria-hidden','true');exactTargetOverlay.gmClientRects=rects;Object.assign(exactTargetOverlay.style,{left:`${window.scrollX+rect.left}px`,top:`${window.scrollY+rect.top}px`,width:`${rect.width}px`,height:`${rect.height}px`});document.body.append(exactTargetOverlay);return exactTargetOverlay;
-  }
-  function nativeTargetForUnit(unit){
-    if(!unit)return null;
-    if(unit.kind==='podcast-review')return $(`[data-note-card="${unit.noteId}"]`)||$(`[data-curation-note="${unit.noteId}"]`)||nativeNoteSheet||$('#page-3 .native-document');
-    if(unit.kind==='audit')return $('#page-11 .native-document')||$('#page-11');
-    const exact=$(`.gm-source-mark[data-unit="${unit.id}"]`);if(exact){removeExactTargetOverlay();return exact;}
-    const page=$(`#page-${sourcePage(unit)}`);if(!page)return null;
-    const authored=EVIDENCE_AUTHORED_TARGETS.get(unit.id);if(authored){const target=$(authored);if(target){removeExactTargetOverlay();return target;}}
-    const original=String(unit.excerpt||unit.heading||'').replace(/^“|”$/g,'').trim();
-    const raw=original.replace(/[\[\]*]/g,'');
-    const withoutEditorialInsertions=original.replace(/\[[^\]]+\]/g,' ').replace(/\*/g,' ').replace(/\s+/g,' ').trim();
-    const semanticTails=[raw,withoutEditorialInsertions].flatMap(value=>value.includes(':')?[value.slice(value.lastIndexOf(':')+1).trim()]:[]);
-    const phrases=[raw,withoutEditorialInsertions,...semanticTails,...raw.split(/\s*(?:\.{2,}|…)\s*/),...withoutEditorialInsertions.split(/\s*(?:\.{2,}|…)\s*/)].map(value=>value.trim()).filter((value,index,list)=>value.length>=4&&list.indexOf(value)===index).sort((a,b)=>b.length-a.length);
-    const canonical=value=>value.replace(/[’‘]/g,"'").replace(/[│|]/g,'|').toLocaleLowerCase();
-    const candidates=$$('p,h1,h2,h3,h4,li,dt,dd,td,th,blockquote,figcaption,img,svg text,[aria-label]',page).filter(node=>!node.matches('[lang="zh-Hant"]')&&!node.closest('.translation,.native-label,.reference-scan')&&!node.querySelector('p,h1,h2,h3,h4,li,dt,dd,td,th,blockquote'));
-    for(const candidatePhrase of phrases){const variants=[candidatePhrase,candidatePhrase.replace(/[.!?,;:]+$/,'').trim()].filter((value,index,list)=>value.length>=4&&list.indexOf(value)===index);for(const phrase of variants){const match=candidates.filter(node=>canonical(node.textContent).includes(canonical(phrase))).sort((a,b)=>a.textContent.length-b.textContent.length)[0];if(match){const overlay=exactRangeOverlay(match,phrase,unit.id);if(overlay)return overlay;}}}
-    const literal=String(unit.excerpt||unit.heading||'').replace(/\[[^\]]+\]/g,' ').replace(/visual element:/ig,' ').replace(/[“”‘’*]/g,' '),tokens=[...new Set((literal.toLocaleLowerCase().match(/[a-z0-9]+/g)||[]).filter(token=>token.length>=3&&!['the','and','for','with','from','that','this'].includes(token)))];
-    if(tokens.length){const scored=candidates.map(node=>{const text=canonical(node.getAttribute?.('alt')||node.getAttribute?.('aria-label')||node.textContent||''),hits=tokens.filter(token=>text.includes(token)).length;return {node,hits,ratio:hits/tokens.length,length:text.length};}).filter(item=>item.hits>=Math.min(2,tokens.length)&&item.ratio>=.4).sort((a,b)=>b.ratio-a.ratio||b.hits-a.hits||a.length-b.length);if(scored[0]){const overlay=tokenRangeOverlay(scored[0].node,tokens,unit.id);if(overlay)return overlay;removeExactTargetOverlay();return scored[0].node;}}
-    removeExactTargetOverlay();
-    return $('.native-document',page)||page;
-  }
-  const sourceMarkClasses=unit=>['gm-source-mark',`gm-source-mark-t${unit.tasks[0]||0}`,`gm-source-mark-type${unit.typeNumber}`,unit.decision==='不寫入答案'?'gm-source-mark-rejected':''].filter(Boolean).join(' ');
-  function buildPersistentEvidenceOverlays(){
-    persistentEvidenceOverlays.forEach(node=>node.remove());persistentEvidenceOverlays=[];
-    let built=0;
-    for(const unit of sourceEvidenceUnits){
-      if($(`mark.gm-source-mark[data-unit="${unit.id}"]`))continue;
-      const target=nativeTargetForUnit(unit);if(!target||target.matches('.native-document,.paper-page,[id^="page-"]'))continue;
-      const rect=target.getBoundingClientRect();
-      if(target.matches('img,svg')||!rect.width||!rect.height){target.classList.add(...sourceMarkClasses(unit).split(/\s+/),'gm-source-element-mark');target.dataset.unit=unit.id;target.title=unit.decision;built+=1;continue;}
-      const page=$(`#page-${sourcePage(unit)}`),pageRect=page?.getBoundingClientRect();if(!page||!pageRect)continue;page.classList.add('gm-source-overlay-host');
-      const blockTarget=rect.width>=220&&rect.height>=120;
-      const rects=blockTarget?[{left:window.scrollX+rect.left,top:window.scrollY+rect.top,width:rect.width,height:rect.height}]:Array.isArray(target.gmClientRects)&&target.gmClientRects.length?target.gmClientRects:[{left:window.scrollX+rect.left,top:window.scrollY+rect.top,width:rect.width,height:rect.height}];
-      const pageLeft=window.scrollX+pageRect.left+page.clientLeft,pageTop=window.scrollY+pageRect.top+page.clientTop;
-      for(const item of rects){const overlay=document.createElement('span');overlay.className=`${sourceMarkClasses(unit)} gm-source-overlay${blockTarget?' gm-source-overlay-block':''}`;overlay.dataset.unit=unit.id;overlay.dataset.sourcePage=String(sourcePage(unit));overlay.title=unit.decision;overlay.setAttribute('aria-hidden','true');Object.assign(overlay.style,{left:`${item.left-pageLeft}px`,top:`${item.top-pageTop}px`,width:`${item.width}px`,height:`${item.height}px`});page.append(overlay);persistentEvidenceOverlays.push(overlay);}built+=1;
-    }
-    removeExactTargetOverlay();return built;
-  }
-  function schedulePersistentEvidenceOverlayRefresh(){
-    cancelAnimationFrame(persistentOverlayFrame);persistentOverlayFrame=requestAnimationFrame(()=>{buildPersistentEvidenceOverlays();refreshNativeMarks();syncNativeSource({scroll:false});trackSpotlight();});
-  }
-  function alignEvidencePage(page){
-    const target=$(`#page-${page}`);if(!target)return;const expectedPage=page;let remaining=6;
-    const align=()=>{if(state.tab!=='evidence'||lastEvidenceNativePage!==expectedPage||remaining--<=0)return;const rect=target.getBoundingClientRect(),offset=innerWidth<=1099?150:174;if(Math.abs(rect.top-offset)<=2)return;const root=document.documentElement,previous=root.style.scrollBehavior;root.style.scrollBehavior='auto';window.scrollTo({top:Math.max(0,window.scrollY+rect.top-offset),behavior:'auto'});root.style.scrollBehavior=previous;requestAnimationFrame(align);};align();
-  }
+  const exactTargetOverlay=null;
+  function removeExactTargetOverlay(){}
+
   function setNativeTarget(target,{scroll=true}={}){
     if(exactTargetOverlay&&target!==exactTargetOverlay)removeExactTargetOverlay();
     $$('.gm-native-current').forEach(node=>node.classList.remove('gm-native-current'));
@@ -340,12 +367,11 @@
     let target=null;
     if(state.tab==='contracts')target=contractNativeTarget(contractSteps[state.contractIndex]);
     else if(state.tab==='categorize')target=currentCategoryStep()?.target||$(`#page-${currentCategoryStep()?.page} .native-document`);
-    else if(state.tab==='evidence'){const panel=currentExplorerPanel(),unit=panel?currentUnit(panel).unit:null,page=unit?sourcePage(unit):null,pageChanged=page!=null&&page!==lastEvidenceNativePage;target=nativeTargetForUnit(unit);if(unit?.kind==='podcast-review'){lastEvidenceNativePage=page;setNativeTarget(target,{scroll});return;}setNativeTarget(target,{scroll:false});if(scroll&&pageChanged){lastEvidenceNativePage=page;alignEvidencePage(page);}return;}
+    else if(state.tab==='evidence'){focusReading(scroll);return;}
     else if(state.tab==='listen'){const step=currentListeningStep();if(step?.kind==='guide'&&step.noteId)target=$(`[data-curation-note="${step.noteId}"]`);else if(step?.kind==='transcript'&&!$('#gm-transcript-window')?.hidden)target=$(`[data-floating-cue="${step.cue}"]`);target=target||nativeNoteSheet||$('#page-3 .native-document');}
-    else if(state.tab==='writing'){const step=currentWritingStep();target=step?.kind==='source'?$(`[data-preview-ink="${step.sourceId}"]`,$('#gm-model-preview')):$(`[data-writing-unit="${step?.teachingId||step?.id}"]`,writingPractice)||writingPractice;}
+    else if(state.tab==='writing'){focusModel(scroll);return;}
     setNativeTarget(target,{scroll});
   }
-
   const tasks={
     8:{name:'Task 8 · Report',genre:'Formal report',audience:'Inter-School Visual Media Society committee',purpose:'Persuade the committee not to choose Brighthouse Cinema.',words:'around 180',sources:'B2 Data File + listening notes',page:12,prohibition:'Use verified incompatibilities. Do not turn compliant facts into faults.'},
     9:{name:'Task 9 · Programme text',genre:'Festival programme copy',audience:'Visual Media Festival audience',purpose:'Explain the theme, outline the plot and promote the stand-out scene.',words:'around 120',sources:'B2 Data File',page:15,prohibition:'Do not repeat pre-filled metadata or convert production anecdotes into plot.'},
@@ -394,11 +420,12 @@
   const noteDefinitions=[
     {id:'poster',label:'Short Video Competition · Poster',cue:28,check:'Correct URL: www.isvms.hk; QR code at the bottom-left corner.'},
     {id:'deadline',label:'Short Video Competition · Deadline',cue:34,check:'Extended deadline: 13 May.'},
-    {id:'brighthouse',label:'Brighthouse Cinema',cue:69,check:'Isabel will still attend the screening in a wheelchair; wheelchair access and a ramp to the stage are required; 3D headsets must be distributed quickly to avoid delays; at least 10 ushers are needed; noodles will be given out during the metal noodles scene as a key fun element; permission to bring in outside food is essential.'},
+    {id:'brighthouse',label:'Brighthouse Cinema',cue:70,check:'Isabel will still attend the screening in a wheelchair; wheelchair access and a ramp to the stage are required; 3D headsets must be distributed quickly to avoid delays; at least 10 ushers are needed; noodles will be given out during the metal noodles scene as a key fun element; permission to bring in outside food is essential.'},
     {id:'prize',label:'Prize Giving Ceremony',cue:80,check:'Cultural Plaza, Central; Saturday 22 June; 7:30 p.m.'},
     {id:'cinema-home',label:'Speech · cinema vs home',cue:93,check:'Home VR can provide the same 360-degree experience from the sofa; there is no need to go to the cinema.'},
     {id:'film-budget',label:'Speech · blockbusters vs low-budget films',cue:101,check:'Big studios focus more resources on expensive blockbusters; successful blockbusters can make bigger profits; studios launch enormous multi-million-dollar advertising and marketing campaigns; small low-budget filmmakers cannot compete.'}
   ];
+  for(const note of noteDefinitions)if(voice.notes[note.id])note.check=voice.notes[note.id].join('\n');
   const nativeNoteSheet=$('#page-3 .conference-notes');
   const nativeNoteAnchor=document.createComment('2019 B2 native note sheet mount point');
   if(nativeNoteSheet)nativeNoteSheet.parentNode.insertBefore(nativeNoteAnchor,nativeNoteSheet);
@@ -430,7 +457,11 @@
     }
   }
   function selectedCategoryTasks(step){return Object.hasOwn(state.categories,step.id)?state.categories[step.id]:step.entry.initialTasks;}
-  function displayedCategoryTasks(step){return stagePosition(state.tab)>stagePosition('categorize')?step.entry.tasks:selectedCategoryTasks(step);}
+  function displayedCategoryTasks(step){
+    if(stagePosition(state.tab)<=1)return selectedCategoryTasks(step);
+    if(step.page===10&&state.tab!=='writing'&&(state.tab!=='evidence'||state.evidenceIndex<metalScene))return [10];
+    return step.entry.tasks;
+  }
   function syncCategoryMarks(animate=null){
     const cutoff=categoryCutoff();
     for(const step of categorySteps){
@@ -444,8 +475,135 @@
     }
     const animated=$('.gm-category-page-stamp.is-new');if(animated)afterMotion(animated,'animationend',760,()=>animated.classList.remove('is-new'));
   }
-  prepareCategoryTargets();
+// The checked print inventory follows the actual DOM. Anonymous text spans keep the
+// original emphasis, translations and sentence boundaries, even across inline nodes.
+// Targets stay attached on resize; no nearest-match search or absolute-position clone.
+function installPrintAnchors(root, records) {
+  const out = new Map(records.map(rec => [rec.id, []]));
+  if (records.length !== out.size) throw new Error('Duplicate 2019 print step');
+  const compact = text => text.replace(/\s/g, '');
+  const precise = (el, ids) => {
+    if (ids.length) el.dataset.printIds = ids.join(' ');
+    return el;
+  };
+  function assign(el, rec, visual) {
+    el.dataset.printId = rec.id;
+    if (visual) el.dataset.printVisual = visual;
+    out.get(rec.id).push(el);
+  }
+  const pageRoots = new Map();
+  const findPage = n => root.querySelector('#page-' + n + ' .native-document');
+  const prior = root.querySelectorAll('.native-document [data-print-id]');
+  if (prior.length) {
+    prior.forEach(el => out.get(el.dataset.printId)?.push(el));
+    if ([...out.values()].every(group => group.length)) return out;
+    throw new Error('Incomplete existing 2019 print anchors');
+  }
+  // Stage 4 uses a logical document order, distinct from the physical order on DF9.
+  for (const n of [5,6,7,8,9,10,11]) {
+    const page = findPage(n);
+    if (!page) throw new Error('Missing 2019 Data File ' + n);
+    pageRoots.set(n, page);
+    const rows = records.filter(item => item.page === n).sort((a,b) => a.order - b.order);
+    const ack = rows.find(item => item.category === 'acknowledgement');
+    if (ack && !page.querySelector('.source-acknowledgement')) {
+      const p = document.createElement('p');
+      p.className = 'source-acknowledgement';
+      p.lang = 'en';
+      const title = 'HKDSE Question Papers', [start, end] = ack.excerpt.split(title);
+      const em = document.createElement('em');
+      em.textContent = title;
+      p.append(start, em, end);
+      page.querySelector('.end-note').after(p);
+    }
+    // Derive the complete page reading text and prove identity before wrapping.
+    // Compact offsets count UTF-16 units, so an emoji is never split in half.
+    const walker = document.createTreeWalker(page, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    let allText = '', node;
+    while ((node = walker.nextNode())) {
+      if (!node.data.trim() || node.parentElement.closest('.translation,.native-label,.reference-scan,.native-document [lang="zh-Hant"],.gm-category-page-stamp')) continue;
+      const chars = [];
+      for (let i=0; i<node.length; i++) if (!/\s/.test(node.data[i])) chars.push(i);
+      nodes.push({node, chars, start:allText.length, end:allText.length+chars.length});
+      allText += compact(node.data);
+    }
+    const slices = [];
+    let cursor = 0;
+    for (const rec of rows) {
+      const text = compact(rec.excerpt), end = cursor + text.length;
+      if (!text || allText.slice(cursor,end) !== text) throw new Error('2019 source changed at ' + rec.id);
+      if (rec.visual && !page.querySelector(rec.visual)) throw new Error('Missing 2019 visual ' + rec.id);
+      slices.push({rec,start:cursor,end});
+      cursor = end;
+    }
+    if (cursor !== allText.length) throw new Error('Unmapped 2019 text on DF ' + n);
+    pageRoots.set(n,{page,nodes,slices});
+  }
+  for (const {page,nodes,slices} of pageRoots.values()) {
+    for (const {node,chars,start,end} of nodes) {
+      const fragment = document.createDocumentFragment();
+      let pos = 0;
+      for (const row of slices) {
+        if (row.end <= start || row.start >= end) continue;
+        const rec = row.rec;
+        const lo = Math.max(start,row.start), hi = Math.min(end,row.end);
+        const left = chars[lo-start], right = chars[hi-start-1]+1;
+        const svgText = node.parentElement.closest('svg text');
+        if (svgText) {
+          if (lo !== start || hi !== end) throw new Error('Split visual ' + rec.id);
+          assign(precise(svgText,rec.ids),rec,'dimension');
+          continue;
+        }
+        const span = document.createElement('span');
+        if (node.parentElement.closest('.forum-post header,.forum-footer')) {
+          Object.assign(span.style,{display:'inline',font:'inherit',margin:'0',color:'inherit',float:'none'});
+        }
+        assign(span,rec);
+        if (left>pos) fragment.append(node.data.slice(pos,left));
+        if (!rec.anchors?.length) {
+          span.textContent = node.data.slice(left,right);
+          precise(span,rec.ids);
+        } else {
+          // A sentence may support several different claims. Only its cited
+          // clause gets evidence-use ink; the outer target is for reading focus.
+          let at = left;
+          for (const [a,b,id] of rec.anchors) {
+            const i = Math.max(lo,row.start+a), j = Math.min(hi,row.start+b);
+            if (i>=j) continue;
+            const x = chars[i-start], y = chars[j-start-1]+1;
+            if (x>at) span.append(node.data.slice(at,x));
+            const mark = precise(document.createElement('span'),[id]);
+            mark.textContent = node.data.slice(x,y);
+            span.appendChild(mark);
+            at = y;
+          }
+          if (at<right) span.append(node.data.slice(at,right));
+        }
+        fragment.appendChild(span);
+        pos = right;
+      }
+      if (pos>0) {
+        if (pos<node.length) fragment.append(node.data.slice(pos));
+        node.replaceWith(fragment);
+      }
+    }
+    for (const {rec} of slices) if (rec.visual) {
+      const visual = page.querySelector(rec.visual);
+      assign(precise(visual,rec.ids),rec,rec.id === 'P07.14' ? 'stairs' : (visual.matches('img') ? 'photo' : 'arrow'));
+    }
+  }
+  for (const rec of records) {
+    const targets = out.get(rec.id);
+    if (!targets.length || compact(targets.map(el=>el.textContent).join('')) !== compact(rec.excerpt)) {
+      throw new Error('Incorrect native target ' + rec.id);
+    }
+  }
+  return out;
+}
 
+  const anchored=installPrintAnchors($('#reader'),sourceEvidenceUnits);
+  prepareCategoryTargets();
   const shell=document.createElement('section');
   shell.id='super-curation';shell.className='gm-shell';shell.setAttribute('aria-labelledby','gm-title');
   shell.innerHTML=`
@@ -485,12 +643,25 @@
   const launch=document.createElement('button');launch.type='button';launch.id='gm-curation-toggle';launch.className='curation-launch';launch.textContent='✦ 離開 Curation';$('.toolbar')?.append(launch);
   document.body.classList.add('gm-curation-active');document.documentElement.classList.add('gm-curation-active-root');
   let curationOpen=true;
-  function setCurationOpen(value){curationOpen=Boolean(value);shell.hidden=!curationOpen;document.body.classList.toggle('gm-curation-active',curationOpen);document.documentElement.classList.toggle('gm-curation-active-root',curationOpen);launch.textContent=curationOpen?'✦ 離開 Curation':'✦ Super Curation';launch.setAttribute('aria-pressed',String(curationOpen));if(curationOpen)requestAnimationFrame(()=>{syncNativeSource({scroll:true});trackSpotlight();});else{suspendSpotlight();removeExactTargetOverlay();}}
+  function setCurationOpen(value){if(!value){stopReview();closeModelPreview();cancelFlight();}curationOpen=Boolean(value);shell.hidden=!curationOpen;syncProjectedListeningNotes();if(curationOpen&&state.tab==='writing'&&currentWritingStep().kind==='source')renderWriting();document.body.classList.toggle('gm-curation-active',curationOpen);document.documentElement.classList.toggle('gm-curation-active-root',curationOpen);launch.textContent=curationOpen?'✦ 離開 Curation':'✦ Super Curation';launch.setAttribute('aria-pressed',String(curationOpen));if(curationOpen)requestAnimationFrame(()=>{syncNativeSource({scroll:true});trackSpotlight();});else{suspendSpotlight();removeExactTargetOverlay();}}
   const footer=$('body>footer');if(footer)footer.textContent='來源：2019 Paper 3.pdf、原裝 Part B 錄音、canonical fact-line analysis 及 length-controlled model set。19 頁已逐頁核對；中文只作學習輔助，英文原卷為準。';
   $('#gm-slot').value=activeSlot;
-
   const cueTranslations=new Map(),cueTeaching=new Map();
-  for(const unit of units)if(unit.audioCue){const teaching=cueTeaching.get(unit.audioCue.index)||[];teaching.push({id:unit.id,decision:unit.decision,tasks:unit.tasks,typeNumber:unit.typeNumber});cueTeaching.set(unit.audioCue.index,teaching);if(unit.translation){const list=cueTranslations.get(unit.audioCue.index)||[];if(!list.includes(unit.translation))list.push(unit.translation);cueTranslations.set(unit.audioCue.index,list);}}
+  for(const unit of units){
+    const link=voice.links[short(unit.id)];
+    const index=link?Math.max(9,parseInt(link.cue.slice(1),10)-1):unit.audioCue?.index;
+    if(!Number.isInteger(index))continue;
+    const teaching=cueTeaching.get(index)||[];
+    teaching.push({id:unit.id,decision:unit.decision,tasks:unit.tasks,typeNumber:unit.typeNumber});
+    cueTeaching.set(index,teaching);
+    if(unit.translation){
+      const list=cueTranslations.get(index)||[];
+      if(!list.includes(unit.translation))list.push(unit.translation);
+      cueTranslations.set(index,list);
+    }
+  }
+  for(const c of listeningData.cues)if(c.translation)cueTranslations.set(c.index,[c.translation]);
+
   const transcriptTranslationFallbacks=new Map([
     [0,'請翻到資料檔第 2 頁。'],
     [1,'你將聽到一段視像會議錄音，內容是校際視像媒體學會主席 Myra Ray 女士與 Ringo Chow 之間的討論。'],
@@ -523,11 +694,11 @@
     [106,'現在請除下耳機，並關掉收音機。']
   ]);
   for(const [cueIndex,translation] of transcriptTranslationFallbacks)if(!cueTranslations.has(cueIndex))cueTranslations.set(cueIndex,[translation]);
-  const transcriptSections=new Map([[0,'Instructions'],[9,'Short Video Competition'],[40,'Brighthouse Cinema'],[70,'Prize Giving Ceremony'],[81,'Cinema and home viewing'],[94,'Blockbusters and low-budget films'],[103,'Closing instructions']]);
+  const transcriptSections=new Map([[0,'Instructions'],[9,'Short Video Competition'],[40,'Brighthouse Cinema'],[71,'Prize Giving Ceremony'],[81,'Cinema and home viewing'],[94,'Blockbusters and low-budget films'],[103,'Closing instructions']]);
   const listeningGuideSpecs=[
     {id:'guide-poster',cue:28,noteId:'poster',title:'短片比賽海報',lead:'聽出修正後的網址，並確認 QR code 的位置。',taskLabel:'Type 6 · 完成筆記，不供三篇作文取證'},
     {id:'guide-deadline',cue:34,noteId:'deadline',title:'短片比賽截止日期',lead:'辨認延期後的最終日期，而不是原來的日期。',taskLabel:'Type 6 · 完成筆記，不供三篇作文取證'},
-    {id:'guide-brighthouse',cue:69,noteId:'brighthouse',title:'Brighthouse Cinema',lead:'把輪椅上台、人手和 noodles 活動的必要條件合併進同一欄。',taskLabel:'Task 8 · 錄音證據'},
+    {id:'guide-brighthouse',cue:70,noteId:'brighthouse',title:'Brighthouse Cinema',lead:'把輪椅上台、人手和 noodles 活動的必要條件合併進同一欄。',taskLabel:'Task 8 · 錄音證據'},
     {id:'guide-prize',cue:80,noteId:'prize',title:'頒獎禮資料',lead:'核對場地、日期和時間；這些資料只完成筆記表。',taskLabel:'Type 6 · 完成筆記，不供三篇作文取證'},
     {id:'guide-cinema-home',cue:93,noteId:'cinema-home',title:'戲院與家中觀影',lead:'只記錄錄音對 home VR 的說法；Data File 的相反觀點留待 Stage 4。',taskLabel:'Task 10 · 錄音證據'},
     {id:'guide-film-budget',cue:101,noteId:'film-budget',title:'大片與低成本電影',lead:'只記錄錄音中的資源、利潤和宣傳競爭；不要提前加入其他來源。',taskLabel:'Task 10 · 錄音證據'},
@@ -539,8 +710,8 @@
   function currentListeningStep(){state.listenIndex=Math.max(0,Math.min(listeningSteps.length-1,state.listenIndex));return listeningSteps[state.listenIndex];}
   function currentWritingStep(){state.writingIndex=Math.max(0,Math.min(writingSteps.length-1,Number(state.writingIndex)||0));const step=writingSteps[state.writingIndex];if(step&&step.task!==Number(state.writingTask)){state.writingTask=step.task;state.writingPositions[step.task]=step.index;}return step;}
   function bookmarkKey(){if(state.tab==='categorize')return `categorize:${currentCategoryStep()?.id}`;if(state.tab==='evidence')return `evidence:${state.unitId}`;if(state.tab==='listen')return `listen:${currentListeningStep()?.id}`;if(state.tab==='writing')return `writing:${currentWritingStep()?.id}`;return `contracts:${state.contractIndex}`;}
-  function bookmarkLabel(key){const [kind,value]=key.split(':');if(kind==='categorize'){const step=categorySteps.find(item=>item.id===value);return `分類 · ${step?.title||'已儲存位置'}`;}if(kind==='evidence'){const index=evidenceIndexById.get(value),step=index==null?null:evidenceUnits[index];return `取證 · ${index==null?'已儲存位置':`${index+1}/${evidenceUnits.length} · ${evidenceStepLabel(step)}`}`;}if(kind==='listen'){const step=listeningSteps.find(item=>item.id===value);return `聆聽 · ${step?.index+1||1}/${LISTEN_STEP_COUNT} · ${step?.title||'已儲存位置'}`;}if(kind==='writing'){const step=writingSteps.find(item=>item.id===value);return `寫作 · ${step?`${step.index+1}/${writingSteps.length} · Task ${step.task}`:`Task ${value}`}`;}if(kind==='contracts')return `任務指示 · ${Number(value)+1}/${contractSteps.length}`;return '任務指示';}
-  function updateBookmarks(){const select=$('#gm-bookmark-jump');if(!select)return;select.innerHTML='<option value="">選擇書籤</option>'+state.bookmarks.map(key=>`<option value="${escape(key)}">${escape(bookmarkLabel(key))}</option>`).join('');const saved=state.bookmarks.includes(bookmarkKey());$('#gm-bookmark').setAttribute('aria-pressed',String(saved));$('#gm-bookmark').textContent=saved?'★':'☆';}
+  function bookmarkLabel(key){const [kind,value]=key.split(':');if(kind==='categorize'){const step=categorySteps.find(item=>item.id===value);return `分類 · ${step?.title||'已儲存位置'}`;}if(kind==='evidence'){const index=evidenceIndexById.get(value),step=index==null?null:evidenceUnits[index];return `取證 · ${index==null?'已儲存位置':`${index+1}/${evidenceUnits.length} · ${evidenceStepLabel(step)}`}`;}if(kind==='listen'){const step=listeningSteps.find(item=>item.id===value);return `聆聽 · ${step?.index+1||1}/${LISTEN_STEP_COUNT} · ${step?.title||'已儲存位置'}`;}if(kind==='writing'){const step=writingSteps.find(item=>item.id===value);return `寫作 · ${step?`${step.index+1}/${writingSteps.length} · Task ${step.task} · ${writingStepLabel(step)}`:`Task ${value}`}`;}if(kind==='contracts')return `任務指示 · ${Number(value)+1}/${contractSteps.length}`;return '任務指示';}
+  function updateBookmarks(){const select=$('#gm-bookmark-jump');if(!select)return;select.innerHTML='<option value="">選擇書籤</option>'+state.bookmarks.filter(key=>matches(bookmarkLabel(key),bookmarkSearch.value)).map(key=>`<option value="${escape(key)}">${escape(bookmarkLabel(key))}</option>`).join('');const saved=state.bookmarks.includes(bookmarkKey());$('#gm-bookmark').setAttribute('aria-pressed',String(saved));$('#gm-bookmark').textContent=saved?'★':'☆';}
   function updateController(){
     const status=$('#gm-step-status');if(!status)return;
     const chapterIndex=stagePosition(state.tab)+1;let detail='';
@@ -555,65 +726,152 @@
     const next=$('#gm-next-step');if(next&&state.tab==='contracts')next.textContent=state.contractIndex===contractSteps.length-1?'完成 Stage 1 →':'下一步 →';else if(next&&state.tab==='categorize')next.textContent=state.categoryIndex===categorySteps.length-1?'完成本章 ✓':'下一步 →';else if(next&&state.tab==='listen'){const step=currentListeningStep(),done=state.listenCompleted.includes(step.id);next.textContent=step.kind==='guide'&&!done?'播放至停頓點 →':state.listenIndex===LISTEN_STEP_COUNT-1?'完成 Stage 3 →':step.kind==='guide'&&state.listenIndex===LISTEN_GUIDE_COUNT-1?'開始逐句核對 →':'下一步 →';}else if(next&&state.tab==='evidence')next.textContent=state.evidenceIndex===evidenceUnits.length-1?'完成本章 ✓':'下一步 →';else if(next&&state.tab==='writing')next.textContent=state.writingIndex===writingSteps.length-1?'完成 Stage 5 ✓':'下一步 →';else if(next)next.textContent='下一步 →';
     const spotlight=$('#gm-spotlight-toggle');if(spotlight){spotlight.setAttribute('aria-pressed',String(state.spotlight));spotlight.textContent=`Spotlight：${state.spotlight?'開':'關'}`;}
     $('#gm-return-route').hidden=!state.returnRoute;const saveStatus=$('#gm-save-status');if(saveStatus&&!saveStatus.textContent.trim())saveStatus.textContent=`Slot ${activeSlot} · 已自動儲存在這部裝置`;
+    updateRouteControls();
   }
   function applyWindowLayout(element,key){const layout=state.windowLayout?.[key];if(!layout)return;for(const property of ['left','top','width','height'])if(Number.isFinite(layout[property]))element.style[property]=`${layout[property]}px`;element.style.right='auto';}
   function storeWindowLayout(element,key){const rect=element.getBoundingClientRect();state.windowLayout[key]={left:Math.round(rect.left),top:Math.round(rect.top),width:Math.round(rect.width),height:Math.round(rect.height)};save();}
-  function clampWindow(element){if(element.hidden)return;const rect=element.getBoundingClientRect(),view=viewportBox();const width=Math.min(rect.width,view.width-8),height=Math.min(rect.height,view.height-8);const left=Math.max(view.left+4,Math.min(rect.left,view.left+view.width-width-4)),top=Math.max(view.top+4,Math.min(rect.top,view.top+view.height-height-4));Object.assign(element.style,{left:`${left}px`,top:`${top}px`,width:`${width}px`,height:`${height}px`,right:'auto'});}
+  function clampWindow(element){if(element.hidden)return;const rect=element.getBoundingClientRect(),view=windowBox(element);const width=Math.min(rect.width,view.width-8),height=Math.min(rect.height,view.height-8);const left=Math.max(view.left+4,Math.min(rect.left,view.left+view.width-width-4)),top=Math.max(view.top+4,Math.min(rect.top,view.top+view.height-height-4));Object.assign(element.style,{left:`${left}px`,top:`${top}px`,width:`${width}px`,height:`${height}px`,right:'auto'});}
   function bindFloatingWindow(element,key){
     let operation=null;const head=$('.gm-window-head',element);
     element.addEventListener('pointerdown',event=>{const corner=event.target.dataset.resize;if((!corner&&!event.target.closest('.gm-window-head'))||event.target.closest('button,input,select,textarea'))return;event.preventDefault();const rect=element.getBoundingClientRect();operation={pointer:event.pointerId,corner,move:!corner,x:event.clientX,y:event.clientY,left:rect.left,top:rect.top,width:rect.width,height:rect.height};element.setPointerCapture(event.pointerId);});
-    element.addEventListener('pointermove',event=>{if(!operation)return;const dx=event.clientX-operation.x,dy=event.clientY-operation.y,view=viewportBox();let {left,top,width,height}=operation;if(operation.move){left+=dx;top+=dy;}else{if(operation.corner.includes('w')){left+=dx;width-=dx;}else width+=dx;if(operation.corner.includes('n')){top+=dy;height-=dy;}else height+=dy;const minWidth=Math.min(320,view.width-8),minHeight=Math.min(210,view.height-8);if(width<minWidth){if(operation.corner.includes('w'))left-=minWidth-width;width=minWidth;}if(height<minHeight){if(operation.corner.includes('n'))top-=minHeight-height;height=minHeight;}}width=Math.min(width,view.width-8);height=Math.min(height,view.height-8);left=Math.max(view.left+4,Math.min(left,view.left+view.width-width-4));top=Math.max(view.top+4,Math.min(top,view.top+view.height-height-4));Object.assign(element.style,{left:`${left}px`,top:`${top}px`,width:`${width}px`,height:`${height}px`,right:'auto'});});
+    element.addEventListener('pointermove',event=>{if(!operation)return;const dx=event.clientX-operation.x,dy=event.clientY-operation.y,view=windowBox(element);let {left,top,width,height}=operation;if(operation.move){left+=dx;top+=dy;}else{if(operation.corner.includes('w')){left+=dx;width-=dx;}else width+=dx;if(operation.corner.includes('n')){top+=dy;height-=dy;}else height+=dy;const minWidth=Math.min(320,view.width-8),minHeight=Math.min(210,view.height-8);if(width<minWidth){if(operation.corner.includes('w'))left-=minWidth-width;width=minWidth;}if(height<minHeight){if(operation.corner.includes('n'))top-=minHeight-height;height=minHeight;}}width=Math.min(width,view.width-8);height=Math.min(height,view.height-8);left=Math.max(view.left+4,Math.min(left,view.left+view.width-width-4));top=Math.max(view.top+4,Math.min(top,view.top+view.height-height-4));Object.assign(element.style,{left:`${left}px`,top:`${top}px`,width:`${width}px`,height:`${height}px`,right:'auto'});});
     const finish=()=>{if(!operation)return;operation=null;storeWindowLayout(element,key);};element.addEventListener('pointerup',finish);element.addEventListener('lostpointercapture',finish);head?.setAttribute('title','拖曳移動；四角可調整大小');applyWindowLayout(element,key);
   }
   function renderTranscriptWindow(){
-    const windowNode=$('#gm-transcript-window'),body=$('.gm-window-body',windowNode);body.innerHTML=listeningTranscriptSteps.map(step=>{const cue=listeningData.cues[step.cue],taskClasses=step.tasks.map(task=>`task${task}`).join(' ');return `${transcriptSections.has(cue.index)?`<h3 class="gm-transcript-section">${escape(transcriptSections.get(cue.index))}</h3>`:''}<section class="gm-floating-cue ${taskClasses} ${step.rejected?'has-rejection':''}" data-floating-cue="${cue.index}" data-listen-step="${step.id}"><h4><span>${formatTime(cue.start)}–${formatTime(cue.end)}</span><span>${escape(cue.speaker)}</span></h4><p lang="en"><span>${escape(cue.text)}</span></p>${cueTranslations.has(cue.index)?`<p class="gm-floating-translation" lang="zh-Hant">${escape(cueTranslations.get(cue.index).join('／'))}</p>`:''}${step.teaching.length?`<div class="gm-floating-status">${step.teaching.slice(0,3).map(item=>`<span>${escape(item.decision)}${item.tasks.length?` · Task ${item.tasks.join(' / Task ')}`:''}</span>`).join('')}</div>`:''}</section>`;}).join('');
+    const windowNode=$('#gm-transcript-window'),body=$('.gm-window-body',windowNode);body.innerHTML=listeningTranscriptSteps.map(step=>{const cue=listeningData.cues[step.cue],taskClasses=step.tasks.map(task=>`task${task}`).join(' ');return `${transcriptSections.has(cue.index)?`<h3 class="gm-transcript-section">${escape(transcriptSections.get(cue.index))}</h3>`:''}<section class="gm-floating-cue ${taskClasses} ${step.rejected?'has-rejection':''}" data-floating-cue="${cue.index}" data-listen-step="${step.id}"><h4><span>${formatTime(cue.start)}–${formatTime(cue.end)}</span><span>${escape(cue.speaker)}</span></h4><p lang="en"><span>${transcriptHTML(cue)}</span></p>${cueTranslations.has(cue.index)?`<p class="gm-floating-translation" lang="zh-Hant">${escape(cueTranslations.get(cue.index).join('／'))}</p>`:''}${step.teaching.length?`<div class="gm-floating-status">${step.teaching.slice(0,3).map(item=>`<span>${escape(item.decision)}${item.tasks.length?` · Task ${item.tasks.join(' / Task ')}`:''}</span>`).join('')}</div>`:''}</section>`;}).join('');
   }
   function syncListeningMarks({scrollCurrent=false}={}){const step=currentListeningStep(),projectAll=stagePosition(state.tab)>stagePosition('listen');$$('.gm-floating-cue').forEach(section=>{const cue=Number(section.dataset.floatingCue),savedReviewed=state.listenCompleted.includes(`transcript-${cue}`),savedHeard=state.heardCues.includes(cue);section.classList.toggle('is-step-current',state.tab==='listen'&&step?.kind==='transcript'&&step.cue===cue);section.classList.toggle('is-reviewed',projectAll||savedReviewed);section.classList.toggle('is-heard',projectAll||savedHeard);section.classList.toggle('is-projected',projectAll&&!savedReviewed);});if(scrollCurrent&&state.tab==='listen'&&step?.kind==='transcript'){const target=$(`[data-floating-cue="${step.cue}"]`),body=target?.closest('.gm-window-body');if(target&&body)body.scrollTo({top:Math.max(0,target.offsetTop-body.offsetTop-72),behavior:'auto'});}shell.dataset.listenKind=step?.kind||'';shell.dataset.listenIndex=String(state.listenIndex);}
   function openTranscriptWindow(){const windowNode=$('#gm-transcript-window');windowNode.hidden=false;state.transcriptOpen=true;applyWindowLayout(windowNode,'transcript');clampWindow(windowNode);syncListeningMarks({scrollCurrent:true});save();updateAudioState($('#gm-audio'));}
   function closeTranscriptWindow(){state.transcriptOpen=false;$('#gm-transcript-window').hidden=true;save();}
-  function modelUsedIds(task){return new Set(modelData.tasks[task].sections.flatMap(section=>section.sentences.flatMap(sentence=>sentence.sources)));}
-  let previewSourceIds=[];
-  function noteForUnit(unit){if(!unit?.audioCue)return null;return noteDefinitions.find(note=>unit.audioCue.index<=note.cue&&(!noteDefinitions.find(other=>other.cue>=unit.audioCue.index&&other.cue<note.cue)))||null;}
-  function renderModelPreview(sourceId){
-    const unit=unitById.get(sourceId),windowNode=$('#gm-model-preview'),body=$('.gm-window-body',windowNode);if(!unit)return;
-    const note=noteForUnit(unit),generated=note&&state.generatedNotes[note.id];
-    const page=sourcePage(unit);
-    const audioSource=Boolean(unit.audioCue),sourceLabel=audioSource?`錄音稿 · ${formatTime(unit.audioCue.start)}–${formatTime(unit.audioCue.end)}`:`Data File 第 ${page} 頁 · 原文`;
-    $('.gm-window-head strong',windowNode).textContent=sourceLabel;
-    body.innerHTML=`<div class="gm-preview-source-nav">${previewSourceIds.map((id,index)=>`<button class="gm-pill ${id===sourceId?'is-current':''}" data-preview-source="${id}">來源 ${index+1}</button>`).join('')}</div><p class="gm-kicker">${escape(sourceLabel)} · ${escape(unit.section)} · ${escape(unit.decision)}</p><h3>${escape(unit.heading)}</h3>${audioSource?`<p class="gm-audio-source-line"><strong>${escape(unit.audioCue.speaker)}</strong><span>${escape(unit.audioCue.text)}</span></p>`:''}<blockquote class="gm-excerpt gm-navy-ink" data-preview-ink="${unit.id}"><span>${escape(unit.excerpt)}</span></blockquote>${unit.translation?`<p class="gm-translation" lang="zh-Hant">${escape(unit.translation)}</p>`:''}${generated?`<div class="gm-note-mirror" data-note-use="${note.id}"><strong>聆聽筆記 · ${escape(note.label)}</strong><span class="gm-note-used-line">${escape(generated)}</span></div>`:''}<div class="gm-prompt-list"><div class="gm-prompt"><h4>Why it matters</h4><p>${escape(unit.prompts.use)}</p></div><div class="gm-prompt"><h4>Allowed treatment</h4><p>${escape(unit.prompts.treatment)}</p></div></div>${audioSource?'':`<figure class="gm-preview-scan"><img src="${escape(nativePageAsset(page))}" alt="Original paper page ${page}"><figcaption>Original paper · Data File page ${page}</figcaption></figure>`}<div class="gm-btn-row"><button class="gm-btn" data-native-page="${page}">${audioSource?'到原卷筆記頁':'到原卷位置'}</button>${audioSource?`<button class="gm-btn" data-seek-unit="${unit.audioCue.index}">到錄音位置</button>`:`<button class="gm-btn" data-open-unit="${unit.id}">在逐句取證開啟</button>`}</div>`;
-    clearTimeout(previewInkTimer);previewInkTimer=setTimeout(()=>{const ink=$(`[data-preview-ink="${sourceId}"]`,body);ink?.classList.add('is-used');$('.gm-note-used-line',body)?.classList.add('is-used');},reduceMotion?0:260);
+  const preview=$('#gm-model-preview');
+  let previewOpener=null;
+  function windowBox(el){
+    const v=viewportBox();
+    if(el!==preview)return v;
+    const bounds=paper.getBoundingClientRect();
+    const top=Math.max(v.top,bounds.top);
+    return {left:Math.max(v.left,bounds.left),top,width:Math.min(v.width,bounds.width),height:Math.max(120,Math.min(v.top+v.height,bounds.bottom)-top)};
   }
-  function openModelPreview(ids){previewSourceIds=[...new Set(ids)].filter(id=>unitById.has(id));if(!previewSourceIds.length)return;const windowNode=$('#gm-model-preview');renderModelPreview(previewSourceIds[0]);windowNode.hidden=false;applyWindowLayout(windowNode,'preview');clampWindow(windowNode);}
-  function closeModelPreview(){$('#gm-model-preview').hidden=true;}
+  function closeModelPreview(){
+    stopReview();
+    clearTimeout(previewInkTimer);
+    const focused=preview.contains(document.activeElement);
+    preview.hidden=true;delete preview.dataset.sourceId;
+    $('.gm-window-body',preview).replaceChildren();
+    if(focused)(previewOpener?.isConnected?previewOpener:$('#gm-next-step')).focus({preventScroll:true});
+    previewOpener=null;
+    if(state.tab==='writing'&&!writingPractice.hidden)focusModel(false);else if(state.tab==='evidence'&&currentNativeTarget&&!currentNativeTarget.isConnected)focusReading(false);
+  }
+  // Instructions must stay attached to the original email or note heading,
+  // even if a pre-existing task highlight spans part of the quotation.
+  const directions={
+    U0020:'for the discussion on the current state of cinema',
+    U0061:'We need to persuade the committee not to take this venue.',
+    U0067:'Include the main theme of the film',U0068:'an outline of the plot',
+    U0069:'Don’t forget to mention that ‘stand-out scene’.',
+    U0073:'will take place on the stage at the cinema',
+    U0075:'The theme for the discussion is the Current State of Cinema.',
+    U0076:'I want to see your speech written out in full.',
+    U0077:'Start by looking at the FilmTalk Forum',U0078:'our WhatsApp group',
+    U0088:'Going to the cinema vs watching films at home',U0089:'Blockbusters vs low-budget films'
+  };
+  function markDirection(copy,id){
+    const phrase=directions[id];
+    if(!phrase)return [];
+    const node=$$('p[lang="en"],label',copy).find(n=>n.textContent.includes(phrase));
+    if(!node)return [];
+    const begin=node.textContent.indexOf(phrase),end=begin+phrase.length;
+    const walk=document.createTreeWalker(node,NodeFilter.SHOW_TEXT),parts=[];
+    let x,p=0;
+    while((x=walk.nextNode())){
+      const q=p+x.length;
+      if(p<end&&q>begin)parts.push([x,Math.max(0,begin-p),Math.min(q,end)-p]);
+      p=q;
+    }
+    return parts.map(([text,start,end])=>{
+      const range=new Range();range.setStart(text,start);range.setEnd(text,end);
+      const span=document.createElement('span');range.surroundContents(span);return span;
+    });
+  }
+  function clonePaper(ref,uses){
+    const id=ref.id,page=ref.step?.page||unitById.get(full(id)).page;
+    const article=$('#page-'+page);
+    const original=$('.native-document',article)||article;
+    const copy=original.cloneNode(true);
+    copy.classList.add('original-copy');
+    $$('input,textarea,button,.gm-native-evidence,.reference-scan,.gm-contract-route-badges,.gm-page-badges',copy).forEach(n=>n.remove());
+    // SVG arrow markers must not point across the two documents.
+    for(const n of [copy,...$$('*',copy)]){
+      if(n.id)n.id='copy-'+n.id;
+      for(const attr of ['marker-end','marker-start','marker-mid'])if(n.hasAttribute(attr))n.setAttribute(attr,n.getAttribute(attr).replace('url(#','url(#copy-'));
+      n.removeAttribute('tabindex');n.removeAttribute('role');n.removeAttribute('data-read');
+      n.classList.remove('gm-native-current','focus-copy');
+    }
+    const selected=code=>$$('[data-print-ids~="'+code+'"]',copy);
+    for(const code of uses)for(const n of selected(code))n.classList.add('navy-use');
+    const nodes=ref.step?selected(id):markDirection(copy,id);
+    for(const el of nodes){
+      el.dataset.previewInk=full(id);el.classList.add('focus-copy');
+    }
+    return copy;
+  }
+  function openReference(ref,step=null){
+    if(!ref)return;
+    closeModelPreview();toggleBank(false);
+    const id=ref.id,r=ref.step,body=$('.gm-window-body',preview);
+    previewOpener=document.activeElement;
+    preview.dataset.sourceId=full(id);
+    const used=new Set(writingEvents().filter(e=>e.ref.group&&e.task===ref.task).map(e=>e.use.id));
+    $('.gm-window-head strong',preview).textContent=sourceLocation(ref)+' · '+kindTitle[ref.kind];
+    const detail=step?step.use.note:ref.note;
+    body.innerHTML=`<section class="explain-use"><b>${step?escape(step.use.target):'自行查閱 · 不改變進度'}</b><p>${escape(detail)}</p></section><div class="preview-context"></div>`;
+    const context=$('.preview-context',body);
+    if(r?.kind==='podcast-review')context.innerHTML=recordingContent(r,id,used);
+    else context.append(clonePaper(ref,used));
+    const target=$('[data-preview-ink]',context);
+    preview.hidden=false;
+    for(const k of ['top','left','width','height','right'])preview.style.removeProperty(k);
+    const v=windowBox(preview);
+    const width=Math.min(v.width-10,700),height=Math.min(v.height-12,Math.max(350,Math.min(innerHeight*.68,680)));
+    Object.assign(preview.style,{width:width+'px',height:height+'px',left:(v.left+(v.width-width)/2)+'px',top:(v.top+(v.height-height)/2)+'px',right:'auto'});
+    if(innerWidth>900)applyWindowLayout(preview,'preview');
+    clampWindow(preview);
+    const align=()=>{
+      if(preview.hidden||!target?.isConnected)return;
+      reveal(target,context,true);
+    };
+    align();requestAnimationFrame(align);
+    for(const img of $$('img',context))if(!img.complete)img.addEventListener('load',align,{once:true});
+    if(target)setNativeTarget(target,{scroll:false});
+    if(!step)$('[data-close-window]',preview).focus({preventScroll:true});
+  }
+
   bindFloatingWindow($('#gm-transcript-window'),'transcript');bindFloatingWindow($('#gm-model-preview'),'preview');renderTranscriptWindow();
-  const handleViewportChange=()=>{clampWindow($('#gm-transcript-window'));clampWindow($('#gm-model-preview'));trackSpotlight();const panel=currentExplorerPanel();if(panel)requestAnimationFrame(()=>drawCurrentRoute(panel));};addEventListener('resize',handleViewportChange);visualViewport?.addEventListener('resize',handleViewportChange);
+  const handleViewportChange=()=>{clampWindow($('#gm-transcript-window'));clampWindow($('#gm-model-preview'));trackSpotlight();requestAnimationFrame(()=>{if(inLesson())syncNativeSource({scroll:true});});};addEventListener('resize',handleViewportChange);visualViewport?.addEventListener('resize',handleViewportChange);
   function restoreNativeNoteSheet(){if(nativeNoteSheet&&nativeNoteAnchor.parentNode&&nativeNoteSheet.parentNode!==nativeNoteAnchor.parentNode)nativeNoteAnchor.parentNode.insertBefore(nativeNoteSheet,nativeNoteAnchor.nextSibling);}
   function removeExactGeneratedLine(value,line){return replaceExactGeneratedBlock(value,line);}
   function setNoteTransactionActive(active){const next=$('#gm-next-step');if(next){next.disabled=active;next.setAttribute('aria-busy',String(active));}shell.classList.toggle('is-note-typing',active);}
   function cancelNoteTyping({restore=false,reason='Learner input cancelled generated typing; the current edit was preserved.'}={}){if(!noteTyping)return;const current=noteTyping;clearInterval(current.timer);if(restore){current.field.value=current.before;state.notes[current.id]=current.before;}else state.notes[current.id]=current.field.value;current.field.classList.remove('gm-note-writing');noteTyping=null;setNoteTransactionActive(false);save();const audio=$('#gm-audio');if(audio)updateAudioState(audio);announce(reason);}
-  function completeGeneratedNote(id,field,before,line){const prefix=before.trim()?`${before.replace(/\n+$/,'')}\n`:'';field.value=`${prefix}${line}`;state.notes[id]=field.value;state.generatedNotes[id]=line;if(!state.noteRevealed.includes(id))state.noteRevealed.push(id);field.classList.remove('gm-note-writing');noteTyping=null;setNoteTransactionActive(false);save();updateAudioState($('#gm-audio'));announce(`${id} suggested line completed in the authentic note field.`);}
-  function typeSuggestedNote(id){const note=noteDefinitions.find(item=>item.id===id),field=$(`[data-curation-note="${id}"]`);if(!note||!field||!state.heardCues.includes(note.cue))return;if(noteTyping)cancelNoteTyping();const line=formatGeneratedContentPoints(note.check);if(hasExactGeneratedBlock(field.value,line)){state.generatedNotes[id]=line;if(!state.noteRevealed.includes(id))state.noteRevealed.push(id);save();updateAudioState($('#gm-audio'));announce(`${id} already contains the exact generated line; replay did not duplicate it.`);return;}const before=field.value;field.classList.add('gm-note-writing');field.focus({preventScroll:true});field.setSelectionRange(field.value.length,field.value.length);setNoteTransactionActive(true);const reveal=$(`[data-reveal-note="${id}"]`);if(reveal){reveal.disabled=true;reveal.textContent='正在寫入…';}if(reduceMotion){completeGeneratedNote(id,field,before,line);return;}let count=0;noteTyping={id,field,before,line,timer:null};noteTyping.timer=setInterval(()=>{if(!noteTyping||noteTyping.id!==id)return;count=Math.min(line.length,count+2);const prefix=before.trim()?`${before.replace(/\n+$/,'')}\n`:'';field.value=`${prefix}${line.slice(0,count)}`;field.setSelectionRange(field.value.length,field.value.length);field.scrollTop=field.scrollHeight;state.notes[id]=field.value;if(count>=line.length){clearInterval(noteTyping.timer);completeGeneratedNote(id,field,before,line);}},28);}
+  function completeGeneratedNote(id,field,before,line){const prefix=before?before+'\n':'';field.value=`${prefix}${line}`;state.notes[id]=field.value;state.generatedNotes[id]=line;if(!state.noteRevealed.includes(id))state.noteRevealed.push(id);field.classList.remove('gm-note-writing');noteTyping=null;setNoteTransactionActive(false);save();updateAudioState($('#gm-audio'));announce(`${id} suggested line completed in the authentic note field.`);}
+  function typeSuggestedNote(id){const note=noteDefinitions.find(item=>item.id===id),field=$(`[data-curation-note="${id}"]`);if(state.tab!=='listen'||!note||!field||!state.heardCues.includes(note.cue))return;if(noteTyping)cancelNoteTyping();const line=formatGeneratedContentPoints(note.check);if(hasExactGeneratedBlock(field.value,line)){state.generatedNotes[id]=line;if(!state.noteRevealed.includes(id))state.noteRevealed.push(id);save();updateAudioState($('#gm-audio'));announce(`${id} already contains the exact generated line; replay did not duplicate it.`);return;}const before=field.value;field.classList.add('gm-note-writing');field.focus({preventScroll:true});field.setSelectionRange(field.value.length,field.value.length);setNoteTransactionActive(true);const reveal=$(`[data-reveal-note="${id}"]`);if(reveal){reveal.disabled=true;reveal.textContent='正在寫入…';}if(reduceMotion){completeGeneratedNote(id,field,before,line);return;}let count=0;noteTyping={id,field,before,line,timer:null};noteTyping.timer=setInterval(()=>{if(!noteTyping||noteTyping.id!==id)return;count=Math.min(line.length,count+2);const prefix=before?before+'\n':'';field.value=`${prefix}${line.slice(0,count)}`;field.setSelectionRange(field.value.length,field.value.length);field.scrollTop=field.scrollHeight;state.notes[id]=field.value;if(count>=line.length){clearInterval(noteTyping.timer);completeGeneratedNote(id,field,before,line);}},28);}
   function prepareNativeNoteSheet(){
     if(!nativeNoteSheet)return;
-    for(const note of noteDefinitions){const field=$(`[data-note="3-${note.id}"]`,nativeNoteSheet);if(!field)continue;field.id=`gm-native-note-${note.id}`;field.dataset.curationNote=note.id;field.value=state.notes[note.id]||'';
+    for(const note of noteDefinitions){const field=$(`[data-note="3-${note.id}"]`,nativeNoteSheet);if(!field)continue;if(!('curationManual' in field.dataset))field.dataset.curationManual=field.value;field.id=`gm-native-note-${note.id}`;field.dataset.curationNote=note.id;field.value=state.notes[note.id]||'';
       const label=field.closest('label')||field.previousElementSibling;const labelId=`gm-native-note-label-${note.id}`;if(label){label.id=labelId;field.setAttribute('aria-labelledby',labelId);}else field.setAttribute('aria-label',note.label);
       let panel=$(`[data-note-card="${note.id}"]`,nativeNoteSheet);if(!panel){panel=document.createElement('div');panel.className='gm-native-evidence';panel.dataset.noteCard=note.id;panel.innerHTML=`<small>Evidence gate: 完成 cue ${note.cue+1}</small><button class="gm-btn" data-reveal-note="${note.id}" disabled>寫入建議筆記</button><div class="gm-note-check">${escape(formatGeneratedContentPoints(note.check))}</div>`;field.insertAdjacentElement('afterend',panel);}
-      if(!field.dataset.gmBound){field.dataset.gmBound='1';field.addEventListener('input',event=>{if(noteTyping?.id===note.id&&event.isTrusted)cancelNoteTyping();state.notes[note.id]=field.value;save();});field.addEventListener('focus',()=>shell.classList.add('is-native-note-focused'));field.addEventListener('blur',()=>shell.classList.remove('is-native-note-focused'));}
+      if(!field.dataset.gmBound){field.dataset.gmBound='1';field.addEventListener('input',event=>{if(!curationOpen){field.dataset.curationManual=field.value;return;}if(noteTyping?.id===note.id&&event.isTrusted)cancelNoteTyping();state.notes[note.id]=field.value;save();});field.addEventListener('focus',()=>shell.classList.add('is-native-note-focused'));field.addEventListener('blur',()=>shell.classList.remove('is-native-note-focused'));}
     }
   }
-  function listeningNotesProjected(){return stagePosition(state.tab)>stagePosition('listen');}
+  function listeningNotesProjected(){return false;}
   function syncProjectedListeningNotes(){
-    if(!nativeNoteSheet)return;
-    const projectAll=listeningNotesProjected();
-    for(const note of noteDefinitions){
-      const field=$(`[data-curation-note="${note.id}"]`),line=formatGeneratedContentPoints(note.check);if(!field)continue;
-      const saved=state.notes[note.id]||'';
-      if(projectAll){const prefix=saved.trim()&&!hasExactGeneratedBlock(saved,line)?`${saved.replace(/\n+$/,'')}\n`:'';field.value=hasExactGeneratedBlock(saved,line)?saved:`${prefix}${line}`;field.readOnly=true;field.dataset.projected='true';field.classList.add('gm-note-projected');}
-      else{field.value=saved;field.readOnly=false;delete field.dataset.projected;field.classList.remove('gm-note-projected');}
+    for(const {id} of noteDefinitions){
+      const field=$('[data-curation-note="'+id+'"]');
+      if(!field||noteTyping?.id===id)continue;
+      field.value=curationOpen?(state.notes[id]||''):(field.dataset.curationManual||'');
+      field.readOnly=state.tab!=='listen'&&curationOpen;
     }
   }
-  function mountNativeNoteSheet(){if(!nativeNoteSheet)return;prepareNativeNoteSheet();restoreNativeNoteSheet();nativeNoteSheet.hidden=false;if(state.tab==='listen'&&projectGeneratedNotesAt(listeningData.lastEnd))save();syncProjectedListeningNotes();const host=$('#gm-native-note-host');if(host)host.innerHTML='<p class="gm-native-host-note">筆記直接寫在中央原卷第 3 頁；此處不再複製 worksheet。</p>';}
-
+  function mountNativeNoteSheet(){if(!nativeNoteSheet)return;prepareNativeNoteSheet();restoreNativeNoteSheet();nativeNoteSheet.hidden=false;syncProjectedListeningNotes();const host=$('#gm-native-note-host');if(host)host.innerHTML='<p class="gm-native-host-note">筆記直接寫在中央原卷第 3 頁；此處不再複製 worksheet。</p>';}
   function contractBossNode(step){
     if(!step||step.kind==='route')return null;
     if(step.selector)return $(step.selector);
@@ -654,79 +912,242 @@
     const body=step.kind==='route'?`<div class="gm-contract-route-note"><strong>到原卷第 ${step.page} 頁辨認來源</strong><p>${escape(step.note)}</p><small>這一站不抽取 evidence；按「下一步」會自動回到 Ringo 電郵的下一句。</small></div>`:contractRecordsHtml(step);
     $('#gm-contracts').innerHTML=`<div class="gm-card gm-contract-card" data-contract-kind="${step.kind}" data-contract-id="${step.id}"><div class="gm-contract-progress"><strong>${state.contractIndex+1} / ${contractSteps.length}</strong><span><i style="width:${progress}%"></i></span><small>${progress}%</small></div><p class="gm-kicker">Chapter 1 · ${step.kind==='route'?'source route':'Ringo boss email'} · ${taskLabel}</p><div class="gm-contract-tags"><span class="${step.task?`task${step.task}`:''}">${taskLabel}</span><span>Type ${step.typeNumber}</span><span>${escape(step.decision)}</span></div><h3>${escape(step.kind==='route'?`${taskLabel}：前往${step.label}`:step.title)}</h3><blockquote class="gm-contract-excerpt">${escape(step.excerpt)}</blockquote><p class="gm-translation" lang="zh-Hant">${escape(step.translation||'')}</p>${body}<p class="gm-contract-rule">${step.kind==='route'?'Source route：只加任務標記，內容點留待逐句分類。':'按原文順序讀取：先辨認文體、讀者、指定內容與來源提示，再決定 Type 和 answer decision。'}</p></div>`;
   }
-
-  function explorerLayout(panel,mode){
-    panel.innerHTML=`<div class="gm-evidence-progress"><strong class="gm-unit-index"></strong><span><i></i></span><small class="gm-reviewed-count"></small></div><label class="gm-evidence-jump">跳至 Stage 4 步驟<select data-evidence-jump aria-label="跳至 Stage 4 步驟"></select></label><div class="gm-evidence-task-jump" aria-label="跳至任務的第一個 Data File 單位">${[8,9,10].map(task=>`<button type="button" class="task${task}" data-evidence-task="${task}">Task ${task}</button>`).join('')}</div><div class="gm-evidence-legend" aria-label="資料標記顏色"><span class="task8">青色＝Task A／8 可用內容</span><span class="task9">黃色＝Task B／9 可用內容</span><span class="task10">粉紅＝Task C／10 可用內容</span><span class="hint">綠色＝背景／來源路線</span><span class="reject">紅線＝不寫入</span></div><p class="gm-evidence-instruction">Stage 4 依任務需要閱讀六份完整 Fact File 來源，並在正確位置重讀三組相關 Podcast 筆記。每個內容點保留完整四項分析。</p><article class="gm-card gm-unit" tabindex="-1"></article>`;
-    panel.dataset.mode=mode;
-    renderExplorer(panel);
-  }
-  function currentUnit(){state.evidenceIndex=Math.max(0,Math.min(evidenceUnits.length-1,Number(state.evidenceIndex)||0));state.unitId=evidenceUnits[state.evidenceIndex].id;return {list:evidenceUnits,index:state.evidenceIndex,unit:evidenceUnits[state.evidenceIndex]};}
-  function restoreEvidenceScroll(top,page){if(state.tab!=='evidence'||sourcePage(evidenceUnits[state.evidenceIndex])!==page)return;const root=document.documentElement,previous=root.style.scrollBehavior;root.style.scrollBehavior='auto';window.scrollTo({top,behavior:'auto'});root.style.scrollBehavior=previous;}
-  function goEvidenceIndex(index,{focus=true}={}){const previousPage=sourcePage(evidenceUnits[state.evidenceIndex]),nextIndex=Math.max(0,Math.min(evidenceUnits.length-1,Number(index)||0)),nextPage=sourcePage(evidenceUnits[nextIndex]),stableScroll=previousPage===nextPage?window.scrollY:null;state.evidenceIndex=nextIndex;state.unitId=evidenceUnits[state.evidenceIndex].id;save();const panel=currentExplorerPanel();if(panel)renderExplorer(panel);if(stableScroll!=null)restoreEvidenceScroll(stableScroll,nextPage);if(focus)$('.gm-unit',panel)?.focus({preventScroll:true});announce(`Stage 4 step ${state.evidenceIndex+1} of ${evidenceUnits.length}.`);}
-  function taskPills(unit){return unit.tasks.length?unit.tasks.map(task=>`<span class="gm-pill task${task}">Task ${task}</span>`).join(''):'<span class="gm-pill">Route / context</span>';}
-  function bankTasks(unit){return BANKABLE.has(unit.decision)?unit.tasks.filter(task=>[8,9,10].includes(task)):[];}
-  function visibleBankIds(task){if(state.tab==='writing')return evidenceUnits.filter(unit=>bankTasks(unit).includes(task)).map(unit=>unit.id);if(state.tab!=='evidence')return state.bank[task].slice();const cutoff=state.evidenceIndex,completed=new Set(state.evidenceCompleted);return state.bank[task].filter(id=>completed.has(id)&&(evidenceIndexById.get(id)??Infinity)<=cutoff);}
-  function writingReached(step){return step.task===Number(state.writingTask)?step.index<=state.writingIndex:step.index<=state.writingPositions[step.task];}
-  function writingUsedSourceIds(task){return new Set(writingSteps.filter(step=>step.task===task&&step.kind==='source'&&writingReached(step)).map(step=>step.sourceId));}
-  function writingBankIds(task){const ids=visibleBankIds(task);if(state.tab==='writing')for(const step of writingSteps)if(step.task===task&&step.kind==='source'&&writingReached(step)&&!ids.includes(step.sourceId))ids.push(step.sourceId);return ids;}
-  function renderEvidenceRail(){
-    const host=$('#gm-rail-groups');if(!host)return;
-    host.innerHTML=[8,9,10].map(task=>{const ids=writingBankIds(task),used=writingUsedSourceIds(task),current=currentWritingStep(),projecting=state.tab==='writing';return `<details class="gm-rail-task task${task} ${projecting?'is-projected':''}" ${task===Number(state.writingTask)||state.tab==='evidence'?'open':''}><summary><span>Task ${task}</span><strong>${ids.length} 句</strong></summary><div>${ids.length?ids.map(id=>{const unit=unitById.get(id);if(!unit)return '';const projected=projecting&&!state.bank[task].includes(id);return `<article class="gm-rail-item ${projected?'is-projected':''} ${used.has(id)?'is-consumed':''} ${state.tab==='writing'&&current?.kind==='source'&&current.sourceId===id?'is-current':''}"><button type="button" data-open-unit="${id}"><span class="gm-rail-ink">${escape(unit.excerpt)}</span></button></article>`;}).join(''):'<p class="gm-empty">尚未加入證據</p>'}</div></details>`;}).join('');
-  }
-  function routeHtml(unit){const route=EVIDENCE_ROUTES.get(unit.id);if(!route)return '';return `<div class="gm-source-route ${routeGhostUnit===unit.id?'is-ghost':''}" data-route-unit="${unit.id}"><svg aria-hidden="true"><defs><marker id="gm-route-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z"></path></marker></defs><path class="gm-route-path" pathLength="1" marker-end="url(#gm-route-arrow)"></path></svg><button class="gm-route-callout" data-route-visit="${unit.id}"><span>Source route · exact audited destination</span><strong>第 ${route.page} 頁<br>${escape(route.label)}</strong></button></div>`;}
-  function drawCurrentRoute(panel){const route=$('.gm-source-route',panel),unitNode=$('.gm-unit',panel),source=$('.gm-excerpt',panel),callout=$('.gm-route-callout',panel);if(!route||!unitNode||!source||!callout)return;const root=unitNode.getBoundingClientRect(),from=source.getBoundingClientRect(),to=callout.getBoundingClientRect(),svg=$('svg',route),path=$('.gm-route-path',route);Object.assign(svg.style,{top:`${-route.offsetTop}px`,height:`${unitNode.scrollHeight}px`});svg.setAttribute('viewBox',`0 0 ${Math.max(1,root.width)} ${Math.max(1,unitNode.scrollHeight)}`);const x1=from.left-root.left+Math.min(from.width-18,Math.max(18,from.width*.72)),y1=from.bottom-root.top-4,x2=to.left-root.left+Math.min(to.width-22,Math.max(22,to.width*.3)),y2=to.top-root.top+4,curve=Math.max(35,(y2-y1)*.55);path.setAttribute('d',`M ${x1} ${y1} C ${x1} ${y1+curve}, ${x2} ${y2-curve}, ${x2} ${y2}`);route.classList.add(route.classList.contains('is-ghost')?'gm-route-ghost':'gm-route-drawing');if(!route.classList.contains('is-ghost'))afterMotion(path,'animationend',1000,()=>route.classList.remove('gm-route-drawing'));}
-  function hasEquivalentBankEvidence(task,unit){const normalized=normalizeEvidence(unit.excerpt);return state.bank[task].some(id=>id===unit.id||normalizeEvidence(unitById.get(id)?.excerpt)===normalized);}
-  function transferEvidenceUnit(unit){let changed=false;for(const task of bankTasks(unit))if(!hasEquivalentBankEvidence(task,unit)){state.bank[task].push(unit.id);changed=true;}if(changed){renderEvidenceRail();save();}}
-  function evidenceStepLabel(item){
-    if(item.kind==='podcast-review')return `Podcast · ${item.heading.replace(/^Podcast notes · /,'')}`;
-    if(item.kind==='audit')return 'Final Stage 4 evidence audit';
-    return `P${String(sourcePage(item)).padStart(2,'0')} · ${item.excerpt.slice(0,58)}${item.excerpt.length>58?'…':''}`;
-  }
-  function podcastReviewContent(unit){
-    const note=noteDefinitions.find(item=>item.id===unit.noteId);
-    return String(state.notes[unit.noteId]||state.generatedNotes[unit.noteId]||formatGeneratedContentPoints(note?.check||'')).trim();
-  }
-  function renderPodcastReview(unit){
-    const content=podcastReviewContent(unit),task=unit.tasks[0],note=noteDefinitions.find(item=>item.id===unit.noteId);
-    return `<p class="gm-evidence-source">Stage 4 · Podcast reading · 原卷第 3 頁</p><div class="gm-unit-meta"><span class="gm-pill task${task}">Task ${task}</span><span class="gm-pill">Stage 3 完整筆記</span></div><h3>${escape(note?.label||unit.heading)}</h3><p class="gm-evidence-result is-reference">重讀這組相關 Podcast 筆記，確認可用內容。</p><blockquote class="gm-excerpt gm-podcast-review-text">${escape(content).replace(/\n/g,'<br>')}</blockquote><div class="gm-decision"><strong>Stage 4 閱讀</strong><span>確認後按「下一步」。</span></div>`;
-  }
-  function renderStage4Audit(){
-    const sourceDone=sourceEvidenceUnits.filter(unit=>state.evidenceCompleted.includes(unit.id)).length,reviews=evidenceUnits.filter(unit=>unit.kind==='podcast-review'),reviewDone=reviews.filter(unit=>state.evidenceCompleted.includes(unit.id)).length;
-    return `<p class="gm-evidence-source">Stage 4 · final check</p><div class="gm-unit-meta"><span class="gm-pill task8">Task 8</span><span class="gm-pill task9">Task 9</span><span class="gm-pill task10">Task 10</span></div><h3>${escape(stage4Audit.heading)}</h3><p class="gm-evidence-result is-reference">完成前核對：六份來源已完整閱讀，三組相關 Podcast 筆記已在正確位置重讀。</p><ul class="gm-listen-map"><li>Data File 內容：${sourceDone}/${sourceEvidenceUnits.length} 已完成</li><li>Podcast 筆記：${reviewDone}/${reviews.length} 已完成</li><li>Task 8 證據：${state.bank[8].length}/18</li><li>Task 9 證據：${state.bank[9].length}/19</li><li>Task 10 證據：${state.bank[10].length}/26</li></ul><div class="gm-decision"><strong>Final check</strong><span>如有未完成步驟，系統會帶你返回補完。</span></div>`;
-  }
-  function renderExplorer(panel){
-    const {list,index,unit}=currentUnit(panel);
-    const completed=new Set(state.evidenceCompleted),progress=Math.round(completed.size/list.length*100),tasks=bankTasks(unit),page=sourcePage(unit);
-    $('.gm-unit-index',panel).textContent=`${index+1} / ${list.length}`;
-    $('.gm-evidence-progress i',panel).style.width=`${progress}%`;$('.gm-reviewed-count',panel).textContent=`${completed.size} 已完成`;
-    const jump=$('[data-evidence-jump]',panel);if(jump.options.length!==list.length)jump.innerHTML=list.map((item,itemIndex)=>`<option value="${itemIndex}" data-unit-id="${item.id}">${itemIndex+1}. ${escape(evidenceStepLabel(item))}</option>`).join('');jump.value=String(index);
-    if(routeGhostUnit&&routeGhostUnit!==unit.id)routeGhostUnit=null;
-    const unitNode=$('.gm-unit',panel);unitNode.classList.remove('is-entering','has-stamp');
-    if(unit.kind==='podcast-review')unitNode.innerHTML=renderPodcastReview(unit);
-    else if(unit.kind==='audit')unitNode.innerHTML=renderStage4Audit();
-    else{
-    const cue=unit.audioCue?`<button class="gm-pill" data-seek-unit="${unit.audioCue.index}">🎧 ${formatTime(unit.audioCue.start)} · cue ${unit.audioCue.index+1}</button>`:'';
-    const analysisRows=ANALYSIS_FIELDS.map(([key,label])=>{const value=unit.prompts?.[key];return `<div class="gm-prompt" data-analysis-field="${key}"><h4>${label}</h4><p>${escape(typeof value==='string'&&value.trim()?value:'原稿此欄缺失；系統沒有自行補寫。')}</p></div>`;}).join('');
-    const decisionUi=`<div class="gm-decision"><strong>${escape(unit.decision)}</strong><span>${escape(unit.type)}</span></div><div class="gm-analysis-fidelity"><strong>完整原稿分析 · ${ANALYSIS_FIELDS.length}/4</strong></div><div class="gm-prompt-list">${analysisRows}</div>`;
-    const excerpt=unit.decision==='不寫入答案'?`<span class="gm-rejected-exact">${escape(unit.excerpt)}</span>`:escape(unit.excerpt),result=tasks.length?`按「下一步」會自動收入 ${tasks.map(task=>`Task ${task}`).join(' + ')} 證據庫。`:`${escape(unit.decision)}：這項只保留閱讀／判斷功能，不會進入證據庫。`;
-    unitNode.innerHTML=`<p class="gm-evidence-source">Data File 第 ${page} 頁 · ${escape(unit.part)} · ${escape(unit.section)}</p><div class="gm-unit-meta"><span class="gm-pill">Type ${unit.typeNumber}</span>${taskPills(unit)}${cue}</div><h3>${escape(unit.heading)}</h3><blockquote class="gm-excerpt">${excerpt}</blockquote>${unit.translation?`<p class="gm-translation" lang="zh-Hant">${escape(unit.translation)}</p>`:''}${decisionUi}<p class="gm-evidence-result ${tasks.length?'is-bankable':'is-reference'}">${result}</p>${routeHtml(unit)}`;
+  function currentExplorerPanel(){return $("#gm-evidence");}
+  const paper=$('#reader'),dock=$('.gm-dock-body'),rail=$('.gm-evidence-rail');
+  const recordingPanel=document.createElement('section');
+  recordingPanel.className='decision-sheet';recordingPanel.hidden=true;paper.append(recordingPanel);
+  const inLesson=()=>curationOpen&&['evidence','writing'].includes(state.tab);
+  const hasPlayed=r=>state.reviewedAudio.includes(r.id)||r.turns.every(t=>state.playedCues.includes(parseInt(t.cue.slice(1),10)-1));
+  const locator=r=>r.kind==='podcast-review'?`Podcast · ${formatTime(r.start)}–${formatTime(r.end)}`:r.kind==='audit'?'逐句取證':`DF${r.page} · ${r.id}`;
+  const evidenceStepLabel=r=>`${locator(r)} · ${r.label}`;
+  const statusAudio=r=>state.reviewedAudio.includes(r.id)?'本段已核聽':hasPlayed(r)?'已在第 3 章聽過':'尚待核聽';
+  const playbackBtn=r=>`<button class="gm-btn replay-clip" type="button" data-review-play="${r.id}">▶ 聽原聲 · ${formatTime(r.start)}</button> <span data-review-status="${r.id}" role="status">${statusAudio(r)}</span>`;
+  let reviewPlay=null,observedFrom=Infinity,restoringAudio=false,restoreToken=0;
+  function stopReview(completed=false){
+    if(!reviewPlay)return;
+    const {audio,point,rate,review,button,bank}=reviewPlay;
+    reviewPlay=null;restoringAudio=true;const token=++restoreToken;
+    audio.pause();audio.playbackRate=rate;
+    lastAudioTime=point;audio.currentTime=point;
+    const reset=()=>{if(token===restoreToken)restoringAudio=false;};
+    audio.addEventListener('seeked',reset,{once:true});setTimeout(reset,350);
+    button.textContent='▶ 聽原聲 · '+formatTime(review.start);
+    if(completed&&bank&&!state.reviewedAudio.includes(review.id)){state.reviewedAudio.push(review.id);save();}
+    for(const node of $$('[data-review-status]'))node.textContent=statusAudio(readingFor(node.dataset.reviewStatus));
+    if(completed&&bank&&state.tab==='evidence'){
+      $('#decision-outcome').textContent=outcome(review);
+      updateController();announce('已聽完整段。核對後按下一步。');
     }
-    renderEvidenceRail();refreshNativeMarks();updateController();syncNativeSource({scroll:true});requestAnimationFrame(()=>{drawCurrentRoute(panel);trackSpotlight();});
+  }
+  function checkReview(audio){
+    const job=reviewPlay;
+    if(!job||audio.seeking||audio.paused)return;
+    const now=audio.currentTime;
+    if(now<job.start-.12||now>job.last+1.6)job.valid=false;
+    job.last=now;
+    if(now>=job.end-.01){
+      const part=job.review.spans[++job.part];
+      if(!part){stopReview(job.valid);return;}
+      job.start=job.last=part.start;
+      job.end=part.end;
+      audio.currentTime=part.start;
+    }
+  }
+  function replayReview(button){
+    const same=reviewPlay?.button===button;stopReview();
+    if(same)return;
+    const review=readingFor(button.dataset.reviewPlay),audio=$('#gm-audio');
+    const {start,end}=review.spans[0];
+    const job={part:0,audio,review,button,bank:state.tab==='evidence'&&state.unitId===review.id,point:state.listenTime??lastAudioTime,rate:audio.playbackRate,valid:true,start,end,last:start};
+    reviewPlay=job;button.textContent='■ 停止重聽';
+    const fail=()=>{
+      if(reviewPlay!==job)return;
+      stopReview();for(const el of $$('[data-review-status]'))el.textContent='未能播放，請檢查連線後重試。';
+    };
+    const follow=()=>{
+      if(reviewPlay!==job)return;
+      checkReview(audio);
+      if(reviewPlay===job)requestAnimationFrame(follow);
+    };
+    try{
+      audio.currentTime=start;audio.playbackRate=state.playbackRate;
+      audio.play().then(follow,fail);
+    }catch{fail();}
+  }
+  function recordingContent(r,reference=null,uses=new Set()){
+    const heading=noteDefinitions.find(n=>n.id===r.noteId).label;
+    const notes=state.notes[r.noteId]||'',gen=state.generatedNotes[r.noteId]||'';
+    const personal=gen?removeExactGeneratedLine(notes,gen):notes;
+    const transcript=r.turns.map(t=>{
+      const current=t.ids.includes(reference),used=t.ids.some(id=>uses.has(id));
+      return `<div class="talk-row"><b>${escape(t.speaker)} · ${formatTime(t.start)}</b><span lang="en" data-turn="${t.ids.join(' ')}" class="${current?'focus-copy':''} ${used?'navy-use':''}" ${current?'data-preview-ink="'+full(reference)+'"':''}>${escape(t.text)}</span></div>`;
+    }).join('');
+    const marked=reference&&uses.has(reference);
+    const generated=gen&&hasExactGeneratedBlock(notes,gen)&&gen.split('\n').includes(r.note);
+    return `<section class="record-detail"><p class="topic">${escape(heading)} · ${r.id}</p><h2>${escape(r.title)}</h2>
+      <div class="clip-bar">${playbackBtn(r)}</div>${transcript}
+      <section class="reference-line"><b>${generated?'第 3 章建議筆記':'示範筆記 · 沒有改動你的筆記'}</b>
+      <p lang="en" class="${generated?'gm-note-mirror':''} ${marked&&generated?'navy-use':''}">${escape(r.note)}</p></section>
+      <details class="personal"><summary>我的筆記 · ${personal.trim()?'查看原文':'未有獨立筆記'}</summary><p>${escape(personal||'可在第 3 章記下自己的說法。')}</p></details></section>`;
+  }
+  const fieldsHTML=(unit,fields=ANALYSIS_FIELDS)=>fields.map(([key,title],i)=>`<section class="teaching-field" data-analysis-field="${key}"><h4>0${i+1}　${title}</h4><p>${escape(unit.prompts[key])}</p></section>`).join('');
+  function outcome(unit){
+    if(unit.kind==='podcast-review'&&!hasPlayed(unit))return '先聽原聲再核對。未聽完可先前往下一步，本項會保留為待辦。';
+    const rows=admits(unit);
+    if(!rows.length)return unit.reject?'剔除 · 不收入證據庫':'只作理解、指引或補充 · 不另計一點';
+    return '核對後收入 '+[...new Set(rows.map(g=>'Task '+g.task))].join('、')+' · '+rows.map(g=>g.text).join(' / ');
+  }
+  function showAudit(){
+    const total=sourceEvidenceUnits.length,done=new Set(state.evidenceCompleted);
+    const gaps=evidenceUnits.slice(0,-1).filter(u=>!done.has(u.id));
+    const printed=sourceEvidenceUnits.filter(u=>done.has(u.id)).length;
+    const spoken=voice.reviews.filter(u=>done.has(u.id)).length;
+    const counts=`原卷 ${printed} / ${total}　錄音 ${spoken} / ${voice.reviews.length}`;
+    recordingPanel.innerHTML=`<p class="topic">2019 B2　/　04</p><h2>${gaps.length?'還有 '+gaps.length+' 項待核對':'所有資料已核對'}</h2><p>${counts}</p>
+      ${[8,9,10].map(t=>`<p>Task ${t}　已收入 ${state.bank[t].length} / ${groups.filter(g=>g.task===t).length} 項資料</p>`).join('')}
+      ${gaps.map(u=>`<button class="gap" data-at="${u.index}">${u.index+1} · ${escape(evidenceStepLabel(u))}　${escape(u.excerpt)}</button>`).join('')}`;
+    return `<h3>取證總結</h3><p>${counts}</p><p>${gaps.length?'按下一步返回第一個未完成項目。也可以從上方預覽第 5 章，進度會分開保存。':'按下一步完成本章，進入三篇寫作。'}</p>`;
+  }
+  function comparisonHTML(unit){
+    const links=unit.printedIds.map(id=>[id,stepForCode.get(id)]).filter(([,source])=>source?.index<unit.index);
+    return links.length?`<aside class="compare"><h3>與已讀資料比對</h3>${links.map(([id,u])=>`<button type="button" data-compare="${id}"><b>${locator(u)}</b> ${escape(u.excerpt)}</button>`).join('')}</aside>`:'';
+  }
+  function renderEvidence(){
+    const panel=$('#gm-evidence'),unit=currentUnit().unit;
+    recordingPanel.hidden=unit.kind==='source';
+    $$('.paper-page',paper).forEach(p=>p.classList.toggle('paper-here',unit.kind==='source'&&p.id==='page-'+unit.page));
+    const audio=unit.kind==='podcast-review';
+    if(audio)recordingPanel.innerHTML=recordingContent(unit)+comparisonHTML(unit);
+    const original=unit.ids.map(u=>unitById.get(full(u))).filter(Boolean);
+    const note=original.length?`<details class="archive"><summary>查閱原有批註 · ${original.length}</summary><small>教師備查，部分批註包括稍後才會讀到的資料。</small>${original.map(u=>`<article><b>${short(u.id)} · ${escape(u.excerpt)}</b>${ANALYSIS_FIELDS.map(([k,title])=>`<p><b>${title}</b>　${escape(u.prompts[k])}</p>`).join('')}</article>`).join('')}</details>`:'';
+    const core=unit.kind==='audit'?showAudit():`<div class="gm-unit" data-reading="${unit.id}"><div class="meta-line">${taskPills(unit)}<span>類型 ${unit.typeNumber}</span>${unit.category?'':' · 錄音'}</div>
+      <h3>${escape(unit.label)}</h3><blockquote lang="en">${escape(unit.excerpt)}</blockquote>
+      <strong>${escape(unit.decision)}</strong>${unit.ids.includes('U0182')?'<button class="gm-btn" data-plan>查看本頁舞台平面圖</button>':''}
+      ${fieldsHTML(unit)}<p id="decision-outcome">${escape(outcome(unit))}</p>${note}</div>`;
+    mountCard(panel,core);
+    if(unit.kind!=='source')paper.scrollTop=0;
+    syncCategoryMarks();refreshNativeMarks();
+  }
+  function goEvidenceIndex(index){
+    leaveStep();state.evidenceIndex=Math.max(0,Math.min(index,evidenceUnits.length-1));
+    const {unit}=currentUnit();
+    renderEvidence();renderEvidenceRail();save();updateController();focusReading(true);
+    announce(evidenceStepLabel(unit)+' '+unit.excerpt);
+  }
+  function refreshNativeMarks(){
+    const reading=state.tab==='evidence',cutoff=reading?state.evidenceIndex:state.tab==='writing'?Infinity:-1;
+    for(const u of sourceEvidenceUnits){
+      const reached=u.index<=cutoff,here=reading&&u.index===cutoff;
+      const rejected=u.rejectAt?cutoff>=evidenceIndexById.get(u.rejectAt):!!u.reject;
+      for(const target of anchored.get(u.id)){
+        target.setAttribute('data-ink',reached?String(u.typeNumber):'');
+        target.classList.toggle('focus-copy',here);
+        target.classList.toggle('paper-strike',reached&&rejected);
+        if(target===anchored.get(u.id)[0]){
+          if(reading){target.tabIndex=0;target.setAttribute('role','button');target.setAttribute('aria-label',u.excerpt);}
+          else{target.removeAttribute('tabindex');target.removeAttribute('role');}
+        }
+      }
+      for(const code of u.redParts||[])for(const n of $$('[data-print-ids~="'+code+'"]',paper))n.classList.toggle('paper-strike',reached);
+    }
+  }
+  function focusReading(scroll){
+    const {unit}=currentUnit();
+    const el=unit.kind==='source'?anchored.get(unit.id)[0]:$('h2',recordingPanel);
+    setNativeTarget(el,{scroll:false});
+    if(scroll)reveal(el,paper);
+    trackSpotlight();
+  }
+
+  function currentUnit(){state.evidenceIndex=Math.max(0,Math.min(evidenceUnits.length-1,Number(state.evidenceIndex)||0));state.unitId=evidenceUnits[state.evidenceIndex].id;return {list:evidenceUnits,index:state.evidenceIndex,unit:evidenceUnits[state.evidenceIndex]};}
+  function taskPills(unit){return unit.tasks.length?unit.tasks.map(task=>`<span class="gm-pill task${task}">Task ${task}</span>`).join(''):'<span class="gm-pill">Route / context</span>';}
+  const writingEvents=()=>state.tab!=='writing'?[]:state.useEvents.map(id=>writeById.get(id)).filter(s=>s&&s.index<=state.writingPositions[s.task]);
+  const kindTitle={fact:'寫作證據',instruction:'任務要求',context:'判斷依據',excluded:'不採用'};
+  function renderEvidenceRail(){
+    if(!inLesson())return;
+    const isWriting=state.tab==='writing',step=isWriting?currentWritingStep():null;
+    const used=new Set(writingEvents().map(s=>s.ref.group).filter(Boolean));
+    const active=step?.kind==='source'?step.ref:null;
+    const oldY=rail.scrollTop;
+    const seen=groups.filter(g=>isWriting||g.origin.index<state.evidenceIndex&&state.bank[g.task].includes(full(g.key)));
+    const rows=[8,9,10].map(t=>{
+      const facts=seen.filter(g=>g.task===t);
+      const entries=facts.map(g=>{
+        const earned=state.bank[t].includes(full(g.key)),current=g===active?.group;
+        const row=current?active:g.rows[0],ref=row.step;
+        const label=locator(ref);
+        const status=used.has(g)?'範文已用':earned?'已收入':'範文示例';
+        return `<button class="gm-rail-item ${used.has(g)?'is-consumed':''} ${current?'is-current':''}" data-bank-id="${g.key}" data-bank-task="${t}" data-open-unit="${full(row.id)}">
+          <strong>${escape(label)} · ${status}</strong><span class="gm-rail-ink" lang="en">${escape(g.text)}</span></button>`;
+      }).join('');
+      const other=isWriting?writing.bank.filter(r=>r.task===t&&r.kind!=='fact'):[];
+      const excluded=other.length?`<details class="side-notes" ${active?.task===t&&!active.group?'open':''}><summary>指示與取捨 · 不計入證據</summary>
+        ${other.map(r=>`<button class="other-row ${active?.id===r.id?'is-current':''}" data-open-unit="${full(r.id)}" data-bank-task="${t}"><b>${kindTitle[r.kind]}</b> ${escape(r.text)}</button>`).join('')}</details>`:'';
+      return `<section class="gm-rail-task task${t}"><h3>Task ${letter(t)} · ${t}　${facts.length}</h3>${entries||'<p>核對後在此收錄</p>'}${excluded}</section>`;
+    }).join('');
+    rail.innerHTML=`<h2>${isWriting?'範文取證':'我的證據庫'}</h2><p>${isWriting?'紅線標示範文已用的資料。「示例」表示尚未在第 4 章收錄。':'按下一步確認取證。點選資料可返回原句。'}</p><div id="gm-rail-groups">${rows}</div>`;
+    rail.scrollTop=oldY;
+    reveal($('.is-current',rail),rail);
+  }
+  let flight=null;
+  function cancelFlight(){
+    if(!flight)return;
+    flight.cancelled=true;flight.cancel();flight=null;
+    $('#gm-next-step').disabled=false;
+  }
+  async function fly(unit,newRows){
+    if(!newRows.length||reduceMotion||!Element.prototype.animate)return;
+    const from=currentNativeTarget?.getBoundingClientRect();
+    const to=($('.gm-rail-task.task'+newRows[0].task+' h3',rail)||rail).getBoundingClientRect();
+    const fallback=$('[data-toggle-bank]').getBoundingClientRect();
+    const destination=to.width&&to.bottom<innerHeight&&to.top>0?to:fallback.width?fallback:rail.getBoundingClientRect();
+    if(!from||!destination.width)return;
+    const card=document.createElement('div');card.className='quote-flight';
+    card.textContent=newRows.map(g=>g.text).join(' · ');document.body.append(card);
+    const anim=card.animate([{transform:`translate(${from.left}px,${from.top}px)`},{transform:`translate(${destination.left}px,${destination.top}px) scale(.4)`,opacity:.2}],{duration:460,easing:'cubic-bezier(.2,.75,.25,1)'});
+    const token=flight={cancel:()=>anim.cancel(),cancelled:false};
+    $('#gm-next-step').disabled=true;
+    await Promise.race([anim.finished.catch(()=>{}),new Promise(resolve=>setTimeout(resolve,700))]);
+    card.remove();
+    if(flight===token){flight=null;$('#gm-next-step').disabled=false;}
+    return token.cancelled;
+  }
+  async function nextReading(){
+    if(flight)return;
+    const {unit,index}=currentUnit();
+    if(unit.kind==='audit'){
+      const missing=evidenceUnits.slice(0,-1).find(u=>!state.evidenceCompleted.includes(u.id));
+      if(missing){goEvidenceIndex(missing.index);return;}
+    }
+    const available=unit.kind!=='podcast-review'||hasPlayed(unit);
+    const rows=available?admits(unit).filter(g=>!state.bank[g.task].includes(full(g.key))):[];
+    if(rows.length&&await fly(unit,rows))return;
+    if(state.tab!=='evidence'||state.unitId!==unit.id)return;
+    if(available&&!state.evidenceCompleted.includes(unit.id))state.evidenceCompleted.push(unit.id);
+    rebuildBank(state);
+    if(index===evidenceUnits.length-1){completeTab('evidence');setTab('writing');return;}
+    goEvidenceIndex(index+1);
+    if(rows.length){
+      const row=$('[data-bank-id="'+rows.at(-1).key+'"]',rail);
+      reveal(row,rail);
+      announce('已收入 '+rows.map(g=>g.text).join('、')+'。'+evidenceStepLabel(currentUnit().unit));
+    }
+    if(!available)announce('上段尚未核聽，未計作已完成。');
   }
 
   let playbackCue=null,playbackGuide=null,lastAudioTime=0,audioStopLock=false;
   function listeningJumpOptions(){return `<optgroup label="引導停頓">${listeningGuideSteps.map(step=>`<option value="${step.index}" ${step.index===state.listenIndex?'selected':''}>${step.index+1}. ${escape(step.title)}</option>`).join('')}</optgroup><optgroup label="逐句錄音稿">${listeningTranscriptSteps.map(step=>`<option value="${step.index}" ${step.index===state.listenIndex?'selected':''}>${step.index+1}. Cue ${step.cue+1} · ${escape(listeningData.cues[step.cue].speaker)}</option>`).join('')}</optgroup>`;}
   function listeningTeachingHtml(step){
     if(step.kind==='guide'){const cue=listeningData.cues[step.cue],done=state.listenCompleted.includes(step.id),note=step.noteId?noteDefinitions.find(item=>item.id===step.noteId):null;return `<p class="gm-listen-source">${formatTime(step.from)}–${formatTime(step.end)} · ${escape(cue.speaker)}</p><h3>${escape(step.title)}</h3><p class="gm-listen-lead">${escape(step.lead)}</p><blockquote class="gm-listen-quote">${escape(cue.text)}</blockquote><div class="gm-listen-decision ${note&&['brighthouse','cinema-home','film-budget'].includes(note.id)?'is-task':'is-noise'}"><strong>${escape(step.taskLabel)}</strong><span>${done?'已完整播放至指定句末；可以前往下一步。':'按「播放至停頓點」，系統會由上一個答案終點連續播放並在這句句末停止。'}</span></div>${note?`<p class="gm-listen-field">寫入原卷欄位：<strong>${escape(note.label)}</strong></p>`:'<p class="gm-listen-field"><strong>內容筆記完成。</strong> 下一步開始逐句核對整份錄音稿。</p>'}`;}
-    const cue=listeningData.cues[step.cue],labels=step.teaching.length?step.teaching.slice(0,3).map(item=>`<li>${escape(item.id)} · Type ${item.typeNumber} · ${escape(item.decision)}${item.tasks.length?` · Task ${item.tasks.join('/')}`:''}</li>`).join(''):'<li>未映射為作文證據；仍屬完整錄音稿的一部分。</li>',taskPills=step.tasks.map(task=>`<span class="gm-pill task${task}">Task ${task}</span>`).join('');return `<p class="gm-listen-source">${formatTime(cue.start)}–${formatTime(cue.end)} · ${escape(cue.speaker)} · Cue ${cue.index+1}/107</p><h3>${escape(step.title)}</h3><blockquote class="gm-listen-quote ${step.rejected?'is-rejected':''}">${escape(cue.text)}</blockquote>${cueTranslations.has(step.cue)?`<p class="gm-listen-translation" lang="zh-Hant">${escape(cueTranslations.get(step.cue).join('／'))}</p>`:''}<div class="gm-listen-pills">${taskPills||'<span class="gm-pill">Route / context / noise</span>'}</div><ul class="gm-listen-map">${labels}</ul><p class="gm-listen-rule">逐句確認這句的任務歸屬和 answer decision；紅線只在 canonical decision 為「不寫入答案」時出現。</p>`;
+    const cue=listeningData.cues[step.cue],labels=step.teaching.length?step.teaching.slice(0,3).map(item=>`<li>${escape(item.id)} · Type ${item.typeNumber} · ${escape(item.decision)}${item.tasks.length?` · Task ${item.tasks.join('/')}`:''}</li>`).join(''):'<li>未映射為作文證據；仍屬完整錄音稿的一部分。</li>',taskPills=step.tasks.map(task=>`<span class="gm-pill task${task}">Task ${task}</span>`).join('');return `<p class="gm-listen-source">${formatTime(cue.start)}–${formatTime(cue.end)} · ${escape(cue.speaker)} · Cue ${cue.index+1}/107</p><h3>${escape(step.title)}</h3><blockquote class="gm-listen-quote ${step.rejected?'is-rejected':''}">${transcriptHTML(cue)}</blockquote>${cueTranslations.has(step.cue)?`<p class="gm-listen-translation" lang="zh-Hant">${escape(cueTranslations.get(step.cue).join('／'))}</p>`:''}<div class="gm-listen-pills">${taskPills||'<span class="gm-pill">Route / context / noise</span>'}</div><ul class="gm-listen-map">${labels}</ul><p class="gm-listen-rule">逐句確認這句的任務歸屬和 answer decision；紅線只在 canonical decision 為「不寫入答案」時出現。</p>`;
   }
   function renderListeningStep({scrollTranscript=false}={}){const step=currentListeningStep(),card=$('[data-listening-card]');if(card)card.innerHTML=`<div class="gm-listen-progress"><strong>${step.index+1} / ${LISTEN_STEP_COUNT}</strong><span><i style="width:${(step.index+1)/LISTEN_STEP_COUNT*100}%"></i></span><small>${LISTEN_GUIDE_COUNT} guided + ${listeningData.cueCount} transcript</small></div><label class="gm-listen-jump">跳至 Stage 3 步驟<select data-listening-jump>${listeningJumpOptions()}</select></label><article class="gm-card gm-listen-card" tabindex="-1"><p class="gm-kicker">Chapter 3 · ${step.kind==='guide'?'guided answer stop':'sentence-by-sentence transcript review'}</p>${listeningTeachingHtml(step)}</article>`;const jump=$('[data-listening-jump]');jump?.addEventListener('change',event=>goListeningStep(Number(event.target.value),{focusTranscript:true}));syncListeningMarks({scrollCurrent:scrollTranscript});updateController();syncNativeSource({scroll:true});requestAnimationFrame(trackSpotlight);}
-  function goListeningStep(index,{focusTranscript=false}={}){if(noteTyping)cancelNoteTyping();const audio=$('#gm-audio');audio?.pause();playbackCue=null;playbackGuide=null;state.listenIndex=Math.max(0,Math.min(LISTEN_STEP_COUNT-1,index));const step=currentListeningStep(),time=step.kind==='guide'?step.from:listeningData.cues[step.cue].start;if(audio){audio.currentTime=time;lastAudioTime=time;updateAudioState(audio);}save();renderListeningStep({scrollTranscript:focusTranscript});announce(`Stage 3 step ${state.listenIndex+1} of ${LISTEN_STEP_COUNT}: ${step.title}.`);}
+  function goListeningStep(index,{focusTranscript=false}={}){if(noteTyping)cancelNoteTyping();const audio=$('#gm-audio');audio?.pause();playbackCue=null;playbackGuide=null;state.listenIndex=Math.max(0,Math.min(LISTEN_STEP_COUNT-1,index));const step=currentListeningStep(),time=step.kind==='guide'?step.from:listeningData.cues[step.cue].start;if(audio){audio.currentTime=time;state.listenTime=lastAudioTime=time;updateAudioState(audio);}save();renderListeningStep({scrollTranscript:focusTranscript});announce(`Stage 3 step ${state.listenIndex+1} of ${LISTEN_STEP_COUNT}: ${step.title}.`);}
   function renderListening(){
     restoreNativeNoteSheet();
     $('#gm-listen').innerHTML=`<div class="gm-listening-player-bar"><audio id="gm-audio" preload="metadata" crossorigin="anonymous" src="${escape(listeningData.audioUrl)}"></audio><div class="gm-player" aria-label="Authentic recording controls"><button class="gm-icon-btn" data-audio-play aria-label="播放目前步驟">▶</button><button class="gm-btn" data-toggle-pins aria-pressed="false">停頓點</button><label class="gm-player-timeline"><span class="gm-live">錄音進度</span><input type="range" data-audio-seek min="0" max="${listeningData.lastEnd}" step="0.1" value="0"><span class="gm-cue-pins" hidden>${listeningData.cues.map(cue=>`<button type="button" data-pin-cue="${cue.index}" style="--pin:${cue.start/listeningData.lastEnd*100}%" aria-label="Cue ${cue.index+1} · ${formatTime(cue.start)}"></button>`).join('')}</span></label><output class="gm-player-time">0:00 / ${formatTime(listeningData.lastEnd)}</output><label>速度 <select data-audio-rate aria-label="播放速度">${[.5,.75,1,1.25,1.5,1.75,2].map(rate=>`<option value="${rate}" ${rate===state.playbackRate?'selected':''}>${rate}×</option>`).join('')}</select></label><button class="gm-btn" data-open-transcript>完整錄音稿</button></div><div class="gm-now"><strong>Current audio</strong><p>錄音尚未開始。</p></div></div><div data-listening-card></div><div id="gm-native-note-host" class="gm-native-host-note">筆記直接寫在中央原卷第 3 頁；此處不複製 worksheet。</div>`;
     mountNativeNoteSheet();
-    const audio=$('#gm-audio');playbackCue=null;playbackGuide=null;const step=currentListeningStep(),initialTime=step.kind==='guide'?step.from:listeningData.cues[step.cue].start;lastAudioTime=initialTime;audio.currentTime=initialTime;audio.playbackRate=state.playbackRate;
+    const audio=$('#gm-audio');playbackCue=null;playbackGuide=null;const step=currentListeningStep(),initialTime=state.listenTime??(step.kind==='guide'?step.from:listeningData.cues[step.cue].start);lastAudioTime=initialTime;audio.currentTime=initialTime;audio.playbackRate=state.playbackRate;
     for(const event of ['timeupdate','seeking','seeked','loadedmetadata','ended','play','pause'])audio.addEventListener(event,eventObject=>handleAudioEvent(eventObject,audio));
     $$('[data-pin-cue]').forEach(button=>button.addEventListener('click',()=>playCue(Number(button.dataset.pinCue))));
     $('[data-audio-play]').addEventListener('click',()=>{if(!audio.paused){audio.pause();return;}const activeStep=currentListeningStep();if(activeStep.kind==='guide')playListeningGuide(activeStep);else playCue(activeStep.cue);});
@@ -737,8 +1158,8 @@
     renderListeningStep();if(state.tab==='listen'&&state.transcriptOpen)openTranscriptWindow();else $('#gm-transcript-window').hidden=true;
     updateAudioState(audio);
   }
-  function playListeningGuide(step){const audio=$('#gm-audio');if(!audio||step.kind!=='guide')return;playbackCue=null;playbackGuide=step;audioStopLock=false;audio.currentTime=step.from;lastAudioTime=step.from;updateAudioState(audio);audio.play().catch(()=>{playbackGuide=null;announce('錄音未能播放；請再按一次播放。');});announce(`Playing guided range to cue ${step.cue+1}: ${step.title}.`);}
-  function playCue(index){const audio=$('#gm-audio'),cue=listeningData.cues[index];if(!audio||!cue)return;playbackGuide=null;playbackCue=index;audioStopLock=false;audio.currentTime=cue.start;lastAudioTime=cue.start;updateAudioState(audio);audio.play().catch(()=>{playbackCue=null;announce('錄音未能播放；請再按一次播放。');});announce(`Playing cue ${cue.index+1}: ${cue.text}`);}
+  function playListeningGuide(step){const audio=$('#gm-audio');if(!audio||step.kind!=='guide')return;playbackCue=null;playbackGuide=step;audioStopLock=false;const resume=audio.currentTime>step.from&&audio.currentTime<step.end-.15?audio.currentTime:step.from;audio.currentTime=resume;lastAudioTime=resume;updateAudioState(audio);audio.play().catch(()=>{playbackGuide=null;announce('錄音未能播放；請再按一次播放。');});announce(`Playing guided range to cue ${step.cue+1}: ${step.title}.`);}
+  function playCue(index){const audio=$('#gm-audio'),cue=listeningData.cues[index];if(!audio||!cue)return;playbackGuide=null;playbackCue=index;audioStopLock=false;audio.currentTime=cue.start;state.listenTime=lastAudioTime=cue.start;updateAudioState(audio);audio.play().catch(()=>{playbackCue=null;announce('錄音未能播放；請再按一次播放。');});announce(`Playing cue ${cue.index+1}: ${cue.text}`);}
   function markHeardRange(from,end){for(const cue of listeningData.cues)if(cue.end>from-.06&&cue.end<=end+.06&&!state.heardCues.includes(cue.index))state.heardCues.push(cue.index);state.heardCues.sort((a,b)=>a-b);}
   function projectGeneratedNotesAt(time){
     let changed=false;
@@ -748,7 +1169,7 @@
       const field=$(`[data-curation-note="${note.id}"]`);if(!field)continue;
       const line=formatGeneratedContentPoints(note.check);
       if(!hasExactGeneratedBlock(field.value,line)){
-        const prefix=field.value.trim()?`${field.value.replace(/\n+$/,'')}\n`:'';
+        const prefix=field.value?field.value+'\n':'';
         field.value=`${prefix}${line}`;
         changed=true;
       }
@@ -791,17 +1212,29 @@
       const firstIncomplete=listeningGuideSteps.findIndex(step=>step.end>time+.05);
       if(firstIncomplete>=0)state.listenIndex=Math.min(state.listenIndex,firstIncomplete);
     }
-    for(const task of [8,9,10])state.bank[task]=state.bank[task].filter(id=>{const unit=unitById.get(id);return !unit?.audioCue||state.heardCues.includes(unit.audioCue.index);});
     playbackCue=null;playbackGuide=null;save();renderListeningStep({scrollTranscript:true});
     announce('已倒帶；之後的 guided stop、錄音稿步驟、生成筆記及 audio-evidence state 已重建，獨立手寫內容保留。');
   }
   function handleAudioEvent(event,audio){
+    if(audio!==$('#gm-audio'))return;
+    if(reviewPlay){checkReview(audio);return;}
+    if(state.tab!=='listen'||restoringAudio)return;
+    // A dragged seek may project an example note. Only continuous listening
+    // or an actual completed review is eligible for spoken evidence.
+    if(event.type==='seeking')observedFrom=audio.currentTime;
+    if(event.type==='play')observedFrom=audio.currentTime;
+    if(!audio.paused&&event.type==='timeupdate'&&Math.abs(audio.currentTime-lastAudioTime)<1.5){
+      for(const c of listeningData.cues)if(c.start>=observedFrom-.08&&c.end<=audio.currentTime+.015&&!state.playedCues.includes(c.index))state.playedCues.push(c.index);
+    }
+    state.listenTime=audio.currentTime;
+    if(event.type==='pause'||event.type==='seeked')save();
+
     if(event.type==='seeking'){
       if(audio.currentTime<lastAudioTime-.12)projectListeningBackward(audio.currentTime);
       else if(audio.currentTime>lastAudioTime+.12)projectListeningForward(lastAudioTime,audio.currentTime);
     }
-    if(playbackGuide&&!audioStopLock&&audio.currentTime>=playbackGuide.end-.06){audioStopLock=true;const completed=playbackGuide;audio.pause();audio.currentTime=completed.end;markHeardRange(completed.from,completed.end);if(!state.listenCompleted.includes(completed.id))state.listenCompleted.push(completed.id);playbackGuide=null;save();renderListeningStep();announce(`Guided stop ${completed.index+1} completed at ${formatTime(completed.end)}.`);if(completed.noteId)setTimeout(()=>typeSuggestedNote(completed.noteId),0);audioStopLock=false;}
-    if(playbackCue!==null&&!audioStopLock){const completedIndex=playbackCue,cue=listeningData.cues[completedIndex];if(audio.currentTime>=cue.end-.06){audioStopLock=true;audio.pause();audio.currentTime=cue.end;if(!state.heardCues.includes(completedIndex))state.heardCues.push(completedIndex);state.heardCues.sort((a,b)=>a-b);playbackCue=null;save();announce(`Cue ${cue.index+1} completed and stopped at ${formatTime(cue.end)}.`);const note=noteDefinitions.find(item=>item.cue===completedIndex);if(note)setTimeout(()=>typeSuggestedNote(note.id),0);audioStopLock=false;}}
+    if(playbackGuide&&!audioStopLock&&audio.currentTime>=playbackGuide.end){audioStopLock=true;const completed=playbackGuide;audio.pause();audio.currentTime=completed.end;markHeardRange(completed.from,completed.end);if(observedFrom<=completed.from+.15)for(const c of listeningData.cues)if(c.start>=completed.from-.06&&c.end<=completed.end+.06&&!state.playedCues.includes(c.index))state.playedCues.push(c.index);if(!state.listenCompleted.includes(completed.id))state.listenCompleted.push(completed.id);playbackGuide=null;save();renderListeningStep();announce(`Guided stop ${completed.index+1} completed at ${formatTime(completed.end)}.`);if(completed.noteId)setTimeout(()=>typeSuggestedNote(completed.noteId),0);audioStopLock=false;}
+    if(playbackCue!==null&&!audioStopLock){const completedIndex=playbackCue,cue=listeningData.cues[completedIndex];if(audio.currentTime>=cue.end){audioStopLock=true;audio.pause();audio.currentTime=cue.end;if(observedFrom<=cue.start+.15&&!state.playedCues.includes(cue.index))state.playedCues.push(cue.index);if(!state.heardCues.includes(completedIndex))state.heardCues.push(completedIndex);state.heardCues.sort((a,b)=>a-b);playbackCue=null;save();announce(`Cue ${cue.index+1} completed and stopped at ${formatTime(cue.end)}.`);const note=noteDefinitions.find(item=>item.cue===completedIndex);if(note)setTimeout(()=>typeSuggestedNote(note.id),0);audioStopLock=false;}}
     if(event.type==='ended'){for(const cue of listeningData.cues)if(cue.end<=audio.currentTime+.05&&!state.heardCues.includes(cue.index))state.heardCues.push(cue.index);state.heardCues.sort((a,b)=>a-b);save();}
     lastAudioTime=audio.currentTime;updateAudioState(audio);
   }
@@ -819,8 +1252,6 @@
     shell.dataset.activeCue=String(active);
     updateController();
   }
-
-  function renderEvidence(){explorerLayout($('#gm-evidence'),'evidence');}
   function renderCategorize(){
     const panel=$('#gm-categorize'),step=currentCategoryStep(),completed=state.categoryCompleted.length,progress=Math.round(completed/categorySteps.length*100);
     if(!step)return;
@@ -836,160 +1267,349 @@
     panel.innerHTML=`<div class="gm-category-progress"><strong>${step.index+1} / ${categorySteps.length}</strong><span><i style="width:${progress}%"></i></span><small>${completed} 已完成</small></div>${jump}<article class="gm-card gm-category-card" tabindex="-1" data-category-kind="${step.kind}" data-category-id="${step.id}"><p class="gm-kicker">Chapter 2 · classify before extraction</p><p class="gm-category-source">Data File 第 ${step.page} 頁${step.kind==='note'?' · 聆聽筆記表欄目':' · 文件標題'}</p><h3>${escape(step.title)}</h3>${teaching}<p class="gm-category-rule">這一章只建立來源路線，不抽取 evidence；逐句內容留待 Stage 4。</p></article>`;
     syncCategoryMarks();updateController();syncNativeSource({scroll:true});requestAnimationFrame(trackSpotlight);
   }
-
-  function markedModelHtml(text,guide,task){
-    const ranges=[],lower=text.toLocaleLowerCase();
-    for(const [kind,phrases] of [['keyword',guide?.keywords||[]],['structure',guide?.patterns||[]]])for(const phrase of phrases){const start=lower.indexOf(String(phrase).toLocaleLowerCase());if(start>=0)ranges.push({start,end:start+String(phrase).length,kind});}
-    const boundaries=[...new Set([0,text.length,...ranges.flatMap(range=>[range.start,range.end])])].sort((a,b)=>a-b);let html='';
-    for(let index=0;index<boundaries.length-1;index+=1){const start=boundaries[index],end=boundaries[index+1],segment=escape(text.slice(start,end)),classes=[];if(ranges.some(range=>range.kind==='keyword'&&range.start<=start&&range.end>=end))classes.push('gm-model-keyword',`task${task}`);if(ranges.some(range=>range.kind==='structure'&&range.start<=start&&range.end>=end))classes.push('gm-model-structure');html+=classes.length?`<mark class="${classes.join(' ')}">${segment}</mark>`:segment;}
-    return html;
-  }
-  function currentTeachingUnit(step=currentWritingStep()){if(!step)return null;if(step.kind==='model')return step;return writingSteps.find(item=>item.id===step.teachingId)||null;}
-  function writingStepLabel(step){
-    if(step.kind==='prep')return `寫作準備 · ${step.title}`;
-    if(step.kind==='model')return `範文第 ${step.modelOrdinal} 項 · ${step.modelKind==='title'?'標題':step.modelKind==='heading'?'小標題':'句子'}`;
-    if(step.kind==='source')return `範文第 ${step.modelOrdinal} 項 · 核對原文 ${step.sourceIndex+1}`;
-    return `範文第 ${step.modelOrdinal} 項 · 返回範文 ${step.sourceIndex+1}`;
-  }
-  function writingJumpOptions(activeStep){return writingSteps.map(item=>`<option value="${item.index}" ${item.index===activeStep.index?'selected':''}>${item.index+1} / ${writingSteps.length} · Task ${item.task} · ${escape(writingStepLabel(item))}</option>`).join('');}
-  function writingAnalysisHtml(unit){
-    if(!unit)return '';
-    const guide=unit.guide||{},patterns=(guide.patterns||[]).filter(Boolean),focus=patterns.length?patterns.join('」、「'):(guide.keywords||[]).slice(0,3).join('」；「')||unit.text;
-    const original=guide.why||unit.sentence?.function||'辨認這一項在完整範文中的寫作功能。';
-    const formMeaning=unit.modelKind==='sentence'
-      ?`先找主要主語和限定動詞，再辨認「${focus}」如何建立句內關係。${guide.structure||'檢查從屬、並列、修飾及指涉關係。'}`
-      :`這是${unit.modelKind==='title'?'標題':'功能型小標題'}，不必具備完整主語和限定動詞。${guide.structure||'它以精簡名詞語組織篇章。'}`;
-    const pedagogicalMove=`先在完整範文圈出「${focus}」，把固定結構與 2019 內容詞分開；再讓學生解釋它如何完成這一項功能，最後換入新題目的內容。這是「抽取 → 分類 → 改寫」，不是背誦整句。`;
-    const contextEffect=`這一項位於「${unit.section||'整篇文章'}」，面向 ${tasks[unit.task].audience}。${guide.why||original}`;
-    const example=modelGuides.transferExamples?.[unit.task]?.[unit.modelOrdinal-1]||'';
-    const formula=`${guide.structure||'保留原句的核心結構，再替換內容詞。'}${example?` 全新例句：${example}`:''}`;
-    const rows=[
-      ['01 原註解','Original note',original],
-      ['02 形式與語意','Form & meaning',formMeaning],
-      ['03 教學設計','Pedagogical move',pedagogicalMove],
-      ['04 語境與效果','Context & effect',contextEffect],
-      ['05 句子公式','',formula]
-    ];
-    return `<section class="gm-sentence-analysis" aria-label="句式教學分析">${rows.map(([zh,en,text])=>`<article class="gm-analysis-row"><h4>${escape(zh)}${en?` <small>${escape(en)}</small>`:''}</h4><p>${escape(text)}</p></article>`).join('')}</section>`;
-  }
-  function practiceUnitHtml(unit,currentUnit,tag){
-    if(!unit)return '';
-    const current=unit.id===currentUnit?.id;
-    return `<${tag} class="gm-practice-unit gm-practice-${unit.modelKind} is-revealed ${current?'is-current':''}" data-writing-unit="${unit.id}">${markedModelHtml(unit.text,unit.guide,unit.task)}</${tag}>`;
-  }
-  function practiceModelHtml(task,currentUnit){
-    const model=modelData.tasks[task],units=writingTeachingUnits[task],title=units.find(unit=>unit.modelKind==='title');
-    const sections=model.sections.map(section=>{
-      const heading=units.find(unit=>unit.modelKind==='heading'&&unit.section===section.heading);
-      const sentences=units.filter(unit=>unit.modelKind==='sentence'&&unit.section===section.heading);
-      const authoredCounts=Array.isArray(section.paragraphSentenceCounts)?section.paragraphSentenceCounts:[];
-      const counts=authoredCounts.length&&authoredCounts.every(count=>Number.isInteger(count)&&count>0)&&authoredCounts.reduce((sum,count)=>sum+count,0)===sentences.length?authoredCounts:[sentences.length];
-      let offset=0;
-      const paragraphs=counts.map(count=>{const paragraph=sentences.slice(offset,offset+count);offset+=count;return `<p class="gm-practice-paragraph" data-sentence-count="${paragraph.length}">${paragraph.map(unit=>practiceUnitHtml(unit,currentUnit,'span')).join(' ')}</p>`;}).join('');
-      return `${practiceUnitHtml(heading,currentUnit,'h3')}${paragraphs}`;
+  // Partition at every boundary. Fact colour and grammar are independent,
+  // including the places where a phrase has both roles.
+  function markSentence(m,reached,use){
+    const raw=m.text,ranges=[];
+    const add=(text,kind,offset,description)=>{
+      const start=offset??raw.indexOf(text);
+      if(start>=0)ranges.push({start,end:start+text.length,kind,description});
+    };
+    for(const name of m.italics||[])add(name,'film');
+    if(reached){
+      for(const fact of m.facts)add(fact,'fact-colour');
+      for(const p of m.phrases)add(p.text,'gm-model-structure',p.start,p.explanation);
+      if(use)add(use.target,'target-chunk');
+    }
+    const edges=[...new Set([0,raw.length,...ranges.flatMap(r=>[r.start,r.end])])].sort((a,b)=>a-b);
+    return edges.slice(1).map((b,i)=>{
+      const a=edges[i],active=ranges.filter(r=>r.start<=a&&b<=r.end),text=escape(raw.slice(a,b));
+      const def=active.find(r=>r.description);
+      return active.length?`<span class="${active.map(r=>r.kind).join(' ')}"${def?' title="'+escape(def.description)+'"':''}>${text}</span>`:text;
     }).join('');
-    return `${practiceUnitHtml(title,currentUnit,'h2')}${sections}`;
   }
-  function renderWritingPractice(step){
-    const task=step.task,info=tasks[task],model=modelData.tasks[task],currentUnit=currentTeachingUnit(step);
-    const taskTabs=`<nav class="gm-practice-tabs" role="tablist" aria-label="Writing task practice">${[8,9,10].map(number=>`<button type="button" role="tab" data-writing-task="${number}" aria-selected="${number===task}">Task ${number}</button>`).join('')}</nav>`;
-    const modelUnits=practiceModelHtml(task,currentUnit);
-    writingPractice.innerHTML=`${taskTabs}<article class="gm-practice-paper task${task}"><header><span>PP Writing Practice · Task ${task}</span><strong>${escape(info.genre)} · target ${escape(info.words)}</strong></header><section class="gm-practice-contract"><p class="gm-kicker">Authentic 2019 task</p><h2>${escape(info.name)}</h2><p>${escape(info.purpose)}</p><small>${escape(info.audience)} · ${escape(info.sources)}</small></section><section class="gm-benchmark" aria-labelledby="gm-model-essay-${task}"><h2 class="gm-model-essay-label" id="gm-model-essay-${task}">Model essay</h2><article class="gm-benchmark-copy" lang="en">${modelUnits}</article><aside class="gm-prohibited"><strong>Do not claim:</strong><ul>${model.prohibited.map(item=>`<li>${escape(item)}</li>`).join('')}</ul></aside></section><details class="gm-draft-workspace"><summary>自己的寫作準備</summary><label><strong>Plan／selection table</strong><textarea data-writing-plan="${task}" rows="6" placeholder="列出內容點、來源和段落功能…">${escape(state.plans[task])}</textarea></label><label><strong>Your independent draft</strong><textarea data-writing-draft="${task}" rows="14" spellcheck="true" placeholder="先寫自己的完整版本…">${escape(state.drafts[task])}</textarea></label><div class="gm-practice-actions"><span data-writing-count>${wordCount(state.drafts[task])} words · target ${escape(info.words)}</span><button type="button" data-copy-qab="${task}">複製到 QAB</button><button type="button" data-native-page="${info.page}">看原題</button></div></details></article>`;
-    const plan=$(`[data-writing-plan="${task}"]`,writingPractice),draft=$(`[data-writing-draft="${task}"]`,writingPractice);plan?.addEventListener('input',()=>{state.plans[task]=plan.value;save();});draft?.addEventListener('input',()=>{state.drafts[task]=draft.value;const count=$('[data-writing-count]',writingPractice);if(count)count.textContent=`${wordCount(draft.value)} words · target ${info.words}`;save();});
+  function writingStepLabel(s){
+    const m=teachingOf(s);
+    return s.kind==='model'?`範文 · ${m.text}`:s.kind==='source'?`核對 ${s.use.id} · ${s.use.target}`:`返回 · ${s.use.target}`;
+  }
+  function sourceLocation(ref){
+    if(ref.step)return locator(ref.step);
+    const page=unitById.get(full(ref.id)).page;
+    return page===17?'答題簿 · 17':page===4?'DF4 · 委託電郵':'DF3 · 筆記標題';
   }
   function renderWriting(){
-    const step=currentWritingStep(),task=step.task,bounds=writingTaskBounds[task],taskPosition=step.index-bounds.first+1,taskLength=bounds.last-bounds.first+1;
-    const tabs=`<div class="gm-writing-task-tabs" role="tablist" aria-label="Writing tasks">${[8,9,10].map(number=>`<button class="gm-btn" role="tab" data-writing-task="${number}" aria-selected="${number===task}">Task ${number}</button>`).join('')}</div>`;
-    const jump=`<label class="gm-writing-jump">跳至 Stage 5 步驟<select data-writing-jump aria-label="跳至 Stage 5 步驟">${writingJumpOptions(step)}</select></label>`;
-    let body='';
-    if(step.kind==='prep')body=`<p class="gm-kicker">Chapter 5 · writing preparation</p><p class="gm-writing-source">PP Writing Practice · Task ${task}</p><h3>${escape(step.title)}</h3><blockquote class="gm-excerpt">${escape(step.quote)}</blockquote><p class="gm-writing-why">${escape(step.lead)}</p><p>${escape(step.hint)}</p>${step.prepIndex===2?'<p class="gm-writing-caution">先獨立寫草稿；右側證據庫只供核對內容點。</p>':''}`;
-    else if(step.kind==='model')body=`<p class="gm-kicker">Chapter 5 · sentence analysis</p><p class="gm-writing-source">Task ${task} Model essay · 第 ${step.modelOrdinal} / ${writingTeachingUnits[task].length} 項</p><h3>${escape(step.title)}</h3><blockquote class="gm-excerpt">${escape(step.text)}</blockquote>${writingAnalysisHtml(step)}<p>${step.sources.length?`這一項使用 ${step.sources.length} 個來源點；下一步會逐一核對 evidence bank 和原文。`:'這一項服務文類、段落組織或語氣，不新增事實證據。'}</p>`;
-    else if(step.kind==='source')body=`<p class="gm-kicker">Chapter 5 · evidence consumption</p><p class="gm-writing-source">${step.source.audioCue?'錄音稿':`Data File 第 ${step.page} 頁`}</p><h3>核對原文 · ${step.sourceIndex+1}/${currentTeachingUnit(step).sources.length}</h3><blockquote class="gm-excerpt">${escape(step.source.excerpt)}</blockquote><p class="gm-writing-why">右側證據列以紅線標示已用；浮動原文以海軍藍線標示取用，和 Type 6 淘汰紅線分開。</p>${writingAnalysisHtml(currentTeachingUnit(step))}`;
-    else body=`<p class="gm-kicker">Chapter 5 · return to model</p><p class="gm-writing-source">Task ${task} Model essay · 第 ${step.modelOrdinal} 項</p><h3>已回到範文</h3><blockquote class="gm-excerpt">${escape(currentTeachingUnit(step).text)}</blockquote>${writingAnalysisHtml(currentTeachingUnit(step))}<p>剛才的來源仍保留在 evidence bank；下一步繼續這句的下一個來源或下一個範文單位。</p>`;
-    $('#gm-writing').innerHTML=`${tabs}${jump}<div class="gm-writing-progress"><strong>${step.index+1} / ${writingSteps.length}</strong><span><i style="width:${Math.round((step.index+1)/writingSteps.length*100)}%"></i></span><small>Task ${task} · ${taskPosition}/${taskLength}</small></div><article class="gm-card gm-writing-step" data-writing-kind="${step.kind}" tabindex="-1">${body}</article>`;
-    renderWritingPractice(step);writingPractice.hidden=state.tab!=='writing';
-    if(step.kind==='source')openModelPreview([step.sourceId]);else closeModelPreview();
-    renderEvidenceRail();updateController();syncNativeSource({scroll:false});
+    const step=currentWritingStep(),current=teachingOf(step),task=current.task;
+    const paragraphs=new Map();
+    for(const m of writingTeachingUnits[task]){
+      const isCurrent=m===current;
+      const text=markSentence(m,m.index<=step.index,isCurrent?step.use:null);
+      if(!paragraphs.has(m.paragraph))paragraphs.set(m.paragraph,[]);
+      paragraphs.get(m.paragraph).push(`<span role="button" tabindex="0" data-writing-unit="${m.id}" class="model-line ${isCurrent?'is-current':''}" ${isCurrent?'aria-current="step"':''}>${text}</span>`);
+    }
+    const scroll=paper.scrollTop;
+    writingPractice.dataset.task=task;
+    writingPractice.innerHTML=`<header class="model-meta">Task ${letter(task)} · ${task}　/　${['Report','Programme','Speech'][task-8]}
+      <button type="button" class="gm-btn" data-native-page="${tasks[task].page}">原卷答題簿 ↗</button></header>
+      <article class="model-page" lang="en">${[...paragraphs].map(([p,lines])=>{
+        const isHeading=writingTeachingUnits[task].some(m=>m.paragraph===p&&m.modelKind==='heading');
+        const tag=isHeading?(p===1?'h2':'h3'):'p';
+        return `<${tag}>${lines.join(' ')}</${tag}>`;
+      }).join('')}</article>`;
+    paper.scrollTop=scroll;
+    const use=step.use,ref=step.ref;
+    const visit=use?`<section class="transform-note">
+      <b>${step.kind==='return'?'回到範文':'核對原文'} · ${escape(use.role)}</b>
+      <p lang="en">${escape(use.target)}</p>${escape(use.note)}
+      <button class="gm-btn" data-inspect="${step.id}">${escape(sourceLocation(ref))}　↗</button></section>`:'';
+    const names=['原註解','形式與語意','教學設計','語境與效果','句子公式'];
+    const hints=current.phrases.map(p=>`<div class="chunk"><b lang="en">${escape(p.text)}</b> ${escape(p.explanation)}</div>`).join('');
+    const fields=current.fields.map((value,i)=>`<section class="teaching-field gm-analysis-row"><h4>0${i+1}　${names[i]}</h4><p>${escape(value)}</p>${i===1?hints:''}${i===0&&current.bridge?`<p class="why">${escape(current.bridge)}</p>`:''}</section>`).join('');
+    const card=`<div class="gm-writing-step" data-step-kind="${step.kind}">${visit}
+      <blockquote lang="en">${markSentence(current,true,use)}</blockquote>${fields}
+      ${state.drafts[task]||state.plans[task]?`<details class="personal"><summary>查看以往儲存的文字</summary><p>${escape(state.plans[task])}</p><p>${escape(state.drafts[task])}</p></details>`:''}</div>`;
+    mountCard($('#gm-writing'),card);
+    if(step.kind==='source'){
+      if(!state.useEvents.includes(step.id))state.useEvents.push(step.id);
+    }
+    renderEvidenceRail();focusModel(true);
+    if(step.kind==='source')openReference(ref,step);
   }
-  function goWritingIndex(index,{rewind=true}={}){const previous=currentWritingStep(),next=writingSteps[Math.max(0,Math.min(writingSteps.length-1,index))];if(!next)return;if(rewind&&previous.task===next.task&&next.index<state.writingPositions[next.task])state.writingCompleted=state.writingCompleted.filter(id=>{const item=writingSteps.find(step=>step.id===id);return !item||item.task!==next.task||item.index<=next.index;});state.writingTask=next.task;state.writingIndex=next.index;state.writingPositions[next.task]=next.index;save();renderWriting();announce(`Stage 5 unit ${next.index+1} of ${writingSteps.length} · Task ${next.task}.`);}
+  function focusModel(scroll){
+    const active=$('.model-line.is-current',writingPractice);
+    const focus=stepIsPreview()?$('.focus-copy',$('#gm-model-preview')):null;
+    setNativeTarget(focus||active,{scroll:false});
+    if(scroll&&active)reveal(active,paper);
+    trackSpotlight();
+  }
+  function stepIsPreview(){return !$('#gm-model-preview').hidden;}
+  function goWritingIndex(n,{shortcut=false}={}){
+    leaveStep();
+    const step=writingSteps[n];if(!step)return;
+    if(!shortcut&&n<state.writingIndex){
+      for(const t of [8,9,10])if(t>step.task)state.writingPositions[t]=writingTaskBounds[t].first;
+    }
+    state.writingTask=step.task;
+    state.writingIndex=state.writingPositions[step.task]=step.index;
+    renderWriting();updateController();save();announce(writingStepLabel(step));
+  }
+  function setWritingTask(task){
+    if(!writingTaskBounds[task])return;
+    const n=state.writingPositions[task];
+    if(state.tab==='writing')goWritingIndex(n,{shortcut:true});
+    else{state.writingIndex=n;state.writingTask=Number(task);}
+  }
+  function nextWriting(){
+    const step=currentWritingStep();
+    if(!state.writingCompleted.includes(step.id))state.writingCompleted.push(step.id);
+    if(step.index<writingSteps.length-1){goWritingIndex(step.index+1);return;}
+    const gap=writingSteps.find(s=>!state.writingCompleted.includes(s.id));
+    if(gap){goWritingIndex(gap.index);announce('已返回待核對項目 '+(gap.index+1));return;}
+    completeTab('writing');updateController();
+    $('#gm-writing').insertAdjacentHTML('afterbegin','<div class="finished"><b>三篇範文已完成</b>　<button data-loop class="gm-btn">從第 1 章重溫</button></div>');
+    $('#gm-next-step').textContent='重溫第 1 章';
+    dock.scrollTop=0;
+    announce('已完成三篇寫作。');
+  }
 
-  function renderAll(){renderContracts();renderCategorize();renderListening();renderEvidence();renderWriting();renderEvidenceRail();$('#gm-slot').value=activeSlot;$('#gm-question-draft').value=state.questionDraft;setTab(state.tab,false);addPageBadges();syncCategoryMarks();updateController();}
-  function setTab(tab,focus=true){
-    if(!['contracts','categorize','listen','evidence','writing'].includes(tab))tab='contracts';const previousTab=state.tab;if(tab==='evidence'&&previousTab!=='evidence')lastEvidenceNativePage=null;state.tab=tab;document.body.dataset.gmCurationTab=tab;save();
-    $$('.gm-tab').forEach(button=>{const selected=button.dataset.tab===tab;button.setAttribute('aria-selected',String(selected));button.tabIndex=selected?0:-1;});
-    $$('.gm-panel').forEach(panel=>panel.hidden=panel.dataset.panel!==tab);writingPractice.hidden=tab!=='writing';if(tab==='writing')renderWriting();updateContractNativeMarks();syncCategoryMarks();syncListeningMarks();refreshNativeMarks();
-    if(tab!=='listen'){if(noteTyping)cancelNoteTyping();restoreNativeNoteSheet();$('#gm-transcript-window').hidden=true;$('#gm-audio')?.pause();}else{mountNativeNoteSheet();if(state.transcriptOpen)openTranscriptWindow();}
-    syncProjectedListeningNotes();const audio=$('#gm-audio');if(audio)updateAudioState(audio);
-    if(!['writing','evidence'].includes(tab))closeModelPreview();
-    if(!['categorize','evidence'].includes(tab))routeGhostUnit=null;const activePanel=$(`.gm-panel[data-panel="${tab}"]`);animateArrival(activePanel);if(focus)$(`.gm-tab[data-tab="${tab}"]`).focus();announce(`Opened chapter ${tab}`);updateController();renderEvidenceRail();syncNativeSource({scroll:true});requestAnimationFrame(()=>{syncNativeSource({scroll:true});trackSpotlight();});
+  const inDock=$('.gm-controller-state');
+  const bookmarkSearch=document.createElement('input');
+  bookmarkSearch.type='search';bookmarkSearch.placeholder='搜尋書籤';bookmarkSearch.setAttribute('aria-label','搜尋書籤');
+  $('#gm-bookmark-jump').parentElement.prepend(bookmarkSearch);
+  bookmarkSearch.oninput=updateBookmarks;
+  const switches=document.createElement('div');switches.className='route-switch';
+  switches.innerHTML='<button type="button" data-lesson-tools>書籤及設定</button><button type="button" data-toggle-bank aria-expanded="false">證據庫</button><button type="button" data-switch-view>放大原文</button><button type="button" data-lang>英／中</button>';
+  inDock.before(switches);
+  const filterState={evidence:{q:'',audio:false},writing:{q:'',audio:false}};
+  const matches=(s,q)=>q.trim().toLowerCase().split(/\s+/).every(t=>s.toLowerCase().includes(t));
+  const searchText=r=>r.kind==='model'||r.kind==='return'||r.kind==='source'&&r.ref?
+    [r.index+1,r.id,'Task '+r.task,writingStepLabel(r),teachingOf(r).text,r.ref&&sourceLocation(r.ref),r.ref?.text].join(' '):
+    [r.index+1,r.id,r.ids.join(' '),evidenceStepLabel(r),r.excerpt,...(r.turns||[]).map(t=>t.text)].join(' ');
+  function filterOptions(){
+    if(!inLesson())return;
+    const reading=state.tab==='evidence',f=filterState[state.tab];
+    const panel=$('#gm-'+state.tab),select=$('.route-select',panel);
+    if(!select)return;
+    let count=0;
+    for(const opt of select.options){
+      if(!opt.value)continue;
+      const item=(reading?evidenceUnits:writingSteps)[opt.value];
+      const show=(!f.audio||item.kind==='podcast-review')&&matches(searchText(item),f.q);
+      opt.hidden=!show;opt.disabled=!show;
+      if(show)count++;
+    }
+    const index=reading?state.evidenceIndex:state.writingIndex;
+    select.value=select.options[index+1].hidden?'':String(index);
+    select.options[0].textContent=count?'符合 '+count+' 項 · 選擇步驟':'沒有符合的步驟';
+    $('.n-results',panel).textContent=f.q||f.audio?'符合 '+count+' 項':'';
   }
-  function setWritingTask(task){const number=Number(task);if(!writingTaskBounds[number])return;state.writingTask=number;state.writingIndex=state.writingPositions[number]??writingTaskBounds[number].first;save();renderWriting();announce(`Task ${number} writing workspace · saved position restored.`);}
+  function mountCard(panel,html){
+    const reading=panel.id==='gm-evidence',f=filterState[reading?'evidence':'writing'];
+    const list=reading?evidenceUnits:writingSteps,at=reading?state.evidenceIndex:state.writingIndex;
+    if(!$('.route-select',panel)){
+      const options=list.map(item=>`<option data-unit-id="${item.id}" value="${item.index}">${item.index+1} · ${escape(reading?evidenceStepLabel(item)+' · '+item.excerpt:writingStepLabel(item))}</option>`).join('');
+      panel.innerHTML=`<div class="selectors"><button type="button" class="find-step" aria-expanded="false">搜尋及跳至步驟</button><div class="search-tools">
+        <div class="positions">${[8,9,10].map(t=>`<button class="task${t}" data-${reading?'evidence':'writing'}-task="${t}">Task ${t}</button>`).join('')}${reading?'<button data-audio-only aria-pressed="false">只看 Podcast</button>':''}</div>
+        <div class="search-row"><input type="search" aria-label="搜尋步驟" placeholder="搜尋原句、編號、頁碼"><span role="status" class="n-results"></span></div>
+        <select class="route-select" aria-label="跳至第 ${reading?4:5} 章步驟" data-${reading?'evidence':'writing'}-jump><option value="" disabled>選擇步驟</option>${options}</select></div></div><div class="route-card"></div>`;
+      $('.find-step',panel).onclick=e=>{
+        const showing=panel.classList.toggle('finding');
+        e.target.setAttribute('aria-expanded',String(showing));
+      };
+      $('input[type=search]',panel).oninput=e=>{f.q=e.target.value;filterOptions();};
+      if(reading)$('[data-audio-only]',panel).onclick=e=>{f.audio=!f.audio;e.target.setAttribute('aria-pressed',String(f.audio));filterOptions();};
+    }
+    $('.route-card',panel).innerHTML=html;
+    $('.find-step',panel).textContent='跳至步驟 · '+(at+1)+' / '+list.length+'　⌕ 搜尋';
+    $$('.positions button:not([data-audio-only])',panel).forEach((button,i)=>{
+      const active=reading?list[at].tasks.includes(i+8):list[at].task===i+8;
+      button.classList.toggle('selected-task',active);
+    });
+    filterOptions();dock.scrollTop=0;
+  }
+  function updateRouteControls(){
+    const on=['evidence','writing'].includes(state.tab),ev=state.tab==='evidence';
+    const n=ev?state.evidenceIndex:state.writingIndex,done=ev?state.evidenceCompleted:state.writingCompleted;
+    $('#gm-prev-step').disabled=on&&n===0;
+    if(!on)return;
+    const status=$('#gm-step-status'),next=$('#gm-next-step');
+    const unit=ev?currentUnit().unit:currentWritingStep();
+    status.textContent=`${ev?'取證':'寫作'} ${n+1}/${ev?evidenceUnits.length:writingSteps.length} · ${ev?locator(unit):'Task '+unit.task+' · '+({model:'範文',source:'核對',return:'返回'})[unit.kind]} · 已完成 ${done.length}${done.includes(unit.id)?' ✓':''}`;
+    if(ev&&unit.kind==='audit')next.textContent=done.length<evidenceUnits.length-1?'補回未讀 →':'完成取證 →';
+    if(ev&&unit.kind==='podcast-review'&&!hasPlayed(unit))next.textContent='稍後核聽 →';
+    if(!ev&&unit.kind==='source')next.textContent='返回範文 →';
+    if(!ev&&unit.index===writingSteps.length-1&&done.length<writingSteps.length-1)next.textContent='補回未讀 →';
+  }
+  function reveal(node,container,center=false){
+    if(!node||!container||!node.getClientRects().length)return;
+    const a=node.getBoundingClientRect(),b=container.getBoundingClientRect(),pad=18;
+    if(center||a.top<b.top+pad||a.bottom>b.bottom-pad){
+      const y=container.scrollTop+a.top-b.top-Math.max(pad,(b.height-a.height)*.36);
+      container.scrollTo({top:Math.max(0,y),behavior:'instant'});
+    }
+  }
+  function toggleBank(on){
+    if(on)closeModelPreview();
+    shell.classList.toggle('show-bank',on);$('[data-toggle-bank]').setAttribute('aria-expanded',String(on));
+    if(on)reveal($('.is-current',rail),rail);
+  }
+  function leaveStep(){
+    cancelFlight();stopReview();closeModelPreview();toggleBank(false);
+    shell.classList.remove('lesson-tools');$('.gm-save').open=false;
+    $$('.finished',shell).forEach(el=>el.remove());
+  }
+  function setView(large){
+    document.body.classList.toggle('large-paper',large);
+    $('[data-switch-view]').textContent=large?'顯示教學':'放大原文';
+  }
+  function renderAll(){
+    leaveStep();renderContracts();renderCategorize();renderListening();
+    $('#gm-slot').value=activeSlot;$('#gm-question-draft').value=state.questionDraft;
+    setTab(state.tab,false);updateBookmarks();
+  }
+  function setTab(tab,focus=true){
+    leaveStep();setView(false);document.body.classList.remove('view-qab');
+    if(!STAGE_ORDER.includes(tab))tab='contracts';
+    const audio=$('#gm-audio');
+    if(state.tab==='listen'&&tab!=='listen'){
+      if(!restoringAudio)state.listenTime=audio.currentTime;
+      audio.pause();playbackCue=playbackGuide=null;
+    }
+    if(noteTyping)cancelNoteTyping({restore:true});
+    state.tab=tab;state.returnRoute=null;document.body.dataset.gmCurationTab=tab;
+    document.body.classList.toggle('study-route',['evidence','writing'].includes(tab));
+    $$('.gm-tab').forEach(btn=>{const on=btn.dataset.tab===tab;btn.setAttribute('aria-selected',String(on));btn.tabIndex=on?0:-1;});
+    $$('.gm-panel').forEach(p=>p.hidden=p.dataset.panel!==tab);
+    writingPractice.hidden=tab!=='writing';recordingPanel.hidden=true;
+    restoreNativeNoteSheet();syncProjectedListeningNotes();
+    if(tab!=='listen')$('#gm-transcript-window').hidden=true;
+    else{mountNativeNoteSheet();if(state.transcriptOpen)openTranscriptWindow();}
+    updateContractNativeMarks();syncCategoryMarks();syncListeningMarks();refreshNativeMarks();
+    if(tab==='evidence'){renderEvidence();renderEvidenceRail();}
+    else if(tab==='writing')renderWriting();
+    else renderEvidenceRail();
+    if(focus)$('.gm-tab[data-tab="'+tab+'"]').focus({preventScroll:true});
+    if(tab==='listen')updateAudioState(audio);
+    save();updateController();syncNativeSource({scroll:true});
+    requestAnimationFrame(()=>{if(state.tab===tab){syncNativeSource({scroll:true});trackSpotlight();}});
+    announce($('#gm-step-status').textContent);
+  }
+
   function jumpPage(page,openScan=false){
     state.returnRoute={tab:state.tab,unitId:state.unitId,evidenceIndex:state.evidenceIndex,writingTask:state.writingTask,label:state.tab==='writing'?`Task ${state.writingTask} writing`:state.tab};save();
-    suspendSpotlight();
+    leaveStep();document.body.classList.add('view-qab');suspendSpotlight();
     if(page===3)restoreNativeNoteSheet();
     $$('.gm-page-target').forEach(node=>node.classList.remove('gm-page-target'));
     const target=$(`#page-${page}`);if(!target)return;
     target.classList.add('gm-page-target');
     if(openScan){const details=$('.reference-scan',target);if(details)details.open=true;}
-    scrollInstant(target);updateController();announce(`Original page ${page} · use the fixed return control to resume.`);
+    paper.scrollTop=0;updateController();announce(`Original page ${page} · use the fixed return control to resume.`);
   }
   function visitSourceRoute(unit){const route=EVIDENCE_ROUTES.get(unit.id);if(!route)return;state.returnRoute={tab:state.tab,unitId:unit.id,evidenceIndex:state.evidenceIndex,writingTask:state.writingTask,label:'source route',sourceRoute:true,page:route.page};save();suspendSpotlight();restoreNativeNoteSheet();const target=$(route.selector)||$(`#page-${route.page}`);if(!target){state.returnRoute=null;save();announce('The source destination is unavailable; the route clue remains visible for manual navigation.');return;}$$('.gm-page-target').forEach(node=>node.classList.remove('gm-page-target'));target.classList.add('gm-page-target');scrollInstant(target);updateController();announce(`Opened Data File page ${route.page} · ${route.label}.`);}
-  function returnToCuration(){const route=state.returnRoute;if(!route)return;state.returnRoute=null;if(Number.isInteger(route.evidenceIndex))state.evidenceIndex=Math.max(0,Math.min(evidenceUnits.length-1,route.evidenceIndex));if(route.unitId&&evidenceIds.has(route.unitId))state.unitId=route.unitId;if([8,9,10].includes(Number(route.writingTask)))state.writingTask=Number(route.writingTask);routeGhostUnit=route.sourceRoute?route.unitId:null;setTab(route.tab||'contracts',false);if(state.tab==='writing')renderWriting();else if(state.tab==='categorize')renderCategorize();else if(state.tab==='evidence')renderEvidence();save();requestAnimationFrame(()=>syncNativeSource({scroll:true}));updateController();announce('Returned to the saved Super Curation step.');}
+  function returnToCuration(){const route=state.returnRoute;if(!route)return;document.body.classList.remove('view-qab');state.returnRoute=null;if(Number.isInteger(route.evidenceIndex))state.evidenceIndex=Math.max(0,Math.min(evidenceUnits.length-1,route.evidenceIndex));if(route.unitId&&evidenceIds.has(route.unitId))state.unitId=route.unitId;if([8,9,10].includes(Number(route.writingTask)))state.writingTask=Number(route.writingTask);routeGhostUnit=route.sourceRoute?route.unitId:null;setTab(route.tab||'contracts',false);save();requestAnimationFrame(()=>syncNativeSource({scroll:true}));updateController();announce('Returned to the saved Super Curation step.');}
   function addPageBadges(){
     for(let page=1;page<=19;page+=1){const header=$(`#page-${page}>header`);if(!header||$('.gm-page-badges',header))continue;const pageUnits=units.filter(unit=>sourcePage(unit)===page);const taskSet=new Set(pageUnits.flatMap(unit=>unit.tasks));const wrap=document.createElement('span');wrap.className='gm-page-badges';wrap.innerHTML=`<span class="gm-page-badge">${pageUnits.length} units</span>${[8,9,10].filter(task=>taskSet.has(task)).map(task=>`<span class="gm-page-badge t${task}">T${task}</span>`).join('')}`;header.append(wrap);}
   }
-  function refreshNativeMarks(){
-    const cutoff=state.evidenceIndex;
-    const evidenceActive=state.tab==='evidence',writingActive=state.tab==='writing';
-    $$('.gm-source-mark[data-unit]').forEach(mark=>{const index=evidenceIndexById.get(mark.dataset.unit),visible=state.categoryRevealed.includes(mark.dataset.unit)||(index!=null&&((evidenceActive&&index<=cutoff)||writingActive));mark.classList.toggle('is-revealed',visible);mark.classList.toggle('is-projected',Boolean(writingActive&&index!=null&&!state.evidenceCompleted.includes(mark.dataset.unit)));});
+  function contextHelp(){
+    const s=state.tab==='writing'?currentWritingStep():null;
+    const r=state.tab==='evidence'?currentUnit().unit:null;
+    const line=s?[teachingOf(s).text,s.use?.note].filter(Boolean).join(' '):r?.excerpt;
+    return (line?'<blockquote>'+escape(line)+'</blockquote>':'')+
+      (state.migrated?'<p>已轉移舊存檔。舊批次涵蓋的細項及新加入的判斷要逐項核對。</p>':'')+
+      (state.recovery.length?'<p>未能對應 '+escape(state.recovery.join(' / '))+'</p>':'')+
+      '<p>問題只作本機草稿，沒有傳送給老師。</p>';
   }
-  function markNativePhrases(){
-    let marked=0;
-    for(const unit of sourceEvidenceUnits.filter(item=>sourcePage(item)!==4&&item.typeNumber>=1&&item.typeNumber<=6)){
-      const phrase=unit.excerpt.replace(/[\[\]*]/g,'').replace(/^“|”$/g,'').trim();if(phrase.length<8||phrase.includes('...'))continue;
-      const candidates=$$(`#page-${sourcePage(unit)} [lang="en"]`).filter(node=>!node.closest('.translation'));
-      for(const candidate of candidates){
-        const text=candidate.textContent;const start=text.toLocaleLowerCase().indexOf(phrase.toLocaleLowerCase());if(start<0)continue;
-        const taskLabel=unit.tasks.length?unit.tasks.map(task=>`T${task}`).join(' · '):'route';candidate.classList.add('gm-source-paragraph');candidate.dataset.gmTasks=[...new Set([...(candidate.dataset.gmTasks||'').split(' · ').filter(Boolean),...taskLabel.split(' · ')])].join(' · ');candidate.setAttribute('aria-label',`${candidate.dataset.gmTasks} source paragraph: ${text.trim()}`);
-        const walker=document.createTreeWalker(candidate,NodeFilter.SHOW_TEXT);const nodes=[];let node,offset=0;
-        while((node=walker.nextNode())){nodes.push({node,start:offset,end:offset+node.length});offset+=node.length;}
-        const first=nodes.find(item=>item.end>start);const last=nodes.find(item=>item.end>=start+phrase.length);if(!first||!last)continue;
-        const range=document.createRange();range.setStart(first.node,start-first.start);range.setEnd(last.node,start+phrase.length-last.start);
-        if($$('.gm-source-mark',candidate).some(existing=>range.intersectsNode(existing))){range.detach();continue;}
-        const mark=document.createElement('mark');mark.className=sourceMarkClasses(unit);mark.dataset.unit=unit.id;mark.title=unit.decision;mark.classList.toggle('is-revealed',state.categoryRevealed.includes(unit.id)||(state.tab==='evidence'&&(evidenceIndexById.get(unit.id)??Infinity)<=state.evidenceIndex)||state.tab==='writing');mark.classList.toggle('is-projected',state.tab==='writing'&&!state.evidenceCompleted.includes(unit.id));
-        try{mark.append(range.extractContents());range.insertNode(mark);marked+=1;}catch{}
-        break;
+  function reviewLoop(){
+    state.contractIndex=0;setTab('contracts');
+  }
+  function selectSource(e){
+    if(!inLesson()||state.returnRoute||e.target.closest('input,button,textarea,select,summary,a'))return;
+    const src=e.target.closest('[data-print-id]'),model=e.target.closest('[data-writing-unit]');
+    if(src&&state.tab==='evidence')goEvidenceIndex(evidenceIndexById.get(src.dataset.printId));
+    if(model&&state.tab==='writing')goWritingIndex(writeById.get(model.dataset.writingUnit).index);
+  }
+  paper.addEventListener('click',selectSource);
+  paper.addEventListener('keydown',event=>{
+    if([' ','Enter'].includes(event.key)&&event.target.matches('[data-print-id],[data-writing-unit]')){
+      event.preventDefault();selectSource(event);(state.tab==='writing'?$('.model-line.is-current',paper):event.target)?.focus({preventScroll:true});
+    }
+  });
+  document.addEventListener('click',event=>{
+    const b=event.target.closest('button');
+    if(!b||!inLesson()||!b.closest('#reader,#super-curation'))return;
+    if(b.hasAttribute('data-bank-task')){
+      const row=bankIndex.get(b.dataset.bankTask+'/'+short(b.dataset.openUnit));
+      if(state.tab==='writing')openReference(row);else goEvidenceIndex(row.step.index);
+    }
+    if(b.dataset.compare){
+      const id=b.dataset.compare,step=stepForCode.get(id);
+      openReference({id,step,kind:'context',note:'將紙本資料與剛才的錄音比對。關閉此視窗即可回到原來的判斷。'});
+    }
+    if(b.dataset.inspect)openReference(writeById.get(b.dataset.inspect).ref);
+    if(b.hasAttribute('data-lesson-tools'))shell.classList.toggle('lesson-tools');
+    if(b.hasAttribute('data-toggle-bank'))toggleBank(!shell.classList.contains('show-bank'));
+    if(b.hasAttribute('data-switch-view')){setView(!document.body.classList.contains('large-paper'));syncNativeSource({scroll:true});}
+    if(b.hasAttribute('data-lang')){$('#toggle-zh').checked=!$('#toggle-zh').checked;document.body.classList.toggle('hide-zh',!$('#toggle-zh').checked);syncNativeSource({scroll:true});}
+    if(b.hasAttribute('data-loop'))reviewLoop();
+    if(b.dataset.reviewPlay)replayReview(b);
+    if(b.dataset.at)goEvidenceIndex(+b.dataset.at);
+    if(b.hasAttribute('data-plan')){
+      if(b.dataset.return){
+        paper.scrollTop=Number(b.dataset.return);delete b.dataset.return;
+        b.textContent='查看本頁舞台平面圖';focusReading(false);
+      }else{
+        b.dataset.return=paper.scrollTop;b.textContent='↩ 返回提示句';
+        const plan=$('#page-7 .stage-plan');setNativeTarget(plan,{scroll:false});reveal(plan,paper,true);trackSpotlight();
       }
     }
-    return marked;
-  }
-  function currentExplorerPanel(){return state.tab==='evidence'?$('#gm-evidence'):null;}
-  function goUnit(direction){goEvidenceIndex(state.evidenceIndex+(direction==='next'?1:-1));}
-  function openUnit(id){const unit=unitById.get(id);if(!unit)return;const evidenceIndex=evidenceIndexById.get(id);if(evidenceIndex!=null){state.evidenceIndex=evidenceIndex;state.unitId=id;setTab('evidence');renderEvidence();$('#gm-evidence .gm-unit')?.focus();return;}if(unit.audioCue){state.listenIndex=LISTEN_GUIDE_COUNT+unit.audioCue.index;setTab('listen');goListeningStep(state.listenIndex,{focusTranscript:true});return;}const contract=contractSteps.findIndex(step=>step.sourceIds?.includes(id)||step.sourceId===id);if(contract>=0){state.contractIndex=contract;setTab('contracts');renderContracts();syncNativeSource({scroll:true});return;}jumpPage(sourcePage(unit));}
+  });
+  preview.addEventListener('keydown',event=>{
+    if(!event.altKey||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key))return;
+    event.preventDefault();event.stopPropagation();
+    const delta=['ArrowLeft','ArrowUp'].includes(event.key)?-12:12;
+    const horiz=event.key==='ArrowLeft'||event.key==='ArrowRight';
+    const prop=event.shiftKey?(horiz?'width':'height'):(horiz?'left':'top');
+    preview.style[prop]=(preview.getBoundingClientRect()[prop]+delta)+'px';
+    clampWindow(preview);storeWindowLayout(preview,'preview');
+  });
+  window.addEventListener('pagehide',()=>{
+    if(!reviewPlay&&state.tab==='listen')state.listenTime=$('#gm-audio').currentTime;
+    save();
+  });
+
   function completeTab(tab){if(!state.completedTabs.includes(tab))state.completedTabs.push(tab);save();}
-  async function controllerNext(){
+  async function controllerNext(){if(state.tab==='writing'&&$('.finished',shell)){reviewLoop();return;}
     if(state.tab==='contracts'){if(state.contractIndex<contractSteps.length-1){state.contractIndex+=1;save();renderContracts();updateController();syncNativeSource({scroll:true});trackSpotlight();announce(`Stage 1 unit ${state.contractIndex+1} of ${contractSteps.length}.`);return;}completeTab('contracts');setTab('categorize');return;}
     if(state.tab==='categorize'){const step=currentCategoryStep();if(step&&!state.categoryCompleted.includes(step.id))state.categoryCompleted.push(step.id);if(state.categoryIndex<categorySteps.length-1){state.categoryIndex+=1;save();renderCategorize();announce(`Stage 2 unit ${state.categoryIndex+1} of ${categorySteps.length}.`);return;}completeTab('categorize');setTab('listen');return;}
-    if(state.tab==='evidence'){if(bankTransfers.has('stage4-transaction'))return;bankTransfers.add('stage4-transaction');try{const {list,index,unit}=currentUnit();transferEvidenceUnit(unit);if(!state.evidenceCompleted.includes(unit.id))state.evidenceCompleted.push(unit.id);save();if(index<list.length-1){goEvidenceIndex(index+1);return;}const missing=list.find(item=>!state.evidenceCompleted.includes(item.id));if(missing){goEvidenceIndex(evidenceIndexById.get(missing.id));announce(`Stage 4 尚有未完成步驟：${state.evidenceIndex+1}/${evidenceUnits.length}。系統已帶你返回補完。`);return;}completeTab('evidence');setTab('writing');}finally{bankTransfers.delete('stage4-transaction');}return;}
+    if(state.tab==='evidence'){await nextReading();return;}
     if(state.tab==='listen'){const step=currentListeningStep();if(noteTyping)return;if(step.kind==='guide'&&!state.listenCompleted.includes(step.id)){playListeningGuide(step);return;}if(step.kind==='transcript'&&!state.listenCompleted.includes(step.id))state.listenCompleted.push(step.id);if(state.listenIndex<LISTEN_STEP_COUNT-1){goListeningStep(state.listenIndex+1,{focusTranscript:true});return;}const missing=listeningSteps.find(item=>!state.listenCompleted.includes(item.id));if(missing){save();goListeningStep(missing.index,{focusTranscript:true});announce(`Stage 3 still has an incomplete step: ${missing.index+1}/${LISTEN_STEP_COUNT}.`);return;}completeTab('listen');save();setTab('evidence');return;}
-    if(state.tab==='writing'){const step=currentWritingStep();if(!state.writingCompleted.includes(step.id))state.writingCompleted.push(step.id);save();if(step.index<writingSteps.length-1){goWritingIndex(step.index+1,{rewind:false});return;}const missing=writingSteps.find(item=>!state.writingCompleted.includes(item.id));if(missing){goWritingIndex(missing.index,{rewind:false});announce(`Stage 5 尚有未完成步驟：${missing.index+1}/${writingSteps.length}。系統已帶你返回補完。`);return;}completeTab('writing');renderWriting();announce(`三項寫作已完成：${writingSteps.length}/${writingSteps.length}。`);}
+    if(state.tab==='writing')nextWriting();
   }
   function controllerPrev(){
     if(state.tab==='contracts'){if(state.contractIndex>0){state.contractIndex-=1;save();renderContracts();updateController();syncNativeSource({scroll:true});trackSpotlight();announce(`Stage 1 unit ${state.contractIndex+1} of ${contractSteps.length}.`);}return;}
     if(state.tab==='categorize'){if(state.categoryIndex>0){state.categoryIndex-=1;save();renderCategorize();announce(`Stage 2 unit ${state.categoryIndex+1} of ${categorySteps.length}.`);return;}setTab('contracts');return;}
-    if(state.tab==='evidence'){const {index}=currentUnit();if(index>0){goEvidenceIndex(index-1);return;}setTab('listen');return;}
+    if(state.tab==='evidence'&&state.evidenceIndex>0)goEvidenceIndex(state.evidenceIndex-1);
     if(state.tab==='listen'){if(state.listenIndex>0){goListeningStep(state.listenIndex-1,{focusTranscript:true});return;}setTab('categorize');return;}
-    if(state.tab==='writing'){if(state.writingIndex>0){goWritingIndex(state.writingIndex-1);return;}setTab('evidence');}
+    if(state.tab==='writing'&&state.writingIndex>0)goWritingIndex(state.writingIndex-1);
   }
   function navigateBookmark(key){if(!key)return;const [kind,value]=key.split(':');if(kind==='categorize'){const index=categorySteps.findIndex(step=>step.id===value);if(index>=0)state.categoryIndex=index;setTab('categorize');renderCategorize();}
     else if(kind==='evidence'){const index=evidenceIndexById.get(value);if(index!=null)state.evidenceIndex=index;state.unitId=evidenceUnits[state.evidenceIndex].id;setTab('evidence');renderEvidence();}
     else if(kind==='listen'){const index=listeningSteps.findIndex(step=>step.id===value);if(index>=0)state.listenIndex=index;setTab('listen');goListeningStep(state.listenIndex,{focusTranscript:true});}
     else if(kind==='writing'){const step=writingSteps.find(item=>item.id===value);if(step){state.writingTask=step.task;state.writingIndex=step.index;state.writingPositions[step.task]=step.index;}else if([8,9,10].includes(Number(value)))setWritingTask(Number(value));setTab('writing');}else if(kind==='contracts'){state.contractIndex=Math.max(0,Math.min(contractSteps.length-1,Number(value)||0));renderContracts();setTab('contracts');}else setTab('contracts');save();}
-  function openHelp(){const help={contracts:'依 Ringo 電郵的原文順序閱讀 27 個單位：19 個 boss-email 單位加八次即時來源探訪。顏色只標示任務或來源；圈號才是指定內容點；Type 6 紅線表示不寫入答案。',categorize:'依文件標題先做 8 個 page-level 暫定分類，再逐項判讀聆聽筆記表的 8 個欄目。跨任務頁會在「讀後修正」追加標記；這一章不提前抽取句子。',listen:'先完成 7 個 guided answer stops：連續播放會在指定句末自動停止，並把純錄音證據寫進原卷欄位。之後按原序逐句核對 107 個 transcript cues。跳步不冒充已聽或已完成；倒帶會重建之後的錄音狀態。',evidence:`按 2019 任務閱讀線完成 ${sourceEvidenceUnits.length} 個原有 Fact File 單位、三個相關 Podcast 重讀步驟及一次最終核對。Podcast 步驟只讀 Stage 3 已取得的筆記，不重播或改寫 Stage 3 狀態。跳步不冒充完成；所有原有四欄分析保持不變。`,writing:`完整 Model essay 進入 Stage 5 即時顯示；可用步驟下拉表直接前往 ${writingSteps.length} 個固定步驟。句式分析依「原註解、形式與語意、教學設計、語境與效果、句子公式」五欄顯示；來源探訪和返回仍保留。`};$('#gm-help-content').innerHTML=`<p>${help[state.tab]}</p><p><strong>目前位置：</strong> ${escape($('#gm-step-status').textContent)}</p>`;$('#gm-question-draft').value=state.questionDraft;const dialog=$('#gm-help-dialog');if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}
-  function switchSlot(next){save();activeSlot=String(next);state=sanitizeState(slots[activeSlot]);renderAll();$('#gm-save-status').textContent=`Slot ${activeSlot} · 已切換並自動儲存`;announce(`Switched to save slot ${activeSlot}.`);}
+  function openHelp(){const help={contracts:'依 Ringo 電郵的原文順序閱讀 27 個單位：19 個 boss-email 單位加八次即時來源探訪。顏色只標示任務或來源；圈號才是指定內容點；Type 6 紅線表示不寫入答案。',categorize:'依文件標題先做 8 個 page-level 暫定分類，再逐項判讀聆聽筆記表的 8 個欄目。跨任務頁會在「讀後修正」追加標記；這一章不提前抽取句子。',listen:'先完成 7 個 guided answer stops：連續播放會在指定句末自動停止，並把純錄音證據寫進原卷欄位。之後按原序逐句核對 107 個 transcript cues。跳步不冒充已聽或已完成；倒帶會重建之後的錄音狀態。',evidence:`按閱讀次序核對 ${sourceEvidenceUnits.length} 項原卷內容及 16 項錄音判斷。未聽的段落可在本頁播放，不會改變第 3 章的進度。完成核對後，按下一步收入證據庫。`,writing:`完整 Model essay 進入 Stage 5 即時顯示；可用步驟下拉表直接前往 ${writingSteps.length} 個固定步驟。句式分析依「原註解、形式與語意、教學設計、語境與效果、句子公式」五欄顯示；來源探訪和返回仍保留。`};$('#gm-help-content').innerHTML=`<p>${help[state.tab]}</p><p><strong>目前位置：</strong> ${escape($('#gm-step-status').textContent)}</p>${contextHelp()}`;$('#gm-question-draft').value=state.questionDraft;const dialog=$('#gm-help-dialog');if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}
+  function switchSlot(next){stopReview();$('#gm-audio')?.pause();save();activeSlot=String(next);state=sanitizeState(slots[activeSlot]);renderAll();$('#gm-save-status').textContent=`Slot ${activeSlot} · 已切換並自動儲存`;announce(`Switched to save slot ${activeSlot}.`);}
   function exportSlot(){save();const payload={format:'edmund-paper3-curation-save',version:VERSION,year:2019,level:'B2',slot:activeSlot,createdAt:new Date().toISOString(),state:sanitizeState(state)};const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));const anchor=document.createElement('a');anchor.href=url;anchor.download=`paper3-2019-b2-curation-slot-${activeSlot}.json`;anchor.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-  async function importSlot(file){try{if(!file||file.size>1024*1024)throw Error('存檔缺失或超過 1 MB');const payload=JSON.parse(await file.text());if(payload?.format!=='edmund-paper3-curation-save'||payload.version!==VERSION||payload.year!==2019||String(payload.level).toUpperCase()!=='B2'||!payload.state||typeof payload.state!=='object')throw Error('這不是 2019 B2 v10 的有效存檔');state=sanitizeState(payload.state);save();renderAll();$('#gm-save-status').textContent=`已驗證並匯入至 Slot ${activeSlot}`;}catch(error){$('#gm-save-status').textContent=`匯入失敗：${error.message}`;}}
+  async function importSlot(file){
+    try{
+      if(!file||file.size>1024*1024)throw Error('存檔缺失或超過 1 MB');
+      const p=JSON.parse(await file.text()),s=p?.state;
+      if(p?.format!=='edmund-paper3-curation-save'||![VERSION,'2019-b2-super-curation-v11','2019-b2-super-curation-v10'].includes(p.version)||p.year!==2019||p.level!=='B2'||s?.version!==p.version||!STAGE_ORDER.includes(s.tab)||!Number.isInteger(s.evidenceIndex)||!Number.isInteger(s.writingIndex))throw Error('請選擇 2019 B2 v10、v11 或 v12 的完整存檔。');
+      for(const key of ['notes','generatedNotes','plans','drafts'])if(!s[key]||Array.isArray(s[key])||typeof s[key]!=='object'||Object.values(s[key]).some(v=>typeof v!=='string'))throw Error('存檔的文字欄有誤，已保留原來進度。');
+      const ready=sanitizeState(s);
+      stopReview();cancelFlight();$('#gm-audio')?.pause();
+      state=ready;save();renderAll();
+      $('#gm-save-status').textContent=`已匯入存檔 ${activeSlot}${state.recovery.length?'，請在說明查看未能對應的位置。':''}`;
+    }catch(error){$('#gm-save-status').textContent=`匯入失敗 · ${error.message}`;}
+  }
 
   launch.addEventListener('click',()=>setCurationOpen(!curationOpen));$('#gm-close-curation').addEventListener('click',()=>setCurationOpen(false));
   $('#gm-prev-step').addEventListener('click',controllerPrev);$('#gm-next-step').addEventListener('click',controllerNext);$('#gm-help').addEventListener('click',openHelp);
@@ -999,7 +1619,6 @@
   $('#gm-slot').addEventListener('change',event=>switchSlot(event.target.value));$('#gm-save-now').addEventListener('click',save);$('#gm-export').addEventListener('click',exportSlot);
   $('#gm-import').addEventListener('change',async event=>{const file=event.target.files?.[0];await importSlot(file);event.target.value='';});
   $('#gm-question-draft').addEventListener('input',event=>{state.questionDraft=event.target.value;save();});$('#gm-return-route').addEventListener('click',returnToCuration);
-
   shell.addEventListener('click',event=>{
     const tab=event.target.closest('[data-tab]');if(tab){setTab(tab.dataset.tab);return;}
     const tabTarget=event.target.closest('[data-tab-target]');if(tabTarget){setTab(tabTarget.dataset.tabTarget);return;}
@@ -1012,22 +1631,15 @@
     const reveal=event.target.closest('[data-reveal-note]');if(reveal&&!reveal.disabled){typeSuggestedNote(reveal.dataset.revealNote);return;}
     const routeVisit=event.target.closest('[data-route-visit]');if(routeVisit){const unit=unitById.get(routeVisit.dataset.routeVisit);if(unit)visitSourceRoute(unit);return;}
     const writingTask=event.target.closest('[data-writing-task]');if(writingTask){setWritingTask(writingTask.dataset.writingTask);return;}
-    const previewSource=event.target.closest('[data-preview-source]');if(previewSource){renderModelPreview(previewSource.dataset.previewSource);return;}
-    const open=event.target.closest('[data-open-unit]');if(open){openUnit(open.dataset.openUnit);return;}
     const copy=event.target.closest('[data-copy-qab]');if(copy){const task=Number(copy.dataset.copyQab);const target=$(`#answer-${tasks[task].page}`);if(target){target.value=state.drafts[task];target.dispatchEvent(new Event('input',{bubbles:true}));jumpPage(tasks[task].page);announce(`Task ${task} draft copied to Question-Answer Book page`);}return;}
     const closeWindow=event.target.closest('[data-close-window]');if(closeWindow){closeWindow.dataset.closeWindow==='transcript'?closeTranscriptWindow():closeModelPreview();return;}
     const translationToggle=event.target.closest('[data-toggle-translation]');if(translationToggle){const windowNode=$('#gm-transcript-window'),show=windowNode.classList.toggle('show-translation');translationToggle.setAttribute('aria-pressed',String(show));translationToggle.textContent=show?'隱藏中文':'中文對照';return;}
-    if(event.target.closest('#gm-reset')){if(confirm(`只重設 2019 B2 Super Curation Slot ${activeSlot} 的進度、筆記、證據庫和草稿？其他 slots 與原卷 reader 不受影響。`)){slots[activeSlot]=defaultState();state=sanitizeState(slots[activeSlot]);save();renderAll();announce(`Super Curation Slot ${activeSlot} reset`);}return;}
+    if(event.target.closest('#gm-reset')){if(confirm(`只重設 2019 B2 Super Curation Slot ${activeSlot} 的進度、筆記、證據庫和草稿？其他 slots 與原卷 reader 不受影響。`)){stopReview();$('#gm-audio')?.pause();slots[activeSlot]=defaultState();state=sanitizeState(slots[activeSlot]);save();renderAll();announce(`Super Curation Slot ${activeSlot} reset`);}return;}
   });
   writingPractice.addEventListener('click',event=>{
     const task=event.target.closest('[data-writing-task]');if(task){setWritingTask(task.dataset.writingTask);return;}
     const copy=event.target.closest('[data-copy-qab]');if(copy){const number=Number(copy.dataset.copyQab),target=$(`#answer-${tasks[number].page}`);if(target){target.value=state.drafts[number];target.dispatchEvent(new Event('input',{bubbles:true}));jumpPage(tasks[number].page);announce(`Task ${number} draft copied to Question-Answer Book page.`);}return;}
     const native=event.target.closest('[data-native-page]');if(native)jumpPage(Number(native.dataset.nativePage));
-  });
-  $('.gm-evidence-rail').addEventListener('click',event=>{
-    const open=event.target.closest('[data-open-unit]');if(!open)return;
-    event.stopPropagation();
-    if(state.tab==='writing')openModelPreview([open.dataset.openUnit]);else openUnit(open.dataset.openUnit);
   });
   shell.addEventListener('change',event=>{const categoryJump=event.target.closest('[data-category-jump]');if(categoryJump){state.categoryIndex=Math.max(0,Math.min(categorySteps.length-1,Number(categoryJump.value)||0));save();renderCategorize();announce(`Jumped to Stage 2 unit ${state.categoryIndex+1} of ${categorySteps.length}.`);return;}const evidenceJump=event.target.closest('[data-evidence-jump]');if(evidenceJump){goEvidenceIndex(Number(evidenceJump.value));announce(`Jumped to Stage 4 unit ${state.evidenceIndex+1} of ${evidenceUnits.length}; skipped units remain incomplete.`);return;}const writingJump=event.target.closest('[data-writing-jump]');if(writingJump){goWritingIndex(Number(writingJump.value));announce(`Jumped to Stage 5 unit ${state.writingIndex+1} of ${writingSteps.length}; skipped units remain incomplete and the complete model remains visible.`);}});
   shell.addEventListener('keydown',event=>{
@@ -1039,7 +1651,7 @@
       if(event.key==='Home')index=0;if(event.key==='End')index=tabs.length-1;
       setTab(tabs[index].dataset.tab);return;
     }
-    if(event.target.matches('textarea,input,audio'))return;
+    if(event.target.matches('textarea,input,audio,select,[contenteditable]'))return;
     if(event.key==='ArrowRight'&&state.tab==='categorize'){event.preventDefault();controllerNext();}
     if(event.key==='ArrowLeft'&&state.tab==='categorize'){event.preventDefault();controllerPrev();}
     if(event.key==='ArrowRight'&&state.tab==='listen'){event.preventDefault();controllerNext();}
@@ -1049,17 +1661,23 @@
     if(event.key==='ArrowRight'&&state.tab==='writing'){event.preventDefault();controllerNext();}
     if(event.key==='ArrowLeft'&&state.tab==='writing'){event.preventDefault();controllerPrev();}
   });
-  document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;const preview=$('#gm-model-preview'),transcript=$('#gm-transcript-window'),dialog=$('#gm-help-dialog');if(preview&&!preview.hidden){closeModelPreview();event.preventDefault();return;}if(transcript&&!transcript.hidden){closeTranscriptWindow();event.preventDefault();return;}if(dialog?.open){dialog.close();event.preventDefault();}});
-
+  document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;if($('#gm-help-dialog').open)return;if(shell.classList.contains('show-bank')){toggleBank(false);return;}const preview=$('#gm-model-preview'),transcript=$('#gm-transcript-window'),dialog=$('#gm-help-dialog');if(preview&&!preview.hidden){closeModelPreview();event.preventDefault();return;}if(transcript&&!transcript.hidden){closeTranscriptWindow();event.preventDefault();return;}if(dialog?.open){dialog.close();event.preventDefault();}});
   const missingModelSources=[];
   for(const [task,model] of Object.entries(modelData.tasks))for(const section of model.sections)for(const sentence of section.sentences)for(const id of sentence.sources)if(!unitById.has(id))missingModelSources.push({task,sentence:sentence.text,id});
+  const nativeMarks=anchored.size,persistentNativeMarks=nativeMarks;
   renderAll();
-  const nativeMarks=markNativePhrases();
-  const persistentNativeMarks=buildPersistentEvidenceOverlays();
-  syncNativeSource({scroll:true});renderEvidenceRail();
-  addEventListener('resize',schedulePersistentEvidenceOverlayRefresh,{passive:true});addEventListener('load',schedulePersistentEvidenceOverlayRefresh,{once:true});
-  document.fonts?.ready.then(schedulePersistentEvidenceOverlayRefresh);
-  const reader=$('#reader');reader?.addEventListener('load',event=>{if(event.target.matches?.('img'))schedulePersistentEvidenceOverlayRefresh();},true);reader?.addEventListener('toggle',schedulePersistentEvidenceOverlayRefresh,true);
-  if('ResizeObserver' in window){persistentOverlayObserver=new ResizeObserver(schedulePersistentEvidenceOverlayRefresh);$$('.paper-page').forEach(page=>persistentOverlayObserver.observe(page));}
-  window.EDMUND_2019_B2_CURATION_DIAGNOSTICS=Object.freeze({version:VERSION,contractStepCount:contractSteps.length,contractBossCount:contractBossSteps.length,contractRouteCount:contractSteps.filter(step=>step.kind==='route').length,categoryStepCount:categorySteps.length,categoryPageCount:categorySteps.filter(step=>step.kind==='page').length,categoryNoteCount:categorySteps.filter(step=>step.kind==='note').length,listeningStepCount:listeningSteps.length,listeningGuideCount:listeningGuideSteps.length,listeningTranscriptCount:listeningTranscriptSteps.length,evidenceStepCount:evidenceUnits.length,evidenceSourceUnitCount:sourceEvidenceUnits.length,evidencePodcastReviewCount:evidenceUnits.filter(unit=>unit.kind==='podcast-review').length,evidenceAuditCount:evidenceUnits.filter(unit=>unit.kind==='audit').length,evidenceIds:evidenceUnits.map(unit=>unit.id),evidenceSteps:evidenceUnits.map(unit=>({id:unit.id,kind:unit.kind,noteId:unit.noteId||null,page:sourcePage(unit)})),evidenceFirstId:evidenceUnits[0].id,evidenceLastId:evidenceUnits.at(-1).id,evidencePageCounts:Object.fromEntries([...new Set(sourceEvidenceUnits.map(sourcePage))].map(page=>[page,sourceEvidenceUnits.filter(unit=>sourcePage(unit)===page).length])),evidenceStepPageCounts:Object.fromEntries([...new Set(evidenceUnits.map(sourcePage))].map(page=>[page,evidenceUnits.filter(unit=>sourcePage(unit)===page).length])),evidenceBankableCounts:Object.fromEntries([8,9,10].map(task=>[task,sourceEvidenceUnits.filter(unit=>bankTasks(unit).includes(task)).length])),missingStage4Analysis,writingStepCount:writingSteps.length,writingPrepCount:writingSteps.filter(step=>step.kind==='prep').length,writingTeachingCount:writingSteps.filter(step=>step.kind==='model').length,writingSourceCount:writingSteps.filter(step=>step.kind==='source').length,writingReturnCount:writingSteps.filter(step=>step.kind==='return').length,writingTaskCounts:Object.fromEntries([8,9,10].map(task=>[task,writingSteps.filter(step=>step.task===task).length])),writingTeachingCounts:Object.fromEntries([8,9,10].map(task=>[task,writingTeachingUnits[task].length])),writingSteps:writingSteps.map(step=>({id:step.id,index:step.index,task:step.task,kind:step.kind,sourceId:step.sourceId||null,teachingId:step.teachingId||null})),unitCount:units.length,decisionCount:DECISIONS.length,cueCount:listeningData.cueCount,audioOwnerCount:$$('#gm-audio').length,nativeMarks,persistentNativeMarks,nativeTaskParagraphs:$$('.gm-source-paragraph,.gm-contract-paragraph').length,saveSlotCount:5,missingModelSources,getState:()=>JSON.parse(JSON.stringify(state)),getEnvelope:()=>JSON.parse(JSON.stringify({version:VERSION,activeSlot,slots}))});
+  // Explicit links open a review once. Normal reloads retain the saved position.
+  const landing=new URL(location.href),at=landing.searchParams.get('lesson');
+  if(evidenceIds.has(at)||writeById.has(at)){
+    if(evidenceIds.has(at)){
+      state.evidenceIndex=evidenceIndexById.get(at);state.unitId=at;setTab('evidence',false);
+    }else{
+      const step=writeById.get(at);
+      state.writingTask=step.task;state.writingIndex=state.writingPositions[step.task]=step.index;
+      setTab('writing',false);
+    }
+    landing.searchParams.delete('lesson');
+    try{history.replaceState(history.state,'',landing.href);}catch{}
+  }
+  window.EDMUND_2019_B2_CURATION_DIAGNOSTICS=Object.freeze({version:VERSION,contractStepCount:contractSteps.length,contractBossCount:contractBossSteps.length,contractRouteCount:contractSteps.filter(step=>step.kind==='route').length,categoryStepCount:categorySteps.length,categoryPageCount:categorySteps.filter(step=>step.kind==='page').length,categoryNoteCount:categorySteps.filter(step=>step.kind==='note').length,listeningStepCount:listeningSteps.length,listeningGuideCount:listeningGuideSteps.length,listeningTranscriptCount:listeningTranscriptSteps.length,evidenceStepCount:evidenceUnits.length,evidenceSourceUnitCount:sourceEvidenceUnits.length,evidencePodcastReviewCount:evidenceUnits.filter(unit=>unit.kind==='podcast-review').length,evidenceAuditCount:evidenceUnits.filter(unit=>unit.kind==='audit').length,evidenceIds:evidenceUnits.map(unit=>unit.id),evidenceSteps:evidenceUnits.map(unit=>({id:unit.id,ids:unit.ids,kind:unit.kind,noteId:unit.noteId||null,page:sourcePage(unit)})),evidenceFirstId:evidenceUnits[0].id,evidenceLastId:evidenceUnits.at(-1).id,evidencePageCounts:Object.fromEntries([...new Set(sourceEvidenceUnits.map(sourcePage))].map(page=>[page,sourceEvidenceUnits.filter(unit=>sourcePage(unit)===page).length])),evidenceStepPageCounts:Object.fromEntries([...new Set(evidenceUnits.map(sourcePage))].map(page=>[page,evidenceUnits.filter(unit=>sourcePage(unit)===page).length])),evidenceBankableCounts:Object.fromEntries([8,9,10].map(task=>[task,groups.filter(g=>g.task===task).length])),missingStage4Analysis,writingStepCount:writingSteps.length,writingPrepCount:writingSteps.filter(step=>step.kind==='prep').length,writingTeachingCount:writingSteps.filter(step=>step.kind==='model').length,writingSourceCount:writingSteps.filter(step=>step.kind==='source').length,writingReturnCount:writingSteps.filter(step=>step.kind==='return').length,writingTaskCounts:Object.fromEntries([8,9,10].map(task=>[task,writingSteps.filter(step=>step.task===task).length])),writingTeachingCounts:Object.fromEntries([8,9,10].map(task=>[task,writingTeachingUnits[task].length])),writingSteps:writingSteps.map(step=>({id:step.id,index:step.index,task:step.task,kind:step.kind,sourceId:step.sourceId||null,teachingId:step.teachingId||null})),unitCount:units.length,decisionCount:DECISIONS.length,cueCount:listeningData.cueCount,audioOwnerCount:$$('#gm-audio').length,nativeMarks,persistentNativeMarks,nativeTaskParagraphs:$$('.gm-source-paragraph,.gm-contract-paragraph').length,saveSlotCount:5,missingModelSources,getState:()=>JSON.parse(JSON.stringify(state)),getEnvelope:()=>JSON.parse(JSON.stringify({version:VERSION,activeSlot,slots}))});
 })();
