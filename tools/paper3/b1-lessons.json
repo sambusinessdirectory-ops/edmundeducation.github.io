@@ -83,6 +83,20 @@
       151
     ]
   },
+  "2020": {
+    "size": 17008023,
+    "sha256": "af966e02b2f9f88c74fbd10d69e29341754059d1bd41cffeef3c8935d6045405",
+    "title": "2020 B1 · Paper 3 Super Curation | Star Pod",
+    "file": "2020-b1-af966e02b2f9f88c.html",
+    "integrity": "sha256-r5ZuArL5+Ix0+9ENaeKTQXVAWdG9Qc/+7zyJNdYEVAU=",
+    "counts": [
+      128,
+      15,
+      306,
+      267,
+      219
+    ]
+  },
   "2021": {
     "size": 14675867,
     "sha256": "7eba46c937a869b036a580d540c05e437ddf5200aaf05c29ce66d0d6d4611da5",

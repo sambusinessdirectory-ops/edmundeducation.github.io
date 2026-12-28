@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-b1-full-catalogue-20261228-v1",
-  "scope": "Publish the eleven completed 2012–2025 B1 lessons and link thirteen five-stage courses. Retain all native reader and search URLs.",
-  "currentReleaseNote": "11 new courses. Existing 2014 and 2018 B1 releases linked. The 2020 native reader remains unchanged.",
+  "release": "paper3-b1-2020-star-pod-20261228-v1",
+  "scope": "Add the five-stage 2020 B1 Star Pod lesson to the 2012–2025 catalogue. Retain the original readers, search links and thirteen earlier courses.",
+  "currentReleaseNote": "All 14 years are available. The new 2020 B1 course has 935 steps and 12 podcast reviews.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -1589,26 +1589,26 @@
     },
     {
       "path": "dse-paper3-analysis.html",
-      "sha256": "f579191d6f71ed5b56baa9bbb8eb515208b83290c1af69235348d5c20f4a754e",
+      "sha256": "c2955a981771021b6003148533fa6e16de75598dd4c0484b188f38e91e7cba4f",
       "requirements": [
         "V7-SRC-01",
         "V7-A11Y-01",
         "V7-RESP-01",
         "V7-TEST-01"
       ],
-      "evidence": "The year and level views include an independent five-stage selection for the 13 completed B1 years, alongside existing native choices. The HTML selects the current portal module.",
+      "evidence": "The year and level views include an independent five-stage selection for the 14 completed B1 years, alongside existing native choices. The HTML selects the current portal module.",
       "status": "verified"
     },
     {
       "path": "dse-paper3-analysis.js",
-      "sha256": "6da4696bc594ac19b9a59b569354408b7ff3fd57bb30e6a33cc92d8e4ed774fa",
+      "sha256": "8d0f69f1028f105d0f6c7ff40a7b59b46ba829d0383fdb2bded66fcb62be90c0",
       "requirements": [
         "V7-SRC-01",
         "V7-A11Y-01",
         "V7-RESP-01",
         "V7-TEST-01"
       ],
-      "evidence": "The year and level views include an independent five-stage selection for the 13 completed B1 years, alongside existing native choices. The HTML selects the current portal module.",
+      "evidence": "The year and level views include an independent five-stage selection for the 14 completed B1 years, alongside existing native choices. The HTML selects the current portal module.",
       "status": "verified"
     },
     {
@@ -1928,14 +1928,14 @@
     },
     {
       "path": "paper3/index.html",
-      "sha256": "e6a370dd3142b03e923184636c01328ae17b524b846870bb90e7d17883dd3876",
+      "sha256": "ae0c2524137b29f8f4091ed7df527fe37dbe000f8cbfb57eb0ba4a8e30f91a68",
       "requirements": [
         "V7-SRC-01",
         "V7-A11Y-01",
         "V7-RESP-01",
         "V7-TEST-01"
       ],
-      "evidence": "All 30 original cards are retained. The additional navigation lists the 13 complete B1 lessons, in reverse year order.",
+      "evidence": "All 30 original cards are retained. The additional navigation lists the 14 complete B1 lessons, in reverse year order.",
       "status": "verified"
     },
     {
@@ -2444,6 +2444,32 @@
         "V7-TEST-01"
       ],
       "evidence": "Routes an explicit full-course request and preserves stage parameters. Distinguishes earlier partial lessons while keeping original reader URLs and fragment navigation."
+    },
+    {
+      "path": "paper3/2020-b1/curation/index.html",
+      "sha256": "11e514db08ec5c5e1c98066f6a56b2e2331d8c753c5e5bfd92393574c35c3abd",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-BOOT-01",
+        "V7-ARCH-01",
+        "V7-PLAYER-01",
+        "V7-STATE-01"
+      ],
+      "evidence": "Loads the verified 2020 B1 standalone lesson. Stage lengths [128, 15, 306, 267, 219]. SHA-256 af966e02b2f9f88c74fbd10d69e29341754059d1bd41cffeef3c8935d6045405. The loader checks the complete response before rendering, with retry and a native-reader fallback."
+    },
+    {
+      "path": "paper3/2020-b1/index.html",
+      "sha256": "e954f1da2ffa89a728df021be0d815a8b41dc40a88365c988726c7e4cbb50015",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Shows an explicit five-stage course link and preserves the original reader, form fields, search targets and stored work."
     }
   ],
   "verificationCommands": [
@@ -2510,7 +2536,7 @@
     "FROM_START=1 node tools/test-2014-b1-final.mjs"
   ],
   "result": "verified",
-  "revision": "paper3-b1-full-catalogue-20261228-v1",
+  "revision": "paper3-b1-2020-star-pod-20261228-v1",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -7550,10 +7576,10 @@
       ]
     },
     {
-      "id": "P3-B1-DEC28-DSE-PAPER3-ANALYSIS-HTML",
+      "id": "P3-B1-STAR-POD-DSE-PAPER3-ANALYSIS-HTML",
       "path": "dse-paper3-analysis.html",
       "status": "verified",
-      "sha256": "f579191d6f71ed5b56baa9bbb8eb515208b83290c1af69235348d5c20f4a754e",
+      "sha256": "c2955a981771021b6003148533fa6e16de75598dd4c0484b188f38e91e7cba4f",
       "requirementIds": [
         "V7-SRC-01",
         "V7-A11Y-01",
@@ -7567,7 +7593,7 @@
       "lineByLineCitations": [
         "2025_B2_Super_Curation_Line_by_Line.md, lines 63–262, 1153–1232 and 1233–1570. Compare paper3/2025-b2/reader.js, super-curation.js and listening-notes.js."
       ],
-      "evidence": "The year and level views include an independent five-stage selection for the 13 completed B1 years, alongside existing native choices. The HTML selects the current portal module.",
+      "evidence": "The year and level views include an independent five-stage selection for the 14 completed B1 years, alongside existing native choices. The HTML selects the current portal module.",
       "verification": [
         "node tools/paper3/test-b1-entries.cjs http://127.0.0.1:47619",
         "node tools/paper3/test-b1-full.cjs http://127.0.0.1:47619 /tmp/b1-checks",
@@ -7576,10 +7602,10 @@
       ]
     },
     {
-      "id": "P3-B1-DEC28-DSE-PAPER3-ANALYSIS-JS",
+      "id": "P3-B1-STAR-POD-DSE-PAPER3-ANALYSIS-JS",
       "path": "dse-paper3-analysis.js",
       "status": "verified",
-      "sha256": "6da4696bc594ac19b9a59b569354408b7ff3fd57bb30e6a33cc92d8e4ed774fa",
+      "sha256": "8d0f69f1028f105d0f6c7ff40a7b59b46ba829d0383fdb2bded66fcb62be90c0",
       "requirementIds": [
         "V7-SRC-01",
         "V7-A11Y-01",
@@ -7593,7 +7619,7 @@
       "lineByLineCitations": [
         "2025_B2_Super_Curation_Line_by_Line.md, lines 63–262, 1153–1232 and 1233–1570. Compare paper3/2025-b2/reader.js, super-curation.js and listening-notes.js."
       ],
-      "evidence": "The year and level views include an independent five-stage selection for the 13 completed B1 years, alongside existing native choices. The HTML selects the current portal module.",
+      "evidence": "The year and level views include an independent five-stage selection for the 14 completed B1 years, alongside existing native choices. The HTML selects the current portal module.",
       "verification": [
         "node tools/paper3/test-b1-entries.cjs http://127.0.0.1:47619",
         "node tools/paper3/test-b1-full.cjs http://127.0.0.1:47619 /tmp/b1-checks",
@@ -8315,10 +8341,10 @@
       ]
     },
     {
-      "id": "P3-B1-DEC28-PAPER3-INDEX-HTML",
+      "id": "P3-B1-STAR-POD-PAPER3-INDEX-HTML",
       "path": "paper3/index.html",
       "status": "verified",
-      "sha256": "e6a370dd3142b03e923184636c01328ae17b524b846870bb90e7d17883dd3876",
+      "sha256": "ae0c2524137b29f8f4091ed7df527fe37dbe000f8cbfb57eb0ba4a8e30f91a68",
       "requirementIds": [
         "V7-SRC-01",
         "V7-A11Y-01",
@@ -8332,7 +8358,7 @@
       "lineByLineCitations": [
         "2025_B2_Super_Curation_Line_by_Line.md, lines 63–262, 1153–1232 and 1233–1570. Compare paper3/2025-b2/reader.js, super-curation.js and listening-notes.js."
       ],
-      "evidence": "All 30 original cards are retained. The additional navigation lists the 13 complete B1 lessons, in reverse year order.",
+      "evidence": "All 30 original cards are retained. The additional navigation lists the 14 complete B1 lessons, in reverse year order.",
       "verification": [
         "node tools/paper3/test-b1-entries.cjs http://127.0.0.1:47619",
         "node tools/paper3/test-b1-full.cjs http://127.0.0.1:47619 /tmp/b1-checks",
@@ -10310,6 +10336,62 @@
       "status": "verified",
       "sha256": "d372b93ff316a1a6ac4b6f73671dfc04d8da820b4b38293aa3b193e0ff3f8d65",
       "evidence": "Routes an explicit full-course request and preserves stage parameters. Distinguishes earlier partial lessons while keeping original reader URLs and fragment navigation.",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2, pp. 12–18, 57 and 87. Entry, state, source identity, navigation and responsive controls.",
+        "V7 manifest and Golden Manual builder section 10. The deployment check uses each B1 paper’s own lesson counts."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, lines 63–262, 1153–1232 and 1233–1570. Compare paper3/2025-b2/reader.js, super-curation.js and listening-notes.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-b1-entries.cjs http://127.0.0.1:47619",
+        "node tools/paper3/test-b1-full.cjs http://127.0.0.1:47619 /tmp/b1-checks",
+        "node tools/test-dse-paper3-analysis-portal.mjs",
+        "node tools/paper3/test-2024-b1.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2020-b1/curation/index.html",
+      "id": "P3-B1-STAR-POD-PAPER3-2020-B1-CURATION-INDEX-HTML",
+      "status": "verified",
+      "sha256": "11e514db08ec5c5e1c98066f6a56b2e2331d8c753c5e5bfd92393574c35c3abd",
+      "evidence": "Loads the verified 2020 B1 standalone lesson. Stage lengths [128, 15, 306, 267, 219]. SHA-256 af966e02b2f9f88c74fbd10d69e29341754059d1bd41cffeef3c8935d6045405. The loader checks the complete response before rendering, with retry and a native-reader fallback.",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-BOOT-01",
+        "V7-ARCH-01",
+        "V7-PLAYER-01",
+        "V7-STATE-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2, pp. 12–18, 57 and 87. Entry, state, source identity, navigation and responsive controls.",
+        "V7 manifest and Golden Manual builder section 10. The deployment check uses each B1 paper’s own lesson counts."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, lines 63–262, 1153–1232 and 1233–1570. Compare paper3/2025-b2/reader.js, super-curation.js and listening-notes.js."
+      ],
+      "verification": [
+        "node tools/paper3/test-b1-entries.cjs http://127.0.0.1:47619",
+        "node tools/paper3/test-b1-full.cjs http://127.0.0.1:47619 /tmp/b1-checks",
+        "node tools/test-dse-paper3-analysis-portal.mjs",
+        "node tools/paper3/test-2024-b1.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2020-b1/index.html",
+      "id": "P3-B1-STAR-POD-PAPER3-2020-B1-INDEX-HTML",
+      "status": "verified",
+      "sha256": "e954f1da2ffa89a728df021be0d815a8b41dc40a88365c988726c7e4cbb50015",
+      "evidence": "Shows an explicit five-stage course link and preserves the original reader, form fields, search targets and stored work.",
       "requirementIds": [
         "V7-SRC-01",
         "V7-A11Y-01",

@@ -9,6 +9,7 @@ const origin=new URL(process.argv[2]).origin;
 const native=y=>y==='2025'?'/dse-paper3-2025-b1-data-file.html':'/paper3/'+y+'-b1/';
 const course=y=>manifest[y]?'/paper3/'+y+'-b1/curation/':native(y)+'?curation=1';
 const years=Object.keys(manifest).concat('2014','2018').sort().reverse();
+assert.deepEqual(years,Array.from({length:14},(_,i)=>String(2025-i)));
 const cacheBust=()=>'?entryCheck='+Date.now();
 (async()=>{
  const b=await chromium.launch({headless:true});try{
@@ -21,11 +22,16 @@ const cacheBust=()=>'?entryCheck='+Date.now();
  if(process.env.SHOTS)await p.screenshot({path:process.env.SHOTS+'/catalogue.png'});
  const module=fs.readFileSync(path.join(root,'dse-paper3-analysis.js'),'utf8');
  const publicModule=await (await p.request.get(origin+'/dse-paper3-analysis.js'+cacheBust())).text();
- assert.equal(publicModule===module,true,'Portal module differs from the checked source');
+ // Match the single neural audio origin rewrite in the Pages production build.
+ const expectedModule=origin==='https://edmundeducation.com'
+  ? module.replace('https://edmund-neural-audio.edmundeducation.workers.dev/v1/listening/catalog',
+                   'https://ookkxzgpdclzrrhfmvqx.supabase.co/functions/v1/public-audio-relay/v1/listening/catalog')
+  : module;
+ assert.equal(publicModule===expectedModule,true,'Portal module differs from the checked source');
  const src=module.slice(module.indexOf('const b1Lessons ='),module.indexOf('const SUPABASE_CONFIG'));
  const render=Function('readerFor','escapeHtml',src+';return readerLinkFor')(()=>['/test','test'],String);
  for(const y of years)assert.ok(render(y,'B1').includes('href="'+course(y)+'"'));
- for(const y of ['2020','2026'])assert.ok(!render(y,'b1').includes('data-b1-lesson'));
+ assert.ok(!render('2026','b1').includes('data-b1-lesson'));
  for(const y of years)assert.ok(!render(y,'b2').includes('data-b1-lesson'));
  // A portal test never needs to supply credentials or write a real learner record.
  for(const y of Object.keys(manifest)){
@@ -39,15 +45,17 @@ const cacheBust=()=>'?entryCheck='+Date.now();
   console.log(y,'original reader + full course link');
   await q.close();
  }
- const response=await p.goto(origin+native('2016')+'?curation=1&stage=4',{waitUntil:'commit'});
- await p.waitForURL(u=>u.pathname===course('2016')&&u.searchParams.get('stage')==='4',{timeout:20000});
- await p.waitForFunction(()=>window.B1?.stage===4,null,{timeout:90000});
- assert.equal(await p.evaluate(()=>document.documentElement.dataset.b1Release),manifest['2016'].sha256);
+ for(const y of ['2016','2020']){
+  await p.goto(origin+native(y)+'?curation=1&stage=4',{waitUntil:'commit'});
+  await p.waitForURL(u=>u.pathname===course(y)&&u.searchParams.get('stage')==='4',{timeout:20000});
+  await p.waitForFunction(()=>window.B1?.stage===4,null,{timeout:90000});
+  assert.equal(await p.evaluate(()=>document.documentElement.dataset.b1Release),manifest[y].sha256);
+ }
  await p.route('**/*.workers.dev/**',r=>r.fulfill({status:200,headers:{'access-control-allow-origin':'*'},body:'<title>unverified</title>'}));
  await p.goto(origin+course('2015')+cacheBust(),{waitUntil:'domcontentloaded'});
  await p.locator('#retry').waitFor({timeout:15000});
  assert.ok(!await p.evaluate(()=>window.B1));
  assert.equal(await p.locator('nav a').first().getAttribute('href'),native('2015'));
- console.log('30 native cards, 13 five-stage links, portal labels, stage link and failed-integrity recovery passed.');
+ console.log('30 native cards, 14 five-stage links, portal labels, stage link and failed-integrity recovery passed.');
  }finally{await b.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

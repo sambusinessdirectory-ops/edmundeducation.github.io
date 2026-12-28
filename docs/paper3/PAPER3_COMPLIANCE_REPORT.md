@@ -1,8 +1,35 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-b1-full-catalogue-20261228-v1`
+Compliance revision: `paper3-b1-2020-star-pod-20261228-v1`
 
-## B1 five-stage catalogue · 28 December 2026
+## 2020 B1 · Star Pod · 28 December 2026
+
+The [2020 B1 course](/paper3/2020-b1/curation/) completes the 14 years from 2012 to 2025. It opens from the [catalogue](/paper3/#b1-curation), the analysis portal and the [original paper](/paper3/2020-b1/). The native paper keeps its existing fields, scans and links.
+
+The 17,008,023-byte release contains 935 steps. The five stages have 128, 15, 306, 267 and 219 steps. The public file matched the finished standalone byte for byte. Version `6e44c59e-d9c9-4b37-a2c0-5ec80d289cd3` of the existing static asset Worker adds one file. Its eleven previous lessons retain their hashes in `tools/paper3/b1-lessons.json`.
+
+### Verification
+
+Chromium and WebKit on the local site loaded the production assets, checked navigation through all five stages of each of the twelve standalone courses and played a sample of each recording. The mobile catalogue check covered all 14 course links and 30 native cards. Direct Stage 4 requests worked for 2016 and 2020. A deliberately corrupted test response showed the retry and original reader options.
+
+For 2020, both desktop engines checked the 12 podcast reviews, their 29 distinct clauses and 24 visits from Stage 5 back to the evidence and then to the model. At phone width the test sampled a review and return for each writing task.
+
+```sh
+node tools/paper3/test-b1-entries.cjs http://127.0.0.1:47619
+node tools/paper3/test-b1-full.cjs http://127.0.0.1:47619 /tmp/b1-checks
+node tools/test-dse-paper3-analysis-portal.mjs
+node tools/paper3/test-2024-b1.cjs
+```
+
+### Implementation evidence
+
+- P3-B1-STAR-POD-DSE-PAPER3-ANALYSIS-HTML · `dse-paper3-analysis.html`
+- P3-B1-STAR-POD-DSE-PAPER3-ANALYSIS-JS · `dse-paper3-analysis.js`
+- P3-B1-STAR-POD-PAPER3-2020-B1-CURATION-INDEX-HTML · `paper3/2020-b1/curation/index.html`
+- P3-B1-STAR-POD-PAPER3-2020-B1-INDEX-HTML · `paper3/2020-b1/index.html`
+- P3-B1-STAR-POD-PAPER3-INDEX-HTML · `paper3/index.html`
+
+## Previous release · B1 five-stage catalogue · 28 December 2026
 
 The [Paper 3 catalogue](/paper3/#b1-curation) now lists 13 complete lessons. The existing 2014 and 2018 guides open through their own native launchers. The 2020 reader and 2026 papers retain their previous behaviour. The 11 new lessons use separate paths ending in `/curation/`. The original native pages keep their source anchors and saved fields.
 
