@@ -165,6 +165,6 @@ assert.match(catalogue, /目前可開啟 30 份/);
 assert.match(portalHtml, /30 份教材/);
 assert.ok(catalogue.includes('/paper3/2024-b2/'), 'Catalogue missing /paper3/2024-b2/');
 assert.ok(portalJs.includes('"2024-b2":["/paper3/2024-b2/"'), 'Portal routing missing 2024 B2 reader');
-assert.match(portalHtml, /dse-paper3-analysis\.js\?v=20261227-2024b1/);
+assert.match(portalHtml, /dse-paper3-analysis\.js\?v=20261228-b1-full/);
 
 console.log("2026 DSE Paper 3 B1/B2 reader validation passed.");

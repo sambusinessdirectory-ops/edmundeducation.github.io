@@ -1,6 +1,54 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2018-b1-griffin-20261228-v1`
+Compliance revision: `paper3-b1-full-catalogue-20261228-v1`
+
+## B1 five-stage catalogue · 28 December 2026
+
+The [Paper 3 catalogue](/paper3/#b1-curation) now lists 13 complete lessons. The existing 2014 and 2018 guides open through their own native launchers. The 2020 reader and 2026 papers retain their previous behaviour. The 11 new lessons use separate paths ending in `/curation/`. The original native pages keep their source anchors and saved fields.
+
+The published learner files are the assembled standalone HTML releases. Each includes its own recording and scans. Together they contain 7,969 positions and occupy 174,792,301 bytes. Their immutable asset names and full SHA-256 values are in `tools/paper3/b1-lessons.json`. The asset host is the static-only Worker `edmund-paper3-b1-20261228.edmundeducation.workers.dev`, version `9cc03d5e-d83a-4608-9c6e-12855bebd962`. The course pages verify each file before installing it under the school site's origin. Older assets must remain available while a page still points to them. The site contains neither the local source bundles nor the teacher QA archives.
+
+### Verification scope
+
+The 11 uploaded files matched the originals byte for byte. Chromium and WebKit each exercised five stages and at least two seconds of recording playback for every new course on a local origin using the production assets. The browser checks below exercise the catalogue, all new native links, an explicit Stage 4 request and rejection of an invalid file. The 2024 native reader passed both engines’ search, persistence, scan and mobile checks. These results cover delivery of existing lessons. The release workflow and subsequent production checks establish the live version.
+
+Run a local HTTP server on port 47619 from this repository. With Playwright installed, run the following commands. To verify the deployed pages, use the school origin in place of the local base URL.
+
+```sh
+node tools/paper3/test-b1-entries.cjs http://127.0.0.1:47619
+node tools/paper3/test-b1-full.cjs http://127.0.0.1:47619 /tmp/b1-checks
+node tools/test-dse-paper3-analysis-portal.mjs
+node tools/paper3/test-2024-b1.cjs
+```
+
+### Implementation evidence
+
+- P3-B1-DEC28-DSE-PAPER3-2025-B1-DATA-FILE-HTML · `dse-paper3-2025-b1-data-file.html`
+- P3-B1-DEC28-DSE-PAPER3-ANALYSIS-HTML · `dse-paper3-analysis.html`
+- P3-B1-DEC28-DSE-PAPER3-ANALYSIS-JS · `dse-paper3-analysis.js`
+- P3-B1-DEC28-PAPER3-2012-B1-CURATION-INDEX-HTML · `paper3/2012-b1/curation/index.html`
+- P3-B1-DEC28-PAPER3-2012-B1-INDEX-HTML · `paper3/2012-b1/index.html`
+- P3-B1-DEC28-PAPER3-2013-B1-CURATION-INDEX-HTML · `paper3/2013-b1/curation/index.html`
+- P3-B1-DEC28-PAPER3-2013-B1-INDEX-HTML · `paper3/2013-b1/index.html`
+- P3-B1-DEC28-PAPER3-2015-B1-CURATION-INDEX-HTML · `paper3/2015-b1/curation/index.html`
+- P3-B1-DEC28-PAPER3-2015-B1-INDEX-HTML · `paper3/2015-b1/index.html`
+- P3-B1-DEC28-PAPER3-2016-B1-CURATION-INDEX-HTML · `paper3/2016-b1/curation/index.html`
+- P3-B1-DEC28-PAPER3-2016-B1-INDEX-HTML · `paper3/2016-b1/index.html`
+- P3-B1-DEC28-PAPER3-2017-B1-CURATION-INDEX-HTML · `paper3/2017-b1/curation/index.html`
+- P3-B1-DEC28-PAPER3-2017-B1-INDEX-HTML · `paper3/2017-b1/index.html`
+- P3-B1-DEC28-PAPER3-2019-B1-CURATION-INDEX-HTML · `paper3/2019-b1/curation/index.html`
+- P3-B1-DEC28-PAPER3-2019-B1-INDEX-HTML · `paper3/2019-b1/index.html`
+- P3-B1-DEC28-PAPER3-2021-B1-CURATION-INDEX-HTML · `paper3/2021-b1/curation/index.html`
+- P3-B1-DEC28-PAPER3-2021-B1-INDEX-HTML · `paper3/2021-b1/index.html`
+- P3-B1-DEC28-PAPER3-2022-B1-CURATION-INDEX-HTML · `paper3/2022-b1/curation/index.html`
+- P3-B1-DEC28-PAPER3-2022-B1-INDEX-HTML · `paper3/2022-b1/index.html`
+- P3-B1-DEC28-PAPER3-2023-B1-CURATION-INDEX-HTML · `paper3/2023-b1/curation/index.html`
+- P3-B1-DEC28-PAPER3-2023-B1-INDEX-HTML · `paper3/2023-b1/index.html`
+- P3-B1-DEC28-PAPER3-2024-B1-CURATION-INDEX-HTML · `paper3/2024-b1/curation/index.html`
+- P3-B1-DEC28-PAPER3-2024-B1-INDEX-HTML · `paper3/2024-b1/index.html`
+- P3-B1-DEC28-PAPER3-2025-B1-CURATION-INDEX-HTML · `paper3/2025-b1/curation/index.html`
+- P3-B1-DEC28-PAPER3-B1-ENTRY-JS · `paper3/b1-entry.js`
+- P3-B1-DEC28-PAPER3-INDEX-HTML · `paper3/index.html`
 
 ## 2018 B1 · Griffin Workshop
 
