@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-b1-2020-star-pod-20261228-v1",
-  "scope": "Add the five-stage 2020 B1 Star Pod lesson to the 2012–2025 catalogue. Retain the original readers, search links and thirteen earlier courses.",
-  "currentReleaseNote": "All 14 years are available. The new 2020 B1 course has 935 steps and 12 podcast reviews.",
+  "release": "paper3-2019-b2-evidence-writing-v12-20261229",
+  "scope": "2019 B2 · Repair Stage 4 and Stage 5, their recording and note links, progress migration and source navigation.",
+  "currentReleaseNote": "2019 B2 v12 includes 279 print decisions, 16 timed listening reviews, an audit and 262 writing steps across Tasks 8, 9 and 10.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -2470,9 +2470,70 @@
         "V7-TEST-01"
       ],
       "evidence": "Shows an explicit five-stage course link and preserves the original reader, form fields, search targets and stored work."
+    },
+    {
+      "path": "paper3/2019-b2/index.html",
+      "sha256": "de3ba2a30dae2647c8f4a8def48b8ebc2692ef31d485531bd257d0cb44dfb68c",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-NOTE-02",
+        "V7-VIS-01",
+        "V7-MOTION-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Loads the versioned curriculum, styles and controller in the original 2019 B2 reader. Verified the browser response hashes and access to the paper and answer booklet."
+    },
+    {
+      "path": "paper3/2019-b2/curation-lessons.js",
+      "sha256": "a9606d1099265a499847c16eb8e418642ab99bbbe969833e76a2d34de0424b50",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-NOTE-02",
+        "V7-VIS-01",
+        "V7-MOTION-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "279 reading units cover 214 written and visual records plus the acknowledgement. The 16 replays account for all 28 spoken sources used in writing. Four headings and 36 sentences have five teaching fields, 115 explained syntax chunks, 84 content ranges and 111 contextual uses. All 25 assessed meanings have source support."
+    },
+    {
+      "path": "paper3/2019-b2/super-curation.css",
+      "sha256": "0ff4a28783f34d322de4d7d96efd8d977b9aaf26bdccaf11f8f25dcde82efc7b",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-NOTE-02",
+        "V7-VIS-01",
+        "V7-MOTION-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Separate syntax, evidence, correction and use colours. Checks cover focused anchors, visible Next and Close controls, source context, scroll restoration, resizable windows and normal and reduced motion at desktop and reduced viewport sizes."
+    },
+    {
+      "path": "paper3/2019-b2/super-curation.js",
+      "sha256": "4444c0f659e1c4849bfaf09b94aeec55f5b95aca3ea22b4586e53190ffdd9563",
+      "requirements": [
+        "V7-SRC-01",
+        "V7-NOTE-02",
+        "V7-VIS-01",
+        "V7-MOTION-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "evidence": "Restores missing recording links and precise page positions, preserves notes and a single player, reconciles the 112 rows into 71 facts plus context and aliases, and derives use marks from visits. Verified forward, repeat, rewind, escape, storage failure, migration, import and all five save slots."
     }
   ],
   "verificationCommands": [
+    "node tools/paper3/test-2019-b2-crosswalk.cjs",
+    "node tools/paper3/test-2019-b2-storage.cjs",
+    "node tools/paper3/test-2019-b2-interactions.cjs chromium",
+    "node tools/paper3/test-2019-b2-playback.cjs chromium",
+    "AUDIO=real MOTION=no-preference node tools/paper3/test-2019-b2-repair.cjs",
+    "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 1100",
+    "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 768",
+    "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 640",
+    "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 webkit 390",
     "node tools/paper3/test-b1-entries.cjs http://127.0.0.1:47619",
     "node tools/paper3/test-b1-full.cjs http://127.0.0.1:47619 /tmp/b1-checks",
     "node tools/test-dse-paper3-analysis-portal.mjs",
@@ -2536,7 +2597,7 @@
     "FROM_START=1 node tools/test-2014-b1-final.mjs"
   ],
   "result": "verified",
-  "revision": "paper3-b1-2020-star-pod-20261228-v1",
+  "revision": "paper3-2019-b2-evidence-writing-v12-20261229",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -3289,60 +3350,72 @@
       ]
     },
     {
-      "id": "P3-2019-P4-INDEX",
+      "id": "P3-2019-B2-V12-INDEX-HTML",
       "path": "paper3/2019-b2/index.html",
       "status": "verified",
-      "sha256": "7a00424dda74a171760ce6e1f55d28f46c214cd726e4eea526a151c0821cdba4",
+      "sha256": "de3ba2a30dae2647c8f4a8def48b8ebc2692ef31d485531bd257d0cb44dfb68c",
       "requirementIds": [
-        "V7-GOV-01",
-        "V7-STATE-01",
+        "V7-SRC-01",
+        "V7-NOTE-02",
+        "V7-VIS-01",
+        "V7-MOTION-01",
+        "V7-RESP-01",
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "A corrected learner-facing implementation must be loaded under a fresh deterministic release key so persisted and cached clients receive the governed runtime."
+        "Golden Manual v8.2 pp. 60–62, 125–129, 135, 142–149 and 180–183. Original positions, late decisions, timing, bank admission, preview and return.",
+        "All Mistakes Review pp. 41, 77, 143, 147–149, 158–159 and 196–202.",
+        "English Sentence Structures Pedagogical Analysis TC pp. 2–5 and 26–28."
       ],
       "lineByLineCitations": [
-        "The 2025 reference loader version-locks the stage controller and styles that implement the inspected interaction state."
+        "2025_B2_Super_Curation_Line_by_Line.md lines 497–798, 1041–1570 and 2096–2263. Compare paper3/2025-b2/super-curation.js lines 902–916 and the corresponding reader and source-preview controls."
       ],
       "verification": [
-        "The page loads the learner-facing cleanup controller under 20261210-stage4-ux-cleanup while retaining the governed Stage 5 model and styles; local browser suites exercise those production assets."
-      ]
+        "node tools/paper3/test-2019-b2-crosswalk.cjs",
+        "node tools/paper3/test-2019-b2-storage.cjs",
+        "node tools/paper3/test-2019-b2-interactions.cjs chromium",
+        "node tools/paper3/test-2019-b2-playback.cjs chromium",
+        "AUDIO=real MOTION=no-preference node tools/paper3/test-2019-b2-repair.cjs",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 1100",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 768",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 640",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 webkit 390"
+      ],
+      "evidence": "Loads the versioned curriculum, styles and controller in the original 2019 B2 reader. Verified the browser response hashes and access to the paper and answer booklet."
     },
     {
-      "id": "P3-2019-P3-CONTROLLER",
+      "id": "P3-2019-B2-V12-SUPER-CURATION-JS",
       "path": "paper3/2019-b2/super-curation.js",
       "status": "verified",
-      "sha256": "2a0df44ea0d654d907ad43ec14deb93533639b09bca0a7c50c48d3da8a6939b8",
+      "sha256": "4444c0f659e1c4849bfaf09b94aeec55f5b95aca3ea22b4586e53190ffdd9563",
       "requirementIds": [
-        "V7-PLAYER-01",
-        "V7-MEDIA-03",
-        "V7-CUE-01",
-        "V7-CUE-02",
-        "V7-CUE-03",
-        "V7-NOTE-01",
+        "V7-SRC-01",
         "V7-NOTE-02",
-        "V7-NAV-02",
-        "V7-STATE-01",
-        "V7-STATE-02",
-        "V7-TRANS-01",
-        "V7-TRANS-02",
-        "V7-TRANS-04",
-        "V7-REMOUNT-01",
-        "V7-A11Y-01",
+        "V7-VIS-01",
+        "V7-MOTION-01",
+        "V7-RESP-01",
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Golden Manual v8.2 bidirectional media-time projection, authentic note-field ownership, separately readable content points, cumulative display-only prerequisite projection, complete source analysis, stable state restoration and Stage 4 reading of Stage 3 Podcast notes at the relevant source boundaries without mutating their content"
+        "Golden Manual v8.2 pp. 60–62, 125–129, 135, 142–149 and 180–183. Original positions, late decisions, timing, bank admission, preview and return.",
+        "All Mistakes Review pp. 41, 77, 143, 147–149, 158–159 and 196–202.",
+        "English Sentence Structures Pedagogical Analysis TC pp. 2–5 and 26–28."
       ],
       "lineByLineCitations": [
-        "The actual 2025 controllers keep generated note points separately readable, make Stage 4 source-led and atomic, retain prior-stage teaching on later stages, render cumulative annotations independently of saved completion, and restore positions through stable identities rather than stale numeric indexes."
+        "2025_B2_Super_Curation_Line_by_Line.md lines 497–798, 1041–1570 and 2096–2263. Compare paper3/2025-b2/super-curation.js lines 902–916 and the corresponding reader and source-preview controls."
       ],
       "verification": [
-        "node --check paper3/2019-b2/super-curation.js",
-        "node tools/test-2019-b2-stage3-seek-projection.cjs — verifies all six complete generated notes, semicolon-preserving multiline generation, reached-cue sparse-save repair, legacy compressed-block migration, learner-text preservation, rewind and replay",
-        "node tools/test-2019-b2-stage4-complete-analysis.cjs — traverses all 218 displayed steps: 214 unchanged source-analysis units, cumulative Brighthouse/cinema-home/film-budget Podcast readings and the final audit; verifies the six exact source runs, Podcast alignment, unchanged Stage 3 state, complete 18/19/26 evidence totals, no learner-facing IDs/CP/projection explanations, normal-motion Next under 500 ms, source targeting, viewport behavior, mobile rendering and v10→v11 work preservation",
-        "node tools/test-2019-b2-stage5-full-model.cjs — verifies complete 16/10/21-unit models arranged as 6/4/8 authored paragraphs, individually selectable sentences, 281 direct jump options, step 77 without fabricated completion, a zero-pixel viewport delta after Next Step, five requested analysis rows, reload and 390 px layout"
-      ]
+        "node tools/paper3/test-2019-b2-crosswalk.cjs",
+        "node tools/paper3/test-2019-b2-storage.cjs",
+        "node tools/paper3/test-2019-b2-interactions.cjs chromium",
+        "node tools/paper3/test-2019-b2-playback.cjs chromium",
+        "AUDIO=real MOTION=no-preference node tools/paper3/test-2019-b2-repair.cjs",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 1100",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 768",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 640",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 webkit 390"
+      ],
+      "evidence": "Restores missing recording links and precise page positions, preserves notes and a single player, reconciles the 112 rows into 71 facts plus context and aliases, and derives use marks from visits. Verified forward, repeat, rewind, escape, storage failure, migration, import and all five save slots."
     },
     {
       "id": "P3-2019-P4-ROUTE-MANIFEST",
@@ -3366,25 +3439,38 @@
       ]
     },
     {
-      "id": "P3-2019-P3-STYLES",
+      "id": "P3-2019-B2-V12-SUPER-CURATION-CSS",
       "path": "paper3/2019-b2/super-curation.css",
       "status": "verified",
-      "sha256": "c3267a709410552a3c0afccfd587da31468fb45993c01b4337b0d12af23faca6",
+      "sha256": "0ff4a28783f34d322de4d7d96efd8d977b9aaf26bdccaf11f8f25dcde82efc7b",
       "requirementIds": [
-        "V7-NOTE-01",
-        "V7-A11Y-01",
+        "V7-SRC-01",
+        "V7-NOTE-02",
+        "V7-VIS-01",
+        "V7-MOTION-01",
         "V7-RESP-01",
         "V7-TEST-01"
       ],
       "goldenManualCitations": [
-        "Generated content points must remain individually readable in the authentic note surface and its non-destructive evidence mirrors; cumulative inline, overlay and visual annotations must remain readable without flooding large source blocks on desktop or mobile."
+        "Golden Manual v8.2 pp. 60–62, 125–129, 135, 142–149 and 180–183. Original positions, late decisions, timing, bank admission, preview and return.",
+        "All Mistakes Review pp. 41, 77, 143, 147–149, 158–159 and 196–202.",
+        "English Sentence Structures Pedagogical Analysis TC pp. 2–5 and 26–28."
       ],
       "lineByLineCitations": [
-        "The 2025 presentation grammar keeps generated evidence visually separated without changing its wording or ownership and preserves cumulative native-source ink through the active Stage 4 position."
+        "2025_B2_Super_Curation_Line_by_Line.md lines 497–798, 1041–1570 and 2096–2263. Compare paper3/2025-b2/super-curation.js lines 902–916 and the corresponding reader and source-preview controls."
       ],
       "verification": [
-        "Chromium preserves source-heading stamp alignment and ownership on combined page 9, generated-note newlines and read-only later-stage note projection, while verifying quiet task highlights, red rejection strokes, transparent large-target edge outlines, page-anchored per-line overlays, responsive authored model paragraphs, the five-row sentence panel and responsive reflow; the obsolete evidence-flight animation is absent."
-      ]
+        "node tools/paper3/test-2019-b2-crosswalk.cjs",
+        "node tools/paper3/test-2019-b2-storage.cjs",
+        "node tools/paper3/test-2019-b2-interactions.cjs chromium",
+        "node tools/paper3/test-2019-b2-playback.cjs chromium",
+        "AUDIO=real MOTION=no-preference node tools/paper3/test-2019-b2-repair.cjs",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 1100",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 768",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 640",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 webkit 390"
+      ],
+      "evidence": "Separate syntax, evidence, correction and use colours. Checks cover focused anchors, visible Next and Close controls, source context, scroll restoration, resizable windows and normal and reduced motion at desktop and reduced viewport sizes."
     },
     {
       "id": "P3-2019-P5-MODELS",
@@ -10410,6 +10496,40 @@
         "node tools/paper3/test-b1-full.cjs http://127.0.0.1:47619 /tmp/b1-checks",
         "node tools/test-dse-paper3-analysis-portal.mjs",
         "node tools/paper3/test-2024-b1.cjs"
+      ]
+    },
+    {
+      "path": "paper3/2019-b2/curation-lessons.js",
+      "id": "P3-2019-B2-V12-CURATION-LESSONS-JS",
+      "status": "verified",
+      "sha256": "a9606d1099265a499847c16eb8e418642ab99bbbe969833e76a2d34de0424b50",
+      "evidence": "279 reading units cover 214 written and visual records plus the acknowledgement. The 16 replays account for all 28 spoken sources used in writing. Four headings and 36 sentences have five teaching fields, 115 explained syntax chunks, 84 content ranges and 111 contextual uses. All 25 assessed meanings have source support.",
+      "requirementIds": [
+        "V7-SRC-01",
+        "V7-NOTE-02",
+        "V7-VIS-01",
+        "V7-MOTION-01",
+        "V7-RESP-01",
+        "V7-TEST-01"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 60–62, 125–129, 135, 142–149 and 180–183. Original positions, late decisions, timing, bank admission, preview and return.",
+        "All Mistakes Review pp. 41, 77, 143, 147–149, 158–159 and 196–202.",
+        "English Sentence Structures Pedagogical Analysis TC pp. 2–5 and 26–28."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md lines 497–798, 1041–1570 and 2096–2263. Compare paper3/2025-b2/super-curation.js lines 902–916 and the corresponding reader and source-preview controls."
+      ],
+      "verification": [
+        "node tools/paper3/test-2019-b2-crosswalk.cjs",
+        "node tools/paper3/test-2019-b2-storage.cjs",
+        "node tools/paper3/test-2019-b2-interactions.cjs chromium",
+        "node tools/paper3/test-2019-b2-playback.cjs chromium",
+        "AUDIO=real MOTION=no-preference node tools/paper3/test-2019-b2-repair.cjs",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 1100",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 768",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 640",
+        "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 webkit 390"
       ]
     }
   ]

@@ -1,6 +1,45 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-b1-2020-star-pod-20261228-v1`
+Compliance revision: `paper3-2019-b2-evidence-writing-v12-20261229`
+
+## 2019 B2 · Evidence and model writing · 29 December 2026
+
+The [2019 B2 lesson](/paper3/2019-b2/) uses the 2019 paper, B2 recording, V2.1 fact-line analysis and supplied model answers. The source register and model files retain their original hashes. The course keeps the original five chapters and the Stage 3 player. Corrections to recording identity feed both later chapters.
+
+### Reading and writing
+
+- Stage 4 has 296 steps. There are 279 print or image decisions, eight recording reviews for Task 8 and eight for Task 10, then a completion audit. Task 9 uses the written sources. The [minimum number of ushers](/paper3/2019-b2/?lesson=A05) demonstrates the distinction between a first mention and confirmation of one fact. An unheard review stays pending when skipped.
+- All 28 spoken sources used in the answers have a timed review. They yield 21 distinct facts. The 71 evidence groups across all sources divide into 30, 16 and 25. All 112 earlier rows were checked. The seven without visits are background or excluded material. The other 105 distinct IDs support 111 visits. Repeated references retain their own use explanations.
+- Stage 5 has 262 steps. Each of four headings and 36 sentences has five teaching fields. Each of the 111 source visits returns to the same model phrase. [The cleaning example](/paper3/2019-b2/?lesson=writing-8-model-13) shows a passive construction and concession. The reader retains paragraph and genre boundaries, the original booklet and learner drafts.
+
+### Verification
+
+The 2019 V2.1 analysis matched the 420 preserved records across all four fields. The separately checked content map covers all 25 assessed meanings. The chapter walkthrough verified the 296 reading steps and 262 writing steps using the actual buttons and unmodified lesson assets. Chromium at 1440 px played every review with normal motion. Reduced-motion tests used a completed listening fixture in Chromium at 1100, 768 and 640 px and WebKit at 390 px. The 640 × 480 viewport checks the space available at 200% on a 1280 × 960 screen. These are simulated viewports.
+
+The playback check verifies each clip against the original recording and confirms that replay preserves the previous clock, generated notes and personal text. Separate checks covered navigation and return, double clicks, resizing, repeated uses and over 770 storage and continuity assertions including repeat asset checks on fresh responses. The old v11 walkthroughs have fixed counts and IDs from that release. They remain historical fixtures. The v12 tests exercise the new route, with the original compliance workflow unchanged.
+
+The reference checks use Golden Manual v8.2 pp. 60–62, 125–129, 135, 142–149, 180–183, All Mistakes Review pp. 41, 77, 143, 147–149, 158–159, 196–202 and English Sentence Structures pp. 2–5 and 26–28. See `2025_B2_Super_Curation_Line_by_Line.md` lines 497–798, 1041–1570 and 2096–2263 together with the actual 2025 B2 controller and reader.
+
+From the repository root, serve port 8719 locally and make Playwright available to Node. The crosswalk accepts the supplied V2.1 Markdown path as an optional argument for field-by-field comparison.
+
+```sh
+node tools/paper3/test-2019-b2-crosswalk.cjs
+node tools/paper3/test-2019-b2-storage.cjs
+node tools/paper3/test-2019-b2-interactions.cjs chromium
+node tools/paper3/test-2019-b2-playback.cjs chromium
+AUDIO=real MOTION=no-preference node tools/paper3/test-2019-b2-repair.cjs
+node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 1100
+node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 768
+node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 640
+node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 webkit 390
+```
+
+### Implementation evidence
+
+- P3-2019-B2-V12-INDEX-HTML · `paper3/2019-b2/index.html` — Loads the versioned curriculum, styles and controller in the original 2019 B2 reader. Verified the browser response hashes and access to the paper and answer booklet.
+- P3-2019-B2-V12-CURATION-LESSONS-JS · `paper3/2019-b2/curation-lessons.js` — 279 reading units cover 214 written and visual records plus the acknowledgement. The 16 replays account for all 28 spoken sources used in writing. Four headings and 36 sentences have five teaching fields, 115 explained syntax chunks, 84 content ranges and 111 contextual uses. All 25 assessed meanings have source support.
+- P3-2019-B2-V12-SUPER-CURATION-CSS · `paper3/2019-b2/super-curation.css` — Separate syntax, evidence, correction and use colours. Checks cover focused anchors, visible Next and Close controls, source context, scroll restoration, resizable windows and normal and reduced motion at desktop and reduced viewport sizes.
+- P3-2019-B2-V12-SUPER-CURATION-JS · `paper3/2019-b2/super-curation.js` — Restores missing recording links and precise page positions, preserves notes and a single player, reconciles the 112 rows into 71 facts plus context and aliases, and derives use marks from visits. Verified forward, repeat, rewind, escape, storage failure, migration, import and all five save slots.
 
 ## 2020 B1 · Star Pod · 28 December 2026
 

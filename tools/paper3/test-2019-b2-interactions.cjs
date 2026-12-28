@@ -1,0 +1,74 @@
+const pw=require('playwright'),fs=require('fs'),assert=require('assert/strict');
+const output=process.env.PAPER3_EVIDENCE_DIR||'/tmp/p3b2-2019';
+fs.mkdirSync(output,{recursive:true});
+const url=process.env.LESSON||'http://127.0.0.1:8719/paper3/2019-b2/';
+const engine=process.argv[2]||'chromium',tag=process.env.TAG||'trial';
+(async()=>{
+const browser=await pw[engine].launch({headless:true});
+const errors=[],out=[];
+try{
+ const p=await browser.newPage({viewport:{width:1440,height:960},reducedMotion:'reduce',serviceWorkers:'block'});
+ p.on('pageerror',e=>{errors.push(e.message);console.log('ERROR',e.message)});
+ p.setDefaultTimeout(12000);
+ const open=async suffix=>{await p.goto(url+suffix,{waitUntil:'domcontentloaded',timeout:50000});await p.waitForFunction(()=>window.EDMUND_2019_B2_CURATION_DIAGNOSTICS)};
+ await open('?lesson=A05');
+ const $=s=>p.locator(s),click=s=>$(s).click(),tab=t=>click('[data-tab='+t+']'),st=()=>p.evaluate(()=>window.EDMUND_2019_B2_CURATION_DIAGNOSTICS.getState()),next=()=>click('#gm-next-step'),back=()=>click('#gm-prev-step');
+ const jump=(t,n)=>$('[data-'+t+'-jump]').selectOption(String(n-1));
+ const info=await p.evaluate(()=>{let d=window.EDMUND_2019_B2_CURATION_DIAGNOSTICS;return {r:d.evidenceIds,w:d.writingSteps}});
+ const at=id=>jump('evidence',info.r.indexOf(id)+1),use=(u,i=0)=>jump('writing',info.w.filter(s=>s.sourceId==='2019-B2-'+u&&s.kind==='source')[i].index+1);
+ const pass=t=>{console.log('OK',t);out.push(t)};
+ assert.equal((await st()).unitId,'A05');await next();assert.equal((await st()).evidenceCompleted.length,0);
+ await at('2019-stage4-final-evidence-audit');assert.match(await $('.decision-sheet h2').textContent(),/295/);await next();assert.equal((await st()).unitId,'P06.01');assert.ok(await $('#gm-prev-step').isDisabled());pass('unheard, direct link, final audit');
+ await click('[data-audio-only]');
+ assert.equal(await $('[data-evidence-jump] option:not(:disabled)').count(),16);
+ await $('#gm-evidence input[type=search]').fill('ten ushers');assert.ok(await $('[data-evidence-jump] option:not(:disabled)').count()>=1);
+ await $('#gm-evidence input[type=search]').fill('');await click('[data-audio-only]');
+ await at('P10.16');assert.equal(await $('#page-10 .gm-category-page-stamp').count(),2);
+ await back();assert.equal(await $('#page-10 .gm-category-page-stamp').count(),1);
+ await at('P11.15');assert.ok(await $('#reader [data-print-id="P11.12"].paper-strike').count());
+ await back();assert.equal(await $('#reader [data-print-id="P11.12"].paper-strike').count(),0);
+ const target=$('#reader [data-print-id="P11.15"]').first();await target.press('Enter');assert.equal((await st()).unitId,'P11.15');pass('search, classification, keyboard, correction and rewind');
+ await at('P07.11');const before=await $('#reader').evaluate(n=>n.scrollTop);
+ await click('[data-plan]');await click('[data-plan]');assert.ok(Math.abs(await $('#reader').evaluate(n=>n.scrollTop)-before)<2);
+ await click('[data-lesson-tools]');await click('#gm-spotlight-toggle');assert.ok(await $('.gm-spotlight').isVisible());await click('#gm-spotlight-toggle');
+ await click('#gm-bookmark');await $('.gm-controller-state input').fill('P07.11');assert.equal(await $('#gm-bookmark-jump option').count(),2);await click('[data-lesson-tools]');pass('plan, spotlight, bookmark search');
+ await tab('writing');assert.ok(await $('#gm-prev-step').isDisabled());await click('.gm-rail-item[data-bank-id="U0185"]');
+ assert.equal(await $('.navy-use').count(),0);assert.equal(await $('.is-consumed').count(),0);assert.equal((await st()).useEvents.length,0);await p.keyboard.press('Escape');
+ await use('U0185');assert.ok(await $('.preview-context svg path.navy-use').count());const rect=()=>$('#gm-model-preview').boundingBox();
+ const drag=async(sel,dx,dy)=>{const d=await $(sel).boundingBox();await p.mouse.move(d.x+d.width/2,d.y+d.height/2);await p.mouse.down();await p.mouse.move(d.x+d.width/2+dx,d.y+d.height/2+dy,{steps:5});await p.mouse.up()};
+ for(const dir of ['nw','se','ne','sw']){
+   const b=await rect();await drag('#gm-model-preview [data-resize='+dir+']',dir.endsWith('e')?-16:16,dir.startsWith('n')?12:-12);const c=await rect();
+   assert.ok(c.width<b.width&&c.height<b.height,[dir,JSON.stringify(b),JSON.stringify(c)]);
+ }
+ const box=await rect();await drag('#gm-model-preview .gm-window-head',-25,-18);assert.ok((await rect()).x<box.x);
+ await tab('evidence');assert.ok(await $('#gm-model-preview').isHidden());assert.equal(await $('.is-consumed').count(),0);
+ await tab('writing');assert.ok(await $('#gm-model-preview').isVisible());await next();assert.ok(await $('#gm-model-preview').isHidden());pass('voluntary preview, exact stairs, four handles, move, Escape, tab switch');
+ await use('U0283');await next();await use('U0283',1);await back();assert.equal(await $('.is-consumed[data-bank-id="U0283"]').count(),1);
+ await use('U0283');await back();assert.equal(await $('.is-consumed[data-bank-id="U0283"]').count(),0);
+ await jump('writing',65);await click('[data-writing-task="10"]');await click('[data-writing-task="8"]');assert.equal((await st()).writingIndex,64);
+ await click('.model-meta [data-native-page]');assert.ok(await $('#answer-12').isVisible());await click('#gm-return-route');assert.equal((await st()).writingIndex,64);pass('repeated use, rewind, task position, answer booklet');
+ await tab('listen');await $('#gm-transcript-window [data-close-window]').click();
+ const note=$('[data-curation-note="brighthouse"]');
+ const text='My own value  \n  test\n';
+ await note.fill(text);await $('[data-audio-seek]').fill('960');await p.waitForTimeout(380);
+ const s=await st();assert.equal(Object.keys(s.generatedNotes).length,6);assert.ok(s.notes.brighthouse.startsWith(text));
+ assert.ok(s.generatedNotes['film-budget'].includes('past decade'));
+ await tab('writing');await use('U0358');assert.equal(await $('#gm-model-preview .gm-note-mirror.navy-use').count(),1);
+ assert.equal(await $('.gm-note-mirror').textContent(),'At least ten ushers are needed.');
+ assert.equal(await $('#gm-model-preview .talk-row .navy-use').count(),1);
+ const old=await st();await click('#gm-model-preview [data-review-play]');await p.waitForTimeout(350);await next();
+ assert.deepEqual((await st()).notes,old.notes);
+ await tab('listen');await $('[data-audio-seek]').fill('500');await p.waitForTimeout(180);assert.equal(await note.inputValue(),text);pass('note line, interrupted replay, rewind and exact learner text');
+ await tab('evidence');await at('P06.14');await p.emulateMedia({reducedMotion:'no-preference'});await p.reload({waitUntil:'domcontentloaded'});
+ await $('#gm-next-step').waitFor();assert.equal((await st()).unitId,'P06.14');
+ await $('#gm-next-step').evaluate(b=>{b.click();b.click()});
+ assert.equal(await $('.quote-flight').count(),1);
+ await tab('writing');await p.waitForTimeout(570);assert.equal((await st()).evidenceCompleted.length,0);
+ await tab('evidence');await next();await p.waitForFunction(()=>!document.querySelector('.quote-flight'));assert.equal((await st()).evidenceCompleted.length,1);
+ await back();assert.equal(await $('.gm-rail-item').count(),0);await next();assert.equal((await st()).evidenceCompleted.length,1);
+ pass('motion, double Next, interruption and backward visibility');
+ await open('?lesson=writing-8-model-13');assert.equal((await st()).writingIndex,64);assert.equal((await st()).tab,'writing');
+ await click('#gm-help');assert.ok(await $('#gm-help-dialog').isVisible());await p.keyboard.press('Escape');await p.waitForTimeout(80);assert.ok(await $('#gm-help-dialog').isHidden());
+ pass('model address and contextual help');assert.deepEqual(errors,[]);
+}finally{fs.writeFileSync(output+'/'+tag+'-'+engine+'-edges.json',JSON.stringify({out,errors},null,2));await browser.close()}
+})().catch(e=>{console.error(e.message.slice(0,950),e.stack.split('\n').at(-1));process.exitCode=1})
