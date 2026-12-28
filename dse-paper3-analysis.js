@@ -10,13 +10,36 @@ function readerFor(year = state.year, level = state.level) {
   return READER_2026[`${year}-${String(level).toLowerCase()}`] || fullReaderFor(year, level);
 }
 
+const b1Lessons = Object.freeze({
+  "2025": "/paper3/2025-b1/curation/",
+  "2024": "/paper3/2024-b1/curation/",
+  "2023": "/paper3/2023-b1/curation/",
+  "2022": "/paper3/2022-b1/curation/",
+  "2021": "/paper3/2021-b1/curation/",
+  "2019": "/paper3/2019-b1/curation/",
+  "2018": "/paper3/2018-b1/?curation=1",
+  "2017": "/paper3/2017-b1/curation/",
+  "2016": "/paper3/2016-b1/curation/",
+  "2015": "/paper3/2015-b1/curation/",
+  "2014": "/paper3/2014-b1/?curation=1",
+  "2013": "/paper3/2013-b1/curation/",
+  "2012": "/paper3/2012-b1/curation/"
+});
+
 function readerLinkFor(year = state.year, level = state.level) {
   const reader = readerFor(year, level);
   if (!reader) return "";
   const sourceNote = Number(year) === 2026
     ? "資料檔原文可選取 · 逐頁中文對照 · 可儲存筆記 · 答題簿及錄音未隨附件提供"
     : "原文可選取 · 圖表及插圖 · 中英對照 · 可儲存答案";
-  return `<a class="selection-card is-available" href="${escapeHtml(reader[0])}" style="display:block;text-decoration:none;margin:18px 0;border:2px solid #16727c;background:#e8f3ec"><span class="card-kicker">${escapeHtml(`${year} ${String(level).toUpperCase()}`)} · SOURCE READER</span><strong style="font-size:clamp(24px,3vw,38px)">Data File 分析 + PP</strong><small>${escapeHtml(reader[1])} · ${sourceNote}</small><span class="card-status">開啟原文閱讀及練習</span><span class="card-arrow" aria-hidden="true">→</span></a>`;
+  const nativeLink = `<a class="selection-card is-available" href="${escapeHtml(reader[0])}" style="display:block;text-decoration:none;margin:18px 0;border:2px solid #16727c;background:#e8f3ec"><span class="card-kicker">${escapeHtml(`${year} ${String(level).toUpperCase()}`)} · SOURCE READER</span><strong style="font-size:clamp(24px,3vw,38px)">Data File 分析 + PP</strong><small>${escapeHtml(reader[1])} · ${sourceNote}</small><span class="card-status">開啟原文閱讀及練習</span><span class="card-arrow" aria-hidden="true">→</span></a>`;
+  const lesson = String(level).toLowerCase() === "b1" && b1Lessons[Number(year)];
+  if (!lesson) return nativeLink;
+  return `<a class="selection-card is-available" data-b1-lesson="${Number(year)}" href="${lesson}" style="display:block;text-decoration:none;margin:18px 0;border:2px solid #146257;background:#e3f4ef">
+    <span class="card-kicker">${Number(year)} B1 · 五階段完整版</span>
+    <strong style="font-size:clamp(24px,3vw,38px)">Super Curation</strong>
+    <small>任務指示 · 資料分類 · 聆聽錄音 · 逐句取證 · 三篇寫作</small>
+    <span class="card-status">開始課堂</span><span class="card-arrow" aria-hidden="true">→</span></a>` + nativeLink;
 }
 
 const SUPABASE_CONFIG = window.EDMUND_SUPABASE || {};
