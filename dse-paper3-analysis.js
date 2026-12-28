@@ -16,6 +16,7 @@ const b1Lessons = Object.freeze({
   "2023": "/paper3/2023-b1/curation/",
   "2022": "/paper3/2022-b1/curation/",
   "2021": "/paper3/2021-b1/curation/",
+  "2020": "/paper3/2020-b1/curation/",
   "2019": "/paper3/2019-b1/curation/",
   "2018": "/paper3/2018-b1/?curation=1",
   "2017": "/paper3/2017-b1/curation/",

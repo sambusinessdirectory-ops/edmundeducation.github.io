@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2020 B1 · Paper 3 Super Curation | Star Pod</title>
+<meta name="lesson-file-sha256" content="af966e02b2f9f88c74fbd10d69e29341754059d1bd41cffeef3c8935d6045405">
+<link rel="preconnect" href="https://edmund-paper3-b1-20261228.edmundeducation.workers.dev" crossorigin>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f0f6f3;color:#123b36;font-family:-apple-system,BlinkMacSystemFont,"PingFang HK",sans-serif}
+main{width:min(92%,38rem);margin:clamp(36px,14vh,150px) auto;padding:clamp(24px,6vw,54px);border-radius:24px;background:#fff;border:1px solid #c6dcd4}
+small{color:#156359;font-weight:700;letter-spacing:.12em}h1{font:700 clamp(32px,6vw,50px)/1.07 Georgia,serif;margin:16px 0}
+p{line-height:1.7}progress{width:100%;height:10px;accent-color:#14665b}a{color:#125e53;text-underline-offset:.24em}
+nav{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem}
+button{border:none;border-radius:8px;padding:10px 22px;color:#fff;background:#15574f;font:inherit;cursor:pointer}
+</style></head>
+<body><main><small>HKDSE ENGLISH　/　PAPER 3</small>
+<h1>2020 B1<br>Super Curation</h1>
+<p>任務指示　資料分類　聆聽錄音　逐句取證　三篇寫作</p>
+<progress max="1" aria-label="載入課堂"></progress>
+<p id="status" role="status">正在載入原卷及錄音（17.0 MB）…</p>
+<noscript>請開啟 JavaScript 使用互動課堂。</noscript>
+<button hidden id="retry">重新載入</button>
+<nav><a href="/paper3/2020-b1/">閱讀原卷</a><a href="/paper3/#b1-curation">其他年份</a></nav>
+</main>
+<script>
+(async () => {
+  'use strict';
+  const source = 'https://edmund-paper3-b1-20261228.edmundeducation.workers.dev/2020-b1-af966e02b2f9f88c.html';
+  const expected = 'af966e02b2f9f88c74fbd10d69e29341754059d1bd41cffeef3c8935d6045405';
+  const retry = document.getElementById('retry');
+  const status = document.getElementById('status');
+  const meter = document.querySelector('progress');
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 120000);
+  let html;
+  try {
+    const response = await fetch(source, {
+      mode:'cors', credentials:'omit', redirect:'error', referrerPolicy:'no-referrer',
+      signal:controller.signal, integrity:'sha256-r5ZuArL5+Ix0+9ENaeKTQXVAWdG9Qc/+7zyJNdYEVAU='
+    });
+    if (!response.ok) throw new Error('Lesson unavailable');
+    const file = await response.arrayBuffer();
+    const hash = new Uint8Array(await crypto.subtle.digest('SHA-256',file));
+    if (Array.from(hash,b=>b.toString(16).padStart(2,'0')).join('') !== expected)
+      throw new Error('Lesson checksum mismatch');
+    html = new TextDecoder('utf-8',{fatal:true}).decode(file);
+  } catch (error) {
+    status.textContent = '未能完整載入課堂。請檢查網絡後重試，或先閱讀原卷。';
+    retry.hidden = false;
+    retry.onclick = () => location.reload();
+    meter.hidden = true;
+    console.error('Paper 3 B1', error);
+    return;
+  } finally {
+    clearTimeout(timeout);
+  }
+  // Replace the loading page only after checking the entire pinned release.
+  // Running in this document preserves the site's origin, save slots and step URL.
+  document.open();
+  document.write(html);
+  document.close();
+  document.documentElement.dataset.b1Release = expected;
+})();
+</script>
+<script type="module" src="/study-support.mjs?v=20260907-study4"></script></body></html>
