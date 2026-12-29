@@ -22,7 +22,10 @@ const emblems=Object.freeze({
  'proverb-33':'⚘','proverb-34':'≋','proverb-35':'↺','proverb-36':'⚒',
  'proverb-37':'◴','proverb-38':'◎','proverb-39':'◒','proverb-40':'☼',
  'proverb-41':'✧','proverb-42':'虎','proverb-43':'⚙','proverb-44':'♜',
- 'proverb-45':'◔','proverb-46':'?','proverb-47':'↝','proverb-48':'≋'
+ 'proverb-45':'◔','proverb-46':'?','proverb-47':'↝','proverb-48':'≋',
+ 'proverb-49':'☾','proverb-50':'↻','proverb-51':'☍','proverb-52':'✝',
+ 'proverb-53':'◑','proverb-54':'♡','proverb-55':'♦','proverb-56':'◓',
+ 'proverb-57':'✦','proverb-58':'☾'
 });
 export function illustration(lesson,symbol=emblems[lesson.id]) {
  assert(symbol&&[...symbol].length===1);
