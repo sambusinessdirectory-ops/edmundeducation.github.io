@@ -118,7 +118,10 @@
     stopNarration();
     button.disabled = true;
     try {
-      let url = state.audioUrls.get(normalized);
+      const clip = button.dataset.edmundVoiceKind === "prompt"
+        ? window.EDMUND_IDIOM_CLIPS?.[button.closest(".question-card")?.dataset.edmundRecordId]
+        : null;
+      let url = clip?.text === normalized ? clip.src : state.audioUrls.get(normalized);
       if (!url) {
         const controller = new AbortController();
         const timeoutId = window.setTimeout(() => controller.abort(), VOICE_REQUEST_TIMEOUT_MS);

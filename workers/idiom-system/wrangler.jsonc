@@ -5,6 +5,9 @@
   "compatibility_date": "2026-07-22",
   "workers_dev": true,
   "preview_urls": false,
+  "r2_buckets": [
+    { "binding": "IDIOM_AUDIO", "bucket_name": "edmund-assets" }
+  ],
   "ratelimits": [
     {
       "name": "ADMIN_LOGIN_RATE_LIMITER",
