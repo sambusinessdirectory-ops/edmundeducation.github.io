@@ -70,7 +70,7 @@ async function bankJSON(path) {
 async function loadLibrary() {
   const [imports, editions] = await Promise.all([
     bankJSON('import-manifest.json?v=20261021-speaking1'),
-    bankJSON('editions/catalogue.json?v=editions-14417667b2f6')
+    bankJSON('editions/catalogue.json?v=editions-3130a32dd5a1')
   ]);
   const originals = ['data.json','driving-data.json','self-care-data.json','mario-data.json','subtitles-data.json', ...imports.map(row => row.file)];
   const revised = new Map(editions.filter(row => row.original).map(row => [row.original, row]));

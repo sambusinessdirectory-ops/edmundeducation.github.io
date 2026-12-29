@@ -43,5 +43,20 @@
     "synonyms": 233,
     "samples": 18,
     "original": null
+  },
+  {
+    "paper": "2025-2.1",
+    "id": "2025-2-1-travelling-north",
+    "file": "editions/2025-2.1.json",
+    "revision": "0359fd219004ff69",
+    "year": 2025,
+    "title": "2025 2.1 Travelling North Becomes New Trend",
+    "heroTitle": "Travelling North Becomes New Trend",
+    "arguments": 295,
+    "glossary": 1475,
+    "demonstrations": 295,
+    "synonyms": 208,
+    "samples": 27,
+    "original": null
   }
 ]

@@ -271,6 +271,7 @@
     "[dse-arguments-release]": [
       "dse-argument-bank.*",
       "dse-argument-bank/**",
+      "supabase/migrations/*_dse_argument_*.sql",
       "tools/build-dse-*-bank.py",
       "tools/test-dse-argument-*.mjs",
       "tools/verify-dse-speaking-import.py"

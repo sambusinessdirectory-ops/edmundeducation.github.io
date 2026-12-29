@@ -350,7 +350,15 @@ jobs:
               printf '%s\n' '/news-discussion/' '/policy-discussion/' >> .git/info/sparse-checkout
               ;;&
             *'[dse-arguments-release]'*)
-              echo '/dse-argument-bank/' >> .git/info/sparse-checkout
+              # The bank checks also read the original import bounds, audio
+              # worker and its pack indices, and the IELTS question source.
+              cat >> .git/info/sparse-checkout <<'PATTERNS'
+          /dse-argument-bank/
+          /supabase/migrations/*_dse_argument_*.sql
+          /workers/edmund-audio/src/index.js
+          /workers/edmund-audio/src/*pack-index*.json
+          /speaking-system-part3-data.js
+          PATTERNS
               ;;&
             *'[chart-release]'*)
               printf '%s\n' \
