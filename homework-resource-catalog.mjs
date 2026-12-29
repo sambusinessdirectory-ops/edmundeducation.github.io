@@ -20985,6 +20985,1902 @@ export const HOMEWORK_RESOURCE_CATALOG = Object.freeze([
     "url": "advanced-native.html?module=advanced-native-4709"
   },
   {
+    "id": "advanced-native:advanced-native-2130",
+    "type": "advanced-native",
+    "ordinal": 2624,
+    "label": "#2624 · 讓思緒平靜下來",
+    "detail": "Advanced Native English #2624 · settle your mind",
+    "url": "advanced-native.html?module=advanced-native-2130"
+  },
+  {
+    "id": "advanced-native:advanced-native-2159",
+    "type": "advanced-native",
+    "ordinal": 2625,
+    "label": "#2625 · 讓注意力更集中",
+    "detail": "Advanced Native English #2625 · sharpen your focus",
+    "url": "advanced-native.html?module=advanced-native-2159"
+  },
+  {
+    "id": "advanced-native:advanced-native-2160",
+    "type": "advanced-native",
+    "ordinal": 2626,
+    "label": "#2626 · 令注意力變得零碎",
+    "detail": "Advanced Native English #2626 · fragment your attention",
+    "url": "advanced-native.html?module=advanced-native-2160"
+  },
+  {
+    "id": "advanced-native:advanced-native-2177",
+    "type": "advanced-native",
+    "ordinal": 2627,
+    "label": "#2627 · 趕得及出門",
+    "detail": "Advanced Native English #2627 · get out the door",
+    "url": "advanced-native.html?module=advanced-native-2177"
+  },
+  {
+    "id": "advanced-native:advanced-native-2191",
+    "type": "advanced-native",
+    "ordinal": 2628,
+    "label": "#2628 · 不知不覺就過了時間",
+    "detail": "Advanced Native English #2628 · time gets away from you",
+    "url": "advanced-native.html?module=advanced-native-2191"
+  },
+  {
+    "id": "advanced-native:advanced-native-2302",
+    "type": "advanced-native",
+    "ordinal": 2629,
+    "label": "#2629 · 剪走一場戲",
+    "detail": "Advanced Native English #2629 · cut out a scene",
+    "url": "advanced-native.html?module=advanced-native-2302"
+  },
+  {
+    "id": "advanced-native:advanced-native-2312",
+    "type": "advanced-native",
+    "ordinal": 2630,
+    "label": "#2630 · 加強某種感受",
+    "detail": "Advanced Native English #2630 · heighten the sense of",
+    "url": "advanced-native.html?module=advanced-native-2312"
+  },
+  {
+    "id": "advanced-native:advanced-native-2406",
+    "type": "advanced-native",
+    "ordinal": 2631,
+    "label": "#2631 · 打破緊張氣氛",
+    "detail": "Advanced Native English #2631 · break the tension",
+    "url": "advanced-native.html?module=advanced-native-2406"
+  },
+  {
+    "id": "advanced-native:advanced-native-2408",
+    "type": "advanced-native",
+    "ordinal": 2632,
+    "label": "#2632 · 令人心頭一震",
+    "detail": "Advanced Native English #2632 · send a jolt through someone",
+    "url": "advanced-native.html?module=advanced-native-2408"
+  },
+  {
+    "id": "advanced-native:advanced-native-2409",
+    "type": "advanced-native",
+    "ordinal": 2633,
+    "label": "#2633 · 緊張得胃都揪起來",
+    "detail": "Advanced Native English #2633 · my stomach was in knots",
+    "url": "advanced-native.html?module=advanced-native-2409"
+  },
+  {
+    "id": "advanced-native:advanced-native-2448",
+    "type": "advanced-native",
+    "ordinal": 2634,
+    "label": "#2634 · 在背景執行",
+    "detail": "Advanced Native English #2634 · run in the background",
+    "url": "advanced-native.html?module=advanced-native-2448"
+  },
+  {
+    "id": "advanced-native:advanced-native-2472",
+    "type": "advanced-native",
+    "ordinal": 2635,
+    "label": "#2635 · 讓人得以接觸和理解一門學問",
+    "detail": "Advanced Native English #2635 · open up a subject to someone",
+    "url": "advanced-native.html?module=advanced-native-2472"
+  },
+  {
+    "id": "advanced-native:advanced-native-2486",
+    "type": "advanced-native",
+    "ordinal": 2636,
+    "label": "#2636 · 下班後仍擺脫不了工作",
+    "detail": "Advanced Native English #2636 · work follows you home",
+    "url": "advanced-native.html?module=advanced-native-2486"
+  },
+  {
+    "id": "advanced-native:advanced-native-2497",
+    "type": "advanced-native",
+    "ordinal": 2637,
+    "label": "#2637 · 對事物只有表面的理解",
+    "detail": "Advanced Native English #2637 · a superficial understanding of",
+    "url": "advanced-native.html?module=advanced-native-2497"
+  },
+  {
+    "id": "advanced-native:advanced-native-2510",
+    "type": "advanced-native",
+    "ordinal": 2638,
+    "label": "#2638 · 脆弱的感情紐帶",
+    "detail": "Advanced Native English #2638 · a fragile bond",
+    "url": "advanced-native.html?module=advanced-native-2510"
+  },
+  {
+    "id": "advanced-native:advanced-native-2523",
+    "type": "advanced-native",
+    "ordinal": 2639,
+    "label": "#2639 · 以備不時之需",
+    "detail": "Advanced Native English #2639 · as a backup",
+    "url": "advanced-native.html?module=advanced-native-2523"
+  },
+  {
+    "id": "advanced-native:advanced-native-2547",
+    "type": "advanced-native",
+    "ordinal": 2640,
+    "label": "#2640 · 使構思有清晰結構",
+    "detail": "Advanced Native English #2640 · give shape to",
+    "url": "advanced-native.html?module=advanced-native-2547"
+  },
+  {
+    "id": "advanced-native:advanced-native-2562",
+    "type": "advanced-native",
+    "ordinal": 2641,
+    "label": "#2641 · 對準問題精細處理",
+    "detail": "Advanced Native English #2641 · a scalpel rather than a sledgehammer",
+    "url": "advanced-native.html?module=advanced-native-2562"
+  },
+  {
+    "id": "advanced-native:advanced-native-2580",
+    "type": "advanced-native",
+    "ordinal": 2642,
+    "label": "#2642 · 在網絡世界中摸索應對",
+    "detail": "Advanced Native English #2642 · navigate the online world",
+    "url": "advanced-native.html?module=advanced-native-2580"
+  },
+  {
+    "id": "advanced-native:advanced-native-2599",
+    "type": "advanced-native",
+    "ordinal": 2643,
+    "label": "#2643 · 一份安全感",
+    "detail": "Advanced Native English #2643 · a sense of security",
+    "url": "advanced-native.html?module=advanced-native-2599"
+  },
+  {
+    "id": "advanced-native:advanced-native-2607",
+    "type": "advanced-native",
+    "ordinal": 2644,
+    "label": "#2644 · 打動人心，促使行動",
+    "detail": "Advanced Native English #2644 · move someone to act",
+    "url": "advanced-native.html?module=advanced-native-2607"
+  },
+  {
+    "id": "advanced-native:advanced-native-2655",
+    "type": "advanced-native",
+    "ordinal": 2645,
+    "label": "#2645 · 留點時間讓作品發酵",
+    "detail": "Advanced Native English #2645 · give something time to breathe",
+    "url": "advanced-native.html?module=advanced-native-2655"
+  },
+  {
+    "id": "advanced-native:advanced-native-2663",
+    "type": "advanced-native",
+    "ordinal": 2646,
+    "label": "#2646 · 彷彿打開時間囊",
+    "detail": "Advanced Native English #2646 · like opening a time capsule",
+    "url": "advanced-native.html?module=advanced-native-2663"
+  },
+  {
+    "id": "advanced-native:advanced-native-2673",
+    "type": "advanced-native",
+    "ordinal": 2647,
+    "label": "#2647 · 硬拉某人同行",
+    "detail": "Advanced Native English #2647 · drag someone along",
+    "url": "advanced-native.html?module=advanced-native-2673"
+  },
+  {
+    "id": "advanced-native:advanced-native-2706",
+    "type": "advanced-native",
+    "ordinal": 2648,
+    "label": "#2648 · 被拒於門外",
+    "detail": "Advanced Native English #2648 · be locked out of",
+    "url": "advanced-native.html?module=advanced-native-2706"
+  },
+  {
+    "id": "advanced-native:advanced-native-2713",
+    "type": "advanced-native",
+    "ordinal": 2649,
+    "label": "#2649 · 跨越文化界限",
+    "detail": "Advanced Native English #2649 · cross cultural boundaries",
+    "url": "advanced-native.html?module=advanced-native-2713"
+  },
+  {
+    "id": "advanced-native:advanced-native-2748",
+    "type": "advanced-native",
+    "ordinal": 2650,
+    "label": "#2650 · 佔據首位",
+    "detail": "Advanced Native English #2650 · hold the top spot",
+    "url": "advanced-native.html?module=advanced-native-2748"
+  },
+  {
+    "id": "advanced-native:advanced-native-2749",
+    "type": "advanced-native",
+    "ordinal": 2651,
+    "label": "#2651 · 保住在某個領域的一席之地",
+    "detail": "Advanced Native English #2651 · retain a foothold in",
+    "url": "advanced-native.html?module=advanced-native-2749"
+  },
+  {
+    "id": "advanced-native:advanced-native-2782",
+    "type": "advanced-native",
+    "ordinal": 2652,
+    "label": "#2652 · 文化風貌的一部分",
+    "detail": "Advanced Native English #2652 · part of the cultural landscape",
+    "url": "advanced-native.html?module=advanced-native-2782"
+  },
+  {
+    "id": "advanced-native:advanced-native-2792",
+    "type": "advanced-native",
+    "ordinal": 2653,
+    "label": "#2653 · 願意考慮或嘗試",
+    "detail": "Advanced Native English #2653 · be open to",
+    "url": "advanced-native.html?module=advanced-native-2792"
+  },
+  {
+    "id": "advanced-native:advanced-native-2795",
+    "type": "advanced-native",
+    "ordinal": 2654,
+    "label": "#2654 · 輕按一下就能取得",
+    "detail": "Advanced Native English #2654 · just a tap away",
+    "url": "advanced-native.html?module=advanced-native-2795"
+  },
+  {
+    "id": "advanced-native:advanced-native-2819",
+    "type": "advanced-native",
+    "ordinal": 2655,
+    "label": "#2655 · 把事情描述成",
+    "detail": "Advanced Native English #2655 · frame something as",
+    "url": "advanced-native.html?module=advanced-native-2819"
+  },
+  {
+    "id": "advanced-native:advanced-native-2842",
+    "type": "advanced-native",
+    "ordinal": 2656,
+    "label": "#2656 · 消息傳得真快",
+    "detail": "Advanced Native English #2656 · word travels fast",
+    "url": "advanced-native.html?module=advanced-native-2842"
+  },
+  {
+    "id": "advanced-native:advanced-native-2852",
+    "type": "advanced-native",
+    "ordinal": 2657,
+    "label": "#2657 · 令人從另一角度看待某事",
+    "detail": "Advanced Native English #2657 · cast something in a different light",
+    "url": "advanced-native.html?module=advanced-native-2852"
+  },
+  {
+    "id": "advanced-native:advanced-native-2860",
+    "type": "advanced-native",
+    "ordinal": 2658,
+    "label": "#2658 · 一大堆",
+    "detail": "Advanced Native English #2658 · a mountain of",
+    "url": "advanced-native.html?module=advanced-native-2860"
+  },
+  {
+    "id": "advanced-native:advanced-native-2863",
+    "type": "advanced-native",
+    "ordinal": 2659,
+    "label": "#2659 · 持續了解某事的最新情況",
+    "detail": "Advanced Native English #2659 · stay informed about",
+    "url": "advanced-native.html?module=advanced-native-2863"
+  },
+  {
+    "id": "advanced-native:advanced-native-2865",
+    "type": "advanced-native",
+    "ordinal": 2660,
+    "label": "#2660 · 無意間發現",
+    "detail": "Advanced Native English #2660 · stumble across",
+    "url": "advanced-native.html?module=advanced-native-2865"
+  },
+  {
+    "id": "advanced-native:advanced-native-2872",
+    "type": "advanced-native",
+    "ordinal": 2661,
+    "label": "#2661 · 盡在掌中",
+    "detail": "Advanced Native English #2661 · in the palm of your hand",
+    "url": "advanced-native.html?module=advanced-native-2872"
+  },
+  {
+    "id": "advanced-native:advanced-native-2889",
+    "type": "advanced-native",
+    "ordinal": 2662,
+    "label": "#2662 · 小挫折",
+    "detail": "Advanced Native English #2662 · minor setbacks",
+    "url": "advanced-native.html?module=advanced-native-2889"
+  },
+  {
+    "id": "advanced-native:advanced-native-2892",
+    "type": "advanced-native",
+    "ordinal": 2663,
+    "label": "#2663 · ……的根基",
+    "detail": "Advanced Native English #2663 · the foundation of",
+    "url": "advanced-native.html?module=advanced-native-2892"
+  },
+  {
+    "id": "advanced-native:advanced-native-2893",
+    "type": "advanced-native",
+    "ordinal": 2664,
+    "label": "#2664 · 令某人更堅定決心",
+    "detail": "Advanced Native English #2664 · strengthen someone’s resolve",
+    "url": "advanced-native.html?module=advanced-native-2893"
+  },
+  {
+    "id": "advanced-native:advanced-native-2894",
+    "type": "advanced-native",
+    "ordinal": 2665,
+    "label": "#2665 · 帶來安慰的人或事",
+    "detail": "Advanced Native English #2665 · a source of comfort",
+    "url": "advanced-native.html?module=advanced-native-2894"
+  },
+  {
+    "id": "advanced-native:advanced-native-2923",
+    "type": "advanced-native",
+    "ordinal": 2666,
+    "label": "#2666 · 持續帶來好處的禮物",
+    "detail": "Advanced Native English #2666 · the gift that keeps on giving",
+    "url": "advanced-native.html?module=advanced-native-2923"
+  },
+  {
+    "id": "advanced-native:advanced-native-2951",
+    "type": "advanced-native",
+    "ordinal": 2667,
+    "label": "#2667 · 特意把事情辦得隆重一點",
+    "detail": "Advanced Native English #2667 · make an occasion of it",
+    "url": "advanced-native.html?module=advanced-native-2951"
+  },
+  {
+    "id": "advanced-native:advanced-native-2972",
+    "type": "advanced-native",
+    "ordinal": 2668,
+    "label": "#2668 · 因而更有意義",
+    "detail": "Advanced Native English #2668 · mean all the more",
+    "url": "advanced-native.html?module=advanced-native-2972"
+  },
+  {
+    "id": "advanced-native:advanced-native-2974",
+    "type": "advanced-native",
+    "ordinal": 2669,
+    "label": "#2669 · 一路陪伴和支持",
+    "detail": "Advanced Native English #2669 · be there every step of the way",
+    "url": "advanced-native.html?module=advanced-native-2974"
+  },
+  {
+    "id": "advanced-native:advanced-native-2978",
+    "type": "advanced-native",
+    "ordinal": 2670,
+    "label": "#2670 · 日常要作的小決定",
+    "detail": "Advanced Native English #2670 · day-to-day decisions",
+    "url": "advanced-native.html?module=advanced-native-2978"
+  },
+  {
+    "id": "advanced-native:advanced-native-2981",
+    "type": "advanced-native",
+    "ordinal": 2671,
+    "label": "#2671 · 為別人的一天添點歡樂",
+    "detail": "Advanced Native English #2671 · brighten someone’s day",
+    "url": "advanced-native.html?module=advanced-native-2981"
+  },
+  {
+    "id": "advanced-native:advanced-native-2983",
+    "type": "advanced-native",
+    "ordinal": 2672,
+    "label": "#2672 · 氣氛與細節帶來的感受",
+    "detail": "Advanced Native English #2672 · tone and texture",
+    "url": "advanced-native.html?module=advanced-native-2983"
+  },
+  {
+    "id": "advanced-native:advanced-native-2989",
+    "type": "advanced-native",
+    "ordinal": 2673,
+    "label": "#2673 · 感覺沒那麼難應付",
+    "detail": "Advanced Native English #2673 · feel less daunting",
+    "url": "advanced-native.html?module=advanced-native-2989"
+  },
+  {
+    "id": "advanced-native:advanced-native-2990",
+    "type": "advanced-native",
+    "ordinal": 2674,
+    "label": "#2674 · 意見太多，難以取捨",
+    "detail": "Advanced Native English #2674 · too many voices",
+    "url": "advanced-native.html?module=advanced-native-2990"
+  },
+  {
+    "id": "advanced-native:advanced-native-3000",
+    "type": "advanced-native",
+    "ordinal": 2675,
+    "label": "#2675 · 覺得連小事都被人管着",
+    "detail": "Advanced Native English #2675 · feel micromanaged",
+    "url": "advanced-native.html?module=advanced-native-3000"
+  },
+  {
+    "id": "advanced-native:advanced-native-3002",
+    "type": "advanced-native",
+    "ordinal": 2676,
+    "label": "#2676 · 成長背景大不相同",
+    "detail": "Advanced Native English #2676 · come from different worlds",
+    "url": "advanced-native.html?module=advanced-native-3002"
+  },
+  {
+    "id": "advanced-native:advanced-native-3008",
+    "type": "advanced-native",
+    "ordinal": 2677,
+    "label": "#2677 · 與其說是甲，不如說是乙",
+    "detail": "Advanced Native English #2677 · less about X and more about Y",
+    "url": "advanced-native.html?module=advanced-native-3008"
+  },
+  {
+    "id": "advanced-native:advanced-native-3016",
+    "type": "advanced-native",
+    "ordinal": 2678,
+    "label": "#2678 · 決定背後的全部代價",
+    "detail": "Advanced Native English #2678 · the full cost of a decision",
+    "url": "advanced-native.html?module=advanced-native-3016"
+  },
+  {
+    "id": "advanced-native:advanced-native-3030",
+    "type": "advanced-native",
+    "ordinal": 2679,
+    "label": "#2679 · 表露無遺",
+    "detail": "Advanced Native English #2679 · on full display",
+    "url": "advanced-native.html?module=advanced-native-3030"
+  },
+  {
+    "id": "advanced-native:advanced-native-3036",
+    "type": "advanced-native",
+    "ordinal": 2680,
+    "label": "#2680 · 重新活躍起來",
+    "detail": "Advanced Native English #2680 · come back to life",
+    "url": "advanced-native.html?module=advanced-native-3036"
+  },
+  {
+    "id": "advanced-native:advanced-native-3042",
+    "type": "advanced-native",
+    "ordinal": 2681,
+    "label": "#2681 · 不只記錄，還要深入探究",
+    "detail": "Advanced Native English #2681 · go beyond record-keeping",
+    "url": "advanced-native.html?module=advanced-native-3042"
+  },
+  {
+    "id": "advanced-native:advanced-native-3043",
+    "type": "advanced-native",
+    "ordinal": 2682,
+    "label": "#2682 · 一瞬間的創作靈感",
+    "detail": "Advanced Native English #2682 · a spark of inspiration",
+    "url": "advanced-native.html?module=advanced-native-3043"
+  },
+  {
+    "id": "advanced-native:advanced-native-3054",
+    "type": "advanced-native",
+    "ordinal": 2683,
+    "label": "#2683 · 用文字建構故事世界",
+    "detail": "Advanced Native English #2683 · build a world out of words",
+    "url": "advanced-native.html?module=advanced-native-3054"
+  },
+  {
+    "id": "advanced-native:advanced-native-3062",
+    "type": "advanced-native",
+    "ordinal": 2684,
+    "label": "#2684 · 表面之下，不易察覺之處",
+    "detail": "Advanced Native English #2684 · beneath the surface",
+    "url": "advanced-native.html?module=advanced-native-3062"
+  },
+  {
+    "id": "advanced-native:advanced-native-3063",
+    "type": "advanced-native",
+    "ordinal": 2685,
+    "label": "#2685 · 從不錯提升到出色",
+    "detail": "Advanced Native English #2685 · from good to great",
+    "url": "advanced-native.html?module=advanced-native-3063"
+  },
+  {
+    "id": "advanced-native:advanced-native-3064",
+    "type": "advanced-native",
+    "ordinal": 2686,
+    "label": "#2686 · 跳出眼前的處境想一想",
+    "detail": "Advanced Native English #2686 · look beyond the here and now",
+    "url": "advanced-native.html?module=advanced-native-3064"
+  },
+  {
+    "id": "advanced-native:advanced-native-3066",
+    "type": "advanced-native",
+    "ordinal": 2687,
+    "label": "#2687 · 把構思化為現實",
+    "detail": "Advanced Native English #2687 · turn an idea into reality",
+    "url": "advanced-native.html?module=advanced-native-3066"
+  },
+  {
+    "id": "advanced-native:advanced-native-3067",
+    "type": "advanced-native",
+    "ordinal": 2688,
+    "label": "#2688 · 在腦海中看見",
+    "detail": "Advanced Native English #2688 · in your mind’s eye",
+    "url": "advanced-native.html?module=advanced-native-3067"
+  },
+  {
+    "id": "advanced-native:advanced-native-3069",
+    "type": "advanced-native",
+    "ordinal": 2689,
+    "label": "#2689 · 有不同的表現形式",
+    "detail": "Advanced Native English #2689 · take different forms",
+    "url": "advanced-native.html?module=advanced-native-3069"
+  },
+  {
+    "id": "advanced-native:advanced-native-3074",
+    "type": "advanced-native",
+    "ordinal": 2690,
+    "label": "#2690 · 靠極少的材料或資源",
+    "detail": "Advanced Native English #2690 · out of almost nothing",
+    "url": "advanced-native.html?module=advanced-native-3074"
+  },
+  {
+    "id": "advanced-native:advanced-native-3075",
+    "type": "advanced-native",
+    "ordinal": 2691,
+    "label": "#2691 · 扼殺創意，限制創意發揮",
+    "detail": "Advanced Native English #2691 · stifle creativity",
+    "url": "advanced-native.html?module=advanced-native-3075"
+  },
+  {
+    "id": "advanced-native:advanced-native-3090",
+    "type": "advanced-native",
+    "ordinal": 2692,
+    "label": "#2692 · 仔細查看後",
+    "detail": "Advanced Native English #2692 · on closer inspection",
+    "url": "advanced-native.html?module=advanced-native-3090"
+  },
+  {
+    "id": "advanced-native:advanced-native-3110",
+    "type": "advanced-native",
+    "ordinal": 2693,
+    "label": "#2693 · 令荷包吃不消",
+    "detail": "Advanced Native English #2693 · hit someone in the wallet",
+    "url": "advanced-native.html?module=advanced-native-3110"
+  },
+  {
+    "id": "advanced-native:advanced-native-3131",
+    "type": "advanced-native",
+    "ordinal": 2694,
+    "label": "#2694 · 由你作主",
+    "detail": "Advanced Native English #2694 · in your hands",
+    "url": "advanced-native.html?module=advanced-native-3131"
+  },
+  {
+    "id": "advanced-native:advanced-native-3138",
+    "type": "advanced-native",
+    "ordinal": 2695,
+    "label": "#2695 · 把某事包裝成另一回事",
+    "detail": "Advanced Native English #2695 · dress something up as something else",
+    "url": "advanced-native.html?module=advanced-native-3138"
+  },
+  {
+    "id": "advanced-native:advanced-native-3145",
+    "type": "advanced-native",
+    "ordinal": 2696,
+    "label": "#2696 · 沉重的負擔",
+    "detail": "Advanced Native English #2696 · a heavy burden",
+    "url": "advanced-native.html?module=advanced-native-3145"
+  },
+  {
+    "id": "advanced-native:advanced-native-3150",
+    "type": "advanced-native",
+    "ordinal": 2697,
+    "label": "#2697 · 名義背後的真正作用",
+    "detail": "Advanced Native English #2697 · in disguise",
+    "url": "advanced-native.html?module=advanced-native-3150"
+  },
+  {
+    "id": "advanced-native:advanced-native-3156",
+    "type": "advanced-native",
+    "ordinal": 2698,
+    "label": "#2698 · 不張揚的堅定",
+    "detail": "Advanced Native English #2698 · quiet strength",
+    "url": "advanced-native.html?module=advanced-native-3156"
+  },
+  {
+    "id": "advanced-native:advanced-native-3166",
+    "type": "advanced-native",
+    "ordinal": 2699,
+    "label": "#2699 · 雖然如此，也有其限度",
+    "detail": "Advanced Native English #2699 · but not endlessly so",
+    "url": "advanced-native.html?module=advanced-native-3166"
+  },
+  {
+    "id": "advanced-native:advanced-native-3174",
+    "type": "advanced-native",
+    "ordinal": 2700,
+    "label": "#2700 · 值得擁有的",
+    "detail": "Advanced Native English #2700 · worth having",
+    "url": "advanced-native.html?module=advanced-native-3174"
+  },
+  {
+    "id": "advanced-native:advanced-native-3179",
+    "type": "advanced-native",
+    "ordinal": 2701,
+    "label": "#2701 · 逐步培養耐性",
+    "detail": "Advanced Native English #2701 · nurture patience",
+    "url": "advanced-native.html?module=advanced-native-3179"
+  },
+  {
+    "id": "advanced-native:advanced-native-3181",
+    "type": "advanced-native",
+    "ordinal": 2702,
+    "label": "#2702 · 激發創新",
+    "detail": "Advanced Native English #2702 · spark innovation",
+    "url": "advanced-native.html?module=advanced-native-3181"
+  },
+  {
+    "id": "advanced-native:advanced-native-3190",
+    "type": "advanced-native",
+    "ordinal": 2703,
+    "label": "#2703 · 很切合某人的需要",
+    "detail": "Advanced Native English #2703 · a good fit for someone",
+    "url": "advanced-native.html?module=advanced-native-3190"
+  },
+  {
+    "id": "advanced-native:advanced-native-3193",
+    "type": "advanced-native",
+    "ordinal": 2704,
+    "label": "#2704 · 按問題選擇合適的對策",
+    "detail": "Advanced Native English #2704 · match something to the problem",
+    "url": "advanced-native.html?module=advanced-native-3193"
+  },
+  {
+    "id": "advanced-native:advanced-native-3197",
+    "type": "advanced-native",
+    "ordinal": 2705,
+    "label": "#2705 · 溫暖與睿智",
+    "detail": "Advanced Native English #2705 · warmth and wisdom",
+    "url": "advanced-native.html?module=advanced-native-3197"
+  },
+  {
+    "id": "advanced-native:advanced-native-3212",
+    "type": "advanced-native",
+    "ordinal": 2706,
+    "label": "#2706 · 沉着掌舵的人",
+    "detail": "Advanced Native English #2706 · a steady hand on the wheel",
+    "url": "advanced-native.html?module=advanced-native-3212"
+  },
+  {
+    "id": "advanced-native:advanced-native-3225",
+    "type": "advanced-native",
+    "ordinal": 2707,
+    "label": "#2707 · 鼓起勇氣堅持立場",
+    "detail": "Advanced Native English #2707 · grow a backbone",
+    "url": "advanced-native.html?module=advanced-native-3225"
+  },
+  {
+    "id": "advanced-native:advanced-native-3241",
+    "type": "advanced-native",
+    "ordinal": 2708,
+    "label": "#2708 · 吃過苦頭才學懂",
+    "detail": "Advanced Native English #2708 · learn the hard way",
+    "url": "advanced-native.html?module=advanced-native-3241"
+  },
+  {
+    "id": "advanced-native:advanced-native-3248",
+    "type": "advanced-native",
+    "ordinal": 2709,
+    "label": "#2709 · 放下自我",
+    "detail": "Advanced Native English #2709 · put your ego aside",
+    "url": "advanced-native.html?module=advanced-native-3248"
+  },
+  {
+    "id": "advanced-native:advanced-native-3255",
+    "type": "advanced-native",
+    "ordinal": 2710,
+    "label": "#2710 · 從反覆嘗試中學習",
+    "detail": "Advanced Native English #2710 · learn by trial and error",
+    "url": "advanced-native.html?module=advanced-native-3255"
+  },
+  {
+    "id": "advanced-native:advanced-native-3294",
+    "type": "advanced-native",
+    "ordinal": 2711,
+    "label": "#2711 · 某事帶來的刺痛",
+    "detail": "Advanced Native English #2711 · the sting of something",
+    "url": "advanced-native.html?module=advanced-native-3294"
+  },
+  {
+    "id": "advanced-native:advanced-native-3300",
+    "type": "advanced-native",
+    "ordinal": 2712,
+    "label": "#2712 · 留意語意的細微差別",
+    "detail": "Advanced Native English #2712 · pay attention to nuance",
+    "url": "advanced-native.html?module=advanced-native-3300"
+  },
+  {
+    "id": "advanced-native:advanced-native-3302",
+    "type": "advanced-native",
+    "ordinal": 2713,
+    "label": "#2713 · 太被動，只顧事後應付",
+    "detail": "Advanced Native English #2713 · be too reactive",
+    "url": "advanced-native.html?module=advanced-native-3302"
+  },
+  {
+    "id": "advanced-native:advanced-native-3307",
+    "type": "advanced-native",
+    "ordinal": 2714,
+    "label": "#2714 · 把意願化為行動",
+    "detail": "Advanced Native English #2714 · turn intentions into action",
+    "url": "advanced-native.html?module=advanced-native-3307"
+  },
+  {
+    "id": "advanced-native:advanced-native-3333",
+    "type": "advanced-native",
+    "ordinal": 2715,
+    "label": "#2715 · 對事情有更清晰的了解",
+    "detail": "Advanced Native English #2715 · get a clearer picture of something",
+    "url": "advanced-native.html?module=advanced-native-3333"
+  },
+  {
+    "id": "advanced-native:advanced-native-3335",
+    "type": "advanced-native",
+    "ordinal": 2716,
+    "label": "#2716 · 實現某個目標的藍圖",
+    "detail": "Advanced Native English #2716 · a blueprint for something",
+    "url": "advanced-native.html?module=advanced-native-3335"
+  },
+  {
+    "id": "advanced-native:advanced-native-3372",
+    "type": "advanced-native",
+    "ordinal": 2717,
+    "label": "#2717 · 被光鮮的一面迷住",
+    "detail": "Advanced Native English #2717 · be dazzled by the glamour of something",
+    "url": "advanced-native.html?module=advanced-native-3372"
+  },
+  {
+    "id": "advanced-native:advanced-native-3383",
+    "type": "advanced-native",
+    "ordinal": 2718,
+    "label": "#2718 · 一座城市靠某種支援維持運作",
+    "detail": "Advanced Native English #2718 · a city runs on something",
+    "url": "advanced-native.html?module=advanced-native-3383"
+  },
+  {
+    "id": "advanced-native:advanced-native-3389",
+    "type": "advanced-native",
+    "ordinal": 2719,
+    "label": "#2719 · 認同並嚮往某種生活方式",
+    "detail": "Advanced Native English #2719 · buy into a lifestyle",
+    "url": "advanced-native.html?module=advanced-native-3389"
+  },
+  {
+    "id": "advanced-native:advanced-native-3416",
+    "type": "advanced-native",
+    "ordinal": 2720,
+    "label": "#2720 · 一張錯綜相連的關係網",
+    "detail": "Advanced Native English #2720 · a web of connections",
+    "url": "advanced-native.html?module=advanced-native-3416"
+  },
+  {
+    "id": "advanced-native:advanced-native-3422",
+    "type": "advanced-native",
+    "ordinal": 2721,
+    "label": "#2721 · 岌岌可危",
+    "detail": "Advanced Native English #2721 · hang by a thread",
+    "url": "advanced-native.html?module=advanced-native-3422"
+  },
+  {
+    "id": "advanced-native:advanced-native-3425",
+    "type": "advanced-native",
+    "ordinal": 2722,
+    "label": "#2722 · 把利潤看得比人的福祉更重要",
+    "detail": "Advanced Native English #2722 · put profits before people",
+    "url": "advanced-native.html?module=advanced-native-3425"
+  },
+  {
+    "id": "advanced-native:advanced-native-3426",
+    "type": "advanced-native",
+    "ordinal": 2723,
+    "label": "#2723 · 拉近兩個群體之間的關係",
+    "detail": "Advanced Native English #2723 · bring two groups closer together",
+    "url": "advanced-native.html?module=advanced-native-3426"
+  },
+  {
+    "id": "advanced-native:advanced-native-3427",
+    "type": "advanced-native",
+    "ordinal": 2724,
+    "label": "#2724 · 緊密交織，互相牽連",
+    "detail": "Advanced Native English #2724 · closely intertwined",
+    "url": "advanced-native.html?module=advanced-native-3427"
+  },
+  {
+    "id": "advanced-native:advanced-native-3439",
+    "type": "advanced-native",
+    "ordinal": 2725,
+    "label": "#2725 · 填飽肚子",
+    "detail": "Advanced Native English #2725 · fill your stomach",
+    "url": "advanced-native.html?module=advanced-native-3439"
+  },
+  {
+    "id": "advanced-native:advanced-native-3440",
+    "type": "advanced-native",
+    "ordinal": 2726,
+    "label": "#2726 · 暫時從日常生活中抽離",
+    "detail": "Advanced Native English #2726 · a brief escape from the daily routine",
+    "url": "advanced-native.html?module=advanced-native-3440"
+  },
+  {
+    "id": "advanced-native:advanced-native-3459",
+    "type": "advanced-native",
+    "ordinal": 2727,
+    "label": "#2727 · 在某個範圍的一端",
+    "detail": "Advanced Native English #2727 · at one end of the spectrum",
+    "url": "advanced-native.html?module=advanced-native-3459"
+  },
+  {
+    "id": "advanced-native:advanced-native-3464",
+    "type": "advanced-native",
+    "ordinal": 2728,
+    "label": "#2728 · 覺得自己能作主",
+    "detail": "Advanced Native English #2728 · a sense of control",
+    "url": "advanced-native.html?module=advanced-native-3464"
+  },
+  {
+    "id": "advanced-native:advanced-native-3465",
+    "type": "advanced-native",
+    "ordinal": 2729,
+    "label": "#2729 · 放慢節奏",
+    "detail": "Advanced Native English #2729 · slow the pace",
+    "url": "advanced-native.html?module=advanced-native-3465"
+  },
+  {
+    "id": "advanced-native:advanced-native-3474",
+    "type": "advanced-native",
+    "ordinal": 2730,
+    "label": "#2730 · 刻意讓人眼前一亮",
+    "detail": "Advanced Native English #2730 · designed to impress",
+    "url": "advanced-native.html?module=advanced-native-3474"
+  },
+  {
+    "id": "advanced-native:advanced-native-3478",
+    "type": "advanced-native",
+    "ordinal": 2731,
+    "label": "#2731 · 滋養心靈",
+    "detail": "Advanced Native English #2731 · feed the soul",
+    "url": "advanced-native.html?module=advanced-native-3478"
+  },
+  {
+    "id": "advanced-native:advanced-native-3502",
+    "type": "advanced-native",
+    "ordinal": 2732,
+    "label": "#2732 · 先把重點告訴某人",
+    "detail": "Advanced Native English #2732 · give someone the headlines",
+    "url": "advanced-native.html?module=advanced-native-3502"
+  },
+  {
+    "id": "advanced-native:advanced-native-3503",
+    "type": "advanced-native",
+    "ordinal": 2733,
+    "label": "#2733 · 更全面的背景",
+    "detail": "Advanced Native English #2733 · the wider context",
+    "url": "advanced-native.html?module=advanced-native-3503"
+  },
+  {
+    "id": "advanced-native:advanced-native-3514",
+    "type": "advanced-native",
+    "ordinal": 2734,
+    "label": "#2734 · 查明事情的真相或根由",
+    "detail": "Advanced Native English #2734 · get to the bottom of something",
+    "url": "advanced-native.html?module=advanced-native-3514"
+  },
+  {
+    "id": "advanced-native:advanced-native-3516",
+    "type": "advanced-native",
+    "ordinal": 2735,
+    "label": "#2735 · 不知不覺間漸漸疏遠或放下某事",
+    "detail": "Advanced Native English #2735 · drift away from something",
+    "url": "advanced-native.html?module=advanced-native-3516"
+  },
+  {
+    "id": "advanced-native:advanced-native-3518",
+    "type": "advanced-native",
+    "ordinal": 2736,
+    "label": "#2736 · 小眾興趣",
+    "detail": "Advanced Native English #2736 · a niche interest",
+    "url": "advanced-native.html?module=advanced-native-3518"
+  },
+  {
+    "id": "advanced-native:advanced-native-3563",
+    "type": "advanced-native",
+    "ordinal": 2737,
+    "label": "#2737 · 自己決定方向",
+    "detail": "Advanced Native English #2737 · steer your own course",
+    "url": "advanced-native.html?module=advanced-native-3563"
+  },
+  {
+    "id": "advanced-native:advanced-native-3574",
+    "type": "advanced-native",
+    "ordinal": 2738,
+    "label": "#2738 · 受惠的不只某人",
+    "detail": "Advanced Native English #2738 · the benefits don't stop with someone",
+    "url": "advanced-native.html?module=advanced-native-3574"
+  },
+  {
+    "id": "advanced-native:advanced-native-3582",
+    "type": "advanced-native",
+    "ordinal": 2739,
+    "label": "#2739 · 按規矩行事，服從要求",
+    "detail": "Advanced Native English #2739 · toe the line",
+    "url": "advanced-native.html?module=advanced-native-3582"
+  },
+  {
+    "id": "advanced-native:advanced-native-3585",
+    "type": "advanced-native",
+    "ordinal": 2740,
+    "label": "#2740 · 持續專注於某事",
+    "detail": "Advanced Native English #2740 · stay focused on something",
+    "url": "advanced-native.html?module=advanced-native-3585"
+  },
+  {
+    "id": "advanced-native:advanced-native-3593",
+    "type": "advanced-native",
+    "ordinal": 2741,
+    "label": "#2741 · 擅長應試的人",
+    "detail": "Advanced Native English #2741 · a good test-taker",
+    "url": "advanced-native.html?module=advanced-native-3593"
+  },
+  {
+    "id": "advanced-native:advanced-native-3598",
+    "type": "advanced-native",
+    "ordinal": 2742,
+    "label": "#2742 · 把某事再推進一步",
+    "detail": "Advanced Native English #2742 · take something a step further",
+    "url": "advanced-native.html?module=advanced-native-3598"
+  },
+  {
+    "id": "advanced-native:advanced-native-3603",
+    "type": "advanced-native",
+    "ordinal": 2743,
+    "label": "#2743 · 把重任或傳統交給接班人",
+    "detail": "Advanced Native English #2743 · pass the torch",
+    "url": "advanced-native.html?module=advanced-native-3603"
+  },
+  {
+    "id": "advanced-native:advanced-native-3606",
+    "type": "advanced-native",
+    "ordinal": 2744,
+    "label": "#2744 · 拓展知識的疆界",
+    "detail": "Advanced Native English #2744 · push back the frontiers of knowledge",
+    "url": "advanced-native.html?module=advanced-native-3606"
+  },
+  {
+    "id": "advanced-native:advanced-native-3633",
+    "type": "advanced-native",
+    "ordinal": 2745,
+    "label": "#2745 · 承擔某事的費用",
+    "detail": "Advanced Native English #2745 · bear the cost of something",
+    "url": "advanced-native.html?module=advanced-native-3633"
+  },
+  {
+    "id": "advanced-native:advanced-native-3634",
+    "type": "advanced-native",
+    "ordinal": 2746,
+    "label": "#2746 · 在過程中一步步指導某人",
+    "detail": "Advanced Native English #2746 · hold someone's hand through something",
+    "url": "advanced-native.html?module=advanced-native-3634"
+  },
+  {
+    "id": "advanced-native:advanced-native-3639",
+    "type": "advanced-native",
+    "ordinal": 2747,
+    "label": "#2747 · 突然被迫肩負責任",
+    "detail": "Advanced Native English #2747 · have responsibility thrust upon you",
+    "url": "advanced-native.html?module=advanced-native-3639"
+  },
+  {
+    "id": "advanced-native:advanced-native-3666",
+    "type": "advanced-native",
+    "ordinal": 2748,
+    "label": "#2748 · 開始令人覺得像是某回事",
+    "detail": "Advanced Native English #2748 · start to feel like something",
+    "url": "advanced-native.html?module=advanced-native-3666"
+  },
+  {
+    "id": "advanced-native:advanced-native-3672",
+    "type": "advanced-native",
+    "ordinal": 2749,
+    "label": "#2749 · 向某人封閉自己，不再敞開心扉",
+    "detail": "Advanced Native English #2749 · close yourself off from someone",
+    "url": "advanced-native.html?module=advanced-native-3672"
+  },
+  {
+    "id": "advanced-native:advanced-native-3686",
+    "type": "advanced-native",
+    "ordinal": 2750,
+    "label": "#2750 · 推動進步的動力",
+    "detail": "Advanced Native English #2750 · an engine of progress",
+    "url": "advanced-native.html?module=advanced-native-3686"
+  },
+  {
+    "id": "advanced-native:advanced-native-3696",
+    "type": "advanced-native",
+    "ordinal": 2751,
+    "label": "#2751 · 改變日常生活的細節和感受",
+    "detail": "Advanced Native English #2751 · change the texture of everyday life",
+    "url": "advanced-native.html?module=advanced-native-3696"
+  },
+  {
+    "id": "advanced-native:advanced-native-3704",
+    "type": "advanced-native",
+    "ordinal": 2752,
+    "label": "#2752 · 憑實際價值贏得一席之地",
+    "detail": "Advanced Native English #2752 · earn a place in something",
+    "url": "advanced-native.html?module=advanced-native-3704"
+  },
+  {
+    "id": "advanced-native:advanced-native-3709",
+    "type": "advanced-native",
+    "ordinal": 2753,
+    "label": "#2753 · 逐漸被人淡忘",
+    "detail": "Advanced Native English #2753 · fade into obscurity",
+    "url": "advanced-native.html?module=advanced-native-3709"
+  },
+  {
+    "id": "advanced-native:advanced-native-3720",
+    "type": "advanced-native",
+    "ordinal": 2754,
+    "label": "#2754 · 把某物丟在一旁，不再理會",
+    "detail": "Advanced Native English #2754 · throw something aside",
+    "url": "advanced-native.html?module=advanced-native-3720"
+  },
+  {
+    "id": "advanced-native:advanced-native-3724",
+    "type": "advanced-native",
+    "ordinal": 2755,
+    "label": "#2755 · 就最基本的層面而言",
+    "detail": "Advanced Native English #2755 · at its most basic level",
+    "url": "advanced-native.html?module=advanced-native-3724"
+  },
+  {
+    "id": "advanced-native:advanced-native-3727",
+    "type": "advanced-native",
+    "ordinal": 2756,
+    "label": "#2756 · 改變日常生活的面貌",
+    "detail": "Advanced Native English #2756 · reshape everyday life",
+    "url": "advanced-native.html?module=advanced-native-3727"
+  },
+  {
+    "id": "advanced-native:advanced-native-3731",
+    "type": "advanced-native",
+    "ordinal": 2757,
+    "label": "#2757 · 有不利的一面",
+    "detail": "Advanced Native English #2757 · have a downside",
+    "url": "advanced-native.html?module=advanced-native-3731"
+  },
+  {
+    "id": "advanced-native:advanced-native-3761",
+    "type": "advanced-native",
+    "ordinal": 2758,
+    "label": "#2758 · 兩者奇妙的結合",
+    "detail": "Advanced Native English #2758 · a curious mix of",
+    "url": "advanced-native.html?module=advanced-native-3761"
+  },
+  {
+    "id": "advanced-native:advanced-native-3781",
+    "type": "advanced-native",
+    "ordinal": 2759,
+    "label": "#2759 · 雙向流動",
+    "detail": "Advanced Native English #2759 · move in both directions",
+    "url": "advanced-native.html?module=advanced-native-3781"
+  },
+  {
+    "id": "advanced-native:advanced-native-3786",
+    "type": "advanced-native",
+    "ordinal": 2760,
+    "label": "#2760 · 某事物令人產生的聯想",
+    "detail": "Advanced Native English #2760 · the associations attached to something",
+    "url": "advanced-native.html?module=advanced-native-3786"
+  },
+  {
+    "id": "advanced-native:advanced-native-3815",
+    "type": "advanced-native",
+    "ordinal": 2761,
+    "label": "#2761 · 着手處理問題的根本成因",
+    "detail": "Advanced Native English #2761 · tackle the root cause of a problem",
+    "url": "advanced-native.html?module=advanced-native-3815"
+  },
+  {
+    "id": "advanced-native:advanced-native-3846",
+    "type": "advanced-native",
+    "ordinal": 2762,
+    "label": "#2762 · 把資源分得太散，以致各處都不足",
+    "detail": "Advanced Native English #2762 · spread resources too thinly",
+    "url": "advanced-native.html?module=advanced-native-3846"
+  },
+  {
+    "id": "advanced-native:advanced-native-3847",
+    "type": "advanced-native",
+    "ordinal": 2763,
+    "label": "#2763 · 勉強才容得下",
+    "detail": "Advanced Native English #2763 · a tight squeeze",
+    "url": "advanced-native.html?module=advanced-native-3847"
+  },
+  {
+    "id": "advanced-native:advanced-native-3886",
+    "type": "advanced-native",
+    "ordinal": 2764,
+    "label": "#2764 · 把貨品加入網上購物車",
+    "detail": "Advanced Native English #2764 · add something to your cart",
+    "url": "advanced-native.html?module=advanced-native-3886"
+  },
+  {
+    "id": "advanced-native:advanced-native-3898",
+    "type": "advanced-native",
+    "ordinal": 2765,
+    "label": "#2765 · 令某事更加誘人",
+    "detail": "Advanced Native English #2765 · make something all the more tempting",
+    "url": "advanced-native.html?module=advanced-native-3898"
+  },
+  {
+    "id": "advanced-native:advanced-native-3905",
+    "type": "advanced-native",
+    "ordinal": 2766,
+    "label": "#2766 · 某個環境的運作規則",
+    "detail": "Advanced Native English #2766 · the rules of the game",
+    "url": "advanced-native.html?module=advanced-native-3905"
+  },
+  {
+    "id": "advanced-native:advanced-native-3906",
+    "type": "advanced-native",
+    "ordinal": 2767,
+    "label": "#2767 · 跟前者的關係比後者更大",
+    "detail": "Advanced Native English #2767 · have more to do with one thing than another",
+    "url": "advanced-native.html?module=advanced-native-3906"
+  },
+  {
+    "id": "advanced-native:advanced-native-3913",
+    "type": "advanced-native",
+    "ordinal": 2768,
+    "label": "#2768 · 很適合某種環境或用途",
+    "detail": "Advanced Native English #2768 · be well suited to something",
+    "url": "advanced-native.html?module=advanced-native-3913"
+  },
+  {
+    "id": "advanced-native:advanced-native-3917",
+    "type": "advanced-native",
+    "ordinal": 2769,
+    "label": "#2769 · 特別日子才有的隆重氣氛",
+    "detail": "Advanced Native English #2769 · a sense of occasion",
+    "url": "advanced-native.html?module=advanced-native-3917"
+  },
+  {
+    "id": "advanced-native:advanced-native-3940",
+    "type": "advanced-native",
+    "ordinal": 2770,
+    "label": "#2770 · 磨練某人，使其更堅強",
+    "detail": "Advanced Native English #2770 · toughen someone up",
+    "url": "advanced-native.html?module=advanced-native-3940"
+  },
+  {
+    "id": "advanced-native:advanced-native-3943",
+    "type": "advanced-native",
+    "ordinal": 2771,
+    "label": "#2771 · 找到共通點",
+    "detail": "Advanced Native English #2771 · find common ground",
+    "url": "advanced-native.html?module=advanced-native-3943"
+  },
+  {
+    "id": "advanced-native:advanced-native-3949",
+    "type": "advanced-native",
+    "ordinal": 2772,
+    "label": "#2772 · 建立感情",
+    "detail": "Advanced Native English #2772 · build a bond",
+    "url": "advanced-native.html?module=advanced-native-3949"
+  },
+  {
+    "id": "advanced-native:advanced-native-3951",
+    "type": "advanced-native",
+    "ordinal": 2773,
+    "label": "#2773 · 令某人成為支持者",
+    "detail": "Advanced Native English #2773 · turn someone into a supporter",
+    "url": "advanced-native.html?module=advanced-native-3951"
+  },
+  {
+    "id": "advanced-native:advanced-native-3955",
+    "type": "advanced-native",
+    "ordinal": 2774,
+    "label": "#2774 · 純粹為了事情本身",
+    "detail": "Advanced Native English #2774 · for its own sake",
+    "url": "advanced-native.html?module=advanced-native-3955"
+  },
+  {
+    "id": "advanced-native:advanced-native-3956",
+    "type": "advanced-native",
+    "ordinal": 2775,
+    "label": "#2775 · 過分逼迫自己",
+    "detail": "Advanced Native English #2775 · push yourself too hard",
+    "url": "advanced-native.html?module=advanced-native-3956"
+  },
+  {
+    "id": "advanced-native:advanced-native-3966",
+    "type": "advanced-native",
+    "ordinal": 2776,
+    "label": "#2776 · 銜接進階訓練的培育計劃",
+    "detail": "Advanced Native English #2776 · feeder programme",
+    "url": "advanced-native.html?module=advanced-native-3966"
+  },
+  {
+    "id": "advanced-native:advanced-native-3973",
+    "type": "advanced-native",
+    "ordinal": 2777,
+    "label": "#2777 · ……的寫照",
+    "detail": "Advanced Native English #2777 · a mirror of",
+    "url": "advanced-native.html?module=advanced-native-3973"
+  },
+  {
+    "id": "advanced-native:advanced-native-3983",
+    "type": "advanced-native",
+    "ordinal": 2778,
+    "label": "#2778 · 剛好嵌入定位",
+    "detail": "Advanced Native English #2778 · slot into place",
+    "url": "advanced-native.html?module=advanced-native-3983"
+  },
+  {
+    "id": "advanced-native:advanced-native-3996",
+    "type": "advanced-native",
+    "ordinal": 2779,
+    "label": "#2779 · 以某種外在形式呈現",
+    "detail": "Advanced Native English #2779 · come wrapped in",
+    "url": "advanced-native.html?module=advanced-native-3996"
+  },
+  {
+    "id": "advanced-native:advanced-native-4022",
+    "type": "advanced-native",
+    "ordinal": 2780,
+    "label": "#2780 · 應付……的要求",
+    "detail": "Advanced Native English #2780 · meet the demands of",
+    "url": "advanced-native.html?module=advanced-native-4022"
+  },
+  {
+    "id": "advanced-native:advanced-native-4044",
+    "type": "advanced-native",
+    "ordinal": 2781,
+    "label": "#2781 · 有明確目標地訓練",
+    "detail": "Advanced Native English #2781 · train with purpose",
+    "url": "advanced-native.html?module=advanced-native-4044"
+  },
+  {
+    "id": "advanced-native:advanced-native-4056",
+    "type": "advanced-native",
+    "ordinal": 2782,
+    "label": "#2782 · 在兩者之間優先選擇其一",
+    "detail": "Advanced Native English #2782 · choose one thing over another",
+    "url": "advanced-native.html?module=advanced-native-4056"
+  },
+  {
+    "id": "advanced-native:advanced-native-4059",
+    "type": "advanced-native",
+    "ordinal": 2783,
+    "label": "#2783 · 未到時候就已經如此",
+    "detail": "Advanced Native English #2783 · before their time",
+    "url": "advanced-native.html?module=advanced-native-4059"
+  },
+  {
+    "id": "advanced-native:advanced-native-4071",
+    "type": "advanced-native",
+    "ordinal": 2784,
+    "label": "#2784 · 某事背後的原因",
+    "detail": "Advanced Native English #2784 · the reason behind something",
+    "url": "advanced-native.html?module=advanced-native-4071"
+  },
+  {
+    "id": "advanced-native:advanced-native-4076",
+    "type": "advanced-native",
+    "ordinal": 2785,
+    "label": "#2785 · ……的基本日常工作",
+    "detail": "Advanced Native English #2785 · the bread and butter of",
+    "url": "advanced-native.html?module=advanced-native-4076"
+  },
+  {
+    "id": "advanced-native:advanced-native-4085",
+    "type": "advanced-native",
+    "ordinal": 2786,
+    "label": "#2786 · 學會如何學習",
+    "detail": "Advanced Native English #2786 · learn how to learn",
+    "url": "advanced-native.html?module=advanced-native-4085"
+  },
+  {
+    "id": "advanced-native:advanced-native-4102",
+    "type": "advanced-native",
+    "ordinal": 2787,
+    "label": "#2787 · 踏出學習……的第一步",
+    "detail": "Advanced Native English #2787 · take your first steps in",
+    "url": "advanced-native.html?module=advanced-native-4102"
+  },
+  {
+    "id": "advanced-native:advanced-native-4109",
+    "type": "advanced-native",
+    "ordinal": 2788,
+    "label": "#2788 · 匆忙地",
+    "detail": "Advanced Native English #2788 · in a rush",
+    "url": "advanced-native.html?module=advanced-native-4109"
+  },
+  {
+    "id": "advanced-native:advanced-native-4148",
+    "type": "advanced-native",
+    "ordinal": 2789,
+    "label": "#2789 · 回頭再看先前的內容",
+    "detail": "Advanced Native English #2789 · go back to something",
+    "url": "advanced-native.html?module=advanced-native-4148"
+  },
+  {
+    "id": "advanced-native:advanced-native-4152",
+    "type": "advanced-native",
+    "ordinal": 2790,
+    "label": "#2790 · 輔助而非取代",
+    "detail": "Advanced Native English #2790 · support rather than replace",
+    "url": "advanced-native.html?module=advanced-native-4152"
+  },
+  {
+    "id": "advanced-native:advanced-native-4157",
+    "type": "advanced-native",
+    "ordinal": 2791,
+    "label": "#2791 · 分成容易處理的小部分",
+    "detail": "Advanced Native English #2791 · in manageable chunks",
+    "url": "advanced-native.html?module=advanced-native-4157"
+  },
+  {
+    "id": "advanced-native:advanced-native-4160",
+    "type": "advanced-native",
+    "ordinal": 2792,
+    "label": "#2792 · 孤立地看待或運作",
+    "detail": "Advanced Native English #2792 · in isolation",
+    "url": "advanced-native.html?module=advanced-native-4160"
+  },
+  {
+    "id": "advanced-native:advanced-native-4162",
+    "type": "advanced-native",
+    "ordinal": 2793,
+    "label": "#2793 · 長期在壓力下生活",
+    "detail": "Advanced Native English #2793 · live under constant stress",
+    "url": "advanced-native.html?module=advanced-native-4162"
+  },
+  {
+    "id": "advanced-native:advanced-native-4165",
+    "type": "advanced-native",
+    "ordinal": 2794,
+    "label": "#2794 · 分成一段段時間",
+    "detail": "Advanced Native English #2794 · in blocks of twenty minutes",
+    "url": "advanced-native.html?module=advanced-native-4165"
+  },
+  {
+    "id": "advanced-native:advanced-native-4178",
+    "type": "advanced-native",
+    "ordinal": 2795,
+    "label": "#2795 · 在場發言最強勢的人",
+    "detail": "Advanced Native English #2795 · the loudest person in the room",
+    "url": "advanced-native.html?module=advanced-native-4178"
+  },
+  {
+    "id": "advanced-native:advanced-native-4185",
+    "type": "advanced-native",
+    "ordinal": 2796,
+    "label": "#2796 · 理論與實踐結合之處",
+    "detail": "Advanced Native English #2796 · where theory meets practice",
+    "url": "advanced-native.html?module=advanced-native-4185"
+  },
+  {
+    "id": "advanced-native:advanced-native-4197",
+    "type": "advanced-native",
+    "ordinal": 2797,
+    "label": "#2797 · 在……的中段",
+    "detail": "Advanced Native English #2797 · in the middle stages of",
+    "url": "advanced-native.html?module=advanced-native-4197"
+  },
+  {
+    "id": "advanced-native:advanced-native-4227",
+    "type": "advanced-native",
+    "ordinal": 2798,
+    "label": "#2798 · 責任的全部分量",
+    "detail": "Advanced Native English #2798 · the full weight of responsibility",
+    "url": "advanced-native.html?module=advanced-native-4227"
+  },
+  {
+    "id": "advanced-native:advanced-native-4247",
+    "type": "advanced-native",
+    "ordinal": 2799,
+    "label": "#2799 · 封存起來，別人難以取用",
+    "detail": "Advanced Native English #2799 · locked away",
+    "url": "advanced-native.html?module=advanced-native-4247"
+  },
+  {
+    "id": "advanced-native:advanced-native-4249",
+    "type": "advanced-native",
+    "ordinal": 2800,
+    "label": "#2800 · 把困惑化為信心",
+    "detail": "Advanced Native English #2800 · turn confusion into confidence",
+    "url": "advanced-native.html?module=advanced-native-4249"
+  },
+  {
+    "id": "advanced-native:advanced-native-4270",
+    "type": "advanced-native",
+    "ordinal": 2801,
+    "label": "#2801 · 提問背後的顧慮",
+    "detail": "Advanced Native English #2801 · the concern behind the question",
+    "url": "advanced-native.html?module=advanced-native-4270"
+  },
+  {
+    "id": "advanced-native:advanced-native-4275",
+    "type": "advanced-native",
+    "ordinal": 2802,
+    "label": "#2802 · 世界彷彿變小了",
+    "detail": "Advanced Native English #2802 · the world feels smaller",
+    "url": "advanced-native.html?module=advanced-native-4275"
+  },
+  {
+    "id": "advanced-native:advanced-native-4281",
+    "type": "advanced-native",
+    "ordinal": 2803,
+    "label": "#2803 · 提高……的機會",
+    "detail": "Advanced Native English #2803 · improve the odds of",
+    "url": "advanced-native.html?module=advanced-native-4281"
+  },
+  {
+    "id": "advanced-native:advanced-native-4285",
+    "type": "advanced-native",
+    "ordinal": 2804,
+    "label": "#2804 · 把電力供應引到……",
+    "detail": "Advanced Native English #2804 · bring electricity to",
+    "url": "advanced-native.html?module=advanced-native-4285"
+  },
+  {
+    "id": "advanced-native:advanced-native-4298",
+    "type": "advanced-native",
+    "ordinal": 2805,
+    "label": "#2805 · 與某人並肩工作",
+    "detail": "Advanced Native English #2805 · work alongside someone",
+    "url": "advanced-native.html?module=advanced-native-4298"
+  },
+  {
+    "id": "advanced-native:advanced-native-4299",
+    "type": "advanced-native",
+    "ordinal": 2806,
+    "label": "#2806 · 集中各方資源共同運用",
+    "detail": "Advanced Native English #2806 · pool your resources",
+    "url": "advanced-native.html?module=advanced-native-4299"
+  },
+  {
+    "id": "advanced-native:advanced-native-4320",
+    "type": "advanced-native",
+    "ordinal": 2807,
+    "label": "#2807 · 聲音流露情感",
+    "detail": "Advanced Native English #2807 · a voice carries emotion",
+    "url": "advanced-native.html?module=advanced-native-4320"
+  },
+  {
+    "id": "advanced-native:advanced-native-4335",
+    "type": "advanced-native",
+    "ordinal": 2808,
+    "label": "#2808 · 把事情看得太重，大做文章",
+    "detail": "Advanced Native English #2808 · make a big thing of something",
+    "url": "advanced-native.html?module=advanced-native-4335"
+  },
+  {
+    "id": "advanced-native:advanced-native-4345",
+    "type": "advanced-native",
+    "ordinal": 2809,
+    "label": "#2809 · 與某人產生共鳴",
+    "detail": "Advanced Native English #2809 · connect with someone",
+    "url": "advanced-native.html?module=advanced-native-4345"
+  },
+  {
+    "id": "advanced-native:advanced-native-4349",
+    "type": "advanced-native",
+    "ordinal": 2810,
+    "label": "#2810 · 說話的語氣",
+    "detail": "Advanced Native English #2810 · tone of voice",
+    "url": "advanced-native.html?module=advanced-native-4349"
+  },
+  {
+    "id": "advanced-native:advanced-native-4351",
+    "type": "advanced-native",
+    "ordinal": 2811,
+    "label": "#2811 · 意思難以界定的用語",
+    "detail": "Advanced Native English #2811 · a slippery term",
+    "url": "advanced-native.html?module=advanced-native-4351"
+  },
+  {
+    "id": "advanced-native:advanced-native-4353",
+    "type": "advanced-native",
+    "ordinal": 2812,
+    "label": "#2812 · 成功的象徵",
+    "detail": "Advanced Native English #2812 · a badge of success",
+    "url": "advanced-native.html?module=advanced-native-4353"
+  },
+  {
+    "id": "advanced-native:advanced-native-4355",
+    "type": "advanced-native",
+    "ordinal": 2813,
+    "label": "#2813 · 張揚，四處宣揚",
+    "detail": "Advanced Native English #2813 · shout about something",
+    "url": "advanced-native.html?module=advanced-native-4355"
+  },
+  {
+    "id": "advanced-native:advanced-native-4359",
+    "type": "advanced-native",
+    "ordinal": 2814,
+    "label": "#2814 · 供一家人溫飽",
+    "detail": "Advanced Native English #2814 · feed a family",
+    "url": "advanced-native.html?module=advanced-native-4359"
+  },
+  {
+    "id": "advanced-native:advanced-native-4361",
+    "type": "advanced-native",
+    "ordinal": 2815,
+    "label": "#2815 · 非常重視某事",
+    "detail": "Advanced Native English #2815 · place a high value on something",
+    "url": "advanced-native.html?module=advanced-native-4361"
+  },
+  {
+    "id": "advanced-native:advanced-native-4362",
+    "type": "advanced-native",
+    "ordinal": 2816,
+    "label": "#2816 · 買來打算用一輩子",
+    "detail": "Advanced Native English #2816 · buy something for life",
+    "url": "advanced-native.html?module=advanced-native-4362"
+  },
+  {
+    "id": "advanced-native:advanced-native-4367",
+    "type": "advanced-native",
+    "ordinal": 2817,
+    "label": "#2817 · 令某事物少受注意",
+    "detail": "Advanced Native English #2817 · leave something in the shadows",
+    "url": "advanced-native.html?module=advanced-native-4367"
+  },
+  {
+    "id": "advanced-native:advanced-native-4369",
+    "type": "advanced-native",
+    "ordinal": 2818,
+    "label": "#2818 · 令人覺得某物必不可少",
+    "detail": "Advanced Native English #2818 · make something feel like a necessity",
+    "url": "advanced-native.html?module=advanced-native-4369"
+  },
+  {
+    "id": "advanced-native:advanced-native-4378",
+    "type": "advanced-native",
+    "ordinal": 2819,
+    "label": "#2819 · 日夜不停，通宵活躍",
+    "detail": "Advanced Native English #2819 · never sleeps",
+    "url": "advanced-native.html?module=advanced-native-4378"
+  },
+  {
+    "id": "advanced-native:advanced-native-4400",
+    "type": "advanced-native",
+    "ordinal": 2820,
+    "label": "#2820 · 把音量調低",
+    "detail": "Advanced Native English #2820 · turn the volume down",
+    "url": "advanced-native.html?module=advanced-native-4400"
+  },
+  {
+    "id": "advanced-native:advanced-native-4415",
+    "type": "advanced-native",
+    "ordinal": 2821,
+    "label": "#2821 · 修補關係，和好",
+    "detail": "Advanced Native English #2821 · patch things up",
+    "url": "advanced-native.html?module=advanced-native-4415"
+  },
+  {
+    "id": "advanced-native:advanced-native-4419",
+    "type": "advanced-native",
+    "ordinal": 2822,
+    "label": "#2822 · 幾乎是下意識的反應",
+    "detail": "Advanced Native English #2822 · almost as a reflex",
+    "url": "advanced-native.html?module=advanced-native-4419"
+  },
+  {
+    "id": "advanced-native:advanced-native-4423",
+    "type": "advanced-native",
+    "ordinal": 2823,
+    "label": "#2823 · 正視並承認造成的影響",
+    "detail": "Advanced Native English #2823 · acknowledge the impact",
+    "url": "advanced-native.html?module=advanced-native-4423"
+  },
+  {
+    "id": "advanced-native:advanced-native-4425",
+    "type": "advanced-native",
+    "ordinal": 2824,
+    "label": "#2824 · 修補已造成的傷害",
+    "detail": "Advanced Native English #2824 · repair the damage",
+    "url": "advanced-native.html?module=advanced-native-4425"
+  },
+  {
+    "id": "advanced-native:advanced-native-4451",
+    "type": "advanced-native",
+    "ordinal": 2825,
+    "label": "#2825 · 匠人留下的手作痕跡",
+    "detail": "Advanced Native English #2825 · the hand of the maker",
+    "url": "advanced-native.html?module=advanced-native-4451"
+  },
+  {
+    "id": "advanced-native:advanced-native-4452",
+    "type": "advanced-native",
+    "ordinal": 2826,
+    "label": "#2826 · 令抽象事物變得具體可感",
+    "detail": "Advanced Native English #2826 · make something tangible",
+    "url": "advanced-native.html?module=advanced-native-4452"
+  },
+  {
+    "id": "advanced-native:advanced-native-4457",
+    "type": "advanced-native",
+    "ordinal": 2827,
+    "label": "#2827 · 帶有可辨認的獨特印記",
+    "detail": "Advanced Native English #2827 · bear the fingerprints of",
+    "url": "advanced-native.html?module=advanced-native-4457"
+  },
+  {
+    "id": "advanced-native:advanced-native-4460",
+    "type": "advanced-native",
+    "ordinal": 2828,
+    "label": "#2828 · 把一份地方回憶帶回家",
+    "detail": "Advanced Native English #2828 · take a little piece of a place home",
+    "url": "advanced-native.html?module=advanced-native-4460"
+  },
+  {
+    "id": "advanced-native:advanced-native-4465",
+    "type": "advanced-native",
+    "ordinal": 2829,
+    "label": "#2829 · 維持生計",
+    "detail": "Advanced Native English #2829 · support livelihoods",
+    "url": "advanced-native.html?module=advanced-native-4465"
+  },
+  {
+    "id": "advanced-native:advanced-native-4491",
+    "type": "advanced-native",
+    "ordinal": 2830,
+    "label": "#2830 · 原封不動地保留下來",
+    "detail": "Advanced Native English #2830 · survive unchanged",
+    "url": "advanced-native.html?module=advanced-native-4491"
+  },
+  {
+    "id": "advanced-native:advanced-native-4503",
+    "type": "advanced-native",
+    "ordinal": 2831,
+    "label": "#2831 · 維持既有格局",
+    "detail": "Advanced Native English #2831 · hold something in place",
+    "url": "advanced-native.html?module=advanced-native-4503"
+  },
+  {
+    "id": "advanced-native:advanced-native-4512",
+    "type": "advanced-native",
+    "ordinal": 2832,
+    "label": "#2832 · 在飛行途中",
+    "detail": "Advanced Native English #2832 · in the air",
+    "url": "advanced-native.html?module=advanced-native-4512"
+  },
+  {
+    "id": "advanced-native:advanced-native-4514",
+    "type": "advanced-native",
+    "ordinal": 2833,
+    "label": "#2833 · 用最省事的方法",
+    "detail": "Advanced Native English #2833 · with the least fuss",
+    "url": "advanced-native.html?module=advanced-native-4514"
+  },
+  {
+    "id": "advanced-native:advanced-native-4520",
+    "type": "advanced-native",
+    "ordinal": 2834,
+    "label": "#2834 · 配合需要採用多種方式",
+    "detail": "Advanced Native English #2834 · use a mix of",
+    "url": "advanced-native.html?module=advanced-native-4520"
+  },
+  {
+    "id": "advanced-native:advanced-native-4523",
+    "type": "advanced-native",
+    "ordinal": 2835,
+    "label": "#2835 · 花大把時間做某事",
+    "detail": "Advanced Native English #2835 · spend half your life doing something",
+    "url": "advanced-native.html?module=advanced-native-4523"
+  },
+  {
+    "id": "advanced-native:advanced-native-4536",
+    "type": "advanced-native",
+    "ordinal": 2836,
+    "label": "#2836 · 被某事打斷而變得零碎",
+    "detail": "Advanced Native English #2836 · be broken up by something",
+    "url": "advanced-native.html?module=advanced-native-4536"
+  },
+  {
+    "id": "advanced-native:advanced-native-4547",
+    "type": "advanced-native",
+    "ordinal": 2837,
+    "label": "#2837 · 不會無緣無故就辦得到",
+    "detail": "Advanced Native English #2837 · not happen by magic",
+    "url": "advanced-native.html?module=advanced-native-4547"
+  },
+  {
+    "id": "advanced-native:advanced-native-4557",
+    "type": "advanced-native",
+    "ordinal": 2838,
+    "label": "#2838 · 下意識的第一反應",
+    "detail": "Advanced Native English #2838 · first instinct",
+    "url": "advanced-native.html?module=advanced-native-4557"
+  },
+  {
+    "id": "advanced-native:advanced-native-4559",
+    "type": "advanced-native",
+    "ordinal": 2839,
+    "label": "#2839 · 容易辨認的通道",
+    "detail": "Advanced Native English #2839 · a clear path",
+    "url": "advanced-native.html?module=advanced-native-4559"
+  },
+  {
+    "id": "advanced-native:advanced-native-4573",
+    "type": "advanced-native",
+    "ordinal": 2840,
+    "label": "#2840 · 兩地直達的交通方式",
+    "detail": "Advanced Native English #2840 · point-to-point travel",
+    "url": "advanced-native.html?module=advanced-native-4573"
+  },
+  {
+    "id": "advanced-native:advanced-native-4585",
+    "type": "advanced-native",
+    "ordinal": 2841,
+    "label": "#2841 · 即使免費也…",
+    "detail": "Advanced Native English #2841 · even for free",
+    "url": "advanced-native.html?module=advanced-native-4585"
+  },
+  {
+    "id": "advanced-native:advanced-native-4587",
+    "type": "advanced-native",
+    "ordinal": 2842,
+    "label": "#2842 · 疏導路面交通",
+    "detail": "Advanced Native English #2842 · clear the roads",
+    "url": "advanced-native.html?module=advanced-native-4587"
+  },
+  {
+    "id": "advanced-native:advanced-native-4590",
+    "type": "advanced-native",
+    "ordinal": 2843,
+    "label": "#2843 · 很大一部分",
+    "detail": "Advanced Native English #2843 · a huge chunk of something",
+    "url": "advanced-native.html?module=advanced-native-4590"
+  },
+  {
+    "id": "advanced-native:advanced-native-4591",
+    "type": "advanced-native",
+    "ordinal": 2844,
+    "label": "#2844 · 答案顯而易見",
+    "detail": "Advanced Native English #2844 · the choice makes itself",
+    "url": "advanced-native.html?module=advanced-native-4591"
+  },
+  {
+    "id": "advanced-native:advanced-native-4594",
+    "type": "advanced-native",
+    "ordinal": 2845,
+    "label": "#2845 · 用更短時間走更遠的路",
+    "detail": "Advanced Native English #2845 · go farther in less time",
+    "url": "advanced-native.html?module=advanced-native-4594"
+  },
+  {
+    "id": "advanced-native:advanced-native-4595",
+    "type": "advanced-native",
+    "ordinal": 2846,
+    "label": "#2846 · 在有限預算內辦事",
+    "detail": "Advanced Native English #2846 · work within a tight budget",
+    "url": "advanced-native.html?module=advanced-native-4595"
+  },
+  {
+    "id": "advanced-native:advanced-native-4603",
+    "type": "advanced-native",
+    "ordinal": 2847,
+    "label": "#2847 · 真正的難關",
+    "detail": "Advanced Native English #2847 · the real battle",
+    "url": "advanced-native.html?module=advanced-native-4603"
+  },
+  {
+    "id": "advanced-native:advanced-native-4604",
+    "type": "advanced-native",
+    "ordinal": 2848,
+    "label": "#2848 · 咬緊牙關渡過困難時期",
+    "detail": "Advanced Native English #2848 · push through a difficult period",
+    "url": "advanced-native.html?module=advanced-native-4604"
+  },
+  {
+    "id": "advanced-native:advanced-native-4610",
+    "type": "advanced-native",
+    "ordinal": 2849,
+    "label": "#2849 · 放不下的情緒包袱",
+    "detail": "Advanced Native English #2849 · emotional baggage",
+    "url": "advanced-native.html?module=advanced-native-4610"
+  },
+  {
+    "id": "advanced-native:advanced-native-4614",
+    "type": "advanced-native",
+    "ordinal": 2850,
+    "label": "#2850 · 換個角度看事情",
+    "detail": "Advanced Native English #2850 · see something from a different angle",
+    "url": "advanced-native.html?module=advanced-native-4614"
+  },
+  {
+    "id": "advanced-native:advanced-native-4623",
+    "type": "advanced-native",
+    "ordinal": 2851,
+    "label": "#2851 · 細心觀察，虛心了解",
+    "detail": "Advanced Native English #2851 · with open eyes and an open mind",
+    "url": "advanced-native.html?module=advanced-native-4623"
+  },
+  {
+    "id": "advanced-native:advanced-native-4628",
+    "type": "advanced-native",
+    "ordinal": 2852,
+    "label": "#2852 · 由出發地門口接送至目的地門口的便利",
+    "detail": "Advanced Native English #2852 · door-to-door convenience",
+    "url": "advanced-native.html?module=advanced-native-4628"
+  },
+  {
+    "id": "advanced-native:advanced-native-4639",
+    "type": "advanced-native",
+    "ordinal": 2853,
+    "label": "#2853 · 襯托出某物的優點",
+    "detail": "Advanced Native English #2853 · show something off",
+    "url": "advanced-native.html?module=advanced-native-4639"
+  },
+  {
+    "id": "advanced-native:advanced-native-4668",
+    "type": "advanced-native",
+    "ordinal": 2854,
+    "label": "#2854 · 帶動經濟的助力",
+    "detail": "Advanced Native English #2854 · a boost to the economy",
+    "url": "advanced-native.html?module=advanced-native-4668"
+  },
+  {
+    "id": "advanced-native:advanced-native-4676",
+    "type": "advanced-native",
+    "ordinal": 2855,
+    "label": "#2855 · 集中在同一處",
+    "detail": "Advanced Native English #2855 · all in one place",
+    "url": "advanced-native.html?module=advanced-native-4676"
+  },
+  {
+    "id": "advanced-native:advanced-native-4686",
+    "type": "advanced-native",
+    "ordinal": 2856,
+    "label": "#2856 · 管理有方",
+    "detail": "Advanced Native English #2856 · professionally run",
+    "url": "advanced-native.html?module=advanced-native-4686"
+  },
+  {
+    "id": "advanced-native:advanced-native-4688",
+    "type": "advanced-native",
+    "ordinal": 2857,
+    "label": "#2857 · 依賴一貫的老方法",
+    "detail": "Advanced Native English #2857 · rely on the same old formula",
+    "url": "advanced-native.html?module=advanced-native-4688"
+  },
+  {
+    "id": "advanced-native:advanced-native-4704",
+    "type": "advanced-native",
+    "ordinal": 2858,
+    "label": "#2858 · 某樣東西特別可貴",
+    "detail": "Advanced Native English #2858 · something is golden",
+    "url": "advanced-native.html?module=advanced-native-4704"
+  },
+  {
+    "id": "advanced-native:advanced-native-4710",
+    "type": "advanced-native",
+    "ordinal": 2859,
+    "label": "#2859 · 熟悉並融入本地圈子",
+    "detail": "Advanced Native English #2859 · plugged into the local scene",
+    "url": "advanced-native.html?module=advanced-native-4710"
+  },
+  {
+    "id": "advanced-native:advanced-native-4713",
+    "type": "advanced-native",
+    "ordinal": 2860,
+    "label": "#2860 · 很方便地搭上火車或巴士",
+    "detail": "Advanced Native English #2860 · jump on a train or bus",
+    "url": "advanced-native.html?module=advanced-native-4713"
+  },
+  {
     "id": "common-expression:rhetorical-writing:common-expression-01",
     "type": "common-expression",
     "ordinal": 1,
