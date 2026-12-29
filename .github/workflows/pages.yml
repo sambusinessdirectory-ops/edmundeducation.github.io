@@ -170,6 +170,8 @@ jobs:
               cat >> .git/info/sparse-checkout <<'PATTERNS'
           /idiom-system-data.js
           /idiom-compass-*-curation.js
+          /workers/idiom-system/
+          /workers/shared-answer-comparison.js
           PATTERNS
               ;;&
             *'[speaking-release]'*)
