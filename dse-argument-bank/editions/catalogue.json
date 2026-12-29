@@ -193,5 +193,35 @@
     "synonyms": 170,
     "samples": 35,
     "original": null
+  },
+  {
+    "paper": "2025-5.2",
+    "id": "2025-5-2-teenage-caffeine-use",
+    "file": "editions/2025-5.2.json",
+    "revision": "c43bdfe89c91cc2c",
+    "year": 2025,
+    "title": "2025 5.2 Should Teenagers Drink Coffee and Caffeinated Energy Drinks?",
+    "heroTitle": "Should Teenagers Drink Coffee and Caffeinated Energy Drinks?",
+    "arguments": 269,
+    "glossary": 1345,
+    "demonstrations": 269,
+    "synonyms": 169,
+    "samples": 36,
+    "original": null
+  },
+  {
+    "paper": "2025-5.3",
+    "id": "2025-5-3-gap-year",
+    "file": "editions/2025-5.3.json",
+    "revision": "9ad59c321b09f444",
+    "year": 2025,
+    "title": "2025 5.3 Gap Year: Work or Travel?",
+    "heroTitle": "Gap Year: Work or Travel?",
+    "arguments": 281,
+    "glossary": 1405,
+    "demonstrations": 281,
+    "synonyms": 165,
+    "samples": 36,
+    "original": null
   }
 ]
