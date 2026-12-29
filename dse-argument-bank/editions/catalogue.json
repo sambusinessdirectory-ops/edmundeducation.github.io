@@ -238,5 +238,20 @@
     "synonyms": 242,
     "samples": 36,
     "original": "2025-hong-kong-s-growing-second-hand-luxury-clothes-culture.json"
+  },
+  {
+    "paper": "2025-6.2",
+    "id": "2025-6-2-language-learning",
+    "file": "editions/2025-6.2.json",
+    "revision": "bb8622f974e118e1",
+    "year": 2025,
+    "title": "2025 6.2 In trilingual Hong Kong, Korean language is the new kid on the block",
+    "heroTitle": "In trilingual Hong Kong, Korean language is the new kid on the block",
+    "arguments": 271,
+    "glossary": 1355,
+    "demonstrations": 271,
+    "synonyms": 156,
+    "samples": 37,
+    "original": null
   }
 ]

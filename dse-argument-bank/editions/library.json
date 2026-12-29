@@ -754,5 +754,33 @@
       "How can students make sure that their gap year is not wasted?",
       "How would travelling during a gap year help somebody's career?"
     ]
+  },
+  {
+    "paper": "2025-6.2",
+    "id": "2025-6-2-language-learning",
+    "file": "editions/2025-6.2.json",
+    "revision": "bb8622f974e118e1",
+    "year": 2025,
+    "title": "2025 6.2 In trilingual Hong Kong, Korean language is the new kid on the block",
+    "heroTitle": "In trilingual Hong Kong, Korean language is the new kid on the block",
+    "arguments": 271,
+    "glossary": 1355,
+    "demonstrations": 271,
+    "synonyms": 156,
+    "samples": 37,
+    "original": null,
+    "prompts": [
+      "why Hong Kong students should learn other languages",
+      "which other languages would be popular among students",
+      "how students can learn other languages outside the classroom",
+      "Would you like to learn Korean?",
+      "Do you like Korean culture?",
+      "Would you prefer to learn languages online or at school?",
+      "Is listening to songs useful for learning a language?",
+      "Is it important to speak many languages to have a successful career?",
+      "Would you prefer learning an Asian or a European language?",
+      "Do you think you will need to learn more languages in the future?",
+      "Do you need to know a country's culture to learn its language?"
+    ]
   }
 ]
