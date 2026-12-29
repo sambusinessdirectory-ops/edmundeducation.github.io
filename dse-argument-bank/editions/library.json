@@ -692,5 +692,33 @@
       "Should bamboo scaffolding be taught at secondary schools?",
       "Do you think people will continue learning traditional crafts?"
     ]
+  },
+  {
+    "paper": "2025-5.2",
+    "id": "2025-5-2-teenage-caffeine-use",
+    "file": "editions/2025-5.2.json",
+    "revision": "c43bdfe89c91cc2c",
+    "year": 2025,
+    "title": "2025 5.2 Should Teenagers Drink Coffee and Caffeinated Energy Drinks?",
+    "heroTitle": "Should Teenagers Drink Coffee and Caffeinated Energy Drinks?",
+    "arguments": 269,
+    "glossary": 1345,
+    "demonstrations": 269,
+    "synonyms": 169,
+    "samples": 36,
+    "original": null,
+    "prompts": [
+      "negative effects of coffee and energy drinks on teenagers’ health",
+      "what the club can do to make those effects known among students",
+      "whether coffee and energy drinks should be sold to teenagers",
+      "Do you like energy drinks?",
+      "What drinks are popular among teenagers?",
+      "Do young people drink more coffee than old people?",
+      "Do you believe the coffee ban for teenagers is a good idea?",
+      "Should schools ban unhealthy drinks?",
+      "What advice could you give a parent whose child drinks too many energy drinks?",
+      "What can be done to help teenagers consume fewer energy drinks?",
+      "Do you agree that banning something is not likely to work with teenagers?"
+    ]
   }
 ]
