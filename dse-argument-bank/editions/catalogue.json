@@ -178,5 +178,20 @@
     "synonyms": 239,
     "samples": 34,
     "original": "undated-scouts-create-a-better-world.json"
+  },
+  {
+    "paper": "2025-5.1",
+    "id": "2025-5-1-bamboo-scaffolding",
+    "file": "editions/2025-5.1.json",
+    "revision": "c2bccef6a547f548",
+    "year": 2025,
+    "title": "2025 5.1 A daring heart: Meet the bamboo scaffolders of Hong Kong",
+    "heroTitle": "A daring heart: Meet the bamboo scaffolders of Hong Kong",
+    "arguments": 270,
+    "glossary": 1350,
+    "demonstrations": 270,
+    "synonyms": 170,
+    "samples": 35,
+    "original": null
   }
 ]
