@@ -1,10 +1,18 @@
+import { EXPANDED_EDITIONS } from "./expanded-catalog.js";
 import { CURATION_VERSION, CURATED_ANSWERS } from "./curated-catalog.js";
 import { ACCEPTED_ANSWERS } from "./catalog.js";
 import { answersEquivalent, normalizeAnswerText } from "../../shared-answer-comparison.js";
 
 const SERVICE_NAME = "edmund-proverb-system";
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
-const QUESTION_COUNTS = Object.freeze(Object.fromEntries(Array.from({length:12},(_,i)=>[`proverb-${String(i+1).padStart(2,'0')}`,i<3?50:12])));
+const LEGACY_COUNTS = Object.freeze(Object.fromEntries(Array.from({length:12},(_,i)=>[`proverb-${String(i+1).padStart(2,'0')}`,i<3?50:12])));
+// Revising a 50-question reference lesson never adds its ten local exercises
+// to the student's score. Existing version 1 attempts keep their own catalogue.
+const editionCount = id => LEGACY_COUNTS[id] === 50 ? 50 : 30;
+const QUESTION_COUNTS = Object.freeze({
+  ...LEGACY_COUNTS,
+  ...Object.fromEntries(Object.keys(EXPANDED_EDITIONS).map(id=>[id,editionCount(id)]))
+});
 const LESSON_IDS = new Set(Object.keys(QUESTION_COUNTS));
 const CONTENT_VERSION = "1";
 const SECTION_BOOKMARK_ID = "__section__";
@@ -47,9 +55,11 @@ const SPELLING_EQUIVALENTS = Object.freeze({
   travelled: "traveled", travelling: "traveling", traveller: "traveler", travellers: "travelers"
 });
 
+let cachedReadiness;
 function answerCatalogReadiness() {
-  const expectedIds = [...LESSON_IDS].flatMap(lessonId => Array.from(
-    { length: QUESTION_COUNTS[lessonId] },
+  if (cachedReadiness) return cachedReadiness;
+  const expectedIds = Object.keys(LEGACY_COUNTS).flatMap(lessonId => Array.from(
+    { length: LEGACY_COUNTS[lessonId] },
     (_, index) => `${lessonId}-q${String(index + 1).padStart(2, "0")}`
   ));
   const actualIds = Object.keys(ACCEPTED_ANSWERS);
@@ -69,11 +79,25 @@ function answerCatalogReadiness() {
   });
   const valid = actualIds.length === expectedIds.length
     && validQuestionIds.length === expectedIds.length;
-  return Object.freeze({
-    ready: valid,
-    acceptedQuestions: validQuestionIds.length,
-    expectedQuestions: expectedIds.length
-  });
+  // The old catalogue still validates prior attempts. Count live question
+  // slots once, even where two versions share the same stable question ID.
+  let acceptedQuestions = validQuestionIds.length;
+  let expectedQuestions = expectedIds.length;
+  let expandedReady = true;
+  for (const [id, edition] of Object.entries(EXPANDED_EDITIONS)) {
+    const order=Number(id.slice(8));
+    const size=editionCount(id)-(LEGACY_COUNTS[id]||0);
+    expectedQuestions+=size;
+    if (!(Number.isSafeInteger(order)&&order>=1&&order<=9999)
+        || id!=="proverb-"+String(order).padStart(2,"0")
+        || !/^\d{4}-\d\d-\d\d\.\d+$/.test(edition?.version)
+        || !Array.isArray(edition.answers) || edition.answers.length!==editionCount(id)
+        || !edition.answers.every(a=>typeof a==="string"&&a.trim()===a&&a.length&&a.length<=1000&&!CONTROL_RE.test(a))) {
+      expandedReady=false;
+    } else acceptedQuestions+=size;
+  }
+  cachedReadiness=Object.freeze({ready:valid&&expandedReady,acceptedQuestions,expectedQuestions});
+  return cachedReadiness;
 }
 
 export default {
@@ -116,7 +140,8 @@ async function route(request, env) {
         storage: "supabase-private",
         catalog,
         curationVersion: CURATION_VERSION,
-        curatedQuestionCount: Object.keys(CURATED_ANSWERS).length,
+        curatedQuestionCount: catalog.acceptedQuestions,
+        expandedLessonCount: Object.keys(EXPANDED_EDITIONS).length,
         limits: {
           maxAttemptBodyBytes: MAX_ATTEMPT_BODY_BYTES,
           maxAttemptResultBytes: MAX_ATTEMPT_RESULT_BYTES,
@@ -582,12 +607,12 @@ function postgresJsonbTextByteLength(value) {
   return encoder.encode(serialized === undefined ? "null" : serialized).byteLength;
 }
 
-function validQuestionId(lessonId, questionId) {
+function validQuestionId(lessonId, questionId, limit=QUESTION_COUNTS[lessonId]) {
   if (!LESSON_IDS.has(lessonId) || typeof questionId !== "string") return false;
-  const match = questionId.match(/^(proverb-\d{2})-q(\d{2})$/);
+  const match = questionId.match(/^(proverb-\d{2,4})-q(\d{2})$/);
   if (!match || match[1] !== lessonId) return false;
   const number = Number(match[2]);
-  return number >= 1 && number <= QUESTION_COUNTS[lessonId];
+  return number >= 1 && number <= limit;
 }
 
 function normalizeAnswer(value) {
@@ -621,7 +646,7 @@ function normalizeIdentifierArray(value, label, maximum, lessonId) {
   const normalized = [];
   const seen = new Set();
   for (const item of value) {
-    if (!validQuestionId(lessonId, item) || seen.has(item)) {
+    if (!validQuestionId(lessonId, item, maximum) || seen.has(item)) {
       throw new HttpError(400, "INVALID_ATTEMPT", `${label} is invalid`);
     }
     seen.add(item);
@@ -675,13 +700,14 @@ function normalizeAttemptResult(value, context) {
   if (!isPlainObject(value.questionState) || Object.keys(value.questionState).length > context.totalCount) {
     throw new HttpError(400, "INVALID_ATTEMPT", "result.questionState is invalid");
   }
+  const activeVersion=context.edition?.version||CURATION_VERSION;
   const questionState = {};
   for (const [questionId, state] of Object.entries(value.questionState)) {
     if (
-      !validQuestionId(context.lessonId, questionId)
+      !validQuestionId(context.lessonId, questionId, context.totalCount)
       || (!hasOnlyKeys(state, new Set(["status", "lastAnswer", "reveal", "curationVersion"]))
         || !["status", "lastAnswer", "reveal"].every(key => Object.hasOwn(state, key))
-        || (Object.hasOwn(state, "curationVersion") && state.curationVersion !== CURATION_VERSION))
+        || ((context.edition || Object.hasOwn(state, "curationVersion")) && state.curationVersion !== activeVersion))
       || !["pending", "correct", "wrong"].includes(state.status)
       || typeof state.lastAnswer !== "string"
       || state.lastAnswer.length > 1000
@@ -693,15 +719,20 @@ function normalizeAttemptResult(value, context) {
       status: state.status,
       lastAnswer: state.lastAnswer,
       reveal: state.reveal,
-      ...(state.curationVersion === CURATION_VERSION ? {curationVersion: CURATION_VERSION} : {})
+      ...(state.curationVersion === activeVersion ? {curationVersion: activeVersion} : {})
     };
   }
   for (const questionId of correctIds) {
-    if (
-      questionState[questionId]?.status !== "correct"
-      || !answerMatchesCatalog(questionId, questionState[questionId].lastAnswer)
-      || (questionState[questionId].curationVersion === CURATION_VERSION && !answersEquivalent(questionState[questionId].lastAnswer, CURATED_ANSWERS[questionId], {canonicalizeToken: token => SPELLING_EQUIVALENTS[token] || token}))
-    ) {
+    const answer=questionState[questionId];
+    const expected=context.edition?.answers[Number(questionId.slice(-2))-1];
+    // An earlier answer may be right in its own edition and wrong here.
+    // The curated multiple choice path sends the selected string verbatim.
+    const matches=answer?.status==="correct" && (context.edition
+      ? answer.lastAnswer===expected
+      : answerMatchesCatalog(questionId,answer.lastAnswer) && (
+        answer.curationVersion!==CURATION_VERSION ||
+        answersEquivalent(answer.lastAnswer,CURATED_ANSWERS[questionId],{canonicalizeToken:token=>SPELLING_EQUIVALENTS[token]||token})));
+    if (!matches) {
       throw new HttpError(400, "INVALID_ATTEMPT", "A claimed correct answer does not match the lesson catalog");
     }
   }
@@ -839,9 +870,9 @@ function normalizeAttemptPayload(payload) {
   if (!LESSON_IDS.has(payload.lessonId)) {
     throw new HttpError(400, "INVALID_ATTEMPT", "lessonId is invalid");
   }
-  if (
-    payload.lessonVersion !== CONTENT_VERSION
-  ) {
+  const edition=payload.lessonVersion===CONTENT_VERSION ? null : EXPANDED_EDITIONS[payload.lessonId];
+  if (edition ? payload.lessonVersion!==edition.version :
+      payload.lessonVersion!==CONTENT_VERSION || !Object.hasOwn(LEGACY_COUNTS,payload.lessonId)) {
     throw new HttpError(400, "INVALID_ATTEMPT", "lessonVersion is invalid");
   }
   if (!["in_progress", "completed"].includes(payload.status)) {
@@ -850,7 +881,7 @@ function normalizeAttemptPayload(payload) {
   if (!Number.isInteger(payload.roundNumber) || payload.roundNumber < 1 || payload.roundNumber > 1000) {
     throw new HttpError(400, "INVALID_ATTEMPT", "roundNumber is invalid");
   }
-  if (payload.totalCount !== QUESTION_COUNTS[payload.lessonId]) {
+  if (payload.totalCount !== (edition ? editionCount(payload.lessonId) : LEGACY_COUNTS[payload.lessonId])) {
     throw new HttpError(400, "INVALID_ATTEMPT", "totalCount is invalid");
   }
   if (
@@ -886,6 +917,7 @@ function normalizeAttemptPayload(payload) {
   }
 
   const result = normalizeAttemptResult(payload.result, {
+    edition,
     lessonId: payload.lessonId,
     roundNumber: payload.roundNumber,
     correctCount: payload.correctCount,

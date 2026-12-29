@@ -217,7 +217,7 @@ test("worker, SQL, and Wrangler contracts are independently proverb-namespaced",
   const readme = fs.readFileSync(new URL("../README.md", import.meta.url), "utf8");
 
   assert.match(workerSource, /const LESSON_IDS = new Set\(Object\.keys\(QUESTION_COUNTS\)\);/);
-  assert.match(workerSource, /\^\(proverb-\\d\{2\}\)-q\(\\d\{2\}\)\$/);
+  assert.match(workerSource, /\^\(proverb-\\d\{2,4\}\)-q\(\\d\{2\}\)\$/);
   assert.match(sqlSource, /p_lesson_id not in \('proverb-01', 'proverb-02', 'proverb-03'\)/);
   assert.match(sqlSource, /v_question_pattern := '\^' \|\| p_lesson_id \|\| '-q\(0\[1-9\]\|\[1-4\]\[0-9\]\|50\)\$'/);
   assert.match(
@@ -271,11 +271,15 @@ test("health reports bookmark limits and canonical catalogue readiness", async (
   );
   assert.equal(response.status, 200);
   const payload = await response.json();
-  assert.deepEqual(payload.catalog, {
-    ready: true,
-    acceptedQuestions: 258,
-    expectedQuestions: 258
-  });
+  const { EXPANDED_EDITIONS } = await import('../src/expanded-catalog.js');
+  let expected = 258;
+  for(const [id,edition] of Object.entries(EXPANDED_EDITIONS)){
+    const n=Number(id.slice(8)), count=n<=3?50:30;
+    assert.equal(edition.answers.length,count);
+    expected+=count-(n<=3?50:n<=12?12:0);
+  }
+  assert.equal(payload.expandedLessonCount,Object.keys(EXPANDED_EDITIONS).length);
+  assert.deepEqual(payload.catalog, {ready:true,acceptedQuestions:expected,expectedQuestions:expected});
   assert.deepEqual(payload.limits, {
     maxAttemptBodyBytes: 128 * 1024,
     maxAttemptResultBytes: 96 * 1024,

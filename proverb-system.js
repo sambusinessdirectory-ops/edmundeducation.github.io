@@ -1,30 +1,38 @@
+import { createEditionLoader } from './proverb-editions.mjs?v=20261229-1';
+import { PROVERB_EDITIONS, PROVERB_SEARCH } from './proverb-edition-index.mjs?v=20261229-1';
 import { PROVERB_COMPASS } from './proverb-compass-data.mjs?v=20261028-nextnine1';
-import { mountProverbCompass } from './proverb-compass-view.mjs?v=20261028-nextnine1';
-import { stages as compassStages, shuffled as compassShuffle } from './proverb-curation-core.mjs?v=20261028-1';
-import { COMPASS_VERSION, readCompassCache, writeCompassCache, hydrateCompassFallback, hydrateCompassSelections, applyCompassAnswer, reviewedOriginalCount, replayPending } from './proverb-compass-progress.mjs?v=20261028-firefox-storage1';
+import { mountProverbCompass, scrollToProverbQuestion } from './proverb-compass-view.mjs?v=20261229-1';
+import { stagesFor, shuffled as compassShuffle } from './proverb-curation-core.mjs?v=20261229-1';
+import { registerCompassEditions, compassVersionFor, compatibleCompassAttempt, readCompassCache, writeCompassCache, hydrateCompassFallback, hydrateCompassSelections, applyCompassAnswer, reviewedOriginalCount, replayPending } from './proverb-compass-progress.mjs?v=20261229-1';
+registerCompassEditions(PROVERB_COMPASS);
+registerCompassEditions(PROVERB_EDITIONS);
 let compassView = null;
 let compassSaveTimer = null;
 let compassSaveQueue = Promise.resolve();
 let attemptSaveQueue = Promise.resolve();
 import { createClassroomLiveSync } from './classroom-live-sync.mjs?v=20261028-1';
 let classroomLive;
-import {PROVERB_BLACK_SAND} from './proverb-black-sand.mjs?v=20261017-r2-maps1';
-import { createExpressionMap } from './common-expression-map.mjs?v=20261017-r2-cors2';
+import {PROVERB_BLACK_SAND} from './proverb-black-sand.mjs?v=20261229-1';
+import { createExpressionMap } from './common-expression-map.mjs?v=20261229-1';
 import { createHorseyTrophies } from './horsey-trophies.mjs?v=20260915-phoebe2';
 import { installQuestionOrder, orderQuestions } from "./question-order.mjs?v=20260908-loading1";
 /*
  * Public lesson contract (provided by proverb-system-data.js):
  * { version, system: "proverb", lessons: ProverbLesson[] }.
  *
- * Lesson IDs are permanent `proverb-NN` identifiers. Every published lesson has
- * source-backed lessons retain 50 questions; newly authored lessons have 12.
+ * Stable IDs use the full order with at least two digits. The first three
+ * lessons retain 50 scored questions and 10 local extensions. The prior
+ * 12-question edition is supported as individual lessons move to 30.
  * Chinese copy belongs in `*Zh`/`zh`, English copy in `*En`/`en`, and lesson
  * phrases are highlighted only when content explicitly supplies `highlight` or
  * `highlights` metadata.
  */
 const CONFIG = window.EDMUND_PROVERB_SYSTEM_CONFIG || {};
 const SUPABASE_CONFIG = window.EDMUND_SUPABASE || {};
-const CONTENT = window.EDMUND_PROVERB_SYSTEM_DATA || { version: "missing", lessons: [] };
+const editions = createEditionLoader({content:window.EDMUND_PROVERB_SYSTEM_DATA || { version: "missing", lessons: [] },native:PROVERB_COMPASS,index:PROVERB_EDITIONS,searchIndex:PROVERB_SEARCH});
+const CONTENT = editions.content;
+let routeRevision=0;
+const lessonLookup=new Map();
 
 const SESSION_KEY = "edmund-proverb-system-session-v1";
 const PROGRESS_PANEL_PREFERENCE_KEY = "edmund-proverb-system-progress-panel-v1";
@@ -159,6 +167,7 @@ const state = {
 };
 
 let lessonSearchIndexCache = null;
+let activeSearch = 0;
 let exerciseClockWasRunningBeforeIdleBreak = false;
 
 function idleBreakIsPaused() {
@@ -179,12 +188,15 @@ function isPlainObject(value) {
 }
 
 function validLessonContract(lesson) {
-  if (!isPlainObject(lesson) || !/^proverb-\d{2}$/.test(String(lesson.id || ""))) return false;
+  if (!isPlainObject(lesson) || !Number.isInteger(lesson.order) || lesson.order<1 || lesson.order>9999 ||
+      lesson.id !== 'proverb-'+String(lesson.order).padStart(2,'0')) return false;
   if (!String(lesson.titleZh || lesson.title || "").trim()) return false;
   if (!String(lesson.titleEn || lesson.englishTitle || "").trim()) return false;
   if (!lessonIllustration(lesson).src) return false;
-  if (!Array.isArray(lesson.questions) || lesson.questions.length !== (Number(lesson.order)<=3?50:12)) return false;
+  const count=lesson.order<=3?50:(lesson.order<=12&&lesson.questions?.length===12?12:30);
+  if (!Array.isArray(lesson.questions) || lesson.questions.length !== count) return false;
 
+  if (lesson.edition && lesson.edition.id===lesson.id && lesson.edition.scoredCount===count) return true;
   return lesson.questions.every((question, index) => {
     if (!isPlainObject(question)) return false;
     const sequence = String(index + 1).padStart(2, "0");
@@ -226,7 +238,8 @@ function lessonList() {
 }
 
 function getLesson(lessonId = state.lessonId) {
-  return lessonList().find((lesson) => String(lesson.id) === String(lessonId)) || null;
+  if(!lessonLookup.size)for(const l of lessonList())lessonLookup.set(l.id,l);
+  return lessonLookup.get(String(lessonId)) || null;
 }
 
 function getQuestion(lessonId, questionId) {
@@ -392,6 +405,7 @@ function currentExerciseDuration() {
 }
 
 function showView(name, { preserveScroll = false } = {}) {
+  routeRevision++;
   if (name !== "lesson") { compassView?.destroy(); compassView = null; }
   if (state.currentView === "lesson" && (name !== "lesson" || state.lessonPage !== EXERCISE_PAGE)) {
     pauseExerciseClock({ persist: name !== "lesson" && state.lessonPage === EXERCISE_PAGE });
@@ -755,6 +769,7 @@ async function openDashboard({ force = false } = {}) {
   const userId = String(state.user?.id || "");
   const authToken = String(state.authToken || "");
  await hydrateCompassFallback(userId,Object.keys(PROVERB_COMPASS));
+  if(userId!==String(state.user?.id||'')||authToken!==String(state.authToken||''))return;
   const timeSave = pauseExerciseClock({ persist: true });
   state.progressPanelExpanded = readProgressPanelPreference();
   state.showCumulativeProgress = readCumulativeProgressPreference();
@@ -855,9 +870,20 @@ function lessonSearchIndex() {
   for (const lesson of lessonList()) {
     const titleTexts = [lessonTitle(lesson), lessonEnglishTitle(lesson), lesson.slug].filter(Boolean);
     entries.push({ lessonId: lesson.id, page: 1, kind: "title", title: lessonTitle(lesson), titleEn: lessonEnglishTitle(lesson), texts: titleTexts });
+    if (lesson.edition || (typeof PROVERB_COMPASS !== 'undefined' && PROVERB_COMPASS[lesson.id]?.guide)) {
+      let questionNumber=0;
+      for (const [page,...texts] of editions.searchRows(lesson.id)) {
+        const row={lessonId:lesson.id, page, title:lessonTitle(lesson),titleEn:lessonEnglishTitle(lesson),kind:"page",texts};
+        if(page===EXERCISE_PAGE) Object.assign(row,{kind:"question",questionNumber:++questionNumber,questionId:texts[0]});
+        entries.push(row);
+      }
+      continue;
+    }
     pageFields.forEach((fields, index) => { const texts = fields.flatMap((field) => collectLessonSearchStrings(lesson[field])); if (texts.length) entries.push({ lessonId: lesson.id, page: index + 1, kind: "page", title: lessonTitle(lesson), titleEn: lessonEnglishTitle(lesson), texts }); });
     (lesson.questions || []).forEach((question, index) => { const texts = collectLessonSearchStrings(question); if (texts.length) entries.push({ lessonId: lesson.id, page: EXERCISE_PAGE, questionId: String(question.id || ""), kind: "question", questionNumber: index + 1, title: lessonTitle(lesson), titleEn: lessonEnglishTitle(lesson), texts }); });
   }
+  entries.sort((a,b)=>Number(b.kind==='title')-Number(a.kind==='title'));
+  for(const entry of entries)entry.searchText=normalizeLessonSearchText(entry.texts.join(' '));
   lessonSearchIndexCache = entries;
   return entries;
 }
@@ -865,14 +891,15 @@ function lessonSearchIndex() {
 function searchLessons(query) {
   const tokens = normalizeLessonSearchText(query).split(" ").filter(Boolean);
   if (!tokens.length) return [];
-  return lessonSearchIndex().filter((entry) => { const haystack = normalizeLessonSearchText(entry.texts.join(" ")); return tokens.every((token) => haystack.includes(token)); });
+  return lessonSearchIndex().filter(entry=>tokens.every(token=>entry.searchText.includes(token)));
 }
 
 function renderLessonSearch() {
   if (!elements.lessonSearchResults || !elements.lessonSearchSummary) return;
+  const revision=++activeSearch;
   const query = String(elements.lessonSearchInput?.value || "").trim();
   if (elements.lessonSearchClear) elements.lessonSearchClear.hidden = !query;
-  if (!query) { elements.lessonSearchResults.hidden = true; elements.lessonSearchResults.innerHTML = ""; elements.lessonSearchSummary.textContent = "尚未輸入關鍵字。可搜尋全部諺語的八個學習頁面及練習題。"; return; }
+  if (!query) { elements.lessonSearchResults.hidden = true; elements.lessonSearchResults.innerHTML = ""; elements.lessonSearchSummary.textContent = "尚未輸入關鍵字。可搜尋全部諺語的學習指南及練習題。"; return; }
   const matches = searchLessons(query);
   const visibleMatches = matches.slice(0, 80);
   elements.lessonSearchSummary.textContent = matches.length
@@ -882,10 +909,21 @@ function renderLessonSearch() {
   elements.lessonSearchResults.innerHTML = visibleMatches.map((entry) => {
     const queryTokens = normalizeLessonSearchText(query).split(" ").filter(Boolean);
     const preview = entry.texts.find((text) => queryTokens.some((token) => normalizeLessonSearchText(text).includes(token))) || entry.texts[0] || "";
-    const place = entry.kind === "question" ? `第 8 頁 · 第 ${entry.questionNumber} 題` : `第 ${entry.page} 頁`;
+    const step=[1,2,3,5,6,7,8].indexOf(entry.page)+1 || entry.page;
+    const place = entry.kind === "question" ? `第 ${step} 步 · 第 ${entry.questionNumber} 題` : `第 ${step} 步`;
     const title = [entry.title, entry.titleEn].filter(Boolean).join(" · ");
     return `<button class="lesson-search-result" type="button" data-lesson-search-result data-search-lesson="${escapeHtml(entry.lessonId)}" data-search-page="${entry.page}" data-search-question="${escapeHtml(entry.questionId || "")}"><span>${escapeHtml(place)}</span><strong>${escapeHtml(title)}</strong><small>${escapeHtml(preview.slice(0, 180))}</small></button>`;
   }).join("") || '<div class="lesson-search-empty"><strong>沒有搜尋結果</strong><span>請縮短關鍵字，或改用另一個中英文詞語。</span></div>';
+  if(!editions.searchReady()){
+    if(!matches.length)elements.lessonSearchResults.hidden=true;
+    elements.lessonSearchSummary.textContent="正在搜尋全部諺語的學習指南及練習題…";
+    editions.prepareSearch().then(()=>{
+      lessonSearchIndexCache=null;
+      if(revision===activeSearch)renderLessonSearch();
+    },()=>{
+      if(revision===activeSearch)elements.lessonSearchSummary.textContent="部分搜尋資料未能載入。請按搜尋再試。";
+    });
+  }
 }
 
 function clearLessonSearch() {
@@ -1345,7 +1383,19 @@ function renderAttemptHistory() {
     : ""}`;
 }
 
+function loadForNavigation(ids,proceed) {
+  const revision=++routeRevision,owner=state.user?.id,token=state.authToken;
+  const current=()=>revision===routeRevision&&owner===state.user?.id&&token===state.authToken;
+  return Promise.all([hydrateCompassFallback(owner,ids),...ids.map(id=>editions.load(id))]).then(()=>{
+    lessonSearchIndexCache=null;
+    if(current())return proceed();
+  },error=>{
+    if(current()){console.warn("Proverb lesson unavailable",error);showToast("課堂暫時未能載入，請再試。","error");}
+  });
+}
+
 function openLesson(lessonId, { page = 1, attempt = null, questionId = "" } = {}) {
+  if(editions.needs(lessonId))return loadForNavigation([lessonId],()=>openLesson(lessonId,{page,attempt,questionId}));
   const lesson = getLesson(lessonId);
   if (!lesson) return;
   pauseExerciseClock({ persist: state.lessonPage === EXERCISE_PAGE });
@@ -1355,8 +1405,10 @@ function openLesson(lessonId, { page = 1, attempt = null, questionId = "" } = {}
   if (PROVERB_COMPASS[lesson.id] && state.lessonPage === 4) state.lessonPage = 5;
   state.visitedLessonPages.add(state.lessonPage);
   const currentExercise = state.exercise?.lessonId === lesson.id ? state.exercise : null;
+  const edition=PROVERB_COMPASS[lesson.id];
+  if (attempt && edition && !compatibleCompassAttempt(edition,attempt)) attempt=null;
   state.exercise = attempt ? exerciseFromAttempt(attempt) : currentExercise;
-  if (PROVERB_COMPASS[lesson.id] && state.exercise?.completedAt && !Object.values(state.exercise.questionState).some(q => q.curationVersion === COMPASS_VERSION)) state.exercise = null;
+  if (PROVERB_COMPASS[lesson.id] && state.exercise?.completedAt && !Object.values(state.exercise.questionState).some(q => q.curationVersion === compassVersionFor(lesson.id))) state.exercise = null;
   if (state.lessonPage === EXERCISE_PAGE && questionId) {
     const exercise = ensureExercise(lesson);
     if (exercise.correctionMode && !exercise.correctionIds.includes(questionId)) {
@@ -1405,7 +1457,8 @@ function focusExerciseQuestion(questionId) {
   if (!questionId) return;
   window.setTimeout(() => {
     const card = document.querySelector(`[data-question-id="${CSS.escape(questionId)}"]`);
-    card?.scrollIntoView?.({ behavior: "smooth", block: "center" });
+    if (card?.matches('.proverb-compass .question')) scrollToProverbQuestion(card, "smooth");
+    else card?.scrollIntoView?.({ behavior: "smooth", block: "center" });
     const input = card?.querySelector?.("[data-answer-input]:not([disabled]), [data-choice]:not([disabled])");
     input?.focus?.({ preventScroll: true });
   }, 50);
@@ -1413,6 +1466,7 @@ function focusExerciseQuestion(questionId) {
 
 function updateLessonStepper() {
   if (PROVERB_COMPASS[state.lessonId]) {
+    const compassStages = stagesFor(PROVERB_COMPASS[state.lessonId]);
     elements.lessonStepper.querySelectorAll('[data-step]').forEach(button => {
       const step = Number(button.dataset.step), entry = compassStages.find(s => s[0] === step);
       button.hidden = !entry;
@@ -1796,7 +1850,7 @@ function exerciseFromAttempt(attempt) {
         status: ["pending", "correct", "wrong"].includes(value.status) ? value.status : "pending",
         lastAnswer: String(value.lastAnswer || ""),
         reveal: value.reveal === true,
-        ...(value.curationVersion === COMPASS_VERSION ? {curationVersion: COMPASS_VERSION} : {})
+        ...(value.curationVersion === compassVersionFor(attempt.lessonId) ? {curationVersion: value.curationVersion} : {})
       };
     }
   }
@@ -1824,11 +1878,12 @@ function ensureExercise(lesson) {
   const curated = PROVERB_COMPASS[lesson.id];
   const cache = curated ? readCompassCache(localStorage, state.user?.id, lesson.id) : null;
   const cachedAttempt = cache?.exercise;
-  const resumable = state.attempts.find(attempt => attempt.lessonId === lesson.id && (attempt.id === cachedAttempt?.id || Object.values(parseJsonObject(attempt.result, {}).questionState || {}).some(q => q.curationVersion === COMPASS_VERSION)))
-    || state.attempts.find(attempt => attempt.lessonId === lesson.id && attempt.status !== "completed");
+  const attempts = curated ? state.attempts.filter(attempt=>compatibleCompassAttempt(curated,attempt)) : state.attempts;
+  const resumable = attempts.find(attempt => attempt.lessonId === lesson.id && (attempt.id === cachedAttempt?.id || Object.values(parseJsonObject(attempt.result, {}).questionState || {}).some(q => q.curationVersion === compassVersionFor(lesson.id))))
+    || attempts.find(attempt => attempt.lessonId === lesson.id && attempt.status !== "completed");
   if (curated && Object.keys(cache.pending).length && cachedAttempt?.lessonId === lesson.id && UUID_RE.test(cachedAttempt.id || '')) {
-    const cloud = state.attempts.find(a => a.id === cachedAttempt.id);
-    state.exercise = cloud ? exerciseFromAttempt(cloud) : exerciseFromAttempt({id: cachedAttempt.id, lessonId: lesson.id, lessonVersion: '1', roundNumber: cachedAttempt.round, durationMs: cachedAttempt.durationMs || 0, startedAt: cachedAttempt.startedAt, completedAt: cachedAttempt.completedAt, result: {...cachedAttempt, contentVersion: '1'}});
+    const cloud = attempts.find(a => a.id === cachedAttempt.id);
+    state.exercise = cloud ? exerciseFromAttempt(cloud) : exerciseFromAttempt({id: cachedAttempt.id, lessonId: lesson.id, lessonVersion: cachedAttempt.lessonVersion || lesson.version || '1', roundNumber: cachedAttempt.round, durationMs: cachedAttempt.durationMs || 0, startedAt: cachedAttempt.startedAt, completedAt: cachedAttempt.completedAt, result: {...cachedAttempt, contentVersion: '1'}});
     replayPending(curated, state.exercise, cache);
     return state.exercise;
   }
@@ -2638,9 +2693,21 @@ function upgradeBookmarkAnswer(lessonId, questionId) {
 }
 
 function bookmarkAnswerAvailable(bookmark) {
-  if (!bookmark?.includeAnswer) return false;
+  if (!bookmark) return false;
   const lessonId = String(bookmark.lessonId || "");
   const questionId = String(bookmark.questionId || "");
+  const edition=PROVERB_COMPASS[lessonId];
+  if(edition){
+    // The same question ID can be bookmarked in multiple editions.
+    // A legacy inclusion flag alone must never expose a revised key.
+    const answer=edition.items.find(q=>q.id===questionId)?.options.find(o=>o.correct)?.text;
+    const earned=record=>record?.curationVersion===edition.version&&record.status==='correct'&&
+      Boolean(answer)&&record.lastAnswer===answer;
+    const current=state.exercise?.lessonId===lessonId&&state.exercise.questionState?.[questionId];
+    if(current?.curationVersion===edition.version)return earned(current);
+    return state.attempts.some(a=>compatibleCompassAttempt(edition,a)&&earned(a.result?.questionState?.[questionId]));
+  }
+  if (!bookmark.includeAnswer) return false;
   if (state.exercise?.lessonId === lessonId) {
     if (state.exercise.correctIds.includes(questionId)) return true;
     if (state.exercise.questionState?.[questionId]?.status === "wrong") return false;
@@ -2655,6 +2722,8 @@ function bookmarkAnswerAvailable(bookmark) {
 }
 
 function openBookmarks() {
+  const missing=[...new Set(state.bookmarks.map(b=>b.lessonId).filter(id=>editions.needs(id)))];
+  if(missing.length)return loadForNavigation(missing,openBookmarks);
   pauseExerciseClock({ persist: true });
   showView("bookmarks");
   renderBookmarks();
