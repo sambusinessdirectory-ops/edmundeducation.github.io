@@ -1,14 +1,14 @@
 {
-  "schemaVersion": 1,
-  "authority": "Golden Manual v8.2 reviewed whole-source boundaries",
-  "total": 219,
+  "schemaVersion": 2,
+  "authority": "Golden Manual v8.2 pp. 180–183. Retain the 219 historical readings and add the printed publication acknowledgement as one administrative sentence under the p. 180 inclusion rule.",
+  "total": 220,
   "byPage": {
     "5": 28,
     "6": 21,
     "7": 46,
     "8": 27,
     "9": 47,
-    "10": 50
+    "10": 51
   },
   "units": [
     {
@@ -135,7 +135,7 @@
       "p": 5,
       "q": "He then starts slicing up the other ingredients without washing his hands.",
       "t": 1,
-      "a": "這是「沒有洗手」的指控。Task A 要用聊天及評分資料澄清洗手畫面被剪走，不能把指控當成真相。"
+      "a": "報道指 William 沒有洗手。先記下這項指控，到第 7 頁再找他的解釋。聊天只明說清潔片段被剪走，寫 Task A 時要把這段話和報道對讀，才能推斷洗手的畫面也被剪走。"
     },
     {
       "id": "p5-u19",
@@ -1591,7 +1591,25 @@
       "q": "THIS IS THE LAST PAGE OF THE PART B2 DATA FILE",
       "t": 6,
       "a": "這是卷面結束標記，沒有寫作內容。"
+    },
+    {
+      "id": "p10-u51",
+      "p": 10,
+      "q": "Sources of materials used in this paper will be acknowledged in the HKDSE Question Papers booklet published by the Hong Kong Examinations and Assessment Authority at a later stage.",
+      "t": 6,
+      "a": "這是考評局交代試卷資料出處的出版聲明，並非 Teen NetChef TV 給員工或觀眾的消息。三項任務都不採用。"
     }
-  ]
+  ],
+  "historical": {
+    "total": 219,
+    "byPage": {
+      "5": 28,
+      "6": 21,
+      "7": 46,
+      "8": 27,
+      "9": 47,
+      "10": 50
+    },
+    "sha256": "5c0d823110c7c62a13031236586d06af689f683e4b8919849a4446c87625b60a"
+  }
 }
-

@@ -5,6 +5,7 @@ in data-reader-source keep repeated builds deterministic.
 """
 from pathlib import Path
 import re
+import base64
 
 reader = Path(__file__).resolve().parents[1] / "paper3/2023-b2/curation"
 index = reader / "index.html"
@@ -14,6 +15,10 @@ scripts = re.compile(r'<script (?:src|data-reader-source)="([^"?]+)(?:\?[^"]*)?"
 def embed(match):
     name = match[1]
     source = (reader / name).read_text()
+    if name == "reference/layout.js":
+        for image in sorted((reader / "reference/assets").glob("2023-b2-*.webp")):
+            path = "reference/assets/" + image.name
+            source = source.replace(path,"data:image/webp;base64," + base64.b64encode(image.read_bytes()).decode())
     if "</script" in source.lower():
         raise ValueError(f"Unescaped script end in {name}")
     return f'<script data-reader-source="{name}">\n{source.rstrip()}\n</script>'

@@ -8,9 +8,9 @@ Authority SHA-256: `be8b8c23eb9e36a0be9c255c33657ec8eb3f5bbea9b2aea3cd1b41808ed8
 
 Reviewed whole-source boundary authority: `2023-b2-stage4-reviewed-boundaries.json`
 
-Boundary SHA-256: `5c0d823110c7c62a13031236586d06af689f683e4b8919849a4446c87625b60a`
+Boundary SHA-256: `3210b4089828e2089a9f87322de825cce3ed694c3dbdf8706187b66a80d6e1c1`
 
-This is the complete mapping for the Golden Manual v8.2 total of 219 learner-facing Stage 4 source units. All 428 clause/fragment/visual analyses are reconciled exactly once: 424 are displayed inside their whole-source unit and four page-footer publication fragments are documented administrative exclusions under the final reviewed unit.
+The 219 readings recorded on Golden Manual v8.2 page 183 keep their original IDs and order. Following the inclusion rule on page 180, D10 now ends with one additional Type 6 acknowledgement comprising four clauses. The 220 readings account for all 428 clause and visual analyses exactly once. Meeting reviews, comparisons, returns and the closing audit are counted separately.
 
 | # | Stable step ID | Source ID | Page | Exact whole-source unit | Preserved analyses | Visual selectors | Task / meaning | Primary type | One answer status | Documented exclusion | Implementation |
 | ---: | --- | --- | ---: | --- | ---: | --- | --- | --- | --- | --- | --- |
@@ -232,4 +232,5 @@ This is the complete mapping for the Golden Manual v8.2 total of 219 learner-fac
 | 216 | `p10-u47` | `data-file-page-10` | 10 | Such a good course — the tips really helped me to maximise my brand and start raking in the profit. | 3 | — | Task B | 2 Task B 直接可用 | 不寫入答案 | — | `paper3/2023-b2/curation/source-units.js` (generated record `p10-u47`) |
 | 217 | `p10-u48` | `data-file-page-10` | 10 | I blew my competitors out of the water with deftly-crafted written text and some stunning visuals. | 3 | — | Task B | 2 Task B 直接可用 | 不寫入答案 | — | `paper3/2023-b2/curation/source-units.js` (generated record `p10-u48`) |
 | 218 | `p10-u49` | `data-file-page-10` | 10 | Take this together with PR Productions’ course on communication and you’ll be the complete package. | 2 | — | Task B | 2 Task B 直接可用 | 只作指路 | — | `paper3/2023-b2/curation/source-units.js` (generated record `p10-u49`) |
-| 219 | `p10-u50` | `data-file-page-10` | 10 | THIS IS THE LAST PAGE OF THE PART B2 DATA FILE | 2 | .chef-reviews | Rejected / unusable | 6 無關／行政／不採用 | 不寫入答案 | Sources of materials used in this paper will be acknowledged; in the HKDSE Question Papers booklet; published by the Hong Kong Examinations and Assessment Authority; at a later stage. | `paper3/2023-b2/curation/source-units.js` (generated record `p10-u50`) |
+| 219 | `p10-u50` | `data-file-page-10` | 10 | THIS IS THE LAST PAGE OF THE PART B2 DATA FILE | 2 | .chef-reviews | Rejected / unusable | 6 無關／行政／不採用 | 不寫入答案 | — | `paper3/2023-b2/curation/source-units.js` (generated record `p10-u50`) |
+| 220 | `p10-u51` | `data-file-page-10` | 10 | Sources of materials used in this paper will be acknowledged in the HKDSE Question Papers booklet published by the Hong Kong Examinations and Assessment Authority at a later stage. | 4 | — | Rejected / unusable | 6 無關／行政／不採用 | 不寫入答案 | — | `paper3/2023-b2/curation/source-units.js` (generated record `p10-u51`) |

@@ -1,20 +1,20 @@
-// Generated from the approved 2023 B2 deep analysis and Golden Manual v8.2 source boundaries.
+// Generated from the supplied 2023 B2 deep analysis and Golden Manual v8.2 source boundaries.
 // Do not edit by hand; run tools/paper3/generate-2023-b2-stage4.mjs.
 const sourceUnits23Meta = {
-  "version": "1.1",
-  "date": "2026-12-03",
+  "version": "1.2",
+  "date": "2026-12-29",
   "source": "2023_B2_Paper3_Complete_Clause_by_Clause_and_Visual_Deep_Analysis_V1.0_2026-12-02.md",
   "sha256": "be8b8c23eb9e36a0be9c255c33657ec8eb3f5bbea9b2aea3cd1b41808ed8fdaf",
   "boundaryManifest": "2023-b2-stage4-reviewed-boundaries.json",
-  "boundarySha256": "5c0d823110c7c62a13031236586d06af689f683e4b8919849a4446c87625b60a",
-  "total": 219,
+  "boundarySha256": "3210b4089828e2089a9f87322de825cce3ed694c3dbdf8706187b66a80d6e1c1",
+  "total": 220,
   "byPage": {
     "5": 28,
     "6": 21,
     "7": 46,
     "8": 27,
     "9": 47,
-    "10": 50
+    "10": 51
   },
   "clauseAnalysisTotal": 428,
   "clauseAnalysisByPage": {
@@ -31,10 +31,10 @@ const sourceUnits23Meta = {
     "3": 32,
     "4": 1,
     "5": 55,
-    "6": 44
+    "6": 45
   },
   "statuses": {
-    "不寫入答案": 92,
+    "不寫入答案": 93,
     "只作指路": 27,
     "只保留結論": 17,
     "只控制語氣／格式": 14,
@@ -51,6 +51,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Big Cheese Celebrity Food Gossip article",
     "excerpt": "Big Cheese Celebrity Food Gossip article",
+    "textStart": 6,
+    "textEnd": 46,
     "translation": "《Big Cheese》名人飲食八卦。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -87,7 +89,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 來源性質／八卦媒體",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 6
+        "sourceStart": 6,
+        "textStart": 6,
+        "textEnd": 38
       }
     ],
     "legacyKeys": [
@@ -105,6 +109,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Puddle Starts a Flood!",
     "excerpt": "Puddle Starts a Flood!",
+    "textStart": 46,
+    "textEnd": 68,
     "translation": "Puddle 引發水災！",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -140,7 +146,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 標題／公眾印象",
         "status": "只控制語氣／格式",
-        "sourceStart": 41
+        "sourceStart": 41,
+        "textStart": 46,
+        "textEnd": 68
       }
     ],
     "legacyKeys": [
@@ -155,6 +163,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "William Puddle’s disastrous cooking video goes viral",
     "excerpt": "William Puddle’s disastrous cooking video goes viral",
+    "textStart": 68,
+    "textEnd": 120,
     "translation": "William Puddle 的災難性烹飪影片在網上瘋傳。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -190,7 +200,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 副標題／事件影響",
         "status": "只控制語氣／格式",
-        "sourceStart": 59
+        "sourceStart": 59,
+        "textStart": 68,
+        "textEnd": 120
       }
     ],
     "legacyKeys": [
@@ -205,6 +217,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Tuesday 18th April 2023",
     "excerpt": "Tuesday 18th April 2023",
+    "textStart": 120,
+    "textEnd": 143,
     "translation": "2023 年 4 月 18 日，星期二。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -240,7 +254,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 日期／資料先後次序",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 104
+        "sourceStart": 104,
+        "textStart": 120,
+        "textEnd": 143
       }
     ],
     "legacyKeys": [
@@ -255,6 +271,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Teen NetChef TV star’s latest video did not go swimmingly",
     "excerpt": "Teen NetChef TV star’s latest video did not go swimmingly",
+    "textStart": 143,
+    "textEnd": 200,
     "translation": "這位 Teen NetChef TV 明星的最新影片拍得一團糟。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -290,7 +308,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 標題式評論／雙關語",
         "status": "不寫入答案",
-        "sourceStart": 124
+        "sourceStart": 124,
+        "textStart": 143,
+        "textEnd": 200
       }
     ],
     "legacyKeys": [
@@ -305,6 +325,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Can his career survive the soaking?",
     "excerpt": "Can his career survive the soaking?",
+    "textStart": 200,
+    "textEnd": 235,
     "translation": "他的事業能捱過這場水劫嗎？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -340,7 +362,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 修辭問題／公眾質疑",
         "status": "只控制語氣／格式",
-        "sourceStart": 171
+        "sourceStart": 171,
+        "textStart": 200,
+        "textEnd": 235
       }
     ],
     "legacyKeys": [
@@ -355,6 +379,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Viewers expressed shock on Monday at the disasters that befell celebrity chef William Puddle in the Teen NetChef TV test kitchen.",
     "excerpt": "Viewers expressed shock on Monday at the disasters that befell celebrity chef William Puddle in the Teen NetChef TV test kitchen.",
+    "textStart": 235,
+    "textEnd": 364,
     "translation": "（1）觀眾在星期一表示震驚。 （2）因名廚 William Puddle 遇上的連串災難而震驚。 （3）事情發生在 Teen NetChef TV 的測試廚房。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -392,7 +418,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 公眾反應／事件背景",
         "status": "不寫入答案",
-        "sourceStart": 200
+        "sourceStart": 200,
+        "textStart": 235,
+        "textEnd": 268
       },
       {
         "id": "df-p5-at-the-disasters-that-befell-celebrity-chef-william-puddle",
@@ -400,7 +428,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 媒體評價／誇張概括",
         "status": "不寫入答案",
-        "sourceStart": 229
+        "sourceStart": 229,
+        "textStart": 269,
+        "textEnd": 327
       },
       {
         "id": "df-p5-in-the-teen-netchef-tv-test-kitchen",
@@ -408,7 +438,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／事件地點",
         "status": "合併寫入",
-        "sourceStart": 279
+        "sourceStart": 279,
+        "textStart": 328,
+        "textEnd": 364
       }
     ],
     "legacyKeys": [
@@ -425,6 +457,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The video, showing a series of calamitous mistakes, quickly went viral after appearing on Puddle’s social media accounts.",
     "excerpt": "The video, showing a series of calamitous mistakes, quickly went viral after appearing on Puddle’s social media accounts.",
+    "textStart": 365,
+    "textEnd": 486,
     "translation": "（1）該影片展示了連串被形容為災難性的失誤， （2）迅速在網上瘋傳。 （3）影片在 Puddle 的社交媒體帳戶出現後便迅速傳開。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -462,7 +496,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 媒體評價／影片概括",
         "status": "不寫入答案",
-        "sourceStart": 308
+        "sourceStart": 308,
+        "textStart": 365,
+        "textEnd": 416
       },
       {
         "id": "df-p5-quickly-went-viral",
@@ -470,7 +506,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 事件影響／公開回應背景",
         "status": "只控制語氣／格式",
-        "sourceStart": 350
+        "sourceStart": 350,
+        "textStart": 417,
+        "textEnd": 435
       },
       {
         "id": "df-p5-after-appearing-on-puddles-social-media-accounts",
@@ -478,7 +516,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 發布途徑／事件背景",
         "status": "不寫入答案",
-        "sourceStart": 366
+        "sourceStart": 366,
+        "textStart": 436,
+        "textEnd": 486
       }
     ],
     "legacyKeys": [
@@ -495,6 +535,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Water, water everywhere!",
     "excerpt": "Water, water everywhere!",
+    "textStart": 486,
+    "textEnd": 510,
     "translation": "四處都是水！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -530,7 +572,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 小標題／淹水內容指路",
         "status": "只作指路",
-        "sourceStart": 408
+        "sourceStart": 408,
+        "textStart": 486,
+        "textEnd": 510
       }
     ],
     "legacyKeys": [
@@ -545,6 +589,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The video opens with Puddle seemingly flooding his kitchen without realising it!",
     "excerpt": "The video opens with Puddle seemingly flooding his kitchen without realising it!",
+    "textStart": 510,
+    "textEnd": 590,
     "translation": "（1）影片開頭看來是 Puddle 把廚房弄至淹水。 （2）而他起初並沒有察覺！",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -581,7 +627,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／事故結果",
         "status": "合併寫入",
-        "sourceStart": 428
+        "sourceStart": 428,
+        "textStart": 510,
+        "textEnd": 568
       },
       {
         "id": "df-p5-without-realising-it",
@@ -589,7 +637,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／疏忽情況",
         "status": "合併寫入",
-        "sourceStart": 478
+        "sourceStart": 478,
+        "textStart": 569,
+        "textEnd": 590
       }
     ],
     "legacyKeys": [
@@ -605,6 +655,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "After turning on the kitchen tap to wash some potatoes, Puddle turns to the camera to talk about the science of cutting onions, with the sink rapidly filling up behind him.",
     "excerpt": "After turning on the kitchen tap to wash some potatoes, Puddle turns to the camera to talk about the science of cutting onions, with the sink rapidly filling up behind him.",
+    "textStart": 591,
+    "textEnd": 763,
     "translation": "（1）他打開廚房水龍頭後， （2）目的是清洗一些薯仔， （3）Puddle 轉身面向鏡頭， （4）講解切洋葱的科學原理， （5）他身後的水槽正迅速注滿。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -644,7 +696,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／事故起點",
         "status": "合併寫入",
-        "sourceStart": 496
+        "sourceStart": 496,
+        "textStart": 591,
+        "textEnd": 623
       },
       {
         "id": "df-p5-to-wash-some-potatoes",
@@ -652,7 +706,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 支援資料／正常用途",
         "status": "合併寫入",
-        "sourceStart": 523
+        "sourceStart": 523,
+        "textStart": 624,
+        "textEnd": 646
       },
       {
         "id": "df-p5-puddle-turns-to-the-camera",
@@ -660,7 +716,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 動作細節／疏忽背景",
         "status": "不寫入答案",
-        "sourceStart": 541
+        "sourceStart": 541,
+        "textStart": 647,
+        "textEnd": 673
       },
       {
         "id": "df-p5-to-talk-about-the-science-of-cutting-onions",
@@ -668,7 +726,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 拍攝內容／後文指路",
         "status": "只作指路",
-        "sourceStart": 563
+        "sourceStart": 563,
+        "textStart": 674,
+        "textEnd": 718
       },
       {
         "id": "df-p5-with-the-sink-rapidly-filling-up-behind-him",
@@ -676,7 +736,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 支援資料／事故發展",
         "status": "合併寫入",
-        "sourceStart": 599
+        "sourceStart": 599,
+        "textStart": 719,
+        "textEnd": 763
       }
     ],
     "legacyKeys": [
@@ -695,6 +757,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "After about thirty seconds, Puddle finally realises his big mistake.",
     "excerpt": "After about thirty seconds, Puddle finally realises his big mistake.",
+    "textStart": 763,
+    "textEnd": 831,
     "translation": "（1）大約三十秒後， （2）Puddle 終於發現自己的重大失誤。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -731,7 +795,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 時間細節／事故經過",
         "status": "不寫入答案",
-        "sourceStart": 635
+        "sourceStart": 635,
+        "textStart": 763,
+        "textEnd": 790
       },
       {
         "id": "df-p5-puddle-finally-realises-his-big-mistake",
@@ -739,7 +805,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／承認疏忽",
         "status": "只保留結論",
-        "sourceStart": 658
+        "sourceStart": 658,
+        "textStart": 791,
+        "textEnd": 831
       }
     ],
     "legacyKeys": [
@@ -755,6 +823,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The floor is flooded and Puddle is even seen apparently slipping in the mess as he reaches for the tap.",
     "excerpt": "The floor is flooded and Puddle is even seen apparently slipping in the mess as he reaches for the tap.",
+    "textStart": 832,
+    "textEnd": 935,
     "translation": "（1）地板已經淹水。 （2）畫面看來甚至拍到 Puddle 在積水中滑了一下。 （3）當時他正伸手去關水龍頭。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -792,7 +862,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／事故結果",
         "status": "合併寫入",
-        "sourceStart": 692
+        "sourceStart": 692,
+        "textStart": 832,
+        "textEnd": 852
       },
       {
         "id": "df-p5-puddle-is-even-seen-apparently-slipping-in-the-mess",
@@ -800,7 +872,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 未確定觀察／畫面細節",
         "status": "不寫入答案",
-        "sourceStart": 712
+        "sourceStart": 712,
+        "textStart": 857,
+        "textEnd": 908
       },
       {
         "id": "df-p5-as-he-reaches-for-the-tap",
@@ -808,7 +882,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 動作細節／事故結束",
         "status": "不寫入答案",
-        "sourceStart": 755
+        "sourceStart": 755,
+        "textStart": 909,
+        "textEnd": 935
       }
     ],
     "legacyKeys": [
@@ -825,6 +901,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "“Irresponsible behaviour”",
     "excerpt": "“Irresponsible behaviour”",
+    "textStart": 935,
+    "textEnd": 960,
     "translation": "不負責任的行為。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -860,7 +938,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 小標題／文章立場",
         "status": "只控制語氣／格式",
-        "sourceStart": 775
+        "sourceStart": 775,
+        "textStart": 936,
+        "textEnd": 959
       }
     ],
     "legacyKeys": [
@@ -875,6 +955,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Puddle steps in it!",
     "excerpt": "Puddle steps in it!",
+    "textStart": 960,
+    "textEnd": 979,
     "translation": "Puddle 踩進去了！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -910,7 +992,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 圖片標題／雙關嘲諷",
         "status": "不寫入答案",
-        "sourceStart": 797
+        "sourceStart": 797,
+        "textStart": 960,
+        "textEnd": 979
       }
     ],
     "legacyKeys": [
@@ -925,6 +1009,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "William Puddle cleans up the mess from the flood in a screen-grab from the viral video.",
     "excerpt": "William Puddle cleans up the mess from the flood in a screen-grab from the viral video.",
+    "textStart": 979,
+    "textEnd": 1066,
     "translation": "（1）William Puddle 正在清理淹水造成的混亂。 （2）這是網上瘋傳影片的截圖。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -962,7 +1048,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 支援資料／事後清理",
         "status": "合併寫入",
-        "sourceStart": 812
+        "sourceStart": 812,
+        "textStart": 979,
+        "textEnd": 1027
       },
       {
         "id": "df-p5-in-a-screen-grab-from-the-viral-video",
@@ -970,7 +1058,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 圖片來源／證據形式",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 852
+        "sourceStart": 852,
+        "textStart": 1028,
+        "textEnd": 1066
       }
     ],
     "legacyKeys": [
@@ -989,6 +1079,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Puddle’s poor performance didn’t end there: viewers noticed that after turning off the tap and cleaning up the floor, Puddle chops up some raw chicken.",
     "excerpt": "Puddle’s poor performance didn’t end there: viewers noticed that after turning off the tap and cleaning up the floor, Puddle chops up some raw chicken.",
+    "textStart": 1066,
+    "textEnd": 1217,
     "translation": "（1）文章聲稱 Puddle 的糟糕表現還未完結： （2）觀眾留意到， （3）關掉水龍頭後， （4）並清理地板後， （5）Puddle 切了一些生雞肉。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -1028,7 +1120,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 過渡句／媒體評價",
         "status": "不寫入答案",
-        "sourceStart": 882
+        "sourceStart": 882,
+        "textStart": 1066,
+        "textEnd": 1109
       },
       {
         "id": "df-p5-viewers-noticed-that",
@@ -1036,7 +1130,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 指控來源／觀眾觀察",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 917
+        "sourceStart": 917,
+        "textStart": 1110,
+        "textEnd": 1130
       },
       {
         "id": "df-p5-after-turning-off-the-tap",
@@ -1044,7 +1140,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 支援資料／事件次序",
         "status": "合併寫入",
-        "sourceStart": 935
+        "sourceStart": 935,
+        "textStart": 1131,
+        "textEnd": 1156
       },
       {
         "id": "df-p5-and-cleaning-up-the-floor",
@@ -1052,7 +1150,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 支援資料／衛生指控背景",
         "status": "合併寫入",
-        "sourceStart": 956
+        "sourceStart": 956,
+        "textStart": 1157,
+        "textEnd": 1183
       },
       {
         "id": "df-p5-puddle-chops-up-some-raw-chicken",
@@ -1060,7 +1160,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 支援資料／交叉污染風險背景",
         "status": "合併寫入",
-        "sourceStart": 977
+        "sourceStart": 977,
+        "textStart": 1184,
+        "textEnd": 1217
       }
     ],
     "legacyKeys": [
@@ -1079,6 +1181,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "He then starts slicing up the other ingredients without washing his hands.",
     "excerpt": "He then starts slicing up the other ingredients without washing his hands.",
+    "textStart": 1218,
+    "textEnd": 1292,
     "translation": "（1）他接着開始切其他食材。 （2）看來沒有先洗手。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -1090,7 +1194,7 @@ const sourceUnits23 = [
       },
       {
         "label": "這句有甚麼用",
-        "text": "整句判斷：這是「沒有洗手」的指控。Task A 要用聊天及評分資料澄清洗手畫面被剪走，不能把指控當成真相。 「He then starts slicing up the other ingredients」：它形成觀眾對交叉污染的疑慮，但影片中間可能省略了清潔和洗手畫面。 「without washing his hands.」：這是 Archie 明確要求公告澄清的第一項誤會。William 後來說影片剪走了他清潔的片段，會議亦把 food safety issues 列為需要澄清的誤會。"
+        "text": "整句判斷：報道指 William 沒有洗手。先記下這項指控，到第 7 頁再找他的解釋。聊天只明說清潔片段被剪走，寫 Task A 時要把這段話和報道對讀，才能推斷洗手的畫面也被剪走。 「He then starts slicing up the other ingredients」：它形成觀眾對交叉污染的疑慮，但影片中間可能省略了清潔和洗手畫面。 「without washing his hands.」：這是 Archie 明確要求公告澄清的第一項誤會。William 後來說影片剪走了他清潔的片段，會議亦把 food safety issues 列為需要澄清的誤會。"
       },
       {
         "label": "為甚麼採用這個作答決定",
@@ -1101,7 +1205,7 @@ const sourceUnits23 = [
         "text": "「He then starts slicing up the other ingredients」：與洗手澄清合併，重點寫剪輯令先後次序看來不完整。 「without washing his hands.」：可寫：*The edited video omitted the footage showing William cleaning up and washing his hands after handling the raw chicken.*"
       }
     ],
-    "a": "這句在說甚麼：「He then starts slicing up the other ingredients」：影片把處理生雞肉和切其他食材連接起來。 「without washing his hands.」：文章指控 William 處理生雞肉後沒有洗手便繼續切食材。\\n這句有甚麼用：整句判斷：這是「沒有洗手」的指控。Task A 要用聊天及評分資料澄清洗手畫面被剪走，不能把指控當成真相。 「He then starts slicing up the other ingredients」：它形成觀眾對交叉污染的疑慮，但影片中間可能省略了清潔和洗手畫面。 「without washing his hands.」：這是 Archie 明確要求公告澄清的第一項誤會。William 後來說影片剪走了他清潔的片段，會議亦把 food safety issues 列為需要澄清的誤會。\\n為甚麼採用這個作答決定：「He then starts slicing up the other ingredients」：這個動作只用來說明誤會如何形成；公告毋須逐一列出所有食材處理步驟。 「without washing his hands.」：指控與澄清必須同時出現，單寫文章指控會誤導讀者，單寫「影片被剪輯」又未能說明哪個誤會得到澄清。\\n答案可以怎樣處理：「He then starts slicing up the other ingredients」：與洗手澄清合併，重點寫剪輯令先後次序看來不完整。 「without washing his hands.」：可寫：*The edited video omitted the footage showing William cleaning up and washing his hands after handling the raw chicken.*",
+    "a": "這句在說甚麼：「He then starts slicing up the other ingredients」：影片把處理生雞肉和切其他食材連接起來。 「without washing his hands.」：文章指控 William 處理生雞肉後沒有洗手便繼續切食材。\\n這句有甚麼用：整句判斷：報道指 William 沒有洗手。先記下這項指控，到第 7 頁再找他的解釋。聊天只明說清潔片段被剪走，寫 Task A 時要把這段話和報道對讀，才能推斷洗手的畫面也被剪走。 「He then starts slicing up the other ingredients」：它形成觀眾對交叉污染的疑慮，但影片中間可能省略了清潔和洗手畫面。 「without washing his hands.」：這是 Archie 明確要求公告澄清的第一項誤會。William 後來說影片剪走了他清潔的片段，會議亦把 food safety issues 列為需要澄清的誤會。\\n為甚麼採用這個作答決定：「He then starts slicing up the other ingredients」：這個動作只用來說明誤會如何形成；公告毋須逐一列出所有食材處理步驟。 「without washing his hands.」：指控與澄清必須同時出現，單寫文章指控會誤導讀者，單寫「影片被剪輯」又未能說明哪個誤會得到澄清。\\n答案可以怎樣處理：「He then starts slicing up the other ingredients」：與洗手澄清合併，重點寫剪輯令先後次序看來不完整。 「without washing his hands.」：可寫：*The edited video omitted the footage showing William cleaning up and washing his hands after handling the raw chicken.*",
     "authorityHeading": "He then starts slicing up the other ingredients without washing his hands.",
     "componentIds": [
       "df-p5-he-then-starts-slicing-up-the-other-ingredients",
@@ -1115,7 +1219,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 支援資料／指控結果",
         "status": "合併寫入",
-        "sourceStart": 1004
+        "sourceStart": 1004,
+        "textStart": 1218,
+        "textEnd": 1265
       },
       {
         "id": "df-p5-without-washing-his-hands",
@@ -1123,7 +1229,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／需要澄清的指控",
         "status": "合併寫入",
-        "sourceStart": 1044
+        "sourceStart": 1044,
+        "textStart": 1266,
+        "textEnd": 1292
       }
     ],
     "legacyKeys": [
@@ -1139,6 +1247,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Experts agree that these shocking safety mistakes set a terrible example to other chefs, especially younger fans.",
     "excerpt": "Experts agree that these shocking safety mistakes set a terrible example to other chefs, especially younger fans.",
+    "textStart": 1292,
+    "textEnd": 1405,
     "translation": "（1）文章聲稱專家一致認為， （2）這些令人震驚的安全失誤。 （3）為其他廚師樹立極壞榜樣， （4）尤其是年輕支持者。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -1177,7 +1287,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 權威訴求／未具名專家",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1066
+        "sourceStart": 1066,
+        "textStart": 1292,
+        "textEnd": 1310
       },
       {
         "id": "df-p5-these-shocking-safety-mistakes",
@@ -1185,7 +1297,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 媒體定性／食物安全指控",
         "status": "只控制語氣／格式",
-        "sourceStart": 1082
+        "sourceStart": 1082,
+        "textStart": 1311,
+        "textEnd": 1341
       },
       {
         "id": "df-p5-set-a-terrible-example-to-other-chefs",
@@ -1193,7 +1307,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 意見／推測影響",
         "status": "不寫入答案",
-        "sourceStart": 1109
+        "sourceStart": 1109,
+        "textStart": 1342,
+        "textEnd": 1380
       },
       {
         "id": "df-p5-especially-younger-fans",
@@ -1201,7 +1317,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 受影響群體／推測",
         "status": "不寫入答案",
-        "sourceStart": 1140
+        "sourceStart": 1140,
+        "textStart": 1381,
+        "textEnd": 1405
       }
     ],
     "legacyKeys": [
@@ -1219,6 +1337,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "“This is irresponsible behaviour from a TV Chef,” said Sam Cooke, Head Chef of rival streaming show SuperChefTV.",
     "excerpt": "“This is irresponsible behaviour from a TV Chef,” said Sam Cooke, Head Chef of rival streaming show SuperChefTV.",
+    "textStart": 1405,
+    "textEnd": 1517,
     "translation": "（1）一名電視廚師有這種行為，實在不負責任。 （2）Sam Cooke 說。 （3）他是競爭串流節目 SuperChefTV 的主廚。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -1256,7 +1376,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 對手節目評論／負面判斷",
         "status": "不寫入答案",
-        "sourceStart": 1161
+        "sourceStart": 1161,
+        "textStart": 1406,
+        "textEnd": 1453
       },
       {
         "id": "df-p5-said-sam-cooke",
@@ -1264,7 +1386,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 引語歸屬／評論者姓名",
         "status": "不寫入答案",
-        "sourceStart": 1200
+        "sourceStart": 1200,
+        "textStart": 1455,
+        "textEnd": 1470
       },
       {
         "id": "df-p5-head-chef-of-rival-streaming-show-supercheftv",
@@ -1272,7 +1396,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 說話者背景／潛在立場",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1212
+        "sourceStart": 1212,
+        "textStart": 1471,
+        "textEnd": 1517
       }
     ],
     "legacyKeys": [
@@ -1289,6 +1415,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "“If we allow children to follow Mr Puddle’s example, who knows what could happen?”",
     "excerpt": "“If we allow children to follow Mr Puddle’s example, who knows what could happen?”",
+    "textStart": 1518,
+    "textEnd": 1600,
     "translation": "（1）如果我們容許兒童模仿 Puddle 先生， （2）誰知道會有甚麼後果？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -1325,7 +1453,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 假設／批評理由",
         "status": "不寫入答案",
-        "sourceStart": 1251
+        "sourceStart": 1251,
+        "textStart": 1519,
+        "textEnd": 1570
       },
       {
         "id": "df-p5-who-knows-what-could-happen",
@@ -1333,7 +1463,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 修辭問題／危險暗示",
         "status": "不寫入答案",
-        "sourceStart": 1292
+        "sourceStart": 1292,
+        "textStart": 1571,
+        "textEnd": 1599
       }
     ],
     "legacyKeys": [
@@ -1349,6 +1481,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Puddles of tears",
     "excerpt": "Puddles of tears",
+    "textStart": 1600,
+    "textEnd": 1616,
     "translation": "淚水成灘。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -1384,7 +1518,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 小標題／流淚指控指路",
         "status": "只作指路",
-        "sourceStart": 1315
+        "sourceStart": 1315,
+        "textStart": 1600,
+        "textEnd": 1616
       }
     ],
     "legacyKeys": [
@@ -1399,6 +1535,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Perhaps realising his downfall, Puddle even appears to be crying towards the end of the video.",
     "excerpt": "Perhaps realising his downfall, Puddle even appears to be crying towards the end of the video.",
+    "textStart": 1616,
+    "textEnd": 1710,
     "translation": "（1）文章猜測，他或許察覺自己的事業正走下坡， （2）Puddle 看來甚至在哭泣。 （3）事情出現在影片接近尾聲的位置。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -1436,7 +1574,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 媒體推測／情緒原因",
         "status": "不寫入答案",
-        "sourceStart": 1329
+        "sourceStart": 1329,
+        "textStart": 1616,
+        "textEnd": 1647
       },
       {
         "id": "df-p5-puddle-even-appears-to-be-crying",
@@ -1444,7 +1584,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／需要澄清的指控",
         "status": "合併寫入",
-        "sourceStart": 1356
+        "sourceStart": 1356,
+        "textStart": 1648,
+        "textEnd": 1680
       },
       {
         "id": "df-p5-towards-the-end-of-the-video",
@@ -1452,7 +1594,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 時間位置／畫面定位",
         "status": "不寫入答案",
-        "sourceStart": 1383
+        "sourceStart": 1383,
+        "textStart": 1681,
+        "textEnd": 1710
       }
     ],
     "legacyKeys": [
@@ -1469,6 +1613,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "He starts wiping his face with a tea towel, the same one he used to dry the raw chicken.",
     "excerpt": "He starts wiping his face with a tea towel, the same one he used to dry the raw chicken.",
+    "textStart": 1711,
+    "textEnd": 1799,
     "translation": "（1）他開始用一條茶巾抹臉， （2）文章聲稱，那正是他用來抹乾生雞肉的同一條茶巾。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -1505,7 +1651,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／茶巾指控背景",
         "status": "合併寫入",
-        "sourceStart": 1406
+        "sourceStart": 1406,
+        "textStart": 1711,
+        "textEnd": 1754
       },
       {
         "id": "df-p5-the-same-one-he-used-to-dry-the-raw-chicken",
@@ -1513,7 +1661,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／需要澄清的指控",
         "status": "合併寫入",
-        "sourceStart": 1440
+        "sourceStart": 1440,
+        "textStart": 1755,
+        "textEnd": 1799
       }
     ],
     "legacyKeys": [
@@ -1529,6 +1679,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "“His eyes were clearly watering in the video.",
     "excerpt": "“His eyes were clearly watering in the video.",
+    "textStart": 1799,
+    "textEnd": 1844,
     "translation": "影片中，他的眼睛明顯在流淚。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -1564,7 +1716,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 支援資料／可見現象",
         "status": "合併寫入",
-        "sourceStart": 1474
+        "sourceStart": 1474,
+        "textStart": 1800,
+        "textEnd": 1844
       }
     ],
     "legacyKeys": [
@@ -1579,6 +1733,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Someone should not be around dangerous cooking appliances and sharp knives if they can’t control their emotions,” said Cooke.",
     "excerpt": "Someone should not be around dangerous cooking appliances and sharp knives if they can’t control their emotions,” said Cooke.",
+    "textStart": 1845,
+    "textEnd": 1970,
     "translation": "（1）有人若處於那種狀態，便不應接近危險廚具和利刀。 （2）如果他們控制不了情緒， （3）Cooke 說。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -1616,7 +1772,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評論／安全判斷",
         "status": "不寫入答案",
-        "sourceStart": 1510
+        "sourceStart": 1510,
+        "textStart": 1845,
+        "textEnd": 1919
       },
       {
         "id": "df-p5-if-they-cant-control-their-emotions",
@@ -1624,7 +1782,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 未成立條件／情緒推論",
         "status": "不寫入答案",
-        "sourceStart": 1574
+        "sourceStart": 1574,
+        "textStart": 1920,
+        "textEnd": 1957
       },
       {
         "id": "df-p5-said-cooke",
@@ -1632,7 +1792,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 引語結尾／說話者歸屬",
         "status": "不寫入答案",
-        "sourceStart": 1604
+        "sourceStart": 1604,
+        "textStart": 1959,
+        "textEnd": 1970
       }
     ],
     "legacyKeys": [
@@ -1649,6 +1811,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Neither Puddle, nor the director of Teen NetChef TV, Mr Dante Cruz, could be reached for comment.",
     "excerpt": "Neither Puddle, nor the director of Teen NetChef TV, Mr Dante Cruz, could be reached for comment.",
+    "textStart": 1970,
+    "textEnd": 2067,
     "translation": "（1）Puddle 以及 Teen NetChef TV 總監 Dante Cruz，兩人都 （2）未能被聯絡上作出回應。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -1685,7 +1849,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 回應狀態／文章刊出前未取得公司說法",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1613
+        "sourceStart": 1613,
+        "textStart": 1970,
+        "textEnd": 2037
       },
       {
         "id": "df-p5-could-be-reached-for-comment",
@@ -1693,7 +1859,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 回應狀態／單方面報道限制",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1666
+        "sourceStart": 1666,
+        "textStart": 2038,
+        "textEnd": 2067
       }
     ],
     "legacyKeys": [
@@ -1709,6 +1877,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "With rumours of a new show coming soon, Puddle is surely in hot water after this latest fiasco!",
     "excerpt": "With rumours of a new show coming soon, Puddle is surely in hot water after this latest fiasco!",
+    "textStart": 2067,
+    "textEnd": 2162,
     "translation": "（1）當時盛傳一個新節目即將推出， （2）文章斷言 Puddle 肯定惹上大麻煩。 （3）在這場最新的鬧劇之後！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -1746,7 +1916,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 未確認傳聞／Task 10 指路",
         "status": "只作指路",
-        "sourceStart": 1690
+        "sourceStart": 1690,
+        "textStart": 2067,
+        "textEnd": 2106
       },
       {
         "id": "df-p5-puddle-is-surely-in-hot-water",
@@ -1754,7 +1926,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 媒體結論／雙關語",
         "status": "不寫入答案",
-        "sourceStart": 1721
+        "sourceStart": 1721,
+        "textStart": 2107,
+        "textEnd": 2136
       },
       {
         "id": "df-p5-after-this-latest-fiasco",
@@ -1762,7 +1936,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 媒體評價／煽情結尾",
         "status": "不寫入答案",
-        "sourceStart": 1745
+        "sourceStart": 1745,
+        "textStart": 2137,
+        "textEnd": 2162
       }
     ],
     "legacyKeys": [
@@ -1779,6 +1955,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Draft storyboard for the promotional video, with Dante Cruz’s comments",
     "excerpt": "Draft storyboard for the promotional video, with Dante Cruz’s comments",
+    "textStart": 6,
+    "textEnd": 76,
     "translation": "（1）宣傳影片的初稿分鏡， （2）並附有 Dante Cruz 的批註。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -1815,7 +1993,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 文件狀態／尚待修改的初稿",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 6
+        "sourceStart": 6,
+        "textStart": 6,
+        "textEnd": 49
       },
       {
         "id": "df-p6-with-dante-cruzs-comments",
@@ -1823,7 +2003,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 批改來源／修改指示",
         "status": "只作指路",
-        "sourceStart": 43
+        "sourceStart": 43,
+        "textStart": 50,
+        "textEnd": 76
       }
     ],
     "legacyKeys": [
@@ -1839,6 +2021,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "1. Introduce the show",
     "excerpt": "1. Introduce the show",
+    "textStart": 76,
+    "textEnd": 97,
     "translation": "1. 介紹節目。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -1874,7 +2058,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 結構指示／開首先介紹節目",
         "status": "只控制語氣／格式",
-        "sourceStart": 65
+        "sourceStart": 65,
+        "textStart": 76,
+        "textEnd": 97
       }
     ],
     "legacyKeys": [
@@ -1889,6 +2075,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Viewer’s Choice — Ground-breaking TV!",
     "excerpt": "Viewer’s Choice — Ground-breaking TV!",
+    "textStart": 97,
+    "textEnd": 134,
     "translation": "（1）《Viewer’s Choice》。 （2）突破性的電視節目！",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -1925,7 +2113,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／節目名稱",
         "status": "獨立寫入",
-        "sourceStart": 82
+        "sourceStart": 82,
+        "textStart": 97,
+        "textEnd": 112
       },
       {
         "id": "df-p6-ground-breaking-tv",
@@ -1933,7 +2123,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／宣傳主張",
         "status": "合併寫入",
-        "sourceStart": 95
+        "sourceStart": 95,
+        "textStart": 115,
+        "textEnd": 134
       }
     ],
     "legacyKeys": [
@@ -1949,6 +2141,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "2. Introduce the star(s)",
     "excerpt": "2. Introduce the star(s)",
+    "textStart": 134,
+    "textEnd": 158,
     "translation": "2. 介紹節目明星。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -1984,7 +2178,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 結構指示／主持介紹",
         "status": "只控制語氣／格式",
-        "sourceStart": 111
+        "sourceStart": 111,
+        "textStart": 134,
+        "textEnd": 158
       }
     ],
     "legacyKeys": [
@@ -1999,6 +2195,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Our regular chef, plus one mystery guest each week",
     "excerpt": "Our regular chef, plus one mystery guest each week",
+    "textStart": 158,
+    "textEnd": 208,
     "translation": "（1）我們的固定廚師， （2）另加每星期一位神秘嘉賓。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2036,7 +2234,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 早期設定／固定主持",
         "status": "只保留結論",
-        "sourceStart": 129
+        "sourceStart": 129,
+        "textStart": 158,
+        "textEnd": 175
       },
       {
         "id": "df-p6-plus-one-mystery-guest-each-week",
@@ -2044,7 +2244,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 舊設定／其後取消",
         "status": "不寫入答案",
-        "sourceStart": 143
+        "sourceStart": 143,
+        "textStart": 176,
+        "textEnd": 208
       }
     ],
     "legacyKeys": [
@@ -2063,6 +2265,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "3. The choices",
     "excerpt": "3. The choices",
+    "textStart": 208,
+    "textEnd": 222,
     "translation": "3. 選擇內容。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2099,7 +2303,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 結構指示／互動玩法",
         "status": "只控制語氣／格式",
-        "sourceStart": 170
+        "sourceStart": 170,
+        "textStart": 208,
+        "textEnd": 222
       }
     ],
     "legacyKeys": [
@@ -2117,6 +2323,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "4. Episode 1",
     "excerpt": "4. Episode 1",
+    "textStart": 222,
+    "textEnd": 234,
     "translation": "4. 第一集。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2152,7 +2360,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 結構指示／首集介紹",
         "status": "只控制語氣／格式",
-        "sourceStart": 181
+        "sourceStart": 181,
+        "textStart": 222,
+        "textEnd": 234
       }
     ],
     "legacyKeys": [
@@ -2167,6 +2377,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Episode 1 is called “Fruit Pie”",
     "excerpt": "Episode 1 is called “Fruit Pie”",
+    "textStart": 234,
+    "textEnd": 265,
     "translation": "第一集名為《Fruit Pie》。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2202,7 +2414,10 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／首集名稱",
         "status": "獨立寫入",
-        "sourceStart": 190
+        "sourceStart": 190,
+        "textStart": 234,
+        "textEnd": 265,
+        "paperText": "Episode 1 is called “Fruit Pie”"
       }
     ],
     "legacyKeys": [
@@ -2217,6 +2432,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "5. Audience voting",
     "excerpt": "5. Audience voting",
+    "textStart": 265,
+    "textEnd": 283,
     "translation": "5. 觀眾投票。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2252,7 +2469,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 結構指示／參與方法",
         "status": "只控制語氣／格式",
-        "sourceStart": 214
+        "sourceStart": 214,
+        "textStart": 265,
+        "textEnd": 283
       }
     ],
     "legacyKeys": [
@@ -2267,6 +2486,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The voting hotline number will be on the screen in each episode.",
     "excerpt": "The voting hotline number will be on the screen in each episode.",
+    "textStart": 283,
+    "textEnd": 347,
     "translation": "（1）投票熱線號碼。 （2）原定會顯示在螢幕上。 （3）每一集都會如此。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2304,7 +2525,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 舊安排／其後取消",
         "status": "不寫入答案",
-        "sourceStart": 229
+        "sourceStart": 229,
+        "textStart": 283,
+        "textEnd": 308
       },
       {
         "id": "df-p6-will-be-on-the-screen",
@@ -2312,7 +2535,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 舊安排細節／隨熱線取消",
         "status": "不寫入答案",
-        "sourceStart": 251
+        "sourceStart": 251,
+        "textStart": 309,
+        "textEnd": 330
       },
       {
         "id": "df-p6-in-each-episode",
@@ -2320,7 +2545,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 舊安排頻率／隨熱線取消",
         "status": "不寫入答案",
-        "sourceStart": 268
+        "sourceStart": 268,
+        "textStart": 331,
+        "textEnd": 347
       }
     ],
     "legacyKeys": [
@@ -2337,6 +2564,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "6. The finished dish",
     "excerpt": "6. The finished dish",
+    "textStart": 347,
+    "textEnd": 367,
     "translation": "6. 完成的菜式。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2372,7 +2601,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 結構指示／獎品銜接",
         "status": "只控制語氣／格式",
-        "sourceStart": 281
+        "sourceStart": 281,
+        "textStart": 347,
+        "textEnd": 367
       }
     ],
     "legacyKeys": [
@@ -2387,6 +2618,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The finished dish",
     "excerpt": "The finished dish",
+    "textStart": 367,
+    "textEnd": 384,
     "translation": "完成的菜式。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2423,7 +2656,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／獎品內容",
         "status": "合併寫入",
-        "sourceStart": 297
+        "sourceStart": 297,
+        "textStart": 367,
+        "textEnd": 384
       }
     ],
     "legacyKeys": [
@@ -2441,6 +2676,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "7. The Big Prize",
     "excerpt": "7. The Big Prize",
+    "textStart": 384,
+    "textEnd": 400,
     "translation": "7. 大獎。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2476,7 +2713,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 結構指示／獎勵",
         "status": "只控制語氣／格式",
-        "sourceStart": 312
+        "sourceStart": 312,
+        "textStart": 384,
+        "textEnd": 400
       }
     ],
     "legacyKeys": [
@@ -2491,6 +2730,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "One lucky voter: Message: You’ve won!",
     "excerpt": "One lucky voter: Message: You’ve won!",
+    "textStart": 400,
+    "textEnd": 437,
     "translation": "（1）一名幸運投票者： （2）訊息：你得獎了！",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2527,7 +2768,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／得獎人數及資格",
         "status": "合併寫入",
-        "sourceStart": 324
+        "sourceStart": 324,
+        "textStart": 400,
+        "textEnd": 416
       },
       {
         "id": "df-p6-message-youve-won",
@@ -2535,7 +2778,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 分鏡示意／得獎通知",
         "status": "只保留結論",
-        "sourceStart": 337
+        "sourceStart": 337,
+        "textStart": 417,
+        "textEnd": 437
       }
     ],
     "legacyKeys": [
@@ -2551,6 +2796,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "8. Delivery of the Big Prize",
     "excerpt": "8. Delivery of the Big Prize",
+    "textStart": 437,
+    "textEnd": 465,
     "translation": "8. 大獎送遞。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2586,7 +2833,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 結構指示／送遞安排",
         "status": "只控制語氣／格式",
-        "sourceStart": 352
+        "sourceStart": 352,
+        "textStart": 437,
+        "textEnd": 465
       }
     ],
     "legacyKeys": [
@@ -2601,6 +2850,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The finished dish → straight to your door!",
     "excerpt": "The finished dish → straight to your door!",
+    "textStart": 465,
+    "textEnd": 507,
     "translation": "（1）完成的菜式。 （2）直接送到你家門！",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2638,7 +2889,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／送遞物品",
         "status": "合併寫入",
-        "sourceStart": 374
+        "sourceStart": 374,
+        "textStart": 465,
+        "textEnd": 482
       },
       {
         "id": "df-p6-straight-to-your-door",
@@ -2646,7 +2899,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／送達地點",
         "status": "合併寫入",
-        "sourceStart": 389
+        "sourceStart": 389,
+        "textStart": 485,
+        "textEnd": 507
       }
     ],
     "legacyKeys": [
@@ -2665,6 +2920,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Dante Cruz’s comments",
     "excerpt": "Dante Cruz’s comments",
+    "textStart": 507,
+    "textEnd": 528,
     "translation": "Dante Cruz 的批註。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -2700,7 +2957,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 批註區標題／修改來源",
         "status": "只作指路",
-        "sourceStart": 407
+        "sourceStart": 407,
+        "textStart": 507,
+        "textEnd": 528
       }
     ],
     "legacyKeys": [
@@ -2715,6 +2974,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Not good enough: we need to say why it’s ground-breaking!",
     "excerpt": "Not good enough: we need to say why it’s ground-breaking!",
+    "textStart": 535,
+    "textEnd": 592,
     "translation": "（1）第 1 格。 （2）內容仍未足夠： （3）我們要說明節目為甚麼具有突破性！",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2752,7 +3013,10 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 交叉標籤／節目介紹",
         "status": "只作指路",
-        "sourceStart": 425
+        "sourceStart": 425,
+        "textStart": 528,
+        "textEnd": 535,
+        "metadata": true
       },
       {
         "id": "df-p6-not-good-enough",
@@ -2760,7 +3024,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 草稿評語／需要補充",
         "status": "只作指路",
-        "sourceStart": 431
+        "sourceStart": 431,
+        "textStart": 535,
+        "textEnd": 551
       },
       {
         "id": "df-p6-we-need-to-say-why-its-ground-breaking",
@@ -2768,7 +3034,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 必做修改／解釋宣傳主張",
         "status": "合併寫入",
-        "sourceStart": 444
+        "sourceStart": 444,
+        "textStart": 552,
+        "textEnd": 592
       }
     ],
     "legacyKeys": [
@@ -2785,6 +3053,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "A little unclear — just explain who chooses what.",
     "excerpt": "A little unclear — just explain who chooses what.",
+    "textStart": 599,
+    "textEnd": 648,
     "translation": "（1）第 3 格。 （2）內容有點不清楚。 （3）只要說清楚由誰選擇甚麼。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2822,7 +3092,10 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 交叉標籤／選擇玩法",
         "status": "只作指路",
-        "sourceStart": 475
+        "sourceStart": 475,
+        "textStart": 592,
+        "textEnd": 599,
+        "metadata": true
       },
       {
         "id": "df-p6-a-little-unclear",
@@ -2830,7 +3103,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 草稿評語／資訊不足",
         "status": "只作指路",
-        "sourceStart": 481
+        "sourceStart": 481,
+        "textStart": 599,
+        "textEnd": 615
       },
       {
         "id": "df-p6-just-explain-who-chooses-what",
@@ -2838,7 +3113,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 必做修改／互動分工",
         "status": "合併寫入",
-        "sourceStart": 495
+        "sourceStart": 495,
+        "textStart": 618,
+        "textEnd": 648
       }
     ],
     "legacyKeys": [
@@ -2855,6 +3132,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "We can include what the main choice will be in Episode 1.",
     "excerpt": "We can include what the main choice will be in Episode 1.",
+    "textStart": 655,
+    "textEnd": 712,
     "translation": "（1）第 4 格。 （2）我們可以加入第一集的主要選擇。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -2891,7 +3170,10 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 交叉標籤／首集資料",
         "status": "只作指路",
-        "sourceStart": 520
+        "sourceStart": 520,
+        "textStart": 648,
+        "textEnd": 655,
+        "metadata": true
       },
       {
         "id": "df-p6-we-can-include-what-the-main-choice-will-be-in-episode-1",
@@ -2899,7 +3181,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 修改指示／首集投票內容",
         "status": "合併寫入",
-        "sourceStart": 526
+        "sourceStart": 526,
+        "textStart": 655,
+        "textEnd": 712
       }
     ],
     "legacyKeys": [
@@ -2915,6 +3199,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Check which delivery company — some exciting news on this soon!",
     "excerpt": "Check which delivery company — some exciting news on this soon!",
+    "textStart": 719,
+    "textEnd": 782,
     "translation": "（1）第 8 格。 （2）查清楚由哪間送遞公司負責。 （3）這方面很快會有令人期待的新消息！",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -2953,7 +3239,10 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 交叉標籤／獎品送遞",
         "status": "只作指路",
-        "sourceStart": 571
+        "sourceStart": 571,
+        "textStart": 712,
+        "textEnd": 719,
+        "metadata": true
       },
       {
         "id": "df-p6-check-which-delivery-company",
@@ -2961,7 +3250,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 待核實事項／送遞公司",
         "status": "只作指路",
-        "sourceStart": 577
+        "sourceStart": 577,
+        "textStart": 719,
+        "textEnd": 747
       },
       {
         "id": "df-p6-some-exciting-news-on-this-soon",
@@ -2969,7 +3260,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 預告／較後更新線索",
         "status": "只作指路",
-        "sourceStart": 602
+        "sourceStart": 602,
+        "textStart": 750,
+        "textEnd": 782
       }
     ],
     "legacyKeys": [
@@ -2989,6 +3282,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Chat between William Puddle and Archie Li",
     "excerpt": "Chat between William Puddle and Archie Li",
+    "textStart": 6,
+    "textEnd": 47,
     "translation": "William Puddle 與 Archie Li 的對話。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3024,7 +3319,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 來源標題／當事人與公司人員對話",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 6
+        "sourceStart": 6,
+        "textStart": 6,
+        "textEnd": 47
       }
     ],
     "legacyKeys": [
@@ -3039,6 +3336,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Wednesday 19th April",
     "excerpt": "Wednesday 19th April",
+    "textStart": 47,
+    "textEnd": 67,
     "translation": "4 月 19 日，星期三。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3074,7 +3373,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 日期／資料先後次序",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 41
+        "sourceStart": 41,
+        "textStart": 47,
+        "textEnd": 67
       }
     ],
     "legacyKeys": [
@@ -3089,6 +3390,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "What were you thinking?",
     "excerpt": "What were you thinking?",
+    "textStart": 74,
+    "textEnd": 97,
     "translation": "你當時在想甚麼？",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -3124,7 +3427,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 追問／要求解釋事故",
         "status": "只作指路",
-        "sourceStart": 65
+        "sourceStart": 65,
+        "textStart": 74,
+        "textEnd": 97
       }
     ],
     "legacyKeys": [
@@ -3139,6 +3444,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Was this some kind of a joke?",
     "excerpt": "Was this some kind of a joke?",
+    "textStart": 98,
+    "textEnd": 127,
     "translation": "這是某種玩笑嗎？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3174,7 +3481,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 質疑／行為動機",
         "status": "只作指路",
-        "sourceStart": 84
+        "sourceStart": 84,
+        "textStart": 98,
+        "textEnd": 127
       }
     ],
     "legacyKeys": [
@@ -3189,6 +3498,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "How did you flood the kitchen?",
     "excerpt": "How did you flood the kitchen?",
+    "textStart": 128,
+    "textEnd": 158,
     "translation": "你怎樣把廚房弄至淹水？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3224,7 +3535,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 追問／事故成因",
         "status": "只作指路",
-        "sourceStart": 106
+        "sourceStart": 106,
+        "textStart": 128,
+        "textEnd": 158
       }
     ],
     "legacyKeys": [
@@ -3239,6 +3552,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I’m so sorry!",
     "excerpt": "I’m so sorry!",
+    "textStart": 166,
+    "textEnd": 179,
     "translation": "真的很對不起！",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -3274,7 +3589,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 態度資料／道歉",
         "status": "只保留結論",
-        "sourceStart": 137
+        "sourceStart": 137,
+        "textStart": 166,
+        "textEnd": 179
       }
     ],
     "legacyKeys": [
@@ -3289,6 +3606,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "This was my mistake.",
     "excerpt": "This was my mistake.",
+    "textStart": 180,
+    "textEnd": 200,
     "translation": "這是我的錯。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -3324,7 +3643,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／承認責任",
         "status": "合併寫入",
-        "sourceStart": 146
+        "sourceStart": 146,
+        "textStart": 180,
+        "textEnd": 200
       }
     ],
     "legacyKeys": [
@@ -3339,6 +3660,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I forgot to turn off the tap!",
     "excerpt": "I forgot to turn off the tap!",
+    "textStart": 201,
+    "textEnd": 230,
     "translation": "我忘記關水龍頭！",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -3374,7 +3697,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／事故直接原因",
         "status": "合併寫入",
-        "sourceStart": 162
+        "sourceStart": 162,
+        "textStart": 201,
+        "textEnd": 230
       }
     ],
     "legacyKeys": [
@@ -3389,6 +3714,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "We’ve just switched from an automatic tap to a manual one and I forgot it wouldn’t turn off by itself!",
     "excerpt": "We’ve just switched from an automatic tap to a manual one and I forgot it wouldn’t turn off by itself!",
+    "textStart": 231,
+    "textEnd": 333,
     "translation": "（1）我們剛把自動水龍頭換成手動水龍頭。 （2）我忘了它不會自行關掉！",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -3425,7 +3752,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／事故背景原因",
         "status": "合併寫入",
-        "sourceStart": 184
+        "sourceStart": 184,
+        "textStart": 231,
+        "textEnd": 288
       },
       {
         "id": "df-p7-and-i-forgot-it-wouldnt-turn-off-by-itself",
@@ -3433,7 +3762,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／錯誤預期",
         "status": "合併寫入",
-        "sourceStart": 230
+        "sourceStart": 230,
+        "textStart": 289,
+        "textEnd": 333
       }
     ],
     "legacyKeys": [
@@ -3449,6 +3780,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I thought everyone would see the funny side!",
     "excerpt": "I thought everyone would see the funny side!",
+    "textStart": 334,
+    "textEnd": 378,
     "translation": "我以為大家會看到事情好笑的一面！",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3484,7 +3817,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 William 的反應／不宜採用的公關判斷",
         "status": "不寫入答案",
-        "sourceStart": 264
+        "sourceStart": 264,
+        "textStart": 334,
+        "textEnd": 378
       }
     ],
     "legacyKeys": [
@@ -3499,6 +3834,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "What did Dante say?",
     "excerpt": "What did Dante say?",
+    "textStart": 379,
+    "textEnd": 398,
     "translation": "Dante 怎樣說？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3534,7 +3871,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 問題／公司決定指路",
         "status": "只作指路",
-        "sourceStart": 300
+        "sourceStart": 300,
+        "textStart": 379,
+        "textEnd": 398
       }
     ],
     "legacyKeys": [
@@ -3549,6 +3888,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Am I still the star of Viewer’s Choice?",
     "excerpt": "Am I still the star of Viewer’s Choice?",
+    "textStart": 399,
+    "textEnd": 438,
     "translation": "我仍然是《Viewer’s Choice》的主角嗎？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3584,7 +3925,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 問題／William 角色狀態",
         "status": "只作指路",
-        "sourceStart": 315
+        "sourceStart": 315,
+        "textStart": 399,
+        "textEnd": 438
       }
     ],
     "legacyKeys": [
@@ -3599,6 +3942,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "We’ll get to that in a moment.",
     "excerpt": "We’ll get to that in a moment.",
+    "textStart": 445,
+    "textEnd": 475,
     "translation": "我們稍後再談那件事。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3634,7 +3979,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 對話管理／暫緩回答",
         "status": "不寫入答案",
-        "sourceStart": 351
+        "sourceStart": 351,
+        "textStart": 445,
+        "textEnd": 475
       }
     ],
     "legacyKeys": [
@@ -3649,6 +3996,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "First, tell me what happened with the raw chicken.",
     "excerpt": "First, tell me what happened with the raw chicken.",
+    "textStart": 476,
+    "textEnd": 526,
     "translation": "先告訴我生雞肉是怎麼回事。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3684,7 +4033,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 追問／食物安全澄清",
         "status": "只作指路",
-        "sourceStart": 373
+        "sourceStart": 373,
+        "textStart": 476,
+        "textEnd": 526
       }
     ],
     "legacyKeys": [
@@ -3699,6 +4050,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I swear it’s not what it looks like!",
     "excerpt": "I swear it’s not what it looks like!",
+    "textStart": 534,
+    "textEnd": 570,
     "translation": "我保證，真相並非畫面看起來那樣！",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -3734,7 +4087,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 態度資料／否認表面印象",
         "status": "只保留結論",
-        "sourceStart": 420
+        "sourceStart": 420,
+        "textStart": 534,
+        "textEnd": 570
       }
     ],
     "legacyKeys": [
@@ -3749,6 +4104,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I was so careful — I always am.",
     "excerpt": "I was so careful — I always am.",
+    "textStart": 571,
+    "textEnd": 602,
     "translation": "（1）我當時十分小心。 （2）我一向都很小心。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3785,7 +4142,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 自我評價／衛生立場",
         "status": "不寫入答案",
-        "sourceStart": 447
+        "sourceStart": 447,
+        "textStart": 571,
+        "textEnd": 587
       },
       {
         "id": "df-p7-i-always-am",
@@ -3793,7 +4152,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 自我評價／一貫習慣",
         "status": "不寫入答案",
-        "sourceStart": 460
+        "sourceStart": 460,
+        "textStart": 590,
+        "textEnd": 602
       }
     ],
     "legacyKeys": [
@@ -3809,6 +4170,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I had to edit the video because it was too long — I cut out the parts where I cleaned everything!",
     "excerpt": "I had to edit the video because it was too long — I cut out the parts where I cleaned everything!",
+    "textStart": 603,
+    "textEnd": 700,
     "translation": "（1）影片太長，所以我需要剪輯。 （2）我把自己清潔各處的片段剪走了！",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -3845,7 +4208,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／誤會成因",
         "status": "合併寫入",
-        "sourceStart": 469
+        "sourceStart": 469,
+        "textStart": 603,
+        "textEnd": 650
       },
       {
         "id": "df-p7-i-cut-out-the-parts-where-i-cleaned-everything",
@@ -3853,7 +4218,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／洗手誤會的澄清依據",
         "status": "合併寫入",
-        "sourceStart": 506
+        "sourceStart": 506,
+        "textStart": 653,
+        "textEnd": 700
       }
     ],
     "legacyKeys": [
@@ -3869,6 +4236,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "And the tea towel?",
     "excerpt": "And the tea towel?",
+    "textStart": 707,
+    "textEnd": 725,
     "translation": "那茶巾又怎樣？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3904,7 +4273,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 追問／茶巾指控",
         "status": "只作指路",
-        "sourceStart": 550
+        "sourceStart": 550,
+        "textStart": 707,
+        "textEnd": 725
       }
     ],
     "legacyKeys": [
@@ -3919,6 +4290,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Can you explain that?",
     "excerpt": "Can you explain that?",
+    "textStart": 726,
+    "textEnd": 747,
     "translation": "你可以解釋嗎？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -3954,7 +4327,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 對話功能／要求回答",
         "status": "不寫入答案",
-        "sourceStart": 564
+        "sourceStart": 564,
+        "textStart": 726,
+        "textEnd": 747
       }
     ],
     "legacyKeys": [
@@ -3969,6 +4344,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Honestly, I used a clean one!",
     "excerpt": "Honestly, I used a clean one!",
+    "textStart": 755,
+    "textEnd": 784,
     "translation": "老實說，我使用的是一條乾淨茶巾！",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -4004,7 +4381,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／茶巾澄清結論",
         "status": "合併寫入",
-        "sourceStart": 588
+        "sourceStart": 588,
+        "textStart": 755,
+        "textEnd": 784
       }
     ],
     "legacyKeys": [
@@ -4019,6 +4398,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "It just looks like I didn’t because I have 150 of the same kind!",
     "excerpt": "It just looks like I didn’t because I have 150 of the same kind!",
+    "textStart": 785,
+    "textEnd": 849,
     "translation": "（1）畫面只是令大家以為我沒有使用另一條乾淨茶巾。 （2）因為我有 150 條同款茶巾！",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -4055,7 +4436,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 支援資料／表面印象",
         "status": "合併寫入",
-        "sourceStart": 610
+        "sourceStart": 610,
+        "textStart": 785,
+        "textEnd": 812
       },
       {
         "id": "df-p7-because-i-have-150-of-the-same-kind",
@@ -4063,7 +4446,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／誤認原因",
         "status": "合併寫入",
-        "sourceStart": 631
+        "sourceStart": 631,
+        "textStart": 813,
+        "textEnd": 849
       }
     ],
     "legacyKeys": [
@@ -4079,6 +4464,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Don’t you remember?",
     "excerpt": "Don’t you remember?",
+    "textStart": 850,
+    "textEnd": 869,
     "translation": "你不記得嗎？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -4114,7 +4501,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 對話功能／喚起共同記憶",
         "status": "不寫入答案",
-        "sourceStart": 659
+        "sourceStart": 659,
+        "textStart": 850,
+        "textEnd": 869
       }
     ],
     "legacyKeys": [
@@ -4129,6 +4518,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I showed them in my kitchen tour video.",
     "excerpt": "I showed them in my kitchen tour video.",
+    "textStart": 870,
+    "textEnd": 909,
     "translation": "我曾在廚房導覽影片中展示那些茶巾。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -4164,7 +4555,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 支援資料／茶巾數量的旁證",
         "status": "不寫入答案",
-        "sourceStart": 674
+        "sourceStart": 674,
+        "textStart": 870,
+        "textEnd": 909
       }
     ],
     "legacyKeys": [
@@ -4179,6 +4572,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Yes, but only your fans know about your other videos, not everybody!",
     "excerpt": "Yes, but only your fans know about your other videos, not everybody!",
+    "textStart": 916,
+    "textEnd": 984,
     "translation": "（1）對， （2）但只有你的粉絲知道你其他影片的內容， （3）並非所有人都知道！",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -4216,7 +4611,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 回應／確認看過舊影片",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 711
+        "sourceStart": 711,
+        "textStart": 916,
+        "textEnd": 920
       },
       {
         "id": "df-p7-but-only-your-fans-know-about-your-other-videos",
@@ -4224,7 +4621,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 讀者需要／澄清不能依賴舊片",
         "status": "只保留結論",
-        "sourceStart": 714
+        "sourceStart": 714,
+        "textStart": 921,
+        "textEnd": 969
       },
       {
         "id": "df-p7-not-everybody",
@@ -4232,7 +4631,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 讀者需要／公開說明必要性",
         "status": "只保留結論",
-        "sourceStart": 753
+        "sourceStart": 753,
+        "textStart": 970,
+        "textEnd": 984
       }
     ],
     "legacyKeys": [
@@ -4249,6 +4650,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "All right.",
     "excerpt": "All right.",
+    "textStart": 985,
+    "textEnd": 995,
     "translation": "好。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -4284,7 +4687,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 對話過渡／接受解釋",
         "status": "不寫入答案",
-        "sourceStart": 765
+        "sourceStart": 765,
+        "textStart": 985,
+        "textEnd": 995
       }
     ],
     "legacyKeys": [
@@ -4299,6 +4704,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Now that we’ve figured out what really happened I’ll get Nico to show our support on the website.",
     "excerpt": "Now that we’ve figured out what really happened I’ll get Nico to show our support on the website.",
+    "textStart": 996,
+    "textEnd": 1093,
     "translation": "（1）既然我們已經釐清實際情況， （2）我會請 Nico， （3）表達我們對他的支持。 （4）在網站上。",
     "t": 1,
     "typeLabel": "1 Task A 直接可用",
@@ -4337,7 +4744,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 證據狀態／公司已完成內部查問",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 773
+        "sourceStart": 773,
+        "textStart": 996,
+        "textEnd": 1043
       },
       {
         "id": "df-p7-ill-get-nico",
@@ -4345,7 +4754,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 工作分派／Task 8 寫作者",
         "status": "只控制語氣／格式",
-        "sourceStart": 812
+        "sourceStart": 812,
+        "textStart": 1044,
+        "textEnd": 1057
       },
       {
         "id": "df-p7-to-show-our-support",
@@ -4353,7 +4764,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 直接可用／公告立場",
         "status": "獨立寫入",
-        "sourceStart": 822
+        "sourceStart": 822,
+        "textStart": 1058,
+        "textEnd": 1077
       },
       {
         "id": "df-p7-on-the-website",
@@ -4361,7 +4774,9 @@ const sourceUnits23 = [
         "t": 1,
         "typeLabel": "1 Task 8 格式資料／發布平台",
         "status": "只控制語氣／格式",
-        "sourceStart": 838
+        "sourceStart": 838,
+        "textStart": 1078,
+        "textEnd": 1093
       }
     ],
     "legacyKeys": [
@@ -4379,6 +4794,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Thank you so much!",
     "excerpt": "Thank you so much!",
+    "textStart": 1101,
+    "textEnd": 1119,
     "translation": "非常感謝！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -4414,7 +4831,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 禮貌回應／感謝公司支持",
         "status": "不寫入答案",
-        "sourceStart": 857
+        "sourceStart": 857,
+        "textStart": 1101,
+        "textEnd": 1119
       }
     ],
     "legacyKeys": [
@@ -4429,6 +4848,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Now let me pay you back: I have some news about the new show that I think might cheer up Dante.",
     "excerpt": "Now let me pay you back: I have some news about the new show that I think might cheer up Dante.",
+    "textStart": 1120,
+    "textEnd": 1215,
     "translation": "（1）現在讓我回報你： （2）我有一些關於新節目的消息。 （3）我想 Dante 聽到後或許會高興。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -4466,7 +4887,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 對話過渡／轉入新節目消息",
         "status": "不寫入答案",
-        "sourceStart": 871
+        "sourceStart": 871,
+        "textStart": 1120,
+        "textEnd": 1144
       },
       {
         "id": "df-p7-i-have-some-news-about-the-new-show",
@@ -4474,7 +4897,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 提示／Task 10 新資料",
         "status": "只作指路",
-        "sourceStart": 889
+        "sourceStart": 889,
+        "textStart": 1145,
+        "textEnd": 1180
       },
       {
         "id": "df-p7-that-i-think-might-cheer-up-dante",
@@ -4482,7 +4907,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 William 的推測／預期反應",
         "status": "不寫入答案",
-        "sourceStart": 917
+        "sourceStart": 917,
+        "textStart": 1181,
+        "textEnd": 1215
       }
     ],
     "legacyKeys": [
@@ -4499,6 +4926,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Go on.",
     "excerpt": "Go on.",
+    "textStart": 1222,
+    "textEnd": 1228,
     "translation": "說下去。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -4534,7 +4963,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 對話功能／邀請補充",
         "status": "不寫入答案",
-        "sourceStart": 950
+        "sourceStart": 950,
+        "textStart": 1222,
+        "textEnd": 1228
       }
     ],
     "legacyKeys": [
@@ -4549,6 +4980,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "So, we planned to have a different mystery guest each week, right?",
     "excerpt": "So, we planned to have a different mystery guest each week, right?",
+    "textStart": 1236,
+    "textEnd": 1302,
     "translation": "（1）那麼， （2）我們原先計劃每星期邀請不同的神秘嘉賓， （3）對嗎？",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -4586,7 +5019,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 話語標記／開始解釋",
         "status": "不寫入答案",
-        "sourceStart": 961
+        "sourceStart": 961,
+        "textStart": 1236,
+        "textEnd": 1239
       },
       {
         "id": "df-p7-we-planned-to-have-a-different-mystery-guest-each-week",
@@ -4594,7 +5029,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 舊方案／主持安排背景",
         "status": "不寫入答案",
-        "sourceStart": 963
+        "sourceStart": 963,
+        "textStart": 1240,
+        "textEnd": 1295
       },
       {
         "id": "df-p7-right",
@@ -4602,7 +5039,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 確認問句／共同背景",
         "status": "不寫入答案",
-        "sourceStart": 1008
+        "sourceStart": 1008,
+        "textStart": 1296,
+        "textEnd": 1302
       }
     ],
     "legacyKeys": [
@@ -4619,6 +5058,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Well, Mary Steward just called.",
     "excerpt": "Well, Mary Steward just called.",
+    "textStart": 1303,
+    "textEnd": 1334,
     "translation": "（1）嗯， （2）Mary Steward 剛剛來電。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -4655,7 +5096,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 話語標記／轉入新消息",
         "status": "不寫入答案",
-        "sourceStart": 1013
+        "sourceStart": 1013,
+        "textStart": 1303,
+        "textEnd": 1308
       },
       {
         "id": "df-p7-mary-steward-just-called",
@@ -4663,7 +5106,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 消息來源／初步口頭聯絡",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1017
+        "sourceStart": 1017,
+        "textStart": 1309,
+        "textEnd": 1334
       }
     ],
     "legacyKeys": [
@@ -4679,6 +5124,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "She says she supports me, she wants to help and she wants to be my co-star!",
     "excerpt": "She says she supports me, she wants to help and she wants to be my co-star!",
+    "textStart": 1335,
+    "textEnd": 1410,
     "translation": "（1）她說支持我， （2）她希望提供協助， （3）而且她希望成為我的共同主持！",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -4716,7 +5163,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 Mary 的立場／合作背景",
         "status": "不寫入答案",
-        "sourceStart": 1038
+        "sourceStart": 1038,
+        "textStart": 1335,
+        "textEnd": 1360
       },
       {
         "id": "df-p7-she-wants-to-help",
@@ -4724,7 +5173,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 Mary 的意向／合作動機",
         "status": "不寫入答案",
-        "sourceStart": 1058
+        "sourceStart": 1058,
+        "textStart": 1361,
+        "textEnd": 1378
       },
       {
         "id": "df-p7-and-she-wants-to-be-my-co-star",
@@ -4732,7 +5183,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 提議／Mary 表達共同主持意向",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1072
+        "sourceStart": 1072,
+        "textStart": 1379,
+        "textEnd": 1410
       }
     ],
     "legacyKeys": [
@@ -4749,6 +5202,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Mary Steward?",
     "excerpt": "Mary Steward?",
+    "textStart": 1417,
+    "textEnd": 1430,
     "translation": "Mary Steward？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -4784,7 +5239,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 驚訝回應／重複人名",
         "status": "不寫入答案",
-        "sourceStart": 1101
+        "sourceStart": 1101,
+        "textStart": 1417,
+        "textEnd": 1430
       }
     ],
     "legacyKeys": [
@@ -4799,6 +5256,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The Queen of TV Cooking?",
     "excerpt": "The Queen of TV Cooking?",
+    "textStart": 1431,
+    "textEnd": 1455,
     "translation": "那位『電視烹飪女王』？",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -4834,7 +5293,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 宣傳資料／Mary 的知名稱號",
         "status": "合併寫入",
-        "sourceStart": 1112
+        "sourceStart": 1112,
+        "textStart": 1431,
+        "textEnd": 1455
       }
     ],
     "legacyKeys": [
@@ -4849,6 +5310,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "As a co-star?!",
     "excerpt": "As a co-star?!",
+    "textStart": 1456,
+    "textEnd": 1470,
     "translation": "擔任共同主持？！",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -4884,7 +5347,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 驚訝回應／角色重複",
         "status": "不寫入答案",
-        "sourceStart": 1131
+        "sourceStart": 1131,
+        "textStart": 1456,
+        "textEnd": 1470
       }
     ],
     "legacyKeys": [
@@ -4899,6 +5364,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Well, she just might be able to save you!",
     "excerpt": "Well, she just might be able to save you!",
+    "textStart": 1471,
+    "textEnd": 1512,
     "translation": "（1）嗯， （2）她或許可以挽回你的形象！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -4935,7 +5402,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 話語標記／開始評估",
         "status": "不寫入答案",
-        "sourceStart": 1140
+        "sourceStart": 1140,
+        "textStart": 1471,
+        "textEnd": 1476
       },
       {
         "id": "df-p7-she-just-might-be-able-to-save-you",
@@ -4943,7 +5412,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 Archie 的推測／公關效果",
         "status": "不寫入答案",
-        "sourceStart": 1144
+        "sourceStart": 1144,
+        "textStart": 1477,
+        "textEnd": 1512
       }
     ],
     "legacyKeys": [
@@ -4959,6 +5430,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "OK, let’s go with her as the co-star and forget the mystery guest idea.",
     "excerpt": "OK, let’s go with her as the co-star and forget the mystery guest idea.",
+    "textStart": 1513,
+    "textEnd": 1584,
     "translation": "（1）好， （2）我們採用她擔任共同主持的方案。 （3）並取消神秘嘉賓的構思。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -4996,7 +5469,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 初步接受／轉入條件式方案",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1171
+        "sourceStart": 1171,
+        "textStart": 1513,
+        "textEnd": 1516
       },
       {
         "id": "df-p7-lets-go-with-her-as-the-co-star",
@@ -5004,7 +5479,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 初步決定／Mary 共同主持",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1173
+        "sourceStart": 1173,
+        "textStart": 1517,
+        "textEnd": 1549
       },
       {
         "id": "df-p7-and-forget-the-mystery-guest-idea",
@@ -5012,7 +5489,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／取消舊方案",
         "status": "不寫入答案",
-        "sourceStart": 1197
+        "sourceStart": 1197,
+        "textStart": 1550,
+        "textEnd": 1584
       }
     ],
     "legacyKeys": [
@@ -5029,6 +5508,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "If she confirms soon, we absolutely must include this in the promotion video.",
     "excerpt": "If she confirms soon, we absolutely must include this in the promotion video.",
+    "textStart": 1585,
+    "textEnd": 1662,
     "translation": "（1）如果她很快確認， （2）我們一定要加入這項消息。 （3）在宣傳影片中。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -5066,7 +5547,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 條件／當時尚待正式確認",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1225
+        "sourceStart": 1225,
+        "textStart": 1585,
+        "textEnd": 1606
       },
       {
         "id": "df-p7-we-absolutely-must-include-this",
@@ -5074,7 +5557,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 必寫要求／共同主持安排",
         "status": "只保留結論",
-        "sourceStart": 1242
+        "sourceStart": 1242,
+        "textStart": 1607,
+        "textEnd": 1638
       },
       {
         "id": "df-p7-in-the-promotion-video",
@@ -5082,7 +5567,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 格式歸屬／內容放置位置",
         "status": "只控制語氣／格式",
-        "sourceStart": 1269
+        "sourceStart": 1269,
+        "textStart": 1639,
+        "textEnd": 1662
       }
     ],
     "legacyKeys": [
@@ -5099,6 +5586,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Agreed.",
     "excerpt": "Agreed.",
+    "textStart": 1670,
+    "textEnd": 1677,
     "translation": "同意。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -5134,7 +5623,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 William 回應／接受方案",
         "status": "不寫入答案",
-        "sourceStart": 1295
+        "sourceStart": 1295,
+        "textStart": 1670,
+        "textEnd": 1677
       }
     ],
     "legacyKeys": [
@@ -5149,6 +5640,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Thanks, Archie!",
     "excerpt": "Thanks, Archie!",
+    "textStart": 1678,
+    "textEnd": 1693,
     "translation": "謝謝你，Archie！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -5184,7 +5677,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 禮貌回應／個人感謝",
         "status": "不寫入答案",
-        "sourceStart": 1301
+        "sourceStart": 1301,
+        "textStart": 1678,
+        "textEnd": 1693
       }
     ],
     "legacyKeys": [
@@ -5199,6 +5694,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "That should get the voting hotline ringing!!!",
     "excerpt": "That should get the voting hotline ringing!!!",
+    "textStart": 1694,
+    "textEnd": 1739,
     "translation": "這應該會令投票熱線響個不停！",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -5234,7 +5731,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 舊資料／錯誤投票渠道",
         "status": "不寫入答案",
-        "sourceStart": 1313
+        "sourceStart": 1313,
+        "textStart": 1694,
+        "textEnd": 1739
       }
     ],
     "legacyKeys": [
@@ -5249,6 +5748,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Did nobody tell you?",
     "excerpt": "Did nobody tell you?",
+    "textStart": 1746,
+    "textEnd": 1766,
     "translation": "沒有人告訴你嗎？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -5284,7 +5785,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 反問／引出更新",
         "status": "只作指路",
-        "sourceStart": 1355
+        "sourceStart": 1355,
+        "textStart": 1746,
+        "textEnd": 1766
       }
     ],
     "legacyKeys": [
@@ -5299,6 +5802,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "We decided that viewers will be able to vote for free through the Teen NetChef TV app.",
     "excerpt": "We decided that viewers will be able to vote for free through the Teen NetChef TV app.",
+    "textStart": 1767,
+    "textEnd": 1853,
     "translation": "（1）我們已決定， （2）觀眾可以免費投票。 （3）透過 Teen NetChef TV 應用程式。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -5336,7 +5841,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 證據狀態／公司最終決定",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1371
+        "sourceStart": 1371,
+        "textStart": 1767,
+        "textEnd": 1782
       },
       {
         "id": "df-p7-viewers-will-be-able-to-vote-for-free",
@@ -5344,7 +5851,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／投票費用",
         "status": "合併寫入",
-        "sourceStart": 1384
+        "sourceStart": 1384,
+        "textStart": 1783,
+        "textEnd": 1820
       },
       {
         "id": "df-p7-through-the-teen-netchef-tv-app",
@@ -5352,7 +5861,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／最終投票渠道",
         "status": "合併寫入",
-        "sourceStart": 1414
+        "sourceStart": 1414,
+        "textStart": 1821,
+        "textEnd": 1853
       }
     ],
     "legacyKeys": [
@@ -5369,6 +5880,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "We’ve cancelled the voting hotline.",
     "excerpt": "We’ve cancelled the voting hotline.",
+    "textStart": 1854,
+    "textEnd": 1889,
     "translation": "我們已取消投票熱線。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -5404,7 +5917,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 更新／取消舊渠道",
         "status": "不寫入答案",
-        "sourceStart": 1440
+        "sourceStart": 1440,
+        "textStart": 1854,
+        "textEnd": 1889
       }
     ],
     "legacyKeys": [
@@ -5419,6 +5934,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Oh, I see.",
     "excerpt": "Oh, I see.",
+    "textStart": 1897,
+    "textEnd": 1907,
     "translation": "（1）啊， （2）我明白了。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -5455,7 +5972,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 反應／收到更新",
         "status": "不寫入答案",
-        "sourceStart": 1476
+        "sourceStart": 1476,
+        "textStart": 1897,
+        "textEnd": 1900
       },
       {
         "id": "df-p7-i-see",
@@ -5463,7 +5982,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 確認理解／接受更新",
         "status": "不寫入答案",
-        "sourceStart": 1478
+        "sourceStart": 1478,
+        "textStart": 1901,
+        "textEnd": 1907
       }
     ],
     "legacyKeys": [
@@ -5479,6 +6000,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Good decision!",
     "excerpt": "Good decision!",
+    "textStart": 1908,
+    "textEnd": 1922,
     "translation": "這是個好決定！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -5515,7 +6038,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 William 的評價／支持免費應用程式",
         "status": "不寫入答案",
-        "sourceStart": 1482
+        "sourceStart": 1482,
+        "textStart": 1908,
+        "textEnd": 1922
       }
     ],
     "legacyKeys": [
@@ -5533,6 +6058,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "All staff weekly email from Dante Cruz",
     "excerpt": "All staff weekly email from Dante Cruz",
+    "textStart": 6,
+    "textEnd": 44,
     "translation": "Dante Cruz 發給全體員工的每週電郵。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -5568,7 +6095,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 來源標題／主管對全體員工的更新",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 6
+        "sourceStart": 6,
+        "textStart": 6,
+        "textEnd": 44
       }
     ],
     "legacyKeys": [
@@ -5583,6 +6112,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "File　 Message Junk　 Delete　 Reply　 Reply All　 Forward　 Move　 Mark Unread　 Follow up",
     "excerpt": "File　 Message Junk　 Delete　 Reply　 Reply All　 Forward　 Move　 Mark Unread　 Follow up",
+    "textStart": 44,
+    "textEnd": 127,
     "translation": "（1）檔案。 （2）郵件。 （3）垃圾郵件、刪除、回覆、全部回覆、轉寄、移動、標示為未讀、跟進。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -5620,7 +6151,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 電郵介面／選單標籤",
         "status": "不寫入答案",
-        "sourceStart": 38
+        "sourceStart": 38,
+        "textStart": 44,
+        "textEnd": 48
       },
       {
         "id": "df-p8-message",
@@ -5628,7 +6161,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 電郵介面／選單標籤",
         "status": "不寫入答案",
-        "sourceStart": 42
+        "sourceStart": 42,
+        "textStart": 50,
+        "textEnd": 57
       },
       {
         "id": "df-p8-junk-delete-reply-reply-all-forward-move-mark-unread-follow-up",
@@ -5636,7 +6171,10 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 電郵介面／工具列標籤",
         "status": "不寫入答案",
-        "sourceStart": 49
+        "sourceStart": 49,
+        "textStart": 58,
+        "textEnd": 127,
+        "paperText": "Junk　 Delete　 Reply　 Reply All　 Forward　 Move　 Mark Unread　 Follow up"
       }
     ],
     "legacyKeys": [
@@ -5653,6 +6191,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "To: All staff",
     "excerpt": "To: All staff",
+    "textStart": 127,
+    "textEnd": 140,
     "translation": "收件人：全體員工。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -5688,7 +6228,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 來源讀者／全體員工",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 101
+        "sourceStart": 101,
+        "textStart": 127,
+        "textEnd": 140
       }
     ],
     "legacyKeys": [
@@ -5703,6 +6245,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Sent: Thursday 20th April 2023 9:02 AM",
     "excerpt": "Sent: Thursday 20th April 2023 9:02 AM",
+    "textStart": 140,
+    "textEnd": 178,
     "translation": "寄出時間：2023 年 4 月 20 日星期四上午 9 時 02 分。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -5738,7 +6282,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 日期時間／較後更新",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 111
+        "sourceStart": 111,
+        "textStart": 140,
+        "textEnd": 178
       }
     ],
     "legacyKeys": [
@@ -5753,6 +6299,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "From: Dante Cruz",
     "excerpt": "From: Dante Cruz",
+    "textStart": 178,
+    "textEnd": 194,
     "translation": "寄件人：Dante Cruz。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -5788,7 +6336,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 權威來源／主管",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 141
+        "sourceStart": 141,
+        "textStart": 178,
+        "textEnd": 194
       }
     ],
     "legacyKeys": [
@@ -5803,6 +6353,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Subject: Weekly Email",
     "excerpt": "Subject: Weekly Email",
+    "textStart": 194,
+    "textEnd": 215,
     "translation": "主旨：每週電郵。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -5838,7 +6390,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 來源主旨／一般標籤",
         "status": "不寫入答案",
-        "sourceStart": 154
+        "sourceStart": 154,
+        "textStart": 194,
+        "textEnd": 215
       }
     ],
     "legacyKeys": [
@@ -5853,6 +6407,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Dear All",
     "excerpt": "Dear All",
+    "textStart": 215,
+    "textEnd": 223,
     "translation": "各位同事：",
     "t": 4,
     "typeLabel": "4 語義相關／可轉述",
@@ -5888,7 +6444,9 @@ const sourceUnits23 = [
         "t": 4,
         "typeLabel": "4 Task 9 格式參考／全體員工稱呼",
         "status": "只控制語氣／格式",
-        "sourceStart": 172
+        "sourceStart": 172,
+        "textStart": 215,
+        "textEnd": 223
       }
     ],
     "legacyKeys": [
@@ -5903,6 +6461,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Great to hear that you’re all working hard to make our dreams for the new series of Live, Study, Cook a reality.",
     "excerpt": "Great to hear that you’re all working hard to make our dreams for the new series of Live, Study, Cook a reality.",
+    "textStart": 223,
+    "textEnd": 335,
     "translation": "（1）很高興得知， （2）大家都努力工作， （3）讓《Live, Study, Cook》新一輯的構想成真。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -5940,7 +6500,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 內部鼓勵語／正面開場",
         "status": "只控制語氣／格式",
-        "sourceStart": 179
+        "sourceStart": 179,
+        "textStart": 223,
+        "textEnd": 241
       },
       {
         "id": "df-p8-youre-all-working-hard",
@@ -5948,7 +6510,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 員工肯定／內部語氣",
         "status": "不寫入答案",
-        "sourceStart": 194
+        "sourceStart": 194,
+        "textStart": 242,
+        "textEnd": 265
       },
       {
         "id": "df-p8-to-make-our-dreams-for-the-new-series-of-live-study-cook-a-reality",
@@ -5956,7 +6520,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 公司項目背景／另一節目",
         "status": "不寫入答案",
-        "sourceStart": 213
+        "sourceStart": 213,
+        "textStart": 266,
+        "textEnd": 335
       }
     ],
     "legacyKeys": [
@@ -5973,6 +6539,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Here are the latest initiatives to make sure that we all keep on track and strive to achieve:",
     "excerpt": "Here are the latest initiatives to make sure that we all keep on track and strive to achieve:",
+    "textStart": 336,
+    "textEnd": 429,
     "translation": "（1）以下是最新安排。 （2）確保大家按計劃前進， （3）並努力達成目標：",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -6010,7 +6578,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 結構提示／更新清單",
         "status": "只作指路",
-        "sourceStart": 266
+        "sourceStart": 266,
+        "textStart": 336,
+        "textEnd": 367
       },
       {
         "id": "df-p8-to-make-sure-that-we-all-keep-on-track",
@@ -6018,7 +6588,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 一般目的／員工管理",
         "status": "不寫入答案",
-        "sourceStart": 293
+        "sourceStart": 293,
+        "textStart": 368,
+        "textEnd": 406
       },
       {
         "id": "df-p8-and-strive-to-achieve",
@@ -6026,7 +6598,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 句子引子／清單銜接",
         "status": "不寫入答案",
-        "sourceStart": 323
+        "sourceStart": 323,
+        "textStart": 407,
+        "textEnd": 429
       }
     ],
     "legacyKeys": [
@@ -6043,6 +6617,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "1. Special training",
     "excerpt": "1. Special training",
+    "textStart": 429,
+    "textEnd": 448,
     "translation": "1. 特別培訓。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -6078,7 +6654,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 章節標題／兩項急需培訓",
         "status": "只作指路",
-        "sourceStart": 341
+        "sourceStart": 341,
+        "textStart": 429,
+        "textEnd": 448
       }
     ],
     "legacyKeys": [
@@ -6093,6 +6671,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Those of you who listened to the online staff meeting will have heard that we identified two areas of training that we need urgently.",
     "excerpt": "Those of you who listened to the online staff meeting will have heard that we identified two areas of training that we need urgently.",
+    "textStart": 448,
+    "textEnd": 581,
     "translation": "（1）曾參與網上員工會議的同事， （2）應已聽到， （3）我們找出了兩個培訓範疇， （4）而且公司急需這兩項培訓。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -6131,7 +6711,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 錄音指路／培訓需要來源",
         "status": "只作指路",
-        "sourceStart": 357
+        "sourceStart": 357,
+        "textStart": 448,
+        "textEnd": 501
       },
       {
         "id": "df-p8-will-have-heard-that",
@@ -6139,7 +6721,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 報告引子／連接錄音內容",
         "status": "不寫入答案",
-        "sourceStart": 401
+        "sourceStart": 401,
+        "textStart": 502,
+        "textEnd": 522
       },
       {
         "id": "df-p8-we-identified-two-areas-of-training",
@@ -6147,7 +6731,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／推薦數量與範疇",
         "status": "只保留結論",
-        "sourceStart": 418
+        "sourceStart": 418,
+        "textStart": 523,
+        "textEnd": 558
       },
       {
         "id": "df-p8-that-we-need-urgently",
@@ -6155,7 +6741,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／優先程度",
         "status": "只控制語氣／格式",
-        "sourceStart": 448
+        "sourceStart": 448,
+        "textStart": 559,
+        "textEnd": 581
       }
     ],
     "legacyKeys": [
@@ -6173,6 +6761,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "We have since decided to extend both of these to all staff, not just chefs.",
     "excerpt": "We have since decided to extend both of these to all staff, not just chefs.",
+    "textStart": 582,
+    "textEnd": 657,
     "translation": "（1）其後我們已決定， （2）把這兩項培訓擴展至全體員工， （3）不再只限廚師。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -6210,7 +6800,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 證據狀態／較後正式決定",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 466
+        "sourceStart": 466,
+        "textStart": 582,
+        "textEnd": 603
       },
       {
         "id": "df-p8-to-extend-both-of-these-to-all-staff",
@@ -6218,7 +6810,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／參加對象",
         "status": "合併寫入",
-        "sourceStart": 484
+        "sourceStart": 484,
+        "textStart": 604,
+        "textEnd": 641
       },
       {
         "id": "df-p8-not-just-chefs",
@@ -6226,7 +6820,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／排除舊限制",
         "status": "只保留結論",
-        "sourceStart": 513
+        "sourceStart": 513,
+        "textStart": 642,
+        "textEnd": 657
       }
     ],
     "legacyKeys": [
@@ -6243,6 +6839,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "2. Food hygiene training",
     "excerpt": "2. Food hygiene training",
+    "textStart": 657,
+    "textEnd": 681,
     "translation": "2. 食物衛生培訓。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -6278,7 +6876,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／第三個培訓範疇",
         "status": "只作指路",
-        "sourceStart": 525
+        "sourceStart": 525,
+        "textStart": 657,
+        "textEnd": 681
       }
     ],
     "legacyKeys": [
@@ -6293,6 +6893,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Similarly, staff are encouraged to do food hygiene training.",
     "excerpt": "Similarly, staff are encouraged to do food hygiene training.",
+    "textStart": 681,
+    "textEnd": 741,
     "translation": "（1）同樣地， （2）公司鼓勵員工參加食物衛生培訓。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -6329,7 +6931,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 連接語／延續培訓安排",
         "status": "不寫入答案",
-        "sourceStart": 545
+        "sourceStart": 545,
+        "textStart": 681,
+        "textEnd": 691
       },
       {
         "id": "df-p8-staff-are-encouraged-to-do-food-hygiene-training",
@@ -6337,7 +6941,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／培訓建議",
         "status": "合併寫入",
-        "sourceStart": 554
+        "sourceStart": 554,
+        "textStart": 692,
+        "textEnd": 741
       }
     ],
     "legacyKeys": [
@@ -6353,6 +6959,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "As per our company policy on food hygiene, trainers for this course must be approved by the Health Advisory Board (HAB).",
     "excerpt": "As per our company policy on food hygiene, trainers for this course must be approved by the Health Advisory Board (HAB).",
+    "textStart": 742,
+    "textEnd": 862,
     "translation": "（1）按照公司的食物衛生政策， （2）這門課程的導師， （3）必須獲得認可。 （4）由 Health Advisory Board（HAB）認可。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -6391,7 +6999,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 選課準則／公司政策",
         "status": "只保留結論",
-        "sourceStart": 595
+        "sourceStart": 595,
+        "textStart": 742,
+        "textEnd": 784
       },
       {
         "id": "df-p8-trainers-for-this-course",
@@ -6399,7 +7009,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 選課準則／審查對象",
         "status": "合併寫入",
-        "sourceStart": 629
+        "sourceStart": 629,
+        "textStart": 785,
+        "textEnd": 809
       },
       {
         "id": "df-p8-must-be-approved",
@@ -6407,7 +7019,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 必要條件／不可妥協",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 650
+        "sourceStart": 650,
+        "textStart": 810,
+        "textEnd": 826
       },
       {
         "id": "df-p8-by-the-health-advisory-board-hab",
@@ -6415,7 +7029,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／指定認可機構",
         "status": "合併寫入",
-        "sourceStart": 664
+        "sourceStart": 664,
+        "textStart": 827,
+        "textEnd": 862
       }
     ],
     "legacyKeys": [
@@ -6433,6 +7049,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "3. Annual Review Targets (ARTs)",
     "excerpt": "3. Annual Review Targets (ARTs)",
+    "textStart": 862,
+    "textEnd": 893,
     "translation": "3. 年度考核目標（ARTs）。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -6468,7 +7086,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／共同獎勵",
         "status": "只作指路",
-        "sourceStart": 691
+        "sourceStart": 691,
+        "textStart": 862,
+        "textEnd": 893
       }
     ],
     "legacyKeys": [
@@ -6483,6 +7103,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I have informed Human Resources that all training will count as credit towards your Annual Review Targets (ARTs).",
     "excerpt": "I have informed Human Resources that all training will count as credit towards your Annual Review Targets (ARTs).",
+    "textStart": 893,
+    "textEnd": 1006,
     "translation": "（1）我已通知人力資源部。 （2）所有培訓， （3）都可計作分數。 （4）計入你的年度考核目標（ARTs）。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -6521,7 +7143,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 行政過程／政策落實",
         "status": "不寫入答案",
-        "sourceStart": 715
+        "sourceStart": 715,
+        "textStart": 893,
+        "textEnd": 924
       },
       {
         "id": "df-p8-that-all-training",
@@ -6529,7 +7153,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／適用範圍",
         "status": "合併寫入",
-        "sourceStart": 742
+        "sourceStart": 742,
+        "textStart": 925,
+        "textEnd": 942
       },
       {
         "id": "df-p8-will-count-as-credit",
@@ -6537,7 +7163,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／培訓利益",
         "status": "合併寫入",
-        "sourceStart": 757
+        "sourceStart": 757,
+        "textStart": 943,
+        "textEnd": 963
       },
       {
         "id": "df-p8-towards-your-annual-review-targets-arts",
@@ -6545,7 +7173,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／計分用途",
         "status": "合併寫入",
-        "sourceStart": 774
+        "sourceStart": 774,
+        "textStart": 964,
+        "textEnd": 1006
       }
     ],
     "legacyKeys": [
@@ -6563,6 +7193,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "These will look really good on an appraisal!",
     "excerpt": "These will look really good on an appraisal!",
+    "textStart": 1007,
+    "textEnd": 1051,
     "translation": "這些培訓紀錄會令工作評核更亮眼！",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -6598,7 +7230,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援資料／評核好處",
         "status": "只保留結論",
-        "sourceStart": 808
+        "sourceStart": 808,
+        "textStart": 1007,
+        "textEnd": 1051
       }
     ],
     "legacyKeys": [
@@ -6613,6 +7247,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "4. Viewer’s Choice — updates",
     "excerpt": "4. Viewer’s Choice — updates",
+    "textStart": 1051,
+    "textEnd": 1079,
     "translation": "4. 《Viewer’s Choice》最新消息。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -6648,7 +7284,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 章節標題／較後確認",
         "status": "只作指路",
-        "sourceStart": 844
+        "sourceStart": 844,
+        "textStart": 1051,
+        "textEnd": 1079
       }
     ],
     "legacyKeys": [
@@ -6663,6 +7301,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "a)I’m delighted to announce that Mary Steward has confirmed her availability for Viewer’s Choice!",
     "excerpt": "a)I’m delighted to announce that Mary Steward has confirmed her availability for Viewer’s Choice!",
+    "textStart": 1079,
+    "textEnd": 1176,
     "translation": "（1）「a）」。 （2）我很高興宣布， （3）Mary Steward 已經確認。 （4）她有時間參與。 （5）參與《Viewer’s Choice》！",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -6702,7 +7342,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 清單標籤／第一項更新",
         "status": "不寫入答案",
-        "sourceStart": 865
+        "sourceStart": 865,
+        "textStart": 1079,
+        "textEnd": 1081
       },
       {
         "id": "df-p8-im-delighted-to-announce-that",
@@ -6710,7 +7352,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 宣傳語氣／正式公布",
         "status": "只控制語氣／格式",
-        "sourceStart": 866
+        "sourceStart": 866,
+        "textStart": 1081,
+        "textEnd": 1111
       },
       {
         "id": "df-p8-mary-steward-has-confirmed",
@@ -6718,7 +7362,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 最終確認／解除先前條件",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 891
+        "sourceStart": 891,
+        "textStart": 1112,
+        "textEnd": 1138
       },
       {
         "id": "df-p8-her-availability",
@@ -6726,7 +7372,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 最終確認／可參與節目",
         "status": "只保留結論",
-        "sourceStart": 914
+        "sourceStart": 914,
+        "textStart": 1139,
+        "textEnd": 1155
       },
       {
         "id": "df-p8-for-viewers-choice",
@@ -6734,7 +7382,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／節目歸屬",
         "status": "合併寫入",
-        "sourceStart": 929
+        "sourceStart": 929,
+        "textStart": 1156,
+        "textEnd": 1176
       }
     ],
     "legacyKeys": [
@@ -6753,6 +7403,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "b)More exciting news: our Big Prize — the finished dish — will be delivered by the food delivery company FlyingFood using a drone.",
     "excerpt": "b)More exciting news: our Big Prize — the finished dish — will be delivered by the food delivery company FlyingFood using a drone.",
+    "textStart": 1176,
+    "textEnd": 1306,
     "translation": "（1）「b）」。 （2）還有更令人期待的消息： （3）我們的大獎。 （4）完成的菜式。 （5）將會送遞。 （6）由送餐公司 FlyingFood 負責。 （7）使用無人機送遞。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -6794,7 +7446,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 清單標籤／第二項更新",
         "status": "不寫入答案",
-        "sourceStart": 945
+        "sourceStart": 945,
+        "textStart": 1176,
+        "textEnd": 1178
       },
       {
         "id": "df-p8-more-exciting-news",
@@ -6802,7 +7456,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 宣傳語氣／送遞亮點引子",
         "status": "只控制語氣／格式",
-        "sourceStart": 946
+        "sourceStart": 946,
+        "textStart": 1178,
+        "textEnd": 1197
       },
       {
         "id": "df-p8-our-big-prize",
@@ -6810,7 +7466,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／獎品定位",
         "status": "合併寫入",
-        "sourceStart": 962
+        "sourceStart": 962,
+        "textStart": 1198,
+        "textEnd": 1211
       },
       {
         "id": "df-p8-the-finished-dish",
@@ -6818,7 +7476,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／獎品內容",
         "status": "合併寫入",
-        "sourceStart": 973
+        "sourceStart": 973,
+        "textStart": 1214,
+        "textEnd": 1231
       },
       {
         "id": "df-p8-will-be-delivered",
@@ -6826,7 +7486,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 最終安排／獎品送達",
         "status": "合併寫入",
-        "sourceStart": 988
+        "sourceStart": 988,
+        "textStart": 1234,
+        "textEnd": 1251
       },
       {
         "id": "df-p8-by-the-food-delivery-company-flyingfood",
@@ -6834,7 +7496,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／送遞公司",
         "status": "合併寫入",
-        "sourceStart": 1003
+        "sourceStart": 1003,
+        "textStart": 1252,
+        "textEnd": 1291
       },
       {
         "id": "df-p8-using-a-drone",
@@ -6842,7 +7506,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／創新送遞工具",
         "status": "合併寫入",
-        "sourceStart": 1037
+        "sourceStart": 1037,
+        "textStart": 1292,
+        "textEnd": 1306
       }
     ],
     "legacyKeys": [
@@ -6863,6 +7529,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Cutting edge technology!",
     "excerpt": "Cutting edge technology!",
+    "textStart": 1307,
+    "textEnd": 1331,
     "translation": "尖端科技！",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -6898,7 +7566,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 宣傳評價／無人機特色",
         "status": "只保留結論",
-        "sourceStart": 1048
+        "sourceStart": 1048,
+        "textStart": 1307,
+        "textEnd": 1331
       }
     ],
     "legacyKeys": [
@@ -6913,6 +7583,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "c)We’ve agreed that the main choice in Episode 1 will be between apple and blueberry filling.",
     "excerpt": "c)We’ve agreed that the main choice in Episode 1 will be between apple and blueberry filling.",
+    "textStart": 1331,
+    "textEnd": 1424,
     "translation": "（1）「c）」。 （2）我們已經同意， （3）第一集的主要選擇。 （4）會在蘋果餡和藍莓餡之間作選擇。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -6951,7 +7623,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 清單標籤／第三項更新",
         "status": "不寫入答案",
-        "sourceStart": 1069
+        "sourceStart": 1069,
+        "textStart": 1331,
+        "textEnd": 1333
       },
       {
         "id": "df-p8-weve-agreed-that",
@@ -6959,7 +7633,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 證據狀態／首集選項已定",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1070
+        "sourceStart": 1070,
+        "textStart": 1333,
+        "textEnd": 1350
       },
       {
         "id": "df-p8-the-main-choice-in-episode-1",
@@ -6967,7 +7643,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／首集互動焦點",
         "status": "合併寫入",
-        "sourceStart": 1084
+        "sourceStart": 1084,
+        "textStart": 1351,
+        "textEnd": 1379
       },
       {
         "id": "df-p8-will-be-between-apple-and-blueberry-filling",
@@ -6975,7 +7653,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 直接可用／兩個首集選項",
         "status": "合併寫入",
-        "sourceStart": 1107
+        "sourceStart": 1107,
+        "textStart": 1380,
+        "textEnd": 1424
       }
     ],
     "legacyKeys": [
@@ -6993,6 +7673,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Yum!",
     "excerpt": "Yum!",
+    "textStart": 1425,
+    "textEnd": 1429,
     "translation": "真美味！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -7028,7 +7710,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 感嘆語／飲食宣傳語氣",
         "status": "不寫入答案",
-        "sourceStart": 1144
+        "sourceStart": 1144,
+        "textStart": 1425,
+        "textEnd": 1429
       }
     ],
     "legacyKeys": [
@@ -7043,6 +7727,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "We should mention this in any promotional materials.",
     "excerpt": "We should mention this in any promotional materials.",
+    "textStart": 1430,
+    "textEnd": 1482,
     "translation": "（1）我們應該提及這項安排。 （2）在所有宣傳材料中。",
     "t": 3,
     "typeLabel": "3 Task C 直接可用",
@@ -7079,7 +7765,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 必寫要求／首集選項",
         "status": "只保留結論",
-        "sourceStart": 1147
+        "sourceStart": 1147,
+        "textStart": 1430,
+        "textEnd": 1452
       },
       {
         "id": "df-p8-in-any-promotional-materials",
@@ -7087,7 +7775,9 @@ const sourceUnits23 = [
         "t": 3,
         "typeLabel": "3 Task 10 格式歸屬／宣傳內容",
         "status": "只控制語氣／格式",
-        "sourceStart": 1166
+        "sourceStart": 1166,
+        "textStart": 1453,
+        "textEnd": 1482
       }
     ],
     "legacyKeys": [
@@ -7103,6 +7793,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Keep up the good work and Bon Appetit!",
     "excerpt": "Keep up the good work and Bon Appetit!",
+    "textStart": 1482,
+    "textEnd": 1520,
     "translation": "（1）請繼續努力。 （2）並祝大家用餐愉快！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -7139,7 +7831,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 內部鼓勵／電郵結語",
         "status": "不寫入答案",
-        "sourceStart": 1191
+        "sourceStart": 1191,
+        "textStart": 1482,
+        "textEnd": 1503
       },
       {
         "id": "df-p8-and-bon-appetit",
@@ -7147,7 +7841,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 主題式結語／飲食用語",
         "status": "不寫入答案",
-        "sourceStart": 1208
+        "sourceStart": 1208,
+        "textStart": 1504,
+        "textEnd": 1520
       }
     ],
     "legacyKeys": [
@@ -7163,6 +7859,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Dante Cruz",
     "excerpt": "Dante Cruz",
+    "textStart": 1520,
+    "textEnd": 1530,
     "translation": "Dante Cruz。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -7199,7 +7897,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 來源署名／寄件人",
         "status": "不寫入答案",
-        "sourceStart": 1221
+        "sourceStart": 1221,
+        "textStart": 1520,
+        "textEnd": 1530
       }
     ],
     "legacyKeys": [
@@ -7217,6 +7917,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Corporate Training Intranet page",
     "excerpt": "Corporate Training Intranet page",
+    "textStart": 6,
+    "textEnd": 38,
     "translation": "公司培訓內聯網頁面。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -7252,7 +7954,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 來源標題／可供選擇的課程目錄",
         "status": "只作指路",
-        "sourceStart": 6
+        "sourceStart": 6,
+        "textStart": 6,
+        "textEnd": 38
       }
     ],
     "legacyKeys": [
@@ -7267,6 +7971,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Course Provider:Pinafore Solutions",
     "excerpt": "Course Provider:Pinafore Solutions",
+    "textStart": 38,
+    "textEnd": 72,
     "translation": "（1）課程供應機構： （2）Pinafore Solutions。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -7303,7 +8009,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 欄目標籤／機構名稱指路",
         "status": "只作指路",
-        "sourceStart": 35
+        "sourceStart": 35,
+        "textStart": 38,
+        "textEnd": 54
       },
       {
         "id": "df-p9-pinafore-solutions",
@@ -7311,7 +8019,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／課程供應機構",
         "status": "合併寫入",
-        "sourceStart": 49
+        "sourceStart": 49,
+        "textStart": 54,
+        "textEnd": 72
       }
     ],
     "legacyKeys": [
@@ -7327,6 +8037,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Life-Proof Professional Chef Training",
     "excerpt": "Life-Proof Professional Chef Training",
+    "textStart": 72,
+    "textEnd": 109,
     "translation": "保障生命的專業廚師培訓。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -7362,7 +8074,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 機構宣傳標語／專業廚師定位",
         "status": "不寫入答案",
-        "sourceStart": 66
+        "sourceStart": 66,
+        "textStart": 72,
+        "textEnd": 109
       }
     ],
     "legacyKeys": [
@@ -7377,6 +8091,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Pinafore Solutions offers training and development programmes for culinary staff.",
     "excerpt": "Pinafore Solutions offers training and development programmes for culinary staff.",
+    "textStart": 109,
+    "textEnd": 190,
     "translation": "（1）Pinafore Solutions 提供培訓及發展課程。 （2）對象是餐飲工作人員。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -7413,7 +8129,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 機構概覽／一般服務",
         "status": "不寫入答案",
-        "sourceStart": 99
+        "sourceStart": 99,
+        "textStart": 109,
+        "textEnd": 170
       },
       {
         "id": "df-p9-for-culinary-staff",
@@ -7421,7 +8139,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 適用性線索／機構原有對象",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 154
+        "sourceStart": 154,
+        "textStart": 171,
+        "textEnd": 190
       }
     ],
     "legacyKeys": [
@@ -7437,6 +8157,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Available courses",
     "excerpt": "Available courses",
+    "textStart": 190,
+    "textEnd": 207,
     "translation": "可供選擇的課程。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -7473,7 +8195,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 欄目標題／候選清單",
         "status": "只作指路",
-        "sourceStart": 170
+        "sourceStart": 170,
+        "textStart": 190,
+        "textEnd": 207
       }
     ],
     "legacyKeys": [
@@ -7491,6 +8215,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "1. Advanced Fire Safety",
     "excerpt": "1. Advanced Fire Safety",
+    "textStart": 207,
+    "textEnd": 230,
     "translation": "1. 高階消防安全。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -7526,7 +8252,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選課程／其後淘汰",
         "status": "不寫入答案",
-        "sourceStart": 186
+        "sourceStart": 186,
+        "textStart": 207,
+        "textEnd": 230
       }
     ],
     "legacyKeys": [
@@ -7541,6 +8269,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "This course will help develop and manage your staff in the realm of fire safety.",
     "excerpt": "This course will help develop and manage your staff in the realm of fire safety.",
+    "textStart": 230,
+    "textEnd": 310,
     "translation": "（1）這門課有助培訓和管理你的員工。 （2）範疇是消防安全。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -7577,7 +8307,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／管理層取向",
         "status": "不寫入答案",
-        "sourceStart": 205
+        "sourceStart": 205,
+        "textStart": 230,
+        "textEnd": 281
       },
       {
         "id": "df-p9-in-the-realm-of-fire-safety",
@@ -7585,7 +8317,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選相關性／主題符合",
         "status": "不寫入答案",
-        "sourceStart": 248
+        "sourceStart": 248,
+        "textStart": 282,
+        "textEnd": 310
       }
     ],
     "legacyKeys": [
@@ -7601,6 +8335,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "We include helpful guidance on how to develop a fire plan as well as the important things to consider when training fire marshals.",
     "excerpt": "We include helpful guidance on how to develop a fire plan as well as the important things to consider when training fire marshals.",
+    "textStart": 311,
+    "textEnd": 441,
     "translation": "（1）課程會指導學員制訂消防計劃。 （2）並講解需要考慮的重要事項， （3）在培訓防火員時。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -7638,7 +8374,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／規劃職能",
         "status": "不寫入答案",
-        "sourceStart": 270
+        "sourceStart": 270,
+        "textStart": 311,
+        "textEnd": 368
       },
       {
         "id": "df-p9-as-well-as-the-important-things-to-consider",
@@ -7646,7 +8384,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 課程文案連接／內容引子",
         "status": "不寫入答案",
-        "sourceStart": 317
+        "sourceStart": 317,
+        "textStart": 369,
+        "textEnd": 412
       },
       {
         "id": "df-p9-when-training-fire-marshals",
@@ -7654,7 +8394,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／專責人員取向",
         "status": "不寫入答案",
-        "sourceStart": 353
+        "sourceStart": 353,
+        "textStart": 413,
+        "textEnd": 441
       }
     ],
     "legacyKeys": [
@@ -7671,6 +8413,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Finally, we’ve got you covered in maintaining those all-important emergency routes that could be vital in the survival of you and your employees.",
     "excerpt": "Finally, we’ve got you covered in maintaining those all-important emergency routes that could be vital in the survival of you and your employees.",
+    "textStart": 442,
+    "textEnd": 587,
     "translation": "（1）最後， （2）課程亦會全面協助你。 （3）包括維持重要的緊急逃生路線。 （4）這些路線對你和員工在事故中逃生十分重要。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -7709,7 +8453,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 課程文案連接／最後一項內容",
         "status": "不寫入答案",
-        "sourceStart": 377
+        "sourceStart": 377,
+        "textStart": 442,
+        "textEnd": 450
       },
       {
         "id": "df-p9-weve-got-you-covered",
@@ -7717,7 +8463,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 廣告語／課程保證",
         "status": "不寫入答案",
-        "sourceStart": 384
+        "sourceStart": 384,
+        "textStart": 451,
+        "textEnd": 472
       },
       {
         "id": "df-p9-in-maintaining-those-all-important-emergency-routes",
@@ -7725,7 +8473,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選相關內容／逃生路線管理",
         "status": "不寫入答案",
-        "sourceStart": 401
+        "sourceStart": 401,
+        "textStart": 473,
+        "textEnd": 524
       },
       {
         "id": "df-p9-that-could-be-vital-in-the-survival-of-you-and-your-employees",
@@ -7733,7 +8483,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選理由／逃生重要性",
         "status": "不寫入答案",
-        "sourceStart": 446
+        "sourceStart": 446,
+        "textStart": 525,
+        "textEnd": 587
       }
     ],
     "legacyKeys": [
@@ -7751,6 +8503,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Sign up today!",
     "excerpt": "Sign up today!",
+    "textStart": 588,
+    "textEnd": 602,
     "translation": "今天就報名！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -7786,7 +8540,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 廣告號召／課程推銷",
         "status": "不寫入答案",
-        "sourceStart": 496
+        "sourceStart": 496,
+        "textStart": 588,
+        "textEnd": 602
       }
     ],
     "legacyKeys": [
@@ -7801,6 +8557,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "2. Hazard Awareness",
     "excerpt": "2. Hazard Awareness",
+    "textStart": 602,
+    "textEnd": 621,
     "translation": "2. 危險意識。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -7836,7 +8594,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／推薦消防課程",
         "status": "獨立寫入",
-        "sourceStart": 507
+        "sourceStart": 507,
+        "textStart": 602,
+        "textEnd": 621
       }
     ],
     "legacyKeys": [
@@ -7851,6 +8611,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The kitchen is full of fire hazards and dangers.",
     "excerpt": "The kitchen is full of fire hazards and dangers.",
+    "textStart": 621,
+    "textEnd": 669,
     "translation": "廚房內有很多火警隱患和危險。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -7886,7 +8648,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／推薦背景",
         "status": "合併寫入",
-        "sourceStart": 523
+        "sourceStart": 523,
+        "textStart": 621,
+        "textEnd": 669
       }
     ],
     "legacyKeys": [
@@ -7901,6 +8665,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Can you recognise them all?",
     "excerpt": "Can you recognise them all?",
+    "textStart": 670,
+    "textEnd": 697,
     "translation": "你能辨認所有這些危險嗎？",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -7936,7 +8702,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 修辭問題／危險辨識需要",
         "status": "只保留結論",
-        "sourceStart": 562
+        "sourceStart": 562,
+        "textStart": 670,
+        "textEnd": 697
       }
     ],
     "legacyKeys": [
@@ -7951,6 +8719,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "A professional chef needs all the tricks of the trade to keep everyone safe.",
     "excerpt": "A professional chef needs all the tricks of the trade to keep everyone safe.",
+    "textStart": 698,
+    "textEnd": 774,
     "translation": "（1）專業廚師需要掌握各種實用技巧。 （2）以保障所有人的安全。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -7987,7 +8757,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 廣告定位／廚師語氣",
         "status": "不寫入答案",
-        "sourceStart": 584
+        "sourceStart": 584,
+        "textStart": 698,
+        "textEnd": 751
       },
       {
         "id": "df-p9-to-keep-everyone-safe",
@@ -7995,7 +8767,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／共同好處",
         "status": "合併寫入",
-        "sourceStart": 628
+        "sourceStart": 628,
+        "textStart": 752,
+        "textEnd": 774
       }
     ],
     "legacyKeys": [
@@ -8011,6 +8785,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "This course starts with how to use a fire extinguisher and moves on to how to keep fire exits clear — a must for the next culinary genius!",
     "excerpt": "This course starts with how to use a fire extinguisher and moves on to how to keep fire exits clear — a must for the next culinary genius!",
+    "textStart": 775,
+    "textEnd": 913,
     "translation": "（1）課程先教授如何使用滅火筒。 （2）其後教授如何保持消防出口暢通。 （3）是未來烹飪天才必修的課程！",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8048,7 +8824,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／實用消防技能",
         "status": "合併寫入",
-        "sourceStart": 646
+        "sourceStart": 646,
+        "textStart": 775,
+        "textEnd": 829
       },
       {
         "id": "df-p9-and-moves-on-to-how-to-keep-fire-exits-clear",
@@ -8056,7 +8834,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／逃生安全技能",
         "status": "合併寫入",
-        "sourceStart": 691
+        "sourceStart": 691,
+        "textStart": 830,
+        "textEnd": 874
       },
       {
         "id": "df-p9-a-must-for-the-next-culinary-genius",
@@ -8064,7 +8844,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 廣告誇張／廚師導向",
         "status": "不寫入答案",
-        "sourceStart": 726
+        "sourceStart": 726,
+        "textStart": 877,
+        "textEnd": 913
       }
     ],
     "legacyKeys": [
@@ -8081,6 +8863,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "3. Food Hygiene Basics",
     "excerpt": "3. Food Hygiene Basics",
+    "textStart": 913,
+    "textEnd": 935,
     "translation": "3. 食物衛生基礎。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8116,7 +8900,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選課程／因認可問題淘汰",
         "status": "不寫入答案",
-        "sourceStart": 755
+        "sourceStart": 755,
+        "textStart": 913,
+        "textEnd": 935
       }
     ],
     "legacyKeys": [
@@ -8131,6 +8917,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Our most popular course: see how to handle raw food and cook at a safe temperature.",
     "excerpt": "Our most popular course: see how to handle raw food and cook at a safe temperature.",
+    "textStart": 935,
+    "textEnd": 1018,
     "translation": "（1）我們最受歡迎的課程： （2）學習如何處理生食。 （3）並以安全溫度烹調。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8168,7 +8956,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 人氣資料／不能取代資格",
         "status": "不寫入答案",
-        "sourceStart": 773
+        "sourceStart": 773,
+        "textStart": 935,
+        "textEnd": 959
       },
       {
         "id": "df-p9-see-how-to-handle-raw-food",
@@ -8176,7 +8966,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選相關內容／食物衛生",
         "status": "不寫入答案",
-        "sourceStart": 793
+        "sourceStart": 793,
+        "textStart": 960,
+        "textEnd": 986
       },
       {
         "id": "df-p9-and-cook-at-a-safe-temperature",
@@ -8184,7 +8976,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選相關內容／安全溫度",
         "status": "不寫入答案",
-        "sourceStart": 814
+        "sourceStart": 814,
+        "textStart": 987,
+        "textEnd": 1018
       }
     ],
     "legacyKeys": [
@@ -8201,6 +8995,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "AFH approval pending!",
     "excerpt": "AFH approval pending!",
+    "textStart": 1019,
+    "textEnd": 1040,
     "translation": "AFH 認可仍在審批中！",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8236,7 +9032,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰條件／機構錯誤且尚未批准",
         "status": "不寫入答案",
-        "sourceStart": 839
+        "sourceStart": 839,
+        "textStart": 1019,
+        "textEnd": 1040
       }
     ],
     "legacyKeys": [
@@ -8251,6 +9049,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Course Provider:The Grill Gurus",
     "excerpt": "Course Provider:The Grill Gurus",
+    "textStart": 1040,
+    "textEnd": 1071,
     "translation": "（1）課程供應機構： （2）The Grill Gurus。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8287,7 +9087,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 欄目標籤／第二間機構",
         "status": "只作指路",
-        "sourceStart": 857
+        "sourceStart": 857,
+        "textStart": 1040,
+        "textEnd": 1056
       },
       {
         "id": "df-p9-the-grill-gurus",
@@ -8295,7 +9097,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／食物衛生課程供應機構",
         "status": "合併寫入",
-        "sourceStart": 871
+        "sourceStart": 871,
+        "textStart": 1056,
+        "textEnd": 1071
       }
     ],
     "legacyKeys": [
@@ -8311,6 +9115,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Need comprehensive chef training for indoor and outdoor chefs?",
     "excerpt": "Need comprehensive chef training for indoor and outdoor chefs?",
+    "textStart": 1071,
+    "textEnd": 1133,
     "translation": "（1）需要全面的廚師培訓嗎？ （2）對象包括室內及戶外廚師。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8347,7 +9153,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 廣告問題／機構服務",
         "status": "不寫入答案",
-        "sourceStart": 884
+        "sourceStart": 884,
+        "textStart": 1071,
+        "textEnd": 1103
       },
       {
         "id": "df-p9-for-indoor-and-outdoor-chefs",
@@ -8355,7 +9163,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 適用性線索／兩種工作環境",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 913
+        "sourceStart": 913,
+        "textStart": 1104,
+        "textEnd": 1133
       }
     ],
     "legacyKeys": [
@@ -8371,6 +9181,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The Grill Gurus can help!",
     "excerpt": "The Grill Gurus can help!",
+    "textStart": 1134,
+    "textEnd": 1159,
     "translation": "The Grill Gurus 可以幫助你！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -8406,7 +9218,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 廣告承諾／機構推銷",
         "status": "不寫入答案",
-        "sourceStart": 937
+        "sourceStart": 937,
+        "textStart": 1134,
+        "textEnd": 1159
       }
     ],
     "legacyKeys": [
@@ -8421,6 +9235,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Rest assured that your kitchen staff will know how to cook safely for happy kitchens, campfires and barbeques!",
     "excerpt": "Rest assured that your kitchen staff will know how to cook safely for happy kitchens, campfires and barbeques!",
+    "textStart": 1160,
+    "textEnd": 1270,
     "translation": "（1）你的廚房員工將學懂安全烹飪。 （2）適用於廚房、營火和燒烤場合！",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8457,7 +9273,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選好處／安全烹飪",
         "status": "只保留結論",
-        "sourceStart": 957
+        "sourceStart": 957,
+        "textStart": 1160,
+        "textEnd": 1225
       },
       {
         "id": "df-p9-for-happy-kitchens-campfires-and-barbeques",
@@ -8465,7 +9283,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 適用性線索／室內外範圍",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1011
+        "sourceStart": 1011,
+        "textStart": 1226,
+        "textEnd": 1270
       }
     ],
     "legacyKeys": [
@@ -8481,6 +9301,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "We run training sessions for the modern adventurous chef.",
     "excerpt": "We run training sessions for the modern adventurous chef.",
+    "textStart": 1270,
+    "textEnd": 1327,
     "translation": "（1）我們舉辦培訓課程。 （2）對象是現代而勇於嘗試的廚師。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -8517,7 +9339,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 機構概覽／一般服務",
         "status": "不寫入答案",
-        "sourceStart": 1048
+        "sourceStart": 1048,
+        "textStart": 1270,
+        "textEnd": 1294
       },
       {
         "id": "df-p9-for-the-modern-adventurous-chef",
@@ -8525,7 +9349,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 廣告定位／廚師形象",
         "status": "不寫入答案",
-        "sourceStart": 1069
+        "sourceStart": 1069,
+        "textStart": 1295,
+        "textEnd": 1327
       }
     ],
     "legacyKeys": [
@@ -8541,6 +9367,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "All instructors are HAB approved.",
     "excerpt": "All instructors are HAB approved.",
+    "textStart": 1328,
+    "textEnd": 1361,
     "translation": "所有導師均獲 HAB 認可。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8576,7 +9404,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／必要資格已符合",
         "status": "合併寫入",
-        "sourceStart": 1096
+        "sourceStart": 1096,
+        "textStart": 1328,
+        "textEnd": 1361
       }
     ],
     "legacyKeys": [
@@ -8591,6 +9421,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Courses",
     "excerpt": "Courses",
+    "textStart": 1361,
+    "textEnd": 1368,
     "translation": "課程。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -8626,7 +9458,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 欄目標題／兩門候選",
         "status": "只作指路",
-        "sourceStart": 1124
+        "sourceStart": 1124,
+        "textStart": 1361,
+        "textEnd": 1368
       }
     ],
     "legacyKeys": [
@@ -8641,6 +9475,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "A: The Chef’s Special",
     "excerpt": "A: The Chef’s Special",
+    "textStart": 1368,
+    "textEnd": 1389,
     "translation": "A：《The Chef’s Special》。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8676,7 +9512,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／推薦食物衛生課程",
         "status": "獨立寫入",
-        "sourceStart": 1131
+        "sourceStart": 1131,
+        "textStart": 1368,
+        "textEnd": 1389
       }
     ],
     "legacyKeys": [
@@ -8691,6 +9529,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The ultimate food safety guide for adventurous chefs, including “Food Safety 101”: from the test kitchen to the plate™.",
     "excerpt": "The ultimate food safety guide for adventurous chefs, including “Food Safety 101”: from the test kitchen to the plate™.",
+    "textStart": 1389,
+    "textEnd": 1508,
     "translation": "（1）全面的食物安全指南。 （2）供勇於嘗試的廚師修讀， （3）內容包括『Food Safety 101』。 （4）由測試廚房一直涵蓋至上菜。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8729,7 +9569,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 廣告概括／食物安全定位",
         "status": "只保留結論",
-        "sourceStart": 1147
+        "sourceStart": 1147,
+        "textStart": 1389,
+        "textEnd": 1419
       },
       {
         "id": "df-p9-for-adventurous-chefs",
@@ -8737,7 +9579,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 廣告對象／非核心限制",
         "status": "不寫入答案",
-        "sourceStart": 1173
+        "sourceStart": 1173,
+        "textStart": 1420,
+        "textEnd": 1442
       },
       {
         "id": "df-p9-including-food-safety-101",
@@ -8745,7 +9589,10 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援資料／基礎安全單元",
         "status": "合併寫入",
-        "sourceStart": 1192
+        "sourceStart": 1192,
+        "textStart": 1443,
+        "textEnd": 1470,
+        "paperText": "including “Food Safety 101”"
       },
       {
         "id": "df-p9-from-the-test-kitchen-to-the-platetm",
@@ -8753,7 +9600,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援資料／完整食物流程",
         "status": "合併寫入",
-        "sourceStart": 1214
+        "sourceStart": 1214,
+        "textStart": 1472,
+        "textEnd": 1508
       }
     ],
     "legacyKeys": [
@@ -8771,6 +9620,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "“Keep it separate, stupid!” is our tongue-in-cheek guide to avoiding cross-contamination in the kitchen, while “Burn those bugs” explains the importance of safe cooking temperatures.",
     "excerpt": "“Keep it separate, stupid!” is our tongue-in-cheek guide to avoiding cross-contamination in the kitchen, while “Burn those bugs” explains the importance of safe cooking temperatures.",
+    "textStart": 1509,
+    "textEnd": 1691,
     "translation": "（1）『把食物分開，別犯傻！』 （2）是我們以幽默方式編寫的指南。 （3）內容教授如何避免廚房內的交叉污染， （4）而『消滅細菌』單元， （5）講解安全烹調溫度的重要性。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8810,7 +9661,10 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 單元口號／交叉污染指路",
         "status": "只保留結論",
-        "sourceStart": 1244
+        "sourceStart": 1242,
+        "textStart": 1509,
+        "textEnd": 1536,
+        "paperText": "“Keep it separate, stupid!”"
       },
       {
         "id": "df-p9-is-our-tongue-in-cheek-guide",
@@ -8818,7 +9672,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 語氣說明／幽默包裝",
         "status": "不寫入答案",
-        "sourceStart": 1264
+        "sourceStart": 1262,
+        "textStart": 1537,
+        "textEnd": 1565
       },
       {
         "id": "df-p9-to-avoiding-cross-contamination-in-the-kitchen",
@@ -8826,7 +9682,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／食物衛生技能",
         "status": "合併寫入",
-        "sourceStart": 1287
+        "sourceStart": 1285,
+        "textStart": 1566,
+        "textEnd": 1613
       },
       {
         "id": "df-p9-while-burn-those-bugs",
@@ -8834,7 +9692,10 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 單元口號／安全溫度指路",
         "status": "只保留結論",
-        "sourceStart": 1327
+        "sourceStart": 1325,
+        "textStart": 1614,
+        "textEnd": 1637,
+        "paperText": "while “Burn those bugs”"
       },
       {
         "id": "df-p9-explains-the-importance-of-safe-cooking-temperatures",
@@ -8842,7 +9703,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／食物衛生技能",
         "status": "合併寫入",
-        "sourceStart": 1345
+        "sourceStart": 1343,
+        "textStart": 1638,
+        "textEnd": 1691
       }
     ],
     "legacyKeys": [
@@ -8861,6 +9724,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "B: The Fire Chef’s Manual",
     "excerpt": "B: The Fire Chef’s Manual",
+    "textStart": 1691,
+    "textEnd": 1716,
     "translation": "B：《The Fire Chef’s Manual》。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8896,7 +9761,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選課程／戶外取向而淘汰",
         "status": "不寫入答案",
-        "sourceStart": 1391
+        "sourceStart": 1389,
+        "textStart": 1691,
+        "textEnd": 1716
       }
     ],
     "legacyKeys": [
@@ -8911,6 +9778,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "We cover all the basics to make your alfresco cooking experience as safe as possible.",
     "excerpt": "We cover all the basics to make your alfresco cooking experience as safe as possible.",
+    "textStart": 1716,
+    "textEnd": 1801,
     "translation": "（1）課程涵蓋所有基礎知識。 （2）讓戶外烹飪過程盡量安全。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -8947,7 +9816,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 廣告概括／未指明內容",
         "status": "不寫入答案",
-        "sourceStart": 1410
+        "sourceStart": 1408,
+        "textStart": 1716,
+        "textEnd": 1739
       },
       {
         "id": "df-p9-to-make-your-alfresco-cooking-experience-as-safe-as-possible",
@@ -8955,7 +9826,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／戶外烹飪限定",
         "status": "不寫入答案",
-        "sourceStart": 1429
+        "sourceStart": 1427,
+        "textStart": 1740,
+        "textEnd": 1801
       }
     ],
     "legacyKeys": [
@@ -8971,6 +9844,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Learn how to light a campfire safely, then we’ll get you ready to use a fire extinguisher when things go wrong.",
     "excerpt": "Learn how to light a campfire safely, then we’ll get you ready to use a fire extinguisher when things go wrong.",
+    "textStart": 1802,
+    "textEnd": 1913,
     "translation": "（1）學習如何安全點燃營火， （2）其後教授使用滅火筒。 （3）在發生事故時使用。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -9008,7 +9883,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／營火技能",
         "status": "不寫入答案",
-        "sourceStart": 1480
+        "sourceStart": 1478,
+        "textStart": 1802,
+        "textEnd": 1839
       },
       {
         "id": "df-p9-then-well-get-you-ready-to-use-a-fire-extinguisher",
@@ -9016,7 +9893,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選相關內容／滅火筒",
         "status": "不寫入答案",
-        "sourceStart": 1510
+        "sourceStart": 1508,
+        "textStart": 1840,
+        "textEnd": 1891
       },
       {
         "id": "df-p9-when-things-go-wrong",
@@ -9024,7 +9903,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 情境補充／緊急應用",
         "status": "不寫入答案",
-        "sourceStart": 1551
+        "sourceStart": 1549,
+        "textStart": 1892,
+        "textEnd": 1913
       }
     ],
     "legacyKeys": [
@@ -9041,6 +9922,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Putting out an oil fire is something that’s more difficult than it looks: we’ll guide you through the tricky process.",
     "excerpt": "Putting out an oil fire is something that’s more difficult than it looks: we’ll guide you through the tricky process.",
+    "textStart": 1914,
+    "textEnd": 2031,
     "translation": "（1）撲滅油火， （2）比表面看來更難處理： （3）課程會逐步指導這個複雜過程。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -9078,7 +9961,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選內容／特定火警",
         "status": "不寫入答案",
-        "sourceStart": 1568
+        "sourceStart": 1566,
+        "textStart": 1914,
+        "textEnd": 1937
       },
       {
         "id": "df-p9-is-something-thats-more-difficult-than-it-looks",
@@ -9086,7 +9971,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 難度評價／油火背景",
         "status": "不寫入答案",
-        "sourceStart": 1587
+        "sourceStart": 1585,
+        "textStart": 1938,
+        "textEnd": 1987
       },
       {
         "id": "df-p9-well-guide-you-through-the-tricky-process",
@@ -9094,7 +9981,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 廣告承諾／教學方式",
         "status": "不寫入答案",
-        "sourceStart": 1627
+        "sourceStart": 1625,
+        "textStart": 1988,
+        "textEnd": 2031
       }
     ],
     "legacyKeys": [
@@ -9111,6 +10000,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Trust us to make sure only the food gets burnt™.",
     "excerpt": "Trust us to make sure only the food gets burnt™.",
+    "textStart": 2032,
+    "textEnd": 2080,
     "translation": "（1）相信我們。 （2）確保只有食物會燒焦。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -9147,7 +10038,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 廣告號召／信任訴求",
         "status": "不寫入答案",
-        "sourceStart": 1662
+        "sourceStart": 1660,
+        "textStart": 2032,
+        "textEnd": 2040
       },
       {
         "id": "df-p9-to-make-sure-only-the-food-gets-burnttm",
@@ -9155,7 +10048,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 廣告口號／消防雙關",
         "status": "不寫入答案",
-        "sourceStart": 1669
+        "sourceStart": 1667,
+        "textStart": 2041,
+        "textEnd": 2080
       }
     ],
     "legacyKeys": [
@@ -9171,6 +10066,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Course Provider:PR Productions",
     "excerpt": "Course Provider:PR Productions",
+    "textStart": 2080,
+    "textEnd": 2110,
     "translation": "（1）課程供應機構： （2）PR Productions。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -9207,7 +10104,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 欄目標籤／第三間機構",
         "status": "只作指路",
-        "sourceStart": 1701
+        "sourceStart": 1697,
+        "textStart": 2080,
+        "textEnd": 2096
       },
       {
         "id": "df-p9-pr-productions",
@@ -9215,7 +10114,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／溝通課程供應機構",
         "status": "合併寫入",
-        "sourceStart": 1715
+        "sourceStart": 1711,
+        "textStart": 2096,
+        "textEnd": 2110
       }
     ],
     "legacyKeys": [
@@ -9231,6 +10132,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Perfecting Dreams for Online Creators",
     "excerpt": "Perfecting Dreams for Online Creators",
+    "textStart": 2110,
+    "textEnd": 2147,
     "translation": "協助網上創作者實現理想。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -9266,7 +10169,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 機構標語／網上創作定位",
         "status": "不寫入答案",
-        "sourceStart": 1728
+        "sourceStart": 1724,
+        "textStart": 2110,
+        "textEnd": 2147
       }
     ],
     "legacyKeys": [
@@ -9281,6 +10186,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Let PR Productions pave your path to personal perfection!",
     "excerpt": "Let PR Productions pave your path to personal perfection!",
+    "textStart": 2147,
+    "textEnd": 2204,
     "translation": "讓 PR Productions 帶你走向更完善的自己！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -9316,7 +10223,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 廣告口號／個人成長推銷",
         "status": "不寫入答案",
-        "sourceStart": 1761
+        "sourceStart": 1757,
+        "textStart": 2147,
+        "textEnd": 2204
       }
     ],
     "legacyKeys": [
@@ -9331,6 +10240,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Online booking is now open.",
     "excerpt": "Online booking is now open.",
+    "textStart": 2205,
+    "textEnd": 2232,
     "translation": "網上報名現已開始。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -9366,7 +10277,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 行動資料／報名渠道可用",
         "status": "只保留結論",
-        "sourceStart": 1809
+        "sourceStart": 1805,
+        "textStart": 2205,
+        "textEnd": 2232
       }
     ],
     "legacyKeys": [
@@ -9381,6 +10294,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Each course features 5 hours of Zoom sessions with certified Social Media Influencers!",
     "excerpt": "Each course features 5 hours of Zoom sessions with certified Social Media Influencers!",
+    "textStart": 2233,
+    "textEnd": 2319,
     "translation": "（1）每門課均包括五小時 Zoom 課堂。 （2）由獲認證的社交媒體意見領袖授課！",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -9417,7 +10332,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／共同課程形式與時數",
         "status": "合併寫入",
-        "sourceStart": 1831
+        "sourceStart": 1827,
+        "textStart": 2233,
+        "textEnd": 2278
       },
       {
         "id": "df-p9-with-certified-social-media-influencers",
@@ -9425,7 +10342,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援資料／導師背景",
         "status": "合併寫入",
-        "sourceStart": 1869
+        "sourceStart": 1865,
+        "textStart": 2279,
+        "textEnd": 2319
       }
     ],
     "legacyKeys": [
@@ -9441,6 +10360,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Option 1: Be Your Best!",
     "excerpt": "Option 1: Be Your Best!",
+    "textStart": 2319,
+    "textEnd": 2342,
     "translation": "選項一：《Be Your Best!》。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -9476,7 +10397,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／推薦溝通課程",
         "status": "獨立寫入",
-        "sourceStart": 1904
+        "sourceStart": 1900,
+        "textStart": 2319,
+        "textEnd": 2342
       }
     ],
     "legacyKeys": [
@@ -9491,6 +10414,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "We teach the importance of Crystal Clear Communication™: the art of only saying what you mean and meaning what you say.",
     "excerpt": "We teach the importance of Crystal Clear Communication™: the art of only saying what you mean and meaning what you say.",
+    "textStart": 2342,
+    "textEnd": 2461,
     "translation": "（1）課程講解極清晰溝通的重要性： （2）只說自己真正想表達的意思， （3）並確保所說的話確實反映本意。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -9528,7 +10453,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／核心技能",
         "status": "合併寫入",
-        "sourceStart": 1921
+        "sourceStart": 1917,
+        "textStart": 2342,
+        "textEnd": 2398
       },
       {
         "id": "df-p9-the-art-of-only-saying-what-you-mean",
@@ -9536,7 +10463,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／避免含糊表達",
         "status": "合併寫入",
-        "sourceStart": 1970
+        "sourceStart": 1964,
+        "textStart": 2399,
+        "textEnd": 2435
       },
       {
         "id": "df-p9-and-meaning-what-you-say",
@@ -9544,7 +10473,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／表意一致",
         "status": "合併寫入",
-        "sourceStart": 1999
+        "sourceStart": 1993,
+        "textStart": 2436,
+        "textEnd": 2461
       }
     ],
     "legacyKeys": [
@@ -9561,6 +10492,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "After this course, you’ll be a social media angel, showing your perfect self, all the time!",
     "excerpt": "After this course, you’ll be a social media angel, showing your perfect self, all the time!",
+    "textStart": 2462,
+    "textEnd": 2553,
     "translation": "（1）完成課程後， （2）你會成為社交媒體上的模範， （3）展示最理想的自己， （4）時刻都能做到！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -9599,7 +10532,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 成果引子／課後效果",
         "status": "不寫入答案",
-        "sourceStart": 2019
+        "sourceStart": 2013,
+        "textStart": 2462,
+        "textEnd": 2480
       },
       {
         "id": "df-p9-youll-be-a-social-media-angel",
@@ -9607,7 +10542,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 廣告誇張／網上形象",
         "status": "只保留結論",
-        "sourceStart": 2034
+        "sourceStart": 2028,
+        "textStart": 2481,
+        "textEnd": 2512
       },
       {
         "id": "df-p9-showing-your-perfect-self",
@@ -9615,7 +10552,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 廣告主張／個人形象",
         "status": "不寫入答案",
-        "sourceStart": 2058
+        "sourceStart": 2052,
+        "textStart": 2513,
+        "textEnd": 2539
       },
       {
         "id": "df-p9-all-the-time",
@@ -9623,7 +10562,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 廣告誇張／絕對化結果",
         "status": "不寫入答案",
-        "sourceStart": 2080
+        "sourceStart": 2074,
+        "textStart": 2540,
+        "textEnd": 2553
       }
     ],
     "legacyKeys": [
@@ -9641,6 +10582,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Our previous graduates include stars of stage and screen, CEOs and KOLs.",
     "excerpt": "Our previous graduates include stars of stage and screen, CEOs and KOLs.",
+    "textStart": 2554,
+    "textEnd": 2626,
     "translation": "（1）過往學員包括舞台及影視明星， （2）行政總裁和意見領袖。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -9677,7 +10620,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 社會認受線索／舊生類別",
         "status": "不寫入答案",
-        "sourceStart": 2090
+        "sourceStart": 2084,
+        "textStart": 2554,
+        "textEnd": 2611
       },
       {
         "id": "df-p9-ceos-and-kols",
@@ -9685,7 +10630,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 社會認受線索／舊生類別",
         "status": "不寫入答案",
-        "sourceStart": 2138
+        "sourceStart": 2132,
+        "textStart": 2612,
+        "textEnd": 2626
       }
     ],
     "legacyKeys": [
@@ -9701,6 +10648,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Yoga mums and fitness dads also welcome!",
     "excerpt": "Yoga mums and fitness dads also welcome!",
+    "textStart": 2627,
+    "textEnd": 2667,
     "translation": "做瑜伽的媽媽和健身爸爸也歡迎參加！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -9736,7 +10685,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 廣告對象／刻板化例子",
         "status": "不寫入答案",
-        "sourceStart": 2149
+        "sourceStart": 2143,
+        "textStart": 2627,
+        "textEnd": 2667
       }
     ],
     "legacyKeys": [
@@ -9751,6 +10702,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Option 2: Maximise My Money",
     "excerpt": "Option 2: Maximise My Money",
+    "textStart": 2667,
+    "textEnd": 2694,
     "translation": "選項二：《Maximise My Money》。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -9786,7 +10739,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選課程／目標不合而淘汰",
         "status": "不寫入答案",
-        "sourceStart": 2182
+        "sourceStart": 2176,
+        "textStart": 2667,
+        "textEnd": 2694
       }
     ],
     "legacyKeys": [
@@ -9801,6 +10756,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "How to turn your social media feed into a money-spinner?",
     "excerpt": "How to turn your social media feed into a money-spinner?",
+    "textStart": 2694,
+    "textEnd": 2750,
     "translation": "如何把社交媒體動態變成賺錢工具？",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -9836,7 +10793,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／盈利目的",
         "status": "不寫入答案",
-        "sourceStart": 2204
+        "sourceStart": 2198,
+        "textStart": 2694,
+        "textEnd": 2750
       }
     ],
     "legacyKeys": [
@@ -9851,6 +10810,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "It’s not just about the way you sound, but what your customers can see.",
     "excerpt": "It’s not just about the way you sound, but what your customers can see.",
+    "textStart": 2751,
+    "textEnd": 2822,
     "translation": "（1）重點不只在於你的說話方式， （2）還包括顧客能看到的內容。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -9887,7 +10848,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選內容／聲音表達",
         "status": "不寫入答案",
-        "sourceStart": 2249
+        "sourceStart": 2243,
+        "textStart": 2751,
+        "textEnd": 2789
       },
       {
         "id": "df-p9-but-what-your-customers-can-see",
@@ -9895,7 +10858,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／顧客視覺營銷",
         "status": "不寫入答案",
-        "sourceStart": 2278
+        "sourceStart": 2272,
+        "textStart": 2790,
+        "textEnd": 2822
       }
     ],
     "legacyKeys": [
@@ -9911,6 +10876,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Join this course to write like a millionaire™ and monetise your brand today!",
     "excerpt": "Join this course to write like a millionaire™ and monetise your brand today!",
+    "textStart": 2823,
+    "textEnd": 2899,
     "translation": "（1）參加這門課程， （2）學習像富豪一樣寫作。 （3）並立即把品牌轉化為收入！",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -9949,7 +10916,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 廣告號召／報名",
         "status": "不寫入答案",
-        "sourceStart": 2304
+        "sourceStart": 2298,
+        "textStart": 2823,
+        "textEnd": 2839
       },
       {
         "id": "df-p9-to-write-like-a-millionairetm",
@@ -9957,7 +10926,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 廣告誇張／財富形象",
         "status": "不寫入答案",
-        "sourceStart": 2318
+        "sourceStart": 2312,
+        "textStart": 2840,
+        "textEnd": 2868
       },
       {
         "id": "df-p9-and-monetise-your-brand-today",
@@ -9965,7 +10936,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／品牌變現",
         "status": "不寫入答案",
-        "sourceStart": 2343
+        "sourceStart": 2335,
+        "textStart": 2869,
+        "textEnd": 2899
       }
     ],
     "legacyKeys": [
@@ -9985,6 +10958,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Corporate Training: reviews from previous participants",
     "excerpt": "Corporate Training: reviews from previous participants",
+    "textStart": 6,
+    "textEnd": 60,
     "translation": "公司培訓：過往參加者的評語。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -10020,7 +10995,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 來源標題／個人使用經驗",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 6
+        "sourceStart": 6,
+        "textStart": 6,
+        "textEnd": 60
       }
     ],
     "legacyKeys": [
@@ -10035,6 +11012,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Food Hygiene Basics",
     "excerpt": "Food Hygiene Basics",
+    "textStart": 60,
+    "textEnd": 79,
     "translation": "《Food Hygiene Basics》。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -10070,7 +11049,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選課程評語／最終淘汰",
         "status": "不寫入答案",
-        "sourceStart": 54
+        "sourceStart": 54,
+        "textStart": 60,
+        "textEnd": 79
       }
     ],
     "legacyKeys": [
@@ -10085,6 +11066,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I loved, loved, loved this course.",
     "excerpt": "I loved, loved, loved this course.",
+    "textStart": 79,
+    "textEnd": 113,
     "translation": "我非常喜歡這門課。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -10120,7 +11103,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／高度滿意",
         "status": "不寫入答案",
-        "sourceStart": 71
+        "sourceStart": 71,
+        "textStart": 79,
+        "textEnd": 113
       }
     ],
     "legacyKeys": [
@@ -10135,6 +11120,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "They went through everything, in lots of great detail.",
     "excerpt": "They went through everything, in lots of great detail.",
+    "textStart": 114,
+    "textEnd": 168,
     "translation": "（1）導師講解了各項內容， （2）而且講解得十分詳細。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -10171,7 +11158,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／內容全面",
         "status": "不寫入答案",
-        "sourceStart": 97
+        "sourceStart": 97,
+        "textStart": 114,
+        "textEnd": 143
       },
       {
         "id": "df-p10-in-lots-of-great-detail",
@@ -10179,7 +11168,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／講解深度",
         "status": "不寫入答案",
-        "sourceStart": 122
+        "sourceStart": 122,
+        "textStart": 144,
+        "textEnd": 168
       }
     ],
     "legacyKeys": [
@@ -10195,6 +11186,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "As a newly-trained chef, this is going to be a massive benefit to me.",
     "excerpt": "As a newly-trained chef, this is going to be a massive benefit to me.",
+    "textStart": 169,
+    "textEnd": 238,
     "translation": "（1）作為一名剛完成訓練的廚師， （2）這門課會對我有很大幫助。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -10231,7 +11224,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 評論者背景／新入行廚師",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 141
+        "sourceStart": 141,
+        "textStart": 169,
+        "textEnd": 193
       },
       {
         "id": "df-p10-this-is-going-to-be-a-massive-benefit-to-me",
@@ -10239,7 +11234,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人預期／個別好處",
         "status": "不寫入答案",
-        "sourceStart": 160
+        "sourceStart": 160,
+        "textStart": 194,
+        "textEnd": 238
       }
     ],
     "legacyKeys": [
@@ -10255,6 +11252,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "A bit of a shame that the instructors lost their HAB approval (they’re switching to AFH — the Association of Food Health — next year), but still totally worthwhile as they knew what they were doing.",
     "excerpt": "A bit of a shame that the instructors lost their HAB approval (they’re switching to AFH — the Association of Food Health — next year), but still totally worthwhile as they knew what they were doing.",
+    "textStart": 239,
+    "textEnd": 437,
     "translation": "（1）可惜導師已失去 HAB 認可。 （2）他們正轉用 AFH 認可。 （3）Association of Food Health。 （4）明年。 （5）但評論者仍覺得課程十分值得。 （6）因為評論者認為導師很熟悉課程內容。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -10295,7 +11294,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 決定性淘汰資料／HAB 認可失效",
         "status": "不寫入答案",
-        "sourceStart": 194
+        "sourceStart": 194,
+        "textStart": 239,
+        "textEnd": 300
       },
       {
         "id": "df-p10-theyre-switching-to-afh",
@@ -10303,7 +11304,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰資料／認可機構不同",
         "status": "不寫入答案",
-        "sourceStart": 244
+        "sourceStart": 244,
+        "textStart": 302,
+        "textEnd": 326
       },
       {
         "id": "df-p10-the-association-of-food-health",
@@ -10311,7 +11314,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 縮寫說明／AFH 全名",
         "status": "不寫入答案",
-        "sourceStart": 264
+        "sourceStart": 264,
+        "textStart": 329,
+        "textEnd": 359
       },
       {
         "id": "df-p10-next-year",
@@ -10319,7 +11324,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 時間限制／目前尚未生效",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 290
+        "sourceStart": 290,
+        "textStart": 362,
+        "textEnd": 371
       },
       {
         "id": "df-p10-but-still-totally-worthwhile",
@@ -10327,7 +11334,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／與政策無關",
         "status": "不寫入答案",
-        "sourceStart": 298
+        "sourceStart": 298,
+        "textStart": 374,
+        "textEnd": 402
       },
       {
         "id": "df-p10-as-they-knew-what-they-were-doing",
@@ -10335,7 +11344,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人判斷／導師能力",
         "status": "不寫入答案",
-        "sourceStart": 323
+        "sourceStart": 323,
+        "textStart": 403,
+        "textEnd": 437
       }
     ],
     "legacyKeys": [
@@ -10355,6 +11366,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The instructors gave out some really interesting tips on food safety.",
     "excerpt": "The instructors gave out some really interesting tips on food safety.",
+    "textStart": 437,
+    "textEnd": 506,
     "translation": "導師提供了一些有趣的食物安全貼士。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -10390,7 +11403,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／有用內容",
         "status": "不寫入答案",
-        "sourceStart": 350
+        "sourceStart": 350,
+        "textStart": 437,
+        "textEnd": 506
       }
     ],
     "legacyKeys": [
@@ -10405,6 +11420,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Although I liked the course, I thought it was a bit too short.",
     "excerpt": "Although I liked the course, I thought it was a bit too short.",
+    "textStart": 507,
+    "textEnd": 569,
     "translation": "（1）雖然我喜歡這門課， （2）我覺得課程有點太短。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -10441,7 +11458,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／讓步背景",
         "status": "不寫入答案",
-        "sourceStart": 408
+        "sourceStart": 408,
+        "textStart": 507,
+        "textEnd": 535
       },
       {
         "id": "df-p10-i-thought-it-was-a-bit-too-short",
@@ -10449,7 +11468,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／時數不足",
         "status": "不寫入答案",
-        "sourceStart": 431
+        "sourceStart": 431,
+        "textStart": 536,
+        "textEnd": 569
       }
     ],
     "legacyKeys": [
@@ -10465,6 +11486,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "It would have been better to have some time for questions at the end.",
     "excerpt": "It would have been better to have some time for questions at the end.",
+    "textStart": 570,
+    "textEnd": 639,
     "translation": "如果課程最後留有答問時間，效果會更好。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -10500,7 +11523,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人建議／課程設計缺點",
         "status": "不寫入答案",
-        "sourceStart": 456
+        "sourceStart": 456,
+        "textStart": 570,
+        "textEnd": 639
       }
     ],
     "legacyKeys": [
@@ -10515,6 +11540,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The Chef’s Special",
     "excerpt": "The Chef’s Special",
+    "textStart": 639,
+    "textEnd": 657,
     "translation": "《The Chef’s Special》。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -10550,7 +11577,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 評語配對／推薦課程",
         "status": "只作指路",
-        "sourceStart": 511
+        "sourceStart": 511,
+        "textStart": 639,
+        "textEnd": 657
       }
     ],
     "legacyKeys": [
@@ -10565,6 +11594,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Yes, great: no complaints.",
     "excerpt": "Yes, great: no complaints.",
+    "textStart": 657,
+    "textEnd": 683,
     "translation": "（1）對，很好： （2）沒有投訴。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -10601,7 +11632,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／正面反應",
         "status": "不寫入答案",
-        "sourceStart": 526
+        "sourceStart": 526,
+        "textStart": 657,
+        "textEnd": 668
       },
       {
         "id": "df-p10-no-complaints",
@@ -10609,7 +11642,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／沒有不滿",
         "status": "不寫入答案",
-        "sourceStart": 534
+        "sourceStart": 534,
+        "textStart": 669,
+        "textEnd": 683
       }
     ],
     "legacyKeys": [
@@ -10625,6 +11660,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "My boss made me do this course.",
     "excerpt": "My boss made me do this course.",
+    "textStart": 684,
+    "textEnd": 715,
     "translation": "我的上司要求我修讀這門課。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -10660,7 +11697,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人參加原因／被要求修讀",
         "status": "不寫入答案",
-        "sourceStart": 546
+        "sourceStart": 546,
+        "textStart": 684,
+        "textEnd": 715
       }
     ],
     "legacyKeys": [
@@ -10675,6 +11714,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I thought the “101” section, which focused on food hygiene, was really informative, and the “Keep it separate, stupid!” part made me laugh!",
     "excerpt": "I thought the “101” section, which focused on food hygiene, was really informative, and the “Keep it separate, stupid!” part made me laugh!",
+    "textStart": 716,
+    "textEnd": 855,
     "translation": "（1）我認為『101』單元， （2）該單元集中講解食物衛生， （3）內容十分充實， （4）而『把食物分開，別犯傻！』的部分令我發笑。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -10713,7 +11754,10 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 評語引子／基礎單元",
         "status": "只作指路",
-        "sourceStart": 570
+        "sourceStart": 570,
+        "textStart": 716,
+        "textEnd": 744,
+        "paperText": "I thought the “101” section,"
       },
       {
         "id": "df-p10-which-focused-on-food-hygiene",
@@ -10721,7 +11765,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援資料／課程主題",
         "status": "合併寫入",
-        "sourceStart": 591
+        "sourceStart": 591,
+        "textStart": 745,
+        "textEnd": 775
       },
       {
         "id": "df-p10-was-really-informative",
@@ -10729,7 +11775,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援意見／個人學習效果",
         "status": "只保留結論",
-        "sourceStart": 616
+        "sourceStart": 616,
+        "textStart": 776,
+        "textEnd": 799
       },
       {
         "id": "df-p10-and-the-keep-it-separate-stupid-part-made-me-laugh",
@@ -10737,7 +11785,10 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人反應／幽默教學",
         "status": "不寫入答案",
-        "sourceStart": 636
+        "sourceStart": 636,
+        "textStart": 800,
+        "textEnd": 855,
+        "paperText": "and the “Keep it separate, stupid!” part made me laugh!"
       }
     ],
     "legacyKeys": [
@@ -10755,6 +11806,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "What a fab day!",
     "excerpt": "What a fab day!",
+    "textStart": 855,
+    "textEnd": 870,
     "translation": "真是很棒的一天！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -10790,7 +11843,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人感嘆／整體滿意",
         "status": "不寫入答案",
-        "sourceStart": 677
+        "sourceStart": 677,
+        "textStart": 855,
+        "textEnd": 870
       }
     ],
     "legacyKeys": [
@@ -10805,6 +11860,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Great tips on how to have a food-safe kitchen.",
     "excerpt": "Great tips on how to have a food-safe kitchen.",
+    "textStart": 871,
+    "textEnd": 917,
     "translation": "課程提供不少建立食物安全廚房的實用貼士。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -10840,7 +11897,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援意見／工作安全好處",
         "status": "合併寫入",
-        "sourceStart": 688
+        "sourceStart": 688,
+        "textStart": 871,
+        "textEnd": 917
       }
     ],
     "legacyKeys": [
@@ -10855,6 +11914,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "It mostly deals with work settings, though, so nothing I could use at home.",
     "excerpt": "It mostly deals with work settings, though, so nothing I could use at home.",
+    "textStart": 918,
+    "textEnd": 993,
     "translation": "（1）課程主要處理工作場所的情況， （2）不過， （3）所以評論者覺得在家中沒有可用之處。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -10892,7 +11953,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／工作環境適配",
         "status": "合併寫入",
-        "sourceStart": 724
+        "sourceStart": 724,
+        "textStart": 918,
+        "textEnd": 953
       },
       {
         "id": "df-p10-though",
@@ -10900,7 +11963,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 讓步連接／轉入家居限制",
         "status": "不寫入答案",
-        "sourceStart": 753
+        "sourceStart": 753,
+        "textStart": 954,
+        "textEnd": 961
       },
       {
         "id": "df-p10-so-nothing-i-could-use-at-home",
@@ -10908,7 +11973,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人限制／家居用途少",
         "status": "不寫入答案",
-        "sourceStart": 759
+        "sourceStart": 759,
+        "textStart": 962,
+        "textEnd": 993
       }
     ],
     "legacyKeys": [
@@ -10925,6 +11992,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Still, it will definitely have its uses in my cooking career as it comes with a professional qualification.",
     "excerpt": "Still, it will definitely have its uses in my cooking career as it comes with a professional qualification.",
+    "textStart": 994,
+    "textEnd": 1101,
     "translation": "（1）儘管如此， （2）它肯定會對我的烹飪事業有用。 （3）因為課程附帶專業資格。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -10962,7 +12031,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 轉折連接／回到職業價值",
         "status": "不寫入答案",
-        "sourceStart": 783
+        "sourceStart": 783,
+        "textStart": 994,
+        "textEnd": 1000
       },
       {
         "id": "df-p10-it-will-definitely-have-its-uses-in-my-cooking-career",
@@ -10970,7 +12041,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援意見／職業用途",
         "status": "只保留結論",
-        "sourceStart": 788
+        "sourceStart": 788,
+        "textStart": 1001,
+        "textEnd": 1054
       },
       {
         "id": "df-p10-as-it-comes-with-a-professional-qualification",
@@ -10978,7 +12051,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 直接可用／額外課程利益",
         "status": "合併寫入",
-        "sourceStart": 832
+        "sourceStart": 832,
+        "textStart": 1055,
+        "textEnd": 1101
       }
     ],
     "legacyKeys": [
@@ -10995,6 +12070,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Hazard Awareness",
     "excerpt": "Hazard Awareness",
+    "textStart": 1101,
+    "textEnd": 1117,
     "translation": "《Hazard Awareness》。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -11030,7 +12107,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 評語配對／推薦課程",
         "status": "只作指路",
-        "sourceStart": 871
+        "sourceStart": 871,
+        "textStart": 1101,
+        "textEnd": 1117
       }
     ],
     "legacyKeys": [
@@ -11045,6 +12124,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I was feeling really under the weather that day and my mum said I shouldn’t go, but I’m really glad I did in the end as this course has something for everyone, not just chefs.",
     "excerpt": "I was feeling really under the weather that day and my mum said I shouldn’t go, but I’m really glad I did in the end as this course has something for everyone, not just chefs.",
+    "textStart": 1117,
+    "textEnd": 1292,
     "translation": "（1）我當天身體很不舒服。 （2）而我媽媽叫我不要去， （3）但最後我很慶幸自己參加了。 （4）因為這門課對每個人都有可學之處， （5）不只廚師能從中受益。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -11084,7 +12165,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 個人背景／身體狀況",
         "status": "不寫入答案",
-        "sourceStart": 886
+        "sourceStart": 886,
+        "textStart": 1117,
+        "textEnd": 1164
       },
       {
         "id": "df-p10-and-my-mum-said-i-shouldnt-go",
@@ -11092,7 +12175,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 個人背景／家人意見",
         "status": "不寫入答案",
-        "sourceStart": 925
+        "sourceStart": 925,
+        "textStart": 1165,
+        "textEnd": 1196
       },
       {
         "id": "df-p10-but-im-really-glad-i-did-in-the-end",
@@ -11100,7 +12185,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／正面反應",
         "status": "不寫入答案",
-        "sourceStart": 948
+        "sourceStart": 948,
+        "textStart": 1197,
+        "textEnd": 1233
       },
       {
         "id": "df-p10-as-this-course-has-something-for-everyone",
@@ -11108,7 +12195,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援意見／廣泛適用",
         "status": "合併寫入",
-        "sourceStart": 975
+        "sourceStart": 975,
+        "textStart": 1234,
+        "textEnd": 1276
       },
       {
         "id": "df-p10-not-just-chefs",
@@ -11116,7 +12205,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援意見／非廚師也適合",
         "status": "合併寫入",
-        "sourceStart": 1010
+        "sourceStart": 1010,
+        "textStart": 1277,
+        "textEnd": 1292
       }
     ],
     "legacyKeys": [
@@ -11135,6 +12226,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Perseverance really pays off in so many areas of life!",
     "excerpt": "Perseverance really pays off in so many areas of life!",
+    "textStart": 1293,
+    "textEnd": 1347,
     "translation": "（1）堅持確實會有回報。 （2）在人生很多方面都是如此！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -11171,7 +12264,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 個人感想／人生道理",
         "status": "不寫入答案",
-        "sourceStart": 1022
+        "sourceStart": 1022,
+        "textStart": 1293,
+        "textEnd": 1321
       },
       {
         "id": "df-p10-in-so-many-areas-of-life",
@@ -11179,7 +12274,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 個人感想／泛化結語",
         "status": "不寫入答案",
-        "sourceStart": 1047
+        "sourceStart": 1047,
+        "textStart": 1322,
+        "textEnd": 1347
       }
     ],
     "legacyKeys": [
@@ -11195,6 +12292,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "The Fire Chef’s Manual",
     "excerpt": "The Fire Chef’s Manual",
+    "textStart": 1347,
+    "textEnd": 1369,
     "translation": "《The Fire Chef’s Manual》。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -11230,7 +12329,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 評語配對／淘汰課程",
         "status": "不寫入答案",
-        "sourceStart": 1066
+        "sourceStart": 1066,
+        "textStart": 1347,
+        "textEnd": 1369
       }
     ],
     "legacyKeys": [
@@ -11245,6 +12346,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "This was awesome.",
     "excerpt": "This was awesome.",
+    "textStart": 1369,
+    "textEnd": 1386,
     "translation": "這門課非常棒。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -11280,7 +12383,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／高度滿意",
         "status": "不寫入答案",
-        "sourceStart": 1084
+        "sourceStart": 1084,
+        "textStart": 1369,
+        "textEnd": 1386
       }
     ],
     "legacyKeys": [
@@ -11295,6 +12400,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Jake, the instructor, was super knowledgeable and answered all my questions.",
     "excerpt": "Jake, the instructor, was super knowledgeable and answered all my questions.",
+    "textStart": 1387,
+    "textEnd": 1463,
     "translation": "（1）導師 Jake， （2）知識非常豐富。 （3）並回答了我所有問題。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -11332,7 +12439,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 人物標識／個別導師",
         "status": "不寫入答案",
-        "sourceStart": 1098
+        "sourceStart": 1098,
+        "textStart": 1387,
+        "textEnd": 1408
       },
       {
         "id": "df-p10-was-super-knowledgeable",
@@ -11340,7 +12449,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／導師能力",
         "status": "不寫入答案",
-        "sourceStart": 1115
+        "sourceStart": 1115,
+        "textStart": 1409,
+        "textEnd": 1432
       },
       {
         "id": "df-p10-and-answered-all-my-questions",
@@ -11348,7 +12459,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／答問支援",
         "status": "不寫入答案",
-        "sourceStart": 1136
+        "sourceStart": 1136,
+        "textStart": 1433,
+        "textEnd": 1463
       }
     ],
     "legacyKeys": [
@@ -11365,6 +12478,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "He’s a surfer, just like me, so it was really useful to learn about cooking on the beach over an open-air fire.",
     "excerpt": "He’s a surfer, just like me, so it was really useful to learn about cooking on the beach over an open-air fire.",
+    "textStart": 1464,
+    "textEnd": 1575,
     "translation": "（1）他和我一樣都是滑浪者， （2）所以他覺得學習海灘烹飪十分有用， （3）並在露天火堆上煮食。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -11402,7 +12517,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 個人共同興趣／無關背景",
         "status": "不寫入答案",
-        "sourceStart": 1161
+        "sourceStart": 1161,
+        "textStart": 1464,
+        "textEnd": 1492
       },
       {
         "id": "df-p10-so-it-was-really-useful-to-learn-about-cooking-on-the-beach",
@@ -11410,7 +12527,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／只對特定個人有用",
         "status": "不寫入答案",
-        "sourceStart": 1181
+        "sourceStart": 1181,
+        "textStart": 1493,
+        "textEnd": 1552
       },
       {
         "id": "df-p10-over-an-open-air-fire",
@@ -11418,7 +12537,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／戶外火堆",
         "status": "不寫入答案",
-        "sourceStart": 1229
+        "sourceStart": 1229,
+        "textStart": 1553,
+        "textEnd": 1575
       }
     ],
     "legacyKeys": [
@@ -11435,6 +12556,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Paradise!",
     "excerpt": "Paradise!",
+    "textStart": 1576,
+    "textEnd": 1585,
     "translation": "簡直像天堂！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -11470,7 +12593,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 個人感嘆／海灘喜好",
         "status": "不寫入答案",
-        "sourceStart": 1246
+        "sourceStart": 1246,
+        "textStart": 1576,
+        "textEnd": 1585
       }
     ],
     "legacyKeys": [
@@ -11485,6 +12610,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "My buddy Steve says he thought it was a waste of time because he works at an indoor kitchen.",
     "excerpt": "My buddy Steve says he thought it was a waste of time because he works at an indoor kitchen.",
+    "textStart": 1586,
+    "textEnd": 1678,
     "translation": "（1）我的朋友 Steve 說， （2）他覺得課程浪費時間。 （3）因為他在室內廚房工作。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -11522,7 +12649,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 二手意見／另一工作場景",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1254
+        "sourceStart": 1254,
+        "textStart": 1586,
+        "textEnd": 1605
       },
       {
         "id": "df-p10-he-thought-it-was-a-waste-of-time",
@@ -11530,7 +12659,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 二手個人評價／負面反應",
         "status": "不寫入答案",
-        "sourceStart": 1270
+        "sourceStart": 1270,
+        "textStart": 1606,
+        "textEnd": 1639
       },
       {
         "id": "df-p10-because-he-works-at-an-indoor-kitchen",
@@ -11538,7 +12669,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／工作環境不合",
         "status": "不寫入答案",
-        "sourceStart": 1296
+        "sourceStart": 1296,
+        "textStart": 1640,
+        "textEnd": 1678
       }
     ],
     "legacyKeys": [
@@ -11555,6 +12688,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I told him to change jobs!",
     "excerpt": "I told him to change jobs!",
+    "textStart": 1679,
+    "textEnd": 1705,
     "translation": "我叫他轉工！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -11590,7 +12725,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 玩笑／不當回應",
         "status": "不寫入答案",
-        "sourceStart": 1327
+        "sourceStart": 1327,
+        "textStart": 1679,
+        "textEnd": 1705
       }
     ],
     "legacyKeys": [
@@ -11605,6 +12742,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Ha!",
     "excerpt": "Ha!",
+    "textStart": 1706,
+    "textEnd": 1709,
     "translation": "哈！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -11640,7 +12779,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 笑聲／玩笑標記",
         "status": "不寫入答案",
-        "sourceStart": 1347
+        "sourceStart": 1347,
+        "textStart": 1706,
+        "textEnd": 1709
       }
     ],
     "legacyKeys": [
@@ -11655,6 +12796,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Advanced Fire Safety",
     "excerpt": "Advanced Fire Safety",
+    "textStart": 1709,
+    "textEnd": 1729,
     "translation": "《Advanced Fire Safety》。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -11690,7 +12833,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 評語配對／淘汰課程",
         "status": "不寫入答案",
-        "sourceStart": 1349
+        "sourceStart": 1349,
+        "textStart": 1709,
+        "textEnd": 1729
       }
     ],
     "legacyKeys": [
@@ -11705,6 +12850,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Lots of information, but it’s really only for management-level staff, not for everyone, even though that’s not clear in the course description.",
     "excerpt": "Lots of information, but it’s really only for management-level staff, not for everyone, even though that’s not clear in the course description.",
+    "textStart": 1729,
+    "textEnd": 1872,
     "translation": "（1）課程資料很多， （2）但實際上只適合管理層員工， （3）不適合所有人， （4）雖然課程介紹沒有清楚說明這點。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -11743,7 +12890,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／內容量",
         "status": "不寫入答案",
-        "sourceStart": 1367
+        "sourceStart": 1367,
+        "textStart": 1729,
+        "textEnd": 1749
       },
       {
         "id": "df-p10-but-its-really-only-for-management-level-staff",
@@ -11751,7 +12900,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 決定性淘汰資料／管理層限定",
         "status": "不寫入答案",
-        "sourceStart": 1384
+        "sourceStart": 1384,
+        "textStart": 1750,
+        "textEnd": 1798
       },
       {
         "id": "df-p10-not-for-everyone",
@@ -11759,7 +12910,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰資料／全體員工不適用",
         "status": "不寫入答案",
-        "sourceStart": 1423
+        "sourceStart": 1423,
+        "textStart": 1799,
+        "textEnd": 1816
       },
       {
         "id": "df-p10-even-though-thats-not-clear-in-the-course-description",
@@ -11767,7 +12920,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 跨來源修正／廣告遺漏限制",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1437
+        "sourceStart": 1437,
+        "textStart": 1817,
+        "textEnd": 1872
       }
     ],
     "legacyKeys": [
@@ -11785,6 +12940,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I actually fell asleep in the boring online sessions.",
     "excerpt": "I actually fell asleep in the boring online sessions.",
+    "textStart": 1873,
+    "textEnd": 1926,
     "translation": "（1）我甚至睡着了。 （2）在他認為沉悶的網上課堂中。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -11821,7 +12978,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人反應／課堂投入度低",
         "status": "不寫入答案",
-        "sourceStart": 1482
+        "sourceStart": 1482,
+        "textStart": 1873,
+        "textEnd": 1895
       },
       {
         "id": "df-p10-in-the-boring-online-sessions",
@@ -11829,7 +12988,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／教學形式",
         "status": "不寫入答案",
-        "sourceStart": 1501
+        "sourceStart": 1501,
+        "textStart": 1896,
+        "textEnd": 1926
       }
     ],
     "legacyKeys": [
@@ -11845,6 +13006,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Must do better, Pinafore Solutions!",
     "excerpt": "Must do better, Pinafore Solutions!",
+    "textStart": 1927,
+    "textEnd": 1962,
     "translation": "Pinafore Solutions 必須改善！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -11880,7 +13043,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人批評／供應機構",
         "status": "不寫入答案",
-        "sourceStart": 1526
+        "sourceStart": 1526,
+        "textStart": 1927,
+        "textEnd": 1962
       }
     ],
     "legacyKeys": [
@@ -11895,6 +13060,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I understand that fire marshal training is a very serious issue, and we need to train staff properly, but do we really need 25 hours of online talks for this?",
     "excerpt": "I understand that fire marshal training is a very serious issue, and we need to train staff properly, but do we really need 25 hours of online talks for this?",
+    "textStart": 1962,
+    "textEnd": 2120,
     "translation": "（1）我明白防火員培訓十分重要， （2）而且員工需要得到適當培訓， （3）但真的需要二十五小時網上講座嗎？",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -11932,7 +13099,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 候選相關性／專責培訓重要",
         "status": "不寫入答案",
-        "sourceStart": 1555
+        "sourceStart": 1555,
+        "textStart": 1962,
+        "textEnd": 2026
       },
       {
         "id": "df-p10-and-we-need-to-train-staff-properly",
@@ -11940,7 +13109,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 一般原則／培訓質素",
         "status": "只保留結論",
-        "sourceStart": 1608
+        "sourceStart": 1608,
+        "textStart": 2027,
+        "textEnd": 2063
       },
       {
         "id": "df-p10-but-do-we-really-need-25-hours-of-online-talks-for-this",
@@ -11948,7 +13119,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 決定性淘汰資料／時數過長",
         "status": "不寫入答案",
-        "sourceStart": 1637
+        "sourceStart": 1637,
+        "textStart": 2064,
+        "textEnd": 2120
       }
     ],
     "legacyKeys": [
@@ -11965,6 +13138,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Inefficient and expensive.",
     "excerpt": "Inefficient and expensive.",
+    "textStart": 2121,
+    "textEnd": 2147,
     "translation": "效率低而且昂貴。",
     "t": 5,
     "typeLabel": "5 提示／指路／證據狀態",
@@ -12000,7 +13175,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／時間與成本",
         "status": "不寫入答案",
-        "sourceStart": 1681
+        "sourceStart": 1681,
+        "textStart": 2121,
+        "textEnd": 2147
       }
     ],
     "legacyKeys": [
@@ -12015,6 +13192,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Be Your Best!",
     "excerpt": "Be Your Best!",
+    "textStart": 2147,
+    "textEnd": 2160,
     "translation": "《Be Your Best!》。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -12050,7 +13229,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 評語配對／推薦課程",
         "status": "只作指路",
-        "sourceStart": 1704
+        "sourceStart": 1704,
+        "textStart": 2147,
+        "textEnd": 2160
       }
     ],
     "legacyKeys": [
@@ -12065,6 +13246,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "O.M.Gosh!",
     "excerpt": "O.M.Gosh!",
+    "textStart": 2160,
+    "textEnd": 2169,
     "translation": "天啊！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -12100,7 +13283,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 感嘆語／高度興奮",
         "status": "不寫入答案",
-        "sourceStart": 1714
+        "sourceStart": 1714,
+        "textStart": 2160,
+        "textEnd": 2169
       }
     ],
     "legacyKeys": [
@@ -12115,6 +13300,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "What a wonderful course.",
     "excerpt": "What a wonderful course.",
+    "textStart": 2170,
+    "textEnd": 2194,
     "translation": "這門課真好。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -12150,7 +13337,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／整體滿意",
         "status": "不寫入答案",
-        "sourceStart": 1720
+        "sourceStart": 1720,
+        "textStart": 2170,
+        "textEnd": 2194
       }
     ],
     "legacyKeys": [
@@ -12165,6 +13354,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I’m a fashion blogger and this has already improved my videos.",
     "excerpt": "I’m a fashion blogger and this has already improved my videos.",
+    "textStart": 2195,
+    "textEnd": 2257,
     "translation": "（1）我是一名時尚博客。 （2）課程已經改善了我的影片。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -12201,7 +13392,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 評論者背景／網上內容創作者",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1740
+        "sourceStart": 1740,
+        "textStart": 2195,
+        "textEnd": 2216
       },
       {
         "id": "df-p10-and-this-has-already-improved-my-videos",
@@ -12209,7 +13402,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援意見／網上表達效果",
         "status": "只保留結論",
-        "sourceStart": 1757
+        "sourceStart": 1757,
+        "textStart": 2217,
+        "textEnd": 2257
       }
     ],
     "legacyKeys": [
@@ -12225,6 +13420,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Life’s so much easier now!",
     "excerpt": "Life’s so much easier now!",
+    "textStart": 2258,
+    "textEnd": 2284,
     "translation": "現在生活輕鬆多了！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -12261,7 +13458,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 個人感嘆／誇大效果",
         "status": "不寫入答案",
-        "sourceStart": 1790
+        "sourceStart": 1790,
+        "textStart": 2258,
+        "textEnd": 2284
       }
     ],
     "legacyKeys": [
@@ -12279,6 +13478,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Also, Jinny, who runs the course, is lovely!",
     "excerpt": "Also, Jinny, who runs the course, is lovely!",
+    "textStart": 2287,
+    "textEnd": 2331,
     "translation": "（1）另外， （2）負責課程的 Jinny， （3）十分親切！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -12316,7 +13517,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 連接語／轉入導師評價",
         "status": "不寫入答案",
-        "sourceStart": 1810
+        "sourceStart": 1810,
+        "textStart": 2287,
+        "textEnd": 2292
       },
       {
         "id": "df-p10-jinny-who-runs-the-course",
@@ -12324,7 +13527,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 人物標識／課程導師",
         "status": "不寫入答案",
-        "sourceStart": 1814
+        "sourceStart": 1814,
+        "textStart": 2293,
+        "textEnd": 2320
       },
       {
         "id": "df-p10-is-lovely",
@@ -12332,7 +13537,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／導師性格",
         "status": "不寫入答案",
-        "sourceStart": 1835
+        "sourceStart": 1835,
+        "textStart": 2321,
+        "textEnd": 2331
       }
     ],
     "legacyKeys": [
@@ -12349,6 +13556,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Her happy smile kept me motivated day after day.",
     "excerpt": "Her happy smile kept me motivated day after day.",
+    "textStart": 2332,
+    "textEnd": 2380,
     "translation": "（1）她開朗的笑容， （2）令我每天都保持動力。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -12385,7 +13594,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 外貌細節／個人印象",
         "status": "不寫入答案",
-        "sourceStart": 1843
+        "sourceStart": 1843,
+        "textStart": 2332,
+        "textEnd": 2347
       },
       {
         "id": "df-p10-kept-me-motivated-day-after-day",
@@ -12393,7 +13604,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人效果／學習動力",
         "status": "不寫入答案",
-        "sourceStart": 1856
+        "sourceStart": 1856,
+        "textStart": 2348,
+        "textEnd": 2380
       }
     ],
     "legacyKeys": [
@@ -12409,6 +13622,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "This course is absolutely not just for social media stars: I work in PR as well as being a vlogger.",
     "excerpt": "This course is absolutely not just for social media stars: I work in PR as well as being a vlogger.",
+    "textStart": 2380,
+    "textEnd": 2479,
     "translation": "（1）這門課絕不只適合社交媒體名人： （2）我從事公關工作， （3）同時也是影片博客。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -12446,7 +13661,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援意見／廣泛適用",
         "status": "合併寫入",
-        "sourceStart": 1882
+        "sourceStart": 1882,
+        "textStart": 2380,
+        "textEnd": 2438
       },
       {
         "id": "df-p10-i-work-in-pr",
@@ -12454,7 +13671,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 評論者背景／職場溝通",
         "status": "只用來判斷證據狀態",
-        "sourceStart": 1930
+        "sourceStart": 1930,
+        "textStart": 2439,
+        "textEnd": 2451
       },
       {
         "id": "df-p10-as-well-as-being-a-vlogger",
@@ -12462,7 +13681,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 評論者背景／雙重使用場景",
         "status": "不寫入答案",
-        "sourceStart": 1939
+        "sourceStart": 1939,
+        "textStart": 2452,
+        "textEnd": 2479
       }
     ],
     "legacyKeys": [
@@ -12479,6 +13700,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Before, I had real trouble communicating in work meetings — not anymore!",
     "excerpt": "Before, I had real trouble communicating in work meetings — not anymore!",
+    "textStart": 2480,
+    "textEnd": 2552,
     "translation": "（1）以前， （2）我在工作會議中曾有很大的溝通困難， （3）現在已經沒有這個問題！",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -12516,7 +13739,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 時間標記／課前狀態",
         "status": "合併寫入",
-        "sourceStart": 1960
+        "sourceStart": 1960,
+        "textStart": 2480,
+        "textEnd": 2487
       },
       {
         "id": "df-p10-i-had-real-trouble-communicating-in-work-meetings",
@@ -12524,7 +13749,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援意見／職場溝通問題",
         "status": "合併寫入",
-        "sourceStart": 1966
+        "sourceStart": 1966,
+        "textStart": 2488,
+        "textEnd": 2537
       },
       {
         "id": "df-p10-not-anymore",
@@ -12532,7 +13759,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 支援意見／個人課後改善",
         "status": "合併寫入",
-        "sourceStart": 2008
+        "sourceStart": 2008,
+        "textStart": 2540,
+        "textEnd": 2552
       }
     ],
     "legacyKeys": [
@@ -12549,6 +13778,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "That purple backdrop was to die for as well — you’ll see what I mean when you log in for the first time.",
     "excerpt": "That purple backdrop was to die for as well — you’ll see what I mean when you log in for the first time.",
+    "textStart": 2553,
+    "textEnd": 2657,
     "translation": "（1）那幅紫色背景也漂亮極了。 （2）你第一次登入時便會明白我的意思。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -12585,7 +13816,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 視覺喜好／網課背景",
         "status": "不寫入答案",
-        "sourceStart": 2018
+        "sourceStart": 2018,
+        "textStart": 2553,
+        "textEnd": 2596
       },
       {
         "id": "df-p10-youll-see-what-i-mean-when-you-log-in-for-the-first-time",
@@ -12593,7 +13826,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 個人旁白／背景外觀預告",
         "status": "不寫入答案",
-        "sourceStart": 2053
+        "sourceStart": 2053,
+        "textStart": 2599,
+        "textEnd": 2657
       }
     ],
     "legacyKeys": [
@@ -12609,6 +13844,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "You’re welcome!",
     "excerpt": "You’re welcome!",
+    "textStart": 2658,
+    "textEnd": 2673,
     "translation": "不用客氣！",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -12645,7 +13882,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 玩笑式結語／對讀者說話",
         "status": "不寫入答案",
-        "sourceStart": 2097
+        "sourceStart": 2097,
+        "textStart": 2658,
+        "textEnd": 2673
       }
     ],
     "legacyKeys": [
@@ -12663,6 +13902,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Maximise My Money",
     "excerpt": "Maximise My Money",
+    "textStart": 2676,
+    "textEnd": 2693,
     "translation": "《Maximise My Money》。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -12698,7 +13939,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 評語配對／淘汰課程",
         "status": "不寫入答案",
-        "sourceStart": 2109
+        "sourceStart": 2109,
+        "textStart": 2676,
+        "textEnd": 2693
       }
     ],
     "legacyKeys": [
@@ -12713,6 +13956,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Such a good course — the tips really helped me to maximise my brand and start raking in the profit.",
     "excerpt": "Such a good course — the tips really helped me to maximise my brand and start raking in the profit.",
+    "textStart": 2693,
+    "textEnd": 2792,
     "translation": "（1）這是一門很好的課程， （2）課程貼士幫助我擴大個人品牌效益， （3）並開始賺取大量利潤。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -12750,7 +13995,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人評價／整體滿意",
         "status": "不寫入答案",
-        "sourceStart": 2124
+        "sourceStart": 2124,
+        "textStart": 2693,
+        "textEnd": 2711
       },
       {
         "id": "df-p10-the-tips-really-helped-me-to-maximise-my-brand",
@@ -12758,7 +14005,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／品牌增長",
         "status": "不寫入答案",
-        "sourceStart": 2139
+        "sourceStart": 2139,
+        "textStart": 2714,
+        "textEnd": 2760
       },
       {
         "id": "df-p10-and-start-raking-in-the-profit",
@@ -12766,7 +14015,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／盈利結果",
         "status": "不寫入答案",
-        "sourceStart": 2177
+        "sourceStart": 2177,
+        "textStart": 2761,
+        "textEnd": 2792
       }
     ],
     "legacyKeys": [
@@ -12783,6 +14034,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "I blew my competitors out of the water with deftly-crafted written text and some stunning visuals.",
     "excerpt": "I blew my competitors out of the water with deftly-crafted written text and some stunning visuals.",
+    "textStart": 2793,
+    "textEnd": 2891,
     "translation": "（1）我大幅勝過競爭對手， （2）憑精心撰寫的文字， （3）以及吸引人的視覺內容。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -12820,7 +14073,9 @@ const sourceUnits23 = [
         "t": 5,
         "typeLabel": "5 個人誇張／競爭成果",
         "status": "不寫入答案",
-        "sourceStart": 2202
+        "sourceStart": 2202,
+        "textStart": 2793,
+        "textEnd": 2831
       },
       {
         "id": "df-p10-with-deftly-crafted-written-text",
@@ -12828,7 +14083,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 表面相關內容／商業文案",
         "status": "不寫入答案",
-        "sourceStart": 2233
+        "sourceStart": 2233,
+        "textStart": 2832,
+        "textEnd": 2864
       },
       {
         "id": "df-p10-and-some-stunning-visuals",
@@ -12836,7 +14093,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 淘汰線索／視覺營銷",
         "status": "不寫入答案",
-        "sourceStart": 2261
+        "sourceStart": 2261,
+        "textStart": 2865,
+        "textEnd": 2891
       }
     ],
     "legacyKeys": [
@@ -12853,6 +14112,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "Take this together with PR Productions’ course on communication and you’ll be the complete package.",
     "excerpt": "Take this together with PR Productions’ course on communication and you’ll be the complete package.",
+    "textStart": 2892,
+    "textEnd": 2991,
     "translation": "（1）把這門課與 PR Productions 的溝通課程一同修讀， （2）你便會具備全面能力。",
     "t": 2,
     "typeLabel": "2 Task B 直接可用",
@@ -12889,7 +14150,9 @@ const sourceUnits23 = [
         "t": 2,
         "typeLabel": "2 Task 9 指路／另一門課才處理溝通",
         "status": "只作指路",
-        "sourceStart": 2283
+        "sourceStart": 2283,
+        "textStart": 2892,
+        "textEnd": 2955
       },
       {
         "id": "df-p10-and-youll-be-the-complete-package",
@@ -12897,7 +14160,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 廣告誇張／組合效果",
         "status": "不寫入答案",
-        "sourceStart": 2337
+        "sourceStart": 2337,
+        "textStart": 2956,
+        "textEnd": 2991
       }
     ],
     "legacyKeys": [
@@ -12913,6 +14178,8 @@ const sourceUnits23 = [
     "kind": "text",
     "q": "THIS IS THE LAST PAGE OF THE PART B2 DATA FILE",
     "excerpt": "THIS IS THE LAST PAGE OF THE PART B2 DATA FILE",
+    "textStart": 2991,
+    "textEnd": 3037,
     "translation": "這是 Part B2 資料檔的最後一頁。",
     "t": 6,
     "typeLabel": "6 無關／行政／不採用",
@@ -12949,7 +14216,9 @@ const sourceUnits23 = [
         "t": 6,
         "typeLabel": "6 文件邊界／資料檔結束",
         "status": "不寫入答案",
-        "sourceStart": 2365
+        "sourceStart": 2365,
+        "textStart": 2991,
+        "textEnd": 3037
       }
     ],
     "legacyKeys": [
@@ -12959,28 +14228,97 @@ const sourceUnits23 = [
     "relatedVisualSelectors": [
       ".chef-reviews"
     ],
-    "documentedExclusions": [
+    "documentedExclusions": []
+  },
+  {
+    "id": "p10-u51",
+    "p": 10,
+    "kind": "text",
+    "q": "Sources of materials used in this paper will be acknowledged in the HKDSE Question Papers booklet published by the Hong Kong Examinations and Assessment Authority at a later stage.",
+    "excerpt": "Sources of materials used in this paper will be acknowledged in the HKDSE Question Papers booklet published by the Hong Kong Examinations and Assessment Authority at a later stage.",
+    "textStart": 3037,
+    "textEnd": 3217,
+    "translation": "（1）本試卷所用材料的來源將會列明。 （2）在《HKDSE Question Papers》冊子中。 （3）由香港考試及評核局出版。 （4）稍後刊登。",
+    "t": 6,
+    "typeLabel": "6 無關／行政／不採用",
+    "status": "不寫入答案",
+    "prompts": [
       {
-        "analysisId": "df-p10-sources-of-materials-used-in-this-paper-will-be-acknowledged",
-        "exactPhrase": "Sources of materials used in this paper will be acknowledged",
-        "reason": "出版來源聲明屬頁底行政資料；Golden Manual v8.2 的已審核第 10 頁 50 個 learner-facing source units 明確不另設一步。"
+        "label": "這句在說甚麼",
+        "text": "「Sources of materials used in this paper will be acknowledged」：試卷出版方會在另一刊物確認材料來源。 「in the HKDSE Question Papers booklet」：材料來源會刊在指定公開冊子。 「published by the Hong Kong Examinations and Assessment Authority」：所述冊子由香港考試及評核局出版。 「at a later stage.」：材料來源會在日後才公布。"
       },
       {
-        "analysisId": "df-p10-in-the-hkdse-question-papers-booklet",
-        "exactPhrase": "in the HKDSE Question Papers booklet",
-        "reason": "出版來源聲明屬頁底行政資料；Golden Manual v8.2 的已審核第 10 頁 50 個 learner-facing source units 明確不另設一步。"
+        "label": "這句有甚麼用",
+        "text": "整句判斷：這是考評局交代試卷資料出處的出版聲明，並非 Teen NetChef TV 給員工或觀眾的消息。三項任務都不採用。 「Sources of materials used in this paper will be acknowledged」：只屬版權和出版資訊。 「in the HKDSE Question Papers booklet」：沒有考試作答內容。 「published by the Hong Kong Examinations and Assessment Authority」：沒有公司情境內容。 「at a later stage.」：不影響考生當場可用的資料。"
       },
       {
-        "analysisId": "df-p10-published-by-the-hong-kong-examinations-and-assessment-authority",
-        "exactPhrase": "published by the Hong Kong Examinations and Assessment Authority",
-        "reason": "出版來源聲明屬頁底行政資料；Golden Manual v8.2 的已審核第 10 頁 50 個 learner-facing source units 明確不另設一步。"
+        "label": "為甚麼採用這個作答決定",
+        "text": "「Sources of materials used in this paper will be acknowledged」：與考生角色、公司資料和課程選擇無關。 「in the HKDSE Question Papers booklet」：只是出版行政資訊。 「published by the Hong Kong Examinations and Assessment Authority」：考生不應把試卷出版者寫成 Teen NetChef TV 的資料來源。 「at a later stage.」：來源稍後才公布不會改變七則評論的文字、課程選擇或三項任務要求；成品也無需交代出版進度。"
       },
       {
-        "analysisId": "df-p10-at-a-later-stage",
-        "exactPhrase": "at a later stage.",
-        "reason": "出版來源聲明屬頁底行政資料；Golden Manual v8.2 的已審核第 10 頁 50 個 learner-facing source units 明確不另設一步。"
+        "label": "答案可以怎樣處理",
+        "text": "「Sources of materials used in this paper will be acknowledged」：完全省略。 「in the HKDSE Question Papers booklet」：完全省略。 「published by the Hong Kong Examinations and Assessment Authority」：完全省略。 「at a later stage.」：完全省略。"
       }
-    ]
+    ],
+    "a": "這句在說甚麼：「Sources of materials used in this paper will be acknowledged」：試卷出版方會在另一刊物確認材料來源。 「in the HKDSE Question Papers booklet」：材料來源會刊在指定公開冊子。 「published by the Hong Kong Examinations and Assessment Authority」：所述冊子由香港考試及評核局出版。 「at a later stage.」：材料來源會在日後才公布。\\n這句有甚麼用：整句判斷：這是考評局交代試卷資料出處的出版聲明，並非 Teen NetChef TV 給員工或觀眾的消息。三項任務都不採用。 「Sources of materials used in this paper will be acknowledged」：只屬版權和出版資訊。 「in the HKDSE Question Papers booklet」：沒有考試作答內容。 「published by the Hong Kong Examinations and Assessment Authority」：沒有公司情境內容。 「at a later stage.」：不影響考生當場可用的資料。\\n為甚麼採用這個作答決定：「Sources of materials used in this paper will be acknowledged」：與考生角色、公司資料和課程選擇無關。 「in the HKDSE Question Papers booklet」：只是出版行政資訊。 「published by the Hong Kong Examinations and Assessment Authority」：考生不應把試卷出版者寫成 Teen NetChef TV 的資料來源。 「at a later stage.」：來源稍後才公布不會改變七則評論的文字、課程選擇或三項任務要求；成品也無需交代出版進度。\\n答案可以怎樣處理：「Sources of materials used in this paper will be acknowledged」：完全省略。 「in the HKDSE Question Papers booklet」：完全省略。 「published by the Hong Kong Examinations and Assessment Authority」：完全省略。 「at a later stage.」：完全省略。",
+    "authorityHeading": "Sources of materials used in this paper will be acknowledged in the HKDSE Question Papers booklet published by the Hong Kong Examinations and Assessment Authority at a later stage.",
+    "componentIds": [
+      "df-p10-sources-of-materials-used-in-this-paper-will-be-acknowledged",
+      "df-p10-in-the-hkdse-question-papers-booklet",
+      "df-p10-published-by-the-hong-kong-examinations-and-assessment-authority",
+      "df-p10-at-a-later-stage"
+    ],
+    "componentCount": 4,
+    "componentMarks": [
+      {
+        "id": "df-p10-sources-of-materials-used-in-this-paper-will-be-acknowledged",
+        "q": "Sources of materials used in this paper will be acknowledged",
+        "t": 6,
+        "typeLabel": "6 出版聲明／材料來源",
+        "status": "不寫入答案",
+        "sourceStart": 2401,
+        "textStart": 3037,
+        "textEnd": 3097
+      },
+      {
+        "id": "df-p10-in-the-hkdse-question-papers-booklet",
+        "q": "in the HKDSE Question Papers booklet",
+        "t": 6,
+        "typeLabel": "6 出版聲明／刊載位置",
+        "status": "不寫入答案",
+        "sourceStart": 2452,
+        "textStart": 3098,
+        "textEnd": 3134
+      },
+      {
+        "id": "df-p10-published-by-the-hong-kong-examinations-and-assessment-authority",
+        "q": "published by the Hong Kong Examinations and Assessment Authority",
+        "t": 6,
+        "typeLabel": "6 出版聲明／出版機構",
+        "status": "不寫入答案",
+        "sourceStart": 2483,
+        "textStart": 3135,
+        "textEnd": 3199
+      },
+      {
+        "id": "df-p10-at-a-later-stage",
+        "q": "at a later stage.",
+        "t": 6,
+        "typeLabel": "6 出版聲明／時間",
+        "status": "不寫入答案",
+        "sourceStart": 2539,
+        "textStart": 3200,
+        "textEnd": 3217
+      }
+    ],
+    "legacyKeys": [
+      "df-p10-sources-of-materials-used-in-this-paper-will-be-acknowledged",
+      "df-p10-in-the-hkdse-question-papers-booklet",
+      "df-p10-published-by-the-hong-kong-examinations-and-assessment-authority",
+      "df-p10-at-a-later-stage"
+    ],
+    "relatedVisualSelectors": [],
+    "documentedExclusions": []
   }
 ];
 const archivedDataRows23=rows.filter(r=>r.stage===3);
@@ -12990,12 +14328,18 @@ const oldUsageAtomic23=stableUsage();
 const atomicRows23=sourceUnits23.map(unit=>({...unit,stage:3,leaf:unit.p,origin:'authority',state:'CURRENT',sourceUnitId:unit.id}));
 for(let page=5;page<=10;page++){
  const doc=new DOMParser().parseFromString(nativePages23[page-1],'text/html');
- const walker=doc.createTreeWalker(doc.body,NodeFilter.SHOW_TEXT);let source='';
- while(walker.nextNode()){const node=walker.currentNode;if(!node.parentElement.closest('.translation,details,header,textarea'))source+=atomicNormalize23(node.data);}
+ const walker=doc.createTreeWalker(doc.body,NodeFilter.SHOW_TEXT);let printed='';
+ while(walker.nextNode()){const node=walker.currentNode;if(!node.parentElement.closest('.translation,details,header,textarea'))printed+=node.data;}
+ const source=atomicNormalize23(printed);
  let cursor=0;
  for(const row of atomicRows23.filter(r=>r.p===page)){
   const needle=atomicNormalize23(row.excerpt),start=source.indexOf(needle,cursor);
-  if(start<0)throw Error('Source unit not found in reading order: '+row.id+' '+row.excerpt);
+  if(start<0||printed.slice(row.textStart,row.textEnd)!==row.excerpt)throw Error('Source unit not found in reading order: '+row.id+' '+row.excerpt);
+  for(const mark of row.componentMarks){
+   if(printed.slice(mark.textStart,mark.textEnd)!==(mark.paperText||mark.q)||
+      source.slice(mark.sourceStart,mark.sourceStart+atomicNormalize23(mark.q).length)!==atomicNormalize23(mark.q))
+    throw Error('Component no longer matches the printed source: '+mark.id);
+  }
   row.sourceStart=start;cursor=start+needle.length;
  }
 }

@@ -85,32 +85,33 @@ async function auditCumulativeStageEntry(page){
     };
   });
 
-  await page.locator('[data-chapter=categorize]').click();
-  let state=await snapshot();
-  assert.equal(state.active,1);assert.equal(state.completedRows[0],state.rowCounts[0]);assert.equal(state.done[0],true);
 
-  await fresh(page);
-  await page.locator('[data-chapter=podcast]').click();await waitForAudio(page);
-  state=await snapshot();
-  assert.equal(state.active,2);assert.equal(state.completedRows[1],state.rowCounts[1]);assert.equal(state.done[1],true);
-  assert.equal(state.podcast.completedThrough,-1,'Direct Stage 3 entry must remain fresh at Cue 1');
-  assert.equal(state.completedCues,0);assert.equal(state.completedReviews,0);assert(state.notes.every(value=>value===''));
-
-  await fresh(page);
-  await page.locator('[data-chapter=data]').click();
-  state=await snapshot();
-  assert.equal(state.active,3);assert.deepEqual(state.completedRows.slice(0,3),state.rowCounts.slice(0,3));
-  assert.deepEqual(state.done.slice(0,3),[true,true,true]);assert.equal(state.podcast.completedThrough,state.cueTotal-1);
-  assert.equal(state.completedCues,state.cueTotal);assert.equal(state.completedReviews,state.reviewTotal);
-  assert(state.notes.every(value=>value.trim().length>0),state.notes);assert.equal(state.rowCounts[3],219);
-  assert.equal(await page.locator('[data-chapter=writing]').isDisabled(),true,'Stage 5 must remain locked in this Stage 4 release');
-
-  await page.reload();await page.locator('#curation-step-jump').waitFor();
-  state=await snapshot();
-  assert.equal(state.active,3);assert.deepEqual(state.completedRows.slice(0,3),state.rowCounts.slice(0,3));
-  assert.deepEqual(state.done.slice(0,3),[true,true,true]);assert.equal(state.savedPodcast.completedThrough,state.cueTotal-1);
-  assert.equal(state.completedCues,state.cueTotal);assert.equal(state.completedReviews,state.reviewTotal);
-  assert(state.notes.every(value=>value.trim().length>0),state.notes);assert.equal(await page.locator('[data-chapter=writing]').isDisabled(),true);
+  function noCredit(state,active){
+    assert.equal(state.active,active);
+    assert.deepEqual(state.rowCounts,[21,15,1,247,216]);
+    assert.deepEqual(state.completedRows,[0,0,0,0,0]);
+    assert.deepEqual(state.done,[false,false,false,false,false]);
+    assert.equal(state.cueTotal,17);assert.equal(state.reviewTotal,151);
+    assert.equal(state.completedCues,0);assert.equal(state.completedReviews,0);
+    assert.equal(state.podcast.completedThrough,-1);
+    assert.deepEqual(state.podcast.heardIds,[]);
+    if(state.savedPodcast)assert.equal(state.savedPodcast.completedThrough,-1);
+    assert.deepEqual(state.notes,['','','','','','']);
+  }
+  for(const [active,name] of ['boss','categorize','podcast','data','writing'].entries()){
+    await fresh(page);
+    const button=page.locator('[data-chapter='+name+']');
+    assert.equal(await button.isEnabled(),true);
+    await button.click();if(active===2)await waitForAudio(page);
+    noCredit(await snapshot(),active);
+    await page.reload();await page.locator('#curation-step-jump').waitFor();
+    noCredit(await snapshot(),active);
+    assert.equal(await page.locator('[data-chapter=writing]').isEnabled(),true);
+    if(active===4){
+      assert.equal(await page.locator('.curation-model-essay').count(),3);
+      assert.equal(await page.locator('.curation-essay-unit.is-current').count(),1);
+    }
+  }
 }
 async function auditInitialPodcast(page){
   await waitForAudio(page);
@@ -261,6 +262,8 @@ async function auditListeningJourney(page){
     assert.equal(transaction.text,expected.text);assert.equal(transaction.destination,expected.destination);
     assert(Math.abs(transaction.audioTime-expected.end)<.08,{transaction,expected});assert.equal(transaction.playbackStart,expected.start);
     if(index===15){
+      assert.deepEqual(await page.evaluate(()=>({cue:cueIndex+1,paused:audio.paused,confirmed:podcastController23.snapshot().heardIds.length})),{cue:16,paused:true,confirmed:16});
+      await page.evaluate(()=>podcastController23.replay(16,false));
       const cue17Disclosure=await page.evaluate(()=>{
         const section=document.querySelector('.native-reader-host').shadowRoot.querySelector('[data-notes-section="viewers-choice"]');
         return {cue:cueIndex+1,open:section.open,label:section.querySelector('summary').textContent};
@@ -308,31 +311,46 @@ async function auditAtomicSourceUnits(page){
   });
   assert.deepEqual(gaps,[],'Every authority text/visual unit must resolve in source order');
   const reviewed=await page.evaluate(()=>sourceUnits23.map(r=>({id:r.id,p:r.p,q:r.q,excerpt:r.excerpt,kind:r.kind,componentIds:r.componentIds,relatedVisualSelectors:r.relatedVisualSelectors})));
-  assert.equal(reviewed.length,219,'The Golden Manual v8.2 whole-source Stage 4 inventory must remain complete');
+  assert.equal(reviewed.length,220,'The Golden Manual v8.2 whole-source Stage 4 inventory must remain complete');
   assert.equal(new Set(reviewed.map(r=>r.id)).size,reviewed.length);
-  assert.deepEqual([5,6,7,8,9,10].map(p=>reviewed.filter(r=>r.p===p).length),[28,21,46,27,47,50]);
-  assert.equal(reviewed.flatMap(r=>r.relatedVisualSelectors).length,14);assert.equal(reviewed.filter(r=>r.kind==='text').length,219);assert.equal(new Set(reviewed.flatMap(r=>r.componentIds)).size,424);
+  assert.deepEqual([5,6,7,8,9,10].map(p=>reviewed.filter(r=>r.p===p).length),[28,21,46,27,47,51]);
+  assert.equal(reviewed.flatMap(r=>r.relatedVisualSelectors).length,14);assert.equal(reviewed.filter(r=>r.kind==='text').length,220);assert.equal(new Set(reviewed.flatMap(r=>r.componentIds)).size,428);
   assert.equal(reviewed.find(r=>r.id==='p5-u2').q,'Puddle Starts a Flood!');
   assert.equal(reviewed.find(r=>r.id==='p5-u7').excerpt,'Viewers expressed shock on Monday at the disasters that befell celebrity chef William Puddle in the Teen NetChef TV test kitchen.');
   assert(reviewed.find(r=>r.id==='p10-u50').relatedVisualSelectors.includes('.chef-reviews'));
   await page.evaluate(()=>jump23(rows.findIndex(r=>r.stage===3)));
-  const seen=[];const norm=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+  const seen=[],trips=[],visits={};
   for(let n=0;n<reviewed.length+30;n++){
     if(await page.locator('#pop[open]').count())await page.locator('#pop button').first().click();
-    const state=await page.evaluate(()=>({index:i,routing,stage:rows[i].stage,id:rows[i].sourceUnitId,q:rows[i].q,excerpt:rows[i].excerpt,kind:rows[i].kind,phase:routePhase(),marked:[...native.querySelectorAll('mark.target')].map(n=>n.textContent).join(''),visual:!!native.querySelector('.curation-visual-target.target'),quote:$s('#curation-quote').textContent,prompts:$s('#curation-explanation').querySelectorAll('.curation-authority-analysis dt').length,status:$s('#curation-explanation').querySelector('.curation-answer-status')?.textContent||'',last:rows[i].stage===3&&rows[i+1]?.stage===4}));
+    const state=await page.evaluate(()=>({index:i,routing,stage:rows[i].stage,mode:rows[i].mode,
+      target:rows[i].mode==='back'?rows[i].from:rows[i].target,minutes:native.querySelectorAll('.ev-review .ev-speech').length,
+      id:rows[i].sourceUnitId,q:rows[i].q,excerpt:rows[i].excerpt,kind:rows[i].kind,phase:routePhase(),marked:[...native.querySelectorAll('mark.target')].map(n=>n.textContent).join(''),visual:!!native.querySelector('.curation-visual-target.target'),quote:$s('#curation-quote').textContent,prompts:$s('#curation-explanation').querySelectorAll('.curation-authority-analysis dt').length,status:$s('#curation-explanation').querySelector('.curation-answer-status')?.textContent||'',last:rows[i].stage===3&&rows[i+1]?.stage===4}));
     if(state.stage!==3)break;
-    if(state.phase!=='visit'){
+    if(n%50===0)console.log('Stage 4 · '+(n+1)+' / 247');
+    visits[state.mode]=(visits[state.mode]||0)+1;
+    if(state.mode==='recall')assert(state.minutes>0,'Confirmed cue missing its transcript');
+    if(state.mode==='compare'||state.mode==='back'){
+      trips.push(state.mode);
+      const source=reviewed.find(x=>x.id===state.target);
+      assert.equal(state.marked,source.excerpt,state.target);
+    }
+    if(state.mode==='read'){
       assert.equal(state.quote,state.kind==='visual'?'視覺單位 · '+state.q:state.excerpt,state.id);
-      if(state.kind==='visual')assert.equal(state.visual,true,state.id);else assert.equal(norm(state.marked),norm(state.excerpt),state.id);
+      if(state.kind==='visual')assert.equal(state.visual,true,state.id);else assert.equal(state.marked,state.excerpt,state.id);
       assert.equal(state.prompts,4,state.id);assert.match(state.status,/^作答決定：/,state.id);
       if(seen.at(-1)!==state.id)seen.push(state.id);
     }
-    if(state.last){await page.locator('#curation-next').click();assert.equal(await page.locator('#curation-next').isDisabled(),true);break;}
+    if(state.last){await page.locator('#curation-next').click();await page.waitForFunction(()=>rows[i].stage===4);assert.equal(await page.locator('#curation-next').isEnabled(),true);break;}
     await page.locator('#curation-next').click();
     await page.waitForFunction(before=>i!==before.index||routePhase()!==before.phase||routing!==before.routing||diag.open,state,{timeout:5000});
   }
   assert.deepEqual(seen,reviewed.map(r=>r.id),'Every atomic source unit must be visited separately through Next');
-  assert.equal(await page.locator('[data-chapter=writing]').isDisabled(),true);
+  assert.equal(await page.locator('[data-chapter=writing]').isEnabled(),true);
+  assert.deepEqual(visits,{read:220,compare:8,back:8,recall:10,audit:1});
+  assert.deepEqual(trips,Array(8).fill(['compare','back']).flat());
+  assert.equal(await page.locator('[data-claim]').count(),45);
+  assert.equal(await page.locator('.curation-model-essay').count(),3);
+  assert.equal(await page.locator('.curation-essay-unit.is-current').isVisible(),true);
 }
 async function auditOtherContracts(page){
   await auditAtomicSourceUnits(page);
@@ -355,16 +373,19 @@ async function auditOtherContracts(page){
   const result=await page.evaluate(()=>{
     const contact=sourceUnits23.find(row=>row.excerpt.startsWith('Neither Puddle, nor the director'));
     const rumour=sourceUnits23.find(row=>row.excerpt.startsWith('With rumours of a new show'));
-    return {contactType:contact?.t,contactStatus:contact?.status,rumourType:rumour?.t,rumourStatus:rumour?.status,writingDisabled:$s('[data-chapter=writing]').disabled,modelVisible:!!document.querySelector('[data-current-essay-unit="true"]')};
+    return {contactType:contact?.t,contactStatus:contact?.status,rumourType:rumour?.t,rumourStatus:rumour?.status,writingDisabled:$s('[data-chapter=writing]').disabled,modelVisible:!!native.querySelector('.curation-essay-unit.is-current')?.getClientRects().length};
   });
-  assert.equal(result.contactType,5);assert.equal(result.rumourType,6);assert.equal(result.writingDisabled,true);assert.equal(result.modelVisible,false);
+  assert.equal(result.contactType,5);assert.equal(result.rumourType,6);assert.equal(result.writingDisabled,false);assert.equal(result.modelVisible,true);
   assert(result.contactStatus&&result.rumourStatus,result);
 }
 async function chromiumRun(){
   const browser=await chromium.launch();
   try{
     const page=await browser.newPage({reducedMotion:'no-preference'}),errors=[];page.on('pageerror',error=>errors.push(error.message));
-    await auditEntryLaunch(page);await fresh(page);await auditCumulativeStageEntry(page);await fresh(page);await auditBoss(page);await enterPodcast(page);await waitForAudio(page);await auditInitialPodcast(page);await auditSentenceAlignment(page);await auditListeningJourney(page);await auditOtherContracts(page);
+    page.setDefaultTimeout(90000);await auditEntryLaunch(page);await fresh(page);await auditCumulativeStageEntry(page);await fresh(page);await auditBoss(page);await enterPodcast(page);await waitForAudio(page);await auditInitialPodcast(page);await auditSentenceAlignment(page);await auditListeningJourney(page);
+    console.log('Chromium · All 17 listening stops and saved notes passed');
+    await auditOtherContracts(page);
+    console.log('Chromium · All 247 evidence steps and writing handoff passed');
     assert.deepEqual(errors,[]);
   }finally{await browser.close()}
 }
@@ -390,4 +411,8 @@ async function webkitRun(){
     await page.locator('#play').click();assert.deepEqual(errors,[]);
   }finally{await browser.close()}
 }
-(async()=>{await chromiumRun();await firefoxRun();await webkitRun()})().catch(error=>{console.error(error);process.exitCode=1});
+(async()=>{
+  await chromiumRun();
+  await firefoxRun();console.log('Firefox playback passed');
+  await webkitRun();console.log('WebKit playback passed');
+})().catch(error=>{console.error(error);process.exitCode=1});

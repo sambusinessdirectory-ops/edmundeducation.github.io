@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2019-b2-evidence-writing-v12-20261229",
-  "scope": "2019 B2 · Repair Stage 4 and Stage 5, their recording and note links, progress migration and source navigation.",
-  "currentReleaseNote": "2019 B2 v12 includes 279 print decisions, 16 timed listening reviews, an audit and 262 writing steps across Tasks 8, 9 and 10.",
+  "release": "paper3-2023-b2-evidence-writing-20261229",
+  "scope": "2023 B2 Super Curation, Stages 4 and 5, with listening evidence, progress and source-navigation repairs.",
+  "currentReleaseNote": "220 original paper readings cover 428 components. Ten meeting reviews integrate verified listening with paper evidence. Three revised model tasks open directly and support 85 source-and-return cycles.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -638,12 +638,12 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "4559a859cee718e217f9e1bbae82a5e298b341115f8e573898ae82a8a3ddd0ed",
+      "sha256": "4a7e54161e721b24afa8581242e2a62b35be56c35dcc67cb983e8a8e880ebacb",
       "requirements": [
         "V7-GOV-01",
-        "V7-TEST-02"
+        "V7-TEST-01"
       ],
-      "evidence": "Records the governed 2019 Stage 5 paragraph release, cache keys, sentence-level teaching preservation and complete cross-stage verification.",
+      "evidence": "Lists all 2023 B2 evidence IDs, applicable citations and regression commands.",
       "status": "verified"
     },
     {
@@ -2522,82 +2522,578 @@
         "V7-TEST-01"
       ],
       "evidence": "Restores missing recording links and precise page positions, preserves notes and a single player, reconciles the 112 rows into 71 facts plus context and aliases, and derives use marks from visits. Verified forward, repeat, rewind, escape, storage failure, migration, import and all five save slots."
+    },
+    {
+      "path": "docs/paper3/2023_B2_STAGE4_SOURCE_MAPPING.md",
+      "sha256": "ccf2a8751760f73916449b7520765a89dd60f6fb2c0cc2301e7caae7757e9b65",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Shows each preserved reading, its source and component count, including the final acknowledgement.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/evidence.js",
+      "sha256": "6e73b1155cd26175831c211a22cf98f3790b3f47aee78f6ab0d29c7e119c0e48",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "Stage 4 renders the individual teaching decision, reading prompts, cross-checks and heard-only meeting cards. Stage 5 mounts three complete models, then shows each source and returns to the active sentence. The task bank tracks collection and use separately.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/guide-data.js",
+      "sha256": "0ccf0378cc0049307de92bbf46149bcab71186332bc2543550e6823e1ebea365",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "The edition contains 220 decisions, 45 distinct content points, ten meeting comparisons and 46 model units. All 85 source references have specific quote ranges. Context-only references have no automatic credit.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/index.html",
+      "sha256": "f9c649135cacbf1084a73a683649538e3ae6c7724e4cc77d49694fa5375d0bd7",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "The rebuilt entry point embeds the edition and six illustrations. All five chapters are selectable. No marking data script is loaded.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/journey.js",
+      "sha256": "cc1f2bb0c11397cb6798225e9119a2eaa92a1f0298adf5c8a95aafada971c90a",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "Preserves the 219 original locators and separates the acknowledgement, eight visits and returns, ten listening comparisons and final audit. The three writing tasks have 216 individually addressable positions.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/lesson.js",
+      "sha256": "9dac84a4e8d1f61722aa3ccbe56b6de9b211c435cf10e204ae5d53c4e4154944",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "Gives the added steps distinct stable keys. Preserves the current reading or writing step without treating navigation as playback.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/meeting.js",
+      "sha256": "131d339232dfbe6dc5b949828e9fc728c516edd960dfb21c805427e425efe98b",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "Rounds display time to centiseconds before flooring each second. Cue 8 displays 3:03 and cue 11 displays 4:48. The media endpoints are unchanged.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/podcast-v4.js",
+      "sha256": "08db423137e6e31ae23f50a32325d7f5105073f207c71806a7caceba783cb464",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "Projects generated lines from confirmed stops into six existing note areas and retains independent student text.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/podcast-v7.js",
+      "sha256": "5c141774e661d320eb6b6d96eac43b8ff2e19e4b2ef4ef1297935227d9fe650b",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "The single player records confirmed stops before typing, preserves state outside listening, and retracts affected evidence on rewind.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/reader-storage.js",
+      "sha256": "76e2529f69479270dcca5ae05a35a168d6960c504beeb47d360e9459bda5541a",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "Keeps a recovery snapshot for each old slot. Removes unreliable completion and generated notes from the previous bulk completion pattern while retaining drafts and ordinary personal text.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/reader-upgrade.js",
+      "sha256": "e11a12e99ced9ed81226b64aafbc1e7e800a7ac0fc4807b0e5cdb87f88303e3a",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "The reading view and guided lesson use the revised task texts. Planning, Subject and answer fields use the native note store.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/reference-shell.js",
+      "sha256": "2838792f4225fef4bc48a3feea49a665208ec33fee00099fede64d3b3b713567",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Exact paper offsets preserve printed punctuation and trademark characters. The same annotator projects individual source ranges for reading, rejection and writing.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/reference/interactions.js",
+      "sha256": "bb87a642c1ec1ade6874ae4e20cd0286fc63095a194f64a36b56edfb93cbfafc",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "Rail, page selection, bookmarks and picker navigate by stable position without filling earlier chapters. Slot switches suspend pending writes before applying the new state.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/reference/layout.js",
+      "sha256": "4a2cf6cd6dccb0dbe561e08815d144b0c760c47a57cf91e2511dd1a965ad3f41",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Adds an editable Subject to the native Task 9 page. Its stored value stays independent of the body.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/reference/source-focus.js",
+      "sha256": "7b2697e3ad70bba1f567c63fa3bda7668d708152fbffdbaae34b834ecd828fa1",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Focuses the current paper, comparison or meeting card and clears the arrow after leaving it. Writing preserves page scroll during each visit.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/curation/source-units.js",
+      "sha256": "0281bc32af51a5d37f6d084a1b3d3a490ef5b736013be2f49eb3f9854047be96",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Preserves the original unit order, adds the D10 acknowledgement and records exact ranges for native text and fourteen visual anchors.",
+      "status": "verified"
+    },
+    {
+      "path": "paper3/2023-b2/stage4-evidence-ledger.json",
+      "sha256": "144c0502e3809097ff639f7af42a7505015bffbf4ff4ede728805f73326d5850",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Reconciles 414 text components and 14 visuals with 220 readings. The authority record retains its original independent review status.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/build-2023-b2-reader.py",
+      "sha256": "8e5e7d778f04f49498887e69cbdf5c27220383ba9a74151a2fc6cdba3f482367",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Inlines the ordered reader scripts and the six 2023 teaching illustrations without a network dependency for those images.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/check-2023-b2-v7.cjs",
+      "sha256": "b6d1088f7238fab1500acb91b5e487250f7a430cb74f4cc9d4f723c73396f1c2",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "Verifies the real entry link, five fresh jumps, 17 playback transactions, reload, 247 learner actions and the Stage 5 handoff. Checks the cue 16 pause before selecting cue 17.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/2023-b2-stage4-reviewed-boundaries.json",
+      "sha256": "3210b4089828e2089a9f87322de825cce3ed694c3dbdf8706187b66a80d6e1c1",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Describes the final four-component acknowledgement, the printed evidence for handwashing and exact reading boundaries.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/check-2023-b2-models.cjs",
+      "sha256": "4bf10e3152b1e8ca1b5a1f65e5b6df2ce2b3d06eb518264540c98feabfa31bbe",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Pins the authored models and claim-use records. Walks 216 writing positions, measuring visibility, ink, source quotations, and unchanged position on every return.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/generate-2023-b2-stage4.mjs",
+      "sha256": "6934b896a48c24393011deee7c4869bef3455ec4e9b2f8d484e726afa80c7ab7",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Converts authority components to native printed offsets without compatibility expansion and refuses unresolved anchors.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/test-2023-b2-integrity.cjs",
+      "sha256": "0a991df26d20d72422f696f1a0ce50fe89c8275e631f919cf8809a86d2d5143d",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "Exercises six listening cutoffs, translated readings, window movement and resizing, return, mobile controls and clock labels.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/test-2023-b2-lifecycle.cjs",
+      "sha256": "ad84854b0cce10072efa6839bcab501850fc71296db2ea2913f32912dd08dfbf",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "evidence": "Exercises all five slots, exports and imports, legacy migration, mid-note reload, rewind, recovery without storage and the link back to playback.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/test-2023-b2-source-ranges.cjs",
+      "sha256": "3592002964d1c12d1e8c1cdad619d35352471437c6111880281aff69da87869a",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Compares native ranges and original quotations across every paper row, including clause colours, old bookmark mappings and writing-source spans.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/test-2023-b2-stage4-ledger.py",
+      "sha256": "fe063eb2dd10e9a8d084f9aecb9288c43d326f667625cb4d184a666c63ecdd7b",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Checks physical boundaries, clauses, visuals, old IDs and equality with the embedded reading records.",
+      "status": "verified"
+    },
+    {
+      "path": "tools/paper3/test-2023-b2-stage4-safari.mjs",
+      "sha256": "02ff7670a86ef9065127d694c72611b68a0a8406ea6e51b10a001e157da1c077",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Verifies the complete forward and backward route, source visibility and navigation into writing. Records the selected browser engine.",
+      "status": "verified"
     }
   ],
   "verificationCommands": [
-    "node tools/paper3/test-2019-b2-crosswalk.cjs",
-    "node tools/paper3/test-2019-b2-storage.cjs",
-    "node tools/paper3/test-2019-b2-interactions.cjs chromium",
-    "node tools/paper3/test-2019-b2-playback.cjs chromium",
-    "AUDIO=real MOTION=no-preference node tools/paper3/test-2019-b2-repair.cjs",
-    "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 1100",
-    "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 768",
-    "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 640",
-    "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 webkit 390",
-    "node tools/paper3/test-b1-entries.cjs http://127.0.0.1:47619",
-    "node tools/paper3/test-b1-full.cjs http://127.0.0.1:47619 /tmp/b1-checks",
-    "node tools/test-dse-paper3-analysis-portal.mjs",
-    "node tools/paper3/test-2024-b1.cjs",
-    "node --check paper3/2013-b1/super-curation.js",
-    "node --check paper3/2013-b1/super-curation-data.js",
-    "node --check paper3/2013-b1/super-curation-stage2-data.js",
-    "node tools/test-2013-b1-super-curation-part2.cjs",
-    "BROWSER=firefox node tools/test-2013-b1-super-curation-part2.cjs",
-    "PAGE_URL=<local-2013-b1-url> SCREENSHOT_DIR=<temporary-dir> node tools/test-2013-b1-part1-browser.mjs",
-    "BROWSER=firefox PAGE_URL=<local-2013-b1-url> SCREENSHOT_DIR=<temporary-dir> node tools/test-2013-b1-part1-browser.mjs",
-    "node --check paper3/2020-b2/super-curation-stage4-data.js",
-    "node --check paper3/2020-b2/super-curation-stage4.js",
-    "node --check tools/paper3/generate-2020-b2-stage4-data.mjs",
-    "node tools/paper3/generate-2020-b2-stage4-data.mjs",
-    "CURATION_BASE_URL=http://127.0.0.1:8768 node tools/paper3/test-2020-b2-stage4.mjs",
-    "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage4.mjs",
-    "CURATION_BASE_URL=http://127.0.0.1:8768 node tools/paper3/test-2020-b2-stage3-seek.mjs",
-    "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage3-seek.mjs",
-    "CURATION_BASE_URL=http://127.0.0.1:8768 node tools/paper3/test-2020-b2-stage-access.mjs",
-    "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage-access.mjs",
-    "node tools/paper3/build-2020-b2-stage5-ledger.mjs",
-    "CURATION_BASE_URL=http://127.0.0.1:8768 node tools/paper3/test-2020-b2-stage5.mjs",
-    "CURATION_BASE_URL=http://127.0.0.1:8768 CURATION_BROWSER=firefox node tools/paper3/test-2020-b2-stage5.mjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <Stage 4 listed files>",
-    "node paper3/2015-b2/tests/stage3-conformance.mjs",
-    "node tools/acceptance-2015-b2-stage4.mjs",
-    "node tools/test-2015-b2-cumulative-stages.mjs",
-    "node tools/test-2015-b2-stage4.mjs",
-    "node tools/test-2015-b2-stage5.mjs",
-    "node tools/test-2015-b2-stage5-model-preview.mjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <release changed files>",
-    "node tools/test-2016-b2-super-curation-part3.mjs",
-    "node tools/e2e-2016-b2-super-curation-part3.mjs",
-    "node tools/test-2016-b2-super-curation-part4.mjs",
-    "node tools/e2e-2016-b2-super-curation-part4.mjs",
-    "node tools/test-2016-b2-super-curation-part5.mjs",
-    "node tools/e2e-2016-b2-super-curation-part5.mjs",
-    "node --check paper3/2019-b2/super-curation.js",
-    "node tools/test-2019-b2-stage3-seek-projection.cjs",
-    "node tools/paper3/verify-2019-b2-stage4-analysis-fidelity.mjs <canonical-2019-analysis.md>",
-    "node tools/test-2019-b2-stage4-complete-analysis.cjs",
-    "node tools/test-2019-b2-stage5-full-model.cjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2019 release changed files>",
-    "node --check paper3/2021-b1/super-curation-data.js",
-    "node --check paper3/2021-b1/super-curation.js",
-    "node tools/paper3/check-2021-b1-part1.mjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files <2021 B1 Part 1 changed files>",
-    "node tools/test-2014-b1-part1-browser.mjs",
-    "python3 tools/paper3/audit_native_archive.py paper3",
-    "BROWSERS=chromium,webkit node tools/paper3/test-2024-b1.cjs http://127.0.0.1:8784 ../b1/evidence",
-    "node tools/test-dse-paper3-2026-readers.mjs",
-    "node tools/test-dse-paper3-analysis-data.mjs",
-    "node tools/test-paper3-b2-sentence-analysis.mjs",
-    "node tools/test-paper3-b2-listening-notes.mjs",
+    "python3 tools/build-2023-b2-reader.py",
+    "node tools/validate-2023-b2-verbatim.mjs",
+    "node tools/paper3/validate-v7-requirements.mjs",
+    "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+    "node tools/check-2023-b2-v7.cjs \"$URL\"",
+    "node tools/paper3/test-2023-b2-page10-annotations.cjs",
+    "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+    "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+    "node tools/paper3/test-2023-b2-integrity.cjs webkit",
+    "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+    "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+    "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+    "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
     "node tools/paper3/test-verify-paper3-compliance.mjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files ../b1/changes.txt",
-    "BROWSERS=chromium node tools/test-2014-b1-part2-browser.mjs",
-    "node tools/test-2014-b1-part3.mjs",
-    "node tools/test-2014-b1-transfer.mjs",
-    "FROM_START=1 node tools/test-2014-b1-final.mjs"
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files /tmp/paper3-2023-b2-paths.txt"
   ],
   "result": "verified",
-  "revision": "paper3-2019-b2-evidence-writing-v12-20261229",
+  "revision": "paper3-2023-b2-evidence-writing-20261229",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -6886,64 +7382,128 @@
       "id": "P3-2023-STAGE4-INDEX",
       "path": "paper3/2023-b2/curation/index.html",
       "status": "verified",
-      "sha256": "23ede599a0adc093c6d527e0afd3f766990581b517f96cc00664d6623a111965",
+      "sha256": "f9c649135cacbf1084a73a683649538e3ae6c7724e4cc77d49694fa5375d0bd7",
       "requirementIds": [
         "V7-GOV-01",
+        "V7-SRC-01",
         "V7-NAV-01",
         "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
         "V7-TEST-01",
-        "V8-SRC-03"
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
       ],
       "goldenManualCitations": [
-        "The interactive reference uses vertically scrolling source pages with a fixed progress bar, left curation dock and right evidence inventory."
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
       ],
       "lineByLineCitations": [
-        "The 2025 reference keeps all original source pages in one document and changes chapter state without replacing the source reader."
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
       ],
       "verification": [
-        "The deterministic builder embeds 219 reviewed navigation units, all 428 reconciled analyses and their clause-level mark metadata; Chromium verifies the corrected page-10 Task B/context/rejection rendering, cleared route arrow, pages 1-18 and cumulative carry-forward layers."
+        "The rebuilt entry point embeds the edition and six illustrations. All five chapters are selectable. No marking data script is loaded.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
       ]
     },
     {
       "id": "P3-2023-STAGE4-LESSON",
       "path": "paper3/2023-b2/curation/lesson.js",
       "status": "verified",
-      "sha256": "2868f79c7ec5c69c6e816f372e377a154973d49c7398e536f95baf9dcd2d67ed",
+      "sha256": "9dac84a4e8d1f61722aa3ccbe56b6de9b211c435cf10e204ae5d53c4e4154944",
       "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
         "V7-STATE-01",
         "V7-STATE-02",
-        "V8-SRC-03"
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
       ],
       "goldenManualCitations": [
-        "Stable descriptive source-unit IDs, not numerical positions alone, must own progress and migration state."
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
       ],
       "lineByLineCitations": [
-        "The reference architecture resolves the active source unit through a stable teaching key."
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
       ],
       "verification": [
-        "Stage 4 keys resolve to generated sourceUnitId values while all earlier-stage key paths remain unchanged; JavaScript syntax and ledger checks pass."
+        "Gives the added steps distinct stable keys. Preserves the current reading or writing step without treating navigation as playback.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
       ]
     },
     {
       "id": "P3-2023-STAGE4-SHELL",
       "path": "paper3/2023-b2/curation/reference-shell.js",
       "status": "verified",
-      "sha256": "fb9fb36a0ee8eb57ad7a183ceeecb399d8bef22cf82c660f662e2471ffa99301",
+      "sha256": "2838792f4225fef4bc48a3feea49a665208ec33fee00099fede64d3b3b713567",
       "requirementIds": [
+        "V7-GOV-01",
         "V7-SRC-01",
-        "V7-A11Y-01",
         "V7-NAV-01",
-        "V7-MOTION-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
         "V8-SRC-03"
       ],
       "goldenManualCitations": [
-        "The central original document remains the primary reading surface; the dock and evidence bank are reference aids with separate scroll."
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
       ],
       "lineByLineCitations": [
-        "The reference analysis card changes the active phrase and explanation while the complete original page sequence remains in the reader."
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
       ],
       "verification": [
-        "The shell keeps original pages 1-18 mounted in printed order and renders each approved clause with its own Task A/B/C, context or Type 6 treatment while retaining 219 sentence-level navigation steps, four-prompt cards and strict completion migration."
+        "Exact paper offsets preserve printed punctuation and trademark characters. The same annotator projects individual source ranges for reading, rejection and writing.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
       ]
     },
     {
@@ -6970,21 +7530,40 @@
       "id": "P3-2023-RELATED-AUDIO-PROJECTION",
       "path": "paper3/2023-b2/curation/podcast-v4.js",
       "status": "verified",
-      "sha256": "5b1e19999a93b24fc508f3240052055fe1c936dd7024022b3f8bb1f050917230",
+      "sha256": "08db423137e6e31ae23f50a32325d7f5105073f207c71806a7caceba783cb464",
       "requirementIds": [
-        "V7-MEDIA-03",
-        "V7-TYPE-01",
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
         "V7-STATE-01",
-        "V7-A11Y-01"
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
       ],
       "goldenManualCitations": [
-        "A supplied transcript must retain clause-level task classification and Type 6 rejection marks, while learner-controlled disclosure state remains explicit and persistent."
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state."
       ],
       "lineByLineCitations": [
-        "The reference transcript projects A/B/C answer evidence and red-struck non-answer clauses from the same classification ledger rather than a second summary layer."
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews."
       ],
       "verification": [
-        "Safari seeds the faulty release's legacy open keys, verifies all six sections still default closed and show 顯示相關錄音內容, then verifies a manual open persists under the V2 key and shows 收起相關錄音內容; 10 Task A marks, 7 Task B marks, 9 Task C marks and 18 exact Type 6 strikes remain intact."
+        "Projects generated lines from confirmed stops into six existing note areas and retains independent student text.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit"
       ]
     },
     {
@@ -7011,62 +7590,122 @@
       "id": "P3-2023-CUMULATIVE-PODCAST",
       "path": "paper3/2023-b2/curation/podcast-v7.js",
       "status": "verified",
-      "sha256": "016e245a2589340270db4f578da6573262cdae250eee702ac414b106c8a95b19",
+      "sha256": "5c141774e661d320eb6b6d96eac43b8ff2e19e4b2ef4ef1297935227d9fe650b",
       "requirementIds": [
-        "V7-MEDIA-03",
-        "V7-NOTE-02",
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
         "V7-STATE-01",
-        "V7-STATE-02"
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
       ],
       "goldenManualCitations": [
-        "Later-stage cumulative projection must use deterministic cue completion and generated-note state without overriding a learner-controlled related-audio disclosure."
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state."
       ],
       "lineByLineCitations": [
-        "The 2025 Podcast controller separates current playback position, completed cue projection and generated notes so later stages can reuse reached evidence safely."
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews."
       ],
       "verification": [
-        "The browser gate drives the V7 owner directly to Cue 17 and verifies Viewer’s Choice remains closed with 顯示相關錄音內容; only the subsequent trusted summary click opens it. Direct Stage 3 and later-stage cumulative audio state remain unchanged."
+        "The single player records confirmed stops before typing, preserves state outside listening, and retracts affected evidence on rewind.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit"
       ]
     },
     {
       "id": "P3-2023-STAGE4-CONTROLLER",
       "path": "paper3/2023-b2/curation/reference/interactions.js",
       "status": "verified",
-      "sha256": "dd9c15b96d2a7a072ed5897285dac7689d5d0fed8927605a7a7ca386b73facaa",
+      "sha256": "bb87a642c1ec1ade6874ae4e20cd0286fc63095a194f64a36b56edfb93cbfafc",
       "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
         "V7-NAV-01",
-        "V7-PROG-01",
         "V7-STATE-01",
         "V7-STATE-02",
-        "V7-NOTE-02"
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
       ],
       "goldenManualCitations": [
-        "The five-stage rail represents the stage index while the central original document remains the primary reading surface."
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
       ],
       "lineByLineCitations": [
-        "The established stage rail changes teaching state over one page stack; the Stage 5 workspace is added without removing the original sources."
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
       ],
       "verification": [
-        "Chromium verifies 18/18 source pages remain visible, direct Stage 2/3/4 entry retains 26 instruction marks, eight classification marks and six completed note fields without prior Next actions, manual scroll preserves the step, and the existing keyboard, reload, 219-unit completion and Stage 5-lock contracts remain intact."
+        "Rail, page selection, bookmarks and picker navigate by stable position without filling earlier chapters. Slot switches suspend pending writes before applying the new state.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
       ]
     },
     {
       "id": "P3-2023-STAGE4-LAYOUT",
       "path": "paper3/2023-b2/curation/reference/layout.js",
       "status": "verified",
-      "sha256": "6ecb8992fe577e0f8ef5b87f4a64e362a9016221ac0c9a30d591a9d5ad772eec",
+      "sha256": "4a2cf6cd6dccb0dbe561e08815d144b0c760c47a57cf91e2511dd1a965ad3f41",
       "requirementIds": [
+        "V7-GOV-01",
         "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
         "V8-SRC-03"
       ],
       "goldenManualCitations": [
-        "Candidate-visible source surfaces and meaningful visual elements must be preserved and independently targetable."
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
       ],
       "lineByLineCitations": [
-        "The reference reader keeps the authentic page surface as the focus target rather than replacing it with a summary."
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
       ],
       "verification": [
-        "Page 10 contains both authority emoticons, the end-of-Data-File notice, source acknowledgement and footer; all 14 visual selectors resolve in the static parser."
+        "Adds an editable Subject to the native Task 9 page. Its stored value stays independent of the body.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
       ]
     },
     {
@@ -7093,86 +7732,154 @@
       "id": "P3-2023-STAGE4-SOURCE-FOCUS",
       "path": "paper3/2023-b2/curation/reference/source-focus.js",
       "status": "verified",
-      "sha256": "e8ad597d9b711c3a94f59d18d2dfa28a9924ae7344eb6af78a23080a4294a98f",
+      "sha256": "7b2697e3ad70bba1f567c63fa3bda7668d708152fbffdbaae34b834ecd828fa1",
       "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
         "V7-NAV-01",
-        "V7-MOTION-01",
-        "V7-A11Y-01"
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
       ],
       "goldenManualCitations": [
-        "An ordinary source step smoothly centres the target; source-jump or route visits and reduced-motion mode use immediate positioning while preserving the same target and context."
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
       ],
       "lineByLineCitations": [
-        "The reference focus controller scrolls the persistent source document to the active phrase and preserves explicit visit/return phases."
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
       ],
       "verification": [
-        "Chromium exercises the page-6 route arrow, its page-8 visit and return, then jumps to page 10 and verifies the SVG is hidden, its path data is removed and its callout is hidden; ordinary motion and reduced-motion behavior remain unchanged."
+        "Focuses the current paper, comparison or meeting card and clears the arrow after leaving it. Writing preserves page scroll during each visit.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
       ]
     },
     {
       "id": "P3-2023-STAGE4-UNITS",
       "path": "paper3/2023-b2/curation/source-units.js",
       "status": "verified",
-      "sha256": "b9a8360be02bc128785ed55f3f93e156938122fde1c51af1cfade443b03c1615",
+      "sha256": "0281bc32af51a5d37f6d084a1b3d3a490ef5b736013be2f49eb3f9854047be96",
       "requirementIds": [
+        "V7-GOV-01",
         "V7-SRC-01",
+        "V7-NAV-01",
         "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
         "V7-TEST-01",
+        "V7-TEST-02",
         "V8-SRC-03"
       ],
       "goldenManualCitations": [
-        "Every source clause, fragment and meaningful visual must map to one learner-facing unit or a documented exclusion, with one type, one answer status and four approved prompts."
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
       ],
       "lineByLineCitations": [
-        "The 2025 reference advances through atomic source units and keeps paper-specific evidence separate from shared controller logic."
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
       ],
       "verification": [
-        "The exhaustive validator passes 219 unique pN-uN navigation IDs in 28/21/46/27/47/50 page order, 424 clause marks with exact source offsets and approved types, four prompts each, 14 attached visual selectors, four documented exclusions and legacy aliases for all former fragments."
+        "Preserves the original unit order, adds the D10 acknowledgement and records exact ranges for native text and fourteen visual anchors.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
       ]
     },
     {
       "id": "P3-2023-STAGE4-LEDGER",
       "path": "paper3/2023-b2/stage4-evidence-ledger.json",
       "status": "verified",
-      "sha256": "2452f0bfd131463e5a75740a3489c88a31fb74454ad3b03f40fbd414446a15a6",
+      "sha256": "144c0502e3809097ff639f7af42a7505015bffbf4ff4ede728805f73326d5850",
       "requirementIds": [
         "V7-GOV-01",
         "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
         "V7-TEST-01",
+        "V7-TEST-02",
         "V8-SRC-03"
       ],
       "goldenManualCitations": [
-        "A complete provenance-labelled source-unit ledger, not a count alone, is required before completion can be claimed."
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
       ],
       "lineByLineCitations": [
-        "Paper-specific evidence records retain source, target, task/type, answer action and originating teaching step."
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
       ],
       "verification": [
-        "The generated JSON contains 219 learner-facing navigation units plus the complete 428-entry analysis inventory; the validator proves every unit with a Task A/B/C clause receives that task as its primary type, with four documented exclusions and truthful NOT RUN reviews."
+        "Reconciles 414 text components and 14 visuals with 220 readings. The authority record retains its original independent review status.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
       ]
     },
     {
       "id": "P3-2023-STAGE4-CROSS-BROWSER-GATE",
       "path": "tools/check-2023-b2-v7.cjs",
       "status": "verified",
-      "sha256": "7f3702a738d719dbe0afedb32ca04f438b8337731502a7984fbb8399f5d8c2d9",
+      "sha256": "b6d1088f7238fab1500acb91b5e487250f7a430cb74f4cc9d4f723c73396f1c2",
       "requirementIds": [
-        "V7-TEST-01",
-        "V7-TEST-02",
+        "V7-GOV-01",
+        "V7-SRC-01",
         "V7-NAV-01",
         "V7-STATE-01",
-        "V7-MEDIA-03",
-        "V7-ROUTE-01",
-        "V8-SRC-03"
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
       ],
       "goldenManualCitations": [
-        "Acceptance must exercise the real production page, complete atomic source inventory, direct-stage preservation, reload recovery, audio state, source routes and the approved stage boundary."
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
       ],
       "lineByLineCitations": [
-        "The production-reference pattern validates cumulative projection, every atomic unit, forward state, restored state and cross-browser listening independently."
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
       ],
       "verification": [
-        "The CI gate requires all six related-audio controls to start closed with 顯示相關錄音內容, then plays the real 17-cue journey and asserts that arrival at Cue 17 leaves Viewer’s Choice closed. It also requires 219 reviewed source units, 28/21/46/27/47/50 page totals, 14 attached visual relationships, every unit through real Next routing, final completion without Stage 5, and the Chromium/Firefox/WebKit Stage 1-3 Podcast contracts."
+        "Verifies the real entry link, five fresh jumps, 17 playback transactions, reload, 247 learner actions and the Stage 5 handoff. Checks the cue 16 pause before selecting cue 17.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
       ]
     },
     {
@@ -10530,6 +11237,646 @@
         "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 768",
         "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 chromium 640",
         "node tools/paper3/test-2019-b2-repair.cjs http://127.0.0.1:8719/paper3/2019-b2/ /tmp/p3b2-2019 webkit 390"
+      ]
+    },
+    {
+      "id": "P3-23-B2-2023-B2-STAGE4-SOURCE-MAPPING-MD",
+      "path": "docs/paper3/2023_B2_STAGE4_SOURCE_MAPPING.md",
+      "status": "verified",
+      "sha256": "ccf2a8751760f73916449b7520765a89dd60f6fb2c0cc2301e7caae7757e9b65",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Shows each preserved reading, its source and component count, including the final acknowledgement.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-EVIDENCE-JS",
+      "path": "paper3/2023-b2/curation/evidence.js",
+      "status": "verified",
+      "sha256": "6e73b1155cd26175831c211a22cf98f3790b3f47aee78f6ab0d29c7e119c0e48",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Stage 4 renders the individual teaching decision, reading prompts, cross-checks and heard-only meeting cards. Stage 5 mounts three complete models, then shows each source and returns to the active sentence. The task bank tracks collection and use separately.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-GUIDE-DATA-JS",
+      "path": "paper3/2023-b2/curation/guide-data.js",
+      "status": "verified",
+      "sha256": "0ccf0378cc0049307de92bbf46149bcab71186332bc2543550e6823e1ebea365",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "The edition contains 220 decisions, 45 distinct content points, ten meeting comparisons and 46 model units. All 85 source references have specific quote ranges. Context-only references have no automatic credit.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-JOURNEY-JS",
+      "path": "paper3/2023-b2/curation/journey.js",
+      "status": "verified",
+      "sha256": "cc1f2bb0c11397cb6798225e9119a2eaa92a1f0298adf5c8a95aafada971c90a",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Preserves the 219 original locators and separates the acknowledgement, eight visits and returns, ten listening comparisons and final audit. The three writing tasks have 216 individually addressable positions.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-MEETING-JS",
+      "path": "paper3/2023-b2/curation/meeting.js",
+      "status": "verified",
+      "sha256": "131d339232dfbe6dc5b949828e9fc728c516edd960dfb21c805427e425efe98b",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews."
+      ],
+      "verification": [
+        "Rounds display time to centiseconds before flooring each second. Cue 8 displays 3:03 and cue 11 displays 4:48. The media endpoints are unchanged.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-READER-STORAGE-JS",
+      "path": "paper3/2023-b2/curation/reader-storage.js",
+      "status": "verified",
+      "sha256": "76e2529f69479270dcca5ae05a35a168d6960c504beeb47d360e9459bda5541a",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Keeps a recovery snapshot for each old slot. Removes unreliable completion and generated notes from the previous bulk completion pattern while retaining drafts and ordinary personal text.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-READER-UPGRADE-JS",
+      "path": "paper3/2023-b2/curation/reader-upgrade.js",
+      "status": "verified",
+      "sha256": "e11a12e99ced9ed81226b64aafbc1e7e800a7ac0fc4807b0e5cdb87f88303e3a",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "The reading view and guided lesson use the revised task texts. Planning, Subject and answer fields use the native note store.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-BUILD-2023-B2-READER-PY",
+      "path": "tools/build-2023-b2-reader.py",
+      "status": "verified",
+      "sha256": "8e5e7d778f04f49498887e69cbdf5c27220383ba9a74151a2fc6cdba3f482367",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Inlines the ordered reader scripts and the six 2023 teaching illustrations without a network dependency for those images.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-2023-B2-STAGE4-REVIEWED-BOUNDARIES-JSON",
+      "path": "tools/paper3/2023-b2-stage4-reviewed-boundaries.json",
+      "status": "verified",
+      "sha256": "3210b4089828e2089a9f87322de825cce3ed694c3dbdf8706187b66a80d6e1c1",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Describes the final four-component acknowledgement, the printed evidence for handwashing and exact reading boundaries.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-CHECK-2023-B2-MODELS-CJS",
+      "path": "tools/paper3/check-2023-b2-models.cjs",
+      "status": "verified",
+      "sha256": "4bf10e3152b1e8ca1b5a1f65e5b6df2ce2b3d06eb518264540c98feabfa31bbe",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Pins the authored models and claim-use records. Walks 216 writing positions, measuring visibility, ink, source quotations, and unchanged position on every return.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-GENERATE-2023-B2-STAGE4-MJS",
+      "path": "tools/paper3/generate-2023-b2-stage4.mjs",
+      "status": "verified",
+      "sha256": "6934b896a48c24393011deee7c4869bef3455ec4e9b2f8d484e726afa80c7ab7",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Converts authority components to native printed offsets without compatibility expansion and refuses unresolved anchors.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-TEST-2023-B2-INTEGRITY-CJS",
+      "path": "tools/paper3/test-2023-b2-integrity.cjs",
+      "status": "verified",
+      "sha256": "0a991df26d20d72422f696f1a0ce50fe89c8275e631f919cf8809a86d2d5143d",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Exercises six listening cutoffs, translated readings, window movement and resizing, return, mobile controls and clock labels.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-TEST-2023-B2-LIFECYCLE-CJS",
+      "path": "tools/paper3/test-2023-b2-lifecycle.cjs",
+      "status": "verified",
+      "sha256": "ad84854b0cce10072efa6839bcab501850fc71296db2ea2913f32912dd08dfbf",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03",
+        "V7-NOTE-01",
+        "V7-NOTE-02",
+        "V7-ARCH-01",
+        "V7-CUE-01",
+        "V7-CUE-02"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 6–7 and 177–178. Preserve the original recording clock and distinguish reached evidence from presentation state.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Exercises all five slots, exports and imports, legacy migration, mid-note reload, rewind, recovery without storage and the link back to playback.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "node tools/paper3/test-2023-b2-lifecycle.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs chromium",
+        "node tools/paper3/test-2023-b2-integrity.cjs webkit",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-TEST-2023-B2-SOURCE-RANGES-CJS",
+      "path": "tools/paper3/test-2023-b2-source-ranges.cjs",
+      "status": "verified",
+      "sha256": "3592002964d1c12d1e8c1cdad619d35352471437c6111880281aff69da87869a",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Compares native ranges and original quotations across every paper row, including clause colours, old bookmark mappings and writing-source spans.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-TEST-2023-B2-STAGE4-LEDGER-PY",
+      "path": "tools/paper3/test-2023-b2-stage4-ledger.py",
+      "status": "verified",
+      "sha256": "fe063eb2dd10e9a8d084f9aecb9288c43d326f667625cb4d184a666c63ecdd7b",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Checks physical boundaries, clauses, visuals, old IDs and equality with the embedded reading records.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-TEST-2023-B2-STAGE4-SAFARI-MJS",
+      "path": "tools/paper3/test-2023-b2-stage4-safari.mjs",
+      "status": "verified",
+      "sha256": "02ff7670a86ef9065127d694c72611b68a0a8406ea6e51b10a001e157da1c077",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+      ],
+      "verification": [
+        "Verifies the complete forward and backward route, source visibility and navigation into writing. Records the selected browser engine.",
+        "node tools/paper3/validate-v7-requirements.mjs",
+        "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
+        "node tools/check-2023-b2-v7.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
+        "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
+        "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
       ]
     }
   ]

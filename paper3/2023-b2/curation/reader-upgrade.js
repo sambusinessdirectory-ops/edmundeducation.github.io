@@ -92,7 +92,7 @@
     nativeRoot.append(card);
     nativeRoot.insertAdjacentHTML('beforeend',nativePages23.slice(start-1,end).join(''));
     const model=document.createElement('details');model.className='reader-model';
-    model.innerHTML='<summary>查看 Task '+task+' 參考範文 · 完成初稿後開啟</summary><pre></pre>';
+    model.innerHTML='<summary>查看 Task '+task+' 參考範文</summary><pre></pre>';
     model.querySelector('pre').textContent=models[task-8];
     nativeRoot.append(model);
   }

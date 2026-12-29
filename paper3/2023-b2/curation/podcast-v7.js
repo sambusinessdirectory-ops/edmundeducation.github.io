@@ -33,6 +33,46 @@ let podcastCurrentSentenceV7=-1;
 const podcastSentenceMetaV7=window.reviewUnits23.map((unit,index)=>({...unit,index}));
 window.podcastSentenceMetaV7=podcastSentenceMetaV7;
 
+
+// Keep media position and actual pauses separate. Seeking across a passage
+// can change the former without establishing that the learner listened to it.
+const confirmedStopsV7=new Set();
+for(const key of read23List('cur23-confirmed-cues')){
+  const cue=podcastCueMetaV7.find(c=>c.id===key||'cue:'+c.turn===key);
+  if(cue)confirmedStopsV7.add(cue.id);
+}
+function commitStopsV7(){
+  for(const cue of podcastCueMetaV7){
+    const key='cue:'+cue.turn;
+    if(confirmedStopsV7.has(cue.id))completed.add(key);
+    else {completed.delete(key);completed.delete('recall-'+cue.id)}
+  }
+  for(const key of [...completed])if(key.startsWith('heard:'))completed.delete(key);
+  for(const row of lesson23.writing){
+    if(row.mode==='visit'&&row.ref.startsWith('cue-')&&!confirmedStopsV7.has(row.ref))completed.delete(row.lessonId);
+  }
+  readerStore23.setItem('cur23-confirmed-cues',JSON.stringify([...confirmedStopsV7]));
+  chaptersDone();
+}
+function forgetAfterV7(through){
+  let changed=false;
+  for(const cue of podcastCueMetaV7)if(cue.index>through && confirmedStopsV7.delete(cue.id))changed=true;
+  if(changed)commitStopsV7();
+}
+function suspendPodcastV7(){
+  if(!podcastActivatedV7)return;
+  audio.pause();
+  if(typing||window.podcastTransactionV5){
+    clearPodcastWritingV7();window.podcastTransactionV5=false;
+    projectPodcastNotesV7();updatePodcastLessonV7();
+  }
+  persistPodcastStateV7();
+}
+function releaseReviewV7(){
+  if(scriptWindow.dataset.reviewMode==='true')window.lessonNavigation23?.leaveReviewForAudio();
+}
+
+
 function preparePodcastAudioOutputV7(){
   if(!audio.isConnected)panel.prepend(audio);
   audio.preload='auto';audio.playsInline=true;audio.controls=false;
@@ -72,15 +112,20 @@ function podcastCompletedAtTimeV7(value){
   return completed;
 }
 function podcastStateSnapshotV7(){
+  if(!podcastActivatedV7){
+    const saved=read23Record('cur23-audioState');
+    if(saved.version===7)return {...saved,heardIds:[...confirmedStopsV7]};
+  }
   const cue=podcastCueMetaV7[cueIndex]||podcastCueMetaV7[0];
   const mediaTime=Number(audio.currentTime),time=mediaTime>=cue.playbackStart-.08&&mediaTime<=cue.end+.08?mediaTime:podcastDesiredTimeV7;
   return {
     version:7,architecture:'continuous-single-owner',cueId:cue.id,j:cue.index,
     time:Number(time)||podcastOriginV7,done:!!done,
-    completedThrough:podcastCompletedThroughV7,field:cue.field,text:cue.text
+    completedThrough:podcastCompletedThroughV7,heardIds:[...confirmedStopsV7],field:cue.field,text:cue.text
   };
 }
 function persistPodcastStateV7(){
+  if(!podcastActivatedV7||!active)return;
   if(podcastStateLockV7||window.podcastTransactionV5)return;
   safePodcastWriteV4('cur23-audioState',JSON.stringify(podcastStateSnapshotV7()));
   safePodcastWriteV4('cur23-cue',String(cueIndex));
@@ -257,7 +302,7 @@ function setPodcastStateV7(index,{time,completed=false,completedThrough,play=fal
   const position=Number.isFinite(requested)?Math.max(cue.playbackStart,Math.min(cue.end,requested)):cue.playbackStart;
   podcastDesiredTimeV7=position;audio.currentTime=position;done=!!completed&&Math.abs(position-cue.end)<=.1;
   podcastCompletedThroughV7=Number.isInteger(completedThrough)?Math.max(-1,Math.min(cue.index,completedThrough)):(done?cue.index:Math.min(cue.index-1,podcastCompletedAtTimeV7(position)));
-  projectPodcastNotesV7();updatePodcastLessonV7();focusPodcastDestinationV7(cue);paintPodcastV7(true);
+  forgetAfterV7(podcastCompletedThroughV7);projectPodcastNotesV7();updatePodcastLessonV7();focusPodcastDestinationV7(cue);paintPodcastV7(true);
   window.podcastTransactionV5=false;podcastStateLockV7=false;
   if(persist)persistPodcastStateV7();if(play)playPodcastAudioV7();return cue;
 }
@@ -275,6 +320,10 @@ function restorePodcastStateV7(raw){
   return setPodcastStateV7(index,{time:repaired,completed,completedThrough});
 }
 function recordPodcastTransactionV7(cue){
+  confirmedStopsV7.add(cue.id);commitStopsV7();
+  // Save the complete transaction before the first animated character.
+  safePodcastWriteV4('cur23-audioState',JSON.stringify(podcastStateSnapshotV7()));
+  safePodcastWriteV4('cur23-cue',String(cueIndex));
   const transaction={cueId:cue.id,index:cue.index,playbackStart:cue.playbackStart,sourceStart:cue.sourceStart,sourceEnd:cue.sourceEnd,audioTime:Number(audio.currentTime.toFixed(3)),displayTime:Number((audio.currentTime-podcastOriginV7).toFixed(3)),destination:'notes-'+cue.field,text:cue.text,architectureVersion:'7-continuous-single-owner',releaseSha:new URL(location.href).searchParams.get('release')||''};
   window.podcastCueTransactions23.push(transaction);document.dispatchEvent(new CustomEvent('curation-cue-transaction',{detail:transaction}));
 }
@@ -291,19 +340,18 @@ function completePodcastCueV7(){
   updatePodcastLessonV7();paintPodcastV7(true);
 }
 function replayPodcastCueV7(index,play=false){
+  releaseReviewV7();
   const cue=podcastCueMetaV7[index];if(!cue)return;
   return setPodcastStateV7(index,{time:cue.playbackStart,completed:false,completedThrough:index-1,play});
 }
 function seekPodcastV7(value){
+  releaseReviewV7();
   const time=Math.max(podcastOriginV7,Math.min(podcastEndV7,podcastMediaTimeV7(value)));
   const index=podcastCueAtTimeV7(time),cue=podcastCueMetaV7[index],atEnd=Math.abs(time-cue.end)<=.06;
   return setPodcastStateV7(index,{time,completed:atEnd,completedThrough:podcastCompletedAtTimeV7(time)});
 }
-function completePodcastV7(){
-  const cue=podcastCueMetaV7.at(-1);
-  return setPodcastStateV7(cue.index,{time:cue.end,completed:true,completedThrough:cue.index});
-}
 function resumePodcastV7(){
+  releaseReviewV7();
   if(!audio.paused){audio.pause();return}
   const index=podcastNextCueAfterTimeV7(audio.currentTime);
   if(index<0){E('podcast-cue-status').textContent='17/17 已完成；可按停頓點重聽任何一段。';return}
@@ -317,7 +365,9 @@ function resumePodcastV7(){
 function activatePodcastV7(){
   active=rows[i]?.stage===2;panel.hidden=scriptWindow.hidden=!active;if(!active){audio.pause();return}
   surface.hidden=true;enhancePodcastSheet23();
-  if(!podcastActivatedV7){podcastActivatedV7=true;const saved=read23Record('cur23-audioState');restorePodcastStateV7(saved)}
+  if(!podcastActivatedV7){
+    podcastActivatedV7=true;const saved=read23Record('cur23-audioState');restorePodcastStateV7(saved)
+  }
   else{projectPodcastNotesV7();updatePodcastLessonV7();paintPodcastV7(true)}
 }
 window.activatePodcastV7=activatePodcastV7;
@@ -376,7 +426,7 @@ if(curationPrevButtonV7)curationPrevButtonV7.onclick=()=>rows[i].stage===2&&!pod
 window.podcastController23={
   version:7,cues:podcastCueMetaV7,activate:activatePodcastV7,persist:persistPodcastStateV7,
   snapshot:podcastStateSnapshotV7,replay:replayPodcastCueV7,seek:seekPodcastV7,
-  next:nextPodcastV7,previous:previousPodcastV7,paint:paintPodcastV7,completeAll:completePodcastV7
+  next:nextPodcastV7,previous:previousPodcastV7,paint:paintPodcastV7,reached:key=>confirmedStopsV7.has(key),suspend:suspendPodcastV7
 };
 // Compatibility names are read-only gateways to the V7 owner; no legacy timer
 // or handler remains active.
@@ -388,6 +438,16 @@ applyPodcastStateV5=(index,options={})=>setPodcastStateV7(index,{time:options.ti
 cueIndexAtTimeV5=podcastCueAtTimeV7;
 activatePodcastV5=activatePodcastV7;
 
+commitStopsV7();
+if(readerStore23.getItem('cur23-clean-legacy-notes')==='1'){
+  for(const field of podcastNoteFieldsV4){
+    const key='cur23-reader-note:'+field.note;
+    const answers=field.cues.map(index=>cues[index][2]).filter(Boolean);
+    const lines=repairPodcastFragmentsV4((readerStore23.getItem(key)||'').split('\n'),answers);
+    readerStore23.setItem(key,lines.filter(line=>!answers.includes(line.trim())).join('\n'));
+  }
+  readerStore23.removeItem('cur23-clean-legacy-notes');
+}
 activatePodcastV7();
 // Metadata may have loaded before V7 replaced the legacy onloadedmetadata
 // callback. In that case assigning currentTime during bootstrap was ignored.

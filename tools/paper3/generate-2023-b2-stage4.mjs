@@ -77,27 +77,49 @@ for(let part=1;part<pageParts.length;part+=2){
 }
 const expectedClause={5:62,6:40,7:71,8:61,9:90,10:104},clauseByPage=countsByPage(clauseUnits);
 if(clauseUnits.length!==428||!sameCounts(clauseByPage,expectedClause))throw Error(`Clause-analysis count mismatch: ${clauseUnits.length} ${JSON.stringify(clauseByPage)}`);
-const boundaries=boundaryManifest.units,expectedSource={5:28,6:21,7:46,8:27,9:47,10:50},sourceByPage=countsByPage(boundaries);
-if(boundaries.length!==219||boundaryManifest.total!==219||!sameCounts(sourceByPage,expectedSource))throw Error(`Reviewed source-boundary mismatch: ${boundaries.length} ${JSON.stringify(sourceByPage)}`);
+const boundaries=boundaryManifest.units,expectedSource={5:28,6:21,7:46,8:27,9:47,10:51},sourceByPage=countsByPage(boundaries);
+if(boundaries.length!==220||boundaryManifest.total!==220||!sameCounts(sourceByPage,expectedSource))throw Error(`Reviewed source-boundary mismatch: ${boundaries.length} ${JSON.stringify(sourceByPage)}`);
 
+// The original 219-unit manifest is a retained baseline. Do not omit the
+// acknowledgement on D10 or promote it into four independent fragments.
+const historic=boundaries.slice(0,219);
+if(!sameCounts(countsByPage(historic),{5:28,6:21,7:46,8:27,9:47,10:50})||
+   historic.at(-1)?.id!=='p10-u50'||boundaries.at(-1)?.id!=='p10-u51')
+ throw Error('The 219 original readings or the final acknowledgement changed order');
+
+// Preserve the authority excerpts. Only these seven differ in typography
+// from the native print transcription. No compatibility folding (™ => TM)
+// is permitted for DOM offsets. Normalised offsets are retained for older
+// callers. The renderer uses exact UTF-16 ranges, including punctuation.
+const paperQuotes=new Map([
+ ['df-p6-episode-1-is-called-fruit-pie','Episode 1 is called “Fruit Pie”'],
+ ['df-p8-junk-delete-reply-reply-all-forward-move-mark-unread-follow-up','Junk　 Delete　 Reply　 Reply All　 Forward　 Move　 Mark Unread　 Follow up'],
+ ['df-p9-including-food-safety-101','including “Food Safety 101”'],
+ ['df-p9-keep-it-separate-stupid','“Keep it separate, stupid!”'],
+ ['df-p9-while-burn-those-bugs','while “Burn those bugs”'],
+ ['df-p10-i-thought-the-101-section','I thought the “101” section,'],
+ ['df-p10-and-the-keep-it-separate-stupid-part-made-me-laugh','and the “Keep it separate, stupid!” part made me laugh!']
+]);
 const sandbox={};vm.runInNewContext(fs.readFileSync(layoutPath,'utf8')+';this.__nativePages23=nativePages23;',sandbox);
 const nativePages=sandbox.__nativePages23,boundaryRanges=new Map(),componentRanges=new Map();
 for(let page=5;page<=10;page++){
- const source=sourceNormalize(htmlToText(nativePages[page-1]));let cursor=0;
- for(const boundary of boundaries.filter(unit=>unit.p===page)){
-  const needle=sourceNormalize(boundary.q),at=source.indexOf(needle,cursor);
-  if(at<0)throw Error(`Reviewed source boundary not found: ${boundary.id} ${boundary.q}`);
-  boundaryRanges.set(boundary.id,{start:at,end:at+needle.length});cursor=at+needle.length;
+ const source=htmlToText(nativePages[page-1]);
+ function mapRanges(records,registry){
+  let cursor=0;
+  for(const item of records){
+   const quote=paperQuotes.get(item.id)??item.q;
+   const textStart=source.indexOf(quote,cursor);
+   if(!quote||textStart<0||sourceNormalize(quote)!==sourceNormalize(item.q))
+    throw Error('Printed range disagrees with '+item.id+' at '+cursor+' for '+quote);
+   const textEnd=textStart+quote.length,start=sourceNormalize(source.slice(0,textStart)).length;
+   registry.set(item.id,{start,end:start+sourceNormalize(quote).length,textStart,textEnd,quote});
+   cursor=textEnd;
+  }
  }
- cursor=0;
- for(const component of clauseUnits.filter(unit=>unit.p===page&&unit.kind==='text')){
-  const needle=sourceNormalize(component.excerpt),at=source.indexOf(needle,cursor);
-  if(at<0)throw Error(`Clause analysis not found in source order: ${component.id} ${component.excerpt}`);
-  componentRanges.set(component.id,{start:at,end:at+needle.length});cursor=at+needle.length;
- }
+ mapRanges(boundaries.filter(item=>item.p===page),boundaryRanges);
+ mapRanges(clauseUnits.filter(item=>item.p===page&&item.kind==='text'),componentRanges);
 }
 const componentsByBoundary=new Map(boundaries.map(unit=>[unit.id,[]]));
-const exclusionsByBoundary=new Map(boundaries.map(unit=>[unit.id,[]]));
 for(const component of clauseUnits){
  if(component.kind==='visual'){
   const anchor=visualAnchors.get(component.q);if(!anchor)throw Error(`Visual has no reviewed anchor: ${component.q}`);
@@ -106,9 +128,8 @@ for(const component of clauseUnits){
  const explicitAnchor=textAnchors.get(component.id);
  if(explicitAnchor){componentsByBoundary.get(explicitAnchor).push(component);continue;}
  const range=componentRanges.get(component.id);
- const boundary=boundaries.find(unit=>{if(unit.p!==component.p)return false;const candidate=boundaryRanges.get(unit.id);return range.start>=candidate.start&&range.end<=candidate.end;});
+ const boundary=boundaries.find(unit=>{if(unit.p!==component.p)return false;const candidate=boundaryRanges.get(unit.id);return range.textStart>=candidate.textStart&&range.textEnd<=candidate.textEnd;});
  if(boundary){componentsByBoundary.get(boundary.id).push(component);continue;}
- if(component.p===10&&range.start>=boundaryRanges.get('p10-u50').end){exclusionsByBoundary.get('p10-u50').push(component);continue;}
  throw Error(`Clause analysis crosses or misses reviewed boundaries: ${component.id}`);
 }
 
@@ -121,7 +142,7 @@ const units=boundaries.map(boundary=>{
  const textComponents=components.filter(component=>component.kind==='text');
  const taskTypes=[...new Set(textComponents.map(component=>component.t).filter(type=>type>=1&&type<=3))];
  if(taskTypes.length>1)throw Error(`Source unit mixes task-specific types and must be split: ${boundary.id} ${taskTypes.join(',')}`);
- // Sentence boundaries control learner navigation; the approved clause
+ // Sentence boundaries control learner navigation; the individual clause
  // analysis controls the primary task and every source mark. Otherwise a
  // Task A/B/C clue is flattened into generic green merely because its
  // sentence also contains context or an aside.
@@ -134,28 +155,36 @@ const units=boundaries.map(boundary=>{
   const detail=components.map(component=>`${component.kind==='visual'?`視覺「${component.q}」`:`「${component.excerpt}」`}：${component.prompts[index].text}`);
   if(index===1)detail.unshift(`整句判斷：${boundary.a}`);return{label,text:detail.join(' ')};
  });
- const documentedExclusions=exclusionsByBoundary.get(boundary.id).map(component=>({analysisId:component.id,exactPhrase:component.excerpt,reason:'出版來源聲明屬頁底行政資料；Golden Manual v8.2 的已審核第 10 頁 50 個 learner-facing source units 明確不另設一步。'}));
- const componentMarks=textComponents.map(component=>({id:component.id,q:component.excerpt,t:component.t,typeLabel:component.typeLabel,status:component.status,sourceStart:componentRanges.get(component.id).start}));
- return{id:boundary.id,p:boundary.p,kind:'text',q:boundary.q,excerpt:boundary.q,translation,t:primaryType,typeLabel:primaryTypeLabels[primaryType],status,prompts,a:prompts.map(prompt=>`${prompt.label}：${prompt.text}`).join('\\n'),authorityHeading:boundary.q,componentIds:components.map(component=>component.id),componentCount:components.length,componentMarks,legacyKeys:components.map(component=>component.id),relatedVisualSelectors:components.filter(component=>component.kind==='visual').map(component=>component.visualSelector),documentedExclusions};
+ const documentedExclusions=[];
+ const {textStart,textEnd}=boundaryRanges.get(boundary.id);
+ const componentMarks=textComponents.map(component=>{
+  const part=componentRanges.get(component.id);
+  const metadata=textAnchors.has(component.id);
+  if(metadata&&part.textEnd!==textStart)throw Error('Frame label no longer adjacent to '+boundary.id);
+  return {id:component.id,q:component.excerpt,t:component.t,typeLabel:component.typeLabel,status:component.status,sourceStart:part.start,textStart:part.textStart,textEnd:part.textEnd,...(metadata?{metadata:true}:{}),...(part.quote!==component.excerpt?{paperText:part.quote}:{})};
+ });
+ return{id:boundary.id,p:boundary.p,kind:'text',q:boundary.q,excerpt:boundary.q,textStart,textEnd,translation,t:primaryType,typeLabel:primaryTypeLabels[primaryType],status,prompts,a:prompts.map(prompt=>`${prompt.label}：${prompt.text}`).join('\\n'),authorityHeading:boundary.q,componentIds:components.map(component=>component.id),componentCount:components.length,componentMarks,legacyKeys:components.map(component=>component.id),relatedVisualSelectors:components.filter(component=>component.kind==='visual').map(component=>component.visualSelector),documentedExclusions};
 });
+for(const unit of units)if(/評分資料|評分指引/.test(unit.a))
+ throw Error('Explain the evidence using the paper and meeting: '+unit.id);
 const mappedIds=units.flatMap(unit=>unit.componentIds),excludedIds=units.flatMap(unit=>unit.documentedExclusions.map(item=>item.analysisId)),accounted=[...mappedIds,...excludedIds];
-if(accounted.length!==428||new Set(accounted).size!==428||clauseUnits.some(component=>!accounted.includes(component.id)))throw Error(`Clause reconciliation failed: mapped ${mappedIds.length}, excluded ${excludedIds.length}`);
+if(mappedIds.length!==428||excludedIds.length||new Set(units.slice(0,219).flatMap(unit=>unit.componentIds)).size!==424||units.at(-1).componentCount!==4||new Set(accounted).size!==428||clauseUnits.some(component=>!accounted.includes(component.id)))throw Error(`Clause reconciliation failed: mapped ${mappedIds.length}, excluded ${excludedIds.length}`);
 
 const sourceHash=sha256(markdown),boundaryHash=sha256(fs.readFileSync(boundaryPath,'utf8'));
 const types=countValues(units.map(unit=>unit.t)),statuses=countValues(units.map(unit=>unit.status));
 const sourceTitles={5:'Big Cheese Celebrity Food Gossip article',6:'Draft storyboard for the promotional video, with Dante Cruz’s comments',7:'Chat between William Puddle and Archie Li',8:'All staff weekly email from Dante Cruz',9:'Corporate Training Intranet page',10:'Corporate Training: reviews from previous participants'};
 const taskLabels={1:'Task A',2:'Task B',3:'Task C',4:'Semantic / relationship',5:'Instruction / update / evidence-state',6:'Rejected / unusable'};
-const ledgerUnits=units.map((unit,index)=>({id:unit.id,sourceId:`data-file-page-${unit.p}`,sourceTitle:sourceTitles[unit.p],printedPage:unit.p,readerPage:unit.p,section:unit.q,kind:unit.kind,exactPhrase:unit.excerpt,normalizedPhrase:ledgerNormalize(unit.excerpt),domTarget:`page ${unit.p} whole-source text match scoped by source order`,translation:unit.translation,task:taskLabels[unit.t],type:unit.t,typeLabel:unit.typeLabel,answerStatus:unit.status,evidenceBankAction:unit.status,prompts:unit.prompts,order:index+1,originatingStage4StepId:unit.id,clauseAnalysisIds:unit.componentIds,clauseAnalysisCount:unit.componentCount,relatedVisualSelectors:unit.relatedVisualSelectors,documentedExclusions:unit.documentedExclusions,authoritySha256:sourceHash,boundaryManifestSha256:boundaryHash,certification:'UNCERTIFIED'}));
+const ledgerUnits=units.map((unit,index)=>({id:unit.id,sourceId:`data-file-page-${unit.p}`,sourceTitle:sourceTitles[unit.p],printedPage:unit.p,readerPage:unit.p,section:unit.q,kind:unit.kind,exactPhrase:unit.excerpt,normalizedPhrase:ledgerNormalize(unit.excerpt),domTarget:'Native page text, UTF-16 interval [textStart, textEnd)',textStart:unit.textStart,textEnd:unit.textEnd,translation:unit.translation,task:taskLabels[unit.t],type:unit.t,typeLabel:unit.typeLabel,answerStatus:unit.status,evidenceBankAction:unit.status,prompts:unit.prompts,order:index+1,originatingStage4StepId:unit.id,clauseAnalysisIds:unit.componentIds,clauseAnalysisCount:unit.componentCount,relatedVisualSelectors:unit.relatedVisualSelectors,documentedExclusions:unit.documentedExclusions,authoritySha256:sourceHash,boundaryManifestSha256:boundaryHash,certification:'UNCERTIFIED'}));
 const componentOwner=new Map();
-for(const unit of units){for(const id of unit.componentIds)componentOwner.set(id,{sourceUnitId:unit.id,disposition:'learner-facing analysis'});for(const item of unit.documentedExclusions)componentOwner.set(item.analysisId,{sourceUnitId:unit.id,disposition:'documented administrative exclusion'});}
+for(const unit of units){for(const id of unit.componentIds)componentOwner.set(id,{sourceUnitId:unit.id,disposition:'learner-facing analysis'});for(const item of unit.documentedExclusions)throw Error('Unresolved exclusion '+item.analysisId);}
 const clauseAnalysisInventory=clauseUnits.map(component=>({...component,...componentOwner.get(component.id)}));
 fs.writeFileSync(ledgerPath,JSON.stringify({schemaVersion:2,authority:path.basename(sourcePath),authoritySha256:sourceHash,boundaryAuthority:path.basename(boundaryPath),boundaryManifestSha256:boundaryHash,certification:'UNCERTIFIED',reviewStatus:{nativeReader:'NOT RUN',studentWithoutMarkingScheme:'NOT RUN',projectOwner:'NOT RUN'},total:ledgerUnits.length,byPage:sourceByPage,clauseAnalysisTotal:clauseUnits.length,clauseAnalysisByPage:clauseByPage,types,statuses,units:ledgerUnits,clauseAnalysisInventory},null,2)+'\n');
 
 const escapeCell=value=>String(value??'').replace(/\|/g,'\\|').replace(/\r?\n/g,'<br>');
 const mappingRows=ledgerUnits.map(unit=>`| ${unit.order} | \`${unit.id}\` | \`${unit.sourceId}\` | ${unit.printedPage} | ${escapeCell(unit.exactPhrase)} | ${unit.clauseAnalysisCount} | ${escapeCell(unit.relatedVisualSelectors.join(', ')||'—')} | ${unit.task} | ${unit.typeLabel} | ${unit.answerStatus} | ${unit.documentedExclusions.length?escapeCell(unit.documentedExclusions.map(item=>item.exactPhrase).join('; ')):'—'} | \`paper3/2023-b2/curation/source-units.js\` (generated record \`${unit.id}\`) |`).join('\n');
-fs.writeFileSync(mappingPath,`# 2023 B2 Stage 4 source mapping\n\nStatus: **UNCERTIFIED**. Native-reader review: **NOT RUN**. Student-without-marking-scheme review: **NOT RUN**. Project-owner approval: **NOT RUN**.\n\nClause/visual-analysis authority: \`${path.basename(sourcePath)}\`\n\nAuthority SHA-256: \`${sourceHash}\`\n\nReviewed whole-source boundary authority: \`${path.basename(boundaryPath)}\`\n\nBoundary SHA-256: \`${boundaryHash}\`\n\nThis is the complete mapping for the Golden Manual v8.2 total of 219 learner-facing Stage 4 source units. All 428 clause/fragment/visual analyses are reconciled exactly once: 424 are displayed inside their whole-source unit and four page-footer publication fragments are documented administrative exclusions under the final reviewed unit.\n\n| # | Stable step ID | Source ID | Page | Exact whole-source unit | Preserved analyses | Visual selectors | Task / meaning | Primary type | One answer status | Documented exclusion | Implementation |\n| ---: | --- | --- | ---: | --- | ---: | --- | --- | --- | --- | --- | --- |\n${mappingRows}\n`);
+fs.writeFileSync(mappingPath,`# 2023 B2 Stage 4 source mapping\n\nStatus: **UNCERTIFIED**. Native-reader review: **NOT RUN**. Student-without-marking-scheme review: **NOT RUN**. Project-owner approval: **NOT RUN**.\n\nClause/visual-analysis authority: \`${path.basename(sourcePath)}\`\n\nAuthority SHA-256: \`${sourceHash}\`\n\nReviewed whole-source boundary authority: \`${path.basename(boundaryPath)}\`\n\nBoundary SHA-256: \`${boundaryHash}\`\n\nThe 219 readings recorded on Golden Manual v8.2 page 183 keep their original IDs and order. Following the inclusion rule on page 180, D10 now ends with one additional Type 6 acknowledgement comprising four clauses. The 220 readings account for all 428 clause and visual analyses exactly once. Meeting reviews, comparisons, returns and the closing audit are counted separately.\n\n| # | Stable step ID | Source ID | Page | Exact whole-source unit | Preserved analyses | Visual selectors | Task / meaning | Primary type | One answer status | Documented exclusion | Implementation |\n| ---: | --- | --- | ---: | --- | ---: | --- | --- | --- | --- | --- | --- |\n${mappingRows}\n`);
 
-const preamble=`// Generated from the approved 2023 B2 deep analysis and Golden Manual v8.2 source boundaries.\n// Do not edit by hand; run tools/paper3/generate-2023-b2-stage4.mjs.\nconst sourceUnits23Meta = ${JSON.stringify({version:'1.1',date:'2026-12-03',source:path.basename(sourcePath),sha256:sourceHash,boundaryManifest:path.basename(boundaryPath),boundarySha256:boundaryHash,total:units.length,byPage:sourceByPage,clauseAnalysisTotal:clauseUnits.length,clauseAnalysisByPage:clauseByPage,types,statuses,certification:'UNCERTIFIED'},null,2)};\nconst sourceUnits23 = `;
+const preamble=`// Generated from the supplied 2023 B2 deep analysis and Golden Manual v8.2 source boundaries.\n// Do not edit by hand; run tools/paper3/generate-2023-b2-stage4.mjs.\nconst sourceUnits23Meta = ${JSON.stringify({version:'1.2',date:'2026-12-29',source:path.basename(sourcePath),sha256:sourceHash,boundaryManifest:path.basename(boundaryPath),boundarySha256:boundaryHash,total:units.length,byPage:sourceByPage,clauseAnalysisTotal:clauseUnits.length,clauseAnalysisByPage:clauseByPage,types,statuses,certification:'UNCERTIFIED'},null,2)};\nconst sourceUnits23 = `;
 const postamble=`;
 const archivedDataRows23=rows.filter(r=>r.stage===3);
 const atomicNormalize23=text=>text.toLowerCase().replace(/[^\\p{L}\\p{N}]/gu,'');
@@ -164,12 +193,18 @@ const oldUsageAtomic23=stableUsage();
 const atomicRows23=sourceUnits23.map(unit=>({...unit,stage:3,leaf:unit.p,origin:'authority',state:'CURRENT',sourceUnitId:unit.id}));
 for(let page=5;page<=10;page++){
  const doc=new DOMParser().parseFromString(nativePages23[page-1],'text/html');
- const walker=doc.createTreeWalker(doc.body,NodeFilter.SHOW_TEXT);let source='';
- while(walker.nextNode()){const node=walker.currentNode;if(!node.parentElement.closest('.translation,details,header,textarea'))source+=atomicNormalize23(node.data);}
+ const walker=doc.createTreeWalker(doc.body,NodeFilter.SHOW_TEXT);let printed='';
+ while(walker.nextNode()){const node=walker.currentNode;if(!node.parentElement.closest('.translation,details,header,textarea'))printed+=node.data;}
+ const source=atomicNormalize23(printed);
  let cursor=0;
  for(const row of atomicRows23.filter(r=>r.p===page)){
   const needle=atomicNormalize23(row.excerpt),start=source.indexOf(needle,cursor);
-  if(start<0)throw Error('Source unit not found in reading order: '+row.id+' '+row.excerpt);
+  if(start<0||printed.slice(row.textStart,row.textEnd)!==row.excerpt)throw Error('Source unit not found in reading order: '+row.id+' '+row.excerpt);
+  for(const mark of row.componentMarks){
+   if(printed.slice(mark.textStart,mark.textEnd)!==(mark.paperText||mark.q)||
+      source.slice(mark.sourceStart,mark.sourceStart+atomicNormalize23(mark.q).length)!==atomicNormalize23(mark.q))
+    throw Error('Component no longer matches the printed source: '+mark.id);
+  }
   row.sourceStart=start;cursor=start+needle.length;
  }
 }
@@ -194,6 +229,6 @@ function sameCounts(actual,expected){return Object.entries(expected).every(([key
 function countValues(values){return Object.fromEntries([...new Set(values)].sort((a,b)=>String(a).localeCompare(String(b))).map(value=>[value,values.filter(item=>item===value).length]));}
 function sha256(value){return crypto.createHash('sha256').update(value).digest('hex');}
 function decodeEntities(value){const named={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '};return value.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi,(_,token)=>{if(token[0]==='#')return String.fromCodePoint(token[1].toLowerCase()==='x'?parseInt(token.slice(2),16):parseInt(token.slice(1),10));return named[token.toLowerCase()]??`&${token};`;});}
-function htmlToText(html){return decodeEntities(html.replace(/<p class="translation"[^>]*>[\s\S]*?<\/p>/gi,' ').replace(/<details[\s\S]*?<\/details>/gi,' ').replace(/<header[\s\S]*?<\/header>/gi,' ').replace(/<textarea[\s\S]*?<\/textarea>/gi,' ').replace(/<[^>]+>/g,' '));}
-function sourceNormalize(value){return value.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');}
+function htmlToText(html){return decodeEntities(html.replace(/<p class="translation"[^>]*>[\s\S]*?<\/p>/gi,'').replace(/<details[\s\S]*?<\/details>/gi,'').replace(/<header[\s\S]*?<\/header>/gi,'').replace(/<textarea[\s\S]*?<\/textarea>/gi,'').replace(/<[^>]+>/g,''));}
+function sourceNormalize(value){return value.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');}
 function ledgerNormalize(value){return value.normalize('NFKC').toLowerCase().replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/[–—]/g,'-').replace(/\s+/g,' ').trim();}

@@ -43,9 +43,11 @@
   const slotSelect = $('#curation-slot');
   slotSelect.value = bundle.active;
   if (typeof store !== 'undefined') store.hidden = true;
-  let saveTimer = 0;
+  let switching=false,saveTimer = 0;
+  window.addEventListener('pagehide',()=>{if(!switching)saveNow()});
   function saveNow(message) {
     clearTimeout(saveTimer);
+    if(switching)return false;
     try {
       bundle.slots[bundle.active] = capture();
       readerStore23.setItem(storageKey, JSON.stringify(bundle));
@@ -65,11 +67,13 @@
   slotSelect.onchange = () => {
     const next = slotSelect.value;
     if (!/^[1-5]$/.test(next) || next === bundle.active) return;
+    if(active)window.podcastController23?.suspend();
     if (!saveNow()) { slotSelect.value = bundle.active; return; }
     bundle.active = next;
     bundle.slots[next] ||= {};
     readerStore23.setItem(storageKey, JSON.stringify(bundle));
     window.removeEventListener('pagehide',remember23);
+    switching=true;clearTimeout(saveTimer);
     audio.removeEventListener('pause',remember23);
     apply(bundle.slots[next]);
     readerSession23.setItem('cur23-v11-message', `已載入位置 ${next}`);
@@ -97,14 +101,18 @@
         if (!isDataKey(key) || typeof item !== 'string' || item.length >= 30000) continue;
         cleaned[key] = item;
       }
-      const rowIds = new Set(rows.map(key23));
+      const rowIds = new Set(rows.flatMap(row=>[key23(row),...(row.legacyKeys||[])]));
+      if(!cleaned['cur23-evidence-version']){
+        const prior=cleaned['cur23-stable'];
+        if(prior)cleaned['cur23-stable']=lesson23.canonical(prior);
+      }
       const validWritingBookmark = id => {const hit=/^(.*)\|writing:(\d+)$/.exec(id);if(!hit||!rowIds.has(hit[1]))return false;const row=rows.find(item=>key23(item)===hit[1]);return row?.stage===4&&Number(hit[2])>0&&Number(hit[2])<=2*(row.used?.length||0);};
       const jsonKeys = ['cur23-stars','cur23-done','cur23-task-progress','cur23-shown','cur23-stableUse','cur23-audioState','cur23-v11-stage-positions'];
       for (const key of jsonKeys) if (key in cleaned) {
         let parsed;try {parsed=JSON.parse(cleaned[key]);} catch {throw Error(`存檔內的 ${key} 格式無效`);}
         if (key === 'cur23-stars' || key === 'cur23-done') {
           if (!Array.isArray(parsed)) throw Error(`存檔內的 ${key} 格式無效`);
-          parsed=parsed.filter(id => typeof id === 'string' && (rowIds.has(id) || cues.some(cue => cueId(cue) === id) || validWritingBookmark(id) || reviewUnits.some(unit => reviewId(unit) === id) || key === 'cur23-done' && facts.some(fact => `heard:${fact[2]}` === id)));
+          parsed=parsed.filter(id=>typeof id==='string').map(lesson23.canonical).filter(id => typeof id === 'string' && (rowIds.has(id) || cues.some(cue => cueId(cue) === id) || validWritingBookmark(id) || reviewUnits.some(unit => reviewId(unit) === id) || key === 'cur23-done' && facts.some(fact => `heard:${fact[2]}` === id)));
           cleaned[key]=JSON.stringify([...new Set(parsed)]);
         } else if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) throw Error(`存檔內的 ${key} 格式無效`);
         else if (key === 'cur23-stableUse') cleaned[key] = JSON.stringify(Object.fromEntries(Object.entries(parsed).filter(([task,entry]) => '123'.includes(task) && entry && typeof entry.key === 'string' && rowIds.has(entry.key) && Number.isInteger(Number(entry.n)))));
@@ -115,6 +123,7 @@
       bundle.slots[bundle.active] = cleaned;
       readerStore23.setItem(storageKey, JSON.stringify(bundle));
       window.removeEventListener('pagehide',remember23);
+    switching=true;clearTimeout(saveTimer);
       audio.removeEventListener('pause',remember23);
       apply(cleaned);
       readerSession23.setItem('cur23-v11-message', `已匯入至位置 ${bundle.active}`);
@@ -130,66 +139,6 @@
   document.addEventListener('change', queueSave, true);
   audio.addEventListener('timeupdate', () => { if (Math.floor(audio.currentTime) % 5 === 0) queueSave(); });
 
-  // Bank rows follow the reached source boundary, including when an earlier stage is revisited.
-  // Resolve each fact to its exact collection step before considering a containing sentence.
-  const sourceOwners=facts.map(([task,page,quote])=>{
-    const text=normalize(quote);
-    const eligible=row=>row.stage===3 && row.t===task && row.leaf===page &&
-      row.state!=='REJECT' && row.state!=='SUPERSEDED';
-    const exact=rows.findIndex(row=>eligible(row) && normalize(row.q)===text);
-    return exact>=0?exact:rows.findIndex(row=>eligible(row) && normalize(row.q).includes(text));
-  });
-  syncBank=function(){
-    const current=rows[i],groups=$('#curation-bank-groups');
-    const openedTasks=new Set([...groups.children].filter(el=>el.open).map(el=>el.dataset.t));
-    const used=new Set(),modelFacts=new Set();
-    rows.forEach((row,index)=>{
-      if(!row.pattern)return;
-      const progress=shownByTask[row.t];
-      for(const [offset,id] of row.used.entries()){
-        modelFacts.add(id);
-        if(progress && (index<progress.i || index===progress.i && offset<progress.n))used.add(id);
-      }
-    });
-    groups.replaceChildren();
-    for(let task=1;task<=3;task++){
-      const letter='ABC'[task-1],group=document.createElement('details');
-      group.className='curation-bank-'+letter;group.dataset.t=String(task);
-      group.open=current.pattern ? current.t===task : openedTasks.has(String(task));
-      const summary=document.createElement('summary'),label=document.createElement('span'),count=document.createElement('strong'),list=document.createElement('ol');
-      label.textContent='Task '+letter;count.dataset.count='';summary.append(label,count);group.append(summary,list);
-      const quoted=new Set();
-      facts.forEach((fact,id)=>{
-        if(fact[0]!==task || quoted.has(fact[1]+'|'+normalize(fact[2])))return;
-        const owner=sourceOwners[id],heard=completed.has('heard:'+fact[2]);
-        let collected=owner>=0 && completed.has(key23(rows[owner])) && (current.stage!==3 || owner<i);
-        if(fact[1]===19){
-          collected=heard;
-          if(current.stage===2 && reviewIndex<0){
-            const turn=transcript.findIndex(t=>normalize(t.text).includes(normalize(fact[2])));
-            collected=heard && turn>=0 && turn<=cues[cueIndex][0];
-          }
-        }
-        if(!collected && !(current.stage===4 && modelFacts.has(id)))return;
-        quoted.add(fact[1]+'|'+normalize(fact[2]));
-        const li=document.createElement('li'),button=document.createElement('button'),ink=document.createElement('span'),source=document.createElement('small');
-        ink.className='curation-bank-ink';ink.textContent=fact[2];button.append(ink);button.type='button';
-        const isUsed=used.has(id),isNew=current.stage===4&&current.pattern&&diag.open&&current.used?.[visitIndex-1]===id;
-        li.classList.toggle('curation-bank-used',isUsed);
-        li.classList.toggle('curation-bank-used-new',isUsed&&isNew);source.textContent=sourceLabel(fact);
-        button.onclick=()=>{
-          if(owner>=0){jump23(owner);return;}
-          if(fact[1]===19){
-            const target=reviewUnits.findIndex(unit=>normalize(unit.sentence).includes(normalize(fact[2])));
-            if(target>=0){enterReview(target);update23(true);return;}
-          }
-          sourceVisit(id);
-        };
-        li.append(button,source);list.append(li);
-      });
-      count.textContent=list.children.length+' 句';groups.append(group);
-    }
-  };
   // A stage button resumes the last stable step in that chapter.
   let stagePositions;
   try { stagePositions = JSON.parse(readerStore23.getItem(stageKey) || '{}'); } catch { stagePositions = {}; }
@@ -210,7 +159,7 @@
     }))
   );
   window.reviewUnits23=reviewUnits;
-  if (reviewIndex >= reviewUnits.length) reviewIndex = -1;
+  if (reviewIndex >= reviewUnits.length || rows[i].stage!==2) reviewIndex = -1;
   const cueByTurn = new Map(cues.map((cue,j) => [cue[0],{cue,j}]));
   function reviewRole(unit) {
     const text = normalize(unit.sentence);
@@ -320,7 +269,7 @@
     i = first(2);
     if (needsStage) render();
     reviewIndex = Math.max(0,Math.min(index,reviewUnits.length-1));
-    audio.pause(); done = true; E('next').disabled = false; notes(cues.length);
+    audio.pause(); E('next').disabled = false;
     scriptWindow.classList.add('mobile-visible');
     E('transcript-toggle').setAttribute('aria-expanded','true');
     E('transcript-toggle').textContent='收起逐字稿';
@@ -340,7 +289,7 @@
   function reviewNext() {
     const unit = reviewUnits[reviewIndex], role = reviewRole(unit);
     completed.add(reviewId(unit));
-    for(const fact of facts)if(fact[1]===19 && normalize(unit.sentence).includes(normalize(fact[2])))completed.add('heard:'+fact[2]);
+
     chaptersDone();
     if (reviewIndex < reviewUnits.length-1) {reviewIndex++; renderReview(); update23(true);} else leaveReview();
   }
@@ -349,8 +298,8 @@
     reviewIndex = -1; lastReview = -1; readerStore23.setItem(reviewKey,'-1');
     if (stagePositions[2]) stagePositions[2].review = -1;
     clearReviewFocus();
-    listen(cues.length-1,false); audio.currentTime = transcript[cues.at(-1)[0]].end; done = true;
-    E('next').disabled = false; notes(cues.length); paint(); update23(true);
+    if(stagePositions[2])stagePositions[2].review=-1;
+    E('next').disabled = !done; paint(); update23(true);
   }
   const oldUpdate = update23;
   update23 = function(force=false) {
@@ -379,65 +328,84 @@
     } else {
       const firstIndex = first(row.stage), endIndex = first(row.stage+1);
       $('#curation-prev').disabled = i === firstIndex;
-      if (endIndex >= 0 && i === endIndex-1) $('#curation-next').textContent = '完成本章 ✓';
-      if (row.stage === 3 && endIndex >= 0 && i === endIndex-1 && completed.has(key23(row))) {
-        $('#curation-next').disabled = true;
-        $('#curation-next').textContent = 'Stage 4 已完成 ✓';
-      }
-      if (row.stage === 4 && i === rows.length-1) {$('#curation-next').disabled = false; $('#curation-next').textContent = '返回第一章 ↺';}
-    }
-    const gatedStage5=$('.curation-stage-item[data-chapter="practice"]');
-    if(gatedStage5){
-      gatedStage5.disabled=true;gatedStage5.setAttribute('aria-disabled','true');
-      const count=gatedStage5.querySelector('small');if(count)count.textContent='尚未開放';
+      if (row.stage<3 && endIndex >= 0 && i === endIndex-1) $('#curation-next').textContent = '完成本章 ✓';
     }
   };
-  function materializePrerequisites(targetStage) {
-    for (let stage=0;stage<targetStage;stage++) {
-      const stageRows=rows.filter(row=>row.stage===stage);
-      for (const row of stageRows) completed.add(key23(row));
-      const last=stageRows.at(-1);
-      if (last) stagePositions[stage]={key:key23(last)};
-    }
-    if (targetStage>2) {
-      podcastController23.completeAll();
-      cues.forEach(cue=>completed.add(cueId(cue)));
-      reviewUnits.forEach(unit=>completed.add(reviewId(unit)));
-      for (const fact of facts) if (fact[1]===19) completed.add('heard:'+fact[2]);
-      stagePositions[2]={key:key23(rows[first(2)]),cue:cues.length-1,review:reviewUnits.length-1};
-      readerStore23.setItem(reviewKey,String(reviewUnits.length-1));
-    }
+  function leaveTranscript23(){
+    if(rows[i].stage!==2)return;
+    if(window.podcastController23)podcastController23.suspend();
+    stagePositions[2]={key:key23(rows[first(2)]),cue:cueIndex,review:reviewIndex};
     readerStore23.setItem(stageKey,JSON.stringify(stagePositions));
-    chaptersDone();queueSave();
+    reviewIndex=-1;lastReview=-1;clearReviewFocus();
   }
-  for (const [stage,button] of [...shell.querySelectorAll('.curation-stage-item')].entries()) {
-    if(stage===4){
-      button.onclick=null;
-      button.disabled=true;button.setAttribute('aria-disabled','true');
-      button.title='Stage 5 尚未在本次 Stage 4 發布中開放';
-      const count=button.querySelector('small');if(count)count.textContent='尚未開放';
-      continue;
+  function navigate23(index){
+    if(!rows[index])return;
+    if(diag.open)diag.close();
+    const target=rows[index],was=rows[i];
+    if(was.stage===2 && target.stage!==2)leaveTranscript23();
+    if(target.stage===2){
+      const saved=stagePositions[2]?.review??-1;
+      reviewIndex=-1;clearReviewFocus();lastReview=-1;
+      i=first(2);render();
+      if(saved>=0 && saved<reviewUnits.length)enterReview(saved);
+    }else{
+      reviewIndex=-1;
+      i=index;firstView=false;help=false;render();
     }
-    button.onclick = () => {
-      materializePrerequisites(stage);
-      if (stage === 2 && stagePositions[2]?.key) {
-        const savedReview = stagePositions[2].review;
-        i = first(2); render();
-        if (savedReview >= 0) enterReview(savedReview);
-        else listen(Math.max(0,Math.min(stagePositions[2].cue || 0,cues.length-1)),false);
-      } else {
-        if (rows[i].stage === 2 && reviewIndex >= 0) stagePositions[2] = {key:key23(rows[i]),cue:cueIndex,review:reviewIndex};
-        reviewIndex = -1;clearReviewFocus();lastReview=-1;
-        const saved = stagePositions[stage]?.key, target = saved ? entry23(saved) : -1;
-        jump23(target >= 0 && rows[target].stage === stage ? target : first(stage));
-      }
-      update23(true);
-      saveNow(`位置 ${bundle.active} · 已保留第 1 至 ${stage+1} 階段`);
+    update23(true);queueSave();
+  }
+  jump23=navigate23;
+  function switchChapter23(stage){
+    const current=stagePositions[stage]?.key;
+    const target=current?lesson23.at(current):-1;
+    navigate23(target>=0&&rows[target].stage===stage?target:first(stage));
+  }
+  [...shell.querySelectorAll('.curation-stage-item')].forEach((button,stage)=>{
+    button.disabled=false;button.removeAttribute('aria-disabled');button.removeAttribute('title');
+    button.onclick=()=>switchChapter23(stage);
+  });
+  for(const button of shell.querySelectorAll('[data-filter]')){
+    const original=button.onclick;
+    button.onclick=()=>{
+      if(!opened){original?.();return}
+      tab=button.dataset.filter;
+      switchChapter23(({all:0,data:3,transcript:2,practice:4})[tab]);
     };
   }
+  const selectPage=$('#page-jump'),plainChange=selectPage.onchange;
+  selectPage.onchange=()=>{
+    if(!opened){plainChange();return}
+    const value=selectPage.value;selectPage.value='';
+    if(value==='practice'){switchChapter23(4);return}
+    if(value==='transcript'||value==='3'){switchChapter23(2);return}
+    const page=Number(value);
+    if(!page)return;
+    if(page>10){
+      navigate23(rows.findIndex(r=>r.stage===4&&r.t===(page<=13?1:page<=15?2:3)));
+      if(![11,14,16].includes(page))native.querySelector('#page-'+page)?.scrollIntoView({block:'start'});
+    }else if(page>=5)navigate23(rows.findIndex(r=>r.sourceUnitId&&r.p===page));
+    else{
+      const target=rows.findIndex(r=>r.leaf===page);
+      if(target>=0)navigate23(target);
+      else native.querySelector('#page-'+page)?.scrollIntoView({block:'start'});
+    }
+  };
   const oldNext = $('#curation-next').onclick;
-  const practiceFilter=$('[data-filter="practice"]');
-  if(practiceFilter){practiceFilter.disabled=true;practiceFilter.setAttribute('aria-disabled','true');practiceFilter.title='Stage 5 尚未開放';}
+  window.lessonNavigation23={first,switchChapter:switchChapter23,save:queueSave,
+    enterCue(index){
+      reviewIndex=-1;lastReview=-1;readerStore23.setItem(reviewKey,'-1');clearReviewFocus();
+      if(stagePositions[2])stagePositions[2].review=-1;
+      i=first(2);render();listen(index,false);update23(true);queueSave();
+    },
+    openReview:index=>{enterReview(index);update23(true)},
+    leaveReviewForAudio(){
+      reviewIndex=-1;lastReview=-1;clearReviewFocus();
+      if(stagePositions[2])stagePositions[2].review=-1;
+      readerStore23.setItem(reviewKey,'-1');recordPosition();
+    },
+    fly,updatePosition:recordPosition,decorate:decorateSource
+  };
+
   let moving = false;
   async function fly(text,from,task) {
     const to = $(`.curation-bank-${'ABC'[task-1]} summary`);
@@ -457,7 +425,7 @@
       setRoutePhase(routePhase()==='visit'?'returned':'visit');
       return;
     }
-    if(rows[i].stage===2 && reviewIndex<0 && done){completed.add(cueId(cues[cueIndex]));chaptersDone();}
+
     if (reviewIndex >= 0 && rows[i].stage === 2) {
       moving = true;
       const unit = reviewUnits[reviewIndex], role = reviewRole(unit);
@@ -465,31 +433,16 @@
       reviewNext(); moving = false; return;
     }
     if (rows[i].stage === 2 && cueIndex === cues.length-1 && done) { enterReview(); update23(true); return; }
-    if (rows[i].stage === 3 && rows[i+1]?.stage === 4) {
-      completed.add(key23(rows[i]));chaptersDone();recordPosition();queueSave();
-      $('#curation-next').disabled=true;$('#curation-next').textContent='Stage 4 已完成 ✓';
-      status.textContent='Stage 4 已完成；Stage 5 尚未開放。';status.dataset.noticeUntil=String(Date.now()+5000);
-      return;
-    }
-    if (rows[i].stage === 4 && i === rows.length-1) { completed.add(key23(rows[i])); chaptersDone(); leaveReview(0); return; }
-    const row = rows[i];
-    const matching = row.stage === 3 && row.t >= 1 && row.t <= 3 && row.state !== 'REJECT' && row.state !== 'SUPERSEDED' && facts.some(f => f[0] === row.t && f[1] === row.p && normalize(row.q).includes(normalize(f[2])));
-    const route = E('refs').querySelector('.route23');
-    const origin=i;
-    if (matching && !diag.open && !routing && (!route || route.dataset.seen)) {
-      moving = true;
-      await fly(row.q,native.querySelector('mark.target'),row.t);
-      moving = false;
-    }
-    if(opened && origin===i)oldNext(); update23(true);
+    if(rows[i].stage>=3){return window.evidenceReader23?.next()}
+    if(opened)oldNext(); update23(true);
   };
   const oldPrev = $('#curation-prev').onclick;
-  $('#curation-prev').onclick = () => { if(routePhase()==='visit'){setRoutePhase('');return}if(routePhase()==='returned'){setRoutePhase('visit');return}if (reviewIndex >= 0 && rows[i].stage === 2) reviewBack(); else oldPrev(); };
+  $('#curation-prev').onclick = () => {if(rows[i].stage>=3){window.evidenceReader23?.back();return}if(routePhase()==='visit'){setRoutePhase('');return}if(routePhase()==='returned'){setRoutePhase('visit');return}if (reviewIndex >= 0 && rows[i].stage === 2) reviewBack(); else oldPrev(); };
 
   for(const id of ['curation-close','curation-toggle']){
     const button=$('#'+id),toggle=button.onclick;
     button.onclick=()=>{
-      if(opened){audio.pause();if(diag.open)diag.close();routing=false;}
+      if(opened){if(active)window.podcastController23?.suspend();audio.pause();if(diag.open)diag.close();routing=false;}
       toggle();
       panel.hidden=scriptWindow.hidden=!opened || rows[i].stage!==2;
       if(opened && rows[i].stage===2 && reviewIndex>=0)renderReview();
@@ -500,37 +453,23 @@
     const dialog = $('.curation-picker'), list = $('.choices'), search = $('#curation-picker-search');
     list.replaceChildren();
     const entries = [];
-    let writingNumber=0;
+
     rows.forEach((row,index) => {
       if(row.stage===2)return;
-      if(row.stage===4){
-        writingNumber++;
-        const baseNumber=writingNumber,baseId=key23(row);
-        const activate=offset=>{
-          if(rows[i].stage===2&&reviewIndex>=0)stagePositions[2]={key:key23(rows[i]),cue:cueIndex,review:reviewIndex};
-          reviewIndex=-1;jump23(index);
-          if(offset>0){visitIndex=Math.ceil(offset/2);shownByTask[row.t]={i,n:visitIndex};readerStore23.setItem('cur23-shown',JSON.stringify(shownByTask));
-            if(offset%2)sourceVisit(row.used[visitIndex-1]);else update23(true);
-          }
-        };
-        if((bookmarksOnly&&books.includes(baseId))||(!bookmarksOnly&&rows[i].stage===4))
-          entries.push({label:`${baseNumber}. ${row.q||row.a}`,detail:`Task ${'ABC'[row.t-1]} · ${row.p||''}`,activate:()=>activate(0)});
-        if(row.pattern)row.used.forEach((factId,refIndex)=>{
-          for(let returnStep=0;returnStep<2;returnStep++){
-            const offset=refIndex*2+1+returnStep,id=`${baseId}|writing:${offset}`,number=baseNumber+offset,fact=facts[factId];
-            if(bookmarksOnly&&!books.includes(id)||!bookmarksOnly&&rows[i].stage!==4)continue;
-            entries.push({label:returnStep?`${number}. 返回範文 · ${row.q}`:`${number}. 原文取證 · ${fact[2]}`,
-              detail:`Task ${'ABC'[row.t-1]} · ${fact[1]===19?'會議錄音':'Data File 第 '+fact[1]+' 頁'}`,activate:()=>activate(offset)});
-          }
-        });
-        writingNumber+=row.pattern?2*row.used.length:0;
+      if(row.stage>=3){
+        if(bookmarksOnly?!books.includes(key23(row)):row.stage!==rows[i].stage)return;
+        const n=index-first(row.stage)+1;
+        const action={compare:'核對原文',back:'返回原句',recall:'會議回看',audit:'核對證據',model:'範文',visit:'核對來源',resume:'返回範文'}[row.mode]||'逐句判讀';
+        const source=row.ref?lesson23.label(row.ref):row.leaf===3?'聆聽筆記':row.leaf<=10?'資料檔第 '+row.leaf+' 頁':'Task '+(row.t+7);
+        entries.push({label:n+'. '+row.q,detail:action+' · '+source,search:curationSearchText23(row)+' '+(row.unit?.function||'')+' '+(row.review&&lesson23.heard(row.review.id)?row.review.why:''),
+          activate:()=>navigate23(index)});
         return;
       }
       if(!bookmarksOnly&&row.stage!==rows[i].stage)return;
       if(bookmarksOnly&&!books.includes(key23(row)))return;
-      entries.push({label:`${row.manualQuote||row.q||row.a}`,detail:row.stage===3?`${provenance23[row.origin]||'補充取證'} · Data File 第 ${row.p||''} 頁${row.manualPdfLabel?' · PDF 第 '+row.manualPdfLabel+' 頁':''}`:`${names23[row.stage]} · ${row.p||''}`,search:curationSearchText23(row),activate:()=>{if(rows[i].stage===2&&reviewIndex>=0)stagePositions[2]={key:key23(rows[i]),cue:cueIndex,review:reviewIndex};reviewIndex=-1;jump23(index);}});
+      entries.push({label:`${row.manualQuote||row.q||row.a}`,detail:row.stage===3?`${provenance23[row.origin]||'補充取證'} · Data File 第 ${row.p||''} 頁${row.manualPdfLabel?' · PDF 第 '+row.manualPdfLabel+' 頁':''}`:`${names23[row.stage]} · ${row.p||''}`,search:curationSearchText23(row),activate:()=>{navigate23(index);}});
     });
-    if (bookmarksOnly || rows[i].stage === 2) cues.forEach((cue,index) => (!bookmarksOnly || books.includes(cueId(cue)) || index===0 && books.includes(key23(rows[first(2)]))) && entries.push({label:`${index+1}. ${cue[2] || '會議結束'}`,detail:'聆聽關鍵點',activate:() => {reviewIndex=-1;readerStore23.setItem(reviewKey,'-1');i=first(2);render();listen(index,false);update23(true);}}));
+    if (bookmarksOnly || rows[i].stage === 2) cues.forEach((cue,index) => (!bookmarksOnly || books.includes(cueId(cue)) || index===0 && books.includes(key23(rows[first(2)]))) && entries.push({label:`${index+1}. ${cue[2] || '會議結束'}`,detail:'聆聽關鍵點',activate:() => {window.lessonNavigation23.enterCue(index);}}));
     if (!bookmarksOnly && rows[i].stage === 2 || bookmarksOnly) reviewUnits.forEach((unit,index) => {
       if (bookmarksOnly && !books.includes(reviewId(unit))) return;
       entries.push({label:`${index+1}. ${unit.sentence}`,detail:`會議逐字稿 · ${unit.speaker}`,activate:() => {enterReview(index);update23(true);}});
@@ -621,7 +560,7 @@
         const point = mark.dataset.point || requirementPoints.get(mark.dataset.phrase || candidate.q);
         if (page === 4 && point) {mark.classList.add('cur23-boss-point');mark.dataset.point=point;}
         if (page === 4 && candidate.t === 5) mark.classList.add('cur23-boss-hint');
-        mark.dataset.stepIndex = String(rows.indexOf(candidate));mark.tabIndex=0;
+        mark.dataset.stepIndex = String(rows.indexOf(candidate));if(!mark.hasAttribute('tabindex'))mark.tabIndex=0;
         mark.setAttribute('role','button');mark.setAttribute('aria-label',`回到導覽步驟：${candidate.q}`);
       }
     }
@@ -692,217 +631,4 @@
   shell.addEventListener('change',event => {if (event.target.closest('.curation-category-choices')) {decorateSource(rows[i].leaf || 4);lastDecorated = '';queueSave();}});
   if (rows[i].stage === 2 && reviewIndex >= 0) enterReview(reviewIndex);
   update23(true); saveNow();
-})();
-
-// Keep the writing chapter on its own workspace; reveal models after four preparation actions.
-(() => {
-  'use strict';
-  const writingStarts = [
-    ['Public announcement concerning','Teen NetChef TV supports','William did flood','Some viewers believe','Finally, some viewers thought'],
-    ['Dear all,','I recommend three courses','Hazard Awareness,','The Chef’s Special','Be Your Best!','Each course counts','Regards,','Nico Lin'],
-    ['Viewer’s Choice: A New Way','TITLE CARD:','VOICEOVER: Meet','EPISODE 1 CARD:','VOICEOVER: In Episode','PRIZE CARD','VOICEOVER: One lucky']
-  ];
-  const prepTitles = ['拆解題目','整理內容骨架','獨立完成初稿','核對事實及語氣'];
-  const contracts = [
-    [['寫作者','Nico Lin，Teen NetChef TV 員工'],['讀者','網站公眾'],['文類','網站公告'],['內容','支持 William；承認並解釋真實失誤；澄清其他誤會'],['來源','Data File 與會議筆記']],
-    [['寫作者','Nico Lin，Teen NetChef TV 員工'],['讀者','全體員工'],['文類','培訓推薦電郵'],['內容','推薦三門課，說明各門課的工作得益'],['來源','Data File 與會議筆記']],
-    [['寫作者','Nico Lin，Teen NetChef TV 員工'],['讀者','節目觀眾'],['文類','宣傳短片劇本'],['內容','介紹最新節目安排和觀眾參與方法'],['來源','Data File 與會議筆記']]
-  ];
-  const skeletons = [
-    ['開首：公司立場','已確認的錯誤及原因','其他指控與逐項澄清','結尾：安全承諾'],
-    ['課程 1：名稱、供應者、工作技能','課程 2：名稱、供應者、工作技能','課程 3：名稱、供應者、工作技能','學分和額外假期的條件'],
-    ['開場畫面及兩位主持','直播和觀眾投票','首集選項與免費投票方法','獎品、送遞及收尾']
-  ];
-  const checks = [
-    ['水浸是已確認的失誤；其他指控須逐項澄清','不把小報說法寫成已證實的事實','語氣適合公開網站公告'],
-    ['三門課和供應者逐一配對','分開培訓學分與有條件的額外假期','稱呼、語氣和結尾適合全體員工電郵'],
-    ['使用更新後的節目資料，不照抄過時分鏡','交代直播、免費 app 投票、首集選項及獎品','畫面卡與旁白清楚分開']
-  ];
-  const promptPage = [11,14,16];
-  let lastWritingStep = '';
-  function taskNav() {
-    const nav=document.createElement('nav');nav.className='cur23-model-nav';nav.setAttribute('aria-label','切換寫作任務並返回上次位置');
-    for(let task=1;task<=3;task++){
-      const button=document.createElement('button');button.type='button';button.textContent=`Task ${'ABC'[task-1]}`;
-      button.setAttribute('aria-current',String(task===rows[i].t));
-      button.onclick=()=>{const saved=shownByTask[task],target=rows[saved?.i]?.stage===4&&rows[saved.i]?.t===task?saved.i:rows.findIndex(item=>item.stage===4&&item.t===task);jump23(target);if(saved?.i===target&&rows[target]?.pattern){visitIndex=Math.max(0,Math.min(rows[target].used.length,Number(saved.n)||0));shownByTask[task]={i:target,n:visitIndex};readerStore23.setItem('cur23-shown',JSON.stringify(shownByTask));update23(true);}};
-      nav.append(button);
-    }
-    return nav;
-  }
-  function paperHeader(row,preparing) {
-    const header=document.createElement('header');header.className='cur23-model-header';
-    const eyebrow=document.createElement('span');eyebrow.textContent=`TASK ${row.t+7} · ${preparing?'WRITING PREPARATION':'TEACHING MODEL'}`;
-    const heading=document.createElement('h2');heading.textContent=preparing?`Task ${'ABC'[row.t-1]} · ${prepTitles[rows.filter(item=>item.stage===4&&item.t===row.t).indexOf(row)]}`:`Task ${'ABC'[row.t-1]} · 參考範文`;
-    const kind=document.createElement('p');kind.textContent=['網站公告 · 公眾','培訓推薦電郵 · 全體員工','宣傳短片講稿 · 觀眾'][row.t-1];
-    header.append(eyebrow,heading,kind);return header;
-  }
-  function renderPreparation(row) {
-    const taskRows=rows.filter(item=>item.stage===4&&item.t===row.t),step=taskRows.indexOf(row);
-    surface.replaceChildren();surface.className='paper cur23-writing-paper';
-    surface.append(paperHeader(row,true),taskNav());
-    const progress=document.createElement('p');progress.className='cur23-prep-progress';progress.textContent=`準備 ${step+1} / 4 · 完成四步後逐句閱讀參考範文`;surface.append(progress);
-    const question=document.createElement('blockquote');question.className='cur23-writing-prompt';{const lines=leaves[promptPage[row.t-1]].split('\n');question.textContent=[lines.find(line=>line.startsWith(`Task ${row.t+7}:`)),lines.find(line=>line.startsWith('Write '))].filter(Boolean).join(' ');}surface.append(question);
-    const guide=document.createElement('p');guide.className='cur23-model-note';guide.textContent=row.a;surface.append(guide);
-    if(step===0){
-      const list=document.createElement('dl');list.className='cur23-writing-contract';
-      for(const [name,value] of contracts[row.t-1]){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=name;dd.textContent=value;list.append(dt,dd);}surface.append(list);
-    }else if(step===1){
-      const grid=document.createElement('div');grid.className='cur23-writing-skeleton';
-      skeletons[row.t-1].forEach((label,index)=>{
-        const field=document.createElement('label'),title=document.createElement('strong'),area=document.createElement('textarea');
-        const key=`cur23-plan-${row.t}-${index}`;title.textContent=label;area.rows=2;area.value=readerStore23.getItem(key)||'';
-        area.setAttribute('aria-label',label);area.oninput=()=>readerStore23.setItem(key,area.value);
-        field.append(title,area);grid.append(field);
-      });surface.append(grid);
-    }else if(step===2){
-      const note=document.createElement('p');note.className='cur23-prep-draft-note';note.textContent='在下方草稿欄獨立寫作。參考範文會在下一步的事實及語氣核對後開啟。';surface.append(note);
-    }else if(step===3){
-      const list=document.createElement('div');list.className='cur23-writing-checks';
-      checks[row.t-1].forEach((label,index)=>{
-        const item=document.createElement('label'),box=document.createElement('input'),key=`cur23-check-${row.t}-${index}`;
-        box.type='checkbox';box.checked=readerStore23.getItem(key)==='1';box.onchange=()=>readerStore23.setItem(key,box.checked?'1':'0');
-        item.append(box,document.createTextNode(label));list.append(item);
-      });surface.append(list);
-      const open=document.createElement('button');open.type='button';open.className='cur23-open-model';open.textContent=`開啟 Task ${'ABC'[row.t-1]} 參考範文 →`;
-      open.onclick=()=>shell.querySelector('#curation-next').click();surface.append(open);
-    }
-  }
-  function renderModel(row) {
-    const full=models[row.t-1].replace(/\s+/g,' ').trim();
-    const starts=writingStarts[row.t-1].map(phrase=>full.indexOf(phrase)).filter(at=>at>=0);
-    if(!starts.includes(0))starts.unshift(0);starts.sort((a,b)=>a-b);
-    const modelRows=writingRows.filter(item=>item.t===row.t&&item.pattern),positions=new Map();
-    let cursor=0;
-    for(const item of modelRows){let at=full.indexOf(item.q,cursor);if(at<0)at=full.indexOf(item.q);positions.set(item,at);if(at>=0)cursor=at+item.q.length;}
-    const units=modelRows.map(item=>({item,lo:positions.get(item),hi:(positions.get(item)??-1)+item.q.length})).filter(unit=>unit.lo>=0).sort((a,b)=>a.lo-b.lo);
-    const marks=[];
-    for(const item of modelRows){if(rows.indexOf(item)>i)break;const at=positions.get(item);if(at==null||at<0)continue;
-      const phrase=item.pattern,structureAt=item.q.toLowerCase().indexOf(phrase.toLowerCase());
-      if(structureAt>=0)marks.push({lo:at+structureAt,hi:at+structureAt+phrase.length,kind:'structure'});
-      for(const id of item.used){const keyword=facts[id]?.[3];if(!keyword)continue;const local=item.q.toLowerCase().indexOf(keyword.toLowerCase());
-        if(local>=0)marks.push({lo:at+local,hi:at+local+keyword.length,kind:'content'});
-      }
-    }
-    function appendColored(parent,from,to){
-      const boundaries=new Set([from,to]);for(const mark of marks){if(mark.hi<=from||mark.lo>=to)continue;boundaries.add(Math.max(from,mark.lo));boundaries.add(Math.min(to,mark.hi));}
-      const ordered=[...boundaries].sort((a,b)=>a-b);
-      for(let k=0;k<ordered.length-1;k++){const lo=ordered[k],hi=ordered[k+1];if(hi<=lo)continue;
-        const active=marks.filter(mark=>mark.lo<=lo&&mark.hi>=hi);const kind=active.some(mark=>mark.kind==='structure')?'structure':active.length?'content':'';
-        if(!kind)parent.append(document.createTextNode(full.slice(lo,hi)));
-        else{const span=document.createElement('span');span.textContent=full.slice(lo,hi);span.className=kind==='structure'?'curation-essay-structure':`curation-essay-keyword curation-essay-keyword-${'ABC'[row.t-1]}`;parent.append(span);}
-      }
-    }
-    function appendUnits(parent,from,to){
-      let at=from;
-      for(const unit of units){
-        if(unit.hi<=from||unit.lo>=to)continue;
-        const lo=Math.max(from,unit.lo),hi=Math.min(to,unit.hi);
-        if(lo>at)appendColored(parent,at,lo);
-        const span=document.createElement('span');span.className=`curation-essay-unit curation-essay-task-${'ABC'[row.t-1]}`;
-        if(rows.indexOf(unit.item)<i)span.classList.add('is-revealed');
-        if(unit.item===row)span.dataset.currentEssayUnit='true';
-        appendColored(span,lo,hi);parent.append(span);at=Math.max(at,hi);
-      }
-      if(at<to)appendColored(parent,at,to);
-    }
-    surface.replaceChildren();surface.className='paper cur23-writing-paper';surface.append(paperHeader(row,false),taskNav());
-    const details=document.createElement('details');details.open=true;details.className='curation-model-essay';
-    details.id='curation-model-'+'ABC'[row.t-1];
-    const summary=document.createElement('summary');summary.textContent='Task '+'ABC'[row.t-1]+' 參考範文 · Revised Benchmark Essay';
-    const essay=document.createElement('article');essay.lang='en';essay.className='cur23-model-essay';
-    details.append(summary,essay);
-    for(let j=0;j<starts.length;j++){
-      const lo=starts[j],rawHi=starts[j+1]??full.length,hi=rawHi>lo&&full[rawHi-1]===' '?rawHi-1:rawHi;
-      if(hi<=lo)continue;const card=row.t===3 && /^(TITLE CARD|EPISODE 1 CARD|PRIZE CARD)/.test(full.slice(lo));
-      const paragraph=document.createElement(card?'h5':j===0 && row.t!==2?'h4':'p');
-      appendUnits(paragraph,lo,hi);
-      essay.append(paragraph);
-    }
-    surface.append(details);
-    const current=essay.querySelector('[data-current-essay-unit="true"]');
-    if(current){void essay.offsetWidth;current.classList.add('is-current','is-revealed','current-model');}
-  }
-  for(let task=1;task<=3;task++){choose.children[task-1].onclick=()=>{const stage=rows[i].stage===3?3:4;const target=rows.findIndex(item=>item.stage===stage&&item.t===task);if(target>=0)jump23(target);};}
-  const previousDisplayUpdate=update23;
-  update23=function(force=false){
-    previousDisplayUpdate(force);
-    const row=rows[i];
-    // Stage 5 adds its writing workspace after the same source reader. It must
-    // not replace or hide the document the learner has been reading.
-    nativeHost.hidden=false;
-    nativeHost.style.removeProperty('display');
-    section23.classList.add('native-active');
-    E('title').hidden=opened&&row.stage===4;
-    E('open').hidden=opened&&row.stage===4;
-    if(opened&&row.stage===4){
-      surface.hidden=false;surface.style.removeProperty('display');
-      const signature=`${i}:${row.t}:${row.q}`;
-      if(signature!==lastWritingStep||!surface.classList.contains('cur23-writing-paper')){
-        lastWritingStep=signature;
-        if(row.pattern)renderModel(row);else renderPreparation(row);
-      }
-    }else lastWritingStep='';
-  };
-  // Count source inspection and the return to the essay as separate writing steps.
-  const writingRows=rows.filter(row=>row.stage===4);
-  const writingTotal=writingRows.reduce((sum,row)=>sum+1+(row.pattern?2*row.used.length:0),0);
-  const writingStepKey='cur23-writing-step';
-  let lastVirtualState='';
-  function writingOffset(row){return row.pattern?Math.max(0,Math.min(2*row.used.length,2*visitIndex-(diag.open?1:0))):0;}
-  function writingNumber(row){let number=1;for(const item of writingRows){if(item===row)break;number+=1+(item.pattern?2*item.used.length:0);}return number+writingOffset(row);}
-  const previousCountUpdate=update23;
-  update23=function(force=false){
-    previousCountUpdate(force);
-    const row=rows[i];if(row.stage!==4||!opened)return;
-    const offset=writingOffset(row),number=writingNumber(row);
-    shell.querySelector('#curation-step-count').textContent=`${number} / ${writingTotal} · ${row.pattern?(diag.open?'查看原文 ':'證據核對 ')+visitIndex+' / '+row.used.length:'寫作準備'}`;
-    if(!row.pattern){const step=writingRows.filter(item=>item.t===row.t).indexOf(row);shell.querySelector('#curation-source').textContent=`Question-Answer Book · Task ${row.t+7}`;shell.querySelector('#curation-title').textContent=`Task ${'ABC'[row.t-1]} · ${prepTitles[step]}`;}
-    const stepLabel=shell.querySelector('.curation-stage-item[data-chapter="writing"] small');
-    if(stepLabel)stepLabel.textContent=`${number}/${writingTotal}`;
-    shell.querySelector('#curation-step-jump').textContent=`${number} / ${writingTotal} · ${(row.q||row.a).slice(0,25)}`;
-    if(row.pattern){
-      const unit=writingRows.filter(item=>item.pattern && item.t===row.t).indexOf(row)+1;
-      shell.querySelector('#curation-title').textContent='Task '+'ABC'[row.t-1]+' · 範文第 '+unit+' 段導讀';
-    }
-    if(row.pattern&&diag.open){
-      const fact=row.used[visitIndex-1];
-      if(fact!=null)shell.querySelector('#curation-source').textContent=`原文取證 · ${facts[fact][1]===19?'會議錄音':'Data File 第 '+facts[fact][1]+' 頁'}`;
-      shell.querySelector('#curation-next').textContent='返回範文 →';
-    }else if(row.pattern&&visitIndex>0&&visitIndex<=row.used.length){
-      shell.querySelector('#curation-next').textContent=visitIndex<row.used.length?'核對下一處原文 →':'下一句 →';
-    }
-    const bookmarkId=offset>0?`${key23(row)}|writing:${offset}`:key23(row);
-    shell.querySelector('#curation-bookmark').textContent=books.includes(bookmarkId)?'★':'☆';
-    shell.querySelector('#curation-bookmark').setAttribute('aria-pressed',String(books.includes(bookmarkId)));
-    shell.querySelector('#curation-bookmark-jump').textContent=books.length?`${books.length} 個書籤　⌄`:'選擇書籤　⌄';
-    const state=JSON.stringify({key:key23(row),offset});
-    if(state!==lastVirtualState){readerStore23.setItem(writingStepKey,state);lastVirtualState=state;}
-  };
-  const previousWritingBookmark=shell.querySelector('#curation-bookmark').onclick;
-  shell.querySelector('#curation-bookmark').onclick=()=>{const row=rows[i],offset=row.stage===4?writingOffset(row):0;if(offset===0){previousWritingBookmark();return;}
-    const id=`${key23(row)}|writing:${offset}`;books=books.includes(id)?books.filter(item=>item!==id):[...books,id];
-    readerStore23.setItem('cur23-stars',JSON.stringify(books));update23(true);
-  };
-  const previousWritingBack=shell.querySelector('#curation-prev').onclick;
-  shell.querySelector('#curation-prev').onclick=()=>{
-    const row=rows[i],atSentence=row.stage===4&&row.pattern&&!diag.open&&visitIndex===0;
-    if(row.stage===4&&row.pattern&&!diag.open&&visitIndex>0){sourceVisit(row.used[visitIndex-1]);update23(true);return;}
-    previousWritingBack();
-    const earlier=rows[i];
-    if(atSentence&&earlier!==row&&earlier.stage===4&&earlier.pattern&&earlier.used.length){
-      visitIndex=earlier.used.length;shownByTask[earlier.t]={i,n:visitIndex};
-      readerStore23.setItem('cur23-shown',JSON.stringify(shownByTask));update23(true);
-    }
-  };
-  let savedWriting;
-  try{savedWriting=JSON.parse(readerStore23.getItem(writingStepKey)||'null')}catch{}
-  if(savedWriting&&rows[i].stage===4&&savedWriting.key===key23(rows[i])){
-    const row=rows[i],offset=Number(savedWriting.offset);
-    if(Number.isInteger(offset)&&offset>=0&&offset<=2*(row.used?.length||0)){
-      visitIndex=Math.ceil(offset/2);shownByTask[row.t]={i,n:visitIndex};
-      if(offset%2===1&&row.used[visitIndex-1]!=null)sourceVisit(row.used[visitIndex-1]);
-    }
-  }
-  update23(true);
 })();
