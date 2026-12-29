@@ -244,3 +244,27 @@ body[data-course="advanced-native"] .edmund-system-header a{min-width:44px;min-h
 body[data-course="advanced-native"] .header-actions>a{display:inline-flex;align-items:center;justify-content:center}
 
 body[data-course="advanced-native"] .advanced-card-arrow svg{display:block;width:21px;height:21px;flex:none}
+
+/* Let the lesson progress bar take the sticky position while practising.
+   The account controls use the shared mobile drawer below 701px. */
+body[data-course="advanced-native"]:has([data-lesson-view]:not([hidden])) .edmund-system-header {
+  position: relative !important;
+}
+body[data-course="advanced-native"] [data-stage] :is(h2,button,textarea) {
+  scroll-margin-block-start: 165px;
+}
+@media (max-width: 700px) {
+  body[data-course="advanced-native"] .edmund-system-header__inner {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto;
+    padding: 4px 0;
+    gap: 6px;
+  }
+  body[data-course="advanced-native"] .edmund-mobile-header-toggle {
+    min-height: 44px;
+  }
+  body[data-course="advanced-native"] .edmund-mobile-header-drawer .header-actions > * {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

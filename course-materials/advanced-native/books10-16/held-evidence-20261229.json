@@ -1,0 +1,1187 @@
+{
+  "batch": "advanced-native-books10-16-20261229",
+  "manual": "Advanced Native Complete Golden SOP 2026-10-16",
+  "humanReviewClaimed": false,
+  "physicalDeviceReviewClaimed": false,
+  "scope": [
+    {
+      "book": 10,
+      "entries": 441,
+      "existing": 173,
+      "added": 17,
+      "mapped": 237,
+      "excluded": 14,
+      "previouslyHeld": 26
+    },
+    {
+      "book": 11,
+      "entries": 328,
+      "existing": 116,
+      "added": 21,
+      "mapped": 168,
+      "excluded": 23,
+      "previouslyHeld": 23
+    },
+    {
+      "book": 12,
+      "entries": 499,
+      "existing": 121,
+      "added": 56,
+      "mapped": 284,
+      "excluded": 38,
+      "previouslyHeld": 71
+    },
+    {
+      "book": 13,
+      "entries": 194,
+      "existing": 51,
+      "added": 20,
+      "mapped": 111,
+      "excluded": 12,
+      "previouslyHeld": 28
+    },
+    {
+      "book": 14,
+      "entries": 307,
+      "existing": 70,
+      "added": 26,
+      "mapped": 191,
+      "excluded": 20,
+      "previouslyHeld": 36
+    },
+    {
+      "book": 15,
+      "entries": 334,
+      "existing": 83,
+      "added": 34,
+      "mapped": 198,
+      "excluded": 19,
+      "previouslyHeld": 43
+    },
+    {
+      "book": 16,
+      "entries": 501,
+      "existing": 116,
+      "added": 63,
+      "mapped": 278,
+      "excluded": 44,
+      "previouslyHeld": 77
+    }
+  ],
+  "language": {
+    "sourceSha256": "9387c6ad57d1ee8c7a0721d20a934fcd10cb41033caf7cea4d0ddb9677bd391c",
+    "lessons": 237,
+    "assessed": 1422,
+    "totalOptions": 4029,
+    "glossary": 1035,
+    "bilingualPairs": 6486,
+    "highlightedContrastPrompts": 175,
+    "languageRefinements": 24,
+    "queueMatches": 948,
+    "errors": [],
+    "warnings": []
+  },
+  "diversity": {
+    "historical": 2623,
+    "new": 237,
+    "threshold": 0.62,
+    "flags": []
+  },
+  "browser": {
+    "sha256": {
+      "app": "bf6e441af2de128cd16f7738a2c18780ac9e869b9fda90cb03b91fd8690d2b41",
+      "tool": "1a322fca7e8c007a0c09ae12535d379e20d1e135d2e105684abce96a4c8dcd2b",
+      "harness": "12a886df601d07443593778dcff4ef1d534e0c895e0f3eaf04ca1b3dbca8e406"
+    },
+    "widths": [
+      1280,
+      1024,
+      768,
+      600,
+      390,
+      320
+    ],
+    "syntheticAccount": true,
+    "humanDeviceReview": false,
+    "engines": {
+      "chromium": {
+        "lessons": 237,
+        "steps": 1659,
+        "bilingualChoices": 4029,
+        "batches": [
+          {
+            "name": "checks03-chromium-000",
+            "verified": [
+              "advanced-native-2130",
+              "advanced-native-2159",
+              "advanced-native-2160",
+              "advanced-native-2177",
+              "advanced-native-2191",
+              "advanced-native-2302",
+              "advanced-native-2406",
+              "advanced-native-2408",
+              "advanced-native-2409",
+              "advanced-native-2448",
+              "advanced-native-2472",
+              "advanced-native-2486",
+              "advanced-native-2497",
+              "advanced-native-2510",
+              "advanced-native-2523",
+              "advanced-native-2547",
+              "advanced-native-2562",
+              "advanced-native-2580",
+              "advanced-native-2599",
+              "advanced-native-2607",
+              "advanced-native-2655",
+              "advanced-native-2663",
+              "advanced-native-2673",
+              "advanced-native-2706",
+              "advanced-native-2713",
+              "advanced-native-2748",
+              "advanced-native-2749",
+              "advanced-native-2782",
+              "advanced-native-2792"
+            ],
+            "resultSha256": "544ebee87b01ece5c20f2f506156334e78e3603c434333cc123f8962e73a57a0",
+            "checkpointSha256": "37e322f13498d71175494bc948fec46cc7706cc2e25e8dcb23f9eb56a09a79f7",
+            "wrapFlags": 0,
+            "seconds": 245
+          },
+          {
+            "name": "checks03-chromium-030",
+            "verified": [
+              "advanced-native-2795",
+              "advanced-native-2819",
+              "advanced-native-2842",
+              "advanced-native-2860",
+              "advanced-native-2863",
+              "advanced-native-2865",
+              "advanced-native-2872",
+              "advanced-native-2889",
+              "advanced-native-2892",
+              "advanced-native-2893",
+              "advanced-native-2894",
+              "advanced-native-2923",
+              "advanced-native-2951",
+              "advanced-native-2974",
+              "advanced-native-2978",
+              "advanced-native-2981",
+              "advanced-native-2983",
+              "advanced-native-2989",
+              "advanced-native-2990",
+              "advanced-native-3000",
+              "advanced-native-3002",
+              "advanced-native-3008",
+              "advanced-native-3016",
+              "advanced-native-3030",
+              "advanced-native-3036",
+              "advanced-native-3042",
+              "advanced-native-3043",
+              "advanced-native-3054"
+            ],
+            "resultSha256": "544ebee87b01ece5c20f2f506156334e78e3603c434333cc123f8962e73a57a0",
+            "checkpointSha256": "4476f348332e4faf21551b72f0b51ecd1f70baae073eafcf5791bd422f87bf3d",
+            "wrapFlags": 0,
+            "seconds": 238
+          },
+          {
+            "name": "checks03-chromium-060",
+            "verified": [
+              "advanced-native-3062",
+              "advanced-native-3063",
+              "advanced-native-3064",
+              "advanced-native-3066",
+              "advanced-native-3067",
+              "advanced-native-3069",
+              "advanced-native-3074",
+              "advanced-native-3075",
+              "advanced-native-3090",
+              "advanced-native-3110",
+              "advanced-native-3131",
+              "advanced-native-3145",
+              "advanced-native-3150",
+              "advanced-native-3156",
+              "advanced-native-3166",
+              "advanced-native-3174",
+              "advanced-native-3181",
+              "advanced-native-3190",
+              "advanced-native-3193",
+              "advanced-native-3197",
+              "advanced-native-3212",
+              "advanced-native-3225",
+              "advanced-native-3241",
+              "advanced-native-3248",
+              "advanced-native-3255",
+              "advanced-native-3294",
+              "advanced-native-3300",
+              "advanced-native-3302"
+            ],
+            "resultSha256": "544ebee87b01ece5c20f2f506156334e78e3603c434333cc123f8962e73a57a0",
+            "checkpointSha256": "8db307e1ed011a26d4d1bfffe99069ae73100c27a32105ac3fcb263294855c39",
+            "wrapFlags": 0,
+            "seconds": 207
+          },
+          {
+            "name": "checks03-chromium-090",
+            "verified": [
+              "advanced-native-3333",
+              "advanced-native-3335",
+              "advanced-native-3372",
+              "advanced-native-3383",
+              "advanced-native-3389",
+              "advanced-native-3422",
+              "advanced-native-3425",
+              "advanced-native-3426",
+              "advanced-native-3427",
+              "advanced-native-3439",
+              "advanced-native-3440",
+              "advanced-native-3459",
+              "advanced-native-3464",
+              "advanced-native-3465",
+              "advanced-native-3474",
+              "advanced-native-3478",
+              "advanced-native-3502",
+              "advanced-native-3503",
+              "advanced-native-3514",
+              "advanced-native-3516",
+              "advanced-native-3518",
+              "advanced-native-3563",
+              "advanced-native-3574",
+              "advanced-native-3582",
+              "advanced-native-3585",
+              "advanced-native-3593",
+              "advanced-native-3598",
+              "advanced-native-3603"
+            ],
+            "resultSha256": "544ebee87b01ece5c20f2f506156334e78e3603c434333cc123f8962e73a57a0",
+            "checkpointSha256": "c9ed81f7adfaf601950459de7f863af5bf3f85ac897f060488da9f0cb56f66f0",
+            "wrapFlags": 0,
+            "seconds": 210
+          },
+          {
+            "name": "checks04-chromium-120",
+            "verified": [
+              "advanced-native-3606",
+              "advanced-native-3633",
+              "advanced-native-3634",
+              "advanced-native-3639",
+              "advanced-native-3666",
+              "advanced-native-3672",
+              "advanced-native-3686",
+              "advanced-native-3696",
+              "advanced-native-3704",
+              "advanced-native-3709",
+              "advanced-native-3720",
+              "advanced-native-3724",
+              "advanced-native-3727",
+              "advanced-native-3761",
+              "advanced-native-3781",
+              "advanced-native-3786",
+              "advanced-native-3846",
+              "advanced-native-3886",
+              "advanced-native-3898",
+              "advanced-native-3905",
+              "advanced-native-3906",
+              "advanced-native-3913",
+              "advanced-native-3917",
+              "advanced-native-3940",
+              "advanced-native-3943",
+              "advanced-native-3949",
+              "advanced-native-3951"
+            ],
+            "resultSha256": "544ebee87b01ece5c20f2f506156334e78e3603c434333cc123f8962e73a57a0",
+            "checkpointSha256": "732e07f97098a44325e5f1a7acb23d1c1837093537ac4530096f71811b388e80",
+            "wrapFlags": 0,
+            "seconds": 219
+          },
+          {
+            "name": "checks04-chromium-150",
+            "verified": [
+              "advanced-native-3955",
+              "advanced-native-3956",
+              "advanced-native-3966",
+              "advanced-native-3973",
+              "advanced-native-3983",
+              "advanced-native-3996",
+              "advanced-native-4044",
+              "advanced-native-4056",
+              "advanced-native-4059",
+              "advanced-native-4071",
+              "advanced-native-4076",
+              "advanced-native-4085",
+              "advanced-native-4102",
+              "advanced-native-4109",
+              "advanced-native-4148",
+              "advanced-native-4152",
+              "advanced-native-4157",
+              "advanced-native-4160",
+              "advanced-native-4162",
+              "advanced-native-4165",
+              "advanced-native-4178",
+              "advanced-native-4185",
+              "advanced-native-4197",
+              "advanced-native-4227",
+              "advanced-native-4247",
+              "advanced-native-4249",
+              "advanced-native-4270",
+              "advanced-native-4275",
+              "advanced-native-4281"
+            ],
+            "resultSha256": "544ebee87b01ece5c20f2f506156334e78e3603c434333cc123f8962e73a57a0",
+            "checkpointSha256": "94f4db500db90783803ba00c39fe46db6c59e8a4df94d592df11d02a2d871d34",
+            "wrapFlags": 0,
+            "seconds": 215
+          },
+          {
+            "name": "checks04-chromium-180",
+            "verified": [
+              "advanced-native-4285",
+              "advanced-native-4298",
+              "advanced-native-4299",
+              "advanced-native-4320",
+              "advanced-native-4335",
+              "advanced-native-4345",
+              "advanced-native-4349",
+              "advanced-native-4351",
+              "advanced-native-4353",
+              "advanced-native-4355",
+              "advanced-native-4359",
+              "advanced-native-4361",
+              "advanced-native-4367",
+              "advanced-native-4369",
+              "advanced-native-4378",
+              "advanced-native-4400",
+              "advanced-native-4415",
+              "advanced-native-4419",
+              "advanced-native-4423",
+              "advanced-native-4425",
+              "advanced-native-4451",
+              "advanced-native-4452",
+              "advanced-native-4457",
+              "advanced-native-4460",
+              "advanced-native-4465",
+              "advanced-native-4491",
+              "advanced-native-4503",
+              "advanced-native-4512",
+              "advanced-native-4514"
+            ],
+            "resultSha256": "544ebee87b01ece5c20f2f506156334e78e3603c434333cc123f8962e73a57a0",
+            "checkpointSha256": "f44a856db1de7d3eb550ffd207ca8f0a500437abbb20cfe01ece87654317a3d1",
+            "wrapFlags": 0,
+            "seconds": 210
+          },
+          {
+            "name": "checks04-chromium-210",
+            "verified": [
+              "advanced-native-4520",
+              "advanced-native-4536",
+              "advanced-native-4547",
+              "advanced-native-4557",
+              "advanced-native-4573",
+              "advanced-native-4585",
+              "advanced-native-4590",
+              "advanced-native-4591",
+              "advanced-native-4594",
+              "advanced-native-4595",
+              "advanced-native-4603",
+              "advanced-native-4610",
+              "advanced-native-4614",
+              "advanced-native-4623",
+              "advanced-native-4628",
+              "advanced-native-4639",
+              "advanced-native-4668",
+              "advanced-native-4676",
+              "advanced-native-4686",
+              "advanced-native-4688",
+              "advanced-native-4704",
+              "advanced-native-4710",
+              "advanced-native-4713"
+            ],
+            "resultSha256": "265f647476e27d8ff4d3609a451f9f3bdd02fd82faef76b4f5c723466973acdb",
+            "checkpointSha256": "611bd0ae5d9200403de7b3ac1295de50d1ab21c12167af8d0f9613aaceca08bd",
+            "wrapFlags": 0,
+            "seconds": 187
+          },
+          {
+            "name": "checks05p33-chromium-033",
+            "verified": [
+              "advanced-native-2852"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "289c6bfb78c039fe0b9632397aeab79c9341b115449d009c4288f1aeedf1ff07",
+            "wrapFlags": 0,
+            "seconds": 18
+          },
+          {
+            "name": "checks05p6-chromium-006",
+            "verified": [
+              "advanced-native-2312"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "ec8a51779a3caaa430df9d46c0ae36e65d27e9e48b22a42085ce1a68c57d5c69",
+            "wrapFlags": 0,
+            "seconds": 20
+          },
+          {
+            "name": "checks05p77-chromium-077",
+            "verified": [
+              "advanced-native-3179"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "19c638b88ae757704f10316049dcc35bf7e4b3d4a94255ba44e2db2f5d5daf15",
+            "wrapFlags": 0,
+            "seconds": 21
+          },
+          {
+            "name": "checks06p133-chromium-133",
+            "verified": [
+              "advanced-native-3731"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "e64464c47b851f9680119b14d93809531facf43adc3c6755c2dfa49f38a288e8",
+            "wrapFlags": 0,
+            "seconds": 21
+          },
+          {
+            "name": "checks06p156-chromium-156",
+            "verified": [
+              "advanced-native-4022"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "adb6ee694ef2f189b864bf6e58b288b370fedbc59b9b0abe93b456cd04c52977",
+            "wrapFlags": 0,
+            "seconds": 16
+          },
+          {
+            "name": "checks06p44-chromium-044",
+            "verified": [
+              "advanced-native-2972"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "43a69469bcfa5710e347d4dca17a3afc5e775a49acccef6e018959e46b6e3cc7",
+            "wrapFlags": 0,
+            "seconds": 22
+          },
+          {
+            "name": "checks06p71-chromium-071",
+            "verified": [
+              "advanced-native-3138"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "b55ed2d12719939f338c9ad3309a2abbde60d48e6b3544a18e00a3ce64e20782",
+            "wrapFlags": 0,
+            "seconds": 25
+          },
+          {
+            "name": "checks06p96-chromium-096",
+            "verified": [
+              "advanced-native-3416"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "d7a3a5b5abadaaf2a07f4a8600caf3cb43ec3e16da6d97d0c96b0b3b94187a51",
+            "wrapFlags": 0,
+            "seconds": 24
+          },
+          {
+            "name": "checks07p192-chromium-192",
+            "verified": [
+              "advanced-native-4362"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "07efee731fdac45f70ce6957ffa292c9a1ebc0d264d3cabd15c5efe5ce6bbf22",
+            "wrapFlags": 0,
+            "seconds": 22
+          },
+          {
+            "name": "checks07p211-chromium-211",
+            "verified": [
+              "advanced-native-4523"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "7f85f00b0f6135e78ee45eb8076e25ec9c9729b8ad0fdd3f5c99bfd9d1f00648",
+            "wrapFlags": 0,
+            "seconds": 19
+          },
+          {
+            "name": "checks08p137-chromium-137",
+            "verified": [
+              "advanced-native-3815"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "1f2be78a513fc1fd09f44d01efcf0d5dce09d262497490a305734ffe8b540af8",
+            "wrapFlags": 0,
+            "seconds": 27
+          },
+          {
+            "name": "checks08p139-chromium-139",
+            "verified": [
+              "advanced-native-3847"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "6212c7b73b9328e1c7e33df6f0c1a917c2dab392e569099c14c4ca1fcb5b5f11",
+            "wrapFlags": 0,
+            "seconds": 23
+          },
+          {
+            "name": "checks08p215-chromium-215",
+            "verified": [
+              "advanced-native-4559"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "3913c298c9bc58aab8501fd0fc1d5fd769e1d41af61d843d98d43268157c02fa",
+            "wrapFlags": 0,
+            "seconds": 18
+          },
+          {
+            "name": "checks08p218-chromium-218",
+            "verified": [
+              "advanced-native-4587"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "f56e78fbe45902537a794459b663104a3fe1900eab55f29a3902d56a510dade5",
+            "wrapFlags": 0,
+            "seconds": 17
+          },
+          {
+            "name": "checks08p224-chromium-224",
+            "verified": [
+              "advanced-native-4604"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "d495102516695ad1f6ac2141bf2b9027e9be1d8256eb736ec6fd20eafcb4a348",
+            "wrapFlags": 0,
+            "seconds": 18
+          },
+          {
+            "name": "checks08p90-chromium-090",
+            "verified": [
+              "advanced-native-3307"
+            ],
+            "resultSha256": "fb30d40f58374cf6a3b8d52b0e7a6b527a41fab8546d9245759c9399d5d154a2",
+            "checkpointSha256": "676fa2b02744d8c317634f415ee62e0e1c79240cd1e7917130c20d232ae1c693",
+            "wrapFlags": 0,
+            "seconds": 20
+          }
+        ]
+      },
+      "webkit": {
+        "lessons": 237,
+        "steps": 1659,
+        "bilingualChoices": 4029,
+        "batches": [
+          {
+            "name": "checks03-webkit-000",
+            "verified": [
+              "advanced-native-2130",
+              "advanced-native-2159",
+              "advanced-native-2160",
+              "advanced-native-2177",
+              "advanced-native-2191",
+              "advanced-native-2302",
+              "advanced-native-2406",
+              "advanced-native-2408",
+              "advanced-native-2409",
+              "advanced-native-2448",
+              "advanced-native-2472",
+              "advanced-native-2486",
+              "advanced-native-2497",
+              "advanced-native-2510",
+              "advanced-native-2523",
+              "advanced-native-2547",
+              "advanced-native-2562",
+              "advanced-native-2580",
+              "advanced-native-2599",
+              "advanced-native-2607",
+              "advanced-native-2655",
+              "advanced-native-2663",
+              "advanced-native-2673",
+              "advanced-native-2706",
+              "advanced-native-2713",
+              "advanced-native-2748",
+              "advanced-native-2749",
+              "advanced-native-2782",
+              "advanced-native-2792"
+            ],
+            "resultSha256": "a66db9205eb95e7be968fbbdf4f0451168e27a261a59144222c48c55b1009d8f",
+            "checkpointSha256": "e0ad26aff1f7a08e22201c847eec7401a098b43625f93b9096cc975c00c26d06",
+            "wrapFlags": 0,
+            "seconds": 291
+          },
+          {
+            "name": "checks03-webkit-030",
+            "verified": [
+              "advanced-native-2795",
+              "advanced-native-2819",
+              "advanced-native-2842",
+              "advanced-native-2860",
+              "advanced-native-2863",
+              "advanced-native-2865",
+              "advanced-native-2872",
+              "advanced-native-2889",
+              "advanced-native-2892",
+              "advanced-native-2893",
+              "advanced-native-2894",
+              "advanced-native-2923",
+              "advanced-native-2951",
+              "advanced-native-2974",
+              "advanced-native-2978",
+              "advanced-native-2981",
+              "advanced-native-2983",
+              "advanced-native-2989",
+              "advanced-native-2990",
+              "advanced-native-3000",
+              "advanced-native-3002",
+              "advanced-native-3008",
+              "advanced-native-3016",
+              "advanced-native-3030",
+              "advanced-native-3036",
+              "advanced-native-3042",
+              "advanced-native-3043",
+              "advanced-native-3054"
+            ],
+            "resultSha256": "a66db9205eb95e7be968fbbdf4f0451168e27a261a59144222c48c55b1009d8f",
+            "checkpointSha256": "f4c72858926623377ccd739b4ddd51579a23fa5606ed6f5014352217ba23e197",
+            "wrapFlags": 0,
+            "seconds": 275
+          },
+          {
+            "name": "checks03-webkit-060",
+            "verified": [
+              "advanced-native-3062",
+              "advanced-native-3063",
+              "advanced-native-3064",
+              "advanced-native-3066",
+              "advanced-native-3067",
+              "advanced-native-3069",
+              "advanced-native-3074",
+              "advanced-native-3075",
+              "advanced-native-3090",
+              "advanced-native-3110",
+              "advanced-native-3131",
+              "advanced-native-3145",
+              "advanced-native-3150",
+              "advanced-native-3156",
+              "advanced-native-3166",
+              "advanced-native-3174",
+              "advanced-native-3181",
+              "advanced-native-3190",
+              "advanced-native-3193",
+              "advanced-native-3197",
+              "advanced-native-3212",
+              "advanced-native-3225",
+              "advanced-native-3241",
+              "advanced-native-3248",
+              "advanced-native-3255",
+              "advanced-native-3294",
+              "advanced-native-3300",
+              "advanced-native-3302"
+            ],
+            "resultSha256": "a66db9205eb95e7be968fbbdf4f0451168e27a261a59144222c48c55b1009d8f",
+            "checkpointSha256": "ab3e802576d5ac85b48bae70915ea9bfcc13703691f880b6264bd8e085138639",
+            "wrapFlags": 0,
+            "seconds": 253
+          },
+          {
+            "name": "checks03-webkit-090",
+            "verified": [
+              "advanced-native-3333",
+              "advanced-native-3335",
+              "advanced-native-3372",
+              "advanced-native-3383",
+              "advanced-native-3389",
+              "advanced-native-3422",
+              "advanced-native-3425",
+              "advanced-native-3426",
+              "advanced-native-3427",
+              "advanced-native-3439",
+              "advanced-native-3440",
+              "advanced-native-3459",
+              "advanced-native-3464",
+              "advanced-native-3465",
+              "advanced-native-3474",
+              "advanced-native-3478",
+              "advanced-native-3502",
+              "advanced-native-3503",
+              "advanced-native-3514",
+              "advanced-native-3516",
+              "advanced-native-3518",
+              "advanced-native-3563",
+              "advanced-native-3574",
+              "advanced-native-3582",
+              "advanced-native-3585",
+              "advanced-native-3593",
+              "advanced-native-3598",
+              "advanced-native-3603"
+            ],
+            "resultSha256": "a66db9205eb95e7be968fbbdf4f0451168e27a261a59144222c48c55b1009d8f",
+            "checkpointSha256": "798671a0aeef281a417923b6fa3dd66a5bcd89b739effa5e7bda1ec44d058d78",
+            "wrapFlags": 0,
+            "seconds": 255
+          },
+          {
+            "name": "checks03-webkit-120",
+            "verified": [
+              "advanced-native-3606",
+              "advanced-native-3633",
+              "advanced-native-3634",
+              "advanced-native-3639",
+              "advanced-native-3666",
+              "advanced-native-3672",
+              "advanced-native-3686",
+              "advanced-native-3696",
+              "advanced-native-3704",
+              "advanced-native-3709",
+              "advanced-native-3720",
+              "advanced-native-3724",
+              "advanced-native-3727",
+              "advanced-native-3761",
+              "advanced-native-3781",
+              "advanced-native-3786",
+              "advanced-native-3846",
+              "advanced-native-3886",
+              "advanced-native-3898",
+              "advanced-native-3905",
+              "advanced-native-3906",
+              "advanced-native-3913",
+              "advanced-native-3917",
+              "advanced-native-3940",
+              "advanced-native-3943",
+              "advanced-native-3949",
+              "advanced-native-3951"
+            ],
+            "resultSha256": "a66db9205eb95e7be968fbbdf4f0451168e27a261a59144222c48c55b1009d8f",
+            "checkpointSha256": "3aef450f7c0b5170e9f07e25b4660dec22693ad4d155b7748fd0990064cf6774",
+            "wrapFlags": 0,
+            "seconds": 253
+          },
+          {
+            "name": "checks03-webkit-150",
+            "verified": [
+              "advanced-native-3955",
+              "advanced-native-3956",
+              "advanced-native-3966",
+              "advanced-native-3973",
+              "advanced-native-3983",
+              "advanced-native-3996",
+              "advanced-native-4044",
+              "advanced-native-4056",
+              "advanced-native-4059",
+              "advanced-native-4071",
+              "advanced-native-4076",
+              "advanced-native-4085",
+              "advanced-native-4102",
+              "advanced-native-4109",
+              "advanced-native-4148",
+              "advanced-native-4152",
+              "advanced-native-4157",
+              "advanced-native-4160",
+              "advanced-native-4162",
+              "advanced-native-4165",
+              "advanced-native-4178",
+              "advanced-native-4185",
+              "advanced-native-4197",
+              "advanced-native-4227",
+              "advanced-native-4247",
+              "advanced-native-4249",
+              "advanced-native-4270",
+              "advanced-native-4275",
+              "advanced-native-4281"
+            ],
+            "resultSha256": "a66db9205eb95e7be968fbbdf4f0451168e27a261a59144222c48c55b1009d8f",
+            "checkpointSha256": "2afcb888238fcc30aa38ab3e9de0a49c1dfc5f6fd8109d89c57d7de5e3e37f18",
+            "wrapFlags": 0,
+            "seconds": 269
+          },
+          {
+            "name": "checks03-webkit-180",
+            "verified": [
+              "advanced-native-4285",
+              "advanced-native-4298",
+              "advanced-native-4299",
+              "advanced-native-4320",
+              "advanced-native-4335",
+              "advanced-native-4345",
+              "advanced-native-4349",
+              "advanced-native-4351",
+              "advanced-native-4353",
+              "advanced-native-4355",
+              "advanced-native-4359",
+              "advanced-native-4361",
+              "advanced-native-4367",
+              "advanced-native-4369",
+              "advanced-native-4378",
+              "advanced-native-4400",
+              "advanced-native-4415",
+              "advanced-native-4419",
+              "advanced-native-4423",
+              "advanced-native-4425",
+              "advanced-native-4451",
+              "advanced-native-4452",
+              "advanced-native-4457",
+              "advanced-native-4460",
+              "advanced-native-4465",
+              "advanced-native-4491",
+              "advanced-native-4503",
+              "advanced-native-4512",
+              "advanced-native-4514"
+            ],
+            "resultSha256": "a66db9205eb95e7be968fbbdf4f0451168e27a261a59144222c48c55b1009d8f",
+            "checkpointSha256": "356bf9067fbc95819adace83b611613cbdcc57cd016ffafd9f723925e8c18a92",
+            "wrapFlags": 0,
+            "seconds": 248
+          },
+          {
+            "name": "checks03-webkit-210",
+            "verified": [
+              "advanced-native-4520",
+              "advanced-native-4536",
+              "advanced-native-4547",
+              "advanced-native-4557",
+              "advanced-native-4573",
+              "advanced-native-4585",
+              "advanced-native-4590",
+              "advanced-native-4591",
+              "advanced-native-4594",
+              "advanced-native-4595",
+              "advanced-native-4603",
+              "advanced-native-4610",
+              "advanced-native-4614",
+              "advanced-native-4623",
+              "advanced-native-4628",
+              "advanced-native-4639",
+              "advanced-native-4668",
+              "advanced-native-4676",
+              "advanced-native-4686",
+              "advanced-native-4688",
+              "advanced-native-4704",
+              "advanced-native-4710",
+              "advanced-native-4713"
+            ],
+            "resultSha256": "7487ba153237e7b34d53ef330ad8afb894a53194cb46e2d98239a48607547471",
+            "checkpointSha256": "ddc1389e0bfeb314e05d079da3d805327c80a6624a5a690f9987b9cc348c5167",
+            "wrapFlags": 0,
+            "seconds": 200
+          },
+          {
+            "name": "checks05p33-webkit-033",
+            "verified": [
+              "advanced-native-2852"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "35d35dfb89992eb4e9166296c5bba64e10f6926ac2747bb2c1ba569352b0ac1f",
+            "wrapFlags": 0,
+            "seconds": 31
+          },
+          {
+            "name": "checks05p6-webkit-006",
+            "verified": [
+              "advanced-native-2312"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "0e723651688a698094b5ee4a7297ad1846f2d0e0ad1d750297e35c5d74b14677",
+            "wrapFlags": 0,
+            "seconds": 30
+          },
+          {
+            "name": "checks05p77-webkit-077",
+            "verified": [
+              "advanced-native-3179"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "7da80aaabfb849deb002504f3141ec7ee3ee93fdaa066fdac8fa8aba02073605",
+            "wrapFlags": 0,
+            "seconds": 29
+          },
+          {
+            "name": "checks06p133-webkit-133",
+            "verified": [
+              "advanced-native-3731"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "c7c0b72d14f40adca512fb1a76ded3eac3ccef5f39e101cfc722a39ca237991e",
+            "wrapFlags": 0,
+            "seconds": 27
+          },
+          {
+            "name": "checks06p156-webkit-156",
+            "verified": [
+              "advanced-native-4022"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "95229466460792f1fb863fd3ff089f0773838dc3cb9b9ceb2159dc9ce1ae7b5a",
+            "wrapFlags": 0,
+            "seconds": 24
+          },
+          {
+            "name": "checks06p44-webkit-044",
+            "verified": [
+              "advanced-native-2972"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "f36940f3d91a3e509036b4de0f07f7a4b81ffcf56e808f055bfad93305608bb5",
+            "wrapFlags": 0,
+            "seconds": 36
+          },
+          {
+            "name": "checks06p71-webkit-071",
+            "verified": [
+              "advanced-native-3138"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "72bae270a77defdff6f1c1d61f8e44673167d742164db43be525271911651b39",
+            "wrapFlags": 0,
+            "seconds": 31
+          },
+          {
+            "name": "checks06p96-webkit-096",
+            "verified": [
+              "advanced-native-3416"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "be8e5f3ea772d4e570ff62ac814f85dd08e4ddac1f72f0f06a5ffdcc7aad89dc",
+            "wrapFlags": 0,
+            "seconds": 28
+          },
+          {
+            "name": "checks07p192-webkit-192",
+            "verified": [
+              "advanced-native-4362"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "e6968f83ec2dff5a9e5818da220f6e816482b69bb35f862c7b57edc7e27e2005",
+            "wrapFlags": 0,
+            "seconds": 34
+          },
+          {
+            "name": "checks07p211-webkit-211",
+            "verified": [
+              "advanced-native-4523"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "b6eea43835a0d308191ca99cc145db661551a3c9ce7f31e5cb41d5df98b44a7b",
+            "wrapFlags": 0,
+            "seconds": 25
+          },
+          {
+            "name": "checks08p137-webkit-137",
+            "verified": [
+              "advanced-native-3815"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "61c2cfca31e37fac3634b22188c344642e7ea118b8431b340b8fb8642133aac4",
+            "wrapFlags": 0,
+            "seconds": 38
+          },
+          {
+            "name": "checks08p139-webkit-139",
+            "verified": [
+              "advanced-native-3847"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "39dafca5403457c794f76448bc5c1a245eda5755a23edb66eb414e23eca29478",
+            "wrapFlags": 0,
+            "seconds": 27
+          },
+          {
+            "name": "checks08p215-webkit-215",
+            "verified": [
+              "advanced-native-4559"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "652c7fa480c998abc4ebfea9f348fc4392f3549172f2416316434028c3dc25e6",
+            "wrapFlags": 0,
+            "seconds": 29
+          },
+          {
+            "name": "checks08p218-webkit-218",
+            "verified": [
+              "advanced-native-4587"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "86ada180796a7408fe025100514c4665447a6558ea5dfbbd63a4eaa6970e0690",
+            "wrapFlags": 0,
+            "seconds": 20
+          },
+          {
+            "name": "checks08p224-webkit-224",
+            "verified": [
+              "advanced-native-4604"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "8a9ce4a5be01a50bb913a3ae8a39b3922aaaa914126b548849c10eebf30d287e",
+            "wrapFlags": 0,
+            "seconds": 20
+          },
+          {
+            "name": "checks08p90-webkit-090",
+            "verified": [
+              "advanced-native-3307"
+            ],
+            "resultSha256": "3bf6eb056281c754e24cd7120e61482519a532ee1852da0780b646577a93f598",
+            "checkpointSha256": "c232970a935ed8ba9de1a21e0a842c416da36714bd15f418d0cc6ee81081db0c",
+            "wrapFlags": 0,
+            "seconds": 32
+          }
+        ]
+      }
+    },
+    "sourceSha256": "9387c6ad57d1ee8c7a0721d20a934fcd10cb41033caf7cea4d0ddb9677bd391c"
+  },
+  "media": [
+    {
+      "batch": "b001",
+      "count": 32,
+      "checksums": {
+        "queue.json": "02dbb9cd89b0c7702edb6607fc0ee47ade7730cee30cc9c5e74c82e9616b8020",
+        "signal.json": "4831ce63f3bf4f8a7727398563cd950de475247291a845dfff1627a5d247d8b1",
+        "asr.json": "7b02a691f2e0477e2d9aa9ef19275b1389fb4054972392d9fed59b7469972fb4",
+        "hosted.json": "287ba2927443ef2bab4952a5e42ff73e112c44aec9487327339b7e0107f0f962",
+        "ranges.json": "beeb78d890f6d7470aaf9f6ff568effc93d53f00c5d3c19ea851ebadcb7156e7",
+        "state/metadata.json": "64cf950c6e0a36ae13927f35953e357a4157dc6d7c67c7f32b1dc45c607b492e",
+        "state/r2-uploaded.json": "59602b826f95740753ad6b032e6b0a19936f411edc0f2db0cb3496aaaf2b8a60",
+        "state/public-manifest.json": "3263b4873ce1896b46553ee5a165fc2e750106083850f1c58c03c3c2597a11d5"
+      }
+    },
+    {
+      "batch": "b002",
+      "count": 84,
+      "checksums": {
+        "queue.json": "807f685b8431341e78c03b2c129f70406a7db62364e4bc3b2d739e36dd97919d",
+        "signal.json": "b2867e9a3750af01d92cfcf1de599a7fc95aabac73f3abeadde1f25561c919ff",
+        "asr.json": "ec8d3677bdc23c4c91bc29609049e7aa6927b252b667b8175e9637a890f22be5",
+        "hosted.json": "5f32680363957f75a3a657917049e8ce55b7baa859e64dac692a65364c7c1e07",
+        "ranges.json": "4f01ea74b2af453b3d2041a87f45b1e597c5e14bf1e08d93f53b81907be69697",
+        "state/metadata.json": "a04b63143b73570a92a443c40106fb5d5b68f3aea2d824bd15d2ff4f4b07b018",
+        "state/r2-uploaded.json": "f5d4784fc21e3d70a0819f3e9b545eb9eee5dcd438fe333681bac8a9d645637f",
+        "state/public-manifest.json": "fa497aa4ba045443c2ede5ce2b0034f64d66cf635da08a91afd67788185f149e"
+      }
+    },
+    {
+      "batch": "b003",
+      "count": 92,
+      "checksums": {
+        "queue.json": "2095d7712f5bb9a1b370fc879ff2b41f11b40408ea98f110ce19f76bfb1b3887",
+        "signal.json": "089a24c7ecdd77bb882d8c3a3386f93489a04decdf92f5aa1e1c2a29917b7845",
+        "asr.json": "224e12ccf5cd135990a3220ae84257563e11b38b7d72c98f1045608d458da5b3",
+        "hosted.json": "e56fcd0aa295941385f190837d5d5b4197bf2806ade3fd3df2280ffe7cc6a471",
+        "ranges.json": "ade9df9d8f341c4b7d62d88f7011fee8108d97140700d8dacfbea7ff51dcac22",
+        "state/metadata.json": "b4d95aa971e36bca91defeeabc857d6d9cc9bbad7a177b4e9023c4b1597ed329",
+        "state/r2-uploaded.json": "f9a4cb570a867645e3539635dbe34bba9540e100bacb34ed535ce2aff51d0d67",
+        "state/public-manifest.json": "1a6df38c142264aafc5f5c389987c02be753f5fa9ff8dfb647842b7c7bdb2852",
+        "asr-small.json": "7fea1369b84e13c7c6f77d13b58567648c18bd03da0f3dd17bc06d6b49e08a8a"
+      }
+    },
+    {
+      "batch": "b004",
+      "count": 128,
+      "checksums": {
+        "queue.json": "d9d1b00d7787d94dba0db80496fc53e8f1092d0aa147bc542e7bb7f8982941a6",
+        "signal.json": "b26246fd281466d7504df2b5af9d95be2078ae66ee1358ab093b8b0436b9628b",
+        "asr.json": "73d7abee75913461938759df5bb4d8bb4e30197ba784503239d94f81890d639b",
+        "hosted.json": "3f0001403b3fa279ed5a70ca6475df43f49b714b24dd6f4f2e09bdfd2cccc582",
+        "ranges.json": "82f55a7ea81c3a7c7a490a27403370f03583c2e388495fb1cfafdc24f02dcb05",
+        "state/metadata.json": "6b47aeb86fcd84e067bfefd911227c69fc8f3041a05557166dc546f795f62d0e",
+        "state/r2-uploaded.json": "4e74ac5f5790a5b129ed9919fa4d0e05634454102b7855e20ec78e051ecfb471",
+        "state/public-manifest.json": "08033d022137578b65bbce8900664b4a516edd3860e13c51da1483e2c4599f09",
+        "asr-small.json": "067a31b9a910313ba725df8f55560f476b991db3ce13c2c974f85514d64cf4d0"
+      }
+    },
+    {
+      "batch": "b005",
+      "count": 140,
+      "checksums": {
+        "queue.json": "95fa94b2fc134b803370a85cbcd5229854e609fff6f7bd4435e3c39c81bdf03d",
+        "signal.json": "29637db140d772a4bb6db74982a40004c74fa98cb51d874a5e5e48f031953ee4",
+        "asr.json": "5613af873837a6f4ffe12bc8106d6de3faea0eb90f543b7a199652609a256390",
+        "hosted.json": "e0ebf4a44ee76aeba1d54c811a30d16477d100b3e5deca581bf1aacfe319aa95",
+        "ranges.json": "96ca2597baddf69f3ad5e775d74cfe9d684022b2495dbd0af2328774fe32a02e",
+        "state/metadata.json": "a197ea607f35a548da9bbd2e853e9bc9e396d7047eda7d6e25d3474dcd70e60a",
+        "state/r2-uploaded.json": "826af248db3c2bc3ea2f372ff142b123225d1923388a9c159c3ec39d4502d15a",
+        "state/public-manifest.json": "902d819700381f917eca86692bb1d4d542fc55fc9cae7f9fa01b1e97147a2533",
+        "asr-small.json": "52b184a8dd21457ab704589f59d03a787ea706b8553b1dd14ada7347f1b3d905"
+      }
+    },
+    {
+      "batch": "b006",
+      "count": 104,
+      "checksums": {
+        "queue.json": "b74bd7072a1d9279ebec20f6b56eb0f08eaa74c967d5d08d8550302e22d27c66",
+        "signal.json": "be246eb4c698a1b19fb93a6c1d6ee6d5fea52c2c9cc366c094c4881df361e957",
+        "asr.json": "9213dfb1a8cbd04f6808e937128efe452c66aeba6dd8933bd7adada2c30815db",
+        "hosted.json": "7a1355659747b5f523637073ed7e0c2ecbc293cbf04a36e1277823cae0b4d17d",
+        "ranges.json": "03b84608e0b1fb84f643383105500bdee1ecc09161cf73df1aa8db64bb0447f4",
+        "state/metadata.json": "be895f584afd70fc288b25c1f057c268f2427674889dd90768658c1e66cca52b",
+        "state/r2-uploaded.json": "e7b52513eb14f1681b19c214a3c682f897bbfbe26ea0a7556300f0b3ca5c87ea",
+        "state/public-manifest.json": "85be879da915c7e735b185e9cf67fe241c0c8ba4ee74c5e22d659a8bc3ecd17d",
+        "asr-small.json": "8f824da4e63bf99812046550a29fe50deb958bd05b3a8725d20cdda009dec478"
+      }
+    },
+    {
+      "batch": "b007",
+      "count": 144,
+      "checksums": {
+        "queue.json": "226a2d862d326800af4e6b3d15d95eba0ae84fb0388f9de6af6e85dab9ac1dee",
+        "signal.json": "38282b2082009f3398ec79adf81d56aa19bf8988f7659857ec8602ac7d5d54d3",
+        "asr.json": "f8aa710512eef4f2bf8048b056b8646702fcafabea8530e2b905f65b47c0fc52",
+        "hosted.json": "cad62b547d911260ecd1e5f2a67b3a631f6e4ed3ce21a4e650d3268bdc34421d",
+        "ranges.json": "cec130fb0ff163660bce5efb6cbb7fc59a14c5827d96f0a0fef5925fad375078",
+        "state/metadata.json": "2de064e639ac1ca99c6cba38a46349c143f842c81b170f2553e618ac92a59316",
+        "state/r2-uploaded.json": "50bd44f0a3c44ea7cd4f1dabd54096ef651d772b21f3659a0b4595f93d4121d3",
+        "state/public-manifest.json": "2449245d2c79abace4daf374bdfccb7f39257f5d4e868ebf375fe8630865e6f2",
+        "asr-small.json": "a0ec616c6337411356136def3775c5ae2383f917ad131b69c8b5abf99e9b7fea"
+      }
+    },
+    {
+      "batch": "b008",
+      "count": 112,
+      "checksums": {
+        "queue.json": "e10255daa7b0253cd345e69b5b245e17d6656a325891e961d3acdd43297514ad",
+        "signal.json": "f9b6728420fa28c2a87ea0e13506426269dcfd416e674392c2b6992f840aaace",
+        "asr.json": "abecb76ec01118f59856f2978aae3ac0a333be4ca0c8fe6134a37877cde1f425",
+        "hosted.json": "a445e211ecb421d381f501f07764a3477c81f419197df8c92a2eae37b6bc69c7",
+        "ranges.json": "30317edf52209b8e00c063e0c1670d134c85a9d0e9090dc8c46a7c0109d668bd",
+        "state/metadata.json": "95674f95566670828480666cd84836a398e82649bf20049723d2c96d1ea46753",
+        "state/r2-uploaded.json": "3b7cd87df759abce3aa1f9bbe09212562d0eaee4cb27c9dcd3dd17a2e8dabb6b",
+        "state/public-manifest.json": "ebe8f6206ffc56ce939b305fe135c58cc2cb98ab8f3e2fe23b691815f34bdb9a",
+        "asr-small.json": "03b31eb6745fb6215e0bc187fb990d22b512f3ce5107934eceaed3121733adb6"
+      }
+    },
+    {
+      "batch": "b009",
+      "count": 112,
+      "checksums": {
+        "queue.json": "a4a5f7dbea5f3e370015633713c5a1e801a5a65b75cbd628d71b8ee7a85ef563",
+        "signal.json": "2e744896eb3cd09f24b1db9aae439735c574d2ca50ef6e02929d25cb9780623e",
+        "asr.json": "3743c32fb5de72912ab7101deee0c12cb10ddee187a4fe7154d6e1e64ebbb532",
+        "hosted.json": "705c7049f165893a818b40f4549b7efe65a515cc489c6b0e0471ea9a72cf3342",
+        "ranges.json": "f3576f87412ed72e25879160aed14201466e4ba5eca65a8a786e480022ff81cc",
+        "state/metadata.json": "794d6a045569039e10da89c7a79421d3f96229d1ec718599673b89801f49f60b",
+        "state/r2-uploaded.json": "3846692aa22c00ae06e5ce1080037358e0bc7215b858d3dd3cb4d0e4f6106939",
+        "state/public-manifest.json": "48fbd3510e067d73013c379f688727dbfb3c4f7b0ce3c24f73b6a03aa9aa15db",
+        "asr-small.json": "0d005432f29c7b670c371402ec1324cfdf5ba28ab9b32799e342fe58c497f8d7"
+      }
+    }
+  ],
+  "automatedTranscriptionDecisions": {
+    "392c640e6624927212103e406bf98dd9b15f9b77dce6bdf0bf3235c321032284": "Codex verified that the only word difference is toed versus towed. Both full sentences yield identical en-gb phonemes in the production Kokoro tokenizer, including tˈəʊd ðə lˈaɪn. The lesson, audio key and displayed example use the idiomatic toed the line.",
+    "33e23ac51a5da575b05c3068f031b78b8f2587fcf32d63079c0ba982045d0b18": "Codex verified that the only word difference is toe versus tow. Both full sentences yield identical en-gb phonemes in the production Kokoro tokenizer, including tˈəʊ ðə lˈaɪn. The lesson, audio key and displayed example use the idiomatic toe the line.",
+    "e5930709ab3f034d4d1b85d3ad3912dd6e88c631508342206db40a5a3359c643": "Codex verified that both recognisers only changed the written form of “bestselling” to “best-selling”. All spoken words match. The course retains “bestselling” in the visible text and audio manifest.",
+    "0da4acda73eac9b9baca3d17e62d06976e8e095d98796ebbc392866f4eb3d2a7": "Codex verified that both recognisers only changed the written form of “fifty” to “50”. All spoken words match. The course retains “fifty” in the visible text and audio manifest.",
+    "df7b0cce540cf99cbbc02556355f88fe2035891ee4245849b6995e96474cdb44": "Codex verified that both recognisers only changed the written form of “ninety” to “90”. All spoken words match. The course retains “ninety” in the visible text and audio manifest."
+  },
+  "releaseValidation": {
+    "schemaVersion": 1,
+    "releaseGate": true,
+    "lessons": 237,
+    "questions": 1422,
+    "audioRequests": 948,
+    "uniqueSynthesisKeys": 948,
+    "contentShards": 50,
+    "fullContentBytes": 3139082,
+    "initialIndexBytes": 606011,
+    "errors": [],
+    "warnings": []
+  },
+  "assessmentSha256": "c02c25e269d5445543424b03951bb73a4c31388aae913bd4211f23bd8026b0c6",
+  "catalogueSha256": "07c9e8138c8182e7b6d6eba37373778b11e17a3cc5343ca9790dfb48100c73fa"
+}
