@@ -1,0 +1,47 @@
+[
+  {
+    "paper": "2025-1.1",
+    "id": "2025-1-1-edgar-cheung",
+    "file": "editions/2025-1.1.json",
+    "revision": "55483d1814d9bcee",
+    "year": 2025,
+    "title": "2025 1.1 Edgar Cheung's journey from shy teenager to Olympic gold medallist",
+    "heroTitle": "Edgar Cheung's journey from shy teenager to Olympic gold medallist",
+    "arguments": 251,
+    "glossary": 1255,
+    "demonstrations": 251,
+    "synonyms": 184,
+    "samples": 17,
+    "original": null
+  },
+  {
+    "paper": "2025-1.2",
+    "id": "2025-1-2-photo-taking-visitors",
+    "file": "editions/2025-1.2.json",
+    "revision": "5d8fd34e497af386",
+    "year": 2025,
+    "title": "2025 1.2 Photo-taking visitors not welcomed by everyone",
+    "heroTitle": "Photo-taking visitors not welcomed by everyone",
+    "arguments": 262,
+    "glossary": 1310,
+    "demonstrations": 262,
+    "synonyms": 134,
+    "samples": 24,
+    "original": "data.json"
+  },
+  {
+    "paper": "2025-1.3",
+    "id": "2025-1-3-smartphones-and-pcs",
+    "file": "editions/2025-1.3.json",
+    "revision": "76f0799050aae677",
+    "year": 2025,
+    "title": "2025 1.3 As PC ownership declines, smartphones are on the rise",
+    "heroTitle": "As PC ownership declines, smartphones are on the rise",
+    "arguments": 300,
+    "glossary": 1500,
+    "demonstrations": 300,
+    "synonyms": 233,
+    "samples": 18,
+    "original": null
+  }
+]
