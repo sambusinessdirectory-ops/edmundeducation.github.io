@@ -110,6 +110,21 @@ class ArtifactInventoryTests(unittest.TestCase):
         self.assertEqual(second.returncode, 0, second.stdout)
         self.assertEqual(files[0].read_bytes(), compact)
 
+    def test_dse_reading_indexes_keep_text_and_only_drop_json_whitespace(self):
+        import json
+        directory = self.site / "dse-reading-analysis" / "dse-2025-b2"
+        directory.mkdir(parents=True)
+        index, notes = directory / "index.json", directory / "other.json"
+        data = {"articleId": directory.name, "questions": ["字  text", 2, True, None]}
+        raw = json.dumps(data, ensure_ascii=False, indent=2).encode()
+        index.write_bytes(raw)
+        notes.write_bytes(raw)
+        result = self.run_inventory()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assertEqual(json.loads(index.read_bytes()), data)
+        self.assertLess(index.stat().st_size, len(raw))
+        self.assertEqual(notes.read_bytes(), raw)
+
     def test_reports_largest_directories_and_files(self):
         result = self.run_inventory("--budget", "100")
         self.assertEqual(result.returncode, 0, result.stdout)

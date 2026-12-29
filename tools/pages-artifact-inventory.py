@@ -52,6 +52,8 @@ compact_files = [
     # Only public passages already staged after the locked-article exclusions.
     # Their loader uses response.json(). Preserve all data and the size gate.
     *(args.site / "ielts-reading-analysis-data").glob("p[123]-*.json"),
+    # The DSE reader also loads these public indexes with response.json().
+    *(args.site / "dse-reading-analysis").glob("dse-*/index.json"),
     *(args.site / "ielts-curation-data").glob("practice-*.json"),
     *args.site.glob("ielts-speaking-part3-question-types.json"),
 ]
