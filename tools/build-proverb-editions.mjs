@@ -65,7 +65,7 @@ export function editions(lessons,{allowDraft=false,cardSymbols={}}={}){
    }
   }
   if(order>3||version!=='2026-10-28.1')server[id]={version,answers};
-  if(order>12)files.set('assets/proverb-system/'+id+'.svg',illustration(lesson,cardSymbols[id]));
+  if(order>12)files.set('content/proverb-editions/'+id+'.svg',illustration(lesson,cardSymbols[id]));
   const body=JSON.stringify({...lesson,items:items.map(({source,...q})=>q)})+'\n';
   const sha=digest(body),file='content/proverb-editions/'+id+'-'+sha.slice(0,16)+'.json';
   files.set(file,body);

@@ -47,7 +47,7 @@ try{
   await page.route('**/proverb-edition-index.mjs?*',route=>route.fulfill({path:path.resolve(fixture,'proverb-edition-index.mjs'),contentType:'text/javascript'}));
   for(const asset of searchFiles)await page.route('**/'+asset.file,route=>route.fulfill({path:path.resolve(fixture,asset.file),contentType:'application/json'}));
   for(const meta of Object.values(staged).filter(m=>m.order>12)){
-   const file='assets/proverb-system/'+meta.id+'.svg';
+   const file='content/proverb-editions/'+meta.id+'.svg';
    await page.route('**/'+file,route=>route.fulfill({path:path.resolve(fixture,file),contentType:'image/svg+xml'}));
   }
   for(const meta of Object.values(staged))await page.route('**/'+meta.file,route=>route.fulfill({path:path.resolve(fixture,meta.file),contentType:'application/json'}));
