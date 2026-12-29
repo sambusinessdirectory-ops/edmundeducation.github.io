@@ -3,21 +3,22 @@ shell.innerHTML='<link rel="stylesheet" href="reference/base.css"><link rel="sty
 const $s=q=>shell.querySelector(q), allS=q=>[...shell.querySelectorAll(q)], chapters23=['boss','categorize','podcast','data','writing'];
 const section23=document.querySelector('main>section'),nativeHost=document.createElement('div');nativeHost.className='native-reader-host';section23.prepend(nativeHost);const native=nativeHost.attachShadow({mode:'open'});native.innerHTML='<link rel="stylesheet" href="reference/native.css"><link rel="stylesheet" href="reference/curation.css"><style>:host{display:block}.paper-page{margin:0;width:100%;border:0}.source.curation-continuous{display:grid;gap:32px}.source.curation-continuous .paper-page{scroll-margin-top:128px}.translation{display:none}.translated .translation{display:block}mark{border-radius:3px}article header{position:static}.native-document{overflow:visible}@media(max-width:800px){.source.curation-continuous{gap:20px}}@media(prefers-reduced-motion:reduce){.source.curation-continuous .paper-page{scroll-behavior:auto}}</style><div class="source curation-active"></div>';
 function read23List(key){try{const value=JSON.parse(readerStore23.getItem(key)||'[]');return Array.isArray(value)?value.filter(item=>typeof item==='string'):[]}catch{return []}}
-const migrateGuideKey23=key=>{const index=entry23(key);return index>=0?key23(rows[index]):key};
+const migrateGuideKey23=key=>{key=lesson23.canonical(key);const index=entry23(key);return index>=0?key23(rows[index]):key};
 const migrateGuideDoneKeys23=keys=>{
  const saved=new Set(keys),migrated=[];
- for(const key of keys){const index=entry23(key);if(index<0||rows[index].stage!==3||!rows[index].componentIds?.length)migrated.push(index>=0?key23(rows[index]):key);}
+ for(const original of keys){const key=lesson23.canonical(original);const index=entry23(key);if(index<0||rows[index].stage!==3||!rows[index].componentIds?.length)migrated.push(index>=0?key23(rows[index]):key);}
  for(const row of rows.filter(entry=>entry.stage===3)){
   const current=key23(row);
+  if(!row.componentIds)continue;
   if(saved.has(current)||row.componentIds.every(id=>saved.has(id)))migrated.push(current);
  }
  return [...new Set(migrated)];
 };
 let help=false,lang=readerStore23.getItem('cur23-translation')==='1',opened=true,firstView=true,tab='all',lastNative='',lastSync='',books=read23List('cur23-stars').map(migrateGuideKey23),completed=new Set(migrateGuideDoneKeys23(read23List('cur23-done')));const chaptersDone=()=>readerStore23.setItem('cur23-done',JSON.stringify([...completed]));
-const instructions=['先找寫作身分、文類、讀者、內容要求和指定來源。','按文件標題暫標任務，讀到新線索再核對。','聽到答案後暫停，逐項寫入筆記。','按資料頁連續閱讀，核對原句和任務。','先組織自己的內容與草稿，再按任務要求校對。'];
+const instructions=['先找寫作身分、文類、讀者、內容要求和指定來源。','按文件標題暫標任務，讀到新線索再核對。','聽到答案後暫停，逐項寫入筆記。','按資料頁連續閱讀，核對原句和任務。','逐句讀範文，核對原文，再回到同一句。'];
 const names23=['Boss letter · 讀任務與來源','Data File · 資料分類','會議錄音 · 邊聽邊記筆記','Data File · 逐句判讀','三篇寫作 · 逐句核對'];
 const types=['','1 Task A 直接可用','2 Task B 直接可用','3 Task C 直接可用','4 語義相關／可轉述','5 提示／指路','6 無關噪音／行政語'];
-const provenance23={manual:'原版導讀 · 逐字',evidence:'補充取證',editorial:'編輯補充',authority:'使用者核准分析 · V1.0'};
+const provenance23={manual:'原版導讀 · 逐字',evidence:'補充取證',editorial:'編輯補充',authority:'逐句分析 · 編訂版'};
 function curationSearchText23(r){return [r.q,r.excerpt,r.translation,r.status,r.typeLabel,r.a,r.manualQuote,r.manualType,...(r.prompts||[]).flatMap(prompt=>[prompt.label,prompt.text]),...(r.manualAnalysis||[]),provenance23[r.origin]||''].filter(Boolean).join(' ')}
 function jump23(j){E('jump23').value=j;E('jump23').dispatchEvent(new Event('change'));firstView=false;tab='all';update23(true)}
 function renderBossLetter23(root){
@@ -46,76 +47,192 @@ function renderBossLetter23(root){
  }
  const current=root.querySelector(`.curation-boss-sentence[data-step-index="${i}"]`);if(current){void root.offsetWidth;current.querySelectorAll('.curation-mark').forEach(mark=>mark.classList.add('is-revealed'));}
 }
-function annotateNativePage23(root,page,r){
- // Match against the intact page first. A later evidence phrase can sit inside
- // an earlier annotated sentence, or cross several inline elements.
- const normalize = text => text.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+// Annotate one in-paper copy in place. Use exact UTF-16 offsets relative to the
+// printed text, never a compatibility-folded string. Supplying options affects
+// this copy only. It cannot advance the guide, listen to audio or collect facts.
+function annotateNativePage23(root,page,r,options={}){
+ const result={targets:[],uses:[],unresolved:[]};
+ if(!root)return result;
+ const through=options.through??i;
+ const ref=entry=>typeof entry==='string'?{id:entry}:(entry||{});
+ const focus=ref(options.focus===undefined?(r.stage===3?r.sourceUnitId:null):options.focus);
+ const activeUse=ref(options.currentUse), interactive=options.interactive!==false;
+ const spans=[],nodes=[];
+ // A fresh page is usual. The same helper also supports jumping back inside
+ // an already annotated preview, with future marks fully removed.
+ const old=root.querySelectorAll('mark[data-paper-unit]');
+ if(old.length){
+  for(const mark of old)mark.replaceWith(document.createTextNode(mark.textContent));
+  for(const group of root.querySelectorAll('[data-paper-outline]'))group.replaceWith(...group.childNodes);
+  for(const el of root.querySelectorAll('[data-paper-visual]'))el.removeAttribute('data-paper-visual');
+  root.normalize();
+ }
  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
- const nodes=[];
- let normalized='';
+ let printed='';
  while(walker.nextNode()){
    const node=walker.currentNode;
-   if(node.parentElement.closest('.translation,details,header,textarea'))continue;
-   const offsets=[],start=normalized.length;
-   for(let k=0;k<node.length;k++){
-     const char=normalize(node.data[k]);
-     if(char){normalized+=char;offsets.push(k);}
-   }
-   if(offsets.length)nodes.push({node,start,offsets});
+   if(node.parentElement.closest('.translation,details,header,textarea,.cur23-stamp,[data-curation-decoration]'))continue;
+   const start=printed.length;
+   printed+=node.data;
+   if(node.length)nodes.push({node,start,end:printed.length});
  }
- const spans=[];
- // Stage 2 classifications and Stage 4 fact-line decisions remain on the
- // continuous source when the learner enters a later stage. Earlier stages
- // are fully projected; the active stage is revealed only through its current
- // step. Podcast results use the note-sheet/transcript projection instead.
+ function simpleRange(phrase){
+   // Stage 2 has metadata phrases rather than Stage 4 unit IDs.
+   if(!phrase)return;
+   const start=printed.indexOf(phrase);
+   if(start!==-1)return {start,end:start+phrase.length};
+   const offsets=[];let norm='';
+   for(let at=0;at<printed.length;at++){
+     const ch=atomicNormalize23(printed[at]);
+     if(ch){offsets.push(at);norm+=ch;}
+   }
+   const key=atomicNormalize23(phrase),pos=key?norm.indexOf(key):-1;
+   if(pos>=0)return {start:offsets[pos],end:offsets[pos+key.length-1]+1};
+ }
+ function addOverlay(row,request,role){
+   if(!request||request.id!==row.sourceUnitId)return;
+   const text=request.quote||row.q;
+   const pos=row.q.indexOf(text);
+   if(pos<0){result.unresolved.push({id:row.id,quote:text,role});return;}
+   spans.push({role,start:row.textStart+pos,end:row.textStart+pos+text.length});
+ }
  for(let index=0;index<rows.length;index++){
    const row=rows[index];
-   if(![1,3].includes(row.stage)||row.stage>r.stage||row.leaf!==page)continue;
-   if(row.stage===r.stage&&index>i)continue;
-   const decisions=row.stage===3&&row.componentMarks?.length?row.componentMarks:[{q:row.q,t:row.t,status:row.status,sourceStart:row.sourceStart}];
-   for(const decision of decisions){
-     const text=normalize(decision.q),start=decision.sourceStart??normalized.indexOf(text);
-     if(text&&start>=0)spans.push({start,end:start+text.length,row,index,decision});
+   if(row.leaf!==page||row.stage>r.stage)continue;
+   if(row.stage===1){
+     if(r.stage===1&&index>through)continue;
+     const range=simpleRange(row.q);if(!range)continue;
+     spans.push({...range,row,index,decision:row});
+     if(r.stage===1&&index===through&&options.focus===undefined)spans.push({...range,role:'focus'});
+     continue;
    }
+   // Podcast reviews, visits, returns and the final audit are not readings.
+   if(row.stage!==3||!row.sourceUnitId||!row.componentMarks?.length)continue;
+   const preview=index>through;
+   if(preview&&focus.id!==row.sourceUnitId)continue;
+   if(printed.slice(row.textStart,row.textEnd)!==row.q){
+     result.unresolved.push({id:row.id,quote:row.q,role:'source'});continue;
+   }
+   const whole={row,index,start:row.textStart,end:row.textEnd};
+   // An explicit forward clue may display the destination only. It cannot
+   // apply decisions from later readings or paint intervening paragraphs.
+   if(preview){
+     spans.push({...whole,decision:{t:5},preview:true});
+     addOverlay(row,focus,'focus');continue;
+   }
+   // The whole sentence supplies punctuation and connectors between clauses.
+   // Components above it keep their own task colours and precise Type 6 ink.
+   spans.push({...whole,decision:row});
+   for(const m of row.componentMarks){
+     const start=m.textStart,end=m.textEnd;
+     if(printed.slice(start,end)!==(m.paperText||m.q)){
+       result.unresolved.push({id:m.id,quote:m.q,role:'component'});continue;
+     }
+     spans.push({start,end,row,index,decision:m});
+   }
+   addOverlay(row,focus,'focus');
+   if(row.sourceUnitId===focus.id){
+     for(const selector of row.relatedVisualSelectors||[]){
+       const visual=root.querySelector(selector);
+       if(visual)visual.dataset.paperVisual=row.sourceUnitId;
+       else result.unresolved.push({id:row.id,role:'visual',selector});
+     }
+   }
+   for(const item of options.reject||[])addOverlay(row,ref(item),'reject');
+   for(const item of options.used||[])addOverlay(row,ref(item),'used');
+   addOverlay(row,activeUse,'new');
  }
- for(const {node,start,offsets} of nodes){
-   const segments=spans.filter(s=>s.start<start+offsets.length&&s.end>start).map(s=>({
-     ...s,from:s.start<=start?0:offsets[s.start-start],
-     to:s.end>=start+offsets.length?node.length:offsets[s.end-start-1]+1
-   }));
-   if(!segments.length)continue;
-   const cuts=[...new Set([0,node.length,...segments.flatMap(s=>[s.from,s.to])])].sort((a,b)=>a-b);
+ const focusVisible=new Set();
+ for(const {node,start,end} of nodes){
+   const here=spans.filter(span=>span.start<end&&span.end>start);
+   if(!here.length)continue;
+   const cuts=[...new Set([start,end,...here.flatMap(s=>[Math.max(start,s.start),Math.min(end,s.end)])])].sort((a,b)=>a-b);
    const fragment=document.createDocumentFragment();
+   // A sentence can contain different task colours. Draw its outline once
+   // per printed node so adjacent outline boxes never obscure the words.
+   let outline=null;
    for(let j=1;j<cuts.length;j++){
-     const from=cuts[j-1],to=cuts[j],text=node.data.slice(from,to);
-     const span=segments.filter(s=>s.from<=from&&s.to>=to).at(-1);
-     if(!span){fragment.append(text);continue;}
+     const from=cuts[j-1],to=cuts[j],text=node.data.slice(from-start,to-start);
+     const matches=here.filter(s=>s.start<=from&&s.end>=to);
+     const span=matches.findLast(s=>s.decision);
+     if(!span){outline=null;fragment.append(text);continue;}
      const {row,index,decision}=span,mark=document.createElement('mark');
-     const rejected=decision.t===6||decision.state==='REJECT',task=decision.t===5&&decision.state==='REJECT'?decision.topic:decision.t;
-     mark.dataset.stepIndex=index;mark.dataset.curationType=String(decision.t);
-     mark.classList.add('curation-mark');if(index<i)mark.classList.add('is-revealed');
+     const selected=matches.some(s=>s.role==='focus');
+     const newlyUsed=matches.some(s=>s.role==='new'),used=newlyUsed||matches.some(s=>s.role==='used');
+     // Some entire readings are rejected even though the source analysis
+     // labels a clause as context. Keep its type and mark the final decision.
+     const rejected=(!span.preview&&row.t===6)||decision.t===6||decision.state==='REJECT'||matches.some(s=>s.role==='reject');
+     const task=decision.t===5&&decision.state==='REJECT'?decision.topic:decision.t;
+     mark.dataset.paperUnit=row.sourceUnitId||String(index);
+     mark.dataset.curationType=String(decision.t);
+     if(decision!==row&&decision.id)mark.dataset.componentId=decision.id;
+     if(decision.metadata)mark.dataset.paperMetadata='true';
+     if(interactive){
+       mark.dataset.stepIndex=String(index);
+       // One keyboard stop per source unit. Every fragment stays clickable.
+       const first=!focusVisible.has(index)&&text.trim()&&!decision.metadata;
+       if(first)focusVisible.add(index);
+       mark.tabIndex=first?0:-1;
+       mark.setAttribute('role','button');
+       mark.setAttribute('aria-label','回到導覽步驟：'+row.q);
+     }
+     mark.classList.add('curation-mark');
+     if(!selected||!interactive)mark.classList.add('is-revealed');
      if(task>=1&&task<=3)mark.classList.add('curation-mark-'+'ABC'[task-1]);
      else if(task===4||task===5)mark.classList.add('curation-mark-hint');
-     if(rejected){mark.classList.add('curation-strike');const pen=document.createElement('span');pen.className='curation-pen-line';pen.textContent=text;mark.append(pen);}else mark.textContent=text;
-     if(index===i){mark.classList.add('target','curation-target');mark.dataset.type=decision.t;mark.dataset.curationCurrent=row.t>=1&&row.t<=3?'ABC'[row.t-1]:row.t===4?'type-4':'neutral';}
-     fragment.append(mark);
+     if(selected){
+       mark.classList.add('target');
+       mark.dataset.type=String(decision.t);
+       mark.dataset.curationCurrent=span.preview?'neutral':row.t>=1&&row.t<=3?'ABC'[row.t-1]:row.t===4?'type-4':'neutral';
+       result.targets.push(mark);
+     }
+     let copy=mark;
+     if(rejected){
+       mark.classList.add('curation-strike');
+       const pen=document.createElement('span');
+       pen.className='curation-pen-line';copy.append(pen);copy=pen;
+     }
+     if(used){
+       mark.classList.add('curation-essay-source-used');
+       if(newlyUsed){mark.classList.add('curation-essay-source-new');result.uses.push(mark);}
+       const ink=document.createElement('span');ink.className='curation-navy-ink';
+       copy.append(ink);copy=ink;
+     }
+     copy.textContent=text;
+     if(selected){
+       if(!outline){
+         outline=document.createElement('span');
+         outline.className='curation-target';
+         outline.dataset.paperOutline=mark.dataset.paperUnit;
+         outline.dataset.curationCurrent=mark.dataset.curationCurrent;
+         fragment.append(outline);
+       }
+       outline.append(mark);
+     }else{outline=null;fragment.append(mark);}
    }
    node.replaceWith(fragment);
  }
- const currentMarks=[...root.querySelectorAll(`mark[data-step-index="${i}"]`)];if(currentMarks.length){void root.offsetWidth;currentMarks.forEach(mark=>mark.classList.add('is-revealed'));}
+ if(result.targets.length&&interactive){
+   void root.offsetWidth;
+   for(const mark of result.targets)mark.classList.add('is-revealed');
+ }
  if(r.kind==='visual'&&r.p===page&&r.visualSelector){
    const target=root.querySelector(r.visualSelector);
    if(!target)throw Error('Visual source target not found: '+r.sourceUnitId+' '+r.visualSelector);
    target.classList.add('curation-visual-target','target','curation-target','is-revealed');
-   target.dataset.stepIndex=String(i);target.dataset.curationType=String(r.t);
+   if(interactive)target.dataset.stepIndex=String(through);
+   target.dataset.curationType=String(r.t);
    target.dataset.curationCurrent=r.t>=1&&r.t<=3?'ABC'[r.t-1]:r.t===4?'type-4':'neutral';
    target.setAttribute('aria-label',(target.getAttribute('aria-label')||r.q)+' · current visual unit');
+   result.targets.push(target);
  }
+ return result;
 }
+
 function nativePage(page,r){
  const root=native.querySelector('.source');
  root.classList.toggle('translated',lang);root.classList.add('curation-continuous');
- const stamp=['all-1-18',r.stage,page,i,routePhase()].join(':');if(stamp===lastNative)return;lastNative=stamp;
+ const stamp=r.stage===4?'writing:continuous': ['all-1-18',r.stage,page,i,routePhase()].join(':');if(stamp===lastNative)return;lastNative=stamp;
  // The five stages are guidance states over one reader, not five different
  // documents. Keep every original page in one vertical source stream and
  // change only the annotations/focus belonging to the current stage.
@@ -125,11 +242,16 @@ function nativePage(page,r){
  // one pass so a later decision can supersede an overlapping provisional mark
  // without erasing the earlier-stage work from the rest of the source.
  renderBossLetter23(root.querySelector('#page-4')||root);
- if(r.stage>=1)for(let sourcePage=5;sourcePage<=10;sourcePage++)annotateNativePage23(root.querySelector('#page-'+sourcePage),sourcePage,r);
+ if(r.stage>=1)for(let sourcePage=5;sourcePage<=10;sourcePage++)annotateNativePage23(root.querySelector('#page-'+sourcePage),sourcePage,r,
+   r.stage<3?{}:{focus:r.mode==='back'?r.from:r.mode==='compare'?r.target:r.sourceUnitId,reject:lesson23.rejected(i)});
  const active=root.querySelector('#page-'+page);
  if(active){active.dataset.curationActivePage='true';active.querySelector(':scope > header')?.setAttribute('data-curation-route-target','true');}
 }
-function syncBank(){const groups=$s('#curation-bank-groups'),open=new Set([...groups.children].filter(x=>x.open).map(x=>x.dataset.t));groups.replaceChildren();for(let t=1;t<=3;t++){let d=document.createElement('details');d.className='curation-bank-'+['A','B','C'][t-1];d.dataset.t=t;d.open=open.has(String(t))||(rows[i].pattern&&rows[i].t===t);let buttons=[...E('bank').children[t-1].querySelectorAll('button')].filter(b=>{let f=facts.find(f=>f[0]===t&&f[2]===b.textContent);if(!f)return false;if(rows[i].stage===4)return true;if(b.classList.contains('spent'))return true;if(f[1]===19)return completed.has('heard:'+f[2]);return rows.some(x=>x.stage===3&&x.t===f[0]&&x.p===f[1]&&x.q.includes(f[2])&&completed.has(key23(x))) });let summary=document.createElement('summary');summary.innerHTML='<span>Task '+['A','B','C'][t-1]+'</span><strong data-count>'+buttons.length+' 句</strong>';d.append(summary);let ol=document.createElement('ol');for(let b of buttons){let li=document.createElement('li'),btn=document.createElement('button'),small=document.createElement('small');btn.textContent=b.textContent;small.textContent=b.nextElementSibling?.textContent||'';btn.onclick=()=>b.click();if(b.classList.contains('spent'))btn.style.textDecoration='line-through 3px #cb2530';li.append(btn,small);ol.append(li)}d.append(ol);groups.append(d)}}
+function syncBank(){
+ if(window.evidenceReader23){evidenceReader23.bank();return}
+ const bank=$s('#curation-bank-groups');bank.replaceChildren();
+ for(const t of 'ABC'){const group=document.createElement('details');group.dataset.t=t;group.className='curation-bank-'+t;const label=document.createElement('summary');label.textContent='Task '+t;group.append(label);bank.append(group)}
+}
 function update23(force=false){let r=rows[i],ss=rows.filter(x=>x.stage===r.stage),num=r.stage===2?cueIndex+1:ss.indexOf(r)+1,total=r.stage===2?cues.length:ss.length;let key=[i,num,done,visitIndex,E('next').disabled,help,lang,opened,tab,firstView,diag.open,completed.size].join(':');if(!force&&lastSync===key)return;lastSync=key;document.body.classList.toggle('cur23-open',opened);document.body.classList.toggle('curation-active',opened);$s('.ref-root').classList.toggle('curation-podcast-active',r.stage===2&&opened);$s('.ref-root').classList.toggle('curation-active',opened);for(let s of ['.curation-dock','.curation-bank','.curation-stage'])$s(s).hidden=!opened;$s('#curation-toggle').textContent=opened?'✦ 離開 Curation':'✦ 進入 Curation';$s('#show-translation').checked=lang;allS('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.filter===tab));allS('.curation-stage-item').forEach((b,j)=>{const stageRows=rows.filter(x=>x.stage===j),finished=stageRows.every(x=>completed.has(key23(x)));b.classList.toggle('active',j===r.stage);b.setAttribute('aria-current',j===r.stage?'step':'false');b.classList.toggle('done',finished);b.querySelector('.curation-stage-dot').textContent=finished?'✓':j+1;b.querySelector('small').textContent=j===r.stage?num+'/'+total:finished?'完成':''});$s('.curation-stage-fill').style.width=r.stage*20+'%';
  $s('#curation-chapter').textContent=instructions[r.stage];$s('#curation-step-jump').textContent=num+' / '+total+' · '+(r.stage===2?cues[cueIndex][2]:r.q).slice(0,25);$s('#curation-step-count').textContent=num+' / '+total+' · '+ss.filter(x=>completed.has(key23(x))).length+' 已完成';$s('#curation-bookmark').textContent=books.includes(key23(r))?'★':'☆';$s('#curation-source').textContent=r.stage===2?'聆聽筆記表 · 會議錄音':E('meta').textContent;$s('#curation-title').textContent=names23[r.stage];$s('#curation-quote').replaceChildren(...[...E('q').childNodes].map(n=>n.cloneNode(true)));let ex=$s('#curation-explanation');ex.replaceChildren();let p=document.createElement('p');p.textContent=E('a').textContent;let banner=document.createElement('p');banner.className='curation-type curation-type-'+r.t;banner.textContent='類型：'+types[r.t];if(r.stage!==2&&r.stage!==4)ex.append(banner);ex.append(p);if(help){let extra=document.createElement('p');extra.className='curation-extra-help';extra.textContent=(r.pattern?'留意句式「'+r.pattern+'」。':instructions[r.stage])+' '+(r.used?.length?facts[r.used[0]][4]:r.leaf?'核對 Data File 第 '+r.leaf+' 頁的說話者及前後文。':r.a);ex.append(extra)}$s('#curation-prev').disabled=E('prev').disabled;$s('#curation-next').disabled=E('next').disabled;$s('#curation-next').textContent=E('next').textContent;$s('#curation-step-actions').replaceChildren(...[...E('refs').children].map(b=>{let clone=b.cloneNode(true);clone.onclick=()=>b.click();return clone}));let tj=$s('#curation-task-jump');tj.hidden=r.stage<3;tj.replaceChildren(...[...choose.children].map((b,t)=>{let c=b.cloneNode(true);c.onclick=()=>{b.click();firstView=false;update23(true)};return c}));syncBank();
  const sourcePage=r.stage===2?3:r.stage===4?(r.t===1?11:r.t===2?14:16):routePhase()==='visit'?Number(E('refs').querySelector('[data-destination]').dataset.destination):r.leaf||4;
@@ -146,31 +268,10 @@ if(r.stage===0&&!E('refs').querySelector('[data-destination]')){
   }
 }
 $s('#curation-quote').hidden=false;
-if(r.stage===3){
-  $s('#curation-quote').textContent=r.kind==='visual'?'視覺單位 · '+r.q:(r.excerpt||r.q);
-  ex.replaceChildren();
-  const badge=document.createElement('p');badge.className='curation-provenance curation-provenance-'+r.origin;badge.textContent=provenance23[r.origin]||'補充取證';ex.append(badge);
-  const runtimeType='類型：'+(r.typeLabel||types[r.t]);
-  const banner=document.createElement('p');banner.className='curation-type curation-type-'+r.t;banner.textContent=runtimeType;ex.append(banner);
-  if(r.manualType&&r.manualType!==runtimeType){const authored=document.createElement('p');authored.className='curation-manual-type-note';authored.textContent='原版跨句標籤（僅供來源核對，不是本句分類）：'+r.manualType;ex.append(authored)}
-  if(r.origin==='manual'){
-    const heading=document.createElement('p');heading.className='curation-analysis-heading';heading.textContent='分析（原文）';
-    const list=document.createElement('ul');list.className='curation-verbatim-analysis';for(const line of r.manualAnalysis){const item=document.createElement('li');item.textContent=line;list.append(item)}
-    ex.append(heading,list);$s('#curation-source').textContent='Data File 第 '+r.p+' 頁 · 原版導讀逐字收錄 · PDF 第 '+r.manualPdfLabel+' 頁';
-  }else if(r.origin==='authority'){
-    const status=document.createElement('p');status.className='curation-answer-status';status.textContent='作答決定：'+r.status;
-    const translation=document.createElement('p');translation.className='curation-translation';translation.lang='zh-Hant';translation.textContent=(r.kind==='visual'?'中文說明：':'中文翻譯：')+r.translation;
-    const analysis=document.createElement('dl');analysis.className='curation-authority-analysis';
-    for(const prompt of r.prompts){const term=document.createElement('dt'),answer=document.createElement('dd');term.textContent=prompt.label;answer.textContent=prompt.text;analysis.append(term,answer)}
-    ex.append(status,translation,analysis);
-    const note=document.createElement('p');note.className='curation-analysis-heading';note.textContent='原句判讀 · '+r.sourceUnitId;ex.prepend(note);
-    $s('#curation-source').textContent='Data File 第 '+r.p+' 頁 · 使用者核准分析 · '+r.sourceUnitId;
-  }else{
-    const paragraph=document.createElement('p');paragraph.textContent=r.a;ex.append(paragraph);
-    if(r.sourceUnitId){const note=document.createElement('p');note.className='curation-analysis-heading';note.textContent='逐句判讀 · '+r.sourceUnitId+(r.speaker?' · '+r.speaker:'');ex.prepend(note);
-      if(r.referenceNotes?.length){const details=document.createElement('details'),summary=document.createElement('summary');summary.textContent='原版導讀參考（跨句背景）';details.append(summary);for(const ref of r.referenceNotes){const label=document.createElement('p');label.textContent='原版導讀 PDF 第 '+ref.manualPdfLabel+' 頁';details.append(label);for(const text of ref.manualAnalysis){const line=document.createElement('p');line.textContent=text;details.append(line)}}ex.append(details);}
-    }$s('#curation-source').textContent='Data File 第 '+r.p+' 頁 · '+(provenance23[r.origin]||'補充取證');
-  }
+if(r.stage>=3&&opened){
+  const row=lesson23.rowOf(r);
+  if(row && row.referenceNotes?.length) ex.dataset.historicCount=String(row.referenceNotes.filter(note=>note.manualAnalysis?.length).length);
+  if(window.evidenceReader23)evidenceReader23.draw(r);
 }
 if(r.stage===0){let guide=document.createElement('p');guide.className='curation-process';guide.textContent='讀任務電郵時，先辨認讀者、文類及指定來源。';ex.prepend(guide)}
 if(r.stage===1){let box=document.createElement('fieldset');box.className='curation-category-choices';box.innerHTML='<legend>你會先標哪個任務？</legend>';for(let task of ['A','B','C']){let label=document.createElement('label'),cb=document.createElement('input');cb.type='checkbox';cb.checked=readerStore23.getItem('class23-'+i+task)==='1';cb.onchange=()=>readerStore23.setItem('class23-'+i+task,cb.checked?'1':'0');label.append(cb,' Task '+task);box.append(label)}let b=document.createElement('button');b.className='curation-small';b.textContent='顯示讀後修正';let rev=document.createElement('p');rev.className='curation-revision';rev.hidden=true;const revisions={5:'對照 William 的聊天，分開已承認的水浸與其他指控。',6:'最新電郵確認 Mary Steward 及首集餡料，免費 app 已取代熱線。',7:'水浸與茶巾支援 Task A；嘉賓和投票更新支援 Task C。',8:'培訓與獎勵支援 Task B；節目及運送安排支援 Task C。',9:'根據 HAB 要求及工作需要選三門課程。',10:'參加者意見只可歸於該參加者。',3:'分開舊節目、William 影片、Golden Sun 投訴及新節目資料。'};rev.textContent='讀後修正：'+revisions[r.leaf];b.onclick=()=>{rev.hidden=!rev.hidden;b.textContent=rev.hidden?'顯示讀後修正':'收起讀後修正'};ex.append(rev);actions.append(b,box)}
@@ -180,10 +281,10 @@ if(!opened){nativeHost.hidden=false;section23.classList.add('native-active');las
 };
 function pick(book){let picker=$s('.curation-picker'),box=$s('.choices'),search=$s('#curation-picker-search');search.value='';function list(){box.replaceChildren();rows.forEach((r,j)=>{if(book?!books.includes(key23(r)):r.stage!==rows[i].stage)return;if(!curationSearchText23(r).toLowerCase().includes(search.value.toLowerCase()))return;let b=document.createElement('button');b.className='curation-picker-option';b.textContent=r.q||r.a;b.onclick=()=>{picker.close();jump23(j)};box.append(b)})}search.oninput=list;list();picker.showModal();search.focus()}
 $s('.curation-picker-head button').onclick=()=>$s('.curation-picker').close();$s('#curation-step-jump').onclick=()=>pick(false);$s('#curation-bookmark-jump').onclick=()=>pick(true);$s('#curation-bookmark').onclick=()=>{let k=key23(rows[i]);books=books.includes(k)?books.filter(v=>v!==k):[...books,k];readerStore23.setItem('cur23-stars',JSON.stringify(books));update23(true)};
-for(let id of ['prev','next'])$s('#curation-'+id).onclick=()=>{if(id==='next'){completed.add(key23(rows[i]));if(active&&done)for(let f of facts)if(f[1]===19&&transcript[cues[cueIndex][0]].text.includes(f[2]))completed.add('heard:'+f[2]);chaptersDone()}E(id).click();firstView=false;help=false;update23(true)};
+for(let id of ['prev','next'])$s('#curation-'+id).onclick=()=>{if(id==='next'){completed.add(key23(rows[i]));chaptersDone()}E(id).click();firstView=false;help=false;update23(true)};
 $s('#curation-help').onclick=()=>{help=!help;update23(true)};$s('#curation-spotlight').onchange=()=>E('spot23').click();$s('#curation-dialogue').onchange=e=>{$s('.curation-dock').classList.toggle('dialogue',e.target.checked);$s('.curation-character').hidden=!e.target.checked};for(let id of ['curation-toggle','curation-close'])$s('#'+id).onclick=()=>{opened=!opened;update23(true)};
 allS('.curation-stage-item').forEach((b,j)=>b.onclick=()=>jump23(rows.findIndex(r=>r.stage===j)));allS('[data-filter]').forEach(b=>b.onclick=()=>{let filter=b.dataset.filter;jump23(rows.findIndex(r=>r.stage===({all:0,data:3,transcript:2,practice:4}[filter])));tab=filter;update23(true)});$s('#show-translation').onchange=e=>{lang=e.target.checked;readerStore23.setItem('cur23-translation',lang?'1':'0');if(active&&typeof window.setPodcastTranslationV7==='function')window.setPodcastTranslationV7(lang);else if(active&&language.getAttribute('aria-pressed')!==String(lang))language.click();update23(true)};$s('#print-reader').onclick=()=>print();let mob=$s('#page-jump');mob.replaceChildren(new Option('跳至頁面',''));for(let j=1;j<=10;j++)mob.add(new Option(j+' · '+leaves[j].split('\n')[0],j));mob.onchange=()=>{let j=rows.findIndex(r=>r.leaf===+mob.value);if(j>=0)jump23(j);else nativePage(+mob.value,rows[i])};
-for(let j=1;j<=5;j++)$s('#curation-slot').add(new Option('位置 '+j,j));$s('#curation-slot').onchange=e=>slot.value=e.target.value;$s('#curation-save-now').onclick=()=>{sb[0].click();$s('#curation-save-status').textContent='已儲存'};$s('#curation-export').onclick=()=>sb[2].click();$s('#curation-import').onchange=async e=>{restore(JSON.parse(await e.target.files[0].text()));update23(true)};let load=document.createElement('button');load.textContent='載入';load.onclick=()=>{sb[1].click();update23(true)};$s('#curation-save-now').after(load);update23(true);let lastAudioState='';
+for(let j=1;j<=5;j++)$s('#curation-slot').add(new Option('位置 '+j,j));$s('#curation-slot').onchange=e=>slot.value=e.target.value;$s('#curation-save-now').onclick=()=>{sb[0].click();$s('#curation-save-status').textContent='已儲存'};$s('#curation-export').onclick=()=>sb[2].click();$s('#curation-import').onchange=async e=>{restore(JSON.parse(await e.target.files[0].text()));update23(true)};let load=document.createElement('button');load.textContent='載入';load.onclick=()=>{sb[1].click();update23(true)};update23(true);let lastAudioState='';
 setInterval(()=>{
   if(!opened || !active)return;
   const state=[cueIndex,done,E('next').disabled].join('|');

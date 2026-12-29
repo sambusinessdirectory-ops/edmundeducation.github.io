@@ -26,7 +26,7 @@ function bindPodcastFieldsV4(){
   const root=podcastRootV4();if(!root)return;
   for(const field of root.querySelectorAll('#page-3 .note-sheet textarea')){
     if(field.dataset.podcastBound)return;field.dataset.podcastBound='1';
-    field.addEventListener('input',event=>{if(!event.isTrusted)return;if(typing){clearInterval(typing);typing=0;field.classList.remove('curation-note-writing');E('next').disabled=false}});
+    field.addEventListener('input',event=>{if(!event.isTrusted)return;if(typing){window.podcastController23?.suspend();update23(true)}});
   }
 }
 // Older builds kept a partial line whenever a two-character typing step ended
@@ -58,14 +58,15 @@ function renderPodcastNotesV4(n,partial=''){
     const answers=config.cues.map(index=>cues[index][2]).filter(Boolean);
     const lines=repairPodcastFragmentsV4(field.value.split('\n'),answers);
     const authored=lines.filter(line=>line.trim()&&!answers.includes(line.trim())&&!previous.has(line.trim()));
-    const generated=config.cues.filter(index=>index<n&&cues[index][2]).map(index=>cues[index][2]);
-    if(partial&&config.cues.includes(n))generated.push(partial);
+    const generated=config.cues.filter(index=>index<n&&cues[index][2]&&window.podcastController23?.reached('cue-'+String(index+1).padStart(2,'0'))).map(index=>cues[index][2]);
+    const writing=partial&&config.cues.includes(n)&&window.podcastController23?.reached('cue-'+String(n+1).padStart(2,'0'));
+    if(writing)generated.push(partial);
     generatedPodcastLinesV4.set(config.id,generated);
     field.value=[...generated,...authored].join('\n');
     // Persist the complete heard answer, even while its letters are appearing.
-    const saved=partial&&config.cues.includes(n)?[...generated.slice(0,-1),cues[n][2],...authored].join('\n'):field.value;
+    const saved=writing?[...generated.slice(0,-1),cues[n][2],...authored].join('\n'):field.value;
     safePodcastWriteV4('cur23-reader-note:'+config.note,saved);
-    const heardTasks=new Set(config.cues.filter(index=>index<n||(index===n&&partial)).map(index=>cues[index][1]).filter(task=>task>=1&&task<=3).map(task=>'ABC'[task-1]));
+    const heardTasks=new Set(config.cues.filter(index=>(index<n||(index===n&&writing))&&window.podcastController23?.reached('cue-'+String(index+1).padStart(2,'0'))).map(index=>cues[index][1]).filter(task=>task>=1&&task<=3).map(task=>'ABC'[task-1]));
     for(const task of 'ABC')field.classList.toggle('curation-note-highlight-'+task,heardTasks.has(task));
   });
   bindPodcastFieldsV4();
@@ -150,7 +151,7 @@ function enhancePodcastSheet23(root=podcastRootV4()){
   // V6 owns an atomic typewriter transaction. Re-enhancement may decorate the
   // current sheet, but it must not project a complete answer over an in-flight
   // partial note and then let the older field reference overwrite it again.
-  if(!window.podcastTransactionV5)renderPodcastNotesV4(cueIndex,done?cues[cueIndex]?.[2]||'':'');
+  if(window.podcastController23&&active&&podcastActivatedV7&&!window.podcastTransactionV5)projectPodcastNotesV7();
 }
 notes=function(n,partial=''){
   renderPodcastNotesV4(n,partial);
@@ -179,7 +180,7 @@ function modernizePodcastChromeV4(){
   if(!scriptWindow.querySelector('.curation-resize-handle'))for(const corner of ['nw','ne','sw','se']){const handle=document.createElement('i');handle.className='curation-resize-handle curation-resize-'+corner;handle.dataset.corner=corner;scriptWindow.append(handle);handle.onpointerdown=event=>{event.preventDefault();event.stopPropagation();const start=scriptWindow.getBoundingClientRect(),x=event.clientX,y=event.clientY;handle.setPointerCapture(event.pointerId);handle.onpointermove=move=>{let left=start.left,top=start.top,width=start.width,height=start.height;if(corner.includes('e'))width=Math.max(300,start.width+move.clientX-x);if(corner.includes('s'))height=Math.max(180,start.height+move.clientY-y);if(corner.includes('w')){width=Math.max(300,start.width-(move.clientX-x));left=start.right-width}if(corner.includes('n')){height=Math.max(180,start.height-(move.clientY-y));top=start.bottom-height}Object.assign(scriptWindow.style,{left:Math.max(0,left)+'px',right:'auto',top:Math.max(0,top)+'px',width:Math.min(innerWidth-left,width)+'px',height:Math.min(innerHeight-top,height)+'px'})};handle.onpointerup=()=>handle.onpointermove=null}}
 }
 const nativePageBeforePodcastV4=nativePage;
-nativePage=function(page,row){nativePageBeforePodcastV4(page,row);if(page===3)enhancePodcastSheet23()};
+nativePage=function(page,row){nativePageBeforePodcastV4(page,row);if(page===3&&row.stage<=2)enhancePodcastSheet23()};
 const updateBeforePodcastV4=update23;
 function connectPodcastHostV4(){const liveSection=document.querySelector('main>section');if(nativeHost.parentElement!==liveSection)liveSection.prepend(nativeHost);nativeHost.style.setProperty('display','block','important');nativeHost.style.width='100%';return liveSection}
 update23=function(force=false){updateBeforePodcastV4(force);const podcastOpen=opened&&rows[i].stage===2;document.body.classList.toggle('cur23-podcast-active',podcastOpen);if(podcastOpen){const liveSection=connectPodcastHostV4();nativeHost.hidden=false;liveSection.classList.add('native-active');nativePage(3,rows[i]);enhancePodcastSheet23()}};

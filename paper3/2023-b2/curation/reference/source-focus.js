@@ -21,11 +21,17 @@
       case 0:
         if(routePhase()==='visit')return [...native.querySelectorAll('[data-curation-route-target]')];
         return [...native.querySelectorAll('.curation-boss-sentence.target,mark.target')];
-      case 1: case 3:
+      case 3: {
+        const special=native.querySelector('.evidence-focus23');
+        if(special)return [special];
+        const target=[...native.querySelectorAll('mark.target')];
+        return target.length?target:[...native.querySelectorAll('.curation-visual-target.target')];
+      }
+      case 1:
         if(routePhase()==='visit')return [...native.querySelectorAll('[data-curation-route-target]')];
         return [...native.querySelectorAll('mark.target,.curation-visual-target.target')];
       case 2: return [...document.querySelectorAll('#turns .curation-transcript-sentence.curation-target')];
-      case 4: return [...surface.querySelectorAll('.curation-essay-unit.is-current')];
+      case 4: return [...native.querySelectorAll('.curation-essay-unit.is-current')];
     }
     return [];
   }
@@ -33,13 +39,18 @@
     needsFocus ||= focus;
     if (!frame) frame = requestAnimationFrame(position);
   }
-  function routeCue(){return E('refs').querySelector('[data-destination]')}
+  function routeCue(){
+    const r=rows[i];
+    if(r.mode==='read'&&rows[i+1]?.mode==='compare')return {dataset:{destination:rows[i+1].leaf}};
+    if(r.mode==='back')return {dataset:{destination:lesson23.sources.get(r.target).p}};
+    return E('refs').querySelector('[data-destination]');
+  }
   function clearRouteArrow(){
     routeArrow.hidden=true;routeCallout.hidden=true;routePath.removeAttribute('d');
     routeArrow.classList.remove('is-drawing','is-faded');routeCallout.classList.remove('is-faded');lastArrowKey='';
   }
   function updateRouteArrow(rects){
-    const cue=routeCue(),phase=routePhase();
+    const cue=routeCue(),phase=rows[i].mode==='back'?'returned':routePhase();
     if(!opened||!cue||!rects.length||![0,3].includes(rows[i].stage)){
       clearRouteArrow();return;
     }
@@ -84,7 +95,7 @@
       if (right>b.left && left<b.right) start = Math.max(start,b.bottom+8);
       end = Math.min(end,dock.getBoundingClientRect().top-8);
     }
-    if (focus && rows[i].stage !== 2) {
+    if (focus && rows[i].stage !== 2 && rows[i].stage!==4) {
       const anchor = start+Math.max(0,(end-start-(bottom-top))/2);
       const movement=top-anchor;
       if(Math.abs(movement)>2){
@@ -114,7 +125,7 @@
     const row=rows[i], key=[opened,i,diag.open,visitIndex,lang,routePhase(),row.stage===2?$s('#curation-step-jump').textContent:''].join('|');
     if (key!==lastStep || force) {
       const guide=$s('#curation-explanation'), target=native.querySelector('mark.target');
-      if (opened && (row.stage===0 || row.stage===3) && target && !guide.querySelector('.curation-translation')) {
+      if (opened && row.stage===0 && target && !guide.querySelector('.curation-translation')) {
         const translation=target.closest('.bilingual')?.querySelector('.translation');
         if (translation) {
           const line=document.createElement('p');
@@ -123,7 +134,7 @@
         }
       }
       const page=benchmarkPages23.get(row.q)||[...benchmarkPages23].find(([quote])=>row.q.includes(quote))?.[1];
-      if(opened && page && (row.stage===0 || row.stage===3) && !guide.querySelector('.cur23-benchmark')){
+      if(opened && page && row.stage===0 && !guide.querySelector('.cur23-benchmark')){
         const link=document.createElement('a');
         link.className='cur23-benchmark';link.target='_blank';link.rel='noopener';
         link.href='benchmark.pdf?v=audited-v6#page='+page;
@@ -153,7 +164,7 @@
   $s('#curation-spotlight').addEventListener('change',()=>schedule(true));
   new ResizeObserver(()=>schedule(true)).observe(dock);
   window.addEventListener('load',()=>schedule(true));
-  const unknownSave=savedEntry23 && entry23(savedEntry23)<0;
+  const unknownSave=savedEntry23 && lesson23.at(savedEntry23)<0;
   if(unknownSave)jump23(0);
   update23(true);
   if(unknownSave){

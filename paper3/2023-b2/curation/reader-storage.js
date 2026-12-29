@@ -62,3 +62,37 @@ function createReaderStore(name) {
 }
 const readerStore23 = createReaderStore('localStorage');
 const readerSession23 = createReaderStore('sessionStorage');
+
+// Migrate each slot on first use. Preserve the unmodified source record for
+// recovery, including personal notes and any completion we cannot substantiate.
+(function migrateReadingSlot23(){
+  if(readerStore23.getItem('cur23-evidence-version')==='2')return;
+  const original=Object.fromEntries(readerStore23.keys().filter(k=>
+    /^(cur23-|class23-|2023-draft-)/.test(k)&&k!=='cur23-v11-slots'&&!k.startsWith('cur23-slot')
+  ).map(k=>[k,readerStore23.getItem(k)]));
+  const parse=(key,fallback)=>{try{return JSON.parse(original[key]||'null')??fallback}catch{return fallback}};
+  const raw=parse('cur23-done',[]),done=Array.isArray(raw)?raw.filter(t=>typeof t==='string'):[];
+  const state=parse('cur23-audioState',{}),positions=parse('cur23-v11-stage-positions',{});
+  const suspect=done.some(id=>id.startsWith('heard:'))&&done.filter(id=>id.startsWith('review:')).length>=151;
+  const slot=parse('cur23-v11-slots',{}).active||'1';
+  if(Object.keys(original).length&&!readerStore23.getItem('cur23-slot-backup-2-'+slot)){
+    readerStore23.setItem('cur23-slot-backup-2-'+slot,JSON.stringify(original));
+  }
+  if(suspect){
+    readerStore23.setItem('cur23-unverified-history','1');
+    readerStore23.setItem('cur23-clean-legacy-notes','1');
+    readerStore23.setItem('cur23-done',JSON.stringify(done.filter(k=>/^p\d+-u\d+$/.test(k)||/^4\|/.test(k))));
+    readerStore23.setItem('cur23-v11-review','-1');
+    if(positions && typeof positions==='object'){
+      for(const stage of [0,1,2])delete positions[stage];
+      readerStore23.setItem('cur23-v11-stage-positions',JSON.stringify(positions));
+    }
+    readerStore23.removeItem('cur23-audioState');
+    readerStore23.removeItem('cur23-cue');
+  }
+  // Previously inferred cursor advances alone are insufficient proof. Preserve
+  // old audio snapshots and notes, only reuse independently confirmed stops.
+  const validOld=done.filter(key=>key.startsWith('cue:')&&!suspect);
+  readerStore23.setItem('cur23-confirmed-cues',JSON.stringify(validOld));
+  readerStore23.setItem('cur23-evidence-version','2');
+})();
