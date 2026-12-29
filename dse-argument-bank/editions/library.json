@@ -602,5 +602,33 @@
       "Is music important to young people these days?",
       "Do you think music groups will completely disappear in the future?"
     ]
+  },
+  {
+    "paper": "2025-4.1",
+    "id": "2025-4-1-school-movie-festival",
+    "file": "editions/2025-4.1.json",
+    "revision": "0271bb3acce2f823",
+    "year": 2025,
+    "title": "2025 4.1 Why Spirited Away Changed Animation Forever",
+    "heroTitle": "Why Spirited Away Changed Animation Forever",
+    "arguments": 286,
+    "glossary": 1430,
+    "demonstrations": 286,
+    "synonyms": 174,
+    "samples": 30,
+    "original": null,
+    "prompts": [
+      "whether anime movies would be suitable for the festival",
+      "other types of movies that are popular among secondary school students",
+      "other activities to organise for the festival",
+      "Do you like anime movies?",
+      "What is your favourite animated movie?",
+      "Do you prefer animated or live-action movies?",
+      "Do you think that anime movies can be for adults?",
+      "Should all anime movies have a happy ending?",
+      "What type of movies make you want to watch them again?",
+      "What makes an anime movie appealing?",
+      "Do you agree anime movies have artistic value?"
+    ]
   }
 ]
