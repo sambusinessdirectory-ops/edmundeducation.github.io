@@ -788,5 +788,33 @@
       "Do you think you will need to learn more languages in the future?",
       "Do you need to know a country's culture to learn its language?"
     ]
+  },
+  {
+    "paper": "2025-7.1",
+    "id": "2025-7-1-urban-beekeeping",
+    "file": "editions/2025-7.1.json",
+    "revision": "8080a1b6156abc06",
+    "year": 2025,
+    "title": "2025 7.1 Urban beekeeping: A good idea?",
+    "heroTitle": "Urban beekeeping: A good idea?",
+    "arguments": 268,
+    "glossary": 1340,
+    "demonstrations": 268,
+    "synonyms": 153,
+    "samples": 37,
+    "original": null,
+    "prompts": [
+      "benefits of beekeeping at school",
+      "problems that beekeeping could cause at school",
+      "other activities that could help students to learn about bees",
+      "Do you like honey?",
+      "Are you scared of bees?",
+      "Would you like to have an insect as a pet?",
+      "Would you like to keep bees?",
+      "How can schools make beekeeping safe for students?",
+      "Would your neighbours be upset if you took up beekeeping?",
+      "Do you think Hong Kong is suitable for urban beekeeping?",
+      "How else can schools promote a connection with nature?"
+    ]
   }
 ]
