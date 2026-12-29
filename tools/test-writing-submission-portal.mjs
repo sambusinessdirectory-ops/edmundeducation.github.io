@@ -1052,9 +1052,10 @@ test("feedback learning tools, bookmarks and admin sorting are fully wired to th
   assert.match(script, /`\/v1\/feedback-bookmarks\/\$\{[^}]+\}`/);
 });
 
-test("writing feedback permanently exposes the same searchable 345-lesson Sentence Structure catalogue", () => {
+test("writing feedback permanently exposes the same searchable Sentence Structure catalogue", () => {
   const resources = HOMEWORK_RESOURCE_CATALOG.filter(resource => resource.type === "sentence-structure");
-  assert.equal(resources.length, 345);
+  assert.equal(resources.length, 490);
+  assert.equal(resources.at(-1).url, "sentence-structure.html?lesson=ss490");
   assert.ok(resources.every(resource => normalizeSentenceStructureDeepLink(resource.url) === `/${resource.url}`));
 
   for (const query of ["5", "while", "雖然", "sentence:ss5"]) {
