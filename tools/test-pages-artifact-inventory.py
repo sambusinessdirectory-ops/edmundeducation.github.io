@@ -125,6 +125,18 @@ class ArtifactInventoryTests(unittest.TestCase):
         self.assertLess(index.stat().st_size, len(raw))
         self.assertEqual(notes.read_bytes(), raw)
 
+    def test_ielts_reading_passage_text_survives_compaction(self):
+        import json
+        directory = self.site / "reading-comprehension-data"
+        directory.mkdir()
+        passage = directory / "p1-001.json"
+        source = {"paragraphs": [{"text": "意義  remains.\\n  Example.", "number": 1}]}
+        original = json.dumps(source, ensure_ascii=False, indent=2).encode()
+        passage.write_bytes(original)
+        self.assertEqual(self.run_inventory().returncode, 0)
+        self.assertEqual(json.loads(passage.read_bytes()), source)
+        self.assertLess(passage.stat().st_size, len(original))
+
     def test_reports_largest_directories_and_files(self):
         result = self.run_inventory("--budget", "100")
         self.assertEqual(result.returncode, 0, result.stdout)

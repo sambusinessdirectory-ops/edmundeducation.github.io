@@ -51,6 +51,7 @@ compact_files = [
     *(args.site / "pwa-manifests").glob("*.webmanifest"),
     # Only public passages already staged after the locked-article exclusions.
     # Their loader uses response.json(). Preserve all data and the size gate.
+    *(args.site / "reading-comprehension-data").glob("p[123]-*.json"),
     *(args.site / "ielts-reading-analysis-data").glob("p[123]-*.json"),
     # The DSE reader also loads these public indexes with response.json().
     *(args.site / "dse-reading-analysis").glob("dse-*/index.json"),
