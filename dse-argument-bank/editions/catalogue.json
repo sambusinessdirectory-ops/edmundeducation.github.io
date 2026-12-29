@@ -283,5 +283,20 @@
     "synonyms": 153,
     "samples": 37,
     "original": null
+  },
+  {
+    "paper": "2025-7.2",
+    "id": "2025-subtitles-campus-tv",
+    "file": "editions/2025-7.2.json",
+    "revision": "1ca0c4c099009d62",
+    "year": 2025,
+    "title": "2025 7.2 Young people love subtitles; older people, not so much",
+    "heroTitle": "Young people love subtitles; older people, not so much",
+    "arguments": 277,
+    "glossary": 1385,
+    "demonstrations": 277,
+    "synonyms": 256,
+    "samples": 37,
+    "original": "subtitles-data.json"
   }
 ]
