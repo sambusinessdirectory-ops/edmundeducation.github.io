@@ -298,5 +298,20 @@
     "synonyms": 256,
     "samples": 37,
     "original": "subtitles-data.json"
+  },
+  {
+    "paper": "2025-7.3",
+    "id": "2025-personal-shopping-ai-and-the-future-of-retail",
+    "file": "editions/2025-7.3.json",
+    "revision": "a2db68ceace7e1f5",
+    "year": 2025,
+    "title": "2025 7.3 An unusual career that may be one of the most desired jobs of the future",
+    "heroTitle": "An unusual career that may be one of the most desired jobs of the future",
+    "arguments": 307,
+    "glossary": 1535,
+    "demonstrations": 307,
+    "synonyms": 245,
+    "samples": 37,
+    "original": "2025-personal-shopping-ai-and-the-future-of-retail.json"
   }
 ]
