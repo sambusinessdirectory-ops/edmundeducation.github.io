@@ -7,6 +7,8 @@ import {labPlan,labContent} from '../../../reading-motion/ielts-lab.mjs';
 import {e} from '../../../reading-motion/view.mjs';
 const counts={}, totals={papers:0,slots:0,interactive:0,multiple:0,readOnly:0,extracts:0};
 function htmlChecks(ctx,html,tag,open){
+  if(ctx.article.id==='p2-062' && ctx.q.number>=18 && ctx.q.number<=22)
+    assert.equal(html.includes('答案表把 F 標上星號'), !open, tag+' shared evidence caution');
   assert.doesNotMatch(html,/<script|\bonclick=|(?:^|[>"\s])undefined(?:<|"|\s)|\[object Object\]/,tag);
   assert(html.includes(open?'field open':'field solved'),tag);
   assert(html.includes('data-action="paper"'),tag);
