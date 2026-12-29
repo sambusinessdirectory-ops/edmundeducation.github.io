@@ -1,0 +1,171 @@
+/* IELTS author commentary. Main provides the fixed reading surface and its
+   scroll area. Text stays in normal flow even during playback and replay. */
+.ifolio{
+  --if-key:var(--accent);
+  --if-tint:#def1e9;
+  --if-font:clamp(19px,min(2.15cqw,4.1cqh),31px);
+  --if-en:clamp(23px,min(3.1cqw,5.85cqh),43px);
+  --if-space:clamp(14px,min(2.2cqw,3.3cqh),32px);
+  --if-small:clamp(14px,min(1.45cqw,2.75cqh),20px);
+  --if-cap:clamp(14px,min(1.3cqw,2.6cqh),19px);
+  display:flex;flex-direction:column;align-items:center;min-width:0;
+  width:min(100%,1100px);gap:var(--if-space);padding:2px 0;
+  text-align:left;overflow-wrap:anywhere;
+}
+.ifolio[data-density="medium"]{
+  --if-en:clamp(22px,min(2.6cqw,4.5cqh),35px);
+  --if-font:clamp(18px,min(1.96cqw,3.7cqh),26px);
+}
+.ifolio[data-density="high"]{
+  --if-en:clamp(20px,min(2.1cqw,3.8cqh),30px);
+  --if-font:clamp(17px,min(1.7cqw,3.35cqh),23px);
+  --if-small:clamp(14px,min(1.45cqw,2.8cqh),19px);
+  --if-space:clamp(12px,min(1.8cqw,2.75cqh),24px);
+}
+.ifolio[data-kind=scan]{--if-key:#225f8c;--if-tint:#dfedf5}
+.ifolio[data-kind=paraphrase]{--if-key:#565196;--if-tint:#eae7fb}
+.ifolio:is([data-kind=trap],[data-kind=why-not]){
+  --if-key:#994820;--if-tint:#ffedcf;
+}
+.ifolio .if-glyph{flex:none;width:1.42em;height:1.42em;stroke-width:1.8}
+.ifolio .if-glyph path:first-child{opacity:.5}
+.ifolio .if-glyph path:last-child{stroke-width:2.5}
+.ifolio .if-draw{stroke-dasharray:1;stroke-dashoffset:0}
+.if-section{
+  display:flex;align-items:center;justify-content:center;gap:.65em;
+  color:var(--if-key);font-size:var(--if-cap);line-height:1.4;
+  max-width:100%;text-align:center;text-wrap:balance;
+}
+.if-section strong{font-weight:820;letter-spacing:.035em}
+.if-counter{
+  flex:none;font-weight:680;font-size:.9em;border-left:1px solid currentColor;
+  padding-left:.85em;font-variant-numeric:tabular-nums;
+}
+.if-sheet{
+  width:min(100%,36em);display:grid;grid-template-columns:minmax(0,1fr);
+  font-size:var(--if-font);line-height:1.72;gap:var(--if-space);
+}
+.if-row{min-width:0;max-width:100%;text-wrap:pretty}
+.if-row + .if-row{border-top:1px solid #c9ddd4;padding-top:calc(var(--if-space)*.9)}
+.if-row .if-text{white-space:pre-wrap}
+.if-row .if-prose{font-weight:600}
+.if-row :is(i,em){font-style:normal}
+.if-row .if-clause{white-space:inherit}
+.if-label{
+  display:flex;align-items:center;gap:.3em .7em;flex-wrap:wrap;
+  color:var(--if-key);font-size:var(--if-cap);font-weight:780;line-height:1.55;
+  margin:0 0 calc(var(--if-space)*.55);
+}
+.if-label:has(>.if-cite:only-child){justify-content:flex-end}
+.if-label .if-text{min-width:0}
+.if-label .if-text + .if-text{border-inline-start:1px solid #b2c9bf;padding-inline-start:.8em}
+.if-label .if-cite{
+  min-height:34px;max-width:100%;margin-left:auto;padding:4px 10px;
+  color:var(--deep);font-size:max(.85em,13px);letter-spacing:.015em;
+  border-radius:8px;background:#ffffffc9;border:1px solid #bedacc;
+}
+.if-cite .if-glyph{width:1em;height:1em}
+.if-label .if-cite:hover{background:var(--mint);border-color:var(--accent)}
+.ifolio .if-ink,.ifolio .if-phrase{
+  color:var(--deep);font-weight:760;font-style:normal;background:none;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone;
+}
+.ifolio .if-ink{background:linear-gradient(var(--honey),var(--honey)) 0 95% / 100% 43% no-repeat}
+.ifolio .if-translation{
+  margin-top:calc(var(--if-space)*.6);font-size:var(--if-small);
+  color:#3a5c84;line-height:1.65;
+}
+.if-translation .if-text:first-child{font-weight:770}
+.if-quotes{font:580 var(--if-en)/1.38 var(--serif);letter-spacing:-.015em}
+.if-quotes .if-fragment{display:block}
+.if-quotes .if-fragment+.if-fragment{margin-top:.35em}
+.if-row[data-size=long] .if-quotes{font-size:clamp(20px,min(2cqw,3.45cqh),28px)}
+.ifolio:is([data-design=citation],[data-design=bookends],[data-design=locator]) .if-sheet{width:100%}
+.ifolio[data-design=citation] .if-sheet{max-width:39em}
+.ifolio[data-design=bookends] .if-sheet{grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.ifolio[data-design=bookends] .if-row:first-child{padding-right:var(--if-space)}
+.ifolio[data-design=bookends] .if-row:last-child{
+  border-top:0;border-left:1px solid #b9d6c8;padding:0 0 0 var(--if-space);
+}
+.ifolio[data-design=bookends] .if-row{display:flex;flex-direction:column}
+.ifolio[data-design=bookends] .if-quotes{font-size:clamp(20px,min(2.1cqw,3.6cqh),29px)}
+.ifolio[data-design=bookends] .if-label{align-content:center;min-height:38px}
+.ifolio .if-last .if-label{color:#365f8a}
+.ifolio .if-chips{
+  display:flex;flex-wrap:wrap;gap:.52em;
+  font-size:clamp(19px,min(2.1cqw,3.9cqh),30px);
+}
+.ifolio .if-chips .if-fragment{
+  max-width:100%;border-radius:.45em;padding:.25em .58em;
+  color:var(--if-key);background:var(--if-tint);margin:0;
+}
+.ifolio .if-chain{
+  grid-template-columns:minmax(0,.72fr) auto minmax(0,1.28fr);
+  align-items:center;gap:clamp(12px,1.8cqw,30px);
+}
+.if-chain .if-row:last-child{
+  border-left:2px solid var(--if-key);padding:2px 0 2px var(--if-space);
+}
+.if-arrow{display:block;color:var(--if-key);width:clamp(38px,4.8cqw,65px);height:auto;align-self:center;justify-self:center}
+.ifolio .if-grid-pair{
+  display:grid;align-items:center;grid-template-columns:minmax(0,1fr) auto minmax(0,1.17fr);
+  line-height:1.4;font:600 var(--if-en)/1.36 var(--serif);
+  gap:var(--if-space);letter-spacing:-.012em;
+}
+.if-grid-pair .if-a{text-align:right}
+.if-grid-pair .if-b{color:var(--if-key)}
+.if-grid-pair .if-op{font:720 .95em/1.3 system-ui;color:var(--if-key)}
+.if-eq{font:580 var(--if-en)/1.53 var(--serif);letter-spacing:-.013em}
+.if-eq .if-op{
+  color:var(--if-key);font:700 .9em/1.35 system-ui;
+  background:var(--if-tint);padding:0 .22em;border-radius:.24em;margin:0 .15em;
+}
+.if-option{
+  display:grid;align-items:start;grid-template-columns:auto minmax(0,1fr);
+  gap:clamp(10px,1.35cqw,22px);font-weight:600;line-height:1.6;
+}
+.if-key{
+  display:inline-grid;place-items:center;min-width:1.75em;min-height:1.75em;
+  font:760 .97em/1.1 var(--serif);border-radius:50%;
+  color:#74521b;background:#fff4d2;border:1px solid #e6c26d;
+}
+.if-accept .if-key{background:var(--deep);color:white;border-color:var(--deep)}
+.if-reject .if-key{background:#fff1ea;color:#903c1a;border-color:#e7baaf}
+.ifolio[data-design=choices] .if-sheet{width:min(100%,44em);gap:calc(.65*var(--if-space))}
+.ifolio[data-design=choices] .if-row+.if-row{padding-top:calc(.65*var(--if-space))}
+.ifolio[data-design=choices] .if-test{white-space:normal}
+.ifolio[data-design=caution] .if-sheet{
+  border-inline-start:4px solid #cb7b35;
+  padding:calc(var(--if-space)*.9) var(--if-space);
+  background:linear-gradient(100deg,#ffe9bf59,transparent);
+}
+.ifolio[data-design=guide] .if-sheet:has(>.if-row:only-child){max-width:32em}
+.ifolio[data-design=result] .if-sheet{
+  border-block:1px solid #b2cebd;
+  padding:var(--if-space) 0;
+}
+.ifolio[data-kind=read] .if-result{color:var(--deep)}
+.ifolio[data-kind=scan] .if-prose .if-ink{color:var(--if-key);background-image:linear-gradient(#c6e5ff,#c6e5ff)}
+.ifolio[data-kind=trap] .if-prose .if-ink{color:#753c1e}
+@container (max-width:800px){
+  .ifolio{--if-en:23px;--if-font:18px;--if-small:16px;--if-cap:14px}
+  .ifolio[data-design=bookends] .if-sheet,.ifolio .if-chain{grid-template-columns:minmax(0,1fr)}
+  .ifolio[data-design=bookends] .if-row:first-child{padding-right:0}
+  .ifolio[data-design=bookends] .if-row:last-child{
+    border-left:0;border-top:1px solid #b9d6c8;
+    padding:var(--if-space) 0 0;margin-top:var(--if-space);
+  }
+  .if-chain>.if-arrow{width:34px;transform:rotate(90deg);height:12px;margin:8px 0}
+  .if-chain .if-row:last-child{padding:0;border-left:none}
+}
+@container (max-width:560px){
+  .ifolio[data-density]{--if-en:21px;--if-font:17px;--if-small:15px;--if-space:14px}
+  .ifolio .if-grid-pair{grid-template-columns:minmax(0,1fr);gap:.4em;text-align:center}
+  .if-grid-pair .if-a{text-align:center}
+  .if-grid-pair .if-arrow{width:31px;transform:rotate(90deg);margin:10px 0}
+  .ifolio .if-sheet{line-height:1.65}
+  .ifolio .if-label .if-text+.if-text{border:0;padding:0}
+  .if-label .if-cite{min-height:37px}
+  .ifolio .if-label{gap:.4em .6em}
+  .ifolio .if-eq{line-height:1.63}
+}

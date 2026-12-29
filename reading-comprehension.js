@@ -127,6 +127,7 @@ function resumeDseActivity() {
 }
 function dsePracticeDuration() { return Math.min(86400000, Math.round(dseActivity.ms + (dseActivity.started ? Date.now() - dseActivity.started : 0))); }
 function showView(view) {
+  closeIeltsMotion();
   superReader?.close();
   deepReader?.close();
   if (view !== 'exercise') closeInteractiveFlashcards({ clearFrame: true });
@@ -205,7 +206,7 @@ async function transferCurrentReadingSubmission(resultPayload = null) {
   });
 }
 function saveSession() { try { sessionStorage.setItem(SESSION_KEY, JSON.stringify({ ...state.user, token: state.token, role: "student" })); } catch {} }
-function clearSession() { deepReader?.close(); superReader?.destroy(); superReader = null; superReaderUserId = null; state.token = ""; state.user = null; state.mockExam = null; state.fullExam = null; state.dseRemoteReady = false; clearTimeout(state.dseSaveTimer); state.bookmarks.clear(); state.bookmarkItems.clear(); state.exerciseReady = false; state.bookmarkError = false; closePopovers(); clearInterval(state.timerHandle); clearInterval(state.autosaveHandle); setBookmarkLibraryOpen(false); updateBookmarkControls(); try { sessionStorage.removeItem(SESSION_KEY); } catch {} }
+function clearSession() { closeIeltsMotion(); deepReader?.close(); superReader?.destroy(); superReader = null; superReaderUserId = null; state.token = ""; state.user = null; state.mockExam = null; state.fullExam = null; state.dseRemoteReady = false; clearTimeout(state.dseSaveTimer); state.bookmarks.clear(); state.bookmarkItems.clear(); state.exerciseReady = false; state.bookmarkError = false; closePopovers(); clearInterval(state.timerHandle); clearInterval(state.autosaveHandle); setBookmarkLibraryOpen(false); updateBookmarkControls(); try { sessionStorage.removeItem(SESSION_KEY); } catch {} }
 function readSession() { try { return JSON.parse(sessionStorage.getItem(SESSION_KEY) || "null"); } catch { return null; } }
 async function validateToken(token) {
   const rows = await rpc("flashcard_student_session_profile", { p_token: token }); const row = Array.isArray(rows) ? rows[0] : null;
@@ -798,6 +799,8 @@ async function openDashboard() {
 function setExerciseSystem(system) {
   $('[data-reading-super-entry]').hidden = true;
   $('[data-b1-course]').hidden = true;
+  closeIeltsMotion();
+  $('[data-ielts-course]').hidden = true;
   if (system !== 'dse') restoreDsePaperReader();
   const dse = system === 'dse'; state.system = system;
   const exercise = $('[data-view="exercise"]');
@@ -1054,7 +1057,7 @@ function renderQuestions() {
     const optionBank = question.optionBank ? `<div class="question-option-bank">${Array.isArray(question.optionBank) ? question.optionBank.map((option, index) => `<div>${escapeHtml(option)}${dseTranslationCopy(question.optionBank, index)}</div>`).join('') : escapeHtml(question.optionBank) + dseTranslationCopy(question, 'optionBank')}</div>` : '';
     const translation = (question.translation ? `<p class="question-translation" data-question-translation hidden>${escapeHtml(question.translation)}</p>` : '') + dseTranslationCopy(question, 'prompt');
     const bookmark = state.system === 'dse' ? '' : readingBookmarkButton('question', question.number);
-    const actions = state.system === 'dse' ? (DEEP_ANALYSIS_ARTICLES.has(ARTICLE_ID) ? `<div class="deep-entry"><button type="button" data-deep-analysis="${question.number}">查看答案 · 深度研讀 ↗</button>${DEEP_ANALYSIS_ARTICLES.has(ARTICLE_ID)&&!state.fullExam ? '<button type="button" class="deep-motion-go" data-b1-lesson="'+question.number+'">▶ 動態精讀</button>' : ''}<small>完成本題後，逐步拆解證據、推理與陷阱；原書內容完整保留。</small></div>` : '') : `<div class="question-actions"><button class="scan-button" type="button" data-scan-question="${question.number}">Scan：選擇段落</button><button class="scanning-tip-button" type="button" data-scanning-tip="${question.number}">Scanning 提示</button><button class="reveal-button" type="button" data-reveal="${question.number}">顯示答案及分析</button>${bookmark}<span class="question-result" data-question-result="${question.number}"></span></div><div class="scan-chooser" data-scan-chooser="${question.number}" hidden><span>答案最可能在哪一段？</span>${scanButtons}</div><small class="answer-timestamp" data-answer-time="${question.number}" hidden></small>`;
+    const actions = state.system === 'dse' ? (DEEP_ANALYSIS_ARTICLES.has(ARTICLE_ID) ? `<div class="deep-entry"><button type="button" data-deep-analysis="${question.number}">查看答案 · 深度研讀 ↗</button>${DEEP_ANALYSIS_ARTICLES.has(ARTICLE_ID)&&!state.fullExam ? '<button type="button" class="deep-motion-go" data-b1-lesson="'+question.number+'">▶ 動態精讀</button>' : ''}<small>完成本題後，逐步拆解證據、推理與陷阱；原書內容完整保留。</small></div>` : '') : `<div class="question-actions"><button class="scan-button" type="button" data-scan-question="${question.number}">Scan：選擇段落</button><button class="scanning-tip-button" type="button" data-scanning-tip="${question.number}">Scanning 提示</button><button class="reveal-button" type="button" data-reveal="${question.number}">顯示答案及分析</button>${ieltsPractice() ? '<button type="button" class="scan-button" aria-haspopup="dialog" data-ielts-lesson="'+question.number+'">▶ 動態精讀</button>' : ''}${bookmark}<span class="question-result" data-question-result="${question.number}"></span></div><div class="scan-chooser" data-scan-chooser="${question.number}" hidden><span>答案最可能在哪一段？</span>${scanButtons}</div><small class="answer-timestamp" data-answer-time="${question.number}" hidden></small>`;
     return `${heading}<section class="question-card" id="question-${question.number}" data-question="${question.number}"><p class="question-prompt"><span class="question-number">${question.number}</span>${state.system === 'dse' ? escapeHtml(question.prompt) : interactiveWords(question.prompt, `q${question.number}`)}</p>${marks}${translation}${context}${question.figuresAfterControls ? '' : figure}${optionBank}${controls}${question.figuresAfterControls ? figure : ''}${actions}</section>`;
   }).join("");
   if (state.system !== 'dse' && state.data.questionPages?.length) el.questions.insertAdjacentHTML('afterbegin', `<details class="original-pages"><summary>查看原題完整排版、圖表及選項</summary>${state.data.questionPages.map((src) => `<a href="${escapeHtml(src)}" target="_blank" rel="noopener"><img src="${escapeHtml(src)}" alt="原題頁面（可開啟放大）" loading="lazy"></a>`).join('')}</details>`);
@@ -1239,6 +1242,43 @@ function openDseDeepAnalysis(number, trigger) {
   ensureDeepReader();
   deepReader.open(state.data, number, state.user.id, answer, trigger);
 }
+let ieltsMotion=null, ieltsOpening=0;
+function closeIeltsMotion() {
+  ieltsOpening++;
+  ieltsMotion?.close();
+  ieltsMotion=null;
+}
+function ieltsPractice() {
+  return state.system==='ielts' && !state.fullExamFinishing && state.fullExam?.status!=='active'
+      && !['active','time-up'].includes(state.mockExam?.status) && !!state.analysis;
+}
+async function openIeltsMotion(trigger,number) {
+  const {data:article,analysis,token, user}=state;
+  const opening=++ieltsOpening;
+  const active=()=>opening===ieltsOpening && ieltsPractice() && state.view==='exercise' && state.exerciseReady
+      && !!user?.id && !!token && state.token===token && state.user?.id===user.id && state.data===article && state.analysis===analysis;
+  if (!active() || ieltsMotion || trigger.disabled) return;
+  pauseTimer(); el.audio.pause(); closePopovers();
+  trigger.disabled=true;
+  trigger.setAttribute('aria-busy','true');
+  try {
+    const {openIelts}=await import('./reading-motion/ielts-player.mjs?v=1');
+    if(!active())return;
+    const ticket=async q=>{
+      if(!active())throw Error('Reading session changed');
+      const result=await rpc('ielts_reading_motion_open',{p_token:token,p_article:article.id,p_question:q});
+      if(!active())throw Error('Reading session changed');
+      return result;
+    };
+    const player=await openIelts({article,analysis,number,userId:user.id,ticket,active,
+      onClose(){if(active()){ieltsMotion=null;trigger.focus({preventScroll:true})}}});
+    if(active())ieltsMotion=player;
+    else player?.close();
+  } catch(error) {
+    if(active()){console.warn('IELTS motion unavailable',error);showToast('未能開啟動態精讀。請檢查連線後重試，或使用原有分析。')}
+  } finally {trigger.disabled=false;trigger.removeAttribute('aria-busy')}
+}
+$('[data-ielts-all]').addEventListener('click',event=>openIeltsMotion(event.currentTarget));
 function ensureDeepReader() {
   deepReader ||= createDeepAnalysisReader({
     verifySourceAdmin: verifyDeepAnalysisSourceAdmin,
@@ -1832,6 +1872,9 @@ async function openExercise(id = ARTICLE_ID) {
   if (!['skimming', 'scanning', 'analysis'].includes(requestedView)) url.searchParams.delete('view');
   url.searchParams.set('article',ARTICLE_ID); url.searchParams.set('passage',String(entry.passage)); history.replaceState({},'',url);
   updateBookmarkControls(); showView("exercise"); updateTimer(); updateAnswerProgress();
+  $('[data-ielts-course]').hidden=!ieltsPractice();
+  $('[data-ielts-all] span').textContent='Q'+entry.questionStart+'–'+entry.questionEnd;
+  $$('[data-ielts-lesson]').forEach(button=>{button.hidden=!ieltsPractice()});
   if (state.mockExam?.status === 'active' && state.mockExam.articles?.[state.mockExam.index]?.id === ARTICLE_ID) activateMockExamTimer();
   else if (el.timerMode.disabled) restoreRegularTimerControls();
   if (requestedView === 'skimming') openSkimming(Number(params.get('paragraph')));
@@ -1928,6 +1971,8 @@ el.questionTypeSearch.addEventListener('input', (event) => { state.questionType 
 $('[data-clear-question-type-search]').addEventListener('click', () => { state.questionType = ''; state.questionTypeQuery = ''; history.replaceState({}, '', questionTypeUrl()); renderQuestionTypeView(); el.questionTypeSearch.focus(); });
 $$('[data-passage-tab]').forEach((button) => button.addEventListener("click", () => selectPassageTab(Number(button.dataset.passageTab))));
 document.addEventListener("click", (event) => {
+  const ieltsButton=event.target.closest('[data-ielts-lesson]');
+  if(ieltsButton)return openIeltsMotion(ieltsButton,Number(ieltsButton.dataset.ieltsLesson));
   const motionButton = event.target.closest('[data-b1-lesson]');
   if (motionButton && !state.fullExam && DEEP_ANALYSIS_ARTICLES.has(ARTICLE_ID)) return openDseDeepAnalysis(Number(motionButton.dataset.b1Lesson), motionButton);
   const deepButton = event.target.closest('[data-deep-analysis]'); if (deepButton) return openDseDeepAnalysis(Number(deepButton.dataset.deepAnalysis), deepButton);
