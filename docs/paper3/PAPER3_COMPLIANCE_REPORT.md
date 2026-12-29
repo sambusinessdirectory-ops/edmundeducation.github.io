@@ -1,6 +1,6 @@
 # Paper 3 compliance report
 
-Compliance revision: `paper3-2023-b2-evidence-writing-20261229`
+Compliance revision: `paper3-2023-b2-evidence-writing-20261229-startup`
 
 ## 2023 B2 · From listening evidence to three complete models · 29 December 2026
 
@@ -20,6 +20,10 @@ Cues 01–04, 11 and 13 stay in listening. Cue 17 closes the meeting. Thirty-fiv
 
 The 46 writing units cover the announcement, staff email with Subject, and spoken promotion with production notes kept separate. Ninety keywords and 46 structure spans support individual explanations. The 59 print and 26 meeting visits each return to the same unit, giving 216 steps. An unavailable recording stays pending.
 
+### Opening a chapter on a fresh visit
+
+The reader waits for the guide and native answer sheets to be styled before offering the chapter controls. A failed stylesheet gives the learner a reload button. The original desktop test could issue a click before the writing layout was ready. The startup test holds back the native stylesheet, then checks that the first heading stays visible after a single click. It also exercises immediate and delayed stylesheet failures and a successful reload in Chromium and WebKit.
+
 ### Verification scope and sources
 
 The technical checks below cover the reader and its evidence. The generated source ledger keeps its independent review status. Publishing permission is separate from certification of the supplied teaching records. The standard is Golden Manual v8.2 pp. 6–7, 13, 19–22, 125–129, 142–149 and 177–183. The 2025 line-by-line reference and source were checked at super-curation.js L14–15, L94, L214, L256–273, L337–359, L535–605, L651–696, L766–810 and L869–919. See the [2023 source mapping](2023_B2_STAGE4_SOURCE_MAPPING.md). The machine ledger records digests, requirements, references and commands per path.
@@ -38,6 +42,7 @@ node tools/paper3/test-2023-b2-integrity.cjs chromium
 node tools/paper3/test-2023-b2-integrity.cjs webkit
 PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs "$URL"
 PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs "$URL" /tmp/paper3-2023-b2-proof
+node tools/paper3/test-2023-b2-startup.cjs
 node tools/paper3/check-2023-b2-models.cjs "$URL" chromium,webkit
 PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs "$URL" chromium,webkit
 node tools/paper3/test-verify-paper3-compliance.mjs
@@ -51,7 +56,7 @@ node tools/paper3/verify-paper3-compliance.mjs --changed-files /tmp/paper3-2023-
 | `P3-23-B2-2023-B2-STAGE4-SOURCE-MAPPING-MD` | `docs/paper3/2023_B2_STAGE4_SOURCE_MAPPING.md` | Shows each preserved reading, its source and component count, including the final acknowledgement. |
 | `P3-23-B2-EVIDENCE-JS` | `paper3/2023-b2/curation/evidence.js` | Stage 4 renders the individual teaching decision, reading prompts, cross-checks and heard-only meeting cards. Stage 5 mounts three complete models, then shows each source and returns to the active sentence. The task bank tracks collection and use separately. |
 | `P3-23-B2-GUIDE-DATA-JS` | `paper3/2023-b2/curation/guide-data.js` | The edition contains 220 decisions, 45 distinct content points, ten meeting comparisons and 46 model units. All 85 source references have specific quote ranges. Context-only references have no automatic credit. |
-| `P3-2023-STAGE4-INDEX` | `paper3/2023-b2/curation/index.html` | The rebuilt entry point embeds the edition and six illustrations. All five chapters are selectable. No marking data script is loaded. |
+| `P3-2023-STAGE4-INDEX` | `paper3/2023-b2/curation/index.html` | The rebuilt entry point embeds the edition and six illustrations. All five chapters are selectable. No marking data script is loaded. The reader waits for the guide and native answer sheets to be styled before offering the chapter controls. A failed stylesheet gives the learner a reload button. |
 | `P3-23-B2-JOURNEY-JS` | `paper3/2023-b2/curation/journey.js` | Preserves the 219 original locators and separates the acknowledgement, eight visits and returns, ten listening comparisons and final audit. The three writing tasks have 216 individually addressable positions. |
 | `P3-2023-STAGE4-LESSON` | `paper3/2023-b2/curation/lesson.js` | Gives the added steps distinct stable keys. Preserves the current reading or writing step without treating navigation as playback. |
 | `P3-23-B2-MEETING-JS` | `paper3/2023-b2/curation/meeting.js` | Rounds display time to centiseconds before flooring each second. Cue 8 displays 3:03 and cue 11 displays 4:48. The media endpoints are unchanged. |
@@ -62,7 +67,8 @@ node tools/paper3/verify-paper3-compliance.mjs --changed-files /tmp/paper3-2023-
 | `P3-2023-STAGE4-SHELL` | `paper3/2023-b2/curation/reference-shell.js` | Exact paper offsets preserve printed punctuation and trademark characters. The same annotator projects individual source ranges for reading, rejection and writing. |
 | `P3-2023-STAGE4-CONTROLLER` | `paper3/2023-b2/curation/reference/interactions.js` | Rail, page selection, bookmarks and picker navigate by stable position without filling earlier chapters. Slot switches suspend pending writes before applying the new state. |
 | `P3-2023-STAGE4-LAYOUT` | `paper3/2023-b2/curation/reference/layout.js` | Adds an editable Subject to the native Task 9 page. Its stored value stays independent of the body. |
-| `P3-2023-STAGE4-SOURCE-FOCUS` | `paper3/2023-b2/curation/reference/source-focus.js` | Focuses the current paper, comparison or meeting card and clears the arrow after leaving it. Writing preserves page scroll during each visit. |
+| `P3-2023-STAGE4-SOURCE-FOCUS` | `paper3/2023-b2/curation/reference/source-focus.js` | Focuses the current paper, comparison or meeting card and clears the arrow after leaving it. Writing preserves page scroll during each visit. Keeps the active sentence in view by waiting for the document and both shadow roots. Empty HTTP error responses trigger the recovery prompt. |
+| `P3-23-B2-TEST-STARTUP` | `tools/paper3/test-2023-b2-startup.cjs` | Delays the native answer stylesheet and simulates both immediate and delayed HTTP 503 responses in Chromium and WebKit. Verifies recovery, the first visible heading, task colour and stable scroll. |
 | `P3-2023-STAGE4-UNITS` | `paper3/2023-b2/curation/source-units.js` | Preserves the original unit order, adds the D10 acknowledgement and records exact ranges for native text and fourteen visual anchors. |
 | `P3-2023-STAGE4-LEDGER` | `paper3/2023-b2/stage4-evidence-ledger.json` | Reconciles 414 text components and 14 visuals with 220 readings. The authority record retains its original independent review status. |
 | `P3-23-B2-BUILD-2023-B2-READER-PY` | `tools/build-2023-b2-reader.py` | Inlines the ordered reader scripts and the six 2023 teaching illustrations without a network dependency for those images. |

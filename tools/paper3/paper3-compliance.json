@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "release": "paper3-2023-b2-evidence-writing-20261229",
+  "release": "paper3-2023-b2-evidence-writing-20261229-startup",
   "scope": "2023 B2 Super Curation, Stages 4 and 5, with listening evidence, progress and source-navigation repairs.",
-  "currentReleaseNote": "220 original paper readings cover 428 components. Ten meeting reviews integrate verified listening with paper evidence. Three revised model tasks open directly and support 85 source-and-return cycles.",
+  "currentReleaseNote": "220 original paper readings cover 428 components. Ten meeting reviews integrate verified listening with paper evidence. Three revised model tasks open directly and support 85 source-and-return cycles. The reader waits for the guide and native answer sheets to be styled before offering the chapter controls. A failed stylesheet gives the learner a reload button.",
   "authority": [
     "Paper_3_Super_Curation_Golden_Manual_2025_B2_v8.2_2026-11-05.pdf",
     "2025_B2_Super_Curation_Line_by_Line.md",
@@ -638,7 +638,7 @@
     },
     {
       "path": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
-      "sha256": "4a7e54161e721b24afa8581242e2a62b35be56c35dcc67cb983e8a8e880ebacb",
+      "sha256": "64ac6ad52a92e9c9c9a9a011709e451c2e2ef66ef212d753cefa7cdb24ed58a2",
       "requirements": [
         "V7-GOV-01",
         "V7-TEST-01"
@@ -2589,7 +2589,7 @@
     },
     {
       "path": "paper3/2023-b2/curation/index.html",
-      "sha256": "f9c649135cacbf1084a73a683649538e3ae6c7724e4cc77d49694fa5375d0bd7",
+      "sha256": "39188e3001b91f58557977f963269716df26dad6b8c363b8e03159e1bad24620",
       "requirements": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -2607,7 +2607,7 @@
         "V7-CUE-01",
         "V7-CUE-02"
       ],
-      "evidence": "The rebuilt entry point embeds the edition and six illustrations. All five chapters are selectable. No marking data script is loaded.",
+      "evidence": "The rebuilt entry point embeds the edition and six illustrations. All five chapters are selectable. No marking data script is loaded. The reader waits for the guide and native answer sheets to be styled before offering the chapter controls. A failed stylesheet gives the learner a reload button.",
       "status": "verified"
     },
     {
@@ -2827,7 +2827,7 @@
     },
     {
       "path": "paper3/2023-b2/curation/reference/source-focus.js",
-      "sha256": "7b2697e3ad70bba1f567c63fa3bda7668d708152fbffdbaae34b834ecd828fa1",
+      "sha256": "9d45f7f5b1508d3e0444d6bee82556d4598da357e20367e81f433b5509620b1a",
       "requirements": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -2840,7 +2840,7 @@
         "V7-TEST-02",
         "V8-SRC-03"
       ],
-      "evidence": "Focuses the current paper, comparison or meeting card and clears the arrow after leaving it. Writing preserves page scroll during each visit.",
+      "evidence": "Focuses the current paper, comparison or meeting card and clears the arrow after leaving it. Writing preserves page scroll during each visit. Keeps the active sentence in view by waiting for the document and both shadow roots. Empty HTTP error responses trigger the recovery prompt.",
       "status": "verified"
     },
     {
@@ -3073,6 +3073,24 @@
       ],
       "evidence": "Verifies the complete forward and backward route, source visibility and navigation into writing. Records the selected browser engine.",
       "status": "verified"
+    },
+    {
+      "path": "tools/paper3/test-2023-b2-startup.cjs",
+      "sha256": "b951efb3a76808446db0af001e8e0cbfe6affe442e3e182bafb9ba53d860f131",
+      "requirements": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "evidence": "Delays the native answer stylesheet and simulates both immediate and delayed HTTP 503 responses in Chromium and WebKit. Verifies recovery, the first visible heading, task colour and stable scroll.",
+      "status": "verified"
     }
   ],
   "verificationCommands": [
@@ -3090,10 +3108,11 @@
     "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
     "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
     "node tools/paper3/test-verify-paper3-compliance.mjs",
-    "node tools/paper3/verify-paper3-compliance.mjs --changed-files /tmp/paper3-2023-b2-paths.txt"
+    "node tools/paper3/verify-paper3-compliance.mjs --changed-files /tmp/paper3-2023-b2-paths.txt",
+    "node tools/paper3/test-2023-b2-startup.cjs"
   ],
   "result": "verified",
-  "revision": "paper3-2023-b2-evidence-writing-20261229",
+  "revision": "paper3-2023-b2-evidence-writing-20261229-startup",
   "report": "docs/paper3/PAPER3_COMPLIANCE_REPORT.md",
   "requiredReferences": [
     {
@@ -7382,7 +7401,7 @@
       "id": "P3-2023-STAGE4-INDEX",
       "path": "paper3/2023-b2/curation/index.html",
       "status": "verified",
-      "sha256": "f9c649135cacbf1084a73a683649538e3ae6c7724e4cc77d49694fa5375d0bd7",
+      "sha256": "39188e3001b91f58557977f963269716df26dad6b8c363b8e03159e1bad24620",
       "requirementIds": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -7408,10 +7427,11 @@
       "lineByLineCitations": [
         "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
         "2025 super-curation.js L651–696 and L773–810. Reached cues, note projection and task-specific reviews.",
-        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions.",
+        "2025_B2_Super_Curation_Line_by_Line.md and paper3/2025-b2/index.html head. The reference loads super-curation.css before chapter interaction. The 2023 reader also waits for its shadow-root styles."
       ],
       "verification": [
-        "The rebuilt entry point embeds the edition and six illustrations. All five chapters are selectable. No marking data script is loaded.",
+        "The rebuilt entry point embeds the edition and six illustrations. All five chapters are selectable. No marking data script is loaded. The reader waits for the guide and native answer sheets to be styled before offering the chapter controls. A failed stylesheet gives the learner a reload button.",
         "node tools/paper3/validate-v7-requirements.mjs",
         "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
         "node tools/check-2023-b2-v7.cjs \"$URL\"",
@@ -7421,7 +7441,8 @@
         "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
         "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
         "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
-        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "node tools/paper3/test-2023-b2-startup.cjs"
       ]
     },
     {
@@ -7732,7 +7753,7 @@
       "id": "P3-2023-STAGE4-SOURCE-FOCUS",
       "path": "paper3/2023-b2/curation/reference/source-focus.js",
       "status": "verified",
-      "sha256": "7b2697e3ad70bba1f567c63fa3bda7668d708152fbffdbaae34b834ecd828fa1",
+      "sha256": "9d45f7f5b1508d3e0444d6bee82556d4598da357e20367e81f433b5509620b1a",
       "requirementIds": [
         "V7-GOV-01",
         "V7-SRC-01",
@@ -7751,17 +7772,19 @@
       ],
       "lineByLineCitations": [
         "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
-        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions."
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions.",
+        "2025_B2_Super_Curation_Line_by_Line.md and paper3/2025-b2/index.html head. The reference loads super-curation.css before chapter interaction. The 2023 reader also waits for its shadow-root styles."
       ],
       "verification": [
-        "Focuses the current paper, comparison or meeting card and clears the arrow after leaving it. Writing preserves page scroll during each visit.",
+        "Focuses the current paper, comparison or meeting card and clears the arrow after leaving it. Writing preserves page scroll during each visit. Keeps the active sentence in view by waiting for the document and both shadow roots. Empty HTTP error responses trigger the recovery prompt.",
         "node tools/paper3/validate-v7-requirements.mjs",
         "python3 tools/paper3/test-2023-b2-stage4-ledger.py",
         "node tools/check-2023-b2-v7.cjs \"$URL\"",
         "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-source-ranges.cjs \"$URL\"",
         "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
         "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
-        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+        "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
+        "node tools/paper3/test-2023-b2-startup.cjs"
       ]
     },
     {
@@ -11877,6 +11900,37 @@
         "PAPER3_ENGINE=webkit node tools/paper3/test-2023-b2-stage4-safari.mjs \"$URL\" /tmp/paper3-2023-b2-proof",
         "node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit",
         "PAPER3_MODEL_WIDTH=390 PAPER3_MODEL_HEIGHT=844 node tools/paper3/check-2023-b2-models.cjs \"$URL\" chromium,webkit"
+      ]
+    },
+    {
+      "id": "P3-23-B2-TEST-STARTUP",
+      "path": "tools/paper3/test-2023-b2-startup.cjs",
+      "status": "verified",
+      "sha256": "b951efb3a76808446db0af001e8e0cbfe6affe442e3e182bafb9ba53d860f131",
+      "requirementIds": [
+        "V7-GOV-01",
+        "V7-SRC-01",
+        "V7-NAV-01",
+        "V7-STATE-01",
+        "V7-STATE-02",
+        "V7-A11Y-01",
+        "V7-RESP-01",
+        "V7-TEST-01",
+        "V7-TEST-02",
+        "V8-SRC-03"
+      ],
+      "goldenManualCitations": [
+        "Golden Manual v8.2 pp. 13, 19–22, 180–183. Preserve individual printed readings and the independent source ledger. Check the deployed reader against the input material.",
+        "Golden Manual v8.2 pp. 125–129 and 142–149. Keep the native reader, undo behaviour, evidence distinction and accessible controls."
+      ],
+      "lineByLineCitations": [
+        "2025_B2_Super_Curation_Line_by_Line.md, super-curation.js L14–15, L94, L214 and L256–273. Use separate source, decision, bank and essay states.",
+        "2025 super-curation.js L337–359, L535–605, L766 and L869–919. Separate model, use, source window and return actions.",
+        "2025_B2_Super_Curation_Line_by_Line.md and paper3/2025-b2/index.html head. The reference loads super-curation.css before chapter interaction. The 2023 reader also waits for its shadow-root styles."
+      ],
+      "verification": [
+        "Delays the native answer stylesheet and simulates both immediate and delayed HTTP 503 responses in Chromium and WebKit. Verifies recovery, the first visible heading, task colour and stable scroll.",
+        "node tools/paper3/test-2023-b2-startup.cjs"
       ]
     }
   ]

@@ -26037,7 +26037,36 @@ const benchmarkPages23 = new Map([
     status.textContent='原有步驟已更新，已返回任務指示。草稿及筆記仍可使用。';
     status.dataset.noticeUntil=String(Date.now()+10000);
   }
-  if($s('#curation-step-jump').textContent.trim() && $s('#curation-bank-groups').children.length===3)
+  // The two shadow roots can still be unstyled at DOMContentLoaded. An early
+  // chapter click would measure the whole paper before the answer layout exists.
+  if(!$s('#curation-step-jump').textContent.trim() || $s('#curation-bank-groups').children.length!==3)return;
+  const styles=()=>[document,shell,native].flatMap(root=>[...root.querySelectorAll('link[rel="stylesheet"]')]);
+  function ready(link){
+    if(!link.sheet)return false;
+    // A failed same-origin response can create an empty CSSStyleSheet.
+    // Browsers may forbid reading cssRules in a local standalone copy.
+    try{return link.sheet.cssRules.length>0}
+    catch(error){return error.name==='SecurityError'}
+  }
+  const start=document.getElementById('reader-start');
+  function retryStyles(){
+    if(!document.documentElement.hasAttribute('data-loading'))return;
+    start.querySelector('p').textContent='導讀版面尚未載入。請檢查網絡連線，再按「重新載入」。';
+    start.querySelector('button').hidden=false;
+  }
+  const slow=setTimeout(retryStyles,15000);
+  function showReader(){
+    if(!document.documentElement.hasAttribute('data-loading') || !styles().every(ready))return;
+    clearTimeout(slow);
     document.documentElement.removeAttribute('data-loading');
+    schedule(true);
+  }
+  for(const link of styles())if(!ready(link)){
+    link.addEventListener('load',showReader,{once:true});
+    link.addEventListener('error',retryStyles,{once:true});
+  }
+  // Recheck the live nodes after restoring the saved page and its styles.
+  window.addEventListener('load',()=>{showReader();retryStyles()},{once:true});
+  showReader();
 })();
 </script></html>
