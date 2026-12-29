@@ -1,0 +1,1767 @@
+{
+  "id": "ss437",
+  "order": 437,
+  "slug": "would-you-rather-i-past",
+  "title": "「Would you rather I …?」詢問對方希望我怎樣做",
+  "titleZh": "「Would you rather I …?」詢問對方希望我怎樣做",
+  "titleEn": "Asking about someone else’s preference with “Would you rather I …?”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss437-formula-01",
+      "formula": "Would you rather I + past simple verb + other information?",
+      "labelEn": "Asking what the listener would prefer me to do",
+      "labelZh": "詢問對方希望我做的事"
+    },
+    {
+      "id": "ss437-formula-02",
+      "formula": "Would you rather I did not + base verb + other information?",
+      "labelEn": "Asking whether the listener would prefer me to avoid an action",
+      "labelZh": "詢問對方是否希望我不做某事"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss437-example-01",
+      "en": "Would you rather I spoke to her directly?",
+      "zh": "你是否希望我直接跟她談？",
+      "highlight": "Would you rather I spoke"
+    },
+    {
+      "id": "ss437-example-02",
+      "en": "Would you rather I did not mention the price?",
+      "zh": "你是否希望我不要提價錢？",
+      "highlight": "Would you rather I did not mention"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss437-benefit-01",
+      "zh": "安排由誰出面時，「Would you rather speak to her?」問對方自己想不想跟她談。第一個例句加了 I，並把 speak 改為 spoke，便能問清楚對方是否希望由你出面。",
+      "en": "When deciding who should speak, “Would you rather speak to her?” asks about the listener’s own action. Adding “I” and changing the verb, as in the first example, lets you offer to do the talking.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss437-benefit-02",
+      "zh": "打算提及可能令人尷尬的事情時，第二個例句讓對方有機會先表明意願。你可以等對方回答後才決定說甚麼。",
+      "en": "The second example lets someone express a preference before you raise a potentially awkward subject. You can wait for the reply before deciding what to say.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss437-benefit-03",
+      "zh": "若對方有兩個時間可選，可以把時間並列，例如「Would you rather I came at six or at seven?」。聽的人只需選一個時間，你也不用把整條問題問兩次。",
+      "en": "When there are two possible times, you can put them side by side in “Would you rather I came at six or at seven?” The listener can simply pick a time, and you only need to ask once.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss437-rule-01",
+      "zh": "先分清楚兩個人。you 是作出選擇的人，I 才是做事的人。因此 rather 後用主格 I，不能沿用「prefer me to」裏的賓格 me。",
+      "en": "Identify both people. “You” is the person choosing and “I” is the person acting. Use the subject pronoun “I” after “rather”. Change the object pronoun “me” in “prefer me to” accordingly.",
+      "examples": [
+        "Would you prefer me to stand here?",
+        "Would you rather I stood here?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss437-rule-02",
+      "zh": "本課用一般過去式表示現在或將來希望我怎樣做。即使句中有 tomorrow，仍然可以用過去式。若要回顧一件已經做了的事，便要用另一種形式。",
+      "en": "In this lesson the past simple expresses a preference about the present or future. It can occur with “tomorrow”. Looking back at a completed action calls for a different form.",
+      "examples": [
+        "Would you rather I collected it tomorrow?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss437-rule-03",
+      "zh": "把「for me to」或「me to」後的動詞改成過去式。留意不規則動詞，例如 take 變成 took，leave 變成 left。不要在 I 後加 to 或 would。",
+      "en": "Change the verb after “for me to” or “me to” to the past simple. Watch for irregular forms such as “took” and “left”. Leave out “to” and “would” after “I”.",
+      "examples": [
+        "Would you rather I took a later flight?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss437-rule-04",
+      "zh": "否定意思屬於我的行動時，用「I did not」加原形動詞。「Would you not rather …?」則是把問句本身變成否定問句，語氣有別。",
+      "en": "When the preference concerns avoiding an action, use “I did not” and a base verb. “Would you not rather …?” makes the question itself negative and changes its tone.",
+      "examples": [
+        "Would you rather I did not tell the class?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss437-rule-05",
+      "zh": "若兩項選擇只是時間、地點或物件不同，可用 or 把它們連起來，動詞只寫一次。若是兩個不同的行動，兩個動詞都要改成過去式。",
+      "en": "Use “or” between alternative times, places or objects and give the shared verb once. For two different actions, put both verbs in the past simple.",
+      "examples": [
+        "Would you rather I rang or sent a message?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss437-rule-06",
+      "zh": "用「instead of」時，先提出一個做法，再指出它可以取代哪個做法。保留這個次序。用 or 則是讓對方在兩個選項中選一個。",
+      "en": "With “instead of”, ask about one option and then name the alternative it would replace. Keep that order. With “or”, you invite a choice between the two options.",
+      "examples": [
+        "Would you rather I walked instead of taking the bus?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss437-rule-07",
+      "zh": "有時原句把我建議做的事放在第一句，再問對方是否較喜歡這個做法。合併時把 that 所指的行動寫出來，毋須保留指代整件事的 that。",
+      "en": "Sometimes the first sentence gives a proposal and the second asks whether the listener would prefer it. When combining them, replace “that” with the action it refers to.",
+      "examples": [
+        "I could draw the diagram. Would you prefer that?",
+        "Would you rather I drew the diagram?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "把每題改寫成一句「Would you rather I …?」問句，詢問對方希望你現在或將來怎樣做。在 I 後用一般過去式，否定式用完整的 did not。",
+      "保留句首的背景資料和選項的次序。用 or 連接兩個行動時，不要在第二個動詞前重複 I。若後面另有表示時間的子句，該子句仍須有主語。原句若有「instead of」，請保留這個詞組和後面的內容。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one “Would you rather I …?” question about what the listener would prefer you to do now or in the future. Use the past simple after “I” and the full form “did not” for negative actions.",
+      "Keep the opening context and the order of the options. When “or” links two actions, do not repeat “I” before the second verb. A separate time clause still needs its own subject. Keep “instead of” and what follows it where given.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss437-q01",
+      "number": 1,
+      "prompt": "Would you prefer me to stay?",
+      "promptZh": "你是否較想我留下來？",
+      "starter": "Would",
+      "answer": "Would you rather I stayed?",
+      "answerZh": "你是否希望我留下來？",
+      "highlight": "Would you rather I stayed?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q02",
+      "number": 2,
+      "prompt": "Would you prefer it if I waited?",
+      "promptZh": "如果我等一等，你會較喜歡嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I waited?",
+      "answerZh": "你是否希望我等一等？",
+      "highlight": "Would you rather I waited?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q03",
+      "number": 3,
+      "prompt": "I could cook. Would you prefer that?",
+      "promptZh": "我可以做飯。你較喜歡這樣嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I cooked?",
+      "answerZh": "你是否希望由我做飯？",
+      "highlight": "Would you rather I cooked?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q04",
+      "number": 4,
+      "prompt": "Would you like it better if I used blue?",
+      "promptZh": "如果我用藍色，你會較喜歡嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I used blue?",
+      "answerZh": "你是否希望我用藍色？",
+      "highlight": "Would you rather I used blue?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q05",
+      "number": 5,
+      "prompt": "Would you prefer me to drive?",
+      "promptZh": "你是否較想由我駕車？",
+      "starter": "Would",
+      "answer": "Would you rather I drove?",
+      "answerZh": "你是否希望由我駕車？",
+      "highlight": "Would you rather I drove?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q06",
+      "number": 6,
+      "prompt": "Would you prefer me to go first?",
+      "promptZh": "你是否較想我先來？",
+      "starter": "Would",
+      "answer": "Would you rather I went first?",
+      "answerZh": "你是否希望我先來？",
+      "highlight": "Would you rather I went first?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q07",
+      "number": 7,
+      "prompt": "If I sat outside, would you prefer that?",
+      "promptZh": "如果我坐在外面，你會較喜歡這樣嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I sat outside?",
+      "answerZh": "你是否希望我坐在外面？",
+      "highlight": "Would you rather I sat outside?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q08",
+      "number": 8,
+      "prompt": "Is it your preference that I sing alone?",
+      "promptZh": "你是否較想我獨唱？",
+      "starter": "Would",
+      "answer": "Would you rather I sang alone?",
+      "answerZh": "你是否希望我獨唱？",
+      "highlight": "Would you rather I sang alone?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q09",
+      "number": 9,
+      "prompt": "I could ring later. Would you prefer that?",
+      "promptZh": "我可以遲些致電。你會較喜歡這樣嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I rang later?",
+      "answerZh": "你是否希望我遲些致電？",
+      "highlight": "Would you rather I rang later?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q10",
+      "number": 10,
+      "prompt": "Would you prefer it if I moved closer?",
+      "promptZh": "如果我走近一點，你會較喜歡嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I moved closer?",
+      "answerZh": "你是否希望我走近一點？",
+      "highlight": "Would you rather I moved closer?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q11",
+      "number": 11,
+      "prompt": "Which would you prefer? Should I make tea or coffee?",
+      "promptZh": "你較喜歡哪一樣？我應該泡茶還是沖咖啡？",
+      "starter": "Would",
+      "answer": "Would you rather I made tea or coffee?",
+      "answerZh": "你希望我泡茶還是沖咖啡？",
+      "highlight": "Would you rather I made tea or coffee?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q12",
+      "number": 12,
+      "prompt": "Would you prefer me not to ask?",
+      "promptZh": "你是否較想我不要問？",
+      "starter": "Would",
+      "answer": "Would you rather I did not ask?",
+      "answerZh": "你是否希望我不要問？",
+      "highlight": "Would you rather I did not ask?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q13",
+      "number": 13,
+      "prompt": "Which would you prefer? Should I read aloud or listen?",
+      "promptZh": "你較想怎樣？我應該朗讀還是聆聽？",
+      "starter": "Would",
+      "answer": "Would you rather I read aloud or listened?",
+      "answerZh": "你希望我朗讀還是聆聽？",
+      "highlight": "Would you rather I read aloud or listened?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss437-q14",
+      "number": 14,
+      "prompt": "If I brought my laptop, would you prefer that?",
+      "promptZh": "如果我帶手提電腦來，你會較喜歡這樣嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I brought my laptop?",
+      "answerZh": "你是否希望我帶手提電腦來？",
+      "highlight": "Would you rather I brought my laptop?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q15",
+      "number": 15,
+      "prompt": "I could meet you downstairs. Would you prefer that?",
+      "promptZh": "我可以在樓下跟你會合。你較喜歡這樣嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I met you downstairs?",
+      "answerZh": "你是否希望我在樓下跟你會合？",
+      "highlight": "Would you rather I met you downstairs?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q16",
+      "number": 16,
+      "prompt": "Would you prefer it if I paid in cash?",
+      "promptZh": "如果我付現金，你會較喜歡嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I paid in cash?",
+      "answerZh": "你是否希望我付現金？",
+      "highlight": "Would you rather I paid in cash?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q17",
+      "number": 17,
+      "prompt": "Is it your preference that I play the piano?",
+      "promptZh": "你是否較想我彈鋼琴？",
+      "starter": "Would",
+      "answer": "Would you rather I played the piano?",
+      "answerZh": "你是否希望我彈鋼琴？",
+      "highlight": "Would you rather I played the piano?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q18",
+      "number": 18,
+      "prompt": "I can buy milk or bread. Which would you prefer?",
+      "promptZh": "我可以買牛奶或麵包。你較想要哪一樣？",
+      "starter": "Would",
+      "answer": "Would you rather I bought milk or bread?",
+      "answerZh": "你希望我買牛奶還是麵包？",
+      "highlight": "Would you rather I bought milk or bread?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q19",
+      "number": 19,
+      "prompt": "Would you prefer me not to interrupt you?",
+      "promptZh": "你是否較想我不要打擾你？",
+      "starter": "Would",
+      "answer": "Would you rather I did not interrupt you?",
+      "answerZh": "你是否希望我不要打擾你？",
+      "highlight": "Would you rather I did not interrupt you?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q20",
+      "number": 20,
+      "prompt": "Would you like it better if I chose a lighter colour?",
+      "promptZh": "如果我選一種淺一點的顏色，你會較喜歡嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I chose a lighter colour?",
+      "answerZh": "你是否希望我選一種淺一點的顏色？",
+      "highlight": "Would you rather I chose a lighter colour?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q21",
+      "number": 21,
+      "prompt": "Would you prefer me to write to the manager?",
+      "promptZh": "你是否較想我寫信給經理？",
+      "starter": "Would",
+      "answer": "Would you rather I wrote to the manager?",
+      "answerZh": "你是否希望我寫信給經理？",
+      "highlight": "Would you rather I wrote to the manager?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q22",
+      "number": 22,
+      "prompt": "Which would you prefer? Should I feed the cat now or later?",
+      "promptZh": "你較想怎樣？我應該現在還是遲些餵貓？",
+      "starter": "Would",
+      "answer": "Would you rather I fed the cat now or later?",
+      "answerZh": "你希望我現在還是遲些餵貓？",
+      "highlight": "Would you rather I fed the cat now or later?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q23",
+      "number": 23,
+      "prompt": "I could save you a seat near the front. Would you prefer that?",
+      "promptZh": "我可以在前排附近留一個座位給你。你較喜歡這樣嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I saved you a seat near the front?",
+      "answerZh": "你是否希望我在前排附近留一個座位給你？",
+      "highlight": "Would you rather I saved you a seat near the front?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q24",
+      "number": 24,
+      "prompt": "Is it your preference that I do not attend the meeting?",
+      "promptZh": "你是否較想我不出席會議？",
+      "starter": "Would",
+      "answer": "Would you rather I did not attend the meeting?",
+      "answerZh": "你是否希望我不要出席會議？",
+      "highlight": "Would you rather I did not attend the meeting?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q25",
+      "number": 25,
+      "prompt": "Would you prefer me to text instead of calling?",
+      "promptZh": "你是否較想我發短訊而不打電話？",
+      "starter": "Would",
+      "answer": "Would you rather I texted instead of calling?",
+      "answerZh": "你是否希望我改為發短訊，不打電話？",
+      "highlight": "Would you rather I texted instead of calling?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q26",
+      "number": 26,
+      "prompt": "If I kept the receipt for you, would you prefer that?",
+      "promptZh": "如果我替你保留收據，你會較喜歡這樣嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I kept the receipt for you?",
+      "answerZh": "你是否希望我替你保留收據？",
+      "highlight": "Would you rather I kept the receipt for you?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss437-q27",
+      "number": 27,
+      "prompt": "I can post the parcel or deliver it myself. Which would you prefer?",
+      "promptZh": "我可以把包裹寄出或親自送去。你較喜歡哪種做法？",
+      "starter": "Would",
+      "answer": "Would you rather I posted the parcel or delivered it myself?",
+      "answerZh": "你希望我把包裹寄出，還是親自送去？",
+      "highlight": "Would you rather I posted the parcel or delivered it myself?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q28",
+      "number": 28,
+      "prompt": "Would you prefer it if I did not move the furniture?",
+      "promptZh": "如果我不移動家具，你會較喜歡嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I did not move the furniture?",
+      "answerZh": "你是否希望我不要移動家具？",
+      "highlight": "Would you rather I did not move the furniture?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q29",
+      "number": 29,
+      "prompt": "Would you like it better if I wore a jacket for the photo?",
+      "promptZh": "如果我拍照時穿上外套，你會較喜歡嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I wore a jacket for the photo?",
+      "answerZh": "你是否希望我拍照時穿上外套？",
+      "highlight": "Would you rather I wore a jacket for the photo?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q30",
+      "number": 30,
+      "prompt": "Would you prefer it if I ordered noodles instead of making sandwiches?",
+      "promptZh": "如果我點麵而不做三文治，你會較喜歡嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I ordered noodles instead of making sandwiches?",
+      "answerZh": "你是否希望我改為點麵，不做三文治？",
+      "highlight": "Would you rather I ordered noodles instead of making sandwiches?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q31",
+      "number": 31,
+      "prompt": "For the school show, would you prefer me to sing in English or in Cantonese?",
+      "promptZh": "在學校的表演中，你較想我用英語還是廣東話唱歌？",
+      "starter": "For",
+      "answer": "For the school show, would you rather I sang in English or in Cantonese?",
+      "answerZh": "在學校的表演中，你希望我用英語還是廣東話唱歌？",
+      "highlight": "For the school show, would you rather I sang in English or in Cantonese?",
+      "acceptedAnswers": [
+        "For the school show, would you rather I sang in English or Cantonese?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q32",
+      "number": 32,
+      "prompt": "I could send a separate copy to each parent. Would you prefer that?",
+      "promptZh": "我可以給每位家長各發一份副本。你較喜歡這樣嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I sent a separate copy to each parent?",
+      "answerZh": "你是否希望我給每位家長各發一份副本？",
+      "highlight": "Would you rather I sent a separate copy to each parent?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q33",
+      "number": 33,
+      "prompt": "Is it your preference that I leave the keys at the front desk?",
+      "promptZh": "你是否較想我把鎖匙留在接待處？",
+      "starter": "Would",
+      "answer": "Would you rather I left the keys at the front desk?",
+      "answerZh": "你是否希望我把鎖匙留在接待處？",
+      "highlight": "Would you rather I left the keys at the front desk?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q34",
+      "number": 34,
+      "prompt": "Would you prefer me not to use your name in the report?",
+      "promptZh": "你是否較想我不在報告裏用你的名字？",
+      "starter": "Would",
+      "answer": "Would you rather I did not use your name in the report?",
+      "answerZh": "你是否希望我不要在報告裏用你的名字？",
+      "highlight": "Would you rather I did not use your name in the report?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q35",
+      "number": 35,
+      "prompt": "I can renew the books or take them back today. Which would you prefer?",
+      "promptZh": "我可以續借這些書，也可以今天把書歸還。你較想我怎樣做？",
+      "starter": "Would",
+      "answer": "Would you rather I renewed the books or took them back today?",
+      "answerZh": "你希望我續借這些書，還是今天把書歸還？",
+      "highlight": "Would you rather I renewed the books or took them back today?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q36",
+      "number": 36,
+      "prompt": "If I turned the music down while you studied, would you prefer that?",
+      "promptZh": "如果我在你溫習時把音樂聲調低，你會較喜歡這樣嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I turned the music down while you studied?",
+      "answerZh": "你是否希望我在你溫習時把音樂聲調低？",
+      "highlight": "Would you rather I turned the music down while you studied?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q37",
+      "number": 37,
+      "prompt": "After the match, would you prefer it if I picked you up at the main gate?",
+      "promptZh": "比賽結束後，如果我在正門接你，你會較喜歡嗎？",
+      "starter": "After",
+      "answer": "After the match, would you rather I picked you up at the main gate?",
+      "answerZh": "比賽結束後，你是否希望我在正門接你？",
+      "highlight": "After the match, would you rather I picked you up at the main gate?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q38",
+      "number": 38,
+      "prompt": "Which would you prefer? Should I show you the steps or let you try first?",
+      "promptZh": "你較喜歡哪種做法？我應該向你示範步驟還是先讓你試一試？",
+      "starter": "Would",
+      "answer": "Would you rather I showed you the steps or let you try first?",
+      "answerZh": "你希望我向你示範步驟，還是先讓你試一試？",
+      "highlight": "Would you rather I showed you the steps or let you try first?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q39",
+      "number": 39,
+      "prompt": "Would you like it better if I took the ferry instead of driving through the tunnel?",
+      "promptZh": "如果我乘渡輪而不駕車過隧道，你會較喜歡嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I took the ferry instead of driving through the tunnel?",
+      "answerZh": "你是否希望我改乘渡輪，不駕車過隧道？",
+      "highlight": "Would you rather I took the ferry instead of driving through the tunnel?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss437-q40",
+      "number": 40,
+      "prompt": "Would you prefer it if I did not tell Ben about the surprise until Sunday?",
+      "promptZh": "如果我在星期日之前不告訴阿賓有這個驚喜，你會較喜歡嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I did not tell Ben about the surprise until Sunday?",
+      "answerZh": "你是否希望我到星期日才告訴阿賓有這個驚喜？",
+      "highlight": "Would you rather I did not tell Ben about the surprise until Sunday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss437-q41",
+      "number": 41,
+      "prompt": "While the children are rehearsing, would you prefer me to wait in the hall or go outside?",
+      "promptZh": "孩子們排練時，你較想我在禮堂等候，還是到外面去？",
+      "starter": "While",
+      "answer": "While the children are rehearsing, would you rather I waited in the hall or went outside?",
+      "answerZh": "孩子們排練時，你希望我在禮堂等候，還是到外面去？",
+      "highlight": "While the children are rehearsing, would you rather I waited in the hall or went outside?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss437-q42",
+      "number": 42,
+      "prompt": "I could find out how many students still need a partner. Would you prefer that?",
+      "promptZh": "我可以查一查還有多少學生需要拍檔。你較喜歡這樣嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I found out how many students still need a partner?",
+      "answerZh": "你是否希望我查一查還有多少學生需要拍檔？",
+      "highlight": "Would you rather I found out how many students still need a partner?",
+      "acceptedAnswers": [
+        "Would you rather I found out how many students still needed a partner?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss437-q43",
+      "number": 43,
+      "prompt": "I can speak on behalf of the group or invite everyone to speak. Which would you prefer?",
+      "promptZh": "我可以代表小組發言，也可以邀請每個人都發言。你較想我怎樣做？",
+      "starter": "Would",
+      "answer": "Would you rather I spoke on behalf of the group or invited everyone to speak?",
+      "answerZh": "你希望我代表小組發言，還是邀請每個人都發言？",
+      "highlight": "Would you rather I spoke on behalf of the group or invited everyone to speak?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss437-q44",
+      "number": 44,
+      "prompt": "Would you prefer me not to send the letter until you have seen the final version?",
+      "promptZh": "你是否較想我在你看過定稿之前先不要寄信？",
+      "starter": "Would",
+      "answer": "Would you rather I did not send the letter until you had seen the final version?",
+      "answerZh": "你是否希望我等你看過定稿才寄信？",
+      "highlight": "Would you rather I did not send the letter until you had seen the final version?",
+      "acceptedAnswers": [
+        "Would you rather I did not send the letter until you have seen the final version?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss437-q45",
+      "number": 45,
+      "prompt": "Would you like it better if I put the photos of the old market at the beginning of the film?",
+      "promptZh": "如果我把舊街市的照片放在影片開頭，你會較喜歡嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I put the photos of the old market at the beginning of the film?",
+      "answerZh": "你是否希望我把舊街市的照片放在影片開頭？",
+      "highlight": "Would you rather I put the photos of the old market at the beginning of the film?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss437-q46",
+      "number": 46,
+      "prompt": "Since your train gets in late, would you prefer me to meet you at the station instead of at the hotel?",
+      "promptZh": "既然你乘搭的火車很晚才到站，你是否較想我在車站而非酒店跟你會合？",
+      "starter": "Since",
+      "answer": "Since your train gets in late, would you rather I met you at the station instead of at the hotel?",
+      "answerZh": "既然你乘搭的火車很晚才到站，你是否希望我改在車站跟你會合，不在酒店見面？",
+      "highlight": "Since your train gets in late, would you rather I met you at the station instead of at the hotel?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss437-q47",
+      "number": 47,
+      "prompt": "Which would you prefer? Should I book a table by the window or ask for a quiet corner near the back?",
+      "promptZh": "你較喜歡哪種安排？我應該預訂一張靠窗的桌子，還是要求在後面安靜的角落留座？",
+      "starter": "Would",
+      "answer": "Would you rather I booked a table by the window or asked for a quiet corner near the back?",
+      "answerZh": "你希望我預訂一張靠窗的桌子，還是要求在後面安靜的角落留座？",
+      "highlight": "Would you rather I booked a table by the window or asked for a quiet corner near the back?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss437-q48",
+      "number": 48,
+      "prompt": "If I left out the part of the story that explains why they moved away, would you prefer that?",
+      "promptZh": "如果我略去故事中解釋他們為甚麼搬走的部分，你會較喜歡這樣嗎？",
+      "starter": "Would",
+      "answer": "Would you rather I left out the part of the story that explains why they moved away?",
+      "answerZh": "你是否希望我略去故事中解釋他們為甚麼搬走的部分？",
+      "highlight": "Would you rather I left out the part of the story that explains why they moved away?",
+      "acceptedAnswers": [
+        "Would you rather I left out the part of the story which explains why they moved away?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss437-q49",
+      "number": 49,
+      "prompt": "Would you prefer me to look after the children here instead of taking them all the way home tonight?",
+      "promptZh": "你是否較想我今晚在這裏照顧孩子，不用大老遠送他們回家？",
+      "starter": "Would",
+      "answer": "Would you rather I looked after the children here instead of taking them all the way home tonight?",
+      "answerZh": "你是否希望我今晚在這裏照顧孩子，不用大老遠送他們回家？",
+      "highlight": "Would you rather I looked after the children here instead of taking them all the way home tonight?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss437-q50",
+      "number": 50,
+      "prompt": "If the concert finishes early, would you prefer me to ring you straight away or wait until I get home?",
+      "promptZh": "如果音樂會提早結束，你較想我馬上致電給你，還是等到回家才致電？",
+      "starter": "If",
+      "answer": "If the concert finishes early, would you rather I rang you straight away or waited until I got home?",
+      "answerZh": "如果音樂會提早結束，你希望我馬上致電給你，還是等到回家才致電？",
+      "highlight": "If the concert finishes early, would you rather I rang you straight away or waited until I got home?",
+      "acceptedAnswers": [
+        "If the concert finishes early, would you rather I rang you straight away or waited until I get home?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Would you rather I + past simple verb + other information?",
+  "example": "Would you rather I spoke to her directly?",
+  "exampleZh": "你是否希望我直接跟她談？",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss437.pdf",
+    "briefPage": 92,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "a77122e8ac70ed67a39557df8356ee89065af84e700e9eae1d7038d241f8826b",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss437.c682bc4028ab0d6dd01bcdb84de3d579.bin",
+    "bytes": 3050688,
+    "sha256": "c682bc4028ab0d6dd01bcdb84de3d579a7f6ff5564b8d03192356a0164bd63e0",
+    "ranges": {
+      "ss437-example-01": [
+        0,
+        24576,
+        "a27517cb367cc6fecb41c514cc79b96b6b070d55cb74507ce3fbc73ec339df8f"
+      ],
+      "ss437-example-02": [
+        24576,
+        24768,
+        "55f607512b6d0854ee762a1d562c1585434534452ab1fafa88ac649d476deb16"
+      ],
+      "ss437-q01:prompt": [
+        49344,
+        19200,
+        "27d175eb25cbbc67a92200384e9a24dee57028bf62b593089d305a1d41a3ac98"
+      ],
+      "ss437-q01:answer": [
+        68544,
+        19008,
+        "03296493b071f9ccf126f7cc5b19f3ae3d1dd03a98188fa63dc37e3d19275cf6"
+      ],
+      "ss437-q02:prompt": [
+        87552,
+        21504,
+        "f42efcadf8737ecc355da37bc024125515232db6710773751b402b390a76a1de"
+      ],
+      "ss437-q02:answer": [
+        109056,
+        19392,
+        "7775ca6553a686d572b1a2481bac07746e5c6510d686c1e6066b8194ddede701"
+      ],
+      "ss437-q03:prompt": [
+        128448,
+        21696,
+        "5d4509f75f5dd54f9aabee9a8a59fa851bbc086eb8ffe227a4ce88e50bb84568"
+      ],
+      "ss437-q03:answer": [
+        150144,
+        18624,
+        "9d1ad0740a01050df43ca50ee2d0b5e62e19463cdffe4e7f1e3b68daeb23cf55"
+      ],
+      "ss437-q04:prompt": [
+        168768,
+        23040,
+        "ca576fec7792576e6d99da815c92bf1cdb1d2b707bd69e4f7f11d5de9515ad10"
+      ],
+      "ss437-q04:answer": [
+        191808,
+        19968,
+        "b0255c83d6cab4a15e48b839b6e58cec5bc24668c77d1f561d3bd999fca5967f"
+      ],
+      "ss437-q05:prompt": [
+        211776,
+        20352,
+        "d80292e8578cb1adc49c38cfe59a0547c5914b4446f0845ea651a2a1e6c9d45b"
+      ],
+      "ss437-q05:answer": [
+        232128,
+        18816,
+        "4d3507542c2feb85ef16116c3f1a81034d545fedf0854b8dc9041ea091e8f270"
+      ],
+      "ss437-q06:prompt": [
+        250944,
+        21312,
+        "3729d58dae07f89fb3279cf5077d80375b313039c9f3f1935e6e8786d49606d1"
+      ],
+      "ss437-q06:answer": [
+        272256,
+        20544,
+        "914d54eb66be6b7892f3b42982641e396d6501bc92aa1cd1a375ff4ee058dbdd"
+      ],
+      "ss437-q07:prompt": [
+        292800,
+        24000,
+        "4424ed2bcf230bf796e090fce1ddd0ee154e8a1e7ace4cd4ee8ac02bda9e3111"
+      ],
+      "ss437-q07:answer": [
+        316800,
+        22272,
+        "a4b8c23aad4c3e4bc45e2b1e6914df8afa0df64da2b3f4abbf2732ac3f31dcaf"
+      ],
+      "ss437-q08:prompt": [
+        339072,
+        23424,
+        "63b9e10efc1e4fb5b64c08e2837780fc23264bb03f97892fd7d3219ab305ac92"
+      ],
+      "ss437-q08:answer": [
+        362496,
+        20352,
+        "75c2f80d324245cc61e2ee0638968b26dbf89bddbebb3de1ec31ce2613b9c5c6"
+      ],
+      "ss437-q09:prompt": [
+        382848,
+        25344,
+        "10a9648713d57a7b3c6f091100a5f89774b1c2839b6a0d895699b2625113846c"
+      ],
+      "ss437-q09:answer": [
+        408192,
+        20544,
+        "e3bb7bdaf5d14bb12994010d334d7922156baf2fd3a2bb1ff2a0b300a746ba27"
+      ],
+      "ss437-q10:prompt": [
+        428736,
+        23616,
+        "43fd3247bec359ddaaaf21002b03ca33673eb018b3d7eee3d5c9937c57465ee8"
+      ],
+      "ss437-q10:answer": [
+        452352,
+        21312,
+        "bf271093bd3b1b50e538204c5df97a4a479e1c8396ba409ca22f6c0de0ad503e"
+      ],
+      "ss437-q11:prompt": [
+        473664,
+        28608,
+        "89c47700d71f0a98ddaba07536036930fe1da93e5d28b7b19680b417c2093797"
+      ],
+      "ss437-q11:answer": [
+        502272,
+        23424,
+        "0e8cab0848b25528762f1104b147ae22bf68153477031dbb902078f99d13527e"
+      ],
+      "ss437-q12:prompt": [
+        525696,
+        20544,
+        "cda6b92fdac63e2f3fb838dc078ecc7f75b1f914a49973939c1f3d72d975b05d"
+      ],
+      "ss437-q12:answer": [
+        546240,
+        21504,
+        "c238d25aa2300d56c00aabe609d4095047b52416ce030f4cb7ddec2c8a308cfe"
+      ],
+      "ss437-q13:prompt": [
+        567744,
+        29184,
+        "284907e0d906fcfae8e9ae38b068a60b185980c729a074189267e9655cf55504"
+      ],
+      "ss437-q13:answer": [
+        596928,
+        24768,
+        "e0b6910a2b23d524a5487fef7833726f17db0f65a6bb7bcec186d4c2f9066a08"
+      ],
+      "ss437-q14:prompt": [
+        621696,
+        25728,
+        "08fa86f212bab272a3f59993f1a9675f361a241c6f0dcc6309a52e72e1788570"
+      ],
+      "ss437-q14:answer": [
+        647424,
+        23040,
+        "749013ac226c69256db6b1f4e5c1c7b5256c3ed16ca0d9cdcc40617555f4bd93"
+      ],
+      "ss437-q15:prompt": [
+        670464,
+        28608,
+        "792b9dd15161718cba3fb415252676c42376e486930c51ce60a256695ca4fa24"
+      ],
+      "ss437-q15:answer": [
+        699072,
+        22848,
+        "a94a5fa12ec2f71298339ffb45005a3d42d5faa6877ce947fdf54087c762d48c"
+      ],
+      "ss437-q16:prompt": [
+        721920,
+        23616,
+        "6f656572917591cdd5a4d5d132e9b04d5446ebd661e1fa22405a92582e3f03a6"
+      ],
+      "ss437-q16:answer": [
+        745536,
+        21120,
+        "20c2ac43deb20b81996810ff4dc18a56bc6b882039fdbf65ff0aa63ffd7fb5f7"
+      ],
+      "ss437-q17:prompt": [
+        766656,
+        24192,
+        "01761ecddcaeff61bd777590bc7d4a12193d372364fd366b71f7198465b17558"
+      ],
+      "ss437-q17:answer": [
+        790848,
+        21504,
+        "361b860252d59005a05ae655e79d98023281daf9ac3d4b5fe10f9c6113874fb3"
+      ],
+      "ss437-q18:prompt": [
+        812352,
+        28608,
+        "0d4db3c7915e33089fd95e29fa64d96994888d933ed508271643a6679c91b0ab"
+      ],
+      "ss437-q18:answer": [
+        840960,
+        23808,
+        "41db3850db344c0bf033252e4dc6b7d132b0fdc087dd855deacc20899832ce91"
+      ],
+      "ss437-q19:prompt": [
+        864768,
+        22848,
+        "a1a67f55e0c43ef658d6d68ae67e7e80e8477b1599dc4cf743a4aafe96c5f83f"
+      ],
+      "ss437-q19:answer": [
+        887616,
+        23616,
+        "9b2f0cd5f2c13af9aadf739036732a940463896ecbf23c8946180b46ba5774e2"
+      ],
+      "ss437-q20:prompt": [
+        911232,
+        26496,
+        "51b98048e5a32ac286bb07a07f048bd0eaa86e1494862461af42e039685af68d"
+      ],
+      "ss437-q20:answer": [
+        937728,
+        23616,
+        "2d3486985a1155e7119dc5e125114078413696c201d2ca6b2f49463a0d56a14d"
+      ],
+      "ss437-q21:prompt": [
+        961344,
+        23040,
+        "f0cd652b558be34ef923b865fb51ae20f88174b0df4e786a372acd63965d46ca"
+      ],
+      "ss437-q21:answer": [
+        984384,
+        22080,
+        "cc4c5a2cd9b22ecc385d29017a897b081bac5ea76bbee4b12866de629c70144e"
+      ],
+      "ss437-q22:prompt": [
+        1006464,
+        31488,
+        "91a23b62217366bdd78a0df260fabdf708412e1a33399d4dff99d3d9bf8c6379"
+      ],
+      "ss437-q22:answer": [
+        1037952,
+        25728,
+        "af1db302ff122890ea4bd5a4f27ab019d43f0693c60c724df0952faf8da2b077"
+      ],
+      "ss437-q23:prompt": [
+        1063680,
+        31296,
+        "d8df74c76566a203c96ddeaa5fc7d4b33752e927fb256964b563c545a3b99daf"
+      ],
+      "ss437-q23:answer": [
+        1094976,
+        26496,
+        "57e8d6a22c623394c92ebcc3ab3db32d6dbce8fbc2f7a8b1cf094648ab2b8217"
+      ],
+      "ss437-q24:prompt": [
+        1121472,
+        28032,
+        "717b40f5b86f93100275382a59080d16fc558f047042cac0455c61a340fccbf7"
+      ],
+      "ss437-q24:answer": [
+        1149504,
+        24960,
+        "350a8ab9dbd8a2092831c3e37bb0576c3023137176174e227bd1a430df9a248f"
+      ],
+      "ss437-q25:prompt": [
+        1174464,
+        26496,
+        "b53053bbb175011040db9c3b6712a3fd0ad27dbf8b3166dfd65952321570734a"
+      ],
+      "ss437-q25:answer": [
+        1200960,
+        25344,
+        "f4efc8285d0fc22a9a31d756510bca72e52a79527149aa2e44c063c61ae3d9c9"
+      ],
+      "ss437-q26:prompt": [
+        1226304,
+        26112,
+        "37eaf8d8e20bb5ba65673bc9e3a42130e9d66249b5388a50944d4d1abcbe5aa4"
+      ],
+      "ss437-q26:answer": [
+        1252416,
+        23424,
+        "84a7c4dabe5c2957c723baf8703b56812d105705b52a19564055d0a57f10594d"
+      ],
+      "ss437-q27:prompt": [
+        1275840,
+        38016,
+        "3c522fc54be86618f29a237bd9f392f4ebbb1a0ac09666cea7f151f5a3da501e"
+      ],
+      "ss437-q27:answer": [
+        1313856,
+        33408,
+        "c5577b02557b1b1d5d60cf5d862be7e430b1ad53579f0ac491089ae56e2c0454"
+      ],
+      "ss437-q28:prompt": [
+        1347264,
+        28224,
+        "7b8c983056d4b581712ee64720ae567c9abe6233fda96d2df58bd56e4e9d1898"
+      ],
+      "ss437-q28:answer": [
+        1375488,
+        25344,
+        "8bbf9737042349eacc950ba0159b57cc2c56b93e813e80ba4bab83d182acd68b"
+      ],
+      "ss437-q29:prompt": [
+        1400832,
+        29952,
+        "19ca0f3368dc990de81caf24b7fca35f7e6bae3172113fb2667a357f36cbc2aa"
+      ],
+      "ss437-q29:answer": [
+        1430784,
+        27456,
+        "513e353c66e8fc0503e3a6f191b0d93b20d7cd06263e1fa8d0af0105961222c9"
+      ],
+      "ss437-q30:prompt": [
+        1458240,
+        37248,
+        "d3b7c496a081f1830b99f32bcc606f97d7bfbb79d49653ba54c7a25fca7f26e7"
+      ],
+      "ss437-q30:answer": [
+        1495488,
+        33408,
+        "aa8e58e19cfb9439f1ad6139192cf41f609351109b788ed06fb541456c836134"
+      ],
+      "ss437-q31:prompt": [
+        1528896,
+        38976,
+        "83e4aa116d89fa2caea9c2cf60adcba754247cc24e5615315cb963370b7426de"
+      ],
+      "ss437-q31:answer": [
+        1567872,
+        37632,
+        "6d79ac41373244d3e1f48d7d55591e4c0c9f956cde982acab5e1b17cc1ae20ae"
+      ],
+      "ss437-q32:prompt": [
+        1605504,
+        35712,
+        "2cde3e812eef3d10becf05866fad15977be7ff0b58c664877a0c63c6bc60080e"
+      ],
+      "ss437-q32:answer": [
+        1641216,
+        30912,
+        "d4c15463e1860b09e3e82d927c9560a0b7c7c46fdc9fec160f9b45652dd129a1"
+      ],
+      "ss437-q33:prompt": [
+        1672128,
+        30528,
+        "1ea6d2c01d396ea2ae266bb7f2ed877353c908e2fe1d107e83935404285a9361"
+      ],
+      "ss437-q33:answer": [
+        1702656,
+        26496,
+        "74f712180aada4a4ab77a1148615a030e79ad911d573f136c89d1043a3d9e95a"
+      ],
+      "ss437-q34:prompt": [
+        1729152,
+        29184,
+        "8e2081d92cb439ff21ff1049b076782ac25edebc0a4bfc56d7a21dac7be788c4"
+      ],
+      "ss437-q34:answer": [
+        1758336,
+        29376,
+        "3f79df8704acd10619232e6ea50bfcfcf51c0a50094240f071c87e9fd01c64d7"
+      ],
+      "ss437-q35:prompt": [
+        1787712,
+        35328,
+        "7c8e4357e259be13a6514911cd96c20c5fd29929fd747d9114e076111e103041"
+      ],
+      "ss437-q35:answer": [
+        1823040,
+        29760,
+        "81f26bb7b0ae6dbaccf6b8a16c613ae58a2eeb0d4752a3b13836b3c4f338e639"
+      ],
+      "ss437-q36:prompt": [
+        1852800,
+        33024,
+        "63bd6a5b898f14c0e69c5104051b92d0955ad95f357f743db2ab51d02eacf316"
+      ],
+      "ss437-q36:answer": [
+        1885824,
+        28800,
+        "f543fc1745dcea426eb801843e47fdc50d6d14d3030c2aaaaec1603c6e610ad3"
+      ],
+      "ss437-q37:prompt": [
+        1914624,
+        33408,
+        "c2392a0b3ed79597dbd62ac76e8270feec3a6907d57a4ca9e13f71e38405d8fb"
+      ],
+      "ss437-q37:answer": [
+        1948032,
+        30912,
+        "b4d90a25ac558b491c2cc46c4197a03b58a9af816c2b9237dc26d33977cedc00"
+      ],
+      "ss437-q38:prompt": [
+        1978944,
+        37056,
+        "860b095b465c1563f7dc398b82ca2826cbad42d1f33b7c2f0a76fd68cb915bc3"
+      ],
+      "ss437-q38:answer": [
+        2016000,
+        31488,
+        "74cb4b0505d1a464555afb33f5689b5e44833069236b9ee43712ab9294eee69c"
+      ],
+      "ss437-q39:prompt": [
+        2047488,
+        36672,
+        "600322314bd8d94030cac26f00a68489e17f00704f2414911d42cfc8bc16193b"
+      ],
+      "ss437-q39:answer": [
+        2084160,
+        33408,
+        "7004cc2def292b529126dba6fddf21beb873cf329492098ad9f6cd9d83cb1732"
+      ],
+      "ss437-q40:prompt": [
+        2117568,
+        37248,
+        "1bad24fcd407c3da7add266f707d1e514735a456fa144b65c74e974e54a7bf13"
+      ],
+      "ss437-q40:answer": [
+        2154816,
+        34368,
+        "98451e4b8e7270903ef9a30be2115cc3a256fa1c38e8f56eccbc1cbce6d457ee"
+      ],
+      "ss437-q41:prompt": [
+        2189184,
+        41472,
+        "6ddcfd98526c51d9ffc2a32d784c24540ee19ad4e57a7a8e799f2e2c59974c94"
+      ],
+      "ss437-q41:answer": [
+        2230656,
+        43008,
+        "e199c231613eaff2b6f3b6505d8b65a1f0404fa1f3a76062f86f3ba8ccc3fed3"
+      ],
+      "ss437-q42:prompt": [
+        2273664,
+        39552,
+        "e3c139fbea9a45dd3e0c1551490ab67c7b1d10e18cf6b59158b78f5dc6a7a1bb"
+      ],
+      "ss437-q42:answer": [
+        2313216,
+        32832,
+        "8ae4d73a8c386dad874c61d75c148056d0a19ff4429bfa09b629871ee431a7bf"
+      ],
+      "ss437-q43:prompt": [
+        2346048,
+        44160,
+        "445d1c7e51d7fb53147bd9609ad1a883a40c1cfa205178478191edbc1dca599c"
+      ],
+      "ss437-q43:answer": [
+        2390208,
+        40512,
+        "2f86c516a5d35f469a924db4c33fe6cfc1b13022a6f3867400d1f972b3b664f5"
+      ],
+      "ss437-q44:prompt": [
+        2430720,
+        38976,
+        "710b86f3869e387ee33fdf9f8f88f55e32744293f882493335822b7af004473a"
+      ],
+      "ss437-q44:answer": [
+        2469696,
+        38592,
+        "bc6f7ebcede7ab9c71ada59495ebe1dcc47b378907c880bdbd67390f98aee2bc"
+      ],
+      "ss437-q45:prompt": [
+        2508288,
+        42048,
+        "562124c6816dcb4465eee240bcc4052bdfbb01eade814d3f3165d04707abf414"
+      ],
+      "ss437-q45:answer": [
+        2550336,
+        37632,
+        "6af8a8eeecefecef1386f4a0559890783bd208c8cde06a5d8ca6d099f6b6f747"
+      ],
+      "ss437-q46:prompt": [
+        2587968,
+        47232,
+        "5bbb18f2916d6a6efdba1953a6bbe387bed6db10704401b9fb6a6b641ab945a9"
+      ],
+      "ss437-q46:answer": [
+        2635200,
+        45888,
+        "a5a9c46a7b5a34b265c109a69c603a10791e870e833145477d9cd02913b2bf40"
+      ],
+      "ss437-q47:prompt": [
+        2681088,
+        48384,
+        "d2a64ee19271575e29d51a2a469c8eb065219a58dcf1827dec5adf347328b750"
+      ],
+      "ss437-q47:answer": [
+        2729472,
+        43584,
+        "a3fd2a387797de7500b8c0b9298679e072c3e5bda4b8f17ca32a4a7fd3be3b94"
+      ],
+      "ss437-q48:prompt": [
+        2773056,
+        45696,
+        "6a7de721d051e026677386732b7ef7fc61a0baab5494e9435e64ecc226714c0a"
+      ],
+      "ss437-q48:answer": [
+        2818752,
+        40512,
+        "8b8397d728489da221db49be761cd234fbaa550fc0a9678c04c4bf299c531988"
+      ],
+      "ss437-q49:prompt": [
+        2859264,
+        46656,
+        "81db6d8866fb36758b17cf6c2697bb10a335b85eb3f0e9842aecdfc13a577b57"
+      ],
+      "ss437-q49:answer": [
+        2905920,
+        45312,
+        "3f1defd25da4af9ce63f76f9393e851c10ff8da090c7b128448d0d779164c6b2"
+      ],
+      "ss437-q50:prompt": [
+        2951232,
+        49728,
+        "73666eda32c2a216eada1ee6969a2fb5aea14a17e78d9847ba3c7c5fc4652fe0"
+      ],
+      "ss437-q50:answer": [
+        3000960,
+        49728,
+        "c4ea0cdd74f06e5f55d72718c94ebd384d3b14dc4d073d1fba422732bfc7b4dc"
+      ]
+    }
+  }
+}

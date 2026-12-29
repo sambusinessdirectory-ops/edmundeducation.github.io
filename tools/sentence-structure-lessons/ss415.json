@@ -1,0 +1,1788 @@
+{
+  "id": "ss415",
+  "order": 415,
+  "slug": "to-call-x-y-is-to",
+  "title": "「To call X Y is to …」說明某種稱呼或評價的含意",
+  "titleZh": "「To call X Y is to …」說明某種稱呼或評價的含意",
+  "titleEn": "Using “To call X Y is to …” to explain what a label implies",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss415-formula-01",
+      "formula": "To call + object + adjective + is to + base verb + other information.",
+      "labelEn": "Explaining what an adjective implies",
+      "labelZh": "說明用某個形容詞評價人或事物的含意"
+    },
+    {
+      "id": "ss415-formula-02",
+      "formula": "To call + object + noun phrase + is to + base verb + other information.",
+      "labelEn": "Explaining what a name or label implies",
+      "labelZh": "說明給予某個稱號或說法的含意"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss415-example-01",
+      "en": "To call the process transparent is to ignore how many decisions were made in private.",
+      "zh": "說這個過程公開透明，就是忽略了當中有多少決定是私下作出的。",
+      "highlight": "To call the process transparent is to ignore"
+    },
+    {
+      "id": "ss415-example-02",
+      "en": "To call her a beginner is to overlook her years on the stage.",
+      "zh": "稱她為初學者，就是忽略了她多年的舞台經驗。",
+      "highlight": "To call her a beginner is to overlook"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss415-benefit-01",
+      "zh": "評論一個用詞時，除了說自己不同意，還可以指出這個詞漏了甚麼。第二個例句點出她多年的舞台經驗，讓讀者自行判斷「初學者」是否合適。",
+      "en": "When you question a label, you can identify what it leaves out. The second example points to her years on stage. Readers can judge for themselves whether “a beginner” is a fair description.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss415-benefit-02",
+      "zh": "一個稱號可能牽涉別人的貢獻。例如「To call Sam the sole author is to overlook Kim’s contribution.」指出若把阿森稱為唯一作者，便忽略了阿金的貢獻。",
+      "en": "A label can affect whose work gets recognised. “To call Sam the sole author is to overlook Kim’s contribution” explains whose work the label leaves out.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss415-benefit-03",
+      "zh": "解釋稱號時，也可以指出它包含的責任。例如稱某人為領袖，可能表示你承認他有帶領團隊的責任。第二個 to 後面的動詞可以說明你對這個稱號的理解。",
+      "en": "A title may carry duties. Calling someone a leader may mean recognising a responsibility to guide the team. The verb after the second “to” lets you explain your understanding of the title.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss415-benefit-04",
+      "zh": "寫議論文時，前後兩個 to 短語各有作用。前半句引出要討論的字眼，後半句交代理由。讀者可以在同一句內把評價和你提出的證據連起來。",
+      "en": "In an argument, give the two “to” phrases separate jobs. The first introduces the wording under discussion. The second can explain your objection. Readers can connect the description with your evidence in a single sentence.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss415-rule-01",
+      "zh": "第一個 to 後用動詞原形 call。先寫被評價的人或事物，再寫評語。例如「call the plan risky」中，the plan 是被評價的事物，risky 是評語。兩者之間不用 as 或 is。",
+      "en": "Use the base verb “call” after the first “to”. Name the person or thing first and give the description next. In “call the plan risky”, the plan receives the description “risky”. Do not put “as” or “is” between them.",
+      "examples": [
+        "To call the plan risky is to admit that it could fail."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss415-rule-02",
+      "zh": "若評語只是形容詞，前面不用 a 或 an。若用單數可數名詞作稱號，要保留原有的冠詞。比較「call Amy brave」和「call Amy a hero」。若稱號是複數，就不用 a 或 an。",
+      "en": "Use a bare adjective without “a” or “an”. Keep the article in a label containing a singular countable noun. Compare “call Amy brave” with “call Amy a hero”. Plural labels do not take “a” or “an”.",
+      "examples": [
+        "call them honest",
+        "call them honest people"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss415-rule-03",
+      "zh": "原句用「describe X as Y」或「refer to X as Y」時，改成「call X Y」。原句若說「say that X is Y」，要把 X 變成 call 的受詞。留意 he 變成 him，she 變成 her，they 變成 them。",
+      "en": "Change “describe X as Y” or “refer to X as Y” to “call X Y”. With “say that X is Y”, make X the object of “call”. Change “he” to “him”, “she” to “her” and “they” to “them”.",
+      "examples": [
+        "Saying that they are lazy means ignoring their work at home.",
+        "To call them lazy is to ignore their work at home."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss415-rule-04",
+      "zh": "句首整個「To call X Y」指作出這項評價的行為，所以用單數 is。即使受詞是複數，也不要把 is 改為 are。第二個 to 後面仍用動詞原形。",
+      "en": "“To call X Y” names the single act of making that judgement. Use “is” even when the object is plural. Put another base verb after the second “to”.",
+      "examples": [
+        "To call these chairs identical is to miss the difference in height."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss415-rule-05",
+      "zh": "原句用 means 或「is the same as」連接兩個動詞 -ing 短語時，把後面的動詞還原。例如「means denying」改為「is to deny」。若原句用「If you call …, you …」，兩處的 you 都泛指作出評價的人，改寫時不用重複。",
+      "en": "After “means” or “is the same as”, change the -ing form to a base verb. For example, “means denying” becomes “is to deny”. In “If you call …, you …”, both uses of “you” refer to anyone making that judgement. Leave them out of the rewrite.",
+      "examples": [
+        "If you call the job simple, you underestimate the skill it takes.",
+        "To call the job simple is to underestimate the skill it takes."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss415-rule-06",
+      "zh": "原句如有兩句，留意第二句的 That 或 This 指上文作出的評價。若以「What does it mean」發問，把問題中的評價放在前半句，再用答話的內容完成後半句。",
+      "en": "In a pair of statements, “That” or “This” in the second refers to the description just given. For a question beginning “What does it mean”, give the description first. Use the reply to complete the second half.",
+      "examples": [
+        "What does it mean to call him a partner? It means accepting his right to vote.",
+        "To call him a partner is to accept his right to vote."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss415-rule-07",
+      "zh": "若後半句有否定詞，注意它修飾哪個動作。「is to deny that」表示否認後面的說法，「is to admit that … did not …」則表示承認某件事沒有發生。不要改變這個分別。",
+      "en": "Check which action a negative belongs to. “Is to deny that” rejects a claim. “Is to admit that … did not …” accepts that something did not happen. Keep the scope of the negative.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss415-rule-08",
+      "zh": "若句首用「By calling」或「By describing」，改寫時把 by 省去，轉用「To call」。原句有兩個並列動作時，兩個動詞可以共用第二個 to。",
+      "en": "Replace “By calling” or “By describing” with “To call” and adjust the description. When two actions follow, their verbs can share the second “to”.",
+      "examples": [
+        "To call the plan safe is to trust the figures and accept the risks."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss415-rule-09",
+      "zh": "本課的 is to 說明評價本身代表甚麼。若原句只是說某人打算用一個稱號來取悅別人，那是目的，意思便不同。",
+      "en": "Here “is to” explains what the description itself amounts to. Calling someone a name in order to please them would describe a purpose, a different relationship.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「To call X Y is to …」把每題改寫成一句，先寫出誰或甚麼受到哪種評價，然後說明這種評價的含意。保留評語、事實和原有的語氣。",
+      "若原句先交代評價的含意，請把評價移到前面。兩句或一問一答都要合併。題目中的 you 泛指作出評價的人。保留句首交代觀點的「For …」及後半句中引出事實或說法的 that。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence with “To call X Y is to …”. Give the person or thing and the description first. Then state what that description implies. Keep the wording of the description, the facts and the force of the original.",
+      "If the source gives the implication first, move the description to the front. Combine two statements or a question and reply. Treat “you” as anyone making the judgement. Keep an opening “For …” that identifies a viewpoint and any “that” introducing a fact or claim in the explanation.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss415-q01",
+      "number": 1,
+      "prompt": "Calling him rude means insulting him.",
+      "promptZh": "說他無禮就等於侮辱他。",
+      "starter": "To",
+      "answer": "To call him rude is to insult him.",
+      "answerZh": "說他無禮就是侮辱他。",
+      "highlight": "To call him rude is to insult him.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q02",
+      "number": 2,
+      "prompt": "Describing Sue as clever means praising her.",
+      "promptZh": "形容蘇聰明就是在表揚她。",
+      "starter": "To",
+      "answer": "To call Sue clever is to praise her.",
+      "answerZh": "說蘇聰明就是在表揚她。",
+      "highlight": "To call Sue clever is to praise her.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q03",
+      "number": 3,
+      "prompt": "If you call it cheap, you ignore the cost of repairs.",
+      "promptZh": "若你說它便宜，便忽略了維修費。",
+      "starter": "To",
+      "answer": "To call it cheap is to ignore the cost of repairs.",
+      "answerZh": "說它便宜就是忽略了維修費。",
+      "highlight": "To call it cheap is to ignore the cost of repairs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q04",
+      "number": 4,
+      "prompt": "Calling him a star is the same as praising him.",
+      "promptZh": "稱他為明星等於讚揚他。",
+      "starter": "To",
+      "answer": "To call him a star is to praise him.",
+      "answerZh": "稱他為明星就是在讚揚他。",
+      "highlight": "To call him a star is to praise him.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q05",
+      "number": 5,
+      "prompt": "Saying that she is slow means overlooking how carefully she works.",
+      "promptZh": "說她做事慢就等於忽略了她做事細心。",
+      "starter": "To",
+      "answer": "To call her slow is to overlook how carefully she works.",
+      "answerZh": "說她動作慢就是忽略了她做事細心。",
+      "highlight": "To call her slow is to overlook how carefully she works.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q06",
+      "number": 6,
+      "prompt": "Calling the plan perfect means ignoring its faults.",
+      "promptZh": "說計劃完美就等於忽略了當中的缺點。",
+      "starter": "To",
+      "answer": "To call the plan perfect is to ignore its faults.",
+      "answerZh": "說計劃完美就是忽略了它的缺點。",
+      "highlight": "To call the plan perfect is to ignore its faults.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q07",
+      "number": 7,
+      "prompt": "What does it mean to call her a friend? It means trusting her.",
+      "promptZh": "稱她為朋友是甚麼意思？就是信任她。",
+      "starter": "To",
+      "answer": "To call her a friend is to trust her.",
+      "answerZh": "稱她為朋友就是信任她。",
+      "highlight": "To call her a friend is to trust her.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q08",
+      "number": 8,
+      "prompt": "If you call the wait short, you ignore the first hour.",
+      "promptZh": "若你說等候時間短，便忽略了頭一小時。",
+      "starter": "To",
+      "answer": "To call the wait short is to ignore the first hour.",
+      "answerZh": "說等候時間短就是忽略了頭一小時。",
+      "highlight": "To call the wait short is to ignore the first hour.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q09",
+      "number": 9,
+      "prompt": "Describing the work as easy means overlooking all the fine details.",
+      "promptZh": "形容這項工作容易就等於忽略了當中種種細節。",
+      "starter": "To",
+      "answer": "To call the work easy is to overlook all the fine details.",
+      "answerZh": "說這項工作容易就是忽略了當中種種細節。",
+      "highlight": "To call the work easy is to overlook all the fine details.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q10",
+      "number": 10,
+      "prompt": "Calling them winners is the same as recognising their success.",
+      "promptZh": "稱他們為勝利者等於肯定他們的成就。",
+      "starter": "To",
+      "answer": "To call them winners is to recognise their success.",
+      "answerZh": "稱他們為勝利者就是肯定他們的成就。",
+      "highlight": "To call them winners is to recognise their success.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q11",
+      "number": 11,
+      "prompt": "Saying that the film is dull means ignoring its funny moments.",
+      "promptZh": "說這部電影沉悶就等於忽略了其中有趣的片段。",
+      "starter": "To",
+      "answer": "To call the film dull is to ignore its funny moments.",
+      "answerZh": "說這部電影沉悶就是忽略了當中有趣的片段。",
+      "highlight": "To call the film dull is to ignore its funny moments.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q12",
+      "number": 12,
+      "prompt": "You call Jo a genius. That means overlooking her hard work.",
+      "promptZh": "你稱祖兒為天才。這就等於忽略了她的努力。",
+      "starter": "To",
+      "answer": "To call Jo a genius is to overlook her hard work.",
+      "answerZh": "稱祖兒為天才就是忽略了她的努力。",
+      "highlight": "To call Jo a genius is to overlook her hard work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q13",
+      "number": 13,
+      "prompt": "If you call the win lucky, you dismiss months of practice.",
+      "promptZh": "若你說這次只是僥倖勝出，便抹煞了多月的練習。",
+      "starter": "To",
+      "answer": "To call the win lucky is to dismiss months of practice.",
+      "answerZh": "說這次靠運氣勝出就是抹煞了多月的練習。",
+      "highlight": "To call the win lucky is to dismiss months of practice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss415-q14",
+      "number": 14,
+      "prompt": "Referring to Ben as a volunteer means saying that he works without pay.",
+      "promptZh": "稱阿賓為義工就等於說他工作不收報酬。",
+      "starter": "To",
+      "answer": "To call Ben a volunteer is to say that he works without pay.",
+      "answerZh": "稱阿賓為義工就是說他無償工作。",
+      "highlight": "To call Ben a volunteer is to say that he works without pay.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q15",
+      "number": 15,
+      "prompt": "What does it mean to call the report complete? It means overlooking a missing page.",
+      "promptZh": "說報告完整代表甚麼？就是忽略了當中缺了一頁。",
+      "starter": "To",
+      "answer": "To call the report complete is to overlook a missing page.",
+      "answerZh": "說報告完整就是忽略了當中缺了一頁。",
+      "highlight": "To call the report complete is to overlook a missing page.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q16",
+      "number": 16,
+      "prompt": "Calling the book a failure is the same as ignoring its young readers.",
+      "promptZh": "說這本書是失敗之作等於忽略了它的年輕讀者。",
+      "starter": "To",
+      "answer": "To call the book a failure is to ignore its young readers.",
+      "answerZh": "說這本書是失敗之作就是忽略了它的年輕讀者。",
+      "highlight": "To call the book a failure is to ignore its young readers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q17",
+      "number": 17,
+      "prompt": "Saying that they are weak means forgetting how well they defended.",
+      "promptZh": "說他們實力弱就等於忘了他們防守得多好。",
+      "starter": "To",
+      "answer": "To call them weak is to forget how well they defended.",
+      "answerZh": "說他們弱就是忘了他們防守得多好。",
+      "highlight": "To call them weak is to forget how well they defended.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q18",
+      "number": 18,
+      "prompt": "If you call Tom careless, you forget who checked every bag.",
+      "promptZh": "若你說湯姆粗心，便忘了是誰逐一檢查每個袋子。",
+      "starter": "To",
+      "answer": "To call Tom careless is to forget who checked every bag.",
+      "answerZh": "說湯姆粗心就是忘了是誰逐一檢查每個袋子。",
+      "highlight": "To call Tom careless is to forget who checked every bag.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q19",
+      "number": 19,
+      "prompt": "Describing the group as a club means missing its wider purpose.",
+      "promptZh": "把這個團體形容為學會就等於忽略了它更廣泛的宗旨。",
+      "starter": "To",
+      "answer": "To call the group a club is to miss its wider purpose.",
+      "answerZh": "稱這個團體為學會就是忽略了它更廣泛的宗旨。",
+      "highlight": "To call the group a club is to miss its wider purpose.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q20",
+      "number": 20,
+      "prompt": "Calling the tickets free means ignoring the booking fee.",
+      "promptZh": "說門票免費就等於忽略了訂票費。",
+      "starter": "To",
+      "answer": "To call the tickets free is to ignore the booking fee.",
+      "answerZh": "說門票免費就是忽略了訂票費。",
+      "highlight": "To call the tickets free is to ignore the booking fee.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q21",
+      "number": 21,
+      "prompt": "By calling the library empty, you overlook the children upstairs.",
+      "promptZh": "你說圖書館空無一人，就忽略了樓上的孩子。",
+      "starter": "To",
+      "answer": "To call the library empty is to overlook the children upstairs.",
+      "answerZh": "說圖書館空無一人就是忽略了樓上的孩子。",
+      "highlight": "To call the library empty is to overlook the children upstairs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q22",
+      "number": 22,
+      "prompt": "For me, describing his work as original means praising his imagination.",
+      "promptZh": "對我來說，形容他的作品有創意就等於讚賞他的想像力。",
+      "starter": "For",
+      "answer": "For me, to call his work original is to praise his imagination.",
+      "answerZh": "對我來說，稱讚他的作品有創意就是讚賞他的想像力。",
+      "highlight": "For me, to call his work original is to praise his imagination.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q23",
+      "number": 23,
+      "prompt": "You forget how many people lived there if you call the house spacious.",
+      "promptZh": "如果你說這幢房子寬敞，就忘了當年有多少人住在裏面。",
+      "starter": "To",
+      "answer": "To call the house spacious is to forget how many people lived there.",
+      "answerZh": "說這幢房子寬敞就是忘了當年有多少人住在裏面。",
+      "highlight": "To call the house spacious is to forget how many people lived there.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q24",
+      "number": 24,
+      "prompt": "What does it mean to call this route direct? It means ignoring the long walk at the end.",
+      "promptZh": "說這條路線直達目的地是甚麼意思？就是忽略了最後一段很長的步行路程。",
+      "starter": "To",
+      "answer": "To call this route direct is to ignore the long walk at the end.",
+      "answerZh": "說這條路線直達目的地就是忽略了最後還要步行一段很長的路。",
+      "highlight": "To call this route direct is to ignore the long walk at the end.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q25",
+      "number": 25,
+      "prompt": "Referring to her as an assistant means understating her role in the project.",
+      "promptZh": "把她稱為助理，就等於淡化了她在這個項目中所起的作用。",
+      "starter": "To",
+      "answer": "To call her an assistant is to understate her role in the project.",
+      "answerZh": "稱她為助理，就是淡化了她在這個項目中所起的作用。",
+      "highlight": "To call her an assistant is to understate her role in the project.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q26",
+      "number": 26,
+      "prompt": "Saying that the school is old-fashioned means ignoring the changes it has made.",
+      "promptZh": "說學校守舊等於忽略了校方已作出的改變。",
+      "starter": "To",
+      "answer": "To call the school old-fashioned is to ignore the changes it has made.",
+      "answerZh": "說學校守舊就是忽略了校方已作出的改變。",
+      "highlight": "To call the school old-fashioned is to ignore the changes it has made.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss415-q27",
+      "number": 27,
+      "prompt": "For the captain, calling the draw a success is the same as setting the bar too low.",
+      "promptZh": "在隊長看來，把和局稱為成功等於把標準定得太低。",
+      "starter": "For",
+      "answer": "For the captain, to call the draw a success is to set the bar too low.",
+      "answerZh": "對隊長來說，把和局視為成功就是把標準定得太低。",
+      "highlight": "For the captain, to call the draw a success is to set the bar too low.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q28",
+      "number": 28,
+      "prompt": "You describe the twins as alike. This means focusing on their looks alone.",
+      "promptZh": "你形容這對雙胞胎很相似。這就等於只看他們的外表。",
+      "starter": "To",
+      "answer": "To call the twins alike is to focus on their looks alone.",
+      "answerZh": "說這對雙胞胎很相似就是只看他們的外表。",
+      "highlight": "To call the twins alike is to focus on their looks alone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q29",
+      "number": 29,
+      "prompt": "By calling the last train late, you admit that it did not arrive on time.",
+      "promptZh": "你說尾班車誤點，就承認了它沒有準時到站。",
+      "starter": "To",
+      "answer": "To call the last train late is to admit that it did not arrive on time.",
+      "answerZh": "說尾班車誤點就是承認它沒有準時到站。",
+      "highlight": "To call the last train late is to admit that it did not arrive on time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q30",
+      "number": 30,
+      "prompt": "You ignore how frightened the children were if you refer to the incident as a joke.",
+      "promptZh": "如果你把這件事說成笑話，就忽略了孩子們當時有多害怕。",
+      "starter": "To",
+      "answer": "To call the incident a joke is to ignore how frightened the children were.",
+      "answerZh": "把這件事說成笑話就是忽略了孩子們當時有多害怕。",
+      "highlight": "To call the incident a joke is to ignore how frightened the children were.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q31",
+      "number": 31,
+      "prompt": "If you describe the shop as locally owned, you suggest that it belongs to someone in the area.",
+      "promptZh": "若你說這間店由本地人擁有，便暗示店主是區內人士。",
+      "starter": "To",
+      "answer": "To call the shop locally owned is to suggest that it belongs to someone in the area.",
+      "answerZh": "說這間店由本地人擁有，就是暗示店主是區內人士。",
+      "highlight": "To call the shop locally owned is to suggest that it belongs to someone in the area.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q32",
+      "number": 32,
+      "prompt": "Saying that she is the organiser means giving her credit for work we all did.",
+      "promptZh": "說她是籌辦人，就等於把大家共同努力的成果歸功於她。",
+      "starter": "To",
+      "answer": "To call her the organiser is to give her credit for work we all did.",
+      "answerZh": "稱她為籌辦人就是把大家共同努力的成果歸功於她。",
+      "highlight": "To call her the organiser is to give her credit for work we all did.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q33",
+      "number": 33,
+      "prompt": "You assume that every family can pay the deposit if you call the new flats affordable.",
+      "promptZh": "若你說這些新單位價格相宜，就是假設每個家庭都付得起首期。",
+      "starter": "To",
+      "answer": "To call the new flats affordable is to assume that every family can pay the deposit.",
+      "answerZh": "說這些新單位價格相宜就是假設每個家庭都付得起首期。",
+      "highlight": "To call the new flats affordable is to assume that every family can pay the deposit.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q34",
+      "number": 34,
+      "prompt": "For the parents, describing the change as minor is the same as overlooking the extra hour of travel each day.",
+      "promptZh": "家長認為，形容這項改動影響輕微等於忽略了每天要多花一小時在路上。",
+      "starter": "For",
+      "answer": "For the parents, to call the change minor is to overlook the extra hour of travel each day.",
+      "answerZh": "對家長來說，說這項改動影響輕微就是忽略了每天要多花一小時在路上。",
+      "highlight": "For the parents, to call the change minor is to overlook the extra hour of travel each day.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q35",
+      "number": 35,
+      "prompt": "Calling the plan final means suggesting that nobody can change it now.",
+      "promptZh": "說計劃已定案就等於暗示現在誰也不能修改它。",
+      "starter": "To",
+      "answer": "To call the plan final is to suggest that nobody can change it now.",
+      "answerZh": "說計劃已經定案，就是暗示現在誰也不能修改它。",
+      "highlight": "To call the plan final is to suggest that nobody can change it now.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q36",
+      "number": 36,
+      "prompt": "By referring to these visitors as tourists, you forget that some have come to work.",
+      "promptZh": "你把這些訪客稱為遊客，就忘了當中有些人是來工作的。",
+      "starter": "To",
+      "answer": "To call these visitors tourists is to forget that some have come to work.",
+      "answerZh": "稱這些訪客為遊客就是忘了當中有些人是來工作的。",
+      "highlight": "To call these visitors tourists is to forget that some have come to work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q37",
+      "number": 37,
+      "prompt": "What does it mean to describe the map as accurate? It means overlooking the roads that are no longer there.",
+      "promptZh": "形容地圖準確有甚麼含意？就是忽略了圖中有些道路已經不存在。",
+      "starter": "To",
+      "answer": "To call the map accurate is to overlook the roads that are no longer there.",
+      "answerZh": "說地圖準確就是忽略了圖中有些道路已經不存在。",
+      "highlight": "To call the map accurate is to overlook the roads that are no longer there.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q38",
+      "number": 38,
+      "prompt": "You refer to the theatre as a luxury. That means denying its value to local schools.",
+      "promptZh": "你稱劇院為奢侈品。這就等於否定它對區內學校的價值。",
+      "starter": "To",
+      "answer": "To call the theatre a luxury is to deny its value to local schools.",
+      "answerZh": "稱劇院為奢侈品就是否定它對區內學校的價值。",
+      "highlight": "To call the theatre a luxury is to deny its value to local schools.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q39",
+      "number": 39,
+      "prompt": "For our editor, saying that a word is familiar means assuming that most readers know it.",
+      "promptZh": "我們的編輯認為，說一個字為人熟悉就等於假設大部分讀者都認識它。",
+      "starter": "For",
+      "answer": "For our editor, to call a word familiar is to assume that most readers know it.",
+      "answerZh": "對我們的編輯來說，說一個字為人熟悉，就是假設大部分讀者都認識它。",
+      "highlight": "For our editor, to call a word familiar is to assume that most readers know it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss415-q40",
+      "number": 40,
+      "prompt": "Describing the results as surprising means admitting that we expected something different.",
+      "promptZh": "形容結果出乎意料，就等於承認我們原先有不同的預期。",
+      "starter": "To",
+      "answer": "To call the results surprising is to admit that we expected something different.",
+      "answerZh": "說結果出乎意料就是承認我們原先有不同的預期。",
+      "highlight": "To call the results surprising is to admit that we expected something different.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss415-q41",
+      "number": 41,
+      "prompt": "You ignore the steps at the only entrance if you describe the event as open to everyone.",
+      "promptZh": "若你形容這項活動人人都可參加，便忽略了唯一入口處的梯級。",
+      "starter": "To",
+      "answer": "To call the event open to everyone is to ignore the steps at the only entrance.",
+      "answerZh": "說這項活動人人都可參加就是忽略了唯一入口處的梯級。",
+      "highlight": "To call the event open to everyone is to ignore the steps at the only entrance.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss415-q42",
+      "number": 42,
+      "prompt": "Saying that they are self-taught means overlooking the lessons they took at music school.",
+      "promptZh": "說他們是自學成才，就等於忽略了他們曾在音樂學校上課。",
+      "starter": "To",
+      "answer": "To call them self-taught is to overlook the lessons they took at music school.",
+      "answerZh": "說他們是自學成才，就是忽略了他們曾在音樂學校上課。",
+      "highlight": "To call them self-taught is to overlook the lessons they took at music school.",
+      "acceptedAnswers": [
+        "To call them self-taught is to overlook the lessons that they took at music school.",
+        "To call them self-taught is to overlook the lessons which they took at music school."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss415-q43",
+      "number": 43,
+      "prompt": "If you call her decision sudden, you suggest that she had not thought about it beforehand.",
+      "promptZh": "如果你說她的決定來得突然，便暗示她事前沒有考慮過。",
+      "starter": "To",
+      "answer": "To call her decision sudden is to suggest that she had not thought about it beforehand.",
+      "answerZh": "說她的決定來得突然就是暗示她事前沒有考慮過。",
+      "highlight": "To call her decision sudden is to suggest that she had not thought about it beforehand.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss415-q44",
+      "number": 44,
+      "prompt": "For us, referring to the performance as a failure means judging it by ticket sales alone.",
+      "promptZh": "我們認為，把這場演出說成失敗之作等於只看售票數字來評價它。",
+      "starter": "For",
+      "answer": "For us, to call the performance a failure is to judge it by ticket sales alone.",
+      "answerZh": "對我們來說，稱這場演出為失敗之作就是單憑售票數字作出評價。",
+      "highlight": "For us, to call the performance a failure is to judge it by ticket sales alone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss415-q45",
+      "number": 45,
+      "prompt": "By describing the new rule as fair, you assume that every child has a quiet place to study.",
+      "promptZh": "你把新規則形容為公平，就假設了每個孩子都有安靜的地方溫習。",
+      "starter": "To",
+      "answer": "To call the new rule fair is to assume that every child has a quiet place to study.",
+      "answerZh": "說新規則公平就是假設每個孩子都有安靜的地方溫習。",
+      "highlight": "To call the new rule fair is to assume that every child has a quiet place to study.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss415-q46",
+      "number": 46,
+      "prompt": "You call him the only reason for the win. This means overlooking the two saves made by the keeper.",
+      "promptZh": "你說球隊全靠他才勝出。這就等於忽略了守門員兩次救球的功勞。",
+      "starter": "To",
+      "answer": "To call him the only reason for the win is to overlook the two saves made by the keeper.",
+      "answerZh": "說他是球隊取勝的唯一原因就是忽略了守門員兩次救球的功勞。",
+      "highlight": "To call him the only reason for the win is to overlook the two saves made by the keeper.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss415-q47",
+      "number": 47,
+      "prompt": "What does it mean to call the agreement binding? It means saying that neither side can simply walk away from it.",
+      "promptZh": "說協議具有約束力是甚麼意思？就是說任何一方都不能隨意退出。",
+      "starter": "To",
+      "answer": "To call the agreement binding is to say that neither side can simply walk away from it.",
+      "answerZh": "說協議具有約束力就是說任何一方都不能隨意退出。",
+      "highlight": "To call the agreement binding is to say that neither side can simply walk away from it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss415-q48",
+      "number": 48,
+      "prompt": "You forget that some patients had to take a day off work if you refer to the wait as a minor problem.",
+      "promptZh": "若你把輪候說成小問題，便忘了有些病人要請一天假。",
+      "starter": "To",
+      "answer": "To call the wait a minor problem is to forget that some patients had to take a day off work.",
+      "answerZh": "說輪候只是一個小問題就是忘了有些病人要請一天假。",
+      "highlight": "To call the wait a minor problem is to forget that some patients had to take a day off work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss415-q49",
+      "number": 49,
+      "prompt": "For the villagers, saying that the field is unused is the same as ignoring the children who play there after school.",
+      "promptZh": "對村民來說，說這塊空地沒有人用等於忽略了放學後在那裏玩耍的孩子。",
+      "starter": "For",
+      "answer": "For the villagers, to call the field unused is to ignore the children who play there after school.",
+      "answerZh": "對村民而言，說這塊空地沒有人使用就是忽略了放學後在那裏玩耍的孩子。",
+      "highlight": "For the villagers, to call the field unused is to ignore the children who play there after school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss415-q50",
+      "number": 50,
+      "prompt": "If you call the project a success, you count the trees planted and ignore how few of them survived.",
+      "promptZh": "若你說這個項目成功，便只計算種下的樹木數目，忽略了只有少數樹木存活下來。",
+      "starter": "To",
+      "answer": "To call the project a success is to count the trees planted and ignore how few of them survived.",
+      "answerZh": "說這個項目成功，就是只計算種了多少棵樹，卻忽略了只有少數樹木存活下來。",
+      "highlight": "To call the project a success is to count the trees planted and ignore how few of them survived.",
+      "acceptedAnswers": [
+        "To call the project a success is to count the trees planted and to ignore how few of them survived.",
+        "To call the project a success is to count the trees that were planted and ignore how few of them survived.",
+        "To call the project a success is to count the trees that were planted and to ignore how few of them survived."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    }
+  ],
+  "formula": "To call + object + adjective + is to + base verb + other information.",
+  "example": "To call the process transparent is to ignore how many decisions were made in private.",
+  "exampleZh": "說這個過程公開透明，就是忽略了當中有多少決定是私下作出的。",
+  "source": {
+    "pageCount": 16,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "answerPages": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "file": "ss415.pdf",
+    "briefPage": 70,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "d56dbbad7dcff59f1920515fef0dd2ea7bb04140bd4d01b884ff6e753caed76c",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss415.fa07cf57936bfdf00cf7a3f965f6b449.bin",
+    "bytes": 3838656,
+    "sha256": "fa07cf57936bfdf00cf7a3f965f6b44956a9321e8b9523539670615229795df0",
+    "ranges": {
+      "ss415-example-01": [
+        0,
+        44928,
+        "117f04bb4711358c10e8b7ddcaaeb7b08c648c03c852c297064eb5b6cde019f7"
+      ],
+      "ss415-example-02": [
+        44928,
+        33600,
+        "38b703828c49fe136488d507dbc5c9d9040359b8eb4c4153623aeb8d047cdc75"
+      ],
+      "ss415-q01:prompt": [
+        78528,
+        24576,
+        "80196630473791dbecffc36f6a03bbe0098deb8e29cf658277cf7988a3675957"
+      ],
+      "ss415-q01:answer": [
+        103104,
+        23424,
+        "241ea54b8d3eca546ab54e58a7e84816ccddd9f01cc94e073d9020bd6fddfd09"
+      ],
+      "ss415-q02:prompt": [
+        126528,
+        25152,
+        "3201ce4a9e0c807d1b94e095833f2c6c636fec7e5bb377826d38150be72e096e"
+      ],
+      "ss415-q02:answer": [
+        151680,
+        23040,
+        "2d49b16d54f8d454e0ced6310105c63d58e8ec72aa2dafea643cbb6448177c22"
+      ],
+      "ss415-q03:prompt": [
+        174720,
+        28224,
+        "6043b30c949b68452ca7a7ee5ab2a0e43167f617b84528d434e2d6c00cb554e2"
+      ],
+      "ss415-q03:answer": [
+        202944,
+        28800,
+        "46b32b3ef8d29466a763ff2b30a90547163b366e9489a212d9da8911a4b21780"
+      ],
+      "ss415-q04:prompt": [
+        231744,
+        26688,
+        "7ecaad5133fd55f048818e368bcc46fe18279c13e7cc0330bf7ec626a257cbe8"
+      ],
+      "ss415-q04:answer": [
+        258432,
+        23424,
+        "c42d03fa73293bd15ca197f457160d38cd4fe6006db0a8d66a552fc833536e82"
+      ],
+      "ss415-q05:prompt": [
+        281856,
+        33024,
+        "e1a8ba801d50167c43159d016f5eacf31cbdfebc8577ee34bdca571adaa9f56f"
+      ],
+      "ss415-q05:answer": [
+        314880,
+        31680,
+        "47b749b6e61b67a6d4e4e612783eef9f6d9357fe821d75656dfce2b881fffe42"
+      ],
+      "ss415-q06:prompt": [
+        346560,
+        29184,
+        "92200b8cd635f3821efb92087656dfff9db7d7dbcb98a769fe53c480c1e4fafb"
+      ],
+      "ss415-q06:answer": [
+        375744,
+        29376,
+        "c1f28c727d529ee568bc9f8b4b0197be840d868e4717d392db2f3508d49a0ab1"
+      ],
+      "ss415-q07:prompt": [
+        405120,
+        31872,
+        "b162a9635fe557d8481d346b287fbdf5d75b9c186ea4ffb7439156e6aafe8ea9"
+      ],
+      "ss415-q07:answer": [
+        436992,
+        23424,
+        "a89219b93fd260b4e0ff4bd67f9e16458639d2de0a806d38e39fc7e54cc07700"
+      ],
+      "ss415-q08:prompt": [
+        460416,
+        28224,
+        "30b59af533388de1710659078e90400b9e66e45c880deac3a24403246380b685"
+      ],
+      "ss415-q08:answer": [
+        488640,
+        28800,
+        "f5c42652902dd6911c846e3ecec065a7a383687db8f35b85bc82338191a96f37"
+      ],
+      "ss415-q09:prompt": [
+        517440,
+        38208,
+        "f1938fab091c26b57d22d4a506853e479f9e3b2c88de41e0b5ca526f9ae11855"
+      ],
+      "ss415-q09:answer": [
+        555648,
+        34368,
+        "8f696b4a14b6bbfba8c4c8f05061cd6b22e910394e7a9e507544c17e828ff67c"
+      ],
+      "ss415-q10:prompt": [
+        590016,
+        33984,
+        "5be51d4f57fc292e3879e07dae8b958086da052def43d0cb57e67d00cd634d06"
+      ],
+      "ss415-q10:answer": [
+        624000,
+        28416,
+        "2317c1d344f5bcc320f2e4111b05573f8c65a93d2db5cadacdb6a6225ae7ccf0"
+      ],
+      "ss415-q11:prompt": [
+        652416,
+        32832,
+        "e37e55d6e2131505d6579955dc5bacdc68f7aaa5f171deeec6efebcbd7a0c300"
+      ],
+      "ss415-q11:answer": [
+        685248,
+        30336,
+        "1ba4453445740bd50cf9667493297212a2c9ee6e1cb8e28415af9f856c9af749"
+      ],
+      "ss415-q12:prompt": [
+        715584,
+        35136,
+        "197205eb67d0d7fb9610155e1865e283f2a81e38604b0bb6abfbc687cb326290"
+      ],
+      "ss415-q12:answer": [
+        750720,
+        29760,
+        "cf6a514fd63d89a6b130030cf39af4036a649beddb166abe42217527e21c7a59"
+      ],
+      "ss415-q13:prompt": [
+        780480,
+        31872,
+        "643d32b06d238a466d2d3acc659ec295b9015cba435c99743e7884684a27b68a"
+      ],
+      "ss415-q13:answer": [
+        812352,
+        31872,
+        "2e7db071905ea349b07c84b6531bf7fc2720c619bed8da5ca977a11388465d6f"
+      ],
+      "ss415-q14:prompt": [
+        844224,
+        37632,
+        "f0694d61eb18f6e7287c777ab9007dec3dd9467daaaec830d0d84dbfbdf828fa"
+      ],
+      "ss415-q14:answer": [
+        881856,
+        33984,
+        "59775a1536f6937172f99ae97685368f43b21a17a8b371d51372c0ed250b9f61"
+      ],
+      "ss415-q15:prompt": [
+        915840,
+        41664,
+        "88047edc870a3731c179f4fc5443e97d48f5f13b430b40eb4105df3bf64b03e9"
+      ],
+      "ss415-q15:answer": [
+        957504,
+        32832,
+        "ab49252bf002884cb21d0f03f9827622a49e27b2711c9974113ca05e592119b8"
+      ],
+      "ss415-q16:prompt": [
+        990336,
+        36864,
+        "61d714d79010f6b55ff0f9df2f73f21dfd431e2479c8b304a01075b2569186c1"
+      ],
+      "ss415-q16:answer": [
+        1027200,
+        31296,
+        "e7c12a7189a41dafcd779ef7e63d4ec0e3b4ad13b6202806b07921f0e7fcb808"
+      ],
+      "ss415-q17:prompt": [
+        1058496,
+        32832,
+        "56f54f6f726fd85373bb8957a3973979a84d94da2e2c35276e05c8e638fa289b"
+      ],
+      "ss415-q17:answer": [
+        1091328,
+        30912,
+        "c418cfee62d3703754c6cfcce5c8b8e50464e40e1b7e60d9aaea5cab5ffec354"
+      ],
+      "ss415-q18:prompt": [
+        1122240,
+        30912,
+        "e54af13eb0ee46739253e4aac9856de21c8c9e876e747f9db7404bdd4ded97f2"
+      ],
+      "ss415-q18:answer": [
+        1153152,
+        31104,
+        "b02f95b7137c27eac57660701c0bb94a39f2728244ad778d166054c16b42ade6"
+      ],
+      "ss415-q19:prompt": [
+        1184256,
+        34944,
+        "7b58cf56ba7f4d3274712742d184a8930e64c2582df753dfb60d54db6e6bc449"
+      ],
+      "ss415-q19:answer": [
+        1219200,
+        29760,
+        "606c1d2cac10a64c163c290d76873c85d0530601c15b98e823329f4ddf217ad6"
+      ],
+      "ss415-q20:prompt": [
+        1248960,
+        28992,
+        "16c0f26ddf52013c0ce0daaf021f2ceeac244f4cc1d3b0a08b64f2d5796f2815"
+      ],
+      "ss415-q20:answer": [
+        1277952,
+        29376,
+        "67b0b8d6f5e017834766d9134c60f8ea46381e13dc324f92ea25e2f92377cfa9"
+      ],
+      "ss415-q21:prompt": [
+        1307328,
+        35904,
+        "53ba3d566a28eb381b53a51defca3e84e32f666849e63febb4e8b64d8c3992a1"
+      ],
+      "ss415-q21:answer": [
+        1343232,
+        36480,
+        "0dc3bbf73f6206f8942eface7cd602998d92075374d37bc02b24120e871c4ee1"
+      ],
+      "ss415-q22:prompt": [
+        1379712,
+        40320,
+        "d85565506a45d7ed3eea5191f1a90351871ffdcda490fdd42af4301f4d9811ed"
+      ],
+      "ss415-q22:answer": [
+        1420032,
+        36288,
+        "6dd4bf676d58adb668cfd2dc1340dae88c7214bbaecbebf45bebcbb18e4ea3b5"
+      ],
+      "ss415-q23:prompt": [
+        1456320,
+        33600,
+        "89b84216685e7c683f4dd2679ead91e249822ca85163de2037255814fa5af5cf"
+      ],
+      "ss415-q23:answer": [
+        1489920,
+        34944,
+        "fb8c0fa6f6b33d8794dd552dad645c2393b043bc1021acc9ebfca7f3f4eefc91"
+      ],
+      "ss415-q24:prompt": [
+        1524864,
+        43008,
+        "70efa9622e6b36c489cd0d1ddae15c42826239bcf23828ce6bff5694bf12a48c"
+      ],
+      "ss415-q24:answer": [
+        1567872,
+        35136,
+        "1164e8dfc7971b1ddbf01fd5dbe3e8eb1752a0a94b3b228f263f297635554ec8"
+      ],
+      "ss415-q25:prompt": [
+        1603008,
+        40512,
+        "5b2929e7fb00f1b220bb04d94d2813c8064254df9b8402e0fad5bc766ec294da"
+      ],
+      "ss415-q25:answer": [
+        1643520,
+        35712,
+        "ff1785d5f49134297ffff5f2ef1bb0d2acb67568229c1ee769baa7b2f01d9493"
+      ],
+      "ss415-q26:prompt": [
+        1679232,
+        40512,
+        "4ea39b2012434cca34a782f74cc6a3f3acf65464fd40dc4c8fa3e3d5074b48f7"
+      ],
+      "ss415-q26:answer": [
+        1719744,
+        37824,
+        "4343eddb189b0e3a7dc730a4107dcb9347677dc91504d53c25ab61fdc3365854"
+      ],
+      "ss415-q27:prompt": [
+        1757568,
+        41664,
+        "bfd722b8003e8a6d3bbbc9c7eacf28d294205004827183b1437984acaadebc1f"
+      ],
+      "ss415-q27:answer": [
+        1799232,
+        37056,
+        "fe24c48cf380079a7f2c309ce3f520f811279c7a7a2be50574318c4f7a24a2cc"
+      ],
+      "ss415-q28:prompt": [
+        1836288,
+        38976,
+        "d4484a4893acc06249dec716f07c4190d44e5b6cd991ded0ac5c356add112a1a"
+      ],
+      "ss415-q28:answer": [
+        1875264,
+        31680,
+        "7f8b6211a1703b2530c1e2140c20399d11c340c0ec72f1b0e6af28706664b351"
+      ],
+      "ss415-q29:prompt": [
+        1906944,
+        36864,
+        "eabdaca0853883731820a85377ff27d1c0bb4697943f6e9a29febd1115205722"
+      ],
+      "ss415-q29:answer": [
+        1943808,
+        38208,
+        "01d2623542d285083222780468c486efff6c996462b2444d5c5d72b737d04ac4"
+      ],
+      "ss415-q30:prompt": [
+        1982016,
+        43584,
+        "1b8d9f43fa16f78f14b676e244f3ec915f6b66d7c5f6c87cb8dc4b823a8d2c93"
+      ],
+      "ss415-q30:answer": [
+        2025600,
+        38016,
+        "5a7b6018e77a76d492629108e4e0f43fd8fef926163dc019dfaccda97679db03"
+      ],
+      "ss415-q31:prompt": [
+        2063616,
+        47424,
+        "446b406d40ea581e5d35b9a53cbcff0934ca400859398c7cf5eb00755fea54b2"
+      ],
+      "ss415-q31:answer": [
+        2111040,
+        44160,
+        "34198a79a2eff9d4bff8e78d63fbf294b44be506092f0da122ca6ed92e40be6f"
+      ],
+      "ss415-q32:prompt": [
+        2155200,
+        39744,
+        "70867c76b1f10d22612311adf468331057334880cddfdf7590a48c6d32efaccd"
+      ],
+      "ss415-q32:answer": [
+        2194944,
+        37248,
+        "7362d52a78661f3a8235ef0716e5349bdde0128433d2fcfc7403d66ff7c938be"
+      ],
+      "ss415-q33:prompt": [
+        2232192,
+        43584,
+        "f99da3a1a7d04fc507999fc73adec58b6d7a146176d1f00148fda286f41094ed"
+      ],
+      "ss415-q33:answer": [
+        2275776,
+        45504,
+        "7b057d9f11e93067e642844a12c717b7ba34fd11248f26be0243f80395344e0c"
+      ],
+      "ss415-q34:prompt": [
+        2321280,
+        54144,
+        "1614422de98ac788eb9a5dea2a0a3fbb23e4f8e4a22a1dd2f3b91043688c3cf4"
+      ],
+      "ss415-q34:answer": [
+        2375424,
+        45504,
+        "4b04a9fad8c2ba9ad12cc59bc510789147930252bcaa90e6783a77c5ad953b30"
+      ],
+      "ss415-q35:prompt": [
+        2420928,
+        37440,
+        "c613e34e13639d1b94461752c046ff3bcfe26f1f00d58391bc8ff74dd12f2dfb"
+      ],
+      "ss415-q35:answer": [
+        2458368,
+        37248,
+        "8c9ab6d5d67900330d7f45f0fdc53a44c1e795e3b9248f918c350e6f5a2b217e"
+      ],
+      "ss415-q36:prompt": [
+        2495616,
+        43200,
+        "af277f6e4b88fd65593a128c426f936c798a21ad049e0483a2d48b375d1c4bc6"
+      ],
+      "ss415-q36:answer": [
+        2538816,
+        37248,
+        "ec51f848856ddec5be06e26b68219321981cb7719d46b8362e5a294b6f31da85"
+      ],
+      "ss415-q37:prompt": [
+        2576064,
+        50304,
+        "bdd61e67f175bf5c37026855a2e5ddfe47a1efb7eff1dfe3566d1cb71f4dd469"
+      ],
+      "ss415-q37:answer": [
+        2626368,
+        37824,
+        "6ec61bdf03cf2f9b94e5058f82c70c02ae135b6ada90c239d3b6af876504ba13"
+      ],
+      "ss415-q38:prompt": [
+        2664192,
+        46656,
+        "c591393abfa7d3d79c78302850539138d54c9ff6a0017e80bc693fe70cf685ee"
+      ],
+      "ss415-q38:answer": [
+        2710848,
+        39936,
+        "76aff8a84dc6ea85ab0b1e0f5a24eee744d81eb64c617a5adfe2394df84fbd14"
+      ],
+      "ss415-q39:prompt": [
+        2750784,
+        43392,
+        "f353be7cad808277e5fbb424d544941e347690db03019417c2b6cd16fc96716f"
+      ],
+      "ss415-q39:answer": [
+        2794176,
+        40704,
+        "13b596be23d3f985fac6d1b19fd7a75093be629c82dd4f10a2daa0f31e2894d3"
+      ],
+      "ss415-q40:prompt": [
+        2834880,
+        47040,
+        "2b626b54cf82b4a818b72dfb51f6c22475a45cab2d3e4492eabb663b06a7355d"
+      ],
+      "ss415-q40:answer": [
+        2881920,
+        41856,
+        "0d3a1e9d9f038baaad3488db73c361e7be4d827075425987ee7cb12907db655e"
+      ],
+      "ss415-q41:prompt": [
+        2923776,
+        45888,
+        "fa21ebe006ed908d541c8fbc2d9c966f207169a3c81b34f212d2e5c6b93613e7"
+      ],
+      "ss415-q41:answer": [
+        2969664,
+        42048,
+        "fa69980ffc8e21f881b190153b92a8136c8c5e1480bae1934e476819587647c7"
+      ],
+      "ss415-q42:prompt": [
+        3011712,
+        39744,
+        "3c3ec313c86597e49634655e5efa79b456bb9f4b42e24e86b84eb94222919b68"
+      ],
+      "ss415-q42:answer": [
+        3051456,
+        38400,
+        "83550ec0106c633c6066b776959d75a662ac5a6b0444dd9d8250da55eeed23d3"
+      ],
+      "ss415-q43:prompt": [
+        3089856,
+        42048,
+        "f10c72c59ebda37057a1486b706e280d84ee0285fb7b400db3075282665bd6b5"
+      ],
+      "ss415-q43:answer": [
+        3131904,
+        41664,
+        "0f9e5f9f800490eccee4d46da75277b3b77c71e787e0fe83bc0ffcc0ec955603"
+      ],
+      "ss415-q44:prompt": [
+        3173568,
+        45888,
+        "32f79525bc9f0544ae5ec3ecfd687d93e51d60fbe5a827532174d7014421bd83"
+      ],
+      "ss415-q44:answer": [
+        3219456,
+        41856,
+        "e84025299527bf5a604f82196d08635b21cfffa5fc3616fcac53a5fbacbe128b"
+      ],
+      "ss415-q45:prompt": [
+        3261312,
+        47808,
+        "1cd6e7eda508bc49012bacec88ec2729fbcf1dccf5a56dab539c631e612b8e70"
+      ],
+      "ss415-q45:answer": [
+        3309120,
+        44160,
+        "203db160b6e284dca33a4fabfba952ffff71ee6f674ae0ca667e015d44f4252e"
+      ],
+      "ss415-q46:prompt": [
+        3353280,
+        47616,
+        "614f39dea739559df3e636c3644351a43cc9106f1938be45cfa7c63076491249"
+      ],
+      "ss415-q46:answer": [
+        3400896,
+        44544,
+        "ddccafeaa5d9427ec5926fa665fdd218989afb46e3c509328c4eb27a419ecd72"
+      ],
+      "ss415-q47:prompt": [
+        3445440,
+        52224,
+        "0cd39ac0433aad08c002bf582613c1c7a18b9f21cb91c80b3e3734ed53284ab7"
+      ],
+      "ss415-q47:answer": [
+        3497664,
+        44544,
+        "b58f3427110841859c9a9b045f4b4826ffb70bb4cf341d7be2d6cdba602438cf"
+      ],
+      "ss415-q48:prompt": [
+        3542208,
+        49536,
+        "6d7a2121aaf73e3ba968f455472436f8fa44040dd493bfad9535e115ca6d5bdc"
+      ],
+      "ss415-q48:answer": [
+        3591744,
+        47424,
+        "c7d53a2b58b37e2aef1925957717c1f589a89fb3c10f80c7fa367fa62fa9dc61"
+      ],
+      "ss415-q49:prompt": [
+        3639168,
+        54336,
+        "07fbd4be8809f52b8b3d22b76d5757047c656a9522c573f4f8133a0e1d70e149"
+      ],
+      "ss415-q49:answer": [
+        3693504,
+        47808,
+        "f0f36ea0dc8332eef77cc9bd5e4bee0f43d70c671f5a941cf50c612bd55ddde0"
+      ],
+      "ss415-q50:prompt": [
+        3741312,
+        47040,
+        "509dc5fea1660a8b01b7b684690afd19dfdef8f074af5606a024fba001d1f01d"
+      ],
+      "ss415-q50:answer": [
+        3788352,
+        50304,
+        "e467c7fe8b3259c0a1484e7f109d6054f8f22a3f475297c1293c6f4d4c1fbb95"
+      ]
+    }
+  }
+}

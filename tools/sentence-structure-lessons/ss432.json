@@ -1,0 +1,1742 @@
+{
+  "id": "ss432",
+  "order": 432,
+  "slug": "to-that-end",
+  "title": "「To that end」承接目標，說明為此採取的行動",
+  "titleZh": "「To that end」承接目標，說明為此採取的行動",
+  "titleEn": "Using “To that end” to connect a goal with action",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss432-formula-01",
+      "formula": "Statement of a goal. To that end, + main clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss432-example-01",
+      "en": "The school wants to improve attendance. To that end, it has expanded counselling support.",
+      "zh": "學校希望提高出席率。為此，校方加強了輔導支援。",
+      "highlight": "To that end, it has expanded counselling support."
+    },
+    {
+      "id": "ss432-example-02",
+      "en": "We wanted to waste less food. To that end, we bought smaller plates.",
+      "zh": "我們希望減少浪費食物。為此，我們買了較小的碟子。",
+      "highlight": "To that end, we bought smaller plates."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss432-benefit-01",
+      "zh": "寫計劃書時，先說出想改善甚麼，再用「To that end」交代實際行動。第一個例句讓讀者知道學校加強輔導是為了提高出席率。",
+      "en": "In a proposal, state what you want to improve and use “To that end” to introduce a practical step. The first example tells readers why the school has increased counselling support.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss432-benefit-02",
+      "zh": "若第一句的目標很長，第二句用三個字便可以承接。例如「We aim to make every floor accessible to wheelchair users. To that end, we are adding a lift.」讓讀者看出加裝升降機有甚麼用處。",
+      "en": "Three words can refer back to a long goal. “We aim to make every floor accessible to wheelchair users. To that end, we are adding a lift.” Readers can see what the lift is meant to achieve.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss432-benefit-03",
+      "zh": "要分清目標和成果，可以用這個句型交代已經做過的事。第二個例句只說買了較小的碟子，至於浪費的食物是否真的減少，還要再看看。",
+      "en": "Keep a goal separate from a result when reporting action already taken. The second example says that smaller plates were bought. Whether food waste actually fell remains to be seen.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss432-rule-01",
+      "zh": "這裏的 end 指目的。第一句先寫出目標，第二句用「To that end,」開首，再寫採取的行動。留意 that 在此指向上一句的目標。",
+      "en": "“End” means “purpose” here. Give the goal first, then start the action sentence with “To that end” and a comma. The word “that” points back to the goal in the previous sentence.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss432-rule-02",
+      "zh": "原句若用「because … wanted to …」解釋採取某個行動的目的，把 wanted 所在的部分寫成第一句。先提人名，第二句才用代名詞承接。",
+      "en": "When a “because … wanted to …” clause gives the purpose of an action, make the part containing “wanted” the first sentence. Give names before referring back with pronouns.",
+      "examples": [
+        "Ann joined a choir because she wanted to sing better.",
+        "Ann wanted to sing better. To that end, she joined a choir."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss432-rule-03",
+      "zh": "若原句用「to + 原形動詞」或「in order to」表明目的，看看誰採取行動。用同一個主語加 want、wants 或 wanted 寫出目標，再把行動放到第二句。",
+      "en": "For a purpose expressed by “to” and a base verb or by “in order to”, find the person taking action. Use that subject with “want”, “wants” or “wanted” to state the goal, then put the action second.",
+      "examples": [
+        "I walked to save money.",
+        "I wanted to save money. To that end, I walked."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss432-rule-04",
+      "zh": "原句若已寫出「Our aim is …」或「She hopes …」，保留原有的用字和時態。若行動由另一個人執行，第二句也要清楚寫出那個人。",
+      "en": "Keep the original wording and tense of an explicit goal such as “Our aim is …” or “She hopes …”. If someone else takes the action, identify that person in the second sentence.",
+      "examples": [
+        "Our aim is to shorten the queue. To that end, the manager has opened another till."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss432-rule-05",
+      "zh": "原句若用「our aim of」加動名詞，要把目標獨立寫出。依照行動的時態用「Our aim is to」或「Our aim was to」，動詞改回原形。",
+      "en": "For “our aim of” and an “-ing” form, give the aim its own sentence. Match “Our aim is to” or “Our aim was to” to the tense of the action. Use a base verb after “to”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss432-rule-06",
+      "zh": "原句若用了 so、「for this purpose」或「to achieve this」，改寫後用「To that end」代替。留意「in the end」解作「最後」，用來交代事情的結局。",
+      "en": "Replace “so”, “for this purpose” or “to achieve this” with “To that end”. “In the end” means “finally” and introduces the eventual outcome.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss432-rule-07",
+      "zh": "原句必須有意圖，才可改用這個說法。例如「I missed the bus, so I walked.」的步行是因為錯過了巴士。若要說明步行是為了省錢，原句就要交代這個目的。",
+      "en": "Look for an intended goal. In “I missed the bus, so I walked”, missing the bus explains the walk. You would need an explicit purpose to write that the walk was meant to save money.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "把每題寫成兩句，先說明目標，再以「To that end,」引出行動。保留人物、原意和時態。若先問原因再作答，請把答覆中的目標放在第一句。",
+      "若原句只用動詞不定式交代目的，以 want、wants 或 wanted 寫出目標。若原句已經用 aim、hope 等字，請保留。若兩句的主語是同一個人或機構，先寫名稱，下一句用相應的代名詞。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Write two sentences. Give the goal first, then use “To that end,” to introduce the action. Keep the people, meaning and tenses. For a question about purpose and its reply, give the goal from the reply first.",
+      "If an infinitive alone gives the purpose, use “want”, “wants” or “wanted” for the goal. Keep words such as “aim” or “hope” where given. For the same person or organisation, give the name in the first sentence and the matching pronoun in the second.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss432-q01",
+      "number": 1,
+      "prompt": "I want to learn, so I ask questions.",
+      "promptZh": "我想學習，所以我會發問。",
+      "starter": "I",
+      "answer": "I want to learn. To that end, I ask questions.",
+      "answerZh": "我想學習。為此，我會發問。",
+      "highlight": "To that end, I ask questions.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q02",
+      "number": 2,
+      "prompt": "We swam because we wanted to get fit.",
+      "promptZh": "我們去游泳，因為我們想鍛鍊身體。",
+      "starter": "We",
+      "answer": "We wanted to get fit. To that end, we swam.",
+      "answerZh": "我們想鍛鍊身體。為此，我們去游泳。",
+      "highlight": "To that end, we swam.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q03",
+      "number": 3,
+      "prompt": "He wants to sing. For this purpose, he takes lessons.",
+      "promptZh": "他想唱歌。為了這個目的，他去上課。",
+      "starter": "He",
+      "answer": "He wants to sing. To that end, he takes lessons.",
+      "answerZh": "他想唱歌。為此，他去上課。",
+      "highlight": "To that end, he takes lessons.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q04",
+      "number": 4,
+      "prompt": "She worked to earn money.",
+      "promptZh": "她工作是為了賺錢。",
+      "starter": "She",
+      "answer": "She wanted to earn money. To that end, she worked.",
+      "answerZh": "她想賺錢。為此，她去工作。",
+      "highlight": "To that end, she worked.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q05",
+      "number": 5,
+      "prompt": "They hope to win, so they train daily.",
+      "promptZh": "他們希望勝出，因此他們每天訓練。",
+      "starter": "They",
+      "answer": "They hope to win. To that end, they train daily.",
+      "answerZh": "他們希望勝出。為此，他們每天訓練。",
+      "highlight": "To that end, they train daily.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q06",
+      "number": 6,
+      "prompt": "Why did he stay? He wanted to help.",
+      "promptZh": "他為甚麼留下來？因為他想幫忙。",
+      "starter": "He",
+      "answer": "He wanted to help. To that end, he stayed.",
+      "answerZh": "他想幫忙。為此，他留下來。",
+      "highlight": "To that end, he stayed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q07",
+      "number": 7,
+      "prompt": "I ran in order to save time.",
+      "promptZh": "我跑步前往，為的是節省時間。",
+      "starter": "I",
+      "answer": "I wanted to save time. To that end, I ran.",
+      "answerZh": "我想節省時間。為此，我跑步前往。",
+      "highlight": "To that end, I ran.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q08",
+      "number": 8,
+      "prompt": "Jane studies hard because she wants to teach.",
+      "promptZh": "珍努力讀書，因為她想當老師。",
+      "starter": "Jane",
+      "answer": "Jane wants to teach. To that end, she studies hard.",
+      "answerZh": "珍想當老師。為此，她努力讀書。",
+      "highlight": "To that end, she studies hard.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q09",
+      "number": 9,
+      "prompt": "Our aim is to relax. To achieve this, we swim.",
+      "promptZh": "我們的目標是放鬆心情。為了達到目標，我們會游泳。",
+      "starter": "Our",
+      "answer": "Our aim is to relax. To that end, we swim.",
+      "answerZh": "我們的目標是放鬆心情。為此，我們會游泳。",
+      "highlight": "To that end, we swim.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q10",
+      "number": 10,
+      "prompt": "He hired a bike to explore the island.",
+      "promptZh": "他租了一輛單車在島上四處遊覽。",
+      "starter": "He",
+      "answer": "He wanted to explore the island. To that end, he hired a bike.",
+      "answerZh": "他想在島上四處遊覽。為此，他租了一輛單車。",
+      "highlight": "To that end, he hired a bike.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q11",
+      "number": 11,
+      "prompt": "My father wants to save water, so he takes shorter showers.",
+      "promptZh": "爸爸想節約用水，所以他每次淋浴都會縮短時間。",
+      "starter": "My",
+      "answer": "My father wants to save water. To that end, he takes shorter showers.",
+      "answerZh": "爸爸想節約用水。為此，他每次淋浴都會縮短時間。",
+      "highlight": "To that end, he takes shorter showers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q12",
+      "number": 12,
+      "prompt": "The team aimed to play faster. For this purpose, it changed its tactics.",
+      "promptZh": "球隊的目標是加快比賽節奏。為了這個目的，他們改變了戰術。",
+      "starter": "The",
+      "answer": "The team aimed to play faster. To that end, it changed its tactics.",
+      "answerZh": "球隊的目標是加快比賽節奏。為此，他們改變了戰術。",
+      "highlight": "To that end, it changed its tactics.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q13",
+      "number": 13,
+      "prompt": "I kept a diary because I wanted to improve my English.",
+      "promptZh": "我寫日記，因為我想改善英語水平。",
+      "starter": "I",
+      "answer": "I wanted to improve my English. To that end, I kept a diary.",
+      "answerZh": "我想改善英語水平。為此，我寫日記。",
+      "highlight": "To that end, I kept a diary.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss432-q14",
+      "number": 14,
+      "prompt": "Why did they plant trees? They wanted more shade.",
+      "promptZh": "他們為甚麼種樹？因為他們想多些地方遮蔭。",
+      "starter": "They",
+      "answer": "They wanted more shade. To that end, they planted trees.",
+      "answerZh": "他們想多些地方遮蔭。為此，他們種了樹。",
+      "highlight": "To that end, they planted trees.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q15",
+      "number": 15,
+      "prompt": "She visits the library in order to read more.",
+      "promptZh": "她到圖書館是為了多閱讀。",
+      "starter": "She",
+      "answer": "She wants to read more. To that end, she visits the library.",
+      "answerZh": "她想多閱讀。為此，她會去圖書館。",
+      "highlight": "To that end, she visits the library.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q16",
+      "number": 16,
+      "prompt": "Our goal was to save time. To achieve this, we met online.",
+      "promptZh": "我們的目標是節省時間。為了達到目標，我們在網上開會。",
+      "starter": "Our",
+      "answer": "Our goal was to save time. To that end, we met online.",
+      "answerZh": "我們的目標是節省時間。為此，我們在網上開會。",
+      "highlight": "To that end, we met online.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q17",
+      "number": 17,
+      "prompt": "To attract customers, the shop lowered prices.",
+      "promptZh": "為了吸引顧客，店方減價。",
+      "starter": "The",
+      "answer": "The shop wanted to attract customers. To that end, it lowered prices.",
+      "answerZh": "店方想吸引顧客。為此，店方減價。",
+      "highlight": "To that end, it lowered prices.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q18",
+      "number": 18,
+      "prompt": "You hoped to see birds, so you brought binoculars.",
+      "promptZh": "你希望看到雀鳥，因此你帶了望遠鏡。",
+      "starter": "You",
+      "answer": "You hoped to see birds. To that end, you brought binoculars.",
+      "answerZh": "你希望看到雀鳥。為此，你帶了望遠鏡。",
+      "highlight": "To that end, you brought binoculars.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q19",
+      "number": 19,
+      "prompt": "The boys trained together because they wanted to finish first.",
+      "promptZh": "男孩們一起訓練，因為他們想最先完成比賽。",
+      "starter": "The",
+      "answer": "The boys wanted to finish first. To that end, they trained together.",
+      "answerZh": "男孩們想最先完成比賽。為此，他們一起訓練。",
+      "highlight": "To that end, they trained together.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q20",
+      "number": 20,
+      "prompt": "The teacher records us to help us achieve our aim of speaking clearly.",
+      "promptZh": "老師把我們說話的聲音錄下來，幫助我們達到說話清晰的目標。",
+      "starter": "Our",
+      "answer": "Our aim is to speak clearly. To that end, the teacher records us.",
+      "answerZh": "我們的目標是說話清晰。為此，老師把我們說話的聲音錄下來。",
+      "highlight": "To that end, the teacher records us.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q21",
+      "number": 21,
+      "prompt": "We left early to avoid the crowds.",
+      "promptZh": "我們提早出發，為的是避開人潮。",
+      "starter": "We",
+      "answer": "We wanted to avoid the crowds. To that end, we left early.",
+      "answerZh": "我們想避開人潮。為此，我們提早出發。",
+      "highlight": "To that end, we left early.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q22",
+      "number": 22,
+      "prompt": "The school aims to encourage reading. To achieve this, it has started a book club.",
+      "promptZh": "學校希望鼓勵閱讀。為了達到目標，校方開辦了讀書會。",
+      "starter": "The",
+      "answer": "The school aims to encourage reading. To that end, it has started a book club.",
+      "answerZh": "學校希望鼓勵閱讀。為此，校方開辦了讀書會。",
+      "highlight": "To that end, it has started a book club.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q23",
+      "number": 23,
+      "prompt": "I hope to study abroad. I am saving money for this purpose.",
+      "promptZh": "我希望到外地升學。我正為這個目的儲錢。",
+      "starter": "I",
+      "answer": "I hope to study abroad. To that end, I am saving money.",
+      "answerZh": "我希望到外地升學。為此，我正在儲錢。",
+      "highlight": "To that end, I am saving money.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q24",
+      "number": 24,
+      "prompt": "Why did he start lifting weights? He wanted stronger arms.",
+      "promptZh": "他為甚麼開始舉重？因為他想增強臂力。",
+      "starter": "He",
+      "answer": "He wanted stronger arms. To that end, he started lifting weights.",
+      "answerZh": "他想增強臂力。為此，他開始舉重。",
+      "highlight": "To that end, he started lifting weights.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q25",
+      "number": 25,
+      "prompt": "The residents want a quieter street, so they have signed a letter.",
+      "promptZh": "居民希望街道更寧靜，因此他們聯署了一封信。",
+      "starter": "The",
+      "answer": "The residents want a quieter street. To that end, they have signed a letter.",
+      "answerZh": "居民希望街道更寧靜。為此，他們聯署了一封信。",
+      "highlight": "To that end, they have signed a letter.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q26",
+      "number": 26,
+      "prompt": "To make room for guests, I moved the desk.",
+      "promptZh": "為了騰出地方招待客人，我搬開了書桌。",
+      "starter": "I",
+      "answer": "I wanted to make room for guests. To that end, I moved the desk.",
+      "answerZh": "我想騰出地方招待客人。為此，我搬開了書桌。",
+      "highlight": "To that end, I moved the desk.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss432-q27",
+      "number": 27,
+      "prompt": "Our neighbours have bought some seeds because they want to grow vegetables.",
+      "promptZh": "鄰居買了些種子，因為他們想種菜。",
+      "starter": "Our",
+      "answer": "Our neighbours want to grow vegetables. To that end, they have bought some seeds.",
+      "answerZh": "鄰居想種菜。為此，他們買了些種子。",
+      "highlight": "To that end, they have bought some seeds.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q28",
+      "number": 28,
+      "prompt": "Sam organised a charity sale to help us achieve our aim of raising money.",
+      "promptZh": "阿森舉辦了義賣，幫助我們達到籌款的目標。",
+      "starter": "Our",
+      "answer": "Our aim was to raise money. To that end, Sam organised a charity sale.",
+      "answerZh": "我們的目標是籌款。為此，阿森舉辦了義賣。",
+      "highlight": "To that end, Sam organised a charity sale.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q29",
+      "number": 29,
+      "prompt": "She learnt to bake in order to surprise her mother.",
+      "promptZh": "她學習烘焙是為了給媽媽一個驚喜。",
+      "starter": "She",
+      "answer": "She wanted to surprise her mother. To that end, she learnt to bake.",
+      "answerZh": "她想給媽媽一個驚喜。為此，她學習烘焙。",
+      "highlight": "To that end, she learnt to bake.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q30",
+      "number": 30,
+      "prompt": "We wanted to see the sunrise, so the guide arranged an early start.",
+      "promptZh": "我們想看日出，因此導遊安排大家提早出發。",
+      "starter": "We",
+      "answer": "We wanted to see the sunrise. To that end, the guide arranged an early start.",
+      "answerZh": "我們想看日出。為此，導遊安排大家提早出發。",
+      "highlight": "To that end, the guide arranged an early start.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q31",
+      "number": 31,
+      "prompt": "Why did the club offer a free lesson? It hoped to attract beginners.",
+      "promptZh": "學會為甚麼提供一堂免費課？因為學會希望吸引初學者。",
+      "starter": "The",
+      "answer": "The club hoped to attract beginners. To that end, it offered a free lesson.",
+      "answerZh": "學會希望吸引初學者。為此，學會提供了一堂免費課。",
+      "highlight": "To that end, it offered a free lesson.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q32",
+      "number": 32,
+      "prompt": "To reduce waste, Mrs Li stopped giving out plastic bags.",
+      "promptZh": "為了減少廢物，李太太停止派發膠袋。",
+      "starter": "Mrs",
+      "answer": "Mrs Li wanted to reduce waste. To that end, she stopped giving out plastic bags.",
+      "answerZh": "李太太想減少廢物。為此，她停止派發膠袋。",
+      "highlight": "To that end, she stopped giving out plastic bags.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q33",
+      "number": 33,
+      "prompt": "Our school aims to save electricity. To achieve this, it has replaced the old lights.",
+      "promptZh": "本校希望節約用電。為了達到目標，校方已更換舊燈。",
+      "starter": "Our",
+      "answer": "Our school aims to save electricity. To that end, it has replaced the old lights.",
+      "answerZh": "本校希望節約用電。為此，校方已更換舊燈。",
+      "highlight": "To that end, it has replaced the old lights.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q34",
+      "number": 34,
+      "prompt": "We took the children camping because they wanted to see the stars.",
+      "promptZh": "我們帶孩子們去露營，因為他們想看星星。",
+      "starter": "The",
+      "answer": "The children wanted to see the stars. To that end, we took them camping.",
+      "answerZh": "孩子們想看星星。為此，我們帶他們去露營。",
+      "highlight": "To that end, we took them camping.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q35",
+      "number": 35,
+      "prompt": "I hope to work in a hotel. For this purpose, I am learning another language.",
+      "promptZh": "我希望在酒店工作。為了這個目的，我正在學習另一種語言。",
+      "starter": "I",
+      "answer": "I hope to work in a hotel. To that end, I am learning another language.",
+      "answerZh": "我希望在酒店工作。為此，我正在學習另一種語言。",
+      "highlight": "To that end, I am learning another language.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q36",
+      "number": 36,
+      "prompt": "The coach times every run to help us achieve our aim of improving our speed.",
+      "promptZh": "我們每次跑步，教練都會為我們計時，幫助我們達到提升速度的目標。",
+      "starter": "Our",
+      "answer": "Our aim is to improve our speed. To that end, the coach times every run.",
+      "answerZh": "我們的目標是提升速度。為此，我們每次跑步，教練都會為我們計時。",
+      "highlight": "To that end, the coach times every run.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q37",
+      "number": 37,
+      "prompt": "Mr Wong added coloured labels in order to make books easier to find.",
+      "promptZh": "黃先生加上彩色標籤，為的是讓讀者更容易找到圖書。",
+      "starter": "Mr",
+      "answer": "Mr Wong wanted to make books easier to find. To that end, he added coloured labels.",
+      "answerZh": "黃先生想讓讀者更容易找到圖書。為此，他加上了彩色標籤。",
+      "highlight": "To that end, he added coloured labels.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q38",
+      "number": 38,
+      "prompt": "Our team wants more people to attend, so we have put up posters.",
+      "promptZh": "我們的小組希望有更多人出席，因此我們已張貼海報。",
+      "starter": "Our",
+      "answer": "Our team wants more people to attend. To that end, we have put up posters.",
+      "answerZh": "我們的小組希望有更多人出席。為此，我們已張貼海報。",
+      "highlight": "To that end, we have put up posters.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q39",
+      "number": 39,
+      "prompt": "You wrote new words on cards to remember them.",
+      "promptZh": "你把生字寫在卡片上，為的是記住它們。",
+      "starter": "You",
+      "answer": "You wanted to remember new words. To that end, you wrote them on cards.",
+      "answerZh": "你想記住生字。為此，你把生字寫在卡片上。",
+      "highlight": "To that end, you wrote them on cards.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss432-q40",
+      "number": 40,
+      "prompt": "To cut noise, the council moved the bus stop.",
+      "promptZh": "為了減少噪音，議會搬遷了巴士站。",
+      "starter": "The",
+      "answer": "The council wanted to cut noise. To that end, it moved the bus stop.",
+      "answerZh": "議會希望減少噪音。為此，議會搬遷了巴士站。",
+      "highlight": "To that end, it moved the bus stop.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss432-q41",
+      "number": 41,
+      "prompt": "The school held an open day because parents wanted to know more about the course.",
+      "promptZh": "學校舉辦了開放日，因為家長想多了解課程。",
+      "starter": "Parents",
+      "answer": "Parents wanted to know more about the course. To that end, the school held an open day.",
+      "answerZh": "家長想多了解課程。為此，學校舉辦了開放日。",
+      "highlight": "To that end, the school held an open day.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss432-q42",
+      "number": 42,
+      "prompt": "We aim to keep the beach clean. We have put bins beside each entrance for this purpose.",
+      "promptZh": "我們希望保持海灘清潔。我們為了這個目的，已在每個入口旁放置垃圾桶。",
+      "starter": "We",
+      "answer": "We aim to keep the beach clean. To that end, we have put bins beside each entrance.",
+      "answerZh": "我們希望保持海灘清潔。為此，我們已在每個入口旁放置垃圾桶。",
+      "highlight": "To that end, we have put bins beside each entrance.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss432-q43",
+      "number": 43,
+      "prompt": "Why did the director remove the front row of seats? She wanted to make room for the musicians.",
+      "promptZh": "導演為甚麼移走最前排的座椅？因為她想騰出地方給樂手。",
+      "starter": "The",
+      "answer": "The director wanted to make room for the musicians. To that end, she removed the front row of seats.",
+      "answerZh": "導演想騰出地方給樂手。為此，她移走了最前排的座椅。",
+      "highlight": "To that end, she removed the front row of seats.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss432-q44",
+      "number": 44,
+      "prompt": "Our goal was to help families in need. To achieve this, we collected winter coats at school.",
+      "promptZh": "我們的目標是幫助有需要的家庭。為了達到目標，我們在學校收集禦寒外套。",
+      "starter": "Our",
+      "answer": "Our goal was to help families in need. To that end, we collected winter coats at school.",
+      "answerZh": "我們的目標是幫助有需要的家庭。為此，我們在學校收集禦寒外套。",
+      "highlight": "To that end, we collected winter coats at school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss432-q45",
+      "number": 45,
+      "prompt": "To use less salt, my brother added fresh herbs to the soup.",
+      "promptZh": "為了少用一點鹽，哥哥在湯裏加了新鮮香草。",
+      "starter": "My",
+      "answer": "My brother wanted to use less salt. To that end, he added fresh herbs to the soup.",
+      "answerZh": "哥哥想少用一點鹽。為此，他在湯裏加了新鮮香草。",
+      "highlight": "To that end, he added fresh herbs to the soup.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss432-q46",
+      "number": 46,
+      "prompt": "We wanted visitors to find the hall easily, so signs were placed outside the station.",
+      "promptZh": "我們希望訪客輕易找到禮堂，因此有人在車站外放了指示牌。",
+      "starter": "We",
+      "answer": "We wanted visitors to find the hall easily. To that end, signs were placed outside the station.",
+      "answerZh": "我們希望訪客輕易找到禮堂。為此，有人在車站外放了指示牌。",
+      "highlight": "To that end, signs were placed outside the station.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss432-q47",
+      "number": 47,
+      "prompt": "My sister spent the summer holidays helping at a local shop in order to gain experience.",
+      "promptZh": "姐姐整個暑假都在附近一間商店幫忙，為的是累積經驗。",
+      "starter": "My",
+      "answer": "My sister wanted to gain experience. To that end, she spent the summer holidays helping at a local shop.",
+      "answerZh": "姐姐想累積經驗。為此，她整個暑假都在附近一間商店幫忙。",
+      "highlight": "To that end, she spent the summer holidays helping at a local shop.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss432-q48",
+      "number": 48,
+      "prompt": "The committee arranged a charity concert to help us achieve our aim of buying new instruments.",
+      "promptZh": "委員會安排了一場慈善音樂會，幫助我們達到購買新樂器的目標。",
+      "starter": "Our",
+      "answer": "Our aim was to buy new instruments. To that end, the committee arranged a charity concert.",
+      "answerZh": "我們的目標是購買新樂器。為此，委員會安排了一場慈善音樂會。",
+      "highlight": "To that end, the committee arranged a charity concert.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss432-q49",
+      "number": 49,
+      "prompt": "We bought a second copy of each book because teachers wanted pupils to read together.",
+      "promptZh": "我們每本書都多買了一冊，因為老師希望學生一起閱讀。",
+      "starter": "Teachers",
+      "answer": "Teachers wanted pupils to read together. To that end, we bought a second copy of each book.",
+      "answerZh": "老師希望學生一起閱讀。為此，我們每本書都多買了一冊。",
+      "highlight": "To that end, we bought a second copy of each book.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss432-q50",
+      "number": 50,
+      "prompt": "The charity aims to reach older people living alone. To achieve this, it has set up a telephone service.",
+      "promptZh": "慈善機構希望接觸獨居長者。為了達到目標，機構已設立電話服務。",
+      "starter": "The",
+      "answer": "The charity aims to reach older people living alone. To that end, it has set up a telephone service.",
+      "answerZh": "慈善機構希望接觸獨居長者。為此，機構已設立電話服務。",
+      "highlight": "To that end, it has set up a telephone service.",
+      "acceptedAnswers": [
+        "The charity aims to reach older people who live alone. To that end, it has set up a telephone service."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Statement of a goal. To that end, + main clause.",
+  "example": "The school wants to improve attendance. To that end, it has expanded counselling support.",
+  "exampleZh": "學校希望提高出席率。為此，校方加強了輔導支援。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss432.pdf",
+    "briefPage": 87,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "6254a4ffe7927a51e8051537f2867f12ef296c40dbfb28b26f2bc6a99179f04d",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss432.77a0a37d4132d94cd0bc9db1d4f90b00.bin",
+    "bytes": 3648768,
+    "sha256": "77a0a37d4132d94cd0bc9db1d4f90b00dcfe077218e9b63fc91c5e1112fc6368",
+    "ranges": {
+      "ss432-example-01": [
+        0,
+        48192,
+        "af768db1eea3b3206bc0d5889a1a7396e268469b719023e1fb7a0198e803f52e"
+      ],
+      "ss432-example-02": [
+        48192,
+        36288,
+        "b4ae374fed3fac024af5eeb4cf31ddc4b93a37044df7b7c101037fd123c5a543"
+      ],
+      "ss432-q01:prompt": [
+        84480,
+        23616,
+        "85af77aa237138de7f142a000722b105c8b4d1427d5231d08bcb3277dce2abce"
+      ],
+      "ss432-q01:answer": [
+        108096,
+        27648,
+        "da24659e356f2af78bce13ab6ad370e7f21b43e290b5f484f176945ea85c7542"
+      ],
+      "ss432-q02:prompt": [
+        135744,
+        23616,
+        "6721c0fe38ff85ef71ff05b84b7fe496bd67ff683b05458f4ee80fe353edc0a1"
+      ],
+      "ss432-q02:answer": [
+        159360,
+        27072,
+        "c68245311e8abc4d044c2269563897b22a80f0d17025f45e6720588a1d0ea5d9"
+      ],
+      "ss432-q03:prompt": [
+        186432,
+        30336,
+        "c2fc9013248782110c9beca27b024f46c1ec06d80185e879f40c9c91f757eed2"
+      ],
+      "ss432-q03:answer": [
+        216768,
+        29184,
+        "b2d3edfb27216da1f9149c8b4b0a105c3ed400de43fd1085423792bc142d0dd1"
+      ],
+      "ss432-q04:prompt": [
+        245952,
+        17472,
+        "c22c4f67c4bac5dcd279389c2a016b1d8557011589eb9f55d596d2b490c3276c"
+      ],
+      "ss432-q04:answer": [
+        263424,
+        28224,
+        "481dd1f309c5308827bfc9318e0f60e7cf7f28e85e702dc3433f1172fcffabb0"
+      ],
+      "ss432-q05:prompt": [
+        291648,
+        23616,
+        "28dbeacb88bf3ad56db462262c07c7fd27e0dbed1bf4d0561e05f26b5c71acd1"
+      ],
+      "ss432-q05:answer": [
+        315264,
+        27648,
+        "cf35001cf90ae8940db40eddefdb75aea61526cebfbfe6b2629dc9e04ed2d998"
+      ],
+      "ss432-q06:prompt": [
+        342912,
+        22080,
+        "d7a52d008d004c3a26eaca930e7f41b0c584b605e811f68ddfb011e888d605e2"
+      ],
+      "ss432-q06:answer": [
+        364992,
+        25344,
+        "442954b5b326fbd7c11907b12c965cd21c7ae670dfc450f3fa68a1acd1aa1a12"
+      ],
+      "ss432-q07:prompt": [
+        390336,
+        21312,
+        "274baadf1a4aca2439c3f140881709de3596d696f7c19e0e5f2ed4a67a7e4989"
+      ],
+      "ss432-q07:answer": [
+        411648,
+        28224,
+        "524a14c1fb8e9dc0b0578062a94c8e9eaa945e515002a6fb00f0f5166d4e1079"
+      ],
+      "ss432-q08:prompt": [
+        439872,
+        25920,
+        "5cf3cfe845783e4d9dd3278c244cf2316173165cb0f862f228d6d279e16820b9"
+      ],
+      "ss432-q08:answer": [
+        465792,
+        30912,
+        "2a3bb9a37a8756a350e0a56d0a5ed828d4a67ced584f81705f0fa9705008cc6a"
+      ],
+      "ss432-q09:prompt": [
+        496704,
+        29376,
+        "bfddc4bd5b2ac5b769950676c645f2d96c14c19bc8e3911b3826e4e3eab9274c"
+      ],
+      "ss432-q09:answer": [
+        526080,
+        27456,
+        "e2c4887f45b65473f6b2f0041a4f0b5bc1ed87aeaf6ceb09d07794a4334c99e2"
+      ],
+      "ss432-q10:prompt": [
+        553536,
+        23040,
+        "68d38f3fd7f6a836381512a3614c1641d560c04655a42a8523e7ba0e6608a18a"
+      ],
+      "ss432-q10:answer": [
+        576576,
+        34368,
+        "f8bf75545bb6a6e9d37f53b5e5c16a6274eb81dbd228dc2f6ce347ad95ca8340"
+      ],
+      "ss432-q11:prompt": [
+        610944,
+        32640,
+        "5c0d93a41693a520ce3b4be9ae475d2890f9c7afb093c83f476463733f03bedf"
+      ],
+      "ss432-q11:answer": [
+        643584,
+        37440,
+        "89dd2ca95724fdf709cac146167bca9772a10bdd615aa404ee54282012a52722"
+      ],
+      "ss432-q12:prompt": [
+        681024,
+        39360,
+        "ceb9431f811da20eefe329dc14859f729ade9f73d12a9da1e7c37b648b31db0b"
+      ],
+      "ss432-q12:answer": [
+        720384,
+        37824,
+        "f830962272e335bc88904f42c766927756344f5fb1707b7c3076d462441b97b6"
+      ],
+      "ss432-q13:prompt": [
+        758208,
+        31488,
+        "6b075c9d9b7104a683b293901f304461b5672d41008aac3a01ec3f3221627119"
+      ],
+      "ss432-q13:answer": [
+        789696,
+        36672,
+        "ee49f4cd5625f24a94eb9f530489aba55284cf08913f4d334bc72bde3bb5127a"
+      ],
+      "ss432-q14:prompt": [
+        826368,
+        28032,
+        "23c80cb09e832431649f850672af1b7c466fa6ebffb8dc52d5c6dfcdd013f633"
+      ],
+      "ss432-q14:answer": [
+        854400,
+        31488,
+        "66ce68ea86996cecf2d8bf9f0c9f5a4aa1f20c1ab657689b3cf54d7f427babe5"
+      ],
+      "ss432-q15:prompt": [
+        885888,
+        25920,
+        "8164eb09b3e3d102d79363c22a06eeb18ca01265128946d9c75c603c050e3997"
+      ],
+      "ss432-q15:answer": [
+        911808,
+        33792,
+        "df432f65bcc861ec349224036f497a73e4dfdf7cf9bdd3af868de8c6f1e04801"
+      ],
+      "ss432-q16:prompt": [
+        945600,
+        33792,
+        "371513351cc1095c7518435edb46ca4573ee6f9f2ecea7f41fcfa22393ea9084"
+      ],
+      "ss432-q16:answer": [
+        979392,
+        32064,
+        "9fff54bfc4138f34a806e18e3a2f1fae0b911656e9f9a8cc3d27acbcc24af54b"
+      ],
+      "ss432-q17:prompt": [
+        1011456,
+        27648,
+        "3131e566ef56374a6646dc632fa3a379715cbd6429df712c0f12a21c54edbddf"
+      ],
+      "ss432-q17:answer": [
+        1039104,
+        38592,
+        "d6cab984872a8b17819dae001d53603031edf72a91ac975f422c4007b9132091"
+      ],
+      "ss432-q18:prompt": [
+        1077696,
+        27648,
+        "3b60a7f81dda046fb423fd9dce4510ebdc31b3b5055ed3859555ea8ca183f27c"
+      ],
+      "ss432-q18:answer": [
+        1105344,
+        32640,
+        "7eb49bf55acf3ba9c3b51630c9d0bbeda9007105a603c4b54c822c49f77fae57"
+      ],
+      "ss432-q19:prompt": [
+        1137984,
+        31680,
+        "5744d8a2cfb18c590eab12562bbaf50f2f100353ca3948651c3f490e4d4d962e"
+      ],
+      "ss432-q19:answer": [
+        1169664,
+        35712,
+        "c8d9815394a985ebcc8c936c8364359f2dce0cec31f1d583d6ad2db4ffc8fa84"
+      ],
+      "ss432-q20:prompt": [
+        1205376,
+        34944,
+        "195799990377790b0b59101b25f893bf64912a39be50bb00be54583ece6afb49"
+      ],
+      "ss432-q20:answer": [
+        1240320,
+        35904,
+        "184ca267196a027e3c0093659eea2c7cabfb42148b1a11d95ff836ff3dc7545b"
+      ],
+      "ss432-q21:prompt": [
+        1276224,
+        22080,
+        "2d6b8ef256a086c42370ed6898a2b8f353ee140197dc884642bb297d23300b91"
+      ],
+      "ss432-q21:answer": [
+        1298304,
+        33600,
+        "7340c2722d5e4fe5f28ffb91d3d6d6e74c28eb30601a868a72e101bbc4c0c932"
+      ],
+      "ss432-q22:prompt": [
+        1331904,
+        42048,
+        "b62b2529b71c67770248e841d67b00736178a741abb91ff60881563ddcbd857b"
+      ],
+      "ss432-q22:answer": [
+        1373952,
+        40320,
+        "c38ef8acb203af76b02d6d12112884de481218bace6be4e3fd4c00cf1797b696"
+      ],
+      "ss432-q23:prompt": [
+        1414272,
+        34368,
+        "629076bd0ff768ebb6d90ff8993b62f41d390331187a8984bff806f5938d0bd8"
+      ],
+      "ss432-q23:answer": [
+        1448640,
+        33984,
+        "b6079d01ab2d2b5d54dc4d3c2d91c5d7c5fe1810a6fcc00a30c39f02a1ef3e79"
+      ],
+      "ss432-q24:prompt": [
+        1482624,
+        32832,
+        "2a2a4b158068b0c2cd2d9951e22338980e9baafca44369b2170c9b02e3573466"
+      ],
+      "ss432-q24:answer": [
+        1515456,
+        36096,
+        "e8758eae041a73a785f5ef215542a217a634ddc9994c3a2e5d872841adf775df"
+      ],
+      "ss432-q25:prompt": [
+        1551552,
+        32640,
+        "0eeb30676eb0a408cf63ab778ed7e015c5dcba8b7e5f9daf6293be10f3a4d2f8"
+      ],
+      "ss432-q25:answer": [
+        1584192,
+        37056,
+        "492a4aba494acf268edc168d631038d6ebd7f425f9739a9e314cb63619c3cf1a"
+      ],
+      "ss432-q26:prompt": [
+        1621248,
+        24768,
+        "f710360a160f276ba77a291461539729b0ccc8531e50ba3db47e47fb964539bc"
+      ],
+      "ss432-q26:answer": [
+        1646016,
+        34368,
+        "9c7322d8706d52cb0034f9f13f355364675efad7bb3bcc15095e51fce1eb2e88"
+      ],
+      "ss432-q27:prompt": [
+        1680384,
+        34752,
+        "6a02b341dfffcb36e7813221e7a9c8f3630268418dc9c00882328e4ac668c1f7"
+      ],
+      "ss432-q27:answer": [
+        1715136,
+        39744,
+        "178d9a926490cb60e756e124e332b121b2439cfae0f43b586921c642e2f07a87"
+      ],
+      "ss432-q28:prompt": [
+        1754880,
+        41856,
+        "6c719a9d6b9f2a817b0186d821a88ae39d0f42766849ddf0a63b29adb6af7f57"
+      ],
+      "ss432-q28:answer": [
+        1796736,
+        41472,
+        "f5aca835474e74ec64f38228c9bbe759b2f83f6ea10c1a1bb139e47ffd850d1e"
+      ],
+      "ss432-q29:prompt": [
+        1838208,
+        26688,
+        "ca4a0711f2a97e0dad33d53d011cfffbdeac6f34a2e431d7922c5dcad7058b8d"
+      ],
+      "ss432-q29:answer": [
+        1864896,
+        35328,
+        "42ffd6c6d3a9055be8d178cfa90691bba6ef2558c93e3661fbeb122aa2d39352"
+      ],
+      "ss432-q30:prompt": [
+        1900224,
+        36864,
+        "fb83704d52ab7ffa4add6708892ae984e1b0f3665ac0aeb5244e5420d26435a8"
+      ],
+      "ss432-q30:answer": [
+        1937088,
+        41280,
+        "29d58d860774c1d74adf76d091f58720e6b3cb07544668cb21832b05804c3ab6"
+      ],
+      "ss432-q31:prompt": [
+        1978368,
+        36288,
+        "ee13e9eb3569d5b7fc117baa81d09a368f08b4c63230a7d3b1e95496b5ad40fb"
+      ],
+      "ss432-q31:answer": [
+        2014656,
+        39744,
+        "6205c21b0545964d40793dbefdbe54fa28bcf4baab324dada2b2a8c6dec94847"
+      ],
+      "ss432-q32:prompt": [
+        2054400,
+        35136,
+        "9ed791e5109aeae1d7ad3fca4326cce84d50cdb24c9c7413ce024ce73cd60fd0"
+      ],
+      "ss432-q32:answer": [
+        2089536,
+        45888,
+        "1f411d9a2f47b028db74215df35ac8024879fee9a4293d8b2b60a15a2f2feb54"
+      ],
+      "ss432-q33:prompt": [
+        2135424,
+        45312,
+        "7e451eb1eeca82b3a71d7944bf7637b029764661b744ace0a5127eafa7d64f91"
+      ],
+      "ss432-q33:answer": [
+        2180736,
+        44736,
+        "382628e0ff4374e0ff677ffaba2ddaa6bddf440432e1b2e6adfcbc1731c5078a"
+      ],
+      "ss432-q34:prompt": [
+        2225472,
+        32832,
+        "e3781644b2e7984a10da5ee7a4ef82bfa36f3c26b80fc38f97bbbc1ee8eed313"
+      ],
+      "ss432-q34:answer": [
+        2258304,
+        36480,
+        "5d5a886fb11ad6537aeea49c1de36ed0def7dc0cbb4d5482535c6a43c33359e9"
+      ],
+      "ss432-q35:prompt": [
+        2294784,
+        39552,
+        "8b03fb5469bf64bbea80727ee00d5358c79fe5218d7a94c9889c25a5c9b194a7"
+      ],
+      "ss432-q35:answer": [
+        2334336,
+        38784,
+        "8a0a6fda84667adc96ca7d56a3482f3e05379df64c71ce71405c1682e9bcefe0"
+      ],
+      "ss432-q36:prompt": [
+        2373120,
+        39168,
+        "384827b5da10b062ecbca190c677e65cb8eef66df9f2988b3a27e5a1c6452291"
+      ],
+      "ss432-q36:answer": [
+        2412288,
+        38976,
+        "ce49ece2fa22685c7498c4f3ff433fa5a79391690105cebf4844e87aba07684d"
+      ],
+      "ss432-q37:prompt": [
+        2451264,
+        37632,
+        "933043d1fa4ff902be0fcbf94939cc23f7dbf6d7ba01d960947681f872bf42bd"
+      ],
+      "ss432-q37:answer": [
+        2488896,
+        44928,
+        "15048e16c92a3b6e7dc89311118973153eee71f3db6d8ea54289c45dba240a21"
+      ],
+      "ss432-q38:prompt": [
+        2533824,
+        35136,
+        "392bc2e04016b8f67305696802db4b83b55513e781ca3817806c15b85f21dc74"
+      ],
+      "ss432-q38:answer": [
+        2568960,
+        38784,
+        "cb32eb68dd19dae36c9ef06d0b73d3a19fe91431c78a678915f25c9e93a82c41"
+      ],
+      "ss432-q39:prompt": [
+        2607744,
+        26112,
+        "1cc9b057a5fed947bedaf6b8080374342debc791d73f44076dff60a9bc33a97c"
+      ],
+      "ss432-q39:answer": [
+        2633856,
+        35904,
+        "a4f71e9c2668f0916b42eed225d428e44550bf71661304b1c1ed4f2e5c5a7fee"
+      ],
+      "ss432-q40:prompt": [
+        2669760,
+        25728,
+        "d5a2c7a10a6a9ca8f9616d5c3b84ce89d48b1d59e34a93451c93559d166bed8c"
+      ],
+      "ss432-q40:answer": [
+        2695488,
+        36864,
+        "c4c2a047a422c837e774b6c60fadb07abbd649341cc549f822bfb8db1172d1ce"
+      ],
+      "ss432-q41:prompt": [
+        2732352,
+        40128,
+        "c467e57477df4a85f12d6cd7912b72ecbb99e773b6f12b572d56ff0b1a331631"
+      ],
+      "ss432-q41:answer": [
+        2772480,
+        42624,
+        "21a11e1e1a7aa25bad17fd6ffaa688ec92fe0703bd6676a22ff46d2752ee846b"
+      ],
+      "ss432-q42:prompt": [
+        2815104,
+        43392,
+        "0b7c12b47d4923ea91e34b041e4c957063bc2dbcdc455dd1fc1d895455ddd800"
+      ],
+      "ss432-q42:answer": [
+        2858496,
+        42624,
+        "be5cb6350ef84b5b1cb3bf89d4fc6c22b4982b1ab3b9bdda02c344c82853f9f5"
+      ],
+      "ss432-q43:prompt": [
+        2901120,
+        46464,
+        "6d89d0a7d1fc80c4f1def72834529ceb9ac5abfddbd0a04d7af285fd45e8d188"
+      ],
+      "ss432-q43:answer": [
+        2947584,
+        49728,
+        "188622a7ef94e36f06d6ea8e66337cb6f68a28c24515c5c9fa8e9b330637a298"
+      ],
+      "ss432-q44:prompt": [
+        2997312,
+        46656,
+        "c2cfe9cf579f9c2cb293675b45bb4f2c463d320dcfc7b3d70984ae7d6b32a59f"
+      ],
+      "ss432-q44:answer": [
+        3043968,
+        44736,
+        "95dd3a8b3f4881c1f6da26de291df0b9143b0980fa52e9ba08aef44ea3635143"
+      ],
+      "ss432-q45:prompt": [
+        3088704,
+        32640,
+        "3b4f86de28de2a2dbf713553386aaf8686ee32991ecd38e6f0332e6de0002978"
+      ],
+      "ss432-q45:answer": [
+        3121344,
+        40704,
+        "9460dd0dde513e93d085dd64999b6b2876d1646eb668c55980d9f6e70abcd417"
+      ],
+      "ss432-q46:prompt": [
+        3162048,
+        45504,
+        "60ad4b579b06bdae654a556b6a1fa6c061025a5a4bd3715f23242fdb79fdc33c"
+      ],
+      "ss432-q46:answer": [
+        3207552,
+        51648,
+        "d52a26486f08622610dcba66057d64d2cb1f58b8c1aa3b2bec6f8f2bf0124e1e"
+      ],
+      "ss432-q47:prompt": [
+        3259200,
+        46080,
+        "9c085e57343a70aba02a7100b06e4b10d382f2aabfd1ae8db04bfd1cd4771d97"
+      ],
+      "ss432-q47:answer": [
+        3305280,
+        53568,
+        "25477745b5e5713ac3a8e10fd16480384cb6bb2dffbbc9578faf0efa484e7a05"
+      ],
+      "ss432-q48:prompt": [
+        3358848,
+        46656,
+        "e2d8045f11dd72f88860ff59a86676f7cfb68dc733dd8550e945c5d21a364c07"
+      ],
+      "ss432-q48:answer": [
+        3405504,
+        46464,
+        "559ae0cfd7521574f0596b49436a0ca11878275a8b0d2ee3eb8e4d0e85ed6c24"
+      ],
+      "ss432-q49:prompt": [
+        3451968,
+        43008,
+        "9783c16d2f7738ee9b52305b3467c48eadbc6d4506f7e884972baa279402d8ab"
+      ],
+      "ss432-q49:answer": [
+        3494976,
+        47040,
+        "fbaaf9cffd1a01115309592c0b812c667b90ae129e0ea1a5ae9fb1b7fed028ed"
+      ],
+      "ss432-q50:prompt": [
+        3542016,
+        53952,
+        "77564d72be7c82063276c477a4811b3d5c16ac898caee4dd7cf65028ce81a4f1"
+      ],
+      "ss432-q50:answer": [
+        3595968,
+        52800,
+        "961cbab01e2531c4e15248d8244a564b03473237e15577ad21833ffee9c9653d"
+      ]
+    }
+  }
+}

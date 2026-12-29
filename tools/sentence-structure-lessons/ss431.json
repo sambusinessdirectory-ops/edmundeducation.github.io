@@ -1,0 +1,1735 @@
+{
+  "id": "ss431",
+  "order": 431,
+  "slug": "with-this-in-mind",
+  "title": "「With this in mind」承接上文，說明考慮後的決定",
+  "titleZh": "「With this in mind」承接上文，說明考慮後的決定",
+  "titleEn": "Using “With this in mind” to connect a consideration to a decision",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss431-formula-01",
+      "formula": "Statement. With this in mind, + main clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss431-example-01",
+      "en": "Many members worked on Saturdays. With this in mind, the committee revised the timetable.",
+      "zh": "不少會員星期六要上班。考慮到這一點，委員會修改了時間表。",
+      "highlight": "With this in mind, the committee revised the timetable."
+    },
+    {
+      "id": "ss431-example-02",
+      "en": "The path is narrow. With this in mind, please walk in single file.",
+      "zh": "小路狹窄。考慮到這一點，請大家排成一行向前走。",
+      "highlight": "With this in mind, please walk in single file."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss431-benefit-01",
+      "zh": "在報告裏先說明不少會員星期六要上班，再交代委員會的決定。讀者便知道委員會編排時間表時考慮過甚麼，毋須重述會員的工作安排。",
+      "en": "In a report, mention the Saturday work commitments before giving the committee’s decision. Readers can see what the committee considered without having to read the same information twice.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss431-benefit-02",
+      "zh": "發出指示前先交代理由，讀者較容易明白怎樣配合。第二個例句先指出路窄，讓大家知道為甚麼要排成一行。",
+      "en": "Give a reason before an instruction to help readers see how to cooperate. In the second example, the width of the path explains why people should walk in a line.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss431-benefit-03",
+      "zh": "把考慮因素與行動分成兩句，第一句可以容納較多細節。第二句用「With this in mind」承接，讀者一眼就能找出建議或決定。",
+      "en": "Separating the consideration from the action gives you room for detail in the first sentence. Starting the next with “With this in mind” makes the recommendation or decision easy to find.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss431-rule-01",
+      "zh": "先用完整句子說出作決定時考慮的一點。第二句的 this 指整個情況。例如「The last bus leaves at nine.」提到的尾班巴士開車時間，便可以是安排行程時要考慮的一點。",
+      "en": "Begin with a complete statement of a fact that matters to a decision. “This” refers to the whole situation. For example, “The last bus leaves at nine” gives a time to consider when planning an outing.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss431-rule-02",
+      "zh": "第二句以大寫 With 開首，依次寫「With this in mind」，然後加逗號。mind 前面用 in，不加 the 或 my。若原句用了 so 引出決定，改寫時省去 so。",
+      "en": "Start the second sentence with a capital “W” in “With this in mind” and add a comma. Use “in” before “mind”, without “the” or “my”. Leave out “so” if it introduced the decision.",
+      "examples": [
+        "It gets dark early, so we leave at four.",
+        "It gets dark early. With this in mind, we leave at four."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss431-rule-03",
+      "zh": "原句若先說決定，再用 because 解釋理由，先把 because 後面的內容寫成第一句。遇到人名和代名詞時，先寫人名，確保讀者知道代名詞指誰。",
+      "en": "If a decision comes before a “because” clause, turn the reason into the first sentence. If a name and a pronoun refer to the same person, give the name first to make the reference clear.",
+      "examples": [
+        "Ben booked a room because he needed a quiet place to work.",
+        "Ben needed a quiet place to work. With this in mind, he booked a room."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss431-rule-04",
+      "zh": "遇到「Knowing that …」或「Taking into account that …」，把 that 後面的情況獨立寫出。第二句要保留真正作決定的人，以及原來的時態和情態動詞。",
+      "en": "For “Knowing that …” or “Taking into account that …”, make the situation after “that” a sentence of its own. Keep the decision maker, tense and modal verbs in the second sentence.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss431-rule-05",
+      "zh": "第二句可以是陳述句，也可以是指示。若原文用 please、should 或 must，請保留原有的禮貌和語氣。不要把建議改成命令。",
+      "en": "The second sentence can be a statement or an instruction. Preserve “please”, “should” or “must” from the original to keep the same level of politeness and force. Keep advice as advice.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss431-rule-06",
+      "zh": "這個說法着重某人作決定時有考慮上文的情況。若只是描述天氣造成的自然結果，例如「It rained, so the ground got wet.」，就沒有作決定的人。",
+      "en": "This pattern highlights a consideration behind a decision. A natural result such as “It rained, so the ground got wet” involves no decision maker.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "把每題改寫成兩句。先寫出要考慮的情況，第二句用「With this in mind,」開首，寫出相應的決定、建議或指示。",
+      "保留原意、人物、時態和語氣。如原句先問原因再作答，把答覆中的理由放在第一句。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Write two sentences. Give the situation to consider first. Begin the second sentence with “With this in mind,” and give the decision, recommendation or instruction.",
+      "Keep the meaning, people, tenses and tone. For a question about the reason followed by an answer, put the reason from the reply first.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss431-q01",
+      "number": 1,
+      "prompt": "It was cold, so I wore a coat.",
+      "promptZh": "天氣寒冷，所以我穿了外套。",
+      "starter": "It",
+      "answer": "It was cold. With this in mind, I wore a coat.",
+      "answerZh": "天氣寒冷。考慮到這一點，我穿了外套。",
+      "highlight": "With this in mind, I wore a coat.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q02",
+      "number": 2,
+      "prompt": "We took a taxi because we were late.",
+      "promptZh": "我們乘的士，因為我們遲了。",
+      "starter": "We",
+      "answer": "We were late. With this in mind, we took a taxi.",
+      "answerZh": "我們遲了。考慮到這一點，我們乘的士。",
+      "highlight": "With this in mind, we took a taxi.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q03",
+      "number": 3,
+      "prompt": "Given that the steps are wet, walk slowly.",
+      "promptZh": "既然梯級濕滑，請慢慢走。",
+      "starter": "The",
+      "answer": "The steps are wet. With this in mind, walk slowly.",
+      "answerZh": "梯級濕滑。考慮到這一點，請慢慢走。",
+      "highlight": "With this in mind, walk slowly.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q04",
+      "number": 4,
+      "prompt": "She was tired, so she rested.",
+      "promptZh": "她累了，所以她休息了一會。",
+      "starter": "She",
+      "answer": "She was tired. With this in mind, she rested.",
+      "answerZh": "她累了。考慮到這一點，她休息了一會。",
+      "highlight": "With this in mind, she rested.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q05",
+      "number": 5,
+      "prompt": "The room is small. We therefore chose folding chairs.",
+      "promptZh": "房間不大。因此，我們選了摺椅。",
+      "starter": "The",
+      "answer": "The room is small. With this in mind, we chose folding chairs.",
+      "answerZh": "房間不大。考慮到這一點，我們選了摺椅。",
+      "highlight": "With this in mind, we chose folding chairs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q06",
+      "number": 6,
+      "prompt": "Knowing that he likes rice, I made fried rice.",
+      "promptZh": "我知道他喜歡吃飯，所以做了炒飯。",
+      "starter": "He",
+      "answer": "He likes rice. With this in mind, I made fried rice.",
+      "answerZh": "他喜歡吃飯。考慮到這一點，我做了炒飯。",
+      "highlight": "With this in mind, I made fried rice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q07",
+      "number": 7,
+      "prompt": "I bought two pens because they were cheap.",
+      "promptZh": "我買了兩枝筆，因為那些筆很便宜。",
+      "starter": "The",
+      "answer": "The pens were cheap. With this in mind, I bought two.",
+      "answerZh": "那些筆很便宜。考慮到這一點，我買了兩枝。",
+      "highlight": "With this in mind, I bought two.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q08",
+      "number": 8,
+      "prompt": "Why did I buy tea? Dad likes tea.",
+      "promptZh": "我為甚麼買茶葉？因為爸爸喜歡喝茶。",
+      "starter": "Dad",
+      "answer": "Dad likes tea. With this in mind, I bought tea.",
+      "answerZh": "爸爸喜歡喝茶。考慮到這一點，我買了茶葉。",
+      "highlight": "With this in mind, I bought tea.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q09",
+      "number": 9,
+      "prompt": "Given that it is hot, we should rest.",
+      "promptZh": "既然天氣炎熱，我們應該休息。",
+      "starter": "It",
+      "answer": "It is hot. With this in mind, we should rest.",
+      "answerZh": "天氣炎熱。考慮到這一點，我們應該休息。",
+      "highlight": "With this in mind, we should rest.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q10",
+      "number": 10,
+      "prompt": "Since the train was full, I waited for the next one.",
+      "promptZh": "由於列車已客滿，我等候下一班車。",
+      "starter": "The",
+      "answer": "The train was full. With this in mind, I waited for the next one.",
+      "answerZh": "列車已客滿。考慮到這一點，我等候下一班車。",
+      "highlight": "With this in mind, I waited for the next one.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q11",
+      "number": 11,
+      "prompt": "The shop closes early, so she goes at noon.",
+      "promptZh": "商店很早關門，所以她中午就去。",
+      "starter": "The",
+      "answer": "The shop closes early. With this in mind, she goes at noon.",
+      "answerZh": "商店很早關門。考慮到這一點，她中午就去。",
+      "highlight": "With this in mind, she goes at noon.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q12",
+      "number": 12,
+      "prompt": "Knowing that I had a test the next day, I went to bed early.",
+      "promptZh": "我知道翌日有測驗，所以提早睡覺。",
+      "starter": "I",
+      "answer": "I had a test the next day. With this in mind, I went to bed early.",
+      "answerZh": "我翌日有測驗。考慮到這一點，我提早睡覺。",
+      "highlight": "With this in mind, I went to bed early.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q13",
+      "number": 13,
+      "prompt": "We use soft balls because the children are young.",
+      "promptZh": "我們用軟球，因為孩子們年紀小。",
+      "starter": "The",
+      "answer": "The children are young. With this in mind, we use soft balls.",
+      "answerZh": "孩子們年紀小。考慮到這一點，我們用軟球。",
+      "highlight": "With this in mind, we use soft balls.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss431-q14",
+      "number": 14,
+      "prompt": "Taking into account that you need quiet, I have turned the radio off.",
+      "promptZh": "考慮到你需要安靜，我已關掉收音機。",
+      "starter": "You",
+      "answer": "You need quiet. With this in mind, I have turned the radio off.",
+      "answerZh": "你需要安靜。考慮到這一點，我已關掉收音機。",
+      "highlight": "With this in mind, I have turned the radio off.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q15",
+      "number": 15,
+      "prompt": "The bus was late. He therefore decided to walk.",
+      "promptZh": "巴士遲到。因此，他決定走路。",
+      "starter": "The",
+      "answer": "The bus was late. With this in mind, he decided to walk.",
+      "answerZh": "巴士遲到。考慮到這一點，他決定走路。",
+      "highlight": "With this in mind, he decided to walk.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q16",
+      "number": 16,
+      "prompt": "Given that the path is long, please bring some water.",
+      "promptZh": "由於路程很長，請帶點水。",
+      "starter": "The",
+      "answer": "The path is long. With this in mind, please bring some water.",
+      "answerZh": "路程很長。考慮到這一點，請帶點水。",
+      "highlight": "With this in mind, please bring some water.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q17",
+      "number": 17,
+      "prompt": "Why did Eva join a tennis club? She wanted more practice.",
+      "promptZh": "伊娃為甚麼加入網球會？她想多加練習。",
+      "starter": "Eva",
+      "answer": "Eva wanted more practice. With this in mind, she joined a tennis club.",
+      "answerZh": "伊娃想多加練習。考慮到這一點，她加入了網球會。",
+      "highlight": "With this in mind, she joined a tennis club.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q18",
+      "number": 18,
+      "prompt": "As it might rain, we booked an indoor court.",
+      "promptZh": "由於可能會下雨，我們預訂了室內球場。",
+      "starter": "It",
+      "answer": "It might rain. With this in mind, we booked an indoor court.",
+      "answerZh": "可能會下雨。考慮到這一點，我們預訂了室內球場。",
+      "highlight": "With this in mind, we booked an indoor court.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q19",
+      "number": 19,
+      "prompt": "The price had fallen. This influenced their decision to buy the flat.",
+      "promptZh": "價錢下跌了。這影響了他們買下那個單位的決定。",
+      "starter": "The",
+      "answer": "The price had fallen. With this in mind, they decided to buy the flat.",
+      "answerZh": "價錢下跌了。考慮到這一點，他們決定買下那個單位。",
+      "highlight": "With this in mind, they decided to buy the flat.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q20",
+      "number": 20,
+      "prompt": "My brother packs his lunch at night because he starts work early.",
+      "promptZh": "哥哥晚上就準備好午餐，因為他很早上班。",
+      "starter": "My",
+      "answer": "My brother starts work early. With this in mind, he packs his lunch at night.",
+      "answerZh": "哥哥很早上班。考慮到這一點，他晚上就準備好午餐。",
+      "highlight": "With this in mind, he packs his lunch at night.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q21",
+      "number": 21,
+      "prompt": "Knowing that some guests do not eat meat, we ordered vegetarian dishes.",
+      "promptZh": "我們知道有些客人不吃肉，所以點了素菜。",
+      "starter": "Some",
+      "answer": "Some guests do not eat meat. With this in mind, we ordered vegetarian dishes.",
+      "answerZh": "有些客人不吃肉。考慮到這一點，我們點了素菜。",
+      "highlight": "With this in mind, we ordered vegetarian dishes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q22",
+      "number": 22,
+      "prompt": "Taking into account that the lift is out of order, you should allow extra time.",
+      "promptZh": "考慮到升降機壞了，你應該多預留一點時間。",
+      "starter": "The",
+      "answer": "The lift is out of order. With this in mind, you should allow extra time.",
+      "answerZh": "升降機壞了。考慮到這一點，你應該多預留一點時間。",
+      "highlight": "With this in mind, you should allow extra time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q23",
+      "number": 23,
+      "prompt": "The pupils had never met before, so the teacher started with a game.",
+      "promptZh": "學生們之前從未見過面，所以老師先讓大家玩遊戲。",
+      "starter": "The",
+      "answer": "The pupils had never met before. With this in mind, the teacher started with a game.",
+      "answerZh": "學生們之前從未見過面。考慮到這一點，老師先讓大家玩遊戲。",
+      "highlight": "With this in mind, the teacher started with a game.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q24",
+      "number": 24,
+      "prompt": "Given that space is limited, we will keep only one desk.",
+      "promptZh": "由於空間有限，我們只會保留一張書桌。",
+      "starter": "Space",
+      "answer": "Space is limited. With this in mind, we will keep only one desk.",
+      "answerZh": "空間有限。考慮到這一點，我們只會保留一張書桌。",
+      "highlight": "With this in mind, we will keep only one desk.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q25",
+      "number": 25,
+      "prompt": "Why should you sit near the back? The music may be loud.",
+      "promptZh": "你為甚麼應該坐近後排？音樂聲可能很大。",
+      "starter": "The",
+      "answer": "The music may be loud. With this in mind, you should sit near the back.",
+      "answerZh": "音樂聲可能很大。考慮到這一點，你應該坐近後排。",
+      "highlight": "With this in mind, you should sit near the back.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q26",
+      "number": 26,
+      "prompt": "Since we were carrying heavy bags, we chose the shorter route.",
+      "promptZh": "由於我們提着沉重的袋子，我們選了較短的路線。",
+      "starter": "We",
+      "answer": "We were carrying heavy bags. With this in mind, we chose the shorter route.",
+      "answerZh": "我們提着沉重的袋子。考慮到這一點，我們選了較短的路線。",
+      "highlight": "With this in mind, we chose the shorter route.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss431-q27",
+      "number": 27,
+      "prompt": "The doors open at seven. For that reason, please arrive a little earlier.",
+      "promptZh": "七時開始入場。因此，請早一點到達。",
+      "starter": "The",
+      "answer": "The doors open at seven. With this in mind, please arrive a little earlier.",
+      "answerZh": "七時開始入場。考慮到這一點，請早一點到達。",
+      "highlight": "With this in mind, please arrive a little earlier.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q28",
+      "number": 28,
+      "prompt": "He enjoyed drawing. This influenced his parents’ choice of an art class for him.",
+      "promptZh": "他喜歡繪畫。這影響了父母為他選擇美術班的決定。",
+      "starter": "He",
+      "answer": "He enjoyed drawing. With this in mind, his parents chose an art class for him.",
+      "answerZh": "他喜歡繪畫。考慮到這一點，父母為他選了美術班。",
+      "highlight": "With this in mind, his parents chose an art class for him.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q29",
+      "number": 29,
+      "prompt": "The shopkeeper put up a sign because the floor had just been washed.",
+      "promptZh": "店主放了告示牌，因為地板剛清洗過。",
+      "starter": "The",
+      "answer": "The floor had just been washed. With this in mind, the shopkeeper put up a sign.",
+      "answerZh": "地板剛清洗過。考慮到這一點，店主放了告示牌。",
+      "highlight": "With this in mind, the shopkeeper put up a sign.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q30",
+      "number": 30,
+      "prompt": "Taking into account that some listeners are new to the topic, I will begin with an example.",
+      "promptZh": "考慮到部分聽眾初次接觸這個題目，我會先舉一個例子。",
+      "starter": "Some",
+      "answer": "Some listeners are new to the topic. With this in mind, I will begin with an example.",
+      "answerZh": "部分聽眾初次接觸這個題目。考慮到這一點，我會先舉一個例子。",
+      "highlight": "With this in mind, I will begin with an example.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q31",
+      "number": 31,
+      "prompt": "Why did we move the meeting to the afternoon? Many pupils have lessons in the morning.",
+      "promptZh": "我們為甚麼把會議改在下午舉行？因為很多學生上午要上課。",
+      "starter": "Many",
+      "answer": "Many pupils have lessons in the morning. With this in mind, we moved the meeting to the afternoon.",
+      "answerZh": "很多學生上午要上課。考慮到這一點，我們把會議改在下午舉行。",
+      "highlight": "With this in mind, we moved the meeting to the afternoon.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q32",
+      "number": 32,
+      "prompt": "As tickets sell out quickly, you should book as soon as possible.",
+      "promptZh": "由於門票很快售罄，你應該盡早訂票。",
+      "starter": "Tickets",
+      "answer": "Tickets sell out quickly. With this in mind, you should book as soon as possible.",
+      "answerZh": "門票很快售罄。考慮到這一點，你應該盡早訂票。",
+      "highlight": "With this in mind, you should book as soon as possible.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q33",
+      "number": 33,
+      "prompt": "The bridge will be closed on Sunday, so drivers should use the tunnel.",
+      "promptZh": "大橋星期日會封閉，所以駕駛人士應改用隧道。",
+      "starter": "The",
+      "answer": "The bridge will be closed on Sunday. With this in mind, drivers should use the tunnel.",
+      "answerZh": "大橋星期日會封閉。考慮到這一點，駕駛人士應改用隧道。",
+      "highlight": "With this in mind, drivers should use the tunnel.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q34",
+      "number": 34,
+      "prompt": "Given that our budget is tight, we have decided against hiring a coach.",
+      "promptZh": "由於我們的預算很緊絀，我們決定不租旅遊巴。",
+      "starter": "Our",
+      "answer": "Our budget is tight. With this in mind, we have decided against hiring a coach.",
+      "answerZh": "我們的預算很緊絀。考慮到這一點，我們決定不租旅遊巴。",
+      "highlight": "With this in mind, we have decided against hiring a coach.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q35",
+      "number": 35,
+      "prompt": "My sister works from home. This influenced her choice of a flat with a study.",
+      "promptZh": "姐姐在家工作。這是她選擇有書房單位時考慮的因素。",
+      "starter": "My",
+      "answer": "My sister works from home. With this in mind, she chose a flat with a study.",
+      "answerZh": "姐姐在家工作。考慮到這一點，她選了有書房的單位。",
+      "highlight": "With this in mind, she chose a flat with a study.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q36",
+      "number": 36,
+      "prompt": "Knowing that the children had never visited a museum, the guide allowed time for questions.",
+      "promptZh": "導遊知道孩子們從未參觀過博物館，所以預留了時間讓他們發問。",
+      "starter": "The",
+      "answer": "The children had never visited a museum. With this in mind, the guide allowed time for questions.",
+      "answerZh": "孩子們從未參觀過博物館。考慮到這一點，導遊預留了時間讓他們發問。",
+      "highlight": "With this in mind, the guide allowed time for questions.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q37",
+      "number": 37,
+      "prompt": "I brought two cameras because my old camera sometimes stops working.",
+      "promptZh": "我帶了兩部相機，因為我的舊相機有時會失靈。",
+      "starter": "My",
+      "answer": "My old camera sometimes stops working. With this in mind, I brought two cameras.",
+      "answerZh": "我的舊相機有時會失靈。考慮到這一點，我帶了兩部相機。",
+      "highlight": "With this in mind, I brought two cameras.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q38",
+      "number": 38,
+      "prompt": "Several players had exams. The coach therefore cancelled Friday's practice.",
+      "promptZh": "幾名球員要考試。因此，教練取消了星期五的練習。",
+      "starter": "Several",
+      "answer": "Several players had exams. With this in mind, the coach cancelled Friday's practice.",
+      "answerZh": "幾名球員要考試。考慮到這一點，教練取消了星期五的練習。",
+      "highlight": "With this in mind, the coach cancelled Friday's practice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q39",
+      "number": 39,
+      "prompt": "Taking into account that the last ferry leaves at eight, we must finish dinner by seven.",
+      "promptZh": "考慮到尾班渡輪八時開出，我們最遲必須在七時吃完晚飯。",
+      "starter": "The",
+      "answer": "The last ferry leaves at eight. With this in mind, we must finish dinner by seven.",
+      "answerZh": "尾班渡輪八時開出。考慮到這一點，我們最遲必須在七時吃完晚飯。",
+      "highlight": "With this in mind, we must finish dinner by seven.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss431-q40",
+      "number": 40,
+      "prompt": "Given that not everyone has a smartphone, please provide a paper copy as well.",
+      "promptZh": "由於並非人人都有智能電話，請同時提供一份紙本。",
+      "starter": "Not",
+      "answer": "Not everyone has a smartphone. With this in mind, please provide a paper copy as well.",
+      "answerZh": "並非人人都有智能電話。考慮到這一點，請同時提供一份紙本。",
+      "highlight": "With this in mind, please provide a paper copy as well.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss431-q41",
+      "number": 41,
+      "prompt": "Since the road outside the school gets busy, the school arranged a separate entrance for cyclists.",
+      "promptZh": "由於學校外的道路交通繁忙，校方另設入口給騎單車的人使用。",
+      "starter": "The",
+      "answer": "The road outside the school gets busy. With this in mind, the school arranged a separate entrance for cyclists.",
+      "answerZh": "學校外的道路交通繁忙。考慮到這一點，校方另設入口給騎單車的人使用。",
+      "highlight": "With this in mind, the school arranged a separate entrance for cyclists.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss431-q42",
+      "number": 42,
+      "prompt": "I have cut this one to ten minutes because you said the last talk was too long.",
+      "promptZh": "我已把這次講座縮短至十分鐘，因為你說上次講座太長。",
+      "starter": "You",
+      "answer": "You said the last talk was too long. With this in mind, I have cut this one to ten minutes.",
+      "answerZh": "你說上次講座太長。考慮到這一點，我已把這次講座縮短至十分鐘。",
+      "highlight": "With this in mind, I have cut this one to ten minutes.",
+      "acceptedAnswers": [
+        "You said that the last talk was too long. With this in mind, I have cut this one to ten minutes."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss431-q43",
+      "number": 43,
+      "prompt": "Why do we ask you to wear shoes that can get wet? We may have to cross a stream.",
+      "promptZh": "為甚麼我們請你穿可以弄濕的鞋子？因為我們可能需要涉水過溪。",
+      "starter": "We",
+      "answer": "We may have to cross a stream. With this in mind, we ask you to wear shoes that can get wet.",
+      "answerZh": "我們可能需要涉水過溪。考慮到這一點，我們請你穿可以弄濕的鞋子。",
+      "highlight": "With this in mind, we ask you to wear shoes that can get wet.",
+      "acceptedAnswers": [
+        "We may have to cross a stream. With this in mind, we ask you to wear shoes which can get wet."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss431-q44",
+      "number": 44,
+      "prompt": "Taking into account that many users read on small screens, the designers put the main buttons at the top.",
+      "promptZh": "考慮到很多用戶在小屏幕上閱讀，設計師把主要按鈕放在頂部。",
+      "starter": "Many",
+      "answer": "Many users read on small screens. With this in mind, the designers put the main buttons at the top.",
+      "answerZh": "很多用戶在小屏幕上閱讀。考慮到這一點，設計師把主要按鈕放在頂部。",
+      "highlight": "With this in mind, the designers put the main buttons at the top.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss431-q45",
+      "number": 45,
+      "prompt": "The ground was still wet after the rain. This influenced the organiser's decision to move the games into the hall.",
+      "promptZh": "雨後地面仍然濕滑。這是主辦單位決定把遊戲移到禮堂時考慮的因素。",
+      "starter": "The",
+      "answer": "The ground was still wet after the rain. With this in mind, the organiser decided to move the games into the hall.",
+      "answerZh": "雨後地面仍然濕滑。考慮到這一點，主辦單位決定把遊戲移到禮堂進行。",
+      "highlight": "With this in mind, the organiser decided to move the games into the hall.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss431-q46",
+      "number": 46,
+      "prompt": "Some readers may have missed the first article, so the editor added a short summary.",
+      "promptZh": "部分讀者可能錯過了第一篇文章，所以編輯加了一段簡短的摘要。",
+      "starter": "Some",
+      "answer": "Some readers may have missed the first article. With this in mind, the editor added a short summary.",
+      "answerZh": "部分讀者可能錯過了第一篇文章。考慮到這一點，編輯加了一段簡短的摘要。",
+      "highlight": "With this in mind, the editor added a short summary.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss431-q47",
+      "number": 47,
+      "prompt": "Knowing that we would not be home before dark, my father left a light on for us.",
+      "promptZh": "爸爸知道我們要到天黑後才回家，所以留了一盞燈給我們。",
+      "starter": "We",
+      "answer": "We would not be home before dark. With this in mind, my father left a light on for us.",
+      "answerZh": "我們要到天黑後才回家。考慮到這一點，爸爸留了一盞燈給我們。",
+      "highlight": "With this in mind, my father left a light on for us.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss431-q48",
+      "number": 48,
+      "prompt": "The first train may be crowded. You should therefore allow time to wait for the next one.",
+      "promptZh": "頭班列車可能很擠迫。因此，你應該預留時間等下一班車。",
+      "starter": "The",
+      "answer": "The first train may be crowded. With this in mind, you should allow time to wait for the next one.",
+      "answerZh": "頭班列車可能很擠迫。考慮到這一點，你應該預留時間等下一班車。",
+      "highlight": "With this in mind, you should allow time to wait for the next one.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss431-q49",
+      "number": 49,
+      "prompt": "Given that some people cannot visit during the week, the library will open on Sunday afternoons.",
+      "promptZh": "由於有些人平日不能到訪，圖書館會在星期日下午開放。",
+      "starter": "Some",
+      "answer": "Some people cannot visit during the week. With this in mind, the library will open on Sunday afternoons.",
+      "answerZh": "有些人平日不能到訪。考慮到這一點，圖書館會在星期日下午開放。",
+      "highlight": "With this in mind, the library will open on Sunday afternoons.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss431-q50",
+      "number": 50,
+      "prompt": "We will review the main points today because the children who joined last week have missed two lessons.",
+      "promptZh": "我們今天會重溫要點，因為上星期加入的孩子少上了兩堂課。",
+      "starter": "The",
+      "answer": "The children who joined last week have missed two lessons. With this in mind, we will review the main points today.",
+      "answerZh": "上星期加入的孩子少上了兩堂課。考慮到這一點，我們今天會重溫要點。",
+      "highlight": "With this in mind, we will review the main points today.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Statement. With this in mind, + main clause.",
+  "example": "Many members worked on Saturdays. With this in mind, the committee revised the timetable.",
+  "exampleZh": "不少會員星期六要上班。考慮到這一點，委員會修改了時間表。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss431.pdf",
+    "briefPage": 86,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "754ca7167ed541d8bdf6496f8ef0e39d16fcfa9c34d1c36e0f95e73ee30dad10",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss431.890b7a1c4e5dde09bb5c56b308931fee.bin",
+    "bytes": 3877248,
+    "sha256": "890b7a1c4e5dde09bb5c56b308931fee820c4171e158b8494bc65c760447421d",
+    "ranges": {
+      "ss431-example-01": [
+        0,
+        46080,
+        "973df88eefef2969e2491ead43e00822e7c4922752b6b85dcb190b73ec3d4a6b"
+      ],
+      "ss431-example-02": [
+        46080,
+        37248,
+        "f98ff19a4f3830b69daab33ef47b12bbe48aa588b4f1d4449a0345056cf53c14"
+      ],
+      "ss431-q01:prompt": [
+        83328,
+        21888,
+        "eff431a478179ed5009c18d21d23d69bc6d01b48ed087f51746cb7a3e6dd1ec0"
+      ],
+      "ss431-q01:answer": [
+        105216,
+        29760,
+        "7d06342e878f8c35fcd83db6f46f3b0a2a8c8b24f71d50d381a74819c77417e5"
+      ],
+      "ss431-q02:prompt": [
+        134976,
+        23424,
+        "5e32f3aa6e74a54224cdda50b818bf42f93a3f305d2e5444310b6aa5b31f5a4d"
+      ],
+      "ss431-q02:answer": [
+        158400,
+        28224,
+        "f2ea82a08f34594e2150a23fbf33f1ba78f705cd4f44e8bff7c8a816ea4cb827"
+      ],
+      "ss431-q03:prompt": [
+        186624,
+        24960,
+        "c821a79168e40505260a97734f2e747dbcd31aea48d7192ce5443b91e0c5cfc3"
+      ],
+      "ss431-q03:answer": [
+        211584,
+        29760,
+        "5fa6d2930731d121f66c3ddd9a0e5297c15aacbed7d7568736ff2f93087b556f"
+      ],
+      "ss431-q04:prompt": [
+        241344,
+        20544,
+        "88106a86f7f00c223e3a65ae611c2fd9260dc15f8f122c78179a58be36512fa0"
+      ],
+      "ss431-q04:answer": [
+        261888,
+        27648,
+        "6706fc2f0f4968808e49dcaa1a21558717a65d0c1a5a0a6123281be410e90597"
+      ],
+      "ss431-q05:prompt": [
+        289536,
+        30912,
+        "931b2cdc8df55fdf88e69098d96f467cb33b29bf7e222d5d8c30a2f0917d3a86"
+      ],
+      "ss431-q05:answer": [
+        320448,
+        35328,
+        "e420977c76db1021e25e051a23442cca8790476ee931e0e2123e53093ded4a01"
+      ],
+      "ss431-q06:prompt": [
+        355776,
+        26880,
+        "18528940dc2f7a7f869c46ab618ba0a8721fa19263ab01a392a24d12d96b16b8"
+      ],
+      "ss431-q06:answer": [
+        382656,
+        32064,
+        "ec6f0ad60944bbce1482cf21f3eed63dd7cc6baf25f80cdb2186d3e7c1e2342d"
+      ],
+      "ss431-q07:prompt": [
+        414720,
+        23616,
+        "c44c13e9f01404476d3e893d90560fa5e0accc698eae26688fbebaeb9ce19aa4"
+      ],
+      "ss431-q07:answer": [
+        438336,
+        28800,
+        "bc3000773f42efca14472038476b5e4b3e9d644b4df01e4d47cca1585de4e40b"
+      ],
+      "ss431-q08:prompt": [
+        467136,
+        24384,
+        "05bac59315b680c19266e0816f04a7b50b979e537701b6b81f677ed3dab48f5f"
+      ],
+      "ss431-q08:answer": [
+        491520,
+        28608,
+        "88c56d44df7f20016a7fd5959513b4a695bcfcaef69bee9661f6aae6a3452f39"
+      ],
+      "ss431-q09:prompt": [
+        520128,
+        22848,
+        "410a6d0cd23af77d09ef535532ac174826d90980fc8c8fa7596a15a9103bdd1d"
+      ],
+      "ss431-q09:answer": [
+        542976,
+        26880,
+        "5ff6569f6d4a360e0bda8308c85c7c13de787a536bdad09cb24b54a867cb6eac"
+      ],
+      "ss431-q10:prompt": [
+        569856,
+        27456,
+        "0dbff6429dc8d3eeb377460e17d4c4148d4a3c320bff50827a1fa2f6ef7b7762"
+      ],
+      "ss431-q10:answer": [
+        597312,
+        35520,
+        "e0c3056e8e0cdacbcc8fd2a061883fb86ee2eccdbfd818d0960b8ad04da89ed1"
+      ],
+      "ss431-q11:prompt": [
+        632832,
+        25920,
+        "33db943c116eb8d3f420dcb29ead5a5b2af4f0443de9dd11f90639e1946f002b"
+      ],
+      "ss431-q11:answer": [
+        658752,
+        33600,
+        "737c4c74ee23619b792f8e51ceda7a8ea14a22065e57382a3317aed29d3deaec"
+      ],
+      "ss431-q12:prompt": [
+        692352,
+        33600,
+        "12ad5289badeb0b6a4dc74803c73ee0e31f864647634161b0a07323cd2309af0"
+      ],
+      "ss431-q12:answer": [
+        725952,
+        37824,
+        "62987013a52fd37217fc6bcae530885b6a88028a2b07b52d52365f2212418422"
+      ],
+      "ss431-q13:prompt": [
+        763776,
+        26688,
+        "e62a071076bcf138abaf0e47d6c6a773b32dc5d65a1d3575813d0bd9f40c0e16"
+      ],
+      "ss431-q13:answer": [
+        790464,
+        33024,
+        "50c8a76af21ea58e9e971abf790945d735b98d8c5d2f1e3feb9efca1260f92cd"
+      ],
+      "ss431-q14:prompt": [
+        823488,
+        36096,
+        "2d0e9820de8ffdd1e17a46e16545112b19bf22f80c07afc67b9be465350a51cd"
+      ],
+      "ss431-q14:answer": [
+        859584,
+        34752,
+        "abaf0a7091b7e40dac348ce40db48b836afb82432a7cc753aa1602e88351f381"
+      ],
+      "ss431-q15:prompt": [
+        894336,
+        29184,
+        "4ac05b17ef260c39e1d0c18ba2ad298e5926506bbd37920d9cb2fc4be2147146"
+      ],
+      "ss431-q15:answer": [
+        923520,
+        32832,
+        "55b63f5bc34be60c0fdb0725aa70fee0d9daf46a5c76f7fb944f39456bd1d0c5"
+      ],
+      "ss431-q16:prompt": [
+        956352,
+        28800,
+        "78355fa1d77f1364febd1d9f52a0f34330240eeb6bdfe5459340d091450a99a2"
+      ],
+      "ss431-q16:answer": [
+        985152,
+        33984,
+        "f97d7e09d232d64f6f4f594e8072e7fa20ba57d47afc8450bcea291b20a72afc"
+      ],
+      "ss431-q17:prompt": [
+        1019136,
+        34176,
+        "46fb51ab5c10e3fdeac2f2d44cf2b7923db58695b30304ab95fdf0a83b798abc"
+      ],
+      "ss431-q17:answer": [
+        1053312,
+        38784,
+        "17bf6c6bc9d768815a0e5a807bde998a619ff871f0d3232c2566a4a7e42fa5a9"
+      ],
+      "ss431-q18:prompt": [
+        1092096,
+        25728,
+        "3a82ba66426d4ec9732b0271ec65170d9d0d1bb1325e34b956dd117b5e7acfdc"
+      ],
+      "ss431-q18:answer": [
+        1117824,
+        32832,
+        "b62fdbe6da11436b775ecf2ee9f6415eeb8f7928a2bcb3c61e60cd9be558fa76"
+      ],
+      "ss431-q19:prompt": [
+        1150656,
+        38208,
+        "95a6d2a586d256599f3a4242e3878e6e9acf57de8b4f54802f1de1229e8161b7"
+      ],
+      "ss431-q19:answer": [
+        1188864,
+        38208,
+        "5a1db7d54d2e87b995a64a449ceb2162190367026f8f709acb54be35030b60a1"
+      ],
+      "ss431-q20:prompt": [
+        1227072,
+        31296,
+        "bb717e44567e853f859b113a4cda12c5d6dd93181d8df4510028faa90a4331ce"
+      ],
+      "ss431-q20:answer": [
+        1258368,
+        39360,
+        "790b0d95992ab47f7c27c3ede1681aee20c6afa2c4c8909046f9b206f65313f4"
+      ],
+      "ss431-q21:prompt": [
+        1297728,
+        39360,
+        "9433cdf3c3069aee7aac265fc6fc0985dd4a111e62c3544d6302f69b96eb99e1"
+      ],
+      "ss431-q21:answer": [
+        1337088,
+        43392,
+        "3dd92ff2cbdcaadf0d8f082c30e0c7c310f97499be9b198e79287a34f8032acb"
+      ],
+      "ss431-q22:prompt": [
+        1380480,
+        40320,
+        "29e4fcc2f14fe96f67425b6c2e5c9994e8622b2d9c0f9c20facf8fdda5f352d1"
+      ],
+      "ss431-q22:answer": [
+        1420800,
+        38784,
+        "6b5f2188b4dac7ca7cc8548bd0dd0252064aa17edcdf2156868c97e261fa698a"
+      ],
+      "ss431-q23:prompt": [
+        1459584,
+        35904,
+        "99d35f688916ad6b680cf62f15ca7624111b4cdda1fc91117dc5becc67b0cf33"
+      ],
+      "ss431-q23:answer": [
+        1495488,
+        43584,
+        "1dc6dc52270bc8e3abe420ab9178b7576fc62aa72b5b9da63f74ec0ca14beee4"
+      ],
+      "ss431-q24:prompt": [
+        1539072,
+        33408,
+        "33769f14c0a4d999790391298488a7b26884955b65ffeff2616167b0d24c9a0e"
+      ],
+      "ss431-q24:answer": [
+        1572480,
+        38016,
+        "ac0c11f7fbe2ee2db8cc7829868a522915d4b4a61f45bf9b6107b07e736e1f02"
+      ],
+      "ss431-q25:prompt": [
+        1610496,
+        29568,
+        "4580c8aff6de85291d4e75d2b44d43e556730c4c05bb5e10caa8cd8099b0955a"
+      ],
+      "ss431-q25:answer": [
+        1640064,
+        37056,
+        "80511538747bc20a0ecbdae986cdaec14e081255ae32ae4dd6a544f9a5c1a69a"
+      ],
+      "ss431-q26:prompt": [
+        1677120,
+        31104,
+        "3d9a68d1ee9bd13668770be5369e907062075ad4a76c35bc1e91bff1c7039604"
+      ],
+      "ss431-q26:answer": [
+        1708224,
+        38400,
+        "20d52e3996ec691261660c04e385674da1b095b24d66ed0bcf5ba5a3832cbd85"
+      ],
+      "ss431-q27:prompt": [
+        1746624,
+        39744,
+        "7537c50ddaa84d4f179dbf0f7c0a23097550f713e4990ea751701934bedfa47e"
+      ],
+      "ss431-q27:answer": [
+        1786368,
+        40512,
+        "f0b228bc5104a9056749c40ff308fd1f787cbac30bb38c6d933bcd494b117374"
+      ],
+      "ss431-q28:prompt": [
+        1826880,
+        42048,
+        "35092989042417da581dab6c0335ec1155f9e1b29f47c1fb22243dc2921560ed"
+      ],
+      "ss431-q28:answer": [
+        1868928,
+        41088,
+        "91cc411becb8a0918db27ec0486a09eeb011cc9a2524251a9c0fef6bc1b3ca19"
+      ],
+      "ss431-q29:prompt": [
+        1910016,
+        34176,
+        "c8f5d00d1a89cb015235da96742ca4c3945db4381f8a4386460e1bd930e8e0cd"
+      ],
+      "ss431-q29:answer": [
+        1944192,
+        40512,
+        "4c40d651ff718f660d01ffaddc0c3932f82df49d9c8770c3bebf16a0b0cab58f"
+      ],
+      "ss431-q30:prompt": [
+        1984704,
+        44352,
+        "13754d1721554af8608b1983021d3e67e655ce7a3e8beefd869b7939d1014bc4"
+      ],
+      "ss431-q30:answer": [
+        2029056,
+        43200,
+        "a12e6732e504e6d639fe6b4abcc3c9317fc0360b0c641ce0399253939d55db1e"
+      ],
+      "ss431-q31:prompt": [
+        2072256,
+        42816,
+        "444231629c8d9a8ca02870ee4581ac4e2a809b28c312161b9d70201f1eebddc9"
+      ],
+      "ss431-q31:answer": [
+        2115072,
+        48192,
+        "232e7e0a1ce052d2cbb7fbe9578ae5b7c54eececdd953d219aa6c768fd4b9c4d"
+      ],
+      "ss431-q32:prompt": [
+        2163264,
+        33600,
+        "b4a8571b7ea5b19307cb507f22acd6107ffe477c21adfb272300b55cc80e66fe"
+      ],
+      "ss431-q32:answer": [
+        2196864,
+        40320,
+        "56c866160a3488815981f9eef8c343f78f5149ccd77c080c27ac6b1e78b81b2c"
+      ],
+      "ss431-q33:prompt": [
+        2237184,
+        35328,
+        "6eb6fecd6c8e988f227acc019c4d400a946927ff6956bb73ac5a919ef65425d0"
+      ],
+      "ss431-q33:answer": [
+        2272512,
+        42816,
+        "a3562fefeb71dca7896e0bae5a4622605a227a3a5c1e53433354179dab5bae2f"
+      ],
+      "ss431-q34:prompt": [
+        2315328,
+        39168,
+        "1ceb9d878697898d7a2b23457346d03549ad036d482440eea7accc401b237a84"
+      ],
+      "ss431-q34:answer": [
+        2354496,
+        43392,
+        "01169a10440d02f1fc5a576c898aaf36be3f09b5670268486c0e1a548229e079"
+      ],
+      "ss431-q35:prompt": [
+        2397888,
+        41472,
+        "9dde71b2fd263b72a14ad293f95f5dd2ff2b515f5d56433e614d79abb5a92ad2"
+      ],
+      "ss431-q35:answer": [
+        2439360,
+        41088,
+        "819dfd91534eef154cc9764ae5c7a79b41f81267d424be97d7c8718a92d9fb97"
+      ],
+      "ss431-q36:prompt": [
+        2480448,
+        45120,
+        "f476c022ebd2fe9fd796731480018067138eb82ecd901bf1142683cd8e371dad"
+      ],
+      "ss431-q36:answer": [
+        2525568,
+        49344,
+        "4c59f1218752e10763c34979619376e3beccc64d6f5be5007947a7b71e7c7b54"
+      ],
+      "ss431-q37:prompt": [
+        2574912,
+        37248,
+        "438a05a49f4975e164083a1ac698f8bba736155b548e1ffdfb7880615dedf24b"
+      ],
+      "ss431-q37:answer": [
+        2612160,
+        44160,
+        "bb930c4a9fb2ac115fee7d2b3b655c5efeb0a135692da8e80c8f4e38bb5614eb"
+      ],
+      "ss431-q38:prompt": [
+        2656320,
+        40512,
+        "5e315e1a65f17e15f34bd33de07e0e00fc11349144b0e50b5be9704fc467d61a"
+      ],
+      "ss431-q38:answer": [
+        2696832,
+        44736,
+        "f031ebb9db1cfd5970eef0c53f33788a640a245b47846ddc2a0751c5df189843"
+      ],
+      "ss431-q39:prompt": [
+        2741568,
+        43584,
+        "eedc0aa8211c769ebded93d8112c9d3db36a909404e6143885609b87943d9d5c"
+      ],
+      "ss431-q39:answer": [
+        2785152,
+        42048,
+        "db10d40d100d923327c8191394a453c51221981dce4aac4b6959529bf916cc8a"
+      ],
+      "ss431-q40:prompt": [
+        2827200,
+        42432,
+        "5e4c17375cb29167d88a4305628cea1e75bf320de52ff87207b8f2aab2cff6b7"
+      ],
+      "ss431-q40:answer": [
+        2869632,
+        47040,
+        "b0feb70e02414ff6070f6b3cece5aaa7ddd56a752ec38ec4bb6492c2f6eb61e9"
+      ],
+      "ss431-q41:prompt": [
+        2916672,
+        49152,
+        "d8fc7156323eec439b408a4297acdba43d9ec2d88a26b8abfec097afa7b36aff"
+      ],
+      "ss431-q41:answer": [
+        2965824,
+        56448,
+        "32534555ed39e5807fccd3f7f6958e1a7b57f357805d587911eb976b510fb466"
+      ],
+      "ss431-q42:prompt": [
+        3022272,
+        38592,
+        "75bc28c7e8a309c3326848d598e56b7c68f55db2bb914344ae9091896762831f"
+      ],
+      "ss431-q42:answer": [
+        3060864,
+        46272,
+        "ddbb0c0d09dea09cbbc51db9cefe7980f4cefe20c3e00b8b6ece9235ced8220a"
+      ],
+      "ss431-q43:prompt": [
+        3107136,
+        39552,
+        "02935d1640b9af8922148cb15cd5f7a1a3c1689e7f8db9104443d2f4d6ba7c44"
+      ],
+      "ss431-q43:answer": [
+        3146688,
+        45696,
+        "ab926ffb57ce9f1e634581c3e7989c2439993df7b26367a6ce0a701403f6c302"
+      ],
+      "ss431-q44:prompt": [
+        3192384,
+        53376,
+        "3ddfe6e043314d445dcc904d19080053bdf1f95109e58fd8b96c63bac41792c2"
+      ],
+      "ss431-q44:answer": [
+        3245760,
+        51840,
+        "3a9fff254c6dd4cbb61da7f7c9d203a16730f1d28e4eb32f5bf91003bf119e06"
+      ],
+      "ss431-q45:prompt": [
+        3297600,
+        54720,
+        "bfbe6f7b544d6b9f5ef731a21bb4cf80c1eb373d751517de86aef15aedd1db94"
+      ],
+      "ss431-q45:answer": [
+        3352320,
+        54336,
+        "06b8ae48382572b8c99bcaa8ed9752c3bf1489950414a966c6eea26b7977245b"
+      ],
+      "ss431-q46:prompt": [
+        3406656,
+        42432,
+        "9b7c0e17569db4e4e6a1e6afb8bf9e7f8758e4858ef51b464d206c29b2b6a329"
+      ],
+      "ss431-q46:answer": [
+        3449088,
+        49536,
+        "ae62559ab2f4478e0e692905f03f43f61bc79a3f834c48b9ca8837b146c1f708"
+      ],
+      "ss431-q47:prompt": [
+        3498624,
+        39744,
+        "d26d213d2822f111cb7d07addbda91df2c093f0691b16fa9e869f0f976e5c489"
+      ],
+      "ss431-q47:answer": [
+        3538368,
+        43392,
+        "720fd1311c0cfb101d976d522378c0444a189b40f7ff823fc54e05af826f5553"
+      ],
+      "ss431-q48:prompt": [
+        3581760,
+        42432,
+        "42064843fdac0744b682da152157689606abceeb60d6eeab017d3b9547dfa194"
+      ],
+      "ss431-q48:answer": [
+        3624192,
+        46272,
+        "b1c1e7a9fdcdbb01d65c1a0463b39f3b2fd70d714b98e095251b7b7ece3d44b9"
+      ],
+      "ss431-q49:prompt": [
+        3670464,
+        49152,
+        "251cdeb077eec830148d1169ce5c47737035b65b784249abaf2fb609e18706b1"
+      ],
+      "ss431-q49:answer": [
+        3719616,
+        52992,
+        "ed1fe7aa692a75c6ca8b9beb62cca57696b125173159f99d81b753d3e499c2f4"
+      ],
+      "ss431-q50:prompt": [
+        3772608,
+        48960,
+        "1568962a1d531ea77ed5661a1491d7db372e8922311c1a322ef42d081432bd10"
+      ],
+      "ss431-q50:answer": [
+        3821568,
+        55680,
+        "0fe7960e0068aeeab74f0b1cf0fc0bf142a72c3584fa6b5042cc275eb0b266e2"
+      ]
+    }
+  }
+}

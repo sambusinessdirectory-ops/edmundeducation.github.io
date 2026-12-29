@@ -1,0 +1,1741 @@
+{
+  "id": "ss420",
+  "order": 420,
+  "slug": "even-assuming-that",
+  "title": "「Even assuming that」即使暫且接受某個前提",
+  "titleZh": "「Even assuming that」即使暫且接受某個前提",
+  "titleEn": "Testing a conclusion with “Even assuming that”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss420-formula-01",
+      "formula": "Even assuming that + clause, + main clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss420-example-01",
+      "en": "Even assuming that the figures are accurate, the conclusion is still too broad.",
+      "zh": "即使假設數字準確，這個結論涵蓋的範圍仍然太廣。",
+      "highlight": "Even assuming that the figures are accurate"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss420-benefit-01",
+      "zh": "討論數據時，可以先暫且接受對方的數字，再問結論是否合理。例句讓大家集中討論結論的範圍，不必先就每個數字達成共識。",
+      "en": "When discussing data, grant the figures for the sake of argument and examine the conclusion. The example lets you consider how far the conclusion goes without first settling every figure.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss420-benefit-02",
+      "zh": "計劃行程時，可以先假設一切順利，再檢查時間是否足夠。例如「Even assuming that the roads are clear, we will have only ten minutes to check in.」說明即使路面暢通，辦理登記手續的時間仍然很少。",
+      "en": "When planning a journey, allow for things going well and check the timing. “Even assuming that the roads are clear, we will have only ten minutes to check in” shows how little time is available even under favourable conditions.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss420-benefit-03",
+      "zh": "回應別人的提議時，這個開首表明你願意暫時採用對方的想法來推論，並沒有表示你已經證實了那件事。",
+      "en": "When responding to a suggestion, the opening shows you are willing to reason from the other person's idea without suggesting you have verified it.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss420-benefit-04",
+      "zh": "把條件放在前面，再用 still 突出不變的結果，讀者便能分清哪一點只是暫時接受，哪一點才是你想強調的判斷。",
+      "en": "Put the assumption first and draw attention to the unchanged result with “still”. Readers can distinguish the point you are granting from the judgement you want to stress.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss420-rule-01",
+      "zh": "先找出為了討論而暫時接受的一點，把它放在「Even assuming that」後。分句要有主語和動詞，然後加逗號，再寫仍然成立的結論。",
+      "en": "Identify the point temporarily granted for discussion. Put it after “Even assuming that” as a clause with a subject and a verb. Follow it with a comma and the conclusion that still holds.",
+      "examples": [
+        "Even assuming that you are right, we still need proof."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss420-rule-02",
+      "zh": "原句如用「Even if we assume that」或「Even if we suppose that」，把這整段換成「Even assuming that」。assuming 已有假設的意思，前面不用再加 if。",
+      "en": "Replace the whole opening “Even if we assume that” or “Even if we suppose that” with “Even assuming that”. “Assuming” already introduces the assumption, so leave out “if”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss420-rule-03",
+      "zh": "若原句先寫結論，再用 even if 交代假設，改寫時調換次序。名詞和代名詞也要配合新次序，先交代所指，再用代名詞。",
+      "en": "When a conclusion comes before an assumption introduced by “even if”, reverse the order. Place the noun before a pronoun referring back to it.",
+      "examples": [
+        "The hall is still too small even if it is empty.",
+        "Even assuming that the hall is empty, it is still too small."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss420-rule-04",
+      "zh": "如原句用「Suppose」或「Let us assume」提出假設，下一句以「Even then」強調結果，改寫時用句首的 Even 表達這重意思。主句原有的 still 要保留。",
+      "en": "When “Suppose” or “Let us assume” introduces the assumption and “Even then” stresses the result, let the opening “Even” carry that emphasis. Keep any existing “still” in the main clause.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss420-rule-05",
+      "zh": "兩個分句可以有不同的主語和時間。保留原來的時態、情態動詞和否定詞。still 通常放在 be 動詞之後、一般動詞之前，或第一個助動詞之後。",
+      "en": "The two clauses may have different subjects and time references. Keep the tenses, modal verbs and negatives. “Still” usually follows “be”, precedes a main verb or follows the first auxiliary.",
+      "examples": [
+        "Even assuming that she left early, she may still miss the boat."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss420-rule-06",
+      "zh": "問答題若先問「What if …?」，把問題提出的情況放在 that 後，用答句作主句。不要擅自把所假設的情況改寫成已知事實。",
+      "en": "For a question beginning “What if …?”, put the proposed situation after “that” and use the reply as the main clause. Keep the proposed situation hypothetical.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss420-rule-07",
+      "zh": "比較「Assuming that」和「Even assuming that」。前者以假設作為推論起點，後者進一步表明即使接受這個前提，原有的結論或困難仍然存在。",
+      "en": "“Assuming that” sets up a premise for reasoning. “Even assuming that” adds that the original conclusion or difficulty remains despite accepting that premise.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss420-rule-08",
+      "zh": "要指出其他情況如何也不影響一項事實，可用「Whatever else may be true」。列出多個可能情況時可用「Be it A, B or C」。若強調有沒有某個因素也一樣，可用「X or no X」。",
+      "en": "“Whatever else may be true” isolates a fact amid other uncertainties. “Be it A, B or C” lists alternatives. “X or no X” shows that a factor's presence or absence makes no difference.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「Even assuming that」把每題改寫成一句。先寫暫時接受的假設，加逗號後寫仍然成立的結論。",
+      "保留原來的時態、語氣、否定詞和 still。若原句有「Even then」，由句首的 Even 表達這層意思，不再重複。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence beginning with “Even assuming that”. Give the assumption first, then add a comma and the conclusion that still holds.",
+      "Keep the tenses, force, negatives and any “still”. Let the opening “Even” replace “Even then” where it appears.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss420-q01",
+      "number": 1,
+      "prompt": "Even if we assume that he helps, we still need time.",
+      "promptZh": "即使假設他肯幫忙，我們仍需要時間。",
+      "starter": "Even",
+      "answer": "Even assuming that he helps, we still need time.",
+      "answerZh": "即使假設他肯幫忙，我們仍需要時間。",
+      "highlight": "Even assuming that he helps",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q02",
+      "number": 2,
+      "prompt": "Even if the watch is cheap, I cannot afford it.",
+      "promptZh": "即使這隻手錶便宜，我也買不起。",
+      "starter": "Even",
+      "answer": "Even assuming that the watch is cheap, I cannot afford it.",
+      "answerZh": "即使假設這隻手錶便宜，我也買不起。",
+      "highlight": "Even assuming that the watch is cheap",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q03",
+      "number": 3,
+      "prompt": "Suppose she plays. Even then, we may still lose.",
+      "promptZh": "假設她上陣。即使如此，我們仍可能輸。",
+      "starter": "Even",
+      "answer": "Even assuming that she plays, we may still lose.",
+      "answerZh": "即使假設她上陣，我們仍可能輸。",
+      "highlight": "Even assuming that she plays",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q04",
+      "number": 4,
+      "prompt": "Even if we suppose that you win, I still get a prize.",
+      "promptZh": "即使假設你勝出，我仍然有獎。",
+      "starter": "Even",
+      "answer": "Even assuming that you win, I still get a prize.",
+      "answerZh": "即使假設你勝出，我仍然有獎。",
+      "highlight": "Even assuming that you win",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q05",
+      "number": 5,
+      "prompt": "We can still go even if it rains.",
+      "promptZh": "即使下雨，我們仍可以去。",
+      "starter": "Even",
+      "answer": "Even assuming that it rains, we can still go.",
+      "answerZh": "即使假設下雨，我們仍可以去。",
+      "highlight": "Even assuming that it rains",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q06",
+      "number": 6,
+      "prompt": "What if he agrees? I still need help.",
+      "promptZh": "如果他同意呢？我仍需要幫忙。",
+      "starter": "Even",
+      "answer": "Even assuming that he agrees, I still need help.",
+      "answerZh": "即使假設他同意，我仍需要幫忙。",
+      "highlight": "Even assuming that he agrees",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q07",
+      "number": 7,
+      "prompt": "Even if we split the bill, my share is still too high.",
+      "promptZh": "即使我們分擔費用，我要付的金額仍然太高。",
+      "starter": "Even",
+      "answer": "Even assuming that we split the bill, my share is still too high.",
+      "answerZh": "即使假設我們分擔費用，我要付的金額仍然太高。",
+      "highlight": "Even assuming that we split the bill",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q08",
+      "number": 8,
+      "prompt": "Let us assume they drive us. Even then, we must still walk a mile.",
+      "promptZh": "假設他們開車送我們。即使如此，我們仍要步行一英里。",
+      "starter": "Even",
+      "answer": "Even assuming that they drive us, we must still walk a mile.",
+      "answerZh": "即使假設他們開車送我們，我們仍要步行一英里。",
+      "highlight": "Even assuming that they drive us",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q09",
+      "number": 9,
+      "prompt": "Suppose this method works. Even then, you still need practice.",
+      "promptZh": "假設這方法有效。即使如此，你仍需要練習。",
+      "starter": "Even",
+      "answer": "Even assuming that this method works, you still need practice.",
+      "answerZh": "即使假設這方法有效，你仍需要練習。",
+      "highlight": "Even assuming that this method works",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q10",
+      "number": 10,
+      "prompt": "Even if we assume Ben stays, I cannot leave.",
+      "promptZh": "即使假設阿賓留下來，我也不能離開。",
+      "starter": "Even",
+      "answer": "Even assuming that Ben stays, I cannot leave.",
+      "answerZh": "即使假設阿賓留下來，我也不能離開。",
+      "highlight": "Even assuming that Ben stays",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q11",
+      "number": 11,
+      "prompt": "We still need cash even if the shop accepts credit cards.",
+      "promptZh": "即使店舖接受信用卡付款，我們仍需要現金。",
+      "starter": "Even",
+      "answer": "Even assuming that the shop accepts credit cards, we still need cash.",
+      "answerZh": "即使假設店舖接受信用卡付款，我們仍需要現金。",
+      "highlight": "Even assuming that the shop accepts credit cards",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q12",
+      "number": 12,
+      "prompt": "Even if we accept that the story is true, it proves nothing.",
+      "promptZh": "即使我們接受故事屬實這個說法，也證明不了甚麼。",
+      "starter": "Even",
+      "answer": "Even assuming that the story is true, it proves nothing.",
+      "answerZh": "即使假設故事屬實，也證明不了甚麼。",
+      "highlight": "Even assuming that the story is true",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss420-q13",
+      "number": 13,
+      "prompt": "Even if I run, I may still miss the bus.",
+      "promptZh": "即使我跑過去，仍可能趕不上巴士。",
+      "starter": "Even",
+      "answer": "Even assuming that I run, I may still miss the bus.",
+      "answerZh": "即使假設我跑過去，我仍可能趕不上巴士。",
+      "highlight": "Even assuming that I run",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q14",
+      "number": 14,
+      "prompt": "Imagine the lift works. We must still queue.",
+      "promptZh": "假設升降機運作正常。我們仍須排隊。",
+      "starter": "Even",
+      "answer": "Even assuming that the lift works, we must still queue.",
+      "answerZh": "即使假設升降機運作正常，我們仍須排隊。",
+      "highlight": "Even assuming that the lift works",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q15",
+      "number": 15,
+      "prompt": "What if both teams agree? We still need a referee.",
+      "promptZh": "如果兩隊都同意呢？我們仍需要一名球證。",
+      "starter": "Even",
+      "answer": "Even assuming that both teams agree, we still need a referee.",
+      "answerZh": "即使假設兩隊都同意，我們仍需要一名球證。",
+      "highlight": "Even assuming that both teams agree",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q16",
+      "number": 16,
+      "prompt": "Even if we suppose the soup is free, it is still too salty.",
+      "promptZh": "即使假設湯是免費的，味道仍然太鹹。",
+      "starter": "Even",
+      "answer": "Even assuming that the soup is free, it is still too salty.",
+      "answerZh": "即使假設湯是免費的，味道仍然太鹹。",
+      "highlight": "Even assuming that the soup is free",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q17",
+      "number": 17,
+      "prompt": "The key may not turn even if it fits.",
+      "promptZh": "即使鎖匙插得進去，也未必扭得動。",
+      "starter": "Even",
+      "answer": "Even assuming that the key fits, it may not turn.",
+      "answerZh": "即使假設鎖匙插得進去，也未必扭得動。",
+      "highlight": "Even assuming that the key fits",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q18",
+      "number": 18,
+      "prompt": "Let us suppose you start today. We still need a week.",
+      "promptZh": "假設你今天開始。我們仍需要一星期。",
+      "starter": "Even",
+      "answer": "Even assuming that you start today, we still need a week.",
+      "answerZh": "即使假設你今天開始，我們仍需要一星期。",
+      "highlight": "Even assuming that you start today",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q19",
+      "number": 19,
+      "prompt": "Even if we grant that he forgot to lock the gate, nobody was hurt.",
+      "promptZh": "即使姑且接受他忘了鎖大閘這個說法，也沒有人受傷。",
+      "starter": "Even",
+      "answer": "Even assuming that he forgot to lock the gate, nobody was hurt.",
+      "answerZh": "即使假設他忘了鎖大閘，也沒有人受傷。",
+      "highlight": "Even assuming that he forgot to lock the gate",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q20",
+      "number": 20,
+      "prompt": "Even if the road is clear, the drive takes an hour.",
+      "promptZh": "即使道路暢通，車程也要一小時。",
+      "starter": "Even",
+      "answer": "Even assuming that the road is clear, the drive takes an hour.",
+      "answerZh": "即使假設道路暢通，車程也要一小時。",
+      "highlight": "Even assuming that the road is clear",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q21",
+      "number": 21,
+      "prompt": "Suppose the rain stops. The pitch will still be wet.",
+      "promptZh": "假設雨停了。球場仍會是濕的。",
+      "starter": "Even",
+      "answer": "Even assuming that the rain stops, the pitch will still be wet.",
+      "answerZh": "即使假設雨停了，球場仍會是濕的。",
+      "highlight": "Even assuming that the rain stops",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q22",
+      "number": 22,
+      "prompt": "We cannot afford the bus fare even if the concert tickets are free.",
+      "promptZh": "即使音樂會門票免費，我們也負擔不起巴士車費。",
+      "starter": "Even",
+      "answer": "Even assuming that the concert tickets are free, we cannot afford the bus fare.",
+      "answerZh": "即使假設音樂會門票免費，我們也負擔不起巴士車費。",
+      "highlight": "Even assuming that the concert tickets are free",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q23",
+      "number": 23,
+      "prompt": "Even if we assume all the seats are used, some people must stand.",
+      "promptZh": "即使假設所有座位都有人坐，仍有人要站着。",
+      "starter": "Even",
+      "answer": "Even assuming that all the seats are used, some people must stand.",
+      "answerZh": "即使假設所有座位都有人坐，仍有人要站着。",
+      "highlight": "Even assuming that all the seats are used",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q24",
+      "number": 24,
+      "prompt": "Imagine you know every word. Even then, you may still miss the point.",
+      "promptZh": "假設你每個字都認識。即使如此，你仍可能不明白重點。",
+      "starter": "Even",
+      "answer": "Even assuming that you know every word, you may still miss the point.",
+      "answerZh": "即使假設你每個字都認識，仍可能不明白重點。",
+      "highlight": "Even assuming that you know every word",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q25",
+      "number": 25,
+      "prompt": "Even if we accept that the figures are correct, they tell us little about costs.",
+      "promptZh": "即使我們接受數字正確，這些數字也很少反映成本情況。",
+      "starter": "Even",
+      "answer": "Even assuming that the figures are correct, they tell us little about costs.",
+      "answerZh": "即使假設數字正確，也很少反映成本情況。",
+      "highlight": "Even assuming that the figures are correct",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss420-q26",
+      "number": 26,
+      "prompt": "What if the parcel arrives today? I cannot collect it until Friday.",
+      "promptZh": "如果包裹今天送到呢？我要到星期五才可以領取。",
+      "starter": "Even",
+      "answer": "Even assuming that the parcel arrives today, I cannot collect it until Friday.",
+      "answerZh": "即使假設包裹今天送到，我也要到星期五才可以領取。",
+      "highlight": "Even assuming that the parcel arrives today",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q27",
+      "number": 27,
+      "prompt": "We will still be late even if we do not miss the ferry.",
+      "promptZh": "即使我們趕得上渡輪，也會遲到。",
+      "starter": "Even",
+      "answer": "Even assuming that we do not miss the ferry, we will still be late.",
+      "answerZh": "即使假設我們趕得上渡輪，仍然會遲到。",
+      "highlight": "Even assuming that we do not miss the ferry",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q28",
+      "number": 28,
+      "prompt": "Let us assume the door was locked. The windows were still open.",
+      "promptZh": "假設門當時已上鎖。窗戶仍然開着。",
+      "starter": "Even",
+      "answer": "Even assuming that the door was locked, the windows were still open.",
+      "answerZh": "即使假設門當時已上鎖，窗戶仍然開着。",
+      "highlight": "Even assuming that the door was locked",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q29",
+      "number": 29,
+      "prompt": "Even if your plan saves money, it may still cause delays.",
+      "promptZh": "即使你的計劃能省錢，仍可能造成延誤。",
+      "starter": "Even",
+      "answer": "Even assuming that your plan saves money, it may still cause delays.",
+      "answerZh": "即使假設你的計劃能省錢，仍可能造成延誤。",
+      "highlight": "Even assuming that your plan saves money",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q30",
+      "number": 30,
+      "prompt": "The bed is still too expensive even if the shop gives us a discount.",
+      "promptZh": "即使店舖給我們折扣，這張床仍然太貴。",
+      "starter": "Even",
+      "answer": "Even assuming that the shop gives us a discount, the bed is still too expensive.",
+      "answerZh": "即使假設店舖給我們折扣，這張床仍然太貴。",
+      "highlight": "Even assuming that the shop gives us a discount",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q31",
+      "number": 31,
+      "prompt": "Even if we grant that the map is accurate, it does not show the new path.",
+      "promptZh": "即使姑且接受地圖準確這個說法，上面也沒有標示新建的小徑。",
+      "starter": "Even",
+      "answer": "Even assuming that the map is accurate, it does not show the new path.",
+      "answerZh": "即使假設地圖準確，上面也沒有標示新建的小徑。",
+      "highlight": "Even assuming that the map is accurate",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q32",
+      "number": 32,
+      "prompt": "Suppose they take no breaks. Even then, the work will take all afternoon.",
+      "promptZh": "假設他們完全不休息。即使如此，工作也要花整個下午。",
+      "starter": "Even",
+      "answer": "Even assuming that they take no breaks, the work will take all afternoon.",
+      "answerZh": "即使假設他們完全不休息，工作也要花整個下午。",
+      "highlight": "Even assuming that they take no breaks",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q33",
+      "number": 33,
+      "prompt": "Even if we assume she passes the exam, she will still need an interview.",
+      "promptZh": "即使假設她考試及格，仍須參加面試。",
+      "starter": "Even",
+      "answer": "Even assuming that she passes the exam, she will still need an interview.",
+      "answerZh": "即使假設她考試及格，仍須參加面試。",
+      "highlight": "Even assuming that she passes the exam",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q34",
+      "number": 34,
+      "prompt": "The bridge will still be too narrow for buses even if it is repaired.",
+      "promptZh": "大橋即使修好，橋面仍太窄，巴士無法通過。",
+      "starter": "Even",
+      "answer": "Even assuming that the bridge is repaired, it will still be too narrow for buses.",
+      "answerZh": "即使假設大橋修好，橋面仍太窄，巴士無法通過。",
+      "highlight": "Even assuming that the bridge is repaired",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q35",
+      "number": 35,
+      "prompt": "What if the shop agrees to a refund? We still need the receipt.",
+      "promptZh": "如果店舖同意退款呢？我們仍需要收據。",
+      "starter": "Even",
+      "answer": "Even assuming that the shop agrees to a refund, we still need the receipt.",
+      "answerZh": "即使假設店舖同意退款，我們仍需要收據。",
+      "highlight": "Even assuming that the shop agrees to a refund",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q36",
+      "number": 36,
+      "prompt": "Imagine everyone stands. We may still need more space.",
+      "promptZh": "假設大家都站着。我們仍可能需要更多空間。",
+      "starter": "Even",
+      "answer": "Even assuming that everyone stands, we may still need more space.",
+      "answerZh": "即使假設大家都站着，我們仍可能需要更多空間。",
+      "highlight": "Even assuming that everyone stands",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q37",
+      "number": 37,
+      "prompt": "Even if the letter was posted yesterday, he may not get it today.",
+      "promptZh": "即使信件昨天已寄出，他今天也未必收到。",
+      "starter": "Even",
+      "answer": "Even assuming that the letter was posted yesterday, he may not get it today.",
+      "answerZh": "即使假設信件昨天已寄出，他今天也未必收到。",
+      "highlight": "Even assuming that the letter was posted yesterday",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q38",
+      "number": 38,
+      "prompt": "Let us suppose the team wins on Sunday. Even then, it still needs another point.",
+      "promptZh": "假設球隊星期日勝出。即使如此，仍須多取一分。",
+      "starter": "Even",
+      "answer": "Even assuming that the team wins on Sunday, it still needs another point.",
+      "answerZh": "即使假設球隊星期日勝出，仍須多取一分。",
+      "highlight": "Even assuming that the team wins on Sunday",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss420-q39",
+      "number": 39,
+      "prompt": "I cannot afford the flat even if the price does not rise.",
+      "promptZh": "即使樓價不上升，我也負擔不起這個單位。",
+      "starter": "Even",
+      "answer": "Even assuming that the price does not rise, I cannot afford the flat.",
+      "answerZh": "即使假設樓價不上升，我也負擔不起這個單位。",
+      "highlight": "Even assuming that the price does not rise",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss420-q40",
+      "number": 40,
+      "prompt": "Suppose the flight lands early. The passengers still have to collect their bags.",
+      "promptZh": "假設航班提早降落。乘客仍須領取行李。",
+      "starter": "Even",
+      "answer": "Even assuming that the flight lands early, the passengers still have to collect their bags.",
+      "answerZh": "即使假設航班提早降落，乘客仍須領取行李。",
+      "highlight": "Even assuming that the flight lands early",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss420-q41",
+      "number": 41,
+      "prompt": "Even if we assume that all the seats are sold, the club will still lose money.",
+      "promptZh": "即使假設全場門票售罄，學會仍會虧本。",
+      "starter": "Even",
+      "answer": "Even assuming that all the seats are sold, the club will still lose money.",
+      "answerZh": "即使假設全場門票售罄，學會仍會虧本。",
+      "highlight": "Even assuming that all the seats are sold",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss420-q42",
+      "number": 42,
+      "prompt": "Even if we accept that the witness saw the car, she could not have seen the driver.",
+      "promptZh": "即使我們接受目擊者看到了汽車這個說法，她當時也不可能看見司機。",
+      "starter": "Even",
+      "answer": "Even assuming that the witness saw the car, she could not have seen the driver.",
+      "answerZh": "即使假設目擊者看到了汽車，她當時也不可能看見司機。",
+      "highlight": "Even assuming that the witness saw the car",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss420-q43",
+      "number": 43,
+      "prompt": "What if the school pays half the cost? We still have to raise the rest.",
+      "promptZh": "如果學校支付一半費用呢？我們仍要籌集餘款。",
+      "starter": "Even",
+      "answer": "Even assuming that the school pays half the cost, we still have to raise the rest.",
+      "answerZh": "即使假設學校支付一半費用，我們仍要籌集餘款。",
+      "highlight": "Even assuming that the school pays half the cost",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss420-q44",
+      "number": 44,
+      "prompt": "The lift cannot carry the piano even if it is back in service by Friday.",
+      "promptZh": "即使升降機最遲星期五恢復服務，也載不了這座鋼琴。",
+      "starter": "Even",
+      "answer": "Even assuming that the lift is back in service by Friday, it cannot carry the piano.",
+      "answerZh": "即使假設升降機最遲星期五恢復服務，也載不了這座鋼琴。",
+      "highlight": "Even assuming that the lift is back in service by Friday",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss420-q45",
+      "number": 45,
+      "prompt": "Even if nobody interrupts you, the task will still take at least two hours.",
+      "promptZh": "即使沒有人打擾你，這項工作仍需至少兩小時。",
+      "starter": "Even",
+      "answer": "Even assuming that nobody interrupts you, the task will still take at least two hours.",
+      "answerZh": "即使假設沒有人打擾你，這項工作仍需至少兩小時。",
+      "highlight": "Even assuming that nobody interrupts you",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss420-q46",
+      "number": 46,
+      "prompt": "Let us assume for now that the report was written last week. It still leaves out the latest figures.",
+      "promptZh": "暫且假設報告是上星期寫的。裏面仍欠缺最新數字。",
+      "starter": "Even",
+      "answer": "Even assuming that the report was written last week, it still leaves out the latest figures.",
+      "answerZh": "即使假設報告是上星期寫的，裏面仍欠缺最新數字。",
+      "highlight": "Even assuming that the report was written last week",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss420-q47",
+      "number": 47,
+      "prompt": "Imagine every visitor buys a ticket. Even then, we will barely cover the cost of the hall.",
+      "promptZh": "假設每位訪客都購票。即使如此，我們也僅能支付禮堂的租金。",
+      "starter": "Even",
+      "answer": "Even assuming that every visitor buys a ticket, we will barely cover the cost of the hall.",
+      "answerZh": "即使假設每位訪客都購票，我們也僅能支付禮堂的租金。",
+      "highlight": "Even assuming that every visitor buys a ticket",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss420-q48",
+      "number": 48,
+      "prompt": "We will still miss the start of the show even if the first bus leaves on time.",
+      "promptZh": "即使頭班巴士準時開出，我們仍會錯過表演的開頭。",
+      "starter": "Even",
+      "answer": "Even assuming that the first bus leaves on time, we will still miss the start of the show.",
+      "answerZh": "即使假設頭班巴士準時開出，我們仍會錯過表演的開頭。",
+      "highlight": "Even assuming that the first bus leaves on time",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss420-q49",
+      "number": 49,
+      "prompt": "Even if we assume the repairs are finished tonight, the centre cannot reopen until it has been cleaned.",
+      "promptZh": "即使姑且假設維修工程今晚完成，中心也要清潔完畢才可重開。",
+      "starter": "Even",
+      "answer": "Even assuming that the repairs are finished tonight, the centre cannot reopen until it has been cleaned.",
+      "answerZh": "即使假設維修工程今晚完成，中心也要清潔完畢才可重開。",
+      "highlight": "Even assuming that the repairs are finished tonight",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss420-q50",
+      "number": 50,
+      "prompt": "Suppose both sides agree on a price. They still need to decide who will pay for delivery.",
+      "promptZh": "假設雙方同意價錢。雙方仍要決定誰支付送貨費。",
+      "starter": "Even",
+      "answer": "Even assuming that both sides agree on a price, they still need to decide who will pay for delivery.",
+      "answerZh": "即使假設雙方同意價錢，仍要決定誰支付送貨費。",
+      "highlight": "Even assuming that both sides agree on a price",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Even assuming that + clause, + main clause.",
+  "example": "Even assuming that the figures are accurate, the conclusion is still too broad.",
+  "exampleZh": "即使假設數字準確，這個結論涵蓋的範圍仍然太廣。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss420.pdf",
+    "briefPage": 75,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "fd62c4c48a01f3745da0b3cb12e02143076793072bf7dde4504470c827f56946",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss420.e5852c324b095ab56e99fb92eb9d6845.bin",
+    "bytes": 3616704,
+    "sha256": "e5852c324b095ab56e99fb92eb9d684539ea98c4fa4479daeb16c12f3b36a94f",
+    "ranges": {
+      "ss420-example-01": [
+        0,
+        40512,
+        "6a15c28a740a45959803421efba8ef2de5bbc880c90a5a8f4f98626027b0ac3b"
+      ],
+      "ss420-q01:prompt": [
+        40512,
+        28032,
+        "0d490f8edb8a58d8c970ead20fbbe6dca29e2fee969ba832e6644bb910da8e71"
+      ],
+      "ss420-q01:answer": [
+        68544,
+        27264,
+        "2008d4b23a555d6adf34c9f5a5ff490162fad1643d9cd6a34e306a8ba057e717"
+      ],
+      "ss420-q02:prompt": [
+        95808,
+        28224,
+        "78e1cd8f5ae8354560c6f260ef553dcb0dba41ae614c69b45da5696dbfb33243"
+      ],
+      "ss420-q02:answer": [
+        124032,
+        31872,
+        "3088cd5b92cbdcb6cbc0887e6764e20e7911ed9b987200ac91798276448cca17"
+      ],
+      "ss420-q03:prompt": [
+        155904,
+        29760,
+        "4411fd0bf1f89babf7bcbb5b671473ebaf796534dab2cb15e1804507b085ec32"
+      ],
+      "ss420-q03:answer": [
+        185664,
+        27264,
+        "dca634112db8a761cf6e68fb5b49e3dab76271c68681e0911d85d95c5b241f37"
+      ],
+      "ss420-q04:prompt": [
+        212928,
+        29760,
+        "76b041b28bca95fa0601d8fb5ac9608fa3731c2569d969edb2956f9f41983680"
+      ],
+      "ss420-q04:answer": [
+        242688,
+        28032,
+        "bf60946a8776e2ee53243d5c6a07ac401b6ef79c2a22a8c7e69cd3466b422fe1"
+      ],
+      "ss420-q05:prompt": [
+        270720,
+        24000,
+        "dfc4398c74e5705238a1aacc0530481932b5b98e88135a9c43480553e0604f70"
+      ],
+      "ss420-q05:answer": [
+        294720,
+        27456,
+        "edbfd560cccb055ab900b4c184c2804745a899b4b430135611ff10b78606da20"
+      ],
+      "ss420-q06:prompt": [
+        322176,
+        23616,
+        "ef4271ae9b89a25cbb75ed2ff8913ca23e54aab70244c1b85429b4ac20aaa7aa"
+      ],
+      "ss420-q06:answer": [
+        345792,
+        28224,
+        "49b8a58f0d90b6bf8ae19f26d61ce4d09c6057d4066cf6626622f1379eceb08a"
+      ],
+      "ss420-q07:prompt": [
+        374016,
+        29184,
+        "74e6c0507243ac41154509e9eba412862362f00b1effcd297d1a4835e0f5620e"
+      ],
+      "ss420-q07:answer": [
+        403200,
+        34176,
+        "8799f058b6b90b4fc706459cb51b0a49e0858d3253dc6cab7da84257ac094c0d"
+      ],
+      "ss420-q08:prompt": [
+        437376,
+        37632,
+        "4ecc36a5163ef7ce1970242d282f90bdb5234751aa7a8d3367b316869ce63110"
+      ],
+      "ss420-q08:answer": [
+        475008,
+        32064,
+        "62b4eb570a67120822dff229d870a0e4a062cba958d8e84ff99f519efde64728"
+      ],
+      "ss420-q09:prompt": [
+        507072,
+        35904,
+        "b09ee632b53d356039ee7aa956b784034a2d8c716f1c6c861deb4df75af06ffa"
+      ],
+      "ss420-q09:answer": [
+        542976,
+        32640,
+        "9808557ffd09423221e021ad6de661a26f76c8d79830eaa7c6d4d7bcce45da64"
+      ],
+      "ss420-q10:prompt": [
+        575616,
+        27456,
+        "33f8ee5a8444ecd11cc121c75dc0eadfeac8db86027fb07ef6976464fab05635"
+      ],
+      "ss420-q10:answer": [
+        603072,
+        27648,
+        "246f0fdb981e7545bc136d210b7487c82dd67277aabed0fcccd05cab5844abf2"
+      ],
+      "ss420-q11:prompt": [
+        630720,
+        33024,
+        "4e5d78ca8aefffe0f2d69456d3a9f5862828266f85b8ea90854ec2794e028f63"
+      ],
+      "ss420-q11:answer": [
+        663744,
+        37440,
+        "027dd8d7ba15ab903af019dec532bceb76cb3111888e392ae1fe06467f547527"
+      ],
+      "ss420-q12:prompt": [
+        701184,
+        32256,
+        "57fdb9e896b0433bbf8247fb81624ccf17509888a9fbc7fa21b028e6c97c284e"
+      ],
+      "ss420-q12:answer": [
+        733440,
+        31488,
+        "c77f2c4de826204b88f8f87736065290cb236315af7186c718b71f36ebaeb0d0"
+      ],
+      "ss420-q13:prompt": [
+        764928,
+        24960,
+        "cb25417766435270fa966277928256bec6346e450b342fbd046699883eac0a32"
+      ],
+      "ss420-q13:answer": [
+        789888,
+        29952,
+        "6cc6f4e8b6c7525c986c7910b4a796d99a88b00133e792d4324b7f67c1007c2e"
+      ],
+      "ss420-q14:prompt": [
+        819840,
+        25728,
+        "14b5e6c21a9da4932777936d24ce85974bb5b4576a64afeab81d8d4a96eaaa93"
+      ],
+      "ss420-q14:answer": [
+        845568,
+        28608,
+        "a04361a21b6912e52ac24854fd0c9a9ad6ef331ac4ca3e8a6850e20deed9f654"
+      ],
+      "ss420-q15:prompt": [
+        874176,
+        29568,
+        "a1f0920470d2450d44945d47045a51ec0bcc8516cf8569d3ac7c555f44b26483"
+      ],
+      "ss420-q15:answer": [
+        903744,
+        34176,
+        "4ad2e290adbe020cccfb3d5fad65beafa1e1884be4066dd20d312f88200b48f5"
+      ],
+      "ss420-q16:prompt": [
+        937920,
+        34560,
+        "42f4d2de92442f29ae59277979acdfc44fcb0687259187e6bf9d05eba321e8b3"
+      ],
+      "ss420-q16:answer": [
+        972480,
+        34368,
+        "4ae6367856be13422cc1ebbd7c074e5b65f179f90f1794d09dbd53327f794eab"
+      ],
+      "ss420-q17:prompt": [
+        1006848,
+        24768,
+        "8a85770aeb15861832fe8c0f4e6858241218a35bab6a59c5b3437ddfa0f2c7fb"
+      ],
+      "ss420-q17:answer": [
+        1031616,
+        29376,
+        "d3cc96bda2b715eb4aad52e2e29807be0d42b540b8c40db5e14d8ac920a39d76"
+      ],
+      "ss420-q18:prompt": [
+        1060992,
+        29760,
+        "70764f2fed08efbdee0e3ce5f314aef5033dd1cecd1e829729fe16f4ff68af7b"
+      ],
+      "ss420-q18:answer": [
+        1090752,
+        31104,
+        "e5f9ab1ad37d744e3d83f28301f34c168e7f26552c8757c31d7e5fd0b285eef9"
+      ],
+      "ss420-q19:prompt": [
+        1121856,
+        34944,
+        "e50c08bf25641b03050fccbe324ba99e2b4fc833f223ee9a61fd6381a06b9d32"
+      ],
+      "ss420-q19:answer": [
+        1156800,
+        34560,
+        "5392e4220d99446526954e8cf01a1ac97e7ce78874073e8b8b70d41733afce8f"
+      ],
+      "ss420-q20:prompt": [
+        1191360,
+        29760,
+        "086a9a8f5cf68ce8053e4233c263531a1639db88a20b2bb8f21448a6b2936810"
+      ],
+      "ss420-q20:answer": [
+        1221120,
+        34176,
+        "a3b3d94a79ee87afa288b99ab183446f94c4cf5b8a4745d67b866a3b73b5964f"
+      ],
+      "ss420-q21:prompt": [
+        1255296,
+        29760,
+        "018ca8432b7374d6c3544422ef83a36fc0b9ef2811e66726292640516fb9d654"
+      ],
+      "ss420-q21:answer": [
+        1285056,
+        33408,
+        "ab51bf70d4a0934f18e5bbeb4cef84a89572e256f190c26319abf6dfe27f3ad0"
+      ],
+      "ss420-q22:prompt": [
+        1318464,
+        34560,
+        "1a7f36d0af32be43b68d146456abef7df3eff68f8f25854146fa10666ac63863"
+      ],
+      "ss420-q22:answer": [
+        1353024,
+        40512,
+        "09183dbd978b2a7d7ac13269fc1809998c891cc913577b7e3d1d13c52d630840"
+      ],
+      "ss420-q23:prompt": [
+        1393536,
+        35328,
+        "3ed3d804de4d8279f55f2cb33a7b3ac47208ad814bf97579c48790fbfe637f88"
+      ],
+      "ss420-q23:answer": [
+        1428864,
+        35904,
+        "26ec6d86a63225b4e0cebdcf26b9e779d55a80b26194b957ec3713bb85e5fb11"
+      ],
+      "ss420-q24:prompt": [
+        1464768,
+        36288,
+        "6b186b6209e7b5dbfb13cc3b7e0aabaa9d77daca185bd5dc034a75ccdc98edf3"
+      ],
+      "ss420-q24:answer": [
+        1501056,
+        34560,
+        "b8e3b13fabd8f44c13f8b4208a6b6513b258ccbd516060d689afbe5debf0650f"
+      ],
+      "ss420-q25:prompt": [
+        1535616,
+        40320,
+        "c0325444e163309a5603a21fb7cb6068857a1b36f11f9cf3270f120c2c7ed46d"
+      ],
+      "ss420-q25:answer": [
+        1575936,
+        38976,
+        "e480107a62242bdc896265c4eb6308a9208d7768b464e08366fedf3875d6e1e1"
+      ],
+      "ss420-q26:prompt": [
+        1614912,
+        39744,
+        "3a889c1668b2333fc0d23529ba432fe9feadbdc4b37b5bfd179badaf176cc803"
+      ],
+      "ss420-q26:answer": [
+        1654656,
+        43584,
+        "a184f85e8b3a7cb9d4132ab98525a36aa14ac78085b39dd1eafa824e0aff0213"
+      ],
+      "ss420-q27:prompt": [
+        1698240,
+        29952,
+        "eefe30b3828f98cb39cfa40681bf3bc26ba345560d6498d7feca704be6dc2238"
+      ],
+      "ss420-q27:answer": [
+        1728192,
+        34368,
+        "ffaaeb25784efc492682efbde9c35e81a2f470e2c97f43b60ce4fd404908ccde"
+      ],
+      "ss420-q28:prompt": [
+        1762560,
+        34752,
+        "64911a76981ac7e562ce75cd3f0ecd21ed056c65062002ac4d33aff8fc80b60e"
+      ],
+      "ss420-q28:answer": [
+        1797312,
+        35904,
+        "e3523e4a3ea045adf67fd4d753b067086261d01697ef88945197dda673aa4d18"
+      ],
+      "ss420-q29:prompt": [
+        1833216,
+        33600,
+        "018363a3f1bf94d6c5038563b41302aeca4903656a97ac7a6257f192f7e8f1eb"
+      ],
+      "ss420-q29:answer": [
+        1866816,
+        38016,
+        "5a43165b943c784108b37bffe67d06c79f473ea75a9a658c54a2ade8e4c248e6"
+      ],
+      "ss420-q30:prompt": [
+        1904832,
+        37440,
+        "55557cc72d73a1ec85ff851472a21cdbb3909f76ede76294f248bcda116cf228"
+      ],
+      "ss420-q30:answer": [
+        1942272,
+        42048,
+        "5ba54c24e4f06e079fb8036fc7ee9cc0ed2518884832d1d84b25041376890e2e"
+      ],
+      "ss420-q31:prompt": [
+        1984320,
+        37248,
+        "32a0bf3f1eb62bf171209a628bd5b408e54fec56461e483bc0fed7bd6bbd77d4"
+      ],
+      "ss420-q31:answer": [
+        2021568,
+        37440,
+        "fae86294f8b4c09b7ff7fcb09b1a5c06967d446c4150c17397f706b4bf92610a"
+      ],
+      "ss420-q32:prompt": [
+        2059008,
+        40704,
+        "41242ffb2edfe08af7d66d4b6e235c9bada33d5d0afe4841eb9fe684c8f95df3"
+      ],
+      "ss420-q32:answer": [
+        2099712,
+        38592,
+        "cbbcefd836817d149a0702d79cbf51d989dd265896789169105f53d33188fdfc"
+      ],
+      "ss420-q33:prompt": [
+        2138304,
+        37440,
+        "6fee2965ccabf9e5598021daccfef5cecbf549bcefca995e80669525af17f4f9"
+      ],
+      "ss420-q33:answer": [
+        2175744,
+        37824,
+        "b29c960157a4662f4f16295756cf862f6b6a67bfe6ecddb100eb2bd6388a89dd"
+      ],
+      "ss420-q34:prompt": [
+        2213568,
+        35136,
+        "04678d3be82507b5697263d8469f8fec2b8cdc5128da135edc95ae1dbf9a768a"
+      ],
+      "ss420-q34:answer": [
+        2248704,
+        41472,
+        "dc5aa1733b07728d8cf24397f9d4175b2490995ef196892537946842b9110154"
+      ],
+      "ss420-q35:prompt": [
+        2290176,
+        34560,
+        "c74e9b9a27b1862e24c7e02d8306e760f8a61081afbc06ae553bec685fa6f761"
+      ],
+      "ss420-q35:answer": [
+        2324736,
+        39552,
+        "493f443f5f3125b5370cc521d59bd0ee8093aae4bc3514b9dbc5a02d2a41a1d3"
+      ],
+      "ss420-q36:prompt": [
+        2364288,
+        31488,
+        "cda490de94b0c168e0d32debdee52df69edb190d5394d584f3f43fc50b296e35"
+      ],
+      "ss420-q36:answer": [
+        2395776,
+        36288,
+        "85c0a6bcd1bccc498357fb4a7945a52378b5ac7ed57ecacebde1459ccc876b2b"
+      ],
+      "ss420-q37:prompt": [
+        2432064,
+        35712,
+        "0243a851c2d8b15fc68360c3b718ea3bbbc29be1430af51dda89828498a3d68b"
+      ],
+      "ss420-q37:answer": [
+        2467776,
+        39744,
+        "249c0f003c8c538330c1cc6f63ab4bc7c073f445d332a29c2a406b4ba5f228bb"
+      ],
+      "ss420-q38:prompt": [
+        2507520,
+        43200,
+        "fd8221b7745bafcfc503ce15b60994327230f594b77f850dea051ddba577b3b0"
+      ],
+      "ss420-q38:answer": [
+        2550720,
+        38400,
+        "935de604eb18456e7545379a04927943a8e27c8c9b39a842a6b9af96180c7721"
+      ],
+      "ss420-q39:prompt": [
+        2589120,
+        34176,
+        "ce24e0c1d45eaa62e0aa75ffc65b7e3896720b56c4089c74fbf3a25782472f9b"
+      ],
+      "ss420-q39:answer": [
+        2623296,
+        38016,
+        "a445a30dca819c0d4a77ed5695fe8e81a7865be717a5e16f71bc4f54e2fcd4ca"
+      ],
+      "ss420-q40:prompt": [
+        2661312,
+        42240,
+        "a031f5f95b54ac477b0f9c1476e0c1424d3170437d7c7838a564e602e89fa6aa"
+      ],
+      "ss420-q40:answer": [
+        2703552,
+        45888,
+        "a3b7995256be8a8d19f4a7fc76e493100140a768e1645888dccee3fb7b9e8b82"
+      ],
+      "ss420-q41:prompt": [
+        2749440,
+        38016,
+        "99788fe49d3f8582c8d2a4833fda66e3282fadd9bec8bd4baf6f4eb6e75b1d29"
+      ],
+      "ss420-q41:answer": [
+        2787456,
+        37824,
+        "83fb84e24cee64a37c16a737dc5894848eec2431c0b27328166b03abc640dedc"
+      ],
+      "ss420-q42:prompt": [
+        2825280,
+        40704,
+        "a30a093e408b60bfd46b42d241851d586dfbf95ce9523d6b5c20bb4fd2eaf73a"
+      ],
+      "ss420-q42:answer": [
+        2865984,
+        38976,
+        "ad51010a9a91af504ec3ffaa47d5f8b9e1ede531163c33d59873b76c39991c97"
+      ],
+      "ss420-q43:prompt": [
+        2904960,
+        36480,
+        "8795d8757948f04f5dc6ce254d5830fdbde7f600c016ea4e3dd3f13aba985637"
+      ],
+      "ss420-q43:answer": [
+        2941440,
+        41088,
+        "0250aef3349c0d86198ecab0b3db074384c63ae35d9e277f351486d376745093"
+      ],
+      "ss420-q44:prompt": [
+        2982528,
+        38784,
+        "9517c4ec609005830ea861115261309ada26c47626a2323475e45746e9d7f72d"
+      ],
+      "ss420-q44:answer": [
+        3021312,
+        45120,
+        "2ad2e720f83ce9a95a883e32f1d24f6600685d89929bef29b8da529a931416b1"
+      ],
+      "ss420-q45:prompt": [
+        3066432,
+        37824,
+        "1c5382fd3f31a3eef8b9b4065fc599c3cf8933b933f572daedcdd95e25103190"
+      ],
+      "ss420-q45:answer": [
+        3104256,
+        43584,
+        "021c20f8a93725a25f0648e89eaa3cc98eacbd9cba99bf0227a6782d5346b99b"
+      ],
+      "ss420-q46:prompt": [
+        3147840,
+        49344,
+        "f6b4d0fb626316cd9b2d2d0cf1e0f284ace135c7feaabba40523a9d8c919bce8"
+      ],
+      "ss420-q46:answer": [
+        3197184,
+        46272,
+        "3a4006f7bd97830897e772031477546c8aca193d1af9e41b15a09a58256de613"
+      ],
+      "ss420-q47:prompt": [
+        3243456,
+        48384,
+        "7f746cd6acc3e94e4eee1784c79001840323d7522ec10ec1f5609255aba5d9ec"
+      ],
+      "ss420-q47:answer": [
+        3291840,
+        45888,
+        "ac975245f36a874d2e929cdf5669b74a9793546de2f8105c80f66ed0c11f8a5d"
+      ],
+      "ss420-q48:prompt": [
+        3337728,
+        39360,
+        "a005b283cad1cf1d6a345454a925d120690b8f46dd6cb29c1a8c11f45a8d2016"
+      ],
+      "ss420-q48:answer": [
+        3377088,
+        44736,
+        "3427b9fc3813da143217b75539b3592f5ad5379ce30339ccd315edba2054ccf5"
+      ],
+      "ss420-q49:prompt": [
+        3421824,
+        49728,
+        "897109a45c1193795c530173e5b79ab17baea6f77bf2b5d733f5cbd0e3213e99"
+      ],
+      "ss420-q49:answer": [
+        3471552,
+        50112,
+        "91e595da40027a2e2799d8bbbc8484a456d28c095b7d6c56b9cc85a5279f227c"
+      ],
+      "ss420-q50:prompt": [
+        3521664,
+        45696,
+        "ab2bf86b0fa60249dda56a718fd3ca2f7453014492be324d89c4f25107dd5788"
+      ],
+      "ss420-q50:answer": [
+        3567360,
+        49344,
+        "6f5ae21eb2ab4d9f083c1ef152ed9ebe94b688c06132ba82d839171470fc7fe1"
+      ]
+    }
+  }
+}

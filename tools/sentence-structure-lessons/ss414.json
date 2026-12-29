@@ -1,0 +1,1790 @@
+{
+  "id": "ss414",
+  "order": 414,
+  "slug": "refocus-two-whether-clauses",
+  "title": "「The point is not whether X, but whether Y」指出真正要討論的問題",
+  "titleZh": "「The point is not whether X, but whether Y」指出真正要討論的問題",
+  "titleEn": "Using “The point is not whether X, but whether Y” to refocus a discussion",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss414-formula-01",
+      "formula": "The point is not whether + subject + verb, but whether + subject + verb.",
+      "labelEn": "Shifting the focus from the first question to the second",
+      "labelZh": "把焦點從第一個問題移到第二個問題"
+    },
+    {
+      "id": "ss414-formula-02",
+      "formula": "The point is not whether + subject + modal verb + base verb, but whether + subject + modal verb + base verb.",
+      "labelEn": "Comparing questions about ability, possibility or duty",
+      "labelZh": "比較涉及能力、可能性或責任的問題"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss414-example-01",
+      "en": "The point is not whether change is necessary, but whether this particular change will work.",
+      "zh": "重點不在於是否有必要改變，而在於這項具體改動能否奏效。",
+      "highlight": "The point is not whether change is necessary, but whether this particular change will work"
+    },
+    {
+      "id": "ss414-example-02",
+      "en": "The point is not whether we can afford the car, but whether we need it.",
+      "zh": "重點不在於我們是否買得起這輛車，而在於我們是否需要它。",
+      "highlight": "The point is not whether we can afford the car, but whether we need it"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss414-benefit-01",
+      "zh": "討論計劃時，大家可能花了很多時間談應否改變，卻未仔細考慮眼前的方案。第一個例句把焦點移到這項改動能否奏效，讓大家知道下一步要評估甚麼。",
+      "en": "A group may spend a long time discussing the need for change before looking at the actual plan. The first example redirects attention to whether this change will work. Everyone can see what needs assessing next.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss414-benefit-02",
+      "zh": "兩個問題只差一兩個字，所需的資料卻可以很不同。第二個例句把負擔能力和實際需要並列。要回答第一個問題可以查看預算，第二個問題卻要看日常出行需要。",
+      "en": "A small change in wording can call for very different information. The second example puts affordability beside need. A budget helps with the first question. Daily travel needs matter for the second.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss414-benefit-03",
+      "zh": "回應別人的問題時，可以指出另一個問題更值得討論，毋須先斷定對方說錯了。例如把焦點從價錢移到安全，仍然可以讓價錢問題留待稍後處理。",
+      "en": "When replying, you can identify a more relevant question without first deciding that the other person is wrong. For instance, you can shift the focus from cost to safety and leave the question of cost for later.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss414-benefit-04",
+      "zh": "寫會議摘要時，兩次用 whether 讓讀者清楚看到兩個問題的分界。即使提出問題的是不同的人，讀者也能看出最後選了哪一點作為討論重心。",
+      "en": "In a meeting summary, repeating “whether” marks the boundary between two questions. Even when different people raise them, the reader can see which question was chosen for discussion.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss414-rule-01",
+      "zh": "先找出哪一個問題被放在一旁，再找出哪一個才是重點。前者放在「not whether」後，後者放在「but whether」後。若原句用「What matters」先說重點，改寫時要調換次序。",
+      "en": "Find the question being set aside and the one that matters. Put the first after “not whether” and the second after “but whether”. Reverse their order if the source begins with the important question after “What matters”.",
+      "examples": [
+        "What matters is whether the door locks, not whether it looks new.",
+        "The point is not whether the door looks new, but whether it locks."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss414-rule-02",
+      "zh": "只把可以用 yes 或 no 回答的問題放在 whether 後面。原句若用 if 引出這類問題，改寫時換成 whether。本課兩邊都要寫出 whether，不要把第二個省去。",
+      "en": "Use “whether” for a question that allows a yes or no answer. Replace “if” with “whether” when “if” introduces such a question. Write “whether” on both sides in this exercise.",
+      "examples": [
+        "Can we start now? → whether we can start now",
+        "Is the room ready? → whether the room is ready"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss414-rule-03",
+      "zh": "直接問句改成 whether 分句後，用陳述句語序，把主語放在 am、is、are、was、were 或情態動詞前。即使兩邊的主語相同，也要各寫一次。",
+      "en": "Change a direct question to statement order after “whether”. Put the subject before “am”, “is”, “are”, “was”, “were” or a modal verb. Write the subject in both clauses even if it is the same.",
+      "examples": [
+        "Is Joe free? → whether Joe is free",
+        "Will Joe come? → whether Joe will come"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss414-rule-04",
+      "zh": "若 do、does 或 did 只是用來提問，改寫後要省去，並把原來的時態和人稱反映在主要動詞上。留意「Does she know」變成「she knows」，「Did they go」變成「they went」。",
+      "en": "Drop “do”, “does” or “did” when it only helps to form a question. Give the main verb the right tense and person. “Does she know” becomes “she knows” and “Did they go” becomes “they went”.",
+      "examples": [
+        "Does it fit? → whether it fits",
+        "Did it break? → whether it broke"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss414-rule-05",
+      "zh": "兩個分句結構相近，但主語、時態和語態不一定相同。若原句一邊問能否做到，另一邊問應否做，就要分別保留 can 和 should。",
+      "en": "The clauses have matching roles, but their subjects, tenses and voices may differ. Keep “can” for ability and “should” for what ought to be done when those are the choices in the source.",
+      "examples": [
+        "The point is not whether the show can be moved, but whether we should move it."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss414-rule-06",
+      "zh": "句首的 not 表示第一個問題並非討論重點，沒有回答第一個問題。若原本的問題本身已經含有否定意思，請把那個意思保留在分句內。",
+      "en": "The opening “not” sets the first question aside. It does not answer it. If a question already has a negative meaning, keep that meaning inside its own clause.",
+      "examples": [
+        "The point is not whether we have failed before, but whether we can avoid failing again.",
+        "The point is not whether he forgot, but whether he chose not to tell us."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss414-rule-07",
+      "zh": "調換兩個問題的次序時，先寫出所指的人或事物，後面才用 he、it、one 或 do so 等字眼代替。若兩個問題的主語不同，便要分別保留。",
+      "en": "When you reverse the questions, name the person or thing first. Use “he”, “it”, “one” or “do so” later to avoid repeating information. If the subjects differ, keep each one.",
+      "examples": [
+        "What matters is whether Lisa will come, not whether she was invited.",
+        "The point is not whether Lisa was invited, but whether she will come."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss414-rule-08",
+      "zh": "這句話是陳述討論重點，句末用句號。兩個分句之間寫「, but whether」，不用問號隔開。若題目有「For the coach」等開首，保留在整句前面。",
+      "en": "This statement identifies the focus, so finish with a full stop. Link the clauses with “, but whether” instead of a question mark. Keep an opening phrase such as “For the coach” before the whole statement.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "把每題改寫成一句，用「The point is not whether …, but whether …」。先寫可以暫且擱下的問題，再寫真正要討論的問題。題目若有句首背景資料，請保留在整句前面。",
+      "若原題有直接問句，以「More importantly」或「The real question is」帶出的問題為重點。兩邊都用陳述句語序，保留主語、時態和情態動詞。請用完整寫法。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Write one sentence using “The point is not whether …, but whether …”. Put the question being set aside first and the real issue second. Keep any opening background phrase before the whole statement.",
+      "When the source includes a direct question, give priority to the one introduced by “More importantly” or “The real question is”. Use statement order on both sides. Keep the subjects, tenses and modal verbs. Use full forms.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss414-q01",
+      "number": 1,
+      "prompt": "What matters is whether it works, not whether it is new.",
+      "promptZh": "重要的是它能否正常運作，而非它是否全新。",
+      "starter": "The",
+      "answer": "The point is not whether it is new, but whether it works.",
+      "answerZh": "重點不在於它是否全新，而在於它能否正常運作。",
+      "highlight": "The point is not whether it is new, but whether it works.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q02",
+      "number": 2,
+      "prompt": "Whether he is free tomorrow is beside the point. What matters is whether he is free today.",
+      "promptZh": "他明天是否有空並非重點，重要的是他今天是否有空。",
+      "starter": "The",
+      "answer": "The point is not whether he is free tomorrow, but whether he is free today.",
+      "answerZh": "重點不在於他明天是否有空，而在於他今天是否有空。",
+      "highlight": "The point is not whether he is free tomorrow, but whether he is free today.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q03",
+      "number": 3,
+      "prompt": "Is it fun? More importantly, is it safe?",
+      "promptZh": "活動有趣嗎？更重要的是，它安全嗎？",
+      "starter": "The",
+      "answer": "The point is not whether it is fun, but whether it is safe.",
+      "answerZh": "重點不在於活動是否有趣，而在於是否安全。",
+      "highlight": "The point is not whether it is fun, but whether it is safe.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q04",
+      "number": 4,
+      "prompt": "Our concern is whether they can come, not whether we can go.",
+      "promptZh": "我們關心的是他們能否前來，而非我們能否前往。",
+      "starter": "The",
+      "answer": "The point is not whether we can go, but whether they can come.",
+      "answerZh": "重點不在於我們能否前往，而在於他們能否前來。",
+      "highlight": "The point is not whether we can go, but whether they can come.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q05",
+      "number": 5,
+      "prompt": "Whether she can sing is irrelevant. The real question is whether she can dance.",
+      "promptZh": "她會不會唱歌並不相干。真正的問題是她會不會跳舞。",
+      "starter": "The",
+      "answer": "The point is not whether she can sing, but whether she can dance.",
+      "answerZh": "重點不在於她會不會唱歌，而在於她會不會跳舞。",
+      "highlight": "The point is not whether she can sing, but whether she can dance.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q06",
+      "number": 6,
+      "prompt": "We need to ask if it fits, not if it is cheap.",
+      "promptZh": "我們要問的是它是否合身，而非它是否便宜。",
+      "starter": "The",
+      "answer": "The point is not whether it is cheap, but whether it fits.",
+      "answerZh": "重點不在於它是否便宜，而在於是否合身。",
+      "highlight": "The point is not whether it is cheap, but whether it fits.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q07",
+      "number": 7,
+      "prompt": "Can we wait? More importantly, should we wait?",
+      "promptZh": "我們能夠等候嗎？更重要的是，我們應該等嗎？",
+      "starter": "The",
+      "answer": "The point is not whether we can wait, but whether we should wait.",
+      "answerZh": "重點不在於我們能否等候，而在於我們應否等候。",
+      "highlight": "The point is not whether we can wait, but whether we should wait.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q08",
+      "number": 8,
+      "prompt": "What matters is whether Tom is kind, not whether he is tall.",
+      "promptZh": "重要的是湯姆是否友善，而非他是否高大。",
+      "starter": "The",
+      "answer": "The point is not whether Tom is tall, but whether he is kind.",
+      "answerZh": "重點不在於湯姆是否高大，而在於他是否友善。",
+      "highlight": "The point is not whether Tom is tall, but whether he is kind.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q09",
+      "number": 9,
+      "prompt": "Whether it looks good is beside the point. What matters is whether it tastes good.",
+      "promptZh": "外觀好不好看並非重點，重要的是味道好不好。",
+      "starter": "The",
+      "answer": "The point is not whether it looks good, but whether it tastes good.",
+      "answerZh": "重點不在於它是否好看，而在於是否好吃。",
+      "highlight": "The point is not whether it looks good, but whether it tastes good.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q10",
+      "number": 10,
+      "prompt": "Did they win? The real question is whether they played fairly.",
+      "promptZh": "他們贏了嗎？真正要問的是他們比賽時有沒有公平競爭。",
+      "starter": "The",
+      "answer": "The point is not whether they won, but whether they played fairly.",
+      "answerZh": "重點不在於他們是否勝出，而在於比賽時是否公平競爭。",
+      "highlight": "The point is not whether they won, but whether they played fairly.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q11",
+      "number": 11,
+      "prompt": "Does Dad drive? More importantly, does he drive safely?",
+      "promptZh": "爸爸駕車嗎？更重要的是，他駕車安全嗎？",
+      "starter": "The",
+      "answer": "The point is not whether Dad drives, but whether he drives safely.",
+      "answerZh": "重點不在於爸爸是否駕車，而在於他駕車是否安全。",
+      "highlight": "The point is not whether Dad drives, but whether he drives safely.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q12",
+      "number": 12,
+      "prompt": "My concern is whether the coat keeps me warm, not whether it is fashionable.",
+      "promptZh": "我關心的是這件外套是否保暖，而非是否時髦。",
+      "starter": "The",
+      "answer": "The point is not whether the coat is fashionable, but whether it keeps me warm.",
+      "answerZh": "重點不在於這件外套是否時髦，而在於能否讓我保暖。",
+      "highlight": "The point is not whether the coat is fashionable, but whether it keeps me warm.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q13",
+      "number": 13,
+      "prompt": "We need to ask if Sam took part, not if he came.",
+      "promptZh": "我們要問的是阿森有沒有參與，而非他有沒有來。",
+      "starter": "The",
+      "answer": "The point is not whether Sam came, but whether he took part.",
+      "answerZh": "重點不在於阿森有沒有來，而在於他有沒有參與。",
+      "highlight": "The point is not whether Sam came, but whether he took part.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q14",
+      "number": 14,
+      "prompt": "Whether the bus is full does not matter. Whether it stops here does.",
+      "promptZh": "巴士是否客滿並不重要。它會不會在這裏停站才重要。",
+      "starter": "The",
+      "answer": "The point is not whether the bus is full, but whether it stops here.",
+      "answerZh": "重點不在於巴士是否客滿，而在於它會不會在這裏停站。",
+      "highlight": "The point is not whether the bus is full, but whether it stops here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss414-q15",
+      "number": 15,
+      "prompt": "Did Jo read the book? The real question is whether she understood it.",
+      "promptZh": "祖兒讀了那本書嗎？真正要問的是她有沒有讀懂。",
+      "starter": "The",
+      "answer": "The point is not whether Jo read the book, but whether she understood it.",
+      "answerZh": "重點不在於祖兒有沒有讀那本書，而在於她是否讀懂了。",
+      "highlight": "The point is not whether Jo read the book, but whether she understood it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q16",
+      "number": 16,
+      "prompt": "For the coach, what matters is whether we improve, not whether we win.",
+      "promptZh": "對教練來說，重要的是我們有沒有進步，而非能否勝出。",
+      "starter": "For",
+      "answer": "For the coach, the point is not whether we win, but whether we improve.",
+      "answerZh": "對教練來說，重點不在於我們是否勝出，而在於我們有沒有進步。",
+      "highlight": "For the coach, the point is not whether we win, but whether we improve.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q17",
+      "number": 17,
+      "prompt": "Was the door shut? More importantly, was it locked?",
+      "promptZh": "門關上了嗎？更重要的是，門上鎖了嗎？",
+      "starter": "The",
+      "answer": "The point is not whether the door was shut, but whether it was locked.",
+      "answerZh": "重點不在於門是否已關上，而在於門有沒有上鎖。",
+      "highlight": "The point is not whether the door was shut, but whether it was locked.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q18",
+      "number": 18,
+      "prompt": "Whether the shop is nearby is beside the point. What matters is whether it is open today.",
+      "promptZh": "店舖是否在附近並非重點，重要的是今天有沒有營業。",
+      "starter": "The",
+      "answer": "The point is not whether the shop is nearby, but whether it is open today.",
+      "answerZh": "重點不在於店舖是否在附近，而在於今天是否開門。",
+      "highlight": "The point is not whether the shop is nearby, but whether it is open today.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q19",
+      "number": 19,
+      "prompt": "What matters is whether we need a bigger kitchen, not whether we want one.",
+      "promptZh": "重要的是我們是否需要一個較大的廚房，而非是否想要一個。",
+      "starter": "The",
+      "answer": "The point is not whether we want a bigger kitchen, but whether we need one.",
+      "answerZh": "重點不在於我們是否想要較大的廚房，而在於我們是否需要。",
+      "highlight": "The point is not whether we want a bigger kitchen, but whether we need one.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q20",
+      "number": 20,
+      "prompt": "Did you call Lee? The real question is whether he answered.",
+      "promptZh": "你打電話給李先生了嗎？真正要問的是他有沒有接聽。",
+      "starter": "The",
+      "answer": "The point is not whether you called Lee, but whether he answered.",
+      "answerZh": "重點不在於你有沒有打電話給李先生，而在於他有沒有接聽。",
+      "highlight": "The point is not whether you called Lee, but whether he answered.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q21",
+      "number": 21,
+      "prompt": "We should focus on whether we have listened to them rather than whether we agree with them.",
+      "promptZh": "我們應該着眼於有沒有聆聽他們的意見，而非是否認同他們。",
+      "starter": "The",
+      "answer": "The point is not whether we agree with them, but whether we have listened to them.",
+      "answerZh": "重點不在於我們是否認同他們，而在於我們有沒有聆聽他們的意見。",
+      "highlight": "The point is not whether we agree with them, but whether we have listened to them.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q22",
+      "number": 22,
+      "prompt": "Did Helen book the hall? The real question is whether she paid the deposit.",
+      "promptZh": "海倫預訂了禮堂嗎？真正要問的是她有沒有付按金。",
+      "starter": "The",
+      "answer": "The point is not whether Helen booked the hall, but whether she paid the deposit.",
+      "answerZh": "重點不在於海倫有沒有預訂禮堂，而在於她有沒有付按金。",
+      "highlight": "The point is not whether Helen booked the hall, but whether she paid the deposit.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q23",
+      "number": 23,
+      "prompt": "For the family, the question is whether the village has a school, not whether it is quiet.",
+      "promptZh": "對這家人來說，要問的是村裏有沒有學校，而非村落是否清靜。",
+      "starter": "For",
+      "answer": "For the family, the point is not whether the village is quiet, but whether it has a school.",
+      "answerZh": "對這家人來說，重點不在於村落是否清靜，而在於村裏有沒有學校。",
+      "highlight": "For the family, the point is not whether the village is quiet, but whether it has a school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q24",
+      "number": 24,
+      "prompt": "Do the boys want to go? More importantly, have their parents agreed?",
+      "promptZh": "男孩們想去嗎？更重要的是，他們的家長答允了嗎？",
+      "starter": "The",
+      "answer": "The point is not whether the boys want to go, but whether their parents have agreed.",
+      "answerZh": "重點不在於男孩們是否想去，而在於他們的家長是否已經同意。",
+      "highlight": "The point is not whether the boys want to go, but whether their parents have agreed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q25",
+      "number": 25,
+      "prompt": "We need to ask if the plan will save us time, not if it looks good.",
+      "promptZh": "我們要問的是計劃能否為我們節省時間，而非它看來是否理想。",
+      "starter": "The",
+      "answer": "The point is not whether the plan looks good, but whether it will save us time.",
+      "answerZh": "重點不在於計劃看來是否理想，而在於它能否為我們節省時間。",
+      "highlight": "The point is not whether the plan looks good, but whether it will save us time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q26",
+      "number": 26,
+      "prompt": "Whether the cake won a prize does not matter. Whether the guests liked it does.",
+      "promptZh": "蛋糕有沒有獲獎並不重要，賓客是否喜歡才重要。",
+      "starter": "The",
+      "answer": "The point is not whether the cake won a prize, but whether the guests liked it.",
+      "answerZh": "重點不在於蛋糕有沒有得獎，而在於賓客喜不喜歡它。",
+      "highlight": "The point is not whether the cake won a prize, but whether the guests liked it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q27",
+      "number": 27,
+      "prompt": "Our concern is whether the guard could see us, not whether he was there.",
+      "promptZh": "我們關心的是保安員當時能否看見我們，而非他是否在場。",
+      "starter": "The",
+      "answer": "The point is not whether the guard was there, but whether he could see us.",
+      "answerZh": "重點不在於保安員是否在場，而在於他當時能否看見我們。",
+      "highlight": "The point is not whether the guard was there, but whether he could see us.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q28",
+      "number": 28,
+      "prompt": "In this match, we should focus on whether we can keep up the pace rather than whether we start well.",
+      "promptZh": "今場比賽，我們應該着眼於能否保持節奏，而非開局是否順利。",
+      "starter": "In",
+      "answer": "In this match, the point is not whether we start well, but whether we can keep up the pace.",
+      "answerZh": "今場比賽的重點不在於我們開局是否順利，而在於能否保持節奏。",
+      "highlight": "In this match, the point is not whether we start well, but whether we can keep up the pace.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss414-q29",
+      "number": 29,
+      "prompt": "Did I send the email? The real question is whether it reached the right person.",
+      "promptZh": "我發了電郵嗎？真正要問的是應該收到電郵的人有沒有收到。",
+      "starter": "The",
+      "answer": "The point is not whether I sent the email, but whether it reached the right person.",
+      "answerZh": "重點不在於我有沒有發出電郵，而在於正確的收件人有沒有收到。",
+      "highlight": "The point is not whether I sent the email, but whether it reached the right person.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q30",
+      "number": 30,
+      "prompt": "What matters is whether you heard the alarm, not whether you were at home.",
+      "promptZh": "重要的是你有沒有聽到警報，而非你當時是否在家。",
+      "starter": "The",
+      "answer": "The point is not whether you were at home, but whether you heard the alarm.",
+      "answerZh": "重點不在於你當時是否在家，而在於你有沒有聽到警報聲。",
+      "highlight": "The point is not whether you were at home, but whether you heard the alarm.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q31",
+      "number": 31,
+      "prompt": "Have the tickets been printed? More importantly, can we collect them today?",
+      "promptZh": "門票印好了嗎？更重要的是，我們今天能取票嗎？",
+      "starter": "The",
+      "answer": "The point is not whether the tickets have been printed, but whether we can collect them today.",
+      "answerZh": "重點不在於門票印好了沒有，而在於我們今天能否取票。",
+      "highlight": "The point is not whether the tickets have been printed, but whether we can collect them today.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q32",
+      "number": 32,
+      "prompt": "Whether the book is long is irrelevant. The real question is whether you can finish it by Friday.",
+      "promptZh": "書本篇幅長短並不相干。真正要問的是你能否最遲在星期五讀完。",
+      "starter": "The",
+      "answer": "The point is not whether the book is long, but whether you can finish it by Friday.",
+      "answerZh": "重點不在於這本書是否很長，而在於你能否最遲在星期五讀完。",
+      "highlight": "The point is not whether the book is long, but whether you can finish it by Friday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q33",
+      "number": 33,
+      "prompt": "For the manager, what matters is whether the staff learnt anything, not whether they attended the course.",
+      "promptZh": "對經理來說，重要的是員工有沒有學到東西，而非是否參加了課程。",
+      "starter": "For",
+      "answer": "For the manager, the point is not whether the staff attended the course, but whether they learnt anything.",
+      "answerZh": "對經理來說，重點不在於員工有沒有上課，而在於他們有沒有學到東西。",
+      "highlight": "For the manager, the point is not whether the staff attended the course, but whether they learnt anything.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q34",
+      "number": 34,
+      "prompt": "Whether the lift has been fixed is beside the point. What matters is whether we are allowed to use it.",
+      "promptZh": "升降機修好了沒有並非重點，重要的是我們是否獲准使用。",
+      "starter": "The",
+      "answer": "The point is not whether the lift has been fixed, but whether we are allowed to use it.",
+      "answerZh": "重點不在於升降機修好了沒有，而在於我們是否獲准使用。",
+      "highlight": "The point is not whether the lift has been fixed, but whether we are allowed to use it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q35",
+      "number": 35,
+      "prompt": "We should focus on whether we should set more homework rather than whether we can do so.",
+      "promptZh": "我們應着眼於應否多安排功課，而非可否這樣做。",
+      "starter": "The",
+      "answer": "The point is not whether we can set more homework, but whether we should do so.",
+      "answerZh": "重點不在於我們可否多安排功課，而在於我們應否這樣做。",
+      "highlight": "The point is not whether we can set more homework, but whether we should do so.",
+      "acceptedAnswers": [
+        "The point is not whether we can set more homework, but whether we should set more homework."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q36",
+      "number": 36,
+      "prompt": "Were the signs translated? The real question is whether visitors could understand them.",
+      "promptZh": "指示牌的內容翻譯了嗎？真正要問的是遊客當時能否看懂。",
+      "starter": "The",
+      "answer": "The point is not whether the signs were translated, but whether visitors could understand them.",
+      "answerZh": "重點不在於指示牌的內容有沒有翻譯，而在於遊客能否看懂。",
+      "highlight": "The point is not whether the signs were translated, but whether visitors could understand them.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q37",
+      "number": 37,
+      "prompt": "We need to ask if the museum can afford to build a new wing, not if it needs one.",
+      "promptZh": "我們要問的是博物館能否負擔增建側翼的費用，而非是否需要增建。",
+      "starter": "The",
+      "answer": "The point is not whether the museum needs a new wing, but whether it can afford to build one.",
+      "answerZh": "重點不在於博物館是否需要增建側翼，而在於它是否負擔得起建築費用。",
+      "highlight": "The point is not whether the museum needs a new wing, but whether it can afford to build one.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q38",
+      "number": 38,
+      "prompt": "Did we invite Tom? More importantly, did he know the time had changed?",
+      "promptZh": "我們有邀請湯姆嗎？更重要的是，他知道時間改了嗎？",
+      "starter": "The",
+      "answer": "The point is not whether we invited Tom, but whether he knew the time had changed.",
+      "answerZh": "重點不在於我們有沒有邀請湯姆，而在於他是否知道時間已經改了。",
+      "highlight": "The point is not whether we invited Tom, but whether he knew the time had changed.",
+      "acceptedAnswers": [
+        "The point is not whether we invited Tom, but whether he knew that the time had changed."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q39",
+      "number": 39,
+      "prompt": "At this stage, whether the roof leaks is beside the point. What matters is whether it can be repaired safely.",
+      "promptZh": "現階段，屋頂是否漏水並非重點，重要的是能否安全地修葺。",
+      "starter": "At",
+      "answer": "At this stage, the point is not whether the roof leaks, but whether it can be repaired safely.",
+      "answerZh": "現階段的重點不在於屋頂是否漏水，而在於能否安全地修葺。",
+      "highlight": "At this stage, the point is not whether the roof leaks, but whether it can be repaired safely.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q40",
+      "number": 40,
+      "prompt": "Whether the offer sounds generous does not matter. Whether the shop will honour it does.",
+      "promptZh": "優惠聽來是否吸引並不重要，商店會否兌現承諾才重要。",
+      "starter": "The",
+      "answer": "The point is not whether the offer sounds generous, but whether the shop will honour it.",
+      "answerZh": "重點不在於優惠聽來是否吸引，而在於商店會否兌現承諾。",
+      "highlight": "The point is not whether the offer sounds generous, but whether the shop will honour it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss414-q41",
+      "number": 41,
+      "prompt": "Did the coach give clear instructions? The real question is whether the players could hear them above the crowd.",
+      "promptZh": "教練的指示清晰嗎？真正要問的是觀眾那麼嘈吵，球員當時能否聽得見。",
+      "starter": "The",
+      "answer": "The point is not whether the coach gave clear instructions, but whether the players could hear them above the crowd.",
+      "answerZh": "重點不在於教練的指示是否清晰，而在於觀眾如此嘈吵，球員能否聽得見。",
+      "highlight": "The point is not whether the coach gave clear instructions, but whether the players could hear them above the crowd.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss414-q42",
+      "number": 42,
+      "prompt": "For the parents, what matters is whether the school bus gets the children to school on time, not whether it comes early.",
+      "promptZh": "對家長來說，重要的是校巴是否準時把孩子送到學校，而非校巴是否早到。",
+      "starter": "For",
+      "answer": "For the parents, the point is not whether the school bus comes early, but whether it gets the children to school on time.",
+      "answerZh": "對家長來說，重點不在於校巴是否早到，而在於它是否準時把孩子送到學校。",
+      "highlight": "For the parents, the point is not whether the school bus comes early, but whether it gets the children to school on time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss414-q43",
+      "number": 43,
+      "prompt": "Can the form be filled in online? More importantly, do applicants without a computer have another option?",
+      "promptZh": "這份表格可以在網上填寫嗎？更重要的是，沒有電腦的申請人另有選擇嗎？",
+      "starter": "The",
+      "answer": "The point is not whether the form can be filled in online, but whether applicants without a computer have another option.",
+      "answerZh": "重點不在於可否在網上填寫表格，而在於沒有電腦的申請人是否另有選擇。",
+      "highlight": "The point is not whether the form can be filled in online, but whether applicants without a computer have another option.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss414-q44",
+      "number": 44,
+      "prompt": "We should focus on whether the people affected by the plan have been consulted rather than whether it has been approved.",
+      "promptZh": "我們應着眼於受計劃影響的人士有沒有獲徵詢意見，而非計劃是否已經獲批。",
+      "starter": "The",
+      "answer": "The point is not whether the plan has been approved, but whether the people affected by it have been consulted.",
+      "answerZh": "重點不在於計劃是否已經獲批，而在於受影響人士有沒有獲徵詢意見。",
+      "highlight": "The point is not whether the plan has been approved, but whether the people affected by it have been consulted.",
+      "acceptedAnswers": [
+        "The point is not whether the plan has been approved, but whether the people who are affected by it have been consulted.",
+        "The point is not whether the plan has been approved, but whether the people affected by the plan have been consulted."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss414-q45",
+      "number": 45,
+      "prompt": "Our concern is whether any of the available rooms at the hotel can accommodate a family of five, not whether the hotel has rooms available.",
+      "promptZh": "我們關心的是酒店的空房中有沒有房間可容納一家五口，而非酒店有沒有空房。",
+      "starter": "The",
+      "answer": "The point is not whether the hotel has rooms available, but whether any of them can accommodate a family of five.",
+      "answerZh": "重點不在於酒店是否有空房，而在於當中有沒有房間可容納一家五口。",
+      "highlight": "The point is not whether the hotel has rooms available, but whether any of them can accommodate a family of five.",
+      "acceptedAnswers": [
+        "The point is not whether the hotel has rooms available, but whether any of the available rooms can accommodate a family of five."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss414-q46",
+      "number": 46,
+      "prompt": "In this debate, whether the charity deserves support does not matter. Whether we can promise the same amount every year does.",
+      "promptZh": "在這次辯論中，慈善機構是否值得支持並非關鍵，我們能否承諾每年捐出相同金額才是關鍵。",
+      "starter": "In",
+      "answer": "In this debate, the point is not whether the charity deserves support, but whether we can promise the same amount every year.",
+      "answerZh": "在這次辯論中，重點不在於這間慈善機構是否值得支持，而在於我們能否承諾每年捐出相同金額。",
+      "highlight": "In this debate, the point is not whether the charity deserves support, but whether we can promise the same amount every year.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss414-q47",
+      "number": 47,
+      "prompt": "Whether the school sent out a notice is beside the point. What matters is whether it reached every parent before the deadline.",
+      "promptZh": "學校有沒有發出通告並非重點，重要的是每位家長是否都在限期前收到通告。",
+      "starter": "The",
+      "answer": "The point is not whether the school sent out a notice, but whether it reached every parent before the deadline.",
+      "answerZh": "重點不在於學校是否發出了通告，而在於每位家長是否都在限期前收到通告。",
+      "highlight": "The point is not whether the school sent out a notice, but whether it reached every parent before the deadline.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 13,
+        "questionPage": 13,
+        "promptZhPage": 13,
+        "starterPage": 13,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss414-q48",
+      "number": 48,
+      "prompt": "Did the shop offer a refund? The real question is whether the customer was told how to claim it.",
+      "promptZh": "店舖有提出退款嗎？真正要問的是有沒有人告訴顧客怎樣申請退款。",
+      "starter": "The",
+      "answer": "The point is not whether the shop offered a refund, but whether the customer was told how to claim it.",
+      "answerZh": "重點不在於店舖有沒有提出退款，而在於顧客有沒有獲告知怎樣申請退款。",
+      "highlight": "The point is not whether the shop offered a refund, but whether the customer was told how to claim it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 13,
+        "questionPage": 13,
+        "promptZhPage": 13,
+        "starterPage": 13,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss414-q49",
+      "number": 49,
+      "prompt": "What matters is whether the people who need the advice can understand it, not whether the advice is correct.",
+      "promptZh": "重要的是需要這項建議的人能否明白其內容，而非建議是否正確。",
+      "starter": "The",
+      "answer": "The point is not whether the advice is correct, but whether the people who need it can understand it.",
+      "answerZh": "重點不在於這項建議是否正確，而在於需要這項建議的人能否明白其內容。",
+      "highlight": "The point is not whether the advice is correct, but whether the people who need it can understand it.",
+      "acceptedAnswers": [
+        "The point is not whether the advice is correct, but whether the people who need the advice can understand it."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 13,
+        "questionPage": 13,
+        "promptZhPage": 13,
+        "starterPage": 13,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss414-q50",
+      "number": 50,
+      "prompt": "For the judges, whether the design has won prizes before is irrelevant. The real question is whether children can use it without help.",
+      "promptZh": "對評判來說，這個設計過往曾否得獎並不相干，真正要問的是孩子能否獨自使用它。",
+      "starter": "For",
+      "answer": "For the judges, the point is not whether the design has won prizes before, but whether children can use it without help.",
+      "answerZh": "對評判來說，重點不在於這個設計過往有沒有得獎，而在於孩子能否在沒有人幫忙的情況下使用它。",
+      "highlight": "For the judges, the point is not whether the design has won prizes before, but whether children can use it without help.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 13,
+        "questionPage": 13,
+        "promptZhPage": 13,
+        "starterPage": 13,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    }
+  ],
+  "formula": "The point is not whether + subject + verb, but whether + subject + verb.",
+  "example": "The point is not whether change is necessary, but whether this particular change will work.",
+  "exampleZh": "重點不在於是否有必要改變，而在於這項具體改動能否奏效。",
+  "source": {
+    "pageCount": 17,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "answerPages": [
+      14,
+      15,
+      16,
+      17
+    ],
+    "file": "ss414.pdf",
+    "briefPage": 69,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "0d1859c2aae15a5480c1d206d45aabf04855cf08c5bcedb2cdb072699d232520",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss414.16e7129085b94e199665444f84a5933b.bin",
+    "bytes": 4200768,
+    "sha256": "16e7129085b94e199665444f84a5933b469f932a4970bf6b6bc55457dfbfeb36",
+    "ranges": {
+      "ss414-example-01": [
+        0,
+        45120,
+        "04c282cc0ec56214c41bef0f16679e3c36392c9fad2dbac5f01b3f69edb79f39"
+      ],
+      "ss414-example-02": [
+        45120,
+        34368,
+        "23aaebcb805c78d8babfe999b2d8d5946a69333c6ca40b03641b1f632a9a78bb"
+      ],
+      "ss414-q01:prompt": [
+        79488,
+        29760,
+        "836a9d5620e220a7cc3bac8b4ea8630a4d8ff2c57c2dce2a63d3ad1522299c66"
+      ],
+      "ss414-q01:answer": [
+        109248,
+        31296,
+        "b14838dcd8ab017ac0ce64ad16a474354802e9a56d158290e914d94917cf1cdc"
+      ],
+      "ss414-q02:prompt": [
+        140544,
+        44544,
+        "3860adb6195a9f916953d785412f4b0ea622822d2cfca4d2243595d75947297b"
+      ],
+      "ss414-q02:answer": [
+        185088,
+        37632,
+        "647868449b521b24fa5fdc9cde0dd840c9715be243ab0fcf726a3702d16f4bd0"
+      ],
+      "ss414-q03:prompt": [
+        222720,
+        26496,
+        "106a67d84bec5fdf796db9ec7fdf8cd609ee93ca16c33843341c7dcd1fc3548a"
+      ],
+      "ss414-q03:answer": [
+        249216,
+        31872,
+        "6b47d6381f7091020ca36e1f67a0fa96dcb1bd4f4ed21f280ed3ba33cddc1043"
+      ],
+      "ss414-q04:prompt": [
+        281088,
+        32064,
+        "145f696d36d6495e6c0d77c5e26a3f6e5266f076342787196c5f8a45a5dad9bb"
+      ],
+      "ss414-q04:answer": [
+        313152,
+        31296,
+        "bb1d4dce2b352a48c64146302c5bf7bf044078937e623a992ba215480ea2101b"
+      ],
+      "ss414-q05:prompt": [
+        344448,
+        39552,
+        "f93c1f22fd01038f829c5c3fce86519eba39e232c76c9cc378b000032e3ad8c9"
+      ],
+      "ss414-q05:answer": [
+        384000,
+        33024,
+        "ab1d2b17a08d859ebf54f61a5ce475d92daf5ee15f20bd9d6bc326f6df79f7d5"
+      ],
+      "ss414-q06:prompt": [
+        417024,
+        27072,
+        "3479dc00ee23be1aa2c93426f78d5f0678cdb9b22c4aa5200d0998bf786b63cf"
+      ],
+      "ss414-q06:answer": [
+        444096,
+        31296,
+        "94e0f9e49804e018d72378a513f44625b769c9366716dbeb3db2fe8ada8d1692"
+      ],
+      "ss414-q07:prompt": [
+        475392,
+        25728,
+        "cc37f480bf4dbabd1dbf3fd2b0171e30fdf474201c71a752c74e8894f19bc5ad"
+      ],
+      "ss414-q07:answer": [
+        501120,
+        31872,
+        "40e0538352b07a408852c5842eb78119d433d57326a40ebc429a266918cd22e1"
+      ],
+      "ss414-q08:prompt": [
+        532992,
+        32832,
+        "30c691f378fc86f6a21a65b4f9cd68efc9a3c7a1552bf95f6f8f50402f7b3865"
+      ],
+      "ss414-q08:answer": [
+        565824,
+        32640,
+        "89b1f7a8298b370b6814850aa9e787e2b950f48c19ef01181e67fdd3b3664d4a"
+      ],
+      "ss414-q09:prompt": [
+        598464,
+        41280,
+        "31f67d8565ba1d0aac36f0d2aae1c5c7df4436ae871942c76b2ca554ab338211"
+      ],
+      "ss414-q09:answer": [
+        639744,
+        33408,
+        "1145c1fe930b3097fec5e182418f7aa481df0c86c9ec6d5a6fd1be03ae260829"
+      ],
+      "ss414-q10:prompt": [
+        673152,
+        31872,
+        "bc4a27cee1ade45f0b07045e2aadf07a632e8d6428eb3395f48814e6e911db58"
+      ],
+      "ss414-q10:answer": [
+        705024,
+        33024,
+        "a13ff917e84040295d226cbcf9923b06a08b17e35125f13bffd400a9885dacf4"
+      ],
+      "ss414-q11:prompt": [
+        738048,
+        31680,
+        "9c6b9e1c362f3a82ce610f4812352e9cbbf506f3eddc5c6bc0bf009eee018762"
+      ],
+      "ss414-q11:answer": [
+        769728,
+        36096,
+        "e938c35db27152ef251179bf2530a2b52c4a8148eb479fc9ec8d76e6310b6776"
+      ],
+      "ss414-q12:prompt": [
+        805824,
+        38592,
+        "0e22236e02817b0002cd14150e31845e37be520c8abdf705edee49b0e87a85fd"
+      ],
+      "ss414-q12:answer": [
+        844416,
+        38976,
+        "f237736a107669a1b56465f169c2ee58be1317a13d82c63a944257d73d8c853c"
+      ],
+      "ss414-q13:prompt": [
+        883392,
+        28416,
+        "8dfa1340b2df2bce924ff997179840e516e4c017a85ba714d86ae09d3f0c7b46"
+      ],
+      "ss414-q13:answer": [
+        911808,
+        32832,
+        "09045ebc1c104e19f384244429d8c2711946a04cd11e7cbcef2f28cd8c3496e3"
+      ],
+      "ss414-q14:prompt": [
+        944640,
+        35904,
+        "2746be9b3bfbf854a76c2931ae0fa8f36e66e16882a2febefd72d19f6907ce31"
+      ],
+      "ss414-q14:answer": [
+        980544,
+        34368,
+        "1cb2fcabf48b4339881e007b21fdfb226d2828a5c0b23aab729f3f91a9795488"
+      ],
+      "ss414-q15:prompt": [
+        1014912,
+        36672,
+        "a9ae037886d493d4c48c16d9d5975df1b4c4964fbc1a79af8557f1d8550469b5"
+      ],
+      "ss414-q15:answer": [
+        1051584,
+        36096,
+        "1edddeacc070b49ea45221313b6a26526a614d5803d24cafb0510411a82ef882"
+      ],
+      "ss414-q16:prompt": [
+        1087680,
+        34368,
+        "2104aa5ae7233ce34c6ede58f110878064da5a0f5f2fd8ab5095b409dd3bc965"
+      ],
+      "ss414-q16:answer": [
+        1122048,
+        34944,
+        "2aa233ce57c806c812a2e1e55a5d05b6aa0fddc5d1a569e730aac961825c7092"
+      ],
+      "ss414-q17:prompt": [
+        1156992,
+        28608,
+        "a92c5088254eee9d627e8659df217ace5935cdd354b5243cdb1194da278c39bd"
+      ],
+      "ss414-q17:answer": [
+        1185600,
+        33792,
+        "522adcbeb40a4a80ec1d47af41684be673c6a6b84a5c30072c8450a49ab5a42d"
+      ],
+      "ss414-q18:prompt": [
+        1219392,
+        46080,
+        "98b7d1be25dee55775142c802bd77ebc2fe482bf758bcbabc83732648df7cc88"
+      ],
+      "ss414-q18:answer": [
+        1265472,
+        38976,
+        "27ec0857358c0122bdf5bdb261821e9d5b324fcf19129d0e71fcbbeda407d1c6"
+      ],
+      "ss414-q19:prompt": [
+        1304448,
+        35904,
+        "4e7074f31d4879c15866e46d2d8826dc8b0c5aa6886c8a34b23f164cee3d21c7"
+      ],
+      "ss414-q19:answer": [
+        1340352,
+        35904,
+        "6eab31cd848a5a5ba07df72b81205b312e5f4c50174ddcc521f2e0d2e8830123"
+      ],
+      "ss414-q20:prompt": [
+        1376256,
+        31488,
+        "8ab0ddbd6e9129050e5081ee1c23dd4f61415e451ae21a6aee1d1eb7293c692d"
+      ],
+      "ss414-q20:answer": [
+        1407744,
+        31680,
+        "f8a8ef4d47bf8c8402e3aec0d95208dfd15f379839bf9136294d91292b4560c0"
+      ],
+      "ss414-q21:prompt": [
+        1439424,
+        40896,
+        "8f785952f874be80659e3f62b4f0f6019e7f68cc12d7c0e1a350e16da2d13c1d"
+      ],
+      "ss414-q21:answer": [
+        1480320,
+        37632,
+        "2d4b3136fb3fabd8bcb8945b265b5f5b88b589bb74d1e6d87896326eb8e70fd1"
+      ],
+      "ss414-q22:prompt": [
+        1517952,
+        38784,
+        "325c51be81f2491c8d5133068b657eedbfe2fc4260df1fcd5825590ec15be1e8"
+      ],
+      "ss414-q22:answer": [
+        1556736,
+        38400,
+        "41f8c14395ac1db7872035331bd95c3d199a6336c2cec964259e7d532c1fa9a3"
+      ],
+      "ss414-q23:prompt": [
+        1595136,
+        43200,
+        "1a33b8fadbd63b9a24b9d4dac5e9b8fda171aee8556cb6a5166cfc9d159cb7d5"
+      ],
+      "ss414-q23:answer": [
+        1638336,
+        43008,
+        "db3596598a398ebac640d876af7508fdf494b208a70b38dff74d7047b095d33d"
+      ],
+      "ss414-q24:prompt": [
+        1681344,
+        36864,
+        "6c6f49d21b934b459a26473b86c4e49d64c7580d2504e5601628ae848a52c746"
+      ],
+      "ss414-q24:answer": [
+        1718208,
+        40896,
+        "e0677c7c76a07c07a2fb15ae4b47563fc6dcc8a8de25c75c9c7f7bacc8a49064"
+      ],
+      "ss414-q25:prompt": [
+        1759104,
+        34944,
+        "affd9bdf06f07babe7090d8314f428a724712c17f6e5ca57027a431dd2be91d4"
+      ],
+      "ss414-q25:answer": [
+        1794048,
+        37824,
+        "b47d4a6af40a31709d230c57a0a41e24b267684736057d3d9efebe1a85b585e8"
+      ],
+      "ss414-q26:prompt": [
+        1831872,
+        40512,
+        "36c2629bb5e36e5377c15f97105c3a51d22d9c8b9ecffbb36b00dd73735096d7"
+      ],
+      "ss414-q26:answer": [
+        1872384,
+        38592,
+        "ceb9f4e44b1bd5b9020ff04659d844a344a66f7da14a999bc435e24a2c7b025f"
+      ],
+      "ss414-q27:prompt": [
+        1910976,
+        34560,
+        "332e510301e0046b669d4c117fe3601a6f9b0445ab364ffc87ba727a5bb9735f"
+      ],
+      "ss414-q27:answer": [
+        1945536,
+        34560,
+        "699734309371bd180c15453f13e81bddbfc8540ee590fea166a56da15ef6eaff"
+      ],
+      "ss414-q28:prompt": [
+        1980096,
+        43968,
+        "2327cc52e75713cb44ebf033d9190eff29b9ba909d1d30800a4fce49a7b8ea0a"
+      ],
+      "ss414-q28:answer": [
+        2024064,
+        43392,
+        "dc78b8d5877e74d193696b9f0a48dc2ac652f8f42aa5ce4da1b7867b5e83b9ec"
+      ],
+      "ss414-q29:prompt": [
+        2067456,
+        39936,
+        "305e3d24ec66f947c5f7b1814dc7e902acc6a30fe72409e6843167c8cff42bdd"
+      ],
+      "ss414-q29:answer": [
+        2107392,
+        41088,
+        "4a9873778d0433ba0e9ed5e22d116af30ceffad64ac9cb83feea079f3c99dee8"
+      ],
+      "ss414-q30:prompt": [
+        2148480,
+        34368,
+        "8fd5a98b47642b3c67073a57e174f26c0e2f4926b71daf3864a0a22964184b2c"
+      ],
+      "ss414-q30:answer": [
+        2182848,
+        35712,
+        "f29de96ae49e8e44626f06900dd40f1e0721efc85a2dc4bdd35b7ff3369fee30"
+      ],
+      "ss414-q31:prompt": [
+        2218560,
+        39744,
+        "e1b0bece449def8d67c4c07c594b5dcf36fe760f68aea288aa77eb42a0c2b53a"
+      ],
+      "ss414-q31:answer": [
+        2258304,
+        43968,
+        "6c6a964677fd818b7b7bbd04c40cea65e4335817bb9df8f7aeb16bf63526a5c3"
+      ],
+      "ss414-q32:prompt": [
+        2302272,
+        47232,
+        "796bb3c6d9979090e408b8849b95a84d31c9cec46d7ae3016288f85726eb1ac0"
+      ],
+      "ss414-q32:answer": [
+        2349504,
+        41280,
+        "44b91c1e4288cc5ff574310e9b0b1ca2d8b20b8c49e61e90a7b44062b11a732c"
+      ],
+      "ss414-q33:prompt": [
+        2390784,
+        48768,
+        "be607bfb8df70779084e391be5f03d91f520711dfa92f8e3c445f8091522156a"
+      ],
+      "ss414-q33:answer": [
+        2439552,
+        48960,
+        "c50cd24819b4cce0c1313460923c574129832f5b41ec519ae52b23905ce9f3f6"
+      ],
+      "ss414-q34:prompt": [
+        2488512,
+        49152,
+        "5a70e10544d9822313b272dd458891b52478187500065678d63686f69f5fe36b"
+      ],
+      "ss414-q34:answer": [
+        2537664,
+        41088,
+        "be99a0f7306a045ee81d400d07018d5025d5d31f235c784b824b35726f789fb5"
+      ],
+      "ss414-q35:prompt": [
+        2578752,
+        38976,
+        "c47769a41644d0bc3bec2a5297d9a5ae58773884be6405f0dc8fb768a03e587f"
+      ],
+      "ss414-q35:answer": [
+        2617728,
+        39744,
+        "24130eb91033f216a503da9c3cd3228bdad94e5ab5a35a43e240edc972dfd262"
+      ],
+      "ss414-q36:prompt": [
+        2657472,
+        44736,
+        "889658db6aa36cfed69104af6f813d7872f009b23094f48a5757586faf502646"
+      ],
+      "ss414-q36:answer": [
+        2702208,
+        45888,
+        "59dededc2ed2b295dde54f37855ad42f4ac8e9fb12eb74f840a5eb7a898f5736"
+      ],
+      "ss414-q37:prompt": [
+        2748096,
+        39744,
+        "022a3dd995b336243bc91e963de2a4a2b11c08f492b38d1ceceb9cd4573d0e9a"
+      ],
+      "ss414-q37:answer": [
+        2787840,
+        43968,
+        "33d238b3274a5d6ded8bc75ab6d117e39cd7762ff10afd46d12858f7aee4e30a"
+      ],
+      "ss414-q38:prompt": [
+        2831808,
+        38208,
+        "0c0f82456f329fe3f95e090223a92b016aadb6fa1ad41bf4e80b333487500a92"
+      ],
+      "ss414-q38:answer": [
+        2870016,
+        42816,
+        "3dab1f0e9fa8d62326587353b82c0ac34ab9ecc4582cd18e3e52f2cfd3f643e3"
+      ],
+      "ss414-q39:prompt": [
+        2912832,
+        53184,
+        "d61190dfcc4ff421862f296ff4fd9a4935c4ec1669878a9e3f11f4f1eacb9f0b"
+      ],
+      "ss414-q39:answer": [
+        2966016,
+        45120,
+        "8a884640ca769fcfbc6aa70de8e3102852c35033846dbeb2d4f6c43e62c6ab90"
+      ],
+      "ss414-q40:prompt": [
+        3011136,
+        42624,
+        "555f7f75606703e212235fddd1d80d5a4fdefc8b4c4824d7b1c2628d13f00a9f"
+      ],
+      "ss414-q40:answer": [
+        3053760,
+        41664,
+        "b7fd33b32d996f4b8587a10700fd58cfcfba28319a1c1f4a7fd6e1ee90cd17a6"
+      ],
+      "ss414-q41:prompt": [
+        3095424,
+        50880,
+        "5d349e91a14061364711874a6ffc9240d603b908334fbafe5d8e397ea300afd7"
+      ],
+      "ss414-q41:answer": [
+        3146304,
+        51648,
+        "354d32ad6071ec92e1e0f4dfc2f25e1386a179c4ee718ec0cb5ee1b41d115bd3"
+      ],
+      "ss414-q42:prompt": [
+        3197952,
+        54336,
+        "bde3fe4d7f41c03f5a7fb8e4f656687b050ba55acc9f85b732daf1221cdabdf6"
+      ],
+      "ss414-q42:answer": [
+        3252288,
+        54912,
+        "ffb671d3268bd7005787e301db4b65bd77d818eef3c21efa67f4d1890f7e0032"
+      ],
+      "ss414-q43:prompt": [
+        3307200,
+        52992,
+        "cc7c5e4996eec92d2e098cf1147390a4d370a994a0130ba0e332563de64cbd71"
+      ],
+      "ss414-q43:answer": [
+        3360192,
+        57408,
+        "31dc13246a080bdf8a295f7165d0d24fc934c817a839de04250627afaf5888e4"
+      ],
+      "ss414-q44:prompt": [
+        3417600,
+        55296,
+        "a217ab5bca1019fc51bd1c04858df57b8bc648d1060db9b6f377bafd36d8b944"
+      ],
+      "ss414-q44:answer": [
+        3472896,
+        52608,
+        "9c9fe13283e9208a5dc28465e3b3f5227d179f7b3b9f870d0d142d8e351bc569"
+      ],
+      "ss414-q45:prompt": [
+        3525504,
+        70848,
+        "2202c4328bbd8646ba8394c21a60553e8482a002ab0cfe04181d5f66b438e2b8"
+      ],
+      "ss414-q45:answer": [
+        3596352,
+        55296,
+        "b7da3709d898e764ff4d548834eef1ee038c8f5e33d689133a507d01cec855e6"
+      ],
+      "ss414-q46:prompt": [
+        3651648,
+        59904,
+        "d6a09af59cf1571605ccfb8282235688c10d4c2d31e387830e495a0a37fffaf0"
+      ],
+      "ss414-q46:answer": [
+        3711552,
+        58944,
+        "0c486a61a7f3c2b11ca86b610d38eb31fcfd731d60c63eeffca4f46dcef323f8"
+      ],
+      "ss414-q47:prompt": [
+        3770496,
+        60288,
+        "8dcd6ec2ff3d3db4f03b3b85f7b8c250e781a44b993f34c011163448296cbef4"
+      ],
+      "ss414-q47:answer": [
+        3830784,
+        52416,
+        "44024ad1a0cbc70cad6c24ea1e76013cc0c8205a8a724f7fb564e9678823d446"
+      ],
+      "ss414-q48:prompt": [
+        3883200,
+        47232,
+        "fda333b7f63104daa06c123a58265f0e5f69ae7f7977ddf18717c1520470e8ec"
+      ],
+      "ss414-q48:answer": [
+        3930432,
+        48192,
+        "5bb2ab711b660f0bc9f7eaece58fd8e8304449a32c15e6014898d322ad7b76fe"
+      ],
+      "ss414-q49:prompt": [
+        3978624,
+        50880,
+        "c3ddb3af906c3492851a17d86e8359a66e6d51d095b95a2d24cb953d9f2d1830"
+      ],
+      "ss414-q49:answer": [
+        4029504,
+        46656,
+        "2a97dcf6d54d8b2d99c4506fe54f16a3a803b12a76c374d83b371471c37be785"
+      ],
+      "ss414-q50:prompt": [
+        4076160,
+        66432,
+        "52276430ad6b26cffbdfabb9b2f2cad1116eb8c2efa85fc890086f3710329e92"
+      ],
+      "ss414-q50:answer": [
+        4142592,
+        58176,
+        "441556ae281119da0e3edf4cc59a45ee979419bcb29012556c21004db703e25f"
+      ]
+    }
+  }
+}

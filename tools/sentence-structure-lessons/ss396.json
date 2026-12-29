@@ -1,0 +1,1777 @@
+{
+  "id": "ss396",
+  "order": 396,
+  "slug": "inclined-to-think-believe",
+  "title": "「be inclined to think / believe that」提出尚未肯定的看法",
+  "titleZh": "「be inclined to think / believe that」提出尚未肯定的看法",
+  "titleEn": "Using “be inclined to think” or “be inclined to believe” for a tentative judgement",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss396-formula-01",
+      "formula": "Subject + am / is / are + inclined to think that + clause",
+      "labelEn": "A tentative view",
+      "labelZh": "傾向認為"
+    },
+    {
+      "id": "ss396-formula-02",
+      "formula": "Subject + am / is / are + inclined to believe that + clause",
+      "labelEn": "A tentative belief",
+      "labelZh": "傾向相信"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss396-example-01",
+      "en": "I am inclined to think that the decline is temporary.",
+      "zh": "我傾向認為這次下跌只是暫時的。",
+      "highlight": "am inclined to think that"
+    },
+    {
+      "id": "ss396-example-02",
+      "en": "We are inclined to believe that she told the truth.",
+      "zh": "我們傾向相信她當時說的是實話。",
+      "highlight": "are inclined to believe that"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss396-benefit-01",
+      "zh": "資料仍然有限時，可以提出一個有保留的判斷。與「The decline is temporary.」相比，例句表明這是你目前較認同的解釋，仍有其他可能。",
+      "en": "You can give a careful judgement when the evidence is limited. Compared with “The decline is temporary”, the example identifies the explanation you favour while leaving other possibilities open.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss396-benefit-02",
+      "zh": "討論事情的經過時，可以用「inclined to believe」指出自己較相信哪一方的說法，同時讓聽者知道自己還未完全肯定。",
+      "en": "When discussing what happened, use “inclined to believe” to show which account you favour while making clear you are still unsure.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss396-benefit-03",
+      "zh": "在小組討論中，即使你跟別人意見不同，也可以用這個句型提出自己的看法，讓對方知道這是你的初步判斷，還有討論的餘地。",
+      "en": "In a group discussion, you can offer a different view without presenting it as final. A tentative judgement leaves room to discuss the other explanations.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss396-benefit-04",
+      "zh": "報告不同人士的判斷時，可以把提出看法的人放在句首。例如「The teachers are inclined to think」讓讀者知道這是教師的初步看法，並非全校已作出的決定。",
+      "en": "To report someone else's judgement, name the person or group first. “The teachers are inclined to think” attributes a tentative view to the teachers and keeps it distinct from a school decision.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss396-rule-01",
+      "zh": "這裏的 inclined 表示心裏較傾向某個看法。主語是 I 用 am，第三身單數用 is，you、we、they 或複數名詞用 are。inclined 前面一定要有相應的 be 動詞。",
+      "en": "Here “inclined” means leaning towards a view. Put “am” after “I”, “is” after a third-person singular subject and “are” after “you”, “we”, “they” or a plural noun. Keep the form of “be” before “inclined”.",
+      "examples": [
+        "I am inclined to think that it will work.",
+        "The twins are inclined to believe that he is right."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss396-rule-02",
+      "zh": "本課把「傾向認為」寫成「inclined to think」，把「傾向相信」寫成「inclined to believe」。兩者意思接近，請看原句用的是 think、view、believe 還是 belief，保留原來的用字方向。",
+      "en": "For this exercise use “inclined to think” with “think” or “view”, and “inclined to believe” with “believe” or “belief”. Their meanings overlap. Follow the wording of the source to keep the distinction clear.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss396-rule-03",
+      "zh": "在 inclined 後面用 to 加原形動詞 think 或 believe，再用 that 引出完整分句。分句裏的主語可以跟表達看法的人不同。",
+      "en": "Follow “inclined” with “to” and the base verb “think” or “believe”. Introduce a full clause with “that”. Its subject can be different from the person expressing the view.",
+      "examples": [
+        "They are inclined to think that the manager knew about it."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss396-rule-04",
+      "zh": "原句的「my tentative view」或「my tentative belief」表示這只是初步看法。改寫時先把 my 換成 I，再用 inclined 表達尚未肯定的語氣。",
+      "en": "“My tentative view” and “my tentative belief” express an opinion that is still open to change. Replace “my” with “I” and let “inclined” carry that cautious tone.",
+      "examples": [
+        "My tentative view is that the room is too small.",
+        "I am inclined to think that the room is too small."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss396-rule-05",
+      "zh": "表達看法的時間是現在，所談的事情則可以在過去發生。若原句有 might、probably 或明確表示沒有把握的另一個分句，請保留這些內容。",
+      "en": "The judgement is current, but the event may be in the past. Keep words such as “might” and “probably” inside the message and retain any separate clause about being unsure.",
+      "examples": [
+        "I am not certain, but I am inclined to believe that we met before."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss396-rule-06",
+      "zh": "若問題問某人較傾向哪一種看法，請以該人作主語，把答句放在 that 後。若兩句先後交代同一人做了甚麼和有何看法，可用 and 連接，主語只寫一次。",
+      "en": "If a question asks which view someone favours, start with that person and put the reply after “that”. If two sentences give the same person’s action and view, join them with “and” and use the subject once.",
+      "examples": [
+        "I have checked the list and am inclined to think that a name is missing."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss396-rule-07",
+      "zh": "比較「I am inclined to think」和「I was under the impression」。前者說出目前較認同的看法，後者回顧以前的印象。「I was led to believe」還指出有外來因素令我產生某種信念。",
+      "en": "“I am inclined to think” gives the view I currently favour. “I was under the impression” looks back at an earlier belief. “I was led to believe” also suggests an outside influence shaped that belief.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss396-rule-08",
+      "zh": "說「My understanding is that」時，重點是按現有資料作出的理解。「I take it that」則常用來向對方確認推斷。本課句型着重自己較傾向接受哪個看法。",
+      "en": "“My understanding is that” states an interpretation of the information available. “I take it that” often invites confirmation of an inference. This pattern highlights which view someone leans towards.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用適當的 be 動詞和「inclined to think that」或「inclined to believe that」改寫每題。原句有 think 或 view 時用 think，有 believe 或 belief 時用 believe。",
+      "每題寫成一句，保留原來的資料、語氣和時間。如先交代判斷的依據，請保留在句首。若兩個陳述句主語相同，用 and 連接，省去重複的主語。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item with the correct form of “be” and “inclined to think that” or “inclined to believe that”. Choose “think” for “think” or “view”, and “believe” for “believe” or “belief”.",
+      "Write one sentence per item. Keep the details, degree of certainty and time. If the source gives evidence first, keep it at the beginning. Join two statements about the same person or group with “and”, using the subject once.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss396-q01",
+      "number": 1,
+      "prompt": "I tend to think we are late.",
+      "promptZh": "我覺得我們大概遲到了。",
+      "starter": "I",
+      "answer": "I am inclined to think that we are late.",
+      "answerZh": "我傾向認為我們已經遲到了。",
+      "highlight": "I am inclined to think that we are late.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q02",
+      "number": 2,
+      "prompt": "Her tentative belief is that he is honest.",
+      "promptZh": "她初步相信他為人誠實。",
+      "starter": "She",
+      "answer": "She is inclined to believe that he is honest.",
+      "answerZh": "她傾向相信他為人誠實。",
+      "highlight": "She is inclined to believe that he is honest.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q03",
+      "number": 3,
+      "prompt": "We lean towards the view that the plan will work.",
+      "promptZh": "我們較認同「這個計劃會奏效」的看法。",
+      "starter": "We",
+      "answer": "We are inclined to think that the plan will work.",
+      "answerZh": "我們傾向認為這個計劃會奏效。",
+      "highlight": "We are inclined to think that the plan will work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q04",
+      "number": 4,
+      "prompt": "They tend to believe that the cat is safe.",
+      "promptZh": "他們比較相信貓兒平安無事。",
+      "starter": "They",
+      "answer": "They are inclined to believe that the cat is safe.",
+      "answerZh": "他們傾向相信貓兒平安無事。",
+      "highlight": "They are inclined to believe that the cat is safe.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q05",
+      "number": 5,
+      "prompt": "Tom's tentative view is that the price is fair.",
+      "promptZh": "湯姆初步認為價錢合理。",
+      "starter": "Tom",
+      "answer": "Tom is inclined to think that the price is fair.",
+      "answerZh": "湯姆傾向認為價錢合理。",
+      "highlight": "Tom is inclined to think that the price is fair.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q06",
+      "number": 6,
+      "prompt": "I tend to believe she tried.",
+      "promptZh": "我比較相信她曾經嘗試過。",
+      "starter": "I",
+      "answer": "I am inclined to believe that she tried.",
+      "answerZh": "我傾向相信她曾經嘗試過。",
+      "highlight": "I am inclined to believe that she tried.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q07",
+      "number": 7,
+      "prompt": "He leans towards the view that we need help.",
+      "promptZh": "他較認同我們需要幫忙這個看法。",
+      "starter": "He",
+      "answer": "He is inclined to think that we need help.",
+      "answerZh": "他傾向認為我們需要幫忙。",
+      "highlight": "He is inclined to think that we need help.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q08",
+      "number": 8,
+      "prompt": "The twins' tentative view is that the bag is Dad's.",
+      "promptZh": "這對雙胞胎初步認為這個袋是爸爸的。",
+      "starter": "The",
+      "answer": "The twins are inclined to think that the bag is Dad's.",
+      "answerZh": "這對雙胞胎傾向認為這個袋是爸爸的。",
+      "highlight": "The twins are inclined to think that the bag is Dad's.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q09",
+      "number": 9,
+      "prompt": "My tentative belief is that the letter is real.",
+      "promptZh": "我初步相信這封信是真的。",
+      "starter": "I",
+      "answer": "I am inclined to believe that the letter is real.",
+      "answerZh": "我傾向相信這封信是真的。",
+      "highlight": "I am inclined to believe that the letter is real.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q10",
+      "number": 10,
+      "prompt": "You tend to think the team will win.",
+      "promptZh": "你覺得這支球隊大概會勝出。",
+      "starter": "You",
+      "answer": "You are inclined to think that the team will win.",
+      "answerZh": "你傾向認為這支球隊會勝出。",
+      "highlight": "You are inclined to think that the team will win.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q11",
+      "number": 11,
+      "prompt": "I could be wrong, but I tend to think we missed a turn.",
+      "promptZh": "我可能弄錯了，但我覺得我們大概錯過了一個轉彎位。",
+      "starter": "I",
+      "answer": "I could be wrong, but I am inclined to think that we missed a turn.",
+      "answerZh": "我可能弄錯了，但我傾向認為我們錯過了一個轉彎位。",
+      "highlight": "I could be wrong, but I am inclined to think that we missed a turn.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q12",
+      "number": 12,
+      "prompt": "She leans towards the belief that the dog knows the way home.",
+      "promptZh": "她比較相信狗兒認得回家的路。",
+      "starter": "She",
+      "answer": "She is inclined to believe that the dog knows the way home.",
+      "answerZh": "她傾向相信狗兒認得回家的路。",
+      "highlight": "She is inclined to believe that the dog knows the way home.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q13",
+      "number": 13,
+      "prompt": "The coach's tentative view is that we started too fast.",
+      "promptZh": "教練初步認為我們起步太快。",
+      "starter": "The",
+      "answer": "The coach is inclined to think that we started too fast.",
+      "answerZh": "教練傾向認為我們起步太快。",
+      "highlight": "The coach is inclined to think that we started too fast.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss396-q14",
+      "number": 14,
+      "prompt": "What do I tend to believe? The key is still inside.",
+      "promptZh": "我比較相信甚麼？鎖匙仍在裏面。",
+      "starter": "I",
+      "answer": "I am inclined to believe that the key is still inside.",
+      "answerZh": "我傾向相信鎖匙仍在裏面。",
+      "highlight": "I am inclined to believe that the key is still inside.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q15",
+      "number": 15,
+      "prompt": "The parents tend to think that lunch is too short.",
+      "promptZh": "家長覺得午膳時間可能太短。",
+      "starter": "The",
+      "answer": "The parents are inclined to think that lunch is too short.",
+      "answerZh": "家長傾向認為午膳時間太短。",
+      "highlight": "The parents are inclined to think that lunch is too short.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q16",
+      "number": 16,
+      "prompt": "Judging by the clouds, I tend to think it will rain.",
+      "promptZh": "從雲層來看，我覺得大概會下雨。",
+      "starter": "Judging",
+      "answer": "Judging by the clouds, I am inclined to think that it will rain.",
+      "answerZh": "從雲層來看，我傾向認為會下雨。",
+      "highlight": "Judging by the clouds, I am inclined to think that it will rain.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q17",
+      "number": 17,
+      "prompt": "The guard's tentative belief is that nobody entered the room.",
+      "promptZh": "保安員初步相信沒有人進過房間。",
+      "starter": "The",
+      "answer": "The guard is inclined to believe that nobody entered the room.",
+      "answerZh": "保安員傾向相信沒有人進過房間。",
+      "highlight": "The guard is inclined to believe that nobody entered the room.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q18",
+      "number": 18,
+      "prompt": "We are not sure, but we lean towards the belief that the story is true.",
+      "promptZh": "我們沒有把握，但比較相信故事屬實。",
+      "starter": "We",
+      "answer": "We are not sure, but we are inclined to believe that the story is true.",
+      "answerZh": "我們沒有把握，但傾向相信故事屬實。",
+      "highlight": "We are not sure, but we are inclined to believe that the story is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q19",
+      "number": 19,
+      "prompt": "As things stand, his tentative view is that the bus is cheaper.",
+      "promptZh": "按目前情況，他初步認為乘巴士較便宜。",
+      "starter": "As",
+      "answer": "As things stand, he is inclined to think that the bus is cheaper.",
+      "answerZh": "按目前情況，他傾向認為乘巴士較便宜。",
+      "highlight": "As things stand, he is inclined to think that the bus is cheaper.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q20",
+      "number": 20,
+      "prompt": "My aunt tends to believe that Dad was born in Kowloon.",
+      "promptZh": "姨母比較相信爸爸在九龍出生。",
+      "starter": "My",
+      "answer": "My aunt is inclined to believe that Dad was born in Kowloon.",
+      "answerZh": "姨母傾向相信爸爸在九龍出生。",
+      "highlight": "My aunt is inclined to believe that Dad was born in Kowloon.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q21",
+      "number": 21,
+      "prompt": "After reading the figures, we lean towards the view that the shop is recovering.",
+      "promptZh": "看過數字後，我們較認同店舖生意正逐漸好轉這個看法。",
+      "starter": "After",
+      "answer": "After reading the figures, we are inclined to think that the shop is recovering.",
+      "answerZh": "看過數字後，我們傾向認為店舖的生意正逐漸好轉。",
+      "highlight": "After reading the figures, we are inclined to think that the shop is recovering.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q22",
+      "number": 22,
+      "prompt": "She tends to believe that the tickets were sent to the wrong address.",
+      "promptZh": "她比較相信門票寄錯了地址。",
+      "starter": "She",
+      "answer": "She is inclined to believe that the tickets were sent to the wrong address.",
+      "answerZh": "她傾向相信門票寄錯了地址。",
+      "highlight": "She is inclined to believe that the tickets were sent to the wrong address.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q23",
+      "number": 23,
+      "prompt": "What is the teachers' tentative view? The test was too easy.",
+      "promptZh": "老師們的初步看法是甚麼？測驗太容易。",
+      "starter": "The",
+      "answer": "The teachers are inclined to think that the test was too easy.",
+      "answerZh": "老師們傾向認為測驗太容易。",
+      "highlight": "The teachers are inclined to think that the test was too easy.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q24",
+      "number": 24,
+      "prompt": "My tentative belief is that the noise came from upstairs.",
+      "promptZh": "我初步相信聲音是從樓上傳來的。",
+      "starter": "I",
+      "answer": "I am inclined to believe that the noise came from upstairs.",
+      "answerZh": "我傾向相信聲音是從樓上傳來的。",
+      "highlight": "I am inclined to believe that the noise came from upstairs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q25",
+      "number": 25,
+      "prompt": "The manager says she tends to think that we need more staff.",
+      "promptZh": "經理說，她覺得我們大概需要更多人手。",
+      "starter": "The",
+      "answer": "The manager says she is inclined to think that we need more staff.",
+      "answerZh": "經理說，她傾向認為我們需要更多人手。",
+      "highlight": "The manager says she is inclined to think that we need more staff.",
+      "acceptedAnswers": [
+        "The manager says that she is inclined to think that we need more staff."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q26",
+      "number": 26,
+      "prompt": "The players lean towards the belief that the referee saw the whole incident.",
+      "promptZh": "球員比較相信球證目睹整件事。",
+      "starter": "The",
+      "answer": "The players are inclined to believe that the referee saw the whole incident.",
+      "answerZh": "球員傾向相信球證目睹整件事。",
+      "highlight": "The players are inclined to believe that the referee saw the whole incident.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss396-q27",
+      "number": 27,
+      "prompt": "I cannot be certain, but my tentative view is that the price will fall.",
+      "promptZh": "我不能肯定，但我初步認為價格會下跌。",
+      "starter": "I",
+      "answer": "I cannot be certain, but I am inclined to think that the price will fall.",
+      "answerZh": "我不能肯定，但傾向認為價格會下跌。",
+      "highlight": "I cannot be certain, but I am inclined to think that the price will fall.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q28",
+      "number": 28,
+      "prompt": "At this stage, the committee tends to think that the hall may be too small.",
+      "promptZh": "現階段，委員會覺得禮堂可能太小。",
+      "starter": "At",
+      "answer": "At this stage, the committee is inclined to think that the hall may be too small.",
+      "answerZh": "現階段，委員會傾向認為禮堂可能太小。",
+      "highlight": "At this stage, the committee is inclined to think that the hall may be too small.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q29",
+      "number": 29,
+      "prompt": "Their tentative belief is that the file was deleted by mistake.",
+      "promptZh": "他們初步相信檔案是被誤刪的。",
+      "starter": "They",
+      "answer": "They are inclined to believe that the file was deleted by mistake.",
+      "answerZh": "他們傾向相信檔案是被誤刪的。",
+      "highlight": "They are inclined to believe that the file was deleted by mistake.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q30",
+      "number": 30,
+      "prompt": "Having tasted both soups, I lean towards the view that the first one needs more salt.",
+      "promptZh": "兩款湯都嚐過後，我較認同第一款要多加點鹽這個看法。",
+      "starter": "Having",
+      "answer": "Having tasted both soups, I am inclined to think that the first one needs more salt.",
+      "answerZh": "兩款湯都嚐過後，我傾向認為第一款要多加點鹽。",
+      "highlight": "Having tasted both soups, I am inclined to think that the first one needs more salt.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q31",
+      "number": 31,
+      "prompt": "We have checked the timetable. We tend to believe that the delay is unusual.",
+      "promptZh": "我們已查看時間表。我們比較相信這次延誤並不尋常。",
+      "starter": "We",
+      "answer": "We have checked the timetable and are inclined to believe that the delay is unusual.",
+      "answerZh": "我們已查看時間表，傾向相信這次延誤並不尋常。",
+      "highlight": "We have checked the timetable and are inclined to believe that the delay is unusual.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q32",
+      "number": 32,
+      "prompt": "The shop owner says his tentative view is that the rent will go up again.",
+      "promptZh": "店主說，他初步認為租金會再次上升。",
+      "starter": "The",
+      "answer": "The shop owner says he is inclined to think that the rent will go up again.",
+      "answerZh": "店主說，他傾向認為租金會再次上升。",
+      "highlight": "The shop owner says he is inclined to think that the rent will go up again.",
+      "acceptedAnswers": [
+        "The shop owner says that he is inclined to think that the rent will go up again."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q33",
+      "number": 33,
+      "prompt": "What does the guide tend to believe? The path was blocked by the storm.",
+      "promptZh": "嚮導比較相信甚麼？小徑因暴風雨而受阻。",
+      "starter": "The",
+      "answer": "The guide is inclined to believe that the path was blocked by the storm.",
+      "answerZh": "嚮導傾向相信小徑因暴風雨而受阻。",
+      "highlight": "The guide is inclined to believe that the path was blocked by the storm.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q34",
+      "number": 34,
+      "prompt": "The tentative view my brother and I share is that we should keep the old table.",
+      "promptZh": "我和哥哥的初步看法是應該保留舊桌子。",
+      "starter": "My",
+      "answer": "My brother and I are inclined to think that we should keep the old table.",
+      "answerZh": "我和哥哥傾向認為我們應該保留舊桌子。",
+      "highlight": "My brother and I are inclined to think that we should keep the old table.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q35",
+      "number": 35,
+      "prompt": "She has some doubts, but she tends to believe the report is accurate.",
+      "promptZh": "她仍有些疑問，但比較相信報告準確。",
+      "starter": "She",
+      "answer": "She has some doubts, but she is inclined to believe that the report is accurate.",
+      "answerZh": "她仍有些疑問，但傾向相信報告準確。",
+      "highlight": "She has some doubts, but she is inclined to believe that the report is accurate.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q36",
+      "number": 36,
+      "prompt": "After comparing the two designs, the judges tend to think that the second is clearer.",
+      "promptZh": "比較兩款設計後，評判覺得第二款大概較清晰。",
+      "starter": "After",
+      "answer": "After comparing the two designs, the judges are inclined to think that the second is clearer.",
+      "answerZh": "比較兩款設計後，評判傾向認為第二款較清晰。",
+      "highlight": "After comparing the two designs, the judges are inclined to think that the second is clearer.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q37",
+      "number": 37,
+      "prompt": "You lean towards the belief that the roadworks caused most of the delay.",
+      "promptZh": "你比較相信延誤主要由道路工程引起。",
+      "starter": "You",
+      "answer": "You are inclined to believe that the roadworks caused most of the delay.",
+      "answerZh": "你傾向相信延誤主要由道路工程引起。",
+      "highlight": "You are inclined to believe that the roadworks caused most of the delay.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q38",
+      "number": 38,
+      "prompt": "For now, my tentative view is that we should leave the timetable as it is.",
+      "promptZh": "暫時來說，我的初步看法是應該保留現有時間表。",
+      "starter": "For",
+      "answer": "For now, I am inclined to think that we should leave the timetable as it is.",
+      "answerZh": "暫時來說，我傾向認為我們應該保留現有時間表。",
+      "highlight": "For now, I am inclined to think that we should leave the timetable as it is.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q39",
+      "number": 39,
+      "prompt": "The police have examined the window. They lean towards the belief that it was already broken.",
+      "promptZh": "警方已檢查窗戶。他們比較相信窗戶早已破損。",
+      "starter": "The",
+      "answer": "The police have examined the window and are inclined to believe that it was already broken.",
+      "answerZh": "警方已檢查窗戶，傾向相信窗戶早已破損。",
+      "highlight": "The police have examined the window and are inclined to believe that it was already broken.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss396-q40",
+      "number": 40,
+      "prompt": "We tend to think the match should have been stopped earlier.",
+      "promptZh": "我們覺得賽事本來應該早一點叫停。",
+      "starter": "We",
+      "answer": "We are inclined to think that the match should have been stopped earlier.",
+      "answerZh": "我們傾向認為賽事本應早一點叫停。",
+      "highlight": "We are inclined to think that the match should have been stopped earlier.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss396-q41",
+      "number": 41,
+      "prompt": "The editor says she leans towards the belief that the final chapter was written by someone else.",
+      "promptZh": "編輯說，她比較相信最後一章是別人寫的。",
+      "starter": "The",
+      "answer": "The editor says she is inclined to believe that the final chapter was written by someone else.",
+      "answerZh": "編輯說，她傾向相信最後一章是別人寫的。",
+      "highlight": "The editor says she is inclined to believe that the final chapter was written by someone else.",
+      "acceptedAnswers": [
+        "The editor says that she is inclined to believe that the final chapter was written by someone else."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss396-q42",
+      "number": 42,
+      "prompt": "We may be wrong, but we tend to think the change will save very little time.",
+      "promptZh": "我們可能判斷錯誤，但我們覺得這項改動大概節省不了多少時間。",
+      "starter": "We",
+      "answer": "We may be wrong, but we are inclined to think that the change will save very little time.",
+      "answerZh": "我們可能判斷錯誤，但傾向認為這項改動節省的時間很少。",
+      "highlight": "We may be wrong, but we are inclined to think that the change will save very little time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss396-q43",
+      "number": 43,
+      "prompt": "From the tracks near the water, the villagers tend to believe that the birds have returned.",
+      "promptZh": "從水邊的足跡來看，村民比較相信那些鳥已經回來。",
+      "starter": "From",
+      "answer": "From the tracks near the water, the villagers are inclined to believe that the birds have returned.",
+      "answerZh": "從水邊的足跡來看，村民傾向相信那些鳥已經回來。",
+      "highlight": "From the tracks near the water, the villagers are inclined to believe that the birds have returned.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss396-q44",
+      "number": 44,
+      "prompt": "What view do the parents lean towards? The children need a longer break between lessons.",
+      "promptZh": "家長較認同哪個看法？孩子需要較長的課間休息時間。",
+      "starter": "The",
+      "answer": "The parents are inclined to think that the children need a longer break between lessons.",
+      "answerZh": "家長傾向認為孩子需要較長的課間休息時間。",
+      "highlight": "The parents are inclined to think that the children need a longer break between lessons.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss396-q45",
+      "number": 45,
+      "prompt": "I have read both accounts. I tend to believe that the two witnesses saw different cars.",
+      "promptZh": "我已看過兩份陳述。我比較相信兩名目擊者看見的車並不相同。",
+      "starter": "I",
+      "answer": "I have read both accounts and am inclined to believe that the two witnesses saw different cars.",
+      "answerZh": "我已看過兩份陳述，傾向相信兩名目擊者看見的車並不相同。",
+      "highlight": "I have read both accounts and am inclined to believe that the two witnesses saw different cars.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss396-q46",
+      "number": 46,
+      "prompt": "The workers' tentative view is that the new shifts will make it harder to collect their children.",
+      "promptZh": "工人初步認為新的輪班安排會令他們更難抽身去接子女。",
+      "starter": "The",
+      "answer": "The workers are inclined to think that the new shifts will make it harder to collect their children.",
+      "answerZh": "工人傾向認為新的輪班安排會令他們更難抽身去接子女。",
+      "highlight": "The workers are inclined to think that the new shifts will make it harder to collect their children.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss396-q47",
+      "number": 47,
+      "prompt": "My father says his tentative belief is that our old neighbours still live above the bakery.",
+      "promptZh": "父親說，他初步相信我們以前的鄰居仍住在麵包店樓上。",
+      "starter": "My",
+      "answer": "My father says he is inclined to believe that our old neighbours still live above the bakery.",
+      "answerZh": "父親說，他傾向相信我們以前的鄰居仍住在麵包店樓上。",
+      "highlight": "My father says he is inclined to believe that our old neighbours still live above the bakery.",
+      "acceptedAnswers": [
+        "My father says that he is inclined to believe that our old neighbours still live above the bakery."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss396-q48",
+      "number": 48,
+      "prompt": "After looking at the photographs, we lean towards the view that the roof was damaged before the storm.",
+      "promptZh": "看過相片後，我們較認同屋頂在暴風雨前已經受損這個看法。",
+      "starter": "After",
+      "answer": "After looking at the photographs, we are inclined to think that the roof was damaged before the storm.",
+      "answerZh": "看過相片後，我們傾向認為屋頂在暴風雨前已經受損。",
+      "highlight": "After looking at the photographs, we are inclined to think that the roof was damaged before the storm.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss396-q49",
+      "number": 49,
+      "prompt": "The organisers tend to believe that some invitations may have been lost in the post.",
+      "promptZh": "主辦單位較相信部分請柬可能在郵遞途中遺失。",
+      "starter": "The",
+      "answer": "The organisers are inclined to believe that some invitations may have been lost in the post.",
+      "answerZh": "主辦單位傾向相信部分請柬可能在郵遞途中遺失。",
+      "highlight": "The organisers are inclined to believe that some invitations may have been lost in the post.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss396-q50",
+      "number": 50,
+      "prompt": "I have heard both sides. I lean towards the view that the second plan would help more families.",
+      "promptZh": "我已聽取雙方的意見。我較認同第二個方案能幫助更多家庭這個看法。",
+      "starter": "I",
+      "answer": "I have heard both sides and am inclined to think that the second plan would help more families.",
+      "answerZh": "我已聽取雙方的意見，傾向認為第二個方案能幫助更多家庭。",
+      "highlight": "I have heard both sides and am inclined to think that the second plan would help more families.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    }
+  ],
+  "formula": "Subject + am / is / are + inclined to think that + clause",
+  "example": "I am inclined to think that the decline is temporary.",
+  "exampleZh": "我傾向認為這次下跌只是暫時的。",
+  "source": {
+    "pageCount": 16,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "answerPages": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "file": "ss396.pdf",
+    "briefPage": 51,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "3445a8d780809c610f7e9a1e6917d5c2eb48f811361110067af5b025377563eb",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss396.bc43ad01ac28f297bf4f3eaad8fc4aa5.bin",
+    "bytes": 3551808,
+    "sha256": "bc43ad01ac28f297bf4f3eaad8fc4aa5b437f69767fce6261833aa45ced2e12f",
+    "ranges": {
+      "ss396-example-01": [
+        0,
+        28416,
+        "57a5f6730628a0ebdf5f0a876a3a1ca5680fb39030e088a5dc82414dcc788635"
+      ],
+      "ss396-example-02": [
+        28416,
+        25536,
+        "77fc9c6c046eaa0007136e943ccf9056091dcf9bcdb07b9c663459ef8181250b"
+      ],
+      "ss396-q01:prompt": [
+        53952,
+        19392,
+        "0c67d60505121b0d30a8a52c556672c1e612995fb57ad143039da9520fa1e80e"
+      ],
+      "ss396-q01:answer": [
+        73344,
+        23808,
+        "e9b587e78b8ae784dec74f6b84fde454bb94d14250b07489fad3c9955636e714"
+      ],
+      "ss396-q02:prompt": [
+        97152,
+        25728,
+        "efcf09e7c6bc8cff486a7fba74e9791a32dba919734db4703b129cac129db596"
+      ],
+      "ss396-q02:answer": [
+        122880,
+        24576,
+        "8687e2e40e897669a10d4ac3e37f9c206d0ed4dd3fb20cd528a63d3e20befb56"
+      ],
+      "ss396-q03:prompt": [
+        147456,
+        25920,
+        "745bcaa4cdbc8f2c4a21c79147108c32c896d8d4f813419c35c0a144300b7e73"
+      ],
+      "ss396-q03:answer": [
+        173376,
+        25344,
+        "cbd010fbf2f05353d66ffd86d516cdacc5b062bfe9075ca867eaaa29eae56879"
+      ],
+      "ss396-q04:prompt": [
+        198720,
+        24000,
+        "df47b9bb150af615994a6b4abc99702a413c4cff982916f3850be1df55ca3d5b"
+      ],
+      "ss396-q04:answer": [
+        222720,
+        26496,
+        "26c000727982b702acd31177f683cef3a3f2aca50aec156b5c396256500eef08"
+      ],
+      "ss396-q05:prompt": [
+        249216,
+        27648,
+        "d48316b2d963cb9e19260d6f79bcdfde3f4329b91a7291c594e64087e6166dcf"
+      ],
+      "ss396-q05:answer": [
+        276864,
+        27456,
+        "fd8f714a0a1312f2e889610bb7241ff6a43b273ceee236b86534a0d19657e553"
+      ],
+      "ss396-q06:prompt": [
+        304320,
+        19584,
+        "79c46319073408e05f9d13281dd494205464ad930b1dd0602088d5f0dabcc880"
+      ],
+      "ss396-q06:answer": [
+        323904,
+        23424,
+        "602c79a3cc14e7e85c79928888dd42dbcb93164213685d1f75f01ddd2893e1e8"
+      ],
+      "ss396-q07:prompt": [
+        347328,
+        24768,
+        "4ec31514b6261672e4ebc64a5eaa82cbc3093a70541882c529a0651f0261c2b3"
+      ],
+      "ss396-q07:answer": [
+        372096,
+        23616,
+        "287b4edf7d70b438e78b1e4323910eb3f35ddebe6d11fba4e9e54f710ce0010c"
+      ],
+      "ss396-q08:prompt": [
+        395712,
+        29376,
+        "33e4da685bb73ac900ed5d388e09291091bf294728abc71197c60de5df682a78"
+      ],
+      "ss396-q08:answer": [
+        425088,
+        28416,
+        "004eb9b969c1835211643c154626861dccf62b3b5cab5df59c8ce907d7ab7d79"
+      ],
+      "ss396-q09:prompt": [
+        453504,
+        28800,
+        "78c262e10a683d3942f9df2ad01a6f9e699cd5c400643bb45012e0165834ba36"
+      ],
+      "ss396-q09:answer": [
+        482304,
+        27264,
+        "07be109d303eb5b40a34b946b9d397977f7f9ea609529b6f6acdfd59d2349af3"
+      ],
+      "ss396-q10:prompt": [
+        509568,
+        21120,
+        "e7e0753791e1838e4118949185cc6b96469e612f0ca3baa28aace9bf25e59583"
+      ],
+      "ss396-q10:answer": [
+        530688,
+        24768,
+        "b40e49422ea62170221a6d2d4cc2a829c42405e4592f746e34f061db40eab0d4"
+      ],
+      "ss396-q11:prompt": [
+        555456,
+        28224,
+        "0c30cea9054c78fe551849f4cfb0b2a71dbe789a994404a2784494e56748228a"
+      ],
+      "ss396-q11:answer": [
+        583680,
+        31680,
+        "3effc620ce6e7acf2a269129bf7cad8afadf88d301d73c99fa4f51c6cd9058f3"
+      ],
+      "ss396-q12:prompt": [
+        615360,
+        32448,
+        "1359c2244e172700c7c194a0ddbfe4dc3feee8ec4a9afc2160a62ad2a8b488c8"
+      ],
+      "ss396-q12:answer": [
+        647808,
+        29760,
+        "3cc3a11b8484ea8e42b379a98cab7120025a105d9c2cf7e9cbb544babe1b0e4f"
+      ],
+      "ss396-q13:prompt": [
+        677568,
+        32256,
+        "9355f89aee331735ce46f362ec541c5b3a5c2230c5a76032e46e39a5f7971ce4"
+      ],
+      "ss396-q13:answer": [
+        709824,
+        30144,
+        "86780d56966dabc0abcc65dfed063771f8f7dca2b6243df5b25cefbe090f3bfb"
+      ],
+      "ss396-q14:prompt": [
+        739968,
+        29568,
+        "a1d36229a4c28396d96667664bd2ea3027c36ddefeb5989f07b09d98231289ad"
+      ],
+      "ss396-q14:answer": [
+        769536,
+        29376,
+        "20c6c2b8e698086902a9c8db85f6b2a93b7cbdf00019929f4857e01b94d3d68a"
+      ],
+      "ss396-q15:prompt": [
+        798912,
+        28416,
+        "168e020ebded52c92387a737118f99bfaa5a74f6f144cf30a7ebd647b2ca1c7d"
+      ],
+      "ss396-q15:answer": [
+        827328,
+        29952,
+        "9c56e020ff5c92f929dcfbb453a4f8a55db30f59019b0b54975954e1eb61b2b1"
+      ],
+      "ss396-q16:prompt": [
+        857280,
+        28416,
+        "71249dd82f27b6fa2fa1427a951f9583ed0754dce03b0c11c65c054a86b7b803"
+      ],
+      "ss396-q16:answer": [
+        885696,
+        33024,
+        "5764f084c0f3124c85b85dfabede0c1cbd289fdb6878a6d2cba650c5a1355684"
+      ],
+      "ss396-q17:prompt": [
+        918720,
+        33024,
+        "edcb2b2f4005b6637e2015b835de03227603ce6d0f48bf8be9b9ccb409433aed"
+      ],
+      "ss396-q17:answer": [
+        951744,
+        31296,
+        "9206287f07c9fb97c218ede1797622f6c23be7d10ebc4682b586e82437b21726"
+      ],
+      "ss396-q18:prompt": [
+        983040,
+        34560,
+        "297402ab085f22389f9bcb97f69510a2f1316551ddc3d69d694aa656e2b5678f"
+      ],
+      "ss396-q18:answer": [
+        1017600,
+        33984,
+        "2b1932a69964ba0eec4e38417ecc06b22c1a4eef33757287b5e9a050cccd18c7"
+      ],
+      "ss396-q19:prompt": [
+        1051584,
+        35136,
+        "54cc3621eab6afa5d5c3d5dc4c25e9fc07238608c8f5792462dd6062d96aafd2"
+      ],
+      "ss396-q19:answer": [
+        1086720,
+        33792,
+        "207e1fc9733ba8175cd718928350aed7d0b532e41d797e0b1d9808e957832705"
+      ],
+      "ss396-q20:prompt": [
+        1120512,
+        31488,
+        "2e6ec360a158fd8d6aa7d63ed8b75d639a841c23589293af962101b84d36b839"
+      ],
+      "ss396-q20:answer": [
+        1152000,
+        32832,
+        "c60138bed9b2f219ae804d1eaa1ec315cd1da9f56d9d87d85b59332584dc10ba"
+      ],
+      "ss396-q21:prompt": [
+        1184832,
+        38784,
+        "6c5f9e91a9f72b298160d8ae48291eaf733a206961cf63885ce0a916c793380a"
+      ],
+      "ss396-q21:answer": [
+        1223616,
+        38400,
+        "042b07159c9c9212a437df97cc1f08b05b2256f1b24718a40d2fec5ed3522cef"
+      ],
+      "ss396-q22:prompt": [
+        1262016,
+        32832,
+        "824169e3de653cf8eb501f631c56534c5f458a978655e1c4d455bc37810850c7"
+      ],
+      "ss396-q22:answer": [
+        1294848,
+        34176,
+        "d491d20cce75a315be32a22600f6e48775e1c1202d5f3f2cacbf93fe29399d94"
+      ],
+      "ss396-q23:prompt": [
+        1329024,
+        34752,
+        "a5280b7ad891b48ae47df755b8365129ad01333084c76706b83d7c4ec4c821f0"
+      ],
+      "ss396-q23:answer": [
+        1363776,
+        31872,
+        "2caea7e36c56712fc2a778a872a78fd97aedb6c96e6f323b9e9d100e88709331"
+      ],
+      "ss396-q24:prompt": [
+        1395648,
+        33600,
+        "793df4ade89543c15246a1b72c08481644b6ddb4743088387a88f808fef34039"
+      ],
+      "ss396-q24:answer": [
+        1429248,
+        31872,
+        "1ef3cef43c760d8aaeefc21f1d1ef0b0f4ee989904df0a123665616c8f44cc68"
+      ],
+      "ss396-q25:prompt": [
+        1461120,
+        32256,
+        "fa4722454e68a7725d8d93d791407e704b5ed69a66eda8a1283c5f6be5c1c703"
+      ],
+      "ss396-q25:answer": [
+        1493376,
+        31680,
+        "e4d68bce1477caf474953b1e87f5676e47c598c736b6495d16e25633bef7712e"
+      ],
+      "ss396-q26:prompt": [
+        1525056,
+        38592,
+        "c6de7e3bd5faa30e927b47827f02c37bd5f343d22c0c3cb60e09441e8c707c4f"
+      ],
+      "ss396-q26:answer": [
+        1563648,
+        36864,
+        "79ca7aa6d9a031ff02859a34471d0b58da15791892faa1674962b748ca69c770"
+      ],
+      "ss396-q27:prompt": [
+        1600512,
+        36864,
+        "9e05bc15aa4004e9baf32d63734457ff3c5f89a1d2fcb89d4eb7bca319866f2d"
+      ],
+      "ss396-q27:answer": [
+        1637376,
+        37440,
+        "85abaabe4e8d95c644bbb6cd2be1464b67e3f413f82c719b480436154902b5af"
+      ],
+      "ss396-q28:prompt": [
+        1674816,
+        36864,
+        "df853981f092f378183cbdd1829bd8ba0bbd0b145adb7e12b9271d7ab729594d"
+      ],
+      "ss396-q28:answer": [
+        1711680,
+        37440,
+        "0296daf3b4dcbfc15879a3704caecb92c46ae6a1de3c6f5ac8ec3bef2d3e0a90"
+      ],
+      "ss396-q29:prompt": [
+        1749120,
+        37056,
+        "6036a32e5bf52f3b98b5dd85d1b34c51ac8c19c0c8a8205428a0498fdda1b141"
+      ],
+      "ss396-q29:answer": [
+        1786176,
+        35712,
+        "8ab713da42c931e66236bd4f647a46868d9d1b361f0293dde9e1da0612b2c3a0"
+      ],
+      "ss396-q30:prompt": [
+        1821888,
+        44352,
+        "2b9765176a36c56355e10851f9300869b5fad4443a1a70116c50c4e91d01ca65"
+      ],
+      "ss396-q30:answer": [
+        1866240,
+        43968,
+        "81b2b1c425f30a12e4c1a832bedd28f06f62ce74568c789e0343f18e5c1aeb52"
+      ],
+      "ss396-q31:prompt": [
+        1910208,
+        40128,
+        "33916ac176affaf5eaa4e1bd2d33e2e9d1350257216f853c2b5f196ae4d5e2b4"
+      ],
+      "ss396-q31:answer": [
+        1950336,
+        41472,
+        "a93f1d7e3a8d90d2f55afa5f21d66be68aaef73e258e3be2130c23fa19953f9c"
+      ],
+      "ss396-q32:prompt": [
+        1991808,
+        37824,
+        "2c8079bc47ce8680451586ed814d4b88c47f20fb36fafc98559fc658578d69fc"
+      ],
+      "ss396-q32:answer": [
+        2029632,
+        36288,
+        "6cd699e53b25d0819d18aa3b5d35fbac9c57ffcc6d29d2f7b2e5b94f0fd17cab"
+      ],
+      "ss396-q33:prompt": [
+        2065920,
+        34944,
+        "7ae60594d04880b14c94a40e79da6912bed85816720e74e547a12d14e93016cd"
+      ],
+      "ss396-q33:answer": [
+        2100864,
+        34176,
+        "edb553ef81f7afe6653ee7f51e9c8acca495e95fb8c4433092751abb026f182b"
+      ],
+      "ss396-q34:prompt": [
+        2135040,
+        38208,
+        "a424e527fcde344dec2e0a63282364b906d963b113470855af145c256f101c9e"
+      ],
+      "ss396-q34:answer": [
+        2173248,
+        35520,
+        "98650adc10112edd9b462793ea0f52f9565273aaf8fb3df82e30b046662c3904"
+      ],
+      "ss396-q35:prompt": [
+        2208768,
+        35904,
+        "5f4b7814d80145b94ca794a566e8ce71377b268f531c05be8d1a5822516ac604"
+      ],
+      "ss396-q35:answer": [
+        2244672,
+        39168,
+        "c5ecb6e9c5a8d5f744f787aa0be605c1b815012eb7def844217d5815d58209f1"
+      ],
+      "ss396-q36:prompt": [
+        2283840,
+        43584,
+        "04864d04014dcaee2294dede68e6c6ef8a9fb1e21733a66d418ac83ecbde8c55"
+      ],
+      "ss396-q36:answer": [
+        2327424,
+        45312,
+        "c5a84af094c4163fbd1c04de2911736d833a6f5dbb780eb3a90f6417977dc868"
+      ],
+      "ss396-q37:prompt": [
+        2372736,
+        36672,
+        "4bfbfc91d9a7d7bbb1a7157ffe533ae455fb41b9f6324a69a41b2925cdc2475c"
+      ],
+      "ss396-q37:answer": [
+        2409408,
+        34368,
+        "2f0a2177beba816f596900c381366c21dc5c971d8d10a6e9a84b3cf276cc2db9"
+      ],
+      "ss396-q38:prompt": [
+        2443776,
+        39360,
+        "ec509e607eb2292fcf5d6bb24a6f4f392f673b9c49ef2489b0b1f57a4f651683"
+      ],
+      "ss396-q38:answer": [
+        2483136,
+        38208,
+        "0c46268ac27dd7646e8a1acca797f85e568befe1e78cfe5d97dae0d683006acd"
+      ],
+      "ss396-q39:prompt": [
+        2521344,
+        45696,
+        "c59b6f6da68b9827bbc66ca6adaf98d49ba94c380854f6bde7e941ed45f39029"
+      ],
+      "ss396-q39:answer": [
+        2567040,
+        42624,
+        "230b3e0eff60a95cdefe287a1791095debfb102933768e89a52d5a0e3b47ef8a"
+      ],
+      "ss396-q40:prompt": [
+        2609664,
+        25920,
+        "4e8a60f1a3aac4fb1747ab2ee25cdf7f6ca056546f2eb05016662af7bdf4f26f"
+      ],
+      "ss396-q40:answer": [
+        2635584,
+        31104,
+        "c9e6f7512ce9b8240b66c3f6c1ecbd2e0da17457762f4df598fbb9c5676cb524"
+      ],
+      "ss396-q41:prompt": [
+        2666688,
+        48960,
+        "32f7b97545e6868fa6263da3a7d6c14aad6c66b9160881f4a9002a9506167b98"
+      ],
+      "ss396-q41:answer": [
+        2715648,
+        47424,
+        "1d3c51aa622a36ef57c4fc1a8e43500613efd06b0746ecebbe33f8ea5540a148"
+      ],
+      "ss396-q42:prompt": [
+        2763072,
+        37440,
+        "50ca2bc514d7619c59436d137e2edb656962fd4e538f3302386e0a57224f06f6"
+      ],
+      "ss396-q42:answer": [
+        2800512,
+        41088,
+        "c9240c2bd6a8983e6b181d791dd0b16d1089fd91a711bba77b75a9cad186fcb8"
+      ],
+      "ss396-q43:prompt": [
+        2841600,
+        41856,
+        "044c82c5b1815f6f63fc8f467b1998f520615b274253ebad85756531e554524d"
+      ],
+      "ss396-q43:answer": [
+        2883456,
+        44736,
+        "5a2e5b7d23bee089a0b6d197821dd929e9bdd7679a42e077b2694e4a1836e383"
+      ],
+      "ss396-q44:prompt": [
+        2928192,
+        43392,
+        "b76eb70236529d01a8463ae6fd452c78dd15505ba3a89329d5a6c4e5fafafd6e"
+      ],
+      "ss396-q44:answer": [
+        2971584,
+        40512,
+        "525e3577d895dbc89243260b9050b9771373dd1894b8f0665c44cc5c6dcf45c8"
+      ],
+      "ss396-q45:prompt": [
+        3012096,
+        45120,
+        "68ec7a327e1e5b2dc931c715485b6bb4ee505b915503f7669de3ab2420d12b54"
+      ],
+      "ss396-q45:answer": [
+        3057216,
+        45888,
+        "7f0449f28ecb7e07db505331d939dc58bc075c52f52c0e34f2ead800ac99bc14"
+      ],
+      "ss396-q46:prompt": [
+        3103104,
+        43776,
+        "f3522b7aecc805579ce05b068765cce36f21358e019a44b9b6d8995b7ded18fb"
+      ],
+      "ss396-q46:answer": [
+        3146880,
+        42432,
+        "0b8c173ab72a54b7b18aac91b4f81d6fc9b4b5eb24eb930f1b508e5275c54f09"
+      ],
+      "ss396-q47:prompt": [
+        3189312,
+        45120,
+        "395aeee3e34c55a5709e65ad4c37a6ca314fb4295c50d0f8757c07efdbf8e94f"
+      ],
+      "ss396-q47:answer": [
+        3234432,
+        43584,
+        "ecaeafc0693cd7e1055190b3717c231d0bd36cee574103a5ae01a0e8e56140b1"
+      ],
+      "ss396-q48:prompt": [
+        3278016,
+        48192,
+        "4c84963b17513e26e798c325dd7a7d04ceb9c4e9d636bda928d4cdd7e6900c43"
+      ],
+      "ss396-q48:answer": [
+        3326208,
+        46848,
+        "e7d3a88e0afd1bea1b73c1dbd4f62a4fc4625c7603f286d7951699b1d80fde88"
+      ],
+      "ss396-q49:prompt": [
+        3373056,
+        41664,
+        "c1e66bf25ddf2b7b8897b422ab5455445684025823df3abf5932a15f1fef82f3"
+      ],
+      "ss396-q49:answer": [
+        3414720,
+        44352,
+        "38ee6e691e0c67c6ba4cfaca9f3aaa0c833446993b8bdf452aab4602df53048d"
+      ],
+      "ss396-q50:prompt": [
+        3459072,
+        46464,
+        "f910897a8c36234a6e8138b739cef8653aec4459ea5d72fd194b3f76c8ea68e8"
+      ],
+      "ss396-q50:answer": [
+        3505536,
+        46272,
+        "72a45248dfa154e4835a26632e45ab13ef1e48b53f39c4fb66d8bee9bc2c3fdb"
+      ]
+    }
+  }
+}

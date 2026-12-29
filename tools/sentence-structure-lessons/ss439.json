@@ -1,0 +1,1755 @@
+{
+  "id": "ss439",
+  "order": 439,
+  "slug": "am-i-right-in-thinking-that",
+  "title": "「Am I right in thinking that …?」核對自己的理解",
+  "titleZh": "「Am I right in thinking that …?」核對自己的理解",
+  "titleEn": "Checking a detail with “Am I right in thinking that …?”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss439-formula-01",
+      "formula": "Am I right in thinking that + subject + verb + other information?",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss439-example-01",
+      "en": "Am I right in thinking that the fee is non-refundable?",
+      "zh": "我理解這筆費用不設退款，對嗎？",
+      "highlight": "Am I right in thinking that"
+    },
+    {
+      "id": "ss439-example-02",
+      "en": "Before we leave, am I right in thinking that you have the tickets?",
+      "zh": "出發前我想確認一下，門票在你那裏，對嗎？",
+      "highlight": "am I right in thinking that"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss439-benefit-01",
+      "zh": "付款前，與其只問收費安排，不妨像第一個例句那樣，說出你對退款條款的理解。對方便知道你想核對的是退款問題。",
+      "en": "Before paying, you can be specific about the part of the fee arrangements you want to check. The first example directs the listener straight to the question of refunds.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss439-benefit-02",
+      "zh": "用「Am I right」開首，表示你也可能理解錯了。向同事核對時間表時，這種問法讓對方有機會修正你的理解。",
+      "en": "“Am I right” allows for the possibility that you have misunderstood. When checking a timetable with a colleague, you give them an opening to correct your reading of it.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss439-benefit-03",
+      "zh": "第二個例句先說明要在出發前核對資料，再問門票是否在對方手上。同樣地，用「Before I reply」開首，你便能指出自己需要在答覆別人之前得到確認。",
+      "en": "The second example says when the speaker needs confirmation, then checks who has the tickets. Similarly, “Before I reply” tells the listener you need confirmation before answering someone else.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss439-rule-01",
+      "zh": "用「Am I right in thinking」表示你已有一個初步看法，想知道它是否正確。若你連一個可能的答案也沒有，應先直接索取資料。",
+      "en": "Use “Am I right in thinking” when you have an idea and want to check it. If you have no possible answer in mind, ask directly for the information first.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss439-rule-02",
+      "zh": "介詞 in 後接動名詞 thinking。不要漏掉 in，也不要在 in 後寫 think 或 to think。本課在 thinking 後保留 that。",
+      "en": "Use the “-ing” form “thinking” after the preposition “in”. Keep “in” and avoid “think” or “to think” after it. Retain “that” after “thinking” in this exercise.",
+      "examples": [
+        "Am I right in thinking that the office is upstairs?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss439-rule-03",
+      "zh": "若題目用「I think」或「I believe」提出看法，再請人確認，改寫時用本課句型代替這兩部分。不要在 that 後重複表示猜想的 I think。",
+      "en": "If the source introduces an idea with “I think” or “I believe” and then asks for confirmation, the new opening covers both parts. Leave out that introductory “I think” after “that”.",
+      "examples": [
+        "I think we need a key. Is that correct?",
+        "Am I right in thinking that we need a key?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss439-rule-04",
+      "zh": "遇到附加問句，先找出逗號前面的陳述句。若陳述句用了否定式，就要保留。若否定詞只在附加問句裏，則不移到答案中。",
+      "en": "With a question tag, find the statement before the comma. Keep a negative in the statement itself. Leave out a negative that belongs only to the tag.",
+      "examples": [
+        "The gate is not locked, is it?",
+        "Am I right in thinking that the gate is not locked?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss439-rule-05",
+      "zh": "原句若先請人確認，再提出一條是非問句，改寫時把主語放回動詞前。省去提問用的 do、does 或 did，讓主要動詞配合主語和時態。若問句用了 will，便把它放回主語後。",
+      "en": "If a request for confirmation comes before a yes-or-no question, put the subject back before the verb. Remove “do”, “does” or “did” used to ask the question and adjust the main verb for subject and tense. Put “will” after the subject if present.",
+      "examples": [
+        "Can I check something? Does the hall face east?",
+        "Am I right in thinking that the hall faces east?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss439-rule-06",
+      "zh": "有些問題只需核對一句話中的一項資料，例如截止日期。保留 by、until 和 before 等時間用語，以免把期限改成另一個意思。",
+      "en": "Some questions check just one detail, such as a deadline. Keep time expressions such as “by”, “until” and “before” to preserve the precise time limit.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss439-rule-07",
+      "zh": "本句型一般用來溫和地核對自己的看法。「Am I to understand that …?」較正式，有時帶有質疑的語氣。「Would it be fair to say that …?」則常用來問一個概括的說法是否恰當。",
+      "en": "This question is usually a gentle check on your own understanding. “Am I to understand that …?” is more formal and can sound challenging. “Would it be fair to say that …?” often asks whether a summary is reasonable.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「Am I right in thinking that …?」把每題改寫成一句問句，核對自己原有的理解。保留要核對的資料，包括時態、否定詞、數量和時間。",
+      "原句若先提出看法再請人確認，請把兩部分合併。保留句首交代背景的片語或子句，省去用來提出初步看法或請人核對的字眼。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one question with “Am I right in thinking that …?” to check your understanding. Preserve the detail being checked, including the tense, negatives, quantities and times.",
+      "Combine a statement of belief and a request for confirmation. Keep any initial phrase or clause setting the scene. Omit the words introducing the belief or asking for confirmation.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss439-q01",
+      "number": 1,
+      "prompt": "I think we play today. Is that right?",
+      "promptZh": "我想我們今天比賽。對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that we play today?",
+      "answerZh": "我們今天比賽，我沒弄錯吧？",
+      "highlight": "Am I right in thinking that we play today?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q02",
+      "number": 2,
+      "prompt": "You can drive, can’t you?",
+      "promptZh": "你懂得駕車，對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that you can drive?",
+      "answerZh": "你懂得駕車，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that you can drive?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q03",
+      "number": 3,
+      "prompt": "Is it correct that he works here?",
+      "promptZh": "他在這裏工作，這個說法正確嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that he works here?",
+      "answerZh": "我想確認一下，他在這裏工作，對嗎？",
+      "highlight": "Am I right in thinking that he works here?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q04",
+      "number": 4,
+      "prompt": "Amy sings in the choir, right?",
+      "promptZh": "艾美在合唱團唱歌，對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that Amy sings in the choir?",
+      "answerZh": "艾美在合唱團唱歌，我沒有弄錯吧？",
+      "highlight": "Am I right in thinking that Amy sings in the choir?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q05",
+      "number": 5,
+      "prompt": "Can I check something? Does it fit?",
+      "promptZh": "我想確認一下。尺寸合適嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that it fits?",
+      "answerZh": "尺寸合適，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that it fits?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q06",
+      "number": 6,
+      "prompt": "Have I understood correctly that you keep cats?",
+      "promptZh": "我理解你有養貓，這樣對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that you keep cats?",
+      "answerZh": "我想確認一下，你有養貓，對嗎？",
+      "highlight": "Am I right in thinking that you keep cats?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q07",
+      "number": 7,
+      "prompt": "I think the bus stops here. Am I right?",
+      "promptZh": "我想巴士在這裏停站。我說得對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the bus stops here?",
+      "answerZh": "巴士在這裏停站，我沒有弄錯吧？",
+      "highlight": "Am I right in thinking that the bus stops here?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q08",
+      "number": 8,
+      "prompt": "We need milk, don't we?",
+      "promptZh": "我們需要牛奶，對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that we need milk?",
+      "answerZh": "我們需要牛奶，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that we need milk?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q09",
+      "number": 9,
+      "prompt": "Can you confirm that you study French?",
+      "promptZh": "你可以確認一下你是否正在學法文嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that you study French?",
+      "answerZh": "我想確認一下，你正在學法文，對嗎？",
+      "highlight": "Am I right in thinking that you study French?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q10",
+      "number": 10,
+      "prompt": "Correct me if I am wrong, but she plays tennis.",
+      "promptZh": "如果我說錯了，請糾正我。她打網球。",
+      "starter": "Am",
+      "answer": "Am I right in thinking that she plays tennis?",
+      "answerZh": "她打網球，我沒有弄錯吧？",
+      "highlight": "Am I right in thinking that she plays tennis?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q11",
+      "number": 11,
+      "prompt": "Can I check something? Does this door open outwards?",
+      "promptZh": "我想確認一下。這扇門向外開嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that this door opens outwards?",
+      "answerZh": "這扇門向外開，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that this door opens outwards?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q12",
+      "number": 12,
+      "prompt": "We can use ballpoint pens, right?",
+      "promptZh": "我們可以用原子筆，對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that we can use ballpoint pens?",
+      "answerZh": "我想確認一下，我們可以用原子筆，對嗎？",
+      "highlight": "Am I right in thinking that we can use ballpoint pens?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q13",
+      "number": 13,
+      "prompt": "Is it correct that lunch is included in the price?",
+      "promptZh": "費用已包括午餐，這個說法正確嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that lunch is included in the price?",
+      "answerZh": "費用已包括午餐，我沒有弄錯吧？",
+      "highlight": "Am I right in thinking that lunch is included in the price?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss439-q14",
+      "number": 14,
+      "prompt": "The lift is working again, isn't it?",
+      "promptZh": "升降機已恢復運作，對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the lift is working again?",
+      "answerZh": "升降機已恢復運作，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that the lift is working again?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q15",
+      "number": 15,
+      "prompt": "I believe Ben joined last term. Is that correct?",
+      "promptZh": "我相信阿賓上學期加入了。是這樣嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that Ben joined last term?",
+      "answerZh": "我想確認一下，阿賓上學期加入了，對嗎？",
+      "highlight": "Am I right in thinking that Ben joined last term?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q16",
+      "number": 16,
+      "prompt": "Have I understood correctly that he is away until Friday?",
+      "promptZh": "他要到星期五才回來，我這樣理解對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that he is away until Friday?",
+      "answerZh": "他要到星期五才回來，我沒有弄錯吧？",
+      "highlight": "Am I right in thinking that he is away until Friday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q17",
+      "number": 17,
+      "prompt": "Correct me if I am wrong, but the library opens at nine.",
+      "promptZh": "如果我說錯了，請糾正我。圖書館九時開門。",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the library opens at nine?",
+      "answerZh": "圖書館九時開門，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that the library opens at nine?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q18",
+      "number": 18,
+      "prompt": "Could you confirm that children can join the choir?",
+      "promptZh": "你可以確認兒童是否可以加入合唱團嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that children can join the choir?",
+      "answerZh": "我想確認一下，兒童可以加入合唱團，對嗎？",
+      "highlight": "Am I right in thinking that children can join the choir?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q19",
+      "number": 19,
+      "prompt": "I think they serve breakfast upstairs. Have I got that right?",
+      "promptZh": "我想他們在樓上供應早餐。我理解得對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that they serve breakfast upstairs?",
+      "answerZh": "他們在樓上供應早餐，我沒有弄錯吧？",
+      "highlight": "Am I right in thinking that they serve breakfast upstairs?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q20",
+      "number": 20,
+      "prompt": "May I check one thing? Does the course last six weeks?",
+      "promptZh": "我可以核對一點嗎？課程是否為期六星期？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the course lasts six weeks?",
+      "answerZh": "課程為期六星期，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that the course lasts six weeks?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q21",
+      "number": 21,
+      "prompt": "Dan has not chosen a song yet, has he?",
+      "promptZh": "丹還沒選好歌曲，對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that Dan has not chosen a song yet?",
+      "answerZh": "丹還沒選好歌曲，我沒弄錯吧？",
+      "highlight": "Am I right in thinking that Dan has not chosen a song yet?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q22",
+      "number": 22,
+      "prompt": "Have I understood correctly that the price covers delivery too?",
+      "promptZh": "我理解價錢也包括送貨費，這樣對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the price covers delivery too?",
+      "answerZh": "我想確認一下，價錢也包括送貨費，對嗎？",
+      "highlight": "Am I right in thinking that the price covers delivery too?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q23",
+      "number": 23,
+      "prompt": "Can you confirm that my pass is still valid?",
+      "promptZh": "你能否確認我的通行證仍然有效？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that my pass is still valid?",
+      "answerZh": "我的通行證仍然有效，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that my pass is still valid?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q24",
+      "number": 24,
+      "prompt": "I believe we are allowed one extra sheet. Is that right?",
+      "promptZh": "我想我們可以多拿一張紙。對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that we are allowed one extra sheet?",
+      "answerZh": "我想確認一下，我們可以多拿一張紙，對嗎？",
+      "highlight": "Am I right in thinking that we are allowed one extra sheet?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q25",
+      "number": 25,
+      "prompt": "Correct me if I am wrong, but the fees went up last year.",
+      "promptZh": "如果我說錯了，請糾正我。費用是去年上調的。",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the fees went up last year?",
+      "answerZh": "費用是去年上調的，我沒弄錯吧？",
+      "highlight": "Am I right in thinking that the fees went up last year?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q26",
+      "number": 26,
+      "prompt": "May I check something? Did your team win the first round?",
+      "promptZh": "我可以確認一點嗎？第一輪是你們隊勝出嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that your team won the first round?",
+      "answerZh": "我想確認一下，第一輪是你們隊勝出，對嗎？",
+      "highlight": "Am I right in thinking that your team won the first round?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss439-q27",
+      "number": 27,
+      "prompt": "Is it correct that the bags will be collected downstairs?",
+      "promptZh": "會有人在樓下收取行李，這個說法正確嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the bags will be collected downstairs?",
+      "answerZh": "我想確認一下，會有人在樓下收取行李，對嗎？",
+      "highlight": "Am I right in thinking that the bags will be collected downstairs?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q28",
+      "number": 28,
+      "prompt": "I can borrow up to eight books, right?",
+      "promptZh": "我最多可以借八本書，對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that I can borrow up to eight books?",
+      "answerZh": "我最多可以借八本書，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that I can borrow up to eight books?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q29",
+      "number": 29,
+      "prompt": "You have already booked a table for four, haven't you?",
+      "promptZh": "你已經訂了四人桌，對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that you have already booked a table for four?",
+      "answerZh": "你已經訂了四人桌，我沒弄錯吧？",
+      "highlight": "Am I right in thinking that you have already booked a table for four?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q30",
+      "number": 30,
+      "prompt": "Have I understood correctly that these seats are reserved for guests?",
+      "promptZh": "這些座位是留給嘉賓的，我理解得對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that these seats are reserved for guests?",
+      "answerZh": "我想確認一下，這些座位是留給嘉賓的，對嗎？",
+      "highlight": "Am I right in thinking that these seats are reserved for guests?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q31",
+      "number": 31,
+      "prompt": "Before I order, can you confirm that the price is per pair?",
+      "promptZh": "我下單前，你可以確認一下這個價錢是否按每對計算嗎？",
+      "starter": "Before",
+      "answer": "Before I order, am I right in thinking that the price is per pair?",
+      "answerZh": "下單前我想確認一下，這個價錢是每對的售價，對嗎？",
+      "highlight": "Before I order, am I right in thinking that the price is per pair?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q32",
+      "number": 32,
+      "prompt": "May I check one thing? Do both forms have to be signed by Friday?",
+      "promptZh": "我可以核對一點嗎？兩份表格是否都要在星期五或之前簽署？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that both forms have to be signed by Friday?",
+      "answerZh": "兩份表格都要在星期五或之前簽署，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that both forms have to be signed by Friday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q33",
+      "number": 33,
+      "prompt": "Could you confirm that every pupil has been given a locker?",
+      "promptZh": "你能否確認每個學生都獲分配了一個儲物櫃？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that every pupil has been given a locker?",
+      "answerZh": "我想確認一下，每個學生都獲分配了一個儲物櫃，對嗎？",
+      "highlight": "Am I right in thinking that every pupil has been given a locker?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q34",
+      "number": 34,
+      "prompt": "I think the path on the left leads to the beach. Have I got that right?",
+      "promptZh": "我想左邊那條小徑通往海灘。我理解得對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the path on the left leads to the beach?",
+      "answerZh": "左邊那條小徑通往海灘，我沒弄錯吧？",
+      "highlight": "Am I right in thinking that the path on the left leads to the beach?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q35",
+      "number": 35,
+      "prompt": "Our tickets do not include the boat trip, do they?",
+      "promptZh": "我們的門票不包括乘船遊覽，對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that our tickets do not include the boat trip?",
+      "answerZh": "我們的門票不包括乘船遊覽，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that our tickets do not include the boat trip?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q36",
+      "number": 36,
+      "prompt": "For tomorrow's event, the talk comes before lunch, doesn't it?",
+      "promptZh": "明天的活動中，講座安排在午飯前，對嗎？",
+      "starter": "For",
+      "answer": "For tomorrow's event, am I right in thinking that the talk comes before lunch?",
+      "answerZh": "關於明天的活動，我想確認一下，講座安排在午飯前，對嗎？",
+      "highlight": "For tomorrow's event, am I right in thinking that the talk comes before lunch?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q37",
+      "number": 37,
+      "prompt": "Correct me if I am wrong, but he used to teach at this school.",
+      "promptZh": "如果我說錯了，請糾正我。他以前在這所學校任教。",
+      "starter": "Am",
+      "answer": "Am I right in thinking that he used to teach at this school?",
+      "answerZh": "他以前在這所學校任教，我沒弄錯吧？",
+      "highlight": "Am I right in thinking that he used to teach at this school?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q38",
+      "number": 38,
+      "prompt": "Have I understood correctly that only one person from each family needs to register?",
+      "promptZh": "每個家庭只需一人登記，我理解得對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that only one person from each family needs to register?",
+      "answerZh": "每個家庭只需一人登記，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that only one person from each family needs to register?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q39",
+      "number": 39,
+      "prompt": "It takes about an hour to reach Stanley by bus, right?",
+      "promptZh": "乘巴士到赤柱約需一小時，對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that it takes about an hour to reach Stanley by bus?",
+      "answerZh": "乘巴士到赤柱約需一小時，我沒弄錯吧？",
+      "highlight": "Am I right in thinking that it takes about an hour to reach Stanley by bus?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss439-q40",
+      "number": 40,
+      "prompt": "Is it correct that all orders placed today will arrive before the weekend?",
+      "promptZh": "今天訂購的貨品都會在週末前送到，這個說法正確嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that all orders placed today will arrive before the weekend?",
+      "answerZh": "我想確認一下，今天訂購的貨品都會在週末前送到，對嗎？",
+      "highlight": "Am I right in thinking that all orders placed today will arrive before the weekend?",
+      "acceptedAnswers": [
+        "Am I right in thinking that all orders that are placed today will arrive before the weekend?",
+        "Am I right in thinking that all orders which are placed today will arrive before the weekend?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss439-q41",
+      "number": 41,
+      "prompt": "Before I tell the team, could you confirm that we can work from home on Mondays?",
+      "promptZh": "我通知組員前，你能否確認我們每逢星期一都可以在家工作？",
+      "starter": "Before",
+      "answer": "Before I tell the team, am I right in thinking that we can work from home on Mondays?",
+      "answerZh": "通知組員前，我想確認一下，我們每逢星期一都可以在家工作，對嗎？",
+      "highlight": "Before I tell the team, am I right in thinking that we can work from home on Mondays?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss439-q42",
+      "number": 42,
+      "prompt": "Correct me if I am wrong, but the woman who painted this picture also wrote the book.",
+      "promptZh": "如果我說錯了，請糾正我。畫這幅畫的女士也是這本書的作者。",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the woman who painted this picture also wrote the book?",
+      "answerZh": "畫這幅畫的女士也是這本書的作者，我沒弄錯吧？",
+      "highlight": "Am I right in thinking that the woman who painted this picture also wrote the book?",
+      "acceptedAnswers": [
+        "Am I right in thinking that the woman that painted this picture also wrote the book?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss439-q43",
+      "number": 43,
+      "prompt": "Can I check something? Will the shop replace the shoes if they are the wrong size?",
+      "promptZh": "我想確認一下。如果鞋子尺碼不合，店方會更換嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the shop will replace the shoes if they are the wrong size?",
+      "answerZh": "如果鞋子尺碼不合，店方會更換，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that the shop will replace the shoes if they are the wrong size?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss439-q44",
+      "number": 44,
+      "prompt": "I think the train we need leaves from platform three at half past eight. Am I right?",
+      "promptZh": "我想我們要乘的火車八時半從三號月台開出。我說得對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the train we need leaves from platform three at half past eight?",
+      "answerZh": "我們要乘的火車八時半從三號月台開出，我沒弄錯吧？",
+      "highlight": "Am I right in thinking that the train we need leaves from platform three at half past eight?",
+      "acceptedAnswers": [
+        "Am I right in thinking that the train that we need leaves from platform three at half past eight?",
+        "Am I right in thinking that the train which we need leaves from platform three at half past eight?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss439-q45",
+      "number": 45,
+      "prompt": "The lights go off automatically when everyone has left the room, don't they?",
+      "promptZh": "所有人離開房間後，燈會自動熄滅，對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the lights go off automatically when everyone has left the room?",
+      "answerZh": "所有人離開房間後，燈會自動熄滅，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that the lights go off automatically when everyone has left the room?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss439-q46",
+      "number": 46,
+      "prompt": "Before I edit the article, have I understood correctly that you want me to keep the last paragraph?",
+      "promptZh": "我修改文章前想問清楚，你是要我保留最後一段嗎？",
+      "starter": "Before",
+      "answer": "Before I edit the article, am I right in thinking that you want me to keep the last paragraph?",
+      "answerZh": "我修改文章前想確認一下，你希望我保留最後一段，對嗎？",
+      "highlight": "Before I edit the article, am I right in thinking that you want me to keep the last paragraph?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss439-q47",
+      "number": 47,
+      "prompt": "Can you confirm that the runners who finished last year do not have to enter the draw?",
+      "promptZh": "你能否確認去年完成賽事的跑手無須參加抽籤？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the runners who finished last year do not have to enter the draw?",
+      "answerZh": "去年完成賽事的跑手無須參加抽籤，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that the runners who finished last year do not have to enter the draw?",
+      "acceptedAnswers": [
+        "Am I right in thinking that the runners that finished last year do not have to enter the draw?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss439-q48",
+      "number": 48,
+      "prompt": "Is it correct that the hall can hold twice as many people as the smaller room?",
+      "promptZh": "禮堂可容納的人數是小房間的兩倍，這個說法正確嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that the hall can hold twice as many people as the smaller room?",
+      "answerZh": "我想確認一下，禮堂可容納的人數是小房間的兩倍，對嗎？",
+      "highlight": "Am I right in thinking that the hall can hold twice as many people as the smaller room?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss439-q49",
+      "number": 49,
+      "prompt": "Have I understood correctly that students may take the books home as long as they return them by Monday?",
+      "promptZh": "學生只要在星期一或之前還書，就可以把書帶回家，我理解得對嗎？",
+      "starter": "Am",
+      "answer": "Am I right in thinking that students may take the books home as long as they return them by Monday?",
+      "answerZh": "學生只要在星期一或之前還書，就可以把書帶回家，我這樣理解對嗎？",
+      "highlight": "Am I right in thinking that students may take the books home as long as they return them by Monday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss439-q50",
+      "number": 50,
+      "prompt": "Before the meeting starts, can you confirm that parents will have a chance to ask questions at the end?",
+      "promptZh": "會議開始前，你能否確認家長在會議結束時會有機會提問？",
+      "starter": "Before",
+      "answer": "Before the meeting starts, am I right in thinking that parents will have a chance to ask questions at the end?",
+      "answerZh": "會議開始前我想確認一下，家長在會議結束時會有機會提問，對嗎？",
+      "highlight": "Before the meeting starts, am I right in thinking that parents will have a chance to ask questions at the end?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Am I right in thinking that + subject + verb + other information?",
+  "example": "Am I right in thinking that the fee is non-refundable?",
+  "exampleZh": "我理解這筆費用不設退款，對嗎？",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss439.pdf",
+    "briefPage": 94,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "33fd0874f5ef37a756cc194f013a99d244ecf76adb103fc2e154255208e3a3b3",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss439.87f2bf36f5a54328da0c66b3a726695c.bin",
+    "bytes": 3255744,
+    "sha256": "87f2bf36f5a54328da0c66b3a726695cc0c0de1786f59f7e3706e0abfe055354",
+    "ranges": {
+      "ss439-example-01": [
+        0,
+        29568,
+        "fa140521decf7608bb04bc9719e7eea444cf5f1e0678a4a1fd74f2971b5a54e3"
+      ],
+      "ss439-example-02": [
+        29568,
+        31488,
+        "b84db405ba026ee592ea52ae12a2ed636728d16ab573122124da6c8cd7dc470c"
+      ],
+      "ss439-q01:prompt": [
+        61056,
+        24576,
+        "718f142b1b5b755e0072d2c696830f071a631d79350af17cae1fbea656009f31"
+      ],
+      "ss439-q01:answer": [
+        85632,
+        23808,
+        "28c85cce78e2884625d819ed894f8f594c84ca048150214a055d0949d0a2ecd3"
+      ],
+      "ss439-q02:prompt": [
+        109440,
+        17472,
+        "d060ee2120039e343528f809b22fac444932c42ef905a012d8fc702811593e01"
+      ],
+      "ss439-q02:answer": [
+        126912,
+        23616,
+        "32ce6108f2e8404823d1257f03743b4ea6693be44e9d5bc01deefb1a86b0c733"
+      ],
+      "ss439-q03:prompt": [
+        150528,
+        20352,
+        "0091dace615d9c482e777d1675475726c18b255901b70a082ea5761037b9877e"
+      ],
+      "ss439-q03:answer": [
+        170880,
+        23424,
+        "db929528c3e2911106cbb147c9f6bc7f6573ea8899043df8fa4424503272ab6f"
+      ],
+      "ss439-q04:prompt": [
+        194304,
+        21120,
+        "883712d7f10bcfdaab13355fcb359bb39820adbb86fff9a677cab3ce1d34b97a"
+      ],
+      "ss439-q04:answer": [
+        215424,
+        28800,
+        "c0dd05616b682a28a5e1477e70e4c7c91ee63856ac99aa4ee463f49941d65095"
+      ],
+      "ss439-q05:prompt": [
+        244224,
+        21888,
+        "0eed8d7466e912f9af61936b6b372d7b80d6c10b2bd8a317e51359bf79d5fc4f"
+      ],
+      "ss439-q05:answer": [
+        266112,
+        23808,
+        "3ee1c66707baa077f8d6dea15e49b22196870a42624f6c40ad1e38b68822c998"
+      ],
+      "ss439-q06:prompt": [
+        289920,
+        25536,
+        "5bbb03b16ec8966e84efa7df9834de7f341e6c67a4e2906ddea6930a07be050a"
+      ],
+      "ss439-q06:answer": [
+        315456,
+        23424,
+        "d25e87af5c398e42f00b34a3c9848617e843acc26b751e6cd68c48c798fce545"
+      ],
+      "ss439-q07:prompt": [
+        338880,
+        25152,
+        "5741df9c085cd7e5f3b14aceeda9a93f50abb4070a814e863fde34e8dc082ba8"
+      ],
+      "ss439-q07:answer": [
+        364032,
+        25728,
+        "b0c7bcfe76772df3eea03328c6e634d223bbb7032aa9b333eeb9abdcf3618e8e"
+      ],
+      "ss439-q08:prompt": [
+        389760,
+        17664,
+        "bd8ed712a2e39ab5f5d1b5818fe31de13381cac92641f7d7696fb23b679cec39"
+      ],
+      "ss439-q08:answer": [
+        407424,
+        23232,
+        "fc4c18b250e617ffb776d406a9a54511be0ca7ffef873ac6429c2a64a48b12f7"
+      ],
+      "ss439-q09:prompt": [
+        430656,
+        22464,
+        "7a8f102abdcb3166dd59ac04e8c10db5d7a753d4698edc88a6f0a8dd2b7db74b"
+      ],
+      "ss439-q09:answer": [
+        453120,
+        24768,
+        "452109c9a05d493ec2ad95228a2209b5a3c66fb9209bd478fef6a53e0880a54d"
+      ],
+      "ss439-q10:prompt": [
+        477888,
+        25920,
+        "f98b72e064bee050f42dcbbb4213c895aab852b231289aee3087f6dac4abf956"
+      ],
+      "ss439-q10:answer": [
+        503808,
+        24960,
+        "bc4ada96608497d562742a1e186658c073439e2fd9d0a48646f98b041c9d5aa0"
+      ],
+      "ss439-q11:prompt": [
+        528768,
+        29760,
+        "a006058e45386542604078815c9433b077e416073b92916076223d48a8dc458b"
+      ],
+      "ss439-q11:answer": [
+        558528,
+        28992,
+        "4ac9638a559f07517ceec563824ef779daca3eaa772bc870a67786e421294aa0"
+      ],
+      "ss439-q12:prompt": [
+        587520,
+        22080,
+        "46d75468d59ac2cfe6bb090acabd37d4ab8ffbe8d0049460490c44d7d272d28f"
+      ],
+      "ss439-q12:answer": [
+        609600,
+        28800,
+        "2126caddd9aaaa972fcd3e3dfde7c801e7dec4a0f1917615bb8aa6421d25e086"
+      ],
+      "ss439-q13:prompt": [
+        638400,
+        28608,
+        "4d71c1d35dd257ba45e0ae4c10170f5ef94592c209337aaa5cff91ea5bc41558"
+      ],
+      "ss439-q13:answer": [
+        667008,
+        31104,
+        "c9b6de2df16853544ec9bd3bcfb031627275a8cbaf40d082e505e56e96b80c18"
+      ],
+      "ss439-q14:prompt": [
+        698112,
+        23232,
+        "02d4f8117f3aaab4eb048f4f077c60f1f0469c5d0ba5e60fcd34c1cbd32c218a"
+      ],
+      "ss439-q14:answer": [
+        721344,
+        28800,
+        "6b87429daed9dbf1362d033c0d400defd574737877e752c42955afbe561b947f"
+      ],
+      "ss439-q15:prompt": [
+        750144,
+        30336,
+        "99b3a449c16773061ab75926431e054a71fb245eee97f7a8689042559c6600a2"
+      ],
+      "ss439-q15:answer": [
+        780480,
+        27456,
+        "e24d5072e3d6483c11327f76af659051b7d036c7965cc6824f374a01b3c3381c"
+      ],
+      "ss439-q16:prompt": [
+        807936,
+        33600,
+        "50abd8104d78c9faa53ac6a6c1b484b3572c05d294bf0e2e453557cc5954de06"
+      ],
+      "ss439-q16:answer": [
+        841536,
+        30336,
+        "157d3d2902c205d9b76a26ae83601cd82102180fefa46becad7c68bc56c475c5"
+      ],
+      "ss439-q17:prompt": [
+        871872,
+        31680,
+        "e931fc41e13177b56a1c51e213d86b8a021b1d7c4d64819996e93a12fc82fd6f"
+      ],
+      "ss439-q17:answer": [
+        903552,
+        31104,
+        "f6582fa59325a9890276cdd132c7a7cbb00f71a8a53007f9128e0681d04c760a"
+      ],
+      "ss439-q18:prompt": [
+        934656,
+        26496,
+        "117e53c47f3e5af0c0fb437644f0fe19aa29d5c3aa173d37bce69fe4029c1736"
+      ],
+      "ss439-q18:answer": [
+        961152,
+        29376,
+        "5dd449f1484ca8bcef78b9d302031d901e4da18ffd924fbb6b3efd8c9779ed8f"
+      ],
+      "ss439-q19:prompt": [
+        990528,
+        34560,
+        "d41f58f11dea75dbde98436d6af187930fdf7a26d00bfd33ef556f89f23d6d54"
+      ],
+      "ss439-q19:answer": [
+        1025088,
+        30720,
+        "d0179b5ddc6b85e1a0e9fc40356c2cee08fbc17e1f2ca6428dbf6b6b81d66dea"
+      ],
+      "ss439-q20:prompt": [
+        1055808,
+        29952,
+        "a831330b349a18634f04caa6ad582dc70377b93bc00aaadcd0149403bfd0572e"
+      ],
+      "ss439-q20:answer": [
+        1085760,
+        28800,
+        "16319228df47cf183c5d1e650823cde832e34c11c10d9848958e5c997c5ef376"
+      ],
+      "ss439-q21:prompt": [
+        1114560,
+        24960,
+        "3ea9e09a6ecd9879a60b2e7f34c279c9b632d5840629b048c4c4bb641ff0347e"
+      ],
+      "ss439-q21:answer": [
+        1139520,
+        31872,
+        "10ec6a2a1caa98970b1b4f005c4abf9c0c6cb5dd6d0207c54f2fa75e4d5e165b"
+      ],
+      "ss439-q22:prompt": [
+        1171392,
+        33792,
+        "612bccb5f1cda095be18383c89eea8112963a1daec5e23240a6865a84141c115"
+      ],
+      "ss439-q22:answer": [
+        1205184,
+        30912,
+        "37a3089bcedff9d076136fe93bf4da1238f4784b46ac9b02ecabc80b3419ecef"
+      ],
+      "ss439-q23:prompt": [
+        1236096,
+        24576,
+        "6e834e616d15cd12db9fd4238b5830c237759e4ef390be40446d76d1e992a6b7"
+      ],
+      "ss439-q23:answer": [
+        1260672,
+        27264,
+        "329524ce38db8f91d631359a90e2579a0b45a7060ba611d6b660f4551131e44b"
+      ],
+      "ss439-q24:prompt": [
+        1287936,
+        32640,
+        "c7d983fe558c19690e214887471858b56b122e51c72e6047304e40a4d9815a70"
+      ],
+      "ss439-q24:answer": [
+        1320576,
+        30912,
+        "f2853af55c762f21fc847e3aab10617037b9910d053041a879a8986ef4927933"
+      ],
+      "ss439-q25:prompt": [
+        1351488,
+        30720,
+        "8e3ca17c9360c86a303c3e57fd1b97214aef1b5b4e7be2bd4b49124afef0c7d0"
+      ],
+      "ss439-q25:answer": [
+        1382208,
+        29760,
+        "a21a6312942ece9af808c1c738041a60d570d801f0413ea8dfab94741a2892c1"
+      ],
+      "ss439-q26:prompt": [
+        1411968,
+        31104,
+        "2ce339f593391314d6545af7f35ccd648da6293b89b1f9a19071ce86b4f5c44a"
+      ],
+      "ss439-q26:answer": [
+        1443072,
+        29760,
+        "bcdf41bce4b367e84585e5c4caee5b03db2d737a7598aaa5cbb8a80efc798998"
+      ],
+      "ss439-q27:prompt": [
+        1472832,
+        29568,
+        "0cec9148794fb1e2837a6c512cc4b72a61c711e38e770cad1cddd404eefa935f"
+      ],
+      "ss439-q27:answer": [
+        1502400,
+        32832,
+        "3e668145b15dfe42509c79a7b323266e5ad5cfa38896fba3754f7003895af261"
+      ],
+      "ss439-q28:prompt": [
+        1535232,
+        22464,
+        "28ea2f962e0716355c899dd50b557147377eeaa962648406f9b3349f055bdd35"
+      ],
+      "ss439-q28:answer": [
+        1557696,
+        29952,
+        "c7d99e7bfdc29ee78d5935a57103be568d55bacac5d0746580cc4caea9741b14"
+      ],
+      "ss439-q29:prompt": [
+        1587648,
+        25728,
+        "c7fc557f62c65c0752358605172770e7941622d21ba179e1f4580ec7fbf06712"
+      ],
+      "ss439-q29:answer": [
+        1613376,
+        32256,
+        "71a33a127a55f917659a348db6df954f9efae7d285f8f7862bfb48d089677348"
+      ],
+      "ss439-q30:prompt": [
+        1645632,
+        34752,
+        "4ac51b9ac73cc75122abec197156ef3ed9358a8f9e4da9878f683c648e9599ee"
+      ],
+      "ss439-q30:answer": [
+        1680384,
+        31104,
+        "13037a643f84e0dc659b03f62b4f8f11c37591105a764df7b557567ba4ab38c6"
+      ],
+      "ss439-q31:prompt": [
+        1711488,
+        31104,
+        "aa8f6bc7ff6112ae0cc2315dc9f3933650531d144e1bd0957d39d37d7c812152"
+      ],
+      "ss439-q31:answer": [
+        1742592,
+        32832,
+        "ee962c913deb99310d06cfadfb10719f4508f60f76b988374c6c8a94609c065c"
+      ],
+      "ss439-q32:prompt": [
+        1775424,
+        37440,
+        "d69436621c5b011eabe6631a6b28013599a0d79d700d07e697fdd187950d3f6d"
+      ],
+      "ss439-q32:answer": [
+        1812864,
+        34752,
+        "92aa59739a33a079f28f8dd1977e593cd54621e70f202e55bd096f791c2c8b55"
+      ],
+      "ss439-q33:prompt": [
+        1847616,
+        30144,
+        "4fe65751a1391046289a3625fe59b919ad397d72e64938da6589149fadc1aa4c"
+      ],
+      "ss439-q33:answer": [
+        1877760,
+        33216,
+        "bfe17ed3e717884c1191c0d421e0c79a0832eeba4de085fd7f5203019f19cc9d"
+      ],
+      "ss439-q34:prompt": [
+        1910976,
+        37056,
+        "78e1d089165ac5dfc86034fe8e8296f709d26e5bcabe358e2e172817f3f59e15"
+      ],
+      "ss439-q34:answer": [
+        1948032,
+        33024,
+        "1b95fd166fe30204b5b4abcd9572c6e61c990cad832d8acef909a9b609b8943d"
+      ],
+      "ss439-q35:prompt": [
+        1981056,
+        26688,
+        "50dc9332e2886d87dc1761e4a567abf339d963d829aee421777da24a0c707333"
+      ],
+      "ss439-q35:answer": [
+        2007744,
+        32832,
+        "4f2c3594a400c2ccbe11e3e6ce9ee1821747c3b625771419f0c0ace385275194"
+      ],
+      "ss439-q36:prompt": [
+        2040576,
+        31488,
+        "1a2e7e65085e94cdf80067489e04a0aa033409e753a17c87c21187ddc097d836"
+      ],
+      "ss439-q36:answer": [
+        2072064,
+        37824,
+        "d8beccf9ecd51c37f9bbee0f31279498f9c2476dac89c169da04b885dcff3f2c"
+      ],
+      "ss439-q37:prompt": [
+        2109888,
+        30336,
+        "c15d0b7a3cbd1293db7ef37e4e2065e430366dcb27217bca2eda7c1320edb835"
+      ],
+      "ss439-q37:answer": [
+        2140224,
+        28416,
+        "80daf967eaf11e070695254015a1604541153ba5a1f62369e89f5ebfccc2f00b"
+      ],
+      "ss439-q38:prompt": [
+        2168640,
+        44352,
+        "d8465944c2d8c46ba6b7f875a75da9ca207589d1224ecb06f244bc9f105674e2"
+      ],
+      "ss439-q38:answer": [
+        2212992,
+        41280,
+        "76fe5b312625b7ee82c91980672ea4ad89770fffa80de0f4da3095338374e4e8"
+      ],
+      "ss439-q39:prompt": [
+        2254272,
+        28992,
+        "47d8eb9eae38b274176fea8ffa406ed81a56fafe143d4f5bd435799fdd71122c"
+      ],
+      "ss439-q39:answer": [
+        2283264,
+        36288,
+        "f2a8b9c968b6a638efdeebf61279ec323b8cb004555bdd0f421856c19a5b87a6"
+      ],
+      "ss439-q40:prompt": [
+        2319552,
+        37056,
+        "b78c1331aca35bcb512d4d0849980172367c1e90adb988f6336e3449d0675e87"
+      ],
+      "ss439-q40:answer": [
+        2356608,
+        39168,
+        "e837239ee7b23d86ee5ce9b27570333c08d7881f2788d275f286b8f96072de12"
+      ],
+      "ss439-q41:prompt": [
+        2395776,
+        38976,
+        "279765955341d02724fdd4a0ec0d71d0a69762dc1902cf300dae0db0e81e9553"
+      ],
+      "ss439-q41:answer": [
+        2434752,
+        41472,
+        "aa9e440fcc4275dbea6812975825d0d61f7efbe702e0ae3e1d6d5f9758928206"
+      ],
+      "ss439-q42:prompt": [
+        2476224,
+        42048,
+        "5a5de9db1b33e9e84ee538ad828fbe3fb5d014ad36e123f9c47a57ae64dee132"
+      ],
+      "ss439-q42:answer": [
+        2518272,
+        40512,
+        "fb0d94d4c1a8c8f132ae0969d6ac54c584ded6473051464323f4b7dcaee969e3"
+      ],
+      "ss439-q43:prompt": [
+        2558784,
+        41280,
+        "459e863b8e1776d9745ec0043e55cbc9f2c2454a1f0876d951adb4e166adb722"
+      ],
+      "ss439-q43:answer": [
+        2600064,
+        40896,
+        "23c04fb38ad6ef92d70b6ebe53f678be421982dcea98104a202270b1e4843e36"
+      ],
+      "ss439-q44:prompt": [
+        2640960,
+        42432,
+        "03c70647ba376a0abbcead01fdd3efd8561b79e1b5b4b7eb3f15f3599b7096d0"
+      ],
+      "ss439-q44:answer": [
+        2683392,
+        43008,
+        "67233090efe164067b6d3f525a8e3623c4369559593e685122ca08d5a0875234"
+      ],
+      "ss439-q45:prompt": [
+        2726400,
+        36864,
+        "3cfeb6405c276bc466334e5ae1201afc9362de57948855da0e1c000e08a8c920"
+      ],
+      "ss439-q45:answer": [
+        2763264,
+        43776,
+        "90a8be25b1bc3e92bde7d09d596fd7ca6c6b9dd9eb6bc529dbf6daee7abad5d9"
+      ],
+      "ss439-q46:prompt": [
+        2807040,
+        47616,
+        "e63906340fe0dc25bd24e3949c45a6a9d7c8eeca0ada409baf6af1a2c8ce1bb8"
+      ],
+      "ss439-q46:answer": [
+        2854656,
+        44544,
+        "d7ed7d4112bf4e67caf3cc16b1646a14e45fbb44290e717dddf3730a0a3a0885"
+      ],
+      "ss439-q47:prompt": [
+        2899200,
+        39360,
+        "1b0619674f01bd6934a88657317e984628636d5a32ad4e827610180a8b5c49af"
+      ],
+      "ss439-q47:answer": [
+        2938560,
+        43392,
+        "c68e76e148731964efab5fe0d9e4a42f05a81700db452729e77a8f64aef6934c"
+      ],
+      "ss439-q48:prompt": [
+        2981952,
+        38784,
+        "ac006c6e9a7d8e67a4dbe7f0e6e8300363a88df4eec978a448a00a4eed74c843"
+      ],
+      "ss439-q48:answer": [
+        3020736,
+        41088,
+        "bac35895a32659f7ddc91ca4fee3c83a2050e46fc11c5dc2b6af2e8892da0e17"
+      ],
+      "ss439-q49:prompt": [
+        3061824,
+        53376,
+        "b38b758784a0140e654837c07b901cd7a531968b090b2a1ab064ef2a4db12e6e"
+      ],
+      "ss439-q49:answer": [
+        3115200,
+        45888,
+        "c43d010a079f23ebc1bc500fb107484016b5a02480fa2af0cbd2b9d1eeee5c4e"
+      ],
+      "ss439-q50:prompt": [
+        3161088,
+        46464,
+        "7611ca3ebc98986760295ff10aee756e81b42e8d6e228813b60a6dc1f2823dce"
+      ],
+      "ss439-q50:answer": [
+        3207552,
+        48192,
+        "d69bfdb087950ef439f26495dc8213dabb49667bf3dcf8b37dd26ea289169176"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1751 @@
+{
+  "id": "ss407",
+  "order": 407,
+  "slug": "make-no-mistake",
+  "title": "「Make no mistake」鄭重提醒對方別誤會",
+  "titleZh": "「Make no mistake」鄭重提醒對方別誤會",
+  "titleEn": "Preventing a misunderstanding with “Make no mistake”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss407-formula-01",
+      "formula": "Make no mistake: + clause",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss407-example-01",
+      "en": "Make no mistake: the decision will affect every department.",
+      "zh": "大家別誤會，這項決定會影響每一個部門。",
+      "highlight": "Make no mistake:"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss407-benefit-01",
+      "zh": "有人以為新決定只影響少數同事時，例句可提醒大家留意 every 一字，讓各部門都知道自己也會受影響。",
+      "en": "If people think a decision affects only a few colleagues, the example draws attention to “every”. Each department can see that the decision affects it too.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss407-benefit-02",
+      "zh": "介紹規則時，可以把聽眾容易忽略的限制放在句首提醒語之後。例如「Make no mistake: even guests need a pass.」特別指出連訪客也要有通行證。",
+      "en": "When explaining a rule, put a restriction people might overlook just after the warning. “Make no mistake: even guests need a pass” singles out visitors for attention.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss407-benefit-03",
+      "zh": "在演說中，句首的提醒語讓你在重點前稍作停頓。聽眾便知道接下來的一句是你特別希望他們記住的。",
+      "en": "In a speech, the warning gives you a natural pause before your point. Listeners know the next statement deserves particular attention.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss407-benefit-04",
+      "zh": "需要嚴正提醒別人某事仍有可能發生時，可以保留 may 或 could。這樣既表明不能忽視風險，也準確交代結果尚未確定。",
+      "en": "You can issue a firm warning while retaining “may” or “could”. The possibility deserves attention even though the outcome is uncertain.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss407-rule-01",
+      "zh": "這裏的「Make no mistake」是提醒對方別誤會或別低估事情的嚴重性。它常用於演說、評論或嚴肅的對話，日常輕鬆的交談中可能顯得太強硬。",
+      "en": "“Make no mistake” warns someone against misunderstanding or underestimating something. It suits speeches, commentary and serious conversations. It can sound too forceful in casual chat.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss407-rule-02",
+      "zh": "句首用原形動詞 Make，後面是 no 和單數名詞 mistake。聽者就是這句祈使句的主語，通常不用寫出 you。",
+      "en": "Start with the base verb “Make”, followed by “no” and the singular noun “mistake”. The listener is the understood subject of this imperative, so leave out “you”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss407-rule-03",
+      "zh": "本課用英文冒號把提醒語和重點分開。冒號前不留空位，後面留一個空位，再寫完整的陳述句。普通名詞和代名詞用小寫開頭，人名和 I 則保留大寫。",
+      "en": "In this exercise use a colon after the warning, with no space before it and one space after it. Follow with a full statement. Use lower case for a common noun or pronoun, but keep names and “I” capitalised.",
+      "examples": [
+        "Make no mistake: we must act now.",
+        "Make no mistake: I mean every word."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss407-rule-04",
+      "zh": "遇到「Let me be clear」或「Do not be fooled」，先找出說話者要強調的內容，把提醒語換成本課句首。原句若有 that 引出內容，冒號後無須再寫 that。",
+      "en": "With “Let me be clear” or “Do not be fooled”, identify what the speaker wants to stress. Replace the warning with the new opening. Drop any “that” used just to introduce the statement.",
+      "examples": [
+        "Let me be clear that this is a test.",
+        "Make no mistake: this is a test."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss407-rule-05",
+      "zh": "若原句說完重點才提醒對方不要誤會，改寫時要調換次序。如原句有 but 連接兩個重點，兩部分都放在冒號後。",
+      "en": "If the warning follows the point, reverse the order. If “but” links two parts of the main message, keep both after the colon.",
+      "examples": [
+        "The task looks easy but it takes time. Do not be fooled.",
+        "Make no mistake: the task looks easy but it takes time."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss407-rule-06",
+      "zh": "遇到「Be under no illusions about the cost. It could rise.」這類句子，刪去提醒語會使 it 所指的對象消失。改寫時要在冒號後寫回 the cost。",
+      "en": "In a pair such as “Be under no illusions about the cost. It could rise”, removing the warning leaves “it” without a reference. Restore “the cost” after the colon.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss407-rule-07",
+      "zh": "提醒的語氣雖然強烈，仍要保留原句的 may、must、only 和 not 等字。「可能」不可改成「必定」，「不必」也不可改成「不准」。",
+      "en": "Even with a firm warning, keep words such as “may”, “must”, “only” and “not”. A possibility must stay a possibility, and a lack of obligation must stay distinct from a ban.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss407-rule-08",
+      "zh": "比較「Suffice it to say that」和「Make no mistake」。前者表示說到這裏已經足夠，後者要求聽者認清重點。「would be an understatement」則表示某種說法低估了實際程度。",
+      "en": "“Suffice it to say that” signals that one detail is enough. “Make no mistake” insists that the listener recognise the point. “Would be an understatement” suggests a description falls short of the facts.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題用「Make no mistake」加英文冒號改寫成一句，把需要鄭重提醒對方的內容放在冒號後。如代名詞所指不清，要寫回原來的名詞。",
+      "保留原句的時態、語氣、限制和否定意思。注意冒號後第一個字母的大小寫。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence beginning with “Make no mistake” and a colon. Place the point you want to stress after the colon. Restore a noun if its pronoun would be unclear.",
+      "Keep the original tenses, degree of certainty, restrictions and negatives. Check the capitalisation of the first word after the colon.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss407-q01",
+      "number": 1,
+      "prompt": "Let me be clear. We need help.",
+      "promptZh": "讓我說清楚，我們需要幫忙。",
+      "starter": "Make",
+      "answer": "Make no mistake: we need help.",
+      "answerZh": "別誤會，我們需要幫忙。",
+      "highlight": "Make no mistake: we need help.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q02",
+      "number": 2,
+      "prompt": "Do not be fooled. It is hard.",
+      "promptZh": "別被表象蒙騙，難度很高。",
+      "starter": "Make",
+      "answer": "Make no mistake: it is hard.",
+      "answerZh": "別看輕這件事，難度很高。",
+      "highlight": "Make no mistake: it is hard.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q03",
+      "number": 3,
+      "prompt": "Have no doubt that I am serious.",
+      "promptZh": "別懷疑，我是認真的。",
+      "starter": "Make",
+      "answer": "Make no mistake: I am serious.",
+      "answerZh": "你要清楚，我是認真的。",
+      "highlight": "Make no mistake: I am serious.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q04",
+      "number": 4,
+      "prompt": "Time is short. Be clear about that.",
+      "promptZh": "時間不多了。這一點要弄清楚。",
+      "starter": "Make",
+      "answer": "Make no mistake: time is short.",
+      "answerZh": "別誤會，時間不多了。",
+      "highlight": "Make no mistake: time is short.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q05",
+      "number": 5,
+      "prompt": "Understand this. They can win.",
+      "promptZh": "你要明白，他們有能力勝出。",
+      "starter": "Make",
+      "answer": "Make no mistake: they can win.",
+      "answerZh": "別低估他們，他們有能力勝出。",
+      "highlight": "Make no mistake: they can win.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q06",
+      "number": 6,
+      "prompt": "Let us be clear. The offer ends today.",
+      "promptZh": "大家要弄清楚，優惠今天便結束。",
+      "starter": "Make",
+      "answer": "Make no mistake: the offer ends today.",
+      "answerZh": "要留意，優惠今天便結束。",
+      "highlight": "Make no mistake: the offer ends today.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q07",
+      "number": 7,
+      "prompt": "Do not misunderstand me. You must wait.",
+      "promptZh": "別誤會我的意思，你必須等候。",
+      "starter": "Make",
+      "answer": "Make no mistake: you must wait.",
+      "answerZh": "你別誤會，你必須等候。",
+      "highlight": "Make no mistake: you must wait.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q08",
+      "number": 8,
+      "prompt": "Be under no illusion. We are losing.",
+      "promptZh": "別抱幻想，我們正落後。",
+      "starter": "Make",
+      "answer": "Make no mistake: we are losing.",
+      "answerZh": "別抱幻想，我們正落後。",
+      "highlight": "Make no mistake: we are losing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q09",
+      "number": 9,
+      "prompt": "Let there be no doubt that this is final.",
+      "promptZh": "毋須懷疑，這是最後決定。",
+      "starter": "Make",
+      "answer": "Make no mistake: this is final.",
+      "answerZh": "別誤會，這是最後決定。",
+      "highlight": "Make no mistake: this is final.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q10",
+      "number": 10,
+      "prompt": "Both teams are strong. Make sure you understand that.",
+      "promptZh": "兩隊的實力都很強。請務必弄清楚這一點。",
+      "starter": "Make",
+      "answer": "Make no mistake: both teams are strong.",
+      "answerZh": "別低估任何一方，兩隊的實力都很強。",
+      "highlight": "Make no mistake: both teams are strong.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q11",
+      "number": 11,
+      "prompt": "Do not be fooled by appearances. The path is steep.",
+      "promptZh": "別被表象蒙騙，小徑很陡斜。",
+      "starter": "Make",
+      "answer": "Make no mistake: the path is steep.",
+      "answerZh": "別低估這段路，小徑很陡斜。",
+      "highlight": "Make no mistake: the path is steep.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q12",
+      "number": 12,
+      "prompt": "Let me make it clear that every vote counts.",
+      "promptZh": "我要說清楚，每一票都很重要。",
+      "starter": "Make",
+      "answer": "Make no mistake: every vote counts.",
+      "answerZh": "要知道，每一票都很重要。",
+      "highlight": "Make no mistake: every vote counts.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss407-q13",
+      "number": 13,
+      "prompt": "Do not get the wrong idea. The meal is not free.",
+      "promptZh": "別誤會，這頓飯並非免費。",
+      "starter": "Make",
+      "answer": "Make no mistake: the meal is not free.",
+      "answerZh": "別誤會，這頓飯並非免費。",
+      "highlight": "Make no mistake: the meal is not free.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q14",
+      "number": 14,
+      "prompt": "You must understand that Amy earned that prize.",
+      "promptZh": "你要明白，那個獎是艾美憑實力贏得的。",
+      "starter": "Make",
+      "answer": "Make no mistake: Amy earned that prize.",
+      "answerZh": "別誤會，那個獎是艾美憑實力贏得的。",
+      "highlight": "Make no mistake: Amy earned that prize.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q15",
+      "number": 15,
+      "prompt": "This rule applies to everyone. Let that be clear.",
+      "promptZh": "這條規則適用於所有人。這一點要說清楚。",
+      "starter": "Make",
+      "answer": "Make no mistake: this rule applies to everyone.",
+      "answerZh": "別誤會，這條規則適用於所有人。",
+      "highlight": "Make no mistake: this rule applies to everyone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q16",
+      "number": 16,
+      "prompt": "Be under no illusions about this. The repairs will cost money.",
+      "promptZh": "別抱幻想，維修是要花錢的。",
+      "starter": "Make",
+      "answer": "Make no mistake: the repairs will cost money.",
+      "answerZh": "要認清一點，維修是要花錢的。",
+      "highlight": "Make no mistake: the repairs will cost money.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q17",
+      "number": 17,
+      "prompt": "Do not misunderstand what I said. I have not agreed.",
+      "promptZh": "別誤會我剛才的話，我並沒有答應。",
+      "starter": "Make",
+      "answer": "Make no mistake: I have not agreed.",
+      "answerZh": "別誤會，我並沒有答應。",
+      "highlight": "Make no mistake: I have not agreed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q18",
+      "number": 18,
+      "prompt": "Be in no doubt that our plans have changed.",
+      "promptZh": "毋須懷疑，我們的計劃已經改變。",
+      "starter": "Make",
+      "answer": "Make no mistake: our plans have changed.",
+      "answerZh": "要知道，我們的計劃已經改變。",
+      "highlight": "Make no mistake: our plans have changed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q19",
+      "number": 19,
+      "prompt": "I must stress that one wrong move could cost us the game.",
+      "promptZh": "我必須強調，走錯一步就可能令我們輸掉比賽。",
+      "starter": "Make",
+      "answer": "Make no mistake: one wrong move could cost us the game.",
+      "answerZh": "別大意，走錯一步就可能令我們輸掉比賽。",
+      "highlight": "Make no mistake: one wrong move could cost us the game.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q20",
+      "number": 20,
+      "prompt": "Let me be quite clear. You are still in charge.",
+      "promptZh": "我要說清楚，仍由你負責。",
+      "starter": "Make",
+      "answer": "Make no mistake: you are still in charge.",
+      "answerZh": "別誤會，仍由你負責。",
+      "highlight": "Make no mistake: you are still in charge.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q21",
+      "number": 21,
+      "prompt": "Do not get the wrong impression. The train ticket is valid for one day only.",
+      "promptZh": "別弄錯了，這張火車票的有效期只有一天。",
+      "starter": "Make",
+      "answer": "Make no mistake: the train ticket is valid for one day only.",
+      "answerZh": "別誤會，這張火車票的有效期只有一天。",
+      "highlight": "Make no mistake: the train ticket is valid for one day only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q22",
+      "number": 22,
+      "prompt": "The match is far from over. Do not be fooled.",
+      "promptZh": "比賽離完場還早。別被表象蒙騙。",
+      "starter": "Make",
+      "answer": "Make no mistake: the match is far from over.",
+      "answerZh": "要知道，比賽離完場還早。",
+      "highlight": "Make no mistake: the match is far from over.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q23",
+      "number": 23,
+      "prompt": "Understand one thing. All applications will be checked.",
+      "promptZh": "要弄清楚一點，每份申請都會經過審核。",
+      "starter": "Make",
+      "answer": "Make no mistake: all applications will be checked.",
+      "answerZh": "要清楚，每份申請都會經過審核。",
+      "highlight": "Make no mistake: all applications will be checked.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q24",
+      "number": 24,
+      "prompt": "Let there be no doubt about this. The worst of the storm is still to come.",
+      "promptZh": "這一點毋須懷疑，風暴最猛烈的時候還未到。",
+      "starter": "Make",
+      "answer": "Make no mistake: the worst of the storm is still to come.",
+      "answerZh": "別低估這場風暴，最猛烈的時候還未到。",
+      "highlight": "Make no mistake: the worst of the storm is still to come.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss407-q25",
+      "number": 25,
+      "prompt": "Do not be fooled. The room looks small but it holds fifty people.",
+      "promptZh": "別被表象蒙騙，房間看來雖小，卻可容納五十人。",
+      "starter": "Make",
+      "answer": "Make no mistake: the room looks small but it holds fifty people.",
+      "answerZh": "別誤會，房間看來雖小，卻可容納五十人。",
+      "highlight": "Make no mistake: the room looks small but it holds fifty people.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q26",
+      "number": 26,
+      "prompt": "I want to stress that we cannot finish the job without volunteers.",
+      "promptZh": "我要強調，沒有義工幫忙，我們便無法完成這項工作。",
+      "starter": "Make",
+      "answer": "Make no mistake: we cannot finish the job without volunteers.",
+      "answerZh": "要知道，沒有義工幫忙，我們便無法完成這項工作。",
+      "highlight": "Make no mistake: we cannot finish the job without volunteers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q27",
+      "number": 27,
+      "prompt": "Do not misunderstand her role. She is here to sing, not to judge.",
+      "promptZh": "別誤會她的角色。她是來唱歌的，並非來當評判。",
+      "starter": "Make",
+      "answer": "Make no mistake: she is here to sing, not to judge.",
+      "answerZh": "別誤會，她是來唱歌的，並非來當評判。",
+      "highlight": "Make no mistake: she is here to sing, not to judge.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q28",
+      "number": 28,
+      "prompt": "Let us be clear about this. Visitors must show a passport at the gate.",
+      "promptZh": "大家要弄清楚，訪客必須在閘口出示護照。",
+      "starter": "Make",
+      "answer": "Make no mistake: visitors must show a passport at the gate.",
+      "answerZh": "要留意，訪客必須在閘口出示護照。",
+      "highlight": "Make no mistake: visitors must show a passport at the gate.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q29",
+      "number": 29,
+      "prompt": "Be under no illusions about this team. It still has a lot to learn.",
+      "promptZh": "別對這個團隊抱有幻想。團隊仍有很多東西要學。",
+      "starter": "Make",
+      "answer": "Make no mistake: this team still has a lot to learn.",
+      "answerZh": "要認清一點，這個團隊仍有很多東西要學。",
+      "highlight": "Make no mistake: this team still has a lot to learn.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q30",
+      "number": 30,
+      "prompt": "I will ask for my money back. Have no doubt about that.",
+      "promptZh": "我會要求退款。這一點你毋須懷疑。",
+      "starter": "Make",
+      "answer": "Make no mistake: I will ask for my money back.",
+      "answerZh": "別誤會，我會要求退款。",
+      "highlight": "Make no mistake: I will ask for my money back.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q31",
+      "number": 31,
+      "prompt": "I cannot stress this enough. The new timetable starts on Monday, not Tuesday.",
+      "promptZh": "這點再強調也不為過，新時間表在星期一生效，並非星期二。",
+      "starter": "Make",
+      "answer": "Make no mistake: the new timetable starts on Monday, not Tuesday.",
+      "answerZh": "要留意，新時間表在星期一生效，並非星期二。",
+      "highlight": "Make no mistake: the new timetable starts on Monday, not Tuesday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q32",
+      "number": 32,
+      "prompt": "Do not let appearances fool you. The test is short but every question matters.",
+      "promptZh": "別被表象蒙騙，測驗雖短，每條題目卻都很重要。",
+      "starter": "Make",
+      "answer": "Make no mistake: the test is short but every question matters.",
+      "answerZh": "別大意，測驗雖短，每條題目卻都很重要。",
+      "highlight": "Make no mistake: the test is short but every question matters.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q33",
+      "number": 33,
+      "prompt": "Do not get the wrong idea about membership. Even members have to book a court in advance.",
+      "promptZh": "別誤解會籍的作用，即使是會員也要預先訂場。",
+      "starter": "Make",
+      "answer": "Make no mistake: even members have to book a court in advance.",
+      "answerZh": "別誤會，即使是會員也要預先訂場。",
+      "highlight": "Make no mistake: even members have to book a court in advance.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q34",
+      "number": 34,
+      "prompt": "Be in no doubt about it. Only tickets bought here will be accepted.",
+      "promptZh": "毋須懷疑，只有在這裏購買的門票才會獲接納。",
+      "starter": "Make",
+      "answer": "Make no mistake: only tickets bought here will be accepted.",
+      "answerZh": "要知道，只有在這裏購買的門票才會獲接納。",
+      "highlight": "Make no mistake: only tickets bought here will be accepted.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q35",
+      "number": 35,
+      "prompt": "Let me be clear that you will lose the discount if you pay late.",
+      "promptZh": "我要說清楚，你逾期付款便會失去折扣。",
+      "starter": "Make",
+      "answer": "Make no mistake: you will lose the discount if you pay late.",
+      "answerZh": "要留意，逾期付款便會失去折扣。",
+      "highlight": "Make no mistake: you will lose the discount if you pay late.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q36",
+      "number": 36,
+      "prompt": "You need to understand that the landlord must give us a month’s notice.",
+      "promptZh": "你要明白，業主必須提前一個月通知我們。",
+      "starter": "Make",
+      "answer": "Make no mistake: the landlord must give us a month’s notice.",
+      "answerZh": "要清楚，業主必須提前一個月通知我們。",
+      "highlight": "Make no mistake: the landlord must give us a month’s notice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q37",
+      "number": 37,
+      "prompt": "Even a short delay could spoil the whole shipment of fish. Be very clear about that.",
+      "promptZh": "即使稍有延誤，也可能令整批魚變壞。要弄清楚這一點。",
+      "starter": "Make",
+      "answer": "Make no mistake: even a short delay could spoil the whole shipment of fish.",
+      "answerZh": "別大意，即使稍有延誤，也可能令整批魚變壞。",
+      "highlight": "Make no mistake: even a short delay could spoil the whole shipment of fish.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss407-q38",
+      "number": 38,
+      "prompt": "Do not be misled by its size. This little dog can run faster than you.",
+      "promptZh": "別被體型誤導，這隻小狗可以跑得比你快。",
+      "starter": "Make",
+      "answer": "Make no mistake: this little dog can run faster than you.",
+      "answerZh": "別小看這隻小狗，牠可以跑得比你快。",
+      "highlight": "Make no mistake: this little dog can run faster than you.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q39",
+      "number": 39,
+      "prompt": "Please do not misunderstand us. We are asking for your time, not your money.",
+      "promptZh": "請別誤會我們，我們希望你付出的是時間，並非金錢。",
+      "starter": "Make",
+      "answer": "Make no mistake: we are asking for your time, not your money.",
+      "answerZh": "別誤會，我們希望你付出的是時間，並非金錢。",
+      "highlight": "Make no mistake: we are asking for your time, not your money.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q40",
+      "number": 40,
+      "prompt": "Let me make one thing clear. The results will not be announced until Friday.",
+      "promptZh": "我要說清楚一點，成績要到星期五才會公布。",
+      "starter": "Make",
+      "answer": "Make no mistake: the results will not be announced until Friday.",
+      "answerZh": "要留意，成績要到星期五才會公布。",
+      "highlight": "Make no mistake: the results will not be announced until Friday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q41",
+      "number": 41,
+      "prompt": "Do not be fooled by appearances. The river looks calm but the water moves very fast.",
+      "promptZh": "別被表象蒙騙，這條河看似平靜，水流卻很急。",
+      "starter": "Make",
+      "answer": "Make no mistake: the river looks calm but the water moves very fast.",
+      "answerZh": "別被表象蒙騙，這條河看似平靜，水流卻很急。",
+      "highlight": "Make no mistake: the river looks calm but the water moves very fast.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q42",
+      "number": 42,
+      "prompt": "I must emphasise that the organisers may cancel the race if the weather gets worse.",
+      "promptZh": "我必須強調，若天氣轉差，主辦單位可能取消賽事。",
+      "starter": "Make",
+      "answer": "Make no mistake: the organisers may cancel the race if the weather gets worse.",
+      "answerZh": "要留意，若天氣轉差，主辦單位可能取消賽事。",
+      "highlight": "Make no mistake: the organisers may cancel the race if the weather gets worse.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q43",
+      "number": 43,
+      "prompt": "Anyone who breaks this rule will be sent home. Let there be no doubt about that.",
+      "promptZh": "任何違反這條規則的人都會被要求回家。這點毋庸置疑。",
+      "starter": "Make",
+      "answer": "Make no mistake: anyone who breaks this rule will be sent home.",
+      "answerZh": "要知道，任何違反這條規則的人都會被要求回家。",
+      "highlight": "Make no mistake: anyone who breaks this rule will be sent home.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q44",
+      "number": 44,
+      "prompt": "Do not get the wrong impression. The extra fee covers the journey out but not the return trip.",
+      "promptZh": "別弄錯了，附加費只包括去程，不包括回程。",
+      "starter": "Make",
+      "answer": "Make no mistake: the extra fee covers the journey out but not the return trip.",
+      "answerZh": "別誤會，附加費只包括去程，不包括回程。",
+      "highlight": "Make no mistake: the extra fee covers the journey out but not the return trip.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q45",
+      "number": 45,
+      "prompt": "Understand this clearly. I expect you to thank everyone who helped with the move.",
+      "promptZh": "要弄清楚這一點，我期望你向每一位幫忙搬家的人致謝。",
+      "starter": "Make",
+      "answer": "Make no mistake: I expect you to thank everyone who helped with the move.",
+      "answerZh": "要清楚，我期望你向每一位幫忙搬家的人致謝。",
+      "highlight": "Make no mistake: I expect you to thank everyone who helped with the move.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q46",
+      "number": 46,
+      "prompt": "Be under no illusions. We will have to work hard to keep our place in the league.",
+      "promptZh": "別抱幻想，我們必須努力才能保住聯賽席位。",
+      "starter": "Make",
+      "answer": "Make no mistake: we will have to work hard to keep our place in the league.",
+      "answerZh": "要認清一點，我們必須努力才能保住聯賽席位。",
+      "highlight": "Make no mistake: we will have to work hard to keep our place in the league.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q47",
+      "number": 47,
+      "prompt": "I want to make it absolutely clear that the new rules also apply to orders placed before the change.",
+      "promptZh": "我要說得十分清楚，新規則也適用於改動前所下的訂單。",
+      "starter": "Make",
+      "answer": "Make no mistake: the new rules also apply to orders placed before the change.",
+      "answerZh": "要留意，新規則也適用於改動前所下的訂單。",
+      "highlight": "Make no mistake: the new rules also apply to orders placed before the change.",
+      "acceptedAnswers": [
+        "Make no mistake: the new rules also apply to orders that were placed before the change.",
+        "Make no mistake: the new rules also apply to orders which were placed before the change."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q48",
+      "number": 48,
+      "prompt": "Have no doubt about this. The library will close unless we find another source of funding.",
+      "promptZh": "這一點毋須懷疑，除非我們另覓經費來源，否則圖書館便會關閉。",
+      "starter": "Make",
+      "answer": "Make no mistake: the library will close unless we find another source of funding.",
+      "answerZh": "要知道，除非我們另覓經費來源，否則圖書館便會關閉。",
+      "highlight": "Make no mistake: the library will close unless we find another source of funding.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q49",
+      "number": 49,
+      "prompt": "Do not misunderstand the instructions. You may use a dictionary but you must do the translation yourself.",
+      "promptZh": "別誤解指示，你可以查字典，但必須自行翻譯。",
+      "starter": "Make",
+      "answer": "Make no mistake: you may use a dictionary but you must do the translation yourself.",
+      "answerZh": "別誤會，你可以查字典，但必須自行翻譯。",
+      "highlight": "Make no mistake: you may use a dictionary but you must do the translation yourself.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss407-q50",
+      "number": 50,
+      "prompt": "The choice we make today will affect how our children travel to school. Nobody should be in any doubt about that.",
+      "promptZh": "我們今天的選擇會影響孩子日後上學的交通方式。大家對這一點都不應有任何懷疑。",
+      "starter": "Make",
+      "answer": "Make no mistake: the choice we make today will affect how our children travel to school.",
+      "answerZh": "要認清一點，我們今天的選擇會影響孩子日後上學的交通方式。",
+      "highlight": "Make no mistake: the choice we make today will affect how our children travel to school.",
+      "acceptedAnswers": [
+        "Make no mistake: the choice that we make today will affect how our children travel to school.",
+        "Make no mistake: the choice which we make today will affect how our children travel to school."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Make no mistake: + clause",
+  "example": "Make no mistake: the decision will affect every department.",
+  "exampleZh": "大家別誤會，這項決定會影響每一個部門。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss407.pdf",
+    "briefPage": 62,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "334334de77dff8cf98541d30b5a748ae3391664cb46e60be36209540684e938f",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss407.f446c22f4abe15b981fa21f0e1b3d0bd.bin",
+    "bytes": 3372672,
+    "sha256": "f446c22f4abe15b981fa21f0e1b3d0bde7e03d93d97d69d7ff3238da44bb8468",
+    "ranges": {
+      "ss407-example-01": [
+        0,
+        35136,
+        "8b9e3f378a8018c99787a1b4f412e4ffdb65ff5bec38cc18df05dc95a0293e17"
+      ],
+      "ss407-q01:prompt": [
+        35136,
+        20352,
+        "74fbed89cfc81fdebc99e17efbcdc823d3be2c17d1f59da1e3aed67a07c70661"
+      ],
+      "ss407-q01:answer": [
+        55488,
+        21120,
+        "ae414beae66dd456ef69c460d202fb65291bb6ba8a8fb28c275c224b025dff62"
+      ],
+      "ss407-q02:prompt": [
+        76608,
+        21888,
+        "8ad0fa3ff39418eea03fa7f37065e1bae1d7d3e931a0c0e0d73d048d36485430"
+      ],
+      "ss407-q02:answer": [
+        98496,
+        22272,
+        "03ecc7f5ab10133c6ef4fc41811ca779cc60647445d4d80f8cfaade6be7c1205"
+      ],
+      "ss407-q03:prompt": [
+        120768,
+        22080,
+        "fb134b819ce231dc820b5e0365367b866a787d54ec6618aee439bcf9860d412f"
+      ],
+      "ss407-q03:answer": [
+        142848,
+        23808,
+        "2fbfa66dfff9763954a1ff8280adbc2bf92e65667b3e36cfa591045bdf7ba806"
+      ],
+      "ss407-q04:prompt": [
+        166656,
+        23232,
+        "2cf6b1d5c9d4c48b0db1efa9f32aa0769532461062be980b979926441aa0022b"
+      ],
+      "ss407-q04:answer": [
+        189888,
+        23040,
+        "046a21efff20ead61aba73754a20bba4346289e10f6d235893b4546ece812083"
+      ],
+      "ss407-q05:prompt": [
+        212928,
+        20544,
+        "7d52927efb594f5f3993971b76068994182d5ecc2973d70cabc10ba47c0cbe4a"
+      ],
+      "ss407-q05:answer": [
+        233472,
+        21312,
+        "e5c8582cf26e4b5bf3cd7947b5c12266505b3b5e25c9bf8fbb1b10660cecb877"
+      ],
+      "ss407-q06:prompt": [
+        254784,
+        26112,
+        "85ddbae0b45411a32af80d4c949a75dc85d3e9616f8a6f303df45d51945b1cd0"
+      ],
+      "ss407-q06:answer": [
+        280896,
+        26304,
+        "abb83b9c5d54f483fd57097c6b33cb2432a77b4b81151e522d53cc96a01621d0"
+      ],
+      "ss407-q07:prompt": [
+        307200,
+        26496,
+        "a16121155572ebe5096d7ea4378b8b27a8662c68572c10ab9d03264db51b571b"
+      ],
+      "ss407-q07:answer": [
+        333696,
+        22272,
+        "a5496e0bd3b7684df9d5bccccac70423bd9816651da32ef640d9ef1c013adccf"
+      ],
+      "ss407-q08:prompt": [
+        355968,
+        23616,
+        "5ea70983392dcd10ed5d53bf70f2990630f43c9573d3a30e9d39c72fe56cfd3f"
+      ],
+      "ss407-q08:answer": [
+        379584,
+        22272,
+        "68e3a12f6333eecbfb48b9b1a1c5b152bcca4e5222db085c64273e30fbc2e3f7"
+      ],
+      "ss407-q09:prompt": [
+        401856,
+        24192,
+        "b85557c26e30d0baff8fae832e4fcedaa812265bcc012797d08e94cc697bcdb8"
+      ],
+      "ss407-q09:answer": [
+        426048,
+        22848,
+        "dd52fe57722eed979ae937d645c1d66e7cb1b3ae4c932d84c0e2f526aebdab1f"
+      ],
+      "ss407-q10:prompt": [
+        448896,
+        29760,
+        "08dc87f96a55ff0662ba1beb7ac41a35b00e86e65a10e03ad283dc5d781ab1f6"
+      ],
+      "ss407-q10:answer": [
+        478656,
+        24960,
+        "2a568aa4765cf42c05cf0e8ba0c81f958c0257501202d5ad14c7b04eea0773f1"
+      ],
+      "ss407-q11:prompt": [
+        503616,
+        30912,
+        "ead32352b62aca58bbece7153f09ab6b7e6a6401a5a944474bc29ef4cf722d32"
+      ],
+      "ss407-q11:answer": [
+        534528,
+        23808,
+        "67abdd861dc9adbcfaede734e4974c76879de5ee7a14ceb39b89b408f3912937"
+      ],
+      "ss407-q12:prompt": [
+        558336,
+        24000,
+        "6d6ee87698d0ac30df4fd47b3da60dd6198217765adb135f691367bfbde7f90b"
+      ],
+      "ss407-q12:answer": [
+        582336,
+        24768,
+        "47e8b166112cf0cc231a26b82a89711aa08b435ff6920f2f99391983de48cafe"
+      ],
+      "ss407-q13:prompt": [
+        607104,
+        29184,
+        "f89985ded0f5222196f354dde90b1579cac95e8a4263d30e687147d354fbd84e"
+      ],
+      "ss407-q13:answer": [
+        636288,
+        25728,
+        "6039961e09af2f9da77332586458381c3542fb0d60b2fce373a73c625467a9c2"
+      ],
+      "ss407-q14:prompt": [
+        662016,
+        26496,
+        "63c13302613c06584da4a80f6072f447f534fd1e3351b82c50eb5c09aaddebb8"
+      ],
+      "ss407-q14:answer": [
+        688512,
+        27072,
+        "3f9a03b545910e405a4024b474ec49ff7e0a38ccd38c6f8e7fc2c32d1de1195f"
+      ],
+      "ss407-q15:prompt": [
+        715584,
+        29952,
+        "d9733d0023d2f3e6ddd73a63c81c28c2f4fd630bccfc3c11e2c499f393dd63ac"
+      ],
+      "ss407-q15:answer": [
+        745536,
+        29760,
+        "1bf139363f9b21759df605199ac0ec421bc13bee6746ebeeb3244eb50234b571"
+      ],
+      "ss407-q16:prompt": [
+        775296,
+        35904,
+        "8225e220abce9de0f319400e3a61fad3a8debcd17e5a252f1ee0c43e8f872623"
+      ],
+      "ss407-q16:answer": [
+        811200,
+        28608,
+        "78a3a194dcb44e7a0fed517e13e924a139632ee5bb885c19a002668581e16bd7"
+      ],
+      "ss407-q17:prompt": [
+        839808,
+        31488,
+        "8ee1442e0b6ea73276e7c79cdc2e99a7e26b5742d9a7e3b75eff23de95dc9018"
+      ],
+      "ss407-q17:answer": [
+        871296,
+        24384,
+        "26567a2ed3dfa0965564e33056bdf70f1e0d847f4f77e9a5bd735ba16c1b2420"
+      ],
+      "ss407-q18:prompt": [
+        895680,
+        25344,
+        "647def57464708e5c563b588473afd10e8ffe83f9ace4d3b2db4b9cca140038b"
+      ],
+      "ss407-q18:answer": [
+        921024,
+        26688,
+        "7e024e2669ef250b20ec2f6fd0fd3907fc4688dafb2a498b9b2e0ab6a4d732fb"
+      ],
+      "ss407-q19:prompt": [
+        947712,
+        29760,
+        "3282c4168652bdfd88d1607c22cbb61f55e36d29b093c5866eab266b00aab563"
+      ],
+      "ss407-q19:answer": [
+        977472,
+        32256,
+        "4ddb6fe31a46fa8b7db620ed6cc074284abd62f64bc21e2909a1f4825cf9140f"
+      ],
+      "ss407-q20:prompt": [
+        1009728,
+        26880,
+        "02d879be9ab7cd2ea083bf22e0aa6bb236a301e81f89b8d9fb97fd59270aa3b7"
+      ],
+      "ss407-q20:answer": [
+        1036608,
+        25536,
+        "3a3d00fa2c9b29998194c1d0e788ee33f9966ac34ee8f39d2ec50a2f780d73cf"
+      ],
+      "ss407-q21:prompt": [
+        1062144,
+        39936,
+        "fd78cc08d36d5525288bbf483d7627772adee8728d7884c5e51a8d4b2bd5cdda"
+      ],
+      "ss407-q21:answer": [
+        1102080,
+        36096,
+        "4e6dea8c3e79261804cf95e8d637ba7445cc30c7448db686c3a7cf362d24ea66"
+      ],
+      "ss407-q22:prompt": [
+        1138176,
+        27648,
+        "c4e20f6c9eb8647bfeb0849fbdc6d5c53a4eccc733713a61f5bda3e046ee38b7"
+      ],
+      "ss407-q22:answer": [
+        1165824,
+        27648,
+        "b85fa8471ce23d5b59c14c84cd94a60223c6e496f75b1dca9720682792d7e5bf"
+      ],
+      "ss407-q23:prompt": [
+        1193472,
+        32256,
+        "c066961b3e6ebe0264416b226feb1eb87d3a821c7439cbd199777489545dc3a8"
+      ],
+      "ss407-q23:answer": [
+        1225728,
+        30912,
+        "4adef750a2bbed5624e0196decbc3a394ce00b0163d20b51f9c392591f34ddec"
+      ],
+      "ss407-q24:prompt": [
+        1256640,
+        38016,
+        "448be57e01fb38e8107d9dd32c43ff81a2b959456caab5b1cd3b48e5498b2e08"
+      ],
+      "ss407-q24:answer": [
+        1294656,
+        31872,
+        "fe80a4e4a73a9afb50d287564a707da0a5fbf096a0cb13f0c8f6df191d557f4d"
+      ],
+      "ss407-q25:prompt": [
+        1326528,
+        35520,
+        "e21b2e880b1e4e0caf9622e89f298b0f1738e41838d88912e7e625a080c1eae2"
+      ],
+      "ss407-q25:answer": [
+        1362048,
+        35712,
+        "1870476363c0076c13f3e538f7f77b6a3bc493c6906478b665f45ac736ea44b8"
+      ],
+      "ss407-q26:prompt": [
+        1397760,
+        34176,
+        "2aad3c1047ee3c1fce190f227cd4e05e80dc6104ffda1788016e5cb5d53a7145"
+      ],
+      "ss407-q26:answer": [
+        1431936,
+        36480,
+        "77ddcb5fd0ed29cc110f14a2b1f7b51f90aa0952914d889db42bcb6ebbfd5b34"
+      ],
+      "ss407-q27:prompt": [
+        1468416,
+        36864,
+        "7c2ef80f298a4a6915da6dae6f3d338619c011a0fb41db431406af768694bcb4"
+      ],
+      "ss407-q27:answer": [
+        1505280,
+        30912,
+        "66336adf1602d961d10a35b4c79720f9762f9caf5153d409f0046a3c7071842c"
+      ],
+      "ss407-q28:prompt": [
+        1536192,
+        37440,
+        "9edc05cc8387f19d292d4311bb6380f23dea69c62e43d7ab4d141e1875d58729"
+      ],
+      "ss407-q28:answer": [
+        1573632,
+        34368,
+        "61e6fc59c8c11e247ee4c4f1e7868b0d2b9d7982837f442306f94ac990beb3bf"
+      ],
+      "ss407-q29:prompt": [
+        1608000,
+        36096,
+        "6ac083251b9e748c610dc4b4dd032a691084f42269112c4dc13a84271949f3e9"
+      ],
+      "ss407-q29:answer": [
+        1644096,
+        31296,
+        "1f0cb31659721690615e27ed40dd70108434c7afb8d19f790bb9bb76fc944189"
+      ],
+      "ss407-q30:prompt": [
+        1675392,
+        32256,
+        "7e81d8acc04caee5ea7d5c93e6d8f584e1372e348a7780f7464d749a8d57dada"
+      ],
+      "ss407-q30:answer": [
+        1707648,
+        28800,
+        "0a85deef4e0b6276326ae981c8c41ecef78e81cec307042bdfedbaba1f841269"
+      ],
+      "ss407-q31:prompt": [
+        1736448,
+        41472,
+        "53713aac7ab03d8d53bd53fd6766fae452b312ec9911e7e00796e4dcc94cbd6b"
+      ],
+      "ss407-q31:answer": [
+        1777920,
+        38592,
+        "34436b5cae4ecf4a0cd8c61eb65ca2634bbdd18a45cafae63b80a36fe0861c1d"
+      ],
+      "ss407-q32:prompt": [
+        1816512,
+        42624,
+        "0681d42f3ff0b9ec923a3526354b71c552df419c9d5eea845aa19800fc155211"
+      ],
+      "ss407-q32:answer": [
+        1859136,
+        37056,
+        "66133354432fbf159727823318570ab9337b978af88f51472ecec736e9c4af2e"
+      ],
+      "ss407-q33:prompt": [
+        1896192,
+        46656,
+        "430d50bb9041f935638227747fb8d276b90a464b32ca8e8b7b4e4dd03ef2d610"
+      ],
+      "ss407-q33:answer": [
+        1942848,
+        36672,
+        "2a3391a637f2f8d8270950735a1a0ac96597beded6be0c907925cd6673042e5c"
+      ],
+      "ss407-q34:prompt": [
+        1979520,
+        37632,
+        "e366159f8905d6ecec16f4398728b76b58d844d872595d0943caf97434fd3b08"
+      ],
+      "ss407-q34:answer": [
+        2017152,
+        35904,
+        "9ade594af68dd4702f00462dad0b149cb5556580eddeb83c5fb63e88a5d29d19"
+      ],
+      "ss407-q35:prompt": [
+        2053056,
+        30720,
+        "cebf6a1060ef95266ab73cadbb2fe139012d279e8c8c5cffe50e7c4c75f7d774"
+      ],
+      "ss407-q35:answer": [
+        2083776,
+        33792,
+        "96897e32e55fd1cfc9379da036ca3121f5634c809cc64e68b8786eae94749988"
+      ],
+      "ss407-q36:prompt": [
+        2117568,
+        36288,
+        "b50646e444fb7bbc27d7544d023942cab8fec79618ef1845971fad10d550c8b3"
+      ],
+      "ss407-q36:answer": [
+        2153856,
+        35136,
+        "d21d012b6be3d9586738c251747b63da73f4239bd0f8ed8dbee095e0227b4459"
+      ],
+      "ss407-q37:prompt": [
+        2188992,
+        45120,
+        "53d5e929d2c95ffe5f55bbac4378178f09f5cf30de47b01191ca41a839476ad4"
+      ],
+      "ss407-q37:answer": [
+        2234112,
+        42048,
+        "845e093e2542886efd3f89046a8e571d2fb8d8861b5637d802ea43e784c0624c"
+      ],
+      "ss407-q38:prompt": [
+        2276160,
+        39936,
+        "58a6860b682bc4573f99b61b88bc932d60aa0527a0e1f66091d43b0d30b89e77"
+      ],
+      "ss407-q38:answer": [
+        2316096,
+        33984,
+        "ef0203f371273ece7f26eeb83efcc90639fac48c6f6dce3ab90d2a87b781ea73"
+      ],
+      "ss407-q39:prompt": [
+        2350080,
+        39936,
+        "f70ee3e8790707f3e67472f85fb924a3230a19a733e2a0f2d3f278206328f725"
+      ],
+      "ss407-q39:answer": [
+        2390016,
+        33984,
+        "76b125c230bdac022eb6248ae61932bec0fb1d55c61d034ec080d5a2b77f217f"
+      ],
+      "ss407-q40:prompt": [
+        2424000,
+        39936,
+        "fc85cbe6e7039745c673c20ee6f8d0fc1a656abd7541ae2d37bf838dd4bafd21"
+      ],
+      "ss407-q40:answer": [
+        2463936,
+        36672,
+        "12b1b59fcbc15c63f08791473deb5e7c06191682589e2b6b51dcd372f025af3b"
+      ],
+      "ss407-q41:prompt": [
+        2500608,
+        45888,
+        "100c340be2793813adf60fa21cd809939b20b662d29fc5e8c2dc15851bef5b2b"
+      ],
+      "ss407-q41:answer": [
+        2546496,
+        39168,
+        "52fb96a2462a17923338c5cc17cecdf18981e553d741c86ab21e61af3656bc23"
+      ],
+      "ss407-q42:prompt": [
+        2585664,
+        42816,
+        "b6ef6d463e0ecd1a685b8dadb8b9121f067e8c366fe8e9b83fe2f355640a61f0"
+      ],
+      "ss407-q42:answer": [
+        2628480,
+        43008,
+        "cee5b4cad25a24e69e9479bc6dcf840ff8abc0288a877028b7dbd83e0ab5e8c4"
+      ],
+      "ss407-q43:prompt": [
+        2671488,
+        43008,
+        "377676dad47dd11737f00c1f7bc9f30e04ab104b8139c9d3936ca0d67202231e"
+      ],
+      "ss407-q43:answer": [
+        2714496,
+        36672,
+        "d25d6d641f78be7724e257601034fac1ed06b14ab13d7a3d7caf4d8841674f17"
+      ],
+      "ss407-q44:prompt": [
+        2751168,
+        46656,
+        "2e0bd65e88a095a63108ebfac442560b90913096a37fc94c9e4e04d86449e40b"
+      ],
+      "ss407-q44:answer": [
+        2797824,
+        42048,
+        "c3523f210cd607962415cce5a77739517553e15602dab09ece455ce71abbb14c"
+      ],
+      "ss407-q45:prompt": [
+        2839872,
+        41472,
+        "3c63eb7e3ad5d00574dc157363f08e3e4ac461cbc4fed27d1001fe075e189d02"
+      ],
+      "ss407-q45:answer": [
+        2881344,
+        38784,
+        "01a5940e2ca637f78b229054e5cc3e1a45ccca5fbb24f664b1a15162fcde5b17"
+      ],
+      "ss407-q46:prompt": [
+        2920128,
+        38592,
+        "1281f9ad34ac60c078efd1c5202c76bcacd381b4a4473f9d50fd9755f73a47ae"
+      ],
+      "ss407-q46:answer": [
+        2958720,
+        37056,
+        "2bfee837f35df3adb88fa6e048e8aa0fd744cedde8764db3599e8ceb76160bc3"
+      ],
+      "ss407-q47:prompt": [
+        2995776,
+        51840,
+        "02b662f14b62e972921e7b4fd217d7ba712d36ea16308078fa303affb36be0d3"
+      ],
+      "ss407-q47:answer": [
+        3047616,
+        43200,
+        "0ce1b6bd774899e15d621ecf8c56a4923294859468f50e5ccca87995ee720f26"
+      ],
+      "ss407-q48:prompt": [
+        3090816,
+        46080,
+        "3d351d15172b96bac436beee67e019e3300c6ebb8bbd0df8fb13cbc6bc837c24"
+      ],
+      "ss407-q48:answer": [
+        3136896,
+        43200,
+        "1402de9b2c233bc6a1822b015957c2ef9f48144b16e040acc010d1e861b59fa1"
+      ],
+      "ss407-q49:prompt": [
+        3180096,
+        51456,
+        "5dd71fd49c52a96c68e3ecba057e93d0428f08bf92bbb3a737d74025607ea9b3"
+      ],
+      "ss407-q49:answer": [
+        3231552,
+        43008,
+        "4ced409e58cb1e9007dbd5918a95cf7b09c27a3062a25fc4119c2b906f555146"
+      ],
+      "ss407-q50:prompt": [
+        3274560,
+        52992,
+        "b8e3f011c932effd3f362ff97fc1ce2b00462a91e3c9f19e5b0ba0249c0a731f"
+      ],
+      "ss407-q50:answer": [
+        3327552,
+        45120,
+        "4b3b87607a4d6a63bafe618cf5f03a9c9ec812e4196539924988f0373f37af0b"
+      ]
+    }
+  }
+}

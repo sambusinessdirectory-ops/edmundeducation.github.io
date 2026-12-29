@@ -1,0 +1,1764 @@
+{
+  "id": "ss436",
+  "order": 436,
+  "slug": "would-it-help-if",
+  "title": "「Would it help if …?」詢問建議是否有幫助",
+  "titleZh": "「Would it help if …?」詢問建議是否有幫助",
+  "titleEn": "Asking whether a suggestion would help with “Would it help if …?”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss436-formula-01",
+      "formula": "Would it help (+ person) if + subject + past simple verb + other information?",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss436-example-01",
+      "en": "Would it help if I summarised the main points first?",
+      "zh": "如果我先概述要點，會有幫助嗎？",
+      "highlight": "Would it help if I summarised"
+    },
+    {
+      "id": "ss436-example-02",
+      "en": "Would it help if we gave each team a map?",
+      "zh": "如果我們給每隊一張地圖，會有幫助嗎？",
+      "highlight": "Would it help if we gave"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss436-benefit-01",
+      "zh": "同學聽不懂報告時，你可以像第一個例句那樣，提出先概述要點的做法。對方可以告訴你這樣做是否有用，也可以指出自己聽不懂的部分。",
+      "en": "If a classmate is having trouble following a talk, you can offer to summarise the main points, as in the first example. Your classmate can say whether that would help or point out which part is unclear.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss436-benefit-02",
+      "zh": "把「We could draw a picture.」和「Would that help?」合併，便能用一個問題同時提出辦法和徵詢意見。",
+      "en": "You can combine “We could draw a picture” and “Would that help?” to suggest a solution and ask for an opinion in a single question.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss436-benefit-03",
+      "zh": "把 if 後的 I 換成 we，就可以把自己願意做的事改為建議大家一起做的事。聽的人一開始便知道誰會出力。",
+      "en": "Changing “I” to “we” after “if” turns a personal offer into a suggestion for joint action. The listener can tell who would do the work.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss436-benefit-04",
+      "zh": "商量活動安排時，問某個改動是否有幫助，可以讓大家先考慮實際需要，再決定是否採用這個辦法。",
+      "en": "When discussing arrangements for an event, asking whether a change would help lets everyone consider what they need before deciding whether to make the change.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss436-rule-01",
+      "zh": "問句以 Would it help 開首。這裏的 it 先佔主語的位置，後面的 if 子句才說明建議做甚麼。Would 後用原形動詞 help。",
+      "en": "Start the question with “Would it help”. The subject “it” points ahead to the suggestion in the “if” clause. Use the base form “help” after “would”.",
+      "examples": [
+        "Would it help if I opened a window?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss436-rule-02",
+      "zh": "本課用過去式提出尚未實行的建議。過去式令語氣較婉轉，並非表示動作已經發生。時間可以是現在或將來。",
+      "en": "Use a past form for a suggestion that has yet to be acted on. It makes the offer more tentative. The action can be for now or for the future.",
+      "examples": [
+        "Would it help if I came back tomorrow?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss436-rule-03",
+      "zh": "如果原句有 could 或 shall 表示可以採取的行動，先找出主語和動詞。把動詞改為過去式，不要把這些助動詞搬到 if 後面。",
+      "en": "If “could” or “shall” introduces a possible action, identify the subject and the main verb. Use the past simple of that verb and leave out the auxiliary in the “if” clause.",
+      "examples": [
+        "We could send a reminder. Would that help?",
+        "Would it help if we sent a reminder?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss436-rule-04",
+      "zh": "不規則動詞要留意過去式，例如 bring 變成 brought，write 變成 wrote。若建議不做某事，則用 did not 加動詞原形。",
+      "en": "Watch for irregular past forms such as “brought” for “bring” and “wrote” for “write”. For a suggestion about avoiding an action, use “did not” with the base verb.",
+      "examples": [
+        "Would it help if we did not use the lift?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss436-rule-05",
+      "zh": "若原句說明誰會受惠，把該人放在 help 後面。若提議中先說出人名或身分，後面才用 them 指那些人，改寫時把名稱放在 help 後，if 子句中再用 them。問句開首「Do you think」中的 you 只表示你在徵詢對方的意見。",
+      "en": "Put the person who would benefit after “help”. If the suggestion names people and the question refers to those people as “them”, put their name or description after “help” and use “them” in the “if” clause. In “Do you think”, “you” simply identifies whose opinion is being sought.",
+      "examples": [
+        "I could phone the parents. Would that help them?",
+        "Would it help the parents if I phoned them?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss436-rule-06",
+      "zh": "遇到動名詞作主語時，先找出誰會做這件事。例如「my reading aloud」表示由我朗讀，改寫後用 I 作 if 子句的主語。",
+      "en": "When the subject is an “-ing” phrase, look for the person who would do the action. In “my reading aloud”, the reader is the speaker, so use “I” as the subject after “if”.",
+      "examples": [
+        "Would my reading aloud help?",
+        "Would it help if I read aloud?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss436-rule-07",
+      "zh": "若原句問「Would you prefer …?」，重點是對方較喜歡哪個做法。「Would it help …?」問的是做法有沒有效用，兩者未必相同。",
+      "en": "“Would you prefer …?” asks which option someone likes better. “Would it help …?” asks how useful an action might be. A person’s preference and what helps them may differ.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「Would it help if …?」把每題改寫成一句問句，詢問建議是否有用。用一般過去式表達假設，保留行動者、時間和否定意思。",
+      "如題目指明誰會受惠，把該人放在 help 後。若有交代背景的句首片語或子句，請保留在句首。把建議本身放在 if 後。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one question with “Would it help if …?”. Use the past simple for the suggested action. Keep the person taking the action, any time references and any negative meaning.",
+      "If a beneficiary is named, place that person after “help”. Keep an opening phrase or clause giving the background at the front. Put the suggested action itself after “if”.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss436-q01",
+      "number": 1,
+      "prompt": "I could pack the bags. Would that help?",
+      "promptZh": "我可以收拾行李。這樣會有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help if I packed the bags?",
+      "answerZh": "如果我來收拾行李，會有幫助嗎？",
+      "highlight": "Would it help if I packed the bags?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q02",
+      "number": 2,
+      "prompt": "If we waited, would that help?",
+      "promptZh": "我們等一等的話，這樣有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help if we waited?",
+      "answerZh": "如果我們等一等，會有幫助嗎？",
+      "highlight": "Would it help if we waited?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q03",
+      "number": 3,
+      "prompt": "Would it be helpful if I called?",
+      "promptZh": "如果我打電話，這樣做有用嗎？",
+      "starter": "Would",
+      "answer": "Would it help if I called?",
+      "answerZh": "如果我打電話，會有幫助嗎？",
+      "highlight": "Would it help if I called?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q04",
+      "number": 4,
+      "prompt": "Would my cooking lunch help?",
+      "promptZh": "由我煮午飯有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help if I cooked lunch?",
+      "answerZh": "如果我煮午飯，會有幫助嗎？",
+      "highlight": "Would it help if I cooked lunch?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q05",
+      "number": 5,
+      "prompt": "Will it help if we practise more?",
+      "promptZh": "我們多練習會有用嗎？",
+      "starter": "Would",
+      "answer": "Would it help if we practised more?",
+      "answerZh": "如果我們多練習，會有幫助嗎？",
+      "highlight": "Would it help if we practised more?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q06",
+      "number": 6,
+      "prompt": "I could draw a line. Would that help?",
+      "promptZh": "我可以畫一條線。這樣有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help if I drew a line?",
+      "answerZh": "如果我畫一條線，會有幫助嗎？",
+      "highlight": "Would it help if I drew a line?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q07",
+      "number": 7,
+      "prompt": "Would it be any use if we changed seats?",
+      "promptZh": "如果我們調換座位，會有用嗎？",
+      "starter": "Would",
+      "answer": "Would it help if we changed seats?",
+      "answerZh": "如果我們調換座位，會有幫助嗎？",
+      "highlight": "Would it help if we changed seats?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q08",
+      "number": 8,
+      "prompt": "Do you think it would help if I fed the dog?",
+      "promptZh": "你認為如果我餵狗，會有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help if I fed the dog?",
+      "answerZh": "如果我餵狗，會有幫助嗎？",
+      "highlight": "Would it help if I fed the dog?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q09",
+      "number": 9,
+      "prompt": "If we started early, would that help?",
+      "promptZh": "我們提早開始的話，這樣有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help if we started early?",
+      "answerZh": "如果我們提早開始，會有幫助嗎？",
+      "highlight": "Would it help if we started early?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q10",
+      "number": 10,
+      "prompt": "Would it be useful for me to book a taxi?",
+      "promptZh": "由我預訂的士會有用嗎？",
+      "starter": "Would",
+      "answer": "Would it help if I booked a taxi?",
+      "answerZh": "如果我預訂的士，會有幫助嗎？",
+      "highlight": "Would it help if I booked a taxi?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q11",
+      "number": 11,
+      "prompt": "Would you find it helpful if we used pictures?",
+      "promptZh": "如果我們用圖片，你會覺得有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help you if we used pictures?",
+      "answerZh": "如果我們使用圖片，對你有幫助嗎？",
+      "highlight": "Would it help you if we used pictures?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q12",
+      "number": 12,
+      "prompt": "Will it help him if I sing along?",
+      "promptZh": "我跟着唱會對他有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help him if I sang along?",
+      "answerZh": "如果我跟着唱，對他有幫助嗎？",
+      "highlight": "Would it help him if I sang along?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss436-q13",
+      "number": 13,
+      "prompt": "Would our taking two cars help?",
+      "promptZh": "我們分乘兩輛車有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help if we took two cars?",
+      "answerZh": "如果我們分乘兩輛車，會有幫助嗎？",
+      "highlight": "Would it help if we took two cars?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q14",
+      "number": 14,
+      "prompt": "I could carry the bags. Would that help you?",
+      "promptZh": "我可以拿那些袋子。這樣對你有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help you if I carried the bags?",
+      "answerZh": "如果我拿那些袋子，對你有幫助嗎？",
+      "highlight": "Would it help you if I carried the bags?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q15",
+      "number": 15,
+      "prompt": "Would it be useful for Sam to keep score?",
+      "promptZh": "由阿森負責記分會有用嗎？",
+      "starter": "Would",
+      "answer": "Would it help if Sam kept score?",
+      "answerZh": "如果阿森負責記分，會有幫助嗎？",
+      "highlight": "Would it help if Sam kept score?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q16",
+      "number": 16,
+      "prompt": "If we wrote in English, would that help her?",
+      "promptZh": "我們用英文寫的話，這樣對她有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help her if we wrote in English?",
+      "answerZh": "如果我們用英文寫，對她有幫助嗎？",
+      "highlight": "Would it help her if we wrote in English?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q17",
+      "number": 17,
+      "prompt": "Would it be any use if I printed another copy?",
+      "promptZh": "如果我多印一份，會有用嗎？",
+      "starter": "Would",
+      "answer": "Would it help if I printed another copy?",
+      "answerZh": "如果我多印一份，會有幫助嗎？",
+      "highlight": "Would it help if I printed another copy?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q18",
+      "number": 18,
+      "prompt": "Do you think it would help Dad if the boys washed up?",
+      "promptZh": "你覺得男孩子們洗碗會對爸爸有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help Dad if the boys washed up?",
+      "answerZh": "如果男孩子們洗碗，對爸爸有幫助嗎？",
+      "highlight": "Would it help Dad if the boys washed up?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q19",
+      "number": 19,
+      "prompt": "Shall I take notes today? Would that help?",
+      "promptZh": "今天由我做筆記好嗎？這樣有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help if I took notes today?",
+      "answerZh": "如果我今天做筆記，會有幫助嗎？",
+      "highlight": "Would it help if I took notes today?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q20",
+      "number": 20,
+      "prompt": "Will it help you if we meet at the pier?",
+      "promptZh": "我們在碼頭見面會對你有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help you if we met at the pier?",
+      "answerZh": "如果我們在碼頭見面，對你有幫助嗎？",
+      "highlight": "Would it help you if we met at the pier?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q21",
+      "number": 21,
+      "prompt": "If I cut the onions first, would that help you?",
+      "promptZh": "我先切洋葱的話，這樣對你有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help you if I cut the onions first?",
+      "answerZh": "如果我先切洋葱，對你有幫助嗎？",
+      "highlight": "Would it help you if I cut the onions first?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q22",
+      "number": 22,
+      "prompt": "Shall we split the class into pairs? Would that help?",
+      "promptZh": "我們把全班分成二人小組好嗎？這樣有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help if we split the class into pairs?",
+      "answerZh": "如果我們把全班分成二人小組，會有幫助嗎？",
+      "highlight": "Would it help if we split the class into pairs?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q23",
+      "number": 23,
+      "prompt": "Would it be useful for the guide to bring a microphone?",
+      "promptZh": "由導遊帶一個咪高峰來，會有用嗎？",
+      "starter": "Would",
+      "answer": "Would it help if the guide brought a microphone?",
+      "answerZh": "如果導遊帶一個咪高峰來，會有幫助嗎？",
+      "highlight": "Would it help if the guide brought a microphone?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q24",
+      "number": 24,
+      "prompt": "Would the twins find it helpful if I tested them separately?",
+      "promptZh": "如果我分別考考這對雙胞胎，他們會覺得有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help the twins if I tested them separately?",
+      "answerZh": "如果我分別考考這對雙胞胎，對他們有幫助嗎？",
+      "highlight": "Would it help the twins if I tested them separately?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss436-q25",
+      "number": 25,
+      "prompt": "We could order in advance. Would that help the cooks?",
+      "promptZh": "我們可以預先點菜。這樣對廚師有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help the cooks if we ordered in advance?",
+      "answerZh": "如果我們預先點菜，對廚師有幫助嗎？",
+      "highlight": "Would it help the cooks if we ordered in advance?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q26",
+      "number": 26,
+      "prompt": "Would it be helpful for me not to play the drums today?",
+      "promptZh": "我今天不打鼓會有用嗎？",
+      "starter": "Would",
+      "answer": "Would it help if I did not play the drums today?",
+      "answerZh": "如果我今天不打鼓，會有幫助嗎？",
+      "highlight": "Would it help if I did not play the drums today?",
+      "acceptedAnswers": [
+        "Would it help if I didn't play the drums today?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q27",
+      "number": 27,
+      "prompt": "Do you think it would help you if the teacher used larger print?",
+      "promptZh": "你認為老師採用較大的字體會對你有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help you if the teacher used larger print?",
+      "answerZh": "如果老師採用較大的字體，對你有幫助嗎？",
+      "highlight": "Would it help you if the teacher used larger print?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q28",
+      "number": 28,
+      "prompt": "Will it help if we hang the pictures a little lower?",
+      "promptZh": "我們把圖畫掛低一點會有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help if we hung the pictures a little lower?",
+      "answerZh": "如果我們把圖畫掛低一點，會有幫助嗎？",
+      "highlight": "Would it help if we hung the pictures a little lower?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q29",
+      "number": 29,
+      "prompt": "Would my driving you to the station help you?",
+      "promptZh": "由我駕車送你到車站，對你有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help you if I drove you to the station?",
+      "answerZh": "如果我駕車送你到車站，對你有幫助嗎？",
+      "highlight": "Would it help you if I drove you to the station?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q30",
+      "number": 30,
+      "prompt": "Would it be any use if we put a lamp beside the stairs?",
+      "promptZh": "如果我們在樓梯旁放一盞燈，會有用嗎？",
+      "starter": "Would",
+      "answer": "Would it help if we put a lamp beside the stairs?",
+      "answerZh": "如果我們在樓梯旁放一盞燈，會有幫助嗎？",
+      "highlight": "Would it help if we put a lamp beside the stairs?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q31",
+      "number": 31,
+      "prompt": "Before the interview, would you find it helpful if we went through your notes together?",
+      "promptZh": "面試前，如果我們一起看一遍你的筆記，你會覺得有幫助嗎？",
+      "starter": "Before",
+      "answer": "Before the interview, would it help you if we went through your notes together?",
+      "answerZh": "面試前，如果我們一起看一遍你的筆記，對你有幫助嗎？",
+      "highlight": "Before the interview, would it help you if we went through your notes together?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q32",
+      "number": 32,
+      "prompt": "If I kept the books until next Friday, would that help her?",
+      "promptZh": "我把那些書留到下星期五的話，這樣對她有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help her if I kept the books until next Friday?",
+      "answerZh": "如果我把那些書留到下星期五，對她有幫助嗎？",
+      "highlight": "Would it help her if I kept the books until next Friday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q33",
+      "number": 33,
+      "prompt": "Shall we mark each kilometre along the route? Would that help the runners?",
+      "promptZh": "我們沿途每公里設一個標記好嗎？這樣對跑手有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help the runners if we marked each kilometre along the route?",
+      "answerZh": "如果我們沿途每公里設一個標記，對跑手有幫助嗎？",
+      "highlight": "Would it help the runners if we marked each kilometre along the route?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q34",
+      "number": 34,
+      "prompt": "Would you find it helpful if we did not talk during the break?",
+      "promptZh": "如果我們在小休時不交談，你會覺得有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help you if we did not talk during the break?",
+      "answerZh": "如果我們在小休時不交談，對你有幫助嗎？",
+      "highlight": "Would it help you if we did not talk during the break?",
+      "acceptedAnswers": [
+        "Would it help you if we didn't talk during the break?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q35",
+      "number": 35,
+      "prompt": "Do you think it would help you if I took over your early shift on Monday?",
+      "promptZh": "你覺得我接替你在星期一上早班會對你有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help you if I took over your early shift on Monday?",
+      "answerZh": "如果我接替你在星期一上早班，對你有幫助嗎？",
+      "highlight": "Would it help you if I took over your early shift on Monday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q36",
+      "number": 36,
+      "prompt": "During the holidays, will it help parents if the club opens an hour earlier?",
+      "promptZh": "假期期間，會所提早一小時開放會對家長有幫助嗎？",
+      "starter": "During",
+      "answer": "During the holidays, would it help parents if the club opened an hour earlier?",
+      "answerZh": "假期期間，如果會所提早一小時開放，對家長有幫助嗎？",
+      "highlight": "During the holidays, would it help parents if the club opened an hour earlier?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q37",
+      "number": 37,
+      "prompt": "I could check which ferry leaves Cheung Chau last. Would that help?",
+      "promptZh": "我可以查一查哪班渡輪最遲離開長洲。這樣有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help if I checked which ferry leaves Cheung Chau last?",
+      "answerZh": "如果我查一查哪班渡輪最遲離開長洲，會有幫助嗎？",
+      "highlight": "Would it help if I checked which ferry leaves Cheung Chau last?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss436-q38",
+      "number": 38,
+      "prompt": "Would it be useful for one of us to stay behind to answer questions?",
+      "promptZh": "我們當中有一人留下來回答問題，會有用嗎？",
+      "starter": "Would",
+      "answer": "Would it help if one of us stayed behind to answer questions?",
+      "answerZh": "如果我們當中有一人留下來回答問題，會有幫助嗎？",
+      "highlight": "Would it help if one of us stayed behind to answer questions?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q39",
+      "number": 39,
+      "prompt": "If we met your grandparents outside the arrival hall, would that help them?",
+      "promptZh": "我們在入境大堂外接你的祖父母的話，這樣對他們有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help your grandparents if we met them outside the arrival hall?",
+      "answerZh": "如果我們在入境大堂外接你的祖父母，對他們有幫助嗎？",
+      "highlight": "Would it help your grandparents if we met them outside the arrival hall?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q40",
+      "number": 40,
+      "prompt": "Will it help the children if I read the story before showing the pictures?",
+      "promptZh": "我先讀故事再展示圖片會對孩子們有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help the children if I read the story before showing the pictures?",
+      "answerZh": "如果我先讀故事再展示圖片，對孩子們有幫助嗎？",
+      "highlight": "Would it help the children if I read the story before showing the pictures?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q41",
+      "number": 41,
+      "prompt": "While you are learning the tune, would it be useful for me to play just the first four bars?",
+      "promptZh": "你在學這首曲調時，由我只彈頭四個小節會有用嗎？",
+      "starter": "While",
+      "answer": "While you are learning the tune, would it help if I played just the first four bars?",
+      "answerZh": "你在學這首曲調時，如果我只彈頭四個小節，會有幫助嗎？",
+      "highlight": "While you are learning the tune, would it help if I played just the first four bars?",
+      "acceptedAnswers": [
+        "While you are learning the tune, would it help you if I played just the first four bars?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q42",
+      "number": 42,
+      "prompt": "We could put a sign where the two paths meet. Would that help visitors?",
+      "promptZh": "我們可以在兩條小徑交匯處放一個指示牌。這樣對訪客有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help visitors if we put a sign where the two paths meet?",
+      "answerZh": "如果我們在兩條小徑交匯處放一個指示牌，對訪客有幫助嗎？",
+      "highlight": "Would it help visitors if we put a sign where the two paths meet?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q43",
+      "number": 43,
+      "prompt": "Would you find it helpful if I did not turn on the radio until you finished work?",
+      "promptZh": "如果我在你完成工作之前不開收音機，你會覺得有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help you if I did not turn on the radio until you finished work?",
+      "answerZh": "如果我等到你做完工作才開收音機，對你有幫助嗎？",
+      "highlight": "Would it help you if I did not turn on the radio until you finished work?",
+      "acceptedAnswers": [
+        "Would it help you if I didn't turn on the radio until you finished work?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q44",
+      "number": 44,
+      "prompt": "If each group gave the judges a list of the materials used, would that help them?",
+      "promptZh": "每組給評判一份所用物料的清單的話，這樣對他們有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help the judges if each group gave them a list of the materials used?",
+      "answerZh": "如果每組給評判一份所用物料的清單，對評判有幫助嗎？",
+      "highlight": "Would it help the judges if each group gave them a list of the materials used?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q45",
+      "number": 45,
+      "prompt": "Do you think it would help you if we showed you how to check your answers on the website?",
+      "promptZh": "你覺得我們示範怎樣在網站上核對答案，會對你有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help you if we showed you how to check your answers on the website?",
+      "answerZh": "如果我們示範怎樣在網站上核對答案，對你有幫助嗎？",
+      "highlight": "Would it help you if we showed you how to check your answers on the website?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q46",
+      "number": 46,
+      "prompt": "For the next outing, would families find it helpful if we chose a place closer to the MTR station?",
+      "promptZh": "下次郊遊時，如果我們選一個較近港鐵站的地方，各個家庭會覺得有幫助嗎？",
+      "starter": "For",
+      "answer": "For the next outing, would it help families if we chose a place closer to the MTR station?",
+      "answerZh": "下次郊遊時，如果我們選一個較近港鐵站的地方，對各個家庭有幫助嗎？",
+      "highlight": "For the next outing, would it help families if we chose a place closer to the MTR station?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q47",
+      "number": 47,
+      "prompt": "Shall I go through the forms with the new staff before lunch? Would that help them?",
+      "promptZh": "我在午飯前跟新同事一起看一遍表格好嗎？這樣對他們有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help the new staff if I went through the forms with them before lunch?",
+      "answerZh": "如果我在午飯前跟新同事一起看一遍表格，對他們有幫助嗎？",
+      "highlight": "Would it help the new staff if I went through the forms with them before lunch?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q48",
+      "number": 48,
+      "prompt": "Would it be useful for the receptionist to write down the address in both English and Chinese?",
+      "promptZh": "由接待員用中英文寫下地址會有用嗎？",
+      "starter": "Would",
+      "answer": "Would it help if the receptionist wrote down the address in both English and Chinese?",
+      "answerZh": "如果接待員用中英文寫下地址，會有幫助嗎？",
+      "highlight": "Would it help if the receptionist wrote down the address in both English and Chinese?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q49",
+      "number": 49,
+      "prompt": "Will it help the coach if we film the race and send her a copy afterwards?",
+      "promptZh": "我們拍下比賽過程，事後把錄影的副本傳給教練，會對她有幫助嗎？",
+      "starter": "Would",
+      "answer": "Would it help the coach if we filmed the race and sent her a copy afterwards?",
+      "answerZh": "如果我們拍下比賽過程，事後把錄影的副本傳給教練，對她有幫助嗎？",
+      "highlight": "Would it help the coach if we filmed the race and sent her a copy afterwards?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss436-q50",
+      "number": 50,
+      "prompt": "Since the last bus leaves at ten, would you find it helpful if I drove you home after the show?",
+      "promptZh": "既然尾班巴士十時開出，如果我在表演結束後駕車送你回家，你會覺得有幫助嗎？",
+      "starter": "Since",
+      "answer": "Since the last bus leaves at ten, would it help you if I drove you home after the show?",
+      "answerZh": "既然尾班巴士十時開出，如果我在表演結束後駕車送你回家，對你有幫助嗎？",
+      "highlight": "Since the last bus leaves at ten, would it help you if I drove you home after the show?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Would it help (+ person) if + subject + past simple verb + other information?",
+  "example": "Would it help if I summarised the main points first?",
+  "exampleZh": "如果我先概述要點，會有幫助嗎？",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss436.pdf",
+    "briefPage": 91,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "86c87bb0db0f01e649dca6bcab046888e994f01dbe6ffd0f5edd52c4d025779e",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss436.5f9034765b663e22cdbd7dda9b9cc14d.bin",
+    "bytes": 2941824,
+    "sha256": "5f9034765b663e22cdbd7dda9b9cc14d422a2650f39ae9b5d6c5b44bf56e9d54",
+    "ranges": {
+      "ss436-example-01": [
+        0,
+        27456,
+        "fdf8b2d9e26a3fb91abb28096fbb6f893722d3c5f521b048d679a725671ae2d0"
+      ],
+      "ss436-example-02": [
+        27456,
+        22656,
+        "5e88c13fd4d2a36006b0890861dc9638d7796fb43261e3555451b270d15ed3f9"
+      ],
+      "ss436-q01:prompt": [
+        50112,
+        23424,
+        "fc25b68a609b8a963d502034d7665856ca4acd59d1147f08ab286428c6cc75ba"
+      ],
+      "ss436-q01:answer": [
+        73536,
+        21312,
+        "90bbb284f6abfe4e13181ba70c23b8530e25ac71f54165424713af4b631424b9"
+      ],
+      "ss436-q02:prompt": [
+        94848,
+        19968,
+        "981e0040bc0d3ee42ae9e5f4d1ba7ec043f408ec63e8edf9106288554390fba6"
+      ],
+      "ss436-q02:answer": [
+        114816,
+        18624,
+        "f613f0a8e3b59965919b67bdd43168c04d45935178541b0c4fccf3c5e787f002"
+      ],
+      "ss436-q03:prompt": [
+        133440,
+        19776,
+        "2c5a5e32523756150fd80b7d2f9bb11eb9bb63957d569b3713d576a210b2ac0f"
+      ],
+      "ss436-q03:answer": [
+        153216,
+        17856,
+        "79a1c4ff049172e2e60ecd17e7258e2794823b446d584ff4a04b63e5496f438d"
+      ],
+      "ss436-q04:prompt": [
+        171072,
+        19008,
+        "d11d19d7fcad578ca25e8e823ed1325e550c5138adb0c5156291cc0ddd7ebea2"
+      ],
+      "ss436-q04:answer": [
+        190080,
+        19968,
+        "00735d44a4c263a93fc450bffa96d8c16670d02c1c57f153e1b273ad28d5f002"
+      ],
+      "ss436-q05:prompt": [
+        210048,
+        20352,
+        "bcfeaa92203f9a373c4e03126d76f84fdfb4bcbd99e36a74b92b6f743b5088b2"
+      ],
+      "ss436-q05:answer": [
+        230400,
+        20544,
+        "8c8dd169975ab65e27e2864c52924f080e69a1dd6fecab91a3f3e9dbf679c4ab"
+      ],
+      "ss436-q06:prompt": [
+        250944,
+        22080,
+        "a8d1879cfea152f3b53a84d8e9967bda94b1f67417a82a6a0241e0b0f8abf632"
+      ],
+      "ss436-q06:answer": [
+        273024,
+        20160,
+        "96793f17627eb560afce875371372005aa09413975eae4e0db805b0c5938d036"
+      ],
+      "ss436-q07:prompt": [
+        293184,
+        24192,
+        "20792a9cf3fdfd16382966a7dcce668d89cc7938e94c424c992b5cdec8f725ae"
+      ],
+      "ss436-q07:answer": [
+        317376,
+        21312,
+        "610a7d4b5ea79eeabfdef3ef8181caedef44e5c9334e6fd5178745b45b9faa22"
+      ],
+      "ss436-q08:prompt": [
+        338688,
+        23424,
+        "566bdc170fee1e32a4c4cc950739481c8c1316249530e1b08efc5cdfc5389c03"
+      ],
+      "ss436-q08:answer": [
+        362112,
+        20544,
+        "d9d0e217a868d1c94f3dd9f08647a04eb2a5112f613b24a3b41bea6c1234dc56"
+      ],
+      "ss436-q09:prompt": [
+        382656,
+        22272,
+        "18c5d359c8d359fd21586be429d010c86fded85de12359fa420c4751ffe8eb26"
+      ],
+      "ss436-q09:answer": [
+        404928,
+        21120,
+        "57a6c9db02947a714d2de00c21b62d6d8185ee1899d9035d42557859ba3752b7"
+      ],
+      "ss436-q10:prompt": [
+        426048,
+        24000,
+        "4d0d81cbc3da970abf9834eea5d054c13982bf0ef0c8eec48b7a66437c1b2493"
+      ],
+      "ss436-q10:answer": [
+        450048,
+        22080,
+        "0e17562ade86851da3198aa69e51c7c213e5656cb9710b7e49fd62ac70b8b954"
+      ],
+      "ss436-q11:prompt": [
+        472128,
+        26304,
+        "f097509ab7b4192311343c285431863b3935383b9201da710cc3070eca31461b"
+      ],
+      "ss436-q11:answer": [
+        498432,
+        23040,
+        "2688c4f0f339ab9e56725dfcd12e34871761ab626283883d791a6278d158cd58"
+      ],
+      "ss436-q12:prompt": [
+        521472,
+        20736,
+        "e1b54759752d789ed64c40ab3000e37cae8d683b261e272ec15c159cb5f996cc"
+      ],
+      "ss436-q12:answer": [
+        542208,
+        21312,
+        "df75dfe741f3c2a3efda33e4ae605995efabc84c51bf8e6efc3c593f9306d303"
+      ],
+      "ss436-q13:prompt": [
+        563520,
+        20544,
+        "81bbf1f2bde8ce667d7fec1dbdb4cc57983ef8c6a027537b7065f3abb89665a2"
+      ],
+      "ss436-q13:answer": [
+        584064,
+        21312,
+        "3eb8d13436540a054a57271eb02aa73e7c9c18c57e9dfaa04e685223cde9fbe2"
+      ],
+      "ss436-q14:prompt": [
+        605376,
+        24576,
+        "146e25b2e236dfddd7294e9f6e4be50fd826be5ceed38a04326da82413fcabab"
+      ],
+      "ss436-q14:answer": [
+        629952,
+        22848,
+        "bd0cd6bb3a42dbf25082e7b687bd2131b8d3e63f8b8fb41a33387c8a26c7ab39"
+      ],
+      "ss436-q15:prompt": [
+        652800,
+        23616,
+        "2ef46ab339016077d00a08171b9b04f02b17675b4b91a4a1c469861d0a6386c8"
+      ],
+      "ss436-q15:answer": [
+        676416,
+        20544,
+        "4a40967efd47a78de203e0bee0345b656c5cbe64cebd06dde84f4587f33a907b"
+      ],
+      "ss436-q16:prompt": [
+        696960,
+        23808,
+        "74c6ec8cdd9d3df32cf31ca39b84203c40b2b7be8eee062c478228dbf3caeccb"
+      ],
+      "ss436-q16:answer": [
+        720768,
+        23040,
+        "ede128d1bfd8fb5e08d0401918659edb246edd58d2852b1e097d7ca893a5e3c2"
+      ],
+      "ss436-q17:prompt": [
+        743808,
+        26688,
+        "2ebf4e02cd97a61613ffe1a8eecfbb10ae67a18bcb1bd15ffcd421c93b2eaf51"
+      ],
+      "ss436-q17:answer": [
+        770496,
+        23040,
+        "d0cf3fccc84a22c48d819df62aaf7bcaed4ece6b99f4733ac2e2d2f775039094"
+      ],
+      "ss436-q18:prompt": [
+        793536,
+        27648,
+        "4b000bcb3a5922245cf8ecbc8815d9abc1b14a4f3dca9c67eccdaa1cbc6e0b21"
+      ],
+      "ss436-q18:answer": [
+        821184,
+        24192,
+        "97ac0b60ec1ba621800c04fc94f9fc3249d79b0ffc9c0aa7d1f57abff335ad65"
+      ],
+      "ss436-q19:prompt": [
+        845376,
+        24576,
+        "9d5706caba01323d14d8b8a80ff801dbe67bf2cfcf06a96c6b4cce7500aaffb0"
+      ],
+      "ss436-q19:answer": [
+        869952,
+        21888,
+        "a1252fe800997cda058f2fc59e3aa03326d10dc344f26130a1e8403f9cc12813"
+      ],
+      "ss436-q20:prompt": [
+        891840,
+        21696,
+        "65d4b1f0409c99d29fca7a96e1c57a6e177b2237ffb1f347f1d432fd33db8ce4"
+      ],
+      "ss436-q20:answer": [
+        913536,
+        21888,
+        "c18a9e1ceeeacc2b40d504a87f98e19aeff380f7c72142c1e99a5d65e92754ec"
+      ],
+      "ss436-q21:prompt": [
+        935424,
+        25536,
+        "d48739a7782cf618f8ae57b74ae5d3088e05ea842628678bfa388940a243c401"
+      ],
+      "ss436-q21:answer": [
+        960960,
+        25536,
+        "a2d033e4b1b6a9687ad60ced4e931f82402dc3fa88d21f3ba638b30dd84baf4c"
+      ],
+      "ss436-q22:prompt": [
+        986496,
+        27840,
+        "ee33cb9329c2f936f2e94f601eec7586cd78a472ed3ebd920aeba3796b235857"
+      ],
+      "ss436-q22:answer": [
+        1014336,
+        25536,
+        "b23f02dcf26a7d05c0ecbe5d11859ea883799c4f8f4fff00e38b0abbcc06ef6f"
+      ],
+      "ss436-q23:prompt": [
+        1039872,
+        27264,
+        "4a72ef09caa433f152157afd9ff61c0bf6f08d9cf3e0968299917d9b5dd97f4b"
+      ],
+      "ss436-q23:answer": [
+        1067136,
+        25152,
+        "7a22c23780bd662064ab940d3f73c674631320a8249042deec9e359a05506cfa"
+      ],
+      "ss436-q24:prompt": [
+        1092288,
+        31296,
+        "3d72e4e125e7b94f716ac72184568c036d39c9c78c4bc99b56234361027af8b7"
+      ],
+      "ss436-q24:answer": [
+        1123584,
+        28224,
+        "dcef6a0e13ea2f9aa1ae1d637a1c24ebc5c73cac84b28b20095f8b5e375b56de"
+      ],
+      "ss436-q25:prompt": [
+        1151808,
+        28992,
+        "a3e7a125aff396c0f92cb9e26d5eab91d1d680f9b464189c79a1e72cd0946373"
+      ],
+      "ss436-q25:answer": [
+        1180800,
+        26496,
+        "effd943b4787e27e660d878b32a7afa05d019ab87ccd9d86f3754a2853b8f8d9"
+      ],
+      "ss436-q26:prompt": [
+        1207296,
+        27072,
+        "274ae5d9bbc613ea0539cf6cc6e0cedae7bc64a6765448e9febade3eaffcc974"
+      ],
+      "ss436-q26:answer": [
+        1234368,
+        25920,
+        "e198d4732438b2c0ae63ae09ab4f05934fade1293c5f42e70a115b0733761e15"
+      ],
+      "ss436-q27:prompt": [
+        1260288,
+        30720,
+        "ce49c764a5a8f15186c72f09a6cf133373f5e50c89f6679a805029f0422694c0"
+      ],
+      "ss436-q27:answer": [
+        1291008,
+        27456,
+        "9458b219f462f370fed486e1e70c9e243f44ebb46a267ef914e7f5c0a6b47da6"
+      ],
+      "ss436-q28:prompt": [
+        1318464,
+        25920,
+        "a1f3d7dcc02f05362909008119e5680e2d449173028a5865db031849febc9042"
+      ],
+      "ss436-q28:answer": [
+        1344384,
+        26304,
+        "73cd9a26d91082cba6d05ae8862b129d32ca6ec736f60251a4ecf0755e42dfa5"
+      ],
+      "ss436-q29:prompt": [
+        1370688,
+        23808,
+        "e1a4d9105d2416f51ee3cfed1693d84a1e3dd9732fb2407b07bb90e053edacef"
+      ],
+      "ss436-q29:answer": [
+        1394496,
+        24960,
+        "98178ea9c95f76b1428ce72881fdc396818d42ab892fb68ff1392a3fbc8ddbd6"
+      ],
+      "ss436-q30:prompt": [
+        1419456,
+        28992,
+        "f1b02efd97f48807b97238bac901449172a2d968782b66b7daea88250d74c700"
+      ],
+      "ss436-q30:answer": [
+        1448448,
+        25920,
+        "769477509c17058b147d4867b60e664d6cdae31c297969de3188f785b913044e"
+      ],
+      "ss436-q31:prompt": [
+        1474368,
+        37056,
+        "4b7356e104ff8921e0e1015b83e70804db2a3353362aec985653929c46499ea8"
+      ],
+      "ss436-q31:answer": [
+        1511424,
+        33600,
+        "0f84f3899cdc50251791f79dfc96a583ec55a86f08f2695511c2238d6f9dc094"
+      ],
+      "ss436-q32:prompt": [
+        1545024,
+        29760,
+        "2de9eb308440b9c8a1a6c449bbd86bc5660ca5c07e734001ff517b42ab298c95"
+      ],
+      "ss436-q32:answer": [
+        1574784,
+        29184,
+        "7ffbadca7465dd8569c5a6777eebde37d1dfa406aedcc4aaa78b73a6de899a88"
+      ],
+      "ss436-q33:prompt": [
+        1603968,
+        34752,
+        "c32e84d6b29fcdf740d6abe42cb608f3c7af97bec9f66ac8d1217ba5e910c696"
+      ],
+      "ss436-q33:answer": [
+        1638720,
+        32832,
+        "57a64951e7e40fbb7212ae8ee3ffc831481959bba77e50995028f4c087a0e5c2"
+      ],
+      "ss436-q34:prompt": [
+        1671552,
+        30720,
+        "3e0002594655b128f96a953bd6ea3c445b48785f5d2c4e8eb45621e9598c1db8"
+      ],
+      "ss436-q34:answer": [
+        1702272,
+        26688,
+        "e6d626d3fbe9f96f1dac0862862fdcd849db740adbbfb1620e6e62a3a1272307"
+      ],
+      "ss436-q35:prompt": [
+        1728960,
+        33600,
+        "00b58f672681ee52eb7e38edba6af635c6b0a6ca66346c62631d8189b2e62712"
+      ],
+      "ss436-q35:answer": [
+        1762560,
+        30336,
+        "ebd4d0567c19ac05bdf9361577303653c59e5e3f7b3f86fcc10029c552fc9822"
+      ],
+      "ss436-q36:prompt": [
+        1792896,
+        38592,
+        "3642e4dab961b80efec9d77b2a995bdd75129565a5f5bbb3f20e8942c5c7bde0"
+      ],
+      "ss436-q36:answer": [
+        1831488,
+        37632,
+        "467c546ad9284098242deee0467aa5c9c6793308687d06523dae0851c730e6ee"
+      ],
+      "ss436-q37:prompt": [
+        1869120,
+        34368,
+        "978813caf2690f2757c2c3c022658b43fd212aa2c08fce373a186a14225bddfc"
+      ],
+      "ss436-q37:answer": [
+        1903488,
+        31296,
+        "9259a79320b8fdaa793ba2d6720a132d04963a66d3c5d74e0d160506b1a958d0"
+      ],
+      "ss436-q38:prompt": [
+        1934784,
+        33792,
+        "0657b94488481a7ee9701cecd615bbc4690bff5ce3fc4bf4e5f278be91e53676"
+      ],
+      "ss436-q38:answer": [
+        1968576,
+        31296,
+        "70f1b1cfaca16529d2cedb2487a9a7fa4ce4911a3fb738263810ead02cd8ae8d"
+      ],
+      "ss436-q39:prompt": [
+        1999872,
+        38400,
+        "2b2994f613d539e54865ad2520308f189d14e03468c524f81c0fc3450e19406b"
+      ],
+      "ss436-q39:answer": [
+        2038272,
+        35520,
+        "91e3f7eee00c9e9e6e1bd536269c9c6930d25b2476e38d448a85457b8dcd92a6"
+      ],
+      "ss436-q40:prompt": [
+        2073792,
+        36480,
+        "91b465b5bb7df43d55cb003d955ef641561ab82f60d86d8d871b67d9a0c71ffd"
+      ],
+      "ss436-q40:answer": [
+        2110272,
+        37248,
+        "6af5eff3ce6d3450d096c56c47474030a115df7a19e1c0c7503a5e70f707c233"
+      ],
+      "ss436-q41:prompt": [
+        2147520,
+        40896,
+        "dd9c0f09ff5d8b819d5750a000a66cde1b74b02a3f4bb5ab7a017d0cce0f166c"
+      ],
+      "ss436-q41:answer": [
+        2188416,
+        38208,
+        "6c373c53c9103f10473dd975db1138ebc4be4710bfc0a2503e18b65adc5ad562"
+      ],
+      "ss436-q42:prompt": [
+        2226624,
+        35712,
+        "de9d8a3b6d27eb0c465691ec9bb612e434c005fae980a70646ea36e60ca385da"
+      ],
+      "ss436-q42:answer": [
+        2262336,
+        33408,
+        "db552eef7581dda43acb5d48be95411e162e442d22b6877b65f526ee74ef7878"
+      ],
+      "ss436-q43:prompt": [
+        2295744,
+        38784,
+        "46b6edf0763c7fec1d0e1d5a8f31c186d9df29de1e60405c60805a8fac34a2dd"
+      ],
+      "ss436-q43:answer": [
+        2334528,
+        34368,
+        "44435c50f86b8dded74063f999175536415e626f8ca0ae424b2a1eee166c4c14"
+      ],
+      "ss436-q44:prompt": [
+        2368896,
+        42048,
+        "1454fcefe1a732353f41e1cbf16acaa60e4329d064e3f5d7438842f3dd223807"
+      ],
+      "ss436-q44:answer": [
+        2410944,
+        39360,
+        "c541bc3d2a19fc0bd04bebd618c2ce0daa8e543bddfc29993a9d792046ad4ec1"
+      ],
+      "ss436-q45:prompt": [
+        2450304,
+        37440,
+        "e18c5e36c1b0a2fba96387c1b29088b08443329e47e99046e7e17fb84c37d259"
+      ],
+      "ss436-q45:answer": [
+        2487744,
+        33984,
+        "8031ca59a74eb5b8ec30aa3f1184224d00b0a8de87e26d7f7e9df43372b46f40"
+      ],
+      "ss436-q46:prompt": [
+        2521728,
+        49920,
+        "990cb007ac0fb486e8f4a08078a0f928d73cee9912d1cec8ef983ca0822a8b00"
+      ],
+      "ss436-q46:answer": [
+        2571648,
+        45312,
+        "63e92ac0df42bdc21e29ab2e55f8a023c45e10f713b08176e269b64b48ac52a5"
+      ],
+      "ss436-q47:prompt": [
+        2616960,
+        38976,
+        "bcdf41b60e98f31ff7bc9c846bdce7da57678d6bc8081b8479b34c846f659c4c"
+      ],
+      "ss436-q47:answer": [
+        2655936,
+        37440,
+        "e067a9ce932a14abb082f234d982988504b5e2cef0175d08fd9dcb82d5947c3d"
+      ],
+      "ss436-q48:prompt": [
+        2693376,
+        44928,
+        "a8a38d8a4d55c9eccd223692c56ebce0049659f576394384818c92550555844c"
+      ],
+      "ss436-q48:answer": [
+        2738304,
+        40896,
+        "428615ea234f73a2f2824ad1279e2c1b9518f075e8864a99d72fbbc3bee37579"
+      ],
+      "ss436-q49:prompt": [
+        2779200,
+        36480,
+        "6c69faca76c70a7b334cd10d0b4bbd71a7053e04dd88b328adb476d14d88ba32"
+      ],
+      "ss436-q49:answer": [
+        2815680,
+        37440,
+        "3fb486b0b6d9c29ed9fbcf22a8bf16d8c38ddefe4b4e6dfd85e2b2db74fb84ad"
+      ],
+      "ss436-q50:prompt": [
+        2853120,
+        46272,
+        "e26de81e8cbe1dd7ba72188e9444677b8b1cd54ea3277f6e61055685a2275485"
+      ],
+      "ss436-q50:answer": [
+        2899392,
+        42432,
+        "1a56a2565950243cd7c2dfcd2a6fc122feb11fc8a439f530f63e27a7bf7f1b4c"
+      ]
+    }
+  }
+}

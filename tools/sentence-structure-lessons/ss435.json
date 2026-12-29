@@ -1,0 +1,1760 @@
+{
+  "id": "ss435",
+  "order": 435,
+  "slug": "all-things-considered",
+  "title": "「All things considered」權衡各方面後作出總結",
+  "titleZh": "「All things considered」權衡各方面後作出總結",
+  "titleEn": "Using “All things considered” to give a balanced judgement",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss435-formula-01",
+      "formula": "All things considered, + main clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss435-example-01",
+      "en": "All things considered, postponement is the least harmful option.",
+      "zh": "權衡各方面後，延期是造成損害最小的選擇。",
+      "highlight": "All things considered"
+    },
+    {
+      "id": "ss435-example-02",
+      "en": "The flat is small but close to work. All things considered, I would take it.",
+      "zh": "這個單位雖小，卻鄰近工作地點。權衡利弊後，我會選擇這個單位。",
+      "highlight": "All things considered, I would take it."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss435-benefit-01",
+      "zh": "討論幾個各有缺點的選擇時，仍然要作出決定。第一個例句說明比較過各個方案後，延期造成的損害最小，但仍可能要付出代價。",
+      "en": "You may have to choose between several imperfect options. The first example gives the result of the comparison. Postponing would cause the least harm, though it could still have a cost.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss435-benefit-02",
+      "zh": "寫評論時，可以先列出好處和壞處，再用「All things considered」引出整體評價。第二個例句讓人知道說話者考慮過單位的大小和地點才作決定。",
+      "en": "In a review, give the benefits and drawbacks before using “All things considered” for your overall judgement. The second example shows that the speaker has weighed both size and location.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss435-benefit-03",
+      "zh": "在討論結尾，若大家已談過有關因素，用這三個字就可以直接說出結論。加上「I think」、probably 或 would，還能保留個人看法或建議原有的語氣。",
+      "en": "At the end of a discussion, these three words let you state your conclusion without repeating every factor. Keep “I think”, “probably” or “would” to preserve the tone of an opinion or recommendation.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss435-rule-01",
+      "zh": "這個固定短語相當於「when everything is considered」。things 用複數，considered 是過去分詞。即使主句談現在或將來，considered 的形式也不變。",
+      "en": "The fixed phrase means “when everything is considered”. Keep “things” plural and “considered” in its past participle form, even when the main clause refers to the present or future.",
+      "examples": [
+        "All things considered, this is a fair price.",
+        "All things considered, we will stay."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss435-rule-02",
+      "zh": "本課把短語放在結論前面，開首用大寫 All，considered 後加逗號。主句要有主語和動詞。若原句的「on balance」在句末，也要把新短語移到句首。",
+      "en": "Put the phrase before the conclusion. Start with a capital “A” and add a comma after “considered”. Use a subject and verb in the main clause. Move the new phrase to the start even if “on balance” came at the end.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss435-rule-03",
+      "zh": "原句若說「After weighing everything up, I think …」，改寫時要保留「I think」。那是說話者的看法，省了這兩個字，語氣便會更加肯定。原句的「My view … is that」可改寫成「I think」，「Our view … is that」則可用「we think」。",
+      "en": "Keep “I think” when the original says “After weighing everything up, I think …”. Dropping those two words would make the speaker's judgement sound more definite. Use “I think” for “My view … is that” and “we think” for “Our view … is that”.",
+      "examples": [
+        "All things considered, I think the tickets are worth the price."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss435-rule-04",
+      "zh": "若第一句已交代具體的利弊，請原句保留。只改寫第二句用來引出整體評價的字眼，以免讀者不知道這個結論有甚麼根據。",
+      "en": "If the first sentence gives specific advantages and drawbacks, keep it intact. Change only the words introducing the overall judgement in the second sentence. This preserves the reasons for the conclusion.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss435-rule-05",
+      "zh": "留意「the best」和「the least expensive」的意思不同。總結時要保留原來比較的方面。原句若只是說比較便宜，就不能改成整體上最好。",
+      "en": "“The best” and “the least expensive” compare different things. Keep the original basis for the comparison. A judgement about price alone cannot establish overall quality.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss435-rule-06",
+      "zh": "比較「All else being equal」和「All things considered」。前者假設其他條件相同，方便比較某一點。後者把各項有關因素都計算在內，然後才下結論。",
+      "en": "Compare “All else being equal” with “All things considered”. The first holds other conditions constant to compare one factor. The second takes the relevant factors together before drawing a conclusion.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「All things considered,」引出權衡各方面後的結論。保留原意、人物、語氣、時態和比較的準則。",
+      "若第一句列出具體利弊，請照寫，把新短語放在第二句開首。若原句是一問一答，用這個短語引出答覆，寫成一句陳述句。若答覆中的代名詞指的是問句中提到的人或事物，刪去問句後要把所指的對象寫清楚。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Use “All things considered,” to introduce the overall conclusion. Keep the meaning, people, tone, tense and basis of comparison.",
+      "Copy any first sentence giving specific advantages and drawbacks. Put the new phrase at the start of the second sentence. For a question and reply, use the phrase to introduce the reply in one statement. If a pronoun in the reply would lose its reference, put back the noun from the question.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss435-q01",
+      "number": 1,
+      "prompt": "On balance, we did well.",
+      "promptZh": "總的來說，我們表現不錯。",
+      "starter": "All",
+      "answer": "All things considered, we did well.",
+      "answerZh": "總的來說，我們表現不錯。",
+      "highlight": "All things considered, we did well.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q02",
+      "number": 2,
+      "prompt": "When everything is considered, it was cheap.",
+      "promptZh": "把各方面都考慮在內，這算是便宜。",
+      "starter": "All",
+      "answer": "All things considered, it was cheap.",
+      "answerZh": "考慮各方面後，這算是便宜。",
+      "highlight": "All things considered, it was cheap.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q03",
+      "number": 3,
+      "prompt": "Overall, she was right.",
+      "promptZh": "總的來說，她是對的。",
+      "starter": "All",
+      "answer": "All things considered, she was right.",
+      "answerZh": "總的來說，她是對的。",
+      "highlight": "All things considered, she was right.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q04",
+      "number": 4,
+      "prompt": "After weighing everything up, I would go.",
+      "promptZh": "權衡利弊後，我會去。",
+      "starter": "All",
+      "answer": "All things considered, I would go.",
+      "answerZh": "權衡利弊後，我會去。",
+      "highlight": "All things considered, I would go.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q05",
+      "number": 5,
+      "prompt": "He played well, on balance.",
+      "promptZh": "整體來說，他打得不錯。",
+      "starter": "All",
+      "answer": "All things considered, he played well.",
+      "answerZh": "總的來說，他打得不錯。",
+      "highlight": "All things considered, he played well.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q06",
+      "number": 6,
+      "prompt": "Once everything is taken into account, they need help.",
+      "promptZh": "考慮各方面後，他們需要幫忙。",
+      "starter": "All",
+      "answer": "All things considered, they need help.",
+      "answerZh": "考慮各方面後，他們需要幫忙。",
+      "highlight": "All things considered, they need help.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q07",
+      "number": 7,
+      "prompt": "What should you do on balance? You should wait.",
+      "promptZh": "權衡利弊後，你應該怎樣做？你應該等一等。",
+      "starter": "All",
+      "answer": "All things considered, you should wait.",
+      "answerZh": "權衡利弊後，你應該等一等。",
+      "highlight": "All things considered, you should wait.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q08",
+      "number": 8,
+      "prompt": "All in all, the trip was fun.",
+      "promptZh": "總的來說，旅程很愉快。",
+      "starter": "All",
+      "answer": "All things considered, the trip was fun.",
+      "answerZh": "總的來說，旅程很愉快。",
+      "highlight": "All things considered, the trip was fun.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q09",
+      "number": 9,
+      "prompt": "Having weighed up the pros and cons, we should stop.",
+      "promptZh": "衡量過好處和壞處後，我們應該停下來。",
+      "starter": "All",
+      "answer": "All things considered, we should stop.",
+      "answerZh": "權衡利弊後，我們應該停下來。",
+      "highlight": "All things considered, we should stop.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q10",
+      "number": 10,
+      "prompt": "My view after weighing everything up is that the room is too small.",
+      "promptZh": "權衡各方面後，我的看法是房間太小了。",
+      "starter": "All",
+      "answer": "All things considered, I think the room is too small.",
+      "answerZh": "綜合各方面考慮，我認為房間太小了。",
+      "highlight": "All things considered, I think the room is too small.",
+      "acceptedAnswers": [
+        "All things considered, I think that the room is too small.",
+        "All things considered, my view is that the room is too small."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q11",
+      "number": 11,
+      "prompt": "The class made good progress overall.",
+      "promptZh": "全班整體上進步不錯。",
+      "starter": "All",
+      "answer": "All things considered, the class made good progress.",
+      "answerZh": "總的來說，全班進步不錯。",
+      "highlight": "All things considered, the class made good progress.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q12",
+      "number": 12,
+      "prompt": "If you weigh everything up, the blue one is better.",
+      "promptZh": "如果你權衡各方面，就會發現藍色那個較好。",
+      "starter": "All",
+      "answer": "All things considered, the blue one is better.",
+      "answerZh": "權衡各方面後，藍色那個較好。",
+      "highlight": "All things considered, the blue one is better.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q13",
+      "number": 13,
+      "prompt": "I preferred the first film, on balance.",
+      "promptZh": "整體來說，我較喜歡第一齣電影。",
+      "starter": "All",
+      "answer": "All things considered, I preferred the first film.",
+      "answerZh": "權衡各方面後，我較喜歡第一齣電影。",
+      "highlight": "All things considered, I preferred the first film.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss435-q14",
+      "number": 14,
+      "prompt": "When all the facts are considered, it was a fair decision.",
+      "promptZh": "把各方面都考慮在內，這是公平的決定。",
+      "starter": "All",
+      "answer": "All things considered, it was a fair decision.",
+      "answerZh": "把各方面都考慮在內，這是公平的決定。",
+      "highlight": "All things considered, it was a fair decision.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q15",
+      "number": 15,
+      "prompt": "What should we do after weighing everything up? We should keep the garden.",
+      "promptZh": "權衡各方面後，我們應該怎樣做？我們應該保留花園。",
+      "starter": "All",
+      "answer": "All things considered, we should keep the garden.",
+      "answerZh": "權衡各方面後，我們應該保留花園。",
+      "highlight": "All things considered, we should keep the garden.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q16",
+      "number": 16,
+      "prompt": "After weighing everything up, I think we deserved to win.",
+      "promptZh": "權衡各方面後，我認為我們值得勝出。",
+      "starter": "All",
+      "answer": "All things considered, I think we deserved to win.",
+      "answerZh": "權衡各方面後，我認為我們值得勝出。",
+      "highlight": "All things considered, I think we deserved to win.",
+      "acceptedAnswers": [
+        "All things considered, I think that we deserved to win."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q17",
+      "number": 17,
+      "prompt": "The soup was salty but cheap. On balance, I liked it.",
+      "promptZh": "那碗湯偏鹹，但價錢便宜。總的來說，我喜歡喝。",
+      "starter": "The",
+      "answer": "The soup was salty but cheap. All things considered, I liked it.",
+      "answerZh": "那碗湯偏鹹，但價錢便宜。總的來說，我喜歡喝。",
+      "highlight": "The soup was salty but cheap. All things considered, I liked it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q18",
+      "number": 18,
+      "prompt": "When everything is taken into account, she made the right choice.",
+      "promptZh": "考慮各方面後，她作了正確的選擇。",
+      "starter": "All",
+      "answer": "All things considered, she made the right choice.",
+      "answerZh": "考慮各方面後，她作了正確的選擇。",
+      "highlight": "All things considered, she made the right choice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q19",
+      "number": 19,
+      "prompt": "If you take everything into account, he was a good host.",
+      "promptZh": "如果把各方面都考慮在內，他算是個好主人。",
+      "starter": "All",
+      "answer": "All things considered, he was a good host.",
+      "answerZh": "權衡各方面後，他算是個好主人。",
+      "highlight": "All things considered, he was a good host.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q20",
+      "number": 20,
+      "prompt": "The conclusion after weighing everything up is that we should take the ferry.",
+      "promptZh": "權衡各方面後得出的結論是我們應該乘渡輪。",
+      "starter": "All",
+      "answer": "All things considered, we should take the ferry.",
+      "answerZh": "權衡各方面後，我們應該乘渡輪。",
+      "highlight": "All things considered, we should take the ferry.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q21",
+      "number": 21,
+      "prompt": "When everything is taken into account, the delay was not very serious.",
+      "promptZh": "考慮各方面後，延誤不算很嚴重。",
+      "starter": "All",
+      "answer": "All things considered, the delay was not very serious.",
+      "answerZh": "考慮各方面後，延誤不算很嚴重。",
+      "highlight": "All things considered, the delay was not very serious.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q22",
+      "number": 22,
+      "prompt": "Taking everything into account, I would not take the job.",
+      "promptZh": "綜合各方面考慮，我不會接受這份工作。",
+      "starter": "All",
+      "answer": "All things considered, I would not take the job.",
+      "answerZh": "綜合各方面考慮，我不會接受這份工作。",
+      "highlight": "All things considered, I would not take the job.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q23",
+      "number": 23,
+      "prompt": "The bus was slow but comfortable. All in all, we enjoyed the journey.",
+      "promptZh": "巴士雖慢，坐起來卻很舒適。總的來說，我們很享受這段旅程。",
+      "starter": "The",
+      "answer": "The bus was slow but comfortable. All things considered, we enjoyed the journey.",
+      "answerZh": "巴士雖慢，坐起來卻很舒適。總的來說，我們很享受這段旅程。",
+      "highlight": "The bus was slow but comfortable. All things considered, we enjoyed the journey.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q24",
+      "number": 24,
+      "prompt": "What should the school do on balance? It should start a music club.",
+      "promptZh": "權衡各方面後，學校應該怎樣做？學校應該成立音樂學會。",
+      "starter": "All",
+      "answer": "All things considered, the school should start a music club.",
+      "answerZh": "權衡各方面後，學校應該成立音樂學會。",
+      "highlight": "All things considered, the school should start a music club.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q25",
+      "number": 25,
+      "prompt": "Having weighed the advantages against the disadvantages, they decided to stay in their flat.",
+      "promptZh": "衡量過好處和壞處後，他們決定繼續住在原來的單位。",
+      "starter": "All",
+      "answer": "All things considered, they decided to stay in their flat.",
+      "answerZh": "權衡利弊後，他們決定繼續住在原來的單位。",
+      "highlight": "All things considered, they decided to stay in their flat.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q26",
+      "number": 26,
+      "prompt": "On balance, the match should have been postponed.",
+      "promptZh": "權衡各方面後，這場比賽本應延期。",
+      "starter": "All",
+      "answer": "All things considered, the match should have been postponed.",
+      "answerZh": "權衡各方面後，這場比賽本應延期。",
+      "highlight": "All things considered, the match should have been postponed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss435-q27",
+      "number": 27,
+      "prompt": "If you weigh up all the options, this plan is probably our safest choice.",
+      "promptZh": "如果權衡所有選擇，這個計劃大概是我們最穩妥的選擇。",
+      "starter": "All",
+      "answer": "All things considered, this plan is probably our safest choice.",
+      "answerZh": "考慮各方面後，這個計劃大概是我們最穩妥的選擇。",
+      "highlight": "All things considered, this plan is probably our safest choice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q28",
+      "number": 28,
+      "prompt": "Overall, the club has had a good year.",
+      "promptZh": "總的來說，學會這一年表現不錯。",
+      "starter": "All",
+      "answer": "All things considered, the club has had a good year.",
+      "answerZh": "總的來說，學會這一年表現不錯。",
+      "highlight": "All things considered, the club has had a good year.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q29",
+      "number": 29,
+      "prompt": "The conclusion after considering all the facts is that the new timetable suits most pupils.",
+      "promptZh": "考慮所有事實後得出的結論是新時間表適合大部分學生。",
+      "starter": "All",
+      "answer": "All things considered, the new timetable suits most pupils.",
+      "answerZh": "權衡各方面後，新時間表適合大部分學生。",
+      "highlight": "All things considered, the new timetable suits most pupils.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q30",
+      "number": 30,
+      "prompt": "The cake looked plain but tasted good. Overall, it was worth buying.",
+      "promptZh": "蛋糕外表普通，味道卻不錯。總的來說，值得買。",
+      "starter": "The",
+      "answer": "The cake looked plain but tasted good. All things considered, it was worth buying.",
+      "answerZh": "蛋糕外表普通，味道卻不錯。總的來說，值得買。",
+      "highlight": "The cake looked plain but tasted good. All things considered, it was worth buying.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q31",
+      "number": 31,
+      "prompt": "What would I prefer on balance? I would rather travel by train than by bus.",
+      "promptZh": "權衡各方面後，我會選擇哪一種交通工具？我寧願乘火車也不願乘巴士。",
+      "starter": "All",
+      "answer": "All things considered, I would rather travel by train than by bus.",
+      "answerZh": "權衡各方面後，我寧願乘火車也不願乘巴士。",
+      "highlight": "All things considered, I would rather travel by train than by bus.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q32",
+      "number": 32,
+      "prompt": "Once all the factors are taken into account, the library ought to stay open on Sundays.",
+      "promptZh": "考慮各方面後，圖書館星期日應該照常開放。",
+      "starter": "All",
+      "answer": "All things considered, the library ought to stay open on Sundays.",
+      "answerZh": "考慮各方面後，圖書館星期日應該照常開放。",
+      "highlight": "All things considered, the library ought to stay open on Sundays.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q33",
+      "number": 33,
+      "prompt": "On balance, the second offer is a better match for our needs.",
+      "promptZh": "權衡各方面後，第二個提議較切合我們的需要。",
+      "starter": "All",
+      "answer": "All things considered, the second offer is a better match for our needs.",
+      "answerZh": "權衡各方面後，第二個提議較切合我們的需要。",
+      "highlight": "All things considered, the second offer is a better match for our needs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q34",
+      "number": 34,
+      "prompt": "The walk was long but beautiful. On balance, I would do it again.",
+      "promptZh": "路途雖長，沿途風景卻很美。總的來說，我願意再走一次。",
+      "starter": "The",
+      "answer": "The walk was long but beautiful. All things considered, I would do it again.",
+      "answerZh": "路途雖長，沿途風景卻很美。總的來說，我願意再走一次。",
+      "highlight": "The walk was long but beautiful. All things considered, I would do it again.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q35",
+      "number": 35,
+      "prompt": "After weighing up the pros and cons, Mr Chan felt the repairs were worth the money.",
+      "promptZh": "權衡利弊後，陳先生認為花這筆錢維修是值得的。",
+      "starter": "All",
+      "answer": "All things considered, Mr Chan felt the repairs were worth the money.",
+      "answerZh": "權衡利弊後，陳先生認為花這筆錢維修是值得的。",
+      "highlight": "All things considered, Mr Chan felt the repairs were worth the money.",
+      "acceptedAnswers": [
+        "All things considered, Mr Chan felt that the repairs were worth the money."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q36",
+      "number": 36,
+      "prompt": "If you take all the facts into account, we were lucky to get a draw.",
+      "promptZh": "如果把所有事實都考慮在內，我們能以和局收場算是幸運。",
+      "starter": "All",
+      "answer": "All things considered, we were lucky to get a draw.",
+      "answerZh": "考慮各方面後，我們能以和局收場算是幸運。",
+      "highlight": "All things considered, we were lucky to get a draw.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q37",
+      "number": 37,
+      "prompt": "Taking everything into account, we might be better off keeping the old computers.",
+      "promptZh": "權衡各方面後，我們保留舊電腦或許較好。",
+      "starter": "All",
+      "answer": "All things considered, we might be better off keeping the old computers.",
+      "answerZh": "權衡各方面後，我們保留舊電腦或許較好。",
+      "highlight": "All things considered, we might be better off keeping the old computers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q38",
+      "number": 38,
+      "prompt": "Overall, the teacher was pleased with the work we had done.",
+      "promptZh": "老師整體上滿意我們所做的工作。",
+      "starter": "All",
+      "answer": "All things considered, the teacher was pleased with the work we had done.",
+      "answerZh": "總的來說，老師滿意我們所做的工作。",
+      "highlight": "All things considered, the teacher was pleased with the work we had done.",
+      "acceptedAnswers": [
+        "All things considered, the teacher was pleased with the work that we had done.",
+        "All things considered, the teacher was pleased with the work which we had done."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q39",
+      "number": 39,
+      "prompt": "The conclusion after weighing all the options is that both sides will have to make some changes.",
+      "promptZh": "權衡所有選擇後得出的結論是雙方都要作出一些改動。",
+      "starter": "All",
+      "answer": "All things considered, both sides will have to make some changes.",
+      "answerZh": "權衡各方面後，雙方都要作出一些改動。",
+      "highlight": "All things considered, both sides will have to make some changes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss435-q40",
+      "number": 40,
+      "prompt": "The van costs more but holds twice as much. Overall, it is better value.",
+      "promptZh": "客貨車雖然較貴，載貨量卻多一倍。總的來說，它比較划算。",
+      "starter": "The",
+      "answer": "The van costs more but holds twice as much. All things considered, it is better value.",
+      "answerZh": "客貨車雖然較貴，載貨量卻多一倍。總的來說，它比較划算。",
+      "highlight": "The van costs more but holds twice as much. All things considered, it is better value.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss435-q41",
+      "number": 41,
+      "prompt": "When all the facts are considered, the job we were offered was not worth the long journey to work each day.",
+      "promptZh": "考慮各方面後，對方提供給我們的那份工作，並不值得我們每天長途跋涉去上班。",
+      "starter": "All",
+      "answer": "All things considered, the job we were offered was not worth the long journey to work each day.",
+      "answerZh": "考慮各方面後，對方提供給我們的那份工作，並不值得我們每天長途跋涉去上班。",
+      "highlight": "All things considered, the job we were offered was not worth the long journey to work each day.",
+      "acceptedAnswers": [
+        "All things considered, the job that we were offered was not worth the long journey to work each day.",
+        "All things considered, the job which we were offered was not worth the long journey to work each day."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss435-q42",
+      "number": 42,
+      "prompt": "Having weighed up the pros and cons, I would prefer a smaller wedding with just our closest friends.",
+      "promptZh": "權衡利弊後，我較想辦一個規模較小的婚禮，只邀請我們最親密的朋友。",
+      "starter": "All",
+      "answer": "All things considered, I would prefer a smaller wedding with just our closest friends.",
+      "answerZh": "權衡利弊後，我較想辦一個規模較小的婚禮，只邀請我們最親密的朋友。",
+      "highlight": "All things considered, I would prefer a smaller wedding with just our closest friends.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss435-q43",
+      "number": 43,
+      "prompt": "The screen is clear but small. On balance, I prefer the larger model.",
+      "promptZh": "屏幕清晰但較小。權衡各方面後，我較喜歡大一點的型號。",
+      "starter": "The",
+      "answer": "The screen is clear but small. All things considered, I prefer the larger model.",
+      "answerZh": "屏幕清晰但較小。權衡各方面後，我較喜歡大一點的型號。",
+      "highlight": "The screen is clear but small. All things considered, I prefer the larger model.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss435-q44",
+      "number": 44,
+      "prompt": "Our view after considering all the facts is that the children have done remarkably well in their first term here.",
+      "promptZh": "考慮過所有事實後，我們的看法是孩子們在這裏第一個學期的表現十分出色。",
+      "starter": "All",
+      "answer": "All things considered, we think the children have done remarkably well in their first term here.",
+      "answerZh": "綜合各方面考慮，我們認為孩子們在這裏第一個學期的表現十分出色。",
+      "highlight": "All things considered, we think the children have done remarkably well in their first term here.",
+      "acceptedAnswers": [
+        "All things considered, we think that the children have done remarkably well in their first term here.",
+        "All things considered, our view is that the children have done remarkably well in their first term here."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss435-q45",
+      "number": 45,
+      "prompt": "If you weigh everything up, moving to a smaller office might be the best way to cut costs.",
+      "promptZh": "如果權衡各方面，搬往較小的辦公室可能是減省開支的最佳辦法。",
+      "starter": "All",
+      "answer": "All things considered, moving to a smaller office might be the best way to cut costs.",
+      "answerZh": "考慮各方面後，搬往較小的辦公室可能是減省開支的最佳辦法。",
+      "highlight": "All things considered, moving to a smaller office might be the best way to cut costs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss435-q46",
+      "number": 46,
+      "prompt": "What should we do after considering all the options? We should plant trees along the path that leads to the school.",
+      "promptZh": "考慮所有選擇後，我們應該怎樣做？我們應該沿着通往學校的小路種樹。",
+      "starter": "All",
+      "answer": "All things considered, we should plant trees along the path that leads to the school.",
+      "answerZh": "權衡各方面後，我們應該沿着通往學校的小路種樹。",
+      "highlight": "All things considered, we should plant trees along the path that leads to the school.",
+      "acceptedAnswers": [
+        "All things considered, we should plant trees along the path which leads to the school.",
+        "All things considered, we should plant trees along the path leading to the school."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss435-q47",
+      "number": 47,
+      "prompt": "All in all, we were satisfied with the way our complaint was handled.",
+      "promptZh": "總的來說，我們滿意對方處理投訴的方式。",
+      "starter": "All",
+      "answer": "All things considered, we were satisfied with the way our complaint was handled.",
+      "answerZh": "總的來說，我們滿意對方處理投訴的方式。",
+      "highlight": "All things considered, we were satisfied with the way our complaint was handled.",
+      "acceptedAnswers": [
+        "All things considered, we were satisfied with the way that our complaint was handled.",
+        "All things considered, we were satisfied with the way in which our complaint was handled."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss435-q48",
+      "number": 48,
+      "prompt": "The hall is old but well equipped. On balance, we should book it for the concert.",
+      "promptZh": "禮堂雖舊，設備卻很齊全。權衡各方面後，我們應該預訂這個禮堂舉行音樂會。",
+      "starter": "The",
+      "answer": "The hall is old but well equipped. All things considered, we should book it for the concert.",
+      "answerZh": "禮堂雖舊，設備卻很齊全。權衡各方面後，我們應該預訂這個禮堂舉行音樂會。",
+      "highlight": "The hall is old but well equipped. All things considered, we should book it for the concert.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss435-q49",
+      "number": 49,
+      "prompt": "The conclusion after considering all the evidence is that the centre would serve more families if it opened in the evenings.",
+      "promptZh": "考慮所有證據後得出的結論是中心若在晚上開放，便能服務更多家庭。",
+      "starter": "All",
+      "answer": "All things considered, the centre would serve more families if it opened in the evenings.",
+      "answerZh": "權衡各方面後，中心若在晚上開放，便能服務更多家庭。",
+      "highlight": "All things considered, the centre would serve more families if it opened in the evenings.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss435-q50",
+      "number": 50,
+      "prompt": "On balance, the project taught the class more than a week of lessons could have done.",
+      "promptZh": "總的來說，這個專題研習讓全班學到的東西比上整整一個星期的課還要多。",
+      "starter": "All",
+      "answer": "All things considered, the project taught the class more than a week of lessons could have done.",
+      "answerZh": "總的來說，這個專題研習讓全班學到的東西比上整整一個星期的課還要多。",
+      "highlight": "All things considered, the project taught the class more than a week of lessons could have done.",
+      "acceptedAnswers": [
+        "All things considered, the project taught the class more than a week of lessons could have."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "All things considered, + main clause.",
+  "example": "All things considered, postponement is the least harmful option.",
+  "exampleZh": "權衡各方面後，延期是造成損害最小的選擇。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss435.pdf",
+    "briefPage": 90,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "0483a77064c4aa9b9e369a77b8139e5fd7ffcc550cc7c0c3969eace9cc767d91",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss435.e427a58f7d8f37d0fc23378af2516dfd.bin",
+    "bytes": 3464640,
+    "sha256": "e427a58f7d8f37d0fc23378af2516dfd7f50eac02b9d9332db62299bf8f42908",
+    "ranges": {
+      "ss435-example-01": [
+        0,
+        35328,
+        "049be4132e1d960dad0abd3facc6cafb21f2f348d56d538947e199ac703c6398"
+      ],
+      "ss435-example-02": [
+        35328,
+        40320,
+        "77063bbc55ba9887b30261e44f02bf0ec1580a240b1d8aa238fa3d61a20dce08"
+      ],
+      "ss435-q01:prompt": [
+        75648,
+        18432,
+        "7de5662b59dab3a0982daa604fc31e578a94cc3909fc79a4eccda9ce175b98da"
+      ],
+      "ss435-q01:answer": [
+        94080,
+        21696,
+        "548c52aefc3c6e43926cf24fa432f60c83605169c096ea52959fb376c7c2c847"
+      ],
+      "ss435-q02:prompt": [
+        115776,
+        24960,
+        "4b4492bb8a8b3ab2ea32b2e25bd05bf7de6d37d530800d2eef8c09e3a76d8eb1"
+      ],
+      "ss435-q02:answer": [
+        140736,
+        22464,
+        "d93dc1fc3cecb5baf9cf29a4538464b91a24b1ccddc93cc55a4103e7022ff848"
+      ],
+      "ss435-q03:prompt": [
+        163200,
+        18240,
+        "122d446e162642e1fc58b0b74bfde76affcd31dabc5b8b0a574d6d943af1d0f8"
+      ],
+      "ss435-q03:answer": [
+        181440,
+        22464,
+        "5ce66f865cc3ab1d78fb05cf9fa74215320273fee1e5c953d783b0144615e316"
+      ],
+      "ss435-q04:prompt": [
+        203904,
+        24384,
+        "38e972ca632395ad21efc7b9dba28bbd0a7c4e389db51bc2ca38f5b1f6d98a23"
+      ],
+      "ss435-q04:answer": [
+        228288,
+        22272,
+        "a11b99a95839ea5f3ace2a6f62235a7ea1706af3ffaed7cd036ad1f5d86d1546"
+      ],
+      "ss435-q05:prompt": [
+        250560,
+        19008,
+        "f0dcdd5fb6f327441dd167e217e9f37609f44caa9b02bff6f1d8aa71a2205470"
+      ],
+      "ss435-q05:answer": [
+        269568,
+        22656,
+        "4e2498f1b225a26125d71274c0bfbe7b5d401fa6397246cb71f9e7ea9f889b61"
+      ],
+      "ss435-q06:prompt": [
+        292224,
+        29760,
+        "47b0753614bb12ae859777ec5545771ebe63359a08ad01167f2ec5c515d736a0"
+      ],
+      "ss435-q06:answer": [
+        321984,
+        23040,
+        "0c83ec6329f12967b55a2bfd7d1c4a4a1a799de0e414a84f728e3a050a62ed39"
+      ],
+      "ss435-q07:prompt": [
+        345024,
+        24960,
+        "a6c9c02813e609f20808d27d3eb8f0cbd53e86afaa016e7f8e868238fdf216dc"
+      ],
+      "ss435-q07:answer": [
+        369984,
+        22464,
+        "bf3c9d9ba6dedc9820f52253762287789c71465cd3ccb9b4a0bad4a45dca125c"
+      ],
+      "ss435-q08:prompt": [
+        392448,
+        19776,
+        "eba65ec965c8d3dadd5e039e082c7ea3e974900800e0c110faac892ee594f1f3"
+      ],
+      "ss435-q08:answer": [
+        412224,
+        23424,
+        "12c41c371e88c00802c2b9d8629076887d0033158b995a4fc16262a23f70d017"
+      ],
+      "ss435-q09:prompt": [
+        435648,
+        26880,
+        "3f67775e571ebc94714f068bb33995f5416343ca4fbb19687a91b9e2239897b0"
+      ],
+      "ss435-q09:answer": [
+        462528,
+        22080,
+        "189ad46293ccd29902b0668151405db4236427fe6d6f23dac55dc0f1dc9d8f4b"
+      ],
+      "ss435-q10:prompt": [
+        484608,
+        35328,
+        "c6854db78e190fd612aad149ec52328f6654606ad138af4b8082588738acf40a"
+      ],
+      "ss435-q10:answer": [
+        519936,
+        28416,
+        "0b1350b22cba096f4485adbc6fa3f2c073e0fe616074e213ca4b9d470bd46a14"
+      ],
+      "ss435-q11:prompt": [
+        548352,
+        23616,
+        "8fa576a0009bcf79a104b2cc69b2a2ad02e3f6a8df68ec01c535778d21a07e85"
+      ],
+      "ss435-q11:answer": [
+        571968,
+        29184,
+        "2b20517bb4073bfaeb16a93bbcdd6f61876980dc7bc68ec1de6ea727d0c600bb"
+      ],
+      "ss435-q12:prompt": [
+        601152,
+        26304,
+        "a6349b26bfbd993f4623435417e96b522ccfcb3b8d99adfa7a5c00d6bab44a9d"
+      ],
+      "ss435-q12:answer": [
+        627456,
+        25344,
+        "346ceaea534acb4cd31b446622f2bfd8420458c0ac925601f50c9bb101f3f470"
+      ],
+      "ss435-q13:prompt": [
+        652800,
+        23808,
+        "da9baa6e8918da3b892e8024566a9297e2844f698807e51cc65cac9a6aa0453b"
+      ],
+      "ss435-q13:answer": [
+        676608,
+        27456,
+        "830f3c9070c2ec675f31868dae77a0ab235e578589c6fd91e39336ea38a3fb95"
+      ],
+      "ss435-q14:prompt": [
+        704064,
+        30336,
+        "08b6fa1368cd3e00c1100b2c2e6c76b66c39fe18d39cc6b43033837b68bf7f28"
+      ],
+      "ss435-q14:answer": [
+        734400,
+        26880,
+        "ffc69cb7e5459838d81afe1e251f7430cfabfe1cf97fea737e06a77ba69e04cf"
+      ],
+      "ss435-q15:prompt": [
+        761280,
+        35328,
+        "fb0c741f42b22f709c2f7effc17c716b9396cfa7a8e07bd50a23f65f5db0954e"
+      ],
+      "ss435-q15:answer": [
+        796608,
+        26112,
+        "14f4d4bd74bb128eb037718f54e11573d582748bcb11d2dc406b815d2f3fc7c1"
+      ],
+      "ss435-q16:prompt": [
+        822720,
+        30528,
+        "d523f326f5aa5d295714c5a74dadaf55a18fe28f06652208f70a81ef705c73f3"
+      ],
+      "ss435-q16:answer": [
+        853248,
+        28224,
+        "fb8d7420305eed93d1f307d7815d1a93c514b66644ee34c73ca8f494cb1af2d3"
+      ],
+      "ss435-q17:prompt": [
+        881472,
+        31488,
+        "6a64800cd766f40678bf1086233d34af9327856f67fda25881ce51dd5677e1b5"
+      ],
+      "ss435-q17:answer": [
+        912960,
+        36096,
+        "feb835fb0c35c1ab9836d43584e04238bddf045215f2803f151d478b8e1c9aaf"
+      ],
+      "ss435-q18:prompt": [
+        949056,
+        33408,
+        "a8f7aa7b97a14fea65c9664aac5a56f87974ba5a50a4de05d8e06d031c9c3aa5"
+      ],
+      "ss435-q18:answer": [
+        982464,
+        26304,
+        "f885c68870508048fe42c7e36ef227c43ced2191d1cfca328f3be2bd8a66ca8d"
+      ],
+      "ss435-q19:prompt": [
+        1008768,
+        30144,
+        "2f79d12e4922aef8cc324b2e6726f0e17099b70cf1a44e41f6adb3f71f6c0936"
+      ],
+      "ss435-q19:answer": [
+        1038912,
+        24768,
+        "eb1ead28b8537f70193d8a1fd647b993140c43cd9e1d8f59285183198d391b26"
+      ],
+      "ss435-q20:prompt": [
+        1063680,
+        38016,
+        "e37329ba4d97b4e5a3cc314efce652b4aec53ca1e21ce22026b295d6162e3367"
+      ],
+      "ss435-q20:answer": [
+        1101696,
+        26304,
+        "b7b5dfe29f8485113611bc80ed26034bbaa0272811c10a6828b5f1ec41bdbf58"
+      ],
+      "ss435-q21:prompt": [
+        1128000,
+        37824,
+        "aa6a0be5aea7bdf337099f4b2fea2c8fb5d90ee9282dc5e8d224be7f0113100c"
+      ],
+      "ss435-q21:answer": [
+        1165824,
+        30336,
+        "f42e9c593920f380262e0932b7204ab11b271a2e9e96fa9ddc229786cd9c98ff"
+      ],
+      "ss435-q22:prompt": [
+        1196160,
+        31296,
+        "c0c67715bbafb3c0d8138d9e351b249f9a65c14c61defb3c980eedc2f4d871b3"
+      ],
+      "ss435-q22:answer": [
+        1227456,
+        26688,
+        "b3ba9d5f9d331f5617ec81effbe7a9f6cc257cfe7cbcc9d5cf425865d8b41c23"
+      ],
+      "ss435-q23:prompt": [
+        1254144,
+        36864,
+        "b293422c6c83e1ae4eb0152c81edb398ed48c153715b9217ca89660b8d87acb4"
+      ],
+      "ss435-q23:answer": [
+        1291008,
+        41472,
+        "5c978c808813327a31b50052c6fa3729e7235c6cd4c0c62c975dfea6dc3adf52"
+      ],
+      "ss435-q24:prompt": [
+        1332480,
+        32832,
+        "19a4c1fca4cd7351f9df2c8c6e0ad04c5956951f97e637f971615371289544f9"
+      ],
+      "ss435-q24:answer": [
+        1365312,
+        30144,
+        "4d033048ce5c35aed114986224defca217f8c02344b52dc4bbf342f48ccf9112"
+      ],
+      "ss435-q25:prompt": [
+        1395456,
+        47616,
+        "496b06728fb16c4e0bf7c69fcbca5e2ccf06273a7e045e0c530c0a2e3387f05d"
+      ],
+      "ss435-q25:answer": [
+        1443072,
+        32448,
+        "56bc4b3d1d9cdbc5e2706199d59c8e300a051f621475164c4b5cc96fe9aa3ddf"
+      ],
+      "ss435-q26:prompt": [
+        1475520,
+        25536,
+        "9209ea2c783fa24720faa4cf04e94e8fae80264360fcce5ddbd4c5a1ca675295"
+      ],
+      "ss435-q26:answer": [
+        1501056,
+        29952,
+        "b526155f63605d67552a602863609b4bdc78cc5c4778bd88afb3bd3df58fb173"
+      ],
+      "ss435-q27:prompt": [
+        1531008,
+        38976,
+        "529fb2ce94eb0548261cbc4a90928b988f2a7f540b3ed9384bf50b78be95c3ea"
+      ],
+      "ss435-q27:answer": [
+        1569984,
+        34560,
+        "a1e4f3476a26d8c215aada6b17f8541861f6525540fff3bd48a33866e0cb2684"
+      ],
+      "ss435-q28:prompt": [
+        1604544,
+        22656,
+        "eb308690d0e04c43299ee2ddf94edaf2b9b5138666b5cf16fee893f140a169f2"
+      ],
+      "ss435-q28:answer": [
+        1627200,
+        27840,
+        "6fa1afc62dd12be4cec90c1808283115865e3d5e17a2d8cea500485a1b00acf1"
+      ],
+      "ss435-q29:prompt": [
+        1655040,
+        47424,
+        "bc0df5fd6390f99e5d56f9a45f96388f9e8e9fdde7c85b8dc71a06d812672667"
+      ],
+      "ss435-q29:answer": [
+        1702464,
+        33600,
+        "70689e1e588efae04e3f5c3601e1b01990555d828068a86264ba8f3bc520a696"
+      ],
+      "ss435-q30:prompt": [
+        1736064,
+        37824,
+        "8c11ef8f02699cb3b1316ce2ca91f04f33f617fd00f036d513f55748e1545f3c"
+      ],
+      "ss435-q30:answer": [
+        1773888,
+        43392,
+        "67ddec362436c97bee396f4d6c37cf6992e6cbeb038a256e4fe4368c7d0fccf4"
+      ],
+      "ss435-q31:prompt": [
+        1817280,
+        40128,
+        "571e1e46fc2b39e8627f3575d3bb3b9667712a9bbe94fdc4dd1bb99028b034bf"
+      ],
+      "ss435-q31:answer": [
+        1857408,
+        35904,
+        "6a0d0474c54ab2a146d3c88b8b2f9e3e36ac54a0f2a6109ceda00060e6117fe5"
+      ],
+      "ss435-q32:prompt": [
+        1893312,
+        45120,
+        "b3f5e440f316d74059f1070495a52726ddf7e6d420f4baea14810e63f3416c87"
+      ],
+      "ss435-q32:answer": [
+        1938432,
+        36096,
+        "c00027fc0dab624bb4b6688412b16653a76cd95b4c97c78de3a443851c166e5e"
+      ],
+      "ss435-q33:prompt": [
+        1974528,
+        32832,
+        "329ed2407a3c817af88b46be27e8a3dde6ab5055525a43208585854f48ea0fe0"
+      ],
+      "ss435-q33:answer": [
+        2007360,
+        37056,
+        "33c8213f7bc59dd3c424d53d77b2375470f27f5ccbbdd934705a12132a01903f"
+      ],
+      "ss435-q34:prompt": [
+        2044416,
+        35904,
+        "3134f869ae01aad70ec9d0372790f836c8f0fc87dad40ad2cc67d1ebca5379fd"
+      ],
+      "ss435-q34:answer": [
+        2080320,
+        39168,
+        "bca7e6481c7975bdecceb2e7e1dc59c70efa53a1a65b0d0bd72a058dee85777a"
+      ],
+      "ss435-q35:prompt": [
+        2119488,
+        42816,
+        "b6a035edfb952497986b30ba8def2c6ec2b04ce49769cb0ac1105377d3cf4a11"
+      ],
+      "ss435-q35:answer": [
+        2162304,
+        38016,
+        "c91aba4dc85a8f890c3697a85b076108968091650b3a584b64807d4c337e0ba4"
+      ],
+      "ss435-q36:prompt": [
+        2200320,
+        34368,
+        "3304e8e08e73a44207d58fc1e1b4f078424a269791312433127146d1214434d3"
+      ],
+      "ss435-q36:answer": [
+        2234688,
+        27264,
+        "dc7e4dcc593c05b6ed52069db22a45d6f9a2ef6542df9ea40bfbdd881e14f7d8"
+      ],
+      "ss435-q37:prompt": [
+        2261952,
+        40896,
+        "3bf3d35ecefa7936ec48421c523cc5b71625035a5c6b3bf67ad3b5cd29ba49bb"
+      ],
+      "ss435-q37:answer": [
+        2302848,
+        36864,
+        "ec0673b652b57bb66fd428dc93e4fc2a75f8d83729da86be4610406f3cb28dc9"
+      ],
+      "ss435-q38:prompt": [
+        2339712,
+        30144,
+        "b1ddb93b18528d164c42daa990fb39865dc67ebc70225d5864f9fa590531c9a2"
+      ],
+      "ss435-q38:answer": [
+        2369856,
+        34944,
+        "ce561db9df2ded88c98a591624e42d57350b94895ace56b58121b2e7bfe2a110"
+      ],
+      "ss435-q39:prompt": [
+        2404800,
+        48192,
+        "bc81fbb8099466cc9ef44517a906edb254b36af9aa4b0b9de2c56e0ba904dc5f"
+      ],
+      "ss435-q39:answer": [
+        2452992,
+        35136,
+        "143fcf5e7f4faa65b0edd92624a329e378b635afb625c91b89d41beaf7715549"
+      ],
+      "ss435-q40:prompt": [
+        2488128,
+        41856,
+        "a47dc7fc7ff05ec9264b46266065ebe0af9b9f533c5b68359640e831e0bb5bae"
+      ],
+      "ss435-q40:answer": [
+        2529984,
+        46656,
+        "d3149feeeb2d2d488f16723215ddff19e27ad95ac66b423d8a0d5d17fa3a4c6c"
+      ],
+      "ss435-q41:prompt": [
+        2576640,
+        49344,
+        "ab6562e45dd1c7aca623c919027908027d495f35fa56649c95699758f03986c0"
+      ],
+      "ss435-q41:answer": [
+        2625984,
+        46272,
+        "ac247e9dedfa35635c8338d77cd7a91b1cb29b2f2f03d36e6054ed7223250d63"
+      ],
+      "ss435-q42:prompt": [
+        2672256,
+        48960,
+        "ff79c79e2c64db6f332c3bfd1493e00973429e6f6621d5f02ab37fd4445bd66e"
+      ],
+      "ss435-q42:answer": [
+        2721216,
+        43392,
+        "16704bac19cd8ae0d94b588616f465eb40ed12a525e932f3a52f9ed20ad6ff72"
+      ],
+      "ss435-q43:prompt": [
+        2764608,
+        38592,
+        "0984354bd52351c02a740228fecbcd99a03bd7c76dcc53b63521684d078f729b"
+      ],
+      "ss435-q43:answer": [
+        2803200,
+        42048,
+        "fd5916691de135ec62893b3f55c02f3818ffc73c8f30c6dadefbc36366b37fd0"
+      ],
+      "ss435-q44:prompt": [
+        2845248,
+        51648,
+        "9d3c982249885769ebf4fa2286779ce416f40dded28ba48d33b37655930bed77"
+      ],
+      "ss435-q44:answer": [
+        2896896,
+        43584,
+        "ec96889fac05a42bb0e9f39ffb3634cd0d8c75230d98a55790b4bc1b092cf6c1"
+      ],
+      "ss435-q45:prompt": [
+        2940480,
+        46080,
+        "e177e27cad684556ce0e51a17705c5c061f5cd219076cdc56fe45de0a76d9d97"
+      ],
+      "ss435-q45:answer": [
+        2986560,
+        44928,
+        "0b08f8888756d11708d71f3ac6f59afce6490f4e7c4c45952a929f1c4c62c791"
+      ],
+      "ss435-q46:prompt": [
+        3031488,
+        50688,
+        "bac07ec5204415d9a0c5fef3583de8a26bfed6ca0953673399189b3bd12471ef"
+      ],
+      "ss435-q46:answer": [
+        3082176,
+        39360,
+        "2918927eaca9f6c99f685f4253caef4a170bccafee684d54273d5db247421eba"
+      ],
+      "ss435-q47:prompt": [
+        3121536,
+        34368,
+        "e844c0637a1b42954dad50ee46c245aa6cc90706c4306906c6e7945ca997e8fb"
+      ],
+      "ss435-q47:answer": [
+        3155904,
+        39360,
+        "b6abf00aac58b6334594b1ca9a17231409d30ac8b2d8478e654e6239b09013af"
+      ],
+      "ss435-q48:prompt": [
+        3195264,
+        39936,
+        "4a244d6a74d0bfda08f5dad2d73d8a456a885ad72e96e45c34666e18d531a32c"
+      ],
+      "ss435-q48:answer": [
+        3235200,
+        45312,
+        "f198c4c810d603ef56225fdcecd87db9138a51a801fb0e177c7c9629e92f15fd"
+      ],
+      "ss435-q49:prompt": [
+        3280512,
+        60096,
+        "ea5fde3f6d6b78a8254d9bdf5901b3eb57c3ee3e007f3baab9e3450f9ceb37db"
+      ],
+      "ss435-q49:answer": [
+        3340608,
+        43584,
+        "3de2114041c40c84485dc35fdcf2d53ab3df908ba2e9e9fa9b313d3c96aa063e"
+      ],
+      "ss435-q50:prompt": [
+        3384192,
+        37632,
+        "24fb515b6d1a9a9aafe14c404fe64347daa81bc41df063d75a0f1578b5caf603"
+      ],
+      "ss435-q50:answer": [
+        3421824,
+        42816,
+        "b993601d339a6930846c525606bb03433d4282bddae300560a02b28ae49ad9e3"
+      ]
+    }
+  }
+}

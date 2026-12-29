@@ -1,0 +1,1730 @@
+{
+  "id": "ss425",
+  "order": 425,
+  "slug": "on-the-understanding-that",
+  "title": "「on the understanding that …」交代雙方說好的條件",
+  "titleZh": "「on the understanding that …」交代雙方說好的條件",
+  "titleEn": "Using “on the understanding that …” to state an agreed condition",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss425-formula-01",
+      "formula": "Main clause + on the understanding that + clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss425-example-01",
+      "en": "We agreed to proceed on the understanding that the data would remain confidential.",
+      "zh": "我們同意繼續進行，雙方說好資料須保密。",
+      "highlight": "on the understanding that"
+    },
+    {
+      "id": "ss425-example-02",
+      "en": "You can borrow the tent on the understanding that you return it dry.",
+      "zh": "你可以借用帳篷，條件是歸還時帳篷必須乾爽。",
+      "highlight": "on the understanding that"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss425-benefit-01",
+      "zh": "借東西給別人時，可以先說出你准許對方做甚麼，再補上雙方說好的條件。第二個例句清楚交代了還帳篷時要注意的事。",
+      "en": "When lending something, give permission first and then add the agreed condition. The second example tells the borrower exactly what matters when returning the tent.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss425-benefit-02",
+      "zh": "記錄會議決定時，只寫「We agreed to proceed.」會漏掉保密要求。加上「on the understanding that …」，讀者便知道大家是在甚麼前提下同意繼續。",
+      "en": "In meeting notes, “We agreed to proceed” leaves out the requirement for confidentiality. Adding “on the understanding that …” records the basis on which everyone agreed to go ahead.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss425-benefit-03",
+      "zh": "回顧安排時，可以把當初說好的事與實際結果分開。例如說好對方會付款，並不代表對方已經付款。這個句型讓你先交代原來的協議。",
+      "en": "When looking back at an arrangement, distinguish the agreement from the outcome. An understanding that someone would pay leaves open whether payment was made. This pattern records the original agreement.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss425-rule-01",
+      "zh": "先寫同意、許可或安排，再寫完整的「on the understanding that」。這裏的 understanding 是名詞，前面用 on 和 the，後面用 that 引出主語和動詞。",
+      "en": "Give the agreement, permission or arrangement first. Then write “on the understanding that” in full. “Understanding” is a noun here. Put “on the” before it and follow “that” with a subject and verb.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss425-rule-02",
+      "zh": "本課把條件放在句末，通常不在 on 前加逗號。原句若以「Provided that …」開首，把原來的主句移到最前面，注意大小寫。",
+      "en": "Put the condition last, usually without a comma before “on”. For an opening “Provided that …” clause, move the original main clause to the front and check the capital letters.",
+      "examples": [
+        "Provided that you help afterwards, you can use the kitchen.",
+        "You can use the kitchen on the understanding that you help afterwards."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss425-rule-03",
+      "zh": "現在給予許可時，條件可以用現在式表示稍後要做的事。回顧過去的協議時，若原句用 would 表達當時預計要做的事，便保留 would。",
+      "en": "When giving permission now, a present form can express what must happen later. When reporting an earlier agreement, keep “would” if the original uses it for a later action.",
+      "examples": [
+        "I lent Dan my bike on the understanding that he would repair the light."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss425-rule-04",
+      "zh": "注意兩個分句的主語可以不同。借出單車的是 I，答應修理車燈的是 Dan，所以 that 後面用 he。若條件說明物件會受到怎樣的處理，就要保留被動式。",
+      "en": "The two clauses may have different subjects. “I” lent the bike and Dan agreed to fix the light, so use “he” after “that”. Keep the passive when the condition concerns what will happen to an object.",
+      "examples": [
+        "We accepted the gift on the understanding that it would be shared."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss425-rule-05",
+      "zh": "原句若用「only if」指出雙方說好的必要條件，改寫時要把兩個字一起換掉。若把 only 留在某個人或物件之前，就可能改變限制的對象。",
+      "en": "Where “only if” introduces an agreed requirement, replace both words. Leaving “only” before a person or object could change what the restriction applies to.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss425-rule-06",
+      "zh": "這個句型適用於雙方知悉的安排。若「If it rains, we will stay home.」只是在預測天氣對行程的影響，就沒有雙方說好的條件。",
+      "en": "Use this pattern for an arrangement understood by the people involved. “If it rains, we will stay home” may simply predict the effect of weather on a plan. In that case there is no agreed condition.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "假設每題所述的條件都是雙方說好的。先寫協議、許可或安排，再用「on the understanding that」接上條件。保留原意、人物、時態、否定詞及被動語態。",
+      "若有兩句，合併成一句。原句用「have / has permission to」表示獲准時，改用 can 加原形動詞。原句若用「The condition was that …」等字眼，直接接上 that 後面的內容。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Treat each condition as a term both sides have agreed to. State the agreement, permission or arrangement first. Use “on the understanding that” to add the condition. Keep the meaning, people, tenses, negatives and passive forms.",
+      "Combine two sentences into one. Replace “have / has permission to” with “can” and a base verb. For wording such as “The condition was that …”, use the content that follows “that”.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss425-q01",
+      "number": 1,
+      "prompt": "I agreed on condition that you would wait.",
+      "promptZh": "我同意了，條件是你要等候。",
+      "starter": "I",
+      "answer": "I agreed on the understanding that you would wait.",
+      "answerZh": "我同意了，條件是你要等候。",
+      "highlight": "I agreed on the understanding that you would wait.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q02",
+      "number": 2,
+      "prompt": "You can stay provided that you help.",
+      "promptZh": "只要你答應幫忙，就可以留下來。",
+      "starter": "You",
+      "answer": "You can stay on the understanding that you help.",
+      "answerZh": "你可以留下來，條件是你要幫忙。",
+      "highlight": "You can stay on the understanding that you help.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q03",
+      "number": 3,
+      "prompt": "We will play in the match only if he joins us.",
+      "promptZh": "他必須加入我們，我們才會參加比賽。",
+      "starter": "We",
+      "answer": "We will play in the match on the understanding that he joins us.",
+      "answerZh": "我們會參加比賽，條件是他要加入我們。",
+      "highlight": "We will play in the match on the understanding that he joins us.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q04",
+      "number": 4,
+      "prompt": "She joined us. The condition was that I would drive.",
+      "promptZh": "她跟我們同行。說好的條件是由我駕車。",
+      "starter": "She",
+      "answer": "She joined us on the understanding that I would drive.",
+      "answerZh": "她跟我們同行，說好由我駕車。",
+      "highlight": "She joined us on the understanding that I would drive.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q05",
+      "number": 5,
+      "prompt": "They agreed on condition that we would cook.",
+      "promptZh": "他們同意了，條件是由我們煮飯。",
+      "starter": "They",
+      "answer": "They agreed on the understanding that we would cook.",
+      "answerZh": "他們同意了，條件是由我們煮飯。",
+      "highlight": "They agreed on the understanding that we would cook.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q06",
+      "number": 6,
+      "prompt": "Provided that he takes turns, he can join.",
+      "promptZh": "只要他輪流玩，就可以加入。",
+      "starter": "He",
+      "answer": "He can join on the understanding that he takes turns.",
+      "answerZh": "他可以加入，條件是要跟大家輪流玩。",
+      "highlight": "He can join on the understanding that he takes turns.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q07",
+      "number": 7,
+      "prompt": "I accepted the deal with the agreement that they would pay.",
+      "promptZh": "我接受了這宗交易，雙方約定由他們付款。",
+      "starter": "I",
+      "answer": "I accepted the deal on the understanding that they would pay.",
+      "answerZh": "我接受了這宗交易，說好由他們付款。",
+      "highlight": "I accepted the deal on the understanding that they would pay.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q08",
+      "number": 8,
+      "prompt": "You may enter only if you keep quiet.",
+      "promptZh": "你必須保持安靜才可以進去。",
+      "starter": "You",
+      "answer": "You may enter on the understanding that you keep quiet.",
+      "answerZh": "你可以進去，條件是要保持安靜。",
+      "highlight": "You may enter on the understanding that you keep quiet.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q09",
+      "number": 9,
+      "prompt": "On what condition did we say yes? She would come.",
+      "promptZh": "我們在甚麼條件下答應？她要來。",
+      "starter": "We",
+      "answer": "We said yes on the understanding that she would come.",
+      "answerZh": "我們答應了，條件是她要來。",
+      "highlight": "We said yes on the understanding that she would come.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q10",
+      "number": 10,
+      "prompt": "Bill can play provided he wears boots.",
+      "promptZh": "只要比爾穿球靴，便可以參加比賽。",
+      "starter": "Bill",
+      "answer": "Bill can play on the understanding that he wears boots.",
+      "answerZh": "比爾可以參加比賽，條件是要穿球靴。",
+      "highlight": "Bill can play on the understanding that he wears boots.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q11",
+      "number": 11,
+      "prompt": "I took the job with the agreement that he would train me.",
+      "promptZh": "我接受這份工作時，雙方約定由他培訓我。",
+      "starter": "I",
+      "answer": "I took the job on the understanding that he would train me.",
+      "answerZh": "我接受了這份工作，說好由他培訓我。",
+      "highlight": "I took the job on the understanding that he would train me.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q12",
+      "number": 12,
+      "prompt": "You can use the hall on one condition. You sweep it afterwards.",
+      "promptZh": "你可以使用禮堂，只有一個條件。用完後要掃地。",
+      "starter": "You",
+      "answer": "You can use the hall on the understanding that you sweep it afterwards.",
+      "answerZh": "你可以用禮堂，條件是用完後要掃地。",
+      "highlight": "You can use the hall on the understanding that you sweep it afterwards.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q13",
+      "number": 13,
+      "prompt": "Provided they stop at six, they may practise here.",
+      "promptZh": "只要他們六時停止練習，就可以在這裏練習。",
+      "starter": "They",
+      "answer": "They may practise here on the understanding that they stop at six.",
+      "answerZh": "他們可以在這裏練習，條件是六時要停止。",
+      "highlight": "They may practise here on the understanding that they stop at six.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q14",
+      "number": 14,
+      "prompt": "My sister agreed to help on condition that I would wash up.",
+      "promptZh": "姐姐同意幫忙，說好由我洗碗。",
+      "starter": "My",
+      "answer": "My sister agreed to help on the understanding that I would wash up.",
+      "answerZh": "姐姐同意幫忙，說好由我洗碗。",
+      "highlight": "My sister agreed to help on the understanding that I would wash up.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss425-q15",
+      "number": 15,
+      "prompt": "We can take the car only if we fill the tank.",
+      "promptZh": "我們必須把油缸加滿才可以用車。",
+      "starter": "We",
+      "answer": "We can take the car on the understanding that we fill the tank.",
+      "answerZh": "我們可以用車，條件是要把油缸加滿。",
+      "highlight": "We can take the car on the understanding that we fill the tank.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q16",
+      "number": 16,
+      "prompt": "He joined us. The agreement was that we would share the work.",
+      "promptZh": "他加入了我們。大家說好分擔工作。",
+      "starter": "He",
+      "answer": "He joined us on the understanding that we would share the work.",
+      "answerZh": "他加入了我們，說好大家分擔工作。",
+      "highlight": "He joined us on the understanding that we would share the work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q17",
+      "number": 17,
+      "prompt": "The children have permission to keep the dog if they feed it.",
+      "promptZh": "孩子們獲准養小狗，條件是要餵牠。",
+      "starter": "The",
+      "answer": "The children can keep the dog on the understanding that they feed it.",
+      "answerZh": "孩子們可以養小狗，條件是要負責餵牠。",
+      "highlight": "The children can keep the dog on the understanding that they feed it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q18",
+      "number": 18,
+      "prompt": "She spoke to the reporter with the agreement that her name would be kept secret.",
+      "promptZh": "她接受記者訪問時，雙方約定不公開她的姓名。",
+      "starter": "She",
+      "answer": "She spoke to the reporter on the understanding that her name would be kept secret.",
+      "answerZh": "她接受記者訪問，說好不會公開她的姓名。",
+      "highlight": "She spoke to the reporter on the understanding that her name would be kept secret.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q19",
+      "number": 19,
+      "prompt": "On what condition may you use my oven? You clean it afterwards.",
+      "promptZh": "你在甚麼條件下可以用我的焗爐？用完後要清潔乾淨。",
+      "starter": "You",
+      "answer": "You may use my oven on the understanding that you clean it afterwards.",
+      "answerZh": "你可以用我的焗爐，條件是用完後要清潔乾淨。",
+      "highlight": "You may use my oven on the understanding that you clean it afterwards.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q20",
+      "number": 20,
+      "prompt": "The group can meet here provided that it pays the rent.",
+      "promptZh": "只要小組繳付租金，就可以在這裏聚會。",
+      "starter": "The",
+      "answer": "The group can meet here on the understanding that it pays the rent.",
+      "answerZh": "小組可以在這裏聚會，條件是要繳付租金。",
+      "highlight": "The group can meet here on the understanding that it pays the rent.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q21",
+      "number": 21,
+      "prompt": "We accepted the offer on one condition. They would deliver the goods.",
+      "promptZh": "我們接受了報價，有一個條件。對方要負責送貨。",
+      "starter": "We",
+      "answer": "We accepted the offer on the understanding that they would deliver the goods.",
+      "answerZh": "我們接受了報價，說好由對方送貨。",
+      "highlight": "We accepted the offer on the understanding that they would deliver the goods.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q22",
+      "number": 22,
+      "prompt": "The owner let us stay on condition that we would not smoke.",
+      "promptZh": "業主讓我們留下來，條件是我們不得吸煙。",
+      "starter": "The",
+      "answer": "The owner let us stay on the understanding that we would not smoke.",
+      "answerZh": "業主讓我們留下來，條件是我們不得吸煙。",
+      "highlight": "The owner let us stay on the understanding that we would not smoke.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q23",
+      "number": 23,
+      "prompt": "When I borrowed the book, it was understood that I would return it by Monday.",
+      "promptZh": "我借書時，雙方說好我會在星期一或之前還書。",
+      "starter": "I",
+      "answer": "I borrowed the book on the understanding that I would return it by Monday.",
+      "answerZh": "我借了那本書，說好在星期一或之前歸還。",
+      "highlight": "I borrowed the book on the understanding that I would return it by Monday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q24",
+      "number": 24,
+      "prompt": "Provided she calls home every evening, her parents will let her go.",
+      "promptZh": "只要她每晚打電話回家，父母就會讓她去。",
+      "starter": "Her",
+      "answer": "Her parents will let her go on the understanding that she calls home every evening.",
+      "answerZh": "父母會讓她去，條件是她每晚都要打電話回家。",
+      "highlight": "Her parents will let her go on the understanding that she calls home every evening.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q25",
+      "number": 25,
+      "prompt": "They took the job with the agreement that meals would be provided.",
+      "promptZh": "他們接受工作時，雙方約定會提供膳食。",
+      "starter": "They",
+      "answer": "They took the job on the understanding that meals would be provided.",
+      "answerZh": "他們接受了這份工作，說好會獲供膳食。",
+      "highlight": "They took the job on the understanding that meals would be provided.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q26",
+      "number": 26,
+      "prompt": "We have permission to paint a picture on the wall if we use washable paint.",
+      "promptZh": "我們獲准在牆上繪畫，條件是使用可清洗的顏料。",
+      "starter": "We",
+      "answer": "We can paint a picture on the wall on the understanding that we use washable paint.",
+      "answerZh": "我們可以在牆上繪畫，條件是使用可清洗的顏料。",
+      "highlight": "We can paint a picture on the wall on the understanding that we use washable paint.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q27",
+      "number": 27,
+      "prompt": "On what condition did he agree to sing? We would not record his voice.",
+      "promptZh": "他在甚麼條件下答應獻唱？我們不能把他的歌聲錄下來。",
+      "starter": "He",
+      "answer": "He agreed to sing on the understanding that we would not record his voice.",
+      "answerZh": "他答應獻唱，條件是我們不能把他的歌聲錄下來。",
+      "highlight": "He agreed to sing on the understanding that we would not record his voice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss425-q28",
+      "number": 28,
+      "prompt": "The pupils may leave early only if they finish the test.",
+      "promptZh": "學生必須完成測驗才可以提早離開。",
+      "starter": "The",
+      "answer": "The pupils may leave early on the understanding that they finish the test.",
+      "answerZh": "學生可以提早離開，條件是要完成測驗。",
+      "highlight": "The pupils may leave early on the understanding that they finish the test.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q29",
+      "number": 29,
+      "prompt": "My uncle lent me his van. The condition was that I would pay for the petrol.",
+      "promptZh": "叔父把客貨車借給我。條件是由我付汽油費。",
+      "starter": "My",
+      "answer": "My uncle lent me his van on the understanding that I would pay for the petrol.",
+      "answerZh": "叔父把客貨車借給我，說好由我付汽油費。",
+      "highlight": "My uncle lent me his van on the understanding that I would pay for the petrol.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q30",
+      "number": 30,
+      "prompt": "The coach agreed to stay on condition that we would practise twice a week.",
+      "promptZh": "教練答應留下來，條件是我們每星期要練習兩次。",
+      "starter": "The",
+      "answer": "The coach agreed to stay on the understanding that we would practise twice a week.",
+      "answerZh": "教練答應留下來，條件是我們每星期要練習兩次。",
+      "highlight": "The coach agreed to stay on the understanding that we would practise twice a week.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q31",
+      "number": 31,
+      "prompt": "Visitors may take photos provided they do not use a flash.",
+      "promptZh": "訪客只要不用閃光燈就可以拍照。",
+      "starter": "Visitors",
+      "answer": "Visitors may take photos on the understanding that they do not use a flash.",
+      "answerZh": "訪客可以拍照，條件是不得使用閃光燈。",
+      "highlight": "Visitors may take photos on the understanding that they do not use a flash.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q32",
+      "number": 32,
+      "prompt": "When we booked the room, it was understood that it would be ready by noon.",
+      "promptZh": "我們訂房時，雙方說好房間最遲會在中午準備好。",
+      "starter": "We",
+      "answer": "We booked the room on the understanding that it would be ready by noon.",
+      "answerZh": "我們預訂了房間，說好房間最遲要在中午準備好。",
+      "highlight": "We booked the room on the understanding that it would be ready by noon.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q33",
+      "number": 33,
+      "prompt": "Nora accepted the post on one condition. Her hours would not change.",
+      "promptZh": "諾拉接受這個職位有一個條件。她的工作時間不能改變。",
+      "starter": "Nora",
+      "answer": "Nora accepted the post on the understanding that her hours would not change.",
+      "answerZh": "諾拉接受了這個職位，說好工作時間不變。",
+      "highlight": "Nora accepted the post on the understanding that her hours would not change.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q34",
+      "number": 34,
+      "prompt": "The school lent us the hall with the agreement that our club would pay for repairs.",
+      "promptZh": "校方把禮堂借給我們時，雙方約定由本會支付維修費。",
+      "starter": "The",
+      "answer": "The school lent us the hall on the understanding that our club would pay for repairs.",
+      "answerZh": "校方把禮堂借給我們，說好由本會支付維修費。",
+      "highlight": "The school lent us the hall on the understanding that our club would pay for repairs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q35",
+      "number": 35,
+      "prompt": "You can take the camera home only if you bring it back tomorrow.",
+      "promptZh": "你必須答應明天把相機帶回來，才可以把它帶回家。",
+      "starter": "You",
+      "answer": "You can take the camera home on the understanding that you bring it back tomorrow.",
+      "answerZh": "你可以把相機帶回家，條件是明天要帶回來。",
+      "highlight": "You can take the camera home on the understanding that you bring it back tomorrow.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q36",
+      "number": 36,
+      "prompt": "On what condition did she donate the money? It would be used for books.",
+      "promptZh": "她在甚麼條件下捐出這筆款項？款項要用來購買書本。",
+      "starter": "She",
+      "answer": "She donated the money on the understanding that it would be used for books.",
+      "answerZh": "她捐了這筆款項，條件是用來購買書本。",
+      "highlight": "She donated the money on the understanding that it would be used for books.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q37",
+      "number": 37,
+      "prompt": "On condition that both families would have separate rooms, we agreed to share a flat.",
+      "promptZh": "在兩家人各有自己房間的條件下，我們同意同住一個單位。",
+      "starter": "We",
+      "answer": "We agreed to share a flat on the understanding that both families would have separate rooms.",
+      "answerZh": "我們同意同住一個單位，說好兩家人各有自己的房間。",
+      "highlight": "We agreed to share a flat on the understanding that both families would have separate rooms.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q38",
+      "number": 38,
+      "prompt": "The class has permission to visit the studio if everyone follows the artist's instructions.",
+      "promptZh": "全班獲准參觀畫室，條件是人人都要聽從畫家的指示。",
+      "starter": "The",
+      "answer": "The class can visit the studio on the understanding that everyone follows the artist's instructions.",
+      "answerZh": "全班可以參觀畫室，條件是人人都要聽從畫家的指示。",
+      "highlight": "The class can visit the studio on the understanding that everyone follows the artist's instructions.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q39",
+      "number": 39,
+      "prompt": "When he shared his photos, it was understood that they would not appear online.",
+      "promptZh": "他分享照片時，雙方說好照片不會在網上刊登。",
+      "starter": "He",
+      "answer": "He shared his photos on the understanding that they would not appear online.",
+      "answerZh": "他分享了自己的照片，說好照片不會在網上刊登。",
+      "highlight": "He shared his photos on the understanding that they would not appear online.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q40",
+      "number": 40,
+      "prompt": "I agreed to work late. The agreement was that they would arrange a taxi home.",
+      "promptZh": "我答應加班。雙方說好由他們安排的士送我回家。",
+      "starter": "I",
+      "answer": "I agreed to work late on the understanding that they would arrange a taxi home.",
+      "answerZh": "我答應加班，說好由他們安排的士送我回家。",
+      "highlight": "I agreed to work late on the understanding that they would arrange a taxi home.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss425-q41",
+      "number": 41,
+      "prompt": "The boys may play football here only if they stay away from the windows.",
+      "promptZh": "男孩們必須遠離窗戶才可以在這裏踢足球。",
+      "starter": "The",
+      "answer": "The boys may play football here on the understanding that they stay away from the windows.",
+      "answerZh": "男孩們可以在這裏踢足球，條件是要遠離窗戶。",
+      "highlight": "The boys may play football here on the understanding that they stay away from the windows.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss425-q42",
+      "number": 42,
+      "prompt": "On what condition did the director agree to shorten the play? None of the songs would be removed.",
+      "promptZh": "導演在甚麼條件下同意縮短演出時間？任何一首歌都不能刪去。",
+      "starter": "The",
+      "answer": "The director agreed to shorten the play on the understanding that none of the songs would be removed.",
+      "answerZh": "導演同意縮短演出時間，條件是所有歌曲都要保留。",
+      "highlight": "The director agreed to shorten the play on the understanding that none of the songs would be removed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss425-q43",
+      "number": 43,
+      "prompt": "Provided that you save your work on your own drive, you can use the school laptops.",
+      "promptZh": "只要把功課儲存在自己的儲存裝置上，你就可以使用學校的手提電腦。",
+      "starter": "You",
+      "answer": "You can use the school laptops on the understanding that you save your work on your own drive.",
+      "answerZh": "你可以使用學校的手提電腦，條件是要把功課儲存在自己的儲存裝置上。",
+      "highlight": "You can use the school laptops on the understanding that you save your work on your own drive.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss425-q44",
+      "number": 44,
+      "prompt": "The shop took back the shoes with the agreement that I would take a voucher instead of cash.",
+      "promptZh": "店方收回那雙鞋時，雙方約定我會接受禮券代替現金退款。",
+      "starter": "The",
+      "answer": "The shop took back the shoes on the understanding that I would take a voucher instead of cash.",
+      "answerZh": "店方收回那雙鞋，說好我會接受禮券代替現金退款。",
+      "highlight": "The shop took back the shoes on the understanding that I would take a voucher instead of cash.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss425-q45",
+      "number": 45,
+      "prompt": "When they joined the car pool, it was understood that each parent would drive once a week.",
+      "promptZh": "他們參加共乘計劃時，大家說好每位家長每星期駕車接送一次。",
+      "starter": "They",
+      "answer": "They joined the car pool on the understanding that each parent would drive once a week.",
+      "answerZh": "他們參加了共乘計劃，說好每位家長每星期駕車接送一次。",
+      "highlight": "They joined the car pool on the understanding that each parent would drive once a week.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss425-q46",
+      "number": 46,
+      "prompt": "The museum lent the painting on condition that it would be returned before the summer exhibition.",
+      "promptZh": "博物館借出了那幅畫，條件是借用的一方須在夏季展覽前歸還。",
+      "starter": "The",
+      "answer": "The museum lent the painting on the understanding that it would be returned before the summer exhibition.",
+      "answerZh": "博物館借出了那幅畫，條件是借用的一方須在夏季展覽前歸還。",
+      "highlight": "The museum lent the painting on the understanding that it would be returned before the summer exhibition.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss425-q47",
+      "number": 47,
+      "prompt": "We have permission to grow vegetables here if we share the harvest with our neighbours.",
+      "promptZh": "我們獲准在這裏種菜，條件是要和街坊分享收成。",
+      "starter": "We",
+      "answer": "We can grow vegetables here on the understanding that we share the harvest with our neighbours.",
+      "answerZh": "我們可以在這裏種菜，條件是要把收成分給街坊。",
+      "highlight": "We can grow vegetables here on the understanding that we share the harvest with our neighbours.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss425-q48",
+      "number": 48,
+      "prompt": "The band agreed to play for free. The condition was that the organiser would cover their travel costs.",
+      "promptZh": "樂隊答應免費演出。條件是由主辦單位支付他們的交通費。",
+      "starter": "The",
+      "answer": "The band agreed to play for free on the understanding that the organiser would cover their travel costs.",
+      "answerZh": "樂隊答應免費演出，說好由主辦單位支付他們的交通費。",
+      "highlight": "The band agreed to play for free on the understanding that the organiser would cover their travel costs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss425-q49",
+      "number": 49,
+      "prompt": "She agreed to run the course on one condition. Students who needed help could attend for free.",
+      "promptZh": "她答應開辦課程有一個條件。有需要的學生可以免費上課。",
+      "starter": "She",
+      "answer": "She agreed to run the course on the understanding that students who needed help could attend for free.",
+      "answerZh": "她同意開辦課程，條件是有需要的學生可以免費上課。",
+      "highlight": "She agreed to run the course on the understanding that students who needed help could attend for free.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss425-q50",
+      "number": 50,
+      "prompt": "When we invited both families, it was understood that each guest would bring a dish to share.",
+      "promptZh": "我們邀請兩家人時，大家說好每位客人都帶一道菜來分享。",
+      "starter": "We",
+      "answer": "We invited both families on the understanding that each guest would bring a dish to share.",
+      "answerZh": "我們邀請了兩家人，說好每位客人都會帶一道菜來分享。",
+      "highlight": "We invited both families on the understanding that each guest would bring a dish to share.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Main clause + on the understanding that + clause.",
+  "example": "We agreed to proceed on the understanding that the data would remain confidential.",
+  "exampleZh": "我們同意繼續進行，雙方說好資料須保密。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss425.pdf",
+    "briefPage": 80,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "d01462151337b851e9bf25050fa98c234b0a8bde688b043abd34b4496fcc07a3",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss425.953b1a92ba436e998813b11d03afe733.bin",
+    "bytes": 3698304,
+    "sha256": "953b1a92ba436e998813b11d03afe7339fbe95da570c604d71480c7849e17f62",
+    "ranges": {
+      "ss425-example-01": [
+        0,
+        42432,
+        "af228c520927e92a5663d0d3b23a770ed48ce9e97b3983e6ec1cadd5fca78f92"
+      ],
+      "ss425-example-02": [
+        42432,
+        35904,
+        "d498dbd1c097f1c87fa6debd7c17a790a3cb745cc56d2daafdd7c6fae9cc9583"
+      ],
+      "ss425-q01:prompt": [
+        78336,
+        24384,
+        "1564937d51f9a4942573a437ae7777cf179c527d1176beabddb5cf228e05be3c"
+      ],
+      "ss425-q01:answer": [
+        102720,
+        27072,
+        "6323843026d6b6d2e8c3c18f1b3e4bcd00c4976ae0a6be1e1ff8bc9023a72b30"
+      ],
+      "ss425-q02:prompt": [
+        129792,
+        21312,
+        "6d0a0c69995679d44cc2de06a0aa18b4db089ff1e61d4e26dabff19fb720ef8c"
+      ],
+      "ss425-q02:answer": [
+        151104,
+        25152,
+        "b43d8f0e247a2da708843fb37b95f4927906ff90acf96f363ebe44d640c658a9"
+      ],
+      "ss425-q03:prompt": [
+        176256,
+        26112,
+        "30964e938a5066e3fc68a2e96f565a0047ce10f811c69ec6550cfafa3a58b259"
+      ],
+      "ss425-q03:answer": [
+        202368,
+        32832,
+        "c8a9f2f35bf7f7044557caf80e8c025c637f6b4ed37d00d24180fbe1c9ecb707"
+      ],
+      "ss425-q04:prompt": [
+        235200,
+        29952,
+        "ed7a98cc7bd30783ad7ca21640eeed846025faa9a64be665f92205d5723eb013"
+      ],
+      "ss425-q04:answer": [
+        265152,
+        29376,
+        "448b6670a9733d3f98e0dc41f08f9a478910dacd1707169e945e4e3dca35d642"
+      ],
+      "ss425-q05:prompt": [
+        294528,
+        24192,
+        "58e25501c04de72657756ef2cc5f2d95fb2e70f09f4b133d53ff90603a5bdca1"
+      ],
+      "ss425-q05:answer": [
+        318720,
+        27648,
+        "81f881584766e3b546ee2411467c1d66f1fb2962dbbc496121df180ea5b6223a"
+      ],
+      "ss425-q06:prompt": [
+        346368,
+        26112,
+        "13328bdf12f89e1b48148b40653b583fcaf57c7fb775c2b425b37a442f98de0b"
+      ],
+      "ss425-q06:answer": [
+        372480,
+        28992,
+        "6f8b247577c6948460e770eaf09ce116efeffdfafe557d2ddc24d75e99578268"
+      ],
+      "ss425-q07:prompt": [
+        401472,
+        29376,
+        "e90740eb1e9af26da768a5a99d2cb42939dadacf20ea3020ea5fdec2b742ac6c"
+      ],
+      "ss425-q07:answer": [
+        430848,
+        31488,
+        "5bbf922995a3527cd94eb678bb6a55af1f89db386eb466e7c6f91b9e127435e4"
+      ],
+      "ss425-q08:prompt": [
+        462336,
+        23616,
+        "85f170c5c10a7e8f05c22d08336dcbe3006e304d09dfe27fba51bfafcc1b7c61"
+      ],
+      "ss425-q08:answer": [
+        485952,
+        29760,
+        "f0622a6eea0efab62736adef33c668f65dbf849fb498587a0852d3e12ee76e00"
+      ],
+      "ss425-q09:prompt": [
+        515712,
+        28800,
+        "66592710bffef20cd2a7e8a50fd6b79d110b9ffa31554ff7ac9019e81046842b"
+      ],
+      "ss425-q09:answer": [
+        544512,
+        27648,
+        "5eb505d71cc8bfe8b0b7a3e8b000d3254563fdeb34ade339d313d98827703d3e"
+      ],
+      "ss425-q10:prompt": [
+        572160,
+        24576,
+        "5b2fd6e3f7192896098a71fa89f771cb118acf026c1b9e7c448b66b75e8cc057"
+      ],
+      "ss425-q10:answer": [
+        596736,
+        28992,
+        "8d9b9dfe72900ee5df6dabcf86d0ba106587de18a05c7fac6e20c6a5b572c171"
+      ],
+      "ss425-q11:prompt": [
+        625728,
+        28992,
+        "fff61f62f2ff70af9d27a9ee904f1b0861eacbea6642f796596c91ec8b9f5b3b"
+      ],
+      "ss425-q11:answer": [
+        654720,
+        30912,
+        "8310ad9e338426928e78f9afae8d6e504a048c34de116e392ef4cb8a5ee479c0"
+      ],
+      "ss425-q12:prompt": [
+        685632,
+        33216,
+        "3c2fc02bc1bab07426e0a9feeb6fb5946d6718e75652c391b9a21c8cbd85009d"
+      ],
+      "ss425-q12:answer": [
+        718848,
+        34560,
+        "68c9823640abfeef02c241d27e0151c73d941777d36a17138017deccf0d5fc34"
+      ],
+      "ss425-q13:prompt": [
+        753408,
+        28416,
+        "66305aaec55d9b3e282018c7477b849a5d5a74585b06c0e696125e7eaf465214"
+      ],
+      "ss425-q13:answer": [
+        781824,
+        34176,
+        "ecc6f9700927fe249d9e3e2feab932f440ac62c3b82f2b78f5cca37f2e5602fe"
+      ],
+      "ss425-q14:prompt": [
+        816000,
+        33024,
+        "c8acefc1ba230fc21ff6f62c7f0623ff94d55763630a2e79c591a858de5ae241"
+      ],
+      "ss425-q14:answer": [
+        849024,
+        35904,
+        "18ba41cbc183fce385b0f6ec668fd2ef6225acb7b359e397bc874368fc625dc8"
+      ],
+      "ss425-q15:prompt": [
+        884928,
+        26688,
+        "6f2dbcb9b226f3b2c064a85ff0b783018dec89b7c9d048e2e85df3d92fc2b225"
+      ],
+      "ss425-q15:answer": [
+        911616,
+        32448,
+        "c53a765064c098ec3a6cb3b4be240578124ceda5adf36a55b11e7c39b3fd9f52"
+      ],
+      "ss425-q16:prompt": [
+        944064,
+        32064,
+        "380d40864ba87f30e6955ae5fa7c08a4cdcdf5600dac6e41aa085790bfb4d210"
+      ],
+      "ss425-q16:answer": [
+        976128,
+        31104,
+        "bf602bc8aa86b1b54a6b6edcf4e4276cb1fb90e79d9ffd5c11507e9c918118c5"
+      ],
+      "ss425-q17:prompt": [
+        1007232,
+        31104,
+        "c44c70bcd246459dab5353c55e33c854a4a132151cafa81b53809cc97de1c2d2"
+      ],
+      "ss425-q17:answer": [
+        1038336,
+        34560,
+        "a7f5f2b5f8e371735b1a8f08b4160cdf638a0431228cb68329d725763210db79"
+      ],
+      "ss425-q18:prompt": [
+        1072896,
+        39360,
+        "33d1ccc2396fb3cb0bfda393db7f2ec673bbec45bd086ee42cd18acadbe49a5e"
+      ],
+      "ss425-q18:answer": [
+        1112256,
+        40704,
+        "39b628bfa794296a98b8687e714f46a763d9b9082b4eae3333208168bb9bf181"
+      ],
+      "ss425-q19:prompt": [
+        1152960,
+        33984,
+        "0fc4b65e7fbfc55b57808e6bf23d9b5b54bd51793d2dbd6df123d55f0081061d"
+      ],
+      "ss425-q19:answer": [
+        1186944,
+        35328,
+        "19f24ac8b515c7c317a3677d195630762cefc8814ff2643738fe2b44a2c10801"
+      ],
+      "ss425-q20:prompt": [
+        1222272,
+        29376,
+        "ba932c6ecb86ff814d9179876deb1079298815c07190f31445459748764a5dd8"
+      ],
+      "ss425-q20:answer": [
+        1251648,
+        33024,
+        "ddc75fa880eed4456f89ef57cac7b88ea9df01169628f5e81b307e18c6ce2f41"
+      ],
+      "ss425-q21:prompt": [
+        1284672,
+        37248,
+        "71bd68de50faf8496acca602aeab1ca7169131cf507e896d191cefa4a35aea2b"
+      ],
+      "ss425-q21:answer": [
+        1321920,
+        37632,
+        "99e8266758b4cc5a7a00dc5c904d62a0bf5008f64ef260512eba060a41c32442"
+      ],
+      "ss425-q22:prompt": [
+        1359552,
+        30912,
+        "e41b85b3561c3b19e5d80de08a77978056d8e956e96bd25c16a0c06a37fab9ca"
+      ],
+      "ss425-q22:answer": [
+        1390464,
+        32448,
+        "f0377d30b8be55dcb71de1f12d1091c299459e660324752fd3a876f7784c60c9"
+      ],
+      "ss425-q23:prompt": [
+        1422912,
+        38592,
+        "ed6bd681a7c7d7aee0affe707198b949bc9fc42de181998a479e242e5b4ac397"
+      ],
+      "ss425-q23:answer": [
+        1461504,
+        38016,
+        "9184402031f60a08136443e42cefec2cd11aaa04c84ba98bdd6003106bb2bfe5"
+      ],
+      "ss425-q24:prompt": [
+        1499520,
+        35904,
+        "634f0769467ca2f79309f9c3e383674f05622322c05727a5513ecf387dcf9b48"
+      ],
+      "ss425-q24:answer": [
+        1535424,
+        40128,
+        "8edc6fbd64b93bc54a5a5d5385f87ba03347357f731952ecfd943b0fbe0e74dc"
+      ],
+      "ss425-q25:prompt": [
+        1575552,
+        33216,
+        "2230346e0376e3ecc491cd333ae6bf5ac2fdaa361cb69079943f19429a54842f"
+      ],
+      "ss425-q25:answer": [
+        1608768,
+        35520,
+        "a6c21246a81bf92f120d54302b0eda9934fb47bda906e4b11c231451ec373cc4"
+      ],
+      "ss425-q26:prompt": [
+        1644288,
+        37632,
+        "e70fad5d8cd9d6523f78caf3aeacb1457a8ff0c7e21c9b0606f8274920fd27e7"
+      ],
+      "ss425-q26:answer": [
+        1681920,
+        42432,
+        "b1756f788d2c365cc7c7bf1447c7d3a66ccdc268858845c56bc1d2e985c8dfee"
+      ],
+      "ss425-q27:prompt": [
+        1724352,
+        36288,
+        "c8159b799a17a7e0bbf3aa9eb1cea29509f13cdb1e64b5bb34074d87d9baf52f"
+      ],
+      "ss425-q27:answer": [
+        1760640,
+        37440,
+        "c5e30f171502c64b561aea57d3ebc4783d2bc3070b8bf9f6fcf02686696b8edc"
+      ],
+      "ss425-q28:prompt": [
+        1798080,
+        29760,
+        "b8c622c4cb16b210e5f64123e1c14daefe43f7a08aa5907b18389dcf832058f8"
+      ],
+      "ss425-q28:answer": [
+        1827840,
+        36096,
+        "8a9c8c869ca648a2701064d6894a721d49fb3cb54f9dcdec88e3c64b4009dcfb"
+      ],
+      "ss425-q29:prompt": [
+        1863936,
+        39552,
+        "65bea390c5ca497a613f9a21a02f20d03ace8cc581d3232e2f2fba107e7ab274"
+      ],
+      "ss425-q29:answer": [
+        1903488,
+        40320,
+        "ae4013b9ae4410b0f2117ccecf6c11912b560d60af79e98fa3301acae224b096"
+      ],
+      "ss425-q30:prompt": [
+        1943808,
+        38016,
+        "a19f337e5283abf53478a84df1a45a844c51510667f5101b97c2e26e127def1e"
+      ],
+      "ss425-q30:answer": [
+        1981824,
+        38976,
+        "1dafbe653c798d43ced9e3300196e27feaa9a5edeacfcaac231878731b3f62fb"
+      ],
+      "ss425-q31:prompt": [
+        2020800,
+        33600,
+        "a84814268f163a14374603ec83f364acbf041ee9dd2d80139d7a05bb586cefdf"
+      ],
+      "ss425-q31:answer": [
+        2054400,
+        38976,
+        "be91b26975a787c3e122e1eef99ccf97d3c58e126743478f3d43f63042b59df9"
+      ],
+      "ss425-q32:prompt": [
+        2093376,
+        33984,
+        "a338f81e81a3ececad9c393de7d65aae00e9c5b87d6c6de880b8ec3f103d5588"
+      ],
+      "ss425-q32:answer": [
+        2127360,
+        34560,
+        "51bc5332b0b4ecbc4f92ef12aee8046e1ff240395684f291e2ac089b61e738d6"
+      ],
+      "ss425-q33:prompt": [
+        2161920,
+        39744,
+        "a09886d930d14eef6a798ca08162211f08373c5106c31d6591fd47b4f1054a07"
+      ],
+      "ss425-q33:answer": [
+        2201664,
+        39936,
+        "7b963dd0f1a586957ffef493d7b01fb1bfe4e90e8ad173130e1fb15e0498a897"
+      ],
+      "ss425-q34:prompt": [
+        2241600,
+        37632,
+        "2200a752f74396fa0b82df641db087bcb2490ab24bf76d21327b1580537f1030"
+      ],
+      "ss425-q34:answer": [
+        2279232,
+        40704,
+        "cf50deaf5ba571de98ae668cafa826a0f82f4c8179db8851e677586353bca8c5"
+      ],
+      "ss425-q35:prompt": [
+        2319936,
+        32448,
+        "785ef461fbf381f1ecfa7078deb265cf217c71d1cdfceb19a08a01593d665e1e"
+      ],
+      "ss425-q35:answer": [
+        2352384,
+        37056,
+        "a60296fd4ac8cf4d785679729b5ff0eed66abd780e048b034676074127e0657d"
+      ],
+      "ss425-q36:prompt": [
+        2389440,
+        37248,
+        "0096ac652ebc3437775bfdcbc13d5338164129f2b3d5009afd74cb64a1d1034d"
+      ],
+      "ss425-q36:answer": [
+        2426688,
+        38016,
+        "655613f67aa159edc3e1d7faf539b1e1dab549af1b5af592e0df837749ac33ad"
+      ],
+      "ss425-q37:prompt": [
+        2464704,
+        43392,
+        "22856ca528bb9300743f90337d794051787aac0c544bdd1f8fdf74de4ba0926a"
+      ],
+      "ss425-q37:answer": [
+        2508096,
+        43392,
+        "ecd192a95c8741f92eae1d333e0d8cae3870e921c63ad69674e828fefc58a922"
+      ],
+      "ss425-q38:prompt": [
+        2551488,
+        45312,
+        "7a927c1d91326d680adc235e15d8747a6384fa9e3fa0e7c0248c22d436733b53"
+      ],
+      "ss425-q38:answer": [
+        2596800,
+        48960,
+        "93208a94a95cf6be3cb56739723951d971c2896808d037c13c8b9360ebe56f5d"
+      ],
+      "ss425-q39:prompt": [
+        2645760,
+        38592,
+        "b0b719d05d9da141b75d172eead4d7b97364567036417bdcfe5274c3e628a50e"
+      ],
+      "ss425-q39:answer": [
+        2684352,
+        37248,
+        "9775c6649ccf35644f99323e473efd693c9eb0e9f70b82a0c1bc908d8adb084e"
+      ],
+      "ss425-q40:prompt": [
+        2721600,
+        41472,
+        "ae93a2a5a0c7b64d00757ec23ee2eb760dc699ece61c8d51a9f727d970e00df8"
+      ],
+      "ss425-q40:answer": [
+        2763072,
+        39936,
+        "3a01743ef152580fa421d874af4675e7d38d7141ca3422ce911eefd2d9645fe0"
+      ],
+      "ss425-q41:prompt": [
+        2803008,
+        36864,
+        "956250707913026213aa5041e2d93dfce45ff4fb665219f90f5356fdb9be6a2f"
+      ],
+      "ss425-q41:answer": [
+        2839872,
+        42624,
+        "9998dc4c1ed45cb3ee9f08a6b7f35f969571a785d3cdd0a16e8a02f745b79c55"
+      ],
+      "ss425-q42:prompt": [
+        2882496,
+        46656,
+        "a2150573bb2ca8f85e6c6319762e5d66fa9017cbfe208afd05d35a560cf56943"
+      ],
+      "ss425-q42:answer": [
+        2929152,
+        46272,
+        "a6a4f0d9d1aae52c4b54871f3461b0ce199481cbf3a61f827d811342e72ac0e5"
+      ],
+      "ss425-q43:prompt": [
+        2975424,
+        41472,
+        "095ab56a7bdc0dd7543ba836b4ac05f46f175742c8c1dcaec36f49d98daee6c3"
+      ],
+      "ss425-q43:answer": [
+        3016896,
+        43776,
+        "42a08961e97b6350ea9f9cfd19ea39a7e1dcfb540df151db3f7d56552a91a4ab"
+      ],
+      "ss425-q44:prompt": [
+        3060672,
+        42624,
+        "bbb3ff292a0c2e8342c1165160f6a285ecc7a4e09e2fa8955b3a4677025a9490"
+      ],
+      "ss425-q44:answer": [
+        3103296,
+        44160,
+        "2fc160177e46dc5f36718c722ff82875b0935cb45ab0edd3b68cbce8a15eb4ea"
+      ],
+      "ss425-q45:prompt": [
+        3147456,
+        43008,
+        "2516a4bce44679e9d65317c221dcfbbcfc0731d8ba4aa8e13e8d9b51e38a6c3a"
+      ],
+      "ss425-q45:answer": [
+        3190464,
+        42048,
+        "432a81b38be92e1c2ca78989c7786e6d80fdf1882de957fc52ea203088b51a65"
+      ],
+      "ss425-q46:prompt": [
+        3232512,
+        46272,
+        "9da877455cc679ecd3c4ae8ae04c2fcfe1334974c37d30d046cd19e2d9feebe4"
+      ],
+      "ss425-q46:answer": [
+        3278784,
+        49344,
+        "a078d6585d40f7aea3c0065d08f495e1e3a52d2d37a20609c848d1c39e010d47"
+      ],
+      "ss425-q47:prompt": [
+        3328128,
+        41856,
+        "f0fe27d20cec1db548ba2cd8cd28b03866de616b691316fdc9ebd006b8783141"
+      ],
+      "ss425-q47:answer": [
+        3369984,
+        44544,
+        "100c6315719c8adf1e44abdea632de1140bbb36bebe70ed5fce76683e01778b9"
+      ],
+      "ss425-q48:prompt": [
+        3414528,
+        50304,
+        "5fb6dd1630c32319b3e8a6e454613122b98f968016b64a2c09b7c9e5f7c80a36"
+      ],
+      "ss425-q48:answer": [
+        3464832,
+        49728,
+        "6486c13121a972f6941a404d69d5ae03bea3a84f55302370b617670846597f28"
+      ],
+      "ss425-q49:prompt": [
+        3514560,
+        46464,
+        "44b7aa46a17efdcbdecb9d2d31ca2a886593439baf3b891994d08f015bd0e81b"
+      ],
+      "ss425-q49:answer": [
+        3561024,
+        48576,
+        "5eb3192afd4de67b08a42df60526c2b320a087f7a902c6802509d6c2c4d37264"
+      ],
+      "ss425-q50:prompt": [
+        3609600,
+        45120,
+        "30e17916e9d94b31f191e337530b60a0dca8bd7fee10ef219a2d36f222e7516d"
+      ],
+      "ss425-q50:answer": [
+        3654720,
+        43584,
+        "3951c499815e5b4c1dbb5035de80af05a036e5b4bb688874f7ffe98248b10981"
+      ]
+    }
+  }
+}

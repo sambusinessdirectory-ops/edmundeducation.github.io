@@ -1,0 +1,1746 @@
+{
+  "id": "ss429",
+  "order": 429,
+  "slug": "in-theory-in-practice",
+  "title": "「In theory」和「In practice」對比理論和實際情況",
+  "titleZh": "「In theory」和「In practice」對比理論和實際情況",
+  "titleEn": "Comparing expectations and actual results with “In theory” and “In practice”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss429-formula-01",
+      "formula": "In theory, + clause. In practice, + contrasting clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss429-example-01",
+      "en": "In theory, the system rewards effort. In practice, it rewards visibility.",
+      "zh": "理論上，這套制度獎勵工作勤奮的人。實際上，得到獎勵的卻是較受人注意的人。",
+      "highlight": "In theory, the system rewards effort. In practice, it rewards visibility."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss429-benefit-01",
+      "zh": "評估制度時，可以先交代設計的原意，再問實行時究竟獎勵了誰。例句讓讀者看到努力工作和受到別人注意是兩回事。",
+      "en": "When assessing a system, give the idea behind it and then ask who actually benefits. The example distinguishes making an effort from attracting attention.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss429-benefit-02",
+      "zh": "解釋新工具的效果時，可以指出理論上節省了甚麼，實際使用時又遇到甚麼困難。讀者能從兩句看出工具為何未必帶來預期的好處。",
+      "en": "When describing a new tool, state what it should save and the difficulty users encounter. Readers can see why it may fall short of the expected benefit.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss429-benefit-03",
+      "zh": "比較預計和實際所需的時間時，把兩個數字放在相應的句子裏，便容易看出差距。例如「In theory, it takes ten minutes. In practice, it takes half an hour.」",
+      "en": "Put predicted and actual times in matching sentences to show the size of the gap. “In theory, it takes ten minutes. In practice, it takes half an hour.”",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss429-benefit-04",
+      "zh": "實際結果也可以比預期好。例如「In theory, the steps are hard to learn. In practice, we learnt them in minutes.」先指出預計的難處，再交代大家很快就學會舞步，便能寫出意料之外的成功。",
+      "en": "Results can also exceed expectations. “In theory, the steps are hard to learn. In practice, we learnt them in minutes.” In a story about learning a dance, this pair shows the expected difficulty and the unexpected success.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss429-rule-01",
+      "zh": "第一句以「In theory」開首，寫出根據原理或構想應有的情況。第二句用「In practice」交代實行時的發現。兩個短語後都要加逗號，兩句各有主語和動詞。",
+      "en": "Start with “In theory” for what the idea predicts. Use “In practice” for what happens when it is put to use. Add a comma after each opening and give each sentence a subject and a verb.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss429-rule-02",
+      "zh": "這裏的 theory 和 practice 前面都不用 the。英式英文中，這裏的 practice 是名詞，結尾用 ce。表示「練習」的動詞才寫作 practise。",
+      "en": "Use no article before “theory” or “practice” in this pair. In British English the noun “practice” ends in “ce”. The verb meaning to train or rehearse is “practise”.",
+      "examples": [
+        "In theory, we have an hour to practise. In practice, we have twenty minutes."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss429-rule-03",
+      "zh": "原句以「The idea is that」或「The theory is that」開始時，把 that 後的內容放在第一句。第二部分如有「in actual use」或「in reality」，就用「In practice」代替。",
+      "en": "For “The idea is that” or “The theory is that”, put the content after “that” in the first sentence. Replace a marker such as “in actual use” or “in reality” in the second part with “In practice”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss429-rule-04",
+      "zh": "原句若有 should、can 或 might，保留原來的語氣。「應該可以」和「一定可以」意思不同。第二句如有 often、only 或 not，也不要省去。",
+      "en": "Preserve “should”, “can” or “might” where used. An expected result is different from a guaranteed one. Keep words such as “often”, “only” and “not” in the second sentence.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss429-rule-05",
+      "zh": "遇到 but、yet 或 although 時，先辨認哪一點是理論，哪一點是實際情況。改成兩句後不用再寫連接詞。如原句先說實際情況，調換次序後要先寫名詞，再用代名詞。",
+      "en": "With “but”, “yet” or “although”, identify the prediction and the actual result. Leave out the link when writing two sentences. If you reverse the order, use a noun before a pronoun referring back to it.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss429-rule-06",
+      "zh": "遇到問答時，把問題提到的主語放回第一句。若原句用 do 代替前面提過的動作，第二句可保留 do。若原句只省去了重複的主語，便用適當的代名詞補回，讓第二句意思完整。",
+      "en": "With a question and reply, restore the subject from the question in the first sentence. Retain “do” when it stands for a previous action. If the source simply leaves out a repeated subject, supply an appropriate pronoun to make the second sentence complete.",
+      "examples": [
+        "In principle, the lift saves time but actually causes delays.",
+        "In theory, the lift saves time. In practice, it causes delays."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss429-rule-07",
+      "zh": "比較「On paper」和「In theory」。前者着重書面規定或正式安排，本課着重構想的預期效果。「Technically」和「Functionally」則用來對比正式分類和實際功能。",
+      "en": "“On paper” often refers to a written rule or official arrangement. “In theory” focuses here on the expected effect of an idea. “Technically” and “Functionally” contrast a formal classification with an actual function.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題改寫成兩句。先以「In theory」寫出理論上應有的情況，再以「In practice」寫出實際結果。兩個短語後都要加逗號。",
+      "保留原來的動詞、時態、語氣、數字和限制。以新句首代替原來表示理論、實際情況和轉折的用語，第二句如缺主語便補回代名詞，問答題則用問題中的主語代替答句開首的 it。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as two sentences. Use “In theory” for the expected situation and “In practice” for the actual result. Add a comma after each opening.",
+      "Keep the verbs, tenses, force, figures and restrictions. Replace the original expressions of theory, reality and contrast with the two openings. Supply a missing subject in the second sentence with a pronoun. In a reply beginning with “it”, use the subject from the question instead.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss429-q01",
+      "number": 1,
+      "prompt": "In principle, the plan works. In reality, it fails.",
+      "promptZh": "原則上，計劃可行。現實中，計劃卻行不通。",
+      "starter": "In",
+      "answer": "In theory, the plan works. In practice, it fails.",
+      "answerZh": "理論上，計劃可行。實際上，計劃卻行不通。",
+      "highlight": "In theory, the plan works. In practice, it fails.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q02",
+      "number": 2,
+      "prompt": "The idea is that we share, but Joe actually gets everything.",
+      "promptZh": "原意是大家一起分享，但實際上所有東西都落在阿祖手上。",
+      "starter": "In",
+      "answer": "In theory, we share. In practice, Joe gets everything.",
+      "answerZh": "理論上，我們一起分享。實際上，所有東西都落在阿祖手上。",
+      "highlight": "In theory, we share. In practice, Joe gets everything.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q03",
+      "number": 3,
+      "prompt": "The app should help, but it actually crashes.",
+      "promptZh": "這個應用程式應該有幫助，但實際上卻會突然關閉。",
+      "starter": "In",
+      "answer": "In theory, the app should help. In practice, it crashes.",
+      "answerZh": "理論上，這個應用程式應該有幫助。實際上，它卻會突然關閉。",
+      "highlight": "In theory, the app should help. In practice, it crashes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q04",
+      "number": 4,
+      "prompt": "The theory is that they rest on Sundays. In reality, they train.",
+      "promptZh": "按原來的構想，他們會在星期日休息。實際上，他們卻練習。",
+      "starter": "In",
+      "answer": "In theory, they rest on Sundays. In practice, they train.",
+      "answerZh": "理論上，他們星期日休息。實際上，他們卻練習。",
+      "highlight": "In theory, they rest on Sundays. In practice, they train.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q05",
+      "number": 5,
+      "prompt": "In principle, the game is easy, but in reality it is hard.",
+      "promptZh": "原則上，這個遊戲很容易，但實際上卻很難。",
+      "starter": "In",
+      "answer": "In theory, the game is easy. In practice, it is hard.",
+      "answerZh": "理論上，這個遊戲很容易。實際上，它卻很難。",
+      "highlight": "In theory, the game is easy. In practice, it is hard.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q06",
+      "number": 6,
+      "prompt": "Theoretically, we save time. In reality, we wait.",
+      "promptZh": "理論上，我們可以節省時間。實際上，我們卻要等候。",
+      "starter": "In",
+      "answer": "In theory, we save time. In practice, we wait.",
+      "answerZh": "理論上，我們可以節省時間。實際上，我們卻要等候。",
+      "highlight": "In theory, we save time. In practice, we wait.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q07",
+      "number": 7,
+      "prompt": "The door should slide, but it sticks instead.",
+      "promptZh": "門應該可以滑動，卻反而卡住了。",
+      "starter": "In",
+      "answer": "In theory, the door should slide. In practice, it sticks.",
+      "answerZh": "理論上，門應該可以滑動。實際上，門卻卡住了。",
+      "highlight": "In theory, the door should slide. In practice, it sticks.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q08",
+      "number": 8,
+      "prompt": "The idea is that everyone helps. What actually happens is that I cook alone.",
+      "promptZh": "原意是人人都幫忙。實際情況卻是我獨自做飯。",
+      "starter": "In",
+      "answer": "In theory, everyone helps. In practice, I cook alone.",
+      "answerZh": "理論上，人人都幫忙。實際上，我獨自做飯。",
+      "highlight": "In theory, everyone helps. In practice, I cook alone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q09",
+      "number": 9,
+      "prompt": "This tool saves space in principle but actually wastes space.",
+      "promptZh": "這件工具原則上能節省空間，實際上卻浪費空間。",
+      "starter": "In",
+      "answer": "In theory, this tool saves space. In practice, it wastes space.",
+      "answerZh": "理論上，這件工具節省空間。實際上，它反而浪費空間。",
+      "highlight": "In theory, this tool saves space. In practice, it wastes space.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q10",
+      "number": 10,
+      "prompt": "Theoretically, the bus is faster, but in reality it is slower.",
+      "promptZh": "理論上巴士較快，實際上卻較慢。",
+      "starter": "In",
+      "answer": "In theory, the bus is faster. In practice, it is slower.",
+      "answerZh": "理論上，巴士較快。實際上，巴士卻較慢。",
+      "highlight": "In theory, the bus is faster. In practice, it is slower.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q11",
+      "number": 11,
+      "prompt": "What should the machine do? It should cut costs, but it actually raises them.",
+      "promptZh": "這部機器應有甚麼效果？應該降低成本，但實際上卻推高成本。",
+      "starter": "In",
+      "answer": "In theory, the machine should cut costs. In practice, it raises them.",
+      "answerZh": "理論上，這部機器應該降低成本。實際上，它卻推高成本。",
+      "highlight": "In theory, the machine should cut costs. In practice, it raises them.",
+      "acceptedAnswers": [
+        "In theory, the machine should cut costs. In practice, it raises costs."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q12",
+      "number": 12,
+      "prompt": "In principle, we work in pairs. In fact, we work alone.",
+      "promptZh": "原則上，我們二人一組工作。事實上，我們卻各自工作。",
+      "starter": "In",
+      "answer": "In theory, we work in pairs. In practice, we work alone.",
+      "answerZh": "理論上，我們二人一組工作。實際上，我們各自工作。",
+      "highlight": "In theory, we work in pairs. In practice, we work alone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q13",
+      "number": 13,
+      "prompt": "The queue hardly moves in reality, although it should move quickly.",
+      "promptZh": "人龍實際上幾乎動也不動，雖然理應很快向前移動。",
+      "starter": "In",
+      "answer": "In theory, the queue should move quickly. In practice, it hardly moves.",
+      "answerZh": "理論上，人龍應該很快向前移動。實際上，隊伍幾乎動也不動。",
+      "highlight": "In theory, the queue should move quickly. In practice, it hardly moves.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q14",
+      "number": 14,
+      "prompt": "The theory is that the tent keeps us dry, yet it leaks in actual use.",
+      "promptZh": "理論上帳篷能讓我們免被淋濕，使用時卻漏水。",
+      "starter": "In",
+      "answer": "In theory, the tent keeps us dry. In practice, it leaks.",
+      "answerZh": "理論上，帳篷能讓我們免被淋濕。實際上，它卻漏水。",
+      "highlight": "In theory, the tent keeps us dry. In practice, it leaks.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss429-q15",
+      "number": 15,
+      "prompt": "The idea is that all players get a turn, but in fact only two do.",
+      "promptZh": "原意是所有球員都有機會，但事實上只有兩人有機會。",
+      "starter": "In",
+      "answer": "In theory, all players get a turn. In practice, only two do.",
+      "answerZh": "理論上，所有球員都有機會。實際上，只有兩人有機會。",
+      "highlight": "In theory, all players get a turn. In practice, only two do.",
+      "acceptedAnswers": [
+        "In theory, all players get a turn. In practice, only two get a turn.",
+        "In theory, all players get a turn. In practice, only two players do.",
+        "In theory, all players get a turn. In practice, only two players get a turn."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q16",
+      "number": 16,
+      "prompt": "The paint should dry overnight, yet it actually takes days.",
+      "promptZh": "油漆應該一夜便乾，實際上卻要幾天。",
+      "starter": "In",
+      "answer": "In theory, the paint should dry overnight. In practice, it takes days.",
+      "answerZh": "理論上，油漆應該一夜便乾。實際上，卻要幾天。",
+      "highlight": "In theory, the paint should dry overnight. In practice, it takes days.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q17",
+      "number": 17,
+      "prompt": "You can walk there in principle. In reality, you need a car.",
+      "promptZh": "原則上，你可以步行前往。實際上，你需要一輛車。",
+      "starter": "In",
+      "answer": "In theory, you can walk there. In practice, you need a car.",
+      "answerZh": "理論上，你可以步行前往。實際上，你需要一輛車。",
+      "highlight": "In theory, you can walk there. In practice, you need a car.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q18",
+      "number": 18,
+      "prompt": "The code saves time in principle but actually confuses everyone.",
+      "promptZh": "這個代碼原則上能節省時間，實際上卻令所有人困惑。",
+      "starter": "In",
+      "answer": "In theory, the code saves time. In practice, it confuses everyone.",
+      "answerZh": "理論上，這個代碼節省時間。實際上，它卻令所有人困惑。",
+      "highlight": "In theory, the code saves time. In practice, it confuses everyone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q19",
+      "number": 19,
+      "prompt": "The lid fits tightly in principle. In actual use, it comes off easily.",
+      "promptZh": "原則上，蓋子能蓋得很緊。使用時卻很容易脫落。",
+      "starter": "In",
+      "answer": "In theory, the lid fits tightly. In practice, it comes off easily.",
+      "answerZh": "理論上，蓋子能蓋得很緊。實際上，蓋子卻很容易脫落。",
+      "highlight": "In theory, the lid fits tightly. In practice, it comes off easily.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q20",
+      "number": 20,
+      "prompt": "The walk actually takes twenty minutes, although it should take ten minutes.",
+      "promptZh": "實際步行要二十分鐘，雖然應該只需十分鐘。",
+      "starter": "In",
+      "answer": "In theory, the walk should take ten minutes. In practice, it takes twenty minutes.",
+      "answerZh": "理論上，這段路應該只需步行十分鐘。實際上，卻要二十分鐘。",
+      "highlight": "In theory, the walk should take ten minutes. In practice, it takes twenty minutes.",
+      "acceptedAnswers": [
+        "In theory, the walk should take ten minutes. In practice, it takes twenty."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q21",
+      "number": 21,
+      "prompt": "The idea is that we share the driving, but Dad actually drives the whole way.",
+      "promptZh": "原意是大家輪流駕駛，但實際上全程都是爸爸駕車。",
+      "starter": "In",
+      "answer": "In theory, we share the driving. In practice, Dad drives the whole way.",
+      "answerZh": "理論上，我們輪流駕駛。實際上，全程都是爸爸駕車。",
+      "highlight": "In theory, we share the driving. In practice, Dad drives the whole way.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q22",
+      "number": 22,
+      "prompt": "In principle, this course suits beginners, yet it moves too fast in reality.",
+      "promptZh": "原則上，這個課程適合初學者，實際進度卻太快。",
+      "starter": "In",
+      "answer": "In theory, this course suits beginners. In practice, it moves too fast.",
+      "answerZh": "理論上，這個課程適合初學者。實際上，進度卻太快。",
+      "highlight": "In theory, this course suits beginners. In practice, it moves too fast.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q23",
+      "number": 23,
+      "prompt": "How much time should we save? We should save an hour, but we actually save only five minutes.",
+      "promptZh": "我們應該能省下多少時間？應該能省下一小時，實際上卻只省下五分鐘。",
+      "starter": "In",
+      "answer": "In theory, we should save an hour. In practice, we save only five minutes.",
+      "answerZh": "理論上，我們應該能省下一小時。實際上，我們只省下五分鐘。",
+      "highlight": "In theory, we should save an hour. In practice, we save only five minutes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q24",
+      "number": 24,
+      "prompt": "The new gate keeps cars out in principle but actually blocks bicycles too.",
+      "promptZh": "新閘門原則上阻止汽車進入，使用時卻連單車也擋住了。",
+      "starter": "In",
+      "answer": "In theory, the new gate keeps cars out. In practice, it blocks bicycles too.",
+      "answerZh": "理論上，新閘門阻止汽車進入。實際上，它也擋住了單車。",
+      "highlight": "In theory, the new gate keeps cars out. In practice, it blocks bicycles too.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q25",
+      "number": 25,
+      "prompt": "The cake should feed eight people, but it actually feeds six.",
+      "promptZh": "這個蛋糕應該夠八人吃，但實際上只夠六人吃。",
+      "starter": "In",
+      "answer": "In theory, the cake should feed eight people. In practice, it feeds six.",
+      "answerZh": "理論上，這個蛋糕應該夠八人吃。實際上，卻只夠六人吃。",
+      "highlight": "In theory, the cake should feed eight people. In practice, it feeds six.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q26",
+      "number": 26,
+      "prompt": "Theoretically, you can pay by phone, yet the shop often asks for cash.",
+      "promptZh": "理論上你可以用電話付款，但實際上店舖經常要求用現金。",
+      "starter": "In",
+      "answer": "In theory, you can pay by phone. In practice, the shop often asks for cash.",
+      "answerZh": "理論上，你可以用電話付款。實際上，店舖經常要求用現金。",
+      "highlight": "In theory, you can pay by phone. In practice, the shop often asks for cash.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q27",
+      "number": 27,
+      "prompt": "This route actually takes longer because of traffic, although in principle it is shorter.",
+      "promptZh": "這條路線實際上因交通繁忙而多花時間，雖然按原來計算路程較短。",
+      "starter": "In",
+      "answer": "In theory, this route is shorter. In practice, it takes longer because of traffic.",
+      "answerZh": "理論上，這條路線較短。實際上，由於交通繁忙，車程更長。",
+      "highlight": "In theory, this route is shorter. In practice, it takes longer because of traffic.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss429-q28",
+      "number": 28,
+      "prompt": "The new lock is simple in principle. In actual use, it is difficult to open.",
+      "promptZh": "新鎖的原理很簡單。實際使用時，卻很難打開。",
+      "starter": "In",
+      "answer": "In theory, the new lock is simple. In practice, it is difficult to open.",
+      "answerZh": "理論上，新鎖很簡單。實際上，卻很難打開。",
+      "highlight": "In theory, the new lock is simple. In practice, it is difficult to open.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q29",
+      "number": 29,
+      "prompt": "The theory is that smaller groups help everyone speak. In reality, they can be noisy.",
+      "promptZh": "按原來的理論，人數較少的小組有助每個人發言。實際上，小組可能很嘈吵。",
+      "starter": "In",
+      "answer": "In theory, smaller groups help everyone speak. In practice, they can be noisy.",
+      "answerZh": "理論上，人數較少的小組有助每個人發言。實際上，小組可能很嘈吵。",
+      "highlight": "In theory, smaller groups help everyone speak. In practice, they can be noisy.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q30",
+      "number": 30,
+      "prompt": "The idea is that the timetable gives us a break, but one class often runs late.",
+      "promptZh": "原意是時間表讓我們有休息時間，卻常有一堂課延遲下課。",
+      "starter": "In",
+      "answer": "In theory, the timetable gives us a break. In practice, one class often runs late.",
+      "answerZh": "理論上，時間表讓我們有休息時間。實際上，常有一堂課延遲下課。",
+      "highlight": "In theory, the timetable gives us a break. In practice, one class often runs late.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q31",
+      "number": 31,
+      "prompt": "The lift should hold ten people, but we can actually fit only seven.",
+      "promptZh": "升降機應可載十人，但實際上我們只能擠進七人。",
+      "starter": "In",
+      "answer": "In theory, the lift should hold ten people. In practice, we can fit only seven.",
+      "answerZh": "理論上，升降機應可載十人。實際上，我們只能擠進七人。",
+      "highlight": "In theory, the lift should hold ten people. In practice, we can fit only seven.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q32",
+      "number": 32,
+      "prompt": "Online meetings should save time. In reality, they often last longer than meetings in person.",
+      "promptZh": "網上會議應該能節省時間。實際上，網上會議的時間往往比面對面開會更長。",
+      "starter": "In",
+      "answer": "In theory, online meetings should save time. In practice, they often last longer than meetings in person.",
+      "answerZh": "理論上，網上會議應該能節省時間。實際上，會議時間往往比面對面開會更長。",
+      "highlight": "In theory, online meetings should save time. In practice, they often last longer than meetings in person.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q33",
+      "number": 33,
+      "prompt": "Children actually need an adult to help, though in principle they can do the puzzle alone.",
+      "promptZh": "孩子實際上需要成人幫忙，雖然原則上可以自己完成拼圖。",
+      "starter": "In",
+      "answer": "In theory, children can do the puzzle alone. In practice, they need an adult to help.",
+      "answerZh": "理論上，孩子可以自己完成拼圖。實際上，他們需要成人幫忙。",
+      "highlight": "In theory, children can do the puzzle alone. In practice, they need an adult to help.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q34",
+      "number": 34,
+      "prompt": "How long should the battery last? It should last all day, but it actually runs out before lunch.",
+      "promptZh": "電池應該能用多久？應該夠用一整天，但實際上午飯前便已用盡。",
+      "starter": "In",
+      "answer": "In theory, the battery should last all day. In practice, it runs out before lunch.",
+      "answerZh": "理論上，電池應該夠用一整天。實際上，午飯前電量便已耗盡。",
+      "highlight": "In theory, the battery should last all day. In practice, it runs out before lunch.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q35",
+      "number": 35,
+      "prompt": "The system cuts the cost of delivery in principle but actually adds an extra charge.",
+      "promptZh": "這套系統原則上降低送貨成本，實際上卻增加了一項收費。",
+      "starter": "In",
+      "answer": "In theory, the system cuts the cost of delivery. In practice, it adds an extra charge.",
+      "answerZh": "理論上，這套系統降低送貨成本。實際上，它卻增加了一項收費。",
+      "highlight": "In theory, the system cuts the cost of delivery. In practice, it adds an extra charge.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q36",
+      "number": 36,
+      "prompt": "Theoretically, a smaller car saves us money on petrol. In fact, we spend just as much as before.",
+      "promptZh": "理論上，較小的汽車能讓我們節省汽油費。實際上，我們花的錢跟以前一樣多。",
+      "starter": "In",
+      "answer": "In theory, a smaller car saves us money on petrol. In practice, we spend just as much as before.",
+      "answerZh": "理論上，較小的汽車能讓我們節省汽油費。實際上，我們花的錢跟以前一樣多。",
+      "highlight": "In theory, a smaller car saves us money on petrol. In practice, we spend just as much as before.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q37",
+      "number": 37,
+      "prompt": "The idea is that the tent can be put up in minutes. In reality, it takes two people an hour.",
+      "promptZh": "原則上，帳篷幾分鐘便能搭好。實際上，兩個人要花一小時。",
+      "starter": "In",
+      "answer": "In theory, the tent can be put up in minutes. In practice, it takes two people an hour.",
+      "answerZh": "理論上，帳篷在幾分鐘內便能搭好。實際上，兩個人要花一小時。",
+      "highlight": "In theory, the tent can be put up in minutes. In practice, it takes two people an hour.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q38",
+      "number": 38,
+      "prompt": "The theory is that we learn the rules by playing, yet the rules actually have to be explained first.",
+      "promptZh": "理論上我們邊玩邊學規則，但實際上必須先有人講解規則。",
+      "starter": "In",
+      "answer": "In theory, we learn the rules by playing. In practice, the rules have to be explained first.",
+      "answerZh": "理論上，我們邊玩邊學規則。實際上，必須先有人講解規則。",
+      "highlight": "In theory, we learn the rules by playing. In practice, the rules have to be explained first.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q39",
+      "number": 39,
+      "prompt": "The theory is that this ticket covers the whole trip, but in reality it covers only the first part.",
+      "promptZh": "原則上，這張票包括整段旅程。實際情況卻是只包括第一段。",
+      "starter": "In",
+      "answer": "In theory, this ticket covers the whole trip. In practice, it covers only the first part.",
+      "answerZh": "理論上，這張票包括整段旅程。實際上，卻只包括第一段。",
+      "highlight": "In theory, this ticket covers the whole trip. In practice, it covers only the first part.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q40",
+      "number": 40,
+      "prompt": "The idea is that everyone has a say in training, but in fact the coach makes every decision.",
+      "promptZh": "原意是人人都可以就訓練發表意見，但實際上所有決定都由教練作出。",
+      "starter": "In",
+      "answer": "In theory, everyone has a say in training. In practice, the coach makes every decision.",
+      "answerZh": "理論上，人人對訓練都有發言權。實際上，所有決定都由教練作出。",
+      "highlight": "In theory, everyone has a say in training. In practice, the coach makes every decision.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss429-q41",
+      "number": 41,
+      "prompt": "The new signs should help visitors find the exit, but visitors still get lost.",
+      "promptZh": "新指示牌應能幫助訪客找到出口，但訪客仍然迷路。",
+      "starter": "In",
+      "answer": "In theory, the new signs should help visitors find the exit. In practice, visitors still get lost.",
+      "answerZh": "理論上，新指示牌應能幫助訪客找到出口。實際上，訪客仍然迷路。",
+      "highlight": "In theory, the new signs should help visitors find the exit. In practice, visitors still get lost.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss429-q42",
+      "number": 42,
+      "prompt": "Students have to work around their jobs in reality, although in principle they can choose when to study.",
+      "promptZh": "學生實際上須遷就工作時間，雖然原則上可以選擇何時溫習。",
+      "starter": "In",
+      "answer": "In theory, students can choose when to study. In practice, they have to work around their jobs.",
+      "answerZh": "理論上，學生可以選擇何時溫習。實際上，他們須遷就工作時間。",
+      "highlight": "In theory, students can choose when to study. In practice, they have to work around their jobs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss429-q43",
+      "number": 43,
+      "prompt": "What should the plan do? It should help us sell fifty more bags, but we have actually sold only ten more.",
+      "promptZh": "這項計劃應有甚麼效果？應該令我們多賣五十個袋，但我們實際上只多賣了十個。",
+      "starter": "In",
+      "answer": "In theory, the plan should help us sell fifty more bags. In practice, we have sold only ten more.",
+      "answerZh": "理論上，這項計劃應能令我們多賣五十個袋。實際上，我們只多賣了十個。",
+      "highlight": "In theory, the plan should help us sell fifty more bags. In practice, we have sold only ten more.",
+      "acceptedAnswers": [
+        "In theory, the plan should help us sell fifty more bags. In practice, we have sold only ten more bags."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss429-q44",
+      "number": 44,
+      "prompt": "The new road should shorten the journey but actually moves the traffic jam to another street.",
+      "promptZh": "新路應該能縮短車程，實際上卻把塞車問題轉移到另一條街。",
+      "starter": "In",
+      "answer": "In theory, the new road should shorten the journey. In practice, it moves the traffic jam to another street.",
+      "answerZh": "理論上，新路應該能縮短車程。實際上，它把塞車問題轉移到另一條街。",
+      "highlight": "In theory, the new road should shorten the journey. In practice, it moves the traffic jam to another street.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss429-q45",
+      "number": 45,
+      "prompt": "The theory is that school uniforms save families money. In reality, they can be expensive for larger families.",
+      "promptZh": "按原本的構想，校服有助家庭節省開支。實際上，子女較多的家庭可能覺得校服昂貴。",
+      "starter": "In",
+      "answer": "In theory, school uniforms save families money. In practice, they can be expensive for larger families.",
+      "answerZh": "理論上，校服有助家庭節省開支。實際上，子女較多的家庭可能覺得校服昂貴。",
+      "highlight": "In theory, school uniforms save families money. In practice, they can be expensive for larger families.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss429-q46",
+      "number": 46,
+      "prompt": "The new windows should keep out noise, yet in reality the noise is worse than before.",
+      "promptZh": "新窗戶應該能隔音，實際上噪音卻比以前更嚴重。",
+      "starter": "In",
+      "answer": "In theory, the new windows should keep out noise. In practice, the noise is worse than before.",
+      "answerZh": "理論上，新窗戶應該能隔音。實際上，噪音比以前更嚴重。",
+      "highlight": "In theory, the new windows should keep out noise. In practice, the noise is worse than before.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss429-q47",
+      "number": 47,
+      "prompt": "In principle, the tickets can be booked online. In reality, many people have to queue at the door.",
+      "promptZh": "原則上可以在網上訂票。實際上，很多人要在門口排隊。",
+      "starter": "In",
+      "answer": "In theory, the tickets can be booked online. In practice, many people have to queue at the door.",
+      "answerZh": "理論上，可以在網上訂票。實際上，很多人要在門口排隊。",
+      "highlight": "In theory, the tickets can be booked online. In practice, many people have to queue at the door.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss429-q48",
+      "number": 48,
+      "prompt": "Theoretically, the new timetable gives us more time together, but in fact my son gets home later.",
+      "promptZh": "理論上新時間表讓我們有更多相聚時間，但事實上兒子更遲才回家。",
+      "starter": "In",
+      "answer": "In theory, the new timetable gives us more time together. In practice, my son gets home later.",
+      "answerZh": "理論上，新時間表讓我們有更多相聚時間。實際上，兒子更遲才回家。",
+      "highlight": "In theory, the new timetable gives us more time together. In practice, my son gets home later.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss429-q49",
+      "number": 49,
+      "prompt": "The theory is that the new booking system is simple to use. It actually takes six steps to change a date.",
+      "promptZh": "新預約系統原則上使用簡單。實際使用時，要更改日期須經六個步驟。",
+      "starter": "In",
+      "answer": "In theory, the new booking system is simple to use. In practice, it takes six steps to change a date.",
+      "answerZh": "理論上，新預約系統使用簡單。實際上，要更改日期須經六個步驟。",
+      "highlight": "In theory, the new booking system is simple to use. In practice, it takes six steps to change a date.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss429-q50",
+      "number": 50,
+      "prompt": "The idea is that the club is open to everyone, but in reality only a few pupils can afford the weekly fee.",
+      "promptZh": "原意是人人都可加入學會，但實際上只有少數學生負擔得起每星期的費用。",
+      "starter": "In",
+      "answer": "In theory, the club is open to everyone. In practice, only a few pupils can afford the weekly fee.",
+      "answerZh": "理論上，學會開放給所有人參加。實際上，只有少數學生負擔得起每星期的費用。",
+      "highlight": "In theory, the club is open to everyone. In practice, only a few pupils can afford the weekly fee.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "In theory, + clause. In practice, + contrasting clause.",
+  "example": "In theory, the system rewards effort. In practice, it rewards visibility.",
+  "exampleZh": "理論上，這套制度獎勵工作勤奮的人。實際上，得到獎勵的卻是較受人注意的人。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss429.pdf",
+    "briefPage": 84,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "419f399a3559eabe23e451198bd75c2fa62d1802091d5d197e5e4a9ccd141c2e",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss429.77d2193b2997ed6fc5200dab454405ea.bin",
+    "bytes": 4216512,
+    "sha256": "77d2193b2997ed6fc5200dab454405eabd0191c7e3015076b1b38d625e1e6b5c",
+    "ranges": {
+      "ss429-example-01": [
+        0,
+        43584,
+        "6ef215406a78278bbdbd2ec7e06ebfd238a852123c298ec06dc687a6f7292bac"
+      ],
+      "ss429-q01:prompt": [
+        43584,
+        31872,
+        "252755d636e8d97c3707acaa746bee762456a7084d55e177227e34532baafc52"
+      ],
+      "ss429-q01:answer": [
+        75456,
+        30912,
+        "81f0c39c95e276ac2b1bae9926f4ee99ee77f6a243df609671b26a41c8cc6006"
+      ],
+      "ss429-q02:prompt": [
+        106368,
+        33792,
+        "d76ea7df25655cbc01bf536e7cae487c1747fe6a1b1ae766eefe73aacded60c6"
+      ],
+      "ss429-q02:answer": [
+        140160,
+        32256,
+        "de2d6b376cc0850fb3c142f67c2b5e50599753cc819aabf1bc26082577756eb5"
+      ],
+      "ss429-q03:prompt": [
+        172416,
+        24576,
+        "1faa1d36211a709845dc0f6622f934e96ab8adbe160f970d5c472818206e302f"
+      ],
+      "ss429-q03:answer": [
+        196992,
+        31872,
+        "9cf80169909c64edc049500c2c26ac76d4a0cdf32e18d2610f13ed9f71851a2b"
+      ],
+      "ss429-q04:prompt": [
+        228864,
+        36096,
+        "43cdb40eea9f593a757e88c80c98e9e092c5fe6721c6c0bc194a0c2a3d9fb4a2"
+      ],
+      "ss429-q04:answer": [
+        264960,
+        33408,
+        "107ca184ff339233fda4a204fa70b579e84ed1b2651e9c763613dccfedb9e3ba"
+      ],
+      "ss429-q05:prompt": [
+        298368,
+        35328,
+        "95a93d43bcfaf36fa6634213fd7e4d11a5ce58537679124645cf34e7075291e0"
+      ],
+      "ss429-q05:answer": [
+        333696,
+        32832,
+        "82f9b794b61fc6b27a7d5c33985c205c1bfd27929b6746c809c47400799136c3"
+      ],
+      "ss429-q06:prompt": [
+        366528,
+        31296,
+        "6220fe4400cd19bc4bd1de417adf350701f9827e494b0811aca96a437221d5e5"
+      ],
+      "ss429-q06:answer": [
+        397824,
+        29376,
+        "7f7dbe3e029465074f0227a633059c7da1585d8239545ea434d7e04cf69c4a00"
+      ],
+      "ss429-q07:prompt": [
+        427200,
+        24960,
+        "be64fc63f8f50b9a2a037e7d79930951aa2bae44255c061ed7f48052fc6189ad"
+      ],
+      "ss429-q07:answer": [
+        452160,
+        31872,
+        "f090aef2f845ba44090c9fe07fc0ff3717d35c30b9d8ed609f916d082727f611"
+      ],
+      "ss429-q08:prompt": [
+        484032,
+        42048,
+        "9d123ae6d5ec660a3340f06bd68f564a86ab396eba4b35a465c1343a33f22077"
+      ],
+      "ss429-q08:answer": [
+        526080,
+        32640,
+        "d88658860e9b07794b6814afb9ae610afa4a54f7faa4ca63e01e593375e4b09e"
+      ],
+      "ss429-q09:prompt": [
+        558720,
+        35328,
+        "88431681729a9eeb0a96c17139a0440ca7576d75cd7a813609bcdb04b02c0884"
+      ],
+      "ss429-q09:answer": [
+        594048,
+        37440,
+        "edc629fb82c732a289ca7c1cc66437c0db0b07ab08b2b7d769aa2f36fa7162ad"
+      ],
+      "ss429-q10:prompt": [
+        631488,
+        35520,
+        "cbff1c9e6efc91f6bae4e06f2b7307188877d5e3e20bd9f85aed388fa0078354"
+      ],
+      "ss429-q10:answer": [
+        667008,
+        33792,
+        "6361f219e3b13625dfb4144e3c3bc687c186ee237eeaa2cd19e120169ca61794"
+      ],
+      "ss429-q11:prompt": [
+        700800,
+        37440,
+        "80dfcdc9f90fa85588af60149c14b5a6d6355efeed9ff8a1ee1288e29c073d88"
+      ],
+      "ss429-q11:answer": [
+        738240,
+        38016,
+        "b72d39c558dabb5833464dfd20dbf33804ef9dec23028fe1f2c838608b78831d"
+      ],
+      "ss429-q12:prompt": [
+        776256,
+        33792,
+        "1b5ab190bbe7601f250b0113b177fba083912b549010c81229cb436f179218ed"
+      ],
+      "ss429-q12:answer": [
+        810048,
+        33600,
+        "fd480ef879443d929fc1fe8e4867bfee37850708ad1ac5c787c7feb47a243176"
+      ],
+      "ss429-q13:prompt": [
+        843648,
+        35328,
+        "ac6769c8c804a32c31100ee8c286513ea1127a3cbf620d7c2c0e605c933e1193"
+      ],
+      "ss429-q13:answer": [
+        878976,
+        38016,
+        "f6032b1de1b96bc270eadcdef48fe157389becf0a1b84fcc3cfefed1621200dc"
+      ],
+      "ss429-q14:prompt": [
+        916992,
+        39168,
+        "de41f581027a354ae2a987c5f8dcdc1367d1b3c9888f902f2f222b5de7db60fc"
+      ],
+      "ss429-q14:answer": [
+        956160,
+        33024,
+        "785a66fa7b6a9499bb3518c0b1b0121786f11398a94ef91cd9ec3418499fb9ce"
+      ],
+      "ss429-q15:prompt": [
+        989184,
+        39168,
+        "c327d9c77179754c6c4b015c69fc52b72bafd6324066c0d59d74de408639ad58"
+      ],
+      "ss429-q15:answer": [
+        1028352,
+        35904,
+        "65b9b41b6252b0c13931c9d338a94acfc87a58d899cf58a8e8b3c9a79102d29f"
+      ],
+      "ss429-q16:prompt": [
+        1064256,
+        32640,
+        "d5eb4075c70872206670c78731b7d909a2048747e0e83c7f6d1597112d0d7d10"
+      ],
+      "ss429-q16:answer": [
+        1096896,
+        38208,
+        "cb724f37ea16f3f95f547d17b915d716094d894f41b5a04e14ce74a48c64e822"
+      ],
+      "ss429-q17:prompt": [
+        1135104,
+        33408,
+        "3749bff49f75141ceead8c7c42b4cbe51bba3ae2f7a83395311a8d968e9a4573"
+      ],
+      "ss429-q17:answer": [
+        1168512,
+        33024,
+        "4d04fb0b492766e7d921e11ecd0dcc33975de1fc5d2605ecc1632e7206357357"
+      ],
+      "ss429-q18:prompt": [
+        1201536,
+        37824,
+        "016de3986cdb4e57ddf0124bce124466326d48aa29d2d50863e24e38bb49f470"
+      ],
+      "ss429-q18:answer": [
+        1239360,
+        40896,
+        "6eb12c0f31c53829e1e5e13089041098df55e9d60d604e67efb2cc9963817899"
+      ],
+      "ss429-q19:prompt": [
+        1280256,
+        38976,
+        "8a635822db4bc7d26f1e28d676d54b28458352dec011dbc21b7568fc85214abb"
+      ],
+      "ss429-q19:answer": [
+        1319232,
+        38016,
+        "0f4ebc535c624fdb185b1eeac438b46578de25c14252abc5c3708da39b0f2af1"
+      ],
+      "ss429-q20:prompt": [
+        1357248,
+        36864,
+        "8749a079f5f3d47401c47345e49cc184c0e4258cde2e1c6e8eb085b9957ea352"
+      ],
+      "ss429-q20:answer": [
+        1394112,
+        41472,
+        "f16b0f43b8c3c0ea4dc0e368c11749cbe76415b842bdeed45a151b08eb3be5ac"
+      ],
+      "ss429-q21:prompt": [
+        1435584,
+        41088,
+        "9bfbf45677f5f4745c9c18a670a8f2051be848038f4d50ac32752ebc22b4d86b"
+      ],
+      "ss429-q21:answer": [
+        1476672,
+        39936,
+        "127042b34f95279e295149735db0405f5b690e9aea45c2ee533527461a88f30d"
+      ],
+      "ss429-q22:prompt": [
+        1516608,
+        43392,
+        "871c60dade9bab8b78840331f7da91f2e269d7ac43579257140648deaf2d5da6"
+      ],
+      "ss429-q22:answer": [
+        1560000,
+        39936,
+        "7729e12d3ba0a3dbe115c56b554b79c388079e7e4d11340ad14d5b0ea86613bd"
+      ],
+      "ss429-q23:prompt": [
+        1599936,
+        45504,
+        "8f1dd7c38414f7df05017bae4b8d39bfeefccffbbaa1ae780a52ed07a68e698e"
+      ],
+      "ss429-q23:answer": [
+        1645440,
+        40128,
+        "6696eac18e3060bf11adae1d706f737ab60cff812f306cd12b91c8c343acd9c6"
+      ],
+      "ss429-q24:prompt": [
+        1685568,
+        39936,
+        "21cd29a894053b552f813dc68466882151a844c3d21a6ea88a90ae8229a92fc1"
+      ],
+      "ss429-q24:answer": [
+        1725504,
+        42432,
+        "ab22fb3820161aa40c9d34d08deedc8dd18a8df4020ae77410600b7231c6247d"
+      ],
+      "ss429-q25:prompt": [
+        1767936,
+        32640,
+        "c8325490ba7c459887ed2a84e75e3db2fbc6fb65b95209c27e104147a77541a0"
+      ],
+      "ss429-q25:answer": [
+        1800576,
+        37632,
+        "b083dc5064a25c43b2a0516d29009ba39b59b4964db1c6cabcf66afe6afaf906"
+      ],
+      "ss429-q26:prompt": [
+        1838208,
+        37440,
+        "21a46164a410ff2117a4c9ac58dc6eba136fc44acd4deac25e40388c4a59b0e6"
+      ],
+      "ss429-q26:answer": [
+        1875648,
+        41280,
+        "05eef080935464218bc37c2aae1dc570dfed0e2389915d01ee769eefb093f7b4"
+      ],
+      "ss429-q27:prompt": [
+        1916928,
+        44928,
+        "a35d58f7daf9d0ef9babc1f1af17a2a3a1a6ddfbd9b4e52e6b3b737ca403f91f"
+      ],
+      "ss429-q27:answer": [
+        1961856,
+        43776,
+        "3767d809778f540394c132f9fae98de1bdb735b92feb5841644ad444ac1842c6"
+      ],
+      "ss429-q28:prompt": [
+        2005632,
+        42048,
+        "69d8ed856f642f89ef3476fd779d349bff27a218cd99677d1ddb85b69e49c245"
+      ],
+      "ss429-q28:answer": [
+        2047680,
+        40512,
+        "0dd7e82ae1b4c5093f5c9e2950997f494a2d0b169e92d15adc5bf0557907b65d"
+      ],
+      "ss429-q29:prompt": [
+        2088192,
+        45696,
+        "0d187295ad47e9e703226371800e6b40f33fe3298fe053c42df992bf98792b4f"
+      ],
+      "ss429-q29:answer": [
+        2133888,
+        42048,
+        "fdfcd272d1258fd65e793034eb6774e343e23d7d7afe1a43b25878c5c36b091c"
+      ],
+      "ss429-q30:prompt": [
+        2175936,
+        43968,
+        "bbc9bbe9a6be5c73d9aee42ed1f7c29582af78ef93e0d20ed0a072f5a6768851"
+      ],
+      "ss429-q30:answer": [
+        2219904,
+        45504,
+        "4e52a68ce935b9ca170e6ad325612b1a18972386a4eff659909e904a412940bd"
+      ],
+      "ss429-q31:prompt": [
+        2265408,
+        37056,
+        "bba25e8fed3ff4eb1b2a9de0318d7894d3c18d71ea9078b4c8dd24a233121fb5"
+      ],
+      "ss429-q31:answer": [
+        2302464,
+        42432,
+        "fa1674994e2c94de011daf25b05e9e981fcba945cada940dee3728aea59cfbec"
+      ],
+      "ss429-q32:prompt": [
+        2344896,
+        50496,
+        "7c59a223a1bbff95271ffdd2b1d5d5c8a37e4bc785d9f318012094326b89329c"
+      ],
+      "ss429-q32:answer": [
+        2395392,
+        55680,
+        "0f685f8e99205fb9c7d408f727faad3927b295098bb8e4fa1dbe85ea3a5c2dde"
+      ],
+      "ss429-q33:prompt": [
+        2451072,
+        41856,
+        "6ad6946897d9264583cda0c3017d75518ba74bf830563e256c173616509624f5"
+      ],
+      "ss429-q33:answer": [
+        2492928,
+        44160,
+        "17ca0bf387a5c3ebc94ddddefd113564af365b7f56fb998919dc9d9f7b3b76d7"
+      ],
+      "ss429-q34:prompt": [
+        2537088,
+        46656,
+        "90a6fddbf7b4d7cf53343bc932024e33dd44800ee6c4aa206140443628a907d8"
+      ],
+      "ss429-q34:answer": [
+        2583744,
+        44160,
+        "a3e6362dc7738ba42f742d09744fefeb3d4f60077d2e78e904871643f6e60675"
+      ],
+      "ss429-q35:prompt": [
+        2627904,
+        45312,
+        "da2e3066e43f1b4d3acb94a5ac7498ea8915320e8a6ca98f0eff1ea6201f7546"
+      ],
+      "ss429-q35:answer": [
+        2673216,
+        47808,
+        "c085a6cf880f9f83ec53d1a04e96e5b56583e3271b75b795a7a419ab788d56d9"
+      ],
+      "ss429-q36:prompt": [
+        2721024,
+        51840,
+        "f69c07e5bd4169508fbfd6457be4495909553febfe9aa2a66412ed0ab426b15b"
+      ],
+      "ss429-q36:answer": [
+        2772864,
+        52416,
+        "be4c63cf947ffe9fa7368e739c8bd867ec35695446890046e4d0a748afd10de1"
+      ],
+      "ss429-q37:prompt": [
+        2825280,
+        48192,
+        "19b3197d7e2cd3aabe3a3e7f8c1d779987d2f6647a121e7de885321a1058883c"
+      ],
+      "ss429-q37:answer": [
+        2873472,
+        44544,
+        "6af6f10343e461c22455a6821b6c7cfa7e020160756e7cc9ddb8f05425a082ff"
+      ],
+      "ss429-q38:prompt": [
+        2918016,
+        48960,
+        "8f6e08191ae993fbbce064ad6277e0f7e2d51d7fdca8e730f394898c775772a1"
+      ],
+      "ss429-q38:answer": [
+        2966976,
+        47040,
+        "9b7514cad452703c495b369c6d9a34990b7d155db2465a6fd97ada05f348ea84"
+      ],
+      "ss429-q39:prompt": [
+        3014016,
+        50496,
+        "fd57f46640384897765d6bc4f77cd91afc8114ca09341d2074372f49204df1dc"
+      ],
+      "ss429-q39:answer": [
+        3064512,
+        47808,
+        "b901f163b529d22d300bbfd54dc30a83051e1dfc3653c601ae4b7d88f848d956"
+      ],
+      "ss429-q40:prompt": [
+        3112320,
+        48768,
+        "ae4663495b8375f9bbdc92c239b490a13c8a2cbd41173c92bf76783d42fe7d3e"
+      ],
+      "ss429-q40:answer": [
+        3161088,
+        46848,
+        "61ddfeb5e5f4f604b95692d6fce0df15c6cd9bd0c433621f947f1a2c43277203"
+      ],
+      "ss429-q41:prompt": [
+        3207936,
+        40896,
+        "37778af786a569b11eb8788b931ea36aabd1df80a8e03ac12339b129a947a5fc"
+      ],
+      "ss429-q41:answer": [
+        3248832,
+        51264,
+        "9a4a6dd53e64175dfdff98bf3b55fe4269e32cba81247d2fae8c9f816ea5af97"
+      ],
+      "ss429-q42:prompt": [
+        3300096,
+        49728,
+        "994c8c017d9bac1b483148416246e833f98034ca23bae131de85475161c3d3f7"
+      ],
+      "ss429-q42:answer": [
+        3349824,
+        48768,
+        "953dbe06e2e28de9229b7f54de9d090ca4ae8ba94cc1af362800255d3459158a"
+      ],
+      "ss429-q43:prompt": [
+        3398592,
+        51264,
+        "5a83ade4bd2fd3a06cb1064f3df4d49d835a878b8552f6210bbdcbdbeda96866"
+      ],
+      "ss429-q43:answer": [
+        3449856,
+        49536,
+        "69b81a7aee16f3a4244c496751fd1baf0cccad0ae8befd2a7a233fe87a7d84ce"
+      ],
+      "ss429-q44:prompt": [
+        3499392,
+        44928,
+        "d4ed735b9ebce8118da89f64d52c665a2c30a2018153baba3cb58bb878a9e6c7"
+      ],
+      "ss429-q44:answer": [
+        3544320,
+        53568,
+        "17d7e9f05f82006e31b9f8eaf86f2934a24842f94d0a6cdaa985b9fbd6192f4b"
+      ],
+      "ss429-q45:prompt": [
+        3597888,
+        57408,
+        "9c2f9037b24bdab2ff390dc985060a731ad24be66e0e28575ecb6c7d72f85ca6"
+      ],
+      "ss429-q45:answer": [
+        3655296,
+        55296,
+        "701ecb697a4dc8e1172a8b27e54aabb742aec972be61d5b995c2f4310f7994db"
+      ],
+      "ss429-q46:prompt": [
+        3710592,
+        43968,
+        "3d7dd60289998ec8342699cf9660e64595ca3396feefbb1dc2df1d61517fdb85"
+      ],
+      "ss429-q46:answer": [
+        3754560,
+        48384,
+        "5847160ba18d3cc6592565867ecb777828999b32099d40ee5917f9d9df330668"
+      ],
+      "ss429-q47:prompt": [
+        3802944,
+        48192,
+        "24dd6cd6b6f37e3b2d40086372435f7d669aecd1ef26d42883d2645f62927f93"
+      ],
+      "ss429-q47:answer": [
+        3851136,
+        46464,
+        "8411426b94d863a7af5c698bad22f9dec6924d8e92ddf950220ddfba4e98b933"
+      ],
+      "ss429-q48:prompt": [
+        3897600,
+        51264,
+        "28ea6813d55e508b9ce0feb253647ba4e82a2f0a14f3b3ef6fc2ed94882bf0a4"
+      ],
+      "ss429-q48:answer": [
+        3948864,
+        50880,
+        "44f2fd635c4ea2834e3ef1ce0b7a4b2f6d0ff490abaf93a1c2a97926223d8f03"
+      ],
+      "ss429-q49:prompt": [
+        3999744,
+        54336,
+        "63c38dbf3dffc0e94eb41f3feffe3d68567113baf80667fb296c8fdee92f3f31"
+      ],
+      "ss429-q49:answer": [
+        4054080,
+        53376,
+        "31f3354ed1c19eec3e3850b85f7e3f414098c81587711299c2a11d8788f7133b"
+      ],
+      "ss429-q50:prompt": [
+        4107456,
+        56448,
+        "28ef5079082f2f21a0313b739fb60e5f76ea6b51ddc8023bf38187438205d10e"
+      ],
+      "ss429-q50:answer": [
+        4163904,
+        52608,
+        "06ffafcc5de27d3e3e273f47129286ee29ce74fbcd663f54f1a5f855b765b97c"
+      ]
+    }
+  }
+}

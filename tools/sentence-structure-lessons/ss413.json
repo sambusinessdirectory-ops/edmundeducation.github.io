@@ -1,0 +1,1775 @@
+{
+  "id": "ss413",
+  "order": 413,
+  "slug": "this-should-not-obscure-the-fact",
+  "title": "「This should not obscure the fact that …」提醒讀者別忽略另一項事實",
+  "titleZh": "「This should not obscure the fact that …」提醒讀者別忽略另一項事實",
+  "titleEn": "Using “This should not obscure the fact that …” to keep an important fact in view",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss413-formula-01",
+      "formula": "Clause 1, but this should not obscure the fact that + clause 2.",
+      "labelEn": "Drawing attention to an overlooked fact in one sentence",
+      "labelZh": "在一句內指出容易被忽略的事實"
+    },
+    {
+      "id": "ss413-formula-02",
+      "formula": "Clause 1. This should not obscure the fact that + clause 2.",
+      "labelEn": "Making a point and following it with a reminder",
+      "labelZh": "先交代顯眼的一點，再提醒讀者"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss413-example-01",
+      "en": "The recent improvement should not obscure the fact that long-term performance remains weak.",
+      "zh": "儘管近期有所改善，我們也不應忽略長期表現仍然欠佳這個事實。",
+      "highlight": "should not obscure the fact that long-term performance remains weak"
+    },
+    {
+      "id": "ss413-example-02",
+      "en": "The team lost the final. This should not obscure the fact that it reached the final for the first time.",
+      "zh": "球隊在決賽落敗。我們不應因此忽略這是球隊首次晉身決賽。",
+      "highlight": "This should not obscure the fact that it reached the final for the first time"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss413-benefit-01",
+      "zh": "評論成績時，最近一次的表現可能最受注目。第一個例句在肯定近期進步之餘，提醒讀者也要看長期表現，讓讀者知道兩個時段的情況不同。",
+      "en": "The latest result often gets the most attention. The first example recognises the recent improvement and directs readers back to the longer period. They can see how the two periods differ.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss413-benefit-02",
+      "zh": "一場敗仗容易掩蓋球隊一路走來的成就。第二個例句先交代敗仗，接着指出球隊首次晉身決賽。這個句型也可以用來提醒讀者留意好消息。",
+      "en": "A defeat can overshadow what a team achieved along the way. The second example records the loss and then points out that this was the team's first final. You can use the pattern to draw attention to good news too.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss413-benefit-03",
+      "zh": "寫報告時，一個平均數可能蓋過某些人的經歷。例如平均輪候時間縮短了，仍有人要等兩小時。把這些人的情況放在 that 後面，便能提醒讀者留意平均數以外的資料。",
+      "en": "In a report, an average may hide what happens to particular people. The average wait may have fallen while some people still wait two hours. Put their experience after “that” to draw attention to what the average leaves out.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss413-benefit-04",
+      "zh": "若前文已列出好幾項成績，下一句可以用 This 一併承接。你便能把篇幅留給尚待處理的問題，不必重述那些成績。",
+      "en": "If you have listed several achievements, start the next sentence with “This” to refer to them together. That leaves space to explain an outstanding problem without repeating the achievements.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss413-rule-01",
+      "zh": "這裏的 obscure 是動詞，意思是令某事不容易被看見或注意到。先找出最引人注意的一點，再把可能被忽略的事實放在 that 後面。兩者可以同時成立。",
+      "en": "Here “obscure” is a verb. It means to make something harder to see or notice. Find the point that attracts attention first. Put the fact people might overlook after “that”. Both points can be true.",
+      "examples": [
+        "The show sold out, but this should not obscure the fact that the performers were unpaid."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss413-rule-02",
+      "zh": "第一個例句直接以「The recent improvement」作主語。若先用一句或一個分句交代這項進步，就用 this 代替前面所說的整件事。本課練習都用 this。",
+      "en": "The first example names “The recent improvement” as the subject. If a sentence or clause has already described the improvement, use “this” to refer to it. Use “this” in every exercise answer.",
+      "examples": [
+        "Results have improved recently. This should not obscure the fact that long-term performance remains weak."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss413-rule-03",
+      "zh": "情態動詞 should 後加 not，再用動詞原形 obscure，不加 s 或 to。保留「the fact that」中的 the 和 that。that 後面要有完整的分句。",
+      "en": "Put “not” after “should”, then use the base verb “obscure” without “s” or “to”. Keep both “the” and “that” in “the fact that”. Follow “that” with a complete clause.",
+      "examples": [
+        "Sales are up. This should not obscure the fact that costs are rising too."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss413-rule-04",
+      "zh": "原句用「we should not forget」或「we should remember」時，兩者都提醒讀者留意某事。改寫後用「should not obscure」一次便足夠。若事實本身有否定詞，那個否定詞要保留。",
+      "en": "Both “we should not forget” and “we should remember” draw attention to a fact. Use “should not obscure” once. If the fact itself contains a negative, keep that negative.",
+      "examples": [
+        "We won, but we should remember that we did not score in the second half.",
+        "We won, but this should not obscure the fact that we did not score in the second half."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss413-rule-05",
+      "zh": "若原句先寫「We should remember that …」再用 although 引出背景，便把 although 後的內容移到句首。若原句以「Although …」開首，只須刪去連接詞，保留後面的主語和動詞。",
+      "en": "If the reminder comes first and “although” introduces the background later, move the background to the front. If the sentence begins with “Although”, remove the link and keep the subject and verb that follow it.",
+      "examples": [
+        "We should remember that no one checked the figures, although they look convincing.",
+        "The figures look convincing, but this should not obscure the fact that no one checked them."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss413-rule-06",
+      "zh": "若原句調換次序後，句首的 he、she、it 或 they 所指的人或事物尚未出現，先寫出名稱，後面再用代名詞。所有格也要跟着所指的人或事物調整。",
+      "en": "After moving a clause, check what “he”, “she”, “it” or “they” refers to. Name the person or thing on first mention, then use a pronoun. Adjust possessives to match.",
+      "examples": [
+        "We should remember that Lily trained daily, although she lost.",
+        "Lily lost, but this should not obscure the fact that she trained daily."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss413-rule-07",
+      "zh": "有些題目把提醒寫成被動句，例如「The fact that we lost money should not be forgotten.」。取出 that 後面真正發生的事，放在本課句型後面，省去原有的被動部分。",
+      "en": "Some reminders are passive, as in “The fact that we lost money should not be forgotten.” Keep the actual event after “that” and replace the passive reminder with the target structure.",
+      "examples": [
+        "We had a full house. This should not obscure the fact that we lost money."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss413-rule-08",
+      "zh": "比較兩種說法。「does not alter the fact」指出一件事仍然成立。「should not obscure the fact」則是提醒讀者別讓另一件事分散注意力。若題目在提醒大家留意某個事實，就選後者。",
+      "en": "“Does not alter the fact” says that a fact remains true. “Should not obscure the fact” warns against letting something else take our attention away from it. Choose the second form for a reminder.",
+      "examples": [
+        "The school has won an award. This should not obscure the fact that its library is still closed."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「this should not obscure the fact that」改寫。先交代引人注意的一點，再寫容易被忽略的事實。原題一句的，請用「, but this …」連接。原題兩句的，請保留兩句，第二句用「This …」開首。",
+      "保留事實中的時態、否定詞、數量和時間。移動分句時，先寫出人名或事物名稱，再用代名詞承接。把「we should remember」等提醒字眼改成本課句型。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite with “this should not obscure the fact that”. Give the point that attracts attention first and the fact that might be missed second. For one sentence, link the parts with “, but this …”. For two sentences, keep two and begin the second with “This …”.",
+      "Keep the tenses, negatives, quantities and times in the facts. When moving clauses, name a person or thing first and use a pronoun on later mention. Replace reminders such as “we should remember” with the target structure.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss413-q01",
+      "number": 1,
+      "prompt": "We lost, but we should remember that we played well.",
+      "promptZh": "我們輸了，但要記得我們表現出色。",
+      "starter": "We",
+      "answer": "We lost, but this should not obscure the fact that we played well.",
+      "answerZh": "我們輸了，但不應因此忽略我們表現出色這一點。",
+      "highlight": "We lost, but this should not obscure the fact that we played well.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q02",
+      "number": 2,
+      "prompt": "It is cheap. We should not forget that it is damaged.",
+      "promptZh": "它很便宜，但別忘了它已經損壞。",
+      "starter": "It",
+      "answer": "It is cheap. This should not obscure the fact that it is damaged.",
+      "answerZh": "它價錢便宜，但我們不應因此忽略它已經損壞。",
+      "highlight": "It is cheap. This should not obscure the fact that it is damaged.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q03",
+      "number": 3,
+      "prompt": "Although Ben failed, we should remember that he improved.",
+      "promptZh": "雖然阿賓不及格，但我們要記得他已有進步。",
+      "starter": "Ben",
+      "answer": "Ben failed, but this should not obscure the fact that he improved.",
+      "answerZh": "阿賓不及格，但不應因此忽略他已有進步。",
+      "highlight": "Ben failed, but this should not obscure the fact that he improved.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q04",
+      "number": 4,
+      "prompt": "We earned more. We should not overlook the fact that we spent more.",
+      "promptZh": "我們賺多了，但也不應忽略我們花多了錢。",
+      "starter": "We",
+      "answer": "We earned more. This should not obscure the fact that we spent more.",
+      "answerZh": "我們收入增加了，但不應因此忽略開支也增加了。",
+      "highlight": "We earned more. This should not obscure the fact that we spent more.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q05",
+      "number": 5,
+      "prompt": "She fell, but we should remember that she finished the race.",
+      "promptZh": "她跌倒了，但我們要記得她完成了比賽。",
+      "starter": "She",
+      "answer": "She fell, but this should not obscure the fact that she finished the race.",
+      "answerZh": "她跌倒了，但別因此忽略她跑畢全程。",
+      "highlight": "She fell, but this should not obscure the fact that she finished the race.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q06",
+      "number": 6,
+      "prompt": "The room is bright. We should keep in mind that it is small.",
+      "promptZh": "房間光線充足，但也要留意面積很小。",
+      "starter": "The",
+      "answer": "The room is bright. This should not obscure the fact that it is small.",
+      "answerZh": "房間光線充足，但別因此忽略房間面積細小。",
+      "highlight": "The room is bright. This should not obscure the fact that it is small.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q07",
+      "number": 7,
+      "prompt": "Although we arrived late, we should not forget that we arrived safely.",
+      "promptZh": "我們雖然遲到，但別忘了我們平安抵達。",
+      "starter": "We",
+      "answer": "We arrived late, but this should not obscure the fact that we arrived safely.",
+      "answerZh": "我們遲到了，但別因此忽略我們平安抵達。",
+      "highlight": "We arrived late, but this should not obscure the fact that we arrived safely.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q08",
+      "number": 8,
+      "prompt": "The car is fast, but we should not forget that it is noisy.",
+      "promptZh": "這輛車開得快，但別忘了它很嘈吵。",
+      "starter": "The",
+      "answer": "The car is fast, but this should not obscure the fact that it is noisy.",
+      "answerZh": "這輛車速度快，但我們也不應忽略它很嘈吵。",
+      "highlight": "The car is fast, but this should not obscure the fact that it is noisy.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q09",
+      "number": 9,
+      "prompt": "Prices fell. This should not distract us from the fact that rent rose.",
+      "promptZh": "物價下跌了，這不應令我們忽略租金上升。",
+      "starter": "Prices",
+      "answer": "Prices fell. This should not obscure the fact that rent rose.",
+      "answerZh": "物價下跌了，但我們不應因此忽略租金上升。",
+      "highlight": "Prices fell. This should not obscure the fact that rent rose.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q10",
+      "number": 10,
+      "prompt": "The park is free, but we should remember that it closes early.",
+      "promptZh": "公園免費開放，但也要記得它很早便關門。",
+      "starter": "The",
+      "answer": "The park is free, but this should not obscure the fact that it closes early.",
+      "answerZh": "公園免費開放，但不應因此忽略它很早便關門。",
+      "highlight": "The park is free, but this should not obscure the fact that it closes early.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q11",
+      "number": 11,
+      "prompt": "We should remember that the hall's roof leaks, although the hall is new.",
+      "promptZh": "禮堂雖然是新的，仍要留意它的屋頂漏水。",
+      "starter": "The",
+      "answer": "The hall is new, but this should not obscure the fact that its roof leaks.",
+      "answerZh": "禮堂雖然新，但我們不應因此忽略屋頂漏水。",
+      "highlight": "The hall is new, but this should not obscure the fact that its roof leaks.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q12",
+      "number": 12,
+      "prompt": "Tom broke the vase. We should not overlook the fact that he told the truth.",
+      "promptZh": "湯姆打破了花瓶，但我們不應忽略他說了實話。",
+      "starter": "Tom",
+      "answer": "Tom broke the vase. This should not obscure the fact that he told the truth.",
+      "answerZh": "湯姆打破了花瓶，但不應因此忽略他說了實話。",
+      "highlight": "Tom broke the vase. This should not obscure the fact that he told the truth.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss413-q13",
+      "number": 13,
+      "prompt": "The train is quicker, but we should bear in mind that it costs twice as much.",
+      "promptZh": "火車較快，但我們要留意車費是兩倍。",
+      "starter": "The",
+      "answer": "The train is quicker, but this should not obscure the fact that it costs twice as much.",
+      "answerZh": "火車較快，但不應因此忽略車費是兩倍。",
+      "highlight": "The train is quicker, but this should not obscure the fact that it costs twice as much.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss413-q14",
+      "number": 14,
+      "prompt": "Although the dress is on sale, we should remember that it needs fixing.",
+      "promptZh": "連身裙雖然正在減價，但也要記得它需要修補。",
+      "starter": "The",
+      "answer": "The dress is on sale, but this should not obscure the fact that it needs fixing.",
+      "answerZh": "連身裙正在減價，但不應因此忽略它需要修補。",
+      "highlight": "The dress is on sale, but this should not obscure the fact that it needs fixing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss413-q15",
+      "number": 15,
+      "prompt": "The school won a prize. The fact that its playground is unsafe should not be forgotten.",
+      "promptZh": "學校得了獎，但操場並不安全這一點不應被忘記。",
+      "starter": "The",
+      "answer": "The school won a prize. This should not obscure the fact that its playground is unsafe.",
+      "answerZh": "學校得了獎，但我們不應因此忽略操場並不安全。",
+      "highlight": "The school won a prize. This should not obscure the fact that its playground is unsafe.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss413-q16",
+      "number": 16,
+      "prompt": "We should not forget that Mandy played from memory, although she missed a note.",
+      "promptZh": "雖然文迪漏奏了一個音，但別忘了她是背譜演奏的。",
+      "starter": "Mandy",
+      "answer": "Mandy missed a note, but this should not obscure the fact that she played from memory.",
+      "answerZh": "文迪漏奏了一個音，但不應因此忽略她是背譜演奏的。",
+      "highlight": "Mandy missed a note, but this should not obscure the fact that she played from memory.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss413-q17",
+      "number": 17,
+      "prompt": "The film won an award, but this should not distract us from the fact that it lost money.",
+      "promptZh": "電影得了獎，這不應令我們忽略它虧本的事實。",
+      "starter": "The",
+      "answer": "The film won an award, but this should not obscure the fact that it lost money.",
+      "answerZh": "電影得了獎，但不應因此忽略它虧了本。",
+      "highlight": "The film won an award, but this should not obscure the fact that it lost money.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss413-q18",
+      "number": 18,
+      "prompt": "Even though she set a record, we should remember that her team came last.",
+      "promptZh": "雖然她創下了紀錄，但我們也應記得她的隊伍排最後。",
+      "starter": "She",
+      "answer": "She set a record, but this should not obscure the fact that her team came last.",
+      "answerZh": "她創下紀錄，但我們不應因此忽略她的隊伍排最後。",
+      "highlight": "She set a record, but this should not obscure the fact that her team came last.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss413-q19",
+      "number": 19,
+      "prompt": "The new road saves time. We should not forget that it cuts through a village.",
+      "promptZh": "新路省時，但別忘了它穿過一條村落。",
+      "starter": "The",
+      "answer": "The new road saves time. This should not obscure the fact that it cuts through a village.",
+      "answerZh": "新路節省時間，但別因此忽略它穿過一條村落。",
+      "highlight": "The new road saves time. This should not obscure the fact that it cuts through a village.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss413-q20",
+      "number": 20,
+      "prompt": "Sales rose, but the fact that profits fell for a second year should not be overlooked.",
+      "promptZh": "銷量上升，但利潤連續第二年下跌這一點不應被忽略。",
+      "starter": "Sales",
+      "answer": "Sales rose, but this should not obscure the fact that profits fell for a second year.",
+      "answerZh": "銷量上升，但不應因此忽略利潤已連續第二年下跌。",
+      "highlight": "Sales rose, but this should not obscure the fact that profits fell for a second year.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss413-q21",
+      "number": 21,
+      "prompt": "We should remember that we doubled our score, although our class came last.",
+      "promptZh": "雖然我們班包尾，但要記得我們取得的分數已倍增。",
+      "starter": "Our",
+      "answer": "Our class came last, but this should not obscure the fact that we doubled our score.",
+      "answerZh": "我們班包尾，但不應因此忽略我們的得分已倍增。",
+      "highlight": "Our class came last, but this should not obscure the fact that we doubled our score.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss413-q22",
+      "number": 22,
+      "prompt": "The shop is busy. This should not distract us from the fact that three members of staff are away.",
+      "promptZh": "店裏很忙，但我們不應因此忽略有三名職員不在。",
+      "starter": "The",
+      "answer": "The shop is busy. This should not obscure the fact that three members of staff are away.",
+      "answerZh": "店裏生意繁忙，但也要留意有三名職員不在。",
+      "highlight": "The shop is busy. This should not obscure the fact that three members of staff are away.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss413-q23",
+      "number": 23,
+      "prompt": "The singer was outstanding, but it is important to remember that the musicians had only one rehearsal.",
+      "promptZh": "歌手表現出色，但也要記得樂手只綵排過一次。",
+      "starter": "The",
+      "answer": "The singer was outstanding, but this should not obscure the fact that the musicians had only one rehearsal.",
+      "answerZh": "歌手表現出色，但不應因此忽略樂手只綵排過一次。",
+      "highlight": "The singer was outstanding, but this should not obscure the fact that the musicians had only one rehearsal.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss413-q24",
+      "number": 24,
+      "prompt": "Although the homes are selling well, we should remember that most local families cannot afford them.",
+      "promptZh": "雖然這些住宅銷情理想，但要記得大部分區內家庭都買不起。",
+      "starter": "The",
+      "answer": "The homes are selling well, but this should not obscure the fact that most local families cannot afford them.",
+      "answerZh": "這些住宅銷情理想，但不應因此忽略大部分區內家庭都負擔不起。",
+      "highlight": "The homes are selling well, but this should not obscure the fact that most local families cannot afford them.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss413-q25",
+      "number": 25,
+      "prompt": "My brother won a medal. The fact that the judges made a mistake should not be overlooked.",
+      "promptZh": "弟弟贏了獎牌，但評判出錯這一點也不應被忽略。",
+      "starter": "My",
+      "answer": "My brother won a medal. This should not obscure the fact that the judges made a mistake.",
+      "answerZh": "弟弟贏得獎牌，但我們不應因此忽略評判犯了錯。",
+      "highlight": "My brother won a medal. This should not obscure the fact that the judges made a mistake.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss413-q26",
+      "number": 26,
+      "prompt": "The team is unbeaten, but we should not let this hide the fact that it has played only twice.",
+      "promptZh": "球隊保持不敗，但我們不應因而看漏了球隊只比賽了兩次。",
+      "starter": "The",
+      "answer": "The team is unbeaten, but this should not obscure the fact that it has played only twice.",
+      "answerZh": "球隊仍未嘗敗績，但別因此忽略球隊只比賽了兩次。",
+      "highlight": "The team is unbeaten, but this should not obscure the fact that it has played only twice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss413-q27",
+      "number": 27,
+      "prompt": "We should not overlook the fact that the hotel still has no ramp, although it has a new entrance.",
+      "promptZh": "酒店雖然有了新入口，我們卻不應忽略它仍然沒有斜道。",
+      "starter": "The",
+      "answer": "The hotel has a new entrance, but this should not obscure the fact that it still has no ramp.",
+      "answerZh": "酒店有了新入口，但我們不應因此忽略酒店仍然沒有斜道。",
+      "highlight": "The hotel has a new entrance, but this should not obscure the fact that it still has no ramp.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss413-q28",
+      "number": 28,
+      "prompt": "We raised more money than expected. It is important to remember that the work is far from complete.",
+      "promptZh": "我們籌得的款項比預期多，但要緊記工作距離完成還很遠。",
+      "starter": "We",
+      "answer": "We raised more money than expected. This should not obscure the fact that the work is far from complete.",
+      "answerZh": "我們籌得的款項比預期多，但不應因此忽略工作距離完成還很遠。",
+      "highlight": "We raised more money than expected. This should not obscure the fact that the work is far from complete.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss413-q29",
+      "number": 29,
+      "prompt": "My friend closed her shop, but we should not forget that she paid every supplier in full.",
+      "promptZh": "朋友的店舖結業了，但別忘了她向每個供應商付清了貨款。",
+      "starter": "My",
+      "answer": "My friend closed her shop, but this should not obscure the fact that she paid every supplier in full.",
+      "answerZh": "朋友結束了店舖的業務，但別因此忽略她已向每個供應商付清貨款。",
+      "highlight": "My friend closed her shop, but this should not obscure the fact that she paid every supplier in full.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss413-q30",
+      "number": 30,
+      "prompt": "Even though the report is short, we should keep in mind that it includes the views of over a hundred children.",
+      "promptZh": "雖然報告篇幅不長，但要留意當中有超過一百名兒童的意見。",
+      "starter": "The",
+      "answer": "The report is short, but this should not obscure the fact that it includes the views of over a hundred children.",
+      "answerZh": "報告篇幅雖短，但不應因此忽略它收錄了超過一百名兒童的意見。",
+      "highlight": "The report is short, but this should not obscure the fact that it includes the views of over a hundred children.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss413-q31",
+      "number": 31,
+      "prompt": "The club won the league and reached the cup final. We should remember that it lost half its members.",
+      "promptZh": "球會贏得聯賽冠軍，還晉身盃賽決賽，但我們要記得它流失了一半會員。",
+      "starter": "The",
+      "answer": "The club won the league and reached the cup final. This should not obscure the fact that it lost half its members.",
+      "answerZh": "球會贏得聯賽冠軍，又晉身盃賽決賽，但我們不應因此忽略它流失了一半會員。",
+      "highlight": "The club won the league and reached the cup final. This should not obscure the fact that it lost half its members.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss413-q32",
+      "number": 32,
+      "prompt": "We should remember that Elsa learnt the whole piece in a day, although she played the last part slowly.",
+      "promptZh": "雖然艾莎把最後一段奏得很慢，但要記得她只花一天就學會了整首樂曲。",
+      "starter": "Elsa",
+      "answer": "Elsa played the last part slowly, but this should not obscure the fact that she learnt the whole piece in a day.",
+      "answerZh": "艾莎最後一段演奏得慢，但別因此忽略她只花了一天就學會了整首樂曲。",
+      "highlight": "Elsa played the last part slowly, but this should not obscure the fact that she learnt the whole piece in a day.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 17,
+        "answerPage": 17,
+        "answerZhPage": 17
+      }
+    },
+    {
+      "id": "ss413-q33",
+      "number": 33,
+      "prompt": "The council has added a morning bus. We should not let this hide the fact that there is still no evening service to the village.",
+      "promptZh": "市議會加開了一班早上行駛的巴士，但我們不應因而忽略晚上仍沒有巴士前往村裏。",
+      "starter": "The",
+      "answer": "The council has added a morning bus. This should not obscure the fact that there is still no evening service to the village.",
+      "answerZh": "市議會增設了早上的巴士班次，但不應因此忽略晚上仍沒有巴士前往村裏。",
+      "highlight": "The council has added a morning bus. This should not obscure the fact that there is still no evening service to the village.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 18,
+        "answerPage": 18,
+        "answerZhPage": 18
+      }
+    },
+    {
+      "id": "ss413-q34",
+      "number": 34,
+      "prompt": "The scheme has attracted new shops, but it is important to remember that older businesses have received no help.",
+      "promptZh": "這項計劃吸引了新店進駐，但要緊記原有商戶並沒有得到任何幫助。",
+      "starter": "The",
+      "answer": "The scheme has attracted new shops, but this should not obscure the fact that older businesses have received no help.",
+      "answerZh": "這項計劃吸引了新店進駐，但我們不應因此忽略經營較久的商戶沒有得到任何幫助。",
+      "highlight": "The scheme has attracted new shops, but this should not obscure the fact that older businesses have received no help.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 18,
+        "answerPage": 18,
+        "answerZhPage": 18
+      }
+    },
+    {
+      "id": "ss413-q35",
+      "number": 35,
+      "prompt": "Our team got the highest mark. The fact that we handed in the work two days late should not be forgotten.",
+      "promptZh": "我們這組得分最高，但仍須記住我們遲了兩天交功課。",
+      "starter": "Our",
+      "answer": "Our team got the highest mark. This should not obscure the fact that we handed in the work two days late.",
+      "answerZh": "我們這組得分最高，但不應因此忽略我們遲了兩天交功課。",
+      "highlight": "Our team got the highest mark. This should not obscure the fact that we handed in the work two days late.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 18,
+        "answerPage": 18,
+        "answerZhPage": 18
+      }
+    },
+    {
+      "id": "ss413-q36",
+      "number": 36,
+      "prompt": "Although the library has fewer visitors, we should not overlook the fact that more people are borrowing books online.",
+      "promptZh": "雖然到圖書館的人數減少，但我們不應忽略多了人在網上借書。",
+      "starter": "The",
+      "answer": "The library has fewer visitors, but this should not obscure the fact that more people are borrowing books online.",
+      "answerZh": "到圖書館的人少了，但不應因此忽略在網上借書的人多了。",
+      "highlight": "The library has fewer visitors, but this should not obscure the fact that more people are borrowing books online.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 18,
+        "answerPage": 18,
+        "answerZhPage": 18
+      }
+    },
+    {
+      "id": "ss413-q37",
+      "number": 37,
+      "prompt": "The village escaped the worst of the storm. We should not overlook the fact that some residents are still without electricity.",
+      "promptZh": "這條村避過了風暴最猛烈的吹襲，但我們不應忽略部分村民仍然沒有電力供應。",
+      "starter": "The",
+      "answer": "The village escaped the worst of the storm. This should not obscure the fact that some residents are still without electricity.",
+      "answerZh": "這條村避過了風暴最猛烈的吹襲，但我們不應因此忽略部分村民仍然沒有電力供應。",
+      "highlight": "The village escaped the worst of the storm. This should not obscure the fact that some residents are still without electricity.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 18,
+        "answerPage": 18,
+        "answerZhPage": 18
+      }
+    },
+    {
+      "id": "ss413-q38",
+      "number": 38,
+      "prompt": "We should bear in mind that the new bridge has no path for walkers, although it has cut journey times.",
+      "promptZh": "雖然新橋縮短了車程，但要留意橋上沒有人行道。",
+      "starter": "The",
+      "answer": "The new bridge has cut journey times, but this should not obscure the fact that it has no path for walkers.",
+      "answerZh": "新橋縮短了車程，但別因此忽略橋上沒有人行道。",
+      "highlight": "The new bridge has cut journey times, but this should not obscure the fact that it has no path for walkers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 18,
+        "answerPage": 18,
+        "answerZhPage": 18
+      }
+    },
+    {
+      "id": "ss413-q39",
+      "number": 39,
+      "prompt": "We sold every ticket and covered our costs. We should not forget that we left two names off the programme.",
+      "promptZh": "我們售罄了門票，也收回了成本，但別忘了我們在節目表上漏印了兩個名字。",
+      "starter": "We",
+      "answer": "We sold every ticket and covered our costs. This should not obscure the fact that we left two names off the programme.",
+      "answerZh": "我們賣出了所有門票，收入也足以抵銷開支，但不應因此忽略節目表漏了兩個名字。",
+      "highlight": "We sold every ticket and covered our costs. This should not obscure the fact that we left two names off the programme.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 18,
+        "answerPage": 18,
+        "answerZhPage": 18
+      }
+    },
+    {
+      "id": "ss413-q40",
+      "number": 40,
+      "prompt": "Sales rose in May, but this should not distract us from the fact that one branch accounted for most of the increase.",
+      "promptZh": "五月銷售額有所上升，但我們不應因而忽略大部分增長來自一間分店。",
+      "starter": "Sales",
+      "answer": "Sales rose in May, but this should not obscure the fact that one branch accounted for most of the increase.",
+      "answerZh": "五月銷售額上升，但別因此忽略大部分增長來自一間分店。",
+      "highlight": "Sales rose in May, but this should not obscure the fact that one branch accounted for most of the increase.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 18,
+        "answerPage": 18,
+        "answerZhPage": 18
+      }
+    },
+    {
+      "id": "ss413-q41",
+      "number": 41,
+      "prompt": "We should remember that the article quotes only one witness, although it has been shared thousands of times.",
+      "promptZh": "這篇文章雖被分享了數千次，但要記得它只引述了一名目擊者的話。",
+      "starter": "The",
+      "answer": "The article has been shared thousands of times, but this should not obscure the fact that it quotes only one witness.",
+      "answerZh": "這篇文章被分享了數千次，但我們不應因此忽略文章只引述了一名目擊者的話。",
+      "highlight": "The article has been shared thousands of times, but this should not obscure the fact that it quotes only one witness.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 18,
+        "answerPage": 18,
+        "answerZhPage": 18
+      }
+    },
+    {
+      "id": "ss413-q42",
+      "number": 42,
+      "prompt": "Even though the train reached the station on time, we should not forget that some passengers had been standing for two hours.",
+      "promptZh": "儘管列車準時到站，我們也不應忘記部分乘客已站了兩小時。",
+      "starter": "The",
+      "answer": "The train reached the station on time, but this should not obscure the fact that some passengers had been standing for two hours.",
+      "answerZh": "列車準時到站，但我們不應因此忽略部分乘客已站了兩小時。",
+      "highlight": "The train reached the station on time, but this should not obscure the fact that some passengers had been standing for two hours.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 19,
+        "answerPage": 19,
+        "answerZhPage": 19
+      }
+    },
+    {
+      "id": "ss413-q43",
+      "number": 43,
+      "prompt": "The factory has reduced waste by half. We should not let this hide the fact that workers still have to sort it by hand.",
+      "promptZh": "工廠減少了一半廢料，但我們不應因此忽略工人仍要以人手為廢料分類。",
+      "starter": "The",
+      "answer": "The factory has reduced waste by half. This should not obscure the fact that workers still have to sort it by hand.",
+      "answerZh": "工廠的廢料減少了一半，但不應因此忽略工人仍須以人手分類。",
+      "highlight": "The factory has reduced waste by half. This should not obscure the fact that workers still have to sort it by hand.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 13,
+        "questionPage": 13,
+        "promptZhPage": 13,
+        "starterPage": 13,
+        "answerNumberPage": 19,
+        "answerPage": 19,
+        "answerZhPage": 19
+      }
+    },
+    {
+      "id": "ss413-q44",
+      "number": 44,
+      "prompt": "The race had to be cancelled, but the fact that the volunteers had already raised enough to repair the roof should not be forgotten.",
+      "promptZh": "賽事雖然被迫取消，但仍要記住義工早已籌得足夠款項修葺屋頂。",
+      "starter": "The",
+      "answer": "The race had to be cancelled, but this should not obscure the fact that the volunteers had already raised enough to repair the roof.",
+      "answerZh": "賽事被迫取消，但別因此忽略義工早已籌得足夠款項修葺屋頂。",
+      "highlight": "The race had to be cancelled, but this should not obscure the fact that the volunteers had already raised enough to repair the roof.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 13,
+        "questionPage": 13,
+        "promptZhPage": 13,
+        "starterPage": 13,
+        "answerNumberPage": 19,
+        "answerPage": 19,
+        "answerZhPage": 19
+      }
+    },
+    {
+      "id": "ss413-q45",
+      "number": 45,
+      "prompt": "The project was completed ahead of schedule. It is important to remember that none of the flats is big enough for a family of five.",
+      "promptZh": "工程提早完成，但要緊記當中沒有一個單位足以容納五口之家。",
+      "starter": "The",
+      "answer": "The project was completed ahead of schedule. This should not obscure the fact that none of the flats is big enough for a family of five.",
+      "answerZh": "工程提早完成了，但不應因此忽略當中沒有一個單位大得足以容納五口之家。",
+      "highlight": "The project was completed ahead of schedule. This should not obscure the fact that none of the flats is big enough for a family of five.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 13,
+        "questionPage": 13,
+        "promptZhPage": 13,
+        "starterPage": 13,
+        "answerNumberPage": 19,
+        "answerPage": 19,
+        "answerZhPage": 19
+      }
+    },
+    {
+      "id": "ss413-q46",
+      "number": 46,
+      "prompt": "The hotel has gained a star and doubled its profits. We should remember that its staff have not had a pay rise for three years.",
+      "promptZh": "酒店的評級上升了一星，利潤翻了一倍，但要記得員工已有三年沒有加薪。",
+      "starter": "The",
+      "answer": "The hotel has gained a star and doubled its profits. This should not obscure the fact that its staff have not had a pay rise for three years.",
+      "answerZh": "酒店多了一顆星，利潤也倍增，但我們不應因此忽略員工已三年沒有加薪。",
+      "highlight": "The hotel has gained a star and doubled its profits. This should not obscure the fact that its staff have not had a pay rise for three years.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 13,
+        "questionPage": 13,
+        "promptZhPage": 13,
+        "starterPage": 13,
+        "answerNumberPage": 19,
+        "answerPage": 19,
+        "answerZhPage": 19
+      }
+    },
+    {
+      "id": "ss413-q47",
+      "number": 47,
+      "prompt": "We should not overlook the fact that the exhibition included work by only two local artists, although it drew a record crowd.",
+      "promptZh": "雖然入場人數創了紀錄，但我們不應忽略參展的本地藝術家只有兩位。",
+      "starter": "The",
+      "answer": "The exhibition drew a record crowd, but this should not obscure the fact that it included work by only two local artists.",
+      "answerZh": "展覽吸引了破紀錄的人流，但不應因此忽略參展的本地藝術家只有兩位。",
+      "highlight": "The exhibition drew a record crowd, but this should not obscure the fact that it included work by only two local artists.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 14,
+        "questionPage": 14,
+        "promptZhPage": 14,
+        "starterPage": 14,
+        "answerNumberPage": 19,
+        "answerPage": 19,
+        "answerZhPage": 19
+      }
+    },
+    {
+      "id": "ss413-q48",
+      "number": 48,
+      "prompt": "The committee approved the plan by a large majority. This should not distract us from the fact that the pupils most affected had no vote.",
+      "promptZh": "委員會以大比數通過計劃，但我們不應因而忽略最受影響的學生沒有投票權。",
+      "starter": "The",
+      "answer": "The committee approved the plan by a large majority. This should not obscure the fact that the pupils most affected had no vote.",
+      "answerZh": "委員會以大比數通過計劃，但我們不應因此忽略最受影響的學生沒有投票權。",
+      "highlight": "The committee approved the plan by a large majority. This should not obscure the fact that the pupils most affected had no vote.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 14,
+        "questionPage": 14,
+        "promptZhPage": 14,
+        "starterPage": 14,
+        "answerNumberPage": 19,
+        "answerPage": 19,
+        "answerZhPage": 19
+      }
+    },
+    {
+      "id": "ss413-q49",
+      "number": 49,
+      "prompt": "Although the average waiting time has fallen to ten days, we should remember that some applicants still wait more than a month.",
+      "promptZh": "雖然平均輪候時間已減至十天，但要記得部分申請人仍要等候超過一個月。",
+      "starter": "The",
+      "answer": "The average waiting time has fallen to ten days, but this should not obscure the fact that some applicants still wait more than a month.",
+      "answerZh": "平均輪候時間縮短至十天，但別因此忽略仍有部分申請人要等候超過一個月。",
+      "highlight": "The average waiting time has fallen to ten days, but this should not obscure the fact that some applicants still wait more than a month.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 14,
+        "questionPage": 14,
+        "promptZhPage": 14,
+        "starterPage": 14,
+        "answerNumberPage": 19,
+        "answerPage": 19,
+        "answerZhPage": 19
+      }
+    },
+    {
+      "id": "ss413-q50",
+      "number": 50,
+      "prompt": "The charity reached its target a week early, but the fact that most of the families it helped last winter still need support should not be overlooked.",
+      "promptZh": "慈善機構提早一星期達標，但不應忽略去年冬天獲它幫助的大部分家庭仍然需要支援。",
+      "starter": "The",
+      "answer": "The charity reached its target a week early, but this should not obscure the fact that most of the families it helped last winter still need support.",
+      "answerZh": "慈善機構提早一星期達標，但我們不應因此忽略去年冬天獲該機構幫助的大部分家庭仍然需要支援。",
+      "highlight": "The charity reached its target a week early, but this should not obscure the fact that most of the families it helped last winter still need support.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 14,
+        "questionPage": 14,
+        "promptZhPage": 14,
+        "starterPage": 14,
+        "answerNumberPage": 19,
+        "answerPage": 19,
+        "answerZhPage": 19
+      }
+    }
+  ],
+  "formula": "Clause 1, but this should not obscure the fact that + clause 2.",
+  "example": "The recent improvement should not obscure the fact that long-term performance remains weak.",
+  "exampleZh": "儘管近期有所改善，我們也不應忽略長期表現仍然欠佳這個事實。",
+  "source": {
+    "pageCount": 19,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "answerPages": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "file": "ss413.pdf",
+    "briefPage": 68,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "a510d4cfe315bb07e2d7ad0620681a1c4cedc896e4742b25304961bfef895e87",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss413.76ea880dfd374e85f28d633b1d33f965.bin",
+    "bytes": 4783872,
+    "sha256": "76ea880dfd374e85f28d633b1d33f9650108a3f3d8843c37736fbc2121fc16aa",
+    "ranges": {
+      "ss413-example-01": [
+        0,
+        44736,
+        "c511d2d7fa2d707dfe064995b5b246b8a411cdad4d8c8203214a11cacb39cedc"
+      ],
+      "ss413-example-02": [
+        44736,
+        46848,
+        "44cafbd98dfed44881271ae5515ed6c6bedb575e2bc5cab8a0e6694a5e0b8e7d"
+      ],
+      "ss413-q01:prompt": [
+        91584,
+        26304,
+        "c6a939cf39541c3bd97fb55d8900483d2613145b718b73c26044f53cdd38c925"
+      ],
+      "ss413-q01:answer": [
+        117888,
+        31680,
+        "2c4acba2fa3d0677662284d0f5623166bef0557b7f40ce1fb59ab4e605fefdd9"
+      ],
+      "ss413-q02:prompt": [
+        149568,
+        28992,
+        "e0a9a9faec55ea59fa95c91f79b8e868d9fc1083db5cc6692c795f8986f044d9"
+      ],
+      "ss413-q02:answer": [
+        178560,
+        32832,
+        "45e86ce8068f9c4bde5991a50e2d46abb87506371890d0b7402ed2c6ef81a05c"
+      ],
+      "ss413-q03:prompt": [
+        211392,
+        30528,
+        "b32998413a747d6da17ebe5e16fdbbd1404a309354947968df5667dd7e9fce3a"
+      ],
+      "ss413-q03:answer": [
+        241920,
+        33600,
+        "04d63deba6fde0adb9ae68811c1df6c858430be8a3d452eeb125863c8dd43c07"
+      ],
+      "ss413-q04:prompt": [
+        275520,
+        32832,
+        "0ccaf56b4c1e886fd74625c707adc46431ef5d1f4f9c76760b4285fb21a0054d"
+      ],
+      "ss413-q04:answer": [
+        308352,
+        33216,
+        "3cf8bf1e0e39bb8083a58d72c0e3d9a5443e33c9244cfb39b450d2a0244c1e08"
+      ],
+      "ss413-q05:prompt": [
+        341568,
+        28224,
+        "3e15f9992206660648cf17da90925aca0505faed2c3f50e72f32cfa5e2dc12f6"
+      ],
+      "ss413-q05:answer": [
+        369792,
+        33792,
+        "000f901bb9412bb303193e3bed0ee6a6183ddffeede4ad9113984b61aa1fdeaf"
+      ],
+      "ss413-q06:prompt": [
+        403584,
+        32256,
+        "7156567e862e519d6c22e583af2d86845cddd58cd1831c9560a0eb2040108afa"
+      ],
+      "ss413-q06:answer": [
+        435840,
+        36096,
+        "ad672d700103b1aee21dd764e9378ed68191e2d32b5f91457a650788f3a48d36"
+      ],
+      "ss413-q07:prompt": [
+        471936,
+        35904,
+        "332d3867ef1ece65f938adecccca9c50010f105fc75db5e6a84caece89d07599"
+      ],
+      "ss413-q07:answer": [
+        507840,
+        38976,
+        "d38b29b7f0d13609dc686b9ca7c045fbc5005050bfe29c1cf15c10a369b60645"
+      ],
+      "ss413-q08:prompt": [
+        546816,
+        31488,
+        "aa8223589a9f7cc56baa6c5c7b21bb0392c47235f65d8f1aede672b3f49e30bf"
+      ],
+      "ss413-q08:answer": [
+        578304,
+        37248,
+        "e525fa4af42b7704af40b81ca04ba9a3d59ac9505b0610a394a6021d7b962c9f"
+      ],
+      "ss413-q09:prompt": [
+        615552,
+        37440,
+        "3289de99e615b95ec66693704e698ad51b6b6b8a37ea5162068f3bf2ded69812"
+      ],
+      "ss413-q09:answer": [
+        652992,
+        33792,
+        "5d31da7df104a314f7b15f3887fedee39ff1c8754700e35f65a2e21677ebf088"
+      ],
+      "ss413-q10:prompt": [
+        686784,
+        34176,
+        "1caf2edb748ac3c1d6f1165a50f11b579f26113242671413c21362773ccd9279"
+      ],
+      "ss413-q10:answer": [
+        720960,
+        39360,
+        "547b6f2de319c4999cfedb78f0287d5ba3f792407ed6e5653dacec7473097626"
+      ],
+      "ss413-q11:prompt": [
+        760320,
+        33216,
+        "fc1059841c9610412accbf10d21f20fccaec607b7ddb4db50e1b83a12a21c6ce"
+      ],
+      "ss413-q11:answer": [
+        793536,
+        36096,
+        "e95d5dd71e34b88a19ae44a1879dc5eaca4598d47a15750185ddf145f38c01cb"
+      ],
+      "ss413-q12:prompt": [
+        829632,
+        38784,
+        "f67bd7ff43653ae2b5cd454a5ff65d784589d01727c918ec968aee28be8515f9"
+      ],
+      "ss413-q12:answer": [
+        868416,
+        38976,
+        "00e35b47cb51280dce8655bbcee89f25cdb7da8f292c13085a058bab80822749"
+      ],
+      "ss413-q13:prompt": [
+        907392,
+        38400,
+        "1e5975381273d066cd9f6c69dbc496d8b646513c6119aab7df14021b39dbf598"
+      ],
+      "ss413-q13:answer": [
+        945792,
+        42432,
+        "4223f86d79f2a0470b611f28716e0b414ee917adeb29d91683f98d8ba5e9eb62"
+      ],
+      "ss413-q14:prompt": [
+        988224,
+        35904,
+        "1271ba807465f794b6370ab28da676d3fa2053a39d4667bc09bf0ccd2e4dba75"
+      ],
+      "ss413-q14:answer": [
+        1024128,
+        39936,
+        "0615b76ea8747490a0cc56e6466254a26818589bd8693315eae9f404c386e548"
+      ],
+      "ss413-q15:prompt": [
+        1064064,
+        43584,
+        "43853b2676940ddc455f185c13f9bd505d4c3fb98c6e8898b7ee5fb23b0e9dc6"
+      ],
+      "ss413-q15:answer": [
+        1107648,
+        43968,
+        "a747bb8ae509cfb9ae4f01214104e7f5360335b89da8bb398cb01082186ea5d8"
+      ],
+      "ss413-q16:prompt": [
+        1151616,
+        38208,
+        "addfa7726f6ed8b28125495cd3b20da46e15e7fd8369aafec4bf71dbcd5e5150"
+      ],
+      "ss413-q16:answer": [
+        1189824,
+        41472,
+        "156e0b700f6e9e48630de24ad9ad515dd1d496202215cdd360e96dff7ecac680"
+      ],
+      "ss413-q17:prompt": [
+        1231296,
+        42816,
+        "5516d675361de276a29aa7dcc21641ee00aad6b3c63e755ae6921528a72b639b"
+      ],
+      "ss413-q17:answer": [
+        1274112,
+        39744,
+        "3391ec59688116c43333d43ac1893c683d7757653ecfba28280a69a608133dbb"
+      ],
+      "ss413-q18:prompt": [
+        1313856,
+        37632,
+        "3396eb74a280854f3169d49a66b496dce386424c480dce10deb642c659d6c6c2"
+      ],
+      "ss413-q18:answer": [
+        1351488,
+        40128,
+        "e2af775e92726384a19080c0673b1f6e37ef8010c924f8150b445a041e89af87"
+      ],
+      "ss413-q19:prompt": [
+        1391616,
+        38784,
+        "97da74d739b204e2bcc1771334da88909e93f3c4b8d798596a714749346a53a2"
+      ],
+      "ss413-q19:answer": [
+        1430400,
+        43584,
+        "1d43c1cbfd833be3fafafd4dc80cb3b86ac2ab9fd040277837c293082cc24647"
+      ],
+      "ss413-q20:prompt": [
+        1473984,
+        40512,
+        "1039a01ca11a7971f6e0b161bffaa2437fc63422da5460daa7723468c38e2ec1"
+      ],
+      "ss413-q20:answer": [
+        1514496,
+        40512,
+        "07afd746cb92b5e495d38fca923a2a2df0348782709939e6062fe94b203a6559"
+      ],
+      "ss413-q21:prompt": [
+        1555008,
+        37824,
+        "65c26549a0b9c40073348d8be03b6f5658d0459504438e3077a4cfec3431e5ff"
+      ],
+      "ss413-q21:answer": [
+        1592832,
+        41088,
+        "a81035d5d7f8dc1991888ba54b06c0f93ebdcf0d52920ee095030402e235b4ff"
+      ],
+      "ss413-q22:prompt": [
+        1633920,
+        48192,
+        "cd0fa0dd7eeebf39cfcc78a682573ce4b61249201c034ba1402416ad9ded2d3d"
+      ],
+      "ss413-q22:answer": [
+        1682112,
+        44352,
+        "0ae7519c80830f905762292b634a07ca5cdf095540fc3a3e9a14bf6c5aca50d1"
+      ],
+      "ss413-q23:prompt": [
+        1726464,
+        51072,
+        "69214e41b3a93abf5efd83c437e04950795e43d80b6bdc8cdc81941b36206043"
+      ],
+      "ss413-q23:answer": [
+        1777536,
+        51648,
+        "a04a2bbe015090ae429e24b2ca2715c88f0e84adf46b09abdd4b5f0aa27a283f"
+      ],
+      "ss413-q24:prompt": [
+        1829184,
+        47232,
+        "944066d76aa279eb3d3498ef869e9142a2a13fc37ff10da2c426c684ef91a58b"
+      ],
+      "ss413-q24:answer": [
+        1876416,
+        51456,
+        "e9c5a25b58e32d4621285e3297338820863023c9cc0e20716afd359e9a3fa673"
+      ],
+      "ss413-q25:prompt": [
+        1927872,
+        43776,
+        "d065feb7c3359d2cc88f33abead8c3a596d4633df32d1a01ceaf070ea24804c7"
+      ],
+      "ss413-q25:answer": [
+        1971648,
+        44160,
+        "252badb898f775592fb0e12f5d5b6cb200622952161d078ec67bdfd6b9c3c674"
+      ],
+      "ss413-q26:prompt": [
+        2015808,
+        45888,
+        "b993e2bc915020bfb2f159c5e2b654951f8fc6e073cd459360d7776e79423096"
+      ],
+      "ss413-q26:answer": [
+        2061696,
+        45696,
+        "f4403ca073e85e01212443a35f11a1d561741823d8158e594ae4c1e3f9732b12"
+      ],
+      "ss413-q27:prompt": [
+        2107392,
+        46656,
+        "55de34db47b8b1cd0cfd1f7937c6311abd6b069444bd2d7ad4d7621f74ccd0ef"
+      ],
+      "ss413-q27:answer": [
+        2154048,
+        45504,
+        "1eb88932485978d2facb8473429c53f3de548429cf85dce9a49aaf2f5bda68de"
+      ],
+      "ss413-q28:prompt": [
+        2199552,
+        50688,
+        "9794f4f0637220ff4d2320d7ecdfdcd6f84dec20476667c0ac4749e78e58b22a"
+      ],
+      "ss413-q28:answer": [
+        2250240,
+        51264,
+        "d5afb6c59fbc63f40a55672913f2c1cd05a18c8848b27e49dec14e2e969432c2"
+      ],
+      "ss413-q29:prompt": [
+        2301504,
+        43584,
+        "c354d2cfc49cea693789461c1abf7430ecb6ea6c9180e6b39db5cabfeb714a8d"
+      ],
+      "ss413-q29:answer": [
+        2345088,
+        48384,
+        "4b5c49e415c6a2dd67da9b14aa757c58bde93a8d3f80bec5728071e2a13e2204"
+      ],
+      "ss413-q30:prompt": [
+        2393472,
+        51840,
+        "921a423755c4ab8f9061adfe98bac57a9de32281328923680ecbbd7b7a7d7e5a"
+      ],
+      "ss413-q30:answer": [
+        2445312,
+        52608,
+        "f7f6227b5f135954839620f2526ffa5458b6c32aa90310f3282ffd60cf42b325"
+      ],
+      "ss413-q31:prompt": [
+        2497920,
+        45312,
+        "9e572a8c8bd38ff0e844c20a8ff14655177139abe464749aa1327d9801785811"
+      ],
+      "ss413-q31:answer": [
+        2543232,
+        52800,
+        "06c750c9356047684838bed2a32500af197002a084811859046c6cca26d8dc25"
+      ],
+      "ss413-q32:prompt": [
+        2596032,
+        47616,
+        "13c4a6b93b6ebfd654931acf30064185a55c35f71cb28bb178c7d4392928af28"
+      ],
+      "ss413-q32:answer": [
+        2643648,
+        51072,
+        "e1d832b2a6061a1d0d011a536d0118038ee29787bf5b5236e65595b9b757ba51"
+      ],
+      "ss413-q33:prompt": [
+        2694720,
+        57216,
+        "5e9d795be90010841e53f0a60fdb274b0b9369b16abe884e6efffa12a6ff830d"
+      ],
+      "ss413-q33:answer": [
+        2751936,
+        57024,
+        "ef831a460ccaefd0735bf182fea12497d6508969a10cc4fa6f2a20ce4f2e8517"
+      ],
+      "ss413-q34:prompt": [
+        2808960,
+        55296,
+        "34b98f3b795b0f75a3654d7ea66f1731d60ceb3de05ac83314d9dfe2c966a0b8"
+      ],
+      "ss413-q34:answer": [
+        2864256,
+        55872,
+        "ccd16954122972e32308682a28bafbad145535d651c8e93b228defe6a8a05883"
+      ],
+      "ss413-q35:prompt": [
+        2920128,
+        49152,
+        "39f8c268d88cfb86379e2ca80aaeeb861f6166a855b194c05ca991406e0d541e"
+      ],
+      "ss413-q35:answer": [
+        2969280,
+        48960,
+        "c558c904e7b9d712b0c8b894b422287c7f413be23e0936cce83d8dd9b8fc9202"
+      ],
+      "ss413-q36:prompt": [
+        3018240,
+        54336,
+        "443785067d004dc34933c963ed9b4a303639c9b60b08c3a86ad5f46fd3960a06"
+      ],
+      "ss413-q36:answer": [
+        3072576,
+        53568,
+        "e308be8ae4a56d9ff4cb11308f1fc96c4ac1871efd1a1005d11ea26aa5fdbb0a"
+      ],
+      "ss413-q37:prompt": [
+        3126144,
+        57408,
+        "2a332122787cdaabc36952ff87a04da21a73aa3c97b03005860433d62a78412f"
+      ],
+      "ss413-q37:answer": [
+        3183552,
+        57792,
+        "d7fa88e314ae722a8fe8a05a9b1e843f5a5696ad845e5efbf5625b3d7626eab9"
+      ],
+      "ss413-q38:prompt": [
+        3241344,
+        49920,
+        "85575ed19bf6c9b6add88149ba7a2183539407b596ae8ab3489c7b04a5ce47bb"
+      ],
+      "ss413-q38:answer": [
+        3291264,
+        51456,
+        "2a14d185bc0fa68c5ae49dd1ac9b87a22b4ebf8f7b05bd4b03cb23e6fa5cd79a"
+      ],
+      "ss413-q39:prompt": [
+        3342720,
+        52224,
+        "72d9a9782aa16943268981141741c414f57eece5777b5d9a99aef13d0fc75480"
+      ],
+      "ss413-q39:answer": [
+        3394944,
+        57984,
+        "b7f1b8144cce3f424a5532ead3e21f6c8c7bb96c738ddc0f0bdb4b35eca84a6f"
+      ],
+      "ss413-q40:prompt": [
+        3452928,
+        55296,
+        "126b5880603c42a0a3a214e47465426ae24be2e8b4bed6eba635d42c0ccde492"
+      ],
+      "ss413-q40:answer": [
+        3508224,
+        52800,
+        "50b811adb698b16f31446e21619eb798c9fba9c3789c7ec75f9d1b1c384e5c2e"
+      ],
+      "ss413-q41:prompt": [
+        3561024,
+        51456,
+        "e9dd716e35b1d42ef02b90203caa82f69b18dbc60224f4738c40a62f08f4f07f"
+      ],
+      "ss413-q41:answer": [
+        3612480,
+        55872,
+        "cad1b4d14d05eacd19d4d3912b02dc0ae2913949d4abfb2678698ebaf2bc25ce"
+      ],
+      "ss413-q42:prompt": [
+        3668352,
+        56256,
+        "e5918d7176a0af1327a646941f78058ef95f63ec9584d59af36f5c7194400982"
+      ],
+      "ss413-q42:answer": [
+        3724608,
+        59712,
+        "3722821210afbec64ecdc25faf9e63486c538377989b5a14e1d97493481a5414"
+      ],
+      "ss413-q43:prompt": [
+        3784320,
+        57408,
+        "7ecf2b7be22f6517f3bf282700b96eecd1b7e6d072351a276785f31afb321031"
+      ],
+      "ss413-q43:answer": [
+        3841728,
+        57024,
+        "68b48ab58320b24caf8c74450125ebaa69f848866175f96b2946ade3db030bc1"
+      ],
+      "ss413-q44:prompt": [
+        3898752,
+        57600,
+        "9eb4cd56332a7dfcc0289023ac75521b7fe84b29291de52dd236faca43b11e00"
+      ],
+      "ss413-q44:answer": [
+        3956352,
+        58752,
+        "9ae78b3566d6614fd63bbdf0749516fbbd79776dbd97b97cd47a13f4a01ab2a3"
+      ],
+      "ss413-q45:prompt": [
+        4015104,
+        61440,
+        "14f6202b62692bce25ac2b2efefe7b8863cc61f28f89ef219280dcf45dfab5d5"
+      ],
+      "ss413-q45:answer": [
+        4076544,
+        63744,
+        "e6e3f9b545485f3e786bef10b3ba507730f07eff81e223eb467b3a4672700d22"
+      ],
+      "ss413-q46:prompt": [
+        4140288,
+        61056,
+        "65ab07b6785633aefdd64da50e63a2afb44e84cf76ffe009be741c9a9afa1c67"
+      ],
+      "ss413-q46:answer": [
+        4201344,
+        67776,
+        "7a4a00e84b3d4453f360892a29fefd017f028d12eb16fc42696af45fe1aaf953"
+      ],
+      "ss413-q47:prompt": [
+        4269120,
+        61440,
+        "49e2631414cde01d8c4ca0cf8139745d383bb6a0a280b9b86944e1477e7bbce0"
+      ],
+      "ss413-q47:answer": [
+        4330560,
+        62784,
+        "1dce8c0366c923923721e08c523c64101b74dd1ac0f030f2e6f8bbfcd4549c53"
+      ],
+      "ss413-q48:prompt": [
+        4393344,
+        66816,
+        "d63d27ed457f0a7f0cd26f4f80a978efe42eede0e360a5503619f02e4fc20456"
+      ],
+      "ss413-q48:answer": [
+        4460160,
+        63552,
+        "68ba94edc326059ba194a5acf0d4231aa66950d671503521464889fcf770debe"
+      ],
+      "ss413-q49:prompt": [
+        4523712,
+        57984,
+        "fc1979bb61b5148ae6a30910fa7eaff3c6cafc0f5f8e5c56a985fe8990cff429"
+      ],
+      "ss413-q49:answer": [
+        4581696,
+        62976,
+        "facf374b219a01af9c78b2039c039a44f1b2d9c80f3542dda7b7909f67dabd13"
+      ],
+      "ss413-q50:prompt": [
+        4644672,
+        69504,
+        "b6263db983bdb663993dfb7029162beb5468af9dfcf358c3db92f7b45600c353"
+      ],
+      "ss413-q50:answer": [
+        4714176,
+        69696,
+        "b713c49ac67850cdeb4fb8bfdf1e5af8e850bae11a780692d14059e933f56b14"
+      ]
+    }
+  }
+}

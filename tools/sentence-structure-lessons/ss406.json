@@ -1,0 +1,1740 @@
+{
+  "id": "ss406",
+  "order": 406,
+  "slug": "suffice-it-to-say-that",
+  "title": "「Suffice it to say that」只說足以交代情況的一點",
+  "titleZh": "「Suffice it to say that」只說足以交代情況的一點",
+  "titleEn": "Giving just enough detail with “Suffice it to say that”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss406-formula-01",
+      "formula": "Suffice it to say that + clause",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss406-example-01",
+      "en": "Suffice it to say that the launch did not go as planned.",
+      "zh": "細節不必多說，只要說這次發布活動沒有按計劃進行就夠了。",
+      "highlight": "Suffice it to say that"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss406-benefit-01",
+      "zh": "別人問起新產品發布的經過，未必需要聽完整個過程。用例句交代結果，對方便會知道事情不順利，也明白你打算省略細節。",
+      "en": "Someone asking about a product launch may not need the whole story. The example gives the outcome and signals that you are leaving out the details.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss406-benefit-02",
+      "zh": "講故事時，可以挑一件事讓聽者自行想像其餘情況。例如「Suffice it to say that we ordered a second cake.」就能暗示第一個蛋糕很受歡迎。",
+      "en": "When telling a story, you can choose one detail and let listeners fill in the rest. “Suffice it to say that we ordered a second cake” can suggest that the first was popular.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss406-benefit-03",
+      "zh": "遇到涉及私隱的話題，可以只交代對方需要知道的結果。例如說明雙方已達成協議，便可以省去個別人士在會上說過的話。",
+      "en": "On a private matter, you can give just the outcome the listener needs. Reporting that both sides reached an agreement lets you leave out individual remarks made at the meeting.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss406-benefit-04",
+      "zh": "寫報告時，一個能說明問題的數字可以省卻逐一列舉事例的篇幅。用這個句型開首，可以讓讀者知道你認為這個數字已足以說明眼前的問題。",
+      "en": "In a report, one telling figure can save you from listing every example. The opening signals that you consider the figure enough to explain the point at hand.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss406-rule-01",
+      "zh": "這裏 suffice 是「已經足夠」的意思。整個句首相當於「It is enough to say that」。把 Suffice 放在最前面時，用原形，後面依次寫 it、to、say。",
+      "en": "“Suffice” means “be enough”. The whole opening means “It is enough to say that”. Use the base form “Suffice” first, followed by “it”, “to” and “say”.",
+      "examples": [
+        "It is enough to say that we lost.",
+        "Suffice it to say that we lost."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss406-rule-02",
+      "zh": "本課用 that 直接帶出完整的陳述句，say 後不用逗號。即使所說的事已經發生，句首也維持原樣，過去式用在 that 後的分句。",
+      "en": "Use “that” to introduce a complete statement, with no comma after “say”. The opening stays the same even for an event in the past. Mark past time in the clause after “that”.",
+      "examples": [
+        "Suffice it to say that the journey took all night."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss406-rule-03",
+      "zh": "原句若有「All I need to say is that」或「I need only say that」，可把這部分換成本課句首，保留後面的重點。留意分句內的 only 可能另有限制，不能一併刪去。",
+      "en": "Replace “All I need to say is that” or “I need only say that” with the target opening. A second “only” inside the statement may limit the facts, so keep it.",
+      "examples": [
+        "All I need to say is that only one lamp worked.",
+        "Suffice it to say that only one lamp worked."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss406-rule-04",
+      "zh": "如原句先說不必詳述，再交代一件事，只須把那件事放在 that 後。若先交代事情，然後補充「That says enough.」，次序雖然不同，選取的內容仍然一樣。",
+      "en": "If the source says details are unnecessary and then gives a fact, put the fact after “that”. Do the same if the fact comes first and “That says enough” comes last.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss406-rule-05",
+      "zh": "問題若只問需要說多少，答案就是要保留的內容。如句首先限定話題，例如「As for the cost」，須保留這部分和逗號，後面的 suffice 則用小寫。",
+      "en": "If a question simply asks how much needs to be said, keep the information in the reply. Retain a topic such as “As for the cost” and its comma. Use a lower-case “suffice” after it.",
+      "examples": [
+        "As for the cost, suffice it to say that we had to borrow money."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss406-rule-06",
+      "zh": "比較「Suffice it to say that」和「Make no mistake」。前者表示這一點已說明情況，後者加強語氣，提醒讀者不要誤會。若要表示某個形容詞說得太輕，可用「would be an understatement」。",
+      "en": "“Suffice it to say that” signals that one detail is enough. “Make no mistake” gives an emphatic warning against misunderstanding. Use “would be an understatement” when a description is too mild.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「Suffice it to say that」把每題改寫成一句，保留足以交代情況的內容，省去表示不用多說的字句。",
+      "保留原句的時態、否定意思、數字和限制。如原句先指出話題，保留在句首。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence with “Suffice it to say that”. Keep the telling detail and replace the words indicating that no further explanation is needed.",
+      "Keep the original tenses, negatives, figures and restrictions. If the source names the topic first, keep it at the beginning.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss406-q01",
+      "number": 1,
+      "prompt": "It is enough to say that we won.",
+      "promptZh": "只要說我們贏了就夠了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that we won.",
+      "answerZh": "只要說我們贏了就夠了。",
+      "highlight": "Suffice it to say that we won.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q02",
+      "number": 2,
+      "prompt": "I need only say that she smiled.",
+      "promptZh": "我只需說她笑了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that she smiled.",
+      "answerZh": "只要說她笑了就夠了。",
+      "highlight": "Suffice it to say that she smiled.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q03",
+      "number": 3,
+      "prompt": "It snowed. That says enough.",
+      "promptZh": "下雪了。這就足以說明情況。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that it snowed.",
+      "answerZh": "只要說下雪了就夠了。",
+      "highlight": "Suffice it to say that it snowed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q04",
+      "number": 4,
+      "prompt": "All I need to say is that he stayed.",
+      "promptZh": "我只需說他留下來了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that he stayed.",
+      "answerZh": "只要說他留下來了就夠了。",
+      "highlight": "Suffice it to say that he stayed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q05",
+      "number": 5,
+      "prompt": "No details are needed. The trip was short.",
+      "promptZh": "無須詳述。旅程很短。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the trip was short.",
+      "answerZh": "不必詳述，只說旅程很短就夠了。",
+      "highlight": "Suffice it to say that the trip was short.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q06",
+      "number": 6,
+      "prompt": "It is enough to say they agreed.",
+      "promptZh": "只要說他們同意了就夠了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that they agreed.",
+      "answerZh": "只要說他們同意了就夠了。",
+      "highlight": "Suffice it to say that they agreed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q07",
+      "number": 7,
+      "prompt": "One fact says it all. The dog ran away.",
+      "promptZh": "一件事便說明了一切。狗兒跑掉了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the dog ran away.",
+      "answerZh": "只要說狗兒跑掉了就夠了。",
+      "highlight": "Suffice it to say that the dog ran away.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q08",
+      "number": 8,
+      "prompt": "I only need to say that I ate everything.",
+      "promptZh": "我只需說自己把食物全吃光了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that I ate everything.",
+      "answerZh": "只要說我把食物全吃光了就夠了。",
+      "highlight": "Suffice it to say that I ate everything.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q09",
+      "number": 9,
+      "prompt": "All that needs saying is that you were right.",
+      "promptZh": "只要說你是對的就夠了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that you were right.",
+      "answerZh": "只要說你是對的就夠了。",
+      "highlight": "Suffice it to say that you were right.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q10",
+      "number": 10,
+      "prompt": "The twins slept well. That alone tells you enough.",
+      "promptZh": "那對雙胞胎睡得很好。說這些已經足夠。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the twins slept well.",
+      "answerZh": "只要說那對雙胞胎睡得很好就夠了。",
+      "highlight": "Suffice it to say that the twins slept well.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q11",
+      "number": 11,
+      "prompt": "What is the one thing I need to tell you? Everyone was laughing.",
+      "promptZh": "我只需告訴你哪一點？大家都在笑。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that everyone was laughing.",
+      "answerZh": "只要說大家都在笑就夠了。",
+      "highlight": "Suffice it to say that everyone was laughing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q12",
+      "number": 12,
+      "prompt": "I need not go into detail. The tent leaked.",
+      "promptZh": "我無須詳述。帳篷漏水。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the tent leaked.",
+      "answerZh": "無須多說，帳篷漏水便足以說明情況。",
+      "highlight": "Suffice it to say that the tent leaked.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss406-q13",
+      "number": 13,
+      "prompt": "It is enough to say that we missed the bus.",
+      "promptZh": "說我們錯過了巴士便夠了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that we missed the bus.",
+      "answerZh": "只要說我們錯過了巴士就夠了。",
+      "highlight": "Suffice it to say that we missed the bus.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q14",
+      "number": 14,
+      "prompt": "As for the cake, I need only say that none was left.",
+      "promptZh": "至於蛋糕，我只需說一點也沒有剩下。",
+      "starter": "As",
+      "answer": "As for the cake, suffice it to say that none was left.",
+      "answerZh": "至於蛋糕，只要說一點也沒有剩下就夠了。",
+      "highlight": "As for the cake, suffice it to say that none was left.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q15",
+      "number": 15,
+      "prompt": "All I have to say is that Amy wants to go again.",
+      "promptZh": "我只需說艾美想再去。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that Amy wants to go again.",
+      "answerZh": "只要說艾美想再去就夠了。",
+      "highlight": "Suffice it to say that Amy wants to go again.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q16",
+      "number": 16,
+      "prompt": "One detail tells the whole story. The queue reached the street.",
+      "promptZh": "一個細節已說明了一切。人龍排到街上。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the queue reached the street.",
+      "answerZh": "人龍排到街上，單是這點便足以說明情況。",
+      "highlight": "Suffice it to say that the queue reached the street.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q17",
+      "number": 17,
+      "prompt": "I only need to mention that nobody left early.",
+      "promptZh": "我只需要提一提沒有人提早離開。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that nobody left early.",
+      "answerZh": "只要說沒有人提早離開就夠了。",
+      "highlight": "Suffice it to say that nobody left early.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q18",
+      "number": 18,
+      "prompt": "The bill came to eight hundred dollars. Need I say more?",
+      "promptZh": "帳單總額是八百元。我還需要多說嗎？",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the bill came to eight hundred dollars.",
+      "answerZh": "帳單總額是八百元，這就足以說明情況。",
+      "highlight": "Suffice it to say that the bill came to eight hundred dollars.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q19",
+      "number": 19,
+      "prompt": "I need say no more than that he broke the record.",
+      "promptZh": "我只需說他打破了紀錄。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that he broke the record.",
+      "answerZh": "只要說他打破紀錄就夠了。",
+      "highlight": "Suffice it to say that he broke the record.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q20",
+      "number": 20,
+      "prompt": "There is no need for details. The keys were found.",
+      "promptZh": "無須詳述。鎖匙找到了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the keys were found.",
+      "answerZh": "無須詳述，只說鎖匙找到了就夠了。",
+      "highlight": "Suffice it to say that the keys were found.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q21",
+      "number": 21,
+      "prompt": "As for the journey, it is enough to say that we arrived after midnight.",
+      "promptZh": "至於旅程，只要說我們午夜過後才抵達就夠了。",
+      "starter": "As",
+      "answer": "As for the journey, suffice it to say that we arrived after midnight.",
+      "answerZh": "至於旅程，只要說我們午夜過後才抵達就夠了。",
+      "highlight": "As for the journey, suffice it to say that we arrived after midnight.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q22",
+      "number": 22,
+      "prompt": "All we need to say is that the plan did not last a week.",
+      "promptZh": "我們只需說計劃維持了不足一星期。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the plan did not last a week.",
+      "answerZh": "只須說計劃維持了不足一星期就夠了。",
+      "highlight": "Suffice it to say that the plan did not last a week.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q23",
+      "number": 23,
+      "prompt": "What one detail says it all? My older brother read the book twice.",
+      "promptZh": "哪一個細節足以說明一切？哥哥把這本書讀了兩遍。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that my older brother read the book twice.",
+      "answerZh": "只要說哥哥把這本書讀了兩遍就夠了。",
+      "highlight": "Suffice it to say that my older brother read the book twice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q24",
+      "number": 24,
+      "prompt": "I need only mention that all the tickets were sold within minutes.",
+      "promptZh": "我只需提一提門票在幾分鐘內全部售出。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that all the tickets were sold within minutes.",
+      "answerZh": "只要說門票在幾分鐘內全部售出就夠了。",
+      "highlight": "Suffice it to say that all the tickets were sold within minutes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss406-q25",
+      "number": 25,
+      "prompt": "The coach had lost his voice by half-time. That tells you enough.",
+      "promptZh": "到半場時教練已失聲。這就足以說明情況。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the coach had lost his voice by half-time.",
+      "answerZh": "教練到半場時已失聲，這就足以說明情況。",
+      "highlight": "Suffice it to say that the coach had lost his voice by half-time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q26",
+      "number": 26,
+      "prompt": "One fact says it all. The repairs cost more than the car.",
+      "promptZh": "一項事實已說明一切。維修費比車價還高。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the repairs cost more than the car.",
+      "answerZh": "只要說維修費比車價還高就夠了。",
+      "highlight": "Suffice it to say that the repairs cost more than the car.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q27",
+      "number": 27,
+      "prompt": "I need say no more than that neither of us passed the test.",
+      "promptZh": "我只需說我們兩人測驗都不及格。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that neither of us passed the test.",
+      "answerZh": "只要說我們兩人測驗都不及格就夠了。",
+      "highlight": "Suffice it to say that neither of us passed the test.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q28",
+      "number": 28,
+      "prompt": "It is enough to mention that the beach was almost empty at noon.",
+      "promptZh": "只要提一提中午時沙灘幾乎空無一人就夠了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the beach was almost empty at noon.",
+      "answerZh": "只要說中午時沙灘幾乎空無一人就夠了。",
+      "highlight": "Suffice it to say that the beach was almost empty at noon.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q29",
+      "number": 29,
+      "prompt": "We need not go into details. The neighbours could hear us singing.",
+      "promptZh": "我們無須詳述。鄰居也聽到我們唱歌。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the neighbours could hear us singing.",
+      "answerZh": "無須詳述，只要說鄰居也聽到我們唱歌就夠了。",
+      "highlight": "Suffice it to say that the neighbours could hear us singing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q30",
+      "number": 30,
+      "prompt": "On the subject of the weather, all I need to say is that it rained every day.",
+      "promptZh": "說到天氣，我只需說每天下雨。",
+      "starter": "On",
+      "answer": "On the subject of the weather, suffice it to say that it rained every day.",
+      "answerZh": "說到天氣，只要說每天下雨就夠了。",
+      "highlight": "On the subject of the weather, suffice it to say that it rained every day.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q31",
+      "number": 31,
+      "prompt": "We need say no more than that the final scene made my father cry.",
+      "promptZh": "我們只需說最後一幕令爸爸哭了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the final scene made my father cry.",
+      "answerZh": "只要說最後一幕令爸爸哭了就夠了。",
+      "highlight": "Suffice it to say that the final scene made my father cry.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q32",
+      "number": 32,
+      "prompt": "Need I go into detail? The hall had to be cleared twice.",
+      "promptZh": "我還需要細說嗎？禮堂要清場兩次。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the hall had to be cleared twice.",
+      "answerZh": "只要說禮堂要清場兩次就夠了。",
+      "highlight": "Suffice it to say that the hall had to be cleared twice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q33",
+      "number": 33,
+      "prompt": "The children asked for extra homework. That alone says enough.",
+      "promptZh": "孩子們主動要求多做功課。單是這一點已很能說明情況。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the children asked for extra homework.",
+      "answerZh": "單是孩子們主動要求多做功課這一點，已足以說明情況。",
+      "highlight": "Suffice it to say that the children asked for extra homework.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q34",
+      "number": 34,
+      "prompt": "As for the hotel, I only need to say that we checked out before breakfast.",
+      "promptZh": "至於酒店，我只需說我們吃早餐前便退房。",
+      "starter": "As",
+      "answer": "As for the hotel, suffice it to say that we checked out before breakfast.",
+      "answerZh": "至於酒店，只要說我們吃早餐前便退房就夠了。",
+      "highlight": "As for the hotel, suffice it to say that we checked out before breakfast.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q35",
+      "number": 35,
+      "prompt": "It is enough to say that she has not spoken to me since Monday.",
+      "promptZh": "只須說她自星期一起便沒跟我說過話，這就夠了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that she has not spoken to me since Monday.",
+      "answerZh": "只須說她自星期一起便沒跟我說過話，這就夠了。",
+      "highlight": "Suffice it to say that she has not spoken to me since Monday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q36",
+      "number": 36,
+      "prompt": "One fact speaks for itself. Only two people turned up for the meeting.",
+      "promptZh": "一項事實足以說明情況。只有兩人來開會。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that only two people turned up for the meeting.",
+      "answerZh": "只說來開會的僅有兩人就夠了。",
+      "highlight": "Suffice it to say that only two people turned up for the meeting.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q37",
+      "number": 37,
+      "prompt": "I will spare you the details. The manager offered us a full refund.",
+      "promptZh": "我就不細說了。經理主動提出全額退款給我們。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the manager offered us a full refund.",
+      "answerZh": "無須多說，只要說經理主動提出全數退款給我們就夠了。",
+      "highlight": "Suffice it to say that the manager offered us a full refund.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss406-q38",
+      "number": 38,
+      "prompt": "All that needs to be said is that the bridge remained closed for another month.",
+      "promptZh": "只要說大橋再封閉了一個月就夠了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the bridge remained closed for another month.",
+      "answerZh": "只要說大橋再封閉了一個月就夠了。",
+      "highlight": "Suffice it to say that the bridge remained closed for another month.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q39",
+      "number": 39,
+      "prompt": "I need only say that I had to borrow a dry pair of socks.",
+      "promptZh": "我只需說我得向人借一雙乾襪子。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that I had to borrow a dry pair of socks.",
+      "answerZh": "只要說我得向人借一雙乾襪子就夠了。",
+      "highlight": "Suffice it to say that I had to borrow a dry pair of socks.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q40",
+      "number": 40,
+      "prompt": "Regarding the interview, it is enough to mention that they offered me the job that afternoon.",
+      "promptZh": "關於面試，只需提一提他們當天下午便提出聘用我。",
+      "starter": "Regarding",
+      "answer": "Regarding the interview, suffice it to say that they offered me the job that afternoon.",
+      "answerZh": "關於面試，只要說他們當天下午便提出聘用我就夠了。",
+      "highlight": "Regarding the interview, suffice it to say that they offered me the job that afternoon.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q41",
+      "number": 41,
+      "prompt": "We are still eating the soup I made on Sunday. That tells you enough.",
+      "promptZh": "我們還在喝我星期日煮的湯。這就足以說明情況。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that we are still eating the soup I made on Sunday.",
+      "answerZh": "只要說我們還在喝我星期日煮的湯就夠了。",
+      "highlight": "Suffice it to say that we are still eating the soup I made on Sunday.",
+      "acceptedAnswers": [
+        "Suffice it to say that we are still eating the soup that I made on Sunday.",
+        "Suffice it to say that we are still eating the soup which I made on Sunday."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q42",
+      "number": 42,
+      "prompt": "All I need to say is that none of the students wanted the lesson to end.",
+      "promptZh": "我只需說學生沒有一個想下課。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that none of the students wanted the lesson to end.",
+      "answerZh": "只要說學生沒有一個想下課就夠了。",
+      "highlight": "Suffice it to say that none of the students wanted the lesson to end.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q43",
+      "number": 43,
+      "prompt": "The audience was still clapping when the lights came on. Need I say more?",
+      "promptZh": "燈亮起時觀眾還在鼓掌。我還需要多說嗎？",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the audience was still clapping when the lights came on.",
+      "answerZh": "只要說燈亮起時觀眾還在鼓掌就夠了。",
+      "highlight": "Suffice it to say that the audience was still clapping when the lights came on.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q44",
+      "number": 44,
+      "prompt": "I need say no more than that the letter changed the way I saw my grandfather.",
+      "promptZh": "我只需說這封信改變了我對祖父的看法。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the letter changed the way I saw my grandfather.",
+      "answerZh": "只要說這封信改變了我對祖父的看法就夠了。",
+      "highlight": "Suffice it to say that the letter changed the way I saw my grandfather.",
+      "acceptedAnswers": [
+        "Suffice it to say that the letter changed the way that I saw my grandfather.",
+        "Suffice it to say that the letter changed the way in which I saw my grandfather."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q45",
+      "number": 45,
+      "prompt": "As for the result, all we need to mention is that we lost by a single point.",
+      "promptZh": "至於賽果，我們只需提一提我們僅以一分之差落敗。",
+      "starter": "As",
+      "answer": "As for the result, suffice it to say that we lost by a single point.",
+      "answerZh": "至於賽果，只要說我們僅以一分之差落敗就夠了。",
+      "highlight": "As for the result, suffice it to say that we lost by a single point.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q46",
+      "number": 46,
+      "prompt": "It is enough to say that the money raised will keep the centre open for another year.",
+      "promptZh": "只要說籌得的款項能讓中心再營運一年就夠了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the money raised will keep the centre open for another year.",
+      "answerZh": "只要說籌得的款項能讓中心再營運一年就夠了。",
+      "highlight": "Suffice it to say that the money raised will keep the centre open for another year.",
+      "acceptedAnswers": [
+        "Suffice it to say that the money that was raised will keep the centre open for another year.",
+        "Suffice it to say that the money which was raised will keep the centre open for another year."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q47",
+      "number": 47,
+      "prompt": "One detail is enough. The fire alarm went off before I had even started cooking.",
+      "promptZh": "一個細節便足夠。我還未開始做飯，火警鐘便響了。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the fire alarm went off before I had even started cooking.",
+      "answerZh": "我還未開始做飯，火警鐘便響了，這就足以說明情況。",
+      "highlight": "Suffice it to say that the fire alarm went off before I had even started cooking.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q48",
+      "number": 48,
+      "prompt": "There is no need to go into detail. The last bus had left by the time we finished work.",
+      "promptZh": "無須詳述。我們下班時尾班巴士已開走。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the last bus had left by the time we finished work.",
+      "answerZh": "我們下班時尾班巴士已開走，單是這點便足以說明情況。",
+      "highlight": "Suffice it to say that the last bus had left by the time we finished work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q49",
+      "number": 49,
+      "prompt": "All I need to tell you is that the restaurant now has a waiting list of over a hundred names.",
+      "promptZh": "我只需告訴你，餐廳的輪候名單上已有超過一百人。",
+      "starter": "Suffice",
+      "answer": "Suffice it to say that the restaurant now has a waiting list of over a hundred names.",
+      "answerZh": "只要說餐廳的輪候名單上已有超過一百人就夠了。",
+      "highlight": "Suffice it to say that the restaurant now has a waiting list of over a hundred names.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss406-q50",
+      "number": 50,
+      "prompt": "As for the concert, we need say no more than that every seat was taken despite the heavy rain.",
+      "promptZh": "至於音樂會，我們只需說雖然下着大雨，場內仍座無虛席。",
+      "starter": "As",
+      "answer": "As for the concert, suffice it to say that every seat was taken despite the heavy rain.",
+      "answerZh": "至於音樂會，只要說雖然下着大雨，場內仍座無虛席就夠了。",
+      "highlight": "As for the concert, suffice it to say that every seat was taken despite the heavy rain.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Suffice it to say that + clause",
+  "example": "Suffice it to say that the launch did not go as planned.",
+  "exampleZh": "細節不必多說，只要說這次發布活動沒有按計劃進行就夠了。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss406.pdf",
+    "briefPage": 61,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "f84a85622596adb56b889de6dfceb1fdc38c11a9e5abef25d68fae79b4f63a13",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss406.c5e2482db0f237b5efe7eb8403324e43.bin",
+    "bytes": 3199296,
+    "sha256": "c5e2482db0f237b5efe7eb8403324e434d891ec7980c15626af50e0c23bb6c32",
+    "ranges": {
+      "ss406-example-01": [
+        0,
+        29760,
+        "57fe7175a2224a8315d550cf7a136d69d7a2fe50b04778b3daf2af216a648b23"
+      ],
+      "ss406-q01:prompt": [
+        29760,
+        20928,
+        "97fc68884e7a37b95f3f37440b6ceb90e0919131991e5c5b7c034a235dd2ff81"
+      ],
+      "ss406-q01:answer": [
+        50688,
+        21696,
+        "4a6e92f7fcbfd5cb180cb15d199b9401a41af4682efcb93dec5209a3f223aacd"
+      ],
+      "ss406-q02:prompt": [
+        72384,
+        22464,
+        "6248ada3152dd87668bbb676d05c9321284c7495cc902bad117732583f67fb29"
+      ],
+      "ss406-q02:answer": [
+        94848,
+        22272,
+        "05eccbf9d6327fcbd3afe88d97608e9fd75417d2224f72dbf99776c2f5de8851"
+      ],
+      "ss406-q03:prompt": [
+        117120,
+        19392,
+        "7d3e0099974d2025e22375ad7671d425ea56b42f1fdbe7c21d132a74fc23f959"
+      ],
+      "ss406-q03:answer": [
+        136512,
+        21888,
+        "4cbf0635b43109eb940bf48d3c562a554b56ffd5068f6356b54b7dfa0bc229b9"
+      ],
+      "ss406-q04:prompt": [
+        158400,
+        23040,
+        "96cee69b6e9d718b728bf7238916640cc67cfdc5073cd57c9d26ed3e7f088645"
+      ],
+      "ss406-q04:answer": [
+        181440,
+        21696,
+        "123070f49844e9e25dac933dffd65586f11da373a8bbecf82133666fe46422db"
+      ],
+      "ss406-q05:prompt": [
+        203136,
+        28032,
+        "0196e04fe9cdd2a1faf8ddcbc4af06dfa476dd4726f8762b80be3440df59c2c7"
+      ],
+      "ss406-q05:answer": [
+        231168,
+        24192,
+        "1d0d97969522ba0e6e5fb507b15f53c7a0ac2978cc177e82d7c7067ac331d7b4"
+      ],
+      "ss406-q06:prompt": [
+        255360,
+        19968,
+        "30e783d4716f6f2e4d41957cf417c106d5c6c988851b171d928f58789bfaaec5"
+      ],
+      "ss406-q06:answer": [
+        275328,
+        22272,
+        "cdf3c2596dff05667914f20c6cdd7e9810f6d4cf2206b39063fce899d060ab1c"
+      ],
+      "ss406-q07:prompt": [
+        297600,
+        26688,
+        "4eb63a422d6b4706b64bbdb17b84382abaf4bb31ade59139bbadf5785be70523"
+      ],
+      "ss406-q07:answer": [
+        324288,
+        25152,
+        "2f5dcaa066d90b72f8efec5b3120a385c0e9d2415a46d3b90c01d222857b93f1"
+      ],
+      "ss406-q08:prompt": [
+        349440,
+        24000,
+        "de880de1f78b10cc4c9b5ac9ba7a887a26f455209aa05a97e28d5f6dce9d6515"
+      ],
+      "ss406-q08:answer": [
+        373440,
+        24000,
+        "c670e6fd868571c455baefdcffdf948bf56a473c005e35b700d3b99f584a86e3"
+      ],
+      "ss406-q09:prompt": [
+        397440,
+        24384,
+        "36a64c58078db5a564a1bf7a9382584fd6c8331106b65a572ddcc431da6ec7f2"
+      ],
+      "ss406-q09:answer": [
+        421824,
+        22272,
+        "f1408f7cd8a0261b01fcc087c7647898b47879faa8f5f5a57c13a4b428cf867b"
+      ],
+      "ss406-q10:prompt": [
+        444096,
+        29760,
+        "04f35983aaa830674b84a13851ccf5383aeecdcfa5db869661e8b79b7c8ef394"
+      ],
+      "ss406-q10:answer": [
+        473856,
+        26112,
+        "207dbe172e5d2e587da107c17648793a2248783d1d27da658926c0aaeb3f43d6"
+      ],
+      "ss406-q11:prompt": [
+        499968,
+        33024,
+        "7ba7b5299a4e9852d259334a3459ba11a827b45d12e5ef2e8decf8c5bbaeb0e4"
+      ],
+      "ss406-q11:answer": [
+        532992,
+        25536,
+        "c3f6e49b491d9772beadec094be0e28836c898bf0e80f28aaf1d0e35a89d9449"
+      ],
+      "ss406-q12:prompt": [
+        558528,
+        26880,
+        "1bf917de1f45518cc46688b167214e870b79dc457a869fbcddeeee7d9e688250"
+      ],
+      "ss406-q12:answer": [
+        585408,
+        22656,
+        "f97a56181eef492ce6b7f077e8dac8f62a2b5175031981c046f27ffb7e689557"
+      ],
+      "ss406-q13:prompt": [
+        608064,
+        24000,
+        "cad8a19ddca916173a1ab1bd9f067e86fa61b72e3829499dbab01764491116bc"
+      ],
+      "ss406-q13:answer": [
+        632064,
+        23424,
+        "3118f57e5165b503f37e053ec62ef2c50b58ea10c96a9affab6902a078773e9a"
+      ],
+      "ss406-q14:prompt": [
+        655488,
+        28608,
+        "dd54d90408844d395c1c624ae359115ae43dc1c7a06e3a559a265c07a0db562f"
+      ],
+      "ss406-q14:answer": [
+        684096,
+        29568,
+        "cc15d3690757d40f8cd1abcff979c3e17f8586e1dc19c5c0e2a73c73ec4c081c"
+      ],
+      "ss406-q15:prompt": [
+        713664,
+        29568,
+        "9f9cc966b3ebf142ddb4b2a54f39a000b5797bf5e23d508a23292faebbb58dd8"
+      ],
+      "ss406-q15:answer": [
+        743232,
+        27264,
+        "f4702295ea1f0a4a478b89e8aede16223114f22c049683d1c9668831d01d1df9"
+      ],
+      "ss406-q16:prompt": [
+        770496,
+        33984,
+        "76b8dce272e5d5551111cb8e290b5904ba68430c896c537cd0d11cf66c825b94"
+      ],
+      "ss406-q16:answer": [
+        804480,
+        26112,
+        "73fb4e0057ec612c3dbbd1cccd0c2fbf1159bb4a3ce5d030fd477d2974a21544"
+      ],
+      "ss406-q17:prompt": [
+        830592,
+        28032,
+        "04aeb0048f0120b37a32ecc8fdceac6d96f68ca24c578ef7559994f73b89f87b"
+      ],
+      "ss406-q17:answer": [
+        858624,
+        25536,
+        "3f3b9f40bf6f99cd54f8953fb3b3cb82cfbce67aac0e342d52af98eb5a949935"
+      ],
+      "ss406-q18:prompt": [
+        884160,
+        31104,
+        "bab43f9bb9d16b2a517f0c55168e50bba383d56e7d6016c5c11280c65d64c281"
+      ],
+      "ss406-q18:answer": [
+        915264,
+        31296,
+        "51aa577fb3214223e12b278a2e9431ea6fb82a479a35489ca3d8c19b620a9ff1"
+      ],
+      "ss406-q19:prompt": [
+        946560,
+        26688,
+        "f6811ec6e35c63353bfb03511b8e8f8afe33368924796fe8eab7a09abca8f9b4"
+      ],
+      "ss406-q19:answer": [
+        973248,
+        25152,
+        "f516994afda06b80ac1de74bdb4f30eceb003e7529e69b4fb5360655caa90b40"
+      ],
+      "ss406-q20:prompt": [
+        998400,
+        29568,
+        "3a2676904898d63a0ea83de3b6232dc4813f16d1ff5aebcebbdf7bc2097639c1"
+      ],
+      "ss406-q20:answer": [
+        1027968,
+        24768,
+        "38fe86d19711452a086fe16eadd577094e6cc7e650b757d36e784ca4ef83e3dd"
+      ],
+      "ss406-q21:prompt": [
+        1052736,
+        35136,
+        "a346d1b3d0c41063e070473b6ddcfe7bce3f00b1d40d069a87a16aaa5f0df786"
+      ],
+      "ss406-q21:answer": [
+        1087872,
+        34752,
+        "6786a484566642f67c1b0bf359bb2efdc2abf91f299553d71fa53f340e5a9210"
+      ],
+      "ss406-q22:prompt": [
+        1122624,
+        30912,
+        "78df10b281da8fc6e897a70c5106b2bf15009a698a1daa10f2b2c7b891ac16dd"
+      ],
+      "ss406-q22:answer": [
+        1153536,
+        28992,
+        "95670e4ef0b213b0da5077aa56a3e7aef6ef323276c77da0cae6b60c900cee2c"
+      ],
+      "ss406-q23:prompt": [
+        1182528,
+        36480,
+        "17494ae221eef02bcf6b9f5215f7b6398e39f3b00cdbe8339936241d912e2264"
+      ],
+      "ss406-q23:answer": [
+        1219008,
+        31296,
+        "7ffeabeaa09b4051619026b3cc88d536ea23eeff1bd7421cacae5f0da86734e6"
+      ],
+      "ss406-q24:prompt": [
+        1250304,
+        32832,
+        "6dc2a48732307c9ab67b1bf0b2abfc8cf279ebe585b0309feeed34b81814136e"
+      ],
+      "ss406-q24:answer": [
+        1283136,
+        32832,
+        "1f0a31eeb4dec3a47cac89b9d0cceb5dd30906f7ea990baf92a0af70a8683862"
+      ],
+      "ss406-q25:prompt": [
+        1315968,
+        34560,
+        "7a12422e00aa4bafce9a55f8b72aae31c302ea2ea9a878d453286c55a9852ee7"
+      ],
+      "ss406-q25:answer": [
+        1350528,
+        33216,
+        "633e169c351aed5e4d8875811522d1d231f2141072fa2a5b77a56540acfd425a"
+      ],
+      "ss406-q26:prompt": [
+        1383744,
+        32448,
+        "c0a53fa1b13409f66c0dc3d1e6fcefe75c33800e7fa754128bbcff917a13a0b1"
+      ],
+      "ss406-q26:answer": [
+        1416192,
+        30336,
+        "4990fdb6071706934b7fae7445d85713d03da2054dd8a6b12ea32d22e8e636b7"
+      ],
+      "ss406-q27:prompt": [
+        1446528,
+        29952,
+        "3be9bedfdd9d1ed03f77537d3a61b4c00e19462b44120a740effabe86e3f2d85"
+      ],
+      "ss406-q27:answer": [
+        1476480,
+        28992,
+        "55b6080c364612eed9dc7bb0a73132beb67de15631b9bad80c31ec5f9ff90b3d"
+      ],
+      "ss406-q28:prompt": [
+        1505472,
+        34368,
+        "05dd66317962a28d8f573d7b503eef5bfef25bed8930f06143fbe1c64a5f6587"
+      ],
+      "ss406-q28:answer": [
+        1539840,
+        31104,
+        "3d6e3b634388d4979c2b27572d342ed4c73e835f23050bdeca216c77b08d32bd"
+      ],
+      "ss406-q29:prompt": [
+        1570944,
+        34368,
+        "b256e2faa6c9191593701ddc431356c9b244e9a2284b1d541f4cb517488d1fa1"
+      ],
+      "ss406-q29:answer": [
+        1605312,
+        28992,
+        "589b3727ffc14d95ebbe02efd454b9ee674dd8b29dd85e6222ae57847f2146c4"
+      ],
+      "ss406-q30:prompt": [
+        1634304,
+        38592,
+        "3afe3b693e9c944f6694eaee079eb14e76ce1a191dacb8dad45a04ab1dc1c48c"
+      ],
+      "ss406-q30:answer": [
+        1672896,
+        38016,
+        "283f5be97a2e2e5265a2f9d744602bebeee8e9f641a02ee0ded83bd6ee34b69e"
+      ],
+      "ss406-q31:prompt": [
+        1710912,
+        35136,
+        "89766e5366404b418b30374bee56e2dab5803fa261dba34b1b91e0f0cfbee310"
+      ],
+      "ss406-q31:answer": [
+        1746048,
+        32832,
+        "a9fffa0cf66b5ffb1af6c31d58f34883dfefe9964094453f865db9f60ba75299"
+      ],
+      "ss406-q32:prompt": [
+        1778880,
+        32448,
+        "710aeb9c22eaf26163bec8f59ac0d637fa1aa3537f13dcdecba302272b0dd0df"
+      ],
+      "ss406-q32:answer": [
+        1811328,
+        29376,
+        "f85a606448083d71a0966bad8d096b3d2e88bcd749c50b3bea5979a24097ca44"
+      ],
+      "ss406-q33:prompt": [
+        1840704,
+        34944,
+        "6cb788f9879cbe0a406d83f429aa43c7ebbe7a9df28a150e5da97c44c4a4e3d6"
+      ],
+      "ss406-q33:answer": [
+        1875648,
+        32448,
+        "089ea83ee27c07a8b95447bf17ec3c2e69465df8565ac04f1763afeac7a62604"
+      ],
+      "ss406-q34:prompt": [
+        1908096,
+        37440,
+        "11e01e438d39d181e14a423caf3ef2fe3b786996b838a9429ab9919b2c5e4d03"
+      ],
+      "ss406-q34:answer": [
+        1945536,
+        36480,
+        "20cc7e87cde9161b4bad7563aff9f456b76ed51f039f4ed259badda60ac4204d"
+      ],
+      "ss406-q35:prompt": [
+        1982016,
+        30720,
+        "642cb8aebb93ed50578799e178b21859e1bc3713c305b86458a1892cd3526d2d"
+      ],
+      "ss406-q35:answer": [
+        2012736,
+        30912,
+        "d148364dce6ebdd13bc9b00ebe6cfbe34618038e64bd7b0a12a2a93ce585bd8c"
+      ],
+      "ss406-q36:prompt": [
+        2043648,
+        39744,
+        "6cd7e7e8fb7b927224f48bd64f5d560f920d17a8c64f52efedf987d8d1940897"
+      ],
+      "ss406-q36:answer": [
+        2083392,
+        33408,
+        "f2aeb63b4b319e418827f4c34f4e1f2bf86499b64b3249f2fa3653df15226814"
+      ],
+      "ss406-q37:prompt": [
+        2116800,
+        37440,
+        "f33994097895da838a0847668fd16507367db8f07a72a7f2d0b6cb983d7a3f31"
+      ],
+      "ss406-q37:answer": [
+        2154240,
+        33216,
+        "69d5052e864104d38f789dcb46ca9e8b415d4557b2bc4b9db3def8552c043d55"
+      ],
+      "ss406-q38:prompt": [
+        2187456,
+        38976,
+        "4fde6e4620fe8ad6d8667230baee995f43448e5ccf54535536b22a79000b3185"
+      ],
+      "ss406-q38:answer": [
+        2226432,
+        34176,
+        "73fef6afb6211ca9a41c3a9c725e61217da8c919536eb00266cd8f2bfa6f2feb"
+      ],
+      "ss406-q39:prompt": [
+        2260608,
+        31680,
+        "784701d9dbbf037f30c6f17bc7a1714732aec4f5f73d0fda32c5cf1ec94c5878"
+      ],
+      "ss406-q39:answer": [
+        2292288,
+        32832,
+        "45c40e3246227933aa7501726edc3805873fe6d6e3e7e70c9e37ee92d1f6a571"
+      ],
+      "ss406-q40:prompt": [
+        2325120,
+        43584,
+        "5ff4e2b357b463e2f600b7b06f12259f4e6cff6f2b9c609b19b2e31a26e1b836"
+      ],
+      "ss406-q40:answer": [
+        2368704,
+        42048,
+        "cc71519742cae814a7a3471f4d783e06b8e7792da54398e7a7a615cb13cac3b5"
+      ],
+      "ss406-q41:prompt": [
+        2410752,
+        35712,
+        "d1961f5ee927b6f68b5304962e4951ef09f67deece74902f23a17b6ec975cba0"
+      ],
+      "ss406-q41:answer": [
+        2446464,
+        34176,
+        "1e1349987b6f050d153f9d1275aebfd2cb30b7a15726ea9da88472eb666448a4"
+      ],
+      "ss406-q42:prompt": [
+        2480640,
+        35904,
+        "1a26b6592494ec9eb38f017431ff93a5bcf9ae0db581ca8d8f0248e21b262da0"
+      ],
+      "ss406-q42:answer": [
+        2516544,
+        33792,
+        "8362f2c2351887f10cb77cbc29fb2b9d9286131283b2ff7d5279bc0b03254055"
+      ],
+      "ss406-q43:prompt": [
+        2550336,
+        37056,
+        "e560cdd70040b5457dad38df96be6b97109c8be61baa85c083e827a1ea72004c"
+      ],
+      "ss406-q43:answer": [
+        2587392,
+        36864,
+        "a0c259665a189dd508cbe7e19cbc274a643a655a67ffa3e7136688973f47483a"
+      ],
+      "ss406-q44:prompt": [
+        2624256,
+        38592,
+        "10a13f01bdce5a6080b5b5b25f5bbf9a1924941d5bdc22adaaa12f54a0de37f1"
+      ],
+      "ss406-q44:answer": [
+        2662848,
+        37056,
+        "b42ed83c84473f9e7b980e202174dfeafd81e6b91e96f080c4d6921b29d4be2d"
+      ],
+      "ss406-q45:prompt": [
+        2699904,
+        39360,
+        "2a6e9472e6f697c5cde19cccad7233d69eaa0a9827d47cd290568a40ba10d1a3"
+      ],
+      "ss406-q45:answer": [
+        2739264,
+        35328,
+        "7f7e25300ab236dd029bd9fca214ba45a7922f28d7b4f281aa333dd15be1d073"
+      ],
+      "ss406-q46:prompt": [
+        2774592,
+        40704,
+        "62489feed647d0d361e1cc59a358296458fe0cd8e7c3e597878676338213737f"
+      ],
+      "ss406-q46:answer": [
+        2815296,
+        40896,
+        "87bdbc905e0049e79bfa27d3b8434f6e6f44880f41d4ec32f69a0f9304b363ea"
+      ],
+      "ss406-q47:prompt": [
+        2856192,
+        44736,
+        "cc464259e5d7c6ccc3e305b0ff3e0ccb8cfa201fdb948d865e2df7f088241e7a"
+      ],
+      "ss406-q47:answer": [
+        2900928,
+        40896,
+        "3a46455c43ba4b524d8c208c82e127ac3993069bab24a5bdc9e42bb3fc79ec4b"
+      ],
+      "ss406-q48:prompt": [
+        2941824,
+        44736,
+        "fe93d9d494b6e3a00ee807ba92ffe25a87c769e18ad5693b09e2b57323d7014c"
+      ],
+      "ss406-q48:answer": [
+        2986560,
+        37824,
+        "527636172d182d9c367dabd6dc952bb95401f832165c4ef07f646553e296bde9"
+      ],
+      "ss406-q49:prompt": [
+        3024384,
+        44352,
+        "ee156aa29015fe4d55907b81f5b337617261ce9d447bc1a26390c98d319d31f0"
+      ],
+      "ss406-q49:answer": [
+        3068736,
+        41856,
+        "cb1a4112d0f4a34ddb444d02236c967b1ad41da307cd1e2c18f574a6648eee2b"
+      ],
+      "ss406-q50:prompt": [
+        3110592,
+        45120,
+        "1ead757e7d567fc40c2c095512d5de0ba5702c836077b70332b857ce8a587c72"
+      ],
+      "ss406-q50:answer": [
+        3155712,
+        43584,
+        "fe5678a19525e04bd802c41fb75a5f74d80cd9d8ff49c936039904103aa5e60c"
+      ]
+    }
+  }
+}

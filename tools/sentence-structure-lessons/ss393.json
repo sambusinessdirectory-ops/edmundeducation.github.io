@@ -1,0 +1,1737 @@
+{
+  "id": "ss393",
+  "order": 393,
+  "slug": "it-never-occurred-to-that",
+  "title": "「It never occurred to … that …」表示從沒想到某事",
+  "titleZh": "「It never occurred to … that …」表示從沒想到某事",
+  "titleEn": "Using “It never occurred to … that …” for a thought that never crossed someone's mind",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss393-formula-01",
+      "formula": "It never occurred to + person + that + clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss393-example-01",
+      "en": "It never occurred to me that the message might be fake.",
+      "zh": "我從沒想過那則訊息可能是假的。",
+      "highlight": "It never occurred to me that"
+    },
+    {
+      "id": "ss393-example-02",
+      "en": "It never occurred to us that the gate had already been locked.",
+      "zh": "我們從沒想到大閘早已上鎖。",
+      "highlight": "It never occurred to us that"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss393-benefit-01",
+      "zh": "回想一次失誤時，你可以指出當時忽略了哪個可能性。例如第一個例句讓讀者知道，當事人連「訊息可能是假的」這個念頭也沒有想過。",
+      "en": "When looking back at a mistake, you can name the possibility you overlooked. In the first example, readers learn that the speaker never even considered that the message might be fake.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss393-benefit-02",
+      "zh": "比較「I didn't believe him.」和「It never occurred to me that he might be right.」。後一句讓人知道你當時甚至沒有想過對方可能是對的，比單說不相信他更具體。",
+      "en": "Compare “I didn't believe him” with “It never occurred to me that he might be right.” The second sentence tells us that you had never even considered the possibility that he was right.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss393-benefit-03",
+      "zh": "寫故事時，把讀者已經知道的事放在 that 後面，就可以讓讀者看出人物當時忽略了甚麼，為後面的意外發展作準備。",
+      "en": "In a story, put something the reader already knows after “that”. Readers can see what the character overlooked before a later surprise.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss393-rule-01",
+      "zh": "固定開首是「It never occurred to」。occurred 是過去式，拼法有兩個 c 和兩個 r。never 已表示從來沒有，不要再加 did not。",
+      "en": "Start with “It never occurred to”. The past form “occurred” has two c's and two r's. “Never” supplies the negative meaning, so leave out “did not”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss393-rule-02",
+      "zh": "先找出誰沒有想到那件事。to 後面的代名詞用賓格，例如 I 變成 me，we 變成 us，he 變成 him，she 變成 her，they 變成 them。人名則照舊。",
+      "en": "Identify the person who never had the thought. Use an object pronoun after “to”. Change “I” to “me”, “we” to “us”, “he” to “him”, “she” to “her” and “they” to “them”. Keep names unchanged.",
+      "examples": [
+        "It never occurred to her that I might be busy."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss393-rule-03",
+      "zh": "遇到「crossed my mind」先看物主形容詞 my 指誰，再改成 to me。若原句把整件事放在句首，便把那件事移到 that 後面。",
+      "en": "In “crossed my mind”, identify the owner of “my” and use “to me”. If the whole idea comes first, move it after “that”.",
+      "examples": [
+        "The idea that we might lose never crossed my mind.",
+        "It never occurred to me that we might lose."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss393-rule-04",
+      "zh": "本課的 that 後面要有完整分句，保留主語和動詞。「It never occurred to me to ask.」則說我從沒想到要問，後面是自己的動作，結構不同。",
+      "en": "Use a full clause with a subject and verb after “that”. In “It never occurred to me to ask”, the last part names an action I never thought of taking. That pattern has a different ending.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss393-rule-05",
+      "zh": "保留原句的 might 或 could。兩者都可以表示可能性，could 還可以表示當時有能力做某事，例如「she could swim」。保留 had 加過去分詞來交代較早發生的事。never 只否定「想到」這件事。",
+      "en": "Keep “might” or “could”. Both can express possibility. “Could” can also show past ability, as in “she could swim”. Keep “had” with the past participle for an earlier event. “Never” applies to having the thought.",
+      "examples": [
+        "It never occurred to him that he might have made a mistake."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss393-rule-06",
+      "zh": "說「It dawned on me that …」表示我後來明白了。說「It never occurred to me that …」只表示我當時沒有想過那件事，沒有交代我後來有沒有知道真相。",
+      "en": "“It dawned on me that …” describes a realisation. “It never occurred to me that …” tells us what I failed to consider at the time. It leaves later discoveries open.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「It never occurred to」加上適當的人名、名詞或賓格代名詞，再用 that 引出當時從沒想到的事。",
+      "保留原意、時態、可能性和否定意思。若有兩句或一問一答，請合併成一句陳述句。一問一答的題目要保留問句中的人稱。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Begin with “It never occurred to”, add the appropriate name, noun or object pronoun, then use “that” to introduce the thought.",
+      "Keep the meaning, tense, possibility and negatives. Combine two sentences or a question and its reply into one statement. For a question and reply, keep the point of view of the question.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss393-q01",
+      "number": 1,
+      "prompt": "I never thought that he might know.",
+      "promptZh": "我從沒想過他可能知道。",
+      "starter": "It",
+      "answer": "It never occurred to me that he might know.",
+      "answerZh": "我從沒想過他可能知道。",
+      "highlight": "It never occurred to me that he might know.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q02",
+      "number": 2,
+      "prompt": "It never crossed our minds that she was hungry.",
+      "promptZh": "我們從沒想到她餓了。",
+      "starter": "It",
+      "answer": "It never occurred to us that she was hungry.",
+      "answerZh": "我們從沒想到她餓了。",
+      "highlight": "It never occurred to us that she was hungry.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q03",
+      "number": 3,
+      "prompt": "He never considered that I might refuse.",
+      "promptZh": "他從沒想過我可能拒絕。",
+      "starter": "It",
+      "answer": "It never occurred to him that I might refuse.",
+      "answerZh": "他從沒想過我可能拒絕。",
+      "highlight": "It never occurred to him that I might refuse.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q04",
+      "number": 4,
+      "prompt": "The thought that we could win never crossed her mind.",
+      "promptZh": "她從沒想過我們有可能勝出。",
+      "starter": "It",
+      "answer": "It never occurred to her that we could win.",
+      "answerZh": "她從沒想過我們有可能勝出。",
+      "highlight": "It never occurred to her that we could win.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q05",
+      "number": 5,
+      "prompt": "They never thought that you needed help.",
+      "promptZh": "他們從沒想過你需要幫忙。",
+      "starter": "It",
+      "answer": "It never occurred to them that you needed help.",
+      "answerZh": "他們從沒想過你需要幫忙。",
+      "highlight": "It never occurred to them that you needed help.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q06",
+      "number": 6,
+      "prompt": "It never entered your mind that I was lost.",
+      "promptZh": "你從沒想到我迷了路。",
+      "starter": "It",
+      "answer": "It never occurred to you that I was lost.",
+      "answerZh": "你從沒想到我迷了路。",
+      "highlight": "It never occurred to you that I was lost.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q07",
+      "number": 7,
+      "prompt": "Paul never considered that the clock was wrong.",
+      "promptZh": "保羅從沒想過時鐘不準。",
+      "starter": "It",
+      "answer": "It never occurred to Paul that the clock was wrong.",
+      "answerZh": "保羅從沒想過時鐘不準。",
+      "highlight": "It never occurred to Paul that the clock was wrong.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q08",
+      "number": 8,
+      "prompt": "It never crossed my mind that she could sing.",
+      "promptZh": "我從沒想到她會唱歌。",
+      "starter": "It",
+      "answer": "It never occurred to me that she could sing.",
+      "answerZh": "我從沒想到她會唱歌。",
+      "highlight": "It never occurred to me that she could sing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q09",
+      "number": 9,
+      "prompt": "The thought that it might rain never crossed our minds.",
+      "promptZh": "我們從沒想過可能會下雨。",
+      "starter": "It",
+      "answer": "It never occurred to us that it might rain.",
+      "answerZh": "我們從沒想過可能會下雨。",
+      "highlight": "It never occurred to us that it might rain.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q10",
+      "number": 10,
+      "prompt": "He never thought that we were joking.",
+      "promptZh": "他從沒想到我們在開玩笑。",
+      "starter": "It",
+      "answer": "It never occurred to him that we were joking.",
+      "answerZh": "他從沒想到我們在開玩笑。",
+      "highlight": "It never occurred to him that we were joking.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q11",
+      "number": 11,
+      "prompt": "May never imagined that the bus might leave early.",
+      "promptZh": "美儀從沒想過巴士可能提早開出。",
+      "starter": "It",
+      "answer": "It never occurred to May that the bus might leave early.",
+      "answerZh": "美儀從沒想過巴士可能提早開出。",
+      "highlight": "It never occurred to May that the bus might leave early.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q12",
+      "number": 12,
+      "prompt": "It never crossed her mind that the keys were in her bag.",
+      "promptZh": "她從沒想到鎖匙就在她的袋裏。",
+      "starter": "It",
+      "answer": "It never occurred to her that the keys were in her bag.",
+      "answerZh": "她從沒想到鎖匙就在她的袋裏。",
+      "highlight": "It never occurred to her that the keys were in her bag.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss393-q13",
+      "number": 13,
+      "prompt": "The idea that they might need a lift never crossed my mind.",
+      "promptZh": "我從沒想過他們可能需要別人載一程。",
+      "starter": "It",
+      "answer": "It never occurred to me that they might need a lift.",
+      "answerZh": "我從沒想過他們可能需要別人載一程。",
+      "highlight": "It never occurred to me that they might need a lift.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q14",
+      "number": 14,
+      "prompt": "My parents never considered the possibility that I might not like fish.",
+      "promptZh": "父母從沒想過我可能不喜歡吃魚。",
+      "starter": "It",
+      "answer": "It never occurred to my parents that I might not like fish.",
+      "answerZh": "父母從沒想過我可能不喜歡吃魚。",
+      "highlight": "It never occurred to my parents that I might not like fish.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q15",
+      "number": 15,
+      "prompt": "You never thought that he had already left.",
+      "promptZh": "你從沒想到他已經離開了。",
+      "starter": "It",
+      "answer": "It never occurred to you that he had already left.",
+      "answerZh": "你從沒想到他已經離開了。",
+      "highlight": "It never occurred to you that he had already left.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q16",
+      "number": 16,
+      "prompt": "It never entered the girls' minds that the door opened outwards.",
+      "promptZh": "女孩們從沒想到那扇門向外開。",
+      "starter": "It",
+      "answer": "It never occurred to the girls that the door opened outwards.",
+      "answerZh": "女孩們從沒想到那扇門向外開。",
+      "highlight": "It never occurred to the girls that the door opened outwards.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q17",
+      "number": 17,
+      "prompt": "The ticket might be free. That possibility never crossed our minds.",
+      "promptZh": "門票可能免費。我們從沒想過這種可能性。",
+      "starter": "It",
+      "answer": "It never occurred to us that the ticket might be free.",
+      "answerZh": "我們從沒想過門票可能免費。",
+      "highlight": "It never occurred to us that the ticket might be free.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q18",
+      "number": 18,
+      "prompt": "Dad never imagined that the cat was under his chair.",
+      "promptZh": "爸爸從沒想到貓就在他的椅子下面。",
+      "starter": "It",
+      "answer": "It never occurred to Dad that the cat was under his chair.",
+      "answerZh": "爸爸從沒想到貓就在他的椅子下面。",
+      "highlight": "It never occurred to Dad that the cat was under his chair.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q19",
+      "number": 19,
+      "prompt": "The thought that the game could end in a draw never entered their minds.",
+      "promptZh": "他們從沒想過比賽可能打成平手。",
+      "starter": "It",
+      "answer": "It never occurred to them that the game could end in a draw.",
+      "answerZh": "他們從沒想過比賽可能打成平手。",
+      "highlight": "It never occurred to them that the game could end in a draw.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q20",
+      "number": 20,
+      "prompt": "I never considered the possibility that my watch might be slow.",
+      "promptZh": "我從沒想過自己的手錶可能慢了。",
+      "starter": "It",
+      "answer": "It never occurred to me that my watch might be slow.",
+      "answerZh": "我從沒想過自己的手錶可能慢了。",
+      "highlight": "It never occurred to me that my watch might be slow.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q21",
+      "number": 21,
+      "prompt": "Did you ever think that she might be worried about you? Not once.",
+      "promptZh": "你可曾想過她可能在擔心你？一次也沒有。",
+      "starter": "It",
+      "answer": "It never occurred to you that she might be worried about you.",
+      "answerZh": "你從沒想過她可能在擔心你。",
+      "highlight": "It never occurred to you that she might be worried about you.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q22",
+      "number": 22,
+      "prompt": "The children never once thought that the box might be empty.",
+      "promptZh": "孩子們從沒想過盒子可能是空的。",
+      "starter": "It",
+      "answer": "It never occurred to the children that the box might be empty.",
+      "answerZh": "孩子們從沒想過盒子可能是空的。",
+      "highlight": "It never occurred to the children that the box might be empty.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q23",
+      "number": 23,
+      "prompt": "She never thought that the flight had been cancelled.",
+      "promptZh": "她從沒想到航班已經取消。",
+      "starter": "It",
+      "answer": "It never occurred to her that the flight had been cancelled.",
+      "answerZh": "她從沒想到航班已經取消。",
+      "highlight": "It never occurred to her that the flight had been cancelled.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q24",
+      "number": 24,
+      "prompt": "It never crossed my brother's mind that I could hear him while I was upstairs.",
+      "promptZh": "哥哥從沒想到我在樓上也能聽見他的聲音。",
+      "starter": "It",
+      "answer": "It never occurred to my brother that I could hear him while I was upstairs.",
+      "answerZh": "哥哥從沒想到我在樓上也能聽見他的聲音。",
+      "highlight": "It never occurred to my brother that I could hear him while I was upstairs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q25",
+      "number": 25,
+      "prompt": "The idea that the teacher might ask him to read aloud never crossed his mind.",
+      "promptZh": "他從沒想過老師可能會請他朗讀。",
+      "starter": "It",
+      "answer": "It never occurred to him that the teacher might ask him to read aloud.",
+      "answerZh": "他從沒想過老師可能會請他朗讀。",
+      "highlight": "It never occurred to him that the teacher might ask him to read aloud.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss393-q26",
+      "number": 26,
+      "prompt": "The bank might close at noon. I never considered that possibility.",
+      "promptZh": "銀行可能在中午關門。我從沒想過這種可能性。",
+      "starter": "It",
+      "answer": "It never occurred to me that the bank might close at noon.",
+      "answerZh": "我從沒想過銀行可能在中午關門。",
+      "highlight": "It never occurred to me that the bank might close at noon.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q27",
+      "number": 27,
+      "prompt": "We never imagined that we had taken the wrong train.",
+      "promptZh": "我們從沒想到自己上錯了火車。",
+      "starter": "It",
+      "answer": "It never occurred to us that we had taken the wrong train.",
+      "answerZh": "我們從沒想到自己上錯了火車。",
+      "highlight": "It never occurred to us that we had taken the wrong train.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q28",
+      "number": 28,
+      "prompt": "It never entered Jane's mind that her parents had kept the letters.",
+      "promptZh": "珍從沒想到父母一直保留着那些信件。",
+      "starter": "It",
+      "answer": "It never occurred to Jane that her parents had kept the letters.",
+      "answerZh": "珍從沒想到父母一直保留着那些信件。",
+      "highlight": "It never occurred to Jane that her parents had kept the letters.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q29",
+      "number": 29,
+      "prompt": "The coach never considered that the players might be too tired to practise.",
+      "promptZh": "教練從沒想過球員可能累得無法練習。",
+      "starter": "It",
+      "answer": "It never occurred to the coach that the players might be too tired to practise.",
+      "answerZh": "教練從沒想過球員可能累得無法練習。",
+      "highlight": "It never occurred to the coach that the players might be too tired to practise.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q30",
+      "number": 30,
+      "prompt": "Did they ever consider that they might have to pay for delivery? No.",
+      "promptZh": "他們可曾想過自己可能要付運費？沒有。",
+      "starter": "It",
+      "answer": "It never occurred to them that they might have to pay for delivery.",
+      "answerZh": "他們從沒想過自己可能要付運費。",
+      "highlight": "It never occurred to them that they might have to pay for delivery.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q31",
+      "number": 31,
+      "prompt": "I never gave a moment's thought to the possibility that you might have a better idea.",
+      "promptZh": "我從沒想過你可能有更好的主意。",
+      "starter": "It",
+      "answer": "It never occurred to me that you might have a better idea.",
+      "answerZh": "我從沒想過你可能有更好的主意。",
+      "highlight": "It never occurred to me that you might have a better idea.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q32",
+      "number": 32,
+      "prompt": "He never considered the possibility that his photo might be used in an advert.",
+      "promptZh": "他從沒想過自己的相片可能用於廣告。",
+      "starter": "It",
+      "answer": "It never occurred to him that his photo might be used in an advert.",
+      "answerZh": "他從沒想過自己的相片可能用於廣告。",
+      "highlight": "It never occurred to him that his photo might be used in an advert.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q33",
+      "number": 33,
+      "prompt": "The thought that we had seen the film before never crossed our teacher's mind.",
+      "promptZh": "老師從沒想到我們以前看過這齣電影。",
+      "starter": "It",
+      "answer": "It never occurred to our teacher that we had seen the film before.",
+      "answerZh": "老師從沒想到我們以前看過這齣電影。",
+      "highlight": "It never occurred to our teacher that we had seen the film before.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q34",
+      "number": 34,
+      "prompt": "She and I never imagined that all the tickets would sell out so quickly.",
+      "promptZh": "我和她從沒想到門票會這麼快售罄。",
+      "starter": "It",
+      "answer": "It never occurred to her and me that all the tickets would sell out so quickly.",
+      "answerZh": "我和她從沒想到門票會這麼快售罄。",
+      "highlight": "It never occurred to her and me that all the tickets would sell out so quickly.",
+      "acceptedAnswers": [
+        "It never occurred to me and her that all the tickets would sell out so quickly."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q35",
+      "number": 35,
+      "prompt": "It never crossed our minds that the shop did not deliver to our island.",
+      "promptZh": "我們從沒想到店舖不送貨到我們住的島上。",
+      "starter": "It",
+      "answer": "It never occurred to us that the shop did not deliver to our island.",
+      "answerZh": "我們從沒想到店舖不送貨到我們住的島上。",
+      "highlight": "It never occurred to us that the shop did not deliver to our island.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q36",
+      "number": 36,
+      "prompt": "The child might be telling the truth. That idea never entered your mind.",
+      "promptZh": "那個孩子可能在說真話。你從沒想過這一點。",
+      "starter": "It",
+      "answer": "It never occurred to you that the child might be telling the truth.",
+      "answerZh": "你從沒想過那個孩子可能在說真話。",
+      "highlight": "It never occurred to you that the child might be telling the truth.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q37",
+      "number": 37,
+      "prompt": "The organiser never gave any thought to the possibility that the hall might not have enough seats.",
+      "promptZh": "主辦人從沒想過禮堂可能沒有足夠座位。",
+      "starter": "It",
+      "answer": "It never occurred to the organiser that the hall might not have enough seats.",
+      "answerZh": "主辦人從沒想過禮堂可能沒有足夠座位。",
+      "highlight": "It never occurred to the organiser that the hall might not have enough seats.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q38",
+      "number": 38,
+      "prompt": "Did I ever imagine that the painting could be worth so much money? Not for a moment.",
+      "promptZh": "我可曾想過這幅畫可能這麼值錢？一刻也沒有。",
+      "starter": "It",
+      "answer": "It never occurred to me that the painting could be worth so much money.",
+      "answerZh": "我從沒想過這幅畫可能這麼值錢。",
+      "highlight": "It never occurred to me that the painting could be worth so much money.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss393-q39",
+      "number": 39,
+      "prompt": "It never entered the twins' minds that their gifts had been hidden in the kitchen.",
+      "promptZh": "雙胞胎從沒想到他們的禮物藏在廚房裏。",
+      "starter": "It",
+      "answer": "It never occurred to the twins that their gifts had been hidden in the kitchen.",
+      "answerZh": "雙胞胎從沒想到他們的禮物藏在廚房裏。",
+      "highlight": "It never occurred to the twins that their gifts had been hidden in the kitchen.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss393-q40",
+      "number": 40,
+      "prompt": "The thought that I might be the person who wrote the story never crossed her mind.",
+      "promptZh": "她從沒想過我可能就是寫這個故事的人。",
+      "starter": "It",
+      "answer": "It never occurred to her that I might be the person who wrote the story.",
+      "answerZh": "她從沒想過我可能就是寫這個故事的人。",
+      "highlight": "It never occurred to her that I might be the person who wrote the story.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss393-q41",
+      "number": 41,
+      "prompt": "It never entered my friends' minds that I had never travelled outside Hong Kong before.",
+      "promptZh": "朋友們從沒想到我以前從未離開香港外遊。",
+      "starter": "It",
+      "answer": "It never occurred to my friends that I had never travelled outside Hong Kong before.",
+      "answerZh": "朋友們從沒想到我以前從未離開香港外遊。",
+      "highlight": "It never occurred to my friends that I had never travelled outside Hong Kong before.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss393-q42",
+      "number": 42,
+      "prompt": "Someone might have changed the time of the meeting. They never considered that possibility.",
+      "promptZh": "可能有人更改了會議時間。他們從沒想過這種可能性。",
+      "starter": "It",
+      "answer": "It never occurred to them that someone might have changed the time of the meeting.",
+      "answerZh": "他們從沒想過可能有人更改了會議時間。",
+      "highlight": "It never occurred to them that someone might have changed the time of the meeting.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss393-q43",
+      "number": 43,
+      "prompt": "The driver never once thought that the passengers at the back could not hear him.",
+      "promptZh": "司機從沒想到坐在後面的乘客聽不到他說話。",
+      "starter": "It",
+      "answer": "It never occurred to the driver that the passengers at the back could not hear him.",
+      "answerZh": "司機從沒想到坐在後面的乘客聽不到他說話。",
+      "highlight": "It never occurred to the driver that the passengers at the back could not hear him.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss393-q44",
+      "number": 44,
+      "prompt": "It never crossed my mind that the shop where I bought my bike had closed down.",
+      "promptZh": "我從沒想到我買單車的那間店舖已經結業。",
+      "starter": "It",
+      "answer": "It never occurred to me that the shop where I bought my bike had closed down.",
+      "answerZh": "我從沒想到我買單車的那間店舖已經結業。",
+      "highlight": "It never occurred to me that the shop where I bought my bike had closed down.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss393-q45",
+      "number": 45,
+      "prompt": "We never considered the possibility that the letters might have been sent to our old address.",
+      "promptZh": "我們從沒想過那些信件可能寄到了舊地址。",
+      "starter": "It",
+      "answer": "It never occurred to us that the letters might have been sent to our old address.",
+      "answerZh": "我們從沒想過那些信件可能寄到了舊地址。",
+      "highlight": "It never occurred to us that the letters might have been sent to our old address.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss393-q46",
+      "number": 46,
+      "prompt": "Did he ever think that he might have left his glasses on the school bus? Not once.",
+      "promptZh": "他可曾想過自己可能把眼鏡留在校巴上？一次也沒有。",
+      "starter": "It",
+      "answer": "It never occurred to him that he might have left his glasses on the school bus.",
+      "answerZh": "他從沒想過自己可能把眼鏡留在校巴上。",
+      "highlight": "It never occurred to him that he might have left his glasses on the school bus.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss393-q47",
+      "number": 47,
+      "prompt": "Mum never imagined that the girl who had found her bag lived next door.",
+      "promptZh": "媽媽從沒想到替她找到手袋的女孩就住在隔壁。",
+      "starter": "It",
+      "answer": "It never occurred to Mum that the girl who had found her bag lived next door.",
+      "answerZh": "媽媽從沒想到替她找到手袋的女孩就住在隔壁。",
+      "highlight": "It never occurred to Mum that the girl who had found her bag lived next door.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss393-q48",
+      "number": 48,
+      "prompt": "The idea that some of the guests might not be able to read never crossed the volunteers' minds.",
+      "promptZh": "義工們從沒想過有些賓客可能不懂閱讀。",
+      "starter": "It",
+      "answer": "It never occurred to the volunteers that some of the guests might not be able to read.",
+      "answerZh": "義工們從沒想過有些賓客可能不懂閱讀。",
+      "highlight": "It never occurred to the volunteers that some of the guests might not be able to read.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss393-q49",
+      "number": 49,
+      "prompt": "You never gave a moment's thought to the possibility that the boy sitting beside you might be new to the school.",
+      "promptZh": "你從沒想過坐在你旁邊的男孩可能是新生。",
+      "starter": "It",
+      "answer": "It never occurred to you that the boy sitting beside you might be new to the school.",
+      "answerZh": "你從沒想過坐在你旁邊的男孩可能是新生。",
+      "highlight": "It never occurred to you that the boy sitting beside you might be new to the school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss393-q50",
+      "number": 50,
+      "prompt": "The man in the picture might have been our grandfather. That possibility never crossed my sister's mind or mine.",
+      "promptZh": "相中的男子可能是我們的祖父。我和姐姐從沒想過這種可能性。",
+      "starter": "It",
+      "answer": "It never occurred to either my sister or me that the man in the picture might have been our grandfather.",
+      "answerZh": "我和姐姐從沒想過相中的男子可能是我們的祖父。",
+      "highlight": "It never occurred to either my sister or me that the man in the picture might have been our grandfather.",
+      "acceptedAnswers": [
+        "It never occurred to my sister and me that the man in the picture might have been our grandfather.",
+        "It never occurred to my sister or me that the man in the picture might have been our grandfather."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "It never occurred to + person + that + clause.",
+  "example": "It never occurred to me that the message might be fake.",
+  "exampleZh": "我從沒想過那則訊息可能是假的。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss393.pdf",
+    "briefPage": 48,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "d5807d577b22e5f96be56b7721b2d53f535648459188bfa0b8b47ece79716bb2",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss393.29c88970b63fa32023ca3b221c989f1b.bin",
+    "bytes": 3385152,
+    "sha256": "29c88970b63fa32023ca3b221c989f1bb769c17ad6bc1b7b40402c8f0a454e71",
+    "ranges": {
+      "ss393-example-01": [
+        0,
+        28992,
+        "71afe9add88a4d8685e7d1f4897c7bf60663f7ec8d024edd43fcadc2c1bc9647"
+      ],
+      "ss393-example-02": [
+        28992,
+        30912,
+        "51dd778ec431010d37ae68703914f58fb2ce2bbbbd78e7737d10e3168b23d026"
+      ],
+      "ss393-q01:prompt": [
+        59904,
+        21312,
+        "d3cbd5dcf1632a451fe9fb014caa61d2e643b10eb66106e1b95859174341e0bd"
+      ],
+      "ss393-q01:answer": [
+        81216,
+        23232,
+        "e0f429b8e62d8f912bee2385a1fdc955ab85a97f8d00b4d06d3ba74705ab3ef5"
+      ],
+      "ss393-q02:prompt": [
+        104448,
+        25152,
+        "ce56fd545db4de19ee1a6e65a6ab0f3a5e26f59f0451000f69c3ce9cc161a232"
+      ],
+      "ss393-q02:answer": [
+        129600,
+        24960,
+        "b87ba35fe7b424aeb39db59b5034aed50c2479a3e6cfc523a57cba2a0ba0a91c"
+      ],
+      "ss393-q03:prompt": [
+        154560,
+        24768,
+        "b29824950bd863bda9660d9c7cf300c275c75038c0c923bd4a01ea0af5f22393"
+      ],
+      "ss393-q03:answer": [
+        179328,
+        26112,
+        "8d469780b744e815e888042ec291fe6f971aeb895a52831e8d15a9696065d83c"
+      ],
+      "ss393-q04:prompt": [
+        205440,
+        25920,
+        "e9a73f66251816396c7323127007874f333b14cfb45a88e5246a19a82e68249e"
+      ],
+      "ss393-q04:answer": [
+        231360,
+        23040,
+        "afdefc205f1324ec5a6158ca6d6d4d1e4742910a7c0762fe079e9b02ed537dad"
+      ],
+      "ss393-q05:prompt": [
+        254400,
+        21312,
+        "d229248e949afb8254f84c4b5748d5bb24d3880fd6df5dc811632e723538bcb3"
+      ],
+      "ss393-q05:answer": [
+        275712,
+        24192,
+        "621886fa73ef03d6407e41baf79f8157b4b801cfcd2057e739184fd113e92fcf"
+      ],
+      "ss393-q06:prompt": [
+        299904,
+        26112,
+        "f1454f517468c34807362e1b7c4fd0aeb96976dd4b13d4d36e8fb235fa28f5c4"
+      ],
+      "ss393-q06:answer": [
+        326016,
+        23616,
+        "5e42a74158772b768a986826e5af9150e5f7090e7497110f2f4b9a10ad721261"
+      ],
+      "ss393-q07:prompt": [
+        349632,
+        24960,
+        "ec04f1d7d587b0cb6bd64fa1a0830bcdf109dcde8ef595b68ee1cb323081545a"
+      ],
+      "ss393-q07:answer": [
+        374592,
+        25920,
+        "aa8026159f475b1cb56a6c35ee0f17b04d6e8a663cf4c6c647d47cde95db3a94"
+      ],
+      "ss393-q08:prompt": [
+        400512,
+        24384,
+        "c8edf700c1b0d696e5af26f34846e3ef7b311692c012e1bb4b6ece8cea5f9eeb"
+      ],
+      "ss393-q08:answer": [
+        424896,
+        23424,
+        "b020382a632bef4973ef1aa0e68162fa4f43c9fe2ac98dd167fb56c38f9f2b23"
+      ],
+      "ss393-q09:prompt": [
+        448320,
+        27456,
+        "346af0eacdff35aaf5368780614efc4f2b696063e1620092055678ea1ad52fc7"
+      ],
+      "ss393-q09:answer": [
+        475776,
+        24384,
+        "887ab6fedaa660469d172136a5a8d3c8bc3edcb642ea2346218969cc2daa1824"
+      ],
+      "ss393-q10:prompt": [
+        500160,
+        22080,
+        "38f8bcdbc8aa4700b0a819fd34099baf126828e7c8f969be4c482c05f780fcc7"
+      ],
+      "ss393-q10:answer": [
+        522240,
+        24960,
+        "93db7f6b60d2145b6324f719957ad45a3ce8798a01d1620f93719c815a3983c2"
+      ],
+      "ss393-q11:prompt": [
+        547200,
+        29760,
+        "9cc7af1ed65842d58e3531948ae3d223f259796c27993baeec7c0c2fa278536e"
+      ],
+      "ss393-q11:answer": [
+        576960,
+        29568,
+        "38ae3d36b7b8abcaa724acb2fc2e26be30a10542abc1a1d27a830965467edd5d"
+      ],
+      "ss393-q12:prompt": [
+        606528,
+        27456,
+        "c7ef0b47ca358a7eea7a42df98974e701426fdc7839537f7a98901ca23ff0129"
+      ],
+      "ss393-q12:answer": [
+        633984,
+        28608,
+        "5271793dd685a0dd0d00522594759ffc5331548fe9b0f2ca5b6b5984cffafc11"
+      ],
+      "ss393-q13:prompt": [
+        662592,
+        32256,
+        "39102191a6a14adcfbafe1fdb1cb024cb4a5925659b2f077cfd23e41ada38b34"
+      ],
+      "ss393-q13:answer": [
+        694848,
+        26304,
+        "3f924363a928297af3a2b6121fada14b80aa22588c8316a0b9497c9a2a8fad3d"
+      ],
+      "ss393-q14:prompt": [
+        721152,
+        37440,
+        "4b75ecd04f0f9a69b593475d8eb6ce600a89304112bd4bcf9604e48c456d3d9a"
+      ],
+      "ss393-q14:answer": [
+        758592,
+        30720,
+        "b79aaaf8bec2cf7f4f2bf9ecf7dc46a10e4b3a536763a04836d1bfa08a3761c9"
+      ],
+      "ss393-q15:prompt": [
+        789312,
+        23616,
+        "1e4c7bc4a71d5473ce5ff8c50e395fe59cf581e4a69b6816e4d2c672b770a5c5"
+      ],
+      "ss393-q15:answer": [
+        812928,
+        26304,
+        "a6a7c344ddf669f04a71fca0ac7ad68b680dce458ff82b106a19f7aaede1e347"
+      ],
+      "ss393-q16:prompt": [
+        839232,
+        34368,
+        "67f21b1cadcef22cbb9bf2406fd4761ee5f4541c3ea0a8a04cae7998e22ee2d6"
+      ],
+      "ss393-q16:answer": [
+        873600,
+        31680,
+        "a4fe676ef422b8e2dd4dd3beb42da77c5eec2a993b4c05c96198f414cde90863"
+      ],
+      "ss393-q17:prompt": [
+        905280,
+        36672,
+        "d9d046e600d43394237055bbbc81dccc6c053ae36cb00087d2221713b4df96d9"
+      ],
+      "ss393-q17:answer": [
+        941952,
+        28032,
+        "3940e8d0a032eaacbb3f2ce10d1a9941a2026f4eb4c8ec7b73c771fe928fef7c"
+      ],
+      "ss393-q18:prompt": [
+        969984,
+        29568,
+        "82fc38f9fac7cb92f4f5d01e22a32df6adf74cfd11eb0b9105bf91b8ab7e31b5"
+      ],
+      "ss393-q18:answer": [
+        999552,
+        30528,
+        "3c6f01a0bdba875a4481025757df7d011ccf44047d9d6af77e2c5f4d7720fc69"
+      ],
+      "ss393-q19:prompt": [
+        1030080,
+        35136,
+        "31b5d99181ff22ab7777ca935e82152e9f204829798dd9b18411c2dd1f0cc47e"
+      ],
+      "ss393-q19:answer": [
+        1065216,
+        31296,
+        "72a4d8341b0dbbe117f4fab4f9b477ba09c21eebb30af1230cb08657ac0d861d"
+      ],
+      "ss393-q20:prompt": [
+        1096512,
+        33408,
+        "4c4ee7c5d3bcdc779173a500c5b94cbcb63d3ce25b5d36703759012d928deab4"
+      ],
+      "ss393-q20:answer": [
+        1129920,
+        27648,
+        "0d24ae4e26d24350063a762ebcb85daf826e457bd735eef1d99b0e6799196447"
+      ],
+      "ss393-q21:prompt": [
+        1157568,
+        34176,
+        "f2c05c488b0d36542feaeaabce0a53c8b3e470192ffc96d32057f37de5f4d400"
+      ],
+      "ss393-q21:answer": [
+        1191744,
+        28608,
+        "a2b98c8c1386463510b7098b55f30c15825e13317ea93c65e58f3baecd8ce2ee"
+      ],
+      "ss393-q22:prompt": [
+        1220352,
+        31296,
+        "5404c250bc6a0c5030245c12fac1072ef86402e2a930e2667cb1f07a3ad9d4a2"
+      ],
+      "ss393-q22:answer": [
+        1251648,
+        33216,
+        "694fe2b1f5422e09c8ec5353a7d9ff6b694394c8d9b5cee30ae1a34a95301511"
+      ],
+      "ss393-q23:prompt": [
+        1284864,
+        25536,
+        "de4622933b2550f9ac54648fe0ed1166ab5c314f684ba94823a52f7693485bf1"
+      ],
+      "ss393-q23:answer": [
+        1310400,
+        29952,
+        "8958d83a77f063c33e94741bfda824b0cf50bdb881ea734051a5511b61b015a9"
+      ],
+      "ss393-q24:prompt": [
+        1340352,
+        38016,
+        "7773caf6fecbf469b1e3d61bbe86d5336dcfb8fcde23d4e4a4151aee8642a98a"
+      ],
+      "ss393-q24:answer": [
+        1378368,
+        36288,
+        "32af6d4810f6e7e9afe0abbd1b3978e1ff118c46698672454a54c98902ce0caf"
+      ],
+      "ss393-q25:prompt": [
+        1414656,
+        39360,
+        "e3a552ec4a01a1b8f6863dcf9a187f5570ae7d0d5136e724b62c0928d6009019"
+      ],
+      "ss393-q25:answer": [
+        1454016,
+        35520,
+        "d0e395c10c0e7b8eedf54dcc0f45e90cc51a44e26e697966c16a139bde327a26"
+      ],
+      "ss393-q26:prompt": [
+        1489536,
+        37248,
+        "3cb88a39eaf1598aeecabbb011e33132149d77984e3098728716473f74fd405d"
+      ],
+      "ss393-q26:answer": [
+        1526784,
+        29184,
+        "dfaa3af300ef2ae5a32cca73b6620a922dafb0a9c45a1b8ed31285c6c7a3160c"
+      ],
+      "ss393-q27:prompt": [
+        1555968,
+        27456,
+        "0534c710a8d413b8eeb6bb75e1237ef7cc458d408ff88734009695b7bd41ac81"
+      ],
+      "ss393-q27:answer": [
+        1583424,
+        29376,
+        "e7f8c09d26a4cca0c68c17e68344459c872610f54ff8c041a225808e87513342"
+      ],
+      "ss393-q28:prompt": [
+        1612800,
+        34176,
+        "16b9ddd1bee2ce9446d3a4da2e04de415651054eb38bb8f4e92a52ffe3f4b478"
+      ],
+      "ss393-q28:answer": [
+        1646976,
+        31104,
+        "49db0558863859860c5707d4476d49ed97962e5741c976d1c33cf61af55fbac6"
+      ],
+      "ss393-q29:prompt": [
+        1678080,
+        37248,
+        "979266bf60a39b7c52072cdf9de4118b15aba8afbe512d2366a2bf0a7e74f599"
+      ],
+      "ss393-q29:answer": [
+        1715328,
+        37056,
+        "bf4f62836a5737cddfd2b933c5ab16aac2c58dbaf43ac9387c13d652de7f1200"
+      ],
+      "ss393-q30:prompt": [
+        1752384,
+        37248,
+        "c419a218a14fca777b0ec5deee8dff11dcc6789e0d48ba70e0ea03151d12d206"
+      ],
+      "ss393-q30:answer": [
+        1789632,
+        33024,
+        "aac6d3a4c003e26b315703aad10f0d72e927859c84e6874f56e369db84640d79"
+      ],
+      "ss393-q31:prompt": [
+        1822656,
+        39744,
+        "0faf35faa5da46801bac8fc48938dc7b89589ca4e291597abe591160b8467b47"
+      ],
+      "ss393-q31:answer": [
+        1862400,
+        29952,
+        "a0139d0da5268c63bd83f8c739976ce8abc2c3a9c3db6c079d2268a0e8ebb076"
+      ],
+      "ss393-q32:prompt": [
+        1892352,
+        41088,
+        "0d985ab5e133c0ec193241082f0594bd2ca3145262fde898279c085760219a39"
+      ],
+      "ss393-q32:answer": [
+        1933440,
+        35904,
+        "aaefa5ddb201f31efb27a850fcc9570dd23c94743fbbf0c9731e6c3670ac21fd"
+      ],
+      "ss393-q33:prompt": [
+        1969344,
+        35136,
+        "c06d4bf42bdfb28ed6263a648da6d887b93bce00e64a39bb5de7962bf24c0141"
+      ],
+      "ss393-q33:answer": [
+        2004480,
+        33408,
+        "50000ae663cf0d71778a3d9827b6f154b757c7eb37252a490e62c691870646e0"
+      ],
+      "ss393-q34:prompt": [
+        2037888,
+        38400,
+        "cc4f5783a9698d7b27ad7ffa76c26f932427fd7406a8fc7566e0705d49e095ea"
+      ],
+      "ss393-q34:answer": [
+        2076288,
+        38592,
+        "903936da703a8a7ad375ce06dd5696428adfbbd0d1e8161ee5dbe6c23ccd1df6"
+      ],
+      "ss393-q35:prompt": [
+        2114880,
+        34944,
+        "3a4ce2c7148a8c4ed16b9c2b95485321d2a742b5b7046dfc7d7e653397ccc1bd"
+      ],
+      "ss393-q35:answer": [
+        2149824,
+        34368,
+        "1e5ad9cb4eebe271f9e054f343231e0715bddacb6963196015be8111461791c8"
+      ],
+      "ss393-q36:prompt": [
+        2184192,
+        37824,
+        "6bf6f176a068430e6c1b441b69cdeaafcc9e406c1c499e2caa733faa1aeb019b"
+      ],
+      "ss393-q36:answer": [
+        2222016,
+        30528,
+        "f507d02422151ae7590e64c25cc82c2f63a2812addd1d97be8a6cd8e4a1803d8"
+      ],
+      "ss393-q37:prompt": [
+        2252544,
+        47616,
+        "25e18bca9049aca3a51795065fcaea882c459bb8a261ebb2c24d7896c1cd4ba5"
+      ],
+      "ss393-q37:answer": [
+        2300160,
+        37632,
+        "7dd80cdd7c22c7888c2624ceb9cac25956ef76811e08d40cd1ca72364eb28920"
+      ],
+      "ss393-q38:prompt": [
+        2337792,
+        41088,
+        "111bde42ebcfe62c6ac27c8b37ff6e0f4f04d7ecb0ae4c5fcab78775c92ee6a5"
+      ],
+      "ss393-q38:answer": [
+        2378880,
+        33984,
+        "9247403d879e054c41e895bd5fa151f2f76b5df23a50f024a48568f6e62cdacf"
+      ],
+      "ss393-q39:prompt": [
+        2412864,
+        38976,
+        "6206df4693ace0e7176106bb6254f8a7e3892e5f2ae5907005ec6c2af6f3e724"
+      ],
+      "ss393-q39:answer": [
+        2451840,
+        35904,
+        "e72ff61f64b1e3a9afb5b218b21373935703407deded70487479d88a840f6354"
+      ],
+      "ss393-q40:prompt": [
+        2487744,
+        37440,
+        "396ef16fdd59a27d2afa6ae6ed8bba26c82d74941bf8dec629d0c1cda1dc9339"
+      ],
+      "ss393-q40:answer": [
+        2525184,
+        34368,
+        "6840ca24d0d7b4fb7353c73f42e67ac7973fdf723f7796cd950026707b83b935"
+      ],
+      "ss393-q41:prompt": [
+        2559552,
+        44736,
+        "320203df60f7aa411406ecf55bccaea4d97ea91cd0cf3ffa77effa5a2870ac5b"
+      ],
+      "ss393-q41:answer": [
+        2604288,
+        42048,
+        "2ce4f70a61241e4355416a292be46b1f832645656e39cd4d3962abb4a3703abd"
+      ],
+      "ss393-q42:prompt": [
+        2646336,
+        43776,
+        "374a0fab44bfc8809929f07392deb8fbf1be896fcf4d849c2a9bc096465c282c"
+      ],
+      "ss393-q42:answer": [
+        2690112,
+        37056,
+        "4b52e887c4cb56405d4d756fdec77ce5b7d716150f82649ce175f77ab18a3c1d"
+      ],
+      "ss393-q43:prompt": [
+        2727168,
+        36480,
+        "2be6456cd4ac9def5a074e41d479b0ce2225127b6f95934b7fa2d9e63405ef91"
+      ],
+      "ss393-q43:answer": [
+        2763648,
+        38208,
+        "6d10486d4ea2c908fc238d1f5566531d308b6104e9ae8aea42440b6e685c442e"
+      ],
+      "ss393-q44:prompt": [
+        2801856,
+        38208,
+        "866187b64159b6ff7ca7fe6c9c33d0addcfa42a93d77be5b9db1c21706417d1c"
+      ],
+      "ss393-q44:answer": [
+        2840064,
+        37440,
+        "8117144592380881149a0b7e8b876d8558936cc6f91fcdc6137e50a8fc50459d"
+      ],
+      "ss393-q45:prompt": [
+        2877504,
+        42048,
+        "bbbca6d3a228e1213215aa35c3e5c577db5e58d643beea14222d07001f92306b"
+      ],
+      "ss393-q45:answer": [
+        2919552,
+        37440,
+        "463d2760c282b939a7ec92552beb5ae8513348597c96c967d247b35b9513e384"
+      ],
+      "ss393-q46:prompt": [
+        2956992,
+        40704,
+        "04afed7c41c9d0db39e90f734c3a39ea0c44543d748331e537ad54c8832c03fc"
+      ],
+      "ss393-q46:answer": [
+        2997696,
+        37632,
+        "dcb95edd8dd8922bab1fbdae69b24429e552fd635e433e88ed4b36fbd098d686"
+      ],
+      "ss393-q47:prompt": [
+        3035328,
+        36672,
+        "5382f2e34ef87418125e664dbe31d3f2137414b33a500954c7a84d3c5185c879"
+      ],
+      "ss393-q47:answer": [
+        3072000,
+        37632,
+        "f9f1913e6e11bf9ab09c0dc5bd67067bb85c3f76488f97e03ebe5cb3b0a096b5"
+      ],
+      "ss393-q48:prompt": [
+        3109632,
+        46656,
+        "6721c712e4d39e52a2025dcfd282e71f090edfb8d921cd3eb766b6367d7e8184"
+      ],
+      "ss393-q48:answer": [
+        3156288,
+        40512,
+        "687d963e14c0f079c7a546dcf98e986202ab21c2edf17606a8ea94f683292784"
+      ],
+      "ss393-q49:prompt": [
+        3196800,
+        50880,
+        "76fb4c4d9787cb0ad04275e66d941598781a57d6e8ee782f66e6bbdeae1e1225"
+      ],
+      "ss393-q49:answer": [
+        3247680,
+        38976,
+        "e377c16c0d479feae3c7933944d98a8ffe3a7d549655a66ac60d687823f0f35e"
+      ],
+      "ss393-q50:prompt": [
+        3286656,
+        52608,
+        "1ca678a8311e3b24a40a7dca9ec4e7bbb22b3ab6a13bfba5f7e9555e3cdd8b0d"
+      ],
+      "ss393-q50:answer": [
+        3339264,
+        45888,
+        "f08b3e839b81704912aaa5b9e80b64bc7c0daae9eb9cfef865a7754c35f8e94b"
+      ]
+    }
+  }
+}

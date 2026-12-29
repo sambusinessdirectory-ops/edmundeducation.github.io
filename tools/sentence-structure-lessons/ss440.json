@@ -1,0 +1,1750 @@
+{
+  "id": "ss440",
+  "order": 440,
+  "slug": "would-it-be-fair-to-say-that",
+  "title": "「Would it be fair to say that …?」詢問概括的說法是否恰當",
+  "titleZh": "「Would it be fair to say that …?」詢問概括的說法是否恰當",
+  "titleEn": "Checking a summary with “Would it be fair to say that …?”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss440-formula-01",
+      "formula": "Would it be fair to say that + subject + verb + other information?",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss440-example-01",
+      "en": "Would it be fair to say that the first phase was only partly successful?",
+      "zh": "說第一階段只取得部分成功，這樣說恰當嗎？",
+      "highlight": "Would it be fair to say that"
+    },
+    {
+      "id": "ss440-example-02",
+      "en": "Overall, would it be fair to say that the changes have helped more people than expected?",
+      "zh": "整體而言，說這些改動令比預期更多的人受惠，這樣說恰當嗎？",
+      "highlight": "would it be fair to say that"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss440-benefit-01",
+      "zh": "在訪問中聽到好幾個例子後，可以把自己的理解歸納成一句話，請受訪者判斷這樣概括是否恰當。對方也可以補充你遺漏的情況。",
+      "en": "After hearing several examples in an interview, you can sum up what you have understood in one sentence and ask the speaker to judge your summary. They can add any circumstances you have missed.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss440-benefit-02",
+      "zh": "第一個例句用「only partly」限制成功的程度。討論工作成果時，保留這兩個字就能問清楚對方是否認為「只取得部分成功」這個評價恰當。",
+      "en": "“Only partly” limits the degree of success in the first example. When discussing results, those words let you check whether the other person considers that particular assessment fair.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss440-benefit-03",
+      "zh": "用 Overall 開首，可以把討論從個別例子帶回整體情況。第二個例句便把受惠人數跟原先的估計作比較。",
+      "en": "Beginning with “Overall” takes a discussion from individual cases back to the wider picture. The second example compares the number of people who benefited with the original estimate.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss440-rule-01",
+      "zh": "這裏的 fair 指說法合乎事實、恰如其分。問一個說法是否 fair，跟問某項決定對某人是否公平，是兩個不同的問題。",
+      "en": "Here “fair” asks whether a description does justice to the facts. This is a different question from whether a decision treats someone fairly.",
+      "examples": [
+        "Would it be fair to say that demand has fallen?",
+        "Was the decision fair to the players?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss440-rule-02",
+      "zh": "句首用 Would it be，be 保持原形。接着用形容詞 fair，再接 to say 和 that。整句只有一個問號，放在句末。",
+      "en": "Begin with “Would it be”, keeping “be” in the base form. Add the adjective “fair”, then “to say” and “that”. Use one question mark at the end.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss440-rule-03",
+      "zh": "遇到「Is this a fair summary?」等問題時，先找出 this 指哪句話。把這個概括放在 that 後面，用陳述句語序，省去原來的求證問句。",
+      "en": "For a question such as “Is this a fair summary?”, identify what “this” refers to. Put that summary after “that” in statement order and drop the original checking question.",
+      "examples": [
+        "The players need more rest. Is that a fair summary?",
+        "Would it be fair to say that the players need more rest?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss440-rule-04",
+      "zh": "若原句用「describe X as Y」，把 X 放在 that 後作主語，然後用 be 連接 Y。留意單複數和時間。有時問題提及過去，be 也要跟着改成過去式。",
+      "en": "For “describe X as Y”, make X the subject after “that” and use “be” to link it to Y. Check the number and the time reference. Use a past form of “be” for a description set in the past.",
+      "examples": [
+        "Is it reasonable to describe yesterday’s lesson as a success?",
+        "Would it be fair to say that yesterday’s lesson was a success?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss440-rule-05",
+      "zh": "保留 most、some、mainly、so far 等限制說法的字眼。把「some customers」改成「customers」，便可能令讀者以為你說的是一般顧客。",
+      "en": "Retain limits such as “most”, “some”, “mainly” and “so far”. Changing “some customers” to “customers” can make a claim sound as if it applies to customers in general.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss440-rule-06",
+      "zh": "若原句以 on the whole 或 overall 引出整體評價，保留在句首，後面加逗號，然後用小寫的 would 接下去。若同時提出優點和限制，兩點都要保留。",
+      "en": "Keep an introductory “On the whole” or “Overall” at the front, followed by a comma and lower-case “would”. When a comment gives both a strength and a limitation, include both.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss440-rule-07",
+      "zh": "若你只是想核對日期或姓名，可以用「Am I right in thinking that …?」。本課的問法特別適合請人判斷一項評價或概括是否符合實情。",
+      "en": "“Am I right in thinking that …?” can check a date or name. The question in this lesson is particularly useful for asking whether an assessment or a summary fits the facts.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「Would it be fair to say that …?」把每題改寫成一句問句，請對方判斷這個說法是否恰當。保留時態、否定意思、比較及限制範圍或程度的字眼。",
+      "保留概括整體情況的句首片語。若要把「describe … as」或「call …」改為完整句子，請保留原有評語。沒有提到過去時間的描述用現在式。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one question with “Would it be fair to say that …?” to ask whether the assessment is reasonable. Keep tenses, negatives, comparisons and words limiting the scope or degree of the claim.",
+      "Keep any introductory phrase that signals an overall view. With “describe … as” or “call …”, keep the description. Use the present tense unless the description refers to a past time.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss440-q01",
+      "number": 1,
+      "prompt": "Is it reasonable to say that the match was close?",
+      "promptZh": "說這場比賽雙方勢均力敵，合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the match was close?",
+      "answerZh": "說這場比賽雙方勢均力敵，恰當嗎？",
+      "highlight": "Would it be fair to say that the match was close?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q02",
+      "number": 2,
+      "prompt": "We did well. Is that fair to say?",
+      "promptZh": "我們表現良好。這樣說恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that we did well?",
+      "answerZh": "說我們表現良好，恰當嗎？",
+      "highlight": "Would it be fair to say that we did well?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q03",
+      "number": 3,
+      "prompt": "Can we fairly say she tried hard?",
+      "promptZh": "我們說她很努力，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that she tried hard?",
+      "answerZh": "說她很努力，恰當嗎？",
+      "highlight": "Would it be fair to say that she tried hard?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q04",
+      "number": 4,
+      "prompt": "Is this a fair summary? The food was good.",
+      "promptZh": "這樣概括恰當嗎？食物不錯。",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the food was good?",
+      "answerZh": "說食物不錯，恰當嗎？",
+      "highlight": "Would it be fair to say that the food was good?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q05",
+      "number": 5,
+      "prompt": "Would it be accurate to say the plan worked?",
+      "promptZh": "說計劃奏效，準確嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the plan worked?",
+      "answerZh": "說計劃奏效，恰當嗎？",
+      "highlight": "Would it be fair to say that the plan worked?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q06",
+      "number": 6,
+      "prompt": "They were lucky. Is that a fair comment?",
+      "promptZh": "他們很幸運。這個評價恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that they were lucky?",
+      "answerZh": "說他們幸運，恰當嗎？",
+      "highlight": "Would it be fair to say that they were lucky?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q07",
+      "number": 7,
+      "prompt": "Is it reasonable to say the test was easy?",
+      "promptZh": "說測驗容易，合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the test was easy?",
+      "answerZh": "說測驗容易，恰當嗎？",
+      "highlight": "Would it be fair to say that the test was easy?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q08",
+      "number": 8,
+      "prompt": "He has improved. Would you consider that a fair assessment?",
+      "promptZh": "他有進步。你認為這個評價恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that he has improved?",
+      "answerZh": "說他有進步，恰當嗎？",
+      "highlight": "Would it be fair to say that he has improved?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q09",
+      "number": 9,
+      "prompt": "Can we fairly say that prices are high?",
+      "promptZh": "我們說物價高，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that prices are high?",
+      "answerZh": "說物價高，恰當嗎？",
+      "highlight": "Would it be fair to say that prices are high?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q10",
+      "number": 10,
+      "prompt": "The show was popular. Would that be a reasonable summary?",
+      "promptZh": "演出很受歡迎。這樣概括合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the show was popular?",
+      "answerZh": "說演出受歡迎，恰當嗎？",
+      "highlight": "Would it be fair to say that the show was popular?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q11",
+      "number": 11,
+      "prompt": "Is it reasonable to describe the new rules as strict?",
+      "promptZh": "形容新規則嚴格，合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the new rules are strict?",
+      "answerZh": "說新規則嚴格，恰當嗎？",
+      "highlight": "Would it be fair to say that the new rules are strict?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q12",
+      "number": 12,
+      "prompt": "We need more time. Is that a fair conclusion?",
+      "promptZh": "我們需要更多時間。這個結論恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that we need more time?",
+      "answerZh": "說我們需要更多時間，恰當嗎？",
+      "highlight": "Would it be fair to say that we need more time?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q13",
+      "number": 13,
+      "prompt": "Can we fairly say our team played better today?",
+      "promptZh": "我們說自己的球隊今天表現較好，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that our team played better today?",
+      "answerZh": "說我們的球隊今天表現較好，恰當嗎？",
+      "highlight": "Would it be fair to say that our team played better today?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss440-q14",
+      "number": 14,
+      "prompt": "Is it fair to call last night's concert a success?",
+      "promptZh": "把昨晚的音樂會稱為一次成功的演出，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that last night's concert was a success?",
+      "answerZh": "說昨晚的音樂會很成功，恰當嗎？",
+      "highlight": "Would it be fair to say that last night's concert was a success?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q15",
+      "number": 15,
+      "prompt": "Would it be accurate to say that most shops close early?",
+      "promptZh": "說大部分商店很早關門，準確嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that most shops close early?",
+      "answerZh": "說大部分商店很早關門，恰當嗎？",
+      "highlight": "Would it be fair to say that most shops close early?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q16",
+      "number": 16,
+      "prompt": "Is this a fair summary? Some children need help.",
+      "promptZh": "這樣概括恰當嗎？有些孩子需要幫忙。",
+      "starter": "Would",
+      "answer": "Would it be fair to say that some children need help?",
+      "answerZh": "說有些孩子需要幫忙，恰當嗎？",
+      "highlight": "Would it be fair to say that some children need help?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q17",
+      "number": 17,
+      "prompt": "Would it be reasonable to say the service is usually reliable?",
+      "promptZh": "說這項服務通常很可靠，合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the service is usually reliable?",
+      "answerZh": "說這項服務通常很可靠，恰當嗎？",
+      "highlight": "Would it be fair to say that the service is usually reliable?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q18",
+      "number": 18,
+      "prompt": "Could yesterday's debate fairly be described as lively?",
+      "promptZh": "用「氣氛熱烈」形容昨天的辯論，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that yesterday's debate was lively?",
+      "answerZh": "說昨天的辯論氣氛熱烈，恰當嗎？",
+      "highlight": "Would it be fair to say that yesterday's debate was lively?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q19",
+      "number": 19,
+      "prompt": "Demand has grown slowly. Is that a reasonable assessment?",
+      "promptZh": "需求增長緩慢。這個評價合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that demand has grown slowly?",
+      "answerZh": "說需求增長緩慢，恰當嗎？",
+      "highlight": "Would it be fair to say that demand has grown slowly?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q20",
+      "number": 20,
+      "prompt": "Can we fairly say that the film is mainly for adults?",
+      "promptZh": "我們說這部電影主要以成人為對象，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the film is mainly for adults?",
+      "answerZh": "說這部電影主要以成人為對象，恰當嗎？",
+      "highlight": "Would it be fair to say that the film is mainly for adults?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q21",
+      "number": 21,
+      "prompt": "Can we fairly call the new timetable an improvement?",
+      "promptZh": "我們把新時間表說成是一項改進，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the new timetable is an improvement?",
+      "answerZh": "說新時間表有所改善，這樣評價恰當嗎？",
+      "highlight": "Would it be fair to say that the new timetable is an improvement?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q22",
+      "number": 22,
+      "prompt": "Is it reasonable to say that neither side was fully prepared?",
+      "promptZh": "說雙方都沒有做好充分準備，合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that neither side was fully prepared?",
+      "answerZh": "說雙方都沒有做好充分準備，恰當嗎？",
+      "highlight": "Would it be fair to say that neither side was fully prepared?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q23",
+      "number": 23,
+      "prompt": "Would this be a fair summary? The park is busiest on Sundays.",
+      "promptZh": "這樣概括恰當嗎？公園在星期日最多人。",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the park is busiest on Sundays?",
+      "answerZh": "說公園在星期日最多人，這樣概括恰當嗎？",
+      "highlight": "Would it be fair to say that the park is busiest on Sundays?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q24",
+      "number": 24,
+      "prompt": "Is it reasonable to describe the results so far as encouraging?",
+      "promptZh": "形容目前為止的成績令人鼓舞，合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the results so far are encouraging?",
+      "answerZh": "說目前為止的成績令人鼓舞，恰當嗎？",
+      "highlight": "Would it be fair to say that the results so far are encouraging?",
+      "acceptedAnswers": [
+        "Would it be fair to say that the results are encouraging so far?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q25",
+      "number": 25,
+      "prompt": "Would it be accurate to say that the team relied too much on one player?",
+      "promptZh": "說球隊過分依賴一名球員，準確嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the team relied too much on one player?",
+      "answerZh": "說球隊過分依賴一名球員，恰當嗎？",
+      "highlight": "Would it be fair to say that the team relied too much on one player?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q26",
+      "number": 26,
+      "prompt": "The children enjoyed singing more than dancing. Is that fair to say?",
+      "promptZh": "孩子們喜歡唱歌多於跳舞。這樣說恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the children enjoyed singing more than dancing?",
+      "answerZh": "說孩子們喜歡唱歌多於跳舞，恰當嗎？",
+      "highlight": "Would it be fair to say that the children enjoyed singing more than dancing?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss440-q27",
+      "number": 27,
+      "prompt": "Can we fairly say that little has changed in this area?",
+      "promptZh": "我們說這一帶沒有多大改變，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that little has changed in this area?",
+      "answerZh": "說這一帶沒有多大改變，這樣概括恰當嗎？",
+      "highlight": "Would it be fair to say that little has changed in this area?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q28",
+      "number": 28,
+      "prompt": "Overall, would it be reasonable to say that the trip went smoothly?",
+      "promptZh": "整體而言，說這次旅程很順利，合理嗎？",
+      "starter": "Overall",
+      "answer": "Overall, would it be fair to say that the trip went smoothly?",
+      "answerZh": "整體而言，說這次旅程很順利，恰當嗎？",
+      "highlight": "Overall, would it be fair to say that the trip went smoothly?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q29",
+      "number": 29,
+      "prompt": "Could yesterday's delay fairly be called a minor problem?",
+      "promptZh": "把昨天的延誤說成小問題，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that yesterday's delay was a minor problem?",
+      "answerZh": "說昨天的延誤只是小問題，恰當嗎？",
+      "highlight": "Would it be fair to say that yesterday's delay was a minor problem?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q30",
+      "number": 30,
+      "prompt": "The course suits beginners best. Would you consider that a fair assessment?",
+      "promptZh": "這個課程最適合初學者。你認為這個評價恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the course suits beginners best?",
+      "answerZh": "說這個課程最適合初學者，恰當嗎？",
+      "highlight": "Would it be fair to say that the course suits beginners best?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q31",
+      "number": 31,
+      "prompt": "On the whole, can we fairly say that the club has become more welcoming?",
+      "promptZh": "總的來說，我們說這個會所的氣氛變得更親切，恰當嗎？",
+      "starter": "On",
+      "answer": "On the whole, would it be fair to say that the club has become more welcoming?",
+      "answerZh": "總的來說，說這個會所的氣氛變得更親切，恰當嗎？",
+      "highlight": "On the whole, would it be fair to say that the club has become more welcoming?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q32",
+      "number": 32,
+      "prompt": "Could last term's attendance fairly be described as better than expected?",
+      "promptZh": "把上學期的出席率形容為比預期好，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that last term's attendance was better than expected?",
+      "answerZh": "說上學期的出席率比預期好，恰當嗎？",
+      "highlight": "Would it be fair to say that last term's attendance was better than expected?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q33",
+      "number": 33,
+      "prompt": "Many families still find the form hard to complete. Would that be a reasonable conclusion?",
+      "promptZh": "許多家庭仍覺得這份表格難填。這個結論合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that many families still find the form hard to complete?",
+      "answerZh": "說許多家庭仍覺得這份表格難填，恰當嗎？",
+      "highlight": "Would it be fair to say that many families still find the form hard to complete?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q34",
+      "number": 34,
+      "prompt": "Would it be reasonable to say the first half was stronger than the second?",
+      "promptZh": "說上半場比下半場精彩，合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the first half was stronger than the second?",
+      "answerZh": "說上半場比下半場精彩，這樣評價恰當嗎？",
+      "highlight": "Would it be fair to say that the first half was stronger than the second?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q35",
+      "number": 35,
+      "prompt": "The changes have saved time but not money. Is that a fair summary?",
+      "promptZh": "這些改動節省了時間，卻沒有節省金錢。這樣概括恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the changes have saved time but not money?",
+      "answerZh": "說這些改動節省了時間，卻沒有節省金錢，恰當嗎？",
+      "highlight": "Would it be fair to say that the changes have saved time but not money?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q36",
+      "number": 36,
+      "prompt": "Does this sum things up fairly? The shop depends mainly on regular customers.",
+      "promptZh": "這樣概括情況恰當嗎？這間店主要靠熟客光顧。",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the shop depends mainly on regular customers?",
+      "answerZh": "說這間店主要靠熟客光顧，這樣概括恰當嗎？",
+      "highlight": "Would it be fair to say that the shop depends mainly on regular customers?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q37",
+      "number": 37,
+      "prompt": "Is it accurate to say that the hall is rarely used during the week?",
+      "promptZh": "說禮堂在平日很少有人使用，準確嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the hall is rarely used during the week?",
+      "answerZh": "說禮堂在平日很少有人使用，恰當嗎？",
+      "highlight": "Would it be fair to say that the hall is rarely used during the week?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q38",
+      "number": 38,
+      "prompt": "Overall, is it reasonable to describe the lessons as useful but rather fast-paced?",
+      "promptZh": "整體而言，形容這些課有用，但進度頗快，合理嗎？",
+      "starter": "Overall",
+      "answer": "Overall, would it be fair to say that the lessons are useful but rather fast-paced?",
+      "answerZh": "整體而言，說這些課有用，但進度頗快，恰當嗎？",
+      "highlight": "Overall, would it be fair to say that the lessons are useful but rather fast-paced?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q39",
+      "number": 39,
+      "prompt": "Can we fairly say most complaints were about the length of the wait?",
+      "promptZh": "我們說大部分投訴都與輪候時間有關，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that most complaints were about the length of the wait?",
+      "answerZh": "說大部分投訴都與輪候時間有關，這樣概括恰當嗎？",
+      "highlight": "Would it be fair to say that most complaints were about the length of the wait?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss440-q40",
+      "number": 40,
+      "prompt": "Is it fair to call the old market the main attraction in the district?",
+      "promptZh": "把舊街市稱為區內最吸引人的景點，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the old market is the main attraction in the district?",
+      "answerZh": "說舊街市是區內最吸引人的景點，恰當嗎？",
+      "highlight": "Would it be fair to say that the old market is the main attraction in the district?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss440-q41",
+      "number": 41,
+      "prompt": "The support we received made a bigger difference than the prize money. Is that a fair assessment?",
+      "promptZh": "我們得到的支持比獎金的作用更大。這個評價恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the support we received made a bigger difference than the prize money?",
+      "answerZh": "說我們得到的支持比獎金的作用更大，這樣評價恰當嗎？",
+      "highlight": "Would it be fair to say that the support we received made a bigger difference than the prize money?",
+      "acceptedAnswers": [
+        "Would it be fair to say that the support that we received made a bigger difference than the prize money?",
+        "Would it be fair to say that the support which we received made a bigger difference than the prize money?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss440-q42",
+      "number": 42,
+      "prompt": "On the whole, would it be accurate to say that students learn more when they work in pairs?",
+      "promptZh": "總的來說，說學生兩人一組學習時學到更多，準確嗎？",
+      "starter": "On",
+      "answer": "On the whole, would it be fair to say that students learn more when they work in pairs?",
+      "answerZh": "總的來說，說學生兩人一組學習時學到更多，恰當嗎？",
+      "highlight": "On the whole, would it be fair to say that students learn more when they work in pairs?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss440-q43",
+      "number": 43,
+      "prompt": "Does this sum things up fairly? The bridge has shortened the journey without cutting the cost.",
+      "promptZh": "這樣概括情況恰當嗎？這座橋縮短了行程，卻沒有減低費用。",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the bridge has shortened the journey without cutting the cost?",
+      "answerZh": "說這座橋縮短了行程，卻沒有減低費用，這樣概括恰當嗎？",
+      "highlight": "Would it be fair to say that the bridge has shortened the journey without cutting the cost?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss440-q44",
+      "number": 44,
+      "prompt": "Could the books in this series fairly be described as too difficult for most young readers?",
+      "promptZh": "形容這個系列的書對大部分年輕讀者來說太難，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the books in this series are too difficult for most young readers?",
+      "answerZh": "說這個系列的書對大部分年輕讀者來說太難，恰當嗎？",
+      "highlight": "Would it be fair to say that the books in this series are too difficult for most young readers?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss440-q45",
+      "number": 45,
+      "prompt": "Is it reasonable to say that people who live nearby have benefited most from the new pool?",
+      "promptZh": "說住在附近的人從新泳池得到的好處最多，合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that people who live nearby have benefited most from the new pool?",
+      "answerZh": "說住在附近的人從新泳池得到的好處最多，恰當嗎？",
+      "highlight": "Would it be fair to say that people who live nearby have benefited most from the new pool?",
+      "acceptedAnswers": [
+        "Would it be fair to say that people that live nearby have benefited most from the new pool?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss440-q46",
+      "number": 46,
+      "prompt": "The new system works well as long as someone is there to explain it. Is that a fair summary?",
+      "promptZh": "只要有人在場講解，新系統就運作良好。這樣概括恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the new system works well as long as someone is there to explain it?",
+      "answerZh": "說新系統只要有人在場講解便運作良好，這樣概括恰當嗎？",
+      "highlight": "Would it be fair to say that the new system works well as long as someone is there to explain it?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss440-q47",
+      "number": 47,
+      "prompt": "The school has made more progress in reading than in writing. Would you consider that a fair assessment?",
+      "promptZh": "學校在閱讀方面比在寫作方面進步更大。你認為這個評價恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the school has made more progress in reading than in writing?",
+      "answerZh": "說學校在閱讀方面比在寫作方面進步更大，恰當嗎？",
+      "highlight": "Would it be fair to say that the school has made more progress in reading than in writing?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss440-q48",
+      "number": 48,
+      "prompt": "Overall, can we fairly say the festival attracted more visitors but raised less money than last year?",
+      "promptZh": "整體而言，我們說今年的嘉年華比去年吸引更多訪客，籌得的款項卻較少，恰當嗎？",
+      "starter": "Overall",
+      "answer": "Overall, would it be fair to say that the festival attracted more visitors but raised less money than last year?",
+      "answerZh": "整體而言，說今年的嘉年華比去年吸引更多訪客，籌得的款項卻較少，恰當嗎？",
+      "highlight": "Overall, would it be fair to say that the festival attracted more visitors but raised less money than last year?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss440-q49",
+      "number": 49,
+      "prompt": "Can we fairly say that the move has helped some families while making life harder for others?",
+      "promptZh": "我們說這次搬遷幫助了部分家庭，卻令另一些家庭生活更困難，恰當嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that the move has helped some families while making life harder for others?",
+      "answerZh": "說這次搬遷幫助了部分家庭，卻令另一些家庭生活更困難，這樣概括恰當嗎？",
+      "highlight": "Would it be fair to say that the move has helped some families while making life harder for others?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss440-q50",
+      "number": 50,
+      "prompt": "We achieved most of our aims even though we finished two weeks late. Is that a reasonable assessment?",
+      "promptZh": "我們雖然遲了兩星期完成，仍達到了大部分目標。這個評價合理嗎？",
+      "starter": "Would",
+      "answer": "Would it be fair to say that we achieved most of our aims even though we finished two weeks late?",
+      "answerZh": "說我們雖然遲了兩星期完成，仍達到了大部分目標，這樣評價恰當嗎？",
+      "highlight": "Would it be fair to say that we achieved most of our aims even though we finished two weeks late?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Would it be fair to say that + subject + verb + other information?",
+  "example": "Would it be fair to say that the first phase was only partly successful?",
+  "exampleZh": "說第一階段只取得部分成功，這樣說恰當嗎？",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss440.pdf",
+    "briefPage": 95,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "005f7b4481ec5c865f2c457969ae9b62f066afa1632d98c59c7304da955783ae",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss440.b7891231ec809c46be1e29ac9d09eb76.bin",
+    "bytes": 3442368,
+    "sha256": "b7891231ec809c46be1e29ac9d09eb7671e71f46af48ee52ed9a2b853c8c283f",
+    "ranges": {
+      "ss440-example-01": [
+        0,
+        35904,
+        "cc82211e20e436d8394f6b428d62ed749d258408167c0ae5967311479b7deb69"
+      ],
+      "ss440-example-02": [
+        35904,
+        41664,
+        "242481d968771329b07b24974a1933b5b7feb627c2fdd1a3b8ff94737c2bcd60"
+      ],
+      "ss440-q01:prompt": [
+        77568,
+        26688,
+        "b089e8dac36ff3983b81429252e91e4176070a927a6d5143a90b8d2d30f91a0c"
+      ],
+      "ss440-q01:answer": [
+        104256,
+        24768,
+        "6eab01e25858bf15d8b504373535faed09eb0d9087bf16b11deb050d13640637"
+      ],
+      "ss440-q02:prompt": [
+        129024,
+        22272,
+        "c5972f31ef7b2b74e714c7e865c13730fa32ca3ae5caea17bc377bda5a19cdb2"
+      ],
+      "ss440-q02:answer": [
+        151296,
+        22080,
+        "0e11a4ff625d3df3e53198009512de2bbfc6b602b8ac81ef5fa52850569c0afb"
+      ],
+      "ss440-q03:prompt": [
+        173376,
+        21504,
+        "5605ff21df47b8da3b6a752a5f28b926a9b209c9f433f833af4e84d13cdaa13a"
+      ],
+      "ss440-q03:answer": [
+        194880,
+        23616,
+        "106b2fbb658710659135445d5d8cc4f282c6e4780d4ed0bebca5fbcfbdfd2282"
+      ],
+      "ss440-q04:prompt": [
+        218496,
+        26688,
+        "88efec395dc8f1a2b375afea5424b48c64a48987aff303e0db8c800825c2d3fe"
+      ],
+      "ss440-q04:answer": [
+        245184,
+        24000,
+        "1a75b89cccf553d22275d17e53e049efa738d42641e30ce40bd268cde24e5623"
+      ],
+      "ss440-q05:prompt": [
+        269184,
+        23808,
+        "302bf89ef3d600dbca38442e060d52d707038cc570f665d78bf42848d3352cfe"
+      ],
+      "ss440-q05:answer": [
+        292992,
+        23616,
+        "7d2e620c82788525b016207b74e3e91e4e44285ff374ef7ffb04f0be7bd7c240"
+      ],
+      "ss440-q06:prompt": [
+        316608,
+        23616,
+        "0884e43a8c2465eef7481a1350ec0c3c049f572eb711537d4449ecc2140e7d63"
+      ],
+      "ss440-q06:answer": [
+        340224,
+        23232,
+        "2e8bf07824a2772ce600db01b9834d877f5b6861ad05f75ed9cf04834f75f201"
+      ],
+      "ss440-q07:prompt": [
+        363456,
+        25728,
+        "284abc211de6f3c7487612cc6d63ae2803977a7357cee6987f27be0ef0bf57ae"
+      ],
+      "ss440-q07:answer": [
+        389184,
+        24960,
+        "11c79eb992a328d7f6587a8c878e1beb4ccd49c325b49e9233865e8f6d08cb78"
+      ],
+      "ss440-q08:prompt": [
+        414144,
+        32832,
+        "193546ef818e7c3d857bbc0cc18266a3437503ec0232a4e11f1c85b8ded419d9"
+      ],
+      "ss440-q08:answer": [
+        446976,
+        23808,
+        "3efecdc71774b37f6c69c0317f995c2750c28325d09b17d93c1737bb145d1492"
+      ],
+      "ss440-q09:prompt": [
+        470784,
+        23232,
+        "44f03fc78c42a4ce962af69d79a0289f2f080c85cd21b79f2fcb96a1afee5524"
+      ],
+      "ss440-q09:answer": [
+        494016,
+        24192,
+        "da8f5a86b9e67036304c8a00b49069bab1447726caf8a16d53e6a9659c6b2016"
+      ],
+      "ss440-q10:prompt": [
+        518208,
+        32064,
+        "5ec1aa86645df4c1f2087abb80464d3b0f8a7ef2088494d97a78a572231ea3a2"
+      ],
+      "ss440-q10:answer": [
+        550272,
+        25152,
+        "f7eb30f9b36ed6d074bf1d377f08478e1703973d1a37cc20e63439ccce4127dc"
+      ],
+      "ss440-q11:prompt": [
+        575424,
+        29760,
+        "3be47ee0b31004b709906fb9cf5964b6c88b140354871ef2c60ecacbabebdad0"
+      ],
+      "ss440-q11:answer": [
+        605184,
+        27456,
+        "398c8bda7be0f731bbee45307a995bee33fcb7b58807663d1e5c0adf423ed62a"
+      ],
+      "ss440-q12:prompt": [
+        632640,
+        29184,
+        "18513010a02c2fa4723b48674e3c1aa54933d45a36bef520ea5c7c2a68f7105f"
+      ],
+      "ss440-q12:answer": [
+        661824,
+        24192,
+        "b600c274a52ca4c9fdbf6ee1eb8a20f69738e35e740bfd651e301223f3e941c6"
+      ],
+      "ss440-q13:prompt": [
+        686016,
+        25536,
+        "fc0fdf9e542521efef0b02db67cd6f461d86f13575adcd4160ae628245e5223e"
+      ],
+      "ss440-q13:answer": [
+        711552,
+        28032,
+        "52ae70c51fcd0753ee7279e9764477e471476ce852443894a095e81208180ea1"
+      ],
+      "ss440-q14:prompt": [
+        739584,
+        28800,
+        "003dc564264bf10e33663023feba955757e0892b411899f2f654c9b25facf672"
+      ],
+      "ss440-q14:answer": [
+        768384,
+        31872,
+        "0603700937cef1280e2f65a11ed1552c8ca05cfc32bae8a9a10ea440a989c393"
+      ],
+      "ss440-q15:prompt": [
+        800256,
+        28992,
+        "382141bb6a72f9966aaf427974f4b167fad7b0433cae94385d3b11640b72732b"
+      ],
+      "ss440-q15:answer": [
+        829248,
+        27648,
+        "356466c9f22fd41f21959d8c0c0af6c8a128581b9ec47f70f0355e9d634e87c2"
+      ],
+      "ss440-q16:prompt": [
+        856896,
+        29184,
+        "6cafa0f0ee1c8b3fea2efd3a781ea7e914b497cc141c9947e9dc7255fbdf06bd"
+      ],
+      "ss440-q16:answer": [
+        886080,
+        26496,
+        "d1e6d9b903be5b2d518b3a6b55b2c6ebb727745b3fcf461fbdd876964c479dee"
+      ],
+      "ss440-q17:prompt": [
+        912576,
+        32064,
+        "cda74bcc85c50ee7f1657c98900c39db4423c93930b5fe51c3e48ca1fb92d351"
+      ],
+      "ss440-q17:answer": [
+        944640,
+        30336,
+        "e1b4b194861af226cc7366565a4c106b1c9247d5cf5a87e0752b38a6ecd714b6"
+      ],
+      "ss440-q18:prompt": [
+        974976,
+        31488,
+        "436ac80d1aa37a0da9576eb6709202d3874d49f566bb2bb964f8a319448b6d01"
+      ],
+      "ss440-q18:answer": [
+        1006464,
+        31104,
+        "284ada69873c95c520673a1e186d506e8f66ff02f07e21701b778fda567a983e"
+      ],
+      "ss440-q19:prompt": [
+        1037568,
+        34368,
+        "8caff9a8b84404c5e1ac4c23718ee7c77b6828f88f2404e00e0636ba98de8a5b"
+      ],
+      "ss440-q19:answer": [
+        1071936,
+        27840,
+        "a1980a206452a0268129310f15612f36afc16b0230e5566ba54aa339596401c3"
+      ],
+      "ss440-q20:prompt": [
+        1099776,
+        28416,
+        "eee2a939666863b5f297da00c2fe0e0c3695f8a1a217eb6efefa9b93c7f2f5d8"
+      ],
+      "ss440-q20:answer": [
+        1128192,
+        30336,
+        "83ba572c9587a87d8d4f45a34bbf755bf7049944713a2131102d4b3b3bd3e70e"
+      ],
+      "ss440-q21:prompt": [
+        1158528,
+        28608,
+        "9f4dafb81e5c95c5dd06574e4c69e3be2c4a3e6aa1c815edc3138bfbe2cb7772"
+      ],
+      "ss440-q21:answer": [
+        1187136,
+        32448,
+        "2f9b89d984d01165af041469cf86c568e186db5bc96d65dc37d2b9a0fdfa1c38"
+      ],
+      "ss440-q22:prompt": [
+        1219584,
+        33216,
+        "d0ca86536817fedc79569f50f4d549af6d7b34d315786c1ad3d75f24a5dbc7b0"
+      ],
+      "ss440-q22:answer": [
+        1252800,
+        31872,
+        "01dfba0b9bbcbc6a7002d6a2434e9b32fcd591e5568c967a1e449a9e46886982"
+      ],
+      "ss440-q23:prompt": [
+        1284672,
+        35328,
+        "6de42d7b9b492347415fc604dcedd889443b69c4542a041db5fbd0a98540d83b"
+      ],
+      "ss440-q23:answer": [
+        1320000,
+        31104,
+        "1ed0496226cec4a156dccdb38fbbbe1e00e628366042883c1ddb328c7e57671f"
+      ],
+      "ss440-q24:prompt": [
+        1351104,
+        34752,
+        "90c12a6f915d7537cb5408666251f15ffce0c13f84978b6801e37173424cace8"
+      ],
+      "ss440-q24:answer": [
+        1385856,
+        32064,
+        "8e9d3307051ca043d3ad4dd5888473a96a9407367fb250841e253fbaf9eb3878"
+      ],
+      "ss440-q25:prompt": [
+        1417920,
+        34176,
+        "4cdb453c9e577fa436b3e0bc273666b6e5d081ed0f10c4297d00b59d10fe9d00"
+      ],
+      "ss440-q25:answer": [
+        1452096,
+        32448,
+        "f250a0065ce6e4281a2702aaa0e39651431f9ba14de65ad10de27372c71abd8e"
+      ],
+      "ss440-q26:prompt": [
+        1484544,
+        37440,
+        "adbc12d3521550e38e8af06622c236bc0207fb5cd4f63265d41896e40d1b8399"
+      ],
+      "ss440-q26:answer": [
+        1521984,
+        35328,
+        "109a4e270b056af9ce767b383d04ddf165f41b8e678b5b034587c896cb303d81"
+      ],
+      "ss440-q27:prompt": [
+        1557312,
+        28608,
+        "f2497d9f6a85ea096d965033bea521d7f80e064115eef6fe7cd1c65ab219f37d"
+      ],
+      "ss440-q27:answer": [
+        1585920,
+        29376,
+        "88ca90c880b7a048bb18cd448c93cef4a05e3f8b871fdc9920dccbd65ce1d066"
+      ],
+      "ss440-q28:prompt": [
+        1615296,
+        32832,
+        "d5d3b22c74d43925bb53ed0739c7d3707cd22ec78bc99fb68dffd4c8db1d8102"
+      ],
+      "ss440-q28:answer": [
+        1648128,
+        30336,
+        "03b844c82cc15f972b7c0a6959d0c9f4c75a4f42a17c50f07f46cc58fd4fe887"
+      ],
+      "ss440-q29:prompt": [
+        1678464,
+        30144,
+        "a66562ddd28822001574b42fe95679b5c3f6002b85fd03660a8701c59d797896"
+      ],
+      "ss440-q29:answer": [
+        1708608,
+        32832,
+        "4bf18ff6cfff919983e55c254aaaab43983c41c85a6fe8d6d119cb2a6cedc8ec"
+      ],
+      "ss440-q30:prompt": [
+        1741440,
+        38208,
+        "f7eb7732df83bcc785de5b0174362a8c0d6ff4a81001ceac6c7cf44739355802"
+      ],
+      "ss440-q30:answer": [
+        1779648,
+        29184,
+        "311b849bc561a3968e6b3aa7ca053942054ea32e9016f3cfd4e13615767cd06c"
+      ],
+      "ss440-q31:prompt": [
+        1808832,
+        34944,
+        "f2c7c2da3f8df019ebc58c93cfe7f107025b2f16df7d7155aa8b989daad070df"
+      ],
+      "ss440-q31:answer": [
+        1843776,
+        35328,
+        "551987a462c39d0d9a34ef3f7bd7e6e1f1e5ef65e9ce6fa2d54cd5ce3078ed1d"
+      ],
+      "ss440-q32:prompt": [
+        1879104,
+        38400,
+        "de74ea0bcd705dff9d46134ccf527389ee38020be8732494f736f1faa57c2ca3"
+      ],
+      "ss440-q32:answer": [
+        1917504,
+        38208,
+        "9929b3bd2c8477010f44823f11d9b68fd217325f379b4cf332d5c98edda12b84"
+      ],
+      "ss440-q33:prompt": [
+        1955712,
+        46464,
+        "f446765c630147d65d6a0afa8f95149765663871f897a13290b6f249985c726b"
+      ],
+      "ss440-q33:answer": [
+        2002176,
+        37824,
+        "d78a79e7ec76b73aef7f1c7b063eebe19d56ea63d8b31297b6fdfb16454c5af4"
+      ],
+      "ss440-q34:prompt": [
+        2040000,
+        33984,
+        "84de7358509ff299b8bd8a21772207b00422c5fd97cd956a0954de42a7314a35"
+      ],
+      "ss440-q34:answer": [
+        2073984,
+        33408,
+        "559537015f9d5b0e943a0bf4add106a98b82691c9c480516433515d97e4b94d8"
+      ],
+      "ss440-q35:prompt": [
+        2107392,
+        37824,
+        "d06096c4cf83d519616e472d29f5cd5684396301b59944ead51ac3d79d6d761d"
+      ],
+      "ss440-q35:answer": [
+        2145216,
+        36672,
+        "ae724d7e0ee7da6c21ed829fca3bd150ab776ac12eec536c91dc43ae8859b079"
+      ],
+      "ss440-q36:prompt": [
+        2181888,
+        42048,
+        "030213bffaa0dab103cad5dfd7caa00ff8010158f2c91d6868920211b40c7921"
+      ],
+      "ss440-q36:answer": [
+        2223936,
+        36480,
+        "9eba7be6075b37db77316716eb104461d4860ced6f047c747fc1060b39bb1449"
+      ],
+      "ss440-q37:prompt": [
+        2260416,
+        33024,
+        "f310365cee7165be71695ffaf245f2011e849e556c7109007d9ec82f1553839c"
+      ],
+      "ss440-q37:answer": [
+        2293440,
+        31872,
+        "0b72fb06e0cd95fe23e6b334d1132652166d912da1f9777c9e830f8ea778f7cc"
+      ],
+      "ss440-q38:prompt": [
+        2325312,
+        43584,
+        "171cb9b57cc6f4282c9a826fe78f0d9047f10750735554de841a7d444bcb5c33"
+      ],
+      "ss440-q38:answer": [
+        2368896,
+        39744,
+        "494ce8fb0127d740896710f859939b559c8fcfeb4019c26e2b6e1a2d030cb6ec"
+      ],
+      "ss440-q39:prompt": [
+        2408640,
+        32832,
+        "c2d098cebc9b7530bdd18f9c40bfb43edb891ce2331cdd4203a5659ffe4ebe35"
+      ],
+      "ss440-q39:answer": [
+        2441472,
+        35520,
+        "c6caee5a499aa720500e7fb8e648862f28cd4485ba55e82f66558e094f132026"
+      ],
+      "ss440-q40:prompt": [
+        2476992,
+        34944,
+        "5f153e3968673563372787a0649b09f7d24c7c472e9e3b05bdb776541bafea62"
+      ],
+      "ss440-q40:answer": [
+        2511936,
+        39168,
+        "000f7a83d0cbba463cf693990b540bc5492f3844266d17cac82351a09065f797"
+      ],
+      "ss440-q41:prompt": [
+        2551104,
+        46656,
+        "a041d2c517c8db02726bc9861435c63dd89741724930d16edf83a81e6c4b44ad"
+      ],
+      "ss440-q41:answer": [
+        2597760,
+        41664,
+        "c8aa737190cccd93df818d4e4cc90a400257a1845e54b63f2554c140dc0b5cb9"
+      ],
+      "ss440-q42:prompt": [
+        2639424,
+        40512,
+        "e4facd4624f48fe4555ac70f88dbbbb36fada809d61ac0c3124afdd88135d3bb"
+      ],
+      "ss440-q42:answer": [
+        2679936,
+        38784,
+        "c3c40c0e0f4be8510129ab273ad79e0986a691de718ce37725a1b0ff1ffbbfa5"
+      ],
+      "ss440-q43:prompt": [
+        2718720,
+        44544,
+        "16e7574fd4f9a543208bf064823de3fc052bd25f820d05746085a986a18df94d"
+      ],
+      "ss440-q43:answer": [
+        2763264,
+        39360,
+        "63431bfa99790188a665c71f46bb98c883a758cea1c5bf9f66e25056d3410d4a"
+      ],
+      "ss440-q44:prompt": [
+        2802624,
+        42048,
+        "fd2de631ca1b2ba75a76995bd5532665513c89f78f64d3140e546fe69b815ad3"
+      ],
+      "ss440-q44:answer": [
+        2844672,
+        42624,
+        "cc3e9de58cc656f652ee16ce0857389f804e5f455552599b28899e11d7a9b8fd"
+      ],
+      "ss440-q45:prompt": [
+        2887296,
+        43584,
+        "6f9324254242144b7e59a21c45abbc564a3da6201b55cb9c9762b8c416c277e5"
+      ],
+      "ss440-q45:answer": [
+        2930880,
+        41856,
+        "0e9bb99243f670f4e205e61e39ae5ea2fda7487cee032f92fad0a188743a4d26"
+      ],
+      "ss440-q46:prompt": [
+        2972736,
+        46656,
+        "cd8455c744c79ade019e26472bbf423f9474bddcb8196633fdc25c26a86eb0bb"
+      ],
+      "ss440-q46:answer": [
+        3019392,
+        43968,
+        "9c792b6c8939630a1e76e706a37c75ce64666f9d78886f872919130b4b61eb06"
+      ],
+      "ss440-q47:prompt": [
+        3063360,
+        49728,
+        "e1041d96274c99dec39dd0cb4d4a5313679e5c72af5fc487aa1cf16de3a3479d"
+      ],
+      "ss440-q47:answer": [
+        3113088,
+        40320,
+        "d1536e921f63f003cff03aefb5c2a757efe18ea396199882064822159313f85b"
+      ],
+      "ss440-q48:prompt": [
+        3153408,
+        52224,
+        "fe3f130cc0239bf31d1c169c24a3b2efc78ebb5da5967af3785d72b91477aa7e"
+      ],
+      "ss440-q48:answer": [
+        3205632,
+        53568,
+        "6315ce55bf252dba2ac3a3ec392437e452ce86908ad925222cb8981e22a2baf0"
+      ],
+      "ss440-q49:prompt": [
+        3259200,
+        43392,
+        "443e103672a4840f95fb96e8428f4667828e8575f499cf22571c1ba928c5243e"
+      ],
+      "ss440-q49:answer": [
+        3302592,
+        44928,
+        "bc99d29c6a15c86aa742e04b0c6a9715068b09c5742d55169d0305cadb0a08d3"
+      ],
+      "ss440-q50:prompt": [
+        3347520,
+        49920,
+        "b42236a22d54a2f791e2266bf062e3cea7bfe6de6b97eb1098c6a2d02871f351"
+      ],
+      "ss440-q50:answer": [
+        3397440,
+        44928,
+        "1fd6f9d7d98b11c25b8bad85b896c8914d43e8a98c047654886b27d448c0502c"
+      ]
+    }
+  }
+}

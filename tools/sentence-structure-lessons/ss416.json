@@ -1,0 +1,1754 @@
+{
+  "id": "ss416",
+  "order": 416,
+  "slug": "if-not-stronger-adjective",
+  "title": "「X, if not Y」提出可能更強的評價",
+  "titleZh": "「X, if not Y」提出可能更強的評價",
+  "titleEn": "Adding a stronger possible description with “X, if not Y”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss416-formula-01",
+      "formula": "Subject + linking verb + adjective X, if not adjective Y.",
+      "labelEn": "Adding a description at the end",
+      "labelZh": "句末補充評價"
+    },
+    {
+      "id": "ss416-formula-02",
+      "formula": "Subject + linking verb + adjective X, if not adjective Y, + rest of clause.",
+      "labelEn": "Adding a description within a sentence",
+      "labelZh": "句中補充評價"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss416-example-01",
+      "en": "The plan is ambitious, if not unrealistic.",
+      "zh": "這項計劃很有雄心，甚至可能不切實際。",
+      "highlight": "ambitious, if not unrealistic"
+    },
+    {
+      "id": "ss416-example-02",
+      "en": "The task was difficult, if not impossible, for a beginner.",
+      "zh": "對初學者來說，這項工作很困難，甚至可能無法完成。",
+      "highlight": "difficult, if not impossible,"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss416-benefit-01",
+      "zh": "評價計劃時，可以把有把握的看法放在前面，把較重的評語留在後面。例句肯定計劃有雄心，至於是否已到不切實際的地步，則留有餘地。",
+      "en": "When assessing a plan, put the judgement you are confident about first. The model commits you to “ambitious” while leaving open whether the plan goes as far as “unrealistic”.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss416-benefit-02",
+      "zh": "比較「The task was difficult. It may even have been impossible.」和第二個例句。用 if not 可以省去第二次出現的主語和動詞，讀者仍然看得出兩個形容詞的程度差別。",
+      "en": "Compare “The task was difficult. It may even have been impossible” with the second example. “If not” saves you from repeating the subject and verb while keeping the difference in degree clear.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss416-benefit-03",
+      "zh": "想給予高度評價又未敢說到最盡時，可以用「good, if not excellent」。按本課表示程度遞進的用法，這表示你認為表現至少算好，甚至可能十分出色。",
+      "en": "For measured praise, you can use “good, if not excellent”. In the sense practised here, you rate the performance as good and suggest it may even be excellent.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss416-benefit-04",
+      "zh": "句中補上較強的評語後，仍可在句末交代對象、時間或情況。例如把「for a beginner」放在兩個形容詞之後，就能讓讀者知道整個評價適用於誰。",
+      "en": "A stronger description can sit inside a sentence while the ending gives the person, time or circumstances. Placing “for a beginner” after both adjectives shows who the whole assessment concerns.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss416-rule-01",
+      "zh": "本課的「X, if not Y」相當於「X, and perhaps even Y」。第一個形容詞已經適用，第二個提出可能更強的評價。不要把 not 理解成斷定第二個形容詞不適用。",
+      "en": "In this lesson “X, if not Y” means “X, and perhaps even Y”. The first adjective applies. The second may be even more appropriate. Here “not” does not rule the stronger description out.",
+      "examples": [
+        "The water is cold, if not freezing."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss416-rule-02",
+      "zh": "先找出兩個形容詞共同描述的人或事物，保留主語和原來的連繫動詞，例如 was、seems 或 became。if not 後直接寫第二個形容詞，無須重複主語和動詞。",
+      "en": "Find what both adjectives describe. Keep the subject and the original linking verb, such as “was”, “seems” or “became”. Put the second adjective straight after “if not” without repeating the subject or verb.",
+      "examples": [
+        "The sky became dark, perhaps even black.",
+        "The sky became dark, if not black."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss416-rule-03",
+      "zh": "原句有「certainly X」和「possibly Y」時，讓新句型表達肯定和保留的分別，不再重複 certainly 或 possibly。保留兩個形容詞原來的形式，無須自行加上 more 或 very。",
+      "en": "With “certainly X” and “possibly Y”, let the new pattern convey the difference in certainty. Omit “certainly” and “possibly”. Keep both adjectives as given, without adding “more” or “very”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss416-rule-04",
+      "zh": "句末加強評價時，在 if 前加逗號。如果兩個形容詞共用句末的時間、對象或其他補充資料，第二個形容詞後也要加逗號。",
+      "en": "Use a comma before “if”. When the two adjectives share a final time reference, audience or other detail, add a second comma after the stronger adjective.",
+      "examples": [
+        "The road is busy, if not dangerous, at night."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss416-rule-05",
+      "zh": "若原句先問較強的說法是否適用，再指出肯定適用的形容詞，改寫時要調換次序。第一個形容詞只表示下限，不要把它當成唯一可能的評價。",
+      "en": "If a question raises the stronger description first and the reply gives the one that certainly applies, reverse the order. The first adjective sets a minimum and leaves room for a stronger judgement.",
+      "examples": [
+        "Is the price absurd? Possibly, and it is certainly high.",
+        "The price is high, if not absurd."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss416-rule-06",
+      "zh": "這種遞進用法也可用於數量，例如「days, if not weeks」。本課集中練習動詞後的形容詞。若兩個形容詞放在名詞前，例如「a serious, if not fatal, error」，第二個逗號要放在名詞前。",
+      "en": "The same progression works with estimates such as “days, if not weeks”. Here you practise adjectives after verbs. With adjectives before a noun, as in “a serious, if not fatal, error”, the second comma precedes the noun.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss416-rule-07",
+      "zh": "遇到「if not outright」時，outright 會加強第二個評語。「if not exactly」則常表示有所保留。例如「helpful, if not exactly friendly」表示有幫忙，雖然算不上友善。要從上文判斷是哪種意思。",
+      "en": "“If not outright” intensifies the second description. “If not exactly” often signals a reservation. “Helpful, if not exactly friendly” means helpful although hardly friendly. Let the context guide your reading.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題用「X, if not Y」改寫成一句。先寫肯定適用的形容詞，再寫可能適用而程度較強的形容詞。",
+      "保留原有的主語、動詞、時態和共用的補充資料。用 if not 表達原來的程度差別，省去表示肯定或可能的提示字，並留意逗號的位置。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence with “X, if not Y”. Put the established adjective first and the stronger possible description second.",
+      "Keep the subject, verb, tense and shared details. Let “if not” convey the contrast in certainty, leaving out the original certainty and possibility markers. Check the commas.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss416-q01",
+      "number": 1,
+      "prompt": "The bag was large, perhaps even enormous.",
+      "promptZh": "這個袋很大，甚至可以說大得驚人。",
+      "starter": "The",
+      "answer": "The bag was large, if not enormous.",
+      "answerZh": "這個袋很大，甚至可以說大得驚人。",
+      "highlight": "large, if not enormous",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q02",
+      "number": 2,
+      "prompt": "He is certainly tired and possibly exhausted.",
+      "promptZh": "他肯定很累，可能已筋疲力盡。",
+      "starter": "He",
+      "answer": "He is tired, if not exhausted.",
+      "answerZh": "他很累，甚至可能已筋疲力盡。",
+      "highlight": "tired, if not exhausted",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q03",
+      "number": 3,
+      "prompt": "The girl was pleased. She may even have been delighted.",
+      "promptZh": "小女孩很高興，甚至可能高興極了。",
+      "starter": "The",
+      "answer": "The girl was pleased, if not delighted.",
+      "answerZh": "小女孩很高興，甚至可能高興極了。",
+      "highlight": "pleased, if not delighted",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q04",
+      "number": 4,
+      "prompt": "We were at least hungry and perhaps starving.",
+      "promptZh": "我們至少也感到肚餓，甚至可能餓壞了。",
+      "starter": "We",
+      "answer": "We were hungry, if not starving.",
+      "answerZh": "我們很餓，甚至可能餓壞了。",
+      "highlight": "hungry, if not starving",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q05",
+      "number": 5,
+      "prompt": "It is warm, perhaps even hot.",
+      "promptZh": "天氣和暖，甚至可以說是炎熱。",
+      "starter": "It",
+      "answer": "It is warm, if not hot.",
+      "answerZh": "天氣和暖，甚至可以說是炎熱。",
+      "highlight": "warm, if not hot",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q06",
+      "number": 6,
+      "prompt": "Sam was clearly upset and possibly angry.",
+      "promptZh": "阿森顯然不開心，可能生氣了。",
+      "starter": "Sam",
+      "answer": "Sam was upset, if not angry.",
+      "answerZh": "阿森不開心，甚至可能生氣了。",
+      "highlight": "upset, if not angry",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q07",
+      "number": 7,
+      "prompt": "The path is steep and may even be dangerous.",
+      "promptZh": "小徑陡斜，甚至可能有危險。",
+      "starter": "The",
+      "answer": "The path is steep, if not dangerous.",
+      "answerZh": "小徑陡斜，甚至可能有危險。",
+      "highlight": "steep, if not dangerous",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q08",
+      "number": 8,
+      "prompt": "Was the room tiny? Possibly, and it was certainly small.",
+      "promptZh": "房間小得可憐嗎？有可能，肯定很小。",
+      "starter": "The",
+      "answer": "The room was small, if not tiny.",
+      "answerZh": "房間很小，甚至可能小得可憐。",
+      "highlight": "small, if not tiny",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q09",
+      "number": 9,
+      "prompt": "She is certainly good and possibly brilliant.",
+      "promptZh": "她的表現肯定不錯，甚至可能十分出色。",
+      "starter": "She",
+      "answer": "She is good, if not brilliant.",
+      "answerZh": "她表現良好，甚至可能十分出色。",
+      "highlight": "good, if not brilliant",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q10",
+      "number": 10,
+      "prompt": "Our dog looked scared. It might even have looked terrified.",
+      "promptZh": "我們的狗兒看來很害怕，甚至可能嚇壞了。",
+      "starter": "Our",
+      "answer": "Our dog looked scared, if not terrified.",
+      "answerZh": "我們的狗兒看來很害怕，甚至可能嚇壞了。",
+      "highlight": "scared, if not terrified",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q11",
+      "number": 11,
+      "prompt": "The queue was long at the very least, and perhaps endless.",
+      "promptZh": "人龍至少也很長，甚至可以說一望無際。",
+      "starter": "The",
+      "answer": "The queue was long, if not endless.",
+      "answerZh": "人龍很長，甚至可以說一望無際。",
+      "highlight": "long, if not endless",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q12",
+      "number": 12,
+      "prompt": "The story is strange or perhaps even unbelievable.",
+      "promptZh": "這個故事很奇怪，甚至可能令人難以置信。",
+      "starter": "The",
+      "answer": "The story is strange, if not unbelievable.",
+      "answerZh": "這個故事很奇怪，甚至可能令人難以置信。",
+      "highlight": "strange, if not unbelievable",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss416-q13",
+      "number": 13,
+      "prompt": "My shoes were wet and might even have been soaked.",
+      "promptZh": "我的鞋濕了，甚至可能濕透了。",
+      "starter": "My",
+      "answer": "My shoes were wet, if not soaked.",
+      "answerZh": "我的鞋濕了，甚至可能濕透了。",
+      "highlight": "wet, if not soaked",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q14",
+      "number": 14,
+      "prompt": "The kitchen was clearly dirty and possibly filthy.",
+      "promptZh": "廚房顯然很髒，甚至可能骯髒不堪。",
+      "starter": "The",
+      "answer": "The kitchen was dirty, if not filthy.",
+      "answerZh": "廚房很髒，甚至可能骯髒不堪。",
+      "highlight": "dirty, if not filthy",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q15",
+      "number": 15,
+      "prompt": "Your answer is incomplete, perhaps even wrong.",
+      "promptZh": "你的答案不完整，甚至可能是錯的。",
+      "starter": "Your",
+      "answer": "Your answer is incomplete, if not wrong.",
+      "answerZh": "你的答案不完整，甚至可能是錯的。",
+      "highlight": "incomplete, if not wrong",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q16",
+      "number": 16,
+      "prompt": "Was the crowd deafening? Perhaps, and it was certainly noisy.",
+      "promptZh": "人群的聲音震耳欲聾嗎？也許吧，肯定很嘈吵。",
+      "starter": "The",
+      "answer": "The crowd was noisy, if not deafening.",
+      "answerZh": "人群很嘈吵，甚至可能震耳欲聾。",
+      "highlight": "noisy, if not deafening",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q17",
+      "number": 17,
+      "prompt": "The soup was cool and possibly even cold by then.",
+      "promptZh": "當時湯已轉涼，甚至可能已經冷了。",
+      "starter": "The",
+      "answer": "The soup was cool, if not cold, by then.",
+      "answerZh": "當時湯已轉涼，甚至可能已經冷了。",
+      "highlight": "cool, if not cold,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q18",
+      "number": 18,
+      "prompt": "The rule seems strict. It might even seem harsh.",
+      "promptZh": "這條規則似乎很嚴格，甚至可能過於嚴苛。",
+      "starter": "The",
+      "answer": "The rule seems strict, if not harsh.",
+      "answerZh": "這條規則似乎很嚴格，甚至可能過於嚴苛。",
+      "highlight": "strict, if not harsh",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q19",
+      "number": 19,
+      "prompt": "Both twins were certainly surprised and possibly shocked.",
+      "promptZh": "那對雙胞胎肯定感到意外，甚至可能大為震驚。",
+      "starter": "Both",
+      "answer": "Both twins were surprised, if not shocked.",
+      "answerZh": "那對雙胞胎很意外，甚至可能大為震驚。",
+      "highlight": "surprised, if not shocked",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q20",
+      "number": 20,
+      "prompt": "His reply sounded sharp or perhaps even rude.",
+      "promptZh": "他的答覆聽來語氣尖銳，甚至可能無禮。",
+      "starter": "His",
+      "answer": "His reply sounded sharp, if not rude.",
+      "answerZh": "他的答覆聽來語氣尖銳，甚至可能無禮。",
+      "highlight": "sharp, if not rude",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q21",
+      "number": 21,
+      "prompt": "The bus is crowded, perhaps even packed, at eight.",
+      "promptZh": "八時巴士很擠迫，甚至可能擠得水洩不通。",
+      "starter": "The",
+      "answer": "The bus is crowded, if not packed, at eight.",
+      "answerZh": "八時巴士很擠迫，甚至可能擠得水洩不通。",
+      "highlight": "crowded, if not packed,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q22",
+      "number": 22,
+      "prompt": "Their prices are high at the very least and could even be ridiculous.",
+      "promptZh": "他們的定價肯定很高，甚至可能高得離譜。",
+      "starter": "Their",
+      "answer": "Their prices are high, if not ridiculous.",
+      "answerZh": "他們的定價很高，甚至可能高得離譜。",
+      "highlight": "high, if not ridiculous",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q23",
+      "number": 23,
+      "prompt": "The new method is useful and may even be essential.",
+      "promptZh": "新方法很有用，甚至可能不可或缺。",
+      "starter": "The",
+      "answer": "The new method is useful, if not essential.",
+      "answerZh": "新方法很有用，甚至可能不可或缺。",
+      "highlight": "useful, if not essential",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q24",
+      "number": 24,
+      "prompt": "The weather may have been awful. It was certainly unpleasant.",
+      "promptZh": "天氣可能十分惡劣，肯定算不上舒適。",
+      "starter": "The",
+      "answer": "The weather was unpleasant, if not awful.",
+      "answerZh": "天氣欠佳，甚至可以說十分惡劣。",
+      "highlight": "unpleasant, if not awful",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss416-q25",
+      "number": 25,
+      "prompt": "Our players clearly became anxious and possibly even desperate.",
+      "promptZh": "我們的球員明顯變得焦急，甚至可能絕望。",
+      "starter": "Our",
+      "answer": "Our players became anxious, if not desperate.",
+      "answerZh": "我們的球員開始焦急，甚至可能到了絕望的地步。",
+      "highlight": "anxious, if not desperate",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q26",
+      "number": 26,
+      "prompt": "Their show was successful and perhaps even outstanding in Hong Kong.",
+      "promptZh": "他們在香港的演出很成功，甚至可以說非常出色。",
+      "starter": "Their",
+      "answer": "Their show was successful, if not outstanding, in Hong Kong.",
+      "answerZh": "他們在香港的演出很成功，甚至可以說非常出色。",
+      "highlight": "successful, if not outstanding,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q27",
+      "number": 27,
+      "prompt": "Was that decision foolish? It might have been, and it was certainly unwise.",
+      "promptZh": "那個決定愚蠢嗎？有可能，肯定不明智。",
+      "starter": "That",
+      "answer": "That decision was unwise, if not foolish.",
+      "answerZh": "那個決定不明智，甚至可能很愚蠢。",
+      "highlight": "unwise, if not foolish",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q28",
+      "number": 28,
+      "prompt": "The ending felt strange or possibly even disturbing.",
+      "promptZh": "結局令人感到奇怪，甚至可能令人不安。",
+      "starter": "The",
+      "answer": "The ending felt strange, if not disturbing.",
+      "answerZh": "結局令人感到奇怪，甚至可能令人不安。",
+      "highlight": "strange, if not disturbing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q29",
+      "number": 29,
+      "prompt": "Our neighbours were annoyed. They might even have been furious.",
+      "promptZh": "鄰居很惱怒，甚至可能怒不可遏。",
+      "starter": "Our",
+      "answer": "Our neighbours were annoyed, if not furious.",
+      "answerZh": "鄰居很惱怒，甚至可能怒不可遏。",
+      "highlight": "annoyed, if not furious",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q30",
+      "number": 30,
+      "prompt": "The directions were unclear and possibly misleading at several points.",
+      "promptZh": "路線指示有幾處不清楚，甚至可能誤導人。",
+      "starter": "The",
+      "answer": "The directions were unclear, if not misleading, at several points.",
+      "answerZh": "路線指示有幾處不清楚，甚至可能誤導人。",
+      "highlight": "unclear, if not misleading,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q31",
+      "number": 31,
+      "prompt": "The hotel was comfortable, perhaps even luxurious, for the price.",
+      "promptZh": "以這個價錢來說，酒店很舒適，甚至稱得上豪華。",
+      "starter": "The",
+      "answer": "The hotel was comfortable, if not luxurious, for the price.",
+      "answerZh": "以這個價錢來說，酒店很舒適，甚至稱得上豪華。",
+      "highlight": "comfortable, if not luxurious,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q32",
+      "number": 32,
+      "prompt": "The soil near the river may have been waterlogged. It was certainly damp.",
+      "promptZh": "河邊的泥土可能已經浸透了水，肯定很潮濕。",
+      "starter": "The",
+      "answer": "The soil near the river was damp, if not waterlogged.",
+      "answerZh": "河邊的泥土潮濕，甚至可能已經浸透了水。",
+      "highlight": "damp, if not waterlogged",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q33",
+      "number": 33,
+      "prompt": "Her remarks about the staff were unfair and might even have been insulting.",
+      "promptZh": "她對員工的評語有欠公允，甚至可能帶侮辱性。",
+      "starter": "Her",
+      "answer": "Her remarks about the staff were unfair, if not insulting.",
+      "answerZh": "她對員工的評語有欠公允，甚至可能帶侮辱性。",
+      "highlight": "unfair, if not insulting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q34",
+      "number": 34,
+      "prompt": "The old bridge became slippery and perhaps even unsafe after the rain.",
+      "promptZh": "雨後，舊橋變得濕滑，甚至可能不安全。",
+      "starter": "The",
+      "answer": "The old bridge became slippery, if not unsafe, after the rain.",
+      "answerZh": "雨後，舊橋變得濕滑，甚至可能不安全。",
+      "highlight": "slippery, if not unsafe,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q35",
+      "number": 35,
+      "prompt": "We certainly felt uneasy and possibly frightened when the lights went out.",
+      "promptZh": "燈光熄滅時，我們肯定感到不安，甚至可能感到害怕。",
+      "starter": "We",
+      "answer": "We felt uneasy, if not frightened, when the lights went out.",
+      "answerZh": "燈光熄滅時，我們感到不安，甚至可能感到害怕。",
+      "highlight": "uneasy, if not frightened,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q36",
+      "number": 36,
+      "prompt": "Was the change vital for local shops? Perhaps, but it was certainly helpful.",
+      "promptZh": "這項改動對區內店舖至關重要嗎？也許吧，但肯定有幫助。",
+      "starter": "The",
+      "answer": "The change was helpful, if not vital, for local shops.",
+      "answerZh": "這項改動對區內店舖有幫助，甚至可能至關重要。",
+      "highlight": "helpful, if not vital,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q37",
+      "number": 37,
+      "prompt": "The result of the final was at least surprising and perhaps astonishing.",
+      "promptZh": "決賽的結果至少令人意外，甚至可能令人震驚。",
+      "starter": "The",
+      "answer": "The result of the final was surprising, if not astonishing.",
+      "answerZh": "決賽的結果令人意外，甚至可能令人震驚。",
+      "highlight": "surprising, if not astonishing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss416-q38",
+      "number": 38,
+      "prompt": "Our machine was slow or perhaps even useless in the cold.",
+      "promptZh": "天氣寒冷時，我們的機器運作緩慢，甚至可能完全派不上用場。",
+      "starter": "Our",
+      "answer": "Our machine was slow, if not useless, in the cold.",
+      "answerZh": "天氣寒冷時，我們的機器運作緩慢，甚至可能完全派不上用場。",
+      "highlight": "slow, if not useless,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q39",
+      "number": 39,
+      "prompt": "Public interest in the race was clearly strong and possibly intense.",
+      "promptZh": "公眾對比賽的興趣顯然很濃厚，甚至可能十分熱切。",
+      "starter": "Public",
+      "answer": "Public interest in the race was strong, if not intense.",
+      "answerZh": "公眾對比賽的興趣濃厚，甚至可能十分熱切。",
+      "highlight": "strong, if not intense",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q40",
+      "number": 40,
+      "prompt": "The flat felt damp and possibly even wet after the storm.",
+      "promptZh": "暴風雨過後，單位內感覺潮濕，甚至可能濕漉漉的。",
+      "starter": "The",
+      "answer": "The flat felt damp, if not wet, after the storm.",
+      "answerZh": "暴風雨過後，單位內感覺潮濕，甚至可能濕漉漉的。",
+      "highlight": "damp, if not wet,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q41",
+      "number": 41,
+      "prompt": "The new timetable seems demanding for younger pupils and may even seem exhausting for them.",
+      "promptZh": "對年紀較小的學生來說，新時間表似乎要求很高，甚至可能令人筋疲力盡。",
+      "starter": "The",
+      "answer": "The new timetable seems demanding, if not exhausting, for younger pupils.",
+      "answerZh": "對年紀較小的學生來說，新時間表似乎要求很高，甚至可能令人筋疲力盡。",
+      "highlight": "demanding, if not exhausting,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q42",
+      "number": 42,
+      "prompt": "Your instructions on the back may have been impossible to follow. They were certainly confusing.",
+      "promptZh": "你寫在背面的指示可能根本無法依照執行，肯定令人困惑。",
+      "starter": "Your",
+      "answer": "Your instructions on the back were confusing, if not impossible to follow.",
+      "answerZh": "你寫在背面的指示令人困惑，甚至可能根本無法依照執行。",
+      "highlight": "confusing, if not impossible to follow",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q43",
+      "number": 43,
+      "prompt": "The street outside the school is certainly busy and possibly chaotic at lunchtime.",
+      "promptZh": "午飯時間，學校外面的街道肯定很繁忙，甚至可能混亂不堪。",
+      "starter": "The",
+      "answer": "The street outside the school is busy, if not chaotic, at lunchtime.",
+      "answerZh": "午飯時間，學校外面的街道很繁忙，甚至可能混亂不堪。",
+      "highlight": "busy, if not chaotic,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q44",
+      "number": 44,
+      "prompt": "The first scene in the film was sad. It may even have been heartbreaking.",
+      "promptZh": "這齣電影的第一幕令人難過，甚至可能令人心碎。",
+      "starter": "The",
+      "answer": "The first scene in the film was sad, if not heartbreaking.",
+      "answerZh": "這齣電影的第一幕令人難過，甚至可能令人心碎。",
+      "highlight": "sad, if not heartbreaking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q45",
+      "number": 45,
+      "prompt": "This island feels quiet or perhaps even deserted once the last ferry leaves.",
+      "promptZh": "尾班渡輪開出後，這個島顯得十分寧靜，甚至可能像空無一人。",
+      "starter": "This",
+      "answer": "This island feels quiet, if not deserted, once the last ferry leaves.",
+      "answerZh": "尾班渡輪開出後，這個島顯得十分寧靜，甚至可能像空無一人。",
+      "highlight": "quiet, if not deserted,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q46",
+      "number": 46,
+      "prompt": "The house became quiet and possibly even silent when the children left.",
+      "promptZh": "孩子們離開後，屋內靜了下來，甚至可能鴉雀無聲。",
+      "starter": "The",
+      "answer": "The house became quiet, if not silent, when the children left.",
+      "answerZh": "孩子們離開後，屋內靜了下來，甚至可能鴉雀無聲。",
+      "highlight": "quiet, if not silent,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q47",
+      "number": 47,
+      "prompt": "Was the delivery charge excessive for a small order? Possibly, and it was certainly high.",
+      "promptZh": "對一張小額訂單來說，送貨費高得過分嗎？有可能，收費肯定很高。",
+      "starter": "The",
+      "answer": "The delivery charge was high, if not excessive, for a small order.",
+      "answerZh": "對一張小額訂單來說，送貨費很高，甚至可能高得過分。",
+      "highlight": "high, if not excessive,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q48",
+      "number": 48,
+      "prompt": "What he did in the last minute was at least careless and perhaps even dangerous.",
+      "promptZh": "他在最後一分鐘的做法至少算是粗心，甚至可能有危險。",
+      "starter": "What",
+      "answer": "What he did in the last minute was careless, if not dangerous.",
+      "answerZh": "他在最後一分鐘的做法很粗心，甚至可能有危險。",
+      "highlight": "careless, if not dangerous",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q49",
+      "number": 49,
+      "prompt": "The climb to the top was tiring, perhaps even exhausting, in the afternoon heat.",
+      "promptZh": "下午天氣炎熱，爬到山頂很累人，甚至可能令人筋疲力盡。",
+      "starter": "The",
+      "answer": "The climb to the top was tiring, if not exhausting, in the afternoon heat.",
+      "answerZh": "下午天氣炎熱，爬到山頂很累人，甚至可能令人筋疲力盡。",
+      "highlight": "tiring, if not exhausting,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss416-q50",
+      "number": 50,
+      "prompt": "Repairing the roof would be costly without help and might even be unaffordable.",
+      "promptZh": "如果沒有人幫忙，維修屋頂的費用會很高，甚至可能高得令人負擔不起。",
+      "starter": "Repairing",
+      "answer": "Repairing the roof would be costly, if not unaffordable, without help.",
+      "answerZh": "如果沒有人幫忙，維修屋頂的費用會很高，甚至可能高得令人負擔不起。",
+      "highlight": "costly, if not unaffordable,",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Subject + linking verb + adjective X, if not adjective Y.",
+  "example": "The plan is ambitious, if not unrealistic.",
+  "exampleZh": "這項計劃很有雄心，甚至可能不切實際。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss416.pdf",
+    "briefPage": 71,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "68da77a5e0fd7cad8675b0924ae5ca0861d25cb0fc72a6660c1bcecdbad612cc",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss416.2fffd73e7442749c427a6c7e5909f6af.bin",
+    "bytes": 3202368,
+    "sha256": "2fffd73e7442749c427a6c7e5909f6afde91720bb7b161d0196e4dbc2263a327",
+    "ranges": {
+      "ss416-example-01": [
+        0,
+        28416,
+        "9621cdf14dea72494b901ecd92e47fcc3d06d94b05bc145f36682e92f9034c9c"
+      ],
+      "ss416-example-02": [
+        28416,
+        32064,
+        "4251a1ddded7cb05148dbee37f953ef9d0208f4790b4dc1a242b53552dafe870"
+      ],
+      "ss416-q01:prompt": [
+        60480,
+        26304,
+        "2c923d765540089015cafb55d0ce3e11afa01b69b97afa5f286d96c4f03bb9d5"
+      ],
+      "ss416-q01:answer": [
+        86784,
+        23232,
+        "2252dec818fce81964fcbec888e7ba45ae755c0585749348b2cf971126adf2d3"
+      ],
+      "ss416-q02:prompt": [
+        110016,
+        28992,
+        "576f1064f5f7670f63ab8ebfe12c400a3d4c255c5c664ae562c4269e510792b6"
+      ],
+      "ss416-q02:answer": [
+        139008,
+        22272,
+        "ed8f546e55a5a7120a7e188aa6ffdc20a0d8bc61862b52f35f6cf332e9c51bc6"
+      ],
+      "ss416-q03:prompt": [
+        161280,
+        31104,
+        "d1709b032f338f81b5ef0900f278f1f858224910ec29efc80afe2deabfab7d5c"
+      ],
+      "ss416-q03:answer": [
+        192384,
+        24384,
+        "ac71d5d25d74913f9ffe575fb5ac5d34851627446e7183ffff4049046daf9d7c"
+      ],
+      "ss416-q04:prompt": [
+        216768,
+        25344,
+        "1482dab70b8261075fc750229025da05158efa9ed9e689a3fcdec1422c59ed09"
+      ],
+      "ss416-q04:answer": [
+        242112,
+        20544,
+        "5dc81ca4b2bc2622081eed6609235d651a3404ed3fb1052858ed6c6fc1e2905f"
+      ],
+      "ss416-q05:prompt": [
+        262656,
+        22080,
+        "bfabf50e580b17e05ea632f4ccac5336f71449dfbcafa126752183ba18f1c07b"
+      ],
+      "ss416-q05:answer": [
+        284736,
+        19008,
+        "eac4ea50f96b743a715d3035f9e42cb101f0c70176740674b3ebc661d59e5107"
+      ],
+      "ss416-q06:prompt": [
+        303744,
+        28032,
+        "6d70b50a2e3fb884da136ec455569d27aa81b6b1da0f26afe881a5ac9152e66b"
+      ],
+      "ss416-q06:answer": [
+        331776,
+        22080,
+        "568bbdab0c33125db1d391ab0f58a9812274ada01c883cc869dba7801f2d7d25"
+      ],
+      "ss416-q07:prompt": [
+        353856,
+        26112,
+        "d3623e87d7b5477d2bd0126ecad186eb94c1064ac799be223e2b826977c28643"
+      ],
+      "ss416-q07:answer": [
+        379968,
+        23040,
+        "f75f42691603faa3c616642f9efdb6a5a255e8623e1b1a146204e056e364a451"
+      ],
+      "ss416-q08:prompt": [
+        403008,
+        32064,
+        "f6edeb079f45b21bd235ccd765c8d0630d3c8c5f2c60295a371ed0d9b16e5ceb"
+      ],
+      "ss416-q08:answer": [
+        435072,
+        21312,
+        "d3444510e76954e7a42b2c8bd96d7b93835ebbbb2407ea2a6c81bd1efd71e659"
+      ],
+      "ss416-q09:prompt": [
+        456384,
+        26688,
+        "268203b4d7e333b3756598b313f324e52e6c5109e98ac11fc06e41c50c54fc7e"
+      ],
+      "ss416-q09:answer": [
+        483072,
+        19968,
+        "791f0e743e7223654720a011306f3dc51982e7431aba03279cf23897cc69240f"
+      ],
+      "ss416-q10:prompt": [
+        503040,
+        32064,
+        "a0e6880d40cb4eda04577e0c54a44e00e7e334e85e84a1945cfcc7e0231cc0b1"
+      ],
+      "ss416-q10:answer": [
+        535104,
+        24384,
+        "47696e4a7cfd059ab908aa4004cb8804382389c36fbf685c585e93fc0e4f696a"
+      ],
+      "ss416-q11:prompt": [
+        559488,
+        29568,
+        "1e3cf86b7e6b3d073c7d9901fd61e6f5b318018cca5b384b6833a50db1e6eb03"
+      ],
+      "ss416-q11:answer": [
+        589056,
+        22080,
+        "22bcab6215289a34ac59a7fde954af7f0ee3db7a63dfc446ca174d3373f91a72"
+      ],
+      "ss416-q12:prompt": [
+        611136,
+        31488,
+        "f7b76c902bded9908a033ca7e90609817a80670b0013c1d18961496cd192e0a8"
+      ],
+      "ss416-q12:answer": [
+        642624,
+        26688,
+        "d854f9053de7738b58ca54e3cb31f0fb6389db96c0e97422a8acc6a2e76bd180"
+      ],
+      "ss416-q13:prompt": [
+        669312,
+        27456,
+        "250d65f43d34ed8ec2f7d3b483c1f3c11d31b9ce059fee6308b3e4389f066cd5"
+      ],
+      "ss416-q13:answer": [
+        696768,
+        22080,
+        "c9c0d06d1d7f5f82f0a0b675a914df6366d8b86243e0767f4d48174d6c889cae"
+      ],
+      "ss416-q14:prompt": [
+        718848,
+        30528,
+        "52be025c61066bcf1e89180298038bd54d47210042e3083755365c7dd0d96ea9"
+      ],
+      "ss416-q14:answer": [
+        749376,
+        24576,
+        "500d8d07bfcae52f4ed4418cbc973fc95af9de38a5a0e8ba54217911c737adde"
+      ],
+      "ss416-q15:prompt": [
+        773952,
+        27456,
+        "5721a066ffe77802a87498df94fa2da182cdd7a2e7512a7d3bf80e6896b8f98d"
+      ],
+      "ss416-q15:answer": [
+        801408,
+        25152,
+        "3b6e003dc062bf9939c75223f72764b1ba1a7355dd93284d66960139a6e1458d"
+      ],
+      "ss416-q16:prompt": [
+        826560,
+        34368,
+        "e8b785320486a67e0fb02f4b434ea839fb87bf782f041db24fdce57e5047bd7d"
+      ],
+      "ss416-q16:answer": [
+        860928,
+        24192,
+        "3f2cfc108955cd4038c9bdce4d6467462425b5ffcfd1cf9326c014bca0466d24"
+      ],
+      "ss416-q17:prompt": [
+        885120,
+        30144,
+        "796cfefd6a918fc725223adb2600e658aa146fb60f75bee914b0412dfd56b734"
+      ],
+      "ss416-q17:answer": [
+        915264,
+        25344,
+        "1beea31cfb1d9a5bf05eb412bb9d546ffcd0f2c7835bf42fe0bdd3144df3ac8f"
+      ],
+      "ss416-q18:prompt": [
+        940608,
+        28800,
+        "d13efd47669f0716d4db608cdc4cbd94212c95e8d23cbc8b672c2f1fbdc4856c"
+      ],
+      "ss416-q18:answer": [
+        969408,
+        23616,
+        "48e76eaa36d7b5d5fdbf19be0bf7c8288cf02ae39f34b4c63376f7face8e0d45"
+      ],
+      "ss416-q19:prompt": [
+        993024,
+        31488,
+        "e52573190c359c224b46b109543d5b7b330473832992ebfc9b9d8f95fe0153cc"
+      ],
+      "ss416-q19:answer": [
+        1024512,
+        25344,
+        "59ee6efe1ec549aff15d4e11b79d96f1040006cd6d5f3dc8c61c726037939627"
+      ],
+      "ss416-q20:prompt": [
+        1049856,
+        29376,
+        "85b5cf9df417691c7270b0735093fea69788f530000e6c6fee524d6870d19ef4"
+      ],
+      "ss416-q20:answer": [
+        1079232,
+        25152,
+        "133561a573ba381917fa99b69d79d5f9ec88059bce98dcdad85015476143a704"
+      ],
+      "ss416-q21:prompt": [
+        1104384,
+        28800,
+        "335442ef8d684c2e99d851dd6e702992d0d4618f0d40aa1e740a343b08e1f320"
+      ],
+      "ss416-q21:answer": [
+        1133184,
+        25536,
+        "84212836a9264f19306a30a71fbdfebe303da17db50e0f405233fc984e98eb41"
+      ],
+      "ss416-q22:prompt": [
+        1158720,
+        35328,
+        "8eca88ff50594b384e81c5245ea7cb8b98163a1cc2cbeaf6d83563f5dedbe80e"
+      ],
+      "ss416-q22:answer": [
+        1194048,
+        26304,
+        "e175136278de37fd1909a59898096ce50aab93a6d4149e238eae57a81381f3a1"
+      ],
+      "ss416-q23:prompt": [
+        1220352,
+        29184,
+        "0b46af7d668e187fa7649cfdc114afcd205c314ba8cfaa5dc7a5ea9816362bae"
+      ],
+      "ss416-q23:answer": [
+        1249536,
+        26496,
+        "06f2f8f9da724b8969c3b9221a2273d2590c5b7db41ce4eceb0c1e197948521b"
+      ],
+      "ss416-q24:prompt": [
+        1276032,
+        32064,
+        "e6afb826d1d0a720acdd4f9e49e4965432752684aeb804fe73291cc80278280f"
+      ],
+      "ss416-q24:answer": [
+        1308096,
+        24960,
+        "3ac095c076feedab04e3e116d44c1a5c3853f233ab9702c6af3ef866252587e9"
+      ],
+      "ss416-q25:prompt": [
+        1333056,
+        36672,
+        "3ebfb2ad958af1ab1520174fb36924e91ad04d907311e39f0976c54767e131de"
+      ],
+      "ss416-q25:answer": [
+        1369728,
+        27264,
+        "179c983ac9f9dd33779d70c3e0ed3dd8203f27dee7f0b4798af3762ddb0fd67f"
+      ],
+      "ss416-q26:prompt": [
+        1396992,
+        37440,
+        "b12983fba39696a2c8f45521b1adf64805372c6ed15940c938d318d137e7a437"
+      ],
+      "ss416-q26:answer": [
+        1434432,
+        32832,
+        "297695a0d5675d2d649ffacdc2664871f5f85d22923fe3adb840c92a8424f84a"
+      ],
+      "ss416-q27:prompt": [
+        1467264,
+        39360,
+        "bf182a207a94d86377b3a159be5c98826dc2e6f47e2950a86dba0b15016ca261"
+      ],
+      "ss416-q27:answer": [
+        1506624,
+        25920,
+        "186f698ad38870863c300ae8d3442d74dda27fe2e4cce0dd63b42be50eca46e1"
+      ],
+      "ss416-q28:prompt": [
+        1532544,
+        31296,
+        "f15f148a082c1fa41c3a8f3518780bd8ea50a19c40272fe2b2da5b3af31ae134"
+      ],
+      "ss416-q28:answer": [
+        1563840,
+        26304,
+        "fa9de96a0261d282f9376cdebe73c91c06ab80317d986cbcaba0f48bf64f2e6c"
+      ],
+      "ss416-q29:prompt": [
+        1590144,
+        31680,
+        "8185a963516922098b31bd4a9ee2afa279e98730fca4de90e522f8bc6fd25006"
+      ],
+      "ss416-q29:answer": [
+        1621824,
+        24384,
+        "798e680dbc7bb4fbc828574655ab6340c9aa96584b7a966d828358bca566b3b5"
+      ],
+      "ss416-q30:prompt": [
+        1646208,
+        38592,
+        "8202c415834351fdba370ba35aeab57f6992c5eaec152c6aeb9af0cc35cf6dec"
+      ],
+      "ss416-q30:answer": [
+        1684800,
+        35904,
+        "bba0df72c5e757f85918118dc268bfc6b1a87e65202aeebda3838eb0d03cc5ba"
+      ],
+      "ss416-q31:prompt": [
+        1720704,
+        35712,
+        "7584c0928fc48c4dffeba4133baebfe9b2bc2c6834657540016340b941ac595a"
+      ],
+      "ss416-q31:answer": [
+        1756416,
+        33024,
+        "fb084d64113f577f7b8151af4fcf9faa5901ba35f424e3379c97e2184bc10acc"
+      ],
+      "ss416-q32:prompt": [
+        1789440,
+        36672,
+        "6fba3e2dbd3e7b43df48974a3dee0713cdac1096283ad98a30de792e24eb7e50"
+      ],
+      "ss416-q32:answer": [
+        1826112,
+        28992,
+        "d4f3e6646422ece81ecdcd6962270e608dd4576f46bbacd6c5bc76a5c3296142"
+      ],
+      "ss416-q33:prompt": [
+        1855104,
+        38400,
+        "b093d6be8f05e9f150dd66136596e01bf2458967dc27615d4e5972b53e1a6768"
+      ],
+      "ss416-q33:answer": [
+        1893504,
+        32064,
+        "9a9a5f197ab5e9a4f4263d07af985b72f6e27c9e92bccff16661494024f32e44"
+      ],
+      "ss416-q34:prompt": [
+        1925568,
+        39552,
+        "b53bd95c3b7e253ad96b2f5871e32606280fa512f58ff25832a147d924317934"
+      ],
+      "ss416-q34:answer": [
+        1965120,
+        35712,
+        "93fdd8bf5042d3aca2556816f9c1a7b915888d82c819d911945d9572cc25d217"
+      ],
+      "ss416-q35:prompt": [
+        2000832,
+        39552,
+        "4cd1a4d34d7359720a27614252c6467b64b3fb91c250c99e80570922d6d04822"
+      ],
+      "ss416-q35:answer": [
+        2040384,
+        33408,
+        "681c4ca9d98f7b582480f75ac3d29f6a542da1272f9b159a3e14abd57da39f1c"
+      ],
+      "ss416-q36:prompt": [
+        2073792,
+        40512,
+        "4f62b36284700468a0f17a70dc4f26275d19242f8bb327a0521777c578ddffbd"
+      ],
+      "ss416-q36:answer": [
+        2114304,
+        31488,
+        "e7c90f363fd7615e35c41d171611447997655c4eee091cd71b7d230384a8fd0f"
+      ],
+      "ss416-q37:prompt": [
+        2145792,
+        36288,
+        "4e7c6690557cc59b3d48a38596fe7b1409c55d0918a96f4d971bd3eb7065fc21"
+      ],
+      "ss416-q37:answer": [
+        2182080,
+        32640,
+        "90edbb10c42cfa4f988510df38591e856fd82fb75195192616b93f099f5a8e2a"
+      ],
+      "ss416-q38:prompt": [
+        2214720,
+        32256,
+        "57ca8b0abe455ba0cb7aaa6367ecd99fc86c6302af7f08ec627a6e528026c8fe"
+      ],
+      "ss416-q38:answer": [
+        2246976,
+        29376,
+        "b36952bf9aaec86336b9bd8103ab6c2fee39a51f2a23b73d6d8d3b3c159582dc"
+      ],
+      "ss416-q39:prompt": [
+        2276352,
+        38208,
+        "c73c4417c83a6f991b03e60186c4b98d647abf119117054a6dc27f5995cf0d9e"
+      ],
+      "ss416-q39:answer": [
+        2314560,
+        31872,
+        "d4d669eb4291ad2a7e454c9b260bf710b8a1c54b60bae82e5a660ade91403422"
+      ],
+      "ss416-q40:prompt": [
+        2346432,
+        33408,
+        "fc645289ba1d25a1c40310c055ac793986d2833ddcad2954e3b0fabbe2f899cd"
+      ],
+      "ss416-q40:answer": [
+        2379840,
+        28032,
+        "225d8d4482c0d43de16b071787e960af9d44340b351d86ae53f1620c1e27b42b"
+      ],
+      "ss416-q41:prompt": [
+        2407872,
+        45888,
+        "648999fd69dba2d8d41c132c2759b6c96402a8ddc99a9b5245c54ed75fe182b4"
+      ],
+      "ss416-q41:answer": [
+        2453760,
+        41088,
+        "988e25e9206c6d11632a8a2d8ae31c2c41875d37e3550ff1e98b641edeae7693"
+      ],
+      "ss416-q42:prompt": [
+        2494848,
+        45120,
+        "72ca394dc58b60a8643c5eceea53445910881df281e2a5b7c98c5ec4f6c6db4e"
+      ],
+      "ss416-q42:answer": [
+        2539968,
+        40512,
+        "7807bdbe5b287e826de95dea348e9fac8ff957d10810488d81b8e069efb56ef3"
+      ],
+      "ss416-q43:prompt": [
+        2580480,
+        44736,
+        "242818bd4645e25da66cfd5ce485cf35bf1653639d1b01eab33852f819d96fa3"
+      ],
+      "ss416-q43:answer": [
+        2625216,
+        37248,
+        "32426c327d33080c681df419666edd80d35b9b202b60188bffc860396669f351"
+      ],
+      "ss416-q44:prompt": [
+        2662464,
+        37056,
+        "150e3d34ed244578afa3547252fb280327c11523e748eceb96af465e98cf927b"
+      ],
+      "ss416-q44:answer": [
+        2699520,
+        30336,
+        "f9473fcd1a7424f3719faad91ef6c4eaf81a630b1a069a77708761d89b27ffbf"
+      ],
+      "ss416-q45:prompt": [
+        2729856,
+        42624,
+        "5778f3955bea0bc9f8ed96cc7676b53c8ad1a7fdb28cfd79a945eeeb1557516f"
+      ],
+      "ss416-q45:answer": [
+        2772480,
+        40320,
+        "8cced7e12fea4ac81e05259e5877c13f3124c02bf3d1a1365a3bbf5bc7af9c93"
+      ],
+      "ss416-q46:prompt": [
+        2812800,
+        38976,
+        "2fde9d50ae2960212cba538a26a3a36d3de5230705e968ad7753a1c0de7f06ce"
+      ],
+      "ss416-q46:answer": [
+        2851776,
+        34560,
+        "5e4befd02c7c78231eaa1b2b9ebc7f01a6c7ac9bd53c72dee59f6445829b66f5"
+      ],
+      "ss416-q47:prompt": [
+        2886336,
+        45504,
+        "b399473d283c4e9df0fa22c8f1f52834222c91f03e7b7711e687907d7a6d958b"
+      ],
+      "ss416-q47:answer": [
+        2931840,
+        36864,
+        "2632bcc045ac33f17afb8bf85614d194900db13e0cd2a9d2fce08d6f85df30df"
+      ],
+      "ss416-q48:prompt": [
+        2968704,
+        41088,
+        "f538484bfab7644b773c94e9a64bc5f1d0afc3349812632f4f5e2b9ba46c0922"
+      ],
+      "ss416-q48:answer": [
+        3009792,
+        33792,
+        "d583f0f0053c68de30835fdeef286ec0fc14dff247a714bddf23b92c0f594565"
+      ],
+      "ss416-q49:prompt": [
+        3043584,
+        41856,
+        "8c6544883dc35ea6e68f78eb8d2ce037b3803453001752fd7cb6334ecb2407a1"
+      ],
+      "ss416-q49:answer": [
+        3085440,
+        39936,
+        "786be9cf3cd17ac1d9e51c75a7818d6c845b2a17c5b3c53e9a3be411c7a4c75f"
+      ],
+      "ss416-q50:prompt": [
+        3125376,
+        40128,
+        "7c0212eee7b4950a489037ebb1538faee893101bd2898357f0a9cd1b4af4a659"
+      ],
+      "ss416-q50:answer": [
+        3165504,
+        36864,
+        "a7893e3d83bfa6622d546d53542fffd237ab9206a8dc211a615d825691c764db"
+      ]
+    }
+  }
+}

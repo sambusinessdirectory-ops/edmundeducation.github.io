@@ -1,0 +1,1752 @@
+{
+  "id": "ss417",
+  "order": 417,
+  "slug": "if-only-because",
+  "title": "「if only because」提出一個已足夠的理由",
+  "titleZh": "「if only because」提出一個已足夠的理由",
+  "titleEn": "Giving one sufficient reason with “if only because”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss417-formula-01",
+      "formula": "Main clause, if only because + clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss417-example-01",
+      "en": "The rule should be reviewed, if only because almost nobody understands it.",
+      "zh": "單憑幾乎沒有人明白這條規則這一點，就應該加以檢討。",
+      "highlight": "if only because almost nobody understands it"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss417-benefit-01",
+      "zh": "討論是否應該檢討規則時，大家未必同意每一項批評。例句指出，即使只考慮很少人明白規則這一點，也已有充分理由作出檢討。",
+      "en": "People may disagree about some criticisms of a rule. The example shows that the difficulty people have understanding it would justify a review on its own.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss417-benefit-02",
+      "zh": "提出日常建議時，可以先說應該做甚麼，再挑一個容易明白的理由。例如「Open the window, if only because the room is stuffy.」聽者一開始便知道你的建議。",
+      "en": "Give everyday advice first and then choose one readily understood reason. In “Open the window, if only because the room is stuffy”, the listener hears the suggestion straight away.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss417-benefit-03",
+      "zh": "你可能有多個理由支持同一做法。用這個句型集中說明其中一個，仍可保留其他理由，日後有需要才補充。",
+      "en": "You may have several reasons for supporting a course of action. This pattern lets you focus on one and leaves room to bring up others later.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss417-benefit-04",
+      "zh": "回顧一次決定時，句首可用過去式交代當時做了甚麼，再說明哪一點本身已足以解釋那個決定。",
+      "en": "When looking back on a decision, use the past tense to say what you did and then identify the one consideration that was enough to explain it.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss417-rule-01",
+      "zh": "先寫完整的主句，加逗號，再寫「if only because」和一個有主語、動詞的分句。because 後面要交代理由，不能只寫一個名詞。",
+      "en": "Start with a complete main clause, add a comma, then write “if only because” and a clause with its own subject and verb. Give the reason in full after “because”.",
+      "examples": [
+        "We should wait, if only because Eva is still inside."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss417-rule-02",
+      "zh": "原句若用「That alone is reason enough」或「One reason is enough」，先分辨哪部分是做法，哪部分是理由。改寫時讓「if only because」表達單憑這一點已足夠的意思。",
+      "en": "With “That alone is reason enough” or “One reason is enough”, identify the action and the reason. Let “if only because” express that the reason is sufficient by itself.",
+      "examples": [
+        "We should visit the exhibition. The fact that it closes tomorrow is reason enough.",
+        "We should visit the exhibition, if only because it closes tomorrow."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss417-rule-03",
+      "zh": "原句以「The fact that」帶出理由時，把這幾個字去掉，保留完整的分句。如理由排在做法之前，調換次序後要確保代名詞仍有所指。",
+      "en": "Remove “The fact that” introducing a reason and keep the full clause. If the reason comes first, check that the pronouns still have clear references after you reverse the order.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss417-rule-04",
+      "zh": "遇到「reason enough for us to leave」這類建議，先把 us 變成主語 we，再用 should 加原形動詞。若建議不要做某事，保留否定意思，寫成 should not。",
+      "en": "For advice such as “reason enough for us to leave”, change “us” to the subject “we” and use “should” and the base verb. For advice against an action, use “should not”.",
+      "examples": [
+        "The fact that the gate closes at six is reason enough for us to leave.",
+        "We should leave, if only because the gate closes at six."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss417-rule-05",
+      "zh": "原句是建議、指令或過去的決定，改寫時要保留相應的語氣和時態。問答題中如問題問「Why should we …?」，主句改用「We should …」。",
+      "en": "Keep the force and tense of advice, instructions and past decisions. In a question and reply, turn “Why should we …?” into “We should …” in the main clause.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss417-rule-06",
+      "zh": "留意「only because」和「if only because」的分別。前者可以表示這是唯一理由，後者只說這個理由已經足夠，並沒有排除其他理由。",
+      "en": "“Only because” can present a reason as the sole motive. “If only because” presents a reason as sufficient in itself and leaves other reasons open.",
+      "examples": [
+        "I went only because she asked me.",
+        "I went, if only because she asked me."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss417-rule-07",
+      "zh": "這裏的 if only 和 because 連用，不是許願。比較「If only I had more time!」和「I should leave, if only because it is late.」，後一句說明離開的理由。",
+      "en": "Here “if only” goes with “because”. Compare the wish “If only I had more time!” with “I should leave, if only because it is late”. The second sentence gives a reason for leaving.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss417-rule-08",
+      "zh": "比較「if for no other reason than」和「If nothing else」。前者也指出一個已足夠的理由，可直接接名詞詞組。後者則常用於說明即使沒有其他收穫，至少仍有甚麼好處。",
+      "en": "“If for no other reason than” also introduces a sufficient reason and can take a noun phrase directly. “If nothing else” often identifies a minimum benefit even when other hopes are disappointed.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題用「if only because」改寫成一句。主句先寫做法、建議或決定，逗號後寫單憑哪個理由就足夠。",
+      "保留原來的人稱、時態、情態動詞和否定意思。問答題把問題中的建議改用陳述句語序。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence with “if only because”. Give the action, advice or decision first, then add a comma and the reason that is enough on its own.",
+      "Keep the people, tenses, modal verbs and negatives. In a question and reply, use statement order for the suggestion in the question.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss417-q01",
+      "number": 1,
+      "prompt": "We should go. The fact that it is free is reason enough.",
+      "promptZh": "我們應該去。不用付費已是充分理由。",
+      "starter": "We",
+      "answer": "We should go, if only because it is free.",
+      "answerZh": "單憑不用付費這一點，我們就應該去。",
+      "highlight": "if only because it is free",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q02",
+      "number": 2,
+      "prompt": "I stayed because she was ill. That alone was reason enough.",
+      "promptZh": "我因為她病了而留下來。單是這個理由就夠了。",
+      "starter": "I",
+      "answer": "I stayed, if only because she was ill.",
+      "answerZh": "單憑她病了這一點，就足以解釋我為何留下來。",
+      "highlight": "if only because she was ill",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q03",
+      "number": 3,
+      "prompt": "Even if you have no other reason, take a coat because it is cold.",
+      "promptZh": "即使不考慮其他理由，天氣冷也該帶件外套。",
+      "starter": "Take",
+      "answer": "Take a coat, if only because it is cold.",
+      "answerZh": "光是天氣寒冷這一點，你就該帶件外套。",
+      "highlight": "if only because it is cold",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q04",
+      "number": 4,
+      "prompt": "The fact that he is alone is reason enough for us to call.",
+      "promptZh": "他獨自一人，這已是我們應該打電話的充分理由。",
+      "starter": "We",
+      "answer": "We should call, if only because he is alone.",
+      "answerZh": "單憑他獨自一人這一點，我們就應該打電話。",
+      "highlight": "if only because he is alone",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q05",
+      "number": 5,
+      "prompt": "It is late. That in itself is reason enough for us to eat.",
+      "promptZh": "時間已晚。單憑這一點，我們就有理由吃點東西。",
+      "starter": "We",
+      "answer": "We should eat, if only because it is late.",
+      "answerZh": "單是時間已晚，我們就應該吃點東西。",
+      "highlight": "if only because it is late",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q06",
+      "number": 6,
+      "prompt": "Why should you rest? You look tired, and that is reason enough.",
+      "promptZh": "你為甚麼應該休息？你看來很累，這已是充分理由。",
+      "starter": "You",
+      "answer": "You should rest, if only because you look tired.",
+      "answerZh": "單看你疲倦的樣子，你就應該休息。",
+      "highlight": "if only because you look tired",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q07",
+      "number": 7,
+      "prompt": "They came because we needed help. That was enough in itself.",
+      "promptZh": "他們因為我們需要幫忙而來。這本身已是充分理由。",
+      "starter": "They",
+      "answer": "They came, if only because we needed help.",
+      "answerZh": "單憑我們需要幫忙這一點，就足以解釋他們為何前來。",
+      "highlight": "if only because we needed help",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q08",
+      "number": 8,
+      "prompt": "Keep it. The fact that it is useful is reason enough.",
+      "promptZh": "把它留下吧。它有用，這個理由就夠了。",
+      "starter": "Keep",
+      "answer": "Keep it, if only because it is useful.",
+      "answerZh": "單憑它有用這一點，就把它留下吧。",
+      "highlight": "if only because it is useful",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q09",
+      "number": 9,
+      "prompt": "She asked us to wait. That alone is reason enough for us to wait.",
+      "promptZh": "她請我們等候。光是這點，就已是我們應該等候的充分理由。",
+      "starter": "We",
+      "answer": "We should wait, if only because she asked us to.",
+      "answerZh": "單憑她請我們等候，我們就應該等。",
+      "highlight": "if only because she asked us to",
+      "acceptedAnswers": [
+        "We should wait, if only because she asked us to wait."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q10",
+      "number": 10,
+      "prompt": "I went, if for no other reason than that he invited me.",
+      "promptZh": "即使沒有其他理由，他邀請了我也足以令我出席。",
+      "starter": "I",
+      "answer": "I went, if only because he invited me.",
+      "answerZh": "單憑他邀請了我這一點，就足以解釋我為何出席。",
+      "highlight": "if only because he invited me",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q11",
+      "number": 11,
+      "prompt": "The bus is here. That alone is enough reason for you to hurry.",
+      "promptZh": "巴士已到站。單是這一點就足以令你加快腳步。",
+      "starter": "You",
+      "answer": "You should hurry, if only because the bus is here.",
+      "answerZh": "單憑巴士已到站這一點，你就應該快一點。",
+      "highlight": "if only because the bus is here",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q12",
+      "number": 12,
+      "prompt": "We should come back later simply because the queue is long, even if there is no other reason.",
+      "promptZh": "即使沒有其他理由，單是人龍很長，我們也應該稍後再來。",
+      "starter": "We",
+      "answer": "We should come back later, if only because the queue is long.",
+      "answerZh": "單是人龍很長，我們就該稍後再來。",
+      "highlight": "if only because the queue is long",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss417-q13",
+      "number": 13,
+      "prompt": "I checked again because the key was missing. That alone was reason enough.",
+      "promptZh": "我因為鎖匙不見了而再次檢查。單是這點已足夠。",
+      "starter": "I",
+      "answer": "I checked again, if only because the key was missing.",
+      "answerZh": "光是鎖匙不見了，就足以解釋我為何再次檢查。",
+      "highlight": "if only because the key was missing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q14",
+      "number": 14,
+      "prompt": "Pack these shoes, if for no other reason than that they are light.",
+      "promptZh": "即使不考慮其他理由，這雙鞋夠輕也值得帶上。",
+      "starter": "Pack",
+      "answer": "Pack these shoes, if only because they are light.",
+      "answerZh": "單憑這雙鞋輕便這一點，就把它帶上吧。",
+      "highlight": "if only because they are light",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q15",
+      "number": 15,
+      "prompt": "The fact that the children enjoy it is reason enough for us to read aloud.",
+      "promptZh": "孩子們喜歡聽，這已是我們應該朗讀的充分理由。",
+      "starter": "We",
+      "answer": "We should read aloud, if only because the children enjoy it.",
+      "answerZh": "單憑孩子們喜歡聽這一點，我們就應該朗讀。",
+      "highlight": "if only because the children enjoy it",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q16",
+      "number": 16,
+      "prompt": "Why should we stay indoors? It might rain, which is reason enough.",
+      "promptZh": "我們為甚麼應該留在室內？單是可能下雨，理由就夠了。",
+      "starter": "We",
+      "answer": "We should stay indoors, if only because it might rain.",
+      "answerZh": "單是可能下雨，我們就應該留在室內。",
+      "highlight": "if only because it might rain",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q17",
+      "number": 17,
+      "prompt": "Keep the receipt. The fact that you might need it is reason enough.",
+      "promptZh": "保留收據吧。你可能用得着，這已是充分理由。",
+      "starter": "Keep",
+      "answer": "Keep the receipt, if only because you might need it.",
+      "answerZh": "單憑日後可能用得着，你就該保留收據。",
+      "highlight": "if only because you might need it",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q18",
+      "number": 18,
+      "prompt": "The map is wrong, which alone is enough reason for us to update it.",
+      "promptZh": "單憑地圖有錯這一點，我們就有充分理由更新它。",
+      "starter": "We",
+      "answer": "We should update the map, if only because it is wrong.",
+      "answerZh": "單憑地圖有錯這一點，我們就應該更新它。",
+      "highlight": "if only because it is wrong",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q19",
+      "number": 19,
+      "prompt": "Do not run, even if your only reason is that the dog might follow.",
+      "promptZh": "即使唯一的理由是狗兒可能跟着你，也不要跑。",
+      "starter": "Do",
+      "answer": "Do not run, if only because the dog might follow.",
+      "answerZh": "即使只考慮到狗兒可能會跟着你，也不要跑。",
+      "highlight": "if only because the dog might follow",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q20",
+      "number": 20,
+      "prompt": "Grace kept the ring because her mother had worn it. That was reason enough in itself.",
+      "promptZh": "嘉欣因為媽媽戴過這枚戒指而把它留下。這本身已是充分理由。",
+      "starter": "Grace",
+      "answer": "Grace kept the ring, if only because her mother had worn it.",
+      "answerZh": "單憑媽媽曾經戴過這枚戒指這一點，就足以解釋嘉欣為何把它留下。",
+      "highlight": "if only because her mother had worn it",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q21",
+      "number": 21,
+      "prompt": "The door should be shut, if for no other reason than that the baby is asleep.",
+      "promptZh": "即使沒有其他理由，嬰兒正在睡覺也值得把門關上。",
+      "starter": "The",
+      "answer": "The door should be shut, if only because the baby is asleep.",
+      "answerZh": "單憑嬰兒正在睡覺這一點，就應該關上門。",
+      "highlight": "if only because the baby is asleep",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q22",
+      "number": 22,
+      "prompt": "You should try this café. The food is cheap, which is reason enough.",
+      "promptZh": "你應該試試這間咖啡店。單是食物便宜，理由就足夠。",
+      "starter": "You",
+      "answer": "You should try this café, if only because the food is cheap.",
+      "answerZh": "單憑食物便宜這一點，你就該試試這間咖啡店。",
+      "highlight": "if only because the food is cheap",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q23",
+      "number": 23,
+      "prompt": "The fact that May has taught here is reason enough for us to listen to her.",
+      "promptZh": "阿美曾在這裏教書，這已是我們該聽取她意見的充分理由。",
+      "starter": "We",
+      "answer": "We should listen to May, if only because she has taught here.",
+      "answerZh": "單憑阿美曾在這裏教書，我們就應該聽聽她的意見。",
+      "highlight": "if only because she has taught here",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q24",
+      "number": 24,
+      "prompt": "Bring a spare torch. The batteries may run out, and no other reason is needed.",
+      "promptZh": "多帶一支電筒備用。電池可能用盡，已是充分理由。",
+      "starter": "Bring",
+      "answer": "Bring a spare torch, if only because the batteries may run out.",
+      "answerZh": "單是電池可能用盡，就該多帶一支電筒備用。",
+      "highlight": "if only because the batteries may run out",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q25",
+      "number": 25,
+      "prompt": "Why should we book today? The tickets sell quickly, and that alone is enough.",
+      "promptZh": "為甚麼我們要今天訂票？門票很快售出，單是這點便足夠。",
+      "starter": "We",
+      "answer": "We should book today, if only because the tickets sell quickly.",
+      "answerZh": "單憑門票很快售出這一點，我們就應該今天訂票。",
+      "highlight": "if only because the tickets sell quickly",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss417-q26",
+      "number": 26,
+      "prompt": "The fact that the book tells a true story is sufficient reason for you to read it.",
+      "promptZh": "這本書講述真人真事，這已是你應該讀它的充分理由。",
+      "starter": "You",
+      "answer": "You should read the book, if only because it tells a true story.",
+      "answerZh": "單憑這本書講述真人真事，就值得你一讀。",
+      "highlight": "if only because it tells a true story",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q27",
+      "number": 27,
+      "prompt": "He was not there. That alone is reason enough for us not to blame him.",
+      "promptZh": "他當時不在場。單憑這一點，我們就有充分理由不怪責他。",
+      "starter": "We",
+      "answer": "We should not blame him, if only because he was not there.",
+      "answerZh": "單憑他當時不在場，我們就不應怪責他。",
+      "highlight": "if only because he was not there",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q28",
+      "number": 28,
+      "prompt": "I wrote back because she had waited a week. That alone was a good enough reason.",
+      "promptZh": "她已等了一星期，所以我回信了。光是這個理由便已足夠。",
+      "starter": "I",
+      "answer": "I wrote back, if only because she had waited a week.",
+      "answerZh": "單憑她已經等了一星期這一點，就足以解釋我為何回了信。",
+      "highlight": "if only because she had waited a week",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q29",
+      "number": 29,
+      "prompt": "Even if there is no other reason, the road should be repaired because children cross it daily.",
+      "promptZh": "即使沒有其他理由，也應該維修這條路，因為孩子每天都會橫過它。",
+      "starter": "The",
+      "answer": "The road should be repaired, if only because children cross it daily.",
+      "answerZh": "單憑每天有孩子橫過這條路，就應該進行維修。",
+      "highlight": "if only because children cross it daily",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q30",
+      "number": 30,
+      "prompt": "Take a break, if for no other reason than that you have been standing all morning.",
+      "promptZh": "即使不計其他理由，單是你站了一個上午也該休息一下。",
+      "starter": "Take",
+      "answer": "Take a break, if only because you have been standing all morning.",
+      "answerZh": "單憑你整個上午都站着，就該休息一下。",
+      "highlight": "if only because you have been standing all morning",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q31",
+      "number": 31,
+      "prompt": "The weather could get worse, which in itself is reason enough for us to leave early.",
+      "promptZh": "天氣可能轉差，這已是我們應該早點離開的充分理由。",
+      "starter": "We",
+      "answer": "We should leave early, if only because the weather could get worse.",
+      "answerZh": "單憑天氣可能轉差，我們就應該早點離開。",
+      "highlight": "if only because the weather could get worse",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q32",
+      "number": 32,
+      "prompt": "The form should be changed. It confuses new customers, which alone justifies a change.",
+      "promptZh": "這份表格應該修改。它令新顧客感到困惑，已是充分理由。",
+      "starter": "The",
+      "answer": "The form should be changed, if only because it confuses new customers.",
+      "answerZh": "單憑表格令新顧客感到困惑這一點，就應該修改表格。",
+      "highlight": "if only because it confuses new customers",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q33",
+      "number": 33,
+      "prompt": "Do not throw the boxes away. The children play with them, which is reason enough to keep them.",
+      "promptZh": "不要扔掉這些盒子。孩子們會拿來玩，單憑這點就值得保留。",
+      "starter": "Do",
+      "answer": "Do not throw the boxes away, if only because the children play with them.",
+      "answerZh": "即使只考慮到孩子們會拿這些盒子來玩，也不要把它們扔掉。",
+      "highlight": "if only because the children play with them",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q34",
+      "number": 34,
+      "prompt": "The coach stopped the game because two players had been hurt. That alone was enough.",
+      "promptZh": "教練因為兩名球員受了傷而叫停比賽。光是這一點已足夠。",
+      "starter": "The",
+      "answer": "The coach stopped the game, if only because two players had been hurt.",
+      "answerZh": "單憑已有兩名球員受傷這一點，就足以解釋教練為何叫停了比賽。",
+      "highlight": "if only because two players had been hurt",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q35",
+      "number": 35,
+      "prompt": "Why should we keep the library open? The fact that students need somewhere to study is reason enough.",
+      "promptZh": "我們為甚麼應該讓圖書館繼續開放？學生需要地方溫習，這已是充分理由。",
+      "starter": "We",
+      "answer": "We should keep the library open, if only because students need somewhere to study.",
+      "answerZh": "單憑學生需要地方溫習，我們就應該讓圖書館繼續開放。",
+      "highlight": "if only because students need somewhere to study",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q36",
+      "number": 36,
+      "prompt": "They gave up their Sunday. That alone should prompt me to thank them.",
+      "promptZh": "他們犧牲了星期日。這已是我應向他們道謝的充分理由。",
+      "starter": "I",
+      "answer": "I should thank them, if only because they gave up their Sunday.",
+      "answerZh": "單憑他們犧牲了星期日，我就應該向他們道謝。",
+      "highlight": "if only because they gave up their Sunday",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q37",
+      "number": 37,
+      "prompt": "We should take the ferry because the train is often full, even if there is no other reason.",
+      "promptZh": "即使沒有其他理由，列車經常客滿，我們就應該乘渡輪。",
+      "starter": "We",
+      "answer": "We should take the ferry, if only because the train is often full.",
+      "answerZh": "單憑列車經常客滿，我們就應該乘渡輪。",
+      "highlight": "if only because the train is often full",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q38",
+      "number": 38,
+      "prompt": "You should see the film, if for no other reason than that the ending will surprise you.",
+      "promptZh": "即使只為了那個令你意想不到的結局，你也該看這齣電影。",
+      "starter": "You",
+      "answer": "You should see the film, if only because the ending will surprise you.",
+      "answerZh": "即使只為了那個令你意想不到的結局，你也該看這齣電影。",
+      "highlight": "if only because the ending will surprise you",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss417-q39",
+      "number": 39,
+      "prompt": "The date may change, which by itself is a good reason for us not to sell tickets yet.",
+      "promptZh": "日期可能有變。光是這點，我們便有理由暫時不售票。",
+      "starter": "We",
+      "answer": "We should not sell tickets yet, if only because the date may change.",
+      "answerZh": "單憑日期可能有變，我們就不應現在售票。",
+      "highlight": "if only because the date may change",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss417-q40",
+      "number": 40,
+      "prompt": "One reason alone explains why the hall needs a ramp. Some visitors use wheelchairs.",
+      "promptZh": "單憑一個理由就能解釋禮堂為甚麼需要斜道。部分訪客使用輪椅。",
+      "starter": "The",
+      "answer": "The hall needs a ramp, if only because some visitors use wheelchairs.",
+      "answerZh": "單憑部分訪客使用輪椅，禮堂就需要有斜道。",
+      "highlight": "if only because some visitors use wheelchairs",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss417-q41",
+      "number": 41,
+      "prompt": "Check the back door before bed. The lock sometimes sticks, which is a good enough reason in itself.",
+      "promptZh": "睡前檢查後門吧。門鎖有時會卡住，這已是充分理由。",
+      "starter": "Check",
+      "answer": "Check the back door before bed, if only because the lock sometimes sticks.",
+      "answerZh": "即使只考慮到後門的鎖有時會卡住，睡前也要檢查一下。",
+      "highlight": "if only because the lock sometimes sticks",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss417-q42",
+      "number": 42,
+      "prompt": "The fact that the pupils use the room every day is reason enough for us to ask them first.",
+      "promptZh": "學生每天使用這個房間，這已是我們應先問他們的充分理由。",
+      "starter": "We",
+      "answer": "We should ask the pupils first, if only because they use the room every day.",
+      "answerZh": "單憑學生每天使用這個房間，我們就應該先問他們。",
+      "highlight": "if only because they use the room every day",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss417-q43",
+      "number": 43,
+      "prompt": "I kept the old phone because it still held my wedding photographs. That alone was enough for me.",
+      "promptZh": "舊電話裏仍存有我的結婚相片，所以我把它留下。對我而言這已經足夠。",
+      "starter": "I",
+      "answer": "I kept the old phone, if only because it still held my wedding photographs.",
+      "answerZh": "單憑舊電話裏仍存有我的結婚相片這一點，就足以解釋我為何把它留下。",
+      "highlight": "if only because it still held my wedding photographs",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss417-q44",
+      "number": 44,
+      "prompt": "The match should be played again, if for no other reason than that both teams were given the wrong time.",
+      "promptZh": "單憑兩隊都獲告知錯誤的比賽時間，就應該重賽。",
+      "starter": "The",
+      "answer": "The match should be played again, if only because both teams were given the wrong time.",
+      "answerZh": "單憑兩隊都獲告知錯誤的比賽時間，就應該重賽。",
+      "highlight": "if only because both teams were given the wrong time",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss417-q45",
+      "number": 45,
+      "prompt": "Why should we check the figures again? Two pages of the report are missing, and that by itself is reason enough.",
+      "promptZh": "為甚麼我們要再核對數字？報告少了兩頁，單是這點便足夠。",
+      "starter": "We",
+      "answer": "We should check the figures again, if only because two pages of the report are missing.",
+      "answerZh": "單憑報告少了兩頁，我們就應該再次核對數字。",
+      "highlight": "if only because two pages of the report are missing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss417-q46",
+      "number": 46,
+      "prompt": "She has run a shop before, which by itself is sufficient reason for us to offer her an interview.",
+      "promptZh": "她曾經營店舖，這已是我們應該給她面試機會的充分理由。",
+      "starter": "We",
+      "answer": "We should offer her an interview, if only because she has run a shop before.",
+      "answerZh": "單憑她曾經營店舖，我們就應該給她面試機會。",
+      "highlight": "if only because she has run a shop before",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss417-q47",
+      "number": 47,
+      "prompt": "Do not leave your bag here. The station closes at night, and that alone is a good enough reason.",
+      "promptZh": "別把袋留在這裏。車站晚上會關門，這個理由已經足夠。",
+      "starter": "Do",
+      "answer": "Do not leave your bag here, if only because the station closes at night.",
+      "answerZh": "即使只考慮到車站晚上會關門，也不要把袋留在這裏。",
+      "highlight": "if only because the station closes at night",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss417-q48",
+      "number": 48,
+      "prompt": "The windows should be replaced because they let in water whenever it rains heavily. That alone is reason enough.",
+      "promptZh": "窗戶應該更換，因為每逢下大雨就會滲水。單是這點已足夠。",
+      "starter": "The",
+      "answer": "The windows should be replaced, if only because they let in water whenever it rains heavily.",
+      "answerZh": "單憑窗戶每逢下大雨就會滲水這一點，就應該更換窗戶。",
+      "highlight": "if only because they let in water whenever it rains heavily",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss417-q49",
+      "number": 49,
+      "prompt": "One reason is enough for us to support the fair. All the money raised goes to local schools.",
+      "promptZh": "我們支持嘉年華只需一個理由。籌得的款項全數撥給區內學校。",
+      "starter": "We",
+      "answer": "We should support the fair, if only because all the money raised goes to local schools.",
+      "answerZh": "單憑籌得的款項全數撥給區內學校，我們就應該支持這個嘉年華。",
+      "highlight": "if only because all the money raised goes to local schools",
+      "acceptedAnswers": [
+        "We should support the fair, if only because all the money that is raised goes to local schools.",
+        "We should support the fair, if only because all the money which is raised goes to local schools."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss417-q50",
+      "number": 50,
+      "prompt": "The fact that the last bus leaves at ten is reason enough for us to finish the meeting by nine.",
+      "promptZh": "尾班巴士十時開出，這已是我們最遲九時要散會的充分理由。",
+      "starter": "We",
+      "answer": "We should finish the meeting by nine, if only because the last bus leaves at ten.",
+      "answerZh": "單憑尾班巴士十時開出，我們就應該最遲九時散會。",
+      "highlight": "if only because the last bus leaves at ten",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Main clause, if only because + clause.",
+  "example": "The rule should be reviewed, if only because almost nobody understands it.",
+  "exampleZh": "單憑幾乎沒有人明白這條規則這一點，就應該加以檢討。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss417.pdf",
+    "briefPage": 72,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "eff235afc130f30e92e70d0b4d0ccbcd4adacdd1b7918976a4ae02ecf183c91c",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss417.3d82a4898d9fa58e518c62a855fba8f3.bin",
+    "bytes": 3680832,
+    "sha256": "3d82a4898d9fa58e518c62a855fba8f3ae1f463fb26d33bd945d1b68b7be09f7",
+    "ranges": {
+      "ss417-example-01": [
+        0,
+        38016,
+        "757c63d69739600dd716d3e53fd66a71944556f5c4cc0f4f9fe4a12099f48425"
+      ],
+      "ss417-q01:prompt": [
+        38016,
+        29952,
+        "9fd238b39ceaf364da1f5e23cce26124d904835641b867203b4cd94e8f7f92af"
+      ],
+      "ss417-q01:answer": [
+        67968,
+        24960,
+        "097f64ee8f68f450e531843f4617f7d1b04b460751e9b1be4a208d7c65db2817"
+      ],
+      "ss417-q02:prompt": [
+        92928,
+        33600,
+        "9ff2007bdec419371851d5082ef0463f13212041c53c1a279d1e8a4cca30aba6"
+      ],
+      "ss417-q02:answer": [
+        126528,
+        24000,
+        "484b621533e9982ff36975e8b8aeb008ec8d1b3bf80be28d136a74f0e13a3cf3"
+      ],
+      "ss417-q03:prompt": [
+        150528,
+        35328,
+        "55b5a4ae1167fd885ada62e35613d8eaf12b527a67c8d7c73aca39214344a5ef"
+      ],
+      "ss417-q03:answer": [
+        185856,
+        25920,
+        "16c301cedebec3755162f39f78d88c74f589d8b9fbdf1eb5f7e7765f64908435"
+      ],
+      "ss417-q04:prompt": [
+        211776,
+        30528,
+        "0e1b4460c822a1fd9e928c049552e46b7435456fbb3de3fcd6d31556882bd60b"
+      ],
+      "ss417-q04:answer": [
+        242304,
+        25152,
+        "0887535e8762930b9355dc4072ce664fee6f36e5e477bb584b5b865afecdb740"
+      ],
+      "ss417-q05:prompt": [
+        267456,
+        32064,
+        "0ed20b271a0ea87be04509a093995782b86f805d398aecdba6f3a4574001ccb2"
+      ],
+      "ss417-q05:answer": [
+        299520,
+        25152,
+        "f97224b89dccb1ac1b99e283eaf36668ad1ec4140385f155a3299b37b6e9aed2"
+      ],
+      "ss417-q06:prompt": [
+        324672,
+        33024,
+        "96e67e3ae82102225e67335f28d67cba78cdc67b8681a244b1b7da8cbef8ed9a"
+      ],
+      "ss417-q06:answer": [
+        357696,
+        26688,
+        "5381b28687b87237345320f585a4230626c86a622614c06548d6e77136919ada"
+      ],
+      "ss417-q07:prompt": [
+        384384,
+        33792,
+        "ca2f79c4dfcb6a9afbd3dff5dfb89a3398d45eba7adb818a7e48588a63599c77"
+      ],
+      "ss417-q07:answer": [
+        418176,
+        25536,
+        "8079853b45c178aa67e44b97fe74fa5b210215f4f2408397a2d27c5c215684b6"
+      ],
+      "ss417-q08:prompt": [
+        443712,
+        28992,
+        "4e2066feaa26696abdbba8d8535d0bb5ef6bf68d624eba92df8667a09c1de96a"
+      ],
+      "ss417-q08:answer": [
+        472704,
+        24384,
+        "80474800ba97e7576876bfdb0d3d9bf07502ac1d586143f75c0b56c640eebb1e"
+      ],
+      "ss417-q09:prompt": [
+        497088,
+        35904,
+        "9ee4396dace9cc923703c6727e4e4577d7508c94f713e0cade67b94d2468cfae"
+      ],
+      "ss417-q09:answer": [
+        532992,
+        26496,
+        "3a72f8a1bc281593e533eb9ed35d317ee0536d6c9cbcf12ad0e8fb6897f0fac3"
+      ],
+      "ss417-q10:prompt": [
+        559488,
+        30720,
+        "0492acb69a4ad907bff33687ed697eefc625e29d0bb839a4ac94f7bdb4fb06b9"
+      ],
+      "ss417-q10:answer": [
+        590208,
+        25536,
+        "9415d41257df5dfafbd9418943ad159bfa13c770b3199b946fd2909a7e8b97a4"
+      ],
+      "ss417-q11:prompt": [
+        615744,
+        33792,
+        "b42927e2ba00ca79ad39bbb62e90b5f45fd427c8bf4da6f58f763909b348fc11"
+      ],
+      "ss417-q11:answer": [
+        649536,
+        27264,
+        "9cc2d465ed4dd4661d34df7bb3cfa4d16c9dacfcbb8e4ac4adb4537e1d054660"
+      ],
+      "ss417-q12:prompt": [
+        676800,
+        47232,
+        "1c37457ef9a648e53ccab4690a96e676fdc0371b14ea43a550cbc009bce8d313"
+      ],
+      "ss417-q12:answer": [
+        724032,
+        32832,
+        "c4fcb82c9e87e914260f8df624f17a6c32a9fed65ba88bee1c049f94f0839bec"
+      ],
+      "ss417-q13:prompt": [
+        756864,
+        38592,
+        "630d2931402c5bd4b3ba40bb69aa312e9b45674aad4ece087deeb4aab643e1b4"
+      ],
+      "ss417-q13:answer": [
+        795456,
+        28800,
+        "c32712d2fd2426f78a4d0fa873770adbd514e960979758d9d9521901c5889bfd"
+      ],
+      "ss417-q14:prompt": [
+        824256,
+        33024,
+        "fa56250d4f62db46731bd2ed6229bc2b882e40e7e4175d1c470072f2475cf6ac"
+      ],
+      "ss417-q14:answer": [
+        857280,
+        26880,
+        "8bbbda3e4f48df6635ae5d1c0e97a1cce29e13cd56a35f7e49f172717f405d0e"
+      ],
+      "ss417-q15:prompt": [
+        884160,
+        35520,
+        "6ca259b50850f2008efb47927bf0b82084af8fedffee0f8bef6b07e0f05b9bf9"
+      ],
+      "ss417-q15:answer": [
+        919680,
+        32832,
+        "dcc6ad785f76d6e10257b07ad050f72ff3a20b74f4a3faeac24e1be9e87a781e"
+      ],
+      "ss417-q16:prompt": [
+        952512,
+        34176,
+        "1b7da35a9c0d23a568a1932ae5cf16499e6351a1dd9e9042e90eed87d2d7ac4d"
+      ],
+      "ss417-q16:answer": [
+        986688,
+        29760,
+        "9217946fb983c72d6109689120860a166747d68177bb5c43f612693dcf57d394"
+      ],
+      "ss417-q17:prompt": [
+        1016448,
+        33024,
+        "8555fb0db00aa9c1e82363edd395e56406cb61d36e6d4d2d8bf5c85f8c850949"
+      ],
+      "ss417-q17:answer": [
+        1049472,
+        28224,
+        "306439d99e80e002414f55ca7109efa8cce096cb8541cad746a0b0617ad3685b"
+      ],
+      "ss417-q18:prompt": [
+        1077696,
+        36096,
+        "f8cc1ff914a14b4ee500edc91efa58487f62624ef7a7924d3a341028fa9b84e6"
+      ],
+      "ss417-q18:answer": [
+        1113792,
+        29184,
+        "c5d0cdebf5e95746510259a446a5a60abc5ea2beb509adc4088a16dc985f3473"
+      ],
+      "ss417-q19:prompt": [
+        1142976,
+        34560,
+        "253397a522cea04e2adea77fefd736e200c54530a2102b1be1780295dd005d77"
+      ],
+      "ss417-q19:answer": [
+        1177536,
+        28992,
+        "14357acf8334087c5041cf6d13832b8888a663c911fd194d0be173db4f1798aa"
+      ],
+      "ss417-q20:prompt": [
+        1206528,
+        42048,
+        "6559ff7c3054fd633e679c9c6058e521f9c00d8c5143afdff66cc3518748083e"
+      ],
+      "ss417-q20:answer": [
+        1248576,
+        31296,
+        "42c93baa3a979428263639f85614ed40c453b4a7baadba5b7289774ada2745ae"
+      ],
+      "ss417-q21:prompt": [
+        1279872,
+        37248,
+        "7f6a6ba51bb8f6b298d3f28d9fc84ad2c8f04c453075fe8a1b6cfd0ee9683650"
+      ],
+      "ss417-q21:answer": [
+        1317120,
+        33216,
+        "430694f68e527555543335ccc69ffc36fd8858f48140113457aac8fb25ea6954"
+      ],
+      "ss417-q22:prompt": [
+        1350336,
+        36672,
+        "0181f99d2a4962601b5b98927ae7ac2353cf8b90879c93dd304235a9cfb97d42"
+      ],
+      "ss417-q22:answer": [
+        1387008,
+        33216,
+        "9a394d6282926617be8f3675ab92864f6f601af4a31f596c67e166c34058076b"
+      ],
+      "ss417-q23:prompt": [
+        1420224,
+        35520,
+        "4aaaea60dd0ca44a1ea05f0a51c6fcfd311353e7942650097988fddcd490a3a1"
+      ],
+      "ss417-q23:answer": [
+        1455744,
+        30912,
+        "50406b716c67da9a196cd826aeccaeae521a151b9431935d4f569e2eefd9a418"
+      ],
+      "ss417-q24:prompt": [
+        1486656,
+        41088,
+        "d83eab7371f78713dbf800733e37d7aa8135e1936d8ab941f6aa3d9899174f74"
+      ],
+      "ss417-q24:answer": [
+        1527744,
+        34368,
+        "c9797dc87c6d6d011f9a6932e53c372dfa321931e3234f53a194b4080b13f942"
+      ],
+      "ss417-q25:prompt": [
+        1562112,
+        38400,
+        "74eac12c432a471a9e7fbccc7c223d5f3221dd20d068332092b563b8e8936d49"
+      ],
+      "ss417-q25:answer": [
+        1600512,
+        32832,
+        "8a4055e9fd329e532d769f2c13dacb0b76a726d20c6900ef60d2559b935da3a3"
+      ],
+      "ss417-q26:prompt": [
+        1633344,
+        39744,
+        "b11eafdb513f13a0fddda639a328b2c38d6eeb5e65b1fa7a1dde233aebd0c552"
+      ],
+      "ss417-q26:answer": [
+        1673088,
+        33024,
+        "c780b0a8c54bdc94a759374a35a394734a90a5352b6dc341af27b8663195f427"
+      ],
+      "ss417-q27:prompt": [
+        1706112,
+        36096,
+        "9c4ff55ad98c12e53bfe5a5dd0f142ee9ca44de582b208e556dad213ef4e9093"
+      ],
+      "ss417-q27:answer": [
+        1742208,
+        29952,
+        "4fcd4948957544659b476def35a8d0f6ecefcd495ed57e95bfadd5909ea5172e"
+      ],
+      "ss417-q28:prompt": [
+        1772160,
+        39936,
+        "2db6e279853a05918f9f1054917f9057bfcf67acbdb3334935102f541a5052d4"
+      ],
+      "ss417-q28:answer": [
+        1812096,
+        28416,
+        "f485f0f08a3139ab0c4ca96ee81c0bcd5cda845cc296e199620880cc5997ec51"
+      ],
+      "ss417-q29:prompt": [
+        1840512,
+        44352,
+        "65734c3d0c40ea9fc9206583e646fec07e638e8beb9cebab14c608d2fde69f82"
+      ],
+      "ss417-q29:answer": [
+        1884864,
+        34368,
+        "d46d74aeb9dae504f98b2acf4690adbc989bc8b2ee8de89e3a81aa6be7b90259"
+      ],
+      "ss417-q30:prompt": [
+        1919232,
+        37824,
+        "1792314639b9af00fecf448ff26403047d822f35a52e0f4075fb10474d3aa148"
+      ],
+      "ss417-q30:answer": [
+        1957056,
+        32064,
+        "923a9604ad3323de7bb5a60da2023c6bc77df8f689c4a72e1b18b5750fb63f32"
+      ],
+      "ss417-q31:prompt": [
+        1989120,
+        40128,
+        "4d2eba2f15c23637a896b2106ca54cb1afdc815f0536df0ee404d6922e8955da"
+      ],
+      "ss417-q31:answer": [
+        2029248,
+        32640,
+        "67391417481197f2751071b4d3dc2bae1eb893f0a1b3e336d804e35b7a9c794b"
+      ],
+      "ss417-q32:prompt": [
+        2061888,
+        47040,
+        "686625f2d6f670b29ac29ead7689227b84a90a4891788a776b137bd6be3a11ad"
+      ],
+      "ss417-q32:answer": [
+        2108928,
+        38784,
+        "c88ec4c880f5fdc2a70f2de3d7807d1fa2197705c6bef135e248d40fbe4f31de"
+      ],
+      "ss417-q33:prompt": [
+        2147712,
+        46272,
+        "7cd14791ed0ff5ae8fa3c259f28b5657b7d85a3ba2afad1e3f0f4956d71e5779"
+      ],
+      "ss417-q33:answer": [
+        2193984,
+        37632,
+        "1ea921f68b5d3b34be6039de2086a0e7c3c740351f5e45ceae9c6f744fd8e9c0"
+      ],
+      "ss417-q34:prompt": [
+        2231616,
+        40512,
+        "6a54c900916f0fd97450aa7ed5d2b268cc9874262338518bd9c86ecd621b2f1d"
+      ],
+      "ss417-q34:answer": [
+        2272128,
+        34368,
+        "6b452dfcf3a0210d1fbb939f37ce5f35f55a2dc4005492372762f6cd0d6f5bae"
+      ],
+      "ss417-q35:prompt": [
+        2306496,
+        49536,
+        "a4d76c7c7610013fde23b70adfe334824204821b3b6ba6b61d3b75d01c6b2320"
+      ],
+      "ss417-q35:answer": [
+        2356032,
+        42048,
+        "056db658e1289a3c336dd4fe78ee9d4dd2ea950025317638d5eeabbb6bc7c7bc"
+      ],
+      "ss417-q36:prompt": [
+        2398080,
+        35328,
+        "77c30e14b8ffe8a64257d2a5b87b40f92193c16da4b1de57a8ec6de7f8c227c5"
+      ],
+      "ss417-q36:answer": [
+        2433408,
+        32256,
+        "04b505cf9fd12dba6ad95cd4dfce86495707eaad39f99c2784b8fc8ddd1bcca0"
+      ],
+      "ss417-q37:prompt": [
+        2465664,
+        43968,
+        "19453a67b7e91c54f9d47c6f5a826937230dedf6f4089eedb5e5f869b3c57828"
+      ],
+      "ss417-q37:answer": [
+        2509632,
+        34560,
+        "5ff6da31e37d4e773df1b90cca16c0197702b84a61069e8df77be969b9abc4fe"
+      ],
+      "ss417-q38:prompt": [
+        2544192,
+        40128,
+        "9c959ae96fdc4b3567eee3c317f6077ac7e962b52f416e7093be7447327f293c"
+      ],
+      "ss417-q38:answer": [
+        2584320,
+        34752,
+        "97995359cf1788ee0708902c8687c7cb34703ae2eebbe3e8f52e251ddc975d7c"
+      ],
+      "ss417-q39:prompt": [
+        2619072,
+        45312,
+        "411a405969095aa35012b482d4806c336c5538781608435b4c6b8807f0448fd5"
+      ],
+      "ss417-q39:answer": [
+        2664384,
+        37248,
+        "931bf3e4337857cd74f138b9b18e6a1009c46bb2b3d019f9c42790884f0fdd5a"
+      ],
+      "ss417-q40:prompt": [
+        2701632,
+        44544,
+        "b2ef0825343375056d7f2a15c586997f1f38fd486d38a00489aab31d37c9bffa"
+      ],
+      "ss417-q40:answer": [
+        2746176,
+        37440,
+        "f9ef2f12e092b84280102f1d1935b0912a4545f8be34152a8221130e2627d6c6"
+      ],
+      "ss417-q41:prompt": [
+        2783616,
+        48000,
+        "4379f283bbdb412df0af145986720fffc3b589dad61eaadfed3bacbeb0cb05e8"
+      ],
+      "ss417-q41:answer": [
+        2831616,
+        38016,
+        "e2ec92e18384f0ea65d98fe171d286d99e002c1b4a47250a60e141ed66e72b24"
+      ],
+      "ss417-q42:prompt": [
+        2869632,
+        44160,
+        "224114ae28bb49fb9cdcc0d394626300df4ee55cc011bbef4d9bb8022bab87f9"
+      ],
+      "ss417-q42:answer": [
+        2913792,
+        39936,
+        "9ccfdd88d31485faaf41d62b4ee753827a0f6b80311540a6fcb5f00dcab7f9c7"
+      ],
+      "ss417-q43:prompt": [
+        2953728,
+        47232,
+        "2bba5a70926fd1e4f47265c49959f7476e201348057066557425aa43c4b22c4e"
+      ],
+      "ss417-q43:answer": [
+        3000960,
+        40512,
+        "f55965f28400abac88d8068644de4c9b0884f1cb104003e3b1ab127236fa94ed"
+      ],
+      "ss417-q44:prompt": [
+        3041472,
+        45888,
+        "d9e2674d314a53dab65fc30e0b6583c84a8774cad375ccfae3313e46b758c798"
+      ],
+      "ss417-q44:answer": [
+        3087360,
+        40128,
+        "418afd6805d8af059b913e922123905c0e567a431382b9f43f66379c87192654"
+      ],
+      "ss417-q45:prompt": [
+        3127488,
+        54912,
+        "7b727e8295424faa40f85e55a8a8d11a3ef8b29692137ebea74a04a2811f19d2"
+      ],
+      "ss417-q45:answer": [
+        3182400,
+        42432,
+        "f7510643f94b819524f2060743983bd1ec50ad16b88f9caa9ee9703eed7456de"
+      ],
+      "ss417-q46:prompt": [
+        3224832,
+        48384,
+        "d2263e7d4f88e902904de8852dc17a041cf93ae13c6606610679ae6d6d81ec24"
+      ],
+      "ss417-q46:answer": [
+        3273216,
+        37440,
+        "040c818fef423e5199513776982de81cd28d29a607181ca1ff5adffeedd10325"
+      ],
+      "ss417-q47:prompt": [
+        3310656,
+        47040,
+        "49694902525e1075ebe2df6e8fba218331d142c2aa98bb95bcb7d509a3ca4e9b"
+      ],
+      "ss417-q47:answer": [
+        3357696,
+        38400,
+        "c524fcb5df590e0d1569511ee1893968979d1080927eeb1c27ba840c2e09facf"
+      ],
+      "ss417-q48:prompt": [
+        3396096,
+        55488,
+        "22cf324d95b7af971315d0e25d1f37dca5c5e9f07eed8a4bbd0bd6db15fb216c"
+      ],
+      "ss417-q48:answer": [
+        3451584,
+        46272,
+        "98bc7b0ee0d992708e4081fb0250b4d3d9f6e66bf74bb197a31e5d54611e9be3"
+      ],
+      "ss417-q49:prompt": [
+        3497856,
+        48192,
+        "268f658e24511a8a308a7d46c9ec341fe0d2cc0e20cb3408e6526f3b682b6496"
+      ],
+      "ss417-q49:answer": [
+        3546048,
+        44352,
+        "7996887ef3914bef5eda1d068a9c55ef35384ce3092b13773c81ba022c7b9ac3"
+      ],
+      "ss417-q50:prompt": [
+        3590400,
+        47232,
+        "803795f6bb9dca4a6bc2b771eb6ea56f09cce6e6e4bfb23cc089734bb7c65983"
+      ],
+      "ss417-q50:answer": [
+        3637632,
+        43200,
+        "e141e07e671bdf5536ebbbfa33818cd4fc86ba0c7ed10a68a75a37837211c125"
+      ]
+    }
+  }
+}

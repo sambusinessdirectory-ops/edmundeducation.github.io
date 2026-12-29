@@ -1,0 +1,1757 @@
+{
+  "id": "ss399",
+  "order": 399,
+  "slug": "my-understanding-is-that",
+  "title": "「My understanding is that」說明目前的理解",
+  "titleZh": "「My understanding is that」說明目前的理解",
+  "titleEn": "Explaining a current interpretation with “My understanding is that”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss399-formula-01",
+      "formula": "My understanding (from + source) is that + clause",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss399-example-01",
+      "en": "My understanding is that the policy applies only to new employees.",
+      "zh": "按我的理解，這項政策只適用於新入職的僱員。",
+      "highlight": "My understanding is that"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss399-benefit-01",
+      "zh": "討論一項政策時，先說「My understanding is that」，對方就知道你正在解釋自己怎樣理解條文。如有遺漏，對方也容易指出來。",
+      "en": "In a policy discussion, “My understanding is that” tells others you are explaining how you read the rule. They can then point out anything you may have missed.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss399-benefit-02",
+      "zh": "核對分工時，可以把理解的內容說得很具體。例如「My understanding is that Jo will book the room.」讓大家知道，按你的理解，會由誰負責訂房。",
+      "en": "When checking duties, you can be specific. “My understanding is that Jo will book the room” lets everyone see who you understand will take care of the booking.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss399-benefit-03",
+      "zh": "回覆電郵時，可以在同一句交代自己讀過甚麼，以及從中理解到甚麼。對方如要澄清安排，便知道應該查看哪一份文件。",
+      "en": "In an email, you can name the document you read and give your interpretation in one sentence. If a detail needs clarifying, the reader knows which document to check.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss399-benefit-04",
+      "zh": "談到舊有安排時，句首的 is 表示這是你目前的理解。後面的分句則可以說明事情何時發生，避免把兩個時間混淆。",
+      "en": "When discussing an earlier arrangement, “is” marks your present understanding. The following clause can place the event in the past, keeping the two times distinct.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss399-rule-01",
+      "zh": "把「I understand that」改為「My understanding is that」。這裏 understanding 是名詞，所以用 my，不用 I。即使後面的分句以複數名詞開始，前面仍用 is。",
+      "en": "Change “I understand that” to “My understanding is that”. “Understanding” is a noun here, so use “my”. Keep “is” even if the next clause starts with a plural noun.",
+      "examples": [
+        "I understand that the shops close early.",
+        "My understanding is that the shops close early."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss399-rule-02",
+      "zh": "原句若用「As I understand it」或「The way I read it」，把整個開首換成本課句型。that 後直接接完整的分句，不加逗號。",
+      "en": "Replace the whole opening “As I understand it” or “The way I read it” with the target pattern. Follow “that” directly with a full clause, without a comma.",
+      "examples": [
+        "As I understand it, lunch is optional.",
+        "My understanding is that lunch is optional."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss399-rule-03",
+      "zh": "如果原句先說安排，末尾才補充「as I understand it」，改寫時把自己的理解放在句首，安排的內容放在 that 後。",
+      "en": "If the arrangement comes first and “as I understand it” comes last, move the reference to your understanding to the beginning and put the arrangement after “that”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss399-rule-04",
+      "zh": "原句有「I understand from the notice that」時，把 from 引出的資料來源放在 understanding 後面，然後才寫 is that。",
+      "en": "In “I understand from the notice that”, move the source beginning with “from” to just after “understanding”, before “is that”.",
+      "examples": [
+        "My understanding from the notice is that the gate will be locked."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss399-rule-05",
+      "zh": "注意 only、unless 和 until 的位置。這些詞會限制誰有資格、哪種情況例外，或某項安排維持多久，不要因改動句首而改變它們所指的內容。",
+      "en": "Watch the position of “only”, “unless” and “until”. These words may limit who qualifies, identify an exception or set an end point. Keep their scope when changing the opening.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss399-rule-06",
+      "zh": "句首用現在式 is，分句可用過去式或將來式，也可保留原句的被動語態。若有兩項安排用 and 或 but 連接，兩項都要保留。",
+      "en": "The opening uses the present “is”. The clause can refer to the past or future and can remain passive. Keep both parts of an arrangement linked by “and” or “but”.",
+      "examples": [
+        "My understanding is that the date was changed but the time stayed the same."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss399-rule-07",
+      "zh": "比較「My understanding is that」和「I take it that」。前者陳述我目前對資料的理解，後者通常承接對方剛說的話，請對方確認我的推斷。",
+      "en": "“My understanding is that” states my current reading of the information. “I take it that” often invites someone to confirm what I have inferred from their last remark.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss399-rule-08",
+      "zh": "如要提出尚未肯定的判斷，可用「I am inclined to think」。回顧以往的印象可用「I was under the impression」。若要指出別人或某件事曾令你這樣想，可用「I was led to believe」。",
+      "en": "“I am inclined to think” offers a tentative judgement. “I was under the impression” recalls an earlier belief. “I was led to believe” suggests that someone or something gave rise to that belief.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題以「My understanding」開始，用 is that 引出自己目前的理解，寫成一句。如原句有 from 引出的資料來源，保留在 understanding 和 is 之間。",
+      "保留原來的時態、條件和限制。若題目先問後答，請把答句放在 that 後。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Begin each answer with “My understanding” and use “is that” to give your current interpretation in one sentence. Keep a source introduced by “from” between “understanding” and “is”.",
+      "Keep the original tenses, conditions and restrictions. For a question followed by a reply, put the reply after “that”.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss399-q01",
+      "number": 1,
+      "prompt": "I understand that lunch is free.",
+      "promptZh": "按我的理解，午餐是免費的。",
+      "starter": "My",
+      "answer": "My understanding is that lunch is free.",
+      "answerZh": "按我的理解，午餐是免費的。",
+      "highlight": "My understanding is that lunch is free.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q02",
+      "number": 2,
+      "prompt": "As I understand it, we leave tonight.",
+      "promptZh": "按我的理解，我們今晚出發。",
+      "starter": "My",
+      "answer": "My understanding is that we leave tonight.",
+      "answerZh": "按我的理解，我們今晚出發。",
+      "highlight": "My understanding is that we leave tonight.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q03",
+      "number": 3,
+      "prompt": "The way I read it, we can keep pets here.",
+      "promptZh": "按我的理解，我們可以在這裏養寵物。",
+      "starter": "My",
+      "answer": "My understanding is that we can keep pets here.",
+      "answerZh": "按我的理解，我們可以在這裏養寵物。",
+      "highlight": "My understanding is that we can keep pets here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q04",
+      "number": 4,
+      "prompt": "You start work today, as I understand it.",
+      "promptZh": "你今天開始上班，我是這樣理解的。",
+      "starter": "My",
+      "answer": "My understanding is that you start work today.",
+      "answerZh": "按我的理解，你今天開始上班。",
+      "highlight": "My understanding is that you start work today.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q05",
+      "number": 5,
+      "prompt": "I understand the fee covers books.",
+      "promptZh": "按我的理解，費用已包括書費。",
+      "starter": "My",
+      "answer": "My understanding is that the fee covers books.",
+      "answerZh": "按我的理解，費用已包括書費。",
+      "highlight": "My understanding is that the fee covers books.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q06",
+      "number": 6,
+      "prompt": "What I understand is that she will play.",
+      "promptZh": "按我的理解，她會上陣。",
+      "starter": "My",
+      "answer": "My understanding is that she will play.",
+      "answerZh": "按我的理解，她會上陣。",
+      "highlight": "My understanding is that she will play.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q07",
+      "number": 7,
+      "prompt": "As I understand it, it costs ten dollars.",
+      "promptZh": "按我的理解，價錢是十元。",
+      "starter": "My",
+      "answer": "My understanding is that it costs ten dollars.",
+      "answerZh": "按我的理解，價錢是十元。",
+      "highlight": "My understanding is that it costs ten dollars.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q08",
+      "number": 8,
+      "prompt": "My interpretation is that both answers count.",
+      "promptZh": "按我的理解，兩個答案都計分。",
+      "starter": "My",
+      "answer": "My understanding is that both answers count.",
+      "answerZh": "按我的理解，兩個答案都計分。",
+      "highlight": "My understanding is that both answers count.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q09",
+      "number": 9,
+      "prompt": "He is the host, as I read it.",
+      "promptZh": "他是主持人，我是這樣理解的。",
+      "starter": "My",
+      "answer": "My understanding is that he is the host.",
+      "answerZh": "按我的理解，他是主持人。",
+      "highlight": "My understanding is that he is the host.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q10",
+      "number": 10,
+      "prompt": "I understand that the match was cancelled.",
+      "promptZh": "按我的理解，比賽已取消。",
+      "starter": "My",
+      "answer": "My understanding is that the match was cancelled.",
+      "answerZh": "按我的理解，比賽已取消。",
+      "highlight": "My understanding is that the match was cancelled.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q11",
+      "number": 11,
+      "prompt": "I understand from the sign that the shop opens at ten.",
+      "promptZh": "按我對告示的理解，店舖十時開門。",
+      "starter": "My",
+      "answer": "My understanding from the sign is that the shop opens at ten.",
+      "answerZh": "按我對告示的理解，店舖十時開門。",
+      "highlight": "My understanding from the sign is that the shop opens at ten.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q12",
+      "number": 12,
+      "prompt": "The way I understand it, we do not need uniforms.",
+      "promptZh": "按我的理解，我們不需要校服。",
+      "starter": "My",
+      "answer": "My understanding is that we do not need uniforms.",
+      "answerZh": "按我的理解，我們不需要校服。",
+      "highlight": "My understanding is that we do not need uniforms.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q13",
+      "number": 13,
+      "prompt": "What is my understanding of this bus route? The bus stops here.",
+      "promptZh": "我對這條巴士路線有甚麼理解？巴士在這裏停站。",
+      "starter": "My",
+      "answer": "My understanding is that the bus stops here.",
+      "answerZh": "按我的理解，巴士在這裏停站。",
+      "highlight": "My understanding is that the bus stops here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss399-q14",
+      "number": 14,
+      "prompt": "As I read it, each child gets one ticket.",
+      "promptZh": "按我讀到的內容，每名兒童可獲一張門票。",
+      "starter": "My",
+      "answer": "My understanding is that each child gets one ticket.",
+      "answerZh": "按我的理解，每名兒童可獲一張門票。",
+      "highlight": "My understanding is that each child gets one ticket.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q15",
+      "number": 15,
+      "prompt": "What I understand is that Ben has paid the deposit.",
+      "promptZh": "按我的理解，阿賓已付訂金。",
+      "starter": "My",
+      "answer": "My understanding is that Ben has paid the deposit.",
+      "answerZh": "按我的理解，阿賓已付訂金。",
+      "highlight": "My understanding is that Ben has paid the deposit.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q16",
+      "number": 16,
+      "prompt": "The key must stay here, as I understand it.",
+      "promptZh": "鎖匙必須留在這裏，我是這樣理解的。",
+      "starter": "My",
+      "answer": "My understanding is that the key must stay here.",
+      "answerZh": "按我的理解，鎖匙必須留在這裏。",
+      "highlight": "My understanding is that the key must stay here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q17",
+      "number": 17,
+      "prompt": "I understand from the leaflet that entry is by invitation only.",
+      "promptZh": "按我對單張的理解，只有獲邀人士才可入場。",
+      "starter": "My",
+      "answer": "My understanding from the leaflet is that entry is by invitation only.",
+      "answerZh": "按我對單張的理解，只有獲邀人士才可入場。",
+      "highlight": "My understanding from the leaflet is that entry is by invitation only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q18",
+      "number": 18,
+      "prompt": "I interpret this to mean that we can change partners.",
+      "promptZh": "我把這理解為我們可以更換拍檔。",
+      "starter": "My",
+      "answer": "My understanding is that we can change partners.",
+      "answerZh": "按我的理解，我們可以更換拍檔。",
+      "highlight": "My understanding is that we can change partners.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q19",
+      "number": 19,
+      "prompt": "As I understand it, the offer ends on Friday.",
+      "promptZh": "按我的理解，優惠在星期五結束。",
+      "starter": "My",
+      "answer": "My understanding is that the offer ends on Friday.",
+      "answerZh": "按我的理解，優惠在星期五結束。",
+      "highlight": "My understanding is that the offer ends on Friday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q20",
+      "number": 20,
+      "prompt": "I understand that these seats are not numbered.",
+      "promptZh": "按我的理解，這些座位沒有編號。",
+      "starter": "My",
+      "answer": "My understanding is that these seats are not numbered.",
+      "answerZh": "按我的理解，這些座位沒有編號。",
+      "highlight": "My understanding is that these seats are not numbered.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q21",
+      "number": 21,
+      "prompt": "I gather from your email that the meeting has been postponed.",
+      "promptZh": "從你的電郵看來，會議已延期。",
+      "starter": "My",
+      "answer": "My understanding from your email is that the meeting has been postponed.",
+      "answerZh": "按我對你電郵的理解，會議已延期。",
+      "highlight": "My understanding from your email is that the meeting has been postponed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q22",
+      "number": 22,
+      "prompt": "I understand you can renew the book if nobody else wants it.",
+      "promptZh": "按我的理解，如沒有其他人想借這本書，你便可以續借。",
+      "starter": "My",
+      "answer": "My understanding is that you can renew the book if nobody else wants it.",
+      "answerZh": "按我的理解，如沒有其他人想借這本書，你便可以續借。",
+      "highlight": "My understanding is that you can renew the book if nobody else wants it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q23",
+      "number": 23,
+      "prompt": "The way I read it, the form must be signed by a parent.",
+      "promptZh": "按我的理解，表格必須由家長簽署。",
+      "starter": "My",
+      "answer": "My understanding is that the form must be signed by a parent.",
+      "answerZh": "按我的理解，表格必須由家長簽署。",
+      "highlight": "My understanding is that the form must be signed by a parent.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q24",
+      "number": 24,
+      "prompt": "How do I understand the arrangement? The rent includes the management fee.",
+      "promptZh": "我怎樣理解這項安排？租金已包括管理費。",
+      "starter": "My",
+      "answer": "My understanding is that the rent includes the management fee.",
+      "answerZh": "按我的理解，租金已包括管理費。",
+      "highlight": "My understanding is that the rent includes the management fee.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q25",
+      "number": 25,
+      "prompt": "My reading of this is that the winner can choose the next game.",
+      "promptZh": "按我的理解，勝方可以選擇下一個遊戲。",
+      "starter": "My",
+      "answer": "My understanding is that the winner can choose the next game.",
+      "answerZh": "按我的理解，勝方可以選擇下一個遊戲。",
+      "highlight": "My understanding is that the winner can choose the next game.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q26",
+      "number": 26,
+      "prompt": "We are expected to bring our own laptops, the way I understand it.",
+      "promptZh": "我們要自備手提電腦，我是這樣理解的。",
+      "starter": "My",
+      "answer": "My understanding is that we are expected to bring our own laptops.",
+      "answerZh": "按我的理解，我們要自備手提電腦。",
+      "highlight": "My understanding is that we are expected to bring our own laptops.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss399-q27",
+      "number": 27,
+      "prompt": "I understand from the letter that only residents may use the garden.",
+      "promptZh": "按我對信件的理解，只有住戶才可使用花園。",
+      "starter": "My",
+      "answer": "My understanding from the letter is that only residents may use the garden.",
+      "answerZh": "按我對信件的理解，只有住戶才可使用花園。",
+      "highlight": "My understanding from the letter is that only residents may use the garden.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q28",
+      "number": 28,
+      "prompt": "What I understand is that the price does not cover the ferry fare.",
+      "promptZh": "按我的理解，價錢不包括船費。",
+      "starter": "My",
+      "answer": "My understanding is that the price does not cover the ferry fare.",
+      "answerZh": "按我的理解，價錢不包括船費。",
+      "highlight": "My understanding is that the price does not cover the ferry fare.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q29",
+      "number": 29,
+      "prompt": "As I understand it, the children will be staying with their grandparents.",
+      "promptZh": "按我的理解，孩子們將會在祖父母家暫住。",
+      "starter": "My",
+      "answer": "My understanding is that the children will be staying with their grandparents.",
+      "answerZh": "按我的理解，孩子們將會在祖父母家暫住。",
+      "highlight": "My understanding is that the children will be staying with their grandparents.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q30",
+      "number": 30,
+      "prompt": "I understand that the room rate includes breakfast but dinner costs extra.",
+      "promptZh": "按我的理解，房價包括早餐，但晚餐要另付費。",
+      "starter": "My",
+      "answer": "My understanding is that the room rate includes breakfast but dinner costs extra.",
+      "answerZh": "按我的理解，房價包括早餐，但晚餐要另付費。",
+      "highlight": "My understanding is that the room rate includes breakfast but dinner costs extra.",
+      "acceptedAnswers": [
+        "My understanding is that the room rate includes breakfast but that dinner costs extra."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q31",
+      "number": 31,
+      "prompt": "I take this to mean that applications received after noon will be refused.",
+      "promptZh": "我把這理解為中午過後收到的申請將不獲接納。",
+      "starter": "My",
+      "answer": "My understanding is that applications received after noon will be refused.",
+      "answerZh": "按我的理解，中午過後收到的申請將不獲接納。",
+      "highlight": "My understanding is that applications received after noon will be refused.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q32",
+      "number": 32,
+      "prompt": "I gather from the rules that each team may make three changes.",
+      "promptZh": "從規則看來，每隊可作三次調動。",
+      "starter": "My",
+      "answer": "My understanding from the rules is that each team may make three changes.",
+      "answerZh": "按我對規則的理解，每隊可作三次調動。",
+      "highlight": "My understanding from the rules is that each team may make three changes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q33",
+      "number": 33,
+      "prompt": "As I read it, the trip will go ahead unless it rains heavily.",
+      "promptZh": "按我的理解，除非下大雨，否則行程會如期進行。",
+      "starter": "My",
+      "answer": "My understanding is that the trip will go ahead unless it rains heavily.",
+      "answerZh": "按我的理解，除非下大雨，否則行程會如期進行。",
+      "highlight": "My understanding is that the trip will go ahead unless it rains heavily.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q34",
+      "number": 34,
+      "prompt": "What is my reading of the plan? The old bridge will remain open until June.",
+      "promptZh": "我怎樣理解這份計劃？舊橋會繼續開放至六月。",
+      "starter": "My",
+      "answer": "My understanding is that the old bridge will remain open until June.",
+      "answerZh": "按我的理解，舊橋會繼續開放至六月。",
+      "highlight": "My understanding is that the old bridge will remain open until June.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q35",
+      "number": 35,
+      "prompt": "My interpretation is that nobody may take photographs during the performance.",
+      "promptZh": "按我的理解，任何人都不得在演出期間拍照。",
+      "starter": "My",
+      "answer": "My understanding is that nobody may take photographs during the performance.",
+      "answerZh": "按我的理解，任何人都不得在演出期間拍照。",
+      "highlight": "My understanding is that nobody may take photographs during the performance.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q36",
+      "number": 36,
+      "prompt": "Guests can leave their bags here after checking out, as I understand it.",
+      "promptZh": "住客退房後可以把行李寄存在這裏，我是這樣理解的。",
+      "starter": "My",
+      "answer": "My understanding is that guests can leave their bags here after checking out.",
+      "answerZh": "按我的理解，住客退房後可以把行李寄存在這裏。",
+      "highlight": "My understanding is that guests can leave their bags here after checking out.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q37",
+      "number": 37,
+      "prompt": "The way I understand it, the club provides the boats and we supply the food.",
+      "promptZh": "按我的理解，會方提供船隻，我們負責食物。",
+      "starter": "My",
+      "answer": "My understanding is that the club provides the boats and we supply the food.",
+      "answerZh": "按我的理解，會方提供船隻，我們負責食物。",
+      "highlight": "My understanding is that the club provides the boats and we supply the food.",
+      "acceptedAnswers": [
+        "My understanding is that the club provides the boats and that we supply the food."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q38",
+      "number": 38,
+      "prompt": "I understand from our conversation that the damaged books will be replaced.",
+      "promptZh": "根據我們的談話，我的理解是損壞的書本將獲更換。",
+      "starter": "My",
+      "answer": "My understanding from our conversation is that the damaged books will be replaced.",
+      "answerZh": "根據我們的談話，我的理解是損壞的書本將獲更換。",
+      "highlight": "My understanding from our conversation is that the damaged books will be replaced.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q39",
+      "number": 39,
+      "prompt": "What I understand is that drivers must pay before they return to their cars.",
+      "promptZh": "按我的理解，司機必須先付款，然後才返回車上。",
+      "starter": "My",
+      "answer": "My understanding is that drivers must pay before they return to their cars.",
+      "answerZh": "按我的理解，司機必須先付款，然後才返回車上。",
+      "highlight": "My understanding is that drivers must pay before they return to their cars.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss399-q40",
+      "number": 40,
+      "prompt": "I interpret this to mean that the school will refund the fee if the course is cancelled.",
+      "promptZh": "我的理解是，如課程取消，學校會退還費用。",
+      "starter": "My",
+      "answer": "My understanding is that the school will refund the fee if the course is cancelled.",
+      "answerZh": "按我的理解，如課程取消，學校會退還費用。",
+      "highlight": "My understanding is that the school will refund the fee if the course is cancelled.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss399-q41",
+      "number": 41,
+      "prompt": "I gather from the announcement that all passengers must leave the train at Sha Tin.",
+      "promptZh": "從廣播聽來，所有乘客必須在沙田下車。",
+      "starter": "My",
+      "answer": "My understanding from the announcement is that all passengers must leave the train at Sha Tin.",
+      "answerZh": "按我對廣播的理解，所有乘客必須在沙田下車。",
+      "highlight": "My understanding from the announcement is that all passengers must leave the train at Sha Tin.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss399-q42",
+      "number": 42,
+      "prompt": "As I understand it, the landlord will buy the paint but we have to do the work.",
+      "promptZh": "按我的理解，業主會買油漆，但我們要自己動手髹油。",
+      "starter": "My",
+      "answer": "My understanding is that the landlord will buy the paint but we have to do the work.",
+      "answerZh": "按我的理解，業主會買油漆，但我們要自己動手髹油。",
+      "highlight": "My understanding is that the landlord will buy the paint but we have to do the work.",
+      "acceptedAnswers": [
+        "My understanding is that the landlord will buy the paint but that we have to do the work."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss399-q43",
+      "number": 43,
+      "prompt": "The way I read it, only those who attended the first meeting can vote today.",
+      "promptZh": "按我的理解，只有出席過第一次會議的人今天才可投票。",
+      "starter": "My",
+      "answer": "My understanding is that only those who attended the first meeting can vote today.",
+      "answerZh": "按我的理解，只有出席過第一次會議的人今天才可投票。",
+      "highlight": "My understanding is that only those who attended the first meeting can vote today.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss399-q44",
+      "number": 44,
+      "prompt": "I understand that your membership will continue unless you cancel it in writing.",
+      "promptZh": "按我的理解，除非你以書面取消會籍，否則會籍會延續。",
+      "starter": "My",
+      "answer": "My understanding is that your membership will continue unless you cancel it in writing.",
+      "answerZh": "按我的理解，除非你以書面取消會籍，否則會籍會延續。",
+      "highlight": "My understanding is that your membership will continue unless you cancel it in writing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss399-q45",
+      "number": 45,
+      "prompt": "How do I interpret the payment terms? The final payment is due within a week of delivery.",
+      "promptZh": "我怎樣理解付款條款？尾款須於送貨後一星期內繳付。",
+      "starter": "My",
+      "answer": "My understanding is that the final payment is due within a week of delivery.",
+      "answerZh": "按我的理解，尾款須於送貨後一星期內繳付。",
+      "highlight": "My understanding is that the final payment is due within a week of delivery.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss399-q46",
+      "number": 46,
+      "prompt": "The students were not told about the change until yesterday afternoon, as I understand it.",
+      "promptZh": "學生直至昨天下午才獲告知這項改動，我是這樣理解的。",
+      "starter": "My",
+      "answer": "My understanding is that the students were not told about the change until yesterday afternoon.",
+      "answerZh": "按我的理解，學生直至昨天下午才獲告知這項改動。",
+      "highlight": "My understanding is that the students were not told about the change until yesterday afternoon.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss399-q47",
+      "number": 47,
+      "prompt": "I understand from the schedule that the lift will be out of service for two mornings.",
+      "promptZh": "按我對時間表的理解，升降機將有兩個上午暫停服務。",
+      "starter": "My",
+      "answer": "My understanding from the schedule is that the lift will be out of service for two mornings.",
+      "answerZh": "按我對時間表的理解，升降機將有兩個上午暫停服務。",
+      "highlight": "My understanding from the schedule is that the lift will be out of service for two mornings.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss399-q48",
+      "number": 48,
+      "prompt": "My reading of this is that visitors need to book in advance but members can come without a booking.",
+      "promptZh": "按我的理解，訪客須預約，但會員無須預約便可前來。",
+      "starter": "My",
+      "answer": "My understanding is that visitors need to book in advance but members can come without a booking.",
+      "answerZh": "按我的理解，訪客須預約，但會員無須預約便可前來。",
+      "highlight": "My understanding is that visitors need to book in advance but members can come without a booking.",
+      "acceptedAnswers": [
+        "My understanding is that visitors need to book in advance but that members can come without a booking."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss399-q49",
+      "number": 49,
+      "prompt": "The way I understand it, the council may close the playground if repairs cannot be completed safely.",
+      "promptZh": "按我的理解，如未能安全完成維修工程，議會可能會關閉遊樂場。",
+      "starter": "My",
+      "answer": "My understanding is that the council may close the playground if repairs cannot be completed safely.",
+      "answerZh": "按我的理解，如未能安全完成維修工程，議會可能會關閉遊樂場。",
+      "highlight": "My understanding is that the council may close the playground if repairs cannot be completed safely.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss399-q50",
+      "number": 50,
+      "prompt": "I gather from your message that the extra lessons are for students who missed the first week.",
+      "promptZh": "從你的訊息看來，補課是為首星期缺課的學生而設的。",
+      "starter": "My",
+      "answer": "My understanding from your message is that the extra lessons are for students who missed the first week.",
+      "answerZh": "按我對你訊息的理解，補課是為首星期缺課的學生而設的。",
+      "highlight": "My understanding from your message is that the extra lessons are for students who missed the first week.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "My understanding (from + source) is that + clause",
+  "example": "My understanding is that the policy applies only to new employees.",
+  "exampleZh": "按我的理解，這項政策只適用於新入職的僱員。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss399.pdf",
+    "briefPage": 54,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "861006bc54140cac90e221fc321fd262a358fa06b3b9c27857867988aeb5d692",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss399.b052e6dcff797019ebc9240a63bbdf33.bin",
+    "bytes": 3542208,
+    "sha256": "b052e6dcff797019ebc9240a63bbdf335560d6766e8695157236d0cdc404db37",
+    "ranges": {
+      "ss399-example-01": [
+        0,
+        37440,
+        "f6eeca69c5f9dd019440d91f9547a24f28ea4cb7a55bbdf3e269416c01410054"
+      ],
+      "ss399-q01:prompt": [
+        37440,
+        22080,
+        "937e99f2b32d11e2bf4c42fa5287e8874bdd5f61488fb33e3a0bbe4fc85857a4"
+      ],
+      "ss399-q01:answer": [
+        59520,
+        25152,
+        "be4ee1c014af3cd1e120cf05681c537953c346be8044ad5895e5904880303a68"
+      ],
+      "ss399-q02:prompt": [
+        84672,
+        22464,
+        "98d8756422d8244820780c7603d23550ea0f4d895f0098f0784fe219e84741d1"
+      ],
+      "ss399-q02:answer": [
+        107136,
+        24768,
+        "41f1c1442462323167f2b7aa096f7f4bb74419eede6ffd2aad44459eff150f70"
+      ],
+      "ss399-q03:prompt": [
+        131904,
+        23808,
+        "a62b26fe53263e3483c46f93b241e4c0e7b09bb676625ba7e3a020605b050f12"
+      ],
+      "ss399-q03:answer": [
+        155712,
+        26880,
+        "066c5b0d76ad203ac5344604376a513da3ab9b3172d979d75da3928627aeb3d1"
+      ],
+      "ss399-q04:prompt": [
+        182592,
+        26688,
+        "68d08192b0e8cbd93945dcfe64b2ef74518e3f97d81d0b083adac18f048661dc"
+      ],
+      "ss399-q04:answer": [
+        209280,
+        26688,
+        "e6bca5f01f89413cc91e992f85be3e65c52d4e4ffe98c350a5179f09e8d510a9"
+      ],
+      "ss399-q05:prompt": [
+        235968,
+        22656,
+        "db3643837c3f3c9c81b9024f76db992ff8361bd16e63769985eeaff7782e6411"
+      ],
+      "ss399-q05:answer": [
+        258624,
+        27456,
+        "a53a250568bdcf5a3419c9ac29f431cddf3c89fa179a57cb500d7037b89cc555"
+      ],
+      "ss399-q06:prompt": [
+        286080,
+        24000,
+        "06247d75b8990f07df718596d9f10921ffa8299ab51159a8e6862638d85ad7c8"
+      ],
+      "ss399-q06:answer": [
+        310080,
+        23616,
+        "abd9c8c6c51b61f7bb85ba81dfa456b074af0c15d1322aedaeb652d74763a636"
+      ],
+      "ss399-q07:prompt": [
+        333696,
+        25152,
+        "75d43856251e4e5811049fa647572d3037d363f9fd980516dc12e2305a47dd58"
+      ],
+      "ss399-q07:answer": [
+        358848,
+        27264,
+        "dc1c9aa9187ec77417d573a55bb6dafe31f55ae83a85459bf6b9350a4be72700"
+      ],
+      "ss399-q08:prompt": [
+        386112,
+        28992,
+        "a3d6f910ac906a16656fdeff64ea1a54cc5681db64ebdb4f287dbd588f83e51f"
+      ],
+      "ss399-q08:answer": [
+        415104,
+        27648,
+        "5208b904549b049c0483667e927be48478b4fef59a5adb9eb37cb91d0da598b2"
+      ],
+      "ss399-q09:prompt": [
+        442752,
+        21888,
+        "40e404160930680c47ff52a7a7b729699b44a7b25895cc30debded6b5ea16685"
+      ],
+      "ss399-q09:answer": [
+        464640,
+        25344,
+        "ea6e5ff284397649da38f8ea6ac0ba2406ff6f3d436616ad22630f4bddd81f6b"
+      ],
+      "ss399-q10:prompt": [
+        489984,
+        24192,
+        "92ad0b1206cb9f51821c8dd6e251d7334c74ec791ae26c3d8e0e7ae871063995"
+      ],
+      "ss399-q10:answer": [
+        514176,
+        28032,
+        "5b6e985950d211ebc51971fdf6499ffa36cd7c1b28886523a575eb53fedcee70"
+      ],
+      "ss399-q11:prompt": [
+        542208,
+        31104,
+        "027c5a4a796daeda3c5be01020c2a26cde6fa453f081f13a2e6390fb4c247ec0"
+      ],
+      "ss399-q11:answer": [
+        573312,
+        34176,
+        "641f9b59cc371033d29c24c785bdf3b4ae522455f13ff5ade2be1e86911a2f5f"
+      ],
+      "ss399-q12:prompt": [
+        607488,
+        28608,
+        "a0ddc5f40b71672ae7b110032adb3a7dba2f353e53c3677eefd62ed813e2467b"
+      ],
+      "ss399-q12:answer": [
+        636096,
+        29760,
+        "f0ee6f85d2620f0e5320e776f043e0be5738b314165ce285165b86141dc08683"
+      ],
+      "ss399-q13:prompt": [
+        665856,
+        35136,
+        "b866d5a810af4446da19bcef479ef1576e5f6a7f91dd4452143ee6f52a3e829c"
+      ],
+      "ss399-q13:answer": [
+        700992,
+        25920,
+        "04dc935604bd1fe540da6f191bb3bf6b970e131896e7b9d37835c4a0c39a8dad"
+      ],
+      "ss399-q14:prompt": [
+        726912,
+        27072,
+        "5c956d7904bec80535da800cb4fc080c796cc42bdea370bc712083c0e05b4f5c"
+      ],
+      "ss399-q14:answer": [
+        753984,
+        30912,
+        "916615327907a8628ea05492461f8e6b1d59f3d1218905e6d5ae769aa3c3d338"
+      ],
+      "ss399-q15:prompt": [
+        784896,
+        29184,
+        "03e8dbbf6c1d8054691877ff1c12a4ae3ecd879de3fdb3033dff033f2f3a5cab"
+      ],
+      "ss399-q15:answer": [
+        814080,
+        29760,
+        "4a29c9451b587bda2d9d8ee1ab79616dadf14d215a142cec0d14c97eee06b4f3"
+      ],
+      "ss399-q16:prompt": [
+        843840,
+        26688,
+        "4eb85ce9a578c51d60181aa457a3f53b5edfc2bf90a0c09b24753a141f6bb62a"
+      ],
+      "ss399-q16:answer": [
+        870528,
+        26688,
+        "d2b4777dffaa54832c2d5610c4ffaeb8d791e335b036e35d0838a57e543c84f8"
+      ],
+      "ss399-q17:prompt": [
+        897216,
+        36288,
+        "c3bfc316cb1f8a33d3c1c8e0a0d446292f8bed32730499b443d5060f5f032fb0"
+      ],
+      "ss399-q17:answer": [
+        933504,
+        40512,
+        "6667a48dab166d0ef64e7703d68d21c9007005b7ccf9b7c82c997ca5216ce5f4"
+      ],
+      "ss399-q18:prompt": [
+        974016,
+        29760,
+        "aaea962f57770d16baaae27bd51de2e2c2fa26a7e4917a52c19c4a3783379aa0"
+      ],
+      "ss399-q18:answer": [
+        1003776,
+        28992,
+        "ccbd7b7392b0bcf2cc6936926995aafcbc4ce254997da58e41bb0fdc6711c3e3"
+      ],
+      "ss399-q19:prompt": [
+        1032768,
+        27840,
+        "08af872d0ec24929bf0ffb911b157e94d8e5e1cf65bb356376cfbf42cbab35af"
+      ],
+      "ss399-q19:answer": [
+        1060608,
+        30528,
+        "fe8cb9a745820bcd353155be998318cd5b203cd654581fb9fe424df87384f175"
+      ],
+      "ss399-q20:prompt": [
+        1091136,
+        25344,
+        "588bbaef3e1e4b7be4a222ac32b3b686af780e27066ab17267b831c2bc5bca63"
+      ],
+      "ss399-q20:answer": [
+        1116480,
+        28800,
+        "5905ced1cf4526c4b2f85ad01cfd2afd4fec305b76a768117af2cca7ca6239ba"
+      ],
+      "ss399-q21:prompt": [
+        1145280,
+        33408,
+        "f99854fab88eb38d8ae7d3199b567dcb97967a510a46b75c8292ec439adf8c1e"
+      ],
+      "ss399-q21:answer": [
+        1178688,
+        38400,
+        "7d8482b5eab2baf08cdebd003464d974200f797799159f19a673cf0351347467"
+      ],
+      "ss399-q22:prompt": [
+        1217088,
+        32064,
+        "e304b0ce99fd0c750555a41efd4d381fa06716fb5424068413c5f726f3db1603"
+      ],
+      "ss399-q22:answer": [
+        1249152,
+        37056,
+        "e08ba8787637447fd8daa24c54ee6fd2ae2c1ba076b03dad63ff69ccc60fb115"
+      ],
+      "ss399-q23:prompt": [
+        1286208,
+        30912,
+        "9a3bcfc6c72e349bdd60b0b1239d290a3e97978712f83c58481eb60fb0aa7f40"
+      ],
+      "ss399-q23:answer": [
+        1317120,
+        34176,
+        "09c64595e6994d70b948c9e76645dc6631f06cff4e0f9bc5f7c3d4086cffe0c9"
+      ],
+      "ss399-q24:prompt": [
+        1351296,
+        39936,
+        "559aca745f85fe68ef950359c3bd83761cd4df13bebc81ea0e9a4deb70a0f0ca"
+      ],
+      "ss399-q24:answer": [
+        1391232,
+        33600,
+        "fb181c6925e34f1466730f98fd203ae885a7e1b35a867df4d54e61af8c86f609"
+      ],
+      "ss399-q25:prompt": [
+        1424832,
+        32448,
+        "24ed21ce178d9863e6c4886b1415b297ea4e9b050ce67146a08e6c3d2af7be71"
+      ],
+      "ss399-q25:answer": [
+        1457280,
+        31680,
+        "e462d2223b9274d180a67c26162c58d8b6f033fd250f420e50839b927a483932"
+      ],
+      "ss399-q26:prompt": [
+        1488960,
+        36288,
+        "209cbb3f72b95e4e35f9b1ff69393a8237946ea7c5f4d5fe59d72141f38be98f"
+      ],
+      "ss399-q26:answer": [
+        1525248,
+        35904,
+        "2fa3633a43d786a983d6901af07539aaef52a85de876131cafa4fef78a14dc3f"
+      ],
+      "ss399-q27:prompt": [
+        1561152,
+        36096,
+        "b8a0bc2b332de2a9a3cf7e97ec7c293cb5c4a3475b718616306fad4e499fcca2"
+      ],
+      "ss399-q27:answer": [
+        1597248,
+        39552,
+        "68dc9e4c088bf2bb5f404c56e8d4dcd8eb5ed73cbc42fadce12b8d071d142257"
+      ],
+      "ss399-q28:prompt": [
+        1636800,
+        35328,
+        "32cc958384b7906e74f7e53147eaf087f858df4d4dc1e5b4c007b5945f44b77c"
+      ],
+      "ss399-q28:answer": [
+        1672128,
+        34368,
+        "a9f16543e77dacf49914fb8201d6e1d1a170ca48e36ea010a5dad8b68f83213d"
+      ],
+      "ss399-q29:prompt": [
+        1706496,
+        34368,
+        "f3fc63b5f7762e6916e3e37b8cc85fcceac72bb0c6db62dabb52e6e4c77fcabe"
+      ],
+      "ss399-q29:answer": [
+        1740864,
+        35520,
+        "47209d7ec19fc89e76d324cb5daf060c44ceaf990bb81f3864a9e0ef3515436c"
+      ],
+      "ss399-q30:prompt": [
+        1776384,
+        38592,
+        "62bb13775349fee7df4fb16c0e827b32106479e58401b90ec2801375bd9e9503"
+      ],
+      "ss399-q30:answer": [
+        1814976,
+        42048,
+        "34d1395d905ac6a187b1e9981d532305fb03cd18bee053d2ff995808f02786e0"
+      ],
+      "ss399-q31:prompt": [
+        1857024,
+        39936,
+        "b22df8997a10a6e43c0766b219ece62e72dfd3399a3055cc9ffb10aba5ead62c"
+      ],
+      "ss399-q31:answer": [
+        1896960,
+        40896,
+        "4ea9fbcb2fbc3a9d87f74fa9ad906158292794346f882686da5a7c45b2b4afac"
+      ],
+      "ss399-q32:prompt": [
+        1937856,
+        32832,
+        "3accd0a11027fbca85c3965d14bebc21c371e9a06a4549bc51a2cbaf451eae5a"
+      ],
+      "ss399-q32:answer": [
+        1970688,
+        38976,
+        "e109da3dd124933ce4448b6f4d7f09ec54e93aa11942861083d22cebfad8367c"
+      ],
+      "ss399-q33:prompt": [
+        2009664,
+        32448,
+        "bbacedf5a51084473696d6e84cdad557fbbea63b86a7641c6f7f4860f848c9e0"
+      ],
+      "ss399-q33:answer": [
+        2042112,
+        38016,
+        "f115944c9a0f58ec30085c3e5d4c050cfe70bb050b7b12cdd0de742e200d6238"
+      ],
+      "ss399-q34:prompt": [
+        2080128,
+        40512,
+        "a95602a839ca8380143e669aa66c29a78e9cf80bf82602b9309be03080d4d598"
+      ],
+      "ss399-q34:answer": [
+        2120640,
+        37632,
+        "56e3bc5f19e59dd64cd49a9a289d26b4b128340597258103dd3655c03c13c15a"
+      ],
+      "ss399-q35:prompt": [
+        2158272,
+        40704,
+        "52a015a0746f8980233512790126ecdad575e69e83d47029747f2b52910a4509"
+      ],
+      "ss399-q35:answer": [
+        2198976,
+        38592,
+        "846dc91bf4ca0100943499a3fca7c7260cb2f06cd909853924f77459c89db7b5"
+      ],
+      "ss399-q36:prompt": [
+        2237568,
+        38592,
+        "b0d4afa1beb28f08fdd1a6327e2beb6f21068300eaae1aec8bfe8c976432d45b"
+      ],
+      "ss399-q36:answer": [
+        2276160,
+        40128,
+        "15235d9c298735464eb77efbd0470f5fe7a55a688e142c99bc6f1bc3bd053e7f"
+      ],
+      "ss399-q37:prompt": [
+        2316288,
+        40512,
+        "361f1563c95c4898619670f77ef7155830366413d8f0a5c0d7e8d551f805fbdc"
+      ],
+      "ss399-q37:answer": [
+        2356800,
+        39552,
+        "e83c4b7d983f10ab713effa82ccb5310f667223f2fd3d73a057094107da3d1a2"
+      ],
+      "ss399-q38:prompt": [
+        2396352,
+        40512,
+        "31eb78401fcf1af8f59bc99bce47d4b5ac34f87c1374aea47224542d64717b7f"
+      ],
+      "ss399-q38:answer": [
+        2436864,
+        42240,
+        "bd2e6e291e7c3c5b646a544241eb99615a1066e5aca58932422fb8ec08947f61"
+      ],
+      "ss399-q39:prompt": [
+        2479104,
+        39552,
+        "387095409dc4e01a9358d8915552720a5f99bec051771ee7bdead3b40c787977"
+      ],
+      "ss399-q39:answer": [
+        2518656,
+        38976,
+        "cd8d9e7f51f43688b29002d6c65dfd44e599051196f19f9c376c9d4cd152be4a"
+      ],
+      "ss399-q40:prompt": [
+        2557632,
+        42816,
+        "8d4d94ab8d64b377490e402aeb06d4856ce3feaeef8852929e65b4320f483c96"
+      ],
+      "ss399-q40:answer": [
+        2600448,
+        41088,
+        "e3a34ec07dbc9648f97f57310583290f2db2527dbcd962f5e4a8d4f998c1e7c3"
+      ],
+      "ss399-q41:prompt": [
+        2641536,
+        41280,
+        "507a1e6b8dba3e0da3eb0a2ffcfae31597c1e8a8376eb97826c76ccd67c12b09"
+      ],
+      "ss399-q41:answer": [
+        2682816,
+        47232,
+        "a0ca5927c9a1c91797849b5b11c152c1d3b6381ce2584646844fcc59dc0da7c9"
+      ],
+      "ss399-q42:prompt": [
+        2730048,
+        38976,
+        "96765acd1ca93dea8cd73d154ac9cb55403c5f22785354ba092804b7eb17c7ea"
+      ],
+      "ss399-q42:answer": [
+        2769024,
+        40512,
+        "597b5e70607361f4106a948b0049e03a8fe0cf6d868c6b33dbc102a107f5c3d8"
+      ],
+      "ss399-q43:prompt": [
+        2809536,
+        41856,
+        "c0d966c9e67c0d0bc0358757801066928a81b16a150975e19565023e367356f7"
+      ],
+      "ss399-q43:answer": [
+        2851392,
+        42048,
+        "34d7f9b88fc5abb836312df8e9bf35a915fd6bb10b03964ac44b066a9cf9f6ef"
+      ],
+      "ss399-q44:prompt": [
+        2893440,
+        40128,
+        "5243a62150cd94e23ebb0eb6dd222500048ca004f978a204002eb73cdae91287"
+      ],
+      "ss399-q44:answer": [
+        2933568,
+        43776,
+        "de635d9e43f5f38ec68fadbb2022ec87b6f45184ff94931f5fdd6638f4dabda0"
+      ],
+      "ss399-q45:prompt": [
+        2977344,
+        46464,
+        "45410d8fab51297c91cd554aa823669bcee769b90b8aab1a1e9a53e5c37317fa"
+      ],
+      "ss399-q45:answer": [
+        3023808,
+        39744,
+        "a97fb19124b0874ed3dab2c5b29ae57e94b06316eade91fa74300994495852c4"
+      ],
+      "ss399-q46:prompt": [
+        3063552,
+        48000,
+        "cbe82165210ee7509e96008ae383814ab608090b4c9baa0eda4edc633d4dc4cb"
+      ],
+      "ss399-q46:answer": [
+        3111552,
+        48576,
+        "c45b0a868c80566f1500efe90e61de4541280c1000cecaff4f741c74d3287b8a"
+      ],
+      "ss399-q47:prompt": [
+        3160128,
+        40512,
+        "e60ddb951b6b3c28f67b376e7001186cc58c4062cc19ce493c477ad5261f54ee"
+      ],
+      "ss399-q47:answer": [
+        3200640,
+        43008,
+        "4d3c7989085dbffdd358028e4cb475fdc3f520bdb6182108633fdd060fd641b8"
+      ],
+      "ss399-q48:prompt": [
+        3243648,
+        49344,
+        "69314e74dd384c92427b101af14f4d2e7d7526fef69954d0a1129821b39019ef"
+      ],
+      "ss399-q48:answer": [
+        3292992,
+        48384,
+        "527122e0bed7d7ba6ce7cbed0cac7d3943caa6c5f7b11494d3df59064944b6c1"
+      ],
+      "ss399-q49:prompt": [
+        3341376,
+        54336,
+        "d7a1e062608f931bfa88025259d99d681dadca744521c09506c3919734287ce0"
+      ],
+      "ss399-q49:answer": [
+        3395712,
+        52416,
+        "91dd095d4654953ed43c750c3f5718b004de305e2ef0cb70b119f18a6504e289"
+      ],
+      "ss399-q50:prompt": [
+        3448128,
+        44736,
+        "f24f888a903802304ad1074175309c4cc9040cdfb4d5b92d5926336c0b723715"
+      ],
+      "ss399-q50:answer": [
+        3492864,
+        49344,
+        "75bf6c69e05399a0b6bd4cb16d177392a15571dd5bb98521d31b94aac06192c6"
+      ]
+    }
+  }
+}
