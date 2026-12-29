@@ -133,5 +133,20 @@
     "synonyms": 242,
     "samples": 30,
     "original": "self-care-data.json"
+  },
+  {
+    "paper": "2025-4.1",
+    "id": "2025-4-1-school-movie-festival",
+    "file": "editions/2025-4.1.json",
+    "revision": "0271bb3acce2f823",
+    "year": 2025,
+    "title": "2025 4.1 Why Spirited Away Changed Animation Forever",
+    "heroTitle": "Why Spirited Away Changed Animation Forever",
+    "arguments": 286,
+    "glossary": 1430,
+    "demonstrations": 286,
+    "synonyms": 174,
+    "samples": 30,
+    "original": null
   }
 ]
