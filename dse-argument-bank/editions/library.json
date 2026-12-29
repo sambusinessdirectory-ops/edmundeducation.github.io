@@ -568,5 +568,33 @@
       "Should all animal shows be banned?",
       "What can the government do to increase tourists' awareness about animal welfare?"
     ]
+  },
+  {
+    "paper": "2025-3.2",
+    "id": "2025-3-2-pop-music-trends",
+    "file": "editions/2025-3.2.json",
+    "revision": "548e91970d54b9bb",
+    "year": 2025,
+    "title": "2025 3.2 Music groups no longer dominate the pop charts",
+    "heroTitle": "Music groups no longer dominate the pop charts",
+    "arguments": 311,
+    "glossary": 1555,
+    "demonstrations": 311,
+    "synonyms": 186,
+    "samples": 33,
+    "original": null,
+    "prompts": [
+      "whether music groups are popular in Hong Kong",
+      "whether it is better to watch a performance by a music group or an individual performer",
+      "how social media has affected pop music trends",
+      "Do you like listening to music?",
+      "Would you like to be part of a music group?",
+      "Do boys and girls usually like the same kinds of music?",
+      "Should all children learn to play a musical instrument?",
+      "Do teens usually prefer music from Hong Kong or music from other places?",
+      "Do older and younger people in Hong Kong like the same kinds of music?",
+      "Is music important to young people these days?",
+      "Do you think music groups will completely disappear in the future?"
+    ]
   }
 ]
