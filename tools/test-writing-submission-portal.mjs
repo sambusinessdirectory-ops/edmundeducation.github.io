@@ -1,3 +1,4 @@
+import { PUBLISHED_THROUGH } from "./build-sentence-structure-expansion.mjs";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
@@ -1052,12 +1053,13 @@ test("feedback learning tools, bookmarks and admin sorting are fully wired to th
   assert.match(script, /`\/v1\/feedback-bookmarks\/\$\{[^}]+\}`/);
 });
 
-test("writing feedback permanently exposes the same searchable 345-lesson Sentence Structure catalogue", () => {
+test("writing feedback permanently exposes the complete published Sentence Structure catalogue", () => {
   const resources = HOMEWORK_RESOURCE_CATALOG.filter(resource => resource.type === "sentence-structure");
-  assert.equal(resources.length, 345);
+  assert.equal(resources.length, PUBLISHED_THROUGH);
+  assert.deepEqual(resources.map(item => item.id), Array.from({ length: PUBLISHED_THROUGH }, (_, i) => `sentence:ss${i + 1}`));
   assert.ok(resources.every(resource => normalizeSentenceStructureDeepLink(resource.url) === `/${resource.url}`));
 
-  for (const query of ["5", "while", "雖然", "sentence:ss5"]) {
+  for (const query of ["5", "while", "雖然", "sentence:ss5", `sentence:ss${PUBLISHED_THROUGH}`]) {
     const result = filterHomeworkResources(HOMEWORK_RESOURCE_CATALOG, "sentence-structure", query, 60);
     assert.ok(result.total > 0, `expected Sentence Structure results for ${query}`);
     assert.ok(result.items.length <= 60);
