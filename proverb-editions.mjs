@@ -12,9 +12,20 @@ export function studentSearchRows(lesson) {
     ...lesson.items.map(q=>[8,q.id,q.promptZh,q.promptEn])];
 }
 
+const materialRoot='workers/proverb-system/materials/';
+const materialOrigins=new Set(['edmundeducation.com','www.edmundeducation.com','edmundeducation.github.io']);
+export function materialURL(file,host=globalThis.location?.hostname) {
+  if(!file.startsWith(materialRoot)||!materialOrigins.has(host))return file;
+  return 'https://edmund-proverb-system.edmundeducation.workers.dev/v1/'+file.slice(materialRoot.length);
+}
+function matchesFile(file,filename){
+  const expected='content/proverb-editions/'+filename;
+  return file===expected||file===materialRoot+expected;
+}
+const fetchMaterial=file=>globalThis.fetch(materialURL(file),{credentials:'omit'});
 // Navigation and cards need only the catalogue. Load the full bilingual
 // lesson and its audio references once on demand, and allow retries.
-export function createEditionLoader({content,native,index,searchIndex=[],fetchFile=globalThis.fetch}) {
+export function createEditionLoader({content,native,index,searchIndex=[],fetchFile=fetchMaterial}) {
   const inflight=new Map(), pending=new Map();
   const entries=Object.values(index);
   const lessons=new Map((content.lessons||[]).map(l=>[l.id,l]));
@@ -22,7 +33,7 @@ export function createEditionLoader({content,native,index,searchIndex=[],fetchFi
     const {id,order,version,scoredCount,visibleCount,file,sha}=meta;
     if(!Number.isInteger(order)||order<1||order>9999||id!=='proverb-'+String(order).padStart(2,'0')||
        index[id]!==meta||!/^\d{4}-\d\d-\d\d\.\d+$/.test(version)||!/^[a-f0-9]{64}$/.test(sha)||
-       file!=='content/proverb-editions/'+id+'-'+sha.slice(0,16)+'.json'||
+       !matchesFile(file,id+'-'+sha.slice(0,16)+'.json')||
        scoredCount!==(order<=3?50:30)||visibleCount!==(order<=3?60:30))throw Error('Invalid edition '+id);
     const old=lessons.get(id);
     const questions=Array.from({length:scoredCount},(_,i)=>({id:id+'-q'+String(i+1).padStart(2,'0'),number:i+1}));
@@ -63,7 +74,7 @@ export function createEditionLoader({content,native,index,searchIndex=[],fetchFi
     async function next(){
       while(queue.length){
         const asset=queue.shift();
-        if(asset.file!=='content/proverb-editions/search-'+asset.sha.slice(0,16)+'.json')throw Error('Invalid search path');
+        if(!/^[a-f0-9]{64}$/.test(asset.sha)||!matchesFile(asset.file,'search-'+asset.sha.slice(0,16)+'.json'))throw Error('Invalid search path');
         const chunk=await verifiedFile(asset);
         for(const [id,hash,rows] of chunk){
           if(index[id]?.sha!==hash||rows.length!==6+index[id].visibleCount)throw Error('Search version '+id);
