@@ -1,3 +1,4 @@
+import { SERIES } from "./series.js";
 import { ACCEPTED_ANSWERS } from "./catalog.js";
 import { answersEquivalent, normalizeAnswerText } from "../../shared-answer-comparison.js";
 
@@ -6,6 +7,7 @@ const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-
 const LESSON_IDS = new Set(
   Array.from({ length: 138 }, (_, index) => `idiom-${String(index + 1).padStart(2, "0")}`)
 );
+for (const id of Object.keys(SERIES)) LESSON_IDS.add(id);
 const CONTENT_VERSION = "1";
 const QUESTIONS_PER_LESSON = 50;
 const SECTION_BOOKMARK_ID = "__section__";
@@ -67,6 +69,46 @@ export default {
   }
 };
 
+// Allow only the exact public teaching recordings packaged with published lessons.
+async function serveLessonAudio(request, env, path) {
+  const match = /^\/v1\/compass\/audio\/(\d{4})\/((?:pocket|q\d{2})-[a-f0-9]{14}\.mp3)$/.exec(path);
+  if (!match || !SERIES["ic-" + match[1]]?.clips.includes(match[2])) {
+    return new Response(null, { status: 404 });
+  }
+  const key = "assets/idiom-system/audio/v1/" + match[1] + "/" + match[2];
+  const headers = new Headers({
+    "Access-Control-Allow-Origin": "*",
+    "Cross-Origin-Resource-Policy": "cross-origin",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "audio/mpeg",
+    "Accept-Ranges": "bytes"
+  });
+  const head = request.method === "HEAD";
+  const range = !head && request.headers.get("Range");
+  let options;
+  let status = 200;
+  if (range) {
+    const meta = await env.IDIOM_AUDIO.head(key);
+    if (!meta) return new Response(null, { status: 404 });
+    const parts = /^bytes=(\d*)-(\d*)$/.exec(range);
+    const size = meta.size;
+    const start = parts?.[1] ? Number(parts[1]) : Math.max(0, size - Number(parts?.[2]));
+    const end = parts?.[1] && parts[2] ? Math.min(Number(parts[2]), size - 1) : size - 1;
+    if (!Number.isSafeInteger(start) || start >= size || end < start) {
+      return new Response(null, { status: 416, headers: { "Content-Range": "bytes */" + size } });
+    }
+    options = { range: { offset: start, length: end - start + 1 } };
+    headers.set("Content-Range", "bytes " + start + "-" + end + "/" + size);
+    status = 206;
+  }
+  const object = head ? await env.IDIOM_AUDIO.head(key) : await env.IDIOM_AUDIO.get(key, options);
+  if (!object) return new Response(null, { status: 404 });
+  headers.set("Content-Length", String(options?.range.length ?? object.size));
+  headers.set("ETag", object.httpEtag);
+  headers.set("Cache-Control", "public, max-age=31536000, immutable");
+  return new Response(head ? null : object.body, { status, headers });
+}
+
 async function route(request, env) {
   const url = new URL(request.url);
   const origin = request.headers.get("Origin") || "";
@@ -76,6 +118,10 @@ async function route(request, env) {
       return json({ error: "Origin not allowed", code: "ORIGIN_NOT_ALLOWED" }, 403, request, env);
     }
     return new Response(null, { status: 204, headers: corsHeaders(origin, env) });
+  }
+
+  if (url.pathname.startsWith("/v1/compass/audio/") && ["GET", "HEAD"].includes(request.method)) {
+    return serveLessonAudio(request, env, url.pathname);
   }
 
   if (url.pathname === "/v1/health" && request.method === "GET") {
@@ -552,6 +598,9 @@ function postgresJsonbTextByteLength(value) {
 
 function validQuestionId(lessonId, questionId) {
   if (!LESSON_IDS.has(lessonId) || typeof questionId !== "string") return false;
+  if (Object.hasOwn(SERIES, lessonId)) {
+    return questionId.slice(0, -4) === lessonId && /^-q(?:0[1-9]|[12][0-9]|30)$/.test(questionId.slice(-4));
+  }
   const match = questionId.match(/^(idiom-(?:0[1-9]|[1-9][0-9]|1[0-2][0-9]|13[0-8]))-q(\d{2})$/);
   if (!match || match[1] !== lessonId) return false;
   const number = Number(match[2]);
@@ -563,6 +612,10 @@ function normalizeAnswer(value) {
 }
 
 function answerMatchesCatalog(questionId, answer) {
+  const id = questionId.slice(0, -4);
+  if (Object.hasOwn(SERIES, id)) {
+    return validQuestionId(id, questionId) && answer === SERIES[id].answers[Number(questionId.slice(-2)) - 1];
+  }
   const accepted = ACCEPTED_ANSWERS[questionId];
   if (!Array.isArray(accepted) || !accepted.length) return false;
   return accepted.some(candidate => answersEquivalent(answer, candidate, {
@@ -796,9 +849,8 @@ function normalizeAttemptPayload(payload) {
   if (!LESSON_IDS.has(payload.lessonId)) {
     throw new HttpError(400, "INVALID_ATTEMPT", "lessonId is invalid");
   }
-  if (
-    payload.lessonVersion !== CONTENT_VERSION
-  ) {
+  const series = SERIES[payload.lessonId];
+  if (payload.lessonVersion !== (series?.version ?? CONTENT_VERSION)) {
     throw new HttpError(400, "INVALID_ATTEMPT", "lessonVersion is invalid");
   }
   if (!["in_progress", "completed"].includes(payload.status)) {
@@ -807,7 +859,7 @@ function normalizeAttemptPayload(payload) {
   if (!Number.isInteger(payload.roundNumber) || payload.roundNumber < 1 || payload.roundNumber > 1000) {
     throw new HttpError(400, "INVALID_ATTEMPT", "roundNumber is invalid");
   }
-  if (payload.totalCount !== QUESTIONS_PER_LESSON) {
+  if (payload.totalCount !== (series ? 30 : QUESTIONS_PER_LESSON)) {
     throw new HttpError(400, "INVALID_ATTEMPT", "totalCount is invalid");
   }
   if (
