@@ -10,12 +10,19 @@ import {studentSearchRows} from '../proverb-editions.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const svg=fs.readFileSync(path.join(root,'assets/proverb-system/absence-makes-the-heart-grow-fonder.svg'),'utf8');
 const digest=text=>createHash('sha256').update(text).digest('hex');
+// The original public URLs must remain usable by a tab on the 22-lesson release.
+// All subsequent lesson and search JSON travels with the Proverb Worker.
+const library='workers/proverb-system/materials/content/proverb-editions/';
 const emblems=Object.freeze({
  'proverb-13':'⚗','proverb-14':'⚑','proverb-15':'⚖','proverb-16':'♫',
  'proverb-17':'✓','proverb-18':'◑','proverb-19':'⚖','proverb-20':'⇄',
  'proverb-21':'♢','proverb-22':'£','proverb-23':'☾','proverb-24':'⚒',
  'proverb-25':'○','proverb-26':'⚘','proverb-27':'♪','proverb-28':'✿',
- 'proverb-29':'♨','proverb-30':'⚓'
+ 'proverb-29':'♨','proverb-30':'⚓','proverb-31':'⇒','proverb-32':'↻',
+ 'proverb-33':'⚘','proverb-34':'≋','proverb-35':'↺','proverb-36':'⚒',
+ 'proverb-37':'◴','proverb-38':'◎','proverb-39':'◒','proverb-40':'☼',
+ 'proverb-41':'✧','proverb-42':'虎','proverb-43':'⚙','proverb-44':'♜',
+ 'proverb-45':'◔','proverb-46':'?','proverb-47':'↝','proverb-48':'≋'
 });
 export function illustration(lesson,symbol=emblems[lesson.id]) {
  assert(symbol&&[...symbol].length===1);
@@ -29,7 +36,7 @@ export function editions(lessons,{allowDraft=false,cardSymbols={}}={}){
  const server={},index={},files=new Map(),search=[],batch=[];
  function finishSearch(){
   if(!batch.length)return;
-  const body=JSON.stringify(batch)+'\n',sha=digest(body),file='content/proverb-editions/search-'+sha.slice(0,16)+'.json';
+  const body=JSON.stringify(batch)+'\n',sha=digest(body),file=library+'search-'+sha.slice(0,16)+'.json';
   files.set(file,body);search.push({file,sha});batch.length=0;
  }
  for (const lesson of [...lessons].sort((a,b)=>Number(a.id.slice(8))-Number(b.id.slice(8)))){
@@ -67,7 +74,8 @@ export function editions(lessons,{allowDraft=false,cardSymbols={}}={}){
   if(order>3||version!=='2026-10-28.1')server[id]={version,answers};
   if(order>12)files.set('content/proverb-editions/'+id+'.svg',illustration(lesson,cardSymbols[id]));
   const body=JSON.stringify({...lesson,items:items.map(({source,...q})=>q)})+'\n';
-  const sha=digest(body),file='content/proverb-editions/'+id+'-'+sha.slice(0,16)+'.json';
+  const legacy=order<=22&&(order>3||version==='2026-10-28.1');
+  const sha=digest(body),file=(legacy?'content/proverb-editions/':library)+id+'-'+sha.slice(0,16)+'.json';
   files.set(file,body);
   index[id]={id,order,version,titleZh,titleEn,scoredCount,visibleCount:items.length,sha,file};
   batch.push([id,sha,studentSearchRows(lesson)]);
