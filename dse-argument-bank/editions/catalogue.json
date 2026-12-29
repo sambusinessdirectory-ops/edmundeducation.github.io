@@ -88,5 +88,20 @@
     "synonyms": 184,
     "samples": 29,
     "original": null
+  },
+  {
+    "paper": "2025-3.1",
+    "id": "2025-3-1-wildlife-tourism",
+    "file": "editions/2025-3.1.json",
+    "revision": "71903b0679472cd1",
+    "year": 2025,
+    "title": "2025 3.1 Hong Kong travel firm still offering wildlife experiences despite animal welfare pledge",
+    "heroTitle": "Hong Kong travel firm still offering wildlife experiences despite animal welfare pledge",
+    "arguments": 328,
+    "glossary": 1640,
+    "demonstrations": 328,
+    "synonyms": 206,
+    "samples": 34,
+    "original": null
   }
 ]

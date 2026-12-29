@@ -540,5 +540,33 @@
       "How do people's fears affect their self-confidence?",
       "Do you think some fears might disappear as you get older?"
     ]
+  },
+  {
+    "paper": "2025-3.1",
+    "id": "2025-3-1-wildlife-tourism",
+    "file": "editions/2025-3.1.json",
+    "revision": "71903b0679472cd1",
+    "year": 2025,
+    "title": "2025 3.1 Hong Kong travel firm still offering wildlife experiences despite animal welfare pledge",
+    "heroTitle": "Hong Kong travel firm still offering wildlife experiences despite animal welfare pledge",
+    "arguments": 328,
+    "glossary": 1640,
+    "demonstrations": 328,
+    "synonyms": 206,
+    "samples": 34,
+    "original": null,
+    "prompts": [
+      "types of tourist activities that involve animals",
+      "how these activities may cause harm to animals",
+      "possible benefits of these activities for animals and local communities",
+      "Have you ever watched an animal show?",
+      "Do you enjoy animal shows?",
+      "Would you go on a camel ride?",
+      "How would you encourage people to treat animals better?",
+      "Do animals used in shows have a better life?",
+      "Why do people go to animal shows when on holiday?",
+      "Should all animal shows be banned?",
+      "What can the government do to increase tourists' awareness about animal welfare?"
+    ]
   }
 ]
