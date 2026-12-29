@@ -529,7 +529,9 @@ function resultBox(ctx,pick) {
   let label=review?'對照老師的說明':demo?'參考答案':same?'與答案相符':'再核對一次';
   if(same && l.extract)label='找到原詞';
   const picked=!same&&!demo?pick.map(i=>l.choices[i]?.id).filter(Boolean).join(' · '):'';
-  const reason= l.judgments ? ({
+  const reason= ctx.article.id==='p2-062' && ctx.numbers.includes(21)
+    ? '答案表把 F 標上星號。原文只列出幾所大學的學生人數，未能證明哪一所是全球最大。'
+    : l.judgments ? ({
     TRUE:'題目的說法有原文支持。核對主語和條件，看看哪些詞換了說法。',
     FALSE:'找出與題目說法相反的原文細節，再把兩句並排讀一次。',
     YES:'原文顯示作者認同這個觀點。留意表明立場的詞。',
