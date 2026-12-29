@@ -69,6 +69,10 @@ for path in compact_files:
 if (args.site / "ielts-chart-teaching" / "motion-material.mjs").is_file():
     subprocess.run([sys.executable, str(Path(__file__).with_name("pack-ielts-motion.py")), str(args.site)], check=True)
 
+# The Speaking app reads checked, immutable lesson revisions from R2.
+if (args.site / "dse-argument-bank" / "editions" / "delivery.json").is_file():
+    subprocess.run([sys.executable, str(Path(__file__).with_name("pack-dse-arguments.py")), str(args.site)], check=True)
+
 directories = Counter()
 largest_files = []
 files = 0

@@ -58,5 +58,35 @@
     "synonyms": 208,
     "samples": 27,
     "original": null
+  },
+  {
+    "paper": "2025-2.2",
+    "id": "2025-learning-to-drive-in-hong-kong",
+    "file": "editions/2025-2.2.json",
+    "revision": "f658081d097b9790",
+    "year": 2025,
+    "title": "2025 2.2 American teenagers today are driving less than their parents did",
+    "heroTitle": "American teenagers today are driving less than their parents did",
+    "arguments": 276,
+    "glossary": 1380,
+    "demonstrations": 276,
+    "synonyms": 225,
+    "samples": 25,
+    "original": "driving-data.json"
+  },
+  {
+    "paper": "2025-2.3",
+    "id": "2025-2-3-understanding-fears",
+    "file": "editions/2025-2.3.json",
+    "revision": "9f04ed39528a8ac6",
+    "year": 2025,
+    "title": "2025 2.3 How phobias happen, and what you can do if you have an irrational fear",
+    "heroTitle": "How phobias happen, and what you can do if you have an irrational fear",
+    "arguments": 290,
+    "glossary": 1450,
+    "demonstrations": 290,
+    "synonyms": 184,
+    "samples": 29,
+    "original": null
   }
 ]
