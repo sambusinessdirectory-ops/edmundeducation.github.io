@@ -720,5 +720,33 @@
       "What can be done to help teenagers consume fewer energy drinks?",
       "Do you agree that banning something is not likely to work with teenagers?"
     ]
+  },
+  {
+    "paper": "2025-5.3",
+    "id": "2025-5-3-gap-year",
+    "file": "editions/2025-5.3.json",
+    "revision": "9ad59c321b09f444",
+    "year": 2025,
+    "title": "2025 5.3 Gap Year: Work or Travel?",
+    "heroTitle": "Gap Year: Work or Travel?",
+    "arguments": 281,
+    "glossary": 1405,
+    "demonstrations": 281,
+    "synonyms": 165,
+    "samples": 36,
+    "original": null,
+    "prompts": [
+      "benefits of taking a gap year",
+      "challenges of taking a gap year",
+      "activities young people could do during their gap year",
+      "Would you like to take a gap year?",
+      "What would you do during a gap year?",
+      "Would you prefer to volunteer or to travel during a gap year?",
+      "Where would you like to travel to during a gap year?",
+      "Do you know what career you would like to pursue?",
+      "Do you think taking a gap year is popular among Hong Kong young people?",
+      "How can students make sure that their gap year is not wasted?",
+      "How would travelling during a gap year help somebody's career?"
+    ]
   }
 ]

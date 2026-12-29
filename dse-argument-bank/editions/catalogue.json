@@ -208,5 +208,20 @@
     "synonyms": 169,
     "samples": 36,
     "original": null
+  },
+  {
+    "paper": "2025-5.3",
+    "id": "2025-5-3-gap-year",
+    "file": "editions/2025-5.3.json",
+    "revision": "9ad59c321b09f444",
+    "year": 2025,
+    "title": "2025 5.3 Gap Year: Work or Travel?",
+    "heroTitle": "Gap Year: Work or Travel?",
+    "arguments": 281,
+    "glossary": 1405,
+    "demonstrations": 281,
+    "synonyms": 165,
+    "samples": 36,
+    "original": null
   }
 ]
