@@ -88,5 +88,35 @@
     "synonyms": 184,
     "samples": 29,
     "original": null
+  },
+  {
+    "paper": "2025-3.1",
+    "id": "2025-3-1-wildlife-tourism",
+    "file": "editions/2025-3.1.json",
+    "revision": "71903b0679472cd1",
+    "year": 2025,
+    "title": "2025 3.1 Hong Kong travel firm still offering wildlife experiences despite animal welfare pledge",
+    "heroTitle": "Hong Kong travel firm still offering wildlife experiences despite animal welfare pledge",
+    "arguments": 328,
+    "glossary": 1640,
+    "demonstrations": 328,
+    "synonyms": 206,
+    "samples": 34,
+    "original": null
+  },
+  {
+    "paper": "2025-3.2",
+    "id": "2025-3-2-pop-music-trends",
+    "file": "editions/2025-3.2.json",
+    "revision": "548e91970d54b9bb",
+    "year": 2025,
+    "title": "2025 3.2 Music groups no longer dominate the pop charts",
+    "heroTitle": "Music groups no longer dominate the pop charts",
+    "arguments": 311,
+    "glossary": 1555,
+    "demonstrations": 311,
+    "synonyms": 186,
+    "samples": 33,
+    "original": null
   }
 ]
