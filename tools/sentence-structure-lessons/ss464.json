@@ -1,0 +1,1765 @@
+{
+  "id": "ss464",
+  "order": 464,
+  "slug": "in-name-only",
+  "title": "「in name only」表示有名無實",
+  "titleZh": "「in name only」表示有名無實",
+  "titleEn": "Using “in name only” for a title or description that does not fit reality",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss464-formula-01",
+      "formula": "Subject + be + noun phrase / adjective + in name only.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss464-example-01",
+      "en": "The committee is independent in name only.",
+      "zh": "這個委員會只是名義上獨立。",
+      "highlight": "independent in name only"
+    },
+    {
+      "id": "ss464-example-02",
+      "en": "Sam was the captain in name only. His older brother made every decision.",
+      "zh": "森姆只是名義上的隊長。所有決定都由哥哥作出。",
+      "highlight": "the captain in name only"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss464-benefit-01",
+      "zh": "介紹某人時，單說「Sam was the captain.」容易令人以為他在領導球隊。補上「in name only」，便交代了他有隊長的名銜，卻沒有實權。",
+      "en": "“Sam was the captain” could lead people to think he led the team. Adding “in name only” tells us that he held the title without the authority.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss464-benefit-02",
+      "zh": "評論設施時，可以用一個形容詞指出問題所在。例如一間號稱環保的酒店每天都浪費大量食物和食水，可以說「The hotel is green in name only.」",
+      "en": "When reviewing a facility, pick out the adjective that is misleading. If a supposedly green hotel wastes large amounts of food and water every day, you could say “The hotel is green in name only.”",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss464-benefit-03",
+      "zh": "先簡短指出名實不符，下一句再列舉實例，讀者便知道例子說明甚麼。第二個例句中，哥哥作決定這件事就解釋了隊長為何有名無實。",
+      "en": "Point out the gap first and follow it with evidence so readers see the point of your example. In the second example, the brother’s decisions explain the comment about the captain.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss464-rule-01",
+      "zh": "找出名義上的職位或特點。先寫主語和適當的 be 動詞，再放入這個職位或特點，最後加「in name only」。整個短語緊接所評論的部分。",
+      "en": "Find the official role or claimed quality. Write the subject, a form of “be” and the role or quality. Put “in name only” immediately after the description you are questioning.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss464-rule-02",
+      "zh": "職位前的冠詞或物主形容詞要保留。若原句有「the title of」或「the post of」，改寫時通常用 the 接職位名稱。",
+      "en": "Keep any article or possessive before the role. When the source has “the title of” or “the post of”, normally put “the” before the job title.",
+      "examples": [
+        "I hold the post of treasurer but have no real authority.",
+        "I am the treasurer in name only."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss464-rule-03",
+      "zh": "原句指某事名義上自願，實際上卻並非如此，改寫時仍要用肯定形式的 voluntary。「in name only」已帶有否定實況的意思。",
+      "en": "For something officially voluntary but compulsory in practice, keep the positive adjective “voluntary”. The words “in name only” already cast doubt on the description.",
+      "examples": [
+        "Attendance is voluntary in name only."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss464-rule-04",
+      "zh": "保留原有時間和時態。若原句用「held the title」，要用 was 或 were。若說「has held the title since May」，則可用「has been ... in name only since May」。",
+      "en": "Keep the time and tense. “Held the title” calls for “was” or “were”. For “has held the title since May”, use “has been ... in name only since May”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss464-rule-05",
+      "zh": "若原句只籠統指出名實不符，或用意思相反的形容詞說明實況，例如名義上自願，實際上卻是強制的，毋須重複這層意思。若原句說明實際上誰做了甚麼，例如誰作決定或收了多少錢，就要在第二句保留這個例子。",
+      "en": "A general denial or an opposite adjective, such as “compulsory” for an activity labelled “voluntary”, need not be repeated. Keep specific evidence in a second sentence when the source tells you who did what, such as who made the decisions or how much someone charged.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss464-rule-06",
+      "zh": "兩個相似的短語意思相反。「their adviser in name only」指空有顧問的名銜。「their adviser in all but name」指實際上擔當顧問，只欠正式名銜。",
+      "en": "The two similar expressions point in opposite directions. “Their adviser in name only” has the title without the role. “Their adviser in all but name” does the job without the title.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "使用「in name only」改寫，保留名義上的身分或特點、原意和時態。若原句只有職位名稱而沒有冠詞，改寫時在職位前加 the。",
+      "把問答改成陳述句。若只有問題就保留問句形式，把 be 動詞放在主語前。保留原來交代時間的部分。如有具體事例，把事例另寫成第二句。若只以相反的形容詞交代實況，可省去這部分。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite using “in name only”. Keep the stated role or quality, meaning and tense. Add “the” to a bare job title.",
+      "Turn questions with replies into statements. For a question without a reply, put “be” before the subject and keep the question mark. Keep time references. Give specific evidence in a second sentence. An opposite adjective describing the actual situation can be left out.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss464-q01",
+      "number": 1,
+      "prompt": "Officially he is our coach, but in practice he is not.",
+      "promptZh": "名義上他是我們的教練，實際上卻不是。",
+      "starter": "He",
+      "answer": "He is our coach in name only.",
+      "answerZh": "他只是我們名義上的教練。",
+      "highlight": "He is our coach in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q02",
+      "number": 2,
+      "prompt": "It is only nominally free.",
+      "promptZh": "這只是名義上免費。",
+      "starter": "It",
+      "answer": "It is free in name only.",
+      "answerZh": "這只是名義上免費。",
+      "highlight": "It is free in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q03",
+      "number": 3,
+      "prompt": "She has the title of manager but no real power.",
+      "promptZh": "她有經理的名銜，卻沒有實權。",
+      "starter": "She",
+      "answer": "She is the manager in name only.",
+      "answerZh": "她只是名義上的經理。",
+      "highlight": "She is the manager in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q04",
+      "number": 4,
+      "prompt": "This is called a bedroom but is nothing like one.",
+      "promptZh": "這裏雖稱為睡房，卻完全不像睡房。",
+      "starter": "This",
+      "answer": "This is a bedroom in name only.",
+      "answerZh": "這裏只是名義上的睡房。",
+      "highlight": "This is a bedroom in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q05",
+      "number": 5,
+      "prompt": "We are members on paper but not in practice.",
+      "promptZh": "我們在文件上是會員，實際上卻不是。",
+      "starter": "We",
+      "answer": "We are members in name only.",
+      "answerZh": "我們只是名義上的會員。",
+      "highlight": "We are members in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q06",
+      "number": 6,
+      "prompt": "Was Ben really the leader? Only on paper.",
+      "promptZh": "阿斌當時真的在帶領大家嗎？只是名義上而已。",
+      "starter": "Ben",
+      "answer": "Ben was the leader in name only.",
+      "answerZh": "阿斌當時只是名義上的領隊。",
+      "highlight": "Ben was the leader in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q07",
+      "number": 7,
+      "prompt": "People called them guests, but they were never treated as guests.",
+      "promptZh": "大家稱他們為客人，卻從沒有把他們當客人看待。",
+      "starter": "They",
+      "answer": "They were guests in name only.",
+      "answerZh": "他們當時只是名義上的客人。",
+      "highlight": "They were guests in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q08",
+      "number": 8,
+      "prompt": "Our school is nominally independent.",
+      "promptZh": "我們的學校名義上是獨立的。",
+      "starter": "Our",
+      "answer": "Our school is independent in name only.",
+      "answerZh": "我們的學校只是名義上獨立。",
+      "highlight": "Our school is independent in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q09",
+      "number": 9,
+      "prompt": "I held the title of secretary without doing the job.",
+      "promptZh": "我有秘書的名銜，卻沒有做秘書的工作。",
+      "starter": "I",
+      "answer": "I was the secretary in name only.",
+      "answerZh": "我當時只是名義上的秘書。",
+      "highlight": "I was the secretary in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q10",
+      "number": 10,
+      "prompt": "The contest was officially open. It was not really open.",
+      "promptZh": "那項比賽名義上公開。實際上並不公開。",
+      "starter": "The",
+      "answer": "The contest was open in name only.",
+      "answerZh": "那項比賽只是名義上公開。",
+      "highlight": "The contest was open in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q11",
+      "number": 11,
+      "prompt": "Although this course is listed as optional, it is compulsory.",
+      "promptZh": "這個課程雖列作選修課，實際上卻是必修課。",
+      "starter": "This",
+      "answer": "This course is optional in name only.",
+      "answerZh": "這個課程只是名義上可以選修。",
+      "highlight": "This course is optional in name only.",
+      "acceptedAnswers": [
+        "This course is optional in name only. It is compulsory."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q12",
+      "number": 12,
+      "prompt": "The train was advertised as an express service but was nothing of the kind.",
+      "promptZh": "那班列車在廣告中號稱特快，實際上完全不是那回事。",
+      "starter": "The",
+      "answer": "The train was an express service in name only.",
+      "answerZh": "那班列車只是名義上的特快車。",
+      "highlight": "The train was an express service in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss464-q13",
+      "number": 13,
+      "prompt": "My parents are partners on paper, though not in reality.",
+      "promptZh": "我父母名義上是合夥人，實際上卻不是。",
+      "starter": "My",
+      "answer": "My parents are partners in name only.",
+      "answerZh": "父母只是名義上的合夥人。",
+      "highlight": "My parents are partners in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q14",
+      "number": 14,
+      "prompt": "They call our garden a public space, yet it is really private.",
+      "promptZh": "大家稱我們的花園為公共空間，實際上卻是私人地方。",
+      "starter": "Our",
+      "answer": "Our garden is a public space in name only.",
+      "answerZh": "我們的花園只是名義上的公共空間。",
+      "highlight": "Our garden is a public space in name only.",
+      "acceptedAnswers": [
+        "Our garden is a public space in name only. It is really private."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q15",
+      "number": 15,
+      "prompt": "Is my uncle the real owner? He is the owner on paper and nothing more.",
+      "promptZh": "舅父是真正的東主嗎？他只有東主的名分。",
+      "starter": "My",
+      "answer": "My uncle is the owner in name only.",
+      "answerZh": "舅父只是名義上的東主。",
+      "highlight": "My uncle is the owner in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q16",
+      "number": 16,
+      "prompt": "Grace held the post of team captain but had none of the usual powers.",
+      "promptZh": "嘉欣擁有隊長一職，卻沒有隊長應有的權力。",
+      "starter": "Grace",
+      "answer": "Grace was the team captain in name only.",
+      "answerZh": "嘉欣當時只是名義上的隊長。",
+      "highlight": "Grace was the team captain in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q17",
+      "number": 17,
+      "prompt": "The computer class was only nominally practical.",
+      "promptZh": "電腦課名義上是實習課。",
+      "starter": "The",
+      "answer": "The computer class was practical in name only.",
+      "answerZh": "電腦課只是名義上的實習課。",
+      "highlight": "The computer class was practical in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q18",
+      "number": 18,
+      "prompt": "Those two describe themselves as friends. There is no real friendship between them.",
+      "promptZh": "那兩人自稱是朋友。彼此之間卻沒有真正的友誼。",
+      "starter": "Those",
+      "answer": "Those two are friends in name only.",
+      "answerZh": "那兩人只是名義上的朋友。",
+      "highlight": "Those two are friends in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q19",
+      "number": 19,
+      "prompt": "Though the hotel lounge was supposed to be private, it was open to the public.",
+      "promptZh": "酒店的休息室號稱供私人使用，實際上卻對外開放。",
+      "starter": "The",
+      "answer": "The hotel lounge was private in name only.",
+      "answerZh": "酒店的休息室只是名義上供私人使用。",
+      "highlight": "The hotel lounge was private in name only.",
+      "acceptedAnswers": [
+        "The hotel lounge was private in name only. It was open to the public."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q20",
+      "number": 20,
+      "prompt": "You are still our director on paper but have no real authority.",
+      "promptZh": "你名義上仍是我們的總監，卻沒有實權。",
+      "starter": "You",
+      "answer": "You are still our director in name only.",
+      "answerZh": "你仍然只是我們名義上的總監。",
+      "highlight": "You are still our director in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q21",
+      "number": 21,
+      "prompt": "It was officially a day off, but we worked all day.",
+      "promptZh": "那天名義上放假，我們卻工作了一整天。",
+      "starter": "It",
+      "answer": "It was a day off in name only. We worked all day.",
+      "answerZh": "那天只是名義上放假。我們工作了一整天。",
+      "highlight": "It was a day off in name only. We worked all day.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q22",
+      "number": 22,
+      "prompt": "The new team is described as independent, but it has no independence.",
+      "promptZh": "新隊伍被形容為獨立，實際上卻毫無自主權。",
+      "starter": "The",
+      "answer": "The new team is independent in name only.",
+      "answerZh": "新隊伍只是名義上獨立。",
+      "highlight": "The new team is independent in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q23",
+      "number": 23,
+      "prompt": "Since May, our club has been active only on paper.",
+      "promptZh": "自五月起，我們的學會只在文件上仍屬活躍。",
+      "starter": "Since",
+      "answer": "Since May, our club has been active in name only.",
+      "answerZh": "自五月起，我們的學會只是名義上仍在運作。",
+      "highlight": "Since May, our club has been active in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q24",
+      "number": 24,
+      "prompt": "They call this event a sale, but nothing is cheaper.",
+      "promptZh": "他們稱這為特賣會，卻沒有一件貨品減價。",
+      "starter": "This",
+      "answer": "This event is a sale in name only. Nothing is cheaper.",
+      "answerZh": "這場特賣會有名無實。沒有一件貨品減價。",
+      "highlight": "This event is a sale in name only. Nothing is cheaper.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q25",
+      "number": 25,
+      "prompt": "At first, although the planning committee was officially active, it did nothing.",
+      "promptZh": "最初，籌劃委員會雖說在運作，實際上卻甚麼也沒做。",
+      "starter": "At",
+      "answer": "At first, the planning committee was active in name only.",
+      "answerZh": "最初，籌劃委員會只是名義上在運作。",
+      "highlight": "At first, the planning committee was active in name only.",
+      "acceptedAnswers": [
+        "At first, the planning committee was active in name only. It did nothing."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss464-q26",
+      "number": 26,
+      "prompt": "Is delivery free on paper but not in practice?",
+      "promptZh": "送貨服務是否名義上免費，實際上卻不免費？",
+      "starter": "Is",
+      "answer": "Is delivery free in name only?",
+      "answerZh": "送貨服務是否只是名義上免費？",
+      "highlight": "Is delivery free in name only?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q27",
+      "number": 27,
+      "prompt": "My aunt has held the title of editor for years without doing the work.",
+      "promptZh": "多年來，姨母空有編輯的名銜，並沒有做編輯的工作。",
+      "starter": "My",
+      "answer": "My aunt has been the editor in name only for years.",
+      "answerZh": "多年來，姨母一直只是名義上的編輯。",
+      "highlight": "My aunt has been the editor in name only for years.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q28",
+      "number": 28,
+      "prompt": "The new book is called a guide. It offers no guidance at all.",
+      "promptZh": "新書號稱是本指南。書中卻沒有提供任何指引。",
+      "starter": "The",
+      "answer": "The new book is a guide in name only.",
+      "answerZh": "新書只是名義上的指南。",
+      "highlight": "The new book is a guide in name only.",
+      "acceptedAnswers": [
+        "The new book is a guide in name only. It offers no guidance at all."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q29",
+      "number": 29,
+      "prompt": "Until June, the two groups were officially separate but worked as one.",
+      "promptZh": "直至六月，兩個小組名義上各自獨立，實際上卻合為一體運作。",
+      "starter": "Until",
+      "answer": "Until June, the two groups were separate in name only.",
+      "answerZh": "直至六月，兩個小組都只是名義上各自獨立。",
+      "highlight": "Until June, the two groups were separate in name only.",
+      "acceptedAnswers": [
+        "Until June, the two groups were separate in name only. They worked as one."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q30",
+      "number": 30,
+      "prompt": "Our vote was supposed to be secret. Yet everyone could see our choices.",
+      "promptZh": "我們投票時本應保密。不過，人人都看得見我們的選擇。",
+      "starter": "Our",
+      "answer": "Our vote was secret in name only. Everyone could see our choices.",
+      "answerZh": "我們的投票只是名義上保密。人人都看得見我們的選擇。",
+      "highlight": "Our vote was secret in name only. Everyone could see our choices.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q31",
+      "number": 31,
+      "prompt": "The reading room at work is labelled “quiet” but is far from quiet.",
+      "promptZh": "辦公室的閱讀室雖標明要保持安靜，實際上卻很嘈吵。",
+      "starter": "The",
+      "answer": "The reading room at work is quiet in name only.",
+      "answerZh": "辦公室的閱讀室只是名義上寧靜。",
+      "highlight": "The reading room at work is quiet in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q32",
+      "number": 32,
+      "prompt": "During the fair, although we were called volunteers, our work was compulsory.",
+      "promptZh": "展銷會期間，我們雖稱為義工，卻是被迫工作的。",
+      "starter": "During",
+      "answer": "During the fair, we were volunteers in name only.",
+      "answerZh": "展銷會期間，我們只是名義上的義工。",
+      "highlight": "During the fair, we were volunteers in name only.",
+      "acceptedAnswers": [
+        "During the fair, we were volunteers in name only. Our work was compulsory."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q33",
+      "number": 33,
+      "prompt": "Our flat is listed as furnished, yet it contains just one chair.",
+      "promptZh": "我們的單位列明附設傢俬，裏面卻只有一張椅子。",
+      "starter": "Our",
+      "answer": "Our flat is furnished in name only. It contains just one chair.",
+      "answerZh": "我們的單位只是名義上附設傢俬。裏面只有一張椅子。",
+      "highlight": "Our flat is furnished in name only. It contains just one chair.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q34",
+      "number": 34,
+      "prompt": "For two seasons, I was a member of the team only on paper.",
+      "promptZh": "有兩季我只在名單上算是隊員。",
+      "starter": "For",
+      "answer": "For two seasons, I was a member of the team in name only.",
+      "answerZh": "有兩季我只是名義上的隊員。",
+      "highlight": "For two seasons, I was a member of the team in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q35",
+      "number": 35,
+      "prompt": "Was our lunch hour a break on paper but not in practice?",
+      "promptZh": "午膳時間是否名義上可以休息，實際上卻歇不了？",
+      "starter": "Was",
+      "answer": "Was our lunch hour a break in name only?",
+      "answerZh": "午膳時間是否只是名義上的休息時間？",
+      "highlight": "Was our lunch hour a break in name only?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q36",
+      "number": 36,
+      "prompt": "For a year, my cousins were officially the managers but had no authority.",
+      "promptZh": "整整一年，我的表親都有經理的名銜，卻沒有實權。",
+      "starter": "For",
+      "answer": "For a year, my cousins were the managers in name only.",
+      "answerZh": "整整一年，我的表親都只是名義上的經理。",
+      "highlight": "For a year, my cousins were the managers in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q37",
+      "number": 37,
+      "prompt": "The last bus is listed as a regular service. In practice it is anything but regular.",
+      "promptZh": "尾班巴士列作定期班次。實際上班次很不穩定。",
+      "starter": "The",
+      "answer": "The last bus is a regular service in name only.",
+      "answerZh": "尾班巴士只是名義上的定期班次。",
+      "highlight": "The last bus is a regular service in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q38",
+      "number": 38,
+      "prompt": "They call this a free gift, but customers pay ten dollars for it.",
+      "promptZh": "他們稱這是免費贈品，顧客卻要付十元才能得到它。",
+      "starter": "This",
+      "answer": "This is a free gift in name only. Customers pay ten dollars for it.",
+      "answerZh": "這只是名義上的免費贈品。顧客要付十元才能得到它。",
+      "highlight": "This is a free gift in name only. Customers pay ten dollars for it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss464-q39",
+      "number": 39,
+      "prompt": "Since the move, our office has been local on paper but not in reality.",
+      "promptZh": "自搬遷以來，我們的辦事處名義上仍在本區，實際上卻已不在。",
+      "starter": "Since",
+      "answer": "Since the move, our office has been local in name only.",
+      "answerZh": "自搬遷以來，我們的辦事處只是名義上設在區內。",
+      "highlight": "Since the move, our office has been local in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss464-q40",
+      "number": 40,
+      "prompt": "The match was billed as a friendly, yet both sides kept arguing.",
+      "promptZh": "那場球賽號稱友誼賽，雙方卻一直爭論不休。",
+      "starter": "The",
+      "answer": "The match was a friendly in name only. Both sides kept arguing.",
+      "answerZh": "那場球賽只是名義上的友誼賽。雙方一直爭論不休。",
+      "highlight": "The match was a friendly in name only. Both sides kept arguing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss464-q41",
+      "number": 41,
+      "prompt": "Although the project our teacher gave us last term was called a group project, I did everything.",
+      "promptZh": "雖然上學期老師交給我們的專題研習稱為小組習作，但所有工作都是我做的。",
+      "starter": "The",
+      "answer": "The project our teacher gave us last term was a group project in name only. I did everything.",
+      "answerZh": "上學期老師交給我們的專題研習只是名義上的小組習作。所有工作都是我做的。",
+      "highlight": "The project our teacher gave us last term was a group project in name only. I did everything.",
+      "acceptedAnswers": [
+        "The project that our teacher gave us last term was a group project in name only. I did everything.",
+        "The project which our teacher gave us last term was a group project in name only. I did everything."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss464-q42",
+      "number": 42,
+      "prompt": "Since the gates were locked, the park has been classed as public without really being open to the public.",
+      "promptZh": "自大門上鎖後，公園雖仍列作公眾地方，卻沒有真正對外開放。",
+      "starter": "Since",
+      "answer": "Since the gates were locked, the park has been public in name only.",
+      "answerZh": "自大門上鎖後，公園就只是名義上開放給公眾使用。",
+      "highlight": "Since the gates were locked, the park has been public in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss464-q43",
+      "number": 43,
+      "prompt": "The interview is billed as live. In fact, it was recorded last week.",
+      "promptZh": "訪問號稱是直播。事實上，上星期就錄好了。",
+      "starter": "The",
+      "answer": "The interview is live in name only. It was recorded last week.",
+      "answerZh": "訪問只是名義上直播。上星期就錄好了。",
+      "highlight": "The interview is live in name only. It was recorded last week.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss464-q44",
+      "number": 44,
+      "prompt": "The man who signed the letter held the title of chairman but had no real power.",
+      "promptZh": "簽署這封信的男子雖有主席名銜，卻沒有實權。",
+      "starter": "The",
+      "answer": "The man who signed the letter was the chairman in name only.",
+      "answerZh": "簽署這封信的男子當時只是名義上的主席。",
+      "highlight": "The man who signed the letter was the chairman in name only.",
+      "acceptedAnswers": [
+        "The man that signed the letter was the chairman in name only."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss464-q45",
+      "number": 45,
+      "prompt": "People called the trip a holiday, but it was nothing like one for the children who took part.",
+      "promptZh": "對參加的孩子而言，那次旅程雖稱為假期，實際上卻完全不像放假。",
+      "starter": "For",
+      "answer": "For the children who took part, the trip was a holiday in name only.",
+      "answerZh": "對參加的孩子而言，那次旅程只是名義上的假期。",
+      "highlight": "For the children who took part, the trip was a holiday in name only.",
+      "acceptedAnswers": [
+        "For the children that took part, the trip was a holiday in name only."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss464-q46",
+      "number": 46,
+      "prompt": "At my old school, sport was listed as optional. We all had to take part.",
+      "promptZh": "在我以前的學校，體育活動列作自由參加。我們卻人人都得參加。",
+      "starter": "At",
+      "answer": "At my old school, sport was optional in name only. We all had to take part.",
+      "answerZh": "在我以前的學校，體育活動只是名義上可以自由參加。我們人人都得參加。",
+      "highlight": "At my old school, sport was optional in name only. We all had to take part.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss464-q47",
+      "number": 47,
+      "prompt": "Did the teacher who took us to Kyoto have the title of guide without doing the job?",
+      "promptZh": "帶我們去京都的老師是否有導遊之名，卻沒有做導遊的工作？",
+      "starter": "Was",
+      "answer": "Was the teacher who took us to Kyoto the guide in name only?",
+      "answerZh": "帶我們去京都的老師是否只是名義上的導遊？",
+      "highlight": "Was the teacher who took us to Kyoto the guide in name only?",
+      "acceptedAnswers": [
+        "Was the teacher that took us to Kyoto the guide in name only?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss464-q48",
+      "number": 48,
+      "prompt": "Officially the tour we booked for Sunday is private, but strangers will join us.",
+      "promptZh": "我們預訂的星期日旅行團名義上是私人團，卻會有陌生人加入。",
+      "starter": "The",
+      "answer": "The tour we booked for Sunday is private in name only. Strangers will join us.",
+      "answerZh": "我們預訂的星期日旅行團只是名義上的私人團。會有陌生人加入。",
+      "highlight": "The tour we booked for Sunday is private in name only. Strangers will join us.",
+      "acceptedAnswers": [
+        "The tour that we booked for Sunday is private in name only. Strangers will join us.",
+        "The tour which we booked for Sunday is private in name only. Strangers will join us."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss464-q49",
+      "number": 49,
+      "prompt": "Since the wall came down, the two music rooms have been only nominally separate.",
+      "promptZh": "自牆壁拆掉後，兩間音樂室只是名義上分開。",
+      "starter": "Since",
+      "answer": "Since the wall came down, the two music rooms have been separate in name only.",
+      "answerZh": "自牆壁拆掉後，兩間音樂室只是名義上互相分隔。",
+      "highlight": "Since the wall came down, the two music rooms have been separate in name only.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss464-q50",
+      "number": 50,
+      "prompt": "Our meeting about the new library was meant to be a discussion, but nobody could speak except the chairman.",
+      "promptZh": "我們就新圖書館舉行的會議原本是場討論，結果只有主席能發言。",
+      "starter": "Our",
+      "answer": "Our meeting about the new library was a discussion in name only. Nobody could speak except the chairman.",
+      "answerZh": "我們就新圖書館舉行的討論會有名無實。除了主席，其他人都不能發言。",
+      "highlight": "Our meeting about the new library was a discussion in name only. Nobody could speak except the chairman.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Subject + be + noun phrase / adjective + in name only.",
+  "example": "The committee is independent in name only.",
+  "exampleZh": "這個委員會只是名義上獨立。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss464.pdf",
+    "briefPage": 119,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "dd322c89b82a0817a1c3db8485f32db42b3cfb334fe879958a1e1afd5c4881e1",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss464.22edc9c3fe09e19a79ac64f3c2c1c2a2.bin",
+    "bytes": 3331584,
+    "sha256": "22edc9c3fe09e19a79ac64f3c2c1c2a212274ea87c27cbe7bd8fa372a2af0e30",
+    "ranges": {
+      "ss464-example-01": [
+        0,
+        26304,
+        "5033b35c85d11bafd2753ecc498cdf0f67a4480a03fe5cd270e774ebdd0b1e16"
+      ],
+      "ss464-example-02": [
+        26304,
+        40512,
+        "17d29a2cf2de231c52080ecc73d87f31eff1d47cb4b909cf8ab9906ca665ae64"
+      ],
+      "ss464-q01:prompt": [
+        66816,
+        31680,
+        "4a2b6b9679fdff0bdcaf1b5e06431446ec02c5a0d92dbb30c1f884600fe41afa"
+      ],
+      "ss464-q01:answer": [
+        98496,
+        20352,
+        "03af499292eccee4b167e1d2a0dc3044693b7ba51e00d683c0403d748aeeea86"
+      ],
+      "ss464-q02:prompt": [
+        118848,
+        19968,
+        "bad455ba1270c630b954d1c57246701d04d7ac34025f80b04e7185b34157b3fd"
+      ],
+      "ss464-q02:answer": [
+        138816,
+        19584,
+        "24687e19ce5fe39d5bba648ebf252a078d4495f978968b5b9a9727a731e6f1bd"
+      ],
+      "ss464-q03:prompt": [
+        158400,
+        29184,
+        "2cbcc565a61182727da0e9b5ebba794d1061b8843efe0a26b91c1298b55db5df"
+      ],
+      "ss464-q03:answer": [
+        187584,
+        21312,
+        "ef5d0fa1885d1ede07c4f3e27bac70a8d5c76d402a4a791670ff47cec38c4e8f"
+      ],
+      "ss464-q04:prompt": [
+        208896,
+        26688,
+        "062eb01c2f6173f2fe3b4d5190b1e27ba141a0cf9f1fb9c2a6c2507d0b18b2ba"
+      ],
+      "ss464-q04:answer": [
+        235584,
+        21888,
+        "52e48fb2878a0132066d32b9be0ef8571ff80498ee5fd5152abc95ba37289d35"
+      ],
+      "ss464-q05:prompt": [
+        257472,
+        27840,
+        "7425813874d66afb7ad07d6efa8fb1618583aec77e3fd3a1fc146f2464639883"
+      ],
+      "ss464-q05:answer": [
+        285312,
+        20544,
+        "ede9905a23915dc58d0d01c8b2945e89a1bcadaaf037b2115046724fa825399c"
+      ],
+      "ss464-q06:prompt": [
+        305856,
+        27456,
+        "859a6d3de44c8128bb3d2e44be1be8007ee4f0db344a7a4686c0642c83cb433e"
+      ],
+      "ss464-q06:answer": [
+        333312,
+        22080,
+        "b70ee65335460dc64b013fb69a98a9db770c1499a44320b9a5f154938f353513"
+      ],
+      "ss464-q07:prompt": [
+        355392,
+        33216,
+        "150bbef04319759a1b168961adf7335980ccbeb11419129002457ad64f6add09"
+      ],
+      "ss464-q07:answer": [
+        388608,
+        19776,
+        "fbd422bb4e20ea108ec477d187a2c605db1dfeb05eae918823d8947a5ca6d694"
+      ],
+      "ss464-q08:prompt": [
+        408384,
+        23808,
+        "59a45644a982c9b729e362af2a3608b4a57cf9d511971477bcb91e8f30f160c1"
+      ],
+      "ss464-q08:answer": [
+        432192,
+        25344,
+        "053175182abbcf6850669b825fcc0dd7cd80f153d3065636690a61ba5c56a064"
+      ],
+      "ss464-q09:prompt": [
+        457536,
+        28416,
+        "66b646a57472383a299f84eeb7d5f942a03aefaaa20c7a6f2cbd926b1dfcea1f"
+      ],
+      "ss464-q09:answer": [
+        485952,
+        22272,
+        "3474efbf31bfabd093bb8aa65c54520706157c15ac8349399346790e27a17f25"
+      ],
+      "ss464-q10:prompt": [
+        508224,
+        34560,
+        "7ae4adfe5b8cdb6ff819c1ca22f6cccd5af82aedaeb6c9c855be5be9796e5054"
+      ],
+      "ss464-q10:answer": [
+        542784,
+        23808,
+        "557de3ffcc70a9a6da2365fca8381b9dcaeca2a7280a67e97f0b46d2da595c55"
+      ],
+      "ss464-q11:prompt": [
+        566592,
+        33792,
+        "068b3b0a4371840858d0d8b0dce4c5f329ae65ebbc6fedac192ecaeb19e48978"
+      ],
+      "ss464-q11:answer": [
+        600384,
+        24000,
+        "5c6ed8d490c3ea162d2bab4638a92610b89ccd68815718a3460b4a7adbc7e615"
+      ],
+      "ss464-q12:prompt": [
+        624384,
+        39936,
+        "220038c5f2cba05292433a5fb23e611646374858d7c97165df251ccffe2eaae1"
+      ],
+      "ss464-q12:answer": [
+        664320,
+        26496,
+        "b088e8ab9cf95012fc542d5ec3dc8062972fdfc35e9c52063ec9f124ece9cbeb"
+      ],
+      "ss464-q13:prompt": [
+        690816,
+        33792,
+        "b0c162969e27e860b9b00012529b931fbfa92d6dcc9bd128e10aa73b1060272b"
+      ],
+      "ss464-q13:answer": [
+        724608,
+        24192,
+        "971b12d2d2b2db46808770f2673dbf9035a2a575f6afdcff2dfc60970f8b033e"
+      ],
+      "ss464-q14:prompt": [
+        748800,
+        35712,
+        "6f1a6b8db76b5935b56b58a209510362dac5956007768e75b15cc0417b248581"
+      ],
+      "ss464-q14:answer": [
+        784512,
+        25920,
+        "77ef2a40994c5ae5db769c0347f0b9df03ef20dcdc91bdceb092f489dafae7bf"
+      ],
+      "ss464-q15:prompt": [
+        810432,
+        39168,
+        "c0119f5627278b459d55b9174e5e6a20135e053789e59f663f508a9db21bcbcb"
+      ],
+      "ss464-q15:answer": [
+        849600,
+        23232,
+        "7a00cf78d068d8637061a07823b008bf56b061103719116ff41ab218da368e6f"
+      ],
+      "ss464-q16:prompt": [
+        872832,
+        38208,
+        "9ff104a874c6d43e6e438ab4f53e93cd6b73ca354ec258583b49cb58b24022be"
+      ],
+      "ss464-q16:answer": [
+        911040,
+        25152,
+        "ac3179087d9b0d6e59cd6b00879381f8db7bfd582ffeeafd303b0cfa07218c32"
+      ],
+      "ss464-q17:prompt": [
+        936192,
+        27840,
+        "838039b2bc21633c181f2367b23f586f31f5aa04c77f2985aa39c15cca6176c4"
+      ],
+      "ss464-q17:answer": [
+        964032,
+        27456,
+        "9273143db4e0dff78475e989bc96ad4bcdbf2ca60cb742ca879413146fe2c719"
+      ],
+      "ss464-q18:prompt": [
+        991488,
+        43200,
+        "f5c7712d54c3d19f6b7a9ff40a1696bb5afcf25ed01ba1df02446ff8a798ba4c"
+      ],
+      "ss464-q18:answer": [
+        1034688,
+        22080,
+        "e8ae9606f5737074a3aa48b303debe40805ad8fc711fd504a4e4eed505393cf8"
+      ],
+      "ss464-q19:prompt": [
+        1056768,
+        39552,
+        "c29f55ec355a2a4db5a03f55aa9e2d10566f18e6030554d3a1ab5094cea73f17"
+      ],
+      "ss464-q19:answer": [
+        1096320,
+        26688,
+        "31ea6c121b266d00c08e734d808d13c803cb4f144f0e80aa8d7435d34bd7f92e"
+      ],
+      "ss464-q20:prompt": [
+        1123008,
+        35136,
+        "2302b14e02129f794bf359580dff271414eee8088bda42823540b8c57a3b7fda"
+      ],
+      "ss464-q20:answer": [
+        1158144,
+        23616,
+        "bd4a0e20f747539e45ff3af91e380da371faf2a49ce0bde4e5c9b87555eb6312"
+      ],
+      "ss464-q21:prompt": [
+        1181760,
+        27264,
+        "e68a056b993f2e275e26152b9388af43cbb547c684ad0c9724bf536083443a5c"
+      ],
+      "ss464-q21:answer": [
+        1209024,
+        29760,
+        "cc63086b6b875e237d6aeffa961e30762f74c6ed56adc2d59edf7fec854dc97c"
+      ],
+      "ss464-q22:prompt": [
+        1238784,
+        39360,
+        "8cd7faa5d672ac9f1dda4fb14165f8e8ecdb443872b5ede1b428845665d10a18"
+      ],
+      "ss464-q22:answer": [
+        1278144,
+        26496,
+        "fb37e7e618097ac4c51ad56de4b6ad766160234a0dd0c21f6c7ddeeae3025f22"
+      ],
+      "ss464-q23:prompt": [
+        1304640,
+        29952,
+        "e59e890284a3c35ce2ddea3eceac892dd1800a151927a96cc2957c19ba22ed74"
+      ],
+      "ss464-q23:answer": [
+        1334592,
+        28224,
+        "9828b02f3ad5d57eeb0e9f38f98120b4c186d99d66e1ec55d35c7a919513e880"
+      ],
+      "ss464-q24:prompt": [
+        1362816,
+        29184,
+        "69e9803f720cd811d980fc82003757387a84974946cdbc7b96f61b7719bae5ef"
+      ],
+      "ss464-q24:answer": [
+        1392000,
+        32448,
+        "1ac7204fb3950b65f59399e590875346ebad78ad6ffc35581457835bda88bd5b"
+      ],
+      "ss464-q25:prompt": [
+        1424448,
+        40128,
+        "ac4be100fb3bcfd0c2c220d2f3807330f486005911ce7b99e8153b27365ae26b"
+      ],
+      "ss464-q25:answer": [
+        1464576,
+        30144,
+        "aa03ae4f78e0b4c40d8695181be3a9d57d5bd1156df126785ef4b0eab122a8e9"
+      ],
+      "ss464-q26:prompt": [
+        1494720,
+        29376,
+        "007dd6df897e95063b65b739659f98da5af43cf292dacce3cea338d8f363a168"
+      ],
+      "ss464-q26:answer": [
+        1524096,
+        22464,
+        "e1d3f48895d25533a87340873d483030ace3cf4862e0f758706fc352458a3a4d"
+      ],
+      "ss464-q27:prompt": [
+        1546560,
+        36480,
+        "132d2a7a939341407177447f776e8121aa7f9eb7dbbd6ce26971563e75586a76"
+      ],
+      "ss464-q27:answer": [
+        1583040,
+        29760,
+        "35dd166e2df2e94f5ddbe88d05bc0d571933751be68d5c7c9bf2c4d3de2f826e"
+      ],
+      "ss464-q28:prompt": [
+        1612800,
+        34176,
+        "072730b4abd494aa21954677f91de8c06261daefabd94a5eadc6aee7a6924586"
+      ],
+      "ss464-q28:answer": [
+        1646976,
+        23232,
+        "72f92a56c205dda9e108b3fdc5f1e5e3ce98873cfa55e9ef57ecd5a61cb69787"
+      ],
+      "ss464-q29:prompt": [
+        1670208,
+        36480,
+        "fab45d0e4de7f64424b528367d0bd137581d3817ded70d267838f410f62b43cb"
+      ],
+      "ss464-q29:answer": [
+        1706688,
+        30528,
+        "e95f33b88e5d62efbff284340162da63c4d7da72dad97f44f2eadce410888876"
+      ],
+      "ss464-q30:prompt": [
+        1737216,
+        38592,
+        "2085220f25ccf26decaf634ebfd50fb703a34a2b8146debd535435e46ef1e19d"
+      ],
+      "ss464-q30:answer": [
+        1775808,
+        37440,
+        "4936a106781eff7e14cf263cf253735521d73ad56c3bbf2e5d465a52df0b74d7"
+      ],
+      "ss464-q31:prompt": [
+        1813248,
+        37248,
+        "e03fbe9ca6456b0ce9ff364bccf1031b6e5e9e6c038f0f7578cf02aed0526df9"
+      ],
+      "ss464-q31:answer": [
+        1850496,
+        27456,
+        "38e0a384870a7d9ec18150da6095a4b8046e5dad04c72fa1aa99393a05471a02"
+      ],
+      "ss464-q32:prompt": [
+        1877952,
+        39936,
+        "1e35fd28afc3d929aec2d68bd10a1ee65fe651822ca0f3e7f70b9c8a3d4f7287"
+      ],
+      "ss464-q32:answer": [
+        1917888,
+        27456,
+        "11ff2b05350f0ea0e67bba0de82d955b664bf755d1674a5480ef5c40651cfdaa"
+      ],
+      "ss464-q33:prompt": [
+        1945344,
+        35904,
+        "f8ccbb9cdfddc38decb6b3c33cdc97936e110d0cb44897a2862e960f0c69e097"
+      ],
+      "ss464-q33:answer": [
+        1981248,
+        37824,
+        "eeaa9f808a5bbbbfa3b7ec78f79f8c783d5defb67783bb140e98dfde40c64d37"
+      ],
+      "ss464-q34:prompt": [
+        2019072,
+        33984,
+        "df8a2e151eec3c06c08882080e41fa984510a8d7c6dddafe179b6b91016d6d71"
+      ],
+      "ss464-q34:answer": [
+        2053056,
+        31296,
+        "07b1b5bdc09517e0fabc0a0ca81988888dc25af7f27f67c5d525d014900bb0fb"
+      ],
+      "ss464-q35:prompt": [
+        2084352,
+        31680,
+        "9556f4d1b30ddd48cd1f63c3c65030812bf7c8be0b462d0ac728bd1a10d82ebf"
+      ],
+      "ss464-q35:answer": [
+        2116032,
+        23808,
+        "a4a0b3a4166d0b3aaedafa03f79a840c348378bcfa046b5c563aeca6a503d268"
+      ],
+      "ss464-q36:prompt": [
+        2139840,
+        38976,
+        "afae205a4aa5e6e322d10d3f171141b8022aa31c13984d45a16f04ca1734d54f"
+      ],
+      "ss464-q36:answer": [
+        2178816,
+        29952,
+        "776259ba2508acf12d1b6dd6471a8cf1f9c686750764e5f89cd2c3ceef4dda73"
+      ],
+      "ss464-q37:prompt": [
+        2208768,
+        48384,
+        "ef41f474b62bc3a0d740655f8b76039bd6bb535af6a3cf7809f5174378e6286c"
+      ],
+      "ss464-q37:answer": [
+        2257152,
+        29568,
+        "ac1cb76e900f01b01a4b05656fe268ba65a5f3aa905e873ff9d6b612d1822bad"
+      ],
+      "ss464-q38:prompt": [
+        2286720,
+        35712,
+        "3fdf93877065eacdc42298f6d79136fe8d01340acd2ca4983f0995592e629c72"
+      ],
+      "ss464-q38:answer": [
+        2322432,
+        38976,
+        "41e5bace5b6d41d8ced3d914d7614c9ff1dd17f28ba1f65857327f20bb7283e4"
+      ],
+      "ss464-q39:prompt": [
+        2361408,
+        39360,
+        "7ab967ca5d724aa74d0b36fda3ce93eb69e4a52095999509f70a81595f5ff41f"
+      ],
+      "ss464-q39:answer": [
+        2400768,
+        30912,
+        "78968e5dd3836ab372697bfa13d6ade8cf2b2dff54bc64694cdb59d674b4dd06"
+      ],
+      "ss464-q40:prompt": [
+        2431680,
+        36288,
+        "ae5bae554e670e9f31f186433611472e355b87ede99875581c6ae1ebf77d3ba5"
+      ],
+      "ss464-q40:answer": [
+        2467968,
+        37056,
+        "b2b66a6723e1cb5d79a27a7a1166f3983ee745758f5725707bbbd301aafa2159"
+      ],
+      "ss464-q41:prompt": [
+        2505024,
+        47808,
+        "69a0555cd4ed80da26ff5bbc41ba10ff2e5eab89878451c5fea279c82986e021"
+      ],
+      "ss464-q41:answer": [
+        2552832,
+        49344,
+        "9d89f5073f55f5698140964adae7bdbfd98d37e20f330f7e2ce55a9bdba7bc4d"
+      ],
+      "ss464-q42:prompt": [
+        2602176,
+        49728,
+        "4f1da21b2e49b6de90e75a973705c830cd72a3fe606439081ba70b3e56500ee4"
+      ],
+      "ss464-q42:answer": [
+        2651904,
+        33984,
+        "b195d098693c270fb9010e9eb2b123d21b81ab021dd2db031430131be157ec78"
+      ],
+      "ss464-q43:prompt": [
+        2685888,
+        38976,
+        "8a0cc74a9136bc1518ac51c5f743d69a68747e3a625599647c00293bd3aa5aa1"
+      ],
+      "ss464-q43:answer": [
+        2724864,
+        36480,
+        "9e49162529611be724416b0c8bcf3c2831258d55d5dcff9b8774f74589167daf"
+      ],
+      "ss464-q44:prompt": [
+        2761344,
+        38784,
+        "564d29119bfb16bbfa7500876bb5b0c05e415139174e7014ae9c9e74abbe7b3f"
+      ],
+      "ss464-q44:answer": [
+        2800128,
+        30144,
+        "73aa81c160e62d1e0371398b6ce7e5c9e48f577e50df94afead000b58c4d8a7d"
+      ],
+      "ss464-q45:prompt": [
+        2830272,
+        44352,
+        "6b50c78c7fdf0290a1971ee9fe8cb7fbae0ee4d6d2fcfab01d26996efa5e4015"
+      ],
+      "ss464-q45:answer": [
+        2874624,
+        33792,
+        "2a86370438e01c472c638b5021675b115fe7ad401609d4d20e3c4809a65ebd9b"
+      ],
+      "ss464-q46:prompt": [
+        2908416,
+        40128,
+        "29b34e22c2cc215cbfb30d19298e4810afb60a8d128c563fe718effadd53bbce"
+      ],
+      "ss464-q46:answer": [
+        2948544,
+        42240,
+        "11da59dfe7ea0d47fc636fd0f7ea3bc831fbc0e020829d67ab8900a716d64d24"
+      ],
+      "ss464-q47:prompt": [
+        2990784,
+        44352,
+        "dae4c37658c03e647493c11c17ae8278e1bb4a1190567dc9a2b747ebf172ceb2"
+      ],
+      "ss464-q47:answer": [
+        3035136,
+        32256,
+        "38f56126d87a8f56ca3ae73558cf9466bca8ed3f40a172864387f9b3bb0ca406"
+      ],
+      "ss464-q48:prompt": [
+        3067392,
+        42048,
+        "90c592c0e4611e656f5efaf9788e772da633d741a9a2f044e98cace144e50939"
+      ],
+      "ss464-q48:answer": [
+        3109440,
+        43200,
+        "d89d4c35100bb582bb48374a94f6ec8c28eb22afece86c207fcc3eaf591a5337"
+      ],
+      "ss464-q49:prompt": [
+        3152640,
+        38976,
+        "adff311dcccde63c20a2804022d86b29513203ce84fe56abc1e1ccfe0e38a18a"
+      ],
+      "ss464-q49:answer": [
+        3191616,
+        37440,
+        "0b0e8f190370f4b414c20ca3f0bea9baf8f3f30f70a606259c2d4816d472ab4b"
+      ],
+      "ss464-q50:prompt": [
+        3229056,
+        51264,
+        "084a17a107c25025a51f11e86cdfdfaebe50d924bae13fc21914607257fb3491"
+      ],
+      "ss464-q50:answer": [
+        3280320,
+        51264,
+        "b51d55cf0f9322a28e393f830e4ba8fd1dfa04d91853642c0365c34e3bb62119"
+      ]
+    }
+  }
+}

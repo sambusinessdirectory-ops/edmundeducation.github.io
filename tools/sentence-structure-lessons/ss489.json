@@ -1,0 +1,1801 @@
+{
+  "id": "ss489",
+  "order": 489,
+  "slug": "looking-back-personal-reflection",
+  "title": "「Looking back」引出個人回憶和反思",
+  "titleZh": "「Looking back」引出個人回憶和反思",
+  "titleEn": "Introducing a personal reflection with “Looking back”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss489-formula-01",
+      "formula": "Looking back, + subject + verb + other information.",
+      "labelEn": "A general reflection",
+      "labelZh": "泛指往事"
+    },
+    {
+      "id": "ss489-formula-02",
+      "formula": "Looking back on + noun phrase, + subject + verb + other information.",
+      "labelEn": "A specific period or event",
+      "labelZh": "回想某段時期或某件事"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss489-example-01",
+      "en": "Looking back, I realise that I was far too impatient.",
+      "zh": "現在回想起來，我才明白自己當時實在太沒耐性。",
+      "highlight": "Looking back, I realise"
+    },
+    {
+      "id": "ss489-example-02",
+      "en": "Looking back on her first term, May remembers how much her classmates helped her.",
+      "zh": "回想第一個學期，美儀還記得同學們給了她多少幫助。",
+      "highlight": "Looking back on her first term, May remembers"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss489-benefit-01",
+      "zh": "寫個人反思時，可以在同一句裏分清兩個時間。第一個例句中的 realise 是現在才有的體會，was 則描寫自己當時的表現。",
+      "en": "You can bring two points in time into a personal reflection. In the first example, “realise” introduces a present insight and “was” describes the writer’s behaviour at the time.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss489-benefit-02",
+      "zh": "用「Looking back on her first term」開首，讀者在看到美儀的回憶之前，已知道她回想的是哪段日子。寫有關不同學年的文章時，這樣便能清楚轉換時間。",
+      "en": "“Looking back on her first term” identifies the period before readers hear what May remembers. It helps you move between periods in an account of several school years.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss489-benefit-03",
+      "zh": "把「When we look back, we …」改成「Looking back, we …」，可以省去第一個 we。只要逗號後的主語保持不變，讀者仍能清楚知道是誰在回想。",
+      "en": "Changing “When we look back, we …” to “Looking back, we …” removes the first “we”. Readers can still identify the people reflecting from the subject after the comma.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss489-rule-01",
+      "zh": "這裏的 look back 是回想往事，並非轉身向後看。用 Looking back 開首，再加逗號和完整主句。若題目指明回想的時期或事件，請用 on 接上名詞詞組。",
+      "en": "Here “look back” means to think about the past. Start with “Looking back”, a comma and a full clause. Use “on” before a named period or event.",
+      "examples": [
+        "Looking back on the concert, I remember the silence before the first song."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss489-rule-02",
+      "zh": "回想往事的人必須跟逗號後的主語一致。想說自己覺得旅程太短，應在逗號後寫 I，不能用 the trip 作回想的人。",
+      "en": "The person looking back must be the subject after the comma. If you thought a trip was too short, start the main clause with “I”. The trip itself cannot do the reflecting.",
+      "examples": [
+        "Looking back, I think the trip was too short."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss489-rule-03",
+      "zh": "若原句先寫人名，主句再用代名詞指同一個人，合併時要把人名移到逗號後。表示那個人的物件或經歷時，仍用 his、her 或 their。",
+      "en": "If a name appears in the opening clause and a pronoun in the main clause refers to that person, put the name after the comma. Keep “his”, “her” or “their” for that person’s belongings or experiences.",
+      "examples": [
+        "When Ben thinks back on his training, he smiles.",
+        "Looking back on his training, Ben smiles."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss489-rule-04",
+      "zh": "原句若把回想的動作放在後面，就把這一部分移到句首。逗號後保留主句原來的時態，回憶中的事情也要保留原來的發生時間。",
+      "en": "Move a final reference to reflecting to the front. Keep the tense of the main clause and the time of the event being remembered.",
+      "examples": [
+        "We laughed when we thought back on our first attempt.",
+        "Looking back on our first attempt, we laughed."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss489-rule-05",
+      "zh": "若原句用 it 或 the past 泛指往事，本課只寫 Looking back。若原句具體提及「the storm」等事件，就用「Looking back on the storm」。",
+      "en": "For a general reference to “it” or “the past”, use just “Looking back” in this exercise. For a specific event such as “the storm”, use “Looking back on the storm”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss489-rule-06",
+      "zh": "若主句是問句，請保留問句語序。若題目有兩句，而第一句只交代某人回想往事，把第一句縮成句首片語，第二句保留為主句。若第一句以「Think back」開首，這是請聽者回想，省略了的主語是 you。",
+      "en": "Keep question order if the main clause is a question. When the first of two sentences simply names the person reflecting and what they reflect on, shorten it to the opening phrase and keep the second as the main clause. An instruction beginning with “Think back” asks the listener to reflect. Its unspoken subject is “you”.",
+      "examples": [
+        "When you think back, what do you miss most?",
+        "Looking back, what do you miss most?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss489-rule-07",
+      "zh": "用「In retrospect」可以直接評論往事。用「Looking back」時，則要清楚寫出回顧的人，例如「Looking back, we realise …」。",
+      "en": "“In retrospect” can introduce a direct assessment of the past. With “Looking back”, identify the person reflecting, as in “Looking back, we realise …”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「Looking back」開首，把每題改寫成一句。若有具體時期或事件，用 on 接上原有名詞詞組。若原句只用 it 或 the past 泛指往事，則省去這部分。",
+      "把回想往事的人作主句主語，原有的人名要保留。保留主句的時態、肯定或否定意思和問句形式。如有兩句，把回想的部分縮成句首片語。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Start each rewrite with “Looking back”. For a specific period or event, use “on” and keep the noun phrase. Omit a general reference to “it” or “the past”.",
+      "Use the person reflecting as the subject of the main clause. Keep any name given. Retain the tense, positive or negative meaning and question form of that clause. For two sentences, reduce the reflection to the opening phrase.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss489-q01",
+      "number": 1,
+      "prompt": "When I think back, I smile.",
+      "promptZh": "每當我回想起來，便會微笑。",
+      "starter": "Looking",
+      "answer": "Looking back, I smile.",
+      "answerZh": "回想起來，我會微笑。",
+      "highlight": "Looking back, I smile.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q02",
+      "number": 2,
+      "prompt": "We laugh when we think back.",
+      "promptZh": "我們回想起來會笑。",
+      "starter": "Looking",
+      "answer": "Looking back, we laugh.",
+      "answerZh": "回想起來，我們會笑。",
+      "highlight": "Looking back, we laugh.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q03",
+      "number": 3,
+      "prompt": "As I reflect on the past, I feel proud.",
+      "promptZh": "當我回顧過去時，我感到自豪。",
+      "starter": "Looking",
+      "answer": "Looking back, I feel proud.",
+      "answerZh": "回想起來，我感到自豪。",
+      "highlight": "Looking back, I feel proud.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q04",
+      "number": 4,
+      "prompt": "Sue thinks back. She smiles.",
+      "promptZh": "蘇回想往事。她笑了。",
+      "starter": "Looking",
+      "answer": "Looking back, Sue smiles.",
+      "answerZh": "回想起來，蘇笑了。",
+      "highlight": "Looking back, Sue smiles.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q05",
+      "number": 5,
+      "prompt": "When he thinks back, he feels lucky.",
+      "promptZh": "他回想起來時，覺得自己很幸運。",
+      "starter": "Looking",
+      "answer": "Looking back, he feels lucky.",
+      "answerZh": "回想起來，他覺得自己很幸運。",
+      "highlight": "Looking back, he feels lucky.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q06",
+      "number": 6,
+      "prompt": "I miss school when I think back.",
+      "promptZh": "我每當回想起來便很懷念校園生活。",
+      "starter": "Looking",
+      "answer": "Looking back, I miss school.",
+      "answerZh": "回想起來，我很懷念校園生活。",
+      "highlight": "Looking back, I miss school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q07",
+      "number": 7,
+      "prompt": "As we reflect on the past, we see our mistakes.",
+      "promptZh": "我們回顧過去時，看出自己的錯誤。",
+      "starter": "Looking",
+      "answer": "Looking back, we see our mistakes.",
+      "answerZh": "回想起來，我們看出自己的錯誤。",
+      "highlight": "Looking back, we see our mistakes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q08",
+      "number": 8,
+      "prompt": "Dan thought back. He laughed.",
+      "promptZh": "丹回想往事。他笑了。",
+      "starter": "Looking",
+      "answer": "Looking back, Dan laughed.",
+      "answerZh": "回想起來，丹笑了。",
+      "highlight": "Looking back, Dan laughed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q09",
+      "number": 9,
+      "prompt": "When I think back on it, I remember the noise.",
+      "promptZh": "每當我回想那件事，便記得那些嘈雜聲。",
+      "starter": "Looking",
+      "answer": "Looking back, I remember the noise.",
+      "answerZh": "回想起來，我還記得那些嘈雜聲。",
+      "highlight": "Looking back, I remember the noise.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q10",
+      "number": 10,
+      "prompt": "As we think about the past, we feel grateful.",
+      "promptZh": "當我們想起往事，便心存感激。",
+      "starter": "Looking",
+      "answer": "Looking back, we feel grateful.",
+      "answerZh": "回想起來，我們心存感激。",
+      "highlight": "Looking back, we feel grateful.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q11",
+      "number": 11,
+      "prompt": "When I think back on my childhood, I miss my cousins.",
+      "promptZh": "當我回想童年時，我很掛念表親。",
+      "starter": "Looking",
+      "answer": "Looking back on my childhood, I miss my cousins.",
+      "answerZh": "回想童年，我很掛念表親。",
+      "highlight": "Looking back on my childhood, I miss my cousins.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q12",
+      "number": 12,
+      "prompt": "She laughed when she thought back on the race.",
+      "promptZh": "她想起那場比賽時笑了。",
+      "starter": "Looking",
+      "answer": "Looking back on the race, she laughed.",
+      "answerZh": "回想那場比賽，她笑了。",
+      "highlight": "Looking back on the race, she laughed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q13",
+      "number": 13,
+      "prompt": "When you think back, do you miss your classmates?",
+      "promptZh": "當你回想起來，你掛念同學嗎？",
+      "starter": "Looking",
+      "answer": "Looking back, do you miss your classmates?",
+      "answerZh": "回想起來，你掛念同學嗎？",
+      "highlight": "Looking back, do you miss your classmates?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss489-q14",
+      "number": 14,
+      "prompt": "Kit thought back on the trip. He felt proud.",
+      "promptZh": "阿傑回想那次旅行。他感到自豪。",
+      "starter": "Looking",
+      "answer": "Looking back on the trip, Kit felt proud.",
+      "answerZh": "回想那次旅行，阿傑感到自豪。",
+      "highlight": "Looking back on the trip, Kit felt proud.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q15",
+      "number": 15,
+      "prompt": "As I reflect on the past, I think I was lucky.",
+      "promptZh": "回顧過去，我覺得自己當時很幸運。",
+      "starter": "Looking",
+      "answer": "Looking back, I think I was lucky.",
+      "answerZh": "回想起來，我覺得自己當時很幸運。",
+      "highlight": "Looking back, I think I was lucky.",
+      "acceptedAnswers": [
+        "Looking back, I think that I was lucky."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q16",
+      "number": 16,
+      "prompt": "We remember the heat as we reflect on that summer.",
+      "promptZh": "我們回顧那年夏天時，還記得當時的酷熱。",
+      "starter": "Looking",
+      "answer": "Looking back on that summer, we remember the heat.",
+      "answerZh": "回想那年夏天，我們還記得當時的酷熱。",
+      "highlight": "Looking back on that summer, we remember the heat.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q17",
+      "number": 17,
+      "prompt": "When he thinks back on his first job, he smiles.",
+      "promptZh": "他想起第一份工作時，便露出笑容。",
+      "starter": "Looking",
+      "answer": "Looking back on his first job, he smiles.",
+      "answerZh": "回想第一份工作，他露出笑容。",
+      "highlight": "Looking back on his first job, he smiles.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q18",
+      "number": 18,
+      "prompt": "What do you remember when you think back on the holiday?",
+      "promptZh": "當你回想那次假期時，你記得甚麼？",
+      "starter": "Looking",
+      "answer": "Looking back on the holiday, what do you remember?",
+      "answerZh": "回想那次假期，你記得甚麼？",
+      "highlight": "Looking back on the holiday, what do you remember?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q19",
+      "number": 19,
+      "prompt": "They thought back on the show. They felt relieved.",
+      "promptZh": "他們回想那場演出。他們鬆了一口氣。",
+      "starter": "Looking",
+      "answer": "Looking back on the show, they felt relieved.",
+      "answerZh": "回想那場演出，他們鬆了一口氣。",
+      "highlight": "Looking back on the show, they felt relieved.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q20",
+      "number": 20,
+      "prompt": "As we reflect on the past, we realise we were wrong.",
+      "promptZh": "回顧過去，我們明白自己當時錯了。",
+      "starter": "Looking",
+      "answer": "Looking back, we realise we were wrong.",
+      "answerZh": "回想起來，我們明白自己當時錯了。",
+      "highlight": "Looking back, we realise we were wrong.",
+      "acceptedAnswers": [
+        "Looking back, we realise that we were wrong."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q21",
+      "number": 21,
+      "prompt": "Think back on the meeting. Do you remember the long silence?",
+      "promptZh": "請回想那次會議。你還記得那段長時間的沉默嗎？",
+      "starter": "Looking",
+      "answer": "Looking back on the meeting, do you remember the long silence?",
+      "answerZh": "回想那次會議，你還記得那段長時間的沉默嗎？",
+      "highlight": "Looking back on the meeting, do you remember the long silence?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q22",
+      "number": 22,
+      "prompt": "My parents thought back on the move. They felt relieved.",
+      "promptZh": "父母回想那次搬家。他們鬆了一口氣。",
+      "starter": "Looking",
+      "answer": "Looking back on the move, my parents felt relieved.",
+      "answerZh": "回想那次搬家，父母鬆了一口氣。",
+      "highlight": "Looking back on the move, my parents felt relieved.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q23",
+      "number": 23,
+      "prompt": "When you look back on it now, would you do anything differently?",
+      "promptZh": "現在回頭看，如果再做一次，你會有不同的做法嗎？",
+      "starter": "Looking",
+      "answer": "Looking back, would you do anything differently?",
+      "answerZh": "回想起來，如果再做一次，你會有甚麼不同的做法嗎？",
+      "highlight": "Looking back, would you do anything differently?",
+      "acceptedAnswers": [
+        "Looking back now, would you do anything differently?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q24",
+      "number": 24,
+      "prompt": "When Jo thinks back on her school days, she misses her teachers.",
+      "promptZh": "祖兒每當想起求學時期，便很掛念老師。",
+      "starter": "Looking",
+      "answer": "Looking back on her school days, Jo misses her teachers.",
+      "answerZh": "回想求學時期，祖兒很掛念老師。",
+      "highlight": "Looking back on her school days, Jo misses her teachers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q25",
+      "number": 25,
+      "prompt": "We reflect on our project and see what went wrong.",
+      "promptZh": "我們回顧專題研習，看出當時哪裏出了問題。",
+      "starter": "Looking",
+      "answer": "Looking back on our project, we see what went wrong.",
+      "answerZh": "回顧我們的專題研習，我們看出哪裏出了問題。",
+      "highlight": "Looking back on our project, we see what went wrong.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q26",
+      "number": 26,
+      "prompt": "I still hear the music when I think back on that evening.",
+      "promptZh": "我回想那個晚上時，耳邊仍然響起當時的音樂。",
+      "starter": "Looking",
+      "answer": "Looking back on that evening, I still hear the music.",
+      "answerZh": "回想那個晚上，我耳邊仍然響起當時的音樂。",
+      "highlight": "Looking back on that evening, I still hear the music.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss489-q27",
+      "number": 27,
+      "prompt": "In their reflections on the journey, the twins described their first flight.",
+      "promptZh": "這對雙胞胎回顧那趟旅程時，描述了第一次乘飛機的情景。",
+      "starter": "Looking",
+      "answer": "Looking back on the journey, the twins described their first flight.",
+      "answerZh": "回顧那趟旅程，這對雙胞胎描述了第一次乘飛機的情景。",
+      "highlight": "Looking back on the journey, the twins described their first flight.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q28",
+      "number": 28,
+      "prompt": "As she reflects on the past year, she feels less worried.",
+      "promptZh": "她回想過去一年時，沒有那麼擔心了。",
+      "starter": "Looking",
+      "answer": "Looking back on the past year, she feels less worried.",
+      "answerZh": "回顧過去一年，她沒有那麼擔心了。",
+      "highlight": "Looking back on the past year, she feels less worried.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q29",
+      "number": 29,
+      "prompt": "When you think back on the match, why do you think you lost?",
+      "promptZh": "當你回想那場比賽，你認為自己為甚麼會輸？",
+      "starter": "Looking",
+      "answer": "Looking back on the match, why do you think you lost?",
+      "answerZh": "回顧那場比賽，你認為自己為甚麼會輸？",
+      "highlight": "Looking back on the match, why do you think you lost?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q30",
+      "number": 30,
+      "prompt": "Our guide thought back on his first tour. He admitted he was nervous.",
+      "promptZh": "我們的導遊回想第一次帶團的經歷。他承認當時很緊張。",
+      "starter": "Looking",
+      "answer": "Looking back on his first tour, our guide admitted he was nervous.",
+      "answerZh": "回想第一次帶團的經歷，我們的導遊承認自己當時很緊張。",
+      "highlight": "Looking back on his first tour, our guide admitted he was nervous.",
+      "acceptedAnswers": [
+        "Looking back on his first tour, our guide admitted that he was nervous."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q31",
+      "number": 31,
+      "prompt": "I think back on the past and realise how much I learnt from my mistakes.",
+      "promptZh": "我回想往事，明白自己從錯誤中學到了多少。",
+      "starter": "Looking",
+      "answer": "Looking back, I realise how much I learnt from my mistakes.",
+      "answerZh": "回想起來，我明白自己從錯誤中學到了多少。",
+      "highlight": "Looking back, I realise how much I learnt from my mistakes.",
+      "acceptedAnswers": [
+        "Looking back, I realise how much I learned from my mistakes."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q32",
+      "number": 32,
+      "prompt": "As the children reflected on the camp, they remembered the night walk best.",
+      "promptZh": "孩子們回顧那次露營時，最記得晚上的步行活動。",
+      "starter": "Looking",
+      "answer": "Looking back on the camp, the children remembered the night walk best.",
+      "answerZh": "回想那次露營，孩子們最記得晚上的步行活動。",
+      "highlight": "Looking back on the camp, the children remembered the night walk best.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q33",
+      "number": 33,
+      "prompt": "I cannot remember a single question when I think back on my first exam.",
+      "promptZh": "我回想第一次考試時，連一道題目也記不起來。",
+      "starter": "Looking",
+      "answer": "Looking back on my first exam, I cannot remember a single question.",
+      "answerZh": "回想第一次考試，我連一道題目也記不起來。",
+      "highlight": "Looking back on my first exam, I cannot remember a single question.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q34",
+      "number": 34,
+      "prompt": "In their reflections on the season, the coaches praised the younger players.",
+      "promptZh": "幾位教練回顧那個球季時，稱讚了較年輕的球員。",
+      "starter": "Looking",
+      "answer": "Looking back on the season, the coaches praised the younger players.",
+      "answerZh": "回顧那個球季，幾位教練稱讚了較年輕的球員。",
+      "highlight": "Looking back on the season, the coaches praised the younger players.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q35",
+      "number": 35,
+      "prompt": "When we think back on our old flat, we miss the view from the kitchen.",
+      "promptZh": "每當想起以前的住所，我們便很懷念從廚房望出去的景色。",
+      "starter": "Looking",
+      "answer": "Looking back on our old flat, we miss the view from the kitchen.",
+      "answerZh": "回想以前的住所，我們很懷念從廚房望出去的景色。",
+      "highlight": "Looking back on our old flat, we miss the view from the kitchen.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q36",
+      "number": 36,
+      "prompt": "What did you find most surprising when you thought back on your first week?",
+      "promptZh": "你回想第一個星期時，甚麼令你最意外？",
+      "starter": "Looking",
+      "answer": "Looking back on your first week, what did you find most surprising?",
+      "answerZh": "回想第一個星期，甚麼令你最意外？",
+      "highlight": "Looking back on your first week, what did you find most surprising?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q37",
+      "number": 37,
+      "prompt": "When I think back on the argument, I wish I had listened to my older brother.",
+      "promptZh": "每當想起那次爭執，我都會想，要是當時聽了哥哥的話就好了。",
+      "starter": "Looking",
+      "answer": "Looking back on the argument, I wish I had listened to my older brother.",
+      "answerZh": "回想那次爭執，我真希望自己當時聽了哥哥的話。",
+      "highlight": "Looking back on the argument, I wish I had listened to my older brother.",
+      "acceptedAnswers": [
+        "Looking back on the argument, I wish that I had listened to my older brother."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q38",
+      "number": 38,
+      "prompt": "May reflects on her childhood and remembers the books her father read to her.",
+      "promptZh": "美儀回想童年，記起爸爸讀給她聽的那些書。",
+      "starter": "Looking",
+      "answer": "Looking back on her childhood, May remembers the books her father read to her.",
+      "answerZh": "回想童年，美儀還記得爸爸讀給她聽的那些書。",
+      "highlight": "Looking back on her childhood, May remembers the books her father read to her.",
+      "acceptedAnswers": [
+        "Looking back on her childhood, May remembers the books that her father read to her.",
+        "Looking back on her childhood, May remembers the books which her father read to her."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q39",
+      "number": 39,
+      "prompt": "We thought back on our stay in Tai O. We agreed that two days were not enough.",
+      "promptZh": "我們回想在大澳逗留的日子。我們都認為兩天並不足夠。",
+      "starter": "Looking",
+      "answer": "Looking back on our stay in Tai O, we agreed that two days were not enough.",
+      "answerZh": "回想在大澳逗留的日子，我們都認為兩天並不足夠。",
+      "highlight": "Looking back on our stay in Tai O, we agreed that two days were not enough.",
+      "acceptedAnswers": [
+        "Looking back on our stay in Tai O, we agreed two days were not enough.",
+        "Looking back on our stay in Tai O, we agreed that two days was not enough.",
+        "Looking back on our stay in Tai O, we agreed two days was not enough."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss489-q40",
+      "number": 40,
+      "prompt": "As the students reflected on the course, they could see how much they had improved.",
+      "promptZh": "學生回顧那個課程時，看得出自己進步了多少。",
+      "starter": "Looking",
+      "answer": "Looking back on the course, the students could see how much they had improved.",
+      "answerZh": "回顧那個課程，學生看得出自己進步了多少。",
+      "highlight": "Looking back on the course, the students could see how much they had improved.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss489-q41",
+      "number": 41,
+      "prompt": "I remember how quiet the street was when I think back on the day we moved house.",
+      "promptZh": "我回想搬家那天時，還記得街道有多寧靜。",
+      "starter": "Looking",
+      "answer": "Looking back on the day we moved house, I remember how quiet the street was.",
+      "answerZh": "回想搬家那天，我還記得街道有多寧靜。",
+      "highlight": "Looking back on the day we moved house, I remember how quiet the street was.",
+      "acceptedAnswers": [
+        "Looking back on the day when we moved house, I remember how quiet the street was.",
+        "Looking back on the day that we moved house, I remember how quiet the street was."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss489-q42",
+      "number": 42,
+      "prompt": "In their reflections on the final, the players thanked the fans who had travelled so far.",
+      "promptZh": "球員回顧決賽時，感謝了遠道而來的球迷。",
+      "starter": "Looking",
+      "answer": "Looking back on the final, the players thanked the fans who had travelled so far.",
+      "answerZh": "回顧決賽，球員感謝遠道而來的球迷。",
+      "highlight": "Looking back on the final, the players thanked the fans who had travelled so far.",
+      "acceptedAnswers": [
+        "Looking back on the final, the players thanked the fans that had travelled so far."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss489-q43",
+      "number": 43,
+      "prompt": "Think back on your time working at the hotel. Would you choose the same job again?",
+      "promptZh": "請回想你在酒店工作的日子。你會再選擇同一份工作嗎？",
+      "starter": "Looking",
+      "answer": "Looking back on your time working at the hotel, would you choose the same job again?",
+      "answerZh": "回顧你在酒店工作的日子，你會再選擇同一份工作嗎？",
+      "highlight": "Looking back on your time working at the hotel, would you choose the same job again?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss489-q44",
+      "number": 44,
+      "prompt": "Mum thought back on her first year in Hong Kong. She recalled how the neighbours helped her.",
+      "promptZh": "媽媽回想初到香港的第一年。她記起鄰居當時怎樣幫助她。",
+      "starter": "Looking",
+      "answer": "Looking back on her first year in Hong Kong, Mum recalled how the neighbours helped her.",
+      "answerZh": "回想初到香港的第一年，媽媽記起鄰居當時怎樣幫助她。",
+      "highlight": "Looking back on her first year in Hong Kong, Mum recalled how the neighbours helped her.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss489-q45",
+      "number": 45,
+      "prompt": "We look back on the fair and realise that we should have allowed more time for lunch.",
+      "promptZh": "我們回顧那次嘉年華，明白當時應該預留更多午飯時間。",
+      "starter": "Looking",
+      "answer": "Looking back on the fair, we realise that we should have allowed more time for lunch.",
+      "answerZh": "回顧那次嘉年華，我們明白當時應該預留更多午飯時間。",
+      "highlight": "Looking back on the fair, we realise that we should have allowed more time for lunch.",
+      "acceptedAnswers": [
+        "Looking back on the fair, we realise we should have allowed more time for lunch."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss489-q46",
+      "number": 46,
+      "prompt": "When I think back on the interview, I can see why I was not offered the job.",
+      "promptZh": "當我想起那次面試，我明白自己為甚麼未獲聘用。",
+      "starter": "Looking",
+      "answer": "Looking back on the interview, I can see why I was not offered the job.",
+      "answerZh": "回想那次面試，我明白自己為甚麼未獲聘用。",
+      "highlight": "Looking back on the interview, I can see why I was not offered the job.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss489-q47",
+      "number": 47,
+      "prompt": "As the teachers reflected on the past ten years, they were surprised by how much the school had changed.",
+      "promptZh": "老師們回顧過去十年時，對學校的轉變之大感到意外。",
+      "starter": "Looking",
+      "answer": "Looking back on the past ten years, the teachers were surprised by how much the school had changed.",
+      "answerZh": "回顧過去十年，老師們對學校的轉變之大感到意外。",
+      "highlight": "Looking back on the past ten years, the teachers were surprised by how much the school had changed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss489-q48",
+      "number": 48,
+      "prompt": "When you think back on everything you learnt that summer, which skill do you use most often now?",
+      "promptZh": "當你想起那年夏天學到的一切，你現在最常用哪一項技能？",
+      "starter": "Looking",
+      "answer": "Looking back on everything you learnt that summer, which skill do you use most often now?",
+      "answerZh": "回顧你那年夏天學到的一切，你現在最常用哪一項技能？",
+      "highlight": "Looking back on everything you learnt that summer, which skill do you use most often now?",
+      "acceptedAnswers": [
+        "Looking back on everything that you learnt that summer, which skill do you use most often now?",
+        "Looking back on everything you learned that summer, which skill do you use most often now?",
+        "Looking back on everything that you learned that summer, which skill do you use most often now?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss489-q49",
+      "number": 49,
+      "prompt": "In their reflections on their first concert, the musicians spoke about the mistakes that made them laugh afterwards.",
+      "promptZh": "樂手回顧首場音樂會時，談到那些事後令他們發笑的錯誤。",
+      "starter": "Looking",
+      "answer": "Looking back on their first concert, the musicians spoke about the mistakes that made them laugh afterwards.",
+      "answerZh": "回顧首場音樂會，樂手談到那些事後令他們發笑的錯誤。",
+      "highlight": "Looking back on their first concert, the musicians spoke about the mistakes that made them laugh afterwards.",
+      "acceptedAnswers": [
+        "Looking back on their first concert, the musicians spoke about the mistakes which made them laugh afterwards."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss489-q50",
+      "number": 50,
+      "prompt": "My grandparents thought back on the years they spent in the village. They said they missed the sound of the sea.",
+      "promptZh": "祖父母回想在村裏度過的歲月。他們說很懷念海浪聲。",
+      "starter": "Looking",
+      "answer": "Looking back on the years they spent in the village, my grandparents said they missed the sound of the sea.",
+      "answerZh": "回想在村裏度過的歲月，祖父母說他們很懷念海浪聲。",
+      "highlight": "Looking back on the years they spent in the village, my grandparents said they missed the sound of the sea.",
+      "acceptedAnswers": [
+        "Looking back on the years they spent in the village, my grandparents said that they missed the sound of the sea.",
+        "Looking back on the years that they spent in the village, my grandparents said they missed the sound of the sea.",
+        "Looking back on the years that they spent in the village, my grandparents said that they missed the sound of the sea.",
+        "Looking back on the years which they spent in the village, my grandparents said they missed the sound of the sea.",
+        "Looking back on the years which they spent in the village, my grandparents said that they missed the sound of the sea."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Looking back, + subject + verb + other information.",
+  "example": "Looking back, I realise that I was far too impatient.",
+  "exampleZh": "現在回想起來，我才明白自己當時實在太沒耐性。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss489.pdf",
+    "briefPage": 144,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "331b0497ed371577e4c7c4e62a7c1ebec1b86611892f186817c6c1511f1b928d",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss489.27df75532cf4e58be26ebc78679e091e.bin",
+    "bytes": 3219840,
+    "sha256": "27df75532cf4e58be26ebc78679e091ea94eaa1e9e14a8eb1b22afee3894b73c",
+    "ranges": {
+      "ss489-example-01": [
+        0,
+        31296,
+        "05ad09cf6c2c1488457e71e550784b96fefb701e2bbcad5b1a4e4d4a56fd770a"
+      ],
+      "ss489-example-02": [
+        31296,
+        38016,
+        "ca1492069d955982cb408dc771837169f89681cc7e1e7dde0d8f776cb88cc898"
+      ],
+      "ss489-q01:prompt": [
+        69312,
+        19968,
+        "18c10cd1d466b08ee47bd02af88913d61018898d4afa6aea15053b02fcc0315e"
+      ],
+      "ss489-q01:answer": [
+        89280,
+        18432,
+        "36d1308174c9467921c3b0b5dff59fd4565c4ef4375e8a668635a589d9df6c0a"
+      ],
+      "ss489-q02:prompt": [
+        107712,
+        18432,
+        "90974be8541fbf6e90a7f1c49f04e0614a50e677e0a6d3970a33fa907741304d"
+      ],
+      "ss489-q02:answer": [
+        126144,
+        17088,
+        "ee46981a5967f3448be4daa0d55206a30898280694ab7851d544e19273aad5c2"
+      ],
+      "ss489-q03:prompt": [
+        143232,
+        26112,
+        "b7f47a52a1582766e0e34628cc75cbe0e74cd0bb9be54485b73924b749a9bbd7"
+      ],
+      "ss489-q03:answer": [
+        169344,
+        19776,
+        "4662180ac73fc72471404eccc80a71207ccc73e39d8507a8f4cf039be29df49f"
+      ],
+      "ss489-q04:prompt": [
+        189120,
+        21696,
+        "430a1d3915326ac671b2cd38b216a19b85359a0fbb413e67d287242d4305027a"
+      ],
+      "ss489-q04:answer": [
+        210816,
+        19008,
+        "f5d0aef222daa0679bdb7cefe5ea3bad589880bd02f1f98d84cb5a0cf9ae0c2a"
+      ],
+      "ss489-q05:prompt": [
+        229824,
+        21312,
+        "5483808bec3fd9e8f9f2eef28ce97e8f75a2f9cd701d1829594de9c57fec96b2"
+      ],
+      "ss489-q05:answer": [
+        251136,
+        19200,
+        "f9613bea062bb56eedbc509b8b84d3541d937ef8d6e55f36b15431985ed42147"
+      ],
+      "ss489-q06:prompt": [
+        270336,
+        19776,
+        "1fcf9259d0a6e7dccf92b48bade05aac51ad6d37463463bb9e94c33af61eaf81"
+      ],
+      "ss489-q06:answer": [
+        290112,
+        18432,
+        "2f3e86916006124eb8187e65912b75092a5a585356e04e558988e1592235a6b2"
+      ],
+      "ss489-q07:prompt": [
+        308544,
+        27840,
+        "584c9cf5f8f67c83edd294d0cf377844537683b960032c619daf85649ed310c4"
+      ],
+      "ss489-q07:answer": [
+        336384,
+        20928,
+        "0fe25864329826103416231a300281c1c829af2d96c91b02970922fbb15dd04b"
+      ],
+      "ss489-q08:prompt": [
+        357312,
+        19392,
+        "31683f155c8f457c91625ff6d82c48db0b20ffdd22a9c9dcc3f78254795600a3"
+      ],
+      "ss489-q08:answer": [
+        376704,
+        18432,
+        "f771ee45372ad8ba4bfd257d7fb02efb9888ca652abff72f80f07d78a5fed9c0"
+      ],
+      "ss489-q09:prompt": [
+        395136,
+        26304,
+        "a7f7ddaf5c9d94064c48563ed6fed1eb73d5b801287daee74c22ab825c238615"
+      ],
+      "ss489-q09:answer": [
+        421440,
+        22656,
+        "3f9c04fa550071b1df441f4aa6be6a2073fdb175a83b25d55c6b2548b12821f9"
+      ],
+      "ss489-q10:prompt": [
+        444096,
+        25152,
+        "92888951e5908876b44e80cd6f51877590db7cfdda7ac058eb96c0a1a203c308"
+      ],
+      "ss489-q10:answer": [
+        469248,
+        20352,
+        "9bbb0eb0e750f4a6652ab09204daec188b99d160411b871b7519c9754abcfeaf"
+      ],
+      "ss489-q11:prompt": [
+        489600,
+        29760,
+        "455c252f4460cac5ade465b4f0fc35c19f61a7ffe471545a395b67504cd44c84"
+      ],
+      "ss489-q11:answer": [
+        519360,
+        28032,
+        "d85dc12e3da83a25183abd200433cdda5d5ddee37fc2095b31ff590c132e02fb"
+      ],
+      "ss489-q12:prompt": [
+        547392,
+        24000,
+        "deeb883a1813688a7f292673870f58195ad13b3718e2245bce8eb33ec39720d1"
+      ],
+      "ss489-q12:answer": [
+        571392,
+        21312,
+        "c26bd02fa4e1911b0b7606f559c664b40bbafb1a39d73900d6513c1006c6e431"
+      ],
+      "ss489-q13:prompt": [
+        592704,
+        24384,
+        "dd3fc62bb70a2812b76c8bf7fcff2900a42480d5a36eb1ea45fc67524c4be74f"
+      ],
+      "ss489-q13:answer": [
+        617088,
+        22848,
+        "def5741fcb3b5c7e46830698fb79d2eeb06ec284d16c617b75f646509a2d1c6d"
+      ],
+      "ss489-q14:prompt": [
+        639936,
+        26496,
+        "3c504f19477da0f36d91fbdcf73cd4155bef1fb25a5602a1ae97e4f98ab672b9"
+      ],
+      "ss489-q14:answer": [
+        666432,
+        24960,
+        "8bee5389eaff63126f467341200a8f5939ab1004acf4d062edf6dad3bec1ae76"
+      ],
+      "ss489-q15:prompt": [
+        691392,
+        28224,
+        "0ce75d78565cdf25795ba87786dc82c9d0d9ae2b2b5938ef50a31d4c646fb1b4"
+      ],
+      "ss489-q15:answer": [
+        719616,
+        21888,
+        "04c3686181e1466cb254c291c604b8cb17463ca62e4eacae2b9bf9fb2f0f8a64"
+      ],
+      "ss489-q16:prompt": [
+        741504,
+        28416,
+        "57beadf098c2034860e6267088d72e13923780683fca80dcd8bc1570daa5cd36"
+      ],
+      "ss489-q16:answer": [
+        769920,
+        26688,
+        "5373ffdd505e24ad8bb99c1e6daf2257d97dfd05607eec3201dbbe831fa859b3"
+      ],
+      "ss489-q17:prompt": [
+        796608,
+        27072,
+        "c9ea05ffa319b32a28d1805c9fe1b37755200ad5ba874212a2e64aa2226c7518"
+      ],
+      "ss489-q17:answer": [
+        823680,
+        25152,
+        "b8a8723609fe0baafc2bedb24f733a3ab463f0111bba011f9d9d1c3e781df167"
+      ],
+      "ss489-q18:prompt": [
+        848832,
+        25728,
+        "34fc1727ca8882be3f90316d7003cf31cc023907c04f632df6b0f00b7f49f246"
+      ],
+      "ss489-q18:answer": [
+        874560,
+        24576,
+        "f3ba1e97873b0f2d69a7b8d4daff6c3f3906028bb7171237223bc7cd49c5bc95"
+      ],
+      "ss489-q19:prompt": [
+        899136,
+        27456,
+        "7ef1e2947451bc54c626ef8dee9d63ba08b7d444a3edb8f9530f5e1a3e9f30ed"
+      ],
+      "ss489-q19:answer": [
+        926592,
+        25152,
+        "84e7503073c51257c97427200ceac6d770c4c85b910a91845dd8abb67336597f"
+      ],
+      "ss489-q20:prompt": [
+        951744,
+        28992,
+        "7f09b4f6ffef7ed37dd8bd35d9c66cf2a9e62055912419eb8f8ba085b83d5b66"
+      ],
+      "ss489-q20:answer": [
+        980736,
+        22080,
+        "13a7b56a9a2700d9749cde5c04d13fe4f6822a9a5e31d3319c2481f4614cf392"
+      ],
+      "ss489-q21:prompt": [
+        1002816,
+        32832,
+        "32e3b0f74970130a852c971d92bbc90cc09239c803f6bebaaae928fcdf3d9fa4"
+      ],
+      "ss489-q21:answer": [
+        1035648,
+        32256,
+        "cb9c9c5b8a51e4bdfa65fb105c7e05cfeb71df7b352647a5c9f331cb88f60fca"
+      ],
+      "ss489-q22:prompt": [
+        1067904,
+        30144,
+        "86e278083d5327ecde140c3b3f7fc1e70a40648131d427c991d7c5f1d4cc8555"
+      ],
+      "ss489-q22:answer": [
+        1098048,
+        28224,
+        "c9dac74e1e556b19c983f1c92566efdf78aca85cbd422d56f905fa8351436f53"
+      ],
+      "ss489-q23:prompt": [
+        1126272,
+        30336,
+        "7deada97a6dcf813460db4733f8a3814c4a156996d05d63509be1f44f315ccb1"
+      ],
+      "ss489-q23:answer": [
+        1156608,
+        24384,
+        "0cea97bc9087c64fd731af0d47d498d5d82e2e0b4eea7d51ec5d778e657305cb"
+      ],
+      "ss489-q24:prompt": [
+        1180992,
+        33984,
+        "ad8de4eff838faf37780d493605493eb309b316fe75c3f7b5fe9dfbef982a2e7"
+      ],
+      "ss489-q24:answer": [
+        1214976,
+        30720,
+        "069f96d5913cc9a1e4bba553a3554d1d1cb72d8181b976be938fef48477debb9"
+      ],
+      "ss489-q25:prompt": [
+        1245696,
+        28224,
+        "2f285a987568206323a66a65ebf330242d86375950d6f0da66294db5ee58d739"
+      ],
+      "ss489-q25:answer": [
+        1273920,
+        27456,
+        "28e0f9e65e8cff424fd3aeed58489144dd0179391707a39d9ca67b36a87f8fce"
+      ],
+      "ss489-q26:prompt": [
+        1301376,
+        29184,
+        "a8423419a552cd0162df213ef94d1d053b374f8578c5c2c4e3b4fe4fb3cb6cab"
+      ],
+      "ss489-q26:answer": [
+        1330560,
+        28032,
+        "1bd6e1d09c617eb4e25f3ffc5a3ebcc5897d80b36b086a57bb7030df7b067928"
+      ],
+      "ss489-q27:prompt": [
+        1358592,
+        38208,
+        "3446d0f0ff04111718900b710c8c2cfe8804834bca5ab377beabd456542c5677"
+      ],
+      "ss489-q27:answer": [
+        1396800,
+        34752,
+        "8b0e8242fa93857c740cf51dc300550cd02d4a807619107774803beeeb9f0764"
+      ],
+      "ss489-q28:prompt": [
+        1431552,
+        30336,
+        "cf5fff82b4775ad0db7713ee794149776ecab58cc5504239f3cd3ad124c3a38e"
+      ],
+      "ss489-q28:answer": [
+        1461888,
+        28224,
+        "c3123fdb8a2267602effecefe863eaad5daa5607db182b2290d14e843f61055d"
+      ],
+      "ss489-q29:prompt": [
+        1490112,
+        26880,
+        "9270b2be836a4e0181a1c353bf7cbee015330a856931f9c4736072d400ad748a"
+      ],
+      "ss489-q29:answer": [
+        1516992,
+        25152,
+        "6ac21fdc8de3db50d4c6c49e485d31503c7196a115aef60923f0566e7a8a00bf"
+      ],
+      "ss489-q30:prompt": [
+        1542144,
+        36096,
+        "5bf97b357b49bc115f5a933eb03166e83ff2ecddf1e3d88d4885248c2d618e19"
+      ],
+      "ss489-q30:answer": [
+        1578240,
+        35520,
+        "3f52d814046b1a564b738dba0978f8f061aa8ca38d1cf0fa255ef81e4482a131"
+      ],
+      "ss489-q31:prompt": [
+        1613760,
+        38208,
+        "bd33f78efaa6d61b5dd7c80c551885373b21ad8a72606c1e5a4b43c9690288cd"
+      ],
+      "ss489-q31:answer": [
+        1651968,
+        32832,
+        "de994aed1b4523a4b8421d5e1dc41841edaecd62dd833d45e66b6ec4acd88088"
+      ],
+      "ss489-q32:prompt": [
+        1684800,
+        37440,
+        "422f33fda20a107ea058bfc1d4d0ed9490785025e3cf783fad941f7eb7db078b"
+      ],
+      "ss489-q32:answer": [
+        1722240,
+        34368,
+        "c26db9635078de375a51560beb57da5821d90cb13a8dc295036ffab9c004efa5"
+      ],
+      "ss489-q33:prompt": [
+        1756608,
+        41088,
+        "33393144587ed5f30711dd24cf96a8ec020accddf9e2628c5e61bf04568b8e19"
+      ],
+      "ss489-q33:answer": [
+        1797696,
+        38784,
+        "06b5544305f8c3708d9250a7c30460fdb539c5728d3a208794b7025ef40dceac"
+      ],
+      "ss489-q34:prompt": [
+        1836480,
+        37824,
+        "0b4ae0a62968254a75893800337d0fe2baf331b57ea895bb52dc9e3745420512"
+      ],
+      "ss489-q34:answer": [
+        1874304,
+        34560,
+        "13d6c1e109e7280192ee13d702774a812d1f71d529720a3b2a392bbc454ebb6f"
+      ],
+      "ss489-q35:prompt": [
+        1908864,
+        33216,
+        "97669a95dc2d0a7f7d053a927c9ed734e5e73a8126327eb4be4141c256be366e"
+      ],
+      "ss489-q35:answer": [
+        1942080,
+        32448,
+        "23d0598c874dd200046f787821490b68feb993b7d0803f14b900c543bb026f6f"
+      ],
+      "ss489-q36:prompt": [
+        1974528,
+        33024,
+        "0a19bae55ec17c7ddf9794cd4c7966102d28366c3e1e7b2484f4e2568c1ad65e"
+      ],
+      "ss489-q36:answer": [
+        2007552,
+        34368,
+        "26b134864e4812c01b55f86823d4c0a5552ee9682450b6edafc27479f6cafd82"
+      ],
+      "ss489-q37:prompt": [
+        2041920,
+        37632,
+        "5008d13ca60580beb9ff57acd6a2bfe5fb8b7f44bb3427f74fdf8777da4cd976"
+      ],
+      "ss489-q37:answer": [
+        2079552,
+        35904,
+        "dc1c302fe93c211bb800b84a5c6c5f8f2b2c6833819f574469301758307625fd"
+      ],
+      "ss489-q38:prompt": [
+        2115456,
+        38400,
+        "3a06eb7e4530197c4eea191642caec4ce031d9debdc6fa4f0489127bd2a06937"
+      ],
+      "ss489-q38:answer": [
+        2153856,
+        37632,
+        "19be49f4aa9bf375b60312cf657a38e7d9f60b72e5b942cde1bd30325fe5ffbc"
+      ],
+      "ss489-q39:prompt": [
+        2191488,
+        39744,
+        "3cd92fc3959369f0195a77757cf229dcad3c37588ad6e233557c0c0c8dc4b9f7"
+      ],
+      "ss489-q39:answer": [
+        2231232,
+        38976,
+        "1d66f147dc42c567a45cc8c389adb4b3e29a18b8231774961fac86450a18ce03"
+      ],
+      "ss489-q40:prompt": [
+        2270208,
+        41088,
+        "680224fcf2a615e7f231bd087a2ad593f9168fcce58b79f95e1a0a606aba796f"
+      ],
+      "ss489-q40:answer": [
+        2311296,
+        37248,
+        "0d2f8f7f521490c09e580fd86fe7c1886f90a55e8e1ceb52ba0accc54e69d1fd"
+      ],
+      "ss489-q41:prompt": [
+        2348544,
+        38784,
+        "4ee259ada611740b092487108f75aad57236054e930ca0fc90d6b81301938f8b"
+      ],
+      "ss489-q41:answer": [
+        2387328,
+        38976,
+        "eeec74965b1c3a77eba4cbbcd59a454c36f841af9486cbe043e1340debeb90ba"
+      ],
+      "ss489-q42:prompt": [
+        2426304,
+        43200,
+        "3d2da0c8630af01cd41678a66c46879059a0db3cb6a711b728409452e373835e"
+      ],
+      "ss489-q42:answer": [
+        2469504,
+        39744,
+        "7a50df21ba5a96decb5b5014f319c4408494ead2630d4d5db69ebd81bca4be08"
+      ],
+      "ss489-q43:prompt": [
+        2509248,
+        40512,
+        "4ccb0e30c0076f85a211779676f6ce25384ab79bef4998416fb2ada2a2c87b49"
+      ],
+      "ss489-q43:answer": [
+        2549760,
+        40896,
+        "4b671ebbfa54f32e8a8f2a5921eca69b42ddb41034bbb9613aba42d4a8e79c5f"
+      ],
+      "ss489-q44:prompt": [
+        2590656,
+        43776,
+        "308c97bcda79b5acaa7c0526e00d33abe0b6066d8c9df6b0ab6660d3ff112045"
+      ],
+      "ss489-q44:answer": [
+        2634432,
+        41664,
+        "702f947f0758cc27c70814496fc815e437f956ed87279ebd714c22d293c8fb39"
+      ],
+      "ss489-q45:prompt": [
+        2676096,
+        38208,
+        "bdae33042c864b15a99019f64d277dd758be1393b5ce1241aa83cc21966ca6cc"
+      ],
+      "ss489-q45:answer": [
+        2714304,
+        38208,
+        "d3a12dee97fe929a2d8e4da7d1730d02c46bc3e616dc7d2f09907950b84ba3bf"
+      ],
+      "ss489-q46:prompt": [
+        2752512,
+        38592,
+        "299a618503551c3fc97a729030a47a1ef12458410862c75de52fb9a0cda8f553"
+      ],
+      "ss489-q46:answer": [
+        2791104,
+        36288,
+        "3c609119f611c53e12244d7b307f917032c2a545a2e8f4984c0885e49949c7ed"
+      ],
+      "ss489-q47:prompt": [
+        2827392,
+        52800,
+        "3949a2796dc73c2afbf84b3421613aa7d185cc4e345bfa0f7ce4e9f6bb8928cd"
+      ],
+      "ss489-q47:answer": [
+        2880192,
+        49728,
+        "c30f937c3c4e36799831d10b57f03f35901a80a4ec77c144ab6f0c7232fae7f5"
+      ],
+      "ss489-q48:prompt": [
+        2929920,
+        43584,
+        "8a87857f38a1f822c46a0fc8fd6e7287f67958036e1a36fc2d67641087dbc885"
+      ],
+      "ss489-q48:answer": [
+        2973504,
+        42048,
+        "984fc6f4c91e4b2caa7af000d9ccf3640874ce2381396c84a20b7fde43ca9377"
+      ],
+      "ss489-q49:prompt": [
+        3015552,
+        53568,
+        "3cf3750d9b8d4159831e36a43c3ff229fc0684d76ace81ccd70f152f3defc7c9"
+      ],
+      "ss489-q49:answer": [
+        3069120,
+        50688,
+        "4f442dff3455f3c4a750c25ce2a6c007fca1f4bcb9a7019f5adfad8fba69aaea"
+      ],
+      "ss489-q50:prompt": [
+        3119808,
+        50688,
+        "a9ec7ba508b696554fe7d3be3d6525fef0e4b4ea5a85da8f3da9c3ee931d2711"
+      ],
+      "ss489-q50:answer": [
+        3170496,
+        49344,
+        "f4f6938693416ea4e43c9f4d96bb0f5af5e9ae53401ec0690e65322a87876835"
+      ]
+    }
+  }
+}

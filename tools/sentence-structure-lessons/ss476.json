@@ -1,0 +1,1829 @@
+{
+  "id": "ss476",
+  "order": 476,
+  "slug": "the-opposite-is-true",
+  "title": "「The opposite is true」指出事實剛好相反",
+  "titleZh": "「The opposite is true」指出事實剛好相反",
+  "titleEn": "Correcting an assumption with “The opposite is true”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss476-formula-01",
+      "formula": "Statement of a belief. The opposite is true.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    },
+    {
+      "id": "ss476-formula-02",
+      "formula": "Statement of a belief. In some cases, the opposite is true.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss476-example-01",
+      "en": "Some people assume that strict supervision improves creativity. In many cases, the opposite is true.",
+      "zh": "有些人以為嚴格監督能提升創意。很多時候，事實剛好相反。",
+      "highlight": "In many cases, the opposite is true."
+    },
+    {
+      "id": "ss476-example-02",
+      "en": "You might think the train is cheaper than the bus. The opposite is true.",
+      "zh": "你可能以為乘火車比乘巴士便宜。事實剛好相反。",
+      "highlight": "The opposite is true."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss476-benefit-01",
+      "zh": "指出誤解時，先說明別人相信甚麼，才作出糾正。第一個例句讓讀者知道作者要質疑的是嚴格監督能否提升創意。",
+      "en": "When correcting a misconception, state the belief first. The first example makes clear that the writer is questioning the idea that strict supervision improves creativity.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss476-benefit-02",
+      "zh": "第二個例句指火車票價較高。由於比較的對象和高低已經清楚，第二句就不用重複 train、bus 和票價的比較。",
+      "en": "In the second example the train costs more. The comparison is clear, so the second sentence can avoid repeating the two forms of transport and their fares.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss476-benefit-03",
+      "zh": "有時只有部分情況跟預期相反。在第二句保留「In many cases」等字眼，可以指出這個限制，避免把某些地方的經驗說成放諸四海皆準。",
+      "en": "Sometimes the correction applies only in certain situations. Retaining words such as “In many cases” in the second sentence limits the claim and avoids turning local experience into a general rule.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss476-rule-01",
+      "zh": "第一句保留原來的看法和持有這看法的人。第二句寫「The opposite is true.」。這裏的 opposite 是名詞，前面要有 The，後面用單數動詞 is。",
+      "en": "Keep the belief and the person who holds it in the first sentence. Write “The opposite is true.” In this expression “opposite” is a noun preceded by “The” and followed by singular “is”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss476-rule-02",
+      "zh": "要有明確相反的說法才用這個句型。若原句說實際上較慢，便可反駁「較快」。若只說「沒有快多少」，仍可能較快，就不能這樣改寫。",
+      "en": "Look for a direct opposite. “Slower” contradicts “faster” in the required way. “Not much faster” could still mean faster, so it would not justify this correction.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss476-rule-03",
+      "zh": "若先讀到事實，再讀到「although some people think ...」，把別人的看法移到第一句。代名詞若失去所指的對象，便要寫回完整的名詞。",
+      "en": "If the actual fact comes before “although some people think”, move the belief to the first sentence. Restore a full noun if a pronoun would otherwise have no clear reference.",
+      "examples": [
+        "The box is heavy although you might think it is light.",
+        "You might think the box is light. The opposite is true."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss476-rule-04",
+      "zh": "若原句用問題提出一個說法，可以保留問句和問號，再用第二句回答。毋須保留 No、but 或「in fact」等重複表示糾正的字眼。",
+      "en": "If a question presents the claim, keep the question and its punctuation, then answer with the second sentence. Leave out “No”, “but” and “in fact” when they simply introduce the correction.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss476-rule-05",
+      "zh": "若實況只限某個地方、時間或組別，就把這部分放到第二句開首，加逗號後寫「the opposite is true」。留意這時 the 用小寫。",
+      "en": "When the correction is limited to a place, time or group, put the limit first in the second sentence, then add a comma and “the opposite is true” with a small “t”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss476-rule-06",
+      "zh": "比較「The reverse is also true.」。後者表示第一句仍然成立，雙方對調後也成立。本課的說法則表示第一句所提的看法跟實況相反，沒有 also。",
+      "en": "Compare “The reverse is also true.” With “also”, the first statement holds and so does the relationship in reverse. Here the original belief conflicts with reality, so omit “also”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss476-rule-07",
+      "zh": "先前的看法可以用過去式表達。若要指出目前的實況剛好相反，第二句仍用「The opposite is true.」。若只談過去已結束的情況，通常會用「The opposite was true.」。",
+      "en": "A past tense can report an earlier belief. When correcting it with the present situation, use “The opposite is true.” If the correction concerns only a completed past situation, “The opposite was true” is usually more natural.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題寫成兩句。先保留原來的看法或問題，用「The opposite is true.」取代直接相反的實況。保留原意、人物和時態。",
+      "若原句對實況有時間、地點或適用範圍的限制，把限制放在第二句開首，再加「, the opposite is true.」。必要時還原代名詞所指的名詞。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Write two sentences. Retain the original belief or question first. Use “The opposite is true” in place of the directly contrasting fact. Keep the meaning, people and tense.",
+      "Put any phrase limiting the time, place or scope of the correction at the start of the second sentence, followed by “, the opposite is true.” Restore the noun behind a pronoun where necessary.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss476-q01",
+      "number": 1,
+      "prompt": "You think I am tall, but I am short.",
+      "promptZh": "你以為我個子高，但我個子矮。",
+      "starter": "You",
+      "answer": "You think I am tall. The opposite is true.",
+      "answerZh": "你以為我個子高。事實剛好相反。",
+      "highlight": "You think I am tall. The opposite is true.",
+      "acceptedAnswers": [
+        "You think that I am tall. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q02",
+      "number": 2,
+      "prompt": "He thinks it is easy. In fact, it is hard.",
+      "promptZh": "他以為這很容易。其實很難。",
+      "starter": "He",
+      "answer": "He thinks it is easy. The opposite is true.",
+      "answerZh": "他以為這很容易。事實剛好相反。",
+      "highlight": "He thinks it is easy. The opposite is true.",
+      "acceptedAnswers": [
+        "He thinks that it is easy. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q03",
+      "number": 3,
+      "prompt": "Is the water hot? No, it is cold.",
+      "promptZh": "水是熱的嗎？不是，水是冷的。",
+      "starter": "Is",
+      "answer": "Is the water hot? The opposite is true.",
+      "answerZh": "水是熱的嗎？事實剛好相反。",
+      "highlight": "Is the water hot? The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q04",
+      "number": 4,
+      "prompt": "The claim is that the clock is fast, yet it is slow.",
+      "promptZh": "有人說這個鐘走得快，但它走得慢。",
+      "starter": "The",
+      "answer": "The claim is that the clock is fast. The opposite is true.",
+      "answerZh": "有人說這個鐘走得快。事實剛好相反。",
+      "highlight": "The claim is that the clock is fast. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q05",
+      "number": 5,
+      "prompt": "She thinks we are early, but we are late.",
+      "promptZh": "她以為我們早到了，但我們遲到了。",
+      "starter": "She",
+      "answer": "She thinks we are early. The opposite is true.",
+      "answerZh": "她以為我們早到了。事實剛好相反。",
+      "highlight": "She thinks we are early. The opposite is true.",
+      "acceptedAnswers": [
+        "She thinks that we are early. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q06",
+      "number": 6,
+      "prompt": "The shop is shut although you think it is open.",
+      "promptZh": "店舖已關門，雖然你以為它正在營業。",
+      "starter": "You",
+      "answer": "You think the shop is open. The opposite is true.",
+      "answerZh": "你以為店舖正在營業。事實剛好相反。",
+      "highlight": "You think the shop is open. The opposite is true.",
+      "acceptedAnswers": [
+        "You think that the shop is open. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q07",
+      "number": 7,
+      "prompt": "Is the box empty? No, it is full.",
+      "promptZh": "箱子是空的嗎？不是，箱子是滿的。",
+      "starter": "Is",
+      "answer": "Is the box empty? The opposite is true.",
+      "answerZh": "箱子是空的嗎？事實剛好相反。",
+      "highlight": "Is the box empty? The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q08",
+      "number": 8,
+      "prompt": "Dad thinks I am asleep. In fact, I am awake.",
+      "promptZh": "爸爸以為我睡着了。其實我醒着。",
+      "starter": "Dad",
+      "answer": "Dad thinks I am asleep. The opposite is true.",
+      "answerZh": "爸爸以為我睡着了。事實剛好相反。",
+      "highlight": "Dad thinks I am asleep. The opposite is true.",
+      "acceptedAnswers": [
+        "Dad thinks that I am asleep. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q09",
+      "number": 9,
+      "prompt": "The road is said to be wide, but it is narrow.",
+      "promptZh": "據說這條路很寬，但其實很窄。",
+      "starter": "The",
+      "answer": "The road is said to be wide. The opposite is true.",
+      "answerZh": "據說這條路很寬。事實剛好相反。",
+      "highlight": "The road is said to be wide. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q10",
+      "number": 10,
+      "prompt": "Although they think our dog is quiet, it is noisy.",
+      "promptZh": "雖然他們以為我們的狗很安靜，但牠很嘈吵。",
+      "starter": "They",
+      "answer": "They think our dog is quiet. The opposite is true.",
+      "answerZh": "他們以為我們的狗很安靜。事實剛好相反。",
+      "highlight": "They think our dog is quiet. The opposite is true.",
+      "acceptedAnswers": [
+        "They think that our dog is quiet. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q11",
+      "number": 11,
+      "prompt": "I expected prices to rise, but they are falling.",
+      "promptZh": "我原以為價格會上升，但價格正在下跌。",
+      "starter": "I",
+      "answer": "I expected prices to rise. The opposite is true.",
+      "answerZh": "我原以為價格會上升。事實剛好相反。",
+      "highlight": "I expected prices to rise. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q12",
+      "number": 12,
+      "prompt": "People say the bus is faster than the tram, but it is slower.",
+      "promptZh": "大家說巴士比電車快，但巴士其實較慢。",
+      "starter": "People",
+      "answer": "People say the bus is faster than the tram. The opposite is true.",
+      "answerZh": "大家說巴士比電車快。事實剛好相反。",
+      "highlight": "People say the bus is faster than the tram. The opposite is true.",
+      "acceptedAnswers": [
+        "People say that the bus is faster than the tram. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q13",
+      "number": 13,
+      "prompt": "The red bag is heavier although Mum thinks it is lighter.",
+      "promptZh": "紅色的袋子較重，雖然媽媽以為它較輕。",
+      "starter": "Mum",
+      "answer": "Mum thinks the red bag is lighter. The opposite is true.",
+      "answerZh": "媽媽以為紅色的袋子較輕。事實剛好相反。",
+      "highlight": "Mum thinks the red bag is lighter. The opposite is true.",
+      "acceptedAnswers": [
+        "Mum thinks that the red bag is lighter. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss476-q14",
+      "number": 14,
+      "prompt": "The claim is that the game saves time. In fact, it wastes time.",
+      "promptZh": "有人聲稱這個遊戲節省時間。事實上，它浪費時間。",
+      "starter": "The",
+      "answer": "The claim is that the game saves time. The opposite is true.",
+      "answerZh": "有人聲稱這個遊戲節省時間。事實剛好相反。",
+      "highlight": "The claim is that the game saves time. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q15",
+      "number": 15,
+      "prompt": "Are the front seats cheaper than the back ones? No, they cost more.",
+      "promptZh": "前排座位比後排的便宜嗎？不是，前排的較貴。",
+      "starter": "Are",
+      "answer": "Are the front seats cheaper than the back ones? The opposite is true.",
+      "answerZh": "前排座位比後排的便宜嗎？事實剛好相反。",
+      "highlight": "Are the front seats cheaper than the back ones? The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q16",
+      "number": 16,
+      "prompt": "Joe says our team is winning. Actually, our team is losing.",
+      "promptZh": "祖說我們的球隊正領先。其實我們的球隊正落後。",
+      "starter": "Joe",
+      "answer": "Joe says our team is winning. The opposite is true.",
+      "answerZh": "祖說我們的球隊正領先。事實剛好相反。",
+      "highlight": "Joe says our team is winning. The opposite is true.",
+      "acceptedAnswers": [
+        "Joe says that our team is winning. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q17",
+      "number": 17,
+      "prompt": "The village is thought to be getting smaller, but it is getting bigger.",
+      "promptZh": "人們以為這條村正逐漸縮小，但其實正在擴大。",
+      "starter": "The",
+      "answer": "The village is thought to be getting smaller. The opposite is true.",
+      "answerZh": "人們以為這條村正逐漸縮小。事實剛好相反。",
+      "highlight": "The village is thought to be getting smaller. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q18",
+      "number": 18,
+      "prompt": "Although I thought the second puzzle was easier, it is harder.",
+      "promptZh": "雖然我原以為第二道謎題較容易，但它其實較難。",
+      "starter": "I",
+      "answer": "I thought the second puzzle was easier. The opposite is true.",
+      "answerZh": "我原以為第二道謎題較容易。事實剛好相反。",
+      "highlight": "I thought the second puzzle was easier. The opposite is true.",
+      "acceptedAnswers": [
+        "I thought that the second puzzle was easier. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q19",
+      "number": 19,
+      "prompt": "We expected the home team to be ahead. In fact, the home team is behind.",
+      "promptZh": "我們原以為主隊會領先。其實主隊正落後。",
+      "starter": "We",
+      "answer": "We expected the home team to be ahead. The opposite is true.",
+      "answerZh": "我們原以為主隊會領先。事實剛好相反。",
+      "highlight": "We expected the home team to be ahead. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q20",
+      "number": 20,
+      "prompt": "My friends think I prefer tea to coffee, but I prefer coffee to tea.",
+      "promptZh": "朋友以為比起咖啡，我較喜歡茶，但我其實較喜歡咖啡。",
+      "starter": "My",
+      "answer": "My friends think I prefer tea to coffee. The opposite is true.",
+      "answerZh": "朋友以為比起咖啡，我較喜歡茶。事實剛好相反。",
+      "highlight": "My friends think I prefer tea to coffee. The opposite is true.",
+      "acceptedAnswers": [
+        "My friends think that I prefer tea to coffee. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q21",
+      "number": 21,
+      "prompt": "The report says the speed limit has gone up. In fact, it has gone down.",
+      "promptZh": "報告說車速限制提高了。其實車速限制降低了。",
+      "starter": "The",
+      "answer": "The report says the speed limit has gone up. The opposite is true.",
+      "answerZh": "報告說車速限制提高了。事實剛好相反。",
+      "highlight": "The report says the speed limit has gone up. The opposite is true.",
+      "acceptedAnswers": [
+        "The report says that the speed limit has gone up. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q22",
+      "number": 22,
+      "prompt": "The girls outnumber the boys although you might think the boys outnumber the girls.",
+      "promptZh": "女孩比男孩多，雖然你可能以為男孩比女孩多。",
+      "starter": "You",
+      "answer": "You might think the boys outnumber the girls. The opposite is true.",
+      "answerZh": "你可能以為男孩人數比女孩多。事實剛好相反。",
+      "highlight": "You might think the boys outnumber the girls. The opposite is true.",
+      "acceptedAnswers": [
+        "You might think that the boys outnumber the girls. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q23",
+      "number": 23,
+      "prompt": "Some people think the school day starts late. At our school, it starts early.",
+      "promptZh": "有些人以為上課時間較遲。在我們學校，我們很早就上課。",
+      "starter": "Some",
+      "answer": "Some people think the school day starts late. At our school, the opposite is true.",
+      "answerZh": "有些人以為上課時間較遲。在我們學校，事實剛好相反。",
+      "highlight": "Some people think the school day starts late. At our school, the opposite is true.",
+      "acceptedAnswers": [
+        "Some people think that the school day starts late. At our school, the opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q24",
+      "number": 24,
+      "prompt": "The book is often described as too long, but it is too short.",
+      "promptZh": "這本書經常被形容為太長，但其實太短。",
+      "starter": "The",
+      "answer": "The book is often described as too long. The opposite is true.",
+      "answerZh": "這本書經常被形容為太長。事實剛好相反。",
+      "highlight": "The book is often described as too long. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q25",
+      "number": 25,
+      "prompt": "They expected sales to fall after the move, yet sales are rising.",
+      "promptZh": "他們原以為搬遷後銷量會下跌，但銷量正在上升。",
+      "starter": "They",
+      "answer": "They expected sales to fall after the move. The opposite is true.",
+      "answerZh": "他們原以為搬遷後銷量會下跌。事實剛好相反。",
+      "highlight": "They expected sales to fall after the move. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q26",
+      "number": 26,
+      "prompt": "Does cooking at home cost less than eating out? In our family, it costs more.",
+      "promptZh": "在家煮食比外出吃飯便宜嗎？在我們家裏，在家煮食反而較貴。",
+      "starter": "Does",
+      "answer": "Does cooking at home cost less than eating out? In our family, the opposite is true.",
+      "answerZh": "在家煮食比外出吃飯便宜嗎？在我們家裏，事實剛好相反。",
+      "highlight": "Does cooking at home cost less than eating out? In our family, the opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss476-q27",
+      "number": 27,
+      "prompt": "Although we assumed that weekend hotel room rates were higher, they are lower.",
+      "promptZh": "雖然我們原以為酒店週末的房價較高，但其實較低。",
+      "starter": "We",
+      "answer": "We assumed that weekend hotel room rates were higher. The opposite is true.",
+      "answerZh": "我們原以為酒店週末的房價較高。事實剛好相反。",
+      "highlight": "We assumed that weekend hotel room rates were higher. The opposite is true.",
+      "acceptedAnswers": [
+        "We assumed weekend hotel room rates were higher. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q28",
+      "number": 28,
+      "prompt": "You might think the lift saves time, but at lunchtime it wastes time.",
+      "promptZh": "你可能以為乘升降機能節省時間，但午飯時段乘升降機反而浪費時間。",
+      "starter": "You",
+      "answer": "You might think the lift saves time. At lunchtime, the opposite is true.",
+      "answerZh": "你可能以為乘升降機能節省時間。午飯時段，事實剛好相反。",
+      "highlight": "You might think the lift saves time. At lunchtime, the opposite is true.",
+      "acceptedAnswers": [
+        "You might think that the lift saves time. At lunchtime, the opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q29",
+      "number": 29,
+      "prompt": "The newspaper says passenger numbers are increasing. They are actually decreasing.",
+      "promptZh": "報章說乘客人數正在增加。實際上，乘客人數正在減少。",
+      "starter": "The",
+      "answer": "The newspaper says passenger numbers are increasing. The opposite is true.",
+      "answerZh": "報章說乘客人數正在增加。事實剛好相反。",
+      "highlight": "The newspaper says passenger numbers are increasing. The opposite is true.",
+      "acceptedAnswers": [
+        "The newspaper says that passenger numbers are increasing. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q30",
+      "number": 30,
+      "prompt": "The new flat is colder than the old one although my older sister thinks it is warmer.",
+      "promptZh": "新居比舊居冷，雖然姐姐以為新居較暖和。",
+      "starter": "My",
+      "answer": "My older sister thinks the new flat is warmer than the old one. The opposite is true.",
+      "answerZh": "姐姐以為新居比舊居暖和。事實剛好相反。",
+      "highlight": "My older sister thinks the new flat is warmer than the old one. The opposite is true.",
+      "acceptedAnswers": [
+        "My older sister thinks that the new flat is warmer than the old one. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q31",
+      "number": 31,
+      "prompt": "Online courses are often believed to be easier. In my experience, they are harder.",
+      "promptZh": "很多人以為網上課程較容易。以我的經驗來說，網上課程較難。",
+      "starter": "Online",
+      "answer": "Online courses are often believed to be easier. In my experience, the opposite is true.",
+      "answerZh": "很多人以為網上課程較容易。以我的經驗來說，事實剛好相反。",
+      "highlight": "Online courses are often believed to be easier. In my experience, the opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q32",
+      "number": 32,
+      "prompt": "We expected the journey home to take longer, but it takes less time.",
+      "promptZh": "我們原以為回程會花較長時間，但其實所需時間較短。",
+      "starter": "We",
+      "answer": "We expected the journey home to take longer. The opposite is true.",
+      "answerZh": "我們原以為回程會花較長時間。事實剛好相反。",
+      "highlight": "We expected the journey home to take longer. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q33",
+      "number": 33,
+      "prompt": "Do pupils prefer the old uniform to the new one? In our class, pupils prefer the new one to the old one.",
+      "promptZh": "跟新校服相比，學生較喜歡舊校服嗎？在我們班裏，學生反而較喜歡新校服。",
+      "starter": "Do",
+      "answer": "Do pupils prefer the old uniform to the new one? In our class, the opposite is true.",
+      "answerZh": "跟新校服相比，學生較喜歡舊校服嗎？在我們班裏，事實剛好相反。",
+      "highlight": "Do pupils prefer the old uniform to the new one? In our class, the opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q34",
+      "number": 34,
+      "prompt": "Some critics say the final scene weakens the play. In fact, it strengthens the play.",
+      "promptZh": "有些評論家說最後一幕削弱了劇作的效果。其實最後一幕加強了劇作的效果。",
+      "starter": "Some",
+      "answer": "Some critics say the final scene weakens the play. The opposite is true.",
+      "answerZh": "有些評論家說最後一幕削弱了劇作的效果。事實剛好相反。",
+      "highlight": "Some critics say the final scene weakens the play. The opposite is true.",
+      "acceptedAnswers": [
+        "Some critics say that the final scene weakens the play. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q35",
+      "number": 35,
+      "prompt": "Although some people believe that lower prices reduce demand, lower prices increase demand here.",
+      "promptZh": "雖然有些人相信價格下降會減少需求，但在這裏，價格下降會增加需求。",
+      "starter": "Some",
+      "answer": "Some people believe that lower prices reduce demand. Here, the opposite is true.",
+      "answerZh": "有些人相信價格下降會減少需求。在這裏，事實剛好相反。",
+      "highlight": "Some people believe that lower prices reduce demand. Here, the opposite is true.",
+      "acceptedAnswers": [
+        "Some people believe lower prices reduce demand. Here, the opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q36",
+      "number": 36,
+      "prompt": "The brochure claims the afternoon tour is shorter than the morning one, but the afternoon tour is longer.",
+      "promptZh": "小冊子聲稱下午團比上午團時間短，但下午團的時間較長。",
+      "starter": "The",
+      "answer": "The brochure claims the afternoon tour is shorter than the morning one. The opposite is true.",
+      "answerZh": "小冊子聲稱下午團比上午團時間短。事實剛好相反。",
+      "highlight": "The brochure claims the afternoon tour is shorter than the morning one. The opposite is true.",
+      "acceptedAnswers": [
+        "The brochure claims that the afternoon tour is shorter than the morning one. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q37",
+      "number": 37,
+      "prompt": "The shop gets busier after six although visitors often assume it gets quieter.",
+      "promptZh": "六時後店舖更繁忙，雖然訪客常以為會較清靜。",
+      "starter": "Visitors",
+      "answer": "Visitors often assume the shop gets quieter after six. The opposite is true.",
+      "answerZh": "訪客經常以為店舖六時後較清靜。事實剛好相反。",
+      "highlight": "Visitors often assume the shop gets quieter after six. The opposite is true.",
+      "acceptedAnswers": [
+        "Visitors often assume that the shop gets quieter after six. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q38",
+      "number": 38,
+      "prompt": "He says children learn faster alone than in groups, but in my classes they learn faster in groups.",
+      "promptZh": "他說孩子獨自學習比小組學習更快，但在我的課堂上，他們分組學得更快。",
+      "starter": "He",
+      "answer": "He says children learn faster alone than in groups. In my classes, the opposite is true.",
+      "answerZh": "他說孩子獨自學習比小組學習更快。在我的課堂上，事實剛好相反。",
+      "highlight": "He says children learn faster alone than in groups. In my classes, the opposite is true.",
+      "acceptedAnswers": [
+        "He says that children learn faster alone than in groups. In my classes, the opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q39",
+      "number": 39,
+      "prompt": "Rents near the station are thought to be falling, yet they are rising.",
+      "promptZh": "人們以為車站附近的租金正在下跌，但租金正在上升。",
+      "starter": "Rents",
+      "answer": "Rents near the station are thought to be falling. The opposite is true.",
+      "answerZh": "人們以為車站附近的租金正在下跌。事實剛好相反。",
+      "highlight": "Rents near the station are thought to be falling. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss476-q40",
+      "number": 40,
+      "prompt": "They expected the new wall to reduce the noise. The wall actually increases the noise.",
+      "promptZh": "他們原以為新牆會減低噪音。事實上，新牆令噪音增加。",
+      "starter": "They",
+      "answer": "They expected the new wall to reduce the noise. The opposite is true.",
+      "answerZh": "他們原以為新牆會減低噪音。事實剛好相反。",
+      "highlight": "They expected the new wall to reduce the noise. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss476-q41",
+      "number": 41,
+      "prompt": "Do more children than adults join the art classes? At our centre, more adults than children join them.",
+      "promptZh": "參加美術班的兒童比成人多嗎？在我們的中心，參加的成人比兒童多。",
+      "starter": "Do",
+      "answer": "Do more children than adults join the art classes? At our centre, the opposite is true.",
+      "answerZh": "參加美術班的兒童比成人多嗎？在我們的中心，事實剛好相反。",
+      "highlight": "Do more children than adults join the art classes? At our centre, the opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss476-q42",
+      "number": 42,
+      "prompt": "Although people often assume that the market gets quieter when it rains, it actually gets noisier.",
+      "promptZh": "雖然大家常以為下雨時街市較清靜，但下雨時街市反而較嘈吵。",
+      "starter": "People",
+      "answer": "People often assume that the market gets quieter when it rains. The opposite is true.",
+      "answerZh": "大家常以為下雨時街市較清靜。事實剛好相反。",
+      "highlight": "People often assume that the market gets quieter when it rains. The opposite is true.",
+      "acceptedAnswers": [
+        "People often assume the market gets quieter when it rains. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss476-q43",
+      "number": 43,
+      "prompt": "Many people believe that stricter rules reduce the number of complaints. In some schools, stricter rules increase the number of complaints.",
+      "promptZh": "許多人相信規則愈嚴格，投訴就愈少。在一些學校，規則愈嚴格，投訴反而愈多。",
+      "starter": "Many",
+      "answer": "Many people believe that stricter rules reduce the number of complaints. In some schools, the opposite is true.",
+      "answerZh": "許多人相信規則愈嚴格，投訴就愈少。在一些學校，事實剛好相反。",
+      "highlight": "Many people believe that stricter rules reduce the number of complaints. In some schools, the opposite is true.",
+      "acceptedAnswers": [
+        "Many people believe stricter rules reduce the number of complaints. In some schools, the opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss476-q44",
+      "number": 44,
+      "prompt": "The new bus reaches the village later than the old one although we thought it would arrive earlier.",
+      "promptZh": "新巴士到村裏的時間比舊巴士遲，雖然我們原以為會早到。",
+      "starter": "We",
+      "answer": "We thought the new bus would reach the village earlier than the old one. The opposite is true.",
+      "answerZh": "我們原以為新巴士會比舊巴士早到村裏。事實剛好相反。",
+      "highlight": "We thought the new bus would reach the village earlier than the old one. The opposite is true.",
+      "acceptedAnswers": [
+        "We thought the new bus would arrive at the village earlier than the old one. The opposite is true.",
+        "We thought that the new bus would arrive at the village earlier than the old one. The opposite is true.",
+        "We thought that the new bus would reach the village earlier than the old one. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss476-q45",
+      "number": 45,
+      "prompt": "The new system is generally thought to make the staff’s job easier. In this office, it makes their job harder.",
+      "promptZh": "一般人以為新系統讓員工的工作更容易。在這個辦公室裏，新系統令員工的工作更難。",
+      "starter": "The",
+      "answer": "The new system is generally thought to make the staff’s job easier. In this office, the opposite is true.",
+      "answerZh": "一般人以為新系統讓員工的工作更容易。在這個辦公室裏，事實剛好相反。",
+      "highlight": "The new system is generally thought to make the staff’s job easier. In this office, the opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss476-q46",
+      "number": 46,
+      "prompt": "The report claims that fewer people are borrowing books than last year, but in fact more people are doing so.",
+      "promptZh": "報告聲稱借書的人比去年少，但借書的人其實比去年多。",
+      "starter": "The",
+      "answer": "The report claims that fewer people are borrowing books than last year. The opposite is true.",
+      "answerZh": "報告聲稱借書的人比去年少。事實剛好相反。",
+      "highlight": "The report claims that fewer people are borrowing books than last year. The opposite is true.",
+      "acceptedAnswers": [
+        "The report claims fewer people are borrowing books than last year. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss476-q47",
+      "number": 47,
+      "prompt": "You might expect the fare to be lower if you book early, but on this route booking early costs more.",
+      "promptZh": "你可能以為提早訂票會較便宜，但在這條路線上，提早訂票反而較貴。",
+      "starter": "You",
+      "answer": "You might expect the fare to be lower if you book early. On this route, the opposite is true.",
+      "answerZh": "你可能以為提早訂票會較便宜。在這條路線上，事實剛好相反。",
+      "highlight": "You might expect the fare to be lower if you book early. On this route, the opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss476-q48",
+      "number": 48,
+      "prompt": "The organisers expected attendance to rise when the entry fee was removed. Instead, attendance is falling.",
+      "promptZh": "主辦單位原以為取消入場費後，出席人數會上升。結果出席人數正在下跌。",
+      "starter": "The",
+      "answer": "The organisers expected attendance to rise when the entry fee was removed. The opposite is true.",
+      "answerZh": "主辦單位原以為取消入場費後，出席人數會上升。事實剛好相反。",
+      "highlight": "The organisers expected attendance to rise when the entry fee was removed. The opposite is true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss476-q49",
+      "number": 49,
+      "prompt": "Although our teacher believed the younger pupils would learn the song more slowly, they are learning it more quickly.",
+      "promptZh": "雖然老師原以為年紀較小的學生學這首歌會較慢，但他們現在學得較快。",
+      "starter": "Our",
+      "answer": "Our teacher believed the younger pupils would learn the song more slowly. The opposite is true.",
+      "answerZh": "老師原以為年紀較小的學生學這首歌會較慢。事實剛好相反。",
+      "highlight": "Our teacher believed the younger pupils would learn the song more slowly. The opposite is true.",
+      "acceptedAnswers": [
+        "Our teacher believed that the younger pupils would learn the song more slowly. The opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss476-q50",
+      "number": 50,
+      "prompt": "Some people think that working from home makes it easier to separate work from family life. For me, it makes it harder to separate the two.",
+      "promptZh": "有些人以為在家工作更容易把工作和家庭生活分開。對我來說，在家工作令兩者更難分開。",
+      "starter": "Some",
+      "answer": "Some people think that working from home makes it easier to separate work from family life. For me, the opposite is true.",
+      "answerZh": "有些人以為在家工作更容易把工作和家庭生活分開。對我來說，事實剛好相反。",
+      "highlight": "Some people think that working from home makes it easier to separate work from family life. For me, the opposite is true.",
+      "acceptedAnswers": [
+        "Some people think working from home makes it easier to separate work from family life. For me, the opposite is true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Statement of a belief. The opposite is true.",
+  "example": "Some people assume that strict supervision improves creativity. In many cases, the opposite is true.",
+  "exampleZh": "有些人以為嚴格監督能提升創意。很多時候，事實剛好相反。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss476.pdf",
+    "briefPage": 131,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "09e183cbd202097eb590c015050d84049b1b28f8f63d4825e37f1d82c5460d2a",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss476.51de2019a333227f2074f7ed79b01e4b.bin",
+    "bytes": 4016064,
+    "sha256": "51de2019a333227f2074f7ed79b01e4b3a72d731a1330119df6462529dc87c2e",
+    "ranges": {
+      "ss476-example-01": [
+        0,
+        55296,
+        "f2a7f62eb8d7cb15d3a548620ae8e40b4fd812c337459ede81499bdd18e69191"
+      ],
+      "ss476-example-02": [
+        55296,
+        35712,
+        "111af842277b33a3fe5bc6995a6d5cfcd4f0b3ba9ac9b569f9d4b58484a53a31"
+      ],
+      "ss476-q01:prompt": [
+        91008,
+        22464,
+        "a89c66491ecac81d07bc2b992f6afb4358552efca6dd21c774fb647644478a71"
+      ],
+      "ss476-q01:answer": [
+        113472,
+        25728,
+        "2d5462d29f1475c16bff54acfed66e13f9f084f50ea8a206e872b70c503dfc10"
+      ],
+      "ss476-q02:prompt": [
+        139200,
+        27648,
+        "b3d6ce25011ec14363fcd6b0e093b10261b35f03ffb5a301b36480da88277246"
+      ],
+      "ss476-q02:answer": [
+        166848,
+        27264,
+        "47c1c5f23c248acd40a4f7ed7ddc256fceb0a6c868f89b70d7264dbc841a7fc7"
+      ],
+      "ss476-q03:prompt": [
+        194112,
+        24768,
+        "6a15ac6e3ebf07a09470ced9f44903f4d6f9be9b0a706dfee4431b745656d275"
+      ],
+      "ss476-q03:answer": [
+        218880,
+        25536,
+        "a9a8410002d9adddab1499aab0cdab2d9bf9993d8cb00662faaa7bedaaac7c5f"
+      ],
+      "ss476-q04:prompt": [
+        244416,
+        29184,
+        "e533dc7690a61dc1d0fc516b3428f4eae45cbcd0edb88eebc21be18c63b8e1f4"
+      ],
+      "ss476-q04:answer": [
+        273600,
+        32640,
+        "5a9f47b101315c25278c70e44e2ce76f5e111a32e5a9cbf693e8406acb505f53"
+      ],
+      "ss476-q05:prompt": [
+        306240,
+        23232,
+        "158ed71a5b4005ecfb538ab0cc842520d147edcf2cb7e66dc07bd2573cbbb4f4"
+      ],
+      "ss476-q05:answer": [
+        329472,
+        26880,
+        "986ee3d231a0f5299c3fa4b0287c9db58b6addba425b392dd009c5c00e95ccce"
+      ],
+      "ss476-q06:prompt": [
+        356352,
+        25536,
+        "32bdae72fab5b6a98e32e702749050567d8eea21106ace0c72b85bd3a2900221"
+      ],
+      "ss476-q06:answer": [
+        381888,
+        28800,
+        "7060ff422bc0d4835981339d4c637a5cbbf4b157eca05c52a2337a8c3e891451"
+      ],
+      "ss476-q07:prompt": [
+        410688,
+        25152,
+        "d5b04bf1e5ca656b34a147427d55c1ff98c3dba38a586ea56645cbab6fc35ee0"
+      ],
+      "ss476-q07:answer": [
+        435840,
+        27072,
+        "60749ff44cf84ac9c32f16c02142189ead61617bef1beb33fe75886c4511fed8"
+      ],
+      "ss476-q08:prompt": [
+        462912,
+        28800,
+        "6200e7583cf9b60ca8727fe37d868292dda633e2855b5098875830563a073a40"
+      ],
+      "ss476-q08:answer": [
+        491712,
+        28032,
+        "4234412bbb05b903b8190eece6978359aa51f033f2fbb47d0fddec2ad666b82c"
+      ],
+      "ss476-q09:prompt": [
+        519744,
+        26688,
+        "d4fcc418fe393e72160dff872cab451247137548b791dc45954118c0fb91cb82"
+      ],
+      "ss476-q09:answer": [
+        546432,
+        29760,
+        "6db8972bfcf205232f2ecd40e4e4da448ce1e07a4e03192d620012e98b79baba"
+      ],
+      "ss476-q10:prompt": [
+        576192,
+        28992,
+        "a9ab0e7d2069737cc2f78bcf48c7516fc90834ce168a3fa4ce4942fb31be2349"
+      ],
+      "ss476-q10:answer": [
+        605184,
+        29376,
+        "6344610a5c9d466cda04cba01ee332eb7dcf5b9afc627e472c1ad2d1223828df"
+      ],
+      "ss476-q11:prompt": [
+        634560,
+        29376,
+        "35d14bcf96953f72f141bcc562290e520624e799a670d3c86c834d8c5beb9bf4"
+      ],
+      "ss476-q11:answer": [
+        663936,
+        32832,
+        "c5f793f4d756a2ad2a19e264e43dc798fdfdc870375523b3620971529311515f"
+      ],
+      "ss476-q12:prompt": [
+        696768,
+        33792,
+        "5e23bdaaedd597074bb72f97af108536cf67cebbfbb10d7b3404002e3a2bc025"
+      ],
+      "ss476-q12:answer": [
+        730560,
+        36096,
+        "bc3958cb10292dbdccce8f35828a58818cd2f503bb7b78acf5b62da02ef06560"
+      ],
+      "ss476-q13:prompt": [
+        766656,
+        31680,
+        "1843084e976242aceaa293d35ba5938a34ac82c19e7f70d2926a8586238dedaf"
+      ],
+      "ss476-q13:answer": [
+        798336,
+        33408,
+        "a9e4d1e50bb0c6bdb0e63353b5e5190e80eb1c70b099e76a373a63bacb1ea5ea"
+      ],
+      "ss476-q14:prompt": [
+        831744,
+        35904,
+        "ad258f7e71d5ed390339927e526b9223fc3865ca05f1b6e51b15cc0614c42b52"
+      ],
+      "ss476-q14:answer": [
+        867648,
+        33984,
+        "ec955424b988d11f7118dac2bcd560c5b6d3ed8c2acccf507ab64b7b726e2e39"
+      ],
+      "ss476-q15:prompt": [
+        901632,
+        33792,
+        "da08b975de285f1de852b9b924615d26922acd50ecadd464d23678ed71a65813"
+      ],
+      "ss476-q15:answer": [
+        935424,
+        34752,
+        "bbfc08209de55b73a656c76d47a5ae30c853cdbe0c5c4a420c0049c00e3a8303"
+      ],
+      "ss476-q16:prompt": [
+        970176,
+        33408,
+        "c33e5807b0af13cb972014c5a873f080022b1da6ce84c044ab354e940bd86925"
+      ],
+      "ss476-q16:answer": [
+        1003584,
+        29952,
+        "0e3294143fbf7f2c568230256a2e812628c7d8acbaf4251ec0765925886c4165"
+      ],
+      "ss476-q17:prompt": [
+        1033536,
+        33792,
+        "c1c034bf67a2fb5a3fd31376200f7ad9b9a9e6fd7d44761252a38079229cb483"
+      ],
+      "ss476-q17:answer": [
+        1067328,
+        34176,
+        "5d2187aca2a12cb1c608b11d090b325593c1e55bdc9d739542360604b2a592b4"
+      ],
+      "ss476-q18:prompt": [
+        1101504,
+        33216,
+        "4397df724a2c60d7d66c51cbbdf9e579bd326d14a53cd2c06c7ae69c9d8294eb"
+      ],
+      "ss476-q18:answer": [
+        1134720,
+        33024,
+        "ee9350217136e7ead2b89bf92d00c3f88db49f804e434f1406895f67e85e7def"
+      ],
+      "ss476-q19:prompt": [
+        1167744,
+        40512,
+        "3776fc70789086917339aaf8c07cb3922d1ebf934c0bfc74a4a3f30607def6e8"
+      ],
+      "ss476-q19:answer": [
+        1208256,
+        34368,
+        "951bc423aa5ca1eff98ae1376fe3c5a4ef415e6d64adea9e919d3e06f0e97a14"
+      ],
+      "ss476-q20:prompt": [
+        1242624,
+        37248,
+        "25773792457126a768fd8927a58a6356bd3e4d74e53c0ff869b4f50e72dee081"
+      ],
+      "ss476-q20:answer": [
+        1279872,
+        35520,
+        "b49d5434ecfc35d8f7827158fab3388f90d7a871829ab66fccec9b96ca97ebfc"
+      ],
+      "ss476-q21:prompt": [
+        1315392,
+        37440,
+        "56607a9276b832f54de1a5bb70b1c4920c80e948860cb89f87be5e305f5f1171"
+      ],
+      "ss476-q21:answer": [
+        1352832,
+        35520,
+        "22f50e8a32459e315ba09cc52e3996a3e8ae89fc08c198f254cde6e5b350b345"
+      ],
+      "ss476-q22:prompt": [
+        1388352,
+        41472,
+        "28a6ee172a68072b0ebe331227b3aa73704d3376b142ed660142b49c32dfa71f"
+      ],
+      "ss476-q22:answer": [
+        1429824,
+        35328,
+        "42085968b07a25f4568bd041d88ef935e63997daa5021c4646b12b255538a7e6"
+      ],
+      "ss476-q23:prompt": [
+        1465152,
+        40128,
+        "d4f98f0aa16334c7aaba4f61da2499e8e8947685a6e19fb6e43927286a7e3187"
+      ],
+      "ss476-q23:answer": [
+        1505280,
+        41472,
+        "417a7b067532bdd5222194616d26cb748859eb6c9b9b8c90bd54207505d7f54b"
+      ],
+      "ss476-q24:prompt": [
+        1546752,
+        33600,
+        "34978eab45918ba380d1d215d3cf37018a178c4893aeff7ea1b435394b430a77"
+      ],
+      "ss476-q24:answer": [
+        1580352,
+        34752,
+        "1cd2c855dbd83e5122fb86d6a93a1cbe723c453bf6d4d22731ef3905a5ba7f76"
+      ],
+      "ss476-q25:prompt": [
+        1615104,
+        36288,
+        "15991c56155813101be9570c2c780988346353a3882d6ffe156a89c8cb2542c9"
+      ],
+      "ss476-q25:answer": [
+        1651392,
+        36480,
+        "45bc7da7ef05603120eb3c1d0f0bea75d81ed0ff521c83ddcd28d63be3b17968"
+      ],
+      "ss476-q26:prompt": [
+        1687872,
+        40512,
+        "ea69ffc0150687a33d4d5d35f04abe28b889f4e917e04007b70666e566f7724d"
+      ],
+      "ss476-q26:answer": [
+        1728384,
+        43968,
+        "6b99f07cf92a1ba5f091a9a58b782feac2b714bcb7f7f34aa751b0460d945179"
+      ],
+      "ss476-q27:prompt": [
+        1772352,
+        40512,
+        "d835705d114df006fca77873f9954f5b69d7ac3d33aad1a22497b3d9072aad6d"
+      ],
+      "ss476-q27:answer": [
+        1812864,
+        41472,
+        "f646eed2fb2df82732d28466217a8a23eb3f79bdafc0bd0befff795a3f1ef29d"
+      ],
+      "ss476-q28:prompt": [
+        1854336,
+        37440,
+        "131728eab429c35e245eaec4ad7504f7974dc84c9da604c5c49e04a1e36b3281"
+      ],
+      "ss476-q28:answer": [
+        1891776,
+        38592,
+        "51296423024faea5773d55f5cda6b38a75cc854985ab9fd135ea824bc2a8fe72"
+      ],
+      "ss476-q29:prompt": [
+        1930368,
+        42048,
+        "49d3367dd27d1c1311c3b585be0382deeaa0fa19f9f941719495ea556f77a97c"
+      ],
+      "ss476-q29:answer": [
+        1972416,
+        40512,
+        "57518ca035077f47c23102b48893f1b5c765c99ca592b38ca6cbd5af96f31941"
+      ],
+      "ss476-q30:prompt": [
+        2012928,
+        42816,
+        "0254fd0c5874085a2536f33e8ab3d6ce53c7290b77bba8bacb2e5ff10c3d0d8e"
+      ],
+      "ss476-q30:answer": [
+        2055744,
+        44352,
+        "1b92b4c4908b8e4a543852ae2dce1bafa8b9250706d93d7bcb187e6d92875fb6"
+      ],
+      "ss476-q31:prompt": [
+        2100096,
+        44544,
+        "532f347fcc4a1eec68914a6cb43acfa137337716ed0deea206a440c1ab43a813"
+      ],
+      "ss476-q31:answer": [
+        2144640,
+        47616,
+        "ece8efcdaf3fbace8244d727715e57c564e681b856117a043adca7b7cfcda020"
+      ],
+      "ss476-q32:prompt": [
+        2192256,
+        36480,
+        "a6a0cdc1bb0d93fe1f5f5f50222d0f545d9200a92215b7d0f50bde0df0f13cb4"
+      ],
+      "ss476-q32:answer": [
+        2228736,
+        36864,
+        "b148ef38c6d50b57bac1198f45bb1e5f14aa57910e60de4ce47e7c2740a8a8f7"
+      ],
+      "ss476-q33:prompt": [
+        2265600,
+        52608,
+        "a0dc5babe4f9770e742a6bf0be8f7b627f773e30a36a6f64a7878e517fa2ab06"
+      ],
+      "ss476-q33:answer": [
+        2318208,
+        44544,
+        "cf653423314ca27a414577a5238b68a0337dea24dbe3aab468ddc23e0df199cc"
+      ],
+      "ss476-q34:prompt": [
+        2362752,
+        44928,
+        "8d87fc886b340a895632a1ae49a5a9d25b2a86f490df4f40add7a127ecfbb726"
+      ],
+      "ss476-q34:answer": [
+        2407680,
+        39744,
+        "7090c744a1dbffc2eb852b97eda9640ac5f013a9caa8ed04dae2d2151ca65b5b"
+      ],
+      "ss476-q35:prompt": [
+        2447424,
+        51648,
+        "b3791486b7d889fb9b96c40c0279173913ae0f6054063d346ea3565020b0800f"
+      ],
+      "ss476-q35:answer": [
+        2499072,
+        45120,
+        "3730af10f006908ba6b1b8abd43531fcf93ecff40b6cc820617557e80a9e7c6e"
+      ],
+      "ss476-q36:prompt": [
+        2544192,
+        49920,
+        "ef25d88e3be49624d7fd56667bb059afeaa3e42a5247a878bd59394b5dbb262b"
+      ],
+      "ss476-q36:answer": [
+        2594112,
+        45312,
+        "6c5a205c13c957f85ad77516c9dbb60a529fe72a4ef6558c01a1c42a6c975423"
+      ],
+      "ss476-q37:prompt": [
+        2639424,
+        43008,
+        "679aadf5d24ee22c8e68f906a5a766840eb6ebf01d5a1f59df621dfa13789c42"
+      ],
+      "ss476-q37:answer": [
+        2682432,
+        43584,
+        "11468adb5dea35f3ccfe41303d22c772bebf1eae36b3773486ffa760c14ba30f"
+      ],
+      "ss476-q38:prompt": [
+        2726016,
+        51264,
+        "6ad3e89b9113252e4cbc598d0c610979605387247770544f8e72cddc886fcfb3"
+      ],
+      "ss476-q38:answer": [
+        2777280,
+        46656,
+        "d5de187e72984c6957ef4a3452dc39a864a5b7526d9ef20fb81a8d0284e00a04"
+      ],
+      "ss476-q39:prompt": [
+        2823936,
+        35136,
+        "099802d08ef241a970d35cf51cfbc0322bb8126eb78d09b0d1806017e2d6a30e"
+      ],
+      "ss476-q39:answer": [
+        2859072,
+        35904,
+        "f9f93e65cd6c387d26b27e8710fd70d03444245ca0a906da8eb6e693ebb73928"
+      ],
+      "ss476-q40:prompt": [
+        2894976,
+        46464,
+        "83a0e6ee286a5b50677a0b8445f518bad7f960c9af7b538bbc90e0ea6f46920a"
+      ],
+      "ss476-q40:answer": [
+        2941440,
+        38208,
+        "0aa8846db359dbae804c4955cd451c4564936ace60f9018891126d0ddc7cd2ca"
+      ],
+      "ss476-q41:prompt": [
+        2979648,
+        52416,
+        "c9c8b9dbc0d11a9374e55aef6c307ceeba2174947f162487a3aa71cd26339273"
+      ],
+      "ss476-q41:answer": [
+        3032064,
+        45312,
+        "1b4d648c8db375095fa848990e7dcf7741855ab17ff7421fb2ba29e5ed9bab19"
+      ],
+      "ss476-q42:prompt": [
+        3077376,
+        49920,
+        "1c952cb97fcb70fcb9163fe09e75fa69914c0a53f63fa3b356a09f38806589b2"
+      ],
+      "ss476-q42:answer": [
+        3127296,
+        44928,
+        "953f9e804ecb4f8366e4497701a3c268c409024fa54ebae1a4b5dc40dca5aee5"
+      ],
+      "ss476-q43:prompt": [
+        3172224,
+        66816,
+        "bb709f2291b2c5fa73f29b60481c2168fdb94c16e5855d19deb11ecf1c54e7e5"
+      ],
+      "ss476-q43:answer": [
+        3239040,
+        54144,
+        "1b9406b7d91c846f50511093229aa9f65bb0379c2428047180847a94f9c368fd"
+      ],
+      "ss476-q44:prompt": [
+        3293184,
+        46080,
+        "2dffc77fe372775cbc29ea345b0cd41c676aba3ddfe948dd3dcd124fe2a24e95"
+      ],
+      "ss476-q44:answer": [
+        3339264,
+        43968,
+        "63a73a0edd6505fe338d48f503cbf6ceb876fdbec09fdd69c169b3da7788e74a"
+      ],
+      "ss476-q45:prompt": [
+        3383232,
+        53184,
+        "9f7d100ba29172804aec300fce3b99f7227e2ac4654ea4aba7a468ea4e4a8a4e"
+      ],
+      "ss476-q45:answer": [
+        3436416,
+        51456,
+        "453d89563fddb878e9e2ca9d50788f589c0bf2b489365d19d5fd51e9d684c873"
+      ],
+      "ss476-q46:prompt": [
+        3487872,
+        51840,
+        "8fdcfdc8dc8948b12d9adc0e850a990e81c1ef84402abe594af62c1345bc014b"
+      ],
+      "ss476-q46:answer": [
+        3539712,
+        46656,
+        "63ab0f133c502e8f60da36dc362de8eff31cb552ffb608502ab987f71e4ccf99"
+      ],
+      "ss476-q47:prompt": [
+        3586368,
+        47424,
+        "8f49d783f239f8693f1e2660f2bd9feafeb8dbe716b73afc63a72493e091cb35"
+      ],
+      "ss476-q47:answer": [
+        3633792,
+        43776,
+        "001627444496d153bf029d02a73754e9cc78841b71bc63a27c2cbe0389ec7791"
+      ],
+      "ss476-q48:prompt": [
+        3677568,
+        57600,
+        "c2200fbee02524911b349855c36b00f80f3e1bbc4e47614ceba25b2bbf681dac"
+      ],
+      "ss476-q48:answer": [
+        3735168,
+        52032,
+        "80774d8d637bb219a15db167e80357972f10a4252ed51aa4ea2920b63ef5c1f9"
+      ],
+      "ss476-q49:prompt": [
+        3787200,
+        50688,
+        "5248c660e9fbc9265c9362982bcd2cdf45a0c321e8ae12a21c08e696b11adb94"
+      ],
+      "ss476-q49:answer": [
+        3837888,
+        46272,
+        "a4fb6c4dc33c209f6ca56bf2839b91b6f1be6756817b4639541ed507300ce67b"
+      ],
+      "ss476-q50:prompt": [
+        3884160,
+        70272,
+        "ec6e597b72f027ae3f1aa0099c91d73127c5b96778ffd9f2d35c5fd3e744d1f2"
+      ],
+      "ss476-q50:answer": [
+        3954432,
+        61632,
+        "f8f57251073bcefc530c82eafd0fde61a8ef143817edcc48fd55febcf977d92c"
+      ]
+    }
+  }
+}

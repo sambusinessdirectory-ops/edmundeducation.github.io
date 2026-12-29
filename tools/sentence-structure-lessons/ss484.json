@@ -1,0 +1,1747 @@
+{
+  "id": "ss484",
+  "order": 484,
+  "slug": "was-soon-to-discover",
+  "title": "「was soon to discover」預示不久後的發現",
+  "titleZh": "「was soon to discover」預示不久後的發現",
+  "titleEn": "Looking ahead in a story with “was soon to discover”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss484-formula-01",
+      "formula": "Subject + was / were soon to discover that + clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss484-example-01",
+      "en": "I was soon to discover that the problem was far more serious than it appeared.",
+      "zh": "不久後我便會發現，問題遠比看來嚴重。",
+      "highlight": "I was soon to discover that"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss484-benefit-01",
+      "zh": "故事剛提到問題時，第一個例句便預告敘述者不久後會發現問題遠比表面嚴重。讀者可以先知道這個轉折，稍後才了解事情的經過。",
+      "en": "At the first sign of a problem, the example reveals that the narrator will soon discover how serious it is. Readers learn about this turn in the story before seeing how it unfolds.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss484-benefit-02",
+      "zh": "比較「I soon discovered」所說的已發生的事，本課句型讓敘述者仍然站在故事較早的一刻，向前望到即將出現的發現。",
+      "en": "“I soon discovered” directly reports an event. This structure lets the narrator stay at an earlier point in the story and look ahead to a discovery just around the corner.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss484-benefit-03",
+      "zh": "寫一群人最初的經歷時，可用「We were soon to discover」一次交代發現事情的人和相隔時間很短，然後用 that 引出具體發現。",
+      "en": "When describing a group’s first experience, “We were soon to discover” identifies who made the discovery and how little time passed. “That” then introduces the finding.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss484-rule-01",
+      "zh": "先找出誰發現事情。主語是 I、he、she 或單數名詞，就用 was。主語是 you、we、they 或複數名詞，就用 were。",
+      "en": "Identify the person making the discovery. Use “was” for “I”, “he”, “she” or a singular noun. Use “were” for “you”, “we”, “they” or a plural noun.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss484-rule-02",
+      "zh": "按「was / were + soon + to + discover」排列。to 後面用原形 discover。即使故事發生在過去，也不要把 discover 寫成 discovered。",
+      "en": "Follow the order “was / were + soon + to + discover”. Use the base form “discover” after “to”, even when the story is in the past.",
+      "examples": [
+        "They were soon to discover that the door was locked."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss484-rule-03",
+      "zh": "原句中的「shortly afterwards」或「before long」表示相隔時間短，可用 soon 代替。若原句說明在甚麼時候或地方作出發現，本課把這項資料放在 discover 和 that 之間。若地點是發現內容的一部分，就留在 that 後面。",
+      "en": "Use “soon” for a short interval such as “shortly afterwards” or “before long”. In this exercise, place a specific time or place of discovery between “discover” and “that”. Keep a place within the finding itself after “that”.",
+      "examples": [
+        "We were soon to discover at the station that our bags were still at home."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss484-rule-04",
+      "zh": "遇到「It did not take us long to find out」，把 us 改為 we 作主語。「不久便發現」的否定已由 soon 表達，不用再加 not。發現的內容本身若是否定，必須保留。",
+      "en": "For “It did not take us long to find out”, change “us” to the subject “we”. “Soon” expresses the short wait, so drop “not” from that frame. Preserve any negative in the finding itself.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss484-rule-05",
+      "zh": "若原句先寫發現的內容，再加「as … soon discovered」，改寫時把人放在句首。若用「Only moments later did … find out」，刪去倒裝的 did，還原主語。",
+      "en": "When the finding comes before “as … soon discovered”, move the person to the front. For “Only moments later did … find out”, remove the inverted “did” and restore subject order.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss484-rule-06",
+      "zh": "保留 that 後面的時間關係。當時已存在的情況可用 was 或 were。若某事在發現前已發生，則保留「had + 過去分詞」。",
+      "en": "Retain the timing after “that”. Use “was” or “were” for a state at that point. Keep “had + past participle” for an earlier event.",
+      "examples": [
+        "We were soon to discover that the tide had turned."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss484-rule-07",
+      "zh": "這是敘述者回顧已知結果時用的伏筆，並非當事人計劃去發現某事。若要交代日後才知道的消息而不強調時間短，可用「would later learn」。",
+      "en": "The narrator knows how events unfolded. The person in the story did not necessarily plan the discovery. For information obtained later without stressing a short interval, use “would later learn”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "從故事中較早的一刻向前看，每題用「was / were soon to discover」和 that 從句改寫成一句。先寫作出發現的人，若有具體的發現時間或地點，放在 discover 和 that 之間。",
+      "用 soon 代替泛指短時間的字眼，保留確切的時間、地點和發現內容的原有時態。問答題寫成陳述句。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Look ahead from an earlier point in a story. Write one sentence using “was / were soon to discover” and a that-clause. Begin with the person making the discovery. Put a specified time or place of discovery between “discover” and “that”.",
+      "Let “soon” replace general expressions of a short interval. Keep specific times, places and the tenses in the finding. Turn questions and replies into statements.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss484-q01",
+      "number": 1,
+      "prompt": "I soon found out I was lost.",
+      "promptZh": "我不久便發現自己迷路了。",
+      "starter": "I",
+      "answer": "I was soon to discover that I was lost.",
+      "answerZh": "不久後我便會發現自己迷路了。",
+      "highlight": "I was soon to discover that I was lost.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q02",
+      "number": 2,
+      "prompt": "Before long, we discovered he was right.",
+      "promptZh": "過了不久，我們發現他說得對。",
+      "starter": "We",
+      "answer": "We were soon to discover that he was right.",
+      "answerZh": "不久後我們便會發現他說得對。",
+      "highlight": "We were soon to discover that he was right.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q03",
+      "number": 3,
+      "prompt": "Amy soon learnt that maths was fun.",
+      "promptZh": "艾美很快便知道數學很有趣。",
+      "starter": "Amy",
+      "answer": "Amy was soon to discover that maths was fun.",
+      "answerZh": "不久後艾美便會發現數學很有趣。",
+      "highlight": "Amy was soon to discover that maths was fun.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q04",
+      "number": 4,
+      "prompt": "Shortly afterwards, they found out it was late.",
+      "promptZh": "不久後，他們發現時間已晚。",
+      "starter": "They",
+      "answer": "They were soon to discover that it was late.",
+      "answerZh": "不久後他們便會發現時間已晚。",
+      "highlight": "They were soon to discover that it was late.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q05",
+      "number": 5,
+      "prompt": "He soon discovered that cats can bite.",
+      "promptZh": "他不久便發現貓會咬人。",
+      "starter": "He",
+      "answer": "He was soon to discover that cats can bite.",
+      "answerZh": "不久後他便會發現貓會咬人。",
+      "highlight": "He was soon to discover that cats can bite.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q06",
+      "number": 6,
+      "prompt": "It did not take her long to find out she had won.",
+      "promptZh": "她沒過多久便知道自己贏了。",
+      "starter": "She",
+      "answer": "She was soon to discover that she had won.",
+      "answerZh": "不久後她便會發現自己贏了。",
+      "highlight": "She was soon to discover that she had won.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q07",
+      "number": 7,
+      "prompt": "The boys learnt before long that the hill was steep.",
+      "promptZh": "男孩們不久便知道山坡很陡斜。",
+      "starter": "The",
+      "answer": "The boys were soon to discover that the hill was steep.",
+      "answerZh": "不久後男孩們便會發現山坡很陡斜。",
+      "highlight": "The boys were soon to discover that the hill was steep.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q08",
+      "number": 8,
+      "prompt": "The tap leaked, as I soon discovered.",
+      "promptZh": "水龍頭漏水，這是我不久後便發現的事。",
+      "starter": "I",
+      "answer": "I was soon to discover that the tap leaked.",
+      "answerZh": "不久後我便會發現水龍頭漏水。",
+      "highlight": "I was soon to discover that the tap leaked.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q09",
+      "number": 9,
+      "prompt": "Sam found out shortly afterwards that Ben could swim.",
+      "promptZh": "阿森不久後得知阿賓懂得游泳。",
+      "starter": "Sam",
+      "answer": "Sam was soon to discover that Ben could swim.",
+      "answerZh": "不久後阿森便會發現阿賓懂得游泳。",
+      "highlight": "Sam was soon to discover that Ben could swim.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q10",
+      "number": 10,
+      "prompt": "We soon discovered there was no milk.",
+      "promptZh": "我們不久便發現沒有牛奶。",
+      "starter": "We",
+      "answer": "We were soon to discover that there was no milk.",
+      "answerZh": "不久後我們便會發現沒有牛奶。",
+      "highlight": "We were soon to discover that there was no milk.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q11",
+      "number": 11,
+      "prompt": "It did not take the twins long to discover the piano was old.",
+      "promptZh": "那對雙胞胎不久便發現鋼琴很舊。",
+      "starter": "The",
+      "answer": "The twins were soon to discover that the piano was old.",
+      "answerZh": "不久後那對雙胞胎便會發現鋼琴很舊。",
+      "highlight": "The twins were soon to discover that the piano was old.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q12",
+      "number": 12,
+      "prompt": "What did I soon find out? That my ticket was missing.",
+      "promptZh": "我不久後發現甚麼？車票不見了。",
+      "starter": "I",
+      "answer": "I was soon to discover that my ticket was missing.",
+      "answerZh": "不久後我便會發現車票不見了。",
+      "highlight": "I was soon to discover that my ticket was missing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss484-q13",
+      "number": 13,
+      "prompt": "The weather had changed, as our guide soon learnt.",
+      "promptZh": "天氣已經轉變，領隊不久後便知道了。",
+      "starter": "Our",
+      "answer": "Our guide was soon to discover that the weather had changed.",
+      "answerZh": "不久後領隊便會發現天氣已經轉變。",
+      "highlight": "Our guide was soon to discover that the weather had changed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q14",
+      "number": 14,
+      "prompt": "Before long, you found out nobody could help.",
+      "promptZh": "你不久便發現沒有人能幫忙。",
+      "starter": "You",
+      "answer": "You were soon to discover that nobody could help.",
+      "answerZh": "不久後你便會發現沒有人能幫忙。",
+      "highlight": "You were soon to discover that nobody could help.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q15",
+      "number": 15,
+      "prompt": "A little later, the driver discovered the road was blocked.",
+      "promptZh": "過了一會，司機發現道路受阻。",
+      "starter": "The",
+      "answer": "The driver was soon to discover that the road was blocked.",
+      "answerZh": "不久後司機便會發現道路受阻。",
+      "highlight": "The driver was soon to discover that the road was blocked.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q16",
+      "number": 16,
+      "prompt": "My older sister soon realised that her friends had left.",
+      "promptZh": "姐姐很快便察覺朋友們已離開。",
+      "starter": "My",
+      "answer": "My older sister was soon to discover that her friends had left.",
+      "answerZh": "不久後姐姐便會發現朋友們已離開。",
+      "highlight": "My older sister was soon to discover that her friends had left.",
+      "acceptedAnswers": [
+        "My elder sister was soon to discover that her friends had left."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q17",
+      "number": 17,
+      "prompt": "Roses needed plenty of sun. They soon discovered this.",
+      "promptZh": "玫瑰需要充足的陽光。他們不久便發現這一點。",
+      "starter": "They",
+      "answer": "They were soon to discover that roses needed plenty of sun.",
+      "answerZh": "不久後他們便會發現玫瑰需要充足的陽光。",
+      "highlight": "They were soon to discover that roses needed plenty of sun.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q18",
+      "number": 18,
+      "prompt": "It was not long before Ron discovered the map was wrong.",
+      "promptZh": "沒過多久，朗便發現地圖有誤。",
+      "starter": "Ron",
+      "answer": "Ron was soon to discover that the map was wrong.",
+      "answerZh": "不久後朗便會發現地圖有誤。",
+      "highlight": "Ron was soon to discover that the map was wrong.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q19",
+      "number": 19,
+      "prompt": "We soon found out that the key had been moved.",
+      "promptZh": "我們不久便發現鎖匙已被移到別處。",
+      "starter": "We",
+      "answer": "We were soon to discover that the key had been moved.",
+      "answerZh": "不久後我們便會發現鎖匙已被移到別處。",
+      "highlight": "We were soon to discover that the key had been moved.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q20",
+      "number": 20,
+      "prompt": "Before long, the children learnt that the pond was shallow.",
+      "promptZh": "過了不久，孩子們得知池水很淺。",
+      "starter": "The",
+      "answer": "The children were soon to discover that the pond was shallow.",
+      "answerZh": "不久後孩子們便會發現池水很淺。",
+      "highlight": "The children were soon to discover that the pond was shallow.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q21",
+      "number": 21,
+      "prompt": "The shop, I soon learnt, closed on Tuesdays.",
+      "promptZh": "我不久便得知店舖逢星期二休息。",
+      "starter": "I",
+      "answer": "I was soon to discover that the shop closed on Tuesdays.",
+      "answerZh": "不久後我便會發現店舖逢星期二休息。",
+      "highlight": "I was soon to discover that the shop closed on Tuesdays.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q22",
+      "number": 22,
+      "prompt": "Her parents discovered a short while later that she could draw well.",
+      "promptZh": "過了不久，她父母發現她很擅長繪畫。",
+      "starter": "Her",
+      "answer": "Her parents were soon to discover that she could draw well.",
+      "answerZh": "不久後她父母便會發現她很擅長繪畫。",
+      "highlight": "Her parents were soon to discover that she could draw well.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q23",
+      "number": 23,
+      "prompt": "It was not long before the coach found out that neither player was fit to play.",
+      "promptZh": "教練沒多久便發現兩名球員的身體狀況都不宜上陣。",
+      "starter": "The",
+      "answer": "The coach was soon to discover that neither player was fit to play.",
+      "answerZh": "不久後教練便會發現兩名球員的身體狀況都不宜上陣。",
+      "highlight": "The coach was soon to discover that neither player was fit to play.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q24",
+      "number": 24,
+      "prompt": "Who soon learnt that breakfast cost extra? The guests did.",
+      "promptZh": "誰不久便得知早餐要另付費用？住客。",
+      "starter": "The",
+      "answer": "The guests were soon to discover that breakfast cost extra.",
+      "answerZh": "不久後住客便會發現早餐要另付費用。",
+      "highlight": "The guests were soon to discover that breakfast cost extra.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss484-q25",
+      "number": 25,
+      "prompt": "Only moments later did we find out that our train had been cancelled.",
+      "promptZh": "過了片刻，我們才發現列車已取消。",
+      "starter": "We",
+      "answer": "We were soon to discover that our train had been cancelled.",
+      "answerZh": "不久後我們便會發現列車已取消。",
+      "highlight": "We were soon to discover that our train had been cancelled.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q26",
+      "number": 26,
+      "prompt": "On my first morning, I soon discovered everyone spoke Cantonese.",
+      "promptZh": "第一個早上，我很快便發現人人都說廣東話。",
+      "starter": "I",
+      "answer": "I was soon to discover on my first morning that everyone spoke Cantonese.",
+      "answerZh": "不久後，就在第一個早上，我便會發現人人都說廣東話。",
+      "highlight": "I was soon to discover on my first morning that everyone spoke Cantonese.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q27",
+      "number": 27,
+      "prompt": "It did not take Mandy long to realise that she had beaten the record.",
+      "promptZh": "曼迪很快便察覺自己打破了紀錄。",
+      "starter": "Mandy",
+      "answer": "Mandy was soon to discover that she had beaten the record.",
+      "answerZh": "不久後曼迪便會發現自己打破了紀錄。",
+      "highlight": "Mandy was soon to discover that she had beaten the record.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q28",
+      "number": 28,
+      "prompt": "Before long, the farmers discovered their fields had been flooded.",
+      "promptZh": "過了不久，農夫們發現自己的農田已被水淹沒。",
+      "starter": "The",
+      "answer": "The farmers were soon to discover that their fields had been flooded.",
+      "answerZh": "不久後農夫們便會發現自己的農田已被水淹沒。",
+      "highlight": "The farmers were soon to discover that their fields had been flooded.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q29",
+      "number": 29,
+      "prompt": "His mother’s brother lived nearby. He found that out a little later.",
+      "promptZh": "他的舅父住在附近。他過了一會便發現這一點。",
+      "starter": "He",
+      "answer": "He was soon to discover that his mother’s brother lived nearby.",
+      "answerZh": "不久後他便會發現舅父就住在附近。",
+      "highlight": "He was soon to discover that his mother’s brother lived nearby.",
+      "acceptedAnswers": [
+        "He was soon to discover that his uncle lived nearby."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q30",
+      "number": 30,
+      "prompt": "Shortly afterwards, our team learnt that more time was needed.",
+      "promptZh": "不久後，我們的小組得知還需要更多時間。",
+      "starter": "Our",
+      "answer": "Our team was soon to discover that more time was needed.",
+      "answerZh": "不久後我們的小組便會發現還需要更多時間。",
+      "highlight": "Our team was soon to discover that more time was needed.",
+      "acceptedAnswers": [
+        "Our team were soon to discover that more time was needed."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q31",
+      "number": 31,
+      "prompt": "My neighbours soon found out the lift did not serve their floor.",
+      "promptZh": "鄰居不久便發現升降機不停他們那一層。",
+      "starter": "My",
+      "answer": "My neighbours were soon to discover that the lift did not serve their floor.",
+      "answerZh": "不久後鄰居便會發現升降機不停他們那一層。",
+      "highlight": "My neighbours were soon to discover that the lift did not serve their floor.",
+      "acceptedAnswers": [
+        "My neighbours were soon to discover that the lift didn't serve their floor."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q32",
+      "number": 32,
+      "prompt": "The story, as the editor soon discovered, was only partly true.",
+      "promptZh": "編輯不久後發現報道只有部分屬實。",
+      "starter": "The",
+      "answer": "The editor was soon to discover that the story was only partly true.",
+      "answerZh": "不久後編輯便會發現報道只有部分屬實。",
+      "highlight": "The editor was soon to discover that the story was only partly true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q33",
+      "number": 33,
+      "prompt": "At the market, we quickly learnt that prices had doubled.",
+      "promptZh": "我們在街市很快便得知價格已升了一倍。",
+      "starter": "We",
+      "answer": "We were soon to discover at the market that prices had doubled.",
+      "answerZh": "不久後我們便會在街市發現價格已升了一倍。",
+      "highlight": "We were soon to discover at the market that prices had doubled.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q34",
+      "number": 34,
+      "prompt": "It was not long before Ella realised her name had been left off the list.",
+      "promptZh": "艾拉沒多久便察覺名單漏了她的名字。",
+      "starter": "Ella",
+      "answer": "Ella was soon to discover that her name had been left off the list.",
+      "answerZh": "不久後艾拉便會發現名單漏了她的名字。",
+      "highlight": "Ella was soon to discover that her name had been left off the list.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q35",
+      "number": 35,
+      "prompt": "It took the swimmers only a short time to discover the current was stronger than usual.",
+      "promptZh": "泳手們只花了很短時間便發現水流比平日強。",
+      "starter": "The",
+      "answer": "The swimmers were soon to discover that the current was stronger than usual.",
+      "answerZh": "不久後泳手們便會發現水流比平日強。",
+      "highlight": "The swimmers were soon to discover that the current was stronger than usual.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q36",
+      "number": 36,
+      "prompt": "What did I find out a little later? The bus went in the opposite direction.",
+      "promptZh": "我過了一會發現甚麼？巴士往相反方向行駛。",
+      "starter": "I",
+      "answer": "I was soon to discover that the bus went in the opposite direction.",
+      "answerZh": "不久後我便會發現巴士往相反方向行駛。",
+      "highlight": "I was soon to discover that the bus went in the opposite direction.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q37",
+      "number": 37,
+      "prompt": "Only a short while later did they discover that the library was already closed.",
+      "promptZh": "過了不久，他們才發現圖書館已經關門。",
+      "starter": "They",
+      "answer": "They were soon to discover that the library was already closed.",
+      "answerZh": "不久後他們便會發現圖書館已經關門。",
+      "highlight": "They were soon to discover that the library was already closed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss484-q38",
+      "number": 38,
+      "prompt": "Both children could speak French, as our hosts soon found out.",
+      "promptZh": "兩個孩子都會說法文，接待我們的主人不久便知道了。",
+      "starter": "Our",
+      "answer": "Our hosts were soon to discover that both children could speak French.",
+      "answerZh": "不久後接待我們的主人便會發現兩個孩子都會說法文。",
+      "highlight": "Our hosts were soon to discover that both children could speak French.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q39",
+      "number": 39,
+      "prompt": "Before long, the manager realised that the figures did not add up.",
+      "promptZh": "過了不久，經理察覺數字合計起來不對。",
+      "starter": "The",
+      "answer": "The manager was soon to discover that the figures did not add up.",
+      "answerZh": "不久後經理便會發現數字合計起來不對。",
+      "highlight": "The manager was soon to discover that the figures did not add up.",
+      "acceptedAnswers": [
+        "The manager was soon to discover that the figures didn't add up."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q40",
+      "number": 40,
+      "prompt": "At camp, Joe and I soon found out that our tent leaked badly.",
+      "promptZh": "阿祖和我在營地很快便發現帳篷漏水嚴重。",
+      "starter": "Joe",
+      "answer": "Joe and I were soon to discover at camp that our tent leaked badly.",
+      "answerZh": "不久後阿祖和我便會在營地發現帳篷漏水嚴重。",
+      "highlight": "Joe and I were soon to discover at camp that our tent leaked badly.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q41",
+      "number": 41,
+      "prompt": "The passengers learnt shortly afterwards that their bags had been sent to another airport.",
+      "promptZh": "乘客不久後得知行李已被送到另一個機場。",
+      "starter": "The",
+      "answer": "The passengers were soon to discover that their bags had been sent to another airport.",
+      "answerZh": "不久後乘客便會發現行李已被送到另一個機場。",
+      "highlight": "The passengers were soon to discover that their bags had been sent to another airport.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q42",
+      "number": 42,
+      "prompt": "The piece, I soon discovered, was much harder than it sounded.",
+      "promptZh": "我不久便發現這首樂曲遠比聽來困難。",
+      "starter": "I",
+      "answer": "I was soon to discover that the piece was much harder than it sounded.",
+      "answerZh": "不久後我便會發現這首樂曲遠比聽來困難。",
+      "highlight": "I was soon to discover that the piece was much harder than it sounded.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q43",
+      "number": 43,
+      "prompt": "It was not long before the new teacher learnt that several pupils had already read the book.",
+      "promptZh": "沒過多久，新老師便知道幾名學生已讀過這本書。",
+      "starter": "The",
+      "answer": "The new teacher was soon to discover that several pupils had already read the book.",
+      "answerZh": "不久後新老師便會發現幾名學生已讀過這本書。",
+      "highlight": "The new teacher was soon to discover that several pupils had already read the book.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q44",
+      "number": 44,
+      "prompt": "We quickly realised that the path ended at the next bend.",
+      "promptZh": "我們很快便察覺小徑在下一個彎位到了盡頭。",
+      "starter": "We",
+      "answer": "We were soon to discover that the path ended at the next bend.",
+      "answerZh": "不久後我們便會發現小徑在下一個彎位到了盡頭。",
+      "highlight": "We were soon to discover that the path ended at the next bend.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q45",
+      "number": 45,
+      "prompt": "Only moments later did Sally realise that she had left the wrong message on the phone.",
+      "promptZh": "過了片刻，莎莉才察覺自己在電話裏留錯了口訊。",
+      "starter": "Sally",
+      "answer": "Sally was soon to discover that she had left the wrong message on the phone.",
+      "answerZh": "不久後莎莉便會發現自己在電話裏留錯了口訊。",
+      "highlight": "Sally was soon to discover that she had left the wrong message on the phone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q46",
+      "number": 46,
+      "prompt": "Winning the first game would not be enough, as the players soon discovered.",
+      "promptZh": "單是贏了首場比賽還不夠，球員不久便發現這一點。",
+      "starter": "The",
+      "answer": "The players were soon to discover that winning the first game would not be enough.",
+      "answerZh": "不久後球員便會發現單是贏了首場比賽還不夠。",
+      "highlight": "The players were soon to discover that winning the first game would not be enough.",
+      "acceptedAnswers": [
+        "The players were soon to discover that winning the first game wouldn't be enough."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q47",
+      "number": 47,
+      "prompt": "Who soon found out that the noise came from behind the fridge? My older brother and I did.",
+      "promptZh": "誰不久便發現聲音來自雪櫃後面？哥哥和我。",
+      "starter": "My",
+      "answer": "My older brother and I were soon to discover that the noise came from behind the fridge.",
+      "answerZh": "不久後哥哥和我便會發現聲音來自雪櫃後面。",
+      "highlight": "My older brother and I were soon to discover that the noise came from behind the fridge.",
+      "acceptedAnswers": [
+        "My elder brother and I were soon to discover that the noise came from behind the fridge."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q48",
+      "number": 48,
+      "prompt": "It did not take the artist long to find out her painting had been hung upside down.",
+      "promptZh": "畫家沒多久便發現自己的畫被倒掛了。",
+      "starter": "The",
+      "answer": "The artist was soon to discover that her painting had been hung upside down.",
+      "answerZh": "不久後畫家便會發現自己的畫被倒掛了。",
+      "highlight": "The artist was soon to discover that her painting had been hung upside down.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q49",
+      "number": 49,
+      "prompt": "The camera worked only in bright light. You discovered that shortly afterwards.",
+      "promptZh": "相機只在光線充足時才可運作。你不久後便發現這一點。",
+      "starter": "You",
+      "answer": "You were soon to discover that the camera worked only in bright light.",
+      "answerZh": "不久後你便會發現相機只在光線充足時才可運作。",
+      "highlight": "You were soon to discover that the camera worked only in bright light.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss484-q50",
+      "number": 50,
+      "prompt": "On the return journey, we soon found out the tide had covered the road.",
+      "promptZh": "回程時，我們不久便發現潮水已淹沒道路。",
+      "starter": "We",
+      "answer": "We were soon to discover on the return journey that the tide had covered the road.",
+      "answerZh": "不久後我們便會在回程時發現潮水已淹沒道路。",
+      "highlight": "We were soon to discover on the return journey that the tide had covered the road.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Subject + was / were soon to discover that + clause.",
+  "example": "I was soon to discover that the problem was far more serious than it appeared.",
+  "exampleZh": "不久後我便會發現，問題遠比看來嚴重。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss484.pdf",
+    "briefPage": 139,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "e97e050134b0771e4e57666e7bc5d77c6f30452b020a024ec5194748ae4f35da",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss484.03100f2d66661df3c44c87f45b62b967.bin",
+    "bytes": 3298368,
+    "sha256": "03100f2d66661df3c44c87f45b62b967d407880451d7110f7ce392f77561bf69",
+    "ranges": {
+      "ss484-example-01": [
+        0,
+        38784,
+        "a337b9fdd4fa0625b02194c46ff4bc99d5785737a8697925c5e18bc5a058d8c2"
+      ],
+      "ss484-q01:prompt": [
+        38784,
+        20736,
+        "329d5c0ed36571d396aa374f004424865a0c7dfe60deedbaedda67a93ab25eda"
+      ],
+      "ss484-q01:answer": [
+        59520,
+        24384,
+        "bb1b51f03c85a5e48ff67a03ed65eee3f8208c35ca9175e05a8be1001d1bd40a"
+      ],
+      "ss484-q02:prompt": [
+        83904,
+        23616,
+        "784e516edceb472105c324e1ed87cd4e9d3ff4adc87bf5db0e2a6b085e5e20e1"
+      ],
+      "ss484-q02:answer": [
+        107520,
+        24384,
+        "f823320d5ccf153119bc06b98b3287e6210fdc86653b54687959df6f88682018"
+      ],
+      "ss484-q03:prompt": [
+        131904,
+        23808,
+        "ba8bdb2ab0669227ab9b07b8f0864beeb4dab984e82b5066767af4abeee96ac6"
+      ],
+      "ss484-q03:answer": [
+        155712,
+        27648,
+        "81046fc560b38560f857c46af7b031dbd94e2e8a46a961ceb98e3f00fcf5b6ce"
+      ],
+      "ss484-q04:prompt": [
+        183360,
+        25728,
+        "619bb300e56150585bdb7bfbb70af4d40da5c5d334fc29e88250e7604415ad0d"
+      ],
+      "ss484-q04:answer": [
+        209088,
+        24576,
+        "6632e8717b2767c6961f0ca9da94928d5cf78d1dc8315207b72a508f8c89fa26"
+      ],
+      "ss484-q05:prompt": [
+        233664,
+        24960,
+        "cb50d5fabdd83ead6e69be95b51312844d6ba41b29c4c4205813b78b415735ae"
+      ],
+      "ss484-q05:answer": [
+        258624,
+        26496,
+        "dcb513cc3f82b17a273b839103f106b45a56a1f8c7d7025a24aedcf088ce85de"
+      ],
+      "ss484-q06:prompt": [
+        285120,
+        26688,
+        "9791cd81538ec31da3bb5abd019dfdee0c34343b7d4ff35f933abe6c3e258c3f"
+      ],
+      "ss484-q06:answer": [
+        311808,
+        23616,
+        "7d9004e9416431d3d3f30d58b2e316d13c0399e93eb3fbf9938a4d3e033eb529"
+      ],
+      "ss484-q07:prompt": [
+        335424,
+        28032,
+        "7467a88821b10e9fd45ea824483250acad41d6c691f9e1caeb2b2edcb505a8d2"
+      ],
+      "ss484-q07:answer": [
+        363456,
+        28608,
+        "c5c6386944deb7304f3237f45a26d5b3b6610fa64ccf03575c7b5513599445b6"
+      ],
+      "ss484-q08:prompt": [
+        392064,
+        23808,
+        "49f2ccb29f753d6a358f16458cd4620b81cec99e4512ad8cbf0bbbec31a6a87c"
+      ],
+      "ss484-q08:answer": [
+        415872,
+        24384,
+        "97610e973514e5072dfcf06eada3b4646596a61bf75c903b3cb79e0db315cb52"
+      ],
+      "ss484-q09:prompt": [
+        440256,
+        28608,
+        "427c438acba1136bfda9127090a845a2850258a0b50ee6ecd946a341693c2ba8"
+      ],
+      "ss484-q09:answer": [
+        468864,
+        26112,
+        "5c1f3696036a68f8cc59675cb49bc34fa92071ce83247c586a6807057338cba6"
+      ],
+      "ss484-q10:prompt": [
+        494976,
+        22848,
+        "2835ff63f483e1aefcc1a0b0cd18819ea687b9f595eedbc11d22ac4bad62373d"
+      ],
+      "ss484-q10:answer": [
+        517824,
+        26496,
+        "93093daf7186e802d1c32cdafe3f7659490f7414488e572c568dae773be12e37"
+      ],
+      "ss484-q11:prompt": [
+        544320,
+        33216,
+        "ab221fd85a33991d5a2ded1ad17254a4028ba30d0bc7ea02e205d4f630b22eef"
+      ],
+      "ss484-q11:answer": [
+        577536,
+        31296,
+        "4c59bd5433e533de6e6b0155f3e0c6d0e79149e5be5c4415815d17869c26ae49"
+      ],
+      "ss484-q12:prompt": [
+        608832,
+        30336,
+        "87882d139ef4538741627966e0264537ca462b1749f71a743ce8523e50ad39b5"
+      ],
+      "ss484-q12:answer": [
+        639168,
+        28224,
+        "2b18cbbd3abab044e8f84c5ef8bbe316eb0c7950a12354f46eb1a35c8231a0a1"
+      ],
+      "ss484-q13:prompt": [
+        667392,
+        27264,
+        "a23dbd232112ff72ea363c894300b9ea4e3ed2d579af2944ce3197086f5283e2"
+      ],
+      "ss484-q13:answer": [
+        694656,
+        30528,
+        "40d6a1666bd42ecd146106161067b948cb8062c37768fb8608015feec9d90c31"
+      ],
+      "ss484-q14:prompt": [
+        725184,
+        25344,
+        "c7e7ef9b05350efeace9125246bf7388db8f73fc754b917ce6ba2464b3d9670d"
+      ],
+      "ss484-q14:answer": [
+        750528,
+        26496,
+        "66831a2c05bd48ca376afdbe76220ba8b9c6546b5fa07501627862c2f9b2060b"
+      ],
+      "ss484-q15:prompt": [
+        777024,
+        32064,
+        "7426de7008dcf3a5f1b60b228eb8157efcb95faed4675c616450e5777e08c2dc"
+      ],
+      "ss484-q15:answer": [
+        809088,
+        31104,
+        "14dbcc4ff93104128b6aaca0fd6c11d2d9bf06e4fd0f3ec57d8dc2d40482ae66"
+      ],
+      "ss484-q16:prompt": [
+        840192,
+        31104,
+        "f3b36e955c92c2dc63dfce660ea16784f972d955f7c0e84bf0cda536f05125f5"
+      ],
+      "ss484-q16:answer": [
+        871296,
+        34752,
+        "72d5a83b2299e895655606ae2a8dd202e74c838577ffb5b91832de957f6b00ea"
+      ],
+      "ss484-q17:prompt": [
+        906048,
+        33216,
+        "f06df79538aebea16346310dfb3789a2caba9039f610aba2bc5d1709a1b5533d"
+      ],
+      "ss484-q17:answer": [
+        939264,
+        33024,
+        "c8b99d66d46a7b05f222f7895b1f253f4aae59940dc554570e7a8eefe78fe7f5"
+      ],
+      "ss484-q18:prompt": [
+        972288,
+        29952,
+        "878cc517959d761dadcb5e09b9cd687ba5633ed97e5a0d98220016541f4f0a12"
+      ],
+      "ss484-q18:answer": [
+        1002240,
+        27264,
+        "ac249ca12aea681a8a20c564dcb2f4100d89b3c04a74cc6388e2298d19a78a02"
+      ],
+      "ss484-q19:prompt": [
+        1029504,
+        25152,
+        "9021f13366678db21b62a54301419728520ef7d6ee5b9b1bd716f526e206c606"
+      ],
+      "ss484-q19:answer": [
+        1054656,
+        27648,
+        "f2d542d7041b44fe5ca7f76a28e748e10fa94a19aab9475ae4ffd4648f3a4bea"
+      ],
+      "ss484-q20:prompt": [
+        1082304,
+        29184,
+        "535192bf4935ff70a74effd59700fde8e3338b5d7e7e8808bdc61f646ef017e2"
+      ],
+      "ss484-q20:answer": [
+        1111488,
+        31296,
+        "33104fa274969542c5640e5793077c04232d6614338ee1cf8e5fadbf2ad13ac1"
+      ],
+      "ss484-q21:prompt": [
+        1142784,
+        27072,
+        "2fbd47fed37ba93e5444fbaf058ec8bc11cf89c85bd7272975f7d8cdfd63c18a"
+      ],
+      "ss484-q21:answer": [
+        1169856,
+        30720,
+        "31b9b966ab5698f8faec9ffa148c90991522469dd177d660c527d64916fd1b82"
+      ],
+      "ss484-q22:prompt": [
+        1200576,
+        33984,
+        "a9746d74fdfb41abc0349b5d02f80a088ceb37334d5b9c46f239f0c2cf548cd7"
+      ],
+      "ss484-q22:answer": [
+        1234560,
+        29760,
+        "aa16467d31162009b59d42426467fdf3795632cdf2bcf3c2ded9aee1e8ffc570"
+      ],
+      "ss484-q23:prompt": [
+        1264320,
+        37824,
+        "4f5956538a20cb866da3b6f535abe44a7b54a7eab69968b2cb3de929d4e9dffb"
+      ],
+      "ss484-q23:answer": [
+        1302144,
+        33408,
+        "99754d787412b9457d03c7cd2fe928cbe2fbcd3ebc8b058b8a97585969b4c499"
+      ],
+      "ss484-q24:prompt": [
+        1335552,
+        33216,
+        "0f2b366d8cfeffc629ecb6867b97b0d3b083c8e5415a9c605c1cff77c79ef930"
+      ],
+      "ss484-q24:answer": [
+        1368768,
+        31296,
+        "f1f01821b2444a0637df24224301cf839f1b5dd86457666a6952cedac6c94311"
+      ],
+      "ss484-q25:prompt": [
+        1400064,
+        36480,
+        "2dbbd21e06d6539a5672515a5717df9dea771e0ac51ab8624073e0eb1763d47b"
+      ],
+      "ss484-q25:answer": [
+        1436544,
+        28992,
+        "1279cbdfd2b85fd497b34ad835053ce450e2a0f0f5a3f38912d96cabc490d364"
+      ],
+      "ss484-q26:prompt": [
+        1465536,
+        37056,
+        "1e339ef4b1ed33c40e1c49c4f18007adcf033e3902d3997c7d04bdad50a0a88e"
+      ],
+      "ss484-q26:answer": [
+        1502592,
+        40704,
+        "710dae6233f62f602e3419973a2fb7a67be760df9b43fc0142ef172d6112d675"
+      ],
+      "ss484-q27:prompt": [
+        1543296,
+        35136,
+        "7be8ca9192519407fbcbfcd151e15a9109a72a9a9ae15d93c127b89a65b9bb03"
+      ],
+      "ss484-q27:answer": [
+        1578432,
+        31680,
+        "3ebd91e2108c30f2b7926ecf35d9f98a48e2fc04e359e46050d56438a238eb0a"
+      ],
+      "ss484-q28:prompt": [
+        1610112,
+        33600,
+        "9001b8a5b33166033c0f9c7b52d93beb658d7995b54b6f97b4566dbda2c15ce0"
+      ],
+      "ss484-q28:answer": [
+        1643712,
+        32640,
+        "c34a5ae02875d501c8f4cd63fe9c8c08a63a4702b111a681dfc4aaeda01c5b0f"
+      ],
+      "ss484-q29:prompt": [
+        1676352,
+        36096,
+        "493f7d12cd4f1f56a3cabe60e1a968803456c6ccbd1c96995331b5905510babf"
+      ],
+      "ss484-q29:answer": [
+        1712448,
+        32064,
+        "c038ae1956eba0f40123a801c910bc25d9c026cb15655c2e8e8d69c5d8a15302"
+      ],
+      "ss484-q30:prompt": [
+        1744512,
+        31488,
+        "949a06ba5242198b5bbdf8489eb8eb737a675e0334deb62cdc2b738af980710a"
+      ],
+      "ss484-q30:answer": [
+        1776000,
+        29952,
+        "601e0d4e5823006e608799bbaef082a212b8e2614f4c9b0a14027c9b88817a87"
+      ],
+      "ss484-q31:prompt": [
+        1805952,
+        30912,
+        "089a949bdc1d40622b14478e13be4f870a24ac286a52b444bafc0403da98d352"
+      ],
+      "ss484-q31:answer": [
+        1836864,
+        37440,
+        "36e6217e88c0d3eb3d7c96d750a17d3f9fa9ec3794f8f2b8381fb7e4641b1484"
+      ],
+      "ss484-q32:prompt": [
+        1874304,
+        36288,
+        "d291db6bd4048e0e60a6494355fe8e41592349f71cddfadd4f4d6c65453a82e8"
+      ],
+      "ss484-q32:answer": [
+        1910592,
+        37632,
+        "df05fb92856b93b0f3797f483516723d03442164f0a2c597e118b08b8bd81add"
+      ],
+      "ss484-q33:prompt": [
+        1948224,
+        29376,
+        "1e81cbefa1be441f124c3104af92790cf15ac47eea291c100e6d27939a8687c3"
+      ],
+      "ss484-q33:answer": [
+        1977600,
+        32064,
+        "ee87b5bc977a176c23ba14e47b8dbc7fa4b0d436bf357eec1e70cf366b9dce01"
+      ],
+      "ss484-q34:prompt": [
+        2009664,
+        35904,
+        "55fd671162fa8ee07e3b81452fd4acf3c3509a175740ad1374aa49d16472ce49"
+      ],
+      "ss484-q34:answer": [
+        2045568,
+        33984,
+        "d997afae17c3082488606aa93c7d1c5982af2b75555350c882c94619596fbebd"
+      ],
+      "ss484-q35:prompt": [
+        2079552,
+        42432,
+        "3ff30cb0ad2cbafa742daca97bd9497048f4d8b03c502f011bf841a942164794"
+      ],
+      "ss484-q35:answer": [
+        2121984,
+        36864,
+        "57d13e7b87afe03a542059b5e213817fa7e4c27ab1ac2367e04abc7aa95938a7"
+      ],
+      "ss484-q36:prompt": [
+        2158848,
+        40320,
+        "616a76d5843f140efe976d97d4897bd0626c2a8c7dd7cd535f13888aac20dff7"
+      ],
+      "ss484-q36:answer": [
+        2199168,
+        35904,
+        "bc2c4cdd9f05806e2878761c59f7435b276a6a1eace362b7eda136017e3bd9d9"
+      ],
+      "ss484-q37:prompt": [
+        2235072,
+        41088,
+        "09020ac26bfbe203d5c5892a3580a33ba44aec39c2973c99f990fd89eacd6088"
+      ],
+      "ss484-q37:answer": [
+        2276160,
+        34176,
+        "5e8c27579e3bfc37c056bf941b19b67908730a6a53995a0407900bb975e396ef"
+      ],
+      "ss484-q38:prompt": [
+        2310336,
+        33984,
+        "b936e8f80a01a74495ef5d822c4562250469a7a277f00a32e27ac9ac4fd79565"
+      ],
+      "ss484-q38:answer": [
+        2344320,
+        34560,
+        "de64387292e338f888789f949cce1cfc336621f413cd0b808c4367e2b40f079e"
+      ],
+      "ss484-q39:prompt": [
+        2378880,
+        34560,
+        "50ba30bdad7990d781404be798f3324a41cd65fa0c56f24bbb4faacd064802a2"
+      ],
+      "ss484-q39:answer": [
+        2413440,
+        34176,
+        "b274a0b5cf3577fe9a7bdb79001490f3c4fd0aacbfc3b6809756491a65dfeb45"
+      ],
+      "ss484-q40:prompt": [
+        2447616,
+        33984,
+        "bc27185848d57b8a75194cfe230ac984dab43567f5d1d48e3108dd31a49d67eb"
+      ],
+      "ss484-q40:answer": [
+        2481600,
+        37824,
+        "8e982e81bb453e6809cbf26b869ded56d7e8031ffe5e33d473d5506b67332138"
+      ],
+      "ss484-q41:prompt": [
+        2519424,
+        44928,
+        "b8962cdad63fe464553c82d7e9b3485e41ff78e5d32c470d05c5b20a2ad290b8"
+      ],
+      "ss484-q41:answer": [
+        2564352,
+        42240,
+        "71fd6b05cf5033cd685f45c0cfb0888c232c7196ae727f4178d03916d7b00985"
+      ],
+      "ss484-q42:prompt": [
+        2606592,
+        33408,
+        "3c1380d0662bbce490b025496020027c3449b9fc9e27b870a021ebd556869bcb"
+      ],
+      "ss484-q42:answer": [
+        2640000,
+        34752,
+        "84ce829656c5f11418c4a673d48722a9cf2fb93881fea49fa40ca65e14ed3208"
+      ],
+      "ss484-q43:prompt": [
+        2674752,
+        42240,
+        "a66d66e81e2494d92a5e90ea27dc91f7385a38bb8cf82d22265b14eac1fdc7a5"
+      ],
+      "ss484-q43:answer": [
+        2716992,
+        40896,
+        "9521da84c41d197aab9c619807d040863b5cd694f588902e1080cadcf0cdcf8b"
+      ],
+      "ss484-q44:prompt": [
+        2757888,
+        30336,
+        "da1b118bbfb4173c55b443d6d3d2a28c395368d60f03d7c7c6aaebd464ae78f3"
+      ],
+      "ss484-q44:answer": [
+        2788224,
+        33408,
+        "dffc8bda58997c4f205e9b4ae02d3aa97d3def3e93e9430235695af0fedb00fa"
+      ],
+      "ss484-q45:prompt": [
+        2821632,
+        43392,
+        "fc272abd44c8dcfb00c0102e51f8577241e6fa0822c0bb188db3d20d5cdb173e"
+      ],
+      "ss484-q45:answer": [
+        2865024,
+        37248,
+        "eb5420ddeb66363e3861a3440637d3f8e2da118245d5e3c03f516889a8f1cae5"
+      ],
+      "ss484-q46:prompt": [
+        2902272,
+        36288,
+        "50c84ccfc2fd346fd590261e9642ab1a4d3f22cb07107ea6251c381b8c57b713"
+      ],
+      "ss484-q46:answer": [
+        2938560,
+        38016,
+        "22d1584f5c51e3d9aa52da3f8ccc2b8e1adb6464a5f34786fa9d7d6b96c016ae"
+      ],
+      "ss484-q47:prompt": [
+        2976576,
+        45120,
+        "beb285bd122e91ee92263b640789d3eb83efe4c80c3d5d829f824960fa1b7684"
+      ],
+      "ss484-q47:answer": [
+        3021696,
+        43776,
+        "714fc1082b1bc66e1941c26b18a4a4fe75d7f9b4333e187c6e2d1e0778aa3c88"
+      ],
+      "ss484-q48:prompt": [
+        3065472,
+        42624,
+        "aedfeeb408da41d8ed73473c07aec05b44b054bd812d1023c0c4bb476c83899c"
+      ],
+      "ss484-q48:answer": [
+        3108096,
+        39360,
+        "91d962c9d74e904e49470f1252e020df22ecf62d5db4b2be111a0f91d259ddd8"
+      ],
+      "ss484-q49:prompt": [
+        3147456,
+        40512,
+        "33baec9dbd7abf5811e1ed1793fdf8d221dbf1538a568eb4568c1728b565a3a8"
+      ],
+      "ss484-q49:answer": [
+        3187968,
+        34560,
+        "155036b49d6505eb0e5d9f2895db3dcc7d718ddd79753575ddb260c43e645235"
+      ],
+      "ss484-q50:prompt": [
+        3222528,
+        35328,
+        "4c47d42f575b3860a9c0c63994d41fb566952f4c806b708821d445785140172a"
+      ],
+      "ss484-q50:answer": [
+        3257856,
+        40512,
+        "e240673be81a164526ee0a7bb4d102c0f2c689ab0544cf718168446af77ebab4"
+      ]
+    }
+  }
+}

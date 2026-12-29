@@ -1,0 +1,1749 @@
+{
+  "id": "ss479",
+  "order": 479,
+  "slug": "or-so-we-assumed",
+  "title": "「or so we assumed」回顧大家未經查證的假設",
+  "titleZh": "「or so we assumed」回顧大家未經查證的假設",
+  "titleEn": "Reconsidering a shared assumption with “or so we assumed”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss479-formula-01",
+      "formula": "Main clause — or so we assumed. New evidence.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss479-example-01",
+      "en": "The data had already been verified — or so we assumed. The checklist was blank.",
+      "zh": "數據已經核實了，至少我們當時是這樣假定的。核對表卻是一片空白。",
+      "highlight": "The data had already been verified — or so we assumed."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss479-benefit-01",
+      "zh": "例句先說數據已核實，才交代這只是大家的假設。讀者見到核對表一片空白，便明白為甚麼值得再查一查。",
+      "en": "The example gives the claim about the data before identifying it as a shared assumption. The blank checklist then gives readers a reason to check again.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss479-benefit-02",
+      "zh": "回顧團隊的決定時，用 we 可以清楚表示自己也有這個想法。寫「or so we assumed」還能指出當時大家未有查證便信以為真。",
+      "en": "When reviewing a team decision, “we” includes you among those who held the view. “Or so we assumed” also shows that the group took it for granted without checking.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss479-benefit-03",
+      "zh": "把第二句留給一項實際發現，便可以事實帶出疑問。例如大家以為水箱已滿，接着寫「The gauge read zero.」，便不用斷言大家一定弄錯了。",
+      "en": "Save the second sentence for an observation. If the group assumed the tank was full, “The gauge read zero” raises a doubt without insisting that the group was wrong.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss479-rule-01",
+      "zh": "找出大家認為屬實的內容，先寫成完整主句。刪去「We assumed that」，在主句後加破折號和「or so we assumed」。這裏 so 代替整個假設。",
+      "en": "Identify the claim the group accepted and state it in full. Remove “We assumed that” and add a dash followed by “or so we assumed”. “So” stands for the whole assumption.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss479-rule-02",
+      "zh": "原句若用「Our assumption was that …」或「We took it for granted that …」，可取出 that 後的內容。原句若說大家沒有懷疑某事，也可以按這個意思改寫。",
+      "en": "After “Our assumption was that …” or “We took it for granted that …”, extract the clause following “that”. A claim nobody in the group questioned can also express an assumption.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss479-rule-03",
+      "zh": "若原句用「It never occurred to us that …」，先找出大家沒想過的可能。本課假設大家當時認定相反的情況屬實。例如沒想過瓶子是空的，就表示當時以為瓶裏有東西。",
+      "en": "With “It never occurred to us that …”, identify the possibility the group overlooked. In these items, take the group to have assumed the opposite. For example, if it never occurred to us that a bottle was empty, we assumed it contained something.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss479-rule-04",
+      "zh": "保留第一句中較早發生的動作和被動語態。「had been weighed」解作之前已有人量過重量。改成「had weighed」便會把量度的人和被量度的東西混淆。",
+      "en": "Retain earlier actions and passive forms. “Had been weighed” means someone had weighed the item earlier. Changing it to “had weighed” could confuse the item with the person doing the weighing.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss479-rule-05",
+      "zh": "遇到 but 或 yet，先分開原來的想法和後來的事實。用第二句交代證據，保留具體時間、人名和數量。原句若先寫證據，便把次序調轉。",
+      "en": "With “but” or “yet”, separate the earlier idea from the later fact. State the evidence in a second sentence, keeping precise times, names and quantities. Reverse the order if the evidence comes first.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss479-rule-06",
+      "zh": "原句若是問答，留意提問者用的 you 是指回答者一行人。用 we 作答，並把「No」後交代的實際情況寫成第二句。",
+      "en": "In a question and reply, “you” can refer to the group answering. Use “we” for that group and make the fact following “No” the second sentence.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss479-rule-07",
+      "zh": "比較「or so I thought」所指的個人想法和「or so it seemed」所指的表面情況。本課要寫大家共同作出的假設，並交代令大家起疑的事實。",
+      "en": "“Or so I thought” gives an individual view. “Or so it seemed” refers to appearances. Here the group shares an assumption and a fact gives it reason to reconsider.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題改寫成兩句。先寫大家當時認定的情況，加上「— or so we assumed」。第二句寫出令大家起疑的事實，不用保留連接兩部分的 but 或 yet。",
+      "保留原有的時態、否定意思和事實細節。若證據在前，先找出原來的假設。問答題從回答的一方出發。",
+      "本課把大家當時的印象視為未經查證的假設。若提示詞是 If，就把整個條件從句移到句首。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as two sentences. State what the group took for granted and add “— or so we assumed”. Give the evidence in the second sentence, dropping “but” or “yet” linking the two parts.",
+      "Preserve the tenses, negatives and factual details. When the evidence comes first, find the earlier assumption before you write. For a question and reply, take the respondent’s perspective.",
+      "In these items, treat the group’s impression as something it accepted without checking. If the starter is “If”, move the whole condition to the front.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss479-q01",
+      "number": 1,
+      "prompt": "We assumed it was free, but we got a bill.",
+      "promptZh": "我們以為這是免費的，卻收到了帳單。",
+      "starter": "It",
+      "answer": "It was free — or so we assumed. We got a bill.",
+      "answerZh": "這是免費的，至少我們當時是這樣假定的。我們卻收到了帳單。",
+      "highlight": "It was free — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q02",
+      "number": 2,
+      "prompt": "Our assumption was that Tom was asleep. He waved.",
+      "promptZh": "我們以為湯姆睡着了。他卻揮了揮手。",
+      "starter": "Tom",
+      "answer": "Tom was asleep — or so we assumed. He waved.",
+      "answerZh": "湯姆睡着了，我們原是這樣以為的。他卻揮了揮手。",
+      "highlight": "Tom was asleep — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q03",
+      "number": 3,
+      "prompt": "We took it for granted that the bag was empty, yet it rattled.",
+      "promptZh": "我們想當然地以為袋裏沒有東西，袋裏卻傳出碰撞聲。",
+      "starter": "The",
+      "answer": "The bag was empty — or so we assumed. It rattled.",
+      "answerZh": "袋裏沒有東西，我們原是這樣以為的。袋裏卻傳出碰撞聲。",
+      "highlight": "The bag was empty — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q04",
+      "number": 4,
+      "prompt": "We assumed everyone knew. Kate looked puzzled.",
+      "promptZh": "我們以為大家都知道。嘉芙卻一臉疑惑。",
+      "starter": "Everyone",
+      "answer": "Everyone knew — or so we assumed. Kate looked puzzled.",
+      "answerZh": "大家都知道，我們原是這樣以為的。嘉芙卻一臉疑惑。",
+      "highlight": "Everyone knew — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q05",
+      "number": 5,
+      "prompt": "Both pens, we assumed, worked. One leaked.",
+      "promptZh": "我們以為兩支筆都能用。其中一支卻漏墨。",
+      "starter": "Both",
+      "answer": "Both pens worked — or so we assumed. One leaked.",
+      "answerZh": "兩支筆都能用，我們原是這樣以為的。其中一支卻漏墨。",
+      "highlight": "Both pens worked — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q06",
+      "number": 6,
+      "prompt": "None of us doubted that the dog was friendly, but it growled.",
+      "promptZh": "我們都沒有懷疑這隻狗很友善，牠卻低吼起來。",
+      "starter": "The",
+      "answer": "The dog was friendly — or so we assumed. It growled.",
+      "answerZh": "狗兒很友善，我們原是這樣以為的。牠卻低吼起來。",
+      "highlight": "The dog was friendly — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q07",
+      "number": 7,
+      "prompt": "We were under the impression that the door was locked. It swung open.",
+      "promptZh": "我們以為門鎖上了。門卻一下子打開了。",
+      "starter": "The",
+      "answer": "The door was locked — or so we assumed. It swung open.",
+      "answerZh": "門鎖上了，我們原是這樣以為的。門卻一下子打開了。",
+      "highlight": "The door was locked — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q08",
+      "number": 8,
+      "prompt": "We assumed she had lost, yet she got a medal.",
+      "promptZh": "我們以為她輸了，她卻獲得一面獎牌。",
+      "starter": "She",
+      "answer": "She had lost — or so we assumed. She got a medal.",
+      "answerZh": "她輸了，我們原是這樣以為的。她卻獲得一面獎牌。",
+      "highlight": "She had lost — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q09",
+      "number": 9,
+      "prompt": "We took it for granted that it was sugar. It tasted salty.",
+      "promptZh": "我們想當然地以為那是糖。味道卻是鹹的。",
+      "starter": "It",
+      "answer": "It was sugar — or so we assumed. It tasted salty.",
+      "answerZh": "那是糖，我們原是這樣以為的。味道卻是鹹的。",
+      "highlight": "It was sugar — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q10",
+      "number": 10,
+      "prompt": "Were you right to assume the shop was open? No, it was shut.",
+      "promptZh": "你們以為店舖還在營業，猜對了嗎？沒有，店舖關了門。",
+      "starter": "The",
+      "answer": "The shop was open — or so we assumed. It was shut.",
+      "answerZh": "店舖還在營業，我們原是這樣以為的。店舖卻關了門。",
+      "highlight": "The shop was open — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q11",
+      "number": 11,
+      "prompt": "Our team, we assumed, was through. A replay was ordered.",
+      "promptZh": "我們以為球隊晉級了。大會卻下令重賽。",
+      "starter": "Our",
+      "answer": "Our team was through — or so we assumed. A replay was ordered.",
+      "answerZh": "我們的球隊晉級了，我們原是這樣以為的。大會卻下令重賽。",
+      "highlight": "Our team was through — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q12",
+      "number": 12,
+      "prompt": "We assumed nobody was missing, but Jo rang from home.",
+      "promptZh": "我們以為沒有人缺席，阿祖卻從家裏打電話來。",
+      "starter": "Nobody",
+      "answer": "Nobody was missing — or so we assumed. Jo rang from home.",
+      "answerZh": "沒有人缺席，我們原是這樣以為的。阿祖卻從家裏打電話來。",
+      "highlight": "Nobody was missing — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q13",
+      "number": 13,
+      "prompt": "Our assumption was that one key was enough, yet there were two locks.",
+      "promptZh": "我們以為有一條鎖匙就夠了，門上卻有兩把鎖。",
+      "starter": "One",
+      "answer": "One key was enough — or so we assumed. There were two locks.",
+      "answerZh": "一條鎖匙就夠了，我們原是這樣以為的。門上卻有兩把鎖。",
+      "highlight": "One key was enough — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss479-q14",
+      "number": 14,
+      "prompt": "We assumed the rain had stopped. Rain hit our faces.",
+      "promptZh": "我們以為雨停了。雨點卻打在我們臉上。",
+      "starter": "The",
+      "answer": "The rain had stopped — or so we assumed. Rain hit our faces.",
+      "answerZh": "雨停了，我們原是這樣以為的。雨點卻打在我們臉上。",
+      "highlight": "The rain had stopped — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q15",
+      "number": 15,
+      "prompt": "We took it for granted that lunch was included, but we paid extra.",
+      "promptZh": "我們想當然地以為費用包括午餐，卻要額外付費。",
+      "starter": "Lunch",
+      "answer": "Lunch was included — or so we assumed. We paid extra.",
+      "answerZh": "費用包括午餐，我們原是這樣以為的。我們卻要額外付費。",
+      "highlight": "Lunch was included — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q16",
+      "number": 16,
+      "prompt": "Amy asked for directions, although we had assumed she knew the way.",
+      "promptZh": "雖然我們原以為艾美認得路，她卻向人問路。",
+      "starter": "Amy",
+      "answer": "Amy knew the way — or so we assumed. She asked for directions.",
+      "answerZh": "艾美認得路，我們原是這樣以為的。她卻向人問路。",
+      "highlight": "Amy knew the way — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q17",
+      "number": 17,
+      "prompt": "None of us doubted that this bus went to Central. It stopped in Wan Chai and everyone got off.",
+      "promptZh": "我們都沒有懷疑這班巴士是往中環的。巴士卻在灣仔停下，所有人都下車了。",
+      "starter": "This",
+      "answer": "This bus went to Central — or so we assumed. It stopped in Wan Chai and everyone got off.",
+      "answerZh": "這班巴士前往中環，我們原是這樣以為的。巴士卻在灣仔停下，所有人都下車了。",
+      "highlight": "This bus went to Central — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q18",
+      "number": 18,
+      "prompt": "Were you right to assume the hall was empty? No, a class was inside.",
+      "promptZh": "你們以為禮堂沒有人，對嗎？不對，裏面有一班學生。",
+      "starter": "The",
+      "answer": "The hall was empty — or so we assumed. A class was inside.",
+      "answerZh": "禮堂裏沒有人，我們原是這樣以為的。裏面卻有一班學生。",
+      "highlight": "The hall was empty — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q19",
+      "number": 19,
+      "prompt": "It never occurred to us that the gate was locked. We needed a key.",
+      "promptZh": "我們沒想過大閘會鎖上。我們卻要用鎖匙。",
+      "starter": "The",
+      "answer": "The gate was unlocked — or so we assumed. We needed a key.",
+      "answerZh": "大閘沒有上鎖，我們原是這樣以為的。我們卻要用鎖匙。",
+      "highlight": "The gate was unlocked — or so we assumed.",
+      "acceptedAnswers": [
+        "The gate was not locked — or so we assumed. We needed a key.",
+        "The gate wasn't locked — or so we assumed. We needed a key."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q20",
+      "number": 20,
+      "prompt": "The concert, we assumed, was over, but the band returned.",
+      "promptZh": "我們以為演唱會結束了，樂隊卻再次出場。",
+      "starter": "The",
+      "answer": "The concert was over — or so we assumed. The band returned.",
+      "answerZh": "演唱會結束了，我們原是這樣以為的。樂隊卻再次出場。",
+      "highlight": "The concert was over — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q21",
+      "number": 21,
+      "prompt": "We assumed two rooms had been booked, yet only one was ready.",
+      "promptZh": "我們以為已訂了兩間房，卻只有一間準備好。",
+      "starter": "Two",
+      "answer": "Two rooms had been booked — or so we assumed. Only one was ready.",
+      "answerZh": "已訂了兩間房，我們原是這樣以為的。卻只有一間準備好。",
+      "highlight": "Two rooms had been booked — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q22",
+      "number": 22,
+      "prompt": "One twin was taller, despite our assumption that they were the same height.",
+      "promptZh": "我們以為雙胞胎一樣高，其中一人卻較高。",
+      "starter": "The",
+      "answer": "The twins were the same height — or so we assumed. One was taller.",
+      "answerZh": "雙胞胎一樣高，我們原是這樣以為的。其中一人卻較高。",
+      "highlight": "The twins were the same height — or so we assumed.",
+      "acceptedAnswers": [
+        "The twins were the same height — or so we assumed. One twin was taller."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q23",
+      "number": 23,
+      "prompt": "Our assumption was that membership lasted a year. It expired after a month.",
+      "promptZh": "我們以為會籍為期一年。會籍卻在一個月後到期。",
+      "starter": "Membership",
+      "answer": "Membership lasted a year — or so we assumed. It expired after a month.",
+      "answerZh": "會籍為期一年，我們原是這樣以為的。會籍卻在一個月後到期。",
+      "highlight": "Membership lasted a year — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q24",
+      "number": 24,
+      "prompt": "We took it for granted that the lift did not stop here, but its doors opened.",
+      "promptZh": "我們想當然地以為升降機不停這層，升降機門卻打開了。",
+      "starter": "The",
+      "answer": "The lift did not stop here — or so we assumed. Its doors opened.",
+      "answerZh": "升降機不停這層，我們原是這樣以為的。升降機門卻打開了。",
+      "highlight": "The lift did not stop here — or so we assumed.",
+      "acceptedAnswers": [
+        "The lift didn't stop here — or so we assumed. Its doors opened."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q25",
+      "number": 25,
+      "prompt": "None of us doubted our answer was correct, yet we got no marks.",
+      "promptZh": "我們都相信答案正確，卻一分也沒有。",
+      "starter": "Our",
+      "answer": "Our answer was correct — or so we assumed. We got no marks.",
+      "answerZh": "答案是對的，我們原是這樣以為的。我們卻一分也沒有。",
+      "highlight": "Our answer was correct — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q26",
+      "number": 26,
+      "prompt": "The last train, we assumed, left at midnight, but we missed it at eleven.",
+      "promptZh": "我們以為尾班車在午夜開出，十一時卻已趕不上了。",
+      "starter": "The",
+      "answer": "The last train left at midnight — or so we assumed. We missed it at eleven.",
+      "answerZh": "尾班車在午夜開出，我們原是這樣以為的。我們在十一時已趕不上了。",
+      "highlight": "The last train left at midnight — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss479-q27",
+      "number": 27,
+      "prompt": "Were you right in assuming the paint had dried? No, it came off on our hands.",
+      "promptZh": "你們以為油漆已乾，猜對了嗎？沒有，我們的手沾了油漆。",
+      "starter": "The",
+      "answer": "The paint had dried — or so we assumed. It came off on our hands.",
+      "answerZh": "油漆已乾，我們原是這樣以為的。手上卻沾了油漆。",
+      "highlight": "The paint had dried — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q28",
+      "number": 28,
+      "prompt": "We assumed children could enter alone. A parent was required.",
+      "promptZh": "我們以為兒童可以單獨入場。原來須有家長陪同。",
+      "starter": "Children",
+      "answer": "Children could enter alone — or so we assumed. A parent was required.",
+      "answerZh": "兒童可以單獨入場，我們原是這樣以為的。原來須有家長陪同。",
+      "highlight": "Children could enter alone — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q29",
+      "number": 29,
+      "prompt": "It never occurred to us that the address was wrong. Our letter came back.",
+      "promptZh": "我們沒想過地址有誤。信卻被退回。",
+      "starter": "The",
+      "answer": "The address was right — or so we assumed. Our letter came back.",
+      "answerZh": "地址正確，我們原是這樣以為的。信卻被退回。",
+      "highlight": "The address was right — or so we assumed.",
+      "acceptedAnswers": [
+        "The address was correct — or so we assumed. Our letter came back.",
+        "The address was not wrong — or so we assumed. Our letter came back."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q30",
+      "number": 30,
+      "prompt": "We were under the impression that the bill had been paid, but a reminder arrived.",
+      "promptZh": "我們以為帳單已付清，卻收到催款通知。",
+      "starter": "The",
+      "answer": "The bill had been paid — or so we assumed. A reminder arrived.",
+      "answerZh": "帳單已付清，我們原是這樣以為的。後來卻收到催款通知。",
+      "highlight": "The bill had been paid — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q31",
+      "number": 31,
+      "prompt": "The café opened at noon, although we had taken it for granted that it served breakfast.",
+      "promptZh": "我們想當然地以為咖啡店供應早餐，它卻在中午才開門。",
+      "starter": "The",
+      "answer": "The café served breakfast — or so we assumed. It opened at noon.",
+      "answerZh": "咖啡店供應早餐，我們原是這樣以為的。它卻在中午才開門。",
+      "highlight": "The café served breakfast — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q32",
+      "number": 32,
+      "prompt": "We were working on the assumption that our bags would arrive together. One came a day later.",
+      "promptZh": "我們原本假定行李會一同送到。其中一件卻遲了一天才到。",
+      "starter": "Our",
+      "answer": "Our bags would arrive together — or so we assumed. One came a day later.",
+      "answerZh": "行李會一同送到，我們原是這樣以為的。其中一件卻遲了一天才到。",
+      "highlight": "Our bags would arrive together — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q33",
+      "number": 33,
+      "prompt": "We took it for granted that both watches showed local time, yet they differed by an hour.",
+      "promptZh": "我們想當然地以為兩隻手錶都顯示當地時間，兩者卻相差一小時。",
+      "starter": "Both",
+      "answer": "Both watches showed local time — or so we assumed. They differed by an hour.",
+      "answerZh": "兩隻手錶都顯示當地時間，我們原是這樣以為的。兩者卻相差一小時。",
+      "highlight": "Both watches showed local time — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q34",
+      "number": 34,
+      "prompt": "We assumed nobody had read the ending, but Bill quoted it word for word.",
+      "promptZh": "我們以為沒有人讀過結局，比爾卻能一字不差地引述出來。",
+      "starter": "Nobody",
+      "answer": "Nobody had read the ending — or so we assumed. Bill quoted it word for word.",
+      "answerZh": "沒有人讀過結局，我們原是這樣以為的。比爾卻一字不差地引述出來。",
+      "highlight": "Nobody had read the ending — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q35",
+      "number": 35,
+      "prompt": "The price, we assumed, covered a pair. The label said “each”.",
+      "promptZh": "我們以為這是一對的價錢。標籤上卻寫着「每件」。",
+      "starter": "The",
+      "answer": "The price covered a pair — or so we assumed. The label said “each”.",
+      "answerZh": "這是一對的價錢，我們原是這樣以為的。標籤上卻寫着「每件」。",
+      "highlight": "The price covered a pair — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q36",
+      "number": 36,
+      "prompt": "We all assumed that everyone had been notified, yet three members of staff knew nothing about it.",
+      "promptZh": "我們都以為人人已接到通知，三名職員卻毫不知情。",
+      "starter": "Everyone",
+      "answer": "Everyone had been notified — or so we assumed. Three members of staff knew nothing about it.",
+      "answerZh": "人人都接到通知，我們原是這樣以為的。三名職員卻毫不知情。",
+      "highlight": "Everyone had been notified — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q37",
+      "number": 37,
+      "prompt": "It never occurred to us that the map was out of date. It left out the new bridge.",
+      "promptZh": "我們沒想過地圖已過時。上面卻沒有新橋。",
+      "starter": "The",
+      "answer": "The map was up to date — or so we assumed. It left out the new bridge.",
+      "answerZh": "地圖是最新的，我們原是這樣以為的。上面卻沒有新橋。",
+      "highlight": "The map was up to date — or so we assumed.",
+      "acceptedAnswers": [
+        "The map was not out of date — or so we assumed. It left out the new bridge.",
+        "The map wasn't out of date — or so we assumed. It left out the new bridge."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q38",
+      "number": 38,
+      "prompt": "One actor kept reading from the script even though we had assumed both actors knew their lines.",
+      "promptZh": "我們原以為兩名演員都記熟了對白，其中一人卻不停照讀劇本。",
+      "starter": "Both",
+      "answer": "Both actors knew their lines — or so we assumed. One kept reading from the script.",
+      "answerZh": "兩名演員都記熟了對白，我們原是這樣以為的。其中一人卻不停照讀劇本。",
+      "highlight": "Both actors knew their lines — or so we assumed.",
+      "acceptedAnswers": [
+        "Both actors knew their lines — or so we assumed. One actor kept reading from the script."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q39",
+      "number": 39,
+      "prompt": "Was your assumption about free entry on Fridays right? No, we were charged twenty dollars each.",
+      "promptZh": "你們以為星期五免費入場，對嗎？不對，我們每人被收取二十元。",
+      "starter": "Entry",
+      "answer": "Entry was free on Fridays — or so we assumed. We were charged twenty dollars each.",
+      "answerZh": "星期五免費入場，我們原是這樣以為的。每人卻被收取二十元。",
+      "highlight": "Entry was free on Fridays — or so we assumed.",
+      "acceptedAnswers": [
+        "Entry on Fridays was free — or so we assumed. We were charged twenty dollars each."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss479-q40",
+      "number": 40,
+      "prompt": "None of us doubted that the tide was going out, but water reached our towels.",
+      "promptZh": "我們都以為正在退潮，海水卻湧到毛巾那裏。",
+      "starter": "The",
+      "answer": "The tide was going out — or so we assumed. Water reached our towels.",
+      "answerZh": "當時正在退潮，我們原是這樣以為的。海水卻湧到毛巾那裏。",
+      "highlight": "The tide was going out — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss479-q41",
+      "number": 41,
+      "prompt": "We assumed we could use the hall if it rained, but it was booked.",
+      "promptZh": "我們以為下雨時可以用禮堂，但禮堂已有人預訂。",
+      "starter": "If",
+      "answer": "If it rained, we could use the hall — or so we assumed. It was booked.",
+      "answerZh": "如果下雨，我們可以用禮堂，原本我們是這樣以為的。禮堂卻已有人預訂。",
+      "highlight": "If it rained, we could use the hall — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss479-q42",
+      "number": 42,
+      "prompt": "We took it for granted that all the names had been checked. Mine was spelt three different ways.",
+      "promptZh": "我們想當然地以為所有名字都已核對過。我的名字卻有三種串法。",
+      "starter": "All",
+      "answer": "All the names had been checked — or so we assumed. Mine was spelt three different ways.",
+      "answerZh": "所有名字都已核對過，我們原是這樣以為的。我的名字卻有三種串法。",
+      "highlight": "All the names had been checked — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss479-q43",
+      "number": 43,
+      "prompt": "The inspector pointed to a time limit, despite our assumption that our tickets were valid all day.",
+      "promptZh": "我們原以為車票全日有效，查票員卻指着票上的時限。",
+      "starter": "Our",
+      "answer": "Our tickets were valid all day — or so we assumed. The inspector pointed to a time limit.",
+      "answerZh": "車票全日有效，我們原是這樣以為的。查票員卻指着票上的時限。",
+      "highlight": "Our tickets were valid all day — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss479-q44",
+      "number": 44,
+      "prompt": "Our assumption was that every member could vote by post, yet new members had to attend in person.",
+      "promptZh": "我們以為所有會員均可郵寄選票，新會員卻必須親身出席。",
+      "starter": "Every",
+      "answer": "Every member could vote by post — or so we assumed. New members had to attend in person.",
+      "answerZh": "所有會員均可郵寄選票，我們原是這樣以為的。新會員卻必須親身出席。",
+      "highlight": "Every member could vote by post — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss479-q45",
+      "number": 45,
+      "prompt": "We were under the impression that nothing was left in the flat. The new tenant found our passports.",
+      "promptZh": "我們以為單位裏沒有遺下任何東西。新租客卻找到我們的護照。",
+      "starter": "Nothing",
+      "answer": "Nothing was left in the flat — or so we assumed. The new tenant found our passports.",
+      "answerZh": "單位裏沒有遺下任何東西，我們原是這樣以為的。新租客卻找到我們的護照。",
+      "highlight": "Nothing was left in the flat — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss479-q46",
+      "number": 46,
+      "prompt": "We assumed that by dawn the storm had passed, but the wind soon picked up again.",
+      "promptZh": "我們以為天亮時風暴已過，風勢卻不久又再增強。",
+      "starter": "By",
+      "answer": "By dawn, the storm had passed — or so we assumed. The wind soon picked up again.",
+      "answerZh": "天亮時風暴已過，我們原是這樣以為的。風勢不久又再增強。",
+      "highlight": "By dawn, the storm had passed — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss479-q47",
+      "number": 47,
+      "prompt": "We took it for granted that we would save money if we shared a taxi. The fare came to more than four bus tickets.",
+      "promptZh": "我們想當然地以為合乘的士可以省錢。車費卻比四張巴士票還要貴。",
+      "starter": "If",
+      "answer": "If we shared a taxi, we would save money — or so we assumed. The fare came to more than four bus tickets.",
+      "answerZh": "我們原以為合乘的士可以省錢。車費卻比四張巴士票還要貴。",
+      "highlight": "If we shared a taxi, we would save money — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss479-q48",
+      "number": 48,
+      "prompt": "We assumed the files had been saved before the power cut, yet yesterday’s work was missing.",
+      "promptZh": "我們以為停電前已儲存檔案，昨天的工作成果卻不見了。",
+      "starter": "The",
+      "answer": "The files had been saved before the power cut — or so we assumed. Yesterday’s work was missing.",
+      "answerZh": "停電前檔案已儲存，我們原是這樣以為的。昨天的工作成果卻不見了。",
+      "highlight": "The files had been saved before the power cut — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss479-q49",
+      "number": 49,
+      "prompt": "The bus went straight past the first two villages, although we had assumed it stopped at every village.",
+      "promptZh": "我們原以為巴士每條村都停，它卻駛過頭兩條村也沒有停。",
+      "starter": "The",
+      "answer": "The bus stopped at every village — or so we assumed. It went straight past the first two.",
+      "answerZh": "巴士每條村都停，我們原是這樣以為的。它卻駛過頭兩條村也沒有停。",
+      "highlight": "The bus stopped at every village — or so we assumed.",
+      "acceptedAnswers": [
+        "The bus stopped at every village — or so we assumed. It went straight past the first two villages."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss479-q50",
+      "number": 50,
+      "prompt": "When the whistle blew, we assumed we were in the final. The referee ordered another kick.",
+      "promptZh": "哨聲響起時，我們以為自己已打入決賽。球證卻下令再踢一球。",
+      "starter": "When",
+      "answer": "When the whistle blew, we were in the final — or so we assumed. The referee ordered another kick.",
+      "answerZh": "哨聲響起時，我們已打入決賽，原本我們是這樣以為的。球證卻下令再踢一球。",
+      "highlight": "When the whistle blew, we were in the final — or so we assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Main clause — or so we assumed. New evidence.",
+  "example": "The data had already been verified — or so we assumed. The checklist was blank.",
+  "exampleZh": "數據已經核實了，至少我們當時是這樣假定的。核對表卻是一片空白。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss479.pdf",
+    "briefPage": 134,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "b1b9d6607860f7f1e9e9b516fe2d9153a9974a0f4735a853d74b957411b6d2d9",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss479.7ecf13bc3d30eb60df7626cb9324da84.bin",
+    "bytes": 3849984,
+    "sha256": "7ecf13bc3d30eb60df7626cb9324da84586e1a0568d98b079a97f96a73516b70",
+    "ranges": {
+      "ss479-example-01": [
+        0,
+        43584,
+        "06649b853747225a1a4eb41637f967a028cb06334795ffff1cee60aef6f5b3a3"
+      ],
+      "ss479-q01:prompt": [
+        43584,
+        25152,
+        "6dd964dd7719d2796681cc411d77bf4a3ab84ee87b8320af5ffb2da71fb010ae"
+      ],
+      "ss479-q01:answer": [
+        68736,
+        28224,
+        "590314af37bdffa2b5fd7f8f5bb8e44cf1d104628af7fd3f85015572f9a3171e"
+      ],
+      "ss479-q02:prompt": [
+        96960,
+        29952,
+        "b450db2424b018d6efe5db15279b96efe206de6419e49d1af9e4be3019fa7d08"
+      ],
+      "ss479-q02:answer": [
+        126912,
+        27456,
+        "c7b15137ef2fe6a66db4fa54eb96f2d4783caf15cb58b21df8025a25f535097b"
+      ],
+      "ss479-q03:prompt": [
+        154368,
+        35904,
+        "ac474f383500797ce4776085621c323d050b4b502a37e903bad9f7ee69b27efd"
+      ],
+      "ss479-q03:answer": [
+        190272,
+        31296,
+        "32be956d4eb470c5a6bd418bd3a2b046e959adeae6019f0f101b8766d72679a9"
+      ],
+      "ss479-q04:prompt": [
+        221568,
+        27456,
+        "4a2f27c5e1cf90b0c80583f7a1fe015fe45acaf6e8511852c030ec8ab82d738d"
+      ],
+      "ss479-q04:answer": [
+        249024,
+        31296,
+        "2ec8491c6fa4d9e412c4059217b1a3f6f91aee000cbd31825a060032d4274f1e"
+      ],
+      "ss479-q05:prompt": [
+        280320,
+        27072,
+        "655d9479305e198cb26b0ca120c54a5889526ab810e1355060fa96393404e83b"
+      ],
+      "ss479-q05:answer": [
+        307392,
+        29376,
+        "e785fc5cf2152ac4dcbadc41d3a57630462e5a8fdfa42688cfd6a20ba0d31d5f"
+      ],
+      "ss479-q06:prompt": [
+        336768,
+        33024,
+        "d49c2dc12d761a150f03106e02672d16b2588fc4675be15bd972e0449a1aa2dd"
+      ],
+      "ss479-q06:answer": [
+        369792,
+        31296,
+        "c2488106b4e94211ad32d59de788c9ac3db9c91e0af65aa1ade558fb35917c6f"
+      ],
+      "ss479-q07:prompt": [
+        401088,
+        35904,
+        "dbeae7f3adf776b7c3f4a8c56d49ca9b2377f204f5d12a27a18afaa88875d51a"
+      ],
+      "ss479-q07:answer": [
+        436992,
+        31872,
+        "35f7d01c0826f0d2e55fe57d518734bf2f26a705f202d4998df492eeb946a223"
+      ],
+      "ss479-q08:prompt": [
+        468864,
+        26880,
+        "fbc4d980768d88f06478acaeb341df3c0d4c5ccf4382b5e672d500748c4e1169"
+      ],
+      "ss479-q08:answer": [
+        495744,
+        28800,
+        "7419cd18371492f8ef909f8982fba15a40fd6c5187ee1ab38295c632bb1a81e9"
+      ],
+      "ss479-q09:prompt": [
+        524544,
+        34368,
+        "191923f0e67d442389df51c213ac5321245433304ead6f1a91c22d1b18d040d2"
+      ],
+      "ss479-q09:answer": [
+        558912,
+        31296,
+        "1ee89879ccaf066efac28ecc51283d20be0b2ba46776be63b1de1fbcf582d34e"
+      ],
+      "ss479-q10:prompt": [
+        590208,
+        32832,
+        "bb31040f9595fada4040a4ec0e36832669f777dadef9b251d7827706265039da"
+      ],
+      "ss479-q10:answer": [
+        623040,
+        30720,
+        "7bb99ac2b5364d735319cc71edf4574cab9a200aaf268b8c722d445a5a3b3fa1"
+      ],
+      "ss479-q11:prompt": [
+        653760,
+        30528,
+        "c39b227bf0ba23d995c661f7173947617a708d9f26141f6f3f230adeafd99e00"
+      ],
+      "ss479-q11:answer": [
+        684288,
+        33024,
+        "bd254fc428da41329011a278c00cc052e2b1606ddc3c59689f124a2767153126"
+      ],
+      "ss479-q12:prompt": [
+        717312,
+        33408,
+        "f7b7b1dc9a0d1a2f15d49b66628dc354550574cad245871c4666dfb8ab1331bb"
+      ],
+      "ss479-q12:answer": [
+        750720,
+        34368,
+        "1838c02ee722a8c8400b2182e86321973e91f46c3044994e444ea40940e5e586"
+      ],
+      "ss479-q13:prompt": [
+        785088,
+        35328,
+        "d170143840514400f5440b626ef7534959c1be62948551ab73f65c843fce4001"
+      ],
+      "ss479-q13:answer": [
+        820416,
+        31488,
+        "a5ddfe488c5f045529b5c1679f0877b29e38888d013b3ad69bdfb3a3f25c8893"
+      ],
+      "ss479-q14:prompt": [
+        851904,
+        32256,
+        "f4227ba7adaeaab65f87763a8660d67eeaf8865ee0e5ed330e9d8a8d8f1b08ff"
+      ],
+      "ss479-q14:answer": [
+        884160,
+        35136,
+        "25a17d914398767635d391ba099415b48953fff31ad1d1586953572c5fda1c6e"
+      ],
+      "ss479-q15:prompt": [
+        919296,
+        37056,
+        "f746718acc66cad0a021657694e235818ca17fad7d2011ae5f18e039975ec4e2"
+      ],
+      "ss479-q15:answer": [
+        956352,
+        31488,
+        "26ce21a520ab944e9b3223289b7a9470f9e62860f2d7161e45d56ce18de558aa"
+      ],
+      "ss479-q16:prompt": [
+        987840,
+        35520,
+        "359ec9fd1e115e33c03bc734a859f187033a234f01c7c2396055aa3ab8d7edf4"
+      ],
+      "ss479-q16:answer": [
+        1023360,
+        35328,
+        "14e8913d377221d45da655869f05873a5035ac06dd7c19d6c558b18ed304764d"
+      ],
+      "ss479-q17:prompt": [
+        1058688,
+        48192,
+        "48e3ef1662ca43ca128976caebd42038d75d7816a99123c56fb3ecd43fbb3d37"
+      ],
+      "ss479-q17:answer": [
+        1106880,
+        48000,
+        "8ce64b3de5ad89b6c43d79388bda287a7a118973ff24acae983fd2a20bd9d216"
+      ],
+      "ss479-q18:prompt": [
+        1154880,
+        37632,
+        "a111ad9803f87304bdbda556a4c981348d8e02bf6950cff7014cd046391e80be"
+      ],
+      "ss479-q18:answer": [
+        1192512,
+        35904,
+        "6de00e68f07716d66d086846a9c64afd43699f4bd2d08fa5631ea42d648d8bdb"
+      ],
+      "ss479-q19:prompt": [
+        1228416,
+        34944,
+        "2f47b56dd025ee1ea3361d5ca861a5a6309cf77080ce7e15120d958799623c4b"
+      ],
+      "ss479-q19:answer": [
+        1263360,
+        32832,
+        "86c6daa1d52ce0ff727148e060c95d5ba6d2795bcb37bb140fe2ed2b39d5b20b"
+      ],
+      "ss479-q20:prompt": [
+        1296192,
+        31104,
+        "dbff5080732b6a9552aea3f0e7d30c1029db47f1f18dc1f591df28a201c79726"
+      ],
+      "ss479-q20:answer": [
+        1327296,
+        33792,
+        "d7e165756101e81ad395bd1673a88f38cdcc62cda922a6d27e8011a304f50857"
+      ],
+      "ss479-q21:prompt": [
+        1361088,
+        34368,
+        "1dd40a2025be1968dffd4147e6596e4d0d94ab10a99bfcf4505a3d05912422d5"
+      ],
+      "ss479-q21:answer": [
+        1395456,
+        36288,
+        "80008467b75623fe3a7e7571f48db2e82cb7dc97dd50019b2e94b4ddf84ddd89"
+      ],
+      "ss479-q22:prompt": [
+        1431744,
+        37248,
+        "64cc97bb57596cfe00e310667016e520fc8a99893727abf4e12253d0288cf631"
+      ],
+      "ss479-q22:answer": [
+        1468992,
+        35328,
+        "fb41e96dc216c2f8aa37eb3f7ca193d1cd05ffa21c0fc4c214de812cbe60a38a"
+      ],
+      "ss479-q23:prompt": [
+        1504320,
+        41280,
+        "40ae2da2629e8474edcfd7d1419dc6eda7892c836947314c30d79596b9dcdf30"
+      ],
+      "ss479-q23:answer": [
+        1545600,
+        40896,
+        "87971a1500174d8796ac9335544e9ba2c908b583da2020a709ae7aa27d106a08"
+      ],
+      "ss479-q24:prompt": [
+        1586496,
+        40320,
+        "08cb498e3dc525d33f25b1b2b178523b90264d99be5f6aa4198bb3b9561f7acb"
+      ],
+      "ss479-q24:answer": [
+        1626816,
+        36096,
+        "0363398a40c2d140f1c884990485b26b9278840c0d70f96d6952f79251286d64"
+      ],
+      "ss479-q25:prompt": [
+        1662912,
+        35904,
+        "3c5860faf6d8661b064938dc616c25a578617174b8040d1bdd0e32f3e720ffb1"
+      ],
+      "ss479-q25:answer": [
+        1698816,
+        34560,
+        "75696283a250535208160a3d91ec3668677b6a18bb38367395871a44616a3b34"
+      ],
+      "ss479-q26:prompt": [
+        1733376,
+        37248,
+        "582240761691af5b7caf1db47f322f8909d59e2fe1f70c3d314f810f62834af5"
+      ],
+      "ss479-q26:answer": [
+        1770624,
+        39552,
+        "c80542782b46df122a35b707b4cd9c120b9534d8c11fd5c89584187858256e1f"
+      ],
+      "ss479-q27:prompt": [
+        1810176,
+        37632,
+        "28521128e658ef4e0ada4b85ab4d44bb674541161342ad7ad1d4c4f3b4da9e1a"
+      ],
+      "ss479-q27:answer": [
+        1847808,
+        35520,
+        "47cb241b77c56ac3c616b61804b957a538e6c9c3797ab34cc196f0715c262478"
+      ],
+      "ss479-q28:prompt": [
+        1883328,
+        36288,
+        "60a0ee3fc9b198ed6fd912c869cf7599a98fda143833f16f180383d2d4acac14"
+      ],
+      "ss479-q28:answer": [
+        1919616,
+        38976,
+        "38fb5df4618621118cf13bfe948f6537976fd14c8dcc8090f55d3b37773f7b01"
+      ],
+      "ss479-q29:prompt": [
+        1958592,
+        37440,
+        "eece7bfdffa7a7b0f1d81ce11621882add058efc397c0a1c967996b55b30d5fd"
+      ],
+      "ss479-q29:answer": [
+        1996032,
+        34944,
+        "be6ee502490cc7ae1bb6ab283f6cb3594f2012e8b563e6ddfd3a7ddcab7920ba"
+      ],
+      "ss479-q30:prompt": [
+        2030976,
+        40320,
+        "cdd9a0b98f1fb99230dc6b08fb93ebe28d85663e5d5541edaea34adf0065dc65"
+      ],
+      "ss479-q30:answer": [
+        2071296,
+        35520,
+        "fd74c8e9641cf85f5d92430cddbb02564784f75dcdd8778b133827a0dc10f4e4"
+      ],
+      "ss479-q31:prompt": [
+        2106816,
+        45312,
+        "52b142e752efc1abb684d766cc277e63fc0177d3ebcdf7975a8e90c23256c4ee"
+      ],
+      "ss479-q31:answer": [
+        2152128,
+        37248,
+        "03201d0ec3ac033c0f8732bba55d6ef89da7ba1c222ad4d0361618bb35570e7c"
+      ],
+      "ss479-q32:prompt": [
+        2189376,
+        43968,
+        "5be9f9b6fec814d674c37ac39fa72f94f70e8a6b03a936d49af64311fd4dee50"
+      ],
+      "ss479-q32:answer": [
+        2233344,
+        38976,
+        "139449a9e7bed44780ed3d96f236a95cee671fe0e07835c42071a5c14829302d"
+      ],
+      "ss479-q33:prompt": [
+        2272320,
+        46272,
+        "081ecbe88f251f3211d7a92e44c8e542099b669ed2940d10be132e16e01cbe40"
+      ],
+      "ss479-q33:answer": [
+        2318592,
+        42432,
+        "5b089a7e60ee355660b4c5118e9a1dcbfc35ef17a6c380708ef0b140d7bea64a"
+      ],
+      "ss479-q34:prompt": [
+        2361024,
+        39360,
+        "4c8d1e6b40d82dc7b19cd7e8bbb45db14f96e2d6f668b82dfcc2819043fbab83"
+      ],
+      "ss479-q34:answer": [
+        2400384,
+        40512,
+        "6453aac4923330da282cf2c90deed2f4d5361f92cef1209d4597d2f81f803de2"
+      ],
+      "ss479-q35:prompt": [
+        2440896,
+        33792,
+        "884e7f59214e8500533001514aea6cea3fbc01b37d0a3af598baa56f4ea09dff"
+      ],
+      "ss479-q35:answer": [
+        2474688,
+        34944,
+        "48fb523b0db5ae53ee40b47e16fac9b549a4a4c412e30e591e83ea2e1555ffc3"
+      ],
+      "ss479-q36:prompt": [
+        2509632,
+        48768,
+        "9670fcb2cc930cf4b9845955dc666bb4843c321c7917086a84cd5d196eb9c2ad"
+      ],
+      "ss479-q36:answer": [
+        2558400,
+        47808,
+        "f48d28e326f685be235aa53599e25a16df51d1c676c297bf04e1b1d9dfbe282e"
+      ],
+      "ss479-q37:prompt": [
+        2606208,
+        40512,
+        "04adb1a0efd2eace55b55f495a6b213f679fd59f5b280677acc7ca804c750647"
+      ],
+      "ss479-q37:answer": [
+        2646720,
+        37440,
+        "5144de5854d188bf257179dabacf5c440f14f11778ec58b73c2c77aff9fc16f5"
+      ],
+      "ss479-q38:prompt": [
+        2684160,
+        47040,
+        "9c15b9442c794dc7de458340b9c78c212e52c5a909ad80c5b7599c9071a55672"
+      ],
+      "ss479-q38:answer": [
+        2731200,
+        42048,
+        "c25ed68057ad9ba40bdf0bda29d3fd674634a8e11c073aa1c8fa28976719cd0c"
+      ],
+      "ss479-q39:prompt": [
+        2773248,
+        48192,
+        "2197db85fb1bcc1d3bd5fc97b572bf1d2ea90c17b5206f2f57ce22c03dd9b6ea"
+      ],
+      "ss479-q39:answer": [
+        2821440,
+        43008,
+        "e915c5535414052299e7324dd8fe4d6cc89e1cb7de63d403e7aaa3a4ceafde26"
+      ],
+      "ss479-q40:prompt": [
+        2864448,
+        39936,
+        "63aedc62e678ac6c6a2e580038cfa90d4a496691734a4a183cbf5e449f17b765"
+      ],
+      "ss479-q40:answer": [
+        2904384,
+        37056,
+        "8b9c571e6831690eb3c9f885b4cc02d3bd6974506012224bc1e1fddf193dad9b"
+      ],
+      "ss479-q41:prompt": [
+        2941440,
+        32832,
+        "67b544582e28ee9496c63fe2b16368411c2a28978cc112c68a4ecbc8a099d44e"
+      ],
+      "ss479-q41:answer": [
+        2974272,
+        37056,
+        "e48d6a58cade7b5460285f32200eb5efd89cb63c6e22c2f2f66ef51f06954f4b"
+      ],
+      "ss479-q42:prompt": [
+        3011328,
+        47232,
+        "e99e50b94df46661012ee036fe07f6294a4e33bd9bbc7b8f77756b56a95a2b40"
+      ],
+      "ss479-q42:answer": [
+        3058560,
+        42048,
+        "989c6e1ff15d1aaf547584a3751c9c309137ff07aa0397e7a62bfb4254f060b9"
+      ],
+      "ss479-q43:prompt": [
+        3100608,
+        48384,
+        "f3774b484223ec6982075c1f7c68fe4de699f9869ab07483211ff6297955ec62"
+      ],
+      "ss479-q43:answer": [
+        3148992,
+        47424,
+        "b426fa1d4114f1e2db2d8301c242a18be72d5aff7d3dc74622df7c1a56028470"
+      ],
+      "ss479-q44:prompt": [
+        3196416,
+        49152,
+        "c3aa8e853fd6ec2aac530290623e4087747a56a2cf005d9c4ba8c5072a89c2f1"
+      ],
+      "ss479-q44:answer": [
+        3245568,
+        46656,
+        "b11d4699152b92dcc0e0b76ab850e1e6aeba71e1c9356ef76b302999ad5f711d"
+      ],
+      "ss479-q45:prompt": [
+        3292224,
+        47040,
+        "fd34dfe74928b0e4d60f7c7ec470f5d36423d83f3294a05f7201fdb6f7917f0c"
+      ],
+      "ss479-q45:answer": [
+        3339264,
+        43584,
+        "2a8a9a2ca8bf90b739606a3906c9b317a484bf98144dd8e28d3d611fa04caeba"
+      ],
+      "ss479-q46:prompt": [
+        3382848,
+        40704,
+        "7189cb807f5b4bc6f91ab185ac57fb0b8527bd3ca27e9c31360b548015b5bec5"
+      ],
+      "ss479-q46:answer": [
+        3423552,
+        41856,
+        "17a478f022a5f8ee697fe3b4d11049b75541c0d6b09fc6911f1589f4a4e9bce8"
+      ],
+      "ss479-q47:prompt": [
+        3465408,
+        55488,
+        "1452ddc308bd20747e31e1b0f57c5d49dcd18620cc3ed1dc6fd1e3b2b4b200f7"
+      ],
+      "ss479-q47:answer": [
+        3520896,
+        53952,
+        "e6612d0a0c7ae1a72fd59255d1164c8b8b8768b621df3f6d6a979822496d88a8"
+      ],
+      "ss479-q48:prompt": [
+        3574848,
+        46848,
+        "933fb23fe742a0f7bbc2ff5f470fe35e858fb6823ea677c088bc7bc037e0a857"
+      ],
+      "ss479-q48:answer": [
+        3621696,
+        49728,
+        "9f6b895d8000d68c2abe94d44b87a3eeb6b448bc132b8764a8385afff9746c4f"
+      ],
+      "ss479-q49:prompt": [
+        3671424,
+        48384,
+        "fd7bec3ea84f5f4851171a35c8bc9a840d439c0ef4462a30a8a09218894aac7e"
+      ],
+      "ss479-q49:answer": [
+        3719808,
+        44352,
+        "e8b70b80622d95a7b52cbda45f21dbd25db26140e369f263074ae04c1746d409"
+      ],
+      "ss479-q50:prompt": [
+        3764160,
+        42048,
+        "a925510af4cb2e5909e4697fc88cebdd1528ee076c348fdeb3f9794398e6c122"
+      ],
+      "ss479-q50:answer": [
+        3806208,
+        43776,
+        "e09abcfc86c41cddda85430ca1e1c81af3ee0771148cdf831b9e82baeb638cf8"
+      ]
+    }
+  }
+}

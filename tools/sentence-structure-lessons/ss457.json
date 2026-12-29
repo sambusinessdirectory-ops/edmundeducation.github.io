@@ -1,0 +1,1747 @@
+{
+  "id": "ss457",
+  "order": 457,
+  "slug": "de-facto-noun",
+  "title": "「de facto + 名詞」點出實際的身分或作用",
+  "titleZh": "「de facto + 名詞」點出實際的身分或作用",
+  "titleEn": "Describing a role or status in practice with “de facto”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss457-formula-01",
+      "formula": "Subject + be + (a / the / possessive) + de facto + noun.",
+      "labelEn": "A role held in practice",
+      "labelZh": "實際擔任的角色"
+    },
+    {
+      "id": "ss457-formula-02",
+      "formula": "Subject + verb + de facto + uncountable noun.",
+      "labelEn": "Power or control in practice",
+      "labelZh": "實際擁有的權力等"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss457-example-01",
+      "en": "Although Maria had no official title, she was the de facto leader of the team.",
+      "zh": "瑪麗亞雖然沒有正式職銜，卻是團隊實際上的領袖。",
+      "highlight": "the de facto leader of the team"
+    },
+    {
+      "id": "ss457-example-02",
+      "en": "The owners still held the keys, but the tenants had de facto control of the hall.",
+      "zh": "業主仍保留鎖匙，但租戶實際上掌管了會堂。",
+      "highlight": "de facto control of the hall"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss457-benefit-01",
+      "zh": "介紹團隊時，用「the de facto leader」便能交代誰實際帶領大家，毋須假設那人曾獲正式委任。",
+      "en": "When introducing a team, “the de facto leader” identifies the person who actually leads it without implying a formal appointment.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss457-benefit-02",
+      "zh": "評論某項收費時，如果費用高得令人無法參加，可以用「a de facto ban」說明效果等同禁止參加，同時避免誤稱當局頒布了禁令。",
+      "en": "If a fee makes participation impossible, “a de facto ban” describes its effect without suggesting that the authorities issued an order.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss457-benefit-03",
+      "zh": "寫報告時，可以用「the de facto standard」指出業界普遍採用的格式，讓讀者知道這個標準來自實際使用情況。",
+      "en": "In a report, “the de facto standard” can identify a format widely used in a trade. It tells readers that usage has established the standard.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss457-rule-01",
+      "zh": "先找出表示身分、地位或作用的名詞，把「de facto」放在名詞前。這兩個字一起作形容詞用，不加連字號，也不隨名詞的單複數改變。",
+      "en": "Find the noun naming the role, status or effect. Place the two words “de facto” just before it. They function as an adjective here, with no hyphen or change for plural nouns.",
+      "examples": [
+        "our de facto guides"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss457-rule-02",
+      "zh": "保留原來的冠詞或所有格，放在「de facto」之前。若原句用 an，留意現在緊接冠詞的是 d 音，所以改用 a。",
+      "en": "Keep the article or possessive before “de facto”. Change “an” to “a” because the next sound is now the d of “de”.",
+      "examples": [
+        "an adviser → a de facto adviser",
+        "their headquarters → their de facto headquarters"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss457-rule-03",
+      "zh": "表示控制權的 control 和表示權力的 power 一般不可數，前面不用加 a。保留名詞後交代範圍的部分，例如「control over spending」。",
+      "en": "“Control” and “power” are usually uncountable when they refer to authority. Leave out “a” and keep the words specifying the scope, as in “control over spending”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss457-rule-04",
+      "zh": "把「in practice」或「in effect」所指的實際情況寫進名詞詞組。遇到「acts as」或「serves as」，若原句指某人或地方實際擔當某角色，可用 be 接這個身分。",
+      "en": "Move the sense of “in practice” or “in effect” into the noun phrase. Where “acts as” or “serves as” describes an actual role, use “be” followed by that role.",
+      "examples": [
+        "In practice, Lee is our cook.",
+        "Lee is our de facto cook."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss457-rule-05",
+      "zh": "若原句說某人有其實而無其名，可把名詞後的「in all but name」改成名詞前的「de facto」。若原句只說當事人沒有該職銜，本課也用 de facto 概括。若另外指明正式職銜是甚麼，則要保留。「in name only」剛好相反，表示有名無實。",
+      "en": "Change “in all but name” after the role to “de facto” before it. In this exercise, also use “de facto” in place of a note that someone lacks the title. If the source specifies a different official title, keep it. “In name only” describes someone who has the title but lacks the substance.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss457-rule-06",
+      "zh": "原句若另外交代正式職銜、日期或原因，要保留這些資料。用 became 表示開始擔任某角色，用「has become」則保留到現在為止的變化。",
+      "en": "Keep separate details such as an official title, a date or a reason. “Became” marks a change of role in the past. “Has become” presents a change up to the present.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss457-rule-07",
+      "zh": "這個說法常見於報道和正式評論。「de jure」指法律上享有的地位。若只是想說某做法在現實中可不可行，可用「as a practical matter」帶出判斷。",
+      "en": "This expression is common in reports and formal comments. “De jure” refers to status in law. To introduce a judgement about feasibility, “as a practical matter” may suit the point better.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題用「de facto + 名詞」改寫成一句。遇到 acts as 或 serves as，用相應時態的 be 交代實際角色。問答題寫成陳述句。",
+      "把表示實際情況的字眼換成 de facto，保留原來的時態、情態動詞和另行交代的正式安排。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence with “de facto + noun”. For “acts as” or “serves as”, use the appropriate form of “be” to state the actual role. Turn questions and replies into statements.",
+      "Replace the words indicating the situation in practice with “de facto”. Keep the tenses, modal verbs and any separate details of official arrangements.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss457-q01",
+      "number": 1,
+      "prompt": "In practice, Sam is our captain.",
+      "promptZh": "森仔是我們實際上的隊長。",
+      "starter": "Sam",
+      "answer": "Sam is our de facto captain.",
+      "answerZh": "森仔是我們實際上的隊長。",
+      "highlight": "our de facto captain",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q02",
+      "number": 2,
+      "prompt": "This shed is, in effect, a workshop.",
+      "promptZh": "這間小棚屋的用途其實跟工場一樣。",
+      "starter": "This",
+      "answer": "This shed is a de facto workshop.",
+      "answerZh": "這間小棚屋實際上是工場。",
+      "highlight": "a de facto workshop",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q03",
+      "number": 3,
+      "prompt": "Faye was the manager in all but name.",
+      "promptZh": "菲有經理之實，卻沒有經理之名。",
+      "starter": "Faye",
+      "answer": "Faye was the de facto manager.",
+      "answerZh": "菲實際上是經理。",
+      "highlight": "the de facto manager",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q04",
+      "number": 4,
+      "prompt": "My uncle acts as our unofficial driver.",
+      "promptZh": "舅父充當我們的非正式司機。",
+      "starter": "My",
+      "answer": "My uncle is our de facto driver.",
+      "answerZh": "舅父實際上是我們的司機。",
+      "highlight": "our de facto driver",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q05",
+      "number": 5,
+      "prompt": "The pier was their base in practice.",
+      "promptZh": "碼頭實際上是他們的基地。",
+      "starter": "The",
+      "answer": "The pier was their de facto base.",
+      "answerZh": "碼頭實際上是他們的基地。",
+      "highlight": "their de facto base",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q06",
+      "number": 6,
+      "prompt": "In effect, this fee is a tax.",
+      "promptZh": "這項收費實際上等同徵稅。",
+      "starter": "This",
+      "answer": "This fee is a de facto tax.",
+      "answerZh": "這項收費實際上等同徵稅。",
+      "highlight": "a de facto tax",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q07",
+      "number": 7,
+      "prompt": "The twins are our coaches in all but name.",
+      "promptZh": "這對雙胞胎雖無教練的名銜，卻實際負責訓練我們。",
+      "starter": "The",
+      "answer": "The twins are our de facto coaches.",
+      "answerZh": "這對雙胞胎實際上是我們的教練。",
+      "highlight": "our de facto coaches",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q08",
+      "number": 8,
+      "prompt": "Her kitchen served as an unofficial office.",
+      "promptZh": "她的廚房充當非正式的辦公室。",
+      "starter": "Her",
+      "answer": "Her kitchen was a de facto office.",
+      "answerZh": "她的廚房實際上是辦公室。",
+      "highlight": "a de facto office",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q09",
+      "number": 9,
+      "prompt": "In practice, one family has control.",
+      "promptZh": "實際上由一個家族掌權。",
+      "starter": "One",
+      "answer": "One family has de facto control.",
+      "answerZh": "實際控制權掌握在一個家族手中。",
+      "highlight": "has de facto control",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q10",
+      "number": 10,
+      "prompt": "That song effectively became our anthem.",
+      "promptZh": "那首歌成了我們實際上的代表歌曲。",
+      "starter": "That",
+      "answer": "That song became our de facto anthem.",
+      "answerZh": "那首歌成了我們實際上的代表歌曲。",
+      "highlight": "our de facto anthem",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q11",
+      "number": 11,
+      "prompt": "Tina is the editor of the paper, though she lacks the title.",
+      "promptZh": "天娜沒有編輯的職銜，卻負責這份報紙的編輯工作。",
+      "starter": "Tina",
+      "answer": "Tina is the de facto editor of the paper.",
+      "answerZh": "天娜實際上是這份報紙的編輯。",
+      "highlight": "the de facto editor of the paper",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q12",
+      "number": 12,
+      "prompt": "The delay meant, in effect, a halt to work.",
+      "promptZh": "這次延誤等同令工程停頓。",
+      "starter": "The",
+      "answer": "The delay meant a de facto halt to work.",
+      "answerZh": "這次延誤意味工程實際上已停頓。",
+      "highlight": "a de facto halt to work",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss457-q13",
+      "number": 13,
+      "prompt": "Which place is our study centre in practice? The library is.",
+      "promptZh": "哪個地方實際上是我們的自修中心？是圖書館。",
+      "starter": "The",
+      "answer": "The library is our de facto study centre.",
+      "answerZh": "圖書館是我們實際上的自修中心。",
+      "highlight": "our de facto study centre",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q14",
+      "number": 14,
+      "prompt": "In practice, the owners held power over repairs.",
+      "promptZh": "當時維修事宜的實際決定權在業主手上。",
+      "starter": "The",
+      "answer": "The owners held de facto power over repairs.",
+      "answerZh": "當時維修事宜的實際決定權在業主手上。",
+      "highlight": "de facto power over repairs",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q15",
+      "number": 15,
+      "prompt": "That café was the campaign office in all but name.",
+      "promptZh": "那間咖啡店雖然沒有競選辦事處之名，卻有其實。",
+      "starter": "That",
+      "answer": "That café was the de facto campaign office.",
+      "answerZh": "那間咖啡店實際上是競選辦事處。",
+      "highlight": "the de facto campaign office",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q16",
+      "number": 16,
+      "prompt": "English has in effect become the working language.",
+      "promptZh": "英語已成為實際通用的工作語言。",
+      "starter": "English",
+      "answer": "English has become the de facto working language.",
+      "answerZh": "英語已成為實際通用的工作語言。",
+      "highlight": "the de facto working language",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q17",
+      "number": 17,
+      "prompt": "Two pupils acted as the choir’s unofficial organisers.",
+      "promptZh": "兩名學生非正式地負責籌辦合唱團的活動。",
+      "starter": "Two",
+      "answer": "Two pupils were the choir’s de facto organisers.",
+      "answerZh": "兩名學生是合唱團實際上的籌辦人。",
+      "highlight": "the choir’s de facto organisers",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q18",
+      "number": 18,
+      "prompt": "The gate could in practice be a barrier to entry.",
+      "promptZh": "這道閘實際上可能會阻礙人們進場。",
+      "starter": "The",
+      "answer": "The gate could be a de facto barrier to entry.",
+      "answerZh": "這道閘可能實際上會成為進場的障礙。",
+      "highlight": "a de facto barrier to entry",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q19",
+      "number": 19,
+      "prompt": "The vote effectively gave residents a veto.",
+      "promptZh": "表決令居民實際上有了否決權。",
+      "starter": "The",
+      "answer": "The vote gave residents a de facto veto.",
+      "answerZh": "表決令居民實際上有了否決權。",
+      "highlight": "a de facto veto",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q20",
+      "number": 20,
+      "prompt": "My aunt was the shop’s buyer without the official title.",
+      "promptZh": "姨母負責店舖的採購工作，卻沒有採購員的正式職銜。",
+      "starter": "My",
+      "answer": "My aunt was the shop’s de facto buyer.",
+      "answerZh": "姨母實際上是店舖的採購員。",
+      "highlight": "the shop’s de facto buyer",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q21",
+      "number": 21,
+      "prompt": "Although Ben was listed as a waiter, in reality he was the chef.",
+      "promptZh": "雖然賓的登記職位是侍應，但他實際上是大廚。",
+      "starter": "Although",
+      "answer": "Although Ben was listed as a waiter, he was the de facto chef.",
+      "answerZh": "雖然賓的登記職位是侍應，但他實際上是大廚。",
+      "highlight": "the de facto chef",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q22",
+      "number": 22,
+      "prompt": "In practice, this map is used as the guide to the island.",
+      "promptZh": "這幅地圖被用作島上實際通行的指南。",
+      "starter": "This",
+      "answer": "This map is used as the de facto guide to the island.",
+      "answerZh": "這幅地圖被用作島上實際通行的指南。",
+      "highlight": "the de facto guide to the island",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q23",
+      "number": 23,
+      "prompt": "A bus stop became the village’s noticeboard in all but name.",
+      "promptZh": "巴士站雖無告示板之名，卻成了村裏張貼告示的地方。",
+      "starter": "A",
+      "answer": "A bus stop became the village’s de facto noticeboard.",
+      "answerZh": "一個巴士站成了村裏實際上的告示板。",
+      "highlight": "the village’s de facto noticeboard",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q24",
+      "number": 24,
+      "prompt": "Those charges would, in effect, amount to a penalty for booking late.",
+      "promptZh": "收取那些費用實際上就會等同懲罰遲預訂的人。",
+      "starter": "Those",
+      "answer": "Those charges would amount to a de facto penalty for booking late.",
+      "answerZh": "收取那些費用實際上就會等同懲罰遲預訂的人。",
+      "highlight": "a de facto penalty for booking late",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q25",
+      "number": 25,
+      "prompt": "Who has been our unofficial band leader since May? Kit has.",
+      "promptZh": "自五月起，誰一直充當我們樂隊的非正式領隊？是阿傑。",
+      "starter": "Kit",
+      "answer": "Kit has been our de facto band leader since May.",
+      "answerZh": "阿傑自五月起一直是我們樂隊實際上的領隊。",
+      "highlight": "our de facto band leader",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss457-q26",
+      "number": 26,
+      "prompt": "In practice, the club gained control of two public tennis courts.",
+      "promptZh": "球會實際上取得了兩個公眾網球場的控制權。",
+      "starter": "The",
+      "answer": "The club gained de facto control of two public tennis courts.",
+      "answerZh": "球會實際上取得了兩個公眾網球場的控制權。",
+      "highlight": "de facto control of two public tennis courts",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q27",
+      "number": 27,
+      "prompt": "By winter, the ferry had effectively become our school bus.",
+      "promptZh": "到了冬天，渡輪已成為我們實際上的校巴。",
+      "starter": "By",
+      "answer": "By winter, the ferry had become our de facto school bus.",
+      "answerZh": "到了冬天，渡輪已成為我們實際上的校巴。",
+      "highlight": "our de facto school bus",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q28",
+      "number": 28,
+      "prompt": "Three benches outside the bakery serve as an unofficial meeting place.",
+      "promptZh": "麵包店外的三張長椅成了大家非正式的聚腳點。",
+      "starter": "Three",
+      "answer": "Three benches outside the bakery are a de facto meeting place.",
+      "answerZh": "麵包店外的三張長椅實際上是大家的聚腳點。",
+      "highlight": "a de facto meeting place",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q29",
+      "number": 29,
+      "prompt": "The clerk has no vote but in practice holds power in the firm.",
+      "promptZh": "文員沒有投票權，卻在公司裏掌握實權。",
+      "starter": "The",
+      "answer": "The clerk has no vote but holds de facto power in the firm.",
+      "answerZh": "文員沒有投票權，卻在公司裏掌握實權。",
+      "highlight": "de facto power in the firm",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q30",
+      "number": 30,
+      "prompt": "Their website is the town’s daily newspaper in all but name.",
+      "promptZh": "他們的網站雖無日報之名，卻發揮鎮上日報的作用。",
+      "starter": "Their",
+      "answer": "Their website is the town’s de facto daily newspaper.",
+      "answerZh": "他們的網站實際上是鎮裏的日報。",
+      "highlight": "the town’s de facto daily newspaper",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q31",
+      "number": 31,
+      "prompt": "That card has in practice been adopted as a form of identification.",
+      "promptZh": "那張卡已獲採用，實際上用作身分證明文件。",
+      "starter": "That",
+      "answer": "That card has been adopted as a de facto form of identification.",
+      "answerZh": "那張卡已獲採用，實際上用作身分證明文件。",
+      "highlight": "a de facto form of identification",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q32",
+      "number": 32,
+      "prompt": "While the director was away, Jo acted as the cast’s unofficial spokesperson.",
+      "promptZh": "導演不在期間，祖充當全體演員的非正式發言人。",
+      "starter": "While",
+      "answer": "While the director was away, Jo was the cast’s de facto spokesperson.",
+      "answerZh": "導演不在期間，祖實際上是全體演員的發言人。",
+      "highlight": "the cast’s de facto spokesperson",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q33",
+      "number": 33,
+      "prompt": "A single supplier could effectively gain a monopoly on the island.",
+      "promptZh": "一家供應商可能會在島上形成實際壟斷。",
+      "starter": "A",
+      "answer": "A single supplier could gain a de facto monopoly on the island.",
+      "answerZh": "一家供應商可能會在島上形成實際壟斷。",
+      "highlight": "a de facto monopoly on the island",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q34",
+      "number": 34,
+      "prompt": "Who held control over the choice of sites in practice? A small panel did.",
+      "promptZh": "實際上由誰掌管選址事宜？一個小組。",
+      "starter": "A",
+      "answer": "A small panel held de facto control over the choice of sites.",
+      "answerZh": "選址的實際控制權掌握在一個小組手中。",
+      "highlight": "de facto control over the choice of sites",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q35",
+      "number": 35,
+      "prompt": "Because the bridge is closed, this lane serves as the unofficial main road.",
+      "promptZh": "由於大橋封閉，這條小巷充當非正式的主要道路。",
+      "starter": "Because",
+      "answer": "Because the bridge is closed, this lane is the de facto main road.",
+      "answerZh": "由於大橋封閉，這條小巷實際上成了主要道路。",
+      "highlight": "the de facto main road",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q36",
+      "number": 36,
+      "prompt": "The council owns the pier, but in reality the ferry company has control of it.",
+      "promptZh": "議會擁有碼頭，但渡輪公司實際上掌管碼頭。",
+      "starter": "The",
+      "answer": "The council owns the pier, but the ferry company has de facto control of it.",
+      "answerZh": "議會擁有碼頭，但渡輪公司實際上掌管碼頭。",
+      "highlight": "de facto control of it",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q37",
+      "number": 37,
+      "prompt": "Our chat group has become an archive of family photos in all but name.",
+      "promptZh": "我們的聊天群組雖不叫相片庫，實際上已成了家庭照片的資料庫。",
+      "starter": "Our",
+      "answer": "Our chat group has become a de facto archive of family photos.",
+      "answerZh": "我們的聊天群組實際上已成為家庭照片的資料庫。",
+      "highlight": "a de facto archive of family photos",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q38",
+      "number": 38,
+      "prompt": "No student should in practice be given authority over the whole class.",
+      "promptZh": "不應讓任何學生實際掌管全班。",
+      "starter": "No",
+      "answer": "No student should be given de facto authority over the whole class.",
+      "answerZh": "不應讓任何學生實際掌管全班。",
+      "highlight": "de facto authority over the whole class",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss457-q39",
+      "number": 39,
+      "prompt": "Ali and Ray were the arts festival’s directors for three years, though neither held the title.",
+      "promptZh": "阿里和雷做了三年藝術節總監的工作，但兩人都沒有這個職銜。",
+      "starter": "Ali",
+      "answer": "Ali and Ray were the arts festival’s de facto directors for three years.",
+      "answerZh": "阿里和雷實際上擔任了三年藝術節總監。",
+      "highlight": "the arts festival’s de facto directors",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss457-q40",
+      "number": 40,
+      "prompt": "After the floods, an old hotel in effect became a shelter for local families.",
+      "promptZh": "水災後，一間舊酒店實際上成了區內家庭的庇護所。",
+      "starter": "After",
+      "answer": "After the floods, an old hotel became a de facto shelter for local families.",
+      "answerZh": "水災後，一間舊酒店實際上成了區內家庭的庇護所。",
+      "highlight": "a de facto shelter for local families",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss457-q41",
+      "number": 41,
+      "prompt": "If every employer asks for it, the form will in practice become a requirement.",
+      "promptZh": "如果每個僱主都要求提交這張表格，它實際上就會變成必交的文件。",
+      "starter": "If",
+      "answer": "If every employer asks for it, the form will become a de facto requirement.",
+      "answerZh": "如果每個僱主都要求提交這張表格，它實際上就會變成必交的文件。",
+      "highlight": "a de facto requirement",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss457-q42",
+      "number": 42,
+      "prompt": "June is still the deputy on paper, yet she is the club’s chair in all but name.",
+      "promptZh": "阿君在文件上仍是副主席，卻有學會主席之實。",
+      "starter": "June",
+      "answer": "June is still the deputy on paper, yet she is the club’s de facto chair.",
+      "answerZh": "阿君名義上仍是副主席，但實際上是學會主席。",
+      "highlight": "the club’s de facto chair",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss457-q43",
+      "number": 43,
+      "prompt": "With no buses after midnight, the last train effectively sets a curfew for visitors.",
+      "promptZh": "午夜後沒有巴士，尾班列車的開出時間實際上等同給遊客定下宵禁。",
+      "starter": "With",
+      "answer": "With no buses after midnight, the last train sets a de facto curfew for visitors.",
+      "answerZh": "午夜後沒有巴士，尾班列車的開出時間實際上等同給遊客定下宵禁。",
+      "highlight": "a de facto curfew for visitors",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss457-q44",
+      "number": 44,
+      "prompt": "Which room served as our unofficial supply centre until the warehouse reopened? The back room did.",
+      "promptZh": "倉庫重開前，哪個房間充當我們的非正式物資供應中心？是後房。",
+      "starter": "The",
+      "answer": "The back room was our de facto supply centre until the warehouse reopened.",
+      "answerZh": "倉庫重開前，後房一直是我們實際上的物資供應中心。",
+      "highlight": "our de facto supply centre",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss457-q45",
+      "number": 45,
+      "prompt": "That test is now effectively treated as an entrance exam by several colleges.",
+      "promptZh": "多間學院現在實際上把那項測驗視為入學試。",
+      "starter": "That",
+      "answer": "That test is now treated as a de facto entrance exam by several colleges.",
+      "answerZh": "多間學院現在實際上把那項測驗當作入學試。",
+      "highlight": "a de facto entrance exam",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss457-q46",
+      "number": 46,
+      "prompt": "A new licence alone would not give us control of the fishing grounds in practice.",
+      "promptZh": "單憑一張新牌照，我們不會取得漁場的實際控制權。",
+      "starter": "A",
+      "answer": "A new licence alone would not give us de facto control of the fishing grounds.",
+      "answerZh": "單憑一張新牌照，我們不會取得漁場的實際控制權。",
+      "highlight": "de facto control of the fishing grounds",
+      "acceptedAnswers": [
+        "A new licence alone wouldn't give us de facto control of the fishing grounds."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss457-q47",
+      "number": 47,
+      "prompt": "By the time the plans arrived, a simple sketch had effectively become the design for the stage.",
+      "promptZh": "圖則送到時，一幅簡單的草圖已成了實際採用的舞台設計。",
+      "starter": "By",
+      "answer": "By the time the plans arrived, a simple sketch had become the de facto design for the stage.",
+      "answerZh": "圖則送到時，一幅簡單的草圖已成了實際採用的舞台設計。",
+      "highlight": "the de facto design for the stage",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss457-q48",
+      "number": 48,
+      "prompt": "Unless staff can appeal, a written warning may in effect be a bar to promotion.",
+      "promptZh": "除非員工可以上訴，否則書面警告可能實際上會令他們無法晉升。",
+      "starter": "Unless",
+      "answer": "Unless staff can appeal, a written warning may be a de facto bar to promotion.",
+      "answerZh": "除非員工可以上訴，否則書面警告可能實際上會令他們無法晉升。",
+      "highlight": "a de facto bar to promotion",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss457-q49",
+      "number": 49,
+      "prompt": "Although there is no official collection point, the nearest shop acts as our unofficial parcel depot.",
+      "promptZh": "雖然沒有正式取件點，但最近的店舖充當了我們的非正式包裹收發站。",
+      "starter": "Although",
+      "answer": "Although there is no official collection point, the nearest shop is our de facto parcel depot.",
+      "answerZh": "雖然沒有正式取件點，但最近的店舖實際上是我們的包裹收發站。",
+      "highlight": "our de facto parcel depot",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss457-q50",
+      "number": 50,
+      "prompt": "Since the coach rarely visits, the older players have taken on the role of unofficial selectors for the team.",
+      "promptZh": "由於教練甚少到場，年紀較大的球員已擔起為球隊非正式選拔隊員的職責。",
+      "starter": "Since",
+      "answer": "Since the coach rarely visits, the older players have taken on the role of de facto selectors for the team.",
+      "answerZh": "由於教練甚少到場，實際上已由年紀較大的球員負責為球隊選拔隊員。",
+      "highlight": "de facto selectors for the team",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Subject + be + (a / the / possessive) + de facto + noun.",
+  "example": "Although Maria had no official title, she was the de facto leader of the team.",
+  "exampleZh": "瑪麗亞雖然沒有正式職銜，卻是團隊實際上的領袖。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss457.pdf",
+    "briefPage": 112,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "77b94e0ef4f884f7eb2b3abbbbeb2ff3a671ad33ece539b5ab2828c9670ab459",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss457.6a184f441fd25007be3be57bf8c6d41c.bin",
+    "bytes": 3467520,
+    "sha256": "6a184f441fd25007be3be57bf8c6d41cf35513f67e38cfb35d3483e1e90fa3b2",
+    "ranges": {
+      "ss457-example-01": [
+        0,
+        41472,
+        "61a894608cbec611464f00d5d76ada6ded97526a9842d60f47a45eec667e72c0"
+      ],
+      "ss457-example-02": [
+        41472,
+        42240,
+        "e344c1be4205be3295ef63ff401d9c9ecf77e2b0e0f5457517f85ae4f3cad83e"
+      ],
+      "ss457-q01:prompt": [
+        83712,
+        21312,
+        "b7449559ad36e16027ab62aacf178fa2967f6915fc7defc54d849a98e83e12d9"
+      ],
+      "ss457-q01:answer": [
+        105024,
+        22464,
+        "90c85b411912dc1dcf4608dc2b9f46ea48c936311eebe83ce8020857569b0bd8"
+      ],
+      "ss457-q02:prompt": [
+        127488,
+        23232,
+        "0029f5ff447df735170fdfaefbab0ea10321d8a7b47ab77f570c0e76dc6de0b5"
+      ],
+      "ss457-q02:answer": [
+        150720,
+        22656,
+        "d7eb2f198e7bab9a4b46b9b5961fc71eae497e3a027adaf0e0f721816d7a6d03"
+      ],
+      "ss457-q03:prompt": [
+        173376,
+        22656,
+        "40a6200b07090415405063e9273b997113e62e79fd8f01934625a9a50e8922b3"
+      ],
+      "ss457-q03:answer": [
+        196032,
+        21888,
+        "86ee185ce19a1b340c43239a293adc14af185faa02d9d7c9100e8683431962d2"
+      ],
+      "ss457-q04:prompt": [
+        217920,
+        25152,
+        "a24b135ccb3739f53bb211fe5b4f554d7d01faabe74f2830691b36302b4e1dab"
+      ],
+      "ss457-q04:answer": [
+        243072,
+        23232,
+        "99149e3834f6a587f4607b2d7634394583c64ede31b6cb355d1f007563f34e2d"
+      ],
+      "ss457-q05:prompt": [
+        266304,
+        23040,
+        "f82ecb6151481f16a886ba1141ffef5bbee074774823213372f080fde4c03c4c"
+      ],
+      "ss457-q05:answer": [
+        289344,
+        22656,
+        "d615073204ce9da37c7bc09560fcf7904b06516a741a31836d99ff55530a2eb8"
+      ],
+      "ss457-q06:prompt": [
+        312000,
+        21504,
+        "6f84c2300893d59ae9db417f75d754f2f43385df230ad5678ba7939ee38b2237"
+      ],
+      "ss457-q06:answer": [
+        333504,
+        22656,
+        "b25ec2c9aafee7d26eabf1b95541c588d0d8c24ebdc93aea7e77e464154c059f"
+      ],
+      "ss457-q07:prompt": [
+        356160,
+        25152,
+        "e43920b59827bc5c97c1ae6785e1580dfed910a820ebdeafd81f819771b27df9"
+      ],
+      "ss457-q07:answer": [
+        381312,
+        24576,
+        "7755ca29f7cf807c6f55783fbc996a8ef48b89e23ae512e30b781e57b4987f6d"
+      ],
+      "ss457-q08:prompt": [
+        405888,
+        26880,
+        "1a7b900fce48fb709bf10f1299ebc8d0f25f656f4563d53d4c57cb1dcb580ed7"
+      ],
+      "ss457-q08:answer": [
+        432768,
+        23424,
+        "d8c859a74388b6b414b67fe5817d4f74139549a0ee102993ffbc0532c8829c0e"
+      ],
+      "ss457-q09:prompt": [
+        456192,
+        25344,
+        "c8ec3750ee66089653c45c88a130f27a8e73a8bc2e06cfaf65713f91c424681e"
+      ],
+      "ss457-q09:answer": [
+        481536,
+        23808,
+        "f03eac6c0ce6811d640823c7e9c92c220b99b3ebe372082e66759328d049f17d"
+      ],
+      "ss457-q10:prompt": [
+        505344,
+        24960,
+        "349c45757ca5d6d3942c3e75111772369c6ed2ad50f3db27c6ed06bd3bfdce67"
+      ],
+      "ss457-q10:answer": [
+        530304,
+        24192,
+        "e73636321bef8902a2e5608b7dfa35afcd52139f44addb4877cce1d6a07ca48e"
+      ],
+      "ss457-q11:prompt": [
+        554496,
+        33408,
+        "3b939f3840929efe0c924d83e3e14a128900c0cf73cd9037a999db1cdb3ab8f4"
+      ],
+      "ss457-q11:answer": [
+        587904,
+        27264,
+        "34431513b459b98899cf22b5ac366a30c75b105ea3156c51c21cddd2d95f3353"
+      ],
+      "ss457-q12:prompt": [
+        615168,
+        26304,
+        "7da5167650ece5ccb5bf567e610126b9e71011ee234cbf5b77b929ba9932c739"
+      ],
+      "ss457-q12:answer": [
+        641472,
+        25920,
+        "c7cd34e73de6ddde98c64bd6ea7ca4ac60c4c731161d558048f20c4ee94f8e62"
+      ],
+      "ss457-q13:prompt": [
+        667392,
+        34752,
+        "ea5a0ced8d9b7723de5caaf705446e3f54ac9449a64cbba1c3e2a89424ab7c5f"
+      ],
+      "ss457-q13:answer": [
+        702144,
+        26112,
+        "319335ee42a2041863ec3823dbd9928fcc61044ee002f2abe1d6e5ca4a42d887"
+      ],
+      "ss457-q14:prompt": [
+        728256,
+        28992,
+        "262656e425995115d12635d6226e8bf1abde17efa985c36f53def7e7df0b214a"
+      ],
+      "ss457-q14:answer": [
+        757248,
+        27648,
+        "07cbd78f2a4832ba84af4889da1b8e26edaf48597e8016e9f363e59dcf41ad60"
+      ],
+      "ss457-q15:prompt": [
+        784896,
+        28416,
+        "d44c76068f15ad247e78a2a6608a3cd621e429b8d65a6ef33f70a5fd4e1cd945"
+      ],
+      "ss457-q15:answer": [
+        813312,
+        27648,
+        "3d77a1cafdb357aa30dd73cbd86b255be44508aa46d04d5cc9b967931fea287c"
+      ],
+      "ss457-q16:prompt": [
+        840960,
+        27264,
+        "28806e49a029d716c58a966e95d556cd88bce29e19ed0fb6d7b3046986d68d91"
+      ],
+      "ss457-q16:answer": [
+        868224,
+        28032,
+        "64945f721adc4aff4b2db40226b22c233bba55aba96515a575fcb97fe15312ee"
+      ],
+      "ss457-q17:prompt": [
+        896256,
+        34944,
+        "7dbc15af2ff35487501942be97277808fd8b0393f39f5f201447037524fb6d2f"
+      ],
+      "ss457-q17:answer": [
+        931200,
+        30144,
+        "a84847bbcb544bacc4e0cb440b34e1efbdb78357781bb2d41e7454009af506bd"
+      ],
+      "ss457-q18:prompt": [
+        961344,
+        27072,
+        "b115d3cf77616fb848d9000495c6a440c6b1a3c9b9341cce31d7aa0bf106640c"
+      ],
+      "ss457-q18:answer": [
+        988416,
+        26880,
+        "88e9dcd2360eb94f159e41a3bdcabbcbcb8aae1d86ec3a50011094b31ad95d6c"
+      ],
+      "ss457-q19:prompt": [
+        1015296,
+        27648,
+        "71a0e65a86e804bfd7a3c33db9262c61ccc937197def9adf6bd58c5392745d13"
+      ],
+      "ss457-q19:answer": [
+        1042944,
+        27072,
+        "2dfa2f7a410646b0de156601f7996fd1ba4f796b42e01e6fda120f4d6b92d308"
+      ],
+      "ss457-q20:prompt": [
+        1070016,
+        30528,
+        "3c57b09c2fd9f21cbd9c7c40cc34b472531bcef31a9be7bf8af70e9652787211"
+      ],
+      "ss457-q20:answer": [
+        1100544,
+        25344,
+        "35b1a39d6d382580777f2f581a77871fb09d4f8f938864980d058cbde5cd9836"
+      ],
+      "ss457-q21:prompt": [
+        1125888,
+        36480,
+        "dfbca89569819d79b48ec58d2ca1e1ce263e9b27d0151652d60227c7946c1a1f"
+      ],
+      "ss457-q21:answer": [
+        1162368,
+        35712,
+        "f4a5e66ededae8e06eb24a02c91c33112de699d779d40a27f6f8347d6e557771"
+      ],
+      "ss457-q22:prompt": [
+        1198080,
+        32064,
+        "a34c4afd06863c685cbc4286bc2fee6ee4c36fbafbf88a5f50a9462f4239b7b6"
+      ],
+      "ss457-q22:answer": [
+        1230144,
+        30528,
+        "5565111d6996ea51a9668f0a6afd646fce6c0a004fb891047d72d257e4ff6e85"
+      ],
+      "ss457-q23:prompt": [
+        1260672,
+        32256,
+        "5b24557a08ac34340dcae15eb75372085c4751c9108df029b6702143d7902f0a"
+      ],
+      "ss457-q23:answer": [
+        1292928,
+        30528,
+        "35ef8aa085be93b41feb266951125fd700181216bd0ebfa9e055aba8dda53fa4"
+      ],
+      "ss457-q24:prompt": [
+        1323456,
+        37248,
+        "5e40603d630c91f21db81dfd01044d0fd35b855df7a28ee7ca4697b801536e92"
+      ],
+      "ss457-q24:answer": [
+        1360704,
+        36480,
+        "47f26a4fd1db7ace6ec6c5eb14739eb6c0fd9ee115f5e18238ae59dca083fcd5"
+      ],
+      "ss457-q25:prompt": [
+        1397184,
+        33792,
+        "a42a2d92f8caa78b6ed9ee5ed4ac8d6638c23047d1f564bea58f0c4a298754ea"
+      ],
+      "ss457-q25:answer": [
+        1430976,
+        28416,
+        "974ca17827b78835b8bd7c70fee85cb60a8bb2f936beb18141c4ba65344b790c"
+      ],
+      "ss457-q26:prompt": [
+        1459392,
+        35136,
+        "547c265bfdc801e4eeb10925be99d597f735add9831aa7ab57ac627b92fb20c6"
+      ],
+      "ss457-q26:answer": [
+        1494528,
+        33216,
+        "6caf6d13dbb53f52c5a72469a07ddb67a0668661dafc72884ef6c970a5658d9d"
+      ],
+      "ss457-q27:prompt": [
+        1527744,
+        32064,
+        "e7dfce205d234e9d88bde8653c457b88c79d7a7a95c05954149244fb9a49add3"
+      ],
+      "ss457-q27:answer": [
+        1559808,
+        32256,
+        "68ba1b9686eb05f151ff44aa0abbc9275d50ea65d8005326b77d64be80996dbc"
+      ],
+      "ss457-q28:prompt": [
+        1592064,
+        38400,
+        "27b20fa77676124f5b908c2126bb03f4d706b961fa5b403071b9e95062e86649"
+      ],
+      "ss457-q28:answer": [
+        1630464,
+        34752,
+        "ff28c759d48d5dfb3541003f32044a90953d8a8c70341914a9918d0f73db44d6"
+      ],
+      "ss457-q29:prompt": [
+        1665216,
+        34560,
+        "a7492de580eb883a6ccf0961f19be9802d41050a5011511bf5607d70c49721f2"
+      ],
+      "ss457-q29:answer": [
+        1699776,
+        33984,
+        "8bc0f6153ee0c982282b0bab3951f7017d7de729296fc718c15d8bdc86ccb029"
+      ],
+      "ss457-q30:prompt": [
+        1733760,
+        35136,
+        "bd40c4902247544b6079f84205c7b4c9b2c290ab6aed1ccf43a652b311482b86"
+      ],
+      "ss457-q30:answer": [
+        1768896,
+        32448,
+        "2be88226b68db737feca016178a804c194b1af3447769878a9a26a5c0b294a39"
+      ],
+      "ss457-q31:prompt": [
+        1801344,
+        38592,
+        "2cbbf55fb6086e1b8a7a6e78fc9a58e21c59fb40dfa2e447398b67bb065b89fb"
+      ],
+      "ss457-q31:answer": [
+        1839936,
+        37440,
+        "65bad32ceed7cdd1e64e3d24ec2afe6406e0d2c0ab39b99a93765c1d8bd0d985"
+      ],
+      "ss457-q32:prompt": [
+        1877376,
+        41856,
+        "ee16b03ee8f6c173691417ba35a18c326f2ba98ff2686488b5f8f9f72e3553d0"
+      ],
+      "ss457-q32:answer": [
+        1919232,
+        38016,
+        "c54620e9ceb7aaf7e08634ac73dcd1f5a3019c9052122631f0836b1763dde8a5"
+      ],
+      "ss457-q33:prompt": [
+        1957248,
+        35712,
+        "f263517e48af88d79b49232a4a70a7adb72a0c7ceab5f9018ba01689cd797b9d"
+      ],
+      "ss457-q33:answer": [
+        1992960,
+        35712,
+        "5f6a73fb0c38b905690a942f8940b9ae29f6f6b2d2cb03d9759281e30a710eb8"
+      ],
+      "ss457-q34:prompt": [
+        2028672,
+        40128,
+        "aeeddff028058e098b8aa45a8e19ea136fc16170aac32896af5215c32c0400d7"
+      ],
+      "ss457-q34:answer": [
+        2068800,
+        33792,
+        "c412336aab491c61ae9938ef6dbda83158ddd4d3af76702d26ebe085e90d9de4"
+      ],
+      "ss457-q35:prompt": [
+        2102592,
+        39360,
+        "81284ad541e70efb069e82d8f2b1b0c078a8cf48f5e49a5cc4320905ea07b6fb"
+      ],
+      "ss457-q35:answer": [
+        2141952,
+        35520,
+        "d57798407b7b5de987fcb4f5fd43b3653a61468b4fba5c10398f3d38cddbda42"
+      ],
+      "ss457-q36:prompt": [
+        2177472,
+        42816,
+        "5f07bcfb27679d3c814c3705b8844d21adce4f639685e6c27c3562ddb33c28d5"
+      ],
+      "ss457-q36:answer": [
+        2220288,
+        41664,
+        "edac751df32a70bae06d7999970ce78b91cda06cadbed22b87f719f1423a6483"
+      ],
+      "ss457-q37:prompt": [
+        2261952,
+        38400,
+        "d8560025ed02e33e5aa941bae2ff639bc1b0b5f41671b846db9a9b64f766f5fe"
+      ],
+      "ss457-q37:answer": [
+        2300352,
+        36480,
+        "84bf2e8af497a11e8fb11d4f42a7f53b907b1ad6283908092477d006fa4740e1"
+      ],
+      "ss457-q38:prompt": [
+        2336832,
+        35712,
+        "88404d8ea511e05c7629576f383689a61dbba0cd58e575abab584acdac4e4086"
+      ],
+      "ss457-q38:answer": [
+        2372544,
+        35904,
+        "46984f101912515d0d3009372cd1cae568cf9b8bfb84661878f0be549b6ecede"
+      ],
+      "ss457-q39:prompt": [
+        2408448,
+        45888,
+        "3301d04f06022c324b81951b9871523f81eb79dc780582aac24199afee5fca8d"
+      ],
+      "ss457-q39:answer": [
+        2454336,
+        39168,
+        "5f538930848a38df05536617ac8dae32926fe4916f0123537d46be8d7e14707d"
+      ],
+      "ss457-q40:prompt": [
+        2493504,
+        42048,
+        "39c13bbb4d09382f5dbec56f698b0f9f61ae9ee660cafdf42adb49763ae37d80"
+      ],
+      "ss457-q40:answer": [
+        2535552,
+        42816,
+        "1a03209aa3d08bf471ad988784fd7c4de9964e37fa130877ff47d64e35fe5773"
+      ],
+      "ss457-q41:prompt": [
+        2578368,
+        40512,
+        "df9e1aa3e4b02b6f03961770f575d1823c29f13996f4555a29add77d2a2f341e"
+      ],
+      "ss457-q41:answer": [
+        2618880,
+        39552,
+        "0bbd822d0ec4321152f7aed9d26c5f40d558909ebbd8b8dd16f4ecea966c5187"
+      ],
+      "ss457-q42:prompt": [
+        2658432,
+        42048,
+        "6db18fc2084a9f5735cdc5d2b78c107f210fd3edc73b81b0844d0ed0575fcf8f"
+      ],
+      "ss457-q42:answer": [
+        2700480,
+        40704,
+        "c3327acefdf1a7610f960b68d894b8ca3467d5e0f6408ff8f2b09e3d2b46cadf"
+      ],
+      "ss457-q43:prompt": [
+        2741184,
+        44736,
+        "afde573fb26d88c35b61ebd970a4233161690d9e09396dd993d6a964dd846a41"
+      ],
+      "ss457-q43:answer": [
+        2785920,
+        44736,
+        "500735ae5c574af3a295655459b0f7839f9f119780ad969d231859e4b4159ff7"
+      ],
+      "ss457-q44:prompt": [
+        2830656,
+        49344,
+        "afa1e91956fa765ecfbdc0784a362bc88328b703b9ce4b9bdc3bc7e334e2efd0"
+      ],
+      "ss457-q44:answer": [
+        2880000,
+        39168,
+        "b468654e926f9ff8a54937f9d8793a884a04b481c9c0851446a80585db6f6c86"
+      ],
+      "ss457-q45:prompt": [
+        2919168,
+        44736,
+        "9597e7ea525589f08e9adb29deb0dd63356378713d6d2f52e914dbcc27db677a"
+      ],
+      "ss457-q45:answer": [
+        2963904,
+        43776,
+        "ba5de3cb0d8913ae3b4b0f87fe442f8da2ac47bd2a78644879b75660ff89039b"
+      ],
+      "ss457-q46:prompt": [
+        3007680,
+        41856,
+        "b30fc1fac1ba6d1b63dd72679ee56c5e722f6614d628b118f10b05deae74d743"
+      ],
+      "ss457-q46:answer": [
+        3049536,
+        40704,
+        "288683d2b1d3fffbcceb946bf820b08dd046b6a5a487f982d4629a14329d9fd9"
+      ],
+      "ss457-q47:prompt": [
+        3090240,
+        47424,
+        "dcd50fab082ff9821be3b1b7aaa83bbc9703275c04adfde51b31469f7970cc99"
+      ],
+      "ss457-q47:answer": [
+        3137664,
+        47040,
+        "80f94332f98eb24b44736de31b33abd30dc389cc97d973c172e511da726a22ef"
+      ],
+      "ss457-q48:prompt": [
+        3184704,
+        41856,
+        "2f34aa221ab3a25bec2fc596465f2a3347871d2857bbc46723d4a2d3da0f5dcf"
+      ],
+      "ss457-q48:answer": [
+        3226560,
+        41280,
+        "a0f57202c4913603d690ec84a24e0797df93740d02fafd810ea2ea6ba6c947ce"
+      ],
+      "ss457-q49:prompt": [
+        3267840,
+        49536,
+        "3b627d0cf5bf0882e587e22d55077fcb804b38d06ad1832018758a54f616c2c2"
+      ],
+      "ss457-q49:answer": [
+        3317376,
+        47040,
+        "de3954d23527791b4d4b9aef7feff7651d9ad50b05dcf0e0df0deb99b2f3e620"
+      ],
+      "ss457-q50:prompt": [
+        3364416,
+        51264,
+        "f87b02d78ddac64226fd78ffcf5d2a5fdd2764c7c901fae6c886762055dc2a14"
+      ],
+      "ss457-q50:answer": [
+        3415680,
+        51840,
+        "b858c54b6f0b91911ece519aafad9e0931eff4a7a5d005fca71d8c7014ba8569"
+      ]
+    }
+  }
+}

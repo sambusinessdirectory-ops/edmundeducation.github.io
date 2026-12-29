@@ -1,0 +1,1751 @@
+{
+  "id": "ss472",
+  "order": 472,
+  "slug": "reinforce-each-other",
+  "title": "「reinforce each other」表示兩者互相加強",
+  "titleZh": "「reinforce each other」表示兩者互相加強",
+  "titleEn": "Using “reinforce each other” for two things that make each other stronger",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss472-formula-01",
+      "formula": "A and B + reinforce each other.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    },
+    {
+      "id": "ss472-formula-02",
+      "formula": "A and B + can / may + reinforce each other.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    },
+    {
+      "id": "ss472-formula-03",
+      "formula": "Plural noun phrase + reinforce each other.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss472-example-01",
+      "en": "Confidence and experience reinforce each other.",
+      "zh": "信心和經驗相輔相成。",
+      "highlight": "reinforce each other"
+    },
+    {
+      "id": "ss472-example-02",
+      "en": "Fear and doubt can reinforce each other.",
+      "zh": "恐懼和疑慮可能互相加劇。",
+      "highlight": "can reinforce each other"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss472-benefit-01",
+      "zh": "信心可以令人更願意嘗試，從而累積經驗，經驗多了又可以增強信心。第一個例句把這兩方面的作用濃縮成一句話。",
+      "en": "Confidence can encourage people to try things and gain experience. Experience can then build confidence. The first example brings the two effects together in one sentence.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss472-benefit-02",
+      "zh": "這個動詞也適合形容不理想的情況。第二個例句指出恐懼和疑慮可能互相加劇，有助解釋問題為何難以解決。",
+      "en": "This verb is useful for unwelcome developments too. The second example says that fear and doubt can make each other worse. That possibility helps explain why a problem may be hard to resolve.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss472-benefit-03",
+      "zh": "單說「The two arguments are linked.」只表示兩個論點有關。若兩個論點各自能令另一個更有說服力，便可用「The two arguments reinforce each other.」準確指出這種關係。",
+      "en": "“The two arguments are linked” establishes a connection. If each makes the other more convincing, “The two arguments reinforce each other” identifies the precise relationship.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss472-rule-01",
+      "zh": "先確認兩個方向的作用。若 A 令 B 更強，B 也令 A 更強，就把兩者用 and 連接作主語，接上「reinforce each other」。",
+      "en": "Check both directions. If A strengthens B and B strengthens A, join the two with “and” as the subject and add “reinforce each other”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss472-rule-02",
+      "zh": "用 and 連接兩個不同的事物作主語，即使兩個名詞都不可數，仍視作複數。若原句用第三身單數動詞 strengthens，改寫後用 reinforce，詞尾不加 s。",
+      "en": "Two distinct things make a plural subject, even when both nouns are uncountable. If the source uses the singular “strengthens”, the new verb takes no final “s”.",
+      "examples": [
+        "Trust strengthens friendship, and friendship strengthens trust.",
+        "Trust and friendship reinforce each other."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss472-rule-03",
+      "zh": "原句如用「is strengthened by」要分清雙方是否都有同樣作用。若兩者都因對方而增強，改成主動句，把原來先出現的一方放在前面。",
+      "en": "Check that a passive expression such as “is strengthened by” applies in both directions. When it does, use the active form with the first thing mentioned in first place.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss472-rule-04",
+      "zh": "過去式用 reinforced，現在完成式用「have reinforced」。保留 can 和 may 等情態動詞，其後用原形。頻率副詞如 often 通常放在 reinforce 前面。",
+      "en": "Use “reinforced” for the past and “have reinforced” for the present perfect. Keep modals such as “can” and “may” before the base form. Frequency adverbs such as “often” usually come before “reinforce”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss472-rule-05",
+      "zh": "寫「each other」時要分開兩個字。這裏所指的是對方。若寫「themselves」，就會變成各自加強自己，意思有別。",
+      "en": "Write “each other” as two words. Each thing strengthens the other one. “Themselves” would suggest that each strengthens itself.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss472-rule-06",
+      "zh": "若只知道兩者互相影響，未能確定是否變得更強，可用「shape each other」。若要逐步交代 A 如何影響 B，再由 B 影響 A，可分兩部分說明這個過程。",
+      "en": "Use “shape each other” if the influence is mutual but there is no evidence of strengthening. To trace a process from A to B and back again, describe each stage separately.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「reinforce each other」把兩個方向的作用合寫成一句。以原句先提到的事物作第一個主語部分，保留原意、時態、情態動詞和程度。",
+      "把被動句或問答改成主動陳述句。保留句首交代的情況，以及句末的時間、地點或條件。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Use “reinforce each other” to combine both directions in one sentence. Name the two things in their original order. Keep the meaning, tense, modals and degree.",
+      "Turn passive forms and questions with replies into active statements. Keep any opening context and any final time, place or condition.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss472-q01",
+      "number": 1,
+      "prompt": "Love and trust make each other stronger.",
+      "promptZh": "愛與信任令彼此更加深厚。",
+      "starter": "Love",
+      "answer": "Love and trust reinforce each other.",
+      "answerZh": "愛與信任相輔相成。",
+      "highlight": "Love and trust reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q02",
+      "number": 2,
+      "prompt": "Fear fuels anger, and vice versa.",
+      "promptZh": "恐懼會加劇憤怒，反過來也一樣。",
+      "starter": "Fear",
+      "answer": "Fear and anger reinforce each other.",
+      "answerZh": "恐懼與憤怒互相加劇。",
+      "highlight": "Fear and anger reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q03",
+      "number": 3,
+      "prompt": "Hope builds courage. Courage builds hope too.",
+      "promptZh": "希望帶來更多勇氣。勇氣也帶來更多希望。",
+      "starter": "Hope",
+      "answer": "Hope and courage reinforce each other.",
+      "answerZh": "希望與勇氣相輔相成。",
+      "highlight": "Hope and courage reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q04",
+      "number": 4,
+      "prompt": "These two ideas are mutually supportive.",
+      "promptZh": "這兩個想法彼此支持。",
+      "starter": "These",
+      "answer": "These two ideas reinforce each other.",
+      "answerZh": "這兩個想法互相支持。",
+      "highlight": "These two ideas reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q05",
+      "number": 5,
+      "prompt": "Can skill and speed strengthen each other? Yes.",
+      "promptZh": "技巧和速度能互相促進嗎？能。",
+      "starter": "Skill",
+      "answer": "Skill and speed can reinforce each other.",
+      "answerZh": "技巧和速度可以互相促進。",
+      "highlight": "Skill and speed can reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q06",
+      "number": 6,
+      "prompt": "Joy and laughter each lead to more of the other.",
+      "promptZh": "喜悅使人笑得更多，笑聲也帶來更多喜悅。",
+      "starter": "Joy",
+      "answer": "Joy and laughter reinforce each other.",
+      "answerZh": "喜悅與笑聲互相促進。",
+      "highlight": "Joy and laughter reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q07",
+      "number": 7,
+      "prompt": "Stress and worry make each other worse.",
+      "promptZh": "壓力與憂慮令彼此加劇。",
+      "starter": "Stress",
+      "answer": "Stress and worry reinforce each other.",
+      "answerZh": "壓力與憂慮互相加劇。",
+      "highlight": "Stress and worry reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q08",
+      "number": 8,
+      "prompt": "Faith strengthens hope and vice versa.",
+      "promptZh": "信念使希望更堅定，反過來也一樣。",
+      "starter": "Faith",
+      "answer": "Faith and hope reinforce each other.",
+      "answerZh": "信念與希望相輔相成。",
+      "highlight": "Faith and hope reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q09",
+      "number": 9,
+      "prompt": "Reading improves spelling. Spelling improves reading too.",
+      "promptZh": "閱讀有助改善串字能力。串字也有助改善閱讀能力。",
+      "starter": "Reading",
+      "answer": "Reading and spelling reinforce each other.",
+      "answerZh": "閱讀和串字能力互相促進。",
+      "highlight": "Reading and spelling reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q10",
+      "number": 10,
+      "prompt": "Kindness builds trust, and trust encourages more kindness.",
+      "promptZh": "善意增進信任，信任也促使人更友善。",
+      "starter": "Kindness",
+      "answer": "Kindness and trust reinforce each other.",
+      "answerZh": "善意和信任相輔相成。",
+      "highlight": "Kindness and trust reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q11",
+      "number": 11,
+      "prompt": "Each of the two stories is strengthened by the other.",
+      "promptZh": "兩個故事各自因為有另一個故事作支持而更有說服力。",
+      "starter": "The",
+      "answer": "The two stories reinforce each other.",
+      "answerZh": "兩個故事互相印證。",
+      "highlight": "The two stories reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q12",
+      "number": 12,
+      "prompt": "Practice can build confidence, and confidence can encourage more practice.",
+      "promptZh": "練習可以增強信心，有信心又可以令人更願意練習。",
+      "starter": "Practice",
+      "answer": "Practice and confidence can reinforce each other.",
+      "answerZh": "練習和信心可以互相促進。",
+      "highlight": "Practice and confidence can reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss472-q13",
+      "number": 13,
+      "prompt": "These habits often make each other stronger.",
+      "promptZh": "這些習慣往往令彼此更加根深蒂固。",
+      "starter": "These",
+      "answer": "These habits often reinforce each other.",
+      "answerZh": "這些習慣往往互相加強。",
+      "highlight": "These habits often reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q14",
+      "number": 14,
+      "prompt": "Praise encouraged more effort, and effort earned more praise.",
+      "promptZh": "讚賞令人更加努力，努力又贏得更多讚賞。",
+      "starter": "Praise",
+      "answer": "Praise and effort reinforced each other.",
+      "answerZh": "讚賞和努力當時互相促進。",
+      "highlight": "Praise and effort reinforced each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q15",
+      "number": 15,
+      "prompt": "Can joy and creativity strengthen each other? Yes.",
+      "promptZh": "喜悅與創意能互相促進嗎？能。",
+      "starter": "Joy",
+      "answer": "Joy and creativity can reinforce each other.",
+      "answerZh": "喜悅與創意可以互相促進。",
+      "highlight": "Joy and creativity can reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q16",
+      "number": 16,
+      "prompt": "Our two courses were mutually supportive.",
+      "promptZh": "我們當時的兩個課程互相配合，彼此加強。",
+      "starter": "Our",
+      "answer": "Our two courses reinforced each other.",
+      "answerZh": "我們當時的兩個課程相輔相成。",
+      "highlight": "Our two courses reinforced each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q17",
+      "number": 17,
+      "prompt": "Curiosity often encourages learning, and vice versa.",
+      "promptZh": "好奇心往往促進學習，反過來也一樣。",
+      "starter": "Curiosity",
+      "answer": "Curiosity and learning often reinforce each other.",
+      "answerZh": "好奇心與學習往往互相促進。",
+      "highlight": "Curiosity and learning often reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q18",
+      "number": 18,
+      "prompt": "Noise can increase tension. Tension can produce more noise.",
+      "promptZh": "噪音可能令氣氛更緊張。氣氛緊張也可能帶來更多噪音。",
+      "starter": "Noise",
+      "answer": "Noise and tension can reinforce each other.",
+      "answerZh": "噪音和緊張氣氛可能互相加劇。",
+      "highlight": "Noise and tension can reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q19",
+      "number": 19,
+      "prompt": "Light and colour each make the other more striking here.",
+      "promptZh": "在這裏，光線和色彩各自突顯對方的效果。",
+      "starter": "Light",
+      "answer": "Light and colour reinforce each other here.",
+      "answerZh": "在這裏，光線和色彩互相襯托。",
+      "highlight": "Light and colour reinforce each other here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q20",
+      "number": 20,
+      "prompt": "Each of their two claims was strengthened by the other.",
+      "promptZh": "他們的兩個說法各有另一個說法作支持，因而更有說服力。",
+      "starter": "Their",
+      "answer": "Their two claims reinforced each other.",
+      "answerZh": "他們當時的兩個說法互相印證。",
+      "highlight": "Their two claims reinforced each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q21",
+      "number": 21,
+      "prompt": "Rumours can increase fear, and fear can fuel more rumours in a crisis.",
+      "promptZh": "危機期間，謠言可能加深恐懼，恐懼也可能助長更多謠言。",
+      "starter": "Rumours",
+      "answer": "Rumours and fear can reinforce each other in a crisis.",
+      "answerZh": "危機期間，謠言和恐懼可能互相助長。",
+      "highlight": "Rumours and fear can reinforce each other in a crisis.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q22",
+      "number": 22,
+      "prompt": "The music and the words make each other more powerful.",
+      "promptZh": "樂曲和歌詞令彼此更有感染力。",
+      "starter": "The",
+      "answer": "The music and the words reinforce each other.",
+      "answerZh": "樂曲和歌詞相互配合，令效果更突出。",
+      "highlight": "The music and the words reinforce each other.",
+      "acceptedAnswers": [
+        "The music and words reinforce each other."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q23",
+      "number": 23,
+      "prompt": "The two plans could be mutually supportive.",
+      "promptZh": "這兩個計劃可以互相支持。",
+      "starter": "The",
+      "answer": "The two plans could reinforce each other.",
+      "answerZh": "這兩個計劃可以相輔相成。",
+      "highlight": "The two plans could reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q24",
+      "number": 24,
+      "prompt": "Do loyalty and success often strengthen each other at work? Yes.",
+      "promptZh": "在工作上，忠誠和成功是否經常互相促進？是的。",
+      "starter": "Loyalty",
+      "answer": "Loyalty and success often reinforce each other at work.",
+      "answerZh": "在工作上，忠誠和成功往往互相促進。",
+      "highlight": "Loyalty and success often reinforce each other at work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q25",
+      "number": 25,
+      "prompt": "Teamwork built confidence on the trip. Confidence also improved teamwork.",
+      "promptZh": "旅程中，團隊合作增強了信心。信心也改善了團隊合作。",
+      "starter": "Teamwork",
+      "answer": "Teamwork and confidence reinforced each other on the trip.",
+      "answerZh": "旅程中，團隊合作和信心相輔相成。",
+      "highlight": "Teamwork and confidence reinforced each other on the trip.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss472-q26",
+      "number": 26,
+      "prompt": "Reading skills can improve writing skills, and vice versa.",
+      "promptZh": "閱讀技巧有助提升寫作技巧，反過來也一樣。",
+      "starter": "Reading",
+      "answer": "Reading skills and writing skills can reinforce each other.",
+      "answerZh": "閱讀和寫作技巧可以相輔相成。",
+      "highlight": "Reading skills and writing skills can reinforce each other.",
+      "acceptedAnswers": [
+        "Reading and writing skills can reinforce each other."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q27",
+      "number": 27,
+      "prompt": "The drawing class is strengthened by the design class. The design class benefits in the same way from the drawing class.",
+      "promptZh": "繪畫課因設計課而更有成效，設計課也因繪畫課而更有成效。",
+      "starter": "The",
+      "answer": "The drawing class and the design class reinforce each other.",
+      "answerZh": "繪畫課和設計課相輔相成。",
+      "highlight": "The drawing class and the design class reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q28",
+      "number": 28,
+      "prompt": "Each of the two training methods may make the other more effective.",
+      "promptZh": "這兩種訓練方法都可能令對方更有效。",
+      "starter": "The",
+      "answer": "The two training methods may reinforce each other.",
+      "answerZh": "這兩種訓練方法可能相輔相成。",
+      "highlight": "The two training methods may reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q29",
+      "number": 29,
+      "prompt": "At home, trust encourages openness and openness builds trust.",
+      "promptZh": "在家裏，信任令人更坦誠，坦誠又增進信任。",
+      "starter": "At",
+      "answer": "At home, trust and openness reinforce each other.",
+      "answerZh": "在家裏，信任與坦誠相輔相成。",
+      "highlight": "At home, trust and openness reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q30",
+      "number": 30,
+      "prompt": "Small mistakes can cause more doubts. Doubts can lead to more small mistakes.",
+      "promptZh": "小錯誤可能令人產生更多疑慮。疑慮也可能令人犯更多小錯誤。",
+      "starter": "Small",
+      "answer": "Small mistakes and doubts can reinforce each other.",
+      "answerZh": "小錯誤和疑慮可能互相助長。",
+      "highlight": "Small mistakes and doubts can reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q31",
+      "number": 31,
+      "prompt": "Can students’ confidence and motivation build each other up? Yes.",
+      "promptZh": "學生的信心和學習動力可以互相增強嗎？可以。",
+      "starter": "Students",
+      "answer": "Students’ confidence and motivation can reinforce each other.",
+      "answerZh": "學生的信心和學習動力可以互相促進。",
+      "highlight": "Students’ confidence and motivation can reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q32",
+      "number": 32,
+      "prompt": "In sport, public support often encourages success, and vice versa.",
+      "promptZh": "在體育界，公眾支持往往促成佳績，反過來也一樣。",
+      "starter": "In",
+      "answer": "In sport, public support and success often reinforce each other.",
+      "answerZh": "在體育界，公眾支持和佳績往往互相促進。",
+      "highlight": "In sport, public support and success often reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q33",
+      "number": 33,
+      "prompt": "Our two community projects have been mutually supportive.",
+      "promptZh": "我們兩個社區計劃一直互相支持。",
+      "starter": "Our",
+      "answer": "Our two community projects have reinforced each other.",
+      "answerZh": "我們兩個社區計劃一直相輔相成。",
+      "highlight": "Our two community projects have reinforced each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q34",
+      "number": 34,
+      "prompt": "When I sew, skill and patience each help the other grow.",
+      "promptZh": "我縫紉時，技巧進步有助培養耐性，耐性也有助提升技巧。",
+      "starter": "When",
+      "answer": "When I sew, skill and patience reinforce each other.",
+      "answerZh": "我縫紉時，技巧和耐性相輔相成。",
+      "highlight": "When I sew, skill and patience reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q35",
+      "number": 35,
+      "prompt": "At the meeting, silence made the embarrassment worse. Embarrassment led to more silence.",
+      "promptZh": "會議期間，沉默令氣氛更尷尬。尷尬又令人更沉默。",
+      "starter": "At",
+      "answer": "At the meeting, silence and embarrassment reinforced each other.",
+      "answerZh": "會議期間，沉默和尷尬的氣氛互相加劇。",
+      "highlight": "At the meeting, silence and embarrassment reinforced each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q36",
+      "number": 36,
+      "prompt": "Each of the two main ideas in the essay is supported by the other.",
+      "promptZh": "文章的兩個主要觀點各有另一個觀點作支持。",
+      "starter": "The",
+      "answer": "The two main ideas in the essay reinforce each other.",
+      "answerZh": "文章的兩個主要觀點互相支持。",
+      "highlight": "The two main ideas in the essay reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q37",
+      "number": 37,
+      "prompt": "Tourism can help local business grow here, and local business can boost tourism.",
+      "promptZh": "這裏的旅遊業可以帶動地區商業發展，地區商業也可以促進旅遊業。",
+      "starter": "Tourism",
+      "answer": "Tourism and local business can reinforce each other here.",
+      "answerZh": "在這裏，旅遊業和地區商業可以互相促進。",
+      "highlight": "Tourism and local business can reinforce each other here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q38",
+      "number": 38,
+      "prompt": "Bad habits and low expectations sometimes make each other worse.",
+      "promptZh": "壞習慣和低期望有時會令彼此的情況更糟。",
+      "starter": "Bad",
+      "answer": "Bad habits and low expectations sometimes reinforce each other.",
+      "answerZh": "壞習慣和低期望有時會互相助長。",
+      "highlight": "Bad habits and low expectations sometimes reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss472-q39",
+      "number": 39,
+      "prompt": "Online sales led to more good reviews last summer, and good reviews led to more online sales.",
+      "promptZh": "去年夏天，網上銷售帶來更多好評，好評也帶動網上銷售。",
+      "starter": "Online",
+      "answer": "Online sales and good reviews reinforced each other last summer.",
+      "answerZh": "去年夏天，網上銷售和好評互相促進。",
+      "highlight": "Online sales and good reviews reinforced each other last summer.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss472-q40",
+      "number": 40,
+      "prompt": "The two transport policies should be mutually supportive over time.",
+      "promptZh": "這兩項交通政策長遠而言應該能互相支持。",
+      "starter": "The",
+      "answer": "The two transport policies should reinforce each other over time.",
+      "answerZh": "這兩項交通政策長遠而言應該相輔相成。",
+      "highlight": "The two transport policies should reinforce each other over time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss472-q41",
+      "number": 41,
+      "prompt": "When the family argued, anger led to longer silences. The silences made everyone angrier.",
+      "promptZh": "這家人爭吵時，憤怒令人沉默更久。沉默又使大家更憤怒。",
+      "starter": "When",
+      "answer": "When the family argued, anger and silence reinforced each other.",
+      "answerZh": "這家人爭吵時，憤怒和沉默互相加劇。",
+      "highlight": "When the family argued, anger and silence reinforced each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss472-q42",
+      "number": 42,
+      "prompt": "Do the evidence we collected and our own experience support each other? Yes.",
+      "promptZh": "我們蒐集的證據和親身經驗是否互相支持？是的。",
+      "starter": "The",
+      "answer": "The evidence we collected and our own experience reinforce each other.",
+      "answerZh": "我們蒐集的證據和親身經驗互相印證。",
+      "highlight": "The evidence we collected and our own experience reinforce each other.",
+      "acceptedAnswers": [
+        "The evidence that we collected and our own experience reinforce each other.",
+        "The evidence which we collected and our own experience reinforce each other."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss472-q43",
+      "number": 43,
+      "prompt": "In our group, trust has encouraged active participation, and active participation has built trust.",
+      "promptZh": "在我們的小組裏，信任促使大家積極參與，積極參與又增進了信任。",
+      "starter": "In",
+      "answer": "In our group, trust and active participation have reinforced each other.",
+      "answerZh": "在我們的小組裏，信任和積極參與一直互相促進。",
+      "highlight": "In our group, trust and active participation have reinforced each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss472-q44",
+      "number": 44,
+      "prompt": "Support at home and encouragement at school can each make the other more effective.",
+      "promptZh": "家中的支持和學校的鼓勵都可以令對方更有效。",
+      "starter": "Support",
+      "answer": "Support at home and encouragement at school can reinforce each other.",
+      "answerZh": "家中的支持和學校的鼓勵可以相輔相成。",
+      "highlight": "Support at home and encouragement at school can reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss472-q45",
+      "number": 45,
+      "prompt": "The message in the film is strengthened by the message on the poster and vice versa.",
+      "promptZh": "影片傳達的訊息因為有海報上的訊息配合而更有力，反過來也一樣。",
+      "starter": "The",
+      "answer": "The message in the film and the message on the poster reinforce each other.",
+      "answerZh": "影片和海報傳達的訊息互相加強。",
+      "highlight": "The message in the film and the message on the poster reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss472-q46",
+      "number": 46,
+      "prompt": "When pupils work in pairs, confidence can improve speaking skills and vice versa.",
+      "promptZh": "學生二人一組學習時，信心有助提升說話技巧，反過來也一樣。",
+      "starter": "When",
+      "answer": "When pupils work in pairs, confidence and speaking skills can reinforce each other.",
+      "answerZh": "學生二人一組學習時，信心和說話技巧可以互相促進。",
+      "highlight": "When pupils work in pairs, confidence and speaking skills can reinforce each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss472-q47",
+      "number": 47,
+      "prompt": "Since the village opened its new centre, the two schemes have been mutually supportive.",
+      "promptZh": "自從村裏的新中心啟用，兩個計劃一直互相支持。",
+      "starter": "Since",
+      "answer": "Since the village opened its new centre, the two schemes have reinforced each other.",
+      "answerZh": "自從村裏的新中心啟用，兩個計劃一直相輔相成。",
+      "highlight": "Since the village opened its new centre, the two schemes have reinforced each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss472-q48",
+      "number": 48,
+      "prompt": "Fear of mistakes can increase reluctance to speak in class, and reluctance to speak can increase that fear.",
+      "promptZh": "在課堂上，怕犯錯可能令人更不願開口說話，不願開口說話又可能加深這種恐懼。",
+      "starter": "Fear",
+      "answer": "Fear of mistakes and reluctance to speak can reinforce each other in class.",
+      "answerZh": "在課堂上，怕犯錯和不願開口說話可能互相加劇。",
+      "highlight": "Fear of mistakes and reluctance to speak can reinforce each other in class.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss472-q49",
+      "number": 49,
+      "prompt": "Can good study habits and regular sleep routines make each other stronger during the exam period? Yes.",
+      "promptZh": "考試期間，良好的溫習習慣和規律的睡眠習慣可以互相促進嗎？可以。",
+      "starter": "Good",
+      "answer": "Good study habits and regular sleep routines can reinforce each other during the exam period.",
+      "answerZh": "考試期間，良好的溫習習慣和規律的睡眠習慣可以相輔相成。",
+      "highlight": "Good study habits and regular sleep routines can reinforce each other during the exam period.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss472-q50",
+      "number": 50,
+      "prompt": "Each of the two projects that our students started last year already makes the other more effective.",
+      "promptZh": "我們的學生去年開展了兩個計劃，現在各自都已使另一個計劃更有成效。",
+      "starter": "The",
+      "answer": "The two projects that our students started last year already reinforce each other.",
+      "answerZh": "我們的學生去年開展的兩個計劃已經互相促進。",
+      "highlight": "The two projects that our students started last year already reinforce each other.",
+      "acceptedAnswers": [
+        "The two projects which our students started last year already reinforce each other.",
+        "The two projects our students started last year already reinforce each other."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "A and B + reinforce each other.",
+  "example": "Confidence and experience reinforce each other.",
+  "exampleZh": "信心和經驗相輔相成。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss472.pdf",
+    "briefPage": 127,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "d71f44b12cc64eddb64b7005f22b668b64c148311fb0ca963334c1af413efbec",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss472.376aca989911839ef58286b3fa28c61f.bin",
+    "bytes": 3432000,
+    "sha256": "376aca989911839ef58286b3fa28c61fd240242bb1baf0e520e99c6e0c8da4d3",
+    "ranges": {
+      "ss472-example-01": [
+        0,
+        27840,
+        "1107f9feb4f61883e740f7f000e30d2bdc6625c2d6515ecf2d82b3fc57024ac2"
+      ],
+      "ss472-example-02": [
+        27840,
+        24960,
+        "f3b8204f82eddaa022db8ef4b5abb189f33b37579e17970e18c0f172e48863ef"
+      ],
+      "ss472-q01:prompt": [
+        52800,
+        24768,
+        "3e6ba2d2c81f782fefec0c1372b9904019f2c580f3eef3450cdcaf4f1af3a2d7"
+      ],
+      "ss472-q01:answer": [
+        77568,
+        24000,
+        "3d9d89815823e19294b29e1fe8c6f3565cfd624c08020388e4fc29bd45794075"
+      ],
+      "ss472-q02:prompt": [
+        101568,
+        25152,
+        "55363e77c0189c5d64673e8c66107519d2430262230255ea0d1f639d3854cd2d"
+      ],
+      "ss472-q02:answer": [
+        126720,
+        24384,
+        "e4b83695200c607f4e5a25aad58159332c26e176c4d1649c5061b171b023d97a"
+      ],
+      "ss472-q03:prompt": [
+        151104,
+        27840,
+        "a70d0f970cfdba981143a6add0cc95de1ddc0439d7e809122db1bf4f9c619ed5"
+      ],
+      "ss472-q03:answer": [
+        178944,
+        23424,
+        "6cb67f88fa300491b527a30c594b12c013a06a09834f03b6a849d589f5c5b3f0"
+      ],
+      "ss472-q04:prompt": [
+        202368,
+        25920,
+        "8ecdac4650680dfbfca419a1f768bfbca032318762079902cb7f8c17200e8c98"
+      ],
+      "ss472-q04:answer": [
+        228288,
+        23808,
+        "21b2071fba15799e7d2e0a1c1a0be27b04ead23f38ef1d7a7fe46521b8468f7b"
+      ],
+      "ss472-q05:prompt": [
+        252096,
+        28800,
+        "cf5001bb27df93a325fa0cbc3fda6337c1c39c946676a7180326d8c018e34e2b"
+      ],
+      "ss472-q05:answer": [
+        280896,
+        25536,
+        "d25e3da37aab4c1ef1b16f3aac74eed99af5f781cdf609c05149170da01a6b38"
+      ],
+      "ss472-q06:prompt": [
+        306432,
+        27072,
+        "c890b69aa397392d830101435463547fb662b2f501d6707ebb4c5ab0cdd7c214"
+      ],
+      "ss472-q06:answer": [
+        333504,
+        24384,
+        "000548b5ba6ec30897f4051203a7f1528ee237693c30cfcc90ff5cc61f2c5f2d"
+      ],
+      "ss472-q07:prompt": [
+        357888,
+        24000,
+        "2462516e67c158adc966f0f6636a0dbaa04bc25d68fae67c4c8cf057de92b658"
+      ],
+      "ss472-q07:answer": [
+        381888,
+        23808,
+        "452bf1c9d44700d1a286259f1f3eebf12b07b2317994b2c39d413ed5e53e7c28"
+      ],
+      "ss472-q08:prompt": [
+        405696,
+        25344,
+        "0ca00c9963520b8395cb7a0a1b9d1cc343c87d65f0b6a4878b4b837ec688a369"
+      ],
+      "ss472-q08:answer": [
+        431040,
+        23040,
+        "9b2094f098c8105548c0eda2cab4c531341a3d54bf4025b7e5cc42776d157ba1"
+      ],
+      "ss472-q09:prompt": [
+        454080,
+        32832,
+        "d74d290d1b65e7b62bbfd0af44d2eb655bf3cb2e869503db39d533aa60faf04a"
+      ],
+      "ss472-q09:answer": [
+        486912,
+        25728,
+        "760a4b7b318d655c259ae214fe6b00a06ccb24861ba3954421eb944acc892134"
+      ],
+      "ss472-q10:prompt": [
+        512640,
+        33792,
+        "03228a86711cf6b9d480f5cea4e120ee8e8fb980ecef2b4aaecafd8d406b8162"
+      ],
+      "ss472-q10:answer": [
+        546432,
+        25152,
+        "5d24e0e40e769ddce421ec2545ecc537472dc59b5231a856015ca9094e860bc8"
+      ],
+      "ss472-q11:prompt": [
+        571584,
+        27840,
+        "566f49b2cbfb7e2d34ff7f665b343cb9c44170a046b3e1cd57a0424bebfaa4c0"
+      ],
+      "ss472-q11:answer": [
+        599424,
+        23616,
+        "875d6cf06b1df729514b2530bc978fb1dec28e7b126b87e40c158119d00cc2c8"
+      ],
+      "ss472-q12:prompt": [
+        623040,
+        38400,
+        "2dc107907a52b204401061df15f8b3477c33fbfe8c62851ccf4df8e2f89dfa44"
+      ],
+      "ss472-q12:answer": [
+        661440,
+        27648,
+        "285e25c0b57f9005f90319dd72b3ec8fb57da3a1a64991a853be68cf54fed56a"
+      ],
+      "ss472-q13:prompt": [
+        689088,
+        24960,
+        "2a2d289e612eae0c1e4a5446e781fc2d7bcafa735d91399761db6d8c107c8d77"
+      ],
+      "ss472-q13:answer": [
+        714048,
+        24384,
+        "c0508ba96f720e8b256ba9e2e15610a1e42c0561c1472d86758d34bdf3fc7584"
+      ],
+      "ss472-q14:prompt": [
+        738432,
+        33984,
+        "b4426eaecdaf9be06e7e42b3df0f77a2c93d2ea8b24054d9060feaf02381daaa"
+      ],
+      "ss472-q14:answer": [
+        772416,
+        24768,
+        "496bd404109b180fcd5ac02953f6037f1c27f60ecb0bb970ac575c5fdb534596"
+      ],
+      "ss472-q15:prompt": [
+        797184,
+        33408,
+        "aaa2d63d6d24e5d7b4e9c91719b100123b07fffb82184c432444d93ab6ca9a96"
+      ],
+      "ss472-q15:answer": [
+        830592,
+        29760,
+        "3f471b0bf4d412c0dba93f7adea5c5a7706742ecc6edb31e18ff28d2ffc6f5d6"
+      ],
+      "ss472-q16:prompt": [
+        860352,
+        25152,
+        "b94e2d44a701eb8f5e41193136000f4afab8639201924e27ae2210fb659731ef"
+      ],
+      "ss472-q16:answer": [
+        885504,
+        24384,
+        "b72a64d975d6c6d684adcfe9715a2b323de57a4828939bfd88c569e728d3621d"
+      ],
+      "ss472-q17:prompt": [
+        909888,
+        33984,
+        "2c31f002236163aa65953e504ccd147e44d8a892e8e2b4eac014a0c654087339"
+      ],
+      "ss472-q17:answer": [
+        943872,
+        30144,
+        "6092e348f618676a1babb2bdeed5491fb5c86ea6ee3dec4a5d4a8614a48a2d53"
+      ],
+      "ss472-q18:prompt": [
+        974016,
+        35712,
+        "8397832e0c6053eb254e0a5565ac0737d579b8d5146050ff93c1bf94f1924ced"
+      ],
+      "ss472-q18:answer": [
+        1009728,
+        27072,
+        "6dbcec3025e5bfda0da31914b8502bb418fd40a2918e9accd62fc10947f46ae9"
+      ],
+      "ss472-q19:prompt": [
+        1036800,
+        29376,
+        "adbf29e89438197a77173dfc6ce20c9b81b76c721e92168611b9629ecd72df77"
+      ],
+      "ss472-q19:answer": [
+        1066176,
+        25536,
+        "a36979d4a34f52675550d36c039bf3b083998bdcbe114b5a30291b72b5b3d0d5"
+      ],
+      "ss472-q20:prompt": [
+        1091712,
+        28032,
+        "d08ef8aa17fd8e8508171308446f3e96d2778c85217330b2c0f652b149325da5"
+      ],
+      "ss472-q20:answer": [
+        1119744,
+        24384,
+        "e2474ee5ecabf0ffded14bdc4d6192a53901a71a6fa341fa1eeff630d9c04204"
+      ],
+      "ss472-q21:prompt": [
+        1144128,
+        39168,
+        "a961efaca5a377c3119c9a44e88e2c8434b1bca9da373d38694496c84baa5b25"
+      ],
+      "ss472-q21:answer": [
+        1183296,
+        31488,
+        "5cf0b8af2d4b729aaae5d6176afd0193ff8a5ac9cdd129778fdb82d7c76f5ef2"
+      ],
+      "ss472-q22:prompt": [
+        1214784,
+        28032,
+        "92742493dc7379ce113394712c8a200d53bd9d5db7896619a4a208d22ace990d"
+      ],
+      "ss472-q22:answer": [
+        1242816,
+        25728,
+        "14e98c7b16bb1226abfe7f7d6de7a4088738d08489fc85b5221bf756abfc70dd"
+      ],
+      "ss472-q23:prompt": [
+        1268544,
+        25344,
+        "960f2a6f001371b9d7be1c47e2f696742d088ff0e2d9b237b7c60b99bdcec205"
+      ],
+      "ss472-q23:answer": [
+        1293888,
+        24192,
+        "e5613cbfd767fbd45d511201c2854d64120558c2fcc6f8854604e737f7033583"
+      ],
+      "ss472-q24:prompt": [
+        1318080,
+        38976,
+        "cbf120695a46c11c2d0d881feb512c88acdb3ec58d282145cf7f8480591fa805"
+      ],
+      "ss472-q24:answer": [
+        1357056,
+        34176,
+        "cbe29a96b1cc091dded6fca3d6e43683b21a72b7a4657dfbfd4a82b25c56c9ff"
+      ],
+      "ss472-q25:prompt": [
+        1391232,
+        41472,
+        "67ec24035453fd8f5274c80d009781e76a0461c2053000a28a88497cb2d8857b"
+      ],
+      "ss472-q25:answer": [
+        1432704,
+        30912,
+        "d1822d4b2b4c84be02bde45026a6cbfb9ac2a57a02a461fc5c8144608ed116d4"
+      ],
+      "ss472-q26:prompt": [
+        1463616,
+        33984,
+        "e932dfaad29918a342f8a89c6240d041c74b1bd4a86be34b9d8e7c8c37c8e407"
+      ],
+      "ss472-q26:answer": [
+        1497600,
+        33024,
+        "d46e888f520268e333232739914e7d424306b53521e4e62e5aa10b1a774f7c7a"
+      ],
+      "ss472-q27:prompt": [
+        1530624,
+        57408,
+        "fc42845dbf144a3b2987e9df3b03a23c4a7620f1120c30c11ed348f1f272926f"
+      ],
+      "ss472-q27:answer": [
+        1588032,
+        32064,
+        "3e4fd47364aa117ab7472cc90fa290f4fdb3c72c5d44562628e6adec4b8d8cf5"
+      ],
+      "ss472-q28:prompt": [
+        1620096,
+        33024,
+        "f7d8d27b7d58690cbf1c0f26c1b4203c6694d3e96faeba1960020b9864e54739"
+      ],
+      "ss472-q28:answer": [
+        1653120,
+        27648,
+        "1d02c67a6e2f85d540b669cc6c1655c92ba0f0ce5d713879218dee6847b8d599"
+      ],
+      "ss472-q29:prompt": [
+        1680768,
+        36672,
+        "5f1b82fb1062a69e644ced265dd6ae2a945cac663863640df868aee3fc80236f"
+      ],
+      "ss472-q29:answer": [
+        1717440,
+        30336,
+        "5bf60ebcb860282074acd62319742cc52c6521a5cab1a2108e2de39f2172e195"
+      ],
+      "ss472-q30:prompt": [
+        1747776,
+        42432,
+        "df8fa1cf1d18135e3bf426f76def6ecca632ab0b72ec3d36d08893c003558c12"
+      ],
+      "ss472-q30:answer": [
+        1790208,
+        29184,
+        "9f8c27975c48aa0b53c8bf331b8c8d06fb680ce3cfe029a3d98afea29de1ee0b"
+      ],
+      "ss472-q31:prompt": [
+        1819392,
+        38208,
+        "b327888172fec2e3afb5fc91a7ed0bc1351a56a73d42015a3269e6941ec9f58a"
+      ],
+      "ss472-q31:answer": [
+        1857600,
+        36096,
+        "60562ea0fa035d8c4b869d586dd01594ddf103537c5a08442bbb77bcbfaa80cb"
+      ],
+      "ss472-q32:prompt": [
+        1893696,
+        40128,
+        "8136855e7202d22ae3de74515bf7c0a61aba72d97cb47552f30e408dc08f08fa"
+      ],
+      "ss472-q32:answer": [
+        1933824,
+        37056,
+        "a7b96472dd1228f37571ab53418b056d6c9976ff893908ebc1e0269623dffc62"
+      ],
+      "ss472-q33:prompt": [
+        1970880,
+        31296,
+        "7d1d514af194bee7170ed1e9b92594254be28d5c4a4769a030939ee4096e89aa"
+      ],
+      "ss472-q33:answer": [
+        2002176,
+        29952,
+        "5da2da03d7b7a4e7f50dd3fd69cab21926f738d4ac2bce315e4345fbacf09e93"
+      ],
+      "ss472-q34:prompt": [
+        2032128,
+        31488,
+        "678c74ab3cff1734a0984ad8e402e26049d0bd5c2970d1514b5cb5391f6c610f"
+      ],
+      "ss472-q34:answer": [
+        2063616,
+        29952,
+        "a80765d3d5c206277e551c31ff6d3ad17432c0585418d121c8bd15d2a8570999"
+      ],
+      "ss472-q35:prompt": [
+        2093568,
+        47616,
+        "53412053e5518064abafb1baf77206d385b74cf7bfd29283b750bb3c74e8264d"
+      ],
+      "ss472-q35:answer": [
+        2141184,
+        33792,
+        "bc417719db1376306146895dfd466413d8f13f2769f047fe1afdc5fcd471a324"
+      ],
+      "ss472-q36:prompt": [
+        2174976,
+        35328,
+        "032f2f180d577ec7b317068458c309f101af1b108d865d606c66441b8328a41d"
+      ],
+      "ss472-q36:answer": [
+        2210304,
+        30912,
+        "4cd9efd60bd7dd6a0fc21232935d4a628ef653fb4026342832f7cc6d15a85a52"
+      ],
+      "ss472-q37:prompt": [
+        2241216,
+        43584,
+        "30bf1f753390d86e52b285587f4d1f0331d582ad4767efabeac21635c4097aae"
+      ],
+      "ss472-q37:answer": [
+        2284800,
+        33792,
+        "debb5bd1bc44afd94eb170ef492dec54ce43ccb04943ef802b118299c14bb203"
+      ],
+      "ss472-q38:prompt": [
+        2318592,
+        37440,
+        "6887919b182fed2ad75da5c2c10d27c7dbb5f5076567f43fadcec8f3f5f9ca30"
+      ],
+      "ss472-q38:answer": [
+        2356032,
+        37248,
+        "f0e417dcec9f8eadefb71624f08e794eec9dc3c5ff753bee56896696d7f989c7"
+      ],
+      "ss472-q39:prompt": [
+        2393280,
+        50112,
+        "3a9f9575dab4a0dadc0c51f37972174f4d0b51f5aa11fa82c11817a7f7eaedda"
+      ],
+      "ss472-q39:answer": [
+        2443392,
+        35904,
+        "cc025ac1dd44731ec1b91d3e9ceae8419cff8aa1d882149300271570d7155a63"
+      ],
+      "ss472-q40:prompt": [
+        2479296,
+        36288,
+        "f2c5c50820ea34a5cfd66cb2de49c3d32fd488329902302bd07d9f64b8d166cb"
+      ],
+      "ss472-q40:answer": [
+        2515584,
+        35904,
+        "816f73f582950f8c0bedfbcf2c9420b740999bb181409078adba9c313185a303"
+      ],
+      "ss472-q41:prompt": [
+        2551488,
+        49536,
+        "c5b35b35b62b605a373949e1540f25bfdebbc27aa5060145981a844b4e430b44"
+      ],
+      "ss472-q41:answer": [
+        2601024,
+        34368,
+        "0667316885042960401af2ffc07add46595be171fc720c5332b8d91b07ab2507"
+      ],
+      "ss472-q42:prompt": [
+        2635392,
+        43968,
+        "d9d2e2681ad88e5f93ee53608b360e62386d60860988ff1e489e5c448cdcd13c"
+      ],
+      "ss472-q42:answer": [
+        2679360,
+        39552,
+        "cd3df2b3e3b4782b98cccb15dd10a314140ce7f0bb252b83585a9cd6c0e0db20"
+      ],
+      "ss472-q43:prompt": [
+        2718912,
+        53376,
+        "a67cc05a42cdd394c83aabb15bda7667195a2efef52c1072856fbda44acae1a1"
+      ],
+      "ss472-q43:answer": [
+        2772288,
+        38784,
+        "283d0e0ebffee08bbf2c9b8969fa60079b4960d303d21c28fb202b24d0364a4f"
+      ],
+      "ss472-q44:prompt": [
+        2811072,
+        41664,
+        "625ffcb2d828a376518a7d328dfa68de2b8e55e4fc2a05bdeaa789d74ab57469"
+      ],
+      "ss472-q44:answer": [
+        2852736,
+        37248,
+        "d02ebfffe33a57f9402fdf5604a7d0924554379ed32f8e5de4d3132e89114930"
+      ],
+      "ss472-q45:prompt": [
+        2889984,
+        42048,
+        "4dabae4dfac0d8f8a711be04a333e9bc905e2e724d65ed9c0eb04de26d231ef3"
+      ],
+      "ss472-q45:answer": [
+        2932032,
+        36672,
+        "7950ba5323f64a6a27625b2e12475598a52ca6ce9eaf1e96d84d9d999f88724c"
+      ],
+      "ss472-q46:prompt": [
+        2968704,
+        43776,
+        "2a3246aa8d2d89774380b500d3b6001f4374dad760f06e379c8c0ca3123e0de8"
+      ],
+      "ss472-q46:answer": [
+        3012480,
+        44928,
+        "9edf1af35bee306c3c647883ddb5b5de9d34dc1349f211128113643cb5fad305"
+      ],
+      "ss472-q47:prompt": [
+        3057408,
+        43200,
+        "4f31c2362a634f45e03d78b66496253882b10230a9c3ff927b4b50e7b73222f8"
+      ],
+      "ss472-q47:answer": [
+        3100608,
+        41664,
+        "bec05510ee1888e63d8efe9fde30bccce35e27aa158b95f1b5556deca436ff37"
+      ],
+      "ss472-q48:prompt": [
+        3142272,
+        54528,
+        "2c7c76f64684bb2c7f7c0465227907317637586d561dfc2be1a2ea5a83738aaf"
+      ],
+      "ss472-q48:answer": [
+        3196800,
+        40896,
+        "9564a42ff2294588e98510492d45df4e18ca8c3e8b74cb314b4f758bcf407061"
+      ],
+      "ss472-q49:prompt": [
+        3237696,
+        52608,
+        "70fb6e348111413e696157d463817f0c8f7808f20a03027e5e3d812c52488d2f"
+      ],
+      "ss472-q49:answer": [
+        3290304,
+        49728,
+        "12180728d020ed9fc27275d7a2dcb6f8e2910ef10880bb29cb1a0bc6c04c8129"
+      ],
+      "ss472-q50:prompt": [
+        3340032,
+        49152,
+        "f541cda9456f8048281650283debc3532eac3c411cdae8b85f7bbed87697dd67"
+      ],
+      "ss472-q50:answer": [
+        3389184,
+        42816,
+        "a877a2aaf80cbe2a86d35ae2ad635023f32332e1cee14c90acb89e9efff56eb1"
+      ]
+    }
+  }
+}

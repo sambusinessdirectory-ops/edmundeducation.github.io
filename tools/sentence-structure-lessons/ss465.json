@@ -1,0 +1,1760 @@
+{
+  "id": "ss465",
+  "order": 465,
+  "slug": "for-all-intents-and-purposes",
+  "title": "「For all intents and purposes」表示實際上等同",
+  "titleZh": "「For all intents and purposes」表示實際上等同",
+  "titleEn": "Using “For all intents and purposes” to express practical equivalence",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss465-formula-01",
+      "formula": "For all intents and purposes, + clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss465-example-01",
+      "en": "For all intents and purposes, the old policy has already been abandoned.",
+      "zh": "從實際情況來看，舊政策可以說已被棄用。",
+      "highlight": "For all intents and purposes"
+    },
+    {
+      "id": "ss465-example-02",
+      "en": "For all intents and purposes, the two tickets are the same.",
+      "zh": "實際上，兩張票並無分別。",
+      "highlight": "For all intents and purposes"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss465-benefit-01",
+      "zh": "有時正式手續還沒辦妥，結果卻早已出現。第一個例句說明舊政策實際上已被棄用，並沒有斷言當局已正式公布這項決定。",
+      "en": "Sometimes the result arrives before the paperwork is complete. The first example tells us the policy has effectively been abandoned without claiming an official announcement has been made.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss465-benefit-02",
+      "zh": "比較兩件物品時，可以交代細微差異對使用者並無影響。譬如兩張票的顏色不同，乘客享有的服務卻一樣，第二個例句便能概括這一點。",
+      "en": "When comparing things, show that small differences make no difference to users. The second example works if the tickets differ in colour but give passengers the same service.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss465-benefit-03",
+      "zh": "把「The town is effectively an island.」改成「For all intents and purposes, the town is an island.」，意思相近。後者在句首表明這是從實際情況作出的判斷，適合用來總結一段分析。",
+      "en": "“The town is effectively an island” and “For all intents and purposes, the town is an island” have similar meanings. The second starts by signalling a judgement based on practical circumstances and can round off an analysis.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss465-rule-01",
+      "zh": "句首的固定短語寫成「For all intents and purposes」，接着加逗號。兩個名詞都用複數。第一個是 intents，讀音跟 intense 相近，別寫成 intensive。",
+      "en": "Start with “For all intents and purposes” followed by a comma. Both nouns are plural. The first is “intents”, which sounds similar to “intense”. Avoid the spelling “intensive”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss465-rule-02",
+      "zh": "找出實際上等同的情況，寫成完整句子。原句的「in effect」、effectively 和「as good as」已由句首短語表達，毋須再寫。",
+      "en": "Find the situation that is effectively true and express it in a complete clause. The opening replaces “in effect”, “effectively” or “as good as”.",
+      "examples": [
+        "The gate is as good as closed.",
+        "For all intents and purposes, the gate is closed."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss465-rule-03",
+      "zh": "若原句說「amounts to a warning」，意思是實際上等於警告，改寫可用「is a warning」。若用「can be treated as」表示兩者實際等同，也可直接用 be 動詞說明。",
+      "en": "For “amounts to a warning”, use “is a warning” after the new opening. Similarly, use “be” where “can be treated as” expresses practical equivalence.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss465-rule-04",
+      "zh": "保留原有時間、否定詞和被動語態。把 effectively 的意思移到句首後，「has effectively been lost」便寫成「has been lost」，仍然保留現在完成式和被動語態。",
+      "en": "Keep time references, negatives and the passive voice. Once the opening carries the meaning of “effectively”, “has effectively been lost” becomes “has been lost”. The present perfect and passive voice are preserved.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss465-rule-05",
+      "zh": "若原句問實際效果，再作肯定或否定回答，請保留問句中的主語，依照答覆寫成陳述句。留意否定回答。若問的是某情況是否仍然成立，否定回答可以用「no longer」表達。",
+      "en": "For a question and reply about the practical result, keep the subject of the question and turn the reply into a statement. Check for a negative answer. If the question asks whether something is still true, you can express a negative answer with “no longer”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss465-rule-06",
+      "zh": "說「As a practical matter, we need two vans.」是在考慮實際需要。本課的說法則適合指出兩種情況實際上沒有分別，例如兩輛車的用途完全相同。",
+      "en": "“As a practical matter, we need two vans” considers practical needs. Use the expression in this lesson to say two situations amount to the same thing, as when the two vans serve exactly the same purpose.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss465-rule-07",
+      "zh": "比較兩件事物時，原句如果以「There is no practical difference between」開首，就把兩者並列作主語，接上「are the same」。若比較的是影響，可說「have the same effect」。",
+      "en": "For “There is no practical difference between”, join the things compared as the subject and add “are the same”. When comparing effects, use “have the same effect”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "以「For all intents and purposes,」開首，把實際情況寫成一句陳述句。保留原意、人物、時態和動作的語態。",
+      "刪去已由句首短語表達的字眼。若原句表示等同，可用適當的 be 動詞。若有問答，按答句的意思改寫。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Begin with “For all intents and purposes,” and express the practical situation in one statement. Keep the meaning, people, tense and voice of any action.",
+      "Drop words covered by the opening. Use a suitable form of “be” for equivalence. For a question and reply, follow the meaning of the reply.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss465-q01",
+      "number": 1,
+      "prompt": "The match is as good as over.",
+      "promptZh": "球賽差不多可以說已經結束了。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the match is over.",
+      "answerZh": "從實際情況來看，這場球賽可以說已經結束。",
+      "highlight": "For all intents and purposes, the match is over.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q02",
+      "number": 2,
+      "prompt": "In effect, we live here.",
+      "promptZh": "說起來，我們其實就住在這裏。",
+      "starter": "For",
+      "answer": "For all intents and purposes, we live here.",
+      "answerZh": "實際上，我們就住在這裏。",
+      "highlight": "For all intents and purposes, we live here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q03",
+      "number": 3,
+      "prompt": "It is effectively useless.",
+      "promptZh": "這東西等於已經沒用。",
+      "starter": "For",
+      "answer": "For all intents and purposes, it is useless.",
+      "answerZh": "實際上，這東西已經沒用。",
+      "highlight": "For all intents and purposes, it is useless.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q04",
+      "number": 4,
+      "prompt": "Our seat is as good as gone.",
+      "promptZh": "我們的座位等於已經沒了。",
+      "starter": "For",
+      "answer": "For all intents and purposes, our seat is gone.",
+      "answerZh": "從實際情況來看，我們的座位可以說已經沒了。",
+      "highlight": "For all intents and purposes, our seat is gone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q05",
+      "number": 5,
+      "prompt": "In practice, she counts as our leader.",
+      "promptZh": "實際來說，她算是我們的領隊。",
+      "starter": "For",
+      "answer": "For all intents and purposes, she is our leader.",
+      "answerZh": "實際上，她就是我們的領隊。",
+      "highlight": "For all intents and purposes, she is our leader.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q06",
+      "number": 6,
+      "prompt": "In effect, the shop was closed.",
+      "promptZh": "店舖當時等於已經關門。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the shop was closed.",
+      "answerZh": "實際上，店舖當時已經關門。",
+      "highlight": "For all intents and purposes, the shop was closed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q07",
+      "number": 7,
+      "prompt": "They are effectively neighbours.",
+      "promptZh": "他們可以說是鄰居。",
+      "starter": "For",
+      "answer": "For all intents and purposes, they are neighbours.",
+      "answerZh": "實際上，他們就是鄰居。",
+      "highlight": "For all intents and purposes, they are neighbours.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q08",
+      "number": 8,
+      "prompt": "Has the race effectively been won? Yes, it has.",
+      "promptZh": "這場比賽可以說已經贏了嗎？是的。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the race has been won.",
+      "answerZh": "從實際情況來看，這場比賽可以說已經贏了。",
+      "highlight": "For all intents and purposes, the race has been won.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q09",
+      "number": 9,
+      "prompt": "It amounted to a refusal.",
+      "promptZh": "這相當於拒絕。",
+      "starter": "For",
+      "answer": "For all intents and purposes, it was a refusal.",
+      "answerZh": "實際上，這就等於拒絕。",
+      "highlight": "For all intents and purposes, it was a refusal.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q10",
+      "number": 10,
+      "prompt": "Our plan is as good as dead.",
+      "promptZh": "我們的計劃等於已經告吹。",
+      "starter": "For",
+      "answer": "For all intents and purposes, our plan is dead.",
+      "answerZh": "實際上，我們的計劃已經告吹。",
+      "highlight": "For all intents and purposes, our plan is dead.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q11",
+      "number": 11,
+      "prompt": "For practical purposes, this key can be regarded as a spare.",
+      "promptZh": "就實際用途而言，這條鎖匙可以當作備用鎖匙。",
+      "starter": "For",
+      "answer": "For all intents and purposes, this key is a spare.",
+      "answerZh": "實際上，這條鎖匙就是備用鎖匙。",
+      "highlight": "For all intents and purposes, this key is a spare.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q12",
+      "number": 12,
+      "prompt": "I effectively run the kitchen.",
+      "promptZh": "廚房其實由我掌管。",
+      "starter": "For",
+      "answer": "For all intents and purposes, I run the kitchen.",
+      "answerZh": "實際上，廚房由我掌管。",
+      "highlight": "For all intents and purposes, I run the kitchen.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q13",
+      "number": 13,
+      "prompt": "In effect, the bag was empty.",
+      "promptZh": "袋子當時等於是空的。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the bag was empty.",
+      "answerZh": "實際上，袋子當時是空的。",
+      "highlight": "For all intents and purposes, the bag was empty.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss465-q14",
+      "number": 14,
+      "prompt": "Our balcony counts as another room for all practical purposes.",
+      "promptZh": "就實際用途而言，我們的露台可算是另一個房間。",
+      "starter": "For",
+      "answer": "For all intents and purposes, our balcony is another room.",
+      "answerZh": "實際上，我們的露台等於多一個房間。",
+      "highlight": "For all intents and purposes, our balcony is another room.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q15",
+      "number": 15,
+      "prompt": "The change amounts to a price rise.",
+      "promptZh": "這項改動相當於加價。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the change is a price rise.",
+      "answerZh": "實際上，這項改動等同加價。",
+      "highlight": "For all intents and purposes, the change is a price rise.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q16",
+      "number": 16,
+      "prompt": "Are you the boss here in practice? Yes.",
+      "promptZh": "實際上這裏是由你當老闆嗎？是的。",
+      "starter": "For",
+      "answer": "For all intents and purposes, you are the boss here.",
+      "answerZh": "實際上，你就是這裏的老闆。",
+      "highlight": "For all intents and purposes, you are the boss here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q17",
+      "number": 17,
+      "prompt": "Our work was as good as finished by noon.",
+      "promptZh": "到了中午，我們的工作可以說已經完成。",
+      "starter": "For",
+      "answer": "For all intents and purposes, our work was finished by noon.",
+      "answerZh": "到了中午，我們的工作實際上已可算是完成了。",
+      "highlight": "For all intents and purposes, our work was finished by noon.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q18",
+      "number": 18,
+      "prompt": "There is no practical difference between the two routes.",
+      "promptZh": "兩條路線實際上沒有分別。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the two routes are the same.",
+      "answerZh": "實際上，兩條路線並無分別。",
+      "highlight": "For all intents and purposes, the two routes are the same.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q19",
+      "number": 19,
+      "prompt": "In effect, the twins share a room.",
+      "promptZh": "這對雙胞胎可以說是共用一個房間。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the twins share a room.",
+      "answerZh": "實際上，這對雙胞胎共用一個房間。",
+      "highlight": "For all intents and purposes, the twins share a room.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q20",
+      "number": 20,
+      "prompt": "In practice, the two classes can be treated as one group.",
+      "promptZh": "實際上，兩班學生可視為同一組。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the two classes are one group.",
+      "answerZh": "實際上，兩班學生算是同一組。",
+      "highlight": "For all intents and purposes, the two classes are one group.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q21",
+      "number": 21,
+      "prompt": "The path has effectively been blocked since April.",
+      "promptZh": "小徑自四月起等於已經封了。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the path has been blocked since April.",
+      "answerZh": "實際上，小徑自四月起就封了。",
+      "highlight": "For all intents and purposes, the path has been blocked since April.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q22",
+      "number": 22,
+      "prompt": "We had as good as lost the final by then.",
+      "promptZh": "到那時我們差不多可以說已經輸掉決賽。",
+      "starter": "For",
+      "answer": "For all intents and purposes, we had lost the final by then.",
+      "answerZh": "到那時，我們實際上已可說是輸掉了決賽。",
+      "highlight": "For all intents and purposes, we had lost the final by then.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q23",
+      "number": 23,
+      "prompt": "This rule amounts to a ban on phones.",
+      "promptZh": "這項規則相當於禁止使用電話。",
+      "starter": "For",
+      "answer": "For all intents and purposes, this rule is a ban on phones.",
+      "answerZh": "實際上，這項規則等同禁止使用電話。",
+      "highlight": "For all intents and purposes, this rule is a ban on phones.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q24",
+      "number": 24,
+      "prompt": "Do I have a choice in practice? No, I do not.",
+      "promptZh": "實際上我有選擇嗎？沒有。",
+      "starter": "For",
+      "answer": "For all intents and purposes, I do not have a choice.",
+      "answerZh": "實際上，我沒有選擇。",
+      "highlight": "For all intents and purposes, I do not have a choice.",
+      "acceptedAnswers": [
+        "For all intents and purposes, I have no choice."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q25",
+      "number": 25,
+      "prompt": "For students, there is no practical difference between the two plans.",
+      "promptZh": "對學生而言，兩個計劃用起來沒有分別。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the two plans are the same for students.",
+      "answerZh": "實際上，對學生來說，兩個計劃並無分別。",
+      "highlight": "For all intents and purposes, the two plans are the same for students.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q26",
+      "number": 26,
+      "prompt": "The café, in effect, no longer serves lunch.",
+      "promptZh": "那間咖啡店可以說已經不再供應午餐。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the café no longer serves lunch.",
+      "answerZh": "實際上，咖啡店已經不再供應午餐。",
+      "highlight": "For all intents and purposes, the café no longer serves lunch.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss465-q27",
+      "number": 27,
+      "prompt": "The old car can now be treated as a family car for practical purposes.",
+      "promptZh": "就實際用途而言，那輛舊車現在可視為家庭用車。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the old car is a family car now.",
+      "answerZh": "實際上，那輛舊車現在就是家庭用車。",
+      "highlight": "For all intents and purposes, the old car is a family car now.",
+      "acceptedAnswers": [
+        "For all intents and purposes, the old car is now a family car."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q28",
+      "number": 28,
+      "prompt": "In practice, my walk to school counts as my daily exercise.",
+      "promptZh": "步行上學可算是我每天的運動。",
+      "starter": "For",
+      "answer": "For all intents and purposes, my walk to school is my daily exercise.",
+      "answerZh": "實際上，上學那段步行路程就是我每天的運動。",
+      "highlight": "For all intents and purposes, my walk to school is my daily exercise.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q29",
+      "number": 29,
+      "prompt": "The village has effectively been cut off for days.",
+      "promptZh": "村莊可以說已經與外界隔絕了好幾天。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the village has been cut off for days.",
+      "answerZh": "實際上，村莊已經與外界隔絕了好幾天。",
+      "highlight": "For all intents and purposes, the village has been cut off for days.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q30",
+      "number": 30,
+      "prompt": "The delay amounted to a cancellation of the order.",
+      "promptZh": "這次延誤相當於取消了訂單。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the delay was a cancellation of the order.",
+      "answerZh": "實際上，這次延誤等於取消了訂單。",
+      "highlight": "For all intents and purposes, the delay was a cancellation of the order.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q31",
+      "number": 31,
+      "prompt": "In effect, Dad has taken over the repair shop.",
+      "promptZh": "維修店可以說已由爸爸接管。",
+      "starter": "For",
+      "answer": "For all intents and purposes, Dad has taken over the repair shop.",
+      "answerZh": "實際上，爸爸已經接管維修店。",
+      "highlight": "For all intents and purposes, Dad has taken over the repair shop.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q32",
+      "number": 32,
+      "prompt": "There is no real difference between the new draft and the old one.",
+      "promptZh": "新舊兩份草稿實質上並無分別。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the new draft and the old one are the same.",
+      "answerZh": "從實際情況來看，新舊兩份草稿並無分別。",
+      "highlight": "For all intents and purposes, the new draft and the old one are the same.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q33",
+      "number": 33,
+      "prompt": "All the seats for tonight are as good as taken.",
+      "promptZh": "今晚的座位差不多可以說都有人訂了。",
+      "starter": "For",
+      "answer": "For all intents and purposes, all the seats for tonight are taken.",
+      "answerZh": "實際上，今晚的座位都有人訂了。",
+      "highlight": "For all intents and purposes, all the seats for tonight are taken.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q34",
+      "number": 34,
+      "prompt": "Is the original file still available in practice? No, it is not.",
+      "promptZh": "實際上還能取得原有的檔案嗎？不能了。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the original file is no longer available.",
+      "answerZh": "實際上，原有的檔案已經無法取得。",
+      "highlight": "For all intents and purposes, the original file is no longer available.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q35",
+      "number": 35,
+      "prompt": "In practice, every Saturday counts as a working day for me.",
+      "promptZh": "就實際情況而言，每個星期六對我來說都算是工作天。",
+      "starter": "For",
+      "answer": "For all intents and purposes, every Saturday is a working day for me.",
+      "answerZh": "實際上，每個星期六對我來說都是工作天。",
+      "highlight": "For all intents and purposes, every Saturday is a working day for me.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q36",
+      "number": 36,
+      "prompt": "In practice, we have already adopted the cat that visits us.",
+      "promptZh": "常來找我們的那隻貓，我們可以說已經收養了。",
+      "starter": "For",
+      "answer": "For all intents and purposes, we have already adopted the cat that visits us.",
+      "answerZh": "從實際情況來看，我們已可算是收養了那隻常來找我們的貓。",
+      "highlight": "For all intents and purposes, we have already adopted the cat that visits us.",
+      "acceptedAnswers": [
+        "For all intents and purposes, we have already adopted the cat which visits us."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q37",
+      "number": 37,
+      "prompt": "The flat above the bakery can be regarded as their second home for all practical purposes.",
+      "promptZh": "就實際情況而言，麵包店樓上的單位可視作他們的第二個家。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the flat above the bakery is their second home.",
+      "answerZh": "實際上，麵包店樓上的單位就是他們的第二個家。",
+      "highlight": "For all intents and purposes, the flat above the bakery is their second home.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q38",
+      "number": 38,
+      "prompt": "This offer amounts to a discount of fifty per cent.",
+      "promptZh": "這項優惠相當於減價一半。",
+      "starter": "For",
+      "answer": "For all intents and purposes, this offer is a discount of fifty per cent.",
+      "answerZh": "實際上，這項優惠等於五折。",
+      "highlight": "For all intents and purposes, this offer is a discount of fifty per cent.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q39",
+      "number": 39,
+      "prompt": "In effect, she was training alone after the others left.",
+      "promptZh": "其他人離開後，她等於獨自訓練。",
+      "starter": "For",
+      "answer": "For all intents and purposes, she was training alone after the others left.",
+      "answerZh": "實際上，其他人離開後，她便獨自訓練。",
+      "highlight": "For all intents and purposes, she was training alone after the others left.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss465-q40",
+      "number": 40,
+      "prompt": "There would be no practical difference in the effect of the two proposals on residents.",
+      "promptZh": "兩個建議對居民的實際影響不會有分別。",
+      "starter": "For",
+      "answer": "For all intents and purposes, both proposals would have the same effect on residents.",
+      "answerZh": "實際上，兩個建議對居民的影響會是一樣的。",
+      "highlight": "For all intents and purposes, both proposals would have the same effect on residents.",
+      "acceptedAnswers": [
+        "For all intents and purposes, the two proposals would have the same effect on residents."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss465-q41",
+      "number": 41,
+      "prompt": "The little shop has effectively become a meeting place for local artists.",
+      "promptZh": "小店可以說已成為區內藝術家的聚腳點。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the little shop has become a meeting place for local artists.",
+      "answerZh": "實際上，小店已成為區內藝術家的聚腳點。",
+      "highlight": "For all intents and purposes, the little shop has become a meeting place for local artists.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss465-q42",
+      "number": 42,
+      "prompt": "Our chance of catching the last ferry had as good as gone by then.",
+      "promptZh": "到那時，我們可以說已經沒機會趕上尾班渡輪。",
+      "starter": "For",
+      "answer": "For all intents and purposes, our chance of catching the last ferry had gone by then.",
+      "answerZh": "實際上，到那時，我們已經沒機會趕上尾班渡輪。",
+      "highlight": "For all intents and purposes, our chance of catching the last ferry had gone by then.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss465-q43",
+      "number": 43,
+      "prompt": "For practical purposes, the map we bought last year can be regarded as out of date.",
+      "promptZh": "就實際用途而言，我們去年買的地圖可視為已經過時。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the map we bought last year is out of date.",
+      "answerZh": "實際上，我們去年買的地圖已經過時。",
+      "highlight": "For all intents and purposes, the map we bought last year is out of date.",
+      "acceptedAnswers": [
+        "For all intents and purposes, the map that we bought last year is out of date.",
+        "For all intents and purposes, the map which we bought last year is out of date."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss465-q44",
+      "number": 44,
+      "prompt": "The extra fee amounted to a rise in the cost of the course.",
+      "promptZh": "額外收費相當於提高了課程費用。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the extra fee was a rise in the cost of the course.",
+      "answerZh": "實際上，額外收費等於提高了課程費用。",
+      "highlight": "For all intents and purposes, the extra fee was a rise in the cost of the course.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss465-q45",
+      "number": 45,
+      "prompt": "In practice, can parents who work at night attend these meetings? No, they cannot.",
+      "promptZh": "實際上，夜間工作的家長能出席這些會議嗎？不能。",
+      "starter": "For",
+      "answer": "For all intents and purposes, parents who work at night cannot attend these meetings.",
+      "answerZh": "實際上，夜間工作的家長無法出席這些會議。",
+      "highlight": "For all intents and purposes, parents who work at night cannot attend these meetings.",
+      "acceptedAnswers": [
+        "For all intents and purposes, parents that work at night cannot attend these meetings.",
+        "For all intents and purposes, parents working at night cannot attend these meetings."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss465-q46",
+      "number": 46,
+      "prompt": "In effect, the gardens have been open to everyone since the fence came down.",
+      "promptZh": "可以說，花園自圍欄拆除後一直開放給所有人。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the gardens have been open to everyone since the fence came down.",
+      "answerZh": "實際上，自圍欄拆除後，花園一直開放給所有人。",
+      "highlight": "For all intents and purposes, the gardens have been open to everyone since the fence came down.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss465-q47",
+      "number": 47,
+      "prompt": "The week we spent in the kitchen counted as our first cooking lesson in practice.",
+      "promptZh": "在廚房度過的那一星期其實算是我們的第一堂烹飪課。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the week we spent in the kitchen was our first cooking lesson.",
+      "answerZh": "實際上，在廚房度過的那一星期就是我們的第一堂烹飪課。",
+      "highlight": "For all intents and purposes, the week we spent in the kitchen was our first cooking lesson.",
+      "acceptedAnswers": [
+        "For all intents and purposes, the week that we spent in the kitchen was our first cooking lesson.",
+        "For all intents and purposes, the week which we spent in the kitchen was our first cooking lesson."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss465-q48",
+      "number": 48,
+      "prompt": "For anyone who just sends messages, there is no practical difference between the two accounts.",
+      "promptZh": "對只用來傳送訊息的人而言，兩個戶口用起來沒有分別。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the two accounts are the same for anyone who just sends messages.",
+      "answerZh": "實際上，對只用來傳送訊息的人來說，兩個戶口並無分別。",
+      "highlight": "For all intents and purposes, the two accounts are the same for anyone who just sends messages.",
+      "acceptedAnswers": [
+        "For all intents and purposes, the two accounts are the same for anyone that just sends messages."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss465-q49",
+      "number": 49,
+      "prompt": "The gallery will effectively be closed to visitors while the roof is being repaired.",
+      "promptZh": "維修屋頂期間，美術館可以說會暫停開放給訪客。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the gallery will be closed to visitors while the roof is being repaired.",
+      "answerZh": "實際上，維修屋頂期間，美術館將會暫停開放給訪客。",
+      "highlight": "For all intents and purposes, the gallery will be closed to visitors while the roof is being repaired.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss465-q50",
+      "number": 50,
+      "prompt": "For practical purposes, the library at the end of our street can be treated as part of our school.",
+      "promptZh": "從實際用途來看，我們這條街盡頭的圖書館可視為學校的一部分。",
+      "starter": "For",
+      "answer": "For all intents and purposes, the library at the end of our street is part of our school.",
+      "answerZh": "從實際情況來看，我們這條街盡頭的圖書館可以算是學校的一部分。",
+      "highlight": "For all intents and purposes, the library at the end of our street is part of our school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "For all intents and purposes, + clause.",
+  "example": "For all intents and purposes, the old policy has already been abandoned.",
+  "exampleZh": "從實際情況來看，舊政策可以說已被棄用。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss465.pdf",
+    "briefPage": 120,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "af2e72d6c1848d2ce7befe5a0174d59ff55eb837e3e42726d88d4ceefe4f571d",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss465.9d9671f3b0fca20b745c2e5c7ee056d0.bin",
+    "bytes": 3350784,
+    "sha256": "9d9671f3b0fca20b745c2e5c7ee056d04bd062b5d4f1885fe1df791117f2ed54",
+    "ranges": {
+      "ss465-example-01": [
+        0,
+        38784,
+        "66caaeb7c5b19472ab121596513da6ef3ef81bf66090075e27c07cf51efbbbe2"
+      ],
+      "ss465-example-02": [
+        38784,
+        31104,
+        "82cba0031d8f48c743eec6f5197e90e7e2aad55988fa1d5414156184b7cdd2b2"
+      ],
+      "ss465-q01:prompt": [
+        69888,
+        19584,
+        "b5262e98b06c3036b5795622d612cff373e25f33261586115903afb118feedd5"
+      ],
+      "ss465-q01:answer": [
+        89472,
+        27840,
+        "2a620e29bdc8f98576773f8143b31f19bb9f4d63aef8a45bb1fe49627050af67"
+      ],
+      "ss465-q02:prompt": [
+        117312,
+        17280,
+        "51e745c2d4e1b229cac066c80adc40d5c7e0c620da48bc01e1bb47833af2c215"
+      ],
+      "ss465-q02:answer": [
+        134592,
+        25152,
+        "fd70c2a3de1ebdbf261241676e18872580a084ec635153db21bd077c54b1c332"
+      ],
+      "ss465-q03:prompt": [
+        159744,
+        20544,
+        "71c476e787533a0016e81f862f0c32730064062e6b10ecc97d5d8cf98626b2ec"
+      ],
+      "ss465-q03:answer": [
+        180288,
+        27456,
+        "20270383d5fc877ec262c40cc82c7f45fda958fd354914b779ec275135076701"
+      ],
+      "ss465-q04:prompt": [
+        207744,
+        19776,
+        "f1d4ee641cf950aaed256a541b903e611b40aade0fe193a76e6602843d9f1a79"
+      ],
+      "ss465-q04:answer": [
+        227520,
+        26880,
+        "0b5b5eb9c7eaac386f092ef3e3bd08ae2e64c0efd5b475fa4d76a567c356c74b"
+      ],
+      "ss465-q05:prompt": [
+        254400,
+        22656,
+        "1e71e6f46255047af5c44191ef718db16a1ec24e19e186a14632eabc7d05db62"
+      ],
+      "ss465-q05:answer": [
+        277056,
+        26880,
+        "e2bd79dcd6b9d78a32a0f1bc675b666b06429510631924f605376c9cbe17128f"
+      ],
+      "ss465-q06:prompt": [
+        303936,
+        20544,
+        "db8442a7740cf0ebcfede85cd2f6473f4eb8a42b19f5ce18c611d2a606962d7a"
+      ],
+      "ss465-q06:answer": [
+        324480,
+        28224,
+        "f320e18368710c1cd3f90cc64ac0f990a639d2e0516ccbdc588b6af350bde8ea"
+      ],
+      "ss465-q07:prompt": [
+        352704,
+        19968,
+        "35f44a6ec2d7a0f092574476428c3053eb984d00a8aecb6feba6cd1e6ab055d4"
+      ],
+      "ss465-q07:answer": [
+        372672,
+        26688,
+        "81a7f32b8e21ee85fa886159d3fbe0fc9fcf455770fffb8d69c643ff256ea807"
+      ],
+      "ss465-q08:prompt": [
+        399360,
+        30336,
+        "578adc26d2847f1063e2e7ad71a86032cb1369debe9c9f8ab6d9ffc7dcaa41b8"
+      ],
+      "ss465-q08:answer": [
+        429696,
+        29760,
+        "9e7f8ad3ded21af6329f87ed8da4bc13c47f2e9b21a90098c36a20c2d2445727"
+      ],
+      "ss465-q09:prompt": [
+        459456,
+        20544,
+        "b148f841409118994e65220f92ef1744bf92074cd1127770e85b07dd78ff105f"
+      ],
+      "ss465-q09:answer": [
+        480000,
+        28608,
+        "37d34bcf6df5d518f63adadc4b7aa0ad0a0b54d7d8c3e844318ac5d730c40bdc"
+      ],
+      "ss465-q10:prompt": [
+        508608,
+        20736,
+        "01e3b6128c6f3cc3f23131e72723152caf996b12b640cf1c558c6e2910967129"
+      ],
+      "ss465-q10:answer": [
+        529344,
+        27456,
+        "480adeabb03e0c448de479a65250216892db968cc475ae304fc78f0bf62a7dcf"
+      ],
+      "ss465-q11:prompt": [
+        556800,
+        33600,
+        "4fe0444587f85b103316adc5de44c34b4db23994e6e1e8baeaedd101fd010c94"
+      ],
+      "ss465-q11:answer": [
+        590400,
+        28032,
+        "a80bb484c2c05bf5646fb207207adabb422a582ae7f9d5f4257618269fd4f7c7"
+      ],
+      "ss465-q12:prompt": [
+        618432,
+        20544,
+        "df0a7261624535d9116dded03ac80fdc5f580a7ed04212eba76dc1615f44da51"
+      ],
+      "ss465-q12:answer": [
+        638976,
+        27456,
+        "7de713f46871224cbed23c61ba4a9554c211439032db3961bcc66a1bc1a77e37"
+      ],
+      "ss465-q13:prompt": [
+        666432,
+        21888,
+        "4824a6ad4ce87ae5d0553ba0907a1ce4491cd3b2fd36f80ddb2de6a4f41a50dd"
+      ],
+      "ss465-q13:answer": [
+        688320,
+        28992,
+        "21b2c8a05b6767d9b62e07185c970bacb685ac7a195157fe8fc5a9ad39604dfd"
+      ],
+      "ss465-q14:prompt": [
+        717312,
+        34560,
+        "ca6de81520711068d6a2e4ed46ca4072c2aeba63c3240f7f6d9287904a31ad16"
+      ],
+      "ss465-q14:answer": [
+        751872,
+        32256,
+        "5cbca2e07a52ba6eb57c55a3fb0707618c7393842bb3105fbc3afb6e60069c77"
+      ],
+      "ss465-q15:prompt": [
+        784128,
+        23616,
+        "6bb8084e6253b23e3492b0e1d9509f5c617a253143457fdfa372a167f12ead28"
+      ],
+      "ss465-q15:answer": [
+        807744,
+        33600,
+        "a692a068d4a87e1919c996dfad85699b938b722ac46e040f5cee56b9bb4d9a7f"
+      ],
+      "ss465-q16:prompt": [
+        841344,
+        25152,
+        "2b01c6731a395c730f01cc4e3312c4f13a3a18ce0dcfa4a7e8d9d8ab24469e2b"
+      ],
+      "ss465-q16:answer": [
+        866496,
+        27072,
+        "aa4785f036663fcf579e4ad2666c069909b677208b185a0fd5088b38445359b3"
+      ],
+      "ss465-q17:prompt": [
+        893568,
+        23616,
+        "92e6a042a0b858ef9ed7f939b9b3b9d81c70f95e421b0c2a43a65d5259a0835a"
+      ],
+      "ss465-q17:answer": [
+        917184,
+        31680,
+        "fff552afdd51b17d41eb8afb7408fb7125c035aba51cbd5d19e9a9e8d58751a0"
+      ],
+      "ss465-q18:prompt": [
+        948864,
+        27456,
+        "70fb6a62a38facafb891a8084e5deec8c88ad4764d82035ac675a51a0db0d55e"
+      ],
+      "ss465-q18:answer": [
+        976320,
+        29952,
+        "207512ec4c8e95930846e03fd4b49e6ad1df3177efd75c217066cc12dfbb58da"
+      ],
+      "ss465-q19:prompt": [
+        1006272,
+        22464,
+        "8ffb89cfde51365b9f11b10775da44ac660a64e2ddd8ffb2255ece36edebc7d9"
+      ],
+      "ss465-q19:answer": [
+        1028736,
+        29952,
+        "1b8d390a94c7d74bca83fb2233cf081b052dc4ec97fb5dee9d109630f3e75050"
+      ],
+      "ss465-q20:prompt": [
+        1058688,
+        31104,
+        "dc438a8114e560515ce8be9d30209cf36da6e12f642622251a40d355ced10e56"
+      ],
+      "ss465-q20:answer": [
+        1089792,
+        33408,
+        "59093406ffcad23f21f2cf6d218513db5b18685ee27f6216777c02bd5bc3db1b"
+      ],
+      "ss465-q21:prompt": [
+        1123200,
+        27072,
+        "7c06b9a77cd17eea87c0092f80332db40a733fa9680374b4e53af52decf42dad"
+      ],
+      "ss465-q21:answer": [
+        1150272,
+        35328,
+        "1396add0b0b56445028dc28ef63b6fe721f2dc3213b06ec73ff60bf3ee06f3e4"
+      ],
+      "ss465-q22:prompt": [
+        1185600,
+        25152,
+        "db3a4d154e699f33c6650f863fd71803494267b8387b1eaf1cf19ae343065dcc"
+      ],
+      "ss465-q22:answer": [
+        1210752,
+        33600,
+        "d4c986d92360c7f9184ee3e082ddfac46b16042826742baf409a40aa1922692f"
+      ],
+      "ss465-q23:prompt": [
+        1244352,
+        24960,
+        "c23c77fe4ea7f16ba4b999beb9507b15b4bcf8477b3488f5ff5450e8e46606a2"
+      ],
+      "ss465-q23:answer": [
+        1269312,
+        33024,
+        "3a6e30a96de656dc79036d51a0de95d0321d1f7505d7f1e9c66ab9706bf9e4a2"
+      ],
+      "ss465-q24:prompt": [
+        1302336,
+        28608,
+        "bead7fcdb56a92bd71da3a0abbb90f53aa96ac0afc9e14d8652759d816fcc3f3"
+      ],
+      "ss465-q24:answer": [
+        1330944,
+        29184,
+        "a2908c954ca0d224f05b3c280a643cf921a4b7bc710ae42700fb374d348f0ac4"
+      ],
+      "ss465-q25:prompt": [
+        1360128,
+        32832,
+        "2f47be7700dfa44ab8f73090b890b18744318da0efb65423bca31d95fadaf621"
+      ],
+      "ss465-q25:answer": [
+        1392960,
+        37248,
+        "7ab1d95b340d49ebf75d789f1ac8c8949328fc93d5314286c21b24c17e055f27"
+      ],
+      "ss465-q26:prompt": [
+        1430208,
+        26496,
+        "cbb59979607b9ce2032f8e4f7be9e75eb08d50aeb4b2831929328b8dd9e50f9e"
+      ],
+      "ss465-q26:answer": [
+        1456704,
+        34560,
+        "38033cab61102db7790222d015c8c8aef79d3ec0becc3ba04ed0719f49e3c2a5"
+      ],
+      "ss465-q27:prompt": [
+        1491264,
+        38976,
+        "5b9aeda09f2ecec5e5806416b0f7069fe76d7e5c458cae130fe6892215f91bf4"
+      ],
+      "ss465-q27:answer": [
+        1530240,
+        34752,
+        "950681ba3891eb435ea20da6993197c90b5ee935a342294d360aaaf46cc6eaa5"
+      ],
+      "ss465-q28:prompt": [
+        1564992,
+        34368,
+        "87f578d2c61228d57a5758adae319c9254a56309ae1d37880ef79c9ca12fff18"
+      ],
+      "ss465-q28:answer": [
+        1599360,
+        39360,
+        "aee39539e5425a47d09a62fab696130d53bf39c0ae3133c1e1c0e8c18f41694b"
+      ],
+      "ss465-q29:prompt": [
+        1638720,
+        27264,
+        "994185813aed27dcc00a59cde6cda164f08edd52480eb11eb264523acb61b93f"
+      ],
+      "ss465-q29:answer": [
+        1665984,
+        36864,
+        "b94affbc962f388e9bfb82a89801717504448ef956b380bff3c80d3821c563a4"
+      ],
+      "ss465-q30:prompt": [
+        1702848,
+        28992,
+        "cd8a07556c799445c17146b68afa18ec06a7325828a19d39147f259f40b2ae28"
+      ],
+      "ss465-q30:answer": [
+        1731840,
+        38592,
+        "c4bfccfb5b67e0ec21c6831362045a48e18159674b1ec150aa0be849f66d0cb1"
+      ],
+      "ss465-q31:prompt": [
+        1770432,
+        27456,
+        "fc83dc53beff9d061c396c8ebc0baf0c35104373efccb809b09c75ce86cd92ee"
+      ],
+      "ss465-q31:answer": [
+        1797888,
+        36672,
+        "37e975baf1ba2f0915419785a22332b61859bac04453bdf0ed65567c73fcf491"
+      ],
+      "ss465-q32:prompt": [
+        1834560,
+        31680,
+        "031a60148ac20ddbf3144a3e0ed3ebd7cd69a48e7bd4684dcb5e10cf653d6913"
+      ],
+      "ss465-q32:answer": [
+        1866240,
+        36672,
+        "96c078ea219d2b6219258e04e3355cb3cf443f6b9c18fd26d079f525ba9149af"
+      ],
+      "ss465-q33:prompt": [
+        1902912,
+        26496,
+        "858e709634f7c9bc43cb0e2d83aa0d2a469d2902535518effeae57c6f783228f"
+      ],
+      "ss465-q33:answer": [
+        1929408,
+        34368,
+        "6a32e7cf3cb71a15e50c947b4e8d777b7ca874d5b40bdc692e97510ba7f16a13"
+      ],
+      "ss465-q34:prompt": [
+        1963776,
+        38976,
+        "ed2c6f20c12d458f6c8662d449d3c40cc574cf89bc9726b3b13af02eef3da920"
+      ],
+      "ss465-q34:answer": [
+        2002752,
+        39936,
+        "93b822af0e769a46268fdfd2476656ea29b458ed1b9db48941f751c368685b7b"
+      ],
+      "ss465-q35:prompt": [
+        2042688,
+        32064,
+        "2effa524b3be44c4b1fe74dd69427a1afc8197b3d60a1dc390a63bfd2f8dd6b3"
+      ],
+      "ss465-q35:answer": [
+        2074752,
+        36288,
+        "4a894c28fea006fe5e62a82514c4182e037eade76a6ed15e1d024f9b3cea2e6a"
+      ],
+      "ss465-q36:prompt": [
+        2111040,
+        31680,
+        "aa1ab18efbf2c410444597c2c1fc65cee7f782ca59fbd0073285371fcca353c7"
+      ],
+      "ss465-q36:answer": [
+        2142720,
+        40320,
+        "ecd3f47b7d16570674ca5ff769919fe72756fc1065941123ac1804f939cee15f"
+      ],
+      "ss465-q37:prompt": [
+        2183040,
+        47616,
+        "54bcee156c5f5971a43d46c40e96ed37478f6aaa37b62c9c55f9458d8685344f"
+      ],
+      "ss465-q37:answer": [
+        2230656,
+        41472,
+        "0cb0ce329ba61d5c992d0f08edcff1065f14b5dd69dc3fd64389f5090d4bc8a1"
+      ],
+      "ss465-q38:prompt": [
+        2272128,
+        29568,
+        "800ab57d4b84c26bf434753bad89d3beecfdaad17780fe83db1ba418d50e1922"
+      ],
+      "ss465-q38:answer": [
+        2301696,
+        39552,
+        "f4b5166506630e3f2c11edcd2ad32a1464093d78746d031931a9cdaf607bc533"
+      ],
+      "ss465-q39:prompt": [
+        2341248,
+        29952,
+        "bfa733865ad5b40d7a45447f3437ae297e6a53f6b41e1a92e1301d391a1f6dc7"
+      ],
+      "ss465-q39:answer": [
+        2371200,
+        39552,
+        "63a32bbca1234d1e426d5a9ae13d22733d65700bd09dda6dd44c242c7122382b"
+      ],
+      "ss465-q40:prompt": [
+        2410752,
+        42048,
+        "4779c03a1bd857497177d4ac41b917e1dc479f53ddc9e815d439807468e0e29d"
+      ],
+      "ss465-q40:answer": [
+        2452800,
+        44160,
+        "0da8a46efca6725a0fb995dcb9165e231fb2a2acf7736f0aa7b931a11b6b6409"
+      ],
+      "ss465-q41:prompt": [
+        2496960,
+        37440,
+        "8f1aeed04eac247f30c9ffe59d8df1d5c80abdea1a86ac0502652e7490273355"
+      ],
+      "ss465-q41:answer": [
+        2534400,
+        46464,
+        "2775fe6607102584dd58a9a09ace36acf1952373409ee3068bdcbd79e389156d"
+      ],
+      "ss465-q42:prompt": [
+        2580864,
+        32832,
+        "2a845943acfb1c0c30134122712618f7d3caed85d82a535893b2bc82a9ac2752"
+      ],
+      "ss465-q42:answer": [
+        2613696,
+        44160,
+        "5be88719e1038958403600e187cfe52d0dde1be78aae59f2f3e639c086672007"
+      ],
+      "ss465-q43:prompt": [
+        2657856,
+        42816,
+        "2698eb2ac0924c6d81c3e63c36234ea1a3da30257f8376283e250f60b10f9a89"
+      ],
+      "ss465-q43:answer": [
+        2700672,
+        38208,
+        "7f20f49eae7af603016ecaf5d3ccdcb9a541e0daecdd6620aebdb1164ff0bc88"
+      ],
+      "ss465-q44:prompt": [
+        2738880,
+        32064,
+        "15915a7301c1be26bcee3c479d615e88a5dc5ad4975f9eba959b3de6ab6b03c6"
+      ],
+      "ss465-q44:answer": [
+        2770944,
+        42624,
+        "db0b13c777b2a453938e689742567a10bea10f098114e14c17fa4dec23bbaea0"
+      ],
+      "ss465-q45:prompt": [
+        2813568,
+        42432,
+        "7eb53f76aa27992a9690d659d5f52cd492203e19f6501a5f8daa05a361163f5c"
+      ],
+      "ss465-q45:answer": [
+        2856000,
+        44352,
+        "713138562a5a90b04d4fef7421a3372404796f77a3e4bda32277b299a09ce799"
+      ],
+      "ss465-q46:prompt": [
+        2900352,
+        38400,
+        "63529e1063e1742d7804c68ca951c41e49de033d5046255e85fc5327cbd2621b"
+      ],
+      "ss465-q46:answer": [
+        2938752,
+        47808,
+        "0c8bdc6566ff5e865a6d13fc8ae006fbb56e7ee2a417685becad373a083a3996"
+      ],
+      "ss465-q47:prompt": [
+        2986560,
+        42240,
+        "20b48265ab3f7cc678c6202550245f0168406a52e669be635724882de00e62aa"
+      ],
+      "ss465-q47:answer": [
+        3028800,
+        46656,
+        "95f9dc881ac542c1b63a56758676c2298dd3503383391b50e7468299ceb5f029"
+      ],
+      "ss465-q48:prompt": [
+        3075456,
+        45888,
+        "4808440acf5520cac20d2066c5ee84b89ffa28b3a251d7238020f4f2385276eb"
+      ],
+      "ss465-q48:answer": [
+        3121344,
+        48384,
+        "5247cc71b53679666e93772d7354c56d9fca26854aefc74bd7389dbf1e4f57de"
+      ],
+      "ss465-q49:prompt": [
+        3169728,
+        41088,
+        "63009045f248a43c9788c4b8ba8d5c90bc623f4523018f6dbc851c5b662cba8a"
+      ],
+      "ss465-q49:answer": [
+        3210816,
+        50688,
+        "ab2d089315c3a4430073402fb92eb0cb93bc798756d507acc7cc6cf28efae1ff"
+      ],
+      "ss465-q50:prompt": [
+        3261504,
+        45888,
+        "1ecb2265fc9ccff591c48811e722844052d151955b457b460b8a07d2ab5b5d07"
+      ],
+      "ss465-q50:answer": [
+        3307392,
+        43392,
+        "4e7180ad607367379eab906e8c6374eb92538fec2e75e0ca9834a838ec4b1795"
+      ]
+    }
+  }
+}

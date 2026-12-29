@@ -1,0 +1,1747 @@
+{
+  "id": "ss448",
+  "order": 448,
+  "slug": "not-a-day-goes-by-without",
+  "title": "「Not a day goes by without …」強調某事每天都發生",
+  "titleZh": "「Not a day goes by without …」強調某事每天都發生",
+  "titleEn": "Using “Not a day goes by without …” to stress a daily occurrence",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss448-formula-01",
+      "formula": "Not a day goes by without + noun phrase.",
+      "labelEn": "An event or thing present every day",
+      "labelZh": "每天都有的事物或事件"
+    },
+    {
+      "id": "ss448-formula-02",
+      "formula": "Not a day goes by without + person or thing + verb-ing.",
+      "labelEn": "An action that takes place every day",
+      "labelZh": "每天都發生的動作"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss448-example-01",
+      "en": "Not a day goes by without someone reporting the same problem.",
+      "zh": "每天都有人反映同一個問題。",
+      "highlight": "Not a day goes by without someone reporting"
+    },
+    {
+      "id": "ss448-example-02",
+      "en": "Not a day goes by without a call from my sister.",
+      "zh": "姐姐沒有一天不打電話來。",
+      "highlight": "Not a day goes by without a call"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss448-benefit-01",
+      "zh": "若投訴每天都有，用「Not a day goes by」開首，可以強調問題持續出現，讓負責處理的人明白沒有一天是例外。",
+      "en": "When complaints arrive every day, “Not a day goes by” stresses how persistent the problem is. It tells the person handling the complaints that there has been no break in the pattern.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss448-benefit-02",
+      "zh": "比較這兩個說法。「My sister calls every day.」平實地交代姐姐來電的頻率。第二個例句較強調這個習慣一天也沒有中斷。寫家書時，可以用它來表達你多麼重視這個習慣。",
+      "en": "“My sister calls every day” gives the frequency plainly. The second example stresses that she never misses a day. In a letter home, it can show how much this routine means to you.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss448-benefit-03",
+      "zh": "如果要保留動作的細節，就用動詞的 -ing 形式。比較「without a visit」和「without a neighbour visiting to check on me」，後者連到訪的目的也交代了。",
+      "en": "Use an “-ing” form to preserve details of an action. Compare “without a visit” with “without a neighbour visiting to check on me”. The second also gives the purpose of the visit.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss448-rule-01",
+      "zh": "主語是「Not a day」，中心名詞 day 是單數，所以用 goes。接着寫 by 和 without。即使後面的動作由很多人做，goes 也不會改變。",
+      "en": "The subject “Not a day” has the singular noun “day”, so use “goes”. Add “by” and “without”. Keep “goes” even when many people perform the action.",
+      "examples": [
+        "Not a day goes by without children playing here."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss448-rule-02",
+      "zh": "留意句首的 Not 和後面的 without 合起來表示「每天都有」。若原句是「There is no day when he does not call」，改寫後用「without him calling」，動作前不用再加否定詞。",
+      "en": "“Not” at the beginning and “without” together mean “every day”. For “There is no day when he does not call”, use “without him calling”. Drop the extra negative before the action.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss448-rule-03",
+      "zh": "若原句已有事件名詞，如「a message from Tom」，就把整個詞組放在 without 後面。保留原有的冠詞，例如 a 或 an。複數和不可數名詞也保留原來的形式。",
+      "en": "With an event noun such as “a message from Tom”, put the whole phrase after “without”. Retain any article such as “a” or “an”. Keep plural and uncountable forms as given.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss448-rule-04",
+      "zh": "若原句說某人做某事，先寫出做動作的人，再把動詞改為動名詞。這裏代名詞可用賓格，如 me、him、her、us 和 them。較正式的英文有時也用物主形式，如「my thinking」。",
+      "en": "When someone does something, give the person and change the verb to its “-ing” form. Object pronouns such as “me”, “him”, “her”, “us” and “them” are common here. A possessive such as “my” in “my thinking” is also possible in formal English.",
+      "examples": [
+        "I think of home every day.",
+        "Not a day goes by without me thinking of home."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss448-rule-05",
+      "zh": "若原句是被動式，用「being + 過去分詞」保留被動的意思。原句若有 by 引出做事的人，改寫後也要保留。",
+      "en": "For a passive action, use “being” and the past participle. Keep a “by” phrase naming the person doing it where one is given.",
+      "examples": [
+        "A parcel is delivered here every day.",
+        "Not a day goes by without a parcel being delivered here."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss448-rule-06",
+      "zh": "這個句型表示每天至少發生一次。原句若說「almost every day」或「on weekdays」，便有例外或限制。若原句指每天早上發生的事，改寫時要保留「in the morning」。",
+      "en": "The pattern means at least once every day. “Almost every day” and “on weekdays” allow exceptions or set limits. Keep “in the morning” for something that happens every morning.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題以「Not a day goes by without」開首。若原句用 there is、there are 或「Each day brings」交代每天都有的事物，保留整個名詞詞組。若原句有動作，請寫出做動作的人或事物，並用動名詞。",
+      "代名詞用賓格。保留原意、被動語態、時間和地點。若有兩句，把兩句合併，毋須重複「every day」等字眼。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Begin with “Not a day goes by without”. Keep the noun phrase for an event introduced by “there is”, “there are” or “Each day brings”. For an action, give the person or thing involved and use the “-ing” form.",
+      "Use object pronouns. Keep the meaning, passive forms, times and places. Combine two sentences without repeating expressions such as “every day”.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss448-q01",
+      "number": 1,
+      "prompt": "There is rain every day.",
+      "promptZh": "每天都下雨。",
+      "starter": "Not",
+      "answer": "Not a day goes by without rain.",
+      "answerZh": "天天都下雨。",
+      "highlight": "Not a day goes by without rain.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q02",
+      "number": 2,
+      "prompt": "Someone calls every day.",
+      "promptZh": "每天都有人打電話來。",
+      "starter": "Not",
+      "answer": "Not a day goes by without someone calling.",
+      "answerZh": "每天都有人打電話來。",
+      "highlight": "Not a day goes by without someone calling.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q03",
+      "number": 3,
+      "prompt": "Birds sing here daily.",
+      "promptZh": "這裏每天都有鳥兒唱歌。",
+      "starter": "Not",
+      "answer": "Not a day goes by without birds singing here.",
+      "answerZh": "這裏每天都有鳥兒唱歌。",
+      "highlight": "Not a day goes by without birds singing here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q04",
+      "number": 4,
+      "prompt": "There is a letter every day.",
+      "promptZh": "每天都有信件。",
+      "starter": "Not",
+      "answer": "Not a day goes by without a letter.",
+      "answerZh": "每天都有信件。",
+      "highlight": "Not a day goes by without a letter.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q05",
+      "number": 5,
+      "prompt": "He runs every day.",
+      "promptZh": "他每天都跑步。",
+      "starter": "Not",
+      "answer": "Not a day goes by without him running.",
+      "answerZh": "他沒有一天不跑步。",
+      "highlight": "Not a day goes by without him running.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q06",
+      "number": 6,
+      "prompt": "The baby smiles every day without fail.",
+      "promptZh": "寶寶每天都會笑，從不例外。",
+      "starter": "Not",
+      "answer": "Not a day goes by without the baby smiling.",
+      "answerZh": "寶寶每天都會笑。",
+      "highlight": "Not a day goes by without the baby smiling.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q07",
+      "number": 7,
+      "prompt": "Every day there is a visitor.",
+      "promptZh": "每天都有訪客。",
+      "starter": "Not",
+      "answer": "Not a day goes by without a visitor.",
+      "answerZh": "每天都有訪客。",
+      "highlight": "Not a day goes by without a visitor.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q08",
+      "number": 8,
+      "prompt": "I sing. I do it every day.",
+      "promptZh": "我有唱歌的習慣。我每天都唱。",
+      "starter": "Not",
+      "answer": "Not a day goes by without me singing.",
+      "answerZh": "我沒有一天不唱歌。",
+      "highlight": "Not a day goes by without me singing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q09",
+      "number": 9,
+      "prompt": "Students ask questions every day.",
+      "promptZh": "每天都有學生發問。",
+      "starter": "Not",
+      "answer": "Not a day goes by without students asking questions.",
+      "answerZh": "每天都有學生發問。",
+      "highlight": "Not a day goes by without students asking questions.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q10",
+      "number": 10,
+      "prompt": "How often does she write? Every day.",
+      "promptZh": "她多久寫作一次？每天都寫。",
+      "starter": "Not",
+      "answer": "Not a day goes by without her writing.",
+      "answerZh": "她沒有一天不寫作。",
+      "highlight": "Not a day goes by without her writing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q11",
+      "number": 11,
+      "prompt": "There is no day when we do not talk.",
+      "promptZh": "我們沒有一天不交談。",
+      "starter": "Not",
+      "answer": "Not a day goes by without us talking.",
+      "answerZh": "我們沒有一天不交談。",
+      "highlight": "Not a day goes by without us talking.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q12",
+      "number": 12,
+      "prompt": "There is a queue here every day.",
+      "promptZh": "這裏每天都有人排隊。",
+      "starter": "Not",
+      "answer": "Not a day goes by without a queue here.",
+      "answerZh": "這裏每天都有人排隊。",
+      "highlight": "Not a day goes by without a queue here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss448-q13",
+      "number": 13,
+      "prompt": "My father makes tea every day.",
+      "promptZh": "爸爸每天都泡茶。",
+      "starter": "Not",
+      "answer": "Not a day goes by without my father making tea.",
+      "answerZh": "爸爸沒有一天不泡茶。",
+      "highlight": "Not a day goes by without my father making tea.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q14",
+      "number": 14,
+      "prompt": "Drawing a picture is part of your daily routine.",
+      "promptZh": "畫一幅畫是你每天的例行活動。",
+      "starter": "Not",
+      "answer": "Not a day goes by without you drawing a picture.",
+      "answerZh": "你每天都會畫一幅畫。",
+      "highlight": "Not a day goes by without you drawing a picture.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q15",
+      "number": 15,
+      "prompt": "The phone rings. It happens every day.",
+      "promptZh": "電話會響。這是每天都會發生的事。",
+      "starter": "Not",
+      "answer": "Not a day goes by without the phone ringing.",
+      "answerZh": "電話沒有一天不響。",
+      "highlight": "Not a day goes by without the phone ringing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q16",
+      "number": 16,
+      "prompt": "How often do they play football? They play every day.",
+      "promptZh": "他們多久踢一次足球？他們每天都踢。",
+      "starter": "Not",
+      "answer": "Not a day goes by without them playing football.",
+      "answerZh": "他們沒有一天不踢足球。",
+      "highlight": "Not a day goes by without them playing football.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q17",
+      "number": 17,
+      "prompt": "There is no day when nobody uses the hall.",
+      "promptZh": "沒有一天是無人使用禮堂的。",
+      "starter": "Not",
+      "answer": "Not a day goes by without someone using the hall.",
+      "answerZh": "每天都有人使用禮堂。",
+      "highlight": "Not a day goes by without someone using the hall.",
+      "acceptedAnswers": [
+        "Not a day goes by without somebody using the hall."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q18",
+      "number": 18,
+      "prompt": "Each day brings an email from the office.",
+      "promptZh": "每天都會收到辦公室的電郵。",
+      "starter": "Not",
+      "answer": "Not a day goes by without an email from the office.",
+      "answerZh": "每天都會收到辦公室的電郵。",
+      "highlight": "Not a day goes by without an email from the office.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q19",
+      "number": 19,
+      "prompt": "Ben makes us laugh every day without fail.",
+      "promptZh": "阿斌每天都逗我們笑，從不例外。",
+      "starter": "Not",
+      "answer": "Not a day goes by without Ben making us laugh.",
+      "answerZh": "阿斌每天都會逗我們笑。",
+      "highlight": "Not a day goes by without Ben making us laugh.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q20",
+      "number": 20,
+      "prompt": "The dog chases its tail every day.",
+      "promptZh": "小狗每天都會追着自己的尾巴跑。",
+      "starter": "Not",
+      "answer": "Not a day goes by without the dog chasing its tail.",
+      "answerZh": "小狗每天都會追着自己的尾巴跑。",
+      "highlight": "Not a day goes by without the dog chasing its tail.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q21",
+      "number": 21,
+      "prompt": "We walk to the pier every morning.",
+      "promptZh": "我們每天早上都會走路去碼頭。",
+      "starter": "Not",
+      "answer": "Not a day goes by without us walking to the pier in the morning.",
+      "answerZh": "我們每天早上都會走路去碼頭。",
+      "highlight": "Not a day goes by without us walking to the pier in the morning.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q22",
+      "number": 22,
+      "prompt": "The floors are swept every day.",
+      "promptZh": "地板每天都有人打掃。",
+      "starter": "Not",
+      "answer": "Not a day goes by without the floors being swept.",
+      "answerZh": "地板沒有一天不打掃。",
+      "highlight": "Not a day goes by without the floors being swept.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q23",
+      "number": 23,
+      "prompt": "Each day brings a change to the timetable.",
+      "promptZh": "時間表每天都有改動。",
+      "starter": "Not",
+      "answer": "Not a day goes by without a change to the timetable.",
+      "answerZh": "時間表沒有一天不改動。",
+      "highlight": "Not a day goes by without a change to the timetable.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q24",
+      "number": 24,
+      "prompt": "Watering the plants is part of Mum's daily routine.",
+      "promptZh": "為植物澆水是媽媽每天的例行工作。",
+      "starter": "Not",
+      "answer": "Not a day goes by without Mum watering the plants.",
+      "answerZh": "媽媽沒有一天不替植物澆水。",
+      "highlight": "Not a day goes by without Mum watering the plants.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss448-q25",
+      "number": 25,
+      "prompt": "There is no day when I do not miss my grandparents.",
+      "promptZh": "我沒有一天不掛念祖父母。",
+      "starter": "Not",
+      "answer": "Not a day goes by without me missing my grandparents.",
+      "answerZh": "我沒有一天不掛念祖父母。",
+      "highlight": "Not a day goes by without me missing my grandparents.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q26",
+      "number": 26,
+      "prompt": "The children learn something new. This happens every day.",
+      "promptZh": "孩子們學到新東西。這是每天都會發生的事。",
+      "starter": "Not",
+      "answer": "Not a day goes by without the children learning something new.",
+      "answerZh": "孩子們每天都會學到新東西。",
+      "highlight": "Not a day goes by without the children learning something new.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q27",
+      "number": 27,
+      "prompt": "How often does she take a photo of the harbour? Every day.",
+      "promptZh": "她每隔多久拍一張海港的照片？每天都拍。",
+      "starter": "Not",
+      "answer": "Not a day goes by without her taking a photo of the harbour.",
+      "answerZh": "她每天都會拍一張海港的照片。",
+      "highlight": "Not a day goes by without her taking a photo of the harbour.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q28",
+      "number": 28,
+      "prompt": "My neighbour says hello to me every day without fail.",
+      "promptZh": "鄰居每天都跟我打招呼，從不例外。",
+      "starter": "Not",
+      "answer": "Not a day goes by without my neighbour saying hello to me.",
+      "answerZh": "鄰居每天都會跟我打招呼。",
+      "highlight": "Not a day goes by without my neighbour saying hello to me.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q29",
+      "number": 29,
+      "prompt": "Fresh bread is delivered to the shop daily.",
+      "promptZh": "這間店每天都有新鮮麵包送到。",
+      "starter": "Not",
+      "answer": "Not a day goes by without fresh bread being delivered to the shop.",
+      "answerZh": "這間店每天都有新鮮麵包送到。",
+      "highlight": "Not a day goes by without fresh bread being delivered to the shop.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q30",
+      "number": 30,
+      "prompt": "Every day you check the weather on your phone.",
+      "promptZh": "你每天都會用手機查看天氣。",
+      "starter": "Not",
+      "answer": "Not a day goes by without you checking the weather on your phone.",
+      "answerZh": "你每天都會用手機查看天氣。",
+      "highlight": "Not a day goes by without you checking the weather on your phone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q31",
+      "number": 31,
+      "prompt": "Practising the piano together is part of the twins' daily routine.",
+      "promptZh": "一起練琴是這對雙胞胎每天的例行活動。",
+      "starter": "Not",
+      "answer": "Not a day goes by without the twins practising the piano together.",
+      "answerZh": "這對雙胞胎每天都會一起練琴。",
+      "highlight": "Not a day goes by without the twins practising the piano together.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q32",
+      "number": 32,
+      "prompt": "Each day brings a complaint about the noise from upstairs.",
+      "promptZh": "每天都有人投訴樓上傳來的噪音。",
+      "starter": "Not",
+      "answer": "Not a day goes by without a complaint about the noise from upstairs.",
+      "answerZh": "每天都有人投訴樓上傳來的噪音。",
+      "highlight": "Not a day goes by without a complaint about the noise from upstairs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q33",
+      "number": 33,
+      "prompt": "Dad reads the paper every morning.",
+      "promptZh": "爸爸每天早上都會看報紙。",
+      "starter": "Not",
+      "answer": "Not a day goes by without Dad reading the paper in the morning.",
+      "answerZh": "爸爸每天早上都會看報紙。",
+      "highlight": "Not a day goes by without Dad reading the paper in the morning.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q34",
+      "number": 34,
+      "prompt": "There is no day when they do not bring food to the centre.",
+      "promptZh": "他們沒有一天不帶食物到中心。",
+      "starter": "Not",
+      "answer": "Not a day goes by without them bringing food to the centre.",
+      "answerZh": "他們每天都會帶食物到中心。",
+      "highlight": "Not a day goes by without them bringing food to the centre.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q35",
+      "number": 35,
+      "prompt": "How often are the windows cleaned? Every day before opening time.",
+      "promptZh": "每隔多久清潔一次窗戶？每天營業前都會清潔。",
+      "starter": "Not",
+      "answer": "Not a day goes by without the windows being cleaned before opening time.",
+      "answerZh": "每天開門營業前都有人清潔窗戶。",
+      "highlight": "Not a day goes by without the windows being cleaned before opening time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q36",
+      "number": 36,
+      "prompt": "The coach sends us a training tip every day without fail.",
+      "promptZh": "教練天天都會發一個訓練小貼士給我們。",
+      "starter": "Not",
+      "answer": "Not a day goes by without the coach sending us a training tip.",
+      "answerZh": "教練每天都會發一個訓練小貼士給我們。",
+      "highlight": "Not a day goes by without the coach sending us a training tip.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q37",
+      "number": 37,
+      "prompt": "Tourists stop to take pictures of the clock tower. It happens every day.",
+      "promptZh": "遊客停下來拍攝鐘樓。這是每天都會發生的事。",
+      "starter": "Not",
+      "answer": "Not a day goes by without tourists stopping to take pictures of the clock tower.",
+      "answerZh": "每天都有遊客停下來拍攝鐘樓。",
+      "highlight": "Not a day goes by without tourists stopping to take pictures of the clock tower.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss448-q38",
+      "number": 38,
+      "prompt": "Letters are collected from this postbox every day.",
+      "promptZh": "每天都有人來這個郵筒收信。",
+      "starter": "Not",
+      "answer": "Not a day goes by without letters being collected from this postbox.",
+      "answerZh": "每天都有人來這個郵筒收信。",
+      "highlight": "Not a day goes by without letters being collected from this postbox.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q39",
+      "number": 39,
+      "prompt": "Every day I write down a word I have learnt.",
+      "promptZh": "我每天都會寫下一個新學的字。",
+      "starter": "Not",
+      "answer": "Not a day goes by without me writing down a word I have learnt.",
+      "answerZh": "我每天都會寫下一個新學的字。",
+      "highlight": "Not a day goes by without me writing down a word I have learnt.",
+      "acceptedAnswers": [
+        "Not a day goes by without me writing down a word that I have learnt.",
+        "Not a day goes by without me writing down a word which I have learnt."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q40",
+      "number": 40,
+      "prompt": "Each day brings a message asking when the shop will reopen.",
+      "promptZh": "每天都有訊息查詢商店何時重開。",
+      "starter": "Not",
+      "answer": "Not a day goes by without a message asking when the shop will reopen.",
+      "answerZh": "每天都有訊息查詢商店何時重開。",
+      "highlight": "Not a day goes by without a message asking when the shop will reopen.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q41",
+      "number": 41,
+      "prompt": "New pictures are added to the display by the children every day.",
+      "promptZh": "每天都有新圖片由孩子們加到展板上。",
+      "starter": "Not",
+      "answer": "Not a day goes by without new pictures being added to the display by the children.",
+      "answerZh": "孩子們每天都會在展板上加添新圖片。",
+      "highlight": "Not a day goes by without new pictures being added to the display by the children.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q42",
+      "number": 42,
+      "prompt": "Every morning someone leaves food for the cats.",
+      "promptZh": "每天早上都有人留下食物給貓兒。",
+      "starter": "Not",
+      "answer": "Not a day goes by without someone leaving food for the cats in the morning.",
+      "answerZh": "每天早上都有人留下食物給貓兒。",
+      "highlight": "Not a day goes by without someone leaving food for the cats in the morning.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q43",
+      "number": 43,
+      "prompt": "There is no day when we do not talk about the summer we spent in Japan.",
+      "promptZh": "我們沒有一天不談起在日本度過的那個夏天。",
+      "starter": "Not",
+      "answer": "Not a day goes by without us talking about the summer we spent in Japan.",
+      "answerZh": "我們沒有一天不談起在日本度過的那個夏天。",
+      "highlight": "Not a day goes by without us talking about the summer we spent in Japan.",
+      "acceptedAnswers": [
+        "Not a day goes by without us talking about the summer that we spent in Japan.",
+        "Not a day goes by without us talking about the summer which we spent in Japan."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q44",
+      "number": 44,
+      "prompt": "Reading a story to her little boy is part of my sister's daily routine.",
+      "promptZh": "讀故事給年幼的兒子聽，是姐姐每天的例行活動。",
+      "starter": "Not",
+      "answer": "Not a day goes by without my sister reading a story to her little boy.",
+      "answerZh": "姐姐每天都會讀一個故事給年幼的兒子聽。",
+      "highlight": "Not a day goes by without my sister reading a story to her little boy.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q45",
+      "number": 45,
+      "prompt": "How often does he call home to ask how his parents are? He calls every day.",
+      "promptZh": "他每隔多久會打電話回家問候父母？他每天都打。",
+      "starter": "Not",
+      "answer": "Not a day goes by without him calling home to ask how his parents are.",
+      "answerZh": "他每天都會打電話回家問候父母。",
+      "highlight": "Not a day goes by without him calling home to ask how his parents are.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q46",
+      "number": 46,
+      "prompt": "Every day there is a queue outside the bakery before the first loaves are sold.",
+      "promptZh": "每天首批麵包售出前，餅店外都有人排隊。",
+      "starter": "Not",
+      "answer": "Not a day goes by without a queue outside the bakery before the first loaves are sold.",
+      "answerZh": "每天首批麵包售出前，餅店外都有人排隊。",
+      "highlight": "Not a day goes by without a queue outside the bakery before the first loaves are sold.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q47",
+      "number": 47,
+      "prompt": "The girls take turns to look after their rabbit every day without fail.",
+      "promptZh": "女孩們每天都會輪流照顧兔子，從不例外。",
+      "starter": "Not",
+      "answer": "Not a day goes by without the girls taking turns to look after their rabbit.",
+      "answerZh": "女孩們每天都會輪流照顧她們的兔子。",
+      "highlight": "Not a day goes by without the girls taking turns to look after their rabbit.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q48",
+      "number": 48,
+      "prompt": "Every day a resident asks when the lift will be fixed.",
+      "promptZh": "每天都有住戶查詢升降機何時修好。",
+      "starter": "Not",
+      "answer": "Not a day goes by without a resident asking when the lift will be fixed.",
+      "answerZh": "每天都有住戶查詢升降機何時修好。",
+      "highlight": "Not a day goes by without a resident asking when the lift will be fixed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q49",
+      "number": 49,
+      "prompt": "The list of available rooms is checked by the manager every day.",
+      "promptZh": "可供使用的房間清單每天都由經理核對。",
+      "starter": "Not",
+      "answer": "Not a day goes by without the list of available rooms being checked by the manager.",
+      "answerZh": "經理每天都會核對可供使用的房間清單。",
+      "highlight": "Not a day goes by without the list of available rooms being checked by the manager.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss448-q50",
+      "number": 50,
+      "prompt": "There is no day when I do not remember what my father taught me about kindness.",
+      "promptZh": "我沒有一天不想起爸爸教我要待人和善的道理。",
+      "starter": "Not",
+      "answer": "Not a day goes by without me remembering what my father taught me about kindness.",
+      "answerZh": "我沒有一天不想起爸爸教我要待人和善的道理。",
+      "highlight": "Not a day goes by without me remembering what my father taught me about kindness.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Not a day goes by without + noun phrase.",
+  "example": "Not a day goes by without someone reporting the same problem.",
+  "exampleZh": "每天都有人反映同一個問題。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss448.pdf",
+    "briefPage": 103,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "8ebf2533efc083e40f67e55a176cfc112138e9f8e3bb0641716b354c52e7b61e",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss448.f911154986ea8477d45b748a2445ec03.bin",
+    "bytes": 3052608,
+    "sha256": "f911154986ea8477d45b748a2445ec033874960b3744c0931024fda32862be72",
+    "ranges": {
+      "ss448-example-01": [
+        0,
+        33984,
+        "d17bf026c598db9b049a2ce3df09a832a8dab6677466f717fa2a2583353d46d4"
+      ],
+      "ss448-example-02": [
+        33984,
+        28416,
+        "1dc3f5193e8357172fa3899260231e087aaf2608a458a67c377e444ec401fd4e"
+      ],
+      "ss448-q01:prompt": [
+        62400,
+        19392,
+        "e43d30d4bf81ddf061322f91cda1fbfc8b45d497b67b45760c5b75d67c6386eb"
+      ],
+      "ss448-q01:answer": [
+        81792,
+        21888,
+        "a4b29ed0ae004e7b8363e045bc10f0328666e83cf42f028f6b3ec4ac6331bb8c"
+      ],
+      "ss448-q02:prompt": [
+        103680,
+        19008,
+        "78bd7d93a1a5caa2b73c1ab63b299c6e5a7ff3e0d67d27fec7d6b83475bbf767"
+      ],
+      "ss448-q02:answer": [
+        122688,
+        25728,
+        "f76204d7afa9ce4521a214b0dfceb352524e2ba8d2c15d35cb7e4c85e5706b30"
+      ],
+      "ss448-q03:prompt": [
+        148416,
+        18240,
+        "02d7f003043acd467f002466439881c408574b8953e5939b1af14b7cbe27c9fc"
+      ],
+      "ss448-q03:answer": [
+        166656,
+        27072,
+        "6a26ad6be9063cbf227c6c21141ef4a05296a2d576ef9896c2e3b86e2343c016"
+      ],
+      "ss448-q04:prompt": [
+        193728,
+        20352,
+        "4b744b8da051902f640639fa4da6fb13ccb5af9bd06fdcf449b5db5a07f29a9b"
+      ],
+      "ss448-q04:answer": [
+        214080,
+        22656,
+        "4eff097bebbd89e845575ee3208cb82d7293e9b566d17f67f1fc0b134af8d013"
+      ],
+      "ss448-q05:prompt": [
+        236736,
+        18048,
+        "15f025a6f463363b5647e3020e483b02634568b871136cc9f9add32d5be20710"
+      ],
+      "ss448-q05:answer": [
+        254784,
+        23616,
+        "62d5b8ac53e7d2109f7c0e71c4f5a6a303920b4f7b31b496a0a72d06008242a8"
+      ],
+      "ss448-q06:prompt": [
+        278400,
+        25920,
+        "62c06bd96f8360149d32b089568b5d3ec4f95d558e4aadd5be9a8e5d63e49f71"
+      ],
+      "ss448-q06:answer": [
+        304320,
+        27456,
+        "d714d356d4545d89c097208beef300f7a531a0f1e7ef67ca9d3dfe37744389b1"
+      ],
+      "ss448-q07:prompt": [
+        331776,
+        19776,
+        "2ec785a0405c81047435c773093f619a665c577941c1fd29fbca56122962f160"
+      ],
+      "ss448-q07:answer": [
+        351552,
+        23616,
+        "c50869745820dbd0c79dfa563774c8465cd456e322f3ce0882112c1e0c77c3f6"
+      ],
+      "ss448-q08:prompt": [
+        375168,
+        20928,
+        "99a54dc303a263647b9c0292cf396594af04ede64d3c6b405ec3e0c800aa1e3d"
+      ],
+      "ss448-q08:answer": [
+        396096,
+        23232,
+        "44390769df16d9c84278ff4255ea29c8c7654dcf613b588f9741cceb0e415794"
+      ],
+      "ss448-q09:prompt": [
+        419328,
+        24192,
+        "2256867c248c0595a31cf25fd49dbf9e13fc2f4a85dd134f725d547b884b02b6"
+      ],
+      "ss448-q09:answer": [
+        443520,
+        31296,
+        "f9653d61001707c94c644b2d2bcf704c784212c62e2b9e83beb5e2214c8d9f75"
+      ],
+      "ss448-q10:prompt": [
+        474816,
+        23616,
+        "6580b03c1eef20e00b12e88adb163a201fb71f6ed1d79a70267b5e59567837dd"
+      ],
+      "ss448-q10:answer": [
+        498432,
+        24384,
+        "303ba544e453016026539bb184dfbc9818c615228dbf29df5f35adfdb0e7a7f9"
+      ],
+      "ss448-q11:prompt": [
+        522816,
+        22272,
+        "4ae6eef0ff8e1fe7f89a3f6663b1e4fc0132e7f8775df7abce4fbb6c35847e31"
+      ],
+      "ss448-q11:answer": [
+        545088,
+        24384,
+        "72500ff80e030ae02d9580613d4c650d1f65365379bc7246be27f87439f89b80"
+      ],
+      "ss448-q12:prompt": [
+        569472,
+        22080,
+        "cf4749ddbb56307f201e97dc7c175407a03df98139c2b2a045612d2ab0d33acc"
+      ],
+      "ss448-q12:answer": [
+        591552,
+        24384,
+        "4a6fff655e7e188fc60f656b91eea58d2c0420813c57b01f4587d985843e0fc3"
+      ],
+      "ss448-q13:prompt": [
+        615936,
+        21888,
+        "5d0474ea4eba8efc858fda7ace8e0d03881d7310b4349a469be22e60adbfaa53"
+      ],
+      "ss448-q13:answer": [
+        637824,
+        28416,
+        "469092e68291e9dcc48b16454bb708b8e387bc417a73f99a2f7c0aacf33c8282"
+      ],
+      "ss448-q14:prompt": [
+        666240,
+        28224,
+        "74baadb10a5481cadba212de92c6d8250f08bbe305a0fac939a173ec00ef6a8f"
+      ],
+      "ss448-q14:answer": [
+        694464,
+        26688,
+        "cfab58487f7084f9337f4dd1aa05cb0b1a85efb08faaba61153b94bcc6c9b4e2"
+      ],
+      "ss448-q15:prompt": [
+        721152,
+        24384,
+        "1d4eb6ff0df48d6947667318c7ffa8b8729955b9f00fb6e8a0f7842348e09b06"
+      ],
+      "ss448-q15:answer": [
+        745536,
+        25536,
+        "dfce3cf5448aa12cb7058b5dc03bb8dca0861b59006a29e722c83c23f46797e8"
+      ],
+      "ss448-q16:prompt": [
+        771072,
+        30144,
+        "f83ebea4e79ca33701bfe48321753472fc44f48a9f71aca8134e34f6787b0a30"
+      ],
+      "ss448-q16:answer": [
+        801216,
+        26880,
+        "ca02d338fbd824d74ce3f87f41717ef9e45907fb779d5b4e32aa9511b534e796"
+      ],
+      "ss448-q17:prompt": [
+        828096,
+        25152,
+        "ae702f98b17b6b8cb24042f8407429dce1a5bded16fb948344e65d12c088705d"
+      ],
+      "ss448-q17:answer": [
+        853248,
+        27648,
+        "376a00b567809e3bb7f6997f4a9cdfb9209af1d31a7f76f0bacce50c887c2ce8"
+      ],
+      "ss448-q18:prompt": [
+        880896,
+        24384,
+        "fccf6d527c7965deff6a6017e9f5184a2f2cf4270f8e55f2741d6c8ec0c71a04"
+      ],
+      "ss448-q18:answer": [
+        905280,
+        29952,
+        "428a8a3973fe39095641be14f22efb11ce8ffb3a0d0b1212d2f6c22d26a85e9c"
+      ],
+      "ss448-q19:prompt": [
+        935232,
+        26112,
+        "74620efbc6caa8067cd33b12a3170ba718c336298581be93885abd176bf4f16d"
+      ],
+      "ss448-q19:answer": [
+        961344,
+        28032,
+        "8d46d4024559856c13c089625a64bc17e7148146eb8853eac0534858403c3340"
+      ],
+      "ss448-q20:prompt": [
+        989376,
+        24384,
+        "3cea7fddfbd45a78013e72aeaf776c23a77273a675e3dc3527251e38b7f65a13"
+      ],
+      "ss448-q20:answer": [
+        1013760,
+        30528,
+        "e2ad5117bd94a89a62b272cf804687411aad51cda70b616554ac848e7e0e2008"
+      ],
+      "ss448-q21:prompt": [
+        1044288,
+        21888,
+        "305439395d354099306357bd1ad3574db696ad2160b2ef7ed3ee8f278224c544"
+      ],
+      "ss448-q21:answer": [
+        1066176,
+        33024,
+        "95b60be2ea990d3a97e7878493b5180af3f95a21671112f2bfa95bb91eb237e4"
+      ],
+      "ss448-q22:prompt": [
+        1099200,
+        22080,
+        "87c0bb2f2805976850b0ae32d43ecaa1d7251c234647c5069b125e37ff9772f4"
+      ],
+      "ss448-q22:answer": [
+        1121280,
+        28032,
+        "ab2b8c84f4b361c4a9125c92bc853ea715e6c76127801e4d2390d7fc8f608908"
+      ],
+      "ss448-q23:prompt": [
+        1149312,
+        25920,
+        "fbabc5cc4349fd16ff06451f9052dde887adab6655e90a9b994f2b85494c9b30"
+      ],
+      "ss448-q23:answer": [
+        1175232,
+        29568,
+        "8cdef9ec4be55f1906a03bd69308678912bbfcc120b3ebcafa1822f7ddd9cae3"
+      ],
+      "ss448-q24:prompt": [
+        1204800,
+        29952,
+        "e9d288613d5d15f5461be6aee94ddbe7f20cd37d8d789358ede0b516e20a796f"
+      ],
+      "ss448-q24:answer": [
+        1234752,
+        29376,
+        "c621c904981f8e2f4fc57d9c24e8fd1fe74c9e420c149117e0cbabf48dee747a"
+      ],
+      "ss448-q25:prompt": [
+        1264128,
+        28224,
+        "585d79cbc39c75d638911bc3f0bba2d065f49d14889a1a90bc9a1fd0636b6a40"
+      ],
+      "ss448-q25:answer": [
+        1292352,
+        30720,
+        "39f3c1731bab8a3c7008d64a7c6d9902c6fc27761927e69a451c546495393682"
+      ],
+      "ss448-q26:prompt": [
+        1323072,
+        32256,
+        "a4c0428d6d364ff1bc34504c88d2e285c638c6e65769d0e0ec684a64ad2ee74f"
+      ],
+      "ss448-q26:answer": [
+        1355328,
+        32064,
+        "f8c6d58412b4ceeb02f22076c8e14c7be3c2c8481abb530f8ba761432032d50d"
+      ],
+      "ss448-q27:prompt": [
+        1387392,
+        32256,
+        "daafc1f420ac7e6092164ee85127ebf478dafe711cc618c5fbe3758c4194a2bc"
+      ],
+      "ss448-q27:answer": [
+        1419648,
+        33216,
+        "8663ac10b3a927ef0b45cbe7b59dc15d5a7f014314717a5be9cc362ea3df3769"
+      ],
+      "ss448-q28:prompt": [
+        1452864,
+        28800,
+        "d9d46eea5ea4b3a72cff12230184a7182784c8007d79280ef7f17c34f5e35abd"
+      ],
+      "ss448-q28:answer": [
+        1481664,
+        32256,
+        "c95b43ed9ee1e075a955155d47f1ac67c0620fd9f4b9619dba0e6091524cac51"
+      ],
+      "ss448-q29:prompt": [
+        1513920,
+        24960,
+        "297288c5ee548c5e526a066c28def27c18b39722f38b6f0093e848d9ac8c7e3b"
+      ],
+      "ss448-q29:answer": [
+        1538880,
+        33600,
+        "e1d2e90e42b80707ac32ec33619a5ce0cb0cef2bf71b61d4099799c8917aa49d"
+      ],
+      "ss448-q30:prompt": [
+        1572480,
+        23424,
+        "b08181a2e2ce497919b1720ea7021875bc522ffe7be5544c22c212f1c474cbdf"
+      ],
+      "ss448-q30:answer": [
+        1595904,
+        31680,
+        "4c707c6b2f2b367371145b0289d2900728e4fc7506e8b6d11efdda2be74ee3c7"
+      ],
+      "ss448-q31:prompt": [
+        1627584,
+        35712,
+        "0e9ba32ec6add3296c0a3d1587c002fc377cfe1a55d156507150b904c2ce4593"
+      ],
+      "ss448-q31:answer": [
+        1663296,
+        35520,
+        "ca3b410405fe7268e8947b5507cfa80bc4ae7c8087cb35cc5ce78b594490af3c"
+      ],
+      "ss448-q32:prompt": [
+        1698816,
+        31296,
+        "54ecaff45806d0805c2cb028b475a106eba3e96796db97e81893bc142824feb1"
+      ],
+      "ss448-q32:answer": [
+        1730112,
+        36288,
+        "808dd7d210cf24e39e57e25a8039c3f4973237f8ddce6ee098b1148afe94954e"
+      ],
+      "ss448-q33:prompt": [
+        1766400,
+        23040,
+        "4bfd7a787a459090612351d556c53258c697ad53b09b01083e814721cc5b6f10"
+      ],
+      "ss448-q33:answer": [
+        1789440,
+        33984,
+        "c63e3782ca71bdd35e88d07d6f772ca1ba2cfb55869e6d4a1f4ef7fe988b221f"
+      ],
+      "ss448-q34:prompt": [
+        1823424,
+        28224,
+        "eccd07a4d23773c0c74e0612cddca008d97335d98d234f0cb888da0f1ad5bce3"
+      ],
+      "ss448-q34:answer": [
+        1851648,
+        32256,
+        "98dd9ccb971651fe7f265ecb8f2bfb62de02610c8220b16483c760a4ee86e375"
+      ],
+      "ss448-q35:prompt": [
+        1883904,
+        36672,
+        "f4fc6232709ea5ea1327bc03213b92b9f200a9a16c483804e8cb5fb832958988"
+      ],
+      "ss448-q35:answer": [
+        1920576,
+        38976,
+        "6a8dcdc55594bd071e51db77bab3bad2386aaec5c8222214c446e80a898e092b"
+      ],
+      "ss448-q36:prompt": [
+        1959552,
+        31488,
+        "1ad82fca66d093938d08f1ce61f19c105a94d067f3a8b7965c01357aad93ddf8"
+      ],
+      "ss448-q36:answer": [
+        1991040,
+        32448,
+        "588dca08caec6f78d06f01c168eeec565f67afafe99ffa18ae416e41d4ef4347"
+      ],
+      "ss448-q37:prompt": [
+        2023488,
+        39936,
+        "f52af2357a15693cc5f2da37b5617d33a9927a87eb29973a1b555982681b460b"
+      ],
+      "ss448-q37:answer": [
+        2063424,
+        40896,
+        "3a9f4a70d20b9abd0f568847f7755d00d5646cc5a057d160ea5c275042e8b18a"
+      ],
+      "ss448-q38:prompt": [
+        2104320,
+        28224,
+        "c677dce1320635a631fdcb560110a0ad9a480f08dc217f64602a30f3d0324d54"
+      ],
+      "ss448-q38:answer": [
+        2132544,
+        38016,
+        "e907b373d0ddbf6e0d73c94a3ff29525f35ba3ab7caef978447457ce7ab4f5b3"
+      ],
+      "ss448-q39:prompt": [
+        2170560,
+        25536,
+        "f4e12451efee529d308ca6add3f8e629b4dff0de023ca01d8d1cc6273b5aab8e"
+      ],
+      "ss448-q39:answer": [
+        2196096,
+        34944,
+        "ad1015998ece3be2433d1755148e52752f977e2a52d5de52bb6cbea5087495fd"
+      ],
+      "ss448-q40:prompt": [
+        2231040,
+        32064,
+        "d7b37f343f5153df36a3acd42ab7c2292221156718735f6a62e7ad2ca2a332eb"
+      ],
+      "ss448-q40:answer": [
+        2263104,
+        36864,
+        "6483e04181ee8ccaf03d5b548aa0874928c8a615143a48ec43ba0dab261bf6b3"
+      ],
+      "ss448-q41:prompt": [
+        2299968,
+        33024,
+        "84c662d597c406955dd341e0f1a260eebc5756cb7ed9d599118710b6dc83f901"
+      ],
+      "ss448-q41:answer": [
+        2332992,
+        41280,
+        "a410e604b489315481b254e62eea69bf8c5336fe9eb0300cc27d59041c7d2260"
+      ],
+      "ss448-q42:prompt": [
+        2374272,
+        25344,
+        "98db7fa2bcfb19bdbac49d62bac14c5bbde3e5fdea5568d57071ebf918eb2e17"
+      ],
+      "ss448-q42:answer": [
+        2399616,
+        38016,
+        "7e9177243459d0d63c9c803b259f44a5b609891ec5b3ebf81d5a318555ff42dd"
+      ],
+      "ss448-q43:prompt": [
+        2437632,
+        34368,
+        "63fdd1b28c169399984f2c8953abe3aa6f0a7c6ede8d956a4874bb68d0b1d710"
+      ],
+      "ss448-q43:answer": [
+        2472000,
+        38016,
+        "a89a12e247b83f842b3daae1d096573ad67c1cba85d0e3e28d8eb38e8e648b24"
+      ],
+      "ss448-q44:prompt": [
+        2510016,
+        39360,
+        "459d4f4142e9c3d098d7f4eba9fe3c52e009aaf486b731017f1fe46158075a98"
+      ],
+      "ss448-q44:answer": [
+        2549376,
+        39552,
+        "8e0d5c782021756b9552c8e83eef24517c875d785a851faec78ce61eee97947c"
+      ],
+      "ss448-q45:prompt": [
+        2588928,
+        40512,
+        "7341bfeec7b648837fbbab6c81811ee9a83d84c6da1bc81c349795367d0bbb1d"
+      ],
+      "ss448-q45:answer": [
+        2629440,
+        38016,
+        "f4343755a70120a3981ff3e1108d717c9a6b6df212a99c37bad0379c206c9662"
+      ],
+      "ss448-q46:prompt": [
+        2667456,
+        39552,
+        "e04c635f7d30d8f12429a3a1b994bef7caf3c757581144180f01d4114a2f670d"
+      ],
+      "ss448-q46:answer": [
+        2707008,
+        44928,
+        "7a80cfa619688d43b542bdd680acd2e5f53c68e5049b1dcc87eab1df9cac3eaf"
+      ],
+      "ss448-q47:prompt": [
+        2751936,
+        36480,
+        "ceb4d20860f7d44b31da999fe03665d90b9a185f666a45194565372debf4f839"
+      ],
+      "ss448-q47:answer": [
+        2788416,
+        39936,
+        "aa8c9281ec9988821d10f2a6da705a2f202d514a073165439b07f1e2187f9d3d"
+      ],
+      "ss448-q48:prompt": [
+        2828352,
+        30528,
+        "6af2799848ec2c70472ef2926cce52a00759a90d7dad9ebd29cbfc63f22035e1"
+      ],
+      "ss448-q48:answer": [
+        2858880,
+        38400,
+        "9f5efa5fd3c5a4be2004c2bfb754915877d5088164eaf2d88bb383e8071084e3"
+      ],
+      "ss448-q49:prompt": [
+        2897280,
+        33984,
+        "49ee1a3bfdd12911f009c8057ba03d2eca90ab8cf371e5965b39632fed19241b"
+      ],
+      "ss448-q49:answer": [
+        2931264,
+        41280,
+        "caf95259f699570a15da0abe38f70249b5d4b6c44df33ad0faf135dd48f5c406"
+      ],
+      "ss448-q50:prompt": [
+        2972544,
+        37632,
+        "3c2872959207291f2324047ecc68b587a97935bb47dc62608a3966a49b94176a"
+      ],
+      "ss448-q50:answer": [
+        3010176,
+        42432,
+        "7f2858faf2e52f33122c3e4713a31c134783d6c6f41d4a9feac9e609c41c77af"
+      ]
+    }
+  }
+}

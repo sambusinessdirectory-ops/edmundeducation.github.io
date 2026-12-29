@@ -1,0 +1,1756 @@
+{
+  "id": "ss471",
+  "order": 471,
+  "slug": "cuts-both-ways",
+  "title": "「cuts both ways」表示同一件事有利也有弊",
+  "titleZh": "「cuts both ways」表示同一件事有利也有弊",
+  "titleEn": "Using “cuts both ways” to weigh the benefits and drawbacks of one thing",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss471-formula-01",
+      "formula": "Subject + cuts / cut + both ways. It / They + verb phrase (benefit) + but + verb phrase (drawback).",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    },
+    {
+      "id": "ss471-formula-02",
+      "formula": "Subject + can cut both ways. It / They + can + verb phrase + but + can also + verb phrase.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss471-example-01",
+      "en": "Public attention can cut both ways. It can create opportunities but can also increase criticism.",
+      "zh": "公眾關注可能有利也有弊。它可以帶來機會，但也可能招來更多批評。",
+      "highlight": "Public attention can cut both ways."
+    },
+    {
+      "id": "ss471-example-02",
+      "en": "The new route cuts both ways. It saves time but costs more.",
+      "zh": "新路線有利也有弊。它節省時間，但車費較高。",
+      "highlight": "The new route cuts both ways."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss471-benefit-01",
+      "zh": "討論同一個決定時，先指出有利有弊，聽者就知道要留意兩方面。第二個例句讓乘客考慮省下的時間是否值得多付車費。",
+      "en": "Announce that a decision has two sides so listeners know to look for both. The second example invites passengers to weigh time saved against the extra fare.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss471-benefit-02",
+      "zh": "說「Public attention can create opportunities.」只提到好處。補上可能招來的批評，便能讓讀者明白你對吸引公眾注意仍有保留的原因。",
+      "en": "“Public attention can create opportunities” describes a benefit. Mentioning the risk of criticism as well helps readers understand your reservations about seeking attention.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss471-benefit-03",
+      "zh": "這個句型也能指出同一點如何支持不同人的看法。例如新規定方便買家退貨，賣家卻要多做工夫，雙方的意見便都有理據。",
+      "en": "Show how one point can support different positions. A rule that makes returns easy for buyers but creates extra work for sellers gives each side a reason for its view.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss471-rule-01",
+      "zh": "先找出帶來兩種相反影響的事物，用它作主語。單數用「cuts both ways」，複數用「cut both ways」。動名詞詞組如「working from home」也當作單數。",
+      "en": "Identify what produces the two contrasting effects and use it as the subject. Use “cuts both ways” for a singular subject and “cut both ways” for a plural subject. An activity such as “working from home” counts as singular.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss471-rule-02",
+      "zh": "過去式和原形一樣，都寫作 cut。原句若說兩個結果都有可能發生，第一句用「can cut both ways」等相應形式，再在第二句保留 can 等情態動詞。",
+      "en": "The past tense has the same spelling as the base form, “cut”. Where both outcomes are possible, use a matching form such as “can cut both ways” and keep the modal in the explanation.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss471-rule-03",
+      "zh": "第二句用 It 或 They 指回第一句的主語，先說好處，再用 but 接上壞處。兩部分主語相同，第二部分可省略主語。",
+      "en": "Start the second sentence with “It” or “They” referring back to the subject. Give the benefit first, then use “but” for the drawback. When both parts have the same subject, omit it in the second part.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss471-rule-04",
+      "zh": "原句有時先說壞處，再用 although 或 despite 引出好處。改寫時調換次序。若 despite 後用動名詞，記得改回配合主語和時態的動詞。",
+      "en": "Sometimes the drawback comes first and “although” or “despite” introduces the benefit. Change the order. After “despite”, change an “-ing” form back to a verb matching the subject and tense.",
+      "examples": [
+        "The rail pass costs a lot despite saving time.",
+        "The rail pass cuts both ways. It saves time but costs a lot."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss471-rule-05",
+      "zh": "若原句從受影響的人入手，例如「Fans are excited by the rivalry.」，可改以事物作主語，寫成「It excites fans.」。保留原來受惠和受損的人。",
+      "en": "If the source starts with the people affected, as in “Fans are excited by the rivalry”, make the thing the subject and write “It excites fans.” Keep track of who gains and who loses.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss471-rule-06",
+      "zh": "注意「Respect works both ways.」表示雙方都要尊重對方。本課的「cuts both ways」指出同一事物帶來兩種相反的影響，受影響的可以是同一人。",
+      "en": "“Respect works both ways” concerns a duty on both sides. In this lesson, “cuts both ways” points to opposite effects of one thing. Even a single person can experience both.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用適當形式的「cut both ways」寫第一句。第二句用 It 或 They 開首，先說好處，再用 but 接上壞處，不重複主語。",
+      "保留原意、時間、程度和受影響的人。若兩種影響都只屬可能，在第一句和第二句的兩部分保留相應的情態動詞，第二個情態動詞後加 also。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Use the correct form of “cut both ways” in your first sentence. Begin the second with “It” or “They”, give the benefit and add the drawback with “but”, without repeating the subject.",
+      "Keep the meaning, timing, degree and people affected. For two possible effects, retain the modal in the first sentence and both parts of the second. Add “also” after the second modal in the explanation.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss471-q01",
+      "number": 1,
+      "prompt": "Speed saves time, but it increases risk.",
+      "promptZh": "速度快能節省時間，但也增加了風險。",
+      "starter": "Speed",
+      "answer": "Speed cuts both ways. It saves time but increases risk.",
+      "answerZh": "速度快有利也有弊。能節省時間，但增加了風險。",
+      "highlight": "Speed cuts both ways. It saves time but increases risk.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q02",
+      "number": 2,
+      "prompt": "Rain helps crops. It also floods paths.",
+      "promptZh": "雨水有助農作物生長。不過，它也會淹沒小徑。",
+      "starter": "Rain",
+      "answer": "Rain cuts both ways. It helps crops but floods paths.",
+      "answerZh": "下雨有利也有弊。有助農作物生長，但會淹沒小徑。",
+      "highlight": "Rain cuts both ways. It helps crops but floods paths.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q03",
+      "number": 3,
+      "prompt": "Although the sale saves money, it draws crowds.",
+      "promptZh": "雖然減價活動讓人省錢，卻也招來人潮。",
+      "starter": "The",
+      "answer": "The sale cuts both ways. It saves money but draws crowds.",
+      "answerZh": "減價活動有利也有弊。它讓人省錢，但也招來人潮。",
+      "highlight": "The sale cuts both ways. It saves money but draws crowds.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q04",
+      "number": 4,
+      "prompt": "Taking the bus costs less, but it takes longer.",
+      "promptZh": "乘巴士車費較低，但需時較長。",
+      "starter": "Taking",
+      "answer": "Taking the bus cuts both ways. It costs less but takes longer.",
+      "answerZh": "乘巴士有利也有弊。車費較低，但需時較長。",
+      "highlight": "Taking the bus cuts both ways. It costs less but takes longer.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q05",
+      "number": 5,
+      "prompt": "Does sunshine warm us? Yes, but it hurts our eyes.",
+      "promptZh": "陽光令我們感到暖和嗎？是的，但也令眼睛不適。",
+      "starter": "Sunshine",
+      "answer": "Sunshine cuts both ways. It warms us but hurts our eyes.",
+      "answerZh": "陽光有利也有弊。讓我們感到暖和，但令眼睛不適。",
+      "highlight": "Sunshine cuts both ways. It warms us but hurts our eyes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q06",
+      "number": 6,
+      "prompt": "Using the lamp keeps me awake despite helping me read.",
+      "promptZh": "用這盞燈雖然方便我看書，卻令我睡不着。",
+      "starter": "Using",
+      "answer": "Using the lamp cuts both ways. It helps me read but keeps me awake.",
+      "answerZh": "用這盞燈有利也有弊。方便我看書，但令我睡不着。",
+      "highlight": "Using the lamp cuts both ways. It helps me read but keeps me awake.",
+      "acceptedAnswers": [
+        "Using the lamp cuts both ways. It helps me to read but keeps me awake."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q07",
+      "number": 7,
+      "prompt": "Snow attracts tourists. However, it blocks roads.",
+      "promptZh": "下雪吸引遊客。可是也會堵塞道路。",
+      "starter": "Snow",
+      "answer": "Snow cuts both ways. It attracts tourists but blocks roads.",
+      "answerZh": "下雪有利也有弊。吸引遊客，但會堵塞道路。",
+      "highlight": "Snow cuts both ways. It attracts tourists but blocks roads.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q08",
+      "number": 8,
+      "prompt": "One advantage of having a bigger desk is that it gives me more room to work. The drawback is that it takes up more space.",
+      "promptZh": "有一張較大的書桌，優點是有更多桌面空間工作。缺點是佔用更多地方。",
+      "starter": "Having",
+      "answer": "Having a bigger desk cuts both ways. It gives me more room to work but takes up more space.",
+      "answerZh": "有一張較大的書桌有利也有弊。我有更多桌面空間工作，但書桌佔用更多地方。",
+      "highlight": "Having a bigger desk cuts both ways. It gives me more room to work but takes up more space.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q09",
+      "number": 9,
+      "prompt": "Competition motivates us, yet it creates stress.",
+      "promptZh": "競爭能激勵我們，卻也帶來壓力。",
+      "starter": "Competition",
+      "answer": "Competition cuts both ways. It motivates us but creates stress.",
+      "answerZh": "競爭有利也有弊。能激勵我們，但也帶來壓力。",
+      "highlight": "Competition cuts both ways. It motivates us but creates stress.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q10",
+      "number": 10,
+      "prompt": "The extra lesson tires me although it helps me.",
+      "promptZh": "額外的課堂令我疲倦，儘管它對我有幫助。",
+      "starter": "The",
+      "answer": "The extra lesson cuts both ways. It helps me but tires me.",
+      "answerZh": "額外的課堂有利也有弊。對我有幫助，但令我疲倦。",
+      "highlight": "The extra lesson cuts both ways. It helps me but tires me.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q11",
+      "number": 11,
+      "prompt": "Buyers are helped by the rule, but sellers are hurt by it.",
+      "promptZh": "這項規則令買家受惠，卻令賣家受損。",
+      "starter": "The",
+      "answer": "The rule cuts both ways. It helps buyers but hurts sellers.",
+      "answerZh": "這項規則有利也有弊。對買家有利，但對賣家不利。",
+      "highlight": "The rule cuts both ways. It helps buyers but hurts sellers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q12",
+      "number": 12,
+      "prompt": "Although longer days allow more play, they delay bedtime.",
+      "promptZh": "雖然日照時間延長讓人有更多時間玩耍，卻推遲了睡覺時間。",
+      "starter": "Longer",
+      "answer": "Longer days cut both ways. They allow more play but delay bedtime.",
+      "answerZh": "日照時間延長有利也有弊。讓人有更多時間玩耍，但推遲了睡覺時間。",
+      "highlight": "Longer days cut both ways. They allow more play but delay bedtime.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q13",
+      "number": 13,
+      "prompt": "The changes saved time. At the same time, they caused mistakes.",
+      "promptZh": "這些改動節省了時間。同時也引致錯誤。",
+      "starter": "The",
+      "answer": "The changes cut both ways. They saved time but caused mistakes.",
+      "answerZh": "這些改動有利也有弊。節省了時間，但引致錯誤。",
+      "highlight": "The changes cut both ways. They saved time but caused mistakes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss471-q14",
+      "number": 14,
+      "prompt": "Owning a car costs me money despite saving me time.",
+      "promptZh": "雖然有車令我省時，但養車也要花錢。",
+      "starter": "Owning",
+      "answer": "Owning a car cuts both ways. It saves me time but costs me money.",
+      "answerZh": "有車有利也有弊。令我省時，但也要花錢。",
+      "highlight": "Owning a car cuts both ways. It saves me time but costs me money.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q15",
+      "number": 15,
+      "prompt": "Did the new job pay more? Yes, but it meant longer hours.",
+      "promptZh": "新工作薪酬較高嗎？是的，但工時較長。",
+      "starter": "The",
+      "answer": "The new job cut both ways. It paid more but meant longer hours.",
+      "answerZh": "新工作有利也有弊。薪酬較高，但工時較長。",
+      "highlight": "The new job cut both ways. It paid more but meant longer hours.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q16",
+      "number": 16,
+      "prompt": "One advantage of criticism is that it can help. The drawback is that it can also hurt.",
+      "promptZh": "批評的好處是可能幫到人。壞處是也可能傷人。",
+      "starter": "Criticism",
+      "answer": "Criticism can cut both ways. It can help but can also hurt.",
+      "answerZh": "批評可能有利也有弊。可能有幫助，但也可能傷人。",
+      "highlight": "Criticism can cut both ways. It can help but can also hurt.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q17",
+      "number": 17,
+      "prompt": "Shortcuts can save time, but they can also cause errors.",
+      "promptZh": "走捷徑可以節省時間，但也可能引致錯誤。",
+      "starter": "Shortcuts",
+      "answer": "Shortcuts can cut both ways. They can save time but can also cause errors.",
+      "answerZh": "走捷徑可能有利也有弊。可以節省時間，但也可能引致錯誤。",
+      "highlight": "Shortcuts can cut both ways. They can save time but can also cause errors.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q18",
+      "number": 18,
+      "prompt": "Our move increased travel costs even though it reduced the rent.",
+      "promptZh": "這次搬家增加了交通費，雖然租金下降了。",
+      "starter": "Our",
+      "answer": "Our move cut both ways. It reduced the rent but increased travel costs.",
+      "answerZh": "這次搬家有利也有弊。令租金下降，但增加了交通費。",
+      "highlight": "Our move cut both ways. It reduced the rent but increased travel costs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q19",
+      "number": 19,
+      "prompt": "I am woken on time by the alarm, but the baby is disturbed by it.",
+      "promptZh": "鬧鐘準時叫醒我，卻也打擾了嬰兒。",
+      "starter": "The",
+      "answer": "The alarm cuts both ways. It wakes me on time but disturbs the baby.",
+      "answerZh": "鬧鐘有利也有弊。準時叫醒我，但也會打擾嬰兒。",
+      "highlight": "The alarm cuts both ways. It wakes me on time but disturbs the baby.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q20",
+      "number": 20,
+      "prompt": "Although working alone helps me focus, it leaves me lonely.",
+      "promptZh": "雖然獨自工作有助我集中精神，卻令我感到孤單。",
+      "starter": "Working",
+      "answer": "Working alone cuts both ways. It helps me focus but leaves me lonely.",
+      "answerZh": "獨自工作有利也有弊。有助我集中精神，但令我感到孤單。",
+      "highlight": "Working alone cuts both ways. It helps me focus but leaves me lonely.",
+      "acceptedAnswers": [
+        "Working alone cuts both ways. It helps me to focus but leaves me lonely."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q21",
+      "number": 21,
+      "prompt": "Open windows let in fresh air. Unfortunately, they let in noise too.",
+      "promptZh": "開着窗戶能讓新鮮空氣流入。可惜也讓噪音傳進來。",
+      "starter": "Open",
+      "answer": "Open windows cut both ways. They let in fresh air but let in noise too.",
+      "answerZh": "開着窗戶有利也有弊。能讓新鮮空氣流入，但也讓噪音傳進來。",
+      "highlight": "Open windows cut both ways. They let in fresh air but let in noise too.",
+      "acceptedAnswers": [
+        "Open windows cut both ways. They let in fresh air but let in noise.",
+        "Open windows cut both ways. They let in fresh air but also let in noise."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q22",
+      "number": 22,
+      "prompt": "The upside of fame is that it can bring work. The downside is that it can also attract unwanted attention.",
+      "promptZh": "成名的好處是可能帶來工作機會。壞處是也可能引來不必要的關注。",
+      "starter": "Fame",
+      "answer": "Fame can cut both ways. It can bring work but can also attract unwanted attention.",
+      "answerZh": "成名可能有利也有弊。可能帶來工作機會，但也可能引來不必要的關注。",
+      "highlight": "Fame can cut both ways. It can bring work but can also attract unwanted attention.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q23",
+      "number": 23,
+      "prompt": "Night work left me little time with friends despite paying well.",
+      "promptZh": "夜班工作雖然薪酬不錯，卻令我很少有時間跟朋友相處。",
+      "starter": "Night",
+      "answer": "Night work cut both ways. It paid well but left me little time with friends.",
+      "answerZh": "夜班工作有利也有弊。薪酬不錯，但令我很少有時間跟朋友相處。",
+      "highlight": "Night work cut both ways. It paid well but left me little time with friends.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q24",
+      "number": 24,
+      "prompt": "Sellers can be helped by higher prices, but customers can be driven away.",
+      "promptZh": "加價可以令賣家受惠，卻也可能令顧客卻步。",
+      "starter": "Higher",
+      "answer": "Higher prices can cut both ways. They can help sellers but can also drive customers away.",
+      "answerZh": "加價可能有利也有弊。可令賣家受惠，但也可能趕走顧客。",
+      "highlight": "Higher prices can cut both ways. They can help sellers but can also drive customers away.",
+      "acceptedAnswers": [
+        "Higher prices can cut both ways. They can help sellers but can also drive away customers."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q25",
+      "number": 25,
+      "prompt": "Does living near the station save us time? Yes, but it exposes us to noise.",
+      "promptZh": "住在車站附近令我們省時嗎？是的，但也使我們受到噪音滋擾。",
+      "starter": "Living",
+      "answer": "Living near the station cuts both ways. It saves us time but exposes us to noise.",
+      "answerZh": "住在車站附近有利也有弊。令我們省時，但使我們受到噪音滋擾。",
+      "highlight": "Living near the station cuts both ways. It saves us time but exposes us to noise.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q26",
+      "number": 26,
+      "prompt": "The new bridge brings more traffic although it shortens the journey.",
+      "promptZh": "新橋帶來更多車流，雖然車程縮短了。",
+      "starter": "The",
+      "answer": "The new bridge cuts both ways. It shortens the journey but brings more traffic.",
+      "answerZh": "新橋有利也有弊。縮短了車程，但也帶來更多車流。",
+      "highlight": "The new bridge cuts both ways. It shortens the journey but brings more traffic.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q27",
+      "number": 27,
+      "prompt": "Sharing a room can reduce costs, yet it can also limit privacy.",
+      "promptZh": "與人共用房間可以減低開支，但也可能減少私人空間。",
+      "starter": "Sharing",
+      "answer": "Sharing a room can cut both ways. It can reduce costs but can also limit privacy.",
+      "answerZh": "與人共用房間可能有利也有弊。可以減低開支，但也可能減少私人空間。",
+      "highlight": "Sharing a room can cut both ways. It can reduce costs but can also limit privacy.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss471-q28",
+      "number": 28,
+      "prompt": "Though a strict timetable keeps us organised, it limits our choices.",
+      "promptZh": "雖然嚴謹的時間表令我們做事有條理，卻限制了我們的選擇。",
+      "starter": "A",
+      "answer": "A strict timetable cuts both ways. It keeps us organised but limits our choices.",
+      "answerZh": "嚴謹的時間表有利也有弊。令我們做事有條理，但限制了我們的選擇。",
+      "highlight": "A strict timetable cuts both ways. It keeps us organised but limits our choices.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q29",
+      "number": 29,
+      "prompt": "Online meetings save travel time. On the other hand, they make conversation harder.",
+      "promptZh": "網上會議節省交通時間。另一方面，卻令交談變得困難。",
+      "starter": "Online",
+      "answer": "Online meetings cut both ways. They save travel time but make conversation harder.",
+      "answerZh": "網上會議有利也有弊。節省交通時間，但令交談變得困難。",
+      "highlight": "Online meetings cut both ways. They save travel time but make conversation harder.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q30",
+      "number": 30,
+      "prompt": "Large classes leave each pupil less time to speak despite bringing more ideas into discussions.",
+      "promptZh": "大班教學雖然能為討論帶來更多想法，但每個學生發言的時間較少。",
+      "starter": "Large",
+      "answer": "Large classes cut both ways. They bring more ideas into discussions but leave each pupil less time to speak.",
+      "answerZh": "大班教學有利也有弊。討論時有更多想法，但每個學生發言的時間較少。",
+      "highlight": "Large classes cut both ways. They bring more ideas into discussions but leave each pupil less time to speak.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q31",
+      "number": 31,
+      "prompt": "One advantage of popularity is that it can boost sales. One disadvantage is that it can put pressure on staff.",
+      "promptZh": "受歡迎的其中一個好處是可以帶動銷售。其中一個壞處是可能為員工帶來壓力。",
+      "starter": "Popularity",
+      "answer": "Popularity can cut both ways. It can boost sales but can also put pressure on staff.",
+      "answerZh": "受歡迎可能有利也有弊。可以帶動銷售，但也可能為員工帶來壓力。",
+      "highlight": "Popularity can cut both ways. It can boost sales but can also put pressure on staff.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q32",
+      "number": 32,
+      "prompt": "Regular customers were rewarded by the discount, but new ones were upset by it.",
+      "promptZh": "折扣令熟客得到回饋，卻令新客人不滿。",
+      "starter": "The",
+      "answer": "The discount cut both ways. It rewarded regular customers but upset new ones.",
+      "answerZh": "這項折扣有利也有弊。回饋了熟客，但令新客人不滿。",
+      "highlight": "The discount cut both ways. It rewarded regular customers but upset new ones.",
+      "acceptedAnswers": [
+        "The discount cut both ways. It rewarded regular customers but upset new customers."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q33",
+      "number": 33,
+      "prompt": "Team sports can create pressure to win even though they can build confidence.",
+      "promptZh": "團隊運動雖然可以建立自信，但也可能帶來求勝壓力。",
+      "starter": "Team",
+      "answer": "Team sports can cut both ways. They can build confidence but can also create pressure to win.",
+      "answerZh": "團隊運動可能有利也有弊。可以建立自信，但也可能帶來求勝壓力。",
+      "highlight": "Team sports can cut both ways. They can build confidence but can also create pressure to win.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q34",
+      "number": 34,
+      "prompt": "Does shopping locally offer personal service? Yes, but it costs more.",
+      "promptZh": "在區內購物可享有貼心服務嗎？是的，但要多花一些錢。",
+      "starter": "Shopping",
+      "answer": "Shopping locally cuts both ways. It offers personal service but costs more.",
+      "answerZh": "在區內購物有利也有弊。可享有貼心服務，但要多花一些錢。",
+      "highlight": "Shopping locally cuts both ways. It offers personal service but costs more.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q35",
+      "number": 35,
+      "prompt": "Although the changes to the route helped commuters, they confused visitors.",
+      "promptZh": "雖然路線的改動方便了上班族，卻令遊客感到困惑。",
+      "starter": "The",
+      "answer": "The changes to the route cut both ways. They helped commuters but confused visitors.",
+      "answerZh": "路線的改動有利也有弊。方便了上班族，但令遊客感到困惑。",
+      "highlight": "The changes to the route cut both ways. They helped commuters but confused visitors.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q36",
+      "number": 36,
+      "prompt": "Food delivery saves us a trip. The drawback is that it adds to the bill.",
+      "promptZh": "外賣送餐服務讓我們少跑一趟。壞處是增加了開支。",
+      "starter": "Food",
+      "answer": "Food delivery cuts both ways. It saves us a trip but adds to the bill.",
+      "answerZh": "外賣送餐服務有利也有弊。讓我們少跑一趟，但增加了開支。",
+      "highlight": "Food delivery cuts both ways. It saves us a trip but adds to the bill.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q37",
+      "number": 37,
+      "prompt": "Hiring an extra coach increased the club’s costs despite improving training.",
+      "promptZh": "增聘一名教練雖然改善了訓練，卻增加了球會的開支。",
+      "starter": "Hiring",
+      "answer": "Hiring an extra coach cut both ways. It improved training but increased the club’s costs.",
+      "answerZh": "增聘一名教練有利也有弊。改善了訓練，但增加了球會的開支。",
+      "highlight": "Hiring an extra coach cut both ways. It improved training but increased the club’s costs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q38",
+      "number": 38,
+      "prompt": "Fixed prices can protect buyers, but they can also prevent good deals.",
+      "promptZh": "採用固定價格可以保障買家，但也可能令人買不到便宜貨。",
+      "starter": "Fixed",
+      "answer": "Fixed prices can cut both ways. They can protect buyers but can also prevent good deals.",
+      "answerZh": "採用固定價格可能有利也有弊。可以保障買家，但也可能令人買不到便宜貨。",
+      "highlight": "Fixed prices can cut both ways. They can protect buyers but can also prevent good deals.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q39",
+      "number": 39,
+      "prompt": "The good thing about the job offer was that it gave Dad a choice. The bad thing was that it made him worry about moving.",
+      "promptZh": "這份工作邀請的好處是爸爸多了一個選擇。壞處是令他擔心搬家的事。",
+      "starter": "The",
+      "answer": "The job offer cut both ways. It gave Dad a choice but made him worry about moving.",
+      "answerZh": "這份工作邀請有利也有弊。讓爸爸多了一個選擇，但令他擔心搬家的事。",
+      "highlight": "The job offer cut both ways. It gave Dad a choice but made him worry about moving.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q40",
+      "number": 40,
+      "prompt": "Advertising online costs us more each month even though it brings in new customers.",
+      "promptZh": "在網上賣廣告每月讓我們多花錢，雖然也帶來新顧客。",
+      "starter": "Advertising",
+      "answer": "Advertising online cuts both ways. It brings in new customers but costs us more each month.",
+      "answerZh": "在網上賣廣告有利也有弊。為我們帶來新顧客，但每月要多花錢。",
+      "highlight": "Advertising online cuts both ways. It brings in new customers but costs us more each month.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss471-q41",
+      "number": 41,
+      "prompt": "Though sharing photos online can keep friends in touch, it can also reveal private details.",
+      "promptZh": "雖然在網上分享照片可以讓朋友保持聯絡，卻也可能洩露私隱。",
+      "starter": "Sharing",
+      "answer": "Sharing photos online can cut both ways. It can keep friends in touch but can also reveal private details.",
+      "answerZh": "在網上分享照片可能有利也有弊。可以讓朋友保持聯絡，但也可能洩露私隱。",
+      "highlight": "Sharing photos online can cut both ways. It can keep friends in touch but can also reveal private details.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss471-q42",
+      "number": 42,
+      "prompt": "The new shops near the beach created jobs for residents. On the other hand, they pushed up rents.",
+      "promptZh": "海灘附近的新店舖為居民創造了就業機會。另一方面，也推高了租金。",
+      "starter": "The",
+      "answer": "The new shops near the beach cut both ways. They created jobs for residents but pushed up rents.",
+      "answerZh": "海灘附近的新店舖有利也有弊。為居民創造了就業機會，但推高了租金。",
+      "highlight": "The new shops near the beach cut both ways. They created jobs for residents but pushed up rents.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss471-q43",
+      "number": 43,
+      "prompt": "Parents were given more choice by the new policy, but teachers were left with more work.",
+      "promptZh": "新政策令家長有更多選擇，老師卻要處理更多工作。",
+      "starter": "The",
+      "answer": "The new policy cut both ways. It gave parents more choice but left teachers with more work.",
+      "answerZh": "新政策有利也有弊。給家長更多選擇，但增加了老師的工作量。",
+      "highlight": "The new policy cut both ways. It gave parents more choice but left teachers with more work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss471-q44",
+      "number": 44,
+      "prompt": "One benefit of working at home is that it can save money on travel. The drawback is that it can make it hard to relax.",
+      "promptZh": "在家工作的一個好處是可以節省交通費。壞處是可能令人難以放鬆。",
+      "starter": "Working",
+      "answer": "Working at home can cut both ways. It can save money on travel but can also make it hard to relax.",
+      "answerZh": "在家工作可能有利也有弊。可以節省交通費，但也可能令人難以放鬆。",
+      "highlight": "Working at home can cut both ways. It can save money on travel but can also make it hard to relax.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss471-q45",
+      "number": 45,
+      "prompt": "Does the new parking scheme help people who live here? Yes, but it leaves fewer spaces for visitors.",
+      "promptZh": "新泊車計劃方便了本區居民嗎？是的，但減少了訪客車位。",
+      "starter": "The",
+      "answer": "The new parking scheme cuts both ways. It helps people who live here but leaves fewer spaces for visitors.",
+      "answerZh": "新泊車計劃有利也有弊。方便了本區居民，但減少了訪客車位。",
+      "highlight": "The new parking scheme cuts both ways. It helps people who live here but leaves fewer spaces for visitors.",
+      "acceptedAnswers": [
+        "The new parking scheme cuts both ways. It helps people that live here but leaves fewer spaces for visitors."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss471-q46",
+      "number": 46,
+      "prompt": "The change to the ferry timetable cut the last sailing home despite giving us more morning sailings.",
+      "promptZh": "渡輪時間表的改動雖然增加了早上的班次，卻取消了回家的尾班船。",
+      "starter": "The",
+      "answer": "The change to the ferry timetable cut both ways. It gave us more morning sailings but cut the last sailing home.",
+      "answerZh": "渡輪時間表的改動有利也有弊。增加了早上的班次，但取消了回家的尾班船。",
+      "highlight": "The change to the ferry timetable cut both ways. It gave us more morning sailings but cut the last sailing home.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss471-q47",
+      "number": 47,
+      "prompt": "Rules that limit phone use can help pupils concentrate, yet they can also make it harder to contact parents.",
+      "promptZh": "限制使用電話的規定可以幫助學生集中精神，但也可能令他們較難聯絡家長。",
+      "starter": "Rules",
+      "answer": "Rules that limit phone use can cut both ways. They can help pupils concentrate but can also make it harder to contact parents.",
+      "answerZh": "限制使用電話的規定可能有利也有弊。可以幫助學生集中精神，但也可能令他們較難聯絡家長。",
+      "highlight": "Rules that limit phone use can cut both ways. They can help pupils concentrate but can also make it harder to contact parents.",
+      "acceptedAnswers": [
+        "Rules which limit phone use can cut both ways. They can help pupils concentrate but can also make it harder to contact parents.",
+        "Rules that limit phone use can cut both ways. They can help pupils to concentrate but can also make it harder to contact parents.",
+        "Rules which limit phone use can cut both ways. They can help pupils to concentrate but can also make it harder to contact parents."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss471-q48",
+      "number": 48,
+      "prompt": "Volunteering every weekend leaves me less time to study although it lets me meet new people.",
+      "promptZh": "每週末做義工令我少了時間溫習，雖然也讓我認識新朋友。",
+      "starter": "Volunteering",
+      "answer": "Volunteering every weekend cuts both ways. It lets me meet new people but leaves me less time to study.",
+      "answerZh": "每週末做義工有利也有弊。讓我認識新朋友，但令我的溫習時間減少。",
+      "highlight": "Volunteering every weekend cuts both ways. It lets me meet new people but leaves me less time to study.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss471-q49",
+      "number": 49,
+      "prompt": "The bigger playground gave children more room to run. However, it left less space for trees.",
+      "promptZh": "擴大後的操場讓孩子有更多空間跑動。可是也減少了種樹的地方。",
+      "starter": "The",
+      "answer": "The bigger playground cut both ways. It gave children more room to run but left less space for trees.",
+      "answerZh": "擴大後的操場有利也有弊。讓孩子有更多空間跑動，但減少了種樹的地方。",
+      "highlight": "The bigger playground cut both ways. It gave children more room to run but left less space for trees.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss471-q50",
+      "number": 50,
+      "prompt": "Although closing the street to cars can make walking easier, it can also make deliveries more difficult.",
+      "promptZh": "雖然禁止汽車駛入街道可以方便行人，卻也可能令送貨更困難。",
+      "starter": "Closing",
+      "answer": "Closing the street to cars can cut both ways. It can make walking easier but can also make deliveries more difficult.",
+      "answerZh": "禁止汽車駛入街道可能有利也有弊。可以方便行人，但也可能令送貨更困難。",
+      "highlight": "Closing the street to cars can cut both ways. It can make walking easier but can also make deliveries more difficult.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Subject + cuts / cut + both ways. It / They + verb phrase (benefit) + but + verb phrase (drawback).",
+  "example": "Public attention can cut both ways. It can create opportunities but can also increase criticism.",
+  "exampleZh": "公眾關注可能有利也有弊。它可以帶來機會，但也可能招來更多批評。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss471.pdf",
+    "briefPage": 126,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "0c664287cf774c6f340282871d6c7541464e640907c5563e07770411cfb9bf32",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss471.689f68763cce88a3b301d4a7049e80e6.bin",
+    "bytes": 4365504,
+    "sha256": "689f68763cce88a3b301d4a7049e80e62fad64c32c2afa09d0419c28beb43e11",
+    "ranges": {
+      "ss471-example-01": [
+        0,
+        53760,
+        "92f815c2185e96e2680bac495b1b1b0c796b80834ea0d257ef5a5c1aaf7b88ee"
+      ],
+      "ss471-example-02": [
+        53760,
+        35712,
+        "459e7e728d77b0d9248924a3adcb774dab77fc2e55901f52d24bfec0cd0fb821"
+      ],
+      "ss471-q01:prompt": [
+        89472,
+        25920,
+        "f463b397b852ec07d58ed7eeed14b08783a70d1dc2fa0b878a3c1e3af2bfd446"
+      ],
+      "ss471-q01:answer": [
+        115392,
+        36480,
+        "fe72ceb354597bcdd9a3950204df5dafd5502f6f08ad84e320ef78deb019503d"
+      ],
+      "ss471-q02:prompt": [
+        151872,
+        27264,
+        "490f2cf18c7eed0e60d9973c7835dc1f172458d6e14f3d12fde0e736926360f2"
+      ],
+      "ss471-q02:answer": [
+        179136,
+        33600,
+        "5579083863a61d1d0e4f6e2b74d84f9ee4f9a2d2b891d08588da66d0eee06140"
+      ],
+      "ss471-q03:prompt": [
+        212736,
+        28032,
+        "f2f2d530ded29449efee580634452b3bbea0e1dff730257df1ae567752a017ba"
+      ],
+      "ss471-q03:answer": [
+        240768,
+        35328,
+        "3cd430511bc996a6c1f699e1052ce7efb4f2e41b221738bfd66827de702cc964"
+      ],
+      "ss471-q04:prompt": [
+        276096,
+        27264,
+        "a4b46d1619b193ab5da87583d47848543c718d4db888e2c129ba999260c7f77d"
+      ],
+      "ss471-q04:answer": [
+        303360,
+        37248,
+        "c77c569b2a7bcf1c439e6f63e54c100cdb844e6e1eea6a4ff88d0e04f1e32678"
+      ],
+      "ss471-q05:prompt": [
+        340608,
+        30528,
+        "8098dbdb407f6b07a4f801c83a93108bd7977cbd5ee1ab8ff5fa5fbe9dc211ca"
+      ],
+      "ss471-q05:answer": [
+        371136,
+        34752,
+        "fa025ecb00d47b8acf07d20cabab2942fb9d6562c5f37dca513079d487a50edc"
+      ],
+      "ss471-q06:prompt": [
+        405888,
+        31872,
+        "11b6a2bfd2eba4e52bbb85d3851d657678506af2f91edee331ffc1ea19ddbb09"
+      ],
+      "ss471-q06:answer": [
+        437760,
+        39360,
+        "7a7d80ac27e63e62c7272b28cc3165ca8d5dc1ed8d40dcdb075a89e5ece414ea"
+      ],
+      "ss471-q07:prompt": [
+        477120,
+        30528,
+        "d04a4cf43191be0d1ef0c82fd53e0057209e74638d318c54cf5b56799d93e4af"
+      ],
+      "ss471-q07:answer": [
+        507648,
+        36096,
+        "8f3de983803796b10a032ec78e09251976f98fedd657039665d10c142fd09885"
+      ],
+      "ss471-q08:prompt": [
+        543744,
+        57984,
+        "06f5a0f68a61c559a53a5754ea30d1e2616888c6a856897c21e8d2d4952f78dd"
+      ],
+      "ss471-q08:answer": [
+        601728,
+        47040,
+        "a98b290e0217775af961fcc599610cecd9c3a7c8f2c86a08850e3363c1093d1e"
+      ],
+      "ss471-q09:prompt": [
+        648768,
+        30144,
+        "ba26df53f17a7ee67478842f38bdd160ad24f33d43ece5073f5cde1750572ce9"
+      ],
+      "ss471-q09:answer": [
+        678912,
+        38400,
+        "3bf51ec283417776f24301f6789120715e5e52e738f286c5f5b3dac402bc6b8a"
+      ],
+      "ss471-q10:prompt": [
+        717312,
+        28224,
+        "dc7f2c87fcfe9be01f46585e7d1207b48c65c6032ed482e15ce8b7d9e38fc842"
+      ],
+      "ss471-q10:answer": [
+        745536,
+        36480,
+        "4da1758ee1fb326b427e92bf3ed7364666e245838f0b0f5dc393bcc14cf4e794"
+      ],
+      "ss471-q11:prompt": [
+        782016,
+        30336,
+        "535d04c1247254366a21e9903713658845eb14bb3addb619bac14ab98f18a5ca"
+      ],
+      "ss471-q11:answer": [
+        812352,
+        34560,
+        "12888c348910f82c8cc65d38aee467470655211298d93871ff013bdb9625048b"
+      ],
+      "ss471-q12:prompt": [
+        846912,
+        32064,
+        "21ad33f4f7f27f9c6a5a1462e0ea462caff8f8bf49f6725c414ca9b4c916c704"
+      ],
+      "ss471-q12:answer": [
+        878976,
+        38400,
+        "4d9c2880508aba39cdcd536d01c23cc7c691c964e989716fcafdd4940baaaa29"
+      ],
+      "ss471-q13:prompt": [
+        917376,
+        37440,
+        "80762fd514c3c1143b90176d173d14da4071bfc4ee957df5507689425260b285"
+      ],
+      "ss471-q13:answer": [
+        954816,
+        38016,
+        "8301518c66f46861334701f4a912a7d7215fe527f1294599c21831e65f51ff41"
+      ],
+      "ss471-q14:prompt": [
+        992832,
+        30720,
+        "63dec219aef69f14b9544fce321e20238c76968629e2c1d661934376a073bf2d"
+      ],
+      "ss471-q14:answer": [
+        1023552,
+        39936,
+        "6f584297fa211ca19af454c195e3eabd6897257e478b2d26a73bafd1fc753212"
+      ],
+      "ss471-q15:prompt": [
+        1063488,
+        33408,
+        "ce98468d76d288fac557c404bc546ca6caf8e2cd26012cd68fed044baf52f3b4"
+      ],
+      "ss471-q15:answer": [
+        1096896,
+        37632,
+        "8668cf744e34e98f63c00258e04babae889e1eb6e6e9d5dd5d539b02c50810b7"
+      ],
+      "ss471-q16:prompt": [
+        1134528,
+        46272,
+        "2375ce7ce4a03da10beff8d3180c7319761f0d8b26a85b3cff8e2b7816d3e9e4"
+      ],
+      "ss471-q16:answer": [
+        1180800,
+        37056,
+        "4fd361697c59d731e453b1ca0fb369a0a639711e08fa9e2c80f5ead2f9549c7a"
+      ],
+      "ss471-q17:prompt": [
+        1217856,
+        32448,
+        "8244bb3e034a9260011a6bdcd47f44ebe411d501f4e7e43cb5bdfebd2c0cba11"
+      ],
+      "ss471-q17:answer": [
+        1250304,
+        42048,
+        "cf0e4d15d6f9cea896d1f159caeef775edba24c3974fe964ccddcc0935fbf0e1"
+      ],
+      "ss471-q18:prompt": [
+        1292352,
+        33024,
+        "b575162d06430fbc5123cb7097a8b27abf4dc29c6ff40329c8e06caca34ac4a0"
+      ],
+      "ss471-q18:answer": [
+        1325376,
+        39744,
+        "d48fc028eddf5ff9f466f4839254f6a33678908315783a8a89339e151e15621d"
+      ],
+      "ss471-q19:prompt": [
+        1365120,
+        37056,
+        "3149d0a268d8a4a47b63252c60c38393e70b9d554b5dd0d8d0eeb88773d51f52"
+      ],
+      "ss471-q19:answer": [
+        1402176,
+        40320,
+        "73bca463002e9dd2ba68c2fdc6e6ace344594b74c059282496fd7c2de3bc044e"
+      ],
+      "ss471-q20:prompt": [
+        1442496,
+        34560,
+        "a24f520aa05113f9e0b59827815b704e3f653539bd5faec0f330dbd310bf7a11"
+      ],
+      "ss471-q20:answer": [
+        1477056,
+        40896,
+        "0cceb8448eab26bac64babff3156df1eaed24ad2747fac755b0af316d8add344"
+      ],
+      "ss471-q21:prompt": [
+        1517952,
+        40512,
+        "c244931628f6bff5d27e263a57c8e3d6c3e2ac4bf0bba963a71423a0733f487b"
+      ],
+      "ss471-q21:answer": [
+        1558464,
+        42048,
+        "5269918949cbf02033545d2dad96a4c1b06a319e8708a7998d79e3c28eb3cb54"
+      ],
+      "ss471-q22:prompt": [
+        1600512,
+        55872,
+        "4c4ca764be87a9f011e14d7453a6ab94037a62def7732127d150bd67490b137a"
+      ],
+      "ss471-q22:answer": [
+        1656384,
+        46464,
+        "2f0bcf1c4f1bac09a7cc49234761bc4711c4250764389862456efd38f6ecbc50"
+      ],
+      "ss471-q23:prompt": [
+        1702848,
+        32640,
+        "6f732cbbf8a7519bd47c8ff08268919ac295504529b604ce607e65d566466e54"
+      ],
+      "ss471-q23:answer": [
+        1735488,
+        41280,
+        "b7fd9b7eaa43e30a22ef29cdb97162908b72ad224386bb21820f1d02a135f386"
+      ],
+      "ss471-q24:prompt": [
+        1776768,
+        38976,
+        "4fa03599fb95c70c65b0a7bfe1bd77c23b75fe6505d4682433802caab2ca5047"
+      ],
+      "ss471-q24:answer": [
+        1815744,
+        48000,
+        "b800dc0921829dbf58378f705f875bb764ea6e455861311029995f16f50fc6e0"
+      ],
+      "ss471-q25:prompt": [
+        1863744,
+        43200,
+        "4ecc5383311bf78bf8f815a562c36ecd695a67866f57a38bcda8391a23981df9"
+      ],
+      "ss471-q25:answer": [
+        1906944,
+        47232,
+        "83ef11cd1fed733a0c102634f4314329ebc5ad14e1e75be6230faef91168fe85"
+      ],
+      "ss471-q26:prompt": [
+        1954176,
+        33408,
+        "48e8a9617d12b51f31b98e1aa7d5c16b504e324b3874f4b83b1d98bfec726020"
+      ],
+      "ss471-q26:answer": [
+        1987584,
+        42048,
+        "60a1665f06473a3c8a75ee40478603608c6d8e737af0a3a22576fc152042c88f"
+      ],
+      "ss471-q27:prompt": [
+        2029632,
+        36480,
+        "28b0275ac57d4b78d596168868d36d7d1ca290c2c1f50561c6562e2c6e353f37"
+      ],
+      "ss471-q27:answer": [
+        2066112,
+        46080,
+        "3684b26d523ee9c35882a9e8e1866f4388065e7d90a11e6b24f88820902851e6"
+      ],
+      "ss471-q28:prompt": [
+        2112192,
+        37824,
+        "8ed9cedf5b263b9b55789349b645eff664bfe857b89b0dbb03166287e350d8b1"
+      ],
+      "ss471-q28:answer": [
+        2150016,
+        46656,
+        "ff99fed9c938a408c58461326b7a95b778d15680f1ca7fe2e796f41b18d666c9"
+      ],
+      "ss471-q29:prompt": [
+        2196672,
+        45120,
+        "f5ead41f92559bb3d7a24d2e5d4a780525aabfe66d4cc1c8660d051ebcefb16d"
+      ],
+      "ss471-q29:answer": [
+        2241792,
+        45312,
+        "50f32ad2e919a594384912ff63699767bee3caef1167cc6907cdfffb77400d4f"
+      ],
+      "ss471-q30:prompt": [
+        2287104,
+        50880,
+        "d075746186fad67e7c6a55fa5dde54cbbb5691743520325160aad7efb020166a"
+      ],
+      "ss471-q30:answer": [
+        2337984,
+        58944,
+        "fec1f3b1ad8d3ed682ca419f7b6a5170b495e191ea0089d52941a465856f2e74"
+      ],
+      "ss471-q31:prompt": [
+        2396928,
+        61056,
+        "616fbbf64385a75ae5b5a10aeb74547de23ef1680bd101e883a77cb3d39a0564"
+      ],
+      "ss471-q31:answer": [
+        2457984,
+        48192,
+        "b053c479d63c980e316f1513310eebd60aee2595970a06204e4b8e9baca3eddc"
+      ],
+      "ss471-q32:prompt": [
+        2506176,
+        42432,
+        "a083b2caccc52547bdc0bdf2bee03aae83e667c38cb0b17877f929e212bc94c9"
+      ],
+      "ss471-q32:answer": [
+        2548608,
+        45120,
+        "d3283388356e1be319523f8ad01baf3b0d243d64dee011f7a75b1f94bf85a14b"
+      ],
+      "ss471-q33:prompt": [
+        2593728,
+        40512,
+        "1e2dabd66b2e539eabed7e6d826c04d158256748507ed1b91243144fc34c2eaf"
+      ],
+      "ss471-q33:answer": [
+        2634240,
+        48384,
+        "23db473a9cd2a314f29a06d7c099530f36a097001cbef5931561a9f35c9f7529"
+      ],
+      "ss471-q34:prompt": [
+        2682624,
+        38976,
+        "ec2d53395db0f6079d9db0e54e268596b6bbd825cbf7f944231ff8c142c0215a"
+      ],
+      "ss471-q34:answer": [
+        2721600,
+        42048,
+        "dcb8902ec8e3a9e37b41b57ba1dcf10a9e9c7a3b282b89cd9b562b9824e4d390"
+      ],
+      "ss471-q35:prompt": [
+        2763648,
+        39552,
+        "f5ab88e75aaf66f09d057f6b3a072c2f9636e996c577b99753e0d276f2c26314"
+      ],
+      "ss471-q35:answer": [
+        2803200,
+        45312,
+        "ad3f2957511d90afe77008b436fd5d261e853b39837d9356dd0b8c195f2bb227"
+      ],
+      "ss471-q36:prompt": [
+        2848512,
+        39168,
+        "4c3f8884cae33d7822d58e2363405d8e10c4a816eacea5d69c72e9787a144b97"
+      ],
+      "ss471-q36:answer": [
+        2887680,
+        41088,
+        "a79bbf60baaa869eee314a6acfac08779efd39a535c7b272bcc2c5537aa7b1df"
+      ],
+      "ss471-q37:prompt": [
+        2928768,
+        40320,
+        "633bad216d8028e1cb80d5a645f503eabdb4afafbec82da90a3e60d986eb274b"
+      ],
+      "ss471-q37:answer": [
+        2969088,
+        47616,
+        "0e2aefa610417943d9fcb61aae47772850b879d32875a6f79128e645f9ea4025"
+      ],
+      "ss471-q38:prompt": [
+        3016704,
+        40320,
+        "467e4dffd4aefe0707448dea5cb7431a2f07db3568194d7580c8b2384a2b07ae"
+      ],
+      "ss471-q38:answer": [
+        3057024,
+        48768,
+        "eac70da24b8df62ae6fe6282ba720fe5f660cac9897b3f98e36d78fb0d997928"
+      ],
+      "ss471-q39:prompt": [
+        3105792,
+        55488,
+        "876aaebad5d9c8aaf217f62aa5dbf85d2daeb5b426ecea7b02af92fe336f2604"
+      ],
+      "ss471-q39:answer": [
+        3161280,
+        45888,
+        "179912937261803258e3eec66a955ec78b3a531060404a0c7a14aaa5cfefb13d"
+      ],
+      "ss471-q40:prompt": [
+        3207168,
+        43776,
+        "b6d0271f7884f57f6c7cd0769cce0fa788be04e9ca68c479af670257a47fb92b"
+      ],
+      "ss471-q40:answer": [
+        3250944,
+        50304,
+        "06a1224bd09f66ec1c94e859dcc1a0a22ccfe3e65d0a7c23296f7724463b4fc4"
+      ],
+      "ss471-q41:prompt": [
+        3301248,
+        50496,
+        "591f3ba6a6201c8b8e2f4a3ca80e59bf4271191f128ea8ff4c845ae547ad4560"
+      ],
+      "ss471-q41:answer": [
+        3351744,
+        59328,
+        "756ff561b581361f292c06541fd356df458f2fdb7b8ed24eacf1a39019d6cf3d"
+      ],
+      "ss471-q42:prompt": [
+        3411072,
+        48192,
+        "e18b182b5bfb8f317bcb3a4842b1919e10eba1eca73a0d47c7fba675fe311cd8"
+      ],
+      "ss471-q42:answer": [
+        3459264,
+        49152,
+        "c3b8d878810dd84cad8f95923c835f84d250f55cbe301e72c22c12706d623af1"
+      ],
+      "ss471-q43:prompt": [
+        3508416,
+        43392,
+        "c5565afdd18eb6bdf6aefa844c538d0579675277a720811f3d96f1e333340b33"
+      ],
+      "ss471-q43:answer": [
+        3551808,
+        47808,
+        "15f4b199133c18c068cf4930cdc3ef003006aa203025e7c43106443194e88607"
+      ],
+      "ss471-q44:prompt": [
+        3599616,
+        60288,
+        "afb4387d5ff9da4a683cc02377e89b2d241510d1dbe4c8105ed7eb70f704e43c"
+      ],
+      "ss471-q44:answer": [
+        3659904,
+        53568,
+        "97180fe3bd2983b98c104a498e41f10914da9ebdeb38f3d3b3c8adf9db1e7ef7"
+      ],
+      "ss471-q45:prompt": [
+        3713472,
+        51264,
+        "c0aef84803ea061cd2631e2a50ed6c320996f437eeb68f059bc2ef67171a83c6"
+      ],
+      "ss471-q45:answer": [
+        3764736,
+        53376,
+        "4b149a13fa154e3dfabf2214e69cef7d38ba99b37d792ad93deac5a590f7d9b7"
+      ],
+      "ss471-q46:prompt": [
+        3818112,
+        52224,
+        "d1bf4b1a7d0a8c11f88809d346ebd04953213e7c2f32116f5ecfe43d164a1801"
+      ],
+      "ss471-q46:answer": [
+        3870336,
+        56640,
+        "4f30673b826c93a27d3bcdb7069bba121cd512575c354e259b9bc40ff1c0bce1"
+      ],
+      "ss471-q47:prompt": [
+        3926976,
+        56064,
+        "10eff413a5213919cf39171ffce878b2c36bdc249fbbc5bd0547369823a22880"
+      ],
+      "ss471-q47:answer": [
+        3983040,
+        66624,
+        "3ca4d205971314df008e79e8ed22fa013b15e90bc8ececc13839df7214a63f5c"
+      ],
+      "ss471-q48:prompt": [
+        4049664,
+        48192,
+        "ad792178d8da70366da26129e1453faaa8957ce4d150b4515f49e8c90d215470"
+      ],
+      "ss471-q48:answer": [
+        4097856,
+        57792,
+        "915bfb20cafc963941b4683ac0e3b06a271a1e060c6bed1f94281a7ce22648c7"
+      ],
+      "ss471-q49:prompt": [
+        4155648,
+        46848,
+        "81f5b4f83e2376b989739f08bda957261713d807d0e51be189da0b543426588d"
+      ],
+      "ss471-q49:answer": [
+        4202496,
+        51072,
+        "fae85afa417483c009b69e3cca09fa549927c0b34c284c134170c91ad1fe89dc"
+      ],
+      "ss471-q50:prompt": [
+        4253568,
+        52416,
+        "1a93f8fac9adf41e0cbc6d02ccaac9ad0700ee2629debe062b6e173273a7c536"
+      ],
+      "ss471-q50:answer": [
+        4305984,
+        59520,
+        "770167a1a1f132ccbd0b8d4c8b4ce2f15fd96c0c6f130cbe009fa62fb02253e8"
+      ]
+    }
+  }
+}

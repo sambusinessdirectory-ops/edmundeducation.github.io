@@ -1,0 +1,1728 @@
+{
+  "id": "ss463",
+  "order": 463,
+  "slug": "in-all-but-name",
+  "title": "「in all but name」表示已有其實，只欠名分",
+  "titleZh": "「in all but name」表示已有其實，只欠名分",
+  "titleEn": "Using “in all but name” for a role that lacks the official title",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss463-formula-01",
+      "formula": "Subject + be + noun phrase + in all but name.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss463-example-01",
+      "en": "She is the department manager in all but name.",
+      "zh": "她實際上已是部門經理，只欠正式名銜。",
+      "highlight": "the department manager in all but name"
+    },
+    {
+      "id": "ss463-example-02",
+      "en": "The spare room is a library in all but name.",
+      "zh": "那間空房實際上已是個圖書館，只是沒有這樣稱呼。",
+      "highlight": "a library in all but name"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss463-benefit-01",
+      "zh": "在工作場合，有人可能已負起某職位的全部責任，卻還沒有得到正式任命。第一個例句一句便說明了她實際做甚麼工作和名銜上的分別。",
+      "en": "Someone at work may have taken on all the duties of a post before receiving the title. The first example explains both her actual role and the gap in her official status.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss463-benefit-02",
+      "zh": "形容地方時，可以先說它實際有甚麼用途。例如家裏的空房已堆滿書，家人都在那裏閱讀，第二個例句就能讓人想像那個房間的樣子和用途。",
+      "en": "Describe a place through the role it plays. If a spare room is full of books and everyone reads there, the second example helps people picture the room and its use.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss463-benefit-03",
+      "zh": "寫報告時，把「It functions as a club, but it is not officially called one.」濃縮為「It is a club in all but name.」，便可保留實際情況和正式名稱之間的分別。",
+      "en": "In a report, shorten “It functions as a club, but it is not officially called one” to “It is a club in all but name.” The shorter sentence preserves the distinction between function and title.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss463-rule-01",
+      "zh": "先找出實際的身分或用途。用 be 動詞接上這個名詞詞組，最後加「in all but name」。這裏的 but 解作「除了」，即除了名稱以外，各方面都相符。",
+      "en": "Find the actual role or function. Put the noun phrase after a form of “be” and finish with “in all but name”. Here “but” means “except”. The description fits in every respect except the title.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss463-rule-02",
+      "zh": "名詞詞組的冠詞或物主形容詞要保留。若原句說「their spokesman」，就用「their spokesman in all but name」。短語最後的 name 用單數，前面不加 a 或 the。",
+      "en": "Keep the article or possessive in the noun phrase. For “their spokesman”, write “their spokesman in all but name”. The final word “name” is singular and has no article.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss463-rule-03",
+      "zh": "原句如果說某人負起某個職位的全部職責，卻沒有名銜，就用該職位作補語。若只說偶爾幫忙或暫時代班，則未必足以斷定他實際上有這個身分。",
+      "en": "If a person carries out all the duties of a role without the title, use the role as the complement. Occasional help or a brief period of cover alone may be insufficient to justify that description.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss463-rule-04",
+      "zh": "選擇 be 動詞時，留意原句的主語和時間。「acts as」可改成 is，「acted as」可改成 was。若主語是複數，則用 are 或 were。若原句有「has been」，保留完成式。原句在後半部交代多久或從何時開始，就把這段時間放在 name 後面。",
+      "en": "Choose “be” to match the subject and time. “Acts as” can become “is”, and “acted as” can become “was”. Use “are” or “were” for plural subjects and keep a perfect form such as “has been” where given. Keep a final duration or starting time after “name”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss463-rule-05",
+      "zh": "留意「in name only」的意思剛好相反。「He is the chairman in all but name.」表示他已擔當主席，只欠名銜。「He is the chairman in name only.」表示他空有主席名銜。",
+      "en": "“In name only” reverses the meaning. “He is the chairman in all but name” gives him the role without the title. “He is the chairman in name only” gives him the title without the real role.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss463-rule-06",
+      "zh": "若原句先說某人在甚麼時候或哪裏負起這個角色，保留開首的時間或地點。原句的 already 和 still 也要保留，通常放在 be 動詞後面。",
+      "en": "Keep any opening time or place that sets the scene for the role. Preserve “already” or “still” from the original, usually after the form of “be”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "找出實際的身分或用途，用適當的 be 動詞接上原來的名詞詞組，在其後加「in all but name」。保留原意、介詞短語、時態和人稱。",
+      "若有兩句，請合併成一句。保留交代時間或地點的開首。毋須另外重複沒有正式名稱或名銜的意思。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Identify the real role or use. Put the original noun phrase after the appropriate form of “be” and add “in all but name”. Preserve the meaning, prepositional phrases, tense and person.",
+      "Combine two sentences into one. Keep any opening time or place. Leave out wording that repeats the lack of a formal name or title.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss463-q01",
+      "number": 1,
+      "prompt": "He acts as our coach without the title.",
+      "promptZh": "他擔任我們的教練，卻沒有這個名銜。",
+      "starter": "He",
+      "answer": "He is our coach in all but name.",
+      "answerZh": "他實際上是我們的教練，只欠正式名銜。",
+      "highlight": "He is our coach in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q02",
+      "number": 2,
+      "prompt": "It serves as a storeroom without being called one.",
+      "promptZh": "這裏用作儲物室，卻沒有這樣稱呼。",
+      "starter": "It",
+      "answer": "It is a storeroom in all but name.",
+      "answerZh": "這裏實際上是個儲物室，只是沒有這樣稱呼。",
+      "highlight": "It is a storeroom in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q03",
+      "number": 3,
+      "prompt": "In practice she is the boss, but officially she is not.",
+      "promptZh": "她實際上是老闆，但名義上並非如此。",
+      "starter": "She",
+      "answer": "She is the boss in all but name.",
+      "answerZh": "她實際上是老闆，只欠正式名銜。",
+      "highlight": "She is the boss in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q04",
+      "number": 4,
+      "prompt": "We act as teachers without the title.",
+      "promptZh": "我們擔任老師的工作，卻沒有這個名銜。",
+      "starter": "We",
+      "answer": "We are teachers in all but name.",
+      "answerZh": "我們實際上是老師，只欠正式名銜。",
+      "highlight": "We are teachers in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q05",
+      "number": 5,
+      "prompt": "I do all the work of the secretary without the title.",
+      "promptZh": "我負責秘書的全部工作，但沒有秘書名銜。",
+      "starter": "I",
+      "answer": "I am the secretary in all but name.",
+      "answerZh": "我實際上是秘書，只欠正式名銜。",
+      "highlight": "I am the secretary in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q06",
+      "number": 6,
+      "prompt": "They are members in practice. They lack only the title.",
+      "promptZh": "他們實際上是會員。只欠正式名分。",
+      "starter": "They",
+      "answer": "They are members in all but name.",
+      "answerZh": "他們實際上是會員，只欠正式名分。",
+      "highlight": "They are members in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q07",
+      "number": 7,
+      "prompt": "The shed functions as a workshop without being called one.",
+      "promptZh": "小屋用作工場，卻沒有這樣稱呼。",
+      "starter": "The",
+      "answer": "The shed is a workshop in all but name.",
+      "answerZh": "小屋實際上是工場，只是沒有這樣稱呼。",
+      "highlight": "The shed is a workshop in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q08",
+      "number": 8,
+      "prompt": "In practice you are my teacher, though not officially.",
+      "promptZh": "實際上你是我的老師，只是沒有正式名分。",
+      "starter": "You",
+      "answer": "You are my teacher in all but name.",
+      "answerZh": "你實際上是我的老師，只欠這個名分。",
+      "highlight": "You are my teacher in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q09",
+      "number": 9,
+      "prompt": "Kim acts as our leader without the title.",
+      "promptZh": "阿琴擔當我們的領隊，卻沒有這個名銜。",
+      "starter": "Kim",
+      "answer": "Kim is our leader in all but name.",
+      "answerZh": "阿琴實際上是我們的領隊，只欠正式名銜。",
+      "highlight": "Kim is our leader in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q10",
+      "number": 10,
+      "prompt": "Is he officially the manager? No, but he does the whole job.",
+      "promptZh": "他是正式的經理嗎？不是，但經理的工作全由他負責。",
+      "starter": "He",
+      "answer": "He is the manager in all but name.",
+      "answerZh": "他實際上是經理，只欠正式名銜。",
+      "highlight": "He is the manager in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q11",
+      "number": 11,
+      "prompt": "She performs all the duties of the team captain without the title.",
+      "promptZh": "她負起隊長的全部職責，卻沒有隊長的名銜。",
+      "starter": "She",
+      "answer": "She is the team captain in all but name.",
+      "answerZh": "她實際上是隊長，只欠正式名銜。",
+      "highlight": "She is the team captain in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q12",
+      "number": 12,
+      "prompt": "This room is used as an art studio. Only the name is missing.",
+      "promptZh": "這個房間用作畫室。只欠這個名稱。",
+      "starter": "This",
+      "answer": "This room is an art studio in all but name.",
+      "answerZh": "這個房間實際上是畫室，只是沒有這樣稱呼。",
+      "highlight": "This room is an art studio in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss463-q13",
+      "number": 13,
+      "prompt": "The only thing my father lacks as the family driver is the title.",
+      "promptZh": "爸爸擔當家中司機的角色，只欠這個名銜。",
+      "starter": "My",
+      "answer": "My father is the family driver in all but name.",
+      "answerZh": "爸爸實際上是家中的司機，只差沒有這樣稱呼他。",
+      "highlight": "My father is the family driver in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q14",
+      "number": 14,
+      "prompt": "They acted as our guides without the title.",
+      "promptZh": "他們當時擔當我們的導遊，卻沒有這個名銜。",
+      "starter": "They",
+      "answer": "They were our guides in all but name.",
+      "answerZh": "他們當時實際上是我們的導遊，只欠正式名銜。",
+      "highlight": "They were our guides in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q15",
+      "number": 15,
+      "prompt": "The project is already a business in practice, though not officially.",
+      "promptZh": "這個計劃實際上已是一門生意，雖然名義上還不是。",
+      "starter": "The",
+      "answer": "The project is already a business in all but name.",
+      "answerZh": "這個計劃實際上已成為一門生意，只是沒有這樣稱呼。",
+      "highlight": "The project is already a business in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q16",
+      "number": 16,
+      "prompt": "Our kitchen served as a classroom without being called one.",
+      "promptZh": "我家的廚房當時用作課室，卻沒有這樣稱呼。",
+      "starter": "Our",
+      "answer": "Our kitchen was a classroom in all but name.",
+      "answerZh": "我家的廚房當時實際上是課室，只是沒有這樣稱呼。",
+      "highlight": "Our kitchen was a classroom in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q17",
+      "number": 17,
+      "prompt": "Despite lacking the title, I did the full job of the office manager.",
+      "promptZh": "我雖沒有辦公室經理的名銜，卻負責這個職位的全部工作。",
+      "starter": "I",
+      "answer": "I was the office manager in all but name.",
+      "answerZh": "我當時實際上是辦公室經理，只欠正式名銜。",
+      "highlight": "I was the office manager in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q18",
+      "number": 18,
+      "prompt": "Is Helen officially the editor? No, but she does all the work of the editor.",
+      "promptZh": "海倫是正式的編輯嗎？不是，但編輯的工作全由她負責。",
+      "starter": "Helen",
+      "answer": "Helen is the editor in all but name.",
+      "answerZh": "海倫實際上是編輯，只欠正式名銜。",
+      "highlight": "Helen is the editor in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q19",
+      "number": 19,
+      "prompt": "The only thing Mum lacks as our personal chef is the title.",
+      "promptZh": "媽媽負責當我們的私人廚師，只欠這個名銜。",
+      "starter": "Mum",
+      "answer": "Mum is our personal chef in all but name.",
+      "answerZh": "媽媽實際上是我們的私人廚師，只差沒有這樣稱呼她。",
+      "highlight": "Mum is our personal chef in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q20",
+      "number": 20,
+      "prompt": "The twins handle all the duties of the organisers without the title.",
+      "promptZh": "這對雙胞胎負責主辦人的所有工作，但沒有這個名銜。",
+      "starter": "The",
+      "answer": "The twins are the organisers in all but name.",
+      "answerZh": "這對雙胞胎實際上是主辦人，只欠正式名銜。",
+      "highlight": "The twins are the organisers in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q21",
+      "number": 21,
+      "prompt": "One corner of the hall functions as a gym without being called one.",
+      "promptZh": "禮堂一角用作健身室，卻沒有這樣稱呼。",
+      "starter": "One",
+      "answer": "One corner of the hall is a gym in all but name.",
+      "answerZh": "禮堂一角實際上已是健身室，只是沒有這樣稱呼。",
+      "highlight": "One corner of the hall is a gym in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q22",
+      "number": 22,
+      "prompt": "Peter did everything our assistant coach would do. He lacked only the title.",
+      "promptZh": "彼得當時負責我們助理教練的全部工作。他只欠這個名銜。",
+      "starter": "Peter",
+      "answer": "Peter was our assistant coach in all but name.",
+      "answerZh": "彼得當時實際上是我們的助理教練，只欠正式名銜。",
+      "highlight": "Peter was our assistant coach in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q23",
+      "number": 23,
+      "prompt": "In practice the two girls are the producers, but officially they are not.",
+      "promptZh": "那兩個女孩實際上是製作人，但名義上並非如此。",
+      "starter": "The",
+      "answer": "The two girls are the producers in all but name.",
+      "answerZh": "那兩個女孩實際上是製作人，只欠正式名銜。",
+      "highlight": "The two girls are the producers in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q24",
+      "number": 24,
+      "prompt": "Although nobody called it a lesson, the meeting was one in practice.",
+      "promptZh": "雖然沒有人說這是一堂課，但那次會議實際上就是一堂課。",
+      "starter": "The",
+      "answer": "The meeting was a lesson in all but name.",
+      "answerZh": "那次會議實際上是一堂課，只是沒有這樣稱呼。",
+      "highlight": "The meeting was a lesson in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss463-q25",
+      "number": 25,
+      "prompt": "Our neighbour still acts as our adviser without the title.",
+      "promptZh": "鄰居仍擔當我們的顧問，卻沒有這個名銜。",
+      "starter": "Our",
+      "answer": "Our neighbour is still our adviser in all but name.",
+      "answerZh": "鄰居實際上仍是我們的顧問，只欠正式名銜。",
+      "highlight": "Our neighbour is still our adviser in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q26",
+      "number": 26,
+      "prompt": "On tour, the only thing she lacked as the group leader was the title.",
+      "promptZh": "旅行期間，她負責領隊的工作，只欠這個名銜。",
+      "starter": "On",
+      "answer": "On tour, she was the group leader in all but name.",
+      "answerZh": "旅行期間，她實際上是領隊，只欠正式名銜。",
+      "highlight": "On tour, she was the group leader in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q27",
+      "number": 27,
+      "prompt": "Is the old factory officially an art gallery? No, but it functions as one.",
+      "promptZh": "舊工廠正式稱為美術館嗎？不是，但它實際上有美術館的功能。",
+      "starter": "The",
+      "answer": "The old factory is an art gallery in all but name.",
+      "answerZh": "舊工廠實際上是美術館，只是沒有這樣稱呼。",
+      "highlight": "The old factory is an art gallery in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q28",
+      "number": 28,
+      "prompt": "The receptionist carries out all the duties of the sales manager without the title.",
+      "promptZh": "接待員負起銷售經理的全部職責，卻沒有這個名銜。",
+      "starter": "The",
+      "answer": "The receptionist is the sales manager in all but name.",
+      "answerZh": "接待員實際上是銷售經理，只欠正式名銜。",
+      "highlight": "The receptionist is the sales manager in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q29",
+      "number": 29,
+      "prompt": "This path serves as the village high street without being called that.",
+      "promptZh": "這條小路起了村中主要街道的作用，但沒有這樣稱呼。",
+      "starter": "This",
+      "answer": "This path is the village high street in all but name.",
+      "answerZh": "這條小路實際上是村裏的主要街道，只是沒有這樣稱呼。",
+      "highlight": "This path is the village high street in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q30",
+      "number": 30,
+      "prompt": "We have been business partners in practice for years, though not officially.",
+      "promptZh": "我們實際上合作做生意已有多年，只是沒有正式的伙伴身分。",
+      "starter": "We",
+      "answer": "We have been business partners in all but name for years.",
+      "answerZh": "我們實際上是生意伙伴已有多年，只欠正式名分。",
+      "highlight": "We have been business partners in all but name for years.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q31",
+      "number": 31,
+      "prompt": "Although she lacks the title, my sister does all the work of the head of the school.",
+      "promptZh": "姐姐雖沒有校長名銜，卻負責校長的所有工作。",
+      "starter": "My",
+      "answer": "My sister is the head of the school in all but name.",
+      "answerZh": "姐姐實際上是校長，只欠正式名銜。",
+      "highlight": "My sister is the head of the school in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q32",
+      "number": 32,
+      "prompt": "Since May, he has acted as the club treasurer without holding the title.",
+      "promptZh": "自五月起，他一直擔當學會司庫，卻沒有這個名銜。",
+      "starter": "Since",
+      "answer": "Since May, he has been the club treasurer in all but name.",
+      "answerZh": "自五月起，他實際上一直是學會的司庫，只欠正式名銜。",
+      "highlight": "Since May, he has been the club treasurer in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q33",
+      "number": 33,
+      "prompt": "The race was never called a test of strength. In practice it was one.",
+      "promptZh": "那場比賽從未被稱為力量測試。實際上它就是力量測試。",
+      "starter": "The",
+      "answer": "The race was a test of strength in all but name.",
+      "answerZh": "那場比賽實際上是力量測試，只是沒有這樣稱呼。",
+      "highlight": "The race was a test of strength in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q34",
+      "number": 34,
+      "prompt": "At weekends, the desk serves as a dining table without being called one.",
+      "promptZh": "每逢週末，書桌用作飯桌，卻沒有這樣稱呼。",
+      "starter": "At",
+      "answer": "At weekends, the desk is a dining table in all but name.",
+      "answerZh": "每逢週末，書桌實際上是飯桌，只是沒有這樣稱呼。",
+      "highlight": "At weekends, the desk is a dining table in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q35",
+      "number": 35,
+      "prompt": "The only thing the woman at the front desk lacks as the director is the title.",
+      "promptZh": "接待處的女士負責主管的工作，只欠正式名銜。",
+      "starter": "The",
+      "answer": "The woman at the front desk is the director in all but name.",
+      "answerZh": "接待處的女士實際上是主管，只欠正式名銜。",
+      "highlight": "The woman at the front desk is the director in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q36",
+      "number": 36,
+      "prompt": "During the project, the children were the teachers in practice, though not officially.",
+      "promptZh": "專題研習期間，孩子們其實在當老師，只是名義上並非如此。",
+      "starter": "During",
+      "answer": "During the project, the children were the teachers in all but name.",
+      "answerZh": "專題研習期間，孩子們實際上是老師，只欠這個名分。",
+      "highlight": "During the project, the children were the teachers in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q37",
+      "number": 37,
+      "prompt": "I have performed all the duties of the school paper’s reporter since September without the title.",
+      "promptZh": "我從九月起負責校報記者的全部工作，卻沒有正式名銜。",
+      "starter": "I",
+      "answer": "I have been the school paper’s reporter in all but name since September.",
+      "answerZh": "自九月起，我實際上一直是校報記者，只欠正式名銜。",
+      "highlight": "I have been the school paper’s reporter in all but name since September.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss463-q38",
+      "number": 38,
+      "prompt": "Is the new fee officially a price increase? No, but that is what it amounts to.",
+      "promptZh": "新收費正式算是加價嗎？不算，但實際上等同加價。",
+      "starter": "The",
+      "answer": "The new fee is a price increase in all but name.",
+      "answerZh": "新收費實際上是加價，只是沒有這樣稱呼。",
+      "highlight": "The new fee is a price increase in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q39",
+      "number": 39,
+      "prompt": "Although they lacked the title, they were the supervisors in practice.",
+      "promptZh": "雖然沒有主管的名銜，他們當時實際上是主管。",
+      "starter": "They",
+      "answer": "They were the supervisors in all but name.",
+      "answerZh": "他們當時實際上是主管，只欠正式名銜。",
+      "highlight": "They were the supervisors in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q40",
+      "number": 40,
+      "prompt": "Our teacher acted as the leader of the campaign without the title.",
+      "promptZh": "老師負責領導這次行動，卻沒有領袖的名銜。",
+      "starter": "Our",
+      "answer": "Our teacher was the leader of the campaign in all but name.",
+      "answerZh": "老師當時實際上是這次行動的領袖，只欠正式名銜。",
+      "highlight": "Our teacher was the leader of the campaign in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q41",
+      "number": 41,
+      "prompt": "Nobody called the extra class a second exam. In practice that is what it was.",
+      "promptZh": "沒有人說那堂額外的課是第二次考試。實際上正是如此。",
+      "starter": "The",
+      "answer": "The extra class was a second exam in all but name.",
+      "answerZh": "那堂額外的課實際上是第二次考試，只是沒有這樣稱呼。",
+      "highlight": "The extra class was a second exam in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q42",
+      "number": 42,
+      "prompt": "During the winter, the empty shop served as a community centre without being called one.",
+      "promptZh": "冬天那段日子，空置店舖用作社區中心，卻沒有這樣稱呼。",
+      "starter": "During",
+      "answer": "During the winter, the empty shop was a community centre in all but name.",
+      "answerZh": "冬天那段日子，那間空置店舖實際上是社區中心，只是沒有這樣稱呼。",
+      "highlight": "During the winter, the empty shop was a community centre in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q43",
+      "number": 43,
+      "prompt": "The pianist who arranged our concerts did everything the tour manager would do. Only the title was missing.",
+      "promptZh": "安排我們音樂會的鋼琴家當時負責巡演經理的全部工作。只欠正式名銜。",
+      "starter": "The",
+      "answer": "The pianist who arranged our concerts was the tour manager in all but name.",
+      "answerZh": "安排我們音樂會的鋼琴家當時實際上就是巡演經理，只欠正式名銜。",
+      "highlight": "The pianist who arranged our concerts was the tour manager in all but name.",
+      "acceptedAnswers": [
+        "The pianist that arranged our concerts was the tour manager in all but name."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q44",
+      "number": 44,
+      "prompt": "Although nobody calls it a training session, the weekly meeting is one in practice.",
+      "promptZh": "雖然沒有人把每週會議稱為培訓課，但它實際上就是培訓課。",
+      "starter": "The",
+      "answer": "The weekly meeting is a training session in all but name.",
+      "answerZh": "每週的會議實際上就是培訓課，只是沒有這樣稱呼。",
+      "highlight": "The weekly meeting is a training session in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q45",
+      "number": 45,
+      "prompt": "On our last trip, the driver acted as our local guide without the title.",
+      "promptZh": "上次旅行期間，司機擔當我們的地陪，卻沒有這個名銜。",
+      "starter": "On",
+      "answer": "On our last trip, the driver was our local guide in all but name.",
+      "answerZh": "上次旅行期間，司機實際上是我們的地陪，只欠正式名銜。",
+      "highlight": "On our last trip, the driver was our local guide in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q46",
+      "number": 46,
+      "prompt": "For the last ten years, the sisters have been the owners of the flat in practice, though not officially.",
+      "promptZh": "過去十年，兩姐妹實際上一直是這個單位的業主，只是名義上並非如此。",
+      "starter": "For",
+      "answer": "For the last ten years, the sisters have been the owners of the flat in all but name.",
+      "answerZh": "過去十年，兩姐妹實際上一直是這個單位的業主，只欠正式名分。",
+      "highlight": "For the last ten years, the sisters have been the owners of the flat in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q47",
+      "number": 47,
+      "prompt": "Was my first job officially a course in customer service? No, but in practice it was one.",
+      "promptZh": "我的第一份工作正式來說是個顧客服務課程嗎？不是，但實際上是。",
+      "starter": "My",
+      "answer": "My first job was a course in customer service in all but name.",
+      "answerZh": "我的第一份工作實際上是一個顧客服務課程，只是沒有這樣稱呼。",
+      "highlight": "My first job was a course in customer service in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q48",
+      "number": 48,
+      "prompt": "Since the market opened, the footbridge has served as a meeting place without being called one.",
+      "promptZh": "自街市開業以來，行人天橋一直是聚會地點，卻沒有這樣稱呼。",
+      "starter": "Since",
+      "answer": "Since the market opened, the footbridge has been a meeting place in all but name.",
+      "answerZh": "自街市開業以來，行人天橋實際上一直是聚會地點，只是沒有這樣稱呼。",
+      "highlight": "Since the market opened, the footbridge has been a meeting place in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q49",
+      "number": 49,
+      "prompt": "The boy who picks the team carries out all the duties of our captain without the title.",
+      "promptZh": "挑選隊員的男孩負起我們隊長的全部職責，卻沒有隊長的名銜。",
+      "starter": "The",
+      "answer": "The boy who picks the team is our captain in all but name.",
+      "answerZh": "挑選隊員的男孩實際上是我們的隊長，只欠正式名銜。",
+      "highlight": "The boy who picks the team is our captain in all but name.",
+      "acceptedAnswers": [
+        "The boy that picks the team is our captain in all but name."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss463-q50",
+      "number": 50,
+      "prompt": "During the move, our neighbour played the part of a member of the family in every way. Only the title was missing.",
+      "promptZh": "搬家時，鄰居完全擔當了家人的角色。只欠這個名分。",
+      "starter": "During",
+      "answer": "During the move, our neighbour was a member of the family in all but name.",
+      "answerZh": "搬家期間，鄰居實際上是我們家的一分子，只欠這個名分。",
+      "highlight": "During the move, our neighbour was a member of the family in all but name.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Subject + be + noun phrase + in all but name.",
+  "example": "She is the department manager in all but name.",
+  "exampleZh": "她實際上已是部門經理，只欠正式名銜。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss463.pdf",
+    "briefPage": 118,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "0cb9539fd9abc5625186d51960ff436756acdab4d8bbec18d57de0e102f10251",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss463.7482fe8d46acadc2a2582c249d73572b.bin",
+    "bytes": 3327744,
+    "sha256": "7482fe8d46acadc2a2582c249d73572bf3fdb39f72a58542aa792a3ebbf16641",
+    "ranges": {
+      "ss463-example-01": [
+        0,
+        26688,
+        "7d8bdd0e1d8ff7a4b90ab4a93d12bcb84f644c733634639f784123233d5cc7c0"
+      ],
+      "ss463-example-02": [
+        26688,
+        26880,
+        "907815c49c6ed910f187aa9b410dc3ae41febcf75ce726885c7bd2011ef2c467"
+      ],
+      "ss463-q01:prompt": [
+        53568,
+        24000,
+        "619f8b7a990ab97132aface451b983eef9a8a903483a4012617933fabe6709f3"
+      ],
+      "ss463-q01:answer": [
+        77568,
+        21504,
+        "8c64c40b895a5e39f1b6d7e835336f809fbee0dfa29ae71e8b83ffc6db6b37ae"
+      ],
+      "ss463-q02:prompt": [
+        99072,
+        26880,
+        "34440c6dc2d67b50f9ac7e8d6b579dcc63e739e7db18666e34972f96d0d21d41"
+      ],
+      "ss463-q02:answer": [
+        125952,
+        22080,
+        "3cbca9d3f3808bc635e4a9dd617115dba769b8b0f7a3793051799692c07536b1"
+      ],
+      "ss463-q03:prompt": [
+        148032,
+        31104,
+        "55dac2c7e0e03610f10c0b51743111e4d7397665c2fc029023198b71129f9f79"
+      ],
+      "ss463-q03:answer": [
+        179136,
+        21120,
+        "e60be024a7a74a39f899120103b3385f84e20b16e162d89bdc47f4b1ead1d7b4"
+      ],
+      "ss463-q04:prompt": [
+        200256,
+        24000,
+        "64ac138adb35755eea36cef4393e7f080e0ece9e155e8fa01beab8055c8a1ccd"
+      ],
+      "ss463-q04:answer": [
+        224256,
+        21504,
+        "810bc33ccfbfbdce1f03ae6eb1e586c9a5c0134a3b7bdff3aa90c0cb3b58f88f"
+      ],
+      "ss463-q05:prompt": [
+        245760,
+        28416,
+        "21dfebadd3d60cbad4e40cbda2ee012e1de8a641025bb8a22554de4dd561158b"
+      ],
+      "ss463-q05:answer": [
+        274176,
+        23232,
+        "a34a29c7940ed42fcc4c409b5680befee77e947ea58e50517895efae940d2a1c"
+      ],
+      "ss463-q06:prompt": [
+        297408,
+        32256,
+        "3b4c1a77737cf5425a839a26aff367ec4ecabc58201693fabbbb00b1eda93d32"
+      ],
+      "ss463-q06:answer": [
+        329664,
+        20928,
+        "85841d2cfe2eb038cab76fc020443a803a443299e6b158171ad2e63fdc3673c6"
+      ],
+      "ss463-q07:prompt": [
+        350592,
+        30720,
+        "c4bc42e8569ef6d503ee0df3385f904007947d6bacddeef47ead6d01d8ed3a6c"
+      ],
+      "ss463-q07:answer": [
+        381312,
+        23808,
+        "c8661c5fcf3b3eabce9dbc31271827eb5df093948430099c0c95321ed6ec7746"
+      ],
+      "ss463-q08:prompt": [
+        405120,
+        28992,
+        "a2b490eba0560eaf0058d04ed5c03b611f35a68a5d800ca1390fb7aa3b480c0d"
+      ],
+      "ss463-q08:answer": [
+        434112,
+        22080,
+        "19c27db3b341404553630b480f51fc23be2df020f965c788cfd662345474591f"
+      ],
+      "ss463-q09:prompt": [
+        456192,
+        24576,
+        "58803ac79289d791ede0d290131ddd71391cf6d6afe5cb72345ec3b806a211ef"
+      ],
+      "ss463-q09:answer": [
+        480768,
+        22080,
+        "f803290d91e7827afa74161b45ac78ed5e58739dee8d1afafae360de18660de2"
+      ],
+      "ss463-q10:prompt": [
+        502848,
+        33984,
+        "76751de3c43c1b9d6c1483c960fda36762bb297d490702b1f3eaa3abd3eb1939"
+      ],
+      "ss463-q10:answer": [
+        536832,
+        21504,
+        "7a494aa36f291342204f5ee30c3ae5400706b6517d01dd4ad3b54a9040163ea7"
+      ],
+      "ss463-q11:prompt": [
+        558336,
+        33600,
+        "bf51811e7bdce70c43851773c7d9d83136504eafa5826269c6b5306e9fb1ffdb"
+      ],
+      "ss463-q11:answer": [
+        591936,
+        23808,
+        "daffd22a96204c266ee1a8b920c7dd3c1fb0688efa9083923e41da5be62ff04d"
+      ],
+      "ss463-q12:prompt": [
+        615744,
+        37056,
+        "e43fa307248ea5b91821309985fc29499b11b00d5b2279f5f5f5ed19fc4f4a91"
+      ],
+      "ss463-q12:answer": [
+        652800,
+        26688,
+        "6197a1bef510d0e0ed4356065d801434a3a9c9fe7adfc3ef9528306e96445138"
+      ],
+      "ss463-q13:prompt": [
+        679488,
+        35904,
+        "effbf2a1c6731ec46b817d8ebe8f0f3d7dfc0a9114365d3951b80f44dd3b8077"
+      ],
+      "ss463-q13:answer": [
+        715392,
+        28608,
+        "4b312e30399a8bbca76aa12315479ee3a6d623a1290c9353b1fdf8d67f98866c"
+      ],
+      "ss463-q14:prompt": [
+        744000,
+        24384,
+        "cdab98f4610480389ec32019038146581a6eff74a3861bef83f6e4dfd56189d2"
+      ],
+      "ss463-q14:answer": [
+        768384,
+        21696,
+        "70b65267dffb7d48671ff18355cd8002cc73765829b39959ce8cef0ed3981367"
+      ],
+      "ss463-q15:prompt": [
+        790080,
+        35904,
+        "f5ea0c8894c24c878dc99205d6b9d8ddf0db9bb2eb61df2dd05e364c42b8e407"
+      ],
+      "ss463-q15:answer": [
+        825984,
+        27648,
+        "cc5f8d2ccf894f5d81909bbc982764597681f14cd72d5ecd3ba1817e300985f8"
+      ],
+      "ss463-q16:prompt": [
+        853632,
+        31296,
+        "d99e76192361a2d1303f61e3cba8ddeb3f85c6bbf7372919dd4e5aca3e982876"
+      ],
+      "ss463-q16:answer": [
+        884928,
+        25344,
+        "d7d3912db8403d74c4b8b9f190eb36d8dd9f1f12d2286c9c7a7ce7054c85d77e"
+      ],
+      "ss463-q17:prompt": [
+        910272,
+        38784,
+        "19a23351314e82f76af193fa7f1e17518d8778acab0ff01df046ad6c7e0a1e48"
+      ],
+      "ss463-q17:answer": [
+        949056,
+        25344,
+        "e26447402b50bb1a11ca0f217fca5fdd9fa800c40af8b29764d5e006f383d69a"
+      ],
+      "ss463-q18:prompt": [
+        974400,
+        40512,
+        "0af3ad3d13ecaee4eda8016dc4f6cdd6f1d6da350a41c2a7b11ef481f9d7e705"
+      ],
+      "ss463-q18:answer": [
+        1014912,
+        23808,
+        "027553d471a2478e3a0e92488916caba120d406943ea364ae521f053b4e5077a"
+      ],
+      "ss463-q19:prompt": [
+        1038720,
+        32832,
+        "9b256c7bdc5036119de5bdd521c8c6701ab1ebe0784a5b48f1a6374a23388776"
+      ],
+      "ss463-q19:answer": [
+        1071552,
+        25344,
+        "1579aa8dafe9b6504ea955720c416ac10d3e179b776bff0617ad3074651bdb83"
+      ],
+      "ss463-q20:prompt": [
+        1096896,
+        36288,
+        "5114610c46f9c8757cd6e52da73cd6a6847c50442dbd61f28713fd6f134e523c"
+      ],
+      "ss463-q20:answer": [
+        1133184,
+        27456,
+        "472e49e55930b84c4972680e505c6f2b813fb2e3c96778d640b098843b67f33d"
+      ],
+      "ss463-q21:prompt": [
+        1160640,
+        36672,
+        "caf6baeaf0087dff229ab39e9975c9011cc9bd49c1030295938f23a18cbd35bd"
+      ],
+      "ss463-q21:answer": [
+        1197312,
+        28992,
+        "0df4eb4fccbf109bd4ce052942c3a964feae3aa9e9afbbce0bcdd35ec5179aba"
+      ],
+      "ss463-q22:prompt": [
+        1226304,
+        40320,
+        "aea5a3fe80846fcc1b02c712b8fd0c323c6d8b04d6628c48b8e0e5c9e7541675"
+      ],
+      "ss463-q22:answer": [
+        1266624,
+        27264,
+        "54553eb3fcb4c9758c3e4a60c4ecd5795a6771c5c7d5e925dd3d79ab71f2c26c"
+      ],
+      "ss463-q23:prompt": [
+        1293888,
+        38976,
+        "c5951bd69dc22346c36167ff17a2a4e9bfe42357cdb69edb3b7e5ea4b347df1a"
+      ],
+      "ss463-q23:answer": [
+        1332864,
+        26880,
+        "fc39c324945443c2348ffcb9d5455b10043151ca7719c6ac913d95cd60e6f32b"
+      ],
+      "ss463-q24:prompt": [
+        1359744,
+        35136,
+        "7021b36b71f2c10cf890ab72999d3b3e922db079d2600d1faa8b9d02332b68c8"
+      ],
+      "ss463-q24:answer": [
+        1394880,
+        24384,
+        "00426791503593b6e9d3ab62e36f5bdbef3ac9bf1ae14cf214e30454863e8ddb"
+      ],
+      "ss463-q25:prompt": [
+        1419264,
+        29952,
+        "f4869a5daf03e523ad82273b981cef20cb06f5550441cf3f02c0b191a50073a3"
+      ],
+      "ss463-q25:answer": [
+        1449216,
+        26880,
+        "7ed43fbdd3421b911ec5cc6afcfb48d20e3f37ac4cf333b87defa70d4ca879ec"
+      ],
+      "ss463-q26:prompt": [
+        1476096,
+        34944,
+        "e044f45345fd20f0e8db74bada537799a1b3a105661bab9c11f15d2fc1b850bd"
+      ],
+      "ss463-q26:answer": [
+        1511040,
+        27840,
+        "18a7f8049edba81307d1af0b88c5adebad4816d2beedbcba4c1f83acaf08f71c"
+      ],
+      "ss463-q27:prompt": [
+        1538880,
+        42048,
+        "211cc084837bf4742b4d50016d0e47fbc1978188d464720fd4f76428afc0528a"
+      ],
+      "ss463-q27:answer": [
+        1580928,
+        29952,
+        "375d2cc0a8f03cc29b90c757f8d6157fc10faf2d294212f8eac41dc8c482933a"
+      ],
+      "ss463-q28:prompt": [
+        1610880,
+        41280,
+        "4f4ca027a03d6fb49798cfe8e2c6d350e10de7aadc3afdae6f9d5f05c734e13c"
+      ],
+      "ss463-q28:answer": [
+        1652160,
+        30528,
+        "cba8005f6c66e5242417fa877a557e24978c88b4477e33c19cbfadcd12156de8"
+      ],
+      "ss463-q29:prompt": [
+        1682688,
+        34752,
+        "4a4a5fbe75087c544c7ff91d0d78f8f78a3c1f4fa33123d2440e156b3fef53a0"
+      ],
+      "ss463-q29:answer": [
+        1717440,
+        29376,
+        "b1a2916abdc0c3400d1c95dea0225ae0512e1f681381274c53c2de8ddece9a83"
+      ],
+      "ss463-q30:prompt": [
+        1746816,
+        36480,
+        "d15d30dbe26ce4626976c5bbbb472d88f1a50986a29da489086969d5df98d739"
+      ],
+      "ss463-q30:answer": [
+        1783296,
+        28800,
+        "7e257f3449073e64682fe09eed7207d149d3406128159cfc7231e5c62dedfb9a"
+      ],
+      "ss463-q31:prompt": [
+        1812096,
+        40320,
+        "e2071de695656ce86061768ece72e1b16edbd2255c553ebbf39fd8bc30417fa6"
+      ],
+      "ss463-q31:answer": [
+        1852416,
+        28800,
+        "0b908e401fbfa652507b4389b5c3fed1a0ff43d3a84f0b24ff64a33ba083c29b"
+      ],
+      "ss463-q32:prompt": [
+        1881216,
+        36864,
+        "3927b8c8209ead3b50f2468e8f13732e3eb513a7fad911e3d5fb55291e17bf59"
+      ],
+      "ss463-q32:answer": [
+        1918080,
+        30528,
+        "cce839023c97d1fea92bfed176a985dd0d1f40927e71fb1b6c48b85a31b69375"
+      ],
+      "ss463-q33:prompt": [
+        1948608,
+        37248,
+        "e1d160a6b69cb8ecc529b97c171da31607c911fa9b60c6937bc9a7150afd674a"
+      ],
+      "ss463-q33:answer": [
+        1985856,
+        26688,
+        "e8b155d68fd9c149a13864752e3cf0c8c5a1d51c03cc704ed2d319027441aec6"
+      ],
+      "ss463-q34:prompt": [
+        2012544,
+        39168,
+        "cb5665b8b8f9878017605436fee9df9d8a0afb7499ccd86811a23175f3d43bf0"
+      ],
+      "ss463-q34:answer": [
+        2051712,
+        33216,
+        "8adf218c74f945d6d19720710a2500bf025d08f1c6080393f1bde479587f08d2"
+      ],
+      "ss463-q35:prompt": [
+        2084928,
+        40704,
+        "a0ee55f21dd08b26bcb9c558c6748e7615615db8791dfa3f685d01cbda2a2de4"
+      ],
+      "ss463-q35:answer": [
+        2125632,
+        32640,
+        "c9672587389b7d0604f0f573e9b9db67f6e351185d6059c76b47e78bb13fa166"
+      ],
+      "ss463-q36:prompt": [
+        2158272,
+        40512,
+        "b0cf4f8c19ce8617bf4a576c47b43dd6998d5b469df80cceefe0f3e6488064b4"
+      ],
+      "ss463-q36:answer": [
+        2198784,
+        32832,
+        "4bcc4ec0e5e7c448fc144902453fd2e90afaba4aa4d140acc80eba74b1f15ad8"
+      ],
+      "ss463-q37:prompt": [
+        2231616,
+        46656,
+        "4866ddfcc3f7cada15b4e3f518dc3621f9093e4f9de3745e660b6657511a7f68"
+      ],
+      "ss463-q37:answer": [
+        2278272,
+        34944,
+        "04d543046bd0166a6c69bb67a020c8bac79e3f5c7f877521b95be0fed4a5dd1a"
+      ],
+      "ss463-q38:prompt": [
+        2313216,
+        42048,
+        "c84414008167164ff4e13defe4685f574bfb81856d6c6353e008158b9a9f03f3"
+      ],
+      "ss463-q38:answer": [
+        2355264,
+        27648,
+        "bf528e21a225956b3e2ff5f6c24b7fd7c714f7d2cf6a89e27fd5f0514a64e6a2"
+      ],
+      "ss463-q39:prompt": [
+        2382912,
+        35520,
+        "a52074e9004afb8607ea14d8367da9b3a014b0ffa14fc3a72eca00844084a279"
+      ],
+      "ss463-q39:answer": [
+        2418432,
+        24384,
+        "317f76970cdbd5e2fc7d9c1095021e764a6ee003c5c8eeeab802b70868094d40"
+      ],
+      "ss463-q40:prompt": [
+        2442816,
+        35712,
+        "c444da3ca37c04d8f90834bb956884e12b5ba7a587653e990672c35372ed9ac8"
+      ],
+      "ss463-q40:answer": [
+        2478528,
+        31872,
+        "e4ce95213e16f00d9b7a9004b189d9deb0d712be4af032a2cf3a6f5284e98f74"
+      ],
+      "ss463-q41:prompt": [
+        2510400,
+        44928,
+        "564eccbbfed625a4f96955e385301c2605a48483defa12ea3a06a57bd7830244"
+      ],
+      "ss463-q41:answer": [
+        2555328,
+        31104,
+        "1c2da06a63dbff26bf53ef5e9c8630a9f6463e3fd269cba4d0c39b4b77561ca2"
+      ],
+      "ss463-q42:prompt": [
+        2586432,
+        44352,
+        "120050a3872e4021f21904febdef1db852c4c479a0eb942813305561ad130dad"
+      ],
+      "ss463-q42:answer": [
+        2630784,
+        37248,
+        "8dd698f7b0be9a6691abc1e0136147524daeabd869de6d26e1e82aaada456bcc"
+      ],
+      "ss463-q43:prompt": [
+        2668032,
+        53568,
+        "2fb33a2f819bfdf33a3bcc8faaa1b11ef9051fa2752cf186aa64b2142bd5a522"
+      ],
+      "ss463-q43:answer": [
+        2721600,
+        39360,
+        "e336fa43223a481abf5951dbb86506d9059f00c8d1a71948792a41aaeabc4adc"
+      ],
+      "ss463-q44:prompt": [
+        2760960,
+        42048,
+        "680d9cfda28072eabb3c700f5f0571c00a446725ff305b949e654be5b96b8ea8"
+      ],
+      "ss463-q44:answer": [
+        2803008,
+        29760,
+        "fb410e67f07251857a231ef4102d8d75036d1907b7321106009cdd787957157e"
+      ],
+      "ss463-q45:prompt": [
+        2832768,
+        38976,
+        "d93a4b012d20e85c9dec2c822b57deca2e686d672ef12c9e4c914562984fae6a"
+      ],
+      "ss463-q45:answer": [
+        2871744,
+        35520,
+        "f6e1972c3a3883013b2a1266e16d55f889be55e1aa96b8d7f50ae0359dabe31f"
+      ],
+      "ss463-q46:prompt": [
+        2907264,
+        50112,
+        "842b3ef4931837076f6f0606097198bbdafd71aca02ee105a6efc5af753599c2"
+      ],
+      "ss463-q46:answer": [
+        2957376,
+        41472,
+        "c09cb30a1731039eea56e95e8efa70bbf9394ec917a5b5cd14f5c9ce25194624"
+      ],
+      "ss463-q47:prompt": [
+        2998848,
+        49728,
+        "ae5ba5567fdc78d44797b0f3d9e3b0da1a577e36cb973ba997a85364dc2619ef"
+      ],
+      "ss463-q47:answer": [
+        3048576,
+        34560,
+        "ca9772ec565d3a96950ed5ecf85d769b1ca381c4d7eb304b46fc65e4c7fcf504"
+      ],
+      "ss463-q48:prompt": [
+        3083136,
+        45504,
+        "a7447afd54fe381a1755575ba1b3d0a0a4faddbce57baa9373c51880f542b2f4"
+      ],
+      "ss463-q48:answer": [
+        3128640,
+        39360,
+        "47197b5837578917d91ba4ada559fa892ff9068c681258b22697181135c9aae2"
+      ],
+      "ss463-q49:prompt": [
+        3168000,
+        42048,
+        "21808bb4f88d2a04ec4e0695b415c3911f6d4a16bfae3d95a1f07fe3a4ac3b99"
+      ],
+      "ss463-q49:answer": [
+        3210048,
+        30528,
+        "7bf2502e96dacec97b20b3508655a4fbf850f7c717bb68fdc5f7a0b8c3963d58"
+      ],
+      "ss463-q50:prompt": [
+        3240576,
+        52800,
+        "1b09a8c8da3597f874a0709af1014f69e950cf161a6c4c4ff79c8f49d6bd5c73"
+      ],
+      "ss463-q50:answer": [
+        3293376,
+        34368,
+        "b61500f99870d86410b829755afc3f165df09caaff4584f42b760bd64c7162fc"
+      ]
+    }
+  }
+}

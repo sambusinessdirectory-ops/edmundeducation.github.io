@@ -1,0 +1,1771 @@
+{
+  "id": "ss442",
+  "order": 442,
+  "slug": "just-so-were-clear-shared-arrangements",
+  "title": "「Just so we're clear」先說清楚大家的安排",
+  "titleZh": "「Just so we're clear」先說清楚大家的安排",
+  "titleEn": "Confirming shared arrangements with “Just so we're clear”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss442-formula-01",
+      "formula": "Just so we're clear, + clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss442-example-01",
+      "en": "Just so we're clear, the figures must not be shared outside the team.",
+      "zh": "先跟大家說清楚，這些數字不可向團隊以外的人透露。",
+      "highlight": "Just so we're clear"
+    },
+    {
+      "id": "ss442-example-02",
+      "en": "Just so we're clear, I'll bring the food and you'll bring the plates.",
+      "zh": "先核對一下分工，我會帶食物，你會帶碟子。",
+      "highlight": "Just so we're clear"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss442-benefit-01",
+      "zh": "開會前先重申資料的使用範圍，可以減少誤傳。第一個例句直接說明不可對外透露數字，讓大家可以按同一個要求處理資料。",
+      "en": "Before a meeting, a reminder about who may receive information can prevent mistakes. The first example identifies the limit on sharing so everyone can follow the same instruction.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss442-benefit-02",
+      "zh": "約朋友聚餐時，第二個例句把兩人的分工放在一起。大家一聽便能核對自己要帶甚麼，也有機會在出發前補充或更正。",
+      "en": "For a meal with friends, the second example puts two people's duties together. Both can check what to bring and make corrections before setting out.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss442-benefit-03",
+      "zh": "交代時間時，可以分清楚哪個時間開始入場，哪個時間才正式開場。用 we 把自己和聽者包括在內，再配合平和的語調，可以請大家一起核對安排。",
+      "en": "When giving times, distinguish when people can go in from when a show begins. Using “we” includes the listener. With a calm tone, it can invite everyone to check the arrangements together.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss442-benefit-04",
+      "zh": "把「I want to make sure we all understand the arrangement」縮短成一句開首，可以把時間留給真正要核對的細節，適合小組討論和日常對話。",
+      "en": "A short opening can replace “I want to make sure we all understand the arrangement”. This leaves more time for the practical details in a group discussion or everyday conversation.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss442-rule-01",
+      "zh": "固定開首是「Just so we're clear」。這裏 so 表示目的，意思近似「為了讓大家都清楚」。we 包括說話者和聽者，即使後面只說 I 或 you 的工作也不改變。",
+      "en": "Use “Just so we're clear”. Here “so” expresses purpose, roughly “to make sure we both understand”. Keep the inclusive “we” even if the main clause describes a duty for just “I” or “you”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss442-rule-02",
+      "zh": "句首的「we're」是 we are 的縮寫，要保留撇號。不要寫成過去式 were。clear 後加逗號，再寫完整的陳述句。",
+      "en": "“We're” is short for “we are”. Keep the apostrophe so the word stays distinct from the past tense “were”. Add a comma after “clear”, then write a complete statement.",
+      "examples": [
+        "Just so we're clear, I will collect the tickets."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss442-rule-03",
+      "zh": "原句若用「To avoid confusion」或「So that everyone understands」，把這部分換成本課開首。若原句把目的放在句末，改寫時要將這重意思移到句首。",
+      "en": "Replace “To avoid confusion” or “So that everyone understands” with the new opening. If the purpose comes last, move that idea to the beginning.",
+      "examples": [
+        "The blue bags are for recycling, just to avoid confusion.",
+        "Just so we're clear, the blue bags are for recycling."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss442-rule-04",
+      "zh": "如第一句只是請大家核對安排，而第二句才說出細節，就把第二句放在逗號後。若問題問分工，保留答句所用的 I、you、we 和人名，讓各人清楚自己的責任。若答句中的 it 或 them 指問題提過的人或事物，要寫回原來的名詞詞組。",
+      "en": "If the first sentence asks everyone to check the arrangement and the second supplies the details, put the second after the comma. For a question about duties, keep “I”, “you”, “we” and names as given in the reply. Replace “it” or “them” in a reply with the noun phrase it refers to in the question.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss442-rule-05",
+      "zh": "原句若有 and、but 或 not 來分清兩項安排，要按原次序保留。特別留意 by 表示不遲於某個時間，at 則指出確切時間。",
+      "en": "Keep both parts in order when “and”, “but” or “not” distinguishes two details. Pay attention to “by” for a deadline and “at” for an exact time.",
+      "examples": [
+        "Just so we're clear, you must arrive by noon and the tour begins at twelve thirty."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss442-rule-06",
+      "zh": "這個開首可以用來平和地核對分工，也可以用較堅定的語氣重申界線。本課以共同安排為主，說話時用平穩的語調，給對方機會提出更正。",
+      "en": "This opening can coordinate plans or firmly restate a boundary. Here you are checking shared arrangements. Use a calm tone that gives the listener room to correct a detail.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss442-rule-07",
+      "zh": "若想請對方核對你複述的內容，可用「Let me see if I've got this right」。如想委婉地核對自己的想法，可用「Am I right in thinking that」。本課則直接說出大家需要清楚的事項。",
+      "en": "“Let me see if I've got this right” checks a restatement. “Am I right in thinking that” checks an interpretation tentatively. Here you state what everyone needs to know.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss442-rule-08",
+      "zh": "遇到令人意外的含意，可用「Am I to understand that」追問。若要對方判斷你的概括是否恰當，可用「Would it be fair to say that」。這兩句都是問題，本課的例句則是陳述句。",
+      "en": "“Am I to understand that” can probe a surprising implication. “Would it be fair to say that” asks whether a summary is fair. Both are questions. The models here are statements.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題以「Just so we're clear」開首，逗號後用陳述句說明共同安排，寫成一句。用這個開首代替原來表示避免誤會或核對安排的字句。",
+      "保留原來的人稱、時態、語氣、時間和分工。若題目先問後答，把答句所列的安排放在逗號後，如有需要寫回問題中的名詞。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Begin each answer with “Just so we're clear” followed by a comma. State the arrangement in one sentence. Use the opening in place of words about avoiding confusion or checking a shared plan.",
+      "Keep the people, tenses, force, times and duties. If the source has a question and a reply, put the arrangement in the reply after the comma and restore a noun from the question where needed.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss442-q01",
+      "number": 1,
+      "prompt": "To avoid confusion, we meet here.",
+      "promptZh": "為免混淆，我們在這裏集合。",
+      "starter": "Just",
+      "answer": "Just so we're clear, we meet here.",
+      "answerZh": "大家先說清楚，我們在這裏集合。",
+      "highlight": "Just so we're clear, we meet here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q02",
+      "number": 2,
+      "prompt": "So that we both know the plan, I will cook.",
+      "promptZh": "為了讓我們兩人都清楚安排，先說明一下，由我做飯。",
+      "starter": "Just",
+      "answer": "Just so we're clear, I will cook.",
+      "answerZh": "先核對一下，由我做飯。",
+      "highlight": "Just so we're clear, I will cook.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q03",
+      "number": 3,
+      "prompt": "Let us confirm the order. You go first.",
+      "promptZh": "我們來核對次序。你先開始。",
+      "starter": "Just",
+      "answer": "Just so we're clear, you go first.",
+      "answerZh": "先確認一下，由你先開始。",
+      "highlight": "Just so we're clear, you go first.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q04",
+      "number": 4,
+      "prompt": "Sam is driving, just to avoid confusion.",
+      "promptZh": "為免混淆，阿森負責駕車。",
+      "starter": "Just",
+      "answer": "Just so we're clear, Sam is driving.",
+      "answerZh": "大家先說清楚，由阿森駕車。",
+      "highlight": "Just so we're clear, Sam is driving.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q05",
+      "number": 5,
+      "prompt": "Just to clarify, the shop closes at six.",
+      "promptZh": "先澄清一下，店舖六時關門。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the shop closes at six.",
+      "answerZh": "先說清楚，店舖六時關門。",
+      "highlight": "Just so we're clear, the shop closes at six.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q06",
+      "number": 6,
+      "prompt": "When do we start? We start now.",
+      "promptZh": "我們何時開始？我們現在開始。",
+      "starter": "Just",
+      "answer": "Just so we're clear, we start now.",
+      "answerZh": "大家先確認一下，我們現在開始。",
+      "highlight": "Just so we're clear, we start now.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q07",
+      "number": 7,
+      "prompt": "So everyone understands, they will pay.",
+      "promptZh": "讓大家都清楚，費用由他們支付。",
+      "starter": "Just",
+      "answer": "Just so we're clear, they will pay.",
+      "answerZh": "先說清楚，費用由他們支付。",
+      "highlight": "Just so we're clear, they will pay.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q08",
+      "number": 8,
+      "prompt": "To prevent any mix-up, the key stays here.",
+      "promptZh": "為免弄錯，鎖匙要留在這裏。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the key stays here.",
+      "answerZh": "先說清楚，鎖匙要留在這裏。",
+      "highlight": "Just so we're clear, the key stays here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q09",
+      "number": 9,
+      "prompt": "Let us confirm that you will keep score.",
+      "promptZh": "我們來確認一下由你記分的安排。",
+      "starter": "Just",
+      "answer": "Just so we're clear, you will keep score.",
+      "answerZh": "先核對一下，由你記分。",
+      "highlight": "Just so we're clear, you will keep score.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q10",
+      "number": 10,
+      "prompt": "I will bring the chairs. I just want us to be clear about that.",
+      "promptZh": "我會帶椅子。我只想大家清楚這一點。",
+      "starter": "Just",
+      "answer": "Just so we're clear, I will bring the chairs.",
+      "answerZh": "先核對一下，我負責帶椅子。",
+      "highlight": "Just so we're clear, I will bring the chairs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q11",
+      "number": 11,
+      "prompt": "To clarify the timing, the class starts at nine.",
+      "promptZh": "先說明上課時間，課堂九時開始。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the class starts at nine.",
+      "answerZh": "先說清楚，課堂九時開始。",
+      "highlight": "Just so we're clear, the class starts at nine.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q12",
+      "number": 12,
+      "prompt": "Let us check the plan. We take the first bus.",
+      "promptZh": "我們來核對安排。我們乘頭班巴士。",
+      "starter": "Just",
+      "answer": "Just so we're clear, we take the first bus.",
+      "answerZh": "大家先確認一下，我們乘頭班巴士。",
+      "highlight": "Just so we're clear, we take the first bus.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss442-q13",
+      "number": 13,
+      "prompt": "My older sister will collect us, just so everyone knows.",
+      "promptZh": "讓大家都知道，我姊姊會來接我們。",
+      "starter": "Just",
+      "answer": "Just so we're clear, my older sister will collect us.",
+      "answerZh": "先說清楚，我姊姊會來接我們。",
+      "highlight": "Just so we're clear, my older sister will collect us.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q14",
+      "number": 14,
+      "prompt": "So that we all understand the arrangement, everyone brings a cup.",
+      "promptZh": "讓大家都清楚安排，每人帶一隻杯。",
+      "starter": "Just",
+      "answer": "Just so we're clear, everyone brings a cup.",
+      "answerZh": "大家先說清楚，每人帶一隻杯。",
+      "highlight": "Just so we're clear, everyone brings a cup.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q15",
+      "number": 15,
+      "prompt": "I just want to confirm that the fee includes lunch.",
+      "promptZh": "我想確認一下費用已包括午餐。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the fee includes lunch.",
+      "answerZh": "先核對一下，費用已包括午餐。",
+      "highlight": "Just so we're clear, the fee includes lunch.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q16",
+      "number": 16,
+      "prompt": "To avoid any misunderstanding, we need two copies each.",
+      "promptZh": "為免誤會，我們每人要兩份副本。",
+      "starter": "Just",
+      "answer": "Just so we're clear, we need two copies each.",
+      "answerZh": "先說清楚，我們每人要兩份副本。",
+      "highlight": "Just so we're clear, we need two copies each.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q17",
+      "number": 17,
+      "prompt": "Who will send the email? You will send it.",
+      "promptZh": "誰會發電郵？你會發電郵。",
+      "starter": "Just",
+      "answer": "Just so we're clear, you will send the email.",
+      "answerZh": "先核對一下，電郵由你發出。",
+      "highlight": "Just so we're clear, you will send the email.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q18",
+      "number": 18,
+      "prompt": "Just to clarify, the match is today, not tomorrow.",
+      "promptZh": "先澄清一下，比賽在今天，並非明天。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the match is today, not tomorrow.",
+      "answerZh": "大家先說清楚，比賽在今天，並非明天。",
+      "highlight": "Just so we're clear, the match is today, not tomorrow.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q19",
+      "number": 19,
+      "prompt": "The room has been booked. I want everyone to know that.",
+      "promptZh": "房間已經訂好了。我想大家都知道這一點。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the room has been booked.",
+      "answerZh": "先確認一下，房間已經訂好了。",
+      "highlight": "Just so we're clear, the room has been booked.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q20",
+      "number": 20,
+      "prompt": "We pay for delivery separately, just to prevent a mix-up.",
+      "promptZh": "為免弄錯，送貨費由我們另付。",
+      "starter": "Just",
+      "answer": "Just so we're clear, we pay for delivery separately.",
+      "answerZh": "先說清楚，送貨費由我們另付。",
+      "highlight": "Just so we're clear, we pay for delivery separately.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q21",
+      "number": 21,
+      "prompt": "Let us check who does what. I wash the dishes and you dry them.",
+      "promptZh": "我們核對一下分工。我洗碗碟，你負責抹乾。",
+      "starter": "Just",
+      "answer": "Just so we're clear, I wash the dishes and you dry them.",
+      "answerZh": "先核對一下分工，我洗碗碟，你負責抹乾。",
+      "highlight": "Just so we're clear, I wash the dishes and you dry them.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q22",
+      "number": 22,
+      "prompt": "Let us confirm that the last ferry leaves at ten.",
+      "promptZh": "我們來確認一下尾班渡輪是十時開出。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the last ferry leaves at ten.",
+      "answerZh": "先說清楚，尾班渡輪十時開出。",
+      "highlight": "Just so we're clear, the last ferry leaves at ten.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q23",
+      "number": 23,
+      "prompt": "So we all know where we stand, we can borrow three books at a time.",
+      "promptZh": "讓大家都清楚情況，我們每次可以借三本書。",
+      "starter": "Just",
+      "answer": "Just so we're clear, we can borrow three books at a time.",
+      "answerZh": "大家先說清楚，我們每次可以借三本書。",
+      "highlight": "Just so we're clear, we can borrow three books at a time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q24",
+      "number": 24,
+      "prompt": "I want to avoid confusion. The guests may leave their bags here.",
+      "promptZh": "我想避免混淆。住客可以把行李寄存在這裏。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the guests may leave their bags here.",
+      "answerZh": "先說清楚，住客可以把行李寄存在這裏。",
+      "highlight": "Just so we're clear, the guests may leave their bags here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q25",
+      "number": 25,
+      "prompt": "Who will take the class photo? Ella will take it.",
+      "promptZh": "誰會負責拍班相？艾拉會負責拍班相。",
+      "starter": "Just",
+      "answer": "Just so we're clear, Ella will take the class photo.",
+      "answerZh": "先確認一下，艾拉會負責拍班相。",
+      "highlight": "Just so we're clear, Ella will take the class photo.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss442-q26",
+      "number": 26,
+      "prompt": "To avoid any confusion, the form must be signed twice.",
+      "promptZh": "為免混淆，表格上必須簽名兩次。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the form must be signed twice.",
+      "answerZh": "先說清楚，表格上必須簽名兩次。",
+      "highlight": "Just so we're clear, the form must be signed twice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q27",
+      "number": 27,
+      "prompt": "So nobody gets mixed up, we meet at the pier, not the station.",
+      "promptZh": "為免有人弄錯，我們在碼頭集合，並非在車站。",
+      "starter": "Just",
+      "answer": "Just so we're clear, we meet at the pier, not the station.",
+      "answerZh": "大家先核對一下，我們在碼頭集合，並非在車站。",
+      "highlight": "Just so we're clear, we meet at the pier, not the station.",
+      "acceptedAnswers": [
+        "Just so we're clear, we meet at the pier, not at the station."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q28",
+      "number": 28,
+      "prompt": "Just to confirm the timing, I can deliver the order by Friday.",
+      "promptZh": "確認一下時間，我最遲星期五可以送貨。",
+      "starter": "Just",
+      "answer": "Just so we're clear, I can deliver the order by Friday.",
+      "answerZh": "先說清楚，我最遲星期五可以送貨。",
+      "highlight": "Just so we're clear, I can deliver the order by Friday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q29",
+      "number": 29,
+      "prompt": "To make sure we all understand the arrangements, you bring the balls and we provide the nets.",
+      "promptZh": "為了讓大家都清楚分工，你帶球來，我們提供球網。",
+      "starter": "Just",
+      "answer": "Just so we're clear, you bring the balls and we provide the nets.",
+      "answerZh": "先核對分工，你帶球來，我們提供球網。",
+      "highlight": "Just so we're clear, you bring the balls and we provide the nets.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q30",
+      "number": 30,
+      "prompt": "The tickets are for the evening show, just so there is no confusion.",
+      "promptZh": "為免混淆，這些是晚場門票。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the tickets are for the evening show.",
+      "answerZh": "先說清楚，這些是晚場門票。",
+      "highlight": "Just so we're clear, the tickets are for the evening show.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q31",
+      "number": 31,
+      "prompt": "I want to make sure everyone understands. The bus will wait for us outside the school.",
+      "promptZh": "我想確保大家都明白。巴士會在學校外面等我們。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the bus will wait for us outside the school.",
+      "answerZh": "先確認一下，巴士會在學校外面等我們。",
+      "highlight": "Just so we're clear, the bus will wait for us outside the school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q32",
+      "number": 32,
+      "prompt": "Let us confirm our roles. May plays the piano and I sing the first song.",
+      "promptZh": "我們來確認分工。阿美彈琴，我唱第一首歌。",
+      "starter": "Just",
+      "answer": "Just so we're clear, May plays the piano and I sing the first song.",
+      "answerZh": "先核對一下，阿美彈琴，我唱第一首歌。",
+      "highlight": "Just so we're clear, May plays the piano and I sing the first song.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q33",
+      "number": 33,
+      "prompt": "To avoid a misunderstanding, the deposit is due today, but the balance can wait.",
+      "promptZh": "為免誤會，訂金今天要付，餘款則可稍後繳付。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the deposit is due today, but the balance can wait.",
+      "answerZh": "先說清楚，訂金今天要付，餘款則可稍後繳付。",
+      "highlight": "Just so we're clear, the deposit is due today, but the balance can wait.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q34",
+      "number": 34,
+      "prompt": "I am just confirming that we will split the bill between the four of us.",
+      "promptZh": "我想確認一下這頓飯由我們四人分攤費用。",
+      "starter": "Just",
+      "answer": "Just so we're clear, we will split the bill between the four of us.",
+      "answerZh": "先確認一下，這頓飯由我們四人分攤費用。",
+      "highlight": "Just so we're clear, we will split the bill between the four of us.",
+      "acceptedAnswers": [
+        "Just so we're clear, we will split the bill among the four of us."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q35",
+      "number": 35,
+      "prompt": "So that everyone is aware, the library will be closed for repairs on Saturday.",
+      "promptZh": "讓大家都知道，圖書館星期六會因維修而關閉。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the library will be closed for repairs on Saturday.",
+      "answerZh": "大家先說清楚，圖書館星期六會因維修而關閉。",
+      "highlight": "Just so we're clear, the library will be closed for repairs on Saturday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q36",
+      "number": 36,
+      "prompt": "Who will pick up the children after their swimming lesson? You will pick them up after their swimming lesson.",
+      "promptZh": "孩子們上完游泳課後，誰會去接他們？你會在他們下課後去接他們。",
+      "starter": "Just",
+      "answer": "Just so we're clear, you will pick up the children after their swimming lesson.",
+      "answerZh": "先確認一下，你會在孩子們上完游泳課後去接他們。",
+      "highlight": "Just so we're clear, you will pick up the children after their swimming lesson.",
+      "acceptedAnswers": [
+        "Just so we're clear, you will pick the children up after their swimming lesson."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q37",
+      "number": 37,
+      "prompt": "Just to clarify what is included, the rent does not include the cost of electricity.",
+      "promptZh": "先澄清一下收費範圍，租金不包括電費。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the rent does not include the cost of electricity.",
+      "answerZh": "先說清楚，租金不包括電費。",
+      "highlight": "Just so we're clear, the rent does not include the cost of electricity.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q38",
+      "number": 38,
+      "prompt": "Everyone needs a pencil for the first activity, just so we all know.",
+      "promptZh": "讓大家都知道，第一項活動每個人都需要一枝鉛筆。",
+      "starter": "Just",
+      "answer": "Just so we're clear, everyone needs a pencil for the first activity.",
+      "answerZh": "先說清楚，第一項活動每個人都需要一枝鉛筆。",
+      "highlight": "Just so we're clear, everyone needs a pencil for the first activity.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss442-q39",
+      "number": 39,
+      "prompt": "The coach will choose the team after practice. Let us make sure everyone knows that.",
+      "promptZh": "教練會在練習後挑選隊員。我們要確保大家都清楚這一點。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the coach will choose the team after practice.",
+      "answerZh": "先確認一下，教練會在練習後挑選隊員。",
+      "highlight": "Just so we're clear, the coach will choose the team after practice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss442-q40",
+      "number": 40,
+      "prompt": "To avoid any mix-up, I will book the hotel and you will arrange the flights.",
+      "promptZh": "為免弄錯，我訂酒店，你安排航班。",
+      "starter": "Just",
+      "answer": "Just so we're clear, I will book the hotel and you will arrange the flights.",
+      "answerZh": "先核對一下分工，我訂酒店，你安排航班。",
+      "highlight": "Just so we're clear, I will book the hotel and you will arrange the flights.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss442-q41",
+      "number": 41,
+      "prompt": "To make the timing clear, the doors open at seven, but the film starts at half past seven.",
+      "promptZh": "先說明時間，七時開始入場，七時半才開場。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the doors open at seven, but the film starts at half past seven.",
+      "answerZh": "大家先核對一下，七時開始入場，七時半才開場。",
+      "highlight": "Just so we're clear, the doors open at seven, but the film starts at half past seven.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss442-q42",
+      "number": 42,
+      "prompt": "Where is the pick-up point? The driver will collect us at the entrance facing the park.",
+      "promptZh": "上車地點在哪裏？司機會在面向公園的入口接我們。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the driver will collect us at the entrance facing the park.",
+      "answerZh": "先確認一下，司機會在面向公園的入口接我們。",
+      "highlight": "Just so we're clear, the driver will collect us at the entrance facing the park.",
+      "acceptedAnswers": [
+        "Just so we're clear, the driver will collect us at the entrance that faces the park.",
+        "Just so we're clear, the driver will collect us at the entrance which faces the park."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss442-q43",
+      "number": 43,
+      "prompt": "So that everyone knows what to expect, only those who register in advance will receive a packed lunch.",
+      "promptZh": "讓大家預先知道，只有事先登記的人才會獲發盒裝午餐。",
+      "starter": "Just",
+      "answer": "Just so we're clear, only those who register in advance will receive a packed lunch.",
+      "answerZh": "先說清楚，只有預先登記的人才會獲發盒裝午餐。",
+      "highlight": "Just so we're clear, only those who register in advance will receive a packed lunch.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss442-q44",
+      "number": 44,
+      "prompt": "Let us check our duties. We will clear the tables and the centre staff will clean the floor.",
+      "promptZh": "我們來確認一下分工。我們收拾桌子，中心職員負責清潔地板。",
+      "starter": "Just",
+      "answer": "Just so we're clear, we will clear the tables and the centre staff will clean the floor.",
+      "answerZh": "先核對分工，我們收拾桌子，中心職員負責清潔地板。",
+      "highlight": "Just so we're clear, we will clear the tables and the centre staff will clean the floor.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss442-q45",
+      "number": 45,
+      "prompt": "Let us check the arrangement. The meeting will start even if the manager has not arrived.",
+      "promptZh": "我們來核對安排。即使經理還未到，會議也會開始。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the meeting will start even if the manager has not arrived.",
+      "answerZh": "先確認一下，即使經理還未到，會議也會開始。",
+      "highlight": "Just so we're clear, the meeting will start even if the manager has not arrived.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss442-q46",
+      "number": 46,
+      "prompt": "I want to make sure everyone knows that we can change our choices until the end of the week.",
+      "promptZh": "我想確保大家知道，我們可以在本星期結束前更改選擇。",
+      "starter": "Just",
+      "answer": "Just so we're clear, we can change our choices until the end of the week.",
+      "answerZh": "先說清楚，我們可以在本星期結束前更改選擇。",
+      "highlight": "Just so we're clear, we can change our choices until the end of the week.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss442-q47",
+      "number": 47,
+      "prompt": "To avoid any misunderstanding, the parcel will be delivered to your office rather than your home.",
+      "promptZh": "為免誤會，包裹會送到你的辦公室，並非送到你家。",
+      "starter": "Just",
+      "answer": "Just so we're clear, the parcel will be delivered to your office rather than your home.",
+      "answerZh": "先說清楚，包裹會送到你的辦公室，並非送到你家。",
+      "highlight": "Just so we're clear, the parcel will be delivered to your office rather than your home.",
+      "acceptedAnswers": [
+        "Just so we're clear, the parcel will be delivered to your office rather than to your home."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss442-q48",
+      "number": 48,
+      "prompt": "Just to clarify, your ticket covers the ferry, but you must pay for the bus separately.",
+      "promptZh": "先澄清一下，你的票包括船費，但巴士費須另付。",
+      "starter": "Just",
+      "answer": "Just so we're clear, your ticket covers the ferry, but you must pay for the bus separately.",
+      "answerZh": "先說清楚，你的票包括船費，但巴士費須另付。",
+      "highlight": "Just so we're clear, your ticket covers the ferry, but you must pay for the bus separately.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss442-q49",
+      "number": 49,
+      "prompt": "Anyone who misses the rehearsal should contact me before the concert. I want us all to understand that.",
+      "promptZh": "缺席綵排的人應在音樂會前聯絡我。我想大家都清楚這一點。",
+      "starter": "Just",
+      "answer": "Just so we're clear, anyone who misses the rehearsal should contact me before the concert.",
+      "answerZh": "先說清楚，缺席綵排的人應在音樂會前聯絡我。",
+      "highlight": "Just so we're clear, anyone who misses the rehearsal should contact me before the concert.",
+      "acceptedAnswers": [
+        "Just so we're clear, anyone that misses the rehearsal should contact me before the concert."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss442-q50",
+      "number": 50,
+      "prompt": "We will return by the same path unless the weather gets worse, just so everyone knows.",
+      "promptZh": "讓大家都知道，除非天氣轉差，否則我們會原路折返。",
+      "starter": "Just",
+      "answer": "Just so we're clear, we will return by the same path unless the weather gets worse.",
+      "answerZh": "先核對一下，除非天氣轉差，否則我們會原路折返。",
+      "highlight": "Just so we're clear, we will return by the same path unless the weather gets worse.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Just so we're clear, + clause.",
+  "example": "Just so we're clear, the figures must not be shared outside the team.",
+  "exampleZh": "先跟大家說清楚，這些數字不可向團隊以外的人透露。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss442.pdf",
+    "briefPage": 97,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "eca7b5799b7527ba5eca364c12a1929fd72abfa2aa157fcd63d6961a5cd24df0",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss442.44a96973575b3e863cc13e96282606da.bin",
+    "bytes": 3408768,
+    "sha256": "44a96973575b3e863cc13e96282606da7bc4e56e39afae41ceb2ad875f5c292a",
+    "ranges": {
+      "ss442-example-01": [
+        0,
+        34944,
+        "5968474b2b0c41ce41399062dac2cebb0a92b7c36385ba815b330743dd5d0db7"
+      ],
+      "ss442-example-02": [
+        34944,
+        31680,
+        "7424598e6c4ef1115c874beb449fd56cbfba18c4e7b488e1a920153f496a93f1"
+      ],
+      "ss442-q01:prompt": [
+        66624,
+        22272,
+        "40f44d7537a0bd76f31cfaa43becafd2aa15c6cbfc86c7e827841a043c1e5872"
+      ],
+      "ss442-q01:answer": [
+        88896,
+        20736,
+        "9c7e28e7b7b4863d6e739fa59d035f78cfdb3fbeb2cbebbb856cfa12650f4e80"
+      ],
+      "ss442-q02:prompt": [
+        109632,
+        24960,
+        "5961319f0a7bfdcb1972e3431b25f6a47298d8a3984f53c1f18f9c22ce2e3e3c"
+      ],
+      "ss442-q02:answer": [
+        134592,
+        20928,
+        "a1340312deabb2c572c587b328d3af626c657722ae380c237851c165f85f20a0"
+      ],
+      "ss442-q03:prompt": [
+        155520,
+        26304,
+        "701bb4fbc535d4e97fb22a96da1d52831e0e279ca2b9d84153e866766355fe3a"
+      ],
+      "ss442-q03:answer": [
+        181824,
+        22080,
+        "635224688d2a6f3d4a87ac8b8c615731e649336de607a2f9a4a4b5b0990e1294"
+      ],
+      "ss442-q04:prompt": [
+        203904,
+        28224,
+        "15c92dbcf0d4713989f856ff951a8af99e942b7b70bbb16965a2fd2bef9374e0"
+      ],
+      "ss442-q04:answer": [
+        232128,
+        23424,
+        "09fafa92f91bef1db728dabb1c62784aeb3b64ba082f162708ddd19e48cf3e45"
+      ],
+      "ss442-q05:prompt": [
+        255552,
+        26688,
+        "d99e9efa645574bfc5452d1981e69278a1eb63434c6abb4c38c5fa5fd91ac820"
+      ],
+      "ss442-q05:answer": [
+        282240,
+        26496,
+        "db0ab5502c46fa269fce1ac430646dd4c75e643d422426b51363f4355368e487"
+      ],
+      "ss442-q06:prompt": [
+        308736,
+        20928,
+        "6053e636a70651bf3fcb9a1f7b129b65925ffefba18f069a79f71257c6e155e4"
+      ],
+      "ss442-q06:answer": [
+        329664,
+        21504,
+        "2dc4e365e6d53d545359079f0bc391628e23f333b5dfbfdc0adbfec603fe6662"
+      ],
+      "ss442-q07:prompt": [
+        351168,
+        24000,
+        "0531ee024219158d3142ad7c994f085e1c4a267ee1e11f122a3da00cb587ffef"
+      ],
+      "ss442-q07:answer": [
+        375168,
+        21120,
+        "eeeda393cae0e4b0cb11fbd6f6813f692cf1e872834abf2c4597759a03a48485"
+      ],
+      "ss442-q08:prompt": [
+        396288,
+        25728,
+        "f2509c113d753681e900b1c0889df480d8021b4e298a3be179a1b9b329ca5e84"
+      ],
+      "ss442-q08:answer": [
+        422016,
+        23424,
+        "f0514dde410a1e5c20cd42ca41183f96409950ab50d4a023d8665b9a258b83d2"
+      ],
+      "ss442-q09:prompt": [
+        445440,
+        23232,
+        "fe82091ece6360f4cd824745ad6ba40455a23af91eb78839b3cbba66f44531c3"
+      ],
+      "ss442-q09:answer": [
+        468672,
+        23040,
+        "a035d2d6ada9d85b1af5523e2c0e3cb8079701a6d02277dbf318dbcac04fed7a"
+      ],
+      "ss442-q10:prompt": [
+        491712,
+        34752,
+        "7b3a1e5ae37a95d378c31ecde8e5e5f952a3503ad1d003bd8a03ac7f7c45ec1c"
+      ],
+      "ss442-q10:answer": [
+        526464,
+        24768,
+        "d9a26005a6f137e4b198a8b860356c75f89137a157b7eec10db33c7c8833af17"
+      ],
+      "ss442-q11:prompt": [
+        551232,
+        27840,
+        "4e3bb5c0f8df467a16968a901b3beb46f4403b13ed260009b352f9b95c5a9a8a"
+      ],
+      "ss442-q11:answer": [
+        579072,
+        25728,
+        "987055be078eba18ef2b771f97b2d942d98590167ac354a843bbdaa4c9775299"
+      ],
+      "ss442-q12:prompt": [
+        604800,
+        28224,
+        "37a334e7be14e263f1cd06e8b7e2a6d5f5f3894d439a2b8d02b7d332907050f2"
+      ],
+      "ss442-q12:answer": [
+        633024,
+        25152,
+        "dc9524c4f9e8f3e59157cbb9d88a906d3e078174bf93b02524172ea77b858a2b"
+      ],
+      "ss442-q13:prompt": [
+        658176,
+        33600,
+        "392a7bb2eef5f6e2ccde8a2501616062767067e1e6f6b71e08577001a2a877d4"
+      ],
+      "ss442-q13:answer": [
+        691776,
+        29760,
+        "e66893e1cf719faac508c90e87a533a6a47d55759a1ce1d9351bad55e8b36692"
+      ],
+      "ss442-q14:prompt": [
+        721536,
+        34560,
+        "adda0a9970146cd9d48b840611f91059f985e0c771647e1dc9c1eed13d0fb386"
+      ],
+      "ss442-q14:answer": [
+        756096,
+        26112,
+        "b99d042c24455b8aa2af300c1d4a0c10d9a5455ae7642ac0446a160bfd923538"
+      ],
+      "ss442-q15:prompt": [
+        782208,
+        28608,
+        "63b4bd32905bee78b7f42fc9c5fc3591b1b6b8dc1e37556ca0ab6ffaf79611f9"
+      ],
+      "ss442-q15:answer": [
+        810816,
+        24576,
+        "8629b81d1847f07fbaba5b9b029a2f09a6d1be95fe38b968d135c97cbbc9a334"
+      ],
+      "ss442-q16:prompt": [
+        835392,
+        32064,
+        "8d07c6dd0177a1a93923e7fcc4979bb8a28b867e7a36aacb32f56e3dbe178079"
+      ],
+      "ss442-q16:answer": [
+        867456,
+        26304,
+        "ae84fa92707db5219a62e84b97e245530db0ea5b652f8c28ea1834613828c9e5"
+      ],
+      "ss442-q17:prompt": [
+        893760,
+        24960,
+        "b9bc18aee1f21642fbfbe06be289b33f93dbc128667a7a17b22286f5ee73922d"
+      ],
+      "ss442-q17:answer": [
+        918720,
+        24768,
+        "ec1f9efe138b428dd2c2828a071e28d575872a35e9ac059152a5dbd6e436ff43"
+      ],
+      "ss442-q18:prompt": [
+        943488,
+        30144,
+        "a5a434f28b8b8bec8f5d89f026000a9f9887b3f11dcff1b4bedfb8c4a947b52a"
+      ],
+      "ss442-q18:answer": [
+        973632,
+        28992,
+        "8781203346f9f300ee5749e1a753966858323e7b7e3dbe780de37bb57ae72d31"
+      ],
+      "ss442-q19:prompt": [
+        1002624,
+        29952,
+        "ced826583b372be5a58151964d4cc48a3ffc1f3a37562cb0e229693b3a3c1992"
+      ],
+      "ss442-q19:answer": [
+        1032576,
+        25152,
+        "97436501585727ca6616df962dd10b0adb5fd35859fb99927fa8f8fb98e410b4"
+      ],
+      "ss442-q20:prompt": [
+        1057728,
+        33408,
+        "e4dda741d8d6175c310250e18d0f1a2049211d5b21b01d63b726a8eb3f3ac374"
+      ],
+      "ss442-q20:answer": [
+        1091136,
+        27648,
+        "da485af8980b01f305d49421696bc28e80cf3863900cae1acbbbb08cfc155607"
+      ],
+      "ss442-q21:prompt": [
+        1118784,
+        33984,
+        "e827a3da316ec29edd5ed8b74dfbb801d4e97796f751308e9061e268435a9161"
+      ],
+      "ss442-q21:answer": [
+        1152768,
+        29952,
+        "c0a1ebbba4954d6b639cf35c6651ead9b4e972aa668c87ec1516a38a2c345655"
+      ],
+      "ss442-q22:prompt": [
+        1182720,
+        28224,
+        "adffde19b6d55ae58d9d3956e2d1483be431d10ddbadf903952cd78c59f47978"
+      ],
+      "ss442-q22:answer": [
+        1210944,
+        28224,
+        "eb5b1d15c9bf0ed0e0d8987373f159aa5095f6a6e909b1ae07a7a807b6da77d3"
+      ],
+      "ss442-q23:prompt": [
+        1239168,
+        34752,
+        "bef78aa213ec8e7f385f87ded7edcc97e250583cf4e1f876c1af12fa78deb614"
+      ],
+      "ss442-q23:answer": [
+        1273920,
+        29952,
+        "5c6a115fec0c426305a883100bbbe6dffbfcd27887dc70eab7ed8ab386421b0b"
+      ],
+      "ss442-q24:prompt": [
+        1303872,
+        36480,
+        "d197584fce1e28981e5a571a37d33e491cf9ce22cf167dd2982cfaa2705e137b"
+      ],
+      "ss442-q24:answer": [
+        1340352,
+        30912,
+        "b9e274caa410eea76c4a3bf6008729ee3ba326b381665500ea561aabc98ca30a"
+      ],
+      "ss442-q25:prompt": [
+        1371264,
+        28416,
+        "f2bab976a1e3274966b549c98504221cdab123e2c683b17c3c580d0b45966ae8"
+      ],
+      "ss442-q25:answer": [
+        1399680,
+        28992,
+        "0ad873bac1b9c278ef52f355dbaede9369809a2203308ac369d5dd74c2d2695c"
+      ],
+      "ss442-q26:prompt": [
+        1428672,
+        31680,
+        "12a3620178869f38b414c18a3a901c2d5c1127f6428d333d52eae0b67b518cb0"
+      ],
+      "ss442-q26:answer": [
+        1460352,
+        28800,
+        "026433bcb35172431663d084273be835008bdea6c7fc49629137fb5c323d6c44"
+      ],
+      "ss442-q27:prompt": [
+        1489152,
+        33024,
+        "4fd968402e9d186c35657ab12684dfd9709aaa99c0c9f4b6e1d1f7200caf9185"
+      ],
+      "ss442-q27:answer": [
+        1522176,
+        29184,
+        "98220ea7df0fb2db105c18680f11fe81e8a651ede16bed51fde83bf27a45252f"
+      ],
+      "ss442-q28:prompt": [
+        1551360,
+        34752,
+        "7c6e3a098245388d8d40028b2d45b1a2c1e5bbe4071ab61294fa8c50a88108a4"
+      ],
+      "ss442-q28:answer": [
+        1586112,
+        31104,
+        "2796934d3f50d63c4be760b867825bf51e7bc650ca4bd8abb49d888ef266440b"
+      ],
+      "ss442-q29:prompt": [
+        1617216,
+        46272,
+        "0ec7871b82ecb7e99afb67e89a6696b6346e9442a749837d74689aecae7dd31e"
+      ],
+      "ss442-q29:answer": [
+        1663488,
+        32256,
+        "2b84f04ac5ffb29bd21f2230caf2956f7a067ba5e824bdddcda3b7b341fbf304"
+      ],
+      "ss442-q30:prompt": [
+        1695744,
+        34752,
+        "beb4cf7a22a717ae07295d4efaa51e3ea72550902c2e61713892d98f758ffc0f"
+      ],
+      "ss442-q30:answer": [
+        1730496,
+        29760,
+        "4d884bb273a1c91176fe4422948d25bbfb0ef2cb5e229243a091ae554559b052"
+      ],
+      "ss442-q31:prompt": [
+        1760256,
+        42432,
+        "4db207c0947a49845491e00539dbe0c3ecb30beafc5c910e5cf4f836e7b06a05"
+      ],
+      "ss442-q31:answer": [
+        1802688,
+        32640,
+        "f0bdb56a40de41bfa5839891c398ee86b0e41a31882f4e888afafbeff8943f54"
+      ],
+      "ss442-q32:prompt": [
+        1835328,
+        41280,
+        "1365e558d0bd0225b867d490138538a020837ccbf8b6108982d6691a262d23cf"
+      ],
+      "ss442-q32:answer": [
+        1876608,
+        35712,
+        "b2eb07ea3d9c3ba1490b1b689b8b7adcce6ff4f4c79b1c08635d6ba3a2558a0c"
+      ],
+      "ss442-q33:prompt": [
+        1912320,
+        42432,
+        "ad84da0f1daf22341c173ce8a75f1fd6af865abb3f7f49ae06e11192a722e15d"
+      ],
+      "ss442-q33:answer": [
+        1954752,
+        37440,
+        "4debd59df477aa6971271f507328390ed0b41c58e5cf849c5424f962cc025e95"
+      ],
+      "ss442-q34:prompt": [
+        1992192,
+        32832,
+        "cd713d440038e5e15c0d18e515c65d278e30fc7fba3fa4a833e69d3a51883c1f"
+      ],
+      "ss442-q34:answer": [
+        2025024,
+        31872,
+        "4b6408fd6cc7629738ddcca8e79e969f96c86382ab941d326f0ac74b852d9429"
+      ],
+      "ss442-q35:prompt": [
+        2056896,
+        40512,
+        "ed3a9b8c75d1b1d037d01e63a7012f2bfad41d3f2cd9f66f87976dd424f78c9d"
+      ],
+      "ss442-q35:answer": [
+        2097408,
+        36864,
+        "05b33a9654b5a24053fc707877bd8f610a38836747f587d13e1fba96ae02e92c"
+      ],
+      "ss442-q36:prompt": [
+        2134272,
+        46272,
+        "36bef7e3c29f0375e82dc3ba5fab44d6af9b63f949c55bab00ee8be837355e66"
+      ],
+      "ss442-q36:answer": [
+        2180544,
+        37056,
+        "6809498fdba76b625b428818b091675ee2a23af07db37c00ea295fdd71a3c81e"
+      ],
+      "ss442-q37:prompt": [
+        2217600,
+        46080,
+        "b0c35beb0542034d3e8080b4f777e8e193e2d027f658b700239592bba86a2132"
+      ],
+      "ss442-q37:answer": [
+        2263680,
+        38400,
+        "7a6fcf58e8c6b589ee197edbcd730adc73561d44838eeff3db80482f643e7da9"
+      ],
+      "ss442-q38:prompt": [
+        2302080,
+        37440,
+        "0c189a26ed68adf05861b3d92cd02936f1cc6318efe1ec9bac19e549d8d9daa3"
+      ],
+      "ss442-q38:answer": [
+        2339520,
+        36480,
+        "86b226ab3b80724a5be29b5e1afaf7d11caa0bf10c40f8e9105a32ee20ba22ec"
+      ],
+      "ss442-q39:prompt": [
+        2376000,
+        43776,
+        "a9125e4526ffe13bfa184e094438adb2a329bf0fa6191c560fa80d473b4dc1da"
+      ],
+      "ss442-q39:answer": [
+        2419776,
+        33216,
+        "9cc6890a429cfb599468ff25f761a2a1953b9ceb555b64fd3b3c34c0de1da920"
+      ],
+      "ss442-q40:prompt": [
+        2452992,
+        39360,
+        "56dd2ff684de797f9b2d44ffdb4419b53c5e20c0be4a6ee01a736b2b2ca845f3"
+      ],
+      "ss442-q40:answer": [
+        2492352,
+        38016,
+        "1ba2791d0408998b512fb58ebbb89a5d7154655ab992764cc04df6c99662ed9e"
+      ],
+      "ss442-q41:prompt": [
+        2530368,
+        48192,
+        "418bd6bd3215fc0f64f446bcf0a63c6a0d506f328e42bcb59b235fa79b5747a2"
+      ],
+      "ss442-q41:answer": [
+        2578560,
+        45312,
+        "d7f6bef0d04357db8993df18ba5941f0bd7de1b1bfc49433d1c4fe621f3c0284"
+      ],
+      "ss442-q42:prompt": [
+        2623872,
+        43008,
+        "005957e11ecf687b399db9060d8681ab689017a3dd6d462b513b1339036c050c"
+      ],
+      "ss442-q42:answer": [
+        2666880,
+        39744,
+        "e154a54335b20b5c3a402157f07d4758232873bdc285392e9b3d206c1d92b5b7"
+      ],
+      "ss442-q43:prompt": [
+        2706624,
+        51264,
+        "e0ba8ec7f38554cdf1e42b8453eca3a964067526a27d70d4cc29b2574749b863"
+      ],
+      "ss442-q43:answer": [
+        2757888,
+        42624,
+        "d135da143a1fd17ddd927a00f32f3f670a537cc1a28ff60dd1eb6816c19d8b9d"
+      ],
+      "ss442-q44:prompt": [
+        2800512,
+        44160,
+        "ca9164841c84974e15117e56ed42d2028d539754fd5c2c66486b348bde7d0689"
+      ],
+      "ss442-q44:answer": [
+        2844672,
+        40320,
+        "6775631df08f99f5c2b433ac6847a328b55398f7ad211dd0ccd6634f26026de1"
+      ],
+      "ss442-q45:prompt": [
+        2884992,
+        44928,
+        "8dbc4a8aa746b63f808c100da620b78927d8d67cdd0b56522ff84b4f6e3f4c70"
+      ],
+      "ss442-q45:answer": [
+        2929920,
+        40512,
+        "9956af6c0b3000bba3ed45cd57837b93535045a79cd55937cde52a87e2127089"
+      ],
+      "ss442-q46:prompt": [
+        2970432,
+        44160,
+        "adbde452264acd9b76fbb88ff6fc02e2af64eec793d9da3749a3df9ae215d06d"
+      ],
+      "ss442-q46:answer": [
+        3014592,
+        37056,
+        "4359d00e4b629bd0335fbb78ff966b09ae2160e8fc7aa2e9317ac806a9e15f66"
+      ],
+      "ss442-q47:prompt": [
+        3051648,
+        47040,
+        "9825465de569479f9c5dc160d85d808a263a5fafd8e08703888a3c5a9703de8e"
+      ],
+      "ss442-q47:answer": [
+        3098688,
+        40512,
+        "1687b4d62b56d8916a8531eda42d9839006dfdfdf5d19268e555555bc3c77336"
+      ],
+      "ss442-q48:prompt": [
+        3139200,
+        43776,
+        "ba9bb1cf4a67a4666a04e59ef76ca11bb27a47ef9afc3324ba55e405a7f8ce56"
+      ],
+      "ss442-q48:answer": [
+        3182976,
+        42624,
+        "6fa6c3d05d44c50e666343e303507814423c848318acd4c16e195a1d61079e85"
+      ],
+      "ss442-q49:prompt": [
+        3225600,
+        52032,
+        "af0cc5cf461d70fb97fdc6a8abdd14f9492bdaab0037d9a0cb8e50a089cea65e"
+      ],
+      "ss442-q49:answer": [
+        3277632,
+        45312,
+        "e88cc7c6430c130a05fe14e04e7f14d2612147fb7d4de1bd13f9132e1c355691"
+      ],
+      "ss442-q50:prompt": [
+        3322944,
+        45120,
+        "a442020f45b6dc8c93e003c0a2c28830d980a2ec7a30e33d7447b6ad1565db6b"
+      ],
+      "ss442-q50:answer": [
+        3368064,
+        40704,
+        "4dacce9e0db9d69e684642985cf5c439e6de54f850c0d851f7d6a4ab9587756d"
+      ]
+    }
+  }
+}

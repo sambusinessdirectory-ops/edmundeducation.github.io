@@ -1,0 +1,1786 @@
+{
+  "id": "ss462",
+  "order": 462,
+  "slug": "at-first",
+  "title": "「At first」先寫起初的情況，再交代轉變",
+  "titleZh": "「At first」先寫起初的情況，再交代轉變",
+  "titleEn": "Using “At first” to show how a situation changed",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss462-formula-01",
+      "formula": "At first, + clause, but + contrasting clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss462-example-01",
+      "en": "At first, I thought the new system was efficient, but I gradually noticed several serious problems.",
+      "zh": "起初，我覺得新系統效率很高，但漸漸發現幾個嚴重的問題。",
+      "highlight": "At first, I thought the new system was efficient"
+    },
+    {
+      "id": "ss462-example-02",
+      "en": "At first, she was afraid of dogs, but now she has two.",
+      "zh": "起初，她很怕狗，但現在她養了兩隻。",
+      "highlight": "At first, she was afraid of dogs"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss462-benefit-01",
+      "zh": "寫一段經歷時，先交代最初的印象，讀者便較容易明白後來的發現為甚麼出人意表。第一個例句先說新系統看來效率很高，再交代說話者漸漸發現的問題。",
+      "en": "In an account of an experience, give the first impression to help readers see why a later discovery was unexpected. The first example starts with the apparent efficiency of the new system and then reports the problems the speaker gradually noticed.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss462-benefit-02",
+      "zh": "第二個例句只用兩個生活片段，就讓讀者看見一個人由怕狗到養狗的轉變。用「At first」和 now 可以把以前和現在的情況清楚分開。",
+      "en": "Two details in the second example show the change from fear of dogs to owning them. “At first” and “now” clearly separate the earlier situation from the present one.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss462-benefit-03",
+      "zh": "寫學習進度時，可以保留 gradually、later 或「after a week」等字眼。讀者便知道改變是慢慢發生，還是在某段時間之後才出現。",
+      "en": "When reporting progress, keep words such as “gradually”, “later” or “after a week”. Readers can then tell whether the change was gradual or happened after a particular time.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss462-rule-01",
+      "zh": "開首寫「At first,」，first 前面沒有 the。先寫最初的情況，再加逗號和 but，最後寫出轉變。若原句有 initially 或「in the beginning」，用「At first」取代即可。",
+      "en": "Begin with “At first,” without “the” before “first”. Give the initial situation, add a comma and “but”, then describe the change. Replace “initially” or “in the beginning” with “At first”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss462-rule-02",
+      "zh": "按事情發生的時間選擇時態。回顧兩個過去的階段，可以前後都用過去式。若第二部分有 now 指現在，就要保留原來的現在式。",
+      "en": "Choose the tense for each stage separately. Two stages in a past story can both use past forms. If “now” refers to the present, keep the original present form in the second part.",
+      "examples": [
+        "At first, we spoke softly, but soon we were shouting.",
+        "At first, I lived with friends, but now I rent a flat."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss462-rule-03",
+      "zh": "原句若用「My first thought was that …」，可以改成「At first, I thought …」。若是「Her first impression was that …」，用「At first, she thought …」表達她最初的看法。",
+      "en": "Turn “My first thought was that …” into “At first, I thought …”. For “Her first impression was that …”, use “At first, she thought …” to give her initial view.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss462-rule-04",
+      "zh": "在「His initial feeling was one of …」這類句子中，of 後面用感受名詞。改用「At first」後，以 felt 接形容詞，例如把「nervousness」改為「nervous」，「disappointment」改為「disappointed」，「confusion」改為「confused」，「relief」改為「relieved」。",
+      "en": "In “His initial feeling was one of …”, a noun follows “of”. Use “felt” and an adjective after “At first”. Change “nervousness” to “nervous”, “disappointment” to “disappointed”, “confusion” to “confused” and “relief” to “relieved”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss462-rule-05",
+      "zh": "原句若用「started out as」交代最初的身分，把主語接上 was 或 were，再寫身分。例如「The club started out as a reading group.」可以用「At first, the club was a reading group」表達。",
+      "en": "For an initial role introduced by “started out as”, put “was” or “were” between the subject and the role. “The club started out as a reading group” gives “At first, the club was a reading group”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss462-rule-06",
+      "zh": "有些句子先寫後來的情況，再用 although 回顧起初的情況。改寫時要把時間次序調回來，並保留正確的人物。若 none 或「do so」所指不明，要補回原來的名詞或動作。用 but 連接兩部分，省去 although。",
+      "en": "Some sentences give the later situation first and use “although” to look back. Put the events in time order and check who is involved. If “none” or “do so” loses its reference, restore the original noun or action. Join the parts with “but” and leave out “although”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss462-rule-07",
+      "zh": "列舉理由時可用「In the first place」或 Firstly。說明活動的第一個步驟時可用 First。只有要描述起初的情況，尤其是後來有轉變時，才用「At first」。",
+      "en": "Use “In the first place” or “Firstly” to begin giving reasons and “First” for the first step in a sequence. Use “At first” for an initial situation, especially one that later changes.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題以「At first,」開首，先寫起初的情況，再用「, but」連接後來的轉變。保留原意、人物、時態及原有的時間提示。若有一問一答，請根據答覆寫成一句。",
+      "若原句有兩句，合併成一句。若原句先寫後來的情況，把最初的情況移到前面，先用人名或名詞，再用代名詞承接。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Start each answer with “At first” and a comma. Give the initial situation, then use a comma and “but” to introduce the change. Keep the meaning, people, tenses and time references. For a question and reply, turn the reply into one sentence.",
+      "Combine two sentences into one. If the later situation comes first, move the earlier one to the front. Give names or nouns before referring back with pronouns.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss462-q01",
+      "number": 1,
+      "prompt": "Initially, I was shy, but now I talk a lot.",
+      "promptZh": "最初，我很害羞，但現在我很健談。",
+      "starter": "At",
+      "answer": "At first, I was shy, but now I talk a lot.",
+      "answerZh": "起初，我很害羞，但現在我很健談。",
+      "highlight": "At first, I was shy, but now I talk a lot.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q02",
+      "number": 2,
+      "prompt": "In the beginning, she cried, but later she laughed.",
+      "promptZh": "最初，她哭了，但後來她笑了。",
+      "starter": "At",
+      "answer": "At first, she cried, but later she laughed.",
+      "answerZh": "起初，她哭了，但後來她笑了。",
+      "highlight": "At first, she cried, but later she laughed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q03",
+      "number": 3,
+      "prompt": "We walked to start with. Later we ran.",
+      "promptZh": "我們起初走路。後來我們跑起來。",
+      "starter": "At",
+      "answer": "At first, we walked, but later we ran.",
+      "answerZh": "起初，我們步行，但後來我們跑起來。",
+      "highlight": "At first, we walked, but later we ran.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q04",
+      "number": 4,
+      "prompt": "He is warm now, although he was cold initially.",
+      "promptZh": "他現在覺得暖和，雖然起初覺得冷。",
+      "starter": "At",
+      "answer": "At first, he was cold, but now he is warm.",
+      "answerZh": "起初，他覺得冷，但現在他覺得暖和。",
+      "highlight": "At first, he was cold, but now he is warm.",
+      "acceptedAnswers": [
+        "At first, he was cold, but he is warm now."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q05",
+      "number": 5,
+      "prompt": "They lost initially, but later they won.",
+      "promptZh": "他們起初輸了，但後來他們勝出了。",
+      "starter": "At",
+      "answer": "At first, they lost, but later they won.",
+      "answerZh": "起初，他們輸了，但後來他們勝出了。",
+      "highlight": "At first, they lost, but later they won.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q06",
+      "number": 6,
+      "prompt": "My first thought was that it was cheap, but I was wrong.",
+      "promptZh": "我起初以為很便宜，但我錯了。",
+      "starter": "At",
+      "answer": "At first, I thought it was cheap, but I was wrong.",
+      "answerZh": "起初，我以為很便宜，但我錯了。",
+      "highlight": "At first, I thought it was cheap, but I was wrong.",
+      "acceptedAnswers": [
+        "At first, I thought that it was cheap, but I was wrong."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q07",
+      "number": 7,
+      "prompt": "In the beginning, it was sunny, but then it rained.",
+      "promptZh": "最初，天氣晴朗，但接着下起雨來。",
+      "starter": "At",
+      "answer": "At first, it was sunny, but then it rained.",
+      "answerZh": "起初，天氣晴朗，但接着下起雨來。",
+      "highlight": "At first, it was sunny, but then it rained.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q08",
+      "number": 8,
+      "prompt": "Initially, you needed help, but now you work alone.",
+      "promptZh": "最初，你需要幫忙，但現在你獨自工作。",
+      "starter": "At",
+      "answer": "At first, you needed help, but now you work alone.",
+      "answerZh": "起初，你需要幫忙，但現在你獨自工作。",
+      "highlight": "At first, you needed help, but now you work alone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q09",
+      "number": 9,
+      "prompt": "I was afraid to start with. Soon I felt safe.",
+      "promptZh": "我起初感到害怕。很快我就覺得安全了。",
+      "starter": "At",
+      "answer": "At first, I was afraid, but soon I felt safe.",
+      "answerZh": "起初，我感到害怕，但很快就覺得安全了。",
+      "highlight": "At first, I was afraid, but soon I felt safe.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q10",
+      "number": 10,
+      "prompt": "The room is bright now, although it was dark initially.",
+      "promptZh": "房間現在光線充足，雖然起初很暗。",
+      "starter": "At",
+      "answer": "At first, the room was dark, but now it is bright.",
+      "answerZh": "起初，房間很暗，但現在很光亮。",
+      "highlight": "At first, the room was dark, but now it is bright.",
+      "acceptedAnswers": [
+        "At first, the room was dark, but it is bright now."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q11",
+      "number": 11,
+      "prompt": "Our first impression was that it was easy, but later we struggled.",
+      "promptZh": "我們最初的印象是很容易，但後來我們覺得很吃力。",
+      "starter": "At",
+      "answer": "At first, we thought it was easy, but later we struggled.",
+      "answerZh": "起初，我們以為很容易，但後來我們覺得很吃力。",
+      "highlight": "At first, we thought it was easy, but later we struggled.",
+      "acceptedAnswers": [
+        "At first, we thought that it was easy, but later we struggled."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q12",
+      "number": 12,
+      "prompt": "Tom started out as a waiter, but now he runs the café.",
+      "promptZh": "湯姆最初是侍應，但現在他經營這間咖啡店。",
+      "starter": "At",
+      "answer": "At first, Tom was a waiter, but now he runs the café.",
+      "answerZh": "起初，湯姆是侍應，但現在他經營這間咖啡店。",
+      "highlight": "At first, Tom was a waiter, but now he runs the café.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss462-q13",
+      "number": 13,
+      "prompt": "The dog barked initially, but then it went quiet.",
+      "promptZh": "小狗起初吠叫，但後來牠靜了下來。",
+      "starter": "At",
+      "answer": "At first, the dog barked, but then it went quiet.",
+      "answerZh": "起初，小狗吠叫，但後來牠靜了下來。",
+      "highlight": "At first, the dog barked, but then it went quiet.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q14",
+      "number": 14,
+      "prompt": "She disliked fish to begin with. Now she loves it.",
+      "promptZh": "她起初不喜歡吃魚。現在她很愛吃魚。",
+      "starter": "At",
+      "answer": "At first, she disliked fish, but now she loves it.",
+      "answerZh": "起初，她不喜歡吃魚，但現在她很愛吃魚。",
+      "highlight": "At first, she disliked fish, but now she loves it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q15",
+      "number": 15,
+      "prompt": "I needed a dictionary in the beginning, but soon I could read without one.",
+      "promptZh": "我起初需要字典，但很快便能不用字典看書。",
+      "starter": "At",
+      "answer": "At first, I needed a dictionary, but soon I could read without one.",
+      "answerZh": "起初，我需要字典，但很快便能不用字典看書。",
+      "highlight": "At first, I needed a dictionary, but soon I could read without one.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q16",
+      "number": 16,
+      "prompt": "My friends later agreed to come, although they initially refused.",
+      "promptZh": "朋友們後來答應前來，雖然起初拒絕了。",
+      "starter": "At",
+      "answer": "At first, my friends refused, but later they agreed to come.",
+      "answerZh": "起初，朋友們拒絕了，但後來他們答應前來。",
+      "highlight": "At first, my friends refused, but later they agreed to come.",
+      "acceptedAnswers": [
+        "At first, my friends refused, but they later agreed to come."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q17",
+      "number": 17,
+      "prompt": "In the beginning, we took the bus, but now we cycle.",
+      "promptZh": "最初，我們乘巴士，但現在我們騎單車。",
+      "starter": "At",
+      "answer": "At first, we took the bus, but now we cycle.",
+      "answerZh": "起初，我們乘巴士，但現在我們騎單車。",
+      "highlight": "At first, we took the bus, but now we cycle.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q18",
+      "number": 18,
+      "prompt": "His initial feeling was one of nervousness, but gradually he relaxed.",
+      "promptZh": "他起初的感受是緊張，後來才逐漸放鬆。",
+      "starter": "At",
+      "answer": "At first, he felt nervous, but gradually he relaxed.",
+      "answerZh": "起初，他感到緊張，但他漸漸放鬆下來。",
+      "highlight": "At first, he felt nervous, but gradually he relaxed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q19",
+      "number": 19,
+      "prompt": "The shop started out as a stall, but now it has two floors.",
+      "promptZh": "這間店最初是個攤檔，但現在店舖有兩層。",
+      "starter": "At",
+      "answer": "At first, the shop was a stall, but now it has two floors.",
+      "answerZh": "起初，這間店是個攤檔，但現在店舖有兩層。",
+      "highlight": "At first, the shop was a stall, but now it has two floors.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q20",
+      "number": 20,
+      "prompt": "Her first thought was that we were lost, but then she saw the pier.",
+      "promptZh": "她起初以為我們迷了路，但後來她看見碼頭。",
+      "starter": "At",
+      "answer": "At first, she thought we were lost, but then she saw the pier.",
+      "answerZh": "起初，她以為我們迷了路，但後來她看見碼頭。",
+      "highlight": "At first, she thought we were lost, but then she saw the pier.",
+      "acceptedAnswers": [
+        "At first, she thought that we were lost, but then she saw the pier."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q21",
+      "number": 21,
+      "prompt": "What did I do initially? I sat alone, but later I made friends.",
+      "promptZh": "我起初怎樣做？我獨自坐着，但後來結識了朋友。",
+      "starter": "At",
+      "answer": "At first, I sat alone, but later I made friends.",
+      "answerZh": "起初，我獨自坐着，但後來我結識了朋友。",
+      "highlight": "At first, I sat alone, but later I made friends.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q22",
+      "number": 22,
+      "prompt": "Initially, they played the tune slowly, but gradually they picked up speed.",
+      "promptZh": "最初，他們演奏這首曲子時速度很慢，但後來漸漸加快了。",
+      "starter": "At",
+      "answer": "At first, they played the tune slowly, but gradually they picked up speed.",
+      "answerZh": "起初，他們演奏這首曲子時速度很慢，但後來漸漸加快了。",
+      "highlight": "At first, they played the tune slowly, but gradually they picked up speed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q23",
+      "number": 23,
+      "prompt": "The team now has two coaches, although initially it had none.",
+      "promptZh": "球隊現有兩位教練，雖然起初一位也沒有。",
+      "starter": "At",
+      "answer": "At first, the team had no coach, but now it has two.",
+      "answerZh": "起初，球隊沒有教練，但現在有兩位。",
+      "highlight": "At first, the team had no coach, but now it has two.",
+      "acceptedAnswers": [
+        "At first, the team had no coaches, but now it has two.",
+        "At first, the team had no coach, but it now has two.",
+        "At first, the team had no coaches, but it now has two.",
+        "At first, the team had no coach, but now it has two coaches.",
+        "At first, the team had no coaches, but now it has two coaches."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q24",
+      "number": 24,
+      "prompt": "The building started out as a school, but now it is a hotel.",
+      "promptZh": "這幢建築物最初是一所學校，但現在是一間酒店。",
+      "starter": "At",
+      "answer": "At first, the building was a school, but now it is a hotel.",
+      "answerZh": "起初，這幢建築物是一所學校，但現在是一間酒店。",
+      "highlight": "At first, the building was a school, but now it is a hotel.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q25",
+      "number": 25,
+      "prompt": "We found the task hard to begin with. Soon we enjoyed it.",
+      "promptZh": "我們最初覺得任務困難。很快便喜歡上了。",
+      "starter": "At",
+      "answer": "At first, we found the task hard, but soon we enjoyed it.",
+      "answerZh": "起初，我們覺得任務困難，但很快就喜歡上了。",
+      "highlight": "At first, we found the task hard, but soon we enjoyed it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss462-q26",
+      "number": 26,
+      "prompt": "My first thought was that I could finish, but later I asked for help.",
+      "promptZh": "我起初以為自己能完成，但後來我請人幫忙。",
+      "starter": "At",
+      "answer": "At first, I thought I could finish, but later I asked for help.",
+      "answerZh": "起初，我以為自己能完成，但後來我請人幫忙。",
+      "highlight": "At first, I thought I could finish, but later I asked for help.",
+      "acceptedAnswers": [
+        "At first, I thought that I could finish, but later I asked for help."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q27",
+      "number": 27,
+      "prompt": "In the beginning, the guests stood in groups, but later they mixed freely.",
+      "promptZh": "最初，賓客三五成群地站着，但後來大家隨意交談。",
+      "starter": "At",
+      "answer": "At first, the guests stood in groups, but later they mixed freely.",
+      "answerZh": "起初，賓客三五成群地站着，但後來大家隨意交談。",
+      "highlight": "At first, the guests stood in groups, but later they mixed freely.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q28",
+      "number": 28,
+      "prompt": "Our initial feeling was one of disappointment, but soon we saw the benefits.",
+      "promptZh": "我們起初的感受是失望，但很快便看到了好處。",
+      "starter": "At",
+      "answer": "At first, we felt disappointed, but soon we saw the benefits.",
+      "answerZh": "起初，我們感到失望，但很快便看到了好處。",
+      "highlight": "At first, we felt disappointed, but soon we saw the benefits.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q29",
+      "number": 29,
+      "prompt": "You like it here now, although you initially wanted to move.",
+      "promptZh": "你現在喜歡這裏，雖然起初想搬走。",
+      "starter": "At",
+      "answer": "At first, you wanted to move, but now you like it here.",
+      "answerZh": "起初，你想搬走，但現在你喜歡這裏。",
+      "highlight": "At first, you wanted to move, but now you like it here.",
+      "acceptedAnswers": [
+        "At first, you wanted to move, but you like it here now."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q30",
+      "number": 30,
+      "prompt": "What did she study initially? She studied French, but later she changed to Spanish.",
+      "promptZh": "她最初學甚麼？她學法文，但後來改學西班牙文。",
+      "starter": "At",
+      "answer": "At first, she studied French, but later she changed to Spanish.",
+      "answerZh": "起初，她學法文，但後來她改學西班牙文。",
+      "highlight": "At first, she studied French, but later she changed to Spanish.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q31",
+      "number": 31,
+      "prompt": "The sisters worked separately to start with. Later they opened a shop together.",
+      "promptZh": "兩姐妹最初各自工作。後來她們一起開店。",
+      "starter": "At",
+      "answer": "At first, the sisters worked separately, but later they opened a shop together.",
+      "answerZh": "起初，兩姐妹各自工作，但後來她們一起開店。",
+      "highlight": "At first, the sisters worked separately, but later they opened a shop together.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q32",
+      "number": 32,
+      "prompt": "My father's first impression was that the phone was broken, but then he found the switch.",
+      "promptZh": "爸爸最初以為電話壞了，但後來他找到開關。",
+      "starter": "At",
+      "answer": "At first, my father thought the phone was broken, but then he found the switch.",
+      "answerZh": "起初，爸爸以為電話壞了，但後來他找到開關。",
+      "highlight": "At first, my father thought the phone was broken, but then he found the switch.",
+      "acceptedAnswers": [
+        "At first, my father thought that the phone was broken, but then he found the switch."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q33",
+      "number": 33,
+      "prompt": "Initially, the festival was held indoors, but later it moved to the park.",
+      "promptZh": "最初，節慶活動在室內舉行，但後來改在公園舉行。",
+      "starter": "At",
+      "answer": "At first, the festival was held indoors, but later it moved to the park.",
+      "answerZh": "起初，節慶活動在室內舉行，但後來改在公園舉行。",
+      "highlight": "At first, the festival was held indoors, but later it moved to the park.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q34",
+      "number": 34,
+      "prompt": "The group started out as a school band, but now it plays professionally.",
+      "promptZh": "這個組合最初是一支校園樂隊，但現在以演奏為業。",
+      "starter": "At",
+      "answer": "At first, the group was a school band, but now it plays professionally.",
+      "answerZh": "起初，這個組合是一支校園樂隊，但現在以演奏為業。",
+      "highlight": "At first, the group was a school band, but now it plays professionally.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q35",
+      "number": 35,
+      "prompt": "The manager later agreed to support the plan, although she opposed it initially.",
+      "promptZh": "經理後來答應支持計劃，雖然起初她反對。",
+      "starter": "At",
+      "answer": "At first, the manager opposed the plan, but later she agreed to support it.",
+      "answerZh": "起初，經理反對這個計劃，但後來她同意支持計劃。",
+      "highlight": "At first, the manager opposed the plan, but later she agreed to support it.",
+      "acceptedAnswers": [
+        "At first, the manager opposed the plan, but she later agreed to support it."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q36",
+      "number": 36,
+      "prompt": "In the beginning, I did not recognise the voice, but then I knew it was my uncle.",
+      "promptZh": "起初我認不出那把聲音，但後來我知道是叔父。",
+      "starter": "At",
+      "answer": "At first, I did not recognise the voice, but then I knew it was my uncle.",
+      "answerZh": "起初，我認不出那把聲音，但後來我知道是叔父。",
+      "highlight": "At first, I did not recognise the voice, but then I knew it was my uncle.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q37",
+      "number": 37,
+      "prompt": "What did the children use initially? They used pencils, but later they were given ballpoint pens.",
+      "promptZh": "孩子們最初用甚麼？他們用鉛筆，但後來獲發原子筆。",
+      "starter": "At",
+      "answer": "At first, the children used pencils, but later they were given ballpoint pens.",
+      "answerZh": "起初，孩子們用鉛筆，但後來獲分發原子筆。",
+      "highlight": "At first, the children used pencils, but later they were given ballpoint pens.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q38",
+      "number": 38,
+      "prompt": "Her initial feeling was one of confusion, but after a week she could follow the lessons.",
+      "promptZh": "她起初感到困惑，但一星期後便跟得上課堂進度。",
+      "starter": "At",
+      "answer": "At first, she felt confused, but after a week she could follow the lessons.",
+      "answerZh": "起初，她感到困惑，但一星期後她便跟得上課堂進度。",
+      "highlight": "At first, she felt confused, but after a week she could follow the lessons.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss462-q39",
+      "number": 39,
+      "prompt": "Initially, we planned to stay for a night, but we ended up staying for a week.",
+      "promptZh": "最初，我們打算留宿一晚，但結果住了一星期。",
+      "starter": "At",
+      "answer": "At first, we planned to stay for a night, but we ended up staying for a week.",
+      "answerZh": "起初，我們打算留宿一晚，但結果住了一星期。",
+      "highlight": "At first, we planned to stay for a night, but we ended up staying for a week.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss462-q40",
+      "number": 40,
+      "prompt": "Our project started out as a book exchange, but now it includes writing classes.",
+      "promptZh": "我們的計劃最初是交換圖書，但現在還包括寫作班。",
+      "starter": "At",
+      "answer": "At first, our project was a book exchange, but now it includes writing classes.",
+      "answerZh": "起初，我們的計劃是交換圖書，但現在還包括寫作班。",
+      "highlight": "At first, our project was a book exchange, but now it includes writing classes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss462-q41",
+      "number": 41,
+      "prompt": "My first thought was that my order had been lost, but then the parcel arrived at my door.",
+      "promptZh": "我起初以為訂購的貨物寄失了，但後來包裹送到了我家門口。",
+      "starter": "At",
+      "answer": "At first, I thought my order had been lost, but then the parcel arrived at my door.",
+      "answerZh": "起初，我以為訂購的貨物寄失了，但後來包裹送到了我家門口。",
+      "highlight": "At first, I thought my order had been lost, but then the parcel arrived at my door.",
+      "acceptedAnswers": [
+        "At first, I thought that my order had been lost, but then the parcel arrived at my door."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss462-q42",
+      "number": 42,
+      "prompt": "In the beginning, the workers packed the boxes by hand, but now a machine does the job.",
+      "promptZh": "最初，工人用人手裝箱，但現在由機器代勞。",
+      "starter": "At",
+      "answer": "At first, the workers packed the boxes by hand, but now a machine does the job.",
+      "answerZh": "起初，工人用人手裝箱，但現在由機器代勞。",
+      "highlight": "At first, the workers packed the boxes by hand, but now a machine does the job.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss462-q43",
+      "number": 43,
+      "prompt": "Customers can now pay by card, although the shop initially accepted only cash.",
+      "promptZh": "顧客現在可以用卡付款，雖然店舖起初只收現金。",
+      "starter": "At",
+      "answer": "At first, the shop accepted only cash, but now customers can pay by card.",
+      "answerZh": "起初，店舖只收現金，但現在顧客可以用卡付款。",
+      "highlight": "At first, the shop accepted only cash, but now customers can pay by card.",
+      "acceptedAnswers": [
+        "At first, the shop accepted only cash, but customers can now pay by card."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss462-q44",
+      "number": 44,
+      "prompt": "Which route did we take initially? We followed the river, but later we took a path through the woods.",
+      "promptZh": "我們最初走哪條路？我們沿河而行，但後來改走林間小徑。",
+      "starter": "At",
+      "answer": "At first, we followed the river, but later we took a path through the woods.",
+      "answerZh": "起初，我們沿河而行，但後來我們走小徑穿過樹林。",
+      "highlight": "At first, we followed the river, but later we took a path through the woods.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss462-q45",
+      "number": 45,
+      "prompt": "The library opened twice a week to start with. Now it opens every day except Sunday.",
+      "promptZh": "圖書館起初每星期開放兩次。現在除了星期日每天都開放。",
+      "starter": "At",
+      "answer": "At first, the library opened twice a week, but now it opens every day except Sunday.",
+      "answerZh": "起初，圖書館每星期開放兩次，但現在除了星期日每天都開放。",
+      "highlight": "At first, the library opened twice a week, but now it opens every day except Sunday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss462-q46",
+      "number": 46,
+      "prompt": "The race started out as a local event, but now it attracts runners from around the world.",
+      "promptZh": "這場賽事起初是本地活動，但現在吸引世界各地的跑手參加。",
+      "starter": "At",
+      "answer": "At first, the race was a local event, but now it attracts runners from around the world.",
+      "answerZh": "起初，這場賽事是本地活動，但現在吸引世界各地的跑手參加。",
+      "highlight": "At first, the race was a local event, but now it attracts runners from around the world.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss462-q47",
+      "number": 47,
+      "prompt": "His initial feeling was one of relief, but then he realised how much work was left.",
+      "promptZh": "他起初鬆了一口氣，後來才發現還有很多工作未完成。",
+      "starter": "At",
+      "answer": "At first, he felt relieved, but then he realised how much work was left.",
+      "answerZh": "起初，他感到放心，但後來他發現還有很多工作未完成。",
+      "highlight": "At first, he felt relieved, but then he realised how much work was left.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss462-q48",
+      "number": 48,
+      "prompt": "My sister now swims in the sea every morning, although she was afraid to do so initially.",
+      "promptZh": "姐姐現在每天早上在海裏游泳，雖然起初不敢。",
+      "starter": "At",
+      "answer": "At first, my sister was afraid to swim in the sea, but now she swims there every morning.",
+      "answerZh": "起初，姐姐不敢在海裏游泳，但現在她每天早上都去游。",
+      "highlight": "At first, my sister was afraid to swim in the sea, but now she swims there every morning.",
+      "acceptedAnswers": [
+        "At first, my sister was afraid to swim in the sea, but she now swims there every morning.",
+        "At first, my sister was afraid to swim in the sea, but now she swims in the sea every morning.",
+        "At first, my sister was afraid to swim in the sea, but she now swims in the sea every morning."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss462-q49",
+      "number": 49,
+      "prompt": "Their first impression was that the rule was fair, but later they noticed that it affected older pupils differently.",
+      "promptZh": "他們起初認為規則公平，但後來發現規則對年紀較大的學生有不同的影響。",
+      "starter": "At",
+      "answer": "At first, they thought the rule was fair, but later they noticed that it affected older pupils differently.",
+      "answerZh": "起初，他們認為規則公平，但後來發現規則對年紀較大的學生有不同的影響。",
+      "highlight": "At first, they thought the rule was fair, but later they noticed that it affected older pupils differently.",
+      "acceptedAnswers": [
+        "At first, they thought that the rule was fair, but later they noticed that it affected older pupils differently.",
+        "At first, they thought that the rule was fair, but later they noticed it affected older pupils differently.",
+        "At first, they thought the rule was fair, but later they noticed it affected older pupils differently."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss462-q50",
+      "number": 50,
+      "prompt": "The family shared one room to begin with. Later each child had a room of their own.",
+      "promptZh": "一家人起初共用一間房。後來每個孩子都有自己的房間。",
+      "starter": "At",
+      "answer": "At first, the family shared one room, but later each child had a room of their own.",
+      "answerZh": "起初，一家人共用一個房間，但後來每個孩子都有自己的房間。",
+      "highlight": "At first, the family shared one room, but later each child had a room of their own.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "At first, + clause, but + contrasting clause.",
+  "example": "At first, I thought the new system was efficient, but I gradually noticed several serious problems.",
+  "exampleZh": "起初，我覺得新系統效率很高，但漸漸發現幾個嚴重的問題。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss462.pdf",
+    "briefPage": 117,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "0ae1714f18aa327b28a8b88d312c8bc0779c1919f6279c3b19b9ab4de0446cd6",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss462.20f9aab26ea3278ca69436f457183590.bin",
+    "bytes": 3685632,
+    "sha256": "20f9aab26ea3278ca69436f45718359078269917d0f4c5dd555476381eaf264c",
+    "ranges": {
+      "ss462-example-01": [
+        0,
+        50112,
+        "dce837b3c0f27d484a1468df63328c50d4140b8b30c3192ade22cb0349d3a274"
+      ],
+      "ss462-example-02": [
+        50112,
+        30144,
+        "f3c45a65577e7d87953b0535085baab8a55eb3d91e5ed37f8ca898d299122012"
+      ],
+      "ss462-q01:prompt": [
+        80256,
+        28224,
+        "aabed821d2533840acaf082f252aa1fe363d1078f5cd4b19b4e51afc1142ff32"
+      ],
+      "ss462-q01:answer": [
+        108480,
+        28032,
+        "b6e259f59e818461743b9118b3b4e71a9da42509507f2e8aa41873b8da8b9e06"
+      ],
+      "ss462-q02:prompt": [
+        136512,
+        27072,
+        "84aa7ea61631120938e0249298ad6fdf2567c35c387a59f3a789ba6e6b05afe0"
+      ],
+      "ss462-q02:answer": [
+        163584,
+        25152,
+        "89099d9faaab5717c79f6cb7804cc47f662609aaca8ac32100858c8c77ae4740"
+      ],
+      "ss462-q03:prompt": [
+        188736,
+        25152,
+        "6613dad4224330433cc5049f4c29029f0ae2c4e9bd2d80a405aca3224126ba92"
+      ],
+      "ss462-q03:answer": [
+        213888,
+        23040,
+        "d902815116863539323603bc3ce7b00046b9626a0d40a181b6286d4868184048"
+      ],
+      "ss462-q04:prompt": [
+        236928,
+        27264,
+        "edd7d0bda24b5b22cc264af1fd9bdfb2f15b57a2e274f42af2d653daf7856e5d"
+      ],
+      "ss462-q04:answer": [
+        264192,
+        26880,
+        "44caa87288570bbc4b68d970a27e8ab1732f94b2dd7afc9ef9e73e8c9eb72baa"
+      ],
+      "ss462-q05:prompt": [
+        291072,
+        24000,
+        "a719b0f236eb30badde9cf04d2bac72d1a3b2c1ee5a5383d78702c7554d53382"
+      ],
+      "ss462-q05:answer": [
+        315072,
+        24768,
+        "5da384c4f7b4787115d2262f716c69c9213696f746ce63291d88a9e93531bf05"
+      ],
+      "ss462-q06:prompt": [
+        339840,
+        28224,
+        "2026fae5e8a89937c41fb2418cd5209a688ae582b52a2dcc691779c79acaea68"
+      ],
+      "ss462-q06:answer": [
+        368064,
+        25536,
+        "41dae394de1acb2d45521535830c443f9034f2801a91429a51439aeba1bca9bf"
+      ],
+      "ss462-q07:prompt": [
+        393600,
+        26688,
+        "d4402f98c5998bc71c180acb29de6d3d164b552cf64981a0aab2f91cbb1850d0"
+      ],
+      "ss462-q07:answer": [
+        420288,
+        25728,
+        "919c7c7c95a25aba09b29c444b79ed0e91fec257985e5321aa577418d6214fd3"
+      ],
+      "ss462-q08:prompt": [
+        446016,
+        27840,
+        "fabbc076a3e5bb6c525ac96e36579ffed97de89717e0ebf22aac1c15b6aae8c6"
+      ],
+      "ss462-q08:answer": [
+        473856,
+        27072,
+        "8b1186309ba7dfa39f2e0de5b1ed788e01b3ad719c1f410bbdb62f8e0c2a8636"
+      ],
+      "ss462-q09:prompt": [
+        500928,
+        28416,
+        "d991c4231e01b114b6546a7f67584fae213208977cf55a94f85a949702b79bb4"
+      ],
+      "ss462-q09:answer": [
+        529344,
+        28224,
+        "02d6c74f82450a832bfc74631b93992c20437c5c50cc2ad836720d1cf0471245"
+      ],
+      "ss462-q10:prompt": [
+        557568,
+        29952,
+        "00355d2aa56c34c68ce41f584a681f7715d1707a17a63a7461ea0ed537c47f5b"
+      ],
+      "ss462-q10:answer": [
+        587520,
+        29568,
+        "c3ced5b9684b12a74f24cbea919bd2b8547c9605c4d35be9c3d5d05f2c20effd"
+      ],
+      "ss462-q11:prompt": [
+        617088,
+        34752,
+        "6e41db93d1a7d9a1967085c4cc3d204ee6c6b5316eb727bf74ff6115f1a68393"
+      ],
+      "ss462-q11:answer": [
+        651840,
+        29760,
+        "55bd2c9b7778818c00498f2802845222cfd8c717a7c397ee39fd57137757b40f"
+      ],
+      "ss462-q12:prompt": [
+        681600,
+        34368,
+        "53865311b99c767d6e642878ea60f7d7fcd734f630b2b53965cd5cf1f306f0d5"
+      ],
+      "ss462-q12:answer": [
+        715968,
+        33600,
+        "aa291b519a3fbe13bc1634ba8c5ee6245502e18008f9b15aebe0e41be92670aa"
+      ],
+      "ss462-q13:prompt": [
+        749568,
+        29952,
+        "13f82636d60d6a2a07f783e692ebd9c6a6846f7798f9adbcad97ffea12bbb077"
+      ],
+      "ss462-q13:answer": [
+        779520,
+        28992,
+        "c27e0e2fbb3eb2892fb25ca86a6a75766d169928461ae5ca84ae9c0a2633b6aa"
+      ],
+      "ss462-q14:prompt": [
+        808512,
+        29376,
+        "c7a81e368b460516276b074366ff68a016db1889a695d9df9e2c9dbf7092fdaa"
+      ],
+      "ss462-q14:answer": [
+        837888,
+        29760,
+        "92a8253c3f2b0bef5a927ba2e6383ca98e1e5540b1da5018056721ef7a6a5bce"
+      ],
+      "ss462-q15:prompt": [
+        867648,
+        38016,
+        "2cc54f173094d1d988b783cdc7942ffbd5eb02f06deeca8d12a080316df3800b"
+      ],
+      "ss462-q15:answer": [
+        905664,
+        35904,
+        "df540e23537a2a3982922129a46f4594f88a3ee004a8e99801387a826e6889be"
+      ],
+      "ss462-q16:prompt": [
+        941568,
+        36672,
+        "3a428a4a422cdedc5348e61e9ebdd100595e0e848918e4377e32d15285360159"
+      ],
+      "ss462-q16:answer": [
+        978240,
+        34176,
+        "2ac8a140e9f0c5e2f8e9d6d5575bc72f2bb2dc0f63c768861d2d0277230262ae"
+      ],
+      "ss462-q17:prompt": [
+        1012416,
+        27840,
+        "15bc5592fca2a6a1413349000298ff53edcf7c7fda1417bef6a0c62e06540e72"
+      ],
+      "ss462-q17:answer": [
+        1040256,
+        26304,
+        "3478e69e78cd89c80574741687a3153fe443ee7355a7a32e8ebbe5ece3d4d688"
+      ],
+      "ss462-q18:prompt": [
+        1066560,
+        38208,
+        "501412aa0a335fef2d5f4edd5d5185900f52007c5dfa52a65f279b0c8a7cb726"
+      ],
+      "ss462-q18:answer": [
+        1104768,
+        32064,
+        "f0d47cdf76504ac4891e6cf2b003320107a7be0b74bd3abd07d52e4e6c612a35"
+      ],
+      "ss462-q19:prompt": [
+        1136832,
+        33216,
+        "788533ea12a6dcfd063a6e5068217593d7f46608956e2633ca6a1668df36961e"
+      ],
+      "ss462-q19:answer": [
+        1170048,
+        32640,
+        "d9327e8eb58bd9b35a82a1b99c8baf3e93d3ba4b2d21f2789c44dca4a001ade6"
+      ],
+      "ss462-q20:prompt": [
+        1202688,
+        34368,
+        "92f4adc46010565c47ba81cfa3919c257e57008710b82f8f4b8d3a8a36dd4f3a"
+      ],
+      "ss462-q20:answer": [
+        1237056,
+        31488,
+        "25ba5977dedb7052aa0a7b5887ae15b6f09e51e8ad04bbe5e09f043709081780"
+      ],
+      "ss462-q21:prompt": [
+        1268544,
+        38208,
+        "62cec1118bd090c45a5cdb47381e02f6e124f02cd68d4e7335a3d0e0f24580ae"
+      ],
+      "ss462-q21:answer": [
+        1306752,
+        31680,
+        "375f71f652d6de9119874bd832e210fac718032d59692226853aafc74c61b8c8"
+      ],
+      "ss462-q22:prompt": [
+        1338432,
+        38016,
+        "d73f8ab92a72fb352383426bf4a7cb063130032121db385d5c8345a408765331"
+      ],
+      "ss462-q22:answer": [
+        1376448,
+        37440,
+        "8f2c40df0bc95a72679b99622654dc8b5094055c9fddc997b97c136385eb3ec2"
+      ],
+      "ss462-q23:prompt": [
+        1413888,
+        33600,
+        "f76752b512cd342b9d986c90fed7e4e09831a0f313f806d8c58e218ba61b1437"
+      ],
+      "ss462-q23:answer": [
+        1447488,
+        29760,
+        "3fd440e8db2400e2431d601ce8f8f1e3bb1f4d3f8b397cc1057afb26105bffae"
+      ],
+      "ss462-q24:prompt": [
+        1477248,
+        34176,
+        "d12f96c24cf7b58200d245b4cc5026b97c4077fc12670c662e1ba8ede4cb96d7"
+      ],
+      "ss462-q24:answer": [
+        1511424,
+        32640,
+        "ce7533470341343e7699d1665d5d7cfad4ebaa84b1f7a5647d519fd176bcb181"
+      ],
+      "ss462-q25:prompt": [
+        1544064,
+        33024,
+        "fd2f28dfcd76c259ebae214f23d351d44fab7b602e3e814564d3aacf3da61fba"
+      ],
+      "ss462-q25:answer": [
+        1577088,
+        32256,
+        "7c3a15087088c60350f0c985e26dce1f32aeb6fc6919976eb8fafcf355dc0fb2"
+      ],
+      "ss462-q26:prompt": [
+        1609344,
+        36096,
+        "cf11ef23a527849c065db39539e9e61f3b080f5c05227bc8b28e4e8db9987f90"
+      ],
+      "ss462-q26:answer": [
+        1645440,
+        34368,
+        "6650970bc0ec1e03928511698efd6e2d7b4f1f8c322e9db997d24fd4e5926431"
+      ],
+      "ss462-q27:prompt": [
+        1679808,
+        36480,
+        "d5cb182961051b6f8127b028fa4c419e60c1c4a0be209b2cdd94c60fa2e33506"
+      ],
+      "ss462-q27:answer": [
+        1716288,
+        34560,
+        "5e365ab693e78b4bb0ff261733aa0b6aa4d73d46ab91502547ab1e5781f71d5c"
+      ],
+      "ss462-q28:prompt": [
+        1750848,
+        40320,
+        "913a5f7319b538a4b354956f07e104e9b7a4999faa1d2413e5c7552fa1484708"
+      ],
+      "ss462-q28:answer": [
+        1791168,
+        35520,
+        "caee6fa9550426b3109e23c538c7202ec2826307b4f8450173cf74c7b810f6cc"
+      ],
+      "ss462-q29:prompt": [
+        1826688,
+        30912,
+        "57b18a55a55fb8867fd0d0aa94b40b5d13f4faca26815363497431aa46d7004d"
+      ],
+      "ss462-q29:answer": [
+        1857600,
+        28416,
+        "bf263d08ffef57544115db50a338004b2f0a9074079e1804dcd1f58d8873053a"
+      ],
+      "ss462-q30:prompt": [
+        1886016,
+        42432,
+        "39f4053e0d4d79eb454e9bfd1e7561240434b3f518207075e1132cd323d5780c"
+      ],
+      "ss462-q30:answer": [
+        1928448,
+        34560,
+        "93922beed9fe37e453eec0ea50c5b4d560c983c29a35367b53aaff6a4651e0cf"
+      ],
+      "ss462-q31:prompt": [
+        1963008,
+        40512,
+        "ec54edb9b5cf1b885a580a5317f25a6c5347be3798c5e72f1b31a18573097b84"
+      ],
+      "ss462-q31:answer": [
+        2003520,
+        40704,
+        "e5959ffc293f152b4e1449055772eceb7a251f2363ce86b88edf47dd9f7cbb0a"
+      ],
+      "ss462-q32:prompt": [
+        2044224,
+        44352,
+        "dee8ca2f47f37de21697a9ce546d5d11794db20582330f64b0f85fd5786ec852"
+      ],
+      "ss462-q32:answer": [
+        2088576,
+        39744,
+        "af07695f4d69e8281b1caf79d926e1c0750a5eaef82b572ebd19e78ef311ff9d"
+      ],
+      "ss462-q33:prompt": [
+        2128320,
+        40128,
+        "b33a1ff2e9af5298e54f2b14205a1a2be74d191470aab620c8b2ca6a3662dad5"
+      ],
+      "ss462-q33:answer": [
+        2168448,
+        39744,
+        "9c4731a438729ab885ec4ca527a79144eaed86740f2ea9fc8dd7e57a06ef54cf"
+      ],
+      "ss462-q34:prompt": [
+        2208192,
+        37248,
+        "67fdef0cf243c7d5e7547cf385bf5c352472269ea3f2eaea63fb36f80cd0f0f8"
+      ],
+      "ss462-q34:answer": [
+        2245440,
+        35904,
+        "820cbb4a8a8f568d854ac719fe2c944da5bb16b674479bafebffaf59c51b25da"
+      ],
+      "ss462-q35:prompt": [
+        2281344,
+        41472,
+        "28445b0d97b5c21f5b43ba5739583ca9f5670b2a33de7c1361efa8f218063315"
+      ],
+      "ss462-q35:answer": [
+        2322816,
+        40896,
+        "940b06c65a6758720bf8141959b8088219eeed43f5ecb3aad25fb7b56189a627"
+      ],
+      "ss462-q36:prompt": [
+        2363712,
+        42432,
+        "392503873b9698427f607166dc8dfc0d55dafc9514891a6358581da162dff865"
+      ],
+      "ss462-q36:answer": [
+        2406144,
+        40512,
+        "01b15ea5ef2548ea8b00ce2a197abe10bfe4a605a75cca46922cd1d6a6dcaf9b"
+      ],
+      "ss462-q37:prompt": [
+        2446656,
+        48384,
+        "ae3d09010a34d64b2e1864ac91006cdb8d5f401cc1e2b8b073fa8ecc2e47421a"
+      ],
+      "ss462-q37:answer": [
+        2495040,
+        41280,
+        "fe54ba4c3c19303131c7655775ca55c99a7a8d7c245e44b1f6a2ccddbf708016"
+      ],
+      "ss462-q38:prompt": [
+        2536320,
+        43584,
+        "498246126e714bc15d23f8776c74cdd8a057d878116f0b66da6db173d4a85123"
+      ],
+      "ss462-q38:answer": [
+        2579904,
+        38976,
+        "f9e4bc4b6c66a88835b4b03591b6a1cc98edcbfdf7213ac8830d56a1cb87430e"
+      ],
+      "ss462-q39:prompt": [
+        2618880,
+        38400,
+        "90f7fcc0ed1054ffe2d1ac4506fb44dba36df2c8b4065f1fed6b4527eb0e60a0"
+      ],
+      "ss462-q39:answer": [
+        2657280,
+        38592,
+        "56409888086ed8f3affab7a49a34dbbf7df0c06ecc499fde5bea82a462ff485f"
+      ],
+      "ss462-q40:prompt": [
+        2695872,
+        42816,
+        "10ee935aa8ae8a8e6650f8c875e5766ac150a81abafbf2388d82f1d17febdd62"
+      ],
+      "ss462-q40:answer": [
+        2738688,
+        42432,
+        "4f521e7b6a30dc6b22938cd444a6f046042c30872e52f6d64d1a2ee044e6e741"
+      ],
+      "ss462-q41:prompt": [
+        2781120,
+        44352,
+        "f6a016a1ba172ce99ff224a9443aca91aaebeb1e954cebe8412338a9ece8450a"
+      ],
+      "ss462-q41:answer": [
+        2825472,
+        43008,
+        "d889e923ee3288c27bfce32a39f1d0d97663f85062a9a41854644ca4265ef5c5"
+      ],
+      "ss462-q42:prompt": [
+        2868480,
+        44928,
+        "81b5ee79da5ec08484d2c19275b83755c58d64f9495e5e7e1974c834d52fbd3f"
+      ],
+      "ss462-q42:answer": [
+        2913408,
+        42816,
+        "3d6fce217b69a55da6a0078e4eea6065b9a4f2c591079ebbb595ec0eb0396bf8"
+      ],
+      "ss462-q43:prompt": [
+        2956224,
+        43968,
+        "d81477b2a1d5980c59c2b4b218a8f02d85f01c946399d1ecd509202cf6eefa34"
+      ],
+      "ss462-q43:answer": [
+        3000192,
+        42624,
+        "5e17b3779ab63f13ff46c3c76f30b212fa9fdf34c191d6cbd6941c287619a14b"
+      ],
+      "ss462-q44:prompt": [
+        3042816,
+        48576,
+        "6d4e0fdc19ea7c172ed92bd63a294a5b7eeba8b620fe7c1605153c4cb0ea1d41"
+      ],
+      "ss462-q44:answer": [
+        3091392,
+        37632,
+        "369ae687dfad941f5f5d46781c9486a4b99616815d65379309737cfc4fc78896"
+      ],
+      "ss462-q45:prompt": [
+        3129024,
+        47808,
+        "ddaa7e7609d141663ccc7cd3e512ef11e9d3aa7ad5e76a53ff212be0ae4e05ad"
+      ],
+      "ss462-q45:answer": [
+        3176832,
+        46464,
+        "26a231dcc13440270209c6226b3c17b3b115eaf0ca1a318a7e646e495a58f0df"
+      ],
+      "ss462-q46:prompt": [
+        3223296,
+        45504,
+        "df036bf63be1fc463b3a3c4b1c88bd99916f7c96d15d49638fa8b3d3ef680fee"
+      ],
+      "ss462-q46:answer": [
+        3268800,
+        45120,
+        "fd653d862b665fd4a25935f3886ff444ddb4e90cae23ae55a54a0623d6e51974"
+      ],
+      "ss462-q47:prompt": [
+        3313920,
+        43584,
+        "a9d3934674fac994b4261281bea59e8087d3f8675fb00990b067e3f33f5318dc"
+      ],
+      "ss462-q47:answer": [
+        3357504,
+        39744,
+        "a5906802142ecbb722fff6f7351694739ec3fb9cea7a6ca2df55ff43437a2dd1"
+      ],
+      "ss462-q48:prompt": [
+        3397248,
+        46080,
+        "c5c87f9f63a8d3143ed4857a9b15be4a44ac2434779a9a224e4b2ea1980a9f49"
+      ],
+      "ss462-q48:answer": [
+        3443328,
+        47040,
+        "3ac3703f9c5816d2dcd71c2d87601d6ec14a0a13bd396c56ebde65ac1c054509"
+      ],
+      "ss462-q49:prompt": [
+        3490368,
+        56448,
+        "e56d3e2d49067c53a88c3151e140e971cf54a6473df7cd778debaa8a3e0f55f4"
+      ],
+      "ss462-q49:answer": [
+        3546816,
+        52032,
+        "caa97ca3a1edfebcf9d92b074af0225fcec2880738e0bdfe7ac017770028a487"
+      ],
+      "ss462-q50:prompt": [
+        3598848,
+        43776,
+        "0a533d9dc6541b40a875b982ca7d7d36a8d06deca90a95566187d2305398dd82"
+      ],
+      "ss462-q50:answer": [
+        3642624,
+        43008,
+        "73cf9de54eb53ffd81a9928c371fe11ffa5b1abf49d9708f150210bae05e94f8"
+      ]
+    }
+  }
+}

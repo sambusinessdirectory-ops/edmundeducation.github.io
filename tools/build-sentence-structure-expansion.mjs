@@ -7,7 +7,7 @@ import { readdir } from "node:fs/promises";
 
 // IDs 5–345 keep their byte-stable historical bundle. New long-form lessons
 // go directly into the lazy library and Worker catalogue, never a login script.
-export const PUBLISHED_THROUGH = 440;
+export const PUBLISHED_THROUGH = 490;
 const root = new URL("../", import.meta.url);
 const lessonDirectory = new URL("sentence-structure-lessons/", import.meta.url);
 const outputUrl = new URL("sentence-structure-lessons-5-345.js", root);

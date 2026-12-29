@@ -1,0 +1,1750 @@
+{
+  "id": "ss445",
+  "order": 445,
+  "slug": "is-long-overdue",
+  "title": "「X is long overdue」強調某件事早就應該做了",
+  "titleZh": "「X is long overdue」強調某件事早就應該做了",
+  "titleEn": "Stressing that action should have happened much earlier with “X is long overdue”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss445-formula-01",
+      "formula": "Singular noun phrase + is long overdue.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss445-example-01",
+      "en": "A review of the safety rules is long overdue.",
+      "zh": "安全規則早就應該檢討了。",
+      "highlight": "is long overdue"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss445-benefit-01",
+      "zh": "提出檢討建議時，例句除了說明要檢討甚麼，還指出這件事早就該做。讀者可以感受到你對拖延的關注。",
+      "en": "The example names the review you want and says it should have happened much earlier. Readers can see your concern about the delay.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss445-benefit-02",
+      "zh": "要求對方回應投訴時，「A response to my complaint is long overdue.」比「I would like a response to my complaint.」語氣更強，讓對方明白你已經等了很久。",
+      "en": "“A response to my complaint is long overdue” sounds stronger than “I would like a response to my complaint”. It tells the other person that you have been waiting a long time.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss445-benefit-03",
+      "zh": "若重點是社區需要一項改善，可以把具體項目放在句首，例如「A new playground」。即使未決定由誰負責，也能清楚指出哪方面遲遲未有進展。",
+      "en": "For a community improvement, name the project first, as in “A new playground”. Even if responsibility is undecided, you can identify what has been missing for too long.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss445-benefit-04",
+      "zh": "這個句型也可用來表達對別人的關心。例如「A holiday for our carers is long overdue.」強調照顧我們的人早該放假，語氣可以充滿體諒。",
+      "en": "The pattern can express concern for people too. “A holiday for our carers is long overdue” draws attention to their need for time off and can sound sympathetic.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss445-rule-01",
+      "zh": "本課先寫早就應該有的行動、安排或事物，再寫「is long overdue」。overdue 是形容詞，本身已表示逾期。long 強調拖延已久，不用再加 ago。",
+      "en": "Name the action, arrangement or thing that should have materialised, then write “is long overdue”. The adjective “overdue” already implies delay. “Long” stresses the extent of the delay, so leave out “ago”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss445-rule-02",
+      "zh": "本課主語都是單數名詞詞組。判斷單複數時看中心名詞。例如「A review of the rules」的中心是 review，雖然 rules 是複數，仍用 is。",
+      "en": "This exercise uses singular noun phrases. Match the verb to the head noun. In “A review of the rules”, the head is “review”, so use “is” despite the plural “rules”.",
+      "examples": [
+        "A change in the opening hours is long overdue."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss445-rule-03",
+      "zh": "原句若說「There should have been a vote long ago」，把 a vote 移到句首，首字母改用大寫。句尾的「is long overdue」已包括早就應該做的意思。",
+      "en": "For “There should have been a vote long ago”, move “a vote” to the beginning and capitalise the first letter. “Is long overdue” expresses the judgement that it should have happened much earlier.",
+      "examples": [
+        "A vote is long overdue."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss445-rule-04",
+      "zh": "如原句用「has been needed for a long time」或「has been put off for too long」，保留需要或延遲的事情。若題目說明由誰回覆、向誰道歉或為誰安排，相關短語也要保留。",
+      "en": "For “has been needed for a long time” or “has been put off for too long”, retain the subject of the need or delay. Keep phrases explaining who should reply, who deserves an apology or who should benefit.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss445-rule-05",
+      "zh": "若原句用「We should have received a reply」，可把收件人寫在 reply 後面，用「a reply to us」。如原有名詞詞組已包括 from、to、for 或 about 引出的內容，按原樣保留。",
+      "en": "If the source says “We should have received a reply”, the recipient can follow the noun in “a reply to us”. Keep any existing phrases beginning with “from”, “to”, “for” or “about”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss445-rule-06",
+      "zh": "要判斷事情是否仍未發生。若原句只說以前某事遲了，但後來已完成，便不宜直接用現在式 is。本課的原句都表示現在仍在等候。",
+      "en": "Check whether the action is still outstanding. A past delay that has since been resolved does not automatically call for present “is”. Here the wait is still continuing.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss445-rule-07",
+      "zh": "比較「The time may come when」和「The time is ripe for」。前者展望未來的可能轉變，後者強調現在條件有利。「The time has come to」說明該行動了。本課進一步指出早就應該行動。",
+      "en": "“The time may come when” looks ahead to a possible change. “The time is ripe for” highlights favourable conditions now. “The time has come to” signals a moment for action. Here you add that action should have come much earlier.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "本練習假設每題所說的事情至今仍未實現。用「is long overdue」把每題改寫成一句。把早就應該有的行動、安排或事物放在句首，保留原來的名詞詞組和相關人物。",
+      "用 long 表達拖延已久，不必重複原來表示時間太長的詞語。若題目先問後答，以答句指出的事項作主語。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Assume that each need is still unmet. Rewrite each item as one sentence with “is long overdue”. Start with the action, arrangement or thing that should have come much earlier. Retain the original noun phrase and the people involved.",
+      "Let “long” express the extent of the delay. Leave out the original wording about the long wait. In a question and reply, use the item identified in the reply as the subject.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss445-q01",
+      "number": 1,
+      "prompt": "There should have been a change long ago.",
+      "promptZh": "早就應該有所改變了。",
+      "starter": "A",
+      "answer": "A change is long overdue.",
+      "answerZh": "早就應該有所改變了。",
+      "highlight": "A change is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q02",
+      "number": 2,
+      "prompt": "The meeting has been put off for too long.",
+      "promptZh": "這次會議已拖得太久了。",
+      "starter": "The",
+      "answer": "The meeting is long overdue.",
+      "answerZh": "這次會議早就應該召開了。",
+      "highlight": "The meeting is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q03",
+      "number": 3,
+      "prompt": "A lift has been needed for a long time.",
+      "promptZh": "早就有需要安裝升降機了。",
+      "starter": "A",
+      "answer": "A lift is long overdue.",
+      "answerZh": "早就應該安裝升降機了。",
+      "highlight": "A lift is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q04",
+      "number": 4,
+      "prompt": "An apology should have come long ago.",
+      "promptZh": "早就應該道歉了。",
+      "starter": "An",
+      "answer": "An apology is long overdue.",
+      "answerZh": "早就應該道歉了。",
+      "highlight": "An apology is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q05",
+      "number": 5,
+      "prompt": "It is well past time for a break.",
+      "promptZh": "早已過了該小休的時間。",
+      "starter": "A",
+      "answer": "A break is long overdue.",
+      "answerZh": "早就應該小休了。",
+      "highlight": "A break is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q06",
+      "number": 6,
+      "prompt": "The wait for the repair has been far too long.",
+      "promptZh": "這項維修，大家已經等得太久了。",
+      "starter": "The",
+      "answer": "The repair is long overdue.",
+      "answerZh": "這項維修早就應該進行了。",
+      "highlight": "The repair is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q07",
+      "number": 7,
+      "prompt": "There should have been a reply ages ago.",
+      "promptZh": "早就應該有回覆了。",
+      "starter": "A",
+      "answer": "A reply is long overdue.",
+      "answerZh": "早就應該有回覆了。",
+      "highlight": "A reply is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q08",
+      "number": 8,
+      "prompt": "The visit has been delayed for far too long.",
+      "promptZh": "這次探訪已延誤了很久。",
+      "starter": "The",
+      "answer": "The visit is long overdue.",
+      "answerZh": "早就應該去探望了。",
+      "highlight": "The visit is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q09",
+      "number": 9,
+      "prompt": "What should have come long ago? A decision.",
+      "promptZh": "甚麼事早就應該有了？一個決定。",
+      "starter": "A",
+      "answer": "A decision is long overdue.",
+      "answerZh": "早就應該作出決定了。",
+      "highlight": "A decision is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q10",
+      "number": 10,
+      "prompt": "A new roof has long been needed.",
+      "promptZh": "早就需要換新屋頂了。",
+      "starter": "A",
+      "answer": "A new roof is long overdue.",
+      "answerZh": "屋頂早就應該換了。",
+      "highlight": "A new roof is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q11",
+      "number": 11,
+      "prompt": "A pay rise should have come a long time ago.",
+      "promptZh": "早就應該加薪了。",
+      "starter": "A",
+      "answer": "A pay rise is long overdue.",
+      "answerZh": "早就應該加薪了。",
+      "highlight": "A pay rise is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q12",
+      "number": 12,
+      "prompt": "It is long past time for a proper lunch break.",
+      "promptZh": "早就該安排像樣的午膳時間了。",
+      "starter": "A",
+      "answer": "A proper lunch break is long overdue.",
+      "answerZh": "早就應該有像樣的午膳時間了。",
+      "highlight": "A proper lunch break is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 10,
+        "answerPage": 10,
+        "answerZhPage": 10
+      }
+    },
+    {
+      "id": "ss445-q13",
+      "number": 13,
+      "prompt": "The wait for the new bus service has been far too long.",
+      "promptZh": "大家等候新巴士服務已經太久了。",
+      "starter": "The",
+      "answer": "The new bus service is long overdue.",
+      "answerZh": "新巴士服務早就應該開辦了。",
+      "highlight": "The new bus service is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q14",
+      "number": 14,
+      "prompt": "An answer to our question should have been given long ago.",
+      "promptZh": "我們的問題早就應該得到解答了。",
+      "starter": "An",
+      "answer": "An answer to our question is long overdue.",
+      "answerZh": "我們的問題早就應該得到解答了。",
+      "highlight": "An answer to our question is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q15",
+      "number": 15,
+      "prompt": "A larger kitchen has been needed for ages.",
+      "promptZh": "大家早就需要一個較大的廚房。",
+      "starter": "A",
+      "answer": "A larger kitchen is long overdue.",
+      "answerZh": "早就應該有一個較大的廚房了。",
+      "highlight": "A larger kitchen is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q16",
+      "number": 16,
+      "prompt": "There should have been a school library a long time ago.",
+      "promptZh": "早就應該有一間學校圖書館了。",
+      "starter": "A",
+      "answer": "A school library is long overdue.",
+      "answerZh": "早就應該有一間學校圖書館了。",
+      "highlight": "A school library is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q17",
+      "number": 17,
+      "prompt": "The selection of the team has been put off for far too long.",
+      "promptZh": "選拔隊員一事已拖得太久了。",
+      "starter": "The",
+      "answer": "The selection of the team is long overdue.",
+      "answerZh": "早就應該選出隊員了。",
+      "highlight": "The selection of the team is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q18",
+      "number": 18,
+      "prompt": "A refund for the tickets should have come ages ago.",
+      "promptZh": "票款早就應該退還了。",
+      "starter": "A",
+      "answer": "A refund for the tickets is long overdue.",
+      "answerZh": "票款早就應該退還了。",
+      "highlight": "A refund for the tickets is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q19",
+      "number": 19,
+      "prompt": "What has been needed for a long time? A safer crossing.",
+      "promptZh": "一直以來需要甚麼？一個較安全的過路處。",
+      "starter": "A",
+      "answer": "A safer crossing is long overdue.",
+      "answerZh": "早就應該有較安全的過路處了。",
+      "highlight": "A safer crossing is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q20",
+      "number": 20,
+      "prompt": "It is long past time for a new start.",
+      "promptZh": "早就該重新開始了。",
+      "starter": "A",
+      "answer": "A new start is long overdue.",
+      "answerZh": "早就應該重新開始了。",
+      "highlight": "A new start is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q21",
+      "number": 21,
+      "prompt": "A written apology to the staff should have been sent long ago.",
+      "promptZh": "早就應該向員工發出書面道歉了。",
+      "starter": "A",
+      "answer": "A written apology to the staff is long overdue.",
+      "answerZh": "早就應該向員工發出書面道歉了。",
+      "highlight": "A written apology to the staff is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q22",
+      "number": 22,
+      "prompt": "A better map of the island has been needed for a long time.",
+      "promptZh": "這個島早就需要一幅更好的地圖了。",
+      "starter": "A",
+      "answer": "A better map of the island is long overdue.",
+      "answerZh": "這個島早就應該有一幅更好的地圖了。",
+      "highlight": "A better map of the island is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q23",
+      "number": 23,
+      "prompt": "There should have been a change in the lunch menu long ago.",
+      "promptZh": "午餐餐牌早就應該更改了。",
+      "starter": "A",
+      "answer": "A change in the lunch menu is long overdue.",
+      "answerZh": "午餐餐牌早就應該更改了。",
+      "highlight": "A change in the lunch menu is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q24",
+      "number": 24,
+      "prompt": "The wait for a decision on the rent has been much too long.",
+      "promptZh": "等候租金定下來的時間已經太長了。",
+      "starter": "A",
+      "answer": "A decision on the rent is long overdue.",
+      "answerZh": "租金早就應該定下來了。",
+      "highlight": "A decision on the rent is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss445-q25",
+      "number": 25,
+      "prompt": "The club should have received a reply long ago.",
+      "promptZh": "球會早就應該收到回覆了。",
+      "starter": "A",
+      "answer": "A reply to the club is long overdue.",
+      "answerZh": "早就應該回覆球會了。",
+      "highlight": "A reply to the club is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q26",
+      "number": 26,
+      "prompt": "The opening of the sports centre has been postponed for far too long.",
+      "promptZh": "體育館開放的日期已推遲了很久。",
+      "starter": "The",
+      "answer": "The opening of the sports centre is long overdue.",
+      "answerZh": "體育館早就應該開放了。",
+      "highlight": "The opening of the sports centre is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q27",
+      "number": 27,
+      "prompt": "An explanation for the delay should have come a long time ago.",
+      "promptZh": "早就應該解釋延誤的原因了。",
+      "starter": "An",
+      "answer": "An explanation for the delay is long overdue.",
+      "answerZh": "早就應該解釋延誤的原因了。",
+      "highlight": "An explanation for the delay is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q28",
+      "number": 28,
+      "prompt": "What has been put off for too long? A meeting between the two families.",
+      "promptZh": "甚麼事已拖得太久？兩家人見面。",
+      "starter": "A",
+      "answer": "A meeting between the two families is long overdue.",
+      "answerZh": "兩家人早就應該見面了。",
+      "highlight": "A meeting between the two families is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q29",
+      "number": 29,
+      "prompt": "The appointment of a new coach for the team should have taken place long ago.",
+      "promptZh": "早就應該為球隊委任新教練了。",
+      "starter": "The",
+      "answer": "The appointment of a new coach for the team is long overdue.",
+      "answerZh": "早就應該為球隊委任新教練了。",
+      "highlight": "The appointment of a new coach for the team is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q30",
+      "number": 30,
+      "prompt": "It is long past time for a return to live music.",
+      "promptZh": "早就該恢復現場音樂演出了。",
+      "starter": "A",
+      "answer": "A return to live music is long overdue.",
+      "answerZh": "早就應該恢復現場音樂演出了。",
+      "highlight": "A return to live music is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q31",
+      "number": 31,
+      "prompt": "A review of the way we mark homework has long been needed.",
+      "promptZh": "早就有需要檢討我們批改功課的方式。",
+      "starter": "A",
+      "answer": "A review of the way we mark homework is long overdue.",
+      "answerZh": "早就應該檢討我們批改功課的方式了。",
+      "highlight": "A review of the way we mark homework is long overdue.",
+      "acceptedAnswers": [
+        "A review of the way that we mark homework is long overdue.",
+        "A review of the way in which we mark homework is long overdue."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q32",
+      "number": 32,
+      "prompt": "There should have been a direct route from the pier to the hospital ages ago.",
+      "promptZh": "早就應該有一條從碼頭直達醫院的路線了。",
+      "starter": "A",
+      "answer": "A direct route from the pier to the hospital is long overdue.",
+      "answerZh": "早就應該有一條從碼頭直達醫院的路線了。",
+      "highlight": "A direct route from the pier to the hospital is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q33",
+      "number": 33,
+      "prompt": "The customers should have received an apology a long time ago.",
+      "promptZh": "顧客早就應該得到道歉了。",
+      "starter": "An",
+      "answer": "An apology to the customers is long overdue.",
+      "answerZh": "早就應該向顧客道歉了。",
+      "highlight": "An apology to the customers is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q34",
+      "number": 34,
+      "prompt": "The replacement of the old office computers has been delayed for too long.",
+      "promptZh": "更換辦公室舊電腦一事已延誤了太久。",
+      "starter": "The",
+      "answer": "The replacement of the old office computers is long overdue.",
+      "answerZh": "辦公室的舊電腦早就應該更換了。",
+      "highlight": "The replacement of the old office computers is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q35",
+      "number": 35,
+      "prompt": "The wait for a suitable room for band practice has gone on too long.",
+      "promptZh": "樂隊等候合適的練習室，已經等得太久了。",
+      "starter": "A",
+      "answer": "A suitable room for band practice is long overdue.",
+      "answerZh": "早就應該有一個適合樂隊練習的房間了。",
+      "highlight": "A suitable room for band practice is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q36",
+      "number": 36,
+      "prompt": "An update to the online booking system should have been released long ago.",
+      "promptZh": "早就應該發布網上預約系統的更新了。",
+      "starter": "An",
+      "answer": "An update to the online booking system is long overdue.",
+      "answerZh": "網上預約系統早就應該更新了。",
+      "highlight": "An update to the online booking system is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q37",
+      "number": 37,
+      "prompt": "What have we been waiting far too long for? A decision about the date of the concert.",
+      "promptZh": "我們等甚麼等得太久了？等人決定音樂會的日期。",
+      "starter": "A",
+      "answer": "A decision about the date of the concert is long overdue.",
+      "answerZh": "音樂會的日期早就應該決定了。",
+      "highlight": "A decision about the date of the concert is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss445-q38",
+      "number": 38,
+      "prompt": "A reply to the parents' letter should have come long before now.",
+      "promptZh": "早就應該回覆家長的信了。",
+      "starter": "A",
+      "answer": "A reply to the parents' letter is long overdue.",
+      "answerZh": "早就應該回覆家長的信了。",
+      "highlight": "A reply to the parents' letter is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q39",
+      "number": 39,
+      "prompt": "It is well past time for a discussion about the cost of repairs.",
+      "promptZh": "早就該討論維修費用了。",
+      "starter": "A",
+      "answer": "A discussion about the cost of repairs is long overdue.",
+      "answerZh": "早就應該討論維修費用了。",
+      "highlight": "A discussion about the cost of repairs is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q40",
+      "number": 40,
+      "prompt": "There should have been a sign showing the way to the library a long time ago.",
+      "promptZh": "早就應該設置指往圖書館的路牌了。",
+      "starter": "A",
+      "answer": "A sign showing the way to the library is long overdue.",
+      "answerZh": "早就應該設置指往圖書館的路牌了。",
+      "highlight": "A sign showing the way to the library is long overdue.",
+      "acceptedAnswers": [
+        "A sign that shows the way to the library is long overdue.",
+        "A sign which shows the way to the library is long overdue."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q41",
+      "number": 41,
+      "prompt": "The passengers on the cancelled flight should have received a refund long ago.",
+      "promptZh": "該航班已取消，原定乘搭這班機的乘客早就應該收到退款了。",
+      "starter": "A",
+      "answer": "A refund to the passengers on the cancelled flight is long overdue.",
+      "answerZh": "該航班已取消，早就應該向原定乘搭這班機的乘客退款了。",
+      "highlight": "A refund to the passengers on the cancelled flight is long overdue.",
+      "acceptedAnswers": [
+        "A refund for the passengers on the cancelled flight is long overdue."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q42",
+      "number": 42,
+      "prompt": "A second entrance to the busy railway station has long been needed.",
+      "promptZh": "繁忙的火車站早就需要多一個入口了。",
+      "starter": "A",
+      "answer": "A second entrance to the busy railway station is long overdue.",
+      "answerZh": "繁忙的火車站早就應該增設一個入口了。",
+      "highlight": "A second entrance to the busy railway station is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q43",
+      "number": 43,
+      "prompt": "The return of the books borrowed for the exhibition has been put off for too long.",
+      "promptZh": "歸還為展覽借來的書本一事已拖得太久了。",
+      "starter": "The",
+      "answer": "The return of the books borrowed for the exhibition is long overdue.",
+      "answerZh": "為展覽借來的書本早就應該歸還了。",
+      "highlight": "The return of the books borrowed for the exhibition is long overdue.",
+      "acceptedAnswers": [
+        "The return of the books that were borrowed for the exhibition is long overdue.",
+        "The return of the books which were borrowed for the exhibition is long overdue."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q44",
+      "number": 44,
+      "prompt": "A public explanation of what went wrong should have been given ages ago.",
+      "promptZh": "早就應該向公眾解釋出了甚麼問題了。",
+      "starter": "A",
+      "answer": "A public explanation of what went wrong is long overdue.",
+      "answerZh": "早就應該公開解釋出了甚麼問題了。",
+      "highlight": "A public explanation of what went wrong is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q45",
+      "number": 45,
+      "prompt": "A change to the departure time of the last ferry has been delayed for far too long.",
+      "promptZh": "更改尾班渡輪的開船時間一事已拖得太久了。",
+      "starter": "A",
+      "answer": "A change to the departure time of the last ferry is long overdue.",
+      "answerZh": "尾班渡輪的開船時間早就應該更改了。",
+      "highlight": "A change to the departure time of the last ferry is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q46",
+      "number": 46,
+      "prompt": "There should have been a proper break for the staff on the night shift long ago.",
+      "promptZh": "早就應該讓夜班員工好好休息一下了。",
+      "starter": "A",
+      "answer": "A proper break for the staff on the night shift is long overdue.",
+      "answerZh": "早就應該讓夜班員工好好休息一下了。",
+      "highlight": "A proper break for the staff on the night shift is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q47",
+      "number": 47,
+      "prompt": "What should have taken place ages ago? A review of how players are chosen for the team.",
+      "promptZh": "甚麼事早就應該做？檢討球隊選拔隊員的方式。",
+      "starter": "A",
+      "answer": "A review of how players are chosen for the team is long overdue.",
+      "answerZh": "早就應該檢討球隊的選人方式了。",
+      "highlight": "A review of how players are chosen for the team is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q48",
+      "number": 48,
+      "prompt": "A clear answer to the tenants' questions about rent should have come long ago.",
+      "promptZh": "租客對租金的疑問早就應該得到明確答覆了。",
+      "starter": "A",
+      "answer": "A clear answer to the tenants' questions about rent is long overdue.",
+      "answerZh": "租客對租金的疑問早就應該得到明確答覆了。",
+      "highlight": "A clear answer to the tenants' questions about rent is long overdue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q49",
+      "number": 49,
+      "prompt": "Everyone who helped at the fair should have received a letter of thanks ages ago.",
+      "promptZh": "每一位在嘉年華幫忙的人早就應該收到感謝信了。",
+      "starter": "A",
+      "answer": "A letter of thanks to everyone who helped at the fair is long overdue.",
+      "answerZh": "早就應該致函感謝每一位在嘉年華幫忙的人了。",
+      "highlight": "A letter of thanks to everyone who helped at the fair is long overdue.",
+      "acceptedAnswers": [
+        "A letter of thanks to everyone that helped at the fair is long overdue."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss445-q50",
+      "number": 50,
+      "prompt": "A plan for pupils who need extra help with reading should have been drawn up long ago.",
+      "promptZh": "早就應該為需要額外閱讀支援的學生擬定計劃了。",
+      "starter": "A",
+      "answer": "A plan for pupils who need extra help with reading is long overdue.",
+      "answerZh": "早就應該為需要額外閱讀支援的學生訂立計劃了。",
+      "highlight": "A plan for pupils who need extra help with reading is long overdue.",
+      "acceptedAnswers": [
+        "A plan for pupils that need extra help with reading is long overdue."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    }
+  ],
+  "formula": "Singular noun phrase + is long overdue.",
+  "example": "A review of the safety rules is long overdue.",
+  "exampleZh": "安全規則早就應該檢討了。",
+  "source": {
+    "pageCount": 13,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "answerPages": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "file": "ss445.pdf",
+    "briefPage": 100,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "8b306e3a20845824ac2d1e198efc008762cef7e4c0ca5c3d68f90dc1cbd080b1",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss445.fd8746f0577cecbf63b81d9cf3f1ae3c.bin",
+    "bytes": 3013824,
+    "sha256": "fd8746f0577cecbf63b81d9cf3f1ae3c00599c8cc8ad012d86b9a2dc96df4bbb",
+    "ranges": {
+      "ss445-example-01": [
+        0,
+        28224,
+        "d22c1a649ec741fbd2f84569fcb670cd047f127444b89b4e9e3860e3ae4754ab"
+      ],
+      "ss445-q01:prompt": [
+        28224,
+        22656,
+        "88f8f93d281d88d3c3a77b5b15eac5c3bf2368eb7035603c79abadae789c507e"
+      ],
+      "ss445-q01:answer": [
+        50880,
+        20544,
+        "96ea6dd16700af12682ddd4a12f13de156ca704fe734123b12ab722b3d57dcb8"
+      ],
+      "ss445-q02:prompt": [
+        71424,
+        23616,
+        "2e403e8a4c3d5c7320c2670dbb3050856ac126e0416b1df9b2d56ad48a98480d"
+      ],
+      "ss445-q02:answer": [
+        95040,
+        20544,
+        "99df7aeeec923fb07b92e7a3661bbf7da9c57ef3f92ee46354d97e6f91ee400b"
+      ],
+      "ss445-q03:prompt": [
+        115584,
+        24192,
+        "b6e9fd480b835f32b4be830ff69ff894d38c3bcdd0d107bc8501aaa2e292af1e"
+      ],
+      "ss445-q03:answer": [
+        139776,
+        20544,
+        "6fb29225061af07959c18cf49a2c195efede3b3be714ed115cab4fa9c2cf7468"
+      ],
+      "ss445-q04:prompt": [
+        160320,
+        22656,
+        "b95df41a6081a6fa213b99acf6234f6db245f603ac170699aec3458a8cffa2af"
+      ],
+      "ss445-q04:answer": [
+        182976,
+        22272,
+        "efc33521936d4aac28ff2b30dcbb1cc42f2cac1dcff2654d633afe8eb89232df"
+      ],
+      "ss445-q05:prompt": [
+        205248,
+        21888,
+        "a076594cb77deab154efbd5c2c47eca07378d0f45f3579061806a441d90e70fb"
+      ],
+      "ss445-q05:answer": [
+        227136,
+        20352,
+        "6646ea3d543f26b42d7915a8e487a444f6db8022f14c04f38603f61257baace8"
+      ],
+      "ss445-q06:prompt": [
+        247488,
+        26304,
+        "e2e25f0485e2a6b33d286c46a75cb94ab22547e0216c0ce6be4e87bf0756f68e"
+      ],
+      "ss445-q06:answer": [
+        273792,
+        20544,
+        "c1aeeddfa20c0467a0b6c214b8ce77a7a40e27466e74fba120535e4742853f96"
+      ],
+      "ss445-q07:prompt": [
+        294336,
+        24000,
+        "f4036f6c046296eea8792bf0ce4a14c26d9370cff9b9db8d3a3bf5663c62be7e"
+      ],
+      "ss445-q07:answer": [
+        318336,
+        21312,
+        "ba1049d0e78f98c16726196ed4f7e3999a85e55ff5beb0d4ea5a2c4bf9d0ed7b"
+      ],
+      "ss445-q08:prompt": [
+        339648,
+        25152,
+        "143b7951429fc02d02fe38a2e2dce14581bdf3388d2b41ac597193a2ae19f1d1"
+      ],
+      "ss445-q08:answer": [
+        364800,
+        20736,
+        "4634c08a145ba620d0551b47084abdb9b20f44146e125f80ff9684c4c01157d2"
+      ],
+      "ss445-q09:prompt": [
+        385536,
+        24960,
+        "023274ced3e262fd4107d43ad343724fe044d9425ab8933679464655a21f4835"
+      ],
+      "ss445-q09:answer": [
+        410496,
+        21504,
+        "8eaa9f35292f69bb61857fa9765255566f9dbc9350012736c11eaf88afc9607a"
+      ],
+      "ss445-q10:prompt": [
+        432000,
+        22080,
+        "666e5b03b5c54c8997fa0dece51de7a52270826d7d02173210ca2cd3829dec61"
+      ],
+      "ss445-q10:answer": [
+        454080,
+        20736,
+        "627e89accac604e3488a5e2e4c64c17c7d91a58540c39b286dd95459200cfe3b"
+      ],
+      "ss445-q11:prompt": [
+        474816,
+        24768,
+        "795ba3c473ab5d29a1501b5331034effb300d24d120d87efb7af02f7868390ec"
+      ],
+      "ss445-q11:answer": [
+        499584,
+        21696,
+        "c3cb495f7ba4a6c465d8957b97c1240654a283e1ecea7e8c87371552faa5d466"
+      ],
+      "ss445-q12:prompt": [
+        521280,
+        26688,
+        "8984113e9a3b2d5f4fd938ab34f3e4a988aa6a91061e2001c28cdfa36e2e78ff"
+      ],
+      "ss445-q12:answer": [
+        547968,
+        24768,
+        "77e2fe3c221e34e95b473d20e47aa52b23ec601650f2785d40902866a0b575c9"
+      ],
+      "ss445-q13:prompt": [
+        572736,
+        29760,
+        "be23c379e2846b1a8e9d114ca58096a4db87bfccce5b9422c64bf454bffe4cad"
+      ],
+      "ss445-q13:answer": [
+        602496,
+        23616,
+        "762e7ea2ff4a7a91a5a6ea8e5b7c5a7f29d59e20d64891035703e01b8c9af149"
+      ],
+      "ss445-q14:prompt": [
+        626112,
+        29952,
+        "c458ab51021e69c4eff243ad67bba6a8d7c17e8ae11801475197b5823db8028f"
+      ],
+      "ss445-q14:answer": [
+        656064,
+        27264,
+        "651e060b0157341ef436b4066bf9f34b8d5d3cc1ef606b5da716c6f94ba8cdb8"
+      ],
+      "ss445-q15:prompt": [
+        683328,
+        26496,
+        "48a9f9100775d9feb8ce8dc65093545ea5fc2295a2ce875af5e2428fde29a217"
+      ],
+      "ss445-q15:answer": [
+        709824,
+        23808,
+        "8d6a3eafd2d6d74893dd37d73e4fa4c6c37dec8c187a1ee13074b39b4097b007"
+      ],
+      "ss445-q16:prompt": [
+        733632,
+        28608,
+        "86a368c0de7886f7e95719fa065e9456b0ebe18354c9e7253f7b78d8d06bb92f"
+      ],
+      "ss445-q16:answer": [
+        762240,
+        23808,
+        "047917427276014bb8be666a673b8b103782595a89f93ccf2bb8efa1b0dead72"
+      ],
+      "ss445-q17:prompt": [
+        786048,
+        30720,
+        "2e587e36d181cefd6ad4334557c481a940cef4a87183775350485b7157199f4b"
+      ],
+      "ss445-q17:answer": [
+        816768,
+        25152,
+        "434e2c1afdd4c21936e371624f8866052aac38d2b9891feba4d1c3e9878933f6"
+      ],
+      "ss445-q18:prompt": [
+        841920,
+        28608,
+        "b0d81773f029a8394a1d8224433c4ec085a305f32e79947c98c7ba69e2264f80"
+      ],
+      "ss445-q18:answer": [
+        870528,
+        26304,
+        "86640a686932179048a53e24cf70fe4b6e2b4a4c8062ba2972cf949ee17ec05b"
+      ],
+      "ss445-q19:prompt": [
+        896832,
+        32256,
+        "ad8c192ed9e616aa2a755b9889b2f962f39c1620db8aa1662784039ab3a458b6"
+      ],
+      "ss445-q19:answer": [
+        929088,
+        23616,
+        "4226aff10fb575a8599690259bf2e8afd6228d9037ba4b3ba215a5ee6f4bac31"
+      ],
+      "ss445-q20:prompt": [
+        952704,
+        24000,
+        "dfb1811ff546f19266a48ce096ccf8c21c8a6c67beb54767af3fd370847b80f1"
+      ],
+      "ss445-q20:answer": [
+        976704,
+        21504,
+        "ec9c28fe8e8ca917ea5f276a3a4c8e60e3717e71f39f45585964cd0ae3b06de7"
+      ],
+      "ss445-q21:prompt": [
+        998208,
+        30912,
+        "9f0f78968fdf0c5be4b9d450c9ef44f4b71693a0ed22a630be40b82fd1068edf"
+      ],
+      "ss445-q21:answer": [
+        1029120,
+        28800,
+        "7e4893b3ff2bf45d25beab6723d9de91b7af54b1c7f71433137553087e256d33"
+      ],
+      "ss445-q22:prompt": [
+        1057920,
+        31872,
+        "0147292a39dab98f50dd7e81621b06667b31932d69ed2124b87ab07294d65786"
+      ],
+      "ss445-q22:answer": [
+        1089792,
+        27072,
+        "ec17f584157c73efdff7e31be07e320c8f5117daa5ac8b6cce53487ee72819c2"
+      ],
+      "ss445-q23:prompt": [
+        1116864,
+        28224,
+        "8ca6b0b3c26ee30e59634d39d061709154b52d07d62f5ab1c4031aa5a2b5d7f9"
+      ],
+      "ss445-q23:answer": [
+        1145088,
+        27840,
+        "ceb28ff6af6fb8a3f01eeffb2e869ba8cc6fba11ba13aa123216034c419618b1"
+      ],
+      "ss445-q24:prompt": [
+        1172928,
+        30912,
+        "f145c57b55d9e0aae02fe9da48b5b77c225eaa9fa652a84e459393a2ed8ddd96"
+      ],
+      "ss445-q24:answer": [
+        1203840,
+        26304,
+        "cbdeacad3308404eb9d41ef45535e34b79452916edbecbb79b4a4d3652a9450a"
+      ],
+      "ss445-q25:prompt": [
+        1230144,
+        25728,
+        "45bed10ab887037326791b1c66f68b99f409e9a8fdfd8fc148f5f99e59e78be9"
+      ],
+      "ss445-q25:answer": [
+        1255872,
+        24384,
+        "c97f80a6dcbb72cd8835db7bde67bc98a5a5e52760140fbdcb6b9a95e9119654"
+      ],
+      "ss445-q26:prompt": [
+        1280256,
+        37440,
+        "2b8789c51aceeccebec79d4048d827022804b6dec2b93a4aa75cf9244d37e1d9"
+      ],
+      "ss445-q26:answer": [
+        1317696,
+        29184,
+        "5ee8b1c3ea9cd5157c0e060f6c991f6d4064c849c569d07469cd968291136bfd"
+      ],
+      "ss445-q27:prompt": [
+        1346880,
+        31488,
+        "04117c9d532706dd5941fe495ee2f25306b1be7f5f5b34e2ce9911993a5587a4"
+      ],
+      "ss445-q27:answer": [
+        1378368,
+        28032,
+        "29c5b8815b006bdbf5b432c7ee7c0b98956c7e4c3c52f589defebe6a514bc1a5"
+      ],
+      "ss445-q28:prompt": [
+        1406400,
+        36480,
+        "bc08c7b502dabfe9603cf1e3dc90591ea0374c0018477bccac38733e3e376631"
+      ],
+      "ss445-q28:answer": [
+        1442880,
+        29184,
+        "6bc85e9a28f17d8bb2aa8eb3d934918434e51d996b9bd106b4585bdbd34d39a3"
+      ],
+      "ss445-q29:prompt": [
+        1472064,
+        37824,
+        "f36b31108c35f2d6a4631f3212575c932a830891a18fee820e0858d554266805"
+      ],
+      "ss445-q29:answer": [
+        1509888,
+        32256,
+        "2692a19eb03b0cc6cdf9903a9e66bd5430f080b4aacae7376f6e69c200118e4a"
+      ],
+      "ss445-q30:prompt": [
+        1542144,
+        28800,
+        "70e5a9a94329db52517d42bbf773c7b713261c91cc9a1bc5fe6f34ff24704adf"
+      ],
+      "ss445-q30:answer": [
+        1570944,
+        26688,
+        "02a90eb119abba2d7676da2aa1fa8b24e83429925c834c4ef88171ddeeccb5c4"
+      ],
+      "ss445-q31:prompt": [
+        1597632,
+        31680,
+        "1cde6c2452c17799bd3af91417aa6c799e7d1a552514a457d0d002a4196c8e1b"
+      ],
+      "ss445-q31:answer": [
+        1629312,
+        30528,
+        "c91441ef38dbc37f97bc8ebf6efbc2d24649c0b4791c83a4ef884b73a716bd26"
+      ],
+      "ss445-q32:prompt": [
+        1659840,
+        37440,
+        "b4f1d0dbf47aeb0be7d6763ed904804c2ebd4781639c84166f018467b7a80fb8"
+      ],
+      "ss445-q32:answer": [
+        1697280,
+        33984,
+        "6411ec42b99904d21ae9d2eba4558d92a60d5dd6aa9ae7a8afb495eeb3ad9de7"
+      ],
+      "ss445-q33:prompt": [
+        1731264,
+        32832,
+        "2a7f1623a2c1629f63c351bfff36ee33a68ea8210a75b979beea56c0b8c643c8"
+      ],
+      "ss445-q33:answer": [
+        1764096,
+        28032,
+        "97e464c6c4b48a436abc97dd2b923d0a923403545fa42fac7a89659c8425a643"
+      ],
+      "ss445-q34:prompt": [
+        1792128,
+        38976,
+        "643a5bcf9ede31ba75f10f3437b0d149588d5e56d251fd384e18a1189cd75c51"
+      ],
+      "ss445-q34:answer": [
+        1831104,
+        33984,
+        "4aa00d28e9f81a3eced74358baef0603c9993807036b4b0be86c403d1bd3859c"
+      ],
+      "ss445-q35:prompt": [
+        1865088,
+        35520,
+        "34a4a793fb36b73b128ef82c2800dffb482dba4bfcf6bff6b5f4a4b2f8a35c67"
+      ],
+      "ss445-q35:answer": [
+        1900608,
+        30912,
+        "ad613fb1c29022efc0b83d1c050957953f11a982b1e81e38bf334842bed52e5d"
+      ],
+      "ss445-q36:prompt": [
+        1931520,
+        37440,
+        "81b1257b6cbee21e95947f9d3815ebd4af772bf2dcb4e3e419d59e1887f21186"
+      ],
+      "ss445-q36:answer": [
+        1968960,
+        32448,
+        "6361fe8637630f938c80950213cf02d3e82117dea975b1bd83a2d03819335745"
+      ],
+      "ss445-q37:prompt": [
+        2001408,
+        42432,
+        "8423dd284f19ca56f0c628766fc0dc11e54e5dc4c694231adf0a6473f8307a34"
+      ],
+      "ss445-q37:answer": [
+        2043840,
+        31872,
+        "764edf234567596a5024eaa4ed38e3b0f79e1d7815ea59bb5697200a98c2c659"
+      ],
+      "ss445-q38:prompt": [
+        2075712,
+        32256,
+        "cfc4e12da52a314d522989453b389a646aebbfddbbe02e8266833b28a4b17a36"
+      ],
+      "ss445-q38:answer": [
+        2107968,
+        28992,
+        "0e1340075469771d7857a66f476b1c1fef47e5f0a2a42790b23c3ba3bb9fb3b0"
+      ],
+      "ss445-q39:prompt": [
+        2136960,
+        34176,
+        "6c8a4a78af155a9c8daa4d0ff98d9ff29dd90f2e60f2d0a18e0611f03be0687d"
+      ],
+      "ss445-q39:answer": [
+        2171136,
+        32448,
+        "62ad7b42d77d6c9633c9ff2db1b783951fa541ed90abd4ea7f8066590a138aaf"
+      ],
+      "ss445-q40:prompt": [
+        2203584,
+        35904,
+        "861f814b46dba817d0f9b939c719e830eecaedce9e52aa16e7ceffd0026321bf"
+      ],
+      "ss445-q40:answer": [
+        2239488,
+        31296,
+        "0d58a46eacaff9fe737e405daa8af83082ecbac337f37835f337fb6bfc5f9a23"
+      ],
+      "ss445-q41:prompt": [
+        2270784,
+        38976,
+        "161d422dc219bb30ce81a9487678881c15b39be947eaa95f429d2ef45e5a0e56"
+      ],
+      "ss445-q41:answer": [
+        2309760,
+        37440,
+        "a4a5b798c5fd019c7c28036d06a493162c71d4c1edca595fae5a65017d364d22"
+      ],
+      "ss445-q42:prompt": [
+        2347200,
+        36288,
+        "062bf85781fb1a9337ffb4eaaf2e3e2c47dc5b0c90c82a64eb0a5d36f5144ef1"
+      ],
+      "ss445-q42:answer": [
+        2383488,
+        35520,
+        "88fb571020bbecfb563224a61309ba538ea0aa62ac281541c64b95eb6c0f90ab"
+      ],
+      "ss445-q43:prompt": [
+        2419008,
+        38592,
+        "91c560e417dac1e2b954634c5dac1d4bd5cfd4cc267bfd27c2feaf93ca61b896"
+      ],
+      "ss445-q43:answer": [
+        2457600,
+        34560,
+        "e3f19573f6d632f48b72eb849bf0f4cb7dc2ec34cdccd0769fd2a95bb57051b7"
+      ],
+      "ss445-q44:prompt": [
+        2492160,
+        36864,
+        "ad90c0cc8cf8bcf2bfad4f6286ab7851f94af6eef9739d0de125ca4003bb5905"
+      ],
+      "ss445-q44:answer": [
+        2529024,
+        32448,
+        "5b845ab3ae9b6a364e0f3e559f57aaa24062243e85d85403ababdc3022d1d7ea"
+      ],
+      "ss445-q45:prompt": [
+        2561472,
+        43584,
+        "cf691c6beefec17763c8a99005321ec7fd3789d84cdc4b390e0b341be032cb31"
+      ],
+      "ss445-q45:answer": [
+        2605056,
+        36096,
+        "9572797b45c2e39f6137233eca5f7547f56d8e4c3e6d0b7bd7b82b18f9e0049a"
+      ],
+      "ss445-q46:prompt": [
+        2641152,
+        34368,
+        "e57d0c44554c291a7dc1da84a2cd15381af4e45a7846283cb4ae96c2c0459cf4"
+      ],
+      "ss445-q46:answer": [
+        2675520,
+        33600,
+        "f1e0452cb097963e6baa74283f0825508c0b1734611b64e6e7169ebcae791d40"
+      ],
+      "ss445-q47:prompt": [
+        2709120,
+        43776,
+        "1a6a1dccb4187f1092d0fa4eced945d0f185e9192ca596db1a87f55d53d936f1"
+      ],
+      "ss445-q47:answer": [
+        2752896,
+        33600,
+        "b6f5db767b05f01f15c90306c64377facb3384653f7e2277be59b1438f1a94aa"
+      ],
+      "ss445-q48:prompt": [
+        2786496,
+        38400,
+        "9edd701ec55dad57da6eaa798be161fcf5b7b7f1fee3b798c4920e4a7d151b9f"
+      ],
+      "ss445-q48:answer": [
+        2824896,
+        36864,
+        "9c37554875c11c0381f75c0735a01e94d5d3d4244991a229a201e752327f089a"
+      ],
+      "ss445-q49:prompt": [
+        2861760,
+        38976,
+        "689212883cc2ae5aa6169aec6591b11fbb2c349d4b41865a36ab839793a88739"
+      ],
+      "ss445-q49:answer": [
+        2900736,
+        35712,
+        "b7318bbb83bdca4b03875d639ef96fb04280225f82c3e31c81af7bfde7a0cb54"
+      ],
+      "ss445-q50:prompt": [
+        2936448,
+        41088,
+        "9a2e198ffeb9fe533b5b9ae53c229536bb8c79d19bf2405ce8f10d31111d0800"
+      ],
+      "ss445-q50:answer": [
+        2977536,
+        36288,
+        "3eeae3e7ca0399dac2f66cd63a462721411416c18a67c75a3ded96ddda0c679a"
+      ]
+    }
+  }
+}

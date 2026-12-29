@@ -1,0 +1,1752 @@
+{
+  "id": "ss468",
+  "order": 468,
+  "slug": "technically-functionally",
+  "title": "「Technically」和「Functionally」對照正式分類與實際功能",
+  "titleZh": "「Technically」和「Functionally」對照正式分類與實際功能",
+  "titleEn": "Distinguishing a formal category from an actual function with “Technically” and “Functionally”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss468-formula-01",
+      "formula": "Technically, + clause. Functionally, + clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss468-example-01",
+      "en": "Technically, the two departments remain separate. Functionally, they operate as a single unit.",
+      "zh": "嚴格來說，兩個部門仍然各自獨立。就運作而言，兩者合為一體。",
+      "highlight": "Technically, the two departments remain separate. Functionally, they operate as a single unit."
+    },
+    {
+      "id": "ss468-example-02",
+      "en": "Technically, this is a dining room. Functionally, it serves as my office.",
+      "zh": "嚴格來說，這裏是飯廳。就用途而言，這裏是我的辦公室。",
+      "highlight": "Technically, this is a dining room. Functionally, it serves as my office."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss468-benefit-01",
+      "zh": "兩個部門可以有各自的名稱和主管，日常卻一起辦事。第一個例句把組織架構和實際運作分開說明，讀者便明白兩種描述可以同時成立。",
+      "en": "Two departments can have separate names and heads while working together every day. The first example separates their formal structure from their daily operation so readers see how both descriptions can be true.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss468-benefit-02",
+      "zh": "單說「This is a dining room.」無法說明你在那裏工作。第二個例句保留房間原有的稱呼，也告訴別人你怎樣使用它。",
+      "en": "“This is a dining room” leaves out the fact that you work there. The second example keeps the room’s formal description and tells people how you use it.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss468-benefit-03",
+      "zh": "同事的正式職位跟日常工作有時不同。介紹工作分配時，先交代職位，再說明實際職責，便能幫助新人找到合適的人幫忙。",
+      "en": "A colleague’s job title may differ from their day-to-day duties. When explaining who does what, give the title and then describe the work. This can help a newcomer decide whom to approach.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss468-rule-01",
+      "zh": "第一句在「Technically,」之後交代正式分類、職銜或組織關係。這裏的 technically 解作「嚴格來說」，跟機器或技術沒有必然關係。",
+      "en": "After “Technically,” give the formal category, title or relationship. Here “technically” means “strictly speaking”. The topic need have no connection with machines or technology.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss468-rule-02",
+      "zh": "第二句在「Functionally,」之後說明用途或運作方式。可用「serves as」或「acts as」接名詞，也可直接說出工作內容。兩句開首的副詞後面都加逗號。",
+      "en": "After “Functionally,” give the use or way of working. Follow “serves as” or “acts as” with a noun, or describe the work directly. Use a comma after each opening adverb.",
+      "examples": [
+        "Technically, Lee is an assistant. Functionally, he runs the shop."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss468-rule-03",
+      "zh": "若原句用「is classified as」或「is listed as」引出分類，就用適當的 be 動詞把主語和分類接起來。若原句說某物怎樣被使用，則保留被動語態。",
+      "en": "For a category introduced by “is classified as” or “is listed as”, link the subject to the category with a form of “be”. Keep a passive description of how something is used.",
+      "examples": [
+        "Technically, the building is a school. Functionally, it is used as a shelter."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss468-rule-04",
+      "zh": "若先讀到用途，回頭找出正式名稱，改寫時放在第一句。首次提及人或物時用完整名詞，第二句才用代名詞，注意單複數。",
+      "en": "If the use comes first, find the formal description and put it in the first sentence. Name the person or thing at first mention and use a suitable singular or plural pronoun in the next sentence.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss468-rule-05",
+      "zh": "原句若說某人的職位，可把「Her job title is manager.」寫成「Technically, she is a manager.」。如原句有 the、our 或 my，應照樣保留。",
+      "en": "For a job title, “Her job title is manager” can become “Technically, she is a manager.” Keep “the”, “our” or “my” where supplied.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss468-rule-06",
+      "zh": "留意「On paper」和「In reality」常用來指出計劃與實況的差距。本句型着重正式分類和實際功能，並不一定表示有人誇大或計劃落空。",
+      "en": "“On paper” and “In reality” often point out a gap between a plan and experience. The focus here is classification and function. There need be no exaggeration or failed plan.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "以「Technically,」和「Functionally,」開首，改寫成兩句陳述句。先交代正式身分或分類，再說明實際工作或用途。保留原意、時態和用途部分的語態。",
+      "用 be 動詞代替引出分類的字眼，職銜前按需要加 a 或 an。若原句直接說明隸屬關係或工作安排，保留原來的動詞。必要時調整代名詞，保留用途部分的動詞和細節。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Write two statements beginning “Technically,” and “Functionally,”. Give the formal role or category first, then the work or use. Keep the meaning, tense and voice of the description of use.",
+      "Use “be” for wording that introduces a category. Add “a” or “an” before a bare job title. Keep verbs that directly describe a relationship or working arrangement. Adjust pronouns as needed and retain the original verbs and details about use.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss468-q01",
+      "number": 1,
+      "prompt": "Officially it is a shed, but it serves as a studio.",
+      "promptZh": "按正式分類，這是一間小棚屋，但它用作畫室。",
+      "starter": "Technically",
+      "answer": "Technically, it is a shed. Functionally, it serves as a studio.",
+      "answerZh": "嚴格來說，這是一間小棚屋。就用途而言，它用作畫室。",
+      "highlight": "Technically, it is a shed. Functionally, it serves as a studio.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q02",
+      "number": 2,
+      "prompt": "This app is listed as a game, but it teaches maths.",
+      "promptZh": "這個應用程式列作遊戲，卻用來教數學。",
+      "starter": "Technically",
+      "answer": "Technically, this app is a game. Functionally, it teaches maths.",
+      "answerZh": "嚴格來說，這個應用程式是遊戲。就功能而言，它用來教數學。",
+      "highlight": "Technically, this app is a game. Functionally, it teaches maths.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q03",
+      "number": 3,
+      "prompt": "Her job title is clerk. In practice, she runs the office.",
+      "promptZh": "她的職銜是文員。實際上，她負責管理辦公室。",
+      "starter": "Technically",
+      "answer": "Technically, she is a clerk. Functionally, she runs the office.",
+      "answerZh": "嚴格來說，她是文員。就實際工作而言，她負責管理辦公室。",
+      "highlight": "Technically, she is a clerk. Functionally, she runs the office.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q04",
+      "number": 4,
+      "prompt": "Although this is officially a bedroom, we use it as a classroom.",
+      "promptZh": "雖然這裏正式列作睡房，但我們把它當作課室。",
+      "starter": "Technically",
+      "answer": "Technically, this is a bedroom. Functionally, we use it as a classroom.",
+      "answerZh": "嚴格來說，這裏是睡房。就用途而言，我們把它當作課室。",
+      "highlight": "Technically, this is a bedroom. Functionally, we use it as a classroom.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q05",
+      "number": 5,
+      "prompt": "Strictly speaking, they are separate, yet they work together.",
+      "promptZh": "嚴格來說，兩者各自獨立，不過兩者一起運作。",
+      "starter": "Technically",
+      "answer": "Technically, they are separate. Functionally, they work together.",
+      "answerZh": "嚴格來說，兩者各自獨立。實際運作時，兩者互相配合。",
+      "highlight": "Technically, they are separate. Functionally, they work together.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q06",
+      "number": 6,
+      "prompt": "It is classed as a van but carries passengers.",
+      "promptZh": "這輛車列作客貨車，但用來載客。",
+      "starter": "Technically",
+      "answer": "Technically, it is a van. Functionally, it carries passengers.",
+      "answerZh": "嚴格來說，這是輛客貨車。就功能而言，它用來載客。",
+      "highlight": "Technically, it is a van. Functionally, it carries passengers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q07",
+      "number": 7,
+      "prompt": "The box holds keys although it is officially a toy.",
+      "promptZh": "這個盒子用來放鎖匙，雖然它正式列作玩具。",
+      "starter": "Technically",
+      "answer": "Technically, the box is a toy. Functionally, it holds keys.",
+      "answerZh": "嚴格來說，這個盒子是玩具。就功能而言，它用來放鎖匙。",
+      "highlight": "Technically, the box is a toy. Functionally, it holds keys.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q08",
+      "number": 8,
+      "prompt": "His official role is player. In practice, he coaches us.",
+      "promptZh": "他的正式身分是球員。實際上，他負責指導我們。",
+      "starter": "Technically",
+      "answer": "Technically, he is a player. Functionally, he coaches us.",
+      "answerZh": "嚴格來說，他是球員。就實際工作而言，他負責指導我們。",
+      "highlight": "Technically, he is a player. Functionally, he coaches us.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q09",
+      "number": 9,
+      "prompt": "This is a house by official classification, but it serves as a museum.",
+      "promptZh": "按正式分類，這是間房屋，但它用作博物館。",
+      "starter": "Technically",
+      "answer": "Technically, this is a house. Functionally, it serves as a museum.",
+      "answerZh": "嚴格來說，這是間房屋。就功能而言，它用作博物館。",
+      "highlight": "Technically, this is a house. Functionally, it serves as a museum.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q10",
+      "number": 10,
+      "prompt": "Is she officially a singer? Yes, but she directs us.",
+      "promptZh": "她的正式身分是歌手嗎？是的，但她指揮我們。",
+      "starter": "Technically",
+      "answer": "Technically, she is a singer. Functionally, she directs us.",
+      "answerZh": "嚴格來說，她是歌手。實際工作上，她指揮我們。",
+      "highlight": "Technically, she is a singer. Functionally, she directs us.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q11",
+      "number": 11,
+      "prompt": "Although the car is officially a taxi, it delivers meals.",
+      "promptZh": "雖然這輛車列作的士，卻用來送餐。",
+      "starter": "Technically",
+      "answer": "Technically, the car is a taxi. Functionally, it delivers meals.",
+      "answerZh": "嚴格來說，這輛車是的士。就功能而言，它用來送餐。",
+      "highlight": "Technically, the car is a taxi. Functionally, it delivers meals.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q12",
+      "number": 12,
+      "prompt": "Strictly speaking, we are two shops. In practice, we share one counter.",
+      "promptZh": "嚴格來說，我們是兩間店舖。實際上，我們共用一個櫃枱。",
+      "starter": "Technically",
+      "answer": "Technically, we are two shops. Functionally, we share one counter.",
+      "answerZh": "嚴格來說，我們是兩間店舖。就運作而言，我們共用一個櫃枱。",
+      "highlight": "Technically, we are two shops. Functionally, we share one counter.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q13",
+      "number": 13,
+      "prompt": "The building is classified as a hotel, yet it houses students.",
+      "promptZh": "這幢建築物列作酒店，卻用來安置學生。",
+      "starter": "Technically",
+      "answer": "Technically, the building is a hotel. Functionally, it houses students.",
+      "answerZh": "嚴格來說，這幢建築物是酒店。就功能而言，它用來安置學生。",
+      "highlight": "Technically, the building is a hotel. Functionally, it houses students.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss468-q14",
+      "number": 14,
+      "prompt": "A landing on the floor plan, this space serves as a study.",
+      "promptZh": "這個空間在平面圖上列作樓梯平台，實際上用作書房。",
+      "starter": "Technically",
+      "answer": "Technically, this space is a landing. Functionally, it serves as a study.",
+      "answerZh": "嚴格來說，這裏是樓梯平台。就功能而言，它用作書房。",
+      "highlight": "Technically, this space is a landing. Functionally, it serves as a study.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q15",
+      "number": 15,
+      "prompt": "My job title is assistant. My actual job is to organise the events.",
+      "promptZh": "我的職銜是助理。我的實際工作是籌辦活動。",
+      "starter": "Technically",
+      "answer": "Technically, I am an assistant. Functionally, I organise the events.",
+      "answerZh": "嚴格來說，我是助理。就實際工作而言，我負責籌辦活動。",
+      "highlight": "Technically, I am an assistant. Functionally, I organise the events.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q16",
+      "number": 16,
+      "prompt": "This device counts my steps though it is classed as a watch.",
+      "promptZh": "這個裝置用來記錄我的步數，雖然它列作手錶。",
+      "starter": "Technically",
+      "answer": "Technically, this device is a watch. Functionally, it counts my steps.",
+      "answerZh": "嚴格來說，這個裝置是手錶。就功能而言，它用來記錄我的步數。",
+      "highlight": "Technically, this device is a watch. Functionally, it counts my steps.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q17",
+      "number": 17,
+      "prompt": "Officially the two branches were separate, but they shared a manager.",
+      "promptZh": "名義上，兩間分店各自獨立，但兩者由同一位經理管理。",
+      "starter": "Technically",
+      "answer": "Technically, the two branches were separate. Functionally, they shared a manager.",
+      "answerZh": "嚴格來說，當時兩間分店各自獨立。就運作而言，兩者由同一位經理管理。",
+      "highlight": "Technically, the two branches were separate. Functionally, they shared a manager.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q18",
+      "number": 18,
+      "prompt": "Is this officially a road? Yes, though it serves as a market.",
+      "promptZh": "這裏正式列作馬路嗎？是的，但它用作街市。",
+      "starter": "Technically",
+      "answer": "Technically, this is a road. Functionally, it serves as a market.",
+      "answerZh": "嚴格來說，這是條馬路。就功能而言，它用作街市。",
+      "highlight": "Technically, this is a road. Functionally, it serves as a market.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q19",
+      "number": 19,
+      "prompt": "Although these are classed as toys, they help children read.",
+      "promptZh": "這些物品雖然列作玩具，卻能幫助孩子閱讀。",
+      "starter": "Technically",
+      "answer": "Technically, these are toys. Functionally, they help children read.",
+      "answerZh": "嚴格來說，這些是玩具。就功能而言，它們幫助孩子閱讀。",
+      "highlight": "Technically, these are toys. Functionally, they help children read.",
+      "acceptedAnswers": [
+        "Technically, these are toys. Functionally, they help children to read."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q20",
+      "number": 20,
+      "prompt": "A pianist on the official list, she leads the band in practice.",
+      "promptZh": "她在正式名單上列作鋼琴手，實際上帶領樂隊。",
+      "starter": "Technically",
+      "answer": "Technically, she is a pianist. Functionally, she leads the band.",
+      "answerZh": "嚴格來說，她是鋼琴手。就實際工作而言，她帶領樂隊。",
+      "highlight": "Technically, she is a pianist. Functionally, she leads the band.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q21",
+      "number": 21,
+      "prompt": "Strictly speaking, the two teams are independent, though they follow one plan.",
+      "promptZh": "嚴格來說，兩個團隊各自獨立，但兩隊依照同一個計劃行事。",
+      "starter": "Technically",
+      "answer": "Technically, the two teams are independent. Functionally, they follow one plan.",
+      "answerZh": "嚴格來說，兩個團隊各自獨立。就運作而言，兩隊依照同一個計劃行事。",
+      "highlight": "Technically, the two teams are independent. Functionally, they follow one plan.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q22",
+      "number": 22,
+      "prompt": "The hall is listed as a gym but is used for exams.",
+      "promptZh": "禮堂列作體育館，卻用作試場。",
+      "starter": "Technically",
+      "answer": "Technically, the hall is a gym. Functionally, it is used for exams.",
+      "answerZh": "嚴格來說，禮堂是體育館。就功能而言，它用作試場。",
+      "highlight": "Technically, the hall is a gym. Functionally, it is used for exams.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q23",
+      "number": 23,
+      "prompt": "Mr Ho acts as our guide although his official position is teacher.",
+      "promptZh": "何先生擔當我們的嚮導，雖然他的正式職位是老師。",
+      "starter": "Technically",
+      "answer": "Technically, Mr Ho is a teacher. Functionally, he acts as our guide.",
+      "answerZh": "嚴格來說，何先生是老師。就實際工作而言，他擔當我們的嚮導。",
+      "highlight": "Technically, Mr Ho is a teacher. Functionally, he acts as our guide.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q24",
+      "number": 24,
+      "prompt": "The file is labelled as a photo, but we use it as a map.",
+      "promptZh": "這個檔案標示為照片，但我們把它當作地圖。",
+      "starter": "Technically",
+      "answer": "Technically, the file is a photo. Functionally, we use it as a map.",
+      "answerZh": "嚴格來說，這個檔案是照片。就功能而言，我們把它當作地圖。",
+      "highlight": "Technically, the file is a photo. Functionally, we use it as a map.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q25",
+      "number": 25,
+      "prompt": "Her job title was editor, though she managed the whole magazine.",
+      "promptZh": "她的職銜雖是編輯，但她負責管理整份雜誌。",
+      "starter": "Technically",
+      "answer": "Technically, she was an editor. Functionally, she managed the whole magazine.",
+      "answerZh": "嚴格來說，她當時是編輯。就實際工作而言，她負責管理整份雜誌。",
+      "highlight": "Technically, she was an editor. Functionally, she managed the whole magazine.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q26",
+      "number": 26,
+      "prompt": "Although the shelter is classed as temporary, it provides year-round housing.",
+      "promptZh": "雖然收容所列作臨時設施，但它全年提供住宿。",
+      "starter": "Technically",
+      "answer": "Technically, the shelter is temporary. Functionally, it provides year-round housing.",
+      "answerZh": "嚴格來說，這是臨時收容所。就用途而言，它全年提供住宿。",
+      "highlight": "Technically, the shelter is temporary. Functionally, it provides year-round housing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss468-q27",
+      "number": 27,
+      "prompt": "Was the room officially a library? Yes, but it was used for meetings.",
+      "promptZh": "那個房間當時列作圖書館嗎？是的，但它用作會議室。",
+      "starter": "Technically",
+      "answer": "Technically, the room was a library. Functionally, it was used for meetings.",
+      "answerZh": "嚴格來說，那個房間當時是圖書館。就用途而言，它用作會議室。",
+      "highlight": "Technically, the room was a library. Functionally, it was used for meetings.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q28",
+      "number": 28,
+      "prompt": "Farmland by classification, the field serves as a football pitch.",
+      "promptZh": "這片地列作農地，實際上用作足球場。",
+      "starter": "Technically",
+      "answer": "Technically, the field is farmland. Functionally, it serves as a football pitch.",
+      "answerZh": "嚴格來說，這片地是農地。就功能而言，它用作足球場。",
+      "highlight": "Technically, the field is farmland. Functionally, it serves as a football pitch.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q29",
+      "number": 29,
+      "prompt": "The jar is classified as a container. In practice, we use it as a vase.",
+      "promptZh": "這個瓶子列作容器。實際上，我們把它當作花瓶。",
+      "starter": "Technically",
+      "answer": "Technically, the jar is a container. Functionally, we use it as a vase.",
+      "answerZh": "嚴格來說，這個瓶子是容器。就功能而言，我們把它當作花瓶。",
+      "highlight": "Technically, the jar is a container. Functionally, we use it as a vase.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q30",
+      "number": 30,
+      "prompt": "The two groups practise separately even though they officially form one choir.",
+      "promptZh": "兩個小組分開練習，雖然正式編制上同屬一個合唱團。",
+      "starter": "Technically",
+      "answer": "Technically, the two groups form one choir. Functionally, they practise separately.",
+      "answerZh": "嚴格來說，這兩個小組同屬一個合唱團。就運作而言，兩組分開練習。",
+      "highlight": "Technically, the two groups form one choir. Functionally, they practise separately.",
+      "acceptedAnswers": [
+        "Technically, the two groups are one choir. Functionally, they practise separately."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q31",
+      "number": 31,
+      "prompt": "Officially the roof is part of the building. In everyday use, it serves as our garden.",
+      "promptZh": "按正式分類，天台是大廈的一部分。日常使用時，它用作我們的花園。",
+      "starter": "Technically",
+      "answer": "Technically, the roof is part of the building. Functionally, it serves as our garden.",
+      "answerZh": "嚴格來說，天台是大廈的一部分。就功能而言，它用作我們的花園。",
+      "highlight": "Technically, the roof is part of the building. Functionally, it serves as our garden.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q32",
+      "number": 32,
+      "prompt": "Strictly speaking, these are separate lessons, yet they form a single course.",
+      "promptZh": "嚴格來說，這些課堂各自獨立，但這些課堂合起來構成一個課程。",
+      "starter": "Technically",
+      "answer": "Technically, these are separate lessons. Functionally, they form a single course.",
+      "answerZh": "嚴格來說，這些課堂各自獨立。就運作而言，這些課堂合起來構成一個課程。",
+      "highlight": "Technically, these are separate lessons. Functionally, they form a single course.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q33",
+      "number": 33,
+      "prompt": "My older brother’s job title is driver, but he also takes orders.",
+      "promptZh": "哥哥的職銜是司機，但他也負責接單。",
+      "starter": "Technically",
+      "answer": "Technically, my older brother is a driver. Functionally, he also takes orders.",
+      "answerZh": "嚴格來說，哥哥是司機。就實際工作而言，他也負責接單。",
+      "highlight": "Technically, my older brother is a driver. Functionally, he also takes orders.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q34",
+      "number": 34,
+      "prompt": "Although the boat was registered as a fishing boat, it carried tourists at weekends.",
+      "promptZh": "那艘船雖登記為漁船，卻在週末接載遊客。",
+      "starter": "Technically",
+      "answer": "Technically, the boat was a fishing boat. Functionally, it carried tourists at weekends.",
+      "answerZh": "嚴格來說，那艘船是漁船。就功能而言，它在週末接載遊客。",
+      "highlight": "Technically, the boat was a fishing boat. Functionally, it carried tourists at weekends.",
+      "acceptedAnswers": [
+        "Technically, the boat was a fishing boat. Functionally, at weekends it carried tourists."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q35",
+      "number": 35,
+      "prompt": "The village office serves as an advice centre despite being listed as a post office.",
+      "promptZh": "村內的辦事處用作諮詢中心，雖然它列作郵局。",
+      "starter": "Technically",
+      "answer": "Technically, the village office is a post office. Functionally, it serves as an advice centre.",
+      "answerZh": "嚴格來說，村內的辦事處是郵局。就功能而言，它用作諮詢中心。",
+      "highlight": "Technically, the village office is a post office. Functionally, it serves as an advice centre.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q36",
+      "number": 36,
+      "prompt": "This is listed as a language course. In practice, it prepares us for job interviews.",
+      "promptZh": "這個課程列作語文課程。實際上，它讓我們為求職面試作好準備。",
+      "starter": "Technically",
+      "answer": "Technically, this is a language course. Functionally, it prepares us for job interviews.",
+      "answerZh": "嚴格來說，這是個語文課程。就功能而言，它讓我們為求職面試作好準備。",
+      "highlight": "Technically, this is a language course. Functionally, it prepares us for job interviews.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q37",
+      "number": 37,
+      "prompt": "Is your group officially independent? Yes, but it works under our team leader.",
+      "promptZh": "你的小組名義上是獨立的嗎？是的，但小組由我們的隊長帶領。",
+      "starter": "Technically",
+      "answer": "Technically, your group is independent. Functionally, it works under our team leader.",
+      "answerZh": "嚴格來說，你的小組是獨立的。就運作而言，小組由我們的隊長帶領。",
+      "highlight": "Technically, your group is independent. Functionally, it works under our team leader.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q38",
+      "number": 38,
+      "prompt": "A car park on the site plan, the space serves as an outdoor gallery.",
+      "promptZh": "這個地方在場地平面圖上列作停車場，實際上用作露天展覽場地。",
+      "starter": "Technically",
+      "answer": "Technically, the space is a car park. Functionally, it serves as an outdoor gallery.",
+      "answerZh": "嚴格來說，這個地方是停車場。就功能而言，它用作露天展覽場地。",
+      "highlight": "Technically, the space is a car park. Functionally, it serves as an outdoor gallery.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q39",
+      "number": 39,
+      "prompt": "Strictly speaking, the two firms are still separate. In day-to-day operations, they now share all their staff.",
+      "promptZh": "嚴格來說，兩間公司仍然各自獨立。在日常運作中，現在兩間公司共用所有員工。",
+      "starter": "Technically",
+      "answer": "Technically, the two firms are still separate. Functionally, they now share all their staff.",
+      "answerZh": "嚴格來說，兩間公司仍然各自獨立。就運作而言，現在兩間公司共用所有員工。",
+      "highlight": "Technically, the two firms are still separate. Functionally, they now share all their staff.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q40",
+      "number": 40,
+      "prompt": "Officially I was a visitor, though I helped to teach the class.",
+      "promptZh": "我當時的正式身分是訪客，但我協助教導這班學生。",
+      "starter": "Technically",
+      "answer": "Technically, I was a visitor. Functionally, I helped to teach the class.",
+      "answerZh": "嚴格來說，我當時是訪客。就實際工作而言，我協助教導這班學生。",
+      "highlight": "Technically, I was a visitor. Functionally, I helped to teach the class.",
+      "acceptedAnswers": [
+        "Technically, I was a visitor. Functionally, I helped teach the class."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss468-q41",
+      "number": 41,
+      "prompt": "Although the passage officially belongs to the hotel, it links the station and the shops.",
+      "promptZh": "雖然這條通道正式屬於酒店，但它連接車站和商舖。",
+      "starter": "Technically",
+      "answer": "Technically, the passage belongs to the hotel. Functionally, it links the station and the shops.",
+      "answerZh": "嚴格來說，這條通道屬於酒店。就功能而言，它連接車站和商舖。",
+      "highlight": "Technically, the passage belongs to the hotel. Functionally, it links the station and the shops.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss468-q42",
+      "number": 42,
+      "prompt": "The old barn is listed as a farm building but is used as a theatre in summer.",
+      "promptZh": "舊穀倉列作農場建築物，夏天卻用作劇場。",
+      "starter": "Technically",
+      "answer": "Technically, the old barn is a farm building. Functionally, it is used as a theatre in summer.",
+      "answerZh": "嚴格來說，舊穀倉是農場建築物。就功能而言，夏天它用作劇場。",
+      "highlight": "Technically, the old barn is a farm building. Functionally, it is used as a theatre in summer.",
+      "acceptedAnswers": [
+        "Technically, the old barn is a farm building. Functionally, in summer it is used as a theatre."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss468-q43",
+      "number": 43,
+      "prompt": "The teachers teach the same class together even though they officially work for different schools.",
+      "promptZh": "這些老師共同教導同一班學生，雖然按正式編制他們受僱於不同學校。",
+      "starter": "Technically",
+      "answer": "Technically, the teachers work for different schools. Functionally, they teach the same class together.",
+      "answerZh": "嚴格來說，這些老師受僱於不同學校。就實際工作而言，他們共同教導同一班學生。",
+      "highlight": "Technically, the teachers work for different schools. Functionally, they teach the same class together.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss468-q44",
+      "number": 44,
+      "prompt": "The woman who opens the shop has the job title of cashier, but she trains all the new staff.",
+      "promptZh": "負責開店的女士職銜是收銀員，但她負責培訓所有新員工。",
+      "starter": "Technically",
+      "answer": "Technically, the woman who opens the shop is a cashier. Functionally, she trains all the new staff.",
+      "answerZh": "嚴格來說，負責開店的女士是收銀員。就實際工作而言，她負責培訓所有新員工。",
+      "highlight": "Technically, the woman who opens the shop is a cashier. Functionally, she trains all the new staff.",
+      "acceptedAnswers": [
+        "Technically, the woman that opens the shop is a cashier. Functionally, she trains all the new staff."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss468-q45",
+      "number": 45,
+      "prompt": "Strictly speaking, the clubs have separate teams. In practice, the players train as one group after school.",
+      "promptZh": "嚴格來說，各球會有自己的隊伍。實際上，隊員放學後一起訓練。",
+      "starter": "Technically",
+      "answer": "Technically, the clubs have separate teams. Functionally, the players train as one group after school.",
+      "answerZh": "嚴格來說，各球會有自己的隊伍。就運作而言，隊員放學後一起訓練。",
+      "highlight": "Technically, the clubs have separate teams. Functionally, the players train as one group after school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss468-q46",
+      "number": 46,
+      "prompt": "A ticket office on the official map, the booth serves as a meeting point for drivers.",
+      "promptZh": "這個小亭在官方地圖上列作售票處，實際上用作司機的集合點。",
+      "starter": "Technically",
+      "answer": "Technically, the booth is a ticket office. Functionally, it serves as a meeting point for drivers.",
+      "answerZh": "嚴格來說，這個小亭是售票處。就功能而言，它用作司機的集合點。",
+      "highlight": "Technically, the booth is a ticket office. Functionally, it serves as a meeting point for drivers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss468-q47",
+      "number": 47,
+      "prompt": "Is the room next to the kitchen officially a storeroom? Yes, but it is used for music lessons.",
+      "promptZh": "廚房旁的房間正式列作儲物室嗎？是的，但它用作上音樂課的地方。",
+      "starter": "Technically",
+      "answer": "Technically, the room next to the kitchen is a storeroom. Functionally, it is used for music lessons.",
+      "answerZh": "嚴格來說，廚房旁的房間是儲物室。就功能而言，它用作上音樂課的地方。",
+      "highlight": "Technically, the room next to the kitchen is a storeroom. Functionally, it is used for music lessons.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss468-q48",
+      "number": 48,
+      "prompt": "Officially the two routes are separate, yet they share every stop except the last one.",
+      "promptZh": "按正式分類，兩條路線各自獨立，但除了尾站，沿途各站都相同。",
+      "starter": "Technically",
+      "answer": "Technically, the two routes are separate. Functionally, they share every stop except the last one.",
+      "answerZh": "嚴格來說，兩條路線各自獨立。就運作而言，除了尾站，沿途各站都相同。",
+      "highlight": "Technically, the two routes are separate. Functionally, they share every stop except the last one.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss468-q49",
+      "number": 49,
+      "prompt": "I use the phone I keep by my bed as an alarm clock although it is classed as a mobile.",
+      "promptZh": "我把床邊的電話當作鬧鐘，雖然它列作手提電話。",
+      "starter": "Technically",
+      "answer": "Technically, the phone I keep by my bed is a mobile. Functionally, I use it as an alarm clock.",
+      "answerZh": "嚴格來說，我床邊的電話是手提電話。就功能而言，我把它當作鬧鐘。",
+      "highlight": "Technically, the phone I keep by my bed is a mobile. Functionally, I use it as an alarm clock.",
+      "acceptedAnswers": [
+        "Technically, the phone that I keep by my bed is a mobile. Functionally, I use it as an alarm clock.",
+        "Technically, the phone which I keep by my bed is a mobile. Functionally, I use it as an alarm clock."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss468-q50",
+      "number": 50,
+      "prompt": "Although the people who answer calls officially belong to two departments, they operate as one team.",
+      "promptZh": "雖然接聽電話的人按正式編制分屬兩個部門，但他們以同一個團隊的方式運作。",
+      "starter": "Technically",
+      "answer": "Technically, the people who answer calls belong to two departments. Functionally, they operate as one team.",
+      "answerZh": "嚴格來說，接聽電話的人分屬兩個部門。實際工作時，他們合成一個團隊。",
+      "highlight": "Technically, the people who answer calls belong to two departments. Functionally, they operate as one team.",
+      "acceptedAnswers": [
+        "Technically, the people that answer calls belong to two departments. Functionally, they operate as one team."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Technically, + clause. Functionally, + clause.",
+  "example": "Technically, the two departments remain separate. Functionally, they operate as a single unit.",
+  "exampleZh": "嚴格來說，兩個部門仍然各自獨立。就運作而言，兩者合為一體。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss468.pdf",
+    "briefPage": 123,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "6080cd93b39990e8f7f6df2891f37beb48a88ad2283a3e64d27ca5b9a7f45b6d",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss468.a322c2844494f933171202ad3c6eccc4.bin",
+    "bytes": 4068096,
+    "sha256": "a322c2844494f933171202ad3c6eccc4f081acef51805006ea5ed00d38301044",
+    "ranges": {
+      "ss468-example-01": [
+        0,
+        49728,
+        "44a34152e04734e1b1db04429d068f9ad526494bba8214ecaff940ba5a64f245"
+      ],
+      "ss468-example-02": [
+        49728,
+        39936,
+        "1d7b0b3ff50f8772135143324a4596898dc366947a0d62f0380af4aa62d1ff09"
+      ],
+      "ss468-q01:prompt": [
+        89664,
+        29760,
+        "af80a8b8ae4f3d72d9136563503724d984ca9e11e702dae97ad589a5e7c03603"
+      ],
+      "ss468-q01:answer": [
+        119424,
+        36096,
+        "166347a79e7519eef07188986b3c961b687336973ec79bfecbc4f22b10c751f7"
+      ],
+      "ss468-q02:prompt": [
+        155520,
+        30720,
+        "594bb1a798b4a6bea2b8b1fb8a452c09961aae9224c4c7cc2a724e1e43d700e0"
+      ],
+      "ss468-q02:answer": [
+        186240,
+        34944,
+        "10431d7c664333571cec55df77562ffeaeeb36d59af54111efa005635b3421df"
+      ],
+      "ss468-q03:prompt": [
+        221184,
+        34752,
+        "3b007510cd6a43b81174a7b70e73b11765b79ee7d23022e5fa589175029872f6"
+      ],
+      "ss468-q03:answer": [
+        255936,
+        34368,
+        "2b8c9e2a327ec90ee079cf64b411044b40bd9ef49d7f03b09e1c5b035ff620dc"
+      ],
+      "ss468-q04:prompt": [
+        290304,
+        34368,
+        "cf18ef2ade91fb76fe2214118a4680a1657829f58e376c865755351c528f23ce"
+      ],
+      "ss468-q04:answer": [
+        324672,
+        36864,
+        "6ad03e7de121eef0700580127a34d1399315dc66f5deb0c1571070c971f1e350"
+      ],
+      "ss468-q05:prompt": [
+        361536,
+        30336,
+        "d56d372b5e06e8e0be681384adc39296d877811e184511b9f6f002daf899d21d"
+      ],
+      "ss468-q05:answer": [
+        391872,
+        33216,
+        "4cc4f4c5c19105e0abc7fd50368f2eda976d2517e0fa0b78c6ed2cbe7cf43f59"
+      ],
+      "ss468-q06:prompt": [
+        425088,
+        27264,
+        "01c3594e60dbb8ce38b4169dec3d72ebbf2d5c4d6f615c2d60ff7dbba5f1ee30"
+      ],
+      "ss468-q06:answer": [
+        452352,
+        34368,
+        "0efc606c119cf1d789f1c42a3d0a6a48348677a1f73705afa4d479ff09fa72db"
+      ],
+      "ss468-q07:prompt": [
+        486720,
+        30528,
+        "f5476707da55b812b0ab191275687d2dfd14bc9787e602c439a9d6c38a4aef2f"
+      ],
+      "ss468-q07:answer": [
+        517248,
+        34752,
+        "2bd5304a01976487d128dd6c8e19131eec6cb9fc5f5e15a6c20b3ce437a96ed2"
+      ],
+      "ss468-q08:prompt": [
+        552000,
+        32832,
+        "55f636a9cf3690949d7f1e3b223a83250b2a657aa676c514a85c413b3d2a76c4"
+      ],
+      "ss468-q08:answer": [
+        584832,
+        32448,
+        "0f08a50bf9c3321be8a5f06d755d1bbda825b2675b3ec62878cd0117ccc3d2ac"
+      ],
+      "ss468-q09:prompt": [
+        617280,
+        39552,
+        "7fd052ddd072833cd9564ed2c59b302421a4d5deda9865f81f72dcbb8b58977b"
+      ],
+      "ss468-q09:answer": [
+        656832,
+        36288,
+        "a32ecd2eab7e2fe4734c43a37dce95a6185089f8e26165fe133ea448906fba25"
+      ],
+      "ss468-q10:prompt": [
+        693120,
+        30528,
+        "b7003bcede0435078ed65d47e10ac36393577e68b484c9733fb7b6ea509b64a1"
+      ],
+      "ss468-q10:answer": [
+        723648,
+        31872,
+        "08ebd98aea5e2e7360204e6cd1a686c1c140e6caf2b8de4380e16ba574f468e7"
+      ],
+      "ss468-q11:prompt": [
+        755520,
+        33984,
+        "d7b08f4aae6395f77a134ae740032f1035f993aabb7d81515ce95b3f99fe1676"
+      ],
+      "ss468-q11:answer": [
+        789504,
+        37056,
+        "295938d4cfcefdf1166767d4f762eec5545a4f0b555538003ba7a5317d61ee34"
+      ],
+      "ss468-q12:prompt": [
+        826560,
+        38976,
+        "e303211709d58af030bd6c9967b0b34ab0e26264c0e6da46bbcaddae66763525"
+      ],
+      "ss468-q12:answer": [
+        865536,
+        35712,
+        "ad4ad7657d4c0892c71b5d1682f4011af5c33946baf6441718cb84a2dda75d10"
+      ],
+      "ss468-q13:prompt": [
+        901248,
+        36288,
+        "81b6ad025022acad4a185774a93a82aa8d367d4b3f84df0081fd7accad388c8b"
+      ],
+      "ss468-q13:answer": [
+        937536,
+        38976,
+        "c20537b7eef5a97fd4f75dd1523abcaa76a6cfa911ce3513d18edf04a65a2dcc"
+      ],
+      "ss468-q14:prompt": [
+        976512,
+        32832,
+        "93791d2e4637fd04850ce9df1f138803f678bce52e6dc95752caf8dad438dcf9"
+      ],
+      "ss468-q14:answer": [
+        1009344,
+        39936,
+        "a1d7fbf5e8df2e76f756a3448edbc0bd41467cc9455b7a937e1fc93875466d00"
+      ],
+      "ss468-q15:prompt": [
+        1049280,
+        42240,
+        "20eae3af809c665ee87022a4fe16ee986f160e4be2ee80faa8365650eb02473f"
+      ],
+      "ss468-q15:answer": [
+        1091520,
+        38208,
+        "3cbdcd0e99c7b85840a76a015c61da44dc6811c04320a291a07dd4104cde0b4b"
+      ],
+      "ss468-q16:prompt": [
+        1129728,
+        32064,
+        "d26fadf8f547b0f916eaea94953808b5f1c3f38e64a1442e4bc7181a4b1cbc36"
+      ],
+      "ss468-q16:answer": [
+        1161792,
+        39168,
+        "2ea918a68664bc098b0e205eb7d9dfd239f54f84e71e43b1d52c606f9c4c6381"
+      ],
+      "ss468-q17:prompt": [
+        1200960,
+        34560,
+        "9f632a5c477e78444c804e0b4b806c440e2e557a6add7e0f093db002a4b7dffe"
+      ],
+      "ss468-q17:answer": [
+        1235520,
+        39552,
+        "54cc522653ee0deeac445d49291e5cfad16410845cc6c9243f90359c2297bef4"
+      ],
+      "ss468-q18:prompt": [
+        1275072,
+        35904,
+        "7a1d0cf2562a3c66ebf4e4543f846cca4e4fe4fd1720b7e2a91e944b5302d355"
+      ],
+      "ss468-q18:answer": [
+        1310976,
+        36864,
+        "a5a8b197f62c69b48c325e446e1115ae172508b43aeacacec76f41c8a0f09955"
+      ],
+      "ss468-q19:prompt": [
+        1347840,
+        31104,
+        "f57377ba07e24467d94eda2148c58396ad536fd2369a58bbf2e51775243acc4b"
+      ],
+      "ss468-q19:answer": [
+        1378944,
+        34944,
+        "f9b8af1c037c55ed0d74e8f30a1353a7d181e4b337c4c46e91b3b52ab3003aee"
+      ],
+      "ss468-q20:prompt": [
+        1413888,
+        35328,
+        "d15fae37215b597ac67d0733863f20e64f44b8372aa6f72bc8e91b5c3113c5d8"
+      ],
+      "ss468-q20:answer": [
+        1449216,
+        33792,
+        "74ed0f11e937eb04e7e435d8716965b99e68d3fbc102b8f18c2097e6c5b76b37"
+      ],
+      "ss468-q21:prompt": [
+        1483008,
+        39168,
+        "70d95a07c076f4c660e3328983c6eac79f6793c05d431b939c1cce4db30a17e9"
+      ],
+      "ss468-q21:answer": [
+        1522176,
+        41280,
+        "9307fce68b4d894c0c960d85d5d307ae4ae16bddac9a9cf260ebd247ca2b152e"
+      ],
+      "ss468-q22:prompt": [
+        1563456,
+        32640,
+        "24b9a46195ca423bd6c82a15d7709b3aaf6ef68b984c67cc947730f00974f568"
+      ],
+      "ss468-q22:answer": [
+        1596096,
+        38592,
+        "1285aa7d26d8fd55677dec4b16ecd4b2f3e31f4d3afc3b28c3ae29e3db4e6723"
+      ],
+      "ss468-q23:prompt": [
+        1634688,
+        39552,
+        "8f6efa163899348c029615b60499ac2ba90e59e61112f06cdf93b5e0b0b95bc1"
+      ],
+      "ss468-q23:answer": [
+        1674240,
+        37632,
+        "8b00a8ba28b1c1354bea9d3c882a1860dcd14107f1cd05cf975fd7c1e4dce84b"
+      ],
+      "ss468-q24:prompt": [
+        1711872,
+        34944,
+        "69dce6d2bd46f021a87992b499f9aade3f48b1b748a029337a13ccd4c098c274"
+      ],
+      "ss468-q24:answer": [
+        1746816,
+        37824,
+        "44c0e3652e9fa9f4f14ce7afd6877b204f509e39859e7cb7bdf6587ea3c81f58"
+      ],
+      "ss468-q25:prompt": [
+        1784640,
+        35136,
+        "98c7c295b423921a82bf9981c090761fd4615f80d55380990b437b1dafb2de52"
+      ],
+      "ss468-q25:answer": [
+        1819776,
+        38592,
+        "0282b98318e74e7bd87f1433cc1c0a465fe83030c064642177657f45a1417bcc"
+      ],
+      "ss468-q26:prompt": [
+        1858368,
+        38784,
+        "1729cc2d586caa778d2e23446169d8a121147307b2aa336640724e37c68b2cd8"
+      ],
+      "ss468-q26:answer": [
+        1897152,
+        42240,
+        "17d91ddce123f2239cfef4a78915d396a93a77bce217d4a2e9252fd054acf130"
+      ],
+      "ss468-q27:prompt": [
+        1939392,
+        38592,
+        "5b2daa773410fd24283380af40874ac7edde3544a5b1fbbf52a8ccc2415811cc"
+      ],
+      "ss468-q27:answer": [
+        1977984,
+        38784,
+        "70b735493a0f944d6a1481481494daab5305fc810a7f4bca9ccd98cf29a2ef51"
+      ],
+      "ss468-q28:prompt": [
+        2016768,
+        36480,
+        "731a2665970cf45ab5b9ff6fa7d1c6550853538746ba9882b9a31162dd6d41f4"
+      ],
+      "ss468-q28:answer": [
+        2053248,
+        41856,
+        "726673848feb024b03515fdcadbff42fdeaee89f31fc1f87bce7d94603a03d92"
+      ],
+      "ss468-q29:prompt": [
+        2095104,
+        41664,
+        "0ef7afc744823701e893a35ba4701af61f7cb2e2cf5aded7e0196a6438f6e715"
+      ],
+      "ss468-q29:answer": [
+        2136768,
+        39168,
+        "0bb28891fa7aa54603339e96bf229e2f010825b51c8a7f781b712075e2161d9e"
+      ],
+      "ss468-q30:prompt": [
+        2175936,
+        39360,
+        "1405e753d4c8f563d2b369d001ec0eb2196f2725c422909077344426f3d6282d"
+      ],
+      "ss468-q30:answer": [
+        2215296,
+        42240,
+        "7767ecb2b8524b7d5e596dd4ef4a81f3f12504dc1cb32c126287bc340c96e44c"
+      ],
+      "ss468-q31:prompt": [
+        2257536,
+        43776,
+        "aaccb9a2675404401c34bbe23d3d5986c025ce7675459a776ca5faf386a1c25d"
+      ],
+      "ss468-q31:answer": [
+        2301312,
+        42048,
+        "fcc03876e2b43675dddce9f9b8f651af04a804a50f8a894922e2ddd2a362026d"
+      ],
+      "ss468-q32:prompt": [
+        2343360,
+        41088,
+        "a055317a9aea41461c6619845e0a3bb5d0abeee9c005dade5addcb38160d5683"
+      ],
+      "ss468-q32:answer": [
+        2384448,
+        40896,
+        "e622d714093e0b3590bd62a2f98e7851a23ec0013bbec6b091597644f4462c38"
+      ],
+      "ss468-q33:prompt": [
+        2425344,
+        38592,
+        "eff4bc844e6071e3fe4e2ac788c3ca7dac5ec407257d4ab82cf58522139e239f"
+      ],
+      "ss468-q33:answer": [
+        2463936,
+        42432,
+        "72b3a0bd5e3b712f1a026cb5025d29ff939f53066ae9b5750ccecb7e4af2f3be"
+      ],
+      "ss468-q34:prompt": [
+        2506368,
+        43584,
+        "f390057f77d7670bd343367e0dd8c83f8ff871982d8079333495f82282a4d4a6"
+      ],
+      "ss468-q34:answer": [
+        2549952,
+        44160,
+        "af0285841fa43993b0e7a104d7f75a2c0346e4b5420053f676a04029d4a5177a"
+      ],
+      "ss468-q35:prompt": [
+        2594112,
+        44352,
+        "8a8ff484d385b69843632da6e52ca0abdc0c82ce3417bcfe4f6964ddb90893d1"
+      ],
+      "ss468-q35:answer": [
+        2638464,
+        48000,
+        "b0c1290b8720d1fadc5873d0a17072b3e4aa06b619eecd8e36e173521fad170f"
+      ],
+      "ss468-q36:prompt": [
+        2686464,
+        44736,
+        "04f0bed53bd2aa3fed2a440b7b6f18e9f91e3416f547fa7905c99d431379d9a3"
+      ],
+      "ss468-q36:answer": [
+        2731200,
+        43584,
+        "958f05e6f0ed5b808cc739a69faa6345099413624c1404e0c02e2a2fa6b52abc"
+      ],
+      "ss468-q37:prompt": [
+        2774784,
+        41280,
+        "8a49f675eccc2b001c247876f05846d02b4ecb106bbd925949f6d5dbd18ef7ac"
+      ],
+      "ss468-q37:answer": [
+        2816064,
+        42624,
+        "07da4d5a47e9a2f43a0b61de55feda38e30b73d797b92359f1a6dcb88861e8d6"
+      ],
+      "ss468-q38:prompt": [
+        2858688,
+        38208,
+        "4eb79a82a1391dbe71700d61075e8e46777cc47b1ae6801640077d59f2eb81f2"
+      ],
+      "ss468-q38:answer": [
+        2896896,
+        44544,
+        "ed25707be5084ec65210519ed5e50e830e771ae688abcdbb45e7152906c4d171"
+      ],
+      "ss468-q39:prompt": [
+        2941440,
+        55680,
+        "280b44b69c38766e4674bb60edeaf987c2f377edfb63f5fb496225c00db7bd5d"
+      ],
+      "ss468-q39:answer": [
+        2997120,
+        45120,
+        "318126c21ef2b58a73b9204aace70b4592210810b043498090dcc75f4f6179d5"
+      ],
+      "ss468-q40:prompt": [
+        3042240,
+        32640,
+        "e938580431fcb545b8a7b5d0293e28e8bcaa7a2018ac3cdd8da5b5d4112b22f6"
+      ],
+      "ss468-q40:answer": [
+        3074880,
+        37440,
+        "94342f174c520875d463ef0b78430277dadb5a21748d29b2f1a91bb20ef0f5fd"
+      ],
+      "ss468-q41:prompt": [
+        3112320,
+        44352,
+        "9533f37c72ae3a5b9ddffb8838f81e71173be0882dbc31789571ce78605cf29f"
+      ],
+      "ss468-q41:answer": [
+        3156672,
+        48192,
+        "74c93fb515a271d48abe015ee907c30117b6422694674526e50b1061636d35f0"
+      ],
+      "ss468-q42:prompt": [
+        3204864,
+        42240,
+        "b47351eb9d950fc46354eee15afbf85939deb3d2643055bcadbc700f4aae7b1f"
+      ],
+      "ss468-q42:answer": [
+        3247104,
+        49344,
+        "7d5942f95a1b8261e706958df8fdce094fa9294d2bd0c638160043858cbdd6b7"
+      ],
+      "ss468-q43:prompt": [
+        3296448,
+        45696,
+        "d8ef91b7e4a9eb858cbe7e367ce63b47916ecc3ef4f42c79696ae35582fd1aae"
+      ],
+      "ss468-q43:answer": [
+        3342144,
+        48576,
+        "055ff89d6210bb66dca2fdeb6b81a2528fce9300f75bf6daad07a56417b22ff2"
+      ],
+      "ss468-q44:prompt": [
+        3390720,
+        47424,
+        "ec861f3fb249175390025be7dd096648e47945a16d3fa4f9565f7cc25d0fe5fd"
+      ],
+      "ss468-q44:answer": [
+        3438144,
+        49536,
+        "7ee676f972b59f9ca05e1f809802eccd6e807628ddc60033373f299d94ae7768"
+      ],
+      "ss468-q45:prompt": [
+        3487680,
+        52608,
+        "a65b377b0bc508c9c3a81f223d6f4cef530884175284c894343bfa7fcefa7657"
+      ],
+      "ss468-q45:answer": [
+        3540288,
+        48768,
+        "b9802ef8a274b92c3f81ee26f9a192bc641131a76b177afcce8ad4c882282ae7"
+      ],
+      "ss468-q46:prompt": [
+        3589056,
+        43584,
+        "d72248b5b0680a8edc7acf23e5abed843cbe80d22f8c98b5a9e28daa4b1608f2"
+      ],
+      "ss468-q46:answer": [
+        3632640,
+        49728,
+        "3b6f19a224d6d8b38935ddd578b9a4bdb2797732209a29087a70c1959df68bde"
+      ],
+      "ss468-q47:prompt": [
+        3682368,
+        48000,
+        "013ab66f2cd9e19f27d1dbcf54c0fedd10a6f2bfde065fa87b8061a88748465c"
+      ],
+      "ss468-q47:answer": [
+        3730368,
+        48768,
+        "64b8259ff8d1c289ecfa143a8ef7987bd7a258ac15d8a1dc81ce64e6191ddd10"
+      ],
+      "ss468-q48:prompt": [
+        3779136,
+        42048,
+        "3dae09a9be04ef731a05c6e019696e3cecb7292e330ebc506f044cbbcd28beaf"
+      ],
+      "ss468-q48:answer": [
+        3821184,
+        46080,
+        "97f89a85b383715448e94fc697105204138e274b9ff90345a4a5ab1709e194d3"
+      ],
+      "ss468-q49:prompt": [
+        3867264,
+        46080,
+        "485032ee783b65acff7491d453388fad6826f8980348788ad3f8ed8623197ea1"
+      ],
+      "ss468-q49:answer": [
+        3913344,
+        51072,
+        "3680ad2b5c6207c31cc585863c910b1ffcbf3d3568cf7bb1a3d14714458d6a6c"
+      ],
+      "ss468-q50:prompt": [
+        3964416,
+        49344,
+        "87c4ee7014697402550bd2991010cd8b466cd0f88f03cb3665036fe503bb7add"
+      ],
+      "ss468-q50:answer": [
+        4013760,
+        54336,
+        "991e90ad9568de74397d06a7402d9c3b4f102c125fb41864ecf7c88bcf13f558"
+      ]
+    }
+  }
+}

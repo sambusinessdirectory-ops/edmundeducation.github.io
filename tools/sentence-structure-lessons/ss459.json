@@ -1,0 +1,1744 @@
+{
+  "id": "ss459",
+  "order": 459,
+  "slug": "or-so-i-thought",
+  "title": "「or so I thought」回頭質疑自己原先的想法",
+  "titleZh": "「or so I thought」回頭質疑自己原先的想法",
+  "titleEn": "Casting doubt on an earlier belief with “or so I thought”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss459-formula-01",
+      "formula": "Main clause — or so + subject + thought / believed / assumed.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss459-example-01",
+      "en": "The problem had finally been solved — or so I thought.",
+      "zh": "問題終於解決了，至少我當時是這樣以為的。",
+      "highlight": "The problem had finally been solved — or so I thought."
+    },
+    {
+      "id": "ss459-example-02",
+      "en": "The lift would stop on every floor — or so Ben assumed.",
+      "zh": "升降機會每層都停，至少阿賓當時是這樣假定的。",
+      "highlight": "The lift would stop on every floor — or so Ben assumed."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss459-benefit-01",
+      "zh": "故事開頭先說「The problem had finally been solved」，讀者可能會以為事情已經告一段落。破折號後補上當時的想法，便能引起讀者的疑問，事情是否真的解決了？",
+      "en": "Opening with “The problem had finally been solved” may lead readers to think the matter is settled. Adding the earlier belief after the dash invites them to wonder whether the solution really worked.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss459-benefit-02",
+      "zh": "描寫別人的經歷時，可在 so 後點明是誰這樣想。例如「or so Ben assumed」把沒有查證的推斷歸於阿賓，讀者不會誤以為這是作者的結論。",
+      "en": "When describing someone else’s experience, name the thinker after “so”. “Or so Ben assumed” attributes the unchecked inference to Ben and keeps it separate from the writer’s judgement.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss459-benefit-03",
+      "zh": "用 so 代表整個想法，連「不會再來」這類否定內容也包括在內。這樣可以保留原意，又毋須重複一整句。",
+      "en": "“So” stands for the whole idea, including a negative such as “would not come again”. You can preserve the original meaning without repeating an entire statement.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss459-rule-01",
+      "zh": "先找出原來相信的內容，寫成完整陳述句，再加破折號和「or so」。把原來的主語和思考動詞移到末尾，刪去引出內容的 that。",
+      "en": "Find the content of the belief and state it as a full clause. Add a dash and “or so”. Move the original thinker and thinking verb to the end and drop the linking “that”.",
+      "examples": [
+        "She thought that the road was clear.",
+        "The road was clear — or so she thought."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss459-rule-02",
+      "zh": "原句若已經把想法寫在後面，例如「That was what he believed.」，就把這句縮成「or so he believed」。不要在第一部分再寫一次「he believed」。",
+      "en": "If the thought already follows the statement, shorten a sentence such as “That was what he believed” to “or so he believed”. Avoid putting “he believed” in the first part as well.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss459-rule-03",
+      "zh": "一般的想法用 thought，當時相信事情屬實用 believed，未經查證便當作事實用 assumed，例如原句的「take it for granted」。原句若用名詞 thought、belief 或 assumption，也可以找出相應的動詞。",
+      "en": "Use “thought” for an idea, “believed” for something accepted as true and “assumed” for something taken for granted. The nouns “thought”, “belief” and “assumption” point to the corresponding verbs.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss459-rule-04",
+      "zh": "主句和句末的主語未必相同。若主句先用代名詞會令讀者弄不清楚所指的是誰，可在主句先寫出人名，句末才用 he 或 she。",
+      "en": "The subjects of the two parts may differ. If moving the name would leave a pronoun unclear, put the name in the main clause and use “he” or “she” at the end.",
+      "examples": [
+        "Nell thought she was safe.",
+        "Nell was safe — or so she thought."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss459-rule-05",
+      "zh": "保留原先想法中的 was、had 或 would。過去完成式指出在產生這個想法之前已發生的事，would 可以交代當時以為將會發生的事。",
+      "en": "Keep “was”, “had” or “would” from the thought. The past perfect puts an event before the thought. “Would” can express what the person expected to happen afterwards.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss459-rule-06",
+      "zh": "若原句有「at first」、「until noon」等字眼修飾思考動詞，便放在 thought 等動詞後。若時間指的是事件本身，則留在破折號前。",
+      "en": "Place a time phrase such as “at first” or “until noon” after the thinking verb if it limits the belief. Keep a time belonging to the event before the dash.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss459-rule-07",
+      "zh": "用「or so it seemed」着重表面情況，用「or so I had been told」則表示消息來自別人。本課回顧個人的想法，語氣帶有懷疑，但未必已證實原來的想法有錯。",
+      "en": "“Or so it seemed” points to appearances. “Or so I had been told” identifies a second-hand report. Here the narrator questions an individual’s belief without necessarily proving it wrong.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "把每題改寫成一句帶有疑問語氣的敘述。先寫當時以為屬實的內容，再用破折號和「or so + 主語 + thought / believed / assumed」補充是誰這樣想。",
+      "沿用題目的思考動詞或相應的名詞所提示的動詞。保留時態、否定詞和時間資料。若兩部分指同一人，先用人名，後用代名詞。",
+      "若當時的想法有 if 或「as long as」引出的條件，本課先寫條件，再寫當時預期的結果，最後才加破折號和短評。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as a single statement with a note of doubt. Give the earlier idea first, then use a dash and “or so + subject + thought / believed / assumed” to name the thinker.",
+      "Use the thinking verb given or the verb suggested by the corresponding noun. Keep the tenses, negatives and time details. For the same person in both parts, put the name before the pronoun.",
+      "For a belief with a condition introduced by “if” or “as long as”, put the condition first, then the expected outcome, then the dash and comment.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss459-q01",
+      "number": 1,
+      "prompt": "I thought I was alone.",
+      "promptZh": "我以為只有自己一個人。",
+      "starter": "I",
+      "answer": "I was alone — or so I thought.",
+      "answerZh": "我當時獨自一人，至少我是這樣以為的。",
+      "highlight": "I was alone — or so I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q02",
+      "number": 2,
+      "prompt": "He believed that the schoolbag was empty.",
+      "promptZh": "他相信書包是空的。",
+      "starter": "The",
+      "answer": "The schoolbag was empty — or so he believed.",
+      "answerZh": "書包是空的，至少他當時是這樣相信的。",
+      "highlight": "The schoolbag was empty — or so he believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q03",
+      "number": 3,
+      "prompt": "Tom was late. That was what she thought.",
+      "promptZh": "湯姆遲到了。她當時是這樣想的。",
+      "starter": "Tom",
+      "answer": "Tom was late — or so she thought.",
+      "answerZh": "湯姆遲到了，至少她當時是這樣以為的。",
+      "highlight": "Tom was late — or so she thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q04",
+      "number": 4,
+      "prompt": "I assumed it was free.",
+      "promptZh": "我想當然地以為這是免費的。",
+      "starter": "It",
+      "answer": "It was free — or so I assumed.",
+      "answerZh": "這是免費的，至少我當時是這樣假定的。",
+      "highlight": "It was free — or so I assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q05",
+      "number": 5,
+      "prompt": "Jack thought he had won.",
+      "promptZh": "積克以為自己贏了。",
+      "starter": "Jack",
+      "answer": "Jack had won — or so he thought.",
+      "answerZh": "積克贏了，至少他當時是這樣以為的。",
+      "highlight": "Jack had won — or so he thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q06",
+      "number": 6,
+      "prompt": "The shop was closed. She believed that.",
+      "promptZh": "店舖已關門。她當時相信這一點。",
+      "starter": "The",
+      "answer": "The shop was closed — or so she believed.",
+      "answerZh": "店舖已關門，至少她當時是這樣相信的。",
+      "highlight": "The shop was closed — or so she believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q07",
+      "number": 7,
+      "prompt": "I believed both keys worked.",
+      "promptZh": "我相信兩條鎖匙都能用。",
+      "starter": "Both",
+      "answer": "Both keys worked — or so I believed.",
+      "answerZh": "兩條鎖匙都能用，至少我當時是這樣相信的。",
+      "highlight": "Both keys worked — or so I believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q08",
+      "number": 8,
+      "prompt": "He assumed that you knew.",
+      "promptZh": "他想當然地以為你已經知情。",
+      "starter": "You",
+      "answer": "You knew — or so he assumed.",
+      "answerZh": "你知道這件事，至少他當時是這樣假定的。",
+      "highlight": "You knew — or so he assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q09",
+      "number": 9,
+      "prompt": "Lunch, I thought, was ready.",
+      "promptZh": "我以為午餐已準備好。",
+      "starter": "Lunch",
+      "answer": "Lunch was ready — or so I thought.",
+      "answerZh": "午餐準備好了，至少我當時是這樣以為的。",
+      "highlight": "Lunch was ready — or so I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q10",
+      "number": 10,
+      "prompt": "The child’s belief was that the penguin could fly.",
+      "promptZh": "那孩子相信那隻企鵝會飛。",
+      "starter": "The",
+      "answer": "The penguin could fly — or so the child believed.",
+      "answerZh": "那隻企鵝會飛，至少那孩子當時是這樣相信的。",
+      "highlight": "The penguin could fly — or so the child believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q11",
+      "number": 11,
+      "prompt": "Ada thought her seat was near the door.",
+      "promptZh": "艾達以為自己的座位在門口附近。",
+      "starter": "Ada’s",
+      "answer": "Ada’s seat was near the door — or so she thought.",
+      "answerZh": "艾達的座位在門口附近，至少她當時是這樣以為的。",
+      "highlight": "Ada’s seat was near the door — or so she thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q12",
+      "number": 12,
+      "prompt": "I assumed nobody could see me.",
+      "promptZh": "我想當然地以為沒有人看得見我。",
+      "starter": "Nobody",
+      "answer": "Nobody could see me — or so I assumed.",
+      "answerZh": "沒有人看得見我，至少我當時是這樣假定的。",
+      "highlight": "Nobody could see me — or so I assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss459-q13",
+      "number": 13,
+      "prompt": "Rain was on the way. That was the farmer’s belief.",
+      "promptZh": "快要下雨了。農夫當時相信會是這樣。",
+      "starter": "Rain",
+      "answer": "Rain was on the way — or so the farmer believed.",
+      "answerZh": "快要下雨了，至少農夫當時是這樣相信的。",
+      "highlight": "Rain was on the way — or so the farmer believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q14",
+      "number": 14,
+      "prompt": "At first she thought the address was correct.",
+      "promptZh": "她起初以為地址是正確的。",
+      "starter": "The",
+      "answer": "The address was correct — or so she thought at first.",
+      "answerZh": "地址是正確的，至少她起初是這樣以為的。",
+      "highlight": "The address was correct — or so she thought at first.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q15",
+      "number": 15,
+      "prompt": "I assumed they would call back.",
+      "promptZh": "我想當然地以為他們會回電。",
+      "starter": "They",
+      "answer": "They would call back — or so I assumed.",
+      "answerZh": "他們會回電，至少我當時是這樣假定的。",
+      "highlight": "They would call back — or so I assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q16",
+      "number": 16,
+      "prompt": "Who thought the lift was broken? Kai did.",
+      "promptZh": "誰以為升降機壞了？是阿佳。",
+      "starter": "The",
+      "answer": "The lift was broken — or so Kai thought.",
+      "answerZh": "升降機壞了，至少阿佳當時是這樣以為的。",
+      "highlight": "The lift was broken — or so Kai thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q17",
+      "number": 17,
+      "prompt": "My older brother believed that the map was up to date.",
+      "promptZh": "哥哥相信這幅地圖是最新的。",
+      "starter": "The",
+      "answer": "The map was up to date — or so my older brother believed.",
+      "answerZh": "地圖是最新的，至少哥哥當時是這樣相信的。",
+      "highlight": "The map was up to date — or so my older brother believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q18",
+      "number": 18,
+      "prompt": "Our last bus, I thought, had gone.",
+      "promptZh": "我以為我們要乘搭的尾班巴士已開走了。",
+      "starter": "Our",
+      "answer": "Our last bus had gone — or so I thought.",
+      "answerZh": "我們要乘搭的尾班巴士已開走了，至少我當時是這樣以為的。",
+      "highlight": "Our last bus had gone — or so I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q19",
+      "number": 19,
+      "prompt": "His assumption was that the dog was friendly.",
+      "promptZh": "他想當然地以為那隻狗很友善。",
+      "starter": "The",
+      "answer": "The dog was friendly — or so he assumed.",
+      "answerZh": "那隻狗很友善，至少他當時是這樣假定的。",
+      "highlight": "The dog was friendly — or so he assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q20",
+      "number": 20,
+      "prompt": "Sue believed the room had been cleaned.",
+      "promptZh": "阿蘇相信房間已打掃好。",
+      "starter": "The",
+      "answer": "The room had been cleaned — or so Sue believed.",
+      "answerZh": "房間已打掃好，至少阿蘇當時是這樣相信的。",
+      "highlight": "The room had been cleaned — or so Sue believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q21",
+      "number": 21,
+      "prompt": "I thought this fish did not need salt.",
+      "promptZh": "我以為這條魚不用加鹽。",
+      "starter": "This",
+      "answer": "This fish did not need salt — or so I thought.",
+      "answerZh": "這條魚不用加鹽，至少我當時是這樣以為的。",
+      "highlight": "This fish did not need salt — or so I thought.",
+      "acceptedAnswers": [
+        "This fish didn't need salt — or so I thought."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q22",
+      "number": 22,
+      "prompt": "The road led to the beach. The driver took that for granted.",
+      "promptZh": "這條路通往海灘。司機認為這是理所當然的。",
+      "starter": "The",
+      "answer": "The road led to the beach — or so the driver assumed.",
+      "answerZh": "這條路通往海灘，至少司機當時是這樣假定的。",
+      "highlight": "The road led to the beach — or so the driver assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q23",
+      "number": 23,
+      "prompt": "Until noon, Mark believed he had plenty of time.",
+      "promptZh": "直至中午，馬克一直相信自己時間充裕。",
+      "starter": "Mark",
+      "answer": "Mark had plenty of time — or so he believed until noon.",
+      "answerZh": "馬克時間充裕，至少中午之前他還是這樣相信的。",
+      "highlight": "Mark had plenty of time — or so he believed until noon.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q24",
+      "number": 24,
+      "prompt": "What did the nurse think? That I was on duty that evening.",
+      "promptZh": "護士當時怎樣想？以為那晚是我當值。",
+      "starter": "I",
+      "answer": "I was on duty that evening — or so the nurse thought.",
+      "answerZh": "那晚是我當值，至少護士當時是這樣以為的。",
+      "highlight": "I was on duty that evening — or so the nurse thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss459-q25",
+      "number": 25,
+      "prompt": "One ferry ticket, he assumed, covered both trips.",
+      "promptZh": "他想當然地以為一張船票可用兩程。",
+      "starter": "One",
+      "answer": "One ferry ticket covered both trips — or so he assumed.",
+      "answerZh": "一張船票可用兩程，至少他當時是這樣假定的。",
+      "highlight": "One ferry ticket covered both trips — or so he assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q26",
+      "number": 26,
+      "prompt": "I believed that all the copies of the book had been sold.",
+      "promptZh": "我相信那本書已全部售出。",
+      "starter": "All",
+      "answer": "All the copies of the book had been sold — or so I believed.",
+      "answerZh": "那本書已經賣光了，至少我當時是這樣相信的。",
+      "highlight": "All the copies of the book had been sold — or so I believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q27",
+      "number": 27,
+      "prompt": "Her first thought was that the gate would close at six.",
+      "promptZh": "她的第一個念頭是大閘會在六時關上。",
+      "starter": "The",
+      "answer": "The gate would close at six — or so she thought at first.",
+      "answerZh": "大閘會在六時關上，至少她起初是這樣以為的。",
+      "highlight": "The gate would close at six — or so she thought at first.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q28",
+      "number": 28,
+      "prompt": "The guide assumed that everyone had brought water.",
+      "promptZh": "導遊想當然地以為人人都帶了水。",
+      "starter": "Everyone",
+      "answer": "Everyone had brought water — or so the guide assumed.",
+      "answerZh": "人人都帶了水，至少導遊當時是這樣假定的。",
+      "highlight": "Everyone had brought water — or so the guide assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q29",
+      "number": 29,
+      "prompt": "For a moment, I thought the show was over.",
+      "promptZh": "我一度以為演出結束了。",
+      "starter": "The",
+      "answer": "The show was over — or so I thought for a moment.",
+      "answerZh": "演出結束了，至少我一度這樣以為。",
+      "highlight": "The show was over — or so I thought for a moment.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q30",
+      "number": 30,
+      "prompt": "Rosa believed she could play the piece from memory.",
+      "promptZh": "露莎相信自己可以背譜演奏這首樂曲。",
+      "starter": "Rosa",
+      "answer": "Rosa could play the piece from memory — or so she believed.",
+      "answerZh": "露莎可以背譜演奏這首樂曲，至少她當時是這樣相信的。",
+      "highlight": "Rosa could play the piece from memory — or so she believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q31",
+      "number": 31,
+      "prompt": "My neighbour thought no one had signed for the parcel.",
+      "promptZh": "鄰居以為沒有人簽收包裹。",
+      "starter": "No",
+      "answer": "No one had signed for the parcel — or so my neighbour thought.",
+      "answerZh": "沒有人簽收包裹，至少鄰居當時是這樣以為的。",
+      "highlight": "No one had signed for the parcel — or so my neighbour thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q32",
+      "number": 32,
+      "prompt": "I assumed I could get a refund if I kept the receipt.",
+      "promptZh": "我想當然地以為保留收據便可獲退款。",
+      "starter": "If",
+      "answer": "If I kept the receipt, I could get a refund — or so I assumed.",
+      "answerZh": "只要保留收據，我便可以獲得退款，至少我當時是這樣假定的。",
+      "highlight": "If I kept the receipt, I could get a refund — or so I assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q33",
+      "number": 33,
+      "prompt": "A draw would be enough. That was what the coach believed at half-time.",
+      "promptZh": "賽和就足夠了。教練在半場休息時是這樣相信的。",
+      "starter": "A",
+      "answer": "A draw would be enough — or so the coach believed at half-time.",
+      "answerZh": "賽和就足夠了，至少教練在半場休息時是這樣相信的。",
+      "highlight": "A draw would be enough — or so the coach believed at half-time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q34",
+      "number": 34,
+      "prompt": "What did he assume about the queue? That it was for the ticket office.",
+      "promptZh": "他對那條人龍有甚麼想法？他想當然地以為大家在排隊買票。",
+      "starter": "The",
+      "answer": "The queue was for the ticket office — or so he assumed.",
+      "answerZh": "大家在排隊買票，至少他當時是這樣假定的。",
+      "highlight": "The queue was for the ticket office — or so he assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q35",
+      "number": 35,
+      "prompt": "When the wind dropped, I thought the worst had passed.",
+      "promptZh": "風勢減弱時，我以為最壞的時刻已過。",
+      "starter": "The",
+      "answer": "The worst had passed — or so I thought when the wind dropped.",
+      "answerZh": "最壞的時刻已過，至少風勢減弱時我是這樣以為的。",
+      "highlight": "The worst had passed — or so I thought when the wind dropped.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q36",
+      "number": 36,
+      "prompt": "The editor believed every name on the list had been checked.",
+      "promptZh": "編輯相信名單上每個名字都核對過。",
+      "starter": "Every",
+      "answer": "Every name on the list had been checked — or so the editor believed.",
+      "answerZh": "名單上每個名字都核對過，至少編輯當時是這樣相信的。",
+      "highlight": "Every name on the list had been checked — or so the editor believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q37",
+      "number": 37,
+      "prompt": "The notice, she assumed, applied only to new tenants.",
+      "promptZh": "她想當然地以為通告只適用於新租戶。",
+      "starter": "The",
+      "answer": "The notice applied only to new tenants — or so she assumed.",
+      "answerZh": "通告只適用於新租戶，至少她當時是這樣假定的。",
+      "highlight": "The notice applied only to new tenants — or so she assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss459-q38",
+      "number": 38,
+      "prompt": "Owen thought he had left his schoolbag on the train.",
+      "promptZh": "奧雲以為自己把書包遺留在列車上。",
+      "starter": "Owen",
+      "answer": "Owen had left his schoolbag on the train — or so he thought.",
+      "answerZh": "奧雲把書包遺留在列車上，至少他當時是這樣以為的。",
+      "highlight": "Owen had left his schoolbag on the train — or so he thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q39",
+      "number": 39,
+      "prompt": "It was my father’s belief that the repairs would cost less than a new door.",
+      "promptZh": "爸爸相信維修費用會低於換門的費用。",
+      "starter": "The",
+      "answer": "The repairs would cost less than a new door — or so my father believed.",
+      "answerZh": "維修費用會低於換門的費用，至少爸爸當時是這樣相信的。",
+      "highlight": "The repairs would cost less than a new door — or so my father believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q40",
+      "number": 40,
+      "prompt": "I took it for granted that nothing else needed doing before Monday.",
+      "promptZh": "我想當然地以為星期一前沒有其他事情要做。",
+      "starter": "Nothing",
+      "answer": "Nothing else needed doing before Monday — or so I assumed.",
+      "answerZh": "星期一前沒有其他事情要做，至少我當時是這樣假定的。",
+      "highlight": "Nothing else needed doing before Monday — or so I assumed.",
+      "acceptedAnswers": [
+        "Nothing else needed to be done before Monday — or so I assumed."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q41",
+      "number": 41,
+      "prompt": "Before take-off, the pilot thought the fog would soon lift.",
+      "promptZh": "起飛前，機師以為大霧快要消散了。",
+      "starter": "The",
+      "answer": "The fog would soon lift — or so the pilot thought before take-off.",
+      "answerZh": "大霧快要消散了，至少機師起飛前是這樣以為的。",
+      "highlight": "The fog would soon lift — or so the pilot thought before take-off.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q42",
+      "number": 42,
+      "prompt": "I assumed that meals were included in the price of the weekend pass.",
+      "promptZh": "我想當然地以為週末通行證的票價包括膳食。",
+      "starter": "Meals",
+      "answer": "Meals were included in the price of the weekend pass — or so I assumed.",
+      "answerZh": "週末通行證的票價包括膳食，至少我當時是這樣假定的。",
+      "highlight": "Meals were included in the price of the weekend pass — or so I assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q43",
+      "number": 43,
+      "prompt": "She believed the seeds would sprout if the weather stayed warm.",
+      "promptZh": "她相信天氣保持和暖的話，種子就會發芽。",
+      "starter": "If",
+      "answer": "If the weather stayed warm, the seeds would sprout — or so she believed.",
+      "answerZh": "只要天氣保持和暖，種子便會發芽，至少她當時是這樣相信的。",
+      "highlight": "If the weather stayed warm, the seeds would sprout — or so she believed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q44",
+      "number": 44,
+      "prompt": "Who thought the portrait had been sent back to its owner? The artist did.",
+      "promptZh": "誰以為肖像畫已送還物主？是畫家。",
+      "starter": "The",
+      "answer": "The portrait had been sent back to its owner — or so the artist thought.",
+      "answerZh": "肖像畫已送還物主，至少畫家當時是這樣以為的。",
+      "highlight": "The portrait had been sent back to its owner — or so the artist thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q45",
+      "number": 45,
+      "prompt": "He was working on the assumption that both trains stopped at the station nearest the stadium.",
+      "promptZh": "他當時假定兩班列車都會停靠最接近球場的車站。",
+      "starter": "Both",
+      "answer": "Both trains stopped at the station nearest the stadium — or so he assumed.",
+      "answerZh": "兩班列車都會停靠最接近球場的車站，至少他當時是這樣假定的。",
+      "highlight": "Both trains stopped at the station nearest the stadium — or so he assumed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q46",
+      "number": 46,
+      "prompt": "For years I believed my letter had never reached my grandmother.",
+      "promptZh": "多年來，我一直相信祖母沒有收到我的信。",
+      "starter": "My",
+      "answer": "My letter had never reached my grandmother — or so I believed for years.",
+      "answerZh": "我的信從來沒有送到祖母手上，至少多年來我都這樣相信。",
+      "highlight": "My letter had never reached my grandmother — or so I believed for years.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q47",
+      "number": 47,
+      "prompt": "The last visitor, the guard thought, had left through the side door.",
+      "promptZh": "保安員以為最後一名訪客已從側門離開。",
+      "starter": "The",
+      "answer": "The last visitor had left through the side door — or so the guard thought.",
+      "answerZh": "最後一名訪客已從側門離開，至少保安員當時是這樣以為的。",
+      "highlight": "The last visitor had left through the side door — or so the guard thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q48",
+      "number": 48,
+      "prompt": "When Gina accepted the job, she assumed she would have the final say.",
+      "promptZh": "珍娜接受這份工作時，想當然地以為自己會有最終決定權。",
+      "starter": "Gina",
+      "answer": "Gina would have the final say — or so she assumed when she accepted the job.",
+      "answerZh": "珍娜會有最終決定權，至少她接受這份工作時是這樣假定的。",
+      "highlight": "Gina would have the final say — or so she assumed when she accepted the job.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q49",
+      "number": 49,
+      "prompt": "Everything worth keeping was in the blue box. I believed that until moving day.",
+      "promptZh": "所有值得保留的東西都放在藍色箱裏。直至搬家那天我一直這樣相信。",
+      "starter": "Everything",
+      "answer": "Everything worth keeping was in the blue box — or so I believed until moving day.",
+      "answerZh": "所有值得保留的東西都放在藍色箱裏，至少搬家前我一直這樣相信。",
+      "highlight": "Everything worth keeping was in the blue box — or so I believed until moving day.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss459-q50",
+      "number": 50,
+      "prompt": "The runner thought she would finish before dark as long as she kept up this pace.",
+      "promptZh": "這名跑手以為只要維持這個速度，就能在天黑前跑完。",
+      "starter": "As",
+      "answer": "As long as the runner kept up this pace, she would finish before dark — or so she thought.",
+      "answerZh": "這名跑手只要維持這個速度，就能在天黑前跑完，至少她當時是這樣以為的。",
+      "highlight": "As long as the runner kept up this pace, she would finish before dark — or so she thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Main clause — or so + subject + thought / believed / assumed.",
+  "example": "The problem had finally been solved — or so I thought.",
+  "exampleZh": "問題終於解決了，至少我當時是這樣以為的。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss459.pdf",
+    "briefPage": 114,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "e7b6df9aa68d1e0b212fe025f33227b60a7edcdb9b65eadb8c45565fe02429f8",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss459.89da2036bdf7eea0a76a1255b4c776c6.bin",
+    "bytes": 2999040,
+    "sha256": "89da2036bdf7eea0a76a1255b4c776c611dc8225036a66c0d68e852069d2e1a1",
+    "ranges": {
+      "ss459-example-01": [
+        0,
+        30528,
+        "698b78b9ba3197a3d92b88ab82788880795e0728d40a767258bc719a1a42ffc9"
+      ],
+      "ss459-example-02": [
+        30528,
+        29760,
+        "09df5987fd33e279d8827d695c378a5f44c290fb5dce76d799bf06b2f498b924"
+      ],
+      "ss459-q01:prompt": [
+        60288,
+        17664,
+        "3185c6232faab876b261befba702d06848176ef1c5a7f990f199f35766f24cea"
+      ],
+      "ss459-q01:answer": [
+        77952,
+        21120,
+        "f3f982c32d806f41a46ecc7797a4e0c57305aa828e5bfcd1ac519d8c5d5316fe"
+      ],
+      "ss459-q02:prompt": [
+        99072,
+        25536,
+        "f891e6fdcc01b11d47398903a41ae4638e9f3db1fd2149c1a37acb314b9eee9a"
+      ],
+      "ss459-q02:answer": [
+        124608,
+        28224,
+        "ef277067dae260d928fd19981d1d8676ea28f9bf08f2bf0c41208cabc4eae7fa"
+      ],
+      "ss459-q03:prompt": [
+        152832,
+        23232,
+        "a0251bb3efd6553c55a56b48a1b73e722c1dbff84cc4bada2a573e4517669655"
+      ],
+      "ss459-q03:answer": [
+        176064,
+        21696,
+        "3c05c063e1a2207c1c1dbdfcc2fbdb8a198b8c2374ed5172ad80a615bed9f63d"
+      ],
+      "ss459-q04:prompt": [
+        197760,
+        17472,
+        "c1c4565456443e795943b187cb7f2e567dfe1574455dc7a90f18edd9fb2bb112"
+      ],
+      "ss459-q04:answer": [
+        215232,
+        21312,
+        "e238b4a0e23922f8082ebf33872be43ae0bdda16c9e90d4d45668c2992506a25"
+      ],
+      "ss459-q05:prompt": [
+        236544,
+        18048,
+        "3e057c1cdf5cff099cf0b280d2eb9b660ff062ce7e6bc711fee766addfe302d4"
+      ],
+      "ss459-q05:answer": [
+        254592,
+        22080,
+        "ea31c12eed69a7df1c3cf56fb0a31ed43fc0d4c1b72b2a0b08d3b512a8ba5d13"
+      ],
+      "ss459-q06:prompt": [
+        276672,
+        24192,
+        "1facf6735340d09855fd30304427ce0baf54405e3bfabe89ede6e8d43221c10a"
+      ],
+      "ss459-q06:answer": [
+        300864,
+        23616,
+        "23ed44ea7abbd5070a9b88a24444f3bd8eaf71f9f5888e33737548a4166a0ab1"
+      ],
+      "ss459-q07:prompt": [
+        324480,
+        20928,
+        "9799c92d25961f34c196cf33c759b4b2959e432f39d939eb9fda2ae6b87d6589"
+      ],
+      "ss459-q07:answer": [
+        345408,
+        23616,
+        "f154eefcbffa58400d50e198d14713bd8000620638d200978a48e2e7171f83ce"
+      ],
+      "ss459-q08:prompt": [
+        369024,
+        17856,
+        "8bc790d9fa9f83bed3dfcffec04d29d70d91609eef970ae5cc42aacbe03ebdbd"
+      ],
+      "ss459-q08:answer": [
+        386880,
+        19392,
+        "2baf06588748194621fc1fe6085191474d8e088b94a440edce74d63d8304b9e5"
+      ],
+      "ss459-q09:prompt": [
+        406272,
+        19200,
+        "5f8f57a52fcff1499645308e3450b90aed75c9104d496544d357f4c14b8a2091"
+      ],
+      "ss459-q09:answer": [
+        425472,
+        22848,
+        "fa3761404e41e1da4423a8130e9a7b48c422ee5e88f20369d79a65096ce3777c"
+      ],
+      "ss459-q10:prompt": [
+        448320,
+        27456,
+        "22586532523f71f82ca1ecc919a98f2004516ca5db658b5207beac39cd029e48"
+      ],
+      "ss459-q10:answer": [
+        475776,
+        28800,
+        "6829a39ec6542c785d30ae55dad5b7310e8cd94a034e799385da352aacfb13d1"
+      ],
+      "ss459-q11:prompt": [
+        504576,
+        22848,
+        "4e80beada9214eb748c5bdc993eb3c236a8a005e0274443c57ca74565f7394f3"
+      ],
+      "ss459-q11:answer": [
+        527424,
+        27456,
+        "01a7139243bc1e1b990d6c5f6aa2d66b37c4099819af4590ce2a2db942a85b0a"
+      ],
+      "ss459-q12:prompt": [
+        554880,
+        22080,
+        "863b8f41eab33b0453e031ec8d0cea72f9926e200607164be2129158a72bb30a"
+      ],
+      "ss459-q12:answer": [
+        576960,
+        24768,
+        "86a00ffc14e2c4625dffe3a4523fb524515de0eecd19ffd329b2c7df08cb50aa"
+      ],
+      "ss459-q13:prompt": [
+        601728,
+        29568,
+        "14a7a784c963d49f87f3b1d07e5fde9411e99e769cb724426f1e65ca1ae29856"
+      ],
+      "ss459-q13:answer": [
+        631296,
+        27456,
+        "aae99b48bfc5715581eb0dab29814d6d4026966ce6e736d4050d8bb5deb32989"
+      ],
+      "ss459-q14:prompt": [
+        658752,
+        24384,
+        "3072c97aaf1cb93f8eb8d232bb4bbbf7a4f55d0eb195725a9f1cecf41d4e92e0"
+      ],
+      "ss459-q14:answer": [
+        683136,
+        28992,
+        "db3d8317101b0f3a004432c870d2c80ba8981b42f8c2a065cba6584f4e35e1e9"
+      ],
+      "ss459-q15:prompt": [
+        712128,
+        20736,
+        "8a457e5a9275b3871fd784eac3987585c0db7d3286088ef818a1a0929acc5797"
+      ],
+      "ss459-q15:answer": [
+        732864,
+        22848,
+        "8a481cb1e921db659d88f988ba5adb3be0c1767aae9b1a4cdc7c76cb7482030b"
+      ],
+      "ss459-q16:prompt": [
+        755712,
+        25728,
+        "3e36aa2362bd1ce990b73fbba800b257578b3a594b528ff18a883fc191144de2"
+      ],
+      "ss459-q16:answer": [
+        781440,
+        24768,
+        "a94fcf1ae4910d79bf974787e56c2d4ac133992cb59c7d35c829c63a3bdc3089"
+      ],
+      "ss459-q17:prompt": [
+        806208,
+        29376,
+        "39f52d76271ee5605349886165508f2e15deb29ee875aea9c7b55b283884f53a"
+      ],
+      "ss459-q17:answer": [
+        835584,
+        32256,
+        "f95edfa095c259e584e7f5973a58282c9f69e0d79abdd1df5a33ddec4ff6d0bf"
+      ],
+      "ss459-q18:prompt": [
+        867840,
+        21696,
+        "4194ef9bb6e3de2e02675be0d570728f3e8d6a2012c5409b5cf28fb4b87169f3"
+      ],
+      "ss459-q18:answer": [
+        889536,
+        25536,
+        "a82ff8a6f8b45a68e4d9554311cf6a01d3216ffe46a84bf5b7c8167f13beee4f"
+      ],
+      "ss459-q19:prompt": [
+        915072,
+        26112,
+        "ccb093fce9bb23874a2664c180cc609a73c93901dd2ece328073bad16aca50f9"
+      ],
+      "ss459-q19:answer": [
+        941184,
+        24768,
+        "67bc7b59ba95f64cfa9ebe9a49c5a45aa622e929cedc0691fd78356288505b6d"
+      ],
+      "ss459-q20:prompt": [
+        965952,
+        23040,
+        "6b6db14ae1230f8cf2bce767d8506301041a70d33f40593de64f32e88d49975f"
+      ],
+      "ss459-q20:answer": [
+        988992,
+        26688,
+        "beb6a5a747b8d7a6ae4134fd54b86249e74c9711e54e0a21dd030ff01f439d55"
+      ],
+      "ss459-q21:prompt": [
+        1015680,
+        23424,
+        "b21220d4a5898b3d2e38a9a25a8b24f84e5c294bfaf4294b5518dfb5ca8e6b7d"
+      ],
+      "ss459-q21:answer": [
+        1039104,
+        27072,
+        "fe78bd2b7d8eaa975be2abaac2e24b884f2ba7cf97d6db03607711573699dbc1"
+      ],
+      "ss459-q22:prompt": [
+        1066176,
+        33984,
+        "3c6e9e7cce73b16b693f9b86816d7a8b988d24e57127ce15aa67c7424ce43d81"
+      ],
+      "ss459-q22:answer": [
+        1100160,
+        31104,
+        "d934ea21ed2804330e6221f35a9c1742a87d66cb74fde56f8f6cef38a1ccfba0"
+      ],
+      "ss459-q23:prompt": [
+        1131264,
+        29376,
+        "ab4912c103c5d1150074033cc5b746f0ffa6448011e0a36cc171a4e426140d7c"
+      ],
+      "ss459-q23:answer": [
+        1160640,
+        34368,
+        "26c8159ff33db2a290ae43b36bcca96e055bbca933b138066f5bcdd504ca7ba8"
+      ],
+      "ss459-q24:prompt": [
+        1195008,
+        30912,
+        "c09a9eaa4e0a88a58779fd7948637639db29817fdf4fec7f557e11cea6ec4e34"
+      ],
+      "ss459-q24:answer": [
+        1225920,
+        29760,
+        "82d3aeb7260c26c864a126b70f573c849d720ce5985a8774961b0faf7eca3c2a"
+      ],
+      "ss459-q25:prompt": [
+        1255680,
+        28800,
+        "337faf3d2f5d84c272dc2e34051d1765f1f5cd11a084d1259d156dee99b2a5e0"
+      ],
+      "ss459-q25:answer": [
+        1284480,
+        31872,
+        "0f86c170428e6cdd6a915f47446243fbae845df25dec3fc8af01b58189b8983e"
+      ],
+      "ss459-q26:prompt": [
+        1316352,
+        29184,
+        "b1187d6dc7219f45b4ed4043d8c0b794762f1008695095be7eab4c5c39a7e5f6"
+      ],
+      "ss459-q26:answer": [
+        1345536,
+        30720,
+        "2bc0bda68b451ddac0f4b6f8d0c5c502898686b648669ba8297df3acd3075058"
+      ],
+      "ss459-q27:prompt": [
+        1376256,
+        28800,
+        "7391887460b464db022781c19cd843e96189fa9da3dc9877af4a4da790719889"
+      ],
+      "ss459-q27:answer": [
+        1405056,
+        30912,
+        "4d0c9c41fdccbc79bc1719b8d4db82c8f40d685288c4304a913dfc301a0b791d"
+      ],
+      "ss459-q28:prompt": [
+        1435968,
+        27456,
+        "a4046f07945e78e092acd25950ceaffecf916bf648a92c7b38a1b6f1bbdea650"
+      ],
+      "ss459-q28:answer": [
+        1463424,
+        29760,
+        "3e47ae3683ff0db3fabaa7a85095e2c97ffac779727dcd0bfb443780be6210c9"
+      ],
+      "ss459-q29:prompt": [
+        1493184,
+        23616,
+        "025caa8ef9a45bd0b55518f24b423c5ae85c3576d337160910505ec689816013"
+      ],
+      "ss459-q29:answer": [
+        1516800,
+        26304,
+        "eb86fbf1d8444313c98bdd0084a69cfd9d4afc5415700e754d078225f117ebb1"
+      ],
+      "ss459-q30:prompt": [
+        1543104,
+        27456,
+        "750fcfdd3e316c44b364c7b3d0bd0a565cfa7d8d1010c800a2e08ab449565fb8"
+      ],
+      "ss459-q30:answer": [
+        1570560,
+        32256,
+        "866586e6613ad64bfa6facdc7df3247b3fcbb9f2e929dd1baaf4871fcedd00d6"
+      ],
+      "ss459-q31:prompt": [
+        1602816,
+        26688,
+        "44b5948488ee2f734f3e652903f37fe34ad7216883de9bbb5971f0fc57a3b4c5"
+      ],
+      "ss459-q31:answer": [
+        1629504,
+        32640,
+        "f94d834d5c1ded36c668661e1d34809fe2ca5a148dcdfedfd2bb20199ad5ff94"
+      ],
+      "ss459-q32:prompt": [
+        1662144,
+        29760,
+        "75137b0551743ecdbdf11fa7cd3a405d409047276a640862540905084965e71b"
+      ],
+      "ss459-q32:answer": [
+        1691904,
+        34944,
+        "92136e6fd1423d7d47e09412633da3acf95f7623d43c701cf1ac5ddd635312df"
+      ],
+      "ss459-q33:prompt": [
+        1726848,
+        36288,
+        "1aae6e60d1083817d85989ce222ae15d37a874b33003d5ecf4c74bbf4c85335f"
+      ],
+      "ss459-q33:answer": [
+        1763136,
+        31296,
+        "806a8be26475beda3a34cc404a7fb614e8c9ea2018aa9a6fcd71309f5d5adb2f"
+      ],
+      "ss459-q34:prompt": [
+        1794432,
+        34368,
+        "e725ba8aa524a69d8b3fe9de4aa31b67b897fd0f8891d6fb4d833051177aaa39"
+      ],
+      "ss459-q34:answer": [
+        1828800,
+        29952,
+        "76de1f8783d3713b7cc6578a143ffd77ba12ba866a66e0fb0b0f1c5e7f166750"
+      ],
+      "ss459-q35:prompt": [
+        1858752,
+        26880,
+        "ea72624e022fb3a6a8a54531e549a4f0c3a9e43c34e1831eb68c4ef84e2dc0d0"
+      ],
+      "ss459-q35:answer": [
+        1885632,
+        30528,
+        "0a7bb41851cd57253c8ec3da056ce8188d7543861ff7f7106f2bef2188ce953b"
+      ],
+      "ss459-q36:prompt": [
+        1916160,
+        31104,
+        "356f49b88786180b6b8ff0f4fdb3911854369ef3a40175ac45cbc6b50106260c"
+      ],
+      "ss459-q36:answer": [
+        1947264,
+        34752,
+        "66141fb40e549c27034dfb1fd0b0da812fb62631c2402dc25e09b2dd6747e3eb"
+      ],
+      "ss459-q37:prompt": [
+        1982016,
+        32448,
+        "778e5d27c234030011eb3512240b6491aaeaacd14da5f00114aa6e8a5bd0931c"
+      ],
+      "ss459-q37:answer": [
+        2014464,
+        34368,
+        "2b0e0762f7909344e7422956bc801c248b00d20f2b45f69256f83586573613ca"
+      ],
+      "ss459-q38:prompt": [
+        2048832,
+        26112,
+        "2fd70a4e9ee7ff6572723092ea8654ff74cde36771f34eda8e416ec97934c08b"
+      ],
+      "ss459-q38:answer": [
+        2074944,
+        31296,
+        "0f1c1f624f34eb691e268d24c22fc1808b39474c0b726b0871e037ff36baa1ff"
+      ],
+      "ss459-q39:prompt": [
+        2106240,
+        37056,
+        "f13ee2311da82ebf9fa5a95bb19e1d540c862aa3fe7a8a1077c885aa38d89877"
+      ],
+      "ss459-q39:answer": [
+        2143296,
+        38016,
+        "d9283cec6c0775d5f65ea9174b991a57f454e6c47b239895a3801cc2d69051f3"
+      ],
+      "ss459-q40:prompt": [
+        2181312,
+        35520,
+        "615a6bd05c5dc2324eef4820655cc929eb9bc431778fc4be3d0a7914c6690414"
+      ],
+      "ss459-q40:answer": [
+        2216832,
+        33216,
+        "311c191400d1b56116a24318a3b5ebe0910eb1cf1492acabd8427623f983f717"
+      ],
+      "ss459-q41:prompt": [
+        2250048,
+        31104,
+        "9de97a64dc5e3a670cf7a5dbe6581df3163f9709e649181463584dfb0045e91d"
+      ],
+      "ss459-q41:answer": [
+        2281152,
+        34944,
+        "7e1f4ce7878e2e0c0f3daf2e447b31497f115e5baf997c272f54eb60a71fc102"
+      ],
+      "ss459-q42:prompt": [
+        2316096,
+        36288,
+        "0bfa354836f9dfefe9f80dbc7432c9899170601c6e77421e768bca3ffd5bb3e9"
+      ],
+      "ss459-q42:answer": [
+        2352384,
+        38784,
+        "52d6bea6f6653236723f7bec94cfc20e10f39a281af73f8c76565ef076833a60"
+      ],
+      "ss459-q43:prompt": [
+        2391168,
+        30720,
+        "419c9b0e6deec31050166aa98e0bcbf7eb49ed49c358a5377164e6f2da3e22ee"
+      ],
+      "ss459-q43:answer": [
+        2421888,
+        36672,
+        "9ca6d642004b2d395421fe1ee18e1d9b0fcc791be831ee1c7c8da18715478bd4"
+      ],
+      "ss459-q44:prompt": [
+        2458560,
+        36672,
+        "0f3758e90662e5ac08bb15e48d4f3a944e3a92784059dbb33e1785fbb563266a"
+      ],
+      "ss459-q44:answer": [
+        2495232,
+        36096,
+        "f9999d265fafff3eb7c3f6528be8ece264cf006227947e1783009c8fbcc500b0"
+      ],
+      "ss459-q45:prompt": [
+        2531328,
+        42240,
+        "7f3d666b2d391c6e9a75afce513ce3b67625d2b9cab31c04d81f7db7722a4ff3"
+      ],
+      "ss459-q45:answer": [
+        2573568,
+        38592,
+        "bce74affe6edd5fbf515ac0ebb652bff1300d31c3d53c5eb88e8996a99a959f8"
+      ],
+      "ss459-q46:prompt": [
+        2612160,
+        34368,
+        "723d3f92934b6d2956bf7c2e4485c578b7a9ec87b01e2fdee20431a8ebac7bcd"
+      ],
+      "ss459-q46:answer": [
+        2646528,
+        37632,
+        "2b3d8d683fad52cb66639e4bae75fa7c9633a8d68a79c914d30b4b5ebbf2b4ca"
+      ],
+      "ss459-q47:prompt": [
+        2684160,
+        33408,
+        "b879cd96f7cb0f50ed90472170102671e31b0538a44bdf244de077162cff0192"
+      ],
+      "ss459-q47:answer": [
+        2717568,
+        36864,
+        "756b0902757ef953fa9de6ec1602a5ffa97299a705fcc5711f89b8bdc202d516"
+      ],
+      "ss459-q48:prompt": [
+        2754432,
+        37440,
+        "6258860af00149f364b82c733bc1e32ceefdc5045eac6c34362d589229d8bf8e"
+      ],
+      "ss459-q48:answer": [
+        2791872,
+        41088,
+        "673a8cd5b830b9fea0f5a7e1c49df8ba245b8c0b99a6adb3656499dc305a9190"
+      ],
+      "ss459-q49:prompt": [
+        2832960,
+        42240,
+        "90b810be0bcec1c2edf826f20e261961e4c8af2d3411ab3574f069a0b72a69dc"
+      ],
+      "ss459-q49:answer": [
+        2875200,
+        43008,
+        "03f64094b5111e3378feaa05f24595ae7ebfacdf869fba01e1d4f72ac8ef278c"
+      ],
+      "ss459-q50:prompt": [
+        2918208,
+        36672,
+        "291eaa507fc5a8384459e65b2c956e18c840c7d5f8d5506b2e30e8ad8912529b"
+      ],
+      "ss459-q50:answer": [
+        2954880,
+        44160,
+        "020bab306499a23f3dd97007c6f0628e667fa0c38d6bfb45ed67bf7a3c45a7a8"
+      ]
+    }
+  }
+}

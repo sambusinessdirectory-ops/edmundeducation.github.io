@@ -1,0 +1,1737 @@
+{
+  "id": "ss478",
+  "order": 478,
+  "slug": "or-so-i-had-been-told",
+  "title": "「or so I had been told」交代早前聽來的消息",
+  "titleZh": "「or so I had been told」交代早前聽來的消息",
+  "titleEn": "Looking back on a report with “or so I had been told”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss478-formula-01",
+      "formula": "Main clause — or so I had been told.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss478-example-01",
+      "en": "The building was completely safe — or so I had been told.",
+      "zh": "大廈十分安全，至少之前有人是這樣告訴我的。",
+      "highlight": "The building was completely safe — or so I had been told."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss478-benefit-01",
+      "zh": "第一句先說大廈十分安全，破折號後才交代消息來自別人。讀者便知道敘述者未必能親自證實這個說法。",
+      "en": "The claim about the building’s safety comes first. The dash delays the source of the claim and lets readers see that the narrator may be unable to confirm it personally.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss478-benefit-02",
+      "zh": "假如你出發前聽人說旅館收費包括早餐，回憶抵埗時的情況時，可用「had been told」交代消息早已收到，不用再加 earlier。",
+      "en": "Suppose you heard before a trip that breakfast was included. When describing your arrival, “had been told” shows you received the information earlier. You can leave out “earlier”.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss478-benefit-03",
+      "zh": "若提供消息的人並非重點，可用被動式讓讀者專注於消息本身。例如「Breakfast was included — or so I had been told.」先交代旅客關心的收費安排，毋須說明由誰提供消息。",
+      "en": "When the informant’s identity matters little, the passive keeps attention on the message. “Breakfast was included — or so I had been told” puts the price arrangement first without having to name the person who told you.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss478-rule-01",
+      "zh": "把別人告訴你的內容寫成完整主句，然後加破折號和「or so I had been told」。這裏 so 代替整個消息，不用在 told 後再把內容寫一次。",
+      "en": "State the message in a full main clause. Add a dash and “or so I had been told”. “So” stands for the whole message, so nothing needs to be repeated after “told”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss478-rule-02",
+      "zh": "原句若是「Someone had told me that …」，把 me 改成作主語的 I。被動式用「had + been + told」。原句沒有指明是誰提供消息，不用加「by someone」。",
+      "en": "For “Someone had told me that …”, make the object “me” the subject “I”. Form the passive with “had + been + told”. The informant is unidentified, so omit “by someone”.",
+      "examples": [
+        "Someone had told me the tram ran all night.",
+        "The tram ran all night — or so I had been told."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss478-rule-03",
+      "zh": "以故事中的某一刻為起點，接收消息的時間更早，所以用過去完成式。若題目把那一刻寫成「when I arrived」等字眼，把它放在主句，別把它當成收到消息的時間。",
+      "en": "Look back from a point in the story. The report came before that point, hence the past perfect. Keep a story time such as “when I arrived” in the main clause when it describes the scene, not the report.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss478-rule-04",
+      "zh": "主句保留消息原有的時態和語態。「had closed」表示當時已經關閉，「would close」表示當時預計稍後關閉。兩者都可配合同一個句末補充語。",
+      "en": "Retain the tense and voice of the report. “Had closed” means the closure was already complete. “Would close” places it ahead at that point. Both take the same ending.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss478-rule-05",
+      "zh": "題目若用「according to what I had heard」或「the information I had been given」，先分辨消息內容。練習中的消息都由別人告知，表示早前聽來的引語可由句末補充語代替。",
+      "en": "With “according to what I had heard” or “the information I had been given”, identify the message. In these items the information came from other people. Replace the reference to that earlier report with the ending.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss478-rule-06",
+      "zh": "留意「or so it seemed」根據表面跡象，「or so I thought」是自己的想法。本課回顧別人提供的資料，語氣有所保留，毋須加上消息是錯的這個結論。",
+      "en": "“Or so it seemed” relies on appearances. “Or so I thought” gives a personal impression. This ending distances you from a report without declaring it false.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss478-rule-07",
+      "zh": "要直接報道某次談話，可用「I was told that」。若從現在出發，概括至今聽到的消息，可用「From what I have heard」。這兩種寫法都沒有本課先敘事後補充的停頓。",
+      "en": "Use “I was told that” for a past report or “From what I have heard” for information available up to now. Neither gives the delayed qualification used here.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "想像你正在回顧一段經歷。把每題早前聽來的說法寫成一句，先給消息內容，末尾用「— or so I had been told」表示保留。",
+      "保留消息中的時態、否定詞、時間和地點。問答題要補回完整句子。表示消息來自別人的字眼由句末補充語代替。",
+      "本課假設這些消息都是別人直接告訴你的。保留消息中原本放在開首的時間。若消息包含 when、if、unless 或「as long as」引出的從句，本課把該從句放在句首。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Imagine looking back on an experience. Rewrite each earlier report as one sentence, stating the message first and adding “— or so I had been told” to express a reservation.",
+      "Retain the tenses, negatives, times and places in the message. Expand replies into full statements. Replace the reference to the source with the closing phrase.",
+      "Assume that the reports here were made directly to you. Keep a time phrase that opens the message in first position. For a clause introduced by “when”, “if”, “unless” or “as long as”, put that clause first in this exercise.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss478-q01",
+      "number": 1,
+      "prompt": "Someone had told me the door was open.",
+      "promptZh": "之前有人告訴我門是開着的。",
+      "starter": "The",
+      "answer": "The door was open — or so I had been told.",
+      "answerZh": "門是開着的，至少之前有人是這樣告訴我的。",
+      "highlight": "The door was open — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q02",
+      "number": 2,
+      "prompt": "I had been told it was free.",
+      "promptZh": "之前有人告訴我這是免費的。",
+      "starter": "It",
+      "answer": "It was free — or so I had been told.",
+      "answerZh": "這是免費的，至少我之前聽到的說法是這樣。",
+      "highlight": "It was free — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q03",
+      "number": 3,
+      "prompt": "Ben was away. That was what someone had told me.",
+      "promptZh": "阿賓外出了。之前有人這樣告訴我。",
+      "starter": "Ben",
+      "answer": "Ben was away — or so I had been told.",
+      "answerZh": "阿賓外出了，至少之前有人是這樣告訴我的。",
+      "highlight": "Ben was away — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q04",
+      "number": 4,
+      "prompt": "I had heard from others that lunch was ready.",
+      "promptZh": "我早前聽人說午餐準備好了。",
+      "starter": "Lunch",
+      "answer": "Lunch was ready — or so I had been told.",
+      "answerZh": "午餐準備好了，至少我之前聽到的說法是這樣。",
+      "highlight": "Lunch was ready — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q05",
+      "number": 5,
+      "prompt": "People had told me the boys were twins.",
+      "promptZh": "之前有人告訴我那兩個男孩子是雙胞胎。",
+      "starter": "The",
+      "answer": "The boys were twins — or so I had been told.",
+      "answerZh": "那兩個男孩子是雙胞胎，至少之前有人是這樣告訴我的。",
+      "highlight": "The boys were twins — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q06",
+      "number": 6,
+      "prompt": "The information I had been given was that the lake was deep.",
+      "promptZh": "我之前收到的資料是湖水很深。",
+      "starter": "The",
+      "answer": "The lake was deep — or so I had been told.",
+      "answerZh": "湖水很深，至少之前有人是這樣告訴我的。",
+      "highlight": "The lake was deep — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q07",
+      "number": 7,
+      "prompt": "I had been informed that everyone knew.",
+      "promptZh": "我早前獲告知大家都知道。",
+      "starter": "Everyone",
+      "answer": "Everyone knew — or so I had been told.",
+      "answerZh": "大家都知道，至少之前有人是這樣告訴我的。",
+      "highlight": "Everyone knew — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q08",
+      "number": 8,
+      "prompt": "Both seats were taken. I had been told that.",
+      "promptZh": "兩個座位都有人坐。之前有人這樣告訴我。",
+      "starter": "Both",
+      "answer": "Both seats were taken — or so I had been told.",
+      "answerZh": "兩個座位都有人坐，至少我之前聽到的說法是這樣。",
+      "highlight": "Both seats were taken — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q09",
+      "number": 9,
+      "prompt": "According to what I had heard, the dog was gentle.",
+      "promptZh": "據我早前聽人說，那隻狗很溫馴。",
+      "starter": "The",
+      "answer": "The dog was gentle — or so I had been told.",
+      "answerZh": "那隻狗很溫馴，至少我之前聽到的說法是這樣。",
+      "highlight": "The dog was gentle — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q10",
+      "number": 10,
+      "prompt": "Someone had told me that she would come.",
+      "promptZh": "之前有人告訴我她會來。",
+      "starter": "She",
+      "answer": "She would come — or so I had been told.",
+      "answerZh": "她會來，至少之前有人是這樣告訴我的。",
+      "highlight": "She would come — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q11",
+      "number": 11,
+      "prompt": "I had been told that no one needed a ticket.",
+      "promptZh": "我早前獲告知，沒有人需要門票。",
+      "starter": "No",
+      "answer": "No one needed a ticket — or so I had been told.",
+      "answerZh": "任何人都不用門票，至少之前有人是這樣告訴我的。",
+      "highlight": "No one needed a ticket — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q12",
+      "number": 12,
+      "prompt": "Where had I been told the key was? Upstairs.",
+      "promptZh": "之前有人告訴我鎖匙在哪裏？樓上。",
+      "starter": "The",
+      "answer": "The key was upstairs — or so I had been told.",
+      "answerZh": "鎖匙在樓上，至少之前有人是這樣告訴我的。",
+      "highlight": "The key was upstairs — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss478-q13",
+      "number": 13,
+      "prompt": "Both shops closed at six. That was the information I had been given.",
+      "promptZh": "兩間店都在六時關門。這是我早前獲得的資料。",
+      "starter": "Both",
+      "answer": "Both shops closed at six — or so I had been told.",
+      "answerZh": "兩間店都在六時關門，至少我之前聽到的說法是這樣。",
+      "highlight": "Both shops closed at six — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q14",
+      "number": 14,
+      "prompt": "Someone had informed me that the match had been cancelled.",
+      "promptZh": "之前有人通知我比賽已取消。",
+      "starter": "The",
+      "answer": "The match had been cancelled — or so I had been told.",
+      "answerZh": "比賽已取消，至少之前有人是這樣告訴我的。",
+      "highlight": "The match had been cancelled — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q15",
+      "number": 15,
+      "prompt": "I had heard from people that a bus ran every hour.",
+      "promptZh": "早前有人告訴我每小時有一班巴士。",
+      "starter": "A",
+      "answer": "A bus ran every hour — or so I had been told.",
+      "answerZh": "每小時有一班巴士，至少我之前聽到的說法是這樣。",
+      "highlight": "A bus ran every hour — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q16",
+      "number": 16,
+      "prompt": "According to what I had been told, my room faced the sea.",
+      "promptZh": "據別人早前所說，我的房間面向大海。",
+      "starter": "My",
+      "answer": "My room faced the sea — or so I had been told.",
+      "answerZh": "我的房間面向大海，至少之前有人是這樣告訴我的。",
+      "highlight": "My room faced the sea — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q17",
+      "number": 17,
+      "prompt": "The message I had received was that we could leave early.",
+      "promptZh": "我早前收到的消息是我們可以早走。",
+      "starter": "We",
+      "answer": "We could leave early — or so I had been told.",
+      "answerZh": "我們可以早走，至少之前有人是這樣告訴我的。",
+      "highlight": "We could leave early — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q18",
+      "number": 18,
+      "prompt": "I had been told there was a lift.",
+      "promptZh": "我之前獲告知那裏有升降機。",
+      "starter": "There",
+      "answer": "There was a lift — or so I had been told.",
+      "answerZh": "那裏有升降機，至少之前有人是這樣告訴我的。",
+      "highlight": "There was a lift — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q19",
+      "number": 19,
+      "prompt": "I had heard from others that by then the bridge had reopened.",
+      "promptZh": "我之前聽人說到那時大橋已重開。",
+      "starter": "By",
+      "answer": "By then, the bridge had reopened — or so I had been told.",
+      "answerZh": "到那時大橋已重開，至少之前有人是這樣告訴我的。",
+      "highlight": "By then, the bridge had reopened — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q20",
+      "number": 20,
+      "prompt": "Someone had told me he could not read music.",
+      "promptZh": "之前有人告訴我他不懂看樂譜。",
+      "starter": "He",
+      "answer": "He could not read music — or so I had been told.",
+      "answerZh": "他不懂看樂譜，至少我之前聽到的說法是這樣。",
+      "highlight": "He could not read music — or so I had been told.",
+      "acceptedAnswers": [
+        "He couldn't read music — or so I had been told."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q21",
+      "number": 21,
+      "prompt": "How long had I been told the course lasted? Six weeks.",
+      "promptZh": "之前有人告訴我課程為期多久？六星期。",
+      "starter": "The",
+      "answer": "The course lasted six weeks — or so I had been told.",
+      "answerZh": "課程為期六星期，至少之前有人是這樣告訴我的。",
+      "highlight": "The course lasted six weeks — or so I had been told.",
+      "acceptedAnswers": [
+        "The course lasted for six weeks — or so I had been told."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q22",
+      "number": 22,
+      "prompt": "Our food was on its way. That was what I had heard from others.",
+      "promptZh": "我們點的食物已在送來途中。這是我之前聽人說的。",
+      "starter": "Our",
+      "answer": "Our food was on its way — or so I had been told.",
+      "answerZh": "我們點的食物已在送來途中，至少之前有人是這樣告訴我的。",
+      "highlight": "Our food was on its way — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q23",
+      "number": 23,
+      "prompt": "I had been informed that all the library books had been returned.",
+      "promptZh": "我早前獲告知，所有從圖書館借來的書都已歸還。",
+      "starter": "All",
+      "answer": "All the library books had been returned — or so I had been told.",
+      "answerZh": "所有從圖書館借來的書都已歸還，至少之前有人是這樣告訴我的。",
+      "highlight": "All the library books had been returned — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q24",
+      "number": 24,
+      "prompt": "From what people had told me, the road ended at the village.",
+      "promptZh": "據人們早前所說，這條路的盡頭就是村落。",
+      "starter": "The",
+      "answer": "The road ended at the village — or so I had been told.",
+      "answerZh": "這條路的盡頭就是村落，至少我之前聽到的說法是這樣。",
+      "highlight": "The road ended at the village — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q25",
+      "number": 25,
+      "prompt": "Someone had said to me that two friends would meet me there.",
+      "promptZh": "之前有人對我說，兩位朋友會在那裏接我。",
+      "starter": "Two",
+      "answer": "Two friends would meet me there — or so I had been told.",
+      "answerZh": "有兩位朋友會在那裏接我，至少之前有人是這樣告訴我的。",
+      "highlight": "Two friends would meet me there — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss478-q26",
+      "number": 26,
+      "prompt": "The fee did not include delivery. That was the message I had received.",
+      "promptZh": "費用不包括送貨。這是我早前收到的消息。",
+      "starter": "The",
+      "answer": "The fee did not include delivery — or so I had been told.",
+      "answerZh": "費用不包括送貨，至少之前有人是這樣告訴我的。",
+      "highlight": "The fee did not include delivery — or so I had been told.",
+      "acceptedAnswers": [
+        "The fee didn't include delivery — or so I had been told."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q27",
+      "number": 27,
+      "prompt": "I had been told that on Sundays children got in free.",
+      "promptZh": "我之前獲告知兒童逢星期日可免費入場。",
+      "starter": "On",
+      "answer": "On Sundays, children got in free — or so I had been told.",
+      "answerZh": "逢星期日，兒童可免費入場，至少我之前聽到的說法是這樣。",
+      "highlight": "On Sundays, children got in free — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q28",
+      "number": 28,
+      "prompt": "I had received word that my mother’s brother had moved to Macau.",
+      "promptZh": "我早前收到消息，舅父已搬到澳門。",
+      "starter": "My",
+      "answer": "My mother’s brother had moved to Macau — or so I had been told.",
+      "answerZh": "舅父已搬到澳門，至少我之前聽到的說法是這樣。",
+      "highlight": "My mother’s brother had moved to Macau — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q29",
+      "number": 29,
+      "prompt": "Someone had told me we would play the match indoors if it rained.",
+      "promptZh": "之前有人告訴我，如果下雨，我們會在室內比賽。",
+      "starter": "If",
+      "answer": "If it rained, we would play the match indoors — or so I had been told.",
+      "answerZh": "如果下雨，我們會在室內比賽，至少之前有人是這樣告訴我的。",
+      "highlight": "If it rained, we would play the match indoors — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q30",
+      "number": 30,
+      "prompt": "I had heard from others that the singer was still in Hong Kong.",
+      "promptZh": "我此前聽人說那位歌手仍在香港。",
+      "starter": "The",
+      "answer": "The singer was still in Hong Kong — or so I had been told.",
+      "answerZh": "那位歌手仍在香港，至少我之前聽到的說法是這樣。",
+      "highlight": "The singer was still in Hong Kong — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q31",
+      "number": 31,
+      "prompt": "I had been told the files had been sent to my office.",
+      "promptZh": "之前有人告訴我文件已送到我的辦公室。",
+      "starter": "The",
+      "answer": "The files had been sent to my office — or so I had been told.",
+      "answerZh": "文件已送到我的辦公室，至少之前有人是這樣告訴我的。",
+      "highlight": "The files had been sent to my office — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q32",
+      "number": 32,
+      "prompt": "What time did the first train leave, according to what I had been told? At half past five.",
+      "promptZh": "之前有人告訴我頭班車何時開出？五時半。",
+      "starter": "The",
+      "answer": "The first train left at half past five — or so I had been told.",
+      "answerZh": "頭班車五時半開出，至少之前有人是這樣告訴我的。",
+      "highlight": "The first train left at half past five — or so I had been told.",
+      "acceptedAnswers": [
+        "The first train left at five thirty — or so I had been told.",
+        "The first train left at 5:30 — or so I had been told."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q33",
+      "number": 33,
+      "prompt": "The message I had been given was that a guide would be waiting when we landed.",
+      "promptZh": "我早前收到的消息是，我們着陸時會有導遊在等候。",
+      "starter": "When",
+      "answer": "When we landed, a guide would be waiting — or so I had been told.",
+      "answerZh": "我們着陸時會有導遊在等候，至少之前有人是這樣告訴我的。",
+      "highlight": "When we landed, a guide would be waiting — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q34",
+      "number": 34,
+      "prompt": "I had been informed that passengers could pay with an Octopus card.",
+      "promptZh": "我之前獲告知乘客可用八達通付款。",
+      "starter": "Passengers",
+      "answer": "Passengers could pay with an Octopus card — or so I had been told.",
+      "answerZh": "乘客可用八達通付款，至少我之前聽到的說法是這樣。",
+      "highlight": "Passengers could pay with an Octopus card — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q35",
+      "number": 35,
+      "prompt": "According to the information I had received, no buses ran after midnight in winter.",
+      "promptZh": "據我早前收到的資料，冬天午夜後沒有巴士行駛。",
+      "starter": "No",
+      "answer": "No buses ran after midnight in winter — or so I had been told.",
+      "answerZh": "冬天午夜後沒有巴士行駛，至少之前有人是這樣告訴我的。",
+      "highlight": "No buses ran after midnight in winter — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q36",
+      "number": 36,
+      "prompt": "Each student would get a speaking part. That was what people had said to me.",
+      "promptZh": "每名學生都會獲分配有對白的角色。人們早前是這樣對我說的。",
+      "starter": "Each",
+      "answer": "Each student would get a speaking part — or so I had been told.",
+      "answerZh": "每名學生都會獲分配有對白的角色，至少之前有人是這樣告訴我的。",
+      "highlight": "Each student would get a speaking part — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q37",
+      "number": 37,
+      "prompt": "People had told me that by the end of May the shop would have closed.",
+      "promptZh": "早前有人告訴我，那間店舖最遲會在五月底結業。",
+      "starter": "By",
+      "answer": "By the end of May, the shop would have closed — or so I had been told.",
+      "answerZh": "那間店舖最遲會在五月底結業，至少之前有人是這樣告訴我的。",
+      "highlight": "By the end of May, the shop would have closed — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q38",
+      "number": 38,
+      "prompt": "From what I had heard, a cake had already been ordered for us.",
+      "promptZh": "據我之前聽到的消息，已有人替我們訂了蛋糕。",
+      "starter": "A",
+      "answer": "A cake had already been ordered for us — or so I had been told.",
+      "answerZh": "已有人替我們訂了蛋糕，至少之前有人是這樣告訴我的。",
+      "highlight": "A cake had already been ordered for us — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss478-q39",
+      "number": 39,
+      "prompt": "I had been told the ferry would stay in port unless the rain stopped.",
+      "promptZh": "我早前獲告知除非雨停，否則渡輪會留在港內。",
+      "starter": "Unless",
+      "answer": "Unless the rain stopped, the ferry would stay in port — or so I had been told.",
+      "answerZh": "除非雨停，否則渡輪會留在港內，至少我之前聽到的說法是這樣。",
+      "highlight": "Unless the rain stopped, the ferry would stay in port — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss478-q40",
+      "number": 40,
+      "prompt": "Someone had told me my cousin was working in a hotel near the airport.",
+      "promptZh": "之前有人告訴我，我的表親在機場附近的一間酒店工作。",
+      "starter": "My",
+      "answer": "My cousin was working in a hotel near the airport — or so I had been told.",
+      "answerZh": "我的表親在機場附近的一間酒店工作，至少之前有人是這樣告訴我的。",
+      "highlight": "My cousin was working in a hotel near the airport — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss478-q41",
+      "number": 41,
+      "prompt": "What had I been told visitors had to show at the gate? Their passes.",
+      "promptZh": "之前有人告訴我訪客必須在門口出示甚麼？通行證。",
+      "starter": "Visitors",
+      "answer": "Visitors had to show their passes at the gate — or so I had been told.",
+      "answerZh": "訪客必須在門口出示通行證，至少之前有人是這樣告訴我的。",
+      "highlight": "Visitors had to show their passes at the gate — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss478-q42",
+      "number": 42,
+      "prompt": "According to what people had told me, a narrow footpath led straight to the old fort.",
+      "promptZh": "據人們之前所說，一條狹窄的小徑直通舊炮台。",
+      "starter": "A",
+      "answer": "A narrow footpath led straight to the old fort — or so I had been told.",
+      "answerZh": "一條狹窄的小徑直通舊炮台，至少我之前聽到的說法是這樣。",
+      "highlight": "A narrow footpath led straight to the old fort — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss478-q43",
+      "number": 43,
+      "prompt": "I had been informed that neither key would open the cupboard under the stairs.",
+      "promptZh": "我之前獲告知兩條鎖匙都打不開樓梯下的櫃。",
+      "starter": "Neither",
+      "answer": "Neither key would open the cupboard under the stairs — or so I had been told.",
+      "answerZh": "兩條鎖匙都打不開樓梯下的櫃，至少之前有人是這樣告訴我的。",
+      "highlight": "Neither key would open the cupboard under the stairs — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss478-q44",
+      "number": 44,
+      "prompt": "When I joined the club, the old hall was still in use. That was what I had been told beforehand.",
+      "promptZh": "我加入學會時，舊會堂仍在使用。這是我事前聽人說的。",
+      "starter": "When",
+      "answer": "When I joined the club, the old hall was still in use — or so I had been told.",
+      "answerZh": "我加入學會時，舊會堂仍在使用，至少之前有人是這樣告訴我的。",
+      "highlight": "When I joined the club, the old hall was still in use — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss478-q45",
+      "number": 45,
+      "prompt": "The information given to me earlier was that all the windows had been replaced before we moved in.",
+      "promptZh": "我早前獲得的資料是我們搬入前所有窗戶都已換過。",
+      "starter": "All",
+      "answer": "All the windows had been replaced before we moved in — or so I had been told.",
+      "answerZh": "我們搬入前，所有窗戶都已換過，至少之前有人是這樣告訴我的。",
+      "highlight": "All the windows had been replaced before we moved in — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss478-q46",
+      "number": 46,
+      "prompt": "I had heard from others that we could return the next day if we kept our tickets.",
+      "promptZh": "我早前聽人說，如果保留門票，我們翌日可以再來。",
+      "starter": "If",
+      "answer": "If we kept our tickets, we could return the next day — or so I had been told.",
+      "answerZh": "如果保留門票，我們翌日可以再來，至少之前有人是這樣告訴我的。",
+      "highlight": "If we kept our tickets, we could return the next day — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss478-q47",
+      "number": 47,
+      "prompt": "The rent would stay the same for another year. Someone had given me that information.",
+      "promptZh": "租金會再維持一年不變。之前有人把這個消息告訴我。",
+      "starter": "The",
+      "answer": "The rent would stay the same for another year — or so I had been told.",
+      "answerZh": "租金會再維持一年不變，至少之前有人是這樣告訴我的。",
+      "highlight": "The rent would stay the same for another year — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss478-q48",
+      "number": 48,
+      "prompt": "People had told me that by the time the doors opened, only one seat was left.",
+      "promptZh": "之前有人告訴我，開門時只剩下一個座位。",
+      "starter": "By",
+      "answer": "By the time the doors opened, only one seat was left — or so I had been told.",
+      "answerZh": "開門時，只剩下一個座位，至少之前有人是這樣告訴我的。",
+      "highlight": "By the time the doors opened, only one seat was left — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss478-q49",
+      "number": 49,
+      "prompt": "The message passed on to me earlier was that nobody was allowed to take photos inside the exhibition hall.",
+      "promptZh": "早前有人轉告我，任何人都不准在展覽廳內拍照。",
+      "starter": "Nobody",
+      "answer": "Nobody was allowed to take photos inside the exhibition hall — or so I had been told.",
+      "answerZh": "任何人都不准在展覽廳內拍照，至少之前有人是這樣告訴我的。",
+      "highlight": "Nobody was allowed to take photos inside the exhibition hall — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss478-q50",
+      "number": 50,
+      "prompt": "I had been told that volunteers would be there to help as long as the centre stayed open.",
+      "promptZh": "之前有人告訴我，只要中心繼續開放，就會有義工在場協助。",
+      "starter": "As",
+      "answer": "As long as the centre stayed open, volunteers would be there to help — or so I had been told.",
+      "answerZh": "只要中心繼續開放，就會有義工在場協助，至少我之前聽到的說法是這樣。",
+      "highlight": "As long as the centre stayed open, volunteers would be there to help — or so I had been told.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Main clause — or so I had been told.",
+  "example": "The building was completely safe — or so I had been told.",
+  "exampleZh": "大廈十分安全，至少之前有人是這樣告訴我的。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss478.pdf",
+    "briefPage": 133,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "79e4af21835aad857d39e94a0786be17e8ba5ad1ff5126334973027192701bf6",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss478.a85f709cbe2fb4d98f4c7e8abcfb8b94.bin",
+    "bytes": 3277824,
+    "sha256": "a85f709cbe2fb4d98f4c7e8abcfb8b94acd2474f1bb1103c5f2a4a9bd0ab5ac0",
+    "ranges": {
+      "ss478-example-01": [
+        0,
+        31104,
+        "77c781039087b59b74d3d5aa568097654cf422cfdf22e162834712cc5e25a65e"
+      ],
+      "ss478-q01:prompt": [
+        31104,
+        23616,
+        "34dcb41973595dd41ec9fb612a7484470a043f636afa7025488de0dc839b0a38"
+      ],
+      "ss478-q01:answer": [
+        54720,
+        24960,
+        "e99252b44f4eacd104b07f0d8d652ec8b13f993e66b778a0bc1ca30303fba96b"
+      ],
+      "ss478-q02:prompt": [
+        79680,
+        19392,
+        "58a13ff83f04c8c84db9a4d2b834eb975ff5136f9bdb3d15492e72214ab5944b"
+      ],
+      "ss478-q02:answer": [
+        99072,
+        22080,
+        "9e22df48d074145a352db547aec491a834a378dde53b438b57355b56ed1f5b89"
+      ],
+      "ss478-q03:prompt": [
+        121152,
+        28992,
+        "ec508fc5f86dfb4e0ce8f3d8f7927e375c80baca36f3710c7371bbcea826383a"
+      ],
+      "ss478-q03:answer": [
+        150144,
+        23616,
+        "a2e5127c5dbeff6127bb3126e0d9889a1d7a422100ab27cc329bd590db52de7f"
+      ],
+      "ss478-q04:prompt": [
+        173760,
+        25152,
+        "fceb5d0573cd0243b592e1fe316bdf6c3e3c789eaeaa476b65eaaece2cfeaa6a"
+      ],
+      "ss478-q04:answer": [
+        198912,
+        24384,
+        "dff1bdceafd8eb8a68c10e91863d2d26d153924c3081efa931eb3b6373581d82"
+      ],
+      "ss478-q05:prompt": [
+        223296,
+        24000,
+        "08e9e3e08a1fb1572e0410f822042fc91bfa0e2cb398d8980b51ca16c62003cc"
+      ],
+      "ss478-q05:answer": [
+        247296,
+        25344,
+        "34086f36005470409c012834894ebef0d160d1c875b39efeb107e4dd9ac9039e"
+      ],
+      "ss478-q06:prompt": [
+        272640,
+        32256,
+        "fc23fba6c19e38d80cd365cd7d7fd815c07d8b6cb8cb9a3cd5d81da9346b2101"
+      ],
+      "ss478-q06:answer": [
+        304896,
+        24768,
+        "3880397b51c810c2ed6e24c64ba29370ea9891eabc44414f39898ad121293054"
+      ],
+      "ss478-q07:prompt": [
+        329664,
+        23424,
+        "5e48b0a3133d509568abb9ce252bcd0c0764923b16a0ee764acc04e09b0be3c4"
+      ],
+      "ss478-q07:answer": [
+        353088,
+        23424,
+        "6e287bb4246cea0b392035b1a7bc1ecfda9a72e1281742723886c9a9e7fac3b2"
+      ],
+      "ss478-q08:prompt": [
+        376512,
+        28032,
+        "a00abfee3c5ac2f6ac4cc79c7b4a77cf5b85c87d13c79030e1dd4e50cccf5ebe"
+      ],
+      "ss478-q08:answer": [
+        404544,
+        27264,
+        "8ee3c96e2bcc017af8b4a42603782a4e70d00feaf5cb39a82f01a39e3c4bb0ee"
+      ],
+      "ss478-q09:prompt": [
+        431808,
+        28224,
+        "53b0687d2d3ebb61a477e5132ff622922ba1f0f8c212b4f6b2b800fca7653d78"
+      ],
+      "ss478-q09:answer": [
+        460032,
+        26688,
+        "c5a2d04707bb32184ac6292db91409432c089131948c776532835ed216bb2888"
+      ],
+      "ss478-q10:prompt": [
+        486720,
+        22080,
+        "f304a5f5d4caa05e16e1230c70abd44404f4d39f24db9be70ab6809f74bb29dc"
+      ],
+      "ss478-q10:answer": [
+        508800,
+        22656,
+        "6ec4a8d2450570371df5cd36ca16d4e152c32db8a96f2d3c9b5cd6048bc3aca9"
+      ],
+      "ss478-q11:prompt": [
+        531456,
+        26688,
+        "42b795ad6c1cf2a15bfb53f640ce5c49a19c0d038be7fd533017f61cf19f19b3"
+      ],
+      "ss478-q11:answer": [
+        558144,
+        28992,
+        "8056568a2f9eb559060215aed5a2c71e37dceba9e79871cfaa72a1a3b7f2ece7"
+      ],
+      "ss478-q12:prompt": [
+        587136,
+        27840,
+        "baed39ce0bd821bbadf17dce5fac25951988227e77306f7425d4f508895c6d47"
+      ],
+      "ss478-q12:answer": [
+        614976,
+        25536,
+        "318e99c75624854f26e3d3e3af8a18e594f340515349ea3c921132c0161f59ed"
+      ],
+      "ss478-q13:prompt": [
+        640512,
+        37440,
+        "78592d7a9ee2541611d33bbe8217d5dbc9e06c4b4f1369e0272024b7b58f0dbb"
+      ],
+      "ss478-q13:answer": [
+        677952,
+        28800,
+        "d11943a9878385056e0fecd6dbe72fad795cb298a2c8e901a5ed0b8112e7eae7"
+      ],
+      "ss478-q14:prompt": [
+        706752,
+        28608,
+        "3d16b9941cecfbf151cabd0d3a65ea245b2f48eabf2420c85adc0373d3b3ef79"
+      ],
+      "ss478-q14:answer": [
+        735360,
+        27840,
+        "a593cd13e47175cd5b3a29b7f4e478f69edaaf9943125d31813ad731c9619890"
+      ],
+      "ss478-q15:prompt": [
+        763200,
+        28416,
+        "266dfa28bc53b286dbd588c6b22bb01cf45cb5400984d3c258d775dea4150058"
+      ],
+      "ss478-q15:answer": [
+        791616,
+        27456,
+        "a4974e3458f10be033fc6cb4f7932227df28693576d9c3f2c8cc8b50ed99b7b7"
+      ],
+      "ss478-q16:prompt": [
+        819072,
+        31296,
+        "a2918870bc7d15753f6c7e2a09ebcba4efab9f38905492764cdf1c39a2883b88"
+      ],
+      "ss478-q16:answer": [
+        850368,
+        27072,
+        "170481dcf1ef32473f809a4e12b8293707f98b9541712bc7544a3d3931ab3237"
+      ],
+      "ss478-q17:prompt": [
+        877440,
+        30144,
+        "44fc5d9f498f803d61df0a2030f5b74a693e7290f08dbff6ae326e2a1493d0e0"
+      ],
+      "ss478-q17:answer": [
+        907584,
+        25152,
+        "15cd72e4725cb2fd855311f2cac5f172ea5faa508eeabaf4d346592184f2a873"
+      ],
+      "ss478-q18:prompt": [
+        932736,
+        20928,
+        "3a6bc2f7a1665b4b089d63cd0cf27270de16e36c743cf12ef5fb74677f062d21"
+      ],
+      "ss478-q18:answer": [
+        953664,
+        24576,
+        "4cdbdb68e6fb717f6fc4d34c84c2e93d26f378a99840b5a3963fffcd98687f8d"
+      ],
+      "ss478-q19:prompt": [
+        978240,
+        31488,
+        "f277a55444b79efc365b57a3633314e83fb61f950a3b4ebf493fff1404894695"
+      ],
+      "ss478-q19:answer": [
+        1009728,
+        31296,
+        "5cfe4b8d8459c18e4166d75b50ab7417b26c4bf7449408fa7fca52bd68d3e008"
+      ],
+      "ss478-q20:prompt": [
+        1041024,
+        26496,
+        "f247958cca2bb4463ace81c9c73c2032906e21d7f411a19f19920629343db313"
+      ],
+      "ss478-q20:answer": [
+        1067520,
+        27648,
+        "f6987247a31dc3dd7a0c72339bea12f851032f55dd13b0cc0ddf85a34c51282e"
+      ],
+      "ss478-q21:prompt": [
+        1095168,
+        31296,
+        "9512fe841cee2d38319ec9e9b5ff6db20f64e14d7dfca62a33a390eb0ba4e31b"
+      ],
+      "ss478-q21:answer": [
+        1126464,
+        29568,
+        "bf37fe1c5d6890177d99d1e4df49261fedd8f923bf1d8d52a99bcfe2e5d24d8c"
+      ],
+      "ss478-q22:prompt": [
+        1156032,
+        34176,
+        "81bdb287e8f8ec32fe632b5b77c8f65d20aee996f715eae5a558e6c8b571945f"
+      ],
+      "ss478-q22:answer": [
+        1190208,
+        27840,
+        "1db1cc22e3c380409e59dc77589ee3ea35d60dc9b6544c40fbced643ebc7a28c"
+      ],
+      "ss478-q23:prompt": [
+        1218048,
+        32256,
+        "633994257d4ce757dd38dd700640fa2dd85106267c3b28b5c81fb18feb22d3c6"
+      ],
+      "ss478-q23:answer": [
+        1250304,
+        33984,
+        "418e99c6dbdce3f8db67070878f32840eb4cdd47e7612c633fd6dd0ddef40db4"
+      ],
+      "ss478-q24:prompt": [
+        1284288,
+        31104,
+        "b1ccef48cf5f25462031194e4b39cefd9830b5794e910a993fdb40de9a7c66fe"
+      ],
+      "ss478-q24:answer": [
+        1315392,
+        29568,
+        "c63fb3b30cf19360c10070a77a69a08ef9f01fabae9c962534f5caec71641fd6"
+      ],
+      "ss478-q25:prompt": [
+        1344960,
+        29376,
+        "031f709c0c2098f72cbcf8cd28479dac3b5ebd7b5dcaeb5fa5cb574e651bb3d4"
+      ],
+      "ss478-q25:answer": [
+        1374336,
+        28800,
+        "0492f4aad800ca1963d0f2e4fe9d0eca56fe51d2696eb35fe2b031176a5c0838"
+      ],
+      "ss478-q26:prompt": [
+        1403136,
+        39744,
+        "7cac5e9225e8730a7702c61dfa4e12112d89ea3d19a2825b245f5534feed9c76"
+      ],
+      "ss478-q26:answer": [
+        1442880,
+        33216,
+        "c2401e303c7d7dd73e4d665d6f385e97c26995bc2ed1f772f6058294bb0a76f6"
+      ],
+      "ss478-q27:prompt": [
+        1476096,
+        29568,
+        "b5785b5ffd3fa19acc13bae28680ac884c0dc485765a3c79c4993c1ede16d914"
+      ],
+      "ss478-q27:answer": [
+        1505664,
+        32448,
+        "48eef106e964f0d32474d4568e31e9e038f0a612fedb2ba8d925226685db5de7"
+      ],
+      "ss478-q28:prompt": [
+        1538112,
+        32832,
+        "9e79b20aaa583fc2b042a6b7eaa197988ab6e73fd51fcd8db32493338ee711e9"
+      ],
+      "ss478-q28:answer": [
+        1570944,
+        33792,
+        "e63d5c2aebb040ee90cba272130ba9cd2f44ce5e21b452241e92ad2243e73111"
+      ],
+      "ss478-q29:prompt": [
+        1604736,
+        33024,
+        "2338b7800a9c35aff667e9d2312382a42dc35a9f7c5e0ad4007cdd523c5f8492"
+      ],
+      "ss478-q29:answer": [
+        1637760,
+        34944,
+        "7339bb4b530c632271ae9a4f35e2f34a219bbdbe115febb4497d3672348437f0"
+      ],
+      "ss478-q30:prompt": [
+        1672704,
+        30912,
+        "77d3eb181543b6decedb22a93d5cdb0d4a476f9b3108998cd2f4f9626c92a243"
+      ],
+      "ss478-q30:answer": [
+        1703616,
+        30336,
+        "d1a42ef944acffc060e03b6c16bc575c0553759bf7551120300309df2fdc40da"
+      ],
+      "ss478-q31:prompt": [
+        1733952,
+        30144,
+        "57e3495ddbce589a0dff75137830f5743fb0fe8540a89d5d5c5e45b96c900617"
+      ],
+      "ss478-q31:answer": [
+        1764096,
+        33600,
+        "019ff7a84e27b36159d0909bea18e438b25437d45dabb4eab38636a318d69e20"
+      ],
+      "ss478-q32:prompt": [
+        1797696,
+        46272,
+        "249301b1a262e19cb553aa1b17d166e8ee87dadfb7593453af7d5677cc3a0741"
+      ],
+      "ss478-q32:answer": [
+        1843968,
+        35136,
+        "d0d461e5cab9995ada56d166bb4f313863e61d3c2b7cfffdad70b93432adc1e3"
+      ],
+      "ss478-q33:prompt": [
+        1879104,
+        37056,
+        "597e5ed3219b7919d00218a594f9c9645b6bbef99c0af0e31f2558603a32d5dd"
+      ],
+      "ss478-q33:answer": [
+        1916160,
+        32832,
+        "bd6d9e149d8a041c2238d2aa3219af1bb5fb6b59b18fbbdc3ae15370bac00bd0"
+      ],
+      "ss478-q34:prompt": [
+        1948992,
+        34368,
+        "1a26b415a7eb544806b27c3d17afd33f0dc91d19175439be8ef520f0a4860813"
+      ],
+      "ss478-q34:answer": [
+        1983360,
+        36864,
+        "194a88f610ad4d13dff25f5d51fa92338e576f0db20149d104805c8af67880ee"
+      ],
+      "ss478-q35:prompt": [
+        2020224,
+        44544,
+        "7c3048e256c0f11dfdbd1a4580cbd2be9257dbf0dda35a5aa72d91ee73f1c6bb"
+      ],
+      "ss478-q35:answer": [
+        2064768,
+        37440,
+        "1831f97e98e24621a67a7110595b7916dbc32b4d5f8f2e4ddf64f056256d9a56"
+      ],
+      "ss478-q36:prompt": [
+        2102208,
+        38592,
+        "88a8e32def81160efe9855f6e601e6bf427f296b7afd9ebbc5e29038880965cd"
+      ],
+      "ss478-q36:answer": [
+        2140800,
+        33792,
+        "e5a1efc5a77e1b77beeba8eb7b137a2a44af8c5e753db101a2601e8740b20b5d"
+      ],
+      "ss478-q37:prompt": [
+        2174592,
+        33024,
+        "ad2a6fefdbc2a25089b6396c967ca3b166fb18890bc8023f2b6298f530054060"
+      ],
+      "ss478-q37:answer": [
+        2207616,
+        33600,
+        "e89d31ae91d921a2240490a7d5ccaae4fd382e753266e902c196b20cf372e12f"
+      ],
+      "ss478-q38:prompt": [
+        2241216,
+        29760,
+        "2dee248ecbbc7fbd784def2f986285a4b8223c99e40901ffcd25cfaed27373e3"
+      ],
+      "ss478-q38:answer": [
+        2270976,
+        33408,
+        "273f3ca2a0d548371e2cf759498d7252d25d5063c9f80cb3493830e59a1cfbd3"
+      ],
+      "ss478-q39:prompt": [
+        2304384,
+        34368,
+        "14460a5b374e2b2459d9a25cafe8a0bf11534dcbc5edcf74d7af1b095d879a82"
+      ],
+      "ss478-q39:answer": [
+        2338752,
+        39168,
+        "52bb17386b318a1d6d727f8918d562bb05673e00c23bab60d5b1f1557711cb87"
+      ],
+      "ss478-q40:prompt": [
+        2377920,
+        37632,
+        "2f756d01b11f875c67086f8fde8ecb0ea834bb174bdb281a90672c06fbb6439c"
+      ],
+      "ss478-q40:answer": [
+        2415552,
+        39360,
+        "25b692be686a05fce8926666096a2d978565bab3f2e8836fac068533ad8fa222"
+      ],
+      "ss478-q41:prompt": [
+        2454912,
+        35136,
+        "b09d7a6d572997a727fae2c491728907f9387be5d776c9d6944d77812ead8f2d"
+      ],
+      "ss478-q41:answer": [
+        2490048,
+        36288,
+        "bffeea0c1290b0e4e5d7bdfce2b444f034e195bc580650ad47c6ef1433c2bca0"
+      ],
+      "ss478-q42:prompt": [
+        2526336,
+        43776,
+        "dff2bf20300284a45c251d711d1b27110f11c5756503d97aa3d976bfcf90c101"
+      ],
+      "ss478-q42:answer": [
+        2570112,
+        38016,
+        "0a9c5171e33d8d4435f947f4baf88ec2f81a5220250b430059feafd3e7e444bf"
+      ],
+      "ss478-q43:prompt": [
+        2608128,
+        36096,
+        "5f689fbe2fe96d0e68c2600bfb058eb6d027180eff3b2127a79ad4ea3065150f"
+      ],
+      "ss478-q43:answer": [
+        2644224,
+        36672,
+        "dc80967176f25a8789a18586a7ff80d382fe4bfc04f1ba594faebcfbc6f69d29"
+      ],
+      "ss478-q44:prompt": [
+        2680896,
+        46848,
+        "169ef76bb59ca560be42df7267fa83b92bcf0d5b3f532be831e5b8182db076c8"
+      ],
+      "ss478-q44:answer": [
+        2727744,
+        38400,
+        "7ce9ccfd667db714ed6f809100488c1c8a991dda0551db3d6bd76cf44a187eae"
+      ],
+      "ss478-q45:prompt": [
+        2766144,
+        48192,
+        "b1b4bf642b875c35c7cccc68e401edb6fba54b2b72fb851689c1e7a33992e4bc"
+      ],
+      "ss478-q45:answer": [
+        2814336,
+        38592,
+        "b60c9865c903679686fd19a299d1d28b550de9d48d690d913128d286a505ae43"
+      ],
+      "ss478-q46:prompt": [
+        2852928,
+        38016,
+        "bd00179270398138ea05d65384aa1d1fbfb7c6bdcb64cf22c80a3f3a5f8d09f8"
+      ],
+      "ss478-q46:answer": [
+        2890944,
+        40704,
+        "c15a777a95e2573411c271d5dbf68f9c2fabb91451abbeda4ae6170cc54cdefb"
+      ],
+      "ss478-q47:prompt": [
+        2931648,
+        41088,
+        "8d2863dab7148e402d80391f2f3d6fa2c6939eddb05d94242034c18e925f4219"
+      ],
+      "ss478-q47:answer": [
+        2972736,
+        35712,
+        "b505bd0655230aaf4a026798a14dde7610f394f02a65e22cf9cc0e9e6cdd2c8e"
+      ],
+      "ss478-q48:prompt": [
+        3008448,
+        39936,
+        "a9c4fb8f9d2df687c976a117ffc72c513abc90af5fb2b9c6c5d88b6a43dfeb0b"
+      ],
+      "ss478-q48:answer": [
+        3048384,
+        40704,
+        "fc0bde12724e34fd28bc6a482f1a3e7706e1a92cb36cbe17fcbd0b5c75b55e53"
+      ],
+      "ss478-q49:prompt": [
+        3089088,
+        52608,
+        "97179fef0a1cbfa8ec6517dad7cd7721da651d5fa9c0b8b9191c7a11e2d9578a"
+      ],
+      "ss478-q49:answer": [
+        3141696,
+        45888,
+        "983fb2ef84c10e9c30660dd17020741986b359bf4e9e59aa7237332e17ae9488"
+      ],
+      "ss478-q50:prompt": [
+        3187584,
+        42048,
+        "cec3eadc0827c746e8065548082a92979c3d73769d09656a4814c34a0815370a"
+      ],
+      "ss478-q50:answer": [
+        3229632,
+        48192,
+        "b0503ad808549b0309a6e65c55d9bf7c0f37e6bd2e3e0ce946ad0140e7088537"
+      ]
+    }
+  }
+}

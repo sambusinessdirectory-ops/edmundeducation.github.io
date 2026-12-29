@@ -1,0 +1,1753 @@
+{
+  "id": "ss460",
+  "order": 460,
+  "slug": "at-least-that-was-what-i-thought",
+  "title": "「at least that was what I thought」交代當時的看法",
+  "titleZh": "「at least that was what I thought」交代當時的看法",
+  "titleEn": "Looking back on an impression with “at least that was what I thought”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss460-formula-01",
+      "formula": "Main clause — at least that was what + subject + thought.",
+      "labelEn": "Looking back within a past narrative",
+      "labelZh": "從故事中的過去時間回望"
+    },
+    {
+      "id": "ss460-formula-02",
+      "formula": "Main clause — at least that is what + subject + thought.",
+      "labelEn": "Identifying an earlier thought in a present comment",
+      "labelZh": "現在補充說明過去的想法"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss460-example-01",
+      "en": "The interview seemed to have gone well — at least that was what I thought at first.",
+      "zh": "面試似乎很順利，至少我起初是這樣想的。",
+      "highlight": "The interview seemed to have gone well — at least that was what I thought at first."
+    },
+    {
+      "id": "ss460-example-02",
+      "en": "The bus was due at ten — at least that is what I thought.",
+      "zh": "巴士原定十時到站，至少我當時是這樣以為的。",
+      "highlight": "The bus was due at ten — at least that is what I thought."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss460-benefit-01",
+      "zh": "回顧面試時，先寫自己的印象，再加「at least」作補充。這樣便能交代當時覺得面試順利，卻沒有代面試官下判斷。",
+      "en": "When looking back on an interview, give your impression first and qualify it with “at least”. You can say it felt successful without speaking for the interviewer.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss460-benefit-02",
+      "zh": "講述誤會時，可以把「at first」留在 thought 後面，明確指出這只是最初的看法，為後來的變化留下空間。",
+      "en": "In a story about a misunderstanding, keep “at first” after “thought”. This identifies an initial impression and leaves room for a later change.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss460-benefit-03",
+      "zh": "若要指出誰有這個印象，可以換掉 I，例如「at least that was what the captain thought」。即使主句談及整隊人，讀者仍知道這是隊長個人的看法。",
+      "en": "Change “I” to identify the person who formed the impression, as in “at least that was what the captain thought”. Even when the main clause concerns a whole team, the view belongs to the captain.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss460-rule-01",
+      "zh": "先用完整主句寫出印象的內容。破折號後的「at least」解作「至少」，把肯定的範圍收窄至某人當時的看法，毋須說事情後來證實有錯。",
+      "en": "State the content of the impression in a full main clause. After the dash, “at least” limits the claim to what somebody thought. You need not say the impression was proved wrong.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss460-rule-02",
+      "zh": "第一個 that 指剛才說過的整件事。「what I thought」解作「我當時所想的事」。兩部分之間用 was 或 is 連接，不要漏去 what 或把 what 換成另一個 that。",
+      "en": "The first “that” points back to the whole statement. “What I thought” means the thing I thought. Link them with “was” or “is”. Keep “what” in place.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss460-rule-03",
+      "zh": "敘述過去的經過時，通常用 was。若說話者現在指出「這就是我當時的想法」，可以用 is。兩個角度都可成立，本課依照原句的時間角度選擇。",
+      "en": "Use “was” to stay within a past narrative. A speaker identifying an earlier thought in a comment made now can use “is”. Both viewpoints are possible. Follow the viewpoint signalled in each item.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss460-rule-04",
+      "zh": "若原句有「that is my recollection of what …」等現在式提示，本課用 is。若原句用 was、had 或直接說當時怎樣想，本課用 was。兩種寫法末尾都用過去式 thought。",
+      "en": "Use “is” here for a present cue such as “that is my recollection of what …”. Use “was” for a past cue or a direct account of the earlier thought. Both endings keep “thought” in the past.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss460-rule-05",
+      "zh": "把「my impression」、「her view」等還原為「I thought」、「she thought」。如果主句和補充部分指同一個人，先用人名，再用代名詞。",
+      "en": "Render “my impression” or “her view” as “I thought” or “she thought”. When both parts refer to the same person, use the name first and the pronoun later.",
+      "examples": [
+        "Tim’s impression was that he was early.",
+        "Tim was early — at least that was what he thought."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss460-rule-06",
+      "zh": "保留事件本身的時態和表示不肯定的字眼，如 seemed。若時間交代的是何時有這個想法，則跟在 thought 後。",
+      "en": "Keep the tense of the event and any sign of uncertainty such as “seemed”. Put the time of the thought after “thought”.",
+      "examples": [
+        "It seemed easy — at least that was what we thought before the test."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss460-rule-07",
+      "zh": "比較較短的「or so I thought」，這句較常暗示事情另有內情。本課用「at least」明確交代看法所屬的人。若交代消息是別人告訴你的，則可用「or so I had been told」。",
+      "en": "The shorter “or so I thought” often hints at a surprise. The “at least” ending explicitly limits the claim to someone’s impression. For second-hand information, consider “or so I had been told”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題改寫成一句，先寫印象的內容，再加「— at least that was what + 主語 + thought」。若題目現在用 is 補充說明昔日的看法，把 was 改成 is。",
+      "把問答寫成陳述句。保留時態、否定詞和表示推測的字眼，把修飾想法的時間放在 thought 後面。",
+      "若當時的想法包括 if 引出的條件，本課先寫 if 從句，再寫預期結果，最後加上破折號和補充說明。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence. State the impression and add “— at least that was what + subject + thought”. Use “is” instead of “was” when a present comment with “is” identifies the earlier view.",
+      "Change questions and replies into statements. Keep the tenses, negatives and signs of uncertainty. Put the time of the impression after “thought”.",
+      "For a belief involving a condition, begin with the “if” clause, then state the expected outcome. Put the dash and the comment last.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss460-q01",
+      "number": 1,
+      "prompt": "I thought it was safe here.",
+      "promptZh": "我以為這裏很安全。",
+      "starter": "It",
+      "answer": "It was safe here — at least that was what I thought.",
+      "answerZh": "這裏很安全，至少我當時是這樣想的。",
+      "highlight": "It was safe here — at least that was what I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q02",
+      "number": 2,
+      "prompt": "The shop was open. That was her impression.",
+      "promptZh": "店舖在營業。她當時有這個印象。",
+      "starter": "The",
+      "answer": "The shop was open — at least that was what she thought.",
+      "answerZh": "店舖在營業，至少她當時是這樣以為的。",
+      "highlight": "The shop was open — at least that was what she thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q03",
+      "number": 3,
+      "prompt": "His view was that the test was easy.",
+      "promptZh": "他認為測驗很容易。",
+      "starter": "The",
+      "answer": "The test was easy — at least that was what he thought.",
+      "answerZh": "測驗很容易，至少他當時是這樣想的。",
+      "highlight": "The test was easy — at least that was what he thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q04",
+      "number": 4,
+      "prompt": "Sam, I thought, was joking.",
+      "promptZh": "我以為阿森在說笑。",
+      "starter": "Sam",
+      "answer": "Sam was joking — at least that was what I thought.",
+      "answerZh": "阿森在說笑，至少我當時是這樣以為的。",
+      "highlight": "Sam was joking — at least that was what I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q05",
+      "number": 5,
+      "prompt": "We thought they had won.",
+      "promptZh": "我們以為他們贏了。",
+      "starter": "They",
+      "answer": "They had won — at least that was what we thought.",
+      "answerZh": "他們贏了，至少我們當時是這樣以為的。",
+      "highlight": "They had won — at least that was what we thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q06",
+      "number": 6,
+      "prompt": "It cost ten dollars. That is what I recall thinking.",
+      "promptZh": "這件貨品售十元。我記得自己當時是這樣想的。",
+      "starter": "It",
+      "answer": "It cost ten dollars — at least that is what I thought.",
+      "answerZh": "這件貨品售十元，至少我當時是這樣以為的。",
+      "highlight": "It cost ten dollars — at least that is what I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q07",
+      "number": 7,
+      "prompt": "May’s impression was that she was lost.",
+      "promptZh": "阿美以為自己迷路了。",
+      "starter": "May",
+      "answer": "May was lost — at least that was what she thought.",
+      "answerZh": "阿美迷路了，至少她當時是這樣以為的。",
+      "highlight": "May was lost — at least that was what she thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q08",
+      "number": 8,
+      "prompt": "The match was over. You thought so.",
+      "promptZh": "球賽結束了。你當時是這樣想的。",
+      "starter": "The",
+      "answer": "The match was over — at least that was what you thought.",
+      "answerZh": "球賽結束了，至少你當時是這樣以為的。",
+      "highlight": "The match was over — at least that was what you thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q09",
+      "number": 9,
+      "prompt": "I thought both shirts would fit.",
+      "promptZh": "我以為兩件恤衫都會合身。",
+      "starter": "Both",
+      "answer": "Both shirts would fit — at least that was what I thought.",
+      "answerZh": "兩件恤衫都會合身，至少我當時是這樣以為的。",
+      "highlight": "Both shirts would fit — at least that was what I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q10",
+      "number": 10,
+      "prompt": "At first she thought the flat seemed quiet.",
+      "promptZh": "她起初覺得單位似乎很寧靜。",
+      "starter": "The",
+      "answer": "The flat seemed quiet — at least that was what she thought at first.",
+      "answerZh": "單位似乎很寧靜，至少她起初是這樣想的。",
+      "highlight": "The flat seemed quiet — at least that was what she thought at first.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q11",
+      "number": 11,
+      "prompt": "Who thought the dog was hungry? Tim did.",
+      "promptZh": "誰以為那隻狗餓了？是添。",
+      "starter": "The",
+      "answer": "The dog was hungry — at least that was what Tim thought.",
+      "answerZh": "那隻狗餓了，至少添當時是這樣以為的。",
+      "highlight": "The dog was hungry — at least that was what Tim thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q12",
+      "number": 12,
+      "prompt": "Our bus had left. That is what we remember thinking.",
+      "promptZh": "我們的巴士已開走。據我們回想，當時是這樣以為的。",
+      "starter": "Our",
+      "answer": "Our bus had left — at least that is what we thought.",
+      "answerZh": "我們的巴士已開走，至少我們當時是這樣以為的。",
+      "highlight": "Our bus had left — at least that is what we thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q13",
+      "number": 13,
+      "prompt": "He thought I did not mind.",
+      "promptZh": "他以為我不介意。",
+      "starter": "I",
+      "answer": "I did not mind — at least that was what he thought.",
+      "answerZh": "我不介意，至少他當時是這樣以為的。",
+      "highlight": "I did not mind — at least that was what he thought.",
+      "acceptedAnswers": [
+        "I didn't mind — at least that was what he thought."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss460-q14",
+      "number": 14,
+      "prompt": "The guide was under the impression that the path led downhill.",
+      "promptZh": "領隊以為這條小徑通往山下。",
+      "starter": "The",
+      "answer": "The path led downhill — at least that was what the guide thought.",
+      "answerZh": "這條小徑通往山下，至少領隊當時是這樣以為的。",
+      "highlight": "The path led downhill — at least that was what the guide thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q15",
+      "number": 15,
+      "prompt": "One cup, I thought, would be enough.",
+      "promptZh": "我以為一杯就夠了。",
+      "starter": "One",
+      "answer": "One cup would be enough — at least that was what I thought.",
+      "answerZh": "一杯就夠了，至少我當時是這樣想的。",
+      "highlight": "One cup would be enough — at least that was what I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q16",
+      "number": 16,
+      "prompt": "Back then, the twins thought the room was empty.",
+      "promptZh": "那對雙胞胎當時以為房間裏沒有人。",
+      "starter": "The",
+      "answer": "The room was empty — at least that was what the twins thought then.",
+      "answerZh": "房間裏沒有人，至少那對雙胞胎當時是這樣以為的。",
+      "highlight": "The room was empty — at least that was what the twins thought then.",
+      "acceptedAnswers": [
+        "The room was empty — at least that was what the twins thought back then."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q17",
+      "number": 17,
+      "prompt": "Our train was on time. That was how I saw it.",
+      "promptZh": "我們的列車準時。這是我當時的看法。",
+      "starter": "Our",
+      "answer": "Our train was on time — at least that was what I thought.",
+      "answerZh": "我們的列車準時，至少我當時是這樣以為的。",
+      "highlight": "Our train was on time — at least that was what I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q18",
+      "number": 18,
+      "prompt": "The letter was for me. That is how she describes her impression at the time.",
+      "promptZh": "信是寄給我的。這是她現在對自己當時印象的描述。",
+      "starter": "The",
+      "answer": "The letter was for me — at least that is what she thought.",
+      "answerZh": "信是寄給我的，至少她當時是這樣以為的。",
+      "highlight": "The letter was for me — at least that is what she thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q19",
+      "number": 19,
+      "prompt": "I thought the gate had been locked.",
+      "promptZh": "我以為大閘已鎖上。",
+      "starter": "The",
+      "answer": "The gate had been locked — at least that was what I thought.",
+      "answerZh": "大閘已鎖上，至少我當時是這樣以為的。",
+      "highlight": "The gate had been locked — at least that was what I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q20",
+      "number": 20,
+      "prompt": "What did Dad think about Paul’s watch? That it was new.",
+      "promptZh": "爸爸怎樣看保羅的手錶？他以為是新的。",
+      "starter": "Paul’s",
+      "answer": "Paul’s watch was new — at least that was what Dad thought.",
+      "answerZh": "保羅的手錶是新的，至少爸爸當時是這樣以為的。",
+      "highlight": "Paul’s watch was new — at least that was what Dad thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q21",
+      "number": 21,
+      "prompt": "My view was that a taxi would be quicker.",
+      "promptZh": "我當時認為乘的士會快一點。",
+      "starter": "A",
+      "answer": "A taxi would be quicker — at least that was what I thought.",
+      "answerZh": "乘的士會快一點，至少我當時是這樣想的。",
+      "highlight": "A taxi would be quicker — at least that was what I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q22",
+      "number": 22,
+      "prompt": "Grace was under the impression that she had no homework.",
+      "promptZh": "嘉絲以為自己沒有功課。",
+      "starter": "Grace",
+      "answer": "Grace had no homework — at least that was what she thought.",
+      "answerZh": "嘉絲沒有功課，至少她當時是這樣以為的。",
+      "highlight": "Grace had no homework — at least that was what she thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q23",
+      "number": 23,
+      "prompt": "The rent included water. That is my recollection of what I thought at the time.",
+      "promptZh": "租金包括水費。我記得自己當時是這樣想的。",
+      "starter": "The",
+      "answer": "The rent included water — at least that is what I thought at the time.",
+      "answerZh": "租金包括水費，至少我當時是這樣以為的。",
+      "highlight": "The rent included water — at least that is what I thought at the time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q24",
+      "number": 24,
+      "prompt": "Their first impression was that the noise came from upstairs.",
+      "promptZh": "他們起初以為聲音來自樓上。",
+      "starter": "The",
+      "answer": "The noise came from upstairs — at least that was what they thought at first.",
+      "answerZh": "聲音來自樓上，至少他們起初是這樣以為的。",
+      "highlight": "The noise came from upstairs — at least that was what they thought at first.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q25",
+      "number": 25,
+      "prompt": "The driver thought we wanted to get off at the next stop.",
+      "promptZh": "司機以為我們想在下一站下車。",
+      "starter": "We",
+      "answer": "We wanted to get off at the next stop — at least that was what the driver thought.",
+      "answerZh": "我們想在下一站下車，至少司機當時是這樣以為的。",
+      "highlight": "We wanted to get off at the next stop — at least that was what the driver thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q26",
+      "number": 26,
+      "prompt": "A phone call, she thought, would solve it.",
+      "promptZh": "她以為打一個電話就能解決問題。",
+      "starter": "A",
+      "answer": "A phone call would solve it — at least that was what she thought.",
+      "answerZh": "打一個電話就能解決問題，至少她當時是這樣想的。",
+      "highlight": "A phone call would solve it — at least that was what she thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss460-q27",
+      "number": 27,
+      "prompt": "The customer seemed satisfied. That was the impression the staff had.",
+      "promptZh": "顧客似乎很滿意。這是員工當時的印象。",
+      "starter": "The",
+      "answer": "The customer seemed satisfied — at least that was what the staff thought.",
+      "answerZh": "顧客似乎很滿意，至少員工當時是這樣想的。",
+      "highlight": "The customer seemed satisfied — at least that was what the staff thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q28",
+      "number": 28,
+      "prompt": "We thought all our bags had been loaded.",
+      "promptZh": "我們以為行李已全部裝妥。",
+      "starter": "All",
+      "answer": "All our bags had been loaded — at least that was what we thought.",
+      "answerZh": "我們的行李已全部裝妥，至少我們當時是這樣以為的。",
+      "highlight": "All our bags had been loaded — at least that was what we thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q29",
+      "number": 29,
+      "prompt": "My name was on the list. That is what he recalls thinking.",
+      "promptZh": "名單上有我的名字。他記得當時是這樣想的。",
+      "starter": "My",
+      "answer": "My name was on the list — at least that is what he thought.",
+      "answerZh": "名單上有我的名字，至少他當時是這樣以為的。",
+      "highlight": "My name was on the list — at least that is what he thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q30",
+      "number": 30,
+      "prompt": "Who thought the caretaker had a spare key? I did.",
+      "promptZh": "誰以為管理員有後備鎖匙？是我。",
+      "starter": "The",
+      "answer": "The caretaker had a spare key — at least that was what I thought.",
+      "answerZh": "管理員有後備鎖匙，至少我當時是這樣以為的。",
+      "highlight": "The caretaker had a spare key — at least that was what I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q31",
+      "number": 31,
+      "prompt": "Before the meeting he thought the plan sounded simple.",
+      "promptZh": "他在開會前覺得這個計劃聽起來很簡單。",
+      "starter": "The",
+      "answer": "The plan sounded simple — at least that was what he thought before the meeting.",
+      "answerZh": "這個計劃聽起來很簡單，至少他在開會前是這樣想的。",
+      "highlight": "The plan sounded simple — at least that was what he thought before the meeting.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q32",
+      "number": 32,
+      "prompt": "We were under the impression that nobody else knew about the party.",
+      "promptZh": "我們以為沒有其他人知道派對的事。",
+      "starter": "Nobody",
+      "answer": "Nobody else knew about the party — at least that was what we thought.",
+      "answerZh": "沒有其他人知道派對的事，至少我們當時是這樣以為的。",
+      "highlight": "Nobody else knew about the party — at least that was what we thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q33",
+      "number": 33,
+      "prompt": "The teacher’s impression was that both students had done their own work.",
+      "promptZh": "老師當時的印象是兩名學生都自己完成了習作。",
+      "starter": "Both",
+      "answer": "Both students had done their own work — at least that was what the teacher thought.",
+      "answerZh": "兩名學生都是自己完成習作的，至少老師當時是這樣以為的。",
+      "highlight": "Both students had done their own work — at least that was what the teacher thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q34",
+      "number": 34,
+      "prompt": "The price covered all three courses. That is what I remember thinking on Sunday.",
+      "promptZh": "價錢包括三道菜。我記得自己星期日是這樣想的。",
+      "starter": "The",
+      "answer": "The price covered all three courses — at least that is what I thought on Sunday.",
+      "answerZh": "價錢包括三道菜，至少我星期日是這樣以為的。",
+      "highlight": "The price covered all three courses — at least that is what I thought on Sunday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q35",
+      "number": 35,
+      "prompt": "She thought the vases would be safe if the shelf held.",
+      "promptZh": "她認為只要架子撐得住，花瓶便會安然無恙。",
+      "starter": "If",
+      "answer": "If the shelf held, the vases would be safe — at least that was what she thought.",
+      "answerZh": "如果架子撐得住，花瓶便會安然無恙，至少她當時是這樣想的。",
+      "highlight": "If the shelf held, the vases would be safe — at least that was what she thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q36",
+      "number": 36,
+      "prompt": "The mark on the table, the buyer thought, would wash off.",
+      "promptZh": "買家以為桌上的污漬可以洗掉。",
+      "starter": "The",
+      "answer": "The mark on the table would wash off — at least that was what the buyer thought.",
+      "answerZh": "桌上的污漬可以洗掉，至少買家當時是這樣以為的。",
+      "highlight": "The mark on the table would wash off — at least that was what the buyer thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q37",
+      "number": 37,
+      "prompt": "They thought two seats had been reserved for us.",
+      "promptZh": "他們以為有人為我們預留了兩個座位。",
+      "starter": "Two",
+      "answer": "Two seats had been reserved for us — at least that was what they thought.",
+      "answerZh": "有人為我們預留了兩個座位，至少他們當時是這樣以為的。",
+      "highlight": "Two seats had been reserved for us — at least that was what they thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q38",
+      "number": 38,
+      "prompt": "In the first week I thought my new job suited me.",
+      "promptZh": "第一個星期，我覺得新工作適合我。",
+      "starter": "My",
+      "answer": "My new job suited me — at least that was what I thought in the first week.",
+      "answerZh": "新工作適合我，至少第一個星期我是這樣想的。",
+      "highlight": "My new job suited me — at least that was what I thought in the first week.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q39",
+      "number": 39,
+      "prompt": "Our dog seemed to recognise the visitor. That was Dad’s view.",
+      "promptZh": "我們的狗似乎認得訪客。這是爸爸當時的看法。",
+      "starter": "Our",
+      "answer": "Our dog seemed to recognise the visitor — at least that was what Dad thought.",
+      "answerZh": "我們的狗似乎認得訪客，至少爸爸當時是這樣想的。",
+      "highlight": "Our dog seemed to recognise the visitor — at least that was what Dad thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss460-q40",
+      "number": 40,
+      "prompt": "There was a lift at the station. That is what you remember thinking.",
+      "promptZh": "車站有升降機。你記得當時是這樣想的。",
+      "starter": "There",
+      "answer": "There was a lift at the station — at least that is what you thought.",
+      "answerZh": "車站有升降機，至少你當時是這樣以為的。",
+      "highlight": "There was a lift at the station — at least that is what you thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss460-q41",
+      "number": 41,
+      "prompt": "Until yesterday, I thought the deadline had not changed.",
+      "promptZh": "我直到昨天都以為截止日期沒有改動。",
+      "starter": "The",
+      "answer": "The deadline had not changed — at least that was what I thought until yesterday.",
+      "answerZh": "截止日期沒有改動，至少直到昨天我都這樣以為。",
+      "highlight": "The deadline had not changed — at least that was what I thought until yesterday.",
+      "acceptedAnswers": [
+        "The deadline hadn't changed — at least that was what I thought until yesterday."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss460-q42",
+      "number": 42,
+      "prompt": "What did the coach think at half-time? That we could still reach the final.",
+      "promptZh": "教練在半場休息時有甚麼看法？認為我們仍有機會打入決賽。",
+      "starter": "We",
+      "answer": "We could still reach the final — at least that was what the coach thought at half-time.",
+      "answerZh": "我們仍有機會打入決賽，至少教練在半場休息時是這樣想的。",
+      "highlight": "We could still reach the final — at least that was what the coach thought at half-time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss460-q43",
+      "number": 43,
+      "prompt": "Her mother was under the impression that the parcel would be delivered before noon.",
+      "promptZh": "她媽媽以為包裹會在中午前送到。",
+      "starter": "The",
+      "answer": "The parcel would be delivered before noon — at least that was what her mother thought.",
+      "answerZh": "包裹會在中午前送到，至少她媽媽當時是這樣以為的。",
+      "highlight": "The parcel would be delivered before noon — at least that was what her mother thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss460-q44",
+      "number": 44,
+      "prompt": "This route would save us an hour. That is what we remember thinking when we set out.",
+      "promptZh": "走這條路可以為我們節省一小時。我們記得出發時是這樣想的。",
+      "starter": "This",
+      "answer": "This route would save us an hour — at least that is what we thought when we set out.",
+      "answerZh": "走這條路可節省一小時，至少我們出發時是這樣想的。",
+      "highlight": "This route would save us an hour — at least that is what we thought when we set out.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss460-q45",
+      "number": 45,
+      "prompt": "The owner thought the shop could stay open if sales improved.",
+      "promptZh": "店主認為如果銷情好轉，店舖就能繼續營業。",
+      "starter": "If",
+      "answer": "If sales improved, the shop could stay open — at least that was what the owner thought.",
+      "answerZh": "如果銷情好轉，店舖就能繼續營業，至少店主當時是這樣想的。",
+      "highlight": "If sales improved, the shop could stay open — at least that was what the owner thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss460-q46",
+      "number": 46,
+      "prompt": "When Len saw the empty nest, he thought the birds had flown south.",
+      "promptZh": "連恩看見空巢時，以為鳥兒已飛往南方。",
+      "starter": "The",
+      "answer": "The birds had flown south — at least that was what Len thought when he saw the empty nest.",
+      "answerZh": "鳥兒已飛往南方，至少連恩看見空巢時是這樣以為的。",
+      "highlight": "The birds had flown south — at least that was what Len thought when he saw the empty nest.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss460-q47",
+      "number": 47,
+      "prompt": "No other fee, I thought, was due until September.",
+      "promptZh": "我以為九月前不用再繳交其他費用。",
+      "starter": "No",
+      "answer": "No other fee was due until September — at least that was what I thought.",
+      "answerZh": "九月前不用再繳交其他費用，至少我當時是這樣以為的。",
+      "highlight": "No other fee was due until September — at least that was what I thought.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss460-q48",
+      "number": 48,
+      "prompt": "The article seemed to have answered every question. That was the editor’s first impression.",
+      "promptZh": "文章似乎解答了所有問題。這是編輯最初的印象。",
+      "starter": "The",
+      "answer": "The article seemed to have answered every question — at least that was what the editor thought at first.",
+      "answerZh": "文章似乎解答了所有問題，至少編輯起初是這樣想的。",
+      "highlight": "The article seemed to have answered every question — at least that was what the editor thought at first.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss460-q49",
+      "number": 49,
+      "prompt": "The table by the window was ours. That is what I recall thinking when we arrived.",
+      "promptZh": "窗旁的桌子是留給我們的。我記得抵達時是這樣想的。",
+      "starter": "The",
+      "answer": "The table by the window was ours — at least that is what I thought when we arrived.",
+      "answerZh": "窗旁的桌子是留給我們的，至少抵達時我是這樣以為的。",
+      "highlight": "The table by the window was ours — at least that is what I thought when we arrived.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss460-q50",
+      "number": 50,
+      "prompt": "After the final check, the crew thought nothing had been left on board.",
+      "promptZh": "完成最後檢查後，船員以為船上沒有遺下任何物品。",
+      "starter": "Nothing",
+      "answer": "Nothing had been left on board — at least that was what the crew thought after the final check.",
+      "answerZh": "船上沒有遺下任何物品，至少船員完成最後檢查後是這樣以為的。",
+      "highlight": "Nothing had been left on board — at least that was what the crew thought after the final check.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Main clause — at least that was what + subject + thought.",
+  "example": "The interview seemed to have gone well — at least that was what I thought at first.",
+  "exampleZh": "面試似乎很順利，至少我起初是這樣想的。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss460.pdf",
+    "briefPage": 115,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "89053bd4f673cb03f9cf8144f04c47fb2858465704872233187d46a8bf6d071b",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss460.b7d712cb0fc915feb31b40267a1a627d.bin",
+    "bytes": 3277248,
+    "sha256": "b7d712cb0fc915feb31b40267a1a627d2680a62d8659e332c72befeba1cebc8f",
+    "ranges": {
+      "ss460-example-01": [
+        0,
+        37632,
+        "ed2a97684dae86a244013ade634c5da60c36a19141cf77317f076e73be43cd9c"
+      ],
+      "ss460-example-02": [
+        37632,
+        31872,
+        "d61a1e5a885d2455ac0a455287e85a18565c531140de41ec05f0fd76c5230f7a"
+      ],
+      "ss460-q01:prompt": [
+        69504,
+        17856,
+        "8ec964ca2dcea42f5e7defd5f69ee97c8fc2d42509f60b3fd79f79952d400e46"
+      ],
+      "ss460-q01:answer": [
+        87360,
+        27648,
+        "57caf00651ffa1c6f2ed84fea75087479d2c1919d162b114a05d175dd563fb84"
+      ],
+      "ss460-q02:prompt": [
+        115008,
+        27264,
+        "3d05166e12e6cf72df3f83d6024f37d6512fc07093262711de80ef9d438ae45f"
+      ],
+      "ss460-q02:answer": [
+        142272,
+        27840,
+        "fa0be75462e011aa7ab32bd8382bd1bfd22652662a6df4f1622a2c928b99f1a0"
+      ],
+      "ss460-q03:prompt": [
+        170112,
+        23040,
+        "80936d6d4e7a093d446185d95c93b3eaf2dadd68a42607cb7d743ca823eb491e"
+      ],
+      "ss460-q03:answer": [
+        193152,
+        28416,
+        "9e11200107f20f3f480cc2469a9e31141ed8b42d4e6a6b8d94b04c16bb6466d7"
+      ],
+      "ss460-q04:prompt": [
+        221568,
+        20928,
+        "048a72f4559fe0e417bf0a23fdcaa6ff87bb7318734a922eee5eef2e4f1908cb"
+      ],
+      "ss460-q04:answer": [
+        242496,
+        28032,
+        "a35f690a5b43cba80f46d90aa4f173dec3662f25b8c772f6cab4869e1ce577fe"
+      ],
+      "ss460-q05:prompt": [
+        270528,
+        17472,
+        "1b835d797a130040e5c008a045ffcbdb8fac1d11a8a8fbed36795249653a751c"
+      ],
+      "ss460-q05:answer": [
+        288000,
+        25152,
+        "959f28f5e25fdfb2cd82b689be1df20a7f65215cce1cd5d9b6f30c4772effeef"
+      ],
+      "ss460-q06:prompt": [
+        313152,
+        31104,
+        "fe7612fc97a01fc0c40e9b909007cc3a79aef7ab0740068c5a419c5e6bbae552"
+      ],
+      "ss460-q06:answer": [
+        344256,
+        29760,
+        "139d3f67c8a58f882a95fbda10225ad2528ac464c7fec5a09de8c915b21d84e6"
+      ],
+      "ss460-q07:prompt": [
+        374016,
+        23616,
+        "b7399e7320eb6ff290ded930903da06f2d5c0a1aa6c4e227857626e51e671ac6"
+      ],
+      "ss460-q07:answer": [
+        397632,
+        26496,
+        "cccc44b5272a9dc54fc4ba9ecdce074725e8f28ac6bc8a70cb362cd2b9e4ba2e"
+      ],
+      "ss460-q08:prompt": [
+        424128,
+        21504,
+        "fbb70ed10109e688afdd4bc54965d489810f340ea9ea6b2a9c91154037661b51"
+      ],
+      "ss460-q08:answer": [
+        445632,
+        28032,
+        "a4651f7d7207bc49ddbf70e03dc2600eafb49eb4bdc7b1293edbca8e988ec130"
+      ],
+      "ss460-q09:prompt": [
+        473664,
+        21312,
+        "9fd5bc72ac85827af8c399863ce6f2f1bd29c5b975c5669312b724f3031915ae"
+      ],
+      "ss460-q09:answer": [
+        494976,
+        28800,
+        "96c2459d82d0528bd85a1bc17235267eb294423cfd74ecea4599e7f0d235ed73"
+      ],
+      "ss460-q10:prompt": [
+        523776,
+        24576,
+        "b665d129f5ce504f5aa010892ecc47e9f7ba86506e0f5e40d1a016783c7acfc2"
+      ],
+      "ss460-q10:answer": [
+        548352,
+        35328,
+        "34b4db42b796615040f2012b8e53f15e34501a91151e6f2652a699728f1780b3"
+      ],
+      "ss460-q11:prompt": [
+        583680,
+        25536,
+        "1d0f8218b6043000d32fce6daf2d8e1e1bf4d2764d380e10d0d102f1f73c6919"
+      ],
+      "ss460-q11:answer": [
+        609216,
+        30528,
+        "d24839f2ab9d424c2ab7a7f38a4f1dd41f04004c613a765bf2cedf8bfe1f247b"
+      ],
+      "ss460-q12:prompt": [
+        639744,
+        30720,
+        "539bb7983a59ad82bb66baf1a6df8b2720629f577319de46b1707b4f743d7e15"
+      ],
+      "ss460-q12:answer": [
+        670464,
+        26688,
+        "09ebbe0f812066ddee8dfa63a63ecca0749be9fcafc193bab5786708961be9b6"
+      ],
+      "ss460-q13:prompt": [
+        697152,
+        19776,
+        "1ddb4cc35d9d923ae462af2aa465505e09aeaf976ee1714281abe166503e3054"
+      ],
+      "ss460-q13:answer": [
+        716928,
+        27264,
+        "34a0771c8a065d5d09f137457f17249e0d46fb64c9cb59b410cf0ca04eb7d2f9"
+      ],
+      "ss460-q14:prompt": [
+        744192,
+        32064,
+        "9b5e880567247e6ff6d4fd1c0289cdf0bd4f3abcac9d7d164b2b0a8ddb0d49a6"
+      ],
+      "ss460-q14:answer": [
+        776256,
+        32832,
+        "e1fae6b098b59663368fd1d5c195055c330447075c263f3e41536f520a4e37af"
+      ],
+      "ss460-q15:prompt": [
+        809088,
+        21120,
+        "e8745e0ad343fe74e451f1ce1db4f0ab26f0e63fce7119da221c10f6c47a0c18"
+      ],
+      "ss460-q15:answer": [
+        830208,
+        28608,
+        "933d42714f6dcae9d6ad2c2345e2780bce1126bfdbfe4fd67a7d9f406877beb6"
+      ],
+      "ss460-q16:prompt": [
+        858816,
+        26496,
+        "c46ecb753d90d75d86cf31b728786d3cdbd465374f35c64cf25b238ecda83e0b"
+      ],
+      "ss460-q16:answer": [
+        885312,
+        33792,
+        "eb322de35758dad8132b03d20b01745444ddcdc0bfe45fd7be3cf87911b41634"
+      ],
+      "ss460-q17:prompt": [
+        919104,
+        27648,
+        "99ccf7feec0f3b19aff94b1b923edfd3c8563c753099f9aedaf21fd9ee674a77"
+      ],
+      "ss460-q17:answer": [
+        946752,
+        30336,
+        "b80c1a14e206861c285b963887780fe1f1509f60facdfd449cdcce2002dfb189"
+      ],
+      "ss460-q18:prompt": [
+        977088,
+        37440,
+        "9eab6ff37839c5aa2aae7b81a14e35291f957674fc0375e0adbe3f939c2daa68"
+      ],
+      "ss460-q18:answer": [
+        1014528,
+        28608,
+        "bdb37988489a3f38b5dd92d32c357bd5dcf600a3eb34cd1f1d7834850f8611e3"
+      ],
+      "ss460-q19:prompt": [
+        1043136,
+        20544,
+        "49cf73be869dcd22c9c8da64e66edbeb3c60b6d770576658f8737f5839bcf3eb"
+      ],
+      "ss460-q19:answer": [
+        1063680,
+        29184,
+        "27142a36e655bdee9546fc81b1c3f10d5d352e7573811a0fb2ca2b18cf97fcb3"
+      ],
+      "ss460-q20:prompt": [
+        1092864,
+        30144,
+        "262b25267a9f7edc4f41868e9784ad74b57d98ab1fc3c8fcd611adefb758cd2d"
+      ],
+      "ss460-q20:answer": [
+        1123008,
+        31104,
+        "80726b27d7491094618dcad91476f78a720f050d68ccbcb9b053972b915c20a7"
+      ],
+      "ss460-q21:prompt": [
+        1154112,
+        24192,
+        "6b6fc94f68a4680efe9d2cb7b06f832e5efa387d76c63bb1a9147480bc67cea5"
+      ],
+      "ss460-q21:answer": [
+        1178304,
+        31104,
+        "248929c3abb8357bb1e6cb259f32632b8896098776e973e2f72ffd93059b7fcb"
+      ],
+      "ss460-q22:prompt": [
+        1209408,
+        28800,
+        "b1c7f0eb851c40e36e03d0f8fa8948d9925b2455f025e2cf185a12e76d92863a"
+      ],
+      "ss460-q22:answer": [
+        1238208,
+        31104,
+        "b6f4a9bdf5cca715f68872b2a2eaa342463b33a4a50b30f13109477c7d35d9ae"
+      ],
+      "ss460-q23:prompt": [
+        1269312,
+        42432,
+        "64751545c0aade80ad1df12bb1f76bdba646d90d53de9c3ba55476841a75218a"
+      ],
+      "ss460-q23:answer": [
+        1311744,
+        36288,
+        "928cb4da40741c2bce980fd5d4fea91200f73f898d455e652b8151861dfd5553"
+      ],
+      "ss460-q24:prompt": [
+        1348032,
+        32064,
+        "283fcd5ffaf3e0164ce0e62d4a1eb658a23f0417e8cc74e76e03ef8aca9c2eda"
+      ],
+      "ss460-q24:answer": [
+        1380096,
+        37056,
+        "78a88a5bf4adb203fd9632b9774930e585a84a72599c8f9a2dd98a988b121ffc"
+      ],
+      "ss460-q25:prompt": [
+        1417152,
+        27264,
+        "e967690798fd31b7ec60139a7abf8a341cd210722ebdeb6f791baa69e694c10f"
+      ],
+      "ss460-q25:answer": [
+        1444416,
+        37824,
+        "bdd649da16b89dc774f4227e8e2e0b724623a62a4ab70ffa4b4a1e425cbc11bc"
+      ],
+      "ss460-q26:prompt": [
+        1482240,
+        22656,
+        "ed8cf6d7144bdbd15728a206ddd668aafa760d761cf41e29608ef7de4b41eb4a"
+      ],
+      "ss460-q26:answer": [
+        1504896,
+        31872,
+        "de245464046044bd0080b3b90586c0e3f81f674e3d58ff869c22cc365a276562"
+      ],
+      "ss460-q27:prompt": [
+        1536768,
+        37440,
+        "1e115fa69ec812b2f599324105ef31057b074b5737509b70744e32b6b4bf074e"
+      ],
+      "ss460-q27:answer": [
+        1574208,
+        37632,
+        "4de0e6e7a51b89cdd98c2175a87af8b1085c7d3d98c6d3f76760e3cbf63a4785"
+      ],
+      "ss460-q28:prompt": [
+        1611840,
+        22848,
+        "035b335aa7536138cf5a2c92c901f4ec5c91b2f8ccfeb96fe1e121bc75fdbf6d"
+      ],
+      "ss460-q28:answer": [
+        1634688,
+        32832,
+        "a8467878439e65ff4aa286a53af308dceb0608463c125dfb91362d57d233cd77"
+      ],
+      "ss460-q29:prompt": [
+        1667520,
+        32832,
+        "f0dc5b09c874ef67e4ab1a9f5eb6960e756da2b6ec20679a19ac1e51f04be873"
+      ],
+      "ss460-q29:answer": [
+        1700352,
+        30144,
+        "c38376a1aa21aa96cf5286ea54eb64bcf24ce852aa7003b98d0e1aa3a0127888"
+      ],
+      "ss460-q30:prompt": [
+        1730496,
+        28800,
+        "6d7d3684dd5ca67e6ecb17a8b2cc77e1a39387698be61672a414769ba2e1fba9"
+      ],
+      "ss460-q30:answer": [
+        1759296,
+        33408,
+        "238754aca0c5d0d2e0e56ff16bf0c3af6cc3193805987605ab1ec80565646361"
+      ],
+      "ss460-q31:prompt": [
+        1792704,
+        27456,
+        "7aec9457b568db5c4a84cc2693732f231ee2dc68f258f0877c60757c6e76a90f"
+      ],
+      "ss460-q31:answer": [
+        1820160,
+        39168,
+        "4c2275c98a15b908208bd8cd8b8aa581b647a3d00bc076380754d5137499e72c"
+      ],
+      "ss460-q32:prompt": [
+        1859328,
+        33600,
+        "835f728fca46a5ea9fc883ec4eb51a73787253516e9301874de6ccf85d733dc4"
+      ],
+      "ss460-q32:answer": [
+        1892928,
+        33408,
+        "758e8ce05a280fea9075dfb9360a340c0a4f55593fdf34a91bd2ca211be27f9c"
+      ],
+      "ss460-q33:prompt": [
+        1926336,
+        35904,
+        "7a4e43920baf7c23027a64cebe56f081a4ab36b6c440c212140d5b588d7d9096"
+      ],
+      "ss460-q33:answer": [
+        1962240,
+        38976,
+        "657ab31320681ab470a114e1174e8c710c3e024abb290e7715d8d491982aec6c"
+      ],
+      "ss460-q34:prompt": [
+        2001216,
+        42240,
+        "ffccacbb1c5290faabcf7f7a9e43a1c645ed0203585ac4a054878284d32d1fcc"
+      ],
+      "ss460-q34:answer": [
+        2043456,
+        41472,
+        "c81b00fc2783f1bc207bc72adfd3ec42bfced982421843a4172b81bc0c7caad9"
+      ],
+      "ss460-q35:prompt": [
+        2084928,
+        27264,
+        "683b89a6f79ded844b293b77369ea28a5557e7e2d63bd1121a902ffcca5a4bad"
+      ],
+      "ss460-q35:answer": [
+        2112192,
+        39360,
+        "bc9716fe07975eb3e376537ef1616c3bfa8b5b722df5020791ac9d0120b2883d"
+      ],
+      "ss460-q36:prompt": [
+        2151552,
+        28032,
+        "d25be257cf43cfe840c44b1e3134920eb0f310784d37fd7b453d94a1d1f02f77"
+      ],
+      "ss460-q36:answer": [
+        2179584,
+        37440,
+        "84a60711ffac7ccc328066669d8d5d8fa3031baa1e3207087eb40571d19051ca"
+      ],
+      "ss460-q37:prompt": [
+        2217024,
+        25344,
+        "58aa178c0cbb8d841452aad19e108d3c1ff2bdb24b615b5c0ec37bdc205c16fd"
+      ],
+      "ss460-q37:answer": [
+        2242368,
+        35520,
+        "298c9bdaf7fc905b475c196be9db9d4fca4876bdc59172181d719db11938d7e3"
+      ],
+      "ss460-q38:prompt": [
+        2277888,
+        28416,
+        "788c531824ef94e0dc241dec5e80a8115ade9b15d314876c6a7c61825c3a5f60"
+      ],
+      "ss460-q38:answer": [
+        2306304,
+        38784,
+        "8f71edc18c8de9636dfdb809bb3cdfc8c0d24e6e8a6206bcbffc1ca3f6abf295"
+      ],
+      "ss460-q39:prompt": [
+        2345088,
+        35904,
+        "bd441fa810e23ccde8e666a89f6e3753c517006972deb584bfaafc818769ed71"
+      ],
+      "ss460-q39:answer": [
+        2380992,
+        40704,
+        "dfd0077462d38d35798853c8b2ab8f00da2fba1273fd4b6da6e5b1258905ef0f"
+      ],
+      "ss460-q40:prompt": [
+        2421696,
+        35328,
+        "6f812d97fd8b34a7dbcc22006e74e4cdfc9062cbf44347ca826d6d110473bb30"
+      ],
+      "ss460-q40:answer": [
+        2457024,
+        33408,
+        "4b72a2c84742ed5ed3380df2cc6b495ce4a513126369075cbfbbc770e864fa98"
+      ],
+      "ss460-q41:prompt": [
+        2490432,
+        30528,
+        "0d0426d1c8a35040795b1355137aa5332c4990ef76a11e79d66f93f26be5c4c2"
+      ],
+      "ss460-q41:answer": [
+        2520960,
+        40896,
+        "51c672ff8645d5fe81d2a95a24a7cf50e82c7038b3a81fbe63461bc38085ee13"
+      ],
+      "ss460-q42:prompt": [
+        2561856,
+        35520,
+        "07c1be98a90cc2d283a96bb778c45540cfe9c5f4cc1a79a332aa0ce762a20755"
+      ],
+      "ss460-q42:answer": [
+        2597376,
+        40512,
+        "a17a288fa08249d44ea71aaa026a8688b05ec3a5444072c64aee99fcab460da4"
+      ],
+      "ss460-q43:prompt": [
+        2637888,
+        37824,
+        "7ba34a383df74ff9447567c41d2391ed8fe349214bcf01464ceaa6fd846dab4c"
+      ],
+      "ss460-q43:answer": [
+        2675712,
+        40128,
+        "0f76a62932533894c61a34ce035255a3ef43f8e57fa5097d3b3523504ecace7a"
+      ],
+      "ss460-q44:prompt": [
+        2715840,
+        41088,
+        "9c78658f93d3012cac366e6cdcdb6a5af33f2032232476e7cb6d4d3d8d5a120e"
+      ],
+      "ss460-q44:answer": [
+        2756928,
+        40128,
+        "e1c9a6d07c57a12b16c40220c2c933188f19174667d171305e01ebe8d255ae43"
+      ],
+      "ss460-q45:prompt": [
+        2797056,
+        32064,
+        "b163c84d78051da8a896a4afefcce2a944b47b69b2eadde81f879441c0d8cff1"
+      ],
+      "ss460-q45:answer": [
+        2829120,
+        43776,
+        "98bc2e761d3f43e6aa258211c1932322e56895bed76b7316dfaff25327b5aead"
+      ],
+      "ss460-q46:prompt": [
+        2872896,
+        33408,
+        "5866887487bf8b0f415e9a1a5b485d641b4c3044564feb1378f6118339cc589a"
+      ],
+      "ss460-q46:answer": [
+        2906304,
+        42048,
+        "d95cc602f714791ad2ee28e432827532c8970053c7e871d5f513aa51b0b7c2fa"
+      ],
+      "ss460-q47:prompt": [
+        2948352,
+        28608,
+        "e5c0ad0e5d6421448725bbe9e347d711b1684c61c0376249699d96e9ada2cc54"
+      ],
+      "ss460-q47:answer": [
+        2976960,
+        38976,
+        "89eac2695170f989f19cc4d0e56a5f337b888b2faed4b5771a82060598568618"
+      ],
+      "ss460-q48:prompt": [
+        3015936,
+        47040,
+        "481ecba91384d4e5ab07e5c6cb7d8ab7afb4e31ec5ecf03ca3bf98bc0a21530a"
+      ],
+      "ss460-q48:answer": [
+        3062976,
+        49536,
+        "d4c6607a27f7ee70dacff69c53dce06bc5018a593814ea863ec351857d8ae14f"
+      ],
+      "ss460-q49:prompt": [
+        3112512,
+        42816,
+        "d9b5afce21d6952885aa2e8c76bd22501829c6a2d9457a2c4f9e770eb57ed6f9"
+      ],
+      "ss460-q49:answer": [
+        3155328,
+        41664,
+        "6b380b379e2f455e634083307f79dc26348b2089ac719886c9956476e06eb1c7"
+      ],
+      "ss460-q50:prompt": [
+        3196992,
+        35136,
+        "7ec3b1271ea3b6d3690f7025508b55d5baa1b259bcab0650df396a505620ab02"
+      ],
+      "ss460-q50:answer": [
+        3232128,
+        45120,
+        "dbb74a53aab785f9f69f497b2056bcff092bd26ec21e044ae068a688b727d133"
+      ]
+    }
+  }
+}

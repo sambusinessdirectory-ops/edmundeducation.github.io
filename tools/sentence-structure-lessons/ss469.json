@@ -1,0 +1,1745 @@
+{
+  "id": "ss469",
+  "order": 469,
+  "slug": "the-reverse-is-also-true",
+  "title": "「The reverse is also true」表示反過來也成立",
+  "titleZh": "「The reverse is also true」表示反過來也成立",
+  "titleEn": "Using “The reverse is also true” when a relationship holds in both directions",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss469-formula-01",
+      "formula": "A + verb + B. The reverse is also true.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss469-example-01",
+      "en": "Reading can improve writing. The reverse is also true.",
+      "zh": "閱讀可以改善寫作。反過來也一樣。",
+      "highlight": "The reverse is also true."
+    },
+    {
+      "id": "ss469-example-02",
+      "en": "Teachers learn from pupils. The reverse is also true.",
+      "zh": "老師向學生學習。反過來也一樣。",
+      "highlight": "The reverse is also true."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss469-benefit-01",
+      "zh": "談到閱讀和寫作時，第一句先說閱讀對寫作的幫助。第二句表示寫作也可以改善閱讀，毋須重複同一組詞語。",
+      "en": "In the first example, start with the benefit of reading for writing. The second sentence tells readers that writing can also improve reading without repeating the same words.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss469-benefit-02",
+      "zh": "想先說讀者可能忽略的一面，可以把它放在第一句。例如第二個例句先說老師向學生學習，再補充學生也向老師學習。",
+      "en": "Draw attention to the less obvious direction by putting it first. The second example starts with teachers learning from pupils, then adds that pupils learn from teachers too.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss469-benefit-03",
+      "zh": "比較「Rain can delay a match.」和「Fog can delay a match.」。兩句只換了天氣情況，球賽並不會令天氣延誤。學會把雙方對調，有助判斷甚麼時候適合用本句型。",
+      "en": "Compare “Rain can delay a match” and “Fog can delay a match”. Only the weather changes, and a match cannot delay the weather. Swapping the two roles helps you check when this pattern fits.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss469-rule-01",
+      "zh": "先找出 A 對 B 的關係，再把 A 和 B 對調試讀一次。若原句確認兩個方向都成立，就保留第一個方向，用「The reverse is also true.」代替第二個。",
+      "en": "Find the relationship from A to B. Read it again with A and B exchanged. If the source confirms both directions, keep the first and replace the second with “The reverse is also true.”",
+      "examples": [
+        "Anna helps Joe. Joe also helps Anna.",
+        "Anna helps Joe. The reverse is also true."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss469-rule-02",
+      "zh": "留意 reverse 在這裏是名詞，前面要有 The。第二句的 is 放在 also 前面。即使第一句說過去的事，現在評論這個說法是否成立，仍可用 is。",
+      "en": "Here “reverse” is a noun preceded by “The”. Put “is” before “also”. Even after a statement about the past, use “is” to comment now on the truth of that statement.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss469-rule-03",
+      "zh": "遇到「each other」，先寫 and 前的一方作主語，另一方放在原來 each other 的位置。若用「each other’s」表示所屬，就寫出另一方的所有格。在一般現在式中，主語若改為第三身單數，help 便要改成 helps。保留原有的介詞，例如 learn 後的 from。",
+      "en": "For “each other”, make the first party the subject and put the other party in place of “each other”. For “each other’s”, use the possessive form of the other party. In the present simple, change “help” to “helps” for a third-person singular subject. Retain prepositions such as “from” after “learn”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss469-rule-04",
+      "zh": "原句用「and vice versa」已表示反過來也一樣。改寫時先在前一部分加句號，再寫指定的第二句。保留 can、often 等字眼，因為兩個方向都有同樣的限制。",
+      "en": "“And vice versa” already signals the return direction. End the first part with a full stop and add the required second sentence. Keep words such as “can” and “often”, which apply to both directions.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss469-rule-05",
+      "zh": "原句如用 mutual 形容信任或欣賞，表示雙方都有相同的感受。先保留第一個方向的完整句子，再用指定句子帶出另一個方向。",
+      "en": "“Mutual” means both sides share the feeling, such as trust or appreciation. Keep the complete clause giving the first direction and use the required sentence for the second.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss469-rule-06",
+      "zh": "若原句是問答，須確認答句也支持第二個方向。若原句以「Just as」引出第一個方向，改寫時刪去這個連接語，保留其後的內容。",
+      "en": "In a question and reply, check that the reply supports the other direction too. If “Just as” introduces the first direction, drop that link and keep the clause it introduces.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss469-rule-07",
+      "zh": "這裏的 also 表示首句仍然成立。「The opposite is true.」則用來糾正首句的說法。例如「Tom likes Pat.」的反向關係是 Pat 喜歡 Tom，並非 Tom 不喜歡 Pat。",
+      "en": "“Also” confirms the first statement still stands. “The opposite is true” corrects a claim. For “Tom likes Pat”, the reverse is that Pat likes Tom. Negating Tom’s feelings would change the claim.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題寫成兩句，先寫原句中第一個方向的關係，再加「The reverse is also true.」。保留原意、時態、語態和所有限制。",
+      "若原句把雙方並列，先寫排在前面的一方。把問答改為陳述句，注意主謂一致，保留介詞和交代情境的字眼。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Write two sentences. State the first direction given and then add “The reverse is also true.” Keep the meaning, tense, voice and any qualifications.",
+      "If both parties are named together, start with the one named first. Turn questions and replies into statements. Check agreement and retain prepositions and details setting the scene.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss469-q01",
+      "number": 1,
+      "prompt": "I trust you. You trust me too.",
+      "promptZh": "我信任你。你也信任我。",
+      "starter": "I",
+      "answer": "I trust you. The reverse is also true.",
+      "answerZh": "我信任你。反過來也一樣。",
+      "highlight": "I trust you. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q02",
+      "number": 2,
+      "prompt": "We help them, and they help us.",
+      "promptZh": "我們幫助他們，他們也幫助我們。",
+      "starter": "We",
+      "answer": "We help them. The reverse is also true.",
+      "answerZh": "我們幫助他們。反過來也一樣。",
+      "highlight": "We help them. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q03",
+      "number": 3,
+      "prompt": "Ken and Jo like each other.",
+      "promptZh": "健和祖互相喜歡。",
+      "starter": "Ken",
+      "answer": "Ken likes Jo. The reverse is also true.",
+      "answerZh": "健喜歡祖。反過來也一樣。",
+      "highlight": "Ken likes Jo. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q04",
+      "number": 4,
+      "prompt": "Dogs can chase cats, and vice versa.",
+      "promptZh": "狗會追貓，貓也會追狗。",
+      "starter": "Dogs",
+      "answer": "Dogs can chase cats. The reverse is also true.",
+      "answerZh": "狗會追貓。反過來也一樣。",
+      "highlight": "Dogs can chase cats. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q05",
+      "number": 5,
+      "prompt": "Mum calls me, and I call her.",
+      "promptZh": "媽媽打電話給我，我也打電話給她。",
+      "starter": "Mum",
+      "answer": "Mum calls me. The reverse is also true.",
+      "answerZh": "媽媽打電話給我。反過來也一樣。",
+      "highlight": "Mum calls me. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q06",
+      "number": 6,
+      "prompt": "Tim supports Ray. Ray supports Tim too.",
+      "promptZh": "添支持雷。雷也支持添。",
+      "starter": "Tim",
+      "answer": "Tim supports Ray. The reverse is also true.",
+      "answerZh": "添支持雷。反過來也一樣。",
+      "highlight": "Tim supports Ray. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q07",
+      "number": 7,
+      "prompt": "Liz and Eve need each other.",
+      "promptZh": "莉絲和伊芙互相需要。",
+      "starter": "Liz",
+      "answer": "Liz needs Eve. The reverse is also true.",
+      "answerZh": "莉絲需要伊芙。反過來也一樣。",
+      "highlight": "Liz needs Eve. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q08",
+      "number": 8,
+      "prompt": "Does she help him? Yes, and he helps her.",
+      "promptZh": "她有幫助他嗎？有，他也幫助她。",
+      "starter": "She",
+      "answer": "She helps him. The reverse is also true.",
+      "answerZh": "她幫助他。反過來也一樣。",
+      "highlight": "She helps him. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q09",
+      "number": 9,
+      "prompt": "Class A visits Class B, and vice versa.",
+      "promptZh": "甲班到乙班參觀，乙班也到甲班參觀。",
+      "starter": "Class",
+      "answer": "Class A visits Class B. The reverse is also true.",
+      "answerZh": "甲班到乙班參觀。反過來也一樣。",
+      "highlight": "Class A visits Class B. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q10",
+      "number": 10,
+      "prompt": "I teach Dad. Dad teaches me too.",
+      "promptZh": "我教爸爸。爸爸也教我。",
+      "starter": "I",
+      "answer": "I teach Dad. The reverse is also true.",
+      "answerZh": "我教爸爸。反過來也一樣。",
+      "highlight": "I teach Dad. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q11",
+      "number": 11,
+      "prompt": "Just as friends can become neighbours, neighbours can become friends.",
+      "promptZh": "正如朋友可以成為鄰居，鄰居也可以成為朋友。",
+      "starter": "Friends",
+      "answer": "Friends can become neighbours. The reverse is also true.",
+      "answerZh": "朋友可以成為鄰居。反過來也一樣。",
+      "highlight": "Friends can become neighbours. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q12",
+      "number": 12,
+      "prompt": "Kevin and May cheer for each other.",
+      "promptZh": "凱文和阿美互相打氣。",
+      "starter": "Kevin",
+      "answer": "Kevin cheers for May. The reverse is also true.",
+      "answerZh": "凱文為阿美打氣。反過來也一樣。",
+      "highlight": "Kevin cheers for May. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss469-q13",
+      "number": 13,
+      "prompt": "Parents can surprise children, and vice versa.",
+      "promptZh": "父母會令孩子感到意外，孩子也會令父母感到意外。",
+      "starter": "Parents",
+      "answer": "Parents can surprise children. The reverse is also true.",
+      "answerZh": "父母會令孩子感到意外。反過來也一樣。",
+      "highlight": "Parents can surprise children. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q14",
+      "number": 14,
+      "prompt": "We learn from visitors, and visitors learn from us.",
+      "promptZh": "我們向訪客學習，訪客也向我們學習。",
+      "starter": "We",
+      "answer": "We learn from visitors. The reverse is also true.",
+      "answerZh": "我們向訪客學習。反過來也一樣。",
+      "highlight": "We learn from visitors. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q15",
+      "number": 15,
+      "prompt": "Does Ben check his younger sister’s homework? Yes, and she checks his.",
+      "promptZh": "阿賓會檢查妹妹的功課嗎？會，妹妹也會檢查他的功課。",
+      "starter": "Ben",
+      "answer": "Ben checks his younger sister’s homework. The reverse is also true.",
+      "answerZh": "阿賓會檢查妹妹的功課。反過來也一樣。",
+      "highlight": "Ben checks his younger sister’s homework. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q16",
+      "number": 16,
+      "prompt": "Sam is inspired by Ella, and Ella is inspired by Sam.",
+      "promptZh": "森姆受到艾拉啟發，艾拉也受到森姆啟發。",
+      "starter": "Sam",
+      "answer": "Sam is inspired by Ella. The reverse is also true.",
+      "answerZh": "森姆受到艾拉啟發。反過來也一樣。",
+      "highlight": "Sam is inspired by Ella. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q17",
+      "number": 17,
+      "prompt": "Music can inspire dance. Dance can inspire music too.",
+      "promptZh": "音樂可以啟發舞蹈創作。舞蹈也可以啟發音樂創作。",
+      "starter": "Music",
+      "answer": "Music can inspire dance. The reverse is also true.",
+      "answerZh": "音樂可以啟發舞蹈創作。反過來也一樣。",
+      "highlight": "Music can inspire dance. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q18",
+      "number": 18,
+      "prompt": "The team trusts the coach, and the trust is mutual.",
+      "promptZh": "球隊信任教練，這份信任是相互的。",
+      "starter": "The",
+      "answer": "The team trusts the coach. The reverse is also true.",
+      "answerZh": "球隊信任教練。反過來也一樣。",
+      "highlight": "The team trusts the coach. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q19",
+      "number": 19,
+      "prompt": "Just as buyers can rate sellers, sellers can rate buyers.",
+      "promptZh": "正如買家可以為賣家評分，賣家也可以為買家評分。",
+      "starter": "Buyers",
+      "answer": "Buyers can rate sellers. The reverse is also true.",
+      "answerZh": "買家可以為賣家評分。反過來也一樣。",
+      "highlight": "Buyers can rate sellers. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q20",
+      "number": 20,
+      "prompt": "I played my older brother’s songs on the piano, and he played mine on the piano.",
+      "promptZh": "我用鋼琴彈奏哥哥的歌曲，他也用鋼琴彈奏我的歌曲。",
+      "starter": "I",
+      "answer": "I played my older brother’s songs on the piano. The reverse is also true.",
+      "answerZh": "我用鋼琴彈奏哥哥的歌曲。反過來也一樣。",
+      "highlight": "I played my older brother’s songs on the piano. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q21",
+      "number": 21,
+      "prompt": "Players are encouraged by fans. Fans are encouraged by players too.",
+      "promptZh": "球員受到球迷鼓勵。球迷也受到球員鼓勵。",
+      "starter": "Players",
+      "answer": "Players are encouraged by fans. The reverse is also true.",
+      "answerZh": "球員受到球迷鼓勵。反過來也一樣。",
+      "highlight": "Players are encouraged by fans. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q22",
+      "number": 22,
+      "prompt": "Speaking can improve listening, and vice versa.",
+      "promptZh": "練習說話可以改善聆聽能力，練習聆聽也可以改善說話能力。",
+      "starter": "Speaking",
+      "answer": "Speaking can improve listening. The reverse is also true.",
+      "answerZh": "練習說話可以改善聆聽能力。反過來也一樣。",
+      "highlight": "Speaking can improve listening. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q23",
+      "number": 23,
+      "prompt": "Annie and Tom often borrow books from each other.",
+      "promptZh": "安妮和湯姆經常互相借書。",
+      "starter": "Annie",
+      "answer": "Annie often borrows books from Tom. The reverse is also true.",
+      "answerZh": "安妮經常向湯姆借書。反過來也一樣。",
+      "highlight": "Annie often borrows books from Tom. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q24",
+      "number": 24,
+      "prompt": "Just as work can affect life at home, life at home can affect work.",
+      "promptZh": "正如工作可以影響家庭生活，家庭生活也可以影響工作。",
+      "starter": "Work",
+      "answer": "Work can affect life at home. The reverse is also true.",
+      "answerZh": "工作可以影響家庭生活。反過來也一樣。",
+      "highlight": "Work can affect life at home. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q25",
+      "number": 25,
+      "prompt": "Can writers learn from their readers? Yes, and readers can learn from writers.",
+      "promptZh": "作家可以向讀者學習嗎？可以，讀者也可以向作家學習。",
+      "starter": "Writers",
+      "answer": "Writers can learn from their readers. The reverse is also true.",
+      "answerZh": "作家可以向讀者學習。反過來也一樣。",
+      "highlight": "Writers can learn from their readers. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss469-q26",
+      "number": 26,
+      "prompt": "Our school lends books to the museum. The museum lends books to our school too.",
+      "promptZh": "我們學校借書給博物館。博物館也借書給我們學校。",
+      "starter": "Our",
+      "answer": "Our school lends books to the museum. The reverse is also true.",
+      "answerZh": "我們學校借書給博物館。反過來也一樣。",
+      "highlight": "Our school lends books to the museum. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q27",
+      "number": 27,
+      "prompt": "The girls do not interrupt the boys, and the boys do not interrupt the girls.",
+      "promptZh": "女孩不會打斷男孩說話，男孩也不會打斷女孩說話。",
+      "starter": "The",
+      "answer": "The girls do not interrupt the boys. The reverse is also true.",
+      "answerZh": "女孩不會打斷男孩說話。反過來也一樣。",
+      "highlight": "The girls do not interrupt the boys. The reverse is also true.",
+      "acceptedAnswers": [
+        "The girls don't interrupt the boys. The reverse is also true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q28",
+      "number": 28,
+      "prompt": "My father relies on my mother, and the dependence is mutual.",
+      "promptZh": "爸爸依靠媽媽，兩人互相依靠。",
+      "starter": "My",
+      "answer": "My father relies on my mother. The reverse is also true.",
+      "answerZh": "爸爸依靠媽媽。反過來也一樣。",
+      "highlight": "My father relies on my mother. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q29",
+      "number": 29,
+      "prompt": "Art can influence fashion in our city, and vice versa.",
+      "promptZh": "藝術可以影響本市的時裝潮流，本市的時裝潮流也可以影響藝術。",
+      "starter": "Art",
+      "answer": "Art can influence fashion in our city. The reverse is also true.",
+      "answerZh": "藝術可以影響本市的時裝潮流。反過來也一樣。",
+      "highlight": "Art can influence fashion in our city. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q30",
+      "number": 30,
+      "prompt": "Our school was invited by their school, and their school was invited by ours.",
+      "promptZh": "我們學校當時獲他們學校邀請，他們學校也獲我們學校邀請。",
+      "starter": "Our",
+      "answer": "Our school was invited by their school. The reverse is also true.",
+      "answerZh": "我們學校當時獲他們學校邀請。反過來也一樣。",
+      "highlight": "Our school was invited by their school. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q31",
+      "number": 31,
+      "prompt": "Just as new teachers can learn from experienced teachers, experienced teachers can learn from new teachers.",
+      "promptZh": "正如新入職教師可以向資深教師學習，資深教師也可以向新教師學習。",
+      "starter": "New",
+      "answer": "New teachers can learn from experienced teachers. The reverse is also true.",
+      "answerZh": "新入職教師可以向資深教師學習。反過來也一樣。",
+      "highlight": "New teachers can learn from experienced teachers. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q32",
+      "number": 32,
+      "prompt": "Can a speaker make an audience nervous? Yes, and an audience can make a speaker nervous.",
+      "promptZh": "講者可以令聽眾緊張嗎？可以，聽眾也可以令講者緊張。",
+      "starter": "A",
+      "answer": "A speaker can make an audience nervous. The reverse is also true.",
+      "answerZh": "講者可以令聽眾緊張。反過來也一樣。",
+      "highlight": "A speaker can make an audience nervous. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q33",
+      "number": 33,
+      "prompt": "My older sister and her friend often draw pictures of each other.",
+      "promptZh": "姐姐和她的朋友經常互相畫像。",
+      "starter": "My",
+      "answer": "My older sister often draws pictures of her friend. The reverse is also true.",
+      "answerZh": "姐姐經常畫她朋友的肖像。反過來也一樣。",
+      "highlight": "My older sister often draws pictures of her friend. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q34",
+      "number": 34,
+      "prompt": "Tram passengers can change to the bus here, and bus passengers can change to the tram here.",
+      "promptZh": "電車乘客可以在這裏轉乘巴士，巴士乘客也可以在這裏轉乘電車。",
+      "starter": "Tram",
+      "answer": "Tram passengers can change to the bus here. The reverse is also true.",
+      "answerZh": "電車乘客可以在這裏轉乘巴士。反過來也一樣。",
+      "highlight": "Tram passengers can change to the bus here. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q35",
+      "number": 35,
+      "prompt": "Our captain was praised by the team, and the team was praised by our captain.",
+      "promptZh": "我們的隊長當時獲隊員稱讚，隊員也獲隊長稱讚。",
+      "starter": "Our",
+      "answer": "Our captain was praised by the team. The reverse is also true.",
+      "answerZh": "我們的隊長當時獲隊員稱讚。反過來也一樣。",
+      "highlight": "Our captain was praised by the team. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q36",
+      "number": 36,
+      "prompt": "The singers listened carefully to the dancers’ suggestions. The dancers listened carefully to the singers’ suggestions too.",
+      "promptZh": "歌手仔細聆聽舞蹈員的意見。舞蹈員也仔細聆聽歌手的意見。",
+      "starter": "The",
+      "answer": "The singers listened carefully to the dancers’ suggestions. The reverse is also true.",
+      "answerZh": "歌手仔細聆聽舞蹈員的意見。反過來也一樣。",
+      "highlight": "The singers listened carefully to the dancers’ suggestions. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q37",
+      "number": 37,
+      "prompt": "In small towns, local businesses can support schools, and vice versa.",
+      "promptZh": "在小鎮裏，地區商戶可以支持學校，學校也可以支持地區商戶。",
+      "starter": "In",
+      "answer": "In small towns, local businesses can support schools. The reverse is also true.",
+      "answerZh": "在小鎮裏，地區商戶可以支持學校。反過來也一樣。",
+      "highlight": "In small towns, local businesses can support schools. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q38",
+      "number": 38,
+      "prompt": "My flatmate and I respect each other’s need for quiet.",
+      "promptZh": "室友和我都尊重對方對安靜環境的需要。",
+      "starter": "My",
+      "answer": "My flatmate respects my need for quiet. The reverse is also true.",
+      "answerZh": "我的室友尊重我對安靜環境的需要。反過來也一樣。",
+      "highlight": "My flatmate respects my need for quiet. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss469-q39",
+      "number": 39,
+      "prompt": "Just as people in the hall can disturb people outside, people outside can disturb people in the hall.",
+      "promptZh": "正如禮堂內的人可能滋擾外面的人，外面的人也可能滋擾禮堂內的人。",
+      "starter": "People",
+      "answer": "People in the hall can disturb people outside. The reverse is also true.",
+      "answerZh": "禮堂內的人可能滋擾外面的人。反過來也一樣。",
+      "highlight": "People in the hall can disturb people outside. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss469-q40",
+      "number": 40,
+      "prompt": "My father never uses my phone without asking, and I never use his without asking.",
+      "promptZh": "爸爸從不擅自使用我的電話，我也從不擅自使用他的電話。",
+      "starter": "My",
+      "answer": "My father never uses my phone without asking. The reverse is also true.",
+      "answerZh": "爸爸從不擅自使用我的電話。反過來也一樣。",
+      "highlight": "My father never uses my phone without asking. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss469-q41",
+      "number": 41,
+      "prompt": "The researchers who visited us were helped by our teachers. Our teachers were also helped by the researchers who visited us.",
+      "promptZh": "來訪的研究員得到我們老師的幫助。我們的老師也得到來訪研究員的幫助。",
+      "starter": "The",
+      "answer": "The researchers who visited us were helped by our teachers. The reverse is also true.",
+      "answerZh": "來訪的研究員得到我們老師的幫助。反過來也一樣。",
+      "highlight": "The researchers who visited us were helped by our teachers. The reverse is also true.",
+      "acceptedAnswers": [
+        "The researchers that visited us were helped by our teachers. The reverse is also true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss469-q42",
+      "number": 42,
+      "prompt": "The team in red and the team in blue could hear each other clearly.",
+      "promptZh": "紅隊和藍隊可以清楚聽見對方的聲音。",
+      "starter": "The",
+      "answer": "The team in red could hear the team in blue clearly. The reverse is also true.",
+      "answerZh": "紅隊可以清楚聽見藍隊的聲音。反過來也一樣。",
+      "highlight": "The team in red could hear the team in blue clearly. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss469-q43",
+      "number": 43,
+      "prompt": "Runners should give cyclists enough space on the path. Cyclists should give runners enough space there too.",
+      "promptZh": "跑步的人應在小徑上給踏單車的人留足夠空間。踏單車的人也應在那裏給跑步的人留足夠空間。",
+      "starter": "Runners",
+      "answer": "Runners should give cyclists enough space on the path. The reverse is also true.",
+      "answerZh": "跑步的人應在小徑上給踏單車的人留足夠空間。反過來也一樣。",
+      "highlight": "Runners should give cyclists enough space on the path. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss469-q44",
+      "number": 44,
+      "prompt": "Can young players teach experienced coaches something new? Yes, and the coaches can teach the players something new too.",
+      "promptZh": "年輕球員能教資深教練新事物嗎？能，教練也能教球員新事物。",
+      "starter": "Young",
+      "answer": "Young players can teach experienced coaches something new. The reverse is also true.",
+      "answerZh": "年輕球員能教資深教練新事物。反過來也一樣。",
+      "highlight": "Young players can teach experienced coaches something new. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss469-q45",
+      "number": 45,
+      "prompt": "People who live in towns sometimes move to villages, and vice versa.",
+      "promptZh": "住在城鎮的人有時會搬到鄉村，住在鄉村的人有時也會搬到城鎮。",
+      "starter": "People",
+      "answer": "People who live in towns sometimes move to villages. The reverse is also true.",
+      "answerZh": "住在城鎮的人有時會搬到鄉村。反過來也一樣。",
+      "highlight": "People who live in towns sometimes move to villages. The reverse is also true.",
+      "acceptedAnswers": [
+        "People that live in towns sometimes move to villages. The reverse is also true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss469-q46",
+      "number": 46,
+      "prompt": "During the lunch rush, just as the cooks rely on the waiters, the waiters rely on the cooks.",
+      "promptZh": "午市繁忙時，正如廚師要靠侍應幫忙，侍應也要靠廚師幫忙。",
+      "starter": "During",
+      "answer": "During the lunch rush, the cooks rely on the waiters. The reverse is also true.",
+      "answerZh": "午市繁忙時，廚師要靠侍應幫忙。反過來也一樣。",
+      "highlight": "During the lunch rush, the cooks rely on the waiters. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss469-q47",
+      "number": 47,
+      "prompt": "The designers at our company value the work of the printers, and the appreciation is mutual.",
+      "promptZh": "我們公司的設計師欣賞印刷工人的工作，雙方互相欣賞。",
+      "starter": "The",
+      "answer": "The designers at our company value the work of the printers. The reverse is also true.",
+      "answerZh": "我們公司的設計師欣賞印刷工人的工作。反過來也一樣。",
+      "highlight": "The designers at our company value the work of the printers. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss469-q48",
+      "number": 48,
+      "prompt": "People near the screen could not see those at the back. Those at the back could not see people near the screen either.",
+      "promptZh": "銀幕附近的人看不到後面的人。後面的人也看不到銀幕附近的人。",
+      "starter": "People",
+      "answer": "People near the screen could not see those at the back. The reverse is also true.",
+      "answerZh": "銀幕附近的人看不到後面的人。反過來也一樣。",
+      "highlight": "People near the screen could not see those at the back. The reverse is also true.",
+      "acceptedAnswers": [
+        "People near the screen couldn't see those at the back. The reverse is also true."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss469-q49",
+      "number": 49,
+      "prompt": "In our workshops, children often teach adults how to use new tools, and adults often teach children how to use them.",
+      "promptZh": "在我們的工作坊裏，孩子經常教成人使用新工具，成人也經常教孩子使用這些工具。",
+      "starter": "In",
+      "answer": "In our workshops, children often teach adults how to use new tools. The reverse is also true.",
+      "answerZh": "在我們的工作坊裏，孩子經常教成人使用新工具。反過來也一樣。",
+      "highlight": "In our workshops, children often teach adults how to use new tools. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss469-q50",
+      "number": 50,
+      "prompt": "My cousin in London and my cousin in Hong Kong regularly write to each other.",
+      "promptZh": "我住在倫敦的表親和住在香港的表親經常互相通信。",
+      "starter": "My",
+      "answer": "My cousin in London regularly writes to my cousin in Hong Kong. The reverse is also true.",
+      "answerZh": "我住在倫敦的表親經常寫信給住在香港的表親。反過來也一樣。",
+      "highlight": "My cousin in London regularly writes to my cousin in Hong Kong. The reverse is also true.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "A + verb + B. The reverse is also true.",
+  "example": "Reading can improve writing. The reverse is also true.",
+  "exampleZh": "閱讀可以改善寫作。反過來也一樣。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss469.pdf",
+    "briefPage": 124,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "578abc3f8759993e439fef41501311b2bffddfd311d148c7f457ac5336ef4fc2",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss469.08174f38406d881d5ed3c6b88f9f67a1.bin",
+    "bytes": 3733824,
+    "sha256": "08174f38406d881d5ed3c6b88f9f67a118341350e0e1147189fb723b3e9373d7",
+    "ranges": {
+      "ss469-example-01": [
+        0,
+        34560,
+        "3cb249e2612502273d2e907296b78ce3180cb2d8b58bf4469e2543cf112bac70"
+      ],
+      "ss469-example-02": [
+        34560,
+        32448,
+        "6dc380b50145950ac4db0094233def0f3784df0dd6cdeb7ce0b199fd4a2ff7e3"
+      ],
+      "ss469-q01:prompt": [
+        67008,
+        20352,
+        "8e16b5014642538d67fac5cbfa8bbe9998ce75279b06235a8d73b8412e7568c3"
+      ],
+      "ss469-q01:answer": [
+        87360,
+        25152,
+        "0b51ee9fe7e3637f92fd5f16394179e2fec6f63d6c70ee83f75fc0aca8f07c11"
+      ],
+      "ss469-q02:prompt": [
+        112512,
+        19392,
+        "f1e741f3e0a4107f0cb682f7f426cde5f7ab0a202654f9dd19aa27f21f08fbc4"
+      ],
+      "ss469-q02:answer": [
+        131904,
+        24576,
+        "f0720783beb31913658064f18dd34b8aa2a4bdca31e25f0a8752359f763ad2fe"
+      ],
+      "ss469-q03:prompt": [
+        156480,
+        19776,
+        "49b0dd853c7a7e36faf0458ff9dcf6c97bf3c6b683341ac45429c8efb836487f"
+      ],
+      "ss469-q03:answer": [
+        176256,
+        26688,
+        "4c8d4607e3f257fd91fdc7eec04ad50b5552ba4aa4056f333b5c4fb27250bbff"
+      ],
+      "ss469-q04:prompt": [
+        202944,
+        25728,
+        "baf8b0beac824ea98d2a883dd6447cb3ee1c2b6844b7486e7bb4caf08eb18b54"
+      ],
+      "ss469-q04:answer": [
+        228672,
+        31296,
+        "2445ea627c061ce81716686d22bf5f9047c06a768bad41466d5e8537bd60d2d2"
+      ],
+      "ss469-q05:prompt": [
+        259968,
+        20352,
+        "ff67062a0e2cd6ef6fa37ccb351e532df5542e9898195136f15f35b6a4498e57"
+      ],
+      "ss469-q05:answer": [
+        280320,
+        26304,
+        "9514cad23dcc8748e27a35619d4e2c380dd5903b33024fd2be44b3fbe10c6409"
+      ],
+      "ss469-q06:prompt": [
+        306624,
+        26688,
+        "f92af01bac77097dd9df0d98122bc673d22fe7509893c7e61397cc3af98fcc68"
+      ],
+      "ss469-q06:answer": [
+        333312,
+        28608,
+        "4ea5ea9d384a1406345a5c942fbc290a5f48fd543f63ab7f1eb852a229448b12"
+      ],
+      "ss469-q07:prompt": [
+        361920,
+        20352,
+        "e3e06d601120ed5486f79f079155d5c2c140eb9afc3487483052b6d8025f541d"
+      ],
+      "ss469-q07:answer": [
+        382272,
+        26688,
+        "c6e6c8cff3f0edb867db9d5010c5d0ce3d3beb0b80a4b49eedd7f64e8fac8739"
+      ],
+      "ss469-q08:prompt": [
+        408960,
+        23616,
+        "11ba2fe2933a76f9a2d1397d331483245b4a0d04d623228a986ba986933c9f54"
+      ],
+      "ss469-q08:answer": [
+        432576,
+        24960,
+        "738c64d321426fafc2331be724f60694982b9662f7315654913d7136bc562dbd"
+      ],
+      "ss469-q09:prompt": [
+        457536,
+        26688,
+        "d6fa0ad629be89ea65fd6fb28ae7143e244a9aeec1b3106032d6e818d6e7aed6"
+      ],
+      "ss469-q09:answer": [
+        484224,
+        30720,
+        "6a2198b0b274fa7336cef83997420b67b7d862ef317c449946f2bbc01a6ccaba"
+      ],
+      "ss469-q10:prompt": [
+        514944,
+        24384,
+        "ec719fce70a6abbabc8090ad1a3d6535d6f792ba58ee94ef8dcb8db0be5943e1"
+      ],
+      "ss469-q10:answer": [
+        539328,
+        26304,
+        "d645da380ff54d10a33b12252c03a04c877727987a6cb07ede18da5f159697d3"
+      ],
+      "ss469-q11:prompt": [
+        565632,
+        35520,
+        "da023c78edc647cb446922fd5ed784479095e942171d9b5e110b01cb34722eaf"
+      ],
+      "ss469-q11:answer": [
+        601152,
+        32448,
+        "d25125a569cff0257e50321e991cd4fb067be868c74aaaf037c781fdbbc06e29"
+      ],
+      "ss469-q12:prompt": [
+        633600,
+        21312,
+        "aceabbf01b506c1bf4b2da9e510415eb907410ff63e449bbf2d352df74a92138"
+      ],
+      "ss469-q12:answer": [
+        654912,
+        29760,
+        "c2666ea86e262fd34cc2e80ff0abbaee5ac4a1e06cd74feda0e6cf308a35befb"
+      ],
+      "ss469-q13:prompt": [
+        684672,
+        29184,
+        "f570499b3c3fe7b5e83887307580cca946d4ae3ee720e7ef4e21694fa9cfa567"
+      ],
+      "ss469-q13:answer": [
+        713856,
+        34368,
+        "200a7a23feb13dd83c88a03c80411be5af47a7c6108ff944f1dfd530f885d8a0"
+      ],
+      "ss469-q14:prompt": [
+        748224,
+        28416,
+        "97c98840f6cb8f14dc40e8eb4c21ea647fb06acd9d1dce36927cd86af1fb7732"
+      ],
+      "ss469-q14:answer": [
+        776640,
+        30720,
+        "c1c4c4d7c07b2c67bb72d8edaf5ca6727c5f0e24829c86a28275ddc73e84d97f"
+      ],
+      "ss469-q15:prompt": [
+        807360,
+        37440,
+        "f27146c48de6ed722f55ac95ece50dd50f71348cebb5e1fc19569e20d52101ec"
+      ],
+      "ss469-q15:answer": [
+        844800,
+        37440,
+        "be4d3281bc227d7d807ff1798c12f73b768576bd789c09cf94ff272c42df3c71"
+      ],
+      "ss469-q16:prompt": [
+        882240,
+        35136,
+        "b884dae85716a905c2c7d4881bff6fc2e150e46cb5ccc1a3f7611d5ce5da5fc8"
+      ],
+      "ss469-q16:answer": [
+        917376,
+        33024,
+        "c4c28a32735d615af0fc7ffb8059b4b8161b86046fd89153668ec2d8a4a2cb74"
+      ],
+      "ss469-q17:prompt": [
+        950400,
+        35712,
+        "ae4ffe0c2dacc389be6d85b2fcd77f98a86cc51bf54dfd29cb9050888f2f29f1"
+      ],
+      "ss469-q17:answer": [
+        986112,
+        33024,
+        "022e2ae3b1257490cd62f3cdce08a3327b968f59bdfd4b28a7b6a1c9600ae22e"
+      ],
+      "ss469-q18:prompt": [
+        1019136,
+        27840,
+        "14b7224da8ed7619ece1a284ba1d3776f95572dc01435993a2a797537a841455"
+      ],
+      "ss469-q18:answer": [
+        1046976,
+        31296,
+        "bd5dee6adefb95c179ca7ab392fafe2839c97c62378992a8ef95beb6b3e419e3"
+      ],
+      "ss469-q19:prompt": [
+        1078272,
+        33024,
+        "9d55eb1bf2da378dc9e90043ae6748e29a8b9387776df738135892f19319df15"
+      ],
+      "ss469-q19:answer": [
+        1111296,
+        30912,
+        "fc4d956f99c299eaaf3f32646e6a9b3a1f2239914c57dc755cbbcd6fc9cb5e39"
+      ],
+      "ss469-q20:prompt": [
+        1142208,
+        42048,
+        "cc8f3d41f1147c6168f19aaf56939bbab6679fbccc6559e4760e3391fd807150"
+      ],
+      "ss469-q20:answer": [
+        1184256,
+        41088,
+        "e94e2300532fcdc7ccd646b58e08ce7ace1954839b0e0fcc56d097161adb3fdb"
+      ],
+      "ss469-q21:prompt": [
+        1225344,
+        39360,
+        "eb94017297ea0efd91488a8e17cd1816c440dab53be6c796728c9297e6fbb815"
+      ],
+      "ss469-q21:answer": [
+        1264704,
+        34944,
+        "86d51aabb8c287135e5b4f1c206bb59ce2d95adf42a11e9d0cd4bf3f081728cb"
+      ],
+      "ss469-q22:prompt": [
+        1299648,
+        29568,
+        "f196f88526f9f72ea352f1c29705b4acd4425edad5bb9cbd03b7311eaf90d2b7"
+      ],
+      "ss469-q22:answer": [
+        1329216,
+        34560,
+        "e9170542ec9de0384f2b51611206efc65e5fbf129de7d0c97c148f7327054dba"
+      ],
+      "ss469-q23:prompt": [
+        1363776,
+        26688,
+        "c0545878b9b7299c233efac9e14177eb83520c0c98c6d3110eaf4659871fd185"
+      ],
+      "ss469-q23:answer": [
+        1390464,
+        35904,
+        "319f0e58be87e95fbb7809dad51f770f7789b49f916c99f4b86567f649917af7"
+      ],
+      "ss469-q24:prompt": [
+        1426368,
+        38400,
+        "f5725045e7169c435b489121c382b72824aaa6003e40bcad9b198f0a02160660"
+      ],
+      "ss469-q24:answer": [
+        1464768,
+        34176,
+        "c832d5b113a8db1604255cac166cef36ab839554e2bebb15ecc58c738483f91b"
+      ],
+      "ss469-q25:prompt": [
+        1498944,
+        41280,
+        "237b402c6b23b76b9e9799140ddd08c36b4ce44450cbf3ae3883d0d67c97f2f8"
+      ],
+      "ss469-q25:answer": [
+        1540224,
+        35136,
+        "850cabd952257e34dc3feb4893f097025e53b509a761fd86dbe866d136ae9baa"
+      ],
+      "ss469-q26:prompt": [
+        1575360,
+        40320,
+        "5f4c0b91c3a8cf798560cd4f0c9604e558a360a958b822dad74ecc19d95a77fe"
+      ],
+      "ss469-q26:answer": [
+        1615680,
+        35904,
+        "edbbe2fff4acd1fd4de1177e00d0df31c63ca3766d024da88f11c847962b9829"
+      ],
+      "ss469-q27:prompt": [
+        1651584,
+        39744,
+        "94a7afd02360f4a75c8bb875e6986a6976c154ce06b14f8639a5feb960dc8332"
+      ],
+      "ss469-q27:answer": [
+        1691328,
+        36096,
+        "3fdf6c59779dee0b3843910e29e3305fd8f68a8edf1741fa7cc150f939386747"
+      ],
+      "ss469-q28:prompt": [
+        1727424,
+        34368,
+        "5f91db310722d436dc44eab4e8bdbd5ec543aaf62794c7834c0c76ba72d7969f"
+      ],
+      "ss469-q28:answer": [
+        1761792,
+        33984,
+        "be968c1a5c62151d79f83974325ea59f00a1abcde54702f07f60e09e2a799e4a"
+      ],
+      "ss469-q29:prompt": [
+        1795776,
+        32256,
+        "c078b3aee8e52de8dcb7813a092fc5dd6d49dd9818d51e121fb9cfd35e00494b"
+      ],
+      "ss469-q29:answer": [
+        1828032,
+        38976,
+        "5eb311f6d82476113ccb81d2999acc78a36e0aa596fd572633eb389f6da7c37e"
+      ],
+      "ss469-q30:prompt": [
+        1867008,
+        40896,
+        "53506cb4b15785c26786a8bd94b04c7072978a409639156b77ee9c8e74215252"
+      ],
+      "ss469-q30:answer": [
+        1907904,
+        36864,
+        "c084f2a189d03e31b595e5ea61818600c58a414763db0c8d13daeb4b1c8c52eb"
+      ],
+      "ss469-q31:prompt": [
+        1944768,
+        53952,
+        "5d1938db81f07c5b8daf3864e7a605852dc949b510c969b064fdc44e7611b686"
+      ],
+      "ss469-q31:answer": [
+        1998720,
+        41856,
+        "a070ad35cdc0e6e7c8d10ff0e054f2fecfb21d16cd01f5112103d65bba572609"
+      ],
+      "ss469-q32:prompt": [
+        2040576,
+        47040,
+        "9ebc4a3d35f2cb24795816243fd64c661dbe132311a83b87fb529c261462e679"
+      ],
+      "ss469-q32:answer": [
+        2087616,
+        38592,
+        "45fa3786174270fad51aa4a778b59ed77d09c6eb1ca306b441ff012e72dafc2a"
+      ],
+      "ss469-q33:prompt": [
+        2126208,
+        35136,
+        "72e22963f18f143ad92363d55b114cce44c5b4c6a31aec5b1307a4e5285a0b52"
+      ],
+      "ss469-q33:answer": [
+        2161344,
+        43008,
+        "ac1d33e423e5770055d90a0b9e0d05acfb01a97a6cf12004a9852ec8386b3aed"
+      ],
+      "ss469-q34:prompt": [
+        2204352,
+        46656,
+        "bd66a6f1ac4b06096c5e8c70194ac6ac4785e287a9e23ceb12c4f6179a398c61"
+      ],
+      "ss469-q34:answer": [
+        2251008,
+        39744,
+        "2f7e5d7df99602119884c55fb9784699db0225aa3242780d3140e01a68430eae"
+      ],
+      "ss469-q35:prompt": [
+        2290752,
+        38016,
+        "4f193f7281d64f46b0e285b4cd3821bc273c19c43977c18b68e2477c436eb8ce"
+      ],
+      "ss469-q35:answer": [
+        2328768,
+        34944,
+        "cbed3b1e1ea9ff5d399a493fc1e36ab32fc3e0dad09e1558357b776422b4e093"
+      ],
+      "ss469-q36:prompt": [
+        2363712,
+        57408,
+        "b96568ac54b82d2df6810dc6c23db7e7abb4676df02cafc4ae7eff60c8430492"
+      ],
+      "ss469-q36:answer": [
+        2421120,
+        44352,
+        "303c3a93731379eb8549689f3cd1e4460568340439d566778e99d7b830557dad"
+      ],
+      "ss469-q37:prompt": [
+        2465472,
+        40128,
+        "0182a05bf16c2fab114dc6e87ac6b382669c28801efcd285dac562803fb141fa"
+      ],
+      "ss469-q37:answer": [
+        2505600,
+        45696,
+        "a6c63f251517daeaa532f0eb7eddb684af47fa0b1dd137f9637a22e1d620e764"
+      ],
+      "ss469-q38:prompt": [
+        2551296,
+        31488,
+        "a58f4c163feeff17dea815dc0e379e380590101a1e00baf85145688f28ac3dc9"
+      ],
+      "ss469-q38:answer": [
+        2582784,
+        39552,
+        "0fdaa0e467ee0b2dc0176f6caeed16cbe85a5d9d8703e68510ff96648bb5f1ad"
+      ],
+      "ss469-q39:prompt": [
+        2622336,
+        52032,
+        "90106b1eaf594998433c9a05c07a39c6f128c4cd96fbb19b3143ed151326b971"
+      ],
+      "ss469-q39:answer": [
+        2674368,
+        41088,
+        "5436fe93da970983ed2ef49e86a9d1a1cabcadc0e4e37a060b795376368684fd"
+      ],
+      "ss469-q40:prompt": [
+        2715456,
+        44736,
+        "1af60f34cf46aea86b30eb33982722858b7bfb7c76b22999d34401057a02838c"
+      ],
+      "ss469-q40:answer": [
+        2760192,
+        41856,
+        "cdc753719557e20e3ce662cc595837976cecf1f0161e642101664df2c213f201"
+      ],
+      "ss469-q41:prompt": [
+        2802048,
+        58176,
+        "ee099e987729e856d557eedf1fd1c0f6b34b7710d1516bad92879b98232badfb"
+      ],
+      "ss469-q41:answer": [
+        2860224,
+        43968,
+        "8edab8f763e81aa857f0cd1deda7806d06181d8e3d75608264b2d1f542740d0e"
+      ],
+      "ss469-q42:prompt": [
+        2904192,
+        31296,
+        "f8aa7ccdd1420981e3e03658d3043058e02f9419bd2c8b61bfafea5aa731c1c1"
+      ],
+      "ss469-q42:answer": [
+        2935488,
+        41088,
+        "211e183b1c60b44f1442466817f535c881f22e0cf79436780af05904dec67cbe"
+      ],
+      "ss469-q43:prompt": [
+        2976576,
+        51840,
+        "30a17c04a306a4e8993157807c7033e862b23516cc67f7e1970b6935d29e6997"
+      ],
+      "ss469-q43:answer": [
+        3028416,
+        42816,
+        "3589bd86865474f8431618d239695b9e19a9a014ea3034cf77b2c1fd04871b83"
+      ],
+      "ss469-q44:prompt": [
+        3071232,
+        57984,
+        "a527c8cf8b9597d1a1109269c74003ed4e2488095da25215355f1495479dea7c"
+      ],
+      "ss469-q44:answer": [
+        3129216,
+        45696,
+        "ccec43e9551193936b321922e6e1f5539a65fa0b4c4970df19e5fa61506141b2"
+      ],
+      "ss469-q45:prompt": [
+        3174912,
+        39168,
+        "6d27d63e5d4acb9dce1807a77faefd7de9adb2eaa7c6781eda92bcfc1d2c508c"
+      ],
+      "ss469-q45:answer": [
+        3214080,
+        43968,
+        "740fb3e4a04d0e75172d0c42b0501f69c46e6998216ae37efb7c8ea84df33bd2"
+      ],
+      "ss469-q46:prompt": [
+        3258048,
+        48768,
+        "91580f59bb90f66634d146aa1870b7e70f91da51c219365a7558ba03ff9ca4e2"
+      ],
+      "ss469-q46:answer": [
+        3306816,
+        42432,
+        "f3c4583634c412f80597821fdc08b6a084cba71f4c15aac4f3afcffc9a9162a8"
+      ],
+      "ss469-q47:prompt": [
+        3349248,
+        47040,
+        "14ff9a5c7ac1e2a8013cd31e7b631fb645dcb8655457f8db7431f9a4ef863741"
+      ],
+      "ss469-q47:answer": [
+        3396288,
+        45696,
+        "30769e87c5fd71b9f4be59fe2d3a399b3b9cab6e454899801b8ff8be56782c62"
+      ],
+      "ss469-q48:prompt": [
+        3441984,
+        51456,
+        "78c2ecff7e247f99ffb3c754f2ffc6496a0dd2ad67b78a0d03a8393c42e2c9d8"
+      ],
+      "ss469-q48:answer": [
+        3493440,
+        40704,
+        "c212a00a66c83a1d6b49f8f2ca25d4797e219baca327f01eca0a4adc67894bcf"
+      ],
+      "ss469-q49:prompt": [
+        3534144,
+        59520,
+        "f7a3e43122dd58f1a043e96e1a4a4e0705bdc72c0bbbca2b175e4de3aa4fbf63"
+      ],
+      "ss469-q49:answer": [
+        3593664,
+        51072,
+        "1f9939448fd33a9511d25af99e8f32970599f18f4b0a3b5248b57eb5b3baedeb"
+      ],
+      "ss469-q50:prompt": [
+        3644736,
+        40512,
+        "4539a3f4a782a284e76c3d2017f4bd2c66692d7896e1a7cf3b05db7c9d77c9f8"
+      ],
+      "ss469-q50:answer": [
+        3685248,
+        48576,
+        "27f9c9736dbd165a271cc386ccc885950ac3a5eb22cb44c1c9bcea31a5ea977f"
+      ]
+    }
+  }
+}

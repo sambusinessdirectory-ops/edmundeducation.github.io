@@ -1,0 +1,1756 @@
+{
+  "id": "ss467",
+  "order": 467,
+  "slug": "as-a-practical-matter",
+  "title": "「As a practical matter」從實際情況考慮可行的做法",
+  "titleZh": "「As a practical matter」從實際情況考慮可行的做法",
+  "titleEn": "Using “As a practical matter” to judge what is feasible",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss467-formula-01",
+      "formula": "As a practical matter, + clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss467-example-01",
+      "en": "As a practical matter, employees have little choice but to accept the new arrangement.",
+      "zh": "從實際情況來看，僱員除了接受新安排外，幾乎別無選擇。",
+      "highlight": "As a practical matter"
+    },
+    {
+      "id": "ss467-example-02",
+      "en": "As a practical matter, we can seat only six people at this table.",
+      "zh": "從實際情況來看，這張桌子只能坐六個人。",
+      "highlight": "As a practical matter"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss467-benefit-01",
+      "zh": "討論建議時，這個開首讓人知道你正考慮實際限制。第二個例句所說的六人是桌子坐得下的人數，聽者就知道安排座位時要注意甚麼。",
+      "en": "In a discussion, this opening tells listeners you are considering practical limits. In the second example, six is the number of people who will fit at the table, a useful detail for anyone planning the seating.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss467-benefit-02",
+      "zh": "比較「We should meet online.」和「As a practical matter, we should meet online.」。後者讓人知道建議是基於實際考慮，例如大家住得很遠。",
+      "en": "Compare “We should meet online” with “As a practical matter, we should meet online.” The longer version suggests a practical reason, such as the distance between people’s homes.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss467-benefit-03",
+      "zh": "有些選擇理論上存在，但很難實行。第一個例句用「little choice」保留這一點，比說僱員完全沒有選擇更準確。",
+      "en": "Some options exist in theory but are hard to take. The first example keeps that distinction with “little choice”, which is more precise than saying the employees have no choice at all.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss467-rule-01",
+      "zh": "句首寫「As a practical matter,」，留意單數名詞 matter 前有 a。逗號後接完整句子。原句的「in practice」或「realistically」可由這個開首代替。",
+      "en": "Write “As a practical matter,” with “a” before the adjective and singular noun. Add a complete clause after the comma. This opening can replace “in practice” or “realistically”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss467-rule-02",
+      "zh": "原句若說某人做得到某事，可把「it is possible for us to」改成「we can」。若說做不到，則用 cannot。過去的情況可用 could 或「could not」。",
+      "en": "For ability, “it is possible for us to” can become “we can”. Use “cannot” for impossibility. In the past, use “could” or “could not”.",
+      "examples": [
+        "In practice, it was impossible for us to finish.",
+        "As a practical matter, we could not finish."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss467-rule-03",
+      "zh": "必要和建議要分清。「It is necessary for us to」可改成「we need to」。若原句指某物「is essential for us」，可寫「we need」加該物品。原句若用 should 提出建議，改寫時要保留 should。",
+      "en": "Distinguish necessity from advice. “It is necessary for us to” can become “we need to”. For something that “is essential for us”, write “we need” followed by the item. Where the source recommends a course of action with “should”, keep “should”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss467-rule-04",
+      "zh": "遇到「the only practical option」可用「have no choice but to」。若原句說「few practical alternatives」，就用「have little choice but to」，因為仍可能有其他選擇。",
+      "en": "For “the only practical option”, use “have no choice but to”. For “few practical alternatives”, write “have little choice but to”, since some options may still exist.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss467-rule-05",
+      "zh": "保留具體限制，例如時間、費用或空間。原句若已交代原因，改寫時可把原因放在判斷之後，用 because 接完整句子。",
+      "en": "Keep specific limits on time, cost or space. If a reason is given, put it after the judgement using “because” followed by a clause.",
+      "examples": [
+        "Because the lift is small, in practice we need two trips.",
+        "As a practical matter, we need two trips because the lift is small."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss467-rule-06",
+      "zh": "留意「For all intents and purposes, the road is closed.」表示情況等同封路。「As a practical matter, we should take another road.」則提出因應實況而作的建議。",
+      "en": "“For all intents and purposes, the road is closed” describes a situation equivalent to closure. “As a practical matter, we should take another road” gives advice based on the situation.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "以「As a practical matter,」開首，改寫成一句陳述句。保留原意、時態、語態和所有限制。若有問答，保留問題中的主語，按答句決定用肯定式還是否定式。",
+      "用 can 或 cannot 表示做得到或做不到。表示需要時，名詞前用 need，動詞前用「need to」。原句若有「had to」，可保留。用「have no choice but to」或「have little choice but to」表示選擇有限。按原句調整時態，若有原因，用 because 放在判斷之後。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Begin with “As a practical matter,” and write one statement. Keep the meaning, tense, voice and any limits. For questions with replies, keep the subject of the question and use the reply to decide whether to make a positive or negative statement.",
+      "Use “can” or “cannot” for feasibility. For necessity, use “need” before a noun or “need to” before a verb. You may keep “had to” where given. Use “have no choice but to” or “have little choice but to” for limited options. Adjust tenses and put any reason after the judgement with “because”.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss467-q01",
+      "number": 1,
+      "prompt": "In practice, we need more time.",
+      "promptZh": "實際上，我們需要更多時間。",
+      "starter": "As",
+      "answer": "As a practical matter, we need more time.",
+      "answerZh": "從實際情況來看，我們需要更多時間。",
+      "highlight": "As a practical matter, we need more time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q02",
+      "number": 2,
+      "prompt": "You can realistically walk there.",
+      "promptZh": "按實際情況，你可以步行前往。",
+      "starter": "As",
+      "answer": "As a practical matter, you can walk there.",
+      "answerZh": "從實際情況來看，你可以步行前往。",
+      "highlight": "As a practical matter, you can walk there.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q03",
+      "number": 3,
+      "prompt": "In practice, it is possible for me to start today.",
+      "promptZh": "就實際情況而言，我今天可以開始。",
+      "starter": "As",
+      "answer": "As a practical matter, I can start today.",
+      "answerZh": "從實際情況來看，我今天可以開始。",
+      "highlight": "As a practical matter, I can start today.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q04",
+      "number": 4,
+      "prompt": "Booking ahead is a practical necessity for us.",
+      "promptZh": "對我們來說，預先訂位是實際需要。",
+      "starter": "As",
+      "answer": "As a practical matter, we need to book ahead.",
+      "answerZh": "從實際情況來看，我們需要預先訂位。",
+      "highlight": "As a practical matter, we need to book ahead.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q05",
+      "number": 5,
+      "prompt": "Can we manage in practice? Yes.",
+      "promptZh": "實際上我們應付得來嗎？可以。",
+      "starter": "As",
+      "answer": "As a practical matter, we can manage.",
+      "answerZh": "從實際情況來看，我們應付得來。",
+      "highlight": "As a practical matter, we can manage.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q06",
+      "number": 6,
+      "prompt": "Realistically, they should wait.",
+      "promptZh": "考慮到實際情況，他們應該等一等。",
+      "starter": "As",
+      "answer": "As a practical matter, they should wait.",
+      "answerZh": "從實際情況來看，他們應該等一等。",
+      "highlight": "As a practical matter, they should wait.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q07",
+      "number": 7,
+      "prompt": "It is impossible in practice for him to come tonight.",
+      "promptZh": "按實際情況，他今晚不可能前來。",
+      "starter": "As",
+      "answer": "As a practical matter, he cannot come tonight.",
+      "answerZh": "從實際情況來看，他今晚無法前來。",
+      "highlight": "As a practical matter, he cannot come tonight.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q08",
+      "number": 8,
+      "prompt": "We should play the match indoors for practical reasons.",
+      "promptZh": "為了配合實際情況，我們應該在室內比賽。",
+      "starter": "As",
+      "answer": "As a practical matter, we should play the match indoors.",
+      "answerZh": "從實際情況來看，我們應該在室內比賽。",
+      "highlight": "As a practical matter, we should play the match indoors.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q09",
+      "number": 9,
+      "prompt": "In practice, it is necessary for her to pay now.",
+      "promptZh": "按實際情況，她有必要現在付款。",
+      "starter": "As",
+      "answer": "As a practical matter, she needs to pay now.",
+      "answerZh": "從實際情況來看，她需要現在付款。",
+      "highlight": "As a practical matter, she needs to pay now.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q10",
+      "number": 10,
+      "prompt": "Two helpers are essential for us in practice.",
+      "promptZh": "實際上，我們少不了兩名助手。",
+      "starter": "As",
+      "answer": "As a practical matter, we need two helpers.",
+      "answerZh": "從實際情況來看，我們需要兩名助手。",
+      "highlight": "As a practical matter, we need two helpers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q11",
+      "number": 11,
+      "prompt": "Their only practical option is to move.",
+      "promptZh": "他們唯一可行的選擇是搬遷。",
+      "starter": "As",
+      "answer": "As a practical matter, they have no choice but to move.",
+      "answerZh": "從實際情況來看，他們別無選擇，只能搬遷。",
+      "highlight": "As a practical matter, they have no choice but to move.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q12",
+      "number": 12,
+      "prompt": "It was possible in practice for us to serve everyone.",
+      "promptZh": "當時的實際情況容許我們招待所有人。",
+      "starter": "As",
+      "answer": "As a practical matter, we could serve everyone.",
+      "answerZh": "從實際情況來看，我們當時能招待所有人。",
+      "highlight": "As a practical matter, we could serve everyone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss467-q13",
+      "number": 13,
+      "prompt": "From a practical point of view, we should close the shop early.",
+      "promptZh": "從實際需要出發，我們應該提早關店。",
+      "starter": "As",
+      "answer": "As a practical matter, we should close the shop early.",
+      "answerZh": "從實際情況來看，我們應該提早關店。",
+      "highlight": "As a practical matter, we should close the shop early.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q14",
+      "number": 14,
+      "prompt": "Do I need a bigger bike in practice? Yes.",
+      "promptZh": "以實際需要來說，我需要一輛較大的單車嗎？是的。",
+      "starter": "As",
+      "answer": "As a practical matter, I need a bigger bike.",
+      "answerZh": "從實際情況來看，我需要一輛較大的單車。",
+      "highlight": "As a practical matter, I need a bigger bike.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q15",
+      "number": 15,
+      "prompt": "You can realistically finish in two weeks.",
+      "promptZh": "按實際情況，你可以在兩星期內完成。",
+      "starter": "As",
+      "answer": "As a practical matter, you can finish in two weeks.",
+      "answerZh": "從實際情況來看，你可以在兩星期內完成。",
+      "highlight": "As a practical matter, you can finish in two weeks.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q16",
+      "number": 16,
+      "prompt": "She has few practical alternatives to studying online.",
+      "promptZh": "除了在網上學習，她少有其他可行的選擇。",
+      "starter": "As",
+      "answer": "As a practical matter, she has little choice but to study online.",
+      "answerZh": "從實際情況來看，她除了在網上學習，幾乎別無選擇。",
+      "highlight": "As a practical matter, she has little choice but to study online.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q17",
+      "number": 17,
+      "prompt": "A day off is essential for me in practice.",
+      "promptZh": "實際上，我必須休息一天。",
+      "starter": "As",
+      "answer": "As a practical matter, I need a day off.",
+      "answerZh": "從實際情況來看，我需要休息一天。",
+      "highlight": "As a practical matter, I need a day off.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q18",
+      "number": 18,
+      "prompt": "In practice, it was necessary for parents to sign the form.",
+      "promptZh": "根據當時的實際情況，家長有必要在表格上簽名。",
+      "starter": "As",
+      "answer": "As a practical matter, parents needed to sign the form.",
+      "answerZh": "從實際情況來看，家長當時需要在表格上簽名。",
+      "highlight": "As a practical matter, parents needed to sign the form.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q19",
+      "number": 19,
+      "prompt": "Eating outside was our only practical option.",
+      "promptZh": "在戶外吃飯是我們當時唯一可行的選擇。",
+      "starter": "As",
+      "answer": "As a practical matter, we had no choice but to eat outside.",
+      "answerZh": "從實際情況來看，我們當時別無選擇，只能在戶外吃飯。",
+      "highlight": "As a practical matter, we had no choice but to eat outside.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q20",
+      "number": 20,
+      "prompt": "In practical terms, the club can afford one camera.",
+      "promptZh": "按實際情況，學會有錢買一部相機。",
+      "starter": "As",
+      "answer": "As a practical matter, the club can afford one camera.",
+      "answerZh": "從實際情況來看，學會有錢買一部相機。",
+      "highlight": "As a practical matter, the club can afford one camera.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q21",
+      "number": 21,
+      "prompt": "Because the buses have stopped, in practice we need a taxi.",
+      "promptZh": "巴士已經停駛，所以實際上我們需要乘的士。",
+      "starter": "As",
+      "answer": "As a practical matter, we need a taxi because the buses have stopped.",
+      "answerZh": "從實際情況來看，由於巴士已經停駛，我們需要乘的士。",
+      "highlight": "As a practical matter, we need a taxi because the buses have stopped.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q22",
+      "number": 22,
+      "prompt": "In practice, it is impossible for the parcel to be delivered today.",
+      "promptZh": "按實際情況，包裹今天不可能送到。",
+      "starter": "As",
+      "answer": "As a practical matter, the parcel cannot be delivered today.",
+      "answerZh": "從實際情況來看，包裹今天無法送到。",
+      "highlight": "As a practical matter, the parcel cannot be delivered today.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q23",
+      "number": 23,
+      "prompt": "For practical reasons I should take only one bag on the hike.",
+      "promptZh": "考慮到實際需要，我遠足時應該只帶一個袋。",
+      "starter": "As",
+      "answer": "As a practical matter, I should take only one bag on the hike.",
+      "answerZh": "從實際情況來看，我遠足時應該只帶一個袋。",
+      "highlight": "As a practical matter, I should take only one bag on the hike.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q24",
+      "number": 24,
+      "prompt": "They had few practical alternatives to raising prices.",
+      "promptZh": "除了加價，他們當時少有其他可行的選擇。",
+      "starter": "As",
+      "answer": "As a practical matter, they had little choice but to raise prices.",
+      "answerZh": "從實際情況來看，他們當時除了加價，幾乎別無選擇。",
+      "highlight": "As a practical matter, they had little choice but to raise prices.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q25",
+      "number": 25,
+      "prompt": "For practical reasons our team needs a larger room for rehearsals.",
+      "promptZh": "考慮到實際需要，我們的團隊需要較大的綵排室。",
+      "starter": "As",
+      "answer": "As a practical matter, our team needs a larger room for rehearsals.",
+      "answerZh": "從實際情況來看，我們的團隊需要一個較大的房間綵排。",
+      "highlight": "As a practical matter, our team needs a larger room for rehearsals.",
+      "acceptedAnswers": [
+        "As a practical matter, our team need a larger room for rehearsals."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss467-q26",
+      "number": 26,
+      "prompt": "Was it realistically possible for us to paint both walls in one day? No.",
+      "promptZh": "以當時的實際情況來說，我們能在一天內髹好兩幅牆嗎？不能。",
+      "starter": "As",
+      "answer": "As a practical matter, we could not paint both walls in one day.",
+      "answerZh": "從實際情況來看，我們當時無法在一天內髹好兩幅牆。",
+      "highlight": "As a practical matter, we could not paint both walls in one day.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q27",
+      "number": 27,
+      "prompt": "Your only practical option is to replace the screen.",
+      "promptZh": "你唯一可行的選擇是更換螢幕。",
+      "starter": "As",
+      "answer": "As a practical matter, you have no choice but to replace the screen.",
+      "answerZh": "從實際情況來看，你別無選擇，只能更換螢幕。",
+      "highlight": "As a practical matter, you have no choice but to replace the screen.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q28",
+      "number": 28,
+      "prompt": "In practice, the room should be kept open until five.",
+      "promptZh": "就實際需要而言，房間應該開放至五時。",
+      "starter": "As",
+      "answer": "As a practical matter, the room should be kept open until five.",
+      "answerZh": "從實際情況來看，房間應該開放至五時。",
+      "highlight": "As a practical matter, the room should be kept open until five.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q29",
+      "number": 29,
+      "prompt": "The bridge is closed. That makes it impossible in practice for us to walk there.",
+      "promptZh": "橋已封閉。這令我們實際上無法步行前往。",
+      "starter": "As",
+      "answer": "As a practical matter, we cannot walk there because the bridge is closed.",
+      "answerZh": "從實際情況來看，橋已封閉，我們不能步行前往。",
+      "highlight": "As a practical matter, we cannot walk there because the bridge is closed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q30",
+      "number": 30,
+      "prompt": "For practical reasons, it is necessary for the two classes to be held on separate days.",
+      "promptZh": "考慮到實際情況，有必要安排兩班在不同日子上課。",
+      "starter": "As",
+      "answer": "As a practical matter, the two classes need to be held on separate days.",
+      "answerZh": "從實際情況來看，兩班需要安排在不同日子上課。",
+      "highlight": "As a practical matter, the two classes need to be held on separate days.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q31",
+      "number": 31,
+      "prompt": "She can realistically afford to rent only a small flat.",
+      "promptZh": "按實際情況，她只負擔得起小單位的租金。",
+      "starter": "As",
+      "answer": "As a practical matter, she can afford to rent only a small flat.",
+      "answerZh": "從實際情況來看，她只負擔得起小單位的租金。",
+      "highlight": "As a practical matter, she can afford to rent only a small flat.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q32",
+      "number": 32,
+      "prompt": "We have few practical alternatives to cooking for ourselves.",
+      "promptZh": "除了自己煮食，我們少有其他可行的選擇。",
+      "starter": "As",
+      "answer": "As a practical matter, we have little choice but to cook for ourselves.",
+      "answerZh": "從實際情況來看，我們除了自己煮食，幾乎別無選擇。",
+      "highlight": "As a practical matter, we have little choice but to cook for ourselves.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q33",
+      "number": 33,
+      "prompt": "Can you realistically get there before the centre closes? Yes.",
+      "promptZh": "按實際情況，你能在中心關門前到達嗎？能。",
+      "starter": "As",
+      "answer": "As a practical matter, you can get there before the centre closes.",
+      "answerZh": "從實際情況來看，你可以在中心關門前到達。",
+      "highlight": "As a practical matter, you can get there before the centre closes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q34",
+      "number": 34,
+      "prompt": "The only practical option for the team was to start again.",
+      "promptZh": "團隊當時唯一可行的選擇是重新開始。",
+      "starter": "As",
+      "answer": "As a practical matter, the team had no choice but to start again.",
+      "answerZh": "從實際情況來看，團隊當時別無選擇，只能重新開始。",
+      "highlight": "As a practical matter, the team had no choice but to start again.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q35",
+      "number": 35,
+      "prompt": "Space is limited. Realistically, that means we should order less.",
+      "promptZh": "地方有限。考慮到這一點，我們應該少訂一點。",
+      "starter": "As",
+      "answer": "As a practical matter, we should order less because space is limited.",
+      "answerZh": "從實際情況來看，地方有限，我們應該少訂一點。",
+      "highlight": "As a practical matter, we should order less because space is limited.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q36",
+      "number": 36,
+      "prompt": "In practice, it is impossible for passengers to change buses here after midnight.",
+      "promptZh": "按實際情況，午夜後乘客不可能在這裏轉乘巴士。",
+      "starter": "As",
+      "answer": "As a practical matter, passengers cannot change buses here after midnight.",
+      "answerZh": "從實際情況來看，乘客在午夜後無法在這裏轉乘巴士。",
+      "highlight": "As a practical matter, passengers cannot change buses here after midnight.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q37",
+      "number": 37,
+      "prompt": "In practical terms, a dog this size needs a bigger garden.",
+      "promptZh": "就實際需要而言，這麼大的狗需要較大的花園。",
+      "starter": "As",
+      "answer": "As a practical matter, a dog this size needs a bigger garden.",
+      "answerZh": "從實際情況來看，這麼大的狗需要較大的花園。",
+      "highlight": "As a practical matter, a dog this size needs a bigger garden.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q38",
+      "number": 38,
+      "prompt": "In practice, a second till was essential for the shop at weekends.",
+      "promptZh": "按當時的實際需要，店舖在週末少不了第二部收銀機。",
+      "starter": "As",
+      "answer": "As a practical matter, the shop needed a second till at weekends.",
+      "answerZh": "從實際情況來看，店舖當時在週末需要多一部收銀機。",
+      "highlight": "As a practical matter, the shop needed a second till at weekends.",
+      "acceptedAnswers": [
+        "As a practical matter, at weekends the shop needed a second till."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss467-q39",
+      "number": 39,
+      "prompt": "It is necessary in practice for members to return the books before the move.",
+      "promptZh": "按實際需要，會員有必要在搬遷前還書。",
+      "starter": "As",
+      "answer": "As a practical matter, members need to return the books before the move.",
+      "answerZh": "從實際情況來看，會員需要在搬遷前還書。",
+      "highlight": "As a practical matter, members need to return the books before the move.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss467-q40",
+      "number": 40,
+      "prompt": "Because the baby was asleep, in practice we had to whisper.",
+      "promptZh": "嬰兒當時睡着了，所以我們實際上只能低聲說話。",
+      "starter": "As",
+      "answer": "As a practical matter, we had to whisper because the baby was asleep.",
+      "answerZh": "從實際情況來看，嬰兒睡着了，我們當時只好低聲說話。",
+      "highlight": "As a practical matter, we had to whisper because the baby was asleep.",
+      "acceptedAnswers": [
+        "As a practical matter, we needed to whisper because the baby was asleep."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss467-q41",
+      "number": 41,
+      "prompt": "Taking the earlier ferry is the only practical option for families with young children.",
+      "promptZh": "乘搭較早的一班渡輪是有幼童的家庭唯一可行的選擇。",
+      "starter": "As",
+      "answer": "As a practical matter, families with young children have no choice but to take the earlier ferry.",
+      "answerZh": "從實際情況來看，有幼童的家庭別無選擇，只能乘搭較早的一班渡輪。",
+      "highlight": "As a practical matter, families with young children have no choice but to take the earlier ferry.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss467-q42",
+      "number": 42,
+      "prompt": "For practical reasons the forms should be sent out before the end of the month.",
+      "promptZh": "考慮到實際需要，表格應該在月底前寄出。",
+      "starter": "As",
+      "answer": "As a practical matter, the forms should be sent out before the end of the month.",
+      "answerZh": "從實際情況來看，表格應該在月底前寄出。",
+      "highlight": "As a practical matter, the forms should be sent out before the end of the month.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss467-q43",
+      "number": 43,
+      "prompt": "In practice, it is possible for people who live on the island to travel to work by ferry.",
+      "promptZh": "按實際情況，住在島上的人可以乘渡輪上班。",
+      "starter": "As",
+      "answer": "As a practical matter, people who live on the island can travel to work by ferry.",
+      "answerZh": "從實際情況來看，住在島上的人可以乘渡輪上班。",
+      "highlight": "As a practical matter, people who live on the island can travel to work by ferry.",
+      "acceptedAnswers": [
+        "As a practical matter, people that live on the island can travel to work by ferry.",
+        "As a practical matter, people living on the island can travel to work by ferry."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss467-q44",
+      "number": 44,
+      "prompt": "Because the band has grown, in practice we need to hire a hall.",
+      "promptZh": "樂隊人數增加了，所以實際上我們需要租用禮堂。",
+      "starter": "As",
+      "answer": "As a practical matter, we need to hire a hall because the band has grown.",
+      "answerZh": "從實際情況來看，樂隊人數增加了，我們需要租用禮堂。",
+      "highlight": "As a practical matter, we need to hire a hall because the band has grown.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss467-q45",
+      "number": 45,
+      "prompt": "Can a player who misses training realistically join the team this week? No.",
+      "promptZh": "按實際情況，缺席訓練的球員本週能加入球隊嗎？不能。",
+      "starter": "As",
+      "answer": "As a practical matter, a player who misses training cannot join the team this week.",
+      "answerZh": "從實際情況來看，缺席訓練的球員本週無法加入球隊。",
+      "highlight": "As a practical matter, a player who misses training cannot join the team this week.",
+      "acceptedAnswers": [
+        "As a practical matter, a player that misses training cannot join the team this week."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss467-q46",
+      "number": 46,
+      "prompt": "The families who lived upstairs had few practical alternatives to moving out.",
+      "promptZh": "當時住在樓上的家庭除了搬走，少有其他可行的選擇。",
+      "starter": "As",
+      "answer": "As a practical matter, the families who lived upstairs had little choice but to move out.",
+      "answerZh": "從實際情況來看，當時住在樓上的家庭除了搬走，幾乎別無選擇。",
+      "highlight": "As a practical matter, the families who lived upstairs had little choice but to move out.",
+      "acceptedAnswers": [
+        "As a practical matter, the families that lived upstairs had little choice but to move out."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss467-q47",
+      "number": 47,
+      "prompt": "Realistically, we will need more staff when the new branch opens.",
+      "promptZh": "考慮到實際情況，新分店開業時，我們會需要更多員工。",
+      "starter": "As",
+      "answer": "As a practical matter, we will need more staff when the new branch opens.",
+      "answerZh": "從實際情況來看，新分店開業時，我們會需要更多員工。",
+      "highlight": "As a practical matter, we will need more staff when the new branch opens.",
+      "acceptedAnswers": [
+        "As a practical matter, when the new branch opens, we will need more staff."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss467-q48",
+      "number": 48,
+      "prompt": "For practical reasons, it will be necessary for extra buses to be provided when the concert ends.",
+      "promptZh": "考慮到實際需要，音樂會結束時有必要加派巴士。",
+      "starter": "As",
+      "answer": "As a practical matter, extra buses will need to be provided when the concert ends.",
+      "answerZh": "從實際情況來看，音樂會結束時，將需要加派巴士。",
+      "highlight": "As a practical matter, extra buses will need to be provided when the concert ends.",
+      "acceptedAnswers": [
+        "As a practical matter, when the concert ends, extra buses will need to be provided."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss467-q49",
+      "number": 49,
+      "prompt": "There are just four ovens. In practice that means we can teach only eight pupils.",
+      "promptZh": "只有四個焗爐。實際上，這意味着我們只能教八名學生。",
+      "starter": "As",
+      "answer": "As a practical matter, we can teach only eight pupils because there are just four ovens.",
+      "answerZh": "從實際情況來看，只有四個焗爐，我們只能教八名學生。",
+      "highlight": "As a practical matter, we can teach only eight pupils because there are just four ovens.",
+      "acceptedAnswers": [
+        "As a practical matter, we can teach only eight pupils because there are only four ovens."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss467-q50",
+      "number": 50,
+      "prompt": "The only practical option for the organisers was to use the hall next to the station.",
+      "promptZh": "主辦單位當時唯一可行的選擇是使用車站旁的禮堂。",
+      "starter": "As",
+      "answer": "As a practical matter, the organisers had no choice but to use the hall next to the station.",
+      "answerZh": "從實際情況來看，主辦單位當時別無選擇，只能使用車站旁的禮堂。",
+      "highlight": "As a practical matter, the organisers had no choice but to use the hall next to the station.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "As a practical matter, + clause.",
+  "example": "As a practical matter, employees have little choice but to accept the new arrangement.",
+  "exampleZh": "從實際情況來看，僱員除了接受新安排外，幾乎別無選擇。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss467.pdf",
+    "briefPage": 122,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "8a03ee69f6c98b4cf3944c33e2eb614f5412018da05829afc9ce77889fd73202",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss467.72cdbaaf6314c6546418e8f32a4e32bc.bin",
+    "bytes": 3444096,
+    "sha256": "72cdbaaf6314c6546418e8f32a4e32bc11fc44b5bf29695b1b45f221ee4c1009",
+    "ranges": {
+      "ss467-example-01": [
+        0,
+        44928,
+        "738fec046578406cdc6d91f47eead2ac058cd6b241b261a07adfae921eac2f7c"
+      ],
+      "ss467-example-02": [
+        44928,
+        35520,
+        "9e05ce5a81d8edd0b67b32fda5016e736d79ae126374405b12b4b69de1587466"
+      ],
+      "ss467-q01:prompt": [
+        80448,
+        21888,
+        "bf57713f37f15565daffd79c9fc1605698168cd87ad2f52c5fe95fe37592d7b7"
+      ],
+      "ss467-q01:answer": [
+        102336,
+        25728,
+        "fcdcc93cc7f1a282e3d21a41b9e5b4cd550e085f3e50ce11ee98ae6d2725ae85"
+      ],
+      "ss467-q02:prompt": [
+        128064,
+        20544,
+        "68617e315797b584740b7fb3c1e0ba3ffb899d56d27a159da6ad381336fcb586"
+      ],
+      "ss467-q02:answer": [
+        148608,
+        24192,
+        "9ff96c0699ad0967373555d811328702acf5acb3d22d05368f3c4df247fe5222"
+      ],
+      "ss467-q03:prompt": [
+        172800,
+        29184,
+        "52bed098e25809258f540683e8fef4dcf38d572475d00881020411c59cbd87b1"
+      ],
+      "ss467-q03:answer": [
+        201984,
+        26304,
+        "df4c7037b597b1e8a760f272bd778df7f95b18590cb11a3d4e9f8b26809e05aa"
+      ],
+      "ss467-q04:prompt": [
+        228288,
+        28224,
+        "1c3602b708c616b567ea399b0dcbbe57707e44eebd4d12f3ec40baf156235af1"
+      ],
+      "ss467-q04:answer": [
+        256512,
+        26304,
+        "a348cb61b3e9553f9d46078eb72a4d7762fbcd7daf490a0aa7cfb8437bc54d50"
+      ],
+      "ss467-q05:prompt": [
+        282816,
+        23616,
+        "9611818db404daf3a49b25f60e576a7e3e6ba96bf161045d430dd5debdb3fdb4"
+      ],
+      "ss467-q05:answer": [
+        306432,
+        24000,
+        "c267725e7f145070ac18df2265c5214bc010f90ce2b712a9e85360be01ad53d1"
+      ],
+      "ss467-q06:prompt": [
+        330432,
+        20736,
+        "8d63a750432ff0e926496628040f16086ba59b36b37fba582ddf63cd46f89d3c"
+      ],
+      "ss467-q06:answer": [
+        351168,
+        23808,
+        "30d9358613209b2dd13a947ea0ac7b64c84ad70766f0efe0531d9d33069b38d2"
+      ],
+      "ss467-q07:prompt": [
+        374976,
+        30144,
+        "522e493064b1cccf1f00ed510d8ef2b1b8c5e6f2418fef645e5fb28a3ce534f8"
+      ],
+      "ss467-q07:answer": [
+        405120,
+        27264,
+        "926ceee4a3807e420677067d13bd1387d0705c3f4ec083215171800099913524"
+      ],
+      "ss467-q08:prompt": [
+        432384,
+        28224,
+        "f5c0526afb0158b310ed13ab7a05bd04458e474fe9b35218aca01b983bc3110f"
+      ],
+      "ss467-q08:answer": [
+        460608,
+        30336,
+        "597398ae3b3fab1480a238a54c45efa1eeac88e4722310a8c0f683844e6f7dfb"
+      ],
+      "ss467-q09:prompt": [
+        490944,
+        28224,
+        "06fe13be4995c768a1b48917fc5c4c48840aa007fcc2448764a1d3bbcd102fb2"
+      ],
+      "ss467-q09:answer": [
+        519168,
+        26880,
+        "1efb40257d72d1209de48c04de3660598e71dd716e7de95a60345d6a2f990b74"
+      ],
+      "ss467-q10:prompt": [
+        546048,
+        26496,
+        "fc5c0f58bd6c826278197cb1200e952b9866a5e3444b150eb2852fa28555de04"
+      ],
+      "ss467-q10:answer": [
+        572544,
+        26304,
+        "239290956e90d9ebbca714a473165b71677906cd3ee1ac23fc3c5f90998fe28a"
+      ],
+      "ss467-q11:prompt": [
+        598848,
+        25152,
+        "8310505d8ee883d81af7adfe0f9b78ed15edb996059a5023380b6aa8615dbfce"
+      ],
+      "ss467-q11:answer": [
+        624000,
+        30528,
+        "b93202763c344f740d6ae2932cf2557603b1048fd1e570ed165b03cd5f364bef"
+      ],
+      "ss467-q12:prompt": [
+        654528,
+        28800,
+        "49fd35bcd6b6506ef43b17d5f3b7c04d06dd5812b0e65bb36fe90dd10617cfc4"
+      ],
+      "ss467-q12:answer": [
+        683328,
+        27072,
+        "ea30a29878cf4f5daf792f3ed75f3bb3037407714af4e8ae5dfe579ca9058349"
+      ],
+      "ss467-q13:prompt": [
+        710400,
+        31104,
+        "703991ccb11c6c880b47e3d35b28e899f647f29eafdf74d4235d5af94fd7711f"
+      ],
+      "ss467-q13:answer": [
+        741504,
+        29568,
+        "1050c42ebae0092ee22dd5dd3c122d7c624a801adf82069c030281dca4e11d86"
+      ],
+      "ss467-q14:prompt": [
+        771072,
+        27840,
+        "adda4f072c01cd600336524fd8ec485eada919f31ac196fc9a6cbd2f74ba3159"
+      ],
+      "ss467-q14:answer": [
+        798912,
+        26880,
+        "d69d879920636ce58a01daed1317751744fc1e33197c9453924ad042b3afc044"
+      ],
+      "ss467-q15:prompt": [
+        825792,
+        24192,
+        "cadf3f15ab1bd80f619a79e2b389f6c8dcea2d0441c400535d1e52200b0e2772"
+      ],
+      "ss467-q15:answer": [
+        849984,
+        29760,
+        "eb3e1f7901fd75e1d39642d78f0ddc2c66ef09f2f3946f4c8638c7ea6f692e10"
+      ],
+      "ss467-q16:prompt": [
+        879744,
+        31296,
+        "88c727ce549e5b8e99c92ade42c2ec7c67dba6237c1b5e1e1f78b7d1b278c9ac"
+      ],
+      "ss467-q16:answer": [
+        911040,
+        34944,
+        "2d15e37551ddeeff243c5b4ca01e5dc66d2182d92bfc2e85c2fb8be1200d7767"
+      ],
+      "ss467-q17:prompt": [
+        945984,
+        26688,
+        "c854ff1859a483faf919467247a521000bb9c30dd470c25f5a83be9fe59b0d5b"
+      ],
+      "ss467-q17:answer": [
+        972672,
+        25536,
+        "e2b4a549685b4cd61293d1daf03b6979328d840206da4f63d4220786aeda01ae"
+      ],
+      "ss467-q18:prompt": [
+        998208,
+        31488,
+        "fca850fcb4afb79b9a1c3e4b375a5b5658d8d4ddcd6b1fc43822f498553f2bf6"
+      ],
+      "ss467-q18:answer": [
+        1029696,
+        31680,
+        "ca9740f613f7f2a850199980fadc1bd5710d8266321633f7c832318dff9633ca"
+      ],
+      "ss467-q19:prompt": [
+        1061376,
+        28224,
+        "016360a6ec9b8a2ff3fc0e2fe9f1dd87a9773e95fb0942888452a6b2f08195b7"
+      ],
+      "ss467-q19:answer": [
+        1089600,
+        34368,
+        "f666eeead50f93352f221624fa6cf30cb29fa6d185807233c707775d6d279016"
+      ],
+      "ss467-q20:prompt": [
+        1123968,
+        28416,
+        "00ce406746ea35c263d70e4374e4da60ed8c8215218487462f24449f01de970c"
+      ],
+      "ss467-q20:answer": [
+        1152384,
+        30336,
+        "a503e9c9921cd0809da05a20165f67182341433e6f2422742a3d3756eaa744ca"
+      ],
+      "ss467-q21:prompt": [
+        1182720,
+        31488,
+        "17d8f30483813d19309c2deccfce1f3dfc8cb3c2a435755dc3ee6287df763a33"
+      ],
+      "ss467-q21:answer": [
+        1214208,
+        36096,
+        "94753797f0dd840e97c2ee83c50c2cfc7c9f569414ca86675c08cf6747bd6346"
+      ],
+      "ss467-q22:prompt": [
+        1250304,
+        35328,
+        "2f69326548b4156998aca02e4739706bb7e11bae6c90359f15ba842b94fd8eb6"
+      ],
+      "ss467-q22:answer": [
+        1285632,
+        33216,
+        "cf15363fe3838607ac9a32871b056d7ea6e94153cec896cc6df4dac749eab9b1"
+      ],
+      "ss467-q23:prompt": [
+        1318848,
+        34944,
+        "5b8154d1d0f492b8152ae0c3584789693cd7134458e97183bcc558da83b8e100"
+      ],
+      "ss467-q23:answer": [
+        1353792,
+        35520,
+        "4c63a722aa4c292a6337f33d82d1f3e181251ec7f91faeee183f1c606c07abc8"
+      ],
+      "ss467-q24:prompt": [
+        1389312,
+        31680,
+        "6413aeea314b15c8f8d813dca35d70a27bc5e7e0810877ef1face0851125b050"
+      ],
+      "ss467-q24:answer": [
+        1420992,
+        35904,
+        "da7d179fbd0bbe1819187b98d9e70e48f09c0e274f4974934d32f9cd138b867b"
+      ],
+      "ss467-q25:prompt": [
+        1456896,
+        35904,
+        "d3b6e28e7883bc3dc78a134626304bb5b4db088e0ede5bdc8324c5f8b6fd947b"
+      ],
+      "ss467-q25:answer": [
+        1492800,
+        37440,
+        "0f1b25c84e748b0d0c280822e2cc875742278b0cbb7b5e77ea93c42e96f43463"
+      ],
+      "ss467-q26:prompt": [
+        1530240,
+        41280,
+        "c61e8170fdba714a6ed19b249d78562e7a523fe2216b0d123a54c1e5fc1f6f6f"
+      ],
+      "ss467-q26:answer": [
+        1571520,
+        34752,
+        "c07dcb74375cf10f703ddcd902cf92b2e1316e89f7c301243ada3b3670588f6b"
+      ],
+      "ss467-q27:prompt": [
+        1606272,
+        29760,
+        "d1b012feb4ed319f055339ce06740ef052ce2bfe150aa716b99a1905ca2e0e9b"
+      ],
+      "ss467-q27:answer": [
+        1636032,
+        35328,
+        "1b8439ddcc56d5e244e80e4bbc75c9f7bfd1f4c8b11ed04c6920e731177ecdd3"
+      ],
+      "ss467-q28:prompt": [
+        1671360,
+        30336,
+        "e283f00f2f202863789a42dbea4e54d4aaeb2783c243085b9e4f55c12f206e0c"
+      ],
+      "ss467-q28:answer": [
+        1701696,
+        34560,
+        "6b79183dcd183939bf428df902c8122e3ff5b74742d42570d96d4dd680c77ac7"
+      ],
+      "ss467-q29:prompt": [
+        1736256,
+        41088,
+        "f239ce1ac5131126cc4718dbd3529ca2c4d046d4e1e297d45b485c4e9af34077"
+      ],
+      "ss467-q29:answer": [
+        1777344,
+        36672,
+        "633cf40a5934860df916019ec9bfbd790e9c94bda5432a5996dec93c73b43164"
+      ],
+      "ss467-q30:prompt": [
+        1814016,
+        43392,
+        "ceb05ad3cc0efdcaebae0e30652ba1897d42ce4d67d2237480d0fc24c243d47f"
+      ],
+      "ss467-q30:answer": [
+        1857408,
+        38976,
+        "f302ef358c22c121b61648933192db315f239dcb02e5af677dc31beb06372a69"
+      ],
+      "ss467-q31:prompt": [
+        1896384,
+        31680,
+        "0e252ae6d43daf4bc20702886d131ab10f327d955912e342b8f464812a72279f"
+      ],
+      "ss467-q31:answer": [
+        1928064,
+        36672,
+        "ee5d45f1c0942555c53a3dc3ba49f40c0860844872755b68522a927a7bd863a3"
+      ],
+      "ss467-q32:prompt": [
+        1964736,
+        32448,
+        "1e4144784a5a81887559ab0ea8aaa09f6efe819d6033fabd0f6e000e32928aa6"
+      ],
+      "ss467-q32:answer": [
+        1997184,
+        37248,
+        "48b99c157118d3bef9d5dd3282916ece323324b5255a6d748edca1427ae4d595"
+      ],
+      "ss467-q33:prompt": [
+        2034432,
+        34944,
+        "7a3c2676a2c23d869afad551113bff8bf116d8b4775f9a6754303a95d050f0f6"
+      ],
+      "ss467-q33:answer": [
+        2069376,
+        34944,
+        "4fb1e8848dfa0387beaa29ea33ededec804675b403611a04a0823b265fdc7f09"
+      ],
+      "ss467-q34:prompt": [
+        2104320,
+        32256,
+        "071cba22425a92b9e8ae698a5854c7c5dadcab9db9b5eb9c250057464f8a60c8"
+      ],
+      "ss467-q34:answer": [
+        2136576,
+        35712,
+        "1ddbb77c7a5067c8b1bb3aaf5d3e9238961d84ce5870d13b77cf121e176bc403"
+      ],
+      "ss467-q35:prompt": [
+        2172288,
+        35712,
+        "03c4951d14eff0ea415e5d199ebdcc18351751cef2e09ff0dec1ef46a5360dcd"
+      ],
+      "ss467-q35:answer": [
+        2208000,
+        35904,
+        "bb0cec74785138b85480f165fe9ffde73b8244e804be6fc7dfd21b0834b89ebd"
+      ],
+      "ss467-q36:prompt": [
+        2243904,
+        42432,
+        "3380dbb3e6d95ef904f81a45d441c0cacaf2ce4ecf08b505c21149392091dd43"
+      ],
+      "ss467-q36:answer": [
+        2286336,
+        41088,
+        "0f26ebee01362cc252285f6f5c504bb63cc2f104b58126e5d9c468f21b0e2fe3"
+      ],
+      "ss467-q37:prompt": [
+        2327424,
+        33984,
+        "73a27fe2baf1c5950c4cae91f97d28a06438f812f4c8bad825f250639e56d069"
+      ],
+      "ss467-q37:answer": [
+        2361408,
+        35136,
+        "2bca944099aee49f5fbc3227d67897c63a0382b4bd64e586abceef03941248fc"
+      ],
+      "ss467-q38:prompt": [
+        2396544,
+        35328,
+        "120e5a19bd94efb38c31be2d11c13fe36345c5404b40b7430d6e3df8d5b1fa8e"
+      ],
+      "ss467-q38:answer": [
+        2431872,
+        35904,
+        "dba8d765aa06c4a3f1885eb3b37ac98a65492649c566e365beaa1bf5d8502df7"
+      ],
+      "ss467-q39:prompt": [
+        2467776,
+        36480,
+        "fdc5f1639cf62ff9d5e9ac0d0ca603cf9a4748f3b5ed0d210d447efc16a972c8"
+      ],
+      "ss467-q39:answer": [
+        2504256,
+        36864,
+        "e3b74ff9d38d33e9ae3ef07371128cfe6eb2ccb547bb7480d978b009c2410410"
+      ],
+      "ss467-q40:prompt": [
+        2541120,
+        32256,
+        "75f1724a4dd5806aed80014fa7c941a15c0f5602552a25fc4f8d8cbe0ef2a291"
+      ],
+      "ss467-q40:answer": [
+        2573376,
+        36672,
+        "b36520b6b75f5d5795c92495ce47f7f19cbb2afe526c88a37b1858fd5b111b0e"
+      ],
+      "ss467-q41:prompt": [
+        2610048,
+        44160,
+        "89417eca26aea4cff14ed2af02c2428e8ef1e9be8dc0801a075c8d2560277d67"
+      ],
+      "ss467-q41:answer": [
+        2654208,
+        48768,
+        "e6f830cdba8008136a3d83175f3552a253eae2c9dc18f552e54a6ad9bd1ed8f1"
+      ],
+      "ss467-q42:prompt": [
+        2702976,
+        36672,
+        "a34c8746ac1adf1b703d3b4c2ad2bb648302e1a812f4ac383e5a4464f0183e56"
+      ],
+      "ss467-q42:answer": [
+        2739648,
+        38208,
+        "245727f3f8ed4a3dc816f1bb1b4c9ea351c6ba692ef5e5eeb12d4925f60b91c6"
+      ],
+      "ss467-q43:prompt": [
+        2777856,
+        43776,
+        "6e8db1ceb84ee177611457b0567deed2964283fbbced83128db02c4e517ff6d0"
+      ],
+      "ss467-q43:answer": [
+        2821632,
+        42432,
+        "79fe4e1d8e4d6aeaab6dcd6e0eab1c7d80aff8ff0e639c54553dc411c5e7d4d1"
+      ],
+      "ss467-q44:prompt": [
+        2864064,
+        33216,
+        "318425b4ec44329407a7fcb8c6a5285e381aeed780268d3c618c54948922661e"
+      ],
+      "ss467-q44:answer": [
+        2897280,
+        38592,
+        "43292b3d1bf544f30cc27813e15ecaf3ecf372b9c0d82ffad4d451635f19f448"
+      ],
+      "ss467-q45:prompt": [
+        2935872,
+        39552,
+        "47e76c149a70384807548feaf5a5d671dcdc3d64383fb59f9cf57db818bc0bdc"
+      ],
+      "ss467-q45:answer": [
+        2975424,
+        41856,
+        "ac125c4e8c55f78b389fde57869c0fd27c464a5232135c52f3042c3fc514d953"
+      ],
+      "ss467-q46:prompt": [
+        3017280,
+        40704,
+        "61d54e4a248dc7afdeaec0f78da5b50d60ed95bf4f8f738c55731c41f9c0501c"
+      ],
+      "ss467-q46:answer": [
+        3057984,
+        45696,
+        "7c4d6821628a52c23f80c4c7b42792acac9545f4c13c7bdc4e04c079382665da"
+      ],
+      "ss467-q47:prompt": [
+        3103680,
+        33408,
+        "b79ac9d9046fa24fe55a27eec4671307542be89cdec30d449d17b5dd0a8989e6"
+      ],
+      "ss467-q47:answer": [
+        3137088,
+        37056,
+        "bf59722622229cb151194aa41a48532b529852a8b5278219ac73a8b62939f3f7"
+      ],
+      "ss467-q48:prompt": [
+        3174144,
+        47808,
+        "3b7987ac18fa7c1667ce6c0c3b3110a15b35c2638299d528dffd994919f6e868"
+      ],
+      "ss467-q48:answer": [
+        3221952,
+        43584,
+        "2158f3501588a3df35384c4e297229b56831e116f5fd673e89fb691482eaab5e"
+      ],
+      "ss467-q49:prompt": [
+        3265536,
+        43584,
+        "2b7cad7e7d83368655c62a7ebb662e8ab75806224427cb5384588bfe51a850e0"
+      ],
+      "ss467-q49:answer": [
+        3309120,
+        43968,
+        "ca40ccb30b8a7af7652a969138f265cd05de25c6be197f83d97b4105ce5fb665"
+      ],
+      "ss467-q50:prompt": [
+        3353088,
+        43584,
+        "4dfcbffef385f2c83f1d0e14420b728bc0660735e018f6848608e639db004a95"
+      ],
+      "ss467-q50:answer": [
+        3396672,
+        47424,
+        "74bc9e24dd510c5d6a2fe1db863138615b37b069ee1d6cd07196a4f07229aa31"
+      ]
+    }
+  }
+}

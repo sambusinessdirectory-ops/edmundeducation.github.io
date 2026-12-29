@@ -1,0 +1,1745 @@
+{
+  "id": "ss474",
+  "order": 474,
+  "slug": "both-a-cause-and-a-consequence",
+  "title": "「both a cause and a consequence of」表示既是成因也是結果",
+  "titleZh": "「both a cause and a consequence of」表示既是成因也是結果",
+  "titleEn": "Describing something as both a cause and a consequence of another condition",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss474-formula-01",
+      "formula": "A + is / was + both a cause and a consequence of + B.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    },
+    {
+      "id": "ss474-formula-02",
+      "formula": "A + can / may + be both a cause and a consequence of + B.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss474-example-01",
+      "en": "Low public trust can be both a cause and a consequence of poor governance.",
+      "zh": "公眾信任度低既可能是管治不善的原因之一，也可能是其結果。",
+      "highlight": "both a cause and a consequence of poor governance"
+    },
+    {
+      "id": "ss474-example-02",
+      "en": "In this case, poor attendance was both a cause and a consequence of low team spirit.",
+      "zh": "在這個例子中，出席率低既是團隊士氣低落的原因之一，也是其結果。",
+      "highlight": "both a cause and a consequence of low team spirit"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss474-benefit-01",
+      "zh": "討論出席率和士氣的關係時，只說出席率低令士氣受損，便漏了士氣低落也會使人不願出席。第二個例句把同一個現象的兩個角色說清楚。",
+      "en": "Low attendance can hurt team spirit. Low team spirit can also keep people away. The second example gives attendance both roles in a single sentence.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss474-benefit-02",
+      "zh": "用「a cause」可以留有餘地，表示事情還可能有其他原因。若寫「the only cause」，就變成只有一個原因，需要更充分的證據支持。",
+      "en": "“A cause” leaves room for other factors. “The only cause” claims that nothing else contributes and calls for much stronger evidence.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss474-benefit-03",
+      "zh": "比較「A and B are related.」和「A can be both a cause and a consequence of B.」。後者明確提出兩種可能的因果關係，適合用來總結一段討論。",
+      "en": "Compare “A and B are related” with “A can be both a cause and a consequence of B.” The second identifies two possible causal links and can sum up a discussion.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss474-rule-01",
+      "zh": "先選出要討論的現象 A。分別問「A 會引起 B 嗎？」和「B 會引起 A 嗎？」。只有原句支持兩個方向的因果關係，才可用本句型。",
+      "en": "Choose the focus A. Ask whether A can cause B and whether B can cause A. The source must support a causal relationship in both directions.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss474-rule-02",
+      "zh": "先寫主語和 be 動詞，再寫「both a cause and a consequence of」。兩個可數名詞各自有冠詞 a。兩者共用同一個 of，後面才寫另一個現象。",
+      "en": "Write the subject and a form of “be” before “both a cause and a consequence of”. Give each countable noun its own article “a”. Use a single “of” followed by the other condition.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss474-rule-03",
+      "zh": "原句若用「A leads to B」，A 是原因。「A results from B」則表示 A 是結果。留意 from 的方向，別把兩個都當成成因。",
+      "en": "In “A leads to B”, A is a cause. In “A results from B”, A is a consequence. Pay attention to the direction indicated by “from”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss474-rule-04",
+      "zh": "若原句說「A causes B and is caused by B」，A 既引起 B，也受 B 影響。改寫時用 cause 表示主動造成影響，用 consequence 表示受到影響的結果，兩者沒有指定的先後次序。",
+      "en": "In “A causes B and is caused by B”, A produces an effect and also experiences one. Use “cause” for the active meaning and “consequence” for the passive meaning. Neither role has to come first in time.",
+      "examples": [
+        "Tension can cause arguments and can also be caused by them.",
+        "Tension can be both a cause and a consequence of arguments."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss474-rule-05",
+      "zh": "本課以單數或不可數名詞為主語，現在式用 is，過去式用 was。若原句有 can、could 或 may，保留原來的情態動詞，再加 be。完成式可用「has been」。",
+      "en": "The subjects here are singular or uncountable. Use “is” in the present and “was” in the past. Retain “can”, “could” or “may” and follow it with “be”. Use “has been” for the present perfect.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss474-rule-06",
+      "zh": "若想按先後次序追蹤一次循環，可以用「A feeds into B, which in turn feeds back into A.」。本句型則指出 A 可扮演兩個角色，毋須斷定事情一定由 A 開始。",
+      "en": "Use “A feeds into B, which in turn feeds back into A” to follow the stages of a cycle. Here you identify two roles for A without claiming that the process always starts with A.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "以原句先提到的現象作主語，用「both a cause and a consequence of」把兩個方向的因果關係合寫成一句。保留原意、時態、情態動詞和交代情境的字眼。",
+      "把問答和被動句改成陳述句。若原句以「One result of B is A」開首，先提到的是 B，改寫時以 B 作主語。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Use the first condition mentioned as the subject. Combine both causal directions in one sentence with “both a cause and a consequence of”. Keep the meaning, tense, modals and context.",
+      "Turn questions with replies and passive forms into statements. In “One result of B is A”, B is mentioned first, so use B as your subject.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss474-q01",
+      "number": 1,
+      "prompt": "Fear causes silence. Silence also causes fear.",
+      "promptZh": "恐懼令人沉默。沉默也會引起恐懼。",
+      "starter": "Fear",
+      "answer": "Fear is both a cause and a consequence of silence.",
+      "answerZh": "恐懼既會使人沉默，也會因沉默而生。",
+      "highlight": "Fear is both a cause and a consequence of silence.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q02",
+      "number": 2,
+      "prompt": "Stress causes conflict and is caused by it.",
+      "promptZh": "壓力引起衝突，也由衝突引起。",
+      "starter": "Stress",
+      "answer": "Stress is both a cause and a consequence of conflict.",
+      "answerZh": "壓力既是衝突的原因之一，也是其結果。",
+      "highlight": "Stress is both a cause and a consequence of conflict.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q03",
+      "number": 3,
+      "prompt": "Anger can cause pain and can result from it.",
+      "promptZh": "憤怒可能引起痛苦，也可能源於痛苦。",
+      "starter": "Anger",
+      "answer": "Anger can be both a cause and a consequence of pain.",
+      "answerZh": "憤怒既可能是痛苦的原因之一，也可能是其結果。",
+      "highlight": "Anger can be both a cause and a consequence of pain.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q04",
+      "number": 4,
+      "prompt": "Success can lead to confidence, and vice versa.",
+      "promptZh": "成功可以帶來信心，反過來也一樣。",
+      "starter": "Success",
+      "answer": "Success can be both a cause and a consequence of confidence.",
+      "answerZh": "成功既可能帶來信心，也可能源自信心。",
+      "highlight": "Success can be both a cause and a consequence of confidence.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q05",
+      "number": 5,
+      "prompt": "Doubt is a cause of delay and a result of it.",
+      "promptZh": "疑慮是延誤的成因，也是其結果。",
+      "starter": "Doubt",
+      "answer": "Doubt is both a cause and a consequence of delay.",
+      "answerZh": "疑慮既是延誤的原因之一，也是其結果。",
+      "highlight": "Doubt is both a cause and a consequence of delay.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q06",
+      "number": 6,
+      "prompt": "Can panic cause confusion? Yes, and confusion can cause panic.",
+      "promptZh": "恐慌可引起混亂嗎？可以，而混亂也可引起恐慌。",
+      "starter": "Panic",
+      "answer": "Panic can be both a cause and a consequence of confusion.",
+      "answerZh": "恐慌既可能是混亂的原因之一，也可能是其結果。",
+      "highlight": "Panic can be both a cause and a consequence of confusion.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q07",
+      "number": 7,
+      "prompt": "Change brings about growth. Growth brings about change too.",
+      "promptZh": "轉變帶來增長。增長也會帶來轉變。",
+      "starter": "Change",
+      "answer": "Change is both a cause and a consequence of growth.",
+      "answerZh": "轉變既是增長的原因之一，也是其結果。",
+      "highlight": "Change is both a cause and a consequence of growth.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q08",
+      "number": 8,
+      "prompt": "Demand and growth can cause each other.",
+      "promptZh": "需求和增長可以互為因果。",
+      "starter": "Demand",
+      "answer": "Demand can be both a cause and a consequence of growth.",
+      "answerZh": "需求既可能是增長的原因之一，也可能是其結果。",
+      "highlight": "Demand can be both a cause and a consequence of growth.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q09",
+      "number": 9,
+      "prompt": "Loneliness can cause social withdrawal and can also be caused by it.",
+      "promptZh": "孤獨感可令人不願與人來往，也可能由此而生。",
+      "starter": "Loneliness",
+      "answer": "Loneliness can be both a cause and a consequence of social withdrawal.",
+      "answerZh": "孤獨感既可能是不願與人來往的原因之一，也可能是其結果。",
+      "highlight": "Loneliness can be both a cause and a consequence of social withdrawal.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q10",
+      "number": 10,
+      "prompt": "Noise can result from stress and can also create it.",
+      "promptZh": "噪音可能源於壓力，也可能帶來壓力。",
+      "starter": "Noise",
+      "answer": "Noise can be both a cause and a consequence of stress.",
+      "answerZh": "噪音既可能是壓力的原因之一，也可能是其結果。",
+      "highlight": "Noise can be both a cause and a consequence of stress.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q11",
+      "number": 11,
+      "prompt": "Poor sleep can lead to worry and vice versa.",
+      "promptZh": "睡眠欠佳可以引起憂慮，反過來也一樣。",
+      "starter": "Poor",
+      "answer": "Poor sleep can be both a cause and a consequence of worry.",
+      "answerZh": "睡眠欠佳既可能是憂慮的原因之一，也可能是其結果。",
+      "highlight": "Poor sleep can be both a cause and a consequence of worry.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q12",
+      "number": 12,
+      "prompt": "Distrust was one cause of conflict at work and also one result.",
+      "promptZh": "互不信任是職場衝突的成因之一，也是結果之一。",
+      "starter": "Distrust",
+      "answer": "Distrust was both a cause and a consequence of conflict at work.",
+      "answerZh": "互不信任既是職場衝突的成因之一，也是其結果。",
+      "highlight": "Distrust was both a cause and a consequence of conflict at work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q13",
+      "number": 13,
+      "prompt": "One result of delay was a long queue. The queue also caused delay.",
+      "promptZh": "延誤令人排起長龍。長長的隊伍也造成延誤。",
+      "starter": "Delay",
+      "answer": "Delay was both a cause and a consequence of a long queue.",
+      "answerZh": "延誤既是排長龍的原因之一，也是其結果。",
+      "highlight": "Delay was both a cause and a consequence of a long queue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss474-q14",
+      "number": 14,
+      "prompt": "Boredom and inactivity can each lead to the other.",
+      "promptZh": "沉悶和缺乏活動可以互為因果。",
+      "starter": "Boredom",
+      "answer": "Boredom can be both a cause and a consequence of inactivity.",
+      "answerZh": "沉悶既可能是缺乏活動的原因之一，也可能是其結果。",
+      "highlight": "Boredom can be both a cause and a consequence of inactivity.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q15",
+      "number": 15,
+      "prompt": "Trust leads to cooperation and also results from it.",
+      "promptZh": "信任促成合作，也源於合作。",
+      "starter": "Trust",
+      "answer": "Trust is both a cause and a consequence of cooperation.",
+      "answerZh": "信任既促成合作，也是合作的成果。",
+      "highlight": "Trust is both a cause and a consequence of cooperation.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q16",
+      "number": 16,
+      "prompt": "Could untidiness cause wasted space? Yes, and wasted space could lead to untidiness.",
+      "promptZh": "凌亂可能使人浪費空間嗎？有可能，而浪費空間也可能導致凌亂。",
+      "starter": "Untidiness",
+      "answer": "Untidiness could be both a cause and a consequence of wasted space.",
+      "answerZh": "凌亂既可能是浪費空間的原因之一，也可能是其結果。",
+      "highlight": "Untidiness could be both a cause and a consequence of wasted space.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q17",
+      "number": 17,
+      "prompt": "Bad publicity caused falling sales. Falling sales also brought bad publicity.",
+      "promptZh": "負面報道令銷量下跌。銷量下跌也招來負面報道。",
+      "starter": "Bad",
+      "answer": "Bad publicity was both a cause and a consequence of falling sales.",
+      "answerZh": "負面報道既是銷量下跌的原因之一，也是其結果。",
+      "highlight": "Bad publicity was both a cause and a consequence of falling sales.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q18",
+      "number": 18,
+      "prompt": "Motivation can be produced by progress and can also bring it about.",
+      "promptZh": "動力可以來自進步，也可以推動人進步。",
+      "starter": "Motivation",
+      "answer": "Motivation can be both a cause and a consequence of progress.",
+      "answerZh": "動力既可能是進步的原因之一，也可能是其結果。",
+      "highlight": "Motivation can be both a cause and a consequence of progress.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q19",
+      "number": 19,
+      "prompt": "Traffic congestion is one reason for bus delays and one result of them.",
+      "promptZh": "交通擠塞是巴士延誤的其中一個原因，也是結果之一。",
+      "starter": "Traffic",
+      "answer": "Traffic congestion is both a cause and a consequence of bus delays.",
+      "answerZh": "交通擠塞既是巴士延誤的原因之一，也是其結果。",
+      "highlight": "Traffic congestion is both a cause and a consequence of bus delays.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q20",
+      "number": 20,
+      "prompt": "Anger may lead to poor communication, and vice versa.",
+      "promptZh": "憤怒可能導致溝通不良，反過來也一樣。",
+      "starter": "Anger",
+      "answer": "Anger may be both a cause and a consequence of poor communication.",
+      "answerZh": "憤怒既可能是溝通不良的原因之一，也可能是其結果。",
+      "highlight": "Anger may be both a cause and a consequence of poor communication.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q21",
+      "number": 21,
+      "prompt": "Low morale and poor performance can cause each other.",
+      "promptZh": "士氣低落和表現欠佳可以互為因果。",
+      "starter": "Low",
+      "answer": "Low morale can be both a cause and a consequence of poor performance.",
+      "answerZh": "士氣低落既可能是表現欠佳的原因之一，也可能是其結果。",
+      "highlight": "Low morale can be both a cause and a consequence of poor performance.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q22",
+      "number": 22,
+      "prompt": "One result of delay was extra work. Extra work also caused delay.",
+      "promptZh": "延誤帶來額外工作。額外工作也造成延誤。",
+      "starter": "Delay",
+      "answer": "Delay was both a cause and a consequence of extra work.",
+      "answerZh": "延誤既是額外工作的原因之一，也是其結果。",
+      "highlight": "Delay was both a cause and a consequence of extra work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q23",
+      "number": 23,
+      "prompt": "Mistrust has led to secrecy and has itself been caused by secrecy.",
+      "promptZh": "猜疑一直令人隱瞞事情，也一直由此而生。",
+      "starter": "Mistrust",
+      "answer": "Mistrust has been both a cause and a consequence of secrecy.",
+      "answerZh": "猜疑一直是隱瞞事情的原因之一，也是其結果。",
+      "highlight": "Mistrust has been both a cause and a consequence of secrecy.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q24",
+      "number": 24,
+      "prompt": "In our café, a shortage of staff led to falling sales. Falling sales also caused a shortage of staff.",
+      "promptZh": "在我們的咖啡店裏，人手短缺令銷量下跌。銷量下跌也造成人手短缺。",
+      "starter": "In",
+      "answer": "In our café, a shortage of staff was both a cause and a consequence of falling sales.",
+      "answerZh": "在我們的咖啡店裏，人手短缺既是銷量下跌的原因之一，也是其結果。",
+      "highlight": "In our café, a shortage of staff was both a cause and a consequence of falling sales.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q25",
+      "number": 25,
+      "prompt": "Can poor lighting lead to low use of the park? Yes, and low use can lead to poor lighting.",
+      "promptZh": "照明不足可以令公園使用率偏低嗎？可以，使用率偏低也可導致照明不足。",
+      "starter": "Poor",
+      "answer": "Poor lighting can be both a cause and a consequence of low use of the park.",
+      "answerZh": "照明不足既可能是公園使用率低的原因之一，也可能是其結果。",
+      "highlight": "Poor lighting can be both a cause and a consequence of low use of the park.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q26",
+      "number": 26,
+      "prompt": "Good teamwork has led to our success and has grown out of it.",
+      "promptZh": "良好的團隊合作促成了我們的成功，也源自這份成功。",
+      "starter": "Good",
+      "answer": "Good teamwork has been both a cause and a consequence of our success.",
+      "answerZh": "良好的團隊合作一直是我們成功的原因之一，也是其結果。",
+      "highlight": "Good teamwork has been both a cause and a consequence of our success.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q27",
+      "number": 27,
+      "prompt": "A fall in sales can lead to empty shops in the area and vice versa.",
+      "promptZh": "銷量下跌可以導致區內店舖空置，反過來也一樣。",
+      "starter": "A",
+      "answer": "A fall in sales can be both a cause and a consequence of empty shops in the area.",
+      "answerZh": "銷量下跌既可能是區內店舖空置的原因之一，也可能是其結果。",
+      "highlight": "A fall in sales can be both a cause and a consequence of empty shops in the area.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss474-q28",
+      "number": 28,
+      "prompt": "One result of loss of interest was poor attendance. Poor attendance also caused the loss of interest.",
+      "promptZh": "失去興趣令出席率偏低。出席率低也令人失去興趣。",
+      "starter": "Loss",
+      "answer": "Loss of interest was both a cause and a consequence of poor attendance.",
+      "answerZh": "失去興趣既是出席率低的原因之一，也是其結果。",
+      "highlight": "Loss of interest was both a cause and a consequence of poor attendance.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q29",
+      "number": 29,
+      "prompt": "A shortage of parts and production delays may each cause the other.",
+      "promptZh": "零件短缺和生產延誤可能互為因果。",
+      "starter": "A",
+      "answer": "A shortage of parts may be both a cause and a consequence of production delays.",
+      "answerZh": "零件短缺既可能是生產延誤的原因之一，也可能是其結果。",
+      "highlight": "A shortage of parts may be both a cause and a consequence of production delays.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q30",
+      "number": 30,
+      "prompt": "Weak leadership was one cause of disagreement in the club as well as a result of it.",
+      "promptZh": "領導不力是學會內部意見分歧的成因之一，同時也是其結果。",
+      "starter": "Weak",
+      "answer": "Weak leadership was both a cause and a consequence of disagreement in the club.",
+      "answerZh": "領導不力既是學會內部意見分歧的原因之一，也是其結果。",
+      "highlight": "Weak leadership was both a cause and a consequence of disagreement in the club.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q31",
+      "number": 31,
+      "prompt": "Fear of failure can lead to avoiding difficult tasks and can also result from avoiding them.",
+      "promptZh": "害怕失敗可能使人逃避困難的任務，逃避這些任務也可能令人害怕失敗。",
+      "starter": "Fear",
+      "answer": "Fear of failure can be both a cause and a consequence of avoiding difficult tasks.",
+      "answerZh": "害怕失敗既可能令人逃避困難的任務，也可能源自這種逃避行為。",
+      "highlight": "Fear of failure can be both a cause and a consequence of avoiding difficult tasks.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q32",
+      "number": 32,
+      "prompt": "During the race, pressure caused mistakes and was caused by mistakes.",
+      "promptZh": "比賽期間，壓力令選手犯錯，也由犯錯而生。",
+      "starter": "During",
+      "answer": "During the race, pressure was both a cause and a consequence of mistakes.",
+      "answerZh": "比賽期間，壓力既是犯錯的原因之一，也是其結果。",
+      "highlight": "During the race, pressure was both a cause and a consequence of mistakes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q33",
+      "number": 33,
+      "prompt": "A lack of sleep can lead to too much screen time. Too much screen time can cause a lack of sleep.",
+      "promptZh": "睡眠不足可能令人花太多時間看螢幕。看螢幕太久也可能引致睡眠不足。",
+      "starter": "A",
+      "answer": "A lack of sleep can be both a cause and a consequence of too much screen time.",
+      "answerZh": "睡眠不足既可能是看螢幕時間過長的原因之一，也可能是其結果。",
+      "highlight": "A lack of sleep can be both a cause and a consequence of too much screen time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q34",
+      "number": 34,
+      "prompt": "At our club, a rise in fees can lead to a fall in membership, and vice versa.",
+      "promptZh": "在我們的學會裏，收費提高可能令會員人數減少，反過來也一樣。",
+      "starter": "At",
+      "answer": "At our club, a rise in fees can be both a cause and a consequence of a fall in membership.",
+      "answerZh": "在我們的學會裏，收費提高既可能是會員人數減少的原因之一，也可能是其結果。",
+      "highlight": "At our club, a rise in fees can be both a cause and a consequence of a fall in membership.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q35",
+      "number": 35,
+      "prompt": "Could uncertainty about funding lead to delays in the project? Yes, and such delays could cause that uncertainty.",
+      "promptZh": "資金安排不明朗可能令工程延誤嗎？有可能，延誤也可能令資金安排變得不明朗。",
+      "starter": "Uncertainty",
+      "answer": "Uncertainty about funding could be both a cause and a consequence of delays in the project.",
+      "answerZh": "資金安排不明朗既可能是工程延誤的原因之一，也是工程延誤可能帶來的結果。",
+      "highlight": "Uncertainty about funding could be both a cause and a consequence of delays in the project.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q36",
+      "number": 36,
+      "prompt": "Population growth has been a reason for the creation of new jobs and a result of it.",
+      "promptZh": "人口增長一直是新增職位的原因，也是新增職位的結果。",
+      "starter": "Population",
+      "answer": "Population growth has been both a cause and a consequence of the creation of new jobs.",
+      "answerZh": "人口增長一直是新增職位的原因之一，也是其結果。",
+      "highlight": "Population growth has been both a cause and a consequence of the creation of new jobs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q37",
+      "number": 37,
+      "prompt": "Low confidence and weak speaking skills can each bring about the other.",
+      "promptZh": "信心不足和口語能力欠佳可以互為因果。",
+      "starter": "Low",
+      "answer": "Low confidence can be both a cause and a consequence of weak speaking skills.",
+      "answerZh": "信心不足既可能是口語能力欠佳的原因之一，也可能是其結果。",
+      "highlight": "Low confidence can be both a cause and a consequence of weak speaking skills.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q38",
+      "number": 38,
+      "prompt": "In our family, one result of disagreement was a delay in moving. The delay also caused disagreement.",
+      "promptZh": "我們家意見分歧，結果延遲搬家。延遲搬家又引起意見分歧。",
+      "starter": "In",
+      "answer": "In our family, disagreement was both a cause and a consequence of a delay in moving.",
+      "answerZh": "在我們家裏，意見分歧既是延遲搬家的原因之一，也是其結果。",
+      "highlight": "In our family, disagreement was both a cause and a consequence of a delay in moving.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q39",
+      "number": 39,
+      "prompt": "Public interest in art can attract investment in the arts and can be generated by that investment.",
+      "promptZh": "公眾對藝術的興趣可以吸引人投資藝術，這些投資也可以引起公眾對藝術的興趣。",
+      "starter": "Public",
+      "answer": "Public interest in art can be both a cause and a consequence of investment in the arts.",
+      "answerZh": "公眾對藝術的興趣既可能是投資藝術的原因之一，也可能是其結果。",
+      "highlight": "Public interest in art can be both a cause and a consequence of investment in the arts.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q40",
+      "number": 40,
+      "prompt": "A shortage of staff could result from long working hours and could also lead to them.",
+      "promptZh": "人手短缺可能源於工時過長，也可能導致工時過長。",
+      "starter": "A",
+      "answer": "A shortage of staff could be both a cause and a consequence of long working hours.",
+      "answerZh": "人手短缺既可能是工時過長的原因之一，也可能是其結果。",
+      "highlight": "A shortage of staff could be both a cause and a consequence of long working hours.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss474-q41",
+      "number": 41,
+      "prompt": "At the hotel where I worked, low morale led to high staff turnover. High staff turnover also led to low morale.",
+      "promptZh": "在我以前工作的酒店裏，士氣低落令員工流失率上升。流失率高又令士氣低落。",
+      "starter": "At",
+      "answer": "At the hotel where I worked, low morale was both a cause and a consequence of high staff turnover.",
+      "answerZh": "在我以前工作的酒店裏，士氣低落既是員工流失率高的原因之一，也是其結果。",
+      "highlight": "At the hotel where I worked, low morale was both a cause and a consequence of high staff turnover.",
+      "acceptedAnswers": [
+        "At the hotel that I worked at, low morale was both a cause and a consequence of high staff turnover.",
+        "At the hotel which I worked at, low morale was both a cause and a consequence of high staff turnover.",
+        "At the hotel I worked at, low morale was both a cause and a consequence of high staff turnover.",
+        "At the hotel at which I worked, low morale was both a cause and a consequence of high staff turnover."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss474-q42",
+      "number": 42,
+      "prompt": "Can fear of playing music in public lead to a lack of practice? Yes, and a lack of practice can cause that fear.",
+      "promptZh": "害怕公開演奏可以令人缺乏練習嗎？可以，而缺乏練習又可以使人害怕公開演奏。",
+      "starter": "Fear",
+      "answer": "Fear of playing music in public can be both a cause and a consequence of a lack of practice.",
+      "answerZh": "害怕公開演奏既可能是缺乏練習的原因之一，也可能是其結果。",
+      "highlight": "Fear of playing music in public can be both a cause and a consequence of a lack of practice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss474-q43",
+      "number": 43,
+      "prompt": "In a small flat, a lack of space can lead to clutter and can also be caused by clutter.",
+      "promptZh": "在小單位裏，空間不足可能令雜物堆積，也可能由雜物堆積造成。",
+      "starter": "In",
+      "answer": "In a small flat, a lack of space can be both a cause and a consequence of clutter.",
+      "answerZh": "在小單位裏，空間不足既可能是雜物堆積的原因之一，也可能是其結果。",
+      "highlight": "In a small flat, a lack of space can be both a cause and a consequence of clutter.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss474-q44",
+      "number": 44,
+      "prompt": "In remote villages, poor bus service may lead to falling passenger numbers, and vice versa.",
+      "promptZh": "在偏遠村落，巴士服務欠佳可能令乘客人數下跌，反過來也一樣。",
+      "starter": "In",
+      "answer": "In remote villages, poor bus service may be both a cause and a consequence of falling passenger numbers.",
+      "answerZh": "在偏遠村落，巴士服務欠佳既可能是乘客人數下跌的原因之一，也可能是其結果。",
+      "highlight": "In remote villages, poor bus service may be both a cause and a consequence of falling passenger numbers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss474-q45",
+      "number": 45,
+      "prompt": "When plans change daily, confusion can result from poor communication and can also cause it.",
+      "promptZh": "計劃每天改變時，混亂可能源於溝通不良，也可能導致溝通不良。",
+      "starter": "When",
+      "answer": "When plans change daily, confusion can be both a cause and a consequence of poor communication.",
+      "answerZh": "計劃每天改變時，混亂既可能是溝通不良的原因之一，也可能是其結果。",
+      "highlight": "When plans change daily, confusion can be both a cause and a consequence of poor communication.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss474-q46",
+      "number": 46,
+      "prompt": "At the school I visited, one result of low motivation was poor performance in exams. Poor performance in exams also led to low motivation.",
+      "promptZh": "在我參觀的學校裏，學習動力不足導致考試成績欠佳。考試成績欠佳又令人缺乏學習動力。",
+      "starter": "At",
+      "answer": "At the school I visited, low motivation was both a cause and a consequence of poor performance in exams.",
+      "answerZh": "在我參觀的學校裏，學習動力不足既是考試成績欠佳的原因之一，也是其結果。",
+      "highlight": "At the school I visited, low motivation was both a cause and a consequence of poor performance in exams.",
+      "acceptedAnswers": [
+        "At the school that I visited, low motivation was both a cause and a consequence of poor performance in exams.",
+        "At the school which I visited, low motivation was both a cause and a consequence of poor performance in exams."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss474-q47",
+      "number": 47,
+      "prompt": "A loss of trust between colleagues and a lack of openness can each cause the other.",
+      "promptZh": "同事之間失去信任和欠缺坦誠可以互為因果。",
+      "starter": "A",
+      "answer": "A loss of trust between colleagues can be both a cause and a consequence of a lack of openness.",
+      "answerZh": "同事之間失去信任既可能是欠缺坦誠的原因之一，也可能是其結果。",
+      "highlight": "A loss of trust between colleagues can be both a cause and a consequence of a lack of openness.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss474-q48",
+      "number": 48,
+      "prompt": "Growing interest in sport has been one reason for better sports facilities in the district and one result of them.",
+      "promptZh": "大家日漸對運動感興趣，既促成區內體育設施改善，也是改善設施帶來的結果。",
+      "starter": "Growing",
+      "answer": "Growing interest in sport has been both a cause and a consequence of better sports facilities in the district.",
+      "answerZh": "大家對運動的興趣日增，既促成了區內體育設施的改善，也是設施改善帶來的結果。",
+      "highlight": "Growing interest in sport has been both a cause and a consequence of better sports facilities in the district.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss474-q49",
+      "number": 49,
+      "prompt": "Among students preparing for exams, pressure can encourage strong competition. Strong competition can also create pressure.",
+      "promptZh": "在備試的學生之間，壓力可能導致激烈競爭。激烈的競爭也可能帶來壓力。",
+      "starter": "Among",
+      "answer": "Among students preparing for exams, pressure can be both a cause and a consequence of strong competition.",
+      "answerZh": "在備試的學生之間，壓力既可能是競爭激烈的原因之一，也可能是其結果。",
+      "highlight": "Among students preparing for exams, pressure can be both a cause and a consequence of strong competition.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss474-q50",
+      "number": 50,
+      "prompt": "In a market that changes quickly, uncertainty can lead to sudden changes in prices and can also result from them.",
+      "promptZh": "在瞬息萬變的市場裏，情況不明朗可能令價格突然變動，也可能由價格突然變動引起。",
+      "starter": "In",
+      "answer": "In a market that changes quickly, uncertainty can be both a cause and a consequence of sudden changes in prices.",
+      "answerZh": "在瞬息萬變的市場裏，情況不明朗既可能是價格突然變動的原因之一，也可能是其結果。",
+      "highlight": "In a market that changes quickly, uncertainty can be both a cause and a consequence of sudden changes in prices.",
+      "acceptedAnswers": [
+        "In a market which changes quickly, uncertainty can be both a cause and a consequence of sudden changes in prices."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "A + is / was + both a cause and a consequence of + B.",
+  "example": "Low public trust can be both a cause and a consequence of poor governance.",
+  "exampleZh": "公眾信任度低既可能是管治不善的原因之一，也可能是其結果。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss474.pdf",
+    "briefPage": 129,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "5c7a5c3df7e6fd97518df826f8596abbebc848ce21d8a9f02ef034cf930b7524",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss474.2e9e67fd2b8008b7a25a3c817cf16910.bin",
+    "bytes": 4251648,
+    "sha256": "2e9e67fd2b8008b7a25a3c817cf169107826c080a90436085671ee048ba39723",
+    "ranges": {
+      "ss474-example-01": [
+        0,
+        40128,
+        "60b0bf333ad3af127aa0168f0d1fd1c31caa4038e8eea6ce2affed5b752bf563"
+      ],
+      "ss474-example-02": [
+        40128,
+        45120,
+        "2f0c7aae54db09f3f1b8359aabcf1e4996f7d4c9b0f0061914dbf0ac614f2933"
+      ],
+      "ss474-q01:prompt": [
+        85248,
+        33024,
+        "f5a007b00db2cde73e871197a317f867f4c8111230b977f8c647aa862dbee6fe"
+      ],
+      "ss474-q01:answer": [
+        118272,
+        30336,
+        "e0c5d1fd2bc247b5fb5a9897a11e2a7da696a6b8ccc9081414c6c7332bc6b8c1"
+      ],
+      "ss474-q02:prompt": [
+        148608,
+        27264,
+        "b555b4d2f128a37e1407565ada38e26d919b61d9af69d659981f32b315eefc09"
+      ],
+      "ss474-q02:answer": [
+        175872,
+        31296,
+        "193c0059c1a49c47fd7f2472da483fc1b7de607dfce48934ff2fede6fe1cf631"
+      ],
+      "ss474-q03:prompt": [
+        207168,
+        26880,
+        "4b11fe2bc2b6e9d04d5b25948d33ae0840ba2f34f6cf7913bd45c757c9589a94"
+      ],
+      "ss474-q03:answer": [
+        234048,
+        29760,
+        "2b0acfcb1deeb1a1a7389b7c40a2da1e8571210426359e6142b98bf37001daa3"
+      ],
+      "ss474-q04:prompt": [
+        263808,
+        29760,
+        "c61c2e4ebd12cdde0c07a3a2d788bc5080c3c11475eedb92a3e203e55fd956f9"
+      ],
+      "ss474-q04:answer": [
+        293568,
+        34176,
+        "457d6583c708275aed5316c48a78af88167125cec4e0bf455791291636cd898b"
+      ],
+      "ss474-q05:prompt": [
+        327744,
+        28224,
+        "7879b682ae30c96001edad5a4a72f51187a7072a485ef9bbab89ee07d8cf48ed"
+      ],
+      "ss474-q05:answer": [
+        355968,
+        29760,
+        "d1a4573c362c51c56dac1a8625d10c00af3fb76744b864ec023c6ae77a061832"
+      ],
+      "ss474-q06:prompt": [
+        385728,
+        38592,
+        "d549e99a779ba9b1f768e6ed0bc7b4e9b4decfa6840ccc9f5c87d948fd1f0703"
+      ],
+      "ss474-q06:answer": [
+        424320,
+        32064,
+        "b6d7072dbf8a35a404859ea42567f2125d7a1e50e43fe9227f6bc38e39180361"
+      ],
+      "ss474-q07:prompt": [
+        456384,
+        34752,
+        "6bd750ee5cfda8be3ec92c60346126f9c999a710b6628e50ce73644fb5f85c5c"
+      ],
+      "ss474-q07:answer": [
+        491136,
+        29568,
+        "ee45cd6407c516c72f5e9c9d93703e14881881facf99299828da93e71a7e9961"
+      ],
+      "ss474-q08:prompt": [
+        520704,
+        23808,
+        "de92353b80d790efd66460765ba2153796bdfd016a0717ed1a668a9970bf40a7"
+      ],
+      "ss474-q08:answer": [
+        544512,
+        30336,
+        "45bf9c27183515a62f9e3173862ab988b1a4bd4d10e4b2f6a5918c12fd76e65a"
+      ],
+      "ss474-q09:prompt": [
+        574848,
+        36096,
+        "9e74ddd7ea1728fbc144264d58ead90345cb7e09c714fcfdad79074583689526"
+      ],
+      "ss474-q09:answer": [
+        610944,
+        36672,
+        "cff93e7c5da0301b80a9b0b7a2df5a2bd3e20bfedb45de979d32fdf4925ee5ed"
+      ],
+      "ss474-q10:prompt": [
+        647616,
+        30720,
+        "b1b2b809359033effd08405e8ca36674da6e7ad381f5f60a23cdca660609cfc8"
+      ],
+      "ss474-q10:answer": [
+        678336,
+        29376,
+        "1d342b70a156743dde0849469fa3efe41f749fe02aba2dec5aeb720f8a4392ea"
+      ],
+      "ss474-q11:prompt": [
+        707712,
+        27264,
+        "2bbd5832c51e166aa876e053fabb749b64a69b6e5f5e15d8d5b65d63c7145334"
+      ],
+      "ss474-q11:answer": [
+        734976,
+        31104,
+        "b53185a411a1f84170cd60291ea13e57c6f0eb577d01e014c69f7273385aeccd"
+      ],
+      "ss474-q12:prompt": [
+        766080,
+        38016,
+        "1d01e06d2da1d03a28186630bab5c81a36e156266cc270096a706b149979c42d"
+      ],
+      "ss474-q12:answer": [
+        804096,
+        37248,
+        "f2c3c14ef0f485463e2e40abf780b2845b942ac8e15d1478b2a5c5926b949a76"
+      ],
+      "ss474-q13:prompt": [
+        841344,
+        38016,
+        "09e776a89428547a88fe82ef927b4076f89157fdaaf64794f8fb35eb58067ab2"
+      ],
+      "ss474-q13:answer": [
+        879360,
+        32448,
+        "438c45436221aa094c574fecb4c4a5e1124380b97a0cab8b352e4b2609ec0546"
+      ],
+      "ss474-q14:prompt": [
+        911808,
+        29376,
+        "546a3f7e931a4fcedc1b7de74c2b6a14f218ee183f4872ff536133a5cbf4dfbb"
+      ],
+      "ss474-q14:answer": [
+        941184,
+        34368,
+        "1487f7e814e91641d63a2f4fe7ef87e27b2a5953ab6e769422dc6958a20b4a58"
+      ],
+      "ss474-q15:prompt": [
+        975552,
+        33216,
+        "0f24be509b054213862892a3688fb4ddfa03cc401724ea715a6d4447bf736953"
+      ],
+      "ss474-q15:answer": [
+        1008768,
+        33024,
+        "8c5feac086845553dbdf1dda37f21a6e251fbd1aec8d5e599a152bc9323f1cd1"
+      ],
+      "ss474-q16:prompt": [
+        1041792,
+        49920,
+        "80af075112ead1c8e7ff02e16980a648523208fff5df8222a01e95bfe076115b"
+      ],
+      "ss474-q16:answer": [
+        1091712,
+        37632,
+        "128e33375da108f91a88c236cdd8bc7657327a22981af54864f2226d6ba8f5a9"
+      ],
+      "ss474-q17:prompt": [
+        1129344,
+        46656,
+        "ce06cc61391d703febe316d81253f150b46bd02c8cc0c1fa05526ffa5a637892"
+      ],
+      "ss474-q17:answer": [
+        1176000,
+        38208,
+        "051fcbdb279c2b51142efcb1290e8fa871a571e80aba0fdd1210ffe7fa28eb42"
+      ],
+      "ss474-q18:prompt": [
+        1214208,
+        38592,
+        "d7c57d71848fbfc9ac2a40a344c627b15cec51854c94d266a7e7aedfe5b6617b"
+      ],
+      "ss474-q18:answer": [
+        1252800,
+        36480,
+        "b747886a69bb017396bc6228f51ebe7c3d80aceb413df9aad8331deeffc1bcd0"
+      ],
+      "ss474-q19:prompt": [
+        1289280,
+        41664,
+        "2571243f6f0465e5190f3313d914490d3bd144623f25c06eb69148ac98800285"
+      ],
+      "ss474-q19:answer": [
+        1330944,
+        40512,
+        "1e581e35ff350f9b42025c8d4049de85afb5aa8b6733952dac2dd0f522285a26"
+      ],
+      "ss474-q20:prompt": [
+        1371456,
+        32832,
+        "03d89e6b122133ae30e830548869be32764ab4c9306c3246c33dee0b852f59c4"
+      ],
+      "ss474-q20:answer": [
+        1404288,
+        35904,
+        "a361fe98cae4dff572beb453cb9b549cec28a4e3b470bea2b7acfd941363997b"
+      ],
+      "ss474-q21:prompt": [
+        1440192,
+        28224,
+        "a3415d47d8355e5f5e198e5857df466160bea6c43f219bc2f2dbcee7f0aa1510"
+      ],
+      "ss474-q21:answer": [
+        1468416,
+        36864,
+        "ce854949109b3f310ba803dcb54a106d3f52c6c8570afecfe1fb51ab0d4606ee"
+      ],
+      "ss474-q22:prompt": [
+        1505280,
+        41472,
+        "1eaa983225732d648a5bb2104b9a8e113fdeaec85d255405d9dc5cf0d11f0ea8"
+      ],
+      "ss474-q22:answer": [
+        1546752,
+        33408,
+        "834d8a474648ce0dd86ee97e04053c0b98c0ab7eff7e7dc2b5313360bb78292e"
+      ],
+      "ss474-q23:prompt": [
+        1580160,
+        40512,
+        "c83c6787432df7ce91b7974c4da11f8bfa855d29ef154fd60cf7c82cd18d73d0"
+      ],
+      "ss474-q23:answer": [
+        1620672,
+        35136,
+        "4dac210549afc0c900493de08277b9c59eabdbeaa83f3fd4f7f194d765160850"
+      ],
+      "ss474-q24:prompt": [
+        1655808,
+        55296,
+        "73a4de9975a7fb36a0876bbaa20be62b787327528f2fd47749aed36599d09748"
+      ],
+      "ss474-q24:answer": [
+        1711104,
+        47040,
+        "38db57998628132f20d2672e67cfcbe22337ff617559a55224c702865c566a87"
+      ],
+      "ss474-q25:prompt": [
+        1758144,
+        46464,
+        "f0a115eaaefca061fd06e5d7ee8bda7dd1d4a5f2bed256b92e41051de9241cee"
+      ],
+      "ss474-q25:answer": [
+        1804608,
+        40320,
+        "b418c10246d0edd3effb7303b012b4c8bfe799f04bf8f812cfdbf6c6205536ed"
+      ],
+      "ss474-q26:prompt": [
+        1844928,
+        32832,
+        "b82aef022e62af8fa5cface110dad1a19252162d2e50bc641a80259767264411"
+      ],
+      "ss474-q26:answer": [
+        1877760,
+        37056,
+        "ef0f3a44b2b9e3a55e2d11b94644124de571397d45095b283c3b71734854d524"
+      ],
+      "ss474-q27:prompt": [
+        1914816,
+        38976,
+        "d5ffab68c28965f963c688435aa0ad49abb2328d3ef1d9cf207975e3244cf7ba"
+      ],
+      "ss474-q27:answer": [
+        1953792,
+        44160,
+        "83122ba99a74f3915e3443131980929204dfd57393576d712616518fb6726368"
+      ],
+      "ss474-q28:prompt": [
+        1997952,
+        52416,
+        "21966e9a598ec3500561ae41342adb5eb8c7c324564711577ff989d9fabe8a9d"
+      ],
+      "ss474-q28:answer": [
+        2050368,
+        38784,
+        "49e141f9b8cda9619397cf69ac481f4f2d8833661c9bad7e288be4cda88a8b24"
+      ],
+      "ss474-q29:prompt": [
+        2089152,
+        34944,
+        "d5394694ca5db5f7a1f1f2b1f668622698dac395236034b7c02051b94571423a"
+      ],
+      "ss474-q29:answer": [
+        2124096,
+        41088,
+        "849c20e63bfd628db22276a4ebc9c61c7074d2019f552462b48389efaa0c4e37"
+      ],
+      "ss474-q30:prompt": [
+        2165184,
+        43584,
+        "a4da32d260175f8f2bb2bf7a1003710959f769403e83a413e76b74179ba6ae6b"
+      ],
+      "ss474-q30:answer": [
+        2208768,
+        40896,
+        "7c6765451b58d5af259c429bdfe78ee7ac5580d7c9187fb0d7b4511fad906470"
+      ],
+      "ss474-q31:prompt": [
+        2249664,
+        46656,
+        "448eb15511919ad8e96c82befd8667d3e26023f7ca54e7d936c52b75418a6114"
+      ],
+      "ss474-q31:answer": [
+        2296320,
+        43200,
+        "c3625efb873e60945da9f82db631ad87a75b0f8d1f0d1d8653a5340a5eba84d4"
+      ],
+      "ss474-q32:prompt": [
+        2339520,
+        36096,
+        "79af8bed642ab5bd1137ef65ecd9de037e9d99857e96be76c1294b7de114a3b5"
+      ],
+      "ss474-q32:answer": [
+        2375616,
+        38208,
+        "32eb673ff1f5e185bee6bac9c9be99d72b7bda4e4356625cccb453947141148a"
+      ],
+      "ss474-q33:prompt": [
+        2413824,
+        47808,
+        "7e61c64e0bd676a4e6e72b37587ddf4981db4dab0b79a0e5e797a7b6f7cd466b"
+      ],
+      "ss474-q33:answer": [
+        2461632,
+        38784,
+        "c68edbb173be51a78872fa898d2558119901580f9a613c65d20881b852d6d762"
+      ],
+      "ss474-q34:prompt": [
+        2500416,
+        43584,
+        "12378d6af3132fabe4dfe4fee0235009b21fcde1a3ac74ae573a245e82bfcd2f"
+      ],
+      "ss474-q34:answer": [
+        2544000,
+        47040,
+        "884eb083d678ba5fc7ef81b086fe9cb80018806315559d6dcaf0c82dfdc04ed8"
+      ],
+      "ss474-q35:prompt": [
+        2591040,
+        59712,
+        "44ae07e2020da2185058cacf12401cb4f77c529983b8172ad2bb372824efd60b"
+      ],
+      "ss474-q35:answer": [
+        2650752,
+        48192,
+        "ed3ab412be6e3ee281ef8db8cbe2ebc15bc8908531da9f714220db5cc10ba084"
+      ],
+      "ss474-q36:prompt": [
+        2698944,
+        46464,
+        "af2ae5b32a6e8940aec6d30bebb7eec267f7609e5f9acd280f32acca1f345f21"
+      ],
+      "ss474-q36:answer": [
+        2745408,
+        48192,
+        "124fc50d514ac3674a8be9cc0317cb1a62e0c14baa5ba94a6c798ad4454992d9"
+      ],
+      "ss474-q37:prompt": [
+        2793600,
+        37824,
+        "3df762e5696bcbd7ef49d31749e403882f84c62271dab56054b011430789adf6"
+      ],
+      "ss474-q37:answer": [
+        2831424,
+        40896,
+        "fae17a53fba458f897dce6890f08b3e3f14204cdb50daadd84ddc4d8f72f43a3"
+      ],
+      "ss474-q38:prompt": [
+        2872320,
+        52800,
+        "0456679f275281a78d0d40aa42087903d246a4af89184f98126850bf736d0c81"
+      ],
+      "ss474-q38:answer": [
+        2925120,
+        44352,
+        "db13c348a041dd7188e3866600d4f0445bde0a3fbcb82c37599e9291d9e28c7e"
+      ],
+      "ss474-q39:prompt": [
+        2969472,
+        52800,
+        "332aaa0553e29ba19f672bd59cdb019c441f97645b06f1599d05ca8a58db6d21"
+      ],
+      "ss474-q39:answer": [
+        3022272,
+        47232,
+        "b8530fbe8114d951586f0b81ca6f6e10000dca1833140c34e7e4e2bc661d60b4"
+      ],
+      "ss474-q40:prompt": [
+        3069504,
+        42048,
+        "3a0d5f41fb6fc158a41ed3b6b290f08cd2ad17bdf35623ad886a8f4b083ecd10"
+      ],
+      "ss474-q40:answer": [
+        3111552,
+        42048,
+        "98003a9d3ce66b6d6bec29a9aa6470674adeff29bdb4b30a4b982ac6cb3b3a4a"
+      ],
+      "ss474-q41:prompt": [
+        3153600,
+        61440,
+        "8e2cb0c88b3177e0a83ac41b0af257ec4a4c551d91fb489470003cd51ef68268"
+      ],
+      "ss474-q41:answer": [
+        3215040,
+        51264,
+        "a6e40568a8e1da806178b1eb9b855c1f544a4ae1862d54875ba4a0c95709374e"
+      ],
+      "ss474-q42:prompt": [
+        3266304,
+        57408,
+        "58ff1ea251ab9de0b20a5e83ec8adf0fba65d1b8cae854d535c4af04f582c682"
+      ],
+      "ss474-q42:answer": [
+        3323712,
+        49152,
+        "15c71dbbc3e5b355ee049bbd7df20d37b4cb49c6b2617989d716f81c8d8c4874"
+      ],
+      "ss474-q43:prompt": [
+        3372864,
+        46272,
+        "779de8f756b47fc2be671f75714e4f37842bf125c1b3c3f165422276fd510565"
+      ],
+      "ss474-q43:answer": [
+        3419136,
+        41856,
+        "90a3d139c7464fd69818a58fb6aae272f2420ff344c83728e701a2f59054b72a"
+      ],
+      "ss474-q44:prompt": [
+        3460992,
+        51648,
+        "0b160a799db61d696e508c64f54c490f22d74f252992ef8bf32df6381ee86b5d"
+      ],
+      "ss474-q44:answer": [
+        3512640,
+        54528,
+        "f9f037c549e33776cc55a65efea3d429d4f09d5a78f66e32833b7f84bb184298"
+      ],
+      "ss474-q45:prompt": [
+        3567168,
+        50112,
+        "240b85174ae1d0ba7df1a448577becea86f12a22425efba7a2974de11cc574e4"
+      ],
+      "ss474-q45:answer": [
+        3617280,
+        51264,
+        "43ce1e6818d5f70642906ab1894a09307bfb89b01fd0e7b4349039ff2597c10e"
+      ],
+      "ss474-q46:prompt": [
+        3668544,
+        79104,
+        "e33b2290ddf2327fc7ca29cc82811ab2d48ac80f93b2a254fa20da9f9a108a18"
+      ],
+      "ss474-q46:answer": [
+        3747648,
+        56832,
+        "35bc55a76fc46fc69a2c2b019b3155b954cabc252c3f2f71d0d1ef4321127fc3"
+      ],
+      "ss474-q47:prompt": [
+        3804480,
+        41088,
+        "ac62245bb319a14d48950f168b4e70cd321e699df296294c558f2be64d9c46a3"
+      ],
+      "ss474-q47:answer": [
+        3845568,
+        48576,
+        "9fb2f677780d4aecd542346ef2e0083f2b49f478af48ac58d8728217bcae0f4c"
+      ],
+      "ss474-q48:prompt": [
+        3894144,
+        58944,
+        "122944d1f01d1b39352daedc1ec74630582e798c57f32db416da7bb52ffb9d47"
+      ],
+      "ss474-q48:answer": [
+        3953088,
+        56256,
+        "3152a950d51f58a2bb7f5f44570b71166390317dee416a57c9686216b183d7b7"
+      ],
+      "ss474-q49:prompt": [
+        4009344,
+        66624,
+        "76bfa4fd9a79ca3b9d3259767c5e1569fb35fd1527652c767d1664b969fb2950"
+      ],
+      "ss474-q49:answer": [
+        4075968,
+        53760,
+        "9ff5bc98bc41c59b1707e4f2c845323d983a22dd551d1978cbb8cc56397ba965"
+      ],
+      "ss474-q50:prompt": [
+        4129728,
+        62400,
+        "07824e6686e912747b495734fdc213647d9146f62d7324d323580b82681a7dab"
+      ],
+      "ss474-q50:answer": [
+        4192128,
+        59520,
+        "6fbbd031d108a4ead597391b54c18e1d2482cab386dda3af4448c45a7ed6d40c"
+      ]
+    }
+  }
+}

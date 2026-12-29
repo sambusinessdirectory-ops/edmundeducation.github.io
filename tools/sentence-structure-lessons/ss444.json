@@ -1,0 +1,1767 @@
+{
+  "id": "ss444",
+  "order": 444,
+  "slug": "the-time-is-ripe-for",
+  "title": "「The time is ripe for」表示時機已成熟",
+  "titleZh": "「The time is ripe for」表示時機已成熟",
+  "titleEn": "Showing conditions are favourable with “The time is ripe for”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss444-formula-01",
+      "formula": "The time is ripe for + noun phrase.",
+      "labelEn": "Naming the action",
+      "labelZh": "指出適宜進行的事情"
+    },
+    {
+      "id": "ss444-formula-02",
+      "formula": "The time is ripe for + noun phrase or object pronoun + to + base verb.",
+      "labelEn": "Using an infinitive to name who should act or what should be done",
+      "labelZh": "用不定式交代誰適宜行動或甚麼適宜處理"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss444-example-01",
+      "en": "The time is ripe for a serious review of the policy.",
+      "zh": "認真檢討這項政策的時機已經成熟。",
+      "highlight": "The time is ripe for"
+    },
+    {
+      "id": "ss444-example-02",
+      "en": "The time is ripe for us to open a second shop.",
+      "zh": "現在正是我們開設第二間店舖的好時機。",
+      "highlight": "The time is ripe for us to open"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss444-benefit-01",
+      "zh": "提出政策建議時，第一個例句指出要檢討甚麼。用 ripe 可以把讀者的注意力引到時機上，表明你認為目前的條件有利於進行檢討。",
+      "en": "The first example names the policy action. “Ripe” draws attention to the timing by showing that you consider current conditions favourable for a review.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss444-benefit-02",
+      "zh": "如果大家已知道要做甚麼，卻未弄清楚由誰負責，可以像第二個例句那樣，在 for 後寫出行動的人，讓建議更具體。",
+      "en": "If the action is clear but responsibility is not, put the people involved after “for” as in the second example. Readers can see who would open the shop.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss444-benefit-03",
+      "zh": "向別人解釋為何現在適合行動時，可以先交代條件有甚麼轉變，例如租金下跌，再說明現在有利於哪項計劃。",
+      "en": "When explaining why the moment suits an action, first mention what has changed, such as a fall in rent. Then identify the plan that can benefit.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss444-benefit-04",
+      "zh": "用「The time is ripe for peace talks.」提出和談的建議，可以把討論集中在目前的機會，無須暗示任何人以前耽誤了事情。",
+      "en": "“The time is ripe for peace talks” focuses discussion on the present opportunity without suggesting that anyone has delayed action in the past.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss444-rule-01",
+      "zh": "這裏 ripe 本來形容果實成熟，用來形容 time 時表示時機成熟。固定寫法是「The time is ripe for」，time 是單數，即使行動的人有幾位也用 is。",
+      "en": "“Ripe” describes mature fruit. Applied to time, it means conditions are favourable. Use “The time is ripe for”. The singular “time” takes “is” even when several people will act.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss444-rule-02",
+      "zh": "原句已用名詞詞組指出行動時，直接把它放在 for 後。保留 a、the 和其他修飾語，不要把 review 等既可作名詞也可作動詞的字改成另一種結構。",
+      "en": "Put an existing noun phrase directly after “for”. Keep articles and other modifiers. If a word such as “review” is used as a noun, keep it in that form.",
+      "examples": [
+        "Conditions are right for a review of the rules.",
+        "The time is ripe for a review of the rules."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss444-rule-03",
+      "zh": "若原句指出誰做某事，在 for 後寫出該人或團體，再加 to 和原形動詞。代名詞要用賓格，例如 me、us、him、her 或 them。",
+      "en": "For an identified actor, put that person or group after “for”, followed by “to” and the base verb. Use an object pronoun such as “me”, “us”, “him”, “her” or “them”.",
+      "examples": [
+        "Now is a good time for them to expand.",
+        "The time is ripe for them to expand."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss444-rule-04",
+      "zh": "原句若用「We now have a good opportunity to …」，先把 we 改成 us 放在 for 後，保留原來的不定式。人名和團體名稱則照寫。",
+      "en": "For “We now have a good opportunity to …”, change “we” to “us” after “for” and keep the infinitive. Retain names and the names of groups.",
+      "examples": [
+        "She now has a good opportunity to launch her business.",
+        "The time is ripe for her to launch her business."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss444-rule-05",
+      "zh": "若第一句交代一項有利變化，第二句才提出建議，可在變化前加「Now that」，用逗號分開兩部分。主句中的 the 要用小寫。",
+      "en": "If a first sentence gives a favourable change and the next recommends an action, introduce the change with “Now that”. Separate the two clauses with a comma and use lower-case “the” in the main clause.",
+      "examples": [
+        "Now that both sides agree on the price, the time is ripe for a deal."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss444-rule-06",
+      "zh": "如原句用問答確認現在時機合適，改寫時寫成肯定句。若原句用被動式「to be repaired」，要保留 be 和過去分詞，不要把物件寫成維修的人。",
+      "en": "For a question and answer confirming the right timing, write a positive statement. Keep “be” and the past participle in a passive such as “to be repaired”. The object receiving the work must keep that role.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss444-rule-07",
+      "zh": "比較「The time has come to」和「The time is ripe for」。「has come」表示該採取行動的時候已到，「is ripe」特別指出目前的條件有利。本課用 for 引出事情或行動的人。",
+      "en": "“The time has come to” announces that the moment for action has arrived. “The time is ripe for” highlights favourable conditions and uses “for” to introduce the action or the person involved.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss444-rule-08",
+      "zh": "若想說將來可能有這個時候，可用「The time may come when」。若認為早就應該做而一直未做，可用「is long overdue」。這兩種時間觀點跟本課的「現在正適合」不同。",
+      "en": "“The time may come when” refers to a possible future stage. “Is long overdue” says something should have happened much earlier. Here the focus is on why now is suitable.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「The time is ripe for」把每題改寫成一句。原句有名詞詞組就保留它。如原句指明行動的人，將人名、團體或賓格代名詞放在 for 後，再用 to 加原形動詞。",
+      "如第一句交代有利的變化，以「Now that」引出這項變化，逗號後接主句。若題目先問後答，用肯定句表達答覆。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item with “The time is ripe for”. Retain an existing noun phrase. Where the source names an actor, put the name, group or object pronoun after “for”, followed by “to” and a base verb.",
+      "If the first statement describes a favourable change, introduce it with “Now that” and put the main clause after a comma. Write a positive statement for a question with a positive reply.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss444-q01",
+      "number": 1,
+      "prompt": "Now is a good time for a change.",
+      "promptZh": "現在正是作出改變的好時機。",
+      "starter": "The",
+      "answer": "The time is ripe for a change.",
+      "answerZh": "現在正是作出改變的好時機。",
+      "highlight": "The time is ripe for a change.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q02",
+      "number": 2,
+      "prompt": "Conditions are right for a picnic.",
+      "promptZh": "目前的條件適合野餐。",
+      "starter": "The",
+      "answer": "The time is ripe for a picnic.",
+      "answerZh": "現在正是野餐的好時機。",
+      "highlight": "The time is ripe for a picnic.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q03",
+      "number": 3,
+      "prompt": "We now have a good opportunity to start practising.",
+      "promptZh": "我們現在有個開始練習的好機會。",
+      "starter": "The",
+      "answer": "The time is ripe for us to start practising.",
+      "answerZh": "現在正是我們開始練習的好時機。",
+      "highlight": "The time is ripe for us to start practising.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q04",
+      "number": 4,
+      "prompt": "This is the right moment for a rest.",
+      "promptZh": "現在正適合休息。",
+      "starter": "The",
+      "answer": "The time is ripe for a rest.",
+      "answerZh": "現在正是休息的好時機。",
+      "highlight": "The time is ripe for a rest.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q05",
+      "number": 5,
+      "prompt": "It is a good time for you to go.",
+      "promptZh": "現在很適合你出發。",
+      "starter": "The",
+      "answer": "The time is ripe for you to go.",
+      "answerZh": "現在正是你出發的好時機。",
+      "highlight": "The time is ripe for you to go.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q06",
+      "number": 6,
+      "prompt": "Conditions now favour a new club.",
+      "promptZh": "目前的條件有利於成立新學會。",
+      "starter": "The",
+      "answer": "The time is ripe for a new club.",
+      "answerZh": "現在正是成立新學會的好時機。",
+      "highlight": "The time is ripe for a new club.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q07",
+      "number": 7,
+      "prompt": "Is now a good time for a sale? Yes, it is.",
+      "promptZh": "現在適合舉行大減價嗎？適合。",
+      "starter": "The",
+      "answer": "The time is ripe for a sale.",
+      "answerZh": "現在正是舉行大減價的好時機。",
+      "highlight": "The time is ripe for a sale.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q08",
+      "number": 8,
+      "prompt": "I now have a good opportunity to apply.",
+      "promptZh": "我現在有個提出申請的好機會。",
+      "starter": "The",
+      "answer": "The time is ripe for me to apply.",
+      "answerZh": "現在正是我提出申請的好時機。",
+      "highlight": "The time is ripe for me to apply.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q09",
+      "number": 9,
+      "prompt": "The right moment for a fresh start has arrived.",
+      "promptZh": "重新開始的好時機已經到了。",
+      "starter": "The",
+      "answer": "The time is ripe for a fresh start.",
+      "answerZh": "現在正是重新開始的好時機。",
+      "highlight": "The time is ripe for a fresh start.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q10",
+      "number": 10,
+      "prompt": "The situation now favours a concert.",
+      "promptZh": "目前的情況有利於舉辦音樂會。",
+      "starter": "The",
+      "answer": "The time is ripe for a concert.",
+      "answerZh": "現在正是舉辦音樂會的好時機。",
+      "highlight": "The time is ripe for a concert.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q11",
+      "number": 11,
+      "prompt": "Now is a good time for her to lead the team.",
+      "promptZh": "現在正是她帶領團隊的好時機。",
+      "starter": "The",
+      "answer": "The time is ripe for her to lead the team.",
+      "answerZh": "現在正是她帶領團隊的好時機。",
+      "highlight": "The time is ripe for her to lead the team.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q12",
+      "number": 12,
+      "prompt": "The conditions are now right for new rules.",
+      "promptZh": "目前的條件適合推出新規則。",
+      "starter": "The",
+      "answer": "The time is ripe for new rules.",
+      "answerZh": "現在正是推出新規則的好時機。",
+      "highlight": "The time is ripe for new rules.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss444-q13",
+      "number": 13,
+      "prompt": "They have a good opportunity to move house now.",
+      "promptZh": "他們現在有個搬家的好機會。",
+      "starter": "The",
+      "answer": "The time is ripe for them to move house.",
+      "answerZh": "現在正是他們搬家的好時機。",
+      "highlight": "The time is ripe for them to move house.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q14",
+      "number": 14,
+      "prompt": "Now is a suitable time for a second vote.",
+      "promptZh": "現在適合再次投票。",
+      "starter": "The",
+      "answer": "The time is ripe for a second vote.",
+      "answerZh": "現在正是再次投票的好時機。",
+      "highlight": "The time is ripe for a second vote.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q15",
+      "number": 15,
+      "prompt": "This is the right moment for Ben to join the team.",
+      "promptZh": "現在正適合阿賓入隊。",
+      "starter": "The",
+      "answer": "The time is ripe for Ben to join the team.",
+      "answerZh": "現在正是阿賓入隊的好時機。",
+      "highlight": "The time is ripe for Ben to join the team.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q16",
+      "number": 16,
+      "prompt": "Are conditions right for us to plant trees? Yes.",
+      "promptZh": "目前的條件適合我們植樹嗎？適合。",
+      "starter": "The",
+      "answer": "The time is ripe for us to plant trees.",
+      "answerZh": "現在正是我們植樹的好時機。",
+      "highlight": "The time is ripe for us to plant trees.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q17",
+      "number": 17,
+      "prompt": "Current conditions favour a price cut.",
+      "promptZh": "目前的條件有利於減價。",
+      "starter": "The",
+      "answer": "The time is ripe for a price cut.",
+      "answerZh": "現在正是減價的好時機。",
+      "highlight": "The time is ripe for a price cut.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q18",
+      "number": 18,
+      "prompt": "It is a good time for the children to learn to swim.",
+      "promptZh": "現在很適合孩子們學游泳。",
+      "starter": "The",
+      "answer": "The time is ripe for the children to learn to swim.",
+      "answerZh": "現在正是孩子們學游泳的好時機。",
+      "highlight": "The time is ripe for the children to learn to swim.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q19",
+      "number": 19,
+      "prompt": "The timing is right for a new bus route.",
+      "promptZh": "現在適合開辦新巴士路線。",
+      "starter": "The",
+      "answer": "The time is ripe for a new bus route.",
+      "answerZh": "開辦新巴士路線的時機已經成熟。",
+      "highlight": "The time is ripe for a new bus route.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q20",
+      "number": 20,
+      "prompt": "He now has a good opportunity to return to school.",
+      "promptZh": "他現在有個重返校園的好機會。",
+      "starter": "The",
+      "answer": "The time is ripe for him to return to school.",
+      "answerZh": "現在正是他重返校園的好時機。",
+      "highlight": "The time is ripe for him to return to school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q21",
+      "number": 21,
+      "prompt": "The right moment for a change of plan has come.",
+      "promptZh": "改變計劃的好時機已到。",
+      "starter": "The",
+      "answer": "The time is ripe for a change of plan.",
+      "answerZh": "現在正是改變計劃的好時機。",
+      "highlight": "The time is ripe for a change of plan.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q22",
+      "number": 22,
+      "prompt": "Conditions are now right for the shop to open on Sundays.",
+      "promptZh": "目前的條件適合店舖開始在星期日營業。",
+      "starter": "The",
+      "answer": "The time is ripe for the shop to open on Sundays.",
+      "answerZh": "現在正是店舖開始在星期日營業的好時機。",
+      "highlight": "The time is ripe for the shop to open on Sundays.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q23",
+      "number": 23,
+      "prompt": "The rain has stopped. Now is a good time for us to set off.",
+      "promptZh": "雨停了。現在適合我們出發。",
+      "starter": "Now",
+      "answer": "Now that the rain has stopped, the time is ripe for us to set off.",
+      "answerZh": "雨已停了，現在正是我們出發的好時機。",
+      "highlight": "Now that the rain has stopped, the time is ripe for us to set off.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q24",
+      "number": 24,
+      "prompt": "The current situation favours a review of the school timetable.",
+      "promptZh": "現況有利於檢討學校時間表。",
+      "starter": "The",
+      "answer": "The time is ripe for a review of the school timetable.",
+      "answerZh": "現在正是檢討學校時間表的好時機。",
+      "highlight": "The time is ripe for a review of the school timetable.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss444-q25",
+      "number": 25,
+      "prompt": "Is this the right moment for the club to hire a coach? Yes, it is.",
+      "promptZh": "現在是球會聘請教練的合適時機嗎？是的。",
+      "starter": "The",
+      "answer": "The time is ripe for the club to hire a coach.",
+      "answerZh": "現在正是球會聘請教練的好時機。",
+      "highlight": "The time is ripe for the club to hire a coach.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q26",
+      "number": 26,
+      "prompt": "Now is a suitable time for the old sign to be replaced.",
+      "promptZh": "現在適合更換舊招牌。",
+      "starter": "The",
+      "answer": "The time is ripe for the old sign to be replaced.",
+      "answerZh": "現在正是更換舊招牌的好時機。",
+      "highlight": "The time is ripe for the old sign to be replaced.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q27",
+      "number": 27,
+      "prompt": "My older brother has a good opportunity to start a band now.",
+      "promptZh": "哥哥現在有個組樂隊的好機會。",
+      "starter": "The",
+      "answer": "The time is ripe for my older brother to start a band.",
+      "answerZh": "現在正是哥哥組樂隊的好時機。",
+      "highlight": "The time is ripe for my older brother to start a band.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q28",
+      "number": 28,
+      "prompt": "This is a good time for a talk about money.",
+      "promptZh": "現在很適合談論金錢問題。",
+      "starter": "The",
+      "answer": "The time is ripe for a talk about money.",
+      "answerZh": "現在正是談論金錢問題的好時機。",
+      "highlight": "The time is ripe for a talk about money.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q29",
+      "number": 29,
+      "prompt": "The timing is right for the two sides to meet again.",
+      "promptZh": "現在適合雙方再次會面。",
+      "starter": "The",
+      "answer": "The time is ripe for the two sides to meet again.",
+      "answerZh": "現在正是雙方再次會面的好時機。",
+      "highlight": "The time is ripe for the two sides to meet again.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q30",
+      "number": 30,
+      "prompt": "Sales have risen. Conditions are right for a new branch.",
+      "promptZh": "銷量已上升。條件適合開設新分店。",
+      "starter": "Now",
+      "answer": "Now that sales have risen, the time is ripe for a new branch.",
+      "answerZh": "銷量已上升，開設新分店的時機已經成熟。",
+      "highlight": "Now that sales have risen, the time is ripe for a new branch.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q31",
+      "number": 31,
+      "prompt": "We now have a good opportunity to show our work to the public.",
+      "promptZh": "我們現在有個向公眾展示作品的好機會。",
+      "starter": "The",
+      "answer": "The time is ripe for us to show our work to the public.",
+      "answerZh": "我們向公眾展示作品的時機已經成熟。",
+      "highlight": "The time is ripe for us to show our work to the public.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q32",
+      "number": 32,
+      "prompt": "The conditions are right for a discussion about the cost of textbooks.",
+      "promptZh": "目前的條件適合討論課本費用。",
+      "starter": "The",
+      "answer": "The time is ripe for a discussion about the cost of textbooks.",
+      "answerZh": "現在正是討論課本費用的好時機。",
+      "highlight": "The time is ripe for a discussion about the cost of textbooks.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q33",
+      "number": 33,
+      "prompt": "This is the right moment for the garden to be opened to residents.",
+      "promptZh": "現在很適合開放花園給住戶使用。",
+      "starter": "The",
+      "answer": "The time is ripe for the garden to be opened to residents.",
+      "answerZh": "現在正是開放花園給住戶使用的好時機。",
+      "highlight": "The time is ripe for the garden to be opened to residents.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q34",
+      "number": 34,
+      "prompt": "Everyone has spoken. It is a good time for a vote.",
+      "promptZh": "大家都發言了。現在適合投票。",
+      "starter": "Now",
+      "answer": "Now that everyone has spoken, the time is ripe for a vote.",
+      "answerZh": "大家都發言了，現在正是投票的好時機。",
+      "highlight": "Now that everyone has spoken, the time is ripe for a vote.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q35",
+      "number": 35,
+      "prompt": "The present situation favours closer ties between parents and teachers.",
+      "promptZh": "現況有利於加強家長與教師的聯繫。",
+      "starter": "The",
+      "answer": "The time is ripe for closer ties between parents and teachers.",
+      "answerZh": "加強家長與教師聯繫的時機已經成熟。",
+      "highlight": "The time is ripe for closer ties between parents and teachers.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q36",
+      "number": 36,
+      "prompt": "Is the timing right for you to ask for a pay rise? Yes, it is.",
+      "promptZh": "現在適合你要求加薪嗎？適合。",
+      "starter": "The",
+      "answer": "The time is ripe for you to ask for a pay rise.",
+      "answerZh": "現在正是你要求加薪的好時機。",
+      "highlight": "The time is ripe for you to ask for a pay rise.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q37",
+      "number": 37,
+      "prompt": "The right moment has arrived for the company to test its new booking system.",
+      "promptZh": "公司測試新預約系統的好時機已經到了。",
+      "starter": "The",
+      "answer": "The time is ripe for the company to test its new booking system.",
+      "answerZh": "現在正是公司測試新預約系統的好時機。",
+      "highlight": "The time is ripe for the company to test its new booking system.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss444-q38",
+      "number": 38,
+      "prompt": "Now is a suitable time for a direct ferry service between the two islands.",
+      "promptZh": "現在適合開辦兩島之間的直達渡輪服務。",
+      "starter": "The",
+      "answer": "The time is ripe for a direct ferry service between the two islands.",
+      "answerZh": "在兩島之間開辦直達渡輪服務的時機已經成熟。",
+      "highlight": "The time is ripe for a direct ferry service between the two islands.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q39",
+      "number": 39,
+      "prompt": "Rents have fallen. My friends now have a good opportunity to move.",
+      "promptZh": "租金已下跌。我的朋友現在有個搬遷的好機會。",
+      "starter": "Now",
+      "answer": "Now that rents have fallen, the time is ripe for my friends to move.",
+      "answerZh": "租金已下跌，現在正是我的朋友搬遷的好時機。",
+      "highlight": "Now that rents have fallen, the time is ripe for my friends to move.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q40",
+      "number": 40,
+      "prompt": "Conditions are now right for the rules to be explained in simpler language.",
+      "promptZh": "目前的條件適合用較淺白的語言解釋規則。",
+      "starter": "The",
+      "answer": "The time is ripe for the rules to be explained in simpler language.",
+      "answerZh": "用較淺白的語言解釋規則的時機已經成熟。",
+      "highlight": "The time is ripe for the rules to be explained in simpler language.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q41",
+      "number": 41,
+      "prompt": "It is a good time for the library to extend its weekend opening hours.",
+      "promptZh": "現在很適合圖書館延長周末開放時間。",
+      "starter": "The",
+      "answer": "The time is ripe for the library to extend its weekend opening hours.",
+      "answerZh": "現在正是圖書館延長周末開放時間的好時機。",
+      "highlight": "The time is ripe for the library to extend its weekend opening hours.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q42",
+      "number": 42,
+      "prompt": "The team is stronger. This is the right moment for a harder test.",
+      "promptZh": "球隊實力增強了。現在適合接受更大考驗。",
+      "starter": "Now",
+      "answer": "Now that the team is stronger, the time is ripe for a harder test.",
+      "answerZh": "球隊實力增強了，現在正是接受更大考驗的好時機。",
+      "highlight": "Now that the team is stronger, the time is ripe for a harder test.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q43",
+      "number": 43,
+      "prompt": "Current conditions favour a fresh look at the way we train new staff.",
+      "promptZh": "目前的條件有利於重新審視我們培訓新員工的方式。",
+      "starter": "The",
+      "answer": "The time is ripe for a fresh look at the way we train new staff.",
+      "answerZh": "現在正適合重新審視我們培訓新員工的方式。",
+      "highlight": "The time is ripe for a fresh look at the way we train new staff.",
+      "acceptedAnswers": [
+        "The time is ripe for a fresh look at the way that we train new staff.",
+        "The time is ripe for a fresh look at the way in which we train new staff."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q44",
+      "number": 44,
+      "prompt": "Now is a favourable moment for the students to put their new skills to use.",
+      "promptZh": "現在適合學生運用新技能。",
+      "starter": "The",
+      "answer": "The time is ripe for the students to put their new skills to use.",
+      "answerZh": "現在正是學生運用新技能的好時機。",
+      "highlight": "The time is ripe for the students to put their new skills to use.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q45",
+      "number": 45,
+      "prompt": "The timing is right for the old cinema to be turned into a theatre.",
+      "promptZh": "現在適合把舊戲院改建成劇院。",
+      "starter": "The",
+      "answer": "The time is ripe for the old cinema to be turned into a theatre.",
+      "answerZh": "把舊戲院改建成劇院的時機已經成熟。",
+      "highlight": "The time is ripe for the old cinema to be turned into a theatre.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q46",
+      "number": 46,
+      "prompt": "Are conditions right for a return to outdoor concerts in the park? Yes, they are.",
+      "promptZh": "現在的條件適合恢復在公園舉辦戶外音樂會嗎？適合。",
+      "starter": "The",
+      "answer": "The time is ripe for a return to outdoor concerts in the park.",
+      "answerZh": "現在正是恢復在公園舉辦戶外音樂會的好時機。",
+      "highlight": "The time is ripe for a return to outdoor concerts in the park.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q47",
+      "number": 47,
+      "prompt": "The road has reopened. The timing is right for us to visit the village.",
+      "promptZh": "道路已重開。現在適合我們到村裏走走。",
+      "starter": "Now",
+      "answer": "Now that the road has reopened, the time is ripe for us to visit the village.",
+      "answerZh": "道路已重開，現在正是我們到村裏走走的好時機。",
+      "highlight": "Now that the road has reopened, the time is ripe for us to visit the village.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q48",
+      "number": 48,
+      "prompt": "Conditions are right for the council to ask residents how the land should be used.",
+      "promptZh": "目前的條件適合議會就土地用途徵詢居民意見。",
+      "starter": "The",
+      "answer": "The time is ripe for the council to ask residents how the land should be used.",
+      "answerZh": "現在正是議會就土地用途徵詢居民意見的好時機。",
+      "highlight": "The time is ripe for the council to ask residents how the land should be used.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q49",
+      "number": 49,
+      "prompt": "The right moment has come for a debate on whether pupils should wear school uniform.",
+      "promptZh": "辯論學生應否穿校服的好時機已到。",
+      "starter": "The",
+      "answer": "The time is ripe for a debate on whether pupils should wear school uniform.",
+      "answerZh": "現在正是辯論學生應否穿校服的好時機。",
+      "highlight": "The time is ripe for a debate on whether pupils should wear school uniform.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss444-q50",
+      "number": 50,
+      "prompt": "The hall is available. It is a good time for our club to hold its first exhibition.",
+      "promptZh": "禮堂已可使用。現在適合我們學會舉辦首次展覽。",
+      "starter": "Now",
+      "answer": "Now that the hall is available, the time is ripe for our club to hold its first exhibition.",
+      "answerZh": "禮堂已可使用，現在正是我們學會舉辦首次展覽的好時機。",
+      "highlight": "Now that the hall is available, the time is ripe for our club to hold its first exhibition.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "The time is ripe for + noun phrase.",
+  "example": "The time is ripe for a serious review of the policy.",
+  "exampleZh": "認真檢討這項政策的時機已經成熟。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss444.pdf",
+    "briefPage": 99,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "993fd5fae0f3fcd7730c6f46c46443c38a311db1d980d9bf9861923c83e99f0b",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss444.4120a91d4d349e670f8a0895e30c445f.bin",
+    "bytes": 3056064,
+    "sha256": "4120a91d4d349e670f8a0895e30c445f7ee2eea709190709593deb33d7fa07f4",
+    "ranges": {
+      "ss444-example-01": [
+        0,
+        29760,
+        "fa1a2643692b488b2f59fbc25d784b796b47a690b9120c8fbe57d029fb87d6a6"
+      ],
+      "ss444-example-02": [
+        29760,
+        27456,
+        "df6a540645ade54548a409a70582133d6dfd53beb4e86852e1af789d859ae619"
+      ],
+      "ss444-q01:prompt": [
+        57216,
+        21696,
+        "c6080238027f8023f10745db4384996f4f79d89cbd1a9d6e15013ce39e55a299"
+      ],
+      "ss444-q01:answer": [
+        78912,
+        20928,
+        "b73c71a990b9c20ecc217253f84f361ea6b1ebee1bb43873c25fc12ff8faab94"
+      ],
+      "ss444-q02:prompt": [
+        99840,
+        21888,
+        "1cfe95211ec428352f5996f1876841caee322527157155edec1a8142c6f5d3f2"
+      ],
+      "ss444-q02:answer": [
+        121728,
+        20928,
+        "2d1ef65442e63684ba0245d131bc0d160674975ade10038dab46dca4c0c782bf"
+      ],
+      "ss444-q03:prompt": [
+        142656,
+        28224,
+        "d1b608a0c7e0fc7b8ee3762fb95d4dea800dd5134841c2da5edd341c503e7688"
+      ],
+      "ss444-q03:answer": [
+        170880,
+        25920,
+        "d87631c15c83b375902cec344c683ba035e8313d88fec7afb483b9c548639d91"
+      ],
+      "ss444-q04:prompt": [
+        196800,
+        22464,
+        "570528b4a2ae3a25e56698166ac1de5f322b1135ec248f58368ccf2a7746e610"
+      ],
+      "ss444-q04:answer": [
+        219264,
+        20544,
+        "456e2c1fd5ab03e4cc065273864c7a38133a8f659da22825d392ccc9200e9cb6"
+      ],
+      "ss444-q05:prompt": [
+        239808,
+        21696,
+        "0eb5cd6a37a863d9639150cb099232432eeb8a89fc454a859fa42dbd56dadd3f"
+      ],
+      "ss444-q05:answer": [
+        261504,
+        20544,
+        "ddcce51a2b53cfe56d6452ff25d2dfe85c7541be355ef9c2196231fa9ff25611"
+      ],
+      "ss444-q06:prompt": [
+        282048,
+        22464,
+        "e60650494c2d603e6a5170145287b100426d0c94d2512de896f46a03aca46b21"
+      ],
+      "ss444-q06:answer": [
+        304512,
+        20928,
+        "db4059b36f6d6e0d0f3a43d0f98a37e9e333c9f40a86b133936ecc5d58715b0c"
+      ],
+      "ss444-q07:prompt": [
+        325440,
+        28224,
+        "bb8a6975f3f563170f9a1b8b72cb0ef2e6cde7499cace1862b331a4f647768ba"
+      ],
+      "ss444-q07:answer": [
+        353664,
+        20160,
+        "7f84cf845db089ea2102ac94a49e0fca80ba992d5254d05eda7e0fa63227700e"
+      ],
+      "ss444-q08:prompt": [
+        373824,
+        25152,
+        "3ca87dfd8ed0f33524b1d0aecc0249cfdda2f408474f24701925a0c4600caf72"
+      ],
+      "ss444-q08:answer": [
+        398976,
+        22080,
+        "f9cd2559cfe90636facca03423de93f404b8db17921aaf67287b3b3656562322"
+      ],
+      "ss444-q09:prompt": [
+        421056,
+        26304,
+        "81640b3e3ed822ec3b9d27bbddce4d97e3591b1cb4f599444f489b64647b8ce4"
+      ],
+      "ss444-q09:answer": [
+        447360,
+        22080,
+        "3309d8ccf0a272e5360744c84fd58e0284bc7eb65da3b54457d6c96a2882f14a"
+      ],
+      "ss444-q10:prompt": [
+        469440,
+        25152,
+        "13d6f57ec5dd039463ebe1bbb936fc370f48ff4ad1776c1a9b8c85d066fc7480"
+      ],
+      "ss444-q10:answer": [
+        494592,
+        21504,
+        "56554ba0c02fa7f5db194f82b1745745c853dd81e1f35c3f9aaef478bc0ffac9"
+      ],
+      "ss444-q11:prompt": [
+        516096,
+        25344,
+        "6bbac31254fb74df5f0b7a8f2da1c2ff6931077d42e40e0d75db1521d0607bd1"
+      ],
+      "ss444-q11:answer": [
+        541440,
+        23616,
+        "0ba0d72b3856a0aaa0a13d920726cf8cc9fd996b0de599fb30f6116994e14619"
+      ],
+      "ss444-q12:prompt": [
+        565056,
+        24384,
+        "223342fc84963e0fbae5ffe817c0eb8b0b40ad8fdf69984d344da7cf124db16a"
+      ],
+      "ss444-q12:answer": [
+        589440,
+        21120,
+        "81a13d81a00d54a65adbf36bab9d438ae49d8e0c403b7ea0c1bcbfe4a7005a20"
+      ],
+      "ss444-q13:prompt": [
+        610560,
+        25344,
+        "4c146bdec59eb62540ca0d42d918ab4dfb6a0703c25b0010f5fded864a26044a"
+      ],
+      "ss444-q13:answer": [
+        635904,
+        23232,
+        "c6adedd9cf1791253cb2b296b14e5a90d89d924a85596c332d5be1b046938eea"
+      ],
+      "ss444-q14:prompt": [
+        659136,
+        26112,
+        "0de2aa7669bf53ea1022d69c8685a51387a3b6e605244f6c0beafc16736d6e74"
+      ],
+      "ss444-q14:answer": [
+        685248,
+        22656,
+        "aa68b1a113d91f34eacdaa95dc0941b25a783fed87c7c6143424c6a1c8963cf9"
+      ],
+      "ss444-q15:prompt": [
+        707904,
+        27456,
+        "8c8fd2daf534b9a3a0faadc7c6532074dcc7049b47f962e029a447ee1d83cd02"
+      ],
+      "ss444-q15:answer": [
+        735360,
+        24576,
+        "deb8805d04903addfec6c2242e63ec4cf7c9864e4975d0cacce176f9359509d6"
+      ],
+      "ss444-q16:prompt": [
+        759936,
+        30144,
+        "11fe8003cc90cdf01bb5565ee4e48f0b6fef185134dc3c7419366b9703104175"
+      ],
+      "ss444-q16:answer": [
+        790080,
+        23808,
+        "c06dc772cacc8a7b26d2f5e3f3200512fa5710bdaeb82e4b1315da7ace7cc2c8"
+      ],
+      "ss444-q17:prompt": [
+        813888,
+        25344,
+        "c2e5d5ab1de95d5de7916e6084387e83e8299e591027316c271bb70161e5b892"
+      ],
+      "ss444-q17:answer": [
+        839232,
+        22272,
+        "f761f9ef842f50f64829bbd22010e5445357a604e083b3fee3108b89ea8c1c43"
+      ],
+      "ss444-q18:prompt": [
+        861504,
+        27840,
+        "3c7e3a7e053f84b5aea66584a8980d5c0cbcb31a06450e3f632169025da52d40"
+      ],
+      "ss444-q18:answer": [
+        889344,
+        27456,
+        "e3d989b7ee9862edeb492ff213a3b7b14cbfda84a101e1015c672d31620dd6ef"
+      ],
+      "ss444-q19:prompt": [
+        916800,
+        23424,
+        "fad869f146ca0ca2f87910fcea548491cb7a0f36faf60108f2dae5e9b32e2345"
+      ],
+      "ss444-q19:answer": [
+        940224,
+        23040,
+        "7b1f340d26eec7f85cdb1bb8ec72aab15c899c5e5b89479de233b989270d1e44"
+      ],
+      "ss444-q20:prompt": [
+        963264,
+        28608,
+        "6be8389c5444071e63f2580b768f0480d693c542ec90353530bf7c6f3760b967"
+      ],
+      "ss444-q20:answer": [
+        991872,
+        25728,
+        "fe303888deff09f3025c761e1ec58199f9d211fae3e1caa039315aa4d20c2507"
+      ],
+      "ss444-q21:prompt": [
+        1017600,
+        25920,
+        "097930d94880d975ff9f2a578e3ca1def4f1ea750e1f59d7d7bd6c2466b27b09"
+      ],
+      "ss444-q21:answer": [
+        1043520,
+        23616,
+        "e1afda056e1175b97eb01251dc0b519875a336e55b53c75f0d02a10fb0b793d7"
+      ],
+      "ss444-q22:prompt": [
+        1067136,
+        31296,
+        "89dc72fc11d343b3797f5670f156a3b5d2760feb7c0b3b54abc8a41c220c83e4"
+      ],
+      "ss444-q22:answer": [
+        1098432,
+        28800,
+        "7aaaad3e00bd07cf01f406507d07ae042a9a25bc4b01b64f6035abf927ae9706"
+      ],
+      "ss444-q23:prompt": [
+        1127232,
+        33600,
+        "99ac7ee1c88322463f359ad61f661225576ce93f93f55544f6b5ca485140d49f"
+      ],
+      "ss444-q23:answer": [
+        1160832,
+        34368,
+        "2947801e59d2b1fa85309b15d50da39290f72494f4fbfa910f6cb2b97aab9722"
+      ],
+      "ss444-q24:prompt": [
+        1195200,
+        34752,
+        "2eb23454fbd3a9e3a4b75c7217b3da9fbe588a9c13b5673fa522a2ca0f0e0180"
+      ],
+      "ss444-q24:answer": [
+        1229952,
+        29760,
+        "07334e1696fd92c7d82fb1d46fb6d5bd4d42883e0ef3273146b98013749d145b"
+      ],
+      "ss444-q25:prompt": [
+        1259712,
+        37440,
+        "39fd51f9bd7542f0cfa4f6e71f364c19e8763a0be0bb3bb9c4a7824eec702d8c"
+      ],
+      "ss444-q25:answer": [
+        1297152,
+        26688,
+        "d1459dc331ac6edeed63824834035f442210ce7d28074e822325db49ac0cbfdb"
+      ],
+      "ss444-q26:prompt": [
+        1323840,
+        33600,
+        "25d74e7a9afc763cb0c91bcf6082b0a2512d22de87d48ad896c2ff0a20520dab"
+      ],
+      "ss444-q26:answer": [
+        1357440,
+        28416,
+        "8b31fb94f5536aeed2f41a04f3dedeade8aa7795b31e1cecdffb062273d997d1"
+      ],
+      "ss444-q27:prompt": [
+        1385856,
+        33600,
+        "8b5600e429a127fa1f8e600a21571208b57012aaf55853f4e4381774c1f6f176"
+      ],
+      "ss444-q27:answer": [
+        1419456,
+        29376,
+        "b38ac58adbb9255d15680c9481c155e4d6e26ce83538ceef9d76e87ee4f8ded8"
+      ],
+      "ss444-q28:prompt": [
+        1448832,
+        25344,
+        "567e440353bbf961d5536ea153695c324caea4fad2da5070e8cc4449cdd5bc71"
+      ],
+      "ss444-q28:answer": [
+        1474176,
+        24000,
+        "23ad8b38e13fd698d07300fb26b0820587d3efcd59ed0f35c1e1160ec8cb10c2"
+      ],
+      "ss444-q29:prompt": [
+        1498176,
+        28224,
+        "ffc84d8512ccc089ef4c77da872a86804e381cb5b7ee0c0b38ebccd162703697"
+      ],
+      "ss444-q29:answer": [
+        1526400,
+        27648,
+        "9052075932687d473ce8ff16d201046c41dd52f983207f3cbce79b8568650497"
+      ],
+      "ss444-q30:prompt": [
+        1554048,
+        31296,
+        "f623074895b5c74db518e0fe7691b29acd519eec23a11fd47af5d22792456275"
+      ],
+      "ss444-q30:answer": [
+        1585344,
+        33408,
+        "bc98a7c2076dd8b4a60e1f06edcdbacd6beb329e592e5478d8a0d15b1adb8d54"
+      ],
+      "ss444-q31:prompt": [
+        1618752,
+        30144,
+        "4b116cf9c338ffb378c99ef085eb1e08ae61553d07bd62b4eaa599c86110c417"
+      ],
+      "ss444-q31:answer": [
+        1648896,
+        28032,
+        "0e5b9434f4588f8b174c6e873a0f9edf0c5e70146df9f76134d8125b0e1d185c"
+      ],
+      "ss444-q32:prompt": [
+        1676928,
+        33408,
+        "79fd4491a55f2216b9ef0b4ad954f7dab54abe487f6c75fa88a4289538ea86e1"
+      ],
+      "ss444-q32:answer": [
+        1710336,
+        32448,
+        "048ed7093ed163759dc4607932d49699913e61e3ebe8b74c93a9d013f28d73ed"
+      ],
+      "ss444-q33:prompt": [
+        1742784,
+        33600,
+        "301b995183b3b96aed3508340e4260b727d4e36496dda456a30f6cc0d6661ca5"
+      ],
+      "ss444-q33:answer": [
+        1776384,
+        30336,
+        "9add6f56e887ec2ee218742ae0bb69b31d918cf7d40519abe193fcd4ba484d69"
+      ],
+      "ss444-q34:prompt": [
+        1806720,
+        31296,
+        "44308def6260c955c178b16f1b583d710c47069f45a9ae1cf8df5eed9f1fe996"
+      ],
+      "ss444-q34:answer": [
+        1838016,
+        33408,
+        "3213cbbf1f46d025b0d2288cff892fd8849cbafa24856d1988020d6bdda165fb"
+      ],
+      "ss444-q35:prompt": [
+        1871424,
+        40704,
+        "61ab4c6dcb4e234ff067942198533cb59c60490fc629ea025487f566a3fc7c80"
+      ],
+      "ss444-q35:answer": [
+        1912128,
+        33600,
+        "dbef28a837425cb4d05f1fa2bf42963467f0bcdd1c299cea20042379eb7b140d"
+      ],
+      "ss444-q36:prompt": [
+        1945728,
+        35904,
+        "b04ba07298a78f156db956991b91ec2bed6f920cd5c30b98d591890f9dcadfb9"
+      ],
+      "ss444-q36:answer": [
+        1981632,
+        27072,
+        "2b919e02016c61d648edbb15f4d2ecad6a864e1806ab2a697b1a250120c0e594"
+      ],
+      "ss444-q37:prompt": [
+        2008704,
+        37632,
+        "338e4cab7c8020bb142f2d617b6a2834a1018884f8ad0541ea41bb7777ed8184"
+      ],
+      "ss444-q37:answer": [
+        2046336,
+        33408,
+        "f5652e8807436a406597423b2b542f79028795b56e1101e55e5c8c951bd62cda"
+      ],
+      "ss444-q38:prompt": [
+        2079744,
+        39552,
+        "50a31f1e29c44638018b62d8a1a84a4cbdbb6c948b63a4d2724387c947a8a915"
+      ],
+      "ss444-q38:answer": [
+        2119296,
+        34368,
+        "898be0075b5734ce5e0824e8aacbe1a0d1949251eff3f4f653b99066007f5007"
+      ],
+      "ss444-q39:prompt": [
+        2153664,
+        36288,
+        "43a2a49faf78c89d10488c557ae3025274bc8ef5caae5aeceb0ab0c5c2fed8c9"
+      ],
+      "ss444-q39:answer": [
+        2189952,
+        35904,
+        "623d4c256e0cbdbe7ff002d9f35a96ec6c3d37c1d43fc98e52131f3d5f7b9ad0"
+      ],
+      "ss444-q40:prompt": [
+        2225856,
+        37440,
+        "19fb6c9d69346bd3e44e0ac3d03cd12c003f6254bfdb53af5e1e34194a0427dd"
+      ],
+      "ss444-q40:answer": [
+        2263296,
+        34752,
+        "5bc9d86f09601f316a530c5c40283806c3f58b930bb746fb276b041d292ab81d"
+      ],
+      "ss444-q41:prompt": [
+        2298048,
+        39936,
+        "e377ce9440b51d76b97b4fdfcc8659d17fa1137cfb58c739c17b68828917e491"
+      ],
+      "ss444-q41:answer": [
+        2337984,
+        38976,
+        "af3f9b34d0342ce7174a6812717987e751cbb41777fe9a0e89db2edad3b5b4a1"
+      ],
+      "ss444-q42:prompt": [
+        2376960,
+        35328,
+        "017832a1d3738c2cccd86a98bbc3f7a647146f9419bd0467330826949f0cb4e3"
+      ],
+      "ss444-q42:answer": [
+        2412288,
+        35136,
+        "43f1361eb0970b62abe0429df6aca295dbd506adb44a76b3aab9ee6140c45db7"
+      ],
+      "ss444-q43:prompt": [
+        2447424,
+        35904,
+        "81b8f67fb80253b4218802ec48e17fc313461256ee116d91424c268463ed38d7"
+      ],
+      "ss444-q43:answer": [
+        2483328,
+        32448,
+        "08971cde3b2c7d9dfc69c66b870f193fab27d009335c1162b5b2b98b1ced3ad3"
+      ],
+      "ss444-q44:prompt": [
+        2515776,
+        38592,
+        "988fec72ea641defdb34d41be5e6cb75b7c51052e81d42389f3ae47650068a0d"
+      ],
+      "ss444-q44:answer": [
+        2554368,
+        33408,
+        "afa506efa00c9e99f5634d982125c5d625ba1028f8d80e87b3d77a517ac72e0f"
+      ],
+      "ss444-q45:prompt": [
+        2587776,
+        35136,
+        "9bb4da96b206151279992e3faa48ecb413f9316d5d992d28063dae3ce7b15586"
+      ],
+      "ss444-q45:answer": [
+        2622912,
+        34176,
+        "bda2cdd1b0682e312b0f9e7b4534675210f230be98ac347fb46a6f21bee77524"
+      ],
+      "ss444-q46:prompt": [
+        2657088,
+        42432,
+        "f6d4613bf4e5b4cb4f7946d00f648cd22049afaf62e47e94f24194d84102a2e0"
+      ],
+      "ss444-q46:answer": [
+        2699520,
+        32832,
+        "d9a48edbc4712f69cb30f1d822fbe6a716d08b565ecb77520c852796ccf62f35"
+      ],
+      "ss444-q47:prompt": [
+        2732352,
+        37440,
+        "601d1e93890472146993f267be662d80fca174c21e6bcd575cf5446b12448e44"
+      ],
+      "ss444-q47:answer": [
+        2769792,
+        39360,
+        "f2eb483d30982a7a32751f993b1e4aa6c2b1da97dc27a4a2de5b5927b721c161"
+      ],
+      "ss444-q48:prompt": [
+        2809152,
+        39936,
+        "67ae5bb8f457cc6d1a34e596beaaa0852f426b7fdae6604937654ac8191321ab"
+      ],
+      "ss444-q48:answer": [
+        2849088,
+        38976,
+        "9485affaa9662eb6ff793bf789fed6b4dbf38608af2b6b76edfb2967edfecd34"
+      ],
+      "ss444-q49:prompt": [
+        2888064,
+        40896,
+        "43d9081837d936f550032534d1afc9ceff0acc15a91387e57d1c5b02ec453cf7"
+      ],
+      "ss444-q49:answer": [
+        2928960,
+        37440,
+        "163e45cb68acca64f27baa64b3cc258b396dcbe88fde21b217ac7eeec301037d"
+      ],
+      "ss444-q50:prompt": [
+        2966400,
+        43968,
+        "ee0d4a98ab12db5791a59228b3b84ef574318878c7c6df253e76e636b6f629e7"
+      ],
+      "ss444-q50:answer": [
+        3010368,
+        45696,
+        "b23de21763452d9fc2c7298b414c29a9774e26b638ec05c4006eefb2d1dd3213"
+      ]
+    }
+  }
+}

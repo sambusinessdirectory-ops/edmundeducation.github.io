@@ -1,0 +1,1753 @@
+{
+  "id": "ss475",
+  "order": 475,
+  "slug": "shape-each-other",
+  "title": "「shape each other」表示雙方互相影響發展",
+  "titleZh": "「shape each other」表示雙方互相影響發展",
+  "titleEn": "Using “shape each other” to describe how two things influence one another",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss475-formula-01",
+      "formula": "A and B + shape each other.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    },
+    {
+      "id": "ss475-formula-02",
+      "formula": "A and B + modal verb + shape each other.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss475-example-01",
+      "en": "Language and culture continuously shape each other.",
+      "zh": "語言和文化持續互相影響。",
+      "highlight": "continuously shape each other"
+    },
+    {
+      "id": "ss475-example-02",
+      "en": "The town and its harbour have shaped each other over time.",
+      "zh": "多年來，這個市鎮和港口一直影響着彼此的發展。",
+      "highlight": "have shaped each other over time"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss475-benefit-01",
+      "zh": "描述語言和文化時，生活習慣會影響用詞，用詞也會影響人看事情的方式。第一個例句把兩方面的影響放在一起，適合作為段落的主題句。",
+      "en": "Customs influence the words people use, and words influence how they see things. The first example brings both directions together in a useful topic sentence about language and culture.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss475-benefit-02",
+      "zh": "寫地方的發展史時，不一定要挑出哪一方先發生變化。第二個例句讓你先概括市鎮與港口的關係，再分別交代兩者如何發展。",
+      "en": "When writing local history, you need not decide which side changed first. The second example sums up the link between a town and its harbour before you describe their development in detail.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss475-benefit-03",
+      "zh": "把「Advertising influences demand.」改成「Advertising and demand shape each other.」，就多了需求也會影響廣告這層意思。改寫前先確認原句有交代這個方向的影響。",
+      "en": "Changing “Advertising influences demand” to “Advertising and demand shape each other” adds the idea that demand affects advertising too. Check that the source supports this extra direction.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss475-rule-01",
+      "zh": "這裏的 shape 是動詞，指影響某人或某物的發展。先找出兩個互相影響的部分，用 and 把它們連成複數主語，再寫「shape each other」。",
+      "en": "As a verb here, “shape” means to influence how someone or something develops. Identify the two things that influence one another, join them with “and” and add “shape each other”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss475-rule-02",
+      "zh": "若原句用「A influences B, and vice versa」，把 A 和 B 移到句首，原句後半的「vice versa」由「each other」表達。",
+      "en": "For “A influences B, and vice versa”, bring A and B to the front. The words “each other” express the return direction in “vice versa”.",
+      "examples": [
+        "Architecture influences public life, and vice versa.",
+        "Architecture and public life shape each other."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss475-rule-03",
+      "zh": "若原句用「There is a two-way influence between A and B」，把 between 後的兩個名詞詞組移到前面。保留冠詞、物主形容詞和修飾語。若原句用一個複數名詞詞組統稱兩者，直接用這個詞組作主語。",
+      "en": "For “There is a two-way influence between A and B”, bring the two noun phrases after “between” to the front. Keep their articles, possessives and modifiers. If a single plural noun phrase already names the pair, use that phrase as the subject.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss475-rule-04",
+      "zh": "主語是兩個不同的事物，所以一般現在式用 shape。過去式用 shaped，現在完成式用「have shaped」。若描述正在發生的轉變，用「are shaping」。",
+      "en": "With two distinct things as subject, use “shape” in the present simple. Use “shaped” for the past and “have shaped” for the present perfect. Use “are shaping” for change in progress.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss475-rule-05",
+      "zh": "原句有 often 或 continuously 等副詞，通常放在主要動詞前。有 can 或 may 時，後面仍要用原形 shape。",
+      "en": "Put adverbs such as “often” or “continuously” before the main verb. After “can” or “may”, use the base form “shape”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss475-rule-06",
+      "zh": "這個句型只表示互相影響，不一定會令雙方變得更強。若明確知道兩者互相加強，才用「reinforce each other」。若只說兩者相似，則不能推斷它們會互相影響。",
+      "en": "Mutual influence need not make either side stronger. Use “reinforce each other” when both sides strengthen one another. Similarity alone is insufficient evidence of influence.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "把兩個互相影響的事物按原來次序並列，用適當形式的「shape each other」寫成一句。保留原意、時態、情態動詞和修飾語。",
+      "把被動句和問答改成主動陳述句。保留原句開首或結尾的時間、地點和條件。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Join the two things in their original order and write one sentence using the appropriate form of “shape each other”. Keep the meaning, tense, modals and modifiers.",
+      "Turn passive forms and questions with replies into active statements. Keep time, place and condition phrases in their original opening or closing position.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss475-q01",
+      "number": 1,
+      "prompt": "Art influences life, and life influences art.",
+      "promptZh": "藝術影響生活，生活也影響藝術。",
+      "starter": "Art",
+      "answer": "Art and life shape each other.",
+      "answerZh": "藝術與生活互相影響。",
+      "highlight": "Art and life shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q02",
+      "number": 2,
+      "prompt": "Food influences culture, and vice versa.",
+      "promptZh": "飲食影響文化，反過來也一樣。",
+      "starter": "Food",
+      "answer": "Food and culture shape each other.",
+      "answerZh": "飲食與文化互相影響。",
+      "highlight": "Food and culture shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q03",
+      "number": 3,
+      "prompt": "Style and taste each influence the other.",
+      "promptZh": "風格和品味各自影響對方。",
+      "starter": "Style",
+      "answer": "Style and taste shape each other.",
+      "answerZh": "風格與品味互相影響。",
+      "highlight": "Style and taste shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q04",
+      "number": 4,
+      "prompt": "Words affect ideas. Ideas affect words too.",
+      "promptZh": "用詞影響想法。想法也影響用詞。",
+      "starter": "Words",
+      "answer": "Words and ideas shape each other.",
+      "answerZh": "用詞與想法互相影響。",
+      "highlight": "Words and ideas shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q05",
+      "number": 5,
+      "prompt": "There is a two-way influence between work and play.",
+      "promptZh": "工作和玩樂之間存在雙向影響。",
+      "starter": "Work",
+      "answer": "Work and play shape each other.",
+      "answerZh": "工作和玩樂互相影響。",
+      "highlight": "Work and play shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q06",
+      "number": 6,
+      "prompt": "Do parents and children influence one another? Yes.",
+      "promptZh": "父母和子女會互相影響嗎？會。",
+      "starter": "Parents",
+      "answer": "Parents and children shape each other.",
+      "answerZh": "父母和子女互相影響。",
+      "highlight": "Parents and children shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q07",
+      "number": 7,
+      "prompt": "Music affected fashion and fashion affected music.",
+      "promptZh": "音樂影響了時裝潮流，時裝潮流也影響了音樂。",
+      "starter": "Music",
+      "answer": "Music and fashion shaped each other.",
+      "answerZh": "音樂與時裝潮流當時互相影響。",
+      "highlight": "Music and fashion shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q08",
+      "number": 8,
+      "prompt": "Schools and towns each affect how the other develops.",
+      "promptZh": "學校和市鎮各自影響對方的發展。",
+      "starter": "Schools",
+      "answer": "Schools and towns shape each other.",
+      "answerZh": "學校和市鎮影響彼此的發展。",
+      "highlight": "Schools and towns shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q09",
+      "number": 9,
+      "prompt": "Rules can influence habits, and vice versa.",
+      "promptZh": "規則可以影響習慣，反過來也一樣。",
+      "starter": "Rules",
+      "answer": "Rules and habits can shape each other.",
+      "answerZh": "規則和習慣可以互相影響。",
+      "highlight": "Rules and habits can shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q10",
+      "number": 10,
+      "prompt": "Melody is influenced by rhythm, and rhythm by melody.",
+      "promptZh": "旋律受節奏影響，節奏也受旋律影響。",
+      "starter": "Melody",
+      "answer": "Melody and rhythm shape each other.",
+      "answerZh": "旋律和節奏互相影響。",
+      "highlight": "Melody and rhythm shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q11",
+      "number": 11,
+      "prompt": "Dancers often affect how musicians develop. Musicians often affect how dancers develop too.",
+      "promptZh": "舞蹈員經常影響樂手的發展。樂手也經常影響舞蹈員的發展。",
+      "starter": "Dancers",
+      "answer": "Dancers and musicians often shape each other.",
+      "answerZh": "舞蹈員和樂手經常互相影響。",
+      "highlight": "Dancers and musicians often shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q12",
+      "number": 12,
+      "prompt": "There was a two-way influence between the two styles.",
+      "promptZh": "這兩種風格之間當時存在雙向影響。",
+      "starter": "The",
+      "answer": "The two styles shaped each other.",
+      "answerZh": "這兩種風格當時互相影響。",
+      "highlight": "The two styles shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss475-q13",
+      "number": 13,
+      "prompt": "Just as writers influence readers, readers influence writers.",
+      "promptZh": "正如作家影響讀者，讀者也影響作家。",
+      "starter": "Writers",
+      "answer": "Writers and readers shape each other.",
+      "answerZh": "作家和讀者互相影響。",
+      "highlight": "Writers and readers shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q14",
+      "number": 14,
+      "prompt": "Language can influence identity, and vice versa.",
+      "promptZh": "語言可以影響身分認同，反過來也一樣。",
+      "starter": "Language",
+      "answer": "Language and identity can shape each other.",
+      "answerZh": "語言和身分認同可以互相影響。",
+      "highlight": "Language and identity can shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q15",
+      "number": 15,
+      "prompt": "Did work and leisure affect one another here? Yes.",
+      "promptZh": "在這裏，工作和消閒活動曾經互相影響嗎？是的。",
+      "starter": "Work",
+      "answer": "Work and leisure shaped each other here.",
+      "answerZh": "在這裏，工作和消閒活動曾經互相影響。",
+      "highlight": "Work and leisure shaped each other here.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q16",
+      "number": 16,
+      "prompt": "Tradition and change each continuously influence the other.",
+      "promptZh": "傳統和變遷都不斷影響對方。",
+      "starter": "Tradition",
+      "answer": "Tradition and change continuously shape each other.",
+      "answerZh": "傳統和變遷不斷互相影響。",
+      "highlight": "Tradition and change continuously shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q17",
+      "number": 17,
+      "prompt": "Parents can influence teenagers, and teenagers can influence parents.",
+      "promptZh": "父母可以影響青少年，青少年也可以影響父母。",
+      "starter": "Parents",
+      "answer": "Parents and teenagers can shape each other.",
+      "answerZh": "父母和青少年可以互相影響。",
+      "highlight": "Parents and teenagers can shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q18",
+      "number": 18,
+      "prompt": "Design has been influenced by use, and use by design.",
+      "promptZh": "設計受到使用方式影響，使用方式也受到設計影響。",
+      "starter": "Design",
+      "answer": "Design and use have shaped each other.",
+      "answerZh": "設計與使用方式一直互相影響。",
+      "highlight": "Design and use have shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q19",
+      "number": 19,
+      "prompt": "There is a two-way influence between a school and its neighbourhood.",
+      "promptZh": "學校和所在社區之間存在雙向影響。",
+      "starter": "A",
+      "answer": "A school and its neighbourhood shape each other.",
+      "answerZh": "學校與所在社區互相影響。",
+      "highlight": "A school and its neighbourhood shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q20",
+      "number": 20,
+      "prompt": "Just as tools can affect skills, skills can affect tools.",
+      "promptZh": "正如工具可以影響技巧，技巧也可以影響工具。",
+      "starter": "Tools",
+      "answer": "Tools and skills can shape each other.",
+      "answerZh": "工具和技巧可以互相影響。",
+      "highlight": "Tools and skills can shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q21",
+      "number": 21,
+      "prompt": "Today, art and technology are each influencing the other.",
+      "promptZh": "今天，藝術和科技都在影響對方。",
+      "starter": "Today",
+      "answer": "Today, art and technology are shaping each other.",
+      "answerZh": "今天，藝術與科技正互相影響。",
+      "highlight": "Today, art and technology are shaping each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q22",
+      "number": 22,
+      "prompt": "Our habits affect what our homes are like. Our homes also affect our habits.",
+      "promptZh": "我們的習慣影響家居的面貌。居住環境也影響我們的習慣。",
+      "starter": "Our",
+      "answer": "Our habits and our homes shape each other.",
+      "answerZh": "我們的習慣和居住環境互相影響。",
+      "highlight": "Our habits and our homes shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q23",
+      "number": 23,
+      "prompt": "Travel influenced trade and vice versa in the past.",
+      "promptZh": "以前旅遊影響貿易，反過來也一樣。",
+      "starter": "Travel",
+      "answer": "Travel and trade shaped each other in the past.",
+      "answerZh": "從前，旅遊和貿易互相影響。",
+      "highlight": "Travel and trade shaped each other in the past.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q24",
+      "number": 24,
+      "prompt": "The poem was changed by its illustrations, and the illustrations were changed by the poem.",
+      "promptZh": "那首詩因配圖而有所改動，配圖也因詩而有所改動。",
+      "starter": "The",
+      "answer": "The poem and its illustrations shaped each other.",
+      "answerZh": "那首詩和配圖當時互相影響。",
+      "highlight": "The poem and its illustrations shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss475-q25",
+      "number": 25,
+      "prompt": "Could prices and personal taste influence each other? Yes.",
+      "promptZh": "價格和個人品味有可能互相影響嗎？有。",
+      "starter": "Prices",
+      "answer": "Prices and personal taste could shape each other.",
+      "answerZh": "價格和個人品味可能互相影響。",
+      "highlight": "Prices and personal taste could shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q26",
+      "number": 26,
+      "prompt": "On this island, the land affects the people and the people affect the land.",
+      "promptZh": "在這個島上，土地影響居民，居民也影響土地。",
+      "starter": "On",
+      "answer": "On this island, the land and the people shape each other.",
+      "answerZh": "在這個島上，土地和居民互相影響。",
+      "highlight": "On this island, the land and the people shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q27",
+      "number": 27,
+      "prompt": "There has been a two-way influence between schools and local families.",
+      "promptZh": "學校和區內家庭一直有雙向的影響。",
+      "starter": "Schools",
+      "answer": "Schools and local families have shaped each other.",
+      "answerZh": "學校和區內家庭一直互相影響。",
+      "highlight": "Schools and local families have shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q28",
+      "number": 28,
+      "prompt": "Just as our taste influences our cooking, our cooking influences our taste.",
+      "promptZh": "正如我們的口味影響烹調方式，烹調方式也影響我們的口味。",
+      "starter": "Our",
+      "answer": "Our taste and our cooking shape each other.",
+      "answerZh": "我們的口味和烹調方式互相影響。",
+      "highlight": "Our taste and our cooking shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q29",
+      "number": 29,
+      "prompt": "The shops are influencing their customers. The customers are influencing the shops too.",
+      "promptZh": "店舖正在影響顧客。顧客也在影響店舖。",
+      "starter": "The",
+      "answer": "The shops and their customers are shaping each other.",
+      "answerZh": "這些店舖和顧客正互相影響。",
+      "highlight": "The shops and their customers are shaping each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q30",
+      "number": 30,
+      "prompt": "Public opinion often influences government policy, and vice versa.",
+      "promptZh": "民意往往影響政府政策，反過來也一樣。",
+      "starter": "Public",
+      "answer": "Public opinion and government policy often shape each other.",
+      "answerZh": "民意和政府政策往往互相影響。",
+      "highlight": "Public opinion and government policy often shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q31",
+      "number": 31,
+      "prompt": "In this novel, the story is influenced by the characters and the characters by the story.",
+      "promptZh": "在這本小說中，故事受人物影響，人物也受故事影響。",
+      "starter": "In",
+      "answer": "In this novel, the story and the characters shape each other.",
+      "answerZh": "在這本小說中，故事情節和人物互相影響。",
+      "highlight": "In this novel, the story and the characters shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q32",
+      "number": 32,
+      "prompt": "Over time, tourism and village life have each changed the other.",
+      "promptZh": "日子久了，旅遊業和鄉村生活各自改變了對方。",
+      "starter": "Over",
+      "answer": "Over time, tourism and village life have shaped each other.",
+      "answerZh": "日子久了，旅遊業和鄉村生活互相影響。",
+      "highlight": "Over time, tourism and village life have shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q33",
+      "number": 33,
+      "prompt": "Can coaches and players influence each other over time? Yes.",
+      "promptZh": "日子久了，教練和球員會互相影響嗎？會。",
+      "starter": "Coaches",
+      "answer": "Coaches and players can shape each other over time.",
+      "answerZh": "日子久了，教練和球員可以互相影響。",
+      "highlight": "Coaches and players can shape each other over time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q34",
+      "number": 34,
+      "prompt": "Just as local tastes have influenced street food, street food has influenced local tastes.",
+      "promptZh": "正如本地口味一直影響街頭小食，街頭小食也一直影響本地口味。",
+      "starter": "Local",
+      "answer": "Local tastes and street food have shaped each other.",
+      "answerZh": "本地口味和街頭小食一直互相影響。",
+      "highlight": "Local tastes and street food have shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q35",
+      "number": 35,
+      "prompt": "In our team, needs continually influence priorities and priorities continually influence needs.",
+      "promptZh": "在我們的團隊裏，需求不斷影響優先次序，優先次序也不斷影響需求。",
+      "starter": "In",
+      "answer": "In our team, needs and priorities continually shape each other.",
+      "answerZh": "在我們的團隊裏，需求和優先次序持續互相影響。",
+      "highlight": "In our team, needs and priorities continually shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q36",
+      "number": 36,
+      "prompt": "The music influenced the dancers’ movements and vice versa.",
+      "promptZh": "音樂影響了舞蹈員的動作，反過來也一樣。",
+      "starter": "The",
+      "answer": "The music and the dancers’ movements shaped each other.",
+      "answerZh": "音樂和舞蹈員的動作當時互相影響。",
+      "highlight": "The music and the dancers’ movements shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q37",
+      "number": 37,
+      "prompt": "During the workshop, there was a two-way influence between the two groups.",
+      "promptZh": "工作坊期間，兩個小組之間存在雙向影響。",
+      "starter": "During",
+      "answer": "During the workshop, the two groups shaped each other.",
+      "answerZh": "工作坊期間，兩個小組互相影響。",
+      "highlight": "During the workshop, the two groups shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss475-q38",
+      "number": 38,
+      "prompt": "Parents’ views can lead to changes in school rules. School rules can change parents’ views too.",
+      "promptZh": "家長的意見可以促使校方修改校規。校規也可以改變家長的看法。",
+      "starter": "Parents",
+      "answer": "Parents’ views and school rules can shape each other.",
+      "answerZh": "家長的意見和校規可以互相影響。",
+      "highlight": "Parents’ views and school rules can shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q39",
+      "number": 39,
+      "prompt": "Our daily habits and our surroundings each have a constant effect on the other.",
+      "promptZh": "我們的日常習慣和周圍環境都不斷影響對方。",
+      "starter": "Our",
+      "answer": "Our daily habits and our surroundings constantly shape each other.",
+      "answerZh": "我們的日常習慣和周圍環境不斷互相影響。",
+      "highlight": "Our daily habits and our surroundings constantly shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q40",
+      "number": 40,
+      "prompt": "The city has been influenced by its transport system, and the transport system by the city.",
+      "promptZh": "城市的發展受到交通系統影響，交通系統也受到城市發展影響。",
+      "starter": "The",
+      "answer": "The city and its transport system have shaped each other.",
+      "answerZh": "城市和交通系統一直影響彼此的發展。",
+      "highlight": "The city and its transport system have shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q41",
+      "number": 41,
+      "prompt": "As the app develops, its design affects users’ habits and users’ habits affect its design.",
+      "promptZh": "隨着應用程式發展，設計會影響用戶習慣，用戶習慣也會影響設計。",
+      "starter": "As",
+      "answer": "As the app develops, its design and users’ habits shape each other.",
+      "answerZh": "隨着應用程式發展，程式設計和用戶習慣互相影響。",
+      "highlight": "As the app develops, its design and users’ habits shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q42",
+      "number": 42,
+      "prompt": "Can the stories we tell and our memories influence one another? Yes.",
+      "promptZh": "我們講述的故事和記憶能互相影響嗎？能。",
+      "starter": "The",
+      "answer": "The stories we tell and our memories can shape each other.",
+      "answerZh": "我們講述的故事和記憶可以互相影響。",
+      "highlight": "The stories we tell and our memories can shape each other.",
+      "acceptedAnswers": [
+        "The stories that we tell and our memories can shape each other.",
+        "The stories which we tell and our memories can shape each other."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q43",
+      "number": 43,
+      "prompt": "For generations, there has been a two-way influence between fishing and life in the town.",
+      "promptZh": "多代以來，捕魚業和鎮上的生活一直有雙向的影響。",
+      "starter": "For",
+      "answer": "For generations, fishing and life in the town have shaped each other.",
+      "answerZh": "多代以來，捕魚業和鎮上的生活一直互相影響。",
+      "highlight": "For generations, fishing and life in the town have shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q44",
+      "number": 44,
+      "prompt": "Just as the rules we follow influence the habits we form, those habits influence the rules.",
+      "promptZh": "正如我們遵守的規則影響我們養成的習慣，習慣也影響規則。",
+      "starter": "The",
+      "answer": "The rules we follow and the habits we form shape each other.",
+      "answerZh": "我們遵守的規則和養成的習慣互相影響。",
+      "highlight": "The rules we follow and the habits we form shape each other.",
+      "acceptedAnswers": [
+        "The rules that we follow and the habits we form shape each other.",
+        "The rules we follow and the habits that we form shape each other.",
+        "The rules that we follow and the habits that we form shape each other.",
+        "The rules which we follow and the habits we form shape each other.",
+        "The rules we follow and the habits which we form shape each other.",
+        "The rules which we follow and the habits which we form shape each other."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q45",
+      "number": 45,
+      "prompt": "Since the station opened, travel patterns have affected local business and vice versa.",
+      "promptZh": "自從車站啟用，出行模式一直影響區內商業，反過來也一樣。",
+      "starter": "Since",
+      "answer": "Since the station opened, travel patterns and local business have shaped each other.",
+      "answerZh": "自從車站啟用，出行模式和區內商業一直互相影響。",
+      "highlight": "Since the station opened, travel patterns and local business have shaped each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q46",
+      "number": 46,
+      "prompt": "In a small class, the teacher often influences the pupils. The pupils often influence the teacher too.",
+      "promptZh": "在小班裏，老師經常影響學生。學生也經常影響老師。",
+      "starter": "In",
+      "answer": "In a small class, the teacher and the pupils often shape each other.",
+      "answerZh": "在小班裏，老師和學生經常互相影響。",
+      "highlight": "In a small class, the teacher and the pupils often shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q47",
+      "number": 47,
+      "prompt": "Children’s choice of books can be influenced by their tastes, and their tastes by their choice of books.",
+      "promptZh": "孩子選擇甚麼書看可能受喜好影響，喜好也可能受選書影響。",
+      "starter": "Children’s",
+      "answer": "Children’s choice of books and their tastes can shape each other.",
+      "answerZh": "孩子的選書和喜好可能互相影響。",
+      "highlight": "Children’s choice of books and their tastes can shape each other.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q48",
+      "number": 48,
+      "prompt": "In the village where I grew up, work and family life each influenced the other.",
+      "promptZh": "在我長大的村落裏，工作和家庭生活各自影響對方。",
+      "starter": "In",
+      "answer": "In the village where I grew up, work and family life shaped each other.",
+      "answerZh": "在我長大的村落裏，工作和家庭生活互相影響。",
+      "highlight": "In the village where I grew up, work and family life shaped each other.",
+      "acceptedAnswers": [
+        "In the village in which I grew up, work and family life shaped each other.",
+        "In the village I grew up in, work and family life shaped each other."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q49",
+      "number": 49,
+      "prompt": "As rehearsals continue, there is a growing two-way influence between the script and the acting.",
+      "promptZh": "隨着綵排繼續，劇本和演出方式之間的相互影響正逐漸增強。",
+      "starter": "As",
+      "answer": "As rehearsals continue, the script and the acting are increasingly shaping each other.",
+      "answerZh": "隨着綵排繼續，劇本和演出方式之間的相互影響正逐漸增強。",
+      "highlight": "As rehearsals continue, the script and the acting are increasingly shaping each other.",
+      "acceptedAnswers": [
+        "As rehearsals continue, the script and the acting increasingly shape each other."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss475-q50",
+      "number": 50,
+      "prompt": "Over the years, our city has left its mark on the people who live here, and they have left their mark on our city.",
+      "promptZh": "多年來，我們的城市影響着這裏的居民，居民也影響着城市。",
+      "starter": "Over",
+      "answer": "Over the years, our city and the people who live here have shaped each other.",
+      "answerZh": "多年來，我們的城市與住在這裏的人一直互相影響。",
+      "highlight": "Over the years, our city and the people who live here have shaped each other.",
+      "acceptedAnswers": [
+        "Over the years, our city and the people that live here have shaped each other."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "A and B + shape each other.",
+  "example": "Language and culture continuously shape each other.",
+  "exampleZh": "語言和文化持續互相影響。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss475.pdf",
+    "briefPage": 130,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "19b4fc4403de9b3ecb98ca1c5edacf23c0eb84d96ec1ce64f1d6c8e0d5e9ec68",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss475.c0b28edadaa6eff06d47a16c356b90ce.bin",
+    "bytes": 3396096,
+    "sha256": "c0b28edadaa6eff06d47a16c356b90ce746102415e53e1e437d798ef41a8424f",
+    "ranges": {
+      "ss475-example-01": [
+        0,
+        29760,
+        "2fdc53986c1129a7d477ff8798791f66f58a46943ee0047f2afcf8f5c3b54fb9"
+      ],
+      "ss475-example-02": [
+        29760,
+        29376,
+        "1e3f48708257d5ef7e9a29eccaf8c63303a4fa94deb309658d37e2615b2ac298"
+      ],
+      "ss475-q01:prompt": [
+        59136,
+        29568,
+        "041fb553a3b4fadce26eb4d262e497bcc58ec294af6dd7ea58e95b318829dbdc"
+      ],
+      "ss475-q01:answer": [
+        88704,
+        20160,
+        "7ae865c66817e19da06cbf3db83200b71772c411b94daa4e1794205e5e473efc"
+      ],
+      "ss475-q02:prompt": [
+        108864,
+        28608,
+        "a6aca4163ee26e8253e925ac2cc56d34e825117e495a6070c893675a8399b54a"
+      ],
+      "ss475-q02:answer": [
+        137472,
+        22080,
+        "fe23441565a88575f08709da654c81415efaa6b57fb5dd5bbc3d9d643557e82e"
+      ],
+      "ss475-q03:prompt": [
+        159552,
+        25536,
+        "491975855af5afc8d5e266578cffdf75d4dcdebfe0f3b1decdc55ba553fa2163"
+      ],
+      "ss475-q03:answer": [
+        185088,
+        21888,
+        "8d7894f0e7d4759617a17c89e2e84c759213f036467c456853464359176a7a0c"
+      ],
+      "ss475-q04:prompt": [
+        206976,
+        31680,
+        "821c2259972e4433f88efc6d02f8f86a239695a67e730c5c9fefa25448c8af3c"
+      ],
+      "ss475-q04:answer": [
+        238656,
+        23040,
+        "dc66e09af116660034030f59403441b1722d1566a5b4209a44f0676108c1be35"
+      ],
+      "ss475-q05:prompt": [
+        261696,
+        29760,
+        "16a9a917d4b41807dcb299ce42b968dc61f10c78d2a97bf15797b73723ba3765"
+      ],
+      "ss475-q05:answer": [
+        291456,
+        19968,
+        "5a0c4012262eec7e9c1bd6f572d46d9a50ce968a1c228d58f8eb2311f7f3c4f1"
+      ],
+      "ss475-q06:prompt": [
+        311424,
+        32832,
+        "a00ca29114794199242c89aed9e835f0816ea4583bea75bfe3ca9098e0e573cc"
+      ],
+      "ss475-q06:answer": [
+        344256,
+        22848,
+        "6422c3002b9784103236901e06aee7a26fd8f490fe891be14964f9a39a19e901"
+      ],
+      "ss475-q07:prompt": [
+        367104,
+        30720,
+        "5dd823167e5cd061695a8c3f7c04252324450b6321fb03126b90b1eb1e914831"
+      ],
+      "ss475-q07:answer": [
+        397824,
+        22272,
+        "9590074a0ef42cf7350ebf13979a86f051e77cf6d2d97f2f61e37541b60e070e"
+      ],
+      "ss475-q08:prompt": [
+        420096,
+        30912,
+        "197335fd3e606c0d74545f95e8ae2cf17468e0b96e683f7721fd107042b06c1b"
+      ],
+      "ss475-q08:answer": [
+        451008,
+        22656,
+        "a8a95d10d3482760caea48174570ec764da0b8d154d2eff70d28fa5fdd3a1312"
+      ],
+      "ss475-q09:prompt": [
+        473664,
+        29184,
+        "162eca79c7045ce26d8855704f998532775e9dbb92b5fdc0dd2c60898587cbca"
+      ],
+      "ss475-q09:answer": [
+        502848,
+        23424,
+        "ce63b0016badfcb03fc79bac41c631151fa62fd4a91806823abc3807afe95104"
+      ],
+      "ss475-q10:prompt": [
+        526272,
+        32832,
+        "6bf21b89fdc12e9984778589a762b518bb811d2068bd709823589d3e2e3f4a44"
+      ],
+      "ss475-q10:answer": [
+        559104,
+        22656,
+        "b7136534684d9f41db115a237e37d5f959db1a12f8d1155cb8ee5ce61c853674"
+      ],
+      "ss475-q11:prompt": [
+        581760,
+        51840,
+        "f5c8007b37d1a8338b1604698ea770c10833eaf29ee90b1754254e4bc1958688"
+      ],
+      "ss475-q11:answer": [
+        633600,
+        26688,
+        "f023cb88810e1e58f83516addc41d10e056952e7723f679180bd9eee0fdb6926"
+      ],
+      "ss475-q12:prompt": [
+        660288,
+        27840,
+        "67b210c9e819382b39fba15750b39d96bc65e94731e85fe42e84a7e79d93a2d5"
+      ],
+      "ss475-q12:answer": [
+        688128,
+        21504,
+        "3b8a0de40996d9a371498de6c967cacf1608dde0b7caa8ec3851385230fcbd4f"
+      ],
+      "ss475-q13:prompt": [
+        709632,
+        36480,
+        "1b29d7c312906358e32418c131e1987acff24b11db1eb7bec33cdac673f628af"
+      ],
+      "ss475-q13:answer": [
+        746112,
+        23040,
+        "67dab38f8d6f49cddc1481d041ac9ab921ac5d39008a1ec14e1b7501649432da"
+      ],
+      "ss475-q14:prompt": [
+        769152,
+        32064,
+        "b583763b225a0cdfcec01e44f2f7ef33cb689c505c895b180481e35eb025d49c"
+      ],
+      "ss475-q14:answer": [
+        801216,
+        26880,
+        "bbec32bdf9dcc42c9ad8b36b16e939c724e4ffe515c8ff610aee4431f2e69282"
+      ],
+      "ss475-q15:prompt": [
+        828096,
+        30912,
+        "9e081a641b26786837d8f64cc566e74141550df859a010205240ff2f7d80ead7"
+      ],
+      "ss475-q15:answer": [
+        859008,
+        24192,
+        "dfa2337402e6339c49a682c6e38accc9c4c2738cf2eec4fcf068ae4a4f836834"
+      ],
+      "ss475-q16:prompt": [
+        883200,
+        33984,
+        "c146200d12fc597bcc7d15874dbcdc6cbf3340060443deb0514ff81c0d4739f3"
+      ],
+      "ss475-q16:answer": [
+        917184,
+        29568,
+        "598b07eb8d3b5d5fee4e63b1b7e7a2d91643291ac7b24f83727a91086af30792"
+      ],
+      "ss475-q17:prompt": [
+        946752,
+        40320,
+        "2ee9f8a72849703e85fc1b1d9b39231f60b2fb90a6c3b032eb433a3a636e225f"
+      ],
+      "ss475-q17:answer": [
+        987072,
+        25152,
+        "4f95ea8bd4a47cd0e05189dbbc9f8367df9aadeb403d659f51609e4dc344ad9e"
+      ],
+      "ss475-q18:prompt": [
+        1012224,
+        34368,
+        "513c03ada24971e9b322ec557ec0064c01d175d1aa59f2d1717a11b1e19d69eb"
+      ],
+      "ss475-q18:answer": [
+        1046592,
+        23424,
+        "f296df15925a9260f6b0bf19d3a5698bd4aba2647ba82cc3868f8c712ae3e695"
+      ],
+      "ss475-q19:prompt": [
+        1070016,
+        32064,
+        "9b9e7ed7990dca8ba55614d5199cda63bbe734f91d82657a8a388a08378656aa"
+      ],
+      "ss475-q19:answer": [
+        1102080,
+        24384,
+        "d4f7f5272b200c49a7494021baac98265db0a86e5ccca0f64c3b347999459b40"
+      ],
+      "ss475-q20:prompt": [
+        1126464,
+        34368,
+        "fa4fe2a30ef187d2dae944fd44e9fcad892a2d49feedcd7e7bb2a11b2c5f29a4"
+      ],
+      "ss475-q20:answer": [
+        1160832,
+        24000,
+        "6ee309e1aa94c26ed52b095e1e6f36b6a2680ab3ba40a6e869fa8aa4582cab53"
+      ],
+      "ss475-q21:prompt": [
+        1184832,
+        32256,
+        "0545ae5c24bfbdbb9c024734e67faa36eda1a8c5341efc43a9a9f0c677bdb8fd"
+      ],
+      "ss475-q21:answer": [
+        1217088,
+        28608,
+        "b5abf28b15728b7ad0b7fceaf9e14a08c781734f46b700b9259cbedca4db98c4"
+      ],
+      "ss475-q22:prompt": [
+        1245696,
+        40320,
+        "646033b91b5f48ba599daa63f6aa964e8d09640fe493007657999d66141f66fd"
+      ],
+      "ss475-q22:answer": [
+        1286016,
+        23808,
+        "a4bbec4070826323fbf39146ad2b621e904819b726aa1be189cb848bffebf5ef"
+      ],
+      "ss475-q23:prompt": [
+        1309824,
+        31104,
+        "e1d9f5bacf210b65b561720787cc6733d86bb2518ebd6daba1f72ffffc7d8b89"
+      ],
+      "ss475-q23:answer": [
+        1340928,
+        26496,
+        "344000cfa140a2d1c7a181117d41a9980866a625fd5ee929826e86dff79ef546"
+      ],
+      "ss475-q24:prompt": [
+        1367424,
+        47040,
+        "72dfe14ee0a6f660e78f8516c16bdbcbafc8f75c3aff75b518fac5a02d2241c7"
+      ],
+      "ss475-q24:answer": [
+        1414464,
+        29184,
+        "98fffc5e054ff14812b7a5069296bc32fb1e9d7fa9e646384348fb86e0643585"
+      ],
+      "ss475-q25:prompt": [
+        1443648,
+        35136,
+        "4756a05aa6aedb1495ae05bdafb9c110dd273957987927b3a42233a158ce6653"
+      ],
+      "ss475-q25:answer": [
+        1478784,
+        27840,
+        "92d3cdf5b189f04dce2fc3fc61ef46679d362c6974462a662fe7db64f536913b"
+      ],
+      "ss475-q26:prompt": [
+        1506624,
+        38784,
+        "df47e271ab53a59f071e71f420b95451a933068f7934acf3c388da1b4d95ed8a"
+      ],
+      "ss475-q26:answer": [
+        1545408,
+        28992,
+        "6ae89d846df0e106e3f61758952f244716d3d6008c596b3e893096dafba27fcb"
+      ],
+      "ss475-q27:prompt": [
+        1574400,
+        37248,
+        "e77e79271ffc77023025b2ce766e8bf86ae04fa7f99e0720237afbc4cc6e20e8"
+      ],
+      "ss475-q27:answer": [
+        1611648,
+        27264,
+        "5b4193c2a7defb2130a49815f5c4db177e000b6a5b10c383e1ec129ead2b4712"
+      ],
+      "ss475-q28:prompt": [
+        1638912,
+        41280,
+        "edfd4d73ff923c76a4252a6c8fdc1e767c7420b9af068cd170539eec2e6f23b7"
+      ],
+      "ss475-q28:answer": [
+        1680192,
+        24192,
+        "8078dc20ac559de5e334a4b050d17511669bed228fd2b313b2eeb5a71228d8cf"
+      ],
+      "ss475-q29:prompt": [
+        1704384,
+        43584,
+        "beb756aa4477197f4670b63baeec1474e8d00257f803abf4ba16e669f2ed6807"
+      ],
+      "ss475-q29:answer": [
+        1747968,
+        27072,
+        "ed31fb1e6585f7f6af3d93ce7ddee437609378298226dc45ff32483cb3321791"
+      ],
+      "ss475-q30:prompt": [
+        1775040,
+        41472,
+        "7669bca67f1cc9ef8374780f1c1dd51f41e16f7cfc45144c42abba500973df1f"
+      ],
+      "ss475-q30:answer": [
+        1816512,
+        33408,
+        "a07f300aed115592527d872eee25dba8d356409cb119962b550045d7cec06d4b"
+      ],
+      "ss475-q31:prompt": [
+        1849920,
+        43392,
+        "1cc2189b3cfaf3f4d32f2d49f47fc0202b5be2ef098fa6ab774ab7f7b70b216a"
+      ],
+      "ss475-q31:answer": [
+        1893312,
+        31488,
+        "dd391827724e743fd31ca09ae7335cec9d2679d5be159436f4ca376e9db87219"
+      ],
+      "ss475-q32:prompt": [
+        1924800,
+        34176,
+        "0c3cfbb61bc3d087c5726ba4a0a00d40901211fdbe89c41851c2c151b8f1844a"
+      ],
+      "ss475-q32:answer": [
+        1958976,
+        31872,
+        "c56b05565577503afa44a004691cadf11d60c5d3a0f2d5ac4ed008bb13ee38d4"
+      ],
+      "ss475-q33:prompt": [
+        1990848,
+        37056,
+        "ac1e92920247211f526bb4d1060077891acd5d158da78c224d6f613ef0f33558"
+      ],
+      "ss475-q33:answer": [
+        2027904,
+        29568,
+        "7038970b701867c192619328183610c55b5ac71cadf1eb2b584530efc9510b65"
+      ],
+      "ss475-q34:prompt": [
+        2057472,
+        49344,
+        "09ad5594e1a7cc616b95b3b5e9db95022b388adb6f375eebc89a3935fbe20a45"
+      ],
+      "ss475-q34:answer": [
+        2106816,
+        29184,
+        "06ba9214a769bdc67eb8036a823d586c867b4d50d882f5dd88b0985530cd972e"
+      ],
+      "ss475-q35:prompt": [
+        2136000,
+        52800,
+        "7e497c39397810e8704ceebd6f7e50e87db167b0ec5e9dcf7de4b850bb72a16a"
+      ],
+      "ss475-q35:answer": [
+        2188800,
+        34176,
+        "78fa83c8cb15e7781bac299c9bcea45653e1172135440612c675fba5d10bf886"
+      ],
+      "ss475-q36:prompt": [
+        2222976,
+        31296,
+        "1fdc05ca9032df618a303674fd7b0766f36d0ba0bdbac80e9d06c70558e09372"
+      ],
+      "ss475-q36:answer": [
+        2254272,
+        27648,
+        "bd16cf27868e1c0445b94fb90d16afb2f64244eb42bea924e69b13b183d6370c"
+      ],
+      "ss475-q37:prompt": [
+        2281920,
+        35520,
+        "5b2cc132ee8f369c5eefe937b3fe6459b54c7841a56a85b6baa65a9ccf627f56"
+      ],
+      "ss475-q37:answer": [
+        2317440,
+        26688,
+        "338e1a091e7405d47c0e122d351b96f67b048d19350d2535fbc7896a6a9422bf"
+      ],
+      "ss475-q38:prompt": [
+        2344128,
+        49920,
+        "cf0c40f172a5338ccdf7174b105ebea3f5e1faab1681304b5ed168a02a9c6460"
+      ],
+      "ss475-q38:answer": [
+        2394048,
+        27648,
+        "42a5cc787321b8a348b68aa2a3c789a47879799124fe501d3b56f8c564785465"
+      ],
+      "ss475-q39:prompt": [
+        2421696,
+        39168,
+        "3103e4dcf7e7fb288c778b557234a637fa93666b784777177c90d25a4985b48e"
+      ],
+      "ss475-q39:answer": [
+        2460864,
+        34176,
+        "e3f80cfaed3c3f39ac8e629df831d8abb065a843e0adc5d22eedf24bc7e15e66"
+      ],
+      "ss475-q40:prompt": [
+        2495040,
+        48192,
+        "645f09c94ea5bc8341e7e747f6566c7d73075949c1b306af4a341795ae2fa481"
+      ],
+      "ss475-q40:answer": [
+        2543232,
+        29568,
+        "228ab71128286e628f1566b97c0c549605331692f9a8f010cdf5afbb145060f9"
+      ],
+      "ss475-q41:prompt": [
+        2572800,
+        47616,
+        "2f5bf9a626fcd53ab6e48459677a4e7f52abc3002519b4c00f4fb220c6c8af7e"
+      ],
+      "ss475-q41:answer": [
+        2620416,
+        35136,
+        "50abc73f25294ac9bc4cf74cfc881bbbd16d2ce8e157533c72ff527f61405411"
+      ],
+      "ss475-q42:prompt": [
+        2655552,
+        38400,
+        "977c30451176c8171abfb28c0e8c32bc0e30ba7c1c58725d38e23df32dd212eb"
+      ],
+      "ss475-q42:answer": [
+        2693952,
+        31104,
+        "c57600c57189a78d3f87c337fdb77b1c447fc6e2d0739f446e991db5cd7b6373"
+      ],
+      "ss475-q43:prompt": [
+        2725056,
+        43968,
+        "f6ee0e9318a1314857fd08c041e50296175d092166dacb1a58cfdb35091dedc1"
+      ],
+      "ss475-q43:answer": [
+        2769024,
+        35136,
+        "3ed0ad6797c3fecba92b0b40fbf13becf0a4dcab49292f88f0d908bf317f9206"
+      ],
+      "ss475-q44:prompt": [
+        2804160,
+        48192,
+        "82000ed99f4ad2ef13de761ce6eb09f31ccc05372a3d1e3d06e043bdef93ffa2"
+      ],
+      "ss475-q44:answer": [
+        2852352,
+        31104,
+        "f17e8d1dee6187d4532047bc555b7b6fd619a6edc8793f4df16fde5848b6e1ca"
+      ],
+      "ss475-q45:prompt": [
+        2883456,
+        46272,
+        "9e9dfbbeb3876c2eeb0bf98a38faa2318c9392785e38b827cdbb543fc9810d28"
+      ],
+      "ss475-q45:answer": [
+        2929728,
+        42240,
+        "7341651119c8abdcc9e2369b3d6fd1114e56367505ae756ea0f67aee2af03707"
+      ],
+      "ss475-q46:prompt": [
+        2971968,
+        53568,
+        "e5960dba2679444f24778068033dcc4e08aa34c8a27be1488e3d661ad6b3fae6"
+      ],
+      "ss475-q46:answer": [
+        3025536,
+        34944,
+        "8bef4281fa9f9de17dd7076a577acf12207931abdb4f4c53ddffe8042a9f6eba"
+      ],
+      "ss475-q47:prompt": [
+        3060480,
+        48192,
+        "b88e385bf91a15ea05718b4931f6e34436e04023e27323d2f5795ebd046be568"
+      ],
+      "ss475-q47:answer": [
+        3108672,
+        32448,
+        "9275116b4cffdc6c9fe2b92c62da71963c5efc5f4475fbd62529ba484ceb5263"
+      ],
+      "ss475-q48:prompt": [
+        3141120,
+        39936,
+        "1e379c06a59632a52a01635cc2ec56d9a8c587cc4f3d708093aac1f045624b0d"
+      ],
+      "ss475-q48:answer": [
+        3181056,
+        35904,
+        "77f808000273853fe1e8db1729427af4d406899d4673095f5c48d3a5b0dcf7ca"
+      ],
+      "ss475-q49:prompt": [
+        3216960,
+        46464,
+        "ab4e1b7900d0cd70543d451f3484e6587caf0a70c592e38e1e3ff41e7afa23e0"
+      ],
+      "ss475-q49:answer": [
+        3263424,
+        43008,
+        "d95dc1395542612493d85d79573da9d357b7a29382f4481842b683b169d09b23"
+      ],
+      "ss475-q50:prompt": [
+        3306432,
+        54144,
+        "d8914811fec198bd6aa274356cb87fd4706b3f685d8cc97b0197854d1476fc02"
+      ],
+      "ss475-q50:answer": [
+        3360576,
+        35520,
+        "89bbaa10a734490a343d277d22dde6a4c52f4d31ac956454b4b10054ca1ca159"
+      ]
+    }
+  }
+}

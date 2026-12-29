@@ -1,0 +1,1766 @@
+{
+  "id": "ss487",
+  "order": 487,
+  "slug": "in-retrospect",
+  "title": "「In retrospect」回顧往事，重新評價當時的情況",
+  "titleZh": "「In retrospect」回顧往事，重新評價當時的情況",
+  "titleEn": "Reassessing past events with “In retrospect”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss487-formula-01",
+      "formula": "In retrospect, + clause.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss487-example-01",
+      "en": "In retrospect, the warning signs were obvious.",
+      "zh": "現在回想起來，當時的警號很明顯。",
+      "highlight": "In retrospect"
+    },
+    {
+      "id": "ss487-example-02",
+      "en": "In retrospect, I think we made the right decision.",
+      "zh": "現在回想起來，我認為我們當時作了正確的決定。",
+      "highlight": "In retrospect, I think"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss487-benefit-01",
+      "zh": "寫反思文章時，可以分清楚當時留意到的事和現在才看清楚的事。第一個例句說明警號現在看來很明顯，卻沒有說當時人人都注意到了。",
+      "en": "In a reflection, you can distinguish what people noticed then from what seems clear now. The first example leaves open whether anyone spotted the warning signs at the time.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss487-benefit-02",
+      "zh": "原句如有「when I think back on it now」，可以用「In retrospect」兩個字帶出回顧，讓讀者早些看到你對事情的評價。",
+      "en": "You can replace “when I think back on it now” with the two words “In retrospect”. Readers reach your assessment sooner.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss487-benefit-03",
+      "zh": "檢討一次決定時，你也可以像第二個例句那樣肯定原來的做法。這個開首既能帶出後悔的原因，也能用來說明當時做得對的地方。",
+      "en": "When reviewing a decision, you can stand by it, as in the second example. This opening can introduce something you regret or something you still think was right.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss487-rule-01",
+      "zh": "這個句首片語表示現在回頭評價過去的事，不單是說某件事發生在過去。若只是交代事情的先後次序，可用 then 或 later 等時間詞。",
+      "en": "“In retrospect” introduces a present assessment of the past. For a simple sequence of events, time words such as “then” and “later” will usually do.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss487-rule-02",
+      "zh": "本課把 In retrospect 放在句首，中間不用 the。加逗號後寫完整句子。普通名詞或代名詞改用小寫開頭，人名和 I 仍要大寫。",
+      "en": "Start with “In retrospect”, with no “the”. Add a comma and a complete clause. Use lower case for an ordinary noun or pronoun after the comma, keeping names and “I” capitalised.",
+      "examples": [
+        "In retrospect, he was right to wait."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss487-rule-03",
+      "zh": "若寫的是當時的情況，一般用過去式。若句中有 I think 或 we realise 表達現時的看法，這個動詞保留現在式，後面再交代過去的事情。",
+      "en": "Use a past form for the earlier situation. Keep a present judgement such as “I think” or “we realise” in the present, and then describe what happened in the past.",
+      "examples": [
+        "In retrospect, we realise that we expected too much."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss487-rule-04",
+      "zh": "若原句用 now、today 或 looking back 引出回顧，改寫時可把這部分換成 In retrospect。若 now 屬於另一件正在發生的事，就不能隨意刪去。",
+      "en": "Replace an expression such as “looking back” or a reference to a review made now or today with “In retrospect”. Keep “now” if it belongs to a separate present event.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss487-rule-05",
+      "zh": "回顧時仍然未能肯定的事，要保留 may have、might have 或 perhaps。若原句說當時應該做某事，保留「should have + 過去分詞」。",
+      "en": "Keep “may have”, “might have” or “perhaps” for judgements that remain uncertain. Retain “should have” and the past participle for what ought to have happened.",
+      "examples": [
+        "In retrospect, the change may have helped us."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss487-rule-06",
+      "zh": "若原句先提到當時的看法，再用 but 交代現在的評價，本課先寫現在的評價，再用 although 保留當時的看法。要留意 then 和 at the time 所指的時間。",
+      "en": "If the source gives an earlier view and then uses “but” for the present assessment, lead with the assessment in this exercise. Use “although” to retain the earlier view and keep its “then” or “at the time”.",
+      "examples": [
+        "I disliked the idea then, but when I think back on it, it was sensible.",
+        "In retrospect, the idea was sensible, although I disliked it then."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss487-rule-07",
+      "zh": "用「Looking back」開首，通常要在後面寫出回顧往事的人。若原句有 I think，改寫時也要保留。「In retrospect」後也可以直接以當時的做法、計劃或結果作主語。",
+      "en": "After “Looking back”, the subject usually names the person reflecting. Keep “I think” if it was given. After “In retrospect”, the subject can also be an action, a plan or a result.",
+      "examples": [
+        "Looking back, I think we paid too much.",
+        "In retrospect, I think we paid too much.",
+        "In retrospect, the timetable was unrealistic."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「In retrospect」開首，把每題改寫成一句回顧過去的話。保留評價、時態、否定意思和肯定程度。原句如有 I think、we realise 等字眼，請保留。",
+      "把表示回顧的字眼換成本課片語。若有一問一答，根據答覆把問題改成肯定或否定的陳述句。如題目用 but 對照當時和現在的看法，先寫現在的評價，然後用 although 引出當時的看法。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Start each rewrite with “In retrospect” and give the assessment in one sentence. Keep the judgement, tense, negatives and degree of certainty. Retain expressions such as “I think” and “we realise”.",
+      "Replace the expression introducing the review with the new opening. For a question and reply, turn the question into a positive or negative statement according to the reply. For a contrast linked by “but”, give the present assessment first and introduce the earlier view with “although”.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss487-q01",
+      "number": 1,
+      "prompt": "Looking back, I was lucky.",
+      "promptZh": "回頭看，我當時很幸運。",
+      "starter": "In",
+      "answer": "In retrospect, I was lucky.",
+      "answerZh": "現在回想起來，我當時很幸運。",
+      "highlight": "In retrospect, I was lucky.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q02",
+      "number": 2,
+      "prompt": "When I think back, it was fun.",
+      "promptZh": "我回想起來，那件事很有趣。",
+      "starter": "In",
+      "answer": "In retrospect, it was fun.",
+      "answerZh": "現在回想起來，那件事很有趣。",
+      "highlight": "In retrospect, it was fun.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q03",
+      "number": 3,
+      "prompt": "We tried hard, looking back on it now.",
+      "promptZh": "我們當時很努力，現在回頭看來是這樣。",
+      "starter": "In",
+      "answer": "In retrospect, we tried hard.",
+      "answerZh": "現在回想起來，我們當時很努力。",
+      "highlight": "In retrospect, we tried hard.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q04",
+      "number": 4,
+      "prompt": "Seen from today's perspective, the plan was simple.",
+      "promptZh": "從今天的角度看，當時的計劃很簡單。",
+      "starter": "In",
+      "answer": "In retrospect, the plan was simple.",
+      "answerZh": "現在回想起來，計劃很簡單。",
+      "highlight": "In retrospect, the plan was simple.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q05",
+      "number": 5,
+      "prompt": "On reflection, I was too slow.",
+      "promptZh": "再想一想，我當時太慢了。",
+      "starter": "In",
+      "answer": "In retrospect, I was too slow.",
+      "answerZh": "現在回想起來，我當時太慢了。",
+      "highlight": "In retrospect, I was too slow.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q06",
+      "number": 6,
+      "prompt": "When I think back on it, he was kind.",
+      "promptZh": "我回頭一想，他當時很仁慈。",
+      "starter": "In",
+      "answer": "In retrospect, he was kind.",
+      "answerZh": "現在回想起來，他當時很仁慈。",
+      "highlight": "In retrospect, he was kind.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q07",
+      "number": 7,
+      "prompt": "Looking back, we left too early.",
+      "promptZh": "回想當時，我們走得太早了。",
+      "starter": "In",
+      "answer": "In retrospect, we left too early.",
+      "answerZh": "現在回想起來，我們當時走得太早了。",
+      "highlight": "In retrospect, we left too early.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q08",
+      "number": 8,
+      "prompt": "Viewed from today's perspective, the price was fair.",
+      "promptZh": "從今天的角度看，當時的價錢合理。",
+      "starter": "In",
+      "answer": "In retrospect, the price was fair.",
+      "answerZh": "現在回想起來，當時的價錢合理。",
+      "highlight": "In retrospect, the price was fair.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q09",
+      "number": 9,
+      "prompt": "She did well, now that I think back.",
+      "promptZh": "她當時表現不錯，現在回想起來是這樣。",
+      "starter": "In",
+      "answer": "In retrospect, she did well.",
+      "answerZh": "現在回想起來，她當時表現不錯。",
+      "highlight": "In retrospect, she did well.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q10",
+      "number": 10,
+      "prompt": "On reflection, the test was easy.",
+      "promptZh": "再想一想，那次測驗很容易。",
+      "starter": "In",
+      "answer": "In retrospect, the test was easy.",
+      "answerZh": "現在回想起來，那次測驗很容易。",
+      "highlight": "In retrospect, the test was easy.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q11",
+      "number": 11,
+      "prompt": "When I look back on it now, I think we learnt a lot.",
+      "promptZh": "現在回頭看，我覺得我們學到了很多。",
+      "starter": "In",
+      "answer": "In retrospect, I think we learnt a lot.",
+      "answerZh": "現在回想起來，我覺得我們學到了很多。",
+      "highlight": "In retrospect, I think we learnt a lot.",
+      "acceptedAnswers": [
+        "In retrospect, I think that we learnt a lot."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q12",
+      "number": 12,
+      "prompt": "Looking back, we needed more practice.",
+      "promptZh": "回顧當時，我們需要多練習。",
+      "starter": "In",
+      "answer": "In retrospect, we needed more practice.",
+      "answerZh": "現在回想起來，我們當時需要多練習。",
+      "highlight": "In retrospect, we needed more practice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q13",
+      "number": 13,
+      "prompt": "Seen from today's perspective, the change was a mistake.",
+      "promptZh": "從今天的角度看，當時作出的改動是個錯誤。",
+      "starter": "In",
+      "answer": "In retrospect, the change was a mistake.",
+      "answerZh": "現在回想起來，當時作出改動是個錯誤。",
+      "highlight": "In retrospect, the change was a mistake.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss487-q14",
+      "number": 14,
+      "prompt": "On reflection, was the meal worth the wait? Yes, it was.",
+      "promptZh": "回頭看，那頓飯值得等候嗎？值得。",
+      "starter": "In",
+      "answer": "In retrospect, the meal was worth the wait.",
+      "answerZh": "現在回想起來，那頓飯值得等候。",
+      "highlight": "In retrospect, the meal was worth the wait.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q15",
+      "number": 15,
+      "prompt": "When I think back on it now, the room was too small.",
+      "promptZh": "我現在回頭一想，那個房間太小了。",
+      "starter": "In",
+      "answer": "In retrospect, the room was too small.",
+      "answerZh": "現在回想起來，那個房間太小了。",
+      "highlight": "In retrospect, the room was too small.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q16",
+      "number": 16,
+      "prompt": "On reflection, she deserved to win.",
+      "promptZh": "仔細想想，她當時理應勝出。",
+      "starter": "In",
+      "answer": "In retrospect, she deserved to win.",
+      "answerZh": "現在回想起來，她當時理應勝出。",
+      "highlight": "In retrospect, she deserved to win.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q17",
+      "number": 17,
+      "prompt": "The walk was quite short, now that I look back.",
+      "promptZh": "我現在回頭看，當時步行的路程頗短。",
+      "starter": "In",
+      "answer": "In retrospect, the walk was quite short.",
+      "answerZh": "現在回想起來，那段路程頗短。",
+      "highlight": "In retrospect, the walk was quite short.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q18",
+      "number": 18,
+      "prompt": "Let us look back at our choice. We made a poor choice.",
+      "promptZh": "讓我們回顧當時的選擇。我們選得不好。",
+      "starter": "In",
+      "answer": "In retrospect, we made a poor choice.",
+      "answerZh": "現在回想起來，我們當時選得不好。",
+      "highlight": "In retrospect, we made a poor choice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q19",
+      "number": 19,
+      "prompt": "Looking back now, I realise she was nervous.",
+      "promptZh": "現在回頭看，我明白她當時很緊張。",
+      "starter": "In",
+      "answer": "In retrospect, I realise she was nervous.",
+      "answerZh": "現在回想起來，我明白她當時很緊張。",
+      "highlight": "In retrospect, I realise she was nervous.",
+      "acceptedAnswers": [
+        "In retrospect, I realise that she was nervous."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q20",
+      "number": 20,
+      "prompt": "Now that you look back on it, was the journey too long? No, it was not.",
+      "promptZh": "你現在回想起來，那段旅程太長嗎？不算太長。",
+      "starter": "In",
+      "answer": "In retrospect, the journey was not too long.",
+      "answerZh": "現在回想起來，那段旅程不算太長。",
+      "highlight": "In retrospect, the journey was not too long.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q21",
+      "number": 21,
+      "prompt": "Viewed from today's perspective, the rule was not very fair.",
+      "promptZh": "從今天的角度看，當時的規則不太公平。",
+      "starter": "In",
+      "answer": "In retrospect, the rule was not very fair.",
+      "answerZh": "現在回想起來，當時的規則不太公平。",
+      "highlight": "In retrospect, the rule was not very fair.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q22",
+      "number": 22,
+      "prompt": "When we think back on it now, the journey was probably too tiring.",
+      "promptZh": "我們現在回頭一想，那次旅程大概太累人了。",
+      "starter": "In",
+      "answer": "In retrospect, the journey was probably too tiring.",
+      "answerZh": "現在回想起來，那次旅程大概太累人了。",
+      "highlight": "In retrospect, the journey was probably too tiring.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q23",
+      "number": 23,
+      "prompt": "Looking back, should we have rested longer? Yes, we should have.",
+      "promptZh": "回頭看，我們當時應該多休息一會兒嗎？應該。",
+      "starter": "In",
+      "answer": "In retrospect, we should have rested longer.",
+      "answerZh": "現在回想起來，我們當時應該多休息一會兒。",
+      "highlight": "In retrospect, we should have rested longer.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q24",
+      "number": 24,
+      "prompt": "On reflection, his suggestion made a lot of sense.",
+      "promptZh": "仔細想想，他當時的建議很有道理。",
+      "starter": "In",
+      "answer": "In retrospect, his suggestion made a lot of sense.",
+      "answerZh": "現在回想起來，他當時的建議很有道理。",
+      "highlight": "In retrospect, his suggestion made a lot of sense.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q25",
+      "number": 25,
+      "prompt": "I am looking back at my answer. It was too short.",
+      "promptZh": "我在回顧當時的答案。答案太短了。",
+      "starter": "In",
+      "answer": "In retrospect, my answer was too short.",
+      "answerZh": "現在回想起來，我當時的答案太短。",
+      "highlight": "In retrospect, my answer was too short.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q26",
+      "number": 26,
+      "prompt": "The signs were not clear enough, now that we think back.",
+      "promptZh": "我們現在回想起來，當時的指示牌不夠清楚。",
+      "starter": "In",
+      "answer": "In retrospect, the signs were not clear enough.",
+      "answerZh": "現在回想起來，當時的指示牌不夠清楚。",
+      "highlight": "In retrospect, the signs were not clear enough.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss487-q27",
+      "number": 27,
+      "prompt": "Looking back, we think the move was worth the trouble.",
+      "promptZh": "回顧那次搬家，我們認為雖然麻煩，仍是值得的。",
+      "starter": "In",
+      "answer": "In retrospect, we think the move was worth the trouble.",
+      "answerZh": "現在回想起來，我們認為當時搬家雖然麻煩，卻是值得的。",
+      "highlight": "In retrospect, we think the move was worth the trouble.",
+      "acceptedAnswers": [
+        "In retrospect, we think that the move was worth the trouble."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q28",
+      "number": 28,
+      "prompt": "When I think back on it now, we might have missed a useful clue.",
+      "promptZh": "我現在回頭一想，我們當時可能漏了一條有用的線索。",
+      "starter": "In",
+      "answer": "In retrospect, we might have missed a useful clue.",
+      "answerZh": "現在回想起來，我們當時可能漏了一條有用的線索。",
+      "highlight": "In retrospect, we might have missed a useful clue.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q29",
+      "number": 29,
+      "prompt": "Looking back, I should not have blamed my younger brother.",
+      "promptZh": "回想當時，我不應該責怪弟弟。",
+      "starter": "In",
+      "answer": "In retrospect, I should not have blamed my younger brother.",
+      "answerZh": "現在回想起來，我當時不應該責怪弟弟。",
+      "highlight": "In retrospect, I should not have blamed my younger brother.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q30",
+      "number": 30,
+      "prompt": "Seen from today's perspective, the delay may have been a good thing.",
+      "promptZh": "從今天的角度看，那次延誤可能是件好事。",
+      "starter": "In",
+      "answer": "In retrospect, the delay may have been a good thing.",
+      "answerZh": "現在回想起來，那次延誤可能是件好事。",
+      "highlight": "In retrospect, the delay may have been a good thing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q31",
+      "number": 31,
+      "prompt": "On reflection, was the extra lesson well worth the money? Yes, it was.",
+      "promptZh": "回頭看，多上那一課值得花那筆錢嗎？很值得。",
+      "starter": "In",
+      "answer": "In retrospect, the extra lesson was well worth the money.",
+      "answerZh": "現在回想起來，多上那一課很值得花那筆錢。",
+      "highlight": "In retrospect, the extra lesson was well worth the money.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q32",
+      "number": 32,
+      "prompt": "I am looking back at the first draft. It was much too long.",
+      "promptZh": "我在回顧初稿。篇幅實在太長了。",
+      "starter": "In",
+      "answer": "In retrospect, the first draft was much too long.",
+      "answerZh": "現在回想起來，初稿的篇幅實在太長。",
+      "highlight": "In retrospect, the first draft was much too long.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q33",
+      "number": 33,
+      "prompt": "We complained about the price at the time, but now that we look back, the ticket was good value.",
+      "promptZh": "我們當時嫌票價高，但現在回想起來，那張門票物有所值。",
+      "starter": "In",
+      "answer": "In retrospect, the ticket was good value, although we complained about the price at the time.",
+      "answerZh": "現在回想起來，那張門票物有所值，雖然我們當時嫌票價高。",
+      "highlight": "In retrospect, the ticket was good value, although we complained about the price at the time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q34",
+      "number": 34,
+      "prompt": "When I look back now, I can see why the manager asked us to wait.",
+      "promptZh": "我現在回頭看，明白經理當時為甚麼叫我們等候。",
+      "starter": "In",
+      "answer": "In retrospect, I can see why the manager asked us to wait.",
+      "answerZh": "現在回想起來，我明白經理當時為甚麼叫我們等候。",
+      "highlight": "In retrospect, I can see why the manager asked us to wait.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q35",
+      "number": 35,
+      "prompt": "On reflection, the first mistake could have been avoided.",
+      "promptZh": "仔細一想，第一個錯誤本來可以避免。",
+      "starter": "In",
+      "answer": "In retrospect, the first mistake could have been avoided.",
+      "answerZh": "現在回想起來，第一個錯誤本來可以避免。",
+      "highlight": "In retrospect, the first mistake could have been avoided.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q36",
+      "number": 36,
+      "prompt": "The break gave us time to recover, now that I think back.",
+      "promptZh": "我現在回想起來，那次小休讓我們有時間恢復體力。",
+      "starter": "In",
+      "answer": "In retrospect, the break gave us time to recover.",
+      "answerZh": "現在回想起來，那次小休讓我們有時間恢復體力。",
+      "highlight": "In retrospect, the break gave us time to recover.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q37",
+      "number": 37,
+      "prompt": "Viewed from today's perspective, the new rule did more good than harm.",
+      "promptZh": "從今天的角度看，當時的新規則利多於弊。",
+      "starter": "In",
+      "answer": "In retrospect, the new rule did more good than harm.",
+      "answerZh": "現在回想起來，當時的新規則利多於弊。",
+      "highlight": "In retrospect, the new rule did more good than harm.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q38",
+      "number": 38,
+      "prompt": "I opposed the change then, but now that I think back, it helped me.",
+      "promptZh": "我當時反對這項改動，但現在回想起來，它對我有幫助。",
+      "starter": "In",
+      "answer": "In retrospect, the change helped me, although I opposed it then.",
+      "answerZh": "現在回想起來，那項改動對我有幫助，雖然我當時反對。",
+      "highlight": "In retrospect, the change helped me, although I opposed it then.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss487-q39",
+      "number": 39,
+      "prompt": "Looking back on it now, we spent too much time choosing a name for the event.",
+      "promptZh": "回頭看，我們當時花了太多時間為活動選名字。",
+      "starter": "In",
+      "answer": "In retrospect, we spent too much time choosing a name for the event.",
+      "answerZh": "現在回想起來，我們當時花了太多時間為活動選名字。",
+      "highlight": "In retrospect, we spent too much time choosing a name for the event.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss487-q40",
+      "number": 40,
+      "prompt": "On reflection, should they have promised to finish by Friday? No, they should not have.",
+      "promptZh": "回頭看，他們當時應該承諾最遲星期五完成嗎？不應該。",
+      "starter": "In",
+      "answer": "In retrospect, they should not have promised to finish by Friday.",
+      "answerZh": "現在回想起來，他們當時不應承諾最遲星期五完成。",
+      "highlight": "In retrospect, they should not have promised to finish by Friday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss487-q41",
+      "number": 41,
+      "prompt": "When I think back now, I realise that the guide was trying to save us time.",
+      "promptZh": "我現在回想起來，明白導遊當時是想替我們節省時間。",
+      "starter": "In",
+      "answer": "In retrospect, I realise that the guide was trying to save us time.",
+      "answerZh": "現在回想起來，我明白導遊當時是想替我們節省時間。",
+      "highlight": "In retrospect, I realise that the guide was trying to save us time.",
+      "acceptedAnswers": [
+        "In retrospect, I realise the guide was trying to save us time."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss487-q42",
+      "number": 42,
+      "prompt": "Let us look back at the first week at our new school. It was easier than we expected.",
+      "promptZh": "讓我們回顧在新學校的第一星期。那星期比我們預期中輕鬆。",
+      "starter": "In",
+      "answer": "In retrospect, the first week at our new school was easier than we expected.",
+      "answerZh": "現在回想起來，在新學校的第一星期比我們預期中輕鬆。",
+      "highlight": "In retrospect, the first week at our new school was easier than we expected.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss487-q43",
+      "number": 43,
+      "prompt": "I did not take the advice seriously at the time, but when I look back on it now, it was useful.",
+      "promptZh": "我當時沒有認真看待那個忠告，但現在回想起來，它很有用。",
+      "starter": "In",
+      "answer": "In retrospect, the advice was useful, although I did not take it seriously at the time.",
+      "answerZh": "現在回想起來，那個忠告很有用，雖然我當時沒有認真看待。",
+      "highlight": "In retrospect, the advice was useful, although I did not take it seriously at the time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss487-q44",
+      "number": 44,
+      "prompt": "On reflection, the message I sent that morning may have sounded a little rude.",
+      "promptZh": "仔細想想，我那天早上發出的訊息語氣可能有點無禮。",
+      "starter": "In",
+      "answer": "In retrospect, the message I sent that morning may have sounded a little rude.",
+      "answerZh": "現在回想起來，我那天早上發出的訊息語氣可能有點無禮。",
+      "highlight": "In retrospect, the message I sent that morning may have sounded a little rude.",
+      "acceptedAnswers": [
+        "In retrospect, the message that I sent that morning may have sounded a little rude.",
+        "In retrospect, the message which I sent that morning may have sounded a little rude."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss487-q45",
+      "number": 45,
+      "prompt": "Seen from today's perspective, the decision to keep both offices open was difficult to defend.",
+      "promptZh": "從今天的角度看，當時保留兩間辦事處的決定難以辯護。",
+      "starter": "In",
+      "answer": "In retrospect, the decision to keep both offices open was difficult to defend.",
+      "answerZh": "現在回想起來，要為當時保留兩間辦事處的決定辯護並不容易。",
+      "highlight": "In retrospect, the decision to keep both offices open was difficult to defend.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss487-q46",
+      "number": 46,
+      "prompt": "Looking back, could we have found a cheaper way to solve the same problem? Yes, we could have.",
+      "promptZh": "回頭看，我們當時是否有可能找到較省錢的方法來解決同一個問題？有可能。",
+      "starter": "In",
+      "answer": "In retrospect, we could have found a cheaper way to solve the same problem.",
+      "answerZh": "現在回想起來，我們本來可以找到一個較省錢的方法來解決同一個問題。",
+      "highlight": "In retrospect, we could have found a cheaper way to solve the same problem.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss487-q47",
+      "number": 47,
+      "prompt": "We had high hopes for the plan then, but when we look back on it now, it was too ambitious.",
+      "promptZh": "我們當時對這個計劃寄予厚望，但現在回想起來，目標定得太高了。",
+      "starter": "In",
+      "answer": "In retrospect, the plan was too ambitious, although we had high hopes for it then.",
+      "answerZh": "現在回想起來，這個計劃的目標定得太高，雖然我們當時寄予厚望。",
+      "highlight": "In retrospect, the plan was too ambitious, although we had high hopes for it then.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss487-q48",
+      "number": 48,
+      "prompt": "When we look back on it today, we understand why the coach took our best player off before the end of the match.",
+      "promptZh": "今天回頭看，我們明白教練為甚麼在賽事結束前換走表現最好的球員。",
+      "starter": "In",
+      "answer": "In retrospect, we understand why the coach took our best player off before the end of the match.",
+      "answerZh": "現在回想起來，我們明白教練為甚麼在賽事結束前換走表現最好的球員。",
+      "highlight": "In retrospect, we understand why the coach took our best player off before the end of the match.",
+      "acceptedAnswers": [
+        "In retrospect, we understand why the coach took off our best player before the end of the match."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss487-q49",
+      "number": 49,
+      "prompt": "I am looking back at the year I spent working in a small shop. It taught me more than I expected.",
+      "promptZh": "我在回顧那年在小店工作的經歷。那一年我學到的比預期更多。",
+      "starter": "In",
+      "answer": "In retrospect, the year I spent working in a small shop taught me more than I expected.",
+      "answerZh": "現在回想起來，在小店工作的那一年令我學到的比預期更多。",
+      "highlight": "In retrospect, the year I spent working in a small shop taught me more than I expected.",
+      "acceptedAnswers": [
+        "In retrospect, the year that I spent working in a small shop taught me more than I expected.",
+        "In retrospect, the year which I spent working in a small shop taught me more than I expected."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss487-q50",
+      "number": 50,
+      "prompt": "I was bitterly disappointed at the time, but now that I look back, losing the final taught me a great deal.",
+      "promptZh": "我當時非常失望，但現在回想起來，決賽落敗令我獲益良多。",
+      "starter": "In",
+      "answer": "In retrospect, losing the final taught me a great deal, although I was bitterly disappointed at the time.",
+      "answerZh": "現在回想起來，決賽落敗令我獲益良多，雖然我當時非常失望。",
+      "highlight": "In retrospect, losing the final taught me a great deal, although I was bitterly disappointed at the time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "In retrospect, + clause.",
+  "example": "In retrospect, the warning signs were obvious.",
+  "exampleZh": "現在回想起來，當時的警號很明顯。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss487.pdf",
+    "briefPage": 142,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "59d730725926754fce827da9c764dcdfe10f5c5d660b784e69471d74bce15e75",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss487.bc1088fa077b47cc6eb3c1101b832796.bin",
+    "bytes": 3206400,
+    "sha256": "bc1088fa077b47cc6eb3c1101b832796c7f4d9f93758cccae304a1afd5078f77",
+    "ranges": {
+      "ss487-example-01": [
+        0,
+        27840,
+        "8ede007ad10709b3450240c41e0152d0ef5173800282049e5c3f919c65fdb03f"
+      ],
+      "ss487-example-02": [
+        27840,
+        28608,
+        "9f979310193f6acae7238588aeba9477fce3c68eec3e511425d5f9c59b32a43d"
+      ],
+      "ss487-q01:prompt": [
+        56448,
+        19584,
+        "5afad6dcef3b10779431b73ea293ffb80d95eda4a733f43c4dd179d7a5716d9a"
+      ],
+      "ss487-q01:answer": [
+        76032,
+        20544,
+        "1f37c0b17eb7a2b6af73de266b25bdb8ecb036788294ccd18d3c3ee5c4031a0f"
+      ],
+      "ss487-q02:prompt": [
+        96576,
+        19584,
+        "3bb25569bb56cbbba912c02479b7f80c91d343e049f73d69bfa8df77aa40db30"
+      ],
+      "ss487-q02:answer": [
+        116160,
+        19584,
+        "9ecaf390ba73f1d66977661aa12e89c717c140577aeb4f66bdca1868c4b14fc9"
+      ],
+      "ss487-q03:prompt": [
+        135744,
+        23616,
+        "4c1b726fbe8182472456ea1dd841ac95fdc42dca4c847bf47deddfe2f081f651"
+      ],
+      "ss487-q03:answer": [
+        159360,
+        21120,
+        "5a572e6c3cc49c6b6fcc2e0d5fe4cb6dd435f3e17c4c9ccbbc0c3a36860a9e08"
+      ],
+      "ss487-q04:prompt": [
+        180480,
+        29568,
+        "169e27059671b2d533dc5ead3e6670e803f277d9dc1fe5dcf93143416f93325c"
+      ],
+      "ss487-q04:answer": [
+        210048,
+        22656,
+        "65e1ea7c6b7149019b0e3d16c1430789eb79e7fd611a8e3c247d0b1def5badbf"
+      ],
+      "ss487-q05:prompt": [
+        232704,
+        21696,
+        "a037c904159db25146ea56796582a8bf586bad30ae71bf4e95d83bd3f592c798"
+      ],
+      "ss487-q05:answer": [
+        254400,
+        22080,
+        "270d6364b41092aa70e5086b77e61e75faacfd6a4df825e957f57ff544e100f5"
+      ],
+      "ss487-q06:prompt": [
+        276480,
+        22464,
+        "fb07cc8a33770f65ae7445dc85a641db9bcb533babb425c149494767adc8b1b6"
+      ],
+      "ss487-q06:answer": [
+        298944,
+        20736,
+        "73ce67d082209a7a8e8ee34e827580bd6738ed3c9da5ff6ee56e1ce493d941dd"
+      ],
+      "ss487-q07:prompt": [
+        319680,
+        20352,
+        "d2a327901d727077a34a08a887323fcafefd1dfa5f0a3bceef305103d0938670"
+      ],
+      "ss487-q07:answer": [
+        340032,
+        22080,
+        "7c17fe9fa41787fc3aa08bbae67007bc16c0e338742ae138e469a4e1c61c25cb"
+      ],
+      "ss487-q08:prompt": [
+        362112,
+        29568,
+        "266a5d33f155a075365a44451c40de3a4c18571837541a801d66762d98a4501e"
+      ],
+      "ss487-q08:answer": [
+        391680,
+        23040,
+        "17b4db4a0412c5f93080a2e39e8bf6acaf566c3726bcba587cfdc7a1ff161a63"
+      ],
+      "ss487-q09:prompt": [
+        414720,
+        22464,
+        "b00d48049d413d154462628b9a66aef5d0bec0875ba7c08c701f0d8bb1bb7e87"
+      ],
+      "ss487-q09:answer": [
+        437184,
+        20160,
+        "f4b6abcc9a7410e1745255e7ba7c6cb99dfb9af92e8a38cbf3c88f340bf28e36"
+      ],
+      "ss487-q10:prompt": [
+        457344,
+        23424,
+        "0d5d08b48d06cf8a78cd5cb907e4066c32889ade9ee91fdbd1e1ba85dcdc63e7"
+      ],
+      "ss487-q10:answer": [
+        480768,
+        23616,
+        "834fa008dcd1971e009ecd95bcd1f74c3a54339fca06c41998de5ece25fd2ecb"
+      ],
+      "ss487-q11:prompt": [
+        504384,
+        27840,
+        "f05fc09b362332bd2444b2d99c6ce6dfa5a8bc164213c282e31fc88851c0d251"
+      ],
+      "ss487-q11:answer": [
+        532224,
+        24576,
+        "8c0a0b1308aeaaa9beecfb97f8f53685b41f095310afaebd903d5a879fd699ee"
+      ],
+      "ss487-q12:prompt": [
+        556800,
+        22080,
+        "6096947fa5b6f45478544c969a4341ba0437743c1d0ab523970cd3a80c27940d"
+      ],
+      "ss487-q12:answer": [
+        578880,
+        24192,
+        "bea154a36d1ce52db3d34f021b35556278612c78cbbb6768ba7256dbb6ca97d8"
+      ],
+      "ss487-q13:prompt": [
+        603072,
+        32832,
+        "0b2e938a85323f4a9433c38a743af559ebeba72e2f0b3d21742630b70f9910da"
+      ],
+      "ss487-q13:answer": [
+        635904,
+        25536,
+        "d55baa8be2d5cb4cd56aa03df049d855475292b608642991f41cdb37186f89ad"
+      ],
+      "ss487-q14:prompt": [
+        661440,
+        33024,
+        "744f42eb4408a25e6d421c009677a054737169684917ce239e40b8e5d16a2470"
+      ],
+      "ss487-q14:answer": [
+        694464,
+        26304,
+        "25cd11f4112650fb8eb6921da355c9679b792f70b69040dbee7adc7a5e511b04"
+      ],
+      "ss487-q15:prompt": [
+        720768,
+        27840,
+        "d146b877e41bb16ae3f76217632b00243fcff2a68276ebc69c5d56822ee90cd2"
+      ],
+      "ss487-q15:answer": [
+        748608,
+        23616,
+        "006d87adc5a7879cc8b48e6ffae0dd38f2839f6e1a7c2cfd42ec548c24e4c546"
+      ],
+      "ss487-q16:prompt": [
+        772224,
+        23232,
+        "308607b2f0e29169cf1cf27bba492b035c33f02cd85eeb65af4cba936a83fd82"
+      ],
+      "ss487-q16:answer": [
+        795456,
+        23040,
+        "3384b29ac43349c64125aa87cdfa9ec2428f8685ae9f3133e9a39f1eaecffebf"
+      ],
+      "ss487-q17:prompt": [
+        818496,
+        25920,
+        "b77a5289271dae0e26a1367f72edc76789d6e118913bcf484fbd51a3a37c0536"
+      ],
+      "ss487-q17:answer": [
+        844416,
+        24768,
+        "7ce04eb2f493d1c691673bfbd2b0f11917890f9367903a16af5f085392270687"
+      ],
+      "ss487-q18:prompt": [
+        869184,
+        29760,
+        "ba32ac5d8a01966603b4b841f0d6a5166376229a127bc9a54a955704c3993f84"
+      ],
+      "ss487-q18:answer": [
+        898944,
+        23616,
+        "17c9dc1317b5cf34831e82d6b1c7faf407e3f859cf1a1366ca9642080645c8db"
+      ],
+      "ss487-q19:prompt": [
+        922560,
+        25920,
+        "f802c1db07626969c60c73626d4e83ff196031c00cbf5b962612bf5c77c83b02"
+      ],
+      "ss487-q19:answer": [
+        948480,
+        26496,
+        "d84ae742194eae1f15ed8ddb01fd526552d928ad61659e65b94d1b783707bc05"
+      ],
+      "ss487-q20:prompt": [
+        974976,
+        37248,
+        "747d525df85793d9549924dc9a5008fc1c9915de4ef71b811614f0d0b394b633"
+      ],
+      "ss487-q20:answer": [
+        1012224,
+        25920,
+        "0649d4425dc4c1c57258b1be66f7d2a04f5c1db05b74886dfd3c9ad1359aa066"
+      ],
+      "ss487-q21:prompt": [
+        1038144,
+        33408,
+        "3ac6fbf93a60c7aa274f433440b0ff4fa48d41961cceed7fd38d49e5c020a684"
+      ],
+      "ss487-q21:answer": [
+        1071552,
+        27072,
+        "150a61a2d108ed2aaf683048e49b6d39612616bc0ec61b448627275ce2f201c8"
+      ],
+      "ss487-q22:prompt": [
+        1098624,
+        34560,
+        "3419b2da1c137a4b72437391d14fc1759d16a7827840a6a4ddb9ad03f6986354"
+      ],
+      "ss487-q22:answer": [
+        1133184,
+        30720,
+        "4d344abb128e6948a7969d9e28a7912123256870793593258c35908ba0ab17f0"
+      ],
+      "ss487-q23:prompt": [
+        1163904,
+        32256,
+        "e31fb4260ef98072a1263ee5a1519a327d7e6d5d8c0016db71bb5f29308bbdda"
+      ],
+      "ss487-q23:answer": [
+        1196160,
+        24000,
+        "11e946462e1c98901b91a418fce917dda3a32b64adcbfb53c6193a7a6037dea9"
+      ],
+      "ss487-q24:prompt": [
+        1220160,
+        30144,
+        "174924bbedb44ce08692ef35891eeb5906f14f2afce93a6e495b56199a1ff339"
+      ],
+      "ss487-q24:answer": [
+        1250304,
+        30720,
+        "c7f23f0946c22e000bf662df7843e7b4d4dab4eb9b4ceb34c73546ddbd7cb12f"
+      ],
+      "ss487-q25:prompt": [
+        1281024,
+        28992,
+        "5d88236ffcfe5a618562d5af4923d1e19e78dcc19477a6e42781217aef277a2c"
+      ],
+      "ss487-q25:answer": [
+        1310016,
+        25344,
+        "1fe6301bc422baf13f43408732bcf8e976c9d4a53f2e533d1e6af23723f2e856"
+      ],
+      "ss487-q26:prompt": [
+        1335360,
+        27264,
+        "d7c9d55a7110eec262ccfe7a10e0a17ae3e1a7366c0f60c158fa10ad210da087"
+      ],
+      "ss487-q26:answer": [
+        1362624,
+        27456,
+        "38c7c50b53ed9d97204faf9d9e6634a82e3d8dba73314c98e4657cd1727ce136"
+      ],
+      "ss487-q27:prompt": [
+        1390080,
+        27840,
+        "3ef11cdccc5ff312f30c83789fc9054dfeb9b45b4cee9ea5fe948022ac14fcd0"
+      ],
+      "ss487-q27:answer": [
+        1417920,
+        29760,
+        "8ad2b62320d8a23d8587b3058d07ef12143002e9a866bc53e1cfe07ffcd5e9e6"
+      ],
+      "ss487-q28:prompt": [
+        1447680,
+        31680,
+        "cc310aa60d2aac68ae1850b6de92e75068b51018070fe10de22bb4ca4dffce8e"
+      ],
+      "ss487-q28:answer": [
+        1479360,
+        27840,
+        "4744892bf2a786942bafa69871dcdddc168852fdddf12efdf8ad404243b72cc9"
+      ],
+      "ss487-q29:prompt": [
+        1507200,
+        29184,
+        "16649db0b6bb07f16679391dd0d01824921a9705d291441c7ca96dcd96fe1b8c"
+      ],
+      "ss487-q29:answer": [
+        1536384,
+        31680,
+        "efc0e1be025347c9f41457ef53caf6f3219e6b707ec53bd72a833f239747bb8c"
+      ],
+      "ss487-q30:prompt": [
+        1568064,
+        32832,
+        "fe13e47dfeed361edd35e1e667e21bc477ecd995b66a11b023beabb42ada9ea7"
+      ],
+      "ss487-q30:answer": [
+        1600896,
+        26688,
+        "6d93566c7f3f2d21a1162c19c6dff3e68fea5f74d36cea3ac255920a993ce1c5"
+      ],
+      "ss487-q31:prompt": [
+        1627584,
+        39168,
+        "764ed5ae216b83fb9e279bcdc9109e89dfefa9ce65b6cbf5b479aa9354a5c579"
+      ],
+      "ss487-q31:answer": [
+        1666752,
+        31680,
+        "d122a125a48914fc3928b334bd7fa822ad7cb6a003f3ec823ce177d5c7dfd456"
+      ],
+      "ss487-q32:prompt": [
+        1698432,
+        33216,
+        "5e37bb644bc38daee118080bf9d324695a967a5ce924298f542e057601d41bb6"
+      ],
+      "ss487-q32:answer": [
+        1731648,
+        29568,
+        "0f3ae00b93969088521e3a399ff393f53d6cc67f555115ef2f7151a0c95bb52c"
+      ],
+      "ss487-q33:prompt": [
+        1761216,
+        45120,
+        "ce2c13caaa062c4da533afb864ca4e008cc09b2f0b936af00eb5c1a973619645"
+      ],
+      "ss487-q33:answer": [
+        1806336,
+        45120,
+        "6097df6b0b1d4d9c51c8fab21a8f70262f0c933dd6295015d76d108b37ac83e2"
+      ],
+      "ss487-q34:prompt": [
+        1851456,
+        34944,
+        "0003bde1638160270d64f6b64f14551425bad65492c245e03a202d7ccfbfdbff"
+      ],
+      "ss487-q34:answer": [
+        1886400,
+        34176,
+        "8e0bd2d944bbce3a3e81decac2bb2aa2bcbe1392ef304808b83d565305cc56cc"
+      ],
+      "ss487-q35:prompt": [
+        1920576,
+        31296,
+        "fc1b9aff2e740c59408260b60bf1cde564597c3d8186e67190ca154f56923a03"
+      ],
+      "ss487-q35:answer": [
+        1951872,
+        30912,
+        "f4dee0ffed0170e3690b9e0ed8544fba48795354a24f65d39813a6c0b2f2e349"
+      ],
+      "ss487-q36:prompt": [
+        1982784,
+        30912,
+        "4da1bea401a53c8d0b2d9e89c2f5e1c37a557597d7be07a39032430fa88e272c"
+      ],
+      "ss487-q36:answer": [
+        2013696,
+        28800,
+        "1e3e36a8d5325fd2dabe60b49d97cf617f0339d573f4ed43d240ee3e2a20472d"
+      ],
+      "ss487-q37:prompt": [
+        2042496,
+        36096,
+        "7d7a3fba22d38955cfa29e80fa7fa796ea64afefcf2e6660050af1287ee2d7c7"
+      ],
+      "ss487-q37:answer": [
+        2078592,
+        29760,
+        "25e1de347991779f9310841460ac585520917d0e61226f88081b012545c27908"
+      ],
+      "ss487-q38:prompt": [
+        2108352,
+        34944,
+        "8bec0df10a3016c5fd8befcd8eab8ccf46c8fa887ec59ee21ad838d33c5c5521"
+      ],
+      "ss487-q38:answer": [
+        2143296,
+        34368,
+        "3d9fe5a52bb16eee4f225d5951c917449cab68a4061506afeb3c47a9c39a794b"
+      ],
+      "ss487-q39:prompt": [
+        2177664,
+        38592,
+        "2c0f9ad9522cd0039d49f7ca4426c70e4fb53ca38f5c5fa4054bf2144ddd3369"
+      ],
+      "ss487-q39:answer": [
+        2216256,
+        35904,
+        "a041c094d61d72122e7e116590b7d2164c551650ad3dac666fe3d7c600f62e5e"
+      ],
+      "ss487-q40:prompt": [
+        2252160,
+        43968,
+        "9091cfa2061cad3bc3474828e526a5dad7d0d414c50590727cba949508de0e49"
+      ],
+      "ss487-q40:answer": [
+        2296128,
+        33792,
+        "179802bd2c9705e3f4e6f294c870aa0ad82b54696c72aa000c0f7b25ba0b9517"
+      ],
+      "ss487-q41:prompt": [
+        2329920,
+        37440,
+        "72a86711d710668268cca185117fa9cab6ee8cbf43344b9740aa28a35a3dc397"
+      ],
+      "ss487-q41:answer": [
+        2367360,
+        35904,
+        "717cef193a16d45c1fbbf7613f8357f2d28cc3d94b4d3dd5f1812846de8cfb58"
+      ],
+      "ss487-q42:prompt": [
+        2403264,
+        43392,
+        "275dc9033fb78be93cfdd91ab5d9025207642af0bac1650dcf86e9dbeea26413"
+      ],
+      "ss487-q42:answer": [
+        2446656,
+        39552,
+        "2ff5a6697cee121b662e03243cf4b5337ef8990fd45736ad3ba2e89270b7ff7d"
+      ],
+      "ss487-q43:prompt": [
+        2486208,
+        46848,
+        "bb2737dd0fca79f0d8cbae12c4458821f1c27e16e075010568992ad852c6c4fd"
+      ],
+      "ss487-q43:answer": [
+        2533056,
+        45120,
+        "627d2d4ad6e88fa3d3a280120b8e748f2d81cf1afe0a8820327184c8d5c97e6e"
+      ],
+      "ss487-q44:prompt": [
+        2578176,
+        40128,
+        "d954dd397cbef18db06b46307b2d5500d9da61ddff79636913253832d156f981"
+      ],
+      "ss487-q44:answer": [
+        2618304,
+        40320,
+        "1c50c649062c35d8b82639f252ee4d4c211bf158407a88d7019517dbbb776caa"
+      ],
+      "ss487-q45:prompt": [
+        2658624,
+        49728,
+        "a112b6fd54a9f2582ac39ebe717c8ca01e86d5b53e99b62ed6d8ae2d36738df3"
+      ],
+      "ss487-q45:answer": [
+        2708352,
+        42624,
+        "9f4913153ab7330e20a716686fd4f419a628d9f24207df8987315f83dd9b2056"
+      ],
+      "ss487-q46:prompt": [
+        2750976,
+        44736,
+        "4225e19e2c99e43eeeeddeab4568802698e5f3f26f9605fc326fb868969002df"
+      ],
+      "ss487-q46:answer": [
+        2795712,
+        36480,
+        "3af558d9510699aaa4708c941753bdca6e447193aa02888eb6f9dedbe71f0e75"
+      ],
+      "ss487-q47:prompt": [
+        2832192,
+        42816,
+        "f4db567a4613ab78035d523c6836b81e24e54a23246e91acf61a09584d0cb237"
+      ],
+      "ss487-q47:answer": [
+        2875008,
+        40320,
+        "f4e0af545af2eeb75a9ec133b99ef1f2745a9667f5348543e2a9a4b800daf3a9"
+      ],
+      "ss487-q48:prompt": [
+        2915328,
+        49728,
+        "ea5119734b3dc423f07a19f2f8713fb46f4ef81cc87ba9137943870eca590a3c"
+      ],
+      "ss487-q48:answer": [
+        2965056,
+        44352,
+        "752e558d3aea6db326338b9e960872f4eb0e62bef1c4267dde5348bd7b2fb151"
+      ],
+      "ss487-q49:prompt": [
+        3009408,
+        47232,
+        "90bc72659fb47b1dc934267969570bdb3cf6b6ac55922a55a8223967c337dfc1"
+      ],
+      "ss487-q49:answer": [
+        3056640,
+        44736,
+        "4dac95778880ec5bd8253d61ba09d571ae99d903aac8768d2ab7963f16543afb"
+      ],
+      "ss487-q50:prompt": [
+        3101376,
+        53568,
+        "0f3f147c036f3131bc4b3fed5994491932286d999f931fd3d42488ce536576f6"
+      ],
+      "ss487-q50:answer": [
+        3154944,
+        51456,
+        "fec063d660375b9b2fd5ed72174ea24f44d55a251929ec97531446429144b40e"
+      ]
+    }
+  }
+}

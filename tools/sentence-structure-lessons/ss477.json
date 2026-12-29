@@ -1,0 +1,1736 @@
+{
+  "id": "ss477",
+  "order": 477,
+  "slug": "or-so-it-seemed",
+  "title": "「or so it seemed」為眼前所見保留疑問",
+  "titleZh": "「or so it seemed」為眼前所見保留疑問",
+  "titleEn": "Questioning appearances with “or so it seemed”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss477-formula-01",
+      "formula": "Main clause — or so it seemed.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss477-example-01",
+      "en": "Everything was under control — or so it seemed.",
+      "zh": "一切都在掌握之中，至少表面看來如此。",
+      "highlight": "Everything was under control — or so it seemed."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss477-benefit-01",
+      "zh": "寫故事時，先說「Everything was under control」，讀者可能會以為局面已穩定。停一停才加上「or so it seemed」，便暗示表面情況未必可靠。",
+      "en": "In a story, “Everything was under control” can reassure readers. A pause before “or so it seemed” then suggests that appearances may be misleading.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss477-benefit-02",
+      "zh": "描述房間裏的擺設或街上的動靜時，這個結尾可以提醒讀者，敘述只根據現場的跡象，毋須交代旁觀者是誰。",
+      "en": "When describing a room or activity in a street, this ending ties the account to the available signs without identifying a particular observer.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss477-benefit-03",
+      "zh": "遇到「The house seemed to be empty」一類句子，可以把不肯定的語氣留到最後，先讓讀者想像空屋的景象。",
+      "en": "With a sentence such as “The house seemed to be empty”, delaying the uncertainty lets readers picture the empty house first.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss477-rule-01",
+      "zh": "把表面所見寫成完整的過去式主句，然後加破折號和「or so it seemed」。這裏 so 代替前面整個情況，it 不隨主句的人數改變。",
+      "en": "Describe the apparent scene in a complete past-tense clause. Add a dash and “or so it seemed”. “So” represents the whole situation. “It” stays singular even after a plural subject.",
+      "examples": [
+        "The paths were clear — or so it seemed."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss477-rule-02",
+      "zh": "把「seemed + 形容詞」或「appeared to be + 形容詞」還原為 was 或 were 加形容詞。句末已有 seemed，主句不用再加一次。",
+      "en": "Change “seemed + adjective” or “appeared to be + adjective” to “was” or “were” plus the adjective. The ending already contains “seemed”.",
+      "examples": [
+        "The lake seemed calm.",
+        "The lake was calm — or so it seemed."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss477-rule-03",
+      "zh": "若原句以「It seemed that」或「It looked as if」帶出情況，取出後面整個陳述，保留主語、時態和否定詞。原句若是問答，就把答句的內容寫完整。",
+      "en": "After “It seemed that” or “It looked as if”, take the full statement, keeping its subject, tense and negatives. For a question and reply, expand the reply into a full statement.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss477-rule-04",
+      "zh": "遇到「seemed to be waiting」，當時正在進行的動作用 was 或 were 加 waiting。若是「appeared to have left」，離開在先，要用「had left」。",
+      "en": "With “seemed to be waiting”, use “was” or “were” plus “waiting” for an action in progress. With “appeared to have left”, the departure came earlier, so use “had left”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss477-rule-05",
+      "zh": "原句若有「to have been」加過去分詞，要保留被動意思。若由遠處或透過窗戶觀察，保留這個觀察位置，讓讀者知道判斷的根據。",
+      "en": "With “to have been” plus a past participle, retain the passive. If the scene was seen from a distance or through a window, keep that viewpoint as a clue to the judgement.",
+      "examples": [
+        "The door appeared to have been forced.",
+        "The door had been forced — or so it seemed."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss477-rule-06",
+      "zh": "若原句有「on the surface」或「to all appearances」，可用句末的補充語取代。描述聽到的現象時，若要保留聲音的線索，可以讓聲音本身作主語。",
+      "en": "The ending can replace “on the surface” or “to all appearances”. For a scene based on sound, you can make the sound itself the subject to keep that clue.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss477-rule-07",
+      "zh": "這句型着重當時呈現的景象。若要回顧個人的想法，用「or so I thought」。若說法來自別人早前提供的消息，用「or so I had been told」。",
+      "en": "This ending focuses on appearances. For a personal thought use “or so I thought”. For information previously supplied by another person use “or so I had been told”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "把每題改寫成一句，先陳述當時表面所見的情況，再加「— or so it seemed」。刪去主句中意思重複的 seemed、appeared 等字眼。",
+      "保留觀察的時間和位置、動作先後、否定詞和被動語態。把問答題寫成陳述句。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence. State the apparent situation first and add “— or so it seemed”. Remove expressions such as “seemed” and “appeared” that would repeat the qualification.",
+      "Keep the time and place of observation, the order of events, negatives and passive forms. Turn questions and replies into statements.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss477-q01",
+      "number": 1,
+      "prompt": "The beach seemed empty.",
+      "promptZh": "海灘上似乎空無一人。",
+      "starter": "The",
+      "answer": "The beach was empty — or so it seemed.",
+      "answerZh": "海灘上空無一人，至少表面看來如此。",
+      "highlight": "The beach was empty — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q02",
+      "number": 2,
+      "prompt": "It appeared that they were ready.",
+      "promptZh": "他們看來已準備好。",
+      "starter": "They",
+      "answer": "They were ready — or so it seemed.",
+      "answerZh": "他們準備好了，至少看來如此。",
+      "highlight": "They were ready — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q03",
+      "number": 3,
+      "prompt": "Both doors appeared to be shut.",
+      "promptZh": "兩扇門看來都關上了。",
+      "starter": "Both",
+      "answer": "Both doors were shut — or so it seemed.",
+      "answerZh": "兩扇門都關上了，至少看來如此。",
+      "highlight": "Both doors were shut — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q04",
+      "number": 4,
+      "prompt": "Anna seemed happy.",
+      "promptZh": "安娜看來很開心。",
+      "starter": "Anna",
+      "answer": "Anna was happy — or so it seemed.",
+      "answerZh": "安娜很開心，至少表面看來如此。",
+      "highlight": "Anna was happy — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q05",
+      "number": 5,
+      "prompt": "On the surface, all was well.",
+      "promptZh": "表面看來，一切安好。",
+      "starter": "All",
+      "answer": "All was well — or so it seemed.",
+      "answerZh": "一切安好，至少表面看來如此。",
+      "highlight": "All was well — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q06",
+      "number": 6,
+      "prompt": "It looked as if the baby was asleep.",
+      "promptZh": "嬰兒看來睡着了。",
+      "starter": "The",
+      "answer": "The baby was asleep — or so it seemed.",
+      "answerZh": "嬰兒睡着了，至少看來如此。",
+      "highlight": "The baby was asleep — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q07",
+      "number": 7,
+      "prompt": "Our boat seemed to be safe.",
+      "promptZh": "我們的船似乎安然無恙。",
+      "starter": "Our",
+      "answer": "Our boat was safe — or so it seemed.",
+      "answerZh": "我們的船安然無恙，至少看來如此。",
+      "highlight": "Our boat was safe — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q08",
+      "number": 8,
+      "prompt": "It seemed that everyone agreed.",
+      "promptZh": "大家似乎都同意。",
+      "starter": "Everyone",
+      "answer": "Everyone agreed — or so it seemed.",
+      "answerZh": "大家都同意，至少表面看來如此。",
+      "highlight": "Everyone agreed — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q09",
+      "number": 9,
+      "prompt": "These eggs looked fresh.",
+      "promptZh": "這些雞蛋看來很新鮮。",
+      "starter": "These",
+      "answer": "These eggs were fresh — or so it seemed.",
+      "answerZh": "這些雞蛋很新鮮，至少看來如此。",
+      "highlight": "These eggs were fresh — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q10",
+      "number": 10,
+      "prompt": "To all appearances, nothing was wrong.",
+      "promptZh": "從表面看來，沒有甚麼不妥。",
+      "starter": "Nothing",
+      "answer": "Nothing was wrong — or so it seemed.",
+      "answerZh": "沒有甚麼不妥，至少表面看來如此。",
+      "highlight": "Nothing was wrong — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q11",
+      "number": 11,
+      "prompt": "A man appeared to be waving.",
+      "promptZh": "有個男人看來在揮手。",
+      "starter": "A",
+      "answer": "A man was waving — or so it seemed.",
+      "answerZh": "有個男人在揮手，至少看來如此。",
+      "highlight": "A man was waving — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q12",
+      "number": 12,
+      "prompt": "The box appeared to be intact.",
+      "promptZh": "箱子看來完好無缺。",
+      "starter": "The",
+      "answer": "The box was intact — or so it seemed.",
+      "answerZh": "箱子完好無缺，至少看來如此。",
+      "highlight": "The box was intact — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss477-q13",
+      "number": 13,
+      "prompt": "What did the cat seem to be doing? Hiding.",
+      "promptZh": "貓兒看來在做甚麼？在躲藏。",
+      "starter": "The",
+      "answer": "The cat was hiding — or so it seemed.",
+      "answerZh": "貓兒正在躲藏，至少看來如此。",
+      "highlight": "The cat was hiding — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q14",
+      "number": 14,
+      "prompt": "The fog seemed to have lifted.",
+      "promptZh": "霧似乎已散去。",
+      "starter": "The",
+      "answer": "The fog had lifted — or so it seemed.",
+      "answerZh": "霧已散去，至少看來如此。",
+      "highlight": "The fog had lifted — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q15",
+      "number": 15,
+      "prompt": "It sounded as if our voices were in tune.",
+      "promptZh": "聽起來，我們唱歌的音準似乎沒有問題。",
+      "starter": "Our",
+      "answer": "Our voices were in tune — or so it seemed.",
+      "answerZh": "我們唱歌的音準沒有問題，至少聽來如此。",
+      "highlight": "Our voices were in tune — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q16",
+      "number": 16,
+      "prompt": "His smile appeared genuine.",
+      "promptZh": "他的笑容看來很真誠。",
+      "starter": "His",
+      "answer": "His smile was genuine — or so it seemed.",
+      "answerZh": "他的笑容很真誠，至少表面看來如此。",
+      "highlight": "His smile was genuine — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q17",
+      "number": 17,
+      "prompt": "It seemed that no one noticed us.",
+      "promptZh": "似乎沒有人留意到我們。",
+      "starter": "No",
+      "answer": "No one noticed us — or so it seemed.",
+      "answerZh": "沒有人留意到我們，至少看來如此。",
+      "highlight": "No one noticed us — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q18",
+      "number": 18,
+      "prompt": "From here, the houses looked deserted.",
+      "promptZh": "從這裏望去，那些房子似乎空無一人。",
+      "starter": "From",
+      "answer": "From here, the houses were deserted — or so it seemed.",
+      "answerZh": "從這裏望去，那些房子空無一人，至少看來如此。",
+      "highlight": "From here, the houses were deserted — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q19",
+      "number": 19,
+      "prompt": "Their team seemed to be losing.",
+      "promptZh": "他們的球隊似乎落後了。",
+      "starter": "Their",
+      "answer": "Their team was losing — or so it seemed.",
+      "answerZh": "他們的球隊當時落後，至少看來如此。",
+      "highlight": "Their team was losing — or so it seemed.",
+      "acceptedAnswers": [
+        "Their team were losing — or so it seemed."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q20",
+      "number": 20,
+      "prompt": "All the lights appeared to have gone out.",
+      "promptZh": "所有燈似乎都已熄滅。",
+      "starter": "All",
+      "answer": "All the lights had gone out — or so it seemed.",
+      "answerZh": "所有燈都熄滅了，至少看來如此。",
+      "highlight": "All the lights had gone out — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q21",
+      "number": 21,
+      "prompt": "On the surface, the wet market was back to normal.",
+      "promptZh": "表面看來，街市已恢復正常。",
+      "starter": "The",
+      "answer": "The wet market was back to normal — or so it seemed.",
+      "answerZh": "街市已恢復正常，至少表面看來如此。",
+      "highlight": "The wet market was back to normal — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q22",
+      "number": 22,
+      "prompt": "The door lock seemed to have been changed.",
+      "promptZh": "門鎖似乎已換過。",
+      "starter": "The",
+      "answer": "The door lock had been changed — or so it seemed.",
+      "answerZh": "門鎖已換過，至少看來如此。",
+      "highlight": "The door lock had been changed — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q23",
+      "number": 23,
+      "prompt": "It looked as though someone was still inside.",
+      "promptZh": "看來仍有人在裏面。",
+      "starter": "Someone",
+      "answer": "Someone was still inside — or so it seemed.",
+      "answerZh": "仍有人在裏面，至少看來如此。",
+      "highlight": "Someone was still inside — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q24",
+      "number": 24,
+      "prompt": "What had the boy apparently hurt? His knee.",
+      "promptZh": "男孩看來弄傷了哪個部位？膝蓋。",
+      "starter": "The",
+      "answer": "The boy had hurt his knee — or so it seemed.",
+      "answerZh": "男孩弄傷了膝蓋，至少看來如此。",
+      "highlight": "The boy had hurt his knee — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss477-q25",
+      "number": 25,
+      "prompt": "Two birds seemed to be fighting over food.",
+      "promptZh": "兩隻鳥似乎在爭食。",
+      "starter": "Two",
+      "answer": "Two birds were fighting over food — or so it seemed.",
+      "answerZh": "兩隻鳥在爭食，至少看來如此。",
+      "highlight": "Two birds were fighting over food — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q26",
+      "number": 26,
+      "prompt": "In the morning light, the water in the pool looked clear.",
+      "promptZh": "晨光下，池水看來清澈。",
+      "starter": "In",
+      "answer": "In the morning light, the water in the pool was clear — or so it seemed.",
+      "answerZh": "晨光下，池水清澈，至少看來如此。",
+      "highlight": "In the morning light, the water in the pool was clear — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q27",
+      "number": 27,
+      "prompt": "It appeared that our guide knew the way.",
+      "promptZh": "領隊似乎認得路。",
+      "starter": "Our",
+      "answer": "Our guide knew the way — or so it seemed.",
+      "answerZh": "領隊認得路，至少看來如此。",
+      "highlight": "Our guide knew the way — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q28",
+      "number": 28,
+      "prompt": "The noise appeared to have stopped for good.",
+      "promptZh": "那聲響似乎已徹底消失。",
+      "starter": "The",
+      "answer": "The noise had stopped for good — or so it seemed.",
+      "answerZh": "那聲響已徹底消失，至少當時聽來如此。",
+      "highlight": "The noise had stopped for good — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q29",
+      "number": 29,
+      "prompt": "Neither swimmer seemed to be in trouble.",
+      "promptZh": "兩名泳手看來都沒有遇險。",
+      "starter": "Neither",
+      "answer": "Neither swimmer was in trouble — or so it seemed.",
+      "answerZh": "兩名泳手都沒有遇險，至少看來如此。",
+      "highlight": "Neither swimmer was in trouble — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q30",
+      "number": 30,
+      "prompt": "By noon, it seemed that the queue had disappeared.",
+      "promptZh": "到了中午，人龍似乎已消失。",
+      "starter": "By",
+      "answer": "By noon, the queue had disappeared — or so it seemed.",
+      "answerZh": "到了中午，人龍已消失，至少看來如此。",
+      "highlight": "By noon, the queue had disappeared — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q31",
+      "number": 31,
+      "prompt": "Our bags appeared to have been left behind.",
+      "promptZh": "我們的行李似乎被遺下了。",
+      "starter": "Our",
+      "answer": "Our bags had been left behind — or so it seemed.",
+      "answerZh": "我們的行李被遺下了，至少看來如此。",
+      "highlight": "Our bags had been left behind — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q32",
+      "number": 32,
+      "prompt": "From the ridge, the path appeared to end at a cliff.",
+      "promptZh": "從山脊望去，小徑似乎在懸崖邊到了盡頭。",
+      "starter": "From",
+      "answer": "From the ridge, the path ended at a cliff — or so it seemed.",
+      "answerZh": "從山脊望去，小徑在懸崖邊到了盡頭，至少看來如此。",
+      "highlight": "From the ridge, the path ended at a cliff — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q33",
+      "number": 33,
+      "prompt": "It looked as if everyone was waiting for a signal.",
+      "promptZh": "大家看來都在等候訊號。",
+      "starter": "Everyone",
+      "answer": "Everyone was waiting for a signal — or so it seemed.",
+      "answerZh": "大家都在等候訊號，至少看來如此。",
+      "highlight": "Everyone was waiting for a signal — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q34",
+      "number": 34,
+      "prompt": "There seemed to be no other way out.",
+      "promptZh": "似乎沒有別的出路。",
+      "starter": "There",
+      "answer": "There was no other way out — or so it seemed.",
+      "answerZh": "沒有別的出路，至少看來如此。",
+      "highlight": "There was no other way out — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q35",
+      "number": 35,
+      "prompt": "Where did the ferry appear to be heading? For Lamma.",
+      "promptZh": "渡輪看來正駛往哪裏？南丫島。",
+      "starter": "The",
+      "answer": "The ferry was heading for Lamma — or so it seemed.",
+      "answerZh": "渡輪正駛往南丫島，至少看來如此。",
+      "highlight": "The ferry was heading for Lamma — or so it seemed.",
+      "acceptedAnswers": [
+        "The ferry was heading for Lamma Island — or so it seemed."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q36",
+      "number": 36,
+      "prompt": "When the film began, every seat appeared to be taken.",
+      "promptZh": "電影開始時，看來全場滿座。",
+      "starter": "When",
+      "answer": "When the film began, every seat was taken — or so it seemed.",
+      "answerZh": "電影開始時，全場滿座，至少看來如此。",
+      "highlight": "When the film began, every seat was taken — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q37",
+      "number": 37,
+      "prompt": "To all appearances, the new pair worked well together.",
+      "promptZh": "表面看來，這對新拍檔合作得很順利。",
+      "starter": "The",
+      "answer": "The new pair worked well together — or so it seemed.",
+      "answerZh": "新拍檔合作得很順利，至少表面看來如此。",
+      "highlight": "The new pair worked well together — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss477-q38",
+      "number": 38,
+      "prompt": "One of the tents seemed to have blown away.",
+      "promptZh": "其中一個帳篷似乎被風吹走了。",
+      "starter": "One",
+      "answer": "One of the tents had blown away — or so it seemed.",
+      "answerZh": "其中一個帳篷被風吹走了，至少看來如此。",
+      "highlight": "One of the tents had blown away — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q39",
+      "number": 39,
+      "prompt": "A little girl appeared to be looking for her parents.",
+      "promptZh": "一名小女孩似乎在尋找父母。",
+      "starter": "A",
+      "answer": "A little girl was looking for her parents — or so it seemed.",
+      "answerZh": "一名小女孩在尋找父母，至少看來如此。",
+      "highlight": "A little girl was looking for her parents — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q40",
+      "number": 40,
+      "prompt": "The painting appeared to have been cut from its frame.",
+      "promptZh": "看來有人把畫從畫框裏割了出來。",
+      "starter": "The",
+      "answer": "The painting had been cut from its frame — or so it seemed.",
+      "answerZh": "有人把畫從畫框裏割了出來，至少看來如此。",
+      "highlight": "The painting had been cut from its frame — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q41",
+      "number": 41,
+      "prompt": "By the time we arrived, it looked as though the fire was out.",
+      "promptZh": "我們到達時，火看來已熄滅。",
+      "starter": "By",
+      "answer": "By the time we arrived, the fire was out — or so it seemed.",
+      "answerZh": "我們到達時，火已熄滅，至少看來如此。",
+      "highlight": "By the time we arrived, the fire was out — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q42",
+      "number": 42,
+      "prompt": "From the opposite bank, the tower seemed to lean towards the river.",
+      "promptZh": "從對岸望去，塔似乎向河面傾斜。",
+      "starter": "From",
+      "answer": "From the opposite bank, the tower leaned towards the river — or so it seemed.",
+      "answerZh": "從對岸望去，塔向河面傾斜，至少看來如此。",
+      "highlight": "From the opposite bank, the tower leaned towards the river — or so it seemed.",
+      "acceptedAnswers": [
+        "From the opposite bank, the tower leant towards the river — or so it seemed."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q43",
+      "number": 43,
+      "prompt": "None of the children appeared to have noticed the mistake.",
+      "promptZh": "孩子們似乎都沒有留意到錯處。",
+      "starter": "None",
+      "answer": "None of the children had noticed the mistake — or so it seemed.",
+      "answerZh": "沒有一個孩子留意到錯處，至少看來如此。",
+      "highlight": "None of the children had noticed the mistake — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q44",
+      "number": 44,
+      "prompt": "Which exhibit did the visitors seem to have gathered around? The oldest one.",
+      "promptZh": "參觀者似乎聚集在哪件展品旁？最古老的一件。",
+      "starter": "The",
+      "answer": "The visitors had gathered around the oldest exhibit — or so it seemed.",
+      "answerZh": "參觀者聚集在最古老的展品旁，至少看來如此。",
+      "highlight": "The visitors had gathered around the oldest exhibit — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q45",
+      "number": 45,
+      "prompt": "It seemed that the sound was coming from behind the curtain.",
+      "promptZh": "聲音似乎從布幕後傳來。",
+      "starter": "The",
+      "answer": "The sound was coming from behind the curtain — or so it seemed.",
+      "answerZh": "聲音從布幕後傳來，至少當時聽來如此。",
+      "highlight": "The sound was coming from behind the curtain — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q46",
+      "number": 46,
+      "prompt": "All the windows on the ground floor seemed to have been covered.",
+      "promptZh": "地下的所有窗戶似乎都被遮蓋了。",
+      "starter": "All",
+      "answer": "All the windows on the ground floor had been covered — or so it seemed.",
+      "answerZh": "地下的所有窗戶都被遮蓋了，至少看來如此。",
+      "highlight": "All the windows on the ground floor had been covered — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q47",
+      "number": 47,
+      "prompt": "With a minute to go, our opponents appeared to have given up.",
+      "promptZh": "比賽剩下一分鐘時，對手似乎已經放棄。",
+      "starter": "With",
+      "answer": "With a minute to go, our opponents had given up — or so it seemed.",
+      "answerZh": "比賽剩下一分鐘時，對手已經放棄，至少看來如此。",
+      "highlight": "With a minute to go, our opponents had given up — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q48",
+      "number": 48,
+      "prompt": "From the back row, the dancers seemed to be moving as one.",
+      "promptZh": "從最後一排望去，舞蹈員的動作似乎整齊一致。",
+      "starter": "From",
+      "answer": "From the back row, the dancers were moving as one — or so it seemed.",
+      "answerZh": "從最後一排望去，舞蹈員的動作整齊一致，至少看來如此。",
+      "highlight": "From the back row, the dancers were moving as one — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q49",
+      "number": 49,
+      "prompt": "It looked as though someone had been living in the abandoned house.",
+      "promptZh": "看來一直有人住在那間荒廢的房子裏。",
+      "starter": "Someone",
+      "answer": "Someone had been living in the abandoned house — or so it seemed.",
+      "answerZh": "一直有人住在那間荒廢的房子裏，至少看來如此。",
+      "highlight": "Someone had been living in the abandoned house — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss477-q50",
+      "number": 50,
+      "prompt": "After the storm, it appeared that not a single tree was left standing.",
+      "promptZh": "風暴過後，看來沒有一棵樹仍然屹立。",
+      "starter": "After",
+      "answer": "After the storm, not a single tree was left standing — or so it seemed.",
+      "answerZh": "風暴過後，沒有一棵樹仍然屹立，至少看來如此。",
+      "highlight": "After the storm, not a single tree was left standing — or so it seemed.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Main clause — or so it seemed.",
+  "example": "Everything was under control — or so it seemed.",
+  "exampleZh": "一切都在掌握之中，至少表面看來如此。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss477.pdf",
+    "briefPage": 132,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "c857a1ee18d7aa0dffeff87ce185d6a72409cd049e2d62b55cc0839a1435f140",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss477.ef4ea0833c882b743c41cab67c60227e.bin",
+    "bytes": 2671488,
+    "sha256": "ef4ea0833c882b743c41cab67c60227ebdd108d2b2680862c3fa951b7a03c8b0",
+    "ranges": {
+      "ss477-example-01": [
+        0,
+        26688,
+        "5696612720cb4071ac50dc2cb49679a44c94b327fcf91456e52b10af76878d9e"
+      ],
+      "ss477-q01:prompt": [
+        26688,
+        18624,
+        "2f4cf632fdadaa2dd9bdbebbfe0b03e87c9752267c13d2523f4527be4a10c04b"
+      ],
+      "ss477-q01:answer": [
+        45312,
+        24192,
+        "a6de9fb458aee13a26cc025620940c70063a37db69ab8543a71b6926530040e1"
+      ],
+      "ss477-q02:prompt": [
+        69504,
+        19776,
+        "731e8e2d222d698911b045098a06156b2f2b4e4ba34da8df378d59d8ed4dc321"
+      ],
+      "ss477-q02:answer": [
+        89280,
+        21120,
+        "c57d5e97d17cffd09396c05077de925fe32e5304efab656c8297565b96bc84df"
+      ],
+      "ss477-q03:prompt": [
+        110400,
+        22080,
+        "e7b18e9351d73712782c535930a63cf5764549de74df020bc6816cc0869a745a"
+      ],
+      "ss477-q03:answer": [
+        132480,
+        24576,
+        "d27d0586bfd4c00d7401b5a3374dba4f85d75c0522f6d6720834f0617d1f9813"
+      ],
+      "ss477-q04:prompt": [
+        157056,
+        16512,
+        "3b7bc7f9c57af5f2d1b47166ed93fa8dcf3ac6a9977e9939862c1bd997c0c0db"
+      ],
+      "ss477-q04:answer": [
+        173568,
+        22080,
+        "864b8f8d01fffc6ebd5da6d546eb7465815dcf8f00cf3dcb86e6d43645a3b0fe"
+      ],
+      "ss477-q05:prompt": [
+        195648,
+        20544,
+        "c7d6da01a7bde0bfba69c75fb76a0d9e274828418415b364a2e87921d82159c6"
+      ],
+      "ss477-q05:answer": [
+        216192,
+        21696,
+        "83089e70deb58946346fde3ea47cc1370d6ca99ede2f97bc0e2b8b983f676262"
+      ],
+      "ss477-q06:prompt": [
+        237888,
+        22464,
+        "86c9db4f5ae00a0770bbbf417a8620a10ce4f13878ffa732ea342b3231cf44fc"
+      ],
+      "ss477-q06:answer": [
+        260352,
+        24576,
+        "ac49d1b196b38dcf39404ab84e5d755c1d771f8af2ae16498d8b27cdc12a7d79"
+      ],
+      "ss477-q07:prompt": [
+        284928,
+        19200,
+        "7d94db3b808a2a21635af64cc35fa02189dd06178d2d8fc1e6744aa9c03f20ba"
+      ],
+      "ss477-q07:answer": [
+        304128,
+        23232,
+        "e4fe1cb6fd804a65e46f54bc9b03faa91851bda1aa9f9867431951730d8d7571"
+      ],
+      "ss477-q08:prompt": [
+        327360,
+        20736,
+        "b9ecff81da06d01097c8bf92f26b8d57f7d073b490ec8375c2042109f6c333e3"
+      ],
+      "ss477-q08:answer": [
+        348096,
+        22656,
+        "2364b4c2e66ff7179dcd16c0a28e9cef192f1ef15f64a4d342243a8c4a922f38"
+      ],
+      "ss477-q09:prompt": [
+        370752,
+        17856,
+        "5257e92503c66147bc0c9d5813d8070b5d0a32e5786dce034e66ba7a13d5b757"
+      ],
+      "ss477-q09:answer": [
+        388608,
+        24000,
+        "9c64e3907c3425f74266c60869825da1a6aa2a97e94b74142219e69d3e3b1eb0"
+      ],
+      "ss477-q10:prompt": [
+        412608,
+        23616,
+        "389e671162b1a04c2ddda5b91eea55ef1844a8d1e8977794e1cb6a1815877a29"
+      ],
+      "ss477-q10:answer": [
+        436224,
+        23232,
+        "840de152df4da7072f6494673de792eb779da29847bb989663947733c2a12447"
+      ],
+      "ss477-q11:prompt": [
+        459456,
+        20160,
+        "484af30eb2f0874b407d1d234db549b43c03ff1df2bfced61c11e105542911ad"
+      ],
+      "ss477-q11:answer": [
+        479616,
+        23616,
+        "34ab3b54afd2bdbfd4b022b00eee9e4d6d9e9a52f63e8e806a1ce4ea3332aa4a"
+      ],
+      "ss477-q12:prompt": [
+        503232,
+        21120,
+        "b2831dd0fbd69ed7850e749a6b884020c55e7bad197ab7dc10bc29ba4c86f8fc"
+      ],
+      "ss477-q12:answer": [
+        524352,
+        25152,
+        "d026d49c994db3c1027800d7005cfa22b395463b36e8802e3d5fab93b741c89a"
+      ],
+      "ss477-q13:prompt": [
+        549504,
+        25536,
+        "1907ca4ec4828071ff05218c6927cea42e67fa200141a3c5ed4a8afcc06ae7c7"
+      ],
+      "ss477-q13:answer": [
+        575040,
+        23232,
+        "96817cab57134b9d8cd3bd57479c6e1b22d0fee7248b98e4702bc6b7cb810c01"
+      ],
+      "ss477-q14:prompt": [
+        598272,
+        20352,
+        "2999f317ea64596a79499ba85bc3a8cb8173934d82baaa5fabf6839f8ee9697e"
+      ],
+      "ss477-q14:answer": [
+        618624,
+        24000,
+        "06a13c943d7a8294a0957f0fbd0c81beb1082d2eba25721eddbbf480c0346c92"
+      ],
+      "ss477-q15:prompt": [
+        642624,
+        25152,
+        "971438ace59f7b87bf54110e6cc3d8dc9ff8e1f27d6317529c88a5d3b155743f"
+      ],
+      "ss477-q15:answer": [
+        667776,
+        25536,
+        "7a2cb7c8e7abd5c3df45eb459ed1f6fe1a49e607daf4574a786f6aeab98a8d39"
+      ],
+      "ss477-q16:prompt": [
+        693312,
+        20544,
+        "435d0589054c037b2479178ea32b8abf20054582aa27911e6a997a5877c160ef"
+      ],
+      "ss477-q16:answer": [
+        713856,
+        25536,
+        "ce0d2b79bce068c0f532d16f3cb179e9d9df0901e082672aae610d74b5483c2c"
+      ],
+      "ss477-q17:prompt": [
+        739392,
+        22464,
+        "6731dffb4d3c4772984fccb44080a4926029d6bac0de6c9c02403d24618c7bdc"
+      ],
+      "ss477-q17:answer": [
+        761856,
+        24192,
+        "dfb3bdb88b074171077b80f105ffbaca7597a19c4217b7ff580085bb25d29ffa"
+      ],
+      "ss477-q18:prompt": [
+        786048,
+        24000,
+        "aa07517ced42e57fa679c0c97324265807595eca4b586d73aafafc572a1a2185"
+      ],
+      "ss477-q18:answer": [
+        810048,
+        30912,
+        "fbb30eebaa53dcb9c53f2a7377d3b6afe9b2103cf9b6c208648daed842962c12"
+      ],
+      "ss477-q19:prompt": [
+        840960,
+        19776,
+        "a0ec4804b4ff22887c09aa6174b47bac5b176d2a3c03de6f3634d5d44e029917"
+      ],
+      "ss477-q19:answer": [
+        860736,
+        23808,
+        "e7486db86c23f40a7ab1afa03e69263a5ee04b21ee99f843381e46d31bf9a959"
+      ],
+      "ss477-q20:prompt": [
+        884544,
+        22272,
+        "98a04e06ee892b6333e24cf4047972b1e02724664c59f06943318f282983b338"
+      ],
+      "ss477-q20:answer": [
+        906816,
+        25344,
+        "771ddf2c1a47f0e800c305fb0f04cd7fe98b4cf5b6dda2d370c5665df77d3a39"
+      ],
+      "ss477-q21:prompt": [
+        932160,
+        27840,
+        "125867bbe49038a86855734fc8350c048d36204f8e5e17859e18e31ae4dc728b"
+      ],
+      "ss477-q21:answer": [
+        960000,
+        29184,
+        "2ac1e762684b5cf4d6135badc70363b44a13064d4fcce316524be553723dc46b"
+      ],
+      "ss477-q22:prompt": [
+        989184,
+        22656,
+        "29f591e9a7a5247e408e84b5bc768282bf376d2d8ba0ead7618680436ebed69e"
+      ],
+      "ss477-q22:answer": [
+        1011840,
+        27072,
+        "c924e49814b3967914179e29d9b1a153ec33e27198e137bd41be917c63b215db"
+      ],
+      "ss477-q23:prompt": [
+        1038912,
+        24768,
+        "4ff55cbe5e480d6b190e1843d7a3aa4bb3644217fec70cd09e31af113e00a074"
+      ],
+      "ss477-q23:answer": [
+        1063680,
+        25344,
+        "cbddf4f029caef382b930a556849c4ba6494eb6ce7be51dd98aeefad42612d40"
+      ],
+      "ss477-q24:prompt": [
+        1089024,
+        26496,
+        "60f99cb63bd2bb4e59b4082a8d3575bfad62b0d9f61ea048f3bee269041f0602"
+      ],
+      "ss477-q24:answer": [
+        1115520,
+        25152,
+        "be75a7349102684db1cb6fdef67e2d3ed3305c8aa1155bcd4929354bc2c22cf6"
+      ],
+      "ss477-q25:prompt": [
+        1140672,
+        24576,
+        "4c6819abd12a2a1045e5c79113543992454b17f06972d05d93067af85315547c"
+      ],
+      "ss477-q25:answer": [
+        1165248,
+        29184,
+        "e8582c0a5688de27c0b43fef9bf83171db48a6aff74eb57d93a01b95c0b4871e"
+      ],
+      "ss477-q26:prompt": [
+        1194432,
+        28800,
+        "3a10ec23a56ca7af9be057e766442b3e900a820eff2cacf8c84ea54cf8e872e9"
+      ],
+      "ss477-q26:answer": [
+        1223232,
+        35712,
+        "0cdbdc9baa0629c600821327213ccbd4acae1d055535b02426e7b62755b743d4"
+      ],
+      "ss477-q27:prompt": [
+        1258944,
+        21888,
+        "bbb45e2c2ecb6ddaaebf4c642fc7e30602c9b4b26e671444a531cababace438d"
+      ],
+      "ss477-q27:answer": [
+        1280832,
+        23040,
+        "530b5e7e75f8fdc7a40b25d11af84b3209f2c8afccb63d126e3f144da09d671c"
+      ],
+      "ss477-q28:prompt": [
+        1303872,
+        22080,
+        "df09fb49473eb1612e13f8691613f18cdeaa43cc0411bad49ef764749886f596"
+      ],
+      "ss477-q28:answer": [
+        1325952,
+        25536,
+        "7c3f249c567e3e3b86de8e392feadd7d09d1f29f966e2004dcd70b4f239c157a"
+      ],
+      "ss477-q29:prompt": [
+        1351488,
+        22656,
+        "4f178f0c12279a0d61399c67a2cff94429efc0662dae7c5cd90db1fd7ec25276"
+      ],
+      "ss477-q29:answer": [
+        1374144,
+        27072,
+        "97bb2648843e9ee029934e6d8417644d248c4c83ae0d38ea5d36090de58692f6"
+      ],
+      "ss477-q30:prompt": [
+        1401216,
+        26688,
+        "a79ae93e08c70345c5b212a3bc9231cf1a3bcda56fae5358ced9e0937dafd607"
+      ],
+      "ss477-q30:answer": [
+        1427904,
+        28224,
+        "3144540d40a9ef3f4a68c4bc2b1fd0ef31109b23e8894bdbeb60d330316b7e2d"
+      ],
+      "ss477-q31:prompt": [
+        1456128,
+        24960,
+        "89e6d26a13363df0d3397ee6eca8243399969e1b0c00f2a29f2bd81d1209be74"
+      ],
+      "ss477-q31:answer": [
+        1481088,
+        27840,
+        "2abfb43c398be791d1131e62d3758ae6ea2af313c35b8ee13207efa19394e542"
+      ],
+      "ss477-q32:prompt": [
+        1508928,
+        27072,
+        "0a17c364975bcc2d04b466dde624b6b36a0f7c45f763da0be544ae815c64bc1e"
+      ],
+      "ss477-q32:answer": [
+        1536000,
+        30912,
+        "3a29f44347990fd657722a3eaa2f57203ec73df934cf648aa24c81039f7f8237"
+      ],
+      "ss477-q33:prompt": [
+        1566912,
+        27456,
+        "521a50f89a2e544bde44816c91c6d226b541924e2590551079f08000776b9480"
+      ],
+      "ss477-q33:answer": [
+        1594368,
+        29568,
+        "3d5a1fa73c634a045738e75b763f6fa12fa9cd996b7926a827a6e93f062e4119"
+      ],
+      "ss477-q34:prompt": [
+        1623936,
+        21888,
+        "851dc747ae97d50428fa02caafbdbd921c7574e82fe431c82d3091b3609ba73c"
+      ],
+      "ss477-q34:answer": [
+        1645824,
+        25728,
+        "d2f6218adce3957f1fadb65c902a109bb241c1beb1fb6c4c233dbc7732a6afb1"
+      ],
+      "ss477-q35:prompt": [
+        1671552,
+        27840,
+        "f19731919d9c8b3aa83457a5c964d0e18320167f9232027c7ad99eafdebddf93"
+      ],
+      "ss477-q35:answer": [
+        1699392,
+        27264,
+        "07205a900051bbeaad53c9755c9c609ad5c0fcea4f6f0a1b29792757d8777e28"
+      ],
+      "ss477-q36:prompt": [
+        1726656,
+        29376,
+        "4b7cb7a236d14e2158f27bea287a08d36dcbd8c2bdd6e76d9b86844a3b495604"
+      ],
+      "ss477-q36:answer": [
+        1756032,
+        33408,
+        "dad07a7685e993be2d0e2e69be6d7ae61aafcd8d8ad78cbeb33e99237b9fe931"
+      ],
+      "ss477-q37:prompt": [
+        1789440,
+        28800,
+        "4e278c9ce93b94340160f067ae891e27532d6a2655abb4a0bd5f1e0382f8e646"
+      ],
+      "ss477-q37:answer": [
+        1818240,
+        27648,
+        "e034c797400e9be76c75632226e890b060ce642e9372754aa8f323658e051438"
+      ],
+      "ss477-q38:prompt": [
+        1845888,
+        22848,
+        "4437fb1ce7b8198a81470c46bb7ce6a8a7b769cfd51ea42784c4ddb47c0edb19"
+      ],
+      "ss477-q38:answer": [
+        1868736,
+        27072,
+        "f79ac4ab2b07d638f640d9021a989f3b45e8a7c566cc66c5a73e0fac0b668a07"
+      ],
+      "ss477-q39:prompt": [
+        1895808,
+        26496,
+        "c92a9e528d45445a02d35c91477002100d9c75f8e4aff680b039c29f65a381aa"
+      ],
+      "ss477-q39:answer": [
+        1922304,
+        30528,
+        "a56f0e7276e003ea56ce3042a11978fc19a970f436329d976cfd1a4d5f642b58"
+      ],
+      "ss477-q40:prompt": [
+        1952832,
+        26496,
+        "44d51b5bb8980710d4bc1c36e87630ad54a1c3084cbe8e00c04f270dfdbfb198"
+      ],
+      "ss477-q40:answer": [
+        1979328,
+        31104,
+        "c7c65e4f7b47bab2a8c671104c2389980c2b37a3698b6a3dc66d29c1648cecd1"
+      ],
+      "ss477-q41:prompt": [
+        2010432,
+        31104,
+        "d1c9886676fe7f7ab1dbb02a128afc295f1584dd3feccf9b856d5914997d99e9"
+      ],
+      "ss477-q41:answer": [
+        2041536,
+        31296,
+        "02a4e16dced3aa38977d9c074d184f408fb53a1c27bd5d10534b63fe922cb5fe"
+      ],
+      "ss477-q42:prompt": [
+        2072832,
+        32640,
+        "83d3488302fa7560afb9df08a1ca5f2e6c0dfeca957b2a18b22163fe441289dd"
+      ],
+      "ss477-q42:answer": [
+        2105472,
+        37248,
+        "9a336dfccfb452372f595ea0470c8f6433e7c98ea9d47885ea650a74a92fb1b5"
+      ],
+      "ss477-q43:prompt": [
+        2142720,
+        28992,
+        "dde450c4cd6b34d7339828b8e7a32ed257bbd6c4654fdcd9c457f02da34b5f79"
+      ],
+      "ss477-q43:answer": [
+        2171712,
+        33408,
+        "60e1f615a433ebdb91340532e82c0815b362ded5bbeeef968f6813675d1cd479"
+      ],
+      "ss477-q44:prompt": [
+        2205120,
+        37632,
+        "022203eb66ed0d504761cc8c0c13f61771c591109275aea092849b708045e97d"
+      ],
+      "ss477-q44:answer": [
+        2242752,
+        37440,
+        "1b091f7e8a4a0643b23c712878573f670aad57c90166f684da62ab775c438b79"
+      ],
+      "ss477-q45:prompt": [
+        2280192,
+        29760,
+        "3f5d07d8643517803c37d36403e0e3a11b5cc6395aa7bed570e1adc9d41657a7"
+      ],
+      "ss477-q45:answer": [
+        2309952,
+        32640,
+        "c2d264c1a5f9383b45df471940398c457fc5b80f50c5196610d54e6bfffb0cab"
+      ],
+      "ss477-q46:prompt": [
+        2342592,
+        30144,
+        "a27e097ef36d5f98b452ddc1b668b434659dd16bb0dcb2392bd732358c8b33ce"
+      ],
+      "ss477-q46:answer": [
+        2372736,
+        35136,
+        "383bd68b75d2b3a53d1e4269c10feb877ea437aca19db464f5ee7fe0fac3f9e1"
+      ],
+      "ss477-q47:prompt": [
+        2407872,
+        30336,
+        "9fac7b30002fefd4adc5d6bf6366761bc21a255e549fec5a2374912d7ca4a164"
+      ],
+      "ss477-q47:answer": [
+        2438208,
+        33216,
+        "54c7346a1cc2631e5309bd961e62225eeb442f301cf5967e5003c9af3d8ceaa3"
+      ],
+      "ss477-q48:prompt": [
+        2471424,
+        29568,
+        "4ebee306d406fe95e35de0178dd618125b078c1c233b0bbcd4ae947d7a72d8f0"
+      ],
+      "ss477-q48:answer": [
+        2500992,
+        33600,
+        "d32f021b1e9b697ca4bd3d7d17a508d7cf3cbb2dcf66067411b24a572acd9c48"
+      ],
+      "ss477-q49:prompt": [
+        2534592,
+        31104,
+        "37e467cbd0a969b5204e34af9b4548dc6c16351bb728e49ecae3afd1c3cb47ba"
+      ],
+      "ss477-q49:answer": [
+        2565696,
+        33024,
+        "ac4e9efc5352086e7c48bf4f5c356d7575ccb766a60ae6bccd6d09698c317399"
+      ],
+      "ss477-q50:prompt": [
+        2598720,
+        35328,
+        "1f36fce6268f347681c9cdc7c771cef5578f8154d7f9a3aa5f5043259c91ff65"
+      ],
+      "ss477-q50:answer": [
+        2634048,
+        37440,
+        "72fea4abfc24b0a35abb00c293912e1b39266af7a02884e1d22d6082091dc03e"
+      ]
+    }
+  }
+}

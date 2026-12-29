@@ -1,0 +1,1776 @@
+{
+  "id": "ss452",
+  "order": 452,
+  "slug": "make-for-result",
+  "title": "「X makes for Y」說明某個因素有助帶來的結果",
+  "titleZh": "「X makes for Y」說明某個因素有助帶來的結果",
+  "titleEn": "Linking a factor to a result with “X makes for Y”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss452-formula-01",
+      "formula": "Subject + make / makes / made for + noun phrase.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss452-example-01",
+      "en": "Clear expectations make for smoother teamwork.",
+      "zh": "大家清楚彼此的期望，有助團隊合作得更順利。",
+      "highlight": "make for smoother teamwork"
+    },
+    {
+      "id": "ss452-example-02",
+      "en": "The damp weather made for a miserable afternoon.",
+      "zh": "天氣潮濕，令那個下午過得很不愉快。",
+      "highlight": "made for a miserable afternoon"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss452-benefit-01",
+      "zh": "形容團隊合作順利時，還可以把「Clear expectations」放在句首，指出甚麼有助帶來這個結果。這樣寫便能向別人說明值得採用的做法。",
+      "en": "When describing good teamwork, you can begin with “Clear expectations” to identify something that helps it go well. This lets you point out a practice worth adopting.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss452-benefit-02",
+      "zh": "把「help to create a relaxed atmosphere」改為「make for a relaxed atmosphere」，可以用較少的字保留氣氛這個重點。",
+      "en": "“Make for a relaxed atmosphere” is shorter than “help to create a relaxed atmosphere” and keeps the focus on the atmosphere.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss452-benefit-03",
+      "zh": "寫遊記時，除了交代天氣，還可以像第二個例句那樣說明天氣對旅程的影響。讀者從 miserable 一字便知道你當時的感受。",
+      "en": "In a travel account you can describe how the weather affected your day, as in the second example. “Miserable” tells readers how the afternoon felt.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss452-rule-01",
+      "zh": "本課的 make for 表示有助促成某種結果，結果可以是好事或壞事。主語可以是其中一個因素，句子並沒有說這是唯一的原因。",
+      "en": "Here “make for” means to help bring about a result, good or bad. The subject can be one factor among several.",
+      "examples": [
+        "Good lighting makes for easier reading.",
+        "Loose stones make for a difficult climb."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss452-rule-02",
+      "zh": "動詞要配合主語。一般現在式中，第三人稱單數主語和不可數名詞主語用 makes，複數主語用 make。不要看 for 後的名詞來決定動詞形式。",
+      "en": "Match the verb to the subject. Use “makes” with a third-person singular subject, including an uncountable noun, and “make” with a plural subject in the present simple. The noun after “for” does not control the verb.",
+      "examples": [
+        "A soft seat makes for a pleasant ride.",
+        "Regular stops make for a longer journey."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss452-rule-03",
+      "zh": "若主語是表示一項活動的動名詞詞組，通常視作單數。若原句描述已經發生的事，則用 made for。",
+      "en": "An “-ing” phrase naming a single activity normally takes a singular verb. For a result in the past, use “made for”.",
+      "examples": [
+        "Working together makes for quicker progress.",
+        "The delays made for a late start."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss452-rule-04",
+      "zh": "在 for 後寫出結果，用名詞或名詞詞組。若原句用「make + 名詞 + 形容詞」，可把形容詞移到名詞前。保留比較級和需要的冠詞。",
+      "en": "Use a noun or noun phrase after “for” for the result. With “make + noun + adjective”, move the adjective before the noun where appropriate. Keep any comparative form and necessary article.",
+      "examples": [
+        "These signs make parking easier.",
+        "These signs make for easier parking."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss452-rule-05",
+      "zh": "原句若先寫結果，再用「thanks to」等字眼指出原因，改寫時把原因移到句首作主語。遇到一問一答，要分清楚哪一部分是因素，哪一部分是結果。",
+      "en": "If the result comes before a cause introduced by “thanks to”, start the rewrite with the cause. In a question and reply, separate the factor from the result.",
+      "examples": [
+        "What helped create a good team spirit? Shared goals did.",
+        "Shared goals made for a good team spirit."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss452-rule-06",
+      "zh": "保留原來的 can、may 或 would，後接原形 make。否定式用「does not make for」、「do not make for」或「did not make for」，不要同時在 make 加 s 或改成過去式。",
+      "en": "Keep “can”, “may” or “would” and follow it with “make”. Use “does not make for”, “do not make for” or “did not make for” for a negative statement. Leave the main verb in the base form.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss452-rule-07",
+      "zh": "若原句說某件事是促成結果的因素之一，可以用 make for 連接兩者。若結果原本用形容詞交代，例如「The visit was pleasant」，就把它寫成名詞詞組「a pleasant visit」。",
+      "en": "When the source gives one factor behind a result, link the two with “make for”. Turn a description such as “The visit was pleasant” into the noun phrase “a pleasant visit”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss452-rule-08",
+      "zh": "若 for 後是目的地，make for 也可解作「前往」。本課 for 後寫結果。另一個常見說法「lend itself to」則表示某事物適合某種用途。",
+      "en": "With a place after “for”, the expression can mean “head towards”. Here “for” introduces a result. “Lend itself to” describes suitability for a use.",
+      "examples": [
+        "The walkers made for the village."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「make for」把每題改寫成一句，先寫因素，再寫結果。按主語和時間選擇正確的動詞形式，保留比較級、情態動詞和否定意思。",
+      "保留原有的名詞和形容詞。若原句以形容詞作賓語補足語，請把它移到名詞前。遇到一問一答，請合併成一句，保留交代時間或地點的句首資料。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence with “make for”. Give the factor first and the result second. Match the verb to the subject and time. Keep comparatives, modal verbs and negatives.",
+      "Keep the given nouns and adjectives. Move an adjective describing an object to the front of that noun. Combine a question and reply. Retain introductory information about time or place.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss452-q01",
+      "number": 1,
+      "prompt": "Music helps create a pleasant evening.",
+      "promptZh": "音樂有助令人度過一個愉快的晚上。",
+      "starter": "Music",
+      "answer": "Music makes for a pleasant evening.",
+      "answerZh": "音樂有助令人度過一個愉快的晚上。",
+      "highlight": "makes for a pleasant evening",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q02",
+      "number": 2,
+      "prompt": "Fresh air contributes to better sleep.",
+      "promptZh": "清新的空氣有助改善睡眠。",
+      "starter": "Fresh",
+      "answer": "Fresh air makes for better sleep.",
+      "answerZh": "清新的空氣有助改善睡眠。",
+      "highlight": "makes for better sleep",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q03",
+      "number": 3,
+      "prompt": "Practice makes reading easier.",
+      "promptZh": "練習令閱讀更輕鬆。",
+      "starter": "Practice",
+      "answer": "Practice makes for easier reading.",
+      "answerZh": "多練習，閱讀便較輕鬆。",
+      "highlight": "makes for easier reading",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q04",
+      "number": 4,
+      "prompt": "Rain leads to slow traffic.",
+      "promptZh": "下雨會令車流緩慢。",
+      "starter": "Rain",
+      "answer": "Rain makes for slow traffic.",
+      "answerZh": "下雨會令車流緩慢。",
+      "highlight": "makes for slow traffic",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q05",
+      "number": 5,
+      "prompt": "Shade helps create a cooler garden.",
+      "promptZh": "樹蔭有助令花園更清涼。",
+      "starter": "Shade",
+      "answer": "Shade makes for a cooler garden.",
+      "answerZh": "有樹蔭會令花園更清涼。",
+      "highlight": "makes for a cooler garden",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q06",
+      "number": 6,
+      "prompt": "Good food contributes to a happy holiday.",
+      "promptZh": "美食有助令人度過愉快的假期。",
+      "starter": "Good",
+      "answer": "Good food makes for a happy holiday.",
+      "answerZh": "美食有助令人度過愉快的假期。",
+      "highlight": "makes for a happy holiday",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q07",
+      "number": 7,
+      "prompt": "A map makes travel easier.",
+      "promptZh": "地圖令出行更方便。",
+      "starter": "A",
+      "answer": "A map makes for easier travel.",
+      "answerZh": "有地圖，出行便更方便。",
+      "highlight": "makes for easier travel",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q08",
+      "number": 8,
+      "prompt": "Soft lights help create a cosy room.",
+      "promptZh": "柔和的燈光有助營造舒適的房間。",
+      "starter": "Soft",
+      "answer": "Soft lights make for a cosy room.",
+      "answerZh": "柔和的燈光令房間更舒適。",
+      "highlight": "make for a cosy room",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q09",
+      "number": 9,
+      "prompt": "Staff shortages lead to a longer wait.",
+      "promptZh": "人手不足會令等候時間更長。",
+      "starter": "Staff",
+      "answer": "Staff shortages make for a longer wait.",
+      "answerZh": "人手不足會令等候時間更長。",
+      "highlight": "make for a longer wait",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q10",
+      "number": 10,
+      "prompt": "Good shoes contribute to a comfortable walk.",
+      "promptZh": "穿上好鞋，走起來便舒適。",
+      "starter": "Good",
+      "answer": "Good shoes make for a comfortable walk.",
+      "answerZh": "穿上好鞋，走起來便舒適。",
+      "highlight": "make for a comfortable walk",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q11",
+      "number": 11,
+      "prompt": "What helps create a relaxing bath? Warm water does.",
+      "promptZh": "甚麼有助令人洗澡時放鬆身心？是暖水。",
+      "starter": "Warm",
+      "answer": "Warm water makes for a relaxing bath.",
+      "answerZh": "暖水有助令人洗澡時放鬆身心。",
+      "highlight": "makes for a relaxing bath",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q12",
+      "number": 12,
+      "prompt": "Short sentences make writing clearer.",
+      "promptZh": "短句令文章更清楚。",
+      "starter": "Short",
+      "answer": "Short sentences make for clearer writing.",
+      "answerZh": "短句有助把文章寫得更清楚。",
+      "highlight": "make for clearer writing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss452-q13",
+      "number": 13,
+      "prompt": "The bright colours helped to produce a striking poster.",
+      "promptZh": "鮮艷的色彩令海報十分搶眼。",
+      "starter": "The",
+      "answer": "The bright colours made for a striking poster.",
+      "answerZh": "鮮艷的色彩令海報十分搶眼。",
+      "highlight": "made for a striking poster",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q14",
+      "number": 14,
+      "prompt": "Thick fog led to a difficult drive.",
+      "promptZh": "濃霧令這次駕駛十分困難。",
+      "starter": "Thick",
+      "answer": "Thick fog made for a difficult drive.",
+      "answerZh": "濃霧令這次駕駛十分困難。",
+      "highlight": "made for a difficult drive",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q15",
+      "number": 15,
+      "prompt": "A good plan can contribute to quicker results.",
+      "promptZh": "好的計劃有助更快取得成果。",
+      "starter": "A",
+      "answer": "A good plan can make for quicker results.",
+      "answerZh": "好的計劃有助更快取得成果。",
+      "highlight": "make for quicker results",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q16",
+      "number": 16,
+      "prompt": "The stay was pleasant thanks to the friendly staff.",
+      "promptZh": "多虧職員親切有禮，住宿體驗十分愉快。",
+      "starter": "The",
+      "answer": "The friendly staff made for a pleasant stay.",
+      "answerZh": "職員親切有禮，令住宿體驗十分愉快。",
+      "highlight": "made for a pleasant stay",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q17",
+      "number": 17,
+      "prompt": "Quiet music helps create a peaceful meal.",
+      "promptZh": "輕柔的音樂有助營造寧靜的用餐氣氛。",
+      "starter": "Quiet",
+      "answer": "Quiet music makes for a peaceful meal.",
+      "answerZh": "輕柔的音樂有助營造寧靜的用餐氣氛。",
+      "highlight": "makes for a peaceful meal",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q18",
+      "number": 18,
+      "prompt": "Wide paths make cycling safer.",
+      "promptZh": "寬闊的小徑令騎單車更安全。",
+      "starter": "Wide",
+      "answer": "Wide paths make for safer cycling.",
+      "answerZh": "小徑寬闊，騎單車便更安全。",
+      "highlight": "make for safer cycling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q19",
+      "number": 19,
+      "prompt": "What contributed to a slow race? The wind did.",
+      "promptZh": "這場比賽節奏緩慢，其中一個原因是甚麼？是風。",
+      "starter": "The",
+      "answer": "The wind made for a slow race.",
+      "answerZh": "風令這場比賽的節奏緩慢。",
+      "highlight": "made for a slow race",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q20",
+      "number": 20,
+      "prompt": "Small classes can help create a quieter classroom.",
+      "promptZh": "小班教學可以令課室更安靜。",
+      "starter": "Small",
+      "answer": "Small classes can make for a quieter classroom.",
+      "answerZh": "小班教學可以令課室更安靜。",
+      "highlight": "make for a quieter classroom",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q21",
+      "number": 21,
+      "prompt": "Regular breaks are one factor behind better concentration.",
+      "promptZh": "定時小休是令人更能集中精神的其中一個因素。",
+      "starter": "Regular",
+      "answer": "Regular breaks make for better concentration.",
+      "answerZh": "定時小休有助提高專注力。",
+      "highlight": "make for better concentration",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q22",
+      "number": 22,
+      "prompt": "A noisy street does not help create a peaceful night.",
+      "promptZh": "街道嘈吵，無助於營造寧靜的晚上。",
+      "starter": "A",
+      "answer": "A noisy street does not make for a peaceful night.",
+      "answerZh": "街道嘈吵，無助於營造寧靜的晚上。",
+      "highlight": "does not make for a peaceful night",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q23",
+      "number": 23,
+      "prompt": "A clear index makes searches quicker.",
+      "promptZh": "清晰的索引令搜尋更快捷。",
+      "starter": "A",
+      "answer": "A clear index makes for quicker searches.",
+      "answerZh": "索引清晰，有助加快搜尋。",
+      "highlight": "makes for quicker searches",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q24",
+      "number": 24,
+      "prompt": "The match was exciting thanks to the lively crowd.",
+      "promptZh": "多虧觀眾反應熱烈，比賽十分精彩。",
+      "starter": "The",
+      "answer": "The lively crowd made for an exciting match.",
+      "answerZh": "觀眾反應熱烈，令比賽十分精彩。",
+      "highlight": "made for an exciting match",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q25",
+      "number": 25,
+      "prompt": "What can help create a calmer morning? Having a routine can.",
+      "promptZh": "甚麼有助令人早上更從容？有固定的作息習慣。",
+      "starter": "Having",
+      "answer": "Having a routine can make for a calmer morning.",
+      "answerZh": "有固定的作息習慣，可以令人早上更從容。",
+      "highlight": "make for a calmer morning",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss452-q26",
+      "number": 26,
+      "prompt": "Fewer cars would contribute to cleaner air in town.",
+      "promptZh": "市區若有較少車輛，有助改善空氣質素。",
+      "starter": "Fewer",
+      "answer": "Fewer cars would make for cleaner air in town.",
+      "answerZh": "市區內車輛較少，空氣便會更清新。",
+      "highlight": "make for cleaner air in town",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q27",
+      "number": 27,
+      "prompt": "The confusing start was partly due to the lack of signs.",
+      "promptZh": "起初感到混亂，部分原因是欠缺指示牌。",
+      "starter": "The",
+      "answer": "The lack of signs made for a confusing start.",
+      "answerZh": "欠缺指示牌是起初令人感到混亂的原因之一。",
+      "highlight": "made for a confusing start",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q28",
+      "number": 28,
+      "prompt": "A sudden change of plan may lead to extra work.",
+      "promptZh": "計劃突然改變，可能會增加工作量。",
+      "starter": "A",
+      "answer": "A sudden change of plan may make for extra work.",
+      "answerZh": "計劃突然改變，可能會增加工作量。",
+      "highlight": "make for extra work",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q29",
+      "number": 29,
+      "prompt": "The two singers helped to produce an interesting contrast.",
+      "promptZh": "兩位歌手的表現有助形成有趣的對比。",
+      "starter": "The",
+      "answer": "The two singers made for an interesting contrast.",
+      "answerZh": "兩位歌手形成有趣的對比。",
+      "highlight": "made for an interesting contrast",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q30",
+      "number": 30,
+      "prompt": "Unclear instructions do not contribute to a good lesson.",
+      "promptZh": "指示含糊不清，無助於上好一堂課。",
+      "starter": "Unclear",
+      "answer": "Unclear instructions do not make for a good lesson.",
+      "answerZh": "指示含糊不清，無助於上好一堂課。",
+      "highlight": "do not make for a good lesson",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q31",
+      "number": 31,
+      "prompt": "Keeping tools in one place makes repairs easier.",
+      "promptZh": "把工具放在同一處令維修較容易。",
+      "starter": "Keeping",
+      "answer": "Keeping tools in one place makes for easier repairs.",
+      "answerZh": "工具集中放在一處，維修便較容易。",
+      "highlight": "makes for easier repairs",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q32",
+      "number": 32,
+      "prompt": "The difficult first night was partly due to the last-minute changes.",
+      "promptZh": "首晚演出困難重重，部分原因是最後一刻的改動。",
+      "starter": "The",
+      "answer": "The last-minute changes made for a difficult first night.",
+      "answerZh": "最後一刻的改動令首晚演出困難重重。",
+      "highlight": "made for a difficult first night",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q33",
+      "number": 33,
+      "prompt": "A smaller group can be one factor behind a more enjoyable tour.",
+      "promptZh": "旅行團人數較少，可以是令旅程更愉快的因素之一。",
+      "starter": "A",
+      "answer": "A smaller group can make for a more enjoyable tour.",
+      "answerZh": "人數較少的旅行團可以令旅程更愉快。",
+      "highlight": "make for a more enjoyable tour",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q34",
+      "number": 34,
+      "prompt": "What contributed to a very long journey? Stopping at every village did.",
+      "promptZh": "甚麼令旅程如此漫長？每到一條村就停一停。",
+      "starter": "Stopping",
+      "answer": "Stopping at every village made for a very long journey.",
+      "answerZh": "每到一條村就停一停，令這趟旅程十分漫長。",
+      "highlight": "made for a very long journey",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q35",
+      "number": 35,
+      "prompt": "In a busy kitchen, clear labels lead to fewer mistakes.",
+      "promptZh": "在繁忙的廚房裏，清晰的標籤有助減少錯誤。",
+      "starter": "In",
+      "answer": "In a busy kitchen, clear labels make for fewer mistakes.",
+      "answerZh": "在繁忙的廚房裏，標籤清晰有助減少錯誤。",
+      "highlight": "make for fewer mistakes",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q36",
+      "number": 36,
+      "prompt": "The walk before lunch was pleasant thanks to an early start.",
+      "promptZh": "多虧提早出發，午飯前的散步十分愉快。",
+      "starter": "An",
+      "answer": "An early start made for a pleasant walk before lunch.",
+      "answerZh": "提早出發，令午飯前的散步十分愉快。",
+      "highlight": "made for a pleasant walk before lunch",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q37",
+      "number": 37,
+      "prompt": "The heat and the dust did not help create comfortable camping conditions.",
+      "promptZh": "天氣炎熱，加上塵土飛揚，無助於營造舒適的露營環境。",
+      "starter": "The",
+      "answer": "The heat and the dust did not make for comfortable camping conditions.",
+      "answerZh": "天氣炎熱，加上塵土飛揚，不利於營造舒適的露營環境。",
+      "highlight": "did not make for comfortable camping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q38",
+      "number": 38,
+      "prompt": "A short walk after dinner may contribute to a better night's sleep.",
+      "promptZh": "飯後散一會兒步，晚上可能會睡得更好。",
+      "starter": "A",
+      "answer": "A short walk after dinner may make for a better night's sleep.",
+      "answerZh": "飯後散一會兒步，晚上可能會睡得更好。",
+      "highlight": "make for a better night's sleep",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss452-q39",
+      "number": 39,
+      "prompt": "A second entrance would make access to the hall easier.",
+      "promptZh": "增設第二個入口會令進入禮堂更方便。",
+      "starter": "A",
+      "answer": "A second entrance would make for easier access to the hall.",
+      "answerZh": "增設第二個入口會令進入禮堂更方便。",
+      "highlight": "make for easier access to the hall",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss452-q40",
+      "number": 40,
+      "prompt": "The mixture of old and new ideas helped to produce an unusual exhibition.",
+      "promptZh": "新舊構思結合，有助辦成一個別具一格的展覽。",
+      "starter": "The",
+      "answer": "The mixture of old and new ideas made for an unusual exhibition.",
+      "answerZh": "新舊構思的結合令這個展覽別具一格。",
+      "highlight": "made for an unusual exhibition",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss452-q41",
+      "number": 41,
+      "prompt": "On the first day of school, having someone to talk to can contribute to a happier start.",
+      "promptZh": "開學第一天，若有人可以傾談，便有助帶來更愉快的開始。",
+      "starter": "On",
+      "answer": "On the first day of school, having someone to talk to can make for a happier start.",
+      "answerZh": "開學第一天，若有人可以傾談，便有助帶來更愉快的開始。",
+      "highlight": "make for a happier start",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss452-q42",
+      "number": 42,
+      "prompt": "The smooth start to the project was partly due to the way the teams shared the work.",
+      "promptZh": "項目能順利展開，部分原因是各組分工得宜。",
+      "starter": "The",
+      "answer": "The way the teams shared the work made for a smooth start to the project.",
+      "answerZh": "各組分工的方式令項目得以順利展開。",
+      "highlight": "made for a smooth start to the project",
+      "acceptedAnswers": [
+        "The way that the teams shared the work made for a smooth start to the project.",
+        "The way in which the teams shared the work made for a smooth start to the project."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss452-q43",
+      "number": 43,
+      "prompt": "Instructions that change every week do not help create good working relationships.",
+      "promptZh": "指示每星期都變，無助於建立良好的工作關係。",
+      "starter": "Instructions",
+      "answer": "Instructions that change every week do not make for good working relationships.",
+      "answerZh": "指示每星期都變，無助於建立良好的工作關係。",
+      "highlight": "do not make for good working relationships",
+      "acceptedAnswers": [
+        "Instructions which change every week do not make for good working relationships."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss452-q44",
+      "number": 44,
+      "prompt": "What helped create a memorable evening on the island? The stories our guide told us did.",
+      "promptZh": "甚麼讓我們在島上度過一個難忘的晚上？是導遊說給我們聽的故事。",
+      "starter": "The",
+      "answer": "The stories our guide told us made for a memorable evening on the island.",
+      "answerZh": "導遊說給我們聽的故事，令我們在島上度過了一個難忘的晚上。",
+      "highlight": "made for a memorable evening on the island",
+      "acceptedAnswers": [
+        "The stories that our guide told us made for a memorable evening on the island.",
+        "The stories which our guide told us made for a memorable evening on the island."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss452-q45",
+      "number": 45,
+      "prompt": "The extra time between races may be one factor behind better performances in the final.",
+      "promptZh": "各場比賽之間的間隔較長，可能是決賽表現更好的因素之一。",
+      "starter": "The",
+      "answer": "The extra time between races may make for better performances in the final.",
+      "answerZh": "各場比賽之間的間隔較長，決賽的表現可能會更好。",
+      "highlight": "make for better performances in the final",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss452-q46",
+      "number": 46,
+      "prompt": "A clear view of the stage makes performances more enjoyable for the audience.",
+      "promptZh": "觀眾看得清楚舞台，欣賞表演時會更愉快。",
+      "starter": "A",
+      "answer": "A clear view of the stage makes for more enjoyable performances for the audience.",
+      "answerZh": "觀眾看得清楚舞台，欣賞表演時會更愉快。",
+      "highlight": "makes for more enjoyable performances for the audience",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss452-q47",
+      "number": 47,
+      "prompt": "During the second half, the combination of rain and strong winds led to difficult playing conditions.",
+      "promptZh": "下半場風雨交加，令比賽環境十分惡劣。",
+      "starter": "During",
+      "answer": "During the second half, the combination of rain and strong winds made for difficult playing conditions.",
+      "answerZh": "下半場風雨交加，令比賽環境十分惡劣。",
+      "highlight": "made for difficult playing conditions",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss452-q48",
+      "number": 48,
+      "prompt": "The day out was successful thanks to the care with which the volunteers planned each stop.",
+      "promptZh": "多虧義工悉心安排每個停留點，這次一天遊十分成功。",
+      "starter": "The",
+      "answer": "The care with which the volunteers planned each stop made for a successful day out.",
+      "answerZh": "義工悉心安排每個停留點，令這次一天遊十分成功。",
+      "highlight": "made for a successful day out",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss452-q49",
+      "number": 49,
+      "prompt": "Knowing exactly what each person has to do can contribute to a smoother start to the event.",
+      "promptZh": "清楚知道每個人要做甚麼，有助活動更順利地展開。",
+      "starter": "Knowing",
+      "answer": "Knowing exactly what each person has to do can make for a smoother start to the event.",
+      "answerZh": "清楚知道每個人要做甚麼，有助活動更順利地展開。",
+      "highlight": "make for a smoother start to the event",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss452-q50",
+      "number": 50,
+      "prompt": "On the way home, the food we shared and the stories we heard helped create a pleasant end to the trip.",
+      "promptZh": "在回程中，我們分享的食物和聽到的故事，讓旅程有個愉快的結尾。",
+      "starter": "On",
+      "answer": "On the way home, the food we shared and the stories we heard made for a pleasant end to the trip.",
+      "answerZh": "回程時，我們一起分享的食物和聽到的故事，為旅程添上愉快的結尾。",
+      "highlight": "made for a pleasant end to the trip",
+      "acceptedAnswers": [
+        "On the way home, the food we shared and the stories that we heard made for a pleasant end to the trip.",
+        "On the way home, the food we shared and the stories which we heard made for a pleasant end to the trip.",
+        "On the way home, the food that we shared and the stories we heard made for a pleasant end to the trip.",
+        "On the way home, the food that we shared and the stories that we heard made for a pleasant end to the trip.",
+        "On the way home, the food that we shared and the stories which we heard made for a pleasant end to the trip.",
+        "On the way home, the food which we shared and the stories we heard made for a pleasant end to the trip.",
+        "On the way home, the food which we shared and the stories that we heard made for a pleasant end to the trip.",
+        "On the way home, the food which we shared and the stories which we heard made for a pleasant end to the trip."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Subject + make / makes / made for + noun phrase.",
+  "example": "Clear expectations make for smoother teamwork.",
+  "exampleZh": "大家清楚彼此的期望，有助團隊合作得更順利。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss452.pdf",
+    "briefPage": 107,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "19b5b276eda4bf73924b79e7c69faa1941035d1238699d4f010079e428d7620f",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss452.34293290c03053aff84da2638f7f1e7b.bin",
+    "bytes": 3127296,
+    "sha256": "34293290c03053aff84da2638f7f1e7ba18918bf6bfb78b0e73e4a59f49594e1",
+    "ranges": {
+      "ss452-example-01": [
+        0,
+        27456,
+        "0566c99ebb7846a3273517dd417264ad63877949d8b1de4636c5838871310523"
+      ],
+      "ss452-example-02": [
+        27456,
+        26496,
+        "375ff5d51d58dc76fb30643fc28b56b479c1c75a0a6b99d1d20cd6beb7eac6e0"
+      ],
+      "ss452-q01:prompt": [
+        53952,
+        23616,
+        "09ebe12730d2b5e33479211e6ade62fb9ed2093708a5dbf881a2f2e3ef70741a"
+      ],
+      "ss452-q01:answer": [
+        77568,
+        21696,
+        "713c8b69bce7f38fc951ab57a6c6eb60fbf8955e7586691a5507bce6522553e7"
+      ],
+      "ss452-q02:prompt": [
+        99264,
+        24768,
+        "cddf6315517614d0e37332f178afb8cfce9b9e1fa76ab49956a2032b571abfd3"
+      ],
+      "ss452-q02:answer": [
+        124032,
+        21504,
+        "e8f5ddfea552238337ad6b89ad56861f9dd469f5d959bcae28e2216da2723945"
+      ],
+      "ss452-q03:prompt": [
+        145536,
+        20352,
+        "6856ecd58a862457b4a74e82b5bfb701cc7c26ed6baa0a859edaf3ba3bc5f0da"
+      ],
+      "ss452-q03:answer": [
+        165888,
+        21696,
+        "0a1919481b83d5ab65145b4a8122abad613d7aa7d37552114fd1ca576037832d"
+      ],
+      "ss452-q04:prompt": [
+        187584,
+        20928,
+        "efe84eb746876e3e8eedec3964094a699fcde00f85edac218847635fa58ca781"
+      ],
+      "ss452-q04:answer": [
+        208512,
+        20928,
+        "e9bf1a1ca7732a2c7fc1ece1b81d4932ee595e3de5c9ce161ccd622978d40035"
+      ],
+      "ss452-q05:prompt": [
+        229440,
+        23232,
+        "eead150cedfe719ebef51d3199779c40d53a725265aabb64590eeeb16d058d42"
+      ],
+      "ss452-q05:answer": [
+        252672,
+        21120,
+        "c47a00af141ee12639c9fc15376823036fcaf7e58d755a2f0675fecaf5206277"
+      ],
+      "ss452-q06:prompt": [
+        273792,
+        25536,
+        "abbb27f3e2b5bf67b559b094762c7484a436948c4913770cac359390daeef9d6"
+      ],
+      "ss452-q06:answer": [
+        299328,
+        23232,
+        "add590d602a430bbb9c05ef3e55fdb4b95834de5068cb1a69036855e116646c9"
+      ],
+      "ss452-q07:prompt": [
+        322560,
+        19392,
+        "106b2b35eaee5cb53d7ddcfffd33f5f6b2a195092896d891adfc466755b2499d"
+      ],
+      "ss452-q07:answer": [
+        341952,
+        20928,
+        "cf25cc7191ae3e8de880d98b9dbfce4862ad2e005db5d21799af74240e47d742"
+      ],
+      "ss452-q08:prompt": [
+        362880,
+        24384,
+        "553fa0d859b4aa9420cd6aeef1ee4db15c6439ac6f8fd4f48d084e4c08873945"
+      ],
+      "ss452-q08:answer": [
+        387264,
+        22272,
+        "d9148d20424bec3e3070b638dfdb1f4f31f9ec3a3ae805d6ea45ea0ec2881d55"
+      ],
+      "ss452-q09:prompt": [
+        409536,
+        25152,
+        "5c63489777d5ab1fd72f9ab8eadd690a2d762d584401d83a20dbdd2eaebd84a7"
+      ],
+      "ss452-q09:answer": [
+        434688,
+        24192,
+        "27ca4fd31eaeebc0e7d15a2dc6b0fce1a043f432f589e4faf2766ed55ca354ad"
+      ],
+      "ss452-q10:prompt": [
+        458880,
+        25920,
+        "fef0fc49a7e8704960aa3f957a7c2ebb7038e890280a614918b5e319e6a68f6c"
+      ],
+      "ss452-q10:answer": [
+        484800,
+        23616,
+        "db86e05fb827fe54e3ea65850b4fcb2ae112e76e9dc16d596142f5fd3c19720d"
+      ],
+      "ss452-q11:prompt": [
+        508416,
+        31296,
+        "0468267d13518f060cde0361385b9f3f56f585379bc391f3986ca3f185104468"
+      ],
+      "ss452-q11:answer": [
+        539712,
+        24576,
+        "81409b28a3527c8fed3b2697a34c95ac1efc4d88a2f961e91394978cfd8c544b"
+      ],
+      "ss452-q12:prompt": [
+        564288,
+        24576,
+        "7c3b6da387ce77e90d3c91735765faf341f47df5bb11e9575787fda76f07c40e"
+      ],
+      "ss452-q12:answer": [
+        588864,
+        25536,
+        "4adf18fbb475c24b02d809d8f1a68ad57da09b20855763bfc7026db527a4551e"
+      ],
+      "ss452-q13:prompt": [
+        614400,
+        29376,
+        "505b7c29608c12cc333c4ab860752465fe9e69ce9c33f19d0d816f24f3ed9448"
+      ],
+      "ss452-q13:answer": [
+        643776,
+        25536,
+        "89836d669865b614cd81e53d32a15337f1e674ac6997f59766bd02012ee54be4"
+      ],
+      "ss452-q14:prompt": [
+        669312,
+        23808,
+        "13b15a1ad03e919a6c12d12119b85c10d706a8afb1fe06af8e70fa28f0382e3b"
+      ],
+      "ss452-q14:answer": [
+        693120,
+        23424,
+        "893229f7850c10f3057357f9dcba072d1bb5964eb4a3499cdf86fa8991bd3757"
+      ],
+      "ss452-q15:prompt": [
+        716544,
+        26304,
+        "e65c42be3ab5eb05c1b5279a4262c1dbee5ba73efdf2a128dc2225c10daf48d4"
+      ],
+      "ss452-q15:answer": [
+        742848,
+        23808,
+        "fd15670d25ce08e97a966f1a2ba407f50e980680427e64d9b479446a785a68a2"
+      ],
+      "ss452-q16:prompt": [
+        766656,
+        27264,
+        "25cf0af387754ac661688a48aef633b8bca2c8477521f7041b8cbe0332fbd974"
+      ],
+      "ss452-q16:answer": [
+        793920,
+        24768,
+        "6f3f0d83cf953023c97d83ab267bb99071d4df4d7dd043e530bf5407433d692a"
+      ],
+      "ss452-q17:prompt": [
+        818688,
+        24384,
+        "515b646f32cb9116de139437d68d9711855cc17971198b47a183ba1c5287a6c0"
+      ],
+      "ss452-q17:answer": [
+        843072,
+        23232,
+        "cd609b4f9daa04c5b893122cf4ced2bd93ca34c5099d99b528049350c5ce2ff0"
+      ],
+      "ss452-q18:prompt": [
+        866304,
+        22272,
+        "247dfbb22545f9b28bf2b4217945880ab9936a84789212decd9f105e0ef9b6bc"
+      ],
+      "ss452-q18:answer": [
+        888576,
+        24000,
+        "c3593c8b61f3b92373891f652f2972b3cf0a72f83d2c27213fdf452ddf6d441f"
+      ],
+      "ss452-q19:prompt": [
+        912576,
+        29760,
+        "e288a92aea0291f784357bd430cdcdb2f0b21d9a76163010cbee4587189599aa"
+      ],
+      "ss452-q19:answer": [
+        942336,
+        21504,
+        "309794306e0774313dfbacecd1c2d6fde387f99785b3fa63278c088f417ec72e"
+      ],
+      "ss452-q20:prompt": [
+        963840,
+        28992,
+        "284c0d06b375b713b6a5c124d2054299ce60d61c941e6016e6e3696bd61bd041"
+      ],
+      "ss452-q20:answer": [
+        992832,
+        27072,
+        "642f1e2e236980ed77a46f2f18b1dd68cd3e873479a374447194ded4ae39e190"
+      ],
+      "ss452-q21:prompt": [
+        1019904,
+        34560,
+        "ecf836ca540e1fbfb96239e5534cc04afbb1c6ba9f4a24fabc75c064c69182cc"
+      ],
+      "ss452-q21:answer": [
+        1054464,
+        26688,
+        "422d37e5553bdec90e9e915cb2c96c1ab62a62df41f407eb0355d96b6aa881fb"
+      ],
+      "ss452-q22:prompt": [
+        1081152,
+        29952,
+        "f9bc909fb6f63ef50bb5538c4f0906df69e0fcca0c569834a6cc6d19a7f23880"
+      ],
+      "ss452-q22:answer": [
+        1111104,
+        27840,
+        "342110c8f9df9d01da116752af01ac292de2d7ff7d47e275c3e45305b685dc92"
+      ],
+      "ss452-q23:prompt": [
+        1138944,
+        23808,
+        "276396898bc4259499c22c08a28638102bd87cb4d156dc630002f59775e633f1"
+      ],
+      "ss452-q23:answer": [
+        1162752,
+        25344,
+        "3c510c573c3519448fb8d74a5443deed2505fd39ee640379b2edfd14fe69f8df"
+      ],
+      "ss452-q24:prompt": [
+        1188096,
+        28224,
+        "254fc738f007abe1f12571c0078e89cbd7bb0f68922c2e02bcade8e9f546a2f9"
+      ],
+      "ss452-q24:answer": [
+        1216320,
+        26688,
+        "d5f29816b34cd2a8e722a5f6a17ae591999256c5453803b36da9a6cff92f57fd"
+      ],
+      "ss452-q25:prompt": [
+        1243008,
+        32832,
+        "d39075081c76433fdd7aaaf3a8bc5003e088577c6be1267d7b6c4923d47131e5"
+      ],
+      "ss452-q25:answer": [
+        1275840,
+        25728,
+        "1b348230011fe9b56286e51706a5546ecdaece73f0159c2be8319fb6e9c5e0f2"
+      ],
+      "ss452-q26:prompt": [
+        1301568,
+        29376,
+        "6e93936114fe477be2b978e8c47adca6989c33c1a870182239b55b23e5d8650d"
+      ],
+      "ss452-q26:answer": [
+        1330944,
+        26688,
+        "c764b09703004effe925f14fd390ed06548429973754e59a8ebb907240179fff"
+      ],
+      "ss452-q27:prompt": [
+        1357632,
+        31680,
+        "0792e6cf92874311608f9ab484312f0b165cdc372b24f89c3705aaac5301f742"
+      ],
+      "ss452-q27:answer": [
+        1389312,
+        27072,
+        "6eef9163bd7b320eb9a7f55214dfa7b5fd2e8d09bf54567d05f79d3a71ed8526"
+      ],
+      "ss452-q28:prompt": [
+        1416384,
+        29376,
+        "fd915245bd5da706f2143f6c5f01144b15218e2d3f0b3f6f04d8e4ae9b011f48"
+      ],
+      "ss452-q28:answer": [
+        1445760,
+        28992,
+        "6a58bd11732d02179f83ce31313eb7fa77d93f907698fae8770a048501afa2a2"
+      ],
+      "ss452-q29:prompt": [
+        1474752,
+        31296,
+        "9c5e210a431e476be109423d94da8a78797631628415ffbba0b04eaa97312a4b"
+      ],
+      "ss452-q29:answer": [
+        1506048,
+        28224,
+        "6ec7088e7bc5dbfefc0c4869c35be94de64eda472752d92b1ae788dd52f10dd1"
+      ],
+      "ss452-q30:prompt": [
+        1534272,
+        31488,
+        "6ec71fe42ea57a77a1e1f094122fe8e56f25133250714b5824a15e90c9705a4c"
+      ],
+      "ss452-q30:answer": [
+        1565760,
+        29184,
+        "4a62b0789cd8443a98304c52b2dbf5d963d4bcbda7c7c8866c16ab1f3896de00"
+      ],
+      "ss452-q31:prompt": [
+        1594944,
+        28992,
+        "3149fb1b03e235e3087be0168092a49f3cf223a28e4b647f3d16a97c06b541e1"
+      ],
+      "ss452-q31:answer": [
+        1623936,
+        30720,
+        "d7a98fe64b1622486c1ed2d6111f24d5ccd1a650c86bf2ca012d182c092ecae4"
+      ],
+      "ss452-q32:prompt": [
+        1654656,
+        35904,
+        "a96bc273d686f03b72f11b36cdffa2cdcba8f49febeb00045194229f864c2be1"
+      ],
+      "ss452-q32:answer": [
+        1690560,
+        30528,
+        "f83f48be93a6f6165c829877323eac6a15bccc5e210289b7724b688d0d796ca3"
+      ],
+      "ss452-q33:prompt": [
+        1721088,
+        36288,
+        "7243e8993e15a2ecaadfa7e3489c475305c14be14b0905040181241a6bdcb544"
+      ],
+      "ss452-q33:answer": [
+        1757376,
+        29568,
+        "b379a0debffd63d31b32f441fc6cb8bc2783550ab975666453b46915fc86c8e7"
+      ],
+      "ss452-q34:prompt": [
+        1786944,
+        38976,
+        "bbba17f3a281fea889b16a0a10eeeb00d68c6bd19f1bf681363bf25dd3323ba1"
+      ],
+      "ss452-q34:answer": [
+        1825920,
+        29760,
+        "a75891add1e41d724ab59a596e0e60b79dc0e68ea8b8d08045f9114c5ec40f07"
+      ],
+      "ss452-q35:prompt": [
+        1855680,
+        32448,
+        "deb7ea6e131f64c303bde5ec3ee73f0bed57fa6136f013d810912b12e00a405f"
+      ],
+      "ss452-q35:answer": [
+        1888128,
+        32640,
+        "80ade5cbac2adf1c69dbb84484af216571bd2bdca65f5ea579fc92bb688680c1"
+      ],
+      "ss452-q36:prompt": [
+        1920768,
+        32064,
+        "dbe9ef0026d26e01f0171a1751b310238125b97e63490496291f9368928b877a"
+      ],
+      "ss452-q36:answer": [
+        1952832,
+        29184,
+        "67523b206eacf9538a9be091091a1bc84f245b992113e5a9e126ade64b7fd338"
+      ],
+      "ss452-q37:prompt": [
+        1982016,
+        38208,
+        "394e4960e27e1f45ec078b8511ddc59ca28d56c18bb4975bbec4cfcd23cf6754"
+      ],
+      "ss452-q37:answer": [
+        2020224,
+        36864,
+        "4993fc9905493dbf72a1f96a701f14159243c31b0968d51bef5fdcf4d5dd6703"
+      ],
+      "ss452-q38:prompt": [
+        2057088,
+        33024,
+        "30a33435a5a86cdf6f4c76295949c2ef691fe568a982557d18e4148a92b6270b"
+      ],
+      "ss452-q38:answer": [
+        2090112,
+        29952,
+        "7a182735595ba49eb49cec176159e2740f6b24a53b614eb4660fb133a2f42091"
+      ],
+      "ss452-q39:prompt": [
+        2120064,
+        28992,
+        "f9fedefd0044b69f8a04f1d96722d7cf627074fd0f40edcd4fe6de2666629a39"
+      ],
+      "ss452-q39:answer": [
+        2149056,
+        31296,
+        "78f7bd9e4e6b49ab121d8aeae855b92af8b5b28a0fe2a7e8d70d6fe19ab05a93"
+      ],
+      "ss452-q40:prompt": [
+        2180352,
+        40704,
+        "398d90a14925bfd2cb64755022ff5fa02ecdaf10c4e61bfb5c2b8b1af7a587ec"
+      ],
+      "ss452-q40:answer": [
+        2221056,
+        35904,
+        "59f99222f9990edfc1ea6c5c6ddf56275e29e9b0f0a1dec6e0d3374261c548a8"
+      ],
+      "ss452-q41:prompt": [
+        2256960,
+        43200,
+        "5aba82a2b7eb56d1bffe7f849ae6e3c038ffa04a30d242b3584a5fb44b5cbfca"
+      ],
+      "ss452-q41:answer": [
+        2300160,
+        40128,
+        "d350d52a86d25d4963fd186f951e3f6e28f798564c3ff749b02e17c2695a86b1"
+      ],
+      "ss452-q42:prompt": [
+        2340288,
+        41088,
+        "47af98bfd159d55570e962f9c8abc5596b5252cd057d5fdc20c7cd9bbb1663a5"
+      ],
+      "ss452-q42:answer": [
+        2381376,
+        35136,
+        "1d001578c05c5b6b7d448e184d16debc349c96b7ca8f20f0555a22ebd2e49a63"
+      ],
+      "ss452-q43:prompt": [
+        2416512,
+        43200,
+        "1331bcd72acdcf2239f3e0364d192f9520c2f1fdff7dd4c6684d415e1e10f768"
+      ],
+      "ss452-q43:answer": [
+        2459712,
+        39552,
+        "bd19357d487d50e52b6be6df19bc5446e17f8aa2821d822e63d9d7628f8f955f"
+      ],
+      "ss452-q44:prompt": [
+        2499264,
+        45120,
+        "a9e72d86380b4ae65b986ae9dd9347329bcc3f5f0543b5f20857383aece6724a"
+      ],
+      "ss452-q44:answer": [
+        2544384,
+        38016,
+        "de93098d1b172396518b7619002b4e0b644063c2e9d209b36bdc37e488d2650f"
+      ],
+      "ss452-q45:prompt": [
+        2582400,
+        47424,
+        "6f2b1f4c590b041e374586939e8e02e7a665bc293d195a049bec074f3b5aafb3"
+      ],
+      "ss452-q45:answer": [
+        2629824,
+        40128,
+        "1a7ab315aa63f446596816e6c1c507cea78a23407939195ac7ee2f243541111a"
+      ],
+      "ss452-q46:prompt": [
+        2669952,
+        41472,
+        "43ea174c26de1b2ae4f76c45bfb9db3f88b47fa034fefe38056e4b940c266026"
+      ],
+      "ss452-q46:answer": [
+        2711424,
+        42240,
+        "eed9f373e905beffb06277c9dd81dea288f548b956d159edcfc53117c3876374"
+      ],
+      "ss452-q47:prompt": [
+        2753664,
+        51264,
+        "6f46d085d3b1fbd0147bd4079d9702b0e9f321036a51823357b25b295def9bc7"
+      ],
+      "ss452-q47:answer": [
+        2804928,
+        50112,
+        "69514c619e5a975564219baf835720aa9cc64731206578bbe1941bb654a031af"
+      ],
+      "ss452-q48:prompt": [
+        2855040,
+        41472,
+        "8e22472f6c23765b425195025f19b6db8b63ec6366aae17b1d2e6ae5c27c6d8b"
+      ],
+      "ss452-q48:answer": [
+        2896512,
+        42432,
+        "c7280097931eafd6953eb437980db4074ccfc44d60d24fdf487b173ca6d15d4f"
+      ],
+      "ss452-q49:prompt": [
+        2938944,
+        48192,
+        "29534023ad76679b7c3ca10ba39d1b0dbb3f14f88ee8e49a83ab67b311e7a969"
+      ],
+      "ss452-q49:answer": [
+        2987136,
+        45504,
+        "86ee944fd0240339bfdabc79e6437a8d0ec1df1db61c0a10958f838c18217fc7"
+      ],
+      "ss452-q50:prompt": [
+        3032640,
+        48192,
+        "ebd09c6238a3153467bb314c3c3ea41cc69bf0263992d5dd365a7c880186f41f"
+      ],
+      "ss452-q50:answer": [
+        3080832,
+        46464,
+        "6ed3b54a8ede24cbabff9048fd42e01d4186decf41663dd1e808f4d81ccec653"
+      ]
+    }
+  }
+}

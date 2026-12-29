@@ -1,0 +1,1767 @@
+{
+  "id": "ss453",
+  "order": 453,
+  "slug": "lend-itself-to",
+  "title": "「lend itself to」指出某事物適合的用途",
+  "titleZh": "「lend itself to」指出某事物適合的用途",
+  "titleEn": "Showing what something is suited to with “lend itself to”",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss453-formula-01",
+      "formula": "Singular subject + lends itself to + noun phrase / verb-ing.",
+      "labelEn": "Singular subject",
+      "labelZh": "單數主語"
+    },
+    {
+      "id": "ss453-formula-02",
+      "formula": "Plural subject + lend themselves to + noun phrase / verb-ing.",
+      "labelEn": "Plural subject",
+      "labelZh": "複數主語"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss453-example-01",
+      "en": "This topic lends itself to group discussion.",
+      "zh": "這個題目很適合小組討論。",
+      "highlight": "lends itself to group discussion"
+    },
+    {
+      "id": "ss453-example-02",
+      "en": "These poems lend themselves to being read aloud.",
+      "zh": "這些詩很適合朗讀。",
+      "highlight": "lend themselves to being read aloud"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss453-benefit-01",
+      "zh": "第一個例句把題目放在句首，再說明適合採用的討論方式。向老師建議課堂活動時，你可以先承接正在談論的題目，再帶出建議。",
+      "en": "The first example starts with the topic and then names a suitable activity. When suggesting a class activity, you can pick up the topic already under discussion before introducing your suggestion.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss453-benefit-02",
+      "zh": "介紹詩集時，說「These poems are read aloud」只交代有人這樣讀。第二個例句則說明朗讀很適合這些詩，即使暫時沒有人朗讀也可以這樣說。",
+      "en": "“These poems are read aloud” reports what people do. The second example tells us that the poems are well suited to reading aloud. That can be true even if nobody has read them aloud yet.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss453-benefit-03",
+      "zh": "評價設計時，可以說明它適合甚麼，也可以指出它的限制。例如「This design does not lend itself to large-scale printing.」表示這個設計不適合大規模印刷，並沒有說完全無法這樣印製。",
+      "en": "In a design review you can identify a strength or a limitation. “This design does not lend itself to large-scale printing” tells us that printing it on a large scale would be awkward. It might still be possible.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss453-rule-01",
+      "zh": "這裏的 lend 連同反身代名詞和 to，表示事物本身的特點令它適合某個用途。句中沒有借出物件的人，也不用加借用者。",
+      "en": "“Lend” with a reflexive pronoun and “to” indicates that something has qualities which suit a particular use. There is no loan or borrower in this expression.",
+      "examples": [
+        "The hall lends itself to concerts."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss453-rule-02",
+      "zh": "主語是單數名詞或不可數名詞時，一般現在式用「lends itself to」。主語是複數名詞時，動詞用 lend，代名詞也要改成 themselves。",
+      "en": "In the present simple use “lends itself to” with a singular or uncountable noun. For a plural subject, change both the verb and the pronoun to “lend themselves to”.",
+      "examples": [
+        "The fabric lends itself to printing.",
+        "These fabrics lend themselves to printing."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss453-rule-03",
+      "zh": "介詞 to 後可用名詞詞組或動名詞。若原句用「suitable for」接動名詞，改寫後保留動名詞，切勿看見 to 便改用動詞原形。",
+      "en": "The preposition “to” takes a noun phrase or an “-ing” form. Retain the “-ing” form in “suitable for doing something”. Here “to” does not introduce a base verb.",
+      "examples": [
+        "This path is suitable for cycling.",
+        "This path lends itself to cycling."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss453-rule-04",
+      "zh": "若主語是接受某個動作的事物，可以用「being + 過去分詞」。例如一部小說被改編成電影，便可以用「being adapted for the screen」。",
+      "en": "If the subject receives the action, you can use “being” with a past participle. For a novel that someone might adapt into a film, use “being adapted for the screen”.",
+      "examples": [
+        "The novel lends itself to being adapted for the screen."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss453-rule-05",
+      "zh": "遇到「a good choice for」或「well suited to」，先找出適合某項用途的事物作主語，再保留原有的用途。若題目先說用途，可把它移到句末。",
+      "en": "With “a good choice for” or “well suited to”, identify the thing that suits the use and make it the subject. Keep the use itself. Move it to the end if the source gives it first.",
+      "examples": [
+        "For outdoor games, the field is a good choice.",
+        "The field lends itself to outdoor games."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss453-rule-06",
+      "zh": "一般過去式用 lent，反身代名詞仍須配合主語。情態動詞後用原形 lend。否定式要用 does not、do not 或 did not 加 lend。",
+      "en": "Use “lent” for the past simple and still match the reflexive pronoun to the subject. Use “lend” after a modal verb or after “does not”, “do not” or “did not”.",
+      "examples": [
+        "The idea lent itself to a series of talks.",
+        "The plots could lend themselves to comedy."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss453-rule-07",
+      "zh": "本課說明某事物是否適合某種用途。若原句說一個因素有助帶來某個結果，如「Careful planning makes for a smoother move」，則要用表達結果的說法。",
+      "en": "This pattern describes suitability for a use. For a factor contributing to a result, choose an expression such as “Careful planning makes for a smoother move”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「lend itself to」或「lend themselves to」改寫每題，把適合某種用途的事物作主語，保留原來表示用途的名詞詞組或動名詞。按原意選用時態和情態動詞。",
+      "若題目先說用途，把它移到 to 後。保留句首交代時間或地點的資料。若題目問哪樣東西適合某個用途，請把問答合併成一句陳述句。保留否定意思，否定詞不縮寫。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item with “lend itself to” or “lend themselves to”. Make the thing being assessed the subject and keep the noun phrase or “-ing” form naming the use. Retain the tense and any modal verb.",
+      "Move an initial use to the position after “to”. Keep opening information about time or place in front. Combine a question about which thing suits a use and its reply into one statement. Keep negatives and write them in full.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss453-q01",
+      "number": 1,
+      "prompt": "The room is well suited to music.",
+      "promptZh": "這個房間很適合音樂活動。",
+      "starter": "The",
+      "answer": "The room lends itself to music.",
+      "answerZh": "這個房間很適合音樂活動。",
+      "highlight": "lends itself to music",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q02",
+      "number": 2,
+      "prompt": "This beach is suitable for swimming.",
+      "promptZh": "這個海灘適合游泳。",
+      "starter": "This",
+      "answer": "This beach lends itself to swimming.",
+      "answerZh": "這個海灘很適合游泳。",
+      "highlight": "lends itself to swimming",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q03",
+      "number": 3,
+      "prompt": "The lawn is a good place for picnics.",
+      "promptZh": "這片草地是野餐的好地方。",
+      "starter": "The",
+      "answer": "The lawn lends itself to picnics.",
+      "answerZh": "這片草地很適合野餐。",
+      "highlight": "lends itself to picnics",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q04",
+      "number": 4,
+      "prompt": "Clay is a good choice for modelling.",
+      "promptZh": "用黏土塑形是不錯的選擇。",
+      "starter": "Clay",
+      "answer": "Clay lends itself to modelling.",
+      "answerZh": "黏土很適合用來塑形。",
+      "highlight": "lends itself to modelling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q05",
+      "number": 5,
+      "prompt": "This tune is well suited to dancing.",
+      "promptZh": "這段曲調很適合跳舞。",
+      "starter": "This",
+      "answer": "This tune lends itself to dancing.",
+      "answerZh": "這段曲調很適合跳舞。",
+      "highlight": "lends itself to dancing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q06",
+      "number": 6,
+      "prompt": "These hills are suitable for walking.",
+      "promptZh": "這幾座山丘適合遠足。",
+      "starter": "These",
+      "answer": "These hills lend themselves to walking.",
+      "answerZh": "這幾座山丘很適合遠足。",
+      "highlight": "lend themselves to walking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q07",
+      "number": 7,
+      "prompt": "The lake is a good place for rowing.",
+      "promptZh": "這個湖是划艇的好地方。",
+      "starter": "The",
+      "answer": "The lake lends itself to rowing.",
+      "answerZh": "這個湖很適合划艇。",
+      "highlight": "lends itself to rowing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q08",
+      "number": 8,
+      "prompt": "These shapes are a good choice for simple patterns.",
+      "promptZh": "用這些形狀組成簡單的圖案是不錯的選擇。",
+      "starter": "These",
+      "answer": "These shapes lend themselves to simple patterns.",
+      "answerZh": "這些形狀很適合組成簡單的圖案。",
+      "highlight": "lend themselves to simple patterns",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q09",
+      "number": 9,
+      "prompt": "For knitting, wool is a good choice.",
+      "promptZh": "要編織的話，羊毛是不錯的選擇。",
+      "starter": "Wool",
+      "answer": "Wool lends itself to knitting.",
+      "answerZh": "羊毛很適合用來編織。",
+      "highlight": "lends itself to knitting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q10",
+      "number": 10,
+      "prompt": "These stories are well suited to drama.",
+      "promptZh": "這些故事很適合改編成戲劇。",
+      "starter": "These",
+      "answer": "These stories lend themselves to drama.",
+      "answerZh": "這些故事很適合改編成戲劇。",
+      "highlight": "lend themselves to drama",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q11",
+      "number": 11,
+      "prompt": "Which place is good for outdoor painting? The park is.",
+      "promptZh": "哪個地方適合戶外寫生？這個公園。",
+      "starter": "The",
+      "answer": "The park lends itself to outdoor painting.",
+      "answerZh": "這個公園很適合戶外寫生。",
+      "highlight": "lends itself to outdoor painting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q12",
+      "number": 12,
+      "prompt": "This material is suitable for making bags.",
+      "promptZh": "這種物料適合用來製作袋子。",
+      "starter": "This",
+      "answer": "This material lends itself to making bags.",
+      "answerZh": "這種物料很適合用來製作袋子。",
+      "highlight": "lends itself to making bags",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q13",
+      "number": 13,
+      "prompt": "The old theatre was a good choice for small concerts.",
+      "promptZh": "當時選這座舊劇院舉行小型音樂會是不錯的選擇。",
+      "starter": "The",
+      "answer": "The old theatre lent itself to small concerts.",
+      "answerZh": "這座舊劇院當時很適合舉行小型音樂會。",
+      "highlight": "lent itself to small concerts",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss453-q14",
+      "number": 14,
+      "prompt": "For mountain biking, these tracks are a good choice.",
+      "promptZh": "要騎越野單車的話，這些小徑是不錯的選擇。",
+      "starter": "These",
+      "answer": "These tracks lend themselves to mountain biking.",
+      "answerZh": "這些小徑很適合騎越野單車。",
+      "highlight": "lend themselves to mountain biking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q15",
+      "number": 15,
+      "prompt": "The story is a natural fit for a musical.",
+      "promptZh": "這個故事本身很適合改編成音樂劇。",
+      "starter": "The",
+      "answer": "The story lends itself to a musical.",
+      "answerZh": "這個故事很適合改編成音樂劇。",
+      "highlight": "lends itself to a musical",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q16",
+      "number": 16,
+      "prompt": "The empty shops were well suited to short exhibitions.",
+      "promptZh": "這些空置店舖當時很適合舉辦短期展覽。",
+      "starter": "The",
+      "answer": "The empty shops lent themselves to short exhibitions.",
+      "answerZh": "這些空置店舖當時很適合舉辦短期展覽。",
+      "highlight": "lent themselves to short exhibitions",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q17",
+      "number": 17,
+      "prompt": "The garden is a good place for small outdoor parties.",
+      "promptZh": "這個花園是辦小型戶外派對的好地方。",
+      "starter": "The",
+      "answer": "The garden lends itself to small outdoor parties.",
+      "answerZh": "這個花園很適合舉辦小型戶外派對。",
+      "highlight": "lends itself to small outdoor parties",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q18",
+      "number": 18,
+      "prompt": "These songs are suitable for singing in rounds.",
+      "promptZh": "這些歌曲適合輪唱。",
+      "starter": "These",
+      "answer": "These songs lend themselves to singing in rounds.",
+      "answerZh": "這些歌曲很適合輪唱。",
+      "highlight": "lend themselves to singing in rounds",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q19",
+      "number": 19,
+      "prompt": "Which room is good for quiet study? The smaller room is.",
+      "promptZh": "哪個房間適合安靜溫習？較小的那個。",
+      "starter": "The",
+      "answer": "The smaller room lends itself to quiet study.",
+      "answerZh": "較小的房間很適合安靜溫習。",
+      "highlight": "lends itself to quiet study",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q20",
+      "number": 20,
+      "prompt": "The design could be a natural fit for a children's game.",
+      "promptZh": "這個設計可能很適合用於兒童遊戲。",
+      "starter": "The",
+      "answer": "The design could lend itself to a children's game.",
+      "answerZh": "這個設計可能很適合用於兒童遊戲。",
+      "highlight": "lend itself to a children's game",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q21",
+      "number": 21,
+      "prompt": "This question is not well suited to a quick answer.",
+      "promptZh": "這個問題不適合迅速作答。",
+      "starter": "This",
+      "answer": "This question does not lend itself to a quick answer.",
+      "answerZh": "這個問題不適合迅速作答。",
+      "highlight": "does not lend itself to a quick answer",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q22",
+      "number": 22,
+      "prompt": "The play is suitable for being performed outdoors.",
+      "promptZh": "這齣戲適合在戶外演出。",
+      "starter": "The",
+      "answer": "The play lends itself to being performed outdoors.",
+      "answerZh": "這齣戲很適合在戶外演出。",
+      "highlight": "lends itself to being performed outdoors",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q23",
+      "number": 23,
+      "prompt": "The cartoon characters are a natural fit for a series of short stories.",
+      "promptZh": "這些卡通人物很適合用來創作一系列短篇故事。",
+      "starter": "The",
+      "answer": "The cartoon characters lend themselves to a series of short stories.",
+      "answerZh": "這些卡通人物很適合用來創作一系列短篇故事。",
+      "highlight": "lend themselves to a series of short stories",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q24",
+      "number": 24,
+      "prompt": "For teaching new words, these pictures are a good choice.",
+      "promptZh": "要教授生字，選用這些圖畫就很合適。",
+      "starter": "These",
+      "answer": "These pictures lend themselves to teaching new words.",
+      "answerZh": "這些圖畫很適合用來教授生字。",
+      "highlight": "lend themselves to teaching new words",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q25",
+      "number": 25,
+      "prompt": "The quiet bay was a good place for early morning swims.",
+      "promptZh": "這個寧靜的海灣當時是清晨暢泳的好地方。",
+      "starter": "The",
+      "answer": "The quiet bay lent itself to early morning swims.",
+      "answerZh": "這個寧靜的海灣當時很適合清晨暢泳。",
+      "highlight": "lent itself to early morning swims",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q26",
+      "number": 26,
+      "prompt": "These old walls are not suitable for hanging pictures.",
+      "promptZh": "這些舊牆不適合用來掛畫。",
+      "starter": "These",
+      "answer": "These old walls do not lend themselves to hanging pictures.",
+      "answerZh": "這些舊牆不適合用來掛畫。",
+      "highlight": "do not lend themselves to hanging pictures",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss453-q27",
+      "number": 27,
+      "prompt": "Which chapter was a good choice for a class debate? The first chapter was.",
+      "promptZh": "哪一章當時適合用來進行課堂辯論？是第一章。",
+      "starter": "The",
+      "answer": "The first chapter lent itself to a class debate.",
+      "answerZh": "第一章當時很適合用來進行課堂辯論。",
+      "highlight": "lent itself to a class debate",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q28",
+      "number": 28,
+      "prompt": "A simple design may be well suited to mass production.",
+      "promptZh": "簡單的設計可能很適合大量生產。",
+      "starter": "A",
+      "answer": "A simple design may lend itself to mass production.",
+      "answerZh": "簡單的設計可能很適合大量生產。",
+      "highlight": "lend itself to mass production",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q29",
+      "number": 29,
+      "prompt": "The narrow streets were a good choice for night photography.",
+      "promptZh": "在這些狹窄的街道進行夜間攝影，當時是不錯的選擇。",
+      "starter": "The",
+      "answer": "The narrow streets lent themselves to night photography.",
+      "answerZh": "這些狹窄的街道當時很適合夜間攝影。",
+      "highlight": "lent themselves to night photography",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q30",
+      "number": 30,
+      "prompt": "This game is suitable for practising numbers in pairs.",
+      "promptZh": "這個遊戲適合兩人一組練習數字。",
+      "starter": "This",
+      "answer": "This game lends itself to practising numbers in pairs.",
+      "answerZh": "這個遊戲很適合兩人一組練習數字。",
+      "highlight": "lends itself to practising numbers in pairs",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q31",
+      "number": 31,
+      "prompt": "After school, the smaller hall is a good place for dance practice.",
+      "promptZh": "放學後，較小的禮堂是練舞的好地方。",
+      "starter": "After",
+      "answer": "After school, the smaller hall lends itself to dance practice.",
+      "answerZh": "放學後，較小的禮堂很適合用來練舞。",
+      "highlight": "lends itself to dance practice",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q32",
+      "number": 32,
+      "prompt": "These short interviews are well suited to being played on the radio.",
+      "promptZh": "這些簡短的訪問很適合在電台播放。",
+      "starter": "These",
+      "answer": "These short interviews lend themselves to being played on the radio.",
+      "answerZh": "這些簡短的訪問很適合在電台播放。",
+      "highlight": "lend themselves to being played on the radio",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q33",
+      "number": 33,
+      "prompt": "The old system was not well suited to changes at short notice.",
+      "promptZh": "舊制度並不適合在短時間內作出改動。",
+      "starter": "The",
+      "answer": "The old system did not lend itself to changes at short notice.",
+      "answerZh": "舊制度不便在短時間內作出改動。",
+      "highlight": "did not lend itself to changes at short notice",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q34",
+      "number": 34,
+      "prompt": "Which toys are good for building a model town? The wooden blocks are.",
+      "promptZh": "哪些玩具適合用來建造模型城鎮？是那些木積木。",
+      "starter": "The",
+      "answer": "The wooden blocks lend themselves to building a model town.",
+      "answerZh": "這些木積木很適合用來建造模型城鎮。",
+      "highlight": "lend themselves to building a model town",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q35",
+      "number": 35,
+      "prompt": "For a local history project, the photographs in the album could be a good choice.",
+      "promptZh": "要做本地歷史專題研習，相簿中的照片可能是不錯的選擇。",
+      "starter": "The",
+      "answer": "The photographs in the album could lend themselves to a local history project.",
+      "answerZh": "相簿中的照片可能很適合用來做本地歷史專題研習。",
+      "highlight": "lend themselves to a local history project",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q36",
+      "number": 36,
+      "prompt": "The cheerful tune was a natural fit for a dance for younger children.",
+      "promptZh": "這段輕快的曲調當時很適合編成給年幼孩子跳的舞蹈。",
+      "starter": "The",
+      "answer": "The cheerful tune lent itself to a dance for younger children.",
+      "answerZh": "這段輕快的曲調當時很適合編成給年幼孩子跳的舞蹈。",
+      "highlight": "lent itself to a dance for younger children",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q37",
+      "number": 37,
+      "prompt": "An open space like this would be well suited to a weekend market.",
+      "promptZh": "像這樣的空地用來辦週末市集，會很合適。",
+      "starter": "An",
+      "answer": "An open space like this would lend itself to a weekend market.",
+      "answerZh": "像這樣的空地用來辦週末市集，會很合適。",
+      "highlight": "lend itself to a weekend market",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q38",
+      "number": 38,
+      "prompt": "The instructions are suitable for being shown in a series of pictures.",
+      "promptZh": "這些指示適合用一系列圖片來說明。",
+      "starter": "The",
+      "answer": "The instructions lend themselves to being shown in a series of pictures.",
+      "answerZh": "這些指示很適合用一系列圖片來說明。",
+      "highlight": "lend themselves to being shown in a series of pictures",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q39",
+      "number": 39,
+      "prompt": "The ending of the story is not well suited to a simple explanation.",
+      "promptZh": "這個故事的結局不適合用簡單的說法來解釋。",
+      "starter": "The",
+      "answer": "The ending of the story does not lend itself to a simple explanation.",
+      "answerZh": "這個故事的結局不容易用簡單的說法解釋。",
+      "highlight": "does not lend itself to a simple explanation",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss453-q40",
+      "number": 40,
+      "prompt": "In wet weather, the covered paths are a good choice for walking at lunchtime.",
+      "promptZh": "下雨時，要在午飯時間散步，有蓋行人路是不錯的選擇。",
+      "starter": "In",
+      "answer": "In wet weather, the covered paths lend themselves to walking at lunchtime.",
+      "answerZh": "下雨時，有蓋行人路很適合在午飯時間散步。",
+      "highlight": "lend themselves to walking at lunchtime",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss453-q41",
+      "number": 41,
+      "prompt": "For a study of everyday life in the past, the letters that the family kept are a good choice.",
+      "promptZh": "要研究昔日的日常生活，這家人保存下來的信件是不錯的選擇。",
+      "starter": "The",
+      "answer": "The letters that the family kept lend themselves to a study of everyday life in the past.",
+      "answerZh": "這家人保存下來的信件很適合用來研究昔日的日常生活。",
+      "highlight": "lend themselves to a study of everyday life in the past",
+      "acceptedAnswers": [
+        "The letters the family kept lend themselves to a study of everyday life in the past.",
+        "The letters which the family kept lend themselves to a study of everyday life in the past."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss453-q42",
+      "number": 42,
+      "prompt": "The shape of the room was not suitable for arranging the desks in a circle.",
+      "promptZh": "房間當時的形狀不適合把書桌排成一圈。",
+      "starter": "The",
+      "answer": "The shape of the room did not lend itself to arranging the desks in a circle.",
+      "answerZh": "由於房間的形狀所限，當時不便把書桌排成一圈。",
+      "highlight": "did not lend itself to arranging the desks in a circle",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss453-q43",
+      "number": 43,
+      "prompt": "The designs on these old tiles could be well suited to being printed on cloth.",
+      "promptZh": "這些舊瓷磚上的圖案可能很適合印在布上。",
+      "starter": "The",
+      "answer": "The designs on these old tiles could lend themselves to being printed on cloth.",
+      "answerZh": "這些舊瓷磚上的圖案可能很適合印在布上。",
+      "highlight": "lend themselves to being printed on cloth",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss453-q44",
+      "number": 44,
+      "prompt": "Which section is good for comparing the two sides of an argument? The section on pollution is.",
+      "promptZh": "哪一節適合用來比較正反兩方的論點？是關於污染的一節。",
+      "starter": "The",
+      "answer": "The section on pollution lends itself to comparing the two sides of an argument.",
+      "answerZh": "關於污染的一節很適合用來比較正反兩方的論點。",
+      "highlight": "lends itself to comparing the two sides of an argument",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss453-q45",
+      "number": 45,
+      "prompt": "During the summer, the square outside the station was a good place for free concerts in the evening.",
+      "promptZh": "那年夏天，車站外的廣場是晚上舉辦免費音樂會的好地方。",
+      "starter": "During",
+      "answer": "During the summer, the square outside the station lent itself to free concerts in the evening.",
+      "answerZh": "那年夏天，車站外的廣場很適合在晚上舉辦免費音樂會。",
+      "highlight": "lent itself to free concerts in the evening",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss453-q46",
+      "number": 46,
+      "prompt": "The story of how the village grew would be a natural fit for a short film for schools.",
+      "promptZh": "這條村的發展故事會很適合拍成供學校使用的短片。",
+      "starter": "The",
+      "answer": "The story of how the village grew would lend itself to a short film for schools.",
+      "answerZh": "這條村的發展故事會很適合拍成供學校使用的短片。",
+      "highlight": "lend itself to a short film for schools",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss453-q47",
+      "number": 47,
+      "prompt": "Activities that involve movement are suitable for teaching children who find it hard to sit still.",
+      "promptZh": "涉及身體動作的活動適合用來教導難以安坐的孩子。",
+      "starter": "Activities",
+      "answer": "Activities that involve movement lend themselves to teaching children who find it hard to sit still.",
+      "answerZh": "涉及身體動作的活動很適合用來教導難以安坐的孩子。",
+      "highlight": "lend themselves to teaching children who find it hard to sit still",
+      "acceptedAnswers": [
+        "Activities which involve movement lend themselves to teaching children who find it hard to sit still.",
+        "Activities involving movement lend themselves to teaching children who find it hard to sit still.",
+        "Activities that involve movement lend themselves to teaching children that find it hard to sit still.",
+        "Activities which involve movement lend themselves to teaching children that find it hard to sit still.",
+        "Activities involving movement lend themselves to teaching children that find it hard to sit still."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss453-q48",
+      "number": 48,
+      "prompt": "For planning a walk through the old district, the maps on the first page would be a good choice.",
+      "promptZh": "要規劃一條穿過舊區的步行路線，第一頁的地圖會是不錯的選擇。",
+      "starter": "The",
+      "answer": "The maps on the first page would lend themselves to planning a walk through the old district.",
+      "answerZh": "第一頁的地圖會很適合用來規劃一條穿過舊區的步行路線。",
+      "highlight": "lend themselves to planning a walk through the old district",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss453-q49",
+      "number": 49,
+      "prompt": "The final scene is well suited to being performed by two actors on an empty stage.",
+      "promptZh": "最後一幕很適合由兩名演員在空蕩的舞台上演出。",
+      "starter": "The",
+      "answer": "The final scene lends itself to being performed by two actors on an empty stage.",
+      "answerZh": "最後一幕很適合由兩名演員在空蕩的舞台上演出。",
+      "highlight": "lends itself to being performed by two actors on an empty stage",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss453-q50",
+      "number": 50,
+      "prompt": "Once the work was complete, the rooms overlooking the harbour were a good choice for meetings with visiting artists.",
+      "promptZh": "工程完成後，選用那些可以俯瞰海港的房間跟到訪的藝術家會面，是個不錯的選擇。",
+      "starter": "Once",
+      "answer": "Once the work was complete, the rooms overlooking the harbour lent themselves to meetings with visiting artists.",
+      "answerZh": "工程完成後，那些可以俯瞰海港的房間當時很適合用來跟到訪的藝術家會面。",
+      "highlight": "lent themselves to meetings with visiting artists",
+      "acceptedAnswers": [
+        "Once the work was complete, the rooms that overlooked the harbour lent themselves to meetings with visiting artists.",
+        "Once the work was complete, the rooms which overlooked the harbour lent themselves to meetings with visiting artists."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Singular subject + lends itself to + noun phrase / verb-ing.",
+  "example": "This topic lends itself to group discussion.",
+  "exampleZh": "這個題目很適合小組討論。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss453.pdf",
+    "briefPage": 108,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "aca977fdf177226330f7a978f543449a2868a8cd2666f8a1e7cb3532f499fbd6",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss453.c107a77e0eeff5f152c53aed943e607a.bin",
+    "bytes": 3276480,
+    "sha256": "c107a77e0eeff5f152c53aed943e607a28da2e1b9ab3e0bf6ed504176e368bab",
+    "ranges": {
+      "ss453-example-01": [
+        0,
+        26496,
+        "7cfa609ea0fb7fce9aaea6ee69329e35fdbde4b672805c08b9f32189a84ddafe"
+      ],
+      "ss453-example-02": [
+        26496,
+        27456,
+        "4b64e3096f03cdaca97fbf8ca7d480559b2933415eb4cff8716d282907928165"
+      ],
+      "ss453-q01:prompt": [
+        53952,
+        23232,
+        "02ad727d32597fea269c331261abbbad33245fd3a90019375aab321c51c9ec42"
+      ],
+      "ss453-q01:answer": [
+        77184,
+        21888,
+        "6ff877c8950f4573ae3f8e4f219cc88eba3c8a18deac0f7cf91f3dac51fa28fa"
+      ],
+      "ss453-q02:prompt": [
+        99072,
+        22080,
+        "c53de2436002337600c6c8fb9e55ddf97bb61c5d4b33b82265f8afea20e9ec1f"
+      ],
+      "ss453-q02:answer": [
+        121152,
+        23232,
+        "2407f6c39a6bec5f0b58d1cba11bb80f905a38dc3ff72381de2add231b569aef"
+      ],
+      "ss453-q03:prompt": [
+        144384,
+        22464,
+        "0295867ffe5a95022ed0689ac2ebeed0f0dceb56e52b90e46cba7dfa64b1715b"
+      ],
+      "ss453-q03:answer": [
+        166848,
+        22080,
+        "d1e7ad8b96f182bb54b83e45a4dd3d0575ccbd5329b7b5cacd72cf4a2a551f59"
+      ],
+      "ss453-q04:prompt": [
+        188928,
+        22272,
+        "cf85de466acff3ed0db128a89db8364c2a5246fba678b79ba038f0197e9ff1df"
+      ],
+      "ss453-q04:answer": [
+        211200,
+        21120,
+        "1b0ea6439f7d17e82f20c770eb0c77ad668ac9099a6c93d0e6a94eac77d701a7"
+      ],
+      "ss453-q05:prompt": [
+        232320,
+        24384,
+        "5115090fb5c92efaeb61633894606d4f9ee012a3bc0a17b03361bef2778a0f76"
+      ],
+      "ss453-q05:answer": [
+        256704,
+        23040,
+        "c527629f4d0fe09a4c5416f5e7eda35d4c6b6361279b023bf725dc4af80485e3"
+      ],
+      "ss453-q06:prompt": [
+        279744,
+        22656,
+        "6faa4508cd65e0c3dbc3253608284a4e4bafa574a063845fa426347f2915dd07"
+      ],
+      "ss453-q06:answer": [
+        302400,
+        23616,
+        "5b69ecf684b64f51a3721fdef0c4eaca51751c29bb7231e336783eb96a966ed3"
+      ],
+      "ss453-q07:prompt": [
+        326016,
+        21696,
+        "ee3add76963d6b1fcf8572aa03fd7dc61dd6bf53bb6caf46e289b7133120ca7e"
+      ],
+      "ss453-q07:answer": [
+        347712,
+        21504,
+        "760450c064f59dcc2421e83de63d1211cb02c8f34d8be749c6f3a77b6cd0f724"
+      ],
+      "ss453-q08:prompt": [
+        369216,
+        27264,
+        "266fffecdf2f14706cf724d7748f517b428b81a0eff13da31d63a73ccf7fc6bd"
+      ],
+      "ss453-q08:answer": [
+        396480,
+        26880,
+        "c4ce4a543d0e82c6a86c03553b2015431f6db7df6feecca72809356ed4b52ad5"
+      ],
+      "ss453-q09:prompt": [
+        423360,
+        21120,
+        "bf2951e880f8f825846c447725718b6f7ed0eb4d7000d80d88ca2cf638025f1c"
+      ],
+      "ss453-q09:answer": [
+        444480,
+        20160,
+        "66f513a04fced912561ae4861e194cc2537c4b14f65f7ebabde12f3c10850ffc"
+      ],
+      "ss453-q10:prompt": [
+        464640,
+        24192,
+        "1f5f189a39bd92d4c6178567ec65e5ea8e9bc93f5691f7ba30815bb3d270790e"
+      ],
+      "ss453-q10:answer": [
+        488832,
+        23808,
+        "fc787ad1234288bae29e2ba63fcee3240defc10d86b18289ceb77c0ded944757"
+      ],
+      "ss453-q11:prompt": [
+        512640,
+        31104,
+        "eaf680e8ff3429a6c182e2af77713d9c67ffdcfa16ce2cc0616969711d6e662b"
+      ],
+      "ss453-q11:answer": [
+        543744,
+        25344,
+        "1bb63b5cb361b46c3685430e61b47be8665e632643b77dfc396210001ecff2c0"
+      ],
+      "ss453-q12:prompt": [
+        569088,
+        26688,
+        "0b16d1c9c32f260cab0eb48d3d6fc04d6425abb966ae29635a2caa89afea7493"
+      ],
+      "ss453-q12:answer": [
+        595776,
+        26880,
+        "5e452faeb61b71d357d52a0b569dbf43ea3cbd9508c193a36007ff22d05c5112"
+      ],
+      "ss453-q13:prompt": [
+        622656,
+        29376,
+        "a35686b3b074c843ce40c557b947f33c792ad006c5cae1808f5b378a3af7cddd"
+      ],
+      "ss453-q13:answer": [
+        652032,
+        28416,
+        "634224a4129c5c6d861dbe0d6ea3fa5192bd6ee4f99d2cf0f3d568c16638f7c0"
+      ],
+      "ss453-q14:prompt": [
+        680448,
+        28608,
+        "f125057aa844ec9cb096af7b1471098b8d72f1e1e8e36bf20bb0d4e4496c6326"
+      ],
+      "ss453-q14:answer": [
+        709056,
+        27840,
+        "51c2d2836181d4de842395bb0d365029fe568ab768ad39d04216a9fc952599b2"
+      ],
+      "ss453-q15:prompt": [
+        736896,
+        26112,
+        "3a6ed9434f8b7c067a2569245dd11ba330a9a083310e86ec6b4c93ad814f8752"
+      ],
+      "ss453-q15:answer": [
+        763008,
+        23424,
+        "b7e02bdd90fe0d28b1b401fd368379fcff0ba7dcc457849841dae47e17051ecb"
+      ],
+      "ss453-q16:prompt": [
+        786432,
+        30528,
+        "c09fdc6fa1031eeeade9fa22806bde49d5df8f1a8970ee7ba9a3817291ad37d9"
+      ],
+      "ss453-q16:answer": [
+        816960,
+        29760,
+        "77fecfc58c5a38cb09bc2c5d463ba50776d19248b10f91239691dd7a7b0e2b62"
+      ],
+      "ss453-q17:prompt": [
+        846720,
+        29568,
+        "94b6f3c5a02262e0c4667b245a76aba8d265774d2b25ef43e46de11bc5572119"
+      ],
+      "ss453-q17:answer": [
+        876288,
+        30144,
+        "813bc01fd90e6fc0b6c23c940ac33e938c61fef8f06f273acd17041f877c8107"
+      ],
+      "ss453-q18:prompt": [
+        906432,
+        25920,
+        "99c2c8b4f89380db14bd98fc68f64977f0645bcec3d363c2abe37cc7229f4cff"
+      ],
+      "ss453-q18:answer": [
+        932352,
+        27648,
+        "33353c94a9316f391063b9e0fcbc7757af346f2ebb85a85e08c35ce0bdda7d48"
+      ],
+      "ss453-q19:prompt": [
+        960000,
+        31680,
+        "be1f64b19157dd4bcc1986bf5e18286248137503ca23d991b5febf12229b1abc"
+      ],
+      "ss453-q19:answer": [
+        991680,
+        27072,
+        "f9c8b96e4c8e1d31a6627f562621e26fbde85a9742f8285974c4533bf750e8be"
+      ],
+      "ss453-q20:prompt": [
+        1018752,
+        29376,
+        "62016fd680625b4f222c294a4e4a913847bd7bcc757ccb631e173e2bfec7c3a3"
+      ],
+      "ss453-q20:answer": [
+        1048128,
+        27072,
+        "9caf81d86e42e6ff35fc075e74985f1df0e6adfe27aca10968f4b556a39ea6be"
+      ],
+      "ss453-q21:prompt": [
+        1075200,
+        29184,
+        "6bd3daae44f74cd6cce8257131bfd4358823699daf68fac9a57d55eeb6331173"
+      ],
+      "ss453-q21:answer": [
+        1104384,
+        28416,
+        "119b15bb01327ca29eeb36ea1e7d4b0f24cd2516e70baf26589e92664002e84a"
+      ],
+      "ss453-q22:prompt": [
+        1132800,
+        28032,
+        "fe626e8aff7d17247a179295f42c901cbe6b053b78acec128e5e307bce91bd2c"
+      ],
+      "ss453-q22:answer": [
+        1160832,
+        27840,
+        "e3a8c1370e41dab85d4e1a4084deb6d4a00513bdcc501fdaf61da2f530d09d7a"
+      ],
+      "ss453-q23:prompt": [
+        1188672,
+        37824,
+        "fdaa87cf016bb145c6181773c69847896009f1a3a6ed467f15742c1bf274bee4"
+      ],
+      "ss453-q23:answer": [
+        1226496,
+        35520,
+        "c3ad67f5cf6524c6a7b724869dae22a92d4a590875d0591d3841788a20ede439"
+      ],
+      "ss453-q24:prompt": [
+        1262016,
+        29760,
+        "9317d1fed564a3c2988ac7e6693aa04b76c305b9e0ed0fe6010a57e2de362e53"
+      ],
+      "ss453-q24:answer": [
+        1291776,
+        28800,
+        "5afed13d62fd76369ba1edfa6db37750d004766471c5b1f5d30f0eb6dfc518f8"
+      ],
+      "ss453-q25:prompt": [
+        1320576,
+        29760,
+        "a65d10d72793bdd5a7be35317aa837ccd9384f1bc295e92c541d9d7bde1c0fad"
+      ],
+      "ss453-q25:answer": [
+        1350336,
+        28992,
+        "acd9ad584655cd7d6e882750cc2c8c0a32a8127045e87cfe711ab54e960b130c"
+      ],
+      "ss453-q26:prompt": [
+        1379328,
+        28608,
+        "5000bf753673b09269078a2a5f60d3352b9818a3c7eee680b6fe4b08e853376c"
+      ],
+      "ss453-q26:answer": [
+        1407936,
+        30912,
+        "06ecb6a5be3e35e394ba4baae21350c26eb0b1554756cd7e511e4d10a32eb3b2"
+      ],
+      "ss453-q27:prompt": [
+        1438848,
+        38592,
+        "6e52f02fe0d885582f57d19efa50b65f8df4b185eeb18d095c751876922ef196"
+      ],
+      "ss453-q27:answer": [
+        1477440,
+        28608,
+        "5557d814152515d3583688521e352ae87e5492c7e1f57b1440eb3b1a040e8edd"
+      ],
+      "ss453-q28:prompt": [
+        1506048,
+        30528,
+        "b553cc2a16666bb1ee2bbb79e62c7d6fd207941bce452aa8354002322c132320"
+      ],
+      "ss453-q28:answer": [
+        1536576,
+        29760,
+        "ca4bb3fe91f41a77b23258dfeffb338e2ff00d6169a13a0cda7d2347386dae96"
+      ],
+      "ss453-q29:prompt": [
+        1566336,
+        28992,
+        "924aab2956fe9333d059891c64e5b6f417f7ba3ee832f62b40f8cfe7fa85ce95"
+      ],
+      "ss453-q29:answer": [
+        1595328,
+        28608,
+        "f6de133ad9c0e939aa52364025f10f792635a1589ecc95899311ec314c0778d5"
+      ],
+      "ss453-q30:prompt": [
+        1623936,
+        29760,
+        "eea030a62a5beba2b81b11feceed804c68d422a8336b16e1c97cd312cf12e06a"
+      ],
+      "ss453-q30:answer": [
+        1653696,
+        29760,
+        "ba545cd22939d08b9303745f18b56068699b8d54144ed3edceed469e4a089477"
+      ],
+      "ss453-q31:prompt": [
+        1683456,
+        33408,
+        "fcf79327894f31cbd29ccc28f54c26db9d32b7615e58b2b8f8436261fa573e0d"
+      ],
+      "ss453-q31:answer": [
+        1716864,
+        32832,
+        "485009c033731ac25b64bd6874e80c5cd11838ebb9639e31d02eaa5fc9f63cce"
+      ],
+      "ss453-q32:prompt": [
+        1749696,
+        34368,
+        "c6047cee68ff8de3c811bcdc77591ef2ac423dd7792e3ba44faef87a4d5b0d1f"
+      ],
+      "ss453-q32:answer": [
+        1784064,
+        33216,
+        "18c4b9302e008191ead86fa82895e25f6e26c24b2e50f3c4a32bbe08aa3b576a"
+      ],
+      "ss453-q33:prompt": [
+        1817280,
+        36672,
+        "7221574f64946b88a7f8f83b1037f2a0baaea0f95d3fb2c2463819c2ef1ed95e"
+      ],
+      "ss453-q33:answer": [
+        1853952,
+        35520,
+        "f70eb2f0dc61d091d4a5a0a117522d35ac7aa57a5f5b00fd8c175f74e8c84710"
+      ],
+      "ss453-q34:prompt": [
+        1889472,
+        35712,
+        "60c51a365565fedd45c074574383f7e08e94540841df18493c609130d6addd57"
+      ],
+      "ss453-q34:answer": [
+        1925184,
+        31104,
+        "fbd6a4f29d99fb20ac9014fc884bda4762b76806c7a82ddfb75981eee1316f29"
+      ],
+      "ss453-q35:prompt": [
+        1956288,
+        40704,
+        "40906003ee57fc435b2b4cebc07a04e4fc519cf267e0dab283d0b813ae0e3e60"
+      ],
+      "ss453-q35:answer": [
+        1996992,
+        39744,
+        "1d3ad9406df2b6620714fc8c9f3ec2189333a77effe1855cf35df6acc78f8576"
+      ],
+      "ss453-q36:prompt": [
+        2036736,
+        35904,
+        "9f49ddaabfb294579bd139c07cee41311fee4e07c533b48ac0ab7b07159ef509"
+      ],
+      "ss453-q36:answer": [
+        2072640,
+        33024,
+        "849bdcc5ea9bdc25fbb1a27829dec36a53536ab4958ed8b6ab1db30de006f551"
+      ],
+      "ss453-q37:prompt": [
+        2105664,
+        37056,
+        "44a52609a9950974ee73e7fb23dcd5a4ebabaaf9f7bccc58677ad50eb3b81482"
+      ],
+      "ss453-q37:answer": [
+        2142720,
+        36864,
+        "040b65e096a536747e33d27e14da33747dc45d76ffbe9f68ec7f1e254e35c8c8"
+      ],
+      "ss453-q38:prompt": [
+        2179584,
+        35136,
+        "a03a599d70b7c5ed6420aac82fd4c950331fdcd6725478d5247d7fb153a28b61"
+      ],
+      "ss453-q38:answer": [
+        2214720,
+        36480,
+        "6857117077fb6a12b41504ed4cb77270ee6bbbf0d070888787dafa6c5eb13f82"
+      ],
+      "ss453-q39:prompt": [
+        2251200,
+        37248,
+        "a8ba1ed8a9afc5e531728d6fbacfb4b3b13c166c3b586b80783730d89244f951"
+      ],
+      "ss453-q39:answer": [
+        2288448,
+        36864,
+        "c205f4d4014b082aa558b528bee015a2a6914fe0cd3595c4f9d3c9f43dc3c422"
+      ],
+      "ss453-q40:prompt": [
+        2325312,
+        35904,
+        "28765abdac966a3f0fc85afb2495da7aa70ac0db0996bc5b181517617383d42a"
+      ],
+      "ss453-q40:answer": [
+        2361216,
+        35136,
+        "df36f0e93697a73afee4fd59d5d5c232beb4ab8d3802044758b5eb3d7aca9f9a"
+      ],
+      "ss453-q41:prompt": [
+        2396352,
+        47040,
+        "57503cd68e0ec44e3bebcf32ebfb4fd599b0aed6d8a7cdc28f26b2999525e4fe"
+      ],
+      "ss453-q41:answer": [
+        2443392,
+        43008,
+        "69ec152c1d5884cafea20f309412da86e779cc011672ce09c7f67f517d9711f2"
+      ],
+      "ss453-q42:prompt": [
+        2486400,
+        37824,
+        "c913eced9c0125cb7ae8a83acf7f0bc16faf20e8d1b344d1731e1510d0355e39"
+      ],
+      "ss453-q42:answer": [
+        2524224,
+        38784,
+        "26a0445fa5b347a425b13ddadebab269ccee776598c3f3df49b84e6bc58bc76a"
+      ],
+      "ss453-q43:prompt": [
+        2563008,
+        39744,
+        "4c8c26d18b67a54b15129a83058909b2c072ec153945d99f588f35632aea3598"
+      ],
+      "ss453-q43:answer": [
+        2602752,
+        39936,
+        "9a2babec5b4ff39f671382257a19e7107b251b71a8e33a78dc9dcff297aa0594"
+      ],
+      "ss453-q44:prompt": [
+        2642688,
+        46656,
+        "c19169d3b368585558f8849cd0d611626ff0be3a27cf56222443e5387e1cd330"
+      ],
+      "ss453-q44:answer": [
+        2689344,
+        40512,
+        "6cc8e9b7c0385eadb67a9107caae8cd5eca8ef395bc2c7124e42fb982081f902"
+      ],
+      "ss453-q45:prompt": [
+        2729856,
+        46272,
+        "78bd315055aab6e11ea2363fac808ea2790094db6c56393fb7329db1a51b9923"
+      ],
+      "ss453-q45:answer": [
+        2776128,
+        44160,
+        "e2052891f8d896035c227a5bf187cd2d66580200ffd154fdfe1bbdb105bd6b6e"
+      ],
+      "ss453-q46:prompt": [
+        2820288,
+        41088,
+        "a9d41445cfdd27848515318296eb267b032a0a43248ae840e3688ca3e4a06e76"
+      ],
+      "ss453-q46:answer": [
+        2861376,
+        37440,
+        "067ea71763f51205dcc29f628380659eb1647b0f756bf48eb4b012767b4081bd"
+      ],
+      "ss453-q47:prompt": [
+        2898816,
+        49536,
+        "d48b0b42f50cfa38a72805652120a59f2f00c3e090f6167c2449fd76e6e7db4c"
+      ],
+      "ss453-q47:answer": [
+        2948352,
+        48960,
+        "17b2eb248766699354ec41259b8e8dcd952c5917d84e0739c5dfff815d0aee36"
+      ],
+      "ss453-q48:prompt": [
+        2997312,
+        43776,
+        "29ee8a83ca648f8cdaef48a8c0b4c3743081262fb691e5fca1e4215da2cc300c"
+      ],
+      "ss453-q48:answer": [
+        3041088,
+        41856,
+        "ca5c042d9ac9c950688e0f5e41ac1667ec0082985b1948e17064e32262606025"
+      ],
+      "ss453-q49:prompt": [
+        3082944,
+        44544,
+        "2abd189b54d48667e9a7a35fc07b6a73125a46aeaca785c97a5787f6b8298850"
+      ],
+      "ss453-q49:answer": [
+        3127488,
+        41856,
+        "9337a02e5d07a2b20b730eb3b4180cccbee6600956a65d0ffd431970bc6f1247"
+      ],
+      "ss453-q50:prompt": [
+        3169344,
+        54336,
+        "c19328c605e1fe498df755630c3f6c3fb184ccd70ef0aae205d33617f46d33a4"
+      ],
+      "ss453-q50:answer": [
+        3223680,
+        52800,
+        "fac168628966f21d0e8e46497e79c75cd577161742898790beb0068f76caf613"
+      ]
+    }
+  }
+}
