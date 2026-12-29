@@ -8,6 +8,8 @@ const server=http.createServer((req,res)=>{
  if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return;}
  fs.readFile(file,(error,body)=>{if(error){res.writeHead(404).end();return;}res.setHeader('Content-Type',types[path.extname(file)]||'application/octet-stream');res.end(body);});
 });
+const expectedTotal=Number(fs.readFileSync(path.join(root,'sentence-structure.html'),'utf8').match(/data-lesson-count>(\d+)</)[1]);
+assert.equal(JSON.parse(fs.readFileSync(path.join(root,'assets/sentence-structure/library/manifest.json'),'utf8')).lessons.length,expectedTotal);
 let browser;
 (async()=>{
  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
@@ -37,7 +39,7 @@ window.coastTest={
  const map=page.locator('[data-sentence-map]'),viewport=page.locator('.expression-map-viewport');
  await map.scrollIntoViewIfNeeded();await viewport.focus();
  assert.equal(await page.locator('.expression-map-stone').count(),180);
- assert.equal(await page.locator('[data-remaining-lesson-grid] [data-open-lesson]').count(),165);
+ assert.equal(await page.locator('[data-remaining-lesson-grid] [data-open-lesson]').count(),expectedTotal-180);
  await page.locator('.expression-map-picker select').selectOption('ss31');await page.waitForTimeout(3400);
  assert.equal(await page.locator('[data-map-level="30"]').getAttribute('data-arrived'),'true');
  await viewport.evaluate(el=>{el.scrollTop=1950*Number(document.querySelector('[data-sentence-map]').dataset.scale);});

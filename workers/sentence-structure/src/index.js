@@ -3,7 +3,9 @@ import { answersEquivalent, normalizeAnswerText } from "../../shared-answer-comp
 
 const SERVICE_NAME = "edmund-sentence-structure";
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
-const LESSON_IDS = new Set(Array.from({ length: 345 }, (_, index) => `ss${index + 1}`));
+// Only admit lessons whose validated answers have been deployed.
+const LESSON_IDS = new Set(Object.keys(ACCEPTED_ANSWERS)
+  .filter(id => id.endsWith("-q50")).map(id => id.slice(0, -4)));
 const CONTENT_VERSION = "1";
 const QUESTIONS_PER_LESSON = 50;
 const SECTION_BOOKMARK_ID = "__section__";
@@ -11,8 +13,8 @@ const CONTROL_RE = /[\u0000-\u001f\u007f]/;
 const MAX_LOGIN_BODY_BYTES = 4096;
 const MAX_ATTEMPT_BODY_BYTES = 128 * 1024;
 const MAX_ATTEMPT_RESULT_BYTES = 96 * 1024;
-const MAX_BOOKMARK_BODY_BYTES = 2 * 1024 * 1024;
-const MAX_BOOKMARKS = 20000;
+const MAX_BOOKMARK_BODY_BYTES = 6 * 1024 * 1024;
+const MAX_BOOKMARKS = 60000;
 const BOOKMARK_PAGE_SIZE = 900;
 const MAX_PAGE_SIZE = 100;
 const MAX_ADMIN_ATTEMPTS = 100;

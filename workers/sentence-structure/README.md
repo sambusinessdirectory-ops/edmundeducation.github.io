@@ -18,10 +18,12 @@ First apply the repository's shared Flashcard account migration if it is not
 already installed. Then run `../../supabase-sentence-structure.sql` in a
 private Supabase SQL session.
 
-For an existing production installation that already supports `ss1`–`ss275`,
-apply only the latest forward migration
-`../../supabase-sentence-structure-lessons-276-345.sql`. It widens the permitted
-lesson IDs and bookmark capacity without deleting attempts or bookmarks.
+An installation at `ss275` first needs
+`../../supabase-sentence-structure-lessons-276-345.sql`. For an installation at
+`ss345`, apply `../../supabase/migrations/20261229085830_sentence_structure_lessons_346_1086.sql`.
+The latter permits IDs up to `ss1086` and preserves attempts and bookmarks.
+The Worker accepts the lesson IDs present in its generated answer catalogue.
+Verify the migration before rolling out an expanded catalogue.
 
 The migration creates:
 
@@ -143,12 +145,12 @@ The `PUT` body is the exact frontend shape:
 ```
 
 Attempt UUIDs are client-generated but the student owner always comes from the
-validated bearer token. Only catalog version `1`, lessons `ss1`–`ss345`, their
+validated bearer token. Only catalog version `1`, the published lessons, their
 exact 50 question IDs per lesson, and answers accepted by the published catalog can be
 credited as correct. Progress cannot lose previously correct IDs and completed
 attempts are immutable, making a retry after a lost response safe. Result JSON
 is capped at 96 KiB and 250 round summaries, writes are rate limited, and the
-database retains at most 1,000 attempts per student. Bodies and all nested
+database retains at most 5,000 attempts per student. Bodies and all nested
 arrays, strings, identifiers, timestamps, counts, and result snapshots are
 bounded and validated before the database RPC is called.
 
@@ -159,7 +161,7 @@ bounded and validated before the database RPC is called.
 
 `PUT` atomically replaces the student's list. Each item has exactly
 `lessonId`, `questionId`, and boolean `includeAnswer`; duplicates and more than
-20,000 items are rejected. Existing bookmark creation timestamps survive updates.
+60,000 items are rejected. The request and normalised JSON are each limited to 6 MiB. Existing bookmark creation timestamps survive updates.
 
 ### Administrator progress view
 

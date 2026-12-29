@@ -2,6 +2,12 @@
 
 import { readFile, writeFile } from "node:fs/promises";
 
+import { pathToFileURL } from "node:url";
+import { readdir } from "node:fs/promises";
+
+// IDs 5–345 keep their byte-stable historical bundle. New long-form lessons
+// go directly into the lazy library and Worker catalogue, never a login script.
+export const PUBLISHED_THROUGH = 350;
 const root = new URL("../", import.meta.url);
 const lessonDirectory = new URL("sentence-structure-lessons/", import.meta.url);
 const outputUrl = new URL("sentence-structure-lessons-5-345.js", root);
@@ -285,22 +291,78 @@ function validateLesson(lesson, number) {
   return lesson;
 }
 
-const lessons = [];
-for (let number = FIRST_LESSON; number <= LAST_LESSON; number += 1) {
-  const filename = `ss${String(number).padStart(2, "0")}.json`;
-  const lesson = normalizeStudentNames(JSON.parse(await readFile(new URL(filename, lessonDirectory), "utf8")));
-  lessons.push(validateLesson(lesson, number));
+function validateRecording(lesson) {
+  const { id, source, questions, examples, benefits, narration } = lesson;
+  requireCondition(source.briefPage === lesson.order - LAST_LESSON && /^[a-f0-9]{64}$/.test(source.sha256),
+    `${id}: worksheet provenance`);
+  requireCondition(benefits.length >= 3 && benefits.length <= 6, `${id}: expected three to six benefits`);
+  requireCondition(narration?.engine === "Kokoro v1.0" && narration.file === id + "." + narration.sha256.slice(0, 32) + ".bin"
+    && /^[a-f0-9]{64}$/.test(narration.sha256), `${id}: recording pack`);
+  const keys = examples.map(row => row.id);
+  for (const q of questions) {
+    requireCondition(q.starter === q.answer.match(/^[A-Za-z0-9]+(?:[-'’][A-Za-z0-9]+)*/u)?.[0], `${q.id}: first word`);
+    requireCondition(q.prompt !== q.answer && q.answer.includes(q.highlight), `${q.id}: rewrite and exact target`);
+    keys.push(q.id + ":prompt", q.id + ":answer");
+  }
+  requireCondition(Object.keys(narration.ranges).length === keys.length, `${id}: recording count`);
+  const seen = new Map();
+  let next = 0;
+  for (const key of keys) {
+    const [offset, size, hash] = narration.ranges[key] || [];
+    requireCondition(Number.isSafeInteger(offset) && Number.isSafeInteger(size) && size > 0
+      && /^[a-f0-9]{64}$/.test(hash), `${key}: recording range`);
+    if (seen.has(hash)) {
+      requireCondition(seen.get(hash) === offset + ":" + size, `${key}: inconsistent reused recording`);
+    } else {
+      requireCondition(offset === next, `${key}: range gap`);
+      next += size;
+      seen.set(hash, offset + ":" + size);
+    }
+  }
+  requireCondition(next === narration.bytes, `${id}: incomplete recording coverage`);
 }
 
-const output = `// Generated from tools/sentence-structure-lessons/ss05.json through ss345.json.\n`
-  + `// Run tools/build-sentence-structure-expansion.mjs after editing an imported lesson.\n`
-  + `(function () {\n`
-  + `  "use strict";\n`
-  + `  window.EDMUND_SENTENCE_STRUCTURE_EXPANSION = Object.freeze(${JSON.stringify(lessons)});\n`
-  + `})();\n`;
+async function readLessons(from, to) {
+  const lessons = [];
+  for (let number = from; number <= to; number++) {
+    const filename = `ss${String(number).padStart(2, "0")}.json`;
+    const lesson = normalizeStudentNames(JSON.parse(await readFile(new URL(filename, lessonDirectory), "utf8")));
+    lessons.push(validateLesson(lesson, number));
+    if (number > LAST_LESSON) validateRecording(lesson);
+  }
+  return lessons;
+}
 
-await writeFile(outputUrl, output, "utf8");
-console.log(
-  `Generated ${lessons.length} Sentence Structure lessons with `
-  + `${lessons.reduce((total, lesson) => total + lesson.questions.length, 0)} questions.`
-);
+export async function appendAuthoredLessons(target) {
+  requireCondition(target.length === LAST_LESSON, "Missing legacy lessons");
+  requireCondition(PUBLISHED_THROUGH >= LAST_LESSON && PUBLISHED_THROUGH <= 1086, "Unsupported range");
+  const rows = await readLessons(LAST_LESSON + 1, PUBLISHED_THROUGH);
+  const slugs = new Set(target.map(item => item.slug));
+  for (const lesson of rows) {
+    requireCondition(!slugs.has(lesson.slug), `${lesson.id}: duplicate slug`);
+    slugs.add(lesson.slug);
+    target.push(lesson);
+  }
+  return target;
+}
+
+async function main() {
+  const names = (await readdir(lessonDirectory)).filter(name => /^ss[0-9]+\.json$/.test(name));
+  requireCondition(names.length === PUBLISHED_THROUGH - FIRST_LESSON + 1, "Check lesson inventory");
+  const lessons = await readLessons(FIRST_LESSON, LAST_LESSON);
+  await readLessons(LAST_LESSON + 1, PUBLISHED_THROUGH);
+  const output = `// Generated from tools/sentence-structure-lessons/ss05.json through ss345.json.\n`
+    + `// Run tools/build-sentence-structure-expansion.mjs after editing an imported lesson.\n`
+    + `(function () {\n`
+    + `  "use strict";\n`
+    + `  window.EDMUND_SENTENCE_STRUCTURE_EXPANSION = Object.freeze(${JSON.stringify(lessons)});\n`
+    + `})();\n`;
+
+  await writeFile(outputUrl, output, "utf8");
+  console.log(
+    `Generated ${lessons.length} Sentence Structure lessons with `
+    + `${lessons.reduce((total, lesson) => total + lesson.questions.length, 0)} questions.`
+  );
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

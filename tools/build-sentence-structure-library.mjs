@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { appendAuthoredLessons } from "./build-sentence-structure-expansion.mjs";
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import vm from 'node:vm';
@@ -13,6 +14,7 @@ for (const file of ['sentence-structure-lessons-5-345.js', 'sentence-structure-d
   vm.runInContext(await readFile(new URL(file, root), 'utf8'), sandbox);
 }
 const { version, lessons } = sandbox.window.EDMUND_SENTENCE_STRUCTURE_DATA;
+await appendAuthoredLessons(lessons);
 const files = new Map();
 function asset(name, data) {
   const body = JSON.stringify(data) + '\n';

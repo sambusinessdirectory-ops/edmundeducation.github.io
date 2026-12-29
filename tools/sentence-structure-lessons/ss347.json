@@ -1,0 +1,1751 @@
+{
+  "id": "ss347",
+  "order": 347,
+  "slug": "found-oneself-verb-ing",
+  "title": "「found oneself + V-ing」發現自己不知不覺在做某事",
+  "titleZh": "「found oneself + V-ing」發現自己不知不覺在做某事",
+  "titleEn": "Using “found oneself + V-ing” to describe an unexpected action",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss347-formula-01",
+      "formula": "Subject + found + reflexive pronoun + V-ing",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss347-example-01",
+      "en": "I found myself agreeing with an argument I had once rejected.",
+      "zh": "我發現自己竟然認同一個曾經反對的論點。",
+      "highlight": "found myself agreeing"
+    },
+    {
+      "id": "ss347-example-02",
+      "en": "We found ourselves singing along to the last song.",
+      "zh": "唱到最後一首歌時，我們發現自己也跟着唱了起來。",
+      "highlight": "found ourselves singing"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss347-benefit-01",
+      "zh": "寫故事時，你可以同時交代人物正在做甚麼，以及他何時察覺自己的舉動。「I was smiling」只描寫笑容，「I found myself smiling」則讓讀者知道，連我自己也剛察覺我在微笑。",
+      "en": "In a story, you can show an action and the moment someone notices it. “I was smiling” describes the smile. “I found myself smiling” lets the reader share the moment I noticed it.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss347-benefit-02",
+      "zh": "寫感想時，你可以用這個句型帶出自己也意想不到的轉變。例句中的 agreeing 與 had once rejected 互相呼應，讀者便看得出你的看法前後有何不同。",
+      "en": "When you reflect on a change of mind, you can show why it surprised you. In the first example, “agreeing” and “had once rejected” show how your view has changed.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss347-benefit-03",
+      "zh": "要寫一個人察覺自己正在做甚麼，可以用這個句型精簡句子。「She realised that she was whispering」可以改成「She found herself whispering」，省去重複的主語 she。",
+      "en": "When the same person notices and performs the action, you can shorten the sentence. “She realised that she was whispering” becomes “She found herself whispering”, so you only need “she” once.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss347-benefit-04",
+      "zh": "描寫一群人的反應時，ourselves 和 themselves 能交代敍述者有沒有參與。寫「We found ourselves cheering」，讀者便知道你也跟着歡呼。",
+      "en": "When you describe a group reaction, “ourselves” and “themselves” show whether you took part. “We found ourselves cheering” tells the reader that you joined in.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss347-rule-01",
+      "zh": "句型名稱中的 oneself 代表反身代名詞。請按主語選用相應的形式，例如【I → myself】、【he → himself】、【she → herself】、【we → ourselves】和【they → themselves】。單指一人的 you 配 yourself，指多人的 you 配 yourselves。",
+      "en": "Choose the reflexive pronoun that matches the subject. Use “myself” with “I”, “himself” with “he”, “herself” with “she”, “ourselves” with “we” and “themselves” with “they”. Use “yourself” for one person and “yourselves” for more than one.",
+      "examples": [
+        "You found yourself laughing.",
+        "You both found yourselves laughing."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss347-rule-02",
+      "zh": "本課用 find 的過去式 found。把所察覺的動作改成動詞的 -ing 形式，直接放在反身代名詞後。原句若用 was 或 were 加動詞的 -ing 形式，只須省去這個 was 或 were。其他部分的時態和用字要保留。",
+      "en": "Use “found”, the past form of “find”. Put the -ing form of the action you noticed directly after the reflexive pronoun. If the action already has “was” or “were” before an -ing form, drop that “was” or “were”. Keep the other parts of the sentence.",
+      "examples": [
+        "Ben realised he was nodding.",
+        "Ben found himself nodding.",
+        "I found myself trying to remember her name."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss347-rule-03",
+      "zh": "主語必須是做出該動作的人。「Lucy found herself waving」表示露西自己在揮手。「Lucy found her younger sister waving」則是她的妹妹在揮手，意思不同。",
+      "en": "Check who performs the action. In “Lucy found herself waving”, Lucy waves. In “Lucy found her younger sister waving”, her sister waves. Changing the person changes the meaning.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss347-rule-04",
+      "zh": "留意動作發生的情況。這個句型常用來寫自己無意中做了某事，或發現自己竟然在做某事。若原句只說某人按計劃行事，改用這個句型便可能加添原文沒有的意思。",
+      "en": "Use this pattern when someone notices an action that came naturally or unexpectedly. If a sentence simply describes a planned action, this pattern may add an idea that was missing from the original.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss347-rule-05",
+      "zh": "句型「Before I knew it」着重事情發生得很快，還未回過神來，事情已經發生。「found myself + V-ing」則着重我察覺自己在做甚麼。「ended up + V-ing」交代事情最後的結果。",
+      "en": "“Before I knew it” draws attention to how quickly something happened. “I found myself” draws attention to what I noticed myself doing. “I ended up” tells the reader what I finally did.",
+      "examples": [
+        "Before I knew it, the show was over.",
+        "I found myself clapping.",
+        "I ended up staying for the next show."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss347-rule-06",
+      "zh": "若同時察覺自己在做兩件事，兩個動詞都用 -ing 形式。若第一個動作發生在察覺之前，就保留原來的時態。原句有 had promised 或 had planned 等字眼時，也要保留。",
+      "en": "If you notice yourself doing two things at once, use the -ing form for both actions. If one action happened earlier, keep its original tense. Keep forms such as “had promised” and “had planned” too.",
+      "examples": [
+        "I found myself smiling and waving.",
+        "We heard the tune and found ourselves singing.",
+        "She found herself doing exactly what she had promised to avoid."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用 found 加上配合主語的反身代名詞和動詞的 -ing 形式，改寫以下句子。",
+      "保留原句中的人物、時間、地點和其他重要資料。如題目有兩句，請合併成一句。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item using “found” followed by the correct reflexive pronoun and the -ing form of the verb.",
+      "Keep the people, time, place and other important details. If there are two sentences, combine them into one.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss347-q01",
+      "number": 1,
+      "prompt": "I realised that I was humming a tune.",
+      "promptZh": "我察覺自己正在哼一段旋律。",
+      "starter": "I",
+      "answer": "I found myself humming a tune.",
+      "answerZh": "我發現自己在哼着一段旋律。",
+      "highlight": "found myself humming",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q02",
+      "number": 2,
+      "prompt": "Amy caught herself smiling.",
+      "promptZh": "艾米察覺自己在微笑。",
+      "starter": "Amy",
+      "answer": "Amy found herself smiling.",
+      "answerZh": "艾米發現自己在微笑。",
+      "highlight": "found herself smiling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q03",
+      "number": 3,
+      "prompt": "Tom noticed that he was tapping his desk.",
+      "promptZh": "湯姆留意到自己在輕敲書桌。",
+      "starter": "Tom",
+      "answer": "Tom found himself tapping his desk.",
+      "answerZh": "湯姆發現自己在輕敲書桌。",
+      "highlight": "found himself tapping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q04",
+      "number": 4,
+      "prompt": "We started laughing again without meaning to.",
+      "promptZh": "我們不由自主地又笑了起來。",
+      "starter": "We",
+      "answer": "We found ourselves laughing again.",
+      "answerZh": "我們不知不覺又笑了起來。",
+      "highlight": "found ourselves laughing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q05",
+      "number": 5,
+      "prompt": "The children realised they were whispering in the library.",
+      "promptZh": "孩子們察覺自己正在圖書館裏低聲說話。",
+      "starter": "The",
+      "answer": "The children found themselves whispering in the library.",
+      "answerZh": "孩子們發現自己在圖書館裏低聲說話。",
+      "highlight": "found themselves whispering",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q06",
+      "number": 6,
+      "prompt": "He caught himself cheering for the other team.",
+      "promptZh": "他察覺自己竟然在為另一隊打氣。",
+      "starter": "He",
+      "answer": "He found himself cheering for the other team.",
+      "answerZh": "他發現自己在為另一隊打氣。",
+      "highlight": "found himself cheering",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q07",
+      "number": 7,
+      "prompt": "To my surprise, I was enjoying the soup.",
+      "promptZh": "令我意外的是，我竟然喜歡喝這碗湯。",
+      "starter": "To",
+      "answer": "To my surprise, I found myself enjoying the soup.",
+      "answerZh": "令我意外的是，我發現自己喜歡喝這碗湯。",
+      "highlight": "found myself enjoying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q08",
+      "number": 8,
+      "prompt": "Kelly noticed that she was dancing to the music.",
+      "promptZh": "嘉莉留意到自己正在隨着音樂起舞。",
+      "starter": "Kelly",
+      "answer": "Kelly found herself dancing to the music.",
+      "answerZh": "嘉莉發現自己正隨着音樂起舞。",
+      "highlight": "found herself dancing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q09",
+      "number": 9,
+      "prompt": "Without meaning to, they started walking faster.",
+      "promptZh": "他們無意中加快了腳步。",
+      "starter": "They",
+      "answer": "They found themselves walking faster.",
+      "answerZh": "他們不知不覺加快了腳步。",
+      "highlight": "found themselves walking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q10",
+      "number": 10,
+      "prompt": "My brother and I realised we were talking at the same time.",
+      "promptZh": "我和哥哥察覺大家正同時說話。",
+      "starter": "My",
+      "answer": "My brother and I found ourselves talking at the same time.",
+      "answerZh": "我和哥哥發現大家都在同一時間開口說話。",
+      "highlight": "found ourselves talking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q11",
+      "number": 11,
+      "prompt": "As the bus left the station, I noticed I was waving.",
+      "promptZh": "巴士駛離車站時，我留意到自己在揮手。",
+      "starter": "As",
+      "answer": "As the bus left the station, I found myself waving.",
+      "answerZh": "巴士駛離車站時，我發現自己在揮手。",
+      "highlight": "found myself waving",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q12",
+      "number": 12,
+      "prompt": "You caught yourself checking your phone again, Peter.",
+      "promptZh": "彼得，你察覺自己又在查看手機。",
+      "starter": "You",
+      "answer": "You found yourself checking your phone again, Peter.",
+      "answerZh": "彼得，你發現自己又在查看手機。",
+      "highlight": "found yourself checking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q13",
+      "number": 13,
+      "prompt": "The twins heard the music. They started singing along without meaning to.",
+      "promptZh": "這對雙胞胎聽到音樂。他們不由自主地跟着唱了起來。",
+      "starter": "The",
+      "answer": "The twins heard the music and found themselves singing along.",
+      "answerZh": "這對雙胞胎聽到音樂，發現自己也跟着唱了起來。",
+      "highlight": "found themselves singing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q14",
+      "number": 14,
+      "prompt": "To her surprise, Lily realised she cared about the villain.",
+      "promptZh": "令莉莉意外的是，她察覺自己竟然關心故事裏的反派。",
+      "starter": "To",
+      "answer": "To her surprise, Lily found herself caring about the villain.",
+      "answerZh": "莉莉意外地發現，自己竟然關心起故事裏的反派來。",
+      "highlight": "found herself caring",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss347-q15",
+      "number": 15,
+      "prompt": "At the museum, we became aware that we were speaking very softly.",
+      "promptZh": "在博物館裏，我們察覺自己說話的聲音很輕。",
+      "starter": "At",
+      "answer": "At the museum, we found ourselves speaking very softly.",
+      "answerZh": "在博物館裏，我們發現自己說話的聲音很輕。",
+      "highlight": "found ourselves speaking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q16",
+      "number": 16,
+      "prompt": "When his baby sister laughed, Ryan caught himself laughing too.",
+      "promptZh": "賴恩的小妹妹笑起來時，他察覺自己也在笑。",
+      "starter": "When",
+      "answer": "When his baby sister laughed, Ryan found himself laughing too.",
+      "answerZh": "賴恩的小妹妹笑起來時，他發現自己也跟着笑了。",
+      "highlight": "found himself laughing too",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q17",
+      "number": 17,
+      "prompt": "What surprised me at the market? I was looking for the very fruit I used to hate.",
+      "promptZh": "在街市裏，有甚麼令我意外？我竟然在找以前討厭的那種水果。",
+      "starter": "At",
+      "answer": "At the market, I found myself looking for the very fruit I used to hate.",
+      "answerZh": "在街市裏，我發現自己竟然在找以前討厭的那種水果。",
+      "highlight": "found myself looking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q18",
+      "number": 18,
+      "prompt": "You both noticed that you were copying the same pose.",
+      "promptZh": "你們兩人都留意到自己在模仿同一個姿勢。",
+      "starter": "You",
+      "answer": "You both found yourselves copying the same pose.",
+      "answerZh": "你們兩人發現自己都在模仿同一個姿勢。",
+      "highlight": "found yourselves copying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q19",
+      "number": 19,
+      "prompt": "The players saw the score. They realised they were holding their breath.",
+      "promptZh": "球員看見比數。他們察覺自己都屏住了呼吸。",
+      "starter": "The",
+      "answer": "The players saw the score and found themselves holding their breath.",
+      "answerZh": "球員看見比數，發現自己都屏住了呼吸。",
+      "highlight": "found themselves holding",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q20",
+      "number": 20,
+      "prompt": "On her day off, my aunt began to think about work without meaning to.",
+      "promptZh": "姨母放假那天，無意中想起工作。",
+      "starter": "On",
+      "answer": "On her day off, my aunt found herself thinking about work.",
+      "answerZh": "姨母放假那天，不知不覺想起工作。",
+      "highlight": "found herself thinking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q21",
+      "number": 21,
+      "prompt": "I had planned to listen, but to my surprise I was asking the first question.",
+      "promptZh": "我本來打算聽別人說，沒想到自己竟然第一個發問。",
+      "starter": "I",
+      "answer": "I had planned to listen, but I found myself asking the first question.",
+      "answerZh": "我本來打算聽別人說，卻發現自己竟然第一個發問。",
+      "highlight": "found myself asking",
+      "acceptedAnswers": [
+        "I had planned to listen, but to my surprise I found myself asking the first question."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q22",
+      "number": 22,
+      "prompt": "Halfway through the race, Leo became aware that he was running beside his coach.",
+      "promptZh": "比賽進行到一半時，里奧察覺自己正跟教練並肩跑。",
+      "starter": "Halfway",
+      "answer": "Halfway through the race, Leo found himself running beside his coach.",
+      "answerZh": "比賽進行到一半時，里奧發現自己正跟教練並肩跑。",
+      "highlight": "found himself running",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q23",
+      "number": 23,
+      "prompt": "When the lights went out, the guests moved closer together without thinking.",
+      "promptZh": "燈熄滅時，賓客不自覺地互相靠近。",
+      "starter": "When",
+      "answer": "When the lights went out, the guests found themselves moving closer together.",
+      "answerZh": "燈熄滅時，賓客發現大家都不自覺地靠近了對方。",
+      "highlight": "found themselves moving",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q24",
+      "number": 24,
+      "prompt": "Rachel got off the train. She then realised she was heading for the wrong exit.",
+      "promptZh": "麗素下了列車。她隨即察覺自己正走向錯誤的出口。",
+      "starter": "Rachel",
+      "answer": "Rachel got off the train and found herself heading for the wrong exit.",
+      "answerZh": "麗素下了列車後，發現自己正走向錯誤的出口。",
+      "highlight": "found herself heading",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q25",
+      "number": 25,
+      "prompt": "What surprised us during the debate? We were defending the other side.",
+      "promptZh": "辯論期間，有甚麼令我們意外？我們竟然在替對方辯護。",
+      "starter": "During",
+      "answer": "During the debate, we found ourselves defending the other side.",
+      "answerZh": "辯論期間，我們發現自己竟然在替對方辯護。",
+      "highlight": "found ourselves defending",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q26",
+      "number": 26,
+      "prompt": "Even at home, the chef caught himself arranging the food as he did at the restaurant.",
+      "promptZh": "即使在家，這位廚師也察覺自己會像在餐廳一樣擺盤。",
+      "starter": "Even",
+      "answer": "Even at home, the chef found himself arranging the food as he did at the restaurant.",
+      "answerZh": "即使在家，這位廚師也發現自己會像在餐廳一樣擺盤。",
+      "highlight": "found himself arranging",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q27",
+      "number": 27,
+      "prompt": "She rarely spoke in meetings, yet she was surprised to realise she was leading the discussion.",
+      "promptZh": "她很少在會議上發言，這次卻意外地察覺自己在主持討論。",
+      "starter": "She",
+      "answer": "She rarely spoke in meetings, yet she found herself leading the discussion.",
+      "answerZh": "她很少在會議上發言，卻發現自己竟然在主持討論。",
+      "highlight": "found herself leading",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q28",
+      "number": 28,
+      "prompt": "For the third time that morning, I noticed that I was typing my old password.",
+      "promptZh": "那天早上，我第三次留意到自己在輸入舊密碼。",
+      "starter": "For",
+      "answer": "For the third time that morning, I found myself typing my old password.",
+      "answerZh": "那天早上，我第三次發現自己在輸入舊密碼。",
+      "highlight": "found myself typing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss347-q29",
+      "number": 29,
+      "prompt": "Outside the theatre, the visitors started tapping their feet to the music without meaning to.",
+      "promptZh": "在劇院外，訪客不自覺地用腳跟着音樂打拍子。",
+      "starter": "Outside",
+      "answer": "Outside the theatre, the visitors found themselves tapping their feet to the music.",
+      "answerZh": "在劇院外，訪客發現自己正用腳跟着音樂打拍子。",
+      "highlight": "found themselves tapping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q30",
+      "number": 30,
+      "prompt": "Although we knew the ending, we were surprised to realise that we were hoping for a different one.",
+      "promptZh": "雖然我們知道結局，卻意外地察覺自己仍在盼望會有另一個結局。",
+      "starter": "Although",
+      "answer": "Although we knew the ending, we found ourselves hoping for a different one.",
+      "answerZh": "雖然我們知道結局，卻發現自己仍然盼望會有另一個結局。",
+      "highlight": "found ourselves hoping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q31",
+      "number": 31,
+      "prompt": "When his name was called, Alan realised he was walking towards the stage.",
+      "promptZh": "有人叫到他的名字時，阿倫察覺自己正走向舞台。",
+      "starter": "When",
+      "answer": "When his name was called, Alan found himself walking towards the stage.",
+      "answerZh": "有人叫到他的名字時，阿倫發現自己正走向舞台。",
+      "highlight": "found himself walking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q32",
+      "number": 32,
+      "prompt": "I opened the old album. Then I caught myself smiling at a photo of my grandmother.",
+      "promptZh": "我打開舊相簿。接着，我察覺自己正對着祖母的照片微笑。",
+      "starter": "I",
+      "answer": "I opened the old album and found myself smiling at a photo of my grandmother.",
+      "answerZh": "我打開舊相簿，發現自己正對着祖母的照片微笑。",
+      "highlight": "found myself smiling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q33",
+      "number": 33,
+      "prompt": "Nina said that she noticed she was watching the same scene every evening.",
+      "promptZh": "妮娜說，她留意到自己每天晚上都在重看同一幕。",
+      "starter": "Nina",
+      "answer": "Nina said that she found herself watching the same scene every evening.",
+      "answerZh": "妮娜說，她發現自己每天晚上都會重看同一幕。",
+      "highlight": "found herself watching",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q34",
+      "number": 34,
+      "prompt": "As the last few boxes arrived, the volunteers realised they were sorting and packing at the same time.",
+      "promptZh": "最後幾箱物品送到時，義工察覺自己正同時進行分類和包裝。",
+      "starter": "As",
+      "answer": "As the last few boxes arrived, the volunteers found themselves sorting and packing at the same time.",
+      "answerZh": "最後幾箱物品送到時，義工發現自己正一邊分類，一邊包裝。",
+      "highlight": "found themselves sorting and packing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q35",
+      "number": 35,
+      "prompt": "You said you disliked mysteries, but you caught yourself trying to guess the ending, Jack.",
+      "promptZh": "傑克，你說自己不喜歡推理故事，卻察覺自己在猜結局。",
+      "starter": "You",
+      "answer": "You said you disliked mysteries, but you found yourself trying to guess the ending, Jack.",
+      "answerZh": "傑克，你說自己不喜歡推理故事，卻發現自己在猜結局。",
+      "highlight": "found yourself trying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q36",
+      "number": 36,
+      "prompt": "While we were cooking, my sister and I became aware that we were using exactly the same words as our mother.",
+      "promptZh": "煮飯時，我和姊姊察覺自己的用詞跟媽媽一模一樣。",
+      "starter": "While",
+      "answer": "While we were cooking, my sister and I found ourselves using exactly the same words as our mother.",
+      "answerZh": "煮飯時，我和姊姊發現自己的用詞跟媽媽一模一樣。",
+      "highlight": "found ourselves using",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q37",
+      "number": 37,
+      "prompt": "After the delay was announced, the passengers noticed that they were checking the flight information board every few minutes.",
+      "promptZh": "延誤消息公布後，乘客留意到自己每隔幾分鐘便會查看航班資訊顯示屏。",
+      "starter": "After",
+      "answer": "After the delay was announced, the passengers found themselves checking the flight information board every few minutes.",
+      "answerZh": "延誤消息公布後，乘客發現自己每隔幾分鐘便會查看航班資訊顯示屏。",
+      "highlight": "found themselves checking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q38",
+      "number": 38,
+      "prompt": "What surprised me on my first day at work? I was showing another new employee around.",
+      "promptZh": "我第一天上班時，有甚麼令我意外？我竟然在帶另一位新同事參觀工作環境。",
+      "starter": "On",
+      "answer": "On my first day at work, I found myself showing another new employee around.",
+      "answerZh": "我第一天上班，便發現自己竟然在帶另一位新同事參觀工作環境。",
+      "highlight": "found myself showing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q39",
+      "number": 39,
+      "prompt": "Neither of the two friends needed a new bag, but they caught themselves comparing prices.",
+      "promptZh": "兩個朋友都不需要新袋，卻察覺自己在比較價錢。",
+      "starter": "Neither",
+      "answer": "Neither of the two friends needed a new bag, but they found themselves comparing prices.",
+      "answerZh": "兩個朋友都不需要新袋，卻發現自己在比較價錢。",
+      "highlight": "found themselves comparing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q40",
+      "number": 40,
+      "prompt": "By the end of the lesson, Daniel realised he was enjoying a subject he had always disliked.",
+      "promptZh": "到了課堂快結束時，丹尼爾察覺自己竟然喜歡上了一門一直不喜歡的科目。",
+      "starter": "By",
+      "answer": "By the end of the lesson, Daniel found himself enjoying a subject he had always disliked.",
+      "answerZh": "到了課堂快結束時，丹尼爾發現自己竟然喜歡上了一門一直不喜歡的科目。",
+      "highlight": "found himself enjoying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss347-q41",
+      "number": 41,
+      "prompt": "We took a different route home. To our surprise, we were passing the same café again.",
+      "promptZh": "我們改走另一條路回家。沒想到，我們又經過同一家咖啡店。",
+      "starter": "We",
+      "answer": "We took a different route home and found ourselves passing the same café again.",
+      "answerZh": "我們改走另一條路回家，卻發現自己又經過同一家咖啡店。",
+      "highlight": "found ourselves passing",
+      "acceptedAnswers": [
+        "We took a different route home but found ourselves passing the same café again."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss347-q42",
+      "number": 42,
+      "prompt": "The coach admitted that he caught himself shouting advice even when he was watching the match at home.",
+      "promptZh": "教練承認，即使在家裏看比賽，他也察覺自己會不由自主地大聲給球員出主意。",
+      "starter": "The",
+      "answer": "The coach admitted that he found himself shouting advice even when he was watching the match at home.",
+      "answerZh": "教練承認，即使在家裏看比賽，他也發現自己會不由自主地大聲給球員出主意。",
+      "highlight": "found himself shouting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss347-q43",
+      "number": 43,
+      "prompt": "While I was explaining the rule to a classmate, I realised I was making the very mistake I had just described.",
+      "promptZh": "我向同學解釋這條規則時，察覺自己正犯着剛剛提過的錯誤。",
+      "starter": "While",
+      "answer": "While I was explaining the rule to a classmate, I found myself making the very mistake I had just described.",
+      "answerZh": "我向同學解釋這條規則時，發現自己正犯着剛剛提過的錯誤。",
+      "highlight": "found myself making",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss347-q44",
+      "number": 44,
+      "prompt": "Although she had gone in to buy bread, Ella caught herself reading the labels on six different jars of jam.",
+      "promptZh": "雖然艾拉是進店買麵包的，卻察覺自己在看六個不同果醬瓶上的標籤。",
+      "starter": "Although",
+      "answer": "Although she had gone in to buy bread, Ella found herself reading the labels on six different jars of jam.",
+      "answerZh": "雖然艾拉是進店買麵包的，卻發現自己在看六個不同果醬瓶上的標籤。",
+      "highlight": "found herself reading",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss347-q45",
+      "number": 45,
+      "prompt": "When the new plans were shown at the meeting, the residents were surprised to realise they were supporting an idea they had opposed for years.",
+      "promptZh": "會上展示新方案時，居民意外地察覺自己竟然支持一個多年來一直反對的構思。",
+      "starter": "When",
+      "answer": "When the new plans were shown at the meeting, the residents found themselves supporting an idea they had opposed for years.",
+      "answerZh": "會上展示新方案時，居民發現自己竟然支持一個多年來一直反對的構思。",
+      "highlight": "found themselves supporting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss347-q46",
+      "number": 46,
+      "prompt": "What surprised us as we cleared out the spare room? We were keeping things we had meant to give away.",
+      "promptZh": "我們清理家裏那間備用房時，有甚麼令我們意外？我們竟然把原本打算送人的東西留了下來。",
+      "starter": "As",
+      "answer": "As we cleared out the spare room, we found ourselves keeping things we had meant to give away.",
+      "answerZh": "我們清理家裏那間備用房時，發現自己竟然把原本打算送人的東西留了下來。",
+      "highlight": "found ourselves keeping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss347-q47",
+      "number": 47,
+      "prompt": "The students who had finished early noticed that they were checking and changing answers they had been sure of.",
+      "promptZh": "提早完成的學生留意到自己在檢查和修改本來很有把握的答案。",
+      "starter": "The",
+      "answer": "The students who had finished early found themselves checking and changing answers they had been sure of.",
+      "answerZh": "提早完成的學生發現自己在檢查和修改本來很有把握的答案。",
+      "highlight": "found themselves checking and changing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss347-q48",
+      "number": 48,
+      "prompt": "Maria told us that she realised she was following the very advice she had once ignored as a trainee.",
+      "promptZh": "瑪利亞告訴我們，她察覺自己竟然在聽從自己當實習生時曾經忽略的那項忠告。",
+      "starter": "Maria",
+      "answer": "Maria told us that she found herself following the very advice she had once ignored as a trainee.",
+      "answerZh": "瑪利亞告訴我們，她發現自己竟然在聽從自己當實習生時曾經忽略的那項忠告。",
+      "highlight": "found herself following",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss347-q49",
+      "number": 49,
+      "prompt": "My parents and I watched a film about our old neighbourhood. We caught ourselves pointing out shops that had closed years earlier.",
+      "promptZh": "我和父母看了一齣關於舊居一帶的電影。我們察覺自己正指出畫面上那些多年前已結業的店舖。",
+      "starter": "My",
+      "answer": "My parents and I watched a film about our old neighbourhood and found ourselves pointing out shops that had closed years earlier.",
+      "answerZh": "我和父母看了一齣關於舊居一帶的電影，發現大家正指出畫面上那些多年前已結業的店舖。",
+      "highlight": "found ourselves pointing out",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss347-q50",
+      "number": 50,
+      "prompt": "Although I had promised to let the younger volunteers lead, I was surprised to realise that I was giving instructions and deciding who should do each job.",
+      "promptZh": "雖然我答應了讓年輕一點的義工帶領大家，卻意外地察覺自己在發出指示，還在決定每項工作該由誰負責。",
+      "starter": "Although",
+      "answer": "Although I had promised to let the younger volunteers lead, I found myself giving instructions and deciding who should do each job.",
+      "answerZh": "雖然我答應了讓年輕一點的義工帶領大家，卻發現自己在發出指示，還在決定每項工作該由誰負責。",
+      "highlight": "found myself giving instructions and deciding",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Subject + found + reflexive pronoun + V-ing",
+  "example": "I found myself agreeing with an argument I had once rejected.",
+  "exampleZh": "我發現自己竟然認同一個曾經反對的論點。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss347.pdf",
+    "briefPage": 2,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "b8a6579aa7d49d36ada6eda8c34b69c0c8b62623dcee2204a1e0cf33bb68d2b6",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss347.874f36e933b0e1f898e91180b343b6bf.bin",
+    "bytes": 3922368,
+    "sha256": "874f36e933b0e1f898e91180b343b6bf19c2a046ea579c13a7574bc66fdb19e4",
+    "ranges": {
+      "ss347-example-01": [
+        0,
+        33408,
+        "0a4280045e78ce4cd4d0d21d8f0fe7b88c6bbd2529cdefd954363bf63dd24de5"
+      ],
+      "ss347-example-02": [
+        33408,
+        27264,
+        "a1503cc93c87dec647af6356a25739aa7085921fb5931aace1b8b9a1b3e69472"
+      ],
+      "ss347-q01:prompt": [
+        60672,
+        23040,
+        "0974dac0d69354e07ce16e48579f24660835c8029e48a25ca604bb70f6215c5d"
+      ],
+      "ss347-q01:answer": [
+        83712,
+        21120,
+        "9fe0db42f9535aac694e84c4cabdab4a6f87b04817c266ec39bccc5f4c0c925b"
+      ],
+      "ss347-q02:prompt": [
+        104832,
+        19584,
+        "f586af80c711256598dc413953947204278d96fc91c0ec9612d1a541c4fde34b"
+      ],
+      "ss347-q02:answer": [
+        124416,
+        19584,
+        "8934dd3d87a8654740a2b86c7b766b6ae8bc304b4919635ade552b796cfafb7c"
+      ],
+      "ss347-q03:prompt": [
+        144000,
+        24384,
+        "ce37406206d614a1c8cddf43ddf7263240124aada1dacbf18269faf8c1437c05"
+      ],
+      "ss347-q03:answer": [
+        168384,
+        23232,
+        "4993e61a7ea516b41aa5478436a1bbddeeaf9d3e71b027d7d8d4b1543b1eca24"
+      ],
+      "ss347-q04:prompt": [
+        191616,
+        25152,
+        "aa369538762d7b261c0c71393b694bfda513112c050e9af56466feae53c43f70"
+      ],
+      "ss347-q04:answer": [
+        216768,
+        22080,
+        "52f8793ff5def4424bd2822cefa0ecc1352a92dbf58bef802037626a8db972da"
+      ],
+      "ss347-q05:prompt": [
+        238848,
+        28800,
+        "90e022978709f69861529b86907401cd98ef1760b83ca362266e938e98367622"
+      ],
+      "ss347-q05:answer": [
+        267648,
+        28992,
+        "fec864206f36ab9723bd4febbd547e5a821d2a8db18ab826b874c6ea3ea11eb5"
+      ],
+      "ss347-q06:prompt": [
+        296640,
+        24576,
+        "2df761887a0facd6e38f51e6ec5de251941e76710704c2f15484f30f3149efcf"
+      ],
+      "ss347-q06:answer": [
+        321216,
+        24384,
+        "ae671396965b9f022fa6da08d79a0f7cc4dbbf46431feafe04f1ce6a22ab3f7d"
+      ],
+      "ss347-q07:prompt": [
+        345600,
+        25728,
+        "29ff9a9de8f5b0e3d5cd2af61527213ae8f43b3e33ac39785cdbdf8a01d7ee81"
+      ],
+      "ss347-q07:answer": [
+        371328,
+        29760,
+        "6601bc17c407158b5167f543163affa2255f92257ec80d9368938594a341e8a8"
+      ],
+      "ss347-q08:prompt": [
+        401088,
+        26112,
+        "5b5b19fdfcdf0bada46ea332d4dafa4b21edab94ac9356dd480fe146aa0e850a"
+      ],
+      "ss347-q08:answer": [
+        427200,
+        24576,
+        "7b3da484612a4e92cdb737aa79e96af924a1e8b2755be961d4dbfda9786ebe8e"
+      ],
+      "ss347-q09:prompt": [
+        451776,
+        27456,
+        "9aef88e77d1c7b7614cc98174526dd8358fbe4ebc2193e6559c1cfa93453ccc8"
+      ],
+      "ss347-q09:answer": [
+        479232,
+        22080,
+        "7bdfee06a0888a37fa31ab63b0aa4b294b8d15f3b83231ac8b8c65e7c47633ef"
+      ],
+      "ss347-q10:prompt": [
+        501312,
+        32256,
+        "ae916bac9a47ac148f628c392fc9ce0a1c902596e70f3451002e47931171ed14"
+      ],
+      "ss347-q10:answer": [
+        533568,
+        30912,
+        "8e62bb30f3adda77725bb8a647f173d2215d28c8d6bd73b1a4dcc38152a9cd89"
+      ],
+      "ss347-q11:prompt": [
+        564480,
+        30528,
+        "bccc0d6f41d30ea5d372eadf5d27bd7133d17064e225b8c9bd898da6862c2865"
+      ],
+      "ss347-q11:answer": [
+        595008,
+        30528,
+        "595733f608d87b616a0e81eaebf4f25cdbc90eff3ad8bc761dacfc0762acfaa7"
+      ],
+      "ss347-q12:prompt": [
+        625536,
+        27648,
+        "3574e2ba3e3726bb87a9d1facbc1abbd2c2c02e18b61e5bbc032bf74abe67a8c"
+      ],
+      "ss347-q12:answer": [
+        653184,
+        27648,
+        "3d7965c351b3200c7517f12fc0da63d2575602a94dcb92dd6f92c06aba7a9005"
+      ],
+      "ss347-q13:prompt": [
+        680832,
+        37632,
+        "061d1e58afb3b9361cc7d3f0078249058e564b21b930eeb5f168b4afdd8182f6"
+      ],
+      "ss347-q13:answer": [
+        718464,
+        31296,
+        "0c9e066dc48bea47ef04c1ac9d1555633961390bd8afff4bee6e32d94b3b9a07"
+      ],
+      "ss347-q14:prompt": [
+        749760,
+        30528,
+        "1507ebadbab73e913d8cc226993109ac45339397ce60f3d97791556eb9d5b862"
+      ],
+      "ss347-q14:answer": [
+        780288,
+        31872,
+        "44f60435e22bd0436d2d55038d4b6e527270e3a6a94d24b916a737fbd81eb046"
+      ],
+      "ss347-q15:prompt": [
+        812160,
+        33216,
+        "3d69c20f02e54904ea093b963f6c6145b659e239ff27d04d73e0bb4e5c1b077e"
+      ],
+      "ss347-q15:answer": [
+        845376,
+        30912,
+        "76997523fffa1862d5615037a9bc618668344f63f695a3a3a6d51e74ed30f0f1"
+      ],
+      "ss347-q16:prompt": [
+        876288,
+        33408,
+        "e2e7b70d5973bd113561b3b4d0926b3180ee75d13d2eb85952e2d2c70f244f30"
+      ],
+      "ss347-q16:answer": [
+        909696,
+        33600,
+        "8a551fffba2d7e7b6cc5a8f4766728df95b4f762c68a1d803f11e7a2956f8cc4"
+      ],
+      "ss347-q17:prompt": [
+        943296,
+        41280,
+        "3640032ab9fe139aa978793d626ab0940f78f0977939df73ff47231843936978"
+      ],
+      "ss347-q17:answer": [
+        984576,
+        37056,
+        "13d8994806d0673e5716087cb5534b8de6360a4e32896f9c6fa3e640d41eb21d"
+      ],
+      "ss347-q18:prompt": [
+        1021632,
+        27264,
+        "24fd640f0ef690b8465e540c8ed36f41c7ab263ff42d9be498b924a231af9b47"
+      ],
+      "ss347-q18:answer": [
+        1048896,
+        25920,
+        "e74e54223d51744426e59c8af1a26b453b5f938a8298402efa86b9f5969ec5c7"
+      ],
+      "ss347-q19:prompt": [
+        1074816,
+        33984,
+        "9ec920a8af9ca06d95ec829e664dd468195414fa3df75bbc2e5af227a6ee69ed"
+      ],
+      "ss347-q19:answer": [
+        1108800,
+        32832,
+        "2434aae77c5311c259e3de818a07c431abda0844ef475ea07c2fb8ccf33d0c07"
+      ],
+      "ss347-q20:prompt": [
+        1141632,
+        35328,
+        "8452970b49addfdc11c8b27dfc645857b0490e2e321fd60ecba1f1e371daba4e"
+      ],
+      "ss347-q20:answer": [
+        1176960,
+        31680,
+        "7de50981af22d397d00e7c62ff9af4ce8ddd690e98d189997d6a79f657f505b0"
+      ],
+      "ss347-q21:prompt": [
+        1208640,
+        40320,
+        "52616f9da916e7c90346ee41c599c37d997ee36c34f29fc2e33e2c656e3e510d"
+      ],
+      "ss347-q21:answer": [
+        1248960,
+        37440,
+        "f62e850e5e9c654f663c91822fe6c32c80fcce2fa5366b4b74de3893bacf465a"
+      ],
+      "ss347-q22:prompt": [
+        1286400,
+        41088,
+        "e6a3b80bece7ad5886061b4f62ce3e5b5d888a47c5b702ba3a6e651010d3c034"
+      ],
+      "ss347-q22:answer": [
+        1327488,
+        37440,
+        "83651646a69b1baa89f678fccd46630214a1b8aa39472322b495665c268cfd7e"
+      ],
+      "ss347-q23:prompt": [
+        1364928,
+        36288,
+        "598bc2d420c758fcb2bb077b83effaec419faa1050eb4630596fe5f210af80f6"
+      ],
+      "ss347-q23:answer": [
+        1401216,
+        36480,
+        "77e20c6af5528b68cd13c748459f72c3810386ef527d862c63944bc3e38a2490"
+      ],
+      "ss347-q24:prompt": [
+        1437696,
+        40512,
+        "44c323745d2bb54bbe91efcda4296a00e54b5ad44b106409caa958fd659d5ba3"
+      ],
+      "ss347-q24:answer": [
+        1478208,
+        35904,
+        "70a672dd039db34f530548d0643c32f7211e3f48cff3404905d9e4b781aef7cf"
+      ],
+      "ss347-q25:prompt": [
+        1514112,
+        35520,
+        "6e0c9275b473ada69ad4470d094a73f0109cf8f59dfc4edd5e8dfde53bcf0249"
+      ],
+      "ss347-q25:answer": [
+        1549632,
+        33024,
+        "12fc4058a55e7ed58523093db7f2d47e2d97d38f7337672ace11cb17b74c20dc"
+      ],
+      "ss347-q26:prompt": [
+        1582656,
+        41088,
+        "f08e0336143ec0a47f95579b2d2950358d001df6daacca8264e516ad6c9d917b"
+      ],
+      "ss347-q26:answer": [
+        1623744,
+        41472,
+        "19a705ec2e2877a31b08783363641fbebbd13117f1e618fd3b7bf680009dcf33"
+      ],
+      "ss347-q27:prompt": [
+        1665216,
+        44352,
+        "2faa71f4365ceebdc786df66b81c8a8a3783601e49b17a3017a8120410267aa7"
+      ],
+      "ss347-q27:answer": [
+        1709568,
+        37824,
+        "e71a2da5a8bd71947e90bba2de37a47305d939eb3c2caccc3460bfe2226d877c"
+      ],
+      "ss347-q28:prompt": [
+        1747392,
+        38592,
+        "ae9cd4328adba16366e1aea1c912094d6cd743bf86701cdcbd654ec5dc2f8510"
+      ],
+      "ss347-q28:answer": [
+        1785984,
+        37440,
+        "9092f3fefe879eff400195a84149caf8c593982d316af02d16eb5ebb82d68f45"
+      ],
+      "ss347-q29:prompt": [
+        1823424,
+        45504,
+        "a1f47ace8b77fa4745e3d36aece708dc90c61cc5e5e619f2455d6a13eaa77c66"
+      ],
+      "ss347-q29:answer": [
+        1868928,
+        40512,
+        "00289ac1e9991c869975fd607abb9d1d067f00a0b205c37f685eceaa4a94675a"
+      ],
+      "ss347-q30:prompt": [
+        1909440,
+        41664,
+        "515c6f67a025bc9b9b422af8d6ff5e467e55bd99693ffa6b2fcdd66727eef1ad"
+      ],
+      "ss347-q30:answer": [
+        1951104,
+        35328,
+        "1c97a5503a96197ea50e73edf70d94e050f74cdc4572757965ec34b4d35d1c02"
+      ],
+      "ss347-q31:prompt": [
+        1986432,
+        37056,
+        "6b028330993488cc5f8008a351700131e06f71cc2b7f275dbf783ed522fe73e9"
+      ],
+      "ss347-q31:answer": [
+        2023488,
+        37440,
+        "d3fa588b61802631a9b7833aff702f2a5a0e22fa1a7845306afcc5324b7f117e"
+      ],
+      "ss347-q32:prompt": [
+        2060928,
+        44160,
+        "88abf482410b0167c7469543952cf0049fc58c3c7f1b260b3d5fc4b1dae44187"
+      ],
+      "ss347-q32:answer": [
+        2105088,
+        41472,
+        "ce70a8ac4aa5cef4c00f12d8765840edea560fc1041a1df4fd002505d5259dfd"
+      ],
+      "ss347-q33:prompt": [
+        2146560,
+        34944,
+        "b83b79f93186b5ba449d80277bc3e38343b52b4b530c2fa5733b003b1f7c6303"
+      ],
+      "ss347-q33:answer": [
+        2181504,
+        35136,
+        "714d3e38383f842f055948afa88a5da479bc282cadcaeacdc66f66393f6cf672"
+      ],
+      "ss347-q34:prompt": [
+        2216640,
+        50880,
+        "b6a82f89fcc2611faec544e557b0eb1995c5feeede9e92f9b083faa29866da2c"
+      ],
+      "ss347-q34:answer": [
+        2267520,
+        50304,
+        "d028a13eafab9b1e8dd41cc63d9503a8d9475ba36f181c3281a4bc1b92bec523"
+      ],
+      "ss347-q35:prompt": [
+        2317824,
+        42048,
+        "f9f47fd61b5955c6cfe2c184cb71e8897520acc4c0ca55769e108d07e2ce9176"
+      ],
+      "ss347-q35:answer": [
+        2359872,
+        42432,
+        "c8fef741db63c0302dc731efe69cb741d8e44bef68690de11d8f204c7a9e742b"
+      ],
+      "ss347-q36:prompt": [
+        2402304,
+        49152,
+        "f7ae7c265caebc66e608b89cc8cb351d0ce171939f7dcbde6311b2b57c09ce49"
+      ],
+      "ss347-q36:answer": [
+        2451456,
+        47232,
+        "0358c400757315fd14880fbb25f18a9500e85ec38acddd6c8a17d18662b659d2"
+      ],
+      "ss347-q37:prompt": [
+        2498688,
+        54336,
+        "42eaa7342d7fdd1ec278c47ddb54eda2d04172acec8b67856a67d55db87a6c4a"
+      ],
+      "ss347-q37:answer": [
+        2553024,
+        53376,
+        "f657db2e63e15c156b9624182eb32a9ac3b6a5f5acc7c08aacaf1e77fb5af53d"
+      ],
+      "ss347-q38:prompt": [
+        2606400,
+        43968,
+        "3a6e500bf996a79fdde50f1fafbd8b6f6c755de4b730913abfeaa5996e9d42ef"
+      ],
+      "ss347-q38:answer": [
+        2650368,
+        40896,
+        "06a51ec11ce75ffd9323298481dc483c8bae20b0481208fa5b5fe6aa704a40ad"
+      ],
+      "ss347-q39:prompt": [
+        2691264,
+        46848,
+        "3bcfad2ce685389f0422799268ba0460461f3f4559284ba92b051dad70be8062"
+      ],
+      "ss347-q39:answer": [
+        2738112,
+        45888,
+        "99c02a3169ca9d3a75f88a466827b0417ddb5839a3aacbb5209b86c6c56a9fc0"
+      ],
+      "ss347-q40:prompt": [
+        2784000,
+        46464,
+        "4cc5f234bc76aa2ba661c6b96bee7f2e8bc101e6350970821419d19907f19f80"
+      ],
+      "ss347-q40:answer": [
+        2830464,
+        46080,
+        "a16ffec459e94ae07b9bf6eff910afc7f766ec899042011a1c34687fdc14e4a4"
+      ],
+      "ss347-q41:prompt": [
+        2876544,
+        43584,
+        "b3f34030b0bd882b71205d3de381f16d7e2ceb2488f0bc8c93f061b5ce5b7234"
+      ],
+      "ss347-q41:answer": [
+        2920128,
+        41664,
+        "1c10dc3e071e49e0e92e956e58fb6392482ca36a17fb0ef76436fff8729ec69b"
+      ],
+      "ss347-q42:prompt": [
+        2961792,
+        48000,
+        "2e3f69d4095f7464513d87c573366b8c35081140ebc48ca67dd20bbc4eb36832"
+      ],
+      "ss347-q42:answer": [
+        3009792,
+        48192,
+        "f996eef9352e5c9cea498a4fa9f1b8d0a30fd71045d27f41050176b457852bd6"
+      ],
+      "ss347-q43:prompt": [
+        3057984,
+        53952,
+        "a7b70dd254e57a77f987d927232a36733757be8a027474447c608e80943b1f49"
+      ],
+      "ss347-q43:answer": [
+        3111936,
+        53760,
+        "3890962a4b81d178edd099a9f405878cf5e5b8c3665f860742a689782d93dcd1"
+      ],
+      "ss347-q44:prompt": [
+        3165696,
+        51456,
+        "dee78afa032c8e894dd2ed4fbb48586520e74ddc34f7b4749b68fc1f91722950"
+      ],
+      "ss347-q44:answer": [
+        3217152,
+        51840,
+        "4cc475598ee5ae530cf2f4d06207efe5433eab517877107d04a52df71742c066"
+      ],
+      "ss347-q45:prompt": [
+        3268992,
+        60096,
+        "d5be3cad5ebaf7fb82cbd5bc120b2a20b488d30f280dbbf736b59de02a1b1a49"
+      ],
+      "ss347-q45:answer": [
+        3329088,
+        53952,
+        "62d5588c6fb9ff6b97581a4a0f7ee748530fc629580d1a880960067bb49013f4"
+      ],
+      "ss347-q46:prompt": [
+        3383040,
+        46464,
+        "0678b63518607cd04d552aa894a3e154e18c5fdb3755b6832959f1bb504ef7d6"
+      ],
+      "ss347-q46:answer": [
+        3429504,
+        42240,
+        "ddd7cb7d6e47db9609345d4b0b2b7a9078c9dda83eeb6f86dd44a6451deef410"
+      ],
+      "ss347-q47:prompt": [
+        3471744,
+        48576,
+        "1dc5563f8b4b23be7ac8bfd20e1e422c3d4875a26183ad2fb7b34b1cdeebd108"
+      ],
+      "ss347-q47:answer": [
+        3520320,
+        48384,
+        "1211fe1f0c25643b7d226e172e5c03a1394ec84eb022102918dfeed5550a9f3e"
+      ],
+      "ss347-q48:prompt": [
+        3568704,
+        45696,
+        "23bf309dd2b94199a148ebff2ff201c79c1cd0747f61658247cc6a5d5592c3c0"
+      ],
+      "ss347-q48:answer": [
+        3614400,
+        48192,
+        "874380bb43e88eaad2d7f5ee7938b79284dfe8442a5afb75637bc81f63a0dc71"
+      ],
+      "ss347-q49:prompt": [
+        3662592,
+        61056,
+        "82cb80ff0e9852cd134e6df4fe998e57c84a89aaad44d69de082ccdecd4379e7"
+      ],
+      "ss347-q49:answer": [
+        3723648,
+        60864,
+        "ef4ae4140465e0c07130a41a75e8ea240f08811679aa0e518bca15850faf43d2"
+      ],
+      "ss347-q50:prompt": [
+        3784512,
+        72960,
+        "defa5b469333147dcb437c33d7a5c8c586561f0cafeddac556d5a5409d67a169"
+      ],
+      "ss347-q50:answer": [
+        3857472,
+        64896,
+        "6943b5b1520807e5d48efdff86470c68df543e0fcab37243cffad95387741795"
+      ]
+    }
+  }
+}

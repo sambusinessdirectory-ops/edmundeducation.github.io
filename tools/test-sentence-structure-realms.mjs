@@ -1,3 +1,4 @@
+import {PUBLISHED_THROUGH} from "./build-sentence-structure-expansion.mjs";
 import {HOTEL_OFFSET,HOTEL_HEIGHT} from '../sentence-structure-hotel-geometry.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -11,7 +12,7 @@ import {rabbitMotion} from '../sentence-structure-autumn-rabbit.mjs';
 const catalogue=JSON.parse(readFileSync(new URL('../assets/sentence-structure/library/manifest.json',import.meta.url))).lessons;
 const lessons=sentenceMapLessons(catalogue),nodes=sentenceRealmPositions(lessons);
 test('180 real levels preserve coastal coordinates, labels and single-pin storage',()=>{
- assert.equal(lessons.length,180);assert.equal(catalogue.slice(180).length,165);assert.equal(lessons.at(-1).id,'ss180');
+ assert.equal(lessons.length,180);assert.equal(catalogue.slice(180).length,PUBLISHED_THROUGH-180);assert.equal(lessons.at(-1).id,'ss180');
  assert.ok(lessons.every(l=>l.titleEn&&l.mapLabel));
  assert.deepEqual(nodes.slice(0,30),levelPositions(lessons.slice(0,30),SHORE_LAYOUT));
  assert.equal(restoreMapPreferences({pinned:'ss30',character:'elsie'},null,lessons.map(l=>l.id)).pinned,'ss30');

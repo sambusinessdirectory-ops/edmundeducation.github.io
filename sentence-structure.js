@@ -10,7 +10,7 @@ import { syncSentenceTrophyMilestones, resetSentenceTrophyMilestones } from "./s
 import { sentenceJourneyEnabled, sentenceJourneyPlatformHtml, sentenceJourneyActorHtml, getSentenceJourneyQuestionId, mountSentenceJourney, moveSentenceJourney, reactSentenceJourney } from "./sentence-structure-exercise-journey.mjs?v=20260929-autumn-log1";
 const CONFIG = window.EDMUND_SENTENCE_STRUCTURE_CONFIG || {};
 const SUPABASE_CONFIG = window.EDMUND_SUPABASE || {};
-const lessonLibrary = createLessonLibrary(new URL("./assets/sentence-structure/library/manifest.json?v=20260908-loading1", import.meta.url));
+const lessonLibrary = createLessonLibrary(new URL("./assets/sentence-structure/library/manifest.json?v=ss-kokoro-1", import.meta.url));
 const CONTENT = window.EDMUND_SENTENCE_STRUCTURE_DATA || lessonLibrary.content;
 const bundledContent = Boolean(window.EDMUND_SENTENCE_STRUCTURE_DATA);
 let lessonNavigation = 0, searchTimer;
@@ -20,7 +20,7 @@ const SESSION_KEY = "edmund-sentence-structure-session-v1";
 const PROGRESS_PANEL_PREFERENCE_KEY = "edmund-sentence-structure-progress-panel-v1";
 const CUMULATIVE_PROGRESS_PREFERENCE_KEY = "edmund-sentence-structure-cumulative-progress-v1";
 const SECTION_BOOKMARK_ID = "__section__";
-const MAX_BOOKMARKS = 20000;
+const MAX_BOOKMARKS = 60000;
 const LESSON_PAGES = 4;
 const ATTEMPT_PAGE_SIZE = 100;
 const PENDING_ATTEMPT_WRITES_KEY = "edmund-sentence-structure-pending-attempt-writes-v1";
@@ -1507,6 +1507,40 @@ function navHtml(page) {
   </div>`;
 }
 
+// Packs live beside the lesson directory. Use the same URL rewriting as the other assets.
+window.EdmundLessonAudio = (button, text) => {
+  const kind = button.dataset.edmundVoiceKind;
+  const id = kind === "example" ? button.dataset.sentenceExample : button.closest(".question-card")?.dataset.questionId;
+  if (!id) return null;
+  const lesson = getLesson(id.split("-")[0]);
+  const audio = lesson?.narration;
+  if (!audio || !/^ss[0-9]+\.[a-f0-9]{32}\.bin$/.test(audio.file) || !audio.file.startsWith(lesson.id + ".")) return null;
+  const item = kind === "example" ? lesson.examples.find(e => e.id === id) : lesson.questions.find(q => q.id === id);
+  const original = kind === "example" ? item?.en : item?.[kind];
+  if (!original || original.replace(/\s+/g, " ").trim() !== text) return null;
+  const range = audio.ranges[kind === "example" ? id : id + ":" + kind];
+  if (!range) return null;
+  const [first, size, hash] = range;
+  const last = first + size - 1;
+  const base = new URL("./assets/sentence-structure/voice/", import.meta.url);
+  return {
+    key: hash,
+    async read(signal) {
+      const response = await fetch(new URL(audio.file, base), {
+        credentials: "omit", signal, headers: { Range: `bytes=${first}-${last}` }
+      });
+      if (response.status !== 206 || response.headers.get("Content-Range") !== `bytes ${first}-${last}/${audio.bytes}`) {
+        throw new Error("Unexpected recording range");
+      }
+      const body = await response.arrayBuffer();
+      if (body.byteLength !== size) throw new Error("Incomplete recording");
+      const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", body));
+      if (Array.from(digest, b => b.toString(16).padStart(2, "0")).join("") !== hash) throw new Error("Recording mismatch");
+      return new Response(body, { headers: { "Content-Type": "audio/mpeg" } });
+    }
+  };
+};
+
 function renderFormulaPage(lesson) {
   const formulaRows = Array.isArray(lesson.formulas) && lesson.formulas.length
     ? lesson.formulas
@@ -1529,7 +1563,7 @@ function renderFormulaPage(lesson) {
       ${examples.filter((example) => example?.english || example?.en || example?.answer).map((example) => `
         <div class="example-block">
           <strong>${escapeHtml(example.labelEn || "EXAMPLE")} · ${escapeHtml(example.labelZh || "例句")}</strong>
-          <p>${highlightedAnswerHtml(example.english || example.en || example.answer, example.highlight)}</p>
+          <p${lesson.narration?.ranges?.[example.id] ? ` data-edmund-voice-kind="example" data-sentence-example="${escapeHtml(example.id)}" role="button" tabindex="0" title="播放例句" aria-pressed="false"` : ""}>${highlightedAnswerHtml(example.english || example.en || example.answer, example.highlight)}</p>
           <p>${escapeHtml(example.chinese || example.zh || example.answerZh || "")}</p>
         </div>`).join("")}
       ${meaningLines.length ? `<aside class="meaning-block">
@@ -2929,6 +2963,11 @@ function bindEvents() {
     renderLessonSearch();
   });
   document.addEventListener("keydown", (event) => {
+    if ((event.key === "Enter" || event.key === " ") && event.target.matches?.("[data-sentence-example]")) {
+      event.preventDefault();
+      if (!event.repeat) event.target.click();
+      return;
+    }
     if (!["Enter", " "].includes(event.key)) return;
     const point = event.target.closest?.("[data-sentence-progress-day]");
     const timePoint = event.target.closest?.("[data-sentence-time-day]");

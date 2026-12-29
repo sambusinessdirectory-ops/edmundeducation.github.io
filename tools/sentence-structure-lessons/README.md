@@ -1,7 +1,8 @@
 # Sentence Structure imported lesson sources
 
 This directory is the editable, auditable source for Sentence Structure lessons
-`ss5` through `ss345`. Each `ssNN.json` file corresponds to one original PDF and
+from `ss5` through the value of `PUBLISHED_THROUGH` in the expansion builder.
+Each `ssNN.json` file corresponds to one verified worksheet PDF and
 contains the lesson material, source-page provenance and exactly 50 bilingual
 questions.
 
@@ -12,10 +13,19 @@ node tools/build-sentence-structure-expansion.mjs
 python3 tools/verify-sentence-structure-pdf-imports.py \
   --pdf-dir /path/to/the/original/pdfs
 node tools/generate-sentence-structure-catalog.mjs
+node tools/build-sentence-structure-library.mjs
+node tools/build-sentence-structure-library.mjs --check
 node tools/test-sentence-structure-system.mjs
 ```
 
-The build command generates the public browser bundle:
+For the additional lessons, pass the worksheet directory and explicit
+`--first` and `--last` IDs to the PDF verifier. The archived brief on pipeline
+page N maps to lesson N + 345. The source entry points to the matching full
+worksheet and retains the brief page separately. Recheck the recording ranges
+against the corrected text after any change to an English prompt, answer or
+example. See section 9.2 of the import SOP.
+
+The expansion command retains the historical bundle for lessons 5–345.
 
 ```text
 sentence-structure-lessons-5-345.js

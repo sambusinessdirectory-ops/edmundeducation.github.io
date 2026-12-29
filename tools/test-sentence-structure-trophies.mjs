@@ -1,3 +1,4 @@
+import {PUBLISHED_THROUGH} from "./build-sentence-structure-expansion.mjs";
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {sentenceTrophyState,sentenceTrophyCollection} from '../sentence-structure-trophies.mjs';
@@ -20,9 +21,9 @@ assert.equal(sentenceTrophyState({...lesson,questions:[]},[attempt(50)]).earned,
 assert.equal(sentenceTrophyState(lesson,[attempt(Infinity)]).earned,false);
 assert.equal(sentenceTrophyState(lesson,[attempt(51)]).earned,false);
 const all=lessons.map(l=>({lessonId:l.id,status:'completed',correctCount:50,totalCount:50}));
-assert.equal(sentenceTrophyCollection(lessons,all).filter(x=>x.earned).length,345);
+assert.equal(sentenceTrophyCollection(lessons,all).filter(x=>x.earned).length,PUBLISHED_THROUGH);
 assert.equal(sentenceTrophyCollection(lessons,[]).filter(x=>x.earned).length,0);
-console.log('Golden Horsey: exact 50-question completion, unique IDs, legacy records, no partial-attempt pooling, all 345 modules and empty-owner state passed.');
+console.log('Golden Horsey: exact 50-question completion, unique IDs, legacy records, no partial-attempt pooling, all published modules and empty-owner state passed.');
 
 const extra={...lesson,id:'new-module',questions:ids.map(id=>({id:'new-'+id}))};
 assert.equal(sentenceTrophyCollection([...lessons,extra],[]).length,lessons.length+1,'Maximum trophy count grows with the available catalogue');

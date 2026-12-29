@@ -1,0 +1,1787 @@
+{
+  "id": "ss349",
+  "order": 349,
+  "slug": "were-it-not-for-present",
+  "title": "「Were it not for + 名詞」假設現在少了某個因素",
+  "titleZh": "「Were it not for + 名詞」假設現在少了某個因素",
+  "titleEn": "Using “Were it not for” to imagine the present without something",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss349-formula-01",
+      "formula": "Were it not for + noun phrase, + subject + would / could / might + base verb",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss349-example-01",
+      "en": "Were it not for public support, the programme would not survive.",
+      "zh": "要不是有公眾支持，這項計劃便無法維持下去。",
+      "highlight": "Were it not for public support"
+    },
+    {
+      "id": "ss349-example-02",
+      "en": "Were it not for the noise, I could study here.",
+      "zh": "要不是有噪音，我就可以在這裏溫習。",
+      "highlight": "Were it not for the noise"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss349-benefit-01",
+      "zh": "想說明某種支持有多重要，可以請讀者想像失去這種支持的情況。例句中的「the programme would not survive」具體指出，公眾的支持關係到計劃能否繼續推行。",
+      "en": "You can show how much a project depends on its supporters by asking readers to imagine losing that support. In the example, “the programme would not survive” shows exactly what is at stake.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss349-benefit-02",
+      "zh": "解釋為甚麼現在做不到某事時，可以先點出障礙。讀到「Were it not for the noise」，對方便知道只要解決噪音問題，你便可以在這裏溫習。",
+      "en": "When you explain what stops you doing something, you can name the obstacle first. “Were it not for the noise” tells the listener what needs to change before you can study here.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss349-benefit-03",
+      "zh": "在致謝辭中，先說「Were it not for your help」，再交代自己會遇到甚麼困難，既能向對方致謝，也能說明對方的幫忙有何實際作用。",
+      "en": "In a speech, you can thank someone by opening with “Were it not for your help” and describing the difficulty you would face. This shows the practical value of their help.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss349-benefit-04",
+      "zh": "討論假設的結果時，可以用 would 表達自己的判斷，或用 might 留有餘地。讀者便能分辨你認為會發生的事和有可能發生的事。",
+      "en": "When discussing an imagined result, you can use “would” for the outcome you expect or “might” for a possibility. This tells readers how sure you are.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss349-rule-01",
+      "zh": "普通語序是「If it were not for」。倒裝時，省去 if，把 were 移到 it 前面，not 留在 it 後面。兩種寫法意思相同，倒裝的語氣較正式。",
+      "en": "The usual order is “If it were not for”. To invert it, drop “if” and move “were” before “it”. Leave “not” after “it”. The meaning stays the same and the inverted form sounds more formal.",
+      "examples": [
+        "If it were not for the lift, we would have to use the stairs.",
+        "Were it not for the lift, we would have to use the stairs."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss349-rule-02",
+      "zh": "這個句型假設現在少了某人或某物。雖然用了 were，談的仍然是現在的情況。即使 for 後面是複數名詞，開頭也一律用「Were it not for」。",
+      "en": "Imagine that a person or thing is absent now. “Were” here refers to an imagined present. Use “Were it not for” even when the noun after “for” is plural.",
+      "examples": [
+        "Were it not for these trees, the playground would be much hotter."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss349-rule-03",
+      "zh": "找出原句假設欠缺甚麼，放在 for 後面。原句若用 without 或 but for，保留名詞前的限定詞。若用「if there were no」指出現有的某件事物，改寫時可用 the 指明是哪一件。若提及某人的幫助，也要保留 help 和提供幫助的人。",
+      "en": "Identify what you are imagining being without. After “without” or “but for”, keep words such as “my” and “these” with the noun. If “if there were no” refers to a specific thing that exists now, use “the” to identify it. If someone gives help, keep both “help” and the person's name.",
+      "examples": [
+        "If there were no heating, we would need blankets.",
+        "Were it not for the heating, we would need blankets.",
+        "Were it not for Pat's help, I would struggle."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss349-rule-04",
+      "zh": "介詞 for 後面接名詞或名詞短語。指人時也可以用受格代名詞，如 me、him、her、us 或 them。若原句用完整分句描述某種情況，可把它改成名詞短語。",
+      "en": "Follow “for” with a noun or noun phrase. For a person, you can also use an object pronoun such as “me”, “him”, “her”, “us” or “them”. A clause describing a situation can often become a noun phrase.",
+      "examples": [
+        "If the sea were not so rough, we could sail.",
+        "Were it not for the rough sea, we could sail."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss349-rule-05",
+      "zh": "條件放在句首時，後面加逗號。雖然句子以 Were 開始，整句仍然是陳述句。結果部分用正常語序，在 would、could 或 might 後接原形動詞。否定時把 not 放在這些字之後。",
+      "en": "Put a comma after the opening condition. The sentence begins with “Were” but makes a statement. Use normal word order in the result, with a base verb after “would”, “could” or “might”. For a negative result, add “not” after the modal verb.",
+      "examples": [
+        "Were it not for you, I would not be here."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss349-rule-06",
+      "zh": "若原句說全靠某個因素才能做某事，假設少了這個因素時，可把 can 改成 could not。若原句只陳述一個全靠某因素才出現的結果，可用 would not。原句如已寫出假設的結果，就保留原有的肯定或否定意思。",
+      "en": "If one thing is the only reason someone can do something, use “could not” to imagine losing it. If the original simply says what happens thanks to that one factor, use “would not” for the opposite result. Keep the positive or negative meaning of a result that is already hypothetical.",
+      "examples": [
+        "Only this grant makes the trip possible.",
+        "Were it not for this grant, the trip would not be possible.",
+        "Were it not for the grant, we could not pay for the trip."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss349-rule-07",
+      "zh": "本課假設現在少了某個因素，結果可以在現在或稍後出現，例如今晚。留意「could have dinner」中的 have 是原形動詞。若回顧過去一次已發生的事件，則用「Had it not been for」配合「would have + 過去分詞」等形式。",
+      "en": "The condition concerns the present. The result can be true now or later, for example tonight. In “could have dinner”, “have” is the base verb. To imagine a different result in the past, use “Had it not been for” with a form such as “would have” followed by a past participle.",
+      "examples": [
+        "Were it not for this map, we would be lost now.",
+        "Had it not been for this map, we would have got lost yesterday."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「Were it not for」開始每個答案，先指出假設現在少了甚麼，再寫出結果。每題改寫成一句陳述句。",
+      "保留原意和細節。原句如已寫出假設的結果，請保留 would、could 或 might 以及有關的否定詞。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Begin each answer with “Were it not for”. Say what you imagine being without now and give the result in one statement.",
+      "Keep the meaning and details. Where the imagined result is given, retain “would”, “could” or “might” and any negative words in that result.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss349-q01",
+      "number": 1,
+      "prompt": "If it were not for my glasses, I could not read this.",
+      "promptZh": "要不是有我的眼鏡，我便無法讀到這段文字。",
+      "starter": "Were",
+      "answer": "Were it not for my glasses, I could not read this.",
+      "answerZh": "要不是有我的眼鏡，我便無法讀到這段文字。",
+      "highlight": "Were it not for my glasses",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q02",
+      "number": 2,
+      "prompt": "Without the rain, we would walk home.",
+      "promptZh": "如果沒有下雨，我們便會步行回家。",
+      "starter": "Were",
+      "answer": "Were it not for the rain, we would walk home.",
+      "answerZh": "要不是下雨，我們便會步行回家。",
+      "highlight": "Were it not for the rain",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q03",
+      "number": 3,
+      "prompt": "Sam would be alone if it were not for his sister.",
+      "promptZh": "山姆要是沒有姊姊陪伴，便會孤單一人。",
+      "starter": "Were",
+      "answer": "Were it not for his sister, Sam would be alone.",
+      "answerZh": "要不是有姊姊陪伴，山姆便會孤單一人。",
+      "highlight": "Were it not for his sister",
+      "acceptedAnswers": [
+        "Were it not for Sam's sister, he would be alone."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q04",
+      "number": 4,
+      "prompt": "But for the fan, the room would be hot.",
+      "promptZh": "要不是有風扇，房間便會很熱。",
+      "starter": "Were",
+      "answer": "Were it not for the fan, the room would be hot.",
+      "answerZh": "要不是有風扇，房間便會很熱。",
+      "highlight": "Were it not for the fan",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q05",
+      "number": 5,
+      "prompt": "The garden would look dull without these flowers.",
+      "promptZh": "花園裏如果沒有這些花，便會顯得單調。",
+      "starter": "Were",
+      "answer": "Were it not for these flowers, the garden would look dull.",
+      "answerZh": "要不是有這些花，花園便會顯得單調。",
+      "highlight": "Were it not for these flowers",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q06",
+      "number": 6,
+      "prompt": "If there were no bridge, we would need a boat.",
+      "promptZh": "如果沒有橋，我們便需要一艘船。",
+      "starter": "Were",
+      "answer": "Were it not for the bridge, we would need a boat.",
+      "answerZh": "要不是有這座橋，我們便需要一艘船。",
+      "highlight": "Were it not for the bridge",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q07",
+      "number": 7,
+      "prompt": "If it were not for you, I would feel lonely.",
+      "promptZh": "要不是有你，我便會感到寂寞。",
+      "starter": "Were",
+      "answer": "Were it not for you, I would feel lonely.",
+      "answerZh": "要不是有你，我便會感到寂寞。",
+      "highlight": "Were it not for you",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q08",
+      "number": 8,
+      "prompt": "Without this lead, my dog might run away.",
+      "promptZh": "如果沒有這條狗帶，我的狗可能會跑掉。",
+      "starter": "Were",
+      "answer": "Were it not for this lead, my dog might run away.",
+      "answerZh": "要不是有這條狗帶，我的狗可能會跑掉。",
+      "highlight": "Were it not for this lead",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q09",
+      "number": 9,
+      "prompt": "The hall would be silent but for the music.",
+      "promptZh": "禮堂裏要不是有音樂，便會鴉雀無聲。",
+      "starter": "Were",
+      "answer": "Were it not for the music, the hall would be silent.",
+      "answerZh": "要不是有音樂，禮堂便會鴉雀無聲。",
+      "highlight": "Were it not for the music",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q10",
+      "number": 10,
+      "prompt": "If there were no fence, the children could reach the pond.",
+      "promptZh": "如果沒有圍欄，孩子們便可以走到池塘邊。",
+      "starter": "Were",
+      "answer": "Were it not for the fence, the children could reach the pond.",
+      "answerZh": "要不是有圍欄，孩子們便可以走到池塘邊。",
+      "highlight": "Were it not for the fence",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q11",
+      "number": 11,
+      "prompt": "Lily could play tennis if she did not have a bad knee.",
+      "promptZh": "莉莉的膝蓋如果沒有毛病，她便可以打網球。",
+      "starter": "Were",
+      "answer": "Were it not for her bad knee, Lily could play tennis.",
+      "answerZh": "要不是膝蓋有毛病，莉莉便可以打網球。",
+      "highlight": "Were it not for her bad knee",
+      "acceptedAnswers": [
+        "Were it not for Lily's bad knee, she could play tennis."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q12",
+      "number": 12,
+      "prompt": "What would happen without my alarm? I would wake up late.",
+      "promptZh": "如果沒有我的鬧鐘，會怎樣呢？我會很遲才醒來。",
+      "starter": "Were",
+      "answer": "Were it not for my alarm, I would wake up late.",
+      "answerZh": "要不是有我的鬧鐘，我便會很遲才醒來。",
+      "highlight": "Were it not for my alarm",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q13",
+      "number": 13,
+      "prompt": "The soup would taste rather plain without the ginger.",
+      "promptZh": "這個湯如果沒有加薑，味道便會比較淡。",
+      "starter": "Were",
+      "answer": "Were it not for the ginger, the soup would taste rather plain.",
+      "answerZh": "要不是加了薑，這個湯的味道便會比較淡。",
+      "highlight": "Were it not for the ginger",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss349-q14",
+      "number": 14,
+      "prompt": "We could not open on Sundays if it were not for our volunteers.",
+      "promptZh": "我們要是沒有這班義工，便無法在星期日開放。",
+      "starter": "Were",
+      "answer": "Were it not for our volunteers, we could not open on Sundays.",
+      "answerZh": "要不是有這班義工，我們便無法在星期日開放。",
+      "highlight": "Were it not for our volunteers",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q15",
+      "number": 15,
+      "prompt": "The shops nearby might sell more fruit if there were no market.",
+      "promptZh": "附近如果沒有街市，店舖可能會賣出更多水果。",
+      "starter": "Were",
+      "answer": "Were it not for the market, the shops nearby might sell more fruit.",
+      "answerZh": "要不是有這個街市，附近的店舖可能會賣出更多水果。",
+      "highlight": "Were it not for the market",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q16",
+      "number": 16,
+      "prompt": "If the wind were not so strong, Ben would fly his kite.",
+      "promptZh": "如果風勢沒有那麼強，本便會放風箏。",
+      "starter": "Were",
+      "answer": "Were it not for the strong wind, Ben would fly his kite.",
+      "answerZh": "要不是風勢強勁，本便會放風箏。",
+      "highlight": "Were it not for the strong wind",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q17",
+      "number": 17,
+      "prompt": "But for the signs, visitors might miss the side entrance.",
+      "promptZh": "要不是有這些指示牌，訪客可能會錯過側門。",
+      "starter": "Were",
+      "answer": "Were it not for the signs, visitors might miss the side entrance.",
+      "answerZh": "要不是有這些指示牌，訪客可能會錯過側門。",
+      "highlight": "Were it not for the signs",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q18",
+      "number": 18,
+      "prompt": "If we did not have a spare room, we could not put you up.",
+      "promptZh": "如果我們沒有空房，便無法讓你留宿。",
+      "starter": "Were",
+      "answer": "Were it not for our spare room, we could not put you up.",
+      "answerZh": "要不是家裏有空房，我們便無法讓你留宿。",
+      "highlight": "Were it not for our spare room",
+      "acceptedAnswers": [
+        "Were it not for the spare room, we could not put you up."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q19",
+      "number": 19,
+      "prompt": "Would I enjoy this job if it were not for the long hours? Yes, I would.",
+      "promptZh": "要不是工時太長，我會喜歡這份工作嗎？會的。",
+      "starter": "Were",
+      "answer": "Were it not for the long hours, I would enjoy this job.",
+      "answerZh": "要不是工時太長，我便會喜歡這份工作。",
+      "highlight": "Were it not for the long hours",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q20",
+      "number": 20,
+      "prompt": "If it were not for the traffic, we could hear the birds from here.",
+      "promptZh": "要不是車來車往，我們在這裏便聽得到鳥鳴。",
+      "starter": "Were",
+      "answer": "Were it not for the traffic, we could hear the birds from here.",
+      "answerZh": "要不是車來車往，我們在這裏便聽得到鳥鳴。",
+      "highlight": "Were it not for the traffic",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q21",
+      "number": 21,
+      "prompt": "The scholarship is the only reason I can afford the course.",
+      "promptZh": "我能夠負擔課程費用，全靠這筆獎學金。",
+      "starter": "Were",
+      "answer": "Were it not for the scholarship, I could not afford the course.",
+      "answerZh": "要不是有這筆獎學金，我便負擔不起課程費用。",
+      "highlight": "Were it not for the scholarship",
+      "acceptedAnswers": [
+        "Were it not for the scholarship, I would not be able to afford the course."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q22",
+      "number": 22,
+      "prompt": "More people would take the ferry if the fares were not so high.",
+      "promptZh": "如果船費沒有那麼高，便會有更多人乘搭渡輪。",
+      "starter": "Were",
+      "answer": "Were it not for the high fares, more people would take the ferry.",
+      "answerZh": "要不是船費高昂，便會有更多人乘搭渡輪。",
+      "highlight": "Were it not for the high fares",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q23",
+      "number": 23,
+      "prompt": "Without the floodlights, the match would be stopped at sunset.",
+      "promptZh": "如果沒有泛光燈，比賽便會在日落時被叫停。",
+      "starter": "Were",
+      "answer": "Were it not for the floodlights, the match would be stopped at sunset.",
+      "answerZh": "要不是有泛光燈，比賽便會在日落時被叫停。",
+      "highlight": "Were it not for the floodlights",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q24",
+      "number": 24,
+      "prompt": "Eva could have dinner with us tonight if she did not have evening classes.",
+      "promptZh": "伊娃如果晚上不用上課，今晚便可以跟我們一起吃飯。",
+      "starter": "Were",
+      "answer": "Were it not for her evening classes, Eva could have dinner with us tonight.",
+      "answerZh": "要不是晚上要上課，伊娃今晚便可以跟我們一起吃飯。",
+      "highlight": "Were it not for her evening classes",
+      "acceptedAnswers": [
+        "Were it not for Eva's evening classes, she could have dinner with us tonight."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q25",
+      "number": 25,
+      "prompt": "The little boy would be hard to spot but for his red cap.",
+      "promptZh": "要不是那個小男孩戴着紅色帽子，就很難找得到他。",
+      "starter": "Were",
+      "answer": "Were it not for his red cap, the little boy would be hard to spot.",
+      "answerZh": "要不是那個小男孩戴着紅色帽子，便很難找到他。",
+      "highlight": "Were it not for his red cap",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q26",
+      "number": 26,
+      "prompt": "If there were no free bus, fewer people might visit the village.",
+      "promptZh": "如果沒有免費巴士，到村裏遊覽的人可能會更少。",
+      "starter": "Were",
+      "answer": "Were it not for the free bus, fewer people might visit the village.",
+      "answerZh": "要不是有免費巴士，到村裏遊覽的人可能會更少。",
+      "highlight": "Were it not for the free bus",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss349-q27",
+      "number": 27,
+      "prompt": "Online orders are the only reason the bakery makes a profit.",
+      "promptZh": "這間麵包店能夠賺錢，全靠網上訂單。",
+      "starter": "Were",
+      "answer": "Were it not for online orders, the bakery would not make a profit.",
+      "answerZh": "要不是有網上訂單，這間麵包店便賺不到錢。",
+      "highlight": "Were it not for online orders",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q28",
+      "number": 28,
+      "prompt": "These walls are thick. Otherwise, we could hear the band next door.",
+      "promptZh": "這些牆很厚。否則，我們便能聽到隔壁樂隊的演奏。",
+      "starter": "Were",
+      "answer": "Were it not for these thick walls, we could hear the band next door.",
+      "answerZh": "要不是這些牆那麼厚，我們便能聽到隔壁樂隊的演奏。",
+      "highlight": "Were it not for these thick walls",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q29",
+      "number": 29,
+      "prompt": "The path would be much hotter if it were not for the shade from the trees.",
+      "promptZh": "這條小徑要是沒有樹蔭，便會熱得多。",
+      "starter": "Were",
+      "answer": "Were it not for the shade from the trees, the path would be much hotter.",
+      "answerZh": "要不是有樹蔭，這條小徑便會熱得多。",
+      "highlight": "Were it not for the shade from the trees",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q30",
+      "number": 30,
+      "prompt": "Who would the school invite if it were not for the cost of the trip? Every pupil.",
+      "promptZh": "要不是這次旅行的費用所限，學校會邀請誰參加？所有學生。",
+      "starter": "Were",
+      "answer": "Were it not for the cost of the trip, the school would invite every pupil.",
+      "answerZh": "要不是這次旅行的費用所限，學校便會邀請所有學生參加。",
+      "highlight": "Were it not for the cost of the trip",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q31",
+      "number": 31,
+      "prompt": "I could check the colours more easily if the lighting were not so poor.",
+      "promptZh": "燈光如果沒有那麼暗，我便可以更輕易地核對顏色。",
+      "starter": "Were",
+      "answer": "Were it not for the poor lighting, I could check the colours more easily.",
+      "answerZh": "要不是燈光不足，我便可以更輕易地核對顏色。",
+      "highlight": "Were it not for the poor lighting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q32",
+      "number": 32,
+      "prompt": "If the nurse on duty were absent, we would have to close the clinic.",
+      "promptZh": "如果當值護士缺席，我們便得關閉診所。",
+      "starter": "Were",
+      "answer": "Were it not for the nurse on duty, we would have to close the clinic.",
+      "answerZh": "要不是有護士當值，我們便得關閉診所。",
+      "highlight": "Were it not for the nurse on duty",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q33",
+      "number": 33,
+      "prompt": "Some names on the list might be overlooked without the search tool.",
+      "promptZh": "如果沒有搜尋工具，名單上有些名字可能會被忽略。",
+      "starter": "Were",
+      "answer": "Were it not for the search tool, some names on the list might be overlooked.",
+      "answerZh": "要不是有搜尋工具，名單上有些名字可能會被忽略。",
+      "highlight": "Were it not for the search tool",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q34",
+      "number": 34,
+      "prompt": "Alan has a travel pass. Otherwise, he would pay twice as much each week.",
+      "promptZh": "阿倫有乘車證。否則，他每星期的車費便會是現在的兩倍。",
+      "starter": "Were",
+      "answer": "Were it not for his travel pass, Alan would pay twice as much each week.",
+      "answerZh": "要不是有乘車證，阿倫每星期的車費便會是現在的兩倍。",
+      "highlight": "Were it not for his travel pass",
+      "acceptedAnswers": [
+        "Were it not for Alan's travel pass, he would pay twice as much each week."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q35",
+      "number": 35,
+      "prompt": "We might see more stars tonight if there were no lights along the shore.",
+      "promptZh": "岸邊如果沒有燈光，我們今晚或許能看到更多星星。",
+      "starter": "Were",
+      "answer": "Were it not for the lights along the shore, we might see more stars tonight.",
+      "answerZh": "要不是岸邊有燈光，我們今晚或許能看到更多星星。",
+      "highlight": "Were it not for the lights along the shore",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q36",
+      "number": 36,
+      "prompt": "The breakfast club is the only reason many parents can get to work on time.",
+      "promptZh": "很多家長能夠準時上班，全靠早餐班。",
+      "starter": "Were",
+      "answer": "Were it not for the breakfast club, many parents could not get to work on time.",
+      "answerZh": "要不是有早餐班，很多家長便無法準時上班。",
+      "highlight": "Were it not for the breakfast club",
+      "acceptedAnswers": [
+        "Were it not for the breakfast club, many parents would not be able to get to work on time."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q37",
+      "number": 37,
+      "prompt": "Max and I could not swim before work if it were not for the pool that opens at six.",
+      "promptZh": "我和麥斯要是沒有那個六時開放的泳池，便無法在上班前游泳。",
+      "starter": "Were",
+      "answer": "Were it not for the pool that opens at six, Max and I could not swim before work.",
+      "answerZh": "要不是有那個六時開放的泳池，我和麥斯便無法在上班前游泳。",
+      "highlight": "Were it not for the pool that opens at six",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q38",
+      "number": 38,
+      "prompt": "But for the leak in the roof, the old house would be ready to rent out.",
+      "promptZh": "要不是屋頂漏水，這間舊屋便可以出租。",
+      "starter": "Were",
+      "answer": "Were it not for the leak in the roof, the old house would be ready to rent out.",
+      "answerZh": "要不是屋頂漏水，這間舊屋便可以出租。",
+      "highlight": "Were it not for the leak in the roof",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q39",
+      "number": 39,
+      "prompt": "Where would I have lunch if it were not for the queue outside? At that noodle shop.",
+      "promptZh": "要不是外面有人排隊，我會在哪裏吃午飯？在那間麵店。",
+      "starter": "Were",
+      "answer": "Were it not for the queue outside, I would have lunch at that noodle shop.",
+      "answerZh": "要不是外面有人排隊，我便會去那間麵店吃午飯。",
+      "highlight": "Were it not for the queue outside",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss349-q40",
+      "number": 40,
+      "prompt": "If the staff did not have the extra keys, they would have to wait outside every morning.",
+      "promptZh": "職員如果沒有後備鎖匙，每天早上都要在外面等候。",
+      "starter": "Were",
+      "answer": "Were it not for the extra keys, the staff would have to wait outside every morning.",
+      "answerZh": "要不是有後備鎖匙，職員每天早上都要在外面等候。",
+      "highlight": "Were it not for the extra keys",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss349-q41",
+      "number": 41,
+      "prompt": "If the two players who train with us were absent, the team would have to play with just nine players.",
+      "promptZh": "如果那兩名跟我們一起訓練的球員缺席，球隊便只能以九人應戰。",
+      "starter": "Were",
+      "answer": "Were it not for the two players who train with us, the team would have to play with just nine players.",
+      "answerZh": "要不是有那兩名跟我們一起訓練的球員，球隊便只能以九人應戰。",
+      "highlight": "Were it not for the two players who train with us",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss349-q42",
+      "number": 42,
+      "prompt": "The twins wear different school ties. Otherwise, they would be hard to tell apart in photos.",
+      "promptZh": "這對雙胞胎戴着不同的校呔。否則，看相片時便很難分辨他們。",
+      "starter": "Were",
+      "answer": "Were it not for their different school ties, the twins would be hard to tell apart in photos.",
+      "answerZh": "要不是這對雙胞胎的校呔不同，看相片時便很難分辨他們。",
+      "highlight": "Were it not for their different school ties",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss349-q43",
+      "number": 43,
+      "prompt": "Without the notes in the margin, these records might be mistaken for a shopping list.",
+      "promptZh": "頁邊如果沒有註解，這些紀錄可能會被誤以為是購物清單。",
+      "starter": "Were",
+      "answer": "Were it not for the notes in the margin, these records might be mistaken for a shopping list.",
+      "answerZh": "要不是頁邊有註解，這些紀錄可能會被誤以為是購物清單。",
+      "highlight": "Were it not for the notes in the margin",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss349-q44",
+      "number": 44,
+      "prompt": "The rent we collect from the café is the only reason the centre can offer free lessons.",
+      "promptZh": "中心能提供免費課堂，全靠我們向咖啡店收取的租金。",
+      "starter": "Were",
+      "answer": "Were it not for the rent we collect from the café, the centre could not offer free lessons.",
+      "answerZh": "要不是有我們向咖啡店收取的租金，中心便無法提供免費課堂。",
+      "highlight": "Were it not for the rent we collect from the café",
+      "acceptedAnswers": [
+        "Were it not for the rent we collect from the café, the centre would not be able to offer free lessons."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss349-q45",
+      "number": 45,
+      "prompt": "Drivers could reach the airport in half an hour if there were no roadworks near the tunnel.",
+      "promptZh": "隧道附近如果沒有道路工程，司機便可以在半小時內到達機場。",
+      "starter": "Were",
+      "answer": "Were it not for the roadworks near the tunnel, drivers could reach the airport in half an hour.",
+      "answerZh": "要不是隧道附近有道路工程，司機便可以在半小時內到達機場。",
+      "highlight": "Were it not for the roadworks near the tunnel",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss349-q46",
+      "number": 46,
+      "prompt": "I would know very little about my grandfather's childhood if it were not for the stories he tells me.",
+      "promptZh": "要不是祖父給我講的故事，我對他的童年便所知甚少。",
+      "starter": "Were",
+      "answer": "Were it not for the stories my grandfather tells me, I would know very little about his childhood.",
+      "answerZh": "要不是祖父給我講的故事，我對他的童年便所知甚少。",
+      "highlight": "Were it not for the stories my grandfather tells me",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss349-q47",
+      "number": 47,
+      "prompt": "Both flats would get sunlight all afternoon but for the tall building across the road.",
+      "promptZh": "兩個單位要不是給馬路對面的高樓擋着，整個下午都會有陽光照射。",
+      "starter": "Were",
+      "answer": "Were it not for the tall building across the road, both flats would get sunlight all afternoon.",
+      "answerZh": "要不是馬路對面有那幢高樓，兩個單位整個下午都會有陽光照射。",
+      "highlight": "Were it not for the tall building across the road",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss349-q48",
+      "number": 48,
+      "prompt": "A boat calls at the island. Without it, the children would have no way to get to school.",
+      "promptZh": "有船在島上停靠。沒有這艘船，孩子們便無法上學。",
+      "starter": "Were",
+      "answer": "Were it not for the boat that calls at the island, the children would have no way to get to school.",
+      "answerZh": "要不是有船在島上停靠，孩子們便無法上學。",
+      "highlight": "Were it not for the boat that calls at the island",
+      "acceptedAnswers": [
+        "Were it not for the boat which calls at the island, the children would have no way to get to school."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss349-q49",
+      "number": 49,
+      "prompt": "How many stories would the editors have to cut from the school magazine without the extra page? Two.",
+      "promptZh": "如果沒有多出來的這一頁，編輯得從校刊刪去多少篇故事？兩篇。",
+      "starter": "Were",
+      "answer": "Were it not for the extra page, the editors would have to cut two stories from the school magazine.",
+      "answerZh": "要不是多了這一頁，編輯便得從校刊刪去兩篇故事。",
+      "highlight": "Were it not for the extra page",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss349-q50",
+      "number": 50,
+      "prompt": "Many families would have to collect their food in person without the volunteers who deliver meals.",
+      "promptZh": "許多家庭如果沒有義工送飯，便得親自領取食物。",
+      "starter": "Were",
+      "answer": "Were it not for the volunteers who deliver meals, many families would have to collect their food in person.",
+      "answerZh": "要不是有義工送飯，許多家庭便得親自領取食物。",
+      "highlight": "Were it not for the volunteers who deliver meals",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    }
+  ],
+  "formula": "Were it not for + noun phrase, + subject + would / could / might + base verb",
+  "example": "Were it not for public support, the programme would not survive.",
+  "exampleZh": "要不是有公眾支持，這項計劃便無法維持下去。",
+  "source": {
+    "pageCount": 16,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "answerPages": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "file": "ss349.pdf",
+    "briefPage": 4,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "b518467cc31f195e2397995ba08ad6f75c7e1f3fe1e3b4bf490735ebb69edc8d",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss349.77295d70d1e7d8e7b03333e1f83fa11d.bin",
+    "bytes": 3526656,
+    "sha256": "77295d70d1e7d8e7b03333e1f83fa11d64aeab4eacee955761a6ad96586a5b79",
+    "ranges": {
+      "ss349-example-01": [
+        0,
+        32448,
+        "29e47d57357be4e71d09e9bd8ba95b4496c3e9bcd082c4a37b59d26894dd3a44"
+      ],
+      "ss349-example-02": [
+        32448,
+        24384,
+        "0b635214c594716235606082745f942206ae28e0eca7ac7efbeab31241a8f892"
+      ],
+      "ss349-q01:prompt": [
+        56832,
+        28800,
+        "6146882383b95145b5822ba7b78b197d29cfb16022976668f9548da31d2eb81a"
+      ],
+      "ss349-q01:answer": [
+        85632,
+        27648,
+        "1996011469f3fa30f058337bad01bb8fa332c071dc4d78c70f385e2873707e4a"
+      ],
+      "ss349-q02:prompt": [
+        113280,
+        21120,
+        "e9ff935137e71b0a87d4bb929108eb22a6665319a7940c78ac9f644d27858c65"
+      ],
+      "ss349-q02:answer": [
+        134400,
+        22656,
+        "78c48afd5cdca51d203a34e04070e2bec5a5d3468c4b3c086169e4725d2a3b52"
+      ],
+      "ss349-q03:prompt": [
+        157056,
+        24960,
+        "0a12effa90b2c379c4ff8029ee63dfd09500a44784521ff71c35f44691f8e41f"
+      ],
+      "ss349-q03:answer": [
+        182016,
+        26304,
+        "284be9bfd558dcdd758f9e9bf4ab68298206808cd90e2210bad3b07f43e399f6"
+      ],
+      "ss349-q04:prompt": [
+        208320,
+        22464,
+        "14474eb651c563f0430b9f735ed63c3337a517652ca1c9445a7dea189c2ea62f"
+      ],
+      "ss349-q04:answer": [
+        230784,
+        25152,
+        "90f31c765b21419cc726025aa576726e59dab0492aa0ac55c78b4915298ac858"
+      ],
+      "ss349-q05:prompt": [
+        255936,
+        25920,
+        "39d8366abc4351bb07b81a0020a27518288196dcd4ed7597af8f53bea0c057e7"
+      ],
+      "ss349-q05:answer": [
+        281856,
+        29184,
+        "627bbbde95371057f2eba13275346205baf05e04fa9701f5102375f083604ef3"
+      ],
+      "ss349-q06:prompt": [
+        311040,
+        24960,
+        "0e368ef75805bdaebea366864aa5af0afff294c6a54adb9b30576fe5f3bb06be"
+      ],
+      "ss349-q06:answer": [
+        336000,
+        25344,
+        "477feb178c180c7d77a879b59a65bcb6af785e87013d12e27450b850ac1b6fdb"
+      ],
+      "ss349-q07:prompt": [
+        361344,
+        24384,
+        "9d9f5d3b19b3760c4cf8cf70499742ed541fcc68250894a2c674cbee99c88286"
+      ],
+      "ss349-q07:answer": [
+        385728,
+        22848,
+        "127c5326248f7f3723ae2caf5a53f32ebcbfe8a00e59ea32b1c5c57ab4b9e960"
+      ],
+      "ss349-q08:prompt": [
+        408576,
+        24768,
+        "c1ad76e1972aca2cb85e6e9d517c7038d5710b3a559260858177457d910c07b8"
+      ],
+      "ss349-q08:answer": [
+        433344,
+        28224,
+        "b177bc464a78bb946968e6b68b8a910aa2589de667504be63982f0414a8f9244"
+      ],
+      "ss349-q09:prompt": [
+        461568,
+        24960,
+        "765be7074e79d8a99173d206a94059384c253be5520777a8cab6f9b8e96fdff2"
+      ],
+      "ss349-q09:answer": [
+        486528,
+        27648,
+        "dbbe22bda00711a0d8b8624ba9e612ac54e27e3e28f92906b1d486a186b19fbd"
+      ],
+      "ss349-q10:prompt": [
+        514176,
+        29760,
+        "69460acbdddb6447a887dd1413a4b2108894244c1726b4af540e3a7a089b621d"
+      ],
+      "ss349-q10:answer": [
+        543936,
+        30336,
+        "fe860fd7bc2f450ca8f26efb19513662645adc895b4077ea123bc56be007d4ea"
+      ],
+      "ss349-q11:prompt": [
+        574272,
+        28608,
+        "b3b775946107e7bc936061a52e26f7bd402bc92b7d23fef043e85d000d5ca562"
+      ],
+      "ss349-q11:answer": [
+        602880,
+        28224,
+        "406478cf6b9d3b523cc4959760e0c8d1c3d07e37a966736079d5873f006553d0"
+      ],
+      "ss349-q12:prompt": [
+        631104,
+        31296,
+        "e249e240394c1f8c58be2466c6144b48874f03f44c1bdbd74606da01f3ea2384"
+      ],
+      "ss349-q12:answer": [
+        662400,
+        27264,
+        "db6c28796e589f8bcd2c118aa3d500a60eb05a60625bef79a0473284b72b045d"
+      ],
+      "ss349-q13:prompt": [
+        689664,
+        27264,
+        "f74debcd7875a535551d936db996fa298be868af923383e5ef5118d5e4f75443"
+      ],
+      "ss349-q13:answer": [
+        716928,
+        31680,
+        "efee6fc493dafe67e4d60955cb6ea2ad7c54b7fabda46436ad5fa706dc78385d"
+      ],
+      "ss349-q14:prompt": [
+        748608,
+        33024,
+        "21cbc2e14682652ae0ef2f314636a8cc8ac7289515e5e137e3854aa23e87d4b9"
+      ],
+      "ss349-q14:answer": [
+        781632,
+        35328,
+        "886d6b45e9e80a27f65194b04343a2b0c6afbdeebdea8fd5dc393e27bb79bf33"
+      ],
+      "ss349-q15:prompt": [
+        816960,
+        32448,
+        "b32acfaac97c84df7ea653ad2cd2c57f352de354a1e4ac2a701b7ffda29cda80"
+      ],
+      "ss349-q15:answer": [
+        849408,
+        33984,
+        "db13eb9d62648863762204c869a2bee3165c485c42f7338cc6388b964241870e"
+      ],
+      "ss349-q16:prompt": [
+        883392,
+        31296,
+        "c2678ef721ab7c815d915b50bdfed62f5e64a310dbb422bb35d2590fdf7343b3"
+      ],
+      "ss349-q16:answer": [
+        914688,
+        30336,
+        "d3dc14cae5f90b6e3f68a789cab53af6df219920d455c1ed4c49092d1d494c12"
+      ],
+      "ss349-q17:prompt": [
+        945024,
+        31104,
+        "fb086221f8f191ac2a6c65adf0c5fc5113abc3fb0d4011323b27fc0cbb0ba3a6"
+      ],
+      "ss349-q17:answer": [
+        976128,
+        33984,
+        "ec8d910ec2242aa9d75cd6e8f2b9e755a3cbbe709b4d1a04bb5fd2b5f06352fa"
+      ],
+      "ss349-q18:prompt": [
+        1010112,
+        29184,
+        "ec3758daf6958d0f66a46d6b3e5115ceb88e3f44b9145d142177eeff0b03c08c"
+      ],
+      "ss349-q18:answer": [
+        1039296,
+        27648,
+        "3228126f11e9676a94023629a336efba1176f36972b547914c2a3975202b75ea"
+      ],
+      "ss349-q19:prompt": [
+        1066944,
+        38400,
+        "4838f1ccb903c944c5fe5703ae38eb6254382b99862e2eae5d332e7ab8bc3fd0"
+      ],
+      "ss349-q19:answer": [
+        1105344,
+        29760,
+        "056ea296d7fe8288230802c129179f6c479c036eb899e278e083786171f60d0b"
+      ],
+      "ss349-q20:prompt": [
+        1135104,
+        30720,
+        "5f5c095c5db33eef28ea7d10e2e72b07419ab0845acc715096100b088fbc7bbb"
+      ],
+      "ss349-q20:answer": [
+        1165824,
+        29760,
+        "768095ca9d70f30c378f936d19a51fa6f155a4ed61720486179df77a784b4b11"
+      ],
+      "ss349-q21:prompt": [
+        1195584,
+        31296,
+        "6d6a4b864a1dd1cbf29d0485531b22fdb8ff93850e5d5561209d908842322b4d"
+      ],
+      "ss349-q21:answer": [
+        1226880,
+        30528,
+        "021d4a69429d87fb0551c38f02912f8a28f106c769781d71bd97ac55d0cb0d44"
+      ],
+      "ss349-q22:prompt": [
+        1257408,
+        31872,
+        "afcc8261f798e46c9204130088b77b782efd91576fe5dc818423011b7a318b51"
+      ],
+      "ss349-q22:answer": [
+        1289280,
+        32640,
+        "346962edf187a3b2ef365e32fd4308bce685e5362b9c7247a6cd3845330facd4"
+      ],
+      "ss349-q23:prompt": [
+        1321920,
+        29376,
+        "35bd47409a9daddcaecfb4b69c96e09ea4403b801f67aea25a3cac9ecc578bff"
+      ],
+      "ss349-q23:answer": [
+        1351296,
+        32832,
+        "b4bd3d3cbbd1d5c9ebaf8c9cc4a597f38512342c35d986d496fce21f1f66bf56"
+      ],
+      "ss349-q24:prompt": [
+        1384128,
+        35328,
+        "afb9c3e76ca27d980dee92602d11edc7927a1b827d611fd177a4e48dedcc2a60"
+      ],
+      "ss349-q24:answer": [
+        1419456,
+        36864,
+        "95b4ba8160ea38308e9a44403d28981db091ba5eace3b8ee11235c89534a0fff"
+      ],
+      "ss349-q25:prompt": [
+        1456320,
+        31488,
+        "c498b6699162c6d41c617134d9223379a2c8dde75cdf0ebe8b25f2131f275d9f"
+      ],
+      "ss349-q25:answer": [
+        1487808,
+        34368,
+        "36d1c8b7514c051c87dd84e755f35f769454bb46ac3d2fb8e7c15fdc02cc4068"
+      ],
+      "ss349-q26:prompt": [
+        1522176,
+        32640,
+        "3019e43ede252812f174dd61e6e1c55ad05823cf7d80a70aa76a835851e2f3d6"
+      ],
+      "ss349-q26:answer": [
+        1554816,
+        34176,
+        "531658f9f3ccd8162ead7796ce820aece46bc3b1f5eb3a115ee27cc9e11c3a6a"
+      ],
+      "ss349-q27:prompt": [
+        1588992,
+        33408,
+        "77513d924e969e15a68fc0f7bdbedcf85f895bb64ba92143556adc7fb5b79ede"
+      ],
+      "ss349-q27:answer": [
+        1622400,
+        34944,
+        "92e9171160ffa426acb9832d4dc4003d52be9cc8a5ffea594b99d283b3553fef"
+      ],
+      "ss349-q28:prompt": [
+        1657344,
+        35328,
+        "a3e157a69b9dd22fa024262bf118a8d9b4fb77ea5f2fc56192b43edd31168775"
+      ],
+      "ss349-q28:answer": [
+        1692672,
+        32832,
+        "a283599bc6739c60dc804e6343e6f59f76c4a412c6c266d1b46a238c273a5fc2"
+      ],
+      "ss349-q29:prompt": [
+        1725504,
+        33408,
+        "0629e57d41095c05afa3bf55ca7bc5974e087523ce1e1e63a113d1cca9688143"
+      ],
+      "ss349-q29:answer": [
+        1758912,
+        34368,
+        "118811c47754e15e5a907b0120a1758cc151a2ddd9c3aebddf1b45dd722e7484"
+      ],
+      "ss349-q30:prompt": [
+        1793280,
+        39552,
+        "b545bb18d66ce0c8f11b3fde73e8f79a14766b6c051c10bd97126b0957875872"
+      ],
+      "ss349-q30:answer": [
+        1832832,
+        35904,
+        "f23e4f8509e67b2478315ba740fcf5c5900e235d774e63f6c876e6729ea44d06"
+      ],
+      "ss349-q31:prompt": [
+        1868736,
+        35904,
+        "e883972148e26947b2909c6753455c25611174480716cff5308c3b2c7e830e92"
+      ],
+      "ss349-q31:answer": [
+        1904640,
+        35712,
+        "9f777142a69a0e692fffcdd17eba1e5e6ffe3329a702a7ecde00bb14720209c3"
+      ],
+      "ss349-q32:prompt": [
+        1940352,
+        33216,
+        "cafa36c5e44f6e8db280efcd5a8ab745ab7631bd9001c4ff410521ae37ddd702"
+      ],
+      "ss349-q32:answer": [
+        1973568,
+        33408,
+        "9c43a4866c756d70cfa6ec1379f14475ab5c174cacec272eaa8ac7a8beea6e4d"
+      ],
+      "ss349-q33:prompt": [
+        2006976,
+        32832,
+        "e6e93f88fca8825518c31904c759e8fb077f2444b5fad0d968746dcf90f3e8bb"
+      ],
+      "ss349-q33:answer": [
+        2039808,
+        35904,
+        "da42383fbf477c3ce0a87ecf7b50187b06739bd88af673d005ca681d37e353cb"
+      ],
+      "ss349-q34:prompt": [
+        2075712,
+        40320,
+        "82e24a7f4fdc0d78837d404c3b371308d39d6d955aca55d10f9ffc71a750a9c5"
+      ],
+      "ss349-q34:answer": [
+        2116032,
+        38208,
+        "fdf2ff89e23f6d191267ee81dd3f6217245fd501081c0091f90bde4e2955c5ad"
+      ],
+      "ss349-q35:prompt": [
+        2154240,
+        32640,
+        "c28d3ea29534b2fd4085bf9c40b55dedaba4dfda433c6ff560d4cd1b857f77d8"
+      ],
+      "ss349-q35:answer": [
+        2186880,
+        34752,
+        "e9cfb67ae7c3ae2014b4c74987a7ff86e1e882504d39e009c3111bdc16442cc7"
+      ],
+      "ss349-q36:prompt": [
+        2221632,
+        40128,
+        "516bf4a1bdf3eba7b59b5ade861ccaa7b3adbb3165cf52ce0f24a99ce095d3db"
+      ],
+      "ss349-q36:answer": [
+        2261760,
+        38976,
+        "b5ab6d3906f51b6ac1f5ee3e6851db8a978f653c8457919496fc27fc4b03f047"
+      ],
+      "ss349-q37:prompt": [
+        2300736,
+        43200,
+        "80205b368fa4256dfa89524b626bbd43786c95c818ec65ad359be6235424eb41"
+      ],
+      "ss349-q37:answer": [
+        2343936,
+        43008,
+        "89603cc29cf52cbd24fd845edb41ad159b38bdd35c37ad3de12ec6386fcce987"
+      ],
+      "ss349-q38:prompt": [
+        2386944,
+        33600,
+        "2458b8bb2099a568bde9953a6eb9257760f27b5204d590efed70986ef3fb77b5"
+      ],
+      "ss349-q38:answer": [
+        2420544,
+        36096,
+        "cb33b0337bf14e3db4adb5da6ba10263b6ee34d4b26e27255e24e7dd4690a467"
+      ],
+      "ss349-q39:prompt": [
+        2456640,
+        39552,
+        "187249ac58825d5a84db1829fd587fd7b8a491410fe0c08502948b33c1c45793"
+      ],
+      "ss349-q39:answer": [
+        2496192,
+        36480,
+        "480a38fea0c594821675040a02f7d942bb6ff76f32d73da1453695e540f9cd77"
+      ],
+      "ss349-q40:prompt": [
+        2532672,
+        43200,
+        "6438606bfdef25caa1e6fda53f0665e1671bf373dfeaaa91e1605589f3620989"
+      ],
+      "ss349-q40:answer": [
+        2575872,
+        40704,
+        "301aff8daea29cf985d0fd67d65238f79a360f0d3f9f49d417fb146850513f3b"
+      ],
+      "ss349-q41:prompt": [
+        2616576,
+        45696,
+        "659e3158b04a5ff8e511ab4317bce80e9598a0b809d367bb2973ff4a78cbf751"
+      ],
+      "ss349-q41:answer": [
+        2662272,
+        45120,
+        "de4a21dc6dc28608519252112babd6cd0301f84141246009a21a9f290e95a740"
+      ],
+      "ss349-q42:prompt": [
+        2707392,
+        47424,
+        "0a97818b14e34a92e9f16f9d352b8a335f31a0aaef7d7fefbd1ce2ca1a9f54b8"
+      ],
+      "ss349-q42:answer": [
+        2754816,
+        45120,
+        "3a25db3a0a298d89127c08cf8d6512addefe91f1e2a31210499377af605e9656"
+      ],
+      "ss349-q43:prompt": [
+        2799936,
+        42048,
+        "e7dd7f8827fc6efbe07e8902069540a1ce9c43900da16121d09dc153d71d6c5b"
+      ],
+      "ss349-q43:answer": [
+        2841984,
+        43776,
+        "57240ca1bd7b392a6b64390cc4a53956be1c404361c9f687e4d57284e3c2a973"
+      ],
+      "ss349-q44:prompt": [
+        2885760,
+        45120,
+        "4265a8e0a685ebe778e622a339a05c2003879916fc2589f3e3f594a9b9e13ed8"
+      ],
+      "ss349-q44:answer": [
+        2930880,
+        43776,
+        "64ee76297e12270a956101c74068254122af3bb981cece7a6a00944bc6af3379"
+      ],
+      "ss349-q45:prompt": [
+        2974656,
+        41472,
+        "bf43a0bb8959bb7306b8f175c47212b02a1231dbb66584407bbb93a5cf8d994b"
+      ],
+      "ss349-q45:answer": [
+        3016128,
+        44160,
+        "455c2aeed95a019bd1cf06b130236bdf46906ff808b72711ca371db1265c0af5"
+      ],
+      "ss349-q46:prompt": [
+        3060288,
+        44736,
+        "f19eb697024920baad90e36941bed20707b64927d0f0b2ce538bc38415f2ce38"
+      ],
+      "ss349-q46:answer": [
+        3105024,
+        45312,
+        "eb2747b31fc543e7bc42943d5303924841581b93d1de19379988bfce96d62f8b"
+      ],
+      "ss349-q47:prompt": [
+        3150336,
+        44544,
+        "369e4c103911612981117248327b485a235dd5686f7b7e87a8e8a2ce036bbed2"
+      ],
+      "ss349-q47:answer": [
+        3194880,
+        45504,
+        "4cc46c7595145f08854fff5b83be0d7cf9283ecfb64706ed5c27c4e5c57907d4"
+      ],
+      "ss349-q48:prompt": [
+        3240384,
+        43584,
+        "b0a90b38e1fdea285313142a98b36f460afd4de07dbf2b4dee4ca9954b77bf29"
+      ],
+      "ss349-q48:answer": [
+        3283968,
+        44352,
+        "8c21138a7592f0a608fbedf3c727a8dba216a759f88c8aaa10967cae823596ca"
+      ],
+      "ss349-q49:prompt": [
+        3328320,
+        50496,
+        "21987dc71ae2e60b5c472f82a9f7d764ccab53d50b9cd81f4dc6343eefc034d8"
+      ],
+      "ss349-q49:answer": [
+        3378816,
+        48000,
+        "a11ef2a99b81370356180a8620db86cd66d31b23a71dbdd1b1984b638634e52e"
+      ],
+      "ss349-q50:prompt": [
+        3426816,
+        48960,
+        "07a5b91f55d1d458d570218dbb732ab87446e5b6184f0ac863c395f0b34ac01c"
+      ],
+      "ss349-q50:answer": [
+        3475776,
+        50880,
+        "81b7c63344d80f0215edf18896b536b042f42181cb8673926ab6954898bbe2ad"
+      ]
+    }
+  }
+}

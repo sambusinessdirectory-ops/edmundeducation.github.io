@@ -4,6 +4,8 @@ const {chromium}=require(process.env.HOME+'/.cache/codex-runtimes/codex-primary-
 const root=path.resolve(__dirname,'..'),out=process.env.TROPHY_QA_DIR||'/tmp/golden-horsey-qa';fs.mkdirSync(out,{recursive:true});
 const types={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.png':'image/png','.webp':'image/webp','.svg':'image/svg+xml','.json':'application/json'};
 const server=http.createServer((req,res)=>{const file=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return;}fs.readFile(file,(e,b)=>{if(e){res.writeHead(404).end();return;}res.setHeader('Content-Type',types[path.extname(file)]||'application/octet-stream');res.end(b);});});
+const expectedTotal=Number(fs.readFileSync(path.join(root,'sentence-structure.html'),'utf8').match(/data-lesson-count>(\d+)</)[1]);
+assert.equal(JSON.parse(fs.readFileSync(path.join(root,'assets/sentence-structure/library/manifest.json'),'utf8')).lessons.length,expectedTotal);
 let browser;
 (async()=>{
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin=`http://127.0.0.1:${server.address().port}`;
@@ -22,10 +24,10 @@ bindEvents();window.trophyTest={
  prior.push(...[['ss9',40],['ss10',24],['ss11',49]].map(([lessonId,n])=>({id:'partial-'+lessonId,lessonId,status:'in_progress',correctCount:n,totalCount:50})));
  await page.evaluate(rows=>trophyTest.login('trophy-a',rows),prior);await page.waitForSelector('.expression-map-stone');
  const shelf=page.locator('[data-sentence-trophy-shelf]'),map=page.locator('[data-sentence-map]'),counter=page.locator('[data-sentence-trophy-counter]');
- assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),'4 / 345');
- assert.match(await counter.getAttribute('aria-label'),/4.*345/);
+ assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),`4 / ${expectedTotal}`);
+ assert.match(await counter.getAttribute('aria-label'),new RegExp('4.*'+expectedTotal));
  await counter.locator('img').evaluate(i=>i.decode());
- assert.equal(await shelf.locator('[data-trophy-count]').innerText(),'4 / 345\n金色獎座 · 2 銀色 · 0 銅色');
+ assert.equal(await shelf.locator('[data-trophy-count]').innerText(),`4 / ${expectedTotal}\n金色獎座 · 2 銀色 · 0 銅色`);
  assert.equal(await map.locator('.ss-trophy-marker').count(),5);
  await shelf.locator('summary').click();assert.equal(await shelf.evaluate(e=>e.open),true,'Collection expands with a normal click');
  await shelf.locator('summary').click();assert.equal(await shelf.evaluate(e=>e.open),false,'Collection collapses with a normal click');
@@ -45,7 +47,7 @@ bindEvents();window.trophyTest={
  await page.locator('[data-sentence-trophy-reveal]').screenshot({path:path.join(out,'completion-trophy.png'),animations:'disabled',style:'.site-header,[data-toast]{visibility:hidden!important}'});
  await page.locator('[data-sentence-trophy-reveal] [data-view-sentence-trophies]').click();await page.waitForFunction(()=>document.querySelector('[data-sentence-trophy-shelf]').open&&!document.querySelector('[data-view=dashboard]').hidden);
  assert.equal(await shelf.locator('[data-trophy-earned="true"]').count(),5);
- assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),'5 / 345');
+ assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),`5 / ${expectedTotal}`);
  await map.locator('.expression-map-header').screenshot({path:path.join(out,'trophy-counter-desktop.png'),animations:'disabled',style:'.site-header,[data-toast]{visibility:hidden!important}'});
  assert.equal(await shelf.locator('[data-trophy-earned="true"] .ss-trophy-sparkles i').count(),50);
  const collectionTrophy=shelf.locator('[data-trophy-lesson="ss1"] [data-trophy-interact]');await collectionTrophy.click();
@@ -87,7 +89,7 @@ bindEvents();window.trophyTest={
  const hide=map.locator('[data-toggle-map-trophies]');await hide.click();
  assert.equal(await hide.getAttribute('aria-pressed'),'true');assert.equal(await gold.isVisible(),false);assert.equal(await silver.isVisible(),false);
  assert.equal(await map.locator('[data-map-level="3"]').isVisible(),true,'Platforms remain available when trophies are hidden');
- assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),'5 / 345','Hiding trophies does not alter awards');
+ assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),`5 / ${expectedTotal}`,'Hiding trophies does not alter awards');
  await page.evaluate(()=>trophyTest.dashboard());assert.equal(await gold.isVisible(),false,'Refreshing progress preserves the visibility choice');
  await page.emulateMedia({reducedMotion:'reduce'});
  await map.locator('[data-map-level="1"] .expression-map-stone-caption').click();
@@ -115,7 +117,7 @@ bindEvents();window.trophyTest={
  const stored=[...prior,...saved.values()];await page.reload();await page.waitForFunction(()=>window.trophyTest);await page.evaluate(rows=>trophyTest.login('trophy-a',rows),stored);
  assert.equal(await shelf.locator('[data-trophy-earned="true"]').count(),5,'Trophies restore from saved module attempts');
  await page.locator('[data-sentence-map-toggle]').click();
- assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),'5 / 345','Counter restores when returning from saved normal mode');
+ assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),`5 / ${expectedTotal}`,'Counter restores when returning from saved normal mode');
  assert.equal(await map.getAttribute('data-trophies-hidden'),'true','Saved hide preference survives reload and mode changes');
  assert.equal(await map.locator('[data-trophy-level="3"]').isVisible(),false);
  await map.locator('[data-toggle-map-trophies]').click();
@@ -126,14 +128,14 @@ bindEvents();window.trophyTest={
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Phone view must fit without horizontal overflow');
  await page.evaluate(()=>trophyTest.login('trophy-b'));
  assert.equal(await shelf.locator('[data-trophy-earned="true"]').count(),0);assert.equal(await map.locator('.ss-trophy-marker').count(),0);assert.equal(await shelf.evaluate(e=>e.open),false);
- assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),'0 / 345','Counter must not leak another account’s trophies');
+ assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),`0 / ${expectedTotal}`,'Counter must not leak another account’s trophies');
  assert.equal(await map.getAttribute('data-trophies-hidden'),'false','A different student has their own visibility preference');
  await page.evaluate(()=>trophyTest.login('trophy-promotion',[{lessonId:'ss9',status:'in_progress',correctCount:40,totalCount:50}]));
  assert.equal(await map.locator('[data-trophy-level="8"]').getAttribute('data-trophy-tier'),'silver');
  await page.evaluate(()=>{trophyTest.state.attempts.push({lessonId:'ss9',status:'completed',correctCount:50,totalCount:50});trophyTest.dashboard();});
  assert.equal(await map.locator('[data-trophy-level="8"]').getAttribute('data-trophy-tier'),'gold','The same silver statue promotes to gold');
  assert.equal(await map.locator('[data-trophy-level="8"]').count(),1);
- assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),'1 / 345');
+ assert.equal(await counter.locator('[data-trophy-counter-value]').innerText(),`1 / ${expectedTotal}`);
  assert.deepEqual(errors,[]);
- const checks={silverThreshold:true,silverPromotesToGold:true,collectionInteraction:true,largerSparkles:true,maskedSheen:true,interactiveWiggle:true,trophyKeyboard:true,trophyClickKeepsRoute:true,hideShow:true,visibilityRestored:true,headerTrophyCounter:true,headerCounterShortcut:true,headerCounterRestored:true,exact50QuestionUnlock:true,finalAnswerSubmitted:true,savedAttemptRestored:true,priorCompletions:true,all345Eligible:true,ownerIsolation:true,mapViewAngle:true,hotelFrontView:true,lessonList:true,phone:true,sparkleParticles:true,sparklesMove:true,sparklesIgnorePointer:true,reducedMotion:true,errors};fs.writeFileSync(path.join(out,'checks.json'),JSON.stringify(checks,null,2));console.log(JSON.stringify(checks,null,2));
+ const checks={silverThreshold:true,silverPromotesToGold:true,collectionInteraction:true,largerSparkles:true,maskedSheen:true,interactiveWiggle:true,trophyKeyboard:true,trophyClickKeepsRoute:true,hideShow:true,visibilityRestored:true,headerTrophyCounter:true,headerCounterShortcut:true,headerCounterRestored:true,exact50QuestionUnlock:true,finalAnswerSubmitted:true,savedAttemptRestored:true,priorCompletions:true,eligibleLessons:expectedTotal,ownerIsolation:true,mapViewAngle:true,hotelFrontView:true,lessonList:true,phone:true,sparkleParticles:true,sparklesMove:true,sparklesIgnorePointer:true,reducedMotion:true,errors};fs.writeFileSync(path.join(out,'checks.json'),JSON.stringify(checks,null,2));console.log(JSON.stringify(checks,null,2));
 })().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{await browser?.close();server.closeAllConnections();server.close();});

@@ -1,0 +1,1782 @@
+{
+  "id": "ss350",
+  "order": 350,
+  "slug": "had-it-not-been-for-past",
+  "title": "「Had it not been for + 名詞」假設當時少了某個因素",
+  "titleZh": "「Had it not been for + 名詞」假設當時少了某個因素",
+  "titleEn": "Using “Had it not been for” to imagine a different past result",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss350-formula-01",
+      "formula": "Had it not been for + noun phrase, + subject + would / could / might + have + past participle",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss350-example-01",
+      "en": "Had it not been for the heavy rain, the fire would have spread further.",
+      "zh": "要不是當時下大雨，火勢便會蔓延得更遠。",
+      "highlight": "Had it not been for the heavy rain"
+    },
+    {
+      "id": "ss350-example-02",
+      "en": "Had it not been for her quick response, the damage would have been much worse.",
+      "zh": "要不是她當時反應迅速，損失便會嚴重得多。",
+      "highlight": "Had it not been for her quick response"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss350-benefit-01",
+      "zh": "回顧一次意外時，你可以指出哪個因素令情況沒有惡化。第一個例句讓讀者看出那場大雨的重要性，因為沒有大雨，火勢便會蔓延得更遠。",
+      "en": "When looking back at an accident, you can show what stopped things getting worse. The first example shows why the rain mattered by explaining that the fire would have spread further without it.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss350-benefit-02",
+      "zh": "在感謝信裏，先寫「Had it not been for your warning」，再寫自己險些犯的錯誤，對方便知道當日那句提醒幫了你多大的忙。",
+      "en": "In a thank-you letter, begin with “Had it not been for your warning” and name the mistake you nearly made. The reader can see just how much that warning helped.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss350-benefit-03",
+      "zh": "分析一次失敗的經驗時，你可以把當時的障礙和錯失的機會放在同一句裏。例如「Had it not been for the delay, we could have joined the tour.」說明延誤令我們失去了甚麼機會。",
+      "en": "When reviewing a setback, you can link the obstacle to a missed opportunity. “Had it not been for the delay, we could have joined the tour” identifies the chance we lost.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss350-benefit-04",
+      "zh": "回顧過去時，有些後果只屬推測。用「might have」便可以指出當時有甚麼風險，同時讓讀者知道這只是其中一個可能的結果。",
+      "en": "Some past consequences are hard to judge. Use “might have” to point out a risk while making it clear that you are describing one possible outcome.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss350-rule-01",
+      "zh": "普通語序是「If it had not been for」。改成倒裝句時，刪去 if，把 had 移到 it 前面。其餘部分的次序不變。兩種說法意思相同，倒裝較正式。",
+      "en": "Start with “If it had not been for”. For the more formal inverted form, remove “if” and move “had” before “it”. Keep the other words in order. Both versions mean the same thing.",
+      "examples": [
+        "If it had not been for your warning, we would have made a serious mistake.",
+        "Had it not been for your warning, we would have made a serious mistake."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss350-rule-02",
+      "zh": "想像當時少了甚麼，便把那個人或那件事放在 for 後面。即使提及多人，仍然保留 it。代名詞放在 for 後面時用受格，例如 him、her 或 them。",
+      "en": "Put the person or thing you imagine being without after “for”. Keep “it” even when several people are involved. Use an object pronoun such as “him”, “her” or “them” after “for”.",
+      "examples": [
+        "Had it not been for them, I would have missed my flight."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss350-rule-03",
+      "zh": "條件後加逗號，結果部分用正常語序。本課假設過去的結果有所不同，所以在 would、could 或 might 後面用「have + 過去分詞」。第三身單數也用 have。",
+      "en": "Add a comma after the condition and use normal word order for the result. For a different past outcome, put “have” and a past participle after “would”, “could” or “might”. Use “have” even with “he” or “she”.",
+      "examples": [
+        "Had it not been for the fog, she could have seen the coast."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss350-rule-04",
+      "zh": "留意原句的語氣。「would have」表示你認為當時會出現的結果，「could have」可表示當時本來有能力或機會做某事，「might have」則表示當時有這個可能。",
+      "en": "Keep the strength of the original claim. “Would have” gives the result you expect in that situation. “Could have” can describe a past ability or opportunity. “Might have” expresses a possibility.",
+      "examples": [
+        "Had it not been for the net, the ball might have hit a window."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss350-rule-05",
+      "zh": "有時原句用動詞交代誰做了甚麼。改寫時可以用名詞短語，例如把「if you had not warned me」改成「Had it not been for your warning」。保留提供協助的人和協助的內容。",
+      "en": "A clause about someone's action can become a noun phrase. For example, “if you had not warned me” becomes “Had it not been for your warning”. Keep both the person and the kind of help given.",
+      "examples": [
+        "If Tom had not helped us, we would have been late.",
+        "Had it not been for Tom's help, we would have been late."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss350-rule-06",
+      "zh": "先分清實際發生的事和想像中的結果。若原句說全靠某個因素才有能力或機會做某事，可用「could not have」表示少了這個因素便做不到。若原句說全靠某個因素才出現某個結果，可用「would not have」表示少了這個因素，事情便不會發生。",
+      "en": "Check whether the original describes an opportunity or an actual result. If one factor was the only reason someone could do something, use “could not have” to imagine losing that opportunity. For an actual result that depended on one factor, use “would not have” to say it would not have happened.",
+      "examples": [
+        "Only the guide's help made the climb possible.",
+        "Had it not been for the guide's help, the climb would not have been possible.",
+        "Had it not been for the guide's help, we could not have made the climb."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss350-rule-07",
+      "zh": "比較「Were it not for」和「Had it not been for」。前者可以假設現在缺少某個條件，後者用來回顧過去。若過去的結果涉及被動語態，記得保留 been。",
+      "en": "Use “Were it not for” to imagine something missing now. Use “Had it not been for” to look back. In a passive past result, remember “been” before the past participle.",
+      "examples": [
+        "Were it not for the rain, we would play outside now.",
+        "Had it not been for the rain, yesterday's match would have been played outside."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「Had it not been for」開始每個答案，將每題改寫成一句，指出假如當時少了某個因素，結果會有何不同。",
+      "保留原意、人物和時間。原句如已寫出假設的結果，請保留所用的 would、could 或 might，後接 have 和過去分詞。注意否定和被動語態。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Begin each answer with “Had it not been for”. Write one sentence showing how the past result might have differed without the person or thing mentioned.",
+      "Keep the meaning, people and time. If the imagined result is given, keep its “would”, “could” or “might”. Follow the modal with “have” and a past participle. Check negative and passive forms.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss350-q01",
+      "number": 1,
+      "prompt": "If it had not been for you, I would have got lost.",
+      "promptZh": "當時要不是有你，我便會迷路。",
+      "starter": "Had",
+      "answer": "Had it not been for you, I would have got lost.",
+      "answerZh": "當時要不是有你，我便會迷路。",
+      "highlight": "Had it not been for you",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q02",
+      "number": 2,
+      "prompt": "Without the taxi, we would have been late.",
+      "promptZh": "當時如果沒有的士，我們便會遲到。",
+      "starter": "Had",
+      "answer": "Had it not been for the taxi, we would have been late.",
+      "answerZh": "當時要不是有的士，我們便會遲到。",
+      "highlight": "Had it not been for the taxi",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q03",
+      "number": 3,
+      "prompt": "But for his fall, Joe might have won.",
+      "promptZh": "當時要不是跌倒，祖可能已經勝出。",
+      "starter": "Had",
+      "answer": "Had it not been for his fall, Joe might have won.",
+      "answerZh": "當時要不是跌倒，祖可能已經勝出。",
+      "highlight": "Had it not been for his fall",
+      "acceptedAnswers": [
+        "Had it not been for Joe's fall, he might have won."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q04",
+      "number": 4,
+      "prompt": "I would have failed if it had not been for your notes.",
+      "promptZh": "我當時要是沒有你的筆記，便會不及格。",
+      "starter": "Had",
+      "answer": "Had it not been for your notes, I would have failed.",
+      "answerZh": "當時要不是有你的筆記，我便會不及格。",
+      "highlight": "Had it not been for your notes",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q05",
+      "number": 5,
+      "prompt": "The boat would have drifted away without the rope.",
+      "promptZh": "船要是沒有那條繩，早就漂走了。",
+      "starter": "Had",
+      "answer": "Had it not been for the rope, the boat would have drifted away.",
+      "answerZh": "要不是有那條繩，船早就漂走了。",
+      "highlight": "Had it not been for the rope",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q06",
+      "number": 6,
+      "prompt": "If there had been no fog, we could have landed.",
+      "promptZh": "當時如果沒有霧，我們本來可以降落。",
+      "starter": "Had",
+      "answer": "Had it not been for the fog, we could have landed.",
+      "answerZh": "要不是當時有霧，我們本來可以降落。",
+      "highlight": "Had it not been for the fog",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q07",
+      "number": 7,
+      "prompt": "Nina would have bought the coat but for the price.",
+      "promptZh": "妮娜本來會買下那件外套，只是價錢令她卻步。",
+      "starter": "Had",
+      "answer": "Had it not been for the price, Nina would have bought the coat.",
+      "answerZh": "要不是顧慮價錢，妮娜當時便會買下那件外套。",
+      "highlight": "Had it not been for the price",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q08",
+      "number": 8,
+      "prompt": "If we had not helped, they would have struggled.",
+      "promptZh": "如果我們當時沒有幫忙，他們便會很吃力。",
+      "starter": "Had",
+      "answer": "Had it not been for our help, they would have struggled.",
+      "answerZh": "當時要不是有我們幫忙，他們便會很吃力。",
+      "highlight": "Had it not been for our help",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q09",
+      "number": 9,
+      "prompt": "Without the microphone, nobody would have heard her.",
+      "promptZh": "當時如果沒有咪高峰，便沒有人聽到她的聲音。",
+      "starter": "Had",
+      "answer": "Had it not been for the microphone, nobody would have heard her.",
+      "answerZh": "當時要不是有咪高峰，便沒有人聽到她的聲音。",
+      "highlight": "Had it not been for the microphone",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q10",
+      "number": 10,
+      "prompt": "The dog might have escaped if it had not been for the gate.",
+      "promptZh": "狗兒當時要是沒有那道閘擋着，可能已經跑掉了。",
+      "starter": "Had",
+      "answer": "Had it not been for the gate, the dog might have escaped.",
+      "answerZh": "要不是有那道閘，狗兒當時可能已經跑掉了。",
+      "highlight": "Had it not been for the gate",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q11",
+      "number": 11,
+      "prompt": "I would have forgotten my keys if Mum had not reminded me.",
+      "promptZh": "媽媽當時如果沒有提醒我，我便會忘記帶鎖匙。",
+      "starter": "Had",
+      "answer": "Had it not been for Mum's reminder, I would have forgotten my keys.",
+      "answerZh": "要不是媽媽提醒我，我便會忘記帶鎖匙。",
+      "highlight": "Had it not been for Mum's reminder",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q12",
+      "number": 12,
+      "prompt": "We could have camped overnight if there had been no storm.",
+      "promptZh": "如果沒有遇上暴風雨，我們本來可以露營過夜。",
+      "starter": "Had",
+      "answer": "Had it not been for the storm, we could have camped overnight.",
+      "answerZh": "要不是遇上暴風雨，我們本來可以露營過夜。",
+      "highlight": "Had it not been for the storm",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q13",
+      "number": 13,
+      "prompt": "Which way would the boys have turned without the map? Left.",
+      "promptZh": "如果沒有那張地圖，男孩們當時會向哪一邊轉？左邊。",
+      "starter": "Had",
+      "answer": "Had it not been for the map, the boys would have turned left.",
+      "answerZh": "要不是有那張地圖，男孩們當時便會向左轉。",
+      "highlight": "Had it not been for the map",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q14",
+      "number": 14,
+      "prompt": "But for a sore throat, Alice would have sung last night.",
+      "promptZh": "昨晚要不是喉嚨痛，愛麗絲便會唱歌。",
+      "starter": "Had",
+      "answer": "Had it not been for a sore throat, Alice would have sung last night.",
+      "answerZh": "昨晚要不是喉嚨痛，愛麗絲便會唱歌。",
+      "highlight": "Had it not been for a sore throat",
+      "acceptedAnswers": [
+        "Had it not been for her sore throat, Alice would have sung last night."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss350-q15",
+      "number": 15,
+      "prompt": "If it had not been for the guide, the visitors might have missed the paintings.",
+      "promptZh": "當時要不是有導賞員，訪客可能已經錯過了那些畫作。",
+      "starter": "Had",
+      "answer": "Had it not been for the guide, the visitors might have missed the paintings.",
+      "answerZh": "當時要不是有導賞員，訪客可能已經錯過了那些畫作。",
+      "highlight": "Had it not been for the guide",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q16",
+      "number": 16,
+      "prompt": "We would have had to stand without the spare chairs.",
+      "promptZh": "當時如果沒有後備椅子，我們便得站着。",
+      "starter": "Had",
+      "answer": "Had it not been for the spare chairs, we would have had to stand.",
+      "answerZh": "當時要不是有後備椅子，我們便得站着。",
+      "highlight": "Had it not been for the spare chairs",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q17",
+      "number": 17,
+      "prompt": "If you had not called, Dad would have left earlier.",
+      "promptZh": "如果你當時沒有打電話來，爸爸便會早一點離開。",
+      "starter": "Had",
+      "answer": "Had it not been for your call, Dad would have left earlier.",
+      "answerZh": "要不是你打電話來，爸爸當時便會早一點離開。",
+      "highlight": "Had it not been for your call",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q18",
+      "number": 18,
+      "prompt": "There was a delay. Otherwise, I could have attended the meeting.",
+      "promptZh": "當時有所延誤。否則，我本來可以出席會議。",
+      "starter": "Had",
+      "answer": "Had it not been for the delay, I could have attended the meeting.",
+      "answerZh": "要不是有所延誤，我本來可以出席會議。",
+      "highlight": "Had it not been for the delay",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q19",
+      "number": 19,
+      "prompt": "The cake would have burnt but for the timer.",
+      "promptZh": "要不是有計時器提醒，蛋糕早就焗焦了。",
+      "starter": "Had",
+      "answer": "Had it not been for the timer, the cake would have burnt.",
+      "answerZh": "要不是有計時器，蛋糕早就焗焦了。",
+      "highlight": "Had it not been for the timer",
+      "acceptedAnswers": [
+        "Had it not been for the timer, the cake would have burned."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q20",
+      "number": 20,
+      "prompt": "What might we have done without the noise? We might have stayed longer.",
+      "promptZh": "當時如果沒有噪音，我們可能會怎樣做？我們可能會逗留久一點。",
+      "starter": "Had",
+      "answer": "Had it not been for the noise, we might have stayed longer.",
+      "answerZh": "要不是當時太嘈吵，我們可能會逗留久一點。",
+      "highlight": "Had it not been for the noise",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q21",
+      "number": 21,
+      "prompt": "My teacher's support was the only reason I could enter the competition.",
+      "promptZh": "我當時能夠參賽，全靠老師支持。",
+      "starter": "Had",
+      "answer": "Had it not been for my teacher's support, I could not have entered the competition.",
+      "answerZh": "要不是有老師支持，我當時便無法參賽。",
+      "highlight": "Had it not been for my teacher's support",
+      "acceptedAnswers": [
+        "Had it not been for my teacher's support, I would not have been able to enter the competition."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q22",
+      "number": 22,
+      "prompt": "Without the backup, all the photos would have been lost.",
+      "promptZh": "當時如果沒有備份，所有相片便會丟失。",
+      "starter": "Had",
+      "answer": "Had it not been for the backup, all the photos would have been lost.",
+      "answerZh": "要不是有備份，所有相片便會丟失。",
+      "highlight": "Had it not been for the backup",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q23",
+      "number": 23,
+      "prompt": "The driver might have hit the wall if the cyclist had not warned him.",
+      "promptZh": "踩單車的人當時如果沒有提醒司機，司機可能已撞上牆壁。",
+      "starter": "Had",
+      "answer": "Had it not been for the cyclist's warning, the driver might have hit the wall.",
+      "answerZh": "要不是踩單車的人提醒司機，司機當時可能已撞上牆壁。",
+      "highlight": "Had it not been for the cyclist's warning",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q24",
+      "number": 24,
+      "prompt": "If there had been no rain shelter, the children would have got wet on the walk.",
+      "promptZh": "如果沿途沒有避雨亭，孩子們散步時便會淋濕。",
+      "starter": "Had",
+      "answer": "Had it not been for the rain shelter, the children would have got wet on the walk.",
+      "answerZh": "要不是有那個避雨亭，孩子們散步時便會淋濕。",
+      "highlight": "Had it not been for the rain shelter",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q25",
+      "number": 25,
+      "prompt": "Our team could have played much faster if the pitch had not been so wet.",
+      "promptZh": "球場當時如果沒有那麼濕滑，我們球隊本來可以踢得快得多。",
+      "starter": "Had",
+      "answer": "Had it not been for the wet pitch, our team could have played much faster.",
+      "answerZh": "要不是當時球場濕滑，我們球隊本來可以踢得快得多。",
+      "highlight": "Had it not been for the wet pitch",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q26",
+      "number": 26,
+      "prompt": "But for a power cut, the show would have started on time.",
+      "promptZh": "要不是突然停電，表演本來會準時開始。",
+      "starter": "Had",
+      "answer": "Had it not been for a power cut, the show would have started on time.",
+      "answerZh": "要不是突然停電，表演本來會準時開始。",
+      "highlight": "Had it not been for a power cut",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q27",
+      "number": 27,
+      "prompt": "There was an extra train. Without it, we would not have got home before midnight.",
+      "promptZh": "當晚有加開的列車。沒有這班車，我們便不會在午夜前回到家。",
+      "starter": "Had",
+      "answer": "Had it not been for the extra train, we would not have got home before midnight.",
+      "answerZh": "當晚要不是有加開的列車，我們便不會在午夜前回到家。",
+      "highlight": "Had it not been for the extra train",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q28",
+      "number": 28,
+      "prompt": "The letter could not have been sent back if it had not been for the return address.",
+      "promptZh": "這封信要是沒有回郵地址，當時便無法退回。",
+      "starter": "Had",
+      "answer": "Had it not been for the return address, the letter could not have been sent back.",
+      "answerZh": "當時要不是有回郵地址，這封信便無法退回。",
+      "highlight": "Had it not been for the return address",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss350-q29",
+      "number": 29,
+      "prompt": "A local donation was the only reason the group reached its fundraising target.",
+      "promptZh": "團體能夠達到籌款目標，全靠區內的一筆捐款。",
+      "starter": "Had",
+      "answer": "Had it not been for a local donation, the group would not have reached its fundraising target.",
+      "answerZh": "要不是收到一筆來自區內的捐款，團體便不會達到籌款目標。",
+      "highlight": "Had it not been for a local donation",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q30",
+      "number": 30,
+      "prompt": "How much more would Ella have paid without the discount? Sixty dollars.",
+      "promptZh": "如果沒有折扣，艾拉當時會多付多少錢？六十元。",
+      "starter": "Had",
+      "answer": "Had it not been for the discount, Ella would have paid sixty dollars more.",
+      "answerZh": "要不是有折扣，艾拉當時便會多付六十元。",
+      "highlight": "Had it not been for the discount",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q31",
+      "number": 31,
+      "prompt": "If the baby had not cried, the neighbours might not have noticed the smoke.",
+      "promptZh": "如果嬰兒當時沒有哭，鄰居可能沒有察覺有煙。",
+      "starter": "Had",
+      "answer": "Had it not been for the baby's cries, the neighbours might not have noticed the smoke.",
+      "answerZh": "要不是嬰兒的哭聲，鄰居當時可能沒有察覺有煙。",
+      "highlight": "Had it not been for the baby's cries",
+      "acceptedAnswers": [
+        "Had it not been for the baby's crying, the neighbours might not have noticed the smoke."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q32",
+      "number": 32,
+      "prompt": "We could have swum back to the beach if there had been no strong current.",
+      "promptZh": "當時如果沒有急流，我們本來可以游回沙灘。",
+      "starter": "Had",
+      "answer": "Had it not been for the strong current, we could have swum back to the beach.",
+      "answerZh": "要不是當時水流湍急，我們本來可以游回沙灘。",
+      "highlight": "Had it not been for the strong current",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q33",
+      "number": 33,
+      "prompt": "The wrong team might have been given the prize without the video.",
+      "promptZh": "當時如果沒有錄影片段，獎項可能已經頒錯給另一隊。",
+      "starter": "Had",
+      "answer": "Had it not been for the video, the wrong team might have been given the prize.",
+      "answerZh": "當時要不是有錄影片段，獎項可能已經頒錯給另一隊。",
+      "highlight": "Had it not been for the video",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q34",
+      "number": 34,
+      "prompt": "There was a note on my desk. Otherwise, I would have used the old prices.",
+      "promptZh": "我的書桌上有張便條。否則，我當時便會沿用舊價。",
+      "starter": "Had",
+      "answer": "Had it not been for the note on my desk, I would have used the old prices.",
+      "answerZh": "要不是書桌上有張便條，我當時便會沿用舊價。",
+      "highlight": "Had it not been for the note on my desk",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q35",
+      "number": 35,
+      "prompt": "If the gate had not been so narrow, the lorry could have driven straight into the yard.",
+      "promptZh": "如果大閘沒有那麼窄，貨車本來可以直接駛進院子。",
+      "starter": "Had",
+      "answer": "Had it not been for the narrow gate, the lorry could have driven straight into the yard.",
+      "answerZh": "要不是大閘太窄，貨車本來可以直接駛進院子。",
+      "highlight": "Had it not been for the narrow gate",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q36",
+      "number": 36,
+      "prompt": "We would have missed the band's last concert if it had not been for the tickets you gave us.",
+      "promptZh": "我們當時要是沒有你送的門票，便會錯過樂隊最後一場演唱會。",
+      "starter": "Had",
+      "answer": "Had it not been for the tickets you gave us, we would have missed the band's last concert.",
+      "answerZh": "要不是你送了門票給我們，我們便會錯過樂隊最後一場演唱會。",
+      "highlight": "Had it not been for the tickets you gave us",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q37",
+      "number": 37,
+      "prompt": "The grant was the only reason the library could stay open during the repairs.",
+      "promptZh": "圖書館能夠在維修期間繼續開放，全靠那筆資助。",
+      "starter": "Had",
+      "answer": "Had it not been for the grant, the library could not have stayed open during the repairs.",
+      "answerZh": "要不是有那筆資助，圖書館便無法在維修期間繼續開放。",
+      "highlight": "Had it not been for the grant",
+      "acceptedAnswers": [
+        "Had it not been for the grant, the library would not have been able to stay open during the repairs."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q38",
+      "number": 38,
+      "prompt": "The two runners might have shared first place but for a photo of the finish.",
+      "promptZh": "那兩名跑手要是沒有衝線時的相片作證，可能已經並列第一。",
+      "starter": "Had",
+      "answer": "Had it not been for a photo of the finish, the two runners might have shared first place.",
+      "answerZh": "要不是有衝線時的相片，那兩名跑手可能已經並列第一。",
+      "highlight": "Had it not been for a photo of the finish",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q39",
+      "number": 39,
+      "prompt": "Where would the class have gone without the late change of plan? They would have visited the space museum.",
+      "promptZh": "如果沒有臨時更改計劃，全班本來會去哪裏？他們會去參觀太空館。",
+      "starter": "Had",
+      "answer": "Had it not been for the late change of plan, the class would have visited the space museum.",
+      "answerZh": "要不是臨時更改計劃，全班本來會去參觀太空館。",
+      "highlight": "Had it not been for the late change of plan",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q40",
+      "number": 40,
+      "prompt": "If the technician had not advised me, I would have bought a new printer instead of repairing mine.",
+      "promptZh": "如果技術員當時沒有給我意見，我便會買部新打印機，放棄維修原來那部。",
+      "starter": "Had",
+      "answer": "Had it not been for the technician's advice, I would have bought a new printer instead of repairing mine.",
+      "answerZh": "要不是技術員給我意見，我當時便會買一部新打印機，放棄維修原來那部。",
+      "highlight": "Had it not been for the technician's advice",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss350-q41",
+      "number": 41,
+      "prompt": "Without the phone number on its collar, the dog might never have been returned to its owner.",
+      "promptZh": "頸圈上如果沒有電話號碼，那隻狗可能永遠也不會被送回主人身邊。",
+      "starter": "Had",
+      "answer": "Had it not been for the phone number on its collar, the dog might never have been returned to its owner.",
+      "answerZh": "要不是頸圈上有電話號碼，那隻狗可能永遠也不會被送回主人身邊。",
+      "highlight": "Had it not been for the phone number on its collar",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss350-q42",
+      "number": 42,
+      "prompt": "Drains were installed last year. Without them, the main road would have flooded again on Friday.",
+      "promptZh": "去年鋪設了排水渠。沒有這些排水渠，那條主要道路星期五便會再次出現水浸。",
+      "starter": "Had",
+      "answer": "Had it not been for the drains installed last year, the main road would have flooded again on Friday.",
+      "answerZh": "要不是去年鋪設了排水渠，那條主要道路星期五便會再次出現水浸。",
+      "highlight": "Had it not been for the drains installed last year",
+      "acceptedAnswers": [
+        "Had it not been for the drains that were installed last year, the main road would have flooded again on Friday."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss350-q43",
+      "number": 43,
+      "prompt": "I would not have recognised the tune if it had not been for the song my aunt taught me.",
+      "promptZh": "我當時要是沒學過姨母教我的那首歌，便不會認出那段旋律。",
+      "starter": "Had",
+      "answer": "Had it not been for the song my aunt taught me, I would not have recognised the tune.",
+      "answerZh": "要不是姨母教過我那首歌，我當時便不會認出那段旋律。",
+      "highlight": "Had it not been for the song my aunt taught me",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss350-q44",
+      "number": 44,
+      "prompt": "More families could have joined the weekend trip if the cost of travel had not been so high.",
+      "promptZh": "交通費如果沒有那麼高，本來可以有更多家庭參加週末旅行。",
+      "starter": "Had",
+      "answer": "Had it not been for the high cost of travel, more families could have joined the weekend trip.",
+      "answerZh": "要不是交通費高昂，本來可以有更多家庭參加週末旅行。",
+      "highlight": "Had it not been for the high cost of travel",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss350-q45",
+      "number": 45,
+      "prompt": "The two assistants who stayed late were the only reason the team finished by nine.",
+      "promptZh": "團隊最遲在九時便完成了工作，全靠那兩名留下來加班的助理。",
+      "starter": "Had",
+      "answer": "Had it not been for the two assistants who stayed late, the team would not have finished by nine.",
+      "answerZh": "要不是那兩名助理留下來加班，團隊便不會在九時或之前完成工作。",
+      "highlight": "Had it not been for the two assistants who stayed late",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss350-q46",
+      "number": 46,
+      "prompt": "But for the labels on the lids, the boxes might have been sent to the wrong school.",
+      "promptZh": "當時要不是箱蓋上有標籤，那批箱子可能已送錯學校。",
+      "starter": "Had",
+      "answer": "Had it not been for the labels on the lids, the boxes might have been sent to the wrong school.",
+      "answerZh": "當時要不是箱蓋上有標籤，那批箱子可能已送錯學校。",
+      "highlight": "Had it not been for the labels on the lids",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss350-q47",
+      "number": 47,
+      "prompt": "How much longer would it have taken us to get to the airport without the new tunnel? An extra hour.",
+      "promptZh": "如果沒有新隧道，我們當時去機場要多花多少時間？多花一小時。",
+      "starter": "Had",
+      "answer": "Had it not been for the new tunnel, it would have taken us an extra hour to get to the airport.",
+      "answerZh": "要不是有新隧道，我們當時前往機場便要多花一小時。",
+      "highlight": "Had it not been for the new tunnel",
+      "acceptedAnswers": [
+        "Had it not been for the new tunnel, it would have taken us another hour to get to the airport."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss350-q48",
+      "number": 48,
+      "prompt": "If the artist had not explained the joke in the painting, the judges might have missed it.",
+      "promptZh": "畫家當時如果沒有解釋畫中的笑點，評判可能看不出來。",
+      "starter": "Had",
+      "answer": "Had it not been for the artist's explanation, the judges might have missed the joke in the painting.",
+      "answerZh": "要不是畫家加以解釋，評判當時可能未能看出畫中的笑點。",
+      "highlight": "Had it not been for the artist's explanation",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss350-q49",
+      "number": 49,
+      "prompt": "If there had been no problem with the lights, the organisers would have opened both exhibition halls at noon.",
+      "promptZh": "當時如果燈光沒有出問題，主辦單位便會在中午開放兩個展廳。",
+      "starter": "Had",
+      "answer": "Had it not been for the problem with the lights, the organisers would have opened both exhibition halls at noon.",
+      "answerZh": "當時要不是燈光出了問題，主辦單位便會在中午開放兩個展廳。",
+      "highlight": "Had it not been for the problem with the lights",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss350-q50",
+      "number": 50,
+      "prompt": "The rescue team might have searched the wrong valley without the message the hikers sent before dark.",
+      "promptZh": "如果沒有遠足人士在天黑前發出的訊息，救援隊當時可能會搜錯山谷。",
+      "starter": "Had",
+      "answer": "Had it not been for the message the hikers sent before dark, the rescue team might have searched the wrong valley.",
+      "answerZh": "要不是遠足人士在天黑前發了訊息，救援隊當時可能會搜錯山谷。",
+      "highlight": "Had it not been for the message the hikers sent before dark",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    }
+  ],
+  "formula": "Had it not been for + noun phrase, + subject + would / could / might + have + past participle",
+  "example": "Had it not been for the heavy rain, the fire would have spread further.",
+  "exampleZh": "要不是當時下大雨，火勢便會蔓延得更遠。",
+  "source": {
+    "pageCount": 16,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "answerPages": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "file": "ss350.pdf",
+    "briefPage": 5,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "a8c9d87cc911bc69969767a656b6818bd8cadd21248771573b78389a31d03a8b",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss350.60290be5217cf1ca84e3227ab73f3d26.bin",
+    "bytes": 3648768,
+    "sha256": "60290be5217cf1ca84e3227ab73f3d26f8f643b92c0707b65782248273d80ae5",
+    "ranges": {
+      "ss350-example-01": [
+        0,
+        33408,
+        "e5de91535d5ffb0cd6279ea7fb58bdf6bffa77d87e2a2b76f47037eb7fb4b404"
+      ],
+      "ss350-example-02": [
+        33408,
+        37440,
+        "e4dea98283096888e744c910da804348b6f271a0be384a33f2c401188b2348bd"
+      ],
+      "ss350-q01:prompt": [
+        70848,
+        25536,
+        "882137536ee05d8c91cfb7a4dc5fc4ae5ffce3d06192666cc6656efe7acb4cd0"
+      ],
+      "ss350-q01:answer": [
+        96384,
+        24000,
+        "71eced3145af6dd8c9bc87f1cef4654835ae13264a6a280df8fe21875326977b"
+      ],
+      "ss350-q02:prompt": [
+        120384,
+        23232,
+        "c241e3e70f45246832e1019c60bed5f45bda4eac68b1253b45d6543c848b226d"
+      ],
+      "ss350-q02:answer": [
+        143616,
+        27648,
+        "55680b3b3572b358bd7c5a12a75ab2d00efd497fb627db57aef65b4b852a4396"
+      ],
+      "ss350-q03:prompt": [
+        171264,
+        23232,
+        "7d1cbf2b43947db9f47792057d5d5ce45c2322d812a46d2a77b503cccffa6e30"
+      ],
+      "ss350-q03:answer": [
+        194496,
+        26880,
+        "f928d171134e57988724dd66f46c9b80616b61d3adde5528e74b1969b9328b97"
+      ],
+      "ss350-q04:prompt": [
+        221376,
+        25920,
+        "76560ed18770473a2ea4344f700fa6da5c34d2cd9d3ed46e171364eb76afb876"
+      ],
+      "ss350-q04:answer": [
+        247296,
+        25920,
+        "633c0d8e66853ecb2ae544649c79c05f65005cd19ef7848372112097229b78a1"
+      ],
+      "ss350-q05:prompt": [
+        273216,
+        25152,
+        "0bf8aaf687a3a796ae2deb8351c9fd4532722f78091e9d24ea362571a1625bb2"
+      ],
+      "ss350-q05:answer": [
+        298368,
+        29952,
+        "484132503ba52c6f65ac06eae0661300d78ed4b95359d6ad23f186d6c8de7e27"
+      ],
+      "ss350-q06:prompt": [
+        328320,
+        25152,
+        "524d4ddd219ada2d4e99e06aded14e6803fa11924d47439072c08f00f0ebdd9c"
+      ],
+      "ss350-q06:answer": [
+        353472,
+        25728,
+        "8784ec8765a2fa075f0cfde6a6df70fe9905267ce276fac162991f2da655733b"
+      ],
+      "ss350-q07:prompt": [
+        379200,
+        24960,
+        "e39232d5ccdf4146c743e8dddecca74f59043dc8e8e13e2adbbed051d5a57d8b"
+      ],
+      "ss350-q07:answer": [
+        404160,
+        30336,
+        "a578465f805146f9d21497fc2efff202d72241a6c06a3dbc22fcfffb53d8f706"
+      ],
+      "ss350-q08:prompt": [
+        434496,
+        22656,
+        "e61059e1ecac5f73f06bfa172c05ce9b7d8c15855927a11600aa9ff9ee8f90cc"
+      ],
+      "ss350-q08:answer": [
+        457152,
+        25152,
+        "ff6583acd297560ad5f326fc01206514cb5a7c503c8151687ec6f6f78b0d1430"
+      ],
+      "ss350-q09:prompt": [
+        482304,
+        25728,
+        "fe84addabfcac87de9cbd22fbf4544bd8774f611bcb256692978379035b5bfdd"
+      ],
+      "ss350-q09:answer": [
+        508032,
+        30720,
+        "64795a844c5ccb68c135cdba63d68d05ed232f0bcdf5e0c22b1817e69fc26574"
+      ],
+      "ss350-q10:prompt": [
+        538752,
+        29184,
+        "f8c18de5a2fb5151ef81be2af586db102fff1b6d7bdb04ca36de2df7f212e21a"
+      ],
+      "ss350-q10:answer": [
+        567936,
+        29760,
+        "d021b1cbc715185169d4e7356313d5a276bb26b1301b9c66e2a4d3692bc67f3e"
+      ],
+      "ss350-q11:prompt": [
+        597696,
+        31488,
+        "717174abd1f1efb0e2568713483da10b9781f515449a1bfa95ceba4135b7f190"
+      ],
+      "ss350-q11:answer": [
+        629184,
+        34944,
+        "3c453b8a0c3ebe9bac99798bfabd7029a2bc1e1aa8fe6b68184d0c403739197c"
+      ],
+      "ss350-q12:prompt": [
+        664128,
+        28800,
+        "30fa23ebf30bef12db46497c10ed503857542542cccc1312edc48bf135fc06d4"
+      ],
+      "ss350-q12:answer": [
+        692928,
+        30528,
+        "31c97d1505cc26540c4203949406940fea6823000b3a4b61bf6a7c02dd950915"
+      ],
+      "ss350-q13:prompt": [
+        723456,
+        31296,
+        "9b5aef22a7abe526bc8a66acde17e7a1836202013cc38075b2c2d1b63ab637c4"
+      ],
+      "ss350-q13:answer": [
+        754752,
+        30336,
+        "904efec9948e30a37a4730251fba2e17885c57775559bd0bea1a23f9621b03df"
+      ],
+      "ss350-q14:prompt": [
+        785088,
+        29376,
+        "a729fac2f75c29be964a23e7f67a5610e2270b5593692cfc2fbcbb78436b9c92"
+      ],
+      "ss350-q14:answer": [
+        814464,
+        33600,
+        "8b7efbaef3b4e750b9f443a67bc38331769b706ff5660f1d8a9b3de3d77c1179"
+      ],
+      "ss350-q15:prompt": [
+        848064,
+        37056,
+        "e2241d2dfe71461c6b846af8dc6809f9fe99d82d0946e8e9ca3e46c5b391b5b0"
+      ],
+      "ss350-q15:answer": [
+        885120,
+        35904,
+        "5605979dd2f3c773f4041d861178abf2f30d4bb40fadcec91b1b9b883b832dcc"
+      ],
+      "ss350-q16:prompt": [
+        921024,
+        25152,
+        "8e9987631717c69af7ed6bf9fd59dd4dd132981b55558fd8737cfc4bb5dece65"
+      ],
+      "ss350-q16:answer": [
+        946176,
+        31104,
+        "997969cdc18802de3a51fbf3b63280e594b2edcb42e2985688f647ef476f69ec"
+      ],
+      "ss350-q17:prompt": [
+        977280,
+        26304,
+        "a442c4ed29e8682ab27579a87d4bafa60dcc8c45904c071860915c4aeddb7e9a"
+      ],
+      "ss350-q17:answer": [
+        1003584,
+        28224,
+        "f3c5a87145b28af1d99fba292a8a451a696714629bcc7dfeb6d6c78a27cd3512"
+      ],
+      "ss350-q18:prompt": [
+        1031808,
+        32832,
+        "ee71f14dda649ceae02c590ba0dca8885c9b75d07735f0118cb9fbff0d3103a6"
+      ],
+      "ss350-q18:answer": [
+        1064640,
+        31104,
+        "2af22ad54cfdf43af299d5ddbe036863d4718ea5b5d57661d8bce2a77875e1ce"
+      ],
+      "ss350-q19:prompt": [
+        1095744,
+        22656,
+        "94a973bcfa2157f47678dfba660b6fd5034d5abdc3a466338d2b74f5faa88207"
+      ],
+      "ss350-q19:answer": [
+        1118400,
+        28608,
+        "ffbdad7b0ade3e93e7b1c6a670a370fbe002fc4ef1bbed211094b7709b5aa4a3"
+      ],
+      "ss350-q20:prompt": [
+        1147008,
+        32832,
+        "b2077af74e2047b82ac62c3a9ebad9a4d41ff8b1bba41c9a6f63118b4e12f2d5"
+      ],
+      "ss350-q20:answer": [
+        1179840,
+        28224,
+        "5650de72d8999151b59a6b56e2a68681a8a1ac861258203a2899ea37269ffd70"
+      ],
+      "ss350-q21:prompt": [
+        1208064,
+        38208,
+        "da1271236fb71e15dca470ef93f05ecb71bf7da0bb35eaf6ae1377b1be0c4a60"
+      ],
+      "ss350-q21:answer": [
+        1246272,
+        39360,
+        "66315fe4de50073320734fed481a1036d21616ba4b5668c3b6561c6c80a5bf8e"
+      ],
+      "ss350-q22:prompt": [
+        1285632,
+        28224,
+        "7d8319298ca9d530bfe67e191789b7122911bfe6770c7576f2d9707c3e12ccbe"
+      ],
+      "ss350-q22:answer": [
+        1313856,
+        33408,
+        "a73d5b9f0430db831819642d97c8bb3f6ebaa65ddd07f0d476f62e6e13135aa3"
+      ],
+      "ss350-q23:prompt": [
+        1347264,
+        32832,
+        "3e8ff316271d88fe5460b8232538c9ad87379d43a22b7ff57d9183039ad4a87c"
+      ],
+      "ss350-q23:answer": [
+        1380096,
+        37440,
+        "105c8ff678e05d5f39f9b5fb102aa9cd6af7fa15d779a3c7d77a3ce248936b72"
+      ],
+      "ss350-q24:prompt": [
+        1417536,
+        38016,
+        "4371b8a3ed93fcbfe2c08f498c0451c276d080cb0a8a05b0a14207a64ee4e25d"
+      ],
+      "ss350-q24:answer": [
+        1455552,
+        38592,
+        "5e3e9871fa25209f70a24941b4a11a953c84715fb6d739db0e86374ac67a06bc"
+      ],
+      "ss350-q25:prompt": [
+        1494144,
+        35520,
+        "7cc6e9d82e3292ca4a406d0a16c5fa26b6b4c40ae211164279c09ba461e24c5b"
+      ],
+      "ss350-q25:answer": [
+        1529664,
+        35904,
+        "2009fffcac4062d53675fbf2ac454d1d1c336a9812cb325ba1f53c67a796d88d"
+      ],
+      "ss350-q26:prompt": [
+        1565568,
+        29952,
+        "0c3ea01ae0ec09652371e3183b4868d073fd521050dcd442ab4b01ef76fb3d38"
+      ],
+      "ss350-q26:answer": [
+        1595520,
+        34176,
+        "f7070215824d9b97be48e72d7c23c2c71b4e1ca941910541c47c08dc458b5ff2"
+      ],
+      "ss350-q27:prompt": [
+        1629696,
+        39360,
+        "3cbc59b93974c4893e606315a240efe4290011c366ef85efee1218b8d7def3ce"
+      ],
+      "ss350-q27:answer": [
+        1669056,
+        38208,
+        "8284f31bc3666ad9b3b8a5e01b0de84feb770d006a7d4f9cf1f425ddf88b00ba"
+      ],
+      "ss350-q28:prompt": [
+        1707264,
+        38784,
+        "220a101de7b166d4a2b3701d68ad467d9975e97aa03935e4de9064a074e5ffff"
+      ],
+      "ss350-q28:answer": [
+        1746048,
+        37824,
+        "ab7bbc4f95ce4596103fd134648eb70e9970e2ca60418b4788f3094717d4f2b8"
+      ],
+      "ss350-q29:prompt": [
+        1783872,
+        42624,
+        "f64581def7701a56ce354cff45912a7f0e777a0ad8b4b0193cbd75df571507c5"
+      ],
+      "ss350-q29:answer": [
+        1826496,
+        46656,
+        "52b80dd82bc443567eb29cce80b6baf960ceecf386a89272a8e360c4f09c5185"
+      ],
+      "ss350-q30:prompt": [
+        1873152,
+        35520,
+        "429ecd9d0342cad3770a51a5665f1ac2d1b08f62eaa1a3eeb06ebdffab176346"
+      ],
+      "ss350-q30:answer": [
+        1908672,
+        35904,
+        "2923ab0f48011e1cae875117a78584640090632a29ef99a50638384404754543"
+      ],
+      "ss350-q31:prompt": [
+        1944576,
+        36864,
+        "3e273598f68321ecebbd524c1833fbe20295da2f2d002e6ff1f37989c13365d6"
+      ],
+      "ss350-q31:answer": [
+        1981440,
+        40704,
+        "279d31546324d363089c409a4979cc8577e9283df67ecb9382f81092f4e0116b"
+      ],
+      "ss350-q32:prompt": [
+        2022144,
+        32640,
+        "51e8ab6af08f3fad2f478d2b853419057a4643222be418e65a2e4b993c7136a3"
+      ],
+      "ss350-q32:answer": [
+        2054784,
+        34944,
+        "2e1582a0c04fc329483cf3fbb40609ccdfb9ba58ad46eee5613d09af200477a1"
+      ],
+      "ss350-q33:prompt": [
+        2089728,
+        29952,
+        "f3b2a669a4d332df12e0f33f7bbc5f5055ce956c683c95a30abe0e29220acade"
+      ],
+      "ss350-q33:answer": [
+        2119680,
+        35904,
+        "ee968f220f19f5c5c50826a5e77e849d134e6637e366ca5240fb593bcb18019d"
+      ],
+      "ss350-q34:prompt": [
+        2155584,
+        39360,
+        "45806c0f1f6db981fe17aa76cd03ca06117321bfc167539916149c9e56a7e460"
+      ],
+      "ss350-q34:answer": [
+        2194944,
+        37440,
+        "b22862bc39310bca575bc46318deb0105b2d7f363ddcab0b8b2214df32dd5c16"
+      ],
+      "ss350-q35:prompt": [
+        2232384,
+        39936,
+        "8a26beb553b0dc6cd04c2c23cd9ad2c37f6d55ce200dc200271c1a6979ec2f36"
+      ],
+      "ss350-q35:answer": [
+        2272320,
+        40128,
+        "03d108fd4bed3cc4d7f69414c1f0e3674e88a283394681c82631b69e392bd129"
+      ],
+      "ss350-q36:prompt": [
+        2312448,
+        40896,
+        "00ca88bf9a41807d68b70868704fea498eb79d1e2f83dd3d52815e70498c0bb8"
+      ],
+      "ss350-q36:answer": [
+        2353344,
+        40896,
+        "1e69ed0efce07b83de78e3cc53a57023edc40f9da1664c99826260bc6097821a"
+      ],
+      "ss350-q37:prompt": [
+        2394240,
+        39552,
+        "fe9edebbc03f34975790278d6099d775ea31e9283e12a5e212ee72a0b8cde148"
+      ],
+      "ss350-q37:answer": [
+        2433792,
+        43200,
+        "9b45e54b60eefbdb5a9ed93f9182881d74dee8874c329685eecba07c159cf5ce"
+      ],
+      "ss350-q38:prompt": [
+        2476992,
+        38016,
+        "95c84819aa0135d91f51439d1b535c4a6a740806a32c579b8d899be3ec1427e6"
+      ],
+      "ss350-q38:answer": [
+        2515008,
+        42048,
+        "47b0f940d04835842dcaba2d8c7cbe5bf9562aa12a94c870e23a355563308d13"
+      ],
+      "ss350-q39:prompt": [
+        2557056,
+        46848,
+        "d3e388b21d4cbc2f39a2a53955db8e042f12b74530766216fa55cc10bbdc5815"
+      ],
+      "ss350-q39:answer": [
+        2603904,
+        42816,
+        "0e23f5ba5ff1602fb4a4357b3a7576d297efe967d7a5dca7877c609170c80d13"
+      ],
+      "ss350-q40:prompt": [
+        2646720,
+        48192,
+        "d1c58cdc8e574c16c85c6e8e2cdba258d119c52870f5903765994f53b447ded1"
+      ],
+      "ss350-q40:answer": [
+        2694912,
+        48768,
+        "143e3f42127079e453efe0bf2362dc047d6b432327d652e7e555260f19bf32ad"
+      ],
+      "ss350-q41:prompt": [
+        2743680,
+        41856,
+        "53cbbeff93cacf7cdc64d8ea0d3c35a826d0b474822c654fde88a74ff1e6dc86"
+      ],
+      "ss350-q41:answer": [
+        2785536,
+        46272,
+        "a1d84245d242cc7978c08d992bf243108065ee34cf39e9a022e0dc994200f1d6"
+      ],
+      "ss350-q42:prompt": [
+        2831808,
+        48000,
+        "79cea321a23a91a1f91edd40125e4c580dd0e236e842533ec80abf05201c4ce0"
+      ],
+      "ss350-q42:answer": [
+        2879808,
+        48576,
+        "1d32bcc19a841a71f09650a1a2fcf9e6dc12b165d19604ae886bf7312cedd65a"
+      ],
+      "ss350-q43:prompt": [
+        2928384,
+        40320,
+        "6c2baede09be5e7df0291a096e994736964aa92020630b79d8021e4c40342ad0"
+      ],
+      "ss350-q43:answer": [
+        2968704,
+        40512,
+        "97592751f19abe1d51f76b17147e35175afc787d383c8bdb1a5ac2a3c10fc2da"
+      ],
+      "ss350-q44:prompt": [
+        3009216,
+        45312,
+        "97b4606e13946f2805c168ef13a71e3969192ebbcf75f35f1c923e3ba8cb7d4e"
+      ],
+      "ss350-q44:answer": [
+        3054528,
+        43584,
+        "1880938fbbd58f028751c29fa5e796a5df93f1add2ee07affa433ae297854ef4"
+      ],
+      "ss350-q45:prompt": [
+        3098112,
+        41280,
+        "97b7c763f11d2aa4bef33568ed20ea094c047a1141e0e7235151a5af3de2501c"
+      ],
+      "ss350-q45:answer": [
+        3139392,
+        45120,
+        "82473c25d8dd88ca4cf22e13315fdb8373d0da6f8bb19d9a2bc33d46a59de3d8"
+      ],
+      "ss350-q46:prompt": [
+        3184512,
+        38208,
+        "aa14aabac132d91e3c893b877a371e765cf2bb055eb5124e282fede39a40770a"
+      ],
+      "ss350-q46:answer": [
+        3222720,
+        42432,
+        "f133698b18f0cc5b07c16e54c80fa1a4758a57eab9eb5970d7f564eb8a895ac8"
+      ],
+      "ss350-q47:prompt": [
+        3265152,
+        48000,
+        "0ae4a4eaad8683dc75254d302c9024889443e3cce34e3196a807823faf33718d"
+      ],
+      "ss350-q47:answer": [
+        3313152,
+        45120,
+        "8ed6162374a719d2f87eea5a82b35b347ebe528602938ba86de5cc1fcca0e7f0"
+      ],
+      "ss350-q48:prompt": [
+        3358272,
+        44160,
+        "7c0388bcc7dc3cb42ca9c25abd83b0b8a67d083ef2fe5cca9fdeeae0b1e47376"
+      ],
+      "ss350-q48:answer": [
+        3402432,
+        48192,
+        "55c9ec7dee1819a17ddd11f02b0aa6e69dd768b7f1cc70c9154e73011b79d96a"
+      ],
+      "ss350-q49:prompt": [
+        3450624,
+        50304,
+        "fee5768e47a86690b66e9eaed9044bfc06daa507b72d6a485882f9726dbf7884"
+      ],
+      "ss350-q49:answer": [
+        3500928,
+        51264,
+        "d4612a24c9a079de47dc683ee86cf756dfa529831a57c4fdda3cbbf64e9b1bf2"
+      ],
+      "ss350-q50:prompt": [
+        3552192,
+        45120,
+        "234cc26aff7c9e5d65cd5cd4db56879e1e6cf72833587c9eeb96ffe0c31de99e"
+      ],
+      "ss350-q50:answer": [
+        3597312,
+        51456,
+        "9e97a4bf58ee3e2286d529f1651cdba43e6d72f83a0110cec7176d7b7acb7d19"
+      ]
+    }
+  }
+}

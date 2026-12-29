@@ -18,8 +18,10 @@ It covers:
 | --- | --- |
 | Last verified | 7 August 2026 |
 | Applies to | EdmundEducation Sentence Structure System |
-| Current corpus | `ss1`–`ss345`, 17,250 questions |
-| Current imported JSON range | `ss5`–`ss345`, 341 lessons and 17,050 questions |
+| Pre-expansion baseline | `ss1`–`ss345`, 17,250 questions |
+| Planned expansion | `ss346`–`ss1086`, 37,050 additional questions |
+| Built corpus | `assets/sentence-structure/library/manifest.json` and `PUBLISHED_THROUGH` |
+| Historical imported JSON range | `ss5`–`ss345`, 341 lessons and 17,050 questions |
 | Legacy inline range | `ss1`–`ss4`, 4 lessons and 200 questions |
 | Standard import unit | One bilingual lesson with exactly 50 questions |
 | Saved-content version | `"1"` |
@@ -36,8 +38,8 @@ Source PDF
   → text extraction plus full visual page inspection
   → tools/sentence-structure-lessons/ssNN.json
   → PDF provenance verification
-  → sentence-structure-lessons-5-NN.js
-  → sentence-structure-data.js merges ss1–ss4 with the imported lessons
+  → merge archived ss1–ss345 and validated ss346+ in the builders
+  → individual lesson JSON, search index and library manifest
   → four-page browser lesson and exercise
   → generated Worker answer catalogue
   → Worker validation and Supabase persistence
@@ -70,7 +72,8 @@ bundle, frontend, catalogue, Worker, Supabase and tests must all agree.
 | Catalogue generator | `tools/generate-sentence-structure-catalog.mjs` |
 | Worker validation and API | `workers/sentence-structure/src/index.js` |
 | Fresh-install Supabase schema | `supabase-sentence-structure.sql` |
-| Latest production widening migration | `supabase-sentence-structure-lessons-276-345.sql` |
+| Migration through ss345 | `supabase-sentence-structure-lessons-276-345.sql` |
+| Migration through ss1086 | `supabase/migrations/20261229085830_sentence_structure_lessons_346_1086.sql` |
 | Root system tests | `tools/test-sentence-structure-system.mjs` |
 | Worker tests | `workers/sentence-structure/test/worker.test.mjs` |
 | Worker operations | `workers/sentence-structure/README.md` |
@@ -203,11 +206,11 @@ field elsewhere must automatically be reordered.
 | Questions per lesson | Exactly 50 |
 | Question IDs | `ssN-q01` through `ssN-q50` |
 | Saved content version | `"1"` |
-| Bookmark limit | 20,000 per student |
-| Bookmark request body | 2 MiB at the Worker |
-| Bookmark JSON accepted by Supabase | 2 MiB |
+| Bookmark limit | 60,000 per student |
+| Bookmark request body | 6 MiB at the Worker |
+| Bookmark JSON accepted by Supabase | 6 MiB |
 | Saved round summaries | 250 per attempt |
-| Saved attempts | 1,000 per student |
+| Saved attempts | 5,000 per student |
 | Attempt request body | 128 KiB |
 | Attempt result JSON | 96 KiB |
 
@@ -216,10 +219,9 @@ the 50-question contract. If a source does not contain exactly 50 suitable
 questions, revise the source PDF or deliberately redesign the frontend,
 Worker, SQL and tests before importing it.
 
-The current corpus contains 17,250 question bookmarks plus 345 lesson-section
-bookmarks, for 17,595 possible entries below the 20,000 limit. Before a future
-release approaches 20,000 total entries, raise and test the matching frontend,
-Worker, SQL payload and pagination limits together.
+At 1,086 lessons, the catalogue has 54,300 question bookmarks plus 1,086
+section bookmarks. This gives 55,386 possible entries. Verify the frontend,
+Worker and SQL capacity together when changing the catalogue size.
 
 ## 4. Never change published identifiers
 
@@ -684,39 +686,30 @@ The catalogue total includes legacy `ss1`–`ss4`.
 
 ### 9.2 Adding a lesson above the current high-water mark
 
-Adding `ss346` requires all of the following:
+Keep the file `sentence-structure-lessons-5-345.js` stable. The library
+and Worker builders both call `appendAuthoredLessons` to read the additional
+lessons. The deployed page loads individual files on demand.
 
-1. add `tools/sentence-structure-lessons/ss346.json`;
-2. update `LAST_LESSON` in
-   `tools/build-sentence-structure-expansion.mjs`;
-3. change that builder’s output and generated comment from `5-345` to `5-346`;
-4. rename the generated browser bundle to
-   `sentence-structure-lessons-5-346.js`;
-5. update the bundle filename in
-   `tools/generate-sentence-structure-catalog.mjs`;
-6. update the bundle filename and lesson count in `sentence-structure.html`;
-7. update bundle paths, expected lesson IDs and totals in
-   `tools/test-sentence-structure-system.mjs`;
-8. update the expansion-bundle path, total and newest-lesson fixtures in
-   `workers/sentence-structure/test/worker.test.mjs`;
-9. update the default/highest range and help text in
-   `tools/verify-sentence-structure-pdf-imports.py`;
-10. update `tools/sentence-structure-lessons/README.md`;
-11. delete the superseded generated bundle after confirming nothing references
-    it; and
-12. run the builder before generating the Worker catalogue.
-
-Search for stale range references:
-
-```sh
-rg -n "5-345|ss345|length: 345|17250" \
-  sentence-structure.html \
-  tools \
-  workers/sentence-structure
-```
-
-Review every result. Some occurrences describe historical migrations and must
-remain unchanged; active range and count contracts must be updated.
+1. Match pipeline page N to lesson N + 345. Check its worksheet, all 50 pairs,
+   first words, benefit evidence, difficulty bands and optional answers. Preserve
+   the worksheet SHA-256 and page map as well as the brief page.
+2. Check Kokoro recordings for every English example, question and revealed
+   answer. Bind each clip to its matching text and byte range. A revised line
+   needs a new recording and a new content-addressed pack.
+3. Add the JSON sources in order. Set `PUBLISHED_THROUGH` in the expansion
+   builder and the lesson count in the HTML to the last verified ID. Check
+   each worksheet with the PDF verifier and explicit first and last IDs.
+4. Run the expansion and catalogue builders, then
+   `node tools/build-sentence-structure-library.mjs`. Archive superseded
+   search and detail files outside the build. Run the library builder again
+   with `--check`. Keep previously published asset keys available for cached clients.
+5. Upload the changed library and voice objects to new keys in the site asset
+   bucket. Verify their checksums by reading them back. Merge their index
+   entries without disturbing other site assets. Verify the deployed Worker
+   supports HTTP 206 and the requested byte ranges for each new pack.
+6. Test all four pages, including keyboard and touch playback. Check a new
+   attempt, the original bookmarked lessons and the last question of the
+   highest ID before publishing.
 
 ### 9.3 PDF verification
 
@@ -798,27 +791,25 @@ saved in-progress state at the next Worker validation.
 
 ## 12. Extend the Worker for a new lesson
 
-For a new highest lesson:
+For a new highest lesson, check the generated inventory and its limits.
 
-1. extend `LESSON_IDS` in
-   `workers/sentence-structure/src/index.js`;
-2. widen the bounded lesson portion of `validQuestionId()`;
-3. keep `QUESTIONS_PER_LESSON = 50`;
-4. regenerate `src/catalog.js`;
-5. update the catalogue total in Worker tests;
-6. submit at least one real question from the new highest lesson through a
-   successful attempt test;
-7. retain an out-of-range rejection test; and
-8. review bookmark capacity and pagination against the new corpus total.
+1. Confirm that the answer catalogue contains every question through the new ID.
+2. Check that `LESSON_IDS` includes each published lesson and rejects other IDs.
+3. Keep `QUESTIONS_PER_LESSON = 50`.
+4. Regenerate `src/catalog.js`.
+5. Verify the catalogue total in Worker tests.
+6. Test a successful attempt with a real question from the new highest lesson.
+7. Retain an out-of-range rejection test.
+8. Review bookmark capacity and pagination against the new corpus total.
 
 Current contracts include:
 
 ```js
 const LESSON_IDS = new Set(
-  Array.from({ length: 345 }, (_, index) => `ss${index + 1}`)
+  Object.keys(ACCEPTED_ANSWERS).filter(id => id.endsWith("-q50")).map(id => id.slice(0, -4))
 );
 const QUESTIONS_PER_LESSON = 50;
-const MAX_BOOKMARKS = 20000;
+const MAX_BOOKMARKS = 60000;
 const BOOKMARK_PAGE_SIZE = 900;
 ```
 
@@ -1219,7 +1210,7 @@ Do not delete Supabase data merely to match a static display rollback.
 - [ ] Only reviewed files committed
 - [ ] Repository SOP and any external reference copy are identical
 
-## 21. Current release baseline
+## 21. Historical release baseline
 
 The verified 7 August 2026 baseline is:
 

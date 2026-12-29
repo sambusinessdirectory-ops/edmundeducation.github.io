@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import { appendAuthoredLessons, PUBLISHED_THROUGH } from "./build-sentence-structure-expansion.mjs";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { webcrypto } from "node:crypto";
@@ -37,9 +38,10 @@ const [
   read("supabase-sentence-structure.sql"),
   read("supabase-sentence-structure-section-bookmarks.sql"),
   read("supabase-sentence-structure-correction-state.sql"),
-  read("supabase-sentence-structure-lessons-276-345.sql"),
+  read("supabase/migrations/20261229085830_sentence_structure_lessons_346_1086.sql"),
   read("tools/sentence-structure-import-manifest-275-343.json")
 ]);
+const historicalLessonMigration = await read("supabase-sentence-structure-lessons-276-345.sql");
 const comparisonSource = await read("shared-answer-comparison.js");
 const importManifest = JSON.parse(importManifestSource);
 
@@ -69,9 +71,10 @@ function loadContent() {
 
 const content = loadContent();
 const lessons = content.lessons;
+await appendAuthoredLessons(lessons);
 const allQuestions = lessons.flatMap((lesson) => lesson.questions);
 const importedLessonSources = await Promise.all(
-  Array.from({ length: 341 }, (_, index) => index + 5)
+  Array.from({ length: PUBLISHED_THROUGH - 4 }, (_, index) => index + 5)
     .map(async (number) => normalizeStudentNames(JSON.parse(
       await read(`tools/sentence-structure-lessons/ss${String(number).padStart(2, "0")}.json`)
     )))
@@ -329,18 +332,18 @@ window.__SENTENCE_STRUCTURE_TEST__ = {
   };
 }
 
-test("data contract contains 345 complete 50-question lessons", () => {
+test("data contract contains all published 50-question lessons", () => {
   assert.ok(Object.isFrozen(content), "top-level content should be immutable");
   assert.equal(content.version, 1);
-  const expectedIds = Array.from({ length: 345 }, (_, index) => `ss${index + 1}`);
+  const expectedIds = Array.from({ length: PUBLISHED_THROUGH }, (_, index) => `ss${index + 1}`);
   assert.equal(lessons.length, expectedIds.length);
   assert.deepEqual(Array.from(lessons, (lesson) => lesson.id), expectedIds);
   assert.deepEqual(
     Array.from(lessons, (lesson) => lesson.questions.length),
     Array.from({ length: expectedIds.length }, () => 50)
   );
-  assert.equal(allQuestions.length, 17250);
-  assert.equal(new Set(allQuestions.map((question) => question.id)).size, 17250);
+  assert.equal(allQuestions.length, PUBLISHED_THROUGH * 50);
+  assert.equal(new Set(allQuestions.map((question) => question.id)).size, PUBLISHED_THROUGH * 50);
   assert.doesNotMatch(JSON.stringify(lessons), /\bMia\b|米婭/);
   assert.match(JSON.stringify(lessons), /\bTom\b|湯姆/);
   assert.equal(new Set(lessons.map((lesson) => lesson.source.file)).size, expectedIds.length);
@@ -348,7 +351,7 @@ test("data contract contains 345 complete 50-question lessons", () => {
   assert.deepEqual(
     JSON.parse(JSON.stringify(lessons.slice(4))),
     importedLessonSources,
-    "the public expansion bundle must match its 341 auditable JSON sources"
+    "the public expansion bundle must match all auditable JSON sources"
   );
 
   const byId = new Map(lessons.map((lesson) => [lesson.id, lesson]));
@@ -542,7 +545,13 @@ test("data contract contains 345 complete 50-question lessons", () => {
       }
     }
   }
-  assert.equal(newTeachingCards.length, 974);
+  assert.equal(newTeachingCards.filter(card => Number(card.id.slice(2).split("-")[0]) <= 345).length, 974);
+  assert.equal(lessons.length, PUBLISHED_THROUGH);
+  for (const lesson of lessons.slice(345)) {
+    assert.equal(lesson.source.briefPage, lesson.order - 345);
+    assert.equal(lesson.source.origin, "authored-worksheet");
+    assert.equal(Object.keys(lesson.narration.ranges).length, lesson.examples.length + 100);
+  }
   assert.equal(
     byId.get("ss280").formula,
     "Namely is used after a general statement to identify the exact person, thing, reason, question or list being discussed"
@@ -750,11 +759,11 @@ test("frontend, Worker, and Supabase attempt-result contracts stay aligned", () 
   assert.match(supabaseSchema, /v_key_count not in \(6, 9\)/, "Supabase must accept legacy and correction-state results");
   assert.match(frontendSource, /rounds: state\.exercise\.rounds\.slice\(-250\)/, "client history must respect the server round limit");
   assert.match(frontendSource, /maxlength="1000"[^>]+data-answer-input=/, "answer inputs must respect the server answer limit");
-  assert.match(frontendSource, /const MAX_BOOKMARKS = 20000;/, "frontend bookmark capacity must cover the expanded corpus");
-  assert.match(workerSource, /const MAX_BOOKMARKS = 20000;/, "Worker bookmark capacity must match the frontend");
-  assert.match(workerSource, /const MAX_BOOKMARK_BODY_BYTES = 2 \* 1024 \* 1024;/, "Worker bookmark request size must cover the expanded corpus");
-  assert.match(supabaseSchema, /jsonb_array_length\(p_bookmarks\) > 20000/, "Supabase bookmark capacity must match the frontend");
-  assert.match(supabaseSchema, /octet_length\(p_bookmarks::text\) > 2097152/, "Supabase bookmark payload size must cover the expanded corpus");
+  assert.match(frontendSource, /const MAX_BOOKMARKS = 60000;/, "frontend bookmark capacity must cover the expanded corpus");
+  assert.match(workerSource, /const MAX_BOOKMARKS = 60000;/, "Worker bookmark capacity must match the frontend");
+  assert.match(workerSource, /const MAX_BOOKMARK_BODY_BYTES = 6 \* 1024 \* 1024;/, "Worker bookmark request size must cover the expanded corpus");
+  assert.match(supabaseSchema, /jsonb_array_length\(p_bookmarks\) > 60000/, "Supabase bookmark capacity must match the frontend");
+  assert.match(supabaseSchema, /octet_length\(p_bookmarks::text\) > 6291456/, "Supabase bookmark payload size must cover the expanded corpus");
   assert.match(lessonMigration, /begin;\s+set local lock_timeout = '5s';\s+set local statement_timeout = '2min';/i,
     "the lesson migration must bound lock and execution waits");
   assert.match(lessonMigration, /pg_catalog\.pg_advisory_xact_lock\(/,
@@ -837,7 +846,8 @@ test("frontend, Worker, and Supabase attempt-result contracts stay aligned", () 
   ]) {
     assert.equal(
       functionSql(bookmarkMigration, functionName),
-      functionSql(supabaseSchema, functionName),
+      functionSql(functionName === "_sentence_structure_bookmark_payload_valid"
+        ? historicalLessonMigration : supabaseSchema, functionName),
       `${functionName} bookmark migration must match the base schema`
     );
   }
@@ -864,12 +874,20 @@ test("frontend, Worker, and Supabase attempt-result contracts stay aligned", () 
   }
   assert.match(
     lessonMigration,
-    /sentence_structure_attempts_lesson_id_check[\s\S]+check \(lesson_id ~ '\^ss\(\[1-9\]\|\[1-9\]\[0-9\]\|\[12\]\[0-9\]\{2\}\|3\[0-3\]\[0-9\]\|34\[0-5\]\)\$'\)/
+    /sentence_structure_attempts_lesson_id_check[\s\S]+check \(lesson_id ~ '\^ss\(\[1-9\]\[0-9\]\{0,2\}\|10\[0-7\]\[0-9\]\|108\[0-6\]\)\$'\)/
   );
   assert.match(
     lessonMigration,
-    /sentence_structure_bookmarks_lesson_id_check[\s\S]+check \(lesson_id ~ '\^ss\(\[1-9\]\|\[1-9\]\[0-9\]\|\[12\]\[0-9\]\{2\}\|3\[0-3\]\[0-9\]\|34\[0-5\]\)\$'\)/
+    /sentence_structure_bookmarks_lesson_id_check[\s\S]+check \(lesson_id ~ '\^ss\(\[1-9\]\[0-9\]\{0,2\}\|10\[0-7\]\[0-9\]\|108\[0-6\]\)\$'\)/
   );
+  const lessonPattern = new RegExp(lessonMigration.match(/check \(lesson_id ~ '([^']+)'/)[1]);
+  for (let i = 0; i <= 1100; i++) {
+    assert.equal(lessonPattern.test(`ss${i}`), i >= 1 && i <= 1086);
+  }
+  for (const invalid of ["ss", "ss00", "ss001", "ss1087", "ss11000", "ss5-q01", "ss-2"]) {
+    assert.equal(lessonPattern.test(invalid), false);
+  }
+  assert.ok(lessonMigration.includes(") >= 5000 then"));
   assert.match(workerSource, /const BOOKMARK_PAGE_SIZE = 900;/);
   assert.ok(workerSource.includes("sentence_structure_list_bookmarks_page"));
   assert.ok(workerSource.includes("sentence_structure_admin_list_bookmarks_page"));
@@ -1072,8 +1090,8 @@ test("HTML, CSS, and navigation expose all required system surfaces", () => {
   assert.match(html, /data-bookmark-list/);
   assert.match(html, /data-admin-student-list/);
   assert.match(html, /data-admin-detail/);
-  assert.match(html, /data-lesson-count>345</);
-  assert.match(html, /<script defer src="shared-speaking-practice\.js\?v=20261111-audio-reliability1"><\/script>/);
+  assert.ok(html.includes(`data-lesson-count>${PUBLISHED_THROUGH}<`));
+  assert.match(html, /<script defer src="shared-speaking-practice\.js\?v=20261229-sentence-voice1"><\/script>/);
   assert.doesNotMatch(html, /<script[^>]+src="[^"]*lamejs/i, "MP3 encoding must not block initial portal loading");
   const configAt = html.indexOf('src="sentence-structure-config.js"');
   const appAt = html.indexOf('type="module" src="sentence-structure.js');
@@ -1974,9 +1992,9 @@ test("bookmarks remain above the first-180 map and completed 50-question lessons
   assert.equal(selectorMap.get('[data-map-bookmark-count]').textContent, '(1)');
   assert.equal(occurrences(cards, 'data-open-lesson='), 180);
   const remaining = selectorMap.get('[data-remaining-lesson-grid]').innerHTML;
-  assert.equal(occurrences(remaining, 'data-open-lesson='), 165);
+  assert.equal(occurrences(remaining, 'data-open-lesson='), PUBLISHED_THROUGH - SENTENCE_MAP_LIMIT);
   assert.match(remaining, /data-open-lesson="ss181"/);
-  assert.match(remaining, /data-open-lesson="ss345"/);
+  assert.ok(remaining.includes(`data-open-lesson="ss${PUBLISHED_THROUGH}"`));
 });
 
 test("attempt history pagination loads every dashboard page", async () => {
@@ -2076,7 +2094,7 @@ test("bookmark normalization, secrecy, reveal, synchronization, and limit all ho
   }));
   await sut.toggleBookmark("ss1", "ss1-q02");
   assert.equal(sut.state.bookmarks.length, sut.MAX_BOOKMARKS);
-  assert.match(sut.elements.toast.textContent, /最多可儲存 20000 個書簽/);
+  assert.match(sut.elements.toast.textContent, /最多可儲存 60000 個書簽/);
 });
 
 test("dashboard progress disclosure is collapsed by default and persists per student account", () => {

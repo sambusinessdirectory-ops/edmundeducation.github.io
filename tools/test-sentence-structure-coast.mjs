@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {PUBLISHED_THROUGH} from "./build-sentence-structure-expansion.mjs";
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {sentenceMapLessons,sentenceMapCompleted} from '../sentence-structure-map.mjs';
@@ -9,7 +10,7 @@ import {shoreIsWalkable,shoreSegment,shorePath,shoreStep} from '../sentence-stru
 const catalogue=JSON.parse(readFileSync(new URL('../assets/sentence-structure/library/manifest.json',import.meta.url))).lessons.map(l=>({...l,questions:l.questionRefs.map(([id])=>({id}))}));
 const lessons=sentenceMapLessons(catalogue).slice(0,30),nodes=levelPositions(lessons,SHORE_LAYOUT);
 test('the coastal realm retains the first thirty real lessons',()=>{
-  assert.equal(catalogue.length,345);assert.equal(lessons.length,30);
+  assert.equal(catalogue.length,PUBLISHED_THROUGH);assert.equal(lessons.length,30);
   assert.equal(lessons[0].id,'ss1');assert.equal(lessons.at(-1).id,'ss30');
   for(const l of lessons){assert.equal(l.questions.length,50);assert.ok(l.titleEn);assert.ok(l.mapLabel);}
   assert.equal(restoreMapPreferences({pinned:'ss31'},null,lessons.map(l=>l.id)).pinned,null);

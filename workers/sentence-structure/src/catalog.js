@@ -51875,5 +51875,787 @@ export const ACCEPTED_ANSWERS = Object.freeze({
   ],
   "ss345-q50": [
     "The final report concluded that it was not until local schools and businesses began working together that the environmental programme produced measurable results."
+  ],
+  "ss346-q01": [
+    "Before I knew it, the bell had rung."
+  ],
+  "ss346-q02": [
+    "Before I knew it, the cake was gone."
+  ],
+  "ss346-q03": [
+    "Before I knew it, the bus had left."
+  ],
+  "ss346-q04": [
+    "Before I knew it, it was bedtime.",
+    "Before I knew it, it was already bedtime."
+  ],
+  "ss346-q05": [
+    "Before I knew it, the race was over."
+  ],
+  "ss346-q06": [
+    "Before I knew it, we were home."
+  ],
+  "ss346-q07": [
+    "Before I knew it, the baby was asleep."
+  ],
+  "ss346-q08": [
+    "Before I knew it, my kite was in the tree."
+  ],
+  "ss346-q09": [
+    "Before I knew it, an hour had passed."
+  ],
+  "ss346-q10": [
+    "Before I knew it, our cat was outside."
+  ],
+  "ss346-q11": [
+    "Before I knew it, we had reached the lake."
+  ],
+  "ss346-q12": [
+    "Before I knew it, the queue had disappeared.",
+    "Before I knew it, the queue disappeared."
+  ],
+  "ss346-q13": [
+    "Before I knew it, I was standing on the stage."
+  ],
+  "ss346-q14": [
+    "Before I knew it, it was the last day of term.",
+    "Before I knew it, it was already the last day of term."
+  ],
+  "ss346-q15": [
+    "Before I knew it, both birds had flown away."
+  ],
+  "ss346-q16": [
+    "Before I knew it, I was in the deep end of the pool."
+  ],
+  "ss346-q17": [
+    "Before I knew it, the lights had gone out in the cinema."
+  ],
+  "ss346-q18": [
+    "Before I knew it, the tide had covered our footprints."
+  ],
+  "ss346-q19": [
+    "Before I knew it, all my friends were singing along."
+  ],
+  "ss346-q20": [
+    "Before I knew it, the new shop was full of customers."
+  ],
+  "ss346-q21": [
+    "Before I knew it, all the cheap tickets had been sold."
+  ],
+  "ss346-q22": [
+    "I started reading and before I knew it, it was midnight."
+  ],
+  "ss346-q23": [
+    "Before I knew it, the dog had run off with my ball."
+  ],
+  "ss346-q24": [
+    "Before I knew it, we were no longer in the city."
+  ],
+  "ss346-q25": [
+    "Before I knew it, the first plate of dumplings was empty.",
+    "Before I knew it, the first plate of dumplings was already empty."
+  ],
+  "ss346-q26": [
+    "Before I knew it, the goalkeeper had saved the second shot too."
+  ],
+  "ss346-q27": [
+    "Before I knew it, our table had been cleared and set again."
+  ],
+  "ss346-q28": [
+    "Before I knew it, my little sister had reached school age.",
+    "Before I knew it, my little sister was old enough to start school."
+  ],
+  "ss346-q29": [
+    "Before I knew it, the rain had washed away the marks on the path."
+  ],
+  "ss346-q30": [
+    "I closed my eyes and before I knew it, the train was at the next station."
+  ],
+  "ss346-q31": [
+    "I turned to get a spoon and before I knew it, Mum had taken the cake out of the oven."
+  ],
+  "ss346-q32": [
+    "Before I knew it, half the lesson had passed and I still had a blank page."
+  ],
+  "ss346-q33": [
+    "Before I knew it, the wind had blown my hat into the sea."
+  ],
+  "ss346-q34": [
+    "Before I knew it, the photo I had posted had been shared a hundred times."
+  ],
+  "ss346-q35": [
+    "Before I knew it, the younger players were teaching me how to pass the ball."
+  ],
+  "ss346-q36": [
+    "We started putting up the tent and before I knew it, the sun had set behind the hills."
+  ],
+  "ss346-q37": [
+    "Before I knew it, the last two seats on the tram had been taken."
+  ],
+  "ss346-q38": [
+    "Before I knew it, my son had started cycling to school without my help."
+  ],
+  "ss346-q39": [
+    "Before I knew it, our guide had led us back to the street where we had started."
+  ],
+  "ss346-q40": [
+    "Before I knew it, my lunch break was over and I had not even opened my lunch box."
+  ],
+  "ss346-q41": [
+    "I played the first few notes and before I knew it, the whole audience was singing the words with me."
+  ],
+  "ss346-q42": [
+    "Before I knew it, the old market where my aunt used to sell flowers had been turned into a library."
+  ],
+  "ss346-q43": [
+    "Before I knew it, the runner who had been behind me was crossing the line in first place."
+  ],
+  "ss346-q44": [
+    "I told Dad that before I knew it, the class had chosen me to speak at the school assembly."
+  ],
+  "ss346-q45": [
+    "Before I knew it, the boy I had taught to tie his shoes had started showing his little sister how to do it."
+  ],
+  "ss346-q46": [
+    "I went inside to fetch more bags and before I knew it, our team had sold every book on the table."
+  ],
+  "ss346-q47": [
+    "Before I knew it, a wave had knocked over the sandcastle that we had spent all morning building."
+  ],
+  "ss346-q48": [
+    "I explained to my friends that before I knew it, the last ferry had left, leaving us stuck on the island.",
+    "I explained to my friends that before I knew it, the last ferry had left and we were stuck on the island."
+  ],
+  "ss346-q49": [
+    "I agreed to help for just one afternoon and before I knew it, I was running the club every Saturday."
+  ],
+  "ss346-q50": [
+    "Before I knew it, three years had passed and I was showing new pupils around the school where I had once felt lost."
+  ],
+  "ss347-q01": [
+    "I found myself humming a tune."
+  ],
+  "ss347-q02": [
+    "Amy found herself smiling."
+  ],
+  "ss347-q03": [
+    "Tom found himself tapping his desk."
+  ],
+  "ss347-q04": [
+    "We found ourselves laughing again."
+  ],
+  "ss347-q05": [
+    "The children found themselves whispering in the library."
+  ],
+  "ss347-q06": [
+    "He found himself cheering for the other team."
+  ],
+  "ss347-q07": [
+    "To my surprise, I found myself enjoying the soup."
+  ],
+  "ss347-q08": [
+    "Kelly found herself dancing to the music."
+  ],
+  "ss347-q09": [
+    "They found themselves walking faster."
+  ],
+  "ss347-q10": [
+    "My brother and I found ourselves talking at the same time."
+  ],
+  "ss347-q11": [
+    "As the bus left the station, I found myself waving."
+  ],
+  "ss347-q12": [
+    "You found yourself checking your phone again, Peter."
+  ],
+  "ss347-q13": [
+    "The twins heard the music and found themselves singing along."
+  ],
+  "ss347-q14": [
+    "To her surprise, Lily found herself caring about the villain."
+  ],
+  "ss347-q15": [
+    "At the museum, we found ourselves speaking very softly."
+  ],
+  "ss347-q16": [
+    "When his baby sister laughed, Ryan found himself laughing too."
+  ],
+  "ss347-q17": [
+    "At the market, I found myself looking for the very fruit I used to hate."
+  ],
+  "ss347-q18": [
+    "You both found yourselves copying the same pose."
+  ],
+  "ss347-q19": [
+    "The players saw the score and found themselves holding their breath."
+  ],
+  "ss347-q20": [
+    "On her day off, my aunt found herself thinking about work."
+  ],
+  "ss347-q21": [
+    "I had planned to listen, but I found myself asking the first question.",
+    "I had planned to listen, but to my surprise I found myself asking the first question."
+  ],
+  "ss347-q22": [
+    "Halfway through the race, Leo found himself running beside his coach."
+  ],
+  "ss347-q23": [
+    "When the lights went out, the guests found themselves moving closer together."
+  ],
+  "ss347-q24": [
+    "Rachel got off the train and found herself heading for the wrong exit."
+  ],
+  "ss347-q25": [
+    "During the debate, we found ourselves defending the other side."
+  ],
+  "ss347-q26": [
+    "Even at home, the chef found himself arranging the food as he did at the restaurant."
+  ],
+  "ss347-q27": [
+    "She rarely spoke in meetings, yet she found herself leading the discussion."
+  ],
+  "ss347-q28": [
+    "For the third time that morning, I found myself typing my old password."
+  ],
+  "ss347-q29": [
+    "Outside the theatre, the visitors found themselves tapping their feet to the music."
+  ],
+  "ss347-q30": [
+    "Although we knew the ending, we found ourselves hoping for a different one."
+  ],
+  "ss347-q31": [
+    "When his name was called, Alan found himself walking towards the stage."
+  ],
+  "ss347-q32": [
+    "I opened the old album and found myself smiling at a photo of my grandmother."
+  ],
+  "ss347-q33": [
+    "Nina said that she found herself watching the same scene every evening."
+  ],
+  "ss347-q34": [
+    "As the last few boxes arrived, the volunteers found themselves sorting and packing at the same time."
+  ],
+  "ss347-q35": [
+    "You said you disliked mysteries, but you found yourself trying to guess the ending, Jack."
+  ],
+  "ss347-q36": [
+    "While we were cooking, my sister and I found ourselves using exactly the same words as our mother."
+  ],
+  "ss347-q37": [
+    "After the delay was announced, the passengers found themselves checking the flight information board every few minutes."
+  ],
+  "ss347-q38": [
+    "On my first day at work, I found myself showing another new employee around."
+  ],
+  "ss347-q39": [
+    "Neither of the two friends needed a new bag, but they found themselves comparing prices."
+  ],
+  "ss347-q40": [
+    "By the end of the lesson, Daniel found himself enjoying a subject he had always disliked."
+  ],
+  "ss347-q41": [
+    "We took a different route home and found ourselves passing the same café again.",
+    "We took a different route home but found ourselves passing the same café again."
+  ],
+  "ss347-q42": [
+    "The coach admitted that he found himself shouting advice even when he was watching the match at home."
+  ],
+  "ss347-q43": [
+    "While I was explaining the rule to a classmate, I found myself making the very mistake I had just described."
+  ],
+  "ss347-q44": [
+    "Although she had gone in to buy bread, Ella found herself reading the labels on six different jars of jam."
+  ],
+  "ss347-q45": [
+    "When the new plans were shown at the meeting, the residents found themselves supporting an idea they had opposed for years."
+  ],
+  "ss347-q46": [
+    "As we cleared out the spare room, we found ourselves keeping things we had meant to give away."
+  ],
+  "ss347-q47": [
+    "The students who had finished early found themselves checking and changing answers they had been sure of."
+  ],
+  "ss347-q48": [
+    "Maria told us that she found herself following the very advice she had once ignored as a trainee."
+  ],
+  "ss347-q49": [
+    "My parents and I watched a film about our old neighbourhood and found ourselves pointing out shops that had closed years earlier."
+  ],
+  "ss347-q50": [
+    "Although I had promised to let the younger volunteers lead, I found myself giving instructions and deciding who should do each job."
+  ],
+  "ss348-q01": [
+    "We ended up walking home."
+  ],
+  "ss348-q02": [
+    "Max ended up buying the blue cap."
+  ],
+  "ss348-q03": [
+    "I ended up making my own lunch."
+  ],
+  "ss348-q04": [
+    "The girls wanted to swim but ended up playing tennis.",
+    "The girls wanted to swim but they ended up playing tennis."
+  ],
+  "ss348-q05": [
+    "Holly ended up sitting by the window."
+  ],
+  "ss348-q06": [
+    "They ended up keeping both pairs of shoes."
+  ],
+  "ss348-q07": [
+    "Dad ended up doing the washing-up."
+  ],
+  "ss348-q08": [
+    "My friends and I ended up watching a comedy."
+  ],
+  "ss348-q09": [
+    "She ended up taking the tram to work."
+  ],
+  "ss348-q10": [
+    "I wanted tea but ended up ordering coffee.",
+    "I wanted tea but I ended up ordering coffee."
+  ],
+  "ss348-q11": [
+    "The lift was out of order, so we ended up climbing six flights of stairs."
+  ],
+  "ss348-q12": [
+    "Sophie went to watch the rehearsal but ended up joining in.",
+    "Sophie went to watch the rehearsal but she ended up joining in."
+  ],
+  "ss348-q13": [
+    "After an hour of discussion, the boys ended up choosing the first game."
+  ],
+  "ss348-q14": [
+    "I ended up paying eighty dollars for the scarf."
+  ],
+  "ss348-q15": [
+    "Because it rained all day, the children ended up playing indoors."
+  ],
+  "ss348-q16": [
+    "My uncle tried to fix the fan but ended up replacing it."
+  ],
+  "ss348-q17": [
+    "The restaurant was full, so we ended up eating at a nearby café."
+  ],
+  "ss348-q18": [
+    "Despite a slow start, David ended up winning the race."
+  ],
+  "ss348-q19": [
+    "The two sisters had separate rooms in mind, but they ended up sharing a room for the whole summer."
+  ],
+  "ss348-q20": [
+    "I left my ruler at home, so I ended up borrowing one from a classmate."
+  ],
+  "ss348-q21": [
+    "The hikers had planned a short walk but ended up covering twelve kilometres."
+  ],
+  "ss348-q22": [
+    "We ended up not using the tickets because the concert was cancelled."
+  ],
+  "ss348-q23": [
+    "After missing two buses, Julia ended up taking a taxi to the airport."
+  ],
+  "ss348-q24": [
+    "The school picnic ended up being postponed until Friday."
+  ],
+  "ss348-q25": [
+    "My cousins ended up selling second-hand books at the fair."
+  ],
+  "ss348-q26": [
+    "Although he had never sung in public, he ended up opening the show with a song."
+  ],
+  "ss348-q27": [
+    "The printer ran out of ink, so I ended up writing all the labels by hand."
+  ],
+  "ss348-q28": [
+    "We had hoped to stay in a hotel but ended up sleeping in a tent.",
+    "We had hoped to stay in a hotel but we ended up sleeping in a tent."
+  ],
+  "ss348-q29": [
+    "Because the gallery closed early, the visitors ended up seeing only half the exhibition."
+  ],
+  "ss348-q30": [
+    "Natalie tried on five dresses but ended up not buying any of them."
+  ],
+  "ss348-q31": [
+    "Despite the heavy rain, the players ended up finishing the match on time."
+  ],
+  "ss348-q32": [
+    "The parcel ended up being sent back because the address was incomplete."
+  ],
+  "ss348-q33": [
+    "I only went to help for an hour but I ended up answering calls all afternoon.",
+    "I only went to help for an hour but ended up answering calls all afternoon."
+  ],
+  "ss348-q34": [
+    "The neighbours could not agree on a colour, so they ended up painting the gate blue and white."
+  ],
+  "ss348-q35": [
+    "Kevin said that after his flight was cancelled, he ended up spending the night at the airport."
+  ],
+  "ss348-q36": [
+    "After comparing three charities, our class ended up raising money for a local animal shelter."
+  ],
+  "ss348-q37": [
+    "The bakery closed early, so she ended up baking the cake and decorating it herself."
+  ],
+  "ss348-q38": [
+    "Although we had set a strict budget, we ended up paying more rent than we could afford."
+  ],
+  "ss348-q39": [
+    "The winning photo ended up being printed on the cover of the school magazine."
+  ],
+  "ss348-q40": [
+    "The family ended up not going to Cheung Chau after the youngest child fell ill."
+  ],
+  "ss348-q41": [
+    "I went to the flat to collect a chair but ended up helping my grandparents move all the furniture.",
+    "I went to the flat to collect a chair but I ended up helping my grandparents move all the furniture."
+  ],
+  "ss348-q42": [
+    "The organisers explained that they ended up moving the event indoors because the wind was getting stronger."
+  ],
+  "ss348-q43": [
+    "The story that Anna wrote for her little brother ended up being translated into three languages."
+  ],
+  "ss348-q44": [
+    "Despite cutting its costs, the new café ended up losing money on every order it received that week."
+  ],
+  "ss348-q45": [
+    "We ended up using the online survey that our teacher had suggested at the first meeting."
+  ],
+  "ss348-q46": [
+    "When the guide lost her voice, my sister ended up leading the tour and answering the visitors' questions."
+  ],
+  "ss348-q47": [
+    "Although the runners had trained on flat ground, they ended up racing on a course with three steep hills."
+  ],
+  "ss348-q48": [
+    "I ended up not returning the jacket because the shop had already closed by the time I got there."
+  ],
+  "ss348-q49": [
+    "The bridge was too narrow for the lorry, so the repair team ended up carrying the equipment across by hand."
+  ],
+  "ss348-q50": [
+    "We had only planned to record a few interviews, but we ended up making a film about the families who still lived in the village.",
+    "We had only planned to record a few interviews, but ended up making a film about the families who still lived in the village."
+  ],
+  "ss349-q01": [
+    "Were it not for my glasses, I could not read this."
+  ],
+  "ss349-q02": [
+    "Were it not for the rain, we would walk home."
+  ],
+  "ss349-q03": [
+    "Were it not for his sister, Sam would be alone.",
+    "Were it not for Sam's sister, he would be alone."
+  ],
+  "ss349-q04": [
+    "Were it not for the fan, the room would be hot."
+  ],
+  "ss349-q05": [
+    "Were it not for these flowers, the garden would look dull."
+  ],
+  "ss349-q06": [
+    "Were it not for the bridge, we would need a boat."
+  ],
+  "ss349-q07": [
+    "Were it not for you, I would feel lonely."
+  ],
+  "ss349-q08": [
+    "Were it not for this lead, my dog might run away."
+  ],
+  "ss349-q09": [
+    "Were it not for the music, the hall would be silent."
+  ],
+  "ss349-q10": [
+    "Were it not for the fence, the children could reach the pond."
+  ],
+  "ss349-q11": [
+    "Were it not for her bad knee, Lily could play tennis.",
+    "Were it not for Lily's bad knee, she could play tennis."
+  ],
+  "ss349-q12": [
+    "Were it not for my alarm, I would wake up late."
+  ],
+  "ss349-q13": [
+    "Were it not for the ginger, the soup would taste rather plain."
+  ],
+  "ss349-q14": [
+    "Were it not for our volunteers, we could not open on Sundays."
+  ],
+  "ss349-q15": [
+    "Were it not for the market, the shops nearby might sell more fruit."
+  ],
+  "ss349-q16": [
+    "Were it not for the strong wind, Ben would fly his kite."
+  ],
+  "ss349-q17": [
+    "Were it not for the signs, visitors might miss the side entrance."
+  ],
+  "ss349-q18": [
+    "Were it not for our spare room, we could not put you up.",
+    "Were it not for the spare room, we could not put you up."
+  ],
+  "ss349-q19": [
+    "Were it not for the long hours, I would enjoy this job."
+  ],
+  "ss349-q20": [
+    "Were it not for the traffic, we could hear the birds from here."
+  ],
+  "ss349-q21": [
+    "Were it not for the scholarship, I could not afford the course.",
+    "Were it not for the scholarship, I would not be able to afford the course."
+  ],
+  "ss349-q22": [
+    "Were it not for the high fares, more people would take the ferry."
+  ],
+  "ss349-q23": [
+    "Were it not for the floodlights, the match would be stopped at sunset."
+  ],
+  "ss349-q24": [
+    "Were it not for her evening classes, Eva could have dinner with us tonight.",
+    "Were it not for Eva's evening classes, she could have dinner with us tonight."
+  ],
+  "ss349-q25": [
+    "Were it not for his red cap, the little boy would be hard to spot."
+  ],
+  "ss349-q26": [
+    "Were it not for the free bus, fewer people might visit the village."
+  ],
+  "ss349-q27": [
+    "Were it not for online orders, the bakery would not make a profit."
+  ],
+  "ss349-q28": [
+    "Were it not for these thick walls, we could hear the band next door."
+  ],
+  "ss349-q29": [
+    "Were it not for the shade from the trees, the path would be much hotter."
+  ],
+  "ss349-q30": [
+    "Were it not for the cost of the trip, the school would invite every pupil."
+  ],
+  "ss349-q31": [
+    "Were it not for the poor lighting, I could check the colours more easily."
+  ],
+  "ss349-q32": [
+    "Were it not for the nurse on duty, we would have to close the clinic."
+  ],
+  "ss349-q33": [
+    "Were it not for the search tool, some names on the list might be overlooked."
+  ],
+  "ss349-q34": [
+    "Were it not for his travel pass, Alan would pay twice as much each week.",
+    "Were it not for Alan's travel pass, he would pay twice as much each week."
+  ],
+  "ss349-q35": [
+    "Were it not for the lights along the shore, we might see more stars tonight."
+  ],
+  "ss349-q36": [
+    "Were it not for the breakfast club, many parents could not get to work on time.",
+    "Were it not for the breakfast club, many parents would not be able to get to work on time."
+  ],
+  "ss349-q37": [
+    "Were it not for the pool that opens at six, Max and I could not swim before work."
+  ],
+  "ss349-q38": [
+    "Were it not for the leak in the roof, the old house would be ready to rent out."
+  ],
+  "ss349-q39": [
+    "Were it not for the queue outside, I would have lunch at that noodle shop."
+  ],
+  "ss349-q40": [
+    "Were it not for the extra keys, the staff would have to wait outside every morning."
+  ],
+  "ss349-q41": [
+    "Were it not for the two players who train with us, the team would have to play with just nine players."
+  ],
+  "ss349-q42": [
+    "Were it not for their different school ties, the twins would be hard to tell apart in photos."
+  ],
+  "ss349-q43": [
+    "Were it not for the notes in the margin, these records might be mistaken for a shopping list."
+  ],
+  "ss349-q44": [
+    "Were it not for the rent we collect from the café, the centre could not offer free lessons.",
+    "Were it not for the rent we collect from the café, the centre would not be able to offer free lessons."
+  ],
+  "ss349-q45": [
+    "Were it not for the roadworks near the tunnel, drivers could reach the airport in half an hour."
+  ],
+  "ss349-q46": [
+    "Were it not for the stories my grandfather tells me, I would know very little about his childhood."
+  ],
+  "ss349-q47": [
+    "Were it not for the tall building across the road, both flats would get sunlight all afternoon."
+  ],
+  "ss349-q48": [
+    "Were it not for the boat that calls at the island, the children would have no way to get to school.",
+    "Were it not for the boat which calls at the island, the children would have no way to get to school."
+  ],
+  "ss349-q49": [
+    "Were it not for the extra page, the editors would have to cut two stories from the school magazine."
+  ],
+  "ss349-q50": [
+    "Were it not for the volunteers who deliver meals, many families would have to collect their food in person."
+  ],
+  "ss350-q01": [
+    "Had it not been for you, I would have got lost."
+  ],
+  "ss350-q02": [
+    "Had it not been for the taxi, we would have been late."
+  ],
+  "ss350-q03": [
+    "Had it not been for his fall, Joe might have won.",
+    "Had it not been for Joe's fall, he might have won."
+  ],
+  "ss350-q04": [
+    "Had it not been for your notes, I would have failed."
+  ],
+  "ss350-q05": [
+    "Had it not been for the rope, the boat would have drifted away."
+  ],
+  "ss350-q06": [
+    "Had it not been for the fog, we could have landed."
+  ],
+  "ss350-q07": [
+    "Had it not been for the price, Nina would have bought the coat."
+  ],
+  "ss350-q08": [
+    "Had it not been for our help, they would have struggled."
+  ],
+  "ss350-q09": [
+    "Had it not been for the microphone, nobody would have heard her."
+  ],
+  "ss350-q10": [
+    "Had it not been for the gate, the dog might have escaped."
+  ],
+  "ss350-q11": [
+    "Had it not been for Mum's reminder, I would have forgotten my keys."
+  ],
+  "ss350-q12": [
+    "Had it not been for the storm, we could have camped overnight."
+  ],
+  "ss350-q13": [
+    "Had it not been for the map, the boys would have turned left."
+  ],
+  "ss350-q14": [
+    "Had it not been for a sore throat, Alice would have sung last night.",
+    "Had it not been for her sore throat, Alice would have sung last night."
+  ],
+  "ss350-q15": [
+    "Had it not been for the guide, the visitors might have missed the paintings."
+  ],
+  "ss350-q16": [
+    "Had it not been for the spare chairs, we would have had to stand."
+  ],
+  "ss350-q17": [
+    "Had it not been for your call, Dad would have left earlier."
+  ],
+  "ss350-q18": [
+    "Had it not been for the delay, I could have attended the meeting."
+  ],
+  "ss350-q19": [
+    "Had it not been for the timer, the cake would have burnt.",
+    "Had it not been for the timer, the cake would have burned."
+  ],
+  "ss350-q20": [
+    "Had it not been for the noise, we might have stayed longer."
+  ],
+  "ss350-q21": [
+    "Had it not been for my teacher's support, I could not have entered the competition.",
+    "Had it not been for my teacher's support, I would not have been able to enter the competition."
+  ],
+  "ss350-q22": [
+    "Had it not been for the backup, all the photos would have been lost."
+  ],
+  "ss350-q23": [
+    "Had it not been for the cyclist's warning, the driver might have hit the wall."
+  ],
+  "ss350-q24": [
+    "Had it not been for the rain shelter, the children would have got wet on the walk."
+  ],
+  "ss350-q25": [
+    "Had it not been for the wet pitch, our team could have played much faster."
+  ],
+  "ss350-q26": [
+    "Had it not been for a power cut, the show would have started on time."
+  ],
+  "ss350-q27": [
+    "Had it not been for the extra train, we would not have got home before midnight."
+  ],
+  "ss350-q28": [
+    "Had it not been for the return address, the letter could not have been sent back."
+  ],
+  "ss350-q29": [
+    "Had it not been for a local donation, the group would not have reached its fundraising target."
+  ],
+  "ss350-q30": [
+    "Had it not been for the discount, Ella would have paid sixty dollars more."
+  ],
+  "ss350-q31": [
+    "Had it not been for the baby's cries, the neighbours might not have noticed the smoke.",
+    "Had it not been for the baby's crying, the neighbours might not have noticed the smoke."
+  ],
+  "ss350-q32": [
+    "Had it not been for the strong current, we could have swum back to the beach."
+  ],
+  "ss350-q33": [
+    "Had it not been for the video, the wrong team might have been given the prize."
+  ],
+  "ss350-q34": [
+    "Had it not been for the note on my desk, I would have used the old prices."
+  ],
+  "ss350-q35": [
+    "Had it not been for the narrow gate, the lorry could have driven straight into the yard."
+  ],
+  "ss350-q36": [
+    "Had it not been for the tickets you gave us, we would have missed the band's last concert."
+  ],
+  "ss350-q37": [
+    "Had it not been for the grant, the library could not have stayed open during the repairs.",
+    "Had it not been for the grant, the library would not have been able to stay open during the repairs."
+  ],
+  "ss350-q38": [
+    "Had it not been for a photo of the finish, the two runners might have shared first place."
+  ],
+  "ss350-q39": [
+    "Had it not been for the late change of plan, the class would have visited the space museum."
+  ],
+  "ss350-q40": [
+    "Had it not been for the technician's advice, I would have bought a new printer instead of repairing mine."
+  ],
+  "ss350-q41": [
+    "Had it not been for the phone number on its collar, the dog might never have been returned to its owner."
+  ],
+  "ss350-q42": [
+    "Had it not been for the drains installed last year, the main road would have flooded again on Friday.",
+    "Had it not been for the drains that were installed last year, the main road would have flooded again on Friday."
+  ],
+  "ss350-q43": [
+    "Had it not been for the song my aunt taught me, I would not have recognised the tune."
+  ],
+  "ss350-q44": [
+    "Had it not been for the high cost of travel, more families could have joined the weekend trip."
+  ],
+  "ss350-q45": [
+    "Had it not been for the two assistants who stayed late, the team would not have finished by nine."
+  ],
+  "ss350-q46": [
+    "Had it not been for the labels on the lids, the boxes might have been sent to the wrong school."
+  ],
+  "ss350-q47": [
+    "Had it not been for the new tunnel, it would have taken us an extra hour to get to the airport.",
+    "Had it not been for the new tunnel, it would have taken us another hour to get to the airport."
+  ],
+  "ss350-q48": [
+    "Had it not been for the artist's explanation, the judges might have missed the joke in the painting."
+  ],
+  "ss350-q49": [
+    "Had it not been for the problem with the lights, the organisers would have opened both exhibition halls at noon."
+  ],
+  "ss350-q50": [
+    "Had it not been for the message the hikers sent before dark, the rescue team might have searched the wrong valley."
   ]
 });

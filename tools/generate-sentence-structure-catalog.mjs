@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import { appendAuthoredLessons } from "./build-sentence-structure-expansion.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import vm from "node:vm";
 
@@ -22,6 +23,7 @@ if (!Array.isArray(lessons) || !lessons.length) {
   throw new Error("Sentence Structure lesson data is missing.");
 }
 
+await appendAuthoredLessons(lessons);
 const catalog = {};
 for (const lesson of lessons) {
   for (const question of lesson.questions || []) {
