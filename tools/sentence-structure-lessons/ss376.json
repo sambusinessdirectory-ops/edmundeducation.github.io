@@ -1,0 +1,1776 @@
+{
+  "id": "ss376",
+  "order": 376,
+  "slug": "run-the-risk-of-ing",
+  "title": "「run the risk of + V-ing」指出某個做法帶來的風險",
+  "titleZh": "「run the risk of + V-ing」指出某個做法帶來的風險",
+  "titleEn": "Using “run the risk of” to identify a possible unwanted result",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss376-formula-01",
+      "formula": "Subject + run / runs the risk of + V-ing",
+      "labelEn": "A possible consequence",
+      "labelZh": "可能出現的後果"
+    },
+    {
+      "id": "ss376-formula-02",
+      "formula": "Subject + run / runs the risk of + being + past participle",
+      "labelEn": "A possible passive result",
+      "labelZh": "可能受到的對待"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss376-example-01",
+      "en": "The company runs the risk of losing public trust.",
+      "zh": "公司有失去公眾信任的風險。",
+      "highlight": "runs the risk of losing public trust"
+    },
+    {
+      "id": "ss376-example-02",
+      "en": "If we leave now, we run the risk of missing the last song.",
+      "zh": "如果我們現在離開，便可能錯過最後一首歌。",
+      "highlight": "run the risk of missing the last song"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss376-benefit-01",
+      "zh": "提醒別人時，說「It is risky.」只指出有風險。改說「You run the risk of losing your place in the queue.」，對方便知道自己可能會失去排隊的位置。",
+      "en": "“It is risky” gives a general warning. “You run the risk of losing your place in the queue” tells the listener exactly what they could lose.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss376-benefit-02",
+      "zh": "把做法和可能出現的後果寫在一起，便可以解釋某個選擇為甚麼值得再考慮。第二個例句讓人看出現在離場和錯過最後一首歌的關係。",
+      "en": "Putting a choice and its possible consequence together helps explain why the choice deserves a second thought. The second example links leaving now with missing the last song.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss376-benefit-03",
+      "zh": "討論尚未發生的損失時，可以用這個句型保留不確定的意思。第一個例句提出公眾可能失去信心，讀者不會誤以為公司已失去公眾信任。",
+      "en": "You can describe a potential loss while keeping the outcome open. The first example raises a concern about public trust without suggesting the company has already lost it.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss376-benefit-04",
+      "zh": "作決定的人和承受風險的人有時不同。把承受風險的人放在主語位置，便可突出誰會受影響，方便大家討論如何幫助他們。",
+      "en": "The decision maker and the person at risk can be different. Making the person at risk the subject draws attention to who may need help.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss376-rule-01",
+      "zh": "一般現在式用 run 或 runs。第三身單數用 runs，其他主語用 run。固定說法是「run the risk of」，risk 前面保留 the，後面用 of。",
+      "en": "In the present simple, use “runs” for a third-person singular subject and “run” for the others. Keep “the” before “risk” and “of” after it.",
+      "examples": [
+        "She runs the risk of missing the opening speech.",
+        "They run the risk of missing the opening speech."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss376-rule-02",
+      "zh": "介詞 of 後面接動詞的 -ing 形式。原句若用「may lose」或「could miss」表達不利的可能性，改寫時用 losing 或 missing，毋須在 of 後面保留 may 或 could。",
+      "en": "Use an -ing form after the preposition “of”. In a warning such as “may lose” or “could miss”, use “losing” or “missing” after “of”. The expression itself conveys the possibility.",
+      "examples": [
+        "You could miss the bus if you wait.",
+        "You run the risk of missing the bus if you wait."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss376-rule-03",
+      "zh": "先分清做法和風險。例如遲交表格是做法，申請被拒絕才是風險。原句若有 if、by 或 because 帶出的條件或原因，請保留。",
+      "en": "Distinguish the action from the risk. Sending a form late is the action. Having the application rejected is the risk. Keep conditions and reasons introduced by “if”, “by” or “because”.",
+      "examples": [
+        "By sending the form late, you run the risk of having your application rejected."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss376-rule-04",
+      "zh": "主語要配合 of 後面的動作。若原句說學校改動時間表，學生可能錯過巴士，便要用 students 做主句主語，讓讀者知道誰有可能錯過巴士。",
+      "en": "Match the main subject to the action after “of”. If the school changes the timetable and students may miss the bus, use “students” as the main subject. They are the ones who may miss it.",
+      "examples": [
+        "If the school changes the timetable, students run the risk of missing the bus."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss376-rule-05",
+      "zh": "若主語可能受到某種對待，便用「of being + 過去分詞」。若風險是未能做某事，把 not 放在 -ing 形式之前。",
+      "en": "If the subject may receive an action, use “of being” and a past participle. If the risk is failing to do something, put “not” before the -ing form.",
+      "examples": [
+        "They run the risk of being left behind.",
+        "I run the risk of not finishing in time."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss376-rule-06",
+      "zh": "有些題目同時列出兩個可能出現的後果。兩個動詞都要用 -ing 形式，並保留 and 或 or。若原句用「may have to」表示可能不得不做某事，改寫時用「of having to」。",
+      "en": "When two consequences are given, use an -ing form for each and keep “and” or “or”. Change “may have to” to “of having to” when an unwelcome result involves a possible obligation.",
+      "examples": [
+        "We run the risk of having to start again."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss376-rule-07",
+      "zh": "說「stand to lose」着重某個決定可能令你損失甚麼。「run the risk of」後面可以指出更多種類的不利後果，包括遲到、出錯或遭人誤會。",
+      "en": "“Stand to lose” focuses on what a decision could cost you. “Run the risk of” can introduce many kinds of unwanted result, including being late, making a mistake or being misunderstood.",
+      "examples": [
+        "We stand to lose a lot of money.",
+        "We run the risk of upsetting our customers."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss376-rule-08",
+      "zh": "比較「run the risk of」和「to minimise the risk of」。前者指出要面對哪一種風險，後者交代採取某個行動是為了減低風險。已經發生的結果不能直接改寫成風險。",
+      "en": "“Run the risk of” identifies the danger someone faces. “To minimise the risk of” explains the aim of a precaution. Keep actual results separate from possible ones.",
+      "examples": [
+        "You run the risk of losing your work.",
+        "Save a copy to minimise the risk of losing your work."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「run the risk of」或「runs the risk of」加上動詞的 -ing 形式，把每題改寫成一句，指出可能出現的不利後果。",
+      "保留原句的條件、原因和人物。注意誰承受風險，以及是否需要用 being 或 not。如題目有兩句，請用 so 連接。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item in one sentence using “run the risk of” or “runs the risk of” with an -ing form. Identify the possible unwanted result.",
+      "Keep the conditions, reasons and people in the source. Check who is at risk and whether you need “being” or “not”. Join two sentences with “so”.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss376-q01",
+      "number": 1,
+      "prompt": "We risk missing the train.",
+      "promptZh": "我們可能會趕不上列車。",
+      "starter": "We",
+      "answer": "We run the risk of missing the train.",
+      "answerZh": "我們有趕不上列車的風險。",
+      "highlight": "run the risk of missing the train",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q02",
+      "number": 2,
+      "prompt": "She is at risk of falling behind.",
+      "promptZh": "她可能會落後於人。",
+      "starter": "She",
+      "answer": "She runs the risk of falling behind.",
+      "answerZh": "她有落後於人的風險。",
+      "highlight": "runs the risk of falling behind",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q03",
+      "number": 3,
+      "prompt": "The shop is in danger of losing customers.",
+      "promptZh": "店舖可能會流失顧客。",
+      "starter": "The",
+      "answer": "The shop runs the risk of losing customers.",
+      "answerZh": "店舖有流失顧客的風險。",
+      "highlight": "runs the risk of losing customers",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q04",
+      "number": 4,
+      "prompt": "There is a risk that I will fail the test.",
+      "promptZh": "我這次測驗可能會不及格。",
+      "starter": "I",
+      "answer": "I run the risk of failing the test.",
+      "answerZh": "我這次測驗有不及格的風險。",
+      "highlight": "run the risk of failing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q05",
+      "number": 5,
+      "prompt": "You risk wasting money.",
+      "promptZh": "你有可能浪費金錢。",
+      "starter": "You",
+      "answer": "You run the risk of wasting money.",
+      "answerZh": "你有可能浪費金錢。",
+      "highlight": "run the risk of wasting money",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q06",
+      "number": 6,
+      "prompt": "The team is at risk of losing its lead.",
+      "promptZh": "這支球隊可能會失去領先優勢。",
+      "starter": "The",
+      "answer": "The team runs the risk of losing its lead.",
+      "answerZh": "這支球隊有失去領先優勢的風險。",
+      "highlight": "runs the risk of losing its lead",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q07",
+      "number": 7,
+      "prompt": "They are in danger of getting lost.",
+      "promptZh": "他們可能會迷路。",
+      "starter": "They",
+      "answer": "They run the risk of getting lost.",
+      "answerZh": "他們有迷路的風險。",
+      "highlight": "run the risk of getting lost",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q08",
+      "number": 8,
+      "prompt": "There is a risk that Leo will damage his guitar.",
+      "promptZh": "里奧有弄壞結他的風險。",
+      "starter": "Leo",
+      "answer": "Leo runs the risk of damaging his guitar.",
+      "answerZh": "里奧有可能弄壞結他。",
+      "highlight": "runs the risk of damaging",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q09",
+      "number": 9,
+      "prompt": "If you wait, you may be late.",
+      "promptZh": "如果你繼續等，可能會遲到。",
+      "starter": "If",
+      "answer": "If you wait, you run the risk of being late.",
+      "answerZh": "如果你繼續等，就有可能遲到。",
+      "highlight": "run the risk of being late",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q10",
+      "number": 10,
+      "prompt": "The boys risk breaking a window.",
+      "promptZh": "男孩們有可能打破一扇窗。",
+      "starter": "The",
+      "answer": "The boys run the risk of breaking a window.",
+      "answerZh": "男孩們有可能打破一扇窗。",
+      "highlight": "run the risk of breaking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q11",
+      "number": 11,
+      "prompt": "By rushing, I could make a mistake.",
+      "promptZh": "我這樣趕，可能會出錯。",
+      "starter": "By",
+      "answer": "By rushing, I run the risk of making a mistake.",
+      "answerZh": "我這樣趕，有可能會出錯。",
+      "highlight": "run the risk of making",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q12",
+      "number": 12,
+      "prompt": "Both athletes are at risk of missing the final.",
+      "promptZh": "兩名運動員都有錯過決賽的風險。",
+      "starter": "Both",
+      "answer": "Both athletes run the risk of missing the final.",
+      "answerZh": "兩名運動員都有可能錯過決賽。",
+      "highlight": "run the risk of missing the final",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss376-q13",
+      "number": 13,
+      "prompt": "What do we risk losing? Our deposit.",
+      "promptZh": "我們可能損失甚麼？按金。",
+      "starter": "We",
+      "answer": "We run the risk of losing our deposit.",
+      "answerZh": "我們有損失按金的風險。",
+      "highlight": "run the risk of losing our deposit",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q14",
+      "number": 14,
+      "prompt": "The baker is in danger of burning the cake at this temperature.",
+      "promptZh": "在這個溫度下，麵包師傅可能會把蛋糕焗焦。",
+      "starter": "The",
+      "answer": "The baker runs the risk of burning the cake at this temperature.",
+      "answerZh": "在這個溫度下，麵包師傅有可能把蛋糕焗焦。",
+      "highlight": "runs the risk of burning",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q15",
+      "number": 15,
+      "prompt": "If she orders now, she could pay too much.",
+      "promptZh": "她現在下單的話，可能會付得太多。",
+      "starter": "If",
+      "answer": "If she orders now, she runs the risk of paying too much.",
+      "answerZh": "她現在下單的話，有可能付得太多。",
+      "highlight": "runs the risk of paying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q16",
+      "number": 16,
+      "prompt": "The club is at risk of losing its meeting place.",
+      "promptZh": "學會可能會失去聚會場地。",
+      "starter": "The",
+      "answer": "The club runs the risk of losing its meeting place.",
+      "answerZh": "學會有失去聚會場地的風險。",
+      "highlight": "runs the risk of losing its meeting place",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q17",
+      "number": 17,
+      "prompt": "By switching off your phone, you risk missing a call.",
+      "promptZh": "你關掉手機，可能會錯過來電。",
+      "starter": "By",
+      "answer": "By switching off your phone, you run the risk of missing a call.",
+      "answerZh": "關掉手機，你有可能錯過來電。",
+      "highlight": "run the risk of missing a call",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q18",
+      "number": 18,
+      "prompt": "My sister risks not finishing on time.",
+      "promptZh": "姊姊可能無法準時完成。",
+      "starter": "My",
+      "answer": "My sister runs the risk of not finishing on time.",
+      "answerZh": "姊姊有可能無法準時完成。",
+      "highlight": "runs the risk of not finishing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q19",
+      "number": 19,
+      "prompt": "The dog might get hurt if the gate stays open.",
+      "promptZh": "如果大閘一直開着，狗兒可能會受傷。",
+      "starter": "The",
+      "answer": "The dog runs the risk of getting hurt if the gate stays open.",
+      "answerZh": "如果大閘一直開着，狗兒便有受傷的風險。",
+      "highlight": "runs the risk of getting hurt",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q20",
+      "number": 20,
+      "prompt": "What are the drivers at risk of? Being fined.",
+      "promptZh": "司機面對甚麼風險？被罰款。",
+      "starter": "The",
+      "answer": "The drivers run the risk of being fined.",
+      "answerZh": "司機有被罰款的風險。",
+      "highlight": "run the risk of being fined",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q21",
+      "number": 21,
+      "prompt": "I may be marked absent if I miss registration.",
+      "promptZh": "如果我錯過點名，便可能被記作缺席。",
+      "starter": "I",
+      "answer": "I run the risk of being marked absent if I miss registration.",
+      "answerZh": "如果我錯過點名，便可能被記作缺席。",
+      "highlight": "run the risk of being marked absent",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q22",
+      "number": 22,
+      "prompt": "By cutting bus services, the council risks upsetting residents.",
+      "promptZh": "議會削減巴士服務，可能會引起居民不滿。",
+      "starter": "By",
+      "answer": "By cutting bus services, the council runs the risk of upsetting residents.",
+      "answerZh": "議會削減巴士服務，可能會引起居民不滿。",
+      "highlight": "runs the risk of upsetting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q23",
+      "number": 23,
+      "prompt": "The plants are in danger of drying out in the afternoon sun.",
+      "promptZh": "這些植物在午後陽光下可能會乾枯。",
+      "starter": "The",
+      "answer": "The plants run the risk of drying out in the afternoon sun.",
+      "answerZh": "這些植物在午後陽光下有乾枯的風險。",
+      "highlight": "run the risk of drying out",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q24",
+      "number": 24,
+      "prompt": "Because our flight lands late, we may miss the last bus.",
+      "promptZh": "由於航班較遲降落，我們可能會趕不上尾班巴士。",
+      "starter": "Because",
+      "answer": "Because our flight lands late, we run the risk of missing the last bus.",
+      "answerZh": "由於航班較遲降落，我們有可能趕不上尾班巴士。",
+      "highlight": "run the risk of missing the last bus",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q25",
+      "number": 25,
+      "prompt": "There is a risk that the goalkeeper will be sent off for another foul.",
+      "promptZh": "守門員可能會因再犯規而被罰離場。",
+      "starter": "The",
+      "answer": "The goalkeeper runs the risk of being sent off for another foul.",
+      "answerZh": "守門員再犯規便有被罰離場的風險。",
+      "highlight": "runs the risk of being sent off",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss376-q26",
+      "number": 26,
+      "prompt": "The queue is growing. As a result, we may not get seats.",
+      "promptZh": "人龍愈來愈長。因此，我們可能沒有座位。",
+      "starter": "The",
+      "answer": "The queue is growing, so we run the risk of not getting seats.",
+      "answerZh": "人龍愈來愈長，所以我們有可能沒有座位。",
+      "highlight": "run the risk of not getting seats",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q27",
+      "number": 27,
+      "prompt": "If you leave the paint here, the children could stain their clothes.",
+      "promptZh": "如果你把油漆留在這裏，孩子們可能會弄污衣服。",
+      "starter": "If",
+      "answer": "If you leave the paint here, the children run the risk of staining their clothes.",
+      "answerZh": "如果你把油漆留在這裏，孩子們有可能弄污衣服。",
+      "highlight": "run the risk of staining",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q28",
+      "number": 28,
+      "prompt": "The hotel is at risk of losing bookings during the building work.",
+      "promptZh": "酒店在施工期間可能會流失訂房生意。",
+      "starter": "The",
+      "answer": "The hotel runs the risk of losing bookings during the building work.",
+      "answerZh": "酒店在施工期間有流失訂房生意的風險。",
+      "highlight": "runs the risk of losing bookings",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q29",
+      "number": 29,
+      "prompt": "What do we risk losing by waiting another week? The contract.",
+      "promptZh": "再等一星期，我們可能會失去甚麼？合約。",
+      "starter": "By",
+      "answer": "By waiting another week, we run the risk of losing the contract.",
+      "answerZh": "再等一星期，我們便有可能失去合約。",
+      "highlight": "run the risk of losing the contract",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q30",
+      "number": 30,
+      "prompt": "Jack risks spoiling the soup by adding more salt.",
+      "promptZh": "傑克再加鹽的話，可能會破壞湯的味道。",
+      "starter": "Jack",
+      "answer": "Jack runs the risk of spoiling the soup by adding more salt.",
+      "answerZh": "傑克再加鹽的話，有可能破壞湯的味道。",
+      "highlight": "runs the risk of spoiling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q31",
+      "number": 31,
+      "prompt": "Passengers who arrive late may be left behind.",
+      "promptZh": "遲到的乘客可能會被撇下。",
+      "starter": "Passengers",
+      "answer": "Passengers who arrive late run the risk of being left behind.",
+      "answerZh": "遲到的乘客有可能被撇下。",
+      "highlight": "run the risk of being left behind",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q32",
+      "number": 32,
+      "prompt": "The team might miss the deadline because two members are away.",
+      "promptZh": "由於有兩名成員不在，團隊可能趕不上限期。",
+      "starter": "The",
+      "answer": "The team runs the risk of missing the deadline because two members are away.",
+      "answerZh": "由於有兩名成員不在，團隊有可能趕不上限期。",
+      "highlight": "runs the risk of missing the deadline",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q33",
+      "number": 33,
+      "prompt": "By sending the message twice, you could confuse the customer.",
+      "promptZh": "把訊息發送兩次，可能會令顧客感到困惑。",
+      "starter": "By",
+      "answer": "By sending the message twice, you run the risk of confusing the customer.",
+      "answerZh": "把訊息發送兩次，你有可能令顧客感到困惑。",
+      "highlight": "run the risk of confusing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q34",
+      "number": 34,
+      "prompt": "The coach says I risk making my knee injury worse if I play today.",
+      "promptZh": "教練說，如果我今天上陣，膝傷有可能加劇。",
+      "starter": "The",
+      "answer": "The coach says I run the risk of making my knee injury worse if I play today.",
+      "answerZh": "教練說，如果我今天上陣，膝傷有可能加劇。",
+      "highlight": "run the risk of making my knee injury worse",
+      "acceptedAnswers": [
+        "The coach says that I run the risk of making my knee injury worse if I play today."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q35",
+      "number": 35,
+      "prompt": "The printer is low on ink. As a result, we might not finish the posters.",
+      "promptZh": "打印機快要用完墨水。因此，我們可能無法完成海報。",
+      "starter": "The",
+      "answer": "The printer is low on ink, so we run the risk of not finishing the posters.",
+      "answerZh": "打印機快要用完墨水，所以我們有可能無法完成海報。",
+      "highlight": "run the risk of not finishing the posters",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q36",
+      "number": 36,
+      "prompt": "There is a risk that anyone who leaves the path will get stuck in the mud.",
+      "promptZh": "任何離開小徑的人都可能陷入泥裏。",
+      "starter": "Anyone",
+      "answer": "Anyone who leaves the path runs the risk of getting stuck in the mud.",
+      "answerZh": "任何離開小徑的人都有可能陷入泥裏。",
+      "highlight": "runs the risk of getting stuck",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q37",
+      "number": 37,
+      "prompt": "Who does the shop risk losing if it stops delivering? Its regular customers.",
+      "promptZh": "店舖如果停止送貨，可能會流失哪些顧客？熟客。",
+      "starter": "The",
+      "answer": "The shop runs the risk of losing its regular customers if it stops delivering.",
+      "answerZh": "店舖如果停止送貨，便有流失熟客的風險。",
+      "highlight": "runs the risk of losing its regular customers",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q38",
+      "number": 38,
+      "prompt": "If the guide speaks too fast, some visitors may miss important details.",
+      "promptZh": "導賞員如果說得太快，部分訪客可能會聽漏重要細節。",
+      "starter": "If",
+      "answer": "If the guide speaks too fast, some visitors run the risk of missing important details.",
+      "answerZh": "導賞員如果說得太快，部分訪客有可能聽漏重要細節。",
+      "highlight": "run the risk of missing important details",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss376-q39",
+      "number": 39,
+      "prompt": "I risk dropping my phone and breaking the screen if I carry it like this.",
+      "promptZh": "我這樣拿着手機，手機可能會從手中滑落，摔破屏幕。",
+      "starter": "I",
+      "answer": "I run the risk of dropping my phone and breaking the screen if I carry it like this.",
+      "answerZh": "我這樣拿着手機，手機可能會從手中滑落，摔破屏幕。",
+      "highlight": "run the risk of dropping my phone and breaking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss376-q40",
+      "number": 40,
+      "prompt": "The old cinema is at risk of being sold to a property developer.",
+      "promptZh": "舊戲院有被賣給地產發展商的風險。",
+      "starter": "The",
+      "answer": "The old cinema runs the risk of being sold to a property developer.",
+      "answerZh": "舊戲院有可能被賣給地產發展商。",
+      "highlight": "runs the risk of being sold",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss376-q41",
+      "number": 41,
+      "prompt": "The editor warns that we could upset readers if we leave out the final chapter.",
+      "promptZh": "編輯提醒我們，若刪去最後一章，可能會引起讀者不滿。",
+      "starter": "The",
+      "answer": "The editor warns that we run the risk of upsetting readers if we leave out the final chapter.",
+      "answerZh": "編輯提醒我們，若刪去最後一章，我們有可能引起讀者不滿。",
+      "highlight": "run the risk of upsetting readers",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss376-q42",
+      "number": 42,
+      "prompt": "You may be turned away at the gate if you fold these tickets.",
+      "promptZh": "你如果把這些票摺起來，便可能在閘口被拒入場。",
+      "starter": "If",
+      "answer": "If you fold these tickets, you run the risk of being turned away at the gate.",
+      "answerZh": "如果你把這些票摺起來，便有可能在閘口被拒入場。",
+      "highlight": "run the risk of being turned away",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss376-q43",
+      "number": 43,
+      "prompt": "Because their lessons end late, the children could miss the only bus home.",
+      "promptZh": "由於下課時間較遲，孩子們可能會趕不上唯一一班回家的巴士。",
+      "starter": "Because",
+      "answer": "Because their lessons end late, the children run the risk of missing the only bus home.",
+      "answerZh": "由於下課時間較遲，孩子們有可能趕不上唯一一班回家的巴士。",
+      "highlight": "run the risk of missing the only bus",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss376-q44",
+      "number": 44,
+      "prompt": "The sea is getting rougher. As a result, the fishing boats may be trapped in the harbour.",
+      "promptZh": "風浪愈來愈大。因此，漁船可能會被困在港內。",
+      "starter": "The",
+      "answer": "The sea is getting rougher, so the fishing boats run the risk of being trapped in the harbour.",
+      "answerZh": "風浪愈來愈大，所以漁船有可能被困在港內。",
+      "highlight": "run the risk of being trapped",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss376-q45",
+      "number": 45,
+      "prompt": "By moving all the notices online, the school risks leaving some parents out.",
+      "promptZh": "學校把所有通告改在網上發布，有可能令部分家長收不到消息。",
+      "starter": "By",
+      "answer": "By moving all the notices online, the school runs the risk of leaving some parents out.",
+      "answerZh": "學校把所有通告改在網上發布，有可能令部分家長收不到消息。",
+      "highlight": "runs the risk of leaving some parents out",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss376-q46",
+      "number": 46,
+      "prompt": "What do the organisers risk losing if they cancel now? The money they paid for the hall.",
+      "promptZh": "主辦單位如果現在取消活動，可能會損失甚麼？已付的禮堂租金。",
+      "starter": "The",
+      "answer": "The organisers run the risk of losing the money they paid for the hall if they cancel now.",
+      "answerZh": "主辦單位現在取消活動，便有可能損失已付的禮堂租金。",
+      "highlight": "run the risk of losing the money",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss376-q47",
+      "number": 47,
+      "prompt": "You risk getting the date wrong or sending the invitation to the wrong person.",
+      "promptZh": "你有可能弄錯日期，或把請柬寄給錯的人。",
+      "starter": "You",
+      "answer": "You run the risk of getting the date wrong or sending the invitation to the wrong person.",
+      "answerZh": "你有可能弄錯日期，或把請柬寄給錯的人。",
+      "highlight": "run the risk of getting the date wrong or sending",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss376-q48",
+      "number": 48,
+      "prompt": "If the landlord raises the rent again, some families may have to move away.",
+      "promptZh": "如果業主再次加租，部分家庭可能要搬離這裏。",
+      "starter": "If",
+      "answer": "If the landlord raises the rent again, some families run the risk of having to move away.",
+      "answerZh": "如果業主再次加租，部分家庭有可能要搬離這裏。",
+      "highlight": "run the risk of having to move away",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss376-q49",
+      "number": 49,
+      "prompt": "The birds that nest here are in danger of losing their homes when the trees are cut down.",
+      "promptZh": "樹木被砍伐時，在這裏築巢的鳥兒有可能失去家園。",
+      "starter": "The",
+      "answer": "The birds that nest here run the risk of losing their homes when the trees are cut down.",
+      "answerZh": "樹木被砍伐時，在這裏築巢的鳥兒有可能失去家園。",
+      "highlight": "run the risk of losing their homes",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss376-q50",
+      "number": 50,
+      "prompt": "The manager says there is a risk that the company will lose its best staff if it cuts training again.",
+      "promptZh": "經理說，公司如果再次削減培訓，便可能會流失最優秀的員工。",
+      "starter": "The",
+      "answer": "The manager says the company runs the risk of losing its best staff if it cuts training again.",
+      "answerZh": "經理說，公司如果再次削減培訓，就有流失最優秀員工的風險。",
+      "highlight": "runs the risk of losing its best staff",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Subject + run / runs the risk of + V-ing",
+  "example": "The company runs the risk of losing public trust.",
+  "exampleZh": "公司有失去公眾信任的風險。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss376.pdf",
+    "briefPage": 31,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "6da30dba8f9ab90fdf75e16702114be781561d85553f8581df5dae87e096adf3",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss376.454869f3ce05c915d2839be4f7925802.bin",
+    "bytes": 3335232,
+    "sha256": "454869f3ce05c915d2839be4f7925802e9814a850f70848972e629f3753aed04",
+    "ranges": {
+      "ss376-example-01": [
+        0,
+        29760,
+        "c9ee38cbf2e5dc2bd7e7885a4b53f34dc935c5b8c548c7a9a0998afc84433a12"
+      ],
+      "ss376-example-02": [
+        29760,
+        30336,
+        "f60fb5016a9a645d2ffe8d38eb5683161b81fda0e065852a4b069a9f7ba430a2"
+      ],
+      "ss376-q01:prompt": [
+        60096,
+        19200,
+        "0eb9a53170ca53fa4132fe36d5cbe0b12c33d94c9df7de922ec2db1a3d5b5e8b"
+      ],
+      "ss376-q01:answer": [
+        79296,
+        21504,
+        "fee3dac046c42b0b17744b9728f6cf12121298ad7392b8db74932e7005c2a30f"
+      ],
+      "ss376-q02:prompt": [
+        100800,
+        22272,
+        "a91eb87d29cbcfa2160b20c5d4e348fef069af571496d7e9f7b971a31070f0fe"
+      ],
+      "ss376-q02:answer": [
+        123072,
+        23424,
+        "581779f7b5310c351f337a11644da566f8811892c56b342accbdc9b2f8fe972b"
+      ],
+      "ss376-q03:prompt": [
+        146496,
+        26688,
+        "97f3465f3b2ed220ce2406a23c142ab24a5dd2415d90713de1b4894667c2b1c7"
+      ],
+      "ss376-q03:answer": [
+        173184,
+        26688,
+        "3f05649f11b2d16d81049527b761ae6fec9ac493644949fd2c033342545f8f01"
+      ],
+      "ss376-q04:prompt": [
+        199872,
+        25152,
+        "521da9dbb209928120a19c6e378aca85d9e8c02c477a9557591d844c8427b596"
+      ],
+      "ss376-q04:answer": [
+        225024,
+        22464,
+        "e88d6ed4af1fab6426daa9ab66e5343b28e33dc27d00eac4ab21d7719e037c44"
+      ],
+      "ss376-q05:prompt": [
+        247488,
+        18240,
+        "a769053aa5220a3b7b38cbcc8bc733064e986386b919d9adf4f7672e9ad4fb4a"
+      ],
+      "ss376-q05:answer": [
+        265728,
+        22080,
+        "2da4c1a9ca4ba707d0416cc31ff9402f0fe55df96332e8edc0783c8a12468b27"
+      ],
+      "ss376-q06:prompt": [
+        287808,
+        25152,
+        "07be44c5d1093bf1c95516f1a6ae86db2aceb7da7a6d20d20f8e92b024a09b22"
+      ],
+      "ss376-q06:answer": [
+        312960,
+        26112,
+        "93176f0f91ce194ed7a9312ff3ea5375a089540921253ba756f540e0afca68b8"
+      ],
+      "ss376-q07:prompt": [
+        339072,
+        22464,
+        "5670f397801715a96327936ad3f0bbc9da9c03a3be3e32471757f6a971b4c6cb"
+      ],
+      "ss376-q07:answer": [
+        361536,
+        21696,
+        "ff91c3d19582a7617459dd67a8920f238b41e4fd7934d62628a0f8578067e79b"
+      ],
+      "ss376-q08:prompt": [
+        383232,
+        27648,
+        "111204042e964f6dd32c0f8ee693ae5d6b78e59d29c277c6479304104c01f57e"
+      ],
+      "ss376-q08:answer": [
+        410880,
+        27072,
+        "212e87f559480ee3160751d0d56f004d3ce3202c79e08405c8d155573e444d9c"
+      ],
+      "ss376-q09:prompt": [
+        437952,
+        19008,
+        "a369b2de7bd007e1c75c34cb6d940535c122a99940bc4fdecdcc6fffa66a218b"
+      ],
+      "ss376-q09:answer": [
+        456960,
+        24960,
+        "feb2ebe01e7e04dac672a76ccc31b13693d6b8e8be08188ae3477f32cf193c54"
+      ],
+      "ss376-q10:prompt": [
+        481920,
+        21696,
+        "67fd5512193b1ce54f5c251ca8d4044b5e35000116bca46893e63f5f47c3de33"
+      ],
+      "ss376-q10:answer": [
+        503616,
+        25536,
+        "3329f8c5143efa004e0d845cb6e2c0235ad9fed19ecf78fc12431103c6e83aa6"
+      ],
+      "ss376-q11:prompt": [
+        529152,
+        24000,
+        "6e680b17184cfae94f2478a8e39a16c70d39926ac2dacb79611f295e28c26a27"
+      ],
+      "ss376-q11:answer": [
+        553152,
+        28224,
+        "c1e6790aa20225dd52f715f416a71c1b4a49efd35104d08f5da7ff175aeb055e"
+      ],
+      "ss376-q12:prompt": [
+        581376,
+        26112,
+        "48c3748bdfd2a2fa9cc96469cec972559f034ba89b000076e624c8489bfaff1f"
+      ],
+      "ss376-q12:answer": [
+        607488,
+        26688,
+        "9a12d2d8106666e3cad24e7edae52cbe7ee7dd9bd2cec4f7f104249788dad1e7"
+      ],
+      "ss376-q13:prompt": [
+        634176,
+        24576,
+        "cd4d28e2136e0ee74d4052a26c69ebc5134150b751f8131f7f1f7cc07a95d4be"
+      ],
+      "ss376-q13:answer": [
+        658752,
+        24576,
+        "13580269847db9cffaf010034cdb0c3ba29e5585a42514a78553a8332bba7499"
+      ],
+      "ss376-q14:prompt": [
+        683328,
+        32640,
+        "b0c40857f768dce58764c780333d9cca5a3436f76c8bce7c0b6d6696d276b877"
+      ],
+      "ss376-q14:answer": [
+        715968,
+        32640,
+        "20b6960d47d0710cea8853a5d012454e28774e2bb94deb3946a62543e550fc29"
+      ],
+      "ss376-q15:prompt": [
+        748608,
+        24768,
+        "9adb9d09dd4910cecdd65d9e642f5e09a2aec224671826c0a0c1554d37483564"
+      ],
+      "ss376-q15:answer": [
+        773376,
+        30912,
+        "416192349fcae4c26fee2d2df254d860b29e277c37ce212132b729c8a6289a52"
+      ],
+      "ss376-q16:prompt": [
+        804288,
+        27456,
+        "51d0133a6cde1b13d997d44075fb04068f8b2c15f7c9bb022e77610a75932cd3"
+      ],
+      "ss376-q16:answer": [
+        831744,
+        28992,
+        "4c0a93fee91a345554f60426f0a0ba54360f343e5921264c324058e8a36680fe"
+      ],
+      "ss376-q17:prompt": [
+        860736,
+        27264,
+        "447834bd4d31060aeef4c8f5761c5356cb446d9d2545f45293a71a083d3f30ba"
+      ],
+      "ss376-q17:answer": [
+        888000,
+        30912,
+        "5c567b37a79908d516bd5095c7546f6422463051a5c28e56517a5a40ff11725d"
+      ],
+      "ss376-q18:prompt": [
+        918912,
+        24192,
+        "37978b8235051d23ff273af2c1524a51a523acda808170db82ea351575ea020a"
+      ],
+      "ss376-q18:answer": [
+        943104,
+        28800,
+        "356aa5063af2ff528d6ca94f098694ffe3544e4759f0cbcc25c5b94389a4be1e"
+      ],
+      "ss376-q19:prompt": [
+        971904,
+        27072,
+        "58b264e0c37a284e23d02808b2fa3fca8df78cd8e61e96f1c2414dbab6f23681"
+      ],
+      "ss376-q19:answer": [
+        998976,
+        34176,
+        "1edfe4a3fa9137f5792e7bceed78d5ad71cdc85c0b9c7ae1871a5373e3ab8b2a"
+      ],
+      "ss376-q20:prompt": [
+        1033152,
+        26304,
+        "805c13c12c1d8247fe52f04e3cfa98eaffb3797088cc353e3b222818a8835917"
+      ],
+      "ss376-q20:answer": [
+        1059456,
+        24192,
+        "4a129bb8d42ce0ce845baa9e75e4b7cfabd0a4c8e9a159b38b47bda31ba1f88e"
+      ],
+      "ss376-q21:prompt": [
+        1083648,
+        28608,
+        "a040c6d43126c061d7c4d0511c1d5584bf62703769e37b80fc3545a8ad4a71f3"
+      ],
+      "ss376-q21:answer": [
+        1112256,
+        34368,
+        "6b4ebdb9ed8b8acf0da15d84713416a5f8ad15898cf697a3fceec0eaf4309c9b"
+      ],
+      "ss376-q22:prompt": [
+        1146624,
+        36096,
+        "052f217961b528f01a3e674459c65398e0a803b8563fe6e101a6ff187aa60979"
+      ],
+      "ss376-q22:answer": [
+        1182720,
+        40320,
+        "b1cba133378842a29d7d8e7a8b829bbd445bc6acf83366f1fb56cad9abc71139"
+      ],
+      "ss376-q23:prompt": [
+        1223040,
+        31872,
+        "a6efc4cdf169e12f0d4f47c34c58a0380718ca4707d6bfc6ccc575b542ecbc6c"
+      ],
+      "ss376-q23:answer": [
+        1254912,
+        30336,
+        "a714839a7f2742da8ac17f2c782abaff18291568ab02b9ebbc1fdd4216f4a89c"
+      ],
+      "ss376-q24:prompt": [
+        1285248,
+        29568,
+        "656b577b49e4eba2a068bc4d311e49ec39a23c356e84e0c8a080e0203a2234f8"
+      ],
+      "ss376-q24:answer": [
+        1314816,
+        35520,
+        "4f1a46e77aca02031980cc51e196ae0f47fd95eaedcf1a00e6ad8e85c32a5963"
+      ],
+      "ss376-q25:prompt": [
+        1350336,
+        34560,
+        "68a6da7b9ea31d67318c964739fcfe5bd46baaded0d58fe4e7212494041b9984"
+      ],
+      "ss376-q25:answer": [
+        1384896,
+        33216,
+        "2841a8806ab03e1fdbe746c83d8d96a6f04066e3c7ee1417e24a62b613e9d21e"
+      ],
+      "ss376-q26:prompt": [
+        1418112,
+        31296,
+        "ece12033e84e4d582b0e340746ac9c5555f0d1f4a8e66b9aa71b57b558ee7dad"
+      ],
+      "ss376-q26:answer": [
+        1449408,
+        32640,
+        "e7adbecdb7e9f2007ce320dd0c5ba13522863e10e5971c423a251806a096b8b0"
+      ],
+      "ss376-q27:prompt": [
+        1482048,
+        33600,
+        "fec6161b504e5bef7b7411b2aa0b4e712327e907b6077219a336bb6dad01ee86"
+      ],
+      "ss376-q27:answer": [
+        1515648,
+        38208,
+        "48e153e4eda248046615c72d1bc8a6b2894dd7c15bacfde261cf31781b23fd17"
+      ],
+      "ss376-q28:prompt": [
+        1553856,
+        33600,
+        "6ffa76653bdf904ddd271a1cceee38bddb53db136a2e0300fa354e2f5071cf61"
+      ],
+      "ss376-q28:answer": [
+        1587456,
+        35136,
+        "5bc8cf01f3765f2aa49f7938aa8692e2a9e22c544804e0f965bf90e6da02c24b"
+      ],
+      "ss376-q29:prompt": [
+        1622592,
+        33600,
+        "04d8892b9ec400e191363fcc2fef5afd0184fc45ce00b7c17a2802a6cb071fe8"
+      ],
+      "ss376-q29:answer": [
+        1656192,
+        33408,
+        "ae397387026b1016ae5fa842da7b68f857fb39c8de0e83fba816f7cb27f53c03"
+      ],
+      "ss376-q30:prompt": [
+        1689600,
+        28608,
+        "1751a1aff0b071e78d03dc83b0e9a29b45b317eda7f62f95a8a6780ed28bedc8"
+      ],
+      "ss376-q30:answer": [
+        1718208,
+        32832,
+        "352a35f03e20bc826f56d670713500347fe5a9b47a3269c4c7a948b90f105ed4"
+      ],
+      "ss376-q31:prompt": [
+        1751040,
+        27264,
+        "babca7672cfa6f2773d61e3620ea12085ceab3a1687dc4644acffd4d10a9834f"
+      ],
+      "ss376-q31:answer": [
+        1778304,
+        34368,
+        "44f3f596171e8416715e312447a833cdb2a4c5314da995b4feee196243d2e162"
+      ],
+      "ss376-q32:prompt": [
+        1812672,
+        31296,
+        "3abd9b64806bd25ee39535e56224c84b00a4738d3510bfb4a13978fdbb760b5c"
+      ],
+      "ss376-q32:answer": [
+        1843968,
+        37440,
+        "31f22c89de7ccf167f210b4d55092fc8620f4a729a32b46902dbf1cb15dcf43c"
+      ],
+      "ss376-q33:prompt": [
+        1881408,
+        32448,
+        "14f1a23040fed1368af1cc355181587cd2302d7ca81d4c2d08b115d0323a0719"
+      ],
+      "ss376-q33:answer": [
+        1913856,
+        37440,
+        "2c8c6cedd536685ec5a41d88ad06462b347ae35aace12540fdf6ede72537885e"
+      ],
+      "ss376-q34:prompt": [
+        1951296,
+        36288,
+        "8b7de7ce39bd20d846a0df8c31e54fe96de2d1da6fb31bbe0ca69e6010831900"
+      ],
+      "ss376-q34:answer": [
+        1987584,
+        38976,
+        "362f55d0b053cd2036e741a2b4dac77b650f3f36290d612c247030ac13489f18"
+      ],
+      "ss376-q35:prompt": [
+        2026560,
+        40128,
+        "a7f5bccdf4f78e1c462dac1b31fb6ca33b745b33c31d431bf23949cf7a19352a"
+      ],
+      "ss376-q35:answer": [
+        2066688,
+        39360,
+        "7561873bfe98fd3a87f4275ca3341dbb608902b7213db54548c3130788d3abd0"
+      ],
+      "ss376-q36:prompt": [
+        2106048,
+        35520,
+        "a44d37abf331dee00456dcfe28f1fd2d3e97e02fdd45e9adaf09ca6e1a0234ce"
+      ],
+      "ss376-q36:answer": [
+        2141568,
+        35328,
+        "8e18926789f625222502d069a5a58ce1ee9bf4aa4f28ec56ed5097c5141186a4"
+      ],
+      "ss376-q37:prompt": [
+        2176896,
+        41664,
+        "f4c9bf4cb8aeba1e9156fcadfd4b1f9cf351f3377cf999df66f5a6922c2d7f2d"
+      ],
+      "ss376-q37:answer": [
+        2218560,
+        43008,
+        "cd78bfee63e610c0e1e72db8b0dd889862e34fcd62f14bdc319991720c30a20e"
+      ],
+      "ss376-q38:prompt": [
+        2261568,
+        40512,
+        "2b7b7ef97fa483ebb1a5507dc42cef2a4c096da13d6aac5c1fff2121b1ca67b0"
+      ],
+      "ss376-q38:answer": [
+        2302080,
+        45696,
+        "b4d45eb6731fd4c496027fd983b02a93a425157b4ca0ebf374976466f40546a7"
+      ],
+      "ss376-q39:prompt": [
+        2347776,
+        35904,
+        "5ffa14753c3d4889617e9b16f7b01878682bd5e84189797b3f88c1ea1445061a"
+      ],
+      "ss376-q39:answer": [
+        2383680,
+        39552,
+        "cd90e7405210d9b4c1b3d574ec8e103d04cde6203196e3da26b83eb22153fc4c"
+      ],
+      "ss376-q40:prompt": [
+        2423232,
+        36096,
+        "36252724a092db857349ec04cb42b205c1470e8cfc126615c9d78c7c3b923eb0"
+      ],
+      "ss376-q40:answer": [
+        2459328,
+        37440,
+        "1bf6b599bdf49fdfdf8f51a7529c7f5a64740f7b7ca024cb73d3261abe66a8e2"
+      ],
+      "ss376-q41:prompt": [
+        2496768,
+        40704,
+        "aa3c74b0a9a4b59f11e25c45579359615e543650d66143c991fc82edd4a76e55"
+      ],
+      "ss376-q41:answer": [
+        2537472,
+        45888,
+        "5189c1bf82500cde35f5671a1c186d85ae2e58a62a2bd40e13ba59af9dc2ac31"
+      ],
+      "ss376-q42:prompt": [
+        2583360,
+        30528,
+        "59d696927eac8a677655f73335b5056267e946ba135c045f98ce6891dedf2e45"
+      ],
+      "ss376-q42:answer": [
+        2613888,
+        37056,
+        "5964db97e93b8d981fc0e65f3eceddf23df4067269fb4bfe648bf4b5a6c0f51f"
+      ],
+      "ss376-q43:prompt": [
+        2650944,
+        37248,
+        "800be60f8e8103e876d3ac20b2c9a70354fb378f6f55a77552db45eceb72c27c"
+      ],
+      "ss376-q43:answer": [
+        2688192,
+        41856,
+        "0073dec495a78b8bfd20ae40a733eabe0a925008f505f7a8cdb1d1783ef3d36a"
+      ],
+      "ss376-q44:prompt": [
+        2730048,
+        42048,
+        "20854e9d821e5f99434259e71a09e84bda63e739eabd9c36f51efb23067174dc"
+      ],
+      "ss376-q44:answer": [
+        2772096,
+        41664,
+        "790955194dce55d257cf937f016f8b790b3b229c25879ab8ef620d0267d5c055"
+      ],
+      "ss376-q45:prompt": [
+        2813760,
+        40896,
+        "3495400a9335378ef07dfc312932be304ddce2705580d2e0ea3d80741e1fe9f4"
+      ],
+      "ss376-q45:answer": [
+        2854656,
+        45888,
+        "4a74c725b48390045e28ccd82edf8f25d40f7b1a037dc38e161b8315f2c7881c"
+      ],
+      "ss376-q46:prompt": [
+        2900544,
+        44352,
+        "3b3c6b58462d95549de7158ea706d0865060de61a5370ae3fb711c9e211e7853"
+      ],
+      "ss376-q46:answer": [
+        2944896,
+        43392,
+        "98826e6adf476e44a48281a3899fc45337fdad8f8a8116fdd9bd1b69d981f7ef"
+      ],
+      "ss376-q47:prompt": [
+        2988288,
+        38784,
+        "925e8adfe7afdf793c01b12fb47ae073c32a3987220b65ebfaf86413efbc9233"
+      ],
+      "ss376-q47:answer": [
+        3027072,
+        42816,
+        "5ebb93d961112e15a4483052aefaf5e448e403c3732db63807e59af8bfdc4802"
+      ],
+      "ss376-q48:prompt": [
+        3069888,
+        40128,
+        "704e13482df6f7938412c6ee2495ddbd357002cad313b65f8214a3a8b2786820"
+      ],
+      "ss376-q48:answer": [
+        3110016,
+        45120,
+        "199f7d0522811fd7eff4a72aee1fcf5c07ec9eae0192caf05fd713ab9bb0bde4"
+      ],
+      "ss376-q49:prompt": [
+        3155136,
+        43008,
+        "cc854e915797adfe4ead393ef102f2649bf361aacbad9d45e36c017d06fe6611"
+      ],
+      "ss376-q49:answer": [
+        3198144,
+        40128,
+        "dc561c310654ac97f1e447ced8b9e9e7114da367b5e505ce15b4c916d2fb825e"
+      ],
+      "ss376-q50:prompt": [
+        3238272,
+        48768,
+        "7113b2645f731a8e9062c996016f783d8417c44232845f4de247418c859dd69c"
+      ],
+      "ss376-q50:answer": [
+        3287040,
+        48192,
+        "c4e3952175e09cde9bd8bc579e1987a6df217dd6a5b556a366bb7b6a70735d15"
+      ]
+    }
+  }
+}

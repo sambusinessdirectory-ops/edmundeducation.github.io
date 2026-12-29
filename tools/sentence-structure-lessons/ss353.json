@@ -1,0 +1,1776 @@
+{
+  "id": "ss353",
+  "order": 353,
+  "slug": "if-anything-to-go-by",
+  "title": "「If X is anything to go by」根據線索作推測",
+  "titleZh": "「If X is anything to go by」根據線索作推測",
+  "titleEn": "Using “If X is anything to go by” to draw a tentative conclusion",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss353-formula-01",
+      "formula": "If + singular noun phrase + is anything to go by, + main clause",
+      "labelEn": "Singular or uncountable noun",
+      "labelZh": "單數或不可數名詞"
+    },
+    {
+      "id": "ss353-formula-02",
+      "formula": "If + plural noun phrase + are anything to go by, + main clause",
+      "labelEn": "Plural noun",
+      "labelZh": "複數名詞"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss353-example-01",
+      "en": "If last year's results are anything to go by, demand will remain strong.",
+      "zh": "如果去年的結果有參考價值，需求將繼續殷切。",
+      "highlight": "If last year's results are anything to go by"
+    },
+    {
+      "id": "ss353-example-02",
+      "en": "If the queue is anything to go by, the food must be good.",
+      "zh": "從排隊的人龍來看，這裏的食物想必很美味。",
+      "highlight": "If the queue is anything to go by"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss353-benefit-01",
+      "zh": "說出自己的推測時，可以讓聽眾知道你憑甚麼這樣想。「The food must be good.」只說出看法，加上「If the queue is anything to go by」便指出你看到的線索。",
+      "en": "When you share a conclusion, you can show what led you to it. “The food must be good” gives your opinion. Adding “If the queue is anything to go by” identifies the clue you noticed.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss353-benefit-02",
+      "zh": "簡報中常要用一項數據預測日後的情況。例句先提去年的結果，再談預期的需求，聽眾便容易分辨已知的資料和你預測的趨勢。",
+      "en": "In a presentation, you may need to use a figure to make a forecast. Putting last year's results before the prediction about demand helps listeners distinguish the evidence from the forecast.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss353-benefit-03",
+      "zh": "單憑一個跡象未必能下定論。用 if 帶出這個跡象，便可以表示推測是否準確，還要看這項資料是否可靠。",
+      "en": "A single clue may leave room for doubt. Introducing it with “if” shows that your conclusion depends on how reliable that clue is.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss353-benefit-04",
+      "zh": "同一個句型既可以推測眼前的情況，也可以預測將來。跟朋友看見店外有人排隊時，你可以說食物大概很好吃，也可以預計要等多久。",
+      "en": "The pattern works for a present impression or a future prediction. Seeing people outside a restaurant, you could comment on the likely quality of the food or predict how long you will wait.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss353-rule-01",
+      "zh": "這裏的「go by」解作根據某項資料作判斷。「If X is anything to go by」可理解為「如果可以根據 X 來判斷」。把實際觀察到的線索放在 if 後面。",
+      "en": "Here “go by” means to use information to make a judgement. “If X is anything to go by” means “if we can judge from X”. Put the clue you have observed after “if”.",
+      "examples": [
+        "Judging by her smile, she likes it.",
+        "If her smile is anything to go by, she likes it."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss353-rule-02",
+      "zh": "動詞要配合表示線索的名詞。單數或不可數名詞配 is，複數名詞配 are。即使線索是複數，後面仍用 anything。",
+      "en": "Match the verb to the clue. Use “is” with a singular or uncountable noun and “are” with a plural noun. Keep “anything” in both forms.",
+      "examples": [
+        "If the weather is anything to go by, it will be a hot day.",
+        "If the clouds are anything to go by, it may rain."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss353-rule-03",
+      "zh": "較長的名詞短語要找出中心詞。例如「the number of bookings」的中心詞是 number，配 is。「the bookings for July」的中心詞是 bookings，配 are。",
+      "en": "In a longer phrase, find the main noun. “The number of bookings” takes “is” because “number” is singular. “The bookings for July” takes “are” because “bookings” is plural.",
+      "examples": [
+        "If the number of bookings is anything to go by, the hotel will be busy."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss353-rule-04",
+      "zh": "固定部分是「anything to go by」，句首的條件到 by 為止，接着加逗號。介詞 by 所指的線索已放在前面，後面毋須再加 it 或 them。",
+      "en": "Keep “anything to go by” together. End the opening condition with “by” and add a comma. You have already named the clue, so leave out “it” or “them” after “by”.",
+      "examples": [
+        "If the reviews are anything to go by, the show is worth seeing."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss353-rule-05",
+      "zh": "原句用「judging by」、「if X is any guide」或「X suggests that」時，先找出線索，再找出推測。將線索放入條件部分，推測則放入主句，保留原有的時態和語氣。",
+      "en": "With “judging by”, “if X is any guide” or “X suggests that”, identify the clue and the conclusion. Put the clue in the condition and the conclusion in the main clause. Keep its tense and degree of certainty.",
+      "examples": [
+        "The early orders suggest that we may sell out.",
+        "If the early orders are anything to go by, we may sell out."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss353-rule-06",
+      "zh": "留意推測的把握有多大。主句用 must 可以表示很有把握的推斷，may 或 might 表示有這個可能。即使主句用了 will，預測仍以句首的線索可靠為前提。",
+      "en": "Check how confident the speaker is. “Must” can express a strong deduction. “May” and “might” express possibility. Even with “will”, the forecast depends on the clue being a good guide.",
+      "examples": [
+        "If his face is anything to go by, he must be tired.",
+        "If his face is anything to go by, he might be tired."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss353-rule-07",
+      "zh": "說「If history is any guide」是參考以往發生過的事。用「If X is anything to go by」則可以直接點明某個線索，包括眼前的表情、聲音或數據。",
+      "en": "“If history is any guide” draws on past events. With “If X is anything to go by”, you can name a particular clue, including a face, a sound or a figure you have just seen.",
+      "examples": [
+        "If history is any guide, sales will rise in December.",
+        "If today's orders are anything to go by, sales will rise this week."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題用「If X is anything to go by」或「If X are anything to go by」改寫成一句。先寫出判斷的依據，再寫出推測。",
+      "按線索的單複數選用 is 或 are，保留原句的時間、語氣和其他細節。如有人轉述看法，先寫出說話的人。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item in one sentence using “If X is anything to go by” or “If X are anything to go by”. Give the clue first and the conclusion second.",
+      "Choose “is” or “are” to match the clue. Keep the time, degree of certainty and other details. If someone reports a view, name the speaker first.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss353-q01",
+      "number": 1,
+      "prompt": "Judging by her smile, she is pleased.",
+      "promptZh": "從她的笑容來看，她很高興。",
+      "starter": "If",
+      "answer": "If her smile is anything to go by, she is pleased.",
+      "answerZh": "從她的笑容來看，她很高興。",
+      "highlight": "If her smile is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q02",
+      "number": 2,
+      "prompt": "If the sky is any guide, it will rain.",
+      "promptZh": "如果可以根據天色判斷，便會下雨。",
+      "starter": "If",
+      "answer": "If the sky is anything to go by, it will rain.",
+      "answerZh": "從天色來看，會下雨。",
+      "highlight": "If the sky is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q03",
+      "number": 3,
+      "prompt": "If the scores are any indication, both teams are strong.",
+      "promptZh": "如果比數能反映實力，兩隊都很強。",
+      "starter": "If",
+      "answer": "If the scores are anything to go by, both teams are strong.",
+      "answerZh": "從比數來看，兩隊的實力都很強。",
+      "highlight": "If the scores are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q04",
+      "number": 4,
+      "prompt": "Judging by the noise, the children are awake.",
+      "promptZh": "從這陣聲響來看，孩子們已經醒了。",
+      "starter": "If",
+      "answer": "If the noise is anything to go by, the children are awake.",
+      "answerZh": "從這陣聲響來看，孩子們已經醒了。",
+      "highlight": "If the noise is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q05",
+      "number": 5,
+      "prompt": "His expression suggests that he is worried.",
+      "promptZh": "從他的表情來看，他似乎很擔心。",
+      "starter": "If",
+      "answer": "If his expression is anything to go by, he is worried.",
+      "answerZh": "從他的表情來看，他感到擔心。",
+      "highlight": "If his expression is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q06",
+      "number": 6,
+      "prompt": "If the photos are any guide, the beach is lovely.",
+      "promptZh": "如果相片有參考價值，那個沙灘很美。",
+      "starter": "If",
+      "answer": "If the photos are anything to go by, the beach is lovely.",
+      "answerZh": "從相片來看，那個沙灘很美。",
+      "highlight": "If the photos are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q07",
+      "number": 7,
+      "prompt": "If we judge by the smell, dinner will be delicious.",
+      "promptZh": "如果我們憑香味判斷，晚餐會很美味。",
+      "starter": "If",
+      "answer": "If the smell is anything to go by, dinner will be delicious.",
+      "answerZh": "從香味來看，晚餐會很美味。",
+      "highlight": "If the smell is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q08",
+      "number": 8,
+      "prompt": "It might snow, judging by these clouds.",
+      "promptZh": "可能會下雪，從這些雲便看得出來。",
+      "starter": "If",
+      "answer": "If these clouds are anything to go by, it might snow.",
+      "answerZh": "從這些雲來看，可能會下雪。",
+      "highlight": "If these clouds are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q09",
+      "number": 9,
+      "prompt": "The book is funny if the first chapter is any indication.",
+      "promptZh": "如果第一章能反映全書的風格，這本書很風趣。",
+      "starter": "If",
+      "answer": "If the first chapter is anything to go by, the book is funny.",
+      "answerZh": "從第一章來看，這本書很風趣。",
+      "highlight": "If the first chapter is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q10",
+      "number": 10,
+      "prompt": "The muddy shoes suggest that the path is wet.",
+      "promptZh": "鞋子沾滿泥濘，看來小徑是濕的。",
+      "starter": "If",
+      "answer": "If the muddy shoes are anything to go by, the path is wet.",
+      "answerZh": "從沾滿泥濘的鞋子來看，小徑是濕的。",
+      "highlight": "If the muddy shoes are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q11",
+      "number": 11,
+      "prompt": "On the evidence of the first game, we may win today.",
+      "promptZh": "根據第一局的表現，我們今天可能會勝出。",
+      "starter": "If",
+      "answer": "If the first game is anything to go by, we may win today.",
+      "answerZh": "從第一局的表現來看，我們今天可能會勝出。",
+      "highlight": "If the first game is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q12",
+      "number": 12,
+      "prompt": "The tickets will sell out if the early sales are any guide.",
+      "promptZh": "如果初期的銷情有參考價值，門票將會售罄。",
+      "starter": "If",
+      "answer": "If the early sales are anything to go by, the tickets will sell out.",
+      "answerZh": "從初期的銷情來看，門票將會售罄。",
+      "highlight": "If the early sales are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q13",
+      "number": 13,
+      "prompt": "What tells us Tom must be tired? His voice.",
+      "promptZh": "從哪裏看得出湯姆一定很累？他的聲音。",
+      "starter": "If",
+      "answer": "If his voice is anything to go by, Tom must be tired.",
+      "answerZh": "從湯姆的聲音來看，他一定很累。",
+      "highlight": "If his voice is anything to go by",
+      "acceptedAnswers": [
+        "If Tom's voice is anything to go by, he must be tired."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss353-q14",
+      "number": 14,
+      "prompt": "If we judge by their comments, the parents like the idea.",
+      "promptZh": "如果我們根據家長的評語判斷，他們喜歡這個構思。",
+      "starter": "If",
+      "answer": "If their comments are anything to go by, the parents like the idea.",
+      "answerZh": "從家長的評語來看，他們喜歡這個構思。",
+      "highlight": "If their comments are anything to go by",
+      "acceptedAnswers": [
+        "If the parents' comments are anything to go by, they like the idea."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q15",
+      "number": 15,
+      "prompt": "Judging by the queue outside, we could be here for hours.",
+      "promptZh": "從外面的人龍來看，我們可能要在這裏等上幾小時。",
+      "starter": "If",
+      "answer": "If the queue outside is anything to go by, we could be here for hours.",
+      "answerZh": "從外面的人龍來看，我們可能要在這裏等上幾小時。",
+      "highlight": "If the queue outside is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q16",
+      "number": 16,
+      "prompt": "The band is popular if the size of the crowd is any indication.",
+      "promptZh": "如果現場人數能反映受歡迎程度，這隊樂隊很受歡迎。",
+      "starter": "If",
+      "answer": "If the size of the crowd is anything to go by, the band is popular.",
+      "answerZh": "從現場的人數來看，這隊樂隊很受歡迎。",
+      "highlight": "If the size of the crowd is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q17",
+      "number": 17,
+      "prompt": "The empty shelves suggest that the shop has had a busy day.",
+      "promptZh": "貨架空空如也，看來這間店今天很忙。",
+      "starter": "If",
+      "answer": "If the empty shelves are anything to go by, the shop has had a busy day.",
+      "answerZh": "從空空如也的貨架來看，這間店今天很忙。",
+      "highlight": "If the empty shelves are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q18",
+      "number": 18,
+      "prompt": "From the first song alone, I would say the album should be good.",
+      "promptZh": "單憑第一首歌，我覺得這張唱片應該很不錯。",
+      "starter": "If",
+      "answer": "If the first song alone is anything to go by, I would say the album should be good.",
+      "answerZh": "單從第一首歌來看，我覺得這張唱片應該很不錯。",
+      "highlight": "If the first song alone is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q19",
+      "number": 19,
+      "prompt": "On the evidence of the test results, the new method works well.",
+      "promptZh": "根據測驗成績，新方法很有效。",
+      "starter": "If",
+      "answer": "If the test results are anything to go by, the new method works well.",
+      "answerZh": "從測驗成績來看，新方法很有效。",
+      "highlight": "If the test results are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q20",
+      "number": 20,
+      "prompt": "We may miss the ferry if the traffic is any guide.",
+      "promptZh": "如果可以根據路面交通情況判斷，我們可能會趕不上渡輪。",
+      "starter": "If",
+      "answer": "If the traffic is anything to go by, we may miss the ferry.",
+      "answerZh": "從路面交通情況來看，我們可能會趕不上渡輪。",
+      "highlight": "If the traffic is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q21",
+      "number": 21,
+      "prompt": "Judging by the number of orders, the bakery will be busy tomorrow.",
+      "promptZh": "從訂單數目來看，麵包店明天會很忙。",
+      "starter": "If",
+      "answer": "If the number of orders is anything to go by, the bakery will be busy tomorrow.",
+      "answerZh": "從訂單數目來看，麵包店明天會很忙。",
+      "highlight": "If the number of orders is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q22",
+      "number": 22,
+      "prompt": "If we judge by the marks on the wall, the water reached the window.",
+      "promptZh": "如果我們根據牆上的痕跡判斷，水位當時高達窗邊。",
+      "starter": "If",
+      "answer": "If the marks on the wall are anything to go by, the water reached the window.",
+      "answerZh": "從牆上的痕跡來看，水位當時高達窗邊。",
+      "highlight": "If the marks on the wall are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q23",
+      "number": 23,
+      "prompt": "What suggests that the party is going well? The laughter upstairs.",
+      "promptZh": "甚麼跡象顯示派對氣氛很好？樓上的笑聲。",
+      "starter": "If",
+      "answer": "If the laughter upstairs is anything to go by, the party is going well.",
+      "answerZh": "從樓上的笑聲來看，派對的氣氛很好。",
+      "highlight": "If the laughter upstairs is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q24",
+      "number": 24,
+      "prompt": "The reviews suggest that the film is not worth seeing.",
+      "promptZh": "影評顯示，這部電影似乎不值得看。",
+      "starter": "If",
+      "answer": "If the reviews are anything to go by, the film is not worth seeing.",
+      "answerZh": "從影評來看，這部電影不值得看。",
+      "highlight": "If the reviews are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q25",
+      "number": 25,
+      "prompt": "We will be late for work if the speed of the lift is any guide.",
+      "promptZh": "如果可以根據升降機的速度判斷，我們上班會遲到。",
+      "starter": "If",
+      "answer": "If the speed of the lift is anything to go by, we will be late for work.",
+      "answerZh": "從升降機的速度來看，我們上班會遲到。",
+      "highlight": "If the speed of the lift is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q26",
+      "number": 26,
+      "prompt": "On the evidence of the first two lessons, I will enjoy this course.",
+      "promptZh": "根據頭兩堂課的經驗，我會喜歡這個課程。",
+      "starter": "If",
+      "answer": "If the first two lessons are anything to go by, I will enjoy this course.",
+      "answerZh": "從頭兩堂課來看，我會喜歡這個課程。",
+      "highlight": "If the first two lessons are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss353-q27",
+      "number": 27,
+      "prompt": "If today's rehearsal is any indication, the hall may be too small.",
+      "promptZh": "如果今天的綵排有參考價值，禮堂可能太小。",
+      "starter": "If",
+      "answer": "If today's rehearsal is anything to go by, the hall may be too small.",
+      "answerZh": "從今天的綵排來看，禮堂可能太小。",
+      "highlight": "If today's rehearsal is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q28",
+      "number": 28,
+      "prompt": "A second show may be needed. That is what the ticket sales suggest.",
+      "promptZh": "可能需要加開一場。門票銷情正好反映了這一點。",
+      "starter": "If",
+      "answer": "If the ticket sales are anything to go by, a second show may be needed.",
+      "answerZh": "從門票銷情來看，可能需要加開一場。",
+      "highlight": "If the ticket sales are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q29",
+      "number": 29,
+      "prompt": "Anna did not like the soup, judging by the look on her face.",
+      "promptZh": "安娜似乎不喜歡那碗湯，從她臉上的表情便看得出來。",
+      "starter": "If",
+      "answer": "If the look on her face is anything to go by, Anna did not like the soup.",
+      "answerZh": "從安娜臉上的表情來看，她不喜歡那碗湯。",
+      "highlight": "If the look on her face is anything to go by",
+      "acceptedAnswers": [
+        "If the look on Anna's face is anything to go by, she did not like the soup."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q30",
+      "number": 30,
+      "prompt": "If we judge by the lights in the windows, someone is still at work.",
+      "promptZh": "如果我們根據窗裏透出的燈光判斷，仍然有人在工作。",
+      "starter": "If",
+      "answer": "If the lights in the windows are anything to go by, someone is still at work.",
+      "answerZh": "從窗裏透出的燈光來看，仍然有人在工作。",
+      "highlight": "If the lights in the windows are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q31",
+      "number": 31,
+      "prompt": "The news from the island suggests that the storm has passed.",
+      "promptZh": "島上傳來的消息顯示，風暴似乎已經過去。",
+      "starter": "If",
+      "answer": "If the news from the island is anything to go by, the storm has passed.",
+      "answerZh": "從島上傳來的消息來看，風暴已經過去。",
+      "highlight": "If the news from the island is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q32",
+      "number": 32,
+      "prompt": "The coach thinks that both runners can qualify if their times are any guide.",
+      "promptZh": "教練認為，如果兩名跑手的比賽成績有參考價值，兩人都能取得參賽資格。",
+      "starter": "The",
+      "answer": "The coach thinks that if their times are anything to go by, both runners can qualify.",
+      "answerZh": "教練認為，從兩名跑手的比賽成績來看，兩人都能取得參賽資格。",
+      "highlight": "if their times are anything to go by",
+      "acceptedAnswers": [
+        "The coach thinks that if both runners' times are anything to go by, they can both qualify."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q33",
+      "number": 33,
+      "prompt": "The visitors plan to stay for a month if the amount of luggage is any guide.",
+      "promptZh": "如果可以根據行李的多寡判斷，訪客打算逗留一個月。",
+      "starter": "If",
+      "answer": "If the amount of luggage is anything to go by, the visitors plan to stay for a month.",
+      "answerZh": "從行李的多寡來看，訪客打算逗留一個月。",
+      "highlight": "If the amount of luggage is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q34",
+      "number": 34,
+      "prompt": "What suggests that the talk was a success? The questions from the audience.",
+      "promptZh": "甚麼跡象顯示講座很成功？聽眾提出的問題。",
+      "starter": "If",
+      "answer": "If the questions from the audience are anything to go by, the talk was a success.",
+      "answerZh": "從聽眾提出的問題來看，講座很成功。",
+      "highlight": "If the questions from the audience are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q35",
+      "number": 35,
+      "prompt": "On the evidence of the first week of sales, the new branch should do well.",
+      "promptZh": "根據首星期的銷情，新分店的生意應該會不錯。",
+      "starter": "If",
+      "answer": "If the first week of sales is anything to go by, the new branch should do well.",
+      "answerZh": "從首星期的銷情來看，新分店的生意應該會不錯。",
+      "highlight": "If the first week of sales is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q36",
+      "number": 36,
+      "prompt": "The new design is not popular. At least, that is what the comments on the website suggest.",
+      "promptZh": "新設計不受歡迎。至少從網站上的留言來看，似乎是這樣。",
+      "starter": "If",
+      "answer": "If the comments on the website are anything to go by, the new design is not popular.",
+      "answerZh": "從網站上的留言來看，新設計不受歡迎。",
+      "highlight": "If the comments on the website are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q37",
+      "number": 37,
+      "prompt": "The play was well received if the applause at the end is any indication.",
+      "promptZh": "如果結尾時的掌聲能反映觀眾的反應，這齣話劇深受歡迎。",
+      "starter": "If",
+      "answer": "If the applause at the end is anything to go by, the play was well received.",
+      "answerZh": "從結尾時的掌聲來看，這齣話劇深受觀眾歡迎。",
+      "highlight": "If the applause at the end is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q38",
+      "number": 38,
+      "prompt": "Judging by the prices in the window, we cannot afford to shop here.",
+      "promptZh": "從櫥窗裏的標價來看，這間店的東西我們買不起。",
+      "starter": "If",
+      "answer": "If the prices in the window are anything to go by, we cannot afford to shop here.",
+      "answerZh": "從櫥窗裏的標價來看，這間店的東西我們買不起。",
+      "highlight": "If the prices in the window are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q39",
+      "number": 39,
+      "prompt": "The chef says that judging by the smell, the bread is nearly ready.",
+      "promptZh": "廚師說，從香味來看，麵包快焗好了。",
+      "starter": "The",
+      "answer": "The chef says that if the smell is anything to go by, the bread is nearly ready.",
+      "answerZh": "廚師說，從香味來看，麵包快焗好了。",
+      "highlight": "if the smell is anything to go by, the bread is nearly ready",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss353-q40",
+      "number": 40,
+      "prompt": "If we judge by the footprints in the sand, several people have been here today.",
+      "promptZh": "如果我們根據沙上的腳印判斷，今天已有幾個人來過這裏。",
+      "starter": "If",
+      "answer": "If the footprints in the sand are anything to go by, several people have been here today.",
+      "answerZh": "從沙上的腳印來看，今天已有幾個人來過這裏。",
+      "highlight": "If the footprints in the sand are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss353-q41",
+      "number": 41,
+      "prompt": "The repairs will take at least a month if the time taken last year is any guide.",
+      "promptZh": "如果去年所需的時間有參考價值，維修工程最少要一個月。",
+      "starter": "If",
+      "answer": "If the time taken last year is anything to go by, the repairs will take at least a month.",
+      "answerZh": "從去年所需的時間來看，維修工程最少要一個月。",
+      "highlight": "If the time taken last year is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss353-q42",
+      "number": 42,
+      "prompt": "The letters we received suggest that most residents would prefer a smaller car park.",
+      "promptZh": "我們收到的信件顯示，大部分居民似乎會較喜歡規模小一點的停車場。",
+      "starter": "If",
+      "answer": "If the letters we received are anything to go by, most residents would prefer a smaller car park.",
+      "answerZh": "從我們收到的信件來看，大部分居民會較喜歡規模小一點的停車場。",
+      "highlight": "If the letters we received are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss353-q43",
+      "number": 43,
+      "prompt": "The judges have a long evening ahead of them. That is what the number of entries suggests.",
+      "promptZh": "評判今晚要忙上好一段時間。參賽作品的數目正好說明這一點。",
+      "starter": "If",
+      "answer": "If the number of entries is anything to go by, the judges have a long evening ahead of them.",
+      "answerZh": "從參賽作品的數目來看，評判今晚要忙上好一段時間。",
+      "highlight": "If the number of entries is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss353-q44",
+      "number": 44,
+      "prompt": "On the evidence of the photos taken this morning, the bridge has been badly damaged.",
+      "promptZh": "根據今早拍攝的相片，這座橋已嚴重受損。",
+      "starter": "If",
+      "answer": "If the photos taken this morning are anything to go by, the bridge has been badly damaged.",
+      "answerZh": "從今早拍攝的相片來看，這座橋已嚴重受損。",
+      "highlight": "If the photos taken this morning are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss353-q45",
+      "number": 45,
+      "prompt": "What suggests we may miss the start of the show? The queue at the ticket office.",
+      "promptZh": "甚麼跡象顯示我們可能會錯過表演的開場？售票處的人龍。",
+      "starter": "If",
+      "answer": "If the queue at the ticket office is anything to go by, we may miss the start of the show.",
+      "answerZh": "從售票處的人龍來看，我們可能會錯過表演的開場。",
+      "highlight": "If the queue at the ticket office is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss353-q46",
+      "number": 46,
+      "prompt": "The owner says that both rooms will be in demand if the bookings for June are any indication.",
+      "promptZh": "店主說，如果六月份的訂房情況有參考價值，兩間房都會很搶手。",
+      "starter": "The",
+      "answer": "The owner says that if the bookings for June are anything to go by, both rooms will be in demand.",
+      "answerZh": "店主說，從六月份的訂房情況來看，兩間房都會很搶手。",
+      "highlight": "if the bookings for June are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss353-q47",
+      "number": 47,
+      "prompt": "If we judge by the speed at which the ice is melting, we need more ice for the cool box.",
+      "promptZh": "如果我們根據冰塊融化的速度判斷，便需要在保冷箱裏多放些冰塊。",
+      "starter": "If",
+      "answer": "If the speed at which the ice is melting is anything to go by, we need more ice for the cool box.",
+      "answerZh": "從冰塊融化的速度來看，我們需要在保冷箱裏多放些冰塊。",
+      "highlight": "If the speed at which the ice is melting is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss353-q48",
+      "number": 48,
+      "prompt": "Judging by the smiles on the children's faces, the new playground is a great success.",
+      "promptZh": "從孩子們臉上的笑容來看，新遊樂場很受歡迎。",
+      "starter": "If",
+      "answer": "If the smiles on the children's faces are anything to go by, the new playground is a great success.",
+      "answerZh": "從孩子們臉上的笑容來看，新遊樂場很受歡迎。",
+      "highlight": "If the smiles on the children's faces are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss353-q49",
+      "number": 49,
+      "prompt": "The teacher will have a hard choice if the quality of the first three essays is any indication.",
+      "promptZh": "如果頭三篇作文的質素有參考價值，老師會很難取捨。",
+      "starter": "If",
+      "answer": "If the quality of the first three essays is anything to go by, the teacher will have a hard choice.",
+      "answerZh": "從頭三篇作文的質素來看，老師會很難取捨。",
+      "highlight": "If the quality of the first three essays is anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss353-q50",
+      "number": 50,
+      "prompt": "The centre may need another evening class. That is what the calls we have had since Monday suggest.",
+      "promptZh": "中心可能需要加開一班晚間課程。我們自星期一起接到的電話正好反映了這一點。",
+      "starter": "If",
+      "answer": "If the calls we have had since Monday are anything to go by, the centre may need another evening class.",
+      "answerZh": "從我們自星期一起接到的電話來看，中心可能需要加開一班晚間課程。",
+      "highlight": "If the calls we have had since Monday are anything to go by",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    }
+  ],
+  "formula": "If + singular noun phrase + is anything to go by, + main clause",
+  "example": "If last year's results are anything to go by, demand will remain strong.",
+  "exampleZh": "如果去年的結果有參考價值，需求將繼續殷切。",
+  "source": {
+    "pageCount": 16,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "answerPages": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "file": "ss353.pdf",
+    "briefPage": 8,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "80cb6cabbedf4c587e94b18bb795ac68dc82c1fcaf60152ca543a4cf1b25d49c",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss353.f964c3103e4c5b9eed1ed04ee2669a28.bin",
+    "bytes": 3784320,
+    "sha256": "f964c3103e4c5b9eed1ed04ee2669a28e8ef427a6fbc1e5f2815be85bd3dbfd3",
+    "ranges": {
+      "ss353-example-01": [
+        0,
+        40704,
+        "c17183cc5f67251b5595827eabf6d7425d9980be009832aaaad5f6b4e6dfe185"
+      ],
+      "ss353-example-02": [
+        40704,
+        31104,
+        "111e0c4469354da6bc1ae5f226f850fc8c370580cf1e619ff96f20ec6eae9bee"
+      ],
+      "ss353-q01:prompt": [
+        71808,
+        24000,
+        "3d0fa897389ea0a4fc18353e2c5b4690d363b651cf1f19d50c06447598e716a2"
+      ],
+      "ss353-q01:answer": [
+        95808,
+        28800,
+        "1c5ffb1d90bf58ac1332f0216c11f0f2b79ed6c66661d78f22ab3351f73df575"
+      ],
+      "ss353-q02:prompt": [
+        124608,
+        23616,
+        "d9fb7b478e4fcf1702a070ada1dad627b0754731bbdc225ebbb3d92fe7aee0af"
+      ],
+      "ss353-q02:answer": [
+        148224,
+        28800,
+        "204224b12319d75f911612f16804422adae322000f3d109a4a6ec7d047162e14"
+      ],
+      "ss353-q03:prompt": [
+        177024,
+        30720,
+        "7b53fae65bf1373b5db746e7faa1a02537e271062f238872055038a28f303c9d"
+      ],
+      "ss353-q03:answer": [
+        207744,
+        30720,
+        "621a3b6dd06e48878482c4e2291148067673442330f293a31e910c26e6fad5dc"
+      ],
+      "ss353-q04:prompt": [
+        238464,
+        25920,
+        "b82eb375d73049338373f5f241b1cfdedc25dc2beec5096f6341e7fdd30bc44d"
+      ],
+      "ss353-q04:answer": [
+        264384,
+        33600,
+        "00c57d54f0933b4c43f3c9c577857b813aa68f69c1398e3f14a11bea612a850a"
+      ],
+      "ss353-q05:prompt": [
+        297984,
+        26688,
+        "61b3eb4b029d0f8230c974873ed2a5355fc5f00a1237079b12b14ee6f1cf9b7a"
+      ],
+      "ss353-q05:answer": [
+        324672,
+        30336,
+        "bc079c1f09a45e9be2a2e6057673ec24983d514f35ad7b8a316e46105a19ba93"
+      ],
+      "ss353-q06:prompt": [
+        355008,
+        27840,
+        "dadc259b95d62f458a86a8eb1ebcd4715f29797f8474ffe83a738999a5bea2fd"
+      ],
+      "ss353-q06:answer": [
+        382848,
+        33408,
+        "b9a9c495d87e854f4dea3dfcf403680b93a472b9923d43874041bff78e674df2"
+      ],
+      "ss353-q07:prompt": [
+        416256,
+        28224,
+        "1b4c501b9606c58530c935fa2e02fc4251ba7b642ade7ccc7cf70af4f82a7e73"
+      ],
+      "ss353-q07:answer": [
+        444480,
+        32832,
+        "4bd24883789a499da698c70220c3bffea1388f2fe80510dc2c4420fd7840067b"
+      ],
+      "ss353-q08:prompt": [
+        477312,
+        25344,
+        "21fbae7eedbbddc5168c7a8a291f330335c9fa9e1b032e96cf5e293b9f59186d"
+      ],
+      "ss353-q08:answer": [
+        502656,
+        30144,
+        "b9116dbd5a8456de0f99664e52b3ec1e2d9ae40eb6955f2b7f38c03f4ae3c02e"
+      ],
+      "ss353-q09:prompt": [
+        532800,
+        31296,
+        "ccdfb6251598184ab6cd7860d3c3f86ba24b563053e3620ecc6def2879d7bcdd"
+      ],
+      "ss353-q09:answer": [
+        564096,
+        33600,
+        "308124a884eb5d5f469b9befddc1868d0aa0c9000033de8121ae108864070ae9"
+      ],
+      "ss353-q10:prompt": [
+        597696,
+        26304,
+        "0bae2124774522bda3e33c25ed643c6cda67ae0862cdb6c3e6270166320d2806"
+      ],
+      "ss353-q10:answer": [
+        624000,
+        33792,
+        "7361d8756c66bd99c1ea02fe005fdb2373581c9d95beaf5875b16647a3660f59"
+      ],
+      "ss353-q11:prompt": [
+        657792,
+        29184,
+        "1116e78183e2aa5b8fcdd165368062fed47cf574af8cc5eb5b8527ca7a553043"
+      ],
+      "ss353-q11:answer": [
+        686976,
+        31488,
+        "3f38c864965c1e93f7a4624f968ceea8afe85d46cb154dd35566938961b0fe1d"
+      ],
+      "ss353-q12:prompt": [
+        718464,
+        31104,
+        "9f2ea32f27e8dd4d4588b559a7cfe90a9e24477d45083c4e01a886b2052537b1"
+      ],
+      "ss353-q12:answer": [
+        749568,
+        37248,
+        "2070c3d22569895648e0c9b73d08caf893e0cb8cfe3b62b492854dcfae3eeabf"
+      ],
+      "ss353-q13:prompt": [
+        786816,
+        28224,
+        "100b00a184820ed322af59ab296ca24f10d69195dea3ae8da17a761191fe39cc"
+      ],
+      "ss353-q13:answer": [
+        815040,
+        32256,
+        "c6124040748c65e7943ca75b68595281e7b0497e8944f77b183090bc8974ad6a"
+      ],
+      "ss353-q14:prompt": [
+        847296,
+        32448,
+        "5f0e3e8a0a21df5549f2a77f51e31296a95693541731bf0003465abd9a245f66"
+      ],
+      "ss353-q14:answer": [
+        879744,
+        37248,
+        "5683636f77e1886a1c3bbe2a8094d08f1eb008f92f705133b281074c331ab91f"
+      ],
+      "ss353-q15:prompt": [
+        916992,
+        31104,
+        "1b40eff1a7ad46260a4eb6974734b4ed0074f1767ca5cae9cdf3a7c2d84ba076"
+      ],
+      "ss353-q15:answer": [
+        948096,
+        36096,
+        "a6e81e346005dcb49419410c037fb15683cea8b5ad4ec360fba8f4f72ddb97f0"
+      ],
+      "ss353-q16:prompt": [
+        984192,
+        35136,
+        "57fe866a2675cdaa67ebdd5bd490386865a3ee1d7d36f9290b4a029bbcbdd94d"
+      ],
+      "ss353-q16:answer": [
+        1019328,
+        36672,
+        "708e87db2607a4d133c19be17ed91b56adb4094f3504d4b48a4b776d0207f396"
+      ],
+      "ss353-q17:prompt": [
+        1056000,
+        32064,
+        "75260e8a4034e42ff47b24ffa4caedb5dde4cf1ab01f51a1088617beb633bba1"
+      ],
+      "ss353-q17:answer": [
+        1088064,
+        39552,
+        "9e7f0baaf5e4dadba993ac6783a085c6a4d0c827f12c53db7ded254a10100d9f"
+      ],
+      "ss353-q18:prompt": [
+        1127616,
+        31872,
+        "d80b386b4ac5a9ba98f615606b38405c048afd89031c6fd67b75d21100a2e53b"
+      ],
+      "ss353-q18:answer": [
+        1159488,
+        42816,
+        "090902c5db4ee1851540d6223a790b36c4795fb0c11cecb394223e52fa991590"
+      ],
+      "ss353-q19:prompt": [
+        1202304,
+        32832,
+        "6c8896735c5f250c26e1e98eb582b7dead4e8eca2d4c163996cefd903dccebe1"
+      ],
+      "ss353-q19:answer": [
+        1235136,
+        37056,
+        "2bec4e919a0ec65a8d7e5fabe6e4491985dc00c8866c3cd2ee560a7722c84203"
+      ],
+      "ss353-q20:prompt": [
+        1272192,
+        26880,
+        "0acf5052e2a30b343a0400014f1925e0b5162077dcbcf83e45be4adf4f36d120"
+      ],
+      "ss353-q20:answer": [
+        1299072,
+        32832,
+        "35f1588306eab0e7bdce8dcf88ec168fa14abf1377d8fcfd17ffabffa4ad4bcd"
+      ],
+      "ss353-q21:prompt": [
+        1331904,
+        33408,
+        "b7e5da524ff282960575a20f9172e9ecb3c34ea68f5f968a9033fb5bd71e4b45"
+      ],
+      "ss353-q21:answer": [
+        1365312,
+        41280,
+        "92a65028f7998badec547346384af2b3e8c97574732d4f91b8b523721fe886a7"
+      ],
+      "ss353-q22:prompt": [
+        1406592,
+        34752,
+        "4e62abd7ae0d8781f71f10e7e179c03d8d79c9ad3cd3ed9378d983adaab83f6f"
+      ],
+      "ss353-q22:answer": [
+        1441344,
+        38976,
+        "e2be1155f47de0444293f1fdb381ea8f8f5b44c30e5334249cc13c760726bd09"
+      ],
+      "ss353-q23:prompt": [
+        1480320,
+        36096,
+        "b83b4e83c50f5eeccacb5c2acac47b8dedf1cbe7a1a765f0f0637ed88391030d"
+      ],
+      "ss353-q23:answer": [
+        1516416,
+        38784,
+        "68f748cb59a15f74c54ddef252d636438a08255f82cc956c7082b29c786457ec"
+      ],
+      "ss353-q24:prompt": [
+        1555200,
+        28224,
+        "aa5613e90100ca55c60ecaaa1b6e22336e6acdcdfc9ba86b838f634f8007fc5f"
+      ],
+      "ss353-q24:answer": [
+        1583424,
+        36096,
+        "ddacf7f8030623095737c2d91fb68265d7ddfd1c3047ce4ffd2313ea7af902c1"
+      ],
+      "ss353-q25:prompt": [
+        1619520,
+        32064,
+        "ef3ecb25701fb754477c35388f6772d29b04d250c1eb49d776c21d90499ca778"
+      ],
+      "ss353-q25:answer": [
+        1651584,
+        36480,
+        "206e85c70d6ffca64e86ae5d25f5062f83a0b339a535e6ff57fe6eda72a62b37"
+      ],
+      "ss353-q26:prompt": [
+        1688064,
+        35520,
+        "75a67444406b24179c13a68881aafcf7ed2a6b16a3de2626d2031636d961ffb3"
+      ],
+      "ss353-q26:answer": [
+        1723584,
+        38592,
+        "ace5e9ad398b94ad5393b93b195e51dc1471ce8c7877b067c43ebbd2356289d5"
+      ],
+      "ss353-q27:prompt": [
+        1762176,
+        36480,
+        "0cf6736ea82ad3587d1925a960f659a12090cf1a481bcef57b13238c453f99de"
+      ],
+      "ss353-q27:answer": [
+        1798656,
+        37824,
+        "a7d992ef0a07371ef175a73e3c2d0199cbb67e3cfabb934918572a27258709b9"
+      ],
+      "ss353-q28:prompt": [
+        1836480,
+        37056,
+        "8f7e084ddc85e85438b34d387c6614fb64f1d31b712fb4688f07d6c87041f32c"
+      ],
+      "ss353-q28:answer": [
+        1873536,
+        38976,
+        "388ec8bd8f8b0a57bcfd68790b6e0622c060f22e08f54227640d95aab2de65f3"
+      ],
+      "ss353-q29:prompt": [
+        1912512,
+        32832,
+        "61c4b4026e681097012d986090438d1ca1d8a8f1beb636ae62c61455e773558d"
+      ],
+      "ss353-q29:answer": [
+        1945344,
+        38976,
+        "b2ab851fbce124e8b4637ecb03bf86d9d14e420d4d002bf427d6e491e2e1d9e1"
+      ],
+      "ss353-q30:prompt": [
+        1984320,
+        34368,
+        "d951b8afb2064a656b1d1fb8349e613a0e456d4615c9cb9c517e7fd870c3215a"
+      ],
+      "ss353-q30:answer": [
+        2018688,
+        38208,
+        "a0b851b6ae0e71f2e635b01f2438e554ba89cfb38bbebac4d9b6a6cc1a1b5396"
+      ],
+      "ss353-q31:prompt": [
+        2056896,
+        31680,
+        "66ca59ea40b9880670d7e462a95a8113d76ed449db0df4d254b41d90e86ccb98"
+      ],
+      "ss353-q31:answer": [
+        2088576,
+        37056,
+        "4cedde90dcb4f0d24d3edc2fc55acdbfd722712e5b94d917839a41fda40626f4"
+      ],
+      "ss353-q32:prompt": [
+        2125632,
+        38016,
+        "da0c66963cf0f9e06804cb11228ea07b9a0c21272e1d8f17584f199e55dff559"
+      ],
+      "ss353-q32:answer": [
+        2163648,
+        44736,
+        "56cbf247e71ac4fef7ba343fef79ca0beb2f7a7463e89a6218eb31da325753ff"
+      ],
+      "ss353-q33:prompt": [
+        2208384,
+        38016,
+        "58683874007521931a53b5f0cd00d71beb931df05bf7005db82e8c8a3c3a4bd1"
+      ],
+      "ss353-q33:answer": [
+        2246400,
+        43584,
+        "1fba320928bc4711dd109b9004fbd2e50a22f23abf79f80206ddedab0b6e2b3a"
+      ],
+      "ss353-q34:prompt": [
+        2289984,
+        38976,
+        "80c6314ca47d2d22b7d7322b200d074ec7837c353a82cb63a49b7aa6abfc178a"
+      ],
+      "ss353-q34:answer": [
+        2328960,
+        41856,
+        "495d2b3d0295373fb032d3e222a8d067f0f9b0fd7a7413efc520b35e96fa47e0"
+      ],
+      "ss353-q35:prompt": [
+        2370816,
+        37056,
+        "53a350790bfce3bce2f528f2b3e10b380b61193f669bbd04d77cd364a68fc077"
+      ],
+      "ss353-q35:answer": [
+        2407872,
+        39360,
+        "b0916cdfb9464d8fb2f841863e34154b758869226ed3f39e2d7154b0aa629eae"
+      ],
+      "ss353-q36:prompt": [
+        2447232,
+        46656,
+        "659bc4b8b81ae628bb1a289ec3903c136f3de2fa14d63b19e7238cd056a5b5eb"
+      ],
+      "ss353-q36:answer": [
+        2493888,
+        43968,
+        "9da02d4a0aa86c9cad5196603fcb553b9c3df52020e3376fb705abb94a588a23"
+      ],
+      "ss353-q37:prompt": [
+        2537856,
+        36480,
+        "d7e221383911a76ccde8cb58f4a165204d3f2fd69a7077ffbd174d394e5043ae"
+      ],
+      "ss353-q37:answer": [
+        2574336,
+        39744,
+        "5a8b3c6bd4415e7dabb2f4fbd409bc5597c7dfec492c51a3a71d7d9519c6651e"
+      ],
+      "ss353-q38:prompt": [
+        2614080,
+        35712,
+        "3c34f6aeeb492068951440b1c12c4a7f1b0d57b8ec244741c4d6b978c6b28ab7"
+      ],
+      "ss353-q38:answer": [
+        2649792,
+        42048,
+        "0570fae027c6fde9d666185ae333ff073574c597485f5ae0ce2c150cc0be8fd2"
+      ],
+      "ss353-q39:prompt": [
+        2691840,
+        33792,
+        "89f2fcb09ce09e8a64eaf3c9cb274a778b11aa7b8c4995fb349744cfeb871d48"
+      ],
+      "ss353-q39:answer": [
+        2725632,
+        40512,
+        "ada401486087237ab46e9f200ba61c9768a11142a52dbbffb331127ce92de97e"
+      ],
+      "ss353-q40:prompt": [
+        2766144,
+        40704,
+        "391edd978805bf303f878b019abb5151894bd4a00030b47b33aab1aaeb8a05ee"
+      ],
+      "ss353-q40:answer": [
+        2806848,
+        43392,
+        "5c7c3e60d78bef6856457818ca2fbdda8c8b203d6b986238769fa18ca8a0ce00"
+      ],
+      "ss353-q41:prompt": [
+        2850240,
+        38976,
+        "a0b8e67e4059c4b91fb9d3c9bcde8605b4acd13494d5144216dd5ddb5a5e7cb9"
+      ],
+      "ss353-q41:answer": [
+        2889216,
+        44928,
+        "ab803902e686491ad5d2ad346d067821b8b8e29f5c3a5ca16f30ec6600f00801"
+      ],
+      "ss353-q42:prompt": [
+        2934144,
+        43200,
+        "2dc2b28297b8311b827a5da23322eca02ebaec54d7be0432e3081b707cfa09c4"
+      ],
+      "ss353-q42:answer": [
+        2977344,
+        50688,
+        "5a0cdf47616d3eb6b2b513f84ab3198f1decc14b57c5554ccb6116380eb3fd2a"
+      ],
+      "ss353-q43:prompt": [
+        3028032,
+        45888,
+        "9a47be3c973c182a3d68cecbcebea451100ea39c917e35b60f108894eed6c7d7"
+      ],
+      "ss353-q43:answer": [
+        3073920,
+        45888,
+        "21625fea88f66c5bd5579f0063b85de485e8950841c31f3ec9526ff7028dd188"
+      ],
+      "ss353-q44:prompt": [
+        3119808,
+        44928,
+        "a6eb49958ad487b609fe8209d60c5664bb0a044c9571abc506ee22e02c064b8c"
+      ],
+      "ss353-q44:answer": [
+        3164736,
+        48192,
+        "11a78160b3c6d11550d7e4392649a223defcc77edaff423234e9fe783e53266b"
+      ],
+      "ss353-q45:prompt": [
+        3212928,
+        38976,
+        "45a69d0bb54bfb111a8d3fce4d0b29ff56856630b2cc3d0eb95fbb57526a7024"
+      ],
+      "ss353-q45:answer": [
+        3251904,
+        44160,
+        "c0618615bf43f6aa58ff740e8e454a636a1a6f2762edfac309d9a86b1d659a71"
+      ],
+      "ss353-q46:prompt": [
+        3296064,
+        47808,
+        "b388249a9f6ddffa7e6ec227804d94080a8a433b671dc2890e63fb070793f92c"
+      ],
+      "ss353-q46:answer": [
+        3343872,
+        49152,
+        "9c53a09a884f2a70493eb5bfb1c4bf0247c6f538c6fe37dab4f35c950df56022"
+      ],
+      "ss353-q47:prompt": [
+        3393024,
+        47040,
+        "1ed8f19e5dd604908300a924a9ac840788250389edab719518d3ffeb16fcf3f9"
+      ],
+      "ss353-q47:answer": [
+        3440064,
+        50880,
+        "08e2d9ee5cef7183d8e8867bf40557d5d788c70c38518d95c97a7081d2827c36"
+      ],
+      "ss353-q48:prompt": [
+        3490944,
+        45120,
+        "cb12f468770c6f90480969195555741e2d7b4a4b997ac332d9038f0955148c05"
+      ],
+      "ss353-q48:answer": [
+        3536064,
+        51072,
+        "2eb74b8cafae77a88a60bbbd64bd4a1e622dda9ea72a3c5669dc5434520736a8"
+      ],
+      "ss353-q49:prompt": [
+        3587136,
+        46656,
+        "3372f0eacdb83990000c75e5ebdd6e746fbb648c14001c4b34b1adb33d0d8a31"
+      ],
+      "ss353-q49:answer": [
+        3633792,
+        48960,
+        "878b8bfd9b180eaa1dbfdb12673228bef5ca74518a63c96ffa1baf12e4c8ea34"
+      ],
+      "ss353-q50:prompt": [
+        3682752,
+        49344,
+        "ec5eaf22064e0816c1a8df1d011e4d6ed78b546934a03ca87d748d7fe2dce575"
+      ],
+      "ss353-q50:answer": [
+        3732096,
+        52224,
+        "a4072b4a9b9d7573a869a58b199af1ea8e6ce63c682e7fe0b43bc38b65f87e32"
+      ]
+    }
+  }
+}

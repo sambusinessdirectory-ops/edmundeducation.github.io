@@ -1,0 +1,1738 @@
+{
+  "id": "ss385",
+  "order": 385,
+  "slug": "no-more-a-than-y-is-b",
+  "title": "「X is no more A than Y is B」用類比否定一個說法",
+  "titleZh": "「X is no more A than Y is B」用類比否定一個說法",
+  "titleEn": "Using “X is no more A than Y is B” to reject a claim by analogy",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss385-formula-01",
+      "formula": "X + be + no more + A + than + Y + be + B",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss385-example-01",
+      "en": "This delay is no more a solution than silence is an answer.",
+      "zh": "正如沉默算不上答案，拖延也算不上解決方法。",
+      "highlight": "This delay is no more a solution than silence is an answer."
+    },
+    {
+      "id": "ss385-example-02",
+      "en": "Owning a piano is no more proof of talent than owning a camera is proof of skill.",
+      "zh": "正如擁有相機並不能證明有技術，擁有鋼琴也不能證明有天分。",
+      "highlight": "Owning a piano is no more proof of talent than owning a camera is proof of skill."
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss385-benefit-01",
+      "zh": "你可以借一個大家都明白的例子，指出另一個說法哪裏說不通。第二個例句讓人想到，買了相機未必懂得攝影，同樣道理，有鋼琴也未必有天分。",
+      "en": "Use a familiar case to show where another claim goes wrong. The second example draws on the fact that a camera alone proves little about skill. The same reasoning applies to a piano and talent.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss385-benefit-02",
+      "zh": "兩個說法若有相似的錯處，把它們放進同一句，讀者就容易看出共同點。例如把「擁有工具」和「具備本領」混為一談，便可以用兩種不同工具說明這個錯誤。",
+      "en": "Bring two claims with the same fault together so readers can spot the connection. For instance, you can use two different tools to show the mistake of treating ownership as evidence of ability.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss385-benefit-03",
+      "zh": "辯論時，可以先提出你要反駁的說法，再用 than 帶出大家熟悉的例子。這樣聽眾一開始便知道你反對甚麼，接着可以從例子看出理由。",
+      "en": "In a debate, put the claim you are challenging first and introduce the familiar example with “than”. Listeners hear what you disagree with first. The example then helps them see why.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss385-rule-01",
+      "zh": "先找出要否定的兩個說法。例句中的第一個是「This delay is a solution」，第二個是「Silence is an answer」。只在第一個 be 後面加 no more，再用 than 連接第二個說法。",
+      "en": "Identify the two claims being rejected. In the example they are “This delay is a solution” and “Silence is an answer”. Add “no more” after the first “be” only and link the second claim with “than”.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss385-rule-02",
+      "zh": "本課的第二個說法明顯不成立，藉此否定第一個說法。雖然中文可以說兩次「不是」，英文在 than 後面仍用肯定形式，不再加 not。",
+      "en": "Here the second claim is plainly false and helps to reject the first. Both claims are denied in meaning. Keep the clause after “than” in the affirmative form without another “not”.",
+      "examples": [
+        "A label is no more a product than a title is a book."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss385-rule-03",
+      "zh": "兩邊的 be 動詞各自跟主語和時間配合。動詞的 -ing 形式作主語時，通常把整個活動視為一件事，配單數動詞。可數名詞單數前的 a 或 an 也要保留。",
+      "en": "Match each form of “be” to its own subject and time. An activity expressed by an -ing phrase usually takes a singular verb. Keep “a” or “an” before a singular countable noun where needed.",
+      "examples": [
+        "Two wheels are no more a bicycle than a roof is a house."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss385-rule-04",
+      "zh": "若原句用「Just as」先提出例子，先看哪一部分是要反駁的重點。改寫時把重點放在句首，例子移到 than 後面。",
+      "en": "When “Just as” introduces the familiar example first, look for the main claim the speaker rejects. Put that claim first and move the example after “than”.",
+      "examples": [
+        "Just as a map is no country, a plan is no building.",
+        "A plan is no more a building than a map is a country."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss385-rule-05",
+      "zh": "留意相似的句式。「This room is no more expensive than that one.」只是比較價錢，兩個房間可能都很昂貴。本課用兩個完整說法作類比，不能單憑 no more 就認定兩個說法都錯。",
+      "en": "Compare “This room is no more expensive than that one.” Both rooms could be expensive. In this lesson two full claims form an analogy. Look at the whole comparison before deciding that both claims are being rejected.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss385-rule-06",
+      "zh": "有些原句用反問句，再用「You might as well say …」提出荒謬的比較。另一些用「If …, then …!」開玩笑，暗示兩個說法都不可能。本課把第一個說法放在前面，第二個接在 than 後面。",
+      "en": "A question followed by “You might as well say …” can dismiss an idea with an absurd comparison. A joking “If …, then …!” can also imply both claims are impossible. Put the first claim before “than” and the second after it.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss385-rule-07",
+      "zh": "這種反駁語氣強烈。兩個例子要有相似的關係，例如部分和整體、工具和使用者的本領。若第二個說法本身有爭議，聽者未必明白你想否定甚麼。",
+      "en": "This is a forceful objection. Choose a shared relationship, such as part and whole or a tool and its user's skill. A doubtful second example can leave listeners unsure what you are rejecting.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「X is no more A than Y is B」把兩個不成立的說法連成一句。保留兩邊的主語、描述和原意，按需要改變 be 的形式。",
+      "若原句以「Just as」開首或第二句以「In the same way」開首，把開首的例子移到 than 後面。其餘各題依照原來的次序。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Use “X is no more A than Y is B” to join the two rejected claims in one sentence. Keep both subjects, descriptions and meanings. Adjust each form of “be” as needed.",
+      "If the item starts with “Just as” or its second sentence begins with “In the same way”, move the opening example after “than”. Otherwise keep the original order.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss385-q01",
+      "number": 1,
+      "prompt": "A wheel is not a car. A wing is not a plane either.",
+      "promptZh": "一個車輪不是一輛汽車，一隻機翼也不是一架飛機。",
+      "starter": "A",
+      "answer": "A wheel is no more a car than a wing is a plane.",
+      "answerZh": "正如一隻機翼不是一架飛機，一個車輪也不是一輛汽車。",
+      "highlight": "A wheel is no more a car than a wing is a plane.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q02",
+      "number": 2,
+      "prompt": "Just as a brick is not a house, a page is not a book.",
+      "promptZh": "正如一塊磚不是一間屋，一頁紙也不是一本書。",
+      "starter": "A",
+      "answer": "A page is no more a book than a brick is a house.",
+      "answerZh": "正如一塊磚不是一間屋，一頁紙也不是一本書。",
+      "highlight": "A page is no more a book than a brick is a house.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q03",
+      "number": 3,
+      "prompt": "It is as wrong to call a seed a tree as to call an egg a bird.",
+      "promptZh": "把種子叫作樹，跟把蛋叫作鳥一樣錯。",
+      "starter": "A",
+      "answer": "A seed is no more a tree than an egg is a bird.",
+      "answerZh": "正如一隻蛋不是一隻鳥，一粒種子也不是一棵樹。",
+      "highlight": "A seed is no more a tree than an egg is a bird.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q04",
+      "number": 4,
+      "prompt": "This button is not a shirt. That handle is not a door either.",
+      "promptZh": "這顆鈕扣不是一件恤衫，那個門柄也不是一扇門。",
+      "starter": "This",
+      "answer": "This button is no more a shirt than that handle is a door.",
+      "answerZh": "正如那個門柄不是一扇門，這顆鈕扣也不是一件恤衫。",
+      "highlight": "This button is no more a shirt than that handle is a door.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q05",
+      "number": 5,
+      "prompt": "Saying a menu is a meal is as silly as saying a map is a journey.",
+      "promptZh": "說餐牌就是一頓飯，跟說地圖就是旅程一樣荒謬。",
+      "starter": "A",
+      "answer": "A menu is no more a meal than a map is a journey.",
+      "answerZh": "正如地圖不等於旅程，餐牌也不等於一頓飯。",
+      "highlight": "A menu is no more a meal than a map is a journey.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q06",
+      "number": 6,
+      "prompt": "Just as a note is not a song, a word is not a language.",
+      "promptZh": "正如一個音不是一首歌，一個字也不是一種語言。",
+      "starter": "A",
+      "answer": "A word is no more a language than a note is a song.",
+      "answerZh": "正如一個音不是一首歌，一個字也不是一種語言。",
+      "highlight": "A word is no more a language than a note is a song.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q07",
+      "number": 7,
+      "prompt": "Your ticket is not a show, and my boarding pass is not a flight.",
+      "promptZh": "你的門票不等於一場表演，我的登機證也不等於一次飛行。",
+      "starter": "Your",
+      "answer": "Your ticket is no more a show than my boarding pass is a flight.",
+      "answerZh": "正如我的登機證不等於一次飛行，你的門票也不等於一場表演。",
+      "highlight": "Your ticket is no more a show than my boarding pass is a flight.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q08",
+      "number": 8,
+      "prompt": "Calling a petal a flower is as wrong as calling a leaf a tree.",
+      "promptZh": "把花瓣叫作花，跟把樹葉叫作樹一樣錯。",
+      "starter": "A",
+      "answer": "A petal is no more a flower than a leaf is a tree.",
+      "answerZh": "正如一片葉不是一棵樹，一片花瓣也不是一朵花。",
+      "highlight": "A petal is no more a flower than a leaf is a tree.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q09",
+      "number": 9,
+      "prompt": "Just as a title is not a story, a name is not a person.",
+      "promptZh": "正如標題不等於故事，名字也不等於一個人。",
+      "starter": "A",
+      "answer": "A name is no more a person than a title is a story.",
+      "answerZh": "正如標題不等於故事，名字也不等於一個人。",
+      "highlight": "A name is no more a person than a title is a story.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q10",
+      "number": 10,
+      "prompt": "The roof is not the whole house. The lid is not the whole box either.",
+      "promptZh": "屋頂不等於整間屋，盒蓋也不等於整個盒子。",
+      "starter": "The",
+      "answer": "The roof is no more the whole house than the lid is the whole box.",
+      "answerZh": "正如盒蓋不等於整個盒子，屋頂也不等於整間屋。",
+      "highlight": "The roof is no more the whole house than the lid is the whole box.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q11",
+      "number": 11,
+      "prompt": "It is as absurd to call a portrait a person as to call a statue a man.",
+      "promptZh": "把肖像當作人，跟把雕像當作真人一樣荒謬。",
+      "starter": "A",
+      "answer": "A portrait is no more a person than a statue is a man.",
+      "answerZh": "正如雕像不是真人，肖像也不是真人。",
+      "highlight": "A portrait is no more a person than a statue is a man.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q12",
+      "number": 12,
+      "prompt": "To say a uniform is a soldier is as absurd as saying a crown is a king.",
+      "promptZh": "說制服就是士兵，跟說王冠就是國王一樣荒謬。",
+      "starter": "A",
+      "answer": "A uniform is no more a soldier than a crown is a king.",
+      "answerZh": "正如王冠不是國王，制服也不是士兵。",
+      "highlight": "A uniform is no more a soldier than a crown is a king.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q13",
+      "number": 13,
+      "prompt": "Just as two sleeves are not a coat, two tyres are not a bicycle.",
+      "promptZh": "正如兩隻衣袖不是一件外套，兩條輪胎也不是一輛單車。",
+      "starter": "Two",
+      "answer": "Two tyres are no more a bicycle than two sleeves are a coat.",
+      "answerZh": "正如兩隻衣袖不是一件外套，兩條輪胎也不是一輛單車。",
+      "highlight": "Two tyres are no more a bicycle than two sleeves are a coat.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss385-q14",
+      "number": 14,
+      "prompt": "A map is not a city and a timetable is not a train.",
+      "promptZh": "地圖不是城市，時間表也不是火車。",
+      "starter": "A",
+      "answer": "A map is no more a city than a timetable is a train.",
+      "answerZh": "正如時間表不是火車，地圖也不是城市。",
+      "highlight": "A map is no more a city than a timetable is a train.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q15",
+      "number": 15,
+      "prompt": "A score is not a performance. A script is not a play on stage either.",
+      "promptZh": "樂譜不等於演奏，劇本也不等於台上的戲劇演出。",
+      "starter": "A",
+      "answer": "A score is no more a performance than a script is a play on stage.",
+      "answerZh": "正如劇本不等於台上的戲劇演出，樂譜也不等於演奏。",
+      "highlight": "A score is no more a performance than a script is a play on stage.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q16",
+      "number": 16,
+      "prompt": "If a toy plane is a real plane, then a toy boat is a real boat!",
+      "promptZh": "如果玩具飛機也算真飛機，那玩具船就是真船了！",
+      "starter": "A",
+      "answer": "A toy plane is no more a real plane than a toy boat is a real boat.",
+      "answerZh": "正如玩具船不是真船，玩具飛機也不是真飛機。",
+      "highlight": "A toy plane is no more a real plane than a toy boat is a real boat.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q17",
+      "number": 17,
+      "prompt": "Is a shopping list a meal? You might as well say a recipe is a cake!",
+      "promptZh": "購物清單就是一頓飯嗎？那倒不如說食譜就是蛋糕！",
+      "starter": "A",
+      "answer": "A shopping list is no more a meal than a recipe is a cake.",
+      "answerZh": "正如食譜不是蛋糕，購物清單也不是一頓飯。",
+      "highlight": "A shopping list is no more a meal than a recipe is a cake.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q18",
+      "number": 18,
+      "prompt": "Just as that bed is no hotel, this desk is no office.",
+      "promptZh": "正如那張牀不是一間酒店，這張書桌也不是一間辦公室。",
+      "starter": "This",
+      "answer": "This desk is no more an office than that bed is a hotel.",
+      "answerZh": "正如那張牀不是一間酒店，這張書桌也不是一間辦公室。",
+      "highlight": "This desk is no more an office than that bed is a hotel.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q19",
+      "number": 19,
+      "prompt": "A runway is not an airport. In the same way, a platform is not a station.",
+      "promptZh": "跑道不是整個機場。同樣道理，月台也不是整個車站。",
+      "starter": "A",
+      "answer": "A platform is no more a station than a runway is an airport.",
+      "answerZh": "正如跑道不是整個機場，月台也不是整個車站。",
+      "highlight": "A platform is no more a station than a runway is an airport.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q20",
+      "number": 20,
+      "prompt": "These pages are not a library and those bricks are not a school.",
+      "promptZh": "這幾頁紙不是一間圖書館，那些磚塊也不是一所學校。",
+      "starter": "These",
+      "answer": "These pages are no more a library than those bricks are a school.",
+      "answerZh": "正如那些磚塊不是一所學校，這幾頁紙也不是一間圖書館。",
+      "highlight": "These pages are no more a library than those bricks are a school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q21",
+      "number": 21,
+      "prompt": "Just as reading a menu is not eating, watching tennis is not exercise.",
+      "promptZh": "正如看餐牌不等於吃飯，看網球比賽也不等於運動。",
+      "starter": "Watching",
+      "answer": "Watching tennis is no more exercise than reading a menu is eating.",
+      "answerZh": "正如看餐牌不等於吃飯，看網球比賽也不等於運動。",
+      "highlight": "Watching tennis is no more exercise than reading a menu is eating.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q22",
+      "number": 22,
+      "prompt": "Is a bill a payment? You might as well say a menu is a meal!",
+      "promptZh": "帳單就是付款嗎？那倒不如說餐牌就是一頓飯！",
+      "starter": "A",
+      "answer": "A bill is no more a payment than a menu is a meal.",
+      "answerZh": "正如餐牌不等於一頓飯，帳單也不等於付款。",
+      "highlight": "A bill is no more a payment than a menu is a meal.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q23",
+      "number": 23,
+      "prompt": "Owning a paintbrush is not proof of talent. Owning a cricket bat is not proof of skill either.",
+      "promptZh": "擁有畫筆不代表有天分，擁有板球棒也不代表有球技。",
+      "starter": "Owning",
+      "answer": "Owning a paintbrush is no more proof of talent than owning a cricket bat is proof of skill.",
+      "answerZh": "正如擁有板球棒不代表有球技，擁有畫筆也不代表有天分。",
+      "highlight": "Owning a paintbrush is no more proof of talent than owning a cricket bat is proof of skill.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q24",
+      "number": 24,
+      "prompt": "To say a wish is a plan is as wrong as saying a guess is a fact.",
+      "promptZh": "說願望就是計劃，跟說猜測就是事實一樣錯。",
+      "starter": "A",
+      "answer": "A wish is no more a plan than a guess is a fact.",
+      "answerZh": "正如猜測不是事實，願望也不是計劃。",
+      "highlight": "A wish is no more a plan than a guess is a fact.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q25",
+      "number": 25,
+      "prompt": "Their excuse was not a solution. Our silence was not an answer either.",
+      "promptZh": "他們當時的藉口算不上解決方法，我們的沉默也算不上回答。",
+      "starter": "Their",
+      "answer": "Their excuse was no more a solution than our silence was an answer.",
+      "answerZh": "正如我們當時保持沉默算不上回答，他們的藉口也算不上解決方法。",
+      "highlight": "Their excuse was no more a solution than our silence was an answer.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q26",
+      "number": 26,
+      "prompt": "If I am a pilot, then you are an astronaut!",
+      "promptZh": "如果我是機師，那你就是太空人了！",
+      "starter": "I",
+      "answer": "I am no more a pilot than you are an astronaut.",
+      "answerZh": "正如你不是太空人，我也不是機師。",
+      "highlight": "I am no more a pilot than you are an astronaut.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss385-q27",
+      "number": 27,
+      "prompt": "A shopping list is not a meal. In the same way, a lesson plan is not a lesson.",
+      "promptZh": "購物清單不等於一頓飯。同樣道理，教案也不等於一堂課。",
+      "starter": "A",
+      "answer": "A lesson plan is no more a lesson than a shopping list is a meal.",
+      "answerZh": "正如購物清單不等於一頓飯，教案也不等於一堂課。",
+      "highlight": "A lesson plan is no more a lesson than a shopping list is a meal.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q28",
+      "number": 28,
+      "prompt": "Just as a big box is no proof of value, a high price is no proof of quality.",
+      "promptZh": "正如大盒包裝不能證明物有所值，高價也不能證明品質優良。",
+      "starter": "A",
+      "answer": "A high price is no more proof of quality than a big box is proof of value.",
+      "answerZh": "正如大盒包裝不能證明物有所值，高價也不能證明品質優良。",
+      "highlight": "A high price is no more proof of quality than a big box is proof of value.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q29",
+      "number": 29,
+      "prompt": "The opening scene is not the whole film, and one chapter is not the whole book.",
+      "promptZh": "開場一幕不等於整齣電影，一章也不等於整本書。",
+      "starter": "The",
+      "answer": "The opening scene is no more the whole film than one chapter is the whole book.",
+      "answerZh": "正如一章不等於整本書，開場一幕也不等於整齣電影。",
+      "highlight": "The opening scene is no more the whole film than one chapter is the whole book.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q30",
+      "number": 30,
+      "prompt": "To say a prize is proof of genius is as wrong as saying a mistake is proof of stupidity.",
+      "promptZh": "說獲獎就證明是天才，跟說犯一次錯就證明愚蠢一樣錯。",
+      "starter": "A",
+      "answer": "A prize is no more proof of genius than a mistake is proof of stupidity.",
+      "answerZh": "正如犯一次錯不能證明一個人愚蠢，獲獎也不能證明一個人是天才。",
+      "highlight": "A prize is no more proof of genius than a mistake is proof of stupidity.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q31",
+      "number": 31,
+      "prompt": "My silence was not a refusal. In the same way, his smile was not a promise.",
+      "promptZh": "我當時沉默不等於拒絕。同樣道理，他的微笑也不等於承諾。",
+      "starter": "His",
+      "answer": "His smile was no more a promise than my silence was a refusal.",
+      "answerZh": "正如我當時沉默不等於拒絕，他的微笑也不等於承諾。",
+      "highlight": "His smile was no more a promise than my silence was a refusal.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q32",
+      "number": 32,
+      "prompt": "Is a photo of a meal food? You might as well say a painting of the sea is water!",
+      "promptZh": "一張飯菜相片是食物嗎？那倒不如說一幅海景畫就是水！",
+      "starter": "A",
+      "answer": "A photo of a meal is no more food than a painting of the sea is water.",
+      "answerZh": "正如一幅海景畫不是水，一張飯菜相片也不是食物。",
+      "highlight": "A photo of a meal is no more food than a painting of the sea is water.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q33",
+      "number": 33,
+      "prompt": "If these toy cars are real cars, then those dolls are real babies!",
+      "promptZh": "如果這些玩具車是真車，那些洋娃娃就是真嬰兒了！",
+      "starter": "These",
+      "answer": "These toy cars are no more real cars than those dolls are real babies.",
+      "answerZh": "正如那些洋娃娃不是真嬰兒，這些玩具車也不是真車。",
+      "highlight": "These toy cars are no more real cars than those dolls are real babies.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q34",
+      "number": 34,
+      "prompt": "It is as absurd to call an address a home as to call a phone number a phone.",
+      "promptZh": "把地址稱為家，跟把電話號碼稱為電話一樣荒謬。",
+      "starter": "An",
+      "answer": "An address is no more a home than a phone number is a phone.",
+      "answerZh": "正如電話號碼不是電話，地址也不是一個家。",
+      "highlight": "An address is no more a home than a phone number is a phone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q35",
+      "number": 35,
+      "prompt": "Learning the rules is not playing the game. Studying a map is not travelling either.",
+      "promptZh": "學習規則不等於親自玩遊戲，研究地圖也不等於旅行。",
+      "starter": "Learning",
+      "answer": "Learning the rules is no more playing the game than studying a map is travelling.",
+      "answerZh": "正如研究地圖不等於旅行，學習規則也不等於親自玩遊戲。",
+      "highlight": "Learning the rules is no more playing the game than studying a map is travelling.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q36",
+      "number": 36,
+      "prompt": "To say being quiet is proof of ignorance is as wrong as saying talking is proof of knowledge.",
+      "promptZh": "說沉默就證明無知，跟說話就證明有知識一樣錯。",
+      "starter": "Being",
+      "answer": "Being quiet is no more proof of ignorance than talking is proof of knowledge.",
+      "answerZh": "正如說話不代表有知識，沉默也不代表無知。",
+      "highlight": "Being quiet is no more proof of ignorance than talking is proof of knowledge.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q37",
+      "number": 37,
+      "prompt": "One shower is not a rainy season. In the same way, one warm day is not a summer.",
+      "promptZh": "一場驟雨不等於一個雨季。同樣道理，一天和暖的天氣也不等於一個夏天。",
+      "starter": "One",
+      "answer": "One warm day is no more a summer than one shower is a rainy season.",
+      "answerZh": "正如一場驟雨不等於一個雨季，一天和暖的天氣也不等於一個夏天。",
+      "highlight": "One warm day is no more a summer than one shower is a rainy season.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q38",
+      "number": 38,
+      "prompt": "Our tickets were not passports, just as their passes were not identity cards.",
+      "promptZh": "我們當時的票不是護照，正如他們的通行證不是身分證。",
+      "starter": "Our",
+      "answer": "Our tickets were no more passports than their passes were identity cards.",
+      "answerZh": "正如他們當時的通行證不是身分證，我們的票也不是護照。",
+      "highlight": "Our tickets were no more passports than their passes were identity cards.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q39",
+      "number": 39,
+      "prompt": "Just as wearing a badge is no proof of courage, wearing a uniform is no proof of honesty.",
+      "promptZh": "正如佩戴徽章不能證明勇敢，穿制服也不能證明誠實。",
+      "starter": "Wearing",
+      "answer": "Wearing a uniform is no more proof of honesty than wearing a badge is proof of courage.",
+      "answerZh": "正如佩戴徽章不能證明勇敢，穿制服也不能證明誠實。",
+      "highlight": "Wearing a uniform is no more proof of honesty than wearing a badge is proof of courage.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss385-q40",
+      "number": 40,
+      "prompt": "Calling a wish for peace an agreement is as wrong as calling a sketch a finished painting.",
+      "promptZh": "把和平的願望當作協議，跟把草圖當作完成了的畫作一樣錯。",
+      "starter": "A",
+      "answer": "A wish for peace is no more an agreement than a sketch is a finished painting.",
+      "answerZh": "正如草圖不是完成了的畫作，和平的願望也不是協議。",
+      "highlight": "A wish for peace is no more an agreement than a sketch is a finished painting.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss385-q41",
+      "number": 41,
+      "prompt": "Just as a bag of flour is not a loaf of bread, a pile of bricks is not a house.",
+      "promptZh": "正如一袋麵粉不是一條麵包，一堆磚也不是一間房子。",
+      "starter": "A",
+      "answer": "A pile of bricks is no more a house than a bag of flour is a loaf of bread.",
+      "answerZh": "正如一袋麵粉不是一條麵包，一堆磚也不是一間房子。",
+      "highlight": "A pile of bricks is no more a house than a bag of flour is a loaf of bread.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss385-q42",
+      "number": 42,
+      "prompt": "A book cover is not a measure of the writer's talent. A picture frame is not a measure of the painter's skill either.",
+      "promptZh": "書的封面不能衡量作者的才華，畫框也不能衡量畫家的畫功。",
+      "starter": "A",
+      "answer": "A book cover is no more a measure of the writer's talent than a picture frame is a measure of the painter's skill.",
+      "answerZh": "正如畫框不能衡量畫家的畫功，書的封面也不能衡量作者的才華。",
+      "highlight": "A book cover is no more a measure of the writer's talent than a picture frame is a measure of the painter's skill.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss385-q43",
+      "number": 43,
+      "prompt": "To say asking for help is a sign of weakness is as wrong as saying admitting a mistake is a sign of failure.",
+      "promptZh": "說求助代表軟弱，跟說承認錯誤代表失敗一樣錯。",
+      "starter": "Asking",
+      "answer": "Asking for help is no more a sign of weakness than admitting a mistake is a sign of failure.",
+      "answerZh": "正如承認錯誤不代表失敗，求助也不代表軟弱。",
+      "highlight": "Asking for help is no more a sign of weakness than admitting a mistake is a sign of failure.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss385-q44",
+      "number": 44,
+      "prompt": "A new timetable was not a cure for a broken clock. Fresh paint was not a cure for a leaking roof either.",
+      "promptZh": "新時間表無法修好壞了的鐘，重新髹油也無法修補漏水的屋頂。",
+      "starter": "A",
+      "answer": "A new timetable was no more a cure for a broken clock than fresh paint was a cure for a leaking roof.",
+      "answerZh": "正如重新髹油無法修補漏水的屋頂，新時間表也無法修好壞了的鐘。",
+      "highlight": "A new timetable was no more a cure for a broken clock than fresh paint was a cure for a leaking roof.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss385-q45",
+      "number": 45,
+      "prompt": "A medal is not proof of kindness. In the same way, a job title is not proof of ability.",
+      "promptZh": "獎牌不能證明一個人善良。同樣道理，職銜不能證明一個人有能力。",
+      "starter": "A",
+      "answer": "A job title is no more proof of ability than a medal is proof of kindness.",
+      "answerZh": "正如獎牌不能證明一個人善良，職銜也不能證明一個人有能力。",
+      "highlight": "A job title is no more proof of ability than a medal is proof of kindness.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss385-q46",
+      "number": 46,
+      "prompt": "A picture of a beach is not a holiday, and a photograph of a bed is not a night's sleep.",
+      "promptZh": "一幅海灘圖畫不等於一次假期，一張牀的相片也不等於一夜安睡。",
+      "starter": "A",
+      "answer": "A picture of a beach is no more a holiday than a photograph of a bed is a night's sleep.",
+      "answerZh": "正如一張牀的相片不等於一夜安睡，一幅海灘圖畫也不等於一次假期。",
+      "highlight": "A picture of a beach is no more a holiday than a photograph of a bed is a night's sleep.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss385-q47",
+      "number": 47,
+      "prompt": "Just as price tags are not a measure of beauty, high marks are not a measure of kindness.",
+      "promptZh": "正如價錢牌不能衡量美感，高分也不能衡量善良。",
+      "starter": "High",
+      "answer": "High marks are no more a measure of kindness than price tags are a measure of beauty.",
+      "answerZh": "正如價錢牌不能衡量美感，高分也不能衡量善良。",
+      "highlight": "High marks are no more a measure of kindness than price tags are a measure of beauty.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss385-q48",
+      "number": 48,
+      "prompt": "It is as wrong to call being first in line a victory as to call being last in line a defeat.",
+      "promptZh": "把排在隊頭稱為勝利，跟把排在隊尾稱為落敗一樣錯。",
+      "starter": "Being",
+      "answer": "Being first in line is no more a victory than being last in line is a defeat.",
+      "answerZh": "正如排在隊尾不算落敗，排在隊頭也不算勝利。",
+      "highlight": "Being first in line is no more a victory than being last in line is a defeat.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss385-q49",
+      "number": 49,
+      "prompt": "Was the drawing of a bridge a real bridge? Only if the recipe for soup was a bowl of soup!",
+      "promptZh": "橋的圖畫就是真正的橋嗎？除非湯的食譜也算是一碗湯吧！",
+      "starter": "The",
+      "answer": "The drawing of a bridge was no more a real bridge than the recipe for soup was a bowl of soup.",
+      "answerZh": "正如湯的食譜不是一碗湯，橋的圖畫也不是真正的橋。",
+      "highlight": "The drawing of a bridge was no more a real bridge than the recipe for soup was a bowl of soup.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss385-q50",
+      "number": 50,
+      "prompt": "Knowing a person’s name is not proof of friendship, and knowing a book’s title is not proof of reading it.",
+      "promptZh": "知道一個人的名字不能證明跟他是朋友，知道書名也不能證明讀過那本書。",
+      "starter": "Knowing",
+      "answer": "Knowing a person’s name is no more proof of friendship than knowing a book’s title is proof of reading it.",
+      "answerZh": "正如知道書名不能證明讀過那本書，知道一個人的名字也不能證明跟他是朋友。",
+      "highlight": "Knowing a person’s name is no more proof of friendship than knowing a book’s title is proof of reading it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "X + be + no more + A + than + Y + be + B",
+  "example": "This delay is no more a solution than silence is an answer.",
+  "exampleZh": "正如沉默算不上答案，拖延也算不上解決方法。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss385.pdf",
+    "briefPage": 40,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "844da942cea05344652b3da602351392ab87094cd51fe1c3a5b97f67693e978d",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss385.1ff57dc510ab518bb63a3239336849da.bin",
+    "bytes": 3965760,
+    "sha256": "1ff57dc510ab518bb63a3239336849daf528ccca8d95ba1c5e9bf2911485f783",
+    "ranges": {
+      "ss385-example-01": [
+        0,
+        34368,
+        "f3e94629cf11d96fe1b5da6dcaa848ed299077d0c9ef89150df4744795298096"
+      ],
+      "ss385-example-02": [
+        34368,
+        42816,
+        "76358671e88a547a2443e501c061f2f124bb406f338d67ff46484e46fd663ff9"
+      ],
+      "ss385-q01:prompt": [
+        77184,
+        31104,
+        "41ff640e8e3f7773999b3ef0b568d3c87984bceab338d5cf740e4c41de8646f8"
+      ],
+      "ss385-q01:answer": [
+        108288,
+        27840,
+        "315b2608d7c1fb26346303ee4d9e4df0f772f21836c0b18f47dba36d053d0946"
+      ],
+      "ss385-q02:prompt": [
+        136128,
+        31296,
+        "4168ade47974e9dd50efa8d7e1fc8d15c26bdedf0e67ecef8d4e52e51bea1cb7"
+      ],
+      "ss385-q02:answer": [
+        167424,
+        28032,
+        "839876cbeb1d2da6d5ed6c47249f4796c0599a5514c518c137c5580e6ca88336"
+      ],
+      "ss385-q03:prompt": [
+        195456,
+        34176,
+        "70d1ac84456a4bbf772c95f5de7dd4dec2b81a273572b30775b1a2b16106c16a"
+      ],
+      "ss385-q03:answer": [
+        229632,
+        28032,
+        "07b93611118cf765b74fa3452cfd17a82c723d2064fc277bafe43394249e273a"
+      ],
+      "ss385-q04:prompt": [
+        257664,
+        35712,
+        "9b4ab3a610f73cbfa4f4c9127e76a40503581609dc9ba8257f5523a54b62b45e"
+      ],
+      "ss385-q04:answer": [
+        293376,
+        30912,
+        "2346063cbd65aea3307494e94eec0e44412e927cfd77accd665882975a2b39f0"
+      ],
+      "ss385-q05:prompt": [
+        324288,
+        36096,
+        "59950610bfefe4b83093dd04886a07f96013c3282659de0462a74193755efa83"
+      ],
+      "ss385-q05:answer": [
+        360384,
+        29376,
+        "81eb843388ef3bf831deab6fa4d075a539d094e1fbd06d09332a68c81b605ce3"
+      ],
+      "ss385-q06:prompt": [
+        389760,
+        32832,
+        "29620a09ddc97d387e3c4963d72577b615de2d9e04c6f55b7a65cda21de9852c"
+      ],
+      "ss385-q06:answer": [
+        422592,
+        29760,
+        "e3750f8d68ed51f0e37f77d351e357137e346b8b1dc97b8d157bc16336dcc17b"
+      ],
+      "ss385-q07:prompt": [
+        452352,
+        34560,
+        "7e5ead11028c7e2c04dd2383fc20a4026bb1af9124d57d198532a8d955f67cc1"
+      ],
+      "ss385-q07:answer": [
+        486912,
+        34176,
+        "bf7cfdde5f4a4d819a2cfc06a518ec6aabab56b34e62a16927be277b6665cb04"
+      ],
+      "ss385-q08:prompt": [
+        521088,
+        33600,
+        "399cd926fa3e2aed67835d89116bc2610d96b8d4055673ef66cfbcb6df831dee"
+      ],
+      "ss385-q08:answer": [
+        554688,
+        28992,
+        "c15e9170f9c10dd4f18c36b139c9403f22962cebad5aeefb5cc0389d687da635"
+      ],
+      "ss385-q09:prompt": [
+        583680,
+        34176,
+        "f1054811dfe91ec4d7d20b73b2f2db935fea09b0465a3eb11369904bef3a7d99"
+      ],
+      "ss385-q09:answer": [
+        617856,
+        31104,
+        "e16129ba17fd0b969922e8573bb99acc6187fa93be06421df0b16e26cba1ba35"
+      ],
+      "ss385-q10:prompt": [
+        648960,
+        36288,
+        "1e5138249e05e67c24eba47c8271a6b9bec92199a7ced5748511c3a53da3eb64"
+      ],
+      "ss385-q10:answer": [
+        685248,
+        33216,
+        "02504e15c59e6b8c23a52b046ec97cb2a258880c177b5e5d0907b30f6000c426"
+      ],
+      "ss385-q11:prompt": [
+        718464,
+        39168,
+        "a988ac76d90e625270f1518441eaa8514db3ca22d08e1d6ab1f8870262d61a45"
+      ],
+      "ss385-q11:answer": [
+        757632,
+        31104,
+        "4048656d0b7cd8be6ccb61fb9923859f57a4637d6c1d256830f871106fc1ccce"
+      ],
+      "ss385-q12:prompt": [
+        788736,
+        41280,
+        "122e7cef00c41fd5fde8e000e2c6a57120e12745263ca5aefb7cc0eb06268985"
+      ],
+      "ss385-q12:answer": [
+        830016,
+        33408,
+        "ae7accf756b2b2fe818d7d4db8251a8055dd31956eaa58754b25e3e25c218e5f"
+      ],
+      "ss385-q13:prompt": [
+        863424,
+        35712,
+        "9b5260923189aac17435074022e893a7f8787cffb14d40db8b71e55d43ebe3e1"
+      ],
+      "ss385-q13:answer": [
+        899136,
+        33984,
+        "1780cc0085594ef1ed17f5fb395d57c843b40368fcfc15a0a360f4d1e513639e"
+      ],
+      "ss385-q14:prompt": [
+        933120,
+        32832,
+        "27c3be5f6f30c0e5d01932617feb9103ec3a2841b544c494c5479c22490cd4bc"
+      ],
+      "ss385-q14:answer": [
+        965952,
+        31296,
+        "82b8f26b3bb9cb536261577cf214ace11bebfeb164efd143a94b5154f6e11564"
+      ],
+      "ss385-q15:prompt": [
+        997248,
+        38400,
+        "c4087cc48c2b3e74a9358a55502e30e40a651619eaee6f008082e81750e50780"
+      ],
+      "ss385-q15:answer": [
+        1035648,
+        34944,
+        "b4f77e56a1c19f572b8393c56350ff1667a5bb68054e78daa4165d306c8f8b94"
+      ],
+      "ss385-q16:prompt": [
+        1070592,
+        38208,
+        "2a20187a48187392205335473da00ad81ff1d2cea589ed299547dca8ba778a4a"
+      ],
+      "ss385-q16:answer": [
+        1108800,
+        40512,
+        "d6dde3752c917bef3f095f7626ca39e8287fd362d99583537c0fc89b7f048df1"
+      ],
+      "ss385-q17:prompt": [
+        1149312,
+        37440,
+        "7be29eec21531dca0deaa9d28eddc9dda9762c68a3c4732765808f0d2176b694"
+      ],
+      "ss385-q17:answer": [
+        1186752,
+        31680,
+        "964a0f034bb9d16e7be58462d26b05da86b54ca3c2fbc716b74b8a08defbb2e7"
+      ],
+      "ss385-q18:prompt": [
+        1218432,
+        33408,
+        "3033b3e783293f3d4760e05d4c2f2be2e620ab9648546c6cc382b3aba06382dd"
+      ],
+      "ss385-q18:answer": [
+        1251840,
+        31872,
+        "b2cabd53a84ab3fa032a359c4c2d6088a2ee5357583c1490770ba6aff3ae2d95"
+      ],
+      "ss385-q19:prompt": [
+        1283712,
+        40704,
+        "406d39e5e3d2ea9a22d5977bb8dd9853f59700a3e923e5ef4bbd170823e9cb46"
+      ],
+      "ss385-q19:answer": [
+        1324416,
+        34368,
+        "7c672a296086dd2c24da7767f0e242f8d53924878546f887e879657fed81bf7d"
+      ],
+      "ss385-q20:prompt": [
+        1358784,
+        34368,
+        "2d400c8e68dcbdcab5d103ce38189b4bf45f956e1b8f085bb03e9c2a6318d739"
+      ],
+      "ss385-q20:answer": [
+        1393152,
+        33600,
+        "7a4882b384b8f8e3de160637d8aec6c333c4dc1f88a13ef494e8690774eba91a"
+      ],
+      "ss385-q21:prompt": [
+        1426752,
+        41088,
+        "0e53051ab220b50c7729e415df68c66126161c2f2e5fffa457f0e94435524c77"
+      ],
+      "ss385-q21:answer": [
+        1467840,
+        38784,
+        "0766c9a0e51ffbcda17fdf1b303cb4fb9b12923ed3d2de0f54b6e138a7735812"
+      ],
+      "ss385-q22:prompt": [
+        1506624,
+        33984,
+        "059c22269d79de6532e2046842e938911ca3fa79a0569008ded8e51796ff83a4"
+      ],
+      "ss385-q22:answer": [
+        1540608,
+        28224,
+        "06cc43b08665f19f9a373bef02b38e7d4fb84171e6ede5feb61935de73496928"
+      ],
+      "ss385-q23:prompt": [
+        1568832,
+        47424,
+        "048187a506b8951a66b516986abef9eff909d1372af9971b48d244ae1097afae"
+      ],
+      "ss385-q23:answer": [
+        1616256,
+        46272,
+        "cce5f535b9063860061559e03c0d11e5e9402fd6aebc6b5e2d8acf33f20627db"
+      ],
+      "ss385-q24:prompt": [
+        1662528,
+        37056,
+        "45ab241b92e64626bf2b7e2702831ecce63399073b431d807a5010e1dd0067a5"
+      ],
+      "ss385-q24:answer": [
+        1699584,
+        28608,
+        "53a0aa930266a164e21400bd818f9bf22352d4d9ad7fd17eaab1a569984eaaa4"
+      ],
+      "ss385-q25:prompt": [
+        1728192,
+        40320,
+        "4316d661b3471045cffd125782a6c8f0d4ff59aa7c7c2e4807f250b1a5d31284"
+      ],
+      "ss385-q25:answer": [
+        1768512,
+        36864,
+        "958a2614fa203f2067f233a6147618b49f202e6b1fcb6f98475e6683ab736b50"
+      ],
+      "ss385-q26:prompt": [
+        1805376,
+        26112,
+        "dd3e030ad2ff5cbc2b07660e64f581ec08090dca644c969cf1dada0bb78218e2"
+      ],
+      "ss385-q26:answer": [
+        1831488,
+        28032,
+        "a55211313b09b7ea3c2f192534d5ff9b4faae65ea2900c2fb932512a8da4824b"
+      ],
+      "ss385-q27:prompt": [
+        1859520,
+        41856,
+        "19a06b5fd5c744551b867dd12f1c7853a8b24ed37e669ba5359c4eaf4c434e14"
+      ],
+      "ss385-q27:answer": [
+        1901376,
+        34752,
+        "7225a9c337861413e1a0330ce9da18cbc83a38bfe4e976135bf42e561036ec9b"
+      ],
+      "ss385-q28:prompt": [
+        1936128,
+        44544,
+        "99ee2268765ac9de97e22443c6db1999afe39403961b5f887ac4ee099c124a49"
+      ],
+      "ss385-q28:answer": [
+        1980672,
+        42048,
+        "d53e730621eb31043454677b6305388977ebc1567a49a79234ed5f890b0d9354"
+      ],
+      "ss385-q29:prompt": [
+        2022720,
+        40704,
+        "04943e4660e8043798ccde67286c2e1937e4fb2e64de752a531f6ed257cdecc9"
+      ],
+      "ss385-q29:answer": [
+        2063424,
+        40320,
+        "46f5a1edba7c40855427abacc070502217c0499cf34c6b96b9969d9b9444453b"
+      ],
+      "ss385-q30:prompt": [
+        2103744,
+        49920,
+        "0d84dc62490b77604f0e8d8f8bfb4785fba7fad0b5587f61a643af059a311c32"
+      ],
+      "ss385-q30:answer": [
+        2153664,
+        41088,
+        "0c3949dead3444c5d6df8ecb655505523010a1d841edcf4c75a5be71142a57c5"
+      ],
+      "ss385-q31:prompt": [
+        2194752,
+        41856,
+        "23fa9ad3c635ec644fd898809f2fa730a1b0db548f14efafc4fc240deaed48ee"
+      ],
+      "ss385-q31:answer": [
+        2236608,
+        34752,
+        "cca116025878590b221cbe5db85df3cf38b7c2f6d4c7fab9427bbc2d9fda78c2"
+      ],
+      "ss385-q32:prompt": [
+        2271360,
+        44160,
+        "e0c3e1b8ef4c956a41a2964d4c3e77047f9e31cd1a17fecdecc1f9e13f43da06"
+      ],
+      "ss385-q32:answer": [
+        2315520,
+        40704,
+        "d325896d33d8db5c2c879a7f12189a710331f32faec1dbd8c7caaf6b7999f942"
+      ],
+      "ss385-q33:prompt": [
+        2356224,
+        38976,
+        "21724fb3bc8d8688bdee639276b79debdd45236d4b093579b9edb5584561477d"
+      ],
+      "ss385-q33:answer": [
+        2395200,
+        39936,
+        "5dfd6b15d9721a74f0825a8427b211eb748d6cb764a97fde6538bdd1249b1819"
+      ],
+      "ss385-q34:prompt": [
+        2435136,
+        39552,
+        "088222fcc3ef6e5e093f90903eb75050808ecd94f877a017c2d60a784dd65cd7"
+      ],
+      "ss385-q34:answer": [
+        2474688,
+        32832,
+        "9c6eda8c058cf7de8aef75db6346d67b1cf514ee1158a4bd894804643e2e108d"
+      ],
+      "ss385-q35:prompt": [
+        2507520,
+        42816,
+        "541d88597eafd6e95a64c2a5e577786828ee8d5abfdbd2ece9fa2b9661ee57e7"
+      ],
+      "ss385-q35:answer": [
+        2550336,
+        40320,
+        "d574df86611cc7fc887396bf7f1f96392e01f9be3aad9719c03c33b0e91a9860"
+      ],
+      "ss385-q36:prompt": [
+        2590656,
+        46656,
+        "a03bbab6858401b4deb5cfcea01a8f20309ad36481781ff19edb4aa4a3ae62fa"
+      ],
+      "ss385-q36:answer": [
+        2637312,
+        38784,
+        "dcaedbb3ab05d67970ebb167f1f58a0ada8d4f8c478f475e6a33b3422fd84608"
+      ],
+      "ss385-q37:prompt": [
+        2676096,
+        43776,
+        "4e570a3691d5a3cac9191a0d045fa700286479baead04c987f824d0687ea338e"
+      ],
+      "ss385-q37:answer": [
+        2719872,
+        35136,
+        "e00671aeffdf2c5449c2b89a8f0ad286c2ec6f249762e30068d2711413c652d7"
+      ],
+      "ss385-q38:prompt": [
+        2755008,
+        42624,
+        "6dbfe9bd87ab1d6b367b03886e4819c880cd32daebff5ec6d56cf97f54ff4636"
+      ],
+      "ss385-q38:answer": [
+        2797632,
+        38208,
+        "7eef23c18ebb1c44809454a015f2b03509874452963103497330f4d481b6313c"
+      ],
+      "ss385-q39:prompt": [
+        2835840,
+        46848,
+        "5c6ffcdb6822b8f3d7670b3e1205e8cbd303021dee9deaae8df8d9c33cd17668"
+      ],
+      "ss385-q39:answer": [
+        2882688,
+        46080,
+        "b49a11a862c65b8f4e5a3eca6738627015159115e4c26c2302fba7341ff22532"
+      ],
+      "ss385-q40:prompt": [
+        2928768,
+        43392,
+        "464248a650b932816512f3408702d8966e926fde96869689429eb8cfdab0df18"
+      ],
+      "ss385-q40:answer": [
+        2972160,
+        37824,
+        "f539dc3131816b46181259a723500ba330447f63481c68df0701699571bca75e"
+      ],
+      "ss385-q41:prompt": [
+        3009984,
+        43584,
+        "de28ea985b5b0ad99f6fae3c610874b8aab5edee7c9b84ae099887bcc13b35ca"
+      ],
+      "ss385-q41:answer": [
+        3053568,
+        40128,
+        "c697787fe25a6be6034b4aacecc4123043f3fedcfaaa46d7c464d0e4ce28883d"
+      ],
+      "ss385-q42:prompt": [
+        3093696,
+        54336,
+        "3683869e2248fadac644a70812349d6cb6fb0e846d8fb7b904f3f9215947106c"
+      ],
+      "ss385-q42:answer": [
+        3148032,
+        52800,
+        "8ae32da32a64cccf268974c1e756cc036d8c4216e56637bd1a45122fac4fccdc"
+      ],
+      "ss385-q43:prompt": [
+        3200832,
+        56256,
+        "d0a2b9efc169ca28dcd0266a701ef83b8a92cec79c5b718204ed9cd8e9fd1550"
+      ],
+      "ss385-q43:answer": [
+        3257088,
+        47232,
+        "637b153f8d721009e12317403c2b858899033f7303fc1ef0fb1b9402d1533074"
+      ],
+      "ss385-q44:prompt": [
+        3304320,
+        52800,
+        "ac83eb19f9becc7f4f68c0c85853492d4435fd28b2e9424840b7f3aa835026bc"
+      ],
+      "ss385-q44:answer": [
+        3357120,
+        52992,
+        "709ae84bcf0163f983f28bc3398223547bd26ac3f896182869498d8b7b1593b7"
+      ],
+      "ss385-q45:prompt": [
+        3410112,
+        48192,
+        "991c556012430f25aa272db521e425c7b8e04e557ad4794018ec3dd67d0b18c9"
+      ],
+      "ss385-q45:answer": [
+        3458304,
+        41856,
+        "0bb122e845d5012e7a4cc015ceb966c5d845f686c4178411db3acd7d5c59222c"
+      ],
+      "ss385-q46:prompt": [
+        3500160,
+        44928,
+        "bc5b7b22caa3d0ddefeeb156fc5ba907540187a69919aeaf894a96a2cc0060a6"
+      ],
+      "ss385-q46:answer": [
+        3545088,
+        45120,
+        "403c9f501d731db0851119ffbd6bdd2f2848297d65203928c6387bd37f130e45"
+      ],
+      "ss385-q47:prompt": [
+        3590208,
+        44928,
+        "95230c2b5176ec1848ca6eaa264cb71e938aed3e1873e1ab1bf9431dd66dc84a"
+      ],
+      "ss385-q47:answer": [
+        3635136,
+        43392,
+        "57d58f562a70cb095eb4811b408e49abbd301ceb9d459b0f20f6bd2f93a70304"
+      ],
+      "ss385-q48:prompt": [
+        3678528,
+        49920,
+        "64543826a6f48f83ed646d8647403dcf4f5fd8388a8983219f65922f80db8217"
+      ],
+      "ss385-q48:answer": [
+        3728448,
+        42048,
+        "9b1b84cad27928cf31fee3dbb5dc20f1dbe5f29d647531b93b728daaff2d469e"
+      ],
+      "ss385-q49:prompt": [
+        3770496,
+        47232,
+        "082ace1270a9e8acc8a8594c5964e7b38d6c57cbe49ba4ebe4170a4b26f23a1d"
+      ],
+      "ss385-q49:answer": [
+        3817728,
+        47616,
+        "46a1696e7c55143ee7a1c703f161ec5de0d70d97db445c303ed24ca1a4f80e32"
+      ],
+      "ss385-q50:prompt": [
+        3865344,
+        49152,
+        "27d7d34f66523b971eda3aca5e96e8ec4f9fd07376348fdff5816049a4028d73"
+      ],
+      "ss385-q50:answer": [
+        3914496,
+        51264,
+        "e8f13b79e7763349c556612130ad1c720e636e942bc2f82e5db7d70459a8a809"
+      ]
+    }
+  }
+}

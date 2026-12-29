@@ -1,0 +1,1738 @@
+{
+  "id": "ss381",
+  "order": 381,
+  "slug": "more-than-just",
+  "title": "「more than just」說明事物還有其他意義或作用",
+  "titleZh": "「more than just」說明事物還有其他意義或作用",
+  "titleEn": "Using “more than just” to show an additional role or value",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss381-formula-01",
+      "formula": "Subject + be + more than just + noun phrase / V-ing.",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    },
+    {
+      "id": "ss381-formula-02",
+      "formula": "Subject + be + more than just + noun phrase. Pronoun + be + also + another role.",
+      "labelEn": "Adding another role",
+      "labelZh": "補充另一項作用"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss381-example-01",
+      "en": "Education is more than just preparation for examinations.",
+      "zh": "教育的意義不止在於準備考試。",
+      "highlight": "is more than just preparation for examinations"
+    },
+    {
+      "id": "ss381-example-02",
+      "en": "This café is more than just a place to eat. It is also a meeting place for local artists.",
+      "zh": "這間咖啡店不只是用膳的地方，也是區內藝術家聚會的地方。",
+      "highlight": "is more than just a place to eat"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss381-benefit-01",
+      "zh": "介紹熟悉的地方時，你可以從大家已知道的用途說起。例句先提到咖啡店可以用膳，再帶出藝術家聚會的用途，讀者便容易看出這間店的特色。",
+      "en": "Start with a familiar use when introducing a place. The café example begins with eating and then introduces a meeting place for artists. Readers can see what makes this café special.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss381-benefit-02",
+      "zh": "要表達某件東西對自己的意義，可以把普通名稱放在 just 後面。例如「This is more than just a watch.」暗示這隻手錶別具意義，讀者會想知道它的來歷。",
+      "en": "Put an ordinary name after “just” to suggest personal value. “This is more than just a watch” makes readers curious about the story behind it.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss381-benefit-03",
+      "zh": "作文開段時，你可以先指出一個普遍看法未夠全面，再用下文說明其他作用。例如第一個例句讓你接着討論教育如何培養好奇心和判斷力。",
+      "en": "Open a paragraph by showing that a common description covers only part of the subject. After the first example, you could discuss how education develops curiosity and judgement.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss381-rule-01",
+      "zh": "先寫主語，再按主語和時間選擇 be 的形式。把「more than just」放在 be 後面，接着寫出大家熟悉的身分、用途或意義。",
+      "en": "Start with the subject and choose a form of “be” that matches the subject and time. Put “more than just” after it, then give the familiar role, use or meaning.",
+      "examples": [
+        "She is more than just a coach.",
+        "They were more than just neighbours."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss381-rule-02",
+      "zh": "這個句型承認第一個描述也正確，只是還有其他方面。若原句說「She is not a nurse」，就不能改成「She is more than just a nurse」，因為後者承認她是護士。",
+      "en": "The first description remains true but incomplete. “She is more than just a nurse” accepts that she is a nurse. A sentence denying that she is a nurse would have a different meaning.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss381-rule-03",
+      "zh": "保留 just 後面名詞原有的冠詞或物主代名詞。例如 a game 要保留 a，my neighbour 要保留 my。若用動作來說明某項活動的內容，可以用 -ing 形式。",
+      "en": "Keep articles and possessive words after “just”. Retain “a” in “a game” and “my” in “my neighbour”. You can use an -ing form to describe what an activity involves.",
+      "examples": [
+        "Teaching is more than just talking."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss381-rule-04",
+      "zh": "原句若列出兩項作用，第一項放在「more than just」後面，第二項另寫一句，並保留 also。第二句如用代名詞，須配合原來的人或事物。",
+      "en": "For two roles, put the first one after “more than just”. Write the second one in a separate sentence with “also”. Choose a pronoun that matches the original person or thing.",
+      "examples": [
+        "The hall is both a theatre and a classroom.",
+        "The hall is more than just a theatre. It is also a classroom."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss381-rule-05",
+      "zh": "遇到「to me」或「for many people」等字眼，要保留這是誰的看法。若原句沒有交代其他作用，毋須自行補充例子。",
+      "en": "Keep expressions such as “to me” and “for many people” to show whose view it is. When no further role is specified, leave it open.",
+      "examples": [
+        "To me, the ring is more than just a gift."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss381-rule-06",
+      "zh": "留意 more than 後面的內容。「more than ten books」表示數量超過十本。「more than just books」則表示那些書還有其他意義，或者另有書本以外的東西。",
+      "en": "Look at what follows “more than”. “More than ten books” gives a quantity above ten. “More than just books” can suggest that the books have a special value or that other things are included.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用適當的 be 動詞和「more than just」改寫第一項描述。保留原意、時態和表示個人看法的字眼。",
+      "若原句指明另一項作用，請另寫一句，用適當的代名詞作主語，並加上 also。沒有指明的內容毋須補充。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite the first description using the correct form of “be” and “more than just”. Keep the meaning, tense and any words expressing a personal view.",
+      "When another role is stated, give it in a second sentence with a suitable pronoun and “also”. Add no further detail when the original leaves it open.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss381-q01",
+      "number": 1,
+      "prompt": "This is not merely a game.",
+      "promptZh": "這不只是一場遊戲。",
+      "starter": "This",
+      "answer": "This is more than just a game.",
+      "answerZh": "這不只是一場遊戲。",
+      "highlight": "This is more than just a game.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q02",
+      "number": 2,
+      "prompt": "Being my aunt is only part of who she is.",
+      "promptZh": "做我的姨母只是她眾多身分之一。",
+      "starter": "She",
+      "answer": "She is more than just my aunt.",
+      "answerZh": "她不只是我的姨母。",
+      "highlight": "She is more than just my aunt.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q03",
+      "number": 3,
+      "prompt": "Music is not simply a hobby.",
+      "promptZh": "音樂不只是一種嗜好。",
+      "starter": "Music",
+      "answer": "Music is more than just a hobby.",
+      "answerZh": "音樂不只是一種嗜好。",
+      "highlight": "Music is more than just a hobby.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q04",
+      "number": 4,
+      "prompt": "Calling it a school tells only part of the story.",
+      "promptZh": "只說這裏是一間學校，並未道出全貌。",
+      "starter": "It",
+      "answer": "It is more than just a school.",
+      "answerZh": "這裏不只是一間學校。",
+      "highlight": "It is more than just a school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q05",
+      "number": 5,
+      "prompt": "They are not merely colleagues.",
+      "promptZh": "他們不只是同事。",
+      "starter": "They",
+      "answer": "They are more than just colleagues.",
+      "answerZh": "他們不只是同事。",
+      "highlight": "They are more than just colleagues.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q06",
+      "number": 6,
+      "prompt": "There is more to the job than filing.",
+      "promptZh": "這份工作不只是把文件歸檔。",
+      "starter": "The",
+      "answer": "The job is more than just filing.",
+      "answerZh": "這份工作不只是把文件歸檔。",
+      "highlight": "The job is more than just filing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q07",
+      "number": 7,
+      "prompt": "This was not simply a house.",
+      "promptZh": "這裏當時不只是一幢房子。",
+      "starter": "This",
+      "answer": "This was more than just a house.",
+      "answerZh": "這裏當時不只是一幢房子。",
+      "highlight": "This was more than just a house.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q08",
+      "number": 8,
+      "prompt": "To us, the cup means more than a prize.",
+      "promptZh": "對我們來說，這個獎盃不只是一份獎品。",
+      "starter": "To",
+      "answer": "To us, the cup is more than just a prize.",
+      "answerZh": "對我們來說，這個獎盃不只是一份獎品。",
+      "highlight": "To us, the cup is more than just a prize.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q09",
+      "number": 9,
+      "prompt": "We were not merely friends.",
+      "promptZh": "我們當時不只是朋友。",
+      "starter": "We",
+      "answer": "We were more than just friends.",
+      "answerZh": "我們當時不只是朋友。",
+      "highlight": "We were more than just friends.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q10",
+      "number": 10,
+      "prompt": "There is more to cooking than following recipes.",
+      "promptZh": "烹飪不只是依照食譜做菜。",
+      "starter": "Cooking",
+      "answer": "Cooking is more than just following recipes.",
+      "answerZh": "烹飪不只是依照食譜做菜。",
+      "highlight": "Cooking is more than just following recipes.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q11",
+      "number": 11,
+      "prompt": "Calling this centre a gym tells only part of the story.",
+      "promptZh": "單說這所中心是健身室，並未道出全貌。",
+      "starter": "This",
+      "answer": "This centre is more than just a gym.",
+      "answerZh": "這所中心不只是一間健身室。",
+      "highlight": "This centre is more than just a gym.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q12",
+      "number": 12,
+      "prompt": "To me, the scarf means more than a piece of clothing.",
+      "promptZh": "對我來說，這條頸巾不只是一件衣物。",
+      "starter": "To",
+      "answer": "To me, the scarf is more than just a piece of clothing.",
+      "answerZh": "對我來說，這條頸巾不只是一件衣物。",
+      "highlight": "To me, the scarf is more than just a piece of clothing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss381-q13",
+      "number": 13,
+      "prompt": "Being the lead singer is only one of Ben's roles.",
+      "promptZh": "主音歌手只是本的其中一個身分。",
+      "starter": "Ben",
+      "answer": "Ben is more than just the lead singer.",
+      "answerZh": "本不只是主音歌手。",
+      "highlight": "Ben is more than just the lead singer.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q14",
+      "number": 14,
+      "prompt": "The trip was not simply a day out.",
+      "promptZh": "那趟旅程不只是外出玩一天。",
+      "starter": "The",
+      "answer": "The trip was more than just a day out.",
+      "answerZh": "那趟旅程不只是外出玩一天。",
+      "highlight": "The trip was more than just a day out.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q15",
+      "number": 15,
+      "prompt": "There is more to reading than recognising words.",
+      "promptZh": "閱讀不只是認字。",
+      "starter": "Reading",
+      "answer": "Reading is more than just recognising words.",
+      "answerZh": "閱讀不只是認字。",
+      "highlight": "Reading is more than just recognising words.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q16",
+      "number": 16,
+      "prompt": "May is both my boss and my mentor.",
+      "promptZh": "美儀既是我的上司，也是我的導師。",
+      "starter": "May",
+      "answer": "May is more than just my boss. She is also my mentor.",
+      "answerZh": "美儀不只是我的上司，也是我的導師。",
+      "highlight": "May is more than just my boss. She is also my mentor.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q17",
+      "number": 17,
+      "prompt": "The letters were not merely family records.",
+      "promptZh": "那些信件不只是家庭紀錄。",
+      "starter": "The",
+      "answer": "The letters were more than just family records.",
+      "answerZh": "那些信件不只是家庭紀錄。",
+      "highlight": "The letters were more than just family records.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q18",
+      "number": 18,
+      "prompt": "To the children, the playground meant more than a place to play.",
+      "promptZh": "對孩子們來說，操場當時不只是一個玩耍的地方。",
+      "starter": "To",
+      "answer": "To the children, the playground was more than just a place to play.",
+      "answerZh": "對孩子們來說，操場當時不只是一個玩耍的地方。",
+      "highlight": "To the children, the playground was more than just a place to play.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q19",
+      "number": 19,
+      "prompt": "Our flat is both our home and our office.",
+      "promptZh": "我們的單位既是家，也是辦公室。",
+      "starter": "Our",
+      "answer": "Our flat is more than just our home. It is also our office.",
+      "answerZh": "我們的單位不只是家，也是辦公室。",
+      "highlight": "Our flat is more than just our home. It is also our office.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q20",
+      "number": 20,
+      "prompt": "There is more to gardening than watering plants.",
+      "promptZh": "園藝不只是給植物澆水。",
+      "starter": "Gardening",
+      "answer": "Gardening is more than just watering plants.",
+      "answerZh": "園藝不只是給植物澆水。",
+      "highlight": "Gardening is more than just watering plants.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q21",
+      "number": 21,
+      "prompt": "The old boat was a fishing boat. It was our home too.",
+      "promptZh": "那艘舊船從前是漁船，也是我們的家。",
+      "starter": "The",
+      "answer": "The old boat was more than just a fishing boat. It was also our home.",
+      "answerZh": "那艘舊船從前不只是漁船，也是我們的家。",
+      "highlight": "The old boat was more than just a fishing boat. It was also our home.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q22",
+      "number": 22,
+      "prompt": "The market is not simply a place to buy food.",
+      "promptZh": "街市不只是買食物的地方。",
+      "starter": "The",
+      "answer": "The market is more than just a place to buy food.",
+      "answerZh": "街市不只是買食物的地方。",
+      "highlight": "The market is more than just a place to buy food.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q23",
+      "number": 23,
+      "prompt": "The volunteers are both our helpers and our audience.",
+      "promptZh": "義工既是我們的助手，也是我們的觀眾。",
+      "starter": "The",
+      "answer": "The volunteers are more than just our helpers. They are also our audience.",
+      "answerZh": "義工不只是我們的助手，也是我們的觀眾。",
+      "highlight": "The volunteers are more than just our helpers. They are also our audience.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q24",
+      "number": 24,
+      "prompt": "Calling my grandfather the village doctor told only part of the story.",
+      "promptZh": "當時只說祖父是村醫，並未道出他的全部身分。",
+      "starter": "My",
+      "answer": "My grandfather was more than just the village doctor.",
+      "answerZh": "我祖父當時不只是村醫。",
+      "highlight": "My grandfather was more than just the village doctor.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q25",
+      "number": 25,
+      "prompt": "There is more to teamwork than sharing the work equally.",
+      "promptZh": "團隊合作不只是平均分工。",
+      "starter": "Teamwork",
+      "answer": "Teamwork is more than just sharing the work equally.",
+      "answerZh": "團隊合作不只是平均分工。",
+      "highlight": "Teamwork is more than just sharing the work equally.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss381-q26",
+      "number": 26,
+      "prompt": "The roof is not only a playground but also a garden.",
+      "promptZh": "天台不只是操場，也是花園。",
+      "starter": "The",
+      "answer": "The roof is more than just a playground. It is also a garden.",
+      "answerZh": "天台不只是操場，也是花園。",
+      "highlight": "The roof is more than just a playground. It is also a garden.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q27",
+      "number": 27,
+      "prompt": "To the villagers, the bus means more than a way to get to town.",
+      "promptZh": "對村民來說，巴士不只是前往市區的交通工具。",
+      "starter": "To",
+      "answer": "To the villagers, the bus is more than just a way to get to town.",
+      "answerZh": "對村民來說，巴士不只是前往市區的交通工具。",
+      "highlight": "To the villagers, the bus is more than just a way to get to town.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q28",
+      "number": 28,
+      "prompt": "Being a place to borrow books is only part of the library's role.",
+      "promptZh": "供人借書只是圖書館的一項功能。",
+      "starter": "The",
+      "answer": "The library is more than just a place to borrow books.",
+      "answerZh": "圖書館不只是借書的地方。",
+      "highlight": "The library is more than just a place to borrow books.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q29",
+      "number": 29,
+      "prompt": "My cousins were my teammates. They were my closest friends too.",
+      "promptZh": "我的表兄弟當時是我的隊友，也是我最要好的朋友。",
+      "starter": "My",
+      "answer": "My cousins were more than just my teammates. They were also my closest friends.",
+      "answerZh": "我的表兄弟當時不只是隊友，也是我最要好的朋友。",
+      "highlight": "My cousins were more than just my teammates. They were also my closest friends.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q30",
+      "number": 30,
+      "prompt": "There is more to the festival than a chance to hear live music.",
+      "promptZh": "這個節慶不只是欣賞現場音樂的機會。",
+      "starter": "The",
+      "answer": "The festival is more than just a chance to hear live music.",
+      "answerZh": "這個節慶不只是欣賞現場音樂的機會。",
+      "highlight": "The festival is more than just a chance to hear live music.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q31",
+      "number": 31,
+      "prompt": "The room is a studio as well as a spare bedroom.",
+      "promptZh": "這個房間既是工作室，也是備用睡房。",
+      "starter": "The",
+      "answer": "The room is more than just a studio. It is also a spare bedroom.",
+      "answerZh": "這個房間不只是工作室，也是備用睡房。",
+      "highlight": "The room is more than just a studio. It is also a spare bedroom.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q32",
+      "number": 32,
+      "prompt": "There is more to coaching than telling players what to do.",
+      "promptZh": "當教練不只是告訴球員要做甚麼。",
+      "starter": "Coaching",
+      "answer": "Coaching is more than just telling players what to do.",
+      "answerZh": "當教練不只是告訴球員要做甚麼。",
+      "highlight": "Coaching is more than just telling players what to do.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q33",
+      "number": 33,
+      "prompt": "To my father, the recipe means more than a list of ingredients.",
+      "promptZh": "對爸爸來說，這份食譜不只是一張材料清單。",
+      "starter": "To",
+      "answer": "To my father, the recipe is more than just a list of ingredients.",
+      "answerZh": "對爸爸來說，這份食譜不只是一張材料清單。",
+      "highlight": "To my father, the recipe is more than just a list of ingredients.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q34",
+      "number": 34,
+      "prompt": "The old school was both a meeting place and a shelter.",
+      "promptZh": "舊校舍當時既是聚會的地方，也是避難所。",
+      "starter": "The",
+      "answer": "The old school was more than just a meeting place. It was also a shelter.",
+      "answerZh": "舊校舍當時不只是聚會的地方，也是避難所。",
+      "highlight": "The old school was more than just a meeting place. It was also a shelter.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q35",
+      "number": 35,
+      "prompt": "For our team, the medal was not simply a sign of success.",
+      "promptZh": "對我們這一隊來說，那面獎牌不只是成功的象徵。",
+      "starter": "For",
+      "answer": "For our team, the medal was more than just a sign of success.",
+      "answerZh": "對我們這一隊來說，那面獎牌不只是成功的象徵。",
+      "highlight": "For our team, the medal was more than just a sign of success.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q36",
+      "number": 36,
+      "prompt": "The girls are not only classmates but also partners in the competition.",
+      "promptZh": "女孩們不只是同學，也是比賽拍檔。",
+      "starter": "The",
+      "answer": "The girls are more than just classmates. They are also partners in the competition.",
+      "answerZh": "女孩們不只是同學，也是比賽拍檔。",
+      "highlight": "The girls are more than just classmates. They are also partners in the competition.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q37",
+      "number": 37,
+      "prompt": "Calling the club a place to practise English tells only part of the story.",
+      "promptZh": "只說這個學會是練習英語的地方，並未道出全貌。",
+      "starter": "The",
+      "answer": "The club is more than just a place to practise English.",
+      "answerZh": "這個學會不只是練習英語的地方。",
+      "highlight": "The club is more than just a place to practise English.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q38",
+      "number": 38,
+      "prompt": "Rose was our neighbour. In addition, she was the person who looked after us.",
+      "promptZh": "露絲當時是我們的鄰居，也是照顧我們的人。",
+      "starter": "Rose",
+      "answer": "Rose was more than just our neighbour. She was also the person who looked after us.",
+      "answerZh": "露絲當時不只是我們的鄰居，也是照顧我們的人。",
+      "highlight": "Rose was more than just our neighbour. She was also the person who looked after us.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss381-q39",
+      "number": 39,
+      "prompt": "There is more to running a shop than buying and selling goods.",
+      "promptZh": "經營店舖不只是買賣貨品。",
+      "starter": "Running",
+      "answer": "Running a shop is more than just buying and selling goods.",
+      "answerZh": "經營店舖不只是買賣貨品。",
+      "highlight": "Running a shop is more than just buying and selling goods.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss381-q40",
+      "number": 40,
+      "prompt": "These photographs are souvenirs as well as a record of village life.",
+      "promptZh": "這些相片既是紀念品，也是鄉村生活的紀錄。",
+      "starter": "These",
+      "answer": "These photographs are more than just souvenirs. They are also a record of village life.",
+      "answerZh": "這些相片不只是紀念品，也是鄉村生活的紀錄。",
+      "highlight": "These photographs are more than just souvenirs. They are also a record of village life.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss381-q41",
+      "number": 41,
+      "prompt": "To those who grew up here, the little shop meant more than a place to buy sweets.",
+      "promptZh": "對在這裏長大的人來說，那間小店從前不只是買糖果的地方。",
+      "starter": "To",
+      "answer": "To those who grew up here, the little shop was more than just a place to buy sweets.",
+      "answerZh": "對在這裏長大的人來說，那間小店從前不只是買糖果的地方。",
+      "highlight": "To those who grew up here, the little shop was more than just a place to buy sweets.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss381-q42",
+      "number": 42,
+      "prompt": "The class trip was not only a break from school but also a lesson in local history.",
+      "promptZh": "那次班級旅行不只是讓大家暫時放下課業，也是一堂本地歷史課。",
+      "starter": "The",
+      "answer": "The class trip was more than just a break from school. It was also a lesson in local history.",
+      "answerZh": "那次班級旅行不只是讓大家暫時放下課業，也是一堂本地歷史課。",
+      "highlight": "The class trip was more than just a break from school. It was also a lesson in local history.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss381-q43",
+      "number": 43,
+      "prompt": "There is more to learning a language than remembering the words in a textbook.",
+      "promptZh": "學習一門語言不只是記住課本裏的字詞。",
+      "starter": "Learning",
+      "answer": "Learning a language is more than just remembering the words in a textbook.",
+      "answerZh": "學習一門語言不只是記住課本裏的字詞。",
+      "highlight": "Learning a language is more than just remembering the words in a textbook.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss381-q44",
+      "number": 44,
+      "prompt": "The guide was a local fisherman. He was the man who built our boat too.",
+      "promptZh": "導遊當時是本地漁民，也是為我們造船的人。",
+      "starter": "The",
+      "answer": "The guide was more than just a local fisherman. He was also the man who built our boat.",
+      "answerZh": "導遊當時不只是本地漁民，也是為我們造船的人。",
+      "highlight": "The guide was more than just a local fisherman. He was also the man who built our boat.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss381-q45",
+      "number": 45,
+      "prompt": "The centre is both a clinic and a place where parents can get advice.",
+      "promptZh": "這所中心既是診所，也是家長可以尋求意見的地方。",
+      "starter": "The",
+      "answer": "The centre is more than just a clinic. It is also a place where parents can get advice.",
+      "answerZh": "這所中心不只是診所，也是家長可以尋求意見的地方。",
+      "highlight": "The centre is more than just a clinic. It is also a place where parents can get advice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss381-q46",
+      "number": 46,
+      "prompt": "Calling these islands a home for wild birds tells only part of the story.",
+      "promptZh": "只說這些島嶼是野鳥的棲息地，並未道出全貌。",
+      "starter": "These",
+      "answer": "These islands are more than just a home for wild birds.",
+      "answerZh": "這些島嶼不只是野鳥的棲息地。",
+      "highlight": "These islands are more than just a home for wild birds.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss381-q47",
+      "number": 47,
+      "prompt": "For the villagers, the bridge means more than a way to cross the river.",
+      "promptZh": "對村民而言，這座橋不只是過河的通道。",
+      "starter": "For",
+      "answer": "For the villagers, the bridge is more than just a way to cross the river.",
+      "answerZh": "對村民而言，這座橋不只是過河的通道。",
+      "highlight": "For the villagers, the bridge is more than just a way to cross the river.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss381-q48",
+      "number": 48,
+      "prompt": "My brothers are my business partners as well as the people I trust most.",
+      "promptZh": "我的兄弟既是我的生意拍檔，也是我最信任的人。",
+      "starter": "My",
+      "answer": "My brothers are more than just my business partners. They are also the people I trust most.",
+      "answerZh": "我的兄弟不只是我的生意拍檔，也是我最信任的人。",
+      "highlight": "My brothers are more than just my business partners. They are also the people I trust most.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss381-q49",
+      "number": 49,
+      "prompt": "There is more to looking after a dog than making sure it has enough to eat.",
+      "promptZh": "照顧狗隻不只是確保牠有足夠食物。",
+      "starter": "Looking",
+      "answer": "Looking after a dog is more than just making sure it has enough to eat.",
+      "answerZh": "照顧狗隻不只是確保牠有足夠食物。",
+      "highlight": "Looking after a dog is more than just making sure it has enough to eat.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss381-q50",
+      "number": 50,
+      "prompt": "The room above the bakery was a classroom. It was where our choir first met too.",
+      "promptZh": "麵包店樓上的房間當時是課室，也是我們的合唱團首次聚會的地方。",
+      "starter": "The",
+      "answer": "The room above the bakery was more than just a classroom. It was also where our choir first met.",
+      "answerZh": "麵包店樓上的房間當時不只是課室，也是我們的合唱團首次聚會的地方。",
+      "highlight": "The room above the bakery was more than just a classroom. It was also where our choir first met.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Subject + be + more than just + noun phrase / V-ing.",
+  "example": "Education is more than just preparation for examinations.",
+  "exampleZh": "教育的意義不止在於準備考試。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss381.pdf",
+    "briefPage": 36,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "236a98e4d6a970480508d264d0adbeaf1a2f91656300ab82f40aee59e96057f5",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss381.f1e44e1a3b605a2cab26d2d8e48c25cb.bin",
+    "bytes": 3215040,
+    "sha256": "f1e44e1a3b605a2cab26d2d8e48c25cb577fafe14f7ca194fbb6ec7cf23c11b5",
+    "ranges": {
+      "ss381-example-01": [
+        0,
+        34560,
+        "90d964befd9c45ef00aeb13f139b10437c2644aa87ca776e376d5de8c346f06c"
+      ],
+      "ss381-example-02": [
+        34560,
+        49152,
+        "c2dacdf8e421075fb31adaca0742a31d7f996655505c1d9d57277ad6ac89ffbe"
+      ],
+      "ss381-q01:prompt": [
+        83712,
+        19008,
+        "4a0af2d133a388e68bbc2923df97d571ce03d700514bf0eafa2ebe27f1f11e7a"
+      ],
+      "ss381-q01:answer": [
+        102720,
+        20544,
+        "04fbcf9ce3f6556958a17c8d0bbebdd67b458b4e092eb5350532a1fbf2ba9327"
+      ],
+      "ss381-q02:prompt": [
+        123264,
+        25344,
+        "2d374498673eeaa315f51072efe563561fd25258262b3e6b9df70e41a0042d20"
+      ],
+      "ss381-q02:answer": [
+        148608,
+        20352,
+        "bcabbedb6d8e23c12695ffb5be86295412a1ca189cbd033fd87efb419b582a50"
+      ],
+      "ss381-q03:prompt": [
+        168960,
+        20544,
+        "2b85ee28d5d16249e37c18c382619d517e7ac2714c5a3296f62ef0adcff2bd7f"
+      ],
+      "ss381-q03:answer": [
+        189504,
+        21504,
+        "5c4b9f8564bcc31e9dcf9eccdd5ee9689802bf81991193cdc172f880e398ae85"
+      ],
+      "ss381-q04:prompt": [
+        211008,
+        28032,
+        "a9cd5a947ff916703ad5e85124e8e06b550db087ad43b6ab8178885f81fec929"
+      ],
+      "ss381-q04:answer": [
+        239040,
+        20160,
+        "04622ece0d4ff47c6d564dd80df33c0c85ea2f24f20390e2237d02e701cd3063"
+      ],
+      "ss381-q05:prompt": [
+        259200,
+        18816,
+        "c1067c535306005bc73e9be9cdc7de22b1e4cb3ee9169462cc0563ec178d8699"
+      ],
+      "ss381-q05:answer": [
+        278016,
+        20352,
+        "e8fd29deb5d300f5a23b52510311b63b4e363742b56bb907735bd7b93ccdf972"
+      ],
+      "ss381-q06:prompt": [
+        298368,
+        22080,
+        "81f7a8d0331ad6b3142d5c498711874a218f06abeda317932b189ad299b36267"
+      ],
+      "ss381-q06:answer": [
+        320448,
+        22080,
+        "ad033b4f3a44bea0e689cbfb7a2a79ddc290ebb398ddfe9119ff8a76889cf848"
+      ],
+      "ss381-q07:prompt": [
+        342528,
+        20160,
+        "6a398f13af53fa514322f8e14bc6b0c9e5498112baad611d27474818e8ff6d1e"
+      ],
+      "ss381-q07:answer": [
+        362688,
+        21312,
+        "ecc225aa06455311086f49530795c331834341f3e6364f5013dcd154e5b662cf"
+      ],
+      "ss381-q08:prompt": [
+        384000,
+        24960,
+        "09056dddc70fe68ef7047e0dbf68991108f0e3282d791809f1e1ec7de4e4f34c"
+      ],
+      "ss381-q08:answer": [
+        408960,
+        25920,
+        "33f09f5739f844eac7787385725cba8ab94ea2f5800ea3dddd99b503e73bc4f8"
+      ],
+      "ss381-q09:prompt": [
+        434880,
+        18432,
+        "815a4b4c007822cc24b912ecbd0adffac027e78799a3fb12c855d1920c086c5c"
+      ],
+      "ss381-q09:answer": [
+        453312,
+        19392,
+        "c105ea15fda29672b0299bccd8f52ef69cef7232b2cf753d61d0d3130d619666"
+      ],
+      "ss381-q10:prompt": [
+        472704,
+        26880,
+        "d934f0d0693803760e373236447fba5eda3096e7193579bd6a6fb55b0053895f"
+      ],
+      "ss381-q10:answer": [
+        499584,
+        26688,
+        "cd1913276432a56affe9b5cd2a99a8840faf5aeee0721f9a6794a736861c84ac"
+      ],
+      "ss381-q11:prompt": [
+        526272,
+        32256,
+        "03ac80106e9d340e9ee0b366f858529fa9b229fd838cda67322da9307573da03"
+      ],
+      "ss381-q11:answer": [
+        558528,
+        24000,
+        "bfdb363b0a2cc2377cea37d113d7b03dc1bd850dd2adcfe34266337539e736e4"
+      ],
+      "ss381-q12:prompt": [
+        582528,
+        28416,
+        "54eeb621de29f97fb1a013a6f356c5f7cc323a8d00c5ee7b30d1a333974023d9"
+      ],
+      "ss381-q12:answer": [
+        610944,
+        29376,
+        "44fcaa7a05173e4e758872d64934d52bcdde571ef83dcff0586dcf711b4d084c"
+      ],
+      "ss381-q13:prompt": [
+        640320,
+        27648,
+        "2a020d265ea3380a29e54c5137866de7edf23b4a2fc9d604dd4f3ceeeadd62df"
+      ],
+      "ss381-q13:answer": [
+        667968,
+        23232,
+        "b8d20b88532b97366f46327bc44605d6170fb21ac964fdb4d48cddc357433a34"
+      ],
+      "ss381-q14:prompt": [
+        691200,
+        22464,
+        "fac148c7b2aeb245f996f6f12fa0520c672298d6491b45e8811495cf57c73060"
+      ],
+      "ss381-q14:answer": [
+        713664,
+        23232,
+        "ead1d473c5e01f7e64f0fd3620aa4830a3216ee27048ebfca8a8c82ba2a6b8c7"
+      ],
+      "ss381-q15:prompt": [
+        736896,
+        27264,
+        "5276885b45acdb7cc47dbc65108b0ec824557444ada4e3455d2e717bde68f7d2"
+      ],
+      "ss381-q15:answer": [
+        764160,
+        27072,
+        "86a10fa79f7575bd20f741a8569a09e0af63ae05eb286cf1000d6f66a1d8eacd"
+      ],
+      "ss381-q16:prompt": [
+        791232,
+        24576,
+        "5674ddf36bc46a7b72cf3a205acf936b3d68cbbac993e2c01246196ff662aba3"
+      ],
+      "ss381-q16:answer": [
+        815808,
+        33984,
+        "5ddf9992af6b0b561c87d48f8307a9ac2ad9bc0a5b16d944526591d67e93d925"
+      ],
+      "ss381-q17:prompt": [
+        849792,
+        25344,
+        "2170dc813e4337aed6780bb033cdc71cd1c2abb9d341a8ba905460f4cffd86e6"
+      ],
+      "ss381-q17:answer": [
+        875136,
+        26688,
+        "4dbd3db52fb182d87e3e1958bad8e1f83be731b4b3c9a7022e02a66680d490f0"
+      ],
+      "ss381-q18:prompt": [
+        901824,
+        31296,
+        "65d755d777a324d38c955de152e4965c131dd86691adf3732cf4cd2bc3ec002c"
+      ],
+      "ss381-q18:answer": [
+        933120,
+        33024,
+        "d4c12e42b2dd6378f6165235943888d6908d05f3c0be9a2704e2db14f9a3135a"
+      ],
+      "ss381-q19:prompt": [
+        966144,
+        25728,
+        "8ddf3fc15fce7f368a84ade043b2c462d8e79f9f6abe9828d6bc7b3dd032cec5"
+      ],
+      "ss381-q19:answer": [
+        991872,
+        34752,
+        "7b45434cb00a228551232bf68836def72fc35e5de9d513080dbea52b4c535f8b"
+      ],
+      "ss381-q20:prompt": [
+        1026624,
+        25920,
+        "ca11800d6e385f24dadb6ee9fbc40e87a9293d8394c18e03a0d96132f8aad634"
+      ],
+      "ss381-q20:answer": [
+        1052544,
+        25728,
+        "dfaf7d99c644f95ecf96817d860bd5048944a48ac1baa225187969feb91f2394"
+      ],
+      "ss381-q21:prompt": [
+        1078272,
+        31296,
+        "a8238c58fdfa6302ee4b65bd5e757067e6dcb0bdcd91fe35e0a3e4d030c2dca7"
+      ],
+      "ss381-q21:answer": [
+        1109568,
+        38400,
+        "1be3ddbdf8bddfddaa67539df28cf6828ebce5737e4d2090fb4fe3d97d160611"
+      ],
+      "ss381-q22:prompt": [
+        1147968,
+        26880,
+        "a1e4ed2004e113650ebe775e37c98951d12f61a20a1eddd26a86a2646d0f5418"
+      ],
+      "ss381-q22:answer": [
+        1174848,
+        27840,
+        "11ba6604f96051cb5ffa4fccb13c60d37ac41f4e20823d2fc1eb165f161c134b"
+      ],
+      "ss381-q23:prompt": [
+        1202688,
+        29568,
+        "040cb7d07a89b7c01c3231927d0cd1eb8544a0fe7eff1b811ff7c276e89522f9"
+      ],
+      "ss381-q23:answer": [
+        1232256,
+        39168,
+        "3caa734add8cc627eb11a174e7c37ebf74840127a4011de41557054a7fec06e9"
+      ],
+      "ss381-q24:prompt": [
+        1271424,
+        38400,
+        "4d0fed87a32e9b5749ab12479c86d08549bc6efa4a4fce9743614a4f36988edc"
+      ],
+      "ss381-q24:answer": [
+        1309824,
+        28032,
+        "4e05ee0f09877a8cd1dc37f9b8e8ed38c0e12c9fb680b7e3ab4cc017aeb13aed"
+      ],
+      "ss381-q25:prompt": [
+        1337856,
+        28800,
+        "8f247da89db58283a9bd46a1878b941d60b594825c329e0e040ea5cbb26f7897"
+      ],
+      "ss381-q25:answer": [
+        1366656,
+        28608,
+        "305f58cd9263ef926036d4b36ff8110d24fa4d1810a0018396c01aeb20eb1a9f"
+      ],
+      "ss381-q26:prompt": [
+        1395264,
+        30144,
+        "5a1ef28a9a8e2cff6d2e4c6759c147e6e052da10fe8aa2887e5279a5144b895a"
+      ],
+      "ss381-q26:answer": [
+        1425408,
+        35328,
+        "ad203d128e9665b65e87e3638a640212ad5f0f1225124aae657d1282d455eedb"
+      ],
+      "ss381-q27:prompt": [
+        1460736,
+        31680,
+        "0043b365a662a59dcc37fd1ce8b41919f6cb0f795ee1d8404bee587de112e9be"
+      ],
+      "ss381-q27:answer": [
+        1492416,
+        33216,
+        "948d65aa7a34959cef990c37ce61a23181a0fe122828544b8909bfe4cfbe49d1"
+      ],
+      "ss381-q28:prompt": [
+        1525632,
+        33216,
+        "e58d7f6aa7cc23e5f997e437ed1d7593b832e3e12e5a31dc6b1e625c3ba11dda"
+      ],
+      "ss381-q28:answer": [
+        1558848,
+        29568,
+        "6c6f3dd4cc857a4c1e787f8bf6ecd3a03daf40ae3136edc95ab28fa939475fef"
+      ],
+      "ss381-q29:prompt": [
+        1588416,
+        33408,
+        "d39e1cb2c3cd94733268266227d99ff6dcbbfa158281837f7fa63056f13fd9aa"
+      ],
+      "ss381-q29:answer": [
+        1621824,
+        42816,
+        "fa85e1e5cb2c3caedc68cdcccaf45371954646cd6531f58d0b82fbcb218b796d"
+      ],
+      "ss381-q30:prompt": [
+        1664640,
+        32832,
+        "22bbb1ec2b7da1b7d3adc48df6af1867b81007cd2372d11aceff999ba308a1d6"
+      ],
+      "ss381-q30:answer": [
+        1697472,
+        32256,
+        "ea3ce8400e83e6fb9b4ccb3545d23ebb422a266f70a51bb1c551c87c91315479"
+      ],
+      "ss381-q31:prompt": [
+        1729728,
+        27648,
+        "96235a5296801430c7719da80cee76930adfb3c5b4fc9c70c812ea038d4fb823"
+      ],
+      "ss381-q31:answer": [
+        1757376,
+        37440,
+        "709d831d54bb2c6916e5667fc889d2f2d08f40ced6810b0c6e3198525d5e3520"
+      ],
+      "ss381-q32:prompt": [
+        1794816,
+        29376,
+        "96982f46def2a289b6b79c776baca4788f1a6a0d8eb918f7934729feac16f6fa"
+      ],
+      "ss381-q32:answer": [
+        1824192,
+        28608,
+        "b1dd642fb9f1fcff7a27e4095dc13c519f8d9a2ccaad50895da5472d4415fcda"
+      ],
+      "ss381-q33:prompt": [
+        1852800,
+        33792,
+        "deac434e6688d0d105b99b7a77ba4880dc7960b7573d75808f4302c66a15a22c"
+      ],
+      "ss381-q33:answer": [
+        1886592,
+        35136,
+        "922232723ccf47a55f14780667c2ff36d264c8be1c850c9a2edda4a515ecb991"
+      ],
+      "ss381-q34:prompt": [
+        1921728,
+        30720,
+        "2ffe633a4c37930064dee9ec2c0989fa276da40eab426fce36fc302f2a6563c2"
+      ],
+      "ss381-q34:answer": [
+        1952448,
+        39744,
+        "0a8b9f2cdf7551f64d1ee9bf322f224d4f0c9a8fba9ab824bd8ff2e092796b31"
+      ],
+      "ss381-q35:prompt": [
+        1992192,
+        30528,
+        "a25fa8d5828160cfedfe8192342782f218472d79ebf728b2aa8fd9791f5256d5"
+      ],
+      "ss381-q35:answer": [
+        2022720,
+        31104,
+        "00eae7fb64cb9c5bb11aa969289c67eec89d08b487356fbab71d64f9fbe04c17"
+      ],
+      "ss381-q36:prompt": [
+        2053824,
+        37440,
+        "da38ed05e68f64dcfc61e6a4766f1b5cfd877cbe331d10b485329b8facf87222"
+      ],
+      "ss381-q36:answer": [
+        2091264,
+        42048,
+        "8399db03b94c7def66a2494ed10ff700138887abae28cc31e778674088a66782"
+      ],
+      "ss381-q37:prompt": [
+        2133312,
+        36864,
+        "d1cfd5c8296a6103d8c67f4279b6295027c428607f968d3a7122b05bfc7856e6"
+      ],
+      "ss381-q37:answer": [
+        2170176,
+        28608,
+        "b37f0b805537008664eb34c4987e6def1adef540b5d388835d3140279e0aa164"
+      ],
+      "ss381-q38:prompt": [
+        2198784,
+        38208,
+        "8d2279b0e711f831321ca3b531cfb4eb95a7bc1ab807b92c75fd7ec233c17d17"
+      ],
+      "ss381-q38:answer": [
+        2236992,
+        42048,
+        "424a71e59323b83300dac2e3943e49d1f9f94505558312432d81f6f8a87eaf18"
+      ],
+      "ss381-q39:prompt": [
+        2279040,
+        30144,
+        "038a5c2be0d7d4bf7193909fde0dc83d8093847bd54179cd8254310a02386417"
+      ],
+      "ss381-q39:answer": [
+        2309184,
+        29760,
+        "e810b256c0816691546ef7fca09b7f15e0543d046ee7d9f9718b9d7b32ce068b"
+      ],
+      "ss381-q40:prompt": [
+        2338944,
+        36672,
+        "09fb21be40f5ab534a5b5a3359e718c4c1e25fb03c116f7e1045029494463fbb"
+      ],
+      "ss381-q40:answer": [
+        2375616,
+        45120,
+        "96f90e96050c8c6d69ce68d368d87e85c78ab05c6b38c471d56ccdfdbd1b1922"
+      ],
+      "ss381-q41:prompt": [
+        2420736,
+        39360,
+        "72135580d3d1f96df27c2ce030ff43633178208799735fa01a55187540d5dd5d"
+      ],
+      "ss381-q41:answer": [
+        2460096,
+        41280,
+        "76bd404a8a17c3c9ffb057ff1934b4775c91cb7c12c123873f2eeb0584a3b072"
+      ],
+      "ss381-q42:prompt": [
+        2501376,
+        43584,
+        "8a83d781dd1f68c1b455892c4a162b0d3c05e8f64699ced3cce5bef3776b556b"
+      ],
+      "ss381-q42:answer": [
+        2544960,
+        47040,
+        "ef5fa35d7891bf1f0f87fe2d5d01dbcf35b3101281dc6c87ab79cc83a31908be"
+      ],
+      "ss381-q43:prompt": [
+        2592000,
+        36864,
+        "8c8d72c1df9c321c8b7f87d76cf7b7d3cfd166af9df5f8118541f5ce02bfad1f"
+      ],
+      "ss381-q43:answer": [
+        2628864,
+        37248,
+        "ede69df59ae872d2075cede66d7798a566520c65799563a47a8805fc85061f93"
+      ],
+      "ss381-q44:prompt": [
+        2666112,
+        36672,
+        "6ab399a8f28053674fbb9f47882383af4e427e2154780f3ab33489e8c0036000"
+      ],
+      "ss381-q44:answer": [
+        2702784,
+        44736,
+        "eeb8eabcfc16e89a460df56a186154e9871799a05e7861fbf87715e91d41f749"
+      ],
+      "ss381-q45:prompt": [
+        2747520,
+        36672,
+        "ee06f8d90ebd4f65c698b19372c245aedb446ee76e2bb637dfbf1f1b4a97957c"
+      ],
+      "ss381-q45:answer": [
+        2784192,
+        45504,
+        "09c802173cec7dffd721e8c57980fc9333dd675b8af1fd9eb41e460c3717d128"
+      ],
+      "ss381-q46:prompt": [
+        2829696,
+        40512,
+        "ebc5b96a37e192703f0ced70029c81edfe47fe37b4da1499e11882095ffad8ed"
+      ],
+      "ss381-q46:answer": [
+        2870208,
+        29760,
+        "73c4c6b121951ed98375b40c6dfa32350bbea1a6e2b85f99e3e51618d3bc6a23"
+      ],
+      "ss381-q47:prompt": [
+        2899968,
+        33216,
+        "c172464a0751dca1a71f98aaf88eaf2dbac7273691fa100554787bb5c0103992"
+      ],
+      "ss381-q47:answer": [
+        2933184,
+        34944,
+        "909eef289e3702f92243eb7e86c292cbc346be149a0531ab93b464ad037675b4"
+      ],
+      "ss381-q48:prompt": [
+        2968128,
+        37632,
+        "b7da10928cc36278c64f78d715297f263ec02891c6d7b0576919c6447e4afad8"
+      ],
+      "ss381-q48:answer": [
+        3005760,
+        45888,
+        "cbccbeda891d4afe0477b9c6d5915781b7b6b476c46337f1fcea28c600dc6d00"
+      ],
+      "ss381-q49:prompt": [
+        3051648,
+        36288,
+        "98be9e2ec72a643cd053e745373f0edc5bbfe66d0ccf96b3dccf802d3d7056d8"
+      ],
+      "ss381-q49:answer": [
+        3087936,
+        36864,
+        "25901d5e87cff0a4e4466d34bb6a8cfcd377fa84d210f5f66098acc8b5d9523f"
+      ],
+      "ss381-q50:prompt": [
+        3124800,
+        41472,
+        "0b89dc52d74df5e213b2f124449f2c3349a6013cc6c30d6ac026b300205195f2"
+      ],
+      "ss381-q50:answer": [
+        3166272,
+        48768,
+        "7719d3701564b28235f6a2b1759a38d3db15078d2c48f7b64f5fc43a6ecf9727"
+      ]
+    }
+  }
+}

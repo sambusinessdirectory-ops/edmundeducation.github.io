@@ -1,0 +1,1742 @@
+{
+  "id": "ss360",
+  "order": 360,
+  "slug": "how-would-you-feel-about",
+  "title": "「How would you feel about + V-ing?」徵詢對方對建議的看法",
+  "titleZh": "「How would you feel about + V-ing?」徵詢對方對建議的看法",
+  "titleEn": "Using “How would you feel about + V-ing?” to sound someone out",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss360-formula-01",
+      "formula": "How would you feel about + V-ing + other information?",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss360-example-01",
+      "en": "How would you feel about postponing the meeting?",
+      "zh": "你覺得把會議延期怎麼樣？",
+      "highlight": "How would you feel about postponing"
+    },
+    {
+      "id": "ss360-example-02",
+      "en": "How would you feel about sharing a flat with me?",
+      "zh": "你覺得和我合租一個單位怎麼樣？",
+      "highlight": "How would you feel about sharing"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss360-benefit-01",
+      "zh": "計劃還未落實時，你可以先聽聽對方的反應。「We are moving on Friday.」聽來已成定局。「How would you feel about moving on Friday?」卻給對方機會提出其他日子。",
+      "en": "You can hear someone's reaction before deciding. “We are moving on Friday” sounds settled. “How would you feel about moving on Friday?” gives the listener a chance to suggest another day.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss360-benefit-02",
+      "zh": "用 How 開始的問題，對方可以說出自己期待或擔心的地方。例如問及合租，對方可以回答「I like the idea, but I'm worried about the rent.」，讓你知道下一步要商量甚麼。",
+      "en": "A question beginning with “How” invites hopes and concerns. When you ask about sharing a flat, “I like the idea, but I'm worried about the rent” tells you what to discuss next.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss360-benefit-03",
+      "zh": "想知道對方是否願意試做一件新事，可以先提出一個小步驟。例如加上「for one week」，便能讓對方只考慮試行一星期，毋須立即作出長遠承諾。",
+      "en": "When you want to suggest trying something new, you can propose a small first step. Adding “for one week” lets the listener consider a trial without making a long-term commitment.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss360-benefit-04",
+      "zh": "同一個建議若有兩個相連的步驟，可以把兩個動作放在同一個問句裏。對方聽完完整安排，再說整個計劃是否合意。",
+      "en": "If a proposal has two linked steps, put both actions in one question. The listener can hear the whole arrangement before saying how they feel about it.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss360-rule-01",
+      "zh": "問對方對一項建議有甚麼看法，用「How would you feel about」開首。would 放在 you 前面，feel 用原形。句末加問號。",
+      "en": "To ask for someone's reaction to a proposal, start with “How would you feel about”. Put “would” before “you”, use the base verb “feel” and finish with a question mark.",
+      "examples": [
+        "How would you feel about joining the choir?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss360-rule-02",
+      "zh": "這裏 about 是介詞，後面若接動作，便用動詞的 -ing 形式。像 leave 這類動詞要先去掉不發音的 e。單音節動詞若以一個元音字母加一個輔音字母結尾，通常要雙寫最後一個字母。字尾的 w、x 和 y 不雙寫。",
+      "en": "“About” is a preposition. Use the -ing form for an action after it. Drop the silent “e” in verbs like “leave”. If a one-syllable verb ends in one vowel letter and one consonant letter, usually double the last letter. Do not double a final “w”, “x” or “y”.",
+      "examples": [
+        "leave → leaving",
+        "run → running",
+        "play → playing"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss360-rule-03",
+      "zh": "留意動作由誰做。問「How would you feel about joining us?」時，是邀請對方加入我們。若原句提到和誰一起做，請保留「with me」或「with us」等字眼。",
+      "en": "Check who will act. “How would you feel about joining us?” invites the listener to join the speaker's group. Keep expressions such as “with me” and “with us” when the proposal names a companion.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss360-rule-04",
+      "zh": "若建議不做某事，在動詞的 -ing 形式前加 not。若對方是接受動作的人，用「being + 過去分詞」。比較下列兩句，留意誰在拍照。",
+      "en": "Put “not” before the -ing form to suggest leaving something undone. If the listener receives the action, use “being” with a past participle. Compare who takes the photograph in these questions.",
+      "examples": [
+        "How would you feel about taking a photo?",
+        "How would you feel about being photographed?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss360-rule-05",
+      "zh": "兩個動作同屬一項建議時，and 後面的動詞也要用 -ing 形式。若第二個動作交代目的，則保留表示目的的 to 和動詞原形。",
+      "en": "Use another -ing form after “and” for a second part of the proposal. If the next action gives the purpose, keep “to” and a base verb.",
+      "examples": [
+        "How would you feel about walking to the beach and swimming there?",
+        "How would you feel about walking to the beach to watch the sunset?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss360-rule-06",
+      "zh": "問「How do you feel about working here?」可以是問對方目前在這裏工作的感受。用 would 則可以讓對方想像在這裏工作會有甚麼感受。先看清楚原句是否在提出建議。",
+      "en": "“How do you feel about working here?” can ask about someone's present experience. With “would”, you can invite them to imagine working here. Check that the original sentence is proposing an idea.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「How would you feel about」加動詞的 -ing 形式，把每項建議改寫成一個問句，徵詢對方的看法。",
+      "保留原意，包括參與的人、時間、地點、選擇和條件。如有兩句，請把建議和徵詢意見的部分合併。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each proposal as one question using “How would you feel about” followed by the -ing form of the verb.",
+      "Keep the meaning, including the people involved, time, place, alternatives and conditions. If there are two sentences, combine the suggestion and the request for a reaction.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss360-q01",
+      "number": 1,
+      "prompt": "What do you think about taking the ferry?",
+      "promptZh": "你對乘渡輪有甚麼看法？",
+      "starter": "How",
+      "answer": "How would you feel about taking the ferry?",
+      "answerZh": "你覺得乘渡輪怎麼樣？",
+      "highlight": "How would you feel about taking the ferry?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q02",
+      "number": 2,
+      "prompt": "How about eating outside?",
+      "promptZh": "在戶外吃飯好嗎？",
+      "starter": "How",
+      "answer": "How would you feel about eating outside?",
+      "answerZh": "你覺得在戶外吃飯怎麼樣？",
+      "highlight": "How would you feel about eating outside?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q03",
+      "number": 3,
+      "prompt": "How does playing tennis sound to you?",
+      "promptZh": "你覺得打網球怎麼樣？",
+      "starter": "How",
+      "answer": "How would you feel about playing tennis?",
+      "answerZh": "你覺得打網球怎麼樣？",
+      "highlight": "How would you feel about playing tennis?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q04",
+      "number": 4,
+      "prompt": "Do you like the idea of getting a cat?",
+      "promptZh": "你喜歡養貓這個主意嗎？",
+      "starter": "How",
+      "answer": "How would you feel about getting a cat?",
+      "answerZh": "你覺得養一隻貓怎麼樣？",
+      "highlight": "How would you feel about getting a cat?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q05",
+      "number": 5,
+      "prompt": "Would you be open to changing seats?",
+      "promptZh": "你願意考慮調位嗎？",
+      "starter": "How",
+      "answer": "How would you feel about changing seats?",
+      "answerZh": "你覺得調位怎麼樣？",
+      "highlight": "How would you feel about changing seats?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q06",
+      "number": 6,
+      "prompt": "What do you think of learning to swim?",
+      "promptZh": "你對學游泳有甚麼看法？",
+      "starter": "How",
+      "answer": "How would you feel about learning to swim?",
+      "answerZh": "你覺得學游泳怎麼樣？",
+      "highlight": "How would you feel about learning to swim?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q07",
+      "number": 7,
+      "prompt": "Would you consider starting early?",
+      "promptZh": "你會考慮提早開始嗎？",
+      "starter": "How",
+      "answer": "How would you feel about starting early?",
+      "answerZh": "你覺得提早開始怎麼樣？",
+      "highlight": "How would you feel about starting early?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q08",
+      "number": 8,
+      "prompt": "How about staying another night?",
+      "promptZh": "多住一晚好嗎？",
+      "starter": "How",
+      "answer": "How would you feel about staying another night?",
+      "answerZh": "你覺得多住一晚怎麼樣？",
+      "highlight": "How would you feel about staying another night?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q09",
+      "number": 9,
+      "prompt": "How does joining our band sound to you?",
+      "promptZh": "你覺得加入我們的樂隊怎麼樣？",
+      "starter": "How",
+      "answer": "How would you feel about joining our band?",
+      "answerZh": "你覺得加入我們的樂隊怎麼樣？",
+      "highlight": "How would you feel about joining our band?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q10",
+      "number": 10,
+      "prompt": "Would you like to come with us?",
+      "promptZh": "你想和我們一起來嗎？",
+      "starter": "How",
+      "answer": "How would you feel about coming with us?",
+      "answerZh": "你覺得和我們一起來怎麼樣？",
+      "highlight": "How would you feel about coming with us?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q11",
+      "number": 11,
+      "prompt": "Would you be open to playing in a different position on the team?",
+      "promptZh": "你願意考慮在球隊中試打另一個位置嗎？",
+      "starter": "How",
+      "answer": "How would you feel about playing in a different position on the team?",
+      "answerZh": "你覺得在球隊中試打另一個位置怎麼樣？",
+      "highlight": "How would you feel about playing in a different position on the team?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q12",
+      "number": 12,
+      "prompt": "What do you think about cycling to school with me?",
+      "promptZh": "你對和我一起踩單車上學有甚麼看法？",
+      "starter": "How",
+      "answer": "How would you feel about cycling to school with me?",
+      "answerZh": "你覺得和我一起踩單車上學怎麼樣？",
+      "highlight": "How would you feel about cycling to school with me?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q13",
+      "number": 13,
+      "prompt": "Would you like to make your own birthday cards?",
+      "promptZh": "你想親手做生日卡嗎？",
+      "starter": "How",
+      "answer": "How would you feel about making your own birthday cards?",
+      "answerZh": "你覺得親手做生日卡怎麼樣？",
+      "highlight": "How would you feel about making your own birthday cards?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss360-q14",
+      "number": 14,
+      "prompt": "Do you like the idea of renting a suit for the wedding?",
+      "promptZh": "你喜歡租西裝出席婚禮這個主意嗎？",
+      "starter": "How",
+      "answer": "How would you feel about renting a suit for the wedding?",
+      "answerZh": "你覺得租一套西裝出席婚禮怎麼樣？",
+      "highlight": "How would you feel about renting a suit for the wedding?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q15",
+      "number": 15,
+      "prompt": "How about putting the tent under that tree?",
+      "promptZh": "把帳篷搭在那棵樹下好嗎？",
+      "starter": "How",
+      "answer": "How would you feel about putting the tent under that tree?",
+      "answerZh": "你覺得把帳篷搭在那棵樹下怎麼樣？",
+      "highlight": "How would you feel about putting the tent under that tree?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q16",
+      "number": 16,
+      "prompt": "Would you consider taking a course in first aid?",
+      "promptZh": "你會考慮修讀急救課程嗎？",
+      "starter": "How",
+      "answer": "How would you feel about taking a course in first aid?",
+      "answerZh": "你覺得修讀急救課程怎麼樣？",
+      "highlight": "How would you feel about taking a course in first aid?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q17",
+      "number": 17,
+      "prompt": "How does singing the first song on your own sound to you?",
+      "promptZh": "你覺得第一首歌由你獨唱怎麼樣？",
+      "starter": "How",
+      "answer": "How would you feel about singing the first song on your own?",
+      "answerZh": "你覺得第一首歌由你獨唱怎麼樣？",
+      "highlight": "How would you feel about singing the first song on your own?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q18",
+      "number": 18,
+      "prompt": "You could spend Sunday in Sai Kung. What do you think?",
+      "promptZh": "你可以星期日在西貢過一天。你覺得怎麼樣？",
+      "starter": "How",
+      "answer": "How would you feel about spending Sunday in Sai Kung?",
+      "answerZh": "你覺得星期日在西貢過一天怎麼樣？",
+      "highlight": "How would you feel about spending Sunday in Sai Kung?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q19",
+      "number": 19,
+      "prompt": "What do you say to helping at the book fair?",
+      "promptZh": "到書展幫忙好嗎？",
+      "starter": "How",
+      "answer": "How would you feel about helping at the book fair?",
+      "answerZh": "你覺得到書展幫忙怎麼樣？",
+      "highlight": "How would you feel about helping at the book fair?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q20",
+      "number": 20,
+      "prompt": "How do you like the idea of teaching the younger children to dance?",
+      "promptZh": "你覺得教年紀較小的孩子跳舞這個主意怎麼樣？",
+      "starter": "How",
+      "answer": "How would you feel about teaching the younger children to dance?",
+      "answerZh": "你覺得教年紀較小的孩子跳舞怎麼樣？",
+      "highlight": "How would you feel about teaching the younger children to dance?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q21",
+      "number": 21,
+      "prompt": "Would you consider working from home two days a week?",
+      "promptZh": "你會考慮每星期在家工作兩天嗎？",
+      "starter": "How",
+      "answer": "How would you feel about working from home two days a week?",
+      "answerZh": "你覺得每星期在家工作兩天怎麼樣？",
+      "highlight": "How would you feel about working from home two days a week?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q22",
+      "number": 22,
+      "prompt": "Would you like to be interviewed on the radio?",
+      "promptZh": "你想接受電台訪問嗎？",
+      "starter": "How",
+      "answer": "How would you feel about being interviewed on the radio?",
+      "answerZh": "你覺得接受電台訪問怎麼樣？",
+      "highlight": "How would you feel about being interviewed on the radio?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q23",
+      "number": 23,
+      "prompt": "How about not making any plans for Saturday?",
+      "promptZh": "星期六不安排任何活動好嗎？",
+      "starter": "How",
+      "answer": "How would you feel about not making any plans for Saturday?",
+      "answerZh": "你覺得星期六不安排任何活動怎麼樣？",
+      "highlight": "How would you feel about not making any plans for Saturday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q24",
+      "number": 24,
+      "prompt": "How does going for a run before breakfast sound to you?",
+      "promptZh": "你覺得早餐前去跑步怎麼樣？",
+      "starter": "How",
+      "answer": "How would you feel about going for a run before breakfast?",
+      "answerZh": "你覺得早餐前去跑步怎麼樣？",
+      "highlight": "How would you feel about going for a run before breakfast?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q25",
+      "number": 25,
+      "prompt": "You could paint your room a lighter colour. How does that sound?",
+      "promptZh": "你可以把自己的房間髹成較淺的顏色。你覺得怎麼樣？",
+      "starter": "How",
+      "answer": "How would you feel about painting your room a lighter colour?",
+      "answerZh": "你覺得把自己的房間髹成較淺的顏色怎麼樣？",
+      "highlight": "How would you feel about painting your room a lighter colour?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q26",
+      "number": 26,
+      "prompt": "Would you be open to moving the practice from Monday to Thursday?",
+      "promptZh": "你願意考慮把練習由星期一改到星期四嗎？",
+      "starter": "How",
+      "answer": "How would you feel about moving the practice from Monday to Thursday?",
+      "answerZh": "你覺得把練習由星期一改到星期四怎麼樣？",
+      "highlight": "How would you feel about moving the practice from Monday to Thursday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss360-q27",
+      "number": 27,
+      "prompt": "What do you think of buying fresh fruit and making your own juice?",
+      "promptZh": "你對買新鮮水果回來自己榨果汁有甚麼看法？",
+      "starter": "How",
+      "answer": "How would you feel about buying fresh fruit and making your own juice?",
+      "answerZh": "買新鮮水果回來自己榨果汁，你覺得怎麼樣？",
+      "highlight": "How would you feel about buying fresh fruit and making your own juice?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q28",
+      "number": 28,
+      "prompt": "What do you say to meeting us at the library after school?",
+      "promptZh": "放學後在圖書館和我們會合好嗎？",
+      "starter": "How",
+      "answer": "How would you feel about meeting us at the library after school?",
+      "answerZh": "你覺得放學後在圖書館和我們會合怎麼樣？",
+      "highlight": "How would you feel about meeting us at the library after school?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q29",
+      "number": 29,
+      "prompt": "Do you like the idea of turning off your phone to help you concentrate?",
+      "promptZh": "你喜歡關掉手機讓自己專心一點這個主意嗎？",
+      "starter": "How",
+      "answer": "How would you feel about turning off your phone to help you concentrate?",
+      "answerZh": "你覺得關掉手機讓自己專心一點怎麼樣？",
+      "highlight": "How would you feel about turning off your phone to help you concentrate?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q30",
+      "number": 30,
+      "prompt": "Instead of walking all the way, would you consider taking the tram?",
+      "promptZh": "你會考慮改乘電車，不走完整段路嗎？",
+      "starter": "How",
+      "answer": "How would you feel about taking the tram instead of walking all the way?",
+      "answerZh": "不走完整段路，改乘電車，你覺得怎麼樣？",
+      "highlight": "How would you feel about taking the tram instead of walking all the way?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q31",
+      "number": 31,
+      "prompt": "If our captain agrees, would you like to play in goal?",
+      "promptZh": "如果隊長同意，你想當守門員嗎？",
+      "starter": "How",
+      "answer": "How would you feel about playing in goal if our captain agrees?",
+      "answerZh": "如果隊長同意，你覺得當守門員怎麼樣？",
+      "highlight": "How would you feel about playing in goal if our captain agrees?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q32",
+      "number": 32,
+      "prompt": "Would you consider giving up sweets for a month to raise money?",
+      "promptZh": "你會考慮戒吃糖果一個月來籌款嗎？",
+      "starter": "How",
+      "answer": "How would you feel about giving up sweets for a month to raise money?",
+      "answerZh": "你覺得戒吃糖果一個月來籌款怎麼樣？",
+      "highlight": "How would you feel about giving up sweets for a month to raise money?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q33",
+      "number": 33,
+      "prompt": "What do you think about being given a bigger part in the play?",
+      "promptZh": "你對獲安排在劇中擔任戲份較重的角色有甚麼看法？",
+      "starter": "How",
+      "answer": "How would you feel about being given a bigger part in the play?",
+      "answerZh": "如果安排你在劇中演一個戲份較重的角色，你覺得怎麼樣？",
+      "highlight": "How would you feel about being given a bigger part in the play?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q34",
+      "number": 34,
+      "prompt": "You could look after my rabbit while I am away. How would you like that?",
+      "promptZh": "我外出期間，你可以照顧我的兔子。你覺得這個主意怎麼樣？",
+      "starter": "How",
+      "answer": "How would you feel about looking after my rabbit while I am away?",
+      "answerZh": "我外出期間，由你照顧我的兔子，你覺得怎麼樣？",
+      "highlight": "How would you feel about looking after my rabbit while I am away?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q35",
+      "number": 35,
+      "prompt": "Would you be open to sharing the cost of the materials with a classmate?",
+      "promptZh": "你願意考慮和一位同學分擔材料費嗎？",
+      "starter": "How",
+      "answer": "How would you feel about sharing the cost of the materials with a classmate?",
+      "answerZh": "你覺得和一位同學分擔材料費怎麼樣？",
+      "highlight": "How would you feel about sharing the cost of the materials with a classmate?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q36",
+      "number": 36,
+      "prompt": "How do you like the idea of not using the car for the whole weekend?",
+      "promptZh": "你覺得整個週末都不用車這個主意怎麼樣？",
+      "starter": "How",
+      "answer": "How would you feel about not using the car for the whole weekend?",
+      "answerZh": "你覺得整個週末都不用車怎麼樣？",
+      "highlight": "How would you feel about not using the car for the whole weekend?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q37",
+      "number": 37,
+      "prompt": "Would you like to write the words and let us write the music?",
+      "promptZh": "你想自己填詞，讓我們作曲嗎？",
+      "starter": "How",
+      "answer": "How would you feel about writing the words and letting us write the music?",
+      "answerZh": "由你填詞，讓我們作曲，你覺得怎麼樣？",
+      "highlight": "How would you feel about writing the words and letting us write the music?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q38",
+      "number": 38,
+      "prompt": "Instead of booking a restaurant, how about inviting everyone here?",
+      "promptZh": "不訂餐廳，改為邀請大家來這裏好嗎？",
+      "starter": "How",
+      "answer": "How would you feel about inviting everyone here instead of booking a restaurant?",
+      "answerZh": "不訂餐廳，改為邀請大家來這裏，你覺得怎麼樣？",
+      "highlight": "How would you feel about inviting everyone here instead of booking a restaurant?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q39",
+      "number": 39,
+      "prompt": "What do you say to joining us for a short walk along the harbour?",
+      "promptZh": "和我們一起到海旁散一會兒步好嗎？",
+      "starter": "How",
+      "answer": "How would you feel about joining us for a short walk along the harbour?",
+      "answerZh": "你覺得和我們一起到海旁散一會兒步怎麼樣？",
+      "highlight": "How would you feel about joining us for a short walk along the harbour?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss360-q40",
+      "number": 40,
+      "prompt": "If someone can cover for you, would you consider taking the afternoon off?",
+      "promptZh": "如果有人可以替你當值，你會考慮下午放假嗎？",
+      "starter": "How",
+      "answer": "How would you feel about taking the afternoon off if someone can cover for you?",
+      "answerZh": "如果有人可以替你當值，你覺得下午放假怎麼樣？",
+      "highlight": "How would you feel about taking the afternoon off if someone can cover for you?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss360-q41",
+      "number": 41,
+      "prompt": "You could lead the group that wants to take the shorter route. What do you think?",
+      "promptZh": "你可以帶領想走較短路線的那一組。你覺得怎麼樣？",
+      "starter": "How",
+      "answer": "How would you feel about leading the group that wants to take the shorter route?",
+      "answerZh": "由你帶領想走較短路線的那一組，你覺得怎麼樣？",
+      "highlight": "How would you feel about leading the group that wants to take the shorter route?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss360-q42",
+      "number": 42,
+      "prompt": "Would you like to be filmed while you show the children how to make bread?",
+      "promptZh": "你示範做麵包給孩子看時，想讓人拍攝嗎？",
+      "starter": "How",
+      "answer": "How would you feel about being filmed while you show the children how to make bread?",
+      "answerZh": "你示範做麵包給孩子看時，如果有人拍攝你，你覺得怎麼樣？",
+      "highlight": "How would you feel about being filmed while you show the children how to make bread?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss360-q43",
+      "number": 43,
+      "prompt": "If the centre stays open late, would you be open to helping us sort the books?",
+      "promptZh": "如果中心延長開放時間，你願意考慮幫我們把書分類嗎？",
+      "starter": "How",
+      "answer": "How would you feel about helping us sort the books if the centre stays open late?",
+      "answerZh": "如果中心延長開放時間，你覺得幫我們把書分類怎麼樣？",
+      "highlight": "How would you feel about helping us sort the books if the centre stays open late?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss360-q44",
+      "number": 44,
+      "prompt": "What do you think about trying the new app for a week before you pay for it?",
+      "promptZh": "你對先試用這個新應用程式一星期，然後才付款有甚麼看法？",
+      "starter": "How",
+      "answer": "How would you feel about trying the new app for a week before you pay for it?",
+      "answerZh": "先試用這個新應用程式一星期，然後才付款，你覺得怎麼樣？",
+      "highlight": "How would you feel about trying the new app for a week before you pay for it?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss360-q45",
+      "number": 45,
+      "prompt": "Instead of writing a report on the visit, would you like to give a short talk?",
+      "promptZh": "你想把參觀報告改為簡短發言嗎？",
+      "starter": "How",
+      "answer": "How would you feel about giving a short talk instead of writing a report on the visit?",
+      "answerZh": "不寫參觀報告，改為作簡短發言，你覺得怎麼樣？",
+      "highlight": "How would you feel about giving a short talk instead of writing a report on the visit?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss360-q46",
+      "number": 46,
+      "prompt": "What do you say to bringing your guitar and playing a few songs for the residents?",
+      "promptZh": "帶結他來為居民彈幾首歌好嗎？",
+      "starter": "How",
+      "answer": "How would you feel about bringing your guitar and playing a few songs for the residents?",
+      "answerZh": "你覺得帶結他來為居民彈幾首歌怎麼樣？",
+      "highlight": "How would you feel about bringing your guitar and playing a few songs for the residents?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss360-q47",
+      "number": 47,
+      "prompt": "You could stay with my aunt until your flat is ready to move into. How does that sound?",
+      "promptZh": "你可以暫住在我姨母家，直至你的單位可以入伙。你覺得怎麼樣？",
+      "starter": "How",
+      "answer": "How would you feel about staying with my aunt until your flat is ready to move into?",
+      "answerZh": "在你的單位可以入伙之前，暫住在我姨母家，你覺得怎麼樣？",
+      "highlight": "How would you feel about staying with my aunt until your flat is ready to move into?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss360-q48",
+      "number": 48,
+      "prompt": "Would you consider asking the shop to display the bags you made from old clothes?",
+      "promptZh": "你會考慮請店舖展示你用舊衣服做的袋嗎？",
+      "starter": "How",
+      "answer": "How would you feel about asking the shop to display the bags you made from old clothes?",
+      "answerZh": "請店舖展示你用舊衣服做的袋，你覺得怎麼樣？",
+      "highlight": "How would you feel about asking the shop to display the bags you made from old clothes?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss360-q49",
+      "number": 49,
+      "prompt": "If we send you the poem in advance, would you like to read it at our wedding?",
+      "promptZh": "如果我們預先把詩寄給你，你想在我們的婚禮上朗讀這首詩嗎？",
+      "starter": "How",
+      "answer": "How would you feel about reading the poem at our wedding if we send it to you in advance?",
+      "answerZh": "如果我們預先把詩寄給你，你覺得在我們的婚禮上朗讀這首詩怎麼樣？",
+      "highlight": "How would you feel about reading the poem at our wedding if we send it to you in advance?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss360-q50",
+      "number": 50,
+      "prompt": "Instead of doing it all yourself, would you consider working with a partner to plan the trip?",
+      "promptZh": "你會考慮和一位拍檔一起籌劃這次旅行，免得自己一手包辦嗎？",
+      "starter": "How",
+      "answer": "How would you feel about working with a partner to plan the trip instead of doing it all yourself?",
+      "answerZh": "這次旅行由你和一位拍檔一起籌劃，免得你一手包辦，你覺得怎麼樣？",
+      "highlight": "How would you feel about working with a partner to plan the trip instead of doing it all yourself?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "How would you feel about + V-ing + other information?",
+  "example": "How would you feel about postponing the meeting?",
+  "exampleZh": "你覺得把會議延期怎麼樣？",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss360.pdf",
+    "briefPage": 15,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "6fbb9d5f9d9d0afa590c6bf48745572685241f860de07130949b3ec6e1771470",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss360.a19b4f5ed2f1181653da83a6f5b754d3.bin",
+    "bytes": 3125184,
+    "sha256": "a19b4f5ed2f1181653da83a6f5b754d3cb16610adf0e2546e3bf492ebf18e9b3",
+    "ranges": {
+      "ss360-example-01": [
+        0,
+        25344,
+        "96bceeba8b1f8b07f4c0bac6f5ef4854cc2a4a668ceda78c6b766f38035e00d0"
+      ],
+      "ss360-example-02": [
+        25344,
+        25536,
+        "5a42727195d0690a284486ac99072e473ae59618a1dfbfe1321e2fc63ac083cb"
+      ],
+      "ss360-q01:prompt": [
+        50880,
+        22272,
+        "eab550bd01949432ac9984d910f09e32f0418f3a809a9d66f4f19cd0350a1dc5"
+      ],
+      "ss360-q01:answer": [
+        73152,
+        23808,
+        "39867b1937b597de76770f97bd3a1a73c21a07a0f212b1a91d8c05cc69662af3"
+      ],
+      "ss360-q02:prompt": [
+        96960,
+        19968,
+        "53a865aee9817d0bc89235e67702203b71da26d1ec6577262aebe68f53d328f5"
+      ],
+      "ss360-q02:answer": [
+        116928,
+        24576,
+        "4d76e60e8dce0d780bd4ce2025c63e8bab1bbce23b031be56402ba3a268719e5"
+      ],
+      "ss360-q03:prompt": [
+        141504,
+        21888,
+        "f103f4c3aa074e459a3d2e7101f63a9007aadba7a769630c958e5a364e1b036b"
+      ],
+      "ss360-q03:answer": [
+        163392,
+        22464,
+        "786a60537da2af25e5444aaae46fa02e70318b3804796763be8e6297a782ee6f"
+      ],
+      "ss360-q04:prompt": [
+        185856,
+        23616,
+        "4522b46fa8fc97721d909fc948d75822573a71f648e350f3dcc6f4847df6130c"
+      ],
+      "ss360-q04:answer": [
+        209472,
+        23232,
+        "6220067925b2216c3b3db63c0ad80133f5b99fec3aeecc3da6c2bd74cdbe64ce"
+      ],
+      "ss360-q05:prompt": [
+        232704,
+        22848,
+        "38ec01acd26e9dd54c637405b3c26e538c327b3fc2b5f3e140941870df153269"
+      ],
+      "ss360-q05:answer": [
+        255552,
+        23616,
+        "b0e17a839911c97111d771cdf6ad1407d88a7b7459ea20301be42d73bdbe2ff6"
+      ],
+      "ss360-q06:prompt": [
+        279168,
+        20928,
+        "12cf23908f5b29f1ebe86d1174812af4d9a6eb1cab0b4f1250e056e1ad5fc2e8"
+      ],
+      "ss360-q06:answer": [
+        300096,
+        23424,
+        "4e96e4a365c1baa93e33d490504b5b8c4277ea0bd09d9419db9b650814a42f1d"
+      ],
+      "ss360-q07:prompt": [
+        323520,
+        22080,
+        "1ccb434c55f53420715df85c0f3935515dd52fbd7f0987fc16a3d4b2b6edba60"
+      ],
+      "ss360-q07:answer": [
+        345600,
+        23616,
+        "070e13ae730358fd1bb0068228a061619a10c2274990529e6de9cd6971202466"
+      ],
+      "ss360-q08:prompt": [
+        369216,
+        20544,
+        "7bd6fefd590cbbcc00f1da21deef8498ee64968717ccb4618af7ec39c5d2deac"
+      ],
+      "ss360-q08:answer": [
+        389760,
+        25344,
+        "e9d8b5667273acb84c775533723b5d7bcaa108c75b4c6addaf5d3e6cc074c90a"
+      ],
+      "ss360-q09:prompt": [
+        415104,
+        23232,
+        "306f0943a973722d383d0952699fe931d656f7bb0c8b08b19d6b806a128fbfb6"
+      ],
+      "ss360-q09:answer": [
+        438336,
+        23808,
+        "61a1828cf6f94e71693470af48a5589b857573ca4f54ccee649baceb63dd1f13"
+      ],
+      "ss360-q10:prompt": [
+        462144,
+        19008,
+        "9581d2c0118565bc34ed1113b93783399428abfacb136ab8087c5e3f329b6fda"
+      ],
+      "ss360-q10:answer": [
+        481152,
+        23040,
+        "f9cf2b546a108be220611a8aa0bcb5a1b254775702d8f1b37340be6ab365a558"
+      ],
+      "ss360-q11:prompt": [
+        504192,
+        30144,
+        "b6d3fb81debd3e7e34e71050bc4a915e16e62dce437cfbfdf3f2a64c3dff8e00"
+      ],
+      "ss360-q11:answer": [
+        534336,
+        30528,
+        "013a0c97d14927bfbdde377488bfa7a9faef124e42c34150512f08e7b7d52372"
+      ],
+      "ss360-q12:prompt": [
+        564864,
+        25152,
+        "87c7c455e48f771413fcee2b4bdc82b9ce4682fbb9045441c4522033efe6ffdc"
+      ],
+      "ss360-q12:answer": [
+        590016,
+        26688,
+        "aa301a67b5ce2ad343d8839552f75442bc298174e39de0b0a5af3458541a895d"
+      ],
+      "ss360-q13:prompt": [
+        616704,
+        24576,
+        "1925bccd395eeef36ff2fe39dac068192c4372235bf9c8694f1fad98f7686403"
+      ],
+      "ss360-q13:answer": [
+        641280,
+        28992,
+        "eb8d946a234799e6c394fa23a5fe7555070f6b976cbbfd9a61abb1ab7e9cc268"
+      ],
+      "ss360-q14:prompt": [
+        670272,
+        28608,
+        "77f6131656a2d58a778324abff0c56af11e092db6826ab7a3fb4e5dafb41f288"
+      ],
+      "ss360-q14:answer": [
+        698880,
+        27648,
+        "97aa20d0638987d8c93e7d77a9f16059dbc9ce9be8d0d2df941a8f80b40c2c3e"
+      ],
+      "ss360-q15:prompt": [
+        726528,
+        24000,
+        "00514a51fe1c98fb72e62e7d82c411bedb16b429a1964867aa6d37c79d01632d"
+      ],
+      "ss360-q15:answer": [
+        750528,
+        27456,
+        "62c3cb81ebdc7c93db76f680e9732bcf9dd235924bdc4881f97dc983e53baa6f"
+      ],
+      "ss360-q16:prompt": [
+        777984,
+        28224,
+        "ae36af7801be8350b98bde8c7d2eb9e40c1c24b7b14b54842606d3016ca622c3"
+      ],
+      "ss360-q16:answer": [
+        806208,
+        28992,
+        "796eee111a66e41dd78e6d5ef4cd04aab0fb1972207d51193b59f49f6ef74a8a"
+      ],
+      "ss360-q17:prompt": [
+        835200,
+        28224,
+        "fffab9ab515e6d25fe85054b3f5943ac3d5bb5fb6a0c38a73504928ac7a130a1"
+      ],
+      "ss360-q17:answer": [
+        863424,
+        28608,
+        "0d5b0a83ffa67ec3bf2e2548453a49a8e05c097b6c30d1c0515346773d0a7a9e"
+      ],
+      "ss360-q18:prompt": [
+        892032,
+        30720,
+        "2253447a73ce51d6316583ff476acd94be23f5690cabafb1a94df223a2f4cf6d"
+      ],
+      "ss360-q18:answer": [
+        922752,
+        28608,
+        "9de32340530a351788ed0ee186e883880abda45e31ae3b0f34bec85e08c3d012"
+      ],
+      "ss360-q19:prompt": [
+        951360,
+        22272,
+        "06aeb08ec579c44f4cad742c861b727f1e4dc4bc60d1c74966e548e40704dcaf"
+      ],
+      "ss360-q19:answer": [
+        973632,
+        25152,
+        "46123ebae277bac9d14c042bc3e32997685f1522cd2a972a45aa58e4df8ca608"
+      ],
+      "ss360-q20:prompt": [
+        998784,
+        32640,
+        "a04ba26bb720dff9c32394d3b8842056b27568b6f4f35f3b705e549b89020b38"
+      ],
+      "ss360-q20:answer": [
+        1031424,
+        29760,
+        "6653a242be3ed24f347ab072b4f002d165b05f61e9e53f7b5143b6e4e9fa9672"
+      ],
+      "ss360-q21:prompt": [
+        1061184,
+        28224,
+        "90f6c2b8dc4c20df565a92184bb5f02a4bae81a99f9399f6c88900c7284a20c6"
+      ],
+      "ss360-q21:answer": [
+        1089408,
+        29376,
+        "901b109d01c6ca3c797a515f0dadebd4aef93434a3a8e7c0014279d7a0b6ab4a"
+      ],
+      "ss360-q22:prompt": [
+        1118784,
+        24768,
+        "99be33bfb88d0a14b6550405abf6a9f96d3c6d4d91c0b851e94a5ca6d98ac796"
+      ],
+      "ss360-q22:answer": [
+        1143552,
+        28224,
+        "47932e7e741b7e3b6aa636ef483e72551dc5ae85c1a17c2194bcb7b430ef7dd4"
+      ],
+      "ss360-q23:prompt": [
+        1171776,
+        25728,
+        "97877ddfe5df6bbcd0553bd325461cabc801779a91cffb8e17f5608d93018f0c"
+      ],
+      "ss360-q23:answer": [
+        1197504,
+        29952,
+        "c88f895217639fc2a6c22747404dd3aab5234122b4143e3342a0245ea42fd421"
+      ],
+      "ss360-q24:prompt": [
+        1227456,
+        29376,
+        "722dac75ffe10e35f9217426a52324fb8bab1e7098796c4c1f78ab6ee78d813c"
+      ],
+      "ss360-q24:answer": [
+        1256832,
+        29760,
+        "277fa4781166e615d12245d50605a1ed8916c480759d34a7f61947833991eaaa"
+      ],
+      "ss360-q25:prompt": [
+        1286592,
+        32064,
+        "34a676374c884fafdeca2666e2809c4d8bf2eeed9d73c2bfa44f758b51bd079e"
+      ],
+      "ss360-q25:answer": [
+        1318656,
+        28800,
+        "1a332fb711f7adbc823eaae4c566d888899c8859ab3be51b5257fa7c4b403b23"
+      ],
+      "ss360-q26:prompt": [
+        1347456,
+        32640,
+        "796616981f31695a6ea8a98ae06f4fd5faebe3de3a3e6f78ad5100a961f0e7af"
+      ],
+      "ss360-q26:answer": [
+        1380096,
+        33600,
+        "ca16a97d949b600f320bedf5879d10d40639f30e412cbc0b9955d0554504d59a"
+      ],
+      "ss360-q27:prompt": [
+        1413696,
+        32832,
+        "761b812de5ddeb548ee30dbe531a35cd90d5cd57760feeed23b759048e50223f"
+      ],
+      "ss360-q27:answer": [
+        1446528,
+        34560,
+        "23592ea9e0fe9a4125d40e2e9ee5c3f72db20728d7b0048d11b961def508aaf3"
+      ],
+      "ss360-q28:prompt": [
+        1481088,
+        28608,
+        "39d096ca910db4da18d6a79d97e3baf656575254cbc818a01dad1b4b1e2a1810"
+      ],
+      "ss360-q28:answer": [
+        1509696,
+        32448,
+        "c7ef12174bc66ea668c38d2a1b77f788b63327d4e120a15ab1e47b4570960997"
+      ],
+      "ss360-q29:prompt": [
+        1542144,
+        34944,
+        "efdadd44e3098cdbc49137e12641f4b1aeab47398e6a046684d4d8357f1e8caf"
+      ],
+      "ss360-q29:answer": [
+        1577088,
+        33216,
+        "af26f22a0fe4614f2cf0480fcd8c2da0e8939cdd7adf24a18f0a27bbe5f12506"
+      ],
+      "ss360-q30:prompt": [
+        1610304,
+        32256,
+        "db383b2d0f6c14310f9107a9d3cc2fd4852753b68c57fbaa6a99e4d7927140a9"
+      ],
+      "ss360-q30:answer": [
+        1642560,
+        34560,
+        "9421b5e3e0ea9c55129084471670842315de34a0d38dd38f6e0cd329dd3cebba"
+      ],
+      "ss360-q31:prompt": [
+        1677120,
+        27840,
+        "13de0fbb7604ba905e97271a4c6a348a3c75360c9c3efabc69fd8835623313e5"
+      ],
+      "ss360-q31:answer": [
+        1704960,
+        30528,
+        "8d5e277574efc74ebf14f9ef999b54e8a52dedaf1a7590404d4bb1dec2215f39"
+      ],
+      "ss360-q32:prompt": [
+        1735488,
+        31680,
+        "1e3485b054e5e1b67e53d8b940ceb6388b9650ae6b272e3b5317d879361b8e32"
+      ],
+      "ss360-q32:answer": [
+        1767168,
+        32640,
+        "ff77083852a9c045c90e5a721ef4ecae5ea93fa728877ed545494a5ff49d28c9"
+      ],
+      "ss360-q33:prompt": [
+        1799808,
+        28992,
+        "b21a5a765be80dce4b11c804adad7134df1c106298303d0a79bc8504e77720cd"
+      ],
+      "ss360-q33:answer": [
+        1828800,
+        30336,
+        "26f36c28fa62d5839d3fdbde53afefcfa8c12f7321af0d849a2b08cf6b0c0c7e"
+      ],
+      "ss360-q34:prompt": [
+        1859136,
+        36096,
+        "91ba7df31c55380aadd19afbfda30142560ccf9bbc010b9ba4b3e7e9fab7e3ea"
+      ],
+      "ss360-q34:answer": [
+        1895232,
+        31680,
+        "e03b868467c105be623745db1a2194dda61adc6957ecac31117ccf614d5c83e2"
+      ],
+      "ss360-q35:prompt": [
+        1926912,
+        34560,
+        "cba3a044f429d9435f24e43d4be6faf2f595f218b3f83c758efc6ed15e10e394"
+      ],
+      "ss360-q35:answer": [
+        1961472,
+        36096,
+        "6cefbc8490cd3afcd564d7eb10f7cd3ab0534365c469b52cd680639be757c56a"
+      ],
+      "ss360-q36:prompt": [
+        1997568,
+        34560,
+        "b9a2d68ea844a57ad8bff1155c89a1d86ce8a8c7f41906b0b60c6c977ae09d12"
+      ],
+      "ss360-q36:answer": [
+        2032128,
+        31872,
+        "a6b0df5f32d009d6c31d9e2fd2f8cff3b08b902dd06f53502ad6f3b9dcd8e1cc"
+      ],
+      "ss360-q37:prompt": [
+        2064000,
+        29760,
+        "21b03f043e28fb5f43fd37cadc80280c4bfc67729787cbba6d41727bbe20ee1a"
+      ],
+      "ss360-q37:answer": [
+        2093760,
+        36096,
+        "fbf1920cd7db50ca97cbcac4d7cc43d9a7544a8f9cd89eda8633ceffd4a1bf09"
+      ],
+      "ss360-q38:prompt": [
+        2129856,
+        35136,
+        "e3c202430f7745388177676fad602b70c81d9daa4d42d3f01218bdb610e4b106"
+      ],
+      "ss360-q38:answer": [
+        2164992,
+        39168,
+        "b22bc6cc443e2d7b92149ff78147ed9484bf4fa0b884402b5b0c5ab062efe929"
+      ],
+      "ss360-q39:prompt": [
+        2204160,
+        30528,
+        "a4ed9a1e76368e6921b966437fce1eca2be727486674eeb8d0a012eda0938964"
+      ],
+      "ss360-q39:answer": [
+        2234688,
+        32832,
+        "71356f2a6a5f50adadbc6e614f780212e02a99ba7bf30f628a9d8246a303c32c"
+      ],
+      "ss360-q40:prompt": [
+        2267520,
+        35904,
+        "08f4d973fbe3e78a8e1cb1763262638eae2994247ffe08de2c336b0478804077"
+      ],
+      "ss360-q40:answer": [
+        2303424,
+        36288,
+        "022546328e51e4aa5e957419c82296bbe3e93f0a61155cbeb962f82a5506e1ea"
+      ],
+      "ss360-q41:prompt": [
+        2339712,
+        37440,
+        "693a49326ca1f2b2da3c2379c0acf1d05cf8d02215234607a9422b96ccc35bf4"
+      ],
+      "ss360-q41:answer": [
+        2377152,
+        35712,
+        "41fafaa07a2aebb39783b85594250abea48285956749099a06febbcd2c822274"
+      ],
+      "ss360-q42:prompt": [
+        2412864,
+        35136,
+        "46b019bf973b1fd7e1f083a162b316eabdfe5533e7f9158d026c1e06fa697151"
+      ],
+      "ss360-q42:answer": [
+        2448000,
+        38208,
+        "6dd5bf94f88088c0bb2c616a7324bcacdbbff02c8d6d9eb9fba6d42de39bb791"
+      ],
+      "ss360-q43:prompt": [
+        2486208,
+        39744,
+        "8f6a06fd86327fa153022d90e580e71c59bae6971b41270d415e1685f34365ed"
+      ],
+      "ss360-q43:answer": [
+        2525952,
+        38784,
+        "06b5e850642e949abd29055fd9178598a47527cc5c6be26058063789b71f072f"
+      ],
+      "ss360-q44:prompt": [
+        2564736,
+        32448,
+        "6f18e78fa6276022bc1d05bf19a44f657202f5aacaa719454393665f13c55c50"
+      ],
+      "ss360-q44:answer": [
+        2597184,
+        33792,
+        "18ac5fc302f0bc565f37f522471e43649db2a7cde53e3ae568016125f647647d"
+      ],
+      "ss360-q45:prompt": [
+        2630976,
+        38592,
+        "6a8c277e37ba09013e47add659fa413042c28fc1a9e8a39a3907b307b7e4ac62"
+      ],
+      "ss360-q45:answer": [
+        2669568,
+        42624,
+        "79f0bb5eed4bc5921bf80807bd9ab0949221011e068b4ee82ac0ba0881c3eba5"
+      ],
+      "ss360-q46:prompt": [
+        2712192,
+        37440,
+        "15ef06325587779cf8b32004ff2a6fa13c3c99938ec04fbb1166cacf99bb6bd7"
+      ],
+      "ss360-q46:answer": [
+        2749632,
+        39168,
+        "5b4a940ea0dc14669068c98dd00a74430b95ce6baab69209239e69465971ce49"
+      ],
+      "ss360-q47:prompt": [
+        2788800,
+        44352,
+        "0c4b96ba9bbe00e6b714e9c700c1fa393d1417712ced6db9c71623d65dbbb044"
+      ],
+      "ss360-q47:answer": [
+        2833152,
+        41664,
+        "13da139377fd802682d036fd0c192639fc80fbe326d848aa804fc9a8bc1b21a0"
+      ],
+      "ss360-q48:prompt": [
+        2874816,
+        41280,
+        "c9b7d692f558d03e957c5d37012fb4fce7feca26833fc2ebf75c3c8a7b2fe78b"
+      ],
+      "ss360-q48:answer": [
+        2916096,
+        43392,
+        "7c84d4bd138f243834d4bd785d218980569ad62c04e554a2a00ff27c9fde3874"
+      ],
+      "ss360-q49:prompt": [
+        2959488,
+        36480,
+        "4868cc31b25c79534cc102b2b113765f689d39415f597f9abf4d2ecaa60d191a"
+      ],
+      "ss360-q49:answer": [
+        2995968,
+        41664,
+        "5512be1738e6659a3197a2c3fdd80ca357f15550e4c34679e5be3e1d7f0f73b7"
+      ],
+      "ss360-q50:prompt": [
+        3037632,
+        42432,
+        "c70f2e2e0b05a07b9c74f410f9338cc55713e835b634c34e97cf2e4946e7b0d6"
+      ],
+      "ss360-q50:answer": [
+        3080064,
+        45120,
+        "3398a8af6e5c15d66a56ade631678ac899eff298e4e67743d8ea184aeaf5aa2d"
+      ]
+    }
+  }
+}

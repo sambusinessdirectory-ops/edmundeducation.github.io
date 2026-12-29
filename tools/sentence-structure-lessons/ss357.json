@@ -1,0 +1,1767 @@
+{
+  "id": "ss357",
+  "order": 357,
+  "slug": "is-there-any-chance-you-could",
+  "title": "「Is there any chance you could …?」試探對方能否幫忙",
+  "titleZh": "「Is there any chance you could …?」試探對方能否幫忙",
+  "titleEn": "Using “Is there any chance you could …?” to make a tentative request",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss357-formula-01",
+      "formula": "Is there any chance you could + base verb + other information?",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss357-example-01",
+      "en": "Is there any chance you could send me the file today?",
+      "zh": "不知道你今天能否把檔案傳給我？",
+      "highlight": "Is there any chance you could send me"
+    },
+    {
+      "id": "ss357-example-02",
+      "en": "Is there any chance you could give me a lift if it rains?",
+      "zh": "如果下雨，不知道你可否順道載我一程？",
+      "highlight": "Is there any chance you could give me a lift"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss357-benefit-01",
+      "zh": "臨時請別人幫忙，可能怕對方抽不出時間。「Could you stay late?」直接提出請求。改問「Is there any chance you could stay late?」便表示你明白對方未必能夠留下來。",
+      "en": "When you need help at short notice, you may wonder whether the other person has time. “Could you stay late?” asks directly. “Is there any chance you could stay late?” shows you realise staying late may be difficult.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss357-benefit-02",
+      "zh": "想改動已約好的時間，可以把新時間放在句末。這樣對方聽得出你希望怎樣改，也可以在答應之前先查看自己的日程。",
+      "en": "When you need to change an appointment, put the new time at the end of the question. The other person knows exactly what to check before agreeing.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss357-benefit-03",
+      "zh": "用這個問法，你可以把請求說得婉轉，同時保留具體要求。例如「by noon」仍然表示最遲要在中午完成，對方便能判斷是否來得及。",
+      "en": "You can soften the request while keeping a precise deadline. “By noon” still means no later than midday, so the listener can judge whether the task is possible.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss357-benefit-04",
+      "zh": "對方若要婉拒，可以直接解釋遇到的困難，或提出另一個可行時間。例如「I can't do today, but how about tomorrow?」便能把商量繼續下去。",
+      "en": "This question leaves room for the other person to explain a difficulty or suggest another time. “I can't do today, but how about tomorrow?” keeps the discussion open.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss357-rule-01",
+      "zh": "先寫「Is there any chance」，後面依次寫 you、could 和動詞原形。整句開首已經用 Is 發問，所以後面保留「you could」的次序，句末才加問號。",
+      "en": "Begin with “Is there any chance”, then add “you”, “could” and a base verb. “Is” opens the question, so keep “you could” in that order. Add a question mark at the end.",
+      "examples": [
+        "Could you call me back?",
+        "Is there any chance you could call me back?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss357-rule-02",
+      "zh": "這裏的 could 令請求較婉轉，可以指現在或將來。其後直接接動詞原形。把「Would it be possible for you to wait?」改成目標句型時，要去掉 wait 前的 to。",
+      "en": "“Could” makes the request tentative and can refer to now or the future. Follow it directly with the base verb. When you rewrite “Would it be possible for you to wait?”, drop “to” before “wait”.",
+      "examples": [
+        "Is there any chance you could wait?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss357-rule-03",
+      "zh": "遇到「Would you mind」加動詞的 -ing 形式，先找出請對方做的事，再把動詞改回原形。若原句本來有表示時間或條件的部分，也要保留。",
+      "en": "After “Would you mind”, find the action in the -ing form and change it to the base form. Keep any time or condition in the original request.",
+      "examples": [
+        "Would you mind moving your car before six?",
+        "Is there any chance you could move your car before six?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss357-rule-04",
+      "zh": "請對方暫時別做某事，把 not 放在 could 後面。若要求對方打聽資料，則保留內含問句的陳述句語序，例如「when the bus leaves」。",
+      "en": "To ask someone to avoid an action, put “not” after “could”. If you ask them to find something out, keep statement order in the inner question, as in “when the bus leaves”.",
+      "examples": [
+        "Is there any chance you could not mention this yet?",
+        "Is there any chance you could check when the bus leaves?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss357-rule-05",
+      "zh": "辨清誰負責行動。「Is there any chance of rain?」是問下雨的可能性。「Is there any chance I could join you?」是我想參加。本課的 you 表示我請聽者做事。",
+      "en": "Check who is to act. “Is there any chance of rain?” asks about the weather. In “Is there any chance I could join you?”, I want to join. In this lesson, “you” means I am asking the listener to act.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss357-rule-06",
+      "zh": "兩個動作由同一人負責時，可以共用一個 could。遇到「tell me」或「let us know」一類的說法，還要保留接收消息的人。",
+      "en": "When the same person will do two things, one “could” can cover both verbs. Keep the person receiving the information in requests such as “tell me” or “let us know”.",
+      "examples": [
+        "Is there any chance you could read this and tell me what you think?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss357-rule-07",
+      "zh": "合併兩句時，若原句先交代已發生的事，可用 now that 帶出請求的原因。若後一句交代幫忙後可以做到甚麼，便用 so 或 so that 引出目的。",
+      "en": "When you join two sentences, use “now that” to explain the reason for a request after something has happened. Use “so” or “so that” to show what the help will make possible.",
+      "examples": [
+        "Is there any chance you could stay now that the meeting has started?",
+        "Is there any chance you could open the door so that we can bring the chairs in?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "把每項請求改寫成以「Is there any chance you could」開首的問句。保留原來的動作、對象、時間和條件。",
+      "如有兩句，把原因或用途連同請求寫成一句。留意否定詞的位置和內含問句的語序。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each request as a question beginning “Is there any chance you could”. Keep the actions, people, times and conditions.",
+      "If there are two sentences, include the reason or purpose in the same question as the request. Check the position of “not” and the word order in any inner question.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss357-q01",
+      "number": 1,
+      "prompt": "Could you possibly wait here?",
+      "promptZh": "不知道你可否在這裏等候？",
+      "starter": "Is",
+      "answer": "Is there any chance you could wait here?",
+      "answerZh": "不知道你可否在這裏等候？",
+      "highlight": "Is there any chance you could wait here?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q02",
+      "number": 2,
+      "prompt": "Is it possible for you to call me tonight?",
+      "promptZh": "不知道你今晚能否打電話給我？",
+      "starter": "Is",
+      "answer": "Is there any chance you could call me tonight?",
+      "answerZh": "不知道你今晚能否打電話給我？",
+      "highlight": "Is there any chance you could call me tonight?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q03",
+      "number": 3,
+      "prompt": "Would you mind moving your bag?",
+      "promptZh": "你介意移開你的袋嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could move your bag?",
+      "answerZh": "不知道你可否移開你的袋？",
+      "highlight": "Is there any chance you could move your bag?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q04",
+      "number": 4,
+      "prompt": "Could you save me a seat, please?",
+      "promptZh": "請你替我留個座位，好嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could save me a seat?",
+      "answerZh": "不知道你可否替我留個座位？",
+      "highlight": "Is there any chance you could save me a seat?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q05",
+      "number": 5,
+      "prompt": "Would it be possible for you to lend me a ruler?",
+      "promptZh": "不知道你可否借一把間尺給我？",
+      "starter": "Is",
+      "answer": "Is there any chance you could lend me a ruler?",
+      "answerZh": "不知道你可否借一把間尺給我？",
+      "highlight": "Is there any chance you could lend me a ruler?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q06",
+      "number": 6,
+      "prompt": "Would you be able to start tomorrow?",
+      "promptZh": "你明天可以開始嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could start tomorrow?",
+      "answerZh": "不知道你明天能否開始？",
+      "highlight": "Is there any chance you could start tomorrow?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q07",
+      "number": 7,
+      "prompt": "Could you possibly turn the music down?",
+      "promptZh": "不知道你可否把音樂調細聲一點？",
+      "starter": "Is",
+      "answer": "Is there any chance you could turn the music down?",
+      "answerZh": "不知道你可否把音樂調細聲一點？",
+      "highlight": "Is there any chance you could turn the music down?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q08",
+      "number": 8,
+      "prompt": "Do you think you could keep this scarf for me?",
+      "promptZh": "你覺得可以替我留起這條頸巾嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could keep this scarf for me?",
+      "answerZh": "不知道你可否替我留起這條頸巾？",
+      "highlight": "Is there any chance you could keep this scarf for me?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q09",
+      "number": 9,
+      "prompt": "Would you mind taking our photo?",
+      "promptZh": "你介意替我們拍照嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could take our photo?",
+      "answerZh": "不知道你可否替我們拍照？",
+      "highlight": "Is there any chance you could take our photo?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q10",
+      "number": 10,
+      "prompt": "Could I ask you to wake me at seven?",
+      "promptZh": "我可以請你在七時叫醒我嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could wake me at seven?",
+      "answerZh": "不知道你可否在七時叫醒我？",
+      "highlight": "Is there any chance you could wake me at seven?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q11",
+      "number": 11,
+      "prompt": "I was wondering if you could swap places with me.",
+      "promptZh": "我想問你能否和我交換位置。",
+      "starter": "Is",
+      "answer": "Is there any chance you could swap places with me?",
+      "answerZh": "不知道你可否和我交換位置？",
+      "highlight": "Is there any chance you could swap places with me?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q12",
+      "number": 12,
+      "prompt": "Would it be possible for you to move our lesson to Friday?",
+      "promptZh": "不知道你可否把我們的課改到星期五？",
+      "starter": "Is",
+      "answer": "Is there any chance you could move our lesson to Friday?",
+      "answerZh": "不知道你可否把我們的課改到星期五？",
+      "highlight": "Is there any chance you could move our lesson to Friday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q13",
+      "number": 13,
+      "prompt": "Could you please look for my keys upstairs?",
+      "promptZh": "請你到樓上找找我的鎖匙，好嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could look for my keys upstairs?",
+      "answerZh": "不知道你可否到樓上找找我的鎖匙？",
+      "highlight": "Is there any chance you could look for my keys upstairs?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss357-q14",
+      "number": 14,
+      "prompt": "Would you be able to cover my shift this Sunday?",
+      "promptZh": "你這個星期日可以替我當值嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could cover my shift this Sunday?",
+      "answerZh": "不知道你這個星期日能否替我當值？",
+      "highlight": "Is there any chance you could cover my shift this Sunday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q15",
+      "number": 15,
+      "prompt": "Would you mind dropping us off at Central Station?",
+      "promptZh": "你介意讓我們在中環站下車嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could drop us off at Central Station?",
+      "answerZh": "不知道你可否讓我們在中環站下車？",
+      "highlight": "Is there any chance you could drop us off at Central Station?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q16",
+      "number": 16,
+      "prompt": "Do you think you could bring an extra copy tomorrow?",
+      "promptZh": "你覺得明天可以多帶一份副本嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could bring an extra copy tomorrow?",
+      "answerZh": "不知道你明天可否多帶一份副本？",
+      "highlight": "Is there any chance you could bring an extra copy tomorrow?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q17",
+      "number": 17,
+      "prompt": "Is there any way you could deliver the flowers before lunch?",
+      "promptZh": "你有沒有辦法在午飯前把花送到？",
+      "starter": "Is",
+      "answer": "Is there any chance you could deliver the flowers before lunch?",
+      "answerZh": "不知道你能否在午飯前把花送到？",
+      "highlight": "Is there any chance you could deliver the flowers before lunch?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q18",
+      "number": 18,
+      "prompt": "Could I ask you to play the last part again on the piano?",
+      "promptZh": "我可以請你用鋼琴把最後一段再彈一次嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could play the last part again on the piano?",
+      "answerZh": "不知道你可否用鋼琴把最後一段再彈一次？",
+      "highlight": "Is there any chance you could play the last part again on the piano?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q19",
+      "number": 19,
+      "prompt": "Would you have time to feed my cat this weekend?",
+      "promptZh": "你這個週末有時間餵我的貓嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could feed my cat this weekend?",
+      "answerZh": "不知道你這個週末可否餵我的貓？",
+      "highlight": "Is there any chance you could feed my cat this weekend?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q20",
+      "number": 20,
+      "prompt": "Is it possible for you to leave the nuts out of my salad?",
+      "promptZh": "不知道你可否在我的沙律裏不加果仁？",
+      "starter": "Is",
+      "answer": "Is there any chance you could leave the nuts out of my salad?",
+      "answerZh": "不知道你可否在我的沙律裏不加果仁？",
+      "highlight": "Is there any chance you could leave the nuts out of my salad?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q21",
+      "number": 21,
+      "prompt": "Would you mind returning these books on your way home?",
+      "promptZh": "你介意在回家途中順道歸還這些書嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could return these books on your way home?",
+      "answerZh": "不知道你可否在回家途中順道歸還這些書？",
+      "highlight": "Is there any chance you could return these books on your way home?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q22",
+      "number": 22,
+      "prompt": "Could you possibly print this file in colour for me?",
+      "promptZh": "不知道你可否替我彩印這份文件？",
+      "starter": "Is",
+      "answer": "Is there any chance you could print this file in colour for me?",
+      "answerZh": "不知道你可否替我彩印這份文件？",
+      "highlight": "Is there any chance you could print this file in colour for me?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q23",
+      "number": 23,
+      "prompt": "Do you think you could check whether there are any seats left?",
+      "promptZh": "你覺得可以查一下還有沒有座位嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could check whether there are any seats left?",
+      "answerZh": "不知道你可否查一下還有沒有座位？",
+      "highlight": "Is there any chance you could check whether there are any seats left?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q24",
+      "number": 24,
+      "prompt": "Would you mind not telling Amy about the party yet?",
+      "promptZh": "你介意暫時不把派對的事告訴艾米嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could not tell Amy about the party yet?",
+      "answerZh": "不知道你可否暫時別把派對的事告訴艾米？",
+      "highlight": "Is there any chance you could not tell Amy about the party yet?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q25",
+      "number": 25,
+      "prompt": "Would you be able to collect the picture frames and bring them here?",
+      "promptZh": "你可以取回那些畫框，再把它們帶來這裏嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could collect the picture frames and bring them here?",
+      "answerZh": "不知道你能否取回那些畫框，再把它們帶來這裏？",
+      "highlight": "Is there any chance you could collect the picture frames and bring them here?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q26",
+      "number": 26,
+      "prompt": "I wonder if you could stay until my parents get back.",
+      "promptZh": "我想問你能否留下來直至我父母回家。",
+      "starter": "Is",
+      "answer": "Is there any chance you could stay until my parents get back?",
+      "answerZh": "不知道你可否留下來直至我父母回家？",
+      "highlight": "Is there any chance you could stay until my parents get back?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss357-q27",
+      "number": 27,
+      "prompt": "Is there any way you could fit me in before the end of May?",
+      "promptZh": "你有沒有辦法在五月底前安排時間見我？",
+      "starter": "Is",
+      "answer": "Is there any chance you could fit me in before the end of May?",
+      "answerZh": "不知道你能否在五月底前安排時間見我？",
+      "highlight": "Is there any chance you could fit me in before the end of May?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q28",
+      "number": 28,
+      "prompt": "Could I ask you to show us how to use this camera?",
+      "promptZh": "我可以請你向我們示範怎樣使用這部相機嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could show us how to use this camera?",
+      "answerZh": "不知道你可否向我們示範怎樣使用這部相機？",
+      "highlight": "Is there any chance you could show us how to use this camera?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q29",
+      "number": 29,
+      "prompt": "If you pass the bakery, could you get some bread?",
+      "promptZh": "如果你經過麵包店，可以買些麵包嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could get some bread if you pass the bakery?",
+      "answerZh": "如果你經過麵包店，不知道你可否買些麵包？",
+      "highlight": "Is there any chance you could get some bread if you pass the bakery?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q30",
+      "number": 30,
+      "prompt": "I've missed the last bus. Could you give me a lift?",
+      "promptZh": "我錯過了尾班巴士。你可以載我一程嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could give me a lift now that I've missed the last bus?",
+      "answerZh": "我錯過了尾班巴士，不知道你可否載我一程？",
+      "highlight": "Is there any chance you could give me a lift now that I've missed the last bus?",
+      "acceptedAnswers": [
+        "Is there any chance you could give me a lift since I've missed the last bus?",
+        "Is there any chance you could give me a lift because I've missed the last bus?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q31",
+      "number": 31,
+      "prompt": "Would it be possible for you to change my booking from two nights to three?",
+      "promptZh": "不知道你能否把我的住宿預訂由兩晚改為三晚？",
+      "starter": "Is",
+      "answer": "Is there any chance you could change my booking from two nights to three?",
+      "answerZh": "不知道你能否把我的住宿預訂由兩晚改為三晚？",
+      "highlight": "Is there any chance you could change my booking from two nights to three?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q32",
+      "number": 32,
+      "prompt": "Could you please not use the kitchen until the floor is dry?",
+      "promptZh": "請你在地板乾之前別用廚房，好嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could not use the kitchen until the floor is dry?",
+      "answerZh": "不知道你可否等地板乾了才使用廚房？",
+      "highlight": "Is there any chance you could not use the kitchen until the floor is dry?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q33",
+      "number": 33,
+      "prompt": "Is there any way you could find us a room where we can practise tonight?",
+      "promptZh": "你有沒有辦法給我們找個今晚可以練習的房間？",
+      "starter": "Is",
+      "answer": "Is there any chance you could find us a room where we can practise tonight?",
+      "answerZh": "不知道你能否給我們找個今晚可以練習的房間？",
+      "highlight": "Is there any chance you could find us a room where we can practise tonight?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q34",
+      "number": 34,
+      "prompt": "Could you watch the baby? That would let me have a shower.",
+      "promptZh": "你可以照顧一下寶寶嗎？這樣我就可以洗個澡。",
+      "starter": "Is",
+      "answer": "Is there any chance you could watch the baby so I can have a shower?",
+      "answerZh": "不知道你可否照顧一下寶寶，好讓我洗個澡？",
+      "highlight": "Is there any chance you could watch the baby so I can have a shower?",
+      "acceptedAnswers": [
+        "Is there any chance you could watch the baby so that I can have a shower?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q35",
+      "number": 35,
+      "prompt": "I was wondering whether you could let me know when the repairs will be finished.",
+      "promptZh": "我想問你能否告訴我維修工程何時完成。",
+      "starter": "Is",
+      "answer": "Is there any chance you could let me know when the repairs will be finished?",
+      "answerZh": "不知道你可否告訴我維修工程何時完成？",
+      "highlight": "Is there any chance you could let me know when the repairs will be finished?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q36",
+      "number": 36,
+      "prompt": "If the price of the shoes comes down, could you put a pair aside for me?",
+      "promptZh": "如果這款鞋減價，你可以替我留起一對嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could put a pair aside for me if the price of the shoes comes down?",
+      "answerZh": "如果這款鞋減價，不知道你可否替我留起一對？",
+      "highlight": "Is there any chance you could put a pair aside for me if the price of the shoes comes down?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q37",
+      "number": 37,
+      "prompt": "Would you mind reading the question aloud a little more slowly?",
+      "promptZh": "你介意把題目讀出來時讀慢一點嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could read the question aloud a little more slowly?",
+      "answerZh": "不知道你可否把題目讀出來時讀慢一點？",
+      "highlight": "Is there any chance you could read the question aloud a little more slowly?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q38",
+      "number": 38,
+      "prompt": "Do you think you could help me get the photos off my old phone?",
+      "promptZh": "你覺得可以幫我把相片從舊手機傳出來嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could help me get the photos off my old phone?",
+      "answerZh": "不知道你可否幫我把相片從舊手機傳出來？",
+      "highlight": "Is there any chance you could help me get the photos off my old phone?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss357-q39",
+      "number": 39,
+      "prompt": "Would you be able to meet the group outside the museum instead of at the pier?",
+      "promptZh": "你可以改在博物館外與大家會合，不去碼頭嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could meet the group outside the museum instead of at the pier?",
+      "answerZh": "不知道你能否改在博物館外與大家會合，不去碼頭？",
+      "highlight": "Is there any chance you could meet the group outside the museum instead of at the pier?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss357-q40",
+      "number": 40,
+      "prompt": "Could you possibly ask the neighbours to keep the gate closed at night?",
+      "promptZh": "不知道你可否請鄰居晚上把大閘關好？",
+      "starter": "Is",
+      "answer": "Is there any chance you could ask the neighbours to keep the gate closed at night?",
+      "answerZh": "不知道你可否請鄰居晚上把大閘關好？",
+      "highlight": "Is there any chance you could ask the neighbours to keep the gate closed at night?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss357-q41",
+      "number": 41,
+      "prompt": "Would you mind not sharing those figures until everyone has seen the report?",
+      "promptZh": "你介意等大家都看過報告才分享那些數字嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could not share those figures until everyone has seen the report?",
+      "answerZh": "不知道你可否等大家都看過報告才分享那些數字？",
+      "highlight": "Is there any chance you could not share those figures until everyone has seen the report?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss357-q42",
+      "number": 42,
+      "prompt": "Could you bring an extra helmet? That way my cousin can join the bike ride.",
+      "promptZh": "你可否多帶一個頭盔？這樣表弟也能一起踩單車。",
+      "starter": "Is",
+      "answer": "Is there any chance you could bring an extra helmet so my cousin can join the bike ride?",
+      "answerZh": "不知道你可否多帶一個頭盔，好讓表弟也能一起踩單車？",
+      "highlight": "Is there any chance you could bring an extra helmet so my cousin can join the bike ride?",
+      "acceptedAnswers": [
+        "Is there any chance you could bring an extra helmet so that my cousin can join the bike ride?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss357-q43",
+      "number": 43,
+      "prompt": "If anyone hands in a red purse, would you please call this number?",
+      "promptZh": "如果有人交來一個紅色銀包，請你致電這個號碼，好嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could call this number if anyone hands in a red purse?",
+      "answerZh": "如果有人交來一個紅色銀包，不知道你可否致電這個號碼？",
+      "highlight": "Is there any chance you could call this number if anyone hands in a red purse?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss357-q44",
+      "number": 44,
+      "prompt": "Would it be possible for you to arrange for someone to meet my grandfather at the lift?",
+      "promptZh": "不知道你能否安排人在升降機口接我祖父？",
+      "starter": "Is",
+      "answer": "Is there any chance you could arrange for someone to meet my grandfather at the lift?",
+      "answerZh": "不知道你能否安排人在升降機口接我祖父？",
+      "highlight": "Is there any chance you could arrange for someone to meet my grandfather at the lift?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss357-q45",
+      "number": 45,
+      "prompt": "I was wondering if you could find out which exit we should use after the show.",
+      "promptZh": "我想問你能否查一下演出後我們應該走哪個出口。",
+      "starter": "Is",
+      "answer": "Is there any chance you could find out which exit we should use after the show?",
+      "answerZh": "不知道你可否查一下演出後我們應該走哪個出口？",
+      "highlight": "Is there any chance you could find out which exit we should use after the show?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss357-q46",
+      "number": 46,
+      "prompt": "Would you mind counting the money we collected and writing down the total?",
+      "promptZh": "你介意點算我們籌得的款項，並記下總數嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could count the money we collected and write down the total?",
+      "answerZh": "不知道你可否點算我們籌得的款項，並記下總數？",
+      "highlight": "Is there any chance you could count the money we collected and write down the total?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss357-q47",
+      "number": 47,
+      "prompt": "Is there any way you could make sure the children who missed the trip get a refund?",
+      "promptZh": "你有沒有辦法確保錯過旅行的孩子獲得退款？",
+      "starter": "Is",
+      "answer": "Is there any chance you could make sure the children who missed the trip get a refund?",
+      "answerZh": "不知道你能否確保錯過旅行的孩子獲得退款？",
+      "highlight": "Is there any chance you could make sure the children who missed the trip get a refund?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss357-q48",
+      "number": 48,
+      "prompt": "Could I ask you to label the dishes that contain eggs before the guests arrive?",
+      "promptZh": "我可以請你在客人到達前標明哪些菜式含有雞蛋嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could label the dishes that contain eggs before the guests arrive?",
+      "answerZh": "不知道你可否在客人到達前標明哪些菜式含有雞蛋？",
+      "highlight": "Is there any chance you could label the dishes that contain eggs before the guests arrive?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss357-q49",
+      "number": 49,
+      "prompt": "Could you send me the map you used? That would let me finish my report tonight.",
+      "promptZh": "你可以把你用過的地圖傳給我嗎？這樣我今晚就可以完成報告。",
+      "starter": "Is",
+      "answer": "Is there any chance you could send me the map you used so I can finish my report tonight?",
+      "answerZh": "不知道你可否把你用過的地圖傳給我，好讓我今晚完成報告？",
+      "highlight": "Is there any chance you could send me the map you used so I can finish my report tonight?",
+      "acceptedAnswers": [
+        "Is there any chance you could send me the map you used so that I can finish my report tonight?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss357-q50",
+      "number": 50,
+      "prompt": "If I am still at work when you arrive, could you leave the spare key with the guard?",
+      "promptZh": "如果你到達時我還在上班，你可以把後備鎖匙交給保安員嗎？",
+      "starter": "Is",
+      "answer": "Is there any chance you could leave the spare key with the guard if I am still at work when you arrive?",
+      "answerZh": "如果你到達時我還在上班，不知道你可否把後備鎖匙交給保安員？",
+      "highlight": "Is there any chance you could leave the spare key with the guard if I am still at work when you arrive?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Is there any chance you could + base verb + other information?",
+  "example": "Is there any chance you could send me the file today?",
+  "exampleZh": "不知道你今天能否把檔案傳給我？",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss357.pdf",
+    "briefPage": 12,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "825a6a1a48ec94b09f655f00fca5bfc755978373df24d73c183d8e8997d1a34d",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss357.2d9ace4446d9606aa3cf229642c1431f.bin",
+    "bytes": 3198336,
+    "sha256": "2d9ace4446d9606aa3cf229642c1431f2fe53aed3a7a3f657b9fa902203dab0e",
+    "ranges": {
+      "ss357-example-01": [
+        0,
+        27456,
+        "360d59b1a1546d5c8244a0e1e81487db59c171013c2f38735135d43ef59efee9"
+      ],
+      "ss357-example-02": [
+        27456,
+        29760,
+        "050db1ac339c84c23557a9527c1b5dd96fb3b7e4b00973be55ab21b04663dd52"
+      ],
+      "ss357-q01:prompt": [
+        57216,
+        19200,
+        "8c64e78a2b0b7ad4c082f55f26e0c3ef546044f7bef498521fa848354223549e"
+      ],
+      "ss357-q01:answer": [
+        76416,
+        23232,
+        "4b57eb4d2df7015854c834598c96446ea0c6e5b1b73de72f082b1a383dd6b17a"
+      ],
+      "ss357-q02:prompt": [
+        99648,
+        23808,
+        "d1da0e034d67f7c7392e01b6ad0ec70ceecc81e236aa95d726c780c674580e19"
+      ],
+      "ss357-q02:answer": [
+        123456,
+        24768,
+        "d52dc7ffb11ef8e99358124eced7cd0c8b5a423eb467965ddb574ec0c0096e71"
+      ],
+      "ss357-q03:prompt": [
+        148224,
+        20352,
+        "9012eb23ab3b5f0eb02c09483e3b2da17724e48dda010aa68f0a75c5ecc0aad3"
+      ],
+      "ss357-q03:answer": [
+        168576,
+        23808,
+        "dfa4c7d0afef6a5cb2499fce3dc5a59ee0e96fb3e2f21f138a846fb987f6815d"
+      ],
+      "ss357-q04:prompt": [
+        192384,
+        20160,
+        "9c7154e21caf253a671a63768519a17d3ce9dd498751545a45e4a17762c51033"
+      ],
+      "ss357-q04:answer": [
+        212544,
+        25152,
+        "c33ac677f65294ddbc0d1fea644ad073930c1bf00d9927f8951ff10db7b37493"
+      ],
+      "ss357-q05:prompt": [
+        237696,
+        23808,
+        "61301353a53e6b1cf7d05c111e57635acc79a49ed47cf6b4eb389a52e063f2ae"
+      ],
+      "ss357-q05:answer": [
+        261504,
+        24576,
+        "55ec8acbd76427e162c4457ee0956dc8fbae65f95881444d4acc13d0969f268c"
+      ],
+      "ss357-q06:prompt": [
+        286080,
+        21120,
+        "0eb5c64686abb50e5b82063a2eee25c9cb64a69f6729ffad60cadcc9e54a8601"
+      ],
+      "ss357-q06:answer": [
+        307200,
+        24960,
+        "dbd68c399779ca20bc424114550f3015b77ed627e2fa8e816a660e3a8d5354b1"
+      ],
+      "ss357-q07:prompt": [
+        332160,
+        23040,
+        "c7488f9d34af7238f837732a7fb73daadd55c42d1442321550200dacc9298f7f"
+      ],
+      "ss357-q07:answer": [
+        355200,
+        26496,
+        "abba0a238448bf51822da5c8a0528d1064aadc98c3fde6489e59542db24a1ff5"
+      ],
+      "ss357-q08:prompt": [
+        381696,
+        22848,
+        "883c2da3ccd85f2dd80418d24f45fca9cf05753f5e8f4922b1ad814370f35657"
+      ],
+      "ss357-q08:answer": [
+        404544,
+        26496,
+        "ff1122ce08a585a4bbae0b7210f73e8821628dcce17145278d24a7c9b8ec7c92"
+      ],
+      "ss357-q09:prompt": [
+        431040,
+        21696,
+        "90c644bc8874b90643ae10e802e3dde6cd5509435a47690d2f304386c1f0ab1a"
+      ],
+      "ss357-q09:answer": [
+        452736,
+        25536,
+        "4b686d58c1da66288fae6be78d75da7a201472242be3b9c0778779719f7fe387"
+      ],
+      "ss357-q10:prompt": [
+        478272,
+        21312,
+        "21f1fa1e2b23f5a0377ba244a53cb8bd824d77b73396c5a0c2aaa4e067c63472"
+      ],
+      "ss357-q10:answer": [
+        499584,
+        24960,
+        "381d5d42819ce54845c34728a0ace5bb59cda98bd62f28f25a6936d5a815f050"
+      ],
+      "ss357-q11:prompt": [
+        524544,
+        26688,
+        "30c056df1017b35ae86182f334933283714a91ce47c457bc12ff1bd850e9ffa1"
+      ],
+      "ss357-q11:answer": [
+        551232,
+        26880,
+        "78de0d0ffb7e54d289add8ac3e0c4cd40287cdcc816a556d48d9e081e6936fe2"
+      ],
+      "ss357-q12:prompt": [
+        578112,
+        28224,
+        "d70db41010753635ba7a07c25c71db83d536f4de5133506c2a79686b24a474d8"
+      ],
+      "ss357-q12:answer": [
+        606336,
+        28992,
+        "05cb3c535a995e230e61b063a89e9ebf0f31c3aae872c277138f4c1cad0f8a67"
+      ],
+      "ss357-q13:prompt": [
+        635328,
+        24000,
+        "969b49040ffca59d24c25b87537901703ccc4319e418ebb86b2ea777d81f8936"
+      ],
+      "ss357-q13:answer": [
+        659328,
+        29376,
+        "10670c2ae803b89a79b896f26b4b5f2707aee118a0e0310cc510a20098d0b5c4"
+      ],
+      "ss357-q14:prompt": [
+        688704,
+        25344,
+        "6064a9bda5b6cc46f82af2e7d0c1649db0c7c2382d7a48f099d3bd5c48d583f9"
+      ],
+      "ss357-q14:answer": [
+        714048,
+        29184,
+        "23b1a8cb479146bf8ebc1719f1b430d520c4602ab246393829c4bc2e8e22249b"
+      ],
+      "ss357-q15:prompt": [
+        743232,
+        27648,
+        "f4db414a08753402c2c4766b9ceec5b79663fed3f80dbe28843807dcd4126f87"
+      ],
+      "ss357-q15:answer": [
+        770880,
+        31680,
+        "6931e680c73dc8a4415cffd6baed5335a65df15b718559c014992f4c3da6c806"
+      ],
+      "ss357-q16:prompt": [
+        802560,
+        27264,
+        "b95cf7d691f4dfb911074229397445e63cccfe5cd4aec2755ccda9a11f342633"
+      ],
+      "ss357-q16:answer": [
+        829824,
+        31104,
+        "10f3a115a9b1de90e2ff2768cce3f7880980182693eba29ff973b62a6a6dc9f5"
+      ],
+      "ss357-q17:prompt": [
+        860928,
+        30528,
+        "dab0d18ac66477797ebb557d8088d52b7b0ec0508a3368597ffe381bd6f6179e"
+      ],
+      "ss357-q17:answer": [
+        891456,
+        31104,
+        "c737e051337a5a59350534861ca779c31f992ce0f4b64bb7659c1ea670ea0a09"
+      ],
+      "ss357-q18:prompt": [
+        922560,
+        29760,
+        "e48d9632338c8d82f98983dc9c89c023421bdee1571975dd9cd036e50c6b6228"
+      ],
+      "ss357-q18:answer": [
+        952320,
+        33600,
+        "8314724d4051c03cf5bb819a961e1e3955ddcc3e7d7ed2fb958ff2e993703df1"
+      ],
+      "ss357-q19:prompt": [
+        985920,
+        27072,
+        "cf8d7ff2fd29c26381d783d5262395abf56db9adb7f0049aab4faba12f5e22ad"
+      ],
+      "ss357-q19:answer": [
+        1012992,
+        29952,
+        "65d127cfd80fbca4c91843afef72afda770d61a362a52a6f6b7a5d1d9538c056"
+      ],
+      "ss357-q20:prompt": [
+        1042944,
+        29760,
+        "e2306220cc62eced71716aba7417fb33fafaf4f8e9a507414554632f081e777e"
+      ],
+      "ss357-q20:answer": [
+        1072704,
+        31104,
+        "44fed79cc190e1f6a1da608d0c68964a1af44c5ba866adf818804e05fc6daf7d"
+      ],
+      "ss357-q21:prompt": [
+        1103808,
+        27840,
+        "847e981ce089102df9e2772071ba1a08db554fe954a3410be42b24c35e365af2"
+      ],
+      "ss357-q21:answer": [
+        1131648,
+        31296,
+        "c6911ef88f3466aa310a85914b450aabb17186330261b88c9d942b786bee2794"
+      ],
+      "ss357-q22:prompt": [
+        1162944,
+        26496,
+        "4f8a66564447105f4bfb15b81ce454905734673f28b765f8eb2a864b047220b3"
+      ],
+      "ss357-q22:answer": [
+        1189440,
+        31104,
+        "209c87d2340d9170df7e67a19b4d519fcb32a1544ed5877db479e87644f390ed"
+      ],
+      "ss357-q23:prompt": [
+        1220544,
+        28800,
+        "b318a501f9f87c603bc0d834f0e985a93db1d7dc83058eff379cf7289ad05df4"
+      ],
+      "ss357-q23:answer": [
+        1249344,
+        32832,
+        "66b9b52ca53a2eed9516d447635dac5f25cfee30517d7b26cd21a7df3e50344c"
+      ],
+      "ss357-q24:prompt": [
+        1282176,
+        28800,
+        "2ebaea5b55da9a0a78f8455c1e39675f0270892bdcb41afa635dbdb98179ecba"
+      ],
+      "ss357-q24:answer": [
+        1310976,
+        32640,
+        "da9ab99cd3449077c36715f378e68546c94e6856efde1ed145ab34c328fa34c9"
+      ],
+      "ss357-q25:prompt": [
+        1343616,
+        30912,
+        "e03829ba87608df2fc4660918b3522a78d30b299be3a2a049644bd95fc9f4ef3"
+      ],
+      "ss357-q25:answer": [
+        1374528,
+        34368,
+        "9cc49eb38b3491a0eb7464293da239729f4fd085166b4079909557c46e7958b2"
+      ],
+      "ss357-q26:prompt": [
+        1408896,
+        28224,
+        "46635ba824878ba1adf40e3adf2ed66bdc8cc0ccfe234be9e73745fe63682066"
+      ],
+      "ss357-q26:answer": [
+        1437120,
+        31680,
+        "22029fe94119b15af9d154af11353d83479e18cb66a1b213a23dd642e9ea48d8"
+      ],
+      "ss357-q27:prompt": [
+        1468800,
+        29184,
+        "b9f69d1428df0f14e6fc585169e4107b29261c7e9e402399185b581b7da31b8f"
+      ],
+      "ss357-q27:answer": [
+        1497984,
+        29952,
+        "e4c5d344575739f21f05a699d6f10f1a66cb543c5cce204b68585375d1aa332c"
+      ],
+      "ss357-q28:prompt": [
+        1527936,
+        26496,
+        "2b244f44cbcc261d709e0d319480cf7fafdb5c8b89170cb00234eaf6701b19f0"
+      ],
+      "ss357-q28:answer": [
+        1554432,
+        30336,
+        "775dc217449e64a36a9cf64657fc86a5000cb03d1ed2e3bfa26c789bb8e1e581"
+      ],
+      "ss357-q29:prompt": [
+        1584768,
+        25344,
+        "0beafa9fefc130bbeca3a0a7670fd17c842dc5db61c0f30ae1f03d700c39d4cd"
+      ],
+      "ss357-q29:answer": [
+        1610112,
+        32256,
+        "94e2786ea24b43cd823437fc05028cfe72ba266a4fc5edc71173f88b1ccb3053"
+      ],
+      "ss357-q30:prompt": [
+        1642368,
+        28224,
+        "2872a95bde9227af53a8204e2d703f47f864df5519837edabda2108335c7784d"
+      ],
+      "ss357-q30:answer": [
+        1670592,
+        36864,
+        "2bc6c64213cef3626005b65b486c6454ac589f5bb6a8a7d7f1a245478188017c"
+      ],
+      "ss357-q31:prompt": [
+        1707456,
+        33984,
+        "4f38796a362b10abdc3ac233043afcee914d1d99163e9dbe685c00cc7caa6428"
+      ],
+      "ss357-q31:answer": [
+        1741440,
+        34560,
+        "b1c26690aa9f18cdd55d630ed276ed4d65ca34e9b669e45129edb051507ab6ba"
+      ],
+      "ss357-q32:prompt": [
+        1776000,
+        32064,
+        "34fbccab04fe68cfe00e1041fe12f44eb470e76bee0d2a257e2cf5fccb78204d"
+      ],
+      "ss357-q32:answer": [
+        1808064,
+        36288,
+        "ad7e20e8517b185eb73c4ba18210e1edde85f02ae75745d684bd82e34cccd26d"
+      ],
+      "ss357-q33:prompt": [
+        1844352,
+        35136,
+        "4554072a9ba41a3cf9b516acada7b6094221b4cf4589fab210079fe76fa80905"
+      ],
+      "ss357-q33:answer": [
+        1879488,
+        35520,
+        "f5625d0c65a177b710b407f5aa2b6696a3382b0d5671f6b31b2fc66997951844"
+      ],
+      "ss357-q34:prompt": [
+        1915008,
+        30144,
+        "3fbb73ee233cd8520a2216abdec978927c1a7407fe60d7ed72d76d1a7e1eeaa6"
+      ],
+      "ss357-q34:answer": [
+        1945152,
+        32640,
+        "f901383dc0da518e7d78e46b58e11cce0f9efbb1507c48dc881cdd4760a1bc3f"
+      ],
+      "ss357-q35:prompt": [
+        1977792,
+        34752,
+        "0ca34109f51be456466a115f7ec524ddeb692669fcb0f7be7d32ff63a8e0f0b0"
+      ],
+      "ss357-q35:answer": [
+        2012544,
+        34368,
+        "a0e765e1535ef105bbb9e8c6787a4135c8a75a96840f4bb1e968881befa79240"
+      ],
+      "ss357-q36:prompt": [
+        2046912,
+        33984,
+        "2b0dd8215673d6b30dca9f23e48b5f385afc173a315bae2974f11e6063246095"
+      ],
+      "ss357-q36:answer": [
+        2080896,
+        41088,
+        "e3941836c4396845d705e23d4a70ffedc108e60a3b07013d2f444e9ceb492ca4"
+      ],
+      "ss357-q37:prompt": [
+        2121984,
+        32256,
+        "23e354db1553acfeab556d2e760688343c2a34adf7f9d73c362bd94e88b3efbb"
+      ],
+      "ss357-q37:answer": [
+        2154240,
+        36480,
+        "ddf82f3a96bf575838fce03ea2059bf3412b01dbda44d2318575083b6c2cb0c1"
+      ],
+      "ss357-q38:prompt": [
+        2190720,
+        30720,
+        "8247b3151ac91c03682aff2609082444fd85396b0bbea3b3dbb7665e541f8768"
+      ],
+      "ss357-q38:answer": [
+        2221440,
+        35520,
+        "abcbef2d67822a59f477b3e76b56b130fe1830f70f1f9ab9fddd1e6fb212581e"
+      ],
+      "ss357-q39:prompt": [
+        2256960,
+        35904,
+        "7b7dadfc81b2b716627818a44503aa5ace8dde3b7c9029dc5d9d8c24e77aef8c"
+      ],
+      "ss357-q39:answer": [
+        2292864,
+        39744,
+        "dd4f72e54585d58810ddb579c0352bcaf5f4f11b95d79adb1e5b476f3e2097cf"
+      ],
+      "ss357-q40:prompt": [
+        2332608,
+        33408,
+        "dd067b93c74a48c0e051c4ae27751b6b1172e5f53fecca31191b8cf5353cbe0b"
+      ],
+      "ss357-q40:answer": [
+        2366016,
+        36672,
+        "00eb2bfa72c8186aff634158652b766c545086f9276380db2a386f737d36a9f2"
+      ],
+      "ss357-q41:prompt": [
+        2402688,
+        38784,
+        "736e55754fbf8e59689c223b9d99eab7766d7148dc5b679e57492626e065fe21"
+      ],
+      "ss357-q41:answer": [
+        2441472,
+        43584,
+        "17669aceefb7195c2cb30420de0f05c430b13d5b8ae0cc74f177c15aa8408409"
+      ],
+      "ss357-q42:prompt": [
+        2485056,
+        39744,
+        "d3f28ca3249f130bbf80f51a68934e7b5b673e89d674dffaa50b6a59361dfb57"
+      ],
+      "ss357-q42:answer": [
+        2524800,
+        44352,
+        "99ac8e365b7f21be3e01d8ef935f45869b4fd7674bbf9e8cc5dc8df688a8e576"
+      ],
+      "ss357-q43:prompt": [
+        2569152,
+        34560,
+        "f74064bc4999241e16008944d62c6539e90c4851cd8b8d96ae578d812f8f0423"
+      ],
+      "ss357-q43:answer": [
+        2603712,
+        40512,
+        "8e36e22bdfb3b4c570bd975d505722267700bffed229370197f718fa529b078a"
+      ],
+      "ss357-q44:prompt": [
+        2644224,
+        38976,
+        "80c7d7fbbcf2122ea995702ede0a8de6392544e56b638e0f0c4a701519d3e371"
+      ],
+      "ss357-q44:answer": [
+        2683200,
+        39552,
+        "a81e7d0407492b4c2e3fcb7cd09f4cb471e176410f0314b4614b57a4a1496720"
+      ],
+      "ss357-q45:prompt": [
+        2722752,
+        37248,
+        "fdc41fe47ab3ec00df9d4881227d7256d810dbbb498b04bd5b5f4c43024ba030"
+      ],
+      "ss357-q45:answer": [
+        2760000,
+        37824,
+        "c4f2e254460182770cf4abc7e6d831fa94ae326cb79327f8afb626fb7c7c0f8b"
+      ],
+      "ss357-q46:prompt": [
+        2797824,
+        37440,
+        "743c2ab9c7ee5a4a47c217525561a3a284f04602c7cebe38f63c985b32b68f38"
+      ],
+      "ss357-q46:answer": [
+        2835264,
+        40512,
+        "0b140051ee139eb6961ee41285e16071d91648ff8e59590da4a8f01e08df62a8"
+      ],
+      "ss357-q47:prompt": [
+        2875776,
+        37440,
+        "dc8bdb767e0beadad63880d9890a8d89b5dcd11f50447a22d9afdcace9182124"
+      ],
+      "ss357-q47:answer": [
+        2913216,
+        38976,
+        "2818addd91abc8bba6b96832d33ade665b67763ff26054e9cd84f5b18930a075"
+      ],
+      "ss357-q48:prompt": [
+        2952192,
+        39168,
+        "cf8a6cec10cada5632c17db4b4cb92338a50e4f675cbd1d0a5a77d7fa85e044f"
+      ],
+      "ss357-q48:answer": [
+        2991360,
+        42432,
+        "cd2109a5a34de24f0ff395054650273f08aa442402fe209de8ec1fefb3ccc0b6"
+      ],
+      "ss357-q49:prompt": [
+        3033792,
+        38208,
+        "e6e91d39e5cbbc249e27526ae5c83d0c8a0c007dfb85d1cacf411b2ee11c43c2"
+      ],
+      "ss357-q49:answer": [
+        3072000,
+        43200,
+        "7a4cc4c43c59e356438427662b85441b4a8108844ee1cdf45485d3271c07db30"
+      ],
+      "ss357-q50:prompt": [
+        3115200,
+        38016,
+        "c6a184d3de2e430681bf1a2de877418d54a0b3f799fd011a0a20ea43f4cbcd3b"
+      ],
+      "ss357-q50:answer": [
+        3153216,
+        45120,
+        "2a6a9411dfa658203f7714765bcd74965dbef7d19a4b254fdf681d3c41eb73c6"
+      ]
+    }
+  }
+}

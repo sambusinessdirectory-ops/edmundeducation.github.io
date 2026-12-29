@@ -1,0 +1,1763 @@
+{
+  "id": "ss377",
+  "order": 377,
+  "slug": "at-issue-is-are",
+  "title": "「At issue is / are」點出爭議所在",
+  "titleZh": "「At issue is / are」點出爭議所在",
+  "titleEn": "Using “At issue is” and “At issue are” to identify a disputed point",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss377-formula-01",
+      "formula": "At issue + is + singular noun phrase / wh-clause",
+      "labelEn": "A singular noun phrase or one question",
+      "labelZh": "單數名詞或一個待決的問題"
+    },
+    {
+      "id": "ss377-formula-02",
+      "formula": "At issue + are + plural noun phrase",
+      "labelEn": "A plural noun phrase",
+      "labelZh": "複數名詞"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss377-example-01",
+      "en": "At issue is whether the present system is genuinely fair.",
+      "zh": "爭議在於現行制度是否真正公平。",
+      "highlight": "At issue is whether the present system is genuinely fair"
+    },
+    {
+      "id": "ss377-example-02",
+      "en": "At issue are the two changes to the timetable.",
+      "zh": "有爭議的是時間表上的兩項改動。",
+      "highlight": "At issue are the two changes to the timetable"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss377-benefit-01",
+      "zh": "整理一場討論時，你可以用「At issue is」直接說出雙方爭論的問題。第一個例句把焦點放在制度是否公平，讀者一看便知道要探討的是哪一點。",
+      "en": "When you sum up a discussion, “At issue is” introduces the point people disagree about. The first example directs attention to the fairness of the system and gives readers a clear question to consider.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss377-benefit-02",
+      "zh": "寫會議紀錄時，可以先說明有哪些項目仍有爭議。用「At issue are」接上兩項收費或幾條規則，讀者便能分辨哪些事項尚待商議。",
+      "en": "In minutes, you can identify several points that remain in dispute. Follow “At issue are” with two charges or several rules to show readers which items still need discussion.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss377-benefit-03",
+      "zh": "有些爭議要用一整個問題才能說清楚。把「At issue is」放在前面，就可以把較長的問題留到句末，讓讀者先知道接下來要看的是爭議所在。",
+      "en": "Some disputes take a whole question to explain. Putting “At issue is” first lets you save the longer question for the end and prepares the reader for the point in dispute.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss377-benefit-04",
+      "zh": "報道爭議時，單說「At issue is who should pay.」可以交代爭論的內容，同時把答案留給各方商議。這種寫法適合還未有結論的討論。",
+      "en": "When reporting a dispute, “At issue is who should pay” identifies the question and leaves the answer open. It works well when those involved have yet to agree.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss377-rule-01",
+      "zh": "詞組「at issue」指有待討論或有爭議。普通語序可以寫「The deadline is at issue.」把「at issue」移到句首，接着寫 is 或 are，最後寫主語。中間不加逗號。",
+      "en": "“At issue” means under discussion or in dispute. In the usual order, you can say “The deadline is at issue.” To put “at issue” first, follow it with “is” or “are” and then the subject. Leave out the comma.",
+      "examples": [
+        "The deadline is at issue.",
+        "At issue is the deadline."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss377-rule-02",
+      "zh": "動詞要配合後面的主語。單數或不可數名詞配 is，複數名詞配 are。比較「the price of the tickets」和「the prices of the tickets」，重點是 price 還是 prices。",
+      "en": "Match the verb to the following subject. Use “is” with a singular or uncountable noun and “are” with a plural noun. Compare “the price of the tickets” with “the prices of the tickets”. Look at “price” or “prices”.",
+      "examples": [
+        "At issue is the price of the tickets.",
+        "At issue are the prices of the tickets."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss377-rule-03",
+      "zh": "若爭論的是一個問題，整個分句作主語，前面用 is。分句裏即使有複數名詞，句首仍用「At issue is」。若並列兩個不同的名詞項目，則用 are。",
+      "en": "When the subject is one question, use “is” before the whole clause. A plural noun inside that question makes no difference to the opening verb. Use “are” for two separate items joined by “and”.",
+      "examples": [
+        "At issue is whether the fees are fair.",
+        "At issue are the fees and the opening hours."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss377-rule-04",
+      "zh": "能用是或否回答的問題，用 whether 帶出。原句若是直接問句，把主語放回動詞前面，句末改用句號。本課用 whether 引出這類主語分句。",
+      "en": "Use “whether” to introduce a yes-or-no question. When changing a direct question, put the subject before the verb and finish the statement with a full stop. Use “whether” for this kind of subject clause.",
+      "examples": [
+        "Is the plan safe?",
+        "At issue is whether the plan is safe."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss377-rule-05",
+      "zh": "其他問題保留 who、what、where、when、why 或 how。若原問句用 do 或 does 幫助發問，便要省去它，並讓主要動詞配合主語。若 who 本身是主語，便直接接動詞。原句若有「where to build」這類短語，則保留原有次序。",
+      "en": "Keep “who”, “what”, “where”, “when”, “why” or “how”. Drop “do” or “does” used to form the question and match the main verb to the subject. If “who” is itself the subject, the verb follows it directly. Keep phrases like “where to build” in their original order.",
+      "examples": [
+        "Where does the path end?",
+        "At issue is where the path ends.",
+        "At issue is who owns the garden."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss377-rule-06",
+      "zh": "若原句說明爭論發生在哪裏或涉及哪些人，記得保留。可以在「At issue」後面加上「in the debate」等短語，再按後面的主語選用 is 或 are。",
+      "en": "Keep any details about where the disagreement arises or who is involved. You can put a phrase such as “in the debate” after “At issue”. Choose “is” or “are” to match the subject that follows.",
+      "examples": [
+        "At issue in the debate are the new charges.",
+        "At issue between the neighbours is who owns the wall."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss377-rule-07",
+      "zh": "說「At issue is」可以直接指出爭議。若原句需要先排除一個問題，再引出另一個問題，則可用「The point is not whether X, but whether Y」。說「That is where the problem lies」時，that 則指向上文已提及的難處。",
+      "en": "“At issue is” names the disputed point directly. “The point is not whether X, but whether Y” replaces one question with another. In “That is where the problem lies”, “that” points back to a difficulty already described.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「At issue is」或「At issue are」把每題改寫成一句陳述句，指出爭議所在。若原句以某場辯論、某宗案件或爭議雙方作主語，請在「At issue」後面用 in 或 between 引出。",
+      "若爭論的是一個問題，用 whether 或原有的疑問詞帶出，注意分句語序。保留原來的時間和語氣。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one statement beginning with “At issue”. Use “is” or “are” for the subject that follows. If the original subject names a debate, a case or the two sides, introduce it with “in” or “between” straight after “At issue”.",
+      "For a disputed question, use “whether” or the original question word and check the word order. Keep the original time and force of the verbs.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss377-q01",
+      "number": 1,
+      "prompt": "The cost is at issue.",
+      "promptZh": "費用是爭議所在。",
+      "starter": "At",
+      "answer": "At issue is the cost.",
+      "answerZh": "爭議在於費用。",
+      "highlight": "At issue is the cost.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q02",
+      "number": 2,
+      "prompt": "The date of the concert is in dispute.",
+      "promptZh": "音樂會的日期有爭議。",
+      "starter": "At",
+      "answer": "At issue is the date of the concert.",
+      "answerZh": "有爭議的是音樂會的日期。",
+      "highlight": "At issue is the date of the concert.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q03",
+      "number": 3,
+      "prompt": "The school colours are the subject of debate.",
+      "promptZh": "學校的代表色是大家爭論的事項。",
+      "starter": "At",
+      "answer": "At issue are the school colours.",
+      "answerZh": "有爭議的是學校的代表色。",
+      "highlight": "At issue are the school colours.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q04",
+      "number": 4,
+      "prompt": "The monthly rent is at issue.",
+      "promptZh": "每月的租金是爭議所在。",
+      "starter": "At",
+      "answer": "At issue is the monthly rent.",
+      "answerZh": "爭議在於每月的租金。",
+      "highlight": "At issue is the monthly rent.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q05",
+      "number": 5,
+      "prompt": "The dispute concerns the new rules.",
+      "promptZh": "爭議涉及新規則。",
+      "starter": "At",
+      "answer": "At issue are the new rules.",
+      "answerZh": "有爭議的是新規則。",
+      "highlight": "At issue are the new rules.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q06",
+      "number": 6,
+      "prompt": "The final score is in dispute.",
+      "promptZh": "最後的比數有爭議。",
+      "starter": "At",
+      "answer": "At issue is the final score.",
+      "answerZh": "有爭議的是最後的比數。",
+      "highlight": "At issue is the final score.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q07",
+      "number": 7,
+      "prompt": "The delivery charges are at issue.",
+      "promptZh": "送貨費是爭議所在。",
+      "starter": "At",
+      "answer": "At issue are the delivery charges.",
+      "answerZh": "爭議在於送貨費。",
+      "highlight": "At issue are the delivery charges.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q08",
+      "number": 8,
+      "prompt": "The bus route is the subject of debate.",
+      "promptZh": "巴士路線是大家爭論的事項。",
+      "starter": "At",
+      "answer": "At issue is the bus route.",
+      "answerZh": "有爭議的是巴士路線。",
+      "highlight": "At issue is the bus route.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q09",
+      "number": 9,
+      "prompt": "The dispute concerns the size of the kitchen.",
+      "promptZh": "爭議涉及廚房的大小。",
+      "starter": "At",
+      "answer": "At issue is the size of the kitchen.",
+      "answerZh": "爭議在於廚房的大小。",
+      "highlight": "At issue is the size of the kitchen.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q10",
+      "number": 10,
+      "prompt": "The marks for spelling are in dispute.",
+      "promptZh": "拼字部分的分數有爭議。",
+      "starter": "At",
+      "answer": "At issue are the marks for spelling.",
+      "answerZh": "有爭議的是拼字部分的分數。",
+      "highlight": "At issue are the marks for spelling.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q11",
+      "number": 11,
+      "prompt": "The point of disagreement is the number of guests.",
+      "promptZh": "意見分歧在於賓客的人數。",
+      "starter": "At",
+      "answer": "At issue is the number of guests.",
+      "answerZh": "爭議在於賓客的人數。",
+      "highlight": "At issue is the number of guests.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q12",
+      "number": 12,
+      "prompt": "The opening hours of the pool are at issue.",
+      "promptZh": "泳池的開放時間是爭議所在。",
+      "starter": "At",
+      "answer": "At issue are the opening hours of the pool.",
+      "answerZh": "有爭議的是泳池的開放時間。",
+      "highlight": "At issue are the opening hours of the pool.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss377-q13",
+      "number": 13,
+      "prompt": "What is in dispute? The price of the ferry tickets.",
+      "promptZh": "甚麼有爭議？渡輪票價。",
+      "starter": "At",
+      "answer": "At issue is the price of the ferry tickets.",
+      "answerZh": "爭議在於渡輪票價。",
+      "highlight": "At issue is the price of the ferry tickets.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q14",
+      "number": 14,
+      "prompt": "The dispute concerns the safety of the two crossings.",
+      "promptZh": "爭議涉及兩個過路處的安全。",
+      "starter": "At",
+      "answer": "At issue is the safety of the two crossings.",
+      "answerZh": "有爭議的是兩個過路處的安全。",
+      "highlight": "At issue is the safety of the two crossings.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q15",
+      "number": 15,
+      "prompt": "The plans for a new market are the subject of debate.",
+      "promptZh": "興建新街市的各項計劃引起爭論。",
+      "starter": "At",
+      "answer": "At issue are the plans for a new market.",
+      "answerZh": "有爭議的是興建新街市的各項計劃。",
+      "highlight": "At issue are the plans for a new market.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q16",
+      "number": 16,
+      "prompt": "The length and cost of the course are in dispute.",
+      "promptZh": "課程的長度和費用都有爭議。",
+      "starter": "At",
+      "answer": "At issue are the length and cost of the course.",
+      "answerZh": "有爭議的是課程的長度和費用。",
+      "highlight": "At issue are the length and cost of the course.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q17",
+      "number": 17,
+      "prompt": "The point of disagreement is the quality of the school lunches.",
+      "promptZh": "意見分歧在於學校午膳的質素。",
+      "starter": "At",
+      "answer": "At issue is the quality of the school lunches.",
+      "answerZh": "爭議在於學校午膳的質素。",
+      "highlight": "At issue is the quality of the school lunches.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q18",
+      "number": 18,
+      "prompt": "The rights of the tenants are at issue.",
+      "promptZh": "租戶的權利是爭議所在。",
+      "starter": "At",
+      "answer": "At issue are the rights of the tenants.",
+      "answerZh": "爭議在於租戶的權利。",
+      "highlight": "At issue are the rights of the tenants.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q19",
+      "number": 19,
+      "prompt": "What is the debate about? The location of the new museum.",
+      "promptZh": "大家在爭論甚麼？新博物館的選址。",
+      "starter": "At",
+      "answer": "At issue is the location of the new museum.",
+      "answerZh": "有爭議的是新博物館的選址。",
+      "highlight": "At issue is the location of the new museum.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q20",
+      "number": 20,
+      "prompt": "The dispute concerns two changes to the working week.",
+      "promptZh": "爭議涉及每週工作安排的兩項改動。",
+      "starter": "At",
+      "answer": "At issue are two changes to the working week.",
+      "answerZh": "爭議在於每週工作安排的兩項改動。",
+      "highlight": "At issue are two changes to the working week.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q21",
+      "number": 21,
+      "prompt": "The question in dispute is whether the price is fair.",
+      "promptZh": "有爭議的問題是價格是否合理。",
+      "starter": "At",
+      "answer": "At issue is whether the price is fair.",
+      "answerZh": "爭議在於價格是否合理。",
+      "highlight": "At issue is whether the price is fair.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q22",
+      "number": 22,
+      "prompt": "Who owns the land? That is the point in dispute.",
+      "promptZh": "這幅地屬誰所有？這就是爭議所在。",
+      "starter": "At",
+      "answer": "At issue is who owns the land.",
+      "answerZh": "爭議在於這幅地屬誰所有。",
+      "highlight": "At issue is who owns the land.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q23",
+      "number": 23,
+      "prompt": "The dispute concerns where to build the new library.",
+      "promptZh": "爭議涉及應在何處興建新圖書館。",
+      "starter": "At",
+      "answer": "At issue is where to build the new library.",
+      "answerZh": "爭議在於應在何處興建新圖書館。",
+      "highlight": "At issue is where to build the new library.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q24",
+      "number": 24,
+      "prompt": "Whether the seats are safe is at issue.",
+      "promptZh": "這些座位是否安全，正是爭議所在。",
+      "starter": "At",
+      "answer": "At issue is whether the seats are safe.",
+      "answerZh": "爭議在於這些座位是否安全。",
+      "highlight": "At issue is whether the seats are safe.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q25",
+      "number": 25,
+      "prompt": "When should the shop close? That is the question under debate.",
+      "promptZh": "店舖應該何時關門？這正是大家爭論的問題。",
+      "starter": "At",
+      "answer": "At issue is when the shop should close.",
+      "answerZh": "爭議在於店舖應何時關門。",
+      "highlight": "At issue is when the shop should close.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss377-q26",
+      "number": 26,
+      "prompt": "The point of disagreement is how much we should pay for the trip.",
+      "promptZh": "意見分歧在於我們應為這次旅行付多少錢。",
+      "starter": "At",
+      "answer": "At issue is how much we should pay for the trip.",
+      "answerZh": "爭議在於我們應為這次旅行付多少錢。",
+      "highlight": "At issue is how much we should pay for the trip.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q27",
+      "number": 27,
+      "prompt": "The question under debate is whether children need tickets.",
+      "promptZh": "大家爭論的問題是兒童是否需要門票。",
+      "starter": "At",
+      "answer": "At issue is whether children need tickets.",
+      "answerZh": "爭議在於兒童是否需要門票。",
+      "highlight": "At issue is whether children need tickets.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q28",
+      "number": 28,
+      "prompt": "What does the sign mean? That is the point in dispute.",
+      "promptZh": "這個標誌有甚麼含意？這就是爭議所在。",
+      "starter": "At",
+      "answer": "At issue is what the sign means.",
+      "answerZh": "爭議在於這個標誌有甚麼含意。",
+      "highlight": "At issue is what the sign means.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q29",
+      "number": 29,
+      "prompt": "The names on the team list are in dispute.",
+      "promptZh": "球隊名單上的名字有爭議。",
+      "starter": "At",
+      "answer": "At issue are the names on the team list.",
+      "answerZh": "有爭議的是球隊名單上的名字。",
+      "highlight": "At issue are the names on the team list.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q30",
+      "number": 30,
+      "prompt": "What is in dispute? The way marks are awarded for teamwork.",
+      "promptZh": "甚麼有爭議？團隊合作部分的評分方法。",
+      "starter": "At",
+      "answer": "At issue is the way marks are awarded for teamwork.",
+      "answerZh": "爭議在於團隊合作部分的評分方法。",
+      "highlight": "At issue is the way marks are awarded for teamwork.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q31",
+      "number": 31,
+      "prompt": "The neighbours disagree about the position of the garden fence.",
+      "promptZh": "鄰居對花園圍欄的位置意見不一。",
+      "starter": "At",
+      "answer": "At issue between the neighbours is the position of the garden fence.",
+      "answerZh": "鄰居之間的爭議在於花園圍欄的位置。",
+      "highlight": "At issue between the neighbours is the position of the garden fence.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q32",
+      "number": 32,
+      "prompt": "Can the work be finished by Friday? That is the question in dispute.",
+      "promptZh": "工作能否最遲在星期五完成？這就是爭議所在。",
+      "starter": "At",
+      "answer": "At issue is whether the work can be finished by Friday.",
+      "answerZh": "爭議在於工作能否最遲在星期五完成。",
+      "highlight": "At issue is whether the work can be finished by Friday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q33",
+      "number": 33,
+      "prompt": "The debate centres on the fares for the new bus service.",
+      "promptZh": "大家主要爭論新巴士服務的票價。",
+      "starter": "At",
+      "answer": "At issue in the debate are the fares for the new bus service.",
+      "answerZh": "辯論的爭議點是新巴士服務的票價。",
+      "highlight": "At issue in the debate are the fares for the new bus service.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q34",
+      "number": 34,
+      "prompt": "The question in dispute is why the date was changed without notice.",
+      "promptZh": "有爭議的問題是為甚麼事前沒有通知便更改日期。",
+      "starter": "At",
+      "answer": "At issue is why the date was changed without notice.",
+      "answerZh": "爭議在於為甚麼事前沒有通知便更改日期。",
+      "highlight": "At issue is why the date was changed without notice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q35",
+      "number": 35,
+      "prompt": "The two proposals for reducing plastic waste are the subject of debate.",
+      "promptZh": "減少塑膠廢物的兩項建議引起爭論。",
+      "starter": "At",
+      "answer": "At issue are the two proposals for reducing plastic waste.",
+      "answerZh": "有爭議的是減少塑膠廢物的兩項建議。",
+      "highlight": "At issue are the two proposals for reducing plastic waste.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q36",
+      "number": 36,
+      "prompt": "The two families disagree over who should pay for the repairs.",
+      "promptZh": "兩家人對誰應該支付維修費意見不一。",
+      "starter": "At",
+      "answer": "At issue between the two families is who should pay for the repairs.",
+      "answerZh": "兩家人的爭議在於誰應該支付維修費。",
+      "highlight": "At issue between the two families is who should pay for the repairs.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q37",
+      "number": 37,
+      "prompt": "The amount of money left after the event is at issue.",
+      "promptZh": "活動結束後的餘款數額是爭議所在。",
+      "starter": "At",
+      "answer": "At issue is the amount of money left after the event.",
+      "answerZh": "爭議在於活動結束後剩下多少錢。",
+      "highlight": "At issue is the amount of money left after the event.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q38",
+      "number": 38,
+      "prompt": "Where does the public footpath begin? That is what people disagree about.",
+      "promptZh": "公眾行人徑從哪裏開始？這正是大家意見不一的地方。",
+      "starter": "At",
+      "answer": "At issue is where the public footpath begins.",
+      "answerZh": "爭議在於公眾行人徑的起點在哪裏。",
+      "highlight": "At issue is where the public footpath begins.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss377-q39",
+      "number": 39,
+      "prompt": "The point of disagreement is whether both groups can use the hall at the same time.",
+      "promptZh": "意見分歧在於兩組人能否同時使用禮堂。",
+      "starter": "At",
+      "answer": "At issue is whether both groups can use the hall at the same time.",
+      "answerZh": "爭議在於兩組人能否同時使用禮堂。",
+      "highlight": "At issue is whether both groups can use the hall at the same time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss377-q40",
+      "number": 40,
+      "prompt": "Which points are in dispute? The terms of the agreement signed last month.",
+      "promptZh": "哪些事項有爭議？上月簽訂的協議條款。",
+      "starter": "At",
+      "answer": "At issue are the terms of the agreement signed last month.",
+      "answerZh": "有爭議的是上月簽訂的協議條款。",
+      "highlight": "At issue are the terms of the agreement signed last month.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss377-q41",
+      "number": 41,
+      "prompt": "The public debate centres on whether the old building should be saved.",
+      "promptZh": "公眾主要爭論應否保留這座舊建築物。",
+      "starter": "At",
+      "answer": "At issue in the public debate is whether the old building should be saved.",
+      "answerZh": "公眾爭論的焦點在於應否保留這座舊建築物。",
+      "highlight": "At issue in the public debate is whether the old building should be saved.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss377-q42",
+      "number": 42,
+      "prompt": "Staff and management disagree about the hours worked at weekends.",
+      "promptZh": "員工和管理層對週末的工作時數意見不一。",
+      "starter": "At",
+      "answer": "At issue between staff and management are the hours worked at weekends.",
+      "answerZh": "員工與管理層之間的爭議在於週末的工作時數。",
+      "highlight": "At issue between staff and management are the hours worked at weekends.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss377-q43",
+      "number": 43,
+      "prompt": "Were parents told about the change before they paid? That is the point in dispute.",
+      "promptZh": "家長付款前是否已獲告知有關改動？這就是爭議所在。",
+      "starter": "At",
+      "answer": "At issue is whether parents were told about the change before they paid.",
+      "answerZh": "爭議在於家長付款前是否已獲告知有關改動。",
+      "highlight": "At issue is whether parents were told about the change before they paid.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss377-q44",
+      "number": 44,
+      "prompt": "The question under debate is how many seats should be reserved for passengers who need extra space.",
+      "promptZh": "大家爭論的問題是應預留多少個座位給需要額外空間的乘客。",
+      "starter": "At",
+      "answer": "At issue is how many seats should be reserved for passengers who need extra space.",
+      "answerZh": "爭議在於應預留多少個座位給需要額外空間的乘客。",
+      "highlight": "At issue is how many seats should be reserved for passengers who need extra space.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss377-q45",
+      "number": 45,
+      "prompt": "The cost and timing of the repairs to the village hall are in dispute.",
+      "promptZh": "村公所的維修費用和施工時間都有爭議。",
+      "starter": "At",
+      "answer": "At issue are the cost and timing of the repairs to the village hall.",
+      "answerZh": "有爭議的是村公所的維修費用和施工時間。",
+      "highlight": "At issue are the cost and timing of the repairs to the village hall.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss377-q46",
+      "number": 46,
+      "prompt": "The case concerns a dispute over the right to display the photographs taken inside the museum.",
+      "promptZh": "這宗案件涉及一場有關相片展示權的爭議。這些相片是在博物館內拍攝的。",
+      "starter": "At",
+      "answer": "At issue in the case is the right to display the photographs taken inside the museum.",
+      "answerZh": "這宗案件的爭議在於一批相片的展示權，這批相片是在博物館內拍攝的。",
+      "highlight": "At issue in the case is the right to display the photographs taken inside the museum.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss377-q47",
+      "number": 47,
+      "prompt": "The two teams disagree over whether the last goal should count.",
+      "promptZh": "兩隊對最後一個入球應否算數意見不一。",
+      "starter": "At",
+      "answer": "At issue between the two teams is whether the last goal should count.",
+      "answerZh": "兩隊的爭議在於最後一個入球應否算數。",
+      "highlight": "At issue between the two teams is whether the last goal should count.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss377-q48",
+      "number": 48,
+      "prompt": "The changes that would affect pupils who live far from school are at issue.",
+      "promptZh": "這些改動會影響住得離學校很遠的學生，正是爭議所在。",
+      "starter": "At",
+      "answer": "At issue are the changes that would affect pupils who live far from school.",
+      "answerZh": "爭議在於這些改動，這些改動會影響住得離學校很遠的學生。",
+      "highlight": "At issue are the changes that would affect pupils who live far from school.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss377-q49",
+      "number": 49,
+      "prompt": "What is the point of disagreement? How the money raised at the fair will be divided among the three charities.",
+      "promptZh": "意見分歧在哪裏？市集籌得的款項將如何分配給三間慈善機構。",
+      "starter": "At",
+      "answer": "At issue is how the money raised at the fair will be divided among the three charities.",
+      "answerZh": "爭議在於市集籌得的款項將如何分配給三間慈善機構。",
+      "highlight": "At issue is how the money raised at the fair will be divided among the three charities.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss377-q50",
+      "number": 50,
+      "prompt": "The debate centres on whether the new rule applies to students who enrolled before September.",
+      "promptZh": "大家主要爭論新規則是否適用於九月前已報讀的學生。",
+      "starter": "At",
+      "answer": "At issue in the debate is whether the new rule applies to students who enrolled before September.",
+      "answerZh": "辯論的爭議點在於新規則是否適用於九月前已報讀的學生。",
+      "highlight": "At issue in the debate is whether the new rule applies to students who enrolled before September.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "At issue + is + singular noun phrase / wh-clause",
+  "example": "At issue is whether the present system is genuinely fair.",
+  "exampleZh": "爭議在於現行制度是否真正公平。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss377.pdf",
+    "briefPage": 32,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "00fdde3ab1993bfeecb7a2c5f2dc166c0fafdfc29c0645c1b6b94d1f3496f61d",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss377.f0fbd8c6975aa510a23841165cf6bf41.bin",
+    "bytes": 3062976,
+    "sha256": "f0fbd8c6975aa510a23841165cf6bf415773f5749cf2379a78c348561dd0e2df",
+    "ranges": {
+      "ss377-example-01": [
+        0,
+        31296,
+        "af1b767d92eca486a92ec90fa767a077d6d1f70f3d3479a290163d1156c837d9"
+      ],
+      "ss377-example-02": [
+        31296,
+        27648,
+        "5390f4330034482e7128ab2812e8624911b953e3e91a4e395d7da0777aedc053"
+      ],
+      "ss377-q01:prompt": [
+        58944,
+        17664,
+        "ae28f92bb6ad25dd3b8928ee30c5d7e8f4f661ea924a7defb9aae5bc0cd6ac49"
+      ],
+      "ss377-q01:answer": [
+        76608,
+        18048,
+        "5ac22470febf097901a381043a6868a3066bbdb3240217b000ac28b4daa298dd"
+      ],
+      "ss377-q02:prompt": [
+        94656,
+        24960,
+        "21b2bbbd6dde055df674bbacc64731373fe6228f91451726bf78c29b6718dfa9"
+      ],
+      "ss377-q02:answer": [
+        119616,
+        23232,
+        "4b261211b587e2ce8e00fd07903fe91b63715083c46829ad0c00975a26c1bd87"
+      ],
+      "ss377-q03:prompt": [
+        142848,
+        25728,
+        "43c872ea5bce64687712209110ba5ad556992f5f391a6ab0da19aca14a2fe943"
+      ],
+      "ss377-q03:answer": [
+        168576,
+        21120,
+        "812d1c272b1903b18f17b87cd035252db9fbd44dee29ddae042de46de87c6f76"
+      ],
+      "ss377-q04:prompt": [
+        189696,
+        20928,
+        "532147bbddefd2819de8b6f235095d1b467b996fba0ee4213bb50197e0a8a552"
+      ],
+      "ss377-q04:answer": [
+        210624,
+        21888,
+        "1823c22d82d87a1f91d5b0489b95c634ed5a4ea734944a8bf14ed94cc2a3d1b8"
+      ],
+      "ss377-q05:prompt": [
+        232512,
+        23424,
+        "7b5b64f100a4e22bf27802b604b015b36b2495c4ac839ebe4d3163fde5c98665"
+      ],
+      "ss377-q05:answer": [
+        255936,
+        20352,
+        "7f003f57033056f8e873b2f2a0a49fdc38bb656fd73ae8e276e445b557ed0d98"
+      ],
+      "ss377-q06:prompt": [
+        276288,
+        22272,
+        "d79aaf26b8d5ec805b4a4e5cc496a749ae20a94343ca7e35c2338d18210ac50b"
+      ],
+      "ss377-q06:answer": [
+        298560,
+        22080,
+        "c93a3610c11c166a10b81e402bfa7ec89582db6b92a428cc2667ee4871ce5a8d"
+      ],
+      "ss377-q07:prompt": [
+        320640,
+        23232,
+        "8217885f8752542688014007d9353b2d5321dccdb413a296d46458c9ee499613"
+      ],
+      "ss377-q07:answer": [
+        343872,
+        23616,
+        "d6a582af6b7ddeae682488df674c067d440e1222bd7ef5605f205ba34f94c3c2"
+      ],
+      "ss377-q08:prompt": [
+        367488,
+        25152,
+        "ecd3bda2e77de22d724b5833a8aa8f31c4352990a2888027a4f5423c49c35770"
+      ],
+      "ss377-q08:answer": [
+        392640,
+        20160,
+        "b1fd343c6d883df64673b6a9d961c594f433130eb3ac3914153052c2c1dba3bf"
+      ],
+      "ss377-q09:prompt": [
+        412800,
+        26880,
+        "f5ccedbe73c27d3ebf76c2e204b51acc9a2f9da8f7515184d0ebacf6075caba6"
+      ],
+      "ss377-q09:answer": [
+        439680,
+        23616,
+        "eab0c1f7668d0eae31b6017a1ca488bd6dd71897e59ba9901bea7e7c667e02b9"
+      ],
+      "ss377-q10:prompt": [
+        463296,
+        22464,
+        "c1ca3915fd9f059199251894fa8c231d5abee91916d5fb79dd59cda9e091da88"
+      ],
+      "ss377-q10:answer": [
+        485760,
+        21888,
+        "dfbb27c442aec2287021cb84e35f1867b7ab2ee54f1ee2964baf8673a07a902a"
+      ],
+      "ss377-q11:prompt": [
+        507648,
+        27072,
+        "0a176b0d6126e7dee7b3f3e1dbb6e2df4c94deec110f5aa421d3d2ad11e18d9b"
+      ],
+      "ss377-q11:answer": [
+        534720,
+        21696,
+        "d1e70cfe0a5be80f0fb2f6233dc71793a05da3ad862a1d3f780b5a31f7ea9078"
+      ],
+      "ss377-q12:prompt": [
+        556416,
+        25344,
+        "2f5c2ade6acbd5ad53dd2f66c59ae73aced6b35ee2dfae41182fbc08c520f346"
+      ],
+      "ss377-q12:answer": [
+        581760,
+        25536,
+        "bdd0a72837fc81553b75b3ab95c43b1385cff9ac0c0080246383ffbff6256819"
+      ],
+      "ss377-q13:prompt": [
+        607296,
+        29952,
+        "7eb39c741910b833470a937be83439d31db6297f69221a778c615027ca8fb4dc"
+      ],
+      "ss377-q13:answer": [
+        637248,
+        26496,
+        "e447d6f0917f914ecaddeb19cdae330b887fed1da88c5b47e03ba85f572a1fa6"
+      ],
+      "ss377-q14:prompt": [
+        663744,
+        29760,
+        "9852c7026f5060dbc126fba91d0adbd8c41ae43201de6f6d69ad64d1ef8f2a22"
+      ],
+      "ss377-q14:answer": [
+        693504,
+        26112,
+        "15f8c3f6dbc047fec1518bc1460c1deadded70e08e4a941887386ea86b2ae427"
+      ],
+      "ss377-q15:prompt": [
+        719616,
+        30144,
+        "96be96dd04248c04f597a3e0b0eb46e3817c44133bc0aa607f71b939f9f93638"
+      ],
+      "ss377-q15:answer": [
+        749760,
+        25344,
+        "f92fea63449e0b6256c309e81a33635ae24c2d382fa657201c390c88b581dad9"
+      ],
+      "ss377-q16:prompt": [
+        775104,
+        27456,
+        "c8c4cc9d42580e327a978b656809c51a3b4ff21fa55991f3012333d7fa7cbd5a"
+      ],
+      "ss377-q16:answer": [
+        802560,
+        25536,
+        "f0c1195597bcf5878df877f9fcc1a4bdb8aba6cf2278b944447ae19a736583ad"
+      ],
+      "ss377-q17:prompt": [
+        828096,
+        34176,
+        "426d47f12f62260912b77397365ac5ee83cf8d9ab8f1f99545c21cb6b9473f85"
+      ],
+      "ss377-q17:answer": [
+        862272,
+        27456,
+        "bb8f912dd3d007b01757cdf492021f212527a369990819819bf994fd7d9daeee"
+      ],
+      "ss377-q18:prompt": [
+        889728,
+        22080,
+        "ddf6126bdb760550b79bf30b11b8aa3e764891d597df630b3971291aa83cc127"
+      ],
+      "ss377-q18:answer": [
+        911808,
+        23040,
+        "66917e23b3a4ad0002ab4f4f65f43c0a883aaacbdb35ccc0e9bfaa51932c8208"
+      ],
+      "ss377-q19:prompt": [
+        934848,
+        33024,
+        "94651641de5a8d419a77d5178ec335ad1dbe7cc1d231931456a2ff2eb52066c6"
+      ],
+      "ss377-q19:answer": [
+        967872,
+        26688,
+        "9eac80463c1494089a7fc4e0586948a58a882a4d018bcfbf400e8016113815f3"
+      ],
+      "ss377-q20:prompt": [
+        994560,
+        29760,
+        "34d7c1656599d432add36b41f9576e83f969a972569b400265d0bfe77990dcff"
+      ],
+      "ss377-q20:answer": [
+        1024320,
+        26304,
+        "53e04a35d14b2bce7176949f498a290371d1a047c8c1bda9dec610076e402b88"
+      ],
+      "ss377-q21:prompt": [
+        1050624,
+        29568,
+        "5e0b079e9b543e99016b1f40534793621b79b8b23b5f1413f6b94ff3f32dfdda"
+      ],
+      "ss377-q21:answer": [
+        1080192,
+        23616,
+        "62980c31b54ceb138ce28f4d22673ccf1bfd545be839c5cd7abd8a35c64b57d6"
+      ],
+      "ss377-q22:prompt": [
+        1103808,
+        29760,
+        "be5bdc43596b63ec5db36fa7e92a1453f5540a8c5a1bf55247285dcf8134550d"
+      ],
+      "ss377-q22:answer": [
+        1133568,
+        22080,
+        "90e3289e1e6e132604ad055d01a2266286c49902f0eda5415db2c29ef5008387"
+      ],
+      "ss377-q23:prompt": [
+        1155648,
+        28992,
+        "3952bccee26f6eaf4c430ecb1911a2e67ad51955a6743a9df13d9e64bf70e71d"
+      ],
+      "ss377-q23:answer": [
+        1184640,
+        24768,
+        "0af26040868ee714ef15d933d491dac09f417f550b1c3dc01f134b78e6da5220"
+      ],
+      "ss377-q24:prompt": [
+        1209408,
+        23616,
+        "7ad9f628c79e7abbfb1b8eac728dbbe1a85df5a9c4ce411e997ee3b6653fa11e"
+      ],
+      "ss377-q24:answer": [
+        1233024,
+        23424,
+        "71a24fe344f91ac409242865a289e52de2d55ed8298c39e95f49d459baa218cb"
+      ],
+      "ss377-q25:prompt": [
+        1256448,
+        33216,
+        "bdef03c6ab0e51bd769872400926d8a84ded5dcc44d929dfb8ce331bfb7a6129"
+      ],
+      "ss377-q25:answer": [
+        1289664,
+        23040,
+        "8558452d9c4b928ea4f1e42bd3a367045276076b7a4783a662ba6a6183075c8b"
+      ],
+      "ss377-q26:prompt": [
+        1312704,
+        31488,
+        "1b3c7320bd2a93f00375c050b5edb9fd55658b5448efe86ed6baf76e7da39a95"
+      ],
+      "ss377-q26:answer": [
+        1344192,
+        25152,
+        "23e80731e9e8e8c1bdfc72b92554e2602f78b7b2cd2a7bcd9e3337eeb50380c3"
+      ],
+      "ss377-q27:prompt": [
+        1369344,
+        31872,
+        "37312d4ae3ae02b342eb478c641fc1fa9e37b77b7509d5265fe31e78e376ce47"
+      ],
+      "ss377-q27:answer": [
+        1401216,
+        25344,
+        "ee82b26ec2bb37e57fc7f0c144a178ec6073e90bbe40bc3aee1c5fa5d5ae972b"
+      ],
+      "ss377-q28:prompt": [
+        1426560,
+        31104,
+        "129b9bdb8592cdfe7837352e74231afda8f11b306b8e8a9ed4f28963fd18dbed"
+      ],
+      "ss377-q28:answer": [
+        1457664,
+        21120,
+        "ac5fd4848ce4abde47c37fa54bd752070b804bda1668e23450b68c389ba609ec"
+      ],
+      "ss377-q29:prompt": [
+        1478784,
+        25344,
+        "903e79b3f3abf9b672a4241e8d7038dde65a5b2b54fe956e92446bbb401154b2"
+      ],
+      "ss377-q29:answer": [
+        1504128,
+        24960,
+        "ccff30f1f4184fe7dc73a13ebcf7c0b55180833798bf09d753156434273198fd"
+      ],
+      "ss377-q30:prompt": [
+        1529088,
+        33600,
+        "81a063efbecf79a8452f950f7706a0b252d0af7c849301262d73df2519d71784"
+      ],
+      "ss377-q30:answer": [
+        1562688,
+        28992,
+        "6d9ae18d3890bbe3ef5d5f3f30010899d26a1a4a57bbeebf4563ae76863bfb11"
+      ],
+      "ss377-q31:prompt": [
+        1591680,
+        30912,
+        "437ac78e5a4fc25ae680f810c2b6c04b59e5272a2e4445068c74f71578962a3f"
+      ],
+      "ss377-q31:answer": [
+        1622592,
+        33984,
+        "0cb10e76ae3011ea5eb0359e61537e3246860bc14fc9e16d8fbb70d24cb72f3f"
+      ],
+      "ss377-q32:prompt": [
+        1656576,
+        37632,
+        "f9073c34a2ab2e8e7a28a7a2b214e1a9deaedde716a01ea5e3f51d5ab623b3be"
+      ],
+      "ss377-q32:answer": [
+        1694208,
+        28992,
+        "5d8f480f6c24b47a14ae6f037ccac2c11b44ec995eac1e94e707928995920a6f"
+      ],
+      "ss377-q33:prompt": [
+        1723200,
+        29376,
+        "f178220db185f7e2b7c42ef43ccc924a7a406c2a9436509344ce13bcdaea1df4"
+      ],
+      "ss377-q33:answer": [
+        1752576,
+        32064,
+        "de0b31a908f00a64a55a8b3672e1523ac907794ca37e7f4ffbfab65a15222a82"
+      ],
+      "ss377-q34:prompt": [
+        1784640,
+        36480,
+        "21dfdc783a99aa9e32028f37648ae9c0c5d16781fd2ce153b86b28f6613e676d"
+      ],
+      "ss377-q34:answer": [
+        1821120,
+        29952,
+        "b1ceb143346f5d0edfc3a369128296b2489c796b1e6b0d00462cef67d8fc52fe"
+      ],
+      "ss377-q35:prompt": [
+        1851072,
+        39360,
+        "c472406d1b2d08ea84b6be33bc51ceb090d2994fc86f474122e0e58f1c9f5fa4"
+      ],
+      "ss377-q35:answer": [
+        1890432,
+        33216,
+        "3b5c3e295bead6aeb08d9a889db50882a4af9233149b59dd62303f6673263fb5"
+      ],
+      "ss377-q36:prompt": [
+        1923648,
+        32064,
+        "ffe81a27d19d0fedf174356b70238dc82ebbdcd4ecce1a316c8c0def464fc0cc"
+      ],
+      "ss377-q36:answer": [
+        1955712,
+        34944,
+        "9a3c6e5a5cd05eeee947888119166d5ba1f37b6f10bfaab5c8b22148769ce510"
+      ],
+      "ss377-q37:prompt": [
+        1990656,
+        29760,
+        "9246f5179c638085f4c7ebe6655ff55fc2d27bcac5088a96946060c51db8efac"
+      ],
+      "ss377-q37:answer": [
+        2020416,
+        30528,
+        "568c70cb67ca5c34c308ee46ade4a80b4eaa64c11183cc4857085b5aec89e909"
+      ],
+      "ss377-q38:prompt": [
+        2050944,
+        39552,
+        "f09623658114dabbb99e5df0684ac948ca0e2046e0998144e38843e4d894275b"
+      ],
+      "ss377-q38:answer": [
+        2090496,
+        26688,
+        "891c62dd62c7371512ddf11e433bf3a12fe5d394e7f159ef694350d03a92bb3d"
+      ],
+      "ss377-q39:prompt": [
+        2117184,
+        40128,
+        "4221047f251e2fa105075b9cb181767d918d0300b35d0147b3bec6e636f75c00"
+      ],
+      "ss377-q39:answer": [
+        2157312,
+        33216,
+        "996f335f61ec7036f5c6788741cc4dcdb25966542e873ac6b527afb3817f47d7"
+      ],
+      "ss377-q40:prompt": [
+        2190528,
+        38784,
+        "083ea614b866e5589cda23a57ee7e6e3ea75da3d5541387ed44eff06cc0be0d0"
+      ],
+      "ss377-q40:answer": [
+        2229312,
+        30912,
+        "7a83ddd5234797a8784dca7f7be36915a059be17aa46f848542b69186bb802ba"
+      ],
+      "ss377-q41:prompt": [
+        2260224,
+        34368,
+        "d9268657ba3a3ce9d3c8758385ff1ac7ba8c47c8dcd83036391e1ace77a188be"
+      ],
+      "ss377-q41:answer": [
+        2294592,
+        37056,
+        "af8c1756298bf2b40719c2cea4d10a6befe01ca01b79a9bdbdab2ad41ded0a91"
+      ],
+      "ss377-q42:prompt": [
+        2331648,
+        35904,
+        "bc6e39fd563ef7377069b8ef2a8afb0963be81357a18383a6f4216e048f1fbc0"
+      ],
+      "ss377-q42:answer": [
+        2367552,
+        36864,
+        "32f20e3fda07f174be25ffaba3726aff0e79bef0fccf7b1d6064b1268a838be1"
+      ],
+      "ss377-q43:prompt": [
+        2404416,
+        43584,
+        "94f08c8f69820820f2c21135030e9e0a77d6f19ab195ddf186b90bf9aff916d1"
+      ],
+      "ss377-q43:answer": [
+        2448000,
+        35520,
+        "fcffe398fc44b290184f4c391c0a87ef1f3e0b1a90f9fe3fc65ec2bb77dc25d1"
+      ],
+      "ss377-q44:prompt": [
+        2483520,
+        51264,
+        "6497ecf5a9b56dfdcf585163f414ac89e8ebef1c8056e0670137f9dec20424c9"
+      ],
+      "ss377-q44:answer": [
+        2534784,
+        42432,
+        "bd95053ddc24e19955f3c41ad8aff6f5f5e5b8ff4dc3b25c9b6ef42bb7cb7b23"
+      ],
+      "ss377-q45:prompt": [
+        2577216,
+        35904,
+        "0f81153c9e716929bfe37c992278fe1165678e2c50735eae807563168d3f2cba"
+      ],
+      "ss377-q45:answer": [
+        2613120,
+        33408,
+        "cdb5ad451b1e1e0a1b32e788de45bcc16cd4bf4facd72b50474411936021eebf"
+      ],
+      "ss377-q46:prompt": [
+        2646528,
+        49536,
+        "7d240fa98bffd1560616e89ccc1bc46c6d15f0bea8c93445e6d9b17212224a98"
+      ],
+      "ss377-q46:answer": [
+        2696064,
+        43584,
+        "7fa7ddaef96e852808781c7d464c651c08d1ef74efb8edb566c3b77f386f12d2"
+      ],
+      "ss377-q47:prompt": [
+        2739648,
+        31872,
+        "36b96229bf20b8d3b118c53a7948af495a04c67d0e1fdcddce194e6532a87641"
+      ],
+      "ss377-q47:answer": [
+        2771520,
+        34368,
+        "2afb65d195414c345f2a86a5836a1e71d63158757125882ddfe7677fdd61bae6"
+      ],
+      "ss377-q48:prompt": [
+        2805888,
+        36096,
+        "de7beb529e33fc8a62f64127421e25a1b87d4e77315212a179d1c7f27c6aa27e"
+      ],
+      "ss377-q48:answer": [
+        2841984,
+        35904,
+        "6f707c161f527dca566742edf70932d4789eb20bff96ff17a43dfd6f94c61b60"
+      ],
+      "ss377-q49:prompt": [
+        2877888,
+        52032,
+        "a41e9e49161c67eca1ef49f00146f96e8e14a273d6a52bc05ee0c7174bc0dd8c"
+      ],
+      "ss377-q49:answer": [
+        2929920,
+        41856,
+        "430e51186f247f80df4a1c67e86ff35b007c3b498cacf9134b56f9f71a94cec9"
+      ],
+      "ss377-q50:prompt": [
+        2971776,
+        44352,
+        "53665f25f56b29d7cd7d68ffb51d64bb4a3a6430f3d3f60d7ed793136169b9ac"
+      ],
+      "ss377-q50:answer": [
+        3016128,
+        46848,
+        "fa943fdf85120a172461bc87690937bb3c8fb20593493df40caba726d57506fc"
+      ]
+    }
+  }
+}

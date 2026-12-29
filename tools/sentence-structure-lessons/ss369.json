@@ -1,0 +1,1755 @@
+{
+  "id": "ss369",
+  "order": 369,
+  "slug": "would-not-dream-of-ing",
+  "title": "「would not dream of + V-ing」表示絕不會考慮做某事",
+  "titleZh": "「would not dream of + V-ing」表示絕不會考慮做某事",
+  "titleEn": "Using “would not dream of” to rule out an action completely",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss369-formula-01",
+      "formula": "Subject + would not dream of + V-ing",
+      "labelEn": "An action someone would never consider",
+      "labelZh": "絕不會考慮的行動"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss369-example-01",
+      "en": "I would not dream of sharing your private information.",
+      "zh": "我絕不會把你的私人資料告訴別人。",
+      "highlight": "would not dream of sharing"
+    },
+    {
+      "id": "ss369-example-02",
+      "en": "We would not dream of leaving without saying thank you.",
+      "zh": "我們絕不會連一聲多謝也不說就離開。",
+      "highlight": "would not dream of leaving"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss369-benefit-01",
+      "zh": "朋友擔心你會洩露秘密時，一句「I would not dream of mentioning it at work.」能讓對方知道，你根本不會考慮在工作場合提起這件事。",
+      "en": "If a friend worries about a secret, “I would not dream of mentioning it at work” reassures them that you would never consider bringing it up at work.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss369-benefit-02",
+      "zh": "婉拒別人的好意時，你可以表明自己不願令對方費心。例如「I would not dream of asking you to drive all that way.」把焦點放在你不想給對方添麻煩的心意上。",
+      "en": "You can decline a kind offer by explaining that you would hate to cause trouble. “I would not dream of asking you to drive all that way” shows consideration for the other person.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss369-benefit-03",
+      "zh": "交代自己的原則時，先說出誘惑或困難，再用這個句型說出你絕不會做的事，便能讓讀者知道即使情況有變，你仍會堅持甚麼。",
+      "en": "When explaining a principle, you can name a temptation or difficulty first. Then say what you would never consider doing. Readers can see which limits you would keep even if circumstances changed.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss369-benefit-04",
+      "zh": "想回應別人對你打算的猜測，可以用這個句型表達比「I have no plans to」更堅決的態度。對方便知道你連考慮也不會考慮這個做法。",
+      "en": "When someone guesses what you might do, this expression gives a firmer answer than “I have no plans to”. It tells them you would never even consider that course of action.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss369-rule-01",
+      "zh": "這裏的 dream of 是「想到、考慮」的意思。整個句型表示某人認為一件事完全不可取，常見於向別人保證、禮貌地推辭或表明原則的場合。",
+      "en": "Here “dream of” means to think of or consider an action. The full expression rules out that action completely. It is common in reassurances, polite refusals and statements of principle.",
+      "examples": [
+        "She would not dream of wearing muddy shoes indoors."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss369-rule-02",
+      "zh": "所有主語都用「would not dream of」。would 後面用原形動詞 dream，介詞 of 後面則接動詞的 -ing 形式。留意 take 變成 taking，let 變成 letting，lie 變成 lying。",
+      "en": "Use “would not dream of” with every subject. The base verb “dream” follows “would not”. The preposition “of” takes an -ing form. Notice the changes from “take” to “taking”, “let” to “letting” and “lie” to “lying”.",
+      "examples": [
+        "He would not dream of lying to his parents."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss369-rule-03",
+      "zh": "原句若用「would never consider」或「would not even think of」，改寫後毋須再加 never 或 even。若原句用「out of the question」表明立場，或用「It would never occur to」表示連念頭也不會有，先找出誰會做那個動作。",
+      "en": "Replace “would never consider” or “would not even think of” without adding a second “never” or “even”. With “out of the question” or “It would never occur to”, identify the person who would never consider that action.",
+      "examples": [
+        "For Ella, selling the old clock would be out of the question.",
+        "Ella would not dream of selling the old clock."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss369-rule-04",
+      "zh": "主語是絕不會做這件事的人。若動作涉及另一個人，要保留那個人的角色。例如「asking you to wait」裏，提出要求的是我，等候的才是你。",
+      "en": "The subject is the person who would never act in that way. Keep the role of anyone else involved. In “asking you to wait”, I would make the request and you would do the waiting.",
+      "examples": [
+        "I would not dream of asking you to wait."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss369-rule-05",
+      "zh": "句中若有 without，記得保留其後的條件。「taking it without asking」指沒有先問便拿走。若刪去「without asking」，便連先問過才拿也排除了。",
+      "en": "Keep any condition introduced by “without”. “Without asking” tells you which step the person would never skip before taking something. Dropping “without asking” would rule out taking it even after asking.",
+      "examples": [
+        "I would not dream of taking it without asking."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss369-rule-06",
+      "zh": "若有兩個同樣不會考慮的行動，可以用 or 連接兩個 -ing 形式。原句若有「even if」或「even for」等字眼，要保留它們所表達的讓步。",
+      "en": "When both actions are ruled out, connect the two -ing forms with “or”. Keep any concession introduced by “even if” or “even for”.",
+      "examples": [
+        "We would not dream of opening your letters or reading your messages.",
+        "Even if I were late, I would not dream of pushing in."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss369-rule-07",
+      "zh": "比較「cannot help」、「cannot bring oneself to」和「would not dream of」。第一個表示忍不住做了某事，第二個表示因為心裏有阻力而做不到，第三個表示連考慮也不會考慮。",
+      "en": "Compare three attitudes. “Cannot help” describes an action you cannot stop. “Cannot bring oneself to” describes something your feelings stop you doing. “Would not dream of” rules out even considering it.",
+      "examples": [
+        "I cannot help laughing.",
+        "I cannot bring myself to laugh.",
+        "I would not dream of laughing at you."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「would not dream of + V-ing」把每題改寫成一句，表明當事人絕不會考慮做甚麼。",
+      "保留原來的人物、條件和原因。若有兩個被排除的行動，用 or 連接。若兩句之間有轉折，請用 but 連接。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence using “would not dream of + V-ing”. Show which action the person would never consider.",
+      "Keep the people, conditions and reasons. Link two actions that are ruled out with “or”. Join two contrasting sentences with “but”.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss369-q01",
+      "number": 1,
+      "prompt": "I would never consider reading your diary.",
+      "promptZh": "我絕不會考慮看你的日記。",
+      "starter": "I",
+      "answer": "I would not dream of reading your diary.",
+      "answerZh": "我絕不會看你的日記。",
+      "highlight": "would not dream of reading",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q02",
+      "number": 2,
+      "prompt": "We would not even think of cheating.",
+      "promptZh": "我們連作弊的念頭也不會有。",
+      "starter": "We",
+      "answer": "We would not dream of cheating.",
+      "answerZh": "我們絕不會作弊。",
+      "highlight": "would not dream of cheating",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q03",
+      "number": 3,
+      "prompt": "For Tom, quitting the team would be out of the question.",
+      "promptZh": "湯姆絕不會考慮退隊。",
+      "starter": "Tom",
+      "answer": "Tom would not dream of quitting the team.",
+      "answerZh": "湯姆絕不會退隊。",
+      "highlight": "would not dream of quitting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q04",
+      "number": 4,
+      "prompt": "She would never consider telling anyone.",
+      "promptZh": "她絕不會考慮告訴別人。",
+      "starter": "She",
+      "answer": "She would not dream of telling anyone.",
+      "answerZh": "她絕不會告訴別人。",
+      "highlight": "would not dream of telling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q05",
+      "number": 5,
+      "prompt": "They would not even think of taking the money.",
+      "promptZh": "他們連拿走那筆錢的念頭也不會有。",
+      "starter": "They",
+      "answer": "They would not dream of taking the money.",
+      "answerZh": "他們絕不會拿走那筆錢。",
+      "highlight": "would not dream of taking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q06",
+      "number": 6,
+      "prompt": "For him, lying to Mum would be unthinkable.",
+      "promptZh": "對他來說，向媽媽說謊是想也不會想的事。",
+      "starter": "He",
+      "answer": "He would not dream of lying to Mum.",
+      "answerZh": "他絕不會向媽媽說謊。",
+      "highlight": "would not dream of lying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q07",
+      "number": 7,
+      "prompt": "I would never consider waking the baby.",
+      "promptZh": "我絕不會考慮叫醒嬰兒。",
+      "starter": "I",
+      "answer": "I would not dream of waking the baby.",
+      "answerZh": "我絕不會叫醒嬰兒。",
+      "highlight": "would not dream of waking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q08",
+      "number": 8,
+      "prompt": "For the twins, selling their dog would be out of the question.",
+      "promptZh": "這對雙胞胎絕不會考慮賣掉他們的狗。",
+      "starter": "The",
+      "answer": "The twins would not dream of selling their dog.",
+      "answerZh": "這對雙胞胎絕不會賣掉他們的狗。",
+      "highlight": "would not dream of selling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q09",
+      "number": 9,
+      "prompt": "You would not even think of copying my homework.",
+      "promptZh": "你連抄我功課的念頭也不會有。",
+      "starter": "You",
+      "answer": "You would not dream of copying my homework.",
+      "answerZh": "你絕不會抄我的功課。",
+      "highlight": "would not dream of copying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q10",
+      "number": 10,
+      "prompt": "Dad would never even think of missing my birthday.",
+      "promptZh": "爸爸連錯過我生日的念頭也不會有。",
+      "starter": "Dad",
+      "answer": "Dad would not dream of missing my birthday.",
+      "answerZh": "爸爸絕不會錯過我的生日。",
+      "highlight": "would not dream of missing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q11",
+      "number": 11,
+      "prompt": "Would I ever consider using your ticket? Certainly not.",
+      "promptZh": "我會考慮用你的票嗎？當然不會。",
+      "starter": "I",
+      "answer": "I would not dream of using your ticket.",
+      "answerZh": "我絕不會用你的票。",
+      "highlight": "would not dream of using",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q12",
+      "number": 12,
+      "prompt": "To us, arriving empty-handed would be unthinkable.",
+      "promptZh": "對我們來說，空手到訪是想也不會想的事。",
+      "starter": "We",
+      "answer": "We would not dream of arriving empty-handed.",
+      "answerZh": "我們絕不會空手到訪。",
+      "highlight": "would not dream of arriving",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q13",
+      "number": 13,
+      "prompt": "The children would never consider picking flowers in the park.",
+      "promptZh": "孩子們絕不會考慮在公園摘花。",
+      "starter": "The",
+      "answer": "The children would not dream of picking flowers in the park.",
+      "answerZh": "孩子們絕不會在公園摘花。",
+      "highlight": "would not dream of picking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss369-q14",
+      "number": 14,
+      "prompt": "It would never occur to Lily to take credit for your idea.",
+      "promptZh": "莉莉從來不會想到要把你的構思說成是自己的。",
+      "starter": "Lily",
+      "answer": "Lily would not dream of taking credit for your idea.",
+      "answerZh": "莉莉絕不會把你的構思說成是自己的。",
+      "highlight": "would not dream of taking credit",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q15",
+      "number": 15,
+      "prompt": "Making fun of your singing is the last thing I would ever consider.",
+      "promptZh": "取笑你唱歌是我絕不會考慮的事。",
+      "starter": "I",
+      "answer": "I would not dream of making fun of your singing.",
+      "answerZh": "我絕不會取笑你唱歌。",
+      "highlight": "would not dream of making fun",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q16",
+      "number": 16,
+      "prompt": "David would not even think of sending the soup back.",
+      "promptZh": "大衞連要求退回那碗湯的念頭也不會有。",
+      "starter": "David",
+      "answer": "David would not dream of sending the soup back.",
+      "answerZh": "大衞絕不會要求退回那碗湯。",
+      "highlight": "would not dream of sending",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q17",
+      "number": 17,
+      "prompt": "As far as she is concerned, pushing in at the bus stop is out of the question.",
+      "promptZh": "對她來說，在巴士站插隊是絕對不能接受的。",
+      "starter": "She",
+      "answer": "She would not dream of pushing in at the bus stop.",
+      "answerZh": "她絕不會在巴士站插隊。",
+      "highlight": "would not dream of pushing in",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q18",
+      "number": 18,
+      "prompt": "Would they ever consider leaving Grandma alone at Christmas? Never.",
+      "promptZh": "他們會考慮讓祖母獨自過聖誕嗎？絕對不會。",
+      "starter": "They",
+      "answer": "They would not dream of leaving Grandma alone at Christmas.",
+      "answerZh": "他們絕不會讓祖母獨自過聖誕。",
+      "highlight": "would not dream of leaving Grandma",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q19",
+      "number": 19,
+      "prompt": "We would never consider asking you to pay for our tickets.",
+      "promptZh": "我們絕不會考慮要求你替我們付票錢。",
+      "starter": "We",
+      "answer": "We would not dream of asking you to pay for our tickets.",
+      "answerZh": "我們絕不會要求你替我們付票錢。",
+      "highlight": "would not dream of asking you to pay",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q20",
+      "number": 20,
+      "prompt": "For the coach, blaming one player for the defeat would be unthinkable.",
+      "promptZh": "對教練來說，把落敗的責任推給一名球員是想也不會想的事。",
+      "starter": "The",
+      "answer": "The coach would not dream of blaming one player for the defeat.",
+      "answerZh": "教練絕不會把落敗的責任推給一名球員。",
+      "highlight": "would not dream of blaming",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q21",
+      "number": 21,
+      "prompt": "I would never consider borrowing your bike without asking.",
+      "promptZh": "我絕不會考慮未問過你便借用你的單車。",
+      "starter": "I",
+      "answer": "I would not dream of borrowing your bike without asking.",
+      "answerZh": "未問過你，我絕不會借用你的單車。",
+      "highlight": "would not dream of borrowing your bike",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q22",
+      "number": 22,
+      "prompt": "Even if she were late, she would not even think of interrupting the lesson.",
+      "promptZh": "即使遲到，她也不會有打斷課堂的念頭。",
+      "starter": "Even",
+      "answer": "Even if she were late, she would not dream of interrupting the lesson.",
+      "answerZh": "即使遲到，她也絕不會打斷課堂。",
+      "highlight": "would not dream of interrupting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q23",
+      "number": 23,
+      "prompt": "He needs the money. Still, he would never consider selling his father's watch.",
+      "promptZh": "他需要錢。不過，他絕不會考慮賣掉父親的手錶。",
+      "starter": "He",
+      "answer": "He needs the money, but he would not dream of selling his father's watch.",
+      "answerZh": "他需要錢，卻絕不會賣掉父親的手錶。",
+      "highlight": "would not dream of selling his father's watch",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q24",
+      "number": 24,
+      "prompt": "It would never occur to us to make our guests wash up.",
+      "promptZh": "我們想也不會想到要客人洗碗。",
+      "starter": "We",
+      "answer": "We would not dream of making our guests wash up.",
+      "answerZh": "我們絕不會要客人洗碗。",
+      "highlight": "would not dream of making our guests",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q25",
+      "number": 25,
+      "prompt": "I would never consider opening your files or changing your settings.",
+      "promptZh": "我絕不會考慮打開你的檔案或更改你的設定。",
+      "starter": "I",
+      "answer": "I would not dream of opening your files or changing your settings.",
+      "answerZh": "我絕不會打開你的檔案或更改你的設定。",
+      "highlight": "would not dream of opening your files or changing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q26",
+      "number": 26,
+      "prompt": "Would the singer even consider performing without the rest of the band? Not for a moment.",
+      "promptZh": "歌手會考慮在樂隊其他成員缺席的情況下演出嗎？想也不會想。",
+      "starter": "The",
+      "answer": "The singer would not dream of performing without the rest of the band.",
+      "answerZh": "歌手絕不會在樂隊其他成員缺席的情況下演出。",
+      "highlight": "would not dream of performing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss369-q27",
+      "number": 27,
+      "prompt": "For my parents, charging me rent while I am studying is out of the question.",
+      "promptZh": "我還在讀書期間，父母絕不會考慮向我收租。",
+      "starter": "My",
+      "answer": "My parents would not dream of charging me rent while I am studying.",
+      "answerZh": "我還在讀書期間，父母絕不會向我收租。",
+      "highlight": "would not dream of charging",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q28",
+      "number": 28,
+      "prompt": "The girls would not even think of leaving their friend at the station.",
+      "promptZh": "女孩們連把朋友留在車站的念頭也不會有。",
+      "starter": "The",
+      "answer": "The girls would not dream of leaving their friend at the station.",
+      "answerZh": "女孩們絕不會把朋友留在車站。",
+      "highlight": "would not dream of leaving their friend",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q29",
+      "number": 29,
+      "prompt": "You would not even think of signing a letter without reading it first.",
+      "promptZh": "未看過信的內容便簽名，這種事你想也不會想。",
+      "starter": "You",
+      "answer": "You would not dream of signing a letter without reading it first.",
+      "answerZh": "你絕不會未看過信的內容便簽名。",
+      "highlight": "would not dream of signing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q30",
+      "number": 30,
+      "prompt": "Even for a joke, I would never consider hiding his glasses.",
+      "promptZh": "即使只是開玩笑，我也絕不會考慮藏起他的眼鏡。",
+      "starter": "Even",
+      "answer": "Even for a joke, I would not dream of hiding his glasses.",
+      "answerZh": "即使只是開玩笑，我也絕不會藏起他的眼鏡。",
+      "highlight": "would not dream of hiding",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q31",
+      "number": 31,
+      "prompt": "The chef says she would never consider serving frozen fish in this restaurant.",
+      "promptZh": "廚師說，她絕不會考慮在這間餐廳供應急凍魚。",
+      "starter": "The",
+      "answer": "The chef says she would not dream of serving frozen fish in this restaurant.",
+      "answerZh": "廚師說，她絕不會在這間餐廳供應急凍魚。",
+      "highlight": "would not dream of serving",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q32",
+      "number": 32,
+      "prompt": "I disagree with the plan. Even so, stopping others from speaking is out of the question for me.",
+      "promptZh": "我不同意這個計劃。即使如此，我也絕不會考慮阻止其他人發言。",
+      "starter": "I",
+      "answer": "I disagree with the plan, but I would not dream of stopping others from speaking.",
+      "answerZh": "我不同意這個計劃，卻絕不會阻止其他人發言。",
+      "highlight": "would not dream of stopping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q33",
+      "number": 33,
+      "prompt": "It would upset the owner to lose money, but it would never occur to him to make customers pay twice.",
+      "promptZh": "虧本會令店主不快，但他想也不會想到要顧客付兩次錢。",
+      "starter": "It",
+      "answer": "It would upset the owner to lose money, but he would not dream of making customers pay twice.",
+      "answerZh": "虧本會令店主不快，但他絕不會要顧客付兩次錢。",
+      "highlight": "would not dream of making customers",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q34",
+      "number": 34,
+      "prompt": "To the students, handing in work copied from a website would be unthinkable.",
+      "promptZh": "對學生來說，交出從網站抄回來的功課是想也不會想的事。",
+      "starter": "The",
+      "answer": "The students would not dream of handing in work copied from a website.",
+      "answerZh": "學生絕不會交出從網站抄回來的功課。",
+      "highlight": "would not dream of handing in",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q35",
+      "number": 35,
+      "prompt": "We would not even think of feeding the monkeys or letting them take food from our bags.",
+      "promptZh": "我們連餵猴子或任由牠們從我們的袋裏拿食物的念頭也不會有。",
+      "starter": "We",
+      "answer": "We would not dream of feeding the monkeys or letting them take food from our bags.",
+      "answerZh": "我們絕不會餵猴子，或任由牠們從我們的袋裏拿食物。",
+      "highlight": "would not dream of feeding the monkeys or letting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q36",
+      "number": 36,
+      "prompt": "Would her brother ever consider laughing at her for changing her mind? Of course not.",
+      "promptZh": "她的哥哥會考慮因她改變主意而取笑她嗎？當然不會。",
+      "starter": "Her",
+      "answer": "Her brother would not dream of laughing at her for changing her mind.",
+      "answerZh": "她的哥哥絕不會因她改變主意而取笑她。",
+      "highlight": "would not dream of laughing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q37",
+      "number": 37,
+      "prompt": "For the editor, printing the photo without the family's permission is out of the question.",
+      "promptZh": "未經那家人同意便刊登那張相片，編輯絕不會考慮。",
+      "starter": "The",
+      "answer": "The editor would not dream of printing the photo without the family's permission.",
+      "answerZh": "未經那家人同意，編輯絕不會刊登那張相片。",
+      "highlight": "would not dream of printing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q38",
+      "number": 38,
+      "prompt": "Even if the path were empty, the runners would never consider taking a shortcut.",
+      "promptZh": "即使小徑上空無一人，跑手們也絕不會考慮抄捷徑。",
+      "starter": "Even",
+      "answer": "Even if the path were empty, the runners would not dream of taking a shortcut.",
+      "answerZh": "即使小徑上空無一人，跑手們也絕不會抄捷徑。",
+      "highlight": "would not dream of taking a shortcut",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q39",
+      "number": 39,
+      "prompt": "My aunt insists that she would not even think of moving the furniture while we are away.",
+      "promptZh": "姨母堅稱，她連趁我們不在時搬動傢俬的念頭也不會有。",
+      "starter": "My",
+      "answer": "My aunt insists that she would not dream of moving the furniture while we are away.",
+      "answerZh": "姨母堅稱，她絕不會趁我們不在時搬動傢俬。",
+      "highlight": "would not dream of moving",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss369-q40",
+      "number": 40,
+      "prompt": "It is getting late. Even so, I would never consider asking you to drive me home.",
+      "promptZh": "時間不早了。即使如此，我也絕不會考慮要求你駕車送我回家。",
+      "starter": "It",
+      "answer": "It is getting late, but I would not dream of asking you to drive me home.",
+      "answerZh": "時間不早了，但我絕不會要求你駕車送我回家。",
+      "highlight": "would not dream of asking you to drive",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss369-q41",
+      "number": 41,
+      "prompt": "For the family, accepting money from the neighbours who had already helped them so much would be unthinkable.",
+      "promptZh": "鄰居已經幫了這家人那麼多，這家人絕不會考慮收下鄰居的錢。",
+      "starter": "The",
+      "answer": "The family would not dream of accepting money from the neighbours who had already helped them so much.",
+      "answerZh": "鄰居已經幫了這家人那麼多，他們絕不會收下鄰居的錢。",
+      "highlight": "would not dream of accepting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss369-q42",
+      "number": 42,
+      "prompt": "Even if the work took all night, I would never consider asking you to miss your daughter's concert.",
+      "promptZh": "即使要工作一整晚，我也絕不會考慮要求你放棄出席女兒的音樂會。",
+      "starter": "Even",
+      "answer": "Even if the work took all night, I would not dream of asking you to miss your daughter's concert.",
+      "answerZh": "即使要工作一整晚，我也絕不會要求你放棄出席女兒的音樂會。",
+      "highlight": "would not dream of asking you to miss",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss369-q43",
+      "number": 43,
+      "prompt": "The team would not even think of releasing the app without testing it on older phones first.",
+      "promptZh": "未先在舊型號手機上測試便推出應用程式，團隊想也不會想。",
+      "starter": "The",
+      "answer": "The team would not dream of releasing the app without testing it on older phones first.",
+      "answerZh": "團隊絕不會未先在舊型號手機上測試便推出這個應用程式。",
+      "highlight": "would not dream of releasing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss369-q44",
+      "number": 44,
+      "prompt": "The children would never consider touching the eggs or moving the nest they found in the garden.",
+      "promptZh": "孩子們絕不會考慮觸碰鳥蛋，或移動他們在花園裏發現的鳥巢。",
+      "starter": "The",
+      "answer": "The children would not dream of touching the eggs or moving the nest they found in the garden.",
+      "answerZh": "孩子們在花園裏發現了鳥巢，絕不會觸碰鳥蛋或移動鳥巢。",
+      "highlight": "would not dream of touching the eggs or moving",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss369-q45",
+      "number": 45,
+      "prompt": "We need more time. Even so, we would not even think of asking the other class to cancel their rehearsal.",
+      "promptZh": "我們需要更多時間。即使如此，我們也不會有要求另一班取消綵排的念頭。",
+      "starter": "We",
+      "answer": "We need more time, but we would not dream of asking the other class to cancel their rehearsal.",
+      "answerZh": "我們需要更多時間，但絕不會要求另一班取消綵排。",
+      "highlight": "would not dream of asking the other class",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss369-q46",
+      "number": 46,
+      "prompt": "The guide explained that he would never consider leaving a visitor behind to keep to the timetable.",
+      "promptZh": "導遊解釋，他絕不會考慮為了趕行程而丟下任何一位遊客。",
+      "starter": "The",
+      "answer": "The guide explained that he would not dream of leaving a visitor behind to keep to the timetable.",
+      "answerZh": "導遊解釋，他絕不會為了趕行程而丟下任何一位遊客。",
+      "highlight": "would not dream of leaving a visitor",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss369-q47",
+      "number": 47,
+      "prompt": "Would the writer even consider changing the ending just to please a few readers? Absolutely not.",
+      "promptZh": "作者會考慮單為了取悅幾位讀者而改動結局嗎？絕對不會。",
+      "starter": "The",
+      "answer": "The writer would not dream of changing the ending just to please a few readers.",
+      "answerZh": "作者絕不會單為了取悅幾位讀者而改動結局。",
+      "highlight": "would not dream of changing the ending",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss369-q48",
+      "number": 48,
+      "prompt": "It would never occur to my sister and me to sell the piano our grandfather learnt to play on.",
+      "promptZh": "我和姊姊想也不會想到要賣掉祖父當年用來學琴的鋼琴。",
+      "starter": "My",
+      "answer": "My sister and I would not dream of selling the piano our grandfather learnt to play on.",
+      "answerZh": "我和姊姊絕不會賣掉祖父當年用來學琴的鋼琴。",
+      "highlight": "would not dream of selling the piano",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss369-q49",
+      "number": 49,
+      "prompt": "Our members know the rules and would never consider using club funds for personal trips.",
+      "promptZh": "會員都很清楚會規，絕不會考慮動用會款支付私人旅費。",
+      "starter": "Our",
+      "answer": "Our members know the rules and would not dream of using club funds for personal trips.",
+      "answerZh": "會員都清楚會規，絕不會動用會款支付私人旅費。",
+      "highlight": "would not dream of using club funds",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss369-q50",
+      "number": 50,
+      "prompt": "Even if we fell out, I would not even think of repeating what you told me in private.",
+      "promptZh": "即使我們鬧翻了，我也不會有把你私下告訴我的話說出去的念頭。",
+      "starter": "Even",
+      "answer": "Even if we fell out, I would not dream of repeating what you told me in private.",
+      "answerZh": "即使我們鬧翻了，我也絕不會把你私下告訴我的話說出去。",
+      "highlight": "would not dream of repeating",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Subject + would not dream of + V-ing",
+  "example": "I would not dream of sharing your private information.",
+  "exampleZh": "我絕不會把你的私人資料告訴別人。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss369.pdf",
+    "briefPage": 24,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "a80b9acda7c91764335b900a5f03dc889a548ab0fbb7555370b1b0631d9590ba",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss369.52e199811a22eb734a3b243d796ccf57.bin",
+    "bytes": 3526656,
+    "sha256": "52e199811a22eb734a3b243d796ccf57f754e12d322a289dcff6ab74233fff57",
+    "ranges": {
+      "ss369-example-01": [
+        0,
+        28032,
+        "40b5bd3bae317b258f86ecb6a861f9f2cf968a0997f05768a6110b914ab6e82b"
+      ],
+      "ss369-example-02": [
+        28032,
+        27456,
+        "6e5707405c42c0738cd4fc0da9dee0d0191171d18f76b1a85ee312d4172af52f"
+      ],
+      "ss369-q01:prompt": [
+        55488,
+        24576,
+        "358bce8a8477cec329c6369b9f4e80d4efc9721cab394d022bdc52ee8fa8ca82"
+      ],
+      "ss369-q01:answer": [
+        80064,
+        23424,
+        "9363cf8ed1945888c96f514d850900d673fdc139abb0e1b0cda926ae92addba0"
+      ],
+      "ss369-q02:prompt": [
+        103488,
+        21504,
+        "4e071213b82e81ddebc3a8c522b517edf31961ba60010a3f288de620700f2414"
+      ],
+      "ss369-q02:answer": [
+        124992,
+        19968,
+        "967fab8f8b3464ace0c4f85865f4e1b2bac3fc7d52e21c70c30e110d1f49f074"
+      ],
+      "ss369-q03:prompt": [
+        144960,
+        28224,
+        "c6ce14aeaea47b093a78d0991b8e4bffaff3811b15d2ca29449b2bb27dc724da"
+      ],
+      "ss369-q03:answer": [
+        173184,
+        22464,
+        "3a05b67522ccc8ece0c4a003b298a7540c2707ca37e7829eacf845f02fc33110"
+      ],
+      "ss369-q04:prompt": [
+        195648,
+        23232,
+        "eaaae7f221da40c5ca5b2216c6c693a28c4fc8ebb408eea681bf29ae862de289"
+      ],
+      "ss369-q04:answer": [
+        218880,
+        22080,
+        "f30998a1673c48d376f46f33613dd3db51d72723d70d252d95d270484fdba9ac"
+      ],
+      "ss369-q05:prompt": [
+        240960,
+        24192,
+        "69a692ad0eba9d794e8d9c4e39b2cae5bda71dc9c4f7c67111dace6d0bc683a9"
+      ],
+      "ss369-q05:answer": [
+        265152,
+        22080,
+        "b7a7d9afd97fb5d55d9ab6245156c474527b07743b6ca6ef95d70b42052339d9"
+      ],
+      "ss369-q06:prompt": [
+        287232,
+        26688,
+        "1958f40a60fca5c3f1d005de6d0cd9cb1153a5a5b5fcf7d86e1eb5f9a23746d6"
+      ],
+      "ss369-q06:answer": [
+        313920,
+        21888,
+        "07d14ad8a45747f5d6b0ec7e5f9c5276481a30844b2d62235e79b817d5520dd3"
+      ],
+      "ss369-q07:prompt": [
+        335808,
+        24384,
+        "5b8ee1761ceca08417ca794c5ff2c28830a95d6cf19bbf0ce2786878f9a61a33"
+      ],
+      "ss369-q07:answer": [
+        360192,
+        23232,
+        "fda9e76292084d65650508229a61ce0e598e6b83d01cca3c0f32c395ce944084"
+      ],
+      "ss369-q08:prompt": [
+        383424,
+        30528,
+        "613d593414acc8413dc20f3684910ee6a062aeeff099ccb1194330a9598880ca"
+      ],
+      "ss369-q08:answer": [
+        413952,
+        26112,
+        "c549565fca6e2a793eae7c995bbd1295a6d42b746173b46096b0febf6059e3f3"
+      ],
+      "ss369-q09:prompt": [
+        440064,
+        25344,
+        "41bc95858457e233f51ae72b4758e064bab4209b38c8f7d2b1d26663cc0aa2be"
+      ],
+      "ss369-q09:answer": [
+        465408,
+        23808,
+        "8336b6e48eb0c05043eae383461933595b842b3a5c98aaadbb76af2bffd6a1ee"
+      ],
+      "ss369-q10:prompt": [
+        489216,
+        28416,
+        "d317ed0cfe31aacf716a12e9215ff3ece9464afa51b74e80aed46d8e9173c2b6"
+      ],
+      "ss369-q10:answer": [
+        517632,
+        24960,
+        "9be93ce4494ccad7be4ddf303764512c620eed4e3f6dd277af511d1f5d984391"
+      ],
+      "ss369-q11:prompt": [
+        542592,
+        32256,
+        "113c527b2dbe8f8853deb5646414321bd0a6aee6fa8b389723030abc36a9b2d3"
+      ],
+      "ss369-q11:answer": [
+        574848,
+        23424,
+        "ae86ec948ae647f71c987f5ac8a72270ace81e1f5bb41e88c35f39420e4744fb"
+      ],
+      "ss369-q12:prompt": [
+        598272,
+        30528,
+        "a5cc81f8e6bbe0beb190935099a4ee54305e521fc9b1b6b5110e02ec9efc99fb"
+      ],
+      "ss369-q12:answer": [
+        628800,
+        26496,
+        "1eedee5923d826c0f9612ba4690842e7d40118757846a6b24590edf0cdeb7fcd"
+      ],
+      "ss369-q13:prompt": [
+        655296,
+        30912,
+        "72a20f7d2625c50f6b474a6e12f9a415cc69d7c4f815c76a85978986fbfbd96e"
+      ],
+      "ss369-q13:answer": [
+        686208,
+        29952,
+        "e2ae9e657e6acc197cbbac8ad512ae5bb75c021f8dc427b7c678d288be26095d"
+      ],
+      "ss369-q14:prompt": [
+        716160,
+        30720,
+        "8c1daca505cfecdc1c7890e8aaeb4fa8854b5fc55e820c708c051e13bf660f44"
+      ],
+      "ss369-q14:answer": [
+        746880,
+        29184,
+        "280d87b63651d39131e9a0b73ba9483f8c4865834a7e21865f0a26d8b45d188a"
+      ],
+      "ss369-q15:prompt": [
+        776064,
+        34944,
+        "a5d7a773e75c8f30398fbf0614f62964fccd60667d1bf8a48fb76446d1df9d3b"
+      ],
+      "ss369-q15:answer": [
+        811008,
+        24768,
+        "4e47739e5313f52f2c9ce6d55726a45b9e40c6c20073900168b4272f76c8338b"
+      ],
+      "ss369-q16:prompt": [
+        835776,
+        27456,
+        "ce3811d9b945cebdcd9edf3a2e983bcbdcadfb494957973ea28585cd981e1a47"
+      ],
+      "ss369-q16:answer": [
+        863232,
+        25536,
+        "36683cd420a6b94e4b256812a1150c38df1c154e232b7c1e5417ca2378173dd5"
+      ],
+      "ss369-q17:prompt": [
+        888768,
+        38208,
+        "09e0b171fa829ba83085eb62314173c50da37a3e2dc57c44fa949c7a58adffdf"
+      ],
+      "ss369-q17:answer": [
+        926976,
+        24960,
+        "4c8f47d07f20189f6206a38f82c359ecce821cd2b5ed35e373237029c93e946a"
+      ],
+      "ss369-q18:prompt": [
+        951936,
+        37632,
+        "1f41b4b3fdc5e8aa1443f7deb6965bdf97137fa37628127f37e0aa45a0cbaac7"
+      ],
+      "ss369-q18:answer": [
+        989568,
+        30336,
+        "ee8fdf1f12f71d368b6250e266161c7218d54728394f1cae85a7076245d065f6"
+      ],
+      "ss369-q19:prompt": [
+        1019904,
+        29760,
+        "62168b51d28b2d23bc01c2407c5fc74b5a3b99ae519fb1ca4116855a3c0a3270"
+      ],
+      "ss369-q19:answer": [
+        1049664,
+        28992,
+        "b1ea8946fd6647621db2a0a41b943ebd7d340873604cd9b7d4f0fb27eb571c46"
+      ],
+      "ss369-q20:prompt": [
+        1078656,
+        34368,
+        "bdc428363d305e639d07983370572f665885a3b9d29fc04ef30b7660dd257111"
+      ],
+      "ss369-q20:answer": [
+        1113024,
+        31680,
+        "fbf826ebdc902e81cd02d2eaa699095de6ed4a37be3e23675ec0b38624afaab4"
+      ],
+      "ss369-q21:prompt": [
+        1144704,
+        30144,
+        "f55785aff6374e9f58d88b457eaff3652f8eaf033bcd6d1ac5679b45c80ed726"
+      ],
+      "ss369-q21:answer": [
+        1174848,
+        29568,
+        "1b71aeec58e46ba41c53633064ef31256660634fb062dc287e28aa97c98e0a80"
+      ],
+      "ss369-q22:prompt": [
+        1204416,
+        34368,
+        "659e034bb811427c26531acfc0d07f148abc71c31fe15270736ee6b15ff39c91"
+      ],
+      "ss369-q22:answer": [
+        1238784,
+        32448,
+        "71154f9816a9820cb746c9b1c8ef5817bf42984ec4907498afe79a7d614dc441"
+      ],
+      "ss369-q23:prompt": [
+        1271232,
+        39360,
+        "8430c5f42f4b7ac5783d2c1e42bc0b4f53bf82d9ce2f826655640da099295b24"
+      ],
+      "ss369-q23:answer": [
+        1310592,
+        34944,
+        "a738c979f79cf37aaf3d532fc8a3c78d4f4517a7580e90fcac29f4fd9e43ddc8"
+      ],
+      "ss369-q24:prompt": [
+        1345536,
+        29184,
+        "0de89d712813581b491dd9c974932770ea311ad81ebf7a60c3341c4ca4e57818"
+      ],
+      "ss369-q24:answer": [
+        1374720,
+        25920,
+        "8e553c42d4737141e8519ae03b9246e26a8e5c77321cfec4031af8d9fdabf84b"
+      ],
+      "ss369-q25:prompt": [
+        1400640,
+        37440,
+        "ea4799f0602dc11c53aec8ab5d7ef193a1b528105294aca1ebb982249feafa0b"
+      ],
+      "ss369-q25:answer": [
+        1438080,
+        35328,
+        "ebb1b2ceda6b66760374189c364ac07473cd30ec3d7ca442ffe627db730829b4"
+      ],
+      "ss369-q26:prompt": [
+        1473408,
+        43392,
+        "e439839cadbc350c1fb2fead4c5e2375ace7bb1c0fa7613ccd876bb8038eab7a"
+      ],
+      "ss369-q26:answer": [
+        1516800,
+        33408,
+        "cbfedee03aa2797ae1c555f6d5e8d076a565f7c795faf6b7de6647b5e7ea8c12"
+      ],
+      "ss369-q27:prompt": [
+        1550208,
+        37440,
+        "9b39c315a350c2024d247ef8aea4d47a06795b6683273bee7f2a4ac860049188"
+      ],
+      "ss369-q27:answer": [
+        1587648,
+        35520,
+        "f59b4ce6cd8e1b0f41a44be13ffe2f80eb5f0ee08a254ea39448fa58e9c8da06"
+      ],
+      "ss369-q28:prompt": [
+        1623168,
+        31680,
+        "67c70f51b08c6a476c77cbbcb13a1f9763cf8c01d1bcb819fae1a51f60a5d001"
+      ],
+      "ss369-q28:answer": [
+        1654848,
+        29952,
+        "b25719bfbb921eb5fe2c1d5ab4345ab9841d5ffd4abd354da4dd20692ebcd75e"
+      ],
+      "ss369-q29:prompt": [
+        1684800,
+        34368,
+        "857563c449d90cf110f1865f5b8499a8768dce1e69d83d36d1b7a98aad77932c"
+      ],
+      "ss369-q29:answer": [
+        1719168,
+        32064,
+        "c8fd602645bb5d67588e54b2131809d892aa90e11b61c79c877b008d14396ae6"
+      ],
+      "ss369-q30:prompt": [
+        1751232,
+        33216,
+        "686868df8ad831f912249b20668f79255a40db211c8249a4b122b8c1d8256d40"
+      ],
+      "ss369-q30:answer": [
+        1784448,
+        31680,
+        "1ca89b469fded778d52f2acdfe784ea0591dc0f7d4ea26f178b5a82746b0cef0"
+      ],
+      "ss369-q31:prompt": [
+        1816128,
+        37824,
+        "76c11e68a96c6ae5f8ca979e3977ece6cc4c899cef14e169003e5d3bb0f40a77"
+      ],
+      "ss369-q31:answer": [
+        1853952,
+        35904,
+        "25f9048d8c8ba8c86d7157b0745a6ea6493873395378b5068d21de9aaf8bc6ee"
+      ],
+      "ss369-q32:prompt": [
+        1889856,
+        47616,
+        "37d65ab846fa2110ac0a350d0e04de2ffd30bcddc8dbffd3c52255a161ba8153"
+      ],
+      "ss369-q32:answer": [
+        1937472,
+        40896,
+        "be9ba8afad6a0ecc984cade9a84aac2277e79cf31e12859af277c890b89f911b"
+      ],
+      "ss369-q33:prompt": [
+        1978368,
+        47808,
+        "e58b11a18eba4bbe90c32b7247e2d854dc21acc075b0ef74e813f532718efde2"
+      ],
+      "ss369-q33:answer": [
+        2026176,
+        45504,
+        "62494f0a1dc03879dd7ec17959558f58b4e46bd8c9c92ca9e28710d3b39ae158"
+      ],
+      "ss369-q34:prompt": [
+        2071680,
+        38208,
+        "ddbefa7acc870005cd70644f9f5274504f773d29f9d514c835609818eeb6649d"
+      ],
+      "ss369-q34:answer": [
+        2109888,
+        35904,
+        "70921674fda329718b36362846a5b86616582727160d348c6fa151713efff647"
+      ],
+      "ss369-q35:prompt": [
+        2145792,
+        43008,
+        "82ee4dece89c81cea688e6cb7f31f08fb67055b74f69302a24723d3d745c8ec3"
+      ],
+      "ss369-q35:answer": [
+        2188800,
+        41664,
+        "d9901762c46d73a705c71c935f6e5d34f751f3d94df9389d646cff544a805177"
+      ],
+      "ss369-q36:prompt": [
+        2230464,
+        42240,
+        "2d683200b5924c9380caab01c1e384f250f8b39d72801c91c83fda5064808f09"
+      ],
+      "ss369-q36:answer": [
+        2272704,
+        33408,
+        "475b49bdd18e16aaf5be8aa8ba19668f217bd04455eab7cb1983bb88f75e8f9e"
+      ],
+      "ss369-q37:prompt": [
+        2306112,
+        42624,
+        "28c813e372992a116fa52ec8349475d3d29f01ca76d565fe7fd02ed5c78c2d1b"
+      ],
+      "ss369-q37:answer": [
+        2348736,
+        37824,
+        "fa493c2954401a8a578e0afd14021df06b1e0e6628e6e617a3d5c4345ae2dd16"
+      ],
+      "ss369-q38:prompt": [
+        2386560,
+        41664,
+        "a9bb0e8778dae6f442231d7fcfb7f47cfb33ff6ae7bd955de524b91ddf36ee2e"
+      ],
+      "ss369-q38:answer": [
+        2428224,
+        41088,
+        "e1eb61163d0e12cdad3dcbceaab89ea0438807afa6dff6248d71c9416f886df6"
+      ],
+      "ss369-q39:prompt": [
+        2469312,
+        41472,
+        "5b6820facd90ff20f4bd625fac2d96898ee01d89219c666ffefced25217b62e4"
+      ],
+      "ss369-q39:answer": [
+        2510784,
+        38976,
+        "ed5115ec8fcaf71ed693661b3e97be2e92764c1551d35068660cad7683b8812a"
+      ],
+      "ss369-q40:prompt": [
+        2549760,
+        43392,
+        "8d0513f922a435d264e35183bb6aaf6ccc33408b3ab6b6a3541d4895fe1e602a"
+      ],
+      "ss369-q40:answer": [
+        2593152,
+        35904,
+        "e2d81ca637c917491c1d7e6d94c9787edfe51136599c135f33e8b98ef64b46f3"
+      ],
+      "ss369-q41:prompt": [
+        2629056,
+        47424,
+        "e9d4548849a98638d985aa1cd7f9858992c7b865d2850a8e09ed1271ee01a03b"
+      ],
+      "ss369-q41:answer": [
+        2676480,
+        44352,
+        "f7232552746bb4669dc86721f55790544407bfba58cbb023fd1e7aaadbf48e2c"
+      ],
+      "ss369-q42:prompt": [
+        2720832,
+        47808,
+        "7b23180d2d579634446362ad81f111511263c567b834b7e6e522453d12198bbb"
+      ],
+      "ss369-q42:answer": [
+        2768640,
+        45696,
+        "96ed66adfc73abb6acbc6eb2ca023b773255ab5c1dbf5d55cac54872f6342e02"
+      ],
+      "ss369-q43:prompt": [
+        2814336,
+        45120,
+        "7d788ee993bb86e8a62fab9f97b4017e2f59ee0639fc19efcf5508e54e475688"
+      ],
+      "ss369-q43:answer": [
+        2859456,
+        42240,
+        "f11f9e7a875afd99a7a047e4e581c20e087ce15470f5248b7fccf656ef6744a2"
+      ],
+      "ss369-q44:prompt": [
+        2901696,
+        44736,
+        "8f7545a3f5cc956ffa291e5ddeee3c9e60b4f789f8c00826a68720ba702411d0"
+      ],
+      "ss369-q44:answer": [
+        2946432,
+        43584,
+        "70ef052363bbd73b2438119a1a7972525d770b036056928bcf141de566c93852"
+      ],
+      "ss369-q45:prompt": [
+        2990016,
+        52224,
+        "317a089ecd4312d2d1c67a5ab0b36e61ac57d687f81c857d1df2bbc934e0b3dd"
+      ],
+      "ss369-q45:answer": [
+        3042240,
+        44928,
+        "b9d07035954ccc9052b8f27292d7d5e90a0e10c78e9f04a17fea397bdc4b72ea"
+      ],
+      "ss369-q46:prompt": [
+        3087168,
+        45312,
+        "fbc5326860674cca73ec39b268019b65da1828cf85fcd105648940675c80bfc8"
+      ],
+      "ss369-q46:answer": [
+        3132480,
+        45120,
+        "a4ea17c43490e984eaf61d78c93ce5854f62fe1bce5626fda91160ee95af6971"
+      ],
+      "ss369-q47:prompt": [
+        3177600,
+        50880,
+        "31e8cb482647d70ff794cb244e1da5891f15b9ba1ed2dbe89f67b081faf50190"
+      ],
+      "ss369-q47:answer": [
+        3228480,
+        39552,
+        "b10c549bdfcc6d32e9302a41d63094f8a28439b3210d902a2872e21f576bb72f"
+      ],
+      "ss369-q48:prompt": [
+        3268032,
+        45120,
+        "0bd538a81caeaa89fd63400d4827c9c62a06839b0e635307a259a060d58df45d"
+      ],
+      "ss369-q48:answer": [
+        3313152,
+        43584,
+        "a4162552dced386c96edd553564ddcbd14293dea2c8bf4ff415dda191c346831"
+      ],
+      "ss369-q49:prompt": [
+        3356736,
+        43584,
+        "b4d22695f9e560ee10a29a85178c823b2c86c8ee0001a432157762743afad4ad"
+      ],
+      "ss369-q49:answer": [
+        3400320,
+        43200,
+        "5438949c7c048160f2675cb79b5cd663d0386d679a44aaa58ac310046f0bfe55"
+      ],
+      "ss369-q50:prompt": [
+        3443520,
+        42240,
+        "a8a6bdc98070b3c784787d90a75e0baca61aa73d88d838346ed16645eedc2955"
+      ],
+      "ss369-q50:answer": [
+        3485760,
+        40896,
+        "e9f728866ed9e80867d8387c84667558fcf2bf5f00b216ba359fcffae0d7d92b"
+      ]
+    }
+  }
+}

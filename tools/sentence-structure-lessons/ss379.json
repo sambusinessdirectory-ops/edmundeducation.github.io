@@ -1,0 +1,1798 @@
+{
+  "id": "ss379",
+  "order": 379,
+  "slug": "want-ask-hope-nothing-more-than",
+  "title": "「want / ask for / hope for nothing more than」表達唯一的心願或要求",
+  "titleZh": "「want / ask for / hope for nothing more than」表達唯一的心願或要求",
+  "titleEn": "Using “nothing more than” to express a single wish or request",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss379-formula-01",
+      "formula": "Subject + want / wants + nothing more than + noun phrase",
+      "labelEn": "A simple wish",
+      "labelZh": "只想得到"
+    },
+    {
+      "id": "ss379-formula-02",
+      "formula": "Subject + ask / asks + for nothing more than + noun phrase",
+      "labelEn": "A modest request",
+      "labelZh": "只要求"
+    },
+    {
+      "id": "ss379-formula-03",
+      "formula": "Subject + hope / hopes + for nothing more than + noun phrase",
+      "labelEn": "A modest hope",
+      "labelZh": "只盼望"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss379-example-01",
+      "en": "She wants nothing more than a quiet life with her family.",
+      "zh": "她只想跟家人過平靜的生活。",
+      "highlight": "wants nothing more than a quiet life with her family"
+    },
+    {
+      "id": "ss379-example-02",
+      "en": "We ask for nothing more than a fair chance.",
+      "zh": "我們只求一個公平的機會。",
+      "highlight": "ask for nothing more than a fair chance"
+    },
+    {
+      "id": "ss379-example-03",
+      "en": "He hopes for nothing more than a safe journey home.",
+      "zh": "他只盼望能平安回家。",
+      "highlight": "hopes for nothing more than a safe journey home"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss379-benefit-01",
+      "zh": "說出心願時，可以用這個句型突出自己最在意的一件事。第一個例句把焦點放在與家人過平靜生活，讓讀者看出她所求的很簡單。",
+      "en": "You can highlight the one thing that matters most to someone. The first example focuses on a quiet life with family and shows how simple her wish is.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss379-benefit-02",
+      "zh": "提出要求時，說「We ask for nothing more than a fair chance.」便能表明你只要求公平的機會，毋須逐一列出自己沒有要求的待遇。",
+      "en": "“We ask for nothing more than a fair chance” sets a clear limit on the request. You can show what you expect without listing every advantage you are not asking for.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss379-benefit-03",
+      "zh": "寫人物的心願時，選用「hopes for」可以交代他盼望得到甚麼。若要告訴讀者他向別人提出了甚麼要求，便用「asks for」。",
+      "en": "Use “hopes for” to tell readers what a person hopes to receive. Use “asks for” to tell them what the person requests from someone else.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss379-benefit-04",
+      "zh": "寫人物經歷時，可以先交代他付出了多少，再帶出一個很小的願望。例如工作了整晚的人只想喝杯熱茶，讀者便容易體會他的心情。",
+      "en": "In a story, you can contrast a great effort with a small wish. A person who has worked all night may want nothing more than a cup of hot tea. That detail helps readers understand how the person feels.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss379-rule-01",
+      "zh": "先看原句表示想要、要求還是盼望。分別選用 want、ask for 或 hope for。改寫時保留這個分別，避免把心裏的願望變成向別人提出的要求。",
+      "en": "Decide whether the source expresses a wish, a request or a hope. Use “want”, “ask for” or “hope for” accordingly. Keep the distinction between a personal wish and a request made to someone.",
+      "examples": [
+        "I want nothing more than a little help.",
+        "I ask for nothing more than a little help.",
+        "I hope for nothing more than a little help."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss379-rule-02",
+      "zh": "動詞 want 後面直接接「nothing more than」。若用 ask 或 hope，在 nothing 前加一個 for。所求的事物本身若包含 for，如「a toy for my son」，仍要保留這個 for。",
+      "en": "Put “nothing more than” directly after “want”. With “ask” and “hope”, put one “for” before “nothing”. Keep any “for” that is part of the thing requested, as in “a toy for my son”.",
+      "examples": [
+        "They want nothing more than a chance.",
+        "They ask for nothing more than a chance."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss379-rule-03",
+      "zh": "本課用一般現在式。主語是第三身單數時，在動詞後加 s，寫成 wants、asks 或 hopes。留意「All she asks for is」裏的 is，改寫後毋須保留。",
+      "en": "Use the present simple. Add “s” for a third-person singular subject to make “wants”, “asks” or “hopes”. Leave out the “is” from an opening such as “All she asks for is”.",
+      "examples": [
+        "All she asks for is an answer.",
+        "She asks for nothing more than an answer."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss379-rule-04",
+      "zh": "若原句用 wish、request 或 hope 作名詞，先找出心願或要求屬於誰。把這個人放在主語位置。本課把 wish 改成 want，把 request 改成「ask for」，把 hope 改成「hope for」。",
+      "en": "When the source uses “wish”, “request” or “hope” as a noun, find the person it belongs to. Use that person as the subject. In this exercise, use “want” for a wish, “ask for” for a request and “hope for” for a hope.",
+      "examples": [
+        "His only request is a seat by the door.",
+        "He asks for nothing more than a seat by the door."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss379-rule-05",
+      "zh": "這個句型可以把「only」、「just」或「and nothing else」的意思放在一起表達。改寫時省去這些限制語，保留 than 後面整個名詞短語，包括數量、形容詞和修飾成分。",
+      "en": "The new expression can replace “only”, “just” or “and nothing else”. Keep the full noun phrase after “than”, including numbers, adjectives and details that identify it.",
+      "examples": [
+        "They want ten quiet minutes and nothing else.",
+        "They want nothing more than ten quiet minutes."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss379-rule-06",
+      "zh": "留意「nothing more than」前面的動詞。接在 is 或 was 後面是評價某物只不過是甚麼，接在 wants 後面則是說出某人唯一想要的東西。",
+      "en": "Check the verb before “nothing more than”. After “is” or “was”, it limits a description. After “wants”, it identifies the one thing someone wants.",
+      "examples": [
+        "The prize is nothing more than a book.",
+        "She wants nothing more than a book."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss379-rule-07",
+      "zh": "句型「There is nothing I love more than」表示最喜歡某件事，未必在提出要求。「I would love nothing more than for you to stay」則可以表達很希望另一個人做某事。本課集中練習用名詞短語交代所求。",
+      "en": "“There is nothing I love more than” expresses a favourite activity or thing. “I would love nothing more than for you to stay” expresses a strong wish about someone else's action. In this exercise, use a noun phrase to name the wish or request.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用 want、ask for 或 hope for 加上「nothing more than」把每題改寫成一句。根據原句分清是心願、要求還是期望。",
+      "動詞要配合主語，並保留原句的數量、條件和其他細節。若有兩句互相對比，請用 but 連接。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence with “want”, “ask for” or “hope for” followed by “nothing more than”. Keep the original distinction between a wish, a request and a hope.",
+      "Match the verb to the subject and keep quantities, conditions and other details. Join two contrasting sentences with “but”.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss379-q01",
+      "number": 1,
+      "prompt": "All I want is a rest.",
+      "promptZh": "我想要的只是休息一下。",
+      "starter": "I",
+      "answer": "I want nothing more than a rest.",
+      "answerZh": "我只想休息一下。",
+      "highlight": "want nothing more than a rest",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q02",
+      "number": 2,
+      "prompt": "She asks only for a pencil.",
+      "promptZh": "她只要求一枝鉛筆。",
+      "starter": "She",
+      "answer": "She asks for nothing more than a pencil.",
+      "answerZh": "她只要求一枝鉛筆。",
+      "highlight": "asks for nothing more than a pencil",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q03",
+      "number": 3,
+      "prompt": "Our only hope is for sunshine.",
+      "promptZh": "我們唯一的期望是有陽光。",
+      "starter": "We",
+      "answer": "We hope for nothing more than sunshine.",
+      "answerZh": "我們只盼望有陽光。",
+      "highlight": "hope for nothing more than sunshine",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q04",
+      "number": 4,
+      "prompt": "He wants a sandwich and nothing else.",
+      "promptZh": "他想要一份三文治，別的甚麼也不要。",
+      "starter": "He",
+      "answer": "He wants nothing more than a sandwich.",
+      "answerZh": "他只想要一份三文治。",
+      "highlight": "wants nothing more than a sandwich",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q05",
+      "number": 5,
+      "prompt": "All they ask for is an apology.",
+      "promptZh": "他們所要求的只是一句道歉。",
+      "starter": "They",
+      "answer": "They ask for nothing more than an apology.",
+      "answerZh": "他們只要求一句道歉。",
+      "highlight": "ask for nothing more than an apology",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q06",
+      "number": 6,
+      "prompt": "Tom hopes only for a draw.",
+      "promptZh": "湯姆只盼望賽事打成平手。",
+      "starter": "Tom",
+      "answer": "Tom hopes for nothing more than a draw.",
+      "answerZh": "湯姆只盼望賽事打成平手。",
+      "highlight": "hopes for nothing more than a draw",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q07",
+      "number": 7,
+      "prompt": "The children's only wish is for a turn on the swing.",
+      "promptZh": "孩子們唯一的心願是輪到自己玩一次鞦韆。",
+      "starter": "The",
+      "answer": "The children want nothing more than a turn on the swing.",
+      "answerZh": "孩子們只想有機會玩一次鞦韆。",
+      "highlight": "want nothing more than a turn",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q08",
+      "number": 8,
+      "prompt": "My only request is a reply.",
+      "promptZh": "我唯一的要求是得到回覆。",
+      "starter": "I",
+      "answer": "I ask for nothing more than a reply.",
+      "answerZh": "我只求得到回覆。",
+      "highlight": "ask for nothing more than a reply",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q09",
+      "number": 9,
+      "prompt": "All Dad wants is peace and quiet.",
+      "promptZh": "爸爸想要的只是清靜。",
+      "starter": "Dad",
+      "answer": "Dad wants nothing more than peace and quiet.",
+      "answerZh": "爸爸只想清靜一下。",
+      "highlight": "wants nothing more than peace and quiet",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q10",
+      "number": 10,
+      "prompt": "We hope for good weather and nothing else.",
+      "promptZh": "我們只盼望天氣好，別無所求。",
+      "starter": "We",
+      "answer": "We hope for nothing more than good weather.",
+      "answerZh": "我們只盼望天氣好。",
+      "highlight": "hope for nothing more than good weather",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q11",
+      "number": 11,
+      "prompt": "What is the only thing Amy wants? A new guitar.",
+      "promptZh": "艾米唯一想要的是甚麼？一把新結他。",
+      "starter": "Amy",
+      "answer": "Amy wants nothing more than a new guitar.",
+      "answerZh": "艾米只想要一把新結他。",
+      "highlight": "wants nothing more than a new guitar",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q12",
+      "number": 12,
+      "prompt": "The guests' only request is for some hot water.",
+      "promptZh": "客人唯一的要求是要一些熱水。",
+      "starter": "The",
+      "answer": "The guests ask for nothing more than some hot water.",
+      "answerZh": "客人只要求一些熱水。",
+      "highlight": "ask for nothing more than some hot water",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q13",
+      "number": 13,
+      "prompt": "You hope only for a smooth flight.",
+      "promptZh": "你只盼望航程順利。",
+      "starter": "You",
+      "answer": "You hope for nothing more than a smooth flight.",
+      "answerZh": "你只盼望航程順利。",
+      "highlight": "hope for nothing more than a smooth flight",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss379-q14",
+      "number": 14,
+      "prompt": "Mum's only wish is for a day with us.",
+      "promptZh": "媽媽唯一的心願是跟我們一起過一天。",
+      "starter": "Mum",
+      "answer": "Mum wants nothing more than a day with us.",
+      "answerZh": "媽媽只想跟我們一起過一天。",
+      "highlight": "wants nothing more than a day with us",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q15",
+      "number": 15,
+      "prompt": "All the team asks for is a fair decision.",
+      "promptZh": "球隊所要求的只是公平的裁決。",
+      "starter": "The",
+      "answer": "The team asks for nothing more than a fair decision.",
+      "answerZh": "球隊只求得到公平的裁決。",
+      "highlight": "asks for nothing more than a fair decision",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q16",
+      "number": 16,
+      "prompt": "I want ten minutes alone and nothing else.",
+      "promptZh": "我想獨處十分鐘，別無他求。",
+      "starter": "I",
+      "answer": "I want nothing more than ten minutes alone.",
+      "answerZh": "我只想獨處十分鐘。",
+      "highlight": "want nothing more than ten minutes alone",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q17",
+      "number": 17,
+      "prompt": "The farmers' only hope is for a little rain.",
+      "promptZh": "農民唯一的期望是下點雨。",
+      "starter": "The",
+      "answer": "The farmers hope for nothing more than a little rain.",
+      "answerZh": "農民只盼望下點雨。",
+      "highlight": "hope for nothing more than a little rain",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q18",
+      "number": 18,
+      "prompt": "What is his only request? A key to the gate.",
+      "promptZh": "他唯一的要求是甚麼？一條大閘鎖匙。",
+      "starter": "He",
+      "answer": "He asks for nothing more than a key to the gate.",
+      "answerZh": "他只要求一條大閘鎖匙。",
+      "highlight": "asks for nothing more than a key",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q19",
+      "number": 19,
+      "prompt": "My friends just want a quiet evening at home.",
+      "promptZh": "我的朋友只想在家過一個寧靜的晚上。",
+      "starter": "My",
+      "answer": "My friends want nothing more than a quiet evening at home.",
+      "answerZh": "我的朋友只想在家過一個寧靜的晚上。",
+      "highlight": "want nothing more than a quiet evening",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q20",
+      "number": 20,
+      "prompt": "All the coach hopes for is a good start.",
+      "promptZh": "教練期望的只是有個好開始。",
+      "starter": "The",
+      "answer": "The coach hopes for nothing more than a good start.",
+      "answerZh": "教練只盼望有個好開始。",
+      "highlight": "hopes for nothing more than a good start",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q21",
+      "number": 21,
+      "prompt": "After the long journey, all we want is a hot shower.",
+      "promptZh": "長途旅程後，我們想要的只是一個熱水澡。",
+      "starter": "After",
+      "answer": "After the long journey, we want nothing more than a hot shower.",
+      "answerZh": "長途旅程後，我們只想洗個熱水澡。",
+      "highlight": "want nothing more than a hot shower",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q22",
+      "number": 22,
+      "prompt": "The residents' only request is for a safe place to cross the road.",
+      "promptZh": "居民唯一的要求是有個安全的地方過馬路。",
+      "starter": "The",
+      "answer": "The residents ask for nothing more than a safe place to cross the road.",
+      "answerZh": "居民只要求有個安全的地方過馬路。",
+      "highlight": "ask for nothing more than a safe place",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q23",
+      "number": 23,
+      "prompt": "I do not expect a prize and hope only for a pass.",
+      "promptZh": "我不期望得獎，只盼望合格。",
+      "starter": "I",
+      "answer": "I do not expect a prize and hope for nothing more than a pass.",
+      "answerZh": "我不期望得獎，只盼望合格。",
+      "highlight": "hope for nothing more than a pass",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q24",
+      "number": 24,
+      "prompt": "The old man's only wish is for a visit from his grandchildren.",
+      "promptZh": "老人家唯一的心願是孫兒來探望他。",
+      "starter": "The",
+      "answer": "The old man wants nothing more than a visit from his grandchildren.",
+      "answerZh": "老人家只想孫兒來探望他。",
+      "highlight": "wants nothing more than a visit",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q25",
+      "number": 25,
+      "prompt": "She says that all she asks for is equal pay for equal work.",
+      "promptZh": "她說她所要求的只是同工同酬。",
+      "starter": "She",
+      "answer": "She says that she asks for nothing more than equal pay for equal work.",
+      "answerZh": "她說她只要求同工同酬。",
+      "highlight": "asks for nothing more than equal pay",
+      "acceptedAnswers": [
+        "She says she asks for nothing more than equal pay for equal work."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q26",
+      "number": 26,
+      "prompt": "The runners hope for a cool morning on race day and nothing else.",
+      "promptZh": "跑手們盼望比賽當日早上天氣清涼，別無他求。",
+      "starter": "The",
+      "answer": "The runners hope for nothing more than a cool morning on race day.",
+      "answerZh": "跑手們只盼望比賽當日早上天氣清涼。",
+      "highlight": "hope for nothing more than a cool morning",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss379-q27",
+      "number": 27,
+      "prompt": "What is the only thing the boy wants? A friend to sit with at lunch.",
+      "promptZh": "男孩唯一想要的是甚麼？一個在午飯時跟他坐在一起的朋友。",
+      "starter": "The",
+      "answer": "The boy wants nothing more than a friend to sit with at lunch.",
+      "answerZh": "男孩只想有個朋友在午飯時跟他坐在一起。",
+      "highlight": "wants nothing more than a friend",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q28",
+      "number": 28,
+      "prompt": "All we ask for is a refund of the delivery charge.",
+      "promptZh": "我們所要求的只是退回送貨費。",
+      "starter": "We",
+      "answer": "We ask for nothing more than a refund of the delivery charge.",
+      "answerZh": "我們只要求退回送貨費。",
+      "highlight": "ask for nothing more than a refund",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q29",
+      "number": 29,
+      "prompt": "The family's only hope is for the safe return of their dog.",
+      "promptZh": "一家人唯一的期望是他們的狗平安回來。",
+      "starter": "The",
+      "answer": "The family hopes for nothing more than the safe return of their dog.",
+      "answerZh": "一家人只盼望他們的狗平安回來。",
+      "highlight": "hopes for nothing more than the safe return",
+      "acceptedAnswers": [
+        "The family hope for nothing more than the safe return of their dog."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q30",
+      "number": 30,
+      "prompt": "At the end of his shift, Alan just wants a seat on the bus.",
+      "promptZh": "下班時，阿倫只想在巴士上有個座位。",
+      "starter": "At",
+      "answer": "At the end of his shift, Alan wants nothing more than a seat on the bus.",
+      "answerZh": "下班時，阿倫只想在巴士上有個座位。",
+      "highlight": "wants nothing more than a seat",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q31",
+      "number": 31,
+      "prompt": "The volunteers work for free. Even so, their only request is for a place to eat lunch.",
+      "promptZh": "義工無償工作。即使如此，他們唯一的要求是有個地方吃午飯。",
+      "starter": "The",
+      "answer": "The volunteers work for free, but they ask for nothing more than a place to eat lunch.",
+      "answerZh": "義工無償工作，只要求有個地方吃午飯。",
+      "highlight": "ask for nothing more than a place to eat",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q32",
+      "number": 32,
+      "prompt": "My sister's only wish is for a room of her own when we move.",
+      "promptZh": "我們搬屋時，姊姊唯一的心願是有一間自己的房間。",
+      "starter": "My",
+      "answer": "My sister wants nothing more than a room of her own when we move.",
+      "answerZh": "我們搬屋時，姊姊只想有一間自己的房間。",
+      "highlight": "wants nothing more than a room",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q33",
+      "number": 33,
+      "prompt": "The captain says that he hopes only for a chance to play again.",
+      "promptZh": "隊長說，他只盼望有機會再次上陣。",
+      "starter": "The",
+      "answer": "The captain says that he hopes for nothing more than a chance to play again.",
+      "answerZh": "隊長說，他只盼望有機會再次上陣。",
+      "highlight": "hopes for nothing more than a chance",
+      "acceptedAnswers": [
+        "The captain says he hopes for nothing more than a chance to play again."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q34",
+      "number": 34,
+      "prompt": "What is the parents' only request? A clear explanation of the new rules.",
+      "promptZh": "家長唯一的要求是甚麼？清楚解釋新規則。",
+      "starter": "The",
+      "answer": "The parents ask for nothing more than a clear explanation of the new rules.",
+      "answerZh": "家長只要求有人清楚解釋新規則。",
+      "highlight": "ask for nothing more than a clear explanation",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q35",
+      "number": 35,
+      "prompt": "Although the band is famous, all the musicians want is a simple meal after the show.",
+      "promptZh": "樂隊雖然有名，樂手演出後想要的只是一頓便飯。",
+      "starter": "Although",
+      "answer": "Although the band is famous, the musicians want nothing more than a simple meal after the show.",
+      "answerZh": "樂隊雖然有名，樂手演出後只想吃頓便飯。",
+      "highlight": "want nothing more than a simple meal",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q36",
+      "number": 36,
+      "prompt": "My only hope is for a few flowers on the tree I planted.",
+      "promptZh": "我唯一的期望是自己種的樹能開幾朵花。",
+      "starter": "I",
+      "answer": "I hope for nothing more than a few flowers on the tree I planted.",
+      "answerZh": "我只盼望自己種的樹能開幾朵花。",
+      "highlight": "hope for nothing more than a few flowers",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q37",
+      "number": 37,
+      "prompt": "The tenant's only request is for a lock that works properly.",
+      "promptZh": "租客唯一的要求是有一把能正常使用的鎖。",
+      "starter": "The",
+      "answer": "The tenant asks for nothing more than a lock that works properly.",
+      "answerZh": "租客只要求一把能正常使用的鎖。",
+      "highlight": "asks for nothing more than a lock",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q38",
+      "number": 38,
+      "prompt": "On the last day of term, the children want an afternoon of games and nothing else.",
+      "promptZh": "學期最後一天，孩子們想玩整個下午的遊戲，別無他求。",
+      "starter": "On",
+      "answer": "On the last day of term, the children want nothing more than an afternoon of games.",
+      "answerZh": "學期最後一天，孩子們只想玩一個下午的遊戲。",
+      "highlight": "want nothing more than an afternoon",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q39",
+      "number": 39,
+      "prompt": "My uncle says all he hopes for is enough customers to keep his café open.",
+      "promptZh": "叔叔說，他所盼望的只是有足夠的顧客，讓咖啡店能繼續經營。",
+      "starter": "My",
+      "answer": "My uncle says he hopes for nothing more than enough customers to keep his café open.",
+      "answerZh": "叔叔說，他只盼望有足夠的顧客，讓咖啡店能繼續經營。",
+      "highlight": "hopes for nothing more than enough customers",
+      "acceptedAnswers": [
+        "My uncle says that he hopes for nothing more than enough customers to keep his café open."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss379-q40",
+      "number": 40,
+      "prompt": "The artist could charge a fee. Instead, she asks only for a small donation to the gallery.",
+      "promptZh": "畫家本可收費。她卻只要求大家向畫廊捐出一小筆錢。",
+      "starter": "The",
+      "answer": "The artist could charge a fee, but she asks for nothing more than a small donation to the gallery.",
+      "answerZh": "畫家本可收費，卻只要求大家向畫廊捐出一小筆錢。",
+      "highlight": "asks for nothing more than a small donation",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss379-q41",
+      "number": 41,
+      "prompt": "Although we offer to take them out for dinner, my grandparents just want dinner at home with us.",
+      "promptZh": "雖然我們提議帶祖父母出外吃晚飯，他們只想跟我們在家吃晚飯。",
+      "starter": "Although",
+      "answer": "Although we offer to take them out for dinner, my grandparents want nothing more than dinner at home with us.",
+      "answerZh": "雖然我們提議帶祖父母出外吃晚飯，他們只想跟我們在家吃晚飯。",
+      "highlight": "want nothing more than dinner",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss379-q42",
+      "number": 42,
+      "prompt": "The residents' only hope is for a bus that gets them to work on time.",
+      "promptZh": "居民唯一的期望是有一班能讓他們準時上班的巴士。",
+      "starter": "The",
+      "answer": "The residents hope for nothing more than a bus that gets them to work on time.",
+      "answerZh": "居民只盼望有一班能讓他們準時上班的巴士。",
+      "highlight": "hope for nothing more than a bus",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss379-q43",
+      "number": 43,
+      "prompt": "What is the only thing the players ask for? The chance to explain what happened after the match.",
+      "promptZh": "球員唯一的要求是甚麼？有機會解釋賽後發生的事。",
+      "starter": "The",
+      "answer": "The players ask for nothing more than the chance to explain what happened after the match.",
+      "answerZh": "球員只要求有機會解釋賽後發生的事。",
+      "highlight": "ask for nothing more than the chance",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss379-q44",
+      "number": 44,
+      "prompt": "Rachel says her only wish is for a job that leaves her free to collect her son from school.",
+      "promptZh": "麗素說，她唯一的心願是有一份讓她有空接兒子放學的工作。",
+      "starter": "Rachel",
+      "answer": "Rachel says she wants nothing more than a job that leaves her free to collect her son from school.",
+      "answerZh": "麗素說，她只想有一份讓她有空接兒子放學的工作。",
+      "highlight": "wants nothing more than a job",
+      "acceptedAnswers": [
+        "Rachel says that she wants nothing more than a job that leaves her free to collect her son from school."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss379-q45",
+      "number": 45,
+      "prompt": "After three days at sea, all the fishermen hope for is a safe return to port.",
+      "promptZh": "出海三天後，漁民所盼望的只是平安回港。",
+      "starter": "After",
+      "answer": "After three days at sea, the fishermen hope for nothing more than a safe return to port.",
+      "answerZh": "出海三天後，漁民只盼望平安回港。",
+      "highlight": "hope for nothing more than a safe return",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss379-q46",
+      "number": 46,
+      "prompt": "The workers' only request is for a quiet place to rest between shifts.",
+      "promptZh": "工人唯一的要求是在兩更之間有個安靜的地方休息。",
+      "starter": "The",
+      "answer": "The workers ask for nothing more than a quiet place to rest between shifts.",
+      "answerZh": "工人只要求在兩更之間有個安靜的地方休息。",
+      "highlight": "ask for nothing more than a quiet place",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss379-q47",
+      "number": 47,
+      "prompt": "The writer has won many prizes. Yet all she wants is time to finish her next book.",
+      "promptZh": "這位作家獲獎無數。不過，她所想的只是有時間完成下一本書。",
+      "starter": "The",
+      "answer": "The writer has won many prizes, but she wants nothing more than time to finish her next book.",
+      "answerZh": "作家獲獎無數，卻只想有時間完成下一本書。",
+      "highlight": "wants nothing more than time",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss379-q48",
+      "number": 48,
+      "prompt": "Although the school can afford new computers, the teachers ask only for repairs to the old ones.",
+      "promptZh": "學校雖然有錢買新電腦，老師卻只要求修好舊電腦。",
+      "starter": "Although",
+      "answer": "Although the school can afford new computers, the teachers ask for nothing more than repairs to the old ones.",
+      "answerZh": "學校雖然有錢買新電腦，老師卻只要求修好舊電腦。",
+      "highlight": "ask for nothing more than repairs",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss379-q49",
+      "number": 49,
+      "prompt": "Our guide says that a clear view from the top of the hill is all she hopes for.",
+      "promptZh": "導遊說，能從山頂清楚看到景物，便是她的全部期望。",
+      "starter": "Our",
+      "answer": "Our guide says that she hopes for nothing more than a clear view from the top of the hill.",
+      "answerZh": "導遊說，她只盼望在山頂可以清楚看見景物。",
+      "highlight": "hopes for nothing more than a clear view",
+      "acceptedAnswers": [
+        "Our guide says she hopes for nothing more than a clear view from the top of the hill."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss379-q50",
+      "number": 50,
+      "prompt": "A safe place to live near their children's school is all the families who lost their homes want.",
+      "promptZh": "在子女學校附近有個安全的住處，就是失去家園的家庭唯一的心願。",
+      "starter": "The",
+      "answer": "The families who lost their homes want nothing more than a safe place to live near their children's school.",
+      "answerZh": "失去家園的家庭只想在子女的學校附近有個安全的住處。",
+      "highlight": "want nothing more than a safe place to live",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Subject + want / wants + nothing more than + noun phrase",
+  "example": "She wants nothing more than a quiet life with her family.",
+  "exampleZh": "她只想跟家人過平靜的生活。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss379.pdf",
+    "briefPage": 34,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "2ad193adc8f5d0b1e281fa5d759305089f61d2aae31994f0040fb9a24fe1987a",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss379.5e08deb0525b197d3a05c012410101ad.bin",
+    "bytes": 3340608,
+    "sha256": "5e08deb0525b197d3a05c012410101ada7b8d9f953bc89d5d859a0696db2c27d",
+    "ranges": {
+      "ss379-example-01": [
+        0,
+        28608,
+        "c6d13ee531db8f11a7ff66b5b2f1257c05a0b397620456ef824e601a6431730d"
+      ],
+      "ss379-example-02": [
+        28608,
+        24192,
+        "f63fa73e2ced41545ffe70695eb5b18bcaafcc427a8dc2cd3bf089ef82ebdcc3"
+      ],
+      "ss379-example-03": [
+        52800,
+        25920,
+        "be46d10aec4bf29ecc9b35e80af5a79a5436a9641772e4e412d2b5e5a7554ac1"
+      ],
+      "ss379-q01:prompt": [
+        78720,
+        18432,
+        "5ae47272f99a8969cce58cf59f1578c494b7f0522f4b6ac885c8bdbb6e9e0ce2"
+      ],
+      "ss379-q01:answer": [
+        97152,
+        20544,
+        "84a54dc889c8504b2186e9a8b4ee4609f6b03fa81f08379e32b96772258755d3"
+      ],
+      "ss379-q02:prompt": [
+        117696,
+        20544,
+        "f4ac07ae87275e9c1a6c910c38d504f048d219cd970900b0c05cf6a2da6a2146"
+      ],
+      "ss379-q02:answer": [
+        138240,
+        23232,
+        "f719bb1b2748c65e47d849ed90fb2a74e20fdcbc2dcb450ecb8131f9fd95042a"
+      ],
+      "ss379-q03:prompt": [
+        161472,
+        21696,
+        "5871bf6948188aaa493ef6d431e468d195a47f8e8c0cce015cfc9e804dd207e0"
+      ],
+      "ss379-q03:answer": [
+        183168,
+        22656,
+        "96c89d94aaf086b57c6efc40b2d29a8a1180f9373550f81e5024157be3213115"
+      ],
+      "ss379-q04:prompt": [
+        205824,
+        22848,
+        "6ebcb07183f8c994a5249f585a13bc1e7cb1eeaa9f42bbb1ebb0cf312fed4baa"
+      ],
+      "ss379-q04:answer": [
+        228672,
+        22080,
+        "787536c419143f70e32a245a0eebe25160c217443a7604bbf5f1f7bc89e0d4c1"
+      ],
+      "ss379-q05:prompt": [
+        250752,
+        22848,
+        "a376e4d7dec52024de821b7636490e91afb04c54269d33554b2527f96f4cd94a"
+      ],
+      "ss379-q05:answer": [
+        273600,
+        23232,
+        "55a2fea51e6d7fb408897b7ca2704ba98da54bb2081b34da9a1e797623ffa5d8"
+      ],
+      "ss379-q06:prompt": [
+        296832,
+        19968,
+        "92ca6c844baed1f50319cc66c4964fd7e8c42e2cc7f4e84f39eedc8b2804c059"
+      ],
+      "ss379-q06:answer": [
+        316800,
+        22080,
+        "8739526691ae956bbecab25fbc78af1c8c9e174f41fc6724ec4bb7cf644222d8"
+      ],
+      "ss379-q07:prompt": [
+        338880,
+        28416,
+        "eb01ddda22ca15be170eaf71836e4b20cf4da0227cb8bc68749e3159ebd9343f"
+      ],
+      "ss379-q07:answer": [
+        367296,
+        28224,
+        "574e8ee0ad4f3116375da79f8d1783e36eb9f0034319e300904821fe655adcf2"
+      ],
+      "ss379-q08:prompt": [
+        395520,
+        22848,
+        "a762230a3184845b047cc546e758000028821861b174fdae2f0bfb1f89bb4436"
+      ],
+      "ss379-q08:answer": [
+        418368,
+        22656,
+        "a59319d4660f8d75fb58b811c537854fa66dcd0fc059b836fe7e376950452986"
+      ],
+      "ss379-q09:prompt": [
+        441024,
+        23616,
+        "d3cff62626ae9a63a30c2ad1eecff9c22e8e709b55d408115634d7a2e9c304a3"
+      ],
+      "ss379-q09:answer": [
+        464640,
+        26112,
+        "d94971755a505ebcf6641abcf623e924644dc2a53a864ef28ad2b3307fd60c75"
+      ],
+      "ss379-q10:prompt": [
+        490752,
+        23232,
+        "99893f599a69ca1330463fd5789b86701abbd07a301952abd9d5b113bb7eb187"
+      ],
+      "ss379-q10:answer": [
+        513984,
+        21312,
+        "85370beda1957ca38bef20415bbbd8ee9238affd0ec1862cc71f9fcf40ccd4cf"
+      ],
+      "ss379-q11:prompt": [
+        535296,
+        28224,
+        "57d2fd72802083eb381561f57dbd88aece33b80242ebb1508372cf1391fc338c"
+      ],
+      "ss379-q11:answer": [
+        563520,
+        24192,
+        "2d4cc94defa7b9e5ea846e65c0cd5a8dfe5067057fd922e8a594e7f97a28cc71"
+      ],
+      "ss379-q12:prompt": [
+        587712,
+        28224,
+        "79b168d21a4826268905d32f91c6b98539194a63810b14339d6e85cc0a245dfd"
+      ],
+      "ss379-q12:answer": [
+        615936,
+        27840,
+        "3535bdf645697b7376a4fdb7e973bb5deb1e08f301d1046d5d90f335a048c5ab"
+      ],
+      "ss379-q13:prompt": [
+        643776,
+        21888,
+        "7791167faa8711d1c28afa2b7afba82aa4cd0e9f79436dd48e29850fc6095719"
+      ],
+      "ss379-q13:answer": [
+        665664,
+        24576,
+        "8b301654d45e87eb2dbb3e1f4325d2568f3a4cfc396cc4c19b60eb4e21f38e57"
+      ],
+      "ss379-q14:prompt": [
+        690240,
+        23040,
+        "37f9ee5b484e867791baf54d01451a3475b5738dad313e776f9e35bdfe9a7519"
+      ],
+      "ss379-q14:answer": [
+        713280,
+        23808,
+        "259ac31e6c8ebf45418c6b554725773ef18a79db0fd21d7be14aa40dea1fc2d2"
+      ],
+      "ss379-q15:prompt": [
+        737088,
+        25536,
+        "12d9514fda77336b74a264b0e0fe3e59ae8b7ed5f0f1207aeb6b79d4412c66f2"
+      ],
+      "ss379-q15:answer": [
+        762624,
+        27648,
+        "2fee0b088f117baa8593377aa6e1b1362106d66566cc89b51747dc58612ddc89"
+      ],
+      "ss379-q16:prompt": [
+        790272,
+        24768,
+        "290c385ff8ad5ae464735b83b64176601f388ff36a67180ca2db2e6109a79235"
+      ],
+      "ss379-q16:answer": [
+        815040,
+        24384,
+        "d11ddf54cc5ba23c0a1ca772a5402bbb5f4a70895376e59a96eb3b7f791b4650"
+      ],
+      "ss379-q17:prompt": [
+        839424,
+        25344,
+        "1e293664f614417dc666466f3cbb77341a704c826d9df4fc75bd6f277e363d71"
+      ],
+      "ss379-q17:answer": [
+        864768,
+        26304,
+        "13d2c82cc77bd9139249d8d0579e305c6064f4b06bfec2dc83e991d145004d20"
+      ],
+      "ss379-q18:prompt": [
+        891072,
+        28224,
+        "c13c834ac9acd2da250cea2fee407ec8bf3897527cd6b72db8588736960ea041"
+      ],
+      "ss379-q18:answer": [
+        919296,
+        25152,
+        "c1a37773661fe0b1a07ff2c75b0d4293129ad9b6bb1c878f51d6e21f80424209"
+      ],
+      "ss379-q19:prompt": [
+        944448,
+        25920,
+        "5537161a02e6c3ab81e5a84bb3b4481c1ea18c5a9bd500d946f8f4b56fd1f141"
+      ],
+      "ss379-q19:answer": [
+        970368,
+        29760,
+        "2b65675677199449da9937b91401e320e4df518db1be7b11b6efa1b2da39983a"
+      ],
+      "ss379-q20:prompt": [
+        1000128,
+        23424,
+        "0ee3def92e809b033240f2daacdecd8e10d139df87d406bfe59c1cbe1e05b6ea"
+      ],
+      "ss379-q20:answer": [
+        1023552,
+        25920,
+        "9f1f00c1ef52f61590823ad47ab879056b11627edb42a1b6b5054ae3cf844d56"
+      ],
+      "ss379-q21:prompt": [
+        1049472,
+        28224,
+        "409a016b00791ee0d826cf85503e15e5a5d4d0ad228c34c2bdeee125b8f7fcef"
+      ],
+      "ss379-q21:answer": [
+        1077696,
+        31296,
+        "fe60f262c866921e4714f60a183ddfe77362305bb823002556fb1e3586b5c895"
+      ],
+      "ss379-q22:prompt": [
+        1108992,
+        36288,
+        "aa3777417122b8fec927f91d0b46557fb0b1131d0da10e0945a9ddde7e183465"
+      ],
+      "ss379-q22:answer": [
+        1145280,
+        34560,
+        "0049dc45e5dc6a2458f398b348b461630465f9f75564b2f8b18db917a9dfbf25"
+      ],
+      "ss379-q23:prompt": [
+        1179840,
+        29760,
+        "5fefe744ca49a615c01975424dea1602167985e49b2a202225126bb022c2d345"
+      ],
+      "ss379-q23:answer": [
+        1209600,
+        32064,
+        "18a0c6ef614c7213356205fe56a93d029ee8b66655d92f9ec9788605ab988f4e"
+      ],
+      "ss379-q24:prompt": [
+        1241664,
+        33216,
+        "b7652fd815ddd06e0007969f2a0eabd4922e32f60b4f2076baa62c4cac7070b1"
+      ],
+      "ss379-q24:answer": [
+        1274880,
+        32832,
+        "dc0c314daf28f6f8dd353c9cc58d3902c83c7a2ab31260ae166489268d1d38ec"
+      ],
+      "ss379-q25:prompt": [
+        1307712,
+        32832,
+        "154722b5b7f49cb9610f366546f649d25c1f1b8f76f6248616c9d871752d012d"
+      ],
+      "ss379-q25:answer": [
+        1340544,
+        35328,
+        "2940c423c5a2380a397b06e2670682b607ba713d81a70872f8bd57ce04139efd"
+      ],
+      "ss379-q26:prompt": [
+        1375872,
+        34368,
+        "af7b116ce0b6c6a2ea8f4083ffe0d6e1f59c29e0b46e3d182352dd44b2964a68"
+      ],
+      "ss379-q26:answer": [
+        1410240,
+        31296,
+        "440583d3bab67e3bb9eb85981da8102cb309a2c78d301bdd60735f45c917f0f2"
+      ],
+      "ss379-q27:prompt": [
+        1441536,
+        35136,
+        "f52cda680b78035463fb352cfa8abe3be7f68b482a49a902a1afb1b6bbed49c1"
+      ],
+      "ss379-q27:answer": [
+        1476672,
+        29760,
+        "54051abd8510203e7d1c4f1612a7b3e0113a8edddf1153e9a8d334464f89da03"
+      ],
+      "ss379-q28:prompt": [
+        1506432,
+        29760,
+        "db2a71913220837d3f05daa2b63520b09bd1c3035f04cb4ef290109a200678e0"
+      ],
+      "ss379-q28:answer": [
+        1536192,
+        31296,
+        "6128a3ab4836314f354c82c0b802825f5816e7904104a1165dae2496d05b01a4"
+      ],
+      "ss379-q29:prompt": [
+        1567488,
+        32832,
+        "7afced4d707b8a8038e581db404d29113a42417239e53788ce8c8ef11d54b0f2"
+      ],
+      "ss379-q29:answer": [
+        1600320,
+        32256,
+        "6f9b05dac023679cb26e1208ad229b1265ed99656ed7f7100255692459840be5"
+      ],
+      "ss379-q30:prompt": [
+        1632576,
+        31680,
+        "6b621e5b4771df80fa084e8c3bac3fab27e5ed9a01f25b0cfdc24f3a898a5f28"
+      ],
+      "ss379-q30:answer": [
+        1664256,
+        35904,
+        "33c9778703e0bf13446e90d60a8940651c7f593fff204104f56476f7678cc1aa"
+      ],
+      "ss379-q31:prompt": [
+        1700160,
+        48000,
+        "72f8af117f29de7cb7683142824cea849bb1f46819cd982f345080079e37c3c7"
+      ],
+      "ss379-q31:answer": [
+        1748160,
+        43008,
+        "ec4140a01c4ace7de407d26d12e20ff8fbb6dedf81bcd70c76a48f1e49bf8d05"
+      ],
+      "ss379-q32:prompt": [
+        1791168,
+        32064,
+        "22e3ba1246ebba5ccb5b54d925a050bd0ac7d1b369e9432f3bb8f3534021a027"
+      ],
+      "ss379-q32:answer": [
+        1823232,
+        31872,
+        "24712df0c5833660122e52566fc0ee727cb0745b6788a488da525fe6b8ebf976"
+      ],
+      "ss379-q33:prompt": [
+        1855104,
+        32256,
+        "4f767ea7acb468923601f381ad30eaa3cd00005e1f6be74bbc89d0f89c6e625e"
+      ],
+      "ss379-q33:answer": [
+        1887360,
+        34368,
+        "ba13ecb0d2affb8d64a674a5b370b90ab72f133d51ad5d596a1738e748afb78c"
+      ],
+      "ss379-q34:prompt": [
+        1921728,
+        41280,
+        "363f599af7a7ea9ac181c6dc381634812e663d26858e52135b2fa63960e080c2"
+      ],
+      "ss379-q34:answer": [
+        1963008,
+        37056,
+        "b351b35ed57acab49a1b4f6d79a17e8347376914bed7abc4b55d3b9d86063b31"
+      ],
+      "ss379-q35:prompt": [
+        2000064,
+        43776,
+        "1d27b73b590543dad151c488952f9c01cead58f955033a2e93ebcc40d9f0495f"
+      ],
+      "ss379-q35:answer": [
+        2043840,
+        45312,
+        "1cb98794840a0a0fe09d1edb422d4208189da26d51dbb05b2cf96ddcd18be25d"
+      ],
+      "ss379-q36:prompt": [
+        2089152,
+        31296,
+        "f901aa6c6f62507160c999b3853e1543a8d92d6f4b978bad830c688f3f2afa1e"
+      ],
+      "ss379-q36:answer": [
+        2120448,
+        32832,
+        "2b68dd6545c8bfa56418d1d4e42c407f2fc91c4fb98b1b136a86aa757fd91311"
+      ],
+      "ss379-q37:prompt": [
+        2153280,
+        32448,
+        "85c27fed29dde378d5e30d7e42582f04ec2172fc0b08806c42e3fd5d1ccd2225"
+      ],
+      "ss379-q37:answer": [
+        2185728,
+        32448,
+        "23ed1a11c45674574a23cac945948482952224baf5f8b11fb9e08285a538dd33"
+      ],
+      "ss379-q38:prompt": [
+        2218176,
+        41472,
+        "e393ee27f4c17aceb48404be765ce8a4c14dc10b26ea74fa49ce95f6211f3052"
+      ],
+      "ss379-q38:answer": [
+        2259648,
+        40320,
+        "9dbc48ef4de444d2cc4e1987f28d9ac3896f92c7d555b4f438a27cd259467b12"
+      ],
+      "ss379-q39:prompt": [
+        2299968,
+        38592,
+        "a7050ce880d170e10e7dceac5b618dbbd80288297b46479e7d33f870cbd8e8bb"
+      ],
+      "ss379-q39:answer": [
+        2338560,
+        42432,
+        "67edb82508ff2c56c84a18534ccbbdac788dadc0c6001b53251704c3b94edbd7"
+      ],
+      "ss379-q40:prompt": [
+        2380992,
+        49152,
+        "b1bee3608152566a67553b4c6fef95fd0b2fbee1d414746bcf55538ac49d08e2"
+      ],
+      "ss379-q40:answer": [
+        2430144,
+        47040,
+        "1eef7a909f81f2be4de0e386f9714c7d22ff84feb437d9930ca073bdcfdcbc60"
+      ],
+      "ss379-q41:prompt": [
+        2477184,
+        45120,
+        "dc7d1ea08f8607b8b9a3704d85b1ab183a0b3a38d663618ea130ec456efe3d70"
+      ],
+      "ss379-q41:answer": [
+        2522304,
+        49344,
+        "3f5091a1a4d8c14f4605ef23b7fefddbe79cf9c3f78ef5d1021c79fb5d74f494"
+      ],
+      "ss379-q42:prompt": [
+        2571648,
+        37440,
+        "1ee379a91bbb3c9c3a6227a563034660825a19be1d7b435373d2ed8f82fcf290"
+      ],
+      "ss379-q42:answer": [
+        2609088,
+        37056,
+        "dea4b70aad165390b65a36a4f01d307172f0378e7a3e8ec6c4c9e51ed62ca29a"
+      ],
+      "ss379-q43:prompt": [
+        2646144,
+        46272,
+        "2865da2829184c75a2bdd3f5f0db75d6a2cfd1e0e529c2abf4cb1a1573ad7bb1"
+      ],
+      "ss379-q43:answer": [
+        2692416,
+        39936,
+        "6eaebf7149a8563183288c470a8bff0832b46b30db27087d43e3a979455b206c"
+      ],
+      "ss379-q44:prompt": [
+        2732352,
+        43776,
+        "50b5267134f5ff4acb3f1e7844fdda313f4225052e88013dfd87869e1f251207"
+      ],
+      "ss379-q44:answer": [
+        2776128,
+        46080,
+        "164904ca47211ce634b1587c8fc0698748860eb04b8a76ee2fa8404c8cdf863a"
+      ],
+      "ss379-q45:prompt": [
+        2822208,
+        40896,
+        "b776e5fd0735e7cb6bbce7a295ba2ba004fb1bc1f103cfca59d27264e773114b"
+      ],
+      "ss379-q45:answer": [
+        2863104,
+        43584,
+        "d4636f459a28f528a36639e055097b88c109f43c5f9e388833778f686de2d842"
+      ],
+      "ss379-q46:prompt": [
+        2906688,
+        38208,
+        "45e5f1885dec3c790e7e95f88f6ac1932b33ae130420884332fc3e8e6725be43"
+      ],
+      "ss379-q46:answer": [
+        2944896,
+        37440,
+        "cdeb257e2f84a6ae32a35a150997d061a9e86e9b0ce30448dd74b3cd757a2cd0"
+      ],
+      "ss379-q47:prompt": [
+        2982336,
+        43200,
+        "8fc2e475f30bb7bdfb355c244282e50e33c4306f0737a2be7d6c6a731072486c"
+      ],
+      "ss379-q47:answer": [
+        3025536,
+        45888,
+        "0fad294b0094dc08ab5ad254ff66556d0e1621e5bcf8fb25340dc3f65877deee"
+      ],
+      "ss379-q48:prompt": [
+        3071424,
+        49728,
+        "45ca372cd16f18fc863bb25ff8529c2eab5db50ce8b349d9056fd11d857c0460"
+      ],
+      "ss379-q48:answer": [
+        3121152,
+        52800,
+        "c875b1ef2558e841f73623a19a528528d76a3387e5cc6a391fbc87dbaa9f435e"
+      ],
+      "ss379-q49:prompt": [
+        3173952,
+        36672,
+        "046c61914b45f140ec19f73a0754ac1268c3d44547eb5adb06fb061762bc6e0b"
+      ],
+      "ss379-q49:answer": [
+        3210624,
+        37632,
+        "da62f3de04d6ee73fb35f5b2dccaaea235af896357b739458da54ee18d296825"
+      ],
+      "ss379-q50:prompt": [
+        3248256,
+        46656,
+        "a6d6b6bf18cfec5fc91d5467d66452d9d7b4c72fde0f7c7a9ac4befa75ef330e"
+      ],
+      "ss379-q50:answer": [
+        3294912,
+        45696,
+        "5e008216910b66a57b100230486ecb1b4efaa566426865e0986848309b1be35d"
+      ]
+    }
+  }
+}

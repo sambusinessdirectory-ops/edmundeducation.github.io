@@ -1,0 +1,1763 @@
+{
+  "id": "ss361",
+  "order": 361,
+  "slug": "what-do-you-say-to-verb-ing",
+  "title": "「What do you say to + V-ing?」提議一起做某事",
+  "titleZh": "「What do you say to + V-ing?」提議一起做某事",
+  "titleEn": "Using “What do you say to + V-ing?” to suggest a shared activity",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss361-formula-01",
+      "formula": "What do you say to + V-ing + other information?",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss361-example-01",
+      "en": "What do you say to taking a short break?",
+      "zh": "我們稍休一會兒，好嗎？",
+      "highlight": "What do you say to taking a short break"
+    },
+    {
+      "id": "ss361-example-02",
+      "en": "What do you say to meeting at the pier at nine?",
+      "zh": "我們九時在碼頭會合，你說好嗎？",
+      "highlight": "What do you say to meeting"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss361-benefit-01",
+      "zh": "朋友還未決定下一站去哪裏時，你可以主動提出一個具體選擇。「Where shall we go?」請大家想地點。「What do you say to going to the beach?」讓大家可以立即討論去海灘的提議。",
+      "en": "When friends have no plan yet, you can give them a starting point. “Where shall we go?” asks everyone to think of a place. “What do you say to going to the beach?” gives them a particular idea to discuss.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss361-benefit-02",
+      "zh": "句中雖然有 you，建議的活動卻可以包括說話者。朋友問你「What do you say to sharing a pizza?」，你就知道對方想和你一起吃。",
+      "en": "The question addresses “you” but the speaker can take part too. If a friend asks “What do you say to sharing a pizza?”, you know they want to eat it with you.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss361-benefit-03",
+      "zh": "商量時間和地點時，你可以一次提出整個安排。例句把碼頭和九時放在一起，朋友就能指出哪一項要改，例如「Could we make it ten?」。",
+      "en": "You can propose a time and place together. The example about meeting at the pier at nine lets your friend pick out the detail that needs changing, perhaps by asking “Could we make it ten?”",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss361-benefit-04",
+      "zh": "想打破沉默或轉換活動時，這句口語化的問句能自然地邀請大家回應。一句「Sounds good!」就可以表示贊成。",
+      "en": "This conversational question is a natural way to invite a reply when you want to break a silence or change activities. A quick “Sounds good!” signals agreement.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss361-rule-01",
+      "zh": "用「What do you say to」開首，接着寫出建議的活動。這裏的 to 是介詞。動詞要用 -ing 形式，所以「Shall we stop?」中的 stop 要改成 stopping。",
+      "en": "Begin with “What do you say to” and then name the activity. Here “to” is a preposition. Follow it with an -ing form, so “stop” in “Shall we stop?” becomes “stopping”.",
+      "examples": [
+        "Shall we stop for lunch?",
+        "What do you say to stopping for lunch?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss361-rule-02",
+      "zh": "原句若用「Shall we」、「Why don't we」或「Let's」來提議一起行動，改寫時直接把建議的動作接在 to 後面，毋須再寫 we。句首用 What，句末用問號。",
+      "en": "For a shared suggestion with “Shall we”, “Why don't we” or “Let's”, put the action directly after “to” and leave out “we”. Start with “What” and end with a question mark.",
+      "examples": [
+        "Let's go for a walk.",
+        "What do you say to going for a walk?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss361-rule-03",
+      "zh": "一般動詞直接加 -ing。像 take 這類動詞，先去掉不發音的 e。單音節動詞若以一個元音字母加一個輔音字母結尾，通常要雙寫最後一個字母，例如 swim。meet 有兩個相連的元音字母，所以不用雙寫 t。",
+      "en": "Usually, just add -ing. Drop the silent “e” in verbs like “take”. A one-syllable verb like “swim” that ends in one vowel letter and one consonant letter usually doubles its last letter. “Meet” has two vowel letters together, so do not double the “t”.",
+      "examples": [
+        "meet → meeting",
+        "take → taking",
+        "swim → swimming"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss361-rule-04",
+      "zh": "兩個活動同屬一項建議，兩個動詞都用 -ing 形式。如果第二個動作表示第一個動作的目的，就保留表示目的的「to + 動詞原形」。",
+      "en": "Use two -ing forms for two activities in a single suggestion. If the second action gives the purpose of the first, keep “to” and the base verb for that purpose.",
+      "examples": [
+        "What do you say to going out and taking some photos?",
+        "What do you say to going out to take some photos?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss361-rule-05",
+      "zh": "如果提議大家不做某事，在 -ing 形式前加 not。若原句表示改做另一件事，請用「instead of」保留原來的選擇，並留意兩個選擇的先後次序。",
+      "en": "Put “not” before the -ing form to suggest leaving something out. If the proposal replaces one activity with another, keep the original option after “instead of”.",
+      "examples": [
+        "What do you say to not cooking tonight?",
+        "What do you say to eating out instead of cooking?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss361-rule-06",
+      "zh": "問「What do you say to visitors?」時，可以是想知道你對訪客說甚麼。若後面接一項建議，則是請你回應提議。「How would you feel about …?」更着重聽者的感受。",
+      "en": "“What do you say to visitors?” can ask which words you use with visitors. Before an activity, “What do you say to …?” can invite a response to a suggestion. “How would you feel about …?” gives more attention to the listener's feelings.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「What do you say to」加動詞的 -ing 形式，把以下一起做某事的建議改寫成問句。",
+      "保留參與的人、時間、地點和條件。兩句合併成一句時，要保留第二個活動或目的。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each suggestion for a shared activity as a question using “What do you say to” and the -ing form of the verb.",
+      "Keep the people, times, places and conditions. When combining two sentences, keep any second activity or purpose.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss361-q01",
+      "number": 1,
+      "prompt": "Shall we walk home?",
+      "promptZh": "我們走路回家，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to walking home?",
+      "answerZh": "我們走路回家，好嗎？",
+      "highlight": "What do you say to walking home?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q02",
+      "number": 2,
+      "prompt": "Let's share a dessert.",
+      "promptZh": "我們一起吃一份甜品吧。",
+      "starter": "What",
+      "answer": "What do you say to sharing a dessert?",
+      "answerZh": "我們一起吃一份甜品，好嗎？",
+      "highlight": "What do you say to sharing a dessert?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q03",
+      "number": 3,
+      "prompt": "How about sitting outside?",
+      "promptZh": "坐在外面怎麼樣？",
+      "starter": "What",
+      "answer": "What do you say to sitting outside?",
+      "answerZh": "我們坐在外面，好嗎？",
+      "highlight": "What do you say to sitting outside?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q04",
+      "number": 4,
+      "prompt": "Why don't we work together?",
+      "promptZh": "不如我們一起做，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to working together?",
+      "answerZh": "我們一起做，好嗎？",
+      "highlight": "What do you say to working together?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q05",
+      "number": 5,
+      "prompt": "We could play badminton.",
+      "promptZh": "我們可以打羽毛球。",
+      "starter": "What",
+      "answer": "What do you say to playing badminton?",
+      "answerZh": "我們打羽毛球，好嗎？",
+      "highlight": "What do you say to playing badminton?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q06",
+      "number": 6,
+      "prompt": "Shall we visit Grandma?",
+      "promptZh": "我們去探望祖母，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to visiting Grandma?",
+      "answerZh": "我們去探望祖母，好嗎？",
+      "highlight": "What do you say to visiting Grandma?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q07",
+      "number": 7,
+      "prompt": "Fancy seeing a film together tonight?",
+      "promptZh": "今晚想一起看電影嗎？",
+      "starter": "What",
+      "answer": "What do you say to seeing a film together tonight?",
+      "answerZh": "今晚我們一起看電影，好嗎？",
+      "highlight": "What do you say to seeing a film together tonight?",
+      "acceptedAnswers": [
+        "What do you say to seeing a film tonight?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q08",
+      "number": 8,
+      "prompt": "Let's stop here for lunch.",
+      "promptZh": "我們在這裏停下來吃午飯吧。",
+      "starter": "What",
+      "answer": "What do you say to stopping here for lunch?",
+      "answerZh": "我們在這裏停下來吃午飯，好嗎？",
+      "highlight": "What do you say to stopping here for lunch?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q09",
+      "number": 9,
+      "prompt": "How about singing one more song?",
+      "promptZh": "多唱一首歌怎麼樣？",
+      "starter": "What",
+      "answer": "What do you say to singing one more song?",
+      "answerZh": "我們多唱一首歌，好嗎？",
+      "highlight": "What do you say to singing one more song?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q10",
+      "number": 10,
+      "prompt": "Why don't we try the other shop?",
+      "promptZh": "不如去另一間店看看，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to trying the other shop?",
+      "answerZh": "我們去另一間店看看，好嗎？",
+      "highlight": "What do you say to trying the other shop?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q11",
+      "number": 11,
+      "prompt": "Would you like to practise together after school?",
+      "promptZh": "你想放學後一起練習嗎？",
+      "starter": "What",
+      "answer": "What do you say to practising together after school?",
+      "answerZh": "我們放學後一起練習，好嗎？",
+      "highlight": "What do you say to practising together after school?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q12",
+      "number": 12,
+      "prompt": "We could order two bowls of noodles.",
+      "promptZh": "我們可以點兩碗麵。",
+      "starter": "What",
+      "answer": "What do you say to ordering two bowls of noodles?",
+      "answerZh": "我們點兩碗麵，好嗎？",
+      "highlight": "What do you say to ordering two bowls of noodles?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss361-q13",
+      "number": 13,
+      "prompt": "How does having a picnic on Sunday sound?",
+      "promptZh": "星期日去野餐怎麼樣？",
+      "starter": "What",
+      "answer": "What do you say to having a picnic on Sunday?",
+      "answerZh": "我們星期日去野餐，好嗎？",
+      "highlight": "What do you say to having a picnic on Sunday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q14",
+      "number": 14,
+      "prompt": "Shall we grow mint on the balcony?",
+      "promptZh": "我們在露台種薄荷，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to growing mint on the balcony?",
+      "answerZh": "我們在露台種薄荷，好嗎？",
+      "highlight": "What do you say to growing mint on the balcony?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q15",
+      "number": 15,
+      "prompt": "Let's catch the next ferry to Mui Wo.",
+      "promptZh": "我們乘下一班船去梅窩吧。",
+      "starter": "What",
+      "answer": "What do you say to catching the next ferry to Mui Wo?",
+      "answerZh": "我們乘下一班船去梅窩，好嗎？",
+      "highlight": "What do you say to catching the next ferry to Mui Wo?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q16",
+      "number": 16,
+      "prompt": "I suggest that we start a book club.",
+      "promptZh": "我提議大家成立讀書會。",
+      "starter": "What",
+      "answer": "What do you say to starting a book club?",
+      "answerZh": "我們成立讀書會，好嗎？",
+      "highlight": "What do you say to starting a book club?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q17",
+      "number": 17,
+      "prompt": "Do you fancy trying that new noodle shop together?",
+      "promptZh": "你想一起去試試那間新麵店嗎？",
+      "starter": "What",
+      "answer": "What do you say to trying that new noodle shop together?",
+      "answerZh": "一起去試試那間新麵店，好嗎？",
+      "highlight": "What do you say to trying that new noodle shop together?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q18",
+      "number": 18,
+      "prompt": "Why don't we swap shifts next week?",
+      "promptZh": "不如下星期我們調更，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to swapping shifts next week?",
+      "answerZh": "我們下星期調更，好嗎？",
+      "highlight": "What do you say to swapping shifts next week?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q19",
+      "number": 19,
+      "prompt": "What if we put the sofa by the window?",
+      "promptZh": "把梳化放在窗邊怎麼樣？",
+      "starter": "What",
+      "answer": "What do you say to putting the sofa by the window?",
+      "answerZh": "我們把梳化放在窗邊，好嗎？",
+      "highlight": "What do you say to putting the sofa by the window?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q20",
+      "number": 20,
+      "prompt": "Let's book seats in the front row.",
+      "promptZh": "我們訂前排座位吧。",
+      "starter": "What",
+      "answer": "What do you say to booking seats in the front row?",
+      "answerZh": "我們訂前排座位，好嗎？",
+      "highlight": "What do you say to booking seats in the front row?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q21",
+      "number": 21,
+      "prompt": "Shall we take the stairs instead of the lift?",
+      "promptZh": "我們改行樓梯，不坐升降機，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to taking the stairs instead of the lift?",
+      "answerZh": "我們改行樓梯，不坐升降機，好嗎？",
+      "highlight": "What do you say to taking the stairs instead of the lift?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q22",
+      "number": 22,
+      "prompt": "We could learn to skate together this winter.",
+      "promptZh": "今年冬天我們可以一起學溜冰。",
+      "starter": "What",
+      "answer": "What do you say to learning to skate together this winter?",
+      "answerZh": "今年冬天我們一起學溜冰，好嗎？",
+      "highlight": "What do you say to learning to skate together this winter?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q23",
+      "number": 23,
+      "prompt": "Let's make a card for Mum. How does that sound?",
+      "promptZh": "我們做一張卡送給媽媽吧。你覺得怎麼樣？",
+      "starter": "What",
+      "answer": "What do you say to making a card for Mum?",
+      "answerZh": "我們做一張卡送給媽媽，好嗎？",
+      "highlight": "What do you say to making a card for Mum?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q24",
+      "number": 24,
+      "prompt": "Why don't we ask Ken to join our team?",
+      "promptZh": "不如邀請阿健加入我們這一隊，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to asking Ken to join our team?",
+      "answerZh": "我們邀請阿健加入我們這一隊，好嗎？",
+      "highlight": "What do you say to asking Ken to join our team?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q25",
+      "number": 25,
+      "prompt": "What if we don't use any black paint this time?",
+      "promptZh": "今次不用黑色顏料怎麼樣？",
+      "starter": "What",
+      "answer": "What do you say to not using any black paint this time?",
+      "answerZh": "今次我們不用黑色顏料，好嗎？",
+      "highlight": "What do you say to not using any black paint this time?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss361-q26",
+      "number": 26,
+      "prompt": "Let's pack a lunch to save money.",
+      "promptZh": "我們自備午餐來省錢吧。",
+      "starter": "What",
+      "answer": "What do you say to packing a lunch to save money?",
+      "answerZh": "我們自備午餐來省錢，好嗎？",
+      "highlight": "What do you say to packing a lunch to save money?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q27",
+      "number": 27,
+      "prompt": "We could record the song. Then we could play it back.",
+      "promptZh": "我們可以把歌錄下來，再播出來聽。",
+      "starter": "What",
+      "answer": "What do you say to recording the song and playing it back?",
+      "answerZh": "我們把歌錄下來，再播出來聽，好嗎？",
+      "highlight": "What do you say to recording the song and playing it back?",
+      "acceptedAnswers": [
+        "What do you say to recording the song and then playing it back?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q28",
+      "number": 28,
+      "prompt": "I suggest we hold a street party in June.",
+      "promptZh": "我提議我們六月舉辦街頭派對。",
+      "starter": "What",
+      "answer": "What do you say to holding a street party in June?",
+      "answerZh": "我們六月舉辦街頭派對，好嗎？",
+      "highlight": "What do you say to holding a street party in June?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q29",
+      "number": 29,
+      "prompt": "Before the test, shall we go over our notes?",
+      "promptZh": "測驗前，我們一起重溫筆記，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to going over our notes before the test?",
+      "answerZh": "測驗前，我們一起重溫筆記，好嗎？",
+      "highlight": "What do you say to going over our notes before the test?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q30",
+      "number": 30,
+      "prompt": "Would you like to spend the afternoon together in Stanley?",
+      "promptZh": "你想下午一起到赤柱玩嗎？",
+      "starter": "What",
+      "answer": "What do you say to spending the afternoon together in Stanley?",
+      "answerZh": "我們下午一起到赤柱玩，好嗎？",
+      "highlight": "What do you say to spending the afternoon together in Stanley?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q31",
+      "number": 31,
+      "prompt": "How about inviting the whole class to our party?",
+      "promptZh": "邀請全班來參加派對怎麼樣？",
+      "starter": "What",
+      "answer": "What do you say to inviting the whole class to our party?",
+      "answerZh": "我們邀請全班來參加派對，好嗎？",
+      "highlight": "What do you say to inviting the whole class to our party?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q32",
+      "number": 32,
+      "prompt": "What if we meet at six so we can warm up first?",
+      "promptZh": "六時會合，讓大家先熱身，怎麼樣？",
+      "starter": "What",
+      "answer": "What do you say to meeting at six so we can warm up first?",
+      "answerZh": "我們六時會合，好讓大家先熱身，好嗎？",
+      "highlight": "What do you say to meeting at six so we can warm up first?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q33",
+      "number": 33,
+      "prompt": "Let's buy some rice. Then let's make sushi at home.",
+      "promptZh": "我們買些米，然後在家做壽司吧。",
+      "starter": "What",
+      "answer": "What do you say to buying some rice and making sushi at home?",
+      "answerZh": "我們買些米回家做壽司，好嗎？",
+      "highlight": "What do you say to buying some rice and making sushi at home?",
+      "acceptedAnswers": [
+        "What do you say to buying some rice and then making sushi at home?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q34",
+      "number": 34,
+      "prompt": "If the rain stops, why don't we hire bikes?",
+      "promptZh": "如果雨停了，不如我們租單車，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to hiring bikes if the rain stops?",
+      "answerZh": "如果雨停了，我們租單車，好嗎？",
+      "highlight": "What do you say to hiring bikes if the rain stops?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q35",
+      "number": 35,
+      "prompt": "Shall we see the exhibition that opens on Friday?",
+      "promptZh": "我們去看星期五開幕的展覽，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to seeing the exhibition that opens on Friday?",
+      "answerZh": "我們去看星期五開幕的展覽，好嗎？",
+      "highlight": "What do you say to seeing the exhibition that opens on Friday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q36",
+      "number": 36,
+      "prompt": "I suggest we leave the car at home and take the train.",
+      "promptZh": "我提議把車留在家裏，乘火車去。",
+      "starter": "What",
+      "answer": "What do you say to leaving the car at home and taking the train?",
+      "answerZh": "我們把車留在家裏，乘火車去，好嗎？",
+      "highlight": "What do you say to leaving the car at home and taking the train?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q37",
+      "number": 37,
+      "prompt": "We could leave the alarm off tomorrow morning. What do you think?",
+      "promptZh": "明早我們可以不設鬧鐘。你覺得怎麼樣？",
+      "starter": "What",
+      "answer": "What do you say to leaving the alarm off tomorrow morning?",
+      "answerZh": "明早我們不設鬧鐘，好嗎？",
+      "highlight": "What do you say to leaving the alarm off tomorrow morning?",
+      "acceptedAnswers": [
+        "What do you say to not setting an alarm tomorrow morning?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q38",
+      "number": 38,
+      "prompt": "Before we go home, why don't we divide up the work?",
+      "promptZh": "不如我們回家前先分工，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to dividing up the work before we go home?",
+      "answerZh": "我們回家前先分工，好嗎？",
+      "highlight": "What do you say to dividing up the work before we go home?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss361-q39",
+      "number": 39,
+      "prompt": "We could collect old towels for the dogs at the shelter.",
+      "promptZh": "我們可以收集舊毛巾給收容所的狗用。",
+      "starter": "What",
+      "answer": "What do you say to collecting old towels for the dogs at the shelter?",
+      "answerZh": "我們收集舊毛巾給收容所的狗用，好嗎？",
+      "highlight": "What do you say to collecting old towels for the dogs at the shelter?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss361-q40",
+      "number": 40,
+      "prompt": "Why don't we make our own pizzas instead of ordering them?",
+      "promptZh": "不如我們自己做薄餅，不叫外賣，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to making our own pizzas instead of ordering them?",
+      "answerZh": "我們自己做薄餅，不叫外賣，好嗎？",
+      "highlight": "What do you say to making our own pizzas instead of ordering them?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss361-q41",
+      "number": 41,
+      "prompt": "If the wind gets stronger, shall we move the tables indoors?",
+      "promptZh": "如果風勢增強，我們把桌子搬進室內，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to moving the tables indoors if the wind gets stronger?",
+      "answerZh": "如果風勢增強，我們把桌子搬進室內，好嗎？",
+      "highlight": "What do you say to moving the tables indoors if the wind gets stronger?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss361-q42",
+      "number": 42,
+      "prompt": "Let's stay one more day to visit the village where Dad grew up.",
+      "promptZh": "我們多留一天，去看看爸爸長大的村落吧。",
+      "starter": "What",
+      "answer": "What do you say to staying one more day to visit the village where Dad grew up?",
+      "answerZh": "我們多留一天，去看看爸爸長大的村落，好嗎？",
+      "highlight": "What do you say to staying one more day to visit the village where Dad grew up?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss361-q43",
+      "number": 43,
+      "prompt": "What if we ask the bakery to donate the bread it has left each evening?",
+      "promptZh": "請麵包店捐出每天傍晚餘下的麵包，怎麼樣？",
+      "starter": "What",
+      "answer": "What do you say to asking the bakery to donate the bread it has left each evening?",
+      "answerZh": "我們請麵包店捐出每天傍晚餘下的麵包，好嗎？",
+      "highlight": "What do you say to asking the bakery to donate the bread it has left each evening?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss361-q44",
+      "number": 44,
+      "prompt": "Shall we choose our favourite photos and then put them on the noticeboard?",
+      "promptZh": "我們選出最喜歡的相片，再貼在布告板上，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to choosing our favourite photos and then putting them on the noticeboard?",
+      "answerZh": "我們選出最喜歡的相片，再貼在布告板上，好嗎？",
+      "highlight": "What do you say to choosing our favourite photos and then putting them on the noticeboard?",
+      "acceptedAnswers": [
+        "What do you say to choosing our favourite photos and putting them on the noticeboard?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss361-q45",
+      "number": 45,
+      "prompt": "Let's hold the concert in the hall where we first performed. Would that suit you?",
+      "promptZh": "在我們首次演出的禮堂舉行音樂會吧。你覺得合適嗎？",
+      "starter": "What",
+      "answer": "What do you say to holding the concert in the hall where we first performed?",
+      "answerZh": "我們在首次演出的禮堂舉行音樂會，好嗎？",
+      "highlight": "What do you say to holding the concert in the hall where we first performed?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss361-q46",
+      "number": 46,
+      "prompt": "If we finish our lesson early, how about trying the climbing wall?",
+      "promptZh": "如果提早下課，去試玩攀石牆怎麼樣？",
+      "starter": "What",
+      "answer": "What do you say to trying the climbing wall if we finish our lesson early?",
+      "answerZh": "如果提早下課，我們去試玩攀石牆，好嗎？",
+      "highlight": "What do you say to trying the climbing wall if we finish our lesson early?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss361-q47",
+      "number": 47,
+      "prompt": "I suggest that we use the money we saved to plant trees in the playground.",
+      "promptZh": "我提議大家用省下來的錢在操場種樹。",
+      "starter": "What",
+      "answer": "What do you say to using the money we saved to plant trees in the playground?",
+      "answerZh": "我們用省下來的錢在操場種樹，好嗎？",
+      "highlight": "What do you say to using the money we saved to plant trees in the playground?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss361-q48",
+      "number": 48,
+      "prompt": "Before we set off for the market, shall we check which shops are open?",
+      "promptZh": "我們出發去街市前，先看看哪些店舖開了門，好嗎？",
+      "starter": "What",
+      "answer": "What do you say to checking which shops are open before we set off for the market?",
+      "answerZh": "我們出發去街市前，先看看哪些店舖開了門，好嗎？",
+      "highlight": "What do you say to checking which shops are open before we set off for the market?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss361-q49",
+      "number": 49,
+      "prompt": "We could turn the story we wrote last term into a short play.",
+      "promptZh": "我們可以把上學期寫的故事改編成短劇。",
+      "starter": "What",
+      "answer": "What do you say to turning the story we wrote last term into a short play?",
+      "answerZh": "我們把上學期寫的故事改編成短劇，好嗎？",
+      "highlight": "What do you say to turning the story we wrote last term into a short play?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss361-q50",
+      "number": 50,
+      "prompt": "Let's take the early train. Then we can use the money we save on fares to buy lunch.",
+      "promptZh": "我們乘早一班火車吧。這樣就可以用省下來的車費買午餐。",
+      "starter": "What",
+      "answer": "What do you say to taking the early train and using the money we save on fares to buy lunch?",
+      "answerZh": "我們乘早一班火車，然後用省下來的車費買午餐，好嗎？",
+      "highlight": "What do you say to taking the early train and using the money we save on fares to buy lunch?",
+      "acceptedAnswers": [
+        "What do you say to taking the early train and then using the money we save on fares to buy lunch?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "What do you say to + V-ing + other information?",
+  "example": "What do you say to taking a short break?",
+  "exampleZh": "我們稍休一會兒，好嗎？",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss361.pdf",
+    "briefPage": 16,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "5d17b9b071d0397381b643b787790ea3a64a993222635b9305bf5fd2943a37a5",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss361.0ff6a9ad92a6c07f954b444c2f5eb25a.bin",
+    "bytes": 2780544,
+    "sha256": "0ff6a9ad92a6c07f954b444c2f5eb25aeda14f1ad76fef45b52ea34fe36266e3",
+    "ranges": {
+      "ss361-example-01": [
+        0,
+        23232,
+        "8190f6af7d02c8542097b235ae71d0c802a594948947d5568e9fc9629ba86acf"
+      ],
+      "ss361-example-02": [
+        23232,
+        23616,
+        "881a81665fce545dea54184713d4e741ac0d630459f0c3503ff833aeba0d551f"
+      ],
+      "ss361-q01:prompt": [
+        46848,
+        15936,
+        "369dc40351bf80b5d890eccce45c87a4eafbeb7fd82becd2d7ca6d1c323dce09"
+      ],
+      "ss361-q01:answer": [
+        62784,
+        19584,
+        "4dc8d225b53af8acada04af52855ddde5bf0b7c67f7b06766b04691a3560cfc0"
+      ],
+      "ss361-q02:prompt": [
+        82368,
+        17664,
+        "230664db1c0be4a119d5e88ed2e792896015894582d9da97e079ecb67fb11f73"
+      ],
+      "ss361-q02:answer": [
+        100032,
+        22080,
+        "90b4d2d97c4917ad65ca169e3e7427bf146e41294d64eb58471d22dd969caf01"
+      ],
+      "ss361-q03:prompt": [
+        122112,
+        19968,
+        "5e58fdab2f528c3fbd0c3575229ea0979d4b22967e5dec0db808056c09d751b0"
+      ],
+      "ss361-q03:answer": [
+        142080,
+        21696,
+        "7d4a2220b09c2f4598cd558e88cd11726e3257007ea6df4d95e2f5c7e397127e"
+      ],
+      "ss361-q04:prompt": [
+        163776,
+        16512,
+        "654bdaf47e52b98d48df23a6943a4e26912484c1dcbbd8f50a0da6e99109d9e6"
+      ],
+      "ss361-q04:answer": [
+        180288,
+        19968,
+        "b2314c5c8b7f948a9a7f43cfa03204122ab503b457a25d19ec22f6abd5f6be80"
+      ],
+      "ss361-q05:prompt": [
+        200256,
+        18240,
+        "3a2459ee46775e159c0efb920ea2963fded81145061a57aca4fbd606843b84ae"
+      ],
+      "ss361-q05:answer": [
+        218496,
+        21504,
+        "dddc84cd5028433643a07285c271d6151930253270413b61a3cf04c615ba55aa"
+      ],
+      "ss361-q06:prompt": [
+        240000,
+        17856,
+        "7ff0f92cf9e70c8a79f2b6e1ac2f5846c6f287bf424c7bd9fe4ab7bec7ddc0f9"
+      ],
+      "ss361-q06:answer": [
+        257856,
+        21696,
+        "f49c5d4c4aa239b0b96821e3f38e94d76a33b75659d09522eb9c3bfcfe5e2600"
+      ],
+      "ss361-q07:prompt": [
+        279552,
+        23808,
+        "a2c11a6738a4abd7ad348460696702a1e90fd780bfab13f479268bdcb7c6bfa7"
+      ],
+      "ss361-q07:answer": [
+        303360,
+        25728,
+        "f647372109a696385b60856256f6f2abc828aeb34843c10b70ec4828edfc1a8d"
+      ],
+      "ss361-q08:prompt": [
+        329088,
+        17856,
+        "62a86ae33cba2b28ff730866bc8b71657b3f669216e3d422643979e00a190183"
+      ],
+      "ss361-q08:answer": [
+        346944,
+        22656,
+        "28a22faca49b375402cf7eba477389c4d4a4a61972d33a02b2a21e4ca5d31c44"
+      ],
+      "ss361-q09:prompt": [
+        369600,
+        21120,
+        "2b1ca88827ad23d88d1b26b70a55eb6737b7cdcdfc7a3638863259d04531f6af"
+      ],
+      "ss361-q09:answer": [
+        390720,
+        22656,
+        "4706c9f0ac4fa687a76bd972c95f510f090c2d9adbb5f9a4a8df369c421698a8"
+      ],
+      "ss361-q10:prompt": [
+        413376,
+        19776,
+        "abe130e8da3b62a57dcb88bf8a286ca3b1ddbaf62225a64fc1435d3e684ef871"
+      ],
+      "ss361-q10:answer": [
+        433152,
+        22080,
+        "f0bbd11278d39a9b7e4ed08f5051810622386d308c1160559539508fc6b66e76"
+      ],
+      "ss361-q11:prompt": [
+        455232,
+        24768,
+        "d9c61130533469bda65797b2634506d4cb7f8162b043a8651e7db43982544941"
+      ],
+      "ss361-q11:answer": [
+        480000,
+        25920,
+        "a7f28fc453f36d9f85829f60b12953a71f2435b691ef04007f51bffc0a37f85c"
+      ],
+      "ss361-q12:prompt": [
+        505920,
+        22080,
+        "1683d55b13c9616676fc115dacbb34ddba85de949c06481fb3f4cdc0511e5f1f"
+      ],
+      "ss361-q12:answer": [
+        528000,
+        26688,
+        "05783056a57581de8cae07e39deb39f0a477cdc2073806a84ec6e42cd08ebf2b"
+      ],
+      "ss361-q13:prompt": [
+        554688,
+        26496,
+        "23fc8a7d1182441773d789ae2b51351a20405dfd34ebc35004a389969c51ade3"
+      ],
+      "ss361-q13:answer": [
+        581184,
+        24768,
+        "68dbcb62ef5d25bade0c424029239ded96e9815cf1950aaff23199b00a236343"
+      ],
+      "ss361-q14:prompt": [
+        605952,
+        21888,
+        "7b68904d46473e08380863af4ec7ad7d8ab36fe3bbb4997725294ed9ca2c3bfb"
+      ],
+      "ss361-q14:answer": [
+        627840,
+        24960,
+        "e12e446a31d22c3b46499f23cbdeca72d9e9f9310f1bb9c585341f7a662e5493"
+      ],
+      "ss361-q15:prompt": [
+        652800,
+        23616,
+        "09c58858ec9431ec08ce1deb5e6d17881921d2ee528cd5561687dadc33ff9bda"
+      ],
+      "ss361-q15:answer": [
+        676416,
+        27648,
+        "3875f5ce51ebc8cf5353b69ffd4b29d14ffc38da6f1bf23a6ad7d0457ef17d98"
+      ],
+      "ss361-q16:prompt": [
+        704064,
+        22272,
+        "7708ad11ed4207e7c2aa8332523e27fdb58d9e6432ca38b5cdc88cfe3482d6a2"
+      ],
+      "ss361-q16:answer": [
+        726336,
+        22080,
+        "79d15a8fe7d409666d5a4b79627fcc7329fc9349fd9de631b46ccef79c2b316f"
+      ],
+      "ss361-q17:prompt": [
+        748416,
+        27072,
+        "ca5483f4d547796bdf88fb8ac33ee89367053d2c17cbd7409093fe83b67fb858"
+      ],
+      "ss361-q17:answer": [
+        775488,
+        28032,
+        "524ef53c23e8bd40be13d2b03f711b38084b39d397cab5407c05e64f2f9accf1"
+      ],
+      "ss361-q18:prompt": [
+        803520,
+        21120,
+        "407e1fc7b9eac43676fc8dac443c6598d2be75d5b18600fcea002b1a0cf45e0f"
+      ],
+      "ss361-q18:answer": [
+        824640,
+        24384,
+        "aed83e3f5859a0b2b5b91466a8281a69b53961527922ca0e5773a31b6a377e67"
+      ],
+      "ss361-q19:prompt": [
+        849024,
+        23040,
+        "472bd53505bf5dd4dbf06e0b8551f064eeccac757b9c09d4b66b501bf03ca84e"
+      ],
+      "ss361-q19:answer": [
+        872064,
+        25152,
+        "bada54983fc048459bb2dd902a8dddc85a248447cd3aedda470ca0c12ac31d7e"
+      ],
+      "ss361-q20:prompt": [
+        897216,
+        21312,
+        "65c2162fdd0c5415d32ee5c6b6534e75f7e8151645bfa8d3a5ebb9e182e95d3b"
+      ],
+      "ss361-q20:answer": [
+        918528,
+        25728,
+        "7085ea9834ba4fcda2ae646475e3ac2ffdcdfada7ff888641f6c641f9cd8fc0b"
+      ],
+      "ss361-q21:prompt": [
+        944256,
+        24768,
+        "d7804bbd42d00b93db9d82433cfa516fc160b423a71bbb250b6e1ee7bc7ad97e"
+      ],
+      "ss361-q21:answer": [
+        969024,
+        28032,
+        "7ad67951aa4f6eef14634795502e93e897ea9998d3caf6760e85222781d6894f"
+      ],
+      "ss361-q22:prompt": [
+        997056,
+        24384,
+        "c09ac957594b36d4ebc4a8bccb22413ee119a406d520455851c59541bb843881"
+      ],
+      "ss361-q22:answer": [
+        1021440,
+        28224,
+        "3893c2cf8ae7645a90061a9ecebe362347844fa43860c0f5d87b87dc149cd31f"
+      ],
+      "ss361-q23:prompt": [
+        1049664,
+        26688,
+        "0dede86adf9a98471a387acd3e1bd64ef0fec0d83bb38c1e294e62cf4fbd89ca"
+      ],
+      "ss361-q23:answer": [
+        1076352,
+        23040,
+        "efedd5fe71211a3d204bfab5c9d7d87189f3d4fe9cdc23073805b0b91a3a364d"
+      ],
+      "ss361-q24:prompt": [
+        1099392,
+        22848,
+        "95526dc5788eb624f1d7616bbfddbad6af647a9b31cf15196699a99926dc67d8"
+      ],
+      "ss361-q24:answer": [
+        1122240,
+        25920,
+        "6b140ee496302da60b7ba9937900f62d581f38a2aa5e00c494aa2a33a9c6c08c"
+      ],
+      "ss361-q25:prompt": [
+        1148160,
+        24960,
+        "51b6b3484249802f02b2e7b23ef11490f8cf66e028b7b2f1c9d69fcf68b1ef8c"
+      ],
+      "ss361-q25:answer": [
+        1173120,
+        27072,
+        "9178f521dbca4972e0905e4fe46bcea4cf9367730a7ceda5429322bff6fcbe65"
+      ],
+      "ss361-q26:prompt": [
+        1200192,
+        20736,
+        "355fcc08739f41ad3e0c0f5cb19cc3407397637e8c73a1d3f9d2c77839f70b78"
+      ],
+      "ss361-q26:answer": [
+        1220928,
+        25152,
+        "87817cb9c76993b5f35d80e11b697bf5a00cd7f7768ffef45c403ea5e68bc833"
+      ],
+      "ss361-q27:prompt": [
+        1246080,
+        29760,
+        "4e614cfd04c9b90dbf9e68f08afcab6ed37463c65176fd4525e9d7209d05bb02"
+      ],
+      "ss361-q27:answer": [
+        1275840,
+        28032,
+        "b9ede3ad7a576f5b3d74b837b902666a09f7005a3c5168f7745a2ca5a68a419f"
+      ],
+      "ss361-q28:prompt": [
+        1303872,
+        26304,
+        "3d0ceb8f90ea6874f296153f45c50c857a7944327a4be311b4052dd1c8e41458"
+      ],
+      "ss361-q28:answer": [
+        1330176,
+        26880,
+        "93598476ddd8beeb3f6e00898651c669bfcc814e2744c45d977de682f1a5abb1"
+      ],
+      "ss361-q29:prompt": [
+        1357056,
+        24768,
+        "85a3bdd322e7dc2ac4acd6f581c1a9fe3eb641cc2884c963ee072d3cd6aba13a"
+      ],
+      "ss361-q29:answer": [
+        1381824,
+        26880,
+        "471b9a3ec7767b4037bc7cdd13414aab96470ba5e80b7215551323864936ded0"
+      ],
+      "ss361-q30:prompt": [
+        1408704,
+        28224,
+        "3072769c21a34c7404e0888427e1a101614b0353a0862d73eeba77d8c89c3a69"
+      ],
+      "ss361-q30:answer": [
+        1436928,
+        29760,
+        "02893335213f5901f861ec95dd2402ede152cbac5b299c8e4f9d8cbd944deab5"
+      ],
+      "ss361-q31:prompt": [
+        1466688,
+        26880,
+        "ec457596824e9eea1a9b53d128ee2b4419105cb3e3b15e1d427c523e15eca499"
+      ],
+      "ss361-q31:answer": [
+        1493568,
+        29376,
+        "b9a9adae47bcff6abcad21d21613bdc1edaf34dc5618738caa8c9ea0501c116e"
+      ],
+      "ss361-q32:prompt": [
+        1522944,
+        27072,
+        "5a5102d1b5d3cdcc7b93c3ada80e536d8879211a6235a1974d8cf9679eb6b60f"
+      ],
+      "ss361-q32:answer": [
+        1550016,
+        30336,
+        "09d126fbb2ea1c262959454721738da45502f4289c91e64509bcb6d1634de3dc"
+      ],
+      "ss361-q33:prompt": [
+        1580352,
+        30912,
+        "8d2cb32487889b6dc9a18ca0fea3264f22318e349c00b7436ee9f03dfbf7e048"
+      ],
+      "ss361-q33:answer": [
+        1611264,
+        31296,
+        "466afb4ad341092b4b5ad86429e8dad045e2ee87df47224f00a433bf354c02a1"
+      ],
+      "ss361-q34:prompt": [
+        1642560,
+        24960,
+        "b51c293a0add808b975d9ccf490605a693a7cd71a8aa77ab1f9fb6fa7bc7ddb0"
+      ],
+      "ss361-q34:answer": [
+        1667520,
+        27840,
+        "b0d4b83ec80a5fa86e21a72ceb539cf6f3d583d2ab13708606360d27e8cb51a5"
+      ],
+      "ss361-q35:prompt": [
+        1695360,
+        28416,
+        "b3471a1eb59f17c203a23511dcc8026b6bae8b449e53b2e139f9161a06a9524c"
+      ],
+      "ss361-q35:answer": [
+        1723776,
+        32448,
+        "2a87195ce22df8090f612a05c40a294893d2234e157a9785ce89df1a6a7d5f63"
+      ],
+      "ss361-q36:prompt": [
+        1756224,
+        28800,
+        "7df72c41d690b28da5072ec6779f6581ec65de2881b065594d5787cb72c344bc"
+      ],
+      "ss361-q36:answer": [
+        1785024,
+        29568,
+        "86a09fe62a3ada89cead8c542785ade7808c2b35150675906267b610bb184c99"
+      ],
+      "ss361-q37:prompt": [
+        1814592,
+        32256,
+        "2f20b9b1300688070e8fee49ae97ee899b92b69cbf50733605ff86257569bf43"
+      ],
+      "ss361-q37:answer": [
+        1846848,
+        27648,
+        "f44fa39cc57d9d1941bb4c883795b8a66a40c4000b65358495714617efd41742"
+      ],
+      "ss361-q38:prompt": [
+        1874496,
+        26880,
+        "cf8be0d200849e6dc77aa90af315c82323c6a380d4a37375f3e5725c556f8ffc"
+      ],
+      "ss361-q38:answer": [
+        1901376,
+        28608,
+        "df313b086e2fe89a11c8faaf9977faaf815b62f5c200bf19805d46cfc7bad22c"
+      ],
+      "ss361-q39:prompt": [
+        1929984,
+        29376,
+        "b2661808e11f3caa3ff5e5556e1e3e9b8075b48bfb6e6e844d6b1b1ea20be241"
+      ],
+      "ss361-q39:answer": [
+        1959360,
+        32832,
+        "35695d19a39d1855f8e9e7f78c56fa1c665eb0a998c6d140dd3cf2bc24b7fabf"
+      ],
+      "ss361-q40:prompt": [
+        1992192,
+        28992,
+        "91ef95f7957c5165a8cea9ea3118a908df925b4bfbbbb1768b386b134b5feeb6"
+      ],
+      "ss361-q40:answer": [
+        2021184,
+        31104,
+        "0dfffdc7f5abf956368310d76c6cb44e43d80219a60c433d41996869e58b99a5"
+      ],
+      "ss361-q41:prompt": [
+        2052288,
+        32064,
+        "2d5e08430b2a58ff6152760935df94fbc6ee8e41c27c96585ce8a6ebaba817be"
+      ],
+      "ss361-q41:answer": [
+        2084352,
+        33984,
+        "455b050a81b5242c7e951aa9426b10d89d8f60de89b9bc065dd625384e5f8276"
+      ],
+      "ss361-q42:prompt": [
+        2118336,
+        31296,
+        "3e8e58b5e6206d7521862e9185deefdb2ff470c4ac7c7c0ec9cd08f8756f0aaf"
+      ],
+      "ss361-q42:answer": [
+        2149632,
+        35904,
+        "9ad3192b2f2f519fd23d45532abc43114f68be9ed14d5445ad26048b563646ec"
+      ],
+      "ss361-q43:prompt": [
+        2185536,
+        37056,
+        "c47aeebc989e26d6d0f5fda795a08cd43a5dc2b1e48a23853a63d56fef6ce1db"
+      ],
+      "ss361-q43:answer": [
+        2222592,
+        38976,
+        "d1da4f6dde89067990b6adc4c9a408e177dbf67133fff943f4af67c51b1736d3"
+      ],
+      "ss361-q44:prompt": [
+        2261568,
+        36480,
+        "6de2a09d7e60e4a1dd8c634bc19a5c1b1364645762bb0c01edfe3c125c93d06e"
+      ],
+      "ss361-q44:answer": [
+        2298048,
+        42624,
+        "19b2904e9a9ca6562bf1b21b7692f5a0be9ab1e5ec000efeb2f7fa854de6306a"
+      ],
+      "ss361-q45:prompt": [
+        2340672,
+        38976,
+        "bcf7318501b6cf7b8bc0a4453d9252b82f811bb1c7ff5665b1befafdc16fbe78"
+      ],
+      "ss361-q45:answer": [
+        2379648,
+        34560,
+        "0a908f4e1dc162775d1d03647dbe6f76fa0f1191239c0a18defdbe433de1c04c"
+      ],
+      "ss361-q46:prompt": [
+        2414208,
+        33408,
+        "5afb9af4b1c0b34847fa005732669c222d8c02102671033cd0214d6b7e218f9d"
+      ],
+      "ss361-q46:answer": [
+        2447616,
+        34368,
+        "fe87dac7416f54f236eac675e1bb3d78410b9e44d9fa6ebb5be9e270f2e75649"
+      ],
+      "ss361-q47:prompt": [
+        2481984,
+        37056,
+        "aced48b878c051008525f91c787a448e7a1c22441364e4ec1a9cb1548bdf671a"
+      ],
+      "ss361-q47:answer": [
+        2519040,
+        35328,
+        "c6040b72db5cdaf8953588747f02dd9c961d9d2955c221e9ce62cf232a321622"
+      ],
+      "ss361-q48:prompt": [
+        2554368,
+        33216,
+        "d5f3aa9f2afd52f992027b104812c385b8d0f1b0ca4609791e9bd5525a9be4b0"
+      ],
+      "ss361-q48:answer": [
+        2587584,
+        37056,
+        "d4b5f417ceecc6174b7e0a28a50ec7037562e13d8a2023bcfa32366c0ed0d2a0"
+      ],
+      "ss361-q49:prompt": [
+        2624640,
+        32832,
+        "fde90bd79b65df136d5ea963790cefa62f5b16991e95eb74489f764c09bd159b"
+      ],
+      "ss361-q49:answer": [
+        2657472,
+        36480,
+        "033f9930d4737f4a8e5766c104b1c87f86d5447be40c6f620d17c2b409435fb9"
+      ],
+      "ss361-q50:prompt": [
+        2693952,
+        42432,
+        "6a7fc1940ae73d8ecf0143109b1984c701cc4f94cc377183c1be2f56b9d74bf7"
+      ],
+      "ss361-q50:answer": [
+        2736384,
+        44160,
+        "e06060873a7d5f4f4731df6836a33b079ad8a1bb1c1c372ab8e66a984975d810"
+      ]
+    }
+  }
+}

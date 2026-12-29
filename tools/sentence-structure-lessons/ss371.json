@@ -1,0 +1,1739 @@
+{
+  "id": "ss371",
+  "order": 371,
+  "slug": "have-every-intention-of",
+  "title": "「have every intention of + V-ing」表明堅定的意向",
+  "titleZh": "「have every intention of + V-ing」表明堅定的意向",
+  "titleEn": "Using “have every intention of + V-ing” to state a firm intention",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss371-formula-01",
+      "formula": "Subject + have / has / had every intention of + V-ing",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss371-example-01",
+      "en": "I have every intention of completing the project.",
+      "zh": "我確實打算完成這個項目。",
+      "highlight": "have every intention of completing"
+    },
+    {
+      "id": "ss371-example-02",
+      "en": "She had every intention of coming, but her train was cancelled.",
+      "zh": "她本來的確打算來，但她原定乘搭的那班列車取消了。",
+      "highlight": "had every intention of coming"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss371-benefit-01",
+      "zh": "別人懷疑你會否履行承諾時，你可以加強語氣。「I intend to return it.」交代打算。「I have every intention of returning it.」更能表明你確實有心歸還。",
+      "en": "If someone doubts that you will keep a promise, you can give your reply more force. “I intend to return it” states a plan. “I have every intention of returning it” stresses that you really do mean to give it back.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss371-benefit-02",
+      "zh": "事情最後辦不成時，你仍可以清楚交代當初的打算。第二個例句先說明她的確打算來，再交代列車班次取消，讀者就明白她缺席的原因。",
+      "en": "You can explain an earlier intention even when the plan falls through. The second example makes her intention clear before mentioning the cancelled train, so the reader understands her absence.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss371-benefit-03",
+      "zh": "討論還未有結果的事時，可以用這個句型表明自己會認真嘗試，同時保留結果的不確定性。例如「I have every intention of applying.」只表示我確實打算申請，未有交代能否獲批。",
+      "en": "You can be firm about your next step while leaving the outcome open. “I have every intention of applying” tells us that the application is firmly planned. It leaves the decision on approval open.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss371-rule-01",
+      "zh": "主語是 I、you、we 或 they 時用 have。單數第三人稱用 has。交代過去的打算一律用 had。留意 every 後面用單數名詞 intention。",
+      "en": "Use “have” with “I”, “you”, “we” and “they”. Use “has” for a third-person singular subject and “had” for any subject in the past. Use the singular noun “intention” after “every”.",
+      "examples": [
+        "We have every intention of going.",
+        "Max has every intention of going."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss371-rule-02",
+      "zh": "動詞 intend 後面可接「to + 動詞原形」，但本課用名詞 intention，後面要接介詞 of 和動詞的 -ing 形式。留意 write 變成 writing，run 變成 running。",
+      "en": "The verb “intend” can take “to” and a base verb. Here the noun “intention” is followed by the preposition “of” and an -ing form. Notice the changes in “writing” and “running”.",
+      "examples": [
+        "He fully intends to write back.",
+        "He has every intention of writing back."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss371-rule-03",
+      "zh": "先找出誰有這個打算。原句若是「It is her firm intention to …」，改寫時就用 She 作主語。若還要請另一個人幫忙，保留對方的身分。",
+      "en": "Find the person who has the intention. For “It is her firm intention to …”, use “She” as the subject. Keep the other person's identity if the plan involves asking for help.",
+      "examples": [
+        "It is her firm intention to ask Lee to help.",
+        "She has every intention of asking Lee to help."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss371-rule-04",
+      "zh": "句型「have no intention of」表示完全沒有這個打算。若肯定打算避免某個行動，可以保留 avoid，或把 not 放在 -ing 形式前。遇到「not giving up」，留意否定的是放棄這個動作。",
+      "en": "“Have no intention of” denies an intention. For a firm plan to avoid an action, keep “avoid” or put “not” before the -ing form. In “not giving up”, the action ruled out is giving up.",
+      "examples": [
+        "I have no intention of going.",
+        "I have every intention of not going."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss371-rule-05",
+      "zh": "若原句說某人確實打算試做某事，保留 try。若兩件事都在計劃之內，兩個動詞都用 -ing 形式。表達目的的 to 和動詞原形則照舊。",
+      "en": "Keep “try” when someone firmly intends to make an attempt. Use two -ing forms for two planned actions. Keep “to” and the base verb for a purpose.",
+      "examples": [
+        "I have every intention of trying to win.",
+        "We have every intention of visiting the centre and meeting the staff."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss371-rule-06",
+      "zh": "這個句型只表達堅定的意向。過去式 had 本身沒有說明事情最後是否辦到。若原句接着交代計劃有變，要保留轉折和原因。",
+      "en": "This pattern expresses a firm intention. “Had” by itself leaves open whether the person carried out the plan. If the original gives a change of plan, keep the contrast and its reason.",
+      "examples": [
+        "I had every intention of walking home, but it started to pour."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「have、has 或 had every intention of」加動詞的 -ing 形式改寫以下句子，保留原來的主語或指出誰有這個打算。",
+      "保留原意、時態、目的及轉折。若第二句交代阻礙，請用 but 連接兩句。若遇到問答，請用肯定句寫出答案。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item with “have”, “has” or “had” followed by “every intention of” and an -ing form. Keep the original subject or name the person with the intention.",
+      "Keep the meaning, tense, purpose and contrasts. Join an intention and a later obstacle with “but”. Turn a question and its reply into an affirmative statement.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss371-q01",
+      "number": 1,
+      "prompt": "I fully intend to finish the book.",
+      "promptZh": "我確實打算讀完這本書。",
+      "starter": "I",
+      "answer": "I have every intention of finishing the book.",
+      "answerZh": "我確實打算讀完這本書。",
+      "highlight": "have every intention of finishing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q02",
+      "number": 2,
+      "prompt": "Jack is determined to join the band.",
+      "promptZh": "傑克決心加入樂隊。",
+      "starter": "Jack",
+      "answer": "Jack has every intention of joining the band.",
+      "answerZh": "傑克確實打算加入樂隊。",
+      "highlight": "has every intention of joining",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q03",
+      "number": 3,
+      "prompt": "We definitely plan to come back.",
+      "promptZh": "我們的確打算回來。",
+      "starter": "We",
+      "answer": "We have every intention of coming back.",
+      "answerZh": "我們的確打算回來。",
+      "highlight": "have every intention of coming back",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q04",
+      "number": 4,
+      "prompt": "She really means to help Mum.",
+      "promptZh": "她真心想幫媽媽。",
+      "starter": "She",
+      "answer": "She has every intention of helping Mum.",
+      "answerZh": "她確實打算幫媽媽。",
+      "highlight": "has every intention of helping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q05",
+      "number": 5,
+      "prompt": "The boys fully intend to play in tomorrow's match.",
+      "promptZh": "男孩們確實打算在明天的比賽中上陣。",
+      "starter": "The",
+      "answer": "The boys have every intention of playing in tomorrow's match.",
+      "answerZh": "男孩們確實打算在明天的比賽中上陣。",
+      "highlight": "have every intention of playing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q06",
+      "number": 6,
+      "prompt": "It is my firm intention to reply.",
+      "promptZh": "我的確打算回覆。",
+      "starter": "I",
+      "answer": "I have every intention of replying.",
+      "answerZh": "我的確打算回覆。",
+      "highlight": "have every intention of replying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q07",
+      "number": 7,
+      "prompt": "Zoe is determined to pass the test.",
+      "promptZh": "祖兒決心在這次測驗取得合格成績。",
+      "starter": "Zoe",
+      "answer": "Zoe has every intention of passing the test.",
+      "answerZh": "祖兒確實打算在這次測驗取得合格成績。",
+      "highlight": "has every intention of passing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q08",
+      "number": 8,
+      "prompt": "They definitely plan to stay here.",
+      "promptZh": "他們確實打算留下來。",
+      "starter": "They",
+      "answer": "They have every intention of staying here.",
+      "answerZh": "他們確實打算留下來。",
+      "highlight": "have every intention of staying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q09",
+      "number": 9,
+      "prompt": "Dad really means to fix the tap.",
+      "promptZh": "爸爸的確打算修理水龍頭。",
+      "starter": "Dad",
+      "answer": "Dad has every intention of fixing the tap.",
+      "answerZh": "爸爸的確打算修理水龍頭。",
+      "highlight": "has every intention of fixing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q10",
+      "number": 10,
+      "prompt": "You fully intend to go to university.",
+      "promptZh": "你的確打算升讀大學。",
+      "starter": "You",
+      "answer": "You have every intention of going to university.",
+      "answerZh": "你的確打算升讀大學。",
+      "highlight": "have every intention of going",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q11",
+      "number": 11,
+      "prompt": "My sister is serious about her plan to take up dancing.",
+      "promptZh": "姐姐打算開始學跳舞，對這個計劃十分認真。",
+      "starter": "My",
+      "answer": "My sister has every intention of taking up dancing.",
+      "answerZh": "我姐姐確實打算開始學跳舞。",
+      "highlight": "has every intention of taking up",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q12",
+      "number": 12,
+      "prompt": "It is his firm intention to apply for the job.",
+      "promptZh": "他的確打算申請這份工作。",
+      "starter": "He",
+      "answer": "He has every intention of applying for the job.",
+      "answerZh": "他的確打算申請這份工作。",
+      "highlight": "has every intention of applying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q13",
+      "number": 13,
+      "prompt": "I fully intended to cook last night.",
+      "promptZh": "我昨晚的確打算下廚。",
+      "starter": "I",
+      "answer": "I had every intention of cooking last night.",
+      "answerZh": "我昨晚的確打算下廚。",
+      "highlight": "had every intention of cooking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss371-q14",
+      "number": 14,
+      "prompt": "The school definitely plans to keep the pool open.",
+      "promptZh": "校方的確打算繼續開放泳池。",
+      "starter": "The",
+      "answer": "The school has every intention of keeping the pool open.",
+      "answerZh": "校方的確打算繼續開放泳池。",
+      "highlight": "has every intention of keeping the pool open",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q15",
+      "number": 15,
+      "prompt": "We are determined to save this garden.",
+      "promptZh": "我們決心保住這個花園。",
+      "starter": "We",
+      "answer": "We have every intention of saving this garden.",
+      "answerZh": "我們確實打算保住這個花園。",
+      "highlight": "have every intention of saving",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q16",
+      "number": 16,
+      "prompt": "Nina really meant to return the books on Monday.",
+      "promptZh": "妮娜原本確實打算星期一還書。",
+      "starter": "Nina",
+      "answer": "Nina had every intention of returning the books on Monday.",
+      "answerZh": "妮娜原本確實打算星期一還書。",
+      "highlight": "had every intention of returning",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q17",
+      "number": 17,
+      "prompt": "Do I intend to ask for a pay rise? Absolutely!",
+      "promptZh": "我打算要求加薪嗎？當然！",
+      "starter": "I",
+      "answer": "I have every intention of asking for a pay rise.",
+      "answerZh": "我確實打算要求加薪。",
+      "highlight": "have every intention of asking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q18",
+      "number": 18,
+      "prompt": "The neighbours are serious about their plan to move to Tai Po.",
+      "promptZh": "鄰居打算搬到大埔，對這個計劃十分認真。",
+      "starter": "The",
+      "answer": "The neighbours have every intention of moving to Tai Po.",
+      "answerZh": "鄰居的確打算搬到大埔。",
+      "highlight": "have every intention of moving",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q19",
+      "number": 19,
+      "prompt": "She definitely planned to buy the red coat.",
+      "promptZh": "她當時的確打算買那件紅色外套。",
+      "starter": "She",
+      "answer": "She had every intention of buying the red coat.",
+      "answerZh": "她當時的確打算買那件紅色外套。",
+      "highlight": "had every intention of buying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q20",
+      "number": 20,
+      "prompt": "It is our firm intention to pay you back in full.",
+      "promptZh": "我們的確打算把欠你的錢全數還清。",
+      "starter": "We",
+      "answer": "We have every intention of paying you back in full.",
+      "answerZh": "我們的確打算把欠你的錢全數還清。",
+      "highlight": "have every intention of paying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q21",
+      "number": 21,
+      "prompt": "I fully intended to run. My knee hurt, though.",
+      "promptZh": "我原本的確打算跑步。不過，我的膝蓋痛。",
+      "starter": "I",
+      "answer": "I had every intention of running, but my knee hurt.",
+      "answerZh": "我原本的確打算跑步，但膝蓋痛。",
+      "highlight": "had every intention of running",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q22",
+      "number": 22,
+      "prompt": "The team is determined to try a new formation.",
+      "promptZh": "球隊決心試用新陣式。",
+      "starter": "The",
+      "answer": "The team has every intention of trying a new formation.",
+      "answerZh": "球隊的確打算試用新陣式。",
+      "highlight": "has every intention of trying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q23",
+      "number": 23,
+      "prompt": "Tom says he fully intends to study abroad next year.",
+      "promptZh": "湯姆說他確實打算明年到外地升學。",
+      "starter": "Tom",
+      "answer": "Tom says he has every intention of studying abroad next year.",
+      "answerZh": "湯姆說他確實打算明年到外地升學。",
+      "highlight": "has every intention of studying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q24",
+      "number": 24,
+      "prompt": "Our club fully intends to hold another charity sale in May.",
+      "promptZh": "本會確實打算在五月再舉行一次義賣。",
+      "starter": "Our",
+      "answer": "Our club has every intention of holding another charity sale in May.",
+      "answerZh": "本會確實打算在五月再舉行一次義賣。",
+      "highlight": "has every intention of holding",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q25",
+      "number": 25,
+      "prompt": "It was their firm intention to sell the flat before Christmas.",
+      "promptZh": "他們原本的確打算在聖誕節前賣掉單位。",
+      "starter": "They",
+      "answer": "They had every intention of selling the flat before Christmas.",
+      "answerZh": "他們原本的確打算在聖誕節前賣掉單位。",
+      "highlight": "had every intention of selling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q26",
+      "number": 26,
+      "prompt": "You are serious about your plan to learn to play the drums.",
+      "promptZh": "你打算學打鼓，對這個計劃十分認真。",
+      "starter": "You",
+      "answer": "You have every intention of learning to play the drums.",
+      "answerZh": "你確實打算學打鼓。",
+      "highlight": "have every intention of learning",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss371-q27",
+      "number": 27,
+      "prompt": "Our guests really meant to stay longer. The last ferry was leaving, though.",
+      "promptZh": "客人原本的確打算多留一會兒。不過，尾班船快要開了。",
+      "starter": "Our",
+      "answer": "Our guests had every intention of staying longer, but the last ferry was leaving.",
+      "answerZh": "客人原本的確打算多留一會兒，但尾班船快要開了。",
+      "highlight": "had every intention of staying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q28",
+      "number": 28,
+      "prompt": "Lily definitely plans to ask her teacher for advice.",
+      "promptZh": "莉莉的確打算向老師請教。",
+      "starter": "Lily",
+      "answer": "Lily has every intention of asking her teacher for advice.",
+      "answerZh": "莉莉的確打算向老師請教。",
+      "highlight": "has every intention of asking her teacher",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q29",
+      "number": 29,
+      "prompt": "My parents really meant to visit us during the holidays.",
+      "promptZh": "父母原本的確打算在假期來探望我們。",
+      "starter": "My",
+      "answer": "My parents had every intention of visiting us during the holidays.",
+      "answerZh": "父母原本的確打算在假期來探望我們。",
+      "highlight": "had every intention of visiting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q30",
+      "number": 30,
+      "prompt": "Do we intend to replace the old computers this year? Certainly.",
+      "promptZh": "我們打算今年更換舊電腦嗎？當然。",
+      "starter": "We",
+      "answer": "We have every intention of replacing the old computers this year.",
+      "answerZh": "我們確實打算今年更換舊電腦。",
+      "highlight": "have every intention of replacing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q31",
+      "number": 31,
+      "prompt": "Although I am busy, I fully intend to attend the meeting.",
+      "promptZh": "雖然我很忙，但我確實打算出席會議。",
+      "starter": "Although",
+      "answer": "Although I am busy, I have every intention of attending the meeting.",
+      "answerZh": "雖然我很忙，但我確實打算出席會議。",
+      "highlight": "have every intention of attending",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q32",
+      "number": 32,
+      "prompt": "It is the council's firm intention to reopen the public toilets by June.",
+      "promptZh": "議會的確打算最遲在六月重開公廁。",
+      "starter": "The",
+      "answer": "The council has every intention of reopening the public toilets by June.",
+      "answerZh": "議會的確打算最遲在六月重開公廁。",
+      "highlight": "has every intention of reopening",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q33",
+      "number": 33,
+      "prompt": "The girls said they fully intended to perform together again.",
+      "promptZh": "女孩們說她們當時確實打算再次同台演出。",
+      "starter": "The",
+      "answer": "The girls said they had every intention of performing together again.",
+      "answerZh": "女孩們說她們當時確實打算再次同台演出。",
+      "highlight": "had every intention of performing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q34",
+      "number": 34,
+      "prompt": "She definitely planned to exchange the shoes. However, the shop had closed.",
+      "promptZh": "她確實打算到店裏換這雙鞋。可是，店舖已經關門了。",
+      "starter": "She",
+      "answer": "She had every intention of exchanging the shoes, but the shop had closed.",
+      "answerZh": "她原本的確打算到店裏換這雙鞋，但店舖已經關門了。",
+      "highlight": "had every intention of exchanging",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q35",
+      "number": 35,
+      "prompt": "My brother fully intends not to repeat the same mistake.",
+      "promptZh": "我哥哥確實打算避免重犯同一個錯誤。",
+      "starter": "My",
+      "answer": "My brother has every intention of not repeating the same mistake.",
+      "answerZh": "我哥哥確實打算避免重犯同一個錯誤。",
+      "highlight": "has every intention of not repeating",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q36",
+      "number": 36,
+      "prompt": "We definitely plan to collect old toys and give them away.",
+      "promptZh": "我們確實打算收集舊玩具，再把它們送人。",
+      "starter": "We",
+      "answer": "We have every intention of collecting old toys and giving them away.",
+      "answerZh": "我們確實打算收集舊玩具，再把它們送人。",
+      "highlight": "have every intention of collecting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q37",
+      "number": 37,
+      "prompt": "I am determined to rewrite the ending to make it clearer.",
+      "promptZh": "我決心重寫結局，讓意思更清楚。",
+      "starter": "I",
+      "answer": "I have every intention of rewriting the ending to make it clearer.",
+      "answerZh": "我的確打算重寫結局，讓意思更清楚。",
+      "highlight": "have every intention of rewriting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q38",
+      "number": 38,
+      "prompt": "The director says she fully intends to let the staff choose their own hours.",
+      "promptZh": "主管說她確實打算讓員工自行選擇工作時間。",
+      "starter": "The",
+      "answer": "The director says she has every intention of letting the staff choose their own hours.",
+      "answerZh": "主管說她確實打算讓員工自行選擇工作時間。",
+      "highlight": "has every intention of letting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q39",
+      "number": 39,
+      "prompt": "Despite the cost, they are determined to keep the family home.",
+      "promptZh": "儘管開支不菲，他們決心保留一家人住的房子。",
+      "starter": "Despite",
+      "answer": "Despite the cost, they have every intention of keeping the family home.",
+      "answerZh": "儘管開支不菲，他們的確打算保留一家人住的房子。",
+      "highlight": "have every intention of keeping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss371-q40",
+      "number": 40,
+      "prompt": "Ben fully intended to read a story to the children. They fell asleep, however.",
+      "promptZh": "當時，本確實打算讀故事給孩子們聽。不過，他們睡着了。",
+      "starter": "Ben",
+      "answer": "Ben had every intention of reading a story to the children, but they fell asleep.",
+      "answerZh": "當時，本確實打算讀故事給孩子們聽，但他們睡着了。",
+      "highlight": "had every intention of reading",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss371-q41",
+      "number": 41,
+      "prompt": "It is our firm intention to thank everyone who helped us reach our goal.",
+      "promptZh": "我們的確打算向每一位幫助我們達到目標的人致謝。",
+      "starter": "We",
+      "answer": "We have every intention of thanking everyone who helped us reach our goal.",
+      "answerZh": "我們的確打算向每一位幫助我們達到目標的人致謝。",
+      "highlight": "have every intention of thanking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss371-q42",
+      "number": 42,
+      "prompt": "The owner told us that he fully intended to open a second shop in Kowloon.",
+      "promptZh": "店主告訴我們，他當時確實打算在九龍開第二間店。",
+      "starter": "The",
+      "answer": "The owner told us that he had every intention of opening a second shop in Kowloon.",
+      "answerZh": "店主告訴我們，他當時確實打算在九龍開第二間店。",
+      "highlight": "had every intention of opening",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss371-q43",
+      "number": 43,
+      "prompt": "My aunt definitely plans to invite the cousins who live overseas to the wedding.",
+      "promptZh": "我姨母的確打算邀請住在海外的表兄弟姊妹出席婚禮。",
+      "starter": "My",
+      "answer": "My aunt has every intention of inviting the cousins who live overseas to the wedding.",
+      "answerZh": "我姨母的確打算邀請住在海外的表兄弟姊妹出席婚禮。",
+      "highlight": "has every intention of inviting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss371-q44",
+      "number": 44,
+      "prompt": "I fully intended to arrive before the doors opened. The bus broke down, though.",
+      "promptZh": "我原本確實打算在開門前到達。可是巴士壞了。",
+      "starter": "I",
+      "answer": "I had every intention of arriving before the doors opened, but the bus broke down.",
+      "answerZh": "我原本確實打算在開門前到達，但巴士壞了。",
+      "highlight": "had every intention of arriving",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss371-q45",
+      "number": 45,
+      "prompt": "Although the race was postponed, the runners were determined to compete on the new date.",
+      "promptZh": "雖然比賽延期，跑手仍決心在新訂的日子參賽。",
+      "starter": "Although",
+      "answer": "Although the race was postponed, the runners had every intention of competing on the new date.",
+      "answerZh": "雖然比賽延期，跑手當時仍確實打算在新訂的日子參賽。",
+      "highlight": "had every intention of competing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss371-q46",
+      "number": 46,
+      "prompt": "The band is serious about its plan to record the songs it wrote during the tour.",
+      "promptZh": "樂隊打算把巡迴演出期間創作的歌曲錄下來，對這個計劃十分認真。",
+      "starter": "The",
+      "answer": "The band has every intention of recording the songs it wrote during the tour.",
+      "answerZh": "樂隊的確打算把巡迴演出期間創作的歌曲錄下來。",
+      "highlight": "has every intention of recording",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss371-q47",
+      "number": 47,
+      "prompt": "I fully intend to speak to the neighbours before I make a complaint.",
+      "promptZh": "我的確打算先跟鄰居談談才投訴。",
+      "starter": "I",
+      "answer": "I have every intention of speaking to the neighbours before I make a complaint.",
+      "answerZh": "我的確打算先跟鄰居談談才投訴。",
+      "highlight": "have every intention of speaking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss371-q48",
+      "number": 48,
+      "prompt": "Does she intend to keep the promise she made to her first customer? Absolutely.",
+      "promptZh": "她打算信守對第一位顧客許下的承諾嗎？當然。",
+      "starter": "She",
+      "answer": "She has every intention of keeping the promise she made to her first customer.",
+      "answerZh": "她確實打算信守對第一位顧客許下的承諾。",
+      "highlight": "has every intention of keeping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss371-q49",
+      "number": 49,
+      "prompt": "The school has said it fully intends to ask parents to help plan the next open day.",
+      "promptZh": "校方曾表示，確實打算邀請家長協助籌劃下一次開放日。",
+      "starter": "The",
+      "answer": "The school has said it has every intention of asking parents to help plan the next open day.",
+      "answerZh": "校方曾表示，確實打算邀請家長協助籌劃下一次開放日。",
+      "highlight": "has every intention of asking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss371-q50",
+      "number": 50,
+      "prompt": "Despite the delay, we fully intend to deliver all the food to the families by Friday.",
+      "promptZh": "雖然有所延誤，我們的確打算在星期五或之前把所有食物送到各個家庭。",
+      "starter": "Despite",
+      "answer": "Despite the delay, we have every intention of delivering all the food to the families by Friday.",
+      "answerZh": "雖然有所延誤，我們的確打算在星期五或之前把所有食物送到各個家庭。",
+      "highlight": "have every intention of delivering",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Subject + have / has / had every intention of + V-ing",
+  "example": "I have every intention of completing the project.",
+  "exampleZh": "我確實打算完成這個項目。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss371.pdf",
+    "briefPage": 26,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "f2c6f419e7dea055d59137674b1eaa681bdfc46fad8c6077e749b013cb01d8bd",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss371.dada346f54a65a75fe9a3b1d04f245fc.bin",
+    "bytes": 3315264,
+    "sha256": "dada346f54a65a75fe9a3b1d04f245fcd2ad88c1a59cd67733127203c712b1f6",
+    "ranges": {
+      "ss371-example-01": [
+        0,
+        28032,
+        "8f2d07daa6c8d63f93ca3ba4202bfacaba019e8c8245679ec14bf2770e73e8f7"
+      ],
+      "ss371-example-02": [
+        28032,
+        32064,
+        "551e47f4b82789f6e1d9f0d424e54b9970ca811a8ffeda49611681f076fa1ce5"
+      ],
+      "ss371-q01:prompt": [
+        60096,
+        22080,
+        "3b8332a226a72780f69f0fd55bb2ec7cf9ab6cdf155ecd9bcccca6e2cb497669"
+      ],
+      "ss371-q01:answer": [
+        82176,
+        24384,
+        "92d0a6487b0fbfa8f09cc6bdb69b348346e8033b6e6e896e65914cb875511d5e"
+      ],
+      "ss371-q02:prompt": [
+        106560,
+        24192,
+        "5e72681f4cc0802bc9fff30f540188bcd57458d01fe8b382772244438b340237"
+      ],
+      "ss371-q02:answer": [
+        130752,
+        27456,
+        "90fd44617921257e9170c7cc07583d31aa9fdac90c088e3c9cde58d4d9d70ec5"
+      ],
+      "ss371-q03:prompt": [
+        158208,
+        21696,
+        "4705d42d1830b02004fa3e5b3c5e292047e330699458b0a2f99518ca9df32596"
+      ],
+      "ss371-q03:answer": [
+        179904,
+        24000,
+        "9b9a6beb83292092893f43a355184e61dbba2da71b8d66963419bf46db36e655"
+      ],
+      "ss371-q04:prompt": [
+        203904,
+        20352,
+        "f6f15f37c3c683b70e251e72b93e36f8a725162da37c9de67a8e3c7f14dd9999"
+      ],
+      "ss371-q04:answer": [
+        224256,
+        24576,
+        "504cbbf5f0b75e1d95a7dbb96b2fd9cef00b05e6e161fda1be63589f628c572f"
+      ],
+      "ss371-q05:prompt": [
+        248832,
+        28608,
+        "2328284306a24dfcc2e620c25ab3fda2e5f5df701deb8ed2a5d3b9633ff8096d"
+      ],
+      "ss371-q05:answer": [
+        277440,
+        31680,
+        "d77a01bf0e1edeb6100d4f63364e147852d55abbc2bdee5ef287a14adba77144"
+      ],
+      "ss371-q06:prompt": [
+        309120,
+        24000,
+        "bd20a3c3ff7890090a3d344d139809b23a181168c39ba0f48345eaf0bd5de365"
+      ],
+      "ss371-q06:answer": [
+        333120,
+        23616,
+        "62da968b394d0f6e8f3ea664a470c7d6e1be2295e60b788a3a1d6c797f2ab81c"
+      ],
+      "ss371-q07:prompt": [
+        356736,
+        24192,
+        "1039febdf80692252c5d17d82305302371a574b414451a0bfde656a6149dc665"
+      ],
+      "ss371-q07:answer": [
+        380928,
+        27264,
+        "93a80fff6b32c252dfa700384510400f8c826ba28181d62cd37ed697e6bc26bd"
+      ],
+      "ss371-q08:prompt": [
+        408192,
+        21888,
+        "3b2d58ab380bb4bfc14014764f0ed060605bca0abdfbeb79eb02436b4d393148"
+      ],
+      "ss371-q08:answer": [
+        430080,
+        23616,
+        "d7c375c3c56ef08161f43e93ea8f58f12b6ce065943c0451a72bfb78c636da98"
+      ],
+      "ss371-q09:prompt": [
+        453696,
+        22080,
+        "ad09bc54023e96b6be5f9fb9a7daa0d78e9f17b0d7a4204e9cb0c5b7978272a8"
+      ],
+      "ss371-q09:answer": [
+        475776,
+        26304,
+        "23c446db3e5b8480dd67e200b0c9be92185b44e23a9621a03e1a6d757519d959"
+      ],
+      "ss371-q10:prompt": [
+        502080,
+        24960,
+        "decedfe7d7a7bb5af1fa430adf204099b4394791c272f4696eaf02514e2ed8ec"
+      ],
+      "ss371-q10:answer": [
+        527040,
+        27840,
+        "aff8297a544bafaa98fe5a384096c1851c0300199eead7cb34215934f46e7293"
+      ],
+      "ss371-q11:prompt": [
+        554880,
+        32256,
+        "6a03b9aabdda582007d072ac154d98c8dd37c12762b0cb893df081c2f093387c"
+      ],
+      "ss371-q11:answer": [
+        587136,
+        31104,
+        "3bbd0bf50a3e2ebb0826e165577e04ec440c854cdc3804be7c10fe299dda7fd5"
+      ],
+      "ss371-q12:prompt": [
+        618240,
+        27456,
+        "ee6fe30527dc5a79b5d87963002d6acecde3706eb272769e41599664b01a82e1"
+      ],
+      "ss371-q12:answer": [
+        645696,
+        26688,
+        "b29f7c1feba2887f6bad9d519a45af8e1b2f12e4302b1530a3c3ee6d256da234"
+      ],
+      "ss371-q13:prompt": [
+        672384,
+        24192,
+        "615b76f53142e438d26e8e8b2072f767e6b6348ee1db7c5ac8a31e1176236ccb"
+      ],
+      "ss371-q13:answer": [
+        696576,
+        26112,
+        "66b727a05d85338f6f1274dc24d3b06c6cd6cd3939de741ac9cacd3c9f22c1ce"
+      ],
+      "ss371-q14:prompt": [
+        722688,
+        28800,
+        "eb6e7bba22d1655e3a9e401077b430696745ebead7e74bf6cddf70ad3f47a277"
+      ],
+      "ss371-q14:answer": [
+        751488,
+        30336,
+        "95d8748d14464745b78e15dcb3a430ee46cfb7da8258e6d68a925eb3aa035413"
+      ],
+      "ss371-q15:prompt": [
+        781824,
+        23040,
+        "8a82a9e9585510e7f77e61d47d718922d3d26b8b3e68a75c9c8530a463aaa8f9"
+      ],
+      "ss371-q15:answer": [
+        804864,
+        26496,
+        "ffe8402c85e3b83fc17a40aaae6ef2cfb1225149165f91d3727721cd5232cd19"
+      ],
+      "ss371-q16:prompt": [
+        831360,
+        26496,
+        "df618697381d74f119f088f40847c95e7f31dcef8b3b31d66d109aaa18852882"
+      ],
+      "ss371-q16:answer": [
+        857856,
+        31872,
+        "479095fdfefe57d3e5981c962768d2a7a0ed2e7400a92041f647d89b383a84a5"
+      ],
+      "ss371-q17:prompt": [
+        889728,
+        30336,
+        "11ce852609c4800c8bdc2ca8e4991b4eb98c60abdf765841f8d5e5846444ba98"
+      ],
+      "ss371-q17:answer": [
+        920064,
+        27840,
+        "1f42b8ba94ccc65018ed077542e6456599b6127f2be82ef0cac19ad2eb25739d"
+      ],
+      "ss371-q18:prompt": [
+        947904,
+        32640,
+        "597df153e85422c2da8a1c8a5fd85a79b1688420c354ca4bc69bc2169436c92c"
+      ],
+      "ss371-q18:answer": [
+        980544,
+        29952,
+        "8e093ace69ebb43c18acc84a40ea2ccd80f4401ed940b3542a53cd5efc57cb6c"
+      ],
+      "ss371-q19:prompt": [
+        1010496,
+        25920,
+        "e73868c74c9752e8511c433958ed1ebc3019b5e2f7357d477b33d0e7b72a6624"
+      ],
+      "ss371-q19:answer": [
+        1036416,
+        27648,
+        "b3e4a83b666c600b02bb19ce3c976d80057606f9161e2a509ba1e19ff0838ea7"
+      ],
+      "ss371-q20:prompt": [
+        1064064,
+        27840,
+        "b453da445856a8584929e99b317ec7c8d024ecda2333ea283d7eaaa00051a177"
+      ],
+      "ss371-q20:answer": [
+        1091904,
+        27456,
+        "9de9b52a2b4a39399b46cdf20910074c894524d67dac0a982de039cfc94f08bb"
+      ],
+      "ss371-q21:prompt": [
+        1119360,
+        28416,
+        "f9ed866df087ed6b6d94fbec929f21c1dc040a01149e575e9b5d1877579ce805"
+      ],
+      "ss371-q21:answer": [
+        1147776,
+        28608,
+        "6054ee17e4d934c00c54cad3592c291ef8b55799fc67a606871d1887a53865bd"
+      ],
+      "ss371-q22:prompt": [
+        1176384,
+        28224,
+        "abe1286896d19920c66c75c640651d9750ff9384762931f0120fae7e91c7ba71"
+      ],
+      "ss371-q22:answer": [
+        1204608,
+        31296,
+        "31331d8e4be647fb6ea31a16d448e6e125b859d66a1d3dab4f1949be3d43c6b2"
+      ],
+      "ss371-q23:prompt": [
+        1235904,
+        30720,
+        "88536883ec540d64a1ee43d44dce9e0d966ca9536e80b11069dee829e22f7d61"
+      ],
+      "ss371-q23:answer": [
+        1266624,
+        33984,
+        "032ff2ac5699897bce3192c4d477bc94b7af652c67e5ee3407fd3292ac1ec00e"
+      ],
+      "ss371-q24:prompt": [
+        1300608,
+        32832,
+        "4d112ec76e86114860e61ba4dac99e11f669d74439fc60c4c15bc98b4e6654f3"
+      ],
+      "ss371-q24:answer": [
+        1333440,
+        37248,
+        "e2f1257688f09a4c3c2ee6e66257868d68b8ae11d8dd454d0d309311fb966332"
+      ],
+      "ss371-q25:prompt": [
+        1370688,
+        33216,
+        "83584a6cae466958e542c800f47704136239555aff73265542c82b281b8e71ec"
+      ],
+      "ss371-q25:answer": [
+        1403904,
+        31680,
+        "0d4d63698b2c2e50a5b1bb3f9ec7ed1a7cea6a2515e30c34338cb4497f3f7e02"
+      ],
+      "ss371-q26:prompt": [
+        1435584,
+        29760,
+        "1c7e0824d59d2a456e7b2c9bfa99d23da2200c3292e3f8fdc0a83bcc1438d333"
+      ],
+      "ss371-q26:answer": [
+        1465344,
+        27648,
+        "b0577f77143c3e89a44ee7852471903512bf71b4e6117a403866f52da885e7fe"
+      ],
+      "ss371-q27:prompt": [
+        1492992,
+        38016,
+        "8629f75f4ba1a29fe27049bf6cc4f92698ff197afe2cc5114e8847a97d1fd4ba"
+      ],
+      "ss371-q27:answer": [
+        1531008,
+        40896,
+        "0cb8aa338732d7481ea001bc1ed6caaa78c1e0321cde1d2c00a828d8462071d8"
+      ],
+      "ss371-q28:prompt": [
+        1571904,
+        30336,
+        "27ee8c3efcce7180fee22d965a575e507fe6261fc03f90e3b5dcd0c8ecc1488c"
+      ],
+      "ss371-q28:answer": [
+        1602240,
+        33216,
+        "0a85bf76643e7b8a476b614b548204bfcf3992d922f249fe9d17ce017568aa09"
+      ],
+      "ss371-q29:prompt": [
+        1635456,
+        29568,
+        "cb77f0b8ab054eca80f0c0e8d7247ff08b31f412674203c4e07548d484584a75"
+      ],
+      "ss371-q29:answer": [
+        1665024,
+        34368,
+        "cc63d08c27ab23a3dc9c2eca779977d756daf7cda72538222fa5ce1ec5f8b6a5"
+      ],
+      "ss371-q30:prompt": [
+        1699392,
+        36672,
+        "f7ba0096ce22047b08d2680e10ccd900dacd0e6f88a70c82c57e4895937d7e0e"
+      ],
+      "ss371-q30:answer": [
+        1736064,
+        34752,
+        "a96a4a154c5763aa09454cb30d4e1cad381ea79368394f1089127e4aba96e0b6"
+      ],
+      "ss371-q31:prompt": [
+        1770816,
+        31488,
+        "e330a06fc20675d105a09b39f5f593dfcc7388635d099b07168c70898db2bd3a"
+      ],
+      "ss371-q31:answer": [
+        1802304,
+        34560,
+        "c9c76366581021f2b0011eeb9718e71b8bd4db5a87b6abb1410bc17e8b6eecf9"
+      ],
+      "ss371-q32:prompt": [
+        1836864,
+        38592,
+        "4c526cc733ecc9b79845fa1ed56a5bae8df814a6ae0dec8200e0eab536b05962"
+      ],
+      "ss371-q32:answer": [
+        1875456,
+        38208,
+        "d400abd83047bcf2f2cc558d30d67613b3bf3f7411e1a135594f886884b6b4f6"
+      ],
+      "ss371-q33:prompt": [
+        1913664,
+        31488,
+        "a5e595558974173290ca7a3e67bfc8d70d84db45b8538df527d6e06d8e29f3e1"
+      ],
+      "ss371-q33:answer": [
+        1945152,
+        34752,
+        "2592e413789a0942de2a9488a3576d3c6c4c70ec949060497cd8d71fc0041606"
+      ],
+      "ss371-q34:prompt": [
+        1979904,
+        40704,
+        "6e702154ee3e0b2cfa75d5fdc455c3ad1078fb85d462dca08d3bd5c6b61583c5"
+      ],
+      "ss371-q34:answer": [
+        2020608,
+        38592,
+        "b768d659dd49eabde030c928be80db4b0bac1d047687b76c26ae8dcb1ef04c34"
+      ],
+      "ss371-q35:prompt": [
+        2059200,
+        31872,
+        "08e3a3044ca2e0ae905b1aab77134f84a94e19659c25c46c7795b7d38d57edc4"
+      ],
+      "ss371-q35:answer": [
+        2091072,
+        35136,
+        "a7e9bf389d06a9b715589f3c57b3c44821b6bc68c8a73fb1dfabbba9034845f2"
+      ],
+      "ss371-q36:prompt": [
+        2126208,
+        33984,
+        "cb82987a91d1da4e76d3b6810f89400d7379b459534c2aa921b37132b3664593"
+      ],
+      "ss371-q36:answer": [
+        2160192,
+        36288,
+        "e4b3bce8e27b2102cdb479f0a35acc3de048a4352c1824c876a31bfacbcaec43"
+      ],
+      "ss371-q37:prompt": [
+        2196480,
+        29952,
+        "c400639b5bdab1885ffc9f3be14e07aa50b8c0bfcf828bcf696fa5b6ae9ae658"
+      ],
+      "ss371-q37:answer": [
+        2226432,
+        33600,
+        "1706d207f417759b7c1833fd1b159581128d087dcfd39395bb2de1c399ab18e1"
+      ],
+      "ss371-q38:prompt": [
+        2260032,
+        39552,
+        "72db01920793a18a861803181cdafa984fe569c226db02629af3d0e6b05648ef"
+      ],
+      "ss371-q38:answer": [
+        2299584,
+        42624,
+        "99465f76f8417e2afd57a6ef68e5dff9d1f87f971efc97ba0122e53d139fd624"
+      ],
+      "ss371-q39:prompt": [
+        2342208,
+        32448,
+        "4380bb410d0ccd3bb98c4054d2505fd18170f2444ce27732aaa0b0371933002d"
+      ],
+      "ss371-q39:answer": [
+        2374656,
+        36096,
+        "81494f76a122073931bd7911087d721f298c30bec4f38c9ab7bdf731de881a5d"
+      ],
+      "ss371-q40:prompt": [
+        2410752,
+        41472,
+        "4f95cc623d4a8f50dfe5834ca5d2a0400ab9cdc96ccd7d527c1fdfb52c7bcb42"
+      ],
+      "ss371-q40:answer": [
+        2452224,
+        42048,
+        "39a4598bdb5453e563ccd1329a3d2b54072791d251439c71082f55a17e6b7b80"
+      ],
+      "ss371-q41:prompt": [
+        2494272,
+        36096,
+        "cb7ddaf2f797794293291e2002c7f8e265fcf5441f45eeac7a265b9ae1fd4fea"
+      ],
+      "ss371-q41:answer": [
+        2530368,
+        36864,
+        "eb3d65dde805c8d62108a45088e8349434e19513f9a1b8a1948bc473a2a3f1e8"
+      ],
+      "ss371-q42:prompt": [
+        2567232,
+        38592,
+        "5a1d22f51ab6ffeaea66b63786026980ad1b4d832fdcb8717aa188294938c101"
+      ],
+      "ss371-q42:answer": [
+        2605824,
+        40896,
+        "ea0e806d51730619f1ed9a5c60e5d1dd6175092690af56c652979114097b2483"
+      ],
+      "ss371-q43:prompt": [
+        2646720,
+        40512,
+        "f71806cfc52b3cf24f88212d190eee54f3c01db8d3980f9d7c575734c4901368"
+      ],
+      "ss371-q43:answer": [
+        2687232,
+        42432,
+        "27c4c26276860646a235331dd73dcb750ef4cd59963583bfd2c193d7734a32d7"
+      ],
+      "ss371-q44:prompt": [
+        2729664,
+        42048,
+        "483e5df7dcd5f96a57a257c01671b0c02c021009dc6eec46a5ed6dfd5629f4ed"
+      ],
+      "ss371-q44:answer": [
+        2771712,
+        43200,
+        "362209ee9d3da1cbaf85375b0222c559417b58b5d999c8ea180e6ff0b0f10582"
+      ],
+      "ss371-q45:prompt": [
+        2814912,
+        43584,
+        "139b5d2eeedaadb4922882d6f426b03e41c7e3bc2eeaee6ba244d2565b22375a"
+      ],
+      "ss371-q45:answer": [
+        2858496,
+        47040,
+        "66c53bb9c017534e7429da837f15d6a3dd12ad31a9223d203fd1827b8134a208"
+      ],
+      "ss371-q46:prompt": [
+        2905536,
+        40704,
+        "6ecd3239d0b26f3ddf1e616a9fadd0c50443e07dd18e3feb51262163634f2dfb"
+      ],
+      "ss371-q46:answer": [
+        2946240,
+        38208,
+        "869b3cc88a4bdca46ea8e27ca4202e6e6ed9cab674160a8ed2071f9a94eca041"
+      ],
+      "ss371-q47:prompt": [
+        2984448,
+        35904,
+        "3161e9016cc6878271ee5e481810670542e401cee116409a28895978b1e8c6bf"
+      ],
+      "ss371-q47:answer": [
+        3020352,
+        38592,
+        "79321338b89e2657155ea09c8d269eecdb12a01716d9d8bbe33b428d3a2cd568"
+      ],
+      "ss371-q48:prompt": [
+        3058944,
+        41088,
+        "89a1bc18dca62dc40563d4da7f7be2ef91313781bb405229af8644acd5f50327"
+      ],
+      "ss371-q48:answer": [
+        3100032,
+        37248,
+        "14e0421656362f0d5635e54a1edcdb2d25f7d7e5fa17afa80585e1df4763d430"
+      ],
+      "ss371-q49:prompt": [
+        3137280,
+        42624,
+        "d2d53dcfbf59953c3afec15e269900ecc711d085b742b93a6d83d197a93186e5"
+      ],
+      "ss371-q49:answer": [
+        3179904,
+        46272,
+        "e309b58b8bbe36c8b84da70f3e6e18ad901ad3688f57dcf214dcc27fbc688fcb"
+      ],
+      "ss371-q50:prompt": [
+        3226176,
+        42816,
+        "8d5b348970e6bce7ca1cb874813e6fa0048aff37c65f27f824bac9caa4a21d09"
+      ],
+      "ss371-q50:answer": [
+        3268992,
+        46272,
+        "cb614cfc93ac2b875a84a643752a92e8db98e58ed7384324597f758883fdbed0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1758 @@
+{
+  "id": "ss390",
+  "order": 390,
+  "slug": "i-hate-to-say-admit-it-but",
+  "title": "「I hate to say / admit it, but」引出不太願意說的話",
+  "titleZh": "「I hate to say / admit it, but」引出不太願意說的話",
+  "titleEn": "Using “I hate to say it, but” or “I hate to admit it, but” to speak reluctantly",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss390-formula-01",
+      "formula": "I hate to say it, but + clause",
+      "labelEn": "A reluctant comment",
+      "labelZh": "說出不大願意說的看法"
+    },
+    {
+      "id": "ss390-formula-02",
+      "formula": "I hate to admit it, but + clause",
+      "labelEn": "A reluctant admission",
+      "labelZh": "承認不大願意承認的事"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss390-example-01",
+      "en": "I hate to admit it, but she was right.",
+      "zh": "雖然我很不願意承認，但她當時是對的。",
+      "highlight": "I hate to admit it, but"
+    },
+    {
+      "id": "ss390-example-02",
+      "en": "I hate to say it, but this colour does not suit you.",
+      "zh": "雖然我很不想這樣說，但這種顏色不適合你。",
+      "highlight": "I hate to say it, but"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss390-benefit-01",
+      "zh": "朋友問你意見，而真話可能令他失望。先說「I hate to say it, but」可以讓他知道，你明白接下來的話可能不太中聽。",
+      "en": "When a friend asks for advice, an honest answer may disappoint them. “I hate to say it, but” signals that you know your next words may be hard to hear.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss390-benefit-02",
+      "zh": "承認別人比自己看得準時，可以用 admit 交代心裏的掙扎。「She was right.」只說明她的判斷正確，第一個例句還表達了我不太願意接受這點。",
+      "en": "Use “admit” to acknowledge that someone judged a situation better than you did. “She was right” states the fact. The first example also shows how hard it is for me to accept it.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss390-benefit-03",
+      "zh": "你可以在一句內把自己的感受和真正想說的話分開。聽到 but，對方便知道接下來才是你的評語或承認的事，容易掌握重點。",
+      "en": "You can separate your feelings about speaking from the message itself. “But” tells the listener when to expect the actual comment or admission.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss390-benefit-04",
+      "zh": "即使你很不願意說，要說的事也可能還未確定。保留 might、probably 或「I think」等字眼，便可以同時表達不情願和判斷的把握程度。",
+      "en": "You can be reluctant to speak and still be unsure of the facts. Keeping “might”, “probably” or “I think” expresses both your reluctance and your degree of certainty.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss390-rule-01",
+      "zh": "若說話者不大願意說出某句話，用 say。若他終於肯承認某一點，例如自己曾犯錯，便用 admit。承認的也可以是自己的看法或對假設情況的判斷。",
+      "en": "Use “say” for a comment the speaker is reluctant to make. Choose “admit” when the speaker finally acknowledges something, such as a personal mistake. An admission can also concern an opinion or what might have happened.",
+      "examples": [
+        "I hate to say it, but the room looks untidy.",
+        "I hate to admit it, but I made the mess."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss390-rule-02",
+      "zh": "固定部分是「I hate to say it, but」或「I hate to admit it, but」。hate 後面用 to 加原形動詞，保留 it，並在 but 前加逗號。",
+      "en": "Keep the whole opening “I hate to say it, but” or “I hate to admit it, but”. Follow “hate” with “to” and a base verb. Include “it” and put a comma before “but”.",
+      "examples": [
+        "I hate to say it, but we need a different plan."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss390-rule-03",
+      "zh": "這裏的 it 預告後面要說的內容。原句若用 that 引出看法，例如「I am reluctant to admit that」，改寫時把 that 換成「it, but」，再接完整分句。",
+      "en": "“It” points forward to the message. If the source introduces it with “that”, as in “I am reluctant to admit that”, use “it, but” before the full message.",
+      "examples": [
+        "I am reluctant to admit that we were lucky.",
+        "I hate to admit it, but we were lucky."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss390-rule-04",
+      "zh": "若先說了看法，再補充不願意說或承認，改寫時把不情願的語氣移到最前面。保留原有的人物、時態、否定詞和表示可能性的字眼。",
+      "en": "If the original gives the message first and the reluctance afterwards, move the reluctance to the beginning. Keep the people, tenses, negatives and expressions of possibility.",
+      "examples": [
+        "We might lose. I really do not want to say that.",
+        "I hate to say it, but we might lose."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss390-rule-05",
+      "zh": "留意「I hate saying」也可以表示一向討厭說某類話。本課的「I hate to say it, but」是在開口說這番話的當下表達不情願。兩種情況要看上下文分辨。",
+      "en": "“I hate saying” can describe a general dislike of saying certain things. “I hate to say it, but” expresses reluctance as you make a particular remark. Use the context to tell the two apart.",
+      "examples": [
+        "I hate saying goodbye.",
+        "I hate to say it, but it is time to leave."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss390-rule-06",
+      "zh": "要正式通知別人壞消息，常用「I regret to inform you」。若是心裏很難過，可以用「It pains me to」。「I take no pleasure in」只表示做某事並不愉快。本課兩個開頭較適合日常對話。",
+      "en": "“I regret to inform you” introduces a formal notification. “It pains me to” conveys distress. “I take no pleasure in” expresses a lack of enjoyment. The two openings in this lesson suit everyday conversation.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題改寫成一句。若原句用 say 或 saying 表達不願意說某句話，用「I hate to say it, but」。若原句用 admit 或 admitting 表達不願意承認某一點，用「I hate to admit it, but」。",
+      "保留 but 後面的完整意思，包括原來的時態、否定詞、比較和表示把握程度的字眼。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Write one sentence for each item. Use “I hate to say it, but” when the source uses “say” or “saying” for a reluctant comment. Use “I hate to admit it, but” when the source uses “admit” or “admitting” for a reluctant admission.",
+      "Keep the full message after “but”, including tenses, negatives, comparisons and words showing how certain the speaker is.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss390-q01",
+      "number": 1,
+      "prompt": "I am reluctant to say that we are lost.",
+      "promptZh": "我很不願意說我們迷路了。",
+      "starter": "I",
+      "answer": "I hate to say it, but we are lost.",
+      "answerZh": "雖然我很不想這樣說，但我們迷路了。",
+      "highlight": "I hate to say it, but we are lost.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q02",
+      "number": 2,
+      "prompt": "I find it hard to admit that I was wrong.",
+      "promptZh": "我很難承認自己當時錯了。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I was wrong.",
+      "answerZh": "雖然我很不願意承認，但我當時錯了。",
+      "highlight": "I hate to admit it, but I was wrong.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q03",
+      "number": 3,
+      "prompt": "I really do not want to say this, but the soup is cold.",
+      "promptZh": "我真的不想這樣說，但湯已經涼了。",
+      "starter": "I",
+      "answer": "I hate to say it, but the soup is cold.",
+      "answerZh": "雖然我很不想這樣說，但湯已經涼了。",
+      "highlight": "I hate to say it, but the soup is cold.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q04",
+      "number": 4,
+      "prompt": "I am reluctant to say that he is late again.",
+      "promptZh": "我很不願意說他又遲到了。",
+      "starter": "I",
+      "answer": "I hate to say it, but he is late again.",
+      "answerZh": "雖然我很不想這樣說，但他又遲到了。",
+      "highlight": "I hate to say it, but he is late again.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q05",
+      "number": 5,
+      "prompt": "Much as I dislike admitting it, you won.",
+      "promptZh": "儘管我很不願意承認，你還是贏了。",
+      "starter": "I",
+      "answer": "I hate to admit it, but you won.",
+      "answerZh": "雖然我很不願意承認，但你贏了。",
+      "highlight": "I hate to admit it, but you won.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q06",
+      "number": 6,
+      "prompt": "I forgot. I really do not want to admit that.",
+      "promptZh": "我忘記了。我真的很不願意承認這一點。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I forgot.",
+      "answerZh": "雖然我很不願意承認，但我忘記了。",
+      "highlight": "I hate to admit it, but I forgot.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q07",
+      "number": 7,
+      "prompt": "It is hard for me to say this, but the dress is too long.",
+      "promptZh": "我很難開口，但那條連身裙太長了。",
+      "starter": "I",
+      "answer": "I hate to say it, but the dress is too long.",
+      "answerZh": "雖然我很不想這樣說，但那條連身裙太長了。",
+      "highlight": "I hate to say it, but the dress is too long.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q08",
+      "number": 8,
+      "prompt": "I really do not want to say it, but we must cancel the party.",
+      "promptZh": "我真的不想這樣說，但我們必須取消派對。",
+      "starter": "I",
+      "answer": "I hate to say it, but we must cancel the party.",
+      "answerZh": "雖然我很不想這樣說，但我們必須取消派對。",
+      "highlight": "I hate to say it, but we must cancel the party.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q09",
+      "number": 9,
+      "prompt": "I am reluctant to admit that I need help.",
+      "promptZh": "我很不願意承認自己需要幫忙。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I need help.",
+      "answerZh": "雖然我很不願意承認，但我需要幫忙。",
+      "highlight": "I hate to admit it, but I need help.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q10",
+      "number": 10,
+      "prompt": "I find it hard to admit that they sing better.",
+      "promptZh": "我很難承認他們唱得較好。",
+      "starter": "I",
+      "answer": "I hate to admit it, but they sing better.",
+      "answerZh": "雖然我很不願意承認，但他們唱得較好。",
+      "highlight": "I hate to admit it, but they sing better.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q11",
+      "number": 11,
+      "prompt": "Much as I dislike saying it, the plan will not work.",
+      "promptZh": "儘管我不願意這樣說，這個計劃的確行不通。",
+      "starter": "I",
+      "answer": "I hate to say it, but the plan will not work.",
+      "answerZh": "雖然我很不想這樣說，但這個計劃行不通。",
+      "highlight": "I hate to say it, but the plan will not work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q12",
+      "number": 12,
+      "prompt": "You sound just like your father. I really do not want to say that.",
+      "promptZh": "你說話的語氣跟你爸爸一模一樣。我真的很不想這樣說。",
+      "starter": "I",
+      "answer": "I hate to say it, but you sound just like your father.",
+      "answerZh": "雖然我很不想這樣說，但你說話的語氣跟你爸爸一模一樣。",
+      "highlight": "I hate to say it, but you sound just like your father.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss390-q13",
+      "number": 13,
+      "prompt": "I ate the last biscuit, though I am reluctant to admit it.",
+      "promptZh": "最後一塊餅乾是我吃的，雖然我很不願意承認。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I ate the last biscuit.",
+      "answerZh": "雖然我很不願意承認，但最後一塊餅乾是我吃的。",
+      "highlight": "I hate to admit it, but I ate the last biscuit.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q14",
+      "number": 14,
+      "prompt": "I am reluctant to admit that Dad was right about the roof.",
+      "promptZh": "我很不願意承認爸爸對屋頂的看法是對的。",
+      "starter": "I",
+      "answer": "I hate to admit it, but Dad was right about the roof.",
+      "answerZh": "雖然我很不願意承認，但爸爸對屋頂的看法是對的。",
+      "highlight": "I hate to admit it, but Dad was right about the roof.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q15",
+      "number": 15,
+      "prompt": "I would rather not say this, but we may miss the bus.",
+      "promptZh": "我不大想這樣說，但我們可能會趕不上巴士。",
+      "starter": "I",
+      "answer": "I hate to say it, but we may miss the bus.",
+      "answerZh": "雖然我很不想這樣說，但我們可能會趕不上巴士。",
+      "highlight": "I hate to say it, but we may miss the bus.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q16",
+      "number": 16,
+      "prompt": "What am I so reluctant to admit? I failed the test.",
+      "promptZh": "我這麼不願意承認的是甚麼？我這次測驗不及格。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I failed the test.",
+      "answerZh": "雖然我很不願意承認，但我這次測驗不及格。",
+      "highlight": "I hate to admit it, but I failed the test.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q17",
+      "number": 17,
+      "prompt": "Much as I dislike admitting it, my sister runs faster than me.",
+      "promptZh": "儘管我不願意承認，姊姊還是跑得比我快。",
+      "starter": "I",
+      "answer": "I hate to admit it, but my sister runs faster than me.",
+      "answerZh": "雖然我很不願意承認，但姊姊跑得比我快。",
+      "highlight": "I hate to admit it, but my sister runs faster than me.",
+      "acceptedAnswers": [
+        "I hate to admit it, but my sister runs faster than I do."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q18",
+      "number": 18,
+      "prompt": "It is hard for me to say this, but the room smells damp.",
+      "promptZh": "我很難開口，但房間有股霉味。",
+      "starter": "I",
+      "answer": "I hate to say it, but the room smells damp.",
+      "answerZh": "雖然我很不想這樣說，但房間有股霉味。",
+      "highlight": "I hate to say it, but the room smells damp.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q19",
+      "number": 19,
+      "prompt": "I really do not want to admit this, but I pressed the wrong button.",
+      "promptZh": "我真的不想承認，但我按錯了按鈕。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I pressed the wrong button.",
+      "answerZh": "雖然我很不願意承認，但我按錯了按鈕。",
+      "highlight": "I hate to admit it, but I pressed the wrong button.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q20",
+      "number": 20,
+      "prompt": "The tickets are too expensive, though I am reluctant to say so.",
+      "promptZh": "門票太貴了，雖然我不大願意這樣說。",
+      "starter": "I",
+      "answer": "I hate to say it, but the tickets are too expensive.",
+      "answerZh": "雖然我很不想這樣說，但門票太貴了。",
+      "highlight": "I hate to say it, but the tickets are too expensive.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q21",
+      "number": 21,
+      "prompt": "Our team did not deserve to win. It is hard for me to say that.",
+      "promptZh": "我們的球隊不配贏這場比賽。我很難說出這番話。",
+      "starter": "I",
+      "answer": "I hate to say it, but our team did not deserve to win.",
+      "answerZh": "雖然我很不想這樣說，但我們的球隊不配贏這場比賽。",
+      "highlight": "I hate to say it, but our team did not deserve to win.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q22",
+      "number": 22,
+      "prompt": "I find it hard to admit that I have lost the receipt.",
+      "promptZh": "我很難承認自己弄丟了收據。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I have lost the receipt.",
+      "answerZh": "雖然我很不願意承認，但我弄丟了收據。",
+      "highlight": "I hate to admit it, but I have lost the receipt.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q23",
+      "number": 23,
+      "prompt": "I have never cooked rice before, much as I dislike admitting it.",
+      "promptZh": "我以前從未煮過飯，雖然我很不願意承認。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I have never cooked rice before.",
+      "answerZh": "雖然我很不願意承認，但我以前從未煮過飯。",
+      "highlight": "I hate to admit it, but I have never cooked rice before.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q24",
+      "number": 24,
+      "prompt": "I would rather not say this, but I think your idea needs more work.",
+      "promptZh": "我不大想這樣說，但我認為你這個構思還有待完善。",
+      "starter": "I",
+      "answer": "I hate to say it, but I think your idea needs more work.",
+      "answerZh": "雖然我很不想這樣說，但我認為你這個構思還有待完善。",
+      "highlight": "I hate to say it, but I think your idea needs more work.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss390-q25",
+      "number": 25,
+      "prompt": "I am reluctant to say that the match might be cancelled again.",
+      "promptZh": "我很不願意說比賽可能會再次取消。",
+      "starter": "I",
+      "answer": "I hate to say it, but the match might be cancelled again.",
+      "answerZh": "雖然我很不想這樣說，但比賽可能會再次取消。",
+      "highlight": "I hate to say it, but the match might be cancelled again.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q26",
+      "number": 26,
+      "prompt": "He probably forgot your birthday, though I really do not want to say so.",
+      "promptZh": "他很可能忘了你的生日，雖然我真的不想這樣說。",
+      "starter": "I",
+      "answer": "I hate to say it, but he probably forgot your birthday.",
+      "answerZh": "雖然我很不想這樣說，但他很可能忘了你的生日。",
+      "highlight": "I hate to say it, but he probably forgot your birthday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q27",
+      "number": 27,
+      "prompt": "What do I find hard to admit? I was holding the map upside down.",
+      "promptZh": "我很難承認甚麼？我當時把地圖拿反了。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I was holding the map upside down.",
+      "answerZh": "雖然我很不願意承認，但我當時把地圖拿反了。",
+      "highlight": "I hate to admit it, but I was holding the map upside down.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q28",
+      "number": 28,
+      "prompt": "Much as I dislike admitting it, her version of the story is funnier.",
+      "promptZh": "儘管我很不願意承認，她那個版本的故事還是比較好笑。",
+      "starter": "I",
+      "answer": "I hate to admit it, but her version of the story is funnier.",
+      "answerZh": "雖然我很不願意承認，但她那個版本的故事比較好笑。",
+      "highlight": "I hate to admit it, but her version of the story is funnier.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q29",
+      "number": 29,
+      "prompt": "I left the oven on all morning. I am reluctant to admit that.",
+      "promptZh": "我讓焗爐開了整個早上。我很不願意承認這一點。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I left the oven on all morning.",
+      "answerZh": "雖然我很不願意承認，但我讓焗爐開了整個早上。",
+      "highlight": "I hate to admit it, but I left the oven on all morning.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q30",
+      "number": 30,
+      "prompt": "I really do not want to say this, but we cannot finish the job by Friday.",
+      "promptZh": "我真的不想這樣說，但我們無法在星期五或之前完成這項工作。",
+      "starter": "I",
+      "answer": "I hate to say it, but we cannot finish the job by Friday.",
+      "answerZh": "雖然我很不想這樣說，但我們無法在星期五或之前完成這項工作。",
+      "highlight": "I hate to say it, but we cannot finish the job by Friday.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q31",
+      "number": 31,
+      "prompt": "It is difficult for me to say this, but we may have to turn some people away.",
+      "promptZh": "我很難開口，但我們可能要拒絕部分人士入場。",
+      "starter": "I",
+      "answer": "I hate to say it, but we may have to turn some people away.",
+      "answerZh": "雖然我很不想這樣說，但我們可能要拒絕部分人士入場。",
+      "highlight": "I hate to say it, but we may have to turn some people away.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q32",
+      "number": 32,
+      "prompt": "What am I reluctant to say about the film? The ending was easy to guess.",
+      "promptZh": "關於這齣電影，我有哪句話不大願意說出口？結局很容易猜到。",
+      "starter": "I",
+      "answer": "I hate to say it, but the ending of the film was easy to guess.",
+      "answerZh": "雖然我很不想這樣說，但這齣電影的結局很容易猜到。",
+      "highlight": "I hate to say it, but the ending of the film was easy to guess.",
+      "acceptedAnswers": [
+        "I hate to say it, but the film's ending was easy to guess."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q33",
+      "number": 33,
+      "prompt": "I would rather not admit this, but you explained the rule more clearly than I did.",
+      "promptZh": "我不大想承認這一點，但你解釋這條規則比我解釋得更清楚。",
+      "starter": "I",
+      "answer": "I hate to admit it, but you explained the rule more clearly than I did.",
+      "answerZh": "雖然我很不願意承認，但你解釋這條規則比我解釋得更清楚。",
+      "highlight": "I hate to admit it, but you explained the rule more clearly than I did.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q34",
+      "number": 34,
+      "prompt": "I spent twice as much as I had planned, though I am reluctant to admit it.",
+      "promptZh": "我花的錢是原來預算的兩倍，雖然我很不願意承認。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I spent twice as much as I had planned.",
+      "answerZh": "雖然我很不願意承認，但我花的錢是原來預算的兩倍。",
+      "highlight": "I hate to admit it, but I spent twice as much as I had planned.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q35",
+      "number": 35,
+      "prompt": "I am reluctant to say that the sign points in the wrong direction.",
+      "promptZh": "我很不願意說這塊指示牌指錯了方向。",
+      "starter": "I",
+      "answer": "I hate to say it, but the sign points in the wrong direction.",
+      "answerZh": "雖然我很不想這樣說，但指示牌指錯了方向。",
+      "highlight": "I hate to say it, but the sign points in the wrong direction.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q36",
+      "number": 36,
+      "prompt": "The flat looks smaller than it did in the photos, much as I dislike saying it.",
+      "promptZh": "這個單位看起來比相片中小，雖然我很不想這樣說。",
+      "starter": "I",
+      "answer": "I hate to say it, but the flat looks smaller than it did in the photos.",
+      "answerZh": "雖然我很不想這樣說，但這個單位看起來比相片中小。",
+      "highlight": "I hate to say it, but the flat looks smaller than it did in the photos.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q37",
+      "number": 37,
+      "prompt": "Much as I dislike saying it, the new players are not ready for the final.",
+      "promptZh": "儘管我很不想這樣說，新球員確實還未準備好參加決賽。",
+      "starter": "I",
+      "answer": "I hate to say it, but the new players are not ready for the final.",
+      "answerZh": "雖然我很不想這樣說，但新球員還未準備好參加決賽。",
+      "highlight": "I hate to say it, but the new players are not ready for the final.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss390-q38",
+      "number": 38,
+      "prompt": "I find it hard to admit that my son can already play the piano better than I can.",
+      "promptZh": "我很難承認兒子現在彈鋼琴已經彈得比我好。",
+      "starter": "I",
+      "answer": "I hate to admit it, but my son can already play the piano better than I can.",
+      "answerZh": "雖然我很不願意承認，但兒子現在彈鋼琴已經彈得比我好。",
+      "highlight": "I hate to admit it, but my son can already play the piano better than I can.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q39",
+      "number": 39,
+      "prompt": "I was more excited than the children. I really do not want to admit that.",
+      "promptZh": "我當時比孩子們還興奮。我真的不想承認這一點。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I was more excited than the children.",
+      "answerZh": "雖然我很不願意承認，但我當時比孩子們還興奮。",
+      "highlight": "I hate to admit it, but I was more excited than the children.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q40",
+      "number": 40,
+      "prompt": "I really do not want to admit it, but I got off two stops too early.",
+      "promptZh": "我真的不想承認，但我提早了兩個站下車。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I got off two stops too early.",
+      "answerZh": "雖然我很不願意承認，但我提早了兩個站下車。",
+      "highlight": "I hate to admit it, but I got off two stops too early.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q41",
+      "number": 41,
+      "prompt": "What do I find so hard to admit? I copied the answer without checking whether it was right.",
+      "promptZh": "甚麼事令我覺得這麼難以承認？我沒有先核對答案是否正確，便把它抄了下來。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I copied the answer without checking whether it was right.",
+      "answerZh": "雖然我很不願意承認，但我沒核對答案是否正確便抄了下來。",
+      "highlight": "I hate to admit it, but I copied the answer without checking whether it was right.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q42",
+      "number": 42,
+      "prompt": "I would rather not say this, but the plan we agreed on yesterday is already out of date.",
+      "promptZh": "我不大想這樣說，但我們昨天議定的計劃已經過時。",
+      "starter": "I",
+      "answer": "I hate to say it, but the plan we agreed on yesterday is already out of date.",
+      "answerZh": "雖然我很不想這樣說，但我們昨天議定的計劃已經過時。",
+      "highlight": "I hate to say it, but the plan we agreed on yesterday is already out of date.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q43",
+      "number": 43,
+      "prompt": "The repairs may cost more than the car is worth, though I am reluctant to say so.",
+      "promptZh": "維修費可能比車子本身的價值還高，雖然我不大願意這樣說。",
+      "starter": "I",
+      "answer": "I hate to say it, but the repairs may cost more than the car is worth.",
+      "answerZh": "雖然我很不想這樣說，但維修費可能比車子本身的價值還要高。",
+      "highlight": "I hate to say it, but the repairs may cost more than the car is worth.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q44",
+      "number": 44,
+      "prompt": "It is hard for me to say this, but I doubt we can sell enough tickets to cover the cost.",
+      "promptZh": "我很難開口，但我懷疑我們能否賣出足夠的門票來抵銷成本。",
+      "starter": "I",
+      "answer": "I hate to say it, but I doubt we can sell enough tickets to cover the cost.",
+      "answerZh": "雖然我很不想這樣說，但我懷疑我們能否賣出足夠的門票來抵銷成本。",
+      "highlight": "I hate to say it, but I doubt we can sell enough tickets to cover the cost.",
+      "acceptedAnswers": [
+        "I hate to say it, but I doubt that we can sell enough tickets to cover the cost."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q45",
+      "number": 45,
+      "prompt": "Your idea would have saved us a lot of time. It is difficult for me to admit that.",
+      "promptZh": "你的構思本來可以為我們節省很多時間。這一點我很難承認。",
+      "starter": "I",
+      "answer": "I hate to admit it, but your idea would have saved us a lot of time.",
+      "answerZh": "雖然我很不願意承認，但你的構思本來可以為我們節省很多時間。",
+      "highlight": "I hate to admit it, but your idea would have saved us a lot of time.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q46",
+      "number": 46,
+      "prompt": "Much as I dislike admitting it, the old system was easier to use than the new one.",
+      "promptZh": "儘管我不願意承認，舊系統還是比新系統容易使用。",
+      "starter": "I",
+      "answer": "I hate to admit it, but the old system was easier to use than the new one.",
+      "answerZh": "雖然我很不願意承認，但舊系統比新系統容易使用。",
+      "highlight": "I hate to admit it, but the old system was easier to use than the new one.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q47",
+      "number": 47,
+      "prompt": "I would not have managed without my younger brother's help, much as I dislike admitting it.",
+      "promptZh": "雖然我很不願意承認，當時沒有弟弟幫忙的話，我便應付不來。",
+      "starter": "I",
+      "answer": "I hate to admit it, but I would not have managed without my younger brother's help.",
+      "answerZh": "雖然我很不願意承認，但當時要不是有弟弟幫忙，我便應付不來。",
+      "highlight": "I hate to admit it, but I would not have managed without my younger brother's help.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q48",
+      "number": 48,
+      "prompt": "What am I so reluctant to say? The neighbours have every right to complain about the noise.",
+      "promptZh": "我這麼不願意說的是甚麼？鄰居絕對有權投訴噪音。",
+      "starter": "I",
+      "answer": "I hate to say it, but the neighbours have every right to complain about the noise.",
+      "answerZh": "雖然我很不想這樣說，但鄰居絕對有權投訴噪音。",
+      "highlight": "I hate to say it, but the neighbours have every right to complain about the noise.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q49",
+      "number": 49,
+      "prompt": "I really do not want to say this, but the route you suggested will add an hour to our journey.",
+      "promptZh": "我真的不想這樣說，但你建議的路線會令我們的行程多花一小時。",
+      "starter": "I",
+      "answer": "I hate to say it, but the route you suggested will add an hour to our journey.",
+      "answerZh": "雖然我很不想這樣說，但你建議的路線會令我們的行程多花一小時。",
+      "highlight": "I hate to say it, but the route you suggested will add an hour to our journey.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss390-q50",
+      "number": 50,
+      "prompt": "I find it hard to admit that our team played better when I was sitting on the bench.",
+      "promptZh": "我很難承認，我坐在後備席上時我們球隊的表現反而更好。",
+      "starter": "I",
+      "answer": "I hate to admit it, but our team played better when I was sitting on the bench.",
+      "answerZh": "雖然我很不願意承認，但我坐在後備席上時，我們球隊的表現反而更好。",
+      "highlight": "I hate to admit it, but our team played better when I was sitting on the bench.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "I hate to say it, but + clause",
+  "example": "I hate to admit it, but she was right.",
+  "exampleZh": "雖然我很不願意承認，但她當時是對的。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss390.pdf",
+    "briefPage": 45,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "4f353524fa0906f4a0fe8427d9f241a0a90e35f76f84d825b56cded69d3cb627",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss390.95f4f518049447dfcdf02967a59665f4.bin",
+    "bytes": 3381504,
+    "sha256": "95f4f518049447dfcdf02967a59665f4dfe510bfa799e4b8042b972b3383714b",
+    "ranges": {
+      "ss390-example-01": [
+        0,
+        23232,
+        "6a2164fc61134baac83e5fc75633a90a645ee228770008b6298764707f48d14f"
+      ],
+      "ss390-example-02": [
+        23232,
+        28224,
+        "3486f1acd46530f0a22e232f1e6ae69ae62d9e8dd2a9c9fbad31821533c6d691"
+      ],
+      "ss390-q01:prompt": [
+        51456,
+        24384,
+        "efd79fdcd8b484941c9024ed06e22edfd78dca797e05469444903833ae3d50bd"
+      ],
+      "ss390-q01:answer": [
+        75840,
+        21504,
+        "4feac9eb0911dc09b09dc8a611c20655563c1c66818d19b0f4f0708ee1bd2ae0"
+      ],
+      "ss390-q02:prompt": [
+        97344,
+        24384,
+        "3986d66c88522ab6d49d1017942e462b275ca0247f98fc01a21c611a072d4780"
+      ],
+      "ss390-q02:answer": [
+        121728,
+        22656,
+        "cbc961f6d2ec990d436cea3959e68ac585f401a3c4ddcc622fd6da88f7133048"
+      ],
+      "ss390-q03:prompt": [
+        144384,
+        30912,
+        "4c585955faa4d8dcc33bd4716e98beff597d7692df26b76b2e32434edad14c57"
+      ],
+      "ss390-q03:answer": [
+        175296,
+        24192,
+        "3e995dfe59d2733467f1869075c6baa1d7b449012d7d14e893d0ff4be35dbea2"
+      ],
+      "ss390-q04:prompt": [
+        199488,
+        26304,
+        "403c05636e3dfc5f2e9653f6256476605c702eda2f742756a48f3720adae361e"
+      ],
+      "ss390-q04:answer": [
+        225792,
+        23424,
+        "fca83fa1337437f64703d1d38dfc0d4a753f5c3534592cbf3f86c0dafaac35e3"
+      ],
+      "ss390-q05:prompt": [
+        249216,
+        24384,
+        "d94858d951b11429aad18bb0efc29998697f8d828c520e928dcf70155774d527"
+      ],
+      "ss390-q05:answer": [
+        273600,
+        21504,
+        "cb9431a1500ae57965d373681e4eb046ce7e06ced961ae132967221edf4af906"
+      ],
+      "ss390-q06:prompt": [
+        295104,
+        27648,
+        "166737484c81d91bca17f3e3d909d20732b0713a33472899355c291d17174b57"
+      ],
+      "ss390-q06:answer": [
+        322752,
+        22656,
+        "a893b9f2da72f1797b334c1656caa28fc00c98a6ae0f269723a2e34f191bd3a4"
+      ],
+      "ss390-q07:prompt": [
+        345408,
+        30528,
+        "784c6da3d8128abeecb6d3c1a2577f51562977dc557e8bfa12572da4d3562d2c"
+      ],
+      "ss390-q07:answer": [
+        375936,
+        25728,
+        "ee394d7c6a9d14620bfbea9b4d13186b843affa2a5fcd4285a7d5120145a365e"
+      ],
+      "ss390-q08:prompt": [
+        401664,
+        32832,
+        "6a81d63afab31cde787c6edf0b2a55d569cc163ffad542f4d62f660348df0730"
+      ],
+      "ss390-q08:answer": [
+        434496,
+        27456,
+        "313eeef0822f75bc96a3facf094f6601184ecf7259616981004401b95c402682"
+      ],
+      "ss390-q09:prompt": [
+        461952,
+        25536,
+        "b2453401e5f4705d1053962bb4c977c75055eaacdbb26be43829b8cbd0b7871e"
+      ],
+      "ss390-q09:answer": [
+        487488,
+        23040,
+        "000387e80dab9c2bca4b69bd47fbdc77ec7723964ca9af583801353e263cb935"
+      ],
+      "ss390-q10:prompt": [
+        510528,
+        25536,
+        "01ed4a79c1a9b4813f0dc1c385af06430831479b765d955225bf2d4f30a1921c"
+      ],
+      "ss390-q10:answer": [
+        536064,
+        24384,
+        "52752c975ee00f929ca332f4d0c64e3ff764f92dda48b7670b8ea5575eb0478d"
+      ],
+      "ss390-q11:prompt": [
+        560448,
+        29760,
+        "143f33f573569dd4f4bd8e571f46dd606d7adb3887abd20fd72e99016d22b4cf"
+      ],
+      "ss390-q11:answer": [
+        590208,
+        25920,
+        "4385836e5dddf2be52040d71a32f05358aba88ac33afffac564918a027f31bc6"
+      ],
+      "ss390-q12:prompt": [
+        616128,
+        34752,
+        "e4ec2ccfacc9aca6ff5132ff2833ab653fdf976cc3132db4ee7bce2144fbb471"
+      ],
+      "ss390-q12:answer": [
+        650880,
+        28416,
+        "451480d79de0938e30c0353b5aea630ae287c705e39b816e485fe42320a7726e"
+      ],
+      "ss390-q13:prompt": [
+        679296,
+        33600,
+        "12c6f09c5cddaa99c18565d521158be00920b4bf2ffef8dceaccc724229350c2"
+      ],
+      "ss390-q13:answer": [
+        712896,
+        28416,
+        "83aa785ef7455387944a03349507994332289755f9e0dee91d5f891896d59097"
+      ],
+      "ss390-q14:prompt": [
+        741312,
+        31488,
+        "3532ec99d1c721ac83be672b652dd25b77c8079571c98a76268acb8b30a669a2"
+      ],
+      "ss390-q14:answer": [
+        772800,
+        29952,
+        "26cabf601fb25aa9cffbda8d12fd342497d16d3f126dcbedc0c6de1699e74669"
+      ],
+      "ss390-q15:prompt": [
+        802752,
+        27840,
+        "dbf400fe8ef7155f5043a824763d19ceafb7d1e4045e4e03f6436ae1cdd7bd63"
+      ],
+      "ss390-q15:answer": [
+        830592,
+        24000,
+        "3a1706d7229331333a72e52b0e8652eeb7278a2b55bed3a7cd526cb5d6a97e9c"
+      ],
+      "ss390-q16:prompt": [
+        854592,
+        31680,
+        "059ff6411677d039893bd8959d10817f3dcfcde8205e0f78eb75a211bfa6f673"
+      ],
+      "ss390-q16:answer": [
+        886272,
+        25152,
+        "cfa4d1c121afc3e0cccf7a721e5c154cd876653756468a3f6cfc77a96de8cc04"
+      ],
+      "ss390-q17:prompt": [
+        911424,
+        36480,
+        "0aee19bf2f3dd71a6ff3be98c73ff48e0ba22ed84f6f743ea734d758bfe45dbd"
+      ],
+      "ss390-q17:answer": [
+        947904,
+        32448,
+        "ecf91af08d62faf16c2fdde23d14ed404b3757c1a5f57c12ec395119bd5025db"
+      ],
+      "ss390-q18:prompt": [
+        980352,
+        30912,
+        "7f6774bc36499a770585c7451bd064ffd4d3f2eb13f3dede26b52f980ed7f145"
+      ],
+      "ss390-q18:answer": [
+        1011264,
+        25728,
+        "39517d50bc8e478a562f943f3c96116ddba7abfb4bbc3d803b942099fe03b282"
+      ],
+      "ss390-q19:prompt": [
+        1036992,
+        34368,
+        "50d62bcae36620e74c4305a40890efac013e9739a0d2d7475043edd3dfc65fec"
+      ],
+      "ss390-q19:answer": [
+        1071360,
+        27264,
+        "929762da046cd83e462cf726d3d74a77606d84422662034c820c3db79cdc6a07"
+      ],
+      "ss390-q20:prompt": [
+        1098624,
+        36096,
+        "e8488cc9a9df1a63d6539e672085f82761a68e124da95e06b6d9b561244f7473"
+      ],
+      "ss390-q20:answer": [
+        1134720,
+        29760,
+        "accd5e5c10908811a7be5be003a083725e179bf061b70ad473e0f4b88701f203"
+      ],
+      "ss390-q21:prompt": [
+        1164480,
+        34560,
+        "d1401a4a7d937a3157026ce6accc30f29f30562d66d9b87e0cd1432a9dad0d19"
+      ],
+      "ss390-q21:answer": [
+        1199040,
+        29376,
+        "ec0937f4e780857c26a8fe2db967262457e8ece8b45cb0bc084eb58a1464e983"
+      ],
+      "ss390-q22:prompt": [
+        1228416,
+        28416,
+        "08e57e763fb3552e3919ab244ff6d4bdc4611f88e521e1f292a888cedfa7dc80"
+      ],
+      "ss390-q22:answer": [
+        1256832,
+        27840,
+        "6288697e6ac445d17ba1799bca28b5828ade186a4fe4236d578c1e436818458c"
+      ],
+      "ss390-q23:prompt": [
+        1284672,
+        34752,
+        "3a9f3624bb68cc1119dd15acea166cdfca4cd51aef9452d1fcab21d58c61589a"
+      ],
+      "ss390-q23:answer": [
+        1319424,
+        31104,
+        "41e2d3fb88a9c944f33012606443c90fc693fdd1ccad06bfaba968f91c12f41a"
+      ],
+      "ss390-q24:prompt": [
+        1350528,
+        36096,
+        "aea58a70253257cd1449258533c075f0032fd067594a18c319fd340b58d6fb6d"
+      ],
+      "ss390-q24:answer": [
+        1386624,
+        31872,
+        "cbce7a4bc2fdd4fcebddb45ce2f37c98e1aa0a8e11e6a590f827e789ca169e3b"
+      ],
+      "ss390-q25:prompt": [
+        1418496,
+        30720,
+        "74361ed96ec84d6abbc56794f2b40a3ca03ab05de527b8150af56257415857a3"
+      ],
+      "ss390-q25:answer": [
+        1449216,
+        29376,
+        "c775ea280f9935f5ff831966e1322e5377d17db8ad4d06ed3a1af29bf0ea5b20"
+      ],
+      "ss390-q26:prompt": [
+        1478592,
+        36672,
+        "fb624c5114ce10ee7176bcc384dea88e4aa6a4640ac48a0b6a83e84bf94e1a9c"
+      ],
+      "ss390-q26:answer": [
+        1515264,
+        29376,
+        "a889fd0f67de517321335dd44eb252b26c739138a07575b7c686f62fe658f2a1"
+      ],
+      "ss390-q27:prompt": [
+        1544640,
+        36288,
+        "7d80cfae2a1ea94d9c489f15c3a2e736d9ebed4134ff70f7670a88dccfc6e1c2"
+      ],
+      "ss390-q27:answer": [
+        1580928,
+        33600,
+        "c5f0d8939e73d0b1fd26e33fc92bff868e517749d53e6e4446918c7a61e1cd00"
+      ],
+      "ss390-q28:prompt": [
+        1614528,
+        36672,
+        "91468aa1da33d220b9583c09eefb279574eab4ae19efbb2b9a6c89af874e1053"
+      ],
+      "ss390-q28:answer": [
+        1651200,
+        33024,
+        "cb3f6b783323fa7e56fa6514b4d29bcd3e6ae529ce4c761915e04cea0146b023"
+      ],
+      "ss390-q29:prompt": [
+        1684224,
+        35136,
+        "390f4b2e29878edb4b640c50ab0ca16a4fec8582f2eed8d96ba7891e0fee6d61"
+      ],
+      "ss390-q29:answer": [
+        1719360,
+        30912,
+        "93bf7af4845418ce1824b5247a011d6b00d1e2b7470b2dacf3ca4a5691a1d125"
+      ],
+      "ss390-q30:prompt": [
+        1750272,
+        38976,
+        "cb6ddb472dd555fc7daa44cbee94197f0aafeb259ef2f31f87b90d0b37597457"
+      ],
+      "ss390-q30:answer": [
+        1789248,
+        31488,
+        "060f9a9560309e12df7f369a6508653f3cb2321e9513a3b7a947295655a11802"
+      ],
+      "ss390-q31:prompt": [
+        1820736,
+        38976,
+        "884a96a76033779ed2ffbe1cb549da2524d642726bc130358f9192aa0375367e"
+      ],
+      "ss390-q31:answer": [
+        1859712,
+        32640,
+        "34d9b6a4aed09625f16b79b443150df950b29753a0a0e87b06e0a8d946c62044"
+      ],
+      "ss390-q32:prompt": [
+        1892352,
+        38208,
+        "ce9336cd3f1d1b7f2bacccde6ca1ceadcfc47ced48a9b916e264aa7c2bdc0bcd"
+      ],
+      "ss390-q32:answer": [
+        1930560,
+        34176,
+        "084dfc22db48fe518d9ef28f0858697eb05660e6c08c224ed5ba03c9ce524823"
+      ],
+      "ss390-q33:prompt": [
+        1964736,
+        40896,
+        "8b48294bdebecc91a3a71379e3aa4faa8550cf20bbeaaa2a1d906bc910d913c5"
+      ],
+      "ss390-q33:answer": [
+        2005632,
+        37440,
+        "5a6448030167c63487011ce0910274857f5fb58bc30b058be5b83db64debe350"
+      ],
+      "ss390-q34:prompt": [
+        2043072,
+        38592,
+        "786b5420ba91e04ddfc4f48c267aa1d1e33f3c2d013c76655f516af37bd83bd5"
+      ],
+      "ss390-q34:answer": [
+        2081664,
+        34560,
+        "d821136518611bb055fcd4ddd6d7ce1a52b3884e10d05949dece16a39cad99ab"
+      ],
+      "ss390-q35:prompt": [
+        2116224,
+        34368,
+        "ced5d213baafb9b1d7b2abe9615e2a4a25943d73bf38cfe9c368b58041f87a56"
+      ],
+      "ss390-q35:answer": [
+        2150592,
+        33216,
+        "5ad31b9950b7d5ed263269b2041608bcff9c92c1811888a384a4c5fc8a7c569b"
+      ],
+      "ss390-q36:prompt": [
+        2183808,
+        40128,
+        "792f51fb14e8d4dd7c9306ead4408fb3c5fa221bec2c50a00b05ec572d10597d"
+      ],
+      "ss390-q36:answer": [
+        2223936,
+        37632,
+        "257d51b6faca88fd1cb5ae93d401608edabde8291dbd4751f588d87bf2abe482"
+      ],
+      "ss390-q37:prompt": [
+        2261568,
+        36864,
+        "9942692e36943d3ec2cb3784442031a599d95d27bdbdb0e13983907e525d199d"
+      ],
+      "ss390-q37:answer": [
+        2298432,
+        33216,
+        "f725ab8f54c8217be1083df59fde30ae98c0e3a1b335ac92a966adc4ff15d776"
+      ],
+      "ss390-q38:prompt": [
+        2331648,
+        39744,
+        "6ebb044fddbd96ec95da6ea1b9a51b8714b838734a55da3c964e815d1110f269"
+      ],
+      "ss390-q38:answer": [
+        2371392,
+        39552,
+        "63d363c30337ae811e355e8f7d0f5aec1858840c737d73d9513b2a02a6180774"
+      ],
+      "ss390-q39:prompt": [
+        2410944,
+        38400,
+        "76aa86f21a25df36c752e7a43a2e373d5129a54f7b0ae8f9d3dffd15ed4d2dd9"
+      ],
+      "ss390-q39:answer": [
+        2449344,
+        33408,
+        "3ff83757044e61e8b97f1a8aa797110a9dcd0568a8a58270d254a4d1ebe3e3d7"
+      ],
+      "ss390-q40:prompt": [
+        2482752,
+        37440,
+        "521a56975269703c2b4894c4ac6a2dcfded824670b2b1457d12b00d2422c2669"
+      ],
+      "ss390-q40:answer": [
+        2520192,
+        31488,
+        "f0d39d7356d0c0c9ab73d8800b6b806e1679e50528b26b3b59297eb62b8d5bee"
+      ],
+      "ss390-q41:prompt": [
+        2551680,
+        45120,
+        "caacc28b5b7c73206ec4e29f095e53b719de0963080880cc3a84149a1f0f69b9"
+      ],
+      "ss390-q41:answer": [
+        2596800,
+        41472,
+        "108dc5a9daa150511ea4d34e5fe875d2ae8b01a0d3ab376e41987d3ac4463927"
+      ],
+      "ss390-q42:prompt": [
+        2638272,
+        45312,
+        "21df0ddde42b8168af887092c39bafbad395653f94deb018b7db8b36e6f7080f"
+      ],
+      "ss390-q42:answer": [
+        2683584,
+        41664,
+        "bc9d30cee45c9b2ce7ea725cafebe4dc6819cf1f95eb4e0e204970a12e8b2c44"
+      ],
+      "ss390-q43:prompt": [
+        2725248,
+        43200,
+        "a7b03682419be492f366d8293686d907b2094ef639f94d9e81480f987ab16f74"
+      ],
+      "ss390-q43:answer": [
+        2768448,
+        36864,
+        "5d8a03e6b264e07934cf4269e1fc3344e08e565b178dbde7d00dbf5820272a7a"
+      ],
+      "ss390-q44:prompt": [
+        2805312,
+        43584,
+        "66ee39565ef22520bc63999d4e5daa52556dbd4603c93c9f4e8f31dd0aaa6383"
+      ],
+      "ss390-q44:answer": [
+        2848896,
+        38976,
+        "8d6d753599991b0625827e4af767349db53f5ab96c47d1ccdcce76c7b8fa7cbd"
+      ],
+      "ss390-q45:prompt": [
+        2887872,
+        42048,
+        "9e8361dce34ee3a4602aa2782d7b3030566e9afff22f407610ff6634456869c0"
+      ],
+      "ss390-q45:answer": [
+        2929920,
+        36864,
+        "a05141ddbbeb7b70919694d36d8ad68bb25235af5aedd76a834528c806c6444b"
+      ],
+      "ss390-q46:prompt": [
+        2966784,
+        42432,
+        "1cee4b3f0005b65004010f35494fca7b94ad3d0bfd7387d4a519c201712b67f5"
+      ],
+      "ss390-q46:answer": [
+        3009216,
+        40512,
+        "4b27730b9c566473a709c56c113a25ea18e33126ca6cf0176fb7aac733fc5955"
+      ],
+      "ss390-q47:prompt": [
+        3049728,
+        45120,
+        "37de4cef46e543dd7ff3cede5c00cc6092d4c63f0484b708a6c765ab451b6467"
+      ],
+      "ss390-q47:answer": [
+        3094848,
+        40512,
+        "fc5740cbd2453d5a62a92a1d72012f962f8a1823aa9cafee392f090587c2d4c9"
+      ],
+      "ss390-q48:prompt": [
+        3135360,
+        46080,
+        "10c6f201cc7e3cf32b1e732fa04a80abef06984abda1348d33f042934a8a277f"
+      ],
+      "ss390-q48:answer": [
+        3181440,
+        39552,
+        "4bce60579c1f9c33c89d79edb1268f5a49ea8b99a2dda55de733147241803c50"
+      ],
+      "ss390-q49:prompt": [
+        3220992,
+        45504,
+        "546612f02954a3669b6c53f173781c2fb90ec9ae3fff0dfa6597db6fce8daa6f"
+      ],
+      "ss390-q49:answer": [
+        3266496,
+        38784,
+        "dc9bbb226ec12ea8bd2916f5a747f47143a46a393fbf1c0e7a2cb9eccdfc0256"
+      ],
+      "ss390-q50:prompt": [
+        3305280,
+        38400,
+        "605f87b396c834437cfa5d0cf26eaba93f4e3c1c2fc1cf27c69e4d6ec06d2c02"
+      ],
+      "ss390-q50:answer": [
+        3343680,
+        37824,
+        "110c3fe50defe20c61c6d026d0046836912db7b5b184ad96df146dd799687387"
+      ]
+    }
+  }
+}

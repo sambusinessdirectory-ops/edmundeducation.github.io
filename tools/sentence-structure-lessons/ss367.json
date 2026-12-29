@@ -1,0 +1,1782 @@
+{
+  "id": "ss367",
+  "order": 367,
+  "slug": "cannot-help-ing-reactions",
+  "title": "「cannot help + V-ing」表示忍不住做某事",
+  "titleZh": "「cannot help + V-ing」表示忍不住做某事",
+  "titleEn": "Using “cannot help + V-ing” for an involuntary reaction",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss367-formula-01",
+      "formula": "Subject + cannot help + V-ing",
+      "labelEn": "Present or usual reaction",
+      "labelZh": "現在或慣常的反應"
+    },
+    {
+      "id": "ss367-formula-02",
+      "formula": "Subject + could not help + V-ing",
+      "labelEn": "Past reaction",
+      "labelZh": "當時的反應"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss367-example-01",
+      "en": "I cannot help wondering whether we missed something.",
+      "zh": "我不禁想，我們是否遺漏了甚麼。",
+      "highlight": "cannot help wondering"
+    },
+    {
+      "id": "ss367-example-02",
+      "en": "When the baby sneezed, we could not help laughing.",
+      "zh": "嬰兒打了個噴嚏，我們都忍不住笑了。",
+      "highlight": "could not help laughing"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss367-benefit-01",
+      "zh": "描寫人物時，可以讓讀者知道一個表情是自然流露的。「She smiled.」只寫出她笑了。「She could not help smiling.」讓人知道她當時忍不住露出笑容。",
+      "en": "When describing a character, you can show that a reaction came naturally. “She smiled” reports a smile. “She could not help smiling” shows that she could not hold it back.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss367-benefit-02",
+      "zh": "有些疑問會不由自主地浮上心頭。用「I cannot help wondering」帶出心裏的疑問，可以讓聽眾知道你也在思考這個問題，毋須直接要求對方回答。",
+      "en": "Some questions come to mind of their own accord. With “I cannot help wondering”, you can share what you are wondering about without directly asking the listener for an answer.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss367-benefit-03",
+      "zh": "想表達努力控制情緒卻不成功，可以把本來的打算和實際反應連起來。例如「I tried to look serious, but I could not help laughing.」一句便寫出兩者的反差。",
+      "en": "You can contrast an effort to control a feeling with the reaction that followed. “I tried to look serious, but I could not help laughing” shows both in a single sentence.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss367-benefit-04",
+      "zh": "寫一種經常出現的反應時，配合「whenever」便能交代觸發反應的情況。例如每次聽見某首歌都會跟着哼，讀者便知道這件事經常發生。",
+      "en": "With “whenever”, you can identify what brings on a regular reaction. For example, you might explain that hearing a certain song always makes you hum along.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss367-rule-01",
+      "zh": "這裏的 help 有「避免、控制」的意思。「cannot help」後面直接接動詞的 -ing 形式。雖然句中有否定詞，所說的反應其實有發生。",
+      "en": "Here “help” has the sense of avoiding or controlling something. Put an -ing form directly after “cannot help”. The negative tells us the person cannot stop the reaction. The reaction itself happens.",
+      "examples": [
+        "I cannot help yawning when the room is too warm."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss367-rule-02",
+      "zh": "現在或慣常的反應用「cannot help」，談過去某次的反應用「could not help」。無論主語是單數還是複數，help 都用原形。本課答案用完整寫法。",
+      "en": "Use “cannot help” for a present or regular reaction and “could not help” for a past one. Keep “help” in the base form with every subject. Write the full forms in this exercise.",
+      "examples": [
+        "He cannot help yawning.",
+        "They could not help yawning."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss367-rule-03",
+      "zh": "原句用「cannot stop myself from」或「could not resist」時，找出當事人忍不住做的事。若原句用了反身代名詞和 from，改寫時一併省去。",
+      "en": "With “cannot stop myself from” or “could not resist”, find the action the person cannot hold back. Drop the reflexive pronoun and “from” when you switch to the new pattern.",
+      "examples": [
+        "I cannot stop myself from tapping my foot.",
+        "I cannot help tapping my foot."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss367-rule-04",
+      "zh": "原句有時用名詞描述反應，例如「hold back his laughter」中的 laughter。改寫時要找出相應的動詞 laugh，然後寫成 laughing。原句若有「despite herself」或 involuntarily，改寫後毋須再保留。",
+      "en": "Some reactions are expressed as nouns. For example, take “laughter” in “hold back his laughter”, find the verb “laugh” and use “laughing”. The new pattern also covers expressions like “despite herself” and “involuntarily”.",
+      "examples": [
+        "He could not hold back his laughter.",
+        "He could not help laughing."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss367-rule-05",
+      "zh": "原句若用「cannot help but」或「could not help but」，but 後面是原形動詞。本課省去 but，改用 -ing 形式。留意 write 變成 writing，clap 變成 clapping。",
+      "en": "After “cannot help but” or “could not help but”, the verb is in the base form. For this exercise, leave out “but” and use the -ing form. Notice how “write” becomes “writing” and “clap” becomes “clapping”.",
+      "examples": [
+        "We could not help but clap.",
+        "We could not help clapping."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss367-rule-06",
+      "zh": "主語就是出現反應的人。聽見笑話的人和說笑話的人可以不同，改寫時要看清楚誰忍不住笑。若有兩個反應，兩個動詞都用 -ing 形式。",
+      "en": "The subject is the person who reacts. The person telling a joke and the person who laughs may be different. Keep the right subject. If there are two reactions, use an -ing form for each.",
+      "examples": [
+        "When Jack told the joke, Sally could not help laughing.",
+        "I could not help smiling and waving back."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss367-rule-07",
+      "zh": "若忍不住想到一個問題，wondering 後面可以接 whether、why 或 how 等字。接着用陳述句語序，主語放在動詞之前。保留問題本身的時間。",
+      "en": "When a question comes to mind, follow “wondering” with a word such as “whether”, “why” or “how”. Use statement order with the subject before the verb. Keep the time of the question itself.",
+      "examples": [
+        "I cannot help wondering why the train stopped."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss367-rule-08",
+      "zh": "比較三種反應。「I cannot help laughing.」表示我忍不住笑。「I cannot bring myself to laugh.」表示我怎樣也笑不出來。「I would not dream of laughing at him.」則表示我絕不會考慮取笑他。",
+      "en": "Compare three reactions. “I cannot help laughing” means I laugh despite myself. “I cannot bring myself to laugh” means something inside me stops me laughing. “I would not dream of laughing at him” means I would never consider making fun of him.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「cannot help + V-ing」或「could not help + V-ing」把每題改寫成一句，指出誰忍不住做了甚麼。答案請用完整寫法。改寫「cannot help but」或「could not help but」時省去 but，表示轉折的 but 則要保留。",
+      "保留觸發反應的事情、時間和其他重要資料。若原句有轉折，請保留這層意思。若第一句點出原因，第二句交代反應，可用 and 連接。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item in one sentence with “cannot help + V-ing” or “could not help + V-ing”. Show who reacts and how. Use full forms. Drop “but” from “cannot help but” or “could not help but”. Keep “but” when it marks a contrast.",
+      "Keep the trigger, time and other important details. Preserve any contrast in the source. Use “and” to link a first sentence about the cause to a second one about the reaction.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss367-q01",
+      "number": 1,
+      "prompt": "I cannot stop myself from smiling.",
+      "promptZh": "我控制不了自己，忍不住微笑。",
+      "starter": "I",
+      "answer": "I cannot help smiling.",
+      "answerZh": "我忍不住微笑。",
+      "highlight": "cannot help smiling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q02",
+      "number": 2,
+      "prompt": "She cannot resist singing along.",
+      "promptZh": "她忍不住要跟着唱。",
+      "starter": "She",
+      "answer": "She cannot help singing along.",
+      "answerZh": "她忍不住跟着唱。",
+      "highlight": "cannot help singing along",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q03",
+      "number": 3,
+      "prompt": "We cannot help but laugh at the dog.",
+      "promptZh": "我們看見那隻狗便忍不住笑。",
+      "starter": "We",
+      "answer": "We cannot help laughing at the dog.",
+      "answerZh": "我們看見那隻狗便忍不住笑。",
+      "highlight": "cannot help laughing at the dog",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q04",
+      "number": 4,
+      "prompt": "Tom cannot hold back his yawns in class.",
+      "promptZh": "湯姆上課時抑制不住呵欠。",
+      "starter": "Tom",
+      "answer": "Tom cannot help yawning in class.",
+      "answerZh": "湯姆上課時忍不住打呵欠。",
+      "highlight": "cannot help yawning",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q05",
+      "number": 5,
+      "prompt": "You cannot stop yourself from cheering for your team.",
+      "promptZh": "你控制不了自己，忍不住為自己的球隊打氣。",
+      "starter": "You",
+      "answer": "You cannot help cheering for your team.",
+      "answerZh": "你忍不住為自己的球隊打氣。",
+      "highlight": "cannot help cheering",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q06",
+      "number": 6,
+      "prompt": "I cannot resist tasting the sauce.",
+      "promptZh": "我忍不住要嚐一嚐醬汁。",
+      "starter": "I",
+      "answer": "I cannot help tasting the sauce.",
+      "answerZh": "我忍不住嚐一嚐醬汁。",
+      "highlight": "cannot help tasting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q07",
+      "number": 7,
+      "prompt": "He grinned despite himself.",
+      "promptZh": "他不由自主地咧嘴笑了。",
+      "starter": "He",
+      "answer": "He could not help grinning.",
+      "answerZh": "他忍不住咧嘴笑了。",
+      "highlight": "could not help grinning",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q08",
+      "number": 8,
+      "prompt": "They could not help but clap.",
+      "promptZh": "他們忍不住拍起手來。",
+      "starter": "They",
+      "answer": "They could not help clapping.",
+      "answerZh": "他們忍不住拍起手來。",
+      "highlight": "could not help clapping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q09",
+      "number": 9,
+      "prompt": "Amy could not stop herself from crying.",
+      "promptZh": "艾米控制不住自己，哭了起來。",
+      "starter": "Amy",
+      "answer": "Amy could not help crying.",
+      "answerZh": "艾米忍不住哭了。",
+      "highlight": "could not help crying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q10",
+      "number": 10,
+      "prompt": "I could not resist trying on the hat.",
+      "promptZh": "我按捺不住，試戴了那頂帽子。",
+      "starter": "I",
+      "answer": "I could not help trying on the hat.",
+      "answerZh": "我忍不住試戴了那頂帽子。",
+      "highlight": "could not help trying on",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q11",
+      "number": 11,
+      "prompt": "Whenever I hear this tune, I cannot stop myself from humming along.",
+      "promptZh": "每次聽到這段旋律，我都會不由自主地跟着哼。",
+      "starter": "Whenever",
+      "answer": "Whenever I hear this tune, I cannot help humming along.",
+      "answerZh": "我每次聽到這段旋律，都忍不住跟着哼。",
+      "highlight": "cannot help humming",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q12",
+      "number": 12,
+      "prompt": "The boys giggled at the nickname despite themselves.",
+      "promptZh": "男孩們聽到這個綽號，不由自主地笑了起來。",
+      "starter": "The",
+      "answer": "The boys could not help giggling at the nickname.",
+      "answerZh": "男孩們聽到這個綽號，忍不住笑了起來。",
+      "highlight": "could not help giggling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q13",
+      "number": 13,
+      "prompt": "Dad could not hold back his laughter when he saw my haircut.",
+      "promptZh": "爸爸看見我的新髮型，實在忍不住笑。",
+      "starter": "Dad",
+      "answer": "Dad could not help laughing when he saw my haircut.",
+      "answerZh": "爸爸看見我的新髮型，忍不住笑了。",
+      "highlight": "could not help laughing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss367-q14",
+      "number": 14,
+      "prompt": "We cannot help but notice the smell of the flowers.",
+      "promptZh": "我們不禁留意到花的香氣。",
+      "starter": "We",
+      "answer": "We cannot help noticing the smell of the flowers.",
+      "answerZh": "我們不禁留意到花的香氣。",
+      "highlight": "cannot help noticing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q15",
+      "number": 15,
+      "prompt": "What can the children not resist doing? Stroking the kitten.",
+      "promptZh": "孩子們忍不住做甚麼？輕撫小貓。",
+      "starter": "The",
+      "answer": "The children cannot help stroking the kitten.",
+      "answerZh": "孩子們忍不住輕撫小貓。",
+      "highlight": "cannot help stroking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q16",
+      "number": 16,
+      "prompt": "I could not stop myself from checking my phone again.",
+      "promptZh": "我控制不住自己，又查看了一次手機。",
+      "starter": "I",
+      "answer": "I could not help checking my phone again.",
+      "answerZh": "我忍不住又查看了一次手機。",
+      "highlight": "could not help checking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q17",
+      "number": 17,
+      "prompt": "She jumps despite herself whenever the door slams.",
+      "promptZh": "每逢門砰一聲關上，她都會不由自主地嚇一跳。",
+      "starter": "She",
+      "answer": "She cannot help jumping whenever the door slams.",
+      "answerZh": "每逢門砰一聲關上，她都會不由自主地嚇一跳。",
+      "highlight": "cannot help jumping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q18",
+      "number": 18,
+      "prompt": "Leo cannot resist reading the last page first.",
+      "promptZh": "里奧總是忍不住要先讀最後一頁。",
+      "starter": "Leo",
+      "answer": "Leo cannot help reading the last page first.",
+      "answerZh": "里奧總是忍不住先讀最後一頁。",
+      "highlight": "cannot help reading",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q19",
+      "number": 19,
+      "prompt": "I held my breath involuntarily during the penalty.",
+      "promptZh": "十二碼開出時，我不由自主地屏住了呼吸。",
+      "starter": "I",
+      "answer": "I could not help holding my breath during the penalty.",
+      "answerZh": "十二碼開出時，我不由自主地屏住了呼吸。",
+      "highlight": "could not help holding",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q20",
+      "number": 20,
+      "prompt": "The twins could not help but look at each other.",
+      "promptZh": "這對雙胞胎不禁互相看了一眼。",
+      "starter": "The",
+      "answer": "The twins could not help looking at each other.",
+      "answerZh": "這對雙胞胎不禁互相看了一眼。",
+      "highlight": "could not help looking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q21",
+      "number": 21,
+      "prompt": "We tried to stay quiet, but we could not hold back our laughter at the final line.",
+      "promptZh": "我們試着保持安靜，但聽到最後一句對白便再也忍不住笑。",
+      "starter": "We",
+      "answer": "We tried to stay quiet, but we could not help laughing at the final line.",
+      "answerZh": "我們嘗試保持安靜，但聽到最後一句對白時還是忍不住笑了。",
+      "highlight": "could not help laughing at the final line",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q22",
+      "number": 22,
+      "prompt": "She cannot stop herself from worrying about her son when he travels alone.",
+      "promptZh": "兒子獨自外遊時，她總是控制不住自己，擔心起他來。",
+      "starter": "She",
+      "answer": "She cannot help worrying about her son when he travels alone.",
+      "answerZh": "兒子獨自外遊時，她總是忍不住擔心他。",
+      "highlight": "cannot help worrying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q23",
+      "number": 23,
+      "prompt": "I could not help but wonder why the bus was empty.",
+      "promptZh": "我不禁想，巴士上為甚麼一個乘客也沒有。",
+      "starter": "I",
+      "answer": "I could not help wondering why the bus was empty.",
+      "answerZh": "我不禁想，巴士上為甚麼一個乘客也沒有。",
+      "highlight": "could not help wondering why",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q24",
+      "number": 24,
+      "prompt": "The goalkeeper smiled despite himself when the crowd sang his name.",
+      "promptZh": "觀眾唱着守門員的名字時，他不由自主地笑了。",
+      "starter": "The",
+      "answer": "The goalkeeper could not help smiling when the crowd sang his name.",
+      "answerZh": "觀眾唱着守門員的名字時，他忍不住笑了。",
+      "highlight": "could not help smiling when the crowd sang his name",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q25",
+      "number": 25,
+      "prompt": "The baby waved at me. I could not resist waving back.",
+      "promptZh": "嬰兒向我揮手。我忍不住要揮手回應。",
+      "starter": "The",
+      "answer": "The baby waved at me, and I could not help waving back.",
+      "answerZh": "嬰兒向我揮手，我也忍不住揮手回應。",
+      "highlight": "could not help waving back",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q26",
+      "number": 26,
+      "prompt": "The audience could not hold back a gasp when the lights came on.",
+      "promptZh": "燈亮起來時，觀眾都不由自主地倒抽一口氣。",
+      "starter": "The",
+      "answer": "The audience could not help gasping when the lights came on.",
+      "answerZh": "燈亮起來時，觀眾都忍不住倒抽一口氣。",
+      "highlight": "could not help gasping",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss367-q27",
+      "number": 27,
+      "prompt": "Whenever the lift stops, you glance at the clock despite yourself.",
+      "promptZh": "每次升降機停下來，你都會不由自主地瞄一眼時鐘。",
+      "starter": "Whenever",
+      "answer": "Whenever the lift stops, you cannot help glancing at the clock.",
+      "answerZh": "每次升降機停下來，你都忍不住瞄一眼時鐘。",
+      "highlight": "cannot help glancing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q28",
+      "number": 28,
+      "prompt": "What could the girls not resist doing? Comparing the prices in the two shops.",
+      "promptZh": "女孩們忍不住做了甚麼？比較兩間店的價錢。",
+      "starter": "The",
+      "answer": "The girls could not help comparing the prices in the two shops.",
+      "answerZh": "女孩們忍不住比較兩間店的價錢。",
+      "highlight": "could not help comparing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q29",
+      "number": 29,
+      "prompt": "Daniel could not resist reaching for another slice of cake.",
+      "promptZh": "丹尼爾按捺不住，伸手再拿一片蛋糕。",
+      "starter": "Daniel",
+      "answer": "Daniel could not help reaching for another slice of cake.",
+      "answerZh": "丹尼爾忍不住伸手再拿一片蛋糕。",
+      "highlight": "could not help reaching",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q30",
+      "number": 30,
+      "prompt": "I know it sounds silly, but I cannot stop myself from feeling jealous.",
+      "promptZh": "我知道這聽起來很傻，但還是抑制不住妒忌之情。",
+      "starter": "I",
+      "answer": "I know it sounds silly, but I cannot help feeling jealous.",
+      "answerZh": "我知道這聽起來很傻，但還是忍不住感到妒忌。",
+      "highlight": "cannot help feeling jealous",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q31",
+      "number": 31,
+      "prompt": "When her name was announced, Kelly could not stop herself from bursting into tears.",
+      "promptZh": "宣布嘉莉的名字時，她控制不住自己，哭了起來。",
+      "starter": "When",
+      "answer": "When her name was announced, Kelly could not help bursting into tears.",
+      "answerZh": "宣布嘉莉的名字時，她忍不住哭了起來。",
+      "highlight": "could not help bursting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q32",
+      "number": 32,
+      "prompt": "We shivered involuntarily as the wind blew through the open door.",
+      "promptZh": "風從打開的門吹進來，我們不由自主地發抖。",
+      "starter": "We",
+      "answer": "We could not help shivering as the wind blew through the open door.",
+      "answerZh": "風從打開的門吹進來，我們不由自主地發抖。",
+      "highlight": "could not help shivering",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q33",
+      "number": 33,
+      "prompt": "The violinist played our song. I could not help but think of our wedding.",
+      "promptZh": "小提琴手奏起那首屬於我們的歌。我不禁想起我們的婚禮。",
+      "starter": "The",
+      "answer": "The violinist played our song, and I could not help thinking of our wedding.",
+      "answerZh": "小提琴手奏起那首屬於我們的歌，我不禁想起我們的婚禮。",
+      "highlight": "could not help thinking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q34",
+      "number": 34,
+      "prompt": "Paul says he cannot stop himself from checking the figures twice before each meeting.",
+      "promptZh": "保羅說，每次開會前，他都會不由自主地把數字核對兩遍。",
+      "starter": "Paul",
+      "answer": "Paul says he cannot help checking the figures twice before each meeting.",
+      "answerZh": "保羅說，他每次開會前都忍不住要把數字核對兩遍。",
+      "highlight": "cannot help checking the figures",
+      "acceptedAnswers": [
+        "Paul says that he cannot help checking the figures twice before each meeting."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q35",
+      "number": 35,
+      "prompt": "We cannot help but notice how much the neighbourhood has changed.",
+      "promptZh": "我們不禁留意到這一帶的變化有多大。",
+      "starter": "We",
+      "answer": "We cannot help noticing how much the neighbourhood has changed.",
+      "answerZh": "我們不禁留意到這一帶的變化有多大。",
+      "highlight": "cannot help noticing how",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q36",
+      "number": 36,
+      "prompt": "Although the teacher tried to look cross, she smiled at the drawing despite herself.",
+      "promptZh": "老師雖然試着裝出一副生氣的樣子，但看見那幅畫便不由自主地笑了。",
+      "starter": "Although",
+      "answer": "Although the teacher tried to look cross, she could not help smiling at the drawing.",
+      "answerZh": "雖然老師試着裝出一副生氣的樣子，但看到那幅畫還是忍不住笑了。",
+      "highlight": "could not help smiling at the drawing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q37",
+      "number": 37,
+      "prompt": "The fans could not resist jumping up and cheering when the ball went in.",
+      "promptZh": "球一入網，球迷便按捺不住，跳起來歡呼。",
+      "starter": "The",
+      "answer": "The fans could not help jumping up and cheering when the ball went in.",
+      "answerZh": "球一入網，球迷便忍不住跳起來歡呼。",
+      "highlight": "could not help jumping up and cheering",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q38",
+      "number": 38,
+      "prompt": "What could Rachel not stop herself from wondering? How the story would end.",
+      "promptZh": "麗素忍不住想知道甚麼？故事會怎樣結束。",
+      "starter": "Rachel",
+      "answer": "Rachel could not help wondering how the story would end.",
+      "answerZh": "麗素不禁想，故事會怎樣結束。",
+      "highlight": "could not help wondering how",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q39",
+      "number": 39,
+      "prompt": "Whenever I smell fresh bread, I cannot help but think of that little bakery in Paris.",
+      "promptZh": "每次聞到新鮮麵包的香味，我都不禁想起巴黎那間小麵包店。",
+      "starter": "Whenever",
+      "answer": "Whenever I smell fresh bread, I cannot help thinking of that little bakery in Paris.",
+      "answerZh": "每次聞到新鮮麵包的香味，我都不禁想起巴黎那間小麵包店。",
+      "highlight": "cannot help thinking of that little bakery",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss367-q40",
+      "number": 40,
+      "prompt": "When the result was shown on the screen, the players could not resist hugging each other.",
+      "promptZh": "賽果在屏幕上顯示出來時，球員按捺不住，互相擁抱。",
+      "starter": "When",
+      "answer": "When the result was shown on the screen, the players could not help hugging each other.",
+      "answerZh": "賽果在屏幕上顯示出來時，球員忍不住互相擁抱。",
+      "highlight": "could not help hugging",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss367-q41",
+      "number": 41,
+      "prompt": "My daughter put on my old school uniform. I could not hold back my laughter at the long sleeves.",
+      "promptZh": "女兒穿上我的舊校服。見兩邊的衣袖那麼長，我忍不住笑了。",
+      "starter": "My",
+      "answer": "My daughter put on my old school uniform, and I could not help laughing at the long sleeves.",
+      "answerZh": "女兒穿上我的舊校服，我見兩邊的衣袖那麼長，忍不住笑了。",
+      "highlight": "could not help laughing at the long sleeves",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss367-q42",
+      "number": 42,
+      "prompt": "We had seen the trick before, but we gasped despite ourselves when the coin disappeared.",
+      "promptZh": "我們以前看過這個戲法，但硬幣消失時仍不由自主地倒抽一口氣。",
+      "starter": "We",
+      "answer": "We had seen the trick before, but we could not help gasping when the coin disappeared.",
+      "answerZh": "我們以前看過這個戲法，但硬幣消失時還是忍不住倒抽一口氣。",
+      "highlight": "could not help gasping when the coin disappeared",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss367-q43",
+      "number": 43,
+      "prompt": "The owner admitted that she could not resist reading every review of her new café.",
+      "promptZh": "店主承認，她按捺不住，把所有關於她新開的咖啡店的評論都讀了。",
+      "starter": "The",
+      "answer": "The owner admitted that she could not help reading every review of her new café.",
+      "answerZh": "店主承認，她忍不住把所有關於她新開的咖啡店的評論都讀了。",
+      "highlight": "could not help reading every review",
+      "acceptedAnswers": [
+        "The owner admitted she could not help reading every review of her new café."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss367-q44",
+      "number": 44,
+      "prompt": "I cannot help but wonder whether the people who live above the shop can hear the music.",
+      "promptZh": "我不禁想，住在店舖樓上的人是否聽得見音樂。",
+      "starter": "I",
+      "answer": "I cannot help wondering whether the people who live above the shop can hear the music.",
+      "answerZh": "我不禁想，住在店舖樓上的人是否聽得見音樂。",
+      "highlight": "cannot help wondering whether",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss367-q45",
+      "number": 45,
+      "prompt": "When the old class photo was passed round, the children could not stop themselves from pointing at their funny haircuts.",
+      "promptZh": "傳閱舊班相時，孩子們都不由自主地指着相中自己滑稽的髮型。",
+      "starter": "When",
+      "answer": "When the old class photo was passed round, the children could not help pointing at their funny haircuts.",
+      "answerZh": "傳閱舊班相時，孩子們忍不住指着相中自己滑稽的髮型。",
+      "highlight": "could not help pointing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss367-q46",
+      "number": 46,
+      "prompt": "How did the passengers react when the driver announced another delay? They sighed despite themselves.",
+      "promptZh": "司機宣布又要延誤時，乘客有甚麼反應？他們不由自主地歎了一口氣。",
+      "starter": "The",
+      "answer": "The passengers could not help sighing when the driver announced another delay.",
+      "answerZh": "司機宣布又要延誤時，乘客都忍不住歎氣。",
+      "highlight": "could not help sighing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss367-q47",
+      "number": 47,
+      "prompt": "I could not stop myself from laughing and crying at the same time during the last scene of the film.",
+      "promptZh": "看到電影的最後一幕，我控制不了自己，又笑又哭。",
+      "starter": "I",
+      "answer": "I could not help laughing and crying at the same time during the last scene of the film.",
+      "answerZh": "看到電影的最後一幕，我忍不住又笑又哭。",
+      "highlight": "could not help laughing and crying",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss367-q48",
+      "number": 48,
+      "prompt": "Although the flat was far too expensive, the two friends could not resist imagining themselves living there.",
+      "promptZh": "雖然那個單位實在太貴，兩個朋友還是按捺不住，想像起自己住在那裏的情景。",
+      "starter": "Although",
+      "answer": "Although the flat was far too expensive, the two friends could not help imagining themselves living there.",
+      "answerZh": "雖然那個單位實在太貴，但兩個朋友還是忍不住想像自己住在那裏的情景。",
+      "highlight": "could not help imagining",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss367-q49",
+      "number": 49,
+      "prompt": "The singer says that before each performance she cannot stop herself from looking for her parents in the crowd.",
+      "promptZh": "歌手說，每次演出前，她總會不由自主地在人群中找尋父母。",
+      "starter": "The",
+      "answer": "The singer says she cannot help looking for her parents in the crowd before each performance.",
+      "answerZh": "歌手說，每次演出前，她都忍不住在人群中找尋父母。",
+      "highlight": "cannot help looking for her parents",
+      "acceptedAnswers": [
+        "The singer says that before each performance she cannot help looking for her parents in the crowd.",
+        "The singer says that she cannot help looking for her parents in the crowd before each performance."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss367-q50",
+      "number": 50,
+      "prompt": "The guide showed us a painting of our street. We could not resist comparing it with the view outside.",
+      "promptZh": "導賞員讓我們看一幅描繪我們那條街道的畫。我們按捺不住，把畫中的景物跟外面的景色比較。",
+      "starter": "The",
+      "answer": "The guide showed us a painting of our street, and we could not help comparing it with the view outside.",
+      "answerZh": "導賞員讓我們看一幅描繪我們那條街道的畫，我們忍不住把畫中的景物跟外面的景色比較。",
+      "highlight": "could not help comparing it with the view outside",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    }
+  ],
+  "formula": "Subject + cannot help + V-ing",
+  "example": "I cannot help wondering whether we missed something.",
+  "exampleZh": "我不禁想，我們是否遺漏了甚麼。",
+  "source": {
+    "pageCount": 16,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "answerPages": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "file": "ss367.pdf",
+    "briefPage": 22,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "02a0eedbae1c4c75c56d4fb941cf827c5191c2dcba961e8d1b81a95698865e6c",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss367.a61ea116f329fa125315488333cadce8.bin",
+    "bytes": 3372864,
+    "sha256": "a61ea116f329fa125315488333cadce8cc7c9633531c2d176862fcf33e5816e2",
+    "ranges": {
+      "ss367-example-01": [
+        0,
+        26112,
+        "c06dadf3beebee825b1a6fce08e6419f100f592ff9d047020421db482c2d5153"
+      ],
+      "ss367-example-02": [
+        26112,
+        26688,
+        "c2e13880a670237bdab3e7d30f02b8a590ea036ee0d160c5793b4497aa6b031f"
+      ],
+      "ss367-q01:prompt": [
+        52800,
+        23232,
+        "1c37e21a1f0a13faf7b2457c8e4a40fdc92ea9da3d384eaff90fc479c77f024c"
+      ],
+      "ss367-q01:answer": [
+        76032,
+        18432,
+        "62340ec70d6f6035780fa16ef0782587b4aff5bfeed939083ae3ff3c6cc9b603"
+      ],
+      "ss367-q02:prompt": [
+        94464,
+        21312,
+        "c183edfbd37f5210e23e5e10d09e9c8794a0827d655b1ef35eed0eddf5b6694c"
+      ],
+      "ss367-q02:answer": [
+        115776,
+        19776,
+        "0429a5d747e65583735d12abda68b224b93c6d9d4defc5eeac68be35ca10ec58"
+      ],
+      "ss367-q03:prompt": [
+        135552,
+        22080,
+        "b71e9659cc575095473f0a04d9b34bc6b9a683d293dcdfcc098f0c6c2587d4ff"
+      ],
+      "ss367-q03:answer": [
+        157632,
+        20736,
+        "43cdb22e2974c54009fdd001857d9b654c82aa0890520a7eae0b05ac3bb18c89"
+      ],
+      "ss367-q04:prompt": [
+        178368,
+        25536,
+        "ff2e08fec0aa1ecc002a4effb0562745d71c6ceb92a650e7ef654dca4041d1dd"
+      ],
+      "ss367-q04:answer": [
+        203904,
+        22080,
+        "407878c000f5f56a60ddcb41c3c80b693bc6fb6ae22cfa2f6bd9fd73ada86a6c"
+      ],
+      "ss367-q05:prompt": [
+        225984,
+        26880,
+        "befcc8c4897989125820087762de7f0936e6c21cc3c19d6bbe767dc56a3e4d29"
+      ],
+      "ss367-q05:answer": [
+        252864,
+        22272,
+        "35e6b0989369e5ea967f38605c0d039d47b0d703a9eab7c58b563df58d3394e6"
+      ],
+      "ss367-q06:prompt": [
+        275136,
+        23616,
+        "101cc01e368849f67bd500958df0589a39bbd4ed20d31b0a4671968e37095611"
+      ],
+      "ss367-q06:answer": [
+        298752,
+        22080,
+        "629372a73aca1e091e4a4bde8bc774b83082e1a0532e350d49792878606d00c6"
+      ],
+      "ss367-q07:prompt": [
+        320832,
+        20352,
+        "84c828e7c3a91ebd6dd1ee46a444395a5b56d8a34663f6ca85b9e1a7ea62ec87"
+      ],
+      "ss367-q07:answer": [
+        341184,
+        17856,
+        "f5cc2d4a2aeb8b79f0e7f7169450e4b8f8557bab24070ab4b694e11c36bd6adb"
+      ],
+      "ss367-q08:prompt": [
+        359040,
+        19008,
+        "432d70fc1849db2717d84aca408d87cebfb82f25978deb3aefeb6ce2105ebb74"
+      ],
+      "ss367-q08:answer": [
+        378048,
+        18240,
+        "d30272d88c73759e8460e5904b2d1e2ff07865e524bfa9d2bf90cdfb036cba80"
+      ],
+      "ss367-q09:prompt": [
+        396288,
+        23616,
+        "391b464408c801b01affcbbb9b5afcc1424adc335ce6df03ed2965173f88f1d9"
+      ],
+      "ss367-q09:answer": [
+        419904,
+        19392,
+        "e4e60e75d16207fa6bdfde9ea9a08318e2d72961818431d9511656dcea2d1791"
+      ],
+      "ss367-q10:prompt": [
+        439296,
+        23232,
+        "297397267c32a806f0895ce82f6d32a658f231e5f4c18ef66cccbbbe69a2fad7"
+      ],
+      "ss367-q10:answer": [
+        462528,
+        21696,
+        "c8977baafd4994d5046dde117cb54cae5be7f05048d83813ef8336cfd4f068ef"
+      ],
+      "ss367-q11:prompt": [
+        484224,
+        35904,
+        "a8ac1557140966acec40d1e63def5a7110ca2dd574e900db2eacd51e261047e9"
+      ],
+      "ss367-q11:answer": [
+        520128,
+        30336,
+        "149842b19fcb6c67729375bacaee6894e43f1fbb997bc48880a54ad4bdfb04b0"
+      ],
+      "ss367-q12:prompt": [
+        550464,
+        28992,
+        "2ecd69740ece7acaa20cd421023e58926950b6d4a5c3868cfff0c061b2480b55"
+      ],
+      "ss367-q12:answer": [
+        579456,
+        25344,
+        "c632c1aa8487d2e5dbb86a626fc8cf1a3f76b6c97109b88b40dbef5cf4e851ff"
+      ],
+      "ss367-q13:prompt": [
+        604800,
+        31680,
+        "020c0796fcbdc08f71edd5d4b1bd86aaba7b992b6dcbbd466af67e2f8fffcd85"
+      ],
+      "ss367-q13:answer": [
+        636480,
+        28224,
+        "deb7ac869bdbcdd8dc95fdc276778f60a18629c464cb640218e154afd9575cf3"
+      ],
+      "ss367-q14:prompt": [
+        664704,
+        28224,
+        "721b4d941c78985c73c40a2c091830a1a21627e3409941129e530c9b80d53dc5"
+      ],
+      "ss367-q14:answer": [
+        692928,
+        27840,
+        "2373d1c66f07b2966d658623a1e7dc07cd95c01fc0d169b8ac70694356b7dc18"
+      ],
+      "ss367-q15:prompt": [
+        720768,
+        32064,
+        "905366d3cb7d850c0701649f933ba5c51ccbcfb8e1969e0a7d35cd761ec2fce5"
+      ],
+      "ss367-q15:answer": [
+        752832,
+        24768,
+        "6cc033d69c4425c566e02be44df1a333ab9a2e1f76f6faa9322d17acefeeaba6"
+      ],
+      "ss367-q16:prompt": [
+        777600,
+        28608,
+        "07f3c8a1fdef3bbea31c5f8d46030c8fe34088a85f0d3fc9fdd0881fa609c0fa"
+      ],
+      "ss367-q16:answer": [
+        806208,
+        23232,
+        "f28b9becd1fbde54112f4bc049463d225679dc56e305c0dda33d8cd0ee0efc12"
+      ],
+      "ss367-q17:prompt": [
+        829440,
+        29376,
+        "d519c38502cbdc77da22851ef2fe1dd2e8a5d108606b88dd0bdff454124ebbc5"
+      ],
+      "ss367-q17:answer": [
+        858816,
+        27840,
+        "fbd03094f3b1386cff81afb1fdb23b1bab10b016ad98a5641a12042ed236e897"
+      ],
+      "ss367-q18:prompt": [
+        886656,
+        28992,
+        "610db252c384d7c5bbf76ef2bdfc250770b112ce2e498b22c722a10e33977e9d"
+      ],
+      "ss367-q18:answer": [
+        915648,
+        28032,
+        "9f4d7f7e14e3ecf73205253f9c8b6000693107ac0f4370f3ac698ebba3ca95d3"
+      ],
+      "ss367-q19:prompt": [
+        943680,
+        30336,
+        "f778227e949a36c9aa1755d4bd028aee748f10e3eaf13759b460cd2b1975ad17"
+      ],
+      "ss367-q19:answer": [
+        974016,
+        28224,
+        "a4d12e6e402f27c9b47c9a7aa2d4142d28c4f2baaf53fe1852f2f863796ef975"
+      ],
+      "ss367-q20:prompt": [
+        1002240,
+        25344,
+        "3c59fde01126ce46076f95de16a1612b23e600df06c15fab568985ae6ccfddf7"
+      ],
+      "ss367-q20:answer": [
+        1027584,
+        25152,
+        "0cf09719d530383cf01b7ef7f20d14c77003d51a6b6fc6216e7044fc04ec4e17"
+      ],
+      "ss367-q21:prompt": [
+        1052736,
+        40896,
+        "147c4975434f6a679513d1d9557185d588f4965b507974cb91495d6e01297a84"
+      ],
+      "ss367-q21:answer": [
+        1093632,
+        36864,
+        "d5fe5249d93c594255d0138b77f0226aaba27dc74257e70d01879261927a7db8"
+      ],
+      "ss367-q22:prompt": [
+        1130496,
+        37248,
+        "5c68633f236dcfe2641e763a122a564cd5cefaf7071763ec274bba364b6f4782"
+      ],
+      "ss367-q22:answer": [
+        1167744,
+        31872,
+        "d84d2eb051a548911898900d548de0451f409a5365a129f2031ebdbd2fb6ab28"
+      ],
+      "ss367-q23:prompt": [
+        1199616,
+        28800,
+        "532a8b486efb64014c9d9786f1ed0bb94baeafa86ae118a3153e3ecfb3d53cbe"
+      ],
+      "ss367-q23:answer": [
+        1228416,
+        28224,
+        "37bf67f0772b4574604f26f142181b97b18d02ddcb98a81f3f85f9b8ce1dfad1"
+      ],
+      "ss367-q24:prompt": [
+        1256640,
+        36288,
+        "d5bd9e12bfff06a3fa6ad63dc06fddc4a9b1a9b575f7a7326b61b5d6bb51d647"
+      ],
+      "ss367-q24:answer": [
+        1292928,
+        33408,
+        "56a7e78763ea9f6cae4232bc750bc37837be07de812a8354ad1c60f1dcb60243"
+      ],
+      "ss367-q25:prompt": [
+        1326336,
+        32256,
+        "6f979153d512146831611d86ffdfc65cce5fbcad6eb8e930b5d66234c6d38d91"
+      ],
+      "ss367-q25:answer": [
+        1358592,
+        31296,
+        "e9a0045e64b81cf62a14b5265bb14324fe14e3d2ba46758f9f609f1675bc23df"
+      ],
+      "ss367-q26:prompt": [
+        1389888,
+        32256,
+        "2a069d19a27ee5ab020680bfc4e5199f7f7e1ef7c7820e2189ac579a756412fa"
+      ],
+      "ss367-q26:answer": [
+        1422144,
+        29760,
+        "24f6825f3c70e5df27aadc9f44181788acad268ccb0a8fad352941b836f8dae2"
+      ],
+      "ss367-q27:prompt": [
+        1451904,
+        32832,
+        "e557183b6f87598957f24c262a4f0b3cc423b24ee9c447756103341c18fbe62e"
+      ],
+      "ss367-q27:answer": [
+        1484736,
+        31296,
+        "a89e78d61b6270c555799284584980d6df2476fb15469eac42f1f85b7bd62cd3"
+      ],
+      "ss367-q28:prompt": [
+        1516032,
+        39552,
+        "ca3575899f4e2f7189269548ef951b4cefa5e98088cb727c126900664d4bb98b"
+      ],
+      "ss367-q28:answer": [
+        1555584,
+        32064,
+        "a4f149020747135327d9fff364849e1414cca370a47d10c1947a1f8bd2c8d9d0"
+      ],
+      "ss367-q29:prompt": [
+        1587648,
+        30720,
+        "b5b9a91bc7b6c933642d00e56a9c8710681ed1513a5148e205ad36baac627ca5"
+      ],
+      "ss367-q29:answer": [
+        1618368,
+        29568,
+        "ed368fadf3c92a4a8b060b4fec8e68149557c9764214d1d50853c9040ee3c45d"
+      ],
+      "ss367-q30:prompt": [
+        1647936,
+        38208,
+        "3de4ec6e83c766a4d4f7d590450b830300457796b79bcb97d5ca7bc3ed3a4b28"
+      ],
+      "ss367-q30:answer": [
+        1686144,
+        32256,
+        "e2dfc66f4ab57bcf52e1d6eb4d30e6743dd2456bb5adcf5d7d061c38d0e18acb"
+      ],
+      "ss367-q31:prompt": [
+        1718400,
+        39552,
+        "23b0ab6b751854ef6728bfc20a040b31a81f4de9d0ff8b79abf4fa6a8f1ed082"
+      ],
+      "ss367-q31:answer": [
+        1757952,
+        35136,
+        "dcdff0f88636e57531fa0a2cbf62b0147d76f883f823d9585f22c1c70acea995"
+      ],
+      "ss367-q32:prompt": [
+        1793088,
+        37056,
+        "78ab120ddf2a59832da4fac3d062ada831687738fe95e469e01697ceb392adf4"
+      ],
+      "ss367-q32:answer": [
+        1830144,
+        33600,
+        "94c4e6d26fb5585a7c360787336cc61355f5e7c6c0c51c8274451981aad3f4d1"
+      ],
+      "ss367-q33:prompt": [
+        1863744,
+        36864,
+        "719549fafc0cd235bfdbe2c27bfc40223b97ae2f6237001854648b5ef545035a"
+      ],
+      "ss367-q33:answer": [
+        1900608,
+        36096,
+        "75f3982922837a41f13c020af15a8170a2d181d1cae4c7caf2fef18f50b21737"
+      ],
+      "ss367-q34:prompt": [
+        1936704,
+        40320,
+        "3f7e0db2db91e2727771513c87317e69221ed344d4e8598ced772143851f5f09"
+      ],
+      "ss367-q34:answer": [
+        1977024,
+        34752,
+        "f198f5c0eb5e6b1becdec87b624bdd8225bdbc12f304f6b45dc73a8b8e5f0614"
+      ],
+      "ss367-q35:prompt": [
+        2011776,
+        32064,
+        "f95fd51dbe0b409a1c993cb43d6bd36e2df9e2b56914f0b78067f197cab55c10"
+      ],
+      "ss367-q35:answer": [
+        2043840,
+        32448,
+        "cdd5118d111ffdf740c6ba7bb2a93a4a9c73695811fa546ea5bef17a86e9f6c3"
+      ],
+      "ss367-q36:prompt": [
+        2076288,
+        41472,
+        "9e8e50b1d4fa9d54b6765fc6f5b84a48826536dd751e4266a60ec5ada9e4cdaa"
+      ],
+      "ss367-q36:answer": [
+        2117760,
+        38976,
+        "619525d1578d93731897659f799386813f2d0da2387fe630e288e61e77265e51"
+      ],
+      "ss367-q37:prompt": [
+        2156736,
+        34752,
+        "46597becf4927aa8351b427248107e7f307f8badc74b48ff3d3528a6d0a90b76"
+      ],
+      "ss367-q37:answer": [
+        2191488,
+        33024,
+        "d85315714f1a2a14d3ba5ee6c69f5826a08952058434cf1fbc714f2d7cf5083c"
+      ],
+      "ss367-q38:prompt": [
+        2224512,
+        38016,
+        "b1f0383019b54119f73ba173bc2d8b709a8ae32ce550e000cb1ece6010f6c8f4"
+      ],
+      "ss367-q38:answer": [
+        2262528,
+        29952,
+        "c8bff7071fbac629cb0d2564ec5346320bfc96d69098f750b6b1da68bd4040ea"
+      ],
+      "ss367-q39:prompt": [
+        2292480,
+        46080,
+        "c9a727c4673c0d17d69bcfd597589d0120d127f0629dc6cad908cd7e81aa3474"
+      ],
+      "ss367-q39:answer": [
+        2338560,
+        45120,
+        "daa947fab1b77eb3303f7680a036646680629a8524f96e1ef8dcbd1ddeb7fc71"
+      ],
+      "ss367-q40:prompt": [
+        2383680,
+        40320,
+        "6c916a2cb402ed495bd01120dbf017c01e0b2b3b4f5072eabb2e07ef21d50f6f"
+      ],
+      "ss367-q40:answer": [
+        2424000,
+        38208,
+        "ff1f02160b725d8e337fe4f1975fe71c990b95d422ead6579dd4cd2a88280e42"
+      ],
+      "ss367-q41:prompt": [
+        2462208,
+        48768,
+        "1a33a900cd9b58a9504d79a74689e6e1d7d56f3bb6024dc3b96acf003c3a86e2"
+      ],
+      "ss367-q41:answer": [
+        2510976,
+        44352,
+        "0107667fb512fc36ea091f83ca87e0718e6d0c1ad81fe81901a038e61125cc42"
+      ],
+      "ss367-q42:prompt": [
+        2555328,
+        42240,
+        "7bc44b7fd2ffbbec6b30f88c692e17070cbc7c445a0e593182c07ff031d326ec"
+      ],
+      "ss367-q42:answer": [
+        2597568,
+        39744,
+        "bc476a9a2ea4edbcd2e6108413c7b4479fcaf2f2b6b4f8c41a5002cdf884fbb6"
+      ],
+      "ss367-q43:prompt": [
+        2637312,
+        41856,
+        "b6f36aeebcc8597f5baf992aba0d84e352c5a566266968e8854117d590fa277b"
+      ],
+      "ss367-q43:answer": [
+        2679168,
+        39744,
+        "4bbb7c2ceb798494a01dda926a0c763a8007348fdfdb3a06275b4bd18c4c0634"
+      ],
+      "ss367-q44:prompt": [
+        2718912,
+        40704,
+        "dd184771aca79eb593b9437234079d5bd013b6165d74ff86c65c20117ccb6347"
+      ],
+      "ss367-q44:answer": [
+        2759616,
+        41856,
+        "94aa44c2f2e6c78d8bf4b2f317fd8a4a65a64b9ae0c046ccec719128047c02d9"
+      ],
+      "ss367-q45:prompt": [
+        2801472,
+        55296,
+        "4faee79bee27a3a62f43a622627a11db952cb2c8654522b1550d962df072c4c8"
+      ],
+      "ss367-q45:answer": [
+        2856768,
+        49728,
+        "d3f704d39456ec3e259b34dffa3ef7bf03e42d926c2d56558d1f9d415149eb7e"
+      ],
+      "ss367-q46:prompt": [
+        2906496,
+        49728,
+        "7f5df42c3af10e3742a6812f946392d4982e76abbd4dc096a62b0ceda4b64dce"
+      ],
+      "ss367-q46:answer": [
+        2956224,
+        36864,
+        "dc192ba6ba8f75b82d1817fdba48e127c42b989813a851448fe7d3c18ae50683"
+      ],
+      "ss367-q47:prompt": [
+        2993088,
+        47808,
+        "73f7341390a031b353881ac59377be3b40449b495ea5484f4fdc311e82bfa166"
+      ],
+      "ss367-q47:answer": [
+        3040896,
+        40512,
+        "1d2849d0ab3359908582f3502d98dcb0c9c282cad1f7a0eb7f907af20b3de199"
+      ],
+      "ss367-q48:prompt": [
+        3081408,
+        53376,
+        "1aeedf60373a13e401cde9f0eccf3d4a47c368ad87b78678f20aa7accbab1c8a"
+      ],
+      "ss367-q48:answer": [
+        3134784,
+        51840,
+        "9223d11f06cba94a3556f369c7e511347abac64b44cbca92ff197b2696c242f6"
+      ],
+      "ss367-q49:prompt": [
+        3186624,
+        49728,
+        "fc74be866517193e48cc30ecf7f4bba7fa1e6523c5658fb305815775b5e29af4"
+      ],
+      "ss367-q49:answer": [
+        3236352,
+        42240,
+        "7a1be3b84c7cd6464fc4de4b095a0154f097f809e7fb93063fe6c85191e11da6"
+      ],
+      "ss367-q50:prompt": [
+        3278592,
+        47232,
+        "f3c4d07cd6a39340ebc5ea26335e8b25febc8341d6da6364f9d1877d39d08a98"
+      ],
+      "ss367-q50:answer": [
+        3325824,
+        47040,
+        "09f45b2a67e6239342a8d5e70303d4bcb0daa0ccd28f76a7276c9a1203612db4"
+      ]
+    }
+  }
+}

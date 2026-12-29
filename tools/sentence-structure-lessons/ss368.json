@@ -1,0 +1,1776 @@
+{
+  "id": "ss368",
+  "order": 368,
+  "slug": "cannot-bring-oneself-to",
+  "title": "「cannot bring oneself to + 動詞」表示過不了自己那一關",
+  "titleZh": "「cannot bring oneself to + 動詞」表示過不了自己那一關",
+  "titleEn": "Using “cannot bring oneself to” for an emotional barrier to action",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss368-formula-01",
+      "formula": "Subject + cannot bring + reflexive pronoun + to + base verb",
+      "labelEn": "Present feelings",
+      "labelZh": "現在的感受"
+    },
+    {
+      "id": "ss368-formula-02",
+      "formula": "Subject + could not bring + reflexive pronoun + to + base verb",
+      "labelEn": "Past feelings",
+      "labelZh": "當時的感受"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss368-example-01",
+      "en": "She could not bring herself to delete the final message.",
+      "zh": "她怎樣也下不了決心刪去最後一則訊息。",
+      "highlight": "could not bring herself to delete"
+    },
+    {
+      "id": "ss368-example-02",
+      "en": "I cannot bring myself to tell him the truth.",
+      "zh": "我怎樣也開不了口告訴他真相。",
+      "highlight": "cannot bring myself to tell"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss368-benefit-01",
+      "zh": "有時一件事做起來很容易，心裏卻過不了自己那一關。例句裏，讀者從「could not bring herself to」便會明白，難處在於她的感受。",
+      "en": "An action can be simple but emotionally difficult. In the example, “could not bring herself to” helps the reader understand that the difficulty lies in how she feels about deleting the message.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss368-benefit-02",
+      "zh": "解釋為甚麼沒有說出某件事時，這個句型能交代心裏的掙扎。「I did not tell him.」只說明我沒告訴他。「I could not bring myself to tell him.」更能表達我難以啟齒。",
+      "en": "You can explain the struggle behind a silence. “I did not tell him” reports what happened. “I could not bring myself to tell him” shows how hard it was for me to speak.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss368-benefit-03",
+      "zh": "想寫出理智和感情之間的矛盾，可以先說人物知道自己應該做甚麼，再用 but 交代始終做不到的事。這樣便能讓讀者同時看見兩方面的考慮。",
+      "en": "To show a conflict between judgement and feeling, say what the person knows they should do. Then use “but” to explain what they cannot bring themselves to do. Readers can see both sides of the struggle.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss368-benefit-04",
+      "zh": "有人因為不捨得而留下舊物，有人因為害怕而不敢開口。這個句型可以用來描述兩種情況。如果原句有說明感受，保留下來便能讓讀者知道阻力從何而來。",
+      "en": "Someone may keep an old object out of affection or stay silent out of fear. The pattern works for both. Keeping any feeling named in the source helps readers understand what holds the person back.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss368-rule-01",
+      "zh": "這裏說的是心裏有阻力，令當事人無法做某事。例如捨不得丟掉一封信，便可以用本課句型。如果只是因為找不到信而無法把它寄出，則要用一般的 cannot。",
+      "en": "Use this pattern when feelings stop someone doing something, such as throwing away a letter. If the only problem is that the letter is missing, use ordinary “cannot”.",
+      "examples": [
+        "I cannot bring myself to throw away the letter.",
+        "I cannot post the letter because I cannot find it."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss368-rule-02",
+      "zh": "要做那個動作的人也是感到為難的人。主語是 I、he、she、we 或 they 時，分別用 myself、himself、herself、ourselves 或 themselves。反身代名詞緊接在 bring 後面。",
+      "en": "The person who finds the action difficult is also the person who would perform it. Match “I”, “he”, “she”, “we” and “they” with “myself”, “himself”, “herself”, “ourselves” and “themselves”. Put the pronoun straight after “bring”.",
+      "examples": [
+        "She cannot bring herself to ask.",
+        "We cannot bring ourselves to leave."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss368-rule-03",
+      "zh": "主語 you 可以指一個人或多個人。只指一人用 yourself，指多於一人用 yourselves。題目如有「you both」或直呼兩個人的名字，便要用複數形式。",
+      "en": "“You” can refer to one person or several people. Use “yourself” for one person and “yourselves” for more than one. Look for clues such as “you both” or two names.",
+      "examples": [
+        "You cannot bring yourself to say it, Joe.",
+        "You cannot bring yourselves to say it, Joe and Sue."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss368-rule-04",
+      "zh": "談現在用「cannot bring」，談過去用「could not bring」。兩種形式都保留原形動詞 bring。反身代名詞之後是 to 加原形動詞，原句中「face + V-ing」的動詞也要改成原形。",
+      "en": "Use “cannot bring” for the present and “could not bring” for the past. Keep “bring” in the base form. Follow the reflexive pronoun with “to” and a base verb, even when the source uses “face” with an -ing form.",
+      "examples": [
+        "He could not face opening the letter.",
+        "He could not bring himself to open the letter."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss368-rule-05",
+      "zh": "原句的「not have the heart to」常表示不忍心，「not have the courage to」則表示不敢。改寫時要看清楚原因。若原句明確說某人害怕或尷尬，便保留這種感受。",
+      "en": "“Not have the heart to” often suggests kindness or sympathy. “Not have the courage to” points to fear. Check what is holding the person back. If the source names a feeling such as fear or embarrassment, keep it.",
+      "examples": [
+        "I was too embarrassed to ask.",
+        "I was so embarrassed that I could not bring myself to ask."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss368-rule-06",
+      "zh": "情緒令某人做不到某事時，否定詞已放在 bring 前面。即使後面的動作是拒絕、阻止或說不，仍要保留該動作的原意。",
+      "en": "The negative before “bring” already shows that the action is too difficult emotionally. Keep the meaning of the action even if it involves refusing, stopping or saying no.",
+      "examples": [
+        "I could not bring myself to say no to her.",
+        "He cannot bring himself to refuse the gift."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss368-rule-07",
+      "zh": "比較「cannot help laughing」和「cannot bring oneself to laugh」。前者表示忍不住笑，結果笑了，後者表示怎樣也笑不出來。若想強調根本不會考慮取笑別人，則可用「would not dream of」。",
+      "en": "Compare “cannot help laughing” and “cannot bring oneself to laugh”. In the first case the person laughs. In the second they cannot make themselves laugh. Use “would not dream of” when the idea of laughing at someone is out of the question.",
+      "examples": [
+        "I cannot help laughing.",
+        "I cannot bring myself to laugh.",
+        "I would not dream of laughing at her."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用 cannot 或 could not 加上 bring、適當的反身代名詞和「to + 原形動詞」，將每題改寫成一句。",
+      "保留原來的時間、人物和原因。若兩句之間有轉折，請用 but 連接。原句如用「too + 表示感受的形容詞 + to」，可改用「so + 形容詞 + that」保留該感受。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence using “cannot” or “could not” followed by “bring”, the matching reflexive pronoun and “to + base verb”.",
+      "Keep the time, people and reasons. Join two contrasting sentences with “but”. If the source uses “too” and a feeling followed by “to”, use “so” and the same adjective followed by “that” to keep the feeling.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss368-q01",
+      "number": 1,
+      "prompt": "I cannot make myself leave.",
+      "promptZh": "我無法說服自己離開。",
+      "starter": "I",
+      "answer": "I cannot bring myself to leave.",
+      "answerZh": "我怎樣也下不了決心離開。",
+      "highlight": "cannot bring myself to leave",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q02",
+      "number": 2,
+      "prompt": "She does not have the heart to refuse.",
+      "promptZh": "她不忍心拒絕。",
+      "starter": "She",
+      "answer": "She cannot bring herself to refuse.",
+      "answerZh": "她怎樣也不忍心拒絕。",
+      "highlight": "cannot bring herself to refuse",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q03",
+      "number": 3,
+      "prompt": "We cannot face selling the house.",
+      "promptZh": "一想到要賣掉這間屋，我們便難以接受。",
+      "starter": "We",
+      "answer": "We cannot bring ourselves to sell the house.",
+      "answerZh": "我們怎樣也下不了決心賣掉這間屋。",
+      "highlight": "cannot bring ourselves to sell",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q04",
+      "number": 4,
+      "prompt": "He cannot make himself apologise.",
+      "promptZh": "他無法說服自己道歉。",
+      "starter": "He",
+      "answer": "He cannot bring himself to apologise.",
+      "answerZh": "他怎樣也無法讓自己道歉。",
+      "highlight": "cannot bring himself to apologise",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q05",
+      "number": 5,
+      "prompt": "They cannot bear to give the cat away.",
+      "promptZh": "他們捨不得把貓送給別人。",
+      "starter": "They",
+      "answer": "They cannot bring themselves to give the cat away.",
+      "answerZh": "他們怎樣也捨不得把貓送給別人。",
+      "highlight": "cannot bring themselves to give",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q06",
+      "number": 6,
+      "prompt": "I do not have the heart to disappoint her.",
+      "promptZh": "我不忍心令她失望。",
+      "starter": "I",
+      "answer": "I cannot bring myself to disappoint her.",
+      "answerZh": "我怎樣也不忍心令她失望。",
+      "highlight": "cannot bring myself to disappoint",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q07",
+      "number": 7,
+      "prompt": "Lucy could not make herself read the letter.",
+      "promptZh": "露西當時無法說服自己讀那封信。",
+      "starter": "Lucy",
+      "answer": "Lucy could not bring herself to read the letter.",
+      "answerZh": "露西當時怎樣也下不了決心讀那封信。",
+      "highlight": "could not bring herself to read",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q08",
+      "number": 8,
+      "prompt": "He could not face pressing the button.",
+      "promptZh": "一想到要按下按鈕，他當時便感到難以面對。",
+      "starter": "He",
+      "answer": "He could not bring himself to press the button.",
+      "answerZh": "他當時怎樣也下不了決心按下按鈕。",
+      "highlight": "could not bring himself to press",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q09",
+      "number": 9,
+      "prompt": "We could not bear to say goodbye.",
+      "promptZh": "我們當時捨不得說再見。",
+      "starter": "We",
+      "answer": "We could not bring ourselves to say goodbye.",
+      "answerZh": "我們當時怎樣也捨不得說再見。",
+      "highlight": "could not bring ourselves to say",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q10",
+      "number": 10,
+      "prompt": "The boys did not have the heart to wake the puppy.",
+      "promptZh": "男孩們當時不忍心叫醒小狗。",
+      "starter": "The",
+      "answer": "The boys could not bring themselves to wake the puppy.",
+      "answerZh": "男孩們當時怎樣也不忍心叫醒小狗。",
+      "highlight": "could not bring themselves to wake",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q11",
+      "number": 11,
+      "prompt": "You cannot make yourself sing in public, Jack.",
+      "promptZh": "傑克，你無法說服自己在別人面前唱歌。",
+      "starter": "You",
+      "answer": "You cannot bring yourself to sing in public, Jack.",
+      "answerZh": "傑克，你怎樣也無法讓自己當眾唱歌。",
+      "highlight": "cannot bring yourself to sing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q12",
+      "number": 12,
+      "prompt": "Mum cannot face emptying the old wardrobe.",
+      "promptZh": "一想到要清空舊衣櫃，媽媽便難以接受。",
+      "starter": "Mum",
+      "answer": "Mum cannot bring herself to empty the old wardrobe.",
+      "answerZh": "媽媽怎樣也下不了決心清空舊衣櫃。",
+      "highlight": "cannot bring herself to empty",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q13",
+      "number": 13,
+      "prompt": "I was too nervous to speak.",
+      "promptZh": "我緊張得說不出話來。",
+      "starter": "I",
+      "answer": "I was so nervous that I could not bring myself to speak.",
+      "answerZh": "我緊張得怎樣也開不了口。",
+      "highlight": "could not bring myself to speak",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss368-q14",
+      "number": 14,
+      "prompt": "The twins did not have the heart to tell Dad the bad news.",
+      "promptZh": "這對雙胞胎不忍心把壞消息告訴爸爸。",
+      "starter": "The",
+      "answer": "The twins could not bring themselves to tell Dad the bad news.",
+      "answerZh": "這對雙胞胎怎樣也不忍心把壞消息告訴爸爸。",
+      "highlight": "could not bring themselves to tell",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q15",
+      "number": 15,
+      "prompt": "What can Tom not face doing? Opening the email.",
+      "promptZh": "甚麼事令湯姆一想起來便覺得難以面對？打開那封電郵。",
+      "starter": "Tom",
+      "answer": "Tom cannot bring himself to open the email.",
+      "answerZh": "湯姆怎樣也下不了決心打開那封電郵。",
+      "highlight": "cannot bring himself to open",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q16",
+      "number": 16,
+      "prompt": "You cannot bear to throw away the toys, Pat and Chris.",
+      "promptZh": "阿佩、基斯，你們兩人都捨不得丟掉那些玩具。",
+      "starter": "You",
+      "answer": "You cannot bring yourselves to throw away the toys, Pat and Chris.",
+      "answerZh": "阿佩、基斯，你們兩人都捨不得丟掉那些玩具。",
+      "highlight": "cannot bring yourselves to throw",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q17",
+      "number": 17,
+      "prompt": "However hard I tried, I could not make myself go into the empty room.",
+      "promptZh": "無論我當時怎樣努力，都無法說服自己走進空房間。",
+      "starter": "However",
+      "answer": "However hard I tried, I could not bring myself to go into the empty room.",
+      "answerZh": "無論我當時怎樣努力，始終無法讓自己走進空房間。",
+      "highlight": "could not bring myself to go",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q18",
+      "number": 18,
+      "prompt": "She is too ashamed to look at him.",
+      "promptZh": "她羞愧得不敢望着他。",
+      "starter": "She",
+      "answer": "She is so ashamed that she cannot bring herself to look at him.",
+      "answerZh": "她羞愧得怎樣也不敢望着他。",
+      "highlight": "cannot bring herself to look",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q19",
+      "number": 19,
+      "prompt": "Our coach does not have the heart to leave his daughter out of the team.",
+      "promptZh": "我們的教練不忍心把自己的女兒排除在入選名單之外。",
+      "starter": "Our",
+      "answer": "Our coach cannot bring himself to leave his daughter out of the team.",
+      "answerZh": "我們的教練怎樣也不忍心把自己的女兒排除在入選名單之外。",
+      "highlight": "cannot bring himself to leave",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q20",
+      "number": 20,
+      "prompt": "The sisters could not face sorting through the old photos.",
+      "promptZh": "兩姊妹當時一想起要整理舊相片，便覺得難以面對。",
+      "starter": "The",
+      "answer": "The sisters could not bring themselves to sort through the old photos.",
+      "answerZh": "兩姊妹當時怎樣也下不了決心整理舊相片。",
+      "highlight": "could not bring themselves to sort",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q21",
+      "number": 21,
+      "prompt": "I knew she needed to know, but I did not have the heart to tell her.",
+      "promptZh": "我知道她需要知道這件事，但不忍心告訴她。",
+      "starter": "I",
+      "answer": "I knew she needed to know, but I could not bring myself to tell her.",
+      "answerZh": "我知道她需要知道這件事，但我怎樣也開不了口告訴她。",
+      "highlight": "could not bring myself to tell",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q22",
+      "number": 22,
+      "prompt": "Eva was too embarrassed to ask for a refund.",
+      "promptZh": "伊娃感到太尷尬，無法開口要求退款。",
+      "starter": "Eva",
+      "answer": "Eva was so embarrassed that she could not bring herself to ask for a refund.",
+      "answerZh": "伊娃尷尬得怎樣也開不了口要求退款。",
+      "highlight": "could not bring herself to ask",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q23",
+      "number": 23,
+      "prompt": "When the party ended, we could not bear to leave the garden.",
+      "promptZh": "派對結束時，我們捨不得離開花園。",
+      "starter": "When",
+      "answer": "When the party ended, we could not bring ourselves to leave the garden.",
+      "answerZh": "派對結束時，我們怎樣也捨不得離開花園。",
+      "highlight": "could not bring ourselves to leave",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q24",
+      "number": 24,
+      "prompt": "Daniel cannot find it in himself to watch the last minute of the match.",
+      "promptZh": "丹尼爾無法說服自己觀看比賽的最後一分鐘。",
+      "starter": "Daniel",
+      "answer": "Daniel cannot bring himself to watch the last minute of the match.",
+      "answerZh": "丹尼爾怎樣也無法讓自己觀看比賽的最後一分鐘。",
+      "highlight": "cannot bring himself to watch",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q25",
+      "number": 25,
+      "prompt": "I picked up the phone. Still, I could not make myself dial her number.",
+      "promptZh": "我拿起了電話。可是，我仍然無法說服自己撥她的號碼。",
+      "starter": "I",
+      "answer": "I picked up the phone, but I could not bring myself to dial her number.",
+      "answerZh": "我拿起電話，卻怎樣也下不了決心撥她的號碼。",
+      "highlight": "could not bring myself to dial",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q26",
+      "number": 26,
+      "prompt": "The children cannot bear to part with the kittens they raised.",
+      "promptZh": "孩子們捨不得跟自己養大的小貓分開。",
+      "starter": "The",
+      "answer": "The children cannot bring themselves to part with the kittens they raised.",
+      "answerZh": "孩子們怎樣也捨不得跟自己養大的小貓分開。",
+      "highlight": "cannot bring themselves to part",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss368-q27",
+      "number": 27,
+      "prompt": "What could you not make yourself do, Kate? Read your marks aloud.",
+      "promptZh": "嘉芙，你當時無法說服自己做甚麼？把分數讀出來。",
+      "starter": "You",
+      "answer": "You could not bring yourself to read your marks aloud, Kate.",
+      "answerZh": "嘉芙，你當時怎樣也無法讓自己讀出分數。",
+      "highlight": "could not bring yourself to read",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q28",
+      "number": 28,
+      "prompt": "My parents cannot face returning to the village without Grandma.",
+      "promptZh": "一想到要在祖母沒有同行的情況下回到村裏，父母就覺得難以面對。",
+      "starter": "My",
+      "answer": "My parents cannot bring themselves to return to the village without Grandma.",
+      "answerZh": "沒有祖母同行，父母怎樣也下不了決心回到村裏。",
+      "highlight": "cannot bring themselves to return",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q29",
+      "number": 29,
+      "prompt": "We were too afraid to question the decision.",
+      "promptZh": "我們太害怕，不敢質疑這項決定。",
+      "starter": "We",
+      "answer": "We were so afraid that we could not bring ourselves to question the decision.",
+      "answerZh": "我們害怕得怎樣也不敢質疑這項決定。",
+      "highlight": "could not bring ourselves to question",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q30",
+      "number": 30,
+      "prompt": "She wanted the money, but she could not bear to sell her violin.",
+      "promptZh": "她想要那筆錢，但又捨不得賣掉小提琴。",
+      "starter": "She",
+      "answer": "She wanted the money, but she could not bring herself to sell her violin.",
+      "answerZh": "她想要那筆錢，卻怎樣也捨不得賣掉小提琴。",
+      "highlight": "could not bring herself to sell",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q31",
+      "number": 31,
+      "prompt": "As the others cried, the winner did not have the heart to celebrate his victory.",
+      "promptZh": "其他人哭起來時，勝出者不忍心慶祝自己的勝利。",
+      "starter": "As",
+      "answer": "As the others cried, the winner could not bring himself to celebrate his victory.",
+      "answerZh": "其他人哭起來時，勝出者怎樣也不忍心慶祝自己的勝利。",
+      "highlight": "could not bring himself to celebrate",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q32",
+      "number": 32,
+      "prompt": "Liz says she cannot bear to paint over the marks on the wall.",
+      "promptZh": "麗絲說，她捨不得用油漆蓋過牆上的痕跡。",
+      "starter": "Liz",
+      "answer": "Liz says she cannot bring herself to paint over the marks on the wall.",
+      "answerZh": "麗絲說，她怎樣也捨不得用油漆蓋過牆上的痕跡。",
+      "highlight": "cannot bring herself to paint",
+      "acceptedAnswers": [
+        "Liz says that she cannot bring herself to paint over the marks on the wall."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q33",
+      "number": 33,
+      "prompt": "He wrote a letter of complaint. Yet he could not make himself send it.",
+      "promptZh": "他寫了一封投訴信。然而，他無法說服自己把信寄出。",
+      "starter": "He",
+      "answer": "He wrote a letter of complaint, but he could not bring himself to send it.",
+      "answerZh": "他寫了一封投訴信，卻怎樣也下不了決心寄出。",
+      "highlight": "could not bring himself to send",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q34",
+      "number": 34,
+      "prompt": "I do not have the heart to say no to a friend who has helped me so often.",
+      "promptZh": "我不忍心拒絕一位幫過我那麼多次的朋友。",
+      "starter": "I",
+      "answer": "I cannot bring myself to say no to a friend who has helped me so often.",
+      "answerZh": "我怎樣也不忍心拒絕一位幫過我那麼多次的朋友。",
+      "highlight": "cannot bring myself to say no",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q35",
+      "number": 35,
+      "prompt": "When the mistake was pointed out, the two pupils could not make themselves admit it.",
+      "promptZh": "有人指出錯處時，兩名學生都無法說服自己承認。",
+      "starter": "When",
+      "answer": "When the mistake was pointed out, the two pupils could not bring themselves to admit it.",
+      "answerZh": "有人指出錯處時，兩名學生怎樣也無法開口承認。",
+      "highlight": "could not bring themselves to admit",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q36",
+      "number": 36,
+      "prompt": "What could the farmer not bear to cut down? The first tree she had planted.",
+      "promptZh": "農夫捨不得砍掉甚麼？她當初種下的第一棵樹。",
+      "starter": "The",
+      "answer": "The farmer could not bring herself to cut down the first tree she had planted.",
+      "answerZh": "農夫怎樣也捨不得砍掉自己當初種下的第一棵樹。",
+      "highlight": "could not bring herself to cut",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q37",
+      "number": 37,
+      "prompt": "You both need more space, yet you cannot bear to move away from the sea.",
+      "promptZh": "你們兩人都需要更大空間，卻捨不得搬離海邊。",
+      "starter": "You",
+      "answer": "You both need more space, yet you cannot bring yourselves to move away from the sea.",
+      "answerZh": "你們兩人都需要更大空間，卻怎樣也捨不得搬離海邊。",
+      "highlight": "cannot bring yourselves to move",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q38",
+      "number": 38,
+      "prompt": "I was too ashamed to show my parents my school report.",
+      "promptZh": "我太羞愧，不敢把成績表給父母看。",
+      "starter": "I",
+      "answer": "I was so ashamed that I could not bring myself to show my parents my school report.",
+      "answerZh": "我羞愧得怎樣也不敢把成績表給父母看。",
+      "highlight": "could not bring myself to show",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q39",
+      "number": 39,
+      "prompt": "The shopkeeper admitted that he did not have the heart to charge the old lady.",
+      "promptZh": "店主承認，他不忍心向那位婆婆收費。",
+      "starter": "The",
+      "answer": "The shopkeeper admitted that he could not bring himself to charge the old lady.",
+      "answerZh": "店主承認，他怎樣也不忍心向那位婆婆收費。",
+      "highlight": "could not bring himself to charge",
+      "acceptedAnswers": [
+        "The shopkeeper admitted he could not bring himself to charge the old lady."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss368-q40",
+      "number": 40,
+      "prompt": "She cannot face listening to the last recording of her father's voice.",
+      "promptZh": "一想到要聽最後一段錄有父親聲音的錄音，她就覺得難以面對。",
+      "starter": "She",
+      "answer": "She cannot bring herself to listen to the last recording of her father's voice.",
+      "answerZh": "她怎樣也下不了決心聽最後一段錄有父親聲音的錄音。",
+      "highlight": "cannot bring herself to listen",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss368-q41",
+      "number": 41,
+      "prompt": "We had bought the tickets. Even so, we could not bear to leave our dog behind.",
+      "promptZh": "我們已經買了票。儘管如此，我們仍然捨不得把我們的狗留下。",
+      "starter": "We",
+      "answer": "We had bought the tickets, but we could not bring ourselves to leave our dog behind.",
+      "answerZh": "我們已經買了票，卻怎樣也捨不得把我們的狗留下。",
+      "highlight": "could not bring ourselves to leave our dog behind",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss368-q42",
+      "number": 42,
+      "prompt": "When the old house was sold, the children could not face going back for one last look.",
+      "promptZh": "舊屋賣出後，孩子們一想到要回去看最後一眼，便覺得難以面對。",
+      "starter": "When",
+      "answer": "When the old house was sold, the children could not bring themselves to go back for one last look.",
+      "answerZh": "舊屋賣出後，孩子們怎樣也下不了決心回去看最後一眼。",
+      "highlight": "could not bring themselves to go",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss368-q43",
+      "number": 43,
+      "prompt": "Although the answer was wrong, the teacher did not have the heart to interrupt her excited pupil.",
+      "promptZh": "雖然答案錯了，老師卻不忍心打斷她那位興奮的學生。",
+      "starter": "Although",
+      "answer": "Although the answer was wrong, the teacher could not bring herself to interrupt her excited pupil.",
+      "answerZh": "雖然答案錯了，老師卻怎樣也不忍心打斷她那位興奮的學生。",
+      "highlight": "could not bring herself to interrupt",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss368-q44",
+      "number": 44,
+      "prompt": "My brother says he cannot face playing the song we used to sing with Mum.",
+      "promptZh": "哥哥說，一想到要演奏我們從前和媽媽一起唱的那首歌，他便覺得難以面對。",
+      "starter": "My",
+      "answer": "My brother says he cannot bring himself to play the song we used to sing with Mum.",
+      "answerZh": "哥哥說，他怎樣也無法讓自己演奏那首我們從前和媽媽一起唱的歌。",
+      "highlight": "cannot bring himself to play",
+      "acceptedAnswers": [
+        "My brother says that he cannot bring himself to play the song we used to sing with Mum."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss368-q45",
+      "number": 45,
+      "prompt": "Who did the nurses not have the heart to turn away? The people waiting outside in the rain.",
+      "promptZh": "護士們不忍心拒絕哪些人入內？那些在外面冒雨等候的人。",
+      "starter": "The",
+      "answer": "The nurses could not bring themselves to turn away the people waiting outside in the rain.",
+      "answerZh": "護士們怎樣也不忍心拒絕那些在外面冒雨等候的人入內。",
+      "highlight": "could not bring themselves to turn",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss368-q46",
+      "number": 46,
+      "prompt": "I felt too guilty to accept the present my friends had bought me.",
+      "promptZh": "我感到太內疚，無法收下朋友買給我的禮物。",
+      "starter": "I",
+      "answer": "I felt so guilty that I could not bring myself to accept the present my friends had bought me.",
+      "answerZh": "我內疚得怎樣也無法讓自己收下朋友買給我的禮物。",
+      "highlight": "could not bring myself to accept",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss368-q47",
+      "number": 47,
+      "prompt": "After reading the letters from the staff, the director did not have the heart to close her factory.",
+      "promptZh": "讀過員工的來信後，董事不忍心關閉自己的工廠。",
+      "starter": "After",
+      "answer": "After reading the letters from the staff, the director could not bring herself to close her factory.",
+      "answerZh": "讀過員工的來信後，董事怎樣也不忍心關閉自己的工廠。",
+      "highlight": "could not bring herself to close",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss368-q48",
+      "number": 48,
+      "prompt": "I knew the coat no longer fitted me. Still, I could not bear to give it away.",
+      "promptZh": "我知道那件外套已經不合身。不過，我仍然捨不得送給別人。",
+      "starter": "I",
+      "answer": "I knew the coat no longer fitted me, but I could not bring myself to give it away.",
+      "answerZh": "我知道那件外套已經不合身，卻怎樣也捨不得送給別人。",
+      "highlight": "could not bring myself to give",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss368-q49",
+      "number": 49,
+      "prompt": "When the final whistle was blown, the goalkeeper could not make himself look at the scoreboard.",
+      "promptZh": "完場哨聲一響，守門員無法說服自己看記分牌。",
+      "starter": "When",
+      "answer": "When the final whistle was blown, the goalkeeper could not bring himself to look at the scoreboard.",
+      "answerZh": "完場哨聲一響，守門員怎樣也無法讓自己望向記分牌。",
+      "highlight": "could not bring himself to look",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    },
+    {
+      "id": "ss368-q50",
+      "number": 50,
+      "prompt": "Although we needed the space, my sister and I could not bear to take down the tent Dad had made.",
+      "promptZh": "雖然我們需要騰出空間，我和姊姊卻捨不得拆掉爸爸親手做的帳篷。",
+      "starter": "Although",
+      "answer": "Although we needed the space, my sister and I could not bring ourselves to take down the tent Dad had made.",
+      "answerZh": "雖然我們需要騰出空間，我和姊姊卻怎樣也捨不得拆掉爸爸親手做的帳篷。",
+      "highlight": "could not bring ourselves to take",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 12,
+        "questionPage": 12,
+        "promptZhPage": 12,
+        "starterPage": 12,
+        "answerNumberPage": 16,
+        "answerPage": 16,
+        "answerZhPage": 16
+      }
+    }
+  ],
+  "formula": "Subject + cannot bring + reflexive pronoun + to + base verb",
+  "example": "She could not bring herself to delete the final message.",
+  "exampleZh": "她怎樣也下不了決心刪去最後一則訊息。",
+  "source": {
+    "pageCount": 16,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "answerPages": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "file": "ss368.pdf",
+    "briefPage": 23,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "47a926aa2a15b2bd78ae5e3638bf93499f6f34bf2d739d6f095abe38d13e9924",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss368.0b394813c81a7fce433ace90781df344.bin",
+    "bytes": 3411072,
+    "sha256": "0b394813c81a7fce433ace90781df3441135205e8f1d8850a21514c0e74898ac",
+    "ranges": {
+      "ss368-example-01": [
+        0,
+        29376,
+        "2ce8fee7d6c2281b6744e1feb50fd70a5a9b913ec1ef31c42a3cdea156d264e9"
+      ],
+      "ss368-example-02": [
+        29376,
+        24384,
+        "4ac06f1fa47cc969d8fbbced2083ddb6ba6079fa00f3ce646629efb3377e5fdc"
+      ],
+      "ss368-q01:prompt": [
+        53760,
+        20160,
+        "e25c2bc5871587aac516990e207f43b1318b01dd6a246df1b0a0e14237f215d9"
+      ],
+      "ss368-q01:answer": [
+        73920,
+        21504,
+        "0b4fc4f783e456552cefcfb748131acce19158ac9d334c244529e111947ce821"
+      ],
+      "ss368-q02:prompt": [
+        95424,
+        22848,
+        "a20b95715c9ec3af791a23bec0e7a997b7eb78b8ac18dec056658d81ebb50eff"
+      ],
+      "ss368-q02:answer": [
+        118272,
+        22464,
+        "6c81f0e52398d12aeee38cee746bb5d36dbb8c2a288f8252e50908fcd79dbd26"
+      ],
+      "ss368-q03:prompt": [
+        140736,
+        20928,
+        "b740dcdbc669bb1885e12dbc7badff0af3b0644f5ed15b2f6010b561d4ca2715"
+      ],
+      "ss368-q03:answer": [
+        161664,
+        24192,
+        "9a0f0e761766b1fc8f4850b884fb72dbb4a8cbfcdb1d1b41c34ff85916f8b26a"
+      ],
+      "ss368-q04:prompt": [
+        185856,
+        23040,
+        "9ace7ffd8013cfe9badd53438ef3b20ea614d4f7cd05a53fd3cf1bf8153496d8"
+      ],
+      "ss368-q04:answer": [
+        208896,
+        24192,
+        "fe413045a5bc538f2eacbec025762c475e6ee2268efb717eb4096750d29e1998"
+      ],
+      "ss368-q05:prompt": [
+        233088,
+        22656,
+        "1cd0cfcb178492661e7d8ddf3cc8ff65490a23c0fb08330d84fff07b148b8f55"
+      ],
+      "ss368-q05:answer": [
+        255744,
+        26688,
+        "3391824b2bb0347c0030aa858d7c9d3ac1caa06f969aae36ca41d896465e0b85"
+      ],
+      "ss368-q06:prompt": [
+        282432,
+        23616,
+        "3797df127bad8f7ac3fa07893aab8f9b2b124fff02bc14c8069b1b9beba9069e"
+      ],
+      "ss368-q06:answer": [
+        306048,
+        24384,
+        "cb8341d206f1bfbaba8ab04bd8764d1461608f1acf286558d2b883a1e21f402b"
+      ],
+      "ss368-q07:prompt": [
+        330432,
+        24960,
+        "b0793a2c3d613bcda0436f126c1db7f0c6d9291b3d6d3aad9c465eb1e62126a4"
+      ],
+      "ss368-q07:answer": [
+        355392,
+        26304,
+        "9fc899e2f26f10f6ac9765acfd9aa94bb582a5ba95b6d4703af5efbec7f3e169"
+      ],
+      "ss368-q08:prompt": [
+        381696,
+        22080,
+        "62483d2e8053c350e5f900c4c4e17d84884ba53116f1afe9d34dc3a039de17d3"
+      ],
+      "ss368-q08:answer": [
+        403776,
+        24960,
+        "ae9203564a5c7ef3ab8e5ccfe443523d1e406b0dd867cc85f19026bb89c1f750"
+      ],
+      "ss368-q09:prompt": [
+        428736,
+        20736,
+        "2f150c3b8f47b5036ea02e1e070df11b4deaaa42a9c18612864490115f366905"
+      ],
+      "ss368-q09:answer": [
+        449472,
+        24192,
+        "0edf63d88de25e4f906d3167566291a8c1bebd2ee76304accabe92423d1027c6"
+      ],
+      "ss368-q10:prompt": [
+        473664,
+        26496,
+        "3670488b3959b0efa3282a9435a7ba48b6f4275d1d2c941d82310babd368c395"
+      ],
+      "ss368-q10:answer": [
+        500160,
+        27072,
+        "e9dfa4b61c29967d8b847d41c9c265cba539a47e711409318e5849d71fa16375"
+      ],
+      "ss368-q11:prompt": [
+        527232,
+        25920,
+        "ce2d3663c7f3de29d99191234b5c66fa79e09d10d01e950b35b18bb58f176a13"
+      ],
+      "ss368-q11:answer": [
+        553152,
+        27456,
+        "30e61b79c2118761dc88844a7b75a81f46f4eb4a079b67a156a3c244c7148483"
+      ],
+      "ss368-q12:prompt": [
+        580608,
+        27264,
+        "2c4cffe654f31f041a1f2e1bf080175f60e53abcc3038ce476b9a2c1c6926b81"
+      ],
+      "ss368-q12:answer": [
+        607872,
+        29952,
+        "5bf723dcd73e242e1781d0871487127e3fb14bc2875a8bcd9f5befea2b81b269"
+      ],
+      "ss368-q13:prompt": [
+        637824,
+        19776,
+        "de28fc5888f2d471c704465669ac3bd9438cc4e176cd147a5701fa04b7f88951"
+      ],
+      "ss368-q13:answer": [
+        657600,
+        29760,
+        "0a9814e535dec318fce9915192cea8693d7bd501e18967d7c80aa96da1fedea2"
+      ],
+      "ss368-q14:prompt": [
+        687360,
+        30336,
+        "b305650896e1d2639e45161d37872b85beb68f7e1802858dc709b20e4850811f"
+      ],
+      "ss368-q14:answer": [
+        717696,
+        31872,
+        "21ed3cf7c05629403f86bcd3ad9c45b4c8de753ada06e06c04b7fa617ea91355"
+      ],
+      "ss368-q15:prompt": [
+        749568,
+        29568,
+        "a2b39beecbff4e06f4dfcbe29c4df7a913fc36b57556baa13be133e8a99e72c5"
+      ],
+      "ss368-q15:answer": [
+        779136,
+        27072,
+        "0d19956803f79330782c12aca089909b27af8e0d08c3345cb036847a682fb4cd"
+      ],
+      "ss368-q16:prompt": [
+        806208,
+        29952,
+        "0ac9271d79f4ce0a7d9b5454aa05789ae6e33c2f782617edac72887ae327e77e"
+      ],
+      "ss368-q16:answer": [
+        836160,
+        33408,
+        "b28e23ea1994f6740693c68fd193032da11937e3869225ede0856184e08e4454"
+      ],
+      "ss368-q17:prompt": [
+        869568,
+        38400,
+        "3730c70b893b7d43620be83de5861f86b7290b0e53b41d78d0e6ccbcbae00c1b"
+      ],
+      "ss368-q17:answer": [
+        907968,
+        39168,
+        "31809d085b4e0f6c5fa74a6cb9e3756d07fd3615ef35df147a11e3dd53df545b"
+      ],
+      "ss368-q18:prompt": [
+        947136,
+        21120,
+        "114fb334b7719facff283ac377b831d660ad7c4b3ebaa8695807de2cb5fdb0c1"
+      ],
+      "ss368-q18:answer": [
+        968256,
+        31296,
+        "54171ced9148e1e2da600aee56b0d83f5ce307a162ef9c3b42aa82ddcde8df3f"
+      ],
+      "ss368-q19:prompt": [
+        999552,
+        32064,
+        "0441452eabf4cba5892a079b438fb0674338394fa09526336f064bc7ab44dc5e"
+      ],
+      "ss368-q19:answer": [
+        1031616,
+        32832,
+        "f6a8286ff9be3eff9de1c5b8cba857809b1ad6fc0caa4fa7727054d9d4cfef48"
+      ],
+      "ss368-q20:prompt": [
+        1064448,
+        31104,
+        "3711f09e5b0955bc12fe921ef3aa17f1c8e5321ab4399703b56f64f061bee522"
+      ],
+      "ss368-q20:answer": [
+        1095552,
+        34368,
+        "77853dbac50a27e82c9dcdafd22eaf5453c57ca411d47c35b480f9a44467d154"
+      ],
+      "ss368-q21:prompt": [
+        1129920,
+        33984,
+        "f173ff53df0c7566e3cb909fcb85830e59c9425e48fe80ad9b2bdc88435b73e6"
+      ],
+      "ss368-q21:answer": [
+        1163904,
+        35136,
+        "b2e3cd28375fc70a5b9641901d50f164896655dd3d198b1ff7e71bb6d748d138"
+      ],
+      "ss368-q22:prompt": [
+        1199040,
+        27072,
+        "39936af0163a5b066a7271c6e2b084cf63f1660f5b0e2d7d9d121990f2fc93fa"
+      ],
+      "ss368-q22:answer": [
+        1226112,
+        37824,
+        "1eaf946267a961d558aa1fd75899c94434689550b1aab81904103f7c9113b340"
+      ],
+      "ss368-q23:prompt": [
+        1263936,
+        30720,
+        "24f3e6ede47c18016e3b4d9e6087bcd2b9d7504440b9ffb94d133584342549db"
+      ],
+      "ss368-q23:answer": [
+        1294656,
+        34752,
+        "a7a818f1671e3e7e23a2e3c836eda2560b6c252f277d6cd7069abe88484b2d8d"
+      ],
+      "ss368-q24:prompt": [
+        1329408,
+        35712,
+        "6dbce374a48644fb742b7dc5a45242059c8be3c0ca01058b641f30adc511701c"
+      ],
+      "ss368-q24:answer": [
+        1365120,
+        33216,
+        "1fab97ac05c19d7c1d06d4abc37317e43ef0ce7e5fa9cae87b4a0023245bb5d2"
+      ],
+      "ss368-q25:prompt": [
+        1398336,
+        37056,
+        "aaecdc0a07e11a169079ecde6a757bfeb93e01149c5703a47ec3ec1a588191df"
+      ],
+      "ss368-q25:answer": [
+        1435392,
+        35712,
+        "bcfd54eb1c21dd8b2ec88d5e39651d815707e9c7e4af219b7fc2829db29eac62"
+      ],
+      "ss368-q26:prompt": [
+        1471104,
+        31872,
+        "14e7c43a4f48a26ce68ec54cff88967c8db23af611ecd837fd9c4e77e1938535"
+      ],
+      "ss368-q26:answer": [
+        1502976,
+        34368,
+        "ae6963d8725dfb1bcf4f5704819464c179e7a6bcaaa772bad594ecfb20d9d14c"
+      ],
+      "ss368-q27:prompt": [
+        1537344,
+        33984,
+        "0d4c1a57c9c5a8d4907748a26b24c6126f623dc929b3c61253e29edb34709516"
+      ],
+      "ss368-q27:answer": [
+        1571328,
+        29568,
+        "65cf8ab0c25269090c439373fa207e07ca983c4d913dd25cdb5e50976290871e"
+      ],
+      "ss368-q28:prompt": [
+        1600896,
+        33984,
+        "be77a3ec48a5c840bc5205608202642e2458d90dabae0c9f79ba60bc649aa9cc"
+      ],
+      "ss368-q28:answer": [
+        1634880,
+        37248,
+        "331d0f684437145d35ab1cbf6baf618a3a3befe7186357a986a7f36c61fae930"
+      ],
+      "ss368-q29:prompt": [
+        1672128,
+        24000,
+        "66de284c3e3db713af5536ba4d6f5c5c8fbe2acfd0d037451cb38770a7aeb0f8"
+      ],
+      "ss368-q29:answer": [
+        1696128,
+        36096,
+        "d90d6727cc5eb52341d8bff8a19654da61f2eb5b6221f2055469f6468f814156"
+      ],
+      "ss368-q30:prompt": [
+        1732224,
+        32256,
+        "14657222f1890f68f9af6d7809251fef0b966b98ef1d0429ed8775eaae51c464"
+      ],
+      "ss368-q30:answer": [
+        1764480,
+        35136,
+        "5345c7e93fef42e6a3ec342c217ed9b2734810f1b420c44afe1cc9a923312a42"
+      ],
+      "ss368-q31:prompt": [
+        1799616,
+        39360,
+        "0cdb907c70618e9f6799555fbb9d32391faa439c3ff0c000ac440f7567f1e39b"
+      ],
+      "ss368-q31:answer": [
+        1838976,
+        39936,
+        "9f2268b2bf9859fed776beb29434dfd245c00030d2727a213510a9a13f32ab91"
+      ],
+      "ss368-q32:prompt": [
+        1878912,
+        29760,
+        "3427fbe702b11d8566aa30d0f1015070593ad489b1b39bcb5442cbe0f2225d49"
+      ],
+      "ss368-q32:answer": [
+        1908672,
+        34368,
+        "dc024dab3f883b6a5a9f502944b376dbdd1574b694bf843d08b10255a175d96f"
+      ],
+      "ss368-q33:prompt": [
+        1943040,
+        37440,
+        "076044fbc60231dafbdacccba98e33f0a37d057199502397bc033aeffcec0b15"
+      ],
+      "ss368-q33:answer": [
+        1980480,
+        37248,
+        "7dd92804e6ea098be31a4c71c1266c1eb5b8a8db084827949a08935de9d9af58"
+      ],
+      "ss368-q34:prompt": [
+        2017728,
+        36480,
+        "2e3627315827647be086f0b3f64ffab9a20610334d87e733c762bbaa9930821e"
+      ],
+      "ss368-q34:answer": [
+        2054208,
+        37248,
+        "61d1e5fcd651047ae14d4efc76350068bdac87437304df247d87370b2825dfef"
+      ],
+      "ss368-q35:prompt": [
+        2091456,
+        40704,
+        "46fbe1972cea5f0da0ed0c406d685646bb7bfef1b4e8dfb92a351c6aab14d86c"
+      ],
+      "ss368-q35:answer": [
+        2132160,
+        41280,
+        "a9d7b41581604fbb534b36f3d072b9aa6a303e92d2f7e7b795138986e98d97fd"
+      ],
+      "ss368-q36:prompt": [
+        2173440,
+        37632,
+        "6d51d57381b4df8ac21607d36cd73a62fcaa3ee0109cb3723faec67006013cbe"
+      ],
+      "ss368-q36:answer": [
+        2211072,
+        36096,
+        "315fd47a67ca787ba4e71100ba2ec5cac232f63c1f76cdc763b19b458e8349b4"
+      ],
+      "ss368-q37:prompt": [
+        2247168,
+        37248,
+        "e5170d1d5b6d911a0e5f5b8d6ceebd69337049ddf3c80e2f3ad97b878cfee35e"
+      ],
+      "ss368-q37:answer": [
+        2284416,
+        40320,
+        "b9520c84322d911ee04ff6d14a00ffd5da674115c98242fc09a11e9ea942ac12"
+      ],
+      "ss368-q38:prompt": [
+        2324736,
+        32064,
+        "033ba81bfacfacc08e1f8521279995e8a28c891f6be8f23bbaf5366d300d57d1"
+      ],
+      "ss368-q38:answer": [
+        2356800,
+        42816,
+        "e524cfb3b3c3f1b75478842152878aba0b25afa89f8c7778ce4b8e51b20d4a2a"
+      ],
+      "ss368-q39:prompt": [
+        2399616,
+        38400,
+        "073b72868108f9d2502d085e6ad46ef71f3a6a1f73b14512c99fffcc577b4be2"
+      ],
+      "ss368-q39:answer": [
+        2438016,
+        39360,
+        "298604588fb6f87f9a9111fac6a27391fd04cefe78f36efa80e3a9ac928c520a"
+      ],
+      "ss368-q40:prompt": [
+        2477376,
+        35520,
+        "11d97d34ff9fde10b6097689ce96ecd0ebc0b6624883a6949aa63a22ab06a330"
+      ],
+      "ss368-q40:answer": [
+        2512896,
+        38016,
+        "1e1703096a00e9476470b01549d4bb3255442133800f9ee795963d80726b1ca2"
+      ],
+      "ss368-q41:prompt": [
+        2550912,
+        40512,
+        "d1d36fcdda0b6b4e9f6533a4429ffc00bbd9cf1b9cd50554355566431c43680a"
+      ],
+      "ss368-q41:answer": [
+        2591424,
+        39360,
+        "b19dbed8d60a282bf5f51b483802272385b5622f78a1dbe6b58f4903efb21b3b"
+      ],
+      "ss368-q42:prompt": [
+        2630784,
+        40896,
+        "13afebd7991bd1aca0189aae62526880c10de3fc6c3cca88c040533c725ad122"
+      ],
+      "ss368-q42:answer": [
+        2671680,
+        44352,
+        "66b8184687db8af28e2742b964c98213adc1226a1bba39f7a5dc9418ecbc3501"
+      ],
+      "ss368-q43:prompt": [
+        2716032,
+        46656,
+        "95f47016c0e9d7100a4535525ce0956cad8f953782a7b4f18051aa9df17feb81"
+      ],
+      "ss368-q43:answer": [
+        2762688,
+        47808,
+        "67ad21b8e442b6c0a6b9dcc668cdbd4a506591dc2210501dc41a07bc6a4186c8"
+      ],
+      "ss368-q44:prompt": [
+        2810496,
+        37440,
+        "c880d02dc452cd1bb986bebbb474815af93dcc81cb17983db32c1e57f95a9831"
+      ],
+      "ss368-q44:answer": [
+        2847936,
+        40512,
+        "97a77a75ffff85165f9e4b28f86fd50df84928fb2ba3540ef7ad05a9cd56dac5"
+      ],
+      "ss368-q45:prompt": [
+        2888448,
+        43584,
+        "277e0e20b842b8b58bfc6b3ace43d97d2816b0be7d252b75155533a38739b518"
+      ],
+      "ss368-q45:answer": [
+        2932032,
+        40512,
+        "29a222c974107765e4ed13b2728cb7e47109bf7458af98f81b982cfb3a96ee09"
+      ],
+      "ss368-q46:prompt": [
+        2972544,
+        33984,
+        "ffd5cf10533ffa4b7f0ac5c88e77d7c3536d5c5731e8ebcbbf90590e359fdab2"
+      ],
+      "ss368-q46:answer": [
+        3006528,
+        45504,
+        "f9ddacdf68064911b1e67e14eeffba64e7533d60e500d2564ac02cde3aca5a28"
+      ],
+      "ss368-q47:prompt": [
+        3052032,
+        45312,
+        "1d11b77d76ffa170ec53c1e4bf3f2b14d3d2c7ff182eccb0d41dcb88599e6d53"
+      ],
+      "ss368-q47:answer": [
+        3097344,
+        46272,
+        "f67305c67a9d4019477b966f82007d780eed063d430307489dd687c87855c675"
+      ],
+      "ss368-q48:prompt": [
+        3143616,
+        39552,
+        "42e872301716f69c3b782b3919a0584e628831e35388bfceafb6c7296996fee0"
+      ],
+      "ss368-q48:answer": [
+        3183168,
+        41664,
+        "4b635dc8fb91590969f31067b5669b0401e75bc3ac12f8c1159a8782dd5814d2"
+      ],
+      "ss368-q49:prompt": [
+        3224832,
+        42240,
+        "2f91d605d8bf8e7f1992deb02ac2d715a2489e62ee629bf0267e92a507cb9bab"
+      ],
+      "ss368-q49:answer": [
+        3267072,
+        43584,
+        "bc26f7451e39081edc92c4600243787b84e475ef3b78f7fd20838816c7799680"
+      ],
+      "ss368-q50:prompt": [
+        3310656,
+        47808,
+        "9b4ea52ba8b3eb8a81ceafd4023ec306c3ce9ffa880b1d9a861f484eb752c42f"
+      ],
+      "ss368-q50:answer": [
+        3358464,
+        52608,
+        "051915fcbc166bc810b61168f0edb3a03f8bb7c7fcc93eb3a009257525feddae"
+      ]
+    }
+  }
+}

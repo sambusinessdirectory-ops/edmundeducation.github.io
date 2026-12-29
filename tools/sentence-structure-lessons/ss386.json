@@ -1,0 +1,1782 @@
+{
+  "id": "ss386",
+  "order": 386,
+  "slug": "not-so-much-as-without",
+  "title": "「not so much as / without so much as」表示連最基本的動作也沒有做",
+  "titleZh": "「not so much as / without so much as」表示連最基本的動作也沒有做",
+  "titleEn": "Using “not so much as” and “without so much as” to stress an omission",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss386-formula-01",
+      "formula": "Subject + did not so much as + base verb",
+      "labelEn": "Emphasising an omitted action",
+      "labelZh": "強調沒有做的事"
+    },
+    {
+      "id": "ss386-formula-02",
+      "formula": "Main clause + without so much as + V-ing",
+      "labelEn": "Showing what someone did and what they left out",
+      "labelZh": "交代做了甚麼，卻省略了哪一步"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss386-example-01",
+      "en": "He did not so much as apologise.",
+      "zh": "他連一句道歉也沒有說。",
+      "highlight": "did not so much as apologise"
+    },
+    {
+      "id": "ss386-example-02",
+      "en": "She left without so much as saying goodbye.",
+      "zh": "她連再見也沒有說一聲就走了。",
+      "highlight": "without so much as saying goodbye"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss386-benefit-01",
+      "zh": "說「He did not apologise.」只交代事實。加上「so much as」便能讓人聽出，在你看來，道歉已是最低限度應做的事，對方竟然連這一步也省掉了。",
+      "en": "“He did not apologise” reports what happened. Adding “so much as” shows that you thought an apology was the least he could offer and that even this was missing.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss386-benefit-02",
+      "zh": "描述某人匆忙離開時，用「without so much as」便能把離開和沒有道別放在同一句裏。讀者從人物的舉動便能感受到那一刻的氣氛。",
+      "en": "When you describe a hurried departure, “without so much as” links leaving with the missing goodbye. That detail helps readers sense the mood of the moment.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss386-benefit-03",
+      "zh": "這個句型也可以表達驚訝或欣賞。例如「She finished the climb without so much as stopping for a rest.」讓人知道你原以為她至少要停下來休息一次。",
+      "en": "The expression can convey surprise or admiration. “She finished the climb without so much as stopping for a rest” shows that you expected her to need at least one break.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss386-benefit-04",
+      "zh": "如果重點是沒有做的事，用 did not 的句式可以直接點出來。若讀者還需要知道當事人做了甚麼，則可以先交代主要動作，再補上令人意外的細節。",
+      "en": "Use the form with “did not” to focus directly on the missing action. If readers also need to know what the person did, give that action first and then add the surprising detail.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss386-rule-01",
+      "zh": "本課兩種句式都表示連一個很小的動作也沒有做。原句通常有 even、once 或「the least」等提示。只說某人沒有做某事，未必已經包含這種語氣。",
+      "en": "Both patterns stress the absence of even a small action. Look for clues such as “even”, “once” or “the least”. A plain negative statement may lack this emphasis.",
+      "examples": [
+        "He did not even reply.",
+        "He did not so much as reply."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss386-rule-02",
+      "zh": "若題目只強調沒有做的事，用「did not so much as」接原形動詞。過去的時間已由 did 表示，所以 went 要還原為 go，said 要還原為 say。",
+      "en": "For a single omitted action, put a base verb after “did not so much as”. “Did” already marks past time. Change “went” back to “go” and “said” to “say”.",
+      "examples": [
+        "He never even said thanks.",
+        "He did not so much as say thanks."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss386-rule-03",
+      "zh": "若同一個人做了一件事，卻連另一個動作也沒有做，先保留做了的事，再接「without so much as + V-ing」。without 已表示沒有，後面毋須加 not。",
+      "en": "When someone did one thing but omitted even a small second action, keep the completed action first. Add “without so much as” and the -ing form. “Without” already gives the negative meaning.",
+      "examples": [
+        "She took my seat without even asking.",
+        "She took my seat without so much as asking."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss386-rule-04",
+      "zh": "用 without 連接時，前後兩個動作要屬於同一個人。若原句有另一個人做了某事，則保留那部分，再用「did not so much as」指出誰沒有作出反應。",
+      "en": "With “without”, the same person performs the first action and omits the second. If someone else does the first action, keep that part and use “did not so much as” with the person who failed to react.",
+      "examples": [
+        "I called his name, but he did not so much as turn round."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss386-rule-05",
+      "zh": "原句有「not even」時，so much as 已代替 even。若原句還有 once、a word 或「for a second」等具體資料，請保留，讓讀者知道連多小的動作也沒有發生。",
+      "en": "“So much as” replaces “even” in “not even”. Retain details such as “once”, “a word” and “for a second” to show how small the missing action was.",
+      "examples": [
+        "He did not so much as look up once.",
+        "She walked past without so much as pausing for a second."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss386-rule-06",
+      "zh": "若原句用「not even a glance」等名詞短語，可以找出相應的動詞，例如 glance、smile 或 nod。改寫前看清楚是誰沒有做這個動作，再按句式選用原形或 -ing 形式。",
+      "en": "With a noun phrase such as “not even a glance”, find the matching verb, for example “glance”, “smile” or “nod”. Identify who omitted the action and choose the base verb or the -ing form to fit your pattern.",
+      "examples": [
+        "He did not even give me a nod.",
+        "He did not so much as nod to me."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss386-rule-07",
+      "zh": "本課回顧過去的事。「Don't so much as touch it.」是禁止對方觸碰。「So much as touch it, and the alarm will sound.」則是警告對方輕輕一碰也會有後果。",
+      "en": "This exercise looks back at what happened. “Don't so much as touch it” forbids even a touch. “So much as touch it, and the alarm will sound” warns of the consequence of even that small action.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "每題改寫成一句。若只強調某人沒有做的事，或前後的動作涉及不同主語，請用「did not so much as + 原形動詞」。",
+      "若同一個人做了一件事，卻連另一個動作也沒有做，請先寫主要動作，再用「without so much as + V-ing」。若有人轉述事情，請按他所說的內容判斷誰做了甚麼，並保留原句的時間和細節。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each item as one sentence. Use “did not so much as + base verb” for a single omitted action or when the two actions have different subjects.",
+      "If one person did something but omitted even a small second action, give the main action first and use “without so much as + V-ing”. In reported speech, compare the actions inside the report. Keep the time and details.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss386-q01",
+      "number": 1,
+      "prompt": "He did not even smile.",
+      "promptZh": "他連笑也沒有笑一下。",
+      "starter": "He",
+      "answer": "He did not so much as smile.",
+      "answerZh": "他連笑也沒有笑一下。",
+      "highlight": "did not so much as smile",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q02",
+      "number": 2,
+      "prompt": "She never even waved.",
+      "promptZh": "她連手也沒有揮一下。",
+      "starter": "She",
+      "answer": "She did not so much as wave.",
+      "answerZh": "她連手也沒有揮一下。",
+      "highlight": "did not so much as wave",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q03",
+      "number": 3,
+      "prompt": "They did not even try.",
+      "promptZh": "他們連試也沒有試。",
+      "starter": "They",
+      "answer": "They did not so much as try.",
+      "answerZh": "他們連試也沒有試。",
+      "highlight": "did not so much as try",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q04",
+      "number": 4,
+      "prompt": "I left without even looking back.",
+      "promptZh": "我連頭也沒有回就走了。",
+      "starter": "I",
+      "answer": "I left without so much as looking back.",
+      "answerZh": "我連頭也沒有回就走了。",
+      "highlight": "without so much as looking back",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q05",
+      "number": 5,
+      "prompt": "Tom did not even knock.",
+      "promptZh": "湯姆連門也沒有敲。",
+      "starter": "Tom",
+      "answer": "Tom did not so much as knock.",
+      "answerZh": "湯姆連門也沒有敲。",
+      "highlight": "did not so much as knock",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q06",
+      "number": 6,
+      "prompt": "We never even tasted the soup.",
+      "promptZh": "我們連湯也沒有嚐一口。",
+      "starter": "We",
+      "answer": "We did not so much as taste the soup.",
+      "answerZh": "我們連湯也沒有嚐一口。",
+      "highlight": "did not so much as taste",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q07",
+      "number": 7,
+      "prompt": "The boys ran off without even asking.",
+      "promptZh": "男孩們連問也沒有問就跑走了。",
+      "starter": "The",
+      "answer": "The boys ran off without so much as asking.",
+      "answerZh": "男孩們連問也沒有問就跑走了。",
+      "highlight": "without so much as asking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q08",
+      "number": 8,
+      "prompt": "Not once did the baby cry.",
+      "promptZh": "嬰兒一次也沒有哭過。",
+      "starter": "The",
+      "answer": "The baby did not so much as cry once.",
+      "answerZh": "嬰兒連一次也沒有哭過。",
+      "highlight": "did not so much as cry once",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q09",
+      "number": 9,
+      "prompt": "You did not even say thanks.",
+      "promptZh": "你連一聲多謝也沒有說。",
+      "starter": "You",
+      "answer": "You did not so much as say thanks.",
+      "answerZh": "你連一聲多謝也沒有說。",
+      "highlight": "did not so much as say thanks",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q10",
+      "number": 10,
+      "prompt": "The dog slept on without even moving.",
+      "promptZh": "狗兒連動也沒有動一下，繼續睡覺。",
+      "starter": "The",
+      "answer": "The dog slept on without so much as moving.",
+      "answerZh": "狗兒連動也沒有動一下，繼續睡覺。",
+      "highlight": "without so much as moving",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q11",
+      "number": 11,
+      "prompt": "Lily walked past. She did not even say hello.",
+      "promptZh": "莉莉走了過去。她連招呼也沒有打。",
+      "starter": "Lily",
+      "answer": "Lily walked past without so much as saying hello.",
+      "answerZh": "莉莉走過時連招呼也沒有打。",
+      "highlight": "without so much as saying hello",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q12",
+      "number": 12,
+      "prompt": "The driver never even slowed down.",
+      "promptZh": "司機連減速也沒有。",
+      "starter": "The",
+      "answer": "The driver did not so much as slow down.",
+      "answerZh": "司機連減速也沒有。",
+      "highlight": "did not so much as slow down",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q13",
+      "number": 13,
+      "prompt": "He did not give me even a glance.",
+      "promptZh": "他連看也沒有看我一眼。",
+      "starter": "He",
+      "answer": "He did not so much as glance at me.",
+      "answerZh": "他連看也沒有看我一眼。",
+      "highlight": "did not so much as glance",
+      "acceptedAnswers": [
+        "He did not so much as give me a glance."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss386-q14",
+      "number": 14,
+      "prompt": "The guests sat down without even taking off their coats.",
+      "promptZh": "客人連外套也沒有脫便坐下來。",
+      "starter": "The",
+      "answer": "The guests sat down without so much as taking off their coats.",
+      "answerZh": "客人連外套也沒有脫便坐下來。",
+      "highlight": "without so much as taking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q15",
+      "number": 15,
+      "prompt": "Not once did I check my phone.",
+      "promptZh": "我一次也沒有查看手機。",
+      "starter": "I",
+      "answer": "I did not so much as check my phone once.",
+      "answerZh": "我連一次也沒有查看手機。",
+      "highlight": "did not so much as check my phone",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q16",
+      "number": 16,
+      "prompt": "I greeted her, but she did not even look up.",
+      "promptZh": "我跟她打招呼，她卻連頭也沒有抬。",
+      "starter": "I",
+      "answer": "I greeted her, but she did not so much as look up.",
+      "answerZh": "我跟她打招呼，她卻連頭也沒有抬。",
+      "highlight": "did not so much as look up",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q17",
+      "number": 17,
+      "prompt": "We reached the top and did not even stop to rest on the way.",
+      "promptZh": "我們到了山頂，沿途連停下來休息也沒有。",
+      "starter": "We",
+      "answer": "We reached the top without so much as stopping to rest.",
+      "answerZh": "我們上山途中連停下來休息也沒有，便到了山頂。",
+      "highlight": "without so much as stopping to rest",
+      "acceptedAnswers": [
+        "We reached the top without so much as stopping to rest on the way."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q18",
+      "number": 18,
+      "prompt": "Did Dad even open the box? No, he did not.",
+      "promptZh": "爸爸有沒有打開盒子？他連打開也沒有。",
+      "starter": "Dad",
+      "answer": "Dad did not so much as open the box.",
+      "answerZh": "爸爸連盒子也沒有打開。",
+      "highlight": "did not so much as open",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q19",
+      "number": 19,
+      "prompt": "Both children finished lunch. They had not even spoken during the meal.",
+      "promptZh": "兩個孩子吃完了午飯。他們吃飯時連話也沒有說。",
+      "starter": "Both",
+      "answer": "Both children finished lunch without so much as speaking.",
+      "answerZh": "兩個孩子吃完午飯，期間連話也沒有說。",
+      "highlight": "without so much as speaking",
+      "acceptedAnswers": [
+        "Both children finished lunch without so much as speaking during the meal."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q20",
+      "number": 20,
+      "prompt": "The coach never even mentioned the score.",
+      "promptZh": "教練連比數也沒有提及。",
+      "starter": "The",
+      "answer": "The coach did not so much as mention the score.",
+      "answerZh": "教練連比數也沒有提及。",
+      "highlight": "did not so much as mention",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q21",
+      "number": 21,
+      "prompt": "The crowd cheered, but the singer never even turned round.",
+      "promptZh": "觀眾歡呼，歌手卻連身也沒有轉過來。",
+      "starter": "The",
+      "answer": "The crowd cheered, but the singer did not so much as turn round.",
+      "answerZh": "觀眾歡呼，歌手卻連身也沒有轉過來。",
+      "highlight": "did not so much as turn round",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q22",
+      "number": 22,
+      "prompt": "The cashier handed me my change without even a smile.",
+      "promptZh": "收銀員找錢給我時，臉上連一絲笑容也沒有。",
+      "starter": "The",
+      "answer": "The cashier handed me my change without so much as smiling.",
+      "answerZh": "收銀員找錢給我時連笑也沒有笑一下。",
+      "highlight": "without so much as smiling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q23",
+      "number": 23,
+      "prompt": "We did not even see the sea during our holiday.",
+      "promptZh": "我們度假期間連海也沒有看見。",
+      "starter": "We",
+      "answer": "We did not so much as see the sea during our holiday.",
+      "answerZh": "我們度假期間連海也沒有看見。",
+      "highlight": "did not so much as see the sea",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q24",
+      "number": 24,
+      "prompt": "When his name was called, Harry did not even blink.",
+      "promptZh": "有人叫到夏利的名字時，他連眼也沒有眨一下。",
+      "starter": "When",
+      "answer": "When his name was called, Harry did not so much as blink.",
+      "answerZh": "有人叫到夏利的名字時，他連眼也沒有眨一下。",
+      "highlight": "did not so much as blink",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q25",
+      "number": 25,
+      "prompt": "The cyclist went through the gate and did not even slow down.",
+      "promptZh": "踩單車的人穿過大閘，連減速也沒有。",
+      "starter": "The",
+      "answer": "The cyclist went through the gate without so much as slowing down.",
+      "answerZh": "踩單車的人連減速也沒有就穿過大閘。",
+      "highlight": "without so much as slowing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q26",
+      "number": 26,
+      "prompt": "I walked out. I did not even thank our host.",
+      "promptZh": "我走了出去。我連向主人家道謝也沒有。",
+      "starter": "I",
+      "answer": "I walked out without so much as thanking our host.",
+      "answerZh": "我連一聲多謝也沒跟主人家說便走了出去。",
+      "highlight": "without so much as thanking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss386-q27",
+      "number": 27,
+      "prompt": "Did the guide even point out the oldest painting? No, she did not.",
+      "promptZh": "導賞員有沒有指出哪幅畫最古老？她連這一點也沒有指出來。",
+      "starter": "The",
+      "answer": "The guide did not so much as point out the oldest painting.",
+      "answerZh": "導賞員連最古老的那幅畫也沒有指出來。",
+      "highlight": "did not so much as point out",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q28",
+      "number": 28,
+      "prompt": "The waiter cleared the table without even asking if we had finished.",
+      "promptZh": "侍應連問也沒有問我們是否吃完便收拾桌子。",
+      "starter": "The",
+      "answer": "The waiter cleared the table without so much as asking if we had finished.",
+      "answerZh": "侍應連問也沒有問我們是否吃完便收拾桌子。",
+      "highlight": "without so much as asking if",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q29",
+      "number": 29,
+      "prompt": "Not once did the players complain about the heat.",
+      "promptZh": "球員一次也沒有抱怨天氣炎熱。",
+      "starter": "The",
+      "answer": "The players did not so much as complain once about the heat.",
+      "answerZh": "球員連一次也沒有抱怨天氣炎熱。",
+      "highlight": "did not so much as complain once",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q30",
+      "number": 30,
+      "prompt": "I offered to help, but my brother did not even answer me.",
+      "promptZh": "我主動提出幫忙，哥哥卻連回應也沒有。",
+      "starter": "I",
+      "answer": "I offered to help, but my brother did not so much as answer me.",
+      "answerZh": "我主動提出幫忙，哥哥卻連回應也沒有。",
+      "highlight": "did not so much as answer",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q31",
+      "number": 31,
+      "prompt": "She went to bed without even a word to us.",
+      "promptZh": "她連一句話也沒有跟我們說就睡了。",
+      "starter": "She",
+      "answer": "She went to bed without so much as saying a word to us.",
+      "answerZh": "她連一句話也沒有跟我們說就睡了。",
+      "highlight": "without so much as saying a word",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q32",
+      "number": 32,
+      "prompt": "When the prize was handed to him, the winner never even nodded.",
+      "promptZh": "得獎者接過獎品時，連頭也沒有點一下。",
+      "starter": "When",
+      "answer": "When the prize was handed to him, the winner did not so much as nod.",
+      "answerZh": "得獎者接過獎品時，連頭也沒有點一下。",
+      "highlight": "did not so much as nod",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q33",
+      "number": 33,
+      "prompt": "The driver pulled away. He had not even checked the mirror.",
+      "promptZh": "司機開車離去。他事前連倒後鏡也沒有看。",
+      "starter": "The",
+      "answer": "The driver pulled away without so much as checking the mirror.",
+      "answerZh": "司機連倒後鏡也沒有看便開車離去。",
+      "highlight": "without so much as checking",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q34",
+      "number": 34,
+      "prompt": "The children asked for directions, but the guard did not even point the way.",
+      "promptZh": "孩子們問路，保安員卻連方向也沒有指一下。",
+      "starter": "The",
+      "answer": "The children asked for directions, but the guard did not so much as point the way.",
+      "answerZh": "孩子們問路，保安員卻連方向也沒有指一下。",
+      "highlight": "did not so much as point the way",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q35",
+      "number": 35,
+      "prompt": "We crossed the stream and did not even get our feet wet.",
+      "promptZh": "我們走過小溪，連雙腳也沒有弄濕。",
+      "starter": "We",
+      "answer": "We crossed the stream without so much as getting our feet wet.",
+      "answerZh": "我們走過小溪，連雙腳也沒有弄濕。",
+      "highlight": "without so much as getting",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q36",
+      "number": 36,
+      "prompt": "Did my aunt even unpack her bag that night? No, she did not.",
+      "promptZh": "姨母那晚有沒有打開行李整理一下？她連這件事也沒有做。",
+      "starter": "My",
+      "answer": "My aunt did not so much as unpack her bag that night.",
+      "answerZh": "姨母那晚連行李也沒有打開整理。",
+      "highlight": "did not so much as unpack",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q37",
+      "number": 37,
+      "prompt": "They agreed to the new terms without even reading the first page.",
+      "promptZh": "他們連第一頁也沒有看便同意新條款。",
+      "starter": "They",
+      "answer": "They agreed to the new terms without so much as reading the first page.",
+      "answerZh": "他們連第一頁也沒有看便同意新條款。",
+      "highlight": "without so much as reading",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q38",
+      "number": 38,
+      "prompt": "Anna says her neighbour did not even offer to help move the boxes.",
+      "promptZh": "安娜說，鄰居連提出幫忙搬箱子也沒有。",
+      "starter": "Anna",
+      "answer": "Anna says her neighbour did not so much as offer to help move the boxes.",
+      "answerZh": "安娜說，鄰居連提出幫忙搬箱子也沒有。",
+      "highlight": "did not so much as offer",
+      "acceptedAnswers": [
+        "Anna says that her neighbour did not so much as offer to help move the boxes."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q39",
+      "number": 39,
+      "prompt": "Not once during the argument did the teacher raise her voice.",
+      "promptZh": "爭論期間，老師一次也沒有提高聲線。",
+      "starter": "The",
+      "answer": "The teacher did not so much as raise her voice once during the argument.",
+      "answerZh": "爭論期間，老師連一次也沒有提高聲線。",
+      "highlight": "did not so much as raise",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss386-q40",
+      "number": 40,
+      "prompt": "The director ended the meeting without even a mention of the missing money.",
+      "promptZh": "主管結束會議時，連一句關於失款的話也沒有說。",
+      "starter": "The",
+      "answer": "The director ended the meeting without so much as mentioning the missing money.",
+      "answerZh": "主管結束會議時，連失款一事也沒有提及。",
+      "highlight": "without so much as mentioning",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss386-q41",
+      "number": 41,
+      "prompt": "We sent three emails, but the hotel did not even confirm that it had received them.",
+      "promptZh": "我們發了三封電郵，酒店卻連確認收妥也沒有。",
+      "starter": "We",
+      "answer": "We sent three emails, but the hotel did not so much as confirm that it had received them.",
+      "answerZh": "我們發了三封電郵，酒店卻連確認收妥也沒有。",
+      "highlight": "did not so much as confirm",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss386-q42",
+      "number": 42,
+      "prompt": "The editor said the writer had left without even collecting the papers on the desk.",
+      "promptZh": "編輯說，作者連書桌上的文件也沒有取走便離開了。",
+      "starter": "The",
+      "answer": "The editor said the writer had left without so much as collecting the papers on the desk.",
+      "answerZh": "編輯說，作者連書桌上的文件也沒有取走便離開了。",
+      "highlight": "without so much as collecting",
+      "acceptedAnswers": [
+        "The editor said that the writer had left without so much as collecting the papers on the desk."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss386-q43",
+      "number": 43,
+      "prompt": "My cousins stayed with us for a week. They never even offered to wash up.",
+      "promptZh": "表兄弟在我們家住了一星期。他們連提出幫忙洗碗也沒有。",
+      "starter": "My",
+      "answer": "My cousins stayed with us for a week without so much as offering to wash up.",
+      "answerZh": "表兄弟在我們家住了一星期，連提出幫忙洗碗也沒有。",
+      "highlight": "without so much as offering",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss386-q44",
+      "number": 44,
+      "prompt": "When the match was stopped for the third time, the captain did not even look surprised.",
+      "promptZh": "比賽第三次暫停時，隊長連一點驚訝的神情也沒有。",
+      "starter": "When",
+      "answer": "When the match was stopped for the third time, the captain did not so much as look surprised.",
+      "answerZh": "比賽第三次暫停時，隊長連一點驚訝的神情也沒有。",
+      "highlight": "did not so much as look surprised",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss386-q45",
+      "number": 45,
+      "prompt": "The school changed the date of the concert without even telling the pupils who were performing.",
+      "promptZh": "學校更改了音樂會的日期，連參與演出的學生也沒有通知。",
+      "starter": "The",
+      "answer": "The school changed the date of the concert without so much as telling the pupils who were performing.",
+      "answerZh": "學校更改了音樂會的日期，連參與演出的學生也沒有通知。",
+      "highlight": "without so much as telling",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss386-q46",
+      "number": 46,
+      "prompt": "Did the manager even ask why so many customers had complained? No, he did not.",
+      "promptZh": "經理有沒有問過為甚麼那麼多顧客投訴？他連問也沒有問。",
+      "starter": "The",
+      "answer": "The manager did not so much as ask why so many customers had complained.",
+      "answerZh": "經理連為甚麼有那麼多顧客投訴也沒有問。",
+      "highlight": "did not so much as ask why",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss386-q47",
+      "number": 47,
+      "prompt": "Our pianist played the whole piece from memory and never even glanced at the music.",
+      "promptZh": "我們的鋼琴家憑記憶彈完整首樂曲，連樂譜也沒有看一眼。",
+      "starter": "Our",
+      "answer": "Our pianist played the whole piece from memory without so much as glancing at the music.",
+      "answerZh": "我們的鋼琴家憑記憶彈完整首樂曲，連樂譜也沒有看一眼。",
+      "highlight": "without so much as glancing",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss386-q48",
+      "number": 48,
+      "prompt": "The baby dropped a spoon right beside the dog, but the dog did not even lift its head.",
+      "promptZh": "嬰兒把匙羹掉在狗兒身旁，狗兒卻連頭也沒有抬。",
+      "starter": "The",
+      "answer": "The baby dropped a spoon right beside the dog, but the dog did not so much as lift its head.",
+      "answerZh": "嬰兒把匙羹掉在狗兒身旁，狗兒卻連頭也沒有抬。",
+      "highlight": "did not so much as lift",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss386-q49",
+      "number": 49,
+      "prompt": "The guest walked past the people who had organised the party without even a nod to them.",
+      "promptZh": "賓客從籌辦派對的人身旁走過，連向他們點一下頭也沒有。",
+      "starter": "The",
+      "answer": "The guest walked past the people who had organised the party without so much as nodding to them.",
+      "answerZh": "賓客從籌辦派對的人身旁走過，連向他們點一下頭也沒有。",
+      "highlight": "without so much as nodding",
+      "acceptedAnswers": [
+        "The guest walked past the people who had organised the party without so much as giving them a nod."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    },
+    {
+      "id": "ss386-q50",
+      "number": 50,
+      "prompt": "Some passengers said the driver went past their stop without even looking at the people waiting there.",
+      "promptZh": "有些乘客說，司機駛過他們的車站，連看也沒有看在那裏候車的人一眼。",
+      "starter": "Some",
+      "answer": "Some passengers said the driver went past their stop without so much as looking at the people waiting there.",
+      "answerZh": "有些乘客說，司機駛過他們的車站，連看也沒有看在那裏候車的人一眼。",
+      "highlight": "without so much as looking at",
+      "acceptedAnswers": [
+        "Some passengers said that the driver went past their stop without so much as looking at the people waiting there."
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 11,
+        "questionPage": 11,
+        "promptZhPage": 11,
+        "starterPage": 11,
+        "answerNumberPage": 15,
+        "answerPage": 15,
+        "answerZhPage": 15
+      }
+    }
+  ],
+  "formula": "Subject + did not so much as + base verb",
+  "example": "He did not so much as apologise.",
+  "exampleZh": "他連一句道歉也沒有說。",
+  "source": {
+    "pageCount": 15,
+    "lessonPages": [
+      1,
+      2,
+      3
+    ],
+    "exercisePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "answerPages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "ss386.pdf",
+    "briefPage": 41,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "1f96afdf4609684913d4ad005eb2feb3b12c830a1163760972cbe643d1ea1668",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss386.b9888335e82d6397b232447c9f7fb437.bin",
+    "bytes": 3223872,
+    "sha256": "b9888335e82d6397b232447c9f7fb4374c3ead7046fc3504efb72c685485cd83",
+    "ranges": {
+      "ss386-example-01": [
+        0,
+        23424,
+        "42a6f84c28db0c1380d067b34d342b4e8cee56182e773b7ed8c2bab105830f92"
+      ],
+      "ss386-example-02": [
+        23424,
+        26304,
+        "f67eb2177c6b75bdddf98220b37de6f5c511d877a80f76d838328bb65ee90ba6"
+      ],
+      "ss386-q01:prompt": [
+        49728,
+        19008,
+        "f9004059a65b70df50c9e798df45054b4f9f8062b0bb006f0e1341079797ea31"
+      ],
+      "ss386-q01:answer": [
+        68736,
+        20736,
+        "41c4e8dd151aa6bc29604b06cffaa79f6e1cff6f0cb4552b4fc2cb9ce97835d5"
+      ],
+      "ss386-q02:prompt": [
+        89472,
+        17856,
+        "842cc795a262692f40685df5e5de5fb0e7c51ba4a98dd72251ce446f967eb5ac"
+      ],
+      "ss386-q02:answer": [
+        107328,
+        21120,
+        "4923f19a0beb977f83c28e5d447c88f601a8a1824219984be2a39da045c2b479"
+      ],
+      "ss386-q03:prompt": [
+        128448,
+        18816,
+        "73d50006d15b877dfb319110b184a163b90571f9b31ad7a339ba7b380189d124"
+      ],
+      "ss386-q03:answer": [
+        147264,
+        21120,
+        "c77070aaa2f044f89de3af1c6a211743852dd39357a5c9468491ba407a75701c"
+      ],
+      "ss386-q04:prompt": [
+        168384,
+        22080,
+        "fffcdc14477f0eceec23e16da18f8e67b84dc1ed6b56571b3cf0963a9c3fd670"
+      ],
+      "ss386-q04:answer": [
+        190464,
+        24384,
+        "8da2520e5eba28b30a03404e1dea02cadf98c296306fb736f2d836c634bcd923"
+      ],
+      "ss386-q05:prompt": [
+        214848,
+        18624,
+        "73276979f93d2ffa8bd00b0420a9ddfa1b590ce795bd0e2b790f5c7181b1ffd9"
+      ],
+      "ss386-q05:answer": [
+        233472,
+        21120,
+        "24dca7343c88e84ead467e72901889c883f0a8850288135bdd1c3a382f21d4ff"
+      ],
+      "ss386-q06:prompt": [
+        254592,
+        21696,
+        "775e6fac0664e5e7a1fbad317c4a271cc03508cc9b27a113b78d3d46df939601"
+      ],
+      "ss386-q06:answer": [
+        276288,
+        23808,
+        "02a11bef9fcd0a3a66105b4cc65f2ad54595e2b4dfbc5bf5a8771bb31934a999"
+      ],
+      "ss386-q07:prompt": [
+        300096,
+        24768,
+        "209ddd23fcd0451eecce695b73e972be8a61c6e71fb64f842eedf2139c960b2c"
+      ],
+      "ss386-q07:answer": [
+        324864,
+        26496,
+        "cac5ff61606ac13569b051d64d315f82f371125f9e584813eaff121074cd9c8a"
+      ],
+      "ss386-q08:prompt": [
+        351360,
+        20352,
+        "98902684771304c8ee596012079c4e82acf71c1af785a4ffa1b4b41bcaa2085e"
+      ],
+      "ss386-q08:answer": [
+        371712,
+        25728,
+        "7147b23e16cd866472a23c0922d38ef4e3a1304b703d00ad45cd7b7eade9b700"
+      ],
+      "ss386-q09:prompt": [
+        397440,
+        20544,
+        "15ae02d185fd6514f2cbad38afe85ce7528b6c1153b378748aa13004a7986fe7"
+      ],
+      "ss386-q09:answer": [
+        417984,
+        22464,
+        "34441a47edda84dc03b7c1e6dfc22b2e3ccffcb9e3090dc354eb9d54c2c51b02"
+      ],
+      "ss386-q10:prompt": [
+        440448,
+        24192,
+        "640b1bdb9c26663b916e13b2a4c7910b27f8e9eabf4237344393cafa6b6d1b2e"
+      ],
+      "ss386-q10:answer": [
+        464640,
+        26496,
+        "f4fe2d329ff72eedd6947672c33396626044f682d499cf88e735c8444e09fcbd"
+      ],
+      "ss386-q11:prompt": [
+        491136,
+        28224,
+        "84b124785cd8f3d88c17bda5884e34dcd1e2319bb619e25118ad18040ff64a1a"
+      ],
+      "ss386-q11:answer": [
+        519360,
+        28992,
+        "231518eb571bcae2e40c97157a42362a4ae3116a0e1be81a9c84c77b467620f2"
+      ],
+      "ss386-q12:prompt": [
+        548352,
+        23424,
+        "5e5e9bce5ec324b9951d5d1477c420bc0e5b4ea58dae5db8d83106c9ff0d65be"
+      ],
+      "ss386-q12:answer": [
+        571776,
+        25152,
+        "f22ddfb600b6fb0e0decc8727e645d1e78c047ae4e4e0a372fd443c47ae30843"
+      ],
+      "ss386-q13:prompt": [
+        596928,
+        21696,
+        "96c8ba30b6fb448f647c61a5ef901dc3eac5a3abe843c8460c7cca3f766b65ae"
+      ],
+      "ss386-q13:answer": [
+        618624,
+        23040,
+        "f63d71fa7acf4067d3696c8771f3bfb199d7f6f3e58817765ee207aa24b007a9"
+      ],
+      "ss386-q14:prompt": [
+        641664,
+        31296,
+        "c5004a1bd001c547518e4819b8643fbf2ec24fa7b3643348a69a0c63a91b8ca9"
+      ],
+      "ss386-q14:answer": [
+        672960,
+        33408,
+        "66226160aacee905a8f7e28d4ff0b4ff5e30b81443faaf0a1f0807d4995dc215"
+      ],
+      "ss386-q15:prompt": [
+        706368,
+        21312,
+        "aee4aed83c18ba8ca208a2efb72f02a9ef87e9cdd4c681dfa08674e3c2124032"
+      ],
+      "ss386-q15:answer": [
+        727680,
+        25728,
+        "65118629e4cf6c3139cb2020e5202cb0ddbee08e920ab645129eb64f35875896"
+      ],
+      "ss386-q16:prompt": [
+        753408,
+        24768,
+        "4fa255a8f7d5bbbdf0648eaf5bad96e089bea99279f0d6f8d8cee2905bf899c0"
+      ],
+      "ss386-q16:answer": [
+        778176,
+        27456,
+        "549b47d7af0b181cb9a886daf8a8892408021ba0a301c0a08bef3fd8378dd602"
+      ],
+      "ss386-q17:prompt": [
+        805632,
+        31104,
+        "cdc74b5406250ce80af8637c4459a0c9782a179121ee5b2f331a9ad88f3aaef8"
+      ],
+      "ss386-q17:answer": [
+        836736,
+        28224,
+        "a2802321924076116be54cfcf25ab74c4e0d56b6a1e3f525a9f0415fb12eb97d"
+      ],
+      "ss386-q18:prompt": [
+        864960,
+        28416,
+        "530eb4fa96bdf6a266ec4dac6367bd6d3ff54a22992a208ab7b22ba076b8ad69"
+      ],
+      "ss386-q18:answer": [
+        893376,
+        24768,
+        "b06477321726b288a77468a2a2a5191591cb9638efcfd5c5b0e7d177151568dc"
+      ],
+      "ss386-q19:prompt": [
+        918144,
+        36480,
+        "7b0e5e0b12996d4fa489cc4244742e3a9cceb75d7bde914b96665aef44dacf10"
+      ],
+      "ss386-q19:answer": [
+        954624,
+        29184,
+        "2a7baf2e5e8975ea3ef54bac4522bdf83fee6a30beeb5d375d08187b2b498867"
+      ],
+      "ss386-q20:prompt": [
+        983808,
+        24384,
+        "64d99d05a05e10f33445e1185c92c52c8683cc5c3e48342f080e2b5cf277ae7d"
+      ],
+      "ss386-q20:answer": [
+        1008192,
+        26880,
+        "349be2434d8bcc51d42752546ad01d6f34afdfb7c3c181bb31738a1fb747b0e9"
+      ],
+      "ss386-q21:prompt": [
+        1035072,
+        32064,
+        "9ba3728dd0fae0fbfb7d38ceed41f782185164a726f0f96ec35a1f88bc0322bf"
+      ],
+      "ss386-q21:answer": [
+        1067136,
+        34560,
+        "c4994919cd441c3cf3a5e8b3f8803047dbaf7ea510c86395618ce2481702429a"
+      ],
+      "ss386-q22:prompt": [
+        1101696,
+        30144,
+        "6503f49e66bc6aa6505466f025a43079488234e817fa4081c714416e3c4fed6c"
+      ],
+      "ss386-q22:answer": [
+        1131840,
+        32640,
+        "ef96308ab0e3db3ca18a364b804d49b4097f96a1b177cd56972a76968009eaea"
+      ],
+      "ss386-q23:prompt": [
+        1164480,
+        25536,
+        "cc9cdb671fe0bef364b7dba365fc7723c9bf559ccd3976c79546a850b3e018b8"
+      ],
+      "ss386-q23:answer": [
+        1190016,
+        28800,
+        "327e148aa556583aa7994db0c77a0776c5fb2110d1f18fd4cac0bd292d4748dc"
+      ],
+      "ss386-q24:prompt": [
+        1218816,
+        28800,
+        "1a55f0e8b059c1016317823ab80b746eafc87cfc213d92f03f1b13488f7f031b"
+      ],
+      "ss386-q24:answer": [
+        1247616,
+        30528,
+        "7f154e3c1537b11571412ec0ba74e5d0f01dae9a4a4689105cdbed9583be4315"
+      ],
+      "ss386-q25:prompt": [
+        1278144,
+        32640,
+        "f57ad33a6fdafb14cb672219ee6b67b884ea7144567d5b2a067f36666cd48728"
+      ],
+      "ss386-q25:answer": [
+        1310784,
+        33216,
+        "612573a1cc77e951f59f72da06143469231d4b3c9312e5978c8a6506607b2c4a"
+      ],
+      "ss386-q26:prompt": [
+        1344000,
+        26112,
+        "063a9b385bd8784d7e59d2b4e1de4fc416da74ec37974c11066c64859c9f2baa"
+      ],
+      "ss386-q26:answer": [
+        1370112,
+        28224,
+        "9811cef092631dbe2badaeba42b517480171c86c3966e5bae9def5f27900b1c2"
+      ],
+      "ss386-q27:prompt": [
+        1398336,
+        38400,
+        "c095748618c474f57f3466ad7fc8515da24f4f2f68997d99838454fb402a1590"
+      ],
+      "ss386-q27:answer": [
+        1436736,
+        31680,
+        "260314fb4e1b944e607a78f0a5a958226c9e98ab1c911247e1addd41112f83af"
+      ],
+      "ss386-q28:prompt": [
+        1468416,
+        34752,
+        "9c41b0d834d5c6cdaaec3fce5995d2b8a56590d244a017e6bd9971cb5fb33147"
+      ],
+      "ss386-q28:answer": [
+        1503168,
+        37056,
+        "e23f0626b33359bd34adf77b5ba75864706bda1b7d2256494a7fe7405bd1ccb8"
+      ],
+      "ss386-q29:prompt": [
+        1540224,
+        26688,
+        "1ce27988b387d0921ab47a5b64ec9be43b033203ead06d480caa20b78e442cd6"
+      ],
+      "ss386-q29:answer": [
+        1566912,
+        32064,
+        "ae510d509e9f7a2922b4770848f67124d44a17551d6aacb71cbcfbd10208b163"
+      ],
+      "ss386-q30:prompt": [
+        1598976,
+        30144,
+        "fa9e2ba99e1eee838eb40383e97bea4d9cabdbcdebc0a69e94e8e0c5f7f2e749"
+      ],
+      "ss386-q30:answer": [
+        1629120,
+        32832,
+        "579941cbb20c8c139407b966889f4fbe5203169658453bccdb4c0c774b9bbc78"
+      ],
+      "ss386-q31:prompt": [
+        1661952,
+        25344,
+        "4d1375ee57477c6f051210c1d7fc8cf84bffd9d1418f3543b85db6c6dcd7e2ac"
+      ],
+      "ss386-q31:answer": [
+        1687296,
+        31104,
+        "83de8bac711182b403c365de65f5a82cd850a1b0eebc8af7d7210d45c60bc8c9"
+      ],
+      "ss386-q32:prompt": [
+        1718400,
+        32832,
+        "c08d596352268347bcc0cbdba17c0fb26a00da8b3318a7fa25451867a1e53be9"
+      ],
+      "ss386-q32:answer": [
+        1751232,
+        35328,
+        "0bc1402e4d221ed0e7bb83805f2c371bd6fa59d65c7ca86f7e2510fdd6183c15"
+      ],
+      "ss386-q33:prompt": [
+        1786560,
+        30144,
+        "88c416f4657408a2d42996851547c2561989f490f126da010eb7c65134a07d06"
+      ],
+      "ss386-q33:answer": [
+        1816704,
+        31104,
+        "49b9a6ed0f7463a4b2652d8833a28b2b356499f1a8154c8a6739bb2b3605312e"
+      ],
+      "ss386-q34:prompt": [
+        1847808,
+        39744,
+        "ccf998f60e7689af76dd7f536cf098af7b90a50fbaebd9d6a882d51949704dc7"
+      ],
+      "ss386-q34:answer": [
+        1887552,
+        42624,
+        "135855529ba83ded56ef54fb9897ad2dce819c63a66ed635d8a20ea7807b727d"
+      ],
+      "ss386-q35:prompt": [
+        1930176,
+        28608,
+        "39b08b9884a264bcf3e7a63328349692a9c68486a24602f108047a87a3ede226"
+      ],
+      "ss386-q35:answer": [
+        1958784,
+        32256,
+        "7fd83467b4c130a93fecf982a175740acd5e468c2a57bb37a89ce7980988b9f3"
+      ],
+      "ss386-q36:prompt": [
+        1991040,
+        34752,
+        "5ffc5aeb772edf0b44296ce9a293c1d6bbc2c95ac982ea1fbdedbbc3df5f3fb7"
+      ],
+      "ss386-q36:answer": [
+        2025792,
+        29952,
+        "d687621d3e9d90b12434feffbb6791e795909604253ba4163fbeeb2b70460820"
+      ],
+      "ss386-q37:prompt": [
+        2055744,
+        33984,
+        "127b5a310156f9d7e23ddabe5b1694043c1828a8e051928ca38fb28934e0b8f7"
+      ],
+      "ss386-q37:answer": [
+        2089728,
+        36864,
+        "aae1adfe929c28b4c5a79988c065c0ace56cb242721bfa60d9c49cb30b2d0f61"
+      ],
+      "ss386-q38:prompt": [
+        2126592,
+        34176,
+        "5b0366944b808fc3c49333511b80b484ed7e6ef1b69317ea873a7d215fd2dbdd"
+      ],
+      "ss386-q38:answer": [
+        2160768,
+        36480,
+        "a06af775d3f2cb4b1bf7d37526ee062c2c4208e4fe8b7a786233d21228b371fe"
+      ],
+      "ss386-q39:prompt": [
+        2197248,
+        32256,
+        "a1475cdfdf4379b2c06d53dca09fb3c98be6debab38e23d57a8c8cddff6af70c"
+      ],
+      "ss386-q39:answer": [
+        2229504,
+        37056,
+        "7950bd0baf1c0f935f3e72d05280361536bc1f612a7d91cbe03e1269fbe6a451"
+      ],
+      "ss386-q40:prompt": [
+        2266560,
+        38208,
+        "dc970e0649710a7853bb02a12b56c3c496f7da9eb0c99452a406558d74bb366a"
+      ],
+      "ss386-q40:answer": [
+        2304768,
+        39168,
+        "d56a5539f24cb4c39b9a9ee053f5e42e75ab7ccf1e68afd5a9cda374bc75694d"
+      ],
+      "ss386-q41:prompt": [
+        2343936,
+        43584,
+        "29cf7ba428dc98e4ceb89562d6e7608f5ceabcc8d94ae1661dc5b0ed9732f955"
+      ],
+      "ss386-q41:answer": [
+        2387520,
+        46464,
+        "66cea5703dd2a649de71319596ca0bbd103f9c793469e0f504a1969a052342c2"
+      ],
+      "ss386-q42:prompt": [
+        2433984,
+        41856,
+        "4fc4ecca9cf3878b2259b697465424182a264ab95f486662f3f2301b4d5f5d8b"
+      ],
+      "ss386-q42:answer": [
+        2475840,
+        43968,
+        "7cd38389f8f8f6da8ecdb7b3d342ddb3adb1c24f3f644d29ae4f904423f702f0"
+      ],
+      "ss386-q43:prompt": [
+        2519808,
+        36672,
+        "9604a1ec7b0ec9fdc152e071b2d8e82ce7799531f85e0d79fa9f011e22f23cf9"
+      ],
+      "ss386-q43:answer": [
+        2556480,
+        38208,
+        "b64fe2bb354a5bdac6fa4dbf069844c42a7512ff3d8b751fcc73d2dca9c3b30a"
+      ],
+      "ss386-q44:prompt": [
+        2594688,
+        40704,
+        "131ae397bc99863be7d62a2b55f6d6b4439db54b9c810f0b3c78e629c4f374f5"
+      ],
+      "ss386-q44:answer": [
+        2635392,
+        43200,
+        "aea32ecf2f8bf757b4932c13a5e211a2cf41bc492e25fb3b5461bfd5c9c9882f"
+      ],
+      "ss386-q45:prompt": [
+        2678592,
+        44544,
+        "01ae6a943f5e3bc56c872b6bf8571e81506e4d8d131a58d414c3e6af8cdc0f85"
+      ],
+      "ss386-q45:answer": [
+        2723136,
+        48000,
+        "b1490b14759d97c736252f693ead504a4f9247d030e35cd2fba63c2bd2529e7f"
+      ],
+      "ss386-q46:prompt": [
+        2771136,
+        44352,
+        "ea374c3fb8f4e0bcef726fa4032310f22dbee45eaf4f10a154868de2d794c794"
+      ],
+      "ss386-q46:answer": [
+        2815488,
+        38400,
+        "0092aa937033a925746654204207848c4ca689867b5163a1f79752ac33b4d7d9"
+      ],
+      "ss386-q47:prompt": [
+        2853888,
+        40704,
+        "51f7fbffb88698476699e1fca6b22453608063176076591d1e0865229b0a10ae"
+      ],
+      "ss386-q47:answer": [
+        2894592,
+        44160,
+        "85551c671161ba35a6330615074724a17e6d4522066bd6d9aaa6c00054bd4244"
+      ],
+      "ss386-q48:prompt": [
+        2938752,
+        44352,
+        "144bdca890c3c0cf8e64f3ada1b71ecee631440f1c94eb1a06c63e9d0e7c1f85"
+      ],
+      "ss386-q48:answer": [
+        2983104,
+        47808,
+        "830fb7ec85dc379d7ee6d1dc6aa2a0b0975157f904ec43c44c7d69ee97f8131a"
+      ],
+      "ss386-q49:prompt": [
+        3030912,
+        43584,
+        "a0c1ab45ac1700b7cb936e72bffd8b16956841958293bfc2ae1e1d1b92908182"
+      ],
+      "ss386-q49:answer": [
+        3074496,
+        46464,
+        "11208f7a4671abc3ff13baec0c1a7040661f350cbac8cdf4a1b2df531dcea400"
+      ],
+      "ss386-q50:prompt": [
+        3120960,
+        49728,
+        "c02f255d1f63f9653ad74880e488e4a04551361e7b045fb6b699275509020f95"
+      ],
+      "ss386-q50:answer": [
+        3170688,
+        53184,
+        "62b5d395fbbe59e3891544561a2362bb75ee900e994cecc7d2fea959a2e667ce"
+      ]
+    }
+  }
+}

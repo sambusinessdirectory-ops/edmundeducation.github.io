@@ -1,0 +1,1731 @@
+{
+  "id": "ss374",
+  "order": 374,
+  "slug": "be-at-a-loss-to",
+  "title": "「be at a loss to + 動詞」表示困惑或不知如何回答",
+  "titleZh": "「be at a loss to + 動詞」表示困惑或不知如何回答",
+  "titleEn": "Using “be at a loss to …” to express puzzlement",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss374-formula-01",
+      "formula": "Subject + am / is / are / was / were at a loss to + base verb",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss374-example-01",
+      "en": "Investigators were at a loss to explain the missing data.",
+      "zh": "調查人員當時完全無法解釋為何有資料遺失。",
+      "highlight": "were at a loss to explain"
+    },
+    {
+      "id": "ss374-example-02",
+      "en": "I am at a loss to understand why the price has doubled.",
+      "zh": "我實在不明白為甚麼價錢升了一倍。",
+      "highlight": "am at a loss to understand"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss374-benefit-01",
+      "zh": "面對投訴時，單說「I didn't respond to the complaint.」未必能交代原因。「I was at a loss to respond to the complaint.」讓人知道我當時想不到怎樣回應。",
+      "en": "“I didn't respond to the complaint” leaves the reason open. “I was at a loss to respond to the complaint” tells the listener I could not work out what to say.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss374-benefit-02",
+      "zh": "報道一件奇怪的事時，你可以先說誰感到困惑，再指出是哪一部分令他想不通。第一個例句就把焦點放在調查人員無法解釋的資料遺失問題上。",
+      "en": "In a report, name the people who are puzzled and the point they cannot explain. The first example draws attention to the missing data that puzzled the investigators.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss374-benefit-03",
+      "zh": "想表達強烈疑惑時，可以用「at a loss to understand why」指出自己想不通的地方。這樣能讓對方知道應該解釋哪個決定或變化。",
+      "en": "Use “at a loss to understand why” to pinpoint what puzzles you. It gives the listener a clear idea of which decision or change needs explaining.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss374-rule-01",
+      "zh": "先按主語和時間選擇 be 的形式，再加「at a loss to」。留意介詞是 at，loss 前面要有 a，to 後面用動詞原形。",
+      "en": "Choose the form of “be” for the subject and time, then add “at a loss to”. Use “at”, keep “a” before “loss” and put a base verb after “to”.",
+      "examples": [
+        "We are at a loss to explain the empty seats.",
+        "She was at a loss to decide what to do next."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss374-rule-02",
+      "zh": "這個短語本身已有不知如何是好的意思。「could not explain」改為「was at a loss to explain」時，要去掉 could not。若在 to 前加 not，便不能表達同一個意思。",
+      "en": "The phrase itself expresses uncertainty or inability. When “could not explain” becomes “was at a loss to explain”, remove “could not”. Adding another negative changes the meaning.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss374-rule-03",
+      "zh": "選用合適的動詞。explain 表示解釋，understand 表示自己明白，describe 表示用言語形容。若原句用「account for」，要保留 for。若困難在於不知道怎樣把某件事告訴別人，可用「at a loss to know how to …」。",
+      "en": "Keep a verb that fits the difficulty. “Explain” means making something clear, “understand” means grasping it yourself and “describe” means putting it into words. Keep “for” with “account for”. If the difficulty is how to tell someone something, use “at a loss to know how to …”.",
+      "examples": [
+        "I am at a loss to account for the difference.",
+        "She was at a loss to know how to tell him the result."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss374-rule-04",
+      "zh": "動詞後面若有 why、how、where 等引導的分句，通常用主語加動詞的次序。原來的直接問句若有 did，改寫後把過去式放回主要動詞。",
+      "en": "After “why”, “how” or “where”, the subject usually comes before the verb in an inner question. If the direct question has “did”, put the past tense back on the main verb.",
+      "examples": [
+        "Why did the lights go out? We simply cannot explain it.",
+        "We are at a loss to explain why the lights went out."
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss374-rule-05",
+      "zh": "這個句型適合表示困惑。有時不能回答是因為沒有時間、規則不許或聽不到問題，這些情況本身並不表示當事人想不出答案。",
+      "en": "Use this pattern for puzzlement. A time limit, a rule against answering or a question someone cannot hear may prevent a reply even when the person knows the answer.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss374-rule-06",
+      "zh": "短語「at a loss for words」表示一時說不出話。本課在 loss 後用 to 和動詞，說明想不出怎樣做的具體事情。向人說「I am at a loss to understand why you …」有時會顯得帶有責備。",
+      "en": "“At a loss for words” means being unable to find words. Here “to” and a verb name the particular difficulty. “I am at a loss to understand why you …” can sound critical when addressed to someone.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "選用合適的 be 動詞，在「at a loss to」後寫出表示困難的動詞。若不知道怎樣把消息或真相告訴別人，請在動詞前加「know how to」。保留原意、人物、時間及時態。",
+      "若題目先問問題，再說某人無法解釋，請把問題接在 explain 後面，合併成一句陳述句。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Use the correct form of “be” and the verb describing the difficulty after “at a loss to”. If someone cannot work out how to deliver news or tell the truth, add “know how to” before that verb. Keep the meaning, people and time references.",
+      "If a question comes first and someone cannot explain the answer, put the question after “explain” to make a single statement.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss374-q01",
+      "number": 1,
+      "prompt": "I have no idea how to answer.",
+      "promptZh": "我完全不知怎樣作答。",
+      "starter": "I",
+      "answer": "I am at a loss to answer.",
+      "answerZh": "我完全不知怎樣作答。",
+      "highlight": "I am at a loss to answer.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q02",
+      "number": 2,
+      "prompt": "We can't work out how to respond.",
+      "promptZh": "我們完全不知怎樣回應。",
+      "starter": "We",
+      "answer": "We are at a loss to respond.",
+      "answerZh": "我們完全不知怎樣回應。",
+      "highlight": "We are at a loss to respond.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q03",
+      "number": 3,
+      "prompt": "He simply cannot understand the delay.",
+      "promptZh": "他實在不明白為甚麼會延誤。",
+      "starter": "He",
+      "answer": "He is at a loss to understand the delay.",
+      "answerZh": "他實在不明白為甚麼會延誤。",
+      "highlight": "He is at a loss to understand the delay.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q04",
+      "number": 4,
+      "prompt": "They are quite unable to explain the noise.",
+      "promptZh": "他們實在無法解釋那陣聲響。",
+      "starter": "They",
+      "answer": "They are at a loss to explain the noise.",
+      "answerZh": "他們實在無法解釋那陣聲響。",
+      "highlight": "They are at a loss to explain the noise.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q05",
+      "number": 5,
+      "prompt": "The girl has no idea how to describe the sound.",
+      "promptZh": "女孩完全不知怎樣形容那種聲音。",
+      "starter": "The",
+      "answer": "The girl is at a loss to describe the sound.",
+      "answerZh": "女孩完全不知怎樣形容那種聲音。",
+      "highlight": "The girl is at a loss to describe the sound.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q06",
+      "number": 6,
+      "prompt": "I cannot begin to explain it.",
+      "promptZh": "我實在無法解釋這件事。",
+      "starter": "I",
+      "answer": "I am at a loss to explain it.",
+      "answerZh": "我實在無法解釋這件事。",
+      "highlight": "I am at a loss to explain it.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q07",
+      "number": 7,
+      "prompt": "You simply cannot understand his decision.",
+      "promptZh": "你實在不明白他的決定。",
+      "starter": "You",
+      "answer": "You are at a loss to understand his decision.",
+      "answerZh": "你實在不明白他的決定。",
+      "highlight": "You are at a loss to understand his decision.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q08",
+      "number": 8,
+      "prompt": "The boys have no idea how to reply.",
+      "promptZh": "男孩們完全不知怎樣回答。",
+      "starter": "The",
+      "answer": "The boys are at a loss to reply.",
+      "answerZh": "男孩們完全不知怎樣回答。",
+      "highlight": "The boys are at a loss to reply.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q09",
+      "number": 9,
+      "prompt": "May can't work out how to describe the colour.",
+      "promptZh": "美儀實在不知怎樣形容那種顏色。",
+      "starter": "May",
+      "answer": "May is at a loss to describe the colour.",
+      "answerZh": "美儀實在不知怎樣形容那種顏色。",
+      "highlight": "May is at a loss to describe the colour.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q10",
+      "number": 10,
+      "prompt": "Our teacher is quite unable to explain the mistake.",
+      "promptZh": "老師實在無法解釋這個錯誤。",
+      "starter": "Our",
+      "answer": "Our teacher is at a loss to explain the mistake.",
+      "answerZh": "老師實在無法解釋這個錯誤。",
+      "highlight": "Our teacher is at a loss to explain the mistake.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q11",
+      "number": 11,
+      "prompt": "I was too puzzled to answer the question.",
+      "promptZh": "我當時一頭霧水，不知怎樣回答那個問題。",
+      "starter": "I",
+      "answer": "I was at a loss to answer the question.",
+      "answerZh": "我當時一頭霧水，不知怎樣回答那個問題。",
+      "highlight": "I was at a loss to answer the question.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q12",
+      "number": 12,
+      "prompt": "The children had no idea how to describe what they heard.",
+      "promptZh": "孩子們當時完全不知怎樣形容聽到的聲音。",
+      "starter": "The",
+      "answer": "The children were at a loss to describe what they heard.",
+      "answerZh": "孩子們當時完全不知怎樣形容聽到的聲音。",
+      "highlight": "The children were at a loss to describe what they heard.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q13",
+      "number": 13,
+      "prompt": "She simply could not understand the sudden change.",
+      "promptZh": "她當時實在不明白為甚麼會突然有變。",
+      "starter": "She",
+      "answer": "She was at a loss to understand the sudden change.",
+      "answerZh": "她當時實在不明白為甚麼會突然有變。",
+      "highlight": "She was at a loss to understand the sudden change.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss374-q14",
+      "number": 14,
+      "prompt": "We were quite unable to account for the extra charge.",
+      "promptZh": "我們當時實在無法解釋那筆額外收費。",
+      "starter": "We",
+      "answer": "We were at a loss to account for the extra charge.",
+      "answerZh": "我們當時實在無法解釋那筆額外收費。",
+      "highlight": "We were at a loss to account for the extra charge.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q15",
+      "number": 15,
+      "prompt": "Dan could not begin to explain his behaviour.",
+      "promptZh": "丹當時實在無法解釋自己的行為。",
+      "starter": "Dan",
+      "answer": "Dan was at a loss to explain his behaviour.",
+      "answerZh": "丹當時實在無法解釋自己的行為。",
+      "highlight": "Dan was at a loss to explain his behaviour.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q16",
+      "number": 16,
+      "prompt": "I have no clue how to explain the delay.",
+      "promptZh": "我完全不知道該怎樣解釋這次延誤。",
+      "starter": "I",
+      "answer": "I am at a loss to explain the delay.",
+      "answerZh": "我實在無法解釋這次延誤。",
+      "highlight": "I am at a loss to explain the delay.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q17",
+      "number": 17,
+      "prompt": "Why did the clock stop? The team simply cannot explain it.",
+      "promptZh": "時鐘為甚麼停了？團隊實在無法解釋。",
+      "starter": "The",
+      "answer": "The team is at a loss to explain why the clock stopped.",
+      "answerZh": "團隊實在無法解釋時鐘為甚麼停了。",
+      "highlight": "The team is at a loss to explain why the clock stopped.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q18",
+      "number": 18,
+      "prompt": "My parents couldn't work out how to respond to the news.",
+      "promptZh": "父母當時完全不知怎樣回應那個消息。",
+      "starter": "My",
+      "answer": "My parents were at a loss to respond to the news.",
+      "answerZh": "父母當時完全不知怎樣回應那個消息。",
+      "highlight": "My parents were at a loss to respond to the news.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q19",
+      "number": 19,
+      "prompt": "The visitor was too puzzled to reply to the guide.",
+      "promptZh": "訪客當時一頭霧水，不知怎樣回答導遊。",
+      "starter": "The",
+      "answer": "The visitor was at a loss to reply to the guide.",
+      "answerZh": "訪客當時一頭霧水，不知怎樣回答導遊。",
+      "highlight": "The visitor was at a loss to reply to the guide.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q20",
+      "number": 20,
+      "prompt": "We just cannot understand why the rent has risen.",
+      "promptZh": "我們實在不明白租金為甚麼上升了。",
+      "starter": "We",
+      "answer": "We are at a loss to understand why the rent has risen.",
+      "answerZh": "我們實在不明白租金為甚麼上升了。",
+      "highlight": "We are at a loss to understand why the rent has risen.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q21",
+      "number": 21,
+      "prompt": "Where had the money gone? The shopkeeper could not explain it.",
+      "promptZh": "那筆錢去了哪裏？店主當時無法解釋。",
+      "starter": "The",
+      "answer": "The shopkeeper was at a loss to explain where the money had gone.",
+      "answerZh": "店主當時實在無法解釋那筆錢去了哪裏。",
+      "highlight": "The shopkeeper was at a loss to explain where the money had gone.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q22",
+      "number": 22,
+      "prompt": "We had no idea how to describe the final few seconds.",
+      "promptZh": "我們當時完全不知怎樣形容最後幾秒的情況。",
+      "starter": "We",
+      "answer": "We were at a loss to describe the final few seconds.",
+      "answerZh": "我們當時完全不知怎樣形容最後幾秒的情況。",
+      "highlight": "We were at a loss to describe the final few seconds.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q23",
+      "number": 23,
+      "prompt": "His friends cannot begin to understand why he gave up.",
+      "promptZh": "朋友們實在不明白他為甚麼放棄。",
+      "starter": "His",
+      "answer": "His friends are at a loss to understand why he gave up.",
+      "answerZh": "朋友們實在不明白他為甚麼放棄。",
+      "highlight": "His friends are at a loss to understand why he gave up.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q24",
+      "number": 24,
+      "prompt": "I told the manager I had no idea how to explain the error.",
+      "promptZh": "我告訴經理，我當時實在無法解釋那個錯誤。",
+      "starter": "I",
+      "answer": "I told the manager I was at a loss to explain the error.",
+      "answerZh": "我告訴經理，我當時實在無法解釋那個錯誤。",
+      "highlight": "I told the manager I was at a loss to explain the error.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q25",
+      "number": 25,
+      "prompt": "The driver was quite unable to account for the missing tickets.",
+      "promptZh": "司機當時實在無法解釋那些車票為何不見了。",
+      "starter": "The",
+      "answer": "The driver was at a loss to account for the missing tickets.",
+      "answerZh": "司機當時實在無法解釋那些車票為何不見了。",
+      "highlight": "The driver was at a loss to account for the missing tickets.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q26",
+      "number": 26,
+      "prompt": "The speaker was too puzzled to answer a question from the audience.",
+      "promptZh": "講者當時很困惑，不知怎樣回答觀眾提出的問題。",
+      "starter": "The",
+      "answer": "The speaker was at a loss to answer a question from the audience.",
+      "answerZh": "講者當時很困惑，不知怎樣回答觀眾提出的問題。",
+      "highlight": "The speaker was at a loss to answer a question from the audience.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss374-q27",
+      "number": 27,
+      "prompt": "When the neighbours complained, she had no idea how to respond.",
+      "promptZh": "鄰居投訴時，她完全不知怎樣回應。",
+      "starter": "When",
+      "answer": "When the neighbours complained, she was at a loss to respond.",
+      "answerZh": "鄰居投訴時，她完全不知怎樣回應。",
+      "highlight": "When the neighbours complained, she was at a loss to respond.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q28",
+      "number": 28,
+      "prompt": "How did the dog get out? I simply can't explain it.",
+      "promptZh": "那隻狗是怎樣跑出去的？我實在無法解釋。",
+      "starter": "I",
+      "answer": "I am at a loss to explain how the dog got out.",
+      "answerZh": "我實在無法解釋那隻狗是怎樣跑出去的。",
+      "highlight": "I am at a loss to explain how the dog got out.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q29",
+      "number": 29,
+      "prompt": "The coach simply could not understand why the team had lost.",
+      "promptZh": "教練當時實在不明白球隊為甚麼會落敗。",
+      "starter": "The",
+      "answer": "The coach was at a loss to understand why the team had lost.",
+      "answerZh": "教練當時實在不明白球隊為甚麼會落敗。",
+      "highlight": "The coach was at a loss to understand why the team had lost.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q30",
+      "number": 30,
+      "prompt": "They had no idea how to break the news to their parents.",
+      "promptZh": "他們當時完全不知怎樣把消息告訴父母。",
+      "starter": "They",
+      "answer": "They were at a loss to know how to break the news to their parents.",
+      "answerZh": "他們當時完全不知怎樣把消息告訴父母。",
+      "highlight": "They were at a loss to know how to break the news to their parents.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q31",
+      "number": 31,
+      "prompt": "Even after checking the bills, we were quite unable to explain the difference.",
+      "promptZh": "即使核對過帳單，我們當時仍無法解釋當中的差額。",
+      "starter": "Even",
+      "answer": "Even after checking the bills, we were at a loss to explain the difference.",
+      "answerZh": "即使核對過帳單，我們當時仍無法解釋當中的差額。",
+      "highlight": "Even after checking the bills, we were at a loss to explain the difference.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q32",
+      "number": 32,
+      "prompt": "Nora says she simply cannot understand what her boss wants.",
+      "promptZh": "諾拉說她實在不明白上司想要甚麼。",
+      "starter": "Nora",
+      "answer": "Nora says she is at a loss to understand what her boss wants.",
+      "answerZh": "諾拉說她實在不明白上司想要甚麼。",
+      "highlight": "Nora says she is at a loss to understand what her boss wants.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q33",
+      "number": 33,
+      "prompt": "Why is the shop so quiet today? The staff cannot explain it.",
+      "promptZh": "店舖今天為甚麼那麼冷清？店員無法解釋。",
+      "starter": "The",
+      "answer": "The staff are at a loss to explain why the shop is so quiet today.",
+      "answerZh": "店員實在無法解釋店舖今天為甚麼那麼冷清。",
+      "highlight": "The staff are at a loss to explain why the shop is so quiet today.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q34",
+      "number": 34,
+      "prompt": "I couldn't work out how to tell my little brother the truth.",
+      "promptZh": "我當時完全不知怎樣把真相告訴弟弟。",
+      "starter": "I",
+      "answer": "I was at a loss to know how to tell my little brother the truth.",
+      "answerZh": "我當時完全不知怎樣把真相告訴弟弟。",
+      "highlight": "I was at a loss to know how to tell my little brother the truth.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q35",
+      "number": 35,
+      "prompt": "When asked about the trip, the pupils were quite unable to describe their first day.",
+      "promptZh": "被問及旅程時，學生完全不知怎樣形容第一天的經歷。",
+      "starter": "When",
+      "answer": "When asked about the trip, the pupils were at a loss to describe their first day.",
+      "answerZh": "被問及旅程時，學生完全不知怎樣形容第一天的經歷。",
+      "highlight": "When asked about the trip, the pupils were at a loss to describe their first day.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q36",
+      "number": 36,
+      "prompt": "The organisers have no idea how to explain why so few people came.",
+      "promptZh": "主辦單位實在無法解釋為甚麼出席的人那麼少。",
+      "starter": "The",
+      "answer": "The organisers are at a loss to explain why so few people came.",
+      "answerZh": "主辦單位實在無法解釋為甚麼出席的人那麼少。",
+      "highlight": "The organisers are at a loss to explain why so few people came.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q37",
+      "number": 37,
+      "prompt": "I just cannot understand why I was left off the guest list.",
+      "promptZh": "我實在不明白為甚麼賓客名單上沒有我的名字。",
+      "starter": "I",
+      "answer": "I am at a loss to understand why I was left off the guest list.",
+      "answerZh": "我實在不明白為甚麼賓客名單上沒有我的名字。",
+      "highlight": "I am at a loss to understand why I was left off the guest list.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q38",
+      "number": 38,
+      "prompt": "The nurse was too puzzled to answer the last question on the form.",
+      "promptZh": "護士當時很困惑，不知怎樣回答表格上的最後一條問題。",
+      "starter": "The",
+      "answer": "The nurse was at a loss to answer the last question on the form.",
+      "answerZh": "護士當時很困惑，不知怎樣回答表格上的最後一條問題。",
+      "highlight": "The nurse was at a loss to answer the last question on the form.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q39",
+      "number": 39,
+      "prompt": "My teacher said he was quite unable to account for the fall in attendance.",
+      "promptZh": "老師說他當時實在無法解釋出席率下降的原因。",
+      "starter": "My",
+      "answer": "My teacher said he was at a loss to account for the fall in attendance.",
+      "answerZh": "老師說他當時實在無法解釋出席率下降的原因。",
+      "highlight": "My teacher said he was at a loss to account for the fall in attendance.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss374-q40",
+      "number": 40,
+      "prompt": "How did the same photo appear twice? The editor cannot explain it.",
+      "promptZh": "同一張相片怎會出現兩次？編輯無法解釋。",
+      "starter": "The",
+      "answer": "The editor is at a loss to explain how the same photo appeared twice.",
+      "answerZh": "編輯實在無法解釋同一張相片怎會出現兩次。",
+      "highlight": "The editor is at a loss to explain how the same photo appeared twice.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss374-q41",
+      "number": 41,
+      "prompt": "Although the tests were repeated, the engineers could not begin to explain why the machine kept stopping.",
+      "promptZh": "儘管重複測試，工程師當時仍無法解釋機器為甚麼不斷停下來。",
+      "starter": "Although",
+      "answer": "Although the tests were repeated, the engineers were at a loss to explain why the machine kept stopping.",
+      "answerZh": "儘管重複測試，工程師當時仍無法解釋機器為甚麼不斷停下來。",
+      "highlight": "Although the tests were repeated, the engineers were at a loss to explain why the machine kept stopping.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss374-q42",
+      "number": 42,
+      "prompt": "When everyone turned to me, I simply could not find the right words.",
+      "promptZh": "大家都轉向我時，我完全不知該用甚麼字眼才合適。",
+      "starter": "When",
+      "answer": "When everyone turned to me, I was at a loss to find the right words.",
+      "answerZh": "大家都轉向我時，我完全不知該用甚麼字眼才合適。",
+      "highlight": "When everyone turned to me, I was at a loss to find the right words.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss374-q43",
+      "number": 43,
+      "prompt": "The parents told us they simply could not understand why their son had stopped drawing.",
+      "promptZh": "那對父母告訴我們，他們實在不明白兒子為甚麼不再畫畫。",
+      "starter": "The",
+      "answer": "The parents told us they were at a loss to understand why their son had stopped drawing.",
+      "answerZh": "那對父母告訴我們，他們實在不明白兒子為甚麼不再畫畫。",
+      "highlight": "The parents told us they were at a loss to understand why their son had stopped drawing.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss374-q44",
+      "number": 44,
+      "prompt": "Why had two families been given the same room? The manager was quite unable to explain it.",
+      "promptZh": "為甚麼兩個家庭獲安排入住同一個房間？經理當時實在無法解釋。",
+      "starter": "The",
+      "answer": "The manager was at a loss to explain why two families had been given the same room.",
+      "answerZh": "經理當時實在無法解釋為甚麼兩個家庭獲安排入住同一個房間。",
+      "highlight": "The manager was at a loss to explain why two families had been given the same room.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss374-q45",
+      "number": 45,
+      "prompt": "We simply could not understand why the driver had taken the longer route.",
+      "promptZh": "我們當時實在不明白司機為甚麼繞遠路。",
+      "starter": "We",
+      "answer": "We were at a loss to understand why the driver had taken the longer route.",
+      "answerZh": "我們當時實在不明白司機為甚麼繞遠路。",
+      "highlight": "We were at a loss to understand why the driver had taken the longer route.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss374-q46",
+      "number": 46,
+      "prompt": "The librarian is quite unable to account for the books that disappeared during the move.",
+      "promptZh": "圖書館職員實在無法解釋那些書為何在搬遷期間不見了。",
+      "starter": "The",
+      "answer": "The librarian is at a loss to account for the books that disappeared during the move.",
+      "answerZh": "圖書館職員實在無法解釋那些書為何在搬遷期間不見了。",
+      "highlight": "The librarian is at a loss to account for the books that disappeared during the move.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss374-q47",
+      "number": 47,
+      "prompt": "Although she knew all the guests, she simply could not explain why none of them had replied to her invitation.",
+      "promptZh": "雖然她認識所有賓客，當時卻實在無法解釋為甚麼沒有人回覆她的邀請。",
+      "starter": "Although",
+      "answer": "Although she knew all the guests, she was at a loss to explain why none of them had replied to her invitation.",
+      "answerZh": "雖然她認識所有賓客，當時卻實在無法解釋為甚麼沒有人回覆她的邀請。",
+      "highlight": "Although she knew all the guests, she was at a loss to explain why none of them had replied to her invitation.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss374-q48",
+      "number": 48,
+      "prompt": "The boys admitted they were quite unable to explain how the window had been broken.",
+      "promptZh": "男孩們承認，他們當時實在無法解釋窗戶是怎樣打破的。",
+      "starter": "The",
+      "answer": "The boys admitted they were at a loss to explain how the window had been broken.",
+      "answerZh": "男孩們承認，他們當時實在無法解釋窗戶是怎樣打破的。",
+      "highlight": "The boys admitted they were at a loss to explain how the window had been broken.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss374-q49",
+      "number": 49,
+      "prompt": "When the class asked me for an example, I simply could not think of one that would fit.",
+      "promptZh": "全班要我舉例時，我一時想不出合適的例子。",
+      "starter": "When",
+      "answer": "When the class asked me for an example, I was at a loss to think of one that would fit.",
+      "answerZh": "全班要我舉例時，我一時想不出合適的例子。",
+      "highlight": "When the class asked me for an example, I was at a loss to think of one that would fit.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss374-q50",
+      "number": 50,
+      "prompt": "How was the money spent before the project began? The organisers simply cannot explain it.",
+      "promptZh": "項目開始之前，那筆款項是怎樣花掉的？主辦單位實在無法解釋。",
+      "starter": "The",
+      "answer": "The organisers are at a loss to explain how the money was spent before the project began.",
+      "answerZh": "主辦單位實在無法解釋這筆款項在項目開始之前是怎樣花掉的。",
+      "highlight": "The organisers are at a loss to explain how the money was spent before the project began.",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Subject + am / is / are / was / were at a loss to + base verb",
+  "example": "Investigators were at a loss to explain the missing data.",
+  "exampleZh": "調查人員當時完全無法解釋為何有資料遺失。",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss374.pdf",
+    "briefPage": 29,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "515532ae16cd5c8e43daf00500e8146f6f0c9ece560d82ef5824ae6e4052fe3d",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss374.aff21245f6c79041288f02e909f64b3b.bin",
+    "bytes": 3299328,
+    "sha256": "aff21245f6c79041288f02e909f64b3b7f96708cbbc6a8c63785c92386360476",
+    "ranges": {
+      "ss374-example-01": [
+        0,
+        33216,
+        "139c7e60a9cc45700c031166ed66ca9dc6f931db8f2ed39d18911a3403d95d40"
+      ],
+      "ss374-example-02": [
+        33216,
+        31488,
+        "f00c1f7f49a7430244ecbbd2d089643c28654ee6cad2462bdea3516cd86978e4"
+      ],
+      "ss374-q01:prompt": [
+        64704,
+        21504,
+        "52f2bee8ff2e946811e9bfd5e771dcada53ccc2426f0c0af65e47d1d12b13f19"
+      ],
+      "ss374-q01:answer": [
+        86208,
+        19968,
+        "fc3405b9018b9ca472cd11104378a8999644038d56b268cda8db22181d9ad9e8"
+      ],
+      "ss374-q02:prompt": [
+        106176,
+        21696,
+        "016de45e2cf7ee2ec5dbd9d6ee566ed31c1d61d96b01bcfe22381c0d299e45ae"
+      ],
+      "ss374-q02:answer": [
+        127872,
+        19968,
+        "7eb29a41d55f83965d63f0767a0fc49dc18529134c234627edb11b7765ba01d1"
+      ],
+      "ss374-q03:prompt": [
+        147840,
+        24576,
+        "6cf09c16c2eeaf9c7ba930bdc0a7f0ab97a10e91b6f99d5764c6254cb61b9ccf"
+      ],
+      "ss374-q03:answer": [
+        172416,
+        24000,
+        "06d66a97c5fe6a7decaddbe633706e15dea6701a882c1130bafd3566eb3d6d61"
+      ],
+      "ss374-q04:prompt": [
+        196416,
+        24768,
+        "07be274de3e6c8bfd3fef92373a6bb9dbe9e88063da53cd81cb6eda413c04bc6"
+      ],
+      "ss374-q04:answer": [
+        221184,
+        23616,
+        "0d4069ddf9b40bd277bcb80aa2ba7050f6b54fef7efff403a2804d07e2f6eb0c"
+      ],
+      "ss374-q05:prompt": [
+        244800,
+        28608,
+        "33e7935718df86dc7409236d02285a248dfe71adb996aa5d9c3b2bef36a65153"
+      ],
+      "ss374-q05:answer": [
+        273408,
+        25152,
+        "cf4a100e05d1397316d61b52fd91fd23736d9c2ea974c22a41066d6fe4696412"
+      ],
+      "ss374-q06:prompt": [
+        298560,
+        21312,
+        "d9e9f3ad105fb8e2b00d71c38c892adcde09851585c5f7d2aa33c389b3d6186d"
+      ],
+      "ss374-q06:answer": [
+        319872,
+        21312,
+        "ae5cc24a518281a3cd07c3eda4c3bfc32a3d1227a2965e76513fc89171be73b4"
+      ],
+      "ss374-q07:prompt": [
+        341184,
+        25728,
+        "8e1fc62b7fd192339a3f8d5a523267f834c4aa79f888740dbae0612adda42c20"
+      ],
+      "ss374-q07:answer": [
+        366912,
+        25920,
+        "f34446c859cb55d41f514e6dcb933b2c4272c88155d12960c9144ce1bd3792d8"
+      ],
+      "ss374-q08:prompt": [
+        392832,
+        25152,
+        "a2264b5518ff3ea3fec19945b61f80fa3ef84dec2b43f0d6561f752901adf85b"
+      ],
+      "ss374-q08:answer": [
+        417984,
+        21312,
+        "1efb13a399095f4f70ea2df218c80fbcfba3b9d803d1350af3b578325aa91cbd"
+      ],
+      "ss374-q09:prompt": [
+        439296,
+        24960,
+        "1b5f0ed21ef8a2b29519cfa1fd09476c6e37c81d8ccc0c481507e74ca8f2dbe5"
+      ],
+      "ss374-q09:answer": [
+        464256,
+        23232,
+        "8fe98b8675a9b7bb6bf1e0567d52abbf73a5aa4b69ed448e4999d02db9fb6940"
+      ],
+      "ss374-q10:prompt": [
+        487488,
+        29760,
+        "dd1097efe74dc477dea58ef3e3424d0a535d1f85fec8240bc7bbb40264418d16"
+      ],
+      "ss374-q10:answer": [
+        517248,
+        27456,
+        "56a4b0a00d18bb4b3e19c8ee1f5fc037b43de3c59f94e8a1534361a1403e6e25"
+      ],
+      "ss374-q11:prompt": [
+        544704,
+        24000,
+        "a798fd9d7d52f7cde1a55efc1085422a8764a17eeac24d2dd00034c744195902"
+      ],
+      "ss374-q11:answer": [
+        568704,
+        24192,
+        "abb743bca8da41454c90be1d0fc494cebd2010fd4870555c020d2067ca8dbb65"
+      ],
+      "ss374-q12:prompt": [
+        592896,
+        31488,
+        "6f8ebf90b33ba9cff2a7cb0137b3ddeda0e825a8f4611f42002352d1bb0acd2e"
+      ],
+      "ss374-q12:answer": [
+        624384,
+        28416,
+        "da421464aaf67d839a10b0a8a3943a525cbee153c85e92032996e495dc90de82"
+      ],
+      "ss374-q13:prompt": [
+        652800,
+        27264,
+        "e75dcf39f4b6542d64bd83dc5537ca8b76792d31b660c08844f74129afff68c9"
+      ],
+      "ss374-q13:answer": [
+        680064,
+        27456,
+        "746e9f79b2fdc61f90ff2d13d14aad39e54154310bed4b5b4366c1c1d7f03dfd"
+      ],
+      "ss374-q14:prompt": [
+        707520,
+        28224,
+        "ee6097fe5acc1f4e2994b170ce2ec75298a4df98276d1a39b262e0e3918e2a51"
+      ],
+      "ss374-q14:answer": [
+        735744,
+        27264,
+        "0dacb337d54e5183b8ba59cfb2abb47abcf11ec8eff81847288c9943b18245c6"
+      ],
+      "ss374-q15:prompt": [
+        763008,
+        27456,
+        "e485e6661efe71140e4f78385886e12004dd1c8e6a72cd412c7f6e167a8f553a"
+      ],
+      "ss374-q15:answer": [
+        790464,
+        26688,
+        "8d301d1ff6b6eb1a45545b635a14de0970be04781b2aee034c221cea6b254b09"
+      ],
+      "ss374-q16:prompt": [
+        817152,
+        24960,
+        "99cead2d2926cab8efc47790ab2826761e5979856c98677386bc62ab38d25eb6"
+      ],
+      "ss374-q16:answer": [
+        842112,
+        24192,
+        "e482a5adf953443f46dda032cf8cab4d7b0e4fff4feed123cbddd41fd00a8bd8"
+      ],
+      "ss374-q17:prompt": [
+        866304,
+        32448,
+        "d40b12d8ae398cf72c979bcb8cb783259ebd87897a2a48eb1c3bfd8ecb16dc0a"
+      ],
+      "ss374-q17:answer": [
+        898752,
+        28608,
+        "4154187f2b28b5c5a87e93cb4d5749d9d69db64459b258fd804f03494a16215b"
+      ],
+      "ss374-q18:prompt": [
+        927360,
+        29760,
+        "c4c354b9d5b76c515a35be8b38755287e4c25ccceeaa9f419775e5826bc12987"
+      ],
+      "ss374-q18:answer": [
+        957120,
+        27072,
+        "52d1b1063f5b36e6c3d470044e7c3c128b2adfbb1f97ba3a639ea11170592337"
+      ],
+      "ss374-q19:prompt": [
+        984192,
+        28224,
+        "50d6f12d328e46292168028100f627488e01956fc001a332b36af425ec4303fa"
+      ],
+      "ss374-q19:answer": [
+        1012416,
+        26688,
+        "ca03b1029a6747d4e9302f64f0307786e3615a78124afd85c149d8fddbb55cf9"
+      ],
+      "ss374-q20:prompt": [
+        1039104,
+        28416,
+        "5606b5efef4d0d7ee18463bd316d9ce3e37e48d45740e70884aab9035d5ac88c"
+      ],
+      "ss374-q20:answer": [
+        1067520,
+        30336,
+        "194279105fa55254aecd80e92fc83d6c4733ce92a1217681a647eefc4ffe1768"
+      ],
+      "ss374-q21:prompt": [
+        1097856,
+        32448,
+        "f3f94c9e554678477cdb2855292464cc8d4f5e27cbb979260b48ba1480fd8558"
+      ],
+      "ss374-q21:answer": [
+        1130304,
+        31296,
+        "737e6880155d4e012af9dd9953cf252ccd9c354e82802cf44bc9960292ba267d"
+      ],
+      "ss374-q22:prompt": [
+        1161600,
+        32256,
+        "64d293a194a248d88e686a7eef4c23195812cab83c175d1fa4a8cbd3c5d261fc"
+      ],
+      "ss374-q22:answer": [
+        1193856,
+        29376,
+        "812f04b2e4dd150af4e42107702e055c6ff8417365e6d5ceb85732228a2930df"
+      ],
+      "ss374-q23:prompt": [
+        1223232,
+        31488,
+        "ea60de97ef6fee36bc7378d871ed4921a1ef5967cdfbb3554e878c0b32e59b0d"
+      ],
+      "ss374-q23:answer": [
+        1254720,
+        30912,
+        "4d22a06ed272e2b5d5a0cba4f1e7cb4b74becae340088335733e90443161d5c5"
+      ],
+      "ss374-q24:prompt": [
+        1285632,
+        33792,
+        "d4a81242854f2ffb534843eb55c0f83da9d1c549503657ac306fbeb65f31e4be"
+      ],
+      "ss374-q24:answer": [
+        1319424,
+        30528,
+        "d0d313d08c50b9af21b1cd53c4bfc5f71af5ec399ff54ecb3628b4e6824b11cb"
+      ],
+      "ss374-q25:prompt": [
+        1349952,
+        32064,
+        "1a715922d90d7191946a834d1d8e9fb8a43e6a5baab613b19573460cb6086176"
+      ],
+      "ss374-q25:answer": [
+        1382016,
+        30528,
+        "fd44ef8d999762dde1db8c5aeb638923f4b86633c695c42825b961b1a2d03c0c"
+      ],
+      "ss374-q26:prompt": [
+        1412544,
+        33984,
+        "d253abeceb2aaa5c0b62100ca8b6f3305b82507ca482dd7fe06bdf356006998b"
+      ],
+      "ss374-q26:answer": [
+        1446528,
+        33216,
+        "5cc9c13bb8943ab75eed7efe29e65b0ed0d16e74e988e355436f1ec4146dfc31"
+      ],
+      "ss374-q27:prompt": [
+        1479744,
+        33024,
+        "c15d6a241cbdc576d2fa266326282a59951b33f83e97924838b6c0a181dcc630"
+      ],
+      "ss374-q27:answer": [
+        1512768,
+        29568,
+        "fbb6bee164cd09355717c06397fe99d8c5951302d6b60868ff0c3e5c27b9f357"
+      ],
+      "ss374-q28:prompt": [
+        1542336,
+        30912,
+        "291b3b10e0c5226a239a113f81e37c24ebfcd2545a71d0585b3d513de3e8b905"
+      ],
+      "ss374-q28:answer": [
+        1573248,
+        29184,
+        "540566b6b25b3de9478524d56173968006f46a35ef835ed8fedd290c18adfada"
+      ],
+      "ss374-q29:prompt": [
+        1602432,
+        33408,
+        "29173f10329c087324897aa9f2c4ec2fa67b8933bfc45be2ddfd12de5ba0f672"
+      ],
+      "ss374-q29:answer": [
+        1635840,
+        32064,
+        "cbfeb8b03471e578e9ef439858fdb27da7b597569003283449c41314afdb9d43"
+      ],
+      "ss374-q30:prompt": [
+        1667904,
+        30528,
+        "fe97f6831e68470d3a8b9bfc212e4541779fcd0d0c26a2405c4d77357f7e35ef"
+      ],
+      "ss374-q30:answer": [
+        1698432,
+        30912,
+        "7fc9422b4dba64121953770bdf5c983948769fa4d6e0eb51982405ce5a4e3d2e"
+      ],
+      "ss374-q31:prompt": [
+        1729344,
+        38592,
+        "daf07e0a346f1e4d9fe9a7cc3c287326d410010016e351ffd530b6605f93abc5"
+      ],
+      "ss374-q31:answer": [
+        1767936,
+        36096,
+        "8f0aecebe4d8f4fbf4fc31a7165a87f036c66f597280553f2f60d8543a83fefd"
+      ],
+      "ss374-q32:prompt": [
+        1804032,
+        32256,
+        "7998e719e4c433a7fa30b2e2d267abd4af68a06047059c5fb0d458603dec7e02"
+      ],
+      "ss374-q32:answer": [
+        1836288,
+        33216,
+        "b61d36893b832061e9d7a2463d9e5fa6c3b57239751817840219c4b055491e2b"
+      ],
+      "ss374-q33:prompt": [
+        1869504,
+        35904,
+        "bd625af9e347f8307db680844ace5dbb7370ac601f8049ba417e806e82dc4ec6"
+      ],
+      "ss374-q33:answer": [
+        1905408,
+        35136,
+        "43c2c3120fb3a45c6a74a544d591213cb6fdfbba1ec8e71c6a009ca089e727a2"
+      ],
+      "ss374-q34:prompt": [
+        1940544,
+        29760,
+        "3de799f034d8b425ced2baeed5f2ce82aa970b175ae9aea8909554b390bacf3d"
+      ],
+      "ss374-q34:answer": [
+        1970304,
+        31872,
+        "c56299a1df06ecb1365b7571fb71de6aa67131fbfb3e65223a8f357fe5ad5e9e"
+      ],
+      "ss374-q35:prompt": [
+        2002176,
+        41664,
+        "0ed9239c5373b34e98767b8ad83c0e4a8ff583eb3570fa6d38e166bf2d4ed92e"
+      ],
+      "ss374-q35:answer": [
+        2043840,
+        39360,
+        "fc05b7f1c6ccb465650ac226e3afebb22cbbc1879dc90c39262d4146c10f92c9"
+      ],
+      "ss374-q36:prompt": [
+        2083200,
+        38976,
+        "357f95ea92f8aa994f64b2b53f6401a8d4c8f5393a9391c5dfe6314a74e46be2"
+      ],
+      "ss374-q36:answer": [
+        2122176,
+        35712,
+        "ef115d31c1a8194ed0cf5bfd84c1939b71dde1cca9f24e13a082450c49af70ab"
+      ],
+      "ss374-q37:prompt": [
+        2157888,
+        32448,
+        "9a38ed89558e35a918e2c70393b72d472cfb7cf978e929cc0a65d4c7a59f2d5d"
+      ],
+      "ss374-q37:answer": [
+        2190336,
+        34368,
+        "961489dfbc6c6c66cbf350551e494f186ba9992d0f5d0c7ef053f5df9edf9ca8"
+      ],
+      "ss374-q38:prompt": [
+        2224704,
+        33408,
+        "42859c04b05759e03a17804695e4834d95f6ec08e5e0ae4652400e9f2daf1e2d"
+      ],
+      "ss374-q38:answer": [
+        2258112,
+        32448,
+        "6c1ba4a137c84a24ba5226c658838ed5e8d0da33b5c460ef6350240732854a1d"
+      ],
+      "ss374-q39:prompt": [
+        2290560,
+        38400,
+        "fc3c258c4e4219d2c2679ce2897df0421d65847825b1c263d899c78115059360"
+      ],
+      "ss374-q39:answer": [
+        2328960,
+        36096,
+        "62b4638b451110d340d83fa9b7c853e5fadfecd9685c3827ab4563e560f7387b"
+      ],
+      "ss374-q40:prompt": [
+        2365056,
+        38208,
+        "48a620d1e185a6dc990d9086837340f28f6d3d345314449cc15d34af685cddfd"
+      ],
+      "ss374-q40:answer": [
+        2403264,
+        37056,
+        "074f2b3e66fe8066748d636ac1b95b517d15cbfa6193e7b60d9e992eb7223c39"
+      ],
+      "ss374-q41:prompt": [
+        2440320,
+        50496,
+        "e48e93f60da68cc5ae81b8b63136da824067a56ae6f6faffeee5ed16e2bb0d3b"
+      ],
+      "ss374-q41:answer": [
+        2490816,
+        49536,
+        "e3993c001d05123b1991501c686de7c4f0b07e77275956afa76d1f490690756b"
+      ],
+      "ss374-q42:prompt": [
+        2540352,
+        34368,
+        "fb34e7442d348aeee079189a0e1777d7d22be5ed0f4159116e534c58642ecd2d"
+      ],
+      "ss374-q42:answer": [
+        2574720,
+        34368,
+        "667e04e8460fd157ea68c259e33ab111888f72264fc815b336d73e526613691b"
+      ],
+      "ss374-q43:prompt": [
+        2609088,
+        42816,
+        "4de4a5b8a15417822e467699209e1f17b5dd329aeb1e7269548f424c49b8e95c"
+      ],
+      "ss374-q43:answer": [
+        2651904,
+        41088,
+        "310f4ac128e0cfe2bdecea557822a57eb9e848030a48457f3334129402f99448"
+      ],
+      "ss374-q44:prompt": [
+        2692992,
+        47424,
+        "266e44d0bab0937a1fe02e625bf4a19babdd3c622f8a0d066da1c7e7bc5e2346"
+      ],
+      "ss374-q44:answer": [
+        2740416,
+        40128,
+        "ac155a5f48c288cdf1833e9d891a1a7f2667aa95c47ac60cd30dbb34b4185029"
+      ],
+      "ss374-q45:prompt": [
+        2780544,
+        38208,
+        "826f28b2b0d355486f79d9acc283b2188f969fc943bc08b2b7edb0dfacb205f6"
+      ],
+      "ss374-q45:answer": [
+        2818752,
+        37824,
+        "1eaa331e7513355d2c3d5189179643f26dd33cac1511c906adabeac8d3c5d4dd"
+      ],
+      "ss374-q46:prompt": [
+        2856576,
+        41280,
+        "d65645cdfba9853da605b8b230a3b2a4d419d22eeab57ae93cc863f35aee2f2c"
+      ],
+      "ss374-q46:answer": [
+        2897856,
+        40320,
+        "6e916fe9b8f01fd10f80686b950bad96d2791e08490d52dd1b3a399a4cba1089"
+      ],
+      "ss374-q47:prompt": [
+        2938176,
+        51456,
+        "8cfdd1f914d81c6b71df7e53a032e5118c7f60e3fa82e6f887b898ee8bc439cd"
+      ],
+      "ss374-q47:answer": [
+        2989632,
+        51840,
+        "5e19f52ca3823d7de8a02daaa08f3a8c4c5bbcceba2d9c5b5e819a5a3b939ca5"
+      ],
+      "ss374-q48:prompt": [
+        3041472,
+        41856,
+        "85274cfe5ebb1468e2626b57885b442a4466a71365be2ad9523692af87149a30"
+      ],
+      "ss374-q48:answer": [
+        3083328,
+        40704,
+        "c193a08d5b11106d77d4d2552b77be0b96b3cf530a9ae0338c57908a3cdecd9b"
+      ],
+      "ss374-q49:prompt": [
+        3124032,
+        41472,
+        "e32a049bb626a2d1bf1c1a8be8e45afc63b30c24d2f884fac1d93c73c621a481"
+      ],
+      "ss374-q49:answer": [
+        3165504,
+        41664,
+        "6c7f31810231544592974254090f7cb7daa64b1ec48846a758fb78444eca6947"
+      ],
+      "ss374-q50:prompt": [
+        3207168,
+        47808,
+        "a13594abe6092486d5642fbce4101395452a420e546ff8244b52de8569f0dc7e"
+      ],
+      "ss374-q50:answer": [
+        3254976,
+        44352,
+        "dc8bb8a5abe7c012a399d181c948527493e1a4cd04d380ec67faeb6081f75539"
+      ]
+    }
+  }
+}

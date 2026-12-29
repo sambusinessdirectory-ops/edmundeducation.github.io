@@ -1,0 +1,1756 @@
+{
+  "id": "ss359",
+  "order": 359,
+  "slug": "could-i-trouble-you-to",
+  "title": "「Could I trouble you to …?」客氣地請人幫忙",
+  "titleZh": "「Could I trouble you to …?」客氣地請人幫忙",
+  "titleEn": "Using “Could I trouble you to …?” to ask a favour",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss359-formula-01",
+      "formula": "Could I trouble you to + base verb + other information?",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss359-example-01",
+      "en": "Could I trouble you to check these figures once more?",
+      "zh": "可否麻煩你再核對一次這些數字？",
+      "highlight": "Could I trouble you to check"
+    },
+    {
+      "id": "ss359-example-02",
+      "en": "Could I trouble you to hold the door while I carry these boxes in?",
+      "zh": "我把這些箱子搬進去時，可否麻煩你扶着門？",
+      "highlight": "Could I trouble you to hold the door"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss359-benefit-01",
+      "zh": "請別人重做一項工作時，你可以表示自己明白對方要額外花時間。「Could I trouble you to check again?」比「Check again, please.」更能體諒對方。",
+      "en": "When you need a task done twice, you can acknowledge the extra time involved. “Could I trouble you to check again?” shows more consideration than “Check again, please.”",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss359-benefit-02",
+      "zh": "打斷別人時，這個開首可以讓你一邊表示歉意，一邊說明需要甚麼幫助。對方聽到後面的動作，便知道要停下手上的工作多久。",
+      "en": "When you interrupt someone, this opening acknowledges the interruption as you ask for help. The action that follows helps the listener judge how long they may need to pause their work.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss359-benefit-03",
+      "zh": "請求若只涉及一件小事，可以加上「for a moment」或「just once」。說清楚要花多少時間或做多少次，對方就較容易衡量能否幫忙。",
+      "en": "For a small favour, add “for a moment” or “just once”. Stating the time or number of times involved helps the listener decide whether they can help.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss359-benefit-04",
+      "zh": "你可以在請求後面補充自己當時要做的事。例如「while I find my ticket」說明你為甚麼要別人等一等，毋須先講一大段背景。",
+      "en": "You can add your own task after the request. “While I find my ticket” explains why you need someone to wait without a long introduction.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss359-rule-01",
+      "zh": "開首的 I 是提出請求的人。trouble 後面的 you 才是負責幫忙的人。比較「Could I hold this?」和「Could I trouble you to hold this?」，留意由誰拿着東西。",
+      "en": "“I” is the person asking the favour. “You” after “trouble” is the person who will help. Compare the questions and check who will hold the object.",
+      "examples": [
+        "Could I hold this?",
+        "Could I trouble you to hold this?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss359-rule-02",
+      "zh": "這裏 trouble 是動詞，有「麻煩某人」的意思。could 後面的 trouble 用原形。把 you 放在 trouble 後面，再接 to 和動詞原形，句末加問號。",
+      "en": "Here the verb “trouble” signals that you are asking a favour that may take some effort. Use the base form after “could”. Put “you” after “trouble”, then add “to” and a base verb. End with a question mark.",
+      "examples": [
+        "Could I trouble you to open the window?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss359-rule-03",
+      "zh": "把「Would you mind」的請求改寫時，要把動詞的 -ing 形式改成原形。例如 asking 要變成 ask。如果還要請第三者做事，請保留那個人的身分和動作。",
+      "en": "When rewriting a request with “Would you mind”, change the -ing form to a base verb. For example, “asking” becomes “ask”. If a third person has a task, keep that person and their action.",
+      "examples": [
+        "Would you mind asking Jo to wait?",
+        "Could I trouble you to ask Jo to wait?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss359-rule-04",
+      "zh": "遇到「Could I trouble you for …?」要留意 for 後面通常是所需的東西，例如一杯水。若想說出要對方做甚麼，就用 to 加動詞，例如 bring。",
+      "en": "“Could I trouble you for …?” usually names what you need after “for”, such as a glass of water. To say what you want the listener to do, use “to” with a verb such as “bring”.",
+      "examples": [
+        "Could I trouble you for a glass of water?",
+        "Could I trouble you to bring me a glass of water?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss359-rule-05",
+      "zh": "原句若提到 again、once more 或「on your way out」，改寫時都要保留。這些字眼交代別人是否要多做一次，以及何時才方便做。",
+      "en": "Keep details such as “again”, “once more” and “on your way out”. They tell the listener whether the job needs repeating and when to do it.",
+      "examples": [
+        "Could I trouble you to lock the gate on your way out?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss359-rule-06",
+      "zh": "這個問法較客氣，常用於請人額外幫忙。若只是問對方有沒有可能抽空，可以用「Is there any chance you could …?」。遇上緊急情況，簡短直接的請求更容易聽清楚。",
+      "en": "This courteous question suits an extra favour. To ask about someone's availability, you can use “Is there any chance you could …?” In an emergency, a short and direct request is easier to follow.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「Could I trouble you to」改寫每項請求。若原句先說怕麻煩對方，請用這個開首表達這份心意。",
+      "保留原意，包括誰負責哪一項工作、何時做及是否要重做。若有兩句，請合併成一個問句，保留原來的原因、用途或條件。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each request with “Could I trouble you to”. Use this opening to express any concern about putting the listener to extra trouble.",
+      "Keep the meaning, including who does each task, when and whether it needs repeating. Combine two sentences into one question, keeping the reason, purpose or condition.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss359-q01",
+      "number": 1,
+      "prompt": "Would you mind holding this bag?",
+      "promptZh": "你介意拿着這個袋嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to hold this bag?",
+      "answerZh": "可否麻煩你拿着這個袋？",
+      "highlight": "Could I trouble you to hold this bag?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q02",
+      "number": 2,
+      "prompt": "Could I ask you to bring another spoon?",
+      "promptZh": "我可以請你多拿一隻匙羹來嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to bring another spoon?",
+      "answerZh": "可否麻煩你多拿一隻匙羹來？",
+      "highlight": "Could I trouble you to bring another spoon?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q03",
+      "number": 3,
+      "prompt": "Please say that again.",
+      "promptZh": "請再說一遍。",
+      "starter": "Could",
+      "answer": "Could I trouble you to say that again?",
+      "answerZh": "可否麻煩你再說一遍？",
+      "highlight": "Could I trouble you to say that again?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q04",
+      "number": 4,
+      "prompt": "Would it be too much trouble to check my spelling?",
+      "promptZh": "請你檢查我的串字，會不會太麻煩？",
+      "starter": "Could",
+      "answer": "Could I trouble you to check my spelling?",
+      "answerZh": "可否麻煩你檢查我的串字？",
+      "highlight": "Could I trouble you to check my spelling?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q05",
+      "number": 5,
+      "prompt": "Could you possibly get that box down for me?",
+      "promptZh": "不知道你能否替我把那個箱子拿下來？",
+      "starter": "Could",
+      "answer": "Could I trouble you to get that box down for me?",
+      "answerZh": "可否麻煩你替我把那個箱子拿下來？",
+      "highlight": "Could I trouble you to get that box down for me?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q06",
+      "number": 6,
+      "prompt": "Could you do me a favour and call back later?",
+      "promptZh": "可否幫個忙，稍後再打來？",
+      "starter": "Could",
+      "answer": "Could I trouble you to call back later?",
+      "answerZh": "可否麻煩你稍後再打來？",
+      "highlight": "Could I trouble you to call back later?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q07",
+      "number": 7,
+      "prompt": "Would you mind passing the salt?",
+      "promptZh": "你介意把鹽遞過來嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to pass the salt?",
+      "answerZh": "可否麻煩你把鹽遞過來？",
+      "highlight": "Could I trouble you to pass the salt?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q08",
+      "number": 8,
+      "prompt": "Could you write it down, please?",
+      "promptZh": "請你把它寫下來，好嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to write it down?",
+      "answerZh": "可否麻煩你把它寫下來？",
+      "highlight": "Could I trouble you to write it down?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q09",
+      "number": 9,
+      "prompt": "Could I ask you to press the button?",
+      "promptZh": "我可以請你按一下按鈕嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to press the button?",
+      "answerZh": "可否麻煩你按一下按鈕？",
+      "highlight": "Could I trouble you to press the button?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q10",
+      "number": 10,
+      "prompt": "If it's no trouble, could you warm this up?",
+      "promptZh": "如果不麻煩的話，可否請你把這個翻熱？",
+      "starter": "Could",
+      "answer": "Could I trouble you to warm this up?",
+      "answerZh": "可否麻煩你把這個翻熱？",
+      "highlight": "Could I trouble you to warm this up?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q11",
+      "number": 11,
+      "prompt": "Would it be too much trouble to print one more copy?",
+      "promptZh": "請你多印一份，會不會太麻煩？",
+      "starter": "Could",
+      "answer": "Could I trouble you to print one more copy?",
+      "answerZh": "可否麻煩你多印一份？",
+      "highlight": "Could I trouble you to print one more copy?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q12",
+      "number": 12,
+      "prompt": "Would you mind pinning this sleeve again?",
+      "promptZh": "你介意再用別針固定這隻衣袖嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to pin this sleeve again?",
+      "answerZh": "可否麻煩你再用別針固定這隻衣袖？",
+      "highlight": "Could I trouble you to pin this sleeve again?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss359-q13",
+      "number": 13,
+      "prompt": "Would you do me a favour and water the plants upstairs?",
+      "promptZh": "可否幫個忙，替樓上的植物澆水？",
+      "starter": "Could",
+      "answer": "Could I trouble you to water the plants upstairs?",
+      "answerZh": "可否麻煩你替樓上的植物澆水？",
+      "highlight": "Could I trouble you to water the plants upstairs?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q14",
+      "number": 14,
+      "prompt": "Could you possibly move your chair back a little?",
+      "promptZh": "不知道你可否把椅子向後移一點？",
+      "starter": "Could",
+      "answer": "Could I trouble you to move your chair back a little?",
+      "answerZh": "可否麻煩你把椅子向後移一點？",
+      "highlight": "Could I trouble you to move your chair back a little?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q15",
+      "number": 15,
+      "prompt": "Sorry to bother you, but could you send up a clean towel?",
+      "promptZh": "不好意思，打擾了。你可否送一條乾淨的毛巾上來？",
+      "starter": "Could",
+      "answer": "Could I trouble you to send up a clean towel?",
+      "answerZh": "可否麻煩你送一條乾淨的毛巾上來？",
+      "highlight": "Could I trouble you to send up a clean towel?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q16",
+      "number": 16,
+      "prompt": "Could you please find the page for me?",
+      "promptZh": "請你替我找出那一頁，好嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to find the page for me?",
+      "answerZh": "可否麻煩你替我找出那一頁？",
+      "highlight": "Could I trouble you to find the page for me?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q17",
+      "number": 17,
+      "prompt": "Please post this letter on your way out.",
+      "promptZh": "請在外出時順道寄這封信。",
+      "starter": "Could",
+      "answer": "Could I trouble you to post this letter on your way out?",
+      "answerZh": "可否麻煩你外出時順道寄這封信？",
+      "highlight": "Could I trouble you to post this letter on your way out?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q18",
+      "number": 18,
+      "prompt": "If it's not too much trouble, would you cut the sandwich in half?",
+      "promptZh": "如果不太麻煩的話，可否請你把三文治切成兩半？",
+      "starter": "Could",
+      "answer": "Could I trouble you to cut the sandwich in half?",
+      "answerZh": "可否麻煩你把三文治切成兩半？",
+      "highlight": "Could I trouble you to cut the sandwich in half?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q19",
+      "number": 19,
+      "prompt": "Could I ask you to keep an eye on my suitcase?",
+      "promptZh": "我可以請你看管一下我的行李箱嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to keep an eye on my suitcase?",
+      "answerZh": "可否麻煩你看管一下我的行李箱？",
+      "highlight": "Could I trouble you to keep an eye on my suitcase?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q20",
+      "number": 20,
+      "prompt": "Would you mind explaining the last step once more?",
+      "promptZh": "你介意再解釋一次最後那個步驟嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to explain the last step once more?",
+      "answerZh": "可否麻煩你再解釋一次最後那個步驟？",
+      "highlight": "Could I trouble you to explain the last step once more?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q21",
+      "number": 21,
+      "prompt": "I'm sorry to trouble you, but could you look in the stockroom again?",
+      "promptZh": "不好意思，打擾了。你可否再到貨倉找一找？",
+      "starter": "Could",
+      "answer": "Could I trouble you to look in the stockroom again?",
+      "answerZh": "可否麻煩你再到貨倉找一找？",
+      "highlight": "Could I trouble you to look in the stockroom again?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q22",
+      "number": 22,
+      "prompt": "Could you do me a favour and pick up my books from the library?",
+      "promptZh": "可否幫個忙，到圖書館替我取書？",
+      "starter": "Could",
+      "answer": "Could I trouble you to pick up my books from the library?",
+      "answerZh": "可否麻煩你到圖書館替我取書？",
+      "highlight": "Could I trouble you to pick up my books from the library?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q23",
+      "number": 23,
+      "prompt": "Could you hold the baby? That would let me wash my hands.",
+      "promptZh": "你可否抱着寶寶？這樣我就可以洗手。",
+      "starter": "Could",
+      "answer": "Could I trouble you to hold the baby so I can wash my hands?",
+      "answerZh": "可否麻煩你抱着寶寶，好讓我洗手？",
+      "highlight": "Could I trouble you to hold the baby so I can wash my hands?",
+      "acceptedAnswers": [
+        "Could I trouble you to hold the baby so that I can wash my hands?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q24",
+      "number": 24,
+      "prompt": "Would it be too much trouble to wrap the two cakes separately?",
+      "promptZh": "請你把兩個蛋糕分開包好，會不會太麻煩？",
+      "starter": "Could",
+      "answer": "Could I trouble you to wrap the two cakes separately?",
+      "answerZh": "可否麻煩你把兩個蛋糕分開包好？",
+      "highlight": "Could I trouble you to wrap the two cakes separately?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss359-q25",
+      "number": 25,
+      "prompt": "Would you mind turning on the subtitles for a moment?",
+      "promptZh": "你介意開啟字幕一會兒嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to turn on the subtitles for a moment?",
+      "answerZh": "可否麻煩你開啟字幕一會兒？",
+      "highlight": "Could I trouble you to turn on the subtitles for a moment?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q26",
+      "number": 26,
+      "prompt": "Could you ask the pianist to play it again, if it's no trouble?",
+      "promptZh": "如果不麻煩的話，你可否請鋼琴手再彈一次？",
+      "starter": "Could",
+      "answer": "Could I trouble you to ask the pianist to play it again?",
+      "answerZh": "可否麻煩你請鋼琴手再彈一次？",
+      "highlight": "Could I trouble you to ask the pianist to play it again?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q27",
+      "number": 27,
+      "prompt": "Could I ask you to show me how to turn the sound off?",
+      "promptZh": "我可以請你教我怎樣關掉聲音嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to show me how to turn the sound off?",
+      "answerZh": "可否麻煩你教我怎樣關掉聲音？",
+      "highlight": "Could I trouble you to show me how to turn the sound off?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q28",
+      "number": 28,
+      "prompt": "When you go downstairs, could you take these cups down?",
+      "promptZh": "你下樓時，可以把這些杯拿下去嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to take these cups down when you go downstairs?",
+      "answerZh": "你下樓時，可否麻煩你把這些杯拿下去？",
+      "highlight": "Could I trouble you to take these cups down when you go downstairs?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q29",
+      "number": 29,
+      "prompt": "Could you possibly check whether our table is ready?",
+      "promptZh": "不知道你可否查一下我們的餐桌是否已經準備好？",
+      "starter": "Could",
+      "answer": "Could I trouble you to check whether our table is ready?",
+      "answerZh": "可否麻煩你查一下我們的餐桌是否已經準備好？",
+      "highlight": "Could I trouble you to check whether our table is ready?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q30",
+      "number": 30,
+      "prompt": "Sorry to bother you, but could you point out the bus stop on this map?",
+      "promptZh": "不好意思，打擾了。你可以在這張地圖上指出巴士站的位置嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to point out the bus stop on this map?",
+      "answerZh": "可否麻煩你在這張地圖上指出巴士站的位置？",
+      "highlight": "Could I trouble you to point out the bus stop on this map?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q31",
+      "number": 31,
+      "prompt": "Would it be too much trouble to exchange this shirt for a larger one?",
+      "promptZh": "請你替我把這件恤衫換成尺碼較大的，會不會太麻煩？",
+      "starter": "Could",
+      "answer": "Could I trouble you to exchange this shirt for a larger one?",
+      "answerZh": "可否麻煩你替我把這件恤衫換成尺碼較大的？",
+      "highlight": "Could I trouble you to exchange this shirt for a larger one?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q32",
+      "number": 32,
+      "prompt": "Could you lend me a pencil? I only need it until I can sharpen mine.",
+      "promptZh": "你可以借我一枝鉛筆嗎？我只需要借用到可以把自己的鉛筆刨好為止。",
+      "starter": "Could",
+      "answer": "Could I trouble you to lend me a pencil just until I can sharpen mine?",
+      "answerZh": "我只需借用到可以刨好自己的鉛筆為止，可否麻煩你借我一枝鉛筆？",
+      "highlight": "Could I trouble you to lend me a pencil just until I can sharpen mine?",
+      "acceptedAnswers": [
+        "Could I trouble you to lend me a pencil until I can sharpen mine?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q33",
+      "number": 33,
+      "prompt": "Would you mind marking the route and circling the nearest station?",
+      "promptZh": "你介意標出路線，並圈出最近的車站嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to mark the route and circle the nearest station?",
+      "answerZh": "可否麻煩你標出路線，並圈出最近的車站？",
+      "highlight": "Could I trouble you to mark the route and circle the nearest station?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q34",
+      "number": 34,
+      "prompt": "While I take the photo, could you hold this light?",
+      "promptZh": "我拍照時，你可以拿着這盞燈嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to hold this light while I take the photo?",
+      "answerZh": "我拍照時，可否麻煩你拿着這盞燈？",
+      "highlight": "Could I trouble you to hold this light while I take the photo?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q35",
+      "number": 35,
+      "prompt": "Could I ask you to find out who has the key to the store cupboard?",
+      "promptZh": "我可以請你查一下誰有儲物櫃的鎖匙嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to find out who has the key to the store cupboard?",
+      "answerZh": "可否麻煩你查一下誰有儲物櫃的鎖匙？",
+      "highlight": "Could I trouble you to find out who has the key to the store cupboard?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q36",
+      "number": 36,
+      "prompt": "If it isn't too much trouble, could you give this parcel to Mrs Lee next door?",
+      "promptZh": "如果不太麻煩的話，你可否把這個包裹交給隔壁的李太太？",
+      "starter": "Could",
+      "answer": "Could I trouble you to give this parcel to Mrs Lee next door?",
+      "answerZh": "可否麻煩你把這個包裹交給隔壁的李太太？",
+      "highlight": "Could I trouble you to give this parcel to Mrs Lee next door?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q37",
+      "number": 37,
+      "prompt": "Sorry to bother you, but could you bring some hot water for the tea?",
+      "promptZh": "不好意思，打擾了。你可以拿些熱水來泡茶嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to bring some hot water for the tea?",
+      "answerZh": "可否麻煩你拿些熱水來泡茶？",
+      "highlight": "Could I trouble you to bring some hot water for the tea?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss359-q38",
+      "number": 38,
+      "prompt": "Would you do me a favour and save the photos on this USB stick before you leave?",
+      "promptZh": "可否幫個忙，離開前把相片儲存在這個 USB 記憶手指裏？",
+      "starter": "Could",
+      "answer": "Could I trouble you to save the photos on this USB stick before you leave?",
+      "answerZh": "可否麻煩你離開前把相片儲存在這個 USB 記憶手指裏？",
+      "highlight": "Could I trouble you to save the photos on this USB stick before you leave?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q39",
+      "number": 39,
+      "prompt": "Could you go back to the part where the drums come in, please?",
+      "promptZh": "請你回到鼓聲剛響起的那一段，好嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to go back to the part where the drums come in?",
+      "answerZh": "可否麻煩你回到鼓聲剛響起的那一段？",
+      "highlight": "Could I trouble you to go back to the part where the drums come in?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q40",
+      "number": 40,
+      "prompt": "When you bring the menus, could you leave a jug of water here?",
+      "promptZh": "你拿餐牌來時，可以在這裏放一壺水嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to leave a jug of water here when you bring the menus?",
+      "answerZh": "你拿餐牌來時，可否麻煩你在這裏放一壺水？",
+      "highlight": "Could I trouble you to leave a jug of water here when you bring the menus?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q41",
+      "number": 41,
+      "prompt": "Would you mind checking the names against the list I sent you yesterday?",
+      "promptZh": "你介意按照我昨天傳給你的名單核對姓名嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to check the names against the list I sent you yesterday?",
+      "answerZh": "可否麻煩你按照我昨天傳給你的名單核對姓名？",
+      "highlight": "Could I trouble you to check the names against the list I sent you yesterday?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q42",
+      "number": 42,
+      "prompt": "Could you read the number out? That way I can write it down.",
+      "promptZh": "你可以把號碼讀出來嗎？這樣我就可以抄下來。",
+      "starter": "Could",
+      "answer": "Could I trouble you to read the number out so I can write it down?",
+      "answerZh": "可否麻煩你把號碼讀出來，好讓我抄下來？",
+      "highlight": "Could I trouble you to read the number out so I can write it down?",
+      "acceptedAnswers": [
+        "Could I trouble you to read the number out so that I can write it down?",
+        "Could I trouble you to read out the number so I can write it down?",
+        "Could I trouble you to read out the number so that I can write it down?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q43",
+      "number": 43,
+      "prompt": "If it's no trouble, could you ask the nurse when my father can have visitors?",
+      "promptZh": "如果不麻煩的話，你可否問問護士我爸爸何時可以接受探訪？",
+      "starter": "Could",
+      "answer": "Could I trouble you to ask the nurse when my father can have visitors?",
+      "answerZh": "可否麻煩你問問護士我爸爸何時可以接受探訪？",
+      "highlight": "Could I trouble you to ask the nurse when my father can have visitors?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q44",
+      "number": 44,
+      "prompt": "Would it be too much trouble to shorten these trousers and send them to my office in Wan Chai?",
+      "promptZh": "請你把這條長褲改短，然後送到我在灣仔的辦公室，會不會太麻煩？",
+      "starter": "Could",
+      "answer": "Could I trouble you to shorten these trousers and send them to my office in Wan Chai?",
+      "answerZh": "可否麻煩你把這條長褲改短，然後送到我在灣仔的辦公室？",
+      "highlight": "Could I trouble you to shorten these trousers and send them to my office in Wan Chai?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q45",
+      "number": 45,
+      "prompt": "While I show our visitors round, would you mind watching the front desk?",
+      "promptZh": "我帶訪客參觀時，你介意照看一下接待處嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to watch the front desk while I show our visitors round?",
+      "answerZh": "我帶訪客參觀時，可否麻煩你照看一下接待處？",
+      "highlight": "Could I trouble you to watch the front desk while I show our visitors round?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q46",
+      "number": 46,
+      "prompt": "I'm sorry to bother you, but could you check that my bag was put on the right coach?",
+      "promptZh": "不好意思，打擾了。你可否核實一下我的行李袋是否放在正確的旅遊巴上？",
+      "starter": "Could",
+      "answer": "Could I trouble you to check that my bag was put on the right coach?",
+      "answerZh": "可否麻煩你核實一下我的行李袋是否放在正確的旅遊巴上？",
+      "highlight": "Could I trouble you to check that my bag was put on the right coach?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q47",
+      "number": 47,
+      "prompt": "Could you do me a favour and take the toys we collected to the children's centre this afternoon?",
+      "promptZh": "可否幫個忙，今天下午把我們籌得的玩具送到兒童中心？",
+      "starter": "Could",
+      "answer": "Could I trouble you to take the toys we collected to the children's centre this afternoon?",
+      "answerZh": "可否麻煩你今天下午把我們籌得的玩具送到兒童中心？",
+      "highlight": "Could I trouble you to take the toys we collected to the children's centre this afternoon?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q48",
+      "number": 48,
+      "prompt": "Could you bring an extra chair? That would allow my son to sit with us.",
+      "promptZh": "你可以多拿一張椅子來嗎？這樣兒子就可以和我們一起坐。",
+      "starter": "Could",
+      "answer": "Could I trouble you to bring an extra chair so my son can sit with us?",
+      "answerZh": "可否麻煩你多拿一張椅子來，好讓兒子和我們一起坐？",
+      "highlight": "Could I trouble you to bring an extra chair so my son can sit with us?",
+      "acceptedAnswers": [
+        "Could I trouble you to bring an extra chair so that my son can sit with us?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q49",
+      "number": 49,
+      "prompt": "Could I ask you to let us know if a room with a sea view becomes available?",
+      "promptZh": "如果有海景房空出來，我可以請你通知我們嗎？",
+      "starter": "Could",
+      "answer": "Could I trouble you to let us know if a room with a sea view becomes available?",
+      "answerZh": "如果有海景房空出來，可否麻煩你通知我們？",
+      "highlight": "Could I trouble you to let us know if a room with a sea view becomes available?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss359-q50",
+      "number": 50,
+      "prompt": "When you next pass the library, could you drop off my library books?",
+      "promptZh": "你下次經過圖書館時，可否順道歸還我借來的書？",
+      "starter": "Could",
+      "answer": "Could I trouble you to drop off my library books when you next pass the library?",
+      "answerZh": "你下次經過圖書館時，可否麻煩你順道歸還我借來的書？",
+      "highlight": "Could I trouble you to drop off my library books when you next pass the library?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Could I trouble you to + base verb + other information?",
+  "example": "Could I trouble you to check these figures once more?",
+  "exampleZh": "可否麻煩你再核對一次這些數字？",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss359.pdf",
+    "briefPage": 14,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "d0d2c1746f2c59eb4cc677c67b64dc1b86da11ec6536049ed09dd3f247cb5e44",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss359.c4fc8a70a7c196bdf31149948c337ddd.bin",
+    "bytes": 3016128,
+    "sha256": "c4fc8a70a7c196bdf31149948c337dddd298859d7a98786a2495076a998584f4",
+    "ranges": {
+      "ss359-example-01": [
+        0,
+        25920,
+        "43a513a9aa508e8ca6be7cd426c3179ffb8de3101709e9b7c0f3b049fe7c62fa"
+      ],
+      "ss359-example-02": [
+        25920,
+        33024,
+        "74be05dc9a5f1684613a66c48072e1577be71c69868a8726fae8fd4c81903bfb"
+      ],
+      "ss359-q01:prompt": [
+        58944,
+        21312,
+        "08c08b424aa6a6371c519239f82ba0391a7cc47a4864303e5a82f3dbcbd569eb"
+      ],
+      "ss359-q01:answer": [
+        80256,
+        21696,
+        "a6d193b3eb40c1d9be4b367920c738d783e103eb14e74e8f38546a6241b38091"
+      ],
+      "ss359-q02:prompt": [
+        101952,
+        22272,
+        "519db26e748fbc74512397790cfebfa46789aa7aca75d59210c4100f80630c74"
+      ],
+      "ss359-q02:answer": [
+        124224,
+        22848,
+        "fafccea3708b653d90fab635127d7feadaff130275d2b145a25f80915ee689a2"
+      ],
+      "ss359-q03:prompt": [
+        147072,
+        17472,
+        "ccb6263a3f16842e367cf5bba58f285ab1d01e0ac57951e2b482b28218f79e47"
+      ],
+      "ss359-q03:answer": [
+        164544,
+        21504,
+        "11580740f9cc64352797aad05249a5da83c1dcc75ee74ca20848f9a7e48b4f51"
+      ],
+      "ss359-q04:prompt": [
+        186048,
+        25152,
+        "51b33e558394402fa426db26b5d1bba72a5a1981615e69722c174e80f038d547"
+      ],
+      "ss359-q04:answer": [
+        211200,
+        22464,
+        "0fd10f547907d3b28b8db8d7093154367e47abc35412c7b7b68093af8c0017b7"
+      ],
+      "ss359-q05:prompt": [
+        233664,
+        24000,
+        "81ad3e420b9e94b3577faaae77aeb096a868123705caae21ad997760921cdd58"
+      ],
+      "ss359-q05:answer": [
+        257664,
+        25152,
+        "1bfbd76c1c85878f8cf61ce54788ba45da8ae86083829a904db5189258847721"
+      ],
+      "ss359-q06:prompt": [
+        282816,
+        26304,
+        "5915bd3df347961d7508ecf7d599dae4d6ce5fe881cb5832973e5d06774c86f3"
+      ],
+      "ss359-q06:answer": [
+        309120,
+        22848,
+        "7bfef0bc91e2c0fbf7db9cdcaaec190c5e88d5aa246bcc92079d02279f625343"
+      ],
+      "ss359-q07:prompt": [
+        331968,
+        20736,
+        "ecfb8202a522ebab89426558f96f940b70ff0a9d0d64c08b92695e4503bb7e33"
+      ],
+      "ss359-q07:answer": [
+        352704,
+        22080,
+        "87f7a8297a14a6634b2c56dc3cc80bb8da8d26267e28c99771e2a309bd369ffb"
+      ],
+      "ss359-q08:prompt": [
+        374784,
+        20352,
+        "e972609115c3ea9ffcce7e595dbb8e0297570caeb536efe9ed95a417ca534306"
+      ],
+      "ss359-q08:answer": [
+        395136,
+        21312,
+        "34702134acdc83aa3251806793a15bf7ceb3a2b75a2875a58574beadf60072a6"
+      ],
+      "ss359-q09:prompt": [
+        416448,
+        22080,
+        "8a5f14cced0447f7a55948a8dce3c0b50630766d7da86f633cc13d92bcebf81a"
+      ],
+      "ss359-q09:answer": [
+        438528,
+        21696,
+        "0e42dbd2fc01177d820aeb4eec3c1f3d59f1a7877c9c22f0b41f3d68761499df"
+      ],
+      "ss359-q10:prompt": [
+        460224,
+        23808,
+        "aed949785ca497be986832c1050bf9713743130cb50ec778649b2883d7ad94af"
+      ],
+      "ss359-q10:answer": [
+        484032,
+        20544,
+        "620df5789e5d1312591d17614117425fee6e03cf4b086376d1952606c9bce511"
+      ],
+      "ss359-q11:prompt": [
+        504576,
+        26880,
+        "a12db020c06bdddd78c1e670710d8d222a8523a570980a3a293473a1e343037e"
+      ],
+      "ss359-q11:answer": [
+        531456,
+        24000,
+        "0224b079544476677631a5f1dd65cf126c15d5999841ff6ca3047b1fa70599b5"
+      ],
+      "ss359-q12:prompt": [
+        555456,
+        23040,
+        "bc575c65cc4d3e94ee3d01366be3decb5285710ae1ad89729bc02f0f65c31740"
+      ],
+      "ss359-q12:answer": [
+        578496,
+        23424,
+        "dde34d350ec79b09f8f10c0fedadf9dd11957363e2382b68842ad503a6e54b5f"
+      ],
+      "ss359-q13:prompt": [
+        601920,
+        30912,
+        "4fd76a441b3bcafb6043f17b01bee6a8e43642f0e67f5a14a183164d4ebac826"
+      ],
+      "ss359-q13:answer": [
+        632832,
+        26304,
+        "4f530e1b85e60cee78e21582b670672807dd4cdddc81d003d5005c59efc4e664"
+      ],
+      "ss359-q14:prompt": [
+        659136,
+        24576,
+        "64e807565e2c27783c7f311886564d81657cc76e71cd099589093ac906af3bcb"
+      ],
+      "ss359-q14:answer": [
+        683712,
+        25344,
+        "b4e65f7e45ec3112bdf4ab32c17bf8d3bc212d1bd298ba276de04bedbf738296"
+      ],
+      "ss359-q15:prompt": [
+        709056,
+        28608,
+        "7096ded67aaa0870a9ff55c308d9b06727e1167ae9383e84761d64266f2cf13e"
+      ],
+      "ss359-q15:answer": [
+        737664,
+        25152,
+        "5b1f97830705a26d79e52fe2af0bf0578657db129c0d86bef0c914c5fbda848a"
+      ],
+      "ss359-q16:prompt": [
+        762816,
+        21312,
+        "a4a695bfcbad2fabeeec40e188669f70578de860ee612c01973e861f40d786a9"
+      ],
+      "ss359-q16:answer": [
+        784128,
+        22656,
+        "f4024d57a2eb5e1404dd3d0d759dd334a4375ac16e2f0240eef70e88ec4c2097"
+      ],
+      "ss359-q17:prompt": [
+        806784,
+        23424,
+        "7198f0b6ad6222e209b049e581a4e96714802f45079765905338c236d1ed9669"
+      ],
+      "ss359-q17:answer": [
+        830208,
+        27648,
+        "a2ffa3ba8dd8e359b068540545f9c0799edadffbd1171bfc5eaafb2144d5c519"
+      ],
+      "ss359-q18:prompt": [
+        857856,
+        32640,
+        "1bb57abd50ccd58a49da553e66cce9823d45410c85288ec7f215604ef2042bc8"
+      ],
+      "ss359-q18:answer": [
+        890496,
+        25728,
+        "f000bad45db5e6c811c35873d743a82622a26054cd468fb96c1a97ecdb609fe4"
+      ],
+      "ss359-q19:prompt": [
+        916224,
+        25920,
+        "6cff81482de3c21c0ee87ad2025754d71ba6f61da781bbab7b0ec75c602c61c5"
+      ],
+      "ss359-q19:answer": [
+        942144,
+        27072,
+        "e98ee6f896b938cd751d20cdf30c5c830915506cf48c59f20d4e7979fde1dafd"
+      ],
+      "ss359-q20:prompt": [
+        969216,
+        27264,
+        "a198dd62c72b627859dfca5b7f998d7521a466d6838d5ba3e865ab817ef94df3"
+      ],
+      "ss359-q20:answer": [
+        996480,
+        28224,
+        "0e0db6b20a16c9818e27502d735d1dec338c18591cc7696bfd739193b979e93a"
+      ],
+      "ss359-q21:prompt": [
+        1024704,
+        31296,
+        "08a0f057270c73eb844eec92a9a966a0e87e659ad750d8f90723047b63bdd50b"
+      ],
+      "ss359-q21:answer": [
+        1056000,
+        24960,
+        "30cf68921c74ba8d3a3f70a946a93e3f4411bfbdbb55eea0e06b0fddf6ecec47"
+      ],
+      "ss359-q22:prompt": [
+        1080960,
+        31488,
+        "4f940eb0647ec28f96138e19bbb77677cd4a42278b582d4ef6c066adca436451"
+      ],
+      "ss359-q22:answer": [
+        1112448,
+        28224,
+        "53851aad884dd72407913c976e671ce3642892527c34affeb0b72678d186f4b8"
+      ],
+      "ss359-q23:prompt": [
+        1140672,
+        31680,
+        "6e0fefe3e41b51275ecd31e9d4557998c6eb793d164b934ee61ddba310fb94d7"
+      ],
+      "ss359-q23:answer": [
+        1172352,
+        32832,
+        "7689a3f037fd00fba22dbcc4c9bebdfbb6144159e9ccf729fde7b64749991733"
+      ],
+      "ss359-q24:prompt": [
+        1205184,
+        29760,
+        "666344fac900241a252a9dde5f1d3becec0d6cce9b944eccee4a293fa4e0119d"
+      ],
+      "ss359-q24:answer": [
+        1234944,
+        26880,
+        "8bac2647fda06bc020f5caf66d32b22eb519aefbfa8cae1878de170c6b61fb80"
+      ],
+      "ss359-q25:prompt": [
+        1261824,
+        28224,
+        "630bb9c9fdb31802b4a60c6dafd1c97181f22b0722c93efa5feeec0a9cffe9e0"
+      ],
+      "ss359-q25:answer": [
+        1290048,
+        29568,
+        "a194fa3fc29fa4dcb732d5a4969e2f923f65e4e692a74d5050b8d7d334e06d8f"
+      ],
+      "ss359-q26:prompt": [
+        1319616,
+        32064,
+        "7f58ed594357fc290b58fccc54d70c2132b80317d6041cd751ddf704ba2191a0"
+      ],
+      "ss359-q26:answer": [
+        1351680,
+        28416,
+        "e0206ca5392dfaaa1abb42711eeba14ec7f5fed06e225bbd51200630ffbd0cf9"
+      ],
+      "ss359-q27:prompt": [
+        1380096,
+        27456,
+        "82d50d72c476c231aaac7e91c50dc26de7ed7f7fb01c1626eb9ed1553835b820"
+      ],
+      "ss359-q27:answer": [
+        1407552,
+        27648,
+        "166cdff0551bda49ba999f9974548618e469efc20e797bf8b869ea1c8fd3b236"
+      ],
+      "ss359-q28:prompt": [
+        1435200,
+        29184,
+        "0399185a526b5060eaa43a06369a9303a48393f326f437fcb71c767a9afd1277"
+      ],
+      "ss359-q28:answer": [
+        1464384,
+        32640,
+        "4938dd589755a2d3250fee5d4e1fa4feb1877b0d5244ed7ea6c65b7987c16879"
+      ],
+      "ss359-q29:prompt": [
+        1497024,
+        26880,
+        "b55e0c4e3a2968c653fd4c73d08413607a11538fc66a74e4aad044ca594ebccf"
+      ],
+      "ss359-q29:answer": [
+        1523904,
+        27648,
+        "0bb7f8129f990aa2e684ca410537b4234f99de699c5047f5c7a42b70489f849f"
+      ],
+      "ss359-q30:prompt": [
+        1551552,
+        31680,
+        "a045befdd317cf6b3d390c72f46ea39c405e9ae2ffb617eeafcb0d22286d2e00"
+      ],
+      "ss359-q30:answer": [
+        1583232,
+        27648,
+        "4c599e75089228556607666717e7ad2c5bdafcbd4fd45099fa0ae68a2142cdb6"
+      ],
+      "ss359-q31:prompt": [
+        1610880,
+        34176,
+        "c1e93b7b89b902fb6f8b9f353e1ff25f7f89939c586bb358627b36710c89baf9"
+      ],
+      "ss359-q31:answer": [
+        1645056,
+        31296,
+        "a762a83343ba7266d5636575c69ec2e8165fa17e6d70dd81cd3ef58402bff39c"
+      ],
+      "ss359-q32:prompt": [
+        1676352,
+        37632,
+        "f13f0aa4fc9f81f9db06f7ece09450c6d15a3adf79ba1607abadce870c74bab3"
+      ],
+      "ss359-q32:answer": [
+        1713984,
+        37440,
+        "ec009e0c4266d1451a8169434526f1ff46e0ec43e9fa777313d26472870dd62c"
+      ],
+      "ss359-q33:prompt": [
+        1751424,
+        32064,
+        "a1a9e238d942f342e733181d7da25c290b1f7adfdad3354fda7d6544bdac96ed"
+      ],
+      "ss359-q33:answer": [
+        1783488,
+        34176,
+        "18ef83fd462e4252ddef6479687f4cd1206d1d5a63e8e60c28626baa4d4bbda5"
+      ],
+      "ss359-q34:prompt": [
+        1817664,
+        26688,
+        "8cc20d9d4dd8568edba6cb3eb18457dfefc72c99da07d4d1958943b85e7651cf"
+      ],
+      "ss359-q34:answer": [
+        1844352,
+        31296,
+        "0126d2218466972fa091bbed349f8593983f187a3d3941bf46d8e13a5ae260c7"
+      ],
+      "ss359-q35:prompt": [
+        1875648,
+        31296,
+        "39f720f91ec1d0bcd451e0d4dd8cd2db560d614932bddaeace7453b34e4d4395"
+      ],
+      "ss359-q35:answer": [
+        1906944,
+        32448,
+        "3d5fe8669a1b802c7f1baf87e23676194f613cae822dd35fc23c4d6eddda408c"
+      ],
+      "ss359-q36:prompt": [
+        1939392,
+        38976,
+        "f7c40e9ef632f52bf0519632193fed94d6310530ac8fbcb1aaa0b5d7832296f5"
+      ],
+      "ss359-q36:answer": [
+        1978368,
+        30336,
+        "d76c8fa18dbeccfcc1937620c4a8b9b221ff62e1ed8c2f123253da5860e9bbc8"
+      ],
+      "ss359-q37:prompt": [
+        2008704,
+        30912,
+        "f2ec1fb810d97ebfe8c2b9c1fad7809654043c46c21559efad24cd3fbca2986e"
+      ],
+      "ss359-q37:answer": [
+        2039616,
+        26880,
+        "5add510e772ec28f0a07b0281f44663782e2658f6257db5ac2b071546abf0f1a"
+      ],
+      "ss359-q38:prompt": [
+        2066496,
+        41856,
+        "b961b199eb4a233abc7b691678b3293c5e0b9569f978b46afd63ff77ff654b3a"
+      ],
+      "ss359-q38:answer": [
+        2108352,
+        38208,
+        "f52f305834722d3facc3687e1913ea66d456efe2621c46262d245a35e07ffec8"
+      ],
+      "ss359-q39:prompt": [
+        2146560,
+        29760,
+        "c772d09f643fc2111e52c25bb885bf31b84f4182f5411707fdf268ae033cba19"
+      ],
+      "ss359-q39:answer": [
+        2176320,
+        30336,
+        "72fdcbeffc215e3367ccfb814b2ff27fa34f368629af9d6eb138aef722a6fd7d"
+      ],
+      "ss359-q40:prompt": [
+        2206656,
+        30528,
+        "065d7c392e46f7cf8f034ed906e1fbcf28ab4fcce9d1797975f4e8de411fcb50"
+      ],
+      "ss359-q40:answer": [
+        2237184,
+        34944,
+        "6409ecf99aa708101832da5c8e2309c87921a3558fa835ffbfd23200edb2c7b3"
+      ],
+      "ss359-q41:prompt": [
+        2272128,
+        34752,
+        "4a8ab135d3cdf75e91812a9d6dd06d53ecef6b22bc4923b1a75de52e459d2557"
+      ],
+      "ss359-q41:answer": [
+        2306880,
+        36864,
+        "c36fb5a7bf01529c884253df36c6eafe93751968edc54ef89a572f5bf24ac4f5"
+      ],
+      "ss359-q42:prompt": [
+        2343744,
+        32064,
+        "03281475861ceb535bd31f1e4f27073a9580be4afcc7de2599af048b721e3fa8"
+      ],
+      "ss359-q42:answer": [
+        2375808,
+        32832,
+        "ea582baf2be8edb01821ba0b48a02890359ff2370668d50394001fcd3f09ee3b"
+      ],
+      "ss359-q43:prompt": [
+        2408640,
+        38208,
+        "6ea7890a7ddd521f7fc19c791c2ea9ef7470c20fd314020e0ef14b38b5ecdddb"
+      ],
+      "ss359-q43:answer": [
+        2446848,
+        34560,
+        "d4fbf88c3c2f895e6a9c1b8e7b06e68721528a8a28a8f4803d439089213db0d5"
+      ],
+      "ss359-q44:prompt": [
+        2481408,
+        46272,
+        "5cc9c41b330ac8ad8f1ef90cb1f82cea9e7daba64c4d0c5963ca54852cc536ff"
+      ],
+      "ss359-q44:answer": [
+        2527680,
+        42432,
+        "0f9d120413914f855a2fe6eeecc234405fbaf0a90cf73bb63327014f0b051678"
+      ],
+      "ss359-q45:prompt": [
+        2570112,
+        35904,
+        "c173a4ad5cfbc2ff7b5960aaacdf709ad13751ef5782e1ba201d74eb40e38e60"
+      ],
+      "ss359-q45:answer": [
+        2606016,
+        35904,
+        "3078e0a7bd1897597959b05ee6b53489925d6c6e3d7debdeb343ba35dccc4454"
+      ],
+      "ss359-q46:prompt": [
+        2641920,
+        38976,
+        "0d74452a43f642fabbeaa5a3e0a4db201bad2a8e3b2a9a2147eedc48333d289f"
+      ],
+      "ss359-q46:answer": [
+        2680896,
+        33600,
+        "0b9e7c9903f0450864a6e5a43e10afdb2a4f6a7667050f6724a91f116d8b9cfb"
+      ],
+      "ss359-q47:prompt": [
+        2714496,
+        44736,
+        "5614187b3866dc7c38c9a7eaf91cb7b67fbd724d3ef158234dfbe8fb105eb590"
+      ],
+      "ss359-q47:answer": [
+        2759232,
+        40512,
+        "5d2ef944c5760700609f80293b30141b228cf4318ae9d7ec354ca0f41979d6fe"
+      ],
+      "ss359-q48:prompt": [
+        2799744,
+        34752,
+        "4c635b5dbbec7782ca61d3489f15d21e088ccf6f29b5ba7b92dedec56af12bec"
+      ],
+      "ss359-q48:answer": [
+        2834496,
+        35136,
+        "9cfc6348eb3daf9a1cf07538c560c83fb08631e747cbfc05663cf69a90efd581"
+      ],
+      "ss359-q49:prompt": [
+        2869632,
+        36480,
+        "bb06e4b086ab10c6d2a97b6ef052edbcef381367d35ff7b0955c71f032b4cca6"
+      ],
+      "ss359-q49:answer": [
+        2906112,
+        38208,
+        "e723e7f5804244d8b471f55be2555d9872ba2ff7e8292f76250d5d46fd1e4a55"
+      ],
+      "ss359-q50:prompt": [
+        2944320,
+        34368,
+        "2f6761f98e2e66c4beeb057e96978609d683ce81efedd145b4e3f2697b229a7a"
+      ],
+      "ss359-q50:answer": [
+        2978688,
+        37440,
+        "d88d2e6ba6b0558ef001562e1d122f7b3d51a00a709635c905b6a2a6b338888a"
+      ]
+    }
+  }
+}

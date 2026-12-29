@@ -52657,5 +52657,6104 @@ export const ACCEPTED_ANSWERS = Object.freeze({
   ],
   "ss350-q50": [
     "Had it not been for the message the hikers sent before dark, the rescue team might have searched the wrong valley."
+  ],
+  "ss351-q01": [
+    "If all else fails, we can walk."
+  ],
+  "ss351-q02": [
+    "If all else fails, call Dad."
+  ],
+  "ss351-q03": [
+    "If all else fails, I will buy a new bag."
+  ],
+  "ss351-q04": [
+    "If all else fails, we could order pizza."
+  ],
+  "ss351-q05": [
+    "If all else fails, ask your teacher."
+  ],
+  "ss351-q06": [
+    "If all else fails, we can use candles."
+  ],
+  "ss351-q07": [
+    "If all else fails, I can take a taxi."
+  ],
+  "ss351-q08": [
+    "If all else fails, print the form."
+  ],
+  "ss351-q09": [
+    "If all else fails, the boys can play indoors."
+  ],
+  "ss351-q10": [
+    "If all else fails, Amy will ask her aunt."
+  ],
+  "ss351-q11": [
+    "If all else fails, we can stay here tonight."
+  ],
+  "ss351-q12": [
+    "If all else fails, you could borrow my jacket."
+  ],
+  "ss351-q13": [
+    "If all else fails, switch the printer off and on again."
+  ],
+  "ss351-q14": [
+    "If all else fails, we can share a court."
+  ],
+  "ss351-q15": [
+    "If all else fails, Grace may have to sing alone."
+  ],
+  "ss351-q16": [
+    "If all else fails, they will collect the parcel themselves."
+  ],
+  "ss351-q17": [
+    "If all else fails, I can give her a book token."
+  ],
+  "ss351-q18": [
+    "If all else fails, put the boxes under the bed.",
+    "If all else fails, you should put the boxes under the bed."
+  ],
+  "ss351-q19": [
+    "If all else fails, our class could perform without music."
+  ],
+  "ss351-q20": [
+    "If all else fails, the shop will refund the full amount."
+  ],
+  "ss351-q21": [
+    "Try the ticket machine first, and if all else fails, go to the counter."
+  ],
+  "ss351-q22": [
+    "If all else fails, the lock may have to be replaced."
+  ],
+  "ss351-q23": [
+    "If all else fails, we can hand in a paper copy instead."
+  ],
+  "ss351-q24": [
+    "If all else fails, I will take a day off to help you."
+  ],
+  "ss351-q25": [
+    "If all else fails, the coach could move the practice to Friday."
+  ],
+  "ss351-q26": [
+    "If all else fails, contact the manager directly by email."
+  ],
+  "ss351-q27": [
+    "We can check the market first, and if all else fails, we can buy frozen fish."
+  ],
+  "ss351-q28": [
+    "If all else fails, the photos can be copied onto a memory stick."
+  ],
+  "ss351-q29": [
+    "If all else fails, the hikers can return by the same route."
+  ],
+  "ss351-q30": [
+    "If all else fails, the organisers may have to limit the number of guests."
+  ],
+  "ss351-q31": [
+    "If all else fails, we could book two single rooms instead of a double."
+  ],
+  "ss351-q32": [
+    "Look on the returns trolley first, and if all else fails, ask the librarian for help."
+  ],
+  "ss351-q33": [
+    "The guide says that if all else fails, we can meet outside the main entrance."
+  ],
+  "ss351-q34": [
+    "If all else fails, the date of the village fair could be changed."
+  ],
+  "ss351-q35": [
+    "If all else fails, leave your name and a number where we can reach you."
+  ],
+  "ss351-q36": [
+    "If all else fails, I will use the old laptop I keep at home."
+  ],
+  "ss351-q37": [
+    "If all else fails, the team may have to finish the project without me."
+  ],
+  "ss351-q38": [
+    "I will try the bakery first, and if all else fails, I will make the cake myself."
+  ],
+  "ss351-q39": [
+    "If all else fails, you can store the furniture in my garage until Monday."
+  ],
+  "ss351-q40": [
+    "If all else fails, the club can raise the monthly fee by ten dollars."
+  ],
+  "ss351-q41": [
+    "Our teacher says that if all else fails, we can use the books she keeps in her office."
+  ],
+  "ss351-q42": [
+    "If all else fails, visitors who miss the last tour can watch a short film instead."
+  ],
+  "ss351-q43": [
+    "Check both pockets first, and if all else fails, report the missing pass to the station staff."
+  ],
+  "ss351-q44": [
+    "If all else fails, the meeting can be moved to the first week of next month."
+  ],
+  "ss351-q45": [
+    "If all else fails, we could ask the neighbour who fed our cat last summer."
+  ],
+  "ss351-q46": [
+    "If all else fails, the musicians will play outside so that everyone can hear them."
+  ],
+  "ss351-q47": [
+    "The owner says that if all else fails, I can return the shoes for a full refund."
+  ],
+  "ss351-q48": [
+    "If all else fails, the school may have to hire a coach to take the children home."
+  ],
+  "ss351-q49": [
+    "If all else fails, the final scene can be filmed in the garden behind my uncle's house."
+  ],
+  "ss351-q50": [
+    "We will check first to see if anyone has cancelled a booking, and if all else fails, we will take the first ferry tomorrow."
+  ],
+  "ss352-q01": [
+    "If the worst comes to the worst, we can walk back."
+  ],
+  "ss352-q02": [
+    "If the worst comes to the worst, I will call Mum."
+  ],
+  "ss352-q03": [
+    "If the worst comes to the worst, we will lose an hour.",
+    "If the worst comes to the worst, we will lose up to an hour."
+  ],
+  "ss352-q04": [
+    "If the worst comes to the worst, use my phone."
+  ],
+  "ss352-q05": [
+    "If the worst comes to the worst, she can try again."
+  ],
+  "ss352-q06": [
+    "If the worst comes to the worst, the match may be cancelled."
+  ],
+  "ss352-q07": [
+    "If the worst comes to the worst, Tom can stay here."
+  ],
+  "ss352-q08": [
+    "If the worst comes to the worst, we will be late."
+  ],
+  "ss352-q09": [
+    "If the worst comes to the worst, I can start again."
+  ],
+  "ss352-q10": [
+    "If the worst comes to the worst, take the night bus."
+  ],
+  "ss352-q11": [
+    "If the worst comes to the worst, the trip will cost another fifty dollars.",
+    "If the worst comes to the worst, the trip will cost up to another fifty dollars."
+  ],
+  "ss352-q12": [
+    "If the worst comes to the worst, you can sleep on my sofa."
+  ],
+  "ss352-q13": [
+    "If the worst comes to the worst, the school may have to close early."
+  ],
+  "ss352-q14": [
+    "If the worst comes to the worst, we could perform without a piano."
+  ],
+  "ss352-q15": [
+    "If the worst comes to the worst, I will move back in with Dad."
+  ],
+  "ss352-q16": [
+    "If the worst comes to the worst, the manager will contact every customer."
+  ],
+  "ss352-q17": [
+    "If the worst comes to the worst, we may lose the whole order."
+  ],
+  "ss352-q18": [
+    "If the worst comes to the worst, take the receipt to the shop and ask for a refund."
+  ],
+  "ss352-q19": [
+    "If the worst comes to the worst, Lily can repeat the course next year."
+  ],
+  "ss352-q20": [
+    "If the worst comes to the worst, the show will be moved indoors."
+  ],
+  "ss352-q21": [
+    "We hope to fly, but if the worst comes to the worst, we can take the train."
+  ],
+  "ss352-q22": [
+    "If the worst comes to the worst, all the fish in the pond could die."
+  ],
+  "ss352-q23": [
+    "If the worst comes to the worst, I may have to work both days this weekend."
+  ],
+  "ss352-q24": [
+    "If the worst comes to the worst, the tickets can be used for another performance."
+  ],
+  "ss352-q25": [
+    "Dad says that if the worst comes to the worst, he can lend us the money."
+  ],
+  "ss352-q26": [
+    "If the worst comes to the worst, the club might not have enough players for Saturday's match."
+  ],
+  "ss352-q27": [
+    "If the worst comes to the worst, the family will have to sell their flat."
+  ],
+  "ss352-q28": [
+    "If the worst comes to the worst, we may have to close both reading rooms."
+  ],
+  "ss352-q29": [
+    "If the worst comes to the worst, use the copy I saved on Monday."
+  ],
+  "ss352-q30": [
+    "I expect a refund, but if the worst comes to the worst, I will accept a voucher."
+  ],
+  "ss352-q31": [
+    "If the worst comes to the worst, the repair could cost more than a new fridge."
+  ],
+  "ss352-q32": [
+    "The coach says that if the worst comes to the worst, we may lose our place in the league."
+  ],
+  "ss352-q33": [
+    "If the worst comes to the worst, the last train will be delayed by forty minutes.",
+    "If the worst comes to the worst, the last train will be delayed by up to forty minutes."
+  ],
+  "ss352-q34": [
+    "If the worst comes to the worst, leave your bags with the staff at reception."
+  ],
+  "ss352-q35": [
+    "They hope to stay, but if the worst comes to the worst, they can move in with us."
+  ],
+  "ss352-q36": [
+    "If the worst comes to the worst, the museum may have to return the paintings early."
+  ],
+  "ss352-q37": [
+    "If the worst comes to the worst, the children can share the room above the shop."
+  ],
+  "ss352-q38": [
+    "If the worst comes to the worst, the editors will cut the interview at the end."
+  ],
+  "ss352-q39": [
+    "If the worst comes to the worst, we might not see any flowers here this spring."
+  ],
+  "ss352-q40": [
+    "May says that if the worst comes to the worst, her brother can take over the shop."
+  ],
+  "ss352-q41": [
+    "We expect to sell every seat, but if the worst comes to the worst, we can close the balcony."
+  ],
+  "ss352-q42": [
+    "If the worst comes to the worst, the families living near the river will be moved to higher ground."
+  ],
+  "ss352-q43": [
+    "If the worst comes to the worst, I may have to wait until next June to take the exam again."
+  ],
+  "ss352-q44": [
+    "The farmer thinks that if the worst comes to the worst, she could lose half her crop."
+  ],
+  "ss352-q45": [
+    "If the worst comes to the worst, passengers may have to spend the night at the airport."
+  ],
+  "ss352-q46": [
+    "If the worst comes to the worst, the school can use the hall next to the sports centre."
+  ],
+  "ss352-q47": [
+    "I hope to finish today, but if the worst comes to the worst, I can work from home tomorrow."
+  ],
+  "ss352-q48": [
+    "If the worst comes to the worst, the money we paid for the hotel may not be refunded."
+  ],
+  "ss352-q49": [
+    "If the worst comes to the worst, the charity may have to stop delivering meals to some villages."
+  ],
+  "ss352-q50": [
+    "We expect to recover everything, but if the worst comes to the worst, we still have last week's backup."
+  ],
+  "ss353-q01": [
+    "If her smile is anything to go by, she is pleased."
+  ],
+  "ss353-q02": [
+    "If the sky is anything to go by, it will rain."
+  ],
+  "ss353-q03": [
+    "If the scores are anything to go by, both teams are strong."
+  ],
+  "ss353-q04": [
+    "If the noise is anything to go by, the children are awake."
+  ],
+  "ss353-q05": [
+    "If his expression is anything to go by, he is worried."
+  ],
+  "ss353-q06": [
+    "If the photos are anything to go by, the beach is lovely."
+  ],
+  "ss353-q07": [
+    "If the smell is anything to go by, dinner will be delicious."
+  ],
+  "ss353-q08": [
+    "If these clouds are anything to go by, it might snow."
+  ],
+  "ss353-q09": [
+    "If the first chapter is anything to go by, the book is funny."
+  ],
+  "ss353-q10": [
+    "If the muddy shoes are anything to go by, the path is wet."
+  ],
+  "ss353-q11": [
+    "If the first game is anything to go by, we may win today."
+  ],
+  "ss353-q12": [
+    "If the early sales are anything to go by, the tickets will sell out."
+  ],
+  "ss353-q13": [
+    "If his voice is anything to go by, Tom must be tired.",
+    "If Tom's voice is anything to go by, he must be tired."
+  ],
+  "ss353-q14": [
+    "If their comments are anything to go by, the parents like the idea.",
+    "If the parents' comments are anything to go by, they like the idea."
+  ],
+  "ss353-q15": [
+    "If the queue outside is anything to go by, we could be here for hours."
+  ],
+  "ss353-q16": [
+    "If the size of the crowd is anything to go by, the band is popular."
+  ],
+  "ss353-q17": [
+    "If the empty shelves are anything to go by, the shop has had a busy day."
+  ],
+  "ss353-q18": [
+    "If the first song alone is anything to go by, I would say the album should be good."
+  ],
+  "ss353-q19": [
+    "If the test results are anything to go by, the new method works well."
+  ],
+  "ss353-q20": [
+    "If the traffic is anything to go by, we may miss the ferry."
+  ],
+  "ss353-q21": [
+    "If the number of orders is anything to go by, the bakery will be busy tomorrow."
+  ],
+  "ss353-q22": [
+    "If the marks on the wall are anything to go by, the water reached the window."
+  ],
+  "ss353-q23": [
+    "If the laughter upstairs is anything to go by, the party is going well."
+  ],
+  "ss353-q24": [
+    "If the reviews are anything to go by, the film is not worth seeing."
+  ],
+  "ss353-q25": [
+    "If the speed of the lift is anything to go by, we will be late for work."
+  ],
+  "ss353-q26": [
+    "If the first two lessons are anything to go by, I will enjoy this course."
+  ],
+  "ss353-q27": [
+    "If today's rehearsal is anything to go by, the hall may be too small."
+  ],
+  "ss353-q28": [
+    "If the ticket sales are anything to go by, a second show may be needed."
+  ],
+  "ss353-q29": [
+    "If the look on her face is anything to go by, Anna did not like the soup.",
+    "If the look on Anna's face is anything to go by, she did not like the soup."
+  ],
+  "ss353-q30": [
+    "If the lights in the windows are anything to go by, someone is still at work."
+  ],
+  "ss353-q31": [
+    "If the news from the island is anything to go by, the storm has passed."
+  ],
+  "ss353-q32": [
+    "The coach thinks that if their times are anything to go by, both runners can qualify.",
+    "The coach thinks that if both runners' times are anything to go by, they can both qualify."
+  ],
+  "ss353-q33": [
+    "If the amount of luggage is anything to go by, the visitors plan to stay for a month."
+  ],
+  "ss353-q34": [
+    "If the questions from the audience are anything to go by, the talk was a success."
+  ],
+  "ss353-q35": [
+    "If the first week of sales is anything to go by, the new branch should do well."
+  ],
+  "ss353-q36": [
+    "If the comments on the website are anything to go by, the new design is not popular."
+  ],
+  "ss353-q37": [
+    "If the applause at the end is anything to go by, the play was well received."
+  ],
+  "ss353-q38": [
+    "If the prices in the window are anything to go by, we cannot afford to shop here."
+  ],
+  "ss353-q39": [
+    "The chef says that if the smell is anything to go by, the bread is nearly ready."
+  ],
+  "ss353-q40": [
+    "If the footprints in the sand are anything to go by, several people have been here today."
+  ],
+  "ss353-q41": [
+    "If the time taken last year is anything to go by, the repairs will take at least a month."
+  ],
+  "ss353-q42": [
+    "If the letters we received are anything to go by, most residents would prefer a smaller car park."
+  ],
+  "ss353-q43": [
+    "If the number of entries is anything to go by, the judges have a long evening ahead of them."
+  ],
+  "ss353-q44": [
+    "If the photos taken this morning are anything to go by, the bridge has been badly damaged."
+  ],
+  "ss353-q45": [
+    "If the queue at the ticket office is anything to go by, we may miss the start of the show."
+  ],
+  "ss353-q46": [
+    "The owner says that if the bookings for June are anything to go by, both rooms will be in demand."
+  ],
+  "ss353-q47": [
+    "If the speed at which the ice is melting is anything to go by, we need more ice for the cool box."
+  ],
+  "ss353-q48": [
+    "If the smiles on the children's faces are anything to go by, the new playground is a great success."
+  ],
+  "ss353-q49": [
+    "If the quality of the first three essays is anything to go by, the teacher will have a hard choice."
+  ],
+  "ss353-q50": [
+    "If the calls we have had since Monday are anything to go by, the centre may need another evening class."
+  ],
+  "ss354-q01": [
+    "If history is any guide, prices will rise."
+  ],
+  "ss354-q02": [
+    "If history is any guide, we may be late."
+  ],
+  "ss354-q03": [
+    "If history is any guide, the Reds will win."
+  ],
+  "ss354-q04": [
+    "If history is any guide, the shop will be busy."
+  ],
+  "ss354-q05": [
+    "If history is any guide, the rain should stop soon."
+  ],
+  "ss354-q06": [
+    "If history is any guide, tickets will sell fast."
+  ],
+  "ss354-q07": [
+    "If history is any guide, the children will wake up early."
+  ],
+  "ss354-q08": [
+    "If history is any guide, the hall could be full."
+  ],
+  "ss354-q09": [
+    "If history is any guide, sales will fall in June."
+  ],
+  "ss354-q10": [
+    "If history is any guide, our class will finish first."
+  ],
+  "ss354-q11": [
+    "If history is any guide, the last ferry will be crowded."
+  ],
+  "ss354-q12": [
+    "If history is any guide, the first bus will arrive at seven."
+  ],
+  "ss354-q13": [
+    "If history is any guide, the cup will go to the visitors."
+  ],
+  "ss354-q14": [
+    "If history is any guide, we may need a bigger tent."
+  ],
+  "ss354-q15": [
+    "If history is any guide, the trees should flower in March."
+  ],
+  "ss354-q16": [
+    "If history is any guide, the wait could be over an hour."
+  ],
+  "ss354-q17": [
+    "If history is any guide, the library will be quiet after lunch."
+  ],
+  "ss354-q18": [
+    "If history is any guide, the work may take longer than planned."
+  ],
+  "ss354-q19": [
+    "If history is any guide, flights are likely to be cheaper in May."
+  ],
+  "ss354-q20": [
+    "If history is any guide, the meeting will last about two hours."
+  ],
+  "ss354-q21": [
+    "The café ran out of soup last Sunday, and if history is any guide, it may run out again.",
+    "The café ran out of soup last Sunday, and if history is any guide, it may run out of soup again."
+  ],
+  "ss354-q22": [
+    "If history is any guide, the winners will not be announced until Friday."
+  ],
+  "ss354-q23": [
+    "If history is any guide, the new bridge may attract even more traffic."
+  ],
+  "ss354-q24": [
+    "If history is any guide, the crowd will start gathering before sunrise."
+  ],
+  "ss354-q25": [
+    "The captain says that if history is any guide, we should win by two goals."
+  ],
+  "ss354-q26": [
+    "If history is any guide, the new model is likely to sell out online first."
+  ],
+  "ss354-q27": [
+    "If history is any guide, most donations will come in during the final week."
+  ],
+  "ss354-q28": [
+    "If history is any guide, the gardens will be busiest on the first Sunday in April."
+  ],
+  "ss354-q29": [
+    "If history is any guide, some parents might not receive the first email."
+  ],
+  "ss354-q30": [
+    "If history is any guide, the path will be muddy, so wear your boots."
+  ],
+  "ss354-q31": [
+    "Fares rose in January last year, and if history is any guide, they could rise again this January."
+  ],
+  "ss354-q32": [
+    "If history is any guide, the old market will be closed for several days after the festival."
+  ],
+  "ss354-q33": [
+    "If history is any guide, demand for fans will rise as soon as the weather turns warm."
+  ],
+  "ss354-q34": [
+    "Our driver thinks that if history is any guide, the roads will clear by three."
+  ],
+  "ss354-q35": [
+    "If history is any guide, fewer than half the applicants will be invited for an interview."
+  ],
+  "ss354-q36": [
+    "If history is any guide, the price of flowers could double before Mother's Day."
+  ],
+  "ss354-q37": [
+    "If history is any guide, the website will be slow at noon, so register early."
+  ],
+  "ss354-q38": [
+    "If history is any guide, the team may struggle against clubs from the north."
+  ],
+  "ss354-q39": [
+    "The twins slept through last year's fireworks, and if history is any guide, they will do so again."
+  ],
+  "ss354-q40": [
+    "If history is any guide, the smallest shops will be the first to feel the effects of higher rents."
+  ],
+  "ss354-q41": [
+    "The head teacher expects that if history is any guide, more families will apply after the open day."
+  ],
+  "ss354-q42": [
+    "If history is any guide, most of the money raised will be spent on repairs to the roof."
+  ],
+  "ss354-q43": [
+    "The band played three extra songs last time, and if history is any guide, they may do so again."
+  ],
+  "ss354-q44": [
+    "If history is any guide, people will use fewer plastic bags once they have to pay for them."
+  ],
+  "ss354-q45": [
+    "If history is any guide, the best seats will go within minutes, so have your card ready."
+  ],
+  "ss354-q46": [
+    "If history is any guide, it will be dark by the time the last runner crosses the line."
+  ],
+  "ss354-q47": [
+    "If history is any guide, most visitors will head straight for the room with the dinosaur bones."
+  ],
+  "ss354-q48": [
+    "The manager says that if history is any guide, the new service may take a year to make a profit."
+  ],
+  "ss354-q49": [
+    "If history is any guide, the shops that close for the repairs may never open again."
+  ],
+  "ss354-q50": [
+    "Both courses filled up in a week last year, and if history is any guide, they will fill up even faster this year."
+  ],
+  "ss355-q01": [
+    "I rang on the off chance that you were home."
+  ],
+  "ss355-q02": [
+    "We stopped on the off chance that the café was open."
+  ],
+  "ss355-q03": [
+    "I took a coat on the off chance that it might snow."
+  ],
+  "ss355-q04": [
+    "Sam came on the off chance that we needed help."
+  ],
+  "ss355-q05": [
+    "I waved on the off chance that he could see me."
+  ],
+  "ss355-q06": [
+    "They waited on the off chance that the rain might stop."
+  ],
+  "ss355-q07": [
+    "We asked on the off chance that seats were available."
+  ],
+  "ss355-q08": [
+    "Lily wrote on the off chance that I might reply."
+  ],
+  "ss355-q09": [
+    "I whistled on the off chance that the dog was nearby."
+  ],
+  "ss355-q10": [
+    "Bring cards on the off chance that we might get bored."
+  ],
+  "ss355-q11": [
+    "I packed a scarf on the off chance that it got cold."
+  ],
+  "ss355-q12": [
+    "On the off chance that they needed another player, we stayed behind."
+  ],
+  "ss355-q13": [
+    "Eva ran on the off chance that she might catch the bus."
+  ],
+  "ss355-q14": [
+    "We tried the old key on the off chance that it still fitted."
+  ],
+  "ss355-q15": [
+    "On the off chance that you might be hungry, I made sandwiches."
+  ],
+  "ss355-q16": [
+    "The boys went round the back on the off chance that the gate was unlocked."
+  ],
+  "ss355-q17": [
+    "I checked online on the off chance that the shop had my size."
+  ],
+  "ss355-q18": [
+    "Take a towel on the off chance that the hotel does not provide one."
+  ],
+  "ss355-q19": [
+    "I stayed on the off chance that my name might be called."
+  ],
+  "ss355-q20": [
+    "On the off chance that Dad still had the letters, I asked him."
+  ],
+  "ss355-q21": [
+    "We left a note on the off chance that someone had found our cat."
+  ],
+  "ss355-q22": [
+    "Tom went inside on the off chance that the shop sold stamps."
+  ],
+  "ss355-q23": [
+    "On the off chance that the trains were delayed, we left half an hour early."
+  ],
+  "ss355-q24": [
+    "I checked my coat on the off chance that my keys were in the lining."
+  ],
+  "ss355-q25": [
+    "An extra chair was set out on the off chance that another guest might arrive."
+  ],
+  "ss355-q26": [
+    "On the off chance that the watch could be repaired, I took it to a jeweller."
+  ],
+  "ss355-q27": [
+    "We got up before dawn on the off chance that the birds might return."
+  ],
+  "ss355-q28": [
+    "I tried the office number on the off chance that someone was still there."
+  ],
+  "ss355-q29": [
+    "The teacher sent our entry on the off chance that late entries would be accepted."
+  ],
+  "ss355-q30": [
+    "On the off chance that the battery in your camera runs out, keep a spare one in your bag.",
+    "On the off chance that the battery in your camera runs out, keep a spare battery in your bag."
+  ],
+  "ss355-q31": [
+    "The coach called the airline on the off chance that a seat had become available."
+  ],
+  "ss355-q32": [
+    "On the off chance that the book was still in print, we contacted the publisher."
+  ],
+  "ss355-q33": [
+    "I sent my cousin the dates on the off chance that she could join us in July."
+  ],
+  "ss355-q34": [
+    "The recording was kept on the off chance that the producer might want a second version."
+  ],
+  "ss355-q35": [
+    "On the off chance that the ring had slipped down the side of the sofa, we checked there."
+  ],
+  "ss355-q36": [
+    "I went back to the station on the off chance that she was waiting for a later train."
+  ],
+  "ss355-q37": [
+    "Carry some cash on the off chance that the machine rejects your card."
+  ],
+  "ss355-q38": [
+    "On the off chance that the play might be staged again, the children left their names at the box office."
+  ],
+  "ss355-q39": [
+    "We took the longer path on the off chance that we might spot a deer by the river."
+  ],
+  "ss355-q40": [
+    "On the off chance that the driver remembered me, I described where I had got on the bus."
+  ],
+  "ss355-q41": [
+    "The organisers wrote to a local band on the off chance that the musicians were free that evening."
+  ],
+  "ss355-q42": [
+    "On the off chance that some visitors could not read the map, signs were put up along the route."
+  ],
+  "ss355-q43": [
+    "I kept my old reports on the off chance that the school might ask to see them again."
+  ],
+  "ss355-q44": [
+    "On the off chance that the parcel had gone to our old address, I called the new tenant."
+  ],
+  "ss355-q45": [
+    "A spare copy of the speech was printed on the off chance that the speaker might forget his notes."
+  ],
+  "ss355-q46": [
+    "We searched the pockets of my old coat on the off chance that the key was still there."
+  ],
+  "ss355-q47": [
+    "On the off chance that the artist might visit the gallery, the children brought their sketchbooks for her to sign."
+  ],
+  "ss355-q48": [
+    "Write down the hotel address on the off chance that your phone stops working during the trip."
+  ],
+  "ss355-q49": [
+    "We showed our neighbours the photo on the off chance that they had seen the missing dog near the park."
+  ],
+  "ss355-q50": [
+    "On the off chance that someone still lived at the address on the letter, I sent a reply there.",
+    "On the off chance that someone still lived at the address on the letter, I sent a reply to that address."
+  ],
+  "ss356-q01": [
+    "Come what may, I will stand by you."
+  ],
+  "ss356-q02": [
+    "Come what may, we will finish the race."
+  ],
+  "ss356-q03": [
+    "Come what may, Dad will be there."
+  ],
+  "ss356-q04": [
+    "Come what may, the club will stay open."
+  ],
+  "ss356-q05": [
+    "Come what may, they will keep singing."
+  ],
+  "ss356-q06": [
+    "Come what may, Anna will finish her course."
+  ],
+  "ss356-q07": [
+    "Come what may, you can count on me."
+  ],
+  "ss356-q08": [
+    "Come what may, the twins will stay together."
+  ],
+  "ss356-q09": [
+    "Come what may, I will not break my promise."
+  ],
+  "ss356-q10": [
+    "Come what may, we will meet the deadline."
+  ],
+  "ss356-q11": [
+    "Come what may, our family will keep this house."
+  ],
+  "ss356-q12": [
+    "Come what may, I will sit the exam in June."
+  ],
+  "ss356-q13": [
+    "Come what may, staff must keep these details private."
+  ],
+  "ss356-q14": [
+    "Come what may, we will put on the show tonight."
+  ],
+  "ss356-q15": [
+    "Come what may, Leo will not give his dog away."
+  ],
+  "ss356-q16": [
+    "Come what may, the shop will honour every gift voucher."
+  ],
+  "ss356-q17": [
+    "Come what may, I will be back in Hong Kong by Friday."
+  ],
+  "ss356-q18": [
+    "Come what may, my brother and I will never sell our guitars."
+  ],
+  "ss356-q19": [
+    "Come what may, the children will hold their cake sale on Saturday."
+  ],
+  "ss356-q20": [
+    "Come what may, you and I will always be friends."
+  ],
+  "ss356-q21": [
+    "Come what may, she would find a job near home."
+  ],
+  "ss356-q22": [
+    "Come what may, we will not cut down these trees."
+  ],
+  "ss356-q23": [
+    "Come what may, the full fee will be returned to passengers."
+  ],
+  "ss356-q24": [
+    "Come what may, our coach will not ask us to play when we are injured."
+  ],
+  "ss356-q25": [
+    "Come what may, I will pay you back at the end of the month."
+  ],
+  "ss356-q26": [
+    "Come what may, the sisters would keep the family business going."
+  ],
+  "ss356-q27": [
+    "Come what may, the library will remain free for local residents."
+  ],
+  "ss356-q28": [
+    "Come what may, Daniel will travel to Tai Po for his grandmother's birthday."
+  ],
+  "ss356-q29": [
+    "Come what may, the class must hand in the project by noon."
+  ],
+  "ss356-q30": [
+    "Come what may, my parents will never ask us to choose between them."
+  ],
+  "ss356-q31": [
+    "Come what may, your appeal will be heard before the new term begins."
+  ],
+  "ss356-q32": [
+    "Come what may, I would stay with the slowest walker in the group."
+  ],
+  "ss356-q33": [
+    "Come what may, we will find a new home for both cats."
+  ],
+  "ss356-q34": [
+    "Come what may, you must not share your password with anyone else."
+  ],
+  "ss356-q35": [
+    "Come what may, the volunteers will deliver hot meals to the island every day."
+  ],
+  "ss356-q36": [
+    "Come what may, the organisers will make sure every child gets a present."
+  ],
+  "ss356-q37": [
+    "Come what may, Ruth would never give up her dream of becoming a violinist."
+  ],
+  "ss356-q38": [
+    "Come what may, the editor will not reveal the name of the person who wrote the letter."
+  ],
+  "ss356-q39": [
+    "Come what may, the doors must be kept clear throughout the performance."
+  ],
+  "ss356-q40": [
+    "Come what may, you will always have a place to stay with us."
+  ],
+  "ss356-q41": [
+    "Come what may, he would keep the promise he had made to his mother."
+  ],
+  "ss356-q42": [
+    "Come what may, the school will help every pupil who needs a place to study after class."
+  ],
+  "ss356-q43": [
+    "Come what may, I will be there when my sister walks down the aisle."
+  ],
+  "ss356-q44": [
+    "Come what may, these photographs will not be published without the families' permission."
+  ],
+  "ss356-q45": [
+    "Come what may, our neighbours will fight to save the last garden on our street."
+  ],
+  "ss356-q46": [
+    "Come what may, we must listen to the people who depend on this bus service."
+  ],
+  "ss356-q47": [
+    "Come what may, Alice will not ask her apprentices again to work without pay."
+  ],
+  "ss356-q48": [
+    "Come what may, each runner who finishes the course will be given a medal."
+  ],
+  "ss356-q49": [
+    "Come what may, the fishermen would repair the boats they had inherited from their fathers."
+  ],
+  "ss356-q50": [
+    "Come what may, my cousin and I will take turns looking after Grandma until she can walk again."
+  ],
+  "ss357-q01": [
+    "Is there any chance you could wait here?"
+  ],
+  "ss357-q02": [
+    "Is there any chance you could call me tonight?"
+  ],
+  "ss357-q03": [
+    "Is there any chance you could move your bag?"
+  ],
+  "ss357-q04": [
+    "Is there any chance you could save me a seat?"
+  ],
+  "ss357-q05": [
+    "Is there any chance you could lend me a ruler?"
+  ],
+  "ss357-q06": [
+    "Is there any chance you could start tomorrow?"
+  ],
+  "ss357-q07": [
+    "Is there any chance you could turn the music down?"
+  ],
+  "ss357-q08": [
+    "Is there any chance you could keep this scarf for me?"
+  ],
+  "ss357-q09": [
+    "Is there any chance you could take our photo?"
+  ],
+  "ss357-q10": [
+    "Is there any chance you could wake me at seven?"
+  ],
+  "ss357-q11": [
+    "Is there any chance you could swap places with me?"
+  ],
+  "ss357-q12": [
+    "Is there any chance you could move our lesson to Friday?"
+  ],
+  "ss357-q13": [
+    "Is there any chance you could look for my keys upstairs?"
+  ],
+  "ss357-q14": [
+    "Is there any chance you could cover my shift this Sunday?"
+  ],
+  "ss357-q15": [
+    "Is there any chance you could drop us off at Central Station?"
+  ],
+  "ss357-q16": [
+    "Is there any chance you could bring an extra copy tomorrow?"
+  ],
+  "ss357-q17": [
+    "Is there any chance you could deliver the flowers before lunch?"
+  ],
+  "ss357-q18": [
+    "Is there any chance you could play the last part again on the piano?"
+  ],
+  "ss357-q19": [
+    "Is there any chance you could feed my cat this weekend?"
+  ],
+  "ss357-q20": [
+    "Is there any chance you could leave the nuts out of my salad?"
+  ],
+  "ss357-q21": [
+    "Is there any chance you could return these books on your way home?"
+  ],
+  "ss357-q22": [
+    "Is there any chance you could print this file in colour for me?"
+  ],
+  "ss357-q23": [
+    "Is there any chance you could check whether there are any seats left?"
+  ],
+  "ss357-q24": [
+    "Is there any chance you could not tell Amy about the party yet?"
+  ],
+  "ss357-q25": [
+    "Is there any chance you could collect the picture frames and bring them here?"
+  ],
+  "ss357-q26": [
+    "Is there any chance you could stay until my parents get back?"
+  ],
+  "ss357-q27": [
+    "Is there any chance you could fit me in before the end of May?"
+  ],
+  "ss357-q28": [
+    "Is there any chance you could show us how to use this camera?"
+  ],
+  "ss357-q29": [
+    "Is there any chance you could get some bread if you pass the bakery?"
+  ],
+  "ss357-q30": [
+    "Is there any chance you could give me a lift now that I've missed the last bus?",
+    "Is there any chance you could give me a lift since I've missed the last bus?",
+    "Is there any chance you could give me a lift because I've missed the last bus?"
+  ],
+  "ss357-q31": [
+    "Is there any chance you could change my booking from two nights to three?"
+  ],
+  "ss357-q32": [
+    "Is there any chance you could not use the kitchen until the floor is dry?"
+  ],
+  "ss357-q33": [
+    "Is there any chance you could find us a room where we can practise tonight?"
+  ],
+  "ss357-q34": [
+    "Is there any chance you could watch the baby so I can have a shower?",
+    "Is there any chance you could watch the baby so that I can have a shower?"
+  ],
+  "ss357-q35": [
+    "Is there any chance you could let me know when the repairs will be finished?"
+  ],
+  "ss357-q36": [
+    "Is there any chance you could put a pair aside for me if the price of the shoes comes down?"
+  ],
+  "ss357-q37": [
+    "Is there any chance you could read the question aloud a little more slowly?"
+  ],
+  "ss357-q38": [
+    "Is there any chance you could help me get the photos off my old phone?"
+  ],
+  "ss357-q39": [
+    "Is there any chance you could meet the group outside the museum instead of at the pier?"
+  ],
+  "ss357-q40": [
+    "Is there any chance you could ask the neighbours to keep the gate closed at night?"
+  ],
+  "ss357-q41": [
+    "Is there any chance you could not share those figures until everyone has seen the report?"
+  ],
+  "ss357-q42": [
+    "Is there any chance you could bring an extra helmet so my cousin can join the bike ride?",
+    "Is there any chance you could bring an extra helmet so that my cousin can join the bike ride?"
+  ],
+  "ss357-q43": [
+    "Is there any chance you could call this number if anyone hands in a red purse?"
+  ],
+  "ss357-q44": [
+    "Is there any chance you could arrange for someone to meet my grandfather at the lift?"
+  ],
+  "ss357-q45": [
+    "Is there any chance you could find out which exit we should use after the show?"
+  ],
+  "ss357-q46": [
+    "Is there any chance you could count the money we collected and write down the total?"
+  ],
+  "ss357-q47": [
+    "Is there any chance you could make sure the children who missed the trip get a refund?"
+  ],
+  "ss357-q48": [
+    "Is there any chance you could label the dishes that contain eggs before the guests arrive?"
+  ],
+  "ss357-q49": [
+    "Is there any chance you could send me the map you used so I can finish my report tonight?",
+    "Is there any chance you could send me the map you used so that I can finish my report tonight?"
+  ],
+  "ss357-q50": [
+    "Is there any chance you could leave the spare key with the guard if I am still at work when you arrive?"
+  ],
+  "ss358-q01": [
+    "Would you be so kind as to sign here?"
+  ],
+  "ss358-q02": [
+    "Would you be so kind as to follow me?"
+  ],
+  "ss358-q03": [
+    "Would you be so kind as to stand up?"
+  ],
+  "ss358-q04": [
+    "Would you be so kind as to show your pass?"
+  ],
+  "ss358-q05": [
+    "Would you be so kind as to state your name?"
+  ],
+  "ss358-q06": [
+    "Would you be so kind as to step this way?"
+  ],
+  "ss358-q07": [
+    "Would you be so kind as to keep your ticket?"
+  ],
+  "ss358-q08": [
+    "Would you be so kind as to repeat the question?"
+  ],
+  "ss358-q09": [
+    "Would you be so kind as to reply in writing?"
+  ],
+  "ss358-q10": [
+    "Would you be so kind as to face the camera?"
+  ],
+  "ss358-q11": [
+    "Would you be so kind as to speak into the microphone?"
+  ],
+  "ss358-q12": [
+    "Would you be so kind as to write your address on the back?"
+  ],
+  "ss358-q13": [
+    "Would you be so kind as to take your seats now?"
+  ],
+  "ss358-q14": [
+    "Would you be so kind as to send us a course list?"
+  ],
+  "ss358-q15": [
+    "Would you be so kind as to wait for the guide outside?"
+  ],
+  "ss358-q16": [
+    "Would you be so kind as to include a copy of the receipt?"
+  ],
+  "ss358-q17": [
+    "Would you be so kind as to switch your phone to silent mode?"
+  ],
+  "ss358-q18": [
+    "Would you be so kind as to direct me to the reading room?"
+  ],
+  "ss358-q19": [
+    "Would you be so kind as to tell me where the coach stops?"
+  ],
+  "ss358-q20": [
+    "Would you be so kind as to use a separate form for each child?"
+  ],
+  "ss358-q21": [
+    "Would you be so kind as to print your full name in capital letters?"
+  ],
+  "ss358-q22": [
+    "Would you be so kind as to pass on our thanks to the volunteers?"
+  ],
+  "ss358-q23": [
+    "Would you be so kind as to spell your surname for the record?"
+  ],
+  "ss358-q24": [
+    "Would you be so kind as to tell us how many guests are coming?"
+  ],
+  "ss358-q25": [
+    "Would you be so kind as to confirm the date and time by email?"
+  ],
+  "ss358-q26": [
+    "Would you be so kind as to check the amount before you sign?"
+  ],
+  "ss358-q27": [
+    "Would you be so kind as to lock the room and return the key to reception?",
+    "Would you be so kind as to lock the room and then return the key to reception?"
+  ],
+  "ss358-q28": [
+    "Would you be so kind as to show the new pupils to the hall?"
+  ],
+  "ss358-q29": [
+    "Would you be so kind as to let us know whether you need a parking space?"
+  ],
+  "ss358-q30": [
+    "Would you be so kind as to tell me which platform the next train leaves from?"
+  ],
+  "ss358-q31": [
+    "Would you be so kind as to ask the next visitor to come in?"
+  ],
+  "ss358-q32": [
+    "Would you be so kind as to send the original documents by registered post?"
+  ],
+  "ss358-q33": [
+    "Would you be so kind as to contact the gallery if you recognise the painting?"
+  ],
+  "ss358-q34": [
+    "Would you be so kind as to read the notice and sign the slip at the bottom?",
+    "Would you be so kind as to read the notice and then sign the slip at the bottom?"
+  ],
+  "ss358-q35": [
+    "Would you be so kind as to arrange for a guide to meet us at the entrance?"
+  ],
+  "ss358-q36": [
+    "Would you be so kind as to leave the front row free for our guests?"
+  ],
+  "ss358-q37": [
+    "Would you be so kind as to tell us when the last ferry to Cheung Chau leaves?"
+  ],
+  "ss358-q38": [
+    "Would you be so kind as to explain how the winner was chosen?"
+  ],
+  "ss358-q39": [
+    "Would you be so kind as to put the books back on the shelf by the window?"
+  ],
+  "ss358-q40": [
+    "Would you be so kind as to inform us at once if any of the goods are damaged?"
+  ],
+  "ss358-q41": [
+    "Would you be so kind as to let me know by Friday whether you can attend the opening ceremony?"
+  ],
+  "ss358-q42": [
+    "Would you be so kind as to check the attached list and mark any names that appear twice?"
+  ],
+  "ss358-q43": [
+    "Would you be so kind as to remind the speakers to keep their talks under ten minutes?"
+  ],
+  "ss358-q44": [
+    "Would you be so kind as to tell me what I need to bring to the first session?"
+  ],
+  "ss358-q45": [
+    "Would you be so kind as to give this letter to the manager if she is in the office today?",
+    "Would you be so kind as to give the manager this letter if she is in the office today?"
+  ],
+  "ss358-q46": [
+    "Would you be so kind as to make sure the side entrance is open before the first guests arrive?"
+  ],
+  "ss358-q47": [
+    "Would you be so kind as to show our visitors the tools that were used to build the boats?"
+  ],
+  "ss358-q48": [
+    "Would you be so kind as to collect the scores after the concert and return them to the conductor?"
+  ],
+  "ss358-q49": [
+    "Would you be so kind as to tell us which of these rooms has been reserved for the workshop?"
+  ],
+  "ss358-q50": [
+    "Would you be so kind as to forward my message to the person in charge if you are unable to help?"
+  ],
+  "ss359-q01": [
+    "Could I trouble you to hold this bag?"
+  ],
+  "ss359-q02": [
+    "Could I trouble you to bring another spoon?"
+  ],
+  "ss359-q03": [
+    "Could I trouble you to say that again?"
+  ],
+  "ss359-q04": [
+    "Could I trouble you to check my spelling?"
+  ],
+  "ss359-q05": [
+    "Could I trouble you to get that box down for me?"
+  ],
+  "ss359-q06": [
+    "Could I trouble you to call back later?"
+  ],
+  "ss359-q07": [
+    "Could I trouble you to pass the salt?"
+  ],
+  "ss359-q08": [
+    "Could I trouble you to write it down?"
+  ],
+  "ss359-q09": [
+    "Could I trouble you to press the button?"
+  ],
+  "ss359-q10": [
+    "Could I trouble you to warm this up?"
+  ],
+  "ss359-q11": [
+    "Could I trouble you to print one more copy?"
+  ],
+  "ss359-q12": [
+    "Could I trouble you to pin this sleeve again?"
+  ],
+  "ss359-q13": [
+    "Could I trouble you to water the plants upstairs?"
+  ],
+  "ss359-q14": [
+    "Could I trouble you to move your chair back a little?"
+  ],
+  "ss359-q15": [
+    "Could I trouble you to send up a clean towel?"
+  ],
+  "ss359-q16": [
+    "Could I trouble you to find the page for me?"
+  ],
+  "ss359-q17": [
+    "Could I trouble you to post this letter on your way out?"
+  ],
+  "ss359-q18": [
+    "Could I trouble you to cut the sandwich in half?"
+  ],
+  "ss359-q19": [
+    "Could I trouble you to keep an eye on my suitcase?"
+  ],
+  "ss359-q20": [
+    "Could I trouble you to explain the last step once more?"
+  ],
+  "ss359-q21": [
+    "Could I trouble you to look in the stockroom again?"
+  ],
+  "ss359-q22": [
+    "Could I trouble you to pick up my books from the library?"
+  ],
+  "ss359-q23": [
+    "Could I trouble you to hold the baby so I can wash my hands?",
+    "Could I trouble you to hold the baby so that I can wash my hands?"
+  ],
+  "ss359-q24": [
+    "Could I trouble you to wrap the two cakes separately?"
+  ],
+  "ss359-q25": [
+    "Could I trouble you to turn on the subtitles for a moment?"
+  ],
+  "ss359-q26": [
+    "Could I trouble you to ask the pianist to play it again?"
+  ],
+  "ss359-q27": [
+    "Could I trouble you to show me how to turn the sound off?"
+  ],
+  "ss359-q28": [
+    "Could I trouble you to take these cups down when you go downstairs?"
+  ],
+  "ss359-q29": [
+    "Could I trouble you to check whether our table is ready?"
+  ],
+  "ss359-q30": [
+    "Could I trouble you to point out the bus stop on this map?"
+  ],
+  "ss359-q31": [
+    "Could I trouble you to exchange this shirt for a larger one?"
+  ],
+  "ss359-q32": [
+    "Could I trouble you to lend me a pencil just until I can sharpen mine?",
+    "Could I trouble you to lend me a pencil until I can sharpen mine?"
+  ],
+  "ss359-q33": [
+    "Could I trouble you to mark the route and circle the nearest station?"
+  ],
+  "ss359-q34": [
+    "Could I trouble you to hold this light while I take the photo?"
+  ],
+  "ss359-q35": [
+    "Could I trouble you to find out who has the key to the store cupboard?"
+  ],
+  "ss359-q36": [
+    "Could I trouble you to give this parcel to Mrs Lee next door?"
+  ],
+  "ss359-q37": [
+    "Could I trouble you to bring some hot water for the tea?"
+  ],
+  "ss359-q38": [
+    "Could I trouble you to save the photos on this USB stick before you leave?"
+  ],
+  "ss359-q39": [
+    "Could I trouble you to go back to the part where the drums come in?"
+  ],
+  "ss359-q40": [
+    "Could I trouble you to leave a jug of water here when you bring the menus?"
+  ],
+  "ss359-q41": [
+    "Could I trouble you to check the names against the list I sent you yesterday?"
+  ],
+  "ss359-q42": [
+    "Could I trouble you to read the number out so I can write it down?",
+    "Could I trouble you to read the number out so that I can write it down?",
+    "Could I trouble you to read out the number so I can write it down?",
+    "Could I trouble you to read out the number so that I can write it down?"
+  ],
+  "ss359-q43": [
+    "Could I trouble you to ask the nurse when my father can have visitors?"
+  ],
+  "ss359-q44": [
+    "Could I trouble you to shorten these trousers and send them to my office in Wan Chai?"
+  ],
+  "ss359-q45": [
+    "Could I trouble you to watch the front desk while I show our visitors round?"
+  ],
+  "ss359-q46": [
+    "Could I trouble you to check that my bag was put on the right coach?"
+  ],
+  "ss359-q47": [
+    "Could I trouble you to take the toys we collected to the children's centre this afternoon?"
+  ],
+  "ss359-q48": [
+    "Could I trouble you to bring an extra chair so my son can sit with us?",
+    "Could I trouble you to bring an extra chair so that my son can sit with us?"
+  ],
+  "ss359-q49": [
+    "Could I trouble you to let us know if a room with a sea view becomes available?"
+  ],
+  "ss359-q50": [
+    "Could I trouble you to drop off my library books when you next pass the library?"
+  ],
+  "ss360-q01": [
+    "How would you feel about taking the ferry?"
+  ],
+  "ss360-q02": [
+    "How would you feel about eating outside?"
+  ],
+  "ss360-q03": [
+    "How would you feel about playing tennis?"
+  ],
+  "ss360-q04": [
+    "How would you feel about getting a cat?"
+  ],
+  "ss360-q05": [
+    "How would you feel about changing seats?"
+  ],
+  "ss360-q06": [
+    "How would you feel about learning to swim?"
+  ],
+  "ss360-q07": [
+    "How would you feel about starting early?"
+  ],
+  "ss360-q08": [
+    "How would you feel about staying another night?"
+  ],
+  "ss360-q09": [
+    "How would you feel about joining our band?"
+  ],
+  "ss360-q10": [
+    "How would you feel about coming with us?"
+  ],
+  "ss360-q11": [
+    "How would you feel about playing in a different position on the team?"
+  ],
+  "ss360-q12": [
+    "How would you feel about cycling to school with me?"
+  ],
+  "ss360-q13": [
+    "How would you feel about making your own birthday cards?"
+  ],
+  "ss360-q14": [
+    "How would you feel about renting a suit for the wedding?"
+  ],
+  "ss360-q15": [
+    "How would you feel about putting the tent under that tree?"
+  ],
+  "ss360-q16": [
+    "How would you feel about taking a course in first aid?"
+  ],
+  "ss360-q17": [
+    "How would you feel about singing the first song on your own?"
+  ],
+  "ss360-q18": [
+    "How would you feel about spending Sunday in Sai Kung?"
+  ],
+  "ss360-q19": [
+    "How would you feel about helping at the book fair?"
+  ],
+  "ss360-q20": [
+    "How would you feel about teaching the younger children to dance?"
+  ],
+  "ss360-q21": [
+    "How would you feel about working from home two days a week?"
+  ],
+  "ss360-q22": [
+    "How would you feel about being interviewed on the radio?"
+  ],
+  "ss360-q23": [
+    "How would you feel about not making any plans for Saturday?"
+  ],
+  "ss360-q24": [
+    "How would you feel about going for a run before breakfast?"
+  ],
+  "ss360-q25": [
+    "How would you feel about painting your room a lighter colour?"
+  ],
+  "ss360-q26": [
+    "How would you feel about moving the practice from Monday to Thursday?"
+  ],
+  "ss360-q27": [
+    "How would you feel about buying fresh fruit and making your own juice?"
+  ],
+  "ss360-q28": [
+    "How would you feel about meeting us at the library after school?"
+  ],
+  "ss360-q29": [
+    "How would you feel about turning off your phone to help you concentrate?"
+  ],
+  "ss360-q30": [
+    "How would you feel about taking the tram instead of walking all the way?"
+  ],
+  "ss360-q31": [
+    "How would you feel about playing in goal if our captain agrees?"
+  ],
+  "ss360-q32": [
+    "How would you feel about giving up sweets for a month to raise money?"
+  ],
+  "ss360-q33": [
+    "How would you feel about being given a bigger part in the play?"
+  ],
+  "ss360-q34": [
+    "How would you feel about looking after my rabbit while I am away?"
+  ],
+  "ss360-q35": [
+    "How would you feel about sharing the cost of the materials with a classmate?"
+  ],
+  "ss360-q36": [
+    "How would you feel about not using the car for the whole weekend?"
+  ],
+  "ss360-q37": [
+    "How would you feel about writing the words and letting us write the music?"
+  ],
+  "ss360-q38": [
+    "How would you feel about inviting everyone here instead of booking a restaurant?"
+  ],
+  "ss360-q39": [
+    "How would you feel about joining us for a short walk along the harbour?"
+  ],
+  "ss360-q40": [
+    "How would you feel about taking the afternoon off if someone can cover for you?"
+  ],
+  "ss360-q41": [
+    "How would you feel about leading the group that wants to take the shorter route?"
+  ],
+  "ss360-q42": [
+    "How would you feel about being filmed while you show the children how to make bread?"
+  ],
+  "ss360-q43": [
+    "How would you feel about helping us sort the books if the centre stays open late?"
+  ],
+  "ss360-q44": [
+    "How would you feel about trying the new app for a week before you pay for it?"
+  ],
+  "ss360-q45": [
+    "How would you feel about giving a short talk instead of writing a report on the visit?"
+  ],
+  "ss360-q46": [
+    "How would you feel about bringing your guitar and playing a few songs for the residents?"
+  ],
+  "ss360-q47": [
+    "How would you feel about staying with my aunt until your flat is ready to move into?"
+  ],
+  "ss360-q48": [
+    "How would you feel about asking the shop to display the bags you made from old clothes?"
+  ],
+  "ss360-q49": [
+    "How would you feel about reading the poem at our wedding if we send it to you in advance?"
+  ],
+  "ss360-q50": [
+    "How would you feel about working with a partner to plan the trip instead of doing it all yourself?"
+  ],
+  "ss361-q01": [
+    "What do you say to walking home?"
+  ],
+  "ss361-q02": [
+    "What do you say to sharing a dessert?"
+  ],
+  "ss361-q03": [
+    "What do you say to sitting outside?"
+  ],
+  "ss361-q04": [
+    "What do you say to working together?"
+  ],
+  "ss361-q05": [
+    "What do you say to playing badminton?"
+  ],
+  "ss361-q06": [
+    "What do you say to visiting Grandma?"
+  ],
+  "ss361-q07": [
+    "What do you say to seeing a film together tonight?",
+    "What do you say to seeing a film tonight?"
+  ],
+  "ss361-q08": [
+    "What do you say to stopping here for lunch?"
+  ],
+  "ss361-q09": [
+    "What do you say to singing one more song?"
+  ],
+  "ss361-q10": [
+    "What do you say to trying the other shop?"
+  ],
+  "ss361-q11": [
+    "What do you say to practising together after school?"
+  ],
+  "ss361-q12": [
+    "What do you say to ordering two bowls of noodles?"
+  ],
+  "ss361-q13": [
+    "What do you say to having a picnic on Sunday?"
+  ],
+  "ss361-q14": [
+    "What do you say to growing mint on the balcony?"
+  ],
+  "ss361-q15": [
+    "What do you say to catching the next ferry to Mui Wo?"
+  ],
+  "ss361-q16": [
+    "What do you say to starting a book club?"
+  ],
+  "ss361-q17": [
+    "What do you say to trying that new noodle shop together?"
+  ],
+  "ss361-q18": [
+    "What do you say to swapping shifts next week?"
+  ],
+  "ss361-q19": [
+    "What do you say to putting the sofa by the window?"
+  ],
+  "ss361-q20": [
+    "What do you say to booking seats in the front row?"
+  ],
+  "ss361-q21": [
+    "What do you say to taking the stairs instead of the lift?"
+  ],
+  "ss361-q22": [
+    "What do you say to learning to skate together this winter?"
+  ],
+  "ss361-q23": [
+    "What do you say to making a card for Mum?"
+  ],
+  "ss361-q24": [
+    "What do you say to asking Ken to join our team?"
+  ],
+  "ss361-q25": [
+    "What do you say to not using any black paint this time?"
+  ],
+  "ss361-q26": [
+    "What do you say to packing a lunch to save money?"
+  ],
+  "ss361-q27": [
+    "What do you say to recording the song and playing it back?",
+    "What do you say to recording the song and then playing it back?"
+  ],
+  "ss361-q28": [
+    "What do you say to holding a street party in June?"
+  ],
+  "ss361-q29": [
+    "What do you say to going over our notes before the test?"
+  ],
+  "ss361-q30": [
+    "What do you say to spending the afternoon together in Stanley?"
+  ],
+  "ss361-q31": [
+    "What do you say to inviting the whole class to our party?"
+  ],
+  "ss361-q32": [
+    "What do you say to meeting at six so we can warm up first?"
+  ],
+  "ss361-q33": [
+    "What do you say to buying some rice and making sushi at home?",
+    "What do you say to buying some rice and then making sushi at home?"
+  ],
+  "ss361-q34": [
+    "What do you say to hiring bikes if the rain stops?"
+  ],
+  "ss361-q35": [
+    "What do you say to seeing the exhibition that opens on Friday?"
+  ],
+  "ss361-q36": [
+    "What do you say to leaving the car at home and taking the train?"
+  ],
+  "ss361-q37": [
+    "What do you say to leaving the alarm off tomorrow morning?",
+    "What do you say to not setting an alarm tomorrow morning?"
+  ],
+  "ss361-q38": [
+    "What do you say to dividing up the work before we go home?"
+  ],
+  "ss361-q39": [
+    "What do you say to collecting old towels for the dogs at the shelter?"
+  ],
+  "ss361-q40": [
+    "What do you say to making our own pizzas instead of ordering them?"
+  ],
+  "ss361-q41": [
+    "What do you say to moving the tables indoors if the wind gets stronger?"
+  ],
+  "ss361-q42": [
+    "What do you say to staying one more day to visit the village where Dad grew up?"
+  ],
+  "ss361-q43": [
+    "What do you say to asking the bakery to donate the bread it has left each evening?"
+  ],
+  "ss361-q44": [
+    "What do you say to choosing our favourite photos and then putting them on the noticeboard?",
+    "What do you say to choosing our favourite photos and putting them on the noticeboard?"
+  ],
+  "ss361-q45": [
+    "What do you say to holding the concert in the hall where we first performed?"
+  ],
+  "ss361-q46": [
+    "What do you say to trying the climbing wall if we finish our lesson early?"
+  ],
+  "ss361-q47": [
+    "What do you say to using the money we saved to plant trees in the playground?"
+  ],
+  "ss361-q48": [
+    "What do you say to checking which shops are open before we set off for the market?"
+  ],
+  "ss361-q49": [
+    "What do you say to turning the story we wrote last term into a short play?"
+  ],
+  "ss361-q50": [
+    "What do you say to taking the early train and using the money we save on fares to buy lunch?",
+    "What do you say to taking the early train and then using the money we save on fares to buy lunch?"
+  ],
+  "ss362-q01": [
+    "I would appreciate it if you could email me the notes."
+  ],
+  "ss362-q02": [
+    "I would appreciate it if you could close the gate."
+  ],
+  "ss362-q03": [
+    "I would appreciate it if you could move your bike."
+  ],
+  "ss362-q04": [
+    "I would appreciate it if you could check my sums."
+  ],
+  "ss362-q05": [
+    "I would appreciate it if you could save me a copy."
+  ],
+  "ss362-q06": [
+    "I would appreciate it if you could turn the volume down."
+  ],
+  "ss362-q07": [
+    "I would appreciate it if you could label the boxes."
+  ],
+  "ss362-q08": [
+    "I would appreciate it if you could phone me tonight."
+  ],
+  "ss362-q09": [
+    "I would appreciate it if you could speak more slowly."
+  ],
+  "ss362-q10": [
+    "I would appreciate it if you would not open my mail."
+  ],
+  "ss362-q11": [
+    "I would appreciate it if you could lend me your dictionary until Friday."
+  ],
+  "ss362-q12": [
+    "I would appreciate it if you could confirm the number of guests."
+  ],
+  "ss362-q13": [
+    "I would appreciate it if you could put the receipt in the bag."
+  ],
+  "ss362-q14": [
+    "I would appreciate it if you would not call me after ten."
+  ],
+  "ss362-q15": [
+    "I would appreciate it if you could bring an extra pair of gloves."
+  ],
+  "ss362-q16": [
+    "I would appreciate it if you could send me your comments by noon."
+  ],
+  "ss362-q17": [
+    "I would appreciate it if you could keep an eye on the luggage."
+  ],
+  "ss362-q18": [
+    "I would appreciate it if you could serve the sauce on the side."
+  ],
+  "ss362-q19": [
+    "I would appreciate it if you would not write on the question paper."
+  ],
+  "ss362-q20": [
+    "I would appreciate it if you could show me how to change the language."
+  ],
+  "ss362-q21": [
+    "I would appreciate it if you could read the first page before class."
+  ],
+  "ss362-q22": [
+    "I would appreciate it if you could check the dates and correct any mistakes."
+  ],
+  "ss362-q23": [
+    "I would appreciate it if you would not leave wet towels on the floor."
+  ],
+  "ss362-q24": [
+    "I would appreciate it if you could tell me where to collect my ticket."
+  ],
+  "ss362-q25": [
+    "I would appreciate it if you could enlarge the text so I can read it.",
+    "I would appreciate it if you could enlarge the text so that I can read it."
+  ],
+  "ss362-q26": [
+    "I would appreciate it if you could let me know how much we raised."
+  ],
+  "ss362-q27": [
+    "I would appreciate it if you could arrange for a driver to meet us."
+  ],
+  "ss362-q28": [
+    "I would appreciate it if you would not play the drums while I am studying."
+  ],
+  "ss362-q29": [
+    "I would appreciate it if you could post these cards on your way to work."
+  ],
+  "ss362-q30": [
+    "I would appreciate it if you could mark the dishes that contain meat."
+  ],
+  "ss362-q31": [
+    "I would appreciate it if you could sign the slip and return it to me tomorrow."
+  ],
+  "ss362-q32": [
+    "I would appreciate it if you could take my place at the meeting on Monday."
+  ],
+  "ss362-q33": [
+    "I would appreciate it if you would not share my number without asking me first."
+  ],
+  "ss362-q34": [
+    "I would appreciate it if you could remind my uncle to bring his glasses."
+  ],
+  "ss362-q35": [
+    "I would appreciate it if you could keep the hall light on so I can see the steps.",
+    "I would appreciate it if you could keep the hall light on so that I can see the steps."
+  ],
+  "ss362-q36": [
+    "I would appreciate it if you could switch off the projector when the lesson ends."
+  ],
+  "ss362-q37": [
+    "I would appreciate it if you could check whether the parcel has already been sent."
+  ],
+  "ss362-q38": [
+    "I would appreciate it if you would not take pictures during the children's performance."
+  ],
+  "ss362-q39": [
+    "I would appreciate it if you could bring back the sports clothes you borrowed last week."
+  ],
+  "ss362-q40": [
+    "I would appreciate it if you could underline any words you don't understand in the passage."
+  ],
+  "ss362-q41": [
+    "I would appreciate it if you could find someone to look after the stall while I have lunch."
+  ],
+  "ss362-q42": [
+    "I would appreciate it if you would not forward this email to anyone outside our group."
+  ],
+  "ss362-q43": [
+    "I would appreciate it if you could count the tickets we sold and write the total on the envelope."
+  ],
+  "ss362-q44": [
+    "I would appreciate it if you could tell me how many seats we need before I book a table."
+  ],
+  "ss362-q45": [
+    "I would appreciate it if you could put me in touch with the teacher who runs the chess club."
+  ],
+  "ss362-q46": [
+    "I would appreciate it if you would not mention the move until we have told the children."
+  ],
+  "ss362-q47": [
+    "I would appreciate it if you could make sure every family gets a copy of the new timetable."
+  ],
+  "ss362-q48": [
+    "I would appreciate it if you could send me the recording so I can practise at the right speed.",
+    "I would appreciate it if you could send me the recording so that I can practise at the right speed."
+  ],
+  "ss362-q49": [
+    "I would appreciate it if you could explain why the school has changed the date of the trip."
+  ],
+  "ss362-q50": [
+    "I would appreciate it if you could check the changes with me before we print the report."
+  ],
+  "ss363-q01": [
+    "I would be grateful if you could confirm my booking."
+  ],
+  "ss363-q02": [
+    "I would be grateful if you could send me a map."
+  ],
+  "ss363-q03": [
+    "I would be grateful if you could collect my parcel."
+  ],
+  "ss363-q04": [
+    "I would be grateful if you could explain this rule."
+  ],
+  "ss363-q05": [
+    "I would be grateful if someone could keep score."
+  ],
+  "ss363-q06": [
+    "I would be grateful if you could reserve two seats."
+  ],
+  "ss363-q07": [
+    "I would be grateful if everyone could arrive early."
+  ],
+  "ss363-q08": [
+    "I would be grateful if you could recommend a restaurant."
+  ],
+  "ss363-q09": [
+    "I would be grateful if you could join the committee."
+  ],
+  "ss363-q10": [
+    "I would be grateful if each guest could bring a cup."
+  ],
+  "ss363-q11": [
+    "I would be grateful if the school could lend us a projector."
+  ],
+  "ss363-q12": [
+    "I would be grateful if you could recommend a hotel near the station."
+  ],
+  "ss363-q13": [
+    "I would be grateful if a table could be kept for us."
+  ],
+  "ss363-q14": [
+    "I would be grateful if the choir could sing at the ceremony."
+  ],
+  "ss363-q15": [
+    "I would be grateful if you could forward my message to the team."
+  ],
+  "ss363-q16": [
+    "I would be grateful if you could tell me when the bus leaves."
+  ],
+  "ss363-q17": [
+    "I would be grateful if you could order this coat in blue."
+  ],
+  "ss363-q18": [
+    "I would be grateful if the bill could be sent by email."
+  ],
+  "ss363-q19": [
+    "I would be grateful if you could date each page in pencil."
+  ],
+  "ss363-q20": [
+    "I would be grateful if someone could take Grandpa home after lunch."
+  ],
+  "ss363-q21": [
+    "I would be grateful if the jacket could be delivered before Tuesday."
+  ],
+  "ss363-q22": [
+    "I would be grateful if you could tell me whether breakfast is included."
+  ],
+  "ss363-q23": [
+    "I would be grateful if you could pass this letter on to the organiser.",
+    "I would be grateful if you could pass on this letter to the organiser."
+  ],
+  "ss363-q24": [
+    "I would be grateful if each class could choose two pupils for the quiz."
+  ],
+  "ss363-q25": [
+    "I would be grateful if my books could be renewed for another week."
+  ],
+  "ss363-q26": [
+    "I would be grateful if you could print two copies of the group photo."
+  ],
+  "ss363-q27": [
+    "I would be grateful if all players could be ready by half past six."
+  ],
+  "ss363-q28": [
+    "I would be grateful if you could leave a note for me before you go."
+  ],
+  "ss363-q29": [
+    "I would be grateful if the college could provide a list of local hostels."
+  ],
+  "ss363-q30": [
+    "I would be grateful if you could tell me how many places are still available."
+  ],
+  "ss363-q31": [
+    "I would be grateful if two seats could be reserved near the aisle."
+  ],
+  "ss363-q32": [
+    "I would be grateful if you could complete the form and send it back by Monday."
+  ],
+  "ss363-q33": [
+    "I would be grateful if you could tell me whether the main entrance is suitable for wheelchairs."
+  ],
+  "ss363-q34": [
+    "I would be grateful if one of you could meet my parents at the airport."
+  ],
+  "ss363-q35": [
+    "I would be grateful if the results could be announced before the holidays begin."
+  ],
+  "ss363-q36": [
+    "I would be grateful if you could remind the staff at our next meeting about the fire drill.",
+    "I would be grateful if you could remind the staff about the fire drill at our next meeting."
+  ],
+  "ss363-q37": [
+    "I would be grateful if you could show the new volunteers where the supplies are kept."
+  ],
+  "ss363-q38": [
+    "I would be grateful if you could ask the vet to call me after the operation."
+  ],
+  "ss363-q39": [
+    "I would be grateful if my name could be spelt correctly in the next edition."
+  ],
+  "ss363-q40": [
+    "I would be grateful if the parents who are coming could bring their own chairs."
+  ],
+  "ss363-q41": [
+    "I would be grateful if you could put me in touch with the artist who painted this picture."
+  ],
+  "ss363-q42": [
+    "I would be grateful if you could tell me which course I should take after the beginners' class."
+  ],
+  "ss363-q43": [
+    "I would be grateful if the meeting could be moved to a day when everyone is free."
+  ],
+  "ss363-q44": [
+    "I would be grateful if you could check the total and tell me how much money is still needed.",
+    "I would be grateful if you could check the total and then tell me how much money is still needed."
+  ],
+  "ss363-q45": [
+    "I would be grateful if a local guide could take us round the village after lunch."
+  ],
+  "ss363-q46": [
+    "I would be grateful if everyone could help put the chairs away at the end of the charity sale.",
+    "I would be grateful if everyone could help to put the chairs away at the end of the charity sale."
+  ],
+  "ss363-q47": [
+    "I would be grateful if a copy of the programme could be sent to everyone who signed up."
+  ],
+  "ss363-q48": [
+    "I would be grateful if you could tell me whether the last ferry still runs on public holidays."
+  ],
+  "ss363-q49": [
+    "I would be grateful if you could find out why our application was returned without an explanation."
+  ],
+  "ss363-q50": [
+    "I would be grateful if each group could send me the name of a volunteer by Friday afternoon."
+  ],
+  "ss364-q01": [
+    "There is no harm in asking the teacher."
+  ],
+  "ss364-q02": [
+    "There is no harm in trying again."
+  ],
+  "ss364-q03": [
+    "There is no harm in reading it twice."
+  ],
+  "ss364-q04": [
+    "There is no harm in calling first."
+  ],
+  "ss364-q05": [
+    "There is no harm in checking the route."
+  ],
+  "ss364-q06": [
+    "There is no harm in asking for a discount."
+  ],
+  "ss364-q07": [
+    "There is no harm in starting small."
+  ],
+  "ss364-q08": [
+    "There is no harm in looking upstairs.",
+    "There is no harm in having a look upstairs."
+  ],
+  "ss364-q09": [
+    "There is no harm in putting your name down."
+  ],
+  "ss364-q10": [
+    "There is no harm in making a list."
+  ],
+  "ss364-q11": [
+    "There is no harm in sending Mum a reminder."
+  ],
+  "ss364-q12": [
+    "There is no harm in comparing prices before you buy."
+  ],
+  "ss364-q13": [
+    "There is no harm in showing them your ideas."
+  ],
+  "ss364-q14": [
+    "There is no harm in visiting the shelter first."
+  ],
+  "ss364-q15": [
+    "There is no harm in ringing the shop again."
+  ],
+  "ss364-q16": [
+    "There is no harm in entering the singing competition."
+  ],
+  "ss364-q17": [
+    "There is no harm in keeping a spare key."
+  ],
+  "ss364-q18": [
+    "The last bus may have gone, but there is no harm in checking the timetable."
+  ],
+  "ss364-q19": [
+    "There is no harm in practising with a friend."
+  ],
+  "ss364-q20": [
+    "There is no harm in trying a different recipe."
+  ],
+  "ss364-q21": [
+    "The team may be full, but there is no harm in asking."
+  ],
+  "ss364-q22": [
+    "There is no harm in checking whether the meeting is still on."
+  ],
+  "ss364-q23": [
+    "There is no harm in saving a copy before making changes."
+  ],
+  "ss364-q24": [
+    "There is no harm in asking for directions if you get lost."
+  ],
+  "ss364-q25": [
+    "There is no harm in joining the waiting list for the show."
+  ],
+  "ss364-q26": [
+    "There is no harm in measuring the space one more time."
+  ],
+  "ss364-q27": [
+    "There is no harm in letting a friend read your draft."
+  ],
+  "ss364-q28": [
+    "They might say no, but there is no harm in asking for an exchange."
+  ],
+  "ss364-q29": [
+    "There is no harm in offering to help at the charity fair."
+  ],
+  "ss364-q30": [
+    "There is no harm in finding out what the soup contains."
+  ],
+  "ss364-q31": [
+    "There is no harm in taking notes if it helps you remember."
+  ],
+  "ss364-q32": [
+    "There is no harm in reading the instructions before you open the box."
+  ],
+  "ss364-q33": [
+    "The book might be out, but there is no harm in asking at the desk."
+  ],
+  "ss364-q34": [
+    "There is no harm in writing down a few questions in advance."
+  ],
+  "ss364-q35": [
+    "There is no harm in asking Joe to look for the missing piece."
+  ],
+  "ss364-q36": [
+    "There is no harm in packing an extra pair of socks for the walk."
+  ],
+  "ss364-q37": [
+    "There is no harm in trying both methods before you choose one."
+  ],
+  "ss364-q38": [
+    "The hall may be booked, but there is no harm in checking with the caretaker."
+  ],
+  "ss364-q39": [
+    "There is no harm in asking about a student fare if you have your student card."
+  ],
+  "ss364-q40": [
+    "There is no harm in testing the microphone before the guests arrive."
+  ],
+  "ss364-q41": [
+    "There is no harm in listening to the recording and checking the lyrics again."
+  ],
+  "ss364-q42": [
+    "The deadline has passed, but there is no harm in asking whether late entries are accepted."
+  ],
+  "ss364-q43": [
+    "There is no harm in comparing the two rooms before you decide which one to book."
+  ],
+  "ss364-q44": [
+    "There is no harm in asking your grandparents how they first met."
+  ],
+  "ss364-q45": [
+    "There is no harm in adding a little more water if the dough is too dry."
+  ],
+  "ss364-q46": [
+    "There is no harm in entering the competition with the photo you took at the dragon boat races."
+  ],
+  "ss364-q47": [
+    "It might not work, but there is no harm in trying the cable that came with the camera."
+  ],
+  "ss364-q48": [
+    "There is no harm in checking that everyone has received the new class timetable."
+  ],
+  "ss364-q49": [
+    "There is no harm in asking the neighbours if they recognise the cat in the photo."
+  ],
+  "ss364-q50": [
+    "The office may be closed, but there is no harm in checking online whether anyone has handed in your wallet."
+  ],
+  "ss365-q01": [
+    "You would do well to ask for help."
+  ],
+  "ss365-q02": [
+    "You would do well to book early."
+  ],
+  "ss365-q03": [
+    "You would do well to warm up first."
+  ],
+  "ss365-q04": [
+    "You would do well to write neatly."
+  ],
+  "ss365-q05": [
+    "You would do well to keep the receipt."
+  ],
+  "ss365-q06": [
+    "You would do well to check your spelling."
+  ],
+  "ss365-q07": [
+    "You would do well to take a map."
+  ],
+  "ss365-q08": [
+    "You would do well to listen carefully."
+  ],
+  "ss365-q09": [
+    "You would do well to arrive on time."
+  ],
+  "ss365-q10": [
+    "You would do well not to rush."
+  ],
+  "ss365-q11": [
+    "You would do well to read the whole letter."
+  ],
+  "ss365-q12": [
+    "You would do well to review your notes tonight."
+  ],
+  "ss365-q13": [
+    "You would do well to wear comfortable shoes."
+  ],
+  "ss365-q14": [
+    "You would do well to compare the two prices."
+  ],
+  "ss365-q15": [
+    "You would do well not to miss the last bus."
+  ],
+  "ss365-q16": [
+    "You would do well to practise aloud every morning."
+  ],
+  "ss365-q17": [
+    "You would do well to make a copy of the file."
+  ],
+  "ss365-q18": [
+    "You would do well not to skip another practice."
+  ],
+  "ss365-q19": [
+    "You would do well to ask for a written reply."
+  ],
+  "ss365-q20": [
+    "You would do well to label your boxes before moving."
+  ],
+  "ss365-q21": [
+    "You would do well not to answer before reading the whole question."
+  ],
+  "ss365-q22": [
+    "You would do well to check the figures before sending the email."
+  ],
+  "ss365-q23": [
+    "You would do well to sit near the front if you feel sick on buses."
+  ],
+  "ss365-q24": [
+    "You would do well to find out what the job involves."
+  ],
+  "ss365-q25": [
+    "You would do well to take a jacket because the cinema gets cold."
+  ],
+  "ss365-q26": [
+    "You would do well to set aside some money for repairs."
+  ],
+  "ss365-q27": [
+    "You would do well to keep a list of words you often forget."
+  ],
+  "ss365-q28": [
+    "You would do well to avoid leaving food on the floor."
+  ],
+  "ss365-q29": [
+    "You would do well to speak to your sister in private."
+  ],
+  "ss365-q30": [
+    "You would do well to plan your answer before you start writing."
+  ],
+  "ss365-q31": [
+    "You would do well to ask about the fees before you join the club."
+  ],
+  "ss365-q32": [
+    "You would do well to slow down and play each part separately."
+  ],
+  "ss365-q33": [
+    "You would do well not to wait because the cheap tickets sell out quickly."
+  ],
+  "ss365-q34": [
+    "You would do well to ask for an example if the instructions are unclear."
+  ],
+  "ss365-q35": [
+    "You would do well not to share a photo without the owner's permission."
+  ],
+  "ss365-q36": [
+    "You would do well to start early to avoid the midday heat."
+  ],
+  "ss365-q37": [
+    "You would do well to let your partner know how much time you need."
+  ],
+  "ss365-q38": [
+    "You would do well to check which exit leads to the ferry pier."
+  ],
+  "ss365-q39": [
+    "You would do well to try both sizes instead of guessing."
+  ],
+  "ss365-q40": [
+    "You would do well to make sure every page has been signed before you post the form."
+  ],
+  "ss365-q41": [
+    "You would do well to call ahead because the restaurant closes early on Sundays."
+  ],
+  "ss365-q42": [
+    "You would do well to ask someone to check your homework if you have time."
+  ],
+  "ss365-q43": [
+    "You would do well to find out which bills are included in the rent."
+  ],
+  "ss365-q44": [
+    "You would do well not to mention your new job until you have signed the contract."
+  ],
+  "ss365-q45": [
+    "You would do well to watch how the other players move when they lose the ball."
+  ],
+  "ss365-q46": [
+    "You would do well to give everyone a chance to speak before you make a decision."
+  ],
+  "ss365-q47": [
+    "You would do well to keep the email that confirms the date of your first day at work."
+  ],
+  "ss365-q48": [
+    "You would do well not to book a room until you know how many people are coming."
+  ],
+  "ss365-q49": [
+    "You would do well to read your story aloud if you want to hear how the dialogue sounds."
+  ],
+  "ss365-q50": [
+    "You would do well to practise in your boots because they are heavier than your trainers."
+  ],
+  "ss366-q01": [
+    "You would be better off using a pencil."
+  ],
+  "ss366-q02": [
+    "You would be better off walking home."
+  ],
+  "ss366-q03": [
+    "You would be better off resting today."
+  ],
+  "ss366-q04": [
+    "You would be better off ordering the soup."
+  ],
+  "ss366-q05": [
+    "You would be better off phoning first."
+  ],
+  "ss366-q06": [
+    "You would be better off taking the tram."
+  ],
+  "ss366-q07": [
+    "You would be better off keeping the box."
+  ],
+  "ss366-q08": [
+    "You would be better off practising outdoors."
+  ],
+  "ss366-q09": [
+    "You would be better off sitting beside Leo."
+  ],
+  "ss366-q10": [
+    "You would be better off buying the smaller bag."
+  ],
+  "ss366-q11": [
+    "You would be better off leaving before six."
+  ],
+  "ss366-q12": [
+    "You would be better off saving a copy on your phone."
+  ],
+  "ss366-q13": [
+    "You would be better off cycling than driving."
+  ],
+  "ss366-q14": [
+    "You would be better off asking the teacher after class."
+  ],
+  "ss366-q15": [
+    "You would be better off joining a small choir."
+  ],
+  "ss366-q16": [
+    "You would be better off not spending the money yet."
+  ],
+  "ss366-q17": [
+    "You would be better off renting a bike for the day."
+  ],
+  "ss366-q18": [
+    "You would be better off listening than guessing."
+  ],
+  "ss366-q19": [
+    "You would be better off putting the shelf by the door."
+  ],
+  "ss366-q20": [
+    "You would be better off meeting the team in person."
+  ],
+  "ss366-q21": [
+    "You would be better off waiting until Friday because the sale starts then."
+  ],
+  "ss366-q22": [
+    "You would be better off cooking at home than eating out every night."
+  ],
+  "ss366-q23": [
+    "If you have luggage, you would be better off using the lift."
+  ],
+  "ss366-q24": [
+    "You would be better off not replying until you feel calmer."
+  ],
+  "ss366-q25": [
+    "You would be better off revising for twenty minutes every day."
+  ],
+  "ss366-q26": [
+    "You would be better off closing the app and opening it again."
+  ],
+  "ss366-q27": [
+    "You would be better off booking online than queuing at the station."
+  ],
+  "ss366-q28": [
+    "You would be better off sharing a coach with another player."
+  ],
+  "ss366-q29": [
+    "You would be better off taking the ferry because it is cheaper."
+  ],
+  "ss366-q30": [
+    "You would be better off getting the price in writing before you agree."
+  ],
+  "ss366-q31": [
+    "If you work from home, you would be better off choosing the quieter flat."
+  ],
+  "ss366-q32": [
+    "You would be better off asking one clear question than asking five at once."
+  ],
+  "ss366-q33": [
+    "The hall fills up quickly, so you would be better off arriving half an hour early."
+  ],
+  "ss366-q34": [
+    "You would be better off having the contract checked before you sign it."
+  ],
+  "ss366-q35": [
+    "You would be better off trying on both pairs of shoes and walking around the shop."
+  ],
+  "ss366-q36": [
+    "You would be better off studying in the library while the builders are here."
+  ],
+  "ss366-q37": [
+    "You would be better off mending the zip than throwing away the whole bag."
+  ],
+  "ss366-q38": [
+    "You would be better off not making any promises you cannot keep.",
+    "You would be better off not making any promises that you cannot keep."
+  ],
+  "ss366-q39": [
+    "You would be better off reading stories that you can follow without a dictionary.",
+    "You would be better off reading stories you can follow without a dictionary."
+  ],
+  "ss366-q40": [
+    "You would be better off following the main path because the steps are being repaired.",
+    "You would be better off following the main path as the steps are being repaired."
+  ],
+  "ss366-q41": [
+    "Your flight leaves at dawn, so you would be better off staying near the airport tonight."
+  ],
+  "ss366-q42": [
+    "If you only need a spoonful, you would be better off borrowing some sugar than buying a whole bag."
+  ],
+  "ss366-q43": [
+    "You would be better off speaking to the person who handled your original order."
+  ],
+  "ss366-q44": [
+    "You would be better off checking which items the centre needs and bringing only those items."
+  ],
+  "ss366-q45": [
+    "You would be better off having the screen replaced than paying for a new phone."
+  ],
+  "ss366-q46": [
+    "You would be better off borrowing a violin until you know whether you want to keep playing."
+  ],
+  "ss366-q47": [
+    "The shop charges for returns, so you would be better off checking the size before you order."
+  ],
+  "ss366-q48": [
+    "You would be better off showing how you got the answer than copying it from the back of the book."
+  ],
+  "ss366-q49": [
+    "You would be better off not moving in this week because the kitchen is still being painted."
+  ],
+  "ss366-q50": [
+    "If you travel every weekday, you would be better off buying a monthly pass than paying for each journey separately."
+  ],
+  "ss367-q01": [
+    "I cannot help smiling."
+  ],
+  "ss367-q02": [
+    "She cannot help singing along."
+  ],
+  "ss367-q03": [
+    "We cannot help laughing at the dog."
+  ],
+  "ss367-q04": [
+    "Tom cannot help yawning in class."
+  ],
+  "ss367-q05": [
+    "You cannot help cheering for your team."
+  ],
+  "ss367-q06": [
+    "I cannot help tasting the sauce."
+  ],
+  "ss367-q07": [
+    "He could not help grinning."
+  ],
+  "ss367-q08": [
+    "They could not help clapping."
+  ],
+  "ss367-q09": [
+    "Amy could not help crying."
+  ],
+  "ss367-q10": [
+    "I could not help trying on the hat."
+  ],
+  "ss367-q11": [
+    "Whenever I hear this tune, I cannot help humming along."
+  ],
+  "ss367-q12": [
+    "The boys could not help giggling at the nickname."
+  ],
+  "ss367-q13": [
+    "Dad could not help laughing when he saw my haircut."
+  ],
+  "ss367-q14": [
+    "We cannot help noticing the smell of the flowers."
+  ],
+  "ss367-q15": [
+    "The children cannot help stroking the kitten."
+  ],
+  "ss367-q16": [
+    "I could not help checking my phone again."
+  ],
+  "ss367-q17": [
+    "She cannot help jumping whenever the door slams."
+  ],
+  "ss367-q18": [
+    "Leo cannot help reading the last page first."
+  ],
+  "ss367-q19": [
+    "I could not help holding my breath during the penalty."
+  ],
+  "ss367-q20": [
+    "The twins could not help looking at each other."
+  ],
+  "ss367-q21": [
+    "We tried to stay quiet, but we could not help laughing at the final line."
+  ],
+  "ss367-q22": [
+    "She cannot help worrying about her son when he travels alone."
+  ],
+  "ss367-q23": [
+    "I could not help wondering why the bus was empty."
+  ],
+  "ss367-q24": [
+    "The goalkeeper could not help smiling when the crowd sang his name."
+  ],
+  "ss367-q25": [
+    "The baby waved at me, and I could not help waving back."
+  ],
+  "ss367-q26": [
+    "The audience could not help gasping when the lights came on."
+  ],
+  "ss367-q27": [
+    "Whenever the lift stops, you cannot help glancing at the clock."
+  ],
+  "ss367-q28": [
+    "The girls could not help comparing the prices in the two shops."
+  ],
+  "ss367-q29": [
+    "Daniel could not help reaching for another slice of cake."
+  ],
+  "ss367-q30": [
+    "I know it sounds silly, but I cannot help feeling jealous."
+  ],
+  "ss367-q31": [
+    "When her name was announced, Kelly could not help bursting into tears."
+  ],
+  "ss367-q32": [
+    "We could not help shivering as the wind blew through the open door."
+  ],
+  "ss367-q33": [
+    "The violinist played our song, and I could not help thinking of our wedding."
+  ],
+  "ss367-q34": [
+    "Paul says he cannot help checking the figures twice before each meeting.",
+    "Paul says that he cannot help checking the figures twice before each meeting."
+  ],
+  "ss367-q35": [
+    "We cannot help noticing how much the neighbourhood has changed."
+  ],
+  "ss367-q36": [
+    "Although the teacher tried to look cross, she could not help smiling at the drawing."
+  ],
+  "ss367-q37": [
+    "The fans could not help jumping up and cheering when the ball went in."
+  ],
+  "ss367-q38": [
+    "Rachel could not help wondering how the story would end."
+  ],
+  "ss367-q39": [
+    "Whenever I smell fresh bread, I cannot help thinking of that little bakery in Paris."
+  ],
+  "ss367-q40": [
+    "When the result was shown on the screen, the players could not help hugging each other."
+  ],
+  "ss367-q41": [
+    "My daughter put on my old school uniform, and I could not help laughing at the long sleeves."
+  ],
+  "ss367-q42": [
+    "We had seen the trick before, but we could not help gasping when the coin disappeared."
+  ],
+  "ss367-q43": [
+    "The owner admitted that she could not help reading every review of her new café.",
+    "The owner admitted she could not help reading every review of her new café."
+  ],
+  "ss367-q44": [
+    "I cannot help wondering whether the people who live above the shop can hear the music."
+  ],
+  "ss367-q45": [
+    "When the old class photo was passed round, the children could not help pointing at their funny haircuts."
+  ],
+  "ss367-q46": [
+    "The passengers could not help sighing when the driver announced another delay."
+  ],
+  "ss367-q47": [
+    "I could not help laughing and crying at the same time during the last scene of the film."
+  ],
+  "ss367-q48": [
+    "Although the flat was far too expensive, the two friends could not help imagining themselves living there."
+  ],
+  "ss367-q49": [
+    "The singer says she cannot help looking for her parents in the crowd before each performance.",
+    "The singer says that before each performance she cannot help looking for her parents in the crowd.",
+    "The singer says that she cannot help looking for her parents in the crowd before each performance."
+  ],
+  "ss367-q50": [
+    "The guide showed us a painting of our street, and we could not help comparing it with the view outside."
+  ],
+  "ss368-q01": [
+    "I cannot bring myself to leave."
+  ],
+  "ss368-q02": [
+    "She cannot bring herself to refuse."
+  ],
+  "ss368-q03": [
+    "We cannot bring ourselves to sell the house."
+  ],
+  "ss368-q04": [
+    "He cannot bring himself to apologise."
+  ],
+  "ss368-q05": [
+    "They cannot bring themselves to give the cat away."
+  ],
+  "ss368-q06": [
+    "I cannot bring myself to disappoint her."
+  ],
+  "ss368-q07": [
+    "Lucy could not bring herself to read the letter."
+  ],
+  "ss368-q08": [
+    "He could not bring himself to press the button."
+  ],
+  "ss368-q09": [
+    "We could not bring ourselves to say goodbye."
+  ],
+  "ss368-q10": [
+    "The boys could not bring themselves to wake the puppy."
+  ],
+  "ss368-q11": [
+    "You cannot bring yourself to sing in public, Jack."
+  ],
+  "ss368-q12": [
+    "Mum cannot bring herself to empty the old wardrobe."
+  ],
+  "ss368-q13": [
+    "I was so nervous that I could not bring myself to speak."
+  ],
+  "ss368-q14": [
+    "The twins could not bring themselves to tell Dad the bad news."
+  ],
+  "ss368-q15": [
+    "Tom cannot bring himself to open the email."
+  ],
+  "ss368-q16": [
+    "You cannot bring yourselves to throw away the toys, Pat and Chris."
+  ],
+  "ss368-q17": [
+    "However hard I tried, I could not bring myself to go into the empty room."
+  ],
+  "ss368-q18": [
+    "She is so ashamed that she cannot bring herself to look at him."
+  ],
+  "ss368-q19": [
+    "Our coach cannot bring himself to leave his daughter out of the team."
+  ],
+  "ss368-q20": [
+    "The sisters could not bring themselves to sort through the old photos."
+  ],
+  "ss368-q21": [
+    "I knew she needed to know, but I could not bring myself to tell her."
+  ],
+  "ss368-q22": [
+    "Eva was so embarrassed that she could not bring herself to ask for a refund."
+  ],
+  "ss368-q23": [
+    "When the party ended, we could not bring ourselves to leave the garden."
+  ],
+  "ss368-q24": [
+    "Daniel cannot bring himself to watch the last minute of the match."
+  ],
+  "ss368-q25": [
+    "I picked up the phone, but I could not bring myself to dial her number."
+  ],
+  "ss368-q26": [
+    "The children cannot bring themselves to part with the kittens they raised."
+  ],
+  "ss368-q27": [
+    "You could not bring yourself to read your marks aloud, Kate."
+  ],
+  "ss368-q28": [
+    "My parents cannot bring themselves to return to the village without Grandma."
+  ],
+  "ss368-q29": [
+    "We were so afraid that we could not bring ourselves to question the decision."
+  ],
+  "ss368-q30": [
+    "She wanted the money, but she could not bring herself to sell her violin."
+  ],
+  "ss368-q31": [
+    "As the others cried, the winner could not bring himself to celebrate his victory."
+  ],
+  "ss368-q32": [
+    "Liz says she cannot bring herself to paint over the marks on the wall.",
+    "Liz says that she cannot bring herself to paint over the marks on the wall."
+  ],
+  "ss368-q33": [
+    "He wrote a letter of complaint, but he could not bring himself to send it."
+  ],
+  "ss368-q34": [
+    "I cannot bring myself to say no to a friend who has helped me so often."
+  ],
+  "ss368-q35": [
+    "When the mistake was pointed out, the two pupils could not bring themselves to admit it."
+  ],
+  "ss368-q36": [
+    "The farmer could not bring herself to cut down the first tree she had planted."
+  ],
+  "ss368-q37": [
+    "You both need more space, yet you cannot bring yourselves to move away from the sea."
+  ],
+  "ss368-q38": [
+    "I was so ashamed that I could not bring myself to show my parents my school report."
+  ],
+  "ss368-q39": [
+    "The shopkeeper admitted that he could not bring himself to charge the old lady.",
+    "The shopkeeper admitted he could not bring himself to charge the old lady."
+  ],
+  "ss368-q40": [
+    "She cannot bring herself to listen to the last recording of her father's voice."
+  ],
+  "ss368-q41": [
+    "We had bought the tickets, but we could not bring ourselves to leave our dog behind."
+  ],
+  "ss368-q42": [
+    "When the old house was sold, the children could not bring themselves to go back for one last look."
+  ],
+  "ss368-q43": [
+    "Although the answer was wrong, the teacher could not bring herself to interrupt her excited pupil."
+  ],
+  "ss368-q44": [
+    "My brother says he cannot bring himself to play the song we used to sing with Mum.",
+    "My brother says that he cannot bring himself to play the song we used to sing with Mum."
+  ],
+  "ss368-q45": [
+    "The nurses could not bring themselves to turn away the people waiting outside in the rain."
+  ],
+  "ss368-q46": [
+    "I felt so guilty that I could not bring myself to accept the present my friends had bought me."
+  ],
+  "ss368-q47": [
+    "After reading the letters from the staff, the director could not bring herself to close her factory."
+  ],
+  "ss368-q48": [
+    "I knew the coat no longer fitted me, but I could not bring myself to give it away."
+  ],
+  "ss368-q49": [
+    "When the final whistle was blown, the goalkeeper could not bring himself to look at the scoreboard."
+  ],
+  "ss368-q50": [
+    "Although we needed the space, my sister and I could not bring ourselves to take down the tent Dad had made."
+  ],
+  "ss369-q01": [
+    "I would not dream of reading your diary."
+  ],
+  "ss369-q02": [
+    "We would not dream of cheating."
+  ],
+  "ss369-q03": [
+    "Tom would not dream of quitting the team."
+  ],
+  "ss369-q04": [
+    "She would not dream of telling anyone."
+  ],
+  "ss369-q05": [
+    "They would not dream of taking the money."
+  ],
+  "ss369-q06": [
+    "He would not dream of lying to Mum."
+  ],
+  "ss369-q07": [
+    "I would not dream of waking the baby."
+  ],
+  "ss369-q08": [
+    "The twins would not dream of selling their dog."
+  ],
+  "ss369-q09": [
+    "You would not dream of copying my homework."
+  ],
+  "ss369-q10": [
+    "Dad would not dream of missing my birthday."
+  ],
+  "ss369-q11": [
+    "I would not dream of using your ticket."
+  ],
+  "ss369-q12": [
+    "We would not dream of arriving empty-handed."
+  ],
+  "ss369-q13": [
+    "The children would not dream of picking flowers in the park."
+  ],
+  "ss369-q14": [
+    "Lily would not dream of taking credit for your idea."
+  ],
+  "ss369-q15": [
+    "I would not dream of making fun of your singing."
+  ],
+  "ss369-q16": [
+    "David would not dream of sending the soup back."
+  ],
+  "ss369-q17": [
+    "She would not dream of pushing in at the bus stop."
+  ],
+  "ss369-q18": [
+    "They would not dream of leaving Grandma alone at Christmas."
+  ],
+  "ss369-q19": [
+    "We would not dream of asking you to pay for our tickets."
+  ],
+  "ss369-q20": [
+    "The coach would not dream of blaming one player for the defeat."
+  ],
+  "ss369-q21": [
+    "I would not dream of borrowing your bike without asking."
+  ],
+  "ss369-q22": [
+    "Even if she were late, she would not dream of interrupting the lesson."
+  ],
+  "ss369-q23": [
+    "He needs the money, but he would not dream of selling his father's watch."
+  ],
+  "ss369-q24": [
+    "We would not dream of making our guests wash up."
+  ],
+  "ss369-q25": [
+    "I would not dream of opening your files or changing your settings."
+  ],
+  "ss369-q26": [
+    "The singer would not dream of performing without the rest of the band."
+  ],
+  "ss369-q27": [
+    "My parents would not dream of charging me rent while I am studying."
+  ],
+  "ss369-q28": [
+    "The girls would not dream of leaving their friend at the station."
+  ],
+  "ss369-q29": [
+    "You would not dream of signing a letter without reading it first."
+  ],
+  "ss369-q30": [
+    "Even for a joke, I would not dream of hiding his glasses."
+  ],
+  "ss369-q31": [
+    "The chef says she would not dream of serving frozen fish in this restaurant."
+  ],
+  "ss369-q32": [
+    "I disagree with the plan, but I would not dream of stopping others from speaking."
+  ],
+  "ss369-q33": [
+    "It would upset the owner to lose money, but he would not dream of making customers pay twice."
+  ],
+  "ss369-q34": [
+    "The students would not dream of handing in work copied from a website."
+  ],
+  "ss369-q35": [
+    "We would not dream of feeding the monkeys or letting them take food from our bags."
+  ],
+  "ss369-q36": [
+    "Her brother would not dream of laughing at her for changing her mind."
+  ],
+  "ss369-q37": [
+    "The editor would not dream of printing the photo without the family's permission."
+  ],
+  "ss369-q38": [
+    "Even if the path were empty, the runners would not dream of taking a shortcut."
+  ],
+  "ss369-q39": [
+    "My aunt insists that she would not dream of moving the furniture while we are away."
+  ],
+  "ss369-q40": [
+    "It is getting late, but I would not dream of asking you to drive me home."
+  ],
+  "ss369-q41": [
+    "The family would not dream of accepting money from the neighbours who had already helped them so much."
+  ],
+  "ss369-q42": [
+    "Even if the work took all night, I would not dream of asking you to miss your daughter's concert."
+  ],
+  "ss369-q43": [
+    "The team would not dream of releasing the app without testing it on older phones first."
+  ],
+  "ss369-q44": [
+    "The children would not dream of touching the eggs or moving the nest they found in the garden."
+  ],
+  "ss369-q45": [
+    "We need more time, but we would not dream of asking the other class to cancel their rehearsal."
+  ],
+  "ss369-q46": [
+    "The guide explained that he would not dream of leaving a visitor behind to keep to the timetable."
+  ],
+  "ss369-q47": [
+    "The writer would not dream of changing the ending just to please a few readers."
+  ],
+  "ss369-q48": [
+    "My sister and I would not dream of selling the piano our grandfather learnt to play on."
+  ],
+  "ss369-q49": [
+    "Our members know the rules and would not dream of using club funds for personal trips."
+  ],
+  "ss369-q50": [
+    "Even if we fell out, I would not dream of repeating what you told me in private."
+  ],
+  "ss370-q01": [
+    "I have no intention of leaving."
+  ],
+  "ss370-q02": [
+    "She has no intention of buying the coat."
+  ],
+  "ss370-q03": [
+    "We have no intention of driving."
+  ],
+  "ss370-q04": [
+    "Tom has no intention of giving up."
+  ],
+  "ss370-q05": [
+    "They have no intention of moving house."
+  ],
+  "ss370-q06": [
+    "The shop has no intention of closing down."
+  ],
+  "ss370-q07": [
+    "You have no intention of telling Dad."
+  ],
+  "ss370-q08": [
+    "He has no intention of retiring."
+  ],
+  "ss370-q09": [
+    "I had no intention of eating alone."
+  ],
+  "ss370-q10": [
+    "The girls had no intention of staying late."
+  ],
+  "ss370-q11": [
+    "Amy has no intention of selling her piano."
+  ],
+  "ss370-q12": [
+    "The council has no intention of cutting services."
+  ],
+  "ss370-q13": [
+    "We had no intention of missing the first lesson."
+  ],
+  "ss370-q14": [
+    "Mum has no intention of keeping the old fridge."
+  ],
+  "ss370-q15": [
+    "They have no intention of joining another club."
+  ],
+  "ss370-q16": [
+    "I certainly have no intention of working this Sunday.",
+    "I have no intention of working this Sunday."
+  ],
+  "ss370-q17": [
+    "The boys had no intention of playing football in the rain."
+  ],
+  "ss370-q18": [
+    "She had no intention of studying abroad that year."
+  ],
+  "ss370-q19": [
+    "My neighbours have no intention of moving out this month."
+  ],
+  "ss370-q20": [
+    "The coach had no intention of replacing the goalkeeper."
+  ],
+  "ss370-q21": [
+    "I had no intention of buying shoes, but I came home with two pairs."
+  ],
+  "ss370-q22": [
+    "The club has no intention of raising fees or reducing opening hours."
+  ],
+  "ss370-q23": [
+    "The manager says he has no intention of changing suppliers."
+  ],
+  "ss370-q24": [
+    "We came to listen and had no intention of making a speech."
+  ],
+  "ss370-q25": [
+    "The school has no intention of cancelling the trip to Lantau."
+  ],
+  "ss370-q26": [
+    "My parents had no intention of asking me for money."
+  ],
+  "ss370-q27": [
+    "He certainly has no intention of sharing the photos with his friends.",
+    "He has no intention of sharing the photos with his friends."
+  ],
+  "ss370-q28": [
+    "When they arrived, the visitors had no intention of joining a guided tour."
+  ],
+  "ss370-q29": [
+    "We needed more room, but we had no intention of selling our flat."
+  ],
+  "ss370-q30": [
+    "You have no intention of letting the children walk home alone."
+  ],
+  "ss370-q31": [
+    "The organisers explained that they had no intention of charging guests for the meal."
+  ],
+  "ss370-q32": [
+    "She wants a better camera but has no intention of replacing her phone."
+  ],
+  "ss370-q33": [
+    "The editor has no intention of printing the letter that was sent yesterday."
+  ],
+  "ss370-q34": [
+    "I had no intention of hiring a car or driving across the island."
+  ],
+  "ss370-q35": [
+    "The library has no intention of closing the reading room during the holidays."
+  ],
+  "ss370-q36": [
+    "At the start of the year, Ryan had no intention of leaving the band."
+  ],
+  "ss370-q37": [
+    "We have no intention of using a dictionary during the next test."
+  ],
+  "ss370-q38": [
+    "The runners were tired, but they had no intention of stopping before the finish line."
+  ],
+  "ss370-q39": [
+    "The reporter called to check a date and had no intention of arranging an interview."
+  ],
+  "ss370-q40": [
+    "She has no intention of asking her brother to pay for the repairs."
+  ],
+  "ss370-q41": [
+    "The rent has gone up, but the owner has no intention of passing the extra cost on to customers."
+  ],
+  "ss370-q42": [
+    "The twins say they have no intention of applying to the same university next year."
+  ],
+  "ss370-q43": [
+    "I had no intention of speaking at the meeting, but a neighbour asked for my opinion."
+  ],
+  "ss370-q44": [
+    "The charity has no intention of selling the land it was given ten years ago."
+  ],
+  "ss370-q45": [
+    "When we booked the room, we had no intention of spending the whole week indoors."
+  ],
+  "ss370-q46": [
+    "The school had no intention of moving the music lessons to the hall across the road."
+  ],
+  "ss370-q47": [
+    "The hotel has no intention of increasing room rates or charging extra for breakfast next summer."
+  ],
+  "ss370-q48": [
+    "The captain made it clear that she had no intention of blaming the players who missed their penalties."
+  ],
+  "ss370-q49": [
+    "My father had retired, but he had no intention of giving up the work he did for the village."
+  ],
+  "ss370-q50": [
+    "We wanted to improve the playground, but we had no intention of cutting down the trees that shaded it."
+  ],
+  "ss371-q01": [
+    "I have every intention of finishing the book."
+  ],
+  "ss371-q02": [
+    "Jack has every intention of joining the band."
+  ],
+  "ss371-q03": [
+    "We have every intention of coming back."
+  ],
+  "ss371-q04": [
+    "She has every intention of helping Mum."
+  ],
+  "ss371-q05": [
+    "The boys have every intention of playing in tomorrow's match."
+  ],
+  "ss371-q06": [
+    "I have every intention of replying."
+  ],
+  "ss371-q07": [
+    "Zoe has every intention of passing the test."
+  ],
+  "ss371-q08": [
+    "They have every intention of staying here."
+  ],
+  "ss371-q09": [
+    "Dad has every intention of fixing the tap."
+  ],
+  "ss371-q10": [
+    "You have every intention of going to university."
+  ],
+  "ss371-q11": [
+    "My sister has every intention of taking up dancing."
+  ],
+  "ss371-q12": [
+    "He has every intention of applying for the job."
+  ],
+  "ss371-q13": [
+    "I had every intention of cooking last night."
+  ],
+  "ss371-q14": [
+    "The school has every intention of keeping the pool open."
+  ],
+  "ss371-q15": [
+    "We have every intention of saving this garden."
+  ],
+  "ss371-q16": [
+    "Nina had every intention of returning the books on Monday."
+  ],
+  "ss371-q17": [
+    "I have every intention of asking for a pay rise."
+  ],
+  "ss371-q18": [
+    "The neighbours have every intention of moving to Tai Po."
+  ],
+  "ss371-q19": [
+    "She had every intention of buying the red coat."
+  ],
+  "ss371-q20": [
+    "We have every intention of paying you back in full."
+  ],
+  "ss371-q21": [
+    "I had every intention of running, but my knee hurt."
+  ],
+  "ss371-q22": [
+    "The team has every intention of trying a new formation."
+  ],
+  "ss371-q23": [
+    "Tom says he has every intention of studying abroad next year."
+  ],
+  "ss371-q24": [
+    "Our club has every intention of holding another charity sale in May."
+  ],
+  "ss371-q25": [
+    "They had every intention of selling the flat before Christmas."
+  ],
+  "ss371-q26": [
+    "You have every intention of learning to play the drums."
+  ],
+  "ss371-q27": [
+    "Our guests had every intention of staying longer, but the last ferry was leaving."
+  ],
+  "ss371-q28": [
+    "Lily has every intention of asking her teacher for advice."
+  ],
+  "ss371-q29": [
+    "My parents had every intention of visiting us during the holidays."
+  ],
+  "ss371-q30": [
+    "We have every intention of replacing the old computers this year."
+  ],
+  "ss371-q31": [
+    "Although I am busy, I have every intention of attending the meeting."
+  ],
+  "ss371-q32": [
+    "The council has every intention of reopening the public toilets by June."
+  ],
+  "ss371-q33": [
+    "The girls said they had every intention of performing together again."
+  ],
+  "ss371-q34": [
+    "She had every intention of exchanging the shoes, but the shop had closed."
+  ],
+  "ss371-q35": [
+    "My brother has every intention of not repeating the same mistake."
+  ],
+  "ss371-q36": [
+    "We have every intention of collecting old toys and giving them away."
+  ],
+  "ss371-q37": [
+    "I have every intention of rewriting the ending to make it clearer."
+  ],
+  "ss371-q38": [
+    "The director says she has every intention of letting the staff choose their own hours."
+  ],
+  "ss371-q39": [
+    "Despite the cost, they have every intention of keeping the family home."
+  ],
+  "ss371-q40": [
+    "Ben had every intention of reading a story to the children, but they fell asleep."
+  ],
+  "ss371-q41": [
+    "We have every intention of thanking everyone who helped us reach our goal."
+  ],
+  "ss371-q42": [
+    "The owner told us that he had every intention of opening a second shop in Kowloon."
+  ],
+  "ss371-q43": [
+    "My aunt has every intention of inviting the cousins who live overseas to the wedding."
+  ],
+  "ss371-q44": [
+    "I had every intention of arriving before the doors opened, but the bus broke down."
+  ],
+  "ss371-q45": [
+    "Although the race was postponed, the runners had every intention of competing on the new date."
+  ],
+  "ss371-q46": [
+    "The band has every intention of recording the songs it wrote during the tour."
+  ],
+  "ss371-q47": [
+    "I have every intention of speaking to the neighbours before I make a complaint."
+  ],
+  "ss371-q48": [
+    "She has every intention of keeping the promise she made to her first customer."
+  ],
+  "ss371-q49": [
+    "The school has said it has every intention of asking parents to help plan the next open day."
+  ],
+  "ss371-q50": [
+    "Despite the delay, we have every intention of delivering all the food to the families by Friday."
+  ],
+  "ss372-q01": [
+    "I am in no hurry to move."
+  ],
+  "ss372-q02": [
+    "She is in no hurry to buy it."
+  ],
+  "ss372-q03": [
+    "We are in no hurry to choose."
+  ],
+  "ss372-q04": [
+    "David is in no hurry to retire."
+  ],
+  "ss372-q05": [
+    "They are in no hurry to pay."
+  ],
+  "ss372-q06": [
+    "You are in no hurry to start."
+  ],
+  "ss372-q07": [
+    "My brother is in no hurry to get married."
+  ],
+  "ss372-q08": [
+    "I am in no hurry to go home."
+  ],
+  "ss372-q09": [
+    "The girls are in no hurry to leave school."
+  ],
+  "ss372-q10": [
+    "He is in no hurry to decide."
+  ],
+  "ss372-q11": [
+    "We were in no hurry to catch a train."
+  ],
+  "ss372-q12": [
+    "Grandma was in no hurry to finish her tea."
+  ],
+  "ss372-q13": [
+    "I am in no hurry to pick a subject."
+  ],
+  "ss372-q14": [
+    "The children were in no hurry to go to bed."
+  ],
+  "ss372-q15": [
+    "They are in no hurry to sign the deal."
+  ],
+  "ss372-q16": [
+    "I was in no hurry to publish my story."
+  ],
+  "ss372-q17": [
+    "The driver was in no hurry to get back on the road."
+  ],
+  "ss372-q18": [
+    "Our neighbours are in no hurry to sell their flat."
+  ],
+  "ss372-q19": [
+    "Sue is in no hurry to book her flight."
+  ],
+  "ss372-q20": [
+    "The players were in no hurry to leave the pitch."
+  ],
+  "ss372-q21": [
+    "We were in no hurry to order because we were still full."
+  ],
+  "ss372-q22": [
+    "My sister is in no hurry to choose a university."
+  ],
+  "ss372-q23": [
+    "The coach was in no hurry to name the new captain."
+  ],
+  "ss372-q24": [
+    "Mandy says she is in no hurry to replace her old phone."
+  ],
+  "ss372-q25": [
+    "You were in no hurry to join another club."
+  ],
+  "ss372-q26": [
+    "We are in no hurry to change the office layout."
+  ],
+  "ss372-q27": [
+    "The actor is in no hurry to be interviewed again."
+  ],
+  "ss372-q28": [
+    "He is in no hurry to move out because the rent is low."
+  ],
+  "ss372-q29": [
+    "The owners are in no hurry to open a second shop."
+  ],
+  "ss372-q30": [
+    "Your parents are in no hurry to return to Hong Kong."
+  ],
+  "ss372-q31": [
+    "Although my bag is packed, I am in no hurry to set off."
+  ],
+  "ss372-q32": [
+    "The manager said she was in no hurry to hire a new assistant."
+  ],
+  "ss372-q33": [
+    "The visitors were in no hurry to leave the art gallery."
+  ],
+  "ss372-q34": [
+    "We are in no hurry to buy a flat or take out a loan.",
+    "We are in no hurry to buy a flat or to take out a loan."
+  ],
+  "ss372-q35": [
+    "She was in no hurry to leave because the concert had just begun."
+  ],
+  "ss372-q36": [
+    "The council is in no hurry to decide where to build the new library."
+  ],
+  "ss372-q37": [
+    "I was in no hurry to go back to work after the holidays."
+  ],
+  "ss372-q38": [
+    "The actors were in no hurry to be photographed after the show."
+  ],
+  "ss372-q39": [
+    "My aunt says she is in no hurry to give up driving at night.",
+    "My aunt says she is in no hurry to give up driving at night just yet."
+  ],
+  "ss372-q40": [
+    "Despite the offer, we were in no hurry to change our plans for the summer."
+  ],
+  "ss372-q41": [
+    "I am in no hurry to choose a course because my sister is still helping me compare the options."
+  ],
+  "ss372-q42": [
+    "The family was in no hurry to move into the house they had just bought."
+  ],
+  "ss372-q43": [
+    "The organisers told us they were in no hurry to announce the date of the next fair."
+  ],
+  "ss372-q44": [
+    "Although the bell had rung, the pupils were in no hurry to put away their paints."
+  ],
+  "ss372-q45": [
+    "She is in no hurry to accept the first job she has been offered."
+  ],
+  "ss372-q46": [
+    "You are in no hurry to decide what to do with the spare room."
+  ],
+  "ss372-q47": [
+    "They were in no hurry to go home because the children were enjoying the games."
+  ],
+  "ss372-q48": [
+    "The owner explained that he was in no hurry to sell the shop his father had opened."
+  ],
+  "ss372-q49": [
+    "My friends are in no hurry to decide how long to stay on the island."
+  ],
+  "ss372-q50": [
+    "Although the guide was ready, we were in no hurry to leave the village where we had spent the night."
+  ],
+  "ss373-q01": [
+    "I know better than to shout."
+  ],
+  "ss373-q02": [
+    "Tom knows better than to cheat."
+  ],
+  "ss373-q03": [
+    "We know better than to laugh."
+  ],
+  "ss373-q04": [
+    "She knows better than to gossip."
+  ],
+  "ss373-q05": [
+    "The boys know better than to push."
+  ],
+  "ss373-q06": [
+    "He knows better than to pay twice."
+  ],
+  "ss373-q07": [
+    "They know better than to interrupt."
+  ],
+  "ss373-q08": [
+    "You know better than to slam the door."
+  ],
+  "ss373-q09": [
+    "Amy knows better than to copy answers."
+  ],
+  "ss373-q10": [
+    "My friend knows better than to arrive late."
+  ],
+  "ss373-q11": [
+    "I knew better than to argue in public."
+  ],
+  "ss373-q12": [
+    "My sister knows better than to believe every rumour."
+  ],
+  "ss373-q13": [
+    "We knew better than to wake the dog."
+  ],
+  "ss373-q14": [
+    "Dad knew better than to take that road."
+  ],
+  "ss373-q15": [
+    "The pupils knew better than to talk in the library."
+  ],
+  "ss373-q16": [
+    "Grace knows better than to trust that advert."
+  ],
+  "ss373-q17": [
+    "From experience, our guide knows better than to rely on luck."
+  ],
+  "ss373-q18": [
+    "We know better than to change the rules halfway through."
+  ],
+  "ss373-q19": [
+    "My cousin knew better than to buy the first pair of shoes he saw."
+  ],
+  "ss373-q20": [
+    "The twins know better than to spend all their savings."
+  ],
+  "ss373-q21": [
+    "After last time, I know better than to trust that old map."
+  ],
+  "ss373-q22": [
+    "Mum knew better than to reply while she was angry."
+  ],
+  "ss373-q23": [
+    "The children know better than to leave rubbish on the beach."
+  ],
+  "ss373-q24": [
+    "He knows better than to lend money to a stranger."
+  ],
+  "ss373-q25": [
+    "The driver knew better than to ignore the warning light."
+  ],
+  "ss373-q26": [
+    "My classmates know better than to post photos without permission."
+  ],
+  "ss373-q27": [
+    "Jo says she knows better than to promise too much.",
+    "Jo says that she knows better than to promise too much."
+  ],
+  "ss373-q28": [
+    "After missing the ferry once, we knew better than to leave home late."
+  ],
+  "ss373-q29": [
+    "The players knew better than to blame the youngest member of the team."
+  ],
+  "ss373-q30": [
+    "You know better than to make fun of your little brother."
+  ],
+  "ss373-q31": [
+    "The teacher knew better than to compare the two sisters in class."
+  ],
+  "ss373-q32": [
+    "Although I wanted the shoes, I knew better than to borrow money for them."
+  ],
+  "ss373-q33": [
+    "His parents know better than to make all his decisions for him."
+  ],
+  "ss373-q34": [
+    "We know better than to guess the figures and submit the report."
+  ],
+  "ss373-q35": [
+    "Cindy told me she knew better than to pay for repair work in advance.",
+    "Cindy told me that she knew better than to pay for repair work in advance."
+  ],
+  "ss373-q36": [
+    "After breaking a window, the boys knew better than to play football indoors."
+  ],
+  "ss373-q37": [
+    "My uncle knows better than to believe everything he reads online."
+  ],
+  "ss373-q38": [
+    "They knew better than to make a decision without hearing both sides."
+  ],
+  "ss373-q39": [
+    "I know better than to read a letter meant for someone else."
+  ],
+  "ss373-q40": [
+    "Despite the deadline, the reporter knew better than to print an unconfirmed story."
+  ],
+  "ss373-q41": [
+    "After our last trip, we know better than to book a hotel without checking its location."
+  ],
+  "ss373-q42": [
+    "The organiser said the team knew better than to announce a date before the hall was booked."
+  ],
+  "ss373-q43": [
+    "She knows better than to open a private file and show it to her friends."
+  ],
+  "ss373-q44": [
+    "Our captain knew better than to send an injured player back onto the pitch."
+  ],
+  "ss373-q45": [
+    "Although my friends were joking, I knew better than to repeat what they had said."
+  ],
+  "ss373-q46": [
+    "The owner knows better than to promise customers a date she cannot guarantee."
+  ],
+  "ss373-q47": [
+    "My brother knew better than to try to fix a fault he did not understand."
+  ],
+  "ss373-q48": [
+    "After the first visit, the children knew better than to feed the dogs without asking the owner."
+  ],
+  "ss373-q49": [
+    "My parents say they know better than to ask me to choose between my two best friends."
+  ],
+  "ss373-q50": [
+    "Although the driver was waiting, we knew better than to leave without checking that everyone was there."
+  ],
+  "ss374-q01": [
+    "I am at a loss to answer."
+  ],
+  "ss374-q02": [
+    "We are at a loss to respond."
+  ],
+  "ss374-q03": [
+    "He is at a loss to understand the delay."
+  ],
+  "ss374-q04": [
+    "They are at a loss to explain the noise."
+  ],
+  "ss374-q05": [
+    "The girl is at a loss to describe the sound."
+  ],
+  "ss374-q06": [
+    "I am at a loss to explain it."
+  ],
+  "ss374-q07": [
+    "You are at a loss to understand his decision."
+  ],
+  "ss374-q08": [
+    "The boys are at a loss to reply."
+  ],
+  "ss374-q09": [
+    "May is at a loss to describe the colour."
+  ],
+  "ss374-q10": [
+    "Our teacher is at a loss to explain the mistake."
+  ],
+  "ss374-q11": [
+    "I was at a loss to answer the question."
+  ],
+  "ss374-q12": [
+    "The children were at a loss to describe what they heard."
+  ],
+  "ss374-q13": [
+    "She was at a loss to understand the sudden change."
+  ],
+  "ss374-q14": [
+    "We were at a loss to account for the extra charge."
+  ],
+  "ss374-q15": [
+    "Dan was at a loss to explain his behaviour."
+  ],
+  "ss374-q16": [
+    "I am at a loss to explain the delay."
+  ],
+  "ss374-q17": [
+    "The team is at a loss to explain why the clock stopped."
+  ],
+  "ss374-q18": [
+    "My parents were at a loss to respond to the news."
+  ],
+  "ss374-q19": [
+    "The visitor was at a loss to reply to the guide."
+  ],
+  "ss374-q20": [
+    "We are at a loss to understand why the rent has risen."
+  ],
+  "ss374-q21": [
+    "The shopkeeper was at a loss to explain where the money had gone."
+  ],
+  "ss374-q22": [
+    "We were at a loss to describe the final few seconds."
+  ],
+  "ss374-q23": [
+    "His friends are at a loss to understand why he gave up."
+  ],
+  "ss374-q24": [
+    "I told the manager I was at a loss to explain the error."
+  ],
+  "ss374-q25": [
+    "The driver was at a loss to account for the missing tickets."
+  ],
+  "ss374-q26": [
+    "The speaker was at a loss to answer a question from the audience."
+  ],
+  "ss374-q27": [
+    "When the neighbours complained, she was at a loss to respond."
+  ],
+  "ss374-q28": [
+    "I am at a loss to explain how the dog got out."
+  ],
+  "ss374-q29": [
+    "The coach was at a loss to understand why the team had lost."
+  ],
+  "ss374-q30": [
+    "They were at a loss to know how to break the news to their parents."
+  ],
+  "ss374-q31": [
+    "Even after checking the bills, we were at a loss to explain the difference."
+  ],
+  "ss374-q32": [
+    "Nora says she is at a loss to understand what her boss wants."
+  ],
+  "ss374-q33": [
+    "The staff are at a loss to explain why the shop is so quiet today."
+  ],
+  "ss374-q34": [
+    "I was at a loss to know how to tell my little brother the truth."
+  ],
+  "ss374-q35": [
+    "When asked about the trip, the pupils were at a loss to describe their first day."
+  ],
+  "ss374-q36": [
+    "The organisers are at a loss to explain why so few people came."
+  ],
+  "ss374-q37": [
+    "I am at a loss to understand why I was left off the guest list."
+  ],
+  "ss374-q38": [
+    "The nurse was at a loss to answer the last question on the form."
+  ],
+  "ss374-q39": [
+    "My teacher said he was at a loss to account for the fall in attendance."
+  ],
+  "ss374-q40": [
+    "The editor is at a loss to explain how the same photo appeared twice."
+  ],
+  "ss374-q41": [
+    "Although the tests were repeated, the engineers were at a loss to explain why the machine kept stopping."
+  ],
+  "ss374-q42": [
+    "When everyone turned to me, I was at a loss to find the right words."
+  ],
+  "ss374-q43": [
+    "The parents told us they were at a loss to understand why their son had stopped drawing."
+  ],
+  "ss374-q44": [
+    "The manager was at a loss to explain why two families had been given the same room."
+  ],
+  "ss374-q45": [
+    "We were at a loss to understand why the driver had taken the longer route."
+  ],
+  "ss374-q46": [
+    "The librarian is at a loss to account for the books that disappeared during the move."
+  ],
+  "ss374-q47": [
+    "Although she knew all the guests, she was at a loss to explain why none of them had replied to her invitation."
+  ],
+  "ss374-q48": [
+    "The boys admitted they were at a loss to explain how the window had been broken."
+  ],
+  "ss374-q49": [
+    "When the class asked me for an example, I was at a loss to think of one that would fit."
+  ],
+  "ss374-q50": [
+    "The organisers are at a loss to explain how the money was spent before the project began."
+  ],
+  "ss375-q01": [
+    "We stand to gain time."
+  ],
+  "ss375-q02": [
+    "I stand to lose money."
+  ],
+  "ss375-q03": [
+    "The club stands to gain members."
+  ],
+  "ss375-q04": [
+    "Peter stands to lose his job."
+  ],
+  "ss375-q05": [
+    "You stand to gain experience."
+  ],
+  "ss375-q06": [
+    "Both teams stand to lose points."
+  ],
+  "ss375-q07": [
+    "Children stand to gain the most."
+  ],
+  "ss375-q08": [
+    "He stands to gain support."
+  ],
+  "ss375-q09": [
+    "They stand to lose their home."
+  ],
+  "ss375-q10": [
+    "The shop stands to lose customers."
+  ],
+  "ss375-q11": [
+    "If you appeal against the score, you stand to gain five points."
+  ],
+  "ss375-q12": [
+    "Our class stands to gain an extra lesson."
+  ],
+  "ss375-q13": [
+    "The farmers stood to lose their crops."
+  ],
+  "ss375-q14": [
+    "Families stand to gain the most from the scheme."
+  ],
+  "ss375-q15": [
+    "The café stood to lose half its income."
+  ],
+  "ss375-q16": [
+    "We stand to lose the contract if we delay."
+  ],
+  "ss375-q17": [
+    "The library stands to gain two reading rooms."
+  ],
+  "ss375-q18": [
+    "If the coach leaves, the team stands to lose its captain too."
+  ],
+  "ss375-q19": [
+    "I stood to gain useful skills from the job."
+  ],
+  "ss375-q20": [
+    "The flat owners stand to lose thousands of dollars."
+  ],
+  "ss375-q21": [
+    "Older people stand to gain the most from cheaper fares."
+  ],
+  "ss375-q22": [
+    "If the school day starts later, students stand to gain an hour of sleep."
+  ],
+  "ss375-q23": [
+    "We stand to gain twenty minutes by taking the train."
+  ],
+  "ss375-q24": [
+    "The actor stood to lose his part in the play."
+  ],
+  "ss375-q25": [
+    "Local shops stand to gain new customers from the festival."
+  ],
+  "ss375-q26": [
+    "Sue says she stands to gain confidence from the course."
+  ],
+  "ss375-q27": [
+    "The village stands to lose its only bus service."
+  ],
+  "ss375-q28": [
+    "Both sides stood to gain a lot from the deal."
+  ],
+  "ss375-q29": [
+    "If the pool closes, the children stand to lose a place to swim."
+  ],
+  "ss375-q30": [
+    "The hospital stands to gain another ten beds after the work is finished."
+  ],
+  "ss375-q31": [
+    "Drivers stand to gain space, while walkers stand to lose space."
+  ],
+  "ss375-q32": [
+    "The coach warned us that we stood to lose three points."
+  ],
+  "ss375-q33": [
+    "Both schools stand to gain more space for sport."
+  ],
+  "ss375-q34": [
+    "The company stands to lose a major customer if the manager resigns."
+  ],
+  "ss375-q35": [
+    "Pupils who live far away stand to gain the most from the new bus route."
+  ],
+  "ss375-q36": [
+    "If the price falls again, my brother stands to lose most of his savings."
+  ],
+  "ss375-q37": [
+    "The residents stood to gain a new park near their homes."
+  ],
+  "ss375-q38": [
+    "The shop stands to gain customers, while its neighbours stand to lose sleep."
+  ],
+  "ss375-q39": [
+    "You stand to lose your place if your form arrives after Friday."
+  ],
+  "ss375-q40": [
+    "The council believes cyclists stand to gain the most from the new path."
+  ],
+  "ss375-q41": [
+    "If the landlord raises the rent, the shop stands to lose most of its profit."
+  ],
+  "ss375-q42": [
+    "The children who use the centre stand to gain access to a music room."
+  ],
+  "ss375-q43": [
+    "The teacher explained that our class stood to gain an extra week to finish the project."
+  ],
+  "ss375-q44": [
+    "The home team stands to gain a place in the final, while the visitors stand to lose their sponsor."
+  ],
+  "ss375-q45": [
+    "The museum stood to lose the paintings that local families had lent it."
+  ],
+  "ss375-q46": [
+    "Online shops stand to gain new customers once the delivery charge is reduced."
+  ],
+  "ss375-q47": [
+    "If the plan is approved, our team stands to gain two people with years of experience."
+  ],
+  "ss375-q48": [
+    "Workers who travel home after midnight stand to gain the most from the later trains."
+  ],
+  "ss375-q49": [
+    "The organiser said we stood to lose the deposit if the show was cancelled."
+  ],
+  "ss375-q50": [
+    "The school stands to gain two classrooms, while the club stands to lose its only meeting room."
+  ],
+  "ss376-q01": [
+    "We run the risk of missing the train."
+  ],
+  "ss376-q02": [
+    "She runs the risk of falling behind."
+  ],
+  "ss376-q03": [
+    "The shop runs the risk of losing customers."
+  ],
+  "ss376-q04": [
+    "I run the risk of failing the test."
+  ],
+  "ss376-q05": [
+    "You run the risk of wasting money."
+  ],
+  "ss376-q06": [
+    "The team runs the risk of losing its lead."
+  ],
+  "ss376-q07": [
+    "They run the risk of getting lost."
+  ],
+  "ss376-q08": [
+    "Leo runs the risk of damaging his guitar."
+  ],
+  "ss376-q09": [
+    "If you wait, you run the risk of being late."
+  ],
+  "ss376-q10": [
+    "The boys run the risk of breaking a window."
+  ],
+  "ss376-q11": [
+    "By rushing, I run the risk of making a mistake."
+  ],
+  "ss376-q12": [
+    "Both athletes run the risk of missing the final."
+  ],
+  "ss376-q13": [
+    "We run the risk of losing our deposit."
+  ],
+  "ss376-q14": [
+    "The baker runs the risk of burning the cake at this temperature."
+  ],
+  "ss376-q15": [
+    "If she orders now, she runs the risk of paying too much."
+  ],
+  "ss376-q16": [
+    "The club runs the risk of losing its meeting place."
+  ],
+  "ss376-q17": [
+    "By switching off your phone, you run the risk of missing a call."
+  ],
+  "ss376-q18": [
+    "My sister runs the risk of not finishing on time."
+  ],
+  "ss376-q19": [
+    "The dog runs the risk of getting hurt if the gate stays open."
+  ],
+  "ss376-q20": [
+    "The drivers run the risk of being fined."
+  ],
+  "ss376-q21": [
+    "I run the risk of being marked absent if I miss registration."
+  ],
+  "ss376-q22": [
+    "By cutting bus services, the council runs the risk of upsetting residents."
+  ],
+  "ss376-q23": [
+    "The plants run the risk of drying out in the afternoon sun."
+  ],
+  "ss376-q24": [
+    "Because our flight lands late, we run the risk of missing the last bus."
+  ],
+  "ss376-q25": [
+    "The goalkeeper runs the risk of being sent off for another foul."
+  ],
+  "ss376-q26": [
+    "The queue is growing, so we run the risk of not getting seats."
+  ],
+  "ss376-q27": [
+    "If you leave the paint here, the children run the risk of staining their clothes."
+  ],
+  "ss376-q28": [
+    "The hotel runs the risk of losing bookings during the building work."
+  ],
+  "ss376-q29": [
+    "By waiting another week, we run the risk of losing the contract."
+  ],
+  "ss376-q30": [
+    "Jack runs the risk of spoiling the soup by adding more salt."
+  ],
+  "ss376-q31": [
+    "Passengers who arrive late run the risk of being left behind."
+  ],
+  "ss376-q32": [
+    "The team runs the risk of missing the deadline because two members are away."
+  ],
+  "ss376-q33": [
+    "By sending the message twice, you run the risk of confusing the customer."
+  ],
+  "ss376-q34": [
+    "The coach says I run the risk of making my knee injury worse if I play today.",
+    "The coach says that I run the risk of making my knee injury worse if I play today."
+  ],
+  "ss376-q35": [
+    "The printer is low on ink, so we run the risk of not finishing the posters."
+  ],
+  "ss376-q36": [
+    "Anyone who leaves the path runs the risk of getting stuck in the mud."
+  ],
+  "ss376-q37": [
+    "The shop runs the risk of losing its regular customers if it stops delivering."
+  ],
+  "ss376-q38": [
+    "If the guide speaks too fast, some visitors run the risk of missing important details."
+  ],
+  "ss376-q39": [
+    "I run the risk of dropping my phone and breaking the screen if I carry it like this."
+  ],
+  "ss376-q40": [
+    "The old cinema runs the risk of being sold to a property developer."
+  ],
+  "ss376-q41": [
+    "The editor warns that we run the risk of upsetting readers if we leave out the final chapter."
+  ],
+  "ss376-q42": [
+    "If you fold these tickets, you run the risk of being turned away at the gate."
+  ],
+  "ss376-q43": [
+    "Because their lessons end late, the children run the risk of missing the only bus home."
+  ],
+  "ss376-q44": [
+    "The sea is getting rougher, so the fishing boats run the risk of being trapped in the harbour."
+  ],
+  "ss376-q45": [
+    "By moving all the notices online, the school runs the risk of leaving some parents out."
+  ],
+  "ss376-q46": [
+    "The organisers run the risk of losing the money they paid for the hall if they cancel now."
+  ],
+  "ss376-q47": [
+    "You run the risk of getting the date wrong or sending the invitation to the wrong person."
+  ],
+  "ss376-q48": [
+    "If the landlord raises the rent again, some families run the risk of having to move away."
+  ],
+  "ss376-q49": [
+    "The birds that nest here run the risk of losing their homes when the trees are cut down."
+  ],
+  "ss376-q50": [
+    "The manager says the company runs the risk of losing its best staff if it cuts training again."
+  ],
+  "ss377-q01": [
+    "At issue is the cost."
+  ],
+  "ss377-q02": [
+    "At issue is the date of the concert."
+  ],
+  "ss377-q03": [
+    "At issue are the school colours."
+  ],
+  "ss377-q04": [
+    "At issue is the monthly rent."
+  ],
+  "ss377-q05": [
+    "At issue are the new rules."
+  ],
+  "ss377-q06": [
+    "At issue is the final score."
+  ],
+  "ss377-q07": [
+    "At issue are the delivery charges."
+  ],
+  "ss377-q08": [
+    "At issue is the bus route."
+  ],
+  "ss377-q09": [
+    "At issue is the size of the kitchen."
+  ],
+  "ss377-q10": [
+    "At issue are the marks for spelling."
+  ],
+  "ss377-q11": [
+    "At issue is the number of guests."
+  ],
+  "ss377-q12": [
+    "At issue are the opening hours of the pool."
+  ],
+  "ss377-q13": [
+    "At issue is the price of the ferry tickets."
+  ],
+  "ss377-q14": [
+    "At issue is the safety of the two crossings."
+  ],
+  "ss377-q15": [
+    "At issue are the plans for a new market."
+  ],
+  "ss377-q16": [
+    "At issue are the length and cost of the course."
+  ],
+  "ss377-q17": [
+    "At issue is the quality of the school lunches."
+  ],
+  "ss377-q18": [
+    "At issue are the rights of the tenants."
+  ],
+  "ss377-q19": [
+    "At issue is the location of the new museum."
+  ],
+  "ss377-q20": [
+    "At issue are two changes to the working week."
+  ],
+  "ss377-q21": [
+    "At issue is whether the price is fair."
+  ],
+  "ss377-q22": [
+    "At issue is who owns the land."
+  ],
+  "ss377-q23": [
+    "At issue is where to build the new library."
+  ],
+  "ss377-q24": [
+    "At issue is whether the seats are safe."
+  ],
+  "ss377-q25": [
+    "At issue is when the shop should close."
+  ],
+  "ss377-q26": [
+    "At issue is how much we should pay for the trip."
+  ],
+  "ss377-q27": [
+    "At issue is whether children need tickets."
+  ],
+  "ss377-q28": [
+    "At issue is what the sign means."
+  ],
+  "ss377-q29": [
+    "At issue are the names on the team list."
+  ],
+  "ss377-q30": [
+    "At issue is the way marks are awarded for teamwork."
+  ],
+  "ss377-q31": [
+    "At issue between the neighbours is the position of the garden fence."
+  ],
+  "ss377-q32": [
+    "At issue is whether the work can be finished by Friday."
+  ],
+  "ss377-q33": [
+    "At issue in the debate are the fares for the new bus service."
+  ],
+  "ss377-q34": [
+    "At issue is why the date was changed without notice."
+  ],
+  "ss377-q35": [
+    "At issue are the two proposals for reducing plastic waste."
+  ],
+  "ss377-q36": [
+    "At issue between the two families is who should pay for the repairs."
+  ],
+  "ss377-q37": [
+    "At issue is the amount of money left after the event."
+  ],
+  "ss377-q38": [
+    "At issue is where the public footpath begins."
+  ],
+  "ss377-q39": [
+    "At issue is whether both groups can use the hall at the same time."
+  ],
+  "ss377-q40": [
+    "At issue are the terms of the agreement signed last month."
+  ],
+  "ss377-q41": [
+    "At issue in the public debate is whether the old building should be saved."
+  ],
+  "ss377-q42": [
+    "At issue between staff and management are the hours worked at weekends."
+  ],
+  "ss377-q43": [
+    "At issue is whether parents were told about the change before they paid."
+  ],
+  "ss377-q44": [
+    "At issue is how many seats should be reserved for passengers who need extra space."
+  ],
+  "ss377-q45": [
+    "At issue are the cost and timing of the repairs to the village hall."
+  ],
+  "ss377-q46": [
+    "At issue in the case is the right to display the photographs taken inside the museum."
+  ],
+  "ss377-q47": [
+    "At issue between the two teams is whether the last goal should count."
+  ],
+  "ss377-q48": [
+    "At issue are the changes that would affect pupils who live far from school."
+  ],
+  "ss377-q49": [
+    "At issue is how the money raised at the fair will be divided among the three charities."
+  ],
+  "ss377-q50": [
+    "At issue in the debate is whether the new rule applies to students who enrolled before September."
+  ],
+  "ss378-q01": [
+    "The noise was nothing more than thunder."
+  ],
+  "ss378-q02": [
+    "The story is nothing more than a rumour."
+  ],
+  "ss378-q03": [
+    "His reply was nothing more than a guess."
+  ],
+  "ss378-q04": [
+    "The jewels were nothing more than coloured glass."
+  ],
+  "ss378-q05": [
+    "This is nothing more than a suggestion."
+  ],
+  "ss378-q06": [
+    "The marks are nothing more than scratches."
+  ],
+  "ss378-q07": [
+    "The meeting was nothing more than a chat."
+  ],
+  "ss378-q08": [
+    "This letter is nothing more than a reminder."
+  ],
+  "ss378-q09": [
+    "The treasure was nothing more than old coins."
+  ],
+  "ss378-q10": [
+    "Her question was nothing more than a request for help."
+  ],
+  "ss378-q11": [
+    "His plan is nothing more than a wish."
+  ],
+  "ss378-q12": [
+    "The prize was nothing more than a paper medal."
+  ],
+  "ss378-q13": [
+    "The numbers are nothing more than rough estimates."
+  ],
+  "ss378-q14": [
+    "The secret ingredient is nothing more than lemon juice.",
+    "The secret ingredient is in reality nothing more than lemon juice."
+  ],
+  "ss378-q15": [
+    "His first visit was nothing more than a polite gesture."
+  ],
+  "ss378-q16": [
+    "The tracks were nothing more than a dog's footprints."
+  ],
+  "ss378-q17": [
+    "To Dad, the game is nothing more than a waste of time."
+  ],
+  "ss378-q18": [
+    "Those lights are nothing more than reflections in the water."
+  ],
+  "ss378-q19": [
+    "The deal is nothing more than a small discount."
+  ],
+  "ss378-q20": [
+    "The gift was nothing more than a box of biscuits."
+  ],
+  "ss378-q21": [
+    "Despite its grand name, the office is nothing more than a desk in a shop."
+  ],
+  "ss378-q22": [
+    "The coach says the match is nothing more than a practice session.",
+    "The coach says that the match is nothing more than a practice session."
+  ],
+  "ss378-q23": [
+    "The treasure map was nothing more than a drawing by a child.",
+    "The treasure map was really nothing more than a drawing by a child."
+  ],
+  "ss378-q24": [
+    "The crowd heard a bang, but it was nothing more than a balloon bursting."
+  ],
+  "ss378-q25": [
+    "Their proposal is nothing more than a change of school uniform."
+  ],
+  "ss378-q26": [
+    "Their complaints were nothing more than excuses for being late."
+  ],
+  "ss378-q27": [
+    "In my view, the changes are nothing more than a new set of rules."
+  ],
+  "ss378-q28": [
+    "The object on the beach was nothing more than a piece of wood."
+  ],
+  "ss378-q29": [
+    "The documents were nothing more than copies of the same form."
+  ],
+  "ss378-q30": [
+    "Despite the high price, the tour was nothing more than a walk around the park."
+  ],
+  "ss378-q31": [
+    "What he calls an invention is nothing more than a box with a light inside."
+  ],
+  "ss378-q32": [
+    "The manager insisted that the delay was nothing more than a minor problem.",
+    "The manager insisted the delay was nothing more than a minor problem."
+  ],
+  "ss378-q33": [
+    "The rules printed on the back are nothing more than friendly reminders."
+  ],
+  "ss378-q34": [
+    "They called it a training day, but it was nothing more than a sales talk."
+  ],
+  "ss378-q35": [
+    "The advice he gave us was nothing more than a list of things to avoid."
+  ],
+  "ss378-q36": [
+    "The figures in the doorway were nothing more than actors in costume."
+  ],
+  "ss378-q37": [
+    "Despite the excitement, the first prize was nothing more than a book token."
+  ],
+  "ss378-q38": [
+    "To the residents, the notice was nothing more than another broken promise."
+  ],
+  "ss378-q39": [
+    "The island on the map was nothing more than a rock above the waves.",
+    "The island on the map was in reality nothing more than a rock above the waves."
+  ],
+  "ss378-q40": [
+    "What the visitors took for gold was nothing more than paint on the wall."
+  ],
+  "ss378-q41": [
+    "Our teacher explained that the first test was nothing more than a way to check our level.",
+    "Our teacher explained the first test was nothing more than a way to check our level."
+  ],
+  "ss378-q42": [
+    "We thought someone was at the door, but it was nothing more than the cat scratching the wooden door."
+  ],
+  "ss378-q43": [
+    "Despite its promise of personal advice, the course was nothing more than a series of recorded talks."
+  ],
+  "ss378-q44": [
+    "What the council describes as a new scheme is nothing more than a new name for the old one."
+  ],
+  "ss378-q45": [
+    "The warning that appeared on my screen was nothing more than an advert for a new app."
+  ],
+  "ss378-q46": [
+    "According to the drivers, the new timetable is nothing more than the old one with two stops removed."
+  ],
+  "ss378-q47": [
+    "The children thought they had found footprints, but the marks were nothing more than holes left by raindrops."
+  ],
+  "ss378-q48": [
+    "The promise to give everyone a say was nothing more than an attempt to end the meeting early."
+  ],
+  "ss378-q49": [
+    "The artist said that the pictures on the wall were nothing more than sketches for a much larger painting.",
+    "The artist said the pictures on the wall were nothing more than sketches for a much larger painting."
+  ],
+  "ss378-q50": [
+    "What the brochure called a sports centre was nothing more than a room with a single table tennis table."
+  ],
+  "ss379-q01": [
+    "I want nothing more than a rest."
+  ],
+  "ss379-q02": [
+    "She asks for nothing more than a pencil."
+  ],
+  "ss379-q03": [
+    "We hope for nothing more than sunshine."
+  ],
+  "ss379-q04": [
+    "He wants nothing more than a sandwich."
+  ],
+  "ss379-q05": [
+    "They ask for nothing more than an apology."
+  ],
+  "ss379-q06": [
+    "Tom hopes for nothing more than a draw."
+  ],
+  "ss379-q07": [
+    "The children want nothing more than a turn on the swing."
+  ],
+  "ss379-q08": [
+    "I ask for nothing more than a reply."
+  ],
+  "ss379-q09": [
+    "Dad wants nothing more than peace and quiet."
+  ],
+  "ss379-q10": [
+    "We hope for nothing more than good weather."
+  ],
+  "ss379-q11": [
+    "Amy wants nothing more than a new guitar."
+  ],
+  "ss379-q12": [
+    "The guests ask for nothing more than some hot water."
+  ],
+  "ss379-q13": [
+    "You hope for nothing more than a smooth flight."
+  ],
+  "ss379-q14": [
+    "Mum wants nothing more than a day with us."
+  ],
+  "ss379-q15": [
+    "The team asks for nothing more than a fair decision."
+  ],
+  "ss379-q16": [
+    "I want nothing more than ten minutes alone."
+  ],
+  "ss379-q17": [
+    "The farmers hope for nothing more than a little rain."
+  ],
+  "ss379-q18": [
+    "He asks for nothing more than a key to the gate."
+  ],
+  "ss379-q19": [
+    "My friends want nothing more than a quiet evening at home."
+  ],
+  "ss379-q20": [
+    "The coach hopes for nothing more than a good start."
+  ],
+  "ss379-q21": [
+    "After the long journey, we want nothing more than a hot shower."
+  ],
+  "ss379-q22": [
+    "The residents ask for nothing more than a safe place to cross the road."
+  ],
+  "ss379-q23": [
+    "I do not expect a prize and hope for nothing more than a pass."
+  ],
+  "ss379-q24": [
+    "The old man wants nothing more than a visit from his grandchildren."
+  ],
+  "ss379-q25": [
+    "She says that she asks for nothing more than equal pay for equal work.",
+    "She says she asks for nothing more than equal pay for equal work."
+  ],
+  "ss379-q26": [
+    "The runners hope for nothing more than a cool morning on race day."
+  ],
+  "ss379-q27": [
+    "The boy wants nothing more than a friend to sit with at lunch."
+  ],
+  "ss379-q28": [
+    "We ask for nothing more than a refund of the delivery charge."
+  ],
+  "ss379-q29": [
+    "The family hopes for nothing more than the safe return of their dog.",
+    "The family hope for nothing more than the safe return of their dog."
+  ],
+  "ss379-q30": [
+    "At the end of his shift, Alan wants nothing more than a seat on the bus."
+  ],
+  "ss379-q31": [
+    "The volunteers work for free, but they ask for nothing more than a place to eat lunch."
+  ],
+  "ss379-q32": [
+    "My sister wants nothing more than a room of her own when we move."
+  ],
+  "ss379-q33": [
+    "The captain says that he hopes for nothing more than a chance to play again.",
+    "The captain says he hopes for nothing more than a chance to play again."
+  ],
+  "ss379-q34": [
+    "The parents ask for nothing more than a clear explanation of the new rules."
+  ],
+  "ss379-q35": [
+    "Although the band is famous, the musicians want nothing more than a simple meal after the show."
+  ],
+  "ss379-q36": [
+    "I hope for nothing more than a few flowers on the tree I planted."
+  ],
+  "ss379-q37": [
+    "The tenant asks for nothing more than a lock that works properly."
+  ],
+  "ss379-q38": [
+    "On the last day of term, the children want nothing more than an afternoon of games."
+  ],
+  "ss379-q39": [
+    "My uncle says he hopes for nothing more than enough customers to keep his café open.",
+    "My uncle says that he hopes for nothing more than enough customers to keep his café open."
+  ],
+  "ss379-q40": [
+    "The artist could charge a fee, but she asks for nothing more than a small donation to the gallery."
+  ],
+  "ss379-q41": [
+    "Although we offer to take them out for dinner, my grandparents want nothing more than dinner at home with us."
+  ],
+  "ss379-q42": [
+    "The residents hope for nothing more than a bus that gets them to work on time."
+  ],
+  "ss379-q43": [
+    "The players ask for nothing more than the chance to explain what happened after the match."
+  ],
+  "ss379-q44": [
+    "Rachel says she wants nothing more than a job that leaves her free to collect her son from school.",
+    "Rachel says that she wants nothing more than a job that leaves her free to collect her son from school."
+  ],
+  "ss379-q45": [
+    "After three days at sea, the fishermen hope for nothing more than a safe return to port."
+  ],
+  "ss379-q46": [
+    "The workers ask for nothing more than a quiet place to rest between shifts."
+  ],
+  "ss379-q47": [
+    "The writer has won many prizes, but she wants nothing more than time to finish her next book."
+  ],
+  "ss379-q48": [
+    "Although the school can afford new computers, the teachers ask for nothing more than repairs to the old ones."
+  ],
+  "ss379-q49": [
+    "Our guide says that she hopes for nothing more than a clear view from the top of the hill.",
+    "Our guide says she hopes for nothing more than a clear view from the top of the hill."
+  ],
+  "ss379-q50": [
+    "The families who lost their homes want nothing more than a safe place to live near their children's school."
+  ],
+  "ss380-q01": [
+    "The meal was little more than a snack."
+  ],
+  "ss380-q02": [
+    "The room is little more than a cupboard."
+  ],
+  "ss380-q03": [
+    "The pond was little more than a puddle."
+  ],
+  "ss380-q04": [
+    "His voice was little more than a whisper."
+  ],
+  "ss380-q05": [
+    "The roads are little more than dirt tracks."
+  ],
+  "ss380-q06": [
+    "The roof was little more than a sheet of metal."
+  ],
+  "ss380-q07": [
+    "The prize is little more than a badge."
+  ],
+  "ss380-q08": [
+    "Her speech was little more than a greeting."
+  ],
+  "ss380-q09": [
+    "The seats were little more than boxes."
+  ],
+  "ss380-q10": [
+    "This bridge is little more than a plank."
+  ],
+  "ss380-q11": [
+    "The breakfast was little more than a slice of toast."
+  ],
+  "ss380-q12": [
+    "To me, the plan is little more than a rough outline."
+  ],
+  "ss380-q13": [
+    "The instructions are little more than a few pictures."
+  ],
+  "ss380-q14": [
+    "The island was little more than a strip of sand."
+  ],
+  "ss380-q15": [
+    "His answer was little more than a single word."
+  ],
+  "ss380-q16": [
+    "The signs were little more than arrows on sticks."
+  ],
+  "ss380-q17": [
+    "For the pupils, the exercise is little more than a memory test."
+  ],
+  "ss380-q18": [
+    "The shop is little more than a counter by the road."
+  ],
+  "ss380-q19": [
+    "The performance was little more than a rehearsal."
+  ],
+  "ss380-q20": [
+    "The report is little more than a table of figures."
+  ],
+  "ss380-q21": [
+    "Despite its grand name, the hotel pool is little more than a large bath."
+  ],
+  "ss380-q22": [
+    "The training was little more than a tour of the building."
+  ],
+  "ss380-q23": [
+    "The coach says our warm-up is little more than a slow walk.",
+    "The coach says that our warm-up is little more than a slow walk."
+  ],
+  "ss380-q24": [
+    "The garden was little more than a row of pots by the door."
+  ],
+  "ss380-q25": [
+    "What they call a map is little more than a line on a page."
+  ],
+  "ss380-q26": [
+    "We expected a festival, but the event was little more than a street market."
+  ],
+  "ss380-q27": [
+    "Their answers were little more than copies of the examples."
+  ],
+  "ss380-q28": [
+    "In her view, the new uniform is little more than a change of colour."
+  ],
+  "ss380-q29": [
+    "The library was little more than two shelves of old books."
+  ],
+  "ss380-q30": [
+    "The light from the window was little more than a faint glow."
+  ],
+  "ss380-q31": [
+    "What the map shows as a bus station is little more than a bench under a tree."
+  ],
+  "ss380-q32": [
+    "The parents complained that the lessons were little more than a series of tests.",
+    "The parents complained the lessons were little more than a series of tests."
+  ],
+  "ss380-q33": [
+    "The display was little more than a few photographs pinned to a board."
+  ],
+  "ss380-q34": [
+    "Despite the long wait, the interview was little more than a quick chat."
+  ],
+  "ss380-q35": [
+    "The advert promised a sea view, but the view was little more than a glimpse of blue."
+  ],
+  "ss380-q36": [
+    "The change to the timetable is little more than a shorter lunch break."
+  ],
+  "ss380-q37": [
+    "To many users, the website is little more than an online noticeboard."
+  ],
+  "ss380-q38": [
+    "The safety measures were little more than a few signs by the entrance."
+  ],
+  "ss380-q39": [
+    "The rooms above the shop are little more than spaces divided by curtains."
+  ],
+  "ss380-q40": [
+    "The editor admitted that the article was little more than an advert for the hotel.",
+    "The editor admitted the article was little more than an advert for the hotel."
+  ],
+  "ss380-q41": [
+    "We had expected a large museum, but it was little more than a room above the post office."
+  ],
+  "ss380-q42": [
+    "What the organisers offered as first prize was little more than the cost of entering the race."
+  ],
+  "ss380-q43": [
+    "The lunch included in the price was little more than a roll and a cup of tea."
+  ],
+  "ss380-q44": [
+    "Despite the promise of private cabins, the rooms were little more than beds behind curtains."
+  ],
+  "ss380-q45": [
+    "The teacher felt that some of the projects were little more than collections of pictures from the internet.",
+    "The teacher felt some of the projects were little more than collections of pictures from the internet."
+  ],
+  "ss380-q46": [
+    "In the tenants' view, the new entrance is little more than a hole cut in the wall."
+  ],
+  "ss380-q47": [
+    "The instructions that came with the camera were little more than a link to a website."
+  ],
+  "ss380-q48": [
+    "They called it a public meeting, but it was little more than a chance for the chairman to speak."
+  ],
+  "ss380-q49": [
+    "The support the new staff receive is little more than an email on their first day."
+  ],
+  "ss380-q50": [
+    "What the guidebook describes as a grand entrance hall is little more than a narrow passage leading to the stairs."
+  ],
+  "ss381-q01": [
+    "This is more than just a game."
+  ],
+  "ss381-q02": [
+    "She is more than just my aunt."
+  ],
+  "ss381-q03": [
+    "Music is more than just a hobby."
+  ],
+  "ss381-q04": [
+    "It is more than just a school."
+  ],
+  "ss381-q05": [
+    "They are more than just colleagues."
+  ],
+  "ss381-q06": [
+    "The job is more than just filing."
+  ],
+  "ss381-q07": [
+    "This was more than just a house."
+  ],
+  "ss381-q08": [
+    "To us, the cup is more than just a prize."
+  ],
+  "ss381-q09": [
+    "We were more than just friends."
+  ],
+  "ss381-q10": [
+    "Cooking is more than just following recipes."
+  ],
+  "ss381-q11": [
+    "This centre is more than just a gym."
+  ],
+  "ss381-q12": [
+    "To me, the scarf is more than just a piece of clothing."
+  ],
+  "ss381-q13": [
+    "Ben is more than just the lead singer."
+  ],
+  "ss381-q14": [
+    "The trip was more than just a day out."
+  ],
+  "ss381-q15": [
+    "Reading is more than just recognising words."
+  ],
+  "ss381-q16": [
+    "May is more than just my boss. She is also my mentor."
+  ],
+  "ss381-q17": [
+    "The letters were more than just family records."
+  ],
+  "ss381-q18": [
+    "To the children, the playground was more than just a place to play."
+  ],
+  "ss381-q19": [
+    "Our flat is more than just our home. It is also our office."
+  ],
+  "ss381-q20": [
+    "Gardening is more than just watering plants."
+  ],
+  "ss381-q21": [
+    "The old boat was more than just a fishing boat. It was also our home."
+  ],
+  "ss381-q22": [
+    "The market is more than just a place to buy food."
+  ],
+  "ss381-q23": [
+    "The volunteers are more than just our helpers. They are also our audience."
+  ],
+  "ss381-q24": [
+    "My grandfather was more than just the village doctor."
+  ],
+  "ss381-q25": [
+    "Teamwork is more than just sharing the work equally."
+  ],
+  "ss381-q26": [
+    "The roof is more than just a playground. It is also a garden."
+  ],
+  "ss381-q27": [
+    "To the villagers, the bus is more than just a way to get to town."
+  ],
+  "ss381-q28": [
+    "The library is more than just a place to borrow books."
+  ],
+  "ss381-q29": [
+    "My cousins were more than just my teammates. They were also my closest friends."
+  ],
+  "ss381-q30": [
+    "The festival is more than just a chance to hear live music."
+  ],
+  "ss381-q31": [
+    "The room is more than just a studio. It is also a spare bedroom."
+  ],
+  "ss381-q32": [
+    "Coaching is more than just telling players what to do."
+  ],
+  "ss381-q33": [
+    "To my father, the recipe is more than just a list of ingredients."
+  ],
+  "ss381-q34": [
+    "The old school was more than just a meeting place. It was also a shelter."
+  ],
+  "ss381-q35": [
+    "For our team, the medal was more than just a sign of success."
+  ],
+  "ss381-q36": [
+    "The girls are more than just classmates. They are also partners in the competition."
+  ],
+  "ss381-q37": [
+    "The club is more than just a place to practise English."
+  ],
+  "ss381-q38": [
+    "Rose was more than just our neighbour. She was also the person who looked after us."
+  ],
+  "ss381-q39": [
+    "Running a shop is more than just buying and selling goods."
+  ],
+  "ss381-q40": [
+    "These photographs are more than just souvenirs. They are also a record of village life."
+  ],
+  "ss381-q41": [
+    "To those who grew up here, the little shop was more than just a place to buy sweets."
+  ],
+  "ss381-q42": [
+    "The class trip was more than just a break from school. It was also a lesson in local history."
+  ],
+  "ss381-q43": [
+    "Learning a language is more than just remembering the words in a textbook."
+  ],
+  "ss381-q44": [
+    "The guide was more than just a local fisherman. He was also the man who built our boat."
+  ],
+  "ss381-q45": [
+    "The centre is more than just a clinic. It is also a place where parents can get advice."
+  ],
+  "ss381-q46": [
+    "These islands are more than just a home for wild birds."
+  ],
+  "ss381-q47": [
+    "For the villagers, the bridge is more than just a way to cross the river."
+  ],
+  "ss381-q48": [
+    "My brothers are more than just my business partners. They are also the people I trust most."
+  ],
+  "ss381-q49": [
+    "Looking after a dog is more than just making sure it has enough to eat."
+  ],
+  "ss381-q50": [
+    "The room above the bakery was more than just a classroom. It was also where our choir first met."
+  ],
+  "ss382-q01": [
+    "No more than six students came."
+  ],
+  "ss382-q02": [
+    "I spent no more than ten dollars."
+  ],
+  "ss382-q03": [
+    "You may borrow not more than three books."
+  ],
+  "ss382-q04": [
+    "We waited no more than five minutes."
+  ],
+  "ss382-q05": [
+    "Each team may enter not more than two races."
+  ],
+  "ss382-q06": [
+    "It took no more than an hour."
+  ],
+  "ss382-q07": [
+    "Each guest may bring not more than two friends."
+  ],
+  "ss382-q08": [
+    "No more than four people replied."
+  ],
+  "ss382-q09": [
+    "You can choose not more than five photos."
+  ],
+  "ss382-q10": [
+    "The price of the bag was no more than thirty dollars.",
+    "The bag cost no more than thirty dollars."
+  ],
+  "ss382-q11": [
+    "The fee must be not more than a hundred dollars."
+  ],
+  "ss382-q12": [
+    "No more than eight visitors signed the book."
+  ],
+  "ss382-q13": [
+    "Each table may seat not more than six guests."
+  ],
+  "ss382-q14": [
+    "She used no more than two eggs for the cake."
+  ],
+  "ss382-q15": [
+    "Passengers may carry not more than two bags each."
+  ],
+  "ss382-q16": [
+    "The film lasted no more than forty minutes."
+  ],
+  "ss382-q17": [
+    "You may submit not more than three entries."
+  ],
+  "ss382-q18": [
+    "The shop sold no more than six cakes all day."
+  ],
+  "ss382-q19": [
+    "Each reply must contain not more than fifty words."
+  ],
+  "ss382-q20": [
+    "No more than ten tickets were sold in advance."
+  ],
+  "ss382-q21": [
+    "The total weight must be not more than fifteen kilograms."
+  ],
+  "ss382-q22": [
+    "We collected no more than eighty dollars at the charity fair."
+  ],
+  "ss382-q23": [
+    "You may use not more than three colours in your design."
+  ],
+  "ss382-q24": [
+    "No more than seven parents attended the talk."
+  ],
+  "ss382-q25": [
+    "The talk may last not more than twenty minutes."
+  ],
+  "ss382-q26": [
+    "When my brother went to Macau, he stayed for no more than two days."
+  ],
+  "ss382-q27": [
+    "Each family may collect not more than four free tickets."
+  ],
+  "ss382-q28": [
+    "I had no more than ten minutes to prepare my speech."
+  ],
+  "ss382-q29": [
+    "Each group may spend not more than an hour inside the museum."
+  ],
+  "ss382-q30": [
+    "Although thirty pupils were invited, no more than nine came."
+  ],
+  "ss382-q31": [
+    "No more than two buses stopped here all morning."
+  ],
+  "ss382-q32": [
+    "Candidates may take not more than one dictionary into the exam room."
+  ],
+  "ss382-q33": [
+    "No more than five volunteers were available to sort the clothes."
+  ],
+  "ss382-q34": [
+    "The length of each video must be not more than three minutes."
+  ],
+  "ss382-q35": [
+    "We expected a long concert, but it lasted no more than half an hour."
+  ],
+  "ss382-q36": [
+    "Visitors may book not more than two sessions on the same day."
+  ],
+  "ss382-q37": [
+    "The repair cost no more than fifty dollars including the parts."
+  ],
+  "ss382-q38": [
+    "Each school may send not more than twelve players to the final."
+  ],
+  "ss382-q39": [
+    "No more than three houses survived the fire in the village."
+  ],
+  "ss382-q40": [
+    "Your luggage must weigh not more than seven kilograms on this flight."
+  ],
+  "ss382-q41": [
+    "Of the hundred members we contacted, no more than eleven agreed to help."
+  ],
+  "ss382-q42": [
+    "Parents may book not more than two seats for Friday's concert."
+  ],
+  "ss382-q43": [
+    "The crew spent no more than three days filming the scenes in Central."
+  ],
+  "ss382-q44": [
+    "The cost of materials for each project must be not more than two hundred dollars."
+  ],
+  "ss382-q45": [
+    "When the ticket office opened, no more than six seats were still available."
+  ],
+  "ss382-q46": [
+    "You may include not more than four pictures in the story you submit."
+  ],
+  "ss382-q47": [
+    "We prepared lunch for forty children, but no more than fifteen stayed to eat."
+  ],
+  "ss382-q48": [
+    "Each team may spend not more than five minutes answering each question in the last round."
+  ],
+  "ss382-q49": [
+    "No more than four applications arrived before the office closed on Friday."
+  ],
+  "ss382-q50": [
+    "Each visitor may borrow not more than two tools at a time from the community centre."
+  ],
+  "ss383-q01": [
+    "No fewer than eighty fans came."
+  ],
+  "ss383-q02": [
+    "It cost no less than three thousand dollars."
+  ],
+  "ss383-q03": [
+    "You must stay for not less than two hours.",
+    "You must stay not less than two hours."
+  ],
+  "ss383-q04": [
+    "I waited no less than four hours.",
+    "I waited for no less than four hours."
+  ],
+  "ss383-q05": [
+    "We counted no fewer than sixty cats."
+  ],
+  "ss383-q06": [
+    "The fee must be not less than fifty dollars."
+  ],
+  "ss383-q07": [
+    "No fewer than ninety pupils volunteered."
+  ],
+  "ss383-q08": [
+    "The bag weighed no less than thirty kilograms."
+  ],
+  "ss383-q09": [
+    "Each session must last not less than an hour."
+  ],
+  "ss383-q10": [
+    "She borrowed no fewer than fourteen books."
+  ],
+  "ss383-q11": [
+    "Applicants must have not less than two years of experience."
+  ],
+  "ss383-q12": [
+    "The show lasted no less than five hours."
+  ],
+  "ss383-q13": [
+    "No fewer than forty ships entered the harbour."
+  ],
+  "ss383-q14": [
+    "The balance must be not less than one hundred dollars."
+  ],
+  "ss383-q15": [
+    "My parents paid no less than six thousand dollars for repairs."
+  ],
+  "ss383-q16": [
+    "The club received no fewer than eighty applications."
+  ],
+  "ss383-q17": [
+    "Each talk must last not less than ten minutes."
+  ],
+  "ss383-q18": [
+    "They walked no less than thirty kilometres in one day."
+  ],
+  "ss383-q19": [
+    "The rope must be not less than five metres long."
+  ],
+  "ss383-q20": [
+    "No fewer than six hundred visitors arrived before noon."
+  ],
+  "ss383-q21": [
+    "We drew no less than eight hundred litres of water from the tank."
+  ],
+  "ss383-q22": [
+    "Each team must speak for not less than three minutes."
+  ],
+  "ss383-q23": [
+    "No fewer than twenty shops closed last month."
+  ],
+  "ss383-q24": [
+    "We spent no less than six hours on the train."
+  ],
+  "ss383-q25": [
+    "The daily rate of pay must be not less than five hundred dollars."
+  ],
+  "ss383-q26": [
+    "The staff answered no fewer than two hundred calls in one morning."
+  ],
+  "ss383-q27": [
+    "No fewer than three thousand tickets were sold online."
+  ],
+  "ss383-q28": [
+    "Each bag must weigh not less than twenty kilograms when full."
+  ],
+  "ss383-q29": [
+    "The runners ran no less than sixty kilometres before nightfall."
+  ],
+  "ss383-q30": [
+    "I expected five letters, but no fewer than fifty arrived."
+  ],
+  "ss383-q31": [
+    "The room must be not less than four metres wide."
+  ],
+  "ss383-q32": [
+    "The volunteers filled no fewer than ninety boxes with clothes."
+  ],
+  "ss383-q33": [
+    "The meal cost no less than two thousand dollars for four people."
+  ],
+  "ss383-q34": [
+    "No fewer than eighty families took part in the picnic."
+  ],
+  "ss383-q35": [
+    "The sign must be not less than two metres above the ground."
+  ],
+  "ss383-q36": [
+    "No fewer than five hundred photographs were chosen for the exhibition."
+  ],
+  "ss383-q37": [
+    "The workers took no less than three weeks to repair the roof."
+  ],
+  "ss383-q38": [
+    "The price of each ticket must be not less than forty dollars."
+  ],
+  "ss383-q39": [
+    "The library ordered ten copies but received no fewer than a hundred."
+  ],
+  "ss383-q40": [
+    "Drivers must complete not less than twelve hours of training before the test."
+  ],
+  "ss383-q41": [
+    "No fewer than four hundred residents signed the letter before it was sent."
+  ],
+  "ss383-q42": [
+    "The school spent no less than fifty thousand dollars on books for the new library."
+  ],
+  "ss383-q43": [
+    "You must attend not less than ten hours of classes to receive a certificate."
+  ],
+  "ss383-q44": [
+    "Although it rained all day, no fewer than nine hundred people visited the park."
+  ],
+  "ss383-q45": [
+    "We spent no less than three hours trying to find out what had gone wrong."
+  ],
+  "ss383-q46": [
+    "Companies must give staff not less than two weeks' notice before changing the timetable."
+  ],
+  "ss383-q47": [
+    "No fewer than two thousand coins were found beneath the floor of the old house."
+  ],
+  "ss383-q48": [
+    "The amount awarded to each winner must be not less than one thousand dollars."
+  ],
+  "ss383-q49": [
+    "Our class made no fewer than three hundred paper flowers in just two days."
+  ],
+  "ss383-q50": [
+    "The charity aimed to raise ten thousand dollars but collected no less than sixty thousand dollars."
+  ],
+  "ss384-q01": [
+    "Tea is no less popular than coffee."
+  ],
+  "ss384-q02": [
+    "Ben is no less careful than Tom."
+  ],
+  "ss384-q03": [
+    "Both bags are no less useful than the box."
+  ],
+  "ss384-q04": [
+    "I am no less busy than you."
+  ],
+  "ss384-q05": [
+    "This chair is no less comfortable than that one."
+  ],
+  "ss384-q06": [
+    "We are no less ready than they are."
+  ],
+  "ss384-q07": [
+    "Reading is no less important than writing."
+  ],
+  "ss384-q08": [
+    "Amy is no less keen than Jo."
+  ],
+  "ss384-q09": [
+    "My kite is no less colourful than yours."
+  ],
+  "ss384-q10": [
+    "These boats are no less safe than those."
+  ],
+  "ss384-q11": [
+    "The walk was no less tiring than the climb."
+  ],
+  "ss384-q12": [
+    "The girls were no less excited than the boys."
+  ],
+  "ss384-q13": [
+    "This plan is no less practical than ours."
+  ],
+  "ss384-q14": [
+    "My new job is no less demanding than my old one."
+  ],
+  "ss384-q15": [
+    "Her voice was no less powerful than his."
+  ],
+  "ss384-q16": [
+    "The girl was no less patient than her parents."
+  ],
+  "ss384-q17": [
+    "A bus is no less convenient than a taxi."
+  ],
+  "ss384-q18": [
+    "The younger players were no less skilful than the older ones."
+  ],
+  "ss384-q19": [
+    "Sleep is no less necessary than exercise."
+  ],
+  "ss384-q20": [
+    "Practice is no less valuable than talent."
+  ],
+  "ss384-q21": [
+    "Although shorter, the class was no less useful than the lecture."
+  ],
+  "ss384-q22": [
+    "My answer was no less detailed than yours."
+  ],
+  "ss384-q23": [
+    "The new rules are no less strict than the old ones."
+  ],
+  "ss384-q24": [
+    "A short break is no less helpful than a long one."
+  ],
+  "ss384-q25": [
+    "The final scene was no less moving than the opening scene."
+  ],
+  "ss384-q26": [
+    "My mother says this route is no less direct than the other one.",
+    "My mother says that this route is no less direct than the other one."
+  ],
+  "ss384-q27": [
+    "Preparing a talk is no less difficult than giving it."
+  ],
+  "ss384-q28": [
+    "The repair was no less expensive than a new phone."
+  ],
+  "ss384-q29": [
+    "The volunteers were no less professional than the paid staff."
+  ],
+  "ss384-q30": [
+    "Although the hall was smaller, it was no less suitable than the theatre."
+  ],
+  "ss384-q31": [
+    "The first two days were no less busy than the last day."
+  ],
+  "ss384-q32": [
+    "The coach thought our team was no less fit than theirs.",
+    "The coach thought that our team was no less fit than theirs."
+  ],
+  "ss384-q33": [
+    "At weekends, the ferry is no less reliable than the train."
+  ],
+  "ss384-q34": [
+    "My son's work is no less creative than my daughter's."
+  ],
+  "ss384-q35": [
+    "The second attempt was no less painful than the first."
+  ],
+  "ss384-q36": [
+    "A good ending is no less important than a good beginning."
+  ],
+  "ss384-q37": [
+    "Despite the lower price, the new bag is no less strong than the old one."
+  ],
+  "ss384-q38": [
+    "A written reply is no less effective than a phone call in this case."
+  ],
+  "ss384-q39": [
+    "The view from here is no less beautiful than the view from the top."
+  ],
+  "ss384-q40": [
+    "Our teachers say listening is no less important than speaking in a discussion.",
+    "Our teachers say that listening is no less important than speaking in a discussion."
+  ],
+  "ss384-q41": [
+    "For first-time visitors, clear street signs are no less useful than a map."
+  ],
+  "ss384-q42": [
+    "Although it cost less to make, the second film was no less successful than the first."
+  ],
+  "ss384-q43": [
+    "The visitors were no less eager to help than the hosts."
+  ],
+  "ss384-q44": [
+    "Dad says working from home is no less tiring than working in the office.",
+    "Dad says that working from home is no less tiring than working in the office."
+  ],
+  "ss384-q45": [
+    "The questions you ask are no less important than the answers you give."
+  ],
+  "ss384-q46": [
+    "The new rules are no less confusing than the ones they replaced."
+  ],
+  "ss384-q47": [
+    "Collecting the money was no less difficult than deciding how to spend it."
+  ],
+  "ss384-q48": [
+    "Although it faces a busy road, this classroom is no less quiet than the one upstairs."
+  ],
+  "ss384-q49": [
+    "Our guide said the walk back was no less demanding than the climb to the top.",
+    "Our guide said that the walk back was no less demanding than the climb to the top."
+  ],
+  "ss384-q50": [
+    "For a young researcher, finding the right question is no less valuable than finding the answer."
+  ],
+  "ss385-q01": [
+    "A wheel is no more a car than a wing is a plane."
+  ],
+  "ss385-q02": [
+    "A page is no more a book than a brick is a house."
+  ],
+  "ss385-q03": [
+    "A seed is no more a tree than an egg is a bird."
+  ],
+  "ss385-q04": [
+    "This button is no more a shirt than that handle is a door."
+  ],
+  "ss385-q05": [
+    "A menu is no more a meal than a map is a journey."
+  ],
+  "ss385-q06": [
+    "A word is no more a language than a note is a song."
+  ],
+  "ss385-q07": [
+    "Your ticket is no more a show than my boarding pass is a flight."
+  ],
+  "ss385-q08": [
+    "A petal is no more a flower than a leaf is a tree."
+  ],
+  "ss385-q09": [
+    "A name is no more a person than a title is a story."
+  ],
+  "ss385-q10": [
+    "The roof is no more the whole house than the lid is the whole box."
+  ],
+  "ss385-q11": [
+    "A portrait is no more a person than a statue is a man."
+  ],
+  "ss385-q12": [
+    "A uniform is no more a soldier than a crown is a king."
+  ],
+  "ss385-q13": [
+    "Two tyres are no more a bicycle than two sleeves are a coat."
+  ],
+  "ss385-q14": [
+    "A map is no more a city than a timetable is a train."
+  ],
+  "ss385-q15": [
+    "A score is no more a performance than a script is a play on stage."
+  ],
+  "ss385-q16": [
+    "A toy plane is no more a real plane than a toy boat is a real boat."
+  ],
+  "ss385-q17": [
+    "A shopping list is no more a meal than a recipe is a cake."
+  ],
+  "ss385-q18": [
+    "This desk is no more an office than that bed is a hotel."
+  ],
+  "ss385-q19": [
+    "A platform is no more a station than a runway is an airport."
+  ],
+  "ss385-q20": [
+    "These pages are no more a library than those bricks are a school."
+  ],
+  "ss385-q21": [
+    "Watching tennis is no more exercise than reading a menu is eating."
+  ],
+  "ss385-q22": [
+    "A bill is no more a payment than a menu is a meal."
+  ],
+  "ss385-q23": [
+    "Owning a paintbrush is no more proof of talent than owning a cricket bat is proof of skill."
+  ],
+  "ss385-q24": [
+    "A wish is no more a plan than a guess is a fact."
+  ],
+  "ss385-q25": [
+    "Their excuse was no more a solution than our silence was an answer."
+  ],
+  "ss385-q26": [
+    "I am no more a pilot than you are an astronaut."
+  ],
+  "ss385-q27": [
+    "A lesson plan is no more a lesson than a shopping list is a meal."
+  ],
+  "ss385-q28": [
+    "A high price is no more proof of quality than a big box is proof of value."
+  ],
+  "ss385-q29": [
+    "The opening scene is no more the whole film than one chapter is the whole book."
+  ],
+  "ss385-q30": [
+    "A prize is no more proof of genius than a mistake is proof of stupidity."
+  ],
+  "ss385-q31": [
+    "His smile was no more a promise than my silence was a refusal."
+  ],
+  "ss385-q32": [
+    "A photo of a meal is no more food than a painting of the sea is water."
+  ],
+  "ss385-q33": [
+    "These toy cars are no more real cars than those dolls are real babies."
+  ],
+  "ss385-q34": [
+    "An address is no more a home than a phone number is a phone."
+  ],
+  "ss385-q35": [
+    "Learning the rules is no more playing the game than studying a map is travelling."
+  ],
+  "ss385-q36": [
+    "Being quiet is no more proof of ignorance than talking is proof of knowledge."
+  ],
+  "ss385-q37": [
+    "One warm day is no more a summer than one shower is a rainy season."
+  ],
+  "ss385-q38": [
+    "Our tickets were no more passports than their passes were identity cards."
+  ],
+  "ss385-q39": [
+    "Wearing a uniform is no more proof of honesty than wearing a badge is proof of courage."
+  ],
+  "ss385-q40": [
+    "A wish for peace is no more an agreement than a sketch is a finished painting."
+  ],
+  "ss385-q41": [
+    "A pile of bricks is no more a house than a bag of flour is a loaf of bread."
+  ],
+  "ss385-q42": [
+    "A book cover is no more a measure of the writer's talent than a picture frame is a measure of the painter's skill."
+  ],
+  "ss385-q43": [
+    "Asking for help is no more a sign of weakness than admitting a mistake is a sign of failure."
+  ],
+  "ss385-q44": [
+    "A new timetable was no more a cure for a broken clock than fresh paint was a cure for a leaking roof."
+  ],
+  "ss385-q45": [
+    "A job title is no more proof of ability than a medal is proof of kindness."
+  ],
+  "ss385-q46": [
+    "A picture of a beach is no more a holiday than a photograph of a bed is a night's sleep."
+  ],
+  "ss385-q47": [
+    "High marks are no more a measure of kindness than price tags are a measure of beauty."
+  ],
+  "ss385-q48": [
+    "Being first in line is no more a victory than being last in line is a defeat."
+  ],
+  "ss385-q49": [
+    "The drawing of a bridge was no more a real bridge than the recipe for soup was a bowl of soup."
+  ],
+  "ss385-q50": [
+    "Knowing a person’s name is no more proof of friendship than knowing a book’s title is proof of reading it."
+  ],
+  "ss386-q01": [
+    "He did not so much as smile."
+  ],
+  "ss386-q02": [
+    "She did not so much as wave."
+  ],
+  "ss386-q03": [
+    "They did not so much as try."
+  ],
+  "ss386-q04": [
+    "I left without so much as looking back."
+  ],
+  "ss386-q05": [
+    "Tom did not so much as knock."
+  ],
+  "ss386-q06": [
+    "We did not so much as taste the soup."
+  ],
+  "ss386-q07": [
+    "The boys ran off without so much as asking."
+  ],
+  "ss386-q08": [
+    "The baby did not so much as cry once."
+  ],
+  "ss386-q09": [
+    "You did not so much as say thanks."
+  ],
+  "ss386-q10": [
+    "The dog slept on without so much as moving."
+  ],
+  "ss386-q11": [
+    "Lily walked past without so much as saying hello."
+  ],
+  "ss386-q12": [
+    "The driver did not so much as slow down."
+  ],
+  "ss386-q13": [
+    "He did not so much as glance at me.",
+    "He did not so much as give me a glance."
+  ],
+  "ss386-q14": [
+    "The guests sat down without so much as taking off their coats."
+  ],
+  "ss386-q15": [
+    "I did not so much as check my phone once."
+  ],
+  "ss386-q16": [
+    "I greeted her, but she did not so much as look up."
+  ],
+  "ss386-q17": [
+    "We reached the top without so much as stopping to rest.",
+    "We reached the top without so much as stopping to rest on the way."
+  ],
+  "ss386-q18": [
+    "Dad did not so much as open the box."
+  ],
+  "ss386-q19": [
+    "Both children finished lunch without so much as speaking.",
+    "Both children finished lunch without so much as speaking during the meal."
+  ],
+  "ss386-q20": [
+    "The coach did not so much as mention the score."
+  ],
+  "ss386-q21": [
+    "The crowd cheered, but the singer did not so much as turn round."
+  ],
+  "ss386-q22": [
+    "The cashier handed me my change without so much as smiling."
+  ],
+  "ss386-q23": [
+    "We did not so much as see the sea during our holiday."
+  ],
+  "ss386-q24": [
+    "When his name was called, Harry did not so much as blink."
+  ],
+  "ss386-q25": [
+    "The cyclist went through the gate without so much as slowing down."
+  ],
+  "ss386-q26": [
+    "I walked out without so much as thanking our host."
+  ],
+  "ss386-q27": [
+    "The guide did not so much as point out the oldest painting."
+  ],
+  "ss386-q28": [
+    "The waiter cleared the table without so much as asking if we had finished."
+  ],
+  "ss386-q29": [
+    "The players did not so much as complain once about the heat."
+  ],
+  "ss386-q30": [
+    "I offered to help, but my brother did not so much as answer me."
+  ],
+  "ss386-q31": [
+    "She went to bed without so much as saying a word to us."
+  ],
+  "ss386-q32": [
+    "When the prize was handed to him, the winner did not so much as nod."
+  ],
+  "ss386-q33": [
+    "The driver pulled away without so much as checking the mirror."
+  ],
+  "ss386-q34": [
+    "The children asked for directions, but the guard did not so much as point the way."
+  ],
+  "ss386-q35": [
+    "We crossed the stream without so much as getting our feet wet."
+  ],
+  "ss386-q36": [
+    "My aunt did not so much as unpack her bag that night."
+  ],
+  "ss386-q37": [
+    "They agreed to the new terms without so much as reading the first page."
+  ],
+  "ss386-q38": [
+    "Anna says her neighbour did not so much as offer to help move the boxes.",
+    "Anna says that her neighbour did not so much as offer to help move the boxes."
+  ],
+  "ss386-q39": [
+    "The teacher did not so much as raise her voice once during the argument."
+  ],
+  "ss386-q40": [
+    "The director ended the meeting without so much as mentioning the missing money."
+  ],
+  "ss386-q41": [
+    "We sent three emails, but the hotel did not so much as confirm that it had received them."
+  ],
+  "ss386-q42": [
+    "The editor said the writer had left without so much as collecting the papers on the desk.",
+    "The editor said that the writer had left without so much as collecting the papers on the desk."
+  ],
+  "ss386-q43": [
+    "My cousins stayed with us for a week without so much as offering to wash up."
+  ],
+  "ss386-q44": [
+    "When the match was stopped for the third time, the captain did not so much as look surprised."
+  ],
+  "ss386-q45": [
+    "The school changed the date of the concert without so much as telling the pupils who were performing."
+  ],
+  "ss386-q46": [
+    "The manager did not so much as ask why so many customers had complained."
+  ],
+  "ss386-q47": [
+    "Our pianist played the whole piece from memory without so much as glancing at the music."
+  ],
+  "ss386-q48": [
+    "The baby dropped a spoon right beside the dog, but the dog did not so much as lift its head."
+  ],
+  "ss386-q49": [
+    "The guest walked past the people who had organised the party without so much as nodding to them.",
+    "The guest walked past the people who had organised the party without so much as giving them a nod."
+  ],
+  "ss386-q50": [
+    "Some passengers said the driver went past their stop without so much as looking at the people waiting there.",
+    "Some passengers said that the driver went past their stop without so much as looking at the people waiting there."
+  ],
+  "ss387-q01": [
+    "It pains me to leave you."
+  ],
+  "ss387-q02": [
+    "It pains us that the shop is closing."
+  ],
+  "ss387-q03": [
+    "It pains her to say goodbye."
+  ],
+  "ss387-q04": [
+    "It pains him that we live apart."
+  ],
+  "ss387-q05": [
+    "It pains them to sell the house."
+  ],
+  "ss387-q06": [
+    "It pains me that she feels alone."
+  ],
+  "ss387-q07": [
+    "It pains us to part with our dog."
+  ],
+  "ss387-q08": [
+    "It pains Mum that I rarely visit her."
+  ],
+  "ss387-q09": [
+    "It pains you to miss the final."
+  ],
+  "ss387-q10": [
+    "It pains them that nobody came."
+  ],
+  "ss387-q11": [
+    "It pains Dad to give up singing."
+  ],
+  "ss387-q12": [
+    "It pains her that the team lost again."
+  ],
+  "ss387-q13": [
+    "It pains me to see him cry."
+  ],
+  "ss387-q14": [
+    "It pains the two brothers that the farm was sold."
+  ],
+  "ss387-q15": [
+    "It pains the coach to leave Sam out of the team."
+  ],
+  "ss387-q16": [
+    "It pains us that you no longer trust us."
+  ],
+  "ss387-q17": [
+    "It pains Amy to admit that she was wrong."
+  ],
+  "ss387-q18": [
+    "It pains me that the children have nowhere to play."
+  ],
+  "ss387-q19": [
+    "It pains us to turn down your offer."
+  ],
+  "ss387-q20": [
+    "It pains him that his friends have moved away."
+  ],
+  "ss387-q21": [
+    "It pains me to watch the trees being cut down."
+  ],
+  "ss387-q22": [
+    "It pains her that her work was never recognised."
+  ],
+  "ss387-q23": [
+    "It pains the singer to disappoint so many fans."
+  ],
+  "ss387-q24": [
+    "It pains us that the playground is still closed after six months."
+  ],
+  "ss387-q25": [
+    "It pains him to hear that his sister is unhappy at school."
+  ],
+  "ss387-q26": [
+    "It pains us that nobody has asked the residents what they need."
+  ],
+  "ss387-q27": [
+    "It pains the teacher to lose touch with her pupils."
+  ],
+  "ss387-q28": [
+    "It pains me that I missed my daughter's first concert."
+  ],
+  "ss387-q29": [
+    "It pains them to see their son sitting alone after the match."
+  ],
+  "ss387-q30": [
+    "It pains you that your advice was ignored at the meeting."
+  ],
+  "ss387-q31": [
+    "It pains me to tell you that the club cannot afford another coach."
+  ],
+  "ss387-q32": [
+    "It pains the owner that very few customers remember the old shop.",
+    "It pains the owner that so few customers remember the old shop."
+  ],
+  "ss387-q33": [
+    "It pains us to turn away families who have nowhere else to go."
+  ],
+  "ss387-q34": [
+    "It pains the players that their last match was cancelled at such short notice."
+  ],
+  "ss387-q35": [
+    "It pains her to ask her parents for money after so many years."
+  ],
+  "ss387-q36": [
+    "It pains the writer that so many readers have misunderstood the ending."
+  ],
+  "ss387-q37": [
+    "It pains you to say goodbye to the neighbours who helped you settle in."
+  ],
+  "ss387-q38": [
+    "It pains him that he never learnt to read in his own language."
+  ],
+  "ss387-q39": [
+    "It pains the nurses to see the children waiting so long for a bed."
+  ],
+  "ss387-q40": [
+    "It pains me that the hall where we first performed is about to close."
+  ],
+  "ss387-q41": [
+    "It pains the captain to leave the team just before the start of the season."
+  ],
+  "ss387-q42": [
+    "It pains us that the proposals we worked on for months were rejected without discussion."
+  ],
+  "ss387-q43": [
+    "It pains her to admit that she cannot look after her father on her own."
+  ],
+  "ss387-q44": [
+    "It pains the villagers that their children have to travel so far to school each day."
+  ],
+  "ss387-q45": [
+    "It pains me to hear him say that he has no friends left in the village."
+  ],
+  "ss387-q46": [
+    "It pains the artist that the paintings she gave the school are still in storage."
+  ],
+  "ss387-q47": [
+    "It pains us to tell the staff that there is no money left for training."
+  ],
+  "ss387-q48": [
+    "It pains you that people still go hungry in a city with so much food."
+  ],
+  "ss387-q49": [
+    "It pains him to watch the children pick their way through rubbish on the beach where he used to swim."
+  ],
+  "ss387-q50": [
+    "It pains my sister and me that the house where we grew up was pulled down without warning."
+  ],
+  "ss388-q01": [
+    "I take no pleasure in arguing."
+  ],
+  "ss388-q02": [
+    "She takes no pleasure in marking tests."
+  ],
+  "ss388-q03": [
+    "We took no pleasure in their defeat."
+  ],
+  "ss388-q04": [
+    "He takes no pleasure in shopping."
+  ],
+  "ss388-q05": [
+    "They took no pleasure in the concert."
+  ],
+  "ss388-q06": [
+    "I take no pleasure in saying no."
+  ],
+  "ss388-q07": [
+    "Tom takes no pleasure in reading aloud."
+  ],
+  "ss388-q08": [
+    "She took no pleasure in the prize."
+  ],
+  "ss388-q09": [
+    "You took no pleasure in the journey."
+  ],
+  "ss388-q10": [
+    "We took no pleasure in the meal."
+  ],
+  "ss388-q11": [
+    "The coach takes no pleasure in dropping players."
+  ],
+  "ss388-q12": [
+    "I take no pleasure in correcting my friends."
+  ],
+  "ss388-q13": [
+    "The teacher took no pleasure in punishing the boy."
+  ],
+  "ss388-q14": [
+    "Our neighbours take no pleasure in our bad luck."
+  ],
+  "ss388-q15": [
+    "She takes no pleasure in asking for money."
+  ],
+  "ss388-q16": [
+    "The boys took no pleasure in winning so easily."
+  ],
+  "ss388-q17": [
+    "I took no pleasure in being right about the cost."
+  ],
+  "ss388-q18": [
+    "The guide takes no pleasure in turning visitors away."
+  ],
+  "ss388-q19": [
+    "We take no pleasure in our competitors' problems."
+  ],
+  "ss388-q20": [
+    "Dad took no pleasure in painting the kitchen alone."
+  ],
+  "ss388-q21": [
+    "I take no pleasure in saying this, but your plan will not work."
+  ],
+  "ss388-q22": [
+    "The referee takes no pleasure in sending a player off."
+  ],
+  "ss388-q23": [
+    "The manager says she takes no pleasure in closing the branch.",
+    "The manager says that she takes no pleasure in closing the branch."
+  ],
+  "ss388-q24": [
+    "We won the debate, but we took no pleasure in the result."
+  ],
+  "ss388-q25": [
+    "He takes no pleasure in proving his older brother wrong."
+  ],
+  "ss388-q26": [
+    "My sister took no pleasure in performing to an empty hall."
+  ],
+  "ss388-q27": [
+    "The children took no pleasure in being away from home for a month."
+  ],
+  "ss388-q28": [
+    "Although you often win, you take no pleasure in beating your friends."
+  ],
+  "ss388-q29": [
+    "The residents took no pleasure in the market's sudden closure."
+  ],
+  "ss388-q30": [
+    "I take no pleasure in having to repeat the same warning."
+  ],
+  "ss388-q31": [
+    "The captain had to choose, but she took no pleasure in leaving two players out."
+  ],
+  "ss388-q32": [
+    "The driver admitted that he took no pleasure in travelling the same route every day.",
+    "The driver admitted he took no pleasure in travelling the same route every day."
+  ],
+  "ss388-q33": [
+    "We took no pleasure in being proved right about the fault."
+  ],
+  "ss388-q34": [
+    "The shopkeeper takes no pleasure in refusing customers who ask for credit."
+  ],
+  "ss388-q35": [
+    "Although the hall was full, they took no pleasure in the evening's performance."
+  ],
+  "ss388-q36": [
+    "The editor takes no pleasure in rejecting stories by young writers."
+  ],
+  "ss388-q37": [
+    "I take no pleasure in telling you that your application was unsuccessful."
+  ],
+  "ss388-q38": [
+    "She took no pleasure in the injury that ended her rival's season."
+  ],
+  "ss388-q39": [
+    "The staff take no pleasure in checking tickets or turning people away."
+  ],
+  "ss388-q40": [
+    "My father agreed to the move, but he took no pleasure in leaving the village."
+  ],
+  "ss388-q41": [
+    "The head teacher explained that she took no pleasure in cancelling the trip the pupils had planned.",
+    "The head teacher explained she took no pleasure in cancelling the trip the pupils had planned."
+  ],
+  "ss388-q42": [
+    "We had warned the owners, but we took no pleasure in seeing the shop close."
+  ],
+  "ss388-q43": [
+    "She takes no pleasure in playing the pieces she was made to practise as a child."
+  ],
+  "ss388-q44": [
+    "The volunteers took no pleasure in asking families to leave when the centre closed."
+  ],
+  "ss388-q45": [
+    "I knew the report was accurate, but I took no pleasure in showing it to the team."
+  ],
+  "ss388-q46": [
+    "The two brothers took no pleasure in the money they received from the sale of their childhood home."
+  ],
+  "ss388-q47": [
+    "The coach takes no pleasure in pointing out mistakes or making the players repeat a drill."
+  ],
+  "ss388-q48": [
+    "Although her prediction came true, the writer took no pleasure in being right about the paper's future."
+  ],
+  "ss388-q49": [
+    "They insist that they take no pleasure in watching people make mistakes in front of a camera.",
+    "They insist they take no pleasure in watching people make mistakes in front of a camera."
+  ],
+  "ss388-q50": [
+    "We take no pleasure in telling families that the flats they have waited so long for are still not ready."
+  ],
+  "ss389-q01": [
+    "I regret to inform you that the course is full."
+  ],
+  "ss389-q02": [
+    "I regret to tell you that we cannot come."
+  ],
+  "ss389-q03": [
+    "I regret to inform you that the office is closed."
+  ],
+  "ss389-q04": [
+    "I regret to inform you that the trip is cancelled."
+  ],
+  "ss389-q05": [
+    "I regret to tell you that I must leave."
+  ],
+  "ss389-q06": [
+    "I regret to inform you that your travel pass has expired."
+  ],
+  "ss389-q07": [
+    "I regret to tell you that you lost."
+  ],
+  "ss389-q08": [
+    "I regret to inform you that we have sold out."
+  ],
+  "ss389-q09": [
+    "I regret to tell you that the concert is over."
+  ],
+  "ss389-q10": [
+    "I regret to inform you that the pool is closed today."
+  ],
+  "ss389-q11": [
+    "I regret to tell you that your name is not on the list."
+  ],
+  "ss389-q12": [
+    "I regret to inform you that the last train has left."
+  ],
+  "ss389-q13": [
+    "I regret to inform you that your room is not ready."
+  ],
+  "ss389-q14": [
+    "I regret to tell you that I cannot accept your entry."
+  ],
+  "ss389-q15": [
+    "I regret to inform you that the post has been filled."
+  ],
+  "ss389-q16": [
+    "I regret to tell you that the boys missed the final."
+  ],
+  "ss389-q17": [
+    "I regret to inform you that the library will close early tomorrow."
+  ],
+  "ss389-q18": [
+    "I regret to inform you that your order will arrive late."
+  ],
+  "ss389-q19": [
+    "I regret to tell you that the show will not go ahead."
+  ],
+  "ss389-q20": [
+    "I regret to inform you that the lift is out of order."
+  ],
+  "ss389-q21": [
+    "I regret to inform you that the match has been postponed because of the rain."
+  ],
+  "ss389-q22": [
+    "I regret to tell you that we cannot offer you the job."
+  ],
+  "ss389-q23": [
+    "I regret to inform you that no tickets remain for Friday's performance."
+  ],
+  "ss389-q24": [
+    "I regret to inform you that the school cannot provide transport this term."
+  ],
+  "ss389-q25": [
+    "I regret to tell you that your suitcase was sent to the wrong airport."
+  ],
+  "ss389-q26": [
+    "I regret to inform you that we cannot replace your camera until next month."
+  ],
+  "ss389-q27": [
+    "I regret to inform you that the museum will be closed for two weeks."
+  ],
+  "ss389-q28": [
+    "I regret to tell you that you have not been chosen for the choir."
+  ],
+  "ss389-q29": [
+    "I regret to inform you that the evening course has been cancelled.",
+    "I regret to inform you that the evening course was cancelled."
+  ],
+  "ss389-q30": [
+    "I regret to tell you that I cannot come on Sunday because I have to work."
+  ],
+  "ss389-q31": [
+    "I regret to inform you that the repair may take three more days."
+  ],
+  "ss389-q32": [
+    "I regret to tell you that we have lost our biggest customer."
+  ],
+  "ss389-q33": [
+    "I regret to inform you that your request for a refund has been rejected.",
+    "I regret to inform you that your request for a refund was rejected."
+  ],
+  "ss389-q34": [
+    "I regret to inform you that the park will remain closed until the end of May."
+  ],
+  "ss389-q35": [
+    "I regret to tell you that the last ferry has been cancelled because of fog."
+  ],
+  "ss389-q36": [
+    "I regret to inform you that we must move the ceremony indoors because of the heat."
+  ],
+  "ss389-q37": [
+    "I regret to tell you that the board has decided against offering any scholarships this year."
+  ],
+  "ss389-q38": [
+    "I regret to inform you that your delivery might not reach you before the holiday."
+  ],
+  "ss389-q39": [
+    "I regret to inform you that the flat you viewed yesterday has already been let."
+  ],
+  "ss389-q40": [
+    "I regret to tell you that our guest will be unable to join us this evening."
+  ],
+  "ss389-q41": [
+    "I regret to inform you that the school cannot open tomorrow because the water supply has been cut off."
+  ],
+  "ss389-q42": [
+    "I regret to inform you that Saturday's concert has been postponed until September.",
+    "I regret to inform you that Saturday's concert was postponed until September."
+  ],
+  "ss389-q43": [
+    "I regret to tell you that we can no longer afford to keep both shops open."
+  ],
+  "ss389-q44": [
+    "I regret to inform you that passengers travelling after six may have to change trains twice."
+  ],
+  "ss389-q45": [
+    "I regret to tell you that your team cannot use the pitch until the repairs are complete."
+  ],
+  "ss389-q46": [
+    "I regret to inform you that the centre has stopped providing free meals at weekends."
+  ],
+  "ss389-q47": [
+    "I regret to inform you that the items you returned were damaged on the way back."
+  ],
+  "ss389-q48": [
+    "I regret to tell you that the hotel has no record of the booking you made last week."
+  ],
+  "ss389-q49": [
+    "I regret to inform you that the library has withdrawn the book because several pages are missing."
+  ],
+  "ss389-q50": [
+    "I regret to inform you that the replacement tickets we posted on Monday may not arrive in time for the show."
+  ],
+  "ss390-q01": [
+    "I hate to say it, but we are lost."
+  ],
+  "ss390-q02": [
+    "I hate to admit it, but I was wrong."
+  ],
+  "ss390-q03": [
+    "I hate to say it, but the soup is cold."
+  ],
+  "ss390-q04": [
+    "I hate to say it, but he is late again."
+  ],
+  "ss390-q05": [
+    "I hate to admit it, but you won."
+  ],
+  "ss390-q06": [
+    "I hate to admit it, but I forgot."
+  ],
+  "ss390-q07": [
+    "I hate to say it, but the dress is too long."
+  ],
+  "ss390-q08": [
+    "I hate to say it, but we must cancel the party."
+  ],
+  "ss390-q09": [
+    "I hate to admit it, but I need help."
+  ],
+  "ss390-q10": [
+    "I hate to admit it, but they sing better."
+  ],
+  "ss390-q11": [
+    "I hate to say it, but the plan will not work."
+  ],
+  "ss390-q12": [
+    "I hate to say it, but you sound just like your father."
+  ],
+  "ss390-q13": [
+    "I hate to admit it, but I ate the last biscuit."
+  ],
+  "ss390-q14": [
+    "I hate to admit it, but Dad was right about the roof."
+  ],
+  "ss390-q15": [
+    "I hate to say it, but we may miss the bus."
+  ],
+  "ss390-q16": [
+    "I hate to admit it, but I failed the test."
+  ],
+  "ss390-q17": [
+    "I hate to admit it, but my sister runs faster than me.",
+    "I hate to admit it, but my sister runs faster than I do."
+  ],
+  "ss390-q18": [
+    "I hate to say it, but the room smells damp."
+  ],
+  "ss390-q19": [
+    "I hate to admit it, but I pressed the wrong button."
+  ],
+  "ss390-q20": [
+    "I hate to say it, but the tickets are too expensive."
+  ],
+  "ss390-q21": [
+    "I hate to say it, but our team did not deserve to win."
+  ],
+  "ss390-q22": [
+    "I hate to admit it, but I have lost the receipt."
+  ],
+  "ss390-q23": [
+    "I hate to admit it, but I have never cooked rice before."
+  ],
+  "ss390-q24": [
+    "I hate to say it, but I think your idea needs more work."
+  ],
+  "ss390-q25": [
+    "I hate to say it, but the match might be cancelled again."
+  ],
+  "ss390-q26": [
+    "I hate to say it, but he probably forgot your birthday."
+  ],
+  "ss390-q27": [
+    "I hate to admit it, but I was holding the map upside down."
+  ],
+  "ss390-q28": [
+    "I hate to admit it, but her version of the story is funnier."
+  ],
+  "ss390-q29": [
+    "I hate to admit it, but I left the oven on all morning."
+  ],
+  "ss390-q30": [
+    "I hate to say it, but we cannot finish the job by Friday."
+  ],
+  "ss390-q31": [
+    "I hate to say it, but we may have to turn some people away."
+  ],
+  "ss390-q32": [
+    "I hate to say it, but the ending of the film was easy to guess.",
+    "I hate to say it, but the film's ending was easy to guess."
+  ],
+  "ss390-q33": [
+    "I hate to admit it, but you explained the rule more clearly than I did."
+  ],
+  "ss390-q34": [
+    "I hate to admit it, but I spent twice as much as I had planned."
+  ],
+  "ss390-q35": [
+    "I hate to say it, but the sign points in the wrong direction."
+  ],
+  "ss390-q36": [
+    "I hate to say it, but the flat looks smaller than it did in the photos."
+  ],
+  "ss390-q37": [
+    "I hate to say it, but the new players are not ready for the final."
+  ],
+  "ss390-q38": [
+    "I hate to admit it, but my son can already play the piano better than I can."
+  ],
+  "ss390-q39": [
+    "I hate to admit it, but I was more excited than the children."
+  ],
+  "ss390-q40": [
+    "I hate to admit it, but I got off two stops too early."
+  ],
+  "ss390-q41": [
+    "I hate to admit it, but I copied the answer without checking whether it was right."
+  ],
+  "ss390-q42": [
+    "I hate to say it, but the plan we agreed on yesterday is already out of date."
+  ],
+  "ss390-q43": [
+    "I hate to say it, but the repairs may cost more than the car is worth."
+  ],
+  "ss390-q44": [
+    "I hate to say it, but I doubt we can sell enough tickets to cover the cost.",
+    "I hate to say it, but I doubt that we can sell enough tickets to cover the cost."
+  ],
+  "ss390-q45": [
+    "I hate to admit it, but your idea would have saved us a lot of time."
+  ],
+  "ss390-q46": [
+    "I hate to admit it, but the old system was easier to use than the new one."
+  ],
+  "ss390-q47": [
+    "I hate to admit it, but I would not have managed without my younger brother's help."
+  ],
+  "ss390-q48": [
+    "I hate to say it, but the neighbours have every right to complain about the noise."
+  ],
+  "ss390-q49": [
+    "I hate to say it, but the route you suggested will add an hour to our journey."
+  ],
+  "ss390-q50": [
+    "I hate to admit it, but our team played better when I was sitting on the bench."
   ]
 });

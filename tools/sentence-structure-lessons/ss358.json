@@ -1,0 +1,1752 @@
+{
+  "id": "ss358",
+  "order": 358,
+  "slug": "would-you-be-so-kind-as-to",
+  "title": "「Would you be so kind as to …?」提出正式而有禮的請求",
+  "titleZh": "「Would you be so kind as to …?」提出正式而有禮的請求",
+  "titleEn": "Using “Would you be so kind as to …?” to make a formal request",
+  "titleEnSource": "original",
+  "formulas": [
+    {
+      "id": "ss358-formula-01",
+      "formula": "Would you be so kind as to + base verb + other information?",
+      "labelEn": "Target Structure",
+      "labelZh": "目標句型"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ss358-example-01",
+      "en": "Would you be so kind as to sign at the bottom of the form?",
+      "zh": "可否麻煩你在表格下方簽署？",
+      "highlight": "Would you be so kind as to sign"
+    },
+    {
+      "id": "ss358-example-02",
+      "en": "Would you be so kind as to tell me where the lift is?",
+      "zh": "可否麻煩你告訴我升降機在哪裏？",
+      "highlight": "Would you be so kind as to tell me"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "ss358-benefit-01",
+      "zh": "在接待處請訪客填寫表格時，「Fill in this form, please.」是一句有禮的指示。改問「Would you be so kind as to fill in this form?」，語氣更鄭重，也讓訪客感到你在請他合作。",
+      "en": "At a reception desk, “Fill in this form, please” gives a polite instruction. “Would you be so kind as to fill in this form?” sounds more formal and invites the visitor’s cooperation.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss358-benefit-02",
+      "zh": "寫信給初次聯絡的人，可以用這個句型表達對對方的尊重，再直接交代希望對方寄來哪一份文件。收信人毋須從一大段客套話猜測你的要求。",
+      "en": "When writing to someone for the first time, you can show respect and then name the exact document you need. The reader can see what to send without having to search through a long introduction.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss358-benefit-03",
+      "zh": "需要對方先核對資料，再交回表格時，一個有禮的開首就能帶出兩個步驟。例如「check the details and return the form」清楚交代先後次序。",
+      "en": "One polite opening can introduce two steps. “Check the details and return the form” tells the reader in which order to do them, so you can avoid repeating the request.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss358-benefit-04",
+      "zh": "向陌生人查詢時，在「tell me」後面接上想知道的資料，就可以用一個完整的問句，既有禮貌又清楚地提出問題。",
+      "en": "When approaching a stranger, add the information you need after “tell me”. You can include the courtesy and the enquiry in one complete question.",
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ss358-rule-01",
+      "zh": "這個問句先用 Would，再寫 you 和動詞原形 be。接着是固定搭配「so kind as to」。留意 kind 後面還有 as，末尾用問號。",
+      "en": "Begin with “Would”, then “you” and the base verb “be”. Follow this with the fixed expression “so kind as to”. Remember “as” after “kind” and finish with a question mark.",
+      "examples": [
+        "Would you be so kind as to wait here?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss358-rule-02",
+      "zh": "最後的 to 後面用動詞原形。原句若用「Would you mind」加動詞的 -ing 形式，改寫時就要把動詞還原。",
+      "en": "Use the base verb after the final “to”. If the original request uses “Would you mind” followed by an -ing form, change that verb back to its base form.",
+      "examples": [
+        "Would you mind closing the door?",
+        "Would you be so kind as to close the door?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss358-rule-03",
+      "zh": "留意兩個相近的說法。「Would you be kind enough to …?」和本課的問法意思相近。前者在 kind 後面用 enough，後者用「so kind as to」，切勿把兩個說法混在一起。",
+      "en": "“Would you be kind enough to …?” makes a similar request. Use “enough” after “kind” in that pattern. In this lesson, keep “so kind as to” together.",
+      "examples": [
+        "Would you be kind enough to reply today?",
+        "Would you be so kind as to reply today?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss358-rule-04",
+      "zh": "如果是請對方提供資料，在 tell me、show us 等字眼後面的疑問詞分句要用陳述句語序。原句若用 do 或 does 協助發問，改寫時要留意主要動詞的形式。",
+      "en": "After “tell me” or “show us”, put the words in the inner question in statement order. If a direct question uses “do” or “does”, check the form of the main verb when you rewrite it.",
+      "examples": [
+        "What time does the office open?",
+        "Would you be so kind as to tell me what time the office opens?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss358-rule-05",
+      "zh": "若要求對方先後做兩件事，可以用 and 連接兩個動詞原形。若是請對方安排另一個人做事，要保留 ask 或 arrange for 等字眼，讓讀者分清由誰負責。",
+      "en": "Use “and” between two base verbs when one person has two tasks. Keep expressions such as “ask” or “arrange for” when someone else will carry out the second action.",
+      "examples": [
+        "Would you be so kind as to check and sign this page?",
+        "Would you be so kind as to ask Peter to call me?"
+      ],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    },
+    {
+      "id": "ss358-rule-06",
+      "zh": "這個問法適合正式書信和鄭重的場合。朋友之間借一枝筆，通常說「Could I borrow a pen?」已經足夠。若說話時刻意重讀 kind，更可能令人覺得你在諷刺對方。",
+      "en": "This wording suits formal letters and occasions. With a friend, “Could I borrow a pen?” is usually enough. Giving “kind” too much stress can even make the request sound sarcastic.",
+      "examples": [],
+      "enSource": "pdf",
+      "zhSource": "pdf"
+    }
+  ],
+  "instructions": {
+    "zh": [
+      "用「Would you be so kind as to」改寫以下請求，保留原意、對象和所有細節。把同一個人要做的兩項工作用 and 連接。",
+      "如題目先提出一個問題，再請對方告知答案，請用 tell me 或 tell us 把兩句合併，並留意內含問句的語序。",
+      "每題已提供答案的第一個字。"
+    ],
+    "en": [
+      "Rewrite each request using “Would you be so kind as to”. Keep the original meaning, people and details. Join two tasks for the same person with “and”.",
+      "If an item asks a question and then requests the answer, combine the sentences with “tell me” or “tell us”. Check the word order in the inner question.",
+      "The first word of each answer has been provided."
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss358-q01",
+      "number": 1,
+      "prompt": "Please sign here.",
+      "promptZh": "請在這裏簽署。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to sign here?",
+      "answerZh": "可否麻煩你在這裏簽署？",
+      "highlight": "Would you be so kind as to sign here?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q02",
+      "number": 2,
+      "prompt": "Would you be kind enough to follow me?",
+      "promptZh": "可否麻煩你跟我來？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to follow me?",
+      "answerZh": "可否麻煩你跟我來？",
+      "highlight": "Would you be so kind as to follow me?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q03",
+      "number": 3,
+      "prompt": "Would you mind standing up?",
+      "promptZh": "你介意站起來嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to stand up?",
+      "answerZh": "可否麻煩你站起來？",
+      "highlight": "Would you be so kind as to stand up?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q04",
+      "number": 4,
+      "prompt": "Could you please show your pass?",
+      "promptZh": "請你出示通行證，好嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to show your pass?",
+      "answerZh": "可否麻煩你出示通行證？",
+      "highlight": "Would you be so kind as to show your pass?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q05",
+      "number": 5,
+      "prompt": "May I ask you to state your name?",
+      "promptZh": "我可以請你說出姓名嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to state your name?",
+      "answerZh": "可否麻煩你說出姓名？",
+      "highlight": "Would you be so kind as to state your name?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q06",
+      "number": 6,
+      "prompt": "Would you step this way, please?",
+      "promptZh": "請你這邊走，好嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to step this way?",
+      "answerZh": "可否麻煩你這邊走？",
+      "highlight": "Would you be so kind as to step this way?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 3,
+        "questionPage": 3,
+        "promptZhPage": 3,
+        "starterPage": 3,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q07",
+      "number": 7,
+      "prompt": "Please keep your ticket.",
+      "promptZh": "請保留車票。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to keep your ticket?",
+      "answerZh": "可否麻煩你保留車票？",
+      "highlight": "Would you be so kind as to keep your ticket?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q08",
+      "number": 8,
+      "prompt": "Could you be kind enough to repeat the question?",
+      "promptZh": "可否麻煩你重複問題？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to repeat the question?",
+      "answerZh": "可否麻煩你重複問題？",
+      "highlight": "Would you be so kind as to repeat the question?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q09",
+      "number": 9,
+      "prompt": "I would be grateful if you could reply in writing.",
+      "promptZh": "如蒙書面回覆，不勝感激。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to reply in writing?",
+      "answerZh": "可否麻煩你以書面回覆？",
+      "highlight": "Would you be so kind as to reply in writing?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q10",
+      "number": 10,
+      "prompt": "Would you mind facing the camera?",
+      "promptZh": "你介意面向鏡頭嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to face the camera?",
+      "answerZh": "可否麻煩你面向鏡頭？",
+      "highlight": "Would you be so kind as to face the camera?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q11",
+      "number": 11,
+      "prompt": "May I ask you to speak into the microphone?",
+      "promptZh": "我可以請你對着咪高峰說話嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to speak into the microphone?",
+      "answerZh": "可否麻煩你對着咪高峰說話？",
+      "highlight": "Would you be so kind as to speak into the microphone?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q12",
+      "number": 12,
+      "prompt": "Would you please write your address on the back?",
+      "promptZh": "請你在背面寫上地址，好嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to write your address on the back?",
+      "answerZh": "可否麻煩你在背面寫上地址？",
+      "highlight": "Would you be so kind as to write your address on the back?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q13",
+      "number": 13,
+      "prompt": "Please take your seats now.",
+      "promptZh": "請各位現在就座。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to take your seats now?",
+      "answerZh": "可否麻煩各位現在就座？",
+      "highlight": "Would you be so kind as to take your seats now?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 11,
+        "answerPage": 11,
+        "answerZhPage": 11
+      }
+    },
+    {
+      "id": "ss358-q14",
+      "number": 14,
+      "prompt": "We would appreciate it if you could send us a course list.",
+      "promptZh": "如能寄一份課程一覽表給我們，我們會十分感激。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to send us a course list?",
+      "answerZh": "可否麻煩你寄一份課程一覽表給我們？",
+      "highlight": "Would you be so kind as to send us a course list?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 4,
+        "questionPage": 4,
+        "promptZhPage": 4,
+        "starterPage": 4,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q15",
+      "number": 15,
+      "prompt": "Could you wait for the guide outside, please?",
+      "promptZh": "請你在外面等候導遊，好嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to wait for the guide outside?",
+      "answerZh": "可否麻煩你在外面等候導遊？",
+      "highlight": "Would you be so kind as to wait for the guide outside?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q16",
+      "number": 16,
+      "prompt": "I would be grateful if you would include a copy of the receipt.",
+      "promptZh": "如蒙附上收據副本，不勝感激。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to include a copy of the receipt?",
+      "answerZh": "可否麻煩你附上收據副本？",
+      "highlight": "Would you be so kind as to include a copy of the receipt?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q17",
+      "number": 17,
+      "prompt": "Would you mind switching your phone to silent mode?",
+      "promptZh": "你介意把手機調至靜音模式嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to switch your phone to silent mode?",
+      "answerZh": "可否麻煩你把手機調至靜音模式？",
+      "highlight": "Would you be so kind as to switch your phone to silent mode?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q18",
+      "number": 18,
+      "prompt": "Would you be kind enough to direct me to the reading room?",
+      "promptZh": "可否麻煩你告訴我閱覽室怎樣走？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to direct me to the reading room?",
+      "answerZh": "可否麻煩你告訴我閱覽室怎樣走？",
+      "highlight": "Would you be so kind as to direct me to the reading room?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q19",
+      "number": 19,
+      "prompt": "Where does the coach stop? Please tell me.",
+      "promptZh": "旅遊巴在哪裏停車？請告訴我。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to tell me where the coach stops?",
+      "answerZh": "可否麻煩你告訴我旅遊巴在哪裏停車？",
+      "highlight": "Would you be so kind as to tell me where the coach stops?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q20",
+      "number": 20,
+      "prompt": "May I ask you to use a separate form for each child?",
+      "promptZh": "我可以請你為每名孩子分別填寫一份表格嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to use a separate form for each child?",
+      "answerZh": "可否麻煩你為每名孩子分別填寫一份表格？",
+      "highlight": "Would you be so kind as to use a separate form for each child?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 5,
+        "questionPage": 5,
+        "promptZhPage": 5,
+        "starterPage": 5,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q21",
+      "number": 21,
+      "prompt": "Please print your full name in capital letters.",
+      "promptZh": "請用英文大寫正楷寫上全名。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to print your full name in capital letters?",
+      "answerZh": "可否麻煩你用英文大寫正楷寫上全名？",
+      "highlight": "Would you be so kind as to print your full name in capital letters?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q22",
+      "number": 22,
+      "prompt": "We would be grateful if you could pass on our thanks to the volunteers.",
+      "promptZh": "如能代我們向義工致謝，我們會十分感激。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to pass on our thanks to the volunteers?",
+      "answerZh": "可否麻煩你代我們向義工致謝？",
+      "highlight": "Would you be so kind as to pass on our thanks to the volunteers?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q23",
+      "number": 23,
+      "prompt": "Would you mind spelling your surname for the record?",
+      "promptZh": "你介意拼出你的姓氏，以便記錄嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to spell your surname for the record?",
+      "answerZh": "可否麻煩你拼出你的姓氏，以便記錄？",
+      "highlight": "Would you be so kind as to spell your surname for the record?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q24",
+      "number": 24,
+      "prompt": "How many guests are coming? Please tell us.",
+      "promptZh": "會有多少位賓客出席？請告訴我們。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to tell us how many guests are coming?",
+      "answerZh": "可否麻煩你告訴我們會有多少位賓客出席？",
+      "highlight": "Would you be so kind as to tell us how many guests are coming?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q25",
+      "number": 25,
+      "prompt": "I would appreciate it if you could confirm the date and time by email.",
+      "promptZh": "如能以電郵確認日期和時間，我會十分感激。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to confirm the date and time by email?",
+      "answerZh": "可否麻煩你以電郵確認日期和時間？",
+      "highlight": "Would you be so kind as to confirm the date and time by email?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q26",
+      "number": 26,
+      "prompt": "Could you please check the amount before you sign?",
+      "promptZh": "請你在簽署前核對金額，好嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to check the amount before you sign?",
+      "answerZh": "可否麻煩你在簽署前核對金額？",
+      "highlight": "Would you be so kind as to check the amount before you sign?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 6,
+        "questionPage": 6,
+        "promptZhPage": 6,
+        "starterPage": 6,
+        "answerNumberPage": 12,
+        "answerPage": 12,
+        "answerZhPage": 12
+      }
+    },
+    {
+      "id": "ss358-q27",
+      "number": 27,
+      "prompt": "Please lock the room. Then return the key to reception.",
+      "promptZh": "請鎖好房門，然後把鎖匙交回接待處。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to lock the room and return the key to reception?",
+      "answerZh": "可否麻煩你鎖好房門，並把鎖匙交回接待處？",
+      "highlight": "Would you be so kind as to lock the room and return the key to reception?",
+      "acceptedAnswers": [
+        "Would you be so kind as to lock the room and then return the key to reception?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q28",
+      "number": 28,
+      "prompt": "May I ask you to show the new pupils to the hall?",
+      "promptZh": "我可以請你帶新生到禮堂嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to show the new pupils to the hall?",
+      "answerZh": "可否麻煩你帶新生到禮堂？",
+      "highlight": "Would you be so kind as to show the new pupils to the hall?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q29",
+      "number": 29,
+      "prompt": "Would you be kind enough to let us know whether you need a parking space?",
+      "promptZh": "可否麻煩你告訴我們你是否需要車位？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to let us know whether you need a parking space?",
+      "answerZh": "可否麻煩你告訴我們你是否需要車位？",
+      "highlight": "Would you be so kind as to let us know whether you need a parking space?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q30",
+      "number": 30,
+      "prompt": "Which platform does the next train leave from? Please tell me.",
+      "promptZh": "下一班列車從哪個月台開出？請告訴我。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to tell me which platform the next train leaves from?",
+      "answerZh": "可否麻煩你告訴我下一班列車從哪個月台開出？",
+      "highlight": "Would you be so kind as to tell me which platform the next train leaves from?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q31",
+      "number": 31,
+      "prompt": "Would you mind asking the next visitor to come in?",
+      "promptZh": "你介意請下一位訪客進來嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to ask the next visitor to come in?",
+      "answerZh": "可否麻煩你請下一位訪客進來？",
+      "highlight": "Would you be so kind as to ask the next visitor to come in?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q32",
+      "number": 32,
+      "prompt": "I would be grateful if you could send the original documents by registered post.",
+      "promptZh": "如蒙以掛號郵件寄出文件正本，不勝感激。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to send the original documents by registered post?",
+      "answerZh": "可否麻煩你以掛號郵件寄出文件正本？",
+      "highlight": "Would you be so kind as to send the original documents by registered post?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 7,
+        "questionPage": 7,
+        "promptZhPage": 7,
+        "starterPage": 7,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q33",
+      "number": 33,
+      "prompt": "If you recognise the painting, could you please contact the gallery?",
+      "promptZh": "如果你認得這幅畫，請你聯絡畫廊，好嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to contact the gallery if you recognise the painting?",
+      "answerZh": "如果你認得這幅畫，可否麻煩你聯絡畫廊？",
+      "highlight": "Would you be so kind as to contact the gallery if you recognise the painting?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q34",
+      "number": 34,
+      "prompt": "Please read the notice. Then sign the slip at the bottom.",
+      "promptZh": "請閱讀通告，然後在下方的回條上簽署。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to read the notice and sign the slip at the bottom?",
+      "answerZh": "可否麻煩你閱讀通告，並在下方的回條上簽署？",
+      "highlight": "Would you be so kind as to read the notice and sign the slip at the bottom?",
+      "acceptedAnswers": [
+        "Would you be so kind as to read the notice and then sign the slip at the bottom?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q35",
+      "number": 35,
+      "prompt": "We would appreciate it if you could arrange for a guide to meet us at the entrance.",
+      "promptZh": "如能安排一位導賞員在入口接我們，我們會十分感激。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to arrange for a guide to meet us at the entrance?",
+      "answerZh": "可否麻煩你安排一位導賞員在入口接我們？",
+      "highlight": "Would you be so kind as to arrange for a guide to meet us at the entrance?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q36",
+      "number": 36,
+      "prompt": "Would you leave the front row free for our guests, please?",
+      "promptZh": "請你把前排座位留給我們的嘉賓，好嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to leave the front row free for our guests?",
+      "answerZh": "可否麻煩你把前排座位留給我們的嘉賓？",
+      "highlight": "Would you be so kind as to leave the front row free for our guests?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q37",
+      "number": 37,
+      "prompt": "When does the last ferry to Cheung Chau leave? Please tell us.",
+      "promptZh": "開往長洲的尾班船何時開出？請告訴我們。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to tell us when the last ferry to Cheung Chau leaves?",
+      "answerZh": "可否麻煩你告訴我們開往長洲的尾班船何時開出？",
+      "highlight": "Would you be so kind as to tell us when the last ferry to Cheung Chau leaves?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q38",
+      "number": 38,
+      "prompt": "May I ask you to explain how the winner was chosen?",
+      "promptZh": "我可以請你解釋得獎者是怎樣選出來的嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to explain how the winner was chosen?",
+      "answerZh": "可否麻煩你解釋得獎者是怎樣選出來的？",
+      "highlight": "Would you be so kind as to explain how the winner was chosen?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 8,
+        "questionPage": 8,
+        "promptZhPage": 8,
+        "starterPage": 8,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q39",
+      "number": 39,
+      "prompt": "Could you be kind enough to put the books back on the shelf by the window?",
+      "promptZh": "可否麻煩你把書放回窗旁的書架上？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to put the books back on the shelf by the window?",
+      "answerZh": "可否麻煩你把書放回窗旁的書架上？",
+      "highlight": "Would you be so kind as to put the books back on the shelf by the window?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 13,
+        "answerPage": 13,
+        "answerZhPage": 13
+      }
+    },
+    {
+      "id": "ss358-q40",
+      "number": 40,
+      "prompt": "If any of the goods are damaged, please inform us at once.",
+      "promptZh": "如有貨品損壞，請立即通知我們。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to inform us at once if any of the goods are damaged?",
+      "answerZh": "如有貨品損壞，可否麻煩你立即通知我們？",
+      "highlight": "Would you be so kind as to inform us at once if any of the goods are damaged?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss358-q41",
+      "number": 41,
+      "prompt": "I would be grateful if you could let me know by Friday whether you can attend the opening ceremony.",
+      "promptZh": "如蒙在星期五或之前告知能否出席開幕禮，不勝感激。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to let me know by Friday whether you can attend the opening ceremony?",
+      "answerZh": "可否麻煩你在星期五或之前告訴我你能否出席開幕禮？",
+      "highlight": "Would you be so kind as to let me know by Friday whether you can attend the opening ceremony?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss358-q42",
+      "number": 42,
+      "prompt": "Please check the attached list. Mark any names that appear twice.",
+      "promptZh": "請核對附上的名單，把出現兩次的姓名標出來。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to check the attached list and mark any names that appear twice?",
+      "answerZh": "可否麻煩你核對附上的名單，並把出現兩次的姓名標出來？",
+      "highlight": "Would you be so kind as to check the attached list and mark any names that appear twice?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss358-q43",
+      "number": 43,
+      "prompt": "Would you mind reminding the speakers to keep their talks under ten minutes?",
+      "promptZh": "你介意提醒各位講者，每人發言的時間要少於十分鐘嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to remind the speakers to keep their talks under ten minutes?",
+      "answerZh": "可否麻煩你提醒各位講者，每人發言的時間要少於十分鐘？",
+      "highlight": "Would you be so kind as to remind the speakers to keep their talks under ten minutes?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss358-q44",
+      "number": 44,
+      "prompt": "What do I need to bring to the first session? Please tell me.",
+      "promptZh": "第一次上課我要帶甚麼？請告訴我。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to tell me what I need to bring to the first session?",
+      "answerZh": "可否麻煩你告訴我第一次上課要帶甚麼？",
+      "highlight": "Would you be so kind as to tell me what I need to bring to the first session?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 9,
+        "questionPage": 9,
+        "promptZhPage": 9,
+        "starterPage": 9,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss358-q45",
+      "number": 45,
+      "prompt": "If the manager is in the office today, would you please give this letter to her?",
+      "promptZh": "如果經理今天在辦公室，請你把這封信交給她，好嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to give this letter to the manager if she is in the office today?",
+      "answerZh": "如果經理今天在辦公室，可否麻煩你把這封信交給她？",
+      "highlight": "Would you be so kind as to give this letter to the manager if she is in the office today?",
+      "acceptedAnswers": [
+        "Would you be so kind as to give the manager this letter if she is in the office today?"
+      ],
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss358-q46",
+      "number": 46,
+      "prompt": "We would appreciate it if you could make sure the side entrance is open before the first guests arrive.",
+      "promptZh": "如能確保側門在首批賓客抵達前已經打開，我們會十分感激。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to make sure the side entrance is open before the first guests arrive?",
+      "answerZh": "可否麻煩你確保側門在首批賓客抵達前已經打開？",
+      "highlight": "Would you be so kind as to make sure the side entrance is open before the first guests arrive?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss358-q47",
+      "number": 47,
+      "prompt": "May I ask you to show our visitors the tools that were used to build the boats?",
+      "promptZh": "我可以請你向訪客展示用來建造那些船的工具嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to show our visitors the tools that were used to build the boats?",
+      "answerZh": "可否麻煩你向訪客展示用來建造那些船的工具？",
+      "highlight": "Would you be so kind as to show our visitors the tools that were used to build the boats?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss358-q48",
+      "number": 48,
+      "prompt": "Please collect the scores after the concert. Return them to the conductor.",
+      "promptZh": "請在音樂會後收齊樂譜，交還指揮。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to collect the scores after the concert and return them to the conductor?",
+      "answerZh": "可否麻煩你在音樂會後收齊樂譜，並把樂譜交還指揮？",
+      "highlight": "Would you be so kind as to collect the scores after the concert and return them to the conductor?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss358-q49",
+      "number": 49,
+      "prompt": "Which of these rooms has been reserved for the workshop? Please tell us.",
+      "promptZh": "這幾個房間中，哪一個已預留作工作坊之用？請告訴我們。",
+      "starter": "Would",
+      "answer": "Would you be so kind as to tell us which of these rooms has been reserved for the workshop?",
+      "answerZh": "可否麻煩你告訴我們這幾個房間中哪一個已預留作工作坊之用？",
+      "highlight": "Would you be so kind as to tell us which of these rooms has been reserved for the workshop?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    },
+    {
+      "id": "ss358-q50",
+      "number": 50,
+      "prompt": "If you are unable to help, could you please forward my message to the person in charge?",
+      "promptZh": "如果你未能幫忙，請你把我的訊息轉交負責人，好嗎？",
+      "starter": "Would",
+      "answer": "Would you be so kind as to forward my message to the person in charge if you are unable to help?",
+      "answerZh": "如果你未能幫忙，可否麻煩你把我的訊息轉交負責人？",
+      "highlight": "Would you be so kind as to forward my message to the person in charge if you are unable to help?",
+      "promptZhSource": "pdf",
+      "answerZhSource": "pdf",
+      "source": {
+        "numberPage": 10,
+        "questionPage": 10,
+        "promptZhPage": 10,
+        "starterPage": 10,
+        "answerNumberPage": 14,
+        "answerPage": 14,
+        "answerZhPage": 14
+      }
+    }
+  ],
+  "formula": "Would you be so kind as to + base verb + other information?",
+  "example": "Would you be so kind as to sign at the bottom of the form?",
+  "exampleZh": "可否麻煩你在表格下方簽署？",
+  "source": {
+    "pageCount": 14,
+    "lessonPages": [
+      1,
+      2
+    ],
+    "exercisePages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answerPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "file": "ss358.pdf",
+    "briefPage": 13,
+    "briefFile": "Sentence Structure System for Website - Pipeline-2.pdf",
+    "sha256": "68a5ceb20c3bebe352a8d5fcfa3dc633ce3de5133c3376c6fd23a60a7f109aa2",
+    "origin": "authored-worksheet"
+  },
+  "narration": {
+    "engine": "Kokoro v1.0",
+    "profile": {
+      "voice": "bf_isabella",
+      "lang": "en-gb",
+      "speed": 0.88
+    },
+    "file": "ss358.22aed9b3df724b2ac9b4010d7d7e81b0.bin",
+    "bytes": 3226176,
+    "sha256": "22aed9b3df724b2ac9b4010d7d7e81b01e4eeaa82abd690813d5c6993336dd6a",
+    "ranges": {
+      "ss358-example-01": [
+        0,
+        29760,
+        "41824c5934e69015573b7fec1b1ce7b7a519c28c66e83e201b0f065e490cf6d7"
+      ],
+      "ss358-example-02": [
+        29760,
+        28224,
+        "d4d17831201313dba5ac9a48c3cab75c1fcf2fc7f967f61ab0920a183f6c817c"
+      ],
+      "ss358-q01:prompt": [
+        57984,
+        15744,
+        "7292565035cbbbc5cde08a79a3007246f1c73d0205a8efe8dd885628e9000764"
+      ],
+      "ss358-q01:answer": [
+        73728,
+        22464,
+        "a92df20d4eeea595888e4c03b6e94f06bdaea3d90c406f1bbc9b4b706c0173c2"
+      ],
+      "ss358-q02:prompt": [
+        96192,
+        21312,
+        "7e55ba8b91bd952182e5fd11298590cb8a72bce2bfb0c34f05644c67aa450644"
+      ],
+      "ss358-q02:answer": [
+        117504,
+        22464,
+        "b485fa7b393f6caf2ee064c083c4eb5a8dfc232687e707b63f61fd3372a044cc"
+      ],
+      "ss358-q03:prompt": [
+        139968,
+        18816,
+        "2dcd233d8475e294fa15591c26477be7c2b6ac347777a75d82d2626d6771d8cb"
+      ],
+      "ss358-q03:answer": [
+        158784,
+        22656,
+        "7c7718403190b43e386bfb1d295aa0b8aeaab9d20116a3ae7ece3e39a23876cf"
+      ],
+      "ss358-q04:prompt": [
+        181440,
+        20352,
+        "35512c15920dc2471c9173dd4e1f8fbe50cf296fb184abbaf4687d128d6615d8"
+      ],
+      "ss358-q04:answer": [
+        201792,
+        24576,
+        "4d54bef79497a6cb0f1901afb2f14cf6bf1141c1c4671a612350998a4eb7b305"
+      ],
+      "ss358-q05:prompt": [
+        226368,
+        21504,
+        "9cf72d30137c42a45230b557c71ae012aa9075f00ebb74becb1d1b793b52bd46"
+      ],
+      "ss358-q05:answer": [
+        247872,
+        24768,
+        "a9093a9224c6facd0b010d6cea898aef2a7248082c5ccd49596a5642adca1062"
+      ],
+      "ss358-q06:prompt": [
+        272640,
+        19968,
+        "58faa5b4bbd9592afebcd06951f4706eee5be629dca6658099a05f10df59dd3f"
+      ],
+      "ss358-q06:answer": [
+        292608,
+        24384,
+        "ca26d9b295aae2a40eb2555f2205a07ab20fa6c5cf5fb862010366af18b2d23d"
+      ],
+      "ss358-q07:prompt": [
+        316992,
+        19008,
+        "90b17b781e413b18ea2c86e2111118f893d2ea806ae0a8705e895976ab0e2e58"
+      ],
+      "ss358-q07:answer": [
+        336000,
+        25920,
+        "f38a0f366a26084372a91e7c443714b7e2223a83da47a15b06ba9c5e9690e276"
+      ],
+      "ss358-q08:prompt": [
+        361920,
+        24960,
+        "ed4c5ad6ec2e971e405ae2cf3f2dcfeb34193c9b7dbf514b12dddc75d745c5da"
+      ],
+      "ss358-q08:answer": [
+        386880,
+        26880,
+        "1b2f5f1f4206b218ac9f8495811ec3767302a0d2dd8c71753deff36acdf81664"
+      ],
+      "ss358-q09:prompt": [
+        413760,
+        27264,
+        "fb98863ce6be14bfe3cc272c27b83e50c8dcb69c8b7d58a7b585fc70ca5cfa88"
+      ],
+      "ss358-q09:answer": [
+        441024,
+        28032,
+        "d0e63b3fa433b732e7be29dccd9926ed0e4e115134ba8738deac91bd6d9b9ea0"
+      ],
+      "ss358-q10:prompt": [
+        469056,
+        21120,
+        "f982a0a8f533cb9b0d4e4e24d4541a42ecc089ed27e3bb39f27471fbe9a76a2b"
+      ],
+      "ss358-q10:answer": [
+        490176,
+        24384,
+        "314143fb142fb771a730625366fb5d32f4ae4cfbfe7cb12b50c24653119170e2"
+      ],
+      "ss358-q11:prompt": [
+        514560,
+        25152,
+        "7ff3b91afdb9445427ca500d3cb89d2e3113e9b009c91d2a5843af295db5f8f8"
+      ],
+      "ss358-q11:answer": [
+        539712,
+        28416,
+        "12f89b8792fc41ec3ca11108c2147db12edbe74d30e749637e133d22746d2761"
+      ],
+      "ss358-q12:prompt": [
+        568128,
+        23616,
+        "a7a7013e896e5a1e900e9847f28eed1e62a455f22711385f6c36ad102bc85d12"
+      ],
+      "ss358-q12:answer": [
+        591744,
+        29760,
+        "d3a4a2931f1690cd975a06be30e48f14c0b318162b365e160f7e40b3d4bf3ffc"
+      ],
+      "ss358-q13:prompt": [
+        621504,
+        19776,
+        "0148017e58cdaef04233dfc293180a7ae2978888fbb7ab37db29475f3b8c00b5"
+      ],
+      "ss358-q13:answer": [
+        641280,
+        26880,
+        "7ba1291fd85652c270695dc2dd0d5be800226b7c771390b2b0cd77a60c0abd37"
+      ],
+      "ss358-q14:prompt": [
+        668160,
+        28608,
+        "dff848aaa58869255ac03e1d9e2cccfba3bc3dde93e72e65052bf22a78d41cb9"
+      ],
+      "ss358-q14:answer": [
+        696768,
+        26688,
+        "09859f27049c699c51fe79eabb6ec8f4abd3e022d52322b7703363c1b21f9de0"
+      ],
+      "ss358-q15:prompt": [
+        723456,
+        23808,
+        "8a88e0bb568efd464fb5ed49a6c46b1d9dff1a7c2471b032a67b7ea58e3d96cd"
+      ],
+      "ss358-q15:answer": [
+        747264,
+        29568,
+        "7c0b5b2feec9e44c4991cdd37020554fd3edae2b10db5b208a950b4beb54b98f"
+      ],
+      "ss358-q16:prompt": [
+        776832,
+        29760,
+        "cb0c4b421ac6059c9303e56a88ba34e135c17697b966641e6c98a607bd83d63a"
+      ],
+      "ss358-q16:answer": [
+        806592,
+        31488,
+        "0fd5668ff5804d804397ffad34d06d6539d0c8d48610b9d2acdd66cbf5ee6500"
+      ],
+      "ss358-q17:prompt": [
+        838080,
+        27456,
+        "55b0218c1d6cba52ae907e089c20477ef5270abd71c4cdd5b1455084223ca648"
+      ],
+      "ss358-q17:answer": [
+        865536,
+        32832,
+        "2a9130a659d2598c2fb851a760f28840ab92d17a65481a89b1cec22b08338917"
+      ],
+      "ss358-q18:prompt": [
+        898368,
+        28224,
+        "df78a36d91f1a4f528f8e50ced86d4d25a5eb3e5c952c440a53fb0311bde141f"
+      ],
+      "ss358-q18:answer": [
+        926592,
+        30144,
+        "cb09ceadec495e6f151cd609fb9ae6287c688ca9cc4b5026cbd4836b1fa43bf8"
+      ],
+      "ss358-q19:prompt": [
+        956736,
+        23616,
+        "24ef8235c506c917df226e89310780771e75c16dab0140cc835edde9a1e88c85"
+      ],
+      "ss358-q19:answer": [
+        980352,
+        28800,
+        "e7a5afc1a147165cea09ec3fe025b738525a52a7db9a809c826f82a658d3d384"
+      ],
+      "ss358-q20:prompt": [
+        1009152,
+        29184,
+        "276142d84219b46c1a55fa3ba7f3cc6a447f0c5c6ff5b06cd90e71cd31c549c9"
+      ],
+      "ss358-q20:answer": [
+        1038336,
+        33600,
+        "138ac0a44a7fc567e18abeb60388543c849d75863b11de7d1323cbdadcd151d6"
+      ],
+      "ss358-q21:prompt": [
+        1071936,
+        26688,
+        "879ba88af6c02168508503681684250ba1d9360793741b6a22db3e6056d91210"
+      ],
+      "ss358-q21:answer": [
+        1098624,
+        34944,
+        "d2ded32b9f90b35a0af3cd754c9dc431dc18806a91fc4860da083f30f720fcdd"
+      ],
+      "ss358-q22:prompt": [
+        1133568,
+        32640,
+        "84b3db1b5fb7239ae158451c0fb999cfd3868b8d0c890d9713401ab1d7cfe358"
+      ],
+      "ss358-q22:answer": [
+        1166208,
+        32832,
+        "a74cdb56f5659aac8c74f88551aa75083cc913a031d9c80138fd57d2b6b4af4c"
+      ],
+      "ss358-q23:prompt": [
+        1199040,
+        27072,
+        "5ff7ce2529050228417c75bd3687db66fb3e7b012aae87cf669a4c28944bfda2"
+      ],
+      "ss358-q23:answer": [
+        1226112,
+        32640,
+        "0cd78025d66c953da2b5b5c3c3da0c5939477c976d6d4c769aad6d4b22780c50"
+      ],
+      "ss358-q24:prompt": [
+        1258752,
+        24192,
+        "7d7837738c1c98ade96778ac54a6916551b91aadb46be04645e46f96ab5b4ea4"
+      ],
+      "ss358-q24:answer": [
+        1282944,
+        29952,
+        "fa8c7c229f2d7f13301b02401e78d784fdf1a700afbefdf5ef19b299fd1377c3"
+      ],
+      "ss358-q25:prompt": [
+        1312896,
+        36288,
+        "d7a93a472ad5477e1aeedfcf73400262dac8de42e3cbf39ab7bf4aa56e7c9e5e"
+      ],
+      "ss358-q25:answer": [
+        1349184,
+        35328,
+        "4aae5b0fcad0eb9348b28ac5f7234361fc39bf0720aa850faddba9f75f3f0a56"
+      ],
+      "ss358-q26:prompt": [
+        1384512,
+        26688,
+        "3a0aee4b2f25e99482b96997086b23433d7a920bbfe6a2477354800dff9174ab"
+      ],
+      "ss358-q26:answer": [
+        1411200,
+        31680,
+        "f4c52bb5ae33aa34fcb9bf9e38b3f80b6aa6a54c6138c7d6c089932d25094f38"
+      ],
+      "ss358-q27:prompt": [
+        1442880,
+        31872,
+        "8b7a6b23bdedb790c167baa2a334980d0a55eb2784caeaec748daf5854cc4e15"
+      ],
+      "ss358-q27:answer": [
+        1474752,
+        37248,
+        "7136498400aba3f5b1f8f14ee36e273e56162fa9d82eb269d3aa87cfd023f20d"
+      ],
+      "ss358-q28:prompt": [
+        1512000,
+        26304,
+        "afe8e95fec186ba8fd556de5708e47740eeab1891da218f6f35f575f67a16912"
+      ],
+      "ss358-q28:answer": [
+        1538304,
+        30528,
+        "b4ee877bbfec5521e2f480ef4e8814ba6e64c149a22967fedd54ff35de49bff3"
+      ],
+      "ss358-q29:prompt": [
+        1568832,
+        32448,
+        "d5ded5d33038549a855d52958dcd84618ea861a02bee823035b82735b3fb8d70"
+      ],
+      "ss358-q29:answer": [
+        1601280,
+        35712,
+        "051c7e18ad4e97cbdaa35152b65f84750bb45e45f78681c64d97625591b6653b"
+      ],
+      "ss358-q30:prompt": [
+        1636992,
+        31296,
+        "21f41d7e9a67a1c8a546c29a5cce717a925d389a02960528a6898267539f2b85"
+      ],
+      "ss358-q30:answer": [
+        1668288,
+        36672,
+        "885a83ef79d14c14e5e2efc14debaa2f10e7414b36f8355014817ee848c7c2d6"
+      ],
+      "ss358-q31:prompt": [
+        1704960,
+        27072,
+        "1833bdcad9ebdf3ed5227088b1d2a45818437ab901b67d152cd9be6a3e3671a8"
+      ],
+      "ss358-q31:answer": [
+        1732032,
+        32256,
+        "b8dedf61eacc361d7fac36860978956e2fe328a009cd186a18cb2e17d0b372bd"
+      ],
+      "ss358-q32:prompt": [
+        1764288,
+        38976,
+        "45a4193606f18d6485adb05b2fb861a418a964737e0eeb07880ac53685ed40b6"
+      ],
+      "ss358-q32:answer": [
+        1803264,
+        40320,
+        "baee60b247cde1c8fd9886d2e3ffd4d9dcd729b368d085b07e0beffc34b67252"
+      ],
+      "ss358-q33:prompt": [
+        1843584,
+        34944,
+        "6feb7cde8c9c80b8f8161c82aa8196d2fa62c81a17dbda5465bc7072fba2c28b"
+      ],
+      "ss358-q33:answer": [
+        1878528,
+        39936,
+        "78f1e4feb779730848b37b59a13e413934e9cf03b45a469c11bd5b049cd5d78c"
+      ],
+      "ss358-q34:prompt": [
+        1918464,
+        32256,
+        "85c834efa26e1cf783866e4eab3aff6bcefcd15fd3fea9d1776497ba2a212e73"
+      ],
+      "ss358-q34:answer": [
+        1950720,
+        37248,
+        "a45a39f79eb91a218b29f376638db6e84f05a8fa971c0f8c88dc03de958963a0"
+      ],
+      "ss358-q35:prompt": [
+        1987968,
+        39936,
+        "d13855ee75ce3b5467885eba07eb224fdee79424263a3c318ac24a716f4a0990"
+      ],
+      "ss358-q35:answer": [
+        2027904,
+        37248,
+        "73d930aa77229dbeb9ec18d6267ea34b957d06f811fd0dcffab2ec97c57b6fc2"
+      ],
+      "ss358-q36:prompt": [
+        2065152,
+        29184,
+        "57a9c068624a3587c94e4161e2884cf8163f19ab4f3d9713869a715f5a76dadb"
+      ],
+      "ss358-q36:answer": [
+        2094336,
+        34560,
+        "a88fad167130938b6bb15c8f3122429b99b5a628ce11f8170b5d54ec686d0731"
+      ],
+      "ss358-q37:prompt": [
+        2128896,
+        32832,
+        "aa7b998f16c4549722fbd00c65348b9a24647d73ce7f71d3f3a47ef73e8ce790"
+      ],
+      "ss358-q37:answer": [
+        2161728,
+        38208,
+        "add2abc5b420584b9c2b8bd7d776c270f9d63d28892ae751071c5a84407ac361"
+      ],
+      "ss358-q38:prompt": [
+        2199936,
+        28416,
+        "9bfd246415a7f6020b5b3468f26114de330ee73594984308babc245ff6978dc7"
+      ],
+      "ss358-q38:answer": [
+        2228352,
+        32640,
+        "93682d1bb7f8ee687d620047197ee5fc5a8d1d5d31a074c76d8bd140cb7ee410"
+      ],
+      "ss358-q39:prompt": [
+        2260992,
+        32448,
+        "c7f1713fcee95b2fc95d4a438c0f9d29d9e0805e86426b859d31aa7c922ac1b2"
+      ],
+      "ss358-q39:answer": [
+        2293440,
+        34368,
+        "892778ede44bdf0a8ed5fa1838df9c96caddebd9d653b399aa640927c9904c5a"
+      ],
+      "ss358-q40:prompt": [
+        2327808,
+        31872,
+        "3f4a9c6fb6d6dcbc20f8ef4416dd43d18b38902993c55a24a92c2af4804ce12f"
+      ],
+      "ss358-q40:answer": [
+        2359680,
+        38976,
+        "62bc6308d312d5302b4113d48db071a561a18cd6dbbc074b3b050c624ca72e16"
+      ],
+      "ss358-q41:prompt": [
+        2398656,
+        45696,
+        "4d015fa97f2e4abd2855839f188dea92710a9c72d168558e674739eb8c26c86f"
+      ],
+      "ss358-q41:answer": [
+        2444352,
+        46656,
+        "336bde1cc4ccdf1e6ddee020b3bee51bc8d0f98f8f8d3991d888fff6d8c15cdb"
+      ],
+      "ss358-q42:prompt": [
+        2491008,
+        35712,
+        "7f03fd7652bd5091234d066d7371a579f59ef08da972e15324216bd158d74035"
+      ],
+      "ss358-q42:answer": [
+        2526720,
+        43392,
+        "87c25a8e28e4ec5430654f76edab8d25bda627128f448519ca7bc91bdc60f3ef"
+      ],
+      "ss358-q43:prompt": [
+        2570112,
+        38400,
+        "8b6a196eba038b0f91051786686428fb1a6e5ce818faf7ed4265d09ffdf4a925"
+      ],
+      "ss358-q43:answer": [
+        2608512,
+        44352,
+        "a4ef487c98fa6fb7b6ef09066a31679366a659bdc851d83eac186c1f1445c5ca"
+      ],
+      "ss358-q44:prompt": [
+        2652864,
+        29568,
+        "65c1d7168d226a44d82ce23dafca5995fb0f96c713d827eeadf691553030b5a8"
+      ],
+      "ss358-q44:answer": [
+        2682432,
+        35328,
+        "87c19dda2978488d94594332bf893634ed66eec96574481db60f051267cbc5ea"
+      ],
+      "ss358-q45:prompt": [
+        2717760,
+        36480,
+        "c629ee2d69481b40a68ef82ceb42cbb9ca1879955a7e32fd1c4cc1cd59c7e00f"
+      ],
+      "ss358-q45:answer": [
+        2754240,
+        42816,
+        "1c3159b33a5c696f03cf4a7869cf22f726463909ac830e81732dde352eb2d681"
+      ],
+      "ss358-q46:prompt": [
+        2797056,
+        49152,
+        "b36e8da38651406a92f94b8fb3c0db24834c55ffaf57f7fb20fb4ad27389ba06"
+      ],
+      "ss358-q46:answer": [
+        2846208,
+        46656,
+        "ab0cbb66639fdc45c5e51dd63c5482bad865ed87187ed86839c10abf9c58a325"
+      ],
+      "ss358-q47:prompt": [
+        2892864,
+        38016,
+        "b81efff183de68cce809c4933f07b26bdf92b36df1c35a1b782a1cc2c5278337"
+      ],
+      "ss358-q47:answer": [
+        2930880,
+        41856,
+        "56b7ccd7ac939a88dbeb8ee672393df05ee6323b27e2cf6358c31496359db3a5"
+      ],
+      "ss358-q48:prompt": [
+        2972736,
+        37824,
+        "05aaef90924451690fcc68acc77ffa8ab8cb12ec4c2fe4b15e039abfc0c945da"
+      ],
+      "ss358-q48:answer": [
+        3010560,
+        46464,
+        "8c3a94ca4adfbf601cda6d400992f4998c04d39ca7bbde263f9cd87224ae643b"
+      ],
+      "ss358-q49:prompt": [
+        3057024,
+        34752,
+        "9f42b8578950c706163f58553af2f289e7dd20183c83743aa84b919d05b3943d"
+      ],
+      "ss358-q49:answer": [
+        3091776,
+        41856,
+        "a166e17c024e6c9802b3aaebceb31e6b37d1a312ef788e375a4e957ea7379262"
+      ],
+      "ss358-q50:prompt": [
+        3133632,
+        43200,
+        "a30f54d29af0f8786dceac8df5cec06a7bf400b24c81dfa571e134d3e205cb49"
+      ],
+      "ss358-q50:answer": [
+        3176832,
+        49344,
+        "6b384d068e43b5a08097d7e25f8039d422dd2215a80ec9644d4461bb28876cbf"
+      ]
+    }
+  }
+}
