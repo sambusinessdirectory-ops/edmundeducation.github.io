@@ -1,3 +1,4 @@
+import { appendAuthoredLessons } from "./build-sentence-structure-expansion.mjs";
 import { PAPER3_WRITING_TOPICS } from '../paper3-writing-topics.mjs';
 import { speakingTopicLabel } from '../writing-speaking-topics.mjs';
 import { writingFormats, practiceMissions } from '../dse-practical-writing-data.mjs';
@@ -621,7 +622,8 @@ async function sentenceResources() {
   // The portal now downloads individual lessons after login; index the canonical build sources.
   const files = ["sentence-structure-lessons-5-345.js", "sentence-structure-data.js"];
   const globals = await evaluateFiles(files);
-  return (globals.EDMUND_SENTENCE_STRUCTURE_DATA?.lessons || []).map((lesson, index) => {
+  const lessons = await appendAuthoredLessons(globals.EDMUND_SENTENCE_STRUCTURE_DATA.lessons);
+  return lessons.map((lesson, index) => {
     const ordinal = index + 1;
     if (String(lesson.id || "") !== `ss${ordinal}`) {
       throw new Error(`Sentence Structure lesson numbering mismatch at option #${ordinal}: ${lesson.id || "missing id"}`);
